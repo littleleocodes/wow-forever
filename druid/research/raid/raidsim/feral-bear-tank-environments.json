@@ -2,15 +2,15 @@
  "class": "druid",
  "spec": "feral-bear-tank",
  "game": "forever",
- "date": "2026-11-22",
+ "date": "2026-11-23",
  "sim": {
-  "repo": "C:\\Users\\leohu\\.wow-forever-tools\\wowsims-forever-y",
-  "commit": "2e6e77d84",
+  "repo": "C:\\Users\\leohu\\.wow-forever-tools\\wowsims-forever",
+  "commit": "57df2a7a5",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "125d59c4f975f5df",
   "simulator": "wowsims/forever",
-  "client": "1.60.1.70938",
+  "client": "1.60.1.71037",
   "gear_raid": "ui/specs/druid/feralbear/gear_sets/default.gear.json",
   "gear_max": "ui/specs/druid/feralbear/gear_sets/default.gear.json",
   "iterations": 3000,
@@ -80,231 +80,231 @@
    "split": "7/35/9",
    "ours": true,
    "dps": {
-    "dummy": 112.04884683515623,
-    "dummy60": 138.66961163676896,
-    "raid": 257.167010637427,
-    "max": 257.167010637427,
-    "max60": 256.3745522919731
+    "dummy": 112.49730342147829,
+    "dummy60": 139.33386920658387,
+    "raid": 257.5860944195814,
+    "max": 257.5860944195814,
+    "max60": 256.46971961557244
    },
    "raid_spell_casts": {
+    "9881": 71.61333333333333,
+    "22842": 1.0,
     "5229": 4.0,
-    "9634": 1.0,
-    "9881": 71.599,
     "22812": 3.0,
-    "22842": 1.0
+    "9634": 1.0
    },
    "raid_casts": {
-    "Auto Attack": 0.4063333333333333,
-    "OtherActionManaGain": 1.5316666666666667,
+    "Maul": 71.61333333333333,
+    "OtherActionRageGain": 52.45033333333333,
+    "Frenzied Regeneration": 1.0,
+    "Auto Attack": 0.392,
+    "OtherActionManaGain": 1.5246666666666666,
     "Enrage": 4.0,
-    "OtherActionRageGain": 52.74333333333333,
-    "Dire Bear Form": 1.0,
-    "Maul": 71.599,
     "Barkskin": 3.0,
-    "Frenzied Regeneration": 1.0
+    "Dire Bear Form": 1.0
    },
    "raid_shares": {
-    "Maul": 0.8673,
-    "Windfury Totem": 0.0892,
-    "Retribution Aura": 0.0214,
+    "Maul": 0.867,
+    "Windfury Totem": 0.0894,
+    "Retribution Aura": 0.0215,
     "Thorns": 0.0193,
     "Auto Attack": 0.0028
    },
-   "raid_fp": "9a3c22ee262cf9b4"
+   "raid_fp": "3f2b1f2b6b2fe575"
   },
   {
    "label": "opt-feral-bear-tank-raid-tank",
    "split": "9/37/5",
    "ours": true,
    "dps": {
-    "dummy": 163.10592376786013,
-    "dummy60": 196.4457665392116,
-    "raid": 363.55286369219095,
-    "max": 363.55286369219095,
-    "max60": 358.69166736088056
+    "dummy": 163.8801380969685,
+    "dummy60": 197.58879481513833,
+    "raid": 363.76529092483884,
+    "max": 363.76529092483884,
+    "max60": 358.74237428920725
    },
    "raid_spell_casts": {
-    "9881": 70.53033333333333,
-    "1238070": 29.998,
+    "22842": 1.0,
     "22812": 3.0,
     "5229": 4.0,
-    "22842": 1.0
+    "9881": 70.551,
+    "1238070": 29.998666666666665
    },
    "raid_casts": {
-    "OtherActionRageGain": 79.23766666666667,
-    "Maul": 70.53033333333333,
-    "Auto Attack": 1.474,
-    "Primal Bite": 29.998,
+    "Auto Attack": 1.4533333333333334,
+    "OtherActionRageGain": 78.62333333333333,
+    "Frenzied Regeneration": 1.0,
     "Barkskin": 3.0,
     "Enrage": 4.0,
-    "Frenzied Regeneration": 1.0
+    "Maul": 70.551,
+    "Primal Bite": 29.998666666666665
    },
    "raid_shares": {
-    "Maul": 0.6481,
-    "Primal Bite": 0.2261,
-    "Windfury Totem": 0.0921,
-    "Retribution Aura": 0.014,
-    "Thorns": 0.0126,
-    "Auto Attack": 0.0071
+    "Maul": 0.6474,
+    "Primal Bite": 0.2264,
+    "Windfury Totem": 0.0924,
+    "Retribution Aura": 0.0141,
+    "Thorns": 0.0127,
+    "Auto Attack": 0.007
    },
-   "raid_fp": "a4366eced7e2aeb1"
+   "raid_fp": "503ef8bf558d7f35"
   },
   {
    "label": "feral-combat-ml-tank",
    "split": "9/35/7",
    "ours": true,
    "dps": {
-    "dummy": 116.95126436488542,
-    "dummy60": 140.22651587287356,
-    "raid": 262.6828802037638,
-    "max": 262.6828802037638,
-    "max60": 262.7348313571552
+    "dummy": 117.3924325629412,
+    "dummy60": 140.78497483237646,
+    "raid": 263.10323477044506,
+    "max": 263.10323477044506,
+    "max60": 263.0793794479287
    },
    "raid_spell_casts": {
-    "22812": 3.0,
-    "9634": 1.0,
+    "5229": 4.0,
+    "9881": 71.59933333333333,
     "22842": 1.0,
-    "9881": 71.586,
-    "5229": 4.0
+    "22812": 3.0,
+    "9634": 1.0
    },
    "raid_casts": {
-    "OtherActionRageGain": 53.300666666666665,
-    "Barkskin": 3.0,
-    "Dire Bear Form": 1.0,
+    "Enrage": 4.0,
+    "Maul": 71.59933333333333,
+    "Auto Attack": 0.406,
     "Frenzied Regeneration": 1.0,
-    "OtherActionManaGain": 1.6216666666666666,
-    "Auto Attack": 0.41933333333333334,
-    "Maul": 71.586,
-    "Enrage": 4.0
+    "OtherActionManaGain": 1.6113333333333333,
+    "OtherActionRageGain": 53.008,
+    "Barkskin": 3.0,
+    "Dire Bear Form": 1.0
    },
    "raid_shares": {
-    "Maul": 0.8628,
-    "Windfury Totem": 0.0942,
+    "Maul": 0.8629,
+    "Windfury Totem": 0.0939,
     "Retribution Aura": 0.0212,
-    "Thorns": 0.019,
-    "Auto Attack": 0.0029
+    "Thorns": 0.0191,
+    "Auto Attack": 0.0028
    },
-   "raid_fp": "3f29565e4bbada7d"
+   "raid_fp": "6fbbe012273ab1fa"
   },
   {
    "label": "feral-combat-bear-preset-tank",
    "split": "9/32/10",
    "ours": true,
    "dps": {
-    "dummy": 288.1139890409433,
-    "dummy60": 332.28410064241115,
-    "raid": 561.0681209523161,
-    "max": 561.0681209523161,
-    "max60": 527.2807750014725
+    "dummy": 289.38026562768744,
+    "dummy60": 333.49674924967644,
+    "raid": 562.5944142556749,
+    "max": 562.5944142556749,
+    "max60": 527.8842614276763
    },
    "raid_spell_casts": {
-    "1235827": 80.64633333333333,
-    "1238070": 29.432,
-    "9881": 59.702666666666666,
-    "5229": 2.6773333333333333,
+    "1238070": 29.451666666666668,
+    "5229": 2.6653333333333333,
+    "1235827": 80.683,
     "22812": 3.0,
-    "22842": 1.0
+    "22842": 1.0,
+    "9881": 59.83733333333333
    },
    "raid_casts": {
-    "Lacerate": 80.64633333333333,
-    "Primal Bite": 29.432,
-    "Maul": 59.702666666666666,
-    "Enrage": 2.6773333333333333,
-    "OtherActionRageGain": 57.822,
+    "Primal Bite": 29.451666666666668,
+    "Enrage": 2.6653333333333333,
+    "Auto Attack": 12.167,
+    "Lacerate": 80.683,
     "Barkskin": 3.0,
-    "Auto Attack": 12.301666666666666,
-    "Frenzied Regeneration": 1.0
+    "Frenzied Regeneration": 1.0,
+    "OtherActionRageGain": 57.48533333333334,
+    "Maul": 59.83733333333333
    },
    "raid_shares": {
-    "Maul": 0.3911,
-    "Lacerate": 0.2724,
-    "Primal Bite": 0.1577,
-    "Windfury Totem": 0.1154,
-    "Auto Attack": 0.042,
+    "Maul": 0.3924,
+    "Lacerate": 0.2716,
+    "Primal Bite": 0.1576,
+    "Windfury Totem": 0.1152,
+    "Auto Attack": 0.0418,
     "Retribution Aura": 0.0113,
-    "Thorns": 0.0101
+    "Thorns": 0.0102
    },
-   "raid_fp": "e7578b01a0c36680"
+   "raid_fp": "4addba9c40ffa756"
   },
   {
    "label": "sim preset: Bear",
    "split": "",
    "ours": false,
    "dps": {
-    "dummy": 288.1139890409433,
-    "dummy60": 332.28410064241115,
-    "raid": 561.0681209523161,
-    "max": 561.0681209523161,
-    "max60": 527.2807750014725
+    "dummy": 289.38026562768744,
+    "dummy60": 333.49674924967644,
+    "raid": 562.5944142556749,
+    "max": 562.5944142556749,
+    "max60": 527.8842614276763
    },
    "raid_spell_casts": {
+    "1238070": 29.451666666666668,
     "22812": 3.0,
-    "1238070": 29.432,
+    "1235827": 80.683,
+    "5229": 2.6653333333333333,
     "22842": 1.0,
-    "5229": 2.6773333333333333,
-    "9881": 59.702666666666666,
-    "1235827": 80.64633333333333
+    "9881": 59.83733333333333
    },
    "raid_casts": {
+    "Primal Bite": 29.451666666666668,
+    "OtherActionRageGain": 57.48533333333334,
     "Barkskin": 3.0,
-    "Primal Bite": 29.432,
+    "Lacerate": 80.683,
+    "Auto Attack": 12.167,
+    "Enrage": 2.6653333333333333,
     "Frenzied Regeneration": 1.0,
-    "Enrage": 2.6773333333333333,
-    "Auto Attack": 12.301666666666666,
-    "Maul": 59.702666666666666,
-    "OtherActionRageGain": 57.822,
-    "Lacerate": 80.64633333333333
+    "Maul": 59.83733333333333
    },
    "raid_shares": {
-    "Maul": 0.3911,
-    "Lacerate": 0.2724,
-    "Primal Bite": 0.1577,
-    "Windfury Totem": 0.1154,
-    "Auto Attack": 0.042,
+    "Maul": 0.3924,
+    "Lacerate": 0.2716,
+    "Primal Bite": 0.1576,
+    "Windfury Totem": 0.1152,
+    "Auto Attack": 0.0418,
     "Retribution Aura": 0.0113,
-    "Thorns": 0.0101
+    "Thorns": 0.0102
    },
-   "raid_fp": "fa0fc0d44c8897a2"
+   "raid_fp": "0f68165e9629d124"
   },
   {
    "label": "sim preset: Hybrid",
    "split": "",
    "ours": false,
    "dps": {
-    "dummy": 278.97844796360005,
-    "dummy60": 319.2741369302963,
-    "raid": 541.8797822255536,
-    "max": 541.8797822255536,
-    "max60": 509.99249141474365
+    "dummy": 280.4482277207867,
+    "dummy60": 321.38243853428224,
+    "raid": 542.4822413138736,
+    "max": 542.4822413138736,
+    "max60": 509.6569977240757
    },
    "raid_spell_casts": {
-    "9881": 55.765,
-    "5229": 2.8866666666666667,
-    "1235827": 78.60966666666667,
-    "1238070": 29.105666666666668,
+    "9881": 55.903,
     "22842": 1.0,
-    "22812": 3.0
+    "1235827": 78.71,
+    "22812": 3.0,
+    "1238070": 29.120333333333335,
+    "5229": 2.901
    },
    "raid_casts": {
-    "Maul": 55.765,
-    "Enrage": 2.8866666666666667,
-    "Lacerate": 78.60966666666667,
-    "Primal Bite": 29.105666666666668,
-    "OtherActionRageGain": 31.096,
+    "Maul": 55.903,
     "Frenzied Regeneration": 1.0,
-    "Auto Attack": 16.239333333333335,
-    "Barkskin": 3.0
+    "Lacerate": 78.71,
+    "Auto Attack": 16.101333333333333,
+    "Barkskin": 3.0,
+    "Primal Bite": 29.120333333333335,
+    "Enrage": 2.901,
+    "OtherActionRageGain": 31.22
    },
    "raid_shares": {
-    "Maul": 0.3723,
-    "Lacerate": 0.2726,
+    "Maul": 0.373,
+    "Lacerate": 0.2719,
     "Primal Bite": 0.1593,
-    "Windfury Totem": 0.116,
-    "Auto Attack": 0.0577,
-    "Retribution Aura": 0.0116,
+    "Windfury Totem": 0.1161,
+    "Auto Attack": 0.0575,
+    "Retribution Aura": 0.0117,
     "Thorns": 0.0105
    },
-   "raid_fp": "698dd6bb5997e5e4"
+   "raid_fp": "512dfe39897f7afb"
   }
  ]
 }

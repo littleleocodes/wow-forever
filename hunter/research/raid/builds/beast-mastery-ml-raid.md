@@ -47,14 +47,14 @@ The Beast Mastery build the machine-learning talent search found in a full raid 
 
 ## Rank among our builds and the community simulator's
 
-**3 of 4** for `bm-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**3 of 4** for `bm-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *BM* | community simulator | - | 491 | +0.0% | 940 | -0.6% | 82 s |
-| 2 | [`mm-hawk-raid`](mm-hawk-raid.md) | ours: hand draft | 22/29/0 | 482 | -1.8% | 905 | -4.3% | 64 s |
-| 3 | **[`beast-mastery-ml-raid`](beast-mastery-ml-raid.md)** | ours: derived (ML search) | 31/20/0 | 480 | -2.2% | 946 | +0.0% | 82 s |
-| 4 | [`beast-marks-ml-raid`](beast-marks-ml-raid.md) | ours: derived (ML search) | 27/22/2 | 477 | -2.8% | 942 | -0.4% | 73 s |
+| 1 | [`mm-hawk-raid`](mm-hawk-raid.md) | ours: hand draft | 22/29/0 | 463 | +0.0% | 864 | -2.5% | 64 s |
+| 2 | *BM* | community simulator | - | 461 | -0.4% | 880 | -0.7% | 82 s |
+| 3 | **[`beast-mastery-ml-raid`](beast-mastery-ml-raid.md)** | ours: derived (ML search) | 31/20/0 | 450 | -2.7% | 886 | +0.0% | 82 s |
+| 4 | [`beast-marks-ml-raid`](beast-marks-ml-raid.md) | ours: derived (ML search) | 27/22/2 | 450 | -2.8% | 886 | -0.0% | 74 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -80,12 +80,12 @@ Damage by ability:
 
 | Ability | [`beast-mastery-ml-raid`](beast-mastery-ml-raid.md) |
 |---|---|
-| Auto Shot | 34% |
-| Pet: Auto Attack | 32% |
+| Auto Shot | 36% |
+| Pet: Auto Attack | 28% |
 | Serpent Sting | 11% |
 | Aimed Shot | 9% |
-| Pet: Claw | 6% |
-| Arcane Shot | 5% |
+| Pet: Claw | 7% |
+| Arcane Shot | 6% |
 | Summon Hawk | 3% |
 | Pet: Bite | 0% |
 

@@ -59,14 +59,14 @@ The official wowsims/forever simulator's own Arcane build (Arcane Fire) for its 
 
 ## Rank among our builds and the community simulator's
 
-**2 of 4** for `arcane-dps` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**2 of 4** for `arcane-dps` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`arcane-open-raid`](arcane-open-raid.md) | ours: derived (open search) | 31/17/3 | 579 | +0.0% | 822 | -0.4% | 4 s |
-| 2 | **[`arcane-fire-raid`](arcane-fire-raid.md)** | ours: derived (simulator preset) | 32/16/3 | 578 | -0.2% | 826 | +0.0% | 3 s |
-| 3 | *Arcane Fire* | community simulator | - | 578 | -0.2% | 826 | +0.0% | 3 s |
-| 4 | [`arcane-blast-raid`](arcane-blast-raid.md) | ours: hand draft | 31/13/7 | 557 | -3.8% | 693 | -16.1% | 4 s |
+| 1 | [`arcane-open-raid`](arcane-open-raid.md) | ours: derived (open search) | 31/17/3 | 579 | +0.0% | 824 | -0.6% | 4 s |
+| 2 | **[`arcane-fire-raid`](arcane-fire-raid.md)** | ours: derived (simulator preset) | 32/16/3 | 578 | -0.1% | 829 | +0.0% | 3 s |
+| 3 | *Arcane Fire* | community simulator | - | 578 | -0.1% | 829 | +0.0% | 3 s |
+| 4 | [`arcane-blast-raid`](arcane-blast-raid.md) | ours: hand draft | 31/13/7 | 557 | -3.8% | 693 | -16.5% | 4 s |
 
 ## Rotation (community simulator, training dummy)
 

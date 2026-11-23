@@ -64,19 +64,19 @@ Allocation adopted on 2026-10-02 from `opt-mm-raid-raid-dps`, the best build in 
 
 ## Rank among our builds and the community simulator's
 
-**2 of 9** for `mm-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 9** for `mm-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`opt-mm-raid-raid-dps`](opt-mm-raid-raid-dps.md) | ours: optimizer | 31/16/4 | 495 | +0.0% | 866 | -11.8% | 63 s |
-| 2 | **[`bm-mm-raid`](bm-mm-raid.md)** | ours: hand draft | 22/29/0 | 489 | -1.4% | 905 | -7.8% | 58 s |
-| 3 | *BM* | community simulator | - | 482 | -2.6% | 939 | -4.3% | 86 s |
-| 4 | [`bm-mm-full-buffs-raid`](bm-mm-full-buffs-raid.md) | ours: hand draft | 21/30/0 | 480 | -3.1% | 873 | -11.1% | 64 s |
-| 5 | [`marksmanship-ml-raid`](marksmanship-ml-raid.md) | ours: derived (ML search) | 7/39/5 | 472 | -4.8% | 981 | +0.0% | 96 s |
-| 6 | *MM* | community simulator | - | 463 | -6.6% | 938 | -4.4% | 89 s |
-| 7 | *SV Weave* | community simulator | - | 418 | -15.6% | 796 | -18.9% | 77 s |
-| 8 | *SV* | community simulator | - | 418 | -15.7% | 813 | -17.1% | 83 s |
-| 9 | *SV Melee* | community simulator | - | 396 | -20.1% | 792 | -19.3% | 86 s |
+| 1 | **[`bm-mm-raid`](bm-mm-raid.md)** | ours: hand draft | 22/29/0 | 474 | +0.0% | 864 | -9.7% | 58 s |
+| 2 | [`opt-mm-raid-raid-dps`](opt-mm-raid-raid-dps.md) | ours: optimizer | 31/16/4 | 471 | -0.8% | 816 | -14.8% | 63 s |
+| 3 | [`bm-mm-full-buffs-raid`](bm-mm-full-buffs-raid.md) | ours: hand draft | 21/30/0 | 466 | -1.8% | 840 | -12.2% | 64 s |
+| 4 | [`marksmanship-ml-raid`](marksmanship-ml-raid.md) | ours: derived (ML search) | 7/39/5 | 462 | -2.6% | 957 | +0.0% | 97 s |
+| 5 | *BM* | community simulator | - | 458 | -3.4% | 880 | -8.0% | 86 s |
+| 6 | *MM* | community simulator | - | 454 | -4.3% | 917 | -4.2% | 89 s |
+| 7 | *SV* | community simulator | - | 409 | -13.7% | 793 | -17.1% | 83 s |
+| 8 | *SV Weave* | community simulator | - | 409 | -13.7% | 774 | -19.1% | 77 s |
+| 9 | *SV Melee* | community simulator | - | 393 | -17.2% | 774 | -19.1% | 86 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -113,7 +113,7 @@ Before the pull: at -22s: cast Hunter's Mark; at -20s: cast Aspect of the Hawk; 
 | 2 | if not Hunter's Mark is on the target: cast Hunter's Mark | 0.7 |
 | 3 | if not Serpent Sting is on the target: cast Serpent Sting | 2.9 |
 | 4 | if “Use Arcane Shot” and not “Use Summon Hawk”: cast Arcane Shot | 8.8 |
-| 5 | if “Use Aimed Shot”: cast Aimed Shot | 5.0 |
+| 5 | if “Use Aimed Shot”: cast Aimed Shot | 4.9 |
 | 6 | if unitDistance ≠ “Shoot spot” and not (Arcane Shot is in range and (“Windup close” or “Just shot”)): move to “Shoot spot” yd | as ready |
 | 7 | if unitDistance ≠ “Shoot spot”: wait inputDelay | as ready |
 
@@ -123,10 +123,10 @@ Damage by ability:
 
 | Ability | [`bm-mm-raid`](bm-mm-raid.md) |
 |---|---|
-| Auto Shot | 36% |
-| Arcane Shot | 20% |
-| Pet: Auto Attack | 15% |
+| Auto Shot | 37% |
+| Arcane Shot | 21% |
 | Serpent Sting | 13% |
+| Pet: Auto Attack | 12% |
 | Aimed Shot | 11% |
 | Pet: Claw | 6% |
 | Pet: Bite | 0% |

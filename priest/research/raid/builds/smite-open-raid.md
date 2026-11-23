@@ -62,13 +62,13 @@ The Smite (a Discipline/Holy hybrid) raid build the open talent search found on 
 
 ## Rank among our builds and the community simulator's
 
-**3 of 3** for `smite-dps` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**3 of 3** for `smite-dps` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`smite-discipline-raid`](smite-discipline-raid.md) | ours: hand draft | 31/17/3 | 354 | +0.0% | 574 | -2.3% | 49 s |
-| 2 | *Smite* | community simulator | - | 354 | +0.0% | 574 | -2.3% | 49 s |
-| 3 | **[`smite-open-raid`](smite-open-raid.md)** | ours: derived (open search) | 17/17/17 | 344 | -2.8% | 588 | +0.0% | 37 s |
+| 1 | [`smite-discipline-raid`](smite-discipline-raid.md) | ours: hand draft | 31/17/3 | 352 | +0.0% | 567 | -3.0% | 49 s |
+| 2 | *Smite* | community simulator | - | 352 | +0.0% | 567 | -3.0% | 49 s |
+| 3 | **[`smite-open-raid`](smite-open-raid.md)** | ours: derived (open search) | 17/17/17 | 344 | -2.2% | 584 | +0.0% | 37 s |
 
 ## Rotation (community simulator, training dummy)
 

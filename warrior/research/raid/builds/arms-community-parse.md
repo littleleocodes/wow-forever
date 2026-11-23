@@ -50,14 +50,14 @@ Arms for a full raid: talentsforever.com's #2 most popular Arms build (37/14/0, 
 
 ## Rank among our builds and the community simulator's
 
-**4 of 4** for `arms-battle-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**4 of 4** for `arms-battle-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *Arms* | community simulator | - | 406 | +0.0% | 878 | +0.0% | 0 s |
-| 2 | [`arms-battle-raid`](arms-battle-raid.md) | ours: hand draft | 32/19/0 | 403 | -0.7% | 874 | -0.4% | 0 s |
-| 3 | [`arms-ml-raid`](arms-ml-raid.md) | ours: derived (ML search) | 33/13/5 | 398 | -1.9% | 867 | -1.2% | 0 s |
-| 4 | **[`arms-community-parse`](arms-community-parse.md)** | ours: derived (simulator search) | 37/14/0 | 395 | -2.7% | 863 | -1.6% | 0 s |
+| 1 | *Arms* | community simulator | - | 404 | +0.0% | 871 | +0.0% | 0 s |
+| 2 | [`arms-battle-raid`](arms-battle-raid.md) | ours: hand draft | 32/19/0 | 401 | -0.7% | 869 | -0.2% | 0 s |
+| 3 | [`arms-ml-raid`](arms-ml-raid.md) | ours: derived (ML search) | 33/13/5 | 396 | -1.9% | 861 | -1.1% | 0 s |
+| 4 | **[`arms-community-parse`](arms-community-parse.md)** | ours: derived (simulator search) | 37/14/0 | 393 | -2.7% | 858 | -1.4% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -125,7 +125,7 @@ Damage by ability:
 
 | Ability | [`arms-community-parse`](arms-community-parse.md) |
 |---|---|
-| Auto Attack | 35% |
+| Auto Attack | 36% |
 | Overpower | 15% |
 | Execute | 14% |
 | Slam | 9% |

@@ -60,12 +60,12 @@ The official wowsims/forever simulator's own Holy Shock paladin build (23/0/28),
 
 ## Rank among our builds and the community simulator's
 
-**1 of 2** for `shockadin-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 2** for `shockadin-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`shockadin-holy-shock-raid`](shockadin-holy-shock-raid.md)** | ours: derived (simulator preset) | 23/0/28 | 479 | +0.0% | 808 | +0.0% | 48 s |
-| 2 | [`shockadin-open-raid`](shockadin-open-raid.md) | ours: derived (open search) | 23/0/28 | 479 | -0.1% | 803 | -0.6% | 48 s |
+| 1 | **[`shockadin-holy-shock-raid`](shockadin-holy-shock-raid.md)** | ours: derived (simulator preset) | 23/0/28 | 487 | +0.0% | 819 | +0.0% | 48 s |
+| 2 | [`shockadin-open-raid`](shockadin-open-raid.md) | ours: derived (open search) | 23/0/28 | 486 | -0.1% | 814 | -0.6% | 48 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -95,12 +95,12 @@ Damage by ability:
 
 | Ability | [`shockadin-holy-shock-raid`](shockadin-holy-shock-raid.md) |
 |---|---|
-| Auto Attack | 20% |
+| Auto Attack | 19% |
 | Seal of Righteousness | 18% |
-| Judgement of Righteousness | 16% |
+| Judgement of Righteousness | 17% |
 | Consecration | 14% |
-| Holy Strike | 14% |
 | Holy Shock | 13% |
+| Holy Strike | 13% |
 | Hammer of Wrath | 3% |
 | Demonic Rune | 2% |
 

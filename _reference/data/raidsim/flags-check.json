@@ -1,5 +1,5 @@
 {
- "date": "2026-11-20",
+ "date": "2026-11-23",
  "classes": {
   "mage": {
    "frost-raid": {
@@ -568,57 +568,7 @@
     ]
    },
    "subtlety-raid": {
-    "raidsim/apls/rogue/subtlety-raid-raid.apl.json": [
-     {
-      "part": "priorityList",
-      "index": 6,
-      "id": 20572,
-      "tag": 0,
-      "name": "Blood Fury",
-      "verdict": "unknown"
-     },
-     {
-      "part": "priorityList",
-      "index": 7,
-      "id": 20572,
-      "tag": 0,
-      "name": "Blood Fury",
-      "verdict": "unknown"
-     },
-     {
-      "part": "priorityList",
-      "index": 12,
-      "id": 20572,
-      "tag": 0,
-      "name": "Blood Fury",
-      "verdict": "unknown"
-     },
-     {
-      "part": "priorityList",
-      "index": 13,
-      "id": 1259799,
-      "tag": 0,
-      "name": "Elune's Light",
-      "verdict": "unknown"
-     },
-     {
-      "part": "priorityList",
-      "index": 14,
-      "id": 1259799,
-      "tag": 0,
-      "name": "Elune's Light",
-      "verdict": "unknown"
-     },
-     {
-      "part": "priorityList",
-      "index": 15,
-      "id": 1259812,
-      "tag": 0,
-      "name": "Eureka!",
-      "verdict": "unknown"
-     }
-    ],
-    "raidsim/apls/rogue/sim-presets/default.apl.json": [
+    "raidsim/apls/rogue/upstream/default.apl.json": [
      {
       "part": "priorityList",
       "index": 6,
@@ -783,7 +733,7 @@
     "raidsim/apls/druid/balance-dps.apl.json": []
    },
    "feral-cat-dps": {
-    "raidsim/apls/druid/feral-cat-dps-raid.apl.json": [
+    "raidsim/apls/druid/upstream/adaptive.apl.json": [
      {
       "part": "priorityList",
       "index": 11,
@@ -792,31 +742,13 @@
       "name": "Elune's Light",
       "verdict": "unknown"
      }
-    ],
-    "raidsim/apls/druid/feral-cat-dps.apl.json": [
-     {
-      "part": "priorityList",
-      "index": 1,
-      "id": 13494,
-      "tag": 0,
-      "name": null,
-      "verdict": "unknown"
-     },
-     {
-      "part": "priorityList",
-      "index": 10,
-      "id": 23724,
-      "tag": 0,
-      "name": null,
-      "verdict": "unknown"
-     }
     ]
    },
    "feral-bear-tank": {
-    "raidsim/apls/druid/upstream/feralbear-adaptive.apl.json": [
+    "raidsim/apls/druid/feral-bear-tank-raid.apl.json": [
      {
       "part": "priorityList",
-      "index": 5,
+      "index": 4,
       "id": 1259799,
       "tag": 0,
       "name": "Elune's Light",

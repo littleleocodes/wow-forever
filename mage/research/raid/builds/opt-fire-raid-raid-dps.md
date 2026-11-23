@@ -62,21 +62,21 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `fire-rai
 
 ## Rank among our builds and the community simulator's
 
-**6 of 11** for `fire-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**6 of 11** for `fire-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`fire-open-raid`](fire-open-raid.md) | ours: derived (open search) | 17/31/3 | 577 | +0.0% | 869 | +0.0% | 3 s |
-| 2 | *Fire Skyborne GT 180* | community simulator | - | 575 | -0.4% | 859 | -1.1% | 2 s |
-| 3 | *Fire* | community simulator | - | 575 | -0.4% | 868 | -0.2% | 4 s |
-| 4 | *Fire Skyborne LT 180* | community simulator | - | 571 | -1.1% | 859 | -1.2% | 3 s |
-| 5 | [`fire-raid`](fire-raid.md) | ours: hand draft | 16/32/3 | 569 | -1.4% | 838 | -3.6% | 4 s |
-| 6 | **[`opt-fire-raid-raid-dps`](opt-fire-raid-raid-dps.md)** | ours: optimizer | 18/31/2 | 564 | -2.2% | 827 | -4.8% | 1 s |
-| 7 | *FFB* | community simulator | - | 478 | -17.3% | 626 | -27.9% | 30 s |
-| 8 | *Arcane Fire* | community simulator | - | 406 | -29.7% | 595 | -31.5% | 1 s |
-| 9 | *Arcane* | community simulator | - | 360 | -37.7% | 430 | -50.5% | 1 s |
-| 10 | *Frost Incin* | community simulator | - | 314 | -45.7% | 363 | -58.3% | 0 s |
-| 11 | *Frost Med* | community simulator | - | 302 | -47.6% | 383 | -55.9% | 1 s |
+| 1 | [`fire-open-raid`](fire-open-raid.md) | ours: derived (open search) | 17/31/3 | 579 | +0.0% | 870 | +0.0% | 3 s |
+| 2 | *Fire* | community simulator | - | 578 | -0.2% | 869 | -0.2% | 4 s |
+| 3 | *Fire Skyborne GT 180* | community simulator | - | 576 | -0.4% | 862 | -1.0% | 2 s |
+| 4 | *Fire Skyborne LT 180* | community simulator | - | 574 | -0.9% | 861 | -1.1% | 3 s |
+| 5 | [`fire-raid`](fire-raid.md) | ours: hand draft | 16/32/3 | 571 | -1.3% | 840 | -3.6% | 4 s |
+| 6 | **[`opt-fire-raid-raid-dps`](opt-fire-raid-raid-dps.md)** | ours: optimizer | 18/31/2 | 566 | -2.3% | 828 | -4.9% | 1 s |
+| 7 | *FFB* | community simulator | - | 478 | -17.4% | 626 | -28.1% | 30 s |
+| 8 | *Arcane Fire* | community simulator | - | 406 | -29.9% | 597 | -31.4% | 1 s |
+| 9 | *Arcane* | community simulator | - | 360 | -37.9% | 430 | -50.6% | 1 s |
+| 10 | *Frost Incin* | community simulator | - | 314 | -45.9% | 363 | -58.3% | 0 s |
+| 11 | *Frost Med* | community simulator | - | 302 | -47.8% | 383 | -56.0% | 1 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -135,7 +135,7 @@ Before the pull: at -2s: if Ice Barrier is known: cast Ice Barrier.
 | 2 | if mana % ≤ 60% and mana % ≥ 25%: cast Mana Ruby | as ready |
 | 3 | use every other cooldown when ready | as ready |
 | 4 | if mana % < 10% and time left in the fight > 25s: cast Evocation | 0.3 |
-| 5 | if stacks of Heating Up on you = 3: cast Pyroblast | 5.1 |
+| 5 | if stacks of Heating Up on you = 3: cast Pyroblast | 5.2 |
 | 6 | cast Fire Blast | 6.0 |
 | 7 | if Missile Barrage is up: cast Arcane Missiles | 0.8 |
 | 8 | if time left in the fight ≥ 3s: cast Fireball | 5.8 |

@@ -70,17 +70,18 @@ Allocation adopted on 2026-09-28 from the community simulator's own preset 'Impr
 
 ## Rank among our builds and the community simulator's
 
-**6 of 7** for `combat-swords-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**7 of 8** for `combat-swords-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *Subtlety Hemo* | community simulator | - | 478 | +0.0% | 818 | +0.0% | 0 s |
-| 2 | *Combat Venom* | community simulator | - | 413 | -13.6% | 799 | -2.3% | 0 s |
-| 3 | *Combat SS* | community simulator | - | 375 | -21.4% | 768 | -6.1% | 0 s |
-| 4 | *Combat BS* | community simulator | - | 364 | -23.9% | 743 | -9.1% | 0 s |
-| 5 | [`opt-combat-swords-raid-raid-dps`](opt-combat-swords-raid-raid-dps.md) | ours: optimizer | 21/30/0 | 353 | -26.1% | 713 | -12.8% | 0 s |
-| 6 | **[`combat-swords-raid`](combat-swords-raid.md)** | ours: hand draft | 21/30/0 | 339 | -29.1% | 694 | -15.1% | 0 s |
-| 7 | *Asn Muti* | community simulator | - | 146 | -69.4% | 296 | -63.8% | 0 s |
+| 1 | *Subtlety Hemo* | community simulator | - | 486 | +0.0% | 823 | +0.0% | 0 s |
+| 2 | *Hemo Seal Fate* | community simulator | - | 456 | -6.2% | 808 | -1.8% | 0 s |
+| 3 | *Combat Venom* | community simulator | - | 422 | -13.2% | 810 | -1.5% | 0 s |
+| 4 | *Combat SS* | community simulator | - | 387 | -20.4% | 781 | -5.0% | 0 s |
+| 5 | *Combat BS* | community simulator | - | 379 | -22.0% | 766 | -7.0% | 0 s |
+| 6 | [`opt-combat-swords-raid-raid-dps`](opt-combat-swords-raid-raid-dps.md) | ours: optimizer | 21/30/0 | 362 | -25.5% | 724 | -12.0% | 0 s |
+| 7 | **[`combat-swords-raid`](combat-swords-raid.md)** | ours: hand draft | 21/30/0 | 348 | -28.4% | 706 | -14.2% | 0 s |
+| 8 | *Asn Muti* | community simulator | - | 146 | -69.9% | 294 | -64.2% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -113,7 +114,7 @@ Before the pull: at -3: cast Blade Flurry; at -2s: cast Premeditation; at -1s: i
 | 8 | if (energy ≤ 15 and not Death Mark is taken or Eureka! is known and energy ≤ 25 and energy ≤ 25 or energy ≤ 25 and Death Mark is on the target) and (combo points < 3 or “Expose - Low Duration” or Eureka! is up): cast Thistle Tea | as ready |
 | 9 | if “At or Below SnD Clipping Threshold” and “Above SnD Point Threshold” and not “Fight About to End” and not “Expose - Prevent Other Finishers”: cast Slice and Dice | 3.3 |
 | 10 | if combo points = 5 and not “SnD Fall Imminent” and energy ≥ current cost and not “Expose - Prevent Other Finishers” and not Elune's Light is up: cast Cold Blood | 0.3 |
-| 11 | if (combo points ≥ 5 or combo points = 4 and Mutilate is known or combo points ≥ 4 and time left on Slice and Dice ≤ 6s and not “SnD Fall Imminent” or combo points ≥ 3 and “Fight About to End”) and not “Expose - Prevent Other Finishers” and not Death Mark is taken: cast Eviscerate | 3.2 |
+| 11 | if (combo points ≥ 5 or combo points = 4 and Mutilate is known or combo points ≥ 4 and time left on Slice and Dice ≤ 6s and not “SnD Fall Imminent” or combo points ≥ 3 and “Fight About to End”) and not “Expose - Prevent Other Finishers” and not Death Mark is taken: cast Eviscerate | 3.3 |
 | 12 | if not Mutilate is known and not Hemorrhage is known and not “Use Backstab” and “Current Points less than 5” and (not “SnD Fall Imminent” or energy > (current cost + current cost) and not “SnD Fall Imminent” or not “Above SnD Point Threshold” or “In Danger of Energy Capping” or “Expose - Low Duration”) and “Gnome Eureka - Active or Not Ready”: cast Sinister Strike | 16.4 |
 
 Lines of the simulator's rotation these builds never cast: cast Expose Armor, cast Ambush, cast Vanish, cast Hemorrhage, cast Backstab (a switch this rotation keeps off); cast Preparation (needs the Preparation talent); cast Blood Fury, cast Elune's Light, cast Eureka!, cast Rupture (its condition never held in these fights); cast Adrenaline Rush, strict sequence: cast Blood Fury; cast Adrenaline Rush, strict sequence: cast Elune's Light; cast Adrenaline Rush (needs the Adrenaline Rush talent); cast Premeditation (needs the Premeditation talent); cast Death Mark (needs the Death Mark talent); cast Ghostly Strike (needs the Ghostly Strike talent); cast Mutilate (needs the Mutilate talent); cast Hemorrhage (needs the Hemorrhage talent).
@@ -122,14 +123,14 @@ Damage by ability:
 
 | Ability | [`combat-swords-raid`](combat-swords-raid.md) |
 |---|---|
-| Auto Attack | 46% |
+| Auto Attack | 45% |
 | Sinister Strike | 22% |
 | Eviscerate | 15% |
-| spell 25349 | 7% |
-| spell 11337 | 6% |
-| Goblin Sapper Charge | 2% |
+| spell 25349 | 8% |
+| spell 11337 | 5% |
 | Shank | 2% |
-| Garrote | 2% |
+| Goblin Sapper Charge | 2% |
+| Garrote | 1% |
 
 ## Notes
 

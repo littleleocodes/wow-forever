@@ -4,41 +4,41 @@ Every spec of every class, by the build its raid page recommends. Tiers by how f
 
 ## Damage
 
-DPS in a full raid: a 3-minute fight against a raid boss with every raid buff and debuff up, phase-1 gear from one item pool for every spec, racials off. The community's combat simulator (the official wowsims/forever simulator at 2e6e77d (client 1.60.1.70938)) with this project's patches and tuned rotations: a model of the beta, not a measurement in the game. Patches that move whole classes (from Forever's client and community numbers, `_reference/data/raidsim/patches/README.md`): hunter pets scale with the hunter's gear (a Beast Mastery build +8.5%), warlock demons with the warlock's (+3.6-4.2%), pets hit with a 2.0 s base (+3.0-3.9% for hunters with a pet); the boss is an Elemental, which hunters' Improved Tracking counts (+5%). Pet scaling is the largest difference from MythicSim's tier list (its engine gives pets nothing from the hunter; [our comparison](_reference/mythicsim-comparison.md)), which also ranks in dungeon gear without trinkets.
+DPS in a full raid: a 3-minute fight against a raid boss with every raid buff and debuff up, phase-1 gear from one item pool for every spec, racials off. The community's combat simulator (the official wowsims/forever simulator at 57df2a7 (client 1.60.1.71037)) with this project's patches and tuned rotations: a model of the beta, not a measurement in the game. Patches that move whole classes (from Forever's client and community numbers, `_reference/data/raidsim/patches/README.md`): hunter pets scale with the hunter's gear (a Beast Mastery build +8.5%), warlock demons with the warlock's (+3.6-4.2%), pets hit with a 2.0 s base (+3.0-3.9% for hunters with a pet); the boss is an Elemental, which hunters' Improved Tracking counts (+5%). Pet scaling is the largest difference from MythicSim's tier list (its engine gives pets nothing from the hunter; [our comparison](_reference/mythicsim-comparison.md)), which also ranks in dungeon gear without trinkets.
 
 | Tier | Spec | Build | Full raid DPS | Behind the best |
 |---|---|---|---|---|
-| **S** | [Hunter: Marksmanship](hunter/raid/marksmanship.md) | 5/41/5 | 996 | best |
-| **S** | [Warrior: Fury](warrior/raid/fury.md) | 17/32/2 | 987 | 0.9% |
-| **A** | [Hunter: Beast Mastery](hunter/raid/beast-mastery.md) | 31/20/0 | 946 | 5.0% |
-| **A** | [Hunter: Beast-Marks](hunter/raid/beast-marks.md) | 27/22/2 | 942 | 5.4% |
-| **A** | [Warlock: Affliction](warlock/raid/affliction.md) | 35/11/5 | 941 | 5.6% |
-| **A** | [Druid: Feral Combat](druid/raid/feral-combat.md) | 9/32/10 | 935 | 6.1% |
-| **A** | [Hunter: Survival](hunter/raid/survival.md) | 16/4/31 | 915 | 8.1% |
-| **A** | [Warlock: Demonology](warlock/raid/demonology.md) | 2/31/18 | 909 | 8.7% |
-| **B** | [Warlock: Destruction](warlock/raid/destruction.md) | 18/0/33 | 882 | 11.5% |
-| **B** | [Warrior: Arms](warrior/raid/arms.md) | 32/19/0 | 874 | 12.3% |
-| **B** | [Mage: Fire](mage/raid/fire.md) | 17/31/3 | 869 | 12.7% |
-| **B** | [Hunter: Beast-Survival](hunter/raid/beast-survival.md) | 16/11/24 | 864 | 13.3% |
-| **B** | [Rogue: Assassination](rogue/raid/assassination.md) | 31/19/1 | 844 | 15.2% |
-| **B** | [Mage: Arcane](mage/raid/arcane.md) | 32/16/3 | 826 | 17.1% |
-| **B** | [Rogue: Assassination-Subtlety](rogue/raid/hybrid-assassination-subtlety.md) | 27/2/22 | 823 | 17.3% |
-| **B** | [Warlock: Shadow Bolt hybrid](warlock/raid/shadow-bolt-hybrid.md) | 30/0/21 | 822 | 17.5% |
-| **B** | [Rogue: Subtlety](rogue/raid/subtlety.md) | 12/8/31 | 820 | 17.6% |
-| **B** | [Paladin: Shockadin](paladin/raid/shockadin.md) | 23/0/28 | 808 | 18.8% |
-| **B** | [Rogue: Daggers (split)](rogue/raid/daggers-split.md) | 29/22/0 | 803 | 19.3% |
-| **C** | [Mage: Frost](mage/raid/frost.md) | 18/0/33 | 796 | 20.0% |
-| **C** | [Rogue: Combat](rogue/raid/combat.md) | 21/30/0 | 791 | 20.6% |
-| **C** | [Mage: Frostfire](mage/raid/frostfire.md) | 0/29/22 | 781 | 21.6% |
-| **C** | [Priest: Shadow](priest/raid/shadow.md) | 16/0/35 | 774 | 22.3% |
-| **C** | [Paladin: Retribution](paladin/raid/retribution.md) | 14/6/31 | 768 | 22.9% |
-| **C** | [Shaman: Elemental](shaman/raid/elemental.md) | 29/22/0 | 741 | 25.6% |
-| **C** | [Shaman: Enhancement](shaman/raid/enhancement.md) | 18/31/2 | 729 | 26.8% |
-| **C** | [Shaman: Elemental-Enhancement](shaman/raid/elemental-enhancement.md) | 17/29/5 | 719 | 27.8% |
-| **C** | [Mage: Arcane-Frost](mage/raid/arcane-frost.md) | 28/10/13 | 692 | 30.5% |
-| **C** | [Druid: Balance](druid/raid/balance.md) | 33/0/18 | 689 | 30.8% |
-| **C** | [Paladin: Prot-Ret](paladin/raid/prot-ret.md) | 10/12/29 | 655 | 34.3% |
-| **C** | [Priest: Smite](priest/raid/smite.md) | 17/17/17 | 588 | 41.0% |
+| **S** | [Hunter: Marksmanship](hunter/raid/marksmanship.md) | 5/41/5 | 994 | best |
+| **S** | [Warrior: Fury](warrior/raid/fury.md) | 17/32/2 | 979 | 1.5% |
+| **A** | [Warlock: Affliction](warlock/raid/affliction.md) | 35/11/5 | 941 | 5.4% |
+| **A** | [Druid: Feral Combat](druid/raid/feral-combat.md) | 9/32/10 | 933 | 6.2% |
+| **A** | [Warlock: Demonology](warlock/raid/demonology.md) | 2/31/18 | 908 | 8.6% |
+| **B** | [Hunter: Survival](hunter/raid/survival.md) | 16/4/31 | 887 | 10.8% |
+| **B** | [Hunter: Beast Mastery](hunter/raid/beast-mastery.md) | 31/20/0 | 886 | 10.9% |
+| **B** | [Hunter: Beast-Marks](hunter/raid/beast-marks.md) | 27/22/2 | 886 | 10.9% |
+| **B** | [Warlock: Destruction](warlock/raid/destruction.md) | 18/0/33 | 881 | 11.4% |
+| **B** | [Mage: Fire](mage/raid/fire.md) | 17/31/3 | 870 | 12.5% |
+| **B** | [Warrior: Arms](warrior/raid/arms.md) | 32/19/0 | 869 | 12.6% |
+| **B** | [Hunter: Beast-Survival](hunter/raid/beast-survival.md) | 16/11/24 | 867 | 12.8% |
+| **B** | [Mage: Arcane](mage/raid/arcane.md) | 32/16/3 | 829 | 16.6% |
+| **B** | [Rogue: Assassination-Subtlety](rogue/raid/hybrid-assassination-subtlety.md) | 27/2/22 | 828 | 16.7% |
+| **B** | [Rogue: Subtlety](rogue/raid/subtlety.md) | 12/8/31 | 826 | 16.9% |
+| **B** | [Warlock: Shadow Bolt hybrid](warlock/raid/shadow-bolt-hybrid.md) | 30/0/21 | 821 | 17.4% |
+| **B** | [Rogue: Assassination](rogue/raid/assassination.md) | 31/19/1 | 820 | 17.5% |
+| **B** | [Paladin: Shockadin](paladin/raid/shockadin.md) | 23/0/28 | 819 | 17.7% |
+| **B** | [Rogue: Daggers (split)](rogue/raid/daggers-split.md) | 29/22/0 | 808 | 18.8% |
+| **B** | [Rogue: Combat](rogue/raid/combat.md) | 21/30/0 | 798 | 19.8% |
+| **C** | [Mage: Frost](mage/raid/frost.md) | 18/0/33 | 790 | 20.5% |
+| **C** | [Mage: Frostfire](mage/raid/frostfire.md) | 0/29/22 | 782 | 21.4% |
+| **C** | [Priest: Shadow](priest/raid/shadow.md) | 17/3/31 | 770 | 22.5% |
+| **C** | [Paladin: Retribution](paladin/raid/retribution.md) | 14/6/31 | 769 | 22.6% |
+| **C** | [Shaman: Elemental](shaman/raid/elemental.md) | 31/11/9 | 741 | 25.5% |
+| **C** | [Shaman: Enhancement](shaman/raid/enhancement.md) | 18/31/2 | 730 | 26.5% |
+| **C** | [Shaman: Elemental-Enhancement](shaman/raid/elemental-enhancement.md) | 17/29/5 | 719 | 27.7% |
+| **C** | [Mage: Arcane-Frost](mage/raid/arcane-frost.md) | 28/10/13 | 692 | 30.4% |
+| **C** | [Druid: Balance](druid/raid/balance.md) | 33/0/18 | 689 | 30.7% |
+| **C** | [Paladin: Prot-Ret](paladin/raid/prot-ret.md) | 10/12/29 | 654 | 34.2% |
+| **C** | [Priest: Smite](priest/raid/smite.md) | 17/17/17 | 584 | 41.2% |
 
 ## Healing
 
@@ -58,9 +58,9 @@ Not tiered: each tank's tank value is measured against its own class's hand-made
 
 | Spec | Build | Threat per second | Damage taken per second | Tank value (own class's hand draft = 1.00) |
 |---|---|---|---|---|
-| [Druid: Feral Combat](druid/raid/feral-combat.md) | 9/32/10 | 2791 | 438 | 1.88 |
-| [Paladin: Protection](paladin/raid/protection.md) | 0/35/16 | 1110 | 302 | 1.02 |
-| [Warrior: Protection](warrior/raid/protection.md) | 17/3/31 | 1677 | 316 | 1.01 |
+| [Druid: Feral Combat](druid/raid/feral-combat.md) | 9/32/10 | 2797 | 434 | 1.88 |
+| [Paladin: Protection](paladin/raid/protection.md) | 0/35/16 | 1108 | 302 | 1.02 |
+| [Warrior: Protection](warrior/raid/protection.md) | 17/3/31 | 1621 | 316 | 1.01 |
 
 ## Race
 
@@ -70,22 +70,22 @@ The tiers above run with racials off. With them on, the race matters by this muc
 |---|---|---|
 | [Hunter: Marksmanship](hunter/raid/marksmanship.md) | Skyborne (Windshaper) | 7.1% (Dwarf) |
 | [Warrior: Fury](warrior/raid/fury.md) | Skyborne (Windshaper) | 6.7% (Dwarf) |
-| [Hunter: Beast Mastery](hunter/raid/beast-mastery.md) | Skyborne (Windshaper) | 4.9% (Dwarf) |
-| [Hunter: Beast-Marks](hunter/raid/beast-marks.md) | Skyborne (Windshaper) | 4.9% (Dwarf) |
 | [Druid: Feral Combat](druid/raid/feral-combat.md) | Skyborne (Windshaper) | 5.0% (Night Elf) |
 | [Warlock: Demonology](warlock/raid/demonology.md) | Human | 1.8% (Troll) |
-| [Warrior: Arms](warrior/raid/arms.md) | Skyborne (Windshaper) | 6.1% (Gnome) |
+| [Hunter: Beast Mastery](hunter/raid/beast-mastery.md) | Skyborne (Windshaper) | 4.9% (Dwarf) |
+| [Hunter: Beast-Marks](hunter/raid/beast-marks.md) | Skyborne (Windshaper) | 4.9% (Dwarf) |
 | [Mage: Fire](mage/raid/fire.md) | Skyborne (High Order) | 6.8% (Troll) |
+| [Warrior: Arms](warrior/raid/arms.md) | Skyborne (Windshaper) | 6.1% (Gnome) |
 | [Hunter: Beast-Survival](hunter/raid/beast-survival.md) | Skyborne (Windshaper) | 6.6% (Dwarf) |
-| [Rogue: Assassination](rogue/raid/assassination.md) | Skyborne (Windshaper) | 6.3% (Dwarf) |
 | [Mage: Arcane](mage/raid/arcane.md) | Skyborne (High Order) | 5.6% (Troll) |
 | [Rogue: Assassination-Subtlety](rogue/raid/hybrid-assassination-subtlety.md) | Skyborne (Windshaper) | 6.4% (Dwarf) |
-| [Warlock: Shadow Bolt hybrid](warlock/raid/shadow-bolt-hybrid.md) | Human | 2.0% (Troll) |
 | [Rogue: Subtlety](rogue/raid/subtlety.md) | Skyborne (Windshaper) | 6.4% (Dwarf) |
+| [Warlock: Shadow Bolt hybrid](warlock/raid/shadow-bolt-hybrid.md) | Human | 2.0% (Troll) |
+| [Rogue: Assassination](rogue/raid/assassination.md) | Skyborne (Windshaper) | 6.3% (Dwarf) |
 | [Paladin: Shockadin](paladin/raid/shockadin.md) | Human | 0.6% (Dwarf) |
 | [Rogue: Daggers (split)](rogue/raid/daggers-split.md) | Skyborne (Windshaper) | 6.4% (Dwarf) |
-| [Mage: Frost](mage/raid/frost.md) | Skyborne (High Order) | 7.1% (Troll) |
 | [Rogue: Combat](rogue/raid/combat.md) | Skyborne (Windshaper) | 6.4% (Dwarf) |
+| [Mage: Frost](mage/raid/frost.md) | Skyborne (High Order) | 7.1% (Troll) |
 | [Mage: Frostfire](mage/raid/frostfire.md) | Skyborne (High Order) | 4.8% (Troll) |
 | [Priest: Shadow](priest/raid/shadow.md) | Human | 1.7% (Dwarf) |
 | [Paladin: Retribution](paladin/raid/retribution.md) | Human | 0.7% (Undead) |
@@ -143,5 +143,5 @@ The trinket pair in each spec's own gear sets (damage specs and tanks: raced in 
 | [Warrior: Protection](warrior/raid/protection.md) (tank) | [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557), [Defender's Grip Stabilizer](https://www.wowhead.com/forever/item=272440) | [Arena Grand Master](https://www.wowhead.com/forever/item=19024), [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557) |
 
 ---
-*Generated by `_reference/data/render_tier_list.py` on 2026-11-23 from the pages' own picks and numbers (talent and spell data: client build 1.60.1.70753; raid numbers: wowsims/forever at 2e6e77d (client 70938)). Simulations, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/render_tier_list.py` on 2026-11-23 from the pages' own picks and numbers (talent and spell data: client build 1.60.1.70753; raid numbers: wowsims/forever at 57df2a7 (client 71037)). Simulations, not in-game measurements. Do not hand-edit.*
 

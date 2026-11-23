@@ -76,14 +76,14 @@ Subtlety to Hemorrhage and the Forever talents Quietus (+10% on targets under 35
 
 ## Rank among our builds and the community simulator's
 
-**4 of 4** for `subtlety-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**4 of 4** for `subtlety-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`subtlety-ml-raid`](subtlety-ml-raid.md) | ours: derived (ML search) | 12/8/31 | 480 | +0.0% | 820 | -0.4% | 0 s |
-| 2 | *Subtlety Hemo* | community simulator | - | 480 | +0.0% | 820 | -0.4% | 0 s |
-| 3 | [`hybrid-assassination-subtlety-open-raid`](hybrid-assassination-subtlety-open-raid.md) | ours: derived (open search) | 27/2/22 | 465 | -3.2% | 823 | +0.0% | 0 s |
-| 4 | **[`subtlety-hemo-raid`](subtlety-hemo-raid.md)** | ours: hand draft | 21/0/30 | 369 | -23.1% | 668 | -18.9% | 0 s |
+| 1 | [`subtlety-ml-raid`](subtlety-ml-raid.md) | ours: derived (ML search) | 12/8/31 | 488 | +0.0% | 826 | -0.2% | 0 s |
+| 2 | *Subtlety Hemo* | community simulator | - | 488 | +0.0% | 826 | -0.2% | 0 s |
+| 3 | [`hybrid-assassination-subtlety-open-raid`](hybrid-assassination-subtlety-open-raid.md) | ours: derived (open search) | 27/2/22 | 469 | -3.8% | 828 | +0.0% | 0 s |
+| 4 | **[`subtlety-hemo-raid`](subtlety-hemo-raid.md)** | ours: hand draft | 21/0/30 | 376 | -22.9% | 673 | -18.7% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -116,12 +116,12 @@ Damage by ability:
 
 | Ability | [`subtlety-hemo-raid`](subtlety-hemo-raid.md) |
 |---|---|
-| Auto Attack | 33% |
+| Auto Attack | 32% |
 | Rupture | 17% |
-| Garrote | 17% |
+| Garrote | 16% |
 | Hemorrhage | 10% |
-| spell 25349 | 7% |
-| spell 11337 | 7% |
+| spell 25349 | 8% |
+| spell 11337 | 6% |
 | Eviscerate | 3% |
 | Ghostly Strike | 3% |
 | Goblin Sapper Charge | 2% |

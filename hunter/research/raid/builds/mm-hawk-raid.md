@@ -66,14 +66,14 @@ Our Marksmanship raid draft's tree split with Summon Hawk, a Forever Beast Maste
 
 ## Rank among our builds and the community simulator's
 
-**2 of 4** for `bm-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 4** for `bm-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *BM* | community simulator | - | 491 | +0.0% | 940 | -0.6% | 82 s |
-| 2 | **[`mm-hawk-raid`](mm-hawk-raid.md)** | ours: hand draft | 22/29/0 | 482 | -1.8% | 905 | -4.3% | 64 s |
-| 3 | [`beast-mastery-ml-raid`](beast-mastery-ml-raid.md) | ours: derived (ML search) | 31/20/0 | 480 | -2.2% | 946 | +0.0% | 82 s |
-| 4 | [`beast-marks-ml-raid`](beast-marks-ml-raid.md) | ours: derived (ML search) | 27/22/2 | 477 | -2.8% | 942 | -0.4% | 73 s |
+| 1 | **[`mm-hawk-raid`](mm-hawk-raid.md)** | ours: hand draft | 22/29/0 | 463 | +0.0% | 864 | -2.5% | 64 s |
+| 2 | *BM* | community simulator | - | 461 | -0.4% | 880 | -0.7% | 82 s |
+| 3 | [`beast-mastery-ml-raid`](beast-mastery-ml-raid.md) | ours: derived (ML search) | 31/20/0 | 450 | -2.7% | 886 | +0.0% | 82 s |
+| 4 | [`beast-marks-ml-raid`](beast-marks-ml-raid.md) | ours: derived (ML search) | 27/22/2 | 450 | -2.8% | 886 | -0.0% | 74 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -99,12 +99,12 @@ Damage by ability:
 
 | Ability | [`mm-hawk-raid`](mm-hawk-raid.md) |
 |---|---|
-| Auto Shot | 36% |
-| Pet: Auto Attack | 26% |
-| Serpent Sting | 12% |
+| Auto Shot | 38% |
+| Pet: Auto Attack | 23% |
+| Serpent Sting | 13% |
 | Aimed Shot | 11% |
 | Arcane Shot | 6% |
-| Pet: Claw | 5% |
+| Pet: Claw | 6% |
 | Summon Hawk | 3% |
 | Pet: Bite | 0% |
 

@@ -61,14 +61,14 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `prot-tan
 
 ## Rank among our builds and the community simulator's
 
-**4 of 4** for `prot-tank` by tank value in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**4 of 4** for `prot-tank` by tank value in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Tank value | vs best | Threat/s | Damage taken/s |
 |---|---|---|---|---|---|---|---|
-| 1 | [`protection-ml-tank`](protection-ml-tank.md) | ours: derived (ML search) | 0/35/16 | 1.017 | +0.0% | 1110 | 302 |
-| 2 | [`prot-tank`](prot-tank.md) | ours: hand draft | 0/33/18 | 1.000 | -1.7% | 1053 | 296 |
-| 3 | *Default* | community simulator | - | 0.991 | -2.5% | 1085 | 310 |
-| 4 | **[`opt-prot-tank-raid-tank`](opt-prot-tank-raid-tank.md)** | ours: optimizer | 1/34/16 | 0.977 | -4.0% | 1001 | 295 |
+| 1 | [`protection-ml-tank`](protection-ml-tank.md) | ours: derived (ML search) | 0/35/16 | 1.017 | +0.0% | 1108 | 302 |
+| 2 | [`prot-tank`](prot-tank.md) | ours: hand draft | 0/33/18 | 1.000 | -1.6% | 1052 | 296 |
+| 3 | *Default* | community simulator | - | 0.990 | -2.6% | 1082 | 310 |
+| 4 | **[`opt-prot-tank-raid-tank`](opt-prot-tank-raid-tank.md)** | ours: optimizer | 1/34/16 | 0.977 | -3.9% | 1000 | 295 |
 
 ## Rotation (community simulator, raid setting)
 
@@ -102,7 +102,7 @@ Damage by ability (threat for tanks):
 |---|---|
 | Holy Shield | 22% |
 | Holy Strike | 20% |
-| Auto Attack | 13% |
+| Auto Attack | 12% |
 | Judgement of Fury | 10% |
 | Seal of Fury | 9% |
 | Consecration | 8% |

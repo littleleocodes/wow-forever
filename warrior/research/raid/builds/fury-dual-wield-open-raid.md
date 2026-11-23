@@ -63,15 +63,17 @@ The Fury raid build the open talent search found on 2026-11-08: every legal 51-p
 
 ## Rank among our builds and the community simulator's
 
-**1 of 5** for `fury-dw-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 7** for `fury-dw-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`fury-dual-wield-open-raid`](fury-dual-wield-open-raid.md)** | ours: derived (open search) | 17/32/2 | 499 | +0.0% | 987 | +0.0% | 0 s |
-| 2 | *Fury* | community simulator | - | 497 | -0.4% | 984 | -0.2% | 0 s |
-| 3 | [`opt-fury-dw-raid-raid-dps`](opt-fury-dw-raid-raid-dps.md) | ours: optimizer | 17/34/0 | 496 | -0.6% | 960 | -2.8% | 0 s |
-| 4 | [`fury-dw-raid`](fury-dw-raid.md) | ours: hand draft | 13/36/2 | 470 | -5.8% | 914 | -7.4% | 0 s |
-| 5 | *Arms* | community simulator | - | 352 | -29.5% | 671 | -32.0% | 0 s |
+| 1 | **[`fury-dual-wield-open-raid`](fury-dual-wield-open-raid.md)** | ours: derived (open search) | 17/32/2 | 497 | +0.0% | 979 | +0.0% | 0 s |
+| 2 | [`opt-fury-dw-raid-raid-dps`](opt-fury-dw-raid-raid-dps.md) | ours: optimizer | 17/34/0 | 494 | -0.6% | 956 | -2.4% | 0 s |
+| 3 | *Fury* | community simulator | - | 494 | -0.6% | 978 | -0.1% | 0 s |
+| 4 | *Fury Dragonkin/Giant* | community simulator | - | 494 | -0.6% | 978 | -0.1% | 0 s |
+| 5 | [`fury-dw-raid`](fury-dw-raid.md) | ours: hand draft | 13/36/2 | 469 | -5.7% | 911 | -6.9% | 0 s |
+| 6 | *Fury 2H* | community simulator | - | 427 | -14.0% | 892 | -8.9% | 0 s |
+| 7 | *Arms* | community simulator | - | 352 | -29.3% | 672 | -31.3% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -149,7 +151,7 @@ Damage by ability:
 |---|---|
 | Auto Attack | 42% |
 | Execute | 24% |
-| Bloodthirst | 15% |
+| Bloodthirst | 16% |
 | Whirlwind | 13% |
 | Deep Wound | 6% |
 

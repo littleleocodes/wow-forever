@@ -533,7 +533,10 @@ LADDER = [
     ("physical", {"battle_shout": 1,   # 1 = rank 6, as the full raid (b90e2b9 made it a rank number: 1 trainer rank, 2 book rank, 3 book + T2)
                    "greater_blessing_of_might": True, "windfury_totem": True, "strength_of_earth_totem": True,
                   "leader_of_the_pack": True, "trueshot_aura": True}, {"hunters_mark": True, "gift_of_arthas": True}),
-    ("spell", {"arcane_brilliance": True, "moonkin_aura": True}, {"curse_of_elements": True, "judgement_of_the_crusader": True}),
+    # judgement_of_the_crusader 1: TristateEffectRegular since upstream's d09b43130 (2026-11-20: the tristate's improved state is a paladin
+    # wearing Libram of Fervor; "true" became Regular, results unchanged; FullDebuffs holds Regular), true on older pins (the bench takes
+    # a number for a bool or an enum field); true stopped the 57df2a7a5 races on 2026-11-23
+    ("spell", {"arcane_brilliance": True, "moonkin_aura": True}, {"curse_of_elements": True, "judgement_of_the_crusader": 1}),
 ]
 CURVE = [60, 120, 180, 240, 360]   # fight lengths of the DPS-over-time curve (training dummy without execute phases)
 MANA_SURPLUS = {"buffs": {"mana_spring_totem": "TristateEffectImproved", "mana_tide_totems": 4, "greater_blessing_of_wisdom": True, "innervates": 4},

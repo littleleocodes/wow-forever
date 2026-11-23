@@ -60,16 +60,16 @@ Allocation adopted on 2026-09-27 from `opt-enhancement-dps-raid-dps`, the best b
 
 ## Rank among our builds and the community simulator's
 
-**6 of 6** for `enhancement-dps` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**6 of 6** for `enhancement-dps` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *Standard* | community simulator | - | 425 | +0.0% | 730 | +0.0% | 18 s |
-| 2 | [`enhancement-open-raid`](enhancement-open-raid.md) | ours: derived (open search) | 18/31/2 | 425 | -0.1% | 729 | -0.2% | 18 s |
-| 3 | [`enhancement-ml-raid`](enhancement-ml-raid.md) | ours: derived (ML search) | 17/31/3 | 423 | -0.6% | 719 | -1.5% | 8 s |
-| 4 | [`elemental-enhancement-ml-raid`](elemental-enhancement-ml-raid.md) | ours: derived (ML search) | 17/29/5 | 420 | -1.3% | 719 | -1.6% | 18 s |
-| 5 | [`opt-enhancement-dps-raid-dps`](opt-enhancement-dps-raid-dps.md) | ours: optimizer | 14/31/6 | 409 | -3.7% | 685 | -6.2% | 24 s |
-| 6 | **[`enhancement-raid-dps`](enhancement-raid-dps.md)** | ours: hand draft | 11/31/9 | 391 | -8.1% | 656 | -10.2% | 15 s |
+| 1 | [`enhancement-open-raid`](enhancement-open-raid.md) | ours: derived (open search) | 18/31/2 | 424 | +0.0% | 730 | +0.0% | 18 s |
+| 2 | *Standard* | community simulator | - | 422 | -0.3% | 727 | -0.5% | 18 s |
+| 3 | [`enhancement-ml-raid`](enhancement-ml-raid.md) | ours: derived (ML search) | 17/31/3 | 422 | -0.5% | 719 | -1.5% | 8 s |
+| 4 | [`elemental-enhancement-ml-raid`](elemental-enhancement-ml-raid.md) | ours: derived (ML search) | 17/29/5 | 418 | -1.3% | 719 | -1.6% | 18 s |
+| 5 | [`opt-enhancement-dps-raid-dps`](opt-enhancement-dps-raid-dps.md) | ours: optimizer | 14/31/6 | 408 | -3.6% | 688 | -5.9% | 24 s |
+| 6 | **[`enhancement-raid-dps`](enhancement-raid-dps.md)** | ours: hand draft | 11/31/9 | 390 | -8.0% | 659 | -9.8% | 15 s |
 
 ## Rotation (community simulator, training dummy)
 

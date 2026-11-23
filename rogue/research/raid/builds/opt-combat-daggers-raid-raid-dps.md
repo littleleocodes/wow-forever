@@ -61,19 +61,20 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `combat-d
 
 ## Rank among our builds and the community simulator's
 
-**9 of 9** for `combat-daggers-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**10 of 10** for `combat-daggers-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *Subtlety Hemo* | community simulator | - | 486 | +0.0% | 811 | -3.6% | 0 s |
-| 2 | *Asn Muti* | community simulator | - | 449 | -7.6% | 841 | +0.0% | 0 s |
-| 3 | *Combat Venom* | community simulator | - | 399 | -17.8% | 719 | -14.5% | 0 s |
-| 4 | [`combat-ml-raid`](combat-ml-raid.md) | ours: derived (ML search) | 21/30/0 | 382 | -21.3% | 791 | -6.0% | 0 s |
-| 5 | [`daggers-split-open-raid`](daggers-split-open-raid.md) | ours: derived (open search) | 29/22/0 | 377 | -22.5% | 803 | -4.5% | 0 s |
-| 6 | *Combat SS* | community simulator | - | 361 | -25.7% | 686 | -18.5% | 0 s |
-| 7 | *Combat BS* | community simulator | - | 348 | -28.3% | 767 | -8.8% | 0 s |
-| 8 | [`combat-daggers-raid`](combat-daggers-raid.md) | ours: hand draft | 21/30/0 | 313 | -35.7% | 685 | -18.6% | 0 s |
-| 9 | **[`opt-combat-daggers-raid-raid-dps`](opt-combat-daggers-raid-raid-dps.md)** | ours: optimizer | 21/30/0 | 313 | -35.7% | 685 | -18.6% | 0 s |
+| 1 | *Subtlety Hemo* | community simulator | - | 491 | +0.0% | 816 | -0.0% | 0 s |
+| 2 | *Hemo Seal Fate* | community simulator | - | 468 | -4.8% | 812 | -0.6% | 0 s |
+| 3 | *Asn Muti* | community simulator | - | 439 | -10.7% | 817 | +0.0% | 0 s |
+| 4 | *Combat Venom* | community simulator | - | 405 | -17.6% | 726 | -11.1% | 0 s |
+| 5 | [`combat-ml-raid`](combat-ml-raid.md) | ours: derived (ML search) | 21/30/0 | 388 | -21.0% | 798 | -2.3% | 0 s |
+| 6 | [`daggers-split-open-raid`](daggers-split-open-raid.md) | ours: derived (open search) | 29/22/0 | 382 | -22.3% | 808 | -1.1% | 0 s |
+| 7 | *Combat SS* | community simulator | - | 369 | -24.8% | 695 | -14.9% | 0 s |
+| 8 | *Combat BS* | community simulator | - | 361 | -26.6% | 785 | -3.8% | 0 s |
+| 9 | [`combat-daggers-raid`](combat-daggers-raid.md) | ours: hand draft | 21/30/0 | 319 | -35.0% | 693 | -15.2% | 0 s |
+| 10 | **[`opt-combat-daggers-raid-raid-dps`](opt-combat-daggers-raid-raid-dps.md)** | ours: optimizer | 21/30/0 | 319 | -35.0% | 693 | -15.2% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -117,14 +118,14 @@ Damage by ability:
 
 | Ability | [`opt-combat-daggers-raid-raid-dps`](opt-combat-daggers-raid-raid-dps.md) |
 |---|---|
-| Auto Attack | 48% |
+| Auto Attack | 47% |
 | Sinister Strike | 18% |
 | Eviscerate | 14% |
-| spell 25349 | 9% |
+| spell 25349 | 10% |
 | spell 11337 | 6% |
 | Goblin Sapper Charge | 2% |
+| Shank | 2% |
 | Garrote | 2% |
-| Shank | 1% |
 
 ## Notes
 

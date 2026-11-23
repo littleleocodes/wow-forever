@@ -74,13 +74,13 @@ Demonology to Demonic Pact, a Forever talent that keeps Demonic Sacrifice's effe
 
 ## Rank among our builds and the community simulator's
 
-**1 of 4** for `demonology-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 4** for `demonology-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`demonology-pact-raid`](demonology-pact-raid.md)** | ours: hand draft | 2/31/18 | 731 | +0.0% | 902 | -0.8% | 0 s |
-| 2 | [`demonology-ml-raid`](demonology-ml-raid.md) | ours: derived (ML search) | 2/31/18 | 729 | -0.2% | 909 | +0.0% | 0 s |
-| 3 | *Demo (Shadow Brand)* | community simulator | - | 729 | -0.2% | 909 | +0.0% | 0 s |
+| 1 | **[`demonology-pact-raid`](demonology-pact-raid.md)** | ours: hand draft | 2/31/18 | 731 | +0.0% | 901 | -0.8% | 0 s |
+| 2 | [`demonology-ml-raid`](demonology-ml-raid.md) | ours: derived (ML search) | 2/31/18 | 729 | -0.2% | 908 | +0.0% | 0 s |
+| 3 | *Demo (Shadow Brand)* | community simulator | - | 729 | -0.2% | 908 | +0.0% | 0 s |
 | 4 | *Demo (Fire Brand)* | community simulator | - | 709 | -3.0% | 879 | -3.2% | 0 s |
 
 ## Rotation (community simulator, training dummy)

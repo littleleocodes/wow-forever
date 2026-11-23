@@ -59,15 +59,15 @@ The official wowsims/forever simulator's own Frostfire build (FFB, 0/29/22) for 
 
 ## Rank among our builds and the community simulator's
 
-**4 of 5** for `frostfire-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**4 of 5** for `frostfire-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`frostfire-fingers-of-frost-raid`](frostfire-fingers-of-frost-raid.md) | ours: hand draft | 0/29/22 | 532 | +0.0% | 768 | -1.8% | 38 s |
-| 2 | [`frostfire-ml-raid`](frostfire-ml-raid.md) | ours: derived (ML search) | 0/29/22 | 527 | -0.9% | 778 | -0.4% | 42 s |
-| 3 | [`frostfire-raid`](frostfire-raid.md) | ours: hand draft | 7/31/13 | 505 | -5.1% | 704 | -9.9% | 35 s |
-| 4 | **[`frostfire-ffb-raid`](frostfire-ffb-raid.md)** | ours: derived (simulator preset) | 0/29/22 | 501 | -5.9% | 781 | +0.0% | 50 s |
-| 5 | *FFB* | community simulator | - | 501 | -5.9% | 781 | +0.0% | 50 s |
+| 1 | [`frostfire-fingers-of-frost-raid`](frostfire-fingers-of-frost-raid.md) | ours: hand draft | 0/29/22 | 533 | +0.0% | 768 | -1.8% | 38 s |
+| 2 | [`frostfire-ml-raid`](frostfire-ml-raid.md) | ours: derived (ML search) | 0/29/22 | 528 | -0.9% | 778 | -0.4% | 42 s |
+| 3 | [`frostfire-raid`](frostfire-raid.md) | ours: hand draft | 7/31/13 | 506 | -5.0% | 704 | -9.9% | 35 s |
+| 4 | **[`frostfire-ffb-raid`](frostfire-ffb-raid.md)** | ours: derived (simulator preset) | 0/29/22 | 501 | -5.9% | 782 | +0.0% | 50 s |
+| 5 | *FFB* | community simulator | - | 501 | -5.9% | 782 | +0.0% | 50 s |
 
 ## Rotation (community simulator, training dummy)
 

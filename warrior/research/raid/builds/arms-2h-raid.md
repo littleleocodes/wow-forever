@@ -72,15 +72,17 @@ Allocation adopted on 2026-09-26 from `opt-arms-2h-raid-raid-dps`, the best buil
 
 ## Rank among our builds and the community simulator's
 
-**3 of 5** for `arms-2h-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**4 of 7** for `arms-2h-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`fury-open-raid`](fury-open-raid.md) | ours: derived (open search) | 20/31/0 | 400 | +0.0% | 921 | +0.0% | 0 s |
-| 2 | [`opt-arms-2h-raid-raid-dps`](opt-arms-2h-raid-raid-dps.md) | ours: optimizer | 20/31/0 | 399 | -0.0% | 912 | -1.0% | 0 s |
-| 3 | **[`arms-2h-raid`](arms-2h-raid.md)** | ours: hand draft | 19/31/1 | 387 | -3.1% | 899 | -2.4% | 0 s |
-| 4 | *Fury* | community simulator | - | 378 | -5.3% | 870 | -5.5% | 0 s |
-| 5 | *Arms* | community simulator | - | 331 | -17.2% | 755 | -18.0% | 0 s |
+| 1 | [`fury-open-raid`](fury-open-raid.md) | ours: derived (open search) | 20/31/0 | 396 | +0.0% | 913 | +0.0% | 0 s |
+| 2 | *Fury 2H* | community simulator | - | 396 | +0.0% | 913 | +0.0% | 0 s |
+| 3 | [`opt-arms-2h-raid-raid-dps`](opt-arms-2h-raid-raid-dps.md) | ours: optimizer | 20/31/0 | 396 | -0.0% | 904 | -1.0% | 0 s |
+| 4 | **[`arms-2h-raid`](arms-2h-raid.md)** | ours: hand draft | 19/31/1 | 384 | -3.1% | 891 | -2.4% | 0 s |
+| 5 | *Fury* | community simulator | - | 375 | -5.3% | 866 | -5.2% | 0 s |
+| 6 | *Fury Dragonkin/Giant* | community simulator | - | 375 | -5.3% | 866 | -5.2% | 0 s |
+| 7 | *Arms* | community simulator | - | 329 | -16.9% | 752 | -17.6% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -152,7 +154,7 @@ Damage by ability:
 | Auto Attack | 45% |
 | Execute | 16% |
 | Whirlwind | 16% |
-| Bloodthirst | 15% |
+| Bloodthirst | 16% |
 | Deep Wound | 7% |
 | Hamstring | 0% |
 

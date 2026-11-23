@@ -63,19 +63,19 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `ret-dps`
 
 ## Rank among our builds and the community simulator's
 
-**6 of 9** for `ret-dps` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**5 of 9** for `ret-dps` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`retribution-unsealed-wrath-raid`](retribution-unsealed-wrath-raid.md) | ours: derived (simulator preset) | 14/6/31 | 442 | +0.0% | 768 | -0.2% | 32 s |
-| 2 | *Unsealed Wrath* | community simulator | - | 442 | +0.0% | 768 | -0.2% | 32 s |
-| 3 | *Holy Shock* | community simulator | - | 431 | -2.6% | 680 | -11.6% | 0 s |
-| 4 | [`retribution-open-raid`](retribution-open-raid.md) | ours: derived (open search) | 16/4/31 | 426 | -3.7% | 769 | +0.0% | 45 s |
-| 5 | [`ret-raid-dps`](ret-raid-dps.md) | ours: hand draft | 17/6/28 | 396 | -10.4% | 632 | -17.8% | 0 s |
-| 6 | **[`opt-ret-dps-raid-dps`](opt-ret-dps-raid-dps.md)** | ours: optimizer | 17/6/28 | 396 | -10.4% | 632 | -17.8% | 0 s |
-| 7 | [`prot-ret-ml-raid`](prot-ret-ml-raid.md) | ours: derived (ML search) | 10/12/29 | 366 | -17.1% | 655 | -14.9% | 9 s |
-| 8 | [`retribution-ml-raid`](retribution-ml-raid.md) | ours: derived (ML search) | 9/14/28 | 351 | -20.7% | 629 | -18.3% | 9 s |
-| 9 | [`ret-full-buffs-raid`](ret-full-buffs-raid.md) | ours: hand draft | 8/15/28 | 348 | -21.2% | 628 | -18.3% | 12 s |
+| 1 | [`retribution-unsealed-wrath-raid`](retribution-unsealed-wrath-raid.md) | ours: derived (simulator preset) | 14/6/31 | 444 | +0.0% | 769 | -0.2% | 31 s |
+| 2 | *Unsealed Wrath* | community simulator | - | 444 | +0.0% | 769 | -0.2% | 31 s |
+| 3 | [`retribution-open-raid`](retribution-open-raid.md) | ours: derived (open search) | 16/4/31 | 427 | -3.7% | 771 | +0.0% | 45 s |
+| 4 | *Holy Shock* | community simulator | - | 418 | -5.8% | 669 | -13.2% | 0 s |
+| 5 | **[`opt-ret-dps-raid-dps`](opt-ret-dps-raid-dps.md)** | ours: optimizer | 17/6/28 | 397 | -10.5% | 632 | -18.0% | 0 s |
+| 6 | [`ret-raid-dps`](ret-raid-dps.md) | ours: hand draft | 17/6/28 | 397 | -10.5% | 632 | -18.0% | 0 s |
+| 7 | [`prot-ret-ml-raid`](prot-ret-ml-raid.md) | ours: derived (ML search) | 10/12/29 | 367 | -17.3% | 654 | -15.1% | 9 s |
+| 8 | [`retribution-ml-raid`](retribution-ml-raid.md) | ours: derived (ML search) | 9/14/28 | 351 | -20.9% | 630 | -18.4% | 9 s |
+| 9 | [`ret-full-buffs-raid`](ret-full-buffs-raid.md) | ours: hand draft | 8/15/28 | 348 | -21.6% | 629 | -18.4% | 12 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -108,7 +108,7 @@ Damage by ability:
 | Consecration | 18% |
 | Holy Strike | 15% |
 | Seal of Command | 13% |
-| Hammer of Wrath | 8% |
+| Hammer of Wrath | 9% |
 | Demonic Rune | 2% |
 
 ## Notes

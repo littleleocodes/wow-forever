@@ -49,11 +49,11 @@ The Shadow build the machine-learning talent search found in a full raid (every 
 
 ## Rank among our builds and the community simulator's
 
-**3 of 4** for `shadow-dps` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**3 of 4** for `shadow-dps` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`opt-shadow-dps-raid-dps`](opt-shadow-dps-raid-dps.md) | ours: optimizer | 20/0/31 | 673 | +0.0% | 770 | -0.4% | 1 s |
+| 1 | [`opt-shadow-dps-raid-dps`](opt-shadow-dps-raid-dps.md) | ours: optimizer | 17/3/31 | 673 | +0.0% | 770 | -0.4% | 1 s |
 | 2 | *Standard* | community simulator | - | 628 | -6.8% | 769 | -0.6% | 0 s |
 | 3 | **[`shadow-ml-raid`](shadow-ml-raid.md)** | ours: derived (ML search) | 16/0/35 | 601 | -10.7% | 774 | +0.0% | 16 s |
 | 4 | *Smite* | community simulator | - | 226 | -66.4% | 307 | -60.3% | 9 s |

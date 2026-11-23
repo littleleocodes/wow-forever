@@ -49,14 +49,15 @@ The Protection tank build the machine-learning talent search found in the commun
 
 ## Rank among our builds and the community simulator's
 
-**2 of 4** for `prot-tank` by tank value in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**2 of 5** for `prot-tank` by tank value in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Tank value | vs best | Threat/s | Damage taken/s |
 |---|---|---|---|---|---|---|---|
-| 1 | *Protection* | community simulator | - | 1.013 | +0.0% | 1679 | 316 |
-| 2 | **[`protection-ml-tank`](protection-ml-tank.md)** | ours: derived (ML search) | 17/3/31 | 1.012 | -0.1% | 1677 | 316 |
-| 3 | [`opt-prot-tank-raid-tank`](opt-prot-tank-raid-tank.md) | ours: optimizer | 8/5/38 | 1.004 | -0.9% | 1644 | 315 |
-| 4 | [`prot-raid-tank`](prot-raid-tank.md) | ours: hand draft | 12/5/34 | 1.000 | -1.3% | 1636 | 316 |
+| 1 | *Balanced* | community simulator | - | 1.015 | +0.0% | 1624 | 315 |
+| 2 | **[`protection-ml-tank`](protection-ml-tank.md)** | ours: derived (ML search) | 17/3/31 | 1.012 | -0.3% | 1621 | 316 |
+| 3 | [`opt-prot-tank-raid-tank`](opt-prot-tank-raid-tank.md) | ours: optimizer | 8/5/38 | 1.004 | -1.1% | 1588 | 315 |
+| 4 | [`prot-raid-tank`](prot-raid-tank.md) | ours: hand draft | 12/5/34 | 1.000 | -1.5% | 1581 | 316 |
+| 5 | *Offensive* | community simulator | - | 0.976 | -3.8% | 1686 | 357 |
 
 ## Rotation (community simulator, raid setting)
 
@@ -99,11 +100,11 @@ Damage by ability (threat for tanks):
 | Revenge | 35% |
 | Heroic Strike | 22% |
 | Shield Slam | 17% |
-| Windfury Totem | 7% |
 | Sunder Armor | 7% |
+| Windfury Totem | 7% |
 | Auto Attack | 4% |
 | Rend | 3% |
-| Judgement of Light | 1% |
+| Judgement of Light | 2% |
 | Deep Wound | 1% |
 | OtherActionRageGain | 1% |
 

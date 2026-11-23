@@ -66,13 +66,13 @@ Allocation adopted on 2026-09-26 from `opt-balance-dps-raid-dps`, the best build
 
 ## Rank among our builds and the community simulator's
 
-**2 of 3** for `balance-dps` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**2 of 3** for `balance-dps` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
 | 1 | *Moonkin* | community simulator | - | 643 | +0.0% | 726 | +0.0% | 0 s |
 | 2 | **[`balance-moonkin-raid`](balance-moonkin-raid.md)** | ours: hand draft | 33/0/18 | 612 | -4.9% | 689 | -5.0% | 0 s |
-| 3 | [`opt-balance-dps-raid-dps`](opt-balance-dps-raid-dps.md) | ours: optimizer | 33/0/18 | 612 | -4.9% | 689 | -5.0% | 0 s |
+| 3 | [`opt-balance-dps-raid-dps`](opt-balance-dps-raid-dps.md) | ours: optimizer | 36/0/15 | 612 | -4.9% | 689 | -5.0% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 

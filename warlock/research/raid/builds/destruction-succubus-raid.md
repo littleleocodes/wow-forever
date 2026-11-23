@@ -57,12 +57,12 @@ The official wowsims/forever simulator's own Destruction build (its destro build
 
 ## Rank among our builds and the community simulator's
 
-**1 of 2** for `destro-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 2** for `destro-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`destruction-succubus-raid`](destruction-succubus-raid.md)** | ours: derived (simulator preset) | 18/0/33 | 782 | +0.0% | 882 | +0.0% | 0 s |
-| 2 | *Destro* | community simulator | - | 782 | +0.0% | 882 | +0.0% | 0 s |
+| 1 | **[`destruction-succubus-raid`](destruction-succubus-raid.md)** | ours: derived (simulator preset) | 18/0/33 | 782 | +0.0% | 881 | +0.0% | 0 s |
+| 2 | *Destro* | community simulator | - | 782 | +0.0% | 881 | +0.0% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 

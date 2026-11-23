@@ -14,7 +14,7 @@ Pick what you want to do (the columns) and the spec you want to play (the rows).
 | Spec | Leveling (solo) | Raid (group: full raid DPS) | PvP (duels) |
 |---|---|---|---|
 | **Balance** | [Balance — Leveling](leveling/balance.md) 🔬<br>31 s/kill | [Balance — Moonkin / Nature's Grace](raid/balance.md)<br>689 DPS (raid) | [Balance — PvP](pvp/balance.md) 🔬<br>23% of duels |
-| **Feral Combat** | **✅ Recommended**<br>[Feral Combat — Leveling](leveling/feral-combat.md) 🔬<br>23 s/kill | **✅ Recommended**<br>[Feral Combat — Raid](raid/feral-combat.md) 🔬<br>935 DPS (raid) | [Feral Combat — PvP](pvp/feral-combat.md) 🔬<br>42% of duels |
+| **Feral Combat** | **✅ Recommended**<br>[Feral Combat — Leveling](leveling/feral-combat.md) 🔬<br>23 s/kill | **✅ Recommended**<br>[Feral Combat — Raid](raid/feral-combat.md) 🔬<br>933 DPS (raid) | [Feral Combat — PvP](pvp/feral-combat.md) 🔬<br>42% of duels |
 | **Restoration** | [Restoration — Leveling into the raid build](leveling/restoration.md) 🔬<br>29 s/kill | [Restoration — Raid healing](raid/restoration.md) 🔬<br>healer | [Restoration — PvP](pvp/restoration.md) 🔬<br>44% of duels |
 
 **✅ Recommended**: the best spec for that column, or within 3% of it (a tie in the simulations). 🔬: a derived build (searched in a simulator). ⚗: a generated build, a starting point until someone drafts that spec by hand. **PvP:** the share of duels the build wins in this project's duel lab against one PvP build of every class; no spec is marked recommended there (the lab's AI against itself in an open field is a model of PvP, not PvP).
@@ -41,7 +41,7 @@ Ranked by time per kill in the fight lab (levels 20-60, higher levels count more
 
 | # | Spec and build | Full raid DPS | Behind the best |
 |---|---|---|---|
-| 1 | [Feral Combat](raid/feral-combat.md) 🔬 | 935 | best |
+| 1 | [Feral Combat](raid/feral-combat.md) 🔬 | 933 | best |
 | 2 | [Balance](raid/balance.md) — Moonkin / Nature's Grace | 689 | -26% |
 
 **Tanking**: [Feral Combat](raid/feral-combat.md) — Raid tank 🔬.

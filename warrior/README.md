@@ -12,8 +12,8 @@ Pick what you want to do (the columns) and the spec you want to play (the rows).
 
 | Spec | Leveling (solo) | Raid (group: full raid DPS) | PvP (duels) |
 |---|---|---|---|
-| **Arms** | **✅ Recommended**<br>[Arms — Leveling](leveling/arms.md) 🔬<br>24 s/kill | [Arms — Battle Stance](raid/arms.md)<br>874 DPS (raid) | [Arms — PvP](pvp/arms.md) 🔬<br>31% of duels |
-| **Fury** | **✅ Recommended**<br>[Fury — Leveling](leveling/fury.md) 🔬<br>24 s/kill | **✅ Recommended**<br>[Fury — Dual-wield](raid/fury.md) 🔬<br>987 DPS (raid) | [Fury — PvP](pvp/fury.md) 🔬<br>28% of duels |
+| **Arms** | **✅ Recommended**<br>[Arms — Leveling](leveling/arms.md) 🔬<br>24 s/kill | [Arms — Battle Stance](raid/arms.md)<br>869 DPS (raid) | [Arms — PvP](pvp/arms.md) 🔬<br>31% of duels |
+| **Fury** | **✅ Recommended**<br>[Fury — Leveling](leveling/fury.md) 🔬<br>24 s/kill | **✅ Recommended**<br>[Fury — Dual-wield](raid/fury.md) 🔬<br>979 DPS (raid) | [Fury — PvP](pvp/fury.md) 🔬<br>28% of duels |
 | **Protection** | [Protection — Leveling into the raid build](leveling/protection.md) 🔬<br>26 s/kill | [Protection — Raid tank](raid/protection.md) 🔬<br>tank | [Protection — PvP](pvp/protection.md) 🔬<br>56% of duels |
 
 **✅ Recommended**: the best spec for that column, or within 3% of it (a tie in the simulations). 🔬: a derived build (searched in a simulator). ⚗: a generated build, a starting point until someone drafts that spec by hand. **PvP:** the share of duels the build wins in this project's duel lab against one PvP build of every class; no spec is marked recommended there (the lab's AI against itself in an open field is a model of PvP, not PvP).
@@ -40,8 +40,8 @@ Ranked by time per kill in the fight lab (levels 20-60, higher levels count more
 
 | # | Spec and build | Full raid DPS | Behind the best |
 |---|---|---|---|
-| 1 | [Fury](raid/fury.md) — Dual-wield 🔬 | 987 | best |
-| 2 | [Arms](raid/arms.md) — Battle Stance | 874 | -11% |
+| 1 | [Fury](raid/fury.md) — Dual-wield 🔬 | 979 | best |
+| 2 | [Arms](raid/arms.md) — Battle Stance | 869 | -11% |
 
 **Tanking**: [Protection](raid/protection.md) — Raid tank 🔬.
 

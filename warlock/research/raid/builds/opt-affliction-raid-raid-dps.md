@@ -56,16 +56,16 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `afflicti
 
 ## Rank among our builds and the community simulator's
 
-**1 of 7** for `affliction-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 7** for `affliction-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`opt-affliction-raid-raid-dps`](opt-affliction-raid-raid-dps.md)** | ours: optimizer | 30/0/21 | 705 | +0.0% | 822 | +0.0% | 0 s |
-| 2 | [`affliction-dot-raid`](affliction-dot-raid.md) | ours: hand draft | 30/0/21 | 700 | -0.7% | 816 | -0.7% | 0 s |
-| 3 | *SM/Ruin* | community simulator | - | 697 | -1.1% | 819 | -0.4% | 0 s |
+| 1 | **[`opt-affliction-raid-raid-dps`](opt-affliction-raid-raid-dps.md)** | ours: optimizer | 30/0/21 | 705 | +0.0% | 821 | +0.0% | 0 s |
+| 2 | [`affliction-dot-raid`](affliction-dot-raid.md) | ours: hand draft | 30/0/21 | 700 | -0.7% | 815 | -0.7% | 0 s |
+| 3 | *SM/Ruin* | community simulator | - | 697 | -1.1% | 818 | -0.4% | 0 s |
 | 4 | *Demo (Shadow Brand)* | community simulator | - | 649 | -7.9% | 772 | -6.0% | 0 s |
 | 5 | *Demo (Fire Brand)* | community simulator | - | 631 | -10.4% | 738 | -10.2% | 0 s |
-| 6 | *Destro* | community simulator | - | 600 | -14.9% | 687 | -16.4% | 0 s |
+| 6 | *Destro* | community simulator | - | 600 | -14.9% | 686 | -16.4% | 0 s |
 | 7 | *Aff (Wrack)* | community simulator | - | 587 | -16.7% | 677 | -17.6% | 0 s |
 
 ## Rotation (community simulator, training dummy)

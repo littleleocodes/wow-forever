@@ -52,19 +52,20 @@ The Combat build the machine-learning talent search found in a full raid (every 
 
 ## Rank among our builds and the community simulator's
 
-**4 of 9** for `combat-daggers-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**5 of 10** for `combat-daggers-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *Subtlety Hemo* | community simulator | - | 486 | +0.0% | 811 | -3.6% | 0 s |
-| 2 | *Asn Muti* | community simulator | - | 449 | -7.6% | 841 | +0.0% | 0 s |
-| 3 | *Combat Venom* | community simulator | - | 399 | -17.8% | 719 | -14.5% | 0 s |
-| 4 | **[`combat-ml-raid`](combat-ml-raid.md)** | ours: derived (ML search) | 21/30/0 | 382 | -21.3% | 791 | -6.0% | 0 s |
-| 5 | [`daggers-split-open-raid`](daggers-split-open-raid.md) | ours: derived (open search) | 29/22/0 | 377 | -22.5% | 803 | -4.5% | 0 s |
-| 6 | *Combat SS* | community simulator | - | 361 | -25.7% | 686 | -18.5% | 0 s |
-| 7 | *Combat BS* | community simulator | - | 348 | -28.3% | 767 | -8.8% | 0 s |
-| 8 | [`combat-daggers-raid`](combat-daggers-raid.md) | ours: hand draft | 21/30/0 | 313 | -35.7% | 685 | -18.6% | 0 s |
-| 9 | [`opt-combat-daggers-raid-raid-dps`](opt-combat-daggers-raid-raid-dps.md) | ours: optimizer | 21/30/0 | 313 | -35.7% | 685 | -18.6% | 0 s |
+| 1 | *Subtlety Hemo* | community simulator | - | 491 | +0.0% | 816 | -0.0% | 0 s |
+| 2 | *Hemo Seal Fate* | community simulator | - | 468 | -4.8% | 812 | -0.6% | 0 s |
+| 3 | *Asn Muti* | community simulator | - | 439 | -10.7% | 817 | +0.0% | 0 s |
+| 4 | *Combat Venom* | community simulator | - | 405 | -17.6% | 726 | -11.1% | 0 s |
+| 5 | **[`combat-ml-raid`](combat-ml-raid.md)** | ours: derived (ML search) | 21/30/0 | 388 | -21.0% | 798 | -2.3% | 0 s |
+| 6 | [`daggers-split-open-raid`](daggers-split-open-raid.md) | ours: derived (open search) | 29/22/0 | 382 | -22.3% | 808 | -1.1% | 0 s |
+| 7 | *Combat SS* | community simulator | - | 369 | -24.8% | 695 | -14.9% | 0 s |
+| 8 | *Combat BS* | community simulator | - | 361 | -26.6% | 785 | -3.8% | 0 s |
+| 9 | [`combat-daggers-raid`](combat-daggers-raid.md) | ours: hand draft | 21/30/0 | 319 | -35.0% | 693 | -15.2% | 0 s |
+| 10 | [`opt-combat-daggers-raid-raid-dps`](opt-combat-daggers-raid-raid-dps.md) | ours: optimizer | 21/30/0 | 319 | -35.0% | 693 | -15.2% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -98,7 +99,7 @@ Before the pull: at -3: cast Blade Flurry; at -2s: cast Premeditation; at -1s: i
 | 7 | if (not Blade Flurry is known or Blade Flurry is up): cast OffensivePotion | as ready |
 | 8 | if (energy ≤ 15 and not Death Mark is taken or Eureka! is known and energy ≤ 25 and energy ≤ 25 or energy ≤ 25 and Death Mark is on the target) and (combo points < 3 or “Expose - Low Duration” or Eureka! is up): cast Thistle Tea | as ready |
 | 9 | if “At or Below SnD Clipping Threshold” and “Above SnD Point Threshold” and not “Fight About to End” and not “Expose - Prevent Other Finishers”: cast Slice and Dice | 3.3 |
-| 10 | if (combo points ≥ 5 or combo points = 4 and Mutilate is known or combo points ≥ 4 and time left on Slice and Dice ≤ 6s and not “SnD Fall Imminent” or combo points ≥ 3 and “Fight About to End”) and not “Expose - Prevent Other Finishers” and not Death Mark is taken: cast Eviscerate | 3.5 |
+| 10 | if (combo points ≥ 5 or combo points = 4 and Mutilate is known or combo points ≥ 4 and time left on Slice and Dice ≤ 6s and not “SnD Fall Imminent” or combo points ≥ 3 and “Fight About to End”) and not “Expose - Prevent Other Finishers” and not Death Mark is taken: cast Eviscerate | 3.4 |
 | 11 | if not Mutilate is known and not Hemorrhage is known and not “Use Backstab” and “Current Points less than 5” and (not “SnD Fall Imminent” or energy > (current cost + current cost) and not “SnD Fall Imminent” or not “Above SnD Point Threshold” or “In Danger of Energy Capping” or “Expose - Low Duration”) and “Gnome Eureka - Active or Not Ready”: cast Sinister Strike | 17.2 |
 
 Lines of the simulator's rotation these builds never cast: cast Expose Armor, cast Ambush, cast Vanish, cast Hemorrhage, cast Backstab (a switch this rotation keeps off); cast Preparation (needs the Preparation talent); cast Blood Fury, cast Elune's Light, cast Eureka!, cast Rupture (its condition never held in these fights); cast Adrenaline Rush, strict sequence: cast Blood Fury; cast Adrenaline Rush, strict sequence: cast Elune's Light; cast Adrenaline Rush (needs the Adrenaline Rush talent); cast Premeditation (needs the Premeditation talent); cast Death Mark (needs the Death Mark talent); cast Cold Blood (needs the Cold Blood talent); cast Ghostly Strike (needs the Ghostly Strike talent); cast Mutilate (needs the Mutilate talent); cast Hemorrhage (needs the Hemorrhage talent).
@@ -107,14 +108,14 @@ Damage by ability:
 
 | Ability | [`combat-ml-raid`](combat-ml-raid.md) |
 |---|---|
-| Auto Attack | 38% |
+| Auto Attack | 37% |
 | Sinister Strike | 16% |
-| spell 11337 | 14% |
 | spell 25349 | 14% |
+| spell 11337 | 14% |
 | Eviscerate | 13% |
 | Garrote | 2% |
+| Shank | 2% |
 | Goblin Sapper Charge | 2% |
-| Shank | 1% |
 
 ## Notes
 

@@ -52,14 +52,14 @@ The Subtlety build the machine-learning talent search found in a full raid (ever
 
 ## Rank among our builds and the community simulator's
 
-**1 of 4** for `subtlety-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 4** for `subtlety-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`subtlety-ml-raid`](subtlety-ml-raid.md)** | ours: derived (ML search) | 12/8/31 | 480 | +0.0% | 820 | -0.4% | 0 s |
-| 2 | *Subtlety Hemo* | community simulator | - | 480 | +0.0% | 820 | -0.4% | 0 s |
-| 3 | [`hybrid-assassination-subtlety-open-raid`](hybrid-assassination-subtlety-open-raid.md) | ours: derived (open search) | 27/2/22 | 465 | -3.2% | 823 | +0.0% | 0 s |
-| 4 | [`subtlety-hemo-raid`](subtlety-hemo-raid.md) | ours: hand draft | 21/0/30 | 369 | -23.1% | 668 | -18.9% | 0 s |
+| 1 | **[`subtlety-ml-raid`](subtlety-ml-raid.md)** | ours: derived (ML search) | 12/8/31 | 488 | +0.0% | 826 | -0.2% | 0 s |
+| 2 | *Subtlety Hemo* | community simulator | - | 488 | +0.0% | 826 | -0.2% | 0 s |
+| 3 | [`hybrid-assassination-subtlety-open-raid`](hybrid-assassination-subtlety-open-raid.md) | ours: derived (open search) | 27/2/22 | 469 | -3.8% | 828 | +0.0% | 0 s |
+| 4 | [`subtlety-hemo-raid`](subtlety-hemo-raid.md) | ours: hand draft | 21/0/30 | 376 | -22.9% | 673 | -18.7% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -94,9 +94,9 @@ Damage by ability:
 | Death Mark | 27% |
 | Auto Attack | 26% |
 | Garrote | 14% |
-| Rupture | 13% |
+| Rupture | 12% |
 | Hemorrhage | 8% |
-| spell 25349 | 4% |
+| spell 25349 | 5% |
 | spell 11337 | 4% |
 | Ghostly Strike | 2% |
 | Goblin Sapper Charge | 1% |

@@ -63,15 +63,15 @@ The Assassination raid build the open talent search found on 2026-11-10: every l
 
 ## Rank among our builds and the community simulator's
 
-**2 of 5** for `assassination-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 5** for `assassination-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *Asn Muti* | community simulator | - | 449 | +0.0% | 843 | -0.1% | 0 s |
-| 2 | **[`assassination-open-raid`](assassination-open-raid.md)** | ours: derived (open search) | 31/19/1 | 449 | -0.1% | 844 | +0.0% | 0 s |
-| 3 | [`assassination-ml-raid`](assassination-ml-raid.md) | ours: derived (ML search) | 29/22/0 | 327 | -27.1% | 711 | -15.7% | 0 s |
-| 4 | [`assassination-seal-fate-raid`](assassination-seal-fate-raid.md) | ours: hand draft | 28/21/2 | 317 | -29.3% | 702 | -16.8% | 0 s |
-| 5 | [`assassination-mutilate-raid`](assassination-mutilate-raid.md) | ours: hand draft | 29/22/0 | 313 | -30.3% | 693 | -17.9% | 0 s |
+| 1 | **[`assassination-open-raid`](assassination-open-raid.md)** | ours: derived (open search) | 31/19/1 | 439 | +0.0% | 820 | -0.0% | 0 s |
+| 2 | *Asn Muti* | community simulator | - | 439 | -0.1% | 820 | +0.0% | 0 s |
+| 3 | [`assassination-ml-raid`](assassination-ml-raid.md) | ours: derived (ML search) | 29/22/0 | 333 | -24.1% | 717 | -12.6% | 0 s |
+| 4 | [`assassination-seal-fate-raid`](assassination-seal-fate-raid.md) | ours: hand draft | 28/21/2 | 323 | -26.5% | 706 | -13.9% | 0 s |
+| 5 | [`assassination-mutilate-raid`](assassination-mutilate-raid.md) | ours: hand draft | 29/22/0 | 320 | -27.1% | 700 | -14.7% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -110,11 +110,11 @@ Damage by ability:
 
 | Ability | [`assassination-open-raid`](assassination-open-raid.md) |
 |---|---|
-| Auto Attack | 26% |
+| Auto Attack | 27% |
 | Eviscerate | 24% |
 | Mutilate | 21% |
 | spell 25349 | 13% |
-| spell 11337 | 13% |
+| spell 11337 | 11% |
 | Goblin Sapper Charge | 1% |
 | Garrote | 1% |
 | Shank | 1% |

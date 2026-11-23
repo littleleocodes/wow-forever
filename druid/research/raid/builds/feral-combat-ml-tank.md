@@ -48,16 +48,16 @@ The Feral Combat tank build the machine-learning talent search found in the comm
 
 ## Rank among our builds and the community simulator's
 
-**5 of 6** for `feral-bear-tank` by tank value in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**5 of 6** for `feral-bear-tank` by tank value in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Tank value | vs best | Threat/s | Damage taken/s |
 |---|---|---|---|---|---|---|---|
-| 1 | [`feral-combat-bear-preset-tank`](feral-combat-bear-preset-tank.md) | ours: derived (simulator preset) | 9/32/10 | 1.880 | +0.0% | 2791 | 438 |
-| 2 | *Bear* | community simulator | - | 1.880 | +0.0% | 2791 | 438 |
-| 3 | *Hybrid* | community simulator | - | 1.825 | -2.9% | 2680 | 437 |
-| 4 | [`opt-feral-bear-tank-raid-tank`](opt-feral-bear-tank-raid-tank.md) | ours: optimizer | 9/37/5 | 1.329 | -29.3% | 1600 | 395 |
-| 5 | **[`feral-combat-ml-tank`](feral-combat-ml-tank.md)** | ours: derived (ML search) | 9/35/7 | 1.009 | -46.3% | 1007 | 410 |
-| 6 | [`feral-bear-tank`](feral-bear-tank.md) | ours: hand draft | 7/35/9 | 1.000 | -46.8% | 988 | 410 |
+| 1 | [`feral-combat-bear-preset-tank`](feral-combat-bear-preset-tank.md) | ours: derived (simulator preset) | 9/32/10 | 1.881 | +0.0% | 2797 | 434 |
+| 2 | *Bear* | community simulator | - | 1.881 | +0.0% | 2797 | 434 |
+| 3 | *Hybrid* | community simulator | - | 1.824 | -3.0% | 2682 | 432 |
+| 4 | [`opt-feral-bear-tank-raid-tank`](opt-feral-bear-tank-raid-tank.md) | ours: optimizer | 9/37/5 | 1.327 | -29.4% | 1601 | 392 |
+| 5 | **[`feral-combat-ml-tank`](feral-combat-ml-tank.md)** | ours: derived (ML search) | 9/35/7 | 1.009 | -46.3% | 1008 | 406 |
+| 6 | [`feral-bear-tank`](feral-bear-tank.md) | ours: hand draft | 7/35/9 | 1.000 | -46.8% | 990 | 406 |
 
 ## Rotation (community simulator, raid setting)
 

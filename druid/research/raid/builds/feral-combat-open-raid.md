@@ -61,16 +61,16 @@ The Feral Combat raid build the open talent search found on 2026-11-01: every le
 
 ## Rank among our builds and the community simulator's
 
-**3 of 6** for `feral-cat-dps` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**3 of 6** for `feral-cat-dps` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *Cat* | community simulator | - | 549 | +0.0% | 924 | -1.2% | 37 s |
-| 2 | [`feral-combat-shifting-power-raid`](feral-combat-shifting-power-raid.md) | ours: derived (simulator preset) | 9/33/9 | 545 | -0.7% | 918 | -1.8% | 37 s |
-| 3 | **[`feral-combat-open-raid`](feral-combat-open-raid.md)** | ours: derived (open search) | 9/32/10 | 537 | -2.1% | 935 | +0.0% | 38 s |
-| 4 | *Hybrid* | community simulator | - | 501 | -8.6% | 864 | -7.6% | 42 s |
-| 5 | [`opt-feral-cat-dps-raid-dps`](opt-feral-cat-dps-raid-dps.md) | ours: optimizer | 9/30/12 | 475 | -13.4% | 772 | -17.4% | 0 s |
-| 6 | [`feral-cat-dps`](feral-cat-dps.md) | ours: hand draft | 9/32/10 | 466 | -15.0% | 758 | -18.9% | 0 s |
+| 1 | *Cat* | community simulator | - | 549 | +0.0% | 922 | -1.2% | 37 s |
+| 2 | [`feral-combat-shifting-power-raid`](feral-combat-shifting-power-raid.md) | ours: derived (simulator preset) | 9/33/9 | 545 | -0.7% | 916 | -1.8% | 37 s |
+| 3 | **[`feral-combat-open-raid`](feral-combat-open-raid.md)** | ours: derived (open search) | 9/32/10 | 537 | -2.1% | 933 | +0.0% | 38 s |
+| 4 | *Hybrid* | community simulator | - | 501 | -8.6% | 862 | -7.6% | 42 s |
+| 5 | [`opt-feral-cat-dps-raid-dps`](opt-feral-cat-dps-raid-dps.md) | ours: optimizer | 9/30/12 | 475 | -13.4% | 770 | -17.4% | 0 s |
+| 6 | [`feral-cat-dps`](feral-cat-dps.md) | ours: hand draft | 9/32/10 | 466 | -15.0% | 756 | -18.9% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 

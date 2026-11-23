@@ -2,15 +2,15 @@
  "class": "mage",
  "spec": "arcane-frost-raid",
  "game": "forever",
- "date": "2026-11-20",
+ "date": "2026-11-23",
  "sim": {
-  "repo": "C:\\Users\\leohu\\.wow-forever-tools\\wowsims-forever-y",
-  "commit": "2e6e77d84",
+  "repo": "C:\\Users\\leohu\\.wow-forever-tools\\wowsims-forever",
+  "commit": "57df2a7a5",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "125d59c4f975f5df",
   "simulator": "wowsims/forever",
-  "client": "1.60.1.70938",
+  "client": "1.60.1.71037",
   "gear_raid": "_reference/data/raidsim/gear_sets/forever/mage-dps-p1.p1opt.gear.json",
   "gear_max": "F:\\wow-forever\\_reference\\data\\raidsim\\gear_sets\\forever\\mage-dps-p1.p1opt.gear.json",
   "iterations": 3000,
@@ -96,28 +96,28 @@
     "max60": 682.2080790367063
    },
    "raid_spell_casts": {
-    "10212": 13.569,
-    "10274": 13.569,
-    "10181": 25.93166666666667,
-    "10199": 0.5996666666666667,
-    "12051": 0.0003333333333333333,
+    "1326082": 14.078666666666667,
     "1239700": 24.169333333333334,
-    "1326082": 14.078666666666667
+    "10274": 13.569,
+    "10199": 0.5996666666666667,
+    "10212": 13.569,
+    "10181": 25.93166666666667,
+    "12051": 0.0003333333333333333
    },
    "raid_casts": {
-    "Major Mana Potion": 0.978,
-    "Mana Ruby": 1.0,
+    "Arcane Wrath": 14.078666666666667,
     "Mana Citrine": 0.08833333333333333,
-    "Arcane Missiles": 27.138,
-    "OtherActionManaGain": 72.58866666666667,
-    "Frostbolt": 25.93166666666667,
-    "Fire Blast": 0.5996666666666667,
-    "Demonic Rune": 0.578,
-    "Evocation": 0.0003333333333333333,
     "Robe of the Archmage": 1.0,
-    "Talisman of Ephemeral Power": 2.0,
+    "Demonic Rune": 0.578,
+    "OtherActionManaGain": 72.58866666666667,
     "Arcane Blast": 24.169333333333334,
-    "Arcane Wrath": 14.078666666666667
+    "Talisman of Ephemeral Power": 2.0,
+    "Arcane Missiles": 27.138,
+    "Fire Blast": 0.5996666666666667,
+    "Frostbolt": 25.93166666666667,
+    "Evocation": 0.0003333333333333333,
+    "Mana Ruby": 1.0,
+    "Major Mana Potion": 0.978
    },
    "raid_shares": {
     "Arcane Missiles": 0.2948,
@@ -127,7 +127,7 @@
     "Fire Blast": 0.0048,
     "Demonic Rune": 0.0035
    },
-   "raid_fp": "66bd2a7d72232473"
+   "raid_fp": "6fe609b017c91fc7"
   },
   {
    "label": "frost-arcane-power-raid",
@@ -150,30 +150,30 @@
     "max60": 702.2593781850113
    },
    "raid_spell_casts": {
-    "10212": 13.409,
-    "12042": 1.0,
-    "10199": 0.45166666666666666,
-    "1326082": 12.535,
-    "10181": 25.234,
     "10274": 13.409,
+    "10181": 25.234,
+    "10199": 0.45166666666666666,
     "1239700": 24.871,
+    "12042": 1.0,
+    "1326082": 12.535,
+    "10212": 13.409,
     "12043": 1.0
    },
    "raid_casts": {
-    "Talisman of Ephemeral Power": 2.0,
-    "Arcane Missiles": 26.818,
-    "OtherActionManaGain": 68.314,
-    "Arcane Power": 1.0,
-    "Fire Blast": 0.45166666666666666,
-    "Robe of the Archmage": 1.0,
-    "Arcane Wrath": 12.535,
-    "Frostbolt": 25.234,
-    "Arcane Blast": 24.871,
-    "Presence of Mind": 1.0,
-    "Major Mana Potion": 0.21633333333333332,
-    "Mana Ruby": 0.9616666666666667,
     "Mana Citrine": 0.10333333333333333,
-    "Demonic Rune": 0.09633333333333334
+    "Arcane Missiles": 26.818,
+    "Major Mana Potion": 0.21633333333333332,
+    "Frostbolt": 25.234,
+    "Mana Ruby": 0.9616666666666667,
+    "OtherActionManaGain": 68.314,
+    "Robe of the Archmage": 1.0,
+    "Demonic Rune": 0.09633333333333334,
+    "Fire Blast": 0.45166666666666666,
+    "Arcane Blast": 24.871,
+    "Arcane Power": 1.0,
+    "Arcane Wrath": 12.535,
+    "Talisman of Ephemeral Power": 2.0,
+    "Presence of Mind": 1.0
    },
    "raid_shares": {
     "Arcane Missiles": 0.3037,
@@ -183,7 +183,7 @@
     "Fire Blast": 0.0037,
     "Demonic Rune": 0.0006
    },
-   "raid_fp": "0843ec226801e3f6"
+   "raid_fp": "4b520c644ee8826d"
   }
  ]
 }

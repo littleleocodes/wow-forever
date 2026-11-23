@@ -65,19 +65,19 @@ Allocation adopted on 2026-09-26 from `opt-mm-lonewolf-raid-raid-dps`, the best 
 
 ## Rank among our builds and the community simulator's
 
-**4 of 9** for `mm-lonewolf-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**4 of 9** for `mm-lonewolf-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`marksmanship-lone-wolf-sim-raid`](marksmanship-lone-wolf-sim-raid.md) | ours: derived (simulator preset) | 5/41/5 | 479 | +0.0% | 990 | -0.6% | 89 s |
-| 2 | *MM* | community simulator | - | 479 | +0.0% | 990 | -0.6% | 89 s |
-| 3 | [`opt-mm-lonewolf-raid-raid-dps`](opt-mm-lonewolf-raid-raid-dps.md) | ours: optimizer | 7/41/3 | 473 | -1.3% | 936 | -6.0% | 78 s |
-| 4 | **[`mm-lone-wolf-raid`](mm-lone-wolf-raid.md)** | ours: hand draft | 5/41/5 | 472 | -1.4% | 996 | +0.0% | 93 s |
-| 5 | *SV* | community simulator | - | 424 | -11.4% | 843 | -15.4% | 83 s |
-| 6 | *SV Weave* | community simulator | - | 424 | -11.5% | 820 | -17.7% | 77 s |
-| 7 | [`marksmanship-ml-raid`](marksmanship-ml-raid.md) | ours: derived (ML search) | 7/39/5 | 387 | -19.1% | 826 | -17.1% | 96 s |
-| 8 | *BM* | community simulator | - | 345 | -28.0% | 659 | -33.9% | 77 s |
-| 9 | *SV Melee* | community simulator | - | 302 | -36.9% | 596 | -40.2% | 86 s |
+| 1 | [`marksmanship-lone-wolf-sim-raid`](marksmanship-lone-wolf-sim-raid.md) | ours: derived (simulator preset) | 5/41/5 | 479 | +0.0% | 989 | -0.6% | 89 s |
+| 2 | *MM* | community simulator | - | 479 | +0.0% | 989 | -0.6% | 89 s |
+| 3 | [`opt-mm-lonewolf-raid-raid-dps`](opt-mm-lonewolf-raid-raid-dps.md) | ours: optimizer | 7/41/3 | 473 | -1.2% | 933 | -6.1% | 77 s |
+| 4 | **[`mm-lone-wolf-raid`](mm-lone-wolf-raid.md)** | ours: hand draft | 5/41/5 | 473 | -1.3% | 994 | +0.0% | 93 s |
+| 5 | *SV Weave* | community simulator | - | 424 | -11.5% | 819 | -17.7% | 77 s |
+| 6 | *SV* | community simulator | - | 424 | -11.5% | 842 | -15.3% | 84 s |
+| 7 | [`marksmanship-ml-raid`](marksmanship-ml-raid.md) | ours: derived (ML search) | 7/39/5 | 387 | -19.2% | 825 | -17.0% | 96 s |
+| 8 | *BM* | community simulator | - | 344 | -28.2% | 658 | -33.9% | 77 s |
+| 9 | *SV Melee* | community simulator | - | 310 | -35.4% | 609 | -38.7% | 86 s |
 
 ## Rotation (community simulator, training dummy)
 

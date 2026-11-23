@@ -57,13 +57,13 @@ The official wowsims/forever simulator's own melee Survival build (SV Melee, 16/
 
 ## Rank among our builds and the community simulator's
 
-**2 of 3** for `survival-pet-raid` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**2 of 3** for `survival-pet-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`melee-survival-raid`](melee-survival-raid.md) | ours: hand draft | 5/11/35 | 402 | +0.0% | 824 | -9.9% | 20 s |
-| 2 | **[`survival-raptor-raid`](survival-raptor-raid.md)** | ours: derived (simulator preset) | 16/4/31 | 364 | -9.5% | 915 | +0.0% | 101 s |
-| 3 | *SV Melee* | community simulator | - | 364 | -9.5% | 915 | +0.0% | 101 s |
+| 1 | [`melee-survival-raid`](melee-survival-raid.md) | ours: hand draft | 5/11/35 | 393 | +0.0% | 811 | -8.9% | 20 s |
+| 2 | **[`survival-raptor-raid`](survival-raptor-raid.md)** | ours: derived (simulator preset) | 16/4/31 | 348 | -11.4% | 887 | -0.4% | 101 s |
+| 3 | *SV Melee* | community simulator | - | 347 | -11.7% | 891 | +0.0% | 101 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -93,16 +93,16 @@ Damage by ability:
 
 | Ability | [`survival-raptor-raid`](survival-raptor-raid.md) |
 |---|---|
-| Auto Attack | 35% |
-| Pet: Auto Attack | 26% |
-| Serpent Sting | 6% |
-| Immolation Trap | 6% |
+| Auto Attack | 36% |
+| Pet: Auto Attack | 23% |
+| Serpent Sting | 7% |
+| Immolation Trap | 7% |
 | Pet: Claw | 6% |
 | Mongoose Bite | 6% |
-| Raptor Strike | 3% |
+| Raptor Strike | 4% |
 | Auto Shot | 3% |
 | Strider Kick | 3% |
-| Summon Hawk | 1% |
+| Summon Hawk | 2% |
 
 ## Notes
 

@@ -48,16 +48,16 @@ The Survival raid damage build derived on 2026-09-30 (derive_raid.py): the commu
 
 ## Rank among our builds and the community simulator's
 
-**1 of 6** for `melee-dps` by training-dummy DPS in the community simulator (wowsims/forever 2e6e77d (client 70938)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 6** for `melee-dps` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`survival-raid`](survival-raid.md)** | ours: derived (simulator search) | 5/16/30 | 398 | +0.0% | 799 | -7.5% | 1 s |
-| 2 | [`melee-survival-raid`](melee-survival-raid.md) | ours: hand draft | 5/11/35 | 394 | -1.0% | 836 | -3.2% | 20 s |
-| 3 | [`opt-melee-dps-raid-dps`](opt-melee-dps-raid-dps.md) | ours: optimizer | 5/15/31 | 377 | -5.1% | 789 | -8.6% | 1 s |
-| 4 | [`beast-survival-open-raid`](beast-survival-open-raid.md) | ours: derived (open search) | 16/11/24 | 303 | -23.9% | 864 | +0.0% | 100 s |
-| 5 | [`survival-ml-parse`](survival-ml-parse.md) | ours: derived (ML search) | 5/14/32 | 300 | -24.6% | 793 | -8.1% | 86 s |
-| 6 | *SV Melee* | community simulator | - | 256 | -35.7% | 734 | -15.1% | 101 s |
+| 1 | **[`survival-raid`](survival-raid.md)** | ours: derived (simulator search) | 5/16/30 | 400 | +0.0% | 811 | -6.4% | 1 s |
+| 2 | [`melee-survival-raid`](melee-survival-raid.md) | ours: hand draft | 5/11/35 | 396 | -1.1% | 848 | -2.1% | 20 s |
+| 3 | [`opt-melee-dps-raid-dps`](opt-melee-dps-raid-dps.md) | ours: optimizer | 5/15/31 | 381 | -5.0% | 803 | -7.4% | 1 s |
+| 4 | [`beast-survival-open-raid`](beast-survival-open-raid.md) | ours: derived (open search) | 16/11/24 | 302 | -24.7% | 867 | +0.0% | 100 s |
+| 5 | [`survival-ml-parse`](survival-ml-parse.md) | ours: derived (ML search) | 5/14/32 | 301 | -24.8% | 806 | -7.0% | 86 s |
+| 6 | *SV Melee* | community simulator | - | 255 | -36.4% | 738 | -14.8% | 101 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -91,7 +91,7 @@ Damage by ability:
 | Auto Attack | 34% |
 | Immolation Trap | 17% |
 | Serpent Sting | 11% |
-| Raptor Strike | 10% |
+| Raptor Strike | 11% |
 | Mongoose Bite | 9% |
 | Strider Kick | 7% |
 | Auto Shot | 4% |
