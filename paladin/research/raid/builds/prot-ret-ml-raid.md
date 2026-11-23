@@ -36,7 +36,6 @@ The Prot-Ret build the machine-learning talent search found in a full raid (ever
 
 | Talent | Pts | vs Classic | Effect at this rank |
 |---|---|---|---|
-| **Deflection** | 1/5 | moved | Increases your Parry chance by 1%. |
 | **Benediction** | 5/5 | changed | Reduces the Mana cost of all instant cast spells and abilities by 10%. |
 | **Improved Judgement** | 2/2 | changed | Decreases the cooldown of your Judgement ability by 2 sec. |
 | **Conviction** | 3/3 | changed | Improves your chance to get a critical strike with all spells and attacks by 6%. |
@@ -48,6 +47,7 @@ The Prot-Ret build the machine-learning talent search found in a full raid (ever
 | **Vengeance** | 3/3 | changed | Increases your Physical and Holy damage dealt by 3% for 30 sec after landing a non-periodic critical strike. Stacks up to 5 times. |
 | **Champion of the Light** | 4/5 | **NEW** | Increases your spell damage by up to 48% of your Intellect, and reduces the cast time of your Hammer of Wrath by 0.8 sec. |
 | **Unyielding Faith** | 2/2 | changed | Reduces the duration of Fear and Disorient effects on you by 30%. |
+| **Repentance** | 1/1 | moved | Puts the enemy target in a state of meditation, incapacitating them for up to 6 sec. Any damage caused will awaken the target. Only works against Humanoids. |
 
 ## Rank among our builds and the community simulator's
 
@@ -110,6 +110,7 @@ Damage by ability:
 - 2026-11-13 filler audit (raidsim/filler_audit.py, user question on zero-value fillers): points the simulator measures at 0 moved, one at a time, to talents that help in a real raid (interrupt protection, threat, mana, range, survival; the simulator cannot see these, so the order is our judgment) or that gain DPS: Vindication -> Deflection (survival); Vindication -> Deflection (survival). Net +0.00% on a third seed.
 - 2026-11-20: filler points moved (1 point from Redoubt to Templar's Bulwark; 1 point from Redoubt to Toughness): the same DPS bit for bit in a full raid and on the training dummy. The new talents follow the utility order (interrupt protection, threat, mana, range, survival; dodge, parry and block count for nothing in a damage dealer's raid), which the simulator cannot measure (deep-runs/credited_fillers_1120.py; the user's rule of 2026-11-08 that a page pick holds no talent that does nothing).
 - 2026-11-20: filler points moved (2 points from Deflection to Unyielding Faith): the same DPS bit for bit in a full raid and on the training dummy. The new talents follow the utility order (interrupt protection, threat, mana, range, survival; dodge, parry and block count for nothing in a damage dealer's raid), which the simulator cannot measure (deep-runs/credited_fillers_1120.py; the user's rule of 2026-11-08 that a page pick holds no talent that does nothing).
+- 2026-11-23 trash point: Deflection 1 -> Repentance 1 (Deflection's parry is nothing to a damage dealer the boss never attacks; Repentance is a control button on trash; the user, via the audit session: only points that do nothing in a raid move, to a talent used on trash). The boss damage is bit for bit the same in a full raid (10,000 fights) and on the dummy (6,000), seeds 1 and 2.
 
 ## Open questions (verify in the live game)
 

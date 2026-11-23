@@ -54,12 +54,12 @@ The community simulator's own Feral Cat preset (9/35/7), raced against our Feral
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *Cat* | community simulator | - | 549 | +0.0% | 922 | -1.2% | 37 s |
-| 2 | **[`feral-combat-shifting-power-raid`](feral-combat-shifting-power-raid.md)** | ours: derived (simulator preset) | 9/33/9 | 545 | -0.7% | 916 | -1.8% | 37 s |
-| 3 | [`feral-combat-open-raid`](feral-combat-open-raid.md) | ours: derived (open search) | 9/32/10 | 537 | -2.1% | 933 | +0.0% | 38 s |
-| 4 | *Hybrid* | community simulator | - | 501 | -8.6% | 862 | -7.6% | 42 s |
-| 5 | [`opt-feral-cat-dps-raid-dps`](opt-feral-cat-dps-raid-dps.md) | ours: optimizer | 9/30/12 | 475 | -13.4% | 770 | -17.4% | 0 s |
-| 6 | [`feral-cat-dps`](feral-cat-dps.md) | ours: hand draft | 9/32/10 | 466 | -15.0% | 756 | -18.9% | 0 s |
+| 1 | *Cat* | community simulator | - | 557 | +0.0% | 921 | -1.2% | 24 s |
+| 2 | **[`feral-combat-shifting-power-raid`](feral-combat-shifting-power-raid.md)** | ours: derived (simulator preset) | 9/33/9 | 553 | -0.6% | 916 | -1.8% | 23 s |
+| 3 | [`feral-combat-open-raid`](feral-combat-open-raid.md) | ours: derived (open search) | 9/32/10 | 546 | -1.8% | 932 | +0.0% | 24 s |
+| 4 | *Hybrid* | community simulator | - | 512 | -8.0% | 862 | -7.5% | 26 s |
+| 5 | [`opt-feral-cat-dps-raid-dps`](opt-feral-cat-dps-raid-dps.md) | ours: optimizer | 9/30/12 | 475 | -14.6% | 770 | -17.4% | 0 s |
+| 6 | [`feral-cat-dps`](feral-cat-dps.md) | ours: hand draft | 9/32/10 | 466 | -16.2% | 756 | -18.9% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -77,104 +77,33 @@ Before the pull: at -33s: if Manual Crowd Pummeler is known: swap to the Swap1 i
 | 5 | if unitDistance > 5: wait until not (unitDistance > 5) | as ready |
 | 6 | if “Ready to activate MCP”: cast Manual Crowd Pummeler | as ready |
 | 7 | if not Cat Form is up: cast Cat Form | 0.3 |
-| 8 | if “Final-global Bite”: cast Ferocious Bite | 0.7 |
+| 8 | if “Final-global Bite”: cast Ferocious Bite | 0.8 |
 | 9 | use every other cooldown when ready | as ready |
 | 10 | if “Mana potion fits and is needed”: cast ResourcePotion on self | as ready |
-| 11 | if number of targets = 2 and “Use Shred cleave tuning” and time until the global cooldown is ready ≤ 0s and “2 targets: Shred: next target is worth switching to”: change target | as ready |
-| 12 | if number of targets = 2 and “Use Shred cleave tuning” and “2 targets: Shred: Midfight Bite is worthwhile” and not “2 targets: Shred: leave this global for the target switch”: cast Ferocious Bite | 0.7 |
-| 13 | if number of targets = 2 and “Use Shred cleave tuning” and “Shifting Power ready”: cast Shifting Power | 5.5 |
-| 14 | if number of targets = 2 and “Use Shred cleave tuning” and “Tea is selected and energy is low”: cast Thistle Tea | as ready |
-| 15 | if number of targets = 2 and “Use Shred cleave tuning” and “Rune can restore mana after Tea”: cast Demonic Rune | as ready |
-| 16 | if number of targets = 2 and “Use Shred cleave tuning” and Cat Form is up: cast OffensivePotion | as ready |
-| 17 | if number of targets = 2 and “Use Shred cleave tuning” and “Cleave 2: Fight-end Bite is worthwhile” and not “2 targets: Shred: leave this global for the target switch”: cast Ferocious Bite | 0.7 |
-| 18 | if number of targets = 2 and “Use Shred cleave tuning” and Cat Form is up and Clearcasting is up and not “2 targets: Shred: Pool energy for Bite” and not “2 targets: Shred: leave this global for the target switch”: cast Shred | 14.5 |
-| 19 | if number of targets = 2 and “Use Shred cleave tuning” and Cat Form is up and “Cleave 2: 2 targets: Shred: Rip due” and not “2 targets: Shred: leave this global for the target switch”: cast Rip | 4.7 |
-| 20 | if number of targets = 2 and “Use Shred cleave tuning” and Cat Form is up and “Cleave 2: Rake due”: cast Rake | 6.2 |
-| 21 | if number of targets = 2 and “Use Shred cleave tuning” and Cat Form is up and not “Use Claw for paid builders” and energy ≥ current cost and “Cleave 2: 2 targets: Shred: Paid builder fits the energy pool” and not “2 targets: Shred: leave this global for the target switch”: cast Shred | 14.5 |
-| 22 | if number of targets = 2 and “Use Shred cleave tuning” and “Innervate can restore needed mana”: cast Innervate | 0.3 |
-| 23 | if number of targets = 2 and not “Use Shred cleave tuning” and Blood Frenzy is taken and “Shifting Power ready”: cast Shifting Power | 5.5 |
-| 24 | if number of targets = 2 and not “Use Shred cleave tuning” and Blood Frenzy is taken and “Tea is selected and energy is low”: cast Thistle Tea | as ready |
-| 25 | if number of targets = 2 and not “Use Shred cleave tuning” and Blood Frenzy is taken and “Rune can restore mana after Tea”: cast Demonic Rune | as ready |
-| 26 | if number of targets = 2 and not “Use Shred cleave tuning” and Blood Frenzy is taken and Cat Form is up: cast OffensivePotion | as ready |
-| 27 | if number of targets = 2 and not “Use Shred cleave tuning” and Blood Frenzy is taken and “Cleave 2: Fight-end Bite is worthwhile” and not “2 targets: Hybrid with Blood Frenzy: leave this global for the target switch”: cast Ferocious Bite | 0.7 |
-| 28 | if number of targets = 2 and not “Use Shred cleave tuning” and Blood Frenzy is taken and time until the global cooldown is ready ≤ 0s and “2 targets: Hybrid with Blood Frenzy: next target is worth switching to”: change target | as ready |
-| 29 | if number of targets = 2 and not “Use Shred cleave tuning” and Blood Frenzy is taken and Cat Form is up and Clearcasting is up and not “2 targets: Hybrid: Pool energy for Bite” and not “2 targets: Hybrid with Blood Frenzy: leave this global for the target switch”: cast Shred | 14.5 |
-| 30 | if number of targets = 2 and not “Use Shred cleave tuning” and Blood Frenzy is taken and Cat Form is up and “Blood Frenzy: Cleave 2: Rip due” and not “2 targets: Hybrid with Blood Frenzy: leave this global for the target switch”: cast Rip | 4.7 |
-| 31 | if number of targets = 2 and not “Use Shred cleave tuning” and Blood Frenzy is taken and Cat Form is up and “Blood Frenzy: Cleave 2: Rake due”: cast Rake | 6.2 |
-| 32 | if number of targets = 2 and not “Use Shred cleave tuning” and Blood Frenzy is taken and Cat Form is up and not “Use Claw for paid builders” and energy ≥ current cost and “Cleave 2: 2 targets: Hybrid: Paid builder fits the energy pool” and not “2 targets: Hybrid with Blood Frenzy: leave this global for the target switch”: cast Shred | 14.5 |
-| 33 | if number of targets = 2 and not “Use Shred cleave tuning” and Blood Frenzy is taken and “Innervate can restore needed mana”: cast Innervate | 0.3 |
-| 34 | if number of targets = 2 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and “Shifting Power ready”: cast Shifting Power | 5.5 |
-| 35 | if number of targets = 2 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and “Tea is selected and energy is low”: cast Thistle Tea | as ready |
-| 36 | if number of targets = 2 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and “Rune can restore mana after Tea”: cast Demonic Rune | as ready |
-| 37 | if number of targets = 2 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and Cat Form is up: cast OffensivePotion | as ready |
-| 38 | if number of targets = 2 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and “Cleave 2: Fight-end Bite is worthwhile” and not “2 targets: Hybrid: leave this global for the target switch”: cast Ferocious Bite | 0.7 |
-| 39 | if number of targets = 2 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and time until the global cooldown is ready ≤ 0s and “2 targets: Hybrid: next target is worth switching to”: change target | as ready |
-| 40 | if number of targets = 2 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and Cat Form is up and Clearcasting is up and not “2 targets: Hybrid: Pool energy for Bite” and not “2 targets: Hybrid: leave this global for the target switch”: cast Shred | 14.5 |
-| 41 | if number of targets = 2 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and Cat Form is up and “Cleave 2: Rip due” and not “2 targets: Hybrid: leave this global for the target switch”: cast Rip | 4.7 |
-| 42 | if number of targets = 2 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and Cat Form is up and “Cleave 2: Rake due”: cast Rake | 6.2 |
-| 43 | if number of targets = 2 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and Cat Form is up and not “Use Claw for paid builders” and energy ≥ current cost and “Cleave 2: 2 targets: Hybrid: Paid builder fits the energy pool” and not “2 targets: Hybrid: leave this global for the target switch”: cast Shred | 14.5 |
-| 44 | if number of targets = 2 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and “Innervate can restore needed mana”: cast Innervate | 0.3 |
-| 45 | if number of targets = 3 and “Use Shred cleave tuning” and time until the global cooldown is ready ≤ 0s and “3 targets: Shred: next target is worth switching to”: change target | as ready |
-| 46 | if number of targets = 3 and “Use Shred cleave tuning” and time until the global cooldown is ready ≤ 0s and “3 targets: Shred: previous target is worth switching to”: change target | as ready |
-| 47 | if number of targets = 3 and “Use Shred cleave tuning” and “3 targets: Shred: Midfight Bite is worthwhile” and not “3 targets: Shred: leave this global for the target switch”: cast Ferocious Bite | 0.7 |
-| 48 | if number of targets = 3 and “Use Shred cleave tuning” and “Shifting Power ready”: cast Shifting Power | 5.5 |
-| 49 | if number of targets = 3 and “Use Shred cleave tuning” and “Tea is selected and energy is low”: cast Thistle Tea | as ready |
-| 50 | if number of targets = 3 and “Use Shred cleave tuning” and “Rune can restore mana after Tea”: cast Demonic Rune | as ready |
-| 51 | if number of targets = 3 and “Use Shred cleave tuning” and Cat Form is up: cast OffensivePotion | as ready |
-| 52 | if number of targets = 3 and “Use Shred cleave tuning” and “Cleave 3: Fight-end Bite is worthwhile” and not “3 targets: Shred: leave this global for the target switch”: cast Ferocious Bite | 0.7 |
-| 53 | if number of targets = 3 and “Use Shred cleave tuning” and Cat Form is up and Clearcasting is up and not “3 targets: Shred: Pool energy for Bite” and not “3 targets: Shred: leave this global for the target switch”: cast Shred | 14.5 |
-| 54 | if number of targets = 3 and “Use Shred cleave tuning” and Cat Form is up and “Cleave 3: 3 targets: Shred: Rip due” and not “3 targets: Shred: leave this global for the target switch”: cast Rip | 4.7 |
-| 55 | if number of targets = 3 and “Use Shred cleave tuning” and Cat Form is up and “Cleave 3: Rake due”: cast Rake | 6.2 |
-| 56 | if number of targets = 3 and “Use Shred cleave tuning” and Cat Form is up and not “Use Claw for paid builders” and energy ≥ current cost and “Cleave 3: 3 targets: Shred: Paid builder fits the energy pool” and not “3 targets: Shred: leave this global for the target switch”: cast Shred | 14.5 |
-| 57 | if number of targets = 3 and “Use Shred cleave tuning” and “Innervate can restore needed mana”: cast Innervate | 0.3 |
-| 58 | if number of targets = 3 and not “Use Shred cleave tuning” and Blood Frenzy is taken and “Shifting Power ready”: cast Shifting Power | 5.5 |
-| 59 | if number of targets = 3 and not “Use Shred cleave tuning” and Blood Frenzy is taken and “Tea is selected and energy is low”: cast Thistle Tea | as ready |
-| 60 | if number of targets = 3 and not “Use Shred cleave tuning” and Blood Frenzy is taken and “Rune can restore mana after Tea”: cast Demonic Rune | as ready |
-| 61 | if number of targets = 3 and not “Use Shred cleave tuning” and Blood Frenzy is taken and Cat Form is up: cast OffensivePotion | as ready |
-| 62 | if number of targets = 3 and not “Use Shred cleave tuning” and Blood Frenzy is taken and “Blood Frenzy: Cleave 3: Fight-end Bite is worthwhile” and not “3 targets: Hybrid with Blood Frenzy: leave this global for the target switch”: cast Ferocious Bite | 0.7 |
-| 63 | if number of targets = 3 and not “Use Shred cleave tuning” and Blood Frenzy is taken and time until the global cooldown is ready ≤ 0s and “3 targets: Hybrid with Blood Frenzy: next target is worth switching to”: change target | as ready |
-| 64 | if number of targets = 3 and not “Use Shred cleave tuning” and Blood Frenzy is taken and time until the global cooldown is ready ≤ 0s and “3 targets: Hybrid with Blood Frenzy: previous target is worth switching to”: change target | as ready |
-| 65 | if number of targets = 3 and not “Use Shred cleave tuning” and Blood Frenzy is taken and Cat Form is up and Clearcasting is up and not “Blood Frenzy: 3 targets: Hybrid: Pool energy for Bite” and not “3 targets: Hybrid with Blood Frenzy: leave this global for the target switch”: cast Shred | 14.5 |
-| 66 | if number of targets = 3 and not “Use Shred cleave tuning” and Blood Frenzy is taken and Cat Form is up and “Cleave 3: Rip due” and not “3 targets: Hybrid with Blood Frenzy: leave this global for the target switch”: cast Rip | 4.7 |
-| 67 | if number of targets = 3 and not “Use Shred cleave tuning” and Blood Frenzy is taken and Cat Form is up and “Blood Frenzy: Cleave 3: Rake due”: cast Rake | 6.2 |
-| 68 | if number of targets = 3 and not “Use Shred cleave tuning” and Blood Frenzy is taken and Cat Form is up and not “Use Claw for paid builders” and energy ≥ current cost and “Blood Frenzy: Cleave 3: 3 targets: Hybrid: Paid builder fits the energy pool” and not “3 targets: Hybrid with Blood Frenzy: leave this global for the target switch”: cast Shred | 14.5 |
-| 69 | if number of targets = 3 and not “Use Shred cleave tuning” and Blood Frenzy is taken and “Innervate can restore needed mana”: cast Innervate | 0.3 |
-| 70 | if number of targets = 3 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and combo points ≥ 4 and time left on Rip ≥ 2s and (Clearcasting is up and energy ≥ 30 or energy ≥ 50) and not “3 targets: Hybrid: leave this global for the target switch”: cast Ferocious Bite | 0.7 |
-| 71 | if number of targets = 3 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and “Shifting Power ready”: cast Shifting Power | 5.5 |
-| 72 | if number of targets = 3 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and “Tea is selected and energy is low”: cast Thistle Tea | as ready |
-| 73 | if number of targets = 3 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and “Rune can restore mana after Tea”: cast Demonic Rune | as ready |
-| 74 | if number of targets = 3 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and Cat Form is up: cast OffensivePotion | as ready |
-| 75 | if number of targets = 3 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and “Cleave 3: Fight-end Bite is worthwhile” and not “3 targets: Hybrid: leave this global for the target switch”: cast Ferocious Bite | 0.7 |
-| 76 | if number of targets = 3 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and time until the global cooldown is ready ≤ 0s and “3 targets: Hybrid: next target is worth switching to”: change target | as ready |
-| 77 | if number of targets = 3 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and time until the global cooldown is ready ≤ 0s and “3 targets: Hybrid: previous target is worth switching to”: change target | as ready |
-| 78 | if number of targets = 3 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and Cat Form is up and Clearcasting is up and not “3 targets: Hybrid: Pool energy for Bite” and not “3 targets: Hybrid: leave this global for the target switch”: cast Shred | 14.5 |
-| 79 | if number of targets = 3 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and Cat Form is up and “Cleave 3: Rip due” and not “3 targets: Hybrid: leave this global for the target switch”: cast Rip | 4.7 |
-| 80 | if number of targets = 3 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and Cat Form is up and “Cleave 3: Rake due”: cast Rake | 6.2 |
-| 81 | if number of targets = 3 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and Cat Form is up and not “Use Claw for paid builders” and energy ≥ current cost and “Cleave 3: 3 targets: Hybrid: Paid builder fits the energy pool” and not “3 targets: Hybrid: leave this global for the target switch”: cast Shred | 14.5 |
-| 82 | if number of targets = 3 and not “Use Shred cleave tuning” and not Blood Frenzy is taken and “Innervate can restore needed mana”: cast Innervate | 0.3 |
-| 83 | if not (number of targets = 2 or number of targets = 3) and “Midfight Bite is worthwhile”: cast Ferocious Bite | 0.7 |
-| 84 | if not (number of targets = 2 or number of targets = 3) and “Shifting Power ready”: cast Shifting Power | 5.5 |
-| 85 | if not (number of targets = 2 or number of targets = 3) and “Tea is selected and energy is low”: cast Thistle Tea | as ready |
-| 86 | if not (number of targets = 2 or number of targets = 3) and “Rune can restore mana after Tea”: cast Demonic Rune | as ready |
-| 87 | if not (number of targets = 2 or number of targets = 3) and Cat Form is up: cast OffensivePotion | as ready |
-| 88 | if not (number of targets = 2 or number of targets = 3) and “Fight-end Bite is worthwhile”: cast Ferocious Bite | 0.7 |
-| 89 | if not (number of targets = 2 or number of targets = 3) and Cat Form is up and Clearcasting is up and not “Pool energy for Bite”: cast Shred | 14.5 |
-| 90 | if not (number of targets = 2 or number of targets = 3) and Cat Form is up and “Rip due”: cast Rip | 4.7 |
-| 91 | if not (number of targets = 2 or number of targets = 3) and Cat Form is up and “Rake due”: cast Rake | 6.2 |
-| 92 | if not (number of targets = 2 or number of targets = 3) and Cat Form is up and not “Use Claw for paid builders” and energy ≥ current cost and “Paid builder fits the energy pool”: cast Shred | 14.5 |
-| 93 | if not (number of targets = 2 or number of targets = 3) and “Innervate can restore needed mana”: cast Innervate | 0.3 |
+| 11 | if “Midfight Bite is worthwhile”: cast Ferocious Bite | 0.8 |
+| 12 | if “Shifting Power ready”: cast Shifting Power | 6.2 |
+| 13 | if “Tea is selected and energy is low”: cast Thistle Tea | as ready |
+| 14 | if “Rune can restore mana after Tea”: cast Demonic Rune | as ready |
+| 15 | if Cat Form is up: cast OffensivePotion | as ready |
+| 16 | if “Fight-end Bite is worthwhile”: cast Ferocious Bite | 0.8 |
+| 17 | if Cat Form is up and Clearcasting is up: cast Shred | 15.1 |
+| 18 | if Cat Form is up and “Rip due”: cast Rip | 4.7 |
+| 19 | if Cat Form is up and “Rake due”: cast Rake | 6.2 |
+| 20 | if Cat Form is up and Shredding Attacks is taken and energy ≥ current cost and “Paid builder fits the energy pool”: cast Shred | 15.1 |
+| 21 | if “Innervate can restore needed mana”: cast Innervate | 0.3 |
 
-Lines of the simulator's rotation these builds never cast: cast Ravage, cast Elune's Light, 2 targets: Shred: Paid builder fits the energy pool” and not “2 targets: Shred: leave this global for the target switch”: cast Claw, Shred: Pool energy for Bite” and not “2 targets: Shred: leave this global for the target switch”: cast Claw, 2 targets: Hybrid: Paid builder fits the energy pool” and not “2 targets: Hybrid with Blood Frenzy: leave this global for the target switch”: cast Claw, Hybrid: Pool energy for Bite” and not “2 targets: Hybrid with Blood Frenzy: leave this global for the target switch”: cast Claw, 2 targets: Hybrid: Paid builder fits the energy pool” and not “2 targets: Hybrid: leave this global for the target switch”: cast Claw, Hybrid: Pool energy for Bite” and not “2 targets: Hybrid: leave this global for the target switch”: cast Claw, 3 targets: Shred: Paid builder fits the energy pool” and not “3 targets: Shred: leave this global for the target switch”: cast Claw, Shred: Pool energy for Bite” and not “3 targets: Shred: leave this global for the target switch”: cast Claw, Cleave 3: 3 targets: Hybrid: Paid builder fits the energy pool” and not “3 targets: Hybrid with Blood Frenzy: leave this global for the target switch”: cast Claw, 3 targets: Hybrid: Pool energy for Bite” and not “3 targets: Hybrid with Blood Frenzy: leave this global for the target switch”: cast Claw, 3 targets: Hybrid: Paid builder fits the energy pool” and not “3 targets: Hybrid: leave this global for the target switch”: cast Claw, Hybrid: Pool energy for Bite” and not “3 targets: Hybrid: leave this global for the target switch”: cast Claw, cast Claw (its condition never held in these fights).
+Lines of the simulator's rotation these builds never cast: cast Ravage, cast Elune's Light, cast Claw (its condition never held in these fights).
 
 Damage by ability:
 
 | Ability | [`feral-combat-shifting-power-raid`](feral-combat-shifting-power-raid.md) |
 |---|---|
-| Rip | 35% |
+| Rip | 34% |
 | Shred | 22% |
-| Auto Attack | 20% |
-| Rake | 19% |
-| Ferocious Bite | 2% |
+| Auto Attack | 19% |
+| Rake | 18% |
+| Ferocious Bite | 3% |
+| Demonic Rune | 2% |
 | Goblin Sapper Charge | 1% |
 | spell 18211 | 0% |
 

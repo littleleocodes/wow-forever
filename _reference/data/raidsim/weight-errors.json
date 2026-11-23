@@ -17,7 +17,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-druid-balance.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-druid-balance.json",
     "apl": "_reference/data/raidsim/apls/druid/balance-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -72,7 +72,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-druid-feral-combat.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-druid-feral-combat.json",
     "apl": "_reference/data/raidsim/apls/druid/feral-cat-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -135,7 +135,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-hunter-hybrid-beast-mastery-marksmanship.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-hunter-hybrid-beast-mastery-marksmanship.json",
     "apl": "_reference/data/raidsim/apls/hunter/bm-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -194,7 +194,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-hunter-marksmanship.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-hunter-marksmanship.json",
     "apl": "_reference/data/raidsim/apls/hunter/mm-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -253,7 +253,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-hunter-survival.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-hunter-survival.json",
     "apl": "_reference/data/raidsim/apls/hunter/melee-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -318,7 +318,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-mage-arcane.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-mage-arcane.json",
     "apl": "_reference/data/raidsim/apls/mage/arcane-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -373,7 +373,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-mage-fire.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-mage-fire.json",
     "apl": "_reference/data/raidsim/apls/mage/fire-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -428,7 +428,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-mage-frost.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-mage-frost.json",
     "apl": "_reference/data/raidsim/apls/mage/frost-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -485,7 +485,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-mage-hybrid-arcane-frost.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-mage-hybrid-arcane-frost.json",
     "apl": "_reference/data/raidsim/apls/mage/frost-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -542,7 +542,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-mage-hybrid-fire-frost.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-mage-hybrid-fire-frost.json",
     "apl": "_reference/data/raidsim/apls/mage/frostfire-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -595,7 +595,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-paladin-hybrid-protection-retribution.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-paladin-hybrid-protection-retribution.json",
     "apl": "_reference/data/raidsim/apls/paladin/ret-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -660,7 +660,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-paladin-retribution.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-paladin-retribution.json",
     "apl": "_reference/data/raidsim/apls/paladin/ret-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -723,7 +723,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-priest-hybrid-discipline-holy.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-priest-hybrid-discipline-holy.json",
     "apl": "_reference/data/raidsim/apls/priest/smite-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -778,7 +778,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-priest-shadow.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-priest-shadow.json",
     "apl": "_reference/data/raidsim/apls/priest/shadow-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -831,7 +831,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-rogue-assassination.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-rogue-assassination.json",
     "apl": "_reference/data/raidsim/apls/rogue/assassination-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -890,7 +890,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-rogue-combat.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-rogue-combat.json",
     "apl": "_reference/data/raidsim/apls/rogue/combat-daggers-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -949,7 +949,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-rogue-hybrid-assassination-combat.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-rogue-hybrid-assassination-combat.json",
     "apl": "_reference/data/raidsim/apls/rogue/assassination-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1008,7 +1008,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-rogue-hybrid-assassination-subtlety.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-rogue-hybrid-assassination-subtlety.json",
     "apl": "_reference/data/raidsim/apls/rogue/subtlety-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1067,7 +1067,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-rogue-subtlety.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-rogue-subtlety.json",
     "apl": "_reference/data/raidsim/apls/rogue/subtlety-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1126,7 +1126,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-shaman-elemental.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-shaman-elemental.json",
     "apl": "_reference/data/raidsim/apls/shaman/elemental-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1181,7 +1181,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-shaman-enhancement.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-shaman-enhancement.json",
     "apl": "_reference/data/raidsim/apls/shaman/enhancement-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1248,7 +1248,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-shaman-hybrid-elemental-enhancement.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-shaman-hybrid-elemental-enhancement.json",
     "apl": "_reference/data/raidsim/apls/shaman/elemental-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1303,7 +1303,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-warlock-affliction.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-warlock-affliction.json",
     "apl": "_reference/data/raidsim/apls/warlock/affliction-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1358,7 +1358,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-warlock-demonology.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-warlock-demonology.json",
     "apl": "_reference/data/raidsim/apls/warlock/demonology-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1413,7 +1413,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-warlock-destruction.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-warlock-destruction.json",
     "apl": "_reference/data/raidsim/apls/warlock/sb-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1468,7 +1468,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-warrior-arms.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-warrior-arms.json",
     "apl": "_reference/data/raidsim/apls/warrior/arms-battle-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1523,7 +1523,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-warrior-fury.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-hit-warrior-fury.json",
     "apl": "_reference/data/raidsim/apls/warrior/fury-dw-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1580,7 +1580,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-druid-balance-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-druid-balance-bis.json",
     "apl": "_reference/data/raidsim/apls/druid/balance-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1633,7 +1633,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-druid-feral-combat-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-druid-feral-combat-bis.json",
     "apl": "_reference/data/raidsim/apls/druid/feral-cat-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1694,7 +1694,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-hunter-beast-mastery-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-hunter-beast-mastery-bis.json",
     "apl": "_reference/data/raidsim/apls/hunter/bm-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1751,7 +1751,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-hunter-hybrid-beast-mastery-marksmanship-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-hunter-hybrid-beast-mastery-marksmanship-bis.json",
     "apl": "_reference/data/raidsim/apls/hunter/bm-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1808,7 +1808,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-hunter-marksmanship-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-hunter-marksmanship-bis.json",
     "apl": "_reference/data/raidsim/apls/hunter/mm-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1865,7 +1865,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-hunter-survival-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-hunter-survival-bis.json",
     "apl": "_reference/data/raidsim/apls/hunter/melee-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1928,7 +1928,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-mage-arcane-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-mage-arcane-bis.json",
     "apl": "_reference/data/raidsim/apls/mage/arcane-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -1981,7 +1981,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-mage-fire-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-mage-fire-bis.json",
     "apl": "_reference/data/raidsim/apls/mage/fire-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2034,7 +2034,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-mage-frost-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-mage-frost-bis.json",
     "apl": "_reference/data/raidsim/apls/mage/frost-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2089,7 +2089,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-mage-hybrid-arcane-frost-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-mage-hybrid-arcane-frost-bis.json",
     "apl": "_reference/data/raidsim/apls/mage/frost-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2144,7 +2144,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-mage-hybrid-fire-frost-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-mage-hybrid-fire-frost-bis.json",
     "apl": "_reference/data/raidsim/apls/mage/frostfire-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2195,7 +2195,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-paladin-hybrid-protection-retribution-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-paladin-hybrid-protection-retribution-bis.json",
     "apl": "_reference/data/raidsim/apls/paladin/ret-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2256,7 +2256,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-paladin-retribution-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-paladin-retribution-bis.json",
     "apl": "_reference/data/raidsim/apls/paladin/ret-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2319,7 +2319,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-priest-hybrid-discipline-holy-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-priest-hybrid-discipline-holy-bis.json",
     "apl": "_reference/data/raidsim/apls/priest/smite-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2372,7 +2372,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-priest-shadow-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-priest-shadow-bis.json",
     "apl": "_reference/data/raidsim/apls/priest/shadow-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2423,7 +2423,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-rogue-assassination-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-rogue-assassination-bis.json",
     "apl": "_reference/data/raidsim/apls/rogue/assassination-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2480,7 +2480,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-rogue-combat-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-rogue-combat-bis.json",
     "apl": "_reference/data/raidsim/apls/rogue/combat-daggers-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2594,7 +2594,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-rogue-hybrid-assassination-subtlety-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-rogue-hybrid-assassination-subtlety-bis.json",
     "apl": "_reference/data/raidsim/apls/rogue/subtlety-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2651,7 +2651,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-rogue-subtlety-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-rogue-subtlety-bis.json",
     "apl": "_reference/data/raidsim/apls/rogue/subtlety-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2708,7 +2708,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-shaman-elemental-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-shaman-elemental-bis.json",
     "apl": "_reference/data/raidsim/apls/shaman/elemental-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2761,7 +2761,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-shaman-enhancement-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-shaman-enhancement-bis.json",
     "apl": "_reference/data/raidsim/apls/shaman/enhancement-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2879,7 +2879,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-warlock-affliction-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-warlock-affliction-bis.json",
     "apl": "_reference/data/raidsim/apls/warlock/affliction-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2932,7 +2932,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-warlock-demonology-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-warlock-demonology-bis.json",
     "apl": "_reference/data/raidsim/apls/warlock/demonology-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -2985,7 +2985,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-warlock-destruction-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-warlock-destruction-bis.json",
     "apl": "_reference/data/raidsim/apls/warlock/sb-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3038,7 +3038,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-warlock-hybrid-affliction-destruction-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-warlock-hybrid-affliction-destruction-bis.json",
     "apl": "_reference/data/raidsim/apls/warlock/sb-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3091,7 +3091,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-warrior-arms-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-warrior-arms-bis.json",
     "apl": "_reference/data/raidsim/apls/warrior/arms-battle-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3142,7 +3142,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-warrior-fury-bis.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-w-warrior-fury-bis.json",
     "apl": "_reference/data/raidsim/apls/warrior/fury-dw-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3197,7 +3197,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-druid-balance.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-druid-balance.json",
     "apl": "_reference/data/raidsim/apls/druid/balance-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3250,7 +3250,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-druid-feral-combat.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-druid-feral-combat.json",
     "apl": "_reference/data/raidsim/apls/druid/feral-cat-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3311,7 +3311,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-hunter-beast-mastery.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-hunter-beast-mastery.json",
     "apl": "_reference/data/raidsim/apls/hunter/bm-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3366,7 +3366,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-hunter-hybrid-beast-mastery-marksmanship.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-hunter-hybrid-beast-mastery-marksmanship.json",
     "apl": "_reference/data/raidsim/apls/hunter/bm-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3421,7 +3421,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-hunter-hybrid-beast-mastery-survival.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-hunter-hybrid-beast-mastery-survival.json",
     "apl": "_reference/data/raidsim/apls/hunter/melee-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3484,7 +3484,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-hunter-marksmanship.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-hunter-marksmanship.json",
     "apl": "_reference/data/raidsim/apls/hunter/mm-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3539,7 +3539,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-hunter-survival.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-hunter-survival.json",
     "apl": "_reference/data/raidsim/apls/hunter/melee-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3602,7 +3602,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-mage-arcane.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-mage-arcane.json",
     "apl": "_reference/data/raidsim/apls/mage/arcane-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3655,7 +3655,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-mage-fire.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-mage-fire.json",
     "apl": "_reference/data/raidsim/apls/mage/fire-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3708,7 +3708,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-mage-frost.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-mage-frost.json",
     "apl": "_reference/data/raidsim/apls/mage/frost-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3763,7 +3763,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-mage-hybrid-arcane-frost.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-mage-hybrid-arcane-frost.json",
     "apl": "_reference/data/raidsim/apls/mage/frost-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3818,7 +3818,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-mage-hybrid-fire-frost.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-mage-hybrid-fire-frost.json",
     "apl": "_reference/data/raidsim/apls/mage/frostfire-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3869,7 +3869,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-paladin-hybrid-holy-retribution.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-paladin-hybrid-holy-retribution.json",
     "apl": "_reference/data/raidsim/apls/paladin/shockadin-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3930,7 +3930,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-paladin-hybrid-protection-retribution.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-paladin-hybrid-protection-retribution.json",
     "apl": "_reference/data/raidsim/apls/paladin/ret-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -3993,7 +3993,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-paladin-retribution.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-paladin-retribution.json",
     "apl": "_reference/data/raidsim/apls/paladin/ret-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4056,7 +4056,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-priest-hybrid-discipline-holy.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-priest-hybrid-discipline-holy.json",
     "apl": "_reference/data/raidsim/apls/priest/smite-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4109,7 +4109,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-priest-shadow.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-priest-shadow.json",
     "apl": "_reference/data/raidsim/apls/priest/shadow-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4160,7 +4160,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-rogue-assassination.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-rogue-assassination.json",
     "apl": "_reference/data/raidsim/apls/rogue/assassination-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4217,7 +4217,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-rogue-combat.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-rogue-combat.json",
     "apl": "_reference/data/raidsim/apls/rogue/combat-daggers-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4274,7 +4274,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-rogue-hybrid-assassination-combat.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-rogue-hybrid-assassination-combat.json",
     "apl": "_reference/data/raidsim/apls/rogue/combat-daggers-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4331,7 +4331,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-rogue-hybrid-assassination-subtlety.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-rogue-hybrid-assassination-subtlety.json",
     "apl": "_reference/data/raidsim/apls/rogue/subtlety-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4388,7 +4388,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-rogue-subtlety.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-rogue-subtlety.json",
     "apl": "_reference/data/raidsim/apls/rogue/subtlety-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4445,7 +4445,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-shaman-elemental.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-shaman-elemental.json",
     "apl": "_reference/data/raidsim/apls/shaman/elemental-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4498,7 +4498,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-shaman-enhancement.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-shaman-enhancement.json",
     "apl": "_reference/data/raidsim/apls/shaman/enhancement-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4563,7 +4563,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-shaman-hybrid-elemental-enhancement.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-shaman-hybrid-elemental-enhancement.json",
     "apl": "_reference/data/raidsim/apls/shaman/enhancement-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4628,7 +4628,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-warlock-affliction.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-warlock-affliction.json",
     "apl": "_reference/data/raidsim/apls/warlock/affliction-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4681,7 +4681,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-warlock-demonology.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-warlock-demonology.json",
     "apl": "_reference/data/raidsim/apls/warlock/demonology-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4734,7 +4734,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-warlock-destruction.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-warlock-destruction.json",
     "apl": "_reference/data/raidsim/apls/warlock/sb-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4787,7 +4787,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-warlock-hybrid-affliction-destruction.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-warlock-hybrid-affliction-destruction.json",
     "apl": "_reference/data/raidsim/apls/warlock/fire-destro-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4840,7 +4840,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-warrior-arms.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-warrior-arms.json",
     "apl": "_reference/data/raidsim/apls/warrior/arms-battle-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4893,7 +4893,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-warrior-fury.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psw-warrior-fury.json",
     "apl": "_reference/data/raidsim/apls/warrior/fury-dw-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -4948,7 +4948,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-druid-balance.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-druid-balance.json",
     "apl": "_reference/data/raidsim/apls/druid/balance-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5003,7 +5003,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-druid-feral-combat.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-druid-feral-combat.json",
     "apl": "_reference/data/raidsim/apls/druid/feral-cat-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5066,7 +5066,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-hunter-beast-mastery.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-hunter-beast-mastery.json",
     "apl": "_reference/data/raidsim/apls/hunter/bm-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5125,7 +5125,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-hunter-hybrid-beast-mastery-marksmanship.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-hunter-hybrid-beast-mastery-marksmanship.json",
     "apl": "_reference/data/raidsim/apls/hunter/bm-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5184,7 +5184,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-hunter-hybrid-beast-mastery-survival.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-hunter-hybrid-beast-mastery-survival.json",
     "apl": "_reference/data/raidsim/apls/hunter/melee-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5249,7 +5249,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-hunter-marksmanship.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-hunter-marksmanship.json",
     "apl": "_reference/data/raidsim/apls/hunter/mm-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5308,7 +5308,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-hunter-survival.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-hunter-survival.json",
     "apl": "_reference/data/raidsim/apls/hunter/melee-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5373,7 +5373,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-mage-arcane.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-mage-arcane.json",
     "apl": "_reference/data/raidsim/apls/mage/arcane-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5428,7 +5428,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-mage-fire.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-mage-fire.json",
     "apl": "_reference/data/raidsim/apls/mage/fire-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5483,7 +5483,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-mage-frost.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-mage-frost.json",
     "apl": "_reference/data/raidsim/apls/mage/frost-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5540,7 +5540,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-mage-hybrid-arcane-frost.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-mage-hybrid-arcane-frost.json",
     "apl": "_reference/data/raidsim/apls/mage/frost-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5597,7 +5597,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-mage-hybrid-fire-frost.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-mage-hybrid-fire-frost.json",
     "apl": "_reference/data/raidsim/apls/mage/frostfire-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5650,7 +5650,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-paladin-hybrid-holy-retribution.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-paladin-hybrid-holy-retribution.json",
     "apl": "_reference/data/raidsim/apls/paladin/shockadin-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5715,7 +5715,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-paladin-hybrid-protection-retribution.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-paladin-hybrid-protection-retribution.json",
     "apl": "_reference/data/raidsim/apls/paladin/ret-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5780,7 +5780,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-paladin-retribution.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-paladin-retribution.json",
     "apl": "_reference/data/raidsim/apls/paladin/ret-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5845,7 +5845,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-priest-hybrid-discipline-holy.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-priest-hybrid-discipline-holy.json",
     "apl": "_reference/data/raidsim/apls/priest/smite-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5900,7 +5900,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-priest-shadow.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-priest-shadow.json",
     "apl": "_reference/data/raidsim/apls/priest/shadow-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -5953,7 +5953,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-rogue-assassination.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-rogue-assassination.json",
     "apl": "_reference/data/raidsim/apls/rogue/assassination-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -6012,7 +6012,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-rogue-combat.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-rogue-combat.json",
     "apl": "_reference/data/raidsim/apls/rogue/combat-daggers-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -6071,7 +6071,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-rogue-hybrid-assassination-combat.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-rogue-hybrid-assassination-combat.json",
     "apl": "_reference/data/raidsim/apls/rogue/combat-daggers-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -6130,7 +6130,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-rogue-hybrid-assassination-subtlety.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-rogue-hybrid-assassination-subtlety.json",
     "apl": "_reference/data/raidsim/apls/rogue/subtlety-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -6189,7 +6189,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-rogue-subtlety.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-rogue-subtlety.json",
     "apl": "_reference/data/raidsim/apls/rogue/subtlety-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -6248,7 +6248,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-shaman-elemental.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-shaman-elemental.json",
     "apl": "_reference/data/raidsim/apls/shaman/elemental-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -6303,7 +6303,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-shaman-enhancement.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-shaman-enhancement.json",
     "apl": "_reference/data/raidsim/apls/shaman/enhancement-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -6370,7 +6370,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-shaman-hybrid-elemental-enhancement.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-shaman-hybrid-elemental-enhancement.json",
     "apl": "_reference/data/raidsim/apls/shaman/enhancement-dps-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -6437,7 +6437,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-warlock-affliction.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-warlock-affliction.json",
     "apl": "_reference/data/raidsim/apls/warlock/affliction-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -6492,7 +6492,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-warlock-demonology.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-warlock-demonology.json",
     "apl": "_reference/data/raidsim/apls/warlock/demonology-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -6547,7 +6547,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-warlock-destruction.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-warlock-destruction.json",
     "apl": "_reference/data/raidsim/apls/warlock/sb-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -6602,7 +6602,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-warlock-hybrid-affliction-destruction.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-warlock-hybrid-affliction-destruction.json",
     "apl": "_reference/data/raidsim/apls/warlock/fire-destro-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -6657,7 +6657,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-warrior-arms.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-warrior-arms.json",
     "apl": "_reference/data/raidsim/apls/warrior/arms-battle-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -6712,7 +6712,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-warrior-fury.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-psh-warrior-fury.json",
     "apl": "_reference/data/raidsim/apls/warrior/fury-dw-raid-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -6769,7 +6769,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-tw-druid.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-tw-druid.json",
     "apl": "_reference/data/raidsim/apls/druid/feral-bear-tank-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -6873,7 +6873,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-tw-paladin.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-tw-paladin.json",
     "apl": "_reference/data/raidsim/apls/paladin/prot-tank-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,
@@ -7017,7 +7017,7 @@
    ],
    "differences": [],
    "config": {
-    "file": "C:/Users/leohu/.wow-forever-tools/wowsims-forever-y/bench/gearopt-tw-warrior.json",
+    "file": "~/.wow-forever-tools/wowsims-forever-y/bench/gearopt-tw-warrior.json",
     "apl": "_reference/data/raidsim/apls/warrior/prot-tank-raid.apl.json",
     "buffs": "full",
     "targetLevel": 0,

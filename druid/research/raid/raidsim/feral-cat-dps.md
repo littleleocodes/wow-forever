@@ -4,26 +4,27 @@
 
 | Build | Split | DPS | ± | vs best | Threat | OOM s | Scorer |
 |---|---|---|---|---|---|---|---|
-| sim preset: Cat | - | 549 | 20 | +0.0% | 404 | 37 | - |
-| feral-combat-shifting-power-raid | 9/33/9 | 545 | 19 | -0.7% | 402 | 37 | +82.9% |
-| `feral-combat-open-raid` | 9/32/10 | 537 | 20 | -2.1% | 396 | 38 | +79.2% |
-| sim preset: Hybrid | - | 501 | 17 | -8.6% | 371 | 42 | - |
-| `opt-feral-cat-dps-raid-dps` | 9/30/12 | 475 | 20 | -13.4% | 337 | 0 | +87.2% |
-| `feral-cat-dps` | 9/32/10 | 466 | 19 | -15.0% | 331 | 0 | +81.0% |
+| sim preset: Cat | - | 557 | 20 | +0.0% | 411 | 24 | - |
+| feral-combat-shifting-power-raid | 9/33/9 | 553 | 19 | -0.6% | 409 | 23 | +82.9% |
+| `feral-combat-open-raid` | 9/32/10 | 546 | 19 | -1.8% | 404 | 24 | +79.2% |
+| sim preset: Hybrid | - | 512 | 18 | -8.0% | 380 | 26 | - |
+| `opt-feral-cat-dps-raid-dps` | 9/30/12 | 475 | 20 | -14.6% | 337 | 0 | +87.2% |
+| `feral-cat-dps` | 9/32/10 | 466 | 19 | -16.2% | 331 | 0 | +81.0% |
 
 ## Damage shares (`sim preset: Cat`, simulator actions)
 
 | Action | Share |
 |---|---|
-| Rip | 35.2% |
-| Shred | 22.0% |
-| Auto Attack | 19.9% |
-| Rake | 19.1% |
-| Ferocious Bite | 2.2% |
+| Rip | 34.3% |
+| Shred | 22.2% |
+| Auto Attack | 19.3% |
+| Rake | 18.4% |
+| Ferocious Bite | 2.5% |
+| Demonic Rune | 1.7% |
 | Goblin Sapper Charge | 1.2% |
 | spell 18211 | 0.4% |
 
-Mapped onto the spec model's sources: `rip` 36%, `shred` 22%, `white` 20%, `claw_rake` 19%, `ferocious_bite` 2%; 2% of the damage matched no source (raidsim/calibrate.py writes the mapped split into the model's base shares).
+Mapped onto the spec model's sources: `rip` 35%, `shred` 23%, `white` 20%, `claw_rake` 19%, `ferocious_bite` 3%; 3% of the damage matched no source (raidsim/calibrate.py writes the mapped split into the model's base shares).
 
 
 Scorer = the expected-value stats model's score of the same allocation for its raid profile (relative to a talentless character; only comparable within a spec model). Talent strings sent to the sim:

@@ -42,7 +42,7 @@ The Fury raid build the open talent search found on 2026-11-08: every legal 51-p
 | **Improved Whirlwind** | 2/2 | **NEW** | Reduces the cooldown of your Whirlwind ability by 2 seconds and increases the damage it deals to the closest enemy by 30%. |
 | **Flurry** | 3/3 | changed | Increases your melee attack speed by 30% for your next 3 swings after dealing a melee critical strike. |
 | **Bloodthirst** | 1/1 | changed | Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec. |
-| **Blood Craze** | 2/3 | changed | Regenerates 2% of your total Health over 6 sec after being the victim of a critical strike or suffering more than 20% of your maximum Health from a single attack. |
+| **Booming Voice** | 2/5 | changed | Increases the area of effect of your Shouts by 20% and reduces their Rage cost by 10%. Also reduces the Rage cost of Piercing Howl by 10%. |
 
 ### Protection (2)
 
@@ -164,6 +164,7 @@ Damage by ability:
 - Talents the simulator measures at 0 DPS in this build (tier fillers; the filler audit may move them): Deflection, Improved Rend, Improved Tactical Mastery, Booming Voice, Lingering Rage.
 - Simulator numbers are the community's model of the beta (wowsims/forever 16e8542 (client 70790) with this project's patches), not in-game measurements.
 - 2026-11-08 filler audit (raidsim/filler_audit.py, user question on zero-value fillers): points the simulator measures at 0 moved, one at a time, to talents that help in a real raid (interrupt protection, threat, mana, range, survival; the simulator cannot see these, so the order is our judgment) or that gain DPS: Booming Voice -> Blood Craze (survival); Lingering Rage -> Blood Craze (survival). Net +0.00% on a third seed.
+- 2026-11-23 trash point: Blood Craze 2 -> Booming Voice 2 (Blood Craze heals a damage dealer who should not be hit; Booming Voice makes the shouts longer and wider all raid; the user, via the audit session: only points that do nothing in a raid move, to a talent used on trash). The full raid, which ranks the page, is bit for bit the same (10,000 fights, seeds 1 and 2); the training dummy moves 497.36 -> 497.00 and 497.05 -> 497.08 because the dummy's warrior casts his own Battle Shout, which Booming Voice lengthens: taken as an exception to the exact rule, the audit session's ruling.
 
 ## Open questions (verify in the live game)
 

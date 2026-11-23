@@ -4,9 +4,9 @@
 
 | Build | Split | Training dummy | Level-60 dummy | Raid | Maximum | Maximum, 60 s |
 |---|---|---|---|---|---|---|
-| `melee-survival-raid` | 5/11/35 | 393 | 447 | 811 | 811 | 850 |
-| `survival-raptor-raid` | 16/4/31 | 348 | 411 | 887 | 887 | 923 |
-| sim preset: SV Melee | - | 347 | 410 | 891 | 891 | 928 |
+| `melee-survival-raid` | 5/11/35 | 394 | 449 | 812 | 812 | 843 |
+| `survival-raptor-raid` | 16/4/31 | 349 | 413 | 890 | 890 | 926 |
+| sim preset: SV Melee | - | 349 | 412 | 894 | 894 | 934 |
 
 - **training dummy**: a boss-level (63) training dummy with only your own buffs (the class's self-buffs and the spec's standard consumables, no raid or party buffs, no debuffs from others), execute phases as a dying boss, phase-1 gear, 180 s: the setting that ranks the raid DPS builds (Forever)
 - **level-60 dummy**: an in-game style dummy: level 60, never dies (no execute phase), your own buffs and consumables only (Forever; the Classic sim: no buffs and no consumables), phase-1 gear, 180 s
@@ -20,9 +20,9 @@ Each build from the training dummy to the raid, one group of raid buffs at a tim
 
 | Build | Dummy | + mana | + armor | + physical | + spell | + rest | Raid |
 |---|---|---|---|---|---|---|---|
-| `melee-survival-raid` | 393 | +10% | +32% | +39% | +5% | +21% | 811 |
-| `survival-raptor-raid` | 348 | +32% | +44% | +49% | +5% | +25% | 887 |
-| sim preset: SV Melee | 347 | +32% | +44% | +49% | +7% | +24% | 891 |
+| `melee-survival-raid` | 394 | +9% | +32% | +39% | +5% | +20% | 812 |
+| `survival-raptor-raid` | 349 | +32% | +44% | +49% | +5% | +25% | 890 |
+| sim preset: SV Melee | 349 | +32% | +44% | +49% | +7% | +24% | 894 |
 
 Groups: **mana** mana_spring_totem, mana_tide_totems, greater_blessing_of_wisdom, judgement_of_wisdom; **armor** sunder_armor, expose_armor, faerie_fire, curse_of_recklessness; **physical** battle_shout, greater_blessing_of_might, windfury_totem, strength_of_earth_totem, leader_of_the_pack, trueshot_aura, hunters_mark, gift_of_arthas; **spell** arcane_brilliance, moonkin_aura, curse_of_elements, judgement_of_the_crusader. A spec's own raid buff stays its own (the raid setting's rule). The order matters a little: a buff is worth more on top of the ones before it.
 
@@ -32,9 +32,9 @@ Average DPS on the training dummy (no execute phase) if the fight lasts this lon
 
 | Build | 1 min | 2 min | 3 min | 4 min | 6 min |
 |---|---|---|---|---|---|
-| `melee-survival-raid` | 452 | 422 | 393 | 377 | 363 |
-| `survival-raptor-raid` | 477 | 362 | 348 | 322 | 310 |
-| sim preset: SV Melee | 477 | 361 | 347 | 321 | 309 |
+| `melee-survival-raid` | 449 | 419 | 394 | 376 | 364 |
+| `survival-raptor-raid` | 481 | 363 | 349 | 323 | 311 |
+| sim preset: SV Melee | 480 | 362 | 349 | 323 | 310 |
 
 Gear presets: raid `hunter-project-hunter_melee_p1.p1opt.gear.json`, maximum `hunter-project-hunter_melee_p1.p1opt.gear.json`. `opt-<spec>-parse` is the scorer's parse build (personal DPS only, the raid brings every buff); the raid builds bring their own buff.
 

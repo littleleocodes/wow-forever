@@ -109,6 +109,17 @@ class DB:
         import bind_types as BT
         import gear_lists as GLs
         self.bind, self.standing_of, self.ranks = BT.load(), GLs.standing, GLs.RANKS
+        # (2026-11-23b) an enchant's reagents and their classes, for the cell's "needs" (bind_types --extract-enchant-reagents)
+        import csv
+        self.ench_reagents, self.reagent_items = {}, {}
+        er = BT.CLIENT_REAGENTS / "SpellReagents-enchants.csv"
+        if er.exists():
+            for row in csv.DictReader(open(er, encoding="utf-8")):
+                self.ench_reagents[(int(row["effect"]), int(row["item"]))] = [(int(x.split(":")[0]), int(x.split(":")[1]))
+                                                                            for x in row["reagents"].split(";") if x]
+            for row in csv.DictReader(open(BT.CLIENT_REAGENTS / "reagent-items.csv", encoding="utf-8")):
+                self.reagent_items[int(row["item"])] = ((int(row["class"] or -1), int(row["subclass"] or -1)), row["name"] or row["item"])
+        self.disenchant = GLs.DISENCHANT
 
     def raid(self, item, made=()):
         """The raid an item or enchant entry belongs to (RAID_ZONES), or None; `made`: the names made from raid materials."""
@@ -184,7 +195,25 @@ class DB:
             url = f"{WOWHEAD}/spell={e['spellId']}"
         else:
             url = f"{WOWHEAD}/item={e['itemId']}" if e.get("itemId") else None
-        return {"name": e.get("name", f"enchant {effect_id}"), "url": url, "effect": effect_id}   # (effect: page_lint's gear row)
+        out = {"name": e.get("name", f"enchant {effect_id}"), "url": url, "effect": effect_id}   # (effect: page_lint's gear row)
+        needs = self.enchant_needs(e)
+        if needs:
+            out["needs"] = needs
+        return out
+
+    def enchant_needs(self, e):
+        """"needs Essence of Air x2; Timbermaw Hold, Honored" (2026-11-23b): the reagents beyond dusts, essences and shards, and the
+        formula's reputation and standing; "" when it needs neither."""
+        parts = []
+        reag = self.ench_reagents.get((e.get("effectId"), int(e.get("itemId") or 0))) or []
+        mats = [(self.reagent_items.get(i, (None, str(i)))[1], c) for i, c in reag
+                if i not in self.disenchant and self.reagent_items.get(i, ((None, None),))[0] != (7, 12)]
+        if mats:
+            parts.append("needs " + ", ".join(f"{n}" + (f" x{c}" if c > 1 else "") for n, c in mats))
+        f, r, _ = self.standing_of({"id": int(e.get("itemId") or 0), "sources": e.get("sources") or []}, self.bind.get(int(e.get("itemId") or 0)) or {})
+        if f is not None and r is not None:
+            parts.append(f"{self.factions.get(f, f'faction {f}')}, {self.ranks.get(r, r)}")
+        return "; ".join(parts)
 
     def rows(self, gear_path, side=None):
         """[{slot, id, name, url, ilvl, quality, source, enchant?}] for a gear set file, empty slots left out; `side` for a side's set."""
@@ -223,9 +252,11 @@ def skipped_ids():
     return {x["id"] for lst in d.get("lists", {}).values() for c in lst.get("classes", {}).values() for x in c.get("skipped_matters") or []}
 
 
-def support_lists(sets_rec, files, db, skipped):
+def support_lists(sets_rec, files, db, skipped, cls=None, weights=None, valuer=None):
     """{list key: {...}} for a tank's or healer's sets made under the lists (2026-11-23): `sets_rec` {tier: the maker's record of the set}
-    (tank-gear.json's class entry, heal-gear.json's sets), `files` {tier: set file}; the rows with kinds and marks, the currency."""
+    (tank-gear.json's class entry, heal-gear.json's sets), `files` {tier: set file}; the rows with kinds and marks, the currency. Since
+    2026-11-23 (the audit session, on the healers' Artisan's Tier pieces) also rule 3's mark and its fallback, as the damage pages carry
+    them: `weights` {tier: the maker's weights for that set}, `valuer` for weights that are not the simulator's (the healers')."""
     out = {}
     for t in LIST_KEYS:
         g, f = sets_rec.get(t) or {}, files.get(t)
@@ -233,14 +264,76 @@ def support_lists(sets_rec, files, db, skipped):
             continue
         rows = db.rows(f)
         kinds, marks = g.get("kinds") or {}, g.get("marks") or {}
+        set_items = json.load(open(resolve(f), encoding="utf-8")).get("items") or []
         for row in rows:
             row["kinds"] = kinds.get(str(row["index"])) or []
             row["marks"] = marks.get(str(row["index"])) or {}
             if row["id"] in skipped:
                 row["effect_not_simulated"] = True
+            why = hard_why(db.items.get(row["id"]), row["kinds"], row["marks"])   # (2026-11-23b, rule 3) a mark and a fallback
+            if why:
+                w = (weights or {}).get(t) or {}
+                fb = fallback(cls, t, set_items, row["index"], w, valuer=valuer) if cls and w else None
+                row["hard"] = {"why": why, **({"fallback": fb.get("name"), "fallback_url": f"{WOWHEAD}/item={fb['id']}"} if fb else {})}
         out[t] = {"list": g.get("list"), "rules": g.get("rules"), "rows": rows, "ilvl": g.get("ilvl"), "currency_cost": g.get("currency_cost"),
                   "faction_alternatives": g.get("faction_alternatives") or [], "pvp_alternatives": g.get("pvp_alternatives") or []}
     return out
+
+
+_FB = {}
+RAIDS_OPEN = "2026-12-09"   # The Barrow Deeps, Hyjal Summit and Onyxia's Lair (gear_lists: new_raid, onyxia)
+
+
+def _fb_ctx():
+    """gear_tiers, its database, zones and the lists' context, loaded once (the fallbacks' pools and picker)."""
+    if not _FB:
+        import argparse
+        import gear_tiers as GT
+        repo = R.repo_path(argparse.Namespace(repo=None))
+        gdb, zones = GT.load_db(repo)[:2]
+        _FB.update(GT=GT, db=gdb, zones=zones, ctx=GT.rules_ctx(zones, repo), repo=repo, pickers={})
+    return _FB
+
+
+def hard_why(it, kinds, marks):
+    """Why most players cannot simply get an item (2026-11-23b, rule 3), or None: an epic only the auction house gives, an item that
+    needs a profession, a raid reward before its raid opens."""
+    ks = set(kinds or [])
+    if it and it.get("quality") == 4 and ks and ks <= {"world_drop", "auction"}:
+        return "an epic only the auction house sells (a world drop)"
+    if (marks or {}).get("profession"):
+        return f"needs {marks['profession']}"
+    if ks & {"new_raid", "onyxia"} and not ks - {"new_raid", "onyxia", "molten_core", "later_raid"}:
+        return f"a raid reward, from {RAIDS_OPEN}"
+    return None
+
+
+def fallback(cls, tier, items, slot, w, nopvp=False, side=None, valuer=None):
+    """The best item by the weights `w` for `slot` in the list's pool that carries no rule-3 mark and repeats no unique-equipped item of
+    the set (gear_lists' helpers: the picker's fits, G.value), or None. Not raced (the first pass). `valuer(item, w)` replaces G.value
+    for a maker with weights of its own (the healers: heal_gear's lab weights, 2026-11-23)."""
+    f = _fb_ctx()
+    GT, gdb, ctx = f["GT"], f["db"], f["ctx"]
+    key = (cls, tier, nopvp, side)
+    if key not in f["pickers"]:
+        pool = GT.pool_of(tier, f["zones"], f["repo"], nopvp=nopvp, side=side)
+        f["pickers"][key] = (pool, GT.G.class_picker(f["repo"], cls, gdb, pool)[2])
+    pool, greedy = f["pickers"][key]
+    cur = gdb.get((items[slot] or {}).get("id"))
+    taken = GT.GL._taken([dict(x) if x else {} for x in items[:17]], slot, gdb, GT.G)
+    best = None
+    for cand in gdb.values():
+        if not cur or cand["id"] == cur["id"] or cand.get("type") != cur.get("type") or not pool(cand):
+            continue
+        if not greedy.fits(cand, slot, cur) or GT.GL._uses(cand, GT.G) & taken:
+            continue
+        ks = [k for k, _ in GT.GL.item_kinds(cand, ctx)]
+        if hard_why(cand, ks, GT.GL.marks([{"id": cand["id"]}], tier, gdb, ctx).get("0") or {}):
+            continue
+        v = valuer(cand, w) if valuer else GT.G.value(cand, w, slot)
+        if best is None or v > best[0]:
+            best = (v, cand)
+    return best[1] if best else None
 
 
 def list_sets(r, db, skipped):
@@ -255,14 +348,20 @@ def list_sets(r, db, skipped):
             g = gear.get(t + v)
             if not isinstance(g, dict) or not g.get("rules") or not g.get("gear"):
                 continue
-            rows = db.rows(g["gear"], side={"-alliance": "Alliance", "-horde": "Horde"}.get(v.replace("-nopvp", "")))
+            side_ = {"-alliance": "Alliance", "-horde": "Horde"}.get(v.replace("-nopvp", ""))
+            rows = db.rows(g["gear"], side=side_)
             kinds, marks = g.get("kinds") or {}, g.get("marks") or {}
+            set_items = json.load(open(resolve(g["gear"]), encoding="utf-8")).get("items") or []
             alts = {(a.get("slot"), a.get("item")): a for a in g.get("faction_alternatives") or []}
             for row in rows:
                 row["kinds"] = kinds.get(str(row["index"])) or []
                 row["marks"] = marks.get(str(row["index"])) or {}
                 if row["id"] in skipped:
                     row["effect_not_simulated"] = True
+                why = hard_why(db.items.get(row["id"]), row["kinds"], row["marks"])   # (2026-11-23b, rule 3) a mark and a fallback
+                if why:
+                    fb = fallback(r["class"], t, set_items, row["index"], g.get("weights") or {}, nopvp="-nopvp" in v, side=side_)
+                    row["hard"] = {"why": why, **({"fallback": fb.get("name"), "fallback_url": f"{WOWHEAD}/item={fb['id']}"} if fb else {})}
                 a = alts.get((row["index"], row["id"]))
                 if a and a.get("alternative"):   # (2026-11-23) the other side's item for a one-faction item, named in the row
                     row["faction_alt"] = {"faction": a.get("faction"), "for": a.get("for"), "name": a.get("alternative_name"),
@@ -278,6 +377,17 @@ def list_sets(r, db, skipped):
                           "pvp_alternatives": g.get("pvp_alternatives") or [], "budget": g.get("budget"),
                           "close_call": bool((g.get("confirm_margin") or {}).get("close_call")), "chosen_source": g.get("chosen_source"),
                           **({"dps": round(sum(dps) / len(dps), 1), "dps_seeds": len(dps)} if dps else {})}
+    # (2026-11-23b) the "if you have the rank" variant of each True list: the slots it changes, both sides' items, the DPS it adds
+    rv = (r.get("lists") or {}).get("rank_variant") or {}
+    for t in ("prebis", "bis"):
+        v = rv.get(t) or {}
+        if t in out and v.get("slots"):
+            out[t]["rank_variant"] = {"gain": v.get("gain"), "fights": v.get("fights"), "slots": [
+                {"slot": MB.SLOTS[x["slot"]] if x["slot"] < len(MB.SLOTS) else "?", "name": x.get("name"), "url": f"{WOWHEAD}/item={x['item']}",
+                 **({"main_name": x.get("main_name"), "main_url": f"{WOWHEAD}/item={x['main_item']}"} if x.get("main_item") else {}),
+                 **({"faction": x["faction"].get("faction"), "twin_for": x["faction"].get("for"), "twin_name": x["faction"].get("alternative_name"),
+                     "twin_url": f"{WOWHEAD}/item={x['faction']['alternative']}"} if (x.get("faction") or {}).get("alternative") else {})}
+                for x in v["slots"]]}
     return out
 
 
@@ -357,7 +467,8 @@ def support_sets(classes, db, repo, apiv):
                     if row.get("link"):
                         sim[f"{t}-raid"] = f"{SITE}/{e['sim_spec']}/#{row['link']}"
         out[f"{cls}|{spec}|tank"] = {"class": cls, "spec": spec, "role": "tank", "gear": gear, "ilvl": ilvl, "sim": sim,
-                                     "build": r.get("build"), "lists": support_lists(r, sets, db, skipped_ids())}
+                                     "build": r.get("build"), "lists": support_lists(
+                                         r, sets, db, skipped_ids(), cls=cls, weights={t: (r.get(t) or {}).get("weights") or {} for t in sets})}
     hg = ROOT / "_reference/data/heallab/heal_gear.py"
     if hg.exists():
         HG = _load("heal_gear", hg)
@@ -372,7 +483,10 @@ def support_sets(classes, db, repo, apiv):
                 ilvl = {t: v.get("ilvl") for t, v in sets.items()}
                 hrec = ((json.load(open(hg.parent / "heal-gear.json", encoding="utf-8")) if (hg.parent / "heal-gear.json").exists() else {})
                         .get("specs") or {}).get(f"{cls}|{spec}") or {}
-                lists = support_lists(hrec.get("sets") or {}, {t: v["gear"] for t, v in sets.items()}, db, skipped_ids())
+                hw = {t: {k: x["w"] for k, x in ((v or {}).get("weights") or {}).items() if isinstance(x, dict) and "w" in x}
+                      for t, v in (hrec.get("weights") or {}).items() if t != "default"}   # heal_gear's {stat: {w, se, ...}} -> {stat: w}
+                lists = support_lists(hrec.get("sets") or {}, {t: v["gear"] for t, v in sets.items()}, db, skipped_ids(), cls=cls, weights=hw,
+                                      valuer=lambda it, w: HG.value(HG.item_stats(it), w))
                 out[f"{cls}|{spec}|heal"] = {"class": cls, "spec": spec, "role": "heal", "gear": gear, "ilvl": ilvl, "sim": {}, "lists": lists}
     return out
 

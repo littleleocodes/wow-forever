@@ -27,7 +27,7 @@ gets nothing for Improved Scorch; page `_reference/raid-buff-values.md`; Forever
 are analytic), `render_raidsim_sections.py` (class README sections incl. a Classic Era table + `_reference/raidsim-summary.md`),
 `rebuild.py --steps raid[,adopt]` (DPS **and tank** models: calibrate ↔ optimize (seeded with the hand drafts) ↔ race,
 promotion of the best round, adoption ≥2%) and `--steps classic` (specs, calibrate + run per Classic spec, then
-`scorer/classic_check.py --write`, which exits 0). Toolchain: `C:/Users/leohu/.wow-forever-tools/`.
+`scorer/classic_check.py --write`, which exits 0). Toolchain: `~/.wow-forever-tools/`.
 
 **Sim facts:** Forever fork 40be98e, wowsims/classic 7779ebb (2026-09-26); full buff sets duplicate the specs' own buff
 talents (Classic RaidBuffs: TSA, LotP, Moonkin, Sanctity; Debuffs: WC, Imp Scorch, ISB) — switched off per spec; Trueshot /

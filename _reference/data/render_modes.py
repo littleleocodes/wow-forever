@@ -350,6 +350,19 @@ def idle_note(cls, b, text, entry=None, spec=None):
         return []
     names = lambda xs: (", ".join(xs[:-1]) + " and " + xs[-1]) if len(xs) > 1 else xs[0]   # noqa: E731
     gates, needs, stays, util = {}, {}, [], []
+    raid = b.get("content") in ("raid", "dungeon")
+    import trash_tags as UTG   # (2026-11-23) not utility_tags: the leveling play check fingerprints that file
+
+    import page_lint as PLB
+    book_ = set(PLB.LG.book(cls))
+
+    def pt(t, r):   # (2026-11-23) a raid page names what a boss-dead point does on trash, or that it is a defensive button
+        tu = UTG.trash_use(cls, t) if raid else None
+        if tu:
+            return f"**{t}** ({r}; on trash: {tu})"
+        if raid and t in book_ and UTG.defensive_button(cls, t):
+            return f"**{t}** ({r}; a defensive button you press)"
+        return f"**{t}** ({r})"
     # a gate is named by the function the talent tables use (gate_kind on the page's own build), so the line and the table agree; the
     # play check of 2026-11-20 wrote its gates as the validator's errors ("gate: Death Wish (tier 5) needs 20 points ...") (2026-11-21)
     import gate_kind as GK
@@ -366,9 +379,9 @@ def idle_note(cls, b, text, entry=None, spec=None):
             u = PL.raid_utility(cls, t)
             mu = re.match(r"(.+)", u) if u else None
         if mt:
-            gates.setdefault(mt.group(1), []).append(f"**{t}** ({r})")
+            gates.setdefault(mt.group(1), []).append(pt(t, r))
         elif mp:
-            needs.setdefault(mp.group(1).strip(), []).append(f"**{t}** ({r})")
+            needs.setdefault(mp.group(1).strip(), []).append(pt(t, r))
         elif mu:
             import page_lint as PL
             if t in set(PL.LG.book(cls)):   # a talent ability (Silence, Feral Charge)
@@ -378,7 +391,17 @@ def idle_note(cls, b, text, entry=None, spec=None):
         elif re.search(r"the raid's .+ itself|ability: |kept: utility", w):
             continue   # the raid's own buff, a situational ability, a value the lab cannot see: not "nothing"
         else:
-            stays.append(f"**{t}** ({r})")
+            stays.append(pt(t, r))
+    if raid:   # (2026-11-23) "no effect on a boss"; "tier point" stays the reason; never "does nothing" for a point that works on trash
+        parts = [f"{names(v)} {'is a tier point' if len(v) == 1 else 'are tier points'} for **{k}**" for k, v in gates.items()]
+        parts += [f"{names(v)} {'is' if len(v) == 1 else 'are'} needed for **{k}**" for k, v in needs.items()]
+        if stays:
+            parts.append(f"{names(stays)}: no more useful legal talent was found for "
+                         f"{('its point' if stays[0].split(';')[0].endswith('(1)') or stays[0].endswith('(1)') else 'its points') if len(stays) == 1 else 'their points'}")
+        out = [f"{PL_BOSS_LINE} " + "; ".join(parts) + ".", ""] if parts else []
+        if util:
+            out += ["**Taken for raid utility:** " + "; ".join(util) + ".", ""]
+        return out
     parts = [f"{names(v)} only count{'s' if len(v) == 1 else ''} toward the points the tree needs before **{k}**" for k, v in gates.items()]
     parts += [f"{names(v)} {'is' if len(v) == 1 else 'are'} needed for **{k}**" for k, v in needs.items()]
     if stays:
@@ -391,6 +414,7 @@ def idle_note(cls, b, text, entry=None, spec=None):
 
 
 PL_IDLE_LINE = "**Points that do nothing for this spec:**"   # page_lint.IDLE_LINE (the check reads around it)
+PL_BOSS_LINE = "**Points with no effect on a boss:**"   # (2026-11-23) the raid pages' header: page_lint.BOSS_LINE
 
 
 def tree_legal(cls, alloc):
@@ -1556,6 +1580,7 @@ def mode_section(cls, spec, mode, builds, nums, src):
                   f"{fw:.0f} s a kill (level-weighted, 20-60) against {wm:.0f} s for this {job} build: {how}. Switch your talents to {spec} "
                   f"at 60 (a respec at a class trainer). The build below is to level as the {job} itself.", ""]
     o += [f"**{link(cls, top, src)}** ({rs.split_of(cls, rs.flat(top))}) — {tree_link(cls, top)}", ""]
+    link_at = len(o)   # (2026-11-23) the note on the points with no effect goes directly under the talent link
     B = rr.builds(cls)
     if top.get("raid_path"):   # a healer or tank spec levels straight into its raid build (user decision, 2026-09-30)
         dv = (DERIVED["leveling"].get(cls) or {}).get(spec) or {}
@@ -1830,7 +1855,7 @@ def mode_section(cls, spec, mode, builds, nums, src):
         play += timing_lines(cls, *timing_src)   # the named conditions, where no guide text below explains them
     o += play + gl + talents + numbers
     if not (mode == "leveling" and top.get("raid_path")):   # a healer's or tank's leveling build is its raid build: the raid page explains it
-        o += idle_note(cls, top, "\n".join(o), entry=(R.get(top["id"]) or {}).get("entry") if mode == "raid" else None, spec=spec)
+        o[link_at:link_at] = idle_note(cls, top, "\n".join(o), entry=(R.get(top["id"]) or {}).get("entry") if mode == "raid" else None, spec=spec)
     if mode == "raid" and not (R.get(top["id"]) or {}).get("tank"):
         # a damage spec that also holds the class's tank builds (the druid's bear in Feral Combat, 2026-10-15): the best tank build with
         # its numbers and gear, as on the Protection pages

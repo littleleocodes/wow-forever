@@ -327,7 +327,8 @@ def gear_text(items):
 def config_summary(cfg, path=None):
     b = cfg["builds"][0]
     items = (b.get("gear_json") or {}).get("items")
-    return {"file": str(path).replace("\\", "/") if path else None, "apl": rel(cfg.get("apl")), "buffs": cfg.get("buffs"),
+    import sim_info   # (2026-11-23) the home folder as ~ (no account folder in a tracked file)
+    return {"file": sim_info.display_path(path) if path else None, "apl": rel(cfg.get("apl")), "buffs": cfg.get("buffs"),
             "targetLevel": cfg.get("targetLevel"), "isTank": cfg.get("isTank"), "iterations": cfg.get("iterations"), "seed": cfg.get("seed"),
             "duration": cfg.get("duration"), "talents": b.get("talents"), "bonus_stats": b.get("bonus_stats"),
             "gear": gear_text(items) if items else rel(cfg.get("gear"))}

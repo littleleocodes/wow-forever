@@ -4,10 +4,10 @@
 
 | Build | Split | Training dummy | Level-60 dummy | Raid | Maximum | Maximum, 60 s |
 |---|---|---|---|---|---|---|
-| `subtlety-ml-raid` | 12/8/31 | 488 | 542 | 826 | 826 | 850 |
-| sim preset: Subtlety Hemo | - | 488 | 542 | 826 | 826 | 850 |
-| `hybrid-assassination-subtlety-open-raid` | 27/2/22 | 469 | 522 | 828 | 828 | 861 |
-| `subtlety-hemo-raid` | 21/0/30 | 376 | 423 | 673 | 673 | 716 |
+| `subtlety-ml-raid` | 12/8/31 | 486 | 541 | 826 | 826 | 866 |
+| sim preset: Subtlety Hemo | - | 486 | 541 | 826 | 826 | 866 |
+| `hybrid-assassination-subtlety-open-raid` | 27/2/22 | 469 | 521 | 826 | 826 | 859 |
+| `subtlety-hemo-raid` | 21/0/30 | 377 | 424 | 676 | 676 | 717 |
 
 - **training dummy**: a boss-level (63) training dummy with only your own buffs (the class's self-buffs and the spec's standard consumables, no raid or party buffs, no debuffs from others), execute phases as a dying boss, phase-1 gear, 180 s: the setting that ranks the raid DPS builds (Forever)
 - **level-60 dummy**: an in-game style dummy: level 60, never dies (no execute phase), your own buffs and consumables only (Forever; the Classic sim: no buffs and no consumables), phase-1 gear, 180 s
@@ -21,10 +21,10 @@ Each build from the training dummy to the raid, one group of raid buffs at a tim
 
 | Build | Dummy | + mana | + armor | + physical | + spell | + rest | Raid |
 |---|---|---|---|---|---|---|---|
-| `subtlety-ml-raid` | 488 | -0% | +17% | +35% | +1% | +16% | 826 |
-| sim preset: Subtlety Hemo | 488 | -0% | +17% | +35% | +1% | +16% | 826 |
-| `hybrid-assassination-subtlety-open-raid` | 469 | +0% | +20% | +37% | +2% | +18% | 828 |
-| `subtlety-hemo-raid` | 376 | -0% | +20% | +39% | +2% | +18% | 673 |
+| `subtlety-ml-raid` | 486 | +0% | +17% | +35% | +1% | +16% | 826 |
+| sim preset: Subtlety Hemo | 486 | +0% | +17% | +35% | +1% | +16% | 826 |
+| `hybrid-assassination-subtlety-open-raid` | 469 | +0% | +20% | +37% | +2% | +18% | 826 |
+| `subtlety-hemo-raid` | 377 | +0% | +20% | +39% | +2% | +19% | 676 |
 
 Groups: **mana** mana_spring_totem, mana_tide_totems, greater_blessing_of_wisdom, judgement_of_wisdom; **armor** sunder_armor, expose_armor, faerie_fire, curse_of_recklessness; **physical** battle_shout, greater_blessing_of_might, windfury_totem, strength_of_earth_totem, leader_of_the_pack, trueshot_aura, hunters_mark, gift_of_arthas; **spell** arcane_brilliance, moonkin_aura, curse_of_elements, judgement_of_the_crusader. A spec's own raid buff stays its own (the raid setting's rule). The order matters a little: a buff is worth more on top of the ones before it.
 
@@ -34,10 +34,10 @@ Average DPS on the training dummy (no execute phase) if the fight lasts this lon
 
 | Build | 1 min | 2 min | 3 min | 4 min | 6 min |
 |---|---|---|---|---|---|
-| `subtlety-ml-raid` | 501 | 493 | 488 | 483 | 485 |
-| sim preset: Subtlety Hemo | 501 | 493 | 488 | 483 | 485 |
-| `hybrid-assassination-subtlety-open-raid` | 487 | 474 | 469 | 465 | 467 |
-| `subtlety-hemo-raid` | 401 | 383 | 376 | 372 | 373 |
+| `subtlety-ml-raid` | 508 | 490 | 486 | 482 | 485 |
+| sim preset: Subtlety Hemo | 508 | 490 | 486 | 482 | 486 |
+| `hybrid-assassination-subtlety-open-raid` | 486 | 473 | 469 | 465 | 467 |
+| `subtlety-hemo-raid` | 402 | 384 | 377 | 373 | 374 |
 
 Gear presets: raid `rogue-dps-combat_sinister_strike_p1_bis.p1opt.gear.json`, maximum `rogue-dps-combat_sinister_strike_p1_bis.p1opt.gear.json`. `opt-<spec>-parse` is the scorer's parse build (personal DPS only, the raid brings every buff); the raid builds bring their own buff.
 

@@ -4,12 +4,12 @@
 
 | Build | Split | Training dummy | Level-60 dummy | Raid | Maximum | Maximum, 60 s |
 |---|---|---|---|---|---|---|
-| `survival-raid` | 5/16/30 | 400 | 459 | 811 | 811 | 849 |
-| `melee-survival-raid` | 5/11/35 | 396 | 449 | 848 | 848 | 886 |
-| `opt-melee-dps-raid-dps` | 5/15/31 | 381 | 437 | 803 | 803 | 846 |
-| `beast-survival-open-raid` | 16/11/24 | 302 | 359 | 867 | 867 | 894 |
-| `survival-ml-parse` | 5/14/32 | 301 | 353 | 806 | 806 | 842 |
-| sim preset: SV Melee | - | 255 | 303 | 738 | 738 | 764 |
+| `survival-raid` | 5/16/30 | 401 | 460 | 812 | 812 | 840 |
+| `melee-survival-raid` | 5/11/35 | 399 | 452 | 850 | 850 | 877 |
+| `opt-melee-dps-raid-dps` | 5/15/31 | 378 | 435 | 800 | 800 | 841 |
+| `beast-survival-open-raid` | 16/11/24 | 302 | 360 | 868 | 868 | 901 |
+| `survival-ml-parse` | 5/14/32 | 301 | 354 | 805 | 805 | 831 |
+| sim preset: SV Melee | - | 256 | 305 | 740 | 740 | 767 |
 
 - **training dummy**: a boss-level (63) training dummy with only your own buffs (the class's self-buffs and the spec's standard consumables, no raid or party buffs, no debuffs from others), execute phases as a dying boss, phase-1 gear, 180 s: the setting that ranks the raid DPS builds (Forever)
 - **level-60 dummy**: an in-game style dummy: level 60, never dies (no execute phase), your own buffs and consumables only (Forever; the Classic sim: no buffs and no consumables), phase-1 gear, 180 s
@@ -23,12 +23,12 @@ Each build from the training dummy to the raid, one group of raid buffs at a tim
 
 | Build | Dummy | + mana | + armor | + physical | + spell | + rest | Raid |
 |---|---|---|---|---|---|---|---|
-| `survival-raid` | 400 | +5% | +29% | +41% | +6% | +21% | 811 |
-| `melee-survival-raid` | 396 | +12% | +31% | +42% | +6% | +23% | 848 |
-| `opt-melee-dps-raid-dps` | 381 | +6% | +32% | +44% | +5% | +24% | 803 |
-| `beast-survival-open-raid` | 302 | +43% | +46% | +59% | +8% | +31% | 867 |
-| `survival-ml-parse` | 301 | +37% | +39% | +55% | +8% | +30% | 806 |
-| sim preset: SV Melee | 255 | +43% | +45% | +61% | +9% | +31% | 738 |
+| `survival-raid` | 401 | +5% | +29% | +41% | +6% | +21% | 812 |
+| `melee-survival-raid` | 399 | +11% | +30% | +42% | +6% | +23% | 850 |
+| `opt-melee-dps-raid-dps` | 378 | +6% | +32% | +45% | +5% | +24% | 800 |
+| `beast-survival-open-raid` | 302 | +43% | +46% | +59% | +8% | +31% | 868 |
+| `survival-ml-parse` | 301 | +37% | +39% | +55% | +8% | +29% | 805 |
+| sim preset: SV Melee | 256 | +42% | +45% | +62% | +9% | +31% | 740 |
 
 Groups: **mana** mana_spring_totem, mana_tide_totems, greater_blessing_of_wisdom, judgement_of_wisdom; **armor** sunder_armor, expose_armor, faerie_fire, curse_of_recklessness; **physical** battle_shout, greater_blessing_of_might, windfury_totem, strength_of_earth_totem, leader_of_the_pack, trueshot_aura, hunters_mark, gift_of_arthas; **spell** arcane_brilliance, moonkin_aura, curse_of_elements, judgement_of_the_crusader. A spec's own raid buff stays its own (the raid setting's rule). The order matters a little: a buff is worth more on top of the ones before it.
 
@@ -38,12 +38,12 @@ Average DPS on the training dummy (no execute phase) if the fight lasts this lon
 
 | Build | 1 min | 2 min | 3 min | 4 min | 6 min |
 |---|---|---|---|---|---|
-| `survival-raid` | 450 | 411 | 400 | 372 | 360 |
-| `melee-survival-raid` | 463 | 430 | 396 | 378 | 361 |
-| `opt-melee-dps-raid-dps` | 433 | 392 | 381 | 355 | 345 |
-| `beast-survival-open-raid` | 440 | 314 | 302 | 273 | 261 |
-| `survival-ml-parse` | 436 | 317 | 301 | 276 | 263 |
-| sim preset: SV Melee | 374 | 266 | 255 | 230 | 218 |
+| `survival-raid` | 441 | 408 | 401 | 370 | 358 |
+| `melee-survival-raid` | 458 | 427 | 399 | 378 | 363 |
+| `opt-melee-dps-raid-dps` | 424 | 385 | 378 | 351 | 342 |
+| `beast-survival-open-raid` | 440 | 315 | 302 | 273 | 260 |
+| `survival-ml-parse` | 432 | 317 | 301 | 277 | 264 |
+| sim preset: SV Melee | 378 | 267 | 256 | 231 | 220 |
 
 Gear presets: raid `hunter-project-hunter_melee_p1.p1opt.gear.json`, maximum `hunter-project-hunter_melee_p1.p1opt.gear.json`. `opt-<spec>-parse` is the scorer's parse build (personal DPS only, the raid brings every buff); the raid builds bring their own buff.
 

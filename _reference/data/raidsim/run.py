@@ -699,7 +699,7 @@ def run_spec(cls, spec, a, repo):
     if first:
         print(f"  damage shares of {first['label']}: " + ", ".join(f"{k} {v * 100:.0f}%" for k, v in list(first["shares"].items())[:8])
               + f" | model sources: " + ", ".join(f"{k} {v * 100:.0f}%" for k, v in first["source_shares"].items()) + f" (unmatched {first['unmatched_share'] * 100:.0f}%)")
-    out = {"class": cls, "spec": spec, "game": GAME, "sim": {"repo": str(repo), "commit": git_commit(repo), **sim_switches(repo), "spec_folder": entry["sim_spec"], "gear": entry["gear"], "apl": apl_label(entry, repo), "apl_sim": entry["apl"],
+    out = {"class": cls, "spec": spec, "game": GAME, "sim": {"repo": sim_info.display_path(repo), "commit": git_commit(repo), **sim_switches(repo), "spec_folder": entry["sim_spec"], "gear": entry["gear"], "apl": apl_label(entry, repo), "apl_sim": entry["apl"],
                                               "race": cfg["race"], "setting": setting(entry), "buffs": setting_text(entry, setting(entry)), "consumables": cfg["consumables"],
                                               "encounter": (f"a boss-level training dummy (level 63, creature type Elemental), {a.duration}s, execute phases 20/25/35/45/90%" if setting(entry) == "dummy" else f"single level-63 target (creature type Elemental), {a.duration}s, execute phases 20/25/35/45/90%"), "iterations": a.iterations, "seed": a.seed, "duration": a.duration},
            "date": datetime.date.today().isoformat(), "results": results, "deltas": deltas}
@@ -928,7 +928,7 @@ def run_environments(cls, spec, a, repo):
     rows = [{"label": b["label"], "split": b["split"], "ours": b["ours"], "dps": dps[b["label"]],
              "raid_spell_casts": raid_casts[b["label"]][0], "raid_casts": raid_casts[b["label"]][1], "raid_shares": raid_shares[b["label"]],
              "raid_fp": fps[b["label"]]} for b in builds]
-    out = {"class": cls, "spec": spec, "game": GAME, "date": datetime.date.today().isoformat(), "sim": {"repo": str(repo), "commit": git_commit(repo), **sim_switches(repo), "gear_raid": entry["gear"], "gear_max": gear_max,
+    out = {"class": cls, "spec": spec, "game": GAME, "date": datetime.date.today().isoformat(), "sim": {"repo": sim_info.display_path(repo), "commit": git_commit(repo), **sim_switches(repo), "gear_raid": entry["gear"], "gear_max": gear_max,
                                                                                                           "iterations": a.iterations, "seed": a.seed}, "environments": ENVIRONMENTS, "results": rows}
     print(f"== {cls} {spec} environments (gear raid {pathlib.Path(entry['gear']).name}, max {pathlib.Path(gear_max).name}):")
     key = "dummy" if GAME == "forever" else "raid"

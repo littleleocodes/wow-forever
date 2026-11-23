@@ -4,10 +4,10 @@
 
 | Build | Split | Training dummy | Level-60 dummy | Raid | Maximum | Maximum, 60 s |
 |---|---|---|---|---|---|---|
-| sim preset: Cat | - | 549 | 598 | 922 | 922 | 956 |
-| `feral-combat-shifting-power-raid` | 9/33/9 | 545 | 593 | 916 | 916 | 951 |
-| `feral-combat-open-raid` | 9/32/10 | 537 | 586 | 933 | 933 | 968 |
-| sim preset: Hybrid | - | 501 | 546 | 862 | 862 | 893 |
+| sim preset: Cat | - | 557 | 606 | 921 | 921 | 955 |
+| `feral-combat-shifting-power-raid` | 9/33/9 | 553 | 602 | 916 | 916 | 951 |
+| `feral-combat-open-raid` | 9/32/10 | 546 | 596 | 932 | 932 | 968 |
+| sim preset: Hybrid | - | 512 | 559 | 862 | 862 | 892 |
 | `opt-feral-cat-dps-raid-dps` | 9/30/12 | 475 | 523 | 770 | 770 | 807 |
 | `opt-feral-cat-dps-parse` | 9/30/12 | 475 | 523 | 770 | 770 | 807 |
 | `feral-cat-dps` | 9/32/10 | 466 | 513 | 756 | 756 | 791 |
@@ -24,10 +24,10 @@ Each build from the training dummy to the raid, one group of raid buffs at a tim
 
 | Build | Dummy | + mana | + armor | + physical | + spell | + rest | Raid |
 |---|---|---|---|---|---|---|---|
-| sim preset: Cat | 549 | +5% | +18% | +28% | +0% | +18% | 922 |
-| `feral-combat-shifting-power-raid` | 545 | +4% | +18% | +28% | +0% | +18% | 916 |
-| `feral-combat-open-raid` | 537 | +5% | +18% | +28% | +4% | +18% | 933 |
-| sim preset: Hybrid | 501 | +7% | +17% | +30% | +0% | +18% | 862 |
+| sim preset: Cat | 557 | +3% | +17% | +27% | +0% | +18% | 921 |
+| `feral-combat-shifting-power-raid` | 553 | +3% | +17% | +28% | +0% | +18% | 916 |
+| `feral-combat-open-raid` | 546 | +3% | +17% | +28% | +4% | +18% | 932 |
+| sim preset: Hybrid | 512 | +5% | +17% | +29% | +0% | +18% | 862 |
 | `opt-feral-cat-dps-raid-dps` | 475 | -0% | +15% | +29% | +0% | +18% | 770 |
 | `opt-feral-cat-dps-parse` | 475 | -0% | +15% | +29% | +0% | +18% | 770 |
 | `feral-cat-dps` | 466 | +0% | +15% | +29% | +0% | +18% | 756 |
@@ -40,10 +40,10 @@ Average DPS on the training dummy (no execute phase) if the fight lasts this lon
 
 | Build | 1 min | 2 min | 3 min | 4 min | 6 min |
 |---|---|---|---|---|---|
-| sim preset: Cat | 585 | 567 | 549 | 542 | 536 |
-| `feral-combat-shifting-power-raid` | 580 | 564 | 545 | 538 | 531 |
-| `feral-combat-open-raid` | 575 | 556 | 537 | 531 | 525 |
-| sim preset: Hybrid | 539 | 523 | 501 | 495 | 488 |
+| sim preset: Cat | 583 | 571 | 557 | 550 | 542 |
+| `feral-combat-shifting-power-raid` | 578 | 568 | 553 | 547 | 538 |
+| `feral-combat-open-raid` | 573 | 561 | 546 | 540 | 532 |
+| sim preset: Hybrid | 539 | 528 | 512 | 507 | 497 |
 | `opt-feral-cat-dps-raid-dps` | 488 | 478 | 475 | 473 | 475 |
 | `opt-feral-cat-dps-parse` | 488 | 478 | 475 | 473 | 475 |
 | `feral-cat-dps` | 479 | 470 | 466 | 464 | 466 |

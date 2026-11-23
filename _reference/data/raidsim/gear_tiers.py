@@ -193,7 +193,7 @@ WITHOUT_PVP = ("honor rank gear and every battleground reward (gear_lists.PVP_KI
                "its standing")
 
 
-def pool_of(tier, zones, repo=None, nopvp=False, side=None):
+def pool_of(tier, zones, repo=None, nopvp=False, side=None, rank=False):
     """The list's item pool (2026-11-23): raidsim/gear_lists.py's rules, "bis" = True BiS, "prebis" = True Pre-BiS, "dungeon" = Easy
     Pre-BiS (any other name: True Pre-BiS). Until then three tiers with their own rules (Raid BiS, Pre-raid, Quests and dungeons; the
     module docstring and crafted_ok / dungeon_source above, kept for the record). `nopvp` (2026-11-23, the audit session's ruling on the
@@ -201,6 +201,8 @@ def pool_of(tier, zones, repo=None, nopvp=False, side=None):
     `side` ("Alliance" / "Horde"): without the other side's items (gear_lists.faction_of), the faction check of the same ruling."""
     ctx = rules_ctx(zones, repo)
     lst = tier if tier in GL.LISTS else "prebis"
+    if rank:   # (2026-11-23b) the "if you have the rank" variant: the list's pool and its tier's honor-rank gear (gear_lists.RANK)
+        return lambda it: GL.in_list(it, lst, ctx) or GL.in_list(it, f"{lst}-rank", ctx)
     if not nopvp and not side:
         return lambda it: GL.in_list(it, lst, ctx)
 
@@ -1256,8 +1258,8 @@ def optimize_set(cls, evals, cur_items, pool, repo, db, a, tag, keep_current, we
             "ilvl": ilvl(items), "items": items, "names": [db.get(x.get("id"), {}).get("name") if x.get("id") else None for x in items]}
 
 
-def set_path(cls, spec, tier, nopvp=False, side=None):
-    return SETS / f"{cls}-{SM.slug(spec)}-{tier}{'-nopvp' if nopvp else ''}{'-' + side.lower() if side else ''}.gear.json"
+def set_path(cls, spec, tier, nopvp=False, side=None, rank=False):
+    return SETS / f"{cls}-{SM.slug(spec)}-{tier}{'-nopvp' if nopvp else ''}{'-' + side.lower() if side else ''}{'-rank' if rank else ''}.gear.json"
 
 
 # wearing rules (2026-11-23, the audit session: "A SET NOBODY CAN WEAR"): Classic's weapon proficiencies by the database's WeaponType
@@ -1349,7 +1351,7 @@ def enchant_consistency(r, ref, tier, zones, evals, repo, a, tag):
     return {"slots": slots, "race_seed2": {k: round(v, 5) for k, v in res.items()}, "fights": a.confirm, "kept": "own" if own else "reference"}
 
 
-def list_guard(items, tier, db, zones, repo, nopvp=False, side=None, cls=None):
+def list_guard(items, tier, db, zones, repo, nopvp=False, side=None, cls=None, rank=False):
     """The lists' fatal guard (2026-11-23, the audit session: a side's set holding the other side's items should have stopped the run;
     the same day, for Easy Pre-BiS and every list: "every item passes the Easy pool and the Easy enchant rule"): every item of the set
     is in the database and in the list's pool (pool_of, with the no-PvP and the side filters), every enchant is in the list's enchant
@@ -1358,7 +1360,7 @@ def list_guard(items, tier, db, zones, repo, nopvp=False, side=None, cls=None):
     file made under the lists. [] or the offending items."""
     ctx = rules_ctx(zones, repo)
     lst = tier if tier in GL.LISTS else "prebis"
-    pool = pool_of(tier, zones, repo, nopvp=nopvp, side=side)
+    pool = pool_of(tier, zones, repo, nopvp=nopvp, side=side, rank=rank)
     bad = []
     for i, x in enumerate(norm17(items)):
         if not x.get("id"):
@@ -1405,7 +1407,7 @@ def slot_swap_prep(cls, tier, db, zones, repo, nopvp=False, side=None):
 
 
 def make(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=None, setting="raid", write=True, lower_sets=None,
-         nopvp=False, side=None, known_positives=True, full_set=None):
+         nopvp=False, side=None, known_positives=True, full_set=None, rank=False):
     """The tier's set for one spec: written to its gear file (`path`: another file, e.g. the full-raid winner's set of a spec whose
     full-raid winner plays another entry; ml_pipeline.final), returned as the record. Chosen in a full raid (`setting`, since
     2026-10-31: the pages rank by full-raid DPS; sets chosen on the training dummy, short of mana, had weighed haste below zero for the
@@ -1425,8 +1427,8 @@ def make(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=N
     e = R.SPECS[cls][entry_name]
     easy_check(tier, db, zones, repo)
     cur = json.load(open(R.sim_path(e["gear"]) if pathlib.Path(R.sim_path(e["gear"])).is_absolute() else repo / e["gear"], encoding="utf-8"))["items"]
-    pool = pool_of(tier, zones, repo, nopvp=nopvp, side=side)
-    p = path or set_path(cls, spec, tier, nopvp, side)
+    pool = pool_of(tier, zones, repo, nopvp=nopvp, side=side, rank=rank)
+    p = path or set_path(cls, spec, tier, nopvp, side, rank)
     # 2026-10-09: empty enchant slots are filled from the role's template before and after the search (fill_enchants.py: a set grown
     # from a preset without enchants kept none, the Balance, feral, Retribution, Arms and Fury sets)
     import fill_enchants as FE
@@ -1446,6 +1448,12 @@ def make(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=N
         if lp.exists() and lp.name != p.name:   # a named set file ("...-bis-raid") has no lower tier of its own
             extra[f"the {lower} set"] = json.load(open(lp, encoding="utf-8"))["items"]
     known, no_known = known_lists(cls, spec) if known_positives else ({}, "no known positive (not asked for)")
+    main_items = None
+    if rank:   # (2026-11-23b) the rank variant: the list's main set (no honor-rank gear) competes, so the variant is never below it
+        mp = set_path(cls, spec, tier)
+        main_items = full_set if full_set is not None else (json.load(open(mp, encoding="utf-8"))["items"] if mp.exists() else None)
+        if main_items:
+            known[f"the main {GL.LABEL.get(tier, tier)} set"] = {"items": main_items, "source": "the list's main set (no honor-rank gear)"}
     if nopvp or side:   # the list's full set, slot by slot (its file unless given): a no-PvP or a side's set is never below that swap
         fp = set_path(cls, spec, tier, nopvp=bool(nopvp and side))   # (a side's set without PvP swaps the no-PvP set)
         full = full_set if full_set is not None else (json.load(open(fp, encoding="utf-8"))["items"] if fp.exists() else None)
@@ -1461,10 +1469,10 @@ def make(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=N
                      known=known or None, no_known=no_known)
     # enchant consistency (2026-11-23, the audit session's item 5): the reference is the list below's set, for a no-PvP or a side's set
     # the list's full set
-    eref = (full if (nopvp or side) else extra.get(f"the {dict(prebis='dungeon', bis='prebis').get(tier)} set"))
+    eref = (full if (nopvp or side) else main_items if rank else extra.get(f"the {dict(prebis='dungeon', bis='prebis').get(tier)} set"))
     r["enchant_consistency"] = enchant_consistency(r, eref, tier, zones, [(entry_name, e, setting, talents, label)], repo, a,
                                                    f"{cls}-{SM.slug(spec)}-{tier}")
-    bad = list_guard(r["items"], tier, db, zones, repo, nopvp=nopvp, side=side, cls=cls)
+    bad = list_guard(r["items"], tier, db, zones, repo, nopvp=nopvp, side=side, cls=cls, rank=rank)
     if bad:
         raise SystemExit(f"FATAL {p.name}: the chosen set ({r.get('chosen')}) breaks its list's rule: " + "; ".join(bad))
     # the hit report (2026-11-23, the user's hit ask, the audit session's item 1): the chosen set's hits from the simulator's own sheet
@@ -1511,11 +1519,11 @@ def make(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=N
                   f"{'repaired ' if out_of_pool else ''}previous set's {ov:.1f} on seed 2" + (f" and empties slots {empty}" if empty else "")
                   + ("; the repaired previous set is written" if out_of_pool else "; the previous set stays"), flush=True)
             if out_of_pool and write:
-                bad = list_guard(ref, tier, db, zones, repo, nopvp=nopvp, side=side, cls=cls)
+                bad = list_guard(ref, tier, db, zones, repo, nopvp=nopvp, side=side, cls=cls, rank=rank)
                 if bad:
                     raise SystemExit(f"FATAL {p.name}: the repaired previous set breaks its list's rule: " + "; ".join(bad))
                 p.write_text(json.dumps({"items": ref, "list": GL.LABEL.get(tier, tier), "rules": GL.RULES, **({"without_pvp": True} if nopvp else {}),
-                                         **({"side": side} if side else {})}, indent=1) + "\n", encoding="utf-8")
+                                         **({"side": side} if side else {}), **({"rank": True} if rank else {})}, indent=1) + "\n", encoding="utf-8")
             return dict(r, items=ref, chosen=what, **list_fields(cls, ref, r["weights"], tier, db, zones, repo, pool, side=side),
                         refused={"new_dps": round(nv, 2), "previous_dps": round(ov, 2), "empty_slots": empty, "repaired_slots": out_of_pool,
                                  "new_ilvl": r.get("ilvl"), "new_names": r.get("names")},
@@ -1525,11 +1533,12 @@ def make(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=N
     if write:   # the ladder's case goes in the set's file (the audit session, 2026-11-23): a page says "True BiS is the True Pre-BiS set" once
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps({"items": r["items"], "list": GL.LABEL.get(tier, tier), "rules": GL.RULES, **({"without_pvp": True} if nopvp else {}),
-                                 **({"side": side} if side else {}), **({"ladder": r["ladder"]} if r.get("ladder") else {})}, indent=1) + "\n",
+                                 **({"side": side} if side else {}), **({"rank": True} if rank else {}),
+                                 **({"ladder": r["ladder"]} if r.get("ladder") else {})}, indent=1) + "\n",
                      encoding="utf-8")
     return dict(r, entry=entry_name, gear=p.relative_to(ROOT).as_posix(), date=TODAY, setting=setting,
                 **list_fields(cls, r["items"], r["weights"], tier, db, zones, repo, pool, side=side), **({} if write else {"written": False}),
-                **({"without_pvp": WITHOUT_PVP} if nopvp else {}), **({"side": side} if side else {}))
+                **({"without_pvp": WITHOUT_PVP} if nopvp else {}), **({"side": side} if side else {}), **({"rank": True} if rank else {}))
 
 
 def list_fields(cls, items, w, tier, db, zones, repo, pool, side=None):

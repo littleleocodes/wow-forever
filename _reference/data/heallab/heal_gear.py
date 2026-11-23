@@ -357,22 +357,68 @@ def choose(cls, items, w, tier=None, zones=None):
         by_type.setdefault(it["type"], []).append(it)
     out = [{} for _ in range(17)]
     notes = []
+    # (2026-11-23, stage A's stop: priest Holy's True BiS set held two "Artisan's Tier" pieces, ItemLimitCategory 708, quantity 1, and
+    # gear_tiers.list_guard refused it) one unique-equipped item and one item per limit category across the whole set, as gear_opt's
+    # makers keep it (gear_opt.unique_keys). The armor slots: the set worth most among each slot's best few items under those limits,
+    # branch and bound; with no collision it is each slot's best item, as before. Each slot also offers its best item with no limit
+    # category, so a legal set always exists among the candidates (the audit session); none found is fatal. The order is the armor,
+    # then the rings, trinkets and weapons: a limit category spanning armor and another slot is claimed by the armor first, legal but
+    # not proven best (the second pass).
+    UK = GT.G.unique_keys   # the copy gear_tiers.list_guard checks the set with
+    used = set()
+    ranked = {}
     for slot in range(10):
         r = rank(by_type.get(SLOT_TYPE[slot], []))
-        if r:
-            out[slot] = {"id": r[0]["id"]}
-            e, _ = best_enchant(C.get(slot, []), w)
-            if e:
-                out[slot]["enchant"] = e
+        top = r[:8]
+        plain = next((it for it in r if not it.get("limitCategory")), None)
+        if plain is not None and all(plain is not x for x in top):
+            top.append(plain)
+        ranked[slot] = top
+    order = [s for s in range(10) if ranked[s]]
+    vals = {s: [value(item_stats(it), w) for it in ranked[s]] for s in order}
+    best_sum, best_pick = None, None
+
+    def search(k, keys, total, pick):
+        nonlocal best_sum, best_pick
+        if best_sum is not None and total + sum(vals[s][0] for s in order[k:]) <= best_sum:
+            return
+        if k == len(order):
+            best_sum, best_pick = total, dict(pick)
+            return
+        s = order[k]
+        for it, v in zip(ranked[s], vals[s]):
+            uk = UK(it)
+            if uk & keys:
+                continue
+            pick[s] = it
+            search(k + 1, keys | uk, total + v, pick)
+            del pick[s]
+
+    search(0, frozenset(), 0.0, {})
+    if best_pick is None:
+        raise SystemExit(f"heal_gear: FATAL {cls}: no armor set among the candidates keeps one item per unique limit: " + "; ".join(
+            f"slot {s}: " + ", ".join(f"{it.get('name')} ({it.get('limitCategory') or '-'})" for it in ranked[s]) for s in order))
+    for slot, it in (best_pick or {}).items():
+        out[slot] = {"id": it["id"]}
+        used |= UK(it)
+        if it is not ranked[slot][0]:
+            notes.append(f"slot {slot}: {it.get('name')} in place of {ranked[slot][0].get('name')} (one item per unique limit across the set)")
+        e, _ = best_enchant(C.get(slot, []), w)
+        if e:
+            out[slot]["enchant"] = e
+    free = lambda it: not (UK(it) & used)   # noqa: E731
     for slots, t in (((10, 11), 11), ((12, 13), 12)):
-        r = [it for it in rank(by_type.get(t, [])) if value(item_stats(it), w) > 0]
+        r = [it for it in rank(by_type.get(t, [])) if value(item_stats(it), w) > 0 and free(it)]
         if r:   # two different items, not two of one unique-equip category (the Bronze Dragonflight signets share one)
-            sec = [it for it in r[1:] if not (it.get("limitCategory") and it.get("limitCategory") == r[0].get("limitCategory"))]
+            sec = [it for it in r[1:] if not (UK(it) & UK(r[0]))]
             for s, it in zip(slots, [r[0]] + sec[:1]):
                 out[s] = {"id": it["id"]}
-    weapons = by_type.get(13, [])
+                used |= UK(it)
+    weapons = [it for it in by_type.get(13, []) if free(it)]
     one = rank([it for it in weapons if it.get("handType") in (1, 2) and it.get("weaponType") in P["one"]])
     off = rank([it for it in weapons if it.get("handType") == 3 and (it.get("weaponType") == 5 or (P["shield"] and it.get("weaponType") == 7))])
+    if one:
+        off = [it for it in off if not (UK(it) & UK(one[0]))]
     two = rank([it for it in weapons if it.get("handType") == 4 and it.get("weaponType") in P["two"]])
     e1, v1 = best_enchant(C["1h"], w)
     e2, v2 = best_enchant(C["2h"], w)

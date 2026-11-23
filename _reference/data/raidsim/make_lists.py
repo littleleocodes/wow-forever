@@ -98,8 +98,8 @@ def key(s, step):
     return f"{s['cls']}|{s['spec']}|{step}"
 
 
-PHASE_STEPS = {"lists": ["easy", "true"], "nopvp": ["nopvp"], "sides": ["sides"]}
-ORDER = ["easy", "true", "down", "nopvp", "sides", "tanks", "healers", "check"]
+PHASE_STEPS = {"lists": ["easy", "true"], "nopvp": ["nopvp"], "sides": ["sides"], "rank": ["rank"]}
+ORDER = ["easy", "true", "down", "nopvp", "sides", "tanks", "healers", "check", "rank"]
 
 
 def done(st, s, step, fresh):
@@ -159,6 +159,11 @@ def plan(sp, st, fresh, phases, db, ctx):
             d = done(st, s, "nopvp", fresh)
             lines.append(f"    {'done' if d else 'to do'}: True Pre-BiS and True BiS without PvP")
             n += 0 if d else 2
+        if "rank" in phases:   # (2026-11-23b) the "if you have the rank" variants
+            d = done(st, s, "rank", fresh)
+            lines.append(f"    {'done' if d else 'to do'}: True Pre-BiS and True BiS with honor-rank gear allowed, each raced against "
+                         "the main set (two races)")
+            n += 0 if d else 2
         if "sides" in phases:
             d = done(st, s, "sides", fresh)
             for tier in LISTS:
@@ -204,6 +209,78 @@ def nopvp(s, repo, db, zones, a, st):
               f"{made[f'{tier}-nopvp']['minutes']} min", flush=True)
     update_record(s, lambda rec: (rec["gear"].update(made), rec.setdefault("lists", {}).update(rules=GL.RULES)))
     mark(st, s, "nopvp")
+
+
+def rank_variant(s, repo, db, zones, a, st):
+    """The "if you have the rank" variant of each True list (2026-11-23b; the user's approval of the audit session's rule 1: honor-rank
+    gear "is not in the main set. It appears as a short 'if you have the rank' variant under the list: only the slots it changes, both
+    sides' item names, and the DPS it adds, from a make with rank gear allowed"; no side makes for it: rank items are stat twins across
+    the sides). A make with rank gear allowed (gear_tiers.make(rank=True): the main set competes, so the variant is never below it),
+    raced against the main set on the same fights (the confirm budget, seeds 1 and 2) when it changes a slot. The record keeps
+    gear["<tier>-rank"] and lists.rank_variant {tier: {slots: [{slot, item, name, main_item, main_name, faction?}], dps, fights, gain}};
+    a slot's faction alternative (the other side's twin) comes from the make's list fields."""
+    tal = talents_of(s, repo)
+    entry = R.SPECS[s["cls"]][s["entry"]]
+    made, rv = {}, {}
+    for tier in ("prebis", "bis"):
+        rec = json.load(open(s["record"], encoding="utf-8"))
+        g = (rec.get("gear") or {}).get(tier) or {}
+        if not (g.get("gear") and (ROOT / g["gear"]).exists()):
+            rv[tier] = {"why": "no main set file"}
+            continue
+        main = GT.norm17(set_items(ROOT / g["gear"]))
+        t0 = time.time()
+        r = GT.make(s["cls"], s["spec"], tier, s["entry"], tal, s["build"], repo, db, zones, a, rank=True, full_set=main)
+        made[f"{tier}-rank"] = dict(keep(r), minutes=round((time.time() - t0) / 60, 1))
+        made_set = GT.norm17(r["items"])
+        # only what rank gear changes (2026-11-23b, the test on Frost: a full make also moved slots rank gear has nothing to do with): the
+        # main set with the make's honor-rank items swapped in, a two-handed rank weapon taking the off hand with it and a rank off hand
+        # beside the main set's two-hander taking the make's main hand
+        ctx = GT.rules_ctx(zones, repo)
+        rank_only = lambda iid: bool(iid) and iid in db and tier not in GL.lists_of(db[iid], ctx) and f"{tier}-rank" in GL.lists_of(db[iid], ctx)  # noqa: E731
+        rslots = [i for i in range(17) if rank_only(made_set[i].get("id"))]
+        new = [dict(x) for x in main]
+        for i in rslots:
+            new[i] = dict(made_set[i])
+        if 14 in rslots and (db.get(made_set[14].get("id")) or {}).get("handType") == 4:
+            new[15] = {}
+        if 15 in rslots and (db.get(main[14].get("id")) or {}).get("handType") == 4:
+            new[14] = dict(made_set[14])
+        bad = GT.list_guard(new, tier, db, zones, repo, cls=s["cls"], rank=True)
+        if bad:
+            raise SystemExit(f"make_lists: FATAL {s['cls']} {s['spec']} {tier}-rank: the main set with the rank items breaks the rule: " + "; ".join(bad))
+        changed = [i for i in range(17) if (main[i].get("id") or 0) != (new[i].get("id") or 0)]
+        made[f"{tier}-rank"]["made_set_slots"] = [i for i in range(17) if (main[i].get("id") or 0) != (made_set[i].get("id") or 0)]
+        # the file and the record hold the set the page describes (the main set with the rank items), not the make's own set
+        rp = GT.set_path(s["cls"], s["spec"], tier, rank=True)
+        rp.write_text(json.dumps({"items": new, "list": GL.LABEL.get(tier, tier), "rules": GL.RULES, "rank": True,
+                                  "made": f"the main {GL.LABEL.get(tier, tier)} set with the honor-rank items of a make with rank gear allowed "
+                                          f"(slots {changed})"}, indent=1) + "\n", encoding="utf-8")
+        made[f"{tier}-rank"].update(names=[(db.get(x.get("id")) or {}).get("name") if x.get("id") else None for x in new],
+                                    gear=rp.relative_to(ROOT).as_posix(), chosen_source="the main set with the make's honor-rank items")
+        res = {}
+        if changed:
+            sets = {"main": main, "rank": new}
+            for seed in (1, 2):
+                rows = G.run_bench(repo, G.bench_cfg(entry, repo, [{"label": x, "talents": tal, "gear_json": {"items": v}} for x, v in sets.items()],
+                                                     a.confirm, seed, "raid"), f"rank-{s['cls']}-{GT.SM.slug(s['spec'])}-{tier}-{seed}")
+                res[seed] = {x: round((rows.get(x) or {}).get("dps") or 0.0, 2) for x in sets}
+        alts = {(int(x.get("slot", -1)), x.get("item")): x for x in r.get("faction_alternatives") or []}
+        slots = []
+        for i in changed:
+            iid = new[i].get("id")
+            fa = alts.get((i, iid))
+            slots.append({"slot": i, "item": iid, "name": (db.get(iid) or {}).get("name"), "main_item": main[i].get("id"),
+                          "main_name": (db.get(main[i].get("id")) or {}).get("name"),
+                          **({"faction": {k: fa.get(k) for k in ("faction", "for", "alternative", "alternative_name", "how")}} if fa else {})})
+        gain = (sum(res[sd]["rank"] / res[sd]["main"] for sd in res if res[sd]["main"]) / len(res) - 1) if res else 0.0
+        rv[tier] = {"slots": slots, "dps": res, "fights": a.confirm, "gain": round(gain, 4), "gear": made[f"{tier}-rank"].get("gear"),
+                    "minutes": made[f"{tier}-rank"]["minutes"]}
+        print(f"  {s['cls']} {s['spec']} {GL.LABEL[tier]}, if you have the rank: " + (f"{len(slots)} slots, {gain:+.2%} "
+              f"({res[1]['rank']} / {res[2]['rank']} against {res[1]['main']} / {res[2]['main']})" if slots else "the main set") +
+              f", {rv[tier]['minutes']} min", flush=True)
+    update_record(s, lambda rec: (rec["gear"].update(made), rec.setdefault("lists", {}).update(rank_variant=rv, rules=GL.RULES)))
+    mark(st, s, "rank", variants={k: len(v.get("slots") or []) for k, v in rv.items()})
 
 
 def redescribe(s, g, new, tier, db, zones, repo, how, race):
@@ -368,7 +445,7 @@ def sides(s, repo, db, zones, ctx, a, st):
 
 
 PHASE_KEYS = {"lists": ("dungeon", "prebis", "bis"), "down": (), "nopvp": ("prebis-nopvp", "bis-nopvp"),
-              "sides": tuple(f"{t}-{s}" for t in LISTS for s in ("alliance", "horde"))}
+              "sides": tuple(f"{t}-{s}" for t in LISTS for s in ("alliance", "horde")), "rank": ("prebis-rank", "bis-rank")}
 
 
 def nopvp_factions(sp, st):
@@ -538,7 +615,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("classes", nargs="*")
     ap.add_argument("--spec", nargs="*", default=[])
-    ap.add_argument("--phases", default="lists,down,nopvp,sides,tanks-healers,check")
+    ap.add_argument("--phases", default="lists,down,nopvp,sides,tanks-healers,check,rank")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--fresh", action="store_true")
     ap.add_argument("--exclude-fails", help="a play gate's play-fails.json (tonight_1123.sh): the specs whose raid page pick fails the play "
@@ -573,7 +650,7 @@ def main():
     a = GT.args_ns()
     if "lists" in phases:
         snapshot(st)
-    for phase in ("lists", "down", "nopvp", "sides", "tanks-healers", "check"):
+    for phase in ("lists", "down", "nopvp", "sides", "tanks-healers", "check", "rank"):
         if phase not in phases:
             continue
         if phase == "check":
@@ -621,6 +698,8 @@ def main():
                 nopvp(s, repo, db, zones, a, st)
             elif phase == "sides" and not done(st, s, "sides", a0.fresh):
                 sides(s, repo, db, zones, ctx, a, st)
+            elif phase == "rank" and not done(st, s, "rank", a0.fresh):
+                rank_variant(s, repo, db, zones, a, st)
         close_calls(sp, phase, st)
         if phase == "nopvp":
             nopvp_factions(sp, st)

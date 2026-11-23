@@ -61,9 +61,9 @@ The official wowsims/forever simulator's own melee Survival build (SV Melee, 16/
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`melee-survival-raid`](melee-survival-raid.md) | ours: hand draft | 5/11/35 | 393 | +0.0% | 811 | -8.9% | 20 s |
-| 2 | **[`survival-raptor-raid`](survival-raptor-raid.md)** | ours: derived (simulator preset) | 16/4/31 | 348 | -11.4% | 887 | -0.4% | 101 s |
-| 3 | *SV Melee* | community simulator | - | 347 | -11.7% | 891 | +0.0% | 101 s |
+| 1 | [`melee-survival-raid`](melee-survival-raid.md) | ours: hand draft | 5/11/35 | 394 | +0.0% | 812 | -9.2% | 19 s |
+| 2 | **[`survival-raptor-raid`](survival-raptor-raid.md)** | ours: derived (simulator preset) | 16/4/31 | 349 | -11.4% | 890 | -0.5% | 112 s |
+| 3 | *SV Melee* | community simulator | - | 349 | -11.5% | 894 | +0.0% | 112 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -78,16 +78,16 @@ Before the pull: at -22s: cast Hunter's Mark; at -20s: cast Aspect of the Beast;
 | 2 | cast Raptor Strike | 3.0 |
 | 3 | if not Hunter's Mark is on the target: cast Hunter's Mark | 0.7 |
 | 4 | if Strider Kick is up and not Serpent Sting is on the target and mana % > 30%: move to “Shoot spot” yd | as ready |
-| 5 | if unitDistance > “Melee range” and not Serpent Sting is on the target: cast Serpent Sting | 1.3 |
-| 6 | if unitDistance > “Melee range”: cast Arcane Shot | 0.5 |
+| 5 | if unitDistance > “Melee range” and not Serpent Sting is on the target: cast Serpent Sting | 1.2 |
+| 6 | if unitDistance > “Melee range”: cast Arcane Shot | 0.4 |
 | 7 | if unitDistance > “Melee range”: cast Multi-Shot | 0.4 |
 | 8 | if unitDistance > “Melee range” and not (Arcane Shot is in range and (“Windup close” or “Just shot”)): move to “Melee range” yd | as ready |
 | 9 | if unitDistance > “Melee range”: wait inputDelay | as ready |
-| 10 | cast Mongoose Bite | 4.7 |
-| 11 | cast Strider Kick | 2.5 |
-| 12 | cast Immolation Trap | 1.2 |
-| 13 | if “Use Summon Hawk”: cast Summon Hawk | 2.2 |
-| 14 | cast Wing Clip | 5.8 |
+| 10 | cast Immolation Trap | 1.4 |
+| 11 | cast Mongoose Bite | 4.6 |
+| 12 | cast Strider Kick | 2.2 |
+| 13 | if “Use Summon Hawk”: cast Summon Hawk | 2.5 |
+| 14 | cast Wing Clip | 5.6 |
 
 Damage by ability:
 
@@ -95,13 +95,13 @@ Damage by ability:
 |---|---|
 | Auto Attack | 36% |
 | Pet: Auto Attack | 23% |
-| Serpent Sting | 7% |
-| Immolation Trap | 7% |
+| Immolation Trap | 8% |
 | Pet: Claw | 6% |
+| Serpent Sting | 6% |
 | Mongoose Bite | 6% |
 | Raptor Strike | 4% |
 | Auto Shot | 3% |
-| Strider Kick | 3% |
+| Strider Kick | 2% |
 | Summon Hawk | 2% |
 
 ## Notes

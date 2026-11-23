@@ -40,16 +40,16 @@ def resolve(repo, rel):
     return p if p.is_absolute() else pathlib.Path(repo) / rel
 
 
-LIST_FILE = re.compile(r"-(dungeon|prebis|bis)(-nopvp)?(?:-(alliance|horde))?\.gear\.json$")
+LIST_FILE = re.compile(r"-(dungeon|prebis|bis)(-nopvp)?(?:-(alliance|horde))?(-rank)?\.gear\.json$")   # -rank: 2026-11-23b
 _GT = {}
 
 
-def list_rule(repo, items, tier, nopvp, side, cls=None):
+def list_rule(repo, items, tier, nopvp, side, cls=None, rank=False):
     """gear_tiers.list_guard on a set file (the database and the lists' context loaded once, through gear_tiers)."""
     if "GT" not in _GT:
         import gear_tiers as GT
         _GT["GT"], (_GT["db"], _GT["zones"]) = GT, GT.load_db(repo)
-    return _GT["GT"].list_guard(items, tier, _GT["db"], _GT["zones"], repo, nopvp=nopvp, side=side, cls=cls)
+    return _GT["GT"].list_guard(items, tier, _GT["db"], _GT["zones"], repo, nopvp=nopvp, side=side, cls=cls, rank=rank)
 
 
 def check_set(path, db, edb):
@@ -123,7 +123,8 @@ def main():
             m = LIST_FILE.search(f.name)
             if m:
                 if json.load(open(f, encoding="utf-8")).get("rules"):
-                    broken = list_rule(repo, items_of(f), m.group(1), bool(m.group(2)), (m.group(3) or "").capitalize() or None, cls=cls)
+                    broken = list_rule(repo, items_of(f), m.group(1), bool(m.group(2)), (m.group(3) or "").capitalize() or None, cls=cls,
+                                       rank=bool(m.group(4)))   # (2026-11-23b) a rank variant's file: its tier's honor-rank gear allowed
                     if broken:
                         bad += 1
                         print(f"    LIST RULE BROKEN {f.name}: " + "; ".join(broken))

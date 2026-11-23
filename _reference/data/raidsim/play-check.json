@@ -1128,12 +1128,12 @@
    "date": "2026-11-23"
   },
   "melee-dps": {
-   "fingerprint": "9156aa0287e55f10",
+   "fingerprint": "a50f4999e61533ae",
    "fights": 3000,
    "rotation": "_reference/data/raidsim/apls/hunter/upstream/melee.apl.json",
    "builds": {
     "melee-survival-raid": {
-     "dps": 848.42,
+     "dps": 849.61,
      "never_cast": [
       "priority[12] Summon Hawk (1293527): talent not taken"
      ],
@@ -1142,41 +1142,38 @@
       "Survivalist 3: gate: tier point for Clever Traps (tier 3)"
      ],
      "inert_switches": [],
-     "fail": [
-      "e: differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)",
-      "e: differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)"
-     ],
+     "fail": [],
      "physical": {
-      "queued_hits": 24.4,
-      "white_mh_swings": 79.0,
+      "queued_hits": 24.7,
+      "white_mh_swings": 80.2,
       "mh_speed": 1.8,
-      "gcd_casts": 120.5
+      "gcd_casts": 120.6
      },
      "casts": {
-      "Wing Clip": 54.56,
-      "Strider Kick": 19.81,
-      "Mongoose Bite": 19.65,
-      "Serpent Sting": 10.65,
-      "Immolation Trap": 9.74,
-      "Arcane Shot": 2.06,
+      "Wing Clip": 56.48,
+      "Mongoose Bite": 19.52,
+      "Strider Kick": 19.11,
+      "Serpent Sting": 10.01,
+      "Immolation Trap": 10,
       "Hunter's Mark": 2,
+      "Arcane Shot": 1.46,
       "Multi-Shot": 1,
       "Aspect of the Beast": 1
      },
      "procs_and_triggered": {
-      "Raptor Strike": 24.42,
+      "Raptor Strike": 24.65,
       "Rapid Fire": 1.0
      },
      "pet_casts": {},
      "casts_by_id": {
-      "14268": 54.56,
-      "14266": 24.42,
-      "1317257": 19.81,
-      "14271": 19.65,
-      "13555": 10.65,
-      "14305": 9.74,
-      "14287": 2.06,
+      "14268": 56.48,
+      "14266": 24.65,
+      "14271": 19.52,
+      "1317257": 19.11,
+      "13555": 10.01,
+      "14305": 10.0,
       "14325": 2.0,
+      "14287": 1.46,
       "2643": 1.0,
       "1299447": 1.0,
       "3045": 1.0
@@ -1185,31 +1182,31 @@
       {
        "spell": "Raptor Strike",
        "id": 14266,
-       "casts": 24.42,
+       "casts": 24.65,
        "cooldown": 6.0,
        "effective": 6.0,
        "at_most": 31
       },
       {
-       "spell": "Strider Kick",
-       "id": 1317257,
-       "casts": 19.81,
-       "cooldown": 8.0,
-       "effective": 8.0,
-       "at_most": 23
-      },
-      {
        "spell": "Mongoose Bite",
        "id": 14271,
-       "casts": 19.65,
+       "casts": 19.52,
        "cooldown": 5.0,
        "effective": 5.0,
        "at_most": 37
       },
       {
+       "spell": "Strider Kick",
+       "id": 1317257,
+       "casts": 19.11,
+       "cooldown": 8.0,
+       "effective": 8.0,
+       "at_most": 23
+      },
+      {
        "spell": "Immolation Trap",
        "id": 14305,
-       "casts": 9.74,
+       "casts": 10.0,
        "cooldown": 30.0,
        "effective": 30.0,
        "at_most": 7
@@ -1217,7 +1214,7 @@
       {
        "spell": "Arcane Shot",
        "id": 14287,
-       "casts": 2.06,
+       "casts": 1.46,
        "cooldown": 6.0,
        "effective": 6.0,
        "at_most": 31
@@ -1232,11 +1229,11 @@
       }
      ],
      "explain": [
-      "b4: Immolation Trap (14305) cast 9.7 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way"
+      "b4: Immolation Trap (14305) cast 10.0 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way"
      ]
     },
     "opt-melee-dps-raid-dps": {
-     "dps": 802.68,
+     "dps": 800.17,
      "never_cast": [
       "priority[12] Summon Hawk (1293527): talent not taken"
      ],
@@ -1246,41 +1243,38 @@
       "Survivalist 5: gate: tier point for Surefooted (tier 3)"
      ],
      "inert_switches": [],
-     "fail": [
-      "e: differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)",
-      "e: differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)"
-     ],
+     "fail": [],
      "physical": {
-      "queued_hits": 24.4,
-      "white_mh_swings": 79.1,
+      "queued_hits": 24.6,
+      "white_mh_swings": 79.8,
       "mh_speed": 1.8,
-      "gcd_casts": 120.5
+      "gcd_casts": 120.4
      },
      "casts": {
-      "Wing Clip": 58.02,
-      "Mongoose Bite": 19.95,
-      "Strider Kick": 19.8,
-      "Serpent Sting": 10.64,
-      "Immolation Trap": 6.0,
-      "Arcane Shot": 2.07,
+      "Wing Clip": 59.67,
+      "Mongoose Bite": 19.76,
+      "Strider Kick": 19.27,
+      "Serpent Sting": 10.16,
+      "Immolation Trap": 6,
       "Hunter's Mark": 2,
+      "Arcane Shot": 1.51,
       "Multi-Shot": 1,
       "Aspect of the Beast": 1
      },
      "procs_and_triggered": {
-      "Raptor Strike": 24.42,
+      "Raptor Strike": 24.59,
       "Rapid Fire": 1
      },
      "pet_casts": {},
      "casts_by_id": {
-      "14268": 58.02,
-      "14266": 24.42,
-      "14271": 19.95,
-      "1317257": 19.8,
-      "13555": 10.64,
+      "14268": 59.67,
+      "14266": 24.59,
+      "14271": 19.76,
+      "1317257": 19.27,
+      "13555": 10.16,
       "14305": 6.0,
-      "14287": 2.07,
       "14325": 2.0,
+      "14287": 1.51,
       "2643": 1.0,
       "3045": 1.0,
       "1299447": 1.0
@@ -1289,7 +1283,7 @@
       {
        "spell": "Raptor Strike",
        "id": 14266,
-       "casts": 24.42,
+       "casts": 24.59,
        "cooldown": 6.0,
        "effective": 6.0,
        "at_most": 31
@@ -1297,7 +1291,7 @@
       {
        "spell": "Mongoose Bite",
        "id": 14271,
-       "casts": 19.95,
+       "casts": 19.76,
        "cooldown": 5.0,
        "effective": 5.0,
        "at_most": 37
@@ -1305,7 +1299,7 @@
       {
        "spell": "Strider Kick",
        "id": 1317257,
-       "casts": 19.8,
+       "casts": 19.27,
        "cooldown": 8.0,
        "effective": 8.0,
        "at_most": 23
@@ -1321,7 +1315,7 @@
       {
        "spell": "Arcane Shot",
        "id": 14287,
-       "casts": 2.07,
+       "casts": 1.51,
        "cooldown": 6.0,
        "effective": 6.0,
        "at_most": 31
@@ -1346,7 +1340,7 @@
      "explain": []
     },
     "survival-raid": {
-     "dps": 810.81,
+     "dps": 811.78,
      "never_cast": [
       "priority[12] Summon Hawk (1293527): talent not taken"
      ],
@@ -1356,61 +1350,260 @@
       "Survivalist 3: gate: tier point for Surefooted (tier 3)"
      ],
      "inert_switches": [],
-     "fail": [
-      "e: differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)",
-      "e: differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)"
-     ],
+     "fail": [],
      "physical": {
-      "queued_hits": 24.4,
-      "white_mh_swings": 79.1,
+      "queued_hits": 24.7,
+      "white_mh_swings": 80.0,
       "mh_speed": 1.8,
-      "gcd_casts": 120.5
+      "gcd_casts": 120.6
      },
      "casts": {
-      "Wing Clip": 54.57,
-      "Strider Kick": 19.8,
-      "Mongoose Bite": 19.7,
-      "Serpent Sting": 10.63,
-      "Immolation Trap": 9.74,
-      "Arcane Shot": 2.07,
+      "Wing Clip": 56.4,
+      "Mongoose Bite": 19.63,
+      "Strider Kick": 19.11,
+      "Serpent Sting": 10.01,
+      "Immolation Trap": 10,
       "Hunter's Mark": 2,
-      "Multi-Shot": 1,
-      "Aspect of the Beast": 1
+      "Arcane Shot": 1.46,
+      "Aspect of the Beast": 1,
+      "Multi-Shot": 1
      },
      "procs_and_triggered": {
-      "Raptor Strike": 24.43,
-      "Rapid Fire": 1
+      "Raptor Strike": 24.67,
+      "Rapid Fire": 1.0
      },
      "pet_casts": {},
      "casts_by_id": {
-      "14268": 54.57,
-      "14266": 24.43,
-      "1317257": 19.8,
-      "14271": 19.7,
-      "13555": 10.63,
-      "14305": 9.74,
-      "14287": 2.07,
+      "14268": 56.4,
+      "14266": 24.67,
+      "14271": 19.63,
+      "1317257": 19.11,
+      "13555": 10.01,
+      "14305": 10.0,
       "14325": 2.0,
-      "3045": 1.0,
+      "14287": 1.46,
+      "1299447": 1.0,
       "2643": 1.0,
-      "1299447": 1.0
+      "3045": 1.0
      },
      "cooldown_bound": [
       {
        "spell": "Raptor Strike",
        "id": 14266,
-       "casts": 24.43,
+       "casts": 24.67,
        "cooldown": 6.0,
        "effective": 6.0,
        "at_most": 31
       },
       {
+       "spell": "Mongoose Bite",
+       "id": 14271,
+       "casts": 19.63,
+       "cooldown": 5.0,
+       "effective": 5.0,
+       "at_most": 37
+      },
+      {
        "spell": "Strider Kick",
        "id": 1317257,
-       "casts": 19.8,
+       "casts": 19.11,
        "cooldown": 8.0,
        "effective": 8.0,
        "at_most": 23
+      },
+      {
+       "spell": "Immolation Trap",
+       "id": 14305,
+       "casts": 10.0,
+       "cooldown": 30.0,
+       "effective": 30.0,
+       "at_most": 7
+      },
+      {
+       "spell": "Arcane Shot",
+       "id": 14287,
+       "casts": 1.46,
+       "cooldown": 6.0,
+       "effective": 6.0,
+       "at_most": 31
+      },
+      {
+       "spell": "Multi-Shot",
+       "id": 2643,
+       "casts": 1.0,
+       "cooldown": 6.0,
+       "effective": 6.0,
+       "at_most": 31
+      }
+     ],
+     "explain": [
+      "b4: Immolation Trap (14305) cast 10.0 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way"
+     ]
+    },
+    "survival-ml-parse": {
+     "dps": 805.22,
+     "never_cast": [
+      "priority[12] Summon Hawk (1293527): talent not taken"
+     ],
+     "abilities": [],
+     "zero_talents": [
+      "Deflection 5: gate: tier point for Savage Strikes (tier 2)",
+      "Survivalist 3: gate: tier point for Clever Traps (tier 3)"
+     ],
+     "inert_switches": [],
+     "fail": [],
+     "physical": {
+      "queued_hits": 24.7,
+      "white_mh_swings": 80.0,
+      "mh_speed": 1.8,
+      "gcd_casts": 120.6
+     },
+     "casts": {
+      "Wing Clip": 56.46,
+      "Mongoose Bite": 19.55,
+      "Strider Kick": 19.11,
+      "Immolation Trap": 10.0,
+      "Serpent Sting": 9.99,
+      "Hunter's Mark": 2,
+      "Arcane Shot": 1.47,
+      "Aspect of the Beast": 1,
+      "Multi-Shot": 1
+     },
+     "procs_and_triggered": {
+      "Raptor Strike": 24.67,
+      "Rapid Fire": 1.0
+     },
+     "pet_casts": {},
+     "casts_by_id": {
+      "14268": 56.46,
+      "14266": 24.67,
+      "14271": 19.55,
+      "1317257": 19.11,
+      "14305": 10.0,
+      "13555": 9.99,
+      "14325": 2.0,
+      "14287": 1.47,
+      "1299447": 1.0,
+      "2643": 1.0,
+      "3045": 1.0
+     },
+     "cooldown_bound": [
+      {
+       "spell": "Raptor Strike",
+       "id": 14266,
+       "casts": 24.67,
+       "cooldown": 6.0,
+       "effective": 6.0,
+       "at_most": 31
+      },
+      {
+       "spell": "Mongoose Bite",
+       "id": 14271,
+       "casts": 19.55,
+       "cooldown": 5.0,
+       "effective": 5.0,
+       "at_most": 37
+      },
+      {
+       "spell": "Strider Kick",
+       "id": 1317257,
+       "casts": 19.11,
+       "cooldown": 8.0,
+       "effective": 8.0,
+       "at_most": 23
+      },
+      {
+       "spell": "Immolation Trap",
+       "id": 14305,
+       "casts": 10.0,
+       "cooldown": 30.0,
+       "effective": 30.0,
+       "at_most": 7
+      },
+      {
+       "spell": "Arcane Shot",
+       "id": 14287,
+       "casts": 1.47,
+       "cooldown": 6.0,
+       "effective": 6.0,
+       "at_most": 31
+      },
+      {
+       "spell": "Multi-Shot",
+       "id": 2643,
+       "casts": 1.0,
+       "cooldown": 6.0,
+       "effective": 6.0,
+       "at_most": 31
+      }
+     ],
+     "explain": [
+      "b4: Immolation Trap (14305) cast 10.0 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way"
+     ]
+    },
+    "beast-survival-open-raid": {
+     "dps": 867.93,
+     "never_cast": [],
+     "abilities": [],
+     "zero_talents": [
+      "Endurance Training 5: gate: tier point for Unleashed Fury (tier 3)",
+      "Survivalist 3: gate: tier point for Clever Traps (tier 3)"
+     ],
+     "inert_switches": [],
+     "fail": [],
+     "physical": {
+      "queued_hits": 24.7,
+      "white_mh_swings": 82.0,
+      "mh_speed": 1.8,
+      "gcd_casts": 120.5
+     },
+     "casts": {
+      "Wing Clip": 36.59,
+      "Summon Hawk": 22.87,
+      "Mongoose Bite": 19.7,
+      "Strider Kick": 19.19,
+      "Serpent Sting": 8.75,
+      "Immolation Trap": 7.88,
+      "Hunter's Mark": 2,
+      "Arcane Shot": 1.28,
+      "Multi-Shot": 1.25,
+      "Aspect of the Beast": 1
+     },
+     "procs_and_triggered": {
+      "Raptor Strike": 24.66,
+      "Rapid Fire": 1
+     },
+     "pet_casts": {},
+     "casts_by_id": {
+      "14268": 36.59,
+      "14266": 24.66,
+      "1293527": 22.87,
+      "14271": 19.7,
+      "1317257": 19.19,
+      "13555": 8.75,
+      "14305": 7.88,
+      "14325": 2.0,
+      "14287": 1.28,
+      "2643": 1.25,
+      "1299447": 1.0,
+      "3045": 1.0
+     },
+     "cooldown_bound": [
+      {
+       "spell": "Raptor Strike",
+       "id": 14266,
+       "casts": 24.66,
+       "cooldown": 6.0,
+       "effective": 6.0,
+       "at_most": 31
+      },
+      {
+       "spell": "Summon Hawk",
+       "id": 1293527,
+       "casts": 22.87,
+       "cooldown": 6.0,
+       "effective": 6.0,
+       "at_most": 31
       },
       {
        "spell": "Mongoose Bite",
@@ -1421,225 +1614,9 @@
        "at_most": 37
       },
       {
-       "spell": "Immolation Trap",
-       "id": 14305,
-       "casts": 9.74,
-       "cooldown": 30.0,
-       "effective": 30.0,
-       "at_most": 7
-      },
-      {
-       "spell": "Arcane Shot",
-       "id": 14287,
-       "casts": 2.07,
-       "cooldown": 6.0,
-       "effective": 6.0,
-       "at_most": 31
-      },
-      {
-       "spell": "Rapid Fire",
-       "id": 3045,
-       "casts": 1.0,
-       "cooldown": 300.0,
-       "effective": 300.0,
-       "at_most": 1
-      },
-      {
-       "spell": "Multi-Shot",
-       "id": 2643,
-       "casts": 1.0,
-       "cooldown": 6.0,
-       "effective": 6.0,
-       "at_most": 31
-      }
-     ],
-     "explain": [
-      "b4: Immolation Trap (14305) cast 9.7 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way"
-     ]
-    },
-    "survival-ml-parse": {
-     "dps": 806.15,
-     "never_cast": [
-      "priority[12] Summon Hawk (1293527): talent not taken"
-     ],
-     "abilities": [],
-     "zero_talents": [
-      "Deflection 5: gate: tier point for Savage Strikes (tier 2)",
-      "Survivalist 3: gate: tier point for Clever Traps (tier 3)"
-     ],
-     "inert_switches": [],
-     "fail": [
-      "e: differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)",
-      "e: differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)"
-     ],
-     "physical": {
-      "queued_hits": 24.4,
-      "white_mh_swings": 79.1,
-      "mh_speed": 1.8,
-      "gcd_casts": 120.5
-     },
-     "casts": {
-      "Wing Clip": 54.49,
-      "Strider Kick": 19.8,
-      "Mongoose Bite": 19.76,
-      "Serpent Sting": 10.62,
-      "Immolation Trap": 9.74,
-      "Arcane Shot": 2.07,
-      "Hunter's Mark": 2,
-      "Multi-Shot": 1,
-      "Aspect of the Beast": 1
-     },
-     "procs_and_triggered": {
-      "Raptor Strike": 24.42,
-      "Rapid Fire": 1.0
-     },
-     "pet_casts": {},
-     "casts_by_id": {
-      "14268": 54.49,
-      "14266": 24.42,
-      "1317257": 19.8,
-      "14271": 19.76,
-      "13555": 10.62,
-      "14305": 9.74,
-      "14287": 2.07,
-      "14325": 2.0,
-      "2643": 1.0,
-      "1299447": 1.0,
-      "3045": 1.0
-     },
-     "cooldown_bound": [
-      {
-       "spell": "Raptor Strike",
-       "id": 14266,
-       "casts": 24.42,
-       "cooldown": 6.0,
-       "effective": 6.0,
-       "at_most": 31
-      },
-      {
        "spell": "Strider Kick",
        "id": 1317257,
-       "casts": 19.8,
-       "cooldown": 8.0,
-       "effective": 8.0,
-       "at_most": 23
-      },
-      {
-       "spell": "Mongoose Bite",
-       "id": 14271,
-       "casts": 19.76,
-       "cooldown": 5.0,
-       "effective": 5.0,
-       "at_most": 37
-      },
-      {
-       "spell": "Immolation Trap",
-       "id": 14305,
-       "casts": 9.74,
-       "cooldown": 30.0,
-       "effective": 30.0,
-       "at_most": 7
-      },
-      {
-       "spell": "Arcane Shot",
-       "id": 14287,
-       "casts": 2.07,
-       "cooldown": 6.0,
-       "effective": 6.0,
-       "at_most": 31
-      },
-      {
-       "spell": "Multi-Shot",
-       "id": 2643,
-       "casts": 1.0,
-       "cooldown": 6.0,
-       "effective": 6.0,
-       "at_most": 31
-      }
-     ],
-     "explain": [
-      "b4: Immolation Trap (14305) cast 9.7 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way"
-     ]
-    },
-    "beast-survival-open-raid": {
-     "dps": 866.66,
-     "never_cast": [],
-     "abilities": [],
-     "zero_talents": [
-      "Endurance Training 5: gate: tier point for Unleashed Fury (tier 3)",
-      "Survivalist 3: gate: tier point for Clever Traps (tier 3)"
-     ],
-     "inert_switches": [],
-     "fail": [
-      "e: differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)",
-      "e: differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)"
-     ],
-     "physical": {
-      "queued_hits": 24.5,
-      "white_mh_swings": 81.5,
-      "mh_speed": 1.8,
-      "gcd_casts": 120.5
-     },
-     "casts": {
-      "Wing Clip": 36.93,
-      "Summon Hawk": 21.78,
-      "Mongoose Bite": 19.94,
-      "Strider Kick": 19.78,
-      "Serpent Sting": 9.01,
-      "Immolation Trap": 7.05,
-      "Hunter's Mark": 2,
-      "Arcane Shot": 1.68,
-      "Multi-Shot": 1.35,
-      "Aspect of the Beast": 1
-     },
-     "procs_and_triggered": {
-      "Raptor Strike": 24.5,
-      "Rapid Fire": 1
-     },
-     "pet_casts": {},
-     "casts_by_id": {
-      "14268": 36.93,
-      "14266": 24.5,
-      "1293527": 21.78,
-      "14271": 19.94,
-      "1317257": 19.78,
-      "13555": 9.01,
-      "14305": 7.05,
-      "14325": 2.0,
-      "14287": 1.68,
-      "2643": 1.35,
-      "3045": 1.0,
-      "1299447": 1.0
-     },
-     "cooldown_bound": [
-      {
-       "spell": "Raptor Strike",
-       "id": 14266,
-       "casts": 24.5,
-       "cooldown": 6.0,
-       "effective": 6.0,
-       "at_most": 31
-      },
-      {
-       "spell": "Summon Hawk",
-       "id": 1293527,
-       "casts": 21.78,
-       "cooldown": 6.0,
-       "effective": 6.0,
-       "at_most": 31
-      },
-      {
-       "spell": "Mongoose Bite",
-       "id": 14271,
-       "casts": 19.94,
-       "cooldown": 5.0,
-       "effective": 5.0,
-       "at_most": 37
-      },
-      {
-       "spell": "Strider Kick",
-       "id": 1317257,
-       "casts": 19.78,
+       "casts": 19.19,
        "cooldown": 8.0,
        "effective": 8.0,
        "at_most": 23
@@ -1647,7 +1624,7 @@
       {
        "spell": "Immolation Trap",
        "id": 14305,
-       "casts": 7.05,
+       "casts": 7.88,
        "cooldown": 30.0,
        "effective": 30.0,
        "at_most": 7
@@ -1655,7 +1632,7 @@
       {
        "spell": "Arcane Shot",
        "id": 14287,
-       "casts": 1.68,
+       "casts": 1.28,
        "cooldown": 6.0,
        "effective": 6.0,
        "at_most": 31
@@ -1663,7 +1640,7 @@
       {
        "spell": "Multi-Shot",
        "id": 2643,
-       "casts": 1.35,
+       "casts": 1.25,
        "cooldown": 6.0,
        "effective": 6.0,
        "at_most": 31
@@ -1678,31 +1655,22 @@
       }
      ],
      "explain": [
-      "b4: Immolation Trap (14305) cast 7.1 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way"
+      "b4: Immolation Trap (14305) cast 7.9 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way"
      ]
     }
    },
-   "rotation_fail": [
-    "differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)",
-    "differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)"
-   ],
+   "rotation_fail": [],
    "simulator_rotation": "the entry's raid rotation is the simulator's own (melee.apl.json)",
-   "fail": [
-    "beast-survival-open-raid",
-    "melee-survival-raid",
-    "opt-melee-dps-raid-dps",
-    "survival-ml-parse",
-    "survival-raid"
-   ],
+   "fail": [],
    "date": "2026-11-23"
   },
   "survival-pet-raid": {
-   "fingerprint": "ba7d797405d5426e",
+   "fingerprint": "6c095d623ab3e683",
    "fights": 3000,
    "rotation": "_reference/data/raidsim/apls/hunter/upstream/melee.apl.json",
    "builds": {
     "survival-raptor-raid": {
-     "dps": 887.33,
+     "dps": 889.62,
      "never_cast": [],
      "abilities": [],
      "zero_talents": [
@@ -1710,59 +1678,56 @@
       "Survivalist 3: gate: tier point for Clever Traps (tier 3)"
      ],
      "inert_switches": [],
-     "fail": [
-      "e: differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)",
-      "e: differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)"
-     ],
+     "fail": [],
      "physical": {
-      "queued_hits": 24.5,
-      "white_mh_swings": 82.2,
+      "queued_hits": 24.6,
+      "white_mh_swings": 82.9,
       "mh_speed": 1.8,
-      "gcd_casts": 120.4
+      "gcd_casts": 120.5
      },
      "casts": {
-      "Wing Clip": 34.99,
-      "Summon Hawk": 21.64,
-      "Mongoose Bite": 19.79,
-      "Strider Kick": 19.71,
-      "Immolation Trap": 9.6,
-      "Serpent Sting": 8.59,
+      "Wing Clip": 34.84,
+      "Summon Hawk": 23.36,
+      "Mongoose Bite": 19.63,
+      "Strider Kick": 19.05,
+      "Immolation Trap": 9.91,
+      "Serpent Sting": 8.2,
       "Hunter's Mark": 2,
-      "Arcane Shot": 1.72,
-      "Multi-Shot": 1.35,
+      "Arcane Shot": 1.27,
+      "Multi-Shot": 1.27,
       "Aspect of the Beast": 1
      },
      "procs_and_triggered": {
-      "Raptor Strike": 24.46,
+      "Raptor Strike": 24.64,
       "Rapid Fire": 1
      },
      "pet_casts": {
       "Claw": 72,
-      "Savage Rend": 1,
-      "Bite": 1
+      "Bite": 1,
+      "Savage Rend": 1
      },
      "casts_by_id": {
       "3009": 72.0,
-      "14268": 34.99,
-      "14266": 24.46,
-      "1293527": 21.64,
-      "14271": 19.79,
-      "1317257": 19.71,
-      "14305": 9.6,
-      "13555": 8.59,
+      "14268": 34.84,
+      "14266": 24.64,
+      "1293527": 23.36,
+      "14271": 19.63,
+      "1317257": 19.05,
+      "14305": 9.91,
+      "13555": 8.2,
       "14325": 2.0,
-      "14287": 1.72,
-      "2643": 1.35,
+      "14287": 1.27,
+      "2643": 1.27,
       "3045": 1.0,
       "1299447": 1.0,
-      "1265069": 1.0,
-      "17261": 1.0
+      "17261": 1.0,
+      "1265069": 1.0
      },
      "cooldown_bound": [
       {
        "spell": "Raptor Strike",
        "id": 14266,
-       "casts": 24.46,
+       "casts": 24.64,
        "cooldown": 6.0,
        "effective": 6.0,
        "at_most": 31
@@ -1770,7 +1735,7 @@
       {
        "spell": "Summon Hawk",
        "id": 1293527,
-       "casts": 21.64,
+       "casts": 23.36,
        "cooldown": 6.0,
        "effective": 6.0,
        "at_most": 31
@@ -1778,7 +1743,7 @@
       {
        "spell": "Mongoose Bite",
        "id": 14271,
-       "casts": 19.79,
+       "casts": 19.63,
        "cooldown": 5.0,
        "effective": 5.0,
        "at_most": 37
@@ -1786,7 +1751,7 @@
       {
        "spell": "Strider Kick",
        "id": 1317257,
-       "casts": 19.71,
+       "casts": 19.05,
        "cooldown": 8.0,
        "effective": 8.0,
        "at_most": 23
@@ -1794,7 +1759,7 @@
       {
        "spell": "Immolation Trap",
        "id": 14305,
-       "casts": 9.6,
+       "casts": 9.91,
        "cooldown": 30.0,
        "effective": 30.0,
        "at_most": 7
@@ -1802,7 +1767,7 @@
       {
        "spell": "Arcane Shot",
        "id": 14287,
-       "casts": 1.72,
+       "casts": 1.27,
        "cooldown": 6.0,
        "effective": 6.0,
        "at_most": 31
@@ -1810,7 +1775,7 @@
       {
        "spell": "Multi-Shot",
        "id": 2643,
-       "casts": 1.35,
+       "casts": 1.27,
        "cooldown": 6.0,
        "effective": 6.0,
        "at_most": 31
@@ -1822,14 +1787,6 @@
        "cooldown": 300.0,
        "effective": 300.0,
        "at_most": 1
-      },
-      {
-       "spell": "Savage Rend",
-       "id": 1265069,
-       "casts": 1.0,
-       "cooldown": 60.0,
-       "effective": 60.0,
-       "at_most": 4
       },
       {
        "spell": "Bite",
@@ -1838,14 +1795,22 @@
        "cooldown": 10.0,
        "effective": 10.0,
        "at_most": 19
+      },
+      {
+       "spell": "Savage Rend",
+       "id": 1265069,
+       "casts": 1.0,
+       "cooldown": 60.0,
+       "effective": 60.0,
+       "at_most": 4
       }
      ],
      "explain": [
-      "b4: Immolation Trap (14305) cast 9.6 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way"
+      "b4: Immolation Trap (14305) cast 9.9 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way"
      ]
     },
     "melee-survival-raid": {
-     "dps": 811.48,
+     "dps": 812.42,
      "never_cast": [
       "priority[12] Summon Hawk (1293527): talent not taken"
      ],
@@ -1856,76 +1821,76 @@
      "inert_switches": [],
      "fail": [],
      "physical": {
-      "queued_hits": 24.4,
-      "white_mh_swings": 79.0,
+      "queued_hits": 24.6,
+      "white_mh_swings": 80.1,
       "mh_speed": 1.8,
-      "gcd_casts": 120.4
+      "gcd_casts": 120.5
      },
      "casts": {
-      "Wing Clip": 54.54,
-      "Strider Kick": 19.8,
-      "Mongoose Bite": 19.68,
-      "Serpent Sting": 10.62,
-      "Immolation Trap": 9.73,
-      "Arcane Shot": 2.07,
+      "Wing Clip": 56.45,
+      "Mongoose Bite": 19.5,
+      "Strider Kick": 19.1,
+      "Serpent Sting": 10.01,
+      "Immolation Trap": 10,
       "Hunter's Mark": 2,
+      "Arcane Shot": 1.47,
       "Aspect of the Beast": 1,
       "Multi-Shot": 1
      },
      "procs_and_triggered": {
-      "Raptor Strike": 24.43,
-      "Rapid Fire": 1.0
+      "Raptor Strike": 24.64,
+      "Rapid Fire": 1
      },
      "pet_casts": {
       "Claw": 72,
-      "Savage Rend": 1,
-      "Bite": 1
+      "Bite": 1,
+      "Savage Rend": 1
      },
      "casts_by_id": {
       "3009": 72.0,
-      "14268": 54.54,
-      "14266": 24.43,
-      "1317257": 19.8,
-      "14271": 19.68,
-      "13555": 10.62,
-      "14305": 9.73,
-      "14287": 2.07,
+      "14268": 56.45,
+      "14266": 24.64,
+      "14271": 19.5,
+      "1317257": 19.1,
+      "13555": 10.01,
+      "14305": 10.0,
       "14325": 2.0,
+      "14287": 1.47,
       "1299447": 1.0,
       "2643": 1.0,
-      "1265069": 1.0,
+      "3045": 1.0,
       "17261": 1.0,
-      "3045": 1.0
+      "1265069": 1.0
      },
      "cooldown_bound": [
       {
        "spell": "Raptor Strike",
        "id": 14266,
-       "casts": 24.43,
+       "casts": 24.64,
        "cooldown": 6.0,
        "effective": 6.0,
        "at_most": 31
       },
       {
-       "spell": "Strider Kick",
-       "id": 1317257,
-       "casts": 19.8,
-       "cooldown": 8.0,
-       "effective": 8.0,
-       "at_most": 23
-      },
-      {
        "spell": "Mongoose Bite",
        "id": 14271,
-       "casts": 19.68,
+       "casts": 19.5,
        "cooldown": 5.0,
        "effective": 5.0,
        "at_most": 37
       },
       {
+       "spell": "Strider Kick",
+       "id": 1317257,
+       "casts": 19.1,
+       "cooldown": 8.0,
+       "effective": 8.0,
+       "at_most": 23
+      },
+      {
        "spell": "Immolation Trap",
        "id": 14305,
-       "casts": 9.73,
+       "casts": 10.0,
        "cooldown": 30.0,
        "effective": 30.0,
        "at_most": 7
@@ -1933,7 +1898,7 @@
       {
        "spell": "Arcane Shot",
        "id": 14287,
-       "casts": 2.07,
+       "casts": 1.47,
        "cooldown": 6.0,
        "effective": 6.0,
        "at_most": 31
@@ -1947,12 +1912,12 @@
        "at_most": 31
       },
       {
-       "spell": "Savage Rend",
-       "id": 1265069,
+       "spell": "Rapid Fire",
+       "id": 3045,
        "casts": 1.0,
-       "cooldown": 60.0,
-       "effective": 60.0,
-       "at_most": 4
+       "cooldown": 300.0,
+       "effective": 300.0,
+       "at_most": 1
       },
       {
        "spell": "Bite",
@@ -1961,26 +1926,24 @@
        "cooldown": 10.0,
        "effective": 10.0,
        "at_most": 19
+      },
+      {
+       "spell": "Savage Rend",
+       "id": 1265069,
+       "casts": 1.0,
+       "cooldown": 60.0,
+       "effective": 60.0,
+       "at_most": 4
       }
      ],
      "explain": [
-      "b4: Immolation Trap (14305) cast 9.7 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way"
-     ],
-     "notes": [
-      "its page number comes from melee-dps: its failures in survival-pet-raid are notes",
-      "e: differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)",
-      "e: differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)"
+      "b4: Immolation Trap (14305) cast 10.0 times a fight against its 30-second cooldown: at most 7 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way"
      ]
     }
    },
-   "rotation_fail": [
-    "differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)",
-    "differs from a fresh conversion of upstream's file: melee.apl.json: priorityList: 10 lines in a fresh conversion, 10 in ours (lines differ)"
-   ],
+   "rotation_fail": [],
    "simulator_rotation": "the entry's raid rotation is the simulator's own (melee.apl.json)",
-   "fail": [
-    "survival-raptor-raid"
-   ],
+   "fail": [],
    "date": "2026-11-23"
   }
  },
@@ -3588,7 +3551,7 @@
    "date": "2026-11-23"
   },
   "destro-raid": {
-   "fingerprint": "7d46fc91a3694869",
+   "fingerprint": "a447f35371fb940e",
    "fights": 3000,
    "rotation": "_reference/data/raidsim/apls/warlock/destro-raid-raid.apl.json",
    "builds": {
@@ -3609,15 +3572,19 @@
       "Bane of Havoc 1: gate: prerequisite of Incinerate"
      ],
      "inert_switches": [],
-     "fail": [
-      "e: differs from a fresh conversion of upstream's file: destro.apl.json: groups: 4 lines in a fresh conversion, 4 in ours (lines differ)",
-      "e: differs from a fresh conversion of upstream's file: destro.apl.json: priorityList: 18 lines in a fresh conversion, 18 in ours (lines differ)"
-     ],
+     "fail": [],
      "physical": {
       "queued_hits": 0,
       "white_mh_swings": 0,
       "mh_speed": 1.8,
       "gcd_casts": 108.0
+     },
+     "simulator_rotation": {
+      "DPS": [
+       881.01,
+       881.01,
+       "destro.apl.json"
+      ]
      },
      "casts": {
       "Incinerate": 40.22,
@@ -3698,14 +3665,9 @@
      "explain": []
     }
    },
-   "rotation_fail": [
-    "differs from a fresh conversion of upstream's file: destro.apl.json: groups: 4 lines in a fresh conversion, 4 in ours (lines differ)",
-    "differs from a fresh conversion of upstream's file: destro.apl.json: priorityList: 18 lines in a fresh conversion, 18 in ours (lines differ)"
-   ],
-   "simulator_rotation": "the entry's raid rotation is the simulator's own (destro.apl.json)",
-   "fail": [
-    "destruction-succubus-raid"
-   ],
+   "rotation_fail": [],
+   "simulator_rotation": "aff_wrack.apl.json, demo_shadow_brand.apl.json, demo_fire_brand.apl.json, destro.apl.json, sm_ruin.apl.json",
+   "fail": [],
    "date": "2026-11-23"
   },
   "fire-destro-raid": {
@@ -6513,25 +6475,25 @@
    "date": "2026-11-23"
   },
   "subtlety-raid": {
-   "fingerprint": "aad20c775373a977",
+   "fingerprint": "71c35a93f755bd86",
    "fights": 3000,
-   "rotation": "_reference/data/raidsim/apls/rogue/upstream/default.apl.json",
+   "rotation": "_reference/data/raidsim/apls/rogue/subtlety-raid-official-vanish-guard.apl.json",
    "builds": {
     "subtlety-hemo-raid": {
-     "dps": 672.98,
+     "dps": 676.07,
      "never_cast": [
       "prepull[0] Blade Flurry (13877): talent not taken",
       "prepull[2] Stealth (1787): switch off (Start In Stealth)",
       "priority[0] Expose Armor (11198): condition never held",
       "priority[1] Ambush (11269): condition never held",
-      "priority[6] Blood Fury (20572): racial (racials are off)",
-      "priority[11] Adrenaline Rush (13750): talent not taken",
-      "priority[14] Elune's Light (1259799): racial (racials are off)",
-      "priority[15] Eureka! (1259812): racial (racials are off)",
-      "priority[19] Death Mark (1325758): talent not taken",
-      "priority[26] Backstab (11281): condition never held",
-      "priority[27] Mutilate (1241584): talent not taken",
-      "priority[29] Sinister Strike (11294): condition never held"
+      "priority[5] Blood Fury (20572): racial (racials are off)",
+      "priority[10] Adrenaline Rush (13750): talent not taken",
+      "priority[13] Elune's Light (1259799): racial (racials are off)",
+      "priority[14] Eureka! (1259812): racial (racials are off)",
+      "priority[18] Death Mark (1325758): talent not taken",
+      "priority[25] Backstab (11281): condition never held",
+      "priority[26] Mutilate (1241584): talent not taken",
+      "priority[28] Sinister Strike (11294): condition never held"
      ],
      "abilities": [],
      "zero_talents": [
@@ -6548,63 +6510,59 @@
       "c: Dirty Tricks worth nothing and not a gate or a recorded filler",
       "c: Improved Ambush worth nothing and not a gate or a recorded filler",
       "c: Master of Deception worth nothing and not a gate or a recorded filler",
-      "c: Setup worth nothing and not a gate or a recorded filler",
-      "e: differs from a fresh conversion of upstream's file: default.apl.json: priorityList: 29 lines in a fresh conversion, 30 in ours",
-      "e: differs from a fresh conversion of upstream's file: default.apl.json: valueVariables: 25 lines in a fresh conversion, 20 in ours",
-      "e: differs from a fresh conversion of upstream's file: default.apl.json: priorityList: 29 lines in a fresh conversion, 30 in ours",
-      "e: differs from a fresh conversion of upstream's file: default.apl.json: valueVariables: 25 lines in a fresh conversion, 20 in ours"
+      "c: Setup worth nothing and not a gate or a recorded filler"
      ],
      "physical": {
       "queued_hits": 0,
       "white_mh_swings": 128.8,
       "mh_speed": 1.8,
-      "gcd_casts": 73.0
+      "gcd_casts": 73.1
      },
      "simulator_rotation": {
       "DPS": [
-       672.98,
+       676.07,
        670.45,
        "default.apl.json"
       ]
      },
      "casts": {
-      "Hemorrhage": 36.32,
+      "Hemorrhage": 36.31,
       "Shank": 18,
-      "Garrote": 9.54,
-      "Ghostly Strike": 8.13,
-      "Premeditation": 3,
-      "Vanish": 2,
-      "Preparation": 1,
-      "Cold Blood": 1.0
+      "Garrote": 9.61,
+      "Ghostly Strike": 8.21,
+      "Premeditation": 2.95,
+      "Vanish": 1.98,
+      "Cold Blood": 1.98,
+      "Preparation": 1.0
      },
      "procs_and_triggered": {
-      "11337": 53.92,
-      "25349": 34.74,
-      "Rupture": 11.69,
-      "Slice and Dice": 9.03,
-      "Eviscerate": 2.5
+      "11337": 53.99,
+      "25349": 34.62,
+      "Rupture": 11.84,
+      "Slice and Dice": 8.91,
+      "Eviscerate": 2.28
      },
      "pet_casts": {},
      "casts_by_id": {
-      "11337": 53.92,
-      "16511": 36.32,
-      "25349": 34.74,
+      "11337": 53.99,
+      "16511": 36.31,
+      "25349": 34.62,
       "1329549": 18.0,
-      "11275": 11.69,
-      "11290": 9.54,
-      "6774": 9.03,
-      "14278": 8.13,
-      "14183": 3.0,
-      "11300": 2.5,
-      "1857": 2.0,
-      "14185": 1.0,
-      "14177": 1.0
+      "11275": 11.84,
+      "11290": 9.61,
+      "6774": 8.91,
+      "14278": 8.21,
+      "14183": 2.95,
+      "11300": 2.28,
+      "1857": 1.98,
+      "14177": 1.98,
+      "14185": 1.0
      },
      "cooldown_bound": [
       {
        "spell": "Ghostly Strike",
        "id": 14278,
-       "casts": 8.13,
+       "casts": 8.21,
        "cooldown": 20.0,
        "effective": 20.0,
        "at_most": 10
@@ -6612,7 +6570,7 @@
       {
        "spell": "Premeditation",
        "id": 14183,
-       "casts": 3.0,
+       "casts": 2.95,
        "cooldown": 120.0,
        "effective": 120.0,
        "at_most": 2
@@ -6620,41 +6578,41 @@
       {
        "spell": "Vanish",
        "id": 1857,
-       "casts": 2.0,
+       "casts": 1.98,
        "cooldown": 300.0,
        "effective": 300.0,
        "at_most": 1
       },
       {
-       "spell": "Preparation",
-       "id": 14185,
-       "casts": 1.0,
-       "cooldown": 600.0,
-       "effective": 600.0,
-       "at_most": 1
+       "spell": "Cold Blood",
+       "id": 14177,
+       "casts": 1.98,
+       "cooldown": 180.0,
+       "effective": 180.0,
+       "at_most": 2
       }
      ],
      "explain": [
-      "b4: Premeditation (14183) cast 3.0 times a fight against its 120-second cooldown: at most 2 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way",
+      "b4: Premeditation (14183) cast 2.9 times a fight against its 120-second cooldown: at most 2 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way",
       "b4: Vanish (1857) cast 2.0 times a fight against its 300-second cooldown: at most 1 in a 180 s fight; a reset, a proc or a talent whose tooltip words it another way"
      ]
     },
     "hybrid-assassination-subtlety-open-raid": {
-     "dps": 827.87,
+     "dps": 826.16,
      "never_cast": [
       "prepull[0] Blade Flurry (13877): talent not taken",
       "prepull[2] Stealth (1787): switch off (Start In Stealth)",
       "priority[0] Expose Armor (11198): condition never held",
       "priority[1] Ambush (11269): condition never held",
-      "priority[6] Blood Fury (20572): racial (racials are off)",
-      "priority[11] Adrenaline Rush (13750): talent not taken",
-      "priority[14] Elune's Light (1259799): racial (racials are off)",
-      "priority[15] Eureka! (1259812): racial (racials are off)",
-      "priority[19] Death Mark (1325758): talent not taken",
-      "priority[22] Cold Blood (14177): talent not taken",
-      "priority[26] Backstab (11281): condition never held",
-      "priority[27] Mutilate (1241584): talent not taken",
-      "priority[29] Sinister Strike (11294): condition never held"
+      "priority[5] Blood Fury (20572): racial (racials are off)",
+      "priority[10] Adrenaline Rush (13750): talent not taken",
+      "priority[13] Elune's Light (1259799): racial (racials are off)",
+      "priority[14] Eureka! (1259812): racial (racials are off)",
+      "priority[18] Death Mark (1325758): talent not taken",
+      "priority[21] Cold Blood (14177): talent not taken",
+      "priority[25] Backstab (11281): condition never held",
+      "priority[26] Mutilate (1241584): talent not taken",
+      "priority[28] Sinister Strike (11294): condition never held"
      ],
      "abilities": [],
      "zero_talents": [
@@ -6663,52 +6621,47 @@
       "Setup 2: gate: tier point for Preparation (tier 5)"
      ],
      "inert_switches": [],
-     "fail": [
-      "e: differs from a fresh conversion of upstream's file: default.apl.json: priorityList: 29 lines in a fresh conversion, 30 in ours",
-      "e: differs from a fresh conversion of upstream's file: default.apl.json: valueVariables: 25 lines in a fresh conversion, 20 in ours",
-      "e: differs from a fresh conversion of upstream's file: default.apl.json: priorityList: 29 lines in a fresh conversion, 30 in ours",
-      "e: differs from a fresh conversion of upstream's file: default.apl.json: valueVariables: 25 lines in a fresh conversion, 20 in ours"
-     ],
+     "fail": [],
      "physical": {
       "queued_hits": 0,
-      "white_mh_swings": 129.2,
+      "white_mh_swings": 129.1,
       "mh_speed": 1.8,
-      "gcd_casts": 90.3
+      "gcd_casts": 89.8
      },
      "simulator_rotation": {
       "DPS": [
-       827.87,
+       826.16,
        822.82,
        "default.apl.json"
       ]
      },
      "casts": {
-      "Hemorrhage": 58.32,
-      "Shank": 17.98,
+      "Hemorrhage": 56.52,
+      "Shank": 18.0,
+      "Ghostly Strike": 7.31,
       "Garrote": 6.94,
-      "Ghostly Strike": 6.03,
       "Premeditation": 3,
       "Vanish": 1.35,
       "Preparation": 1
      },
      "procs_and_triggered": {
-      "11337": 86.81,
-      "25349": 43.4,
-      "Rupture": 8.89,
-      "Eviscerate": 8.53,
-      "Slice and Dice": 8.52
+      "11337": 87.18,
+      "25349": 43.65,
+      "Rupture": 8.99,
+      "Eviscerate": 8.56,
+      "Slice and Dice": 8.46
      },
      "pet_casts": {},
      "casts_by_id": {
-      "11337": 86.81,
-      "16511": 58.32,
-      "25349": 43.4,
-      "1329549": 17.98,
-      "11275": 8.89,
-      "11300": 8.53,
-      "6774": 8.52,
+      "11337": 87.18,
+      "16511": 56.52,
+      "25349": 43.65,
+      "1329549": 18.0,
+      "11275": 8.99,
+      "11300": 8.56,
+      "6774": 8.46,
+      "14278": 7.31,
       "11290": 6.94,
-      "14278": 6.03,
       "14183": 3.0,
       "1857": 1.35,
       "14185": 1.0
@@ -6717,7 +6670,7 @@
       {
        "spell": "Ghostly Strike",
        "id": 14278,
-       "casts": 6.03,
+       "casts": 7.31,
        "cooldown": 20.0,
        "effective": 20.0,
        "at_most": 10
@@ -6753,21 +6706,21 @@
      ]
     },
     "subtlety-ml-raid": {
-     "dps": 826.14,
+     "dps": 826.13,
      "never_cast": [
       "prepull[0] Blade Flurry (13877): talent not taken",
       "prepull[2] Stealth (1787): switch off (Start In Stealth)",
       "priority[0] Expose Armor (11198): condition never held",
       "priority[1] Ambush (11269): condition never held",
-      "priority[6] Blood Fury (20572): racial (racials are off)",
-      "priority[11] Adrenaline Rush (13750): talent not taken",
-      "priority[14] Elune's Light (1259799): racial (racials are off)",
-      "priority[15] Eureka! (1259812): racial (racials are off)",
-      "priority[22] Cold Blood (14177): talent not taken",
-      "priority[23] Eviscerate (11300): cast by another build of the entry (the line serves builds that reach it)",
-      "priority[26] Backstab (11281): condition never held",
-      "priority[27] Mutilate (1241584): talent not taken",
-      "priority[29] Sinister Strike (11294): condition never held"
+      "priority[5] Blood Fury (20572): racial (racials are off)",
+      "priority[10] Adrenaline Rush (13750): talent not taken",
+      "priority[13] Elune's Light (1259799): racial (racials are off)",
+      "priority[14] Eureka! (1259812): racial (racials are off)",
+      "priority[21] Cold Blood (14177): talent not taken",
+      "priority[22] Eviscerate (11300): cast by another build of the entry (the line serves builds that reach it)",
+      "priority[25] Backstab (11281): condition never held",
+      "priority[26] Mutilate (1241584): talent not taken",
+      "priority[28] Sinister Strike (11294): condition never held"
      ],
      "abilities": [
       "Death Mark: used: its casts are booked under another id (removing it changes the result)"
@@ -6778,52 +6731,47 @@
       "Setup 3: gate: tier point for Boot Knife (tier 6)"
      ],
      "inert_switches": [],
-     "fail": [
-      "e: differs from a fresh conversion of upstream's file: default.apl.json: priorityList: 29 lines in a fresh conversion, 30 in ours",
-      "e: differs from a fresh conversion of upstream's file: default.apl.json: valueVariables: 25 lines in a fresh conversion, 20 in ours",
-      "e: differs from a fresh conversion of upstream's file: default.apl.json: priorityList: 29 lines in a fresh conversion, 30 in ours",
-      "e: differs from a fresh conversion of upstream's file: default.apl.json: valueVariables: 25 lines in a fresh conversion, 20 in ours"
-     ],
+     "fail": [],
      "physical": {
       "queued_hits": 0,
-      "white_mh_swings": 128.2,
+      "white_mh_swings": 128.1,
       "mh_speed": 1.8,
-      "gcd_casts": 70.0
+      "gcd_casts": 69.9
      },
      "simulator_rotation": {
       "DPS": [
-       826.14,
+       826.13,
        821.58,
        "default.apl.json"
       ]
      },
      "casts": {
-      "Hemorrhage": 38.74,
-      "Shank": 17.3,
-      "Garrote": 6.94,
-      "Ghostly Strike": 6.0,
+      "Hemorrhage": 37.13,
+      "Shank": 17.84,
+      "Ghostly Strike": 7.03,
+      "Garrote": 6.93,
       "Premeditation": 3,
       "Vanish": 1.36,
       "Preparation": 1
      },
      "procs_and_triggered": {
-      "11337": 38.13,
-      "25349": 28.02,
-      "Death Mark": 13.96,
-      "Slice and Dice": 8.87,
-      "Rupture": 8.49
+      "11337": 37.83,
+      "25349": 28.08,
+      "Death Mark": 14.58,
+      "Slice and Dice": 9.15,
+      "Rupture": 8.09
      },
      "pet_casts": {},
      "casts_by_id": {
-      "16511": 38.74,
-      "11337": 38.13,
-      "25349": 28.02,
-      "1329549": 17.3,
-      "1325758": 13.96,
-      "6774": 8.87,
-      "11275": 8.49,
-      "11290": 6.94,
-      "14278": 6.0,
+      "11337": 37.83,
+      "16511": 37.13,
+      "25349": 28.08,
+      "1329549": 17.84,
+      "1325758": 14.58,
+      "6774": 9.15,
+      "11275": 8.09,
+      "14278": 7.03,
+      "11290": 6.93,
       "14183": 3.0,
       "1857": 1.36,
       "14185": 1.0
@@ -6832,7 +6780,7 @@
       {
        "spell": "Ghostly Strike",
        "id": 14278,
-       "casts": 6.0,
+       "casts": 7.03,
        "cooldown": 20.0,
        "effective": 20.0,
        "at_most": 10
@@ -6868,17 +6816,10 @@
      ]
     }
    },
-   "rotation_fail": [
-    "differs from a fresh conversion of upstream's file: default.apl.json: priorityList: 29 lines in a fresh conversion, 30 in ours",
-    "differs from a fresh conversion of upstream's file: default.apl.json: valueVariables: 25 lines in a fresh conversion, 20 in ours",
-    "differs from a fresh conversion of upstream's file: default.apl.json: priorityList: 29 lines in a fresh conversion, 30 in ours",
-    "differs from a fresh conversion of upstream's file: default.apl.json: valueVariables: 25 lines in a fresh conversion, 20 in ours"
-   ],
+   "rotation_fail": [],
    "simulator_rotation": "default.apl.json",
    "fail": [
-    "hybrid-assassination-subtlety-open-raid",
-    "subtlety-hemo-raid",
-    "subtlety-ml-raid"
+    "subtlety-hemo-raid"
    ],
    "date": "2026-11-23"
   }
@@ -8057,7 +7998,7 @@
    "date": "2026-11-23"
   },
   "feral-cat-dps": {
-   "fingerprint": "65ae6fe70ec64882",
+   "fingerprint": "d1269778a19864da",
    "fights": 3000,
    "rotation": "_reference/data/raidsim/apls/druid/upstream/adaptive.apl.json",
    "builds": {
@@ -8067,9 +8008,9 @@
       "priority[2] Faerie Fire (9907): condition never held",
       "priority[7] Cat Form (768): condition never held",
       "priority[11] Elune's Light (1259799): racial (racials are off)",
-      "priority[14] Shifting Power (1322605): talent not taken",
-      "priority[23] Claw (9850): condition never held",
-      "priority[25] Innervate (29166): condition never held"
+      "priority[13] Shifting Power (1322605): talent not taken",
+      "priority[22] Claw (9850): condition never held",
+      "priority[24] Innervate (29166): condition never held"
      ],
      "abilities": [
       "Feral Charge: situational (utility: interrupt)"
@@ -8081,14 +8022,7 @@
       "Thick Hide 3: utility filler (survival)"
      ],
      "inert_switches": [],
-     "fail": [
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: groups: 0 lines in a fresh conversion, 7 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: priorityList: 25 lines in a fresh conversion, 19 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: valueVariables: 42 lines in a fresh conversion, 238 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: groups: 0 lines in a fresh conversion, 7 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: priorityList: 25 lines in a fresh conversion, 19 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: valueVariables: 42 lines in a fresh conversion, 238 in ours"
-     ],
+     "fail": [],
      "physical": {
       "queued_hits": 0,
       "white_mh_swings": 181,
@@ -8099,8 +8033,8 @@
       "Shred": 26.3,
       "Rake": 18.72,
       "Rip": 13.69,
-      "Dash": 1,
       "Prowl": 1,
+      "Dash": 1,
       "Ravage": 1,
       "Ferocious Bite": 0.85
      },
@@ -8110,20 +8044,12 @@
       "9830": 26.3,
       "9904": 18.72,
       "9896": 13.69,
-      "9821": 1.0,
       "9913": 1.0,
+      "9821": 1.0,
       "9867": 1.0,
       "22829": 0.85
      },
      "cooldown_bound": [
-      {
-       "spell": "Dash",
-       "id": 9821,
-       "casts": 1.0,
-       "cooldown": 300.0,
-       "effective": 300.0,
-       "at_most": 1
-      },
       {
        "spell": "Prowl",
        "id": 9913,
@@ -8131,6 +8057,14 @@
        "cooldown": 10.0,
        "effective": 10.0,
        "at_most": 19
+      },
+      {
+       "spell": "Dash",
+       "id": 9821,
+       "casts": 1.0,
+       "cooldown": 300.0,
+       "effective": 300.0,
+       "at_most": 1
       }
      ],
      "explain": []
@@ -8141,9 +8075,9 @@
       "priority[2] Faerie Fire (9907): condition never held",
       "priority[7] Cat Form (768): condition never held",
       "priority[11] Elune's Light (1259799): racial (racials are off)",
-      "priority[14] Shifting Power (1322605): talent not taken",
-      "priority[23] Claw (9850): condition never held",
-      "priority[25] Innervate (29166): condition never held"
+      "priority[13] Shifting Power (1322605): talent not taken",
+      "priority[22] Claw (9850): condition never held",
+      "priority[24] Innervate (29166): condition never held"
      ],
      "abilities": [],
      "zero_talents": [
@@ -8153,14 +8087,7 @@
       "Thick Hide 3: gate: tier point for Savage Fury (tier 3)"
      ],
      "inert_switches": [],
-     "fail": [
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: groups: 0 lines in a fresh conversion, 7 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: priorityList: 25 lines in a fresh conversion, 19 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: valueVariables: 42 lines in a fresh conversion, 238 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: groups: 0 lines in a fresh conversion, 7 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: priorityList: 25 lines in a fresh conversion, 19 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: valueVariables: 42 lines in a fresh conversion, 238 in ours"
-     ],
+     "fail": [],
      "physical": {
       "queued_hits": 0,
       "white_mh_swings": 181,
@@ -8171,8 +8098,8 @@
       "Shred": 25.46,
       "Rake": 18.52,
       "Rip": 13.35,
-      "Ravage": 1,
       "Prowl": 1,
+      "Ravage": 1,
       "Dash": 1,
       "Ferocious Bite": 0.83
      },
@@ -8182,8 +8109,8 @@
       "9830": 25.46,
       "9904": 18.52,
       "9896": 13.35,
-      "9867": 1.0,
       "9913": 1.0,
+      "9867": 1.0,
       "9821": 1.0,
       "22829": 0.83
      },
@@ -8208,13 +8135,13 @@
      "explain": []
     },
     "feral-combat-shifting-power-raid": {
-     "dps": 916.07,
+     "dps": 915.61,
      "never_cast": [
       "priority[2] Faerie Fire (9907): condition never held",
       "priority[7] Cat Form (768): condition never held",
       "priority[11] Elune's Light (1259799): racial (racials are off)",
-      "priority[23] Claw (9850): condition never held",
-      "priority[25] Innervate (29166): condition never held"
+      "priority[22] Claw (9850): condition never held",
+      "priority[24] Innervate (29166): condition never held"
      ],
      "abilities": [
       "Feral Charge: situational (utility: interrupt)"
@@ -8225,58 +8152,43 @@
       "Leader of the Pack 1: the raid's leader_of_the_pack itself (the full raid already holds it; in a real raid this build is its source)"
      ],
      "inert_switches": [],
-     "fail": [
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: groups: 0 lines in a fresh conversion, 7 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: priorityList: 25 lines in a fresh conversion, 19 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: valueVariables: 42 lines in a fresh conversion, 238 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: groups: 0 lines in a fresh conversion, 7 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: priorityList: 25 lines in a fresh conversion, 19 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: valueVariables: 42 lines in a fresh conversion, 238 in ours"
-     ],
+     "fail": [],
      "physical": {
       "queued_hits": 0,
       "white_mh_swings": 181,
       "mh_speed": 1.0,
-      "gcd_casts": 106.2
+      "gcd_casts": 106.4
      },
      "casts": {
-      "Shred": 46.83,
-      "Shifting Power": 22.19,
-      "Rake": 18.69,
-      "Rip": 14.29,
-      "Ferocious Bite": 3.18,
-      "Prowl": 1,
+      "Shred": 46.89,
+      "Shifting Power": 22.37,
+      "Rake": 18.61,
+      "Rip": 14.2,
+      "Ferocious Bite": 3.34,
       "Dash": 1,
-      "Ravage": 1
+      "Ravage": 1,
+      "Prowl": 1
      },
      "procs_and_triggered": {},
      "pet_casts": {},
      "casts_by_id": {
-      "9830": 46.83,
-      "1322605": 22.19,
-      "9904": 18.69,
-      "9896": 14.29,
-      "22829": 3.18,
-      "9913": 1.0,
+      "9830": 46.89,
+      "1322605": 22.37,
+      "9904": 18.61,
+      "9896": 14.2,
+      "22829": 3.34,
       "9821": 1.0,
-      "9867": 1.0
+      "9867": 1.0,
+      "9913": 1.0
      },
      "cooldown_bound": [
       {
        "spell": "Shifting Power",
        "id": 1322605,
-       "casts": 22.19,
+       "casts": 22.37,
        "cooldown": 8.0,
        "effective": 8.0,
        "at_most": 23
-      },
-      {
-       "spell": "Prowl",
-       "id": 9913,
-       "casts": 1.0,
-       "cooldown": 10.0,
-       "effective": 10.0,
-       "at_most": 19
       },
       {
        "spell": "Dash",
@@ -8285,18 +8197,26 @@
        "cooldown": 300.0,
        "effective": 300.0,
        "at_most": 1
+      },
+      {
+       "spell": "Prowl",
+       "id": 9913,
+       "casts": 1.0,
+       "cooldown": 10.0,
+       "effective": 10.0,
+       "at_most": 19
       }
      ],
      "explain": []
     },
     "feral-combat-open-raid": {
-     "dps": 932.61,
+     "dps": 932.14,
      "never_cast": [
       "priority[2] Faerie Fire (9907): condition never held",
       "priority[7] Cat Form (768): condition never held",
       "priority[11] Elune's Light (1259799): racial (racials are off)",
-      "priority[23] Claw (9850): condition never held",
-      "priority[25] Innervate (29166): condition never held"
+      "priority[22] Claw (9850): condition never held",
+      "priority[24] Innervate (29166): condition never held"
      ],
      "abilities": [
       "Feral Charge: situational (utility: interrupt)"
@@ -8307,58 +8227,43 @@
       "Thick Hide 3: gate: tier point for Shredding Attacks (tier 3)"
      ],
      "inert_switches": [],
-     "fail": [
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: groups: 0 lines in a fresh conversion, 7 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: priorityList: 25 lines in a fresh conversion, 19 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: valueVariables: 42 lines in a fresh conversion, 238 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: groups: 0 lines in a fresh conversion, 7 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: priorityList: 25 lines in a fresh conversion, 19 in ours",
-      "e: differs from a fresh conversion of upstream's file: adaptive.apl.json: valueVariables: 42 lines in a fresh conversion, 238 in ours"
-     ],
+     "fail": [],
      "physical": {
       "queued_hits": 0,
       "white_mh_swings": 181,
       "mh_speed": 1.0,
-      "gcd_casts": 106.2
+      "gcd_casts": 106.4
      },
      "casts": {
-      "Shred": 46.83,
-      "Shifting Power": 22.19,
-      "Rake": 18.69,
-      "Rip": 14.29,
-      "Ferocious Bite": 3.18,
-      "Dash": 1,
+      "Shred": 46.89,
+      "Shifting Power": 22.37,
+      "Rake": 18.61,
+      "Rip": 14.2,
+      "Ferocious Bite": 3.34,
+      "Prowl": 1,
       "Ravage": 1,
-      "Prowl": 1
+      "Dash": 1
      },
      "procs_and_triggered": {},
      "pet_casts": {},
      "casts_by_id": {
-      "9830": 46.83,
-      "1322605": 22.19,
-      "9904": 18.69,
-      "9896": 14.29,
-      "22829": 3.18,
-      "9821": 1.0,
+      "9830": 46.89,
+      "1322605": 22.37,
+      "9904": 18.61,
+      "9896": 14.2,
+      "22829": 3.34,
+      "9913": 1.0,
       "9867": 1.0,
-      "9913": 1.0
+      "9821": 1.0
      },
      "cooldown_bound": [
       {
        "spell": "Shifting Power",
        "id": 1322605,
-       "casts": 22.19,
+       "casts": 22.37,
        "cooldown": 8.0,
        "effective": 8.0,
        "at_most": 23
-      },
-      {
-       "spell": "Dash",
-       "id": 9821,
-       "casts": 1.0,
-       "cooldown": 300.0,
-       "effective": 300.0,
-       "at_most": 1
       },
       {
        "spell": "Prowl",
@@ -8367,26 +8272,22 @@
        "cooldown": 10.0,
        "effective": 10.0,
        "at_most": 19
+      },
+      {
+       "spell": "Dash",
+       "id": 9821,
+       "casts": 1.0,
+       "cooldown": 300.0,
+       "effective": 300.0,
+       "at_most": 1
       }
      ],
      "explain": []
     }
    },
-   "rotation_fail": [
-    "differs from a fresh conversion of upstream's file: adaptive.apl.json: groups: 0 lines in a fresh conversion, 7 in ours",
-    "differs from a fresh conversion of upstream's file: adaptive.apl.json: priorityList: 25 lines in a fresh conversion, 19 in ours",
-    "differs from a fresh conversion of upstream's file: adaptive.apl.json: valueVariables: 42 lines in a fresh conversion, 238 in ours",
-    "differs from a fresh conversion of upstream's file: adaptive.apl.json: groups: 0 lines in a fresh conversion, 7 in ours",
-    "differs from a fresh conversion of upstream's file: adaptive.apl.json: priorityList: 25 lines in a fresh conversion, 19 in ours",
-    "differs from a fresh conversion of upstream's file: adaptive.apl.json: valueVariables: 42 lines in a fresh conversion, 238 in ours"
-   ],
+   "rotation_fail": [],
    "simulator_rotation": "the entry's raid rotation is the simulator's own (adaptive.apl.json)",
-   "fail": [
-    "feral-cat-dps",
-    "feral-combat-open-raid",
-    "feral-combat-shifting-power-raid",
-    "opt-feral-cat-dps-raid-dps"
-   ],
+   "fail": [],
    "date": "2026-11-23"
   },
   "feral-bear-tank": {

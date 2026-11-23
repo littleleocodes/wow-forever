@@ -52,12 +52,12 @@ The Beast-Survival (a Beast Mastery/Survival hybrid) raid build: the best Summon
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`survival-raid`](survival-raid.md) | ours: derived (simulator search) | 5/16/30 | 400 | +0.0% | 811 | -6.4% | 1 s |
-| 2 | [`melee-survival-raid`](melee-survival-raid.md) | ours: hand draft | 5/11/35 | 396 | -1.1% | 848 | -2.1% | 20 s |
-| 3 | [`opt-melee-dps-raid-dps`](opt-melee-dps-raid-dps.md) | ours: optimizer | 5/15/31 | 381 | -5.0% | 803 | -7.4% | 1 s |
-| 4 | **[`beast-survival-open-raid`](beast-survival-open-raid.md)** | ours: derived (open search) | 16/11/24 | 302 | -24.7% | 867 | +0.0% | 100 s |
-| 5 | [`survival-ml-parse`](survival-ml-parse.md) | ours: derived (ML search) | 5/14/32 | 301 | -24.8% | 806 | -7.0% | 86 s |
-| 6 | *SV Melee* | community simulator | - | 255 | -36.4% | 738 | -14.8% | 101 s |
+| 1 | [`survival-raid`](survival-raid.md) | ours: derived (simulator search) | 5/16/30 | 401 | +0.0% | 812 | -6.5% | 1 s |
+| 2 | [`melee-survival-raid`](melee-survival-raid.md) | ours: hand draft | 5/11/35 | 399 | -0.6% | 850 | -2.1% | 18 s |
+| 3 | [`opt-melee-dps-raid-dps`](opt-melee-dps-raid-dps.md) | ours: optimizer | 5/15/31 | 378 | -5.8% | 800 | -7.8% | 0 s |
+| 4 | **[`beast-survival-open-raid`](beast-survival-open-raid.md)** | ours: derived (open search) | 16/11/24 | 302 | -24.8% | 868 | +0.0% | 111 s |
+| 5 | [`survival-ml-parse`](survival-ml-parse.md) | ours: derived (ML search) | 5/14/32 | 301 | -24.9% | 805 | -7.2% | 96 s |
+| 6 | *SV Melee* | community simulator | - | 256 | -36.2% | 740 | -14.7% | 112 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -69,34 +69,34 @@ Before the pull: at -22s: cast Hunter's Mark; at -20s: cast Aspect of the Beast;
 | # | Priority (the first line whose condition holds is cast) | [`beast-survival-open-raid`](beast-survival-open-raid.md) casts/min |
 |---|---|---|
 | 1 | if time into the fight ≥ 5s: use every other cooldown when ready | as ready |
-| 2 | cast Raptor Strike | 3.0 |
+| 2 | cast Raptor Strike | 3.1 |
 | 3 | if not Hunter's Mark is on the target: cast Hunter's Mark | 0.7 |
 | 4 | if Strider Kick is up and not Serpent Sting is on the target and mana % > 30%: move to “Shoot spot” yd | as ready |
-| 5 | if unitDistance > “Melee range” and not Serpent Sting is on the target: cast Serpent Sting | 1.3 |
-| 6 | if unitDistance > “Melee range”: cast Arcane Shot | 0.5 |
+| 5 | if unitDistance > “Melee range” and not Serpent Sting is on the target: cast Serpent Sting | 1.2 |
+| 6 | if unitDistance > “Melee range”: cast Arcane Shot | 0.4 |
 | 7 | if unitDistance > “Melee range”: cast Multi-Shot | 0.4 |
 | 8 | if unitDistance > “Melee range” and not (Arcane Shot is in range and (“Windup close” or “Just shot”)): move to “Melee range” yd | as ready |
 | 9 | if unitDistance > “Melee range”: wait inputDelay | as ready |
-| 10 | cast Mongoose Bite | 4.7 |
-| 11 | cast Strider Kick | 2.5 |
-| 12 | cast Immolation Trap | 1.0 |
-| 13 | if “Use Summon Hawk”: cast Summon Hawk | 2.3 |
+| 10 | cast Immolation Trap | 1.0 |
+| 11 | cast Mongoose Bite | 4.7 |
+| 12 | cast Strider Kick | 2.4 |
+| 13 | if “Use Summon Hawk”: cast Summon Hawk | 2.6 |
 | 14 | cast Wing Clip | 6.0 |
 
 Damage by ability:
 
 | Ability | [`beast-survival-open-raid`](beast-survival-open-raid.md) |
 |---|---|
-| Auto Attack | 50% |
-| Serpent Sting | 9% |
+| Auto Attack | 51% |
+| Serpent Sting | 8% |
 | Mongoose Bite | 8% |
-| Immolation Trap | 7% |
-| Pet: Auto Attack | 6% |
+| Immolation Trap | 8% |
+| Pet: Auto Attack | 7% |
 | Raptor Strike | 5% |
 | Strider Kick | 4% |
-| Auto Shot | 4% |
+| Auto Shot | 3% |
 | Summon Hawk | 2% |
-| Arcane Shot | 2% |
+| Wing Clip | 2% |
 
 ## Notes
 

@@ -48,6 +48,16 @@ RACIALS_BY_COMMIT = {"2ce8265": ("2026-10-15", "off"), "b7083fa": ("2026-10-16",
 DIRS = {"wowsims-forever": OFFICIAL, "wowsims-forever-next": OFFICIAL, "forever-repo": FORK, "forever-upstream": FORK, "classic-repo": CLASSIC}
 
 
+def display_path(p):
+    """A path as the records and reports write it (2026-11-23, the audit session's privacy finding: no account folder in a tracked file):
+    the home folder as "~", forward slashes. sim_info.kind reads only a checkout's folder name, which this keeps."""
+    if p is None:
+        return None
+    s = str(p).replace("\\", "/")
+    h = str(pathlib.Path.home()).replace("\\", "/")
+    return "~" + s[len(h):] if s.lower().startswith(h.lower()) else s
+
+
 def _tools():
     return pathlib.Path(os.environ.get("WOW_FOREVER_TOOLS", pathlib.Path.home() / ".wow-forever-tools"))
 

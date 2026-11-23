@@ -52,12 +52,12 @@ The Survival raid damage build derived on 2026-09-30 (derive_raid.py): the commu
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`survival-raid`](survival-raid.md)** | ours: derived (simulator search) | 5/16/30 | 400 | +0.0% | 811 | -6.4% | 1 s |
-| 2 | [`melee-survival-raid`](melee-survival-raid.md) | ours: hand draft | 5/11/35 | 396 | -1.1% | 848 | -2.1% | 20 s |
-| 3 | [`opt-melee-dps-raid-dps`](opt-melee-dps-raid-dps.md) | ours: optimizer | 5/15/31 | 381 | -5.0% | 803 | -7.4% | 1 s |
-| 4 | [`beast-survival-open-raid`](beast-survival-open-raid.md) | ours: derived (open search) | 16/11/24 | 302 | -24.7% | 867 | +0.0% | 100 s |
-| 5 | [`survival-ml-parse`](survival-ml-parse.md) | ours: derived (ML search) | 5/14/32 | 301 | -24.8% | 806 | -7.0% | 86 s |
-| 6 | *SV Melee* | community simulator | - | 255 | -36.4% | 738 | -14.8% | 101 s |
+| 1 | **[`survival-raid`](survival-raid.md)** | ours: derived (simulator search) | 5/16/30 | 401 | +0.0% | 812 | -6.5% | 1 s |
+| 2 | [`melee-survival-raid`](melee-survival-raid.md) | ours: hand draft | 5/11/35 | 399 | -0.6% | 850 | -2.1% | 18 s |
+| 3 | [`opt-melee-dps-raid-dps`](opt-melee-dps-raid-dps.md) | ours: optimizer | 5/15/31 | 378 | -5.8% | 800 | -7.8% | 0 s |
+| 4 | [`beast-survival-open-raid`](beast-survival-open-raid.md) | ours: derived (open search) | 16/11/24 | 302 | -24.8% | 868 | +0.0% | 111 s |
+| 5 | [`survival-ml-parse`](survival-ml-parse.md) | ours: derived (ML search) | 5/14/32 | 301 | -24.9% | 805 | -7.2% | 96 s |
+| 6 | *SV Melee* | community simulator | - | 256 | -36.2% | 740 | -14.7% | 112 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -73,14 +73,14 @@ Before the pull: at -22s: cast Hunter's Mark; at -20s: cast Aspect of the Beast;
 | 3 | if not Hunter's Mark is on the target: cast Hunter's Mark | 0.7 |
 | 4 | if Strider Kick is up and not Serpent Sting is on the target and mana % > 30%: move to “Shoot spot” yd | as ready |
 | 5 | if unitDistance > “Melee range” and not Serpent Sting is on the target: cast Serpent Sting | 2.1 |
-| 6 | if unitDistance > “Melee range”: cast Arcane Shot | 0.7 |
+| 6 | if unitDistance > “Melee range”: cast Arcane Shot | 0.5 |
 | 7 | if unitDistance > “Melee range”: cast Multi-Shot | 0.3 |
 | 8 | if unitDistance > “Melee range” and not (Arcane Shot is in range and (“Windup close” or “Just shot”)): move to “Melee range” yd | as ready |
 | 9 | if unitDistance > “Melee range”: wait inputDelay | as ready |
-| 10 | cast Mongoose Bite | 6.3 |
-| 11 | cast Strider Kick | 6.5 |
-| 12 | cast Immolation Trap | 3.2 |
-| 13 | cast Wing Clip | 20.1 |
+| 10 | cast Immolation Trap | 3.3 |
+| 11 | cast Mongoose Bite | 6.2 |
+| 12 | cast Strider Kick | 6.3 |
+| 13 | cast Wing Clip | 20.5 |
 
 Lines of the simulator's rotation these builds never cast: cast Summon Hawk (needs the Summon Hawk talent).
 
@@ -89,10 +89,10 @@ Damage by ability:
 | Ability | [`survival-raid`](survival-raid.md) |
 |---|---|
 | Auto Attack | 34% |
-| Immolation Trap | 17% |
+| Immolation Trap | 18% |
 | Serpent Sting | 11% |
 | Raptor Strike | 11% |
-| Mongoose Bite | 9% |
+| Mongoose Bite | 8% |
 | Strider Kick | 7% |
 | Auto Shot | 4% |
 | Wing Clip | 4% |

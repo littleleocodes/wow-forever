@@ -877,11 +877,15 @@ def alternatives(cls, items, w, lst, db, ctx, G, fits):
                 continue
             taken = _taken(work, slot, db, G)
             opp = (ctx["bind"].get(it["id"]) or {}).get("opposite")
-            mir = [m for m in mirrors(it, db, ctx, other) if in_list(m, lst, ctx) and fits(m, slot, it) and not (_uses(m, G) & taken)]
+            # (2026-11-23b) an honor-rank item's twin is an honor-rank item: it is in the rank variant's list, not the main one (Survival's
+            # Premier High Warlord's Blade had found the best other item by the weights, a dagger, for its twin Premier Grand Marshal's Longsword)
+            lsts = {lst, f"{lst}-rank"} if f"{lst}-rank" in lists_of(it, ctx) else {lst}
+            in_lsts = lambda m: bool(lists_of(m, ctx) & lsts)   # noqa: E731
+            mir = [m for m in mirrors(it, db, ctx, other) if in_lsts(m) and fits(m, slot, it) and not (_uses(m, G) & taken)]
             if opp and mir and opp not in {m["id"] for m in mir}:
                 print(f"  gear_lists: {it.get('name')} ({it['id']}): the client's other-faction item is {opp}, its stat mirror "
                       f"{', '.join(m['name'] + ' (' + str(m['id']) + ')' for m in mir)}", flush=True)
-            alt = db.get(opp) if opp and db.get(opp) and in_list(db[opp], lst, ctx) and not (_uses(db[opp], G) & taken) else None
+            alt = db.get(opp) if opp and db.get(opp) and in_lsts(db[opp]) and not (_uses(db[opp], G) & taken) else None
             how = "the client's other-faction item" if alt else "the best other item by the weights"
             if not alt and mir:
                 alt, how = mir[0], "the other side's item with the same stats"

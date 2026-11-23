@@ -762,6 +762,8 @@
       "rotation_note": "Rotation-only target (2026-09-27): a talent tree none of our scorer spec models covers. The rotation search tunes its rotation on the simulator's own builds for the tree (preset_names) or ours when listed; no talent calibration or optimizer runs. Our assassination-mutilate-raid build moves here from combat-daggers-raid (it ran under the combat rotation there)."
     },
     "subtlety-raid": {
+      "apl_opt": "_reference/data/raidsim/apls/rogue/subtlety-raid-official-vanish-guard.apl.json",
+      "apl_opt_raid": "_reference/data/raidsim/apls/rogue/subtlety-raid-official-vanish-guard.apl.json",
       "sim_class": "ClassRogue",
       "sim_spec": "rogue/dps",
       "race": "RaceDwarf",
@@ -795,7 +797,7 @@
       "builds": ["subtlety-hemo-raid", "hybrid-assassination-subtlety-open-raid", "subtlety-ml-raid"],
       "rotation_only": true,
       "preset_names": ["Subtlety Hemo", "Subtlety BS"],
-      "rotation_note": "2026-11-20 night: base switched to the official simulator's own rotation (cat_sub_parity_1120.py, the audit session's condition for the raid push): full raid, 10,000 fights, seeds 1 / 2: hybrid-assassination-subtlety-open-raid 823.61 / 823.07 against ours 821.68 / 822.39; subtlety-ml-raid 820.7 / 820.13 against ours 817.57 / 818.26. Earlier notes describe the rotation it replaces. Rotation-only target (2026-09-27): a talent tree none of our scorer spec models covers. The rotation search tunes its rotation on the simulator's own builds for the tree (preset_names) or ours when listed; no talent calibration or optimizer runs."
+      "rotation_note": "2026-11-23 (the audit session's yes): both settings run the official list of 57df2a7a5 with our guard on Vanish - Ambush (not the official rotation), apls/rogue/subtlety-raid-official-vanish-guard.apl.json: its \"Vanish - Ambush\" branch also needs the list's dagger switch \"Use Backstab\" and \"Use Ambush when Vanishing\" (Improved Ambush), the conditions its own Ambush lines carry. \"Use Backstab\" (a constant false on this list) stands in for \"holds a dagger\": a dagger Hemorrhage build with Improved Ambush would need the real test. Unguarded, the branch took both of a fight's Vanishes, and this entry's sword set cannot Ambush (sim/rogue/ambush.go: HasDagger). Full raid, 10,000 fights, seeds 1 / 2: subtlety-ml-raid 826.64 / 826.61 against 821.97 / 821.66 (+0.57% / +0.60%), hybrid-assassination-subtlety-open-raid +0.39% / +0.42%, subtlety-hemo-raid +0.67% / +0.71% (scratchpad vanish_guard_1123.py). 2026-11-20 night: base switched to the official simulator's own rotation (cat_sub_parity_1120.py, the audit session's condition for the raid push): full raid, 10,000 fights, seeds 1 / 2: hybrid-assassination-subtlety-open-raid 823.61 / 823.07 against ours 821.68 / 822.39; subtlety-ml-raid 820.7 / 820.13 against ours 817.57 / 818.26. Earlier notes describe the rotation it replaces. Rotation-only target (2026-09-27): a talent tree none of our scorer spec models covers. The rotation search tunes its rotation on the simulator's own builds for the tree (preset_names) or ours when listed; no talent calibration or optimizer runs."
     }
   },
   "warrior": {

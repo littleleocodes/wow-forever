@@ -176,6 +176,16 @@
    "action": {
     "castSpell": {
      "spellId": {
+      "spellId": 14305,
+      "rank": 5
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
       "spellId": 14271,
       "rank": 4
      }
@@ -188,16 +198,6 @@
      "spellId": {
       "spellId": 1317257,
       "rank": 1
-     }
-    }
-   }
-  },
-  {
-   "action": {
-    "castSpell": {
-     "spellId": {
-      "spellId": 14305,
-      "rank": 5
      }
     }
    }

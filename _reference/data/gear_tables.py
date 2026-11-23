@@ -128,9 +128,11 @@ def sim_line(cls, spec_name, raid_first=True, role=None):
 # the caps, the set bonuses, the currency; each list's DPS on the same fights and the gap from Easy to True Pre-BiS; the footer.
 LIST_ORDER = ("dungeon", "prebis", "bis")
 LIST_NAME = {"dungeon": "Easy Pre-BiS", "prebis": "True Pre-BiS", "bis": "True BiS"}
-LIST_DEF = {"dungeon": "dungeons and quests: no crafting recipes, no auction house, reputation up to Honored",
+LIST_DEF = {"dungeon": "dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop only at 10% a "
+                       "run or more; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and "
+                       "ordinary materials",
             "prebis": "everything in the game now that doesn't come from a raid: dungeons, quests, crafts, the auction house, reputation, "
-                      "PvP rewards, the Tier 0.5 chain",
+                      "battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set",
             "bis": "everything obtainable: True Pre-BiS plus the raids open now (none until The Barrow Deeps, Hyjal Summit and Onyxia's "
                    "Lair on 2026-12-09); the set differs from True Pre-BiS only where a raid item wins"}
 KIND_WORDS = {"dungeon_drop_easy": "dungeon", "dungeon_drop": "dungeon", "world_drop": "world drop", "quest": "quest", "quest_ubrs": "quest",
@@ -172,11 +174,18 @@ def list_rows(rows):
         m = row.get("marks") or {}
         tags = (" **PvP**" if m.get("pvp") else "") + (f" *(you need {m['profession']})*" if m.get("profession") else "") \
             + (" *(effect not simulated)*" if row.get("effect_not_simulated") else "")
+        h = row.get("hard")
+        if h:   # (2026-11-23b, rule 3) an item most players cannot simply get: why, and the next-best item (not raced in the first pass)
+            alt = f"; otherwise [{h['fallback']}]({h['fallback_url']}), not raced" if h.get("fallback") else ""
+            if m.get("profession") and h["why"].startswith("needs "):   # one tag: the profession tag above already names the need
+                tags = tags.replace(f" *(you need {m['profession']})*", f" *(you need {m['profession']}{alt})*")
+            else:
+                tags += f" *({h['why']}{alt})*"
         fa = row.get("faction_alt")
         if fa:   # a one-faction item in a set shown as one set: the other side's item (its twin when the stats are the same)
             tags += f" ({fa['faction']}; {fa['for']}: [{fa['name']}]({fa['url']}){', the same stats' if fa.get('twin') else ''})"
         e = row.get("enchant")
-        ench = (f"[{e['name']}]({e['url']})" if e.get("url") else e["name"]) if e else "-"
+        ench = ((f"[{e['name']}]({e['url']})" if e.get("url") else e["name"]) + (f" ({e['needs']})" if e.get("needs") else "")) if e else "-"
         o.append(f"| {row['slot']} | [{row['name']}]({row['url']}){tags} | {source_words(row)} | {ench} |")
     return o
 
@@ -240,6 +249,16 @@ def lists_section(cls, spec_name, role=None, lacks=None):
                 o += [head, ""] + list_rows(L[k]["rows"]) + [""] + list_facts(L[k]) + [""]
         else:
             o += list_rows(x["rows"]) + [""] + list_facts(x) + [""]
+        rv = x.get("rank_variant")
+        if rv and rv.get("slots"):   # (2026-11-23b) honor-rank gear: a short variant under the list, never in its set
+            parts = []
+            for y in rv["slots"]:
+                twin = (f" ({y['faction']}; {y['twin_for']}: [{y['twin_name']}]({y['twin_url']}))" if y.get("twin_name") else "")
+                was = f" in place of [{y['main_name']}]({y['main_url']})" if y.get("main_name") else ""
+                parts.append(f"{y['slot']}: [{y['name']}]({y['url']}){twin}{was}")
+            g = rv.get("gain")
+            o += ["**If you have the honor rank** (rank gear is not in the set above; with it allowed"
+                  + (f", {g:+.1%} DPS on the same fights" if g is not None else "") + "): " + "; ".join(parts) + ".", ""]
         nk = f"{t}-nopvp"
         if t != "dungeon" and nk in L and any((r.get("marks") or {}).get("pvp") for r in x["rows"]):
             o += [f"**{LIST_NAME[t]} without PvP rewards** (the set most players can wear now):", ""] + list_rows(L[nk]["rows"]) + [""]

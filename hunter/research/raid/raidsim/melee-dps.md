@@ -4,26 +4,26 @@
 
 | Build | Split | DPS | ± | vs best | Threat | OOM s | Scorer |
 |---|---|---|---|---|---|---|---|
-| `survival-raid` | 5/16/30 | 400 | 17 | +0.0% | 406 | 1 | +115.9% |
-| `melee-survival-raid` | 5/11/35 | 396 | 19 | -1.1% | 401 | 20 | +123.5% |
-| `opt-melee-dps-raid-dps` | 5/15/31 | 381 | 17 | -5.0% | 386 | 1 | +126.1% |
-| `beast-survival-open-raid` | 16/11/24 | 302 | 16 | -24.7% | 293 | 100 | +93.0% |
-| `survival-ml-parse` | 5/14/32 | 301 | 15 | -24.8% | 311 | 86 | +99.9% |
-| sim preset: SV Melee | - | 255 | 13 | -36.4% | 250 | 101 | - |
+| `survival-raid` | 5/16/30 | 401 | 18 | +0.0% | 406 | 1 | +115.9% |
+| `melee-survival-raid` | 5/11/35 | 399 | 19 | -0.6% | 404 | 18 | +123.5% |
+| `opt-melee-dps-raid-dps` | 5/15/31 | 378 | 17 | -5.8% | 383 | 0 | +126.1% |
+| `beast-survival-open-raid` | 16/11/24 | 302 | 16 | -24.8% | 292 | 111 | +93.0% |
+| `survival-ml-parse` | 5/14/32 | 301 | 16 | -24.9% | 311 | 96 | +99.9% |
+| sim preset: SV Melee | - | 256 | 14 | -36.2% | 250 | 112 | - |
 
 ## Damage shares (`survival-raid`, simulator actions)
 
 | Action | Share |
 |---|---|
 | Auto Attack | 33.9% |
-| Immolation Trap | 17.2% |
-| Serpent Sting | 11.3% |
-| Raptor Strike | 10.6% |
+| Immolation Trap | 18.1% |
+| Serpent Sting | 11.1% |
+| Raptor Strike | 10.8% |
 | Mongoose Bite | 8.5% |
-| Strider Kick | 7.4% |
-| Auto Shot | 4.3% |
-| Wing Clip | 3.9% |
-| Arcane Shot | 2.1% |
+| Strider Kick | 7.2% |
+| Auto Shot | 4.2% |
+| Wing Clip | 4.0% |
+| Arcane Shot | 1.6% |
 | Multi-Shot | 0.6% |
 
 Mapped onto the spec model's sources: `melee` 35%, `melee_oh` 16%, `serpent` 15%, `raptor_strike` 14%, `mongoose_bite` 11%, `strider_kick` 10%; 24% of the damage matched no source (raidsim/calibrate.py writes the mapped split into the model's base shares).

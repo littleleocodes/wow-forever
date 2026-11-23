@@ -124,7 +124,7 @@
   },
   "Survival": {
    "raid": {
-    "plan": "Raid Survival fights in melee with two one-handers and a Raptor out: **Raptor Strike** whenever it is ready, **Hunter's Mark** kept up for **Expose Prey**, **Mongoose Bite** each time it lights up, **Strider Kick**, **Immolation Trap** and **Summon Hawk** on cooldown and **Wing Clip** in every global cooldown left, stepping out for **Serpent Sting** when it falls off. This is the official simulator's own melee rotation, build and pet (since the evening of 2026-11-20, when it beat ours by 4.1% on this build). In a 3-minute raid fight: **Wing Clip** 35 casts, **Raptor Strike** 24, **Summon Hawk** 22, **Mongoose Bite** 20, **Strider Kick** 20, **Immolation Trap** 10, **Serpent Sting** 9; the Raptor's and the hawks' swings 23% of the damage (one line in the record), your white swings 23%, **Immolation Trap** 7%, **Serpent Sting** 7%, Windfury Totem's extra swings 7%, **Raptor Strike** 7%, **Mongoose Bite** 6%, **Strider Kick** 5%.",
+    "plan": "Raid Survival fights in melee with two one-handers and a Raptor out: **Raptor Strike** whenever it is ready, **Hunter's Mark** kept up for **Expose Prey**, **Mongoose Bite** each time it lights up, **Strider Kick**, **Immolation Trap** and **Summon Hawk** on cooldown and **Wing Clip** in every global cooldown left, stepping out for **Serpent Sting** when it falls off. This is the official simulator's own melee rotation, build and pet (since the evening of 2026-11-20, when it beat ours by 4.1% on this build). In a 3-minute raid fight: **Wing Clip** 35 casts, **Raptor Strike** 25, **Summon Hawk** 23, **Mongoose Bite** 20, **Strider Kick** 19, **Immolation Trap** 10, **Serpent Sting** 8; your white swings 24% of the damage, the Raptor's and the hawks' swings 20% (one line in the record), **Immolation Trap** 8%, **Raptor Strike** 7%, **Serpent Sting** 7%, Windfury Totem's extra swings 7%, **Mongoose Bite** 6%, **Strider Kick** 5%.",
     "why": [
      "Before the pull: **Hunter's Mark** and **Aspect of the Beast** (+110 melee attack power; with **Deadly Aspects** each melee auto attack has a 10% chance to speed your swings by 30% for 12 seconds). The simulator starts you 25 yards out and walks you in, casting **Serpent Sting**, **Arcane Shot** and **Multi-Shot** on the way. From 5 seconds in the other cooldowns go as they come ready: **Rapid Fire** (in Forever 40% faster melee attacks too, for 15 seconds) once, your on-use trinket (the page's sets carry Blackhand's Breadth) and a Major Mana Potion.",
      "**Raptor Strike** first: it replaces your next main-hand swing and costs no global cooldown, so queue it whenever its 6-second cooldown ends.",
@@ -150,8 +150,8 @@
      "Short on mana: the list already skips the **Serpent Sting** trips below 30%; let **Wing Clip** go next, about 70 damage for 80 mana in this build's full-raid numbers, the least for its mana of anything you press."
     ],
     "rotations": {
-     "survival-pet-raid": "fdb1dc468d03",
-     "melee-dps": "fdb1dc468d03"
+     "survival-pet-raid": "1c3955fe777c",
+     "melee-dps": "1c3955fe777c"
     },
     "written": "2026-11-21"
    },
@@ -278,7 +278,7 @@
   },
   "Hybrid Beast Mastery/Survival": {
    "raid": {
-    "plan": "Beast-Survival plays the Survival melee list with no pet out: **Lone Wolf** adds 20% to everything you do while no pet is out, and the simulator counts hawks as guardians, not pets, so **Summon Hawk** keeps two hawks on the boss most of the fight without turning it off. This is the official simulator's own melee rotation (since 2026-11-20, when it beat ours by 2.2% on this build). In a 3-minute raid fight: **Wing Clip** 37 casts, **Raptor Strike** 24, **Summon Hawk** 22, **Strider Kick** 20, **Mongoose Bite** 20, **Serpent Sting** 9, **Immolation Trap** 7; your white swings 29% of the damage, the hawks 15% (swings 11%, dives 4%), **Serpent Sting** 9%, Windfury Totem's extra swings 9%, **Raptor Strike** 8%, **Mongoose Bite** 8%, **Immolation Trap** 7%, **Strider Kick** 7%.",
+    "plan": "Beast-Survival plays the Survival melee list with no pet out: **Lone Wolf** adds 20% to everything you do while no pet is out, and the simulator counts hawks as guardians, not pets, so **Summon Hawk** keeps two hawks on the boss most of the fight without turning it off. This is the official simulator's own melee rotation (since 2026-11-20, when it beat ours by 2.2% on this build). In a 3-minute raid fight: **Wing Clip** 37 casts, **Raptor Strike** 25, **Summon Hawk** 23, **Mongoose Bite** 20, **Strider Kick** 19, **Serpent Sting** 9, **Immolation Trap** 8; your white swings 29% of the damage, the hawks' swings 10% and their dives 4%, **Raptor Strike** 9%, **Serpent Sting** 9%, Windfury Totem's extra swings 9%, **Mongoose Bite** 8%, **Immolation Trap** 7%, **Strider Kick** 7%.",
     "why": [
      "Before the pull: **Dismiss Pet** (a 5-second cast), then **Hunter's Mark** and **Aspect of the Beast** (+110 melee attack power; with **Deadly Aspects** each melee auto attack has a 10% chance to speed your swings by 30% for 12 seconds). The simulator walks you in from 25 yards, casting **Serpent Sting**, **Arcane Shot** and **Multi-Shot** on the way. From 5 seconds in the other cooldowns go as they come ready: **Rapid Fire** (40% faster melee attacks too, for 15 seconds) once, on-use trinkets and a Major Mana Potion.",
      "**Raptor Strike** first: it replaces your next main-hand swing and costs no global cooldown, so queue it whenever its 6-second cooldown ends.",
@@ -303,9 +303,9 @@
      "If you pull threat, **Feign Death** (30-second cooldown)."
     ],
     "rotations": {
-     "survival-pet-raid": "fdb1dc468d03",
+     "survival-pet-raid": "1c3955fe777c",
      "bm-raid": "221cca45c527",
-     "melee-dps": "fdb1dc468d03"
+     "melee-dps": "1c3955fe777c"
     },
     "written": "2026-11-21"
    },

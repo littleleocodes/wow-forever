@@ -37,6 +37,12 @@ Cloud notes:
   background and poll their logs. Timings from the local machine (12 threads): full raid step with `--jobs 3` about 20 minutes,
   a rotation pass over every entry about 2 hours, a talent search 1 to 5 minutes, regen about 15 minutes.
 - The repository stores LF line endings (`.gitattributes`). The local sessions' notes are in `_reference/notes/` (below).
+- **Fresh checkouts read every raid entry as "Being checked"** (2026-11-23, open until the next re-pin): the play check's and the
+  races' fingerprints (run.play_fingerprint, run.cfg_fingerprint) hash the raw bytes of the rotation and gear files, and the local
+  machine's working tree holds those files with CRLF (written on Windows, or checked out before `.gitattributes`): all 35 raid entries
+  have at least one such input. A fresh LF checkout therefore sees every play check as stale, and the raid pages a regen writes there
+  say "Being checked". Do not regenerate pages or re-write those files in a cloud session to "fix" it. The fix, agreed with the audit
+  session for the next re-pin when every play check runs again: hash files with CRLF read as LF, write rotation and gear files with LF.
 
 ## Where things stand (2026-10-17)
 

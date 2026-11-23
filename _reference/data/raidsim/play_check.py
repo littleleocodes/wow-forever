@@ -666,6 +666,8 @@ def check_entry(cls, ename, entry, repo, fights, switches=True):
                     continue
             if not why:
                 why = kinds.get(t)
+            if not why and t in RAID_BUFF_TALENT:   # (2026-11-23) before the defensive reading: Moonkin Form had read "situational (defensive)"
+                why = f"the raid's {RAID_BUFF_TALENT[t]} itself (the full raid already holds it; in a real raid this build is its source)"
             if not why and FA.TRIGGERED.search(txt):
                 why = "needs a parry or a block"
             if not why and (FA.DEFENSIVE.search(txt) or SHIELD.search(txt)):
@@ -716,6 +718,8 @@ def check_entry(cls, ename, entry, repo, fights, switches=True):
                                      f"legal home was tried")
                 continue
             why = (f"gate: {kind}") if g else ("recorded filler" if t in recorded else None)
+            if not why and t in RAID_BUFF_TALENT and not str(reasons.get(t, "")).startswith("the raid's"):   # (2026-11-23) the raid's buff first
+                why = f"the raid's {RAID_BUFF_TALENT[t]} itself (the full raid already holds it; in a real raid this build is its source)"
             if not why and t in reasons:   # an ability (b) accepts: automatic, situational, a prerequisite
                 why = f"ability: {reasons[t]}"
             if not why and use.get(t, UT.NONE) < UT.NONE:   # a raid utility tag (range, survival ...): a filler, not a dead point

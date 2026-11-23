@@ -353,7 +353,8 @@ def main():
     if notes:
         lines.extend(["## Notes", ""] + [f"- {n}" for n in notes] + [""])
     srcs = sorted({str(pathlib.Path(v[2]).relative_to(repo)).replace("\\", "/") for v in cache.values() if v[2]})
-    lines.append("Sources: " + ", ".join(f"`{s}`" for s in srcs) + f" at the pinned checkout ({repo}).")
+    import sim_info
+    lines.append("Sources: " + ", ".join(f"`{s}`" for s in srcs) + f" at the pinned checkout ({sim_info.display_path(repo)}).")
     text = "\n".join(lines) + "\n"
     print(text)
     if a.write:

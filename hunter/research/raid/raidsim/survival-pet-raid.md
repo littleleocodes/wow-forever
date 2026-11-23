@@ -4,26 +4,26 @@
 
 | Build | Split | DPS | ± | vs best | Threat | OOM s | Scorer |
 |---|---|---|---|---|---|---|---|
-| `melee-survival-raid` | 5/11/35 | 393 | 17 | +0.0% | 335 | 20 | - |
-| survival-raptor-raid | 16/4/31 | 348 | 14 | -11.4% | 255 | 101 | - |
-| sim preset: SV Melee | - | 347 | 15 | -11.7% | 254 | 101 | - |
+| `melee-survival-raid` | 5/11/35 | 394 | 16 | +0.0% | 337 | 19 | - |
+| survival-raptor-raid | 16/4/31 | 349 | 15 | -11.4% | 255 | 112 | - |
+| sim preset: SV Melee | - | 349 | 15 | -11.5% | 255 | 112 | - |
 
 ## Damage shares (`melee-survival-raid`, simulator actions)
 
 | Action | Share |
 |---|---|
-| Auto Attack | 30.8% |
-| Immolation Trap | 14.6% |
+| Auto Attack | 30.6% |
+| Immolation Trap | 15.5% |
 | Pet: Auto Attack | 11.6% |
-| Raptor Strike | 8.0% |
-| Serpent Sting | 7.6% |
-| Mongoose Bite | 7.3% |
+| Raptor Strike | 8.2% |
+| Serpent Sting | 7.4% |
+| Mongoose Bite | 7.2% |
 | Strider Kick | 5.5% |
-| Pet: Claw | 4.0% |
-| Wing Clip | 3.2% |
+| Pet: Claw | 3.9% |
+| Wing Clip | 3.3% |
 | Auto Shot | 3.0% |
-| Arcane Shot | 1.8% |
-| Lacerating Strikes | 1.6% |
+| Lacerating Strikes | 1.5% |
+| Arcane Shot | 1.3% |
 | Multi-Shot | 0.5% |
 | Pet: Savage Rend | 0.3% |
 
