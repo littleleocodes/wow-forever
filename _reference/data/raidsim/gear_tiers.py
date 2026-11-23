@@ -101,7 +101,8 @@ DUNGEONS = {"Ragefire Chasm", "Wailing Caverns", "The Deadmines", "Shadowfang Ke
             "Ruins of Lordaeron", "Excavation Site: Wetlands", "City of Dalaran"}
 UBRS_BOSSES = {"Pyroguard Emberseer", "Solakar Flamewreath", "Jed Runewatcher", "Goraluk Anvilcrack", "Gyth", "Warchief Rend Blackhand",
                "The Beast", "General Drakkisath", "Lord Valthalak"}
-DROP_MIN = 0.05
+DROP_MIN = 0.05   # the quests-and-dungeons tier's rule (dungeon_source, history) and the Easy turn-ins' drop rule (gear_lists)
+RUN_MIN = 0.10   # Easy's drop rule per run (2026-11-23, the user's approval of "about 10%"): gear_lists.per_run
 REP_MAX = 6   # Honored (the simulator's RepLevel)
 NO_QUEST_ZONES = {2717, 2159, 2677, 1977, 3429, 3428, 3456, 1377}   # Molten Core, Onyxia, BWL, Zul'Gurub, AQ20, AQ40, Naxxramas, Silithus
 CMANGOS = ROOT / "_reference/data/raw/2026-11-09-cmangos-classic-db-c33f90b8e"
@@ -172,7 +173,7 @@ def crafted_ok(it, tier):
 def rules_ctx(zones, repo=None):
     """raidsim/gear_lists.py's context for this copy of the module (its constants, VETTED_PRE and the enchant data are this copy's)."""
     import types
-    t = types.SimpleNamespace(CMANGOS=CMANGOS, VETTED_PRE=VETTED_PRE, DUNGEONS=DUNGEONS, UBRS_BOSSES=UBRS_BOSSES, DROP_MIN=DROP_MIN,
+    t = types.SimpleNamespace(CMANGOS=CMANGOS, VETTED_PRE=VETTED_PRE, DUNGEONS=DUNGEONS, UBRS_BOSSES=UBRS_BOSSES, DROP_MIN=DROP_MIN, RUN_MIN=RUN_MIN,
                               NO_QUEST_ZONES=NO_QUEST_ZONES, T05_SETS=T05_SETS, CRAFTED_MAX_ILVL=CRAFTED_MAX_ILVL, REP_MAX=REP_MAX, _ENCH=_ENCH)
     return GL.context(G, t, zones, repo or R.repo_path(argparse.Namespace(repo=None)))
 

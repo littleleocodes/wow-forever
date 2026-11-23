@@ -34,9 +34,13 @@ import bind_types as BT  # noqa: E402
 
 LISTS = ("bis", "prebis", "dungeon")
 LABEL = {"bis": "True BiS", "prebis": "True Pre-BiS", "dungeon": "Easy Pre-BiS"}
-RULES = "lists-2026-11-23"   # the rules a set was made under (written into each set's record; the pages label a set by it)
+RULES = "lists-2026-11-23b"   # the rules a set was made under (written into each set's record; the pages label a set by it)
 T, P, E = "bis", "prebis", "dungeon"
 ALL3, TRUE2, BIS, NONE = frozenset((T, P, E)), frozenset((T, P)), frozenset((T,)), frozenset()
+# Honor-rank gear's own scope (2026-11-23, the user's approval of the audit session's recommendation: "Battleground reputation rewards stay
+# in the main True Pre-BiS and True BiS sets, marked PvP. Honor-rank gear ... is not in the main set. It appears as a short 'if you have the
+# rank' variant under the list"): pseudo-lists only the rank variants' makes admit (gear_tiers.pool_of(..., rank=True), the rank phase)
+RANK = frozenset(("prebis-rank", "bis-rank"))
 
 NEW_RAIDS = {"The Barrow Deeps", "Barrow Deeps", "Hyjal Summit"}   # no zone of theirs in the database at the pin of 2026-11-22
 LATER_RAIDS = {"Blackwing Lair", "Zul'Gurub", "Ahn'Qiraj", "Ruins of Ahn'Qiraj", "Temple of Ahn'Qiraj", "Gates of Ahn'Qiraj", "Naxxramas"}
@@ -80,11 +84,14 @@ STANDING_FROM = ("the standing, in this order: the client's MinReputation when s
                  "tooltip from the archive (bind_types.WOWHEAD_REP; nothing left to pull at this pin)")
 # (kind, lists, what it is, where the fact comes from): items
 ITEM_KINDS = [
-    ("dungeon_drop_easy", ALL3, "a named creature's drop in a dungeon at 5% or more (our reading), Upper Blackrock Spire's bosses "
-     "included (the user: \"I don't consider Upper Blackrock Spire a raid\"); the chance must be known (since 2026-11-23, the audit session's "
-     "G13: the creature's own row, spawned or summoned, else the item's best row in the dungeon, a chest included)",
+    ("dungeon_drop_easy", ALL3, "a named creature's drop in a dungeon at 10% a run or more (since 2026-11-23b, the user's approval: the "
+     "chance a kill times the creature's chance to be in the run, every such creature of the dungeon together; the Blackrock Depths "
+     "arena's six bosses one run in six, the rule's figure; a key or event boss every group can do counts as there; before, 5% a kill), "
+     "Upper Blackrock Spire's bosses included (the user: \"I don't consider Upper Blackrock Spire a raid\"); the chance must be known "
+     "(since 2026-11-23, the audit session's G13: the creature's own row, spawned or summoned, else the item's best row in the dungeon, a "
+     "chest included)",
      "database drop (zone, creature); cmangos dungeon_loot.csv chance (drop_chance)"),
-    ("dungeon_drop", TRUE2, "any other dungeon drop: trash, drops under 5% or of unknown chance (unknown_chances), a class quest's "
+    ("dungeon_drop", TRUE2, "any other dungeon drop: trash, drops under 10% a run or of unknown chance (unknown_chances), a class quest's "
      "summon (CLASS_SUMMONS), a rare spawn (a creature a spawn pool can leave out, or one Classic ranks rare that the dump does not "
      "spawn outright or by an event script; ENCOUNTER_RARES aside), a contested spawn (CONTESTED_SPAWNS)",
      "database drop; cmangos dungeon_loot.csv rank and spawn"),
@@ -106,8 +113,9 @@ ITEM_KINDS = [
     ("battleground", TRUE2, "any other battleground reward: Revered or Exalted, or a standing no source gives, labelled PvP",
      "database soldBy / rep; " + STANDING_FROM),
     ("bg_closed", NONE, "a battleground the user says is closed (none: BG_OPEN)", "BG_OPEN"),
-    ("pvp", TRUE2, "honor rank gear the database dates phase 1, labelled PvP, each piece with a non-PvP alternative (the user is not "
-     "sure which ranks a player can hold now; no rank cap is guessed)", "database pvp, honor vendors"),
+    ("pvp", RANK, "honor rank gear the database dates phase 1: not in the main True lists since 2026-11-23b (the user's approval: the "
+     "\"if you have the rank\" variant under each True list, from a make with rank gear allowed; the user is not sure which ranks a player "
+     "can hold now; no rank cap is guessed), labelled PvP", "database pvp, honor vendors"),
     ("vendor", TRUE2, "a vendor's stock for gold or a currency", "database soldBy"),
     ("dungeon_currency", TRUE2, "a currency vendor's stock whose currency dungeon bosses drop (CURRENCY_VENDORS: Pix Xizzix in Booty Bay, "
      "Tarnished Undermine Reals from the bosses of Blackrock Depths, Blackrock Spire, Scholomance, Stratholme and the Temple of "
@@ -140,6 +148,12 @@ ITEM_LISTS = {k: l for k, l, _, _ in ITEM_KINDS}
 # enchants and modifiers (the same rules; the reading (5) for Easy)
 ENCHANT_KINDS = [
     ("taught", ALL3, "a recipe a profession trainer teaches", "cmangos trainer_spells.csv, learn_spells.csv"),
+    ("easy_recipe", ALL3, "a common recipe with ordinary materials (since 2026-11-23b, the user's approval of the audit session's item 4: "
+     "\"Easy takes enchants whose recipe is common and whose materials are ordinary\"): a vendor's formula with no reputation asked, a "
+     "reputation's at Honored or below, or a dungeon drop at 10% a run or more; every reagent a vendor's, a disenchanting dust, essence or "
+     "shard (no epic one), gathered (cloth, leather, metal and stone, herb), an elemental when EASY_ELEMENTALS, or a trainer craft from "
+     "those (easy_enchant)", "client SpellReagents, ItemXItemEffect and Item class 71037 (raw/2026-11-23-wago-1.60.1.71037); "
+     "gear_lists.standing; cmangos npc_vendor"),
     ("quest", ALL3, "a quest's modifier of the game now", "database quest"),
     ("vendor", TRUE2, "a formula or modifier a vendor sells", "database soldBy"),
     ("rep", TRUE2, "a reputation's formula or modifier (any standing)", "database rep"),
@@ -233,9 +247,31 @@ def context(G, Tm, zones, repo):
            "traded_turnins": traded_turnins,
            "quests": quests, "reagents": reagents,
            "world_loot": world_loot, "quest_rep": quest_rep, "taught": taught, "bind": BT.load(), "client_reagents": BT.reagents(),
+           **_enchant_data(cm),
            "ubrs_quests": ubrs_quests, "professions": professions(repo)}
     _CTX[key] = ctx
     return ctx
+
+
+def _enchant_data(cm):
+    """The enchant rule's data (2026-11-23b): each enchant's reagents and the reagents' client classes (bind_types
+    --extract-enchant-reagents), Classic's vendor items, and the crafts that make an item (Classic's and the client's) with their reagents."""
+    import bind_types as BT
+    d = BT.CLIENT_REAGENTS
+    er = {(int(r["effect"]), int(r["item"])): [int(x.split(":")[0]) for x in r["reagents"].split(";") if x]
+          for r in csv.DictReader(open(d / "SpellReagents-enchants.csv", encoding="utf-8"))}
+    ri = {int(r["item"]): ((int(r["class"] or -1), int(r["subclass"] or -1)), int(r["quality"] or 0), r["name"] or r["item"])
+          for r in csv.DictReader(open(d / "reagent-items.csv", encoding="utf-8"))}
+    vendor = {int(r["item"]) for r in csv.DictReader(open(cm / "item_names.csv", encoding="utf-8")) if int(r.get("vendor") or 0)}
+    makes, craft_reagents = {}, {}
+    for r in csv.DictReader(open(cm / "craft_spells.csv", encoding="utf-8")):
+        if (r["creates"] or "").isdigit():
+            makes.setdefault(int(r["creates"]), []).append(int(r["spell"]))
+            craft_reagents[int(r["spell"])] = [int(x.split(":")[0]) for x in (r["reagents"] or "").split(";") if x]
+    for r in csv.DictReader(open(d / "SpellReagents-crafts.csv", encoding="utf-8")):
+        makes.setdefault(int(r["creates"]), []).append(int(r["spell"]))
+        craft_reagents[int(r["spell"])] = [int(x.split(":")[0]) for x in (r["reagents"] or "").split(";") if x]
+    return {"enchant_reagents": er, "reagent_items": ri, "vendor_items": vendor, "makes": makes, "craft_reagents": craft_reagents}
 
 
 def professions(repo):
@@ -309,6 +345,33 @@ SET_SPAWNS = {"outright", "event script"}
 # Timmy the Cruel: the dump holds no summon of his (a C++ script); the audit session's reading, from its memory of Classic and not a
 # source: he appears when the square is entered (2026-11-23)
 ENCOUNTER_RARES = {"Timmy the Cruel"}
+# Easy's drop rule per run (2026-11-23b, the user's approval of the audit session's recommendation, "Go with all your recommendations"): the
+# chance that counts is the chance one run gives the item, each creature's chance to be in the run times its drop chance a kill, every
+# Easy creature of the dungeon that drops it together (per_run: 1 - prod(1 - appear x chance)); the bar is gear_tiers.RUN_MIN (10%; the
+# user approved "about 10%"). The Blackrock Depths arena (the Ring of Law) fights one of its six bosses a run: one in six is the rule's
+# figure (the C++ script that picks the boss is not in Classic's dump, which spawns the six "nowhere"). A boss behind a key or an event
+# every group can do counts as there (Postmaster Malown, Gandling, the Atal'Hakkar dragons). A database name for several creatures every
+# run kills counts each (Balcony Minibosses: the Temple of Atal'Hakkar's six minibosses, 9.33% a kill each, about 44% a run).
+ARENA_BOSSES = {"Gorosh the Dervish", "Grizzle", "Eviscerator", "Ok'thor the Breaker", "Anub'shiah", "Hedrum the Creeper"}
+ARENA_SHARE = 1 / 6
+GROUP_CREATURES = {"Balcony Minibosses": ("Gasher", "Hukku", "Loro", "Mijan", "Zolo", "Zul'Lor")}
+
+
+def per_run(parts):
+    """The chance one run gives the item: 1 - prod(1 - appear x chance) over [(creature, chance a kill, appear)], 6 decimals."""
+    miss = 1.0
+    for _, c, a in parts:
+        miss *= 1 - a * (c or 0.0)
+    return round(1 - miss, 6)
+
+
+def run_text(run, parts):
+    """"5.8% a run (35.0% a kill, one run in six)", "44.4% a run (6 creatures, 9.3% a kill each)", "14.8% a run (2 creatures)"."""
+    if len(parts) == 1:
+        _, c, a = parts[0]
+        return f"{run:.1%} a run" + (f" ({c:.1%} a kill, one run in six)" if a < 1 else "")
+    cs = {round(c, 4) for _, c, _ in parts}
+    return f"{run:.1%} a run ({len(parts)} creatures" + (f", {next(iter(cs)):.1%} a kill each)" if len(cs) == 1 else ")")
 # Spawns the sources disagree on: not Easy (the audit session, 2026-11-23: "Where sources disagree the item is not Easy"); a third source (a
 # Classic sniff, Wowhead Forever's kill counts against a sure boss of the same run) reopens one
 CONTESTED_SPAWNS = {"Hearthsinger Forresten": "the dump's pool keeps him up at one of four spots, always; Classic ranks him rare elite "
@@ -384,12 +447,15 @@ def drop_chance(iid, npc, z, ctx):
     return None, None
 
 
-def dungeon_kind(it, npc, z, d, ctx):
+def dungeon_kind(it, npc, z, d, ctx, info=None):
     """(kind, detail) of a drop in a dungeon (2026-11-23, the audit session's G13: until then a drop whose chance Classic's dump did not give
     counted as Easy; 463 of the 2,548 Easy items were in by that alone): Easy needs a named creature (the database's) and a known chance
     of DROP_MIN or more; the Tier 0.5 summons' loot is tier05, a class quest's summon is a plain dungeon drop, and an unknown chance is a
     plain dungeon drop (unknown_chances lists them; EASY_DECIDED gives Wowhead's chance for the ones decided); a creature Classic ranks
-    rare is no Easy source unless the dump spawns it outright or by an event script (RARE_RANKS, SET_SPAWNS, ENCOUNTER_RARES)."""
+    rare is no Easy source unless the dump spawns it outright or by an event script (RARE_RANKS, SET_SPAWNS, ENCOUNTER_RARES).
+    2026-11-23b: the bar is per run (per_run, gear_tiers.RUN_MIN). With `info` (item_kinds) an Easy-eligible source comes back as
+    dungeon_drop_easy with its creatures in info["parts"], and item_kinds applies the bar over the dungeon's sources together; without
+    it, the bar applies to this source alone."""
     Tm, npcs = ctx["T"], ctx["npcs"]
     who = npcs.get(npc) or d.get("otherName") or "trash"
     if npc in T05_SUMMONS or d.get("otherName") in T05_CHESTS:
@@ -404,8 +470,17 @@ def dungeon_kind(it, npc, z, d, ctx):
     if spawn == "pool" or (rk in RARE_RANKS and spawn not in SET_SPAWNS and who not in ENCOUNTER_RARES):
         return "dungeon_drop", f"{z}, {who}, {say}, a rare spawn (" + ("a spawn pool can leave it out" if spawn == "pool" else
                                                                        f"Classic's rank; the dump spawns it: {spawn}") + ")"
-    easy = bool(npc) and (UBRS_EASY or who not in Tm.UBRS_BOSSES) and ch is not None and ch >= Tm.DROP_MIN
-    return ("dungeon_drop_easy" if easy else "dungeon_drop"), f"{z}, {who}, {say}"
+    if not (bool(npc) and (UBRS_EASY or who not in Tm.UBRS_BOSSES) and ch is not None):
+        return "dungeon_drop", f"{z}, {who}, {say}"
+    if who in GROUP_CREATURES:   # each creature's own row of Classic's dump
+        parts = [(m, ctx["by_name"].get((m, it["id"]), 0.0), 1.0) for m in GROUP_CREATURES[who]]
+    else:
+        parts = [(who, ch, ARENA_SHARE if who in ARENA_BOSSES else 1.0)]
+    if info is not None:
+        info.update(zone=z, who=who, parts=parts)
+        return "dungeon_drop_easy", f"{z}, {who}, {say}"
+    run = per_run(parts)
+    return ("dungeon_drop_easy" if run >= Tm.RUN_MIN - 1e-9 else "dungeon_drop"), f"{z}, {who}, {run_text(run, parts)}"
 
 
 def unknown_chances(db, ctx):
@@ -432,7 +507,7 @@ def item_kinds(it, ctx):
     b = ctx["bind"].get(iid) or {}
     if b.get("holiday"):
         return [("event", f"holiday {b['holiday']}")]
-    out = []
+    out, easy_src = [], []
     has_pvp = any("pvp" in s for s in it.get("sources") or [])
     for s in it.get("sources") or []:
         if "drop" in s:
@@ -451,7 +526,10 @@ def item_kinds(it, ctx):
             elif z in LATER_RAIDS:
                 out.append(("later_raid", z))
             elif z in Tm.DUNGEONS:
-                out.append(dungeon_kind(it, npc, z, d, ctx))
+                inf = {}
+                out.append(dungeon_kind(it, npc, z, d, ctx, info=inf))
+                if inf:
+                    easy_src.append((len(out) - 1, inf))
             else:
                 out.append(("world_drop", z or d.get("otherName") or "world"))
         elif "quest" in s:
@@ -547,6 +625,21 @@ def item_kinds(it, ctx):
                 out.append(("auction", "binds when equipped; Classic's world creatures drop it"))
             if iid in Tm.VETTED_PRE and ilvl(it) <= G.SOURCELESS_MAX_ILVL:
                 out.append(("vetted", "a launch or pre-raid preset"))
+    # Easy's drop rule per run (2026-11-23b): every Easy-eligible source of a dungeon together, each creature once; under RUN_MIN a run,
+    # a plain dungeon drop
+    by_zone = {}
+    for idx, inf in easy_src:
+        by_zone.setdefault(inf["zone"], []).append((idx, inf))
+    for z, srcs in by_zone.items():
+        parts = {}
+        for _, inf in srcs:
+            for m, c, a in inf["parts"]:
+                parts[m] = (max(c or 0.0, parts.get(m, (0.0, a))[0]), a)
+        run = per_run([(m, c, a) for m, (c, a) in parts.items()])
+        allp = [(m, c, a) for m, (c, a) in parts.items()]
+        for idx, inf in srcs:
+            out[idx] = ("dungeon_drop_easy" if run >= Tm.RUN_MIN - 1e-9 else "dungeon_drop",
+                        f"{z}, {inf['who']}, {run_text(run, allp if len(allp) > 1 else inf['parts'])}")
     if it.get("setName") in Tm.T05_SETS:   # a Tier 0.5 piece is Tier 0.5 whatever entry names it (the database gives some legs a pvp one)
         out = [("tier05", d) if k in ITEM_LISTS and ITEM_LISTS[k] and k not in ("onyxia", "new_raid") else (k, d) for k, d in out]
     if (it.get("phase") or 1) >= 2:   # later content, but for True BiS's raids
@@ -570,11 +663,79 @@ def in_list(it, lst, ctx):
     return lst in lists_of(it, ctx)
 
 
+# Easy's enchant rule (2026-11-23b, item 4): the world-drop elementals (Essence of Air, Earth, Fire, Water, Undeath; Living Essence; Elemental
+# Fire...) count as ordinary materials (the audit session's choice of "broad" or "strict"; Classic's extract has no per-creature rate)
+EASY_ELEMENTALS = True
+DISENCHANT = {10940, 11083, 11137, 11176, 16204, 10938, 10939, 10998, 11082, 11134, 11135, 11174, 11175, 16202, 16203,
+              10978, 11084, 11138, 11139, 11177, 11178, 14343, 14344}
+GATHERED = {(7, 5): "cloth", (7, 6): "leather", (7, 7): "metal and stone", (7, 9): "herb"}
+# the gems a mining vein gives (the client files them "other", 7/11, beside raid and quest items): Malachite, Tigerseye, Shadowgem, Moss
+# Agate, Lesser Moonstone, Jade, Citrine, Aquamarine, Star Ruby, Blue Sapphire, Huge Emerald, Large Opal, Azerothian Diamond (not the clams'
+# pearls, not Blood of the Mountain)
+MINED_GEMS = {774, 818, 1210, 1206, 1705, 1529, 3864, 7909, 7910, 12361, 12364, 12799, 12800}
+
+
+def ordinary(iid, ctx, depth=0):
+    """(True/False, why) for a reagent (easy_enchant): the client's item class (reagent-items.csv), Classic's vendors, the trainer's crafts."""
+    c, q, n = ctx["reagent_items"].get(iid, (None, 0, str(iid)))
+    if c == (7, 12) or iid in DISENCHANT:
+        return (q < 4, f"{n} (disenchanting)" if q < 4 else f"{n} (an epic's disenchant)")
+    if iid in ctx["vendor_items"]:
+        return True, f"{n} (a vendor's)"
+    if c in GATHERED or iid in MINED_GEMS:
+        return True, f"{n} (gathered: {GATHERED.get(c, 'a mined gem')})"
+    if c == (7, 10):
+        return EASY_ELEMENTALS, f"{n} (an elemental, a world drop)"
+    if depth == 0:
+        for sp in ctx["makes"].get(iid, []):
+            rs = ctx["craft_reagents"].get(sp) or ()
+            if sp in ctx["taught"] and rs and all(ordinary(r, ctx, 1)[0] for r in rs):
+                return True, f"{n} (a trainer craft from ordinary materials)"
+    return False, f"{n} (no ordinary source)"
+
+
+def easy_enchant(e, ctx):
+    """(True/False, why): Easy's enchant rule (2026-11-23b): a common recipe (a vendor with no reputation asked, a reputation's vendor at
+    Honored or below by gear_lists.standing, a dungeon drop at 10% a run or more) and every reagent ordinary."""
+    reag = ctx["enchant_reagents"].get((e["effectId"], int(e.get("itemId") or 0)))
+    if reag is None:
+        return False, "no reagent row"
+    srcs = e.get("sources") or []
+    f, r, _ = standing({"id": int(e.get("itemId") or 0), "sources": srcs}, ctx["bind"].get(int(e.get("itemId") or 0)) or {})
+    if r is not None:
+        rec = (r <= CLIENT_HONORED, f"a reputation's vendor at {RANKS.get(r, r)}")
+    elif any("soldBy" in s for s in srcs):
+        rec = (True, "a vendor's formula")
+    else:
+        rec, parts = (False, "no common recipe"), {}
+        zones = ctx["zones"]
+        for s in srcs:
+            if "drop" in s and s["drop"].get("npcId") and zones.get(s["drop"].get("zoneId")) in ctx["T"].DUNGEONS:
+                z, npc = zones.get(s["drop"]["zoneId"]), s["drop"]["npcId"]
+                who = ctx["npcs"].get(npc) or "?"
+                ch, _ = drop_chance(int(e.get("itemId") or 0), npc, z, ctx)
+                if ch is not None:
+                    parts.setdefault(z, {})[who] = (ch, ARENA_SHARE if who in ARENA_BOSSES else 1.0)
+        for z, ps in parts.items():
+            run = per_run([(m, c, a) for m, (c, a) in ps.items()])
+            if run >= ctx["T"].RUN_MIN - 1e-9:
+                rec = (True, f"a dungeon drop, {z}, {run:.1%} a run")
+    if not rec[0]:
+        return False, rec[1]
+    mats = [ordinary(i, ctx) for i in reag]
+    bad = [w for ok, w in mats if not ok]
+    return (not bad), rec[1] + "; " + ("; ".join(bad) if bad else "ordinary materials")
+
+
 def enchant_kinds(e, ctx):
     G, zones = ctx["G"], ctx["zones"]
     out = []
     if int(e.get("spellId") or 0) in ctx["taught"]:
         out.append(("taught", "trainer"))
+    if not out and (e.get("phase") or 1) < 2:
+        ok, why = easy_enchant(e, ctx)
+        if ok:
+            out.append(("easy_recipe", why))
     for s in e.get("sources") or []:
         if "drop" in s:
             d = s["drop"]

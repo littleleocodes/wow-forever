@@ -150,6 +150,66 @@ def extract_reagents(reagents_csv, effects_csv, build):
     print(f"{(out_dir / 'SpellReagents-crafts.csv').relative_to(ROOT)}: {len(rows)} crafting spells of {len(set(creates.values()))} items")
 
 
+def extract_enchant_reagents(wago, build):
+    """The client's reagents of every enchant of the simulator's database (2026-11-23, item 4 of the lists' new criteria: Easy's enchants
+    by recipe and materials), and the client's item class of every reagent: SpellReagents-enchants.csv (effect, item, spell, how, reagents
+    "item:count;...") and reagent-items.csv (item, class, subclass, quality, name). The spell: the database's spellId, else Classic's
+    craft spell of the same name (craft_spells.csv), else the formula's taught spell (ItemXItemEffect -> ItemEffect), else the craft
+    that makes the carrier item (a kit). The items: each reagent and, one level down, the reagents of its crafts (Classic's and the
+    client's), for the "trainer craft from ordinary materials" test. `wago`: the folder of the client's tables (outside the repository)."""
+    import setup
+    wago = pathlib.Path(wago)
+    reag = {}
+    for r in csv.DictReader(open(wago / f"SpellReagents-{build}.csv", encoding="utf-8")):
+        reag[int(r["SpellID"])] = [(int(r[f"Reagent_{k}"]), int(r[f"ReagentCount_{k}"])) for k in range(8) if int(r[f"Reagent_{k}"] or 0)]
+    ie = {int(r["ID"]): int(r["SpellID"]) for r in csv.DictReader(open(wago / f"ItemEffect-{build}.csv", encoding="utf-8"))}
+    item_spells = {}
+    for r in csv.DictReader(open(wago / f"ItemXItemEffect-{build}.csv", encoding="utf-8")):
+        if int(r["ItemEffectID"]) in ie:
+            item_spells.setdefault(int(r["ItemID"]), []).append(ie[int(r["ItemEffectID"])])
+    classic, makes = {}, {}
+    for r in csv.DictReader(open(CMANGOS / "craft_spells.csv", encoding="utf-8")):
+        classic.setdefault(r["name"], int(r["spell"]))
+        if (r["creates"] or "").isdigit():
+            makes.setdefault(int(r["creates"]), []).append(int(r["spell"]))
+    for sp, rs in reag.items():   # the client's crafts of any item (one level down)
+        pass
+    out_dir = ROOT / f"_reference/data/raw/2026-11-23-wago-{build}"
+    crafts = out_dir / "SpellReagents-crafts.csv"
+    if crafts.exists():
+        for r in csv.DictReader(open(crafts, encoding="utf-8")):
+            makes.setdefault(int(r["creates"]), []).append(int(r["spell"]))
+    rows, need = [], set()
+    for e in json.load(open(pathlib.Path(setup.checkout()) / "assets" / "database" / "db.json", encoding="utf-8"))["enchants"]:
+        cands = [(int(e.get("spellId") or 0), "the enchant's spell"), (classic.get(e["name"], 0), "Classic's spell of the name")]
+        cands += [(s, "the formula's taught spell") for s in item_spells.get(int(e.get("itemId") or 0), [])]
+        cands += [(s, "the carrier item's craft") for s in makes.get(int(e.get("itemId") or 0), [])]
+        hit = next(((s, how) for s, how in cands if s and reag.get(s)), None)
+        if hit:
+            rows.append((e["effectId"], int(e.get("itemId") or 0), hit[0], hit[1], ";".join(f"{i}:{c}" for i, c in reag[hit[0]])))
+            for i, _ in reag[hit[0]]:
+                need.add(i)
+                for s in makes.get(i, []):
+                    need |= {x for x, _ in reag.get(s, [])}
+    cls_ = {int(r["ID"]): (r["ClassID"], r["SubclassID"]) for r in csv.DictReader(open(wago / "Item-1.60.1.70888.csv", encoding="utf-8"))}
+    sparse = {}
+    for p in sorted(wago.glob("ItemSparse-*.csv")):
+        for r in csv.DictReader(open(p, encoding="utf-8")):
+            sparse[int(r["ID"])] = (r.get("OverallQualityID") or "", r.get("Display_lang") or "")
+    with open(out_dir / "SpellReagents-enchants.csv", "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["effect", "item", "spell", "how", "reagents"])   # one effect serves several enchants (Weapon - Agility, Gloves - Superior Agility)
+        w.writerows(sorted(set(rows)))
+    with open(out_dir / "reagent-items.csv", "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["item", "class", "subclass", "quality", "name"])
+        for i in sorted(need):
+            c, s = cls_.get(i, ("", ""))
+            q, n = sparse.get(i, ("", ""))
+            w.writerow([i, c, s, q, n])
+    print(f"{(out_dir / 'SpellReagents-enchants.csv').relative_to(ROOT)}: {len(set(rows))} enchants; reagent-items.csv: {len(need)} items")
+
+
 STANDING_RANK = {"Neutral": 3, "Friendly": 4, "Honored": 5, "Revered": 6, "Exalted": 7}
 
 
@@ -266,6 +326,8 @@ def main():
     ap.add_argument("--extract-cmangos")
     ap.add_argument("--extract-client")
     ap.add_argument("--extract-reagents", nargs=2, metavar=("SPELLREAGENTS_CSV", "SPELLEFFECT_CSV"))
+    ap.add_argument("--extract-enchant-reagents", metavar="WAGO_DIR", help="the folder of the client's tables (SpellReagents, ItemEffect, "
+                    "ItemXItemEffect of --build; Item 70888; ItemSparse)")
     ap.add_argument("--pull-wowhead-rep", nargs="+", type=int, metavar="ITEM", help="archive Wowhead's Forever tooltip standings of these items")
     ap.add_argument("--build")
     ap.add_argument("--compare", action="store_true")
@@ -276,6 +338,8 @@ def main():
         extract_client(a.extract_client, a.build)
     if a.extract_reagents:
         extract_reagents(a.extract_reagents[0], a.extract_reagents[1], a.build)
+    if a.extract_enchant_reagents:
+        extract_enchant_reagents(a.extract_enchant_reagents, a.build)
     if a.pull_wowhead_rep:
         pull_wowhead_rep(a.pull_wowhead_rep)
     if a.compare:
