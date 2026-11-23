@@ -42,7 +42,7 @@ Average DPS on the training dummy (no execute phase) if the fight lasts this lon
 
 | Build | 1 min | 2 min | 3 min | 4 min | 6 min |
 |---|---|---|---|---|---|
-| `fury-dual-wield-open-raid` | 464 | 437 | 435 | 433 | 425 |
+| `fury-dual-wield-open-raid` | 465 | 437 | 435 | 433 | 425 |
 | `opt-fury-dw-raid-raid-dps` | 464 | 436 | 434 | 431 | 423 |
 | `opt-fury-dw-raid-parse` | 464 | 436 | 434 | 431 | 423 |
 | sim preset: Fury | 464 | 436 | 434 | 431 | 423 |

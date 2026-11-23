@@ -12,7 +12,7 @@
   "simulator": "wowsims/forever",
   "client": "1.60.1.71037",
   "gear_raid": "_reference/data/raidsim/gear_sets/forever/rogue-dps-combat_sinister_strike_p1_bis.p1opt.gear.json",
-  "gear_max": "F:\\wow-forever-gear\\_reference\\data\\raidsim\\gear_sets\\forever\\rogue-dps-combat_sinister_strike_p1_bis.p1opt.gear.json",
+  "gear_max": "F:\\wow-forever\\_reference\\data\\raidsim\\gear_sets\\forever\\rogue-dps-combat_sinister_strike_p1_bis.p1opt.gear.json",
   "iterations": 3000,
   "seed": 1
  },
@@ -96,38 +96,38 @@
     "max60": 717.0044854207596
    },
    "raid_spell_casts": {
-    "25349": 34.61866666666667,
-    "11337": 53.991,
-    "14278": 8.208333333333334,
-    "14185": 0.996,
-    "11300": 2.2796666666666665,
+    "11300": 2.279666666666667,
     "6774": 8.915,
     "11275": 11.844000000000001,
-    "11290": 9.610666666666667,
-    "14183": 2.9463333333333335,
-    "14177": 1.98,
     "1857": 1.9843333333333333,
     "16511": 36.309333333333335,
-    "1329549": 18.0
+    "11290": 9.610666666666667,
+    "1329549": 18.0,
+    "14278": 8.208333333333334,
+    "14185": 0.996,
+    "11337": 53.991,
+    "14183": 2.9463333333333335,
+    "14177": 1.98,
+    "25349": 34.61866666666667
    },
    "raid_casts": {
-    "spell 25349": 34.61866666666667,
-    "spell 11337": 53.991,
-    "Ghostly Strike": 8.208333333333334,
-    "Preparation": 0.996,
-    "Eviscerate": 2.2796666666666665,
+    "Eviscerate": 2.279666666666667,
     "Slice and Dice": 8.915,
+    "Thistle Tea": 1.0,
     "Rupture": 11.844000000000001,
-    "Garrote": 9.610666666666667,
-    "Premeditation": 2.9463333333333335,
-    "Goblin Sapper Charge": 1.0,
-    "Cold Blood": 1.98,
     "Vanish": 1.9843333333333333,
     "Hemorrhage": 36.309333333333335,
-    "Thistle Tea": 1.0,
+    "Garrote": 9.610666666666667,
     "Shank": 18.0,
+    "Goblin Sapper Charge": 1.0,
+    "Ghostly Strike": 8.208333333333334,
+    "Preparation": 0.996,
+    "spell 11337": 53.991,
     "Auto Attack": 225.04533333333336,
-    "item 13965": 1.0
+    "item 13965": 1.0,
+    "Premeditation": 2.9463333333333335,
+    "Cold Blood": 1.98,
+    "spell 25349": 34.61866666666667
    },
    "raid_shares": {
     "Auto Attack": 0.3639,
@@ -142,7 +142,7 @@
     "Shank": 0.0164,
     "Goblin Sapper Charge": 0.0095
    },
-   "raid_fp": "8251ab0d626084c3"
+   "raid_fp": "c266a30c5d63b668"
   },
   {
    "label": "hybrid-assassination-subtlety-open-raid",
@@ -165,36 +165,36 @@
     "max60": 859.3597828914423
    },
    "raid_spell_casts": {
-    "6774": 8.463333333333335,
     "11300": 8.559333333333333,
+    "6774": 8.463333333333333,
     "11337": 87.18133333333333,
-    "14183": 3.0,
-    "1857": 1.3456666666666666,
     "11275": 8.994666666666667,
-    "14278": 7.310666666666667,
-    "11290": 6.939,
-    "1329549": 17.999,
+    "1857": 1.3456666666666666,
+    "14183": 3.0,
     "14185": 1.0,
-    "25349": 43.65,
-    "16511": 56.519333333333336
+    "16511": 56.519333333333336,
+    "11290": 6.939,
+    "14278": 7.310666666666667,
+    "1329549": 17.999,
+    "25349": 43.65
    },
    "raid_casts": {
-    "Slice and Dice": 8.463333333333335,
     "Eviscerate": 8.559333333333333,
+    "Slice and Dice": 8.463333333333333,
+    "Auto Attack": 225.61066666666665,
     "spell 11337": 87.18133333333333,
-    "Premeditation": 3.0,
-    "Vanish": 1.3456666666666666,
     "Rupture": 8.994666666666667,
     "item 13965": 1.0,
-    "Auto Attack": 225.61066666666665,
-    "Ghostly Strike": 7.310666666666667,
-    "Thistle Tea": 0.9923333333333333,
-    "Garrote": 6.939,
-    "Shank": 17.999,
+    "Vanish": 1.3456666666666666,
+    "Premeditation": 3.0,
     "Preparation": 1.0,
-    "spell 25349": 43.65,
+    "Hemorrhage": 56.519333333333336,
+    "Garrote": 6.939,
+    "Ghostly Strike": 7.310666666666667,
     "Goblin Sapper Charge": 1.0,
-    "Hemorrhage": 56.519333333333336
+    "Shank": 17.999,
+    "Thistle Tea": 0.9923333333333333,
+    "spell 25349": 43.65
    },
    "raid_shares": {
     "Auto Attack": 0.2993,
@@ -209,7 +209,7 @@
     "Shank": 0.0134,
     "Goblin Sapper Charge": 0.0078
    },
-   "raid_fp": "8f24b9f4090b8b6b"
+   "raid_fp": "01054a538d6529d9"
   },
   {
    "label": "subtlety-ml-raid",
@@ -232,35 +232,35 @@
     "max60": 865.531722524076
    },
    "raid_spell_casts": {
-    "14183": 3.0,
-    "14185": 1.0,
-    "1857": 1.3633333333333333,
-    "6774": 9.153666666666666,
-    "1325758": 14.584,
-    "11290": 6.931,
-    "11275": 8.093333333333334,
-    "11337": 37.834,
     "16511": 37.13133333333333,
+    "1325758": 14.584,
+    "14183": 3.0,
+    "11275": 8.093333333333334,
     "14278": 7.029,
+    "11290": 6.931,
     "1329549": 17.838,
+    "6774": 9.153666666666666,
+    "1857": 1.3633333333333333,
+    "14185": 1.0,
+    "11337": 37.834,
     "25349": 28.079666666666668
    },
    "raid_casts": {
-    "Premeditation": 3.0,
-    "Preparation": 1.0,
-    "Vanish": 1.3633333333333333,
-    "Auto Attack": 223.906,
-    "Slice and Dice": 9.153666666666666,
-    "Death Mark": 14.584,
-    "Garrote": 6.931,
-    "Rupture": 8.093333333333334,
-    "spell 11337": 37.834,
-    "Hemorrhage": 37.13133333333333,
     "item 13965": 1.0,
-    "Thistle Tea": 1.0,
+    "Hemorrhage": 37.13133333333333,
+    "Death Mark": 14.584,
+    "Premeditation": 3.0,
+    "Rupture": 8.093333333333334,
     "Ghostly Strike": 7.029,
-    "Goblin Sapper Charge": 1.0,
+    "Garrote": 6.931,
     "Shank": 17.838,
+    "Thistle Tea": 1.0,
+    "Slice and Dice": 9.153666666666666,
+    "Auto Attack": 223.906,
+    "Vanish": 1.3633333333333333,
+    "Preparation": 1.0,
+    "spell 11337": 37.834,
+    "Goblin Sapper Charge": 1.0,
     "spell 25349": 28.079666666666668
    },
    "raid_shares": {
@@ -276,7 +276,7 @@
     "Shank": 0.0133,
     "Goblin Sapper Charge": 0.008
    },
-   "raid_fp": "4ce329360e8e2b49"
+   "raid_fp": "575a30597e6afe99"
   },
   {
    "label": "sim preset: Subtlety Hemo",
@@ -300,35 +300,35 @@
    },
    "raid_spell_casts": {
     "6774": 9.153666666666666,
+    "11337": 37.834,
     "11275": 8.093333333333334,
-    "14185": 1.0,
+    "25349": 28.079666666666668,
     "1329549": 17.838,
+    "14278": 7.029,
+    "16511": 37.13133333333333,
     "14183": 3.0,
     "1325758": 14.584,
     "1857": 1.3633333333333333,
-    "16511": 37.13133333333333,
-    "11337": 37.834,
-    "25349": 28.079666666666668,
-    "14278": 7.029,
+    "14185": 1.0,
     "11290": 6.931
    },
    "raid_casts": {
     "Slice and Dice": 9.153666666666666,
-    "Auto Attack": 223.906,
-    "Rupture": 8.093333333333334,
+    "item 13965": 1.0,
     "Thistle Tea": 1.0,
-    "Preparation": 1.0,
+    "spell 11337": 37.834,
+    "Rupture": 8.093333333333334,
+    "spell 25349": 28.079666666666668,
     "Shank": 17.838,
+    "Auto Attack": 223.906,
+    "Ghostly Strike": 7.029,
+    "Hemorrhage": 37.13133333333333,
     "Premeditation": 3.0,
     "Death Mark": 14.584,
+    "Goblin Sapper Charge": 1.0,
     "Vanish": 1.3633333333333333,
-    "Hemorrhage": 37.13133333333333,
-    "spell 11337": 37.834,
-    "item 13965": 1.0,
-    "spell 25349": 28.079666666666668,
-    "Ghostly Strike": 7.029,
-    "Garrote": 6.931,
-    "Goblin Sapper Charge": 1.0
+    "Preparation": 1.0,
+    "Garrote": 6.931
    },
    "raid_shares": {
     "Auto Attack": 0.306,
@@ -343,7 +343,7 @@
     "Shank": 0.0133,
     "Goblin Sapper Charge": 0.008
    },
-   "raid_fp": "41a303d7ec69730f"
+   "raid_fp": "fbf3b40a99dc1265"
   }
  ]
 }

@@ -1128,7 +1128,7 @@
    "date": "2026-11-23"
   },
   "melee-dps": {
-   "fingerprint": "a50f4999e61533ae",
+   "fingerprint": "cfa5de3a9d1d14c9",
    "fights": 3000,
    "rotation": "_reference/data/raidsim/apls/hunter/upstream/melee.apl.json",
    "builds": {
@@ -1365,8 +1365,8 @@
       "Immolation Trap": 10,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.46,
-      "Aspect of the Beast": 1,
-      "Multi-Shot": 1
+      "Multi-Shot": 1,
+      "Aspect of the Beast": 1
      },
      "procs_and_triggered": {
       "Raptor Strike": 24.67,
@@ -1382,8 +1382,8 @@
       "14305": 10.0,
       "14325": 2.0,
       "14287": 1.46,
-      "1299447": 1.0,
       "2643": 1.0,
+      "1299447": 1.0,
       "3045": 1.0
      },
      "cooldown_bound": [
@@ -1466,8 +1466,8 @@
       "Serpent Sting": 9.99,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.47,
-      "Aspect of the Beast": 1,
-      "Multi-Shot": 1
+      "Multi-Shot": 1,
+      "Aspect of the Beast": 1
      },
      "procs_and_triggered": {
       "Raptor Strike": 24.67,
@@ -1483,8 +1483,8 @@
       "13555": 9.99,
       "14325": 2.0,
       "14287": 1.47,
-      "1299447": 1.0,
       "2643": 1.0,
+      "1299447": 1.0,
       "3045": 1.0
      },
      "cooldown_bound": [
@@ -1665,7 +1665,7 @@
    "date": "2026-11-23"
   },
   "survival-pet-raid": {
-   "fingerprint": "6c095d623ab3e683",
+   "fingerprint": "e75cd13b3093f09c",
    "fights": 3000,
    "rotation": "_reference/data/raidsim/apls/hunter/upstream/melee.apl.json",
    "builds": {
@@ -1718,8 +1718,8 @@
       "14325": 2.0,
       "14287": 1.27,
       "2643": 1.27,
-      "3045": 1.0,
       "1299447": 1.0,
+      "3045": 1.0,
       "17261": 1.0,
       "1265069": 1.0
      },
@@ -1834,8 +1834,8 @@
       "Immolation Trap": 10,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.47,
-      "Aspect of the Beast": 1,
-      "Multi-Shot": 1
+      "Multi-Shot": 1,
+      "Aspect of the Beast": 1
      },
      "procs_and_triggered": {
       "Raptor Strike": 24.64,
@@ -1843,8 +1843,8 @@
      },
      "pet_casts": {
       "Claw": 72,
-      "Bite": 1,
-      "Savage Rend": 1
+      "Savage Rend": 1,
+      "Bite": 1
      },
      "casts_by_id": {
       "3009": 72.0,
@@ -1856,11 +1856,11 @@
       "14305": 10.0,
       "14325": 2.0,
       "14287": 1.47,
-      "1299447": 1.0,
       "2643": 1.0,
       "3045": 1.0,
-      "17261": 1.0,
-      "1265069": 1.0
+      "1299447": 1.0,
+      "1265069": 1.0,
+      "17261": 1.0
      },
      "cooldown_bound": [
       {
@@ -1920,20 +1920,20 @@
        "at_most": 1
       },
       {
-       "spell": "Bite",
-       "id": 17261,
-       "casts": 1.0,
-       "cooldown": 10.0,
-       "effective": 10.0,
-       "at_most": 19
-      },
-      {
        "spell": "Savage Rend",
        "id": 1265069,
        "casts": 1.0,
        "cooldown": 60.0,
        "effective": 60.0,
        "at_most": 4
+      },
+      {
+       "spell": "Bite",
+       "id": 17261,
+       "casts": 1.0,
+       "cooldown": 10.0,
+       "effective": 10.0,
+       "at_most": 19
       }
      ],
      "explain": [
@@ -3551,7 +3551,7 @@
    "date": "2026-11-23"
   },
   "destro-raid": {
-   "fingerprint": "a447f35371fb940e",
+   "fingerprint": "bc4adcf6c54f47ec",
    "fights": 3000,
    "rotation": "_reference/data/raidsim/apls/warlock/destro-raid-raid.apl.json",
    "builds": {
@@ -4453,7 +4453,7 @@
  },
  "paladin": {
   "ret-dps": {
-   "fingerprint": "b6cefc2e8fe4124e",
+   "fingerprint": "030acff4b7992614",
    "fights": 3000,
    "rotation": "_reference/data/raidsim/apls/paladin/ret-dps-raid.apl.json",
    "builds": {
@@ -4493,8 +4493,8 @@
       "Holy Strike": 17,
       "Seal of Command": 6,
       "Hammer of Wrath": 5,
-      "Retribution Aura": 1,
-      "Seal of the Crusader": 1
+      "Seal of the Crusader": 1,
+      "Retribution Aura": 1
      },
      "procs_and_triggered": {
       "Judgement of Command": 22,
@@ -4509,9 +4509,9 @@
       "20920": 6.0,
       "24239": 5.0,
       "20216": 2.0,
-      "20303": 1.0,
+      "20308": 1.0,
       "10301": 1.0,
-      "20308": 1.0
+      "20303": 1.0
      },
      "cooldown_bound": [
       {
@@ -4582,8 +4582,8 @@
       "Holy Strike": 17,
       "Seal of Command": 6,
       "Hammer of Wrath": 5,
-      "Retribution Aura": 1,
-      "Seal of the Crusader": 1
+      "Seal of the Crusader": 1,
+      "Retribution Aura": 1
      },
      "procs_and_triggered": {
       "Judgement of Command": 22,
@@ -4591,14 +4591,14 @@
      },
      "pet_casts": {},
      "casts_by_id": {
-      "20968": 22.0,
       "20924": 22.0,
+      "20968": 22.0,
       "10333": 17.0,
       "20920": 6.0,
       "24239": 5.0,
-      "10301": 1.0,
       "20303": 1.0,
-      "20308": 1.0
+      "20308": 1.0,
+      "10301": 1.0
      },
      "cooldown_bound": [
       {
@@ -4664,8 +4664,8 @@
       "Holy Strike": 17,
       "Seal of Command": 6,
       "Hammer of Wrath": 5,
-      "Retribution Aura": 1,
-      "Seal of the Crusader": 1
+      "Seal of the Crusader": 1,
+      "Retribution Aura": 1
      },
      "procs_and_triggered": {
       "Judgement of Command": 22,
@@ -4678,9 +4678,9 @@
       "10333": 17.0,
       "20920": 6.0,
       "24239": 5.0,
-      "10301": 1.0,
+      "20303": 1.0,
       "20308": 1.0,
-      "20303": 1.0
+      "10301": 1.0
      },
      "cooldown_bound": [
       {
@@ -4752,13 +4752,13 @@
      },
      "pet_casts": {},
      "casts_by_id": {
-      "20968": 22.0,
       "20924": 22.0,
+      "20968": 22.0,
       "10333": 17.0,
       "20920": 6.0,
       "24239": 5.0,
-      "20308": 1.0,
       "20303": 1.0,
+      "20308": 1.0,
       "10301": 1.0
      },
      "cooldown_bound": [
@@ -4880,14 +4880,15 @@
       "priority[11] Exorcism (10314): needs an Undead or Demon target (the bench's boss is an Elemental)"
      ],
      "abilities": [
+      "Repentance: gate: tier point for Champion of the Light (tier 6)",
       "Templar's Bulwark: situational (defensive)"
      ],
      "zero_talents": [
-      "Deflection 1: gate: tier point for Champion of the Light (tier 6)",
       "Redoubt 3: gate: tier point for Templar's Bulwark (tier 3)",
+      "Repentance 1: gate: tier point for Champion of the Light (tier 6)",
       "Templar's Bulwark 1: ability: situational (defensive)",
-      "Toughness 1: recorded filler",
-      "Unyielding Faith 2: gate: tier point for Champion of the Light (tier 6)"
+      "Toughness 1: utility filler (survival)",
+      "Unyielding Faith 2: gate: tier point for Vengeance (tier 5)"
      ],
      "inert_switches": [],
      "fail": [],
@@ -4909,8 +4910,8 @@
       "Holy Strike": 18,
       "Seal of Command": 6,
       "Hammer of Wrath": 5,
-      "Seal of the Crusader": 1,
-      "Retribution Aura": 1
+      "Retribution Aura": 1,
+      "Seal of the Crusader": 1
      },
      "procs_and_triggered": {
       "Judgement of Command": 22,
@@ -4918,14 +4919,14 @@
      },
      "pet_casts": {},
      "casts_by_id": {
-      "20924": 22.0,
       "20968": 22.0,
+      "20924": 22.0,
       "10333": 18.0,
       "20920": 6.0,
       "24239": 5.0,
-      "20303": 1.0,
+      "10301": 1.0,
       "20308": 1.0,
-      "10301": 1.0
+      "20303": 1.0
      },
      "cooldown_bound": [
       {
@@ -4988,8 +4989,8 @@
       "Seal of Righteousness": 18.39,
       "Holy Strike": 17.04,
       "Hammer of Wrath": 6.0,
-      "Retribution Aura": 1,
-      "Seal of the Crusader": 1
+      "Seal of the Crusader": 1,
+      "Retribution Aura": 1
      },
      "procs_and_triggered": {
       "Judgement of Command": 14.91,
@@ -5006,8 +5007,8 @@
       "20286": 7.09,
       "24239": 6.0,
       "20303": 1.0,
-      "10301": 1.0,
-      "20308": 1.0
+      "20308": 1.0,
+      "10301": 1.0
      },
      "cooldown_bound": [
       {
@@ -6475,7 +6476,7 @@
    "date": "2026-11-23"
   },
   "subtlety-raid": {
-   "fingerprint": "71c35a93f755bd86",
+   "fingerprint": "d3b27d673ee289c8",
    "fights": 3000,
    "rotation": "_reference/data/raidsim/apls/rogue/subtlety-raid-official-vanish-guard.apl.json",
    "builds": {
@@ -7998,7 +7999,7 @@
    "date": "2026-11-23"
   },
   "feral-cat-dps": {
-   "fingerprint": "d1269778a19864da",
+   "fingerprint": "d986dfe8c5920dcd",
    "fights": 3000,
    "rotation": "_reference/data/raidsim/apls/druid/upstream/adaptive.apl.json",
    "builds": {
@@ -8165,8 +8166,8 @@
       "Rake": 18.61,
       "Rip": 14.2,
       "Ferocious Bite": 3.34,
-      "Dash": 1,
       "Ravage": 1,
+      "Dash": 1,
       "Prowl": 1
      },
      "procs_and_triggered": {},
@@ -8177,8 +8178,8 @@
       "9904": 18.61,
       "9896": 14.2,
       "22829": 3.34,
-      "9821": 1.0,
       "9867": 1.0,
+      "9821": 1.0,
       "9913": 1.0
      },
      "cooldown_bound": [
@@ -8240,9 +8241,9 @@
       "Rake": 18.61,
       "Rip": 14.2,
       "Ferocious Bite": 3.34,
-      "Prowl": 1,
       "Ravage": 1,
-      "Dash": 1
+      "Dash": 1,
+      "Prowl": 1
      },
      "procs_and_triggered": {},
      "pet_casts": {},
@@ -8252,9 +8253,9 @@
       "9904": 18.61,
       "9896": 14.2,
       "22829": 3.34,
-      "9913": 1.0,
       "9867": 1.0,
-      "9821": 1.0
+      "9821": 1.0,
+      "9913": 1.0
      },
      "cooldown_bound": [
       {
@@ -8266,20 +8267,20 @@
        "at_most": 23
       },
       {
-       "spell": "Prowl",
-       "id": 9913,
-       "casts": 1.0,
-       "cooldown": 10.0,
-       "effective": 10.0,
-       "at_most": 19
-      },
-      {
        "spell": "Dash",
        "id": 9821,
        "casts": 1.0,
        "cooldown": 300.0,
        "effective": 300.0,
        "at_most": 1
+      },
+      {
+       "spell": "Prowl",
+       "id": 9913,
+       "casts": 1.0,
+       "cooldown": 10.0,
+       "effective": 10.0,
+       "at_most": 19
       }
      ],
      "explain": []
@@ -8983,7 +8984,7 @@
    "date": "2026-11-23"
   },
   "fury-dw-raid": {
-   "fingerprint": "05219536b16666e1",
+   "fingerprint": "1bd1ae16d93afbec",
    "fights": 3000,
    "rotation": "_reference/data/raidsim/apls/warrior/fury-dw-raid-raid.apl.json",
    "builds": {
@@ -9029,8 +9030,8 @@
       "Execute": 18.3,
       "Berserker Rage": 3.52,
       "Bloodrage": 2.99,
-      "Death Wish": 1,
-      "Recklessness": 1
+      "Recklessness": 1,
+      "Death Wish": 1
      },
      "procs_and_triggered": {
       "Deep Wound": 126.57,
@@ -9046,8 +9047,8 @@
       "11567": 15.96,
       "18499": 3.52,
       "2687": 2.99,
-      "12328": 1.0,
-      "1719": 1.0
+      "1719": 1.0,
+      "12328": 1.0
      },
      "cooldown_bound": [
       {
@@ -9086,20 +9087,20 @@
        "at_most": 4
       },
       {
-       "spell": "Death Wish",
-       "id": 12328,
-       "casts": 1.0,
-       "cooldown": 180.0,
-       "effective": 180.0,
-       "at_most": 2
-      },
-      {
        "spell": "Recklessness",
        "id": 1719,
        "casts": 1.0,
        "cooldown": 1800.0,
        "effective": 1800.0,
        "at_most": 1
+      },
+      {
+       "spell": "Death Wish",
+       "id": 12328,
+       "casts": 1.0,
+       "cooldown": 180.0,
+       "effective": 180.0,
+       "at_most": 2
       }
      ],
      "explain": []
@@ -9234,7 +9235,7 @@
       "Reckless Swings: used: its casts are booked under another id (removing it changes the result)"
      ],
      "zero_talents": [
-      "Blood Craze 2: gate: tier point for Dual Wield Specialization (tier 4)",
+      "Booming Voice 2: gate: tier point for Dual Wield Specialization (tier 4)",
       "Deflection 2: gate: tier point for Anger Management (tier 3)",
       "Improved Rend 3: gate: prerequisite of Deep Wounds",
       "Improved Tactical Mastery 3: gate: prerequisite of Anger Management"
@@ -9250,7 +9251,7 @@
      "simulator_rotation": {
       "DPS": [
        979.15,
-       935.84,
+       935.69,
        "fury.apl.json"
       ]
      },

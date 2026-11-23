@@ -17,7 +17,7 @@
 | Action | Share |
 |---|---|
 | Auto Attack | 42.2% |
-| Execute | 23.9% |
+| Execute | 23.8% |
 | Bloodthirst | 15.6% |
 | Whirlwind | 12.6% |
 | Deep Wound | 5.8% |
@@ -27,7 +27,7 @@ Mapped onto the spec model's sources: `white_mh` 27%, `execute` 24%, `bloodthirs
 
 Scorer = the expected-value stats model's score of the same allocation for its raid profile (relative to a talentless character; only comparable within a spec model). Talent strings sent to the sim:
 
-- fury-dual-wield-open-raid: `32303013002-050530205122100231-2`
+- fury-dual-wield-open-raid: `32303013002-250530005122100231-2`
 - opt-fury-dw-raid-raid-dps: `05303013002-050530305022120231`
 - sim preset: Fury: `30303213002-050530045122100231`
 - sim preset: Fury Dragonkin/Giant: `30303213102-050530035122100231`

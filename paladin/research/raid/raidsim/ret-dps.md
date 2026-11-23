@@ -39,7 +39,7 @@ Scorer = the expected-value stats model's score of the same allocation for its r
 - sim preset: Holy Shock: `05025210221001--0523330110130035`
 - opt-ret-dps-raid-dps: `0502320122-051-1523330100130033`
 - ret-raid-dps: `0502321022-051-1523330100130033`
-- prot-ret-ml-raid: `05005-532001001-1523312100130034`
+- prot-ret-ml-raid: `05005-532001001-0523312100130134`
 - retribution-ml-raid: `05013-053020004-1523330100130033`
 - ret-full-buffs-raid: `05003-053020005-1523330100130033`
 
