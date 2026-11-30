@@ -23,14 +23,12 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 17708,
-        "guardianElixirId": 20007,
-        "zanzaId": 8423,
-        "foodId": 18254,
+        "foodId": 13933,
         "potId": 13444,
         "conjuredId": 12662,
-        "mhImbueId": 25122
+        "elixirIds": [13452, 13454],
+        "extraIds": [8423],
+        "mhImbueId": 20750
       },
       "builds": ["frost-winters-chill-raid", "frost-fingers-of-frost-raid", "opt-frost-raid-raid-dps", "opt-frost-raid-raid-dps-extwc", "frost-ml-raid", "frost-med-raid"],
       "rotation_note": "the official simulator's own frost rotation (2e6e77d84, trainer ranks), adopted 2026-11-20 (the independent audit's Frost decision; user: \"Go with the audits recommendations\"): with its Frost Med talents 792.6 / 792.3 DPS in a full raid against our page pick frost-ml-raid under the old rotation, 652.9 / 652.8 (+21.4%; the rotation alone on frost-ml-raid +9.7%). It builds Winter's Chill stacks with Frostbolt and Ice Lance and spends them on Cone of Cold (about 12 casts, a quarter of the damage), with Ice Barrier for Frigid Power. Cone of Cold is a 10-yard cone (12 with Arctic Reach): stand within it: the entry runs at 10 yards (the audit's decision of 2026-11-20; upstream's Frost settings stand at 28 and the simulator does not check the cone's range: upstream frost with Frost Med 795.5 at 10, 792.2 at 20, 792.7 at 28). The Arcane-Frost hybrid and the Arcane Power draft keep the old rotation in arcane-frost-raid. Before: Base rotation (2026-09-28): the simulator's `frost.apl.json` plus Arcane Missiles on a Missile Barrage proc, guarded by `auraIsKnown` so only builds with Missile Barrage cast it. The simulator's Frost rotation never casts Arcane Missiles, which cost the Arcane Power Frost draft (the one Frost build with Missile Barrage) 13% on the training dummy (484.8 -> 548.0 DPS) and 10% in the raid setting; the Fingers of Frost and Winter's Chill builds are unchanged. The rotation search also tunes on that draft (`tune_builds`)."
@@ -55,14 +53,12 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 17708,
-        "guardianElixirId": 20007,
-        "zanzaId": 8423,
-        "foodId": 18254,
-        "potId": 13444,
+        "foodId": 13933,
+        "potId": 250937,
         "conjuredId": 12662,
-        "mhImbueId": 25122
+        "elixirIds": [13452, 13454],
+        "extraIds": [8423],
+        "mhImbueId": 20750
       },
       "builds": ["arcane-frost-open-raid", "frost-arcane-power-raid"],
       "rotation_only": true,
@@ -90,14 +86,12 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 6373,
-        "guardianElixirId": 20007,
-        "zanzaId": 8423,
-        "foodId": 18254,
+        "foodId": 13933,
         "potId": 13444,
         "conjuredId": 12662,
-        "mhImbueId": 25122
+        "elixirIds": [13452, 250341, 6373, 13454],
+        "extraIds": [8423],
+        "mhImbueId": 20750
       },
       "builds": ["fire-raid", "opt-fire-raid-raid-dps", "fire-open-raid"]
     },
@@ -121,14 +115,12 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 17708,
-        "guardianElixirId": 20007,
-        "zanzaId": 8423,
-        "foodId": 18254,
+        "foodId": 13933,
         "potId": 13444,
         "conjuredId": 12662,
-        "mhImbueId": 25122
+        "elixirIds": [6373, 250341, 13452, 13454],
+        "extraIds": [8423],
+        "mhImbueId": 20750
       },
       "builds": ["arcane-blast-raid", "arcane-open-raid", "arcane-fire-raid"],
       "rotation_only": true,
@@ -153,14 +145,12 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 17708,
-        "guardianElixirId": 20007,
-        "zanzaId": 8423,
-        "foodId": 18254,
+        "foodId": 13933,
         "potId": 13444,
         "conjuredId": 12662,
-        "mhImbueId": 25122
+        "elixirIds": [6373, 13454, 13452],
+        "extraIds": [18284, 8423],
+        "mhImbueId": 20750
       },
       "builds": ["frostfire-raid", "frostfire-ml-raid", "frostfire-fingers-of-frost-raid", "frostfire-ffb-raid"],
       "rotation_only": true,
@@ -191,14 +181,12 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 9264,
-        "guardianElixirId": 20007,
-        "zanzaId": 8423,
-        "foodId": 18254,
-        "potId": 13444,
+        "foodId": 13933,
+        "potId": 250937,
         "conjuredId": 12662,
-        "mhImbueId": 20749
+        "elixirIds": [13452, 9264, 13454],
+        "extraIds": [8423],
+        "mhImbueId": 20750
       },
       "builds": ["opt-shadow-dps-raid-dps", "shadow-ml-raid"],
       "gear_note": "2026-09-27: was p1.bis.gear.json, which fills only the armor slots (no weapon, rings, trinkets, neck or back); now the simulator's complete p0.bis preset (its DEFAULT_GEAR)."
@@ -224,14 +212,12 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 9264,
-        "guardianElixirId": 20007,
-        "zanzaId": 8423,
-        "foodId": 18254,
+        "foodId": 13933,
         "potId": 13444,
         "conjuredId": 12662,
-        "mhImbueId": 20749
+        "elixirIds": [21546, 250341, 9264, 13454, 13452],
+        "extraIds": [8423],
+        "mhImbueId": 20750
       },
       "builds": ["smite-discipline-raid", "smite-open-raid"],
       "rotation_only": true,
@@ -262,16 +248,13 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 9264,
-        "guardianElixirId": 20007,
-        "zanzaId": 8423,
-        "alcoholId": 21151,
-        "foodId": 18254,
+        "foodId": 13933,
         "potId": 13444,
         "conjuredId": 12662,
-        "mhImbueId": 25122,
-        "extraMhImbueId": 13603
+        "elixirIds": [13452, 250341, 9264, 13454],
+        "extraIds": [8423],
+        "mhImbueId": 20750,
+        "mhWeaponImbueId": 13603
       },
       "builds": ["affliction-dot-raid", "opt-affliction-raid-raid-dps"]
     },
@@ -293,7 +276,16 @@
           }
         }
       },
-      "consumables": {"flaskId": 13512, "spellPowerElixirId": 13454, "schoolElixirId": 9264, "guardianElixirId": 20007, "zanzaId": 8423, "alcoholId": 21151, "foodId": 18254, "potId": 13444, "conjuredId": 12662, "mhImbueId": 25122, "extraMhImbueId": 13603},
+      "consumables": {
+        "flaskId": 13512,
+        "foodId": 13933,
+        "potId": 250937,
+        "conjuredId": 12662,
+        "elixirIds": [13452, 250341, 9264, 13454],
+        "extraIds": [8423],
+        "mhImbueId": 20750,
+        "mhWeaponImbueId": 13700
+      },
       "builds": ["affliction-wrack-raid"],
       "rotation_only": true,
       "preset_names": ["Aff (Wrack)"],
@@ -317,7 +309,16 @@
           }
         }
       },
-      "consumables": {"flaskId": 13512, "spellPowerElixirId": 13454, "schoolElixirId": 9264, "guardianElixirId": 20007, "zanzaId": 8423, "alcoholId": 21151, "foodId": 18254, "potId": 13444, "conjuredId": 12662, "mhImbueId": 25122, "extraMhImbueId": 13603},
+      "consumables": {
+        "flaskId": 13512,
+        "foodId": 13933,
+        "potId": 13444,
+        "conjuredId": 12662,
+        "elixirIds": [6373, 250341, 9264, 13454, 13452],
+        "extraIds": [8423],
+        "mhImbueId": 20750,
+        "mhWeaponImbueId": 13701
+      },
       "builds": ["destruction-succubus-raid"],
       "rotation_only": true,
       "preset_names": ["Destro"],
@@ -344,16 +345,13 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 6373,
-        "guardianElixirId": 20007,
-        "zanzaId": 8423,
-        "alcoholId": 21151,
-        "foodId": 18254,
+        "foodId": 13933,
         "potId": 13444,
         "conjuredId": 12662,
-        "mhImbueId": 25122,
-        "extraMhImbueId": 13603
+        "elixirIds": [9264, 250341, 6373, 13454, 13452],
+        "extraIds": [8423],
+        "mhImbueId": 20750,
+        "mhWeaponImbueId": 13603
       },
       "builds": ["destruction-fire-raid", "opt-fire-destro-raid-raid-dps", "shadow-bolt-hybrid-fire-open-raid"]
     },
@@ -378,16 +376,13 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 9264,
-        "guardianElixirId": 20007,
-        "zanzaId": 8423,
-        "alcoholId": 21151,
-        "foodId": 18254,
+        "foodId": 13933,
         "potId": 13444,
         "conjuredId": 12662,
-        "mhImbueId": 25122,
-        "extraMhImbueId": 13603
+        "elixirIds": [13452, 250341, 9264, 13454],
+        "extraIds": [8423],
+        "mhImbueId": 20750,
+        "mhWeaponImbueId": 13603
       },
       "builds": ["ds-ruin-raid", "opt-sb-raid-raid-dps", "destruction-ml-raid"]
     },
@@ -411,16 +406,13 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 9264,
-        "guardianElixirId": 20007,
-        "zanzaId": 8423,
-        "alcoholId": 21151,
-        "foodId": 18254,
+        "foodId": 13933,
         "potId": 13444,
         "conjuredId": 12662,
-        "mhImbueId": 25122,
-        "extraMhImbueId": 13603
+        "elixirIds": [13452, 250341, 9264, 13454],
+        "extraIds": [8423],
+        "mhImbueId": 20750,
+        "mhWeaponImbueId": 13603
       },
       "builds": ["demonology-pact-raid", "demonology-ml-raid"],
       "rotation_only": true,
@@ -447,16 +439,13 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 6373,
-        "guardianElixirId": 20007,
-        "zanzaId": 8423,
-        "alcoholId": 21151,
-        "foodId": 18254,
+        "foodId": 13933,
         "potId": 13444,
         "conjuredId": 12662,
-        "mhImbueId": 25122,
-        "extraMhImbueId": 13603
+        "elixirIds": [9264, 250341, 6373, 13454, 13452],
+        "extraIds": [8423],
+        "mhImbueId": 20750,
+        "mhWeaponImbueId": 13603
       },
       "builds": ["destruction-incinerate-raid", "destruction-incinerate-open-raid"],
       "rotation_only": true,
@@ -484,18 +473,13 @@
         }
       },
       "consumables": {
-        "flaskId": 13512,
-        "battleElixirId": 13452,
-        "spellPowerElixirId": 13454,
-        "guardianElixirId": 20007,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8412,
-        "alcoholId": 21151,
-        "dragonbreathChili": true,
-        "foodId": 20452,
-        "potId": 13444
+        "foodId": 250069,
+        "potId": 13444,
+        "conjuredId": 12662,
+        "elixirIds": [13452],
+        "extraIds": [12460, 8412]
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "builds": ["bm-mm-raid", "bm-mm-full-buffs-raid", "opt-mm-raid-raid-dps", "marksmanship-ml-raid"],
       "buffs_off": ["trueshot_aura"],
       "self_debuffs": {"hunters_mark": true},
@@ -520,18 +504,13 @@
         }
       },
       "consumables": {
-        "flaskId": 13512,
-        "battleElixirId": 13452,
-        "spellPowerElixirId": 13454,
-        "guardianElixirId": 20007,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8412,
-        "alcoholId": 21151,
-        "dragonbreathChili": true,
-        "foodId": 20452,
-        "potId": 13444
+        "foodId": 250069,
+        "potId": 13444,
+        "conjuredId": 12662,
+        "elixirIds": [13452],
+        "extraIds": [12460, 8412]
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "builds": ["mm-lone-wolf-raid", "opt-mm-lonewolf-raid-raid-dps", "marksmanship-ml-raid", "marksmanship-lone-wolf-sim-raid"],
       "buffs_off": ["trueshot_aura"],
       "self_debuffs": {"hunters_mark": true},
@@ -555,18 +534,12 @@
         }
       },
       "consumables": {
-        "flaskId": 13512,
-        "battleElixirId": 13452,
-        "spellPowerElixirId": 13454,
-        "guardianElixirId": 20007,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8412,
-        "alcoholId": 21151,
-        "dragonbreathChili": true,
-        "foodId": 20452,
-        "potId": 13444
+        "foodId": 250069,
+        "potId": 250943,
+        "elixirIds": [13452],
+        "extraIds": [12460, 8412]
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "self_debuffs": {"hunters_mark": true},
       "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches.",
       "builds": ["mm-hawk-raid", "beast-mastery-ml-raid", "beast-marks-ml-raid"],
@@ -591,20 +564,14 @@
         }
       },
       "consumables": {
-        "flaskId": 13512,
-        "battleElixirId": 13452,
-        "spellPowerElixirId": 13454,
-        "guardianElixirId": 20007,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8412,
-        "alcoholId": 21151,
-        "dragonbreathChili": true,
-        "foodId": 20452,
+        "foodId": 13932,
         "potId": 13444,
-        "mhImbueId": 22756,
-        "ohImbueId": 16138
+        "elixirIds": [13452],
+        "extraIds": [12217, 12451, 12460, 8412],
+        "mhImbueId": 12404,
+        "ohImbueId": 12404
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "self_debuffs": {"hunters_mark": true},
       "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches.",
       "builds": ["melee-survival-raid", "opt-melee-dps-raid-dps", "survival-raid", "survival-ml-parse", "beast-survival-open-raid"],
@@ -629,20 +596,16 @@
         }
       },
       "consumables": {
-        "flaskId": 13512,
-        "battleElixirId": 13452,
-        "spellPowerElixirId": 13454,
-        "guardianElixirId": 20007,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8412,
-        "alcoholId": 21151,
-        "dragonbreathChili": true,
-        "foodId": 20452,
-        "potId": 13444,
-        "mhImbueId": 22756,
-        "ohImbueId": 16138
+        "flaskId": 13511,
+        "foodId": 13932,
+        "potId": 250943,
+        "conjuredId": 12662,
+        "elixirIds": [13452],
+        "extraIds": [12217, 12451, 12460, 8412],
+        "mhImbueId": 12404,
+        "ohImbueId": 12404
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "self_debuffs": {"hunters_mark": true},
       "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches.",
       "builds": ["survival-raptor-raid", "melee-survival-raid"],
@@ -670,7 +633,6 @@
         }
       },
       "consumables": {
-        "flaskId": 13512,
         "battleElixirId": 13452,
         "strengthBuffId": 12451,
         "attackPowerBuffId": 12460,
@@ -684,6 +646,7 @@
         "extraMhImbueId": 22756,
         "extraOhImbueId": 16138
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "builds": ["combat-swords-raid", "opt-combat-swords-raid-raid-dps"],
       "not_measured": {"Murder": "+4% against Humanoid and Giant targets only (beta tooltip); the simulator's standard target is neither, so the removal run reads 0. Raid value = 30% of the bonus (assumed share of raid boss fights against those types: Zul'Gurub's trolls, several Molten Core and AQ40 bosses; not Blackwing Lair's dragonkin or Naxxramas's undead)."},
       "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches."
@@ -706,20 +669,17 @@
         }
       },
       "consumables": {
-        "flaskId": 13512,
-        "battleElixirId": 13452,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8412,
-        "dragonbreathChili": true,
-        "foodId": 13928,
+        "foodId": 13932,
+        "potId": 250943,
         "conjuredId": 7676,
-        "mhImbueId": 26891,
-        "ohImbueId": 27186,
-        "goblinSapper": true,
-        "extraMhImbueId": 22756,
-        "extraOhImbueId": 16138
+        "elixirIds": [13452],
+        "extraIds": [12217, 12451, 12460, 8412],
+        "mhWeaponImbueId": 8928,
+        "mhImbueId": 12404,
+        "ohWeaponImbueId": 8985,
+        "ohImbueId": 12404
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "builds": ["combat-daggers-raid", "opt-combat-daggers-raid-raid-dps", "combat-ml-raid", "daggers-split-open-raid"],
       "not_measured": {"Murder": "+4% against Humanoid and Giant targets only (beta tooltip); the simulator's standard target is neither, so the removal run reads 0. Raid value = 30% of the bonus (assumed share of raid boss fights against those types: Zul'Gurub's trolls, several Molten Core and AQ40 bosses; not Blackwing Lair's dragonkin or Naxxramas's undead)."},
       "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches."
@@ -741,20 +701,17 @@
         }
       },
       "consumables": {
-        "flaskId": 13512,
-        "battleElixirId": 13452,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8412,
-        "dragonbreathChili": true,
-        "foodId": 13928,
+        "foodId": 13932,
+        "potId": 250943,
         "conjuredId": 7676,
-        "mhImbueId": 26891,
-        "ohImbueId": 27186,
-        "goblinSapper": true,
-        "extraMhImbueId": 22756,
-        "extraOhImbueId": 16138
+        "elixirIds": [13452],
+        "extraIds": [12217, 12451, 12460, 8412],
+        "mhWeaponImbueId": 8928,
+        "mhImbueId": 12404,
+        "ohWeaponImbueId": 8985,
+        "ohImbueId": 12404
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches.",
       "builds": ["assassination-mutilate-raid", "assassination-seal-fate-raid", "assassination-ml-raid", "assassination-open-raid"],
       "rotation_only": true,
@@ -779,20 +736,17 @@
         }
       },
       "consumables": {
-        "flaskId": 13512,
-        "battleElixirId": 13452,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8412,
-        "dragonbreathChili": true,
-        "foodId": 13928,
+        "foodId": 13932,
+        "potId": 250943,
         "conjuredId": 7676,
-        "mhImbueId": 26891,
-        "ohImbueId": 27186,
-        "goblinSapper": true,
-        "extraMhImbueId": 22756,
-        "extraOhImbueId": 16138
+        "elixirIds": [13452],
+        "extraIds": [12217, 12451, 12460, 8412],
+        "mhWeaponImbueId": 8928,
+        "mhImbueId": 12404,
+        "ohWeaponImbueId": 8985,
+        "ohImbueId": 12404
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches.",
       "builds": ["subtlety-hemo-raid", "hybrid-assassination-subtlety-open-raid", "subtlety-ml-raid"],
       "rotation_only": true,
@@ -831,6 +785,7 @@
         "mhImbueId": 22756,
         "potId": 13442
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "builds": ["arms-2h-raid", "opt-arms-2h-raid-raid-dps", "fury-open-raid"]
     },
     "fury-dw-raid": {
@@ -853,17 +808,14 @@
       },
       "consumables": {
         "flaskId": 13510,
-        "battleElixirId": 13452,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8410,
-        "alcoholId": 21151,
-        "dragonbreathChili": true,
         "foodId": 20452,
-        "mhImbueId": 22756,
-        "ohImbueId": 16138,
-        "potId": 13442
+        "potId": 13442,
+        "elixirIds": [13452],
+        "extraIds": [12217, 12451, 12460, 8410, 21151],
+        "mhImbueId": 12643,
+        "ohImbueId": 12643
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "builds": ["fury-dw-raid", "opt-fury-dw-raid-raid-dps", "fury-dual-wield-open-raid"]
     },
     "prot-tank": {
@@ -887,16 +839,12 @@
       },
       "consumables": {
         "flaskId": 13510,
-        "battleElixirId": 13452,
-        "guardianElixirId": 3825,
-        "defenseElixirId": 13445,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8410,
-        "alcoholId": 21151,
-        "dragonbreathChili": true,
-        "foodId": 20452
+        "foodId": 250069,
+        "potId": 13442,
+        "elixirIds": [13452, 3825, 9088, 13445],
+        "extraIds": [12451, 12460, 8412, 21151]
       },
+      "consumables_note": {"flaskId": "kept: real in game, not scored by the simulator: Flask of the Titans is health, which tank value (threat and damage taken) does not score", "guardianElixirId": "kept: real in game, not scored by the simulator: Elixir of Lesser Fortitude is health, which tank value does not score", "alcoholId": "kept: real in game, not scored by the simulator: Rumsey Rum Black Label is Stamina (health), which a damage or tank number does not score", "dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "builds": ["prot-raid-tank", "opt-prot-tank-raid-tank", "protection-ml-tank"],
       "gear_note": "2026-10-22 (the port to wowsims/forever, _reference/sim-port.md): the official simulator's Pre-BiS (Defense Cap) preset; the fork's launch preset (vendored under raidsim/presets/elliotwood-b7083fa/) held six items the official database lacks (Truestrike Shoulders, Blackmist Armguards, Gauntlets of Heroism, Radiant Girdle of the Dawn, a Signet Ring of the Bronze Dragonflight, Blackhand's Breadth). 2026-09-27: was p1.bis.gear.json, which fills only the armor slots."
     },
@@ -919,17 +867,13 @@
         }
       },
       "consumables": {
-        "flaskId": 13510,
-        "battleElixirId": 13452,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8410,
-        "alcoholId": 21151,
-        "dragonbreathChili": true,
         "foodId": 20452,
-        "mhImbueId": 22756,
-        "potId": 13442
+        "potId": 13442,
+        "elixirIds": [13452],
+        "extraIds": [12217, 12451, 12460, 8410, 21151],
+        "mhImbueId": 12404
       },
+      "consumables_note": {"alcoholId": "kept: real in game, not scored by the simulator: Rumsey Rum Black Label is Stamina (health), which a damage or tank number does not score", "dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "rotation_only": true,
       "preset_names": ["Arms"],
       "builds": ["arms-battle-raid", "arms-community-parse", "arms-ml-raid"],
@@ -958,18 +902,14 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "battleElixirId": 13452,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 21546,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8410,
-        "dragonbreathChili": true,
-        "foodId": 13810,
-        "potId": 13444,
+        "foodId": 250070,
+        "potId": 250937,
         "conjuredId": 12662,
-        "mhImbueId": 22756
+        "elixirIds": [13452, 21546, 13454],
+        "extraIds": [12217, 12451, 12460, 8410],
+        "mhImbueId": 3824
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "builds": ["ret-raid-dps", "ret-full-buffs-raid", "opt-ret-dps-raid-dps", "retribution-ml-raid", "retribution-open-raid", "prot-ret-ml-raid", "retribution-unsealed-wrath-raid"],
       "self_buffs": {"greater_blessing_of_might": true},
       "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches."
@@ -995,16 +935,10 @@
       },
       "consumables": {
         "flaskId": 13510,
-        "battleElixirId": 13452,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 21546,
-        "guardianElixirId": 3825,
-        "defenseElixirId": 13445,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8410,
-        "alcoholId": 21151,
-        "foodId": 20452
+        "foodId": 13933,
+        "potId": 13444,
+        "elixirIds": [13452, 3825, 21546, 13454, 13445, 9088],
+        "extraIds": [12451, 12460, 8412, 21151]
       },
       "builds": ["prot-tank", "opt-prot-tank-raid-tank", "protection-ml-tank"]
     },
@@ -1027,18 +961,14 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "battleElixirId": 13452,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 21546,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8410,
-        "dragonbreathChili": true,
-        "foodId": 13810,
-        "potId": 13444,
+        "foodId": 250069,
+        "potId": 250937,
         "conjuredId": 12662,
-        "mhImbueId": 22756
+        "elixirIds": [13452, 21546, 13454],
+        "extraIds": [12217, 12451, 12460, 8410],
+        "mhImbueId": 3824
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "self_buffs": {"greater_blessing_of_might": true},
       "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches.",
       "builds": ["shockadin-open-raid", "shockadin-holy-shock-raid"],
@@ -1069,16 +999,12 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 6373,
-        "guardianElixirId": 20007,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8423,
-        "foodId": 18254,
+        "foodId": 13933,
         "potId": 13444,
         "conjuredId": 12662,
-        "mhImbueId": 25122
+        "elixirIds": [250343, 6373, 13454, 13452],
+        "extraIds": [8423],
+        "mhImbueId": 20750
       },
       "builds": ["elemental-raid-dps", "opt-elemental-dps-raid-dps", "elemental-raid", "elemental-ml-raid"],
       "self_buffs": {"mana_spring_totem": "TristateEffectRegular"},
@@ -1107,19 +1033,14 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "battleElixirId": 13452,
-        "spellPowerElixirId": 13454,
-        "schoolElixirId": 6373,
-        "guardianElixirId": 20007,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8410,
-        "dragonbreathChili": true,
-        "foodId": 13810,
+        "foodId": 250070,
         "potId": 13444,
-        "mhImbueId": 22756,
-        "ohImbueId": 16138
+        "conjuredId": 12662,
+        "elixirIds": [13452, 250341, 6373, 13454, 250343],
+        "extraIds": [12217, 12451, 12460, 8410],
+        "mhImbueId": 3824
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "builds": ["enhancement-raid-dps", "opt-enhancement-dps-raid-dps", "enhancement-ml-raid", "elemental-enhancement-ml-raid", "enhancement-open-raid"],
       "self_buffs": {"mana_spring_totem": "TristateEffectRegular"},
       "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches."
@@ -1187,12 +1108,11 @@
       },
       "consumables": {
         "flaskId": 13512,
-        "spellPowerElixirId": 13454,
-        "guardianElixirId": 20007,
-        "zanzaId": 8423,
-        "foodId": 18254,
-        "potId": 13444,
-        "mhImbueId": 25122
+        "foodId": 13933,
+        "potId": 250937,
+        "elixirIds": [250343, 13452, 13454],
+        "extraIds": [8423],
+        "mhImbueId": 20750
       },
       "builds": ["balance-moonkin-raid", "opt-balance-dps-raid-dps"],
       "buffs_off": ["moonkin_aura"],
@@ -1218,17 +1138,14 @@
       "raid_spec_note": "raid_spec (2026-11-20, the independent audit's decision on the options check): in a raid, assumeBleedActive (the official simulator's default): Rend and Tear's +15% on a bleeding target counts on another player's bleed (a warrior's Deep Wounds); the training dummies keep spec (no warrior there). Feral page pick in a full raid: +0.52% / +0.51%.",
       "consumables": {
         "flaskId": 13511,
-        "battleElixirId": 13452,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8412,
-        "dragonbreathChili": true,
-        "foodId": 13928,
-        "potId": 13444,
-        "conjuredId": 12662,
-        "goblinSapper": true,
-        "mhImbueId": 22756
+        "foodId": 250069,
+        "potId": 13442,
+        "conjuredId": 7676,
+        "elixirIds": [13452],
+        "extraIds": [12217, 12451, 12460, 8412],
+        "mhImbueId": 12643
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "builds": ["feral-cat-dps", "opt-feral-cat-dps-raid-dps", "feral-combat-shifting-power-raid", "feral-combat-open-raid"],
       "buffs_off": ["leader_of_the_pack"],
       "gear_note": "2026-09-27: was p0.bis.gear.json, which fills only the armor slots (no weapon, rings, trinkets, neck or back); now the simulator's complete launch preset (its DEFAULT_GEAR p0.bis is the incomplete one).",
@@ -1259,16 +1176,12 @@
       "raid_spec_note": "raid_spec (2026-11-20, the independent audit's decision on the options check): in a raid, assumeBleedActive (the official simulator's default): Rend and Tear's +15% on a bleeding target counts on another player's bleed (a warrior's Deep Wounds); the training dummies keep spec (no warrior there). Feral page pick in a full raid: +0.52% / +0.51%.",
       "consumables": {
         "flaskId": 13510,
-        "battleElixirId": 13452,
-        "guardianElixirId": 3825,
-        "defenseElixirId": 13445,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8410,
-        "alcoholId": 21151,
-        "dragonbreathChili": true,
-        "foodId": 20452
+        "foodId": 20452,
+        "potId": 13442,
+        "elixirIds": [13452, 3825, 9088, 13445],
+        "extraIds": [12451, 12460, 8410, 21151]
       },
+      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "builds": ["feral-bear-tank", "opt-feral-bear-tank-raid-tank", "feral-combat-ml-tank", "feral-combat-bear-preset-tank"],
       "buffs_off": ["leader_of_the_pack"],
       "rotation_note": "2026-11-20 night: base switched to the official simulator's own bear rotation (bear_upstream_switch_1120.py, the audit's D12): our tuned raid rotation had cast Maul's swing-damage spell (9881 tag 1) since 2026-10-27, about seven times the threat; with the queue spell it trails the simulator's rotation in every arm. Earlier notes describe the rotation it replaces."

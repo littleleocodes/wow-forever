@@ -1,0 +1,1181 @@
+{
+ "_readme": "Outside-list item swaps the list makers missed and (o) adopted (deep-runs/outside_swaps_1127.py): candidates a make should race (between lanes: gear_tiers.make does not read this file yet).",
+ "swaps": [
+  {
+   "class": "druid",
+   "spec": "Feral Combat",
+   "list": "True Pre-BiS",
+   "slot": "6",
+   "item": 271948,
+   "name": "Theramore Gloves",
+   "gain": [
+    0.00331,
+    0.00322
+   ],
+   "sites": [
+    "wowhead"
+   ],
+   "lists": [
+    "wowhead druid-feral-bis-gear-dps True BiS",
+    "wowhead druid-feral-bis-gear-dps ranked candidates per slot",
+    "wowhead druid-feral-bis-gear-dps planner: True BiS"
+   ],
+   "date": "2026-11-27",
+   "why_missed": {
+    "value_by_weights": 26.776,
+    "shown_value_by_weights": 23.894,
+    "set_bonus": {
+     "before": {
+      "Feralheart Raiment": 4
+     },
+     "after": {
+      "Feralheart Raiment": 4
+     }
+    }
+   }
+  },
+  {
+   "class": "druid",
+   "spec": "Feral Combat",
+   "list": "True BiS",
+   "slot": "6",
+   "item": 271948,
+   "name": "Theramore Gloves",
+   "gain": [
+    0.00331,
+    0.00322
+   ],
+   "sites": [
+    "wowhead"
+   ],
+   "lists": [
+    "wowhead druid-feral-bis-gear-dps True BiS",
+    "wowhead druid-feral-bis-gear-dps ranked candidates per slot",
+    "wowhead druid-feral-bis-gear-dps planner: True BiS"
+   ],
+   "date": "2026-11-27",
+   "why_missed": {
+    "value_by_weights": 26.911,
+    "shown_value_by_weights": 23.904,
+    "set_bonus": {
+     "before": {
+      "Feralheart Raiment": 4
+     },
+     "after": {
+      "Feralheart Raiment": 4
+     }
+    }
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Marksmanship",
+   "list": "Easy Pre-BiS",
+   "slot": "14",
+   "item": 279910,
+   "name": "Beastslayer's Trident",
+   "gain": [
+    0.00591,
+    0.0057
+   ],
+   "sites": [
+    "wowhead"
+   ],
+   "lists": [
+    "wowhead hunter-marksmanship-bis-gear planner: Max Mana/'Budget' BiS"
+   ],
+   "date": "2026-11-27",
+   "why_missed": {
+    "value_by_weights": 36.207,
+    "shown_value_by_weights": 12.343,
+    "set_bonus": {
+     "before": {},
+     "after": {}
+    }
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Marksmanship",
+   "list": "Easy Pre-BiS",
+   "slot": "4",
+   "item": 18530,
+   "name": "Ogre Forged Hauberk",
+   "gain": [
+    0.00352,
+    0.00396
+   ],
+   "sites": [
+    "wowtbc"
+   ],
+   "lists": [
+    "wowtbc marksmanship-hunter realistic"
+   ],
+   "date": "2026-11-27",
+   "why_missed": {
+    "value_by_weights": 31.748,
+    "shown_value_by_weights": 31.542,
+    "set_bonus": {
+     "before": {},
+     "after": {}
+    }
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "True Pre-BiS",
+   "slot": "9",
+   "item": 226881,
+   "name": "Beastmaster's Treads",
+   "gain": [
+    0.00245,
+    0.00206
+   ],
+   "sites": [
+    "wowtbc"
+   ],
+   "lists": [
+    "wowtbc survival-hunter default",
+    "wowtbc survival-melee-hunter default"
+   ],
+   "date": "2026-11-27",
+   "why_missed": {
+    "value_by_weights": 16.023,
+    "shown_value_by_weights": 17.36,
+    "set_bonus": {
+     "before": {},
+     "after": {}
+    }
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "True BiS",
+   "slot": "9",
+   "item": 226881,
+   "name": "Beastmaster's Treads",
+   "gain": [
+    0.00245,
+    0.00206
+   ],
+   "sites": [
+    "wowtbc"
+   ],
+   "lists": [
+    "wowtbc survival-hunter default",
+    "wowtbc survival-melee-hunter default"
+   ],
+   "date": "2026-11-27",
+   "why_missed": {
+    "value_by_weights": 15.912,
+    "shown_value_by_weights": 16.734,
+    "set_bonus": {
+     "before": {},
+     "after": {}
+    }
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "True Pre-BiS",
+   "slot": "5",
+   "item": 12936,
+   "name": "Battleborn Armbraces",
+   "gain": [
+    0.00401,
+    0.00468
+   ],
+   "sites": [
+    "wowtbc"
+   ],
+   "lists": [
+    "wowtbc shockadin-paladin realistic"
+   ],
+   "date": "2026-11-27",
+   "why_missed": {
+    "value_by_weights": 5.981,
+    "shown_value_by_weights": 11.077,
+    "set_bonus": {
+     "before": {
+      "Soulforge Armor": 2
+     },
+     "after": {
+      "Soulforge Armor": 2
+     }
+    }
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "True Pre-BiS",
+   "slot": "11",
+   "item": 272406,
+   "name": "Channeler's Ring",
+   "gain": [
+    0.00396,
+    0.00353
+   ],
+   "sites": [
+    "wowtbc"
+   ],
+   "lists": [
+    "wowtbc shockadin-paladin default",
+    "wowtbc shockadin-paladin realistic"
+   ],
+   "date": "2026-11-27",
+   "why_missed": {
+    "value_by_weights": 6.623,
+    "shown_value_by_weights": 11.643,
+    "set_bonus": {
+     "before": {
+      "Soulforge Armor": 2
+     },
+     "after": {
+      "Soulforge Armor": 2
+     }
+    }
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "True BiS",
+   "slot": "all",
+   "item": null,
+   "name": "the True Pre-BiS set",
+   "gain": [
+    0.00798,
+    0.00823
+   ],
+   "sites": [
+    "ours"
+   ],
+   "lists": [],
+   "date": "2026-11-27",
+   "why_missed": {}
+  },
+  {
+   "class": "warrior",
+   "spec": "Arms",
+   "list": "True Pre-BiS",
+   "slot": "9",
+   "item": 226857,
+   "name": "Battleboots of Heroism",
+   "gain": [
+    0.01192,
+    0.01153
+   ],
+   "sites": [
+    "wowtbc"
+   ],
+   "lists": [
+    "wowtbc arms-warrior default"
+   ],
+   "date": "2026-11-27",
+   "why_missed": {
+    "value_by_weights": 10.88,
+    "shown_value_by_weights": 14.181,
+    "set_bonus": {
+     "before": {},
+     "after": {}
+    }
+   }
+  },
+  {
+   "class": "warrior",
+   "spec": "Arms",
+   "list": "True Pre-BiS",
+   "slot": "16",
+   "item": 19107,
+   "name": "Bloodseeker",
+   "gain": [
+    0.00269,
+    0.00258
+   ],
+   "sites": [
+    "wowhead",
+    "wowtbc"
+   ],
+   "lists": [
+    "wowhead warrior-arms-bis-gear ranked candidates per slot",
+    "wowhead warrior-arms-bis-gear planner: Best In Slot Gear for Arms Warrior DPS in Phase 1 WoW: Forever",
+    "wowtbc arms-warrior default",
+    "wowtbc arms-warrior realistic"
+   ],
+   "date": "2026-11-27",
+   "why_missed": {
+    "value_by_weights": 7.268,
+    "shown_value_by_weights": 5.441,
+    "set_bonus": {
+     "before": {},
+     "after": {}
+    }
+   }
+  },
+  {
+   "class": "warrior",
+   "spec": "Arms",
+   "list": "True BiS",
+   "slot": "7",
+   "item": 19044,
+   "name": "Might of the Timbermaw",
+   "gain": [
+    0.00723,
+    0.00739
+   ],
+   "sites": [
+    "wowtbc"
+   ],
+   "lists": [
+    "wowtbc arms-warrior realistic"
+   ],
+   "date": "2026-11-27",
+   "why_missed": {
+    "value_by_weights": 17.014,
+    "shown_value_by_weights": 11.281,
+    "set_bonus": {
+     "before": {},
+     "after": {}
+    }
+   }
+  },
+  {
+   "class": "warrior",
+   "spec": "Fury",
+   "list": "True Pre-BiS",
+   "slot": "16",
+   "item": 12651,
+   "name": "Blackcrow",
+   "gain": [
+    0.00321,
+    0.00337
+   ],
+   "sites": [
+    "wowhead"
+   ],
+   "lists": [
+    "wowhead warrior-fury-bis-gear planner: Best In Slot Gear for Fury Warrior DPS in Phase 1 WoW: Forever"
+   ],
+   "date": "2026-11-27",
+   "why_missed": {
+    "value_by_weights": 14.584,
+    "shown_value_by_weights": 6.756,
+    "set_bonus": {
+     "before": {},
+     "after": {}
+    }
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Beast Mastery",
+   "list": "Easy Pre-BiS",
+   "slot": 5,
+   "item": "18375",
+   "name": "Bracers of the Eclipse",
+   "gain": [
+    0.00427,
+    0.00472
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 1,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "behind by weights"
+    ],
+    "make_winner": "known: wowtbc beast-mastery-hunter realistic",
+    "value_by_weights": 11.175,
+    "shown_value_by_weights": 12.686
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Beast Mastery",
+   "list": "Easy Pre-BiS",
+   "slot": 8,
+   "item": "17754",
+   "name": "Infernal Trickster Leggings",
+   "gain": [
+    0.00226,
+    0.00214
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 5,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "behind by weights"
+    ],
+    "make_winner": "known: wowtbc beast-mastery-hunter realistic",
+    "value_by_weights": 14.801,
+    "shown_value_by_weights": 20.209
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "True BiS",
+   "slot": 5,
+   "item": "18296",
+   "name": "Marksman Bands",
+   "gain": [
+    0.0036,
+    0.00353
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 18,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set",
+     "behind by weights"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 7.836,
+    "shown_value_by_weights": 12.225
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "True BiS",
+   "slot": 6,
+   "item": "273901",
+   "name": "Wildstalker's Gauntlets",
+   "gain": [
+    0.00377,
+    0.00285
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 3,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 18.99,
+    "shown_value_by_weights": 11.68
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "Easy Pre-BiS",
+   "slot": 14,
+   "item": "279910",
+   "name": "Beastslayer's Trident",
+   "gain": [
+    0.01233,
+    0.01221
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 1,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 49.846,
+    "shown_value_by_weights": 39.205
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "Easy Pre-BiS",
+   "slot": 16,
+   "item": "12653",
+   "name": "Riphook",
+   "gain": [
+    0.00227,
+    0.0023
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 7,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 63.946,
+    "shown_value_by_weights": 55.887
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "True BiS",
+   "slot": 9,
+   "item": "273911",
+   "name": "Justice Greaves",
+   "gain": [
+    0.00615,
+    0.00628
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 1,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 16.26,
+    "shown_value_by_weights": 11.143
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "True BiS",
+   "slot": 1,
+   "item": "18404",
+   "name": "Onyxia Tooth Pendant",
+   "gain": [
+    0.00256,
+    0.00262
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 6,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 7.936,
+    "shown_value_by_weights": 5.253
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "Easy Pre-BiS",
+   "slot": 9,
+   "item": "22240",
+   "name": "Greaves of Withering Despair",
+   "gain": [
+    0.00398,
+    0.00426
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 11,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set",
+     "behind by weights"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 6.234,
+    "shown_value_by_weights": 10.227
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "Easy Pre-BiS",
+   "slot": 7,
+   "item": "11662",
+   "name": "Ban'thok Sash",
+   "gain": [
+    0.00284,
+    0.00263
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 45,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set",
+     "behind by weights"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 6.635,
+    "shown_value_by_weights": 12.311
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "list": "True Pre-BiS",
+   "slot": 16,
+   "item": "23203",
+   "name": "Libram of Fervor",
+   "gain": [
+    0.01038,
+    0.01038
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 4,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "before the lane, repaired",
+    "value_by_weights": 0,
+    "shown_value_by_weights": 0
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "list": "True Pre-BiS",
+   "slot": 5,
+   "item": "19578",
+   "name": "Berserker Bracers",
+   "gain": [
+    0.00561,
+    0.00554
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 1,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "before the lane, repaired",
+    "value_by_weights": 9.58,
+    "shown_value_by_weights": 4.988
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "list": "True Pre-BiS",
+   "slot": 3,
+   "item": "13340",
+   "name": "Cape of the Black Baron",
+   "gain": [
+    0.00201,
+    0.00228
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 1,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "before the lane, repaired",
+    "value_by_weights": 7.113,
+    "shown_value_by_weights": 5.727
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "list": "True BiS",
+   "slot": "all",
+   "item": "the True Pre-BiS set",
+   "name": "the True Pre-BiS set",
+   "gain": [
+    0.01746,
+    0.01759
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": null,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": null,
+    "shown_value_by_weights": null
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "list": "Easy Pre-BiS",
+   "slot": 11,
+   "item": "18500",
+   "name": "Tarnished Elven Ring",
+   "gain": [
+    0.00712,
+    0.00469,
+    0.00577
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 54,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set",
+     "behind by weights"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 2.605,
+    "shown_value_by_weights": 8.49
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "Easy Pre-BiS",
+   "slot": 6,
+   "item": "280028",
+   "name": "Heartflame Gauntlets",
+   "gain": [
+    0.00319,
+    0.00338
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 1,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 15.304,
+    "shown_value_by_weights": 7.726
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "Easy Pre-BiS",
+   "slot": 9,
+   "item": "260185",
+   "name": "Hippogryph Hide Boots",
+   "gain": [
+    0.00741,
+    0.00716
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 1,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 10.842,
+    "shown_value_by_weights": 5.106
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Assassination",
+   "list": "True Pre-BiS",
+   "slot": 16,
+   "item": "18323",
+   "name": "Satyr's Bow",
+   "gain": [
+    0.00371,
+    0.00317
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 1,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 8.981,
+    "shown_value_by_weights": 5.125
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Assassination",
+   "list": "True BiS",
+   "slot": 1,
+   "item": "18404",
+   "name": "Onyxia Tooth Pendant",
+   "gain": [
+    0.00377,
+    0.00334
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 1,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "the prebis set (as made)",
+    "value_by_weights": 14.407,
+    "shown_value_by_weights": 12.552
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Assassination",
+   "list": "True BiS",
+   "slot": 16,
+   "item": "18323",
+   "name": "Satyr's Bow",
+   "gain": [
+    0.0022,
+    0.00239
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 2,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "the prebis set (as made)",
+    "value_by_weights": 6.008,
+    "shown_value_by_weights": 5.473
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "list": "True BiS",
+   "slot": 1,
+   "item": "18404",
+   "name": "Onyxia Tooth Pendant",
+   "gain": [
+    0.00205,
+    0.00274
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 1,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 14.332,
+    "shown_value_by_weights": 12.394
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Subtlety",
+   "list": "Easy Pre-BiS",
+   "slot": 10,
+   "item": "18500",
+   "name": "Tarnished Elven Ring",
+   "gain": [
+    0.00343,
+    0.00317
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 1,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set",
+     "behind by weights"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 9.693,
+    "shown_value_by_weights": 9.929
+   }
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "True Pre-BiS",
+   "slot": 16,
+   "item": "22395",
+   "name": "Totem of Rage",
+   "gain": [
+    0.00218,
+    0.00218
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 2,
+   "date": "2026-11-27",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 0,
+    "shown_value_by_weights": 0
+   }
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "list": "True Pre-BiS",
+   "slot": 1,
+   "item": "15411",
+   "name": "Mark of Fordring",
+   "gain": [
+    0.00311,
+    0.00379
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 5,
+   "date": "2026-11-28",
+   "why_missed": {
+    "cause": [
+     "carried-over set",
+     "behind by weights"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 9.987,
+    "shown_value_by_weights": 15.56
+   }
+  },
+  {
+   "class": "warrior",
+   "spec": "Arms",
+   "list": "Easy Pre-BiS",
+   "slot": 16,
+   "item": "18323",
+   "name": "Satyr's Bow",
+   "gain": [
+    0.00918,
+    0.0082
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 37,
+   "date": "2026-11-28",
+   "why_missed": {
+    "cause": [
+     "behind by weights"
+    ],
+    "make_winner": "all-slots, mean weights",
+    "value_by_weights": 0.987,
+    "shown_value_by_weights": 7.208
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "tank",
+   "list": "True Pre-BiS",
+   "slot": 4,
+   "item": "10845",
+   "name": "Warrior's Embrace",
+   "gain": [
+    0.00622,
+    0.00673
+   ],
+   "source": "the one-slot pool pass (o2), tank value",
+   "rank_by_weights": 4,
+   "date": "2026-11-28",
+   "why_missed": {
+    "cause": [
+     "carried-over set",
+     "behind by weights"
+    ],
+    "make_winner": "before the lane, repaired"
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "tank",
+   "list": "True Pre-BiS",
+   "slot": 2,
+   "item": "20058",
+   "name": "Highlander's Lamellar Spaulders",
+   "gain": [
+    0.00978,
+    0.00897
+   ],
+   "source": "the one-slot pool pass (o2), tank value",
+   "rank_by_weights": 3,
+   "date": "2026-11-28",
+   "why_missed": {
+    "cause": [
+     "carried-over set",
+     "behind by weights"
+    ],
+    "make_winner": "before the lane, repaired"
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "tank",
+   "list": "True BiS",
+   "slot": 4,
+   "item": "10845",
+   "name": "Warrior's Embrace",
+   "gain": [
+    0.00622,
+    0.00673
+   ],
+   "source": "the one-slot pool pass (o2), tank value",
+   "rank_by_weights": 2,
+   "date": "2026-11-28",
+   "why_missed": {
+    "cause": [
+     "carried-over set",
+     "behind by weights"
+    ],
+    "make_winner": "before the lane, repaired (as made)"
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "tank",
+   "list": "True BiS",
+   "slot": 2,
+   "item": "20058",
+   "name": "Highlander's Lamellar Spaulders",
+   "gain": [
+    0.00978,
+    0.00897
+   ],
+   "source": "the one-slot pool pass (o2), tank value",
+   "rank_by_weights": 3,
+   "date": "2026-11-28",
+   "why_missed": {
+    "cause": [
+     "carried-over set",
+     "behind by weights"
+    ],
+    "make_winner": "before the lane, repaired (as made)"
+   }
+  },
+  {
+   "class": "druid",
+   "spec": "tank",
+   "list": "True Pre-BiS",
+   "slot": 16,
+   "item": "23198",
+   "name": "Idol of Brutality",
+   "gain": [
+    0.00774,
+    0.00886
+   ],
+   "source": "the one-slot pool pass (o2), tank value",
+   "rank_by_weights": 3,
+   "date": "2026-11-28",
+   "why_missed": {
+    "cause": [
+     "other"
+    ],
+    "make_winner": "all-slots, mean weights"
+   }
+  },
+  {
+   "class": "druid",
+   "spec": "tank",
+   "list": "True BiS",
+   "slot": 16,
+   "item": "23198",
+   "name": "Idol of Brutality",
+   "gain": [
+    0.00774,
+    0.00886
+   ],
+   "source": "the one-slot pool pass (o2), tank value",
+   "rank_by_weights": 3,
+   "date": "2026-11-28",
+   "why_missed": {
+    "cause": [
+     "other"
+    ],
+    "make_winner": "all-slots, mean weights"
+   }
+  },
+  {
+   "class": "druid",
+   "spec": "tank",
+   "list": "Easy Pre-BiS",
+   "slot": 16,
+   "item": "23198",
+   "name": "Idol of Brutality",
+   "gain": [
+    0.00941,
+    0.00875
+   ],
+   "source": "the one-slot pool pass (o2), tank value",
+   "rank_by_weights": 1,
+   "date": "2026-11-28",
+   "why_missed": {
+    "cause": [
+     "other"
+    ],
+    "make_winner": "all-slots"
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "tank",
+   "list": "True BiS",
+   "slot": 6,
+   "item": 279264,
+   "name": "Heavy Thorium Gauntlets",
+   "gain": [
+    0.00476,
+    0.00492,
+    0.00468
+   ],
+   "source": "the one-slot pool pass (o2), tank value, third seed",
+   "date": "2026-11-28"
+  },
+  {
+   "class": "druid",
+   "spec": "tank",
+   "list": "True BiS",
+   "slot": 8,
+   "item": 273896,
+   "name": "Grovekeeper Leggings",
+   "gain": [
+    0.0061,
+    0.00496,
+    0.00493
+   ],
+   "source": "the one-slot pool pass (o2), tank value, third seed",
+   "date": "2026-11-28"
+  },
+  {
+   "class": "druid",
+   "spec": "Feral Combat",
+   "list": "Easy Pre-BiS",
+   "set": "Shadowcraft Armor",
+   "pieces": [
+    {
+     "slot": 8,
+     "item": 16709,
+     "name": "Shadowcraft Pants"
+    },
+    {
+     "slot": 6,
+     "item": 16712,
+     "name": "Shadowcraft Gloves"
+    }
+   ],
+   "gain": [
+    0.00384,
+    0.00397
+   ],
+   "source": "the set-step pass (o3)",
+   "date": "2026-11-28"
+  },
+  {
+   "class": "warrior",
+   "spec": "Arms",
+   "list": "True BiS",
+   "slot": 16,
+   "item": 19107,
+   "name": "Bloodseeker",
+   "gain": [
+    0.0022,
+    0.0021
+   ],
+   "source": "the timing pass (C.2), 180 +-15 s",
+   "date": "2026-11-29",
+   "why_missed": {
+    "cause": [
+     "under the bar at the fixed length"
+    ],
+    "fixed_180_screen": 0.00194
+   }
+  }
+ ]
+}

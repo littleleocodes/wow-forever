@@ -43,6 +43,7 @@ MB = _load("ml_builds_links", HERE / "ml_builds.py")
 import paths  # noqa: E402
 import spec_modes as SM  # noqa: E402
 OUT = HERE / "gear-links.json"
+TIES = HERE / "enchant-ties.json"   # (2026-11-24, the audit session's ruling) enchant ties the records cannot say yet, hand-kept
 SITE = "https://wowsims.com/forever"   # the official simulator's web UI (vite base /forever/); the fork's elliotwood.github.io/Forever/forever until 2026-10-18
 WOWHEAD = "https://www.wowhead.com/forever"
 KEYS = ("dungeon-raid", "prebis-raid", "bis-raid", "prebis-dummy", "bis-dummy")   # (dungeon-raid: raidsim/dungeon_tier.py, 2026-11-18)
@@ -88,6 +89,28 @@ MC_QUEST = {"Rhok'delar, Longbow of the Ancient Keepers", "Lok'delar, Stave of t
 ONY_QUEST = {"Dragonslayer's Signet", "Onyxia Tooth Pendant", "Onyxia Blood Talisman"}
 
 
+
+STAT_ORDER = None
+
+
+def enchant_stat_text(e):
+    """"+8 Strength", "+1% melee and ranged haste": an enchant's stats and haste pseudo-stats in words (the proto Stat order of the
+    simulator's common.proto; read once)."""
+    global STAT_ORDER
+    if STAT_ORDER is None:
+        import setup as S_
+        proto = (pathlib.Path.home() / ".wow-forever-tools" / S_.GAMES["forever"]["dir"] / "proto" / "common.proto").read_text(encoding="utf-8")
+        blk = proto[proto.index("enum Stat {"):]
+        blk = blk[:blk.index("}")]
+        STAT_ORDER = {int(n): re.sub(r"(?<!^)([A-Z])", r" \1", w[4:]) for w, n in re.findall(r"(Stat\w+)\s*=\s*(\d+);", blk)}
+    parts = [f"+{x:g} {STAT_ORDER.get(i, f'stat {i}')}" for i, x in enumerate(e.get("stats") or []) if x]
+    ps = e.get("pseudoStats") or []
+    hs = {20: "melee", 21: "ranged", 22: "spell"}
+    kinds = [hs[k] for k in (20, 21, 22) if k < len(ps) and ps[k]]
+    if kinds:
+        parts.append(f"+{ps[[k for k in (20, 21, 22) if k < len(ps) and ps[k]][0]]:g}% {' and '.join(kinds)} haste")
+    return ", ".join(parts)
+
 class DB:
     """The simulator's item database (assets/database/db.json): items, enchants, zones and bosses."""
 
@@ -96,10 +119,12 @@ class DB:
         self.items = {i["id"]: i for i in d["items"]}
         self.enchants = {}   # effect id -> every enchant with it (one effect serves a bracer and a glove enchant, a 1H and a 2H one)
         self.spell_names = {}   # spell id -> the enchant names that carry it (13823 is Bracer, Gloves and Boots Greater Agility)
+        self.name_ids = {}   # enchant name -> the effect ids that carry it (2026-11-29: 1506 and 1508 are both "Lesser Arcane Amalgamation")
         for e in d["enchants"]:
             self.enchants.setdefault(e.get("effectId"), []).append(e)
             if e.get("spellId"):
                 self.spell_names.setdefault(e["spellId"], set()).add(e.get("name"))
+            self.name_ids.setdefault(e.get("name"), set()).add(e.get("effectId"))
         self.zones = {z["id"]: z["name"] for z in d.get("zones", [])}
         self.npcs = {n["id"]: n for n in d.get("npcs", [])}
         self.prof = professions(repo)
@@ -195,7 +220,12 @@ class DB:
             url = f"{WOWHEAD}/spell={e['spellId']}"
         else:
             url = f"{WOWHEAD}/item={e['itemId']}" if e.get("itemId") else None
-        out = {"name": e.get("name", f"enchant {effect_id}"), "url": url, "effect": effect_id}   # (effect: page_lint's gear row)
+        name = e.get("name", f"enchant {effect_id}")
+        if len(self.name_ids.get(e.get("name"), ())) > 1:
+            # (the audit session, 2026-11-29) an enchant line must be unambiguous wherever it is printed: a name more than one effect
+            # carries gets its stats ("Lesser Arcane Amalgamation (+8 Strength)"); every table and tie cell takes the name from here
+            name = f"{name} ({enchant_stat_text(e) or f'effect {effect_id}'})"
+        out = {"name": name, "url": url, "effect": effect_id}   # (effect: page_lint's gear row)
         needs = self.enchant_needs(e)
         if needs:
             out["needs"] = needs
@@ -305,6 +335,17 @@ def hard_why(it, kinds, marks):
         return f"needs {marks['profession']}"
     if ks & {"new_raid", "onyxia"} and not ks - {"new_raid", "onyxia", "molten_core", "later_raid"}:
         return f"a raid reward, from {RAIDS_OPEN}"
+    if ks == {"no_live_source"}:   # (2026-11-25, ruling 1)
+        return "not yet seen on the live game (no source on Wowhead)"
+    if "rep_unattainable" in ks and not ks - {"rep_unattainable", "new_raid", "onyxia", "molten_core", "later_raid"}:
+        # (2026-11-24, the audit session's ruling) a standing the live game does not reach yet: shown like a raid item, never a plain row
+        for s in (it or {}).get("sources") or []:
+            if "rep" in s:
+                import gear_lists as GLm
+                m = GLm.rep_capped(s["rep"].get("repFactionId"), (s["rep"].get("repLevel") or 1) - 1)
+                if m:
+                    return m
+        return "needs a reputation standing not obtainable yet (expected with the raids of 2026-12-09, not confirmed)"
     return None
 
 
@@ -375,20 +416,45 @@ def list_sets(r, db, skipped):
                           "sets_on": hit.get("sets") or sc.get("active") or [], "unsimulated": sc.get("unsimulated") or [],
                           "currency_cost": g.get("currency_cost"), "faction_alternatives": g.get("faction_alternatives") or [],
                           "pvp_alternatives": g.get("pvp_alternatives") or [], "budget": g.get("budget"),
-                          "close_call": bool((g.get("confirm_margin") or {}).get("close_call")), "chosen_source": g.get("chosen_source"),
+                          "close_call": bool((g.get("confirm_margin") or {}).get("close_call") or (g.get("miss_check") or {}).get("close_call")), "chosen_source": g.get("chosen_source"),
                           **({"dps": round(sum(dps) / len(dps), 1), "dps_seeds": len(dps)} if dps else {})}
     # (2026-11-23b) the "if you have the rank" variant of each True list: the slots it changes, both sides' items, the DPS it adds
     rv = (r.get("lists") or {}).get("rank_variant") or {}
     for t in ("prebis", "bis"):
         v = rv.get(t) or {}
         if t in out and v.get("slots"):
-            out[t]["rank_variant"] = {"gain": v.get("gain"), "fights": v.get("fights"), "slots": [
+            out[t]["rank_variant"] = {"gain": v.get("gain"), "fights": v.get("fights"), "dps": v.get("dps"), "slots": [
                 {"slot": MB.SLOTS[x["slot"]] if x["slot"] < len(MB.SLOTS) else "?", "name": x.get("name"), "url": f"{WOWHEAD}/item={x['item']}",
                  **({"main_name": x.get("main_name"), "main_url": f"{WOWHEAD}/item={x['main_item']}"} if x.get("main_item") else {}),
                  **({"faction": x["faction"].get("faction"), "twin_for": x["faction"].get("for"), "twin_name": x["faction"].get("alternative_name"),
                      "twin_url": f"{WOWHEAD}/item={x['faction']['alternative']}"} if (x.get("faction") or {}).get("alternative") else {})}
                 for x in v["slots"]]}
     return out
+
+
+def enchant_ties(entry, db, cls, spec):
+    """(2026-11-24, the audit session's ruling on the enchant ties) Mark each tie of enchant-ties.json on every set of its list family
+    (the page's table and the list's main, no-PvP and side sets) whose slot holds the tie's item with its shown enchant: row["enchant"]
+    ["tie"] = the other enchant (named for the item's slot), the races' numbers and fights, which one led (the sum over the seeds) and
+    the file's clause. Returns the number of rows marked. The page prints only what this holds."""
+    if not TIES.exists():
+        return 0
+    n = 0
+    for t in json.load(open(TIES, encoding="utf-8")).get("ties") or []:
+        if (t["class"], t["spec"]) != (cls, spec):
+            continue
+        sets = [entry["gear"].get(t["list"]) or []] + [v["rows"] for k, v in (entry.get("lists") or {}).items()
+                                                       if k == t["list"] or k.startswith(t["list"] + "-")]
+        lead = {x: sum((t["dps"][sd] or {}).get(str(t[x])) or 0 for sd in t["dps"]) for x in ("shown", "other")}
+        for rows in sets:
+            for row in rows:
+                e = row.get("enchant")
+                if row.get("index") == t["slot"] and row.get("id") == t["item"] and e and e.get("effect") == t["shown"]:
+                    o = db.enchant(t["other"], db.items.get(t["item"], {}))
+                    e["tie"] = {"name": o["name"], "url": o.get("url"), "effect": t["other"], "fights": t["fights"], "dps": t["dps"],
+                                "other_leads": lead["other"] > lead["shown"], **({"clause": t["clause"]} if t.get("clause") else {})}
+                    n += 1
+    return n
 
 
 def sim_links(r, repo, apiv):
@@ -512,7 +578,9 @@ def main():
                       "sim": sim_links(r, repo, apiv), "lists": list_sets(r, db, skipped)}
         if r.get("_prev"):
             specs[key]["prev"] = r.get("date")
-        print(f"{key}: {sum(len(v) for v in gear.values())} items, {len(specs[key]['sim'])} simulator links", flush=True)
+        nt = enchant_ties(specs[key], db, r["class"], r["spec"])
+        print(f"{key}: {sum(len(v) for v in gear.values())} items, {len(specs[key]['sim'])} simulator links"
+              + (f", {nt} enchant ties marked" if nt else ""), flush=True)
     for key, v in support_sets(a.classes or None, db, repo, apiv).items():
         specs[key] = v
         print(f"{key}: {sum(len(x) for x in v['gear'].values())} items, {len(v['sim'])} simulator links", flush=True)

@@ -506,6 +506,30 @@ def num(r, k):
     return f"{w['dps']:.0f}" if w else "-"
 
 
+def checking(r, tier):
+    """(2026-11-23 night, the audit session) every tier row is the page's pick; where pick_tiers' one race read another build 0.5% or
+    more above it in the tier's set, the gap (percent) for a "being checked" line under the table, else None."""
+    a_ = (((r.get("pick_tiers") or {}).get("alt") or {}).get(f"{tier}-raid") or {})
+    p_, w_ = a_.get("pick_dps"), a_.get("search_winner_dps")
+    return round(100 * (w_ / p_ - 1), 1) if p_ and w_ and w_ > p_ * 1.005 else None
+
+
+# (2026-11-23 night, the audit session's rulings on checks e and f: the two-seed races in the True list sets) the line a judged case
+# carries instead of "being checked"; a case whose numbers change (a new pick_tiers race) is judged again
+TIER_NOTES = {
+    ("paladin", "Retribution", "bis"): "17/3/31 read 0.61% and 0.48% higher in this set on two seeds, not 0.5% on both; the pick stays.",
+    ("mage", "Frost", "bis"): "17/2/32 read 0.6% / 0.7% higher in this set on two seeds; in True Pre-BiS 0.4% / 0.4% and in standard gear "
+                              "0.4% / 0.5%. The pick is decided in standard gear, where it is not 0.5% on both seeds.",
+}
+
+
+def checking_lines(rs_, tier):
+    return [f"{SM.spec_name(r['class'], r['spec'])} {r['class'].title()}: "
+            + (TIER_NOTES.get((r["class"], r["spec"], tier))
+               or f"another build read about {checking(r, tier):.1f}% higher in this set on one race; being checked.")
+            for r in rs_ if checking(r, tier) is not None]
+
+
 def tier_rows(rs_, tier):
     """Records with a full-raid winner in the tier, best first; a hybrid whose winner is not a split (not_split) is left out: its row
     would show another spec's build under the hybrid's name."""
@@ -530,6 +554,9 @@ def table(rs_, tier, src):
         o.append(f"| {i} | {nm} | {d:.0f} | {'best' if i == 1 else f'{d / best - 1:+.0%}'} | "
                  f"{tf(r, f'{tier}-raid')} |")
     o += ["", "Ranked by DPS in a full raid (every raid buff and debuff: the group setting the raid pages recommend on)."]
+    ck = checking_lines(rows, tier)
+    if ck:
+        o += [""] + ck
     if gone:
         o += ["", "Not listed: " + "; ".join(
             f"[{SM.spec_name(r['class'], r['spec'])} {r['class'].title()}]({paths.rel(src, ROOT / r['class'] / 'raid' / (SM.spec_slug(r['class'], r['spec']) + '.md'))}) "
@@ -598,6 +625,10 @@ def write_rankings(classes):
                 sec.append(f"| {SM.spec_name(cls, r['spec'])} | {num(r, 'dungeon-raid')} | {num(r, 'prebis-raid')} | {num(r, 'prebis-dummy')} | {num(r, 'bis-raid')} | "
                            f"{num(r, 'bis-dummy')} | {e} | {', '.join(f'new build {b}' for b in built) or why or '-'} |")
             sec.append("")
+            for t_ in ("prebis", "bis"):
+                ck = checking_lines(mine, t_)
+                if ck:
+                    sec += [f"{TIER_NAME[t_]}: " + c_ for c_ in ck] + [""]
         RS.splice_ordered(readme, "raid", HEAD, "\n".join(sec))
     print(f"wrote the '{HEAD[3:]}' section of {len(classes or SM.CLASSES)} research raid READMEs")
 

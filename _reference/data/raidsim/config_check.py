@@ -14,9 +14,9 @@ step, raid, max, none):
 - consumables: every key is one foreverbench reads (its legacyConsumables switch), and every id is in the simulator's catalogue
   (assets/database/db.json "consumables", which core.GetConsumableByID serves; imbue ids through legacyImbueItems first). The bench
   leaves out an unknown key or id with a note on stderr and runs on, so here it fails.
-- dragonbreathChili: a note, not a failure. The official catalogue has had Dragonbreath Chili (12217) since b90e2b9 (2026-10-30) as a
-  ConsumableTypeFood, so it takes the one food slot; our entries name a food (foodId) and the chili, and the bench keeps the foodId.
-  (The bench's own note, "the official catalogue has no Dragonbreath Chili (2026-10-18)", predates b90e2b9.)
+- the fork's switches and ids (2026-11-30, the step-2 pause): listed per entry with what each becomes, from the bench's legacyItems and
+  legacyImbueItems: goblinSapper maps to nothing (an explosive is never in a page number), dragonbreathChili to 12217 in extra_ids, a
+  fork imbue id to its item. The official lists elixirIds / extraIds are checked id by id.
 
     python _reference/data/raidsim/config_check.py [--repo PATH]     exit 1 on any failure
 """
@@ -97,6 +97,7 @@ def main():
         return False   # a message-typed field: the bench's setField takes none
 
     fails, notes, checked = set(), {}, 0
+    legacy_seen = {}   # entry -> the fork's keys and ids and what each becomes
     for cls, ents in R.SPECS.items():
         if not isinstance(ents, dict):
             continue
@@ -129,13 +130,20 @@ def main():
                 if k not in keys:
                     fails.add(f"{where} consumables: {k} is no field the bench reads (it would be left out)")
                     continue
-                if k == CHILI:
-                    notes.setdefault(CHILI, []).append(where)
+                if isinstance(v, list) and k in ("elixirIds", "extraIds"):   # the official lists (2026-11-30)
+                    for x in v:
+                        if not isinstance(x, int) or int(x) not in catalogue:
+                            fails.add(f"{where} consumables: {k} {x} is not in the simulator's catalogue (the bench would leave it out)")
                     continue
                 if isinstance(v, bool):
+                    # (2026-11-30, the step-2 pause) a fork switch: listed per entry with what it becomes (legacyItems); goblinSapper
+                    # maps to nothing (an explosive is never in a page number), dragonbreathChili to 12217 in extra_ids
                     iid = legacy.get(k, 0) if v else 0
+                    legacy_seen.setdefault(where, []).append(f"{k}={json.dumps(v)} -> " + (f"item {iid}" if iid else "dropped"))
                 elif isinstance(v, (int, float)):
                     iid = imbues.get(int(v), int(v))
+                    if iid != int(v):
+                        legacy_seen.setdefault(where, []).append(f"{k}={int(v)} (the fork's id) -> item {iid}")
                 else:
                     fails.add(f"{where} consumables: {k}={json.dumps(v)} is no item id")
                     continue
@@ -149,11 +157,8 @@ def main():
                 fails.add(f"run.MANA_SURPLUS {k}: {n}={json.dumps(x)} ({f[0] + '.' + f[1] + ' is ' + f[2] if f else 'no field'})")
     print(f"config_check: {checked} buff, debuff and consumable values of {sum(isinstance(x, dict) for c in R.SPECS.values() if isinstance(c, dict) for x in c.values())} "
           f"entries against {repo.name} ({len(catalogue)} consumables in the catalogue)")
-    if notes.get(CHILI):
-        c = catalogue.get(12217)
-        print(f"  note: {CHILI} in {len(notes[CHILI])} entries: Dragonbreath Chili is "
-              + (f"in the catalogue as a food (type {c.get('type')}): the one food slot holds the entry's foodId, the chili is left out"
-                 if c else "not in the catalogue: left out"))
+    for where, items in sorted(legacy_seen.items()):
+        print(f"  legacy keys {where}: " + "; ".join(items))
     for f in sorted(fails):
         print("  FAIL", f)
     print("config_check:", "FAIL" if fails else "ok", f"({len(fails)} failures)")

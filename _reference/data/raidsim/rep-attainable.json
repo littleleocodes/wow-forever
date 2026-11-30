@@ -1,0 +1,315 @@
+{
+ "note": "Reputation attainable now (hand-kept; the audit session's rulings of 2026-11-24 after the user's report in game). One row per faction behind an item the list pools admit: the highest standing a player can reach today (client scale: 4 Friendly, 5 Honored, 6 Revered, 7 Exalted), the evidence (who, where, when), when it is expected to change, and the pools' items by standing (items_in_pools, deep-runs/rep_pairs_1124.py). max_standing null: not known yet (waits for the user's answer); the pools take it as reachable to Exalted until then and gear_check --lists-final warns on a page set that leans on such a row. gear_lists.rep_capped reads it: an item whose reputation requirement is above a row's cap is kind rep_unattainable (True BiS only, marked like a raid item with its otherwise item). Rule of 2026-11-24 (the audit session's): a faction Forever added (id 2000 and up) with no row, or a null one, is not assumed reachable (its items are rep_unattainable until a row exists); a Classic faction with no row is taken as in Classic and warned. 2026-11-30 (the step-2 pause): rows for 2586/2587 (the supply factions), 270/910/749 (not reachable), 67 (Horde's base reputation); a faction with no row counts as not reachable (gear_lists.rep_capped).",
+ "factions": [
+  {
+   "id": 2819,
+   "name": "The Watchers",
+   "max_standing": 3,
+   "max_name": "Neutral (below Friendly)",
+   "evidence": "the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached: the only known source is one quest from the Unsullied Owl Statuette (275985), 1,500 reputation (wowcalc, MaxDPS, Zockify agree; Zockify 2026-11-21: a repeatable route is unconfirmed); Friendly needs 3,000 from a base of 0; the user's belief: 1,500 in total; Wowhead's faction page lists no source",
+   "expected_change": "unknown (a raid link is every source's guess)",
+   "items_in_pools": {
+    "Friendly": 4,
+    "Honored": 4,
+    "Revered": 4,
+    "Exalted": 4
+   }
+  },
+  {
+   "id": 21,
+   "name": "Booty Bay",
+   "max_standing": 6,
+   "max_name": "Revered (Classic's rule: kills and turn-ins)",
+   "evidence": "the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached",
+   "expected_change": null,
+   "items_in_pools": {
+    "Revered": 1,
+    "Honored": 2,
+    "Friendly": 3
+   }
+  },
+  {
+   "id": 369,
+   "name": "Gadgetzan",
+   "max_standing": 6,
+   "max_name": "Revered (Classic's rule: kills and turn-ins)",
+   "evidence": "the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached",
+   "expected_change": null,
+   "items_in_pools": {
+    "Revered": 1,
+    "Friendly": 3,
+    "Honored": 2
+   }
+  },
+  {
+   "id": 470,
+   "name": "Ratchet",
+   "max_standing": 6,
+   "max_name": "Revered (Classic's rule: kills and turn-ins)",
+   "evidence": "the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached",
+   "expected_change": null,
+   "items_in_pools": {
+    "Revered": 1,
+    "Honored": 2,
+    "Friendly": 3
+   }
+  },
+  {
+   "id": 509,
+   "name": "The League of Arathor",
+   "max_standing": 7,
+   "max_name": "Exalted",
+   "evidence": "the user on 2026-11-22 (Arathi Basin open) and the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached: repeatable turn-ins",
+   "expected_change": null,
+   "items_in_pools": {
+    "Honored": 28,
+    "Revered": 28,
+    "Exalted": 10,
+    "Friendly": 4
+   }
+  },
+  {
+   "id": 510,
+   "name": "The Defilers",
+   "max_standing": 7,
+   "max_name": "Exalted",
+   "evidence": "as The League of Arathor",
+   "expected_change": null,
+   "items_in_pools": {
+    "Exalted": 10,
+    "Friendly": 4,
+    "Honored": 28,
+    "Revered": 28
+   }
+  },
+  {
+   "id": 576,
+   "name": "Timbermaw Hold",
+   "max_standing": 7,
+   "max_name": "Exalted (Classic's rule, not confirmed for Forever)",
+   "evidence": "the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached: repeatable turn-ins; one site adds Blackmaw Hold quests",
+   "expected_change": null,
+   "items_in_pools": {
+    "Honored": 2,
+    "Exalted": 1
+   },
+   "recipes_in_pools": {
+    "Friendly": 2,
+    "Honored": 4,
+    "Revered": 4
+   }
+  },
+  {
+   "id": 577,
+   "name": "Everlook",
+   "max_standing": 6,
+   "max_name": "Revered (Classic's rule: kills and turn-ins)",
+   "evidence": "the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached",
+   "expected_change": null,
+   "items_in_pools": {
+    "Revered": 1,
+    "Friendly": 4,
+    "Honored": 3
+   }
+  },
+  {
+   "id": 729,
+   "name": "Frostwolf Clan (Classic id)",
+   "max_standing": 7,
+   "max_name": "Exalted",
+   "evidence": "the user on 2026-11-22 (Alterac Valley open) and the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached: repeatable turn-ins; sources conflict on whether its Exalted items exist in the client",
+   "expected_change": null,
+   "items_in_pools": {
+    "Honored": 8,
+    "Revered": 3
+   }
+  },
+  {
+   "id": 730,
+   "name": "Stormpike Guard (Classic id)",
+   "max_standing": 7,
+   "max_name": "Exalted",
+   "evidence": "as Frostwolf Clan",
+   "expected_change": null,
+   "items_in_pools": {
+    "Honored": 8,
+    "Revered": 3,
+    "Exalted": 11
+   }
+  },
+  {
+   "id": 889,
+   "name": "Warsong Outriders (Classic id)",
+   "max_standing": 7,
+   "max_name": "Exalted",
+   "evidence": "the user on 2026-11-22 (Warsong Gulch open) and the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached: repeatable turn-ins",
+   "expected_change": null,
+   "items_in_pools": {
+    "Honored": 40,
+    "Revered": 40,
+    "Exalted": 24,
+    "Friendly": 4
+   }
+  },
+  {
+   "id": 2758,
+   "name": "Nightclaw Druids",
+   "max_standing": 5,
+   "max_name": "Honored",
+   "evidence": "the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached: Wowhead's faction page sums 17,700 from 15 one-time quests, none repeatable; Revered needs 21,000",
+   "expected_change": null,
+   "items_in_pools": {
+    "Exalted": 1
+   }
+  },
+  {
+   "id": 2798,
+   "name": "Darkspear Raiders",
+   "max_standing": 7,
+   "max_name": "Exalted",
+   "evidence": "the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached: Darkspear Islands open (Blizzard's preview, three guides on the farm: 3 marks for 100 reputation, repeatable, about 420 turn-ins to Exalted); not confirmed by the user",
+   "expected_change": null,
+   "items_in_pools": {
+    "Friendly": 4,
+    "Honored": 15,
+    "Revered": 12,
+    "Exalted": 15
+   },
+   "battleground": "Darkspear Islands",
+   "battleground_open": true,
+   "battleground_note": "open by the known sources (Blizzard's preview, three guides); not confirmed by the user"
+  },
+  {
+   "id": 2799,
+   "name": "Theramore Expeditionary Force",
+   "max_standing": 7,
+   "max_name": "Exalted",
+   "evidence": "the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached: as Darkspear Raiders",
+   "expected_change": null,
+   "items_in_pools": {
+    "Friendly": 4,
+    "Honored": 15,
+    "Revered": 12,
+    "Exalted": 15
+   },
+   "battleground": "Darkspear Islands",
+   "battleground_open": true,
+   "battleground_note": "open by the known sources (Blizzard's preview, three guides); not confirmed by the user"
+  },
+  {
+   "id": 2827,
+   "name": "Powderfuse",
+   "max_standing": 3,
+   "max_name": "Neutral (below Friendly)",
+   "evidence": "the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached: base 500 plus 2,220 from quests, none repeatable; Friendly needs 3,000; spillover from the Steamwheedle Cartel not known",
+   "expected_change": null,
+   "items_in_pools": {
+    "Revered": 1,
+    "Friendly": 3,
+    "Honored": 2
+   }
+  },
+  {
+   "id": 529,
+   "name": "Argent Dawn",
+   "max_standing": 7,
+   "max_name": "Exalted (Classic's rule, not confirmed for Forever)",
+   "evidence": "the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached: repeatable turn-ins",
+   "expected_change": null,
+   "recipes_in_pools": {
+    "Revered": 4,
+    "Honored": 3
+   }
+  },
+  {
+   "id": 59,
+   "name": "Thorium Brotherhood",
+   "max_standing": 6,
+   "max_name": "Revered (an assumption: Classic's rule, not confirmed for Forever)",
+   "evidence": "the audit session's ruling of 2026-11-24: Classic's Exalted turn-ins are Molten Core materials; an assumption, marked as Classic's rule and not confirmed for Forever; the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached: one guide claims Exalted by ore alone (6,600 Dark Iron Ore), unverified",
+   "expected_change": "with the raids of 2026-12-09 (not confirmed)",
+   "recipes_in_pools": {}
+  },
+  {
+   "id": 609,
+   "name": "Cenarion Circle",
+   "max_standing": 7,
+   "max_name": "Exalted (Classic's rule, not confirmed for Forever)",
+   "evidence": "the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached: repeatable turn-ins",
+   "expected_change": null,
+   "recipes_in_pools": {}
+  },
+  {
+   "id": 890,
+   "name": "Silverwing Sentinels",
+   "max_standing": 7,
+   "max_name": "Exalted",
+   "evidence": "the user on 2026-11-22 (Warsong Gulch open) and the audit session's web research of 2026-11-24 (guide and database sites dated 2026-11-12 to 11-23, Blizzard's Darkspear Islands preview of 2026-10-07): by the known sources, not proven; no player report of a standing reached",
+   "expected_change": null
+  },
+  {
+   "id": 2747,
+   "name": "Barkskin Burrow",
+   "max_standing": null,
+   "max_name": "not known (disputed)",
+   "evidence": "the audit session's web research of 2026-11-24: disputed: one guide says the repeatable bead turn-in works to Exalted (ConquestCapped 2026-11-14), another calls that unconfirmed (Zockify 2026-11-21); starts Hostile; 19 quests for 5,600 by one guide. Item requirements read on Wowhead's live tooltips 2026-11-24: Defender of the Barkskin Exalted, Barkskin Baubles Revered. Rule 8 keeps its items out of Easy and True Pre-BiS while null",
+   "expected_change": null
+  },
+  {
+   "id": 2765,
+   "name": "Guardians of Hyjal",
+   "max_standing": 3,
+   "max_name": "Neutral (below Friendly)",
+   "evidence": "the audit session's web research of 2026-11-24: by the known sources 5 quests for 650 reputation; not proven",
+   "expected_change": null
+  },
+  {
+   "id": 2586,
+   "name": "Azeroth Commerce Authority (the Alliance supply faction)",
+   "max_standing": 5,
+   "max_name": "Honored (Friendly and Honored reachable)",
+   "evidence": "the audit session's research of 2026-11-30: Wowhead's Forever guide titles name it the Alliance counterpart; reputation from Craftsman's Writs (75 / 125 / 200 a writ, each once a day), the one-time Shipping Label quest (2,000) and Forged Delivery Receipts (50 an empty crate, from Friendly); Revered and above not read",
+   "expected_change": null
+  },
+  {
+   "id": 2587,
+   "name": "Durotar Supply and Logistics (the Horde supply faction)",
+   "max_standing": 5,
+   "max_name": "Honored (Friendly and Honored reachable)",
+   "evidence": "as Azeroth Commerce Authority (the audit session's research of 2026-11-30); Revered and above not read",
+   "expected_change": null
+  },
+  {
+   "id": 270,
+   "name": "Zandalar Tribe",
+   "max_standing": 3,
+   "max_name": "Neutral (not reachable)",
+   "evidence": "not reachable: Zul'Gurub is not in Forever (the audit session's ruling of 2026-11-30)",
+   "expected_change": null
+  },
+  {
+   "id": 910,
+   "name": "Brood of Nozdormu",
+   "max_standing": 3,
+   "max_name": "Neutral (not reachable)",
+   "evidence": "not reachable: Ahn'Qiraj is not in Forever (the audit session's ruling of 2026-11-30)",
+   "expected_change": null
+  },
+  {
+   "id": 749,
+   "name": "Hydraxian Waterlords",
+   "max_standing": 3,
+   "max_name": "Neutral (not reachable)",
+   "evidence": "not reachable: Molten Core is not in Forever (the audit session's ruling of 2026-11-30)",
+   "expected_change": null
+  },
+  {
+   "id": 67,
+   "name": "Horde",
+   "max_standing": 7,
+   "max_name": "Exalted (base reputation, reachable for Horde characters)",
+   "evidence": "a faction's own base reputation (the audit session's ruling of 2026-11-30); its one reference is Flayed Demon Skin (20310), a Horde warlock quest item in no pool",
+   "expected_change": null
+  }
+ ]
+}

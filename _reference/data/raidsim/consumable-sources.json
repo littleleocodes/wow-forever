@@ -1,0 +1,555 @@
+{
+ "_readme": "Consumable sources admitted by hand (the audit session's ruling of 2026-11-29 ~23:5x): read by deep-runs/cons_pass_1129.py only, outside maker_fp, so a batch can be admitted as the audit session reads it. One row per item: {id, name, kinds (craft, vendor, drop, quest, reputation), facts (where: the recipe and who sells or teaches it, the vendor, the drop), page (the page read, its date), date, can_be_had_now (true/false), why}. The pass's source rule takes a row with can_be_had_now true as a source shown; false as \"not now\" with its why. The page's consumable lines cite it.",
+ "items": {
+  "250070": {
+   "id": 250070,
+   "name": "Bear Bruscitti",
+   "kinds": [
+    "craft",
+    "drop"
+   ],
+   "facts": "Cooking 275 from ordinary meats; recipe 250178 drops from Rabid Shardtooth, Winterspring (30 of 427)",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": true,
+   "why": "crafted; its recipe drops in Winterspring"
+  },
+  "250072": {
+   "id": 250072,
+   "name": "Swiftstrike Steak",
+   "kinds": [
+    "craft",
+    "drop"
+   ],
+   "facts": "Cooking 275 from ordinary meats; recipe 250180 from Frostsaber Pride Watcher, Winterspring (19 of 380)",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": true,
+   "why": "crafted; its recipe drops in Winterspring"
+  },
+  "250069": {
+   "id": 250069,
+   "name": "Flank au Poivre",
+   "kinds": [
+    "craft",
+    "drop"
+   ],
+   "facts": "Cooking 275 from ordinary meats; recipe 250177 from Ghostfang Alpha, Mount Hyjal (7 of 59); Mount Hyjal is open by our records (72 sourced items there)",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": true,
+   "why": "crafted; its recipe drops in Mount Hyjal"
+  },
+  "250071": {
+   "id": 250071,
+   "name": "Steaming Stag Steak",
+   "kinds": [
+    "craft",
+    "quest"
+   ],
+   "facts": "Cooking 275 from ordinary meats; recipe 250179 from the quest \"Now We're Cooking\" (92433 Alliance, 97119 Horde): a one-off quest that teaches a recipe, so the food is repeatable",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": true,
+   "why": "crafted; its recipe is a quest reward on both sides"
+  },
+  "250936": {
+   "id": 250936,
+   "name": "Superior Spellblasting Potion",
+   "kinds": [
+    "craft",
+    "drop"
+   ],
+   "facts": "Alchemy 235; recipe 250980 from Spitelash Screamer, Azshara (16 of 1,975: a rare drop)",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": true,
+   "why": "crafted; its recipe is a rare drop in Azshara (dominated by the Major one)"
+  },
+  "250337": {
+   "id": 250337,
+   "name": "Elixir of the Owl",
+   "kinds": [
+    "craft",
+    "vendor",
+    "reputation"
+   ],
+   "facts": "Alchemy 280 from ordinary herbs; recipe 250373 recipe sold by Apothecary Durelle (248196, The Barrens, Horde; faction 2587 Durotar Supply and Logistics) and Nina Surefire (256729, zone 44, Alliance; faction likely 2586 Azeroth Commerce Authority, by the client Faction table's descriptions, not read off the vendor) for 180-240 Merchant's Favor (currency 3402); the recipe tooltip says \"Requires Honored with this faction\" (a vendor condition: the recipe items carry no MinFactionID in ItemSparse 71091); 2587's page lists 152 quest reputation rewards summing 21,925, Honored needs 9,000 from Neutral: likely reachable, not confirmed in game",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": true,
+   "why": "assumed: recipe needs Honored with the supply faction and Merchant's Favor",
+   "can_be_had_now_basis": "assumed",
+   "flag": "recipe needs Honored with the supply faction and Merchant's Favor"
+  },
+  "250338": {
+   "id": 250338,
+   "name": "Elixir of Sages",
+   "kinds": [
+    "craft",
+    "vendor",
+    "reputation"
+   ],
+   "facts": "Alchemy 275 from ordinary herbs; recipe 250374 recipe sold by Apothecary Durelle (248196, The Barrens, Horde; faction 2587 Durotar Supply and Logistics) and Nina Surefire (256729, zone 44, Alliance; faction likely 2586 Azeroth Commerce Authority, by the client Faction table's descriptions, not read off the vendor) for 180-240 Merchant's Favor (currency 3402); the recipe tooltip says \"Requires Honored with this faction\" (a vendor condition: the recipe items carry no MinFactionID in ItemSparse 71091); 2587's page lists 152 quest reputation rewards summing 21,925, Honored needs 9,000 from Neutral: likely reachable, not confirmed in game",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": true,
+   "why": "assumed: recipe needs Honored with the supply faction and Merchant's Favor",
+   "can_be_had_now_basis": "assumed",
+   "flag": "recipe needs Honored with the supply faction and Merchant's Favor"
+  },
+  "250348": {
+   "id": 250348,
+   "name": "Elixir of the Whale",
+   "kinds": [
+    "craft",
+    "vendor",
+    "reputation"
+   ],
+   "facts": "Alchemy 275 from ordinary herbs; recipe 250384 recipe sold by Apothecary Durelle (248196, The Barrens, Horde; faction 2587 Durotar Supply and Logistics) and Nina Surefire (256729, zone 44, Alliance; faction likely 2586 Azeroth Commerce Authority, by the client Faction table's descriptions, not read off the vendor) for 180-240 Merchant's Favor (currency 3402); the recipe tooltip says \"Requires Honored with this faction\" (a vendor condition: the recipe items carry no MinFactionID in ItemSparse 71091); 2587's page lists 152 quest reputation rewards summing 21,925, Honored needs 9,000 from Neutral: likely reachable, not confirmed in game",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": true,
+   "why": "assumed: recipe needs Honored with the supply faction and Merchant's Favor",
+   "can_be_had_now_basis": "assumed",
+   "flag": "recipe needs Honored with the supply faction and Merchant's Favor"
+  },
+  "250351": {
+   "id": 250351,
+   "name": "Elixir of the Grizzly",
+   "kinds": [
+    "craft",
+    "vendor",
+    "reputation"
+   ],
+   "facts": "Alchemy 300 from ordinary herbs; recipe 250387 recipe sold by Apothecary Durelle (248196, The Barrens, Horde; faction 2587 Durotar Supply and Logistics) and Nina Surefire (256729, zone 44, Alliance; faction likely 2586 Azeroth Commerce Authority, by the client Faction table's descriptions, not read off the vendor) for 180-240 Merchant's Favor (currency 3402); the recipe tooltip says \"Requires Honored with this faction\" (a vendor condition: the recipe items carry no MinFactionID in ItemSparse 71091); 2587's page lists 152 quest reputation rewards summing 21,925, Honored needs 9,000 from Neutral: likely reachable, not confirmed in game",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": true,
+   "why": "assumed: recipe needs Honored with the supply faction and Merchant's Favor",
+   "can_be_had_now_basis": "assumed",
+   "flag": "recipe needs Honored with the supply faction and Merchant's Favor"
+  },
+  "250343": {
+   "id": 250343,
+   "name": "Elixir of Nature Power",
+   "kinds": [
+    "craft",
+    "vendor",
+    "reputation"
+   ],
+   "facts": "Alchemy 285 from ordinary herbs; recipe 250379 recipe sold by Apothecary Durelle (248196, The Barrens, Horde; faction 2587 Durotar Supply and Logistics) and Nina Surefire (256729, zone 44, Alliance; faction likely 2586 Azeroth Commerce Authority, by the client Faction table's descriptions, not read off the vendor) for 180-240 Merchant's Favor (currency 3402); the recipe tooltip says \"Requires Honored with this faction\" (a vendor condition: the recipe items carry no MinFactionID in ItemSparse 71091); 2587's page lists 152 quest reputation rewards summing 21,925, Honored needs 9,000 from Neutral: likely reachable, not confirmed in game",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": true,
+   "why": "assumed: recipe needs Honored with the supply faction and Merchant's Favor",
+   "can_be_had_now_basis": "assumed",
+   "flag": "recipe needs Honored with the supply faction and Merchant's Favor"
+  },
+  "250937": {
+   "id": 250937,
+   "name": "Major Spellblasting Potion",
+   "kinds": [
+    "craft",
+    "vendor",
+    "reputation"
+   ],
+   "facts": "Alchemy 285 from ordinary herbs; recipe 250981 recipe sold by Apothecary Durelle (248196, The Barrens, Horde; faction 2587 Durotar Supply and Logistics) and Nina Surefire (256729, zone 44, Alliance; faction likely 2586 Azeroth Commerce Authority, by the client Faction table's descriptions, not read off the vendor) for 180-240 Merchant's Favor (currency 3402); the recipe tooltip says \"Requires Honored with this faction\" (a vendor condition: the recipe items carry no MinFactionID in ItemSparse 71091); 2587's page lists 152 quest reputation rewards summing 21,925, Honored needs 9,000 from Neutral: likely reachable, not confirmed in game",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": true,
+   "why": "assumed: recipe needs Honored with the supply faction and Merchant's Favor",
+   "can_be_had_now_basis": "assumed",
+   "flag": "recipe needs Honored with the supply faction and Merchant's Favor"
+  },
+  "250951": {
+   "id": 250951,
+   "name": "Caustic Smog Potion",
+   "kinds": [
+    "craft",
+    "vendor",
+    "reputation"
+   ],
+   "facts": "Alchemy 265 from ordinary herbs; recipe 250995 recipe sold by Apothecary Durelle (248196, The Barrens, Horde; faction 2587 Durotar Supply and Logistics) and Nina Surefire (256729, zone 44, Alliance; faction likely 2586 Azeroth Commerce Authority, by the client Faction table's descriptions, not read off the vendor) for 180-240 Merchant's Favor (currency 3402); the recipe tooltip says \"Requires Honored with this faction\" (a vendor condition: the recipe items carry no MinFactionID in ItemSparse 71091); 2587's page lists 152 quest reputation rewards summing 21,925, Honored needs 9,000 from Neutral: likely reachable, not confirmed in game",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": true,
+   "why": "assumed: recipe needs Honored with the supply faction and Merchant's Favor",
+   "can_be_had_now_basis": "assumed",
+   "flag": "recipe needs Honored with the supply faction and Merchant's Favor"
+  },
+  "274273": {
+   "id": 274273,
+   "name": "Flask of Natural Accuracy",
+   "kinds": [
+    "craft"
+   ],
+   "facts": "Alchemy 300; recipe 274277 shows no source; needs Death Lotus (248822: a rare herb find, sold by Mister Graphed, Agent of the Black Market) and 12-18 Demonsage (248821) or Marefoil (248823), herbs gathered in Mount Hyjal; the bonus is zone-conditional (\"While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps\"), which the simulator applies everywhere",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": false,
+   "why": "its recipe has no source; its bonus is zone-conditional (never counted in a standard choice); for 2026-12-09: inside the two raids these are the raid flasks"
+  },
+  "274274": {
+   "id": 274274,
+   "name": "Flask of Natural Aggression",
+   "kinds": [
+    "craft"
+   ],
+   "facts": "Alchemy 300; recipe 274278 shows no source; needs Death Lotus (248822: a rare herb find, sold by Mister Graphed, Agent of the Black Market) and 12-18 Demonsage (248821) or Marefoil (248823), herbs gathered in Mount Hyjal; the bonus is zone-conditional (\"While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps\"), which the simulator applies everywhere",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": false,
+   "why": "its recipe has no source; its bonus is zone-conditional (never counted in a standard choice); for 2026-12-09: inside the two raids these are the raid flasks"
+  },
+  "274275": {
+   "id": 274275,
+   "name": "Flask of Natural Precision",
+   "kinds": [
+    "craft"
+   ],
+   "facts": "Alchemy 300; recipe 274279 shows no source; needs Death Lotus (248822: a rare herb find, sold by Mister Graphed, Agent of the Black Market) and 12-18 Demonsage (248821) or Marefoil (248823), herbs gathered in Mount Hyjal; the bonus is zone-conditional (\"While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps\"), which the simulator applies everywhere",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": false,
+   "why": "its recipe has no source; its bonus is zone-conditional (never counted in a standard choice); for 2026-12-09: inside the two raids these are the raid flasks"
+  },
+  "274276": {
+   "id": 274276,
+   "name": "Flask of Natural Swiftness",
+   "kinds": [
+    "craft"
+   ],
+   "facts": "Alchemy 300; recipe 274280 shows no source; needs Death Lotus (248822: a rare herb find, sold by Mister Graphed, Agent of the Black Market) and 12-18 Demonsage (248821) or Marefoil (248823), herbs gathered in Mount Hyjal; the bonus is zone-conditional (\"While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps\"), which the simulator applies everywhere",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-1.json; ~/.wow-forever-tools/outside-lists/raw/2026-11-29/wowhead/consumable-pages-2.json (Wowhead Forever, read by the audit session 2026-11-29)",
+   "date": "2026-11-29",
+   "can_be_had_now": false,
+   "why": "its recipe has no source; its bonus is zone-conditional (never counted in a standard choice); for 2026-12-09: inside the two raids these are the raid flasks"
+  },
+  "20452": {
+   "id": 20452,
+   "name": "Smoked Desert Dumplings",
+   "facts": "recipe from the quest Kitchen Assistance, Silithus",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/baseline-pages-1.json and -2.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "re-admitted 2026-11-30: the quest Kitchen Assistance (8317, Calandrath, Cenarion Hold, level 57) is on the live database; listed on the auction house in 29 of 531 windows (27 silver)",
+   "ask_user": false
+  },
+  "250943": {
+   "id": 250943,
+   "name": "Major Frenzy Potion",
+   "kinds": [
+    "craft",
+    "vendor",
+    "reputation"
+   ],
+   "facts": "Alchemy 290; recipe 250987 sold by Apothecary Durelle / Nina Surefire for 240 Merchant's Favor, \"Requires Honored\" with the supply faction (the vendor listing's condition); reagents 3 Plaguebloom (13466), 2 Blindweed (8839), 1 Imbued Vial (18256)",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/consumable-pages-3.json; consumable-pages-4.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "assumed: recipe needs Honored with the supply faction and Merchant's Favor",
+   "can_be_had_now_basis": "assumed",
+   "flag": "recipe needs Honored with the supply faction and Merchant's Favor"
+  },
+  "250953": {
+   "id": 250953,
+   "name": "Dragonfire Potion",
+   "kinds": [
+    "craft",
+    "vendor",
+    "reputation"
+   ],
+   "facts": "Alchemy 245; recipe 250997 sold by the same vendors for 120 Merchant's Favor, \"Requires Friendly\"; a damage item: a belch of dragonfire in a narrow cone in front of you",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/consumable-pages-3.json; consumable-pages-4.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "assumed (Friendly); a damage item: the explosives rule applies (optional extra, never adopted; needs melee range and a facing cone, uses the potion cooldown)",
+   "can_be_had_now_basis": "assumed",
+   "rule": "explosive-like"
+  },
+  "13511": {
+   "id": 13511,
+   "name": "Flask of Distilled Wisdom",
+   "kinds": [
+    "craft",
+    "drop",
+    "vendor"
+   ],
+   "facts": "Alchemy; recipe 13520 drops from Grand Crusader Dathrohan, Stratholme (62 of 1,609, 3.9%) and is sold by Pix Xizzix for 50 of currency 3469 (the dungeon-boss currency); reagents 30 Dreamfoil, 10 Icecap, 1 Black Lotus (gathered in Burning Steppes, Silithus, Winterspring and the Eastern Plaguelands; sold by the Black Market agent), 1 Crystal Vial",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/consumable-pages-3.json; consumable-pages-4.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "crafted; recipe from Stratholme or Pix Xizzix",
+   "check": "before adoption: the entry's out-of-mana seconds with and without it, and Demonic Rune plus the flask against either alone (both seeds); a joint gain under 0.2% is listed optional, not adopted (a 2-hour raid consumable that costs a Black Lotus)"
+  },
+  "9421": {
+   "id": 9421,
+   "name": "Major Healthstone",
+   "kinds": [
+    "class"
+   ],
+   "facts": "made by a warlock; the full raid has warlocks (the same footing as a raid buff)",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/consumable-pages-3.json; consumable-pages-4.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "from a warlock in the raid; never adopted on tank value (its gain is the heal's threat): tank pages carry \"carry a Healthstone from a warlock (survival; not counted in these numbers)\"",
+   "note": "the simulator fires it as the spec's conjured item through the defensive cooldown manager (\"waits for a tank like any other defensive cooldown\"), not on a timer; tank value counts threat and damage taken, so its gain is the heal's threat, not survival",
+   "rule": "heal-threat"
+  },
+  "5206": {
+   "id": 5206,
+   "name": "Bogling Root",
+   "kinds": [
+    "drop"
+   ],
+   "facts": "drops from Boglings and other Teldrassil mobs (an Alliance starting zone; Horde can walk there: Alliance-easy); +1 physical damage, 10 minutes",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/consumable-pages-3.json; consumable-pages-4.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "a source; held as stacking not verified (a +1 damage buff)",
+   "rule": "stack-hold"
+  },
+  "247755": {
+   "id": 247755,
+   "name": "Elixir of Minor Force",
+   "kinds": [
+    "craft"
+   ],
+   "facts": "Alchemy, one Silverleaf and a vial, no recipe item shown (trainer-taught, assumed); +1 physical damage, 30 minutes",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/consumable-pages-3.json; consumable-pages-4.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "a source; held as stacking not verified (a +1 damage buff)",
+   "rule": "stack-hold"
+  },
+  "13512": {
+   "id": 13512,
+   "name": "Flask of Supreme Power",
+   "kinds": [
+    "craft",
+    "drop",
+    "vendor"
+   ],
+   "facts": "Alchemy; recipe 13521 drops from Ras Frostwhisper, Scholomance (86 of 2,072, 4.2%) and is sold by Pix Xizzix for 50 of currency 3469; reagents 30 Dreamfoil, 10 Mountain Silversage, 1 Black Lotus, 1 Crystal Vial",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/consumable-pages-5.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "crafted; recipe from Scholomance or Pix Xizzix"
+  },
+  "13513": {
+   "id": 13513,
+   "name": "Flask of Chromatic Resistance",
+   "kinds": [
+    "craft",
+    "drop",
+    "vendor"
+   ],
+   "facts": "Alchemy; recipe 13522 drops from Gyth, Blackrock Spire (95 of 2,102) and is sold by Pix Xizzix for 50 of currency 3469",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/consumable-pages-5.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "crafted; recipe from Blackrock Spire or Pix Xizzix"
+  },
+  "250341": {
+   "id": 250341,
+   "name": "Greater Mageblood Elixir",
+   "kinds": [
+    "craft",
+    "vendor",
+    "reputation"
+   ],
+   "facts": "regenerate 20 mana every 5 sec, 30 min; Alchemy 175; recipe 250377 sold by Apothecary Durelle / Nina Surefire for 120 Merchant's Favor, \"Requires Friendly\" with the supply faction; reagents 3 Blindweed, 2 Goldthorn, a Crystal Vial",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/consumable-pages-6.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "assumed: recipe needs Friendly with the supply faction",
+   "can_be_had_now_basis": "assumed",
+   "flag": "recipe needs Friendly with the supply faction",
+   "check": "the report shows Frostfire's out-of-mana seconds with and without it"
+  },
+  "20079": {
+   "id": 20079,
+   "name": "Spirit of Zanza",
+   "kinds": [
+    "quest"
+   ],
+   "facts": "the Zandalar quest \"Zanza's Potent Potables\" (zone 19, Zul'Gurub), paid in Zul'Gurub's tokens",
+   "page": "the audit session's reading, 2026-11-30",
+   "date": "2026-11-30",
+   "can_be_had_now": false,
+   "why": "not now: a raid quest (Zul'Gurub)"
+  },
+  "18269": {
+   "id": 18269,
+   "name": "Gordok Green Grog",
+   "kinds": [
+    "vendor"
+   ],
+   "facts": "+10 Stamina, 15 min; sold by Stomper Kreeg, Dire Maul (zone 2557), unlimited stock, 15 silver, besides the one-off quest; binds when picked up (each player buys their own on a tribute run)",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/consumable-pages-7.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "sold in Dire Maul after a tribute run",
+   "note": "raced as an extra for the three tanks in the second run; shares the Rum group with Rumsey Rum Black Label"
+  },
+  "18284": {
+   "id": 18284,
+   "name": "Kreeg's Stout Beatdown",
+   "kinds": [
+    "vendor"
+   ],
+   "facts": "+25 Spirit, -5 Intellect; sold by Stomper Kreeg, Dire Maul, 15 silver",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/consumable-pages-7.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "sold in Dire Maul after a tribute run",
+   "note": "for the healer lab's consumable look later, not this pass"
+  },
+  "21151": {
+   "id": 21151,
+   "name": "Rumsey Rum Black Label",
+   "kinds": [
+    "fishing",
+    "auction"
+   ],
+   "facts": "+15 Stamina, 15 min; no vendor shown in Forever; fished in Stranglethorn Vale (1,805 of 114,933 catches on Wowhead's counts) and Tanaris; does not bind: an auction-house item, rare",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/consumable-pages-7.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "fished; auction house",
+   "note": "for the tanks; the page prints \"Rumsey Rum Black Label, or Gordok Green Grog from Dire Maul\" when they are within the tank's bar; a Stamina item: if tank value does not move, listed under \"survival, not counted\""
+  },
+  "1400": {
+   "id": 1400,
+   "name": "Swiftfeather Token",
+   "kinds": [],
+   "facts": "Use: Increases your attack speed by 2% for 30 sec. (5 Min Cooldown); item level 12, requires level 2; Wowhead's Forever page shows no source tab (no drop, vendor, quest or craft; a shared cooldown with Cleansing Water)",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/consumable-pages-8.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": false,
+   "why": "not now: no source shown on the live database"
+  },
+  "18262": {
+   "id": 18262,
+   "name": "Elemental Sharpening Stone",
+   "facts": "plans 18264 drop from Golemagg (658 of 56,053) and Garr",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/baseline-pages-1.json and -2.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": false,
+   "why": "not now: its plans (18264) drop only from Molten Core bosses (Golemagg, Garr); a True BiS-era consumable",
+   "era": "raid"
+  },
+  "20844": {
+   "id": 20844,
+   "name": "Deadly Poison V",
+   "facts": "a class book teaches it; not in raidsim/trainer-ranks.json or the simulator's book_ranks.go (poisons are crafts, not spell ranks)",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/baseline-pages-1.json and -2.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": false,
+   "why": "not now: taught by \"Handbook of Deadly Poison V\", a class book (Ruins of Ahn'Qiraj in Classic); the trainer-ranks finding",
+   "era": "raid"
+  },
+  "17708": {
+   "id": 17708,
+   "name": "Elixir of Frost Power",
+   "facts": "recipe 17709 shows no source on the live database",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/baseline-pages-1.json and -2.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": false,
+   "why": "not now: no source shown; a seasonal recipe in Classic (re-check when Winter Veil starts)",
+   "recheck": "Winter Veil"
+  },
+  "18254": {
+   "id": 18254,
+   "name": "Runn Tum Tuber Surprise",
+   "facts": "recipe 18267: Pusillin, Dire Maul",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/baseline-pages-1.json and -2.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "recipe 18267 drops from Pusillin, Dire Maul (571 of 684); 15 Intellect in Forever"
+  },
+  "3825": {
+   "id": 3825,
+   "name": "Elixir of Lesser Fortitude",
+   "facts": "trainer-taught",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/baseline-pages-1.json and -2.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "trainer-taught on the live database (Rogvar, Ainethil, Doctor Herbert Halsey, Kylanna Windwhisper and others), besides a world-drop recipe"
+  },
+  "13510": {
+   "id": 13510,
+   "name": "Flask of the Titans",
+   "facts": "recipe 13519",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/baseline-pages-1.json and -2.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "recipe 13519 from General Drakkisath, Blackrock Spire (111 of 2,444), or Pix Xizzix for 50 of currency 3469"
+  },
+  "13810": {
+   "id": 13810,
+   "name": "Blessed Sunfruit",
+   "facts": "Argent Dawn Revered",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/baseline-pages-1.json and -2.json (Wowhead Forever, read by the audit session 2026-11-30)",
+   "date": "2026-11-30",
+   "can_be_had_now": true,
+   "why": "Requires Argent Dawn - Revered; sold by the Argent quartermasters (Hasana, Lightspark, Miranda Breechlock); binds when picked up; rep-attainable.json has Argent Dawn to Exalted (Classic's rule)",
+   "page_mark": "Argent Dawn, Revered"
+  },
+  "20749": {
+   "id": 20749,
+   "name": "Brilliant Wizard Oil",
+   "facts": "Formula requires Zandalar Tribe - Honored (Rin'wosho the Trader, Yojamba Isle); never listed on the auction house in 531 windows",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/research-pages-1.json (Wowhead Forever, read by the audit session 2026-11-30) and the user's auction history (characters/cache/market-110.json, 531 windows, never listed)",
+   "date": "2026-11-30",
+   "can_be_had_now": false,
+   "why": "not now: reputation not reachable (Zandalar Tribe; no Zul'Gurub)"
+  },
+  "20748": {
+   "id": 20748,
+   "name": "Brilliant Mana Oil",
+   "facts": "Formula requires Zandalar Tribe - Honored (Rin'wosho the Trader, Yojamba Isle); never listed on the auction house in 531 windows",
+   "page": "~/.wow-forever-tools/outside-lists/raw/2026-11-30/wowhead/research-pages-1.json (Wowhead Forever, read by the audit session 2026-11-30) and the user's auction history (characters/cache/market-110.json, 531 windows, never listed)",
+   "date": "2026-11-30",
+   "can_be_had_now": false,
+   "why": "not now: reputation not reachable (Zandalar Tribe; no Zul'Gurub)"
+  },
+  "20007": {
+   "id": 20007,
+   "name": "Mageblood Elixir",
+   "facts": "its recipe needs Zandalar Tribe at Revered (the Classic dump; the recipe teaches a learn spell, so recipe-rep.json missed the gate)",
+   "page": "the Classic dump's item_names and recipe_items; the user's auction history (never listed in 531 windows for 20007 and 20004)",
+   "date": "2026-11-30",
+   "can_be_had_now": false,
+   "why": "not now: reputation not reachable (Zandalar Tribe; no Zul'Gurub)"
+  },
+  "20002": {
+   "id": 20002,
+   "name": "Greater Dreamless Sleep Potion",
+   "facts": "its recipe needs Zandalar Tribe at Honored (the Classic dump; the recipe teaches a learn spell, so recipe-rep.json missed the gate)",
+   "page": "the Classic dump's item_names and recipe_items; the user's auction history (never listed in 531 windows for 20007 and 20004)",
+   "date": "2026-11-30",
+   "can_be_had_now": false,
+   "why": "not now: reputation not reachable (Zandalar Tribe; no Zul'Gurub)"
+  },
+  "20008": {
+   "id": 20008,
+   "name": "Living Action Potion",
+   "facts": "its recipe needs Zandalar Tribe at Exalted (the Classic dump; the recipe teaches a learn spell, so recipe-rep.json missed the gate)",
+   "page": "the Classic dump's item_names and recipe_items; the user's auction history (never listed in 531 windows for 20007 and 20004)",
+   "date": "2026-11-30",
+   "can_be_had_now": false,
+   "why": "not now: reputation not reachable (Zandalar Tribe; no Zul'Gurub)"
+  },
+  "20004": {
+   "id": 20004,
+   "name": "Major Troll's Blood Potion",
+   "facts": "its recipe needs Zandalar Tribe at Friendly (the Classic dump; the recipe teaches a learn spell, so recipe-rep.json missed the gate)",
+   "page": "the Classic dump's item_names and recipe_items; the user's auction history (never listed in 531 windows for 20007 and 20004)",
+   "date": "2026-11-30",
+   "can_be_had_now": false,
+   "why": "not now: reputation not reachable (Zandalar Tribe; no Zul'Gurub)"
+  }
+ }
+}

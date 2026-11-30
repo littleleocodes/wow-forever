@@ -1,0 +1,35 @@
+{
+ "note": "The audit session's general check of 2026-11-25 (after Rhok'delar): every quest reward the list pools admit (the database's quest\nsources and the Wowhead overlay's), its quest and every earlier part of its chain (Classic's quest_chain.csv / quest_geo.csv prev links),\nand the items those quests start from or require (quest_geo.csv: src_item, \"i:\" starts, \"i:\" objectives). An item whose every source in\nClassic's dump (quest_item_sources.csv: creature or object, map) is a raid map makes the reward that raid's kind: Molten Core (409) no list,\nOnyxia's Lair (249) True BiS dated, a later raid (469, 309, 509, 531, 533) no list. Read-only; --write records the catch in\nraidsim/quest-raid-items.json ({item: [map, the quest, the raid item]}) for gear_lists.item_kinds.",
+ "items": {
+  "18398": [
+   "molten_core",
+   7486,
+   6824,
+   17329
+  ],
+  "18399": [
+   "molten_core",
+   7486,
+   6824,
+   17329
+  ],
+  "18403": [
+   "onyxia",
+   7491,
+   7490,
+   18422
+  ],
+  "18404": [
+   "onyxia",
+   7491,
+   7490,
+   18422
+  ],
+  "18406": [
+   "onyxia",
+   7491,
+   7490,
+   18422
+  ]
+ }
+}

@@ -34,7 +34,18 @@ import bind_types as BT  # noqa: E402
 
 LISTS = ("bis", "prebis", "dungeon")
 LABEL = {"bis": "True BiS", "prebis": "True Pre-BiS", "dungeon": "Easy Pre-BiS"}
-RULES = "lists-2026-11-23b"   # the rules a set was made under (written into each set's record; the pages label a set by it)
+RULES = "lists-2026-11-25"   # the rules a set was made under (written into each set's record; the pages label a set by it)
+# changes made under a label without bumping it (2026-11-24, the audit session's ruling: the label plus its amendments describes every set
+# on the pages; the label is bumped at the next full make with the amendments folded in). gear_check --lists-final runs list_guard on every
+# list file, so a set an amendment rules out fails it.
+AMENDMENTS = {"lists-2026-11-23b": [
+    {"date": "2026-11-24", "kind": "quest_tickets", "change": "Darkmoon Faire ticket turn-ins above 1,199 tickets (Orb and Amulet of the "
+     "Darkmoon) out of Easy Pre-BiS; the True lists keep them",
+     "sets": "the six Easy Pre-BiS sets that held one re-made (Feral Combat, Hybrid Discipline/Holy, Affliction, Destruction, Hybrid "
+     "Affliction/Destruction, and the bear tank's), with their side sets",
+     "why": "1,200 tickets is weeks of turn-ins on the weeks the Faire is in town: not something you can count on, Easy's definition "
+     "(the audit session's page read, item 8)"},
+]}
 T, P, E = "bis", "prebis", "dungeon"
 ALL3, TRUE2, BIS, NONE = frozenset((T, P, E)), frozenset((T, P)), frozenset((T,)), frozenset()
 # Honor-rank gear's own scope (2026-11-23, the user's approval of the audit session's recommendation: "Battleground reputation rewards stay
@@ -54,7 +65,12 @@ BG_VENDORS = {"Grunnda Wolfheart": "Alterac Valley", "Jekyll Flandring": "Altera
               "Thanthaldis Snowgleam": "Alterac Valley", "Kelm Hargunth": "Warsong Gulch", "Illiyana Moonblaze": "Warsong Gulch",
               "Samuel Hawke": "Arathi Basin", "Rutherford Twing": "Arathi Basin"}
 BG_FACTIONS = {729: "Alterac Valley", 730: "Alterac Valley", 889: "Warsong Gulch", 890: "Warsong Gulch", 509: "Arathi Basin",
-               510: "Arathi Basin"}
+               510: "Arathi Basin",
+               # (2026-11-24, the audit session's ruling on the client check) Forever's own battleground: BattlemasterList 1157 "Darkspear
+               # Islands" (instance type 3, levels 30-60, 8-15 players, a call-to-arms world state like Warsong Gulch's and Arathi
+               # Basin's), Map 2997; both factions' parents are Alliance Forces 891 / Horde Forces 892, as for every battleground faction;
+               # their quests are QuestInfo 41 "PvP" (Wowhead). Client 71091's tables on wago.tools, read 2026-11-24
+               2798: "Darkspear Islands", 2799: "Darkspear Islands"}
 HONOR_VENDORS = {"Mokvar", "Deliana", "Ironforge Guard", "Kor'kron Elite", "Sergeant Ba'sha", "Master Sergeant Biggins", "Officer Areyn",
                  "Sergeant Major Clate", "Lady Palanseer", "Lieutenant Jackspring", "Sergeant Thunderhorn"}
 EVENT_VENDORS = {"Lhara": "the Darkmoon Faire"}
@@ -70,11 +86,16 @@ UBRS_EASY = True
 # quests whose turn-in item comes from the auction house (2026-11-23, the audit session's rule): the Darkmoon Faire's four deck quests
 # (Classic's ids; the deck is eight cards that drop rarely in the world and are traded); their rewards are True lists only
 TURNIN_GATHER = {(7, 9): "a herb (herbalism)", (7, 7): "metal or stone (mining)", (7, 6): "leather (skinning)"}
+TICKETS_EASY_MAX = 1199   # (2026-11-24, the audit session's page read item 8) a Darkmoon ticket reward above this is True lists only
 TRADED_TURNIN_QUESTS = {7907: "Darkmoon Beast Deck", 7927: "Darkmoon Portals Deck", 7928: "Darkmoon Warlords Deck", 7929: "Darkmoon Elementals Deck"}
 # - Warsong Gulch and Arathi Basin "Yes they are" open, with their reputation vendors: all three battlegrounds follow one rule (the audit
 #   session's reading): rewards up to Honored in Easy (battleground_easy, marked PvP), Revered and Exalted in the True lists, a standing no
 #   source gives out of Easy. True open, None as the database dates them (the True lists), False closed (no list);
-BG_OPEN = {"Alterac Valley": True, "Warsong Gulch": True, "Arathi Basin": True}
+BG_OPEN = {"Alterac Valley": True, "Warsong Gulch": True, "Arathi Basin": True,
+           # not confirmed open (2026-11-24): waits for the research and the user's word; None = the True lists only, PvP-labelled
+           # open by the known sources (2026-11-24, the audit session's web research: Blizzard's preview of 2026-10-07, three
+           # guides on the marks farm); not confirmed by the user
+           "Darkspear Islands": True}
 # - which honor ranks and rank gear a player can have now: "Not sure". The rank gear the database dates phase 1 stays in both True lists,
 #   marked PvP, with a non-PvP alternative (pvp_alternatives); no rank cap is guessed (the launch checklist asks).
 
@@ -84,7 +105,9 @@ STANDING_FROM = ("the standing, in this order: the client's MinReputation when s
                  "tooltip from the archive (bind_types.WOWHEAD_REP; nothing left to pull at this pin)")
 # (kind, lists, what it is, where the fact comes from): items
 ITEM_KINDS = [
-    ("dungeon_drop_easy", ALL3, "a named creature's drop in a dungeon at 10% a run or more (since 2026-11-23b, the user's approval: the "
+    ("dungeon_drop_easy", ALL3, "a named creature's drop in a dungeon at about one run in twelve or better by live drop counts where there are "
+     "enough (300 kills of the creature: 8% a kill times its share of runs; lists-2026-11-25, the audit session's ruling 2), otherwise "
+     "Classic's table at 10% a run or more (since 2026-11-23b, the user's approval: the "
      "chance a kill times the creature's chance to be in the run, every such creature of the dungeon together; the Blackrock Depths "
      "arena's six bosses one run in six, the rule's figure; a key or event boss every group can do counts as there; before, 5% a kill), "
      "Upper Blackrock Spire's bosses included (the user: \"I don't consider Upper Blackrock Spire a raid\"); the chance must be known "
@@ -100,6 +123,9 @@ ITEM_KINDS = [
      "database quest; cmangos quests.csv zone"),
     ("quest_traded", TRUE2, "a quest whose turn-in item comes from the auction house (TRADED_TURNIN_QUESTS: the Darkmoon decks), not "
      "Easy (the audit session, 2026-11-23)", "TRADED_TURNIN_QUESTS"),
+    ("quest_tickets", TRUE2, "a Darkmoon Faire ticket turn-in of 1,200 tickets or more (TICKETS_EASY_MAX: Orb and Amulet of the Darkmoon): "
+     "weeks of turn-ins on the weeks the Faire is in town, not something you can count on, so not Easy (the audit session, 2026-11-24)",
+     "database quest name (\"<N> Tickets - <item>\")"),
     ("quest_ubrs", TRUE2, "a quest whose objective is inside Upper Blackrock Spire, only if UBRS_EASY were off (the user put the Spire "
      "in Easy, so no item takes this kind)", "cmangos quest_geo.csv objectives, quest_item_sources.csv"),
     ("tier05", TRUE2, "Tier 0.5 (the level-58 chain: 10-player Upper Blackrock Spire, the vendors' gold), and the loot of the bosses its "
@@ -131,7 +157,9 @@ ITEM_KINDS = [
      "from their materials (Malleable Essence of Nature: 97 Forever recipes, the Hyjal vendor's 72 item-level-61 patterns and 25 "
      "item-level-65 epics)", "database drop zone; client SpellReagents 71037; the reagent's tooltip"),
     ("molten_core", NONE, "Molten Core: its drops, its quest rewards (Rhok'delar, Lok'delar), crafts from its materials (Fiery Core, Lava "
-     "Core, Core Leather, Sulfuron Ingot: Flarecore, Corehound, Molten, Fiery Chain, Dark Iron, Thorium Brotherhood's weapons)",
+     "Core, Core Leather, Sulfuron Ingot: Flarecore, Corehound, Molten, Fiery Chain, Dark Iron, Thorium Brotherhood's weapons). In no list: "
+     "Molten Core has no date, and the user (2026-11-24): \"I believe Molten Core is planned eventually, but most likely will be "
+     "different entirely\", so its Classic loot table is not assumed for Forever",
      "database drop zone / quest zone; cmangos reagents; gear_opt.PHASE1_RAID_MADE"),
     ("later_raid", NONE, "Blackwing Lair, Zul'Gurub, Ahn'Qiraj, Naxxramas: drops, quest rewards, crafts from their materials",
      "database zone; gear_opt.LATER_PREFIXES"),
@@ -144,7 +172,129 @@ ITEM_KINDS = [
      "client does not give",
      "database phase; gear_opt.LATER_FACTIONS, LATER_QUESTS; gear_tiers.NO_QUEST_ZONES, CRAFTED_MAX_ILVL"),
 ]
+ITEM_KINDS.append(("rep_unattainable", NONE, "a reputation reward at a standing the live game does not reach yet (raidsim/rep-attainable.json: "
+                   "the audit session's ruling of 2026-11-24, The Watchers' Revered and Exalted first): in no list since the audit session's "
+                   "amendment of 2026-11-25 (it can't be had today and has no confirmed date: a True BiS set holding it would print a number "
+                   "no player can reach); the True BiS table says \"Left out, not obtainable yet\" for it",
+                   "rep-attainable.json"))
+ITEM_KINDS.append(("vendor_unread", TRUE2, "a vendor's stock whose requirement (gold, another currency, a standing or a rank) is not read: the "
+                   "database gives a vendor row none of them (the audit session's ruling 4 of 2026-11-24); the True lists until the item's page "
+                   "on the live game's data is read", "database soldBy"))
+ITEM_KINDS.append(("no_live_source", NONE, "an item whose page on the live game's data shows no source (the audit session's ruling 1 "
+                   "of 2026-11-25, amended the same day): in no list, True BiS included (no date and no source: the True BiS table says "
+                   "\"Left out, not obtainable yet\" for it); it enters again the day a read shows a source",
+                   "item-sources.json (Wowhead Forever's item pages)"))
+ITEM_KINDS.append(("pvp_honor", TRUE2, "an honor purchase with no rank and no standing on the live tooltip (the audit session's ruling 3 "
+                   "of 2026-11-25: Forever's Premier pieces): the True lists, PvP-labelled, out of the without-PvP sets; honor price not read",
+                   "Wowhead Forever's item page (sold-by) and tooltip"))
+ITEM_KINDS.append(("container", TRUE2, "inside a container whose own source is not placed (item-sources.json: the audit session's ruling of "
+                   "2026-11-24, the True lists until the container is read)", "Wowhead's Forever item page (contained-in-item)"))
 ITEM_LISTS = {k: l for k, l, _, _ in ITEM_KINDS}
+ADDED_KINDS = {"quest": "quest", "dungeon_drop_easy": "dungeon_drop_easy", "dungeon_drop": "dungeon_drop", "world_drop": "world_drop",
+               "vendor": "vendor", "craft_recipe_not_found": "craft", "container": "container", "onyxia": "onyxia",
+               "molten_core": "molten_core", "later_raid": "later_raid", "rep_above_honored": "rep_above_honored"}
+
+
+_REP_CAPS = {}
+
+
+def rep_capped(fid, rank):
+    """The mark when a reputation requirement is above the standing the live game reaches today (raidsim/rep-attainable.json, hand-kept:
+    the audit session's ruling of 2026-11-24), else None."""
+    if "t" not in _REP_CAPS:
+        p = pathlib.Path(__file__).resolve().parent / "rep-attainable.json"
+        _REP_CAPS["t"] = {int(r["id"]): r for r in json.load(open(p, encoding="utf-8")).get("factions") or []} if p.exists() else {}
+    r = _REP_CAPS["t"].get(int(fid)) if fid is not None else None
+    if fid and (not r or r.get("max_standing") is None) and rank is not None:   # faction 0 = no gate
+        # (2026-11-24, the audit session's rule 8, for Forever's factions; 2026-11-30, the step-2 pause: for every faction id) a faction
+        # is not assumed reachable until a row says how far: Zandalar Tribe, Brood of Nozdormu and Hydraxian Waterlords had passed as
+        # reachable for having a Classic id
+        return f"needs {(r or {}).get('name') or 'faction ' + str(fid)} {RANKS.get(rank, rank)}: a faction with no known route yet"
+    if not r or rank is None or r.get("max_standing") is None or rank <= r["max_standing"]:
+        return None
+    return f"needs {r['name']} {RANKS.get(rank, rank)}: not obtainable yet ({r.get('expected_change') or 'no date known'})"
+
+
+_RECIPES = {}
+
+
+def recipe_capped(spell):
+    """The mark when every recipe that teaches a crafting spell asks a reputation standing above what the live game reaches today
+    (raidsim/recipe-rep.json through rep-attainable.json; the audit session's ruling 3 of 2026-11-24), else None. A spell with no recipe
+    row is a trainer's; a recipe with no gate makes the craft reachable."""
+    if "t" not in _RECIPES:
+        q = pathlib.Path(__file__).resolve().parent / "recipe-rep.json"
+        _RECIPES["t"] = json.load(open(q, encoding="utf-8")).get("spells") or {} if q.exists() else {}
+    rows = _RECIPES["t"].get(str(spell))
+    if not rows:
+        return None
+    marks = [rep_capped(f, rk) for _, f, rk in rows]
+    if any(m is None for m in marks):
+        return None
+    return "the recipe " + marks[0]
+
+
+# (2026-11-25, the audit session's ruling 2; reason) the 10% line was drawn on Classic's table, where the class dungeon-set pieces read
+# 11.1%; all 17 such pieces with live counts read 8.5-9.9% a kill (about 9.5%), so Forever's rates run about a seventh under Classic's
+# table, and a line that dropped those pieces from Easy over one point would not mean what Easy means: on live counts the line is 8% a
+# kill ("about one run in twelve"), from 300 kills of the creature; with fewer kills or no counts Classic's table decides at 10%
+LIVE_MIN_KILLS = 300
+LIVE_RUN_MIN = 0.08
+
+
+def live_records():
+    """{"live": {item: [dungeon facts: npc, count, outof, zones]}, "nolive": {item: fetched date}, "honor_only": {item ids}} from the
+    live game's data read on Wowhead (raidsim/item-sources.json: the audit session's reads of 2026-11-24 and -25; tooltip-standing.json's
+    honor_only). nolive: a page read with no source tab mapped (the audit session's ruling 1 of 2026-11-25: out of Easy and True Pre-BiS,
+    True BiS only marked, re-checked by the next read)."""
+    here = pathlib.Path(__file__).resolve().parent
+    p = here / "item-sources.json"
+    live, nolive = {}, {}
+    if p.exists():
+        for iid, r in json.load(open(p, encoding="utf-8")).get("items", {}).items():
+            facts = [f for f in r.get("facts") or [] if f.get("kind") in ("dungeon_drop", "dungeon_drop_easy")]
+            if facts:
+                live[int(iid)] = facts
+            if r.get("status") == "no source found" and r.get("fetched"):
+                nolive[int(iid)] = str(r["fetched"])[:10]
+    q = here / "tooltip-standing.json"
+    honor = set(json.load(open(q, encoding="utf-8")).get("honor_only") or []) if q.exists() else set()
+    return {"live": live, "nolive": nolive, "honor_only": honor}
+
+
+def quest_raid():
+    """{item: [kind, quest, chain part, raid item]}: quest rewards whose chain starts from or needs an item only a raid gives
+    (raidsim/quest-raid-items.json, deep-runs/quest_raid_items_1125.py; the audit session's check of 2026-11-25 after Rhok'delar)."""
+    p = pathlib.Path(__file__).resolve().parent / "quest-raid-items.json"
+    return {int(k): v for k, v in json.load(open(p, encoding="utf-8")).get("items", {}).items()} if p.exists() else {}
+
+
+def added_facts():
+    """{item id: [facts]} of item-sources.json (the overlay's craft facts carry the creating spell: 2026-11-25, the raid-material rule)."""
+    p = pathlib.Path(__file__).resolve().parent / "item-sources.json"
+    if not p.exists():
+        return {}
+    return {int(k): r.get("facts") or [] for k, r in json.load(open(p, encoding="utf-8")).get("items", {}).items()}
+
+
+def added_sources():
+    """{item id: [(kind, detail)]} for the items the simulator's database leaves unsourced, from raidsim/item-sources.json (2026-11-24,
+    the audit session's rulings: Wowhead's Forever item pages as the source of record, the client's crafts first, Classic's dump for
+    Classic ids; raidsim/item_sources.py maps each source onto these kinds by the lists' own rules). A row not placed gives no kind."""
+    p = pathlib.Path(__file__).resolve().parent / "item-sources.json"
+    if not p.exists():
+        return {}
+    out = {}
+    for iid, r in json.load(open(p, encoding="utf-8")).get("items", {}).items():
+        ks = []
+        for f in r.get("facts") or []:
+            k = ADDED_KINDS.get(f.get("kind"))
+            if k:
+                ks.append((k, f"{f.get('name')} (item-sources.json: {f.get('placed') or 'Wowhead'}"
+                              + (f", {f['objectives']}" if f.get("objectives") else "") + ")"))
+        if ks:
+            out[int(iid)] = ks
+    return out
 # enchants and modifiers (the same rules; the reading (5) for Easy)
 ENCHANT_KINDS = [
     ("taught", ALL3, "a recipe a profession trainer teaches", "cmangos trainer_spells.csv, learn_spells.csv"),
@@ -248,7 +398,7 @@ def context(G, Tm, zones, repo):
            "quests": quests, "reagents": reagents,
            "world_loot": world_loot, "quest_rep": quest_rep, "taught": taught, "bind": BT.load(), "client_reagents": BT.reagents(),
            **_enchant_data(cm),
-           "ubrs_quests": ubrs_quests, "professions": professions(repo)}
+           "ubrs_quests": ubrs_quests, "professions": professions(repo), "added": added_sources(), "added_facts": added_facts(), "quest_raid": quest_raid(), **live_records()}
     _CTX[key] = ctx
     return ctx
 
@@ -288,6 +438,17 @@ RANKS = {0: "Hated", 1: "Hostile", 2: "Unfriendly", 3: "Neutral", 4: "Friendly",
 WATCH_MATS = {248822: "Death Lotus", 260823: "Dimensional Transporter - Mt. Hyjal"}
 
 
+_TIPS = {}
+
+
+def tooltip_standing():
+    """{item id: [faction id, standing, fetched]} read on Wowhead Forever's live tooltips (raidsim/tooltip-standing.json)."""
+    if "t" not in _TIPS:
+        q = pathlib.Path(__file__).resolve().parent / "tooltip-standing.json"
+        _TIPS["t"] = json.load(open(q, encoding="utf-8")).get("items") or {} if q.exists() else {}
+    return _TIPS["t"]
+
+
 def standing(it, b):
     """(faction, rank on the client's scale, source) of the reputation an item asks, in the audit session's order of trust (2026-11-23:
     Don Julio's Band asks Exalted, and the client's MinReputation is empty on it): the client's MinFactionID / MinReputation when set;
@@ -295,6 +456,9 @@ def standing(it, b):
     else (None, None, None): unknown, which never puts an item in Easy."""
     if b.get("min_faction"):
         return b["min_faction"], b.get("min_rep", 0), "client"
+    tip = tooltip_standing().get(str(it.get("id")))
+    if tip and tip[0]:   # (2026-11-24, the audit session's ruling) the live tooltip's "Requires <faction> - <standing>" comes next
+        return tip[0], tip[1], "Wowhead tooltip " + str(tip[2] or "")[:10]
     if b.get("classic_rep_faction"):
         return b["classic_rep_faction"], b.get("classic_rep_rank", 0), "Classic"
     if b.get("vendor_rep_faction"):   # Classic's vendor condition (the Warsong Gulch quartermasters' gates live there, not in the item)
@@ -507,6 +671,28 @@ def item_kinds(it, ctx):
     b = ctx["bind"].get(iid) or {}
     if b.get("holiday"):
         return [("event", f"holiday {b['holiday']}")]
+    if not it.get("sources") and iid in ctx.get("added", {}):   # (2026-11-24) a source the database lacks, from item-sources.json
+        f_, rk_, _ = standing(it, b)   # (2026-11-25) the live tooltip's standing goes through the reputation table here too
+        if rep_capped(f_, rk_):        # (the Barkskin vendor items had kept their plain vendor kind)
+            return [("rep_unattainable", rep_capped(f_, rk_))]
+        if name in G.PHASE1_QUEST:     # (2026-11-25, the audit session's point 4) Rhok'delar and Lok'delar need Molten Core's leaf:
+            return [("molten_core", "a Molten Core quest reward (the Ancient Petrified Leaf)")]   # Wowhead's craft had made them True
+        out_ = []
+        for k_, d_ in ctx["added"][iid]:   # an overlay craft goes through the same raid-material rule as the database's crafts
+            if k_ == "craft":
+                facts_ = {str(f.get("name")): f.get("spell") for f in (ctx.get("added_facts") or {}).get(iid, [])}
+                mats_ = set()
+                for sp_ in facts_.values():
+                    if sp_:
+                        mats_ |= ctx["client_reagents"][0].get(int(sp_)) or ctx["reagents"].get(int(sp_), set())
+                if mats_ & set(NEW_RAID_MATS):
+                    k_ = "new_raid"
+                elif mats_ & set(MC_MATS):
+                    k_ = "molten_core"
+                elif mats_ & set(ONY_MATS):
+                    k_ = "onyxia"
+            out_.append((k_, d_))
+        return out_
     out, easy_src = [], []
     has_pvp = any("pvp" in s for s in it.get("sources") or [])
     for s in it.get("sources") or []:
@@ -549,6 +735,8 @@ def item_kinds(it, ctx):
                             f"{ctx['quest_rep'][int(q['id'])][1]:,}"))
             elif not UBRS_EASY and int(q.get("id") or 0) in ctx["ubrs_quests"]:
                 out.append(("quest_ubrs", qn))
+            elif re.match(r"(\d+) Tickets - ", qn) and int(re.match(r"(\d+)", qn).group(1)) > TICKETS_EASY_MAX:
+                out.append(("quest_tickets", qn))
             elif int(q.get("id") or 0) in TRADED_TURNIN_QUESTS or qn in TRADED_TURNIN_QUESTS.values():
                 out.append(("quest_traded", qn))
             elif int(q.get("id") or 0) in ctx.get("traded_turnins", {}):   # a bought or crafted turn-in (2026-11-23)
@@ -575,6 +763,8 @@ def item_kinds(it, ctx):
                 out.append(("later", f"craft, item level {ilvl(it)}, reagents unknown"))
             elif it.get("setName") in Tm.T05_SETS:
                 out.append(("tier05", "craft"))
+            elif recipe_capped(sp):
+                out.append(("rep_unattainable", "craft, " + recipe_capped(sp)))
             else:
                 out.append(("craft", prof))
         elif "rep" in s:
@@ -585,6 +775,8 @@ def item_kinds(it, ctx):
             elif fid in BG_FACTIONS:
                 out.append((bg_kind(BG_FACTIONS[fid], rank is not None and rank <= CLIENT_HONORED),
                             f"{BG_FACTIONS[fid]}, {RANKS.get(rank, 'standing unknown')} ({src})"))
+            elif rep_capped(fid, rank):
+                out.append(("rep_unattainable", rep_capped(fid, rank)))
             else:
                 out.append(("rep_to_honored" if rank is not None and rank <= CLIENT_HONORED else "rep_above_honored",
                             f"reputation {fid}, {RANKS.get(rank, 'standing unknown')} ({src})"))
@@ -602,6 +794,8 @@ def item_kinds(it, ctx):
                 out.append(("pvp", vn))
             elif f in BG_FACTIONS and rank is not None:
                 out.append((bg_kind(BG_FACTIONS[f], rank <= CLIENT_HONORED), f"{BG_FACTIONS[f]}, {RANKS.get(rank, rank)} ({src})"))
+            elif f and rank is not None and rep_capped(f, rank):
+                out.append(("rep_unattainable", rep_capped(f, rank) + f", vendor {vn}"))
             elif f and rank is not None:   # a reputation vendor's item: its standing from the client, Classic or the database
                 out.append(("rep_to_honored" if rank <= CLIENT_HONORED else "rep_above_honored",
                             f"reputation {f}, {RANKS.get(rank, rank)} ({src}), vendor {vn}"))
@@ -610,7 +804,9 @@ def item_kinds(it, ctx):
             elif vn in CURRENCY_VENDORS:
                 out.append(("dungeon_currency", currency_text(iid, vn)))
             else:
-                out.append(("vendor", vn))
+                # (2026-11-24, the audit session's ruling 4) the database gives a vendor row no price, currency, standing or rank: until
+                # the item's page on the live game's data is read (item-sources.json), its requirement is "not read"; True lists either way
+                out.append(("vendor" if iid in ctx.get("added", {}) else "vendor_unread", vn))
         elif "pvp" in s:
             out.append(("pvp", "honor"))
     if not out:   # no source the database lists
@@ -637,11 +833,30 @@ def item_kinds(it, ctx):
                 parts[m] = (max(c or 0.0, parts.get(m, (0.0, a))[0]), a)
         run = per_run([(m, c, a) for m, (c, a) in parts.items()])
         allp = [(m, c, a) for m, (c, a) in parts.items()]
+        bar, how = Tm.RUN_MIN, ""
+        lf = [f for f in (ctx.get("live") or {}).get(iid, []) if z in (f.get("zones") or [])]
+        if len(parts) == 1 and len(lf) == 1 and (lf[0].get("outof") or 0) >= LIVE_MIN_KILLS and lf[0].get("count", -1) >= 0:
+            # (2026-11-25) one creature with enough live kills: its live rate a kill, times its share of runs, at 8% a kill
+            (m, (c, a)), = parts.items()
+            lr = lf[0]["count"] / lf[0]["outof"]
+            run, bar = per_run([(m, lr, a)]), LIVE_RUN_MIN * a
+            how = f"; live counts {lf[0]['count']}/{lf[0]['outof']} ({lr:.1%} a kill, Wowhead), Classic's table {c:.1%}"
+        else:
+            how = "; Classic's table" + (" (live counts too few)" if lf else "")
         for idx, inf in srcs:
-            out[idx] = ("dungeon_drop_easy" if run >= Tm.RUN_MIN - 1e-9 else "dungeon_drop",
-                        f"{z}, {inf['who']}, {run_text(run, allp if len(allp) > 1 else inf['parts'])}")
+            out[idx] = ("dungeon_drop_easy" if run >= bar - 1e-9 else "dungeon_drop",
+                        f"{z}, {inf['who']}, {run_text(run, allp if len(allp) > 1 else inf['parts'])}{how}")
     if it.get("setName") in Tm.T05_SETS:   # a Tier 0.5 piece is Tier 0.5 whatever entry names it (the database gives some legs a pvp one)
         out = [("tier05", d) if k in ITEM_LISTS and ITEM_LISTS[k] and k not in ("onyxia", "new_raid") else (k, d) for k, d in out]
+    if iid in (ctx.get("quest_raid") or {}):   # (2026-11-25) a quest chain that needs a raid's item: the reward takes the raid's kind
+        k_, q0_, q_, need_ = ctx["quest_raid"][iid]
+        out = [(k_, f"quest {q0_}: its chain (quest {q_}) needs item {need_}, a raid's drop") if k == "quest" else (k, d) for k, d in out]
+    if iid in (ctx.get("nolive") or {}):   # (2026-11-25, ruling 1) no source on the live game's data: True BiS only, marked
+        out = [x for x in out if x[0] in ("onyxia", "new_raid")] or [
+            ("no_live_source", f"not yet seen on the live game (no source on Wowhead, read {ctx['nolive'][iid]})")]
+    if iid in (ctx.get("honor_only") or ()):   # (2026-11-25, ruling 3) sold for honor, no rank and no standing on the live tooltip
+        out = [("pvp_honor", "an honor purchase: no rank or standing on the live tooltip; honor price not read") if k == "pvp" else (k, d)
+               for k, d in out]
     if (it.get("phase") or 1) >= 2:   # later content, but for True BiS's raids
         out = [x if x[0] in ("onyxia", "new_raid", "molten_core", "later_raid", "world_boss", "event") else ("later", "phase 2: " + x[0])
                for x in out] or [("later", "phase 2")]
@@ -908,7 +1123,7 @@ def alternatives(cls, items, w, lst, db, ctx, G, fits):
     return sorted(out, key=lambda r: (r["slot"], r["for"]))
 
 
-PVP_KINDS = {"pvp", "battleground", "battleground_easy"}
+PVP_KINDS = {"pvp", "battleground", "battleground_easy", "pvp_honor"}
 NEW_RAID_PAGE_NOTE = "from 2026-12-09 (made with a material from Hyjal Summit or The Barrow Deeps)"   # the audit session's wording
 
 
@@ -943,9 +1158,26 @@ def marks(items, lst, db, ctx):
             m["watch"] = watch   # name it to the audit session before the push when a True Pre-BiS set takes it
         if any(k == "new_raid" and d.startswith("craft") for k, d in item_kinds(it, ctx)):
             m["raid_craft"] = NEW_RAID_PAGE_NOTE
+        tc = type_conditioned(it)
+        if tc:
+            m["type_conditioned"] = tc
         if m:
             out[str(slot)] = m
     return out
+
+
+# (2026-11-30, the step-2 pause; the audit session's ruling 5 of 2026-11-29) an item whose effect is conditioned on the target's creature
+# type (the item's mobTypes): a named kind in the pool's data. A type-conditioned part never counts in a choice: (d2)'s page runs use, per
+# entry, a target type on which no worn item's condition is on; the page line says the bonus is not counted.
+MOB_TYPES = {1: "Beast", 2: "Demon", 3: "Dragonkin", 4: "Elemental", 5: "Giant", 6: "Humanoid", 7: "Mechanical", 8: "Undead"}
+
+
+def type_conditioned(it):
+    """{"types": [...], "text": the page line} for an item with a creature-type condition, else None."""
+    t = [MOB_TYPES.get(int(x), str(x)) for x in (it.get("mobTypes") or [])]
+    if not t:
+        return None
+    return {"types": t, "text": f"its bonus against {' and '.join(t)} is not counted in these numbers"}
 
 
 def easy_violations(db, ctx):
@@ -996,6 +1228,8 @@ def table(counts=None):
     o += [f"| {k} | {mark(ls, T)} | {mark(ls, P)} | {mark(ls, E)} | {what} | {src} |" for k, ls, what, src in ITEM_KINDS]
     o += ["", "| Enchant / modifier kind | True BiS | True Pre-BiS | Easy Pre-BiS | What | From |", "|---|---|---|---|---|---|"]
     o += [f"| {k} | {mark(ls, T)} | {mark(ls, P)} | {mark(ls, E)} | {what} | {src} |" for k, ls, what, src in ENCHANT_KINDS]
+    for am in AMENDMENTS.get(RULES, []):
+        o += ["", f"Amendment {am['date']} ({am['kind']}): {am['change']}; {am['sets']}. Why: {am['why']}."]
     if counts:
         o += ["", "Pool sizes (quality 2-4; items any class could wear): " + ", ".join(f"{LABEL[l]} {n}" for l, n in counts.items())]
     return "\n".join(o)

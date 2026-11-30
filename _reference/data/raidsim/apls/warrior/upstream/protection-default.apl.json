@@ -19,8 +19,7 @@
    "action": {
     "castSpell": {
      "spellId": {
-      "spellId": 11551,
-      "rank": 6
+      "spellId": 11551
      }
     }
    },
@@ -88,6 +87,22 @@
   }
  ],
  "priorityList": [
+  {
+   "hide": true,
+   "action": {
+    "groupReference": {
+     "groupName": "Execute Swap ON/OFF"
+    }
+   }
+  },
+  {
+   "hide": true,
+   "action": {
+    "groupReference": {
+     "groupName": "Recklessness ON/OFF"
+    }
+   }
+  },
   {
    "action": {
     "groupReference": {
@@ -409,8 +424,7 @@
             "lhs": {
              "spellTimeToReady": {
               "spellId": {
-               "spellId": 11601,
-               "rank": 5
+               "spellId": 11601
               }
              }
             },
@@ -492,7 +506,6 @@
    }
   },
   {
-   "hide": true,
    "action": {
     "groupReference": {
      "groupName": "Execute"
@@ -503,8 +516,7 @@
    "action": {
     "castSpell": {
      "spellId": {
-      "spellId": 11601,
-      "rank": 5
+      "spellId": 11601
      }
     }
    }
@@ -680,8 +692,7 @@
          "lhs": {
           "auraRemainingTime": {
            "auraId": {
-            "spellId": 11551,
-            "rank": 6
+            "spellId": 11551
            }
           }
          },
@@ -697,8 +708,7 @@
     },
     "castSpell": {
      "spellId": {
-      "spellId": 11551,
-      "rank": 6
+      "spellId": 11551
      }
     }
    }
@@ -978,6 +988,14 @@
  ],
  "groups": [
   {
+   "name": "Execute Swap ON/OFF",
+   "actions": [
+    {
+     "action": {}
+    }
+   ]
+  },
+  {
    "name": "Recklessness ON/OFF",
    "actions": [
     {
@@ -1195,8 +1213,19 @@
     {
      "action": {
       "condition": {
-       "isExecutePhase": {
-        "threshold": "E20"
+       "and": {
+        "vals": [
+         {
+          "actionGroupUsed": {
+           "name": "Execute Swap ON/OFF"
+          }
+         },
+         {
+          "isExecutePhase": {
+           "threshold": "E20"
+          }
+         }
+        ]
        }
       },
       "castSpell": {
@@ -1209,8 +1238,19 @@
     {
      "action": {
       "condition": {
-       "isExecutePhase": {
-        "threshold": "E20"
+       "and": {
+        "vals": [
+         {
+          "actionGroupUsed": {
+           "name": "Recklessness ON/OFF"
+          }
+         },
+         {
+          "isExecutePhase": {
+           "threshold": "E20"
+          }
+         }
+        ]
        }
       },
       "castSpell": {

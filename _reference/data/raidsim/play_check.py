@@ -128,14 +128,16 @@ OFF_GCD = json.load(open(DATA / "fightlab" / "spell_gcd.json", encoding="utf-8")
 _DB = {}
 
 
-def mh_speed(cls, entry, repo):
-    """The main hand's swing time in the entry's gear: Bear Form swings 2.5 s, Cat Form 1.0 s (the forms replace the weapon)."""
+def mh_speed(cls, entry, repo, items=None):
+    """The main hand's swing time in the entry's gear (or `items`, a build's own set in the pages' setting): Bear Form swings 2.5 s, Cat
+    Form 1.0 s (the forms replace the weapon)."""
     if cls == "druid":
         return 2.5 if entry.get("tank") else 1.0
     try:
-        g = R.sim_path(entry["gear"])
-        g = pathlib.Path(g) if pathlib.Path(g).is_absolute() else repo / entry["gear"]
-        items = json.load(open(g, encoding="utf-8")).get("items") or []
+        if items is None:
+            g = R.sim_path(entry["gear"])
+            g = pathlib.Path(g) if pathlib.Path(g).is_absolute() else repo / entry["gear"]
+            items = json.load(open(g, encoding="utf-8")).get("items") or []
         mh = (items[14] or {}).get("id") if len(items) > 14 else None
         if not _DB:
             _DB.update({int(x["id"]): x for x in json.load(open(repo / "assets/database/db.json", encoding="utf-8")).get("items", [])})
@@ -449,10 +451,10 @@ def fresh_conversion(cls, path, repo, entry=None):
     return out
 
 
-def fingerprint(entry, repo, builds):
-    """The rotations' and the gear's content, the builds' talents and the simulator's switches: a record is current while it holds
-    (run.play_fingerprint, which run.py --all and the pages read too)."""
-    return R.play_fingerprint(entry, repo, builds)
+def fingerprint(entry, repo, builds, page=None):
+    """The rotations' and the gear's content, the builds' talents and the simulator's switches, each build's own set in the pages'
+    setting (2026-11-24): a record is current while it holds (run.play_fingerprint, which run.py --all and the pages read too)."""
+    return R.play_fingerprint(entry, repo, builds, page)
 
 
 def same(a, b):
@@ -482,10 +484,15 @@ def check_entry(cls, ename, entry, repo, fights, switches=True):
         if not tank:
             return round(r.get("dps") or 0, 2)
         return tuple(round(v, 2) for k, v in sorted(r.items()) if isinstance(v, (int, float)) and not isinstance(v, bool))
-    base = A.bench(entry, repo, [{"label": b, "talents": t} for b, t in strings.items()], fights, 1, "raid", tag)
+    # (2026-11-24) the pages' setting: each build in its own spec's list set when the entry has the page record (run.page_gear)
+    page = R.page_gear(cls, ename)
+
+    def gb(b, t, **kw):
+        return dict({"label": b, "talents": t, **kw}, **({"gear_json": {"items": page[b]}} if b in page else {}))
+    base = A.bench(entry, repo, [gb(b, t) for b, t in strings.items()], fights, 1, "raid", tag)
     apl = json.load(open(R.apl_path(entry, repo, "raid"), encoding="utf-8"))
     lines = cast_lines(apl)
-    res = {"fingerprint": fingerprint(entry, repo, strings), "fights": fights, "rotation": R.apl_label(entry, repo, "raid"), "builds": {}}
+    res = {"fingerprint": fingerprint(entry, repo, strings, page), "fights": fights, "setting": "page" if page else "entry", "rotation": R.apl_label(entry, repo, "raid"), "builds": {}}
     key = f"{cls}:{ename}"
     sw_list = [] if tank or not switches else [s for s in ROLE_SWITCHES.get(key, ROLE_SWITCHES.get(cls, []))
                                                   if s not in NOT_CLASS_OWN.get(key, [])]
@@ -500,7 +507,7 @@ def check_entry(cls, ename, entry, repo, fights, switches=True):
                          "scorpid_sting", "thunder_clap", "demoralizing_roar", "demoralizing_shout"}
         e2["buffs_off"] = list(e2.get("buffs_off") or []) + [g for g in group if g not in debuff_fields]
         e2["debuffs_off"] = list(e2.get("debuffs_off") or []) + [g for g in group if g in debuff_fields]
-        sw_rows["+".join(group)] = A.bench(e2, repo, [{"label": b, "talents": t} for b, t in strings.items()], fights, 1, "raid", tag)
+        sw_rows["+".join(group)] = A.bench(e2, repo, [gb(b, t) for b, t in strings.items()], fights, 1, "raid", tag)
     # every talent at full rank, as apl_validate --all-talents: a talent the build lacks is (a)'s "talent not taken", not an unknown cast
     rot_fail = validate_unknown(cls, ename, entry, repo, "-".join("".join(str(t["maxPoints"]) for t in tr["talents"]) for tr in trees_sim))
     conv = []
@@ -540,7 +547,7 @@ def check_entry(cls, ename, entry, repo, fights, switches=True):
     sims, simname = simulator_rotations(cls, ename, repo, apl)
     sim_rows = {}   # {build: [row under each simulator rotation]}
     for k, (srot, sname) in enumerate(sims):
-        rr = A.bench(entry, repo, [{"label": b, "talents": t, "apl_json": srot} for b, t in strings.items()], fights, 1, "raid", f"{tag}-sim{k}")
+        rr = A.bench(entry, repo, [gb(b, t, apl_json=srot) for b, t in strings.items()], fights, 1, "raid", f"{tag}-sim{k}")
         for b in strings:
             if rr.get(b) and not rr[b].get("error"):
                 sim_rows.setdefault(b, []).append((sname, rr[b]))
@@ -550,7 +557,7 @@ def check_entry(cls, ename, entry, repo, fights, switches=True):
     except ValueError:
         too_good_notes = {}
     qtag = R.queue_ids(cls)
-    spd = mh_speed(cls, entry, repo)
+    spd_entry = mh_speed(cls, entry, repo)
     rot_casts = {(x[2], x[3]) for x in FB.casts(apl)}
     offg = set(OFF_GCD.get(cls) or [])
     all_cs, raw_cs = {}, {}
@@ -563,6 +570,7 @@ def check_entry(cls, ename, entry, repo, fights, switches=True):
     for b in bids:
         row = base.get(b) or {}
         cs = all_cs[b]
+        spd = mh_speed(cls, entry, repo, page.get(b)) if b in page else spd_entry
         have = flat(data[b]["allocation"])
         nbh = no_better_home(cls, b, have)
         f = {"dps": round(row.get("dps") or 0, 2), "never_cast": [], "abilities": [], "zero_talents": [], "inert_switches": [], "fail": []}
@@ -595,7 +603,8 @@ def check_entry(cls, ename, entry, repo, fights, switches=True):
                         f["fail"].append(txt + ": suspect until the casts explain it (raidsim/too-good-notes.json)")
         # the build without each talent, first: an ability whose casts are booked under another id (Swift Judgement under the judged
         # seal, as Judgement) is used when its removal changes the result
-        rm = A.bench(entry, repo, [{"label": t, "talents": R.talents_string(trees_sim, {k: v for k, v in have.items() if k != t})} for t in have],
+        rm = A.bench(entry, repo, [{"label": t, "talents": R.talents_string(trees_sim, {k: v for k, v in have.items() if k != t}),
+                                    **({"gear_json": {"items": page[b]}} if b in page else {})} for t in have],
                      fights, 1, "raid", tag)
         ref = val(row)
         matters = {t for t in have if rm.get(t) and val(rm[t]) != ref}

@@ -1,0 +1,13 @@
+{
+ "note": "Enchant ties the records cannot say yet (the audit session's rulings, 2026-11-24): two enchants on the same item within gear_tiers.CLOSE_CALL (0.2%) of each other on either seed at the confirm budget, the page's set otherwise unchanged. gear_links.py marks every set of the list family (main, no-PvP, Alliance, Horde, rank) whose slot holds the same item and the shown enchant; gear_tables prints \"A or B (a tie in the simulator[; clause])\", the measured leader first in the True lists. The page says nothing this file does not hold.",
+ "ties": [
+  {"class": "hunter", "spec": "Survival", "list": "prebis", "slot": 14, "item": 6622, "shown": 803, "other": 1900,
+   "fights": 12000, "build": "survival-raptor-raid", "entry": "survival-pet-raid", "date": "2026-11-24",
+   "dps": {"1": {"803": 977.02, "1900": 973.95}, "2": {"803": 976.36, "1900": 975.08}},
+   "clause": "Crusader also heals you, which the simulator does not count"},
+  {"class": "hunter", "spec": "Survival", "list": "bis", "slot": 14, "item": 6622, "shown": 803, "other": 1900,
+   "fights": 12000, "build": "survival-raptor-raid", "entry": "survival-pet-raid", "date": "2026-11-24",
+   "dps": {"1": {"803": 978.43, "1900": 976.97}, "2": {"803": 978.22, "1900": 976.61}},
+   "clause": "Crusader also heals you, which the simulator does not count"}
+ ]
+}

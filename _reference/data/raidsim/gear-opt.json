@@ -2265,59 +2265,92 @@
    "paladin/shockadin-raid"
   ],
   "evaluated_on": [
-   "ret-dps: retribution-open-raid",
-   "shockadin-raid: shockadin-open-raid"
+   "ret-dps: retribution-unsealed-wrath-raid",
+   "shockadin-raid: shockadin-holy-shock-raid"
   ],
   "weights": {
-   "PseudoStatMainHandDps": 1.097,
-   "StatAgility": 0.1732,
-   "StatArmorPenetration": 0.0094,
-   "StatAttackPower": 0.0849,
-   "StatCritRating": 0.2707,
-   "StatExpertiseRating": 0.3493,
-   "StatHasteRating": 0.2003,
-   "StatHitRating": 0.5479,
-   "StatHolyDamage": 0.2355,
-   "StatIntellect": 0.305,
-   "StatSpellDamage": 0.2355,
-   "StatSpirit": 0.0775,
-   "StatStrength": 0.1867
+   "PseudoStatMainHandDps": 1.1307,
+   "StatAgility": 0.1849,
+   "StatArmorPenetration": 0.0098,
+   "StatAttackPower": 0.0871,
+   "StatCritRating": 0.2759,
+   "StatExpertiseRating": 0.3425,
+   "StatHasteRating": 0.1914,
+   "StatHitRating": 0.529,
+   "StatHolyDamage": 0.2438,
+   "StatIntellect": 0.3961,
+   "StatSpellDamage": 0.2438,
+   "StatSpirit": 0.0367,
+   "StatStrength": 0.1917
   },
   "trinkets": [
    "Talisman of Ephemeral Power",
-   "Blackhand's Breadth"
+   "Heart of Wyrmthalak"
   ],
   "trinket_screen": {
-   "Talisman of Ephemeral Power (18820)": 1.0183,
-   "Blackhand's Breadth (13965)": 1.0131,
-   "Weakness Analyzer (272438)": 1.0124,
-   "Burst of Knowledge (11832)": 1.0096,
-   "Jewel of the Guard Captain (270225)": 1.0085,
-   "Briarwood Reed (12930)": 1.0085,
-   "Shard of the Splithooves (10659)": 1.0071,
-   "Theka's Last Breath (274641)": 1.0071,
-   "Hand of Justice (11815)": 1.007,
-   "Adaptive Combat Assistant (272437)": 1.007,
-   "Enriched Seal (271903)": 1.0062,
-   "Darkspear Voodoo Seal (272061)": 1.0062,
-   "Everlook Pathcarver (274759)": 1.0055,
-   "Everlook Delivery Bot (274760)": 1.0054,
-   "Counterattack Lodestone (18537)": 1.0048,
-   "Serenity Field (272439)": 1.0035,
-   "Vigilance Charm (18370)": 1.0033,
-   "Enriched Seal (271905)": 1.0032,
-   "Darkspear Voodoo Seal (272059)": 1.0032,
-   "Rune of the Guard Captain (19120)": 1.0025,
-   "Cleansed Vilebranch Medallion (270275)": 1.0025,
-   "Molten Heart of the Mountain (249470)": 1.0024,
-   "Worgenbane Talisman (273643)": 1.0022,
+   "Talisman of Ephemeral Power (18820)": 1.0197,
+   "Heart of Wyrmthalak (22321)": 1.0137,
+   "Blackhand's Breadth (13965)": 1.0133,
+   "Weakness Analyzer (272438)": 1.0127,
+   "Smolderweb's Eye (13213)": 1.0112,
+   "Frozen Heart of the Mountain (249469)": 1.0107,
+   "Rune of the Guard Captain (19120)": 1.0104,
+   "Cleansed Vilebranch Medallion (270275)": 1.0104,
+   "Jewel of the Guard Captain (270225)": 1.0093,
+   "Briarwood Reed (12930)": 1.0092,
+   "Adaptive Combat Assistant (272437)": 1.0085,
+   "Hand of Justice (11815)": 1.0085,
+   "Cannonball Runner (13382)": 1.0062,
+   "Counterattack Lodestone (18537)": 1.0053,
+   "Burst of Knowledge (11832)": 1.0051,
+   "Everlook Delivery Bot (274760)": 1.005,
+   "Everlook Pathcarver (274759)": 1.0048,
+   "Serenity Field (272439)": 1.0047,
+   "Shard of the Splithooves (10659)": 1.0047,
+   "Theka's Last Breath (274641)": 1.0047,
+   "Enriched Seal (271903)": 1.0042,
+   "Darkspear Voodoo Seal (272061)": 1.0042,
+   "Vigilance Charm (18370)": 1.0039,
+   "Enriched Seal (271905)": 1.0031,
+   "Darkspear Voodoo Seal (272059)": 1.0031,
+   "Eye of the Beast (13968)": 1.0031,
+   "Draconic Infused Emblem (22268)": 1.003,
+   "Worgenbane Talisman (273643)": 1.0023,
+   "Molten Heart of the Mountain (249470)": 1.0022,
    "Roogug's Severed Head (274152)": 1.0016,
-   "Draconic Infused Emblem (22268)": 1.0012,
-   "Alchemist's Stone (13503)": 1.0011,
-   "Eye of the Beast (13968)": 1.0006,
-   "Frozen Heart of the Mountain (249469)": 1.0006,
-   "Smolderweb's Eye (13213)": 1.0004,
-   "Cannonball Runner (13382)": 1.0001,
+   "Alchemist's Stone (13503)": 1.0014,
+   "Minor Recombobulator (4381)": 1.0002,
+   "Gnomish Universal Remote (7506)": 1.0002,
+   "Force of Will (11810)": 1.0002,
+   "Heart of the Scale (13164)": 1.0002,
+   "Ramstein's Lightning Bolts (13515)": 1.0002,
+   "The Lion Horn of Stormwind (14557)": 1.0002,
+   "Arcanite Dragonling (16022)": 1.0002,
+   "Heart of Noxxion (17744)": 1.0002,
+   "Onyxia Blood Talisman (18406)": 1.0002,
+   "Gyrofreeze Ice Reflector (18634)": 1.0002,
+   "Major Recombobulator (18637)": 1.0002,
+   "Hyper-Radiant Flame Reflector (18638)": 1.0002,
+   "Essence of the Pure Flame (18815)": 1.0002,
+   "Arena Grand Master (19024)": 1.0002,
+   "Talisman of Arathor (20071)": 1.0002,
+   "Defiler's Talisman (20072)": 1.0002,
+   "Defiler's Talisman (21115)": 1.0002,
+   "Defiler's Talisman (21116)": 1.0002,
+   "Talisman of Arathor (21117)": 1.0002,
+   "Talisman of Arathor (21118)": 1.0002,
+   "Talisman of Arathor (21119)": 1.0002,
+   "Defiler's Talisman (21120)": 1.0002,
+   "Defender of the Timbermaw (21326)": 1.0002,
+   "EZ-Thro Field Transporter: Gadgetzan (260819)": 1.0002,
+   "SAF-T Emergency Ripper: Everlook (260820)": 1.0002,
+   "EZ and SAF Field Transporter: Mt. Hyjal (260821)": 1.0002,
+   "Gnomish Poultryizer (260824)": 1.0002,
+   "Defender's Grip Stabilizer (272440)": 1.0002,
+   "Cursed Murloc Eye (273840)": 1.0002,
+   "The Desert Rose (274648)": 1.0002,
+   "Mark of the Red Flight (282778)": 1.0002,
+   "Lookie's Spyglass (273298)": 1.0,
    "Dog Whistle (3456)": 1.0,
    "Demon's Blood (10779)": 1.0,
    "Smoking Heart of the Mountain (11811)": 1.0,
@@ -2328,65 +2361,32 @@
    "Relentless Raider's Seal (272060)": 1.0,
    "Relentless Raider's Seal (272062)": 1.0,
    "Parachute-Priest Pager (274761)": 1.0,
-   "Lookie's Spyglass (273298)": 0.9999,
-   "Minor Recombobulator (4381)": 0.9993,
-   "Gnomish Universal Remote (7506)": 0.9993,
-   "Force of Will (11810)": 0.9993,
-   "Heart of the Scale (13164)": 0.9993,
-   "Ramstein's Lightning Bolts (13515)": 0.9993,
-   "The Lion Horn of Stormwind (14557)": 0.9993,
-   "Arcanite Dragonling (16022)": 0.9993,
-   "Heart of Noxxion (17744)": 0.9993,
-   "Onyxia Blood Talisman (18406)": 0.9993,
-   "Gyrofreeze Ice Reflector (18634)": 0.9993,
-   "Major Recombobulator (18637)": 0.9993,
-   "Hyper-Radiant Flame Reflector (18638)": 0.9993,
-   "Essence of the Pure Flame (18815)": 0.9993,
-   "Arena Grand Master (19024)": 0.9993,
-   "Talisman of Arathor (20071)": 0.9993,
-   "Defiler's Talisman (20072)": 0.9993,
-   "Defiler's Talisman (21115)": 0.9993,
-   "Defiler's Talisman (21116)": 0.9993,
-   "Talisman of Arathor (21117)": 0.9993,
-   "Talisman of Arathor (21118)": 0.9993,
-   "Talisman of Arathor (21119)": 0.9993,
-   "Defiler's Talisman (21120)": 0.9993,
-   "Defender of the Timbermaw (21326)": 0.9993,
-   "Heart of Wyrmthalak (22321)": 0.9993,
-   "EZ-Thro Field Transporter: Gadgetzan (260819)": 0.9993,
-   "SAF-T Emergency Ripper: Everlook (260820)": 0.9993,
-   "EZ and SAF Field Transporter: Mt. Hyjal (260821)": 0.9993,
-   "Gnomish Poultryizer (260824)": 0.9993,
-   "Defender's Grip Stabilizer (272440)": 0.9993,
-   "Cursed Murloc Eye (273840)": 0.9993,
-   "The Desert Rose (274648)": 0.9993,
-   "Mark of the Red Flight (282778)": 0.9993,
-   "Second Wind (11819)": 0.993,
-   "Mindtap Talisman (18371)": 0.9777
+   "Second Wind (11819)": 0.9947,
+   "Mindtap Talisman (18371)": 0.9772
   },
   "race_seed1": {
    "all-slots": 1.0,
-   "keep-sets-and-effects": 1.007782278115306
+   "keep-sets-and-effects": 0.9886212351907788
   },
   "confirm_seed2": {
-   "all-slots": 1.0,
-   "keep-sets-and-effects": 1.0060758916516868
+   "keep-sets-and-effects": 1.0,
+   "all-slots": 1.012269722349016
   },
-  "chosen": "keep-sets-and-effects",
-  "gain": 0.00607589165168676,
+  "chosen": "all-slots",
+  "gain": 0.012269722349016021,
   "current_in_pool": false,
-  "ilvl_before": 63.6,
-  "ilvl_after": 62.5,
+  "ilvl_before": 62.5,
+  "ilvl_after": 64.0,
   "items": [
    {
-    "id": 250599,
+    "id": 252605,
     "enchant": 1506
    },
    {
-    "id": 18404
+    "id": 18814
    },
    {
-    "id": 13374
+    "id": 272957
    },
    {
     "id": 272411,
@@ -2397,18 +2397,18 @@
     "enchant": 1891
    },
    {
-    "id": 16714,
+    "id": 12936,
     "enchant": 1885
    },
    {
-    "id": 16672,
+    "id": 273909,
     "enchant": 927
    },
    {
     "id": 18405
    },
    {
-    "id": 22385,
+    "id": 252486,
     "enchant": 1506
    },
    {
@@ -2425,7 +2425,7 @@
     "id": 18820
    },
    {
-    "id": 13965
+    "id": 22321
    },
    {
     "id": 19167,
@@ -2439,36 +2439,41 @@
   "changed": [
    {
     "slot": 0,
-    "from": "Black Dragonscale Helm",
-    "to": "Stalwart Helm"
+    "from": "Stalwart Helm",
+    "to": "Black Dragonscale Helm"
    },
    {
-    "slot": 4,
-    "from": "Earthpower Vest",
-    "to": "Soulforge Breastplate"
+    "slot": 1,
+    "from": "Onyxia Tooth Pendant",
+    "to": "Choker of the Fire Lord"
+   },
+   {
+    "slot": 2,
+    "from": "Soulstealer Mantle",
+    "to": "Theramore Shoulderguards"
    },
    {
     "slot": 5,
-    "from": "Rockfury Bracers",
-    "to": "Wildheart Bracers"
+    "from": "Wildheart Bracers",
+    "to": "Battleborn Armbraces"
    },
    {
     "slot": 6,
-    "from": "Theramore Handwraps",
-    "to": "Gauntlets of Elements"
+    "from": "Gauntlets of Elements",
+    "to": "Justice Gauntlets"
    },
    {
-    "slot": 11,
-    "from": "Band of Earthen Might",
-    "to": "Dragonslayer's Signet"
+    "slot": 8,
+    "from": "Titanic Leggings",
+    "to": "Ironfeather Leggings"
    },
    {
-    "slot": 14,
-    "from": "Fist of Cenarius",
-    "to": "Blackfury"
+    "slot": 13,
+    "from": "Blackhand's Breadth",
+    "to": "Heart of Wyrmthalak"
    }
   ],
-  "date": "2026-11-18"
+  "date": "2026-11-24"
  },
  "_reference/data/raidsim/gear_sets/forever/shaman-enhancement-phase_1.p1opt.gear.json": {
   "gear": "_reference/data/raidsim/gear_sets/forever/shaman-enhancement-phase_1.p1opt.gear.json",

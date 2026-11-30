@@ -73,6 +73,23 @@ PROFICIENCY = {"priest": {"one": {2, 4}, "two": {8}, "shield": False, "ranged": 
                "paladin": {"one": {1, 4, 9}, "two": {1, 4, 6, 9}, "shield": True, "ranged": 7}}
 
 
+def _client_proficiency():
+    """(2026-11-25, the audit session's point 2) the one- and two-handed weapon types from the client's own tables
+    (raidsim/class-weapons.json: SkillRaceClassInfo, client 71091), over the hand-kept Classic table above; it added the druid's polearms."""
+    p = pathlib.Path(__file__).resolve().parents[1] / "raidsim" / "class-weapons.json"
+    if not p.exists():
+        return
+    cw = json.load(open(p, encoding="utf-8"))["classes"]
+    for cls, P in PROFICIENCY.items():
+        m = cw[cls]["melee"]
+        P["one"] = {int(k) for k, h in m.items() if int(k) not in (5, 7) and (h is None or set(h) & {1, 2})}
+        P["two"] = {int(k) for k, h in m.items() if int(k) not in (2, 3, 5, 7) and (h is None or 4 in h)}
+        P["shield"] = "7" in m
+
+
+_client_proficiency()
+
+
 def log(m):
     print(m, flush=True)
 
@@ -487,6 +504,13 @@ def run_spec(cls, spec, a, B, rec, out_dir):
             s1, n1 = choose(cls, items, wd, tier, gs[1])
             st1 = gear_stats(s1)
             w1, c1, c1se = measure_weights(lab, lab_gear(st1), wseeds, B["weight_steps"], B["boot"])
+            # (2026-11-26, the audit session's condition b) the leading stat of the reference weights (the default set's) must not come
+            # back zero or missing at the first set, and not every weight zero: a make on such weights picks blind
+            fam0 = [k for k in w0 if "heal" in k.lower() or "spell" in k.lower()]   # healing power leads, not a capped stat
+            lead0 = max(fam0 or list(w0), key=lambda k: abs(w0[k]["w"])) if w0 else None
+            if not any(abs(v["w"]) > 0 for v in w1.values()) or (lead0 and abs((w1.get(lead0) or {}).get("w", 0.0)) <= 0):
+                raise SystemExit(f"STOP {cls} {spec} {tier}: the healer's weights at the first set lack the reference's leading stat "
+                                 f"{lead0} (or are all zero)")
             log(f"  {tier}: first set " + ", ".join(f"{k} {st1[k]:g}" for k in LAB_KEYS) + f"; capacity {c1:.4f}; weights there: "
                 + ", ".join(f"{k} {v['w']:.2e}±{v['se']:.1e}" for k, v in w1.items()))
             s2, n2 = choose(cls, items, {k: v["w"] for k, v in w1.items()}, tier, gs[1])
@@ -516,19 +540,33 @@ def run_spec(cls, spec, a, B, rec, out_dir):
                     chosen, notes = [dict(x) for x in sets[lower]["items"]], list(sets[lower]["notes"] or [])
                     ladder["taken"] = True
                 log(f"  {tier}: the {lower} set races the chosen set: ratio {ladder['ratio']:.4f} -> " + ("the lower set" if ladder.get("taken") else "the chosen set"))
-            names, ilvl, rows = describe(chosen)
             p = out_dir / f"{cls}-{spec_slug(cls, spec)}-{tier}.gear.json"
+            # (2026-11-25, the audit session's ruling 1) the set before the lane (WOW_FOREVER_BEFORE_DIR), re-filled until it can be worn
+            # under today's rules from the chosen set, races the chosen set on capacity and is kept when ahead
+            bl = GT.before_lane(p)
+            before = None
+            if bl:
+                blr, _ = GT.refill(cls, bl, GT.norm17(chosen), gs[0], lambda i: i in gs[0] and pool(gs[0][i]))
+                if blr and not GT.list_guard(GT.norm17(blr), tier, gs[0], gs[1], repo(), cls=cls) and blr != GT.norm17(chosen):
+                    bc = lab.caps({"chosen": lab_gear(gear_stats(chosen)), "before": lab_gear(gear_stats(blr))}, vseeds, B["verify_steps"])
+                    before = {"ratio": tail_mean(bc["before"]) / tail_mean(bc["chosen"])}
+                    if before["ratio"] > 1.0:
+                        chosen, notes = [dict(x) for x in blr], ["the set before the lane, re-filled"]
+                        before["taken"] = True
+                    log(f"  {tier}: the set before the lane races the chosen set: ratio {before['ratio']:.4f} -> "
+                        + ("the set before the lane" if before.get("taken") else "the chosen set"))
+            names, ilvl, rows = describe(chosen)
             bad = GT.list_guard(GT.norm17(chosen), tier, gs[0], gs[1], repo(), cls=cls)   # (2026-11-23) fatal before the file is written
             if bad:
                 raise SystemExit(f"FATAL {p.name}: the healer's set breaks its list's rule: " + "; ".join(bad))
             p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_text(json.dumps({"items": chosen, "list": GT.GL.LABEL.get(tier, tier), "rules": GT.GL.RULES}, indent=1) + "\n",
+            p.write_text(json.dumps({"items": chosen, "list": GT.GL.LABEL.get(tier, tier), "rules": GT.GL.RULES, "maker_fp": GT.MF.fingerprint()}, indent=1) + "\n",
                          encoding="utf-8")
             weights[tier] = {"gear": lab_gear(st1), "capacity": c1, "capacity_se": c1se, "weights": w1}
             ctx = GT.rules_ctx(gs[1], repo())   # (2026-11-23: the three lists; healer-lab weights are not the simulator's, so no alternatives)
             sets[tier] = {"gear": p.relative_to(ROOT).as_posix(), "items": chosen, "names": names, "ilvl": ilvl, "rows": rows,
                           "stats": gear_stats(chosen), "notes": notes, "refresh_race": race, "ladder": ladder, "pool_items": len(items),
-                          "list": GT.GL.LABEL.get(tier, tier), "rules": GT.GL.RULES,
+                          "list": GT.GL.LABEL.get(tier, tier), "rules": GT.GL.RULES, "maker_fp": GT.MF.fingerprint(),
                           **({"currency_cost": cc} if (cc := GT.GL.currency_cost(chosen, gs[0])) else {}),   # (Pix Xizzix's Reals)
                           "kinds": {str(i): [k for k, _ in GT.GL.item_kinds(gs[0][x["id"]], ctx)] for i, x in enumerate(chosen)
                                     if x and x.get("id") in gs[0]}}

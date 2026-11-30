@@ -124,7 +124,9 @@ def main():
         if not scored:
             print(f"   no result for any candidate: {res}", flush=True)
             continue
-        k, al, dps = max(scored, key=lambda x: x[2])
+        # (2026-11-23 night, the audit session) the tier row is the page's pick with its own number whenever the pick was raced: no other
+        # build is shown in its place on a one-seed lead (the bar is 0.5% on two seeds, and the lists are made for the pick's talents)
+        k, al, dps = next((x for x in scored if x[0] == "page pick"), None) or max(scored, key=lambda x: x[2])
         split = "/".join(str(sum(r for _, r in v)) for v in al.values())
         rec.setdefault("search", {})["dungeon-raid"] = {
             "class": cls, "spec": spec, "setting": "raid", "entry": entry, "date": TODAY, "commit": commit,

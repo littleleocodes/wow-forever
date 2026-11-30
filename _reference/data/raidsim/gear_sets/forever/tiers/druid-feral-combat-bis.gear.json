@@ -1,30 +1,31 @@
 {
  "items": [
   {
-   "id": 279253,
+   "id": 226792,
    "enchant": 1508
   },
   {
-   "id": 19491
+   "id": 19491,
+   "enchant": 904
   },
   {
-   "id": 271955
+   "id": 226790
   },
   {
    "id": 13340,
-   "enchant": 849
+   "enchant": 7667
   },
   {
    "id": 252484,
    "enchant": 1891
   },
   {
-   "id": 18375,
-   "enchant": 1885
+   "id": 226788,
+   "enchant": 7656
   },
   {
    "id": 271948,
-   "enchant": 1887
+   "enchant": 2563
   },
   {
    "id": 272396
@@ -34,28 +35,32 @@
    "enchant": 1508
   },
   {
-   "id": 12553,
+   "id": 226794,
    "enchant": 1887
-  },
-  {
-   "id": 18821
   },
   {
    "id": 272408
   },
   {
+   "id": 19325
+  },
+  {
    "id": 13965
   },
   {
-   "id": 18537
+   "id": 280065
   },
   {
-   "id": 19170,
+   "id": 19323,
    "enchant": 1900
   },
   {},
   {
-   "id": 23197
+   "id": 220606
   }
- ]
+ ],
+ "list": "True BiS",
+ "rules": "lists-2026-11-25",
+ "ladder": "the prebis set (as made): no item of the larger pool beat it on seed 2 (previous 1.0000 against 1.0000)",
+ "feedback": "the outside lists' swap (2026-11-27, (o)): Theramore Gloves (wowhead) in slot 6, ahead of the shown set on both seeds (1005.62 / 1005.71 against 1002.3 / 1002.48, 12000 fights)"
 }

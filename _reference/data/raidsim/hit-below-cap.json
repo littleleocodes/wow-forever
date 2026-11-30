@@ -1,223 +1,255 @@
 {
- "date": "2026-11-19",
+ "date": "2026-11-24",
  "iterations": 6000,
  "unit": "DPS per point (the ML record's weights' unit)",
  "specs": {
   "druid-balance": {
-   "gear_hit_rating": 20,
-   "hit_below_cap": 0.6954,
-   "spell_damage": 0.6139,
+   "gear_hit_rating": 40,
+   "hit_below_cap": 0.6321,
+   "spell_damage": 0.6255,
    "attack_power": 0,
-   "at_bis": 0.6526,
-   "date": "2026-11-19"
+   "at_bis": 0.7586,
+   "date": "2026-11-24"
   },
   "druid-feral-combat": {
-   "gear_hit_rating": 10,
-   "hit_below_cap": 0.531,
+   "gear_hit_rating": 20,
+   "hit_below_cap": 0.5998,
    "spell_damage": 0,
-   "attack_power": 0.26,
-   "at_bis": 0.557,
-   "date": "2026-11-19"
+   "attack_power": 0.2698,
+   "at_bis": 0.6411,
+   "date": "2026-11-24"
+  },
+  "hunter-beast-mastery": {
+   "gear_hit_rating": 80,
+   "hit_below_cap": 0.9039,
+   "spell_damage": 0,
+   "attack_power": 0,
+   "at_bis": 0.8611,
+   "date": "2026-11-24"
   },
   "hunter-hybrid-beast-mastery-marksmanship": {
-   "gear_hit_rating": 90,
-   "hit_below_cap": 1.0135,
+   "gear_hit_rating": 70,
+   "hit_below_cap": 0.9357,
    "spell_damage": 0,
    "attack_power": 0,
-   "at_bis": 0.8826,
-   "date": "2026-11-19"
+   "at_bis": 0.8619,
+   "date": "2026-11-24"
+  },
+  "hunter-hybrid-beast-mastery-survival": {
+   "gear_hit_rating": 70,
+   "hit_below_cap": 1.2532,
+   "spell_damage": 0,
+   "attack_power": 0.2128,
+   "at_bis": 0.552,
+   "date": "2026-11-24"
   },
   "hunter-marksmanship": {
-   "gear_hit_rating": 50,
-   "hit_below_cap": 0.848,
+   "gear_hit_rating": 80,
+   "hit_below_cap": 1.1204,
    "spell_damage": 0,
    "attack_power": 0,
-   "at_bis": 1.0567,
-   "date": "2026-11-19"
+   "at_bis": 0.9499,
+   "date": "2026-11-24"
   },
   "hunter-survival": {
-   "gear_hit_rating": 70,
-   "hit_below_cap": 0.9896,
+   "gear_hit_rating": 80,
+   "hit_below_cap": 1.3314,
    "spell_damage": 0,
-   "attack_power": 0.2149,
-   "at_bis": 0.5902,
-   "date": "2026-11-19"
+   "attack_power": 0.1886,
+   "at_bis": 0.4174,
+   "date": "2026-11-24"
   },
   "mage-arcane": {
-   "gear_hit_rating": 70,
-   "hit_below_cap": 0.7754,
-   "spell_damage": 0.4563,
+   "gear_hit_rating": 69,
+   "hit_below_cap": 1.0464,
+   "spell_damage": 0.5654,
    "attack_power": 0,
-   "at_bis": 0.8743,
-   "date": "2026-11-19"
+   "at_bis": 0.9066,
+   "date": "2026-11-24"
   },
   "mage-fire": {
-   "gear_hit_rating": 60,
-   "hit_below_cap": 1.1967,
-   "spell_damage": 0.6151,
+   "gear_hit_rating": 79,
+   "hit_below_cap": 1.1459,
+   "spell_damage": 0.6467,
    "attack_power": 0,
-   "at_bis": 1.1472,
-   "date": "2026-11-19"
+   "at_bis": 1.1071,
+   "date": "2026-11-24"
   },
   "mage-frost": {
-   "gear_hit_rating": 50,
-   "hit_below_cap": 0.76,
-   "spell_damage": 0.4999,
+   "gear_hit_rating": 98,
+   "hit_below_cap": 0.971,
+   "spell_damage": 0.5883,
    "attack_power": 0,
-   "at_bis": 0.6617,
-   "date": "2026-11-19"
+   "at_bis": 0.9449,
+   "date": "2026-11-24"
   },
   "mage-hybrid-arcane-frost": {
    "gear_hit_rating": 60,
-   "hit_below_cap": 0.6566,
-   "spell_damage": 0.4583,
+   "hit_below_cap": 0.8407,
+   "spell_damage": 0.5004,
    "attack_power": 0,
-   "at_bis": 0.7359,
-   "date": "2026-11-19"
+   "at_bis": 0.7371,
+   "date": "2026-11-24"
   },
   "mage-hybrid-fire-frost": {
-   "gear_hit_rating": 35,
-   "hit_below_cap": 0.933,
-   "spell_damage": 0.5675,
+   "gear_hit_rating": 50,
+   "hit_below_cap": 1.074,
+   "spell_damage": 0.6831,
    "attack_power": 0,
-   "at_bis": 1.0845,
-   "date": "2026-11-19"
+   "at_bis": 0.9712,
+   "date": "2026-11-24"
+  },
+  "paladin-hybrid-holy-retribution": {
+   "gear_hit_rating": 80,
+   "hit_below_cap": 0.9075,
+   "spell_damage": 0.424,
+   "attack_power": 0.1117,
+   "at_bis": 0.9507,
+   "date": "2026-11-24"
   },
   "paladin-hybrid-protection-retribution": {
-   "gear_hit_rating": 145,
-   "hit_below_cap": 0.7664,
-   "spell_damage": 0.2485,
-   "attack_power": 0.1462,
-   "at_bis": 0.8056,
-   "date": "2026-11-19"
+   "gear_hit_rating": 90,
+   "hit_below_cap": 1.2091,
+   "spell_damage": 0.2486,
+   "attack_power": 0.175,
+   "at_bis": 1.0683,
+   "date": "2026-11-24"
   },
   "paladin-retribution": {
-   "gear_hit_rating": 99,
-   "hit_below_cap": 0.7378,
-   "spell_damage": 0.2403,
-   "attack_power": 0.1358,
-   "at_bis": 1.0792,
-   "date": "2026-11-19"
+   "gear_hit_rating": 90,
+   "hit_below_cap": 1.3704,
+   "spell_damage": 0.3024,
+   "attack_power": 0.1816,
+   "at_bis": 1.2509,
+   "date": "2026-11-24"
   },
   "priest-hybrid-discipline-holy": {
    "gear_hit_rating": 20,
-   "hit_below_cap": 0.25,
-   "spell_damage": 0.4952,
+   "hit_below_cap": 0.2756,
+   "spell_damage": 0.5009,
    "attack_power": 0,
-   "at_bis": 0.2331,
-   "date": "2026-11-19"
+   "at_bis": 0.2923,
+   "date": "2026-11-24"
   },
   "priest-shadow": {
-   "gear_hit_rating": 20,
-   "hit_below_cap": 0.5637,
-   "spell_damage": 0.4825,
+   "gear_hit_rating": 30,
+   "hit_below_cap": 0.5555,
+   "spell_damage": 0.4954,
    "attack_power": 0,
-   "at_bis": 0.6153,
-   "date": "2026-11-19"
+   "at_bis": 0.4959,
+   "date": "2026-11-24"
   },
   "rogue-assassination": {
-   "gear_hit_rating": 77,
-   "hit_below_cap": 0.8821,
+   "gear_hit_rating": 72,
+   "hit_below_cap": 0.9974,
    "spell_damage": 0,
-   "attack_power": 0.2129,
-   "at_bis": 0.5397,
-   "date": "2026-11-19"
+   "attack_power": 0.2426,
+   "at_bis": 0.448,
+   "date": "2026-11-24"
   },
   "rogue-combat": {
-   "gear_hit_rating": 87,
-   "hit_below_cap": 0.8779,
+   "gear_hit_rating": 83,
+   "hit_below_cap": 0.6935,
    "spell_damage": 0,
-   "attack_power": 0.2152,
-   "at_bis": 0.4797,
-   "date": "2026-11-19"
+   "attack_power": 0.2533,
+   "at_bis": 0.5518,
+   "date": "2026-11-24"
   },
   "rogue-hybrid-assassination-combat": {
-   "gear_hit_rating": 87,
-   "hit_below_cap": 1.0458,
+   "gear_hit_rating": 83,
+   "hit_below_cap": 0.7263,
    "spell_damage": 0,
-   "attack_power": 0.2316,
-   "at_bis": 0.5641,
-   "date": "2026-11-19"
+   "attack_power": 0.2505,
+   "at_bis": 0.5425,
+   "date": "2026-11-24"
   },
   "rogue-hybrid-assassination-subtlety": {
-   "gear_hit_rating": 117,
-   "hit_below_cap": 1.1955,
+   "gear_hit_rating": 92,
+   "hit_below_cap": 1.1418,
    "spell_damage": 0,
-   "attack_power": 0.2539,
-   "at_bis": 0.6215,
-   "date": "2026-11-19"
+   "attack_power": 0.2609,
+   "at_bis": 0.512,
+   "date": "2026-11-24"
   },
   "rogue-subtlety": {
-   "gear_hit_rating": 97,
-   "hit_below_cap": 1.1974,
+   "gear_hit_rating": 63,
+   "hit_below_cap": 0.9605,
    "spell_damage": 0,
-   "attack_power": 0.2068,
-   "at_bis": 0.4839,
-   "date": "2026-11-19"
+   "attack_power": 0.2735,
+   "at_bis": 0.5403,
+   "date": "2026-11-24"
   },
   "shaman-elemental": {
-   "gear_hit_rating": 40,
-   "hit_below_cap": 0.7908,
-   "spell_damage": 0.5529,
+   "gear_hit_rating": 50,
+   "hit_below_cap": 0.924,
+   "spell_damage": 0.5806,
    "attack_power": 0,
-   "at_bis": 0.8592,
-   "date": "2026-11-19"
+   "at_bis": 0.9374,
+   "date": "2026-11-24"
   },
   "shaman-enhancement": {
-   "gear_hit_rating": 125,
-   "hit_below_cap": 0.9783,
-   "spell_damage": 0.2008,
-   "attack_power": 0.1549,
-   "at_bis": 1.0309,
-   "date": "2026-11-19"
+   "gear_hit_rating": 60,
+   "hit_below_cap": 1.0515,
+   "spell_damage": 0.2136,
+   "attack_power": 0.1559,
+   "at_bis": 0.9758,
+   "date": "2026-11-24"
   },
   "shaman-hybrid-elemental-enhancement": {
-   "gear_hit_rating": 40,
-   "hit_below_cap": 0.9025,
-   "spell_damage": 0.4966,
-   "attack_power": 0,
-   "at_bis": 0.5262,
-   "date": "2026-11-19"
+   "gear_hit_rating": 30,
+   "hit_below_cap": 1.0704,
+   "spell_damage": 0.2137,
+   "attack_power": 0.1576,
+   "at_bis": 1.0373,
+   "date": "2026-11-24"
   },
   "warlock-affliction": {
-   "gear_hit_rating": 30,
-   "hit_below_cap": 0.8662,
-   "spell_damage": 0.6592,
+   "gear_hit_rating": 29,
+   "hit_below_cap": 0.4826,
+   "spell_damage": 0.8082,
    "attack_power": 0,
-   "at_bis": 0.882,
-   "date": "2026-11-19"
+   "at_bis": 0.4817,
+   "date": "2026-11-24"
   },
   "warlock-demonology": {
-   "gear_hit_rating": 30,
-   "hit_below_cap": 1.0045,
-   "spell_damage": 0.6457,
+   "gear_hit_rating": 89,
+   "hit_below_cap": 1.0824,
+   "spell_damage": 0.7174,
    "attack_power": 0,
-   "at_bis": 0.8405,
-   "date": "2026-11-19"
+   "at_bis": 1.066,
+   "date": "2026-11-24"
   },
   "warlock-destruction": {
-   "gear_hit_rating": 30,
-   "hit_below_cap": 0.9352,
-   "spell_damage": 0.6872,
+   "gear_hit_rating": 39,
+   "hit_below_cap": 0.9316,
+   "spell_damage": 0.7378,
    "attack_power": 0,
-   "at_bis": 0.798,
-   "date": "2026-11-19"
+   "at_bis": 0.8336,
+   "date": "2026-11-24"
+  },
+  "warlock-hybrid-affliction-destruction": {
+   "gear_hit_rating": 49,
+   "hit_below_cap": 0.8387,
+   "spell_damage": 0.7174,
+   "attack_power": 0,
+   "at_bis": 0.8327,
+   "date": "2026-11-24"
   },
   "warrior-arms": {
-   "gear_hit_rating": 67,
-   "hit_below_cap": 1.1551,
+   "gear_hit_rating": 80,
+   "hit_below_cap": 1.44,
    "spell_damage": 0,
-   "attack_power": 0.2329,
+   "attack_power": 0.2391,
    "at_bis": 0.0,
-   "date": "2026-11-19"
+   "date": "2026-11-24"
   },
   "warrior-fury": {
    "gear_hit_rating": 110,
-   "hit_below_cap": 1.4971,
+   "hit_below_cap": 1.5754,
    "spell_damage": 0,
-   "attack_power": 0.2582,
-   "at_bis": 1.426,
-   "date": "2026-11-19"
+   "attack_power": 0.2714,
+   "at_bis": 1.6951,
+   "date": "2026-11-24"
   }
  }
 }

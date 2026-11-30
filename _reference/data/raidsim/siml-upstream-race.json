@@ -2,7 +2,15 @@
  "bm-raid": {
   "class": "hunter",
   "fights": 10000,
-  "commit": "2e6e77d84",
+  "commit": "03b1a2c1e",
+  "sim": {
+   "repo": "~/.wow-forever-tools/wowsims-forever",
+   "racials": "off",
+   "pet_normalize": true,
+   "patch_hash": "125d59c4f975f5df",
+   "simulator": "wowsims/forever",
+   "client": "1.60.1.71037"
+  },
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\turret_hawk.apl.json",
    "turret_hawk": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\turret_hawk.apl.json"
@@ -26,73 +34,73 @@
   "builds": {
    "mm-hawk-raid": "53200005051001-105355000150004",
    "beast-mastery-ml-raid": "5320001505101251-00530502005",
-   "beast-marks-ml-raid": "532000150510123-00530503005-2",
+   "beast-marks-ml-raid": "532000150510122-0053050200502-2",
    "up:bm": "5320001505101251-00530502014"
   },
   "dps": {
    "ours|ours|mm-hawk-raid": {
-    "1": 885.86,
-    "2": 885.75
+    "1": 863.05,
+    "2": 863.51
    },
    "ours|ours|beast-mastery-ml-raid": {
-    "1": 929.56,
-    "2": 928.89
+    "1": 887.31,
+    "2": 886.67
    },
    "ours|ours|beast-marks-ml-raid": {
-    "1": 916.02,
-    "2": 916.05
+    "1": 885.5,
+    "2": 885.39
    },
    "ours|ours|up:bm": {
-    "1": 923.64,
-    "2": 922.98
+    "1": 881.23,
+    "2": 880.6
    },
    "turret_hawk|ours|mm-hawk-raid": {
-    "1": 885.86,
-    "2": 885.75
+    "1": 863.05,
+    "2": 863.51
    },
    "turret_hawk|ours|beast-mastery-ml-raid": {
-    "1": 929.56,
-    "2": 928.89
+    "1": 887.31,
+    "2": 886.67
    },
    "turret_hawk|ours|beast-marks-ml-raid": {
-    "1": 916.02,
-    "2": 916.05
+    "1": 885.5,
+    "2": 885.39
    },
    "turret_hawk|ours|up:bm": {
-    "1": 923.64,
-    "2": 922.98
+    "1": 881.23,
+    "2": 880.6
    },
    "ours|up:bm|mm-hawk-raid": {
-    "1": 884.98,
-    "2": 885.15
+    "1": 863.04,
+    "2": 863.9
    },
    "ours|up:bm|beast-mastery-ml-raid": {
-    "1": 928.03,
-    "2": 927.65
+    "1": 885.59,
+    "2": 886.44
    },
    "ours|up:bm|beast-marks-ml-raid": {
-    "1": 912.81,
-    "2": 912.88
+    "1": 884.62,
+    "2": 884.19
    },
    "ours|up:bm|up:bm": {
-    "1": 922.11,
-    "2": 921.73
+    "1": 879.53,
+    "2": 880.36
    },
    "turret_hawk|up:bm|mm-hawk-raid": {
-    "1": 884.98,
-    "2": 885.15
+    "1": 863.04,
+    "2": 863.9
    },
    "turret_hawk|up:bm|beast-mastery-ml-raid": {
-    "1": 928.03,
-    "2": 927.65
+    "1": 885.59,
+    "2": 886.44
    },
    "turret_hawk|up:bm|beast-marks-ml-raid": {
-    "1": 912.81,
-    "2": 912.88
+    "1": 884.62,
+    "2": 884.19
    },
    "turret_hawk|up:bm|up:bm": {
-    "1": 922.11,
-    "2": 921.73
+    "1": 879.53,
+    "2": 880.36
    }
   },
   "our_best": "ours|ours|beast-mastery-ml-raid",
@@ -103,9 +111,17 @@
  "mm-raid": {
   "class": "hunter",
   "fights": 10000,
-  "commit": "2e6e77d84",
+  "commit": "03b1a2c1e",
+  "sim": {
+   "repo": "~/.wow-forever-tools/wowsims-forever",
+   "racials": "off",
+   "pet_normalize": true,
+   "patch_hash": "125d59c4f975f5df",
+   "simulator": "wowsims/forever",
+   "client": "1.60.1.71037"
+  },
   "rotations": {
-   "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\turret.apl.json",
+   "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\mm-raid-raid.apl.json",
    "turret": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\turret.apl.json"
   },
   "options": {
@@ -125,36 +141,36 @@
   },
   "dps": {
    "ours|ours|bm-mm-raid": {
-    "1": 844.33,
-    "2": 843.76
+    "1": 864.13,
+    "2": 864.7
    },
    "ours|ours|bm-mm-full-buffs-raid": {
-    "1": 851.13,
-    "2": 851.35
+    "1": 839.02,
+    "2": 839.27
    },
    "ours|ours|opt-mm-raid-raid-dps": {
-    "1": 846.6,
-    "2": 846.96
+    "1": 815.44,
+    "2": 815.07
    },
    "ours|ours|marksmanship-ml-raid": {
-    "1": 951.42,
-    "2": 951.36
+    "1": 956.37,
+    "2": 956.49
    },
    "turret|ours|bm-mm-raid": {
-    "1": 844.33,
-    "2": 843.76
+    "1": 830.22,
+    "2": 830.07
    },
    "turret|ours|bm-mm-full-buffs-raid": {
-    "1": 851.13,
-    "2": 851.35
+    "1": 839.42,
+    "2": 839.48
    },
    "turret|ours|opt-mm-raid-raid-dps": {
-    "1": 846.6,
-    "2": 846.96
+    "1": 815.0,
+    "2": 815.35
    },
    "turret|ours|marksmanship-ml-raid": {
-    "1": 951.42,
-    "2": 951.36
+    "1": 948.66,
+    "2": 948.61
    }
   },
   "our_best": "ours|ours|marksmanship-ml-raid",
@@ -165,7 +181,15 @@
  "mm-lonewolf-raid": {
   "class": "hunter",
   "fights": 10000,
-  "commit": "2e6e77d84",
+  "commit": "03b1a2c1e",
+  "sim": {
+   "repo": "~/.wow-forever-tools/wowsims-forever",
+   "racials": "off",
+   "pet_normalize": true,
+   "patch_hash": "125d59c4f975f5df",
+   "simulator": "wowsims/forever",
+   "client": "1.60.1.71037"
+  },
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\turret.apl.json",
    "turret": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\turret.apl.json"
@@ -186,103 +210,111 @@
    }
   },
   "builds": {
-   "mm-lone-wolf-raid": "5-0053452511513051-5",
+   "mm-lone-wolf-raid": "5-0053352511523051-5",
    "opt-mm-lonewolf-raid-raid-dps": "50002-3053552011523051-3",
    "marksmanship-ml-raid": "502-0053252501523051-5",
-   "up:mm": "5-0053452511522051-5",
+   "marksmanship-lone-wolf-sim-raid": "5-0053452511522051-5",
    "up:sv": "3-00510503113-52225303000021004"
   },
   "dps": {
    "ours|ours|mm-lone-wolf-raid": {
-    "1": 962.77,
-    "2": 963.28
+    "1": 993.83,
+    "2": 992.96
    },
    "ours|ours|opt-mm-lonewolf-raid-raid-dps": {
-    "1": 910.01,
-    "2": 909.95
+    "1": 933.07,
+    "2": 933.7
    },
    "ours|ours|marksmanship-ml-raid": {
-    "1": 804.54,
-    "2": 804.79
+    "1": 824.52,
+    "2": 824.22
    },
-   "ours|ours|up:mm": {
-    "1": 963.6,
-    "2": 963.59
+   "ours|ours|marksmanship-lone-wolf-sim-raid": {
+    "1": 987.68,
+    "2": 987.12
    },
    "ours|ours|up:sv": {
-    "1": 820.82,
-    "2": 820.92
+    "1": 840.97,
+    "2": 840.9
    },
    "turret|ours|mm-lone-wolf-raid": {
-    "1": 962.77,
-    "2": 963.28
+    "1": 993.83,
+    "2": 992.96
    },
    "turret|ours|opt-mm-lonewolf-raid-raid-dps": {
-    "1": 910.01,
-    "2": 909.95
+    "1": 933.07,
+    "2": 933.7
    },
    "turret|ours|marksmanship-ml-raid": {
-    "1": 804.54,
-    "2": 804.79
+    "1": 824.52,
+    "2": 824.22
    },
-   "turret|ours|up:mm": {
-    "1": 963.6,
-    "2": 963.59
+   "turret|ours|marksmanship-lone-wolf-sim-raid": {
+    "1": 987.68,
+    "2": 987.12
    },
    "turret|ours|up:sv": {
-    "1": 820.82,
-    "2": 820.92
+    "1": 840.97,
+    "2": 840.9
    },
    "ours|up:mm|mm-lone-wolf-raid": {
-    "1": 962.77,
-    "2": 963.28
+    "1": 993.83,
+    "2": 992.96
    },
    "ours|up:mm|opt-mm-lonewolf-raid-raid-dps": {
-    "1": 910.01,
-    "2": 909.95
+    "1": 933.07,
+    "2": 933.7
    },
    "ours|up:mm|marksmanship-ml-raid": {
-    "1": 804.54,
-    "2": 804.79
+    "1": 824.52,
+    "2": 824.22
    },
-   "ours|up:mm|up:mm": {
-    "1": 963.6,
-    "2": 963.59
+   "ours|up:mm|marksmanship-lone-wolf-sim-raid": {
+    "1": 987.68,
+    "2": 987.12
    },
    "ours|up:mm|up:sv": {
-    "1": 820.82,
-    "2": 820.92
+    "1": 840.97,
+    "2": 840.9
    },
    "turret|up:mm|mm-lone-wolf-raid": {
-    "1": 962.77,
-    "2": 963.28
+    "1": 993.83,
+    "2": 992.96
    },
    "turret|up:mm|opt-mm-lonewolf-raid-raid-dps": {
-    "1": 910.01,
-    "2": 909.95
+    "1": 933.07,
+    "2": 933.7
    },
    "turret|up:mm|marksmanship-ml-raid": {
-    "1": 804.54,
-    "2": 804.79
+    "1": 824.52,
+    "2": 824.22
    },
-   "turret|up:mm|up:mm": {
-    "1": 963.6,
-    "2": 963.59
+   "turret|up:mm|marksmanship-lone-wolf-sim-raid": {
+    "1": 987.68,
+    "2": 987.12
    },
    "turret|up:mm|up:sv": {
-    "1": 820.82,
-    "2": 820.92
+    "1": 840.97,
+    "2": 840.9
    }
   },
-  "our_best": "ours|ours|up:mm",
-  "best": "ours|ours|up:mm",
+  "our_best": "ours|ours|mm-lone-wolf-raid",
+  "best": "ours|ours|mm-lone-wolf-raid",
   "gain": 0.0,
   "note": ""
  },
  "melee-dps": {
   "class": "hunter",
   "fights": 10000,
-  "commit": "2e6e77d84",
+  "commit": "03b1a2c1e",
+  "sim": {
+   "repo": "~/.wow-forever-tools/wowsims-forever",
+   "racials": "off",
+   "pet_normalize": true,
+   "patch_hash": "125d59c4f975f5df",
+   "simulator": "wowsims/forever",
+   "client": "1.60.1.71037"
+  },
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\melee.apl.json",
    "melee": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\melee.apl.json"
@@ -307,116 +339,124 @@
    "opt-melee-dps-raid-dps": "5-005045001-500250030050220151",
    "survival-raid": "5-005055001-50023023005022213",
    "survival-ml-parse": "5-005035001-050230230150022151",
-   "beast-survival-open-raid": "55000005001-005005001-5302002300500121",
-   "up:sv_melee": "53200005001-004-530200230050022151"
+   "beast-survival-open-raid": "55000005001-005005001-5002302300500211",
+   "up:sv_melee": "53200005001-005005-5302002300500221"
   },
   "dps": {
    "ours|ours|melee-survival-raid": {
-    "1": 761.98,
-    "2": 761.7
+    "1": 849.7,
+    "2": 850.28
    },
    "ours|ours|opt-melee-dps-raid-dps": {
-    "1": 714.23,
-    "2": 713.85
+    "1": 800.57,
+    "2": 799.2
    },
    "ours|ours|survival-raid": {
-    "1": 740.3,
-    "2": 740.51
+    "1": 811.72,
+    "2": 811.9
    },
    "ours|ours|survival-ml-parse": {
-    "1": 721.93,
-    "2": 722.38
+    "1": 805.71,
+    "2": 806.34
    },
    "ours|ours|beast-survival-open-raid": {
-    "1": 818.29,
-    "2": 819.09
+    "1": 868.48,
+    "2": 867.38
    },
    "ours|ours|up:sv_melee": {
-    "1": 672.69,
-    "2": 673.32
+    "1": 740.96,
+    "2": 740.96
    },
    "melee|ours|melee-survival-raid": {
-    "1": 761.98,
-    "2": 761.7
+    "1": 849.7,
+    "2": 850.28
    },
    "melee|ours|opt-melee-dps-raid-dps": {
-    "1": 714.23,
-    "2": 713.85
+    "1": 800.57,
+    "2": 799.2
    },
    "melee|ours|survival-raid": {
-    "1": 740.3,
-    "2": 740.51
+    "1": 811.72,
+    "2": 811.9
    },
    "melee|ours|survival-ml-parse": {
-    "1": 721.93,
-    "2": 722.38
+    "1": 805.71,
+    "2": 806.34
    },
    "melee|ours|beast-survival-open-raid": {
-    "1": 818.29,
-    "2": 819.09
+    "1": 868.48,
+    "2": 867.38
    },
    "melee|ours|up:sv_melee": {
-    "1": 672.69,
-    "2": 673.32
+    "1": 740.96,
+    "2": 740.96
    },
    "ours|up:sv_melee|melee-survival-raid": {
-    "1": 761.35,
-    "2": 761.75
+    "1": 811.98,
+    "2": 812.22
    },
    "ours|up:sv_melee|opt-melee-dps-raid-dps": {
-    "1": 722.09,
-    "2": 721.67
+    "1": 770.92,
+    "2": 770.55
    },
    "ours|up:sv_melee|survival-raid": {
-    "1": 742.44,
-    "2": 742.81
+    "1": 779.95,
+    "2": 779.78
    },
    "ours|up:sv_melee|survival-ml-parse": {
-    "1": 728.79,
-    "2": 729.07
+    "1": 775.45,
+    "2": 775.75
    },
    "ours|up:sv_melee|beast-survival-open-raid": {
-    "1": 824.3,
-    "2": 823.98
+    "1": 840.83,
+    "2": 840.66
    },
    "ours|up:sv_melee|up:sv_melee": {
-    "1": 853.8,
-    "2": 853.48
+    "1": 893.98,
+    "2": 893.86
    },
    "melee|up:sv_melee|melee-survival-raid": {
-    "1": 761.35,
-    "2": 761.75
+    "1": 811.98,
+    "2": 812.22
    },
    "melee|up:sv_melee|opt-melee-dps-raid-dps": {
-    "1": 722.09,
-    "2": 721.67
+    "1": 770.92,
+    "2": 770.55
    },
    "melee|up:sv_melee|survival-raid": {
-    "1": 742.44,
-    "2": 742.81
+    "1": 779.95,
+    "2": 779.78
    },
    "melee|up:sv_melee|survival-ml-parse": {
-    "1": 728.79,
-    "2": 729.07
+    "1": 775.45,
+    "2": 775.75
    },
    "melee|up:sv_melee|beast-survival-open-raid": {
-    "1": 824.3,
-    "2": 823.98
+    "1": 840.83,
+    "2": 840.66
    },
    "melee|up:sv_melee|up:sv_melee": {
-    "1": 853.8,
-    "2": 853.48
+    "1": 893.98,
+    "2": 893.86
    }
   },
   "our_best": "ours|ours|beast-survival-open-raid",
   "best": "ours|up:sv_melee|up:sv_melee",
-  "gain": 0.0427,
+  "gain": 0.0299,
   "note": ""
  },
  "melee-dps@weave": {
   "class": "hunter",
   "fights": 10000,
-  "commit": "2e6e77d84",
+  "commit": "03b1a2c1e",
+  "sim": {
+   "repo": "~/.wow-forever-tools/wowsims-forever",
+   "racials": "off",
+   "pet_normalize": true,
+   "patch_hash": "125d59c4f975f5df",
+   "simulator": "wowsims/forever",
+   "client": "1.60.1.71037"
+  },
   "rotations": {
    "default": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\default.apl.json"
   },
@@ -440,57 +480,57 @@
    "opt-melee-dps-raid-dps": "5-005045001-500250030050220151",
    "survival-raid": "5-005055001-50023023005022213",
    "survival-ml-parse": "5-005035001-050230230150022151",
-   "beast-survival-open-raid": "55000005001-005005001-5302002300500121",
-   "up:sv_weave": "-00530501114-530200230050220151"
+   "beast-survival-open-raid": "55000005001-005005001-5002302300500211",
+   "up:sv_weave": "-00530501114-500230230050220151"
   },
   "dps": {
    "default|ours|melee-survival-raid": {
-    "1": 831.27,
-    "2": 830.94
+    "1": 892.23,
+    "2": 892.09
    },
    "default|ours|opt-melee-dps-raid-dps": {
-    "1": 785.27,
-    "2": 785.57
+    "1": 849.8,
+    "2": 849.98
    },
    "default|ours|survival-raid": {
-    "1": 805.85,
-    "2": 805.51
+    "1": 854.01,
+    "2": 854.58
    },
    "default|ours|survival-ml-parse": {
-    "1": 732.82,
-    "2": 732.88
+    "1": 794.55,
+    "2": 795.32
    },
    "default|ours|beast-survival-open-raid": {
-    "1": 707.98,
-    "2": 708.35
+    "1": 745.58,
+    "2": 745.56
    },
    "default|ours|up:sv_weave": {
-    "1": 821.25,
-    "2": 821.11
+    "1": 874.92,
+    "2": 875.07
    },
    "default|up:sv_weave|melee-survival-raid": {
-    "1": 831.27,
-    "2": 830.94
+    "1": 892.23,
+    "2": 892.09
    },
    "default|up:sv_weave|opt-melee-dps-raid-dps": {
-    "1": 785.27,
-    "2": 785.57
+    "1": 849.8,
+    "2": 849.98
    },
    "default|up:sv_weave|survival-raid": {
-    "1": 805.85,
-    "2": 805.51
+    "1": 854.01,
+    "2": 854.58
    },
    "default|up:sv_weave|survival-ml-parse": {
-    "1": 732.82,
-    "2": 732.88
+    "1": 794.55,
+    "2": 795.32
    },
    "default|up:sv_weave|beast-survival-open-raid": {
-    "1": 707.98,
-    "2": 708.35
+    "1": 745.58,
+    "2": 745.56
    },
    "default|up:sv_weave|up:sv_weave": {
-    "1": 821.25,
-    "2": 821.11
+    "1": 874.92,
+    "2": 875.07
    }
   },
   "our_best": null,
@@ -501,14 +541,14 @@
  "ret-dps": {
   "class": "paladin",
   "fights": 10000,
-  "commit": "2e6e77d84",
+  "commit": "03b1a2c1e",
   "sim": {
-   "repo": "~/.wow-forever-tools/wowsims-forever-y",
+   "repo": "~/.wow-forever-tools/wowsims-forever",
    "racials": "off",
    "pet_normalize": true,
    "patch_hash": "125d59c4f975f5df",
    "simulator": "wowsims/forever",
-   "client": "1.60.1.70938"
+   "client": "1.60.1.71037"
   },
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\paladin\\ret-dps-raid.apl.json",
@@ -522,84 +562,84 @@
    "ret-full-buffs-raid": "05003-053020005-1523330100130033",
    "opt-ret-dps-raid-dps": "0502320122-051-1523330100130033",
    "retribution-ml-raid": "05013-053020004-1523330100130033",
-   "retribution-open-raid": "0502510021-4-34232001201301351",
-   "prot-ret-ml-raid": "05005-552-3523310100130034",
-   "up:unsealed_wrath": "050250002-501-05233011201301351"
+   "retribution-open-raid": "0502510021-4-14232021201301351",
+   "prot-ret-ml-raid": "05005-532001001-0523312100130134",
+   "retribution-unsealed-wrath-raid": "050250002-501-05233011201301351"
   },
   "dps": {
    "ours|ours|ret-raid-dps": {
-    "1": 632.35,
-    "2": 632.06
+    "1": 634.73,
+    "2": 634.6
    },
    "ours|ours|ret-full-buffs-raid": {
-    "1": 628.33,
-    "2": 628.21
+    "1": 641.83,
+    "2": 641.85
    },
    "ours|ours|opt-ret-dps-raid-dps": {
-    "1": 632.35,
-    "2": 632.06
+    "1": 634.73,
+    "2": 634.6
    },
    "ours|ours|retribution-ml-raid": {
-    "1": 628.43,
-    "2": 628.59
+    "1": 641.5,
+    "2": 641.88
    },
    "ours|ours|retribution-open-raid": {
-    "1": 769.28,
-    "2": 769.33
+    "1": 770.08,
+    "2": 770.44
    },
    "ours|ours|prot-ret-ml-raid": {
-    "1": 654.12,
-    "2": 654.17
+    "1": 662.78,
+    "2": 663.03
    },
-   "ours|ours|up:unsealed_wrath": {
-    "1": 767.39,
-    "2": 767.62
+   "ours|ours|retribution-unsealed-wrath-raid": {
+    "1": 774.56,
+    "2": 774.7
    },
    "default|ours|ret-raid-dps": {
-    "1": 635.22,
-    "2": 635.01
+    "1": 633.79,
+    "2": 634.88
    },
    "default|ours|ret-full-buffs-raid": {
-    "1": 632.45,
-    "2": 632.28
+    "1": 641.87,
+    "2": 642.37
    },
    "default|ours|opt-ret-dps-raid-dps": {
-    "1": 635.22,
-    "2": 635.01
+    "1": 633.79,
+    "2": 634.88
    },
    "default|ours|retribution-ml-raid": {
-    "1": 632.26,
-    "2": 631.97
+    "1": 642.0,
+    "2": 642.07
    },
    "default|ours|retribution-open-raid": {
-    "1": 763.6,
-    "2": 763.15
+    "1": 765.57,
+    "2": 765.76
    },
    "default|ours|prot-ret-ml-raid": {
-    "1": 653.09,
-    "2": 653.59
+    "1": 649.93,
+    "2": 650.22
    },
-   "default|ours|up:unsealed_wrath": {
-    "1": 761.67,
-    "2": 761.81
+   "default|ours|retribution-unsealed-wrath-raid": {
+    "1": 771.27,
+    "2": 771.23
    }
   },
-  "our_best": "ours|ours|retribution-open-raid",
-  "best": "ours|ours|retribution-open-raid",
+  "our_best": "ours|ours|retribution-unsealed-wrath-raid",
+  "best": "ours|ours|retribution-unsealed-wrath-raid",
   "gain": 0.0,
   "note": ""
  },
  "shockadin-raid": {
   "class": "paladin",
   "fights": 10000,
-  "commit": "2e6e77d84",
+  "commit": "03b1a2c1e",
   "sim": {
-   "repo": "~/.wow-forever-tools/wowsims-forever-y",
+   "repo": "~/.wow-forever-tools/wowsims-forever",
    "racials": "off",
    "pet_normalize": true,
    "patch_hash": "125d59c4f975f5df",
    "simulator": "wowsims/forever",
-   "client": "1.60.1.70938"
+   "client": "1.60.1.71037"
   },
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\paladin\\shockadin-raid-raid.apl.json",
@@ -609,25 +649,34 @@
    "ours": {}
   },
   "builds": {
-   "shockadin-open-raid": "15025210220021--4523300100130033",
-   "shockadin-holy-shock-raid": "05025210221021--0523330110130033"
+   "shockadin-open-raid": "15025210220021--2523302100130033",
+   "shockadin-holy-shock-raid": "05025210221021--0523330110130033",
+   "up:holy_shock": "05025210221001--0523330110130035"
   },
   "dps": {
    "ours|ours|shockadin-open-raid": {
-    "1": 803.81,
-    "2": 804.34
+    "1": 819.7,
+    "2": 820.18
    },
    "ours|ours|shockadin-holy-shock-raid": {
-    "1": 808.79,
-    "2": 808.5
+    "1": 824.7,
+    "2": 824.37
+   },
+   "ours|ours|up:holy_shock": {
+    "1": 811.39,
+    "2": 810.99
    },
    "holy_shock|ours|shockadin-open-raid": {
-    "1": 795.01,
-    "2": 794.42
+    "1": 808.95,
+    "2": 808.67
    },
    "holy_shock|ours|shockadin-holy-shock-raid": {
-    "1": 794.27,
-    "2": 794.86
+    "1": 808.34,
+    "2": 809.31
+   },
+   "holy_shock|ours|up:holy_shock": {
+    "1": 805.95,
+    "2": 806.74
    }
   },
   "our_best": "ours|ours|shockadin-holy-shock-raid",
@@ -639,9 +688,17 @@
  "survival-pet-raid": {
   "class": "hunter",
   "fights": 10000,
-  "commit": "2e6e77d84",
+  "commit": "03b1a2c1e",
+  "sim": {
+   "repo": "~/.wow-forever-tools/wowsims-forever",
+   "racials": "off",
+   "pet_normalize": true,
+   "patch_hash": "125d59c4f975f5df",
+   "simulator": "wowsims/forever",
+   "client": "1.60.1.71037"
+  },
   "rotations": {
-   "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\survival-pet-raid-raid.apl.json",
+   "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\melee.apl.json",
    "melee": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\melee.apl.json"
   },
   "options": {
@@ -654,29 +711,38 @@
    }
   },
   "builds": {
-   "survival-raptor-raid": "53200005001-004-530200230050022151",
-   "melee-survival-raid": "5-005005001-500230230250222151"
+   "survival-raptor-raid": "53200005001-004-500230230050022151",
+   "melee-survival-raid": "5-005005001-500230230250222151",
+   "up:sv_melee": "53200005001-005005-5302002300500221"
   },
   "dps": {
    "ours|ours|survival-raptor-raid": {
-    "1": 861.74,
-    "2": 861.74
+    "1": 889.75,
+    "2": 890.45
    },
    "ours|ours|melee-survival-raid": {
-    "1": 745.17,
-    "2": 744.62
+    "1": 811.98,
+    "2": 812.22
+   },
+   "ours|ours|up:sv_melee": {
+    "1": 893.98,
+    "2": 893.86
    },
    "melee|ours|survival-raptor-raid": {
-    "1": 853.8,
-    "2": 853.48
+    "1": 889.75,
+    "2": 890.45
    },
    "melee|ours|melee-survival-raid": {
-    "1": 761.35,
-    "2": 761.75
+    "1": 811.98,
+    "2": 812.22
+   },
+   "melee|ours|up:sv_melee": {
+    "1": 893.98,
+    "2": 893.86
    }
   },
-  "our_best": "ours|ours|survival-raptor-raid",
-  "best": "ours|ours|survival-raptor-raid",
+  "our_best": "ours|ours|up:sv_melee",
+  "best": "ours|ours|up:sv_melee",
   "gain": 0.0,
   "note": ""
  }

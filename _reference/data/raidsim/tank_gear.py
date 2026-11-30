@@ -406,9 +406,11 @@ def run_class(cls, tiers, repo, db, zones, edb, a, rec):
         # 2026-11-22 (the audit session, for the re-pin night): the set maker's three steps with the tank's measure (weapons raced per
         # hand, item-set pieces raced, enchants from the tier's enchant pool raced on tank value); their map is on every set that raced,
         # so the weight-picked enchants and the weapon-enchant race below run only for a set made without them (--no-refine)
+        bl = GT.before_lane(p)   # (2026-11-25, the audit session's ruling 1) the set before the lane competes in every make
         r = GT.optimize_set(cls, [(entry_name, e, "raid", talents, pick)], cur, GT.pool_of(tier, zones), repo, db, a, tag,
                             keep_current=(tier == "bis"), weights_fn=wf, score=lambda row: R.tank_value(row, ref) or 0,
-                            refine=None if a.no_refine else tier, zones=zones, tank=True)
+                            refine=None if a.no_refine else tier, zones=zones, tank=True,
+                            extra={"before the lane": bl} if bl else None)
         r.pop("enchant_map", None)
         items = r["items"]
         if a.no_refine:
@@ -465,7 +467,7 @@ def run_class(cls, tiers, repo, db, zones, edb, a, rec):
 
 def set_file(items, tier):
     """A tank set file as the lists write them (2026-11-23): the items, the list and the rules it was made under."""
-    return {"items": items, "list": GT.GL.LABEL.get(tier, tier), "rules": GT.GL.RULES}
+    return {"items": items, "list": GT.GL.LABEL.get(tier, tier), "rules": GT.GL.RULES, "maker_fp": GT.MF.fingerprint()}
 
 
 def guard(cls, tier, items, p, db, zones, repo):

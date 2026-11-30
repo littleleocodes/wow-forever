@@ -1,0 +1,208 @@
+{
+ "note": "The audit session's point 2 of 2026-11-25: every class's real weapon proficiencies from the client's own tables, in place of the weapon\ntypes its simulator presets happen to use. Source: SkillRaceClassInfo and SkillLine of client 1.60.1.71091 (wago.tools, read 2026-11-25;\nthe CSVs stay in ~/.wow-forever-tools/wago/): a class may hold a weapon skill when a row of that skill names the class in its ClassMask\n(bit class id - 1), any race. Writes raidsim/class-weapons.json ({class: {\"melee\": {WeaponType: [HandTypes] or null}, \"ranged\":\n[RangedWeaponType]}}, ids only), which gear_opt.class_picker reads. Off-hand frills (WeaponType 5, held in the off hand) need no skill:\nevery class. --compare prints what it adds against the presets' types and the pool items it opens per list.",
+ "source": "client 1.60.1.71091 SkillRaceClassInfo, SkillLine (wago.tools, read 2026-11-25)",
+ "weapon_type": "1 axe, 2 dagger, 3 fist, 4 mace, 5 off hand (held), 6 polearm, 7 shield, 8 staff, 9 sword; hand 1 main, 2 one, 3 off, 4 two (null: any)",
+ "ranged_type": "1 bow, 2 crossbow, 3 gun, 4 thrown, 5 wand",
+ "classes": {
+  "warrior": {
+   "melee": {
+    "5": null,
+    "6": null,
+    "8": null,
+    "9": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "7": null,
+    "3": null,
+    "1": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "4": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "2": null
+   },
+   "ranged": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "paladin": {
+   "melee": {
+    "5": null,
+    "1": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "4": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "9": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "6": null,
+    "7": null
+   },
+   "ranged": []
+  },
+  "hunter": {
+   "melee": {
+    "5": null,
+    "1": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "9": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "2": null,
+    "6": null,
+    "8": null,
+    "3": null
+   },
+   "ranged": [
+    1,
+    2,
+    3
+   ],
+   "ranged_left_out": {
+    "4": "a hunter's shots need a bow, gun or crossbow"
+   }
+  },
+  "rogue": {
+   "melee": {
+    "5": null,
+    "2": null,
+    "4": [
+     1,
+     2,
+     3
+    ],
+    "9": [
+     1,
+     2,
+     3
+    ],
+    "3": null,
+    "1": [
+     1,
+     2,
+     3
+    ]
+   },
+   "ranged": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "priest": {
+   "melee": {
+    "5": null,
+    "4": [
+     1,
+     2,
+     3
+    ],
+    "8": null,
+    "2": null
+   },
+   "ranged": [
+    5
+   ]
+  },
+  "shaman": {
+   "melee": {
+    "5": null,
+    "4": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "8": null,
+    "7": null,
+    "2": null,
+    "3": null,
+    "1": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "ranged": []
+  },
+  "mage": {
+   "melee": {
+    "5": null,
+    "8": null,
+    "2": null,
+    "9": [
+     1,
+     2,
+     3
+    ]
+   },
+   "ranged": [
+    5
+   ]
+  },
+  "warlock": {
+   "melee": {
+    "5": null,
+    "2": null,
+    "8": null,
+    "9": [
+     1,
+     2,
+     3
+    ]
+   },
+   "ranged": [
+    5
+   ]
+  },
+  "druid": {
+   "melee": {
+    "5": null,
+    "4": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "8": null,
+    "3": null,
+    "2": null,
+    "6": null
+   },
+   "ranged": []
+  }
+ }
+}

@@ -546,6 +546,10 @@ MANA_SURPLUS = {"buffs": {"mana_spring_totem": "TristateEffectImproved", "mana_t
 # The delay after a channel's last tick before the next cast, sent with every setting (2026-11-20, the independent audit's decision on the
 # options check: the official simulator uses 100 ms for every spec; the bench had 50 hard-coded, its value when a config leaves it out).
 CLIP_MS = 100
+# The fight-length variation (2026-11-30, the step-2 pause; the audit session's ruling A of 2026-11-29 and (d2)'s approved setting): every
+# fight's length uniform in FIGHT +- this many seconds, drawn from the fight's own seed so builds stay paired. One named value, sent with every
+# setting; 0 reproduces the fixed-length numbers to the cent (the bench's parity, deep-runs/pause-parity-1130.json).
+DURATION_VARIATION = 15
 
 
 def _merge(a, b):
@@ -579,11 +583,11 @@ def setting_cfg(entry, name, level=0, no_execute=False):
                 sb.pop(k, None)
                 sd.pop(k, None)
         return {"consumables": entry.get("consumables", {}), "buffs": "self", "buffs_on": sb, "debuffs_on": sd,
-                "buffs_off": [], "debuffs_off": [], "targetLevel": level, "noExecute": no_execute, "channelClipDelayMs": CLIP_MS}
+                "buffs_off": [], "debuffs_off": [], "targetLevel": level, "noExecute": no_execute, "channelClipDelayMs": CLIP_MS, "durationVariation": DURATION_VARIATION}
     if name == "none":
-        return {"consumables": {}, "buffs": "none", "buffs_off": [], "debuffs_off": [], "targetLevel": level, "noExecute": no_execute, "channelClipDelayMs": CLIP_MS}
+        return {"consumables": {}, "buffs": "none", "buffs_off": [], "debuffs_off": [], "targetLevel": level, "noExecute": no_execute, "channelClipDelayMs": CLIP_MS, "durationVariation": DURATION_VARIATION}
     return {"consumables": entry.get("consumables", {}), "buffs": "full", "buffs_off": entry.get("buffs_off", []), "debuffs_off": entry.get("debuffs_off", []),
-            "targetLevel": level, "noExecute": no_execute, "channelClipDelayMs": CLIP_MS, **({"spec": raid_spec(entry)} if entry.get("raid_spec") else {})}
+            "targetLevel": level, "noExecute": no_execute, "channelClipDelayMs": CLIP_MS, "durationVariation": DURATION_VARIATION, **({"spec": raid_spec(entry)} if entry.get("raid_spec") else {})}
 
 
 def setting_text(entry, name):
@@ -871,7 +875,7 @@ def run_environments(cls, spec, a, repo):
     gear_max = sim_path(best_gear(repo, entry))
     base_cfg = {"class": entry["sim_class"], "race": entry.get("race", "RaceHuman"), "apl": str(apl_path(entry, repo)), "spec": entry.get("spec", {}), "profession1": entry.get("profession1", "Engineering"),
                 "profession2": entry.get("profession2", ""), "distanceFromTarget": entry.get("distance", 5), "inFrontOfTarget": entry.get("in_front", False), "reactionTimeMs": 200,
-                "channelClipDelayMs": CLIP_MS,
+                "channelClipDelayMs": CLIP_MS, "durationVariation": DURATION_VARIATION,
                 "iterations": a.iterations, "seed": sim_seed(a.seed), "isTank": entry.get("tank", False), "builds": [{"label": b["label"], "talents": b["talents"]} for b in builds]}
     envs = {}
     dummy_apl, raid_apl = str(apl_path(entry, repo, "dummy")), str(apl_path(entry, repo, "raid"))   # each setting runs its own rotation
@@ -1045,9 +1049,25 @@ PLAY_HOLD = HERE / "play-check-hold.json"   # {class: {entry: why}}: entries hel
 # tank entries until the tank lane has redone them after the audit's D12, the bear's Maul cast off the swing timer)
 
 
-def play_fingerprint(entry, repo, builds):
+def page_gear(cls, ename):
+    """{build: items} for a damage entry whose raid pages read the pages' setting (<entry>-page.json, raidsim/page_setting.py, 2026-11-24:
+    each page build in its own spec's list set): the set each build was raced in there. {} for a tank entry or without that record."""
+    entry = (SPECS.get(cls) or {}).get(ename) or {}
+    p = paths.raidsim_dir(cls) / f"{ename}-page.json"
+    if entry.get("tank") or not p.exists():
+        return {}
+    out = {}
+    for r in json.load(open(p, encoding="utf-8")).get("results") or []:
+        f = ROOT / ((r.get("gear") or {}).get("file") or "")
+        if f.is_file():
+            out[r["label"]] = json.load(open(f, encoding="utf-8"))["items"]
+    return out
+
+
+def play_fingerprint(entry, repo, builds, page=None):
     """A play-check record is current while this holds: the entry's rotations and gear file read for their content, the builds'
-    talents ({id: talent string}) and the simulator's switches."""
+    talents ({id: talent string}), the simulator's switches, and (2026-11-24) each build's own set in the pages' setting (`page`:
+    page_gear's {build: items})."""
     import hashlib
     h = hashlib.sha1()
     for where in ("raid", "dummy"):
@@ -1057,6 +1077,8 @@ def play_fingerprint(entry, repo, builds):
     h.update(gp.read_bytes() if gp.exists() else entry["gear"].encode())
     h.update(json.dumps(sorted(builds.items())).encode())
     h.update(json.dumps(sim_switches(repo), sort_keys=True).encode())
+    if page:
+        h.update(json.dumps({b: page[b] for b in sorted(page) if b in builds}, sort_keys=True).encode())
     return h.hexdigest()[:16]
 
 
@@ -1086,7 +1108,7 @@ def play_check_fails(cls, repo):
             continue
         trees = trees or load_trees(repo, cls)
         strings = {b: talents_string(trees, alloc_of(data[b])) for b in entry.get("builds", []) if b in data}
-        if r.get("fingerprint") == play_fingerprint(entry, repo, strings) and spec not in out:
+        if r.get("fingerprint") == play_fingerprint(entry, repo, strings, page_gear(cls, spec)) and spec not in out:
             out[spec] = fails
     return out
 

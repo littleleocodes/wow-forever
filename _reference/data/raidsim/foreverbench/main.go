@@ -69,6 +69,7 @@ type build struct {
 	// optional: extra stats added to the character (proto Stat names: "StatSpellDamage", "StatAttackPower", ...), the simulator's
 	// own bonus_stats; 2026-10-07: how much spell power a caster needs to match another spec's DPS
 	BonusStats map[string]float64 `json:"bonus_stats"`
+	Consumables json.RawMessage `json:"consumables"` // optional: this build's own consumables (absent = the config's; 2026-11-30)
 }
 
 type config struct {
@@ -95,6 +96,7 @@ type config struct {
 	ChannelClipDelayMs int32           `json:"channelClipDelayMs"`
 	Iterations         int32           `json:"iterations"`
 	Duration           float64         `json:"duration"`
+	DurationVariation  float64         `json:"durationVariation"` // seconds; absent = 0 = a fixed length (2026-11-30, the step-2 pause)
 	TargetLevel        int32           `json:"targetLevel"` // 0 = the sim's default raid boss (63); 60 = a training dummy
 	NoExecute          bool            `json:"noExecute"`   // no execute phases (a dummy never dies)
 	MobType            string          `json:"mobType"`     // the target's creature type (a proto MobType name without its prefix); "" = Elemental, see below
@@ -403,6 +405,18 @@ func main() {
 			}
 			player.Rotation = own
 		}
+		if len(b.Consumables) > 0 {
+			own, pp := legacyConsumables(b.Consumables)
+			player.Consumables = own
+			if pp != potPlaceholder && cfg.APL != "" && len(b.APLJSON) == 0 && b.APL == "" {
+				r2 := &proto.APLRotation{}
+				if err := unmarshal.Unmarshal(legacyAPL(readJSON(*root, cfg.APL), pp), r2); err != nil {
+					fmt.Printf("{\"label\": %q, \"error\": %q}\n", b.Label, "bad apl: "+err.Error())
+					continue
+				}
+				player.Rotation = r2
+			}
+		}
 		player.ReactionTimeMs = reaction
 		player.ChannelClipDelayMs = 50
 		if cfg.ChannelClipDelayMs > 0 {
@@ -456,7 +470,7 @@ func main() {
 		if cfg.IsTank {
 			raid.Tanks = append(raid.Tanks, &proto.UnitReference{Type: proto.UnitReference_Player, Index: 0})
 		}
-		encounter := core.MakeSingleTargetEncounter(0)
+		encounter := core.MakeSingleTargetEncounter(cfg.DurationVariation)
 		encounter.Duration = cfg.Duration
 		// The target's creature type (2026-10-06): the sim's default target has none (the UI's preset is Mechanical), so every effect
 		// keyed on it read 0 in our runs, above all a hunter's Improved Tracking (+5% against every raid creature type but Mechanical).
@@ -738,8 +752,10 @@ var legacyImbueItems = map[int32]int32{
 }
 
 // legacyItems: the fork's boolean consumables -> item ids.
+// (2026-11-30, the step-2 pause) goblinSapper maps to nothing: an explosive is never in a page number (it had sat in Feral cat and the
+// four rogue entries since the port); dragonbreathChili maps to item 12217 in extra_ids (it had been dropped)
 var legacyItems = map[string]int32{
-	"goblinSapper": 10646, // Goblin Sapper Charge
+	"dragonbreathChili": 12217, // Dragonbreath Chili, beside the food
 }
 
 // legacyConsumables translates a config's consumables (the fork's ConsumesSpec fields as JSON) into the official ConsumesSpec, and
@@ -771,6 +787,15 @@ func legacyConsumables(raw json.RawMessage) (*proto.ConsumesSpec, string) {
 		}
 		return int32(f)
 	}
+	mapped := []string{}
+	logmap := func(k string, id int32, dest string) {
+		mapped = append(mapped, fmt.Sprintf("%s=%s -> %s %d", k, string(m[k]), dest, id))
+	}
+	defer func() {
+		if len(mapped) > 0 {
+			fmt.Fprintln(os.Stderr, "consumables-map: "+strings.Join(mapped, "; "))
+		}
+	}()
 	known := func(id int32, what string) bool {
 		if id == 0 {
 			return false
@@ -787,6 +812,16 @@ func legacyConsumables(raw json.RawMessage) (*proto.ConsumesSpec, string) {
 	}
 	if id := num("foodId"); known(id, "foodId") {
 		out.FoodId = id
+		logmap("foodId", id, "food_id")
+		zero := true
+		for _, v := range core.GetConsumableByID(id).Stats {
+			if v != 0 {
+				zero = false
+			}
+		}
+		if zero {
+			fmt.Fprintf(os.Stderr, "consumables-flag: foodId %d (%s) has no stats of its own: a proc or effect food in the food slot (flag only, not re-routed)\n", id, core.GetConsumableByID(id).Name)
+		}
 	}
 	if id := num("explosiveId"); known(id, "explosiveId") {
 		out.ExplosiveId = id
@@ -799,19 +834,41 @@ func legacyConsumables(raw json.RawMessage) (*proto.ConsumesSpec, string) {
 	for _, k := range []string{"battleElixirId", "guardianElixirId", "schoolElixirId", "spellPowerElixirId", "defenseElixirId",
 		"strengthBuffId", "attackPowerBuffId", "zanzaId", "alcoholId", "goblinSapper", "dragonbreathChili"} {
 		id := num(k)
-		if k == "dragonbreathChili" { // the official catalogue has no Dragonbreath Chili (2026-10-18): dropped with a note
-			if _, ok := m[k]; ok {
-				fmt.Fprintln(os.Stderr, "consumables: dragonbreathChili is not in the simulator's catalogue: left out")
-			}
-			continue
+		if _, ok := m[k]; ok && id == 0 {
+			logmap(k, 0, "dropped")
 		}
 		if !known(id, k) {
 			continue
 		}
 		if core.GetConsumableByID(id).Type == proto.ConsumableType_ConsumableTypeElixir {
 			out.ElixirIds = append(out.ElixirIds, id)
+			logmap(k, id, "elixir_ids")
 		} else {
 			out.ExtraIds = append(out.ExtraIds, id)
+			logmap(k, id, "extra_ids")
+		}
+	}
+	// (2026-11-30) the official lists, read as they are: the consumables moved to their proper fields (the step-2 pause, item b)
+	for _, lk := range []string{"elixirIds", "extraIds"} {
+		v, ok := m[lk]
+		if !ok {
+			continue
+		}
+		var ids []int32
+		if err := json.Unmarshal(v, &ids); err != nil {
+			die("bad consumables %s: %v", lk, err)
+		}
+		for _, id := range ids {
+			if !known(id, lk) {
+				continue
+			}
+			if lk == "elixirIds" {
+				out.ElixirIds = append(out.ElixirIds, id)
+				logmap(lk, id, "elixir_ids")
+			} else {
+				out.ExtraIds = append(out.ExtraIds, id)
+				logmap(lk, id, "extra_ids")
+			}
 		}
 	}
 	// weapons: each hand carries one stone or oil (type Imbue) and one poison/firestone/spellstone (type WeaponImbue)
@@ -832,8 +889,10 @@ func legacyConsumables(raw json.RawMessage) (*proto.ConsumesSpec, string) {
 			}
 		}
 	}
-	hand([]string{"mhImbueId", "extraMhImbueId"}, &out.MhImbueId, &out.MhWeaponImbueId)
-	hand([]string{"ohImbueId", "extraOhImbueId"}, &out.OhImbueId, &out.OhWeaponImbueId)
+	// (2026-11-30) the official names too: each hand's stone or oil (mhImbueId / ohImbueId) and weapon imbue (mhWeaponImbueId /
+	// ohWeaponImbueId); the type decides the slot either way, so the fork's extra* keys and these give the same result
+	hand([]string{"mhImbueId", "extraMhImbueId", "mhWeaponImbueId"}, &out.MhImbueId, &out.MhWeaponImbueId)
+	hand([]string{"ohImbueId", "extraOhImbueId", "ohWeaponImbueId"}, &out.OhImbueId, &out.OhWeaponImbueId)
 	// the potion fills the placeholder of its class: offensive first (Mighty Rage Potion is resource and offensive), then resource
 	placeholder := ""
 	if id := num("potId"); known(id, "potId") {
@@ -855,7 +914,7 @@ func legacyConsumables(raw json.RawMessage) (*proto.ConsumesSpec, string) {
 		switch k {
 		case "flaskId", "foodId", "explosiveId", "conjuredId", "battleElixirId", "guardianElixirId", "schoolElixirId", "spellPowerElixirId",
 			"defenseElixirId", "strengthBuffId", "attackPowerBuffId", "zanzaId", "alcoholId", "goblinSapper", "dragonbreathChili",
-			"mhImbueId", "extraMhImbueId", "ohImbueId", "extraOhImbueId", "potId":
+			"mhImbueId", "extraMhImbueId", "ohImbueId", "extraOhImbueId", "potId", "elixirIds", "extraIds", "mhWeaponImbueId", "ohWeaponImbueId":
 		default:
 			fmt.Fprintf(os.Stderr, "consumables: unknown field %q left out\n", k)
 		}

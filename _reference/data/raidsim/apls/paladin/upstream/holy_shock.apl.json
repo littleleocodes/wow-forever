@@ -3,18 +3,6 @@
  "prepullActions": [
   {
    "action": {
-    "groupReference": {
-     "groupName": "Activate assigned aura"
-    }
-   },
-   "doAtValue": {
-    "const": {
-     "val": "-20s"
-    }
-   }
-  },
-  {
-   "action": {
     "condition": {
      "spellIsKnown": {
       "spellId": {
@@ -29,6 +17,18 @@
    "doAtValue": {
     "const": {
      "val": "-30s"
+    }
+   }
+  },
+  {
+   "action": {
+    "groupReference": {
+     "groupName": "Activate assigned aura"
+    }
+   },
+   "doAtValue": {
+    "const": {
+     "val": "-20s"
     }
    }
   },

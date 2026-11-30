@@ -49,6 +49,7 @@ the group's specs.json entries at the new sets (with `gear_note`).
 """
 import argparse
 import datetime
+import functools
 import importlib.util
 import itertools
 import json
@@ -103,7 +104,40 @@ EVENT_NPCS = {14682, 14684, 14686, 14690, 14693, 14695}
 ARMOR_MAX = {"warrior": 4, "paladin": 4, "hunter": 3, "shaman": 3, "rogue": 2, "druid": 2, "mage": 1, "priest": 1, "warlock": 1}
 CLASS_ID = {"warrior": 1, "paladin": 2, "hunter": 3, "rogue": 4, "priest": 5, "shaman": 7, "mage": 8, "warlock": 9, "druid": 11}
 SLOT_TYPE = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 11, 12, 12, 13, 13, 14]   # ItemSlot index -> ItemType
+# (2026-11-24, the audit session's rule after two one-offs used the client's inventory-type order for the proto's ItemType: 8 read as
+# feet, 7 as legs) slots by name -> the set's ItemSlot index and the proto's ItemType; one-off scripts use these, never a number by hand
+SLOT_INDEX = {"head": 0, "neck": 1, "shoulders": 2, "back": 3, "chest": 4, "wrist": 5, "hands": 6, "waist": 7, "legs": 8, "feet": 9,
+              "finger1": 10, "finger2": 11, "trinket1": 12, "trinket2": 13, "main_hand": 14, "off_hand": 15, "ranged": 16}
+
+
+def item_type(slot_name):
+    """The proto's ItemType of a slot named as in SLOT_INDEX (the chest also takes a robe, ItemType 20: robe_ok)."""
+    return SLOT_TYPE[SLOT_INDEX[slot_name]]
+
+
+ROBE_TYPE = 20   # a robe goes in the chest slot
 RELIC_TYPE = {"druid": 6, "paladin": 7, "shaman": 8}
+# (2026-11-25, the audit session's finding on the warlocks' Ironbark Staff, then its point 2) every class's weapon proficiencies come from
+# the client (class_prof). The presets' weapon types (class_picker's wtypes, rtypes) had been the only gate, and no warlock preset holds a
+# staff, so no warlock make could ever take one; a ranged slot had to keep the current item's type (a bow never raced a gun).
+# WeaponType: 1 axe, 2 dagger, 3 fist, 4 mace, 5 off hand (held), 6 polearm, 7 shield, 8 staff, 9 sword; HandType 1 main, 2 one, 3 off, 4 two
+_PROF = {}
+
+
+def class_prof(cls):
+    """{"melee": {WeaponType: HandTypes or None}, "ranged": [RangedWeaponType]}: the class's weapon proficiencies from the client's own
+    tables (raidsim/class-weapons.json, deep-runs/class_weapons_1125.py: SkillRaceClassInfo of client 71091; the audit session's point 2
+    of 2026-11-25: the presets' weapon types are no longer a limit for any class)."""
+    if "t" not in _PROF:
+        _PROF["t"] = json.load(open(pathlib.Path(__file__).resolve().parent / "class-weapons.json", encoding="utf-8"))["classes"]
+    return _PROF["t"].get(cls) or {"melee": {}, "ranged": []}
+
+
+# (2026-11-30, the step-2 pause; the audit session's ruling on weapon variants) a weapon-variant set's family for the maker, set by the
+# caller for that one set: {"main_types": {proto WeaponType ...}, "two_hand": bool, "off_types": {...} or None}; None (the default) leaves
+# every set as before. The Fury two-hander: {"main_types": {1, 4, 6, 8, 9}, "two_hand": True}; Combat swords: {"main_types": {9},
+# "two_hand": False, "off_types": {9}}.
+WEAPON_FAMILY = None
 SAME_WEAPON_TYPE = {"rogue"}   # classes whose weapon slots keep the current (or missing) item's weapon type (class_picker.fits)   # RangedWeaponType of the class's relic (idol, libram, totem)
 STAT = {}   # Stat enum index -> name (load_db fills it from the simulator's proto/common.proto)
 
@@ -263,6 +297,28 @@ def unique_keys(it):
     out = {("id", it["id"])} if it.get("unique") else set()
     if it.get("limitCategory"):
         out.add(("cat", it["limitCategory"]))
+    # (2026-11-24, the audit session's read: Songstone of Ironforge worn twice, Dragonslayer's Signet with Onyxia Tooth Pendant) a
+    # quest-only item (every source a quest) once per set, and one reward per quest: each quest it comes from is a key, unless
+    # Classic's quest table lists it among the quest's fixed rewards (handed out together, not a choice)
+    qs = [s["quest"] for s in it.get("sources") or [] if "quest" in s]
+    if qs and len(qs) == len(it.get("sources") or []):
+        out.add(("id", it["id"]))
+        fixed = quest_fixed_rewards()
+        out |= {("quest", q["id"]) for q in qs if q.get("id") and it["id"] not in fixed.get(q["id"], ())}
+    return out
+
+
+@functools.lru_cache(maxsize=1)
+def quest_fixed_rewards():
+    """{quest id: {item ids}} of Classic's fixed quest rewards (cmangos quest_template RewItemId, raw/...-cmangos-classic-db-*/quests.csv
+    `rewards`): items a quest hands out together, so unique_keys does not count them as one choice."""
+    out = {}
+    for f in sorted((HERE.parent / "raw").glob("*-cmangos-classic-db-*/quests.csv"))[-1:]:
+        import csv
+        for row in csv.DictReader(open(f, encoding="utf-8")):
+            ids = {int(x) for x in (row.get("rewards") or "").split(";") if x.strip().isdigit()}
+            if ids:
+                out[int(row["quest"])] = ids
     return out
 
 
@@ -353,7 +409,8 @@ def value(it, w, slot):
     so = it.get("scalingOptions", {}).get("0", {})
     v = sum(w.get(STAT.get(int(k)), 0.0) * x for k, x in so.get("stats", {}).items())
     if it.get("type") in (13, 14) and so.get("weaponDamageMax") and it.get("weaponSpeed"):
-        dps = (so["weaponDamageMin"] + so["weaponDamageMax"]) / 2 / it["weaponSpeed"]
+        # (2026-11-25) the database's JSON leaves out a zero minimum: an item the client proficiencies opened (BM's True lists) had none
+        dps = (so.get("weaponDamageMin", 0) + so["weaponDamageMax"]) / 2 / it["weaponSpeed"]
         key = {14: "PseudoStatMainHandDps", 15: "PseudoStatOffHandDps", 16: "PseudoStatRangedDps"}.get(slot)
         v += w.get(key, 0.0) * dps
     return v
@@ -392,7 +449,9 @@ def class_picker(repo, cls, db, pool):
         if it.get("randomSuffixOptions") or not it.get("scalingOptions", {}).get("0", {}).get("stats") and it.get("type") not in (13, 14):
             return False
         if SLOT_TYPE[slot] == 13:
-            if it.get("weaponType") not in wtypes:
+            prof = class_prof(cls)["melee"]
+            hands_ = prof.get(str(it.get("weaponType")), "no")
+            if hands_ == "no" or (hands_ is not None and it.get("handType") not in hands_):
                 return False
             # a rogue's weapons name its rotation (daggers for Backstab, Ambush and Mutilate; swords, maces): the same weapon type
             # (2026-10-22: the daggers set's missing Perdition's Blade was re-filled with Greenhammer, a mace)
@@ -410,8 +469,21 @@ def class_picker(repo, cls, db, pool):
                     return False
             if slot == 14 and it.get("handType") == 3:
                 return False
+            # (2026-11-30, the step-2 pause) a weapon-variant set keeps its family (WEAPON_FAMILY; None for every other set)
+            if WEAPON_FAMILY:
+                if slot == 14 and (it.get("weaponType") not in WEAPON_FAMILY["main_types"]
+                                   or (it.get("handType") == 4) != bool(WEAPON_FAMILY.get("two_hand"))):
+                    return False
+                if slot == 15 and WEAPON_FAMILY.get("off_types") and it.get("weaponType") not in WEAPON_FAMILY["off_types"]:
+                    return False
         if SLOT_TYPE[slot] == 14:
-            if not curit or it.get("rangedWeaponType") != curit.get("rangedWeaponType") or it.get("rangedWeaponType") not in rtypes:
+            if not curit:
+                return False
+            rt, ct = it.get("rangedWeaponType"), curit.get("rangedWeaponType")
+            if ct in (6, 7, 8, 9) or rt in (6, 7, 8, 9):   # a relic keeps its type (idol, libram, totem, sigil)
+                if rt != ct:
+                    return False
+            elif rt not in class_prof(cls)["ranged"]:   # (2026-11-25) a bow, crossbow, gun, thrown or wand the class may use
                 return False
         return True
 
@@ -662,6 +734,12 @@ def optimize(gear, members, repo, db, zones, a):
     relic, relic_race = race_relics(greedy.relic_candidates(cur_items), vs, race, a.iterations)   # a re-filled relic slot (2026-10-22)
     v1, v2 = vs["v1"], vs["v2"]
     in_tier = all(x["id"] in db and in_pool(db[x["id"]], zones) for x in cur_items if x.get("id"))   # a missing item is out of the pool
+    held = set()   # (2026-11-24, the audit session's read) a current set nobody can wear (two rewards of one quest: unique_keys) counts as
+    for x in cur_items:   # out of the pool: the better variant replaces it whatever the margin
+        k_ = unique_keys(db.get(x.get("id"))) if x.get("id") else set()
+        if k_ & held:
+            in_tier = False
+        held |= k_
     sets = ({"current": cur_items} if in_tier else {}) | {"all-slots": v1, "keep-sets-and-effects": v2}
     r1 = race(sets, a.iterations, 1)
     lead = max(r1, key=r1.get)

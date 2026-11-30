@@ -37,6 +37,7 @@ import itertools
 import json
 import os
 import pathlib
+import re
 import sys
 import time
 
@@ -60,6 +61,7 @@ else:
     _s.loader.exec_module(G)
 R = G.R
 import gear_lists as GL  # noqa: E402   (the three lists' rules, 2026-11-23)
+import maker_fp as MF  # noqa: E402  # maker_fp
 SETS = HERE / "gear_sets" / "forever" / "tiers"
 TIERS = ("prebis", "bis")
 TODAY = datetime.date.today().isoformat()
@@ -98,7 +100,10 @@ T05_SETS = {"Battlegear of Heroism", "Beastmaster Armor", "Darkmantle Armor", "D
 DUNGEONS = {"Ragefire Chasm", "Wailing Caverns", "The Deadmines", "Shadowfang Keep", "Blackfathom Deeps", "The Stockade", "Gnomeregan",
             "Razorfen Kraul", "Scarlet Monastery", "Razorfen Downs", "Uldaman", "Zul'Farrak", "Maraudon", "Sunken Temple",
             "The Temple of Atal'Hakkar", "Blackrock Depths", "Blackrock Spire", "Dire Maul", "Scholomance", "Stratholme", "The Hall of Thanes",
-            "Ruins of Lordaeron", "Excavation Site: Wetlands", "City of Dalaran"}
+            "Ruins of Lordaeron", "Excavation Site: Wetlands", "City of Dalaran",
+            # (2026-11-24, the audit session's ruling from Wowhead's zone pages: "Instance type: Dungeon, Number of players: 5, Added in
+            # patch 1.60.1.70790") three more of Forever's own 5-player dungeons; the database lists no drop there yet (item-sources.json)
+            "Blackmaw Hold", "The Shaper's Terrace", "Alcaz Prison"}
 UBRS_BOSSES = {"Pyroguard Emberseer", "Solakar Flamewreath", "Jed Runewatcher", "Goraluk Anvilcrack", "Gyth", "Warchief Rend Blackhand",
                "The Beast", "General Drakkisath", "Lord Valthalak"}
 DROP_MIN = 0.05   # the quests-and-dungeons tier's rule (dungeon_source, history) and the Easy turn-ins' drop rule (gear_lists)
@@ -411,13 +416,135 @@ def racer(evals, repo, sc, tag):
     return race
 
 
-def race_weapons(cls, items, w, greedy, race, its, db):
+SETUP_TOP = 3   # (2026-11-25) the other weapon setup's best 3 by the weights raced against the set's own
+
+
+LEAD_STATS = {"PseudoStatMainHandDps", "PseudoStatRangedDps", "StatSpellDamage", "StatSpellPower", "StatHealingPower"}
+
+
+def item_enchant(cls, old_item, new_item, slot, ench, w, tier=None, zones=None):
+    """{"enchant": id} or {} for `new_item` put into `slot` where `old_item` wore `ench` (2026-11-25, the audit session's rule after the
+    flip wore the one-hander's enchant): the enchant stays only when the new item's enchant pool is the old item's (same slot kind, same
+    hand) and holds it; otherwise (another weapon kind or hand, a shield for a held item, a slot filled from empty) the stat pick of the
+    new item's own pool by the weights `w`. Without a tier the old enchant stays as before (callers outside a make)."""
+    if not new_item:
+        return {}
+    if tier is None or zones is None:
+        return {"enchant": ench} if ench else {}
+    pool_new, _ = slot_enchants(cls, new_item, slot, tier, zones)
+    ids_new = {e["effectId"] for e in pool_new}
+    if ench and old_item is not None and ench in ids_new:
+        pool_old, _ = slot_enchants(cls, old_item, slot, tier, zones)
+        if {e["effectId"] for e in pool_old} == ids_new:
+            return {"enchant": ench}
+    sp = stat_pick(pool_new, w or {})
+    return {"enchant": sp["effectId"]} if sp else {}
+
+
+def setup_flips(cls, items, w, greedy, db, tier=None, zones=None):
+    """{label: items} the set's weapons in the other setup (2026-11-25, the audit session's finding: the picker kept the current set's
+    setup, two-hander or main hand and off hand, so a caster set that started with Sageblade and a tome never raced Ironbark Staff, +5.6%):
+    from a one-hander and off hand, the best `SETUP_TOP` two-handers by the weights, the off hand emptied; from a two-hander, the best main
+    hand with the best off hand (a held off hand or a shield, whichever the weights value more). The main hand's enchant goes with it;
+    the enchant step re-picks it afterwards. Classes that dual-wield (rogue, a dual-wield warrior or hunter) keep their setup."""
+    items = norm17(items)
+    mh = db.get(items[14].get("id")) if items[14].get("id") else None
+    if not mh or cls == "rogue" or w.get("PseudoStatMainHandDps", 0.0) > WEAPON_DPS_MIN:
+        # (the audit session's point 3, 2026-11-25) a set whose weights value the weapon's dps plays a rotation built for its setup:
+        # no flip inside a make (deep-runs/setup_screen_1125.py measures the other setup once, as information)
+        return {}
+    oh = db.get(items[15].get("id")) if items[15].get("id") else None
+    if oh and oh.get("weaponType") not in (5, 7):   # dual wield: not this step's question
+        return {}
+    ench = items[14].get("enchant")
+
+    def ench_of(item, slot):
+        """(2026-11-25) the flipped weapon's enchant: the best by the weights among the enchants its tier allows on it (slot_enchants,
+        stat_pick); the old weapon's enchant only without a tier (Affliction's staff had raced with Sageblade's Mighty Intellect, +22
+        Intellect, instead of Spellblasting, +65 spell power: 2.4% under the attribution's number)"""
+        if tier is None or zones is None:
+            return {"enchant": ench} if (ench and slot == 14) else {}
+        pool_, _ = slot_enchants(cls, item, slot, tier, zones)
+        sp_ = stat_pick(pool_, w)
+        return {"enchant": sp_["effectId"]} if sp_ else {}
+    out = {}
+    if mh.get("handType") != 4:
+        x = [dict(y) for y in items]
+        x[14], x[15] = {"id": 0}, {}
+        for c in sorted((it for it in db.values() if greedy.fits(it, 14, {"handType": 4})), key=lambda it: -G.value(it, w, 14))[:SETUP_TOP]:
+            v = [dict(y) for y in items]
+            v[14], v[15] = {"id": c["id"], **ench_of(c, 14)}, {}
+            out[f"2h:{c['id']}"] = v
+    else:
+        best_mh = sorted((it for it in db.values() if greedy.fits(it, 14, {"handType": 2})), key=lambda it: -G.value(it, w, 14))[:SETUP_TOP]
+        ohs = sorted((it for it in db.values() if greedy.fits(it, 15, {"weaponType": 5}) or greedy.fits(it, 15, {"weaponType": 7})),
+                     key=lambda it: -G.value(it, w, 15))[:1]
+        for c in best_mh:
+            if not ohs:
+                break
+            v = [dict(y) for y in items]
+            v[14], v[15] = {"id": c["id"], **ench_of(c, 14)}, {"id": ohs[0]["id"], **ench_of(ohs[0], 15)}
+            out[f"pair:{c['id']}+{ohs[0]['id']}"] = v
+    return out
+
+
+def before_lane(path):
+    """(2026-11-25, the audit session's ruling 1) the set of the same list and variant before the lane (the folder WOW_FOREVER_BEFORE_DIR
+    names: deep-runs/m1124/before/tiers), or None: a candidate in every make, and the guard's base that does not move."""
+    d = os.environ.get("WOW_FOREVER_BEFORE_DIR")
+    if not d:
+        return None
+    q = pathlib.Path(d) / pathlib.Path(path).name
+    return json.load(open(q, encoding="utf-8"))["items"] if q.exists() else None
+
+
+def refill(cls, its, fill, db, ok):
+    """`its` with every slot whose item `ok` refuses (out of the pool) or that repeats a unique key of another slot re-filled from `fill`,
+    again until the set can be worn (the 2026-11-25 lesson: one pass left a ring the old set kept in its other slot). (items, slots) or
+    (None, slots) when no wearable set comes out."""
+    its = [dict(x) if x else {} for x in its] + [{}] * (17 - len(its))
+    bad, held = [i for i in range(17) if its[i].get("id") and not ok(its[i]["id"])], set()
+    for i in range(17):
+        k = G.unique_keys(db.get(its[i].get("id"))) if its[i].get("id") else set()
+        if k & held and i not in bad:
+            bad.append(i)
+        held |= k
+    out = [dict(fill[i]) if i in bad else dict(its[i]) for i in range(17)]
+    for _ in range(17):
+        w = wear_check(cls, out, db)
+        if not w:
+            return out, sorted(bad)
+        more = [int(x.split()[1]) for x in w if x.startswith("slot ") and x.split()[1].isdigit()]
+        more = [i for i in more if i not in bad]
+        if not more:
+            return None, sorted(bad)
+        bad += more
+        out = [dict(fill[i]) if i in bad else dict(its[i]) for i in range(17)]
+    return None, sorted(bad)
+
+
+def race_weapons(cls, items, w, greedy, race, its, db, confirm=None, tier=None, zones=None):
     """G2: the weapon of each hand whose dps the weights value (and a hunter's ranged weapon) raced in the set on seed 1: the slot's
     best `WEAPON_TOP` items by the weights plus any with an effect among the best `WEAPON_EFFECTS_FROM` (greedy.weapon_candidates), each
     with the slot's enchant; the main hand, then the off hand, then the main hand's pass-1 best `WEAPON_RERACE` again when the off hand
     changed. A candidate is taken when ahead. Returns (items, record)."""
     items = norm17(items)
     rec, first = [], {}
+    flips = setup_flips(cls, items, w, greedy, db, tier, zones)   # (2026-11-25) the other weapon setup first, whatever the weights say
+    if flips:
+        r = race({"current": items, **flips}, its, 1)
+        best = max(r, key=r.get)
+        rec.append({"slot": "setup", "pass": "setup", "from": G.item_name(db, items[14].get("id")),
+                    "to": best if best == "current" else ", ".join(G.item_name(db, int(i)) for i in best.split(":")[1].split("+")),
+                    "race_seed1": {k: round(v, 4) for k, v in sorted(r.items(), key=lambda kv: -kv[1])}})
+        if best != "current" and r[best] > 1.0 and confirm:
+            # (2026-11-25, the audit session's ruling 2) the seed-1 screen only nominates: the flip is taken on the seed-2 confirm
+            c2 = race({"current": items, best: flips[best]}, confirm, 2)
+            rec[-1]["confirm_seed2"] = {k: round(v, 4) for k, v in c2.items()}
+            if c2.get(best, 0) > 1.0:
+                items = flips[best]
+        elif best != "current" and r[best] > 1.0:
+            items = flips[best]
     hands = [(14, "PseudoStatMainHandDps"), (15, "PseudoStatOffHandDps")] + ([(16, "PseudoStatRangedDps")] if cls == "hunter" else [])
     passes = [(s, None) for s, k in hands if w.get(k, 0.0) > WEAPON_DPS_MIN]
     i = 0
@@ -528,7 +655,7 @@ def sim_set_steps(repo):
     return sets
 
 
-def race_set_pieces(cls, items, w, greedy, race, its, db, pool, repo=None, confirm=None):
+def race_set_pieces(cls, items, w, greedy, race, its, db, pool, repo=None, confirm=None, tier=None, zones=None):
     """G3, widened on 2026-11-23 (the user: "fix looking at sets for their bonuses and not just looking at set pieces individually"; the
     audit session's item 2): every bonus step the simulator registers for an item set (sim_set_steps) that the pool's pieces can reach
     races as a unit, whatever it costs by the weights: the pieces of the set the set already wears plus the fewest more to reach the
@@ -604,7 +731,8 @@ def race_set_pieces(cls, items, w, greedy, race, its, db, pool, repo=None, confi
                 x = [dict(y) for y in items]
                 for slot, it in pick:
                     ench = x[slot].get("enchant")
-                    x[slot] = {"id": it["id"], **({"enchant": ench} if ench else {})}
+                    old_ = db.get(x[slot].get("id")) if x[slot].get("id") else None
+                    x[slot] = {"id": it["id"], **item_enchant(cls, old_, it, slot, ench, w, tier, zones)}
                 if any(s == 14 and it.get("handType") == 4 for s, it in pick):
                     x[15] = {}
                 ukeys, clash = set(), False
@@ -698,7 +826,7 @@ EFFECT_TOP = {"trinket": 6, "ring": 4, "weapon": 6, "neck": 3, "back": 3, "range
 EFFECT_DIR = HERE / "effect-screen"
 
 
-def effect_variants(it, base, db, greedy):
+def effect_variants(it, base, db, greedy, cls=None, w=None, tier=None, zones=None):
     """[(label "<id>@<slot>", items)]: the item in each scope slot it fits (both trinket slots, both rings, main hand and off hand), the
     slot's enchant kept when the slot held an item of the same type; a two-hander empties the off hand; none when the set wears the item
     already or a unique item would clash (2026-11-23, 3b: effect_screen.py and race_effect_items)."""
@@ -716,7 +844,8 @@ def effect_variants(it, base, db, greedy):
                 continue
             x = [dict(y) for y in base]
             ench = x[s].get("enchant") if cur and cur.get("type") == it.get("type") else None
-            x[s] = {"id": it["id"], **({"enchant": ench} if ench else {})}
+            x[s] = {"id": it["id"], **(item_enchant(cls, cur, it, s, x[s].get("enchant"), w, tier, zones) if cls else
+                                       ({"enchant": ench} if ench else {}))}
             if s == 14 and it.get("handType") == 4:
                 x[15] = {}
             keys, clash = set(), False
@@ -736,7 +865,7 @@ def effect_screen_of(cls, spec):
     return json.load(open(p, encoding="utf-8")) if p.exists() else None
 
 
-def race_effect_items(cls, items, greedy, race, its, db, pool, screen, confirm=None):
+def race_effect_items(cls, items, greedy, race, its, db, pool, screen, confirm=None, w=None, tier=None, zones=None):
     """3b in the make (2026-11-23, the user: "correctly test things like trinkets or rings or weapons ... that has proc chances"): the
     screen's items with a modelled proc or on-use (score at least EFFECT_MIN in the screen's set, the best EFFECT_TOP of each slot group,
     in this list's pool) are swapped into this set in every scope slot they fit and raced on seed 1; the top three ahead race the current
@@ -755,7 +884,7 @@ def race_effect_items(cls, items, greedy, race, its, db, pool, screen, confirm=N
         items = norm17(items)
         sets = {"current": items}
         for r in pick:
-            for lab, x in effect_variants(db[r["id"]], items, db, greedy):
+            for lab, x in effect_variants(db[r["id"]], items, db, greedy, cls, w, tier, zones):
                 sets[f"{r['name']} @{lab.split('@')[1]}"] = x
         if len(sets) == 1:
             break
@@ -888,8 +1017,8 @@ def refit(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=
         raise SystemExit(f"stat weights failed for {tag}: {row['error']}")
     w = row["weights"]
     t0 = time.time()
-    items, wrec = race_weapons(cls, filed, w, greedy, race, a.iterations, db)
-    items, srec = race_set_pieces(cls, items, w, greedy, race, a.iterations, db, pool, repo=repo, confirm=a.confirm)
+    items, wrec = race_weapons(cls, filed, w, greedy, race, a.iterations, db, confirm=a.confirm, tier=tier, zones=zones)
+    items, srec = race_set_pieces(cls, items, w, greedy, race, a.iterations, db, pool, repo=repo, confirm=a.confirm, tier=tier, zones=zones)
     statmap, raced, erec = choose_enchants(cls, items, w, tier, zones, race, a.iterations, db)
     sets = {"filed": enchants_for(cls, filed, w, tier, zones, db)}
     for name, its_, m in (("filed, stat enchants", filed, statmap), ("filed, raced enchants", filed, raced), ("refit", items, raced)):
@@ -928,6 +1057,7 @@ CLOSE_CALL = 0.002      # a make whose chosen set leads the best set that lost o
 LIST_RECORD_FIELDS = ("chosen_source", "ladder_case", "ladder", "known_tie", "picker_best", "known_positives", "competitors", "bases",
                       "reweigh", "hit", "set_check", "budget", "confirm_margin", "guard", "refused", "without_pvp", "side", "effect_items",
                       "racials_off", "enchant_consistency")
+LIST_RECORD_FIELDS = LIST_RECORD_FIELDS + ("maker_fp",)  # maker_fp
 
 
 def known_lists(cls, spec):
@@ -943,10 +1073,56 @@ def known_lists(cls, spec):
         for variant, v in (data.get(key) or {}).items():
             if isinstance(v, dict) and v.get("items"):
                 out[f"wowtbc {key} {variant}"] = {"items": norm17(v["items"]), "source": v.get("url") or KNOWN_SOURCE}
+    out.update(outside_known(cls, spec))
     return out, (None if out else f"no known positive (the site has no list for {cls} {spec})")
 
 
-def pool_swap(items, w, greedy, db, pool, base):
+OUTSIDE_FILE = HERE / "outside-lists.json"
+# (2026-11-24, the audit session's ruling: the outside lists' whole sets are known candidates "by playstyle") a list that states the build
+# it is written for joins only the page of ours that plays that way: Survival plays full melee (Wowhead's "Weaving" set is no page of ours),
+# Retribution's pick is the Unsealed Wrath build; a stated playstyle with no entry here joins no page; "not stated" joins the spec's page
+OUTSIDE_PLAYSTYLES = {("hunter", "Survival"): {"Full Melee"}, ("paladin", "Retribution"): {"Unsealed Wrath"}}
+_ENCH_BY = {}
+
+
+def _enchant_effect(spell=None, item=None):
+    """The database's enchant effect id for an enchanting spell or an enchant item (an arcanum, a kit), else None."""
+    if not _ENCH_BY:
+        import setup as SU
+        for e in json.load(open(pathlib.Path(SU.checkout()) / "assets" / "database" / "db.json", encoding="utf-8")).get("enchants") or []:
+            if e.get("spellId"):
+                _ENCH_BY.setdefault(("spell", e["spellId"]), e.get("effectId"))
+            if e.get("itemId"):
+                _ENCH_BY.setdefault(("item", e["itemId"]), e.get("effectId"))
+    return _ENCH_BY.get(("spell", spell)) if spell else _ENCH_BY.get(("item", item)) if item else None
+
+
+def outside_known(cls, spec):
+    """{name: {"items", "source"}}: the outside lists' whole sets for this spec's page (raidsim/outside-lists.json: Wowhead's slot tables
+    and gear-planner sets as read on 2026-11-24; wowtbc's come through KNOWN_FILE), playstyle-filtered (OUTSIDE_PLAYSTYLES); enchants
+    mapped to the database's effects (a spell or item the database lacks: the slot without an enchant)."""
+    if not OUTSIDE_FILE.exists():
+        return {}
+    out = {}
+    for x in json.load(open(OUTSIDE_FILE, encoding="utf-8")).get("lists") or []:
+        if x.get("site") != "wowhead" or not x.get("set") or x.get("known_candidate") is False or list(x.get("for") or []) != [cls, spec]:
+            continue
+        ps = x.get("playstyle")
+        labels = {p["label"] for p in ps} if isinstance(ps, list) else set()
+        if labels and not labels & OUTSIDE_PLAYSTYLES.get((cls, spec), set()):
+            continue
+        items = []
+        for y in (x["set"] + [{}] * 17)[:17]:
+            if not y.get("id"):
+                items.append({})
+                continue
+            e = _enchant_effect(spell=y.get("spell"), item=y.get("enchant_item")) or y.get("enchant")
+            items.append({"id": y["id"], **({"enchant": e} if e else {})})
+        out[f"wowhead {x['page']} {x.get('variant') or ''}".strip()] = {"items": norm17(items), "source": x.get("url")}
+    return out
+
+
+def pool_swap(items, w, greedy, db, pool, base, cls=None, tier=None, zones=None):
     """A known positive inside the list's pool (2026-11-23, the same ruling: only items that pass the list's pool): each item the pool
     does not admit, or the database lacks, replaced by the best item by the weights `w` that fits the slot and the pool (greedy.fits:
     the way gear_lists.pvp_alternatives replaces a PvP item); a trinket by the picker's raced trinket (`base`); an empty slot filled
@@ -989,7 +1165,8 @@ def pool_swap(items, w, greedy, db, pool, base):
             swaps.append({"slot": slot, "from": frm, "to": None, "how": "no item fits"})
             continue
         ench = x.get("enchant")
-        work[slot] = {"id": alt["id"], **({"enchant": ench} if ench else {})}
+        work[slot] = {"id": alt["id"], **(item_enchant(cls, it, alt, slot, ench, w, tier, zones) if cls else
+                                          ({"enchant": ench} if ench else {}))}
         swaps.append({"slot": slot, "from": frm, "to": alt.get("name"), "how": how})
     return work, swaps
 
@@ -1017,14 +1194,35 @@ def optimize_set(cls, evals, cur_items, pool, repo, db, a, tag, keep_current, we
     cur_items = [dict(x) if x else {} for x in cur_items] + [{}] * (17 - len(cur_items))
     sc = score or (lambda row: row.get("dps") or 0)
 
+    lead_ = {}   # (2026-11-26, the audit session's condition b) the leading stat of the reference weights (the standard set's)
+
+    def lead_check(wv, items):
+        """STOP when the reference's leading stat comes back zero or missing (Beast Mastery's blind weights had eight stats and no
+        ranged dps), or when every weight is zero."""
+        if not any(abs(v) > 1e-6 for v in (wv or {}).values()):
+            raise SystemExit(f"STOP stat weights all zero for {tag}: the set's weapons: " + ", ".join(
+                str((db.get((items[i] or {}).get("id")) or {}).get("name")) for i in (14, 15, 16) if i < len(items)))
+        if "stat" not in lead_:
+            # the audit session's definition: weapon or ranged dps for a physical spec, spell power or its school for a caster (a capped
+            # stat such as Hit Rating can lead a reference and legitimately read 0 at the cap); a tank's measure: its largest weight
+            fam = [k for k in wv if k in LEAD_STATS or (k.startswith("Stat") and k.endswith("Damage"))]
+            lead_["stat"] = max(fam or list(wv), key=lambda k: abs(wv[k]))
+        elif abs((wv or {}).get(lead_["stat"], 0.0)) <= 1e-6:
+            raise SystemExit(f"STOP stat weights without the reference's leading stat {lead_['stat']} for {tag}: the set's weapons: "
+                             + ", ".join(str((db.get((items[i] or {}).get("id")) or {}).get("name")) for i in (14, 15, 16)
+                                         if i < len(items)))
+        return wv
+
     def weights(items):
         if weights_fn:
-            return weights_fn(items)
+            return lead_check(weights_fn(items), items)
         cfg = G.bench_cfg(main[1], repo, [{"label": "w", "talents": main[3], "gear_json": {"items": items}}], a.weight_iterations, 1, main[2], statweights=True)
         row = G.run_bench(repo, cfg, f"w-{tag}")["w"]
         if row.get("error"):
             raise SystemExit(f"stat weights failed for {tag}: {row['error']}")
-        return row["weights"]
+        # (2026-11-25 night; condition b of 2026-11-26) a set the rotation cannot play gives empty weights or weights without the
+        # reference's leading stat (a hunter with a thrown weapon in the ranged slot): stop and show the set instead of picking blind
+        return lead_check(row["weights"], items)
 
     seen, trinkets, greedy = G.class_picker(repo, cls, db, pool)   # gear_opt's per-slot step (shared since 2026-10-22)
 
@@ -1048,7 +1246,7 @@ def optimize_set(cls, evals, cur_items, pool, repo, db, a, tag, keep_current, we
     v1, v2 = greedy(v1, w, False), greedy(v2, w, True)
     steps = {}
     if refine:
-        v1, steps["weapons"] = race_weapons(cls, v1, w, greedy, race, a.iterations, db)
+        v1, steps["weapons"] = race_weapons(cls, v1, w, greedy, race, a.iterations, db, confirm=a.confirm, tier=refine, zones=zones)
     cur_pair = (cur_items[12].get("id"), cur_items[13].get("id"))
     top, screen = G.screen_trinkets(db, trinkets, v1, race, a.iterations)   # the pool's trinkets one at a time, the best paired (2026-10-22)
     pairs = [p for p in itertools.combinations(top, 2) if G.pair_ok(db, p)][: a.max_pairs]
@@ -1078,8 +1276,10 @@ def optimize_set(cls, evals, cur_items, pool, repo, db, a, tag, keep_current, we
     v1, v2 = vs["v1"], vs["v2"]
     emap = None
     if refine:
-        v1, steps["set_pieces"] = race_set_pieces(cls, v1, w, greedy, race, a.iterations, db, pool, repo=repo, confirm=a.confirm)
-        v1, steps["effect_items"] = race_effect_items(cls, v1, greedy, race, a.iterations, db, pool, effect_screen, confirm=a.confirm)
+        v1, steps["set_pieces"] = race_set_pieces(cls, v1, w, greedy, race, a.iterations, db, pool, repo=repo, confirm=a.confirm,
+                                                  tier=refine, zones=zones)
+        v1, steps["effect_items"] = race_effect_items(cls, v1, greedy, race, a.iterations, db, pool, effect_screen, confirm=a.confirm,
+                                                      w=w, tier=refine, zones=zones)
     # REWEIGH (2026-11-23): the weights measured at the picked set, and the picks from them and from the mean of both weights (set pieces
     # and items with effects kept; weapons, ranged and trinkets as raced: the picks re-fill the other slots only)
     rew = {}
@@ -1099,7 +1299,7 @@ def optimize_set(cls, evals, cur_items, pool, repo, db, a, tag, keep_current, we
         its, notes = norm17(kp["items"]), []
         if kp.get("prep"):
             its, notes = kp["prep"](its, w, greedy)
-        its, swaps = pool_swap(its, w, greedy, db, pool, v1)
+        its, swaps = pool_swap(its, w, greedy, db, pool, v1, cls, refine, zones)
         worn = wear_check(cls, its, db)
         if worn:   # (2026-11-23) a known positive nobody can wear is dropped, never raced as listed
             known_rec.append({"name": name, "source": kp.get("source"), "dropped": "cannot be worn: " + "; ".join(worn)[:300]})
@@ -1114,7 +1314,11 @@ def optimize_set(cls, evals, cur_items, pool, repo, db, a, tag, keep_current, we
         v1, v2 = (enchants_for(cls, x, w, refine, zones, db, emap) for x in (v1, v2))
         rew = {k: enchants_for(cls, x, w, refine, zones, db, emap) for k, x in rew.items()}
         cur_items = enchants_for(cls, cur_items, w, refine, zones, db, emap)
-        made = {k: enchants_for(cls, x, w, refine, zones, db, emap, own_first=True) for k, x in (extra or {}).items() if k in (ladder or ())}
+        # (2026-11-26) the set before the lane races with its own enchants too: the enchant map of the picker's variant had been laid on
+        # it, so a make whose enchant step went wrong (the hunters' blind weights) tied its base in the guard while the base's own
+        # enchants were 1-2.4% ahead (deep-runs/remake-1125b-gains-check.log)
+        made = {k: enchants_for(cls, x, w, refine, zones, db, emap, own_first=True) for k, x in (extra or {}).items()
+                if k in (ladder or ()) or k == "before the lane"}
         extra = {k: enchants_for(cls, x, w, refine, zones, db, emap) for k, x in (extra or {}).items()} or None
         kmade = {k: enchants_for(cls, x, w, refine, zones, db, emap, own_first=True) for k, x in known_sets.items()}
         known_sets = {k: enchants_for(cls, x, w, refine, zones, db, emap) for k, x in known_sets.items()}
@@ -1128,6 +1332,19 @@ def optimize_set(cls, evals, cur_items, pool, repo, db, a, tag, keep_current, we
     picker = [k for k in sets if k != "current"]   # the picker's own variants
     for name, its in (extra or {}).items():
         its = [dict(x) if x else {} for x in its] + [{}] * (17 - len(its))
+        own_ = made.get(name) if name == "before the lane" else None   # its own-enchant copy, repaired the same way below
+        if name in ("previous", "before the lane") and (not inpool(its) or wear_check(cls, its, db)):
+            # (2026-11-25, the audit session's point 3: eight makes ended below the guard's repair of the set they started from) the
+            # previous set repaired the way the guard repairs it (its out-of-pool slots and a repeated unique key take the all-slots
+            # pick) competes from the start, so the make's own best is never below it
+            its, _ = refill(cls, its, v1, db, lambda i: i in db and pool(db[i]))
+            if own_ is not None:
+                own_, _ = refill(cls, own_, v1, db, lambda i: i in db and pool(db[i]))
+            name = f"{name}, repaired"
+            if its is None:   # (2026-11-25) no wearable re-fill (Frostfire: Channeler's Ring twice): it does not compete
+                continue
+        if own_ is not None and own_ != its and inpool(own_) and not wear_check(cls, own_, db):
+            sets[f"{name} (as made)"] = own_   # (2026-11-26) the before-lane set with its own enchants (enchants_for, own_first)
         if its == cur_items or not inpool(its):
             continue
         low, m = ((ladder.get(name) if isinstance(ladder, dict) else None) or (None, None)), made.get(name)
@@ -1150,10 +1367,18 @@ def optimize_set(cls, evals, cur_items, pool, repo, db, a, tag, keep_current, we
         sets[name] = its
         if all(pair) and (its[12].get("id"), its[13].get("id")) != pair:
             sets[f"{name}+trinkets"] = with_trinkets(its, pair)
+        if name.startswith("before the lane"):
+            # (2026-11-25, the audit session: when a candidate wins as a whole, its pieces and ours are crossed) the set before the lane
+            # also races in the other weapon setup: Affliction's old set with Ironbark Staff alone was 964.4 against the make's 941.8
+            for fk, fv in setup_flips(cls, its, w, greedy, db, refine, zones).items():
+                if inpool(fv) and not wear_check(cls, fv, db):
+                    sets[f"{name}, {fk}"] = fv
         m = made.get(name)
         if m is not None and m != its:
             sets[f"{name} (as made)"] = m
     for rec in known_rec:
+        if rec["name"] not in known_sets:   # (2026-11-24) dropped above (cannot be worn): recorded, never raced
+            continue
         key, its = f"known: {rec['name']}", known_sets[rec["name"]]
         if not inpool(its):
             rec["left_out"] = "an item no swap could replace stays outside the pool"
@@ -1316,9 +1541,102 @@ def wear_check(cls, items, db):
             bad.append(f"slot {i} {n}: a {cls} cannot use this ranged or relic type")
         k = G.unique_keys(it)
         if k & keys:
-            bad.append(f"slot {i} {n}: a unique item or limit category twice")
+            bad.append(f"slot {i} {n}: a unique item, a limit category, a quest-only item or a second reward of one quest twice"
+                       " (gear_opt.unique_keys)")
         keys |= k
     return bad
+
+
+# the guard's code as one version (2026-11-24, the audit session's condition 1: one code for every set that ships): fill_empty, the race for
+# effect slots and the two-hander's off hand; a list record carries it, and gear_check --lists-final fails a page's set whose record lacks it
+GUARD_VERSION = "guard-2026-11-24b"
+
+
+def raid_cast_names(cls, entry_name):
+    """The spell names the entry's builds cast in a full raid (its environments run's raid_casts), for an effect slot's tie-break."""
+    f = paths.raidsim_dir(cls) / f"{entry_name}-environments.json"
+    out = set()
+    for row in (json.load(open(f, encoding="utf-8")).get("results") or []) if f.exists() else []:
+        out |= set((row.get("raid_casts") or {}).keys())
+    return out
+
+
+def effect_words(it):
+    """The words of an item's effect names (its itemEffects' buff names), the generic ones left out."""
+    out = set()
+    for ef in it.get("itemEffects") or []:
+        for wd in re.findall(r"[A-Za-z]+", ef.get("buffName") or ""):
+            if len(wd) >= 4 and wd.lower() not in {"increased", "damage", "healing", "chance", "your", "with", "spell", "spells"}:
+                out.add(wd.lower())
+    return out
+
+
+def race_fill(cls, spec, e, talents, items, slot, pool, db, repo, a, setting, casts_by_name, w=None, tier=None, zones=None):
+    """(winner item id or None, record) for one effect slot (the audit session's condition 2, 2026-11-24): the pool's wearable candidates
+    raced against the set unfilled (the confirm budget, seed 2); the best that does not read below the unfilled set wins; if every
+    candidate reads the same as the unfilled set, the one whose effect names a spell the entry's builds cast, recorded "no measured
+    effect", else the highest item level, recorded "no measured effect; no cast matches its effect". Every candidate below the unfilled
+    set stops the make (an item does harm)."""
+    items = norm17(items)
+    cands = []
+    for it in db.values():
+        if it.get("type") != G.SLOT_TYPE[slot] or not pool(it):
+            continue
+        trial = [dict(x) for x in items]
+        trial[slot] = {"id": it["id"], **item_enchant(cls, None, it, slot, None, w, tier, zones)}
+        if not wear_check(cls, trial, db):
+            cands.append((it, trial))
+    if not cands:
+        return None, {"slot": slot, "how": "no item in this list's pool for the slot"}
+    cands.sort(key=lambda c: -(((c[0].get("scalingOptions") or {}).get("0") or {}).get("ilvl") or 0))
+    builds = [{"label": "unfilled", "talents": talents, "gear_json": {"items": items}}] + \
+             [{"label": str(it["id"]), "talents": talents, "gear_json": {"items": tr}} for it, tr in cands[:12]]
+    rows = G.run_bench(repo, G.bench_cfg(e, repo, builds, a.confirm, 2, setting), f"fillrace-{cls}-{SM.slug(spec)}-{slot}")
+    base = (rows.get("unfilled") or {}).get("dps") or 0.0
+    scored = [((rows.get(str(it["id"])) or {}).get("dps") or 0.0, it) for it, _ in cands[:12]]
+    best_dps = max(d for d, _ in scored)
+    rec = {"slot": slot, "unfilled": round(base, 2), "candidates": {str(it["id"]): round(d, 2) for d, it in scored}}
+    if best_dps < base:
+        raise SystemExit(f"STOP: every candidate for slot {slot} of {cls} {spec} reads below the set with it empty ({best_dps:.1f} "
+                         f"against {base:.1f}): an item does harm (the audit session reads it)")
+    if abs(best_dps - base) > 1e-9:
+        best = next(it for d, it in scored if d == best_dps)
+        return best["id"], dict(rec, chosen=best["id"], how="raced")
+    used = " ".join(n.lower() for n in casts_by_name)
+    match = [it for _, it in scored if any(wd in used for wd in effect_words(it))]
+    pick = match[0] if match else scored[0][1]
+    return pick["id"], dict(rec, chosen=pick["id"], how="no measured effect" + ("" if match else "; no cast matches its effect"))
+
+
+def fill_empty(cls, items, w, pool, db, tier=None, zones=None):
+    """(2026-11-24, the audit session's ruling on the guard) ([{slot, item, name, value}] filled, [{slot, why}] left empty) for a made set's
+    empty slots: each gets the best item the list's pool allows there by the weights `w` that the class can wear beside the rest of the set
+    (wear_check: type, class, armor, weapon, unique and quest keys); the off hand under a two-hander is not a slot to fill; a slot whose pool
+    holds nothing the set can wear stays empty, recorded."""
+    items = norm17(items)
+    filled, no_item = [], []
+    for i in range(17):
+        if items[i].get("id"):
+            continue
+        if i == 15 and (db.get(items[14].get("id")) or {}).get("handType") == 4:
+            continue
+        best = None
+        for it in db.values():
+            if it.get("type") != G.SLOT_TYPE[i] or not pool(it):
+                continue
+            trial = [dict(x) for x in items]
+            trial[i] = {"id": it["id"]}
+            if wear_check(cls, trial, db):
+                continue
+            v = G.value(it, w, i) if w else 0.0
+            if best is None or v > best[0]:
+                best = (v, it)
+        if best is None:
+            no_item.append({"slot": i, "why": "no item in this list's pool for the slot"})
+            continue
+        items[i] = {"id": best[1]["id"], **item_enchant(cls, None, best[1], i, None, w, tier, zones)}
+        filled.append({"slot": i, "item": best[1]["id"], "name": best[1].get("name"), "value": round(best[0], 3)})
+    return filled, no_item
 
 
 def swap_fits(greedy, it, slot, cur):
@@ -1436,9 +1754,16 @@ def make(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=N
     if tmpl:
         FE.fill(cur, tmpl)
     prev = json.load(open(p, encoding="utf-8"))["items"] if p.exists() else None   # the tier's last set competes (optimize_set's `extra`)
+    if prev and wear_check(cls, prev, db):   # (2026-11-24) a last set nobody can wear (a quest's reward twice: unique_keys) never competes
+        prev = None
     if prev and tmpl:
         FE.fill(prev, tmpl)
     extra = {"previous": prev} if prev else {}
+    bl = before_lane(p)   # (2026-11-25, ruling 1) the set before the lane competes in every make
+    if bl:
+        if tmpl:
+            FE.fill(bl, tmpl)
+        extra["before the lane"] = bl
     ladder = ("dungeon", "prebis", "bis")   # every lower tier's set competes (2026-11-21, the audit session): the pools nest, so it is
     for lower in ladder[:ladder.index(tier)] if tier in ladder else ():   # legal here; when it wins, this tier's set is that set
         if lower in (lower_sets or {}):   # (as made: no template fill since 2026-11-23; the re-enchanted copy gets this list's enchants)
@@ -1493,27 +1818,72 @@ def make(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=N
     dropped = G.drop_missing_enchants(r["items"], repo)   # an enchant carried from a set the official database lacks (2026-10-22)
     if dropped:
         r["enchants_dropped"] = dropped
+    # (2026-11-24, the audit session's ruling on the guard: "An emptied slot is never by itself a reason to throw away a better set") an
+    # empty slot of the made set is filled with the best item this list's pool allows there by the weights; the off hand under a
+    # two-hander stays empty; a slot the pool holds nothing for stays empty and the record says so ("no item in this list's pool")
+    unfilled = norm17(r["items"])
+    filled, no_item = fill_empty(cls, unfilled, r.get("weights") or {}, pool, db, tier, zones)
+    # (the same ruling, condition 2) a slot whose best item is worth 0 by the weights (a relic, or any item whose value is an effect) is
+    # decided by a race of the pool's wearable candidates against the set unfilled, not by the weights
+    if any(not f_["value"] for f_ in filled):
+        casts = raid_cast_names(cls, entry_name)
+        races = []
+        for f_ in filled:
+            if f_["value"]:
+                continue
+            pick, rec_ = race_fill(cls, spec, e, talents, unfilled, f_["slot"], pool, db, repo, a, setting, casts,
+                                   w=r.get("weights") or {}, tier=tier, zones=zones)
+            races.append(rec_)
+            if pick:
+                f_.update(item=pick, name=(db.get(pick) or {}).get("name"), how=rec_["how"])
+        r["fill_races"] = races
+    r["guard_version"] = GUARD_VERSION
+    if filled:
+        r["items"] = [dict(x) for x in unfilled]
+        for f_ in filled:   # (2026-11-25) a slot filled from empty takes its item's own enchant pick (the rule: never none, never another's)
+            r["items"][f_["slot"]] = {"id": f_["item"], **item_enchant(cls, None, db.get(f_["item"]), f_["slot"], None,
+                                                                       r.get("weights") or {}, tier, zones)}
+        r["filled_slots"] = filled
+    if no_item:
+        r["no_pool_item"] = no_item
     # The guard (2026-11-20, search-improvements 0q: sets of level-29/30 items had replaced good ones; the previous set leaves
     # optimize_set's race when any of its items is outside the tier's pool, and then nothing compared the new set with it): a new set is
-    # written only when it scores at least the set it replaces on the confirmation seed and fills every slot the old one filled; else
-    # the old set stays, loudly.
-    if p.exists():
-        old = json.load(open(p, encoding="utf-8"))["items"]
+    # written only when it scores at least the set it replaces on the confirmation seed (2026-11-24: an emptied slot no longer refuses
+    # by itself: it is filled above, or is the off hand under a two-hander, or has nothing in the pool); else the old set stays, loudly.
+    if p.exists() or before_lane(p):
+        # (2026-11-25, the audit session's ruling 1) the guard's base is the set before the lane, when the lane names one: the file it
+        # overwrites had been made three times that day, and a regression against the state before the lane passed the guard
+        old = before_lane(p) or json.load(open(p, encoding="utf-8"))["items"]
         old = [dict(x) if x else {} for x in old] + [{}] * (17 - len(old))
         new = [dict(x) if x else {} for x in r["items"]] + [{}] * (17 - len(r["items"]))
-        empty = [i for i in range(17) if old[i].get("id") and not new[i].get("id")]
+        empty = [i for i in range(17) if old[i].get("id") and not new[i].get("id")
+                 and not (i == 15 and (db.get(new[14].get("id")) or {}).get("handType") == 4)   # the off hand under a two-hander
+                 and i not in {x["slot"] for x in no_item}]   # nothing in this list's pool for the slot: allowed, recorded
         # the reference (the audit's refinement, same day): the old set when every item is in the tier's pool; else the old set repaired,
         # its out-of-pool slots re-filled with the new set's picks and everything else kept (after a pool change a correct new set may
         # score below the old one); the repaired set also competes: when it wins, it is written
-        out_of_pool = [i for i in range(17) if old[i].get("id") and not (old[i]["id"] in db and pool(db[old[i]["id"]]))]
-        ref = [dict(new[i]) if i in out_of_pool else dict(old[i]) for i in range(17)]
+        # (2026-11-25) the old set's out-of-pool slots and repeated unique keys re-filled from the new set, again until it can be worn
+        ref, out_of_pool = refill(cls, old, new, db, lambda i: i in db and pool(db[i]))
+        if ref is None:
+            ref = [dict(new[i]) if i in out_of_pool else dict(old[i]) for i in range(17)]   # unwearable: the check below skips the race
         if emap is not None:   # (2026-11-22) the old set with the tier's chosen enchants: the guard compares items, and an enchant the
             ref = enchants_for(cls, ref, r["weights"], tier, zones, db, emap)   # tier no longer allows never stays through it
-        rows = G.run_bench(repo, G.bench_cfg(e, repo, [{"label": "new", "talents": talents, "gear_json": {"items": new}},
-                                                        {"label": "previous", "talents": talents, "gear_json": {"items": ref}}],
+        if wear_check(cls, ref, db):   # (2026-11-24) the repaired old set still cannot be worn: no guard race, the new set stands
+            r["guard"] = {"skipped": "the previous set, repaired, cannot be worn: " + "; ".join(wear_check(cls, ref, db))[:200]}
+            ref = None
+        rows = {} if ref is None else G.run_bench(repo, G.bench_cfg(e, repo, [{"label": "new", "talents": talents, "gear_json": {"items": new}},
+                                                        {"label": "previous", "talents": talents, "gear_json": {"items": ref}}]
+                                                        + ([{"label": "unfilled", "talents": talents, "gear_json": {"items": unfilled}}] if filled else []),
                                               a.confirm, 2, setting), f"guard-{cls}-{SM.slug(spec)}-{tier}")
         nv, ov = (rows.get("new") or {}).get("dps") or 0.0, (rows.get("previous") or {}).get("dps") or 0.0
-        if nv < ov or empty:
+        if filled and ref is not None:   # (the same ruling) a filled slot reading worse than the same set with it empty: the item's effect
+            uv = (rows.get("unfilled") or {}).get("dps") or 0.0   # is wrong in the simulator or in our set file: stop and show it
+            r["fill_check"] = {"filled_dps": round(nv, 2), "unfilled_dps": round(uv, 2)}
+            if nv < uv:
+                desc = ", ".join("slot %s: %s" % (x["slot"], x["name"]) for x in filled)
+                raise SystemExit(f"STOP {p.name}: the set with its empty slots filled ({desc}) scores {nv:.1f} against {uv:.1f} with them "
+                                 "empty on seed 2: an item does harm (the audit session reads it)")
+        if ref is not None and (nv < ov or empty):
             what = "previous (the guard)" if not out_of_pool else f"previous, repaired in slots {out_of_pool} (the guard)"
             print(f"  REFUSED {p.name}: the new set ({r.get('chosen')}, item level {r.get('ilvl')}) scores {nv:.1f} against the "
                   f"{'repaired ' if out_of_pool else ''}previous set's {ov:.1f} on seed 2" + (f" and empties slots {empty}" if empty else "")
@@ -1524,12 +1894,14 @@ def make(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=N
                     raise SystemExit(f"FATAL {p.name}: the repaired previous set breaks its list's rule: " + "; ".join(bad))
                 p.write_text(json.dumps({"items": ref, "list": GL.LABEL.get(tier, tier), "rules": GL.RULES, **({"without_pvp": True} if nopvp else {}),
                                          **({"side": side} if side else {}), **({"rank": True} if rank else {})}, indent=1) + "\n", encoding="utf-8")
+            r["maker_fp"] = MF.fingerprint()  # maker_fp
             return dict(r, items=ref, chosen=what, **list_fields(cls, ref, r["weights"], tier, db, zones, repo, pool, side=side),
                         refused={"new_dps": round(nv, 2), "previous_dps": round(ov, 2), "empty_slots": empty, "repaired_slots": out_of_pool,
                                  "new_ilvl": r.get("ilvl"), "new_names": r.get("names")},
                         names=[db.get(x.get("id"), {}).get("name") if x.get("id") else None for x in ref],
                         entry=entry_name, gear=p.relative_to(ROOT).as_posix(), date=TODAY, setting=setting)
-        r["guard"] = {"new_dps": round(nv, 2), "previous_dps": round(ov, 2), "repaired_slots": out_of_pool}
+        if ref is not None:
+            r["guard"] = {"new_dps": round(nv, 2), "previous_dps": round(ov, 2), "repaired_slots": out_of_pool}
     if write:   # the ladder's case goes in the set's file (the audit session, 2026-11-23): a page says "True BiS is the True Pre-BiS set" once
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps({"items": r["items"], "list": GL.LABEL.get(tier, tier), "rules": GL.RULES, **({"without_pvp": True} if nopvp else {}),
@@ -1537,6 +1909,7 @@ def make(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=N
                                  **({"ladder": r["ladder"]} if r.get("ladder") else {})}, indent=1) + "\n",
                      encoding="utf-8")
     return dict(r, entry=entry_name, gear=p.relative_to(ROOT).as_posix(), date=TODAY, setting=setting,
+                maker_fp=MF.fingerprint(),  # maker_fp
                 **list_fields(cls, r["items"], r["weights"], tier, db, zones, repo, pool, side=side), **({} if write else {"written": False}),
                 **({"without_pvp": WITHOUT_PVP} if nopvp else {}), **({"side": side} if side else {}), **({"rank": True} if rank else {}))
 

@@ -42,6 +42,8 @@ def main():
     ap.add_argument("--build", required=True)
     ap.add_argument("--iterations", type=int, default=10000)
     ap.add_argument("--make", action="store_true", help="make new tier sets for the pick (gear_tiers.make) instead of racing it in the spec's sets")
+    ap.add_argument("--tiers", default="prebis,bis", help="with --make: the tiers to make (2026-11-25: True BiS alone after the audit "
+                    "session's amendment of ruling 1); a tier left out keeps its set and record entries as they are")
     ap.add_argument("--refit", action="store_true", help="refit the spec's tier sets as they stand (gear_tiers.refit), then race the pick in them")
     a = ap.parse_args()
     R.set_game("forever")
@@ -96,7 +98,15 @@ def main():
         rec["gear"]["dungeon"] = dg
     if dg and (old.get("search") or {}).get("dungeon-raid"):
         rec["search"]["dungeon-raid"] = old["search"]["dungeon-raid"]
+    want = set(a.tiers.split(","))
     for tier in ("prebis", "bis"):   # from the bottom (2026-11-23): the BiS make races the pre-BiS set just made (gear_tiers.make's ladder)
+        if a.make and tier not in want and prev_gear.get(tier):   # (2026-11-25) a tier not asked for keeps its set and race rows
+            rec["gear"][tier] = prev_gear[tier]
+            for setting in ("dummy", "raid"):
+                if f"{tier}-{setting}" in (old.get("search") or {}):
+                    rec["search"][f"{tier}-{setting}"] = old["search"][f"{tier}-{setting}"]
+            print(f"  {tier}: kept as it stands (--tiers {a.tiers})", flush=True)
+            continue
         sp = GT.set_path(a.cls, a.spec, tier)
         if sp.exists() and a.refit and not a.make:
             # (2026-11-22) the set as it stands, refit: its make() fields stay when they name the filed items, the refit's are added
@@ -142,12 +152,10 @@ def main():
             if len(bl) == 2:
                 ar = rows.get("search winner") or {}
                 adps = round(ar.get("dps") or 0.0, 2)
+                # (2026-11-23 night, the audit session) the tier row is always the page's pick with its own number; the search's
+                # winner stays here only as the comparison (the bar is 0.5% on two seeds, this is one race)
                 alt_rows[f"{tier}-{setting}"] = {"pick_dps": dps, "search_winner_dps": adps, "search_winner_split": sw.get("split"),
                                                  "better": "search winner" if adps > dps else "pick"}
-                if adps > dps:
-                    win = {"allocation": sw["allocation"], "split": sw.get("split"), "dps": adps,
-                           "se": round((ar.get("dps_stdev") or 0.0) / math.sqrt(max(1, a.iterations)), 3), "iterations": a.iterations,
-                           "build": "the search's winner"}
             rec["search"][f"{tier}-{setting}"] = {"class": a.cls, "spec": a.spec, "setting": setting, "entry": a.entry, "date": today,
                                                   "winner": win, "gear": gpath, "commit": commit, "pick_tiers": True}
             print(f"  {tier} {setting}: {a.build} {dps:.1f} (+- {se:.2f}) in {pathlib.Path(gpath).name}"
@@ -160,7 +168,7 @@ def main():
         if lead:
             sp_ = sorted({v["search_winner_split"] for v in lead.values() if v.get("search_winner_split")})
             rec["pick_tiers"]["note_gear"] = (f"The tier sets were chosen for the search's winning talents ({', '.join(sp_)}), which lead the "
-                                              f"page's pick in them; each tier shows the better of the two. Which is better by gear is "
+                                              f"page's pick in them on one race; each tier shows the page's pick. Which is better by gear is "
                                               f"settled in the optimality pass: each build in a set made for it, raced on two seeds.")
     bd = rec["search"]["bis-dummy"]["winner"]
     rec["best_dps"] = rec["search"]["bis-raid"]["winner"]["dps"]

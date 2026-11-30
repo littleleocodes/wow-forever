@@ -35,6 +35,7 @@ ROOT = HERE.parents[2]
 sys.path[:0] = [str(HERE), str(HERE.parent)]
 import gear_tiers as GT  # noqa: E402
 import gear_lists as GL  # noqa: E402
+import maker_fp as MF  # noqa: E402  # maker_fp
 
 G, R = GT.G, GT.R
 ML = HERE / "ml"
@@ -48,6 +49,9 @@ MINUTES = {"hunter": 3.3, "rogue": 2.0, "warrior": 2.0, "shaman": 1.5, "paladin"
 # default budgets measured 2.4-2.7x (Survival 6.9 min against 2.6, Frost 1.2 against 0.5); first-pass doubles the confirm only
 SCALE = {"tests": 1.0, "first-pass": 1.2, "default": 2.6}
 BUDGET = os.environ.get("WOW_FOREVER_GEAR_BUDGET", "default")
+if BUDGET == "first-pass" and os.environ.get("WOW_FOREVER_SMOKE") != "1":
+    # (2026-11-24, the audit session's ruling) the first-pass budgets are for smoke tests and dry runs only: never a set a page shows
+    raise SystemExit("make_lists: the first-pass budgets are retired for page lanes (2026-11-24); set WOW_FOREVER_SMOKE=1 for a smoke test")
 FEEDBACK_BAR = 0.001   # a side set replaces the full set only when this far ahead on both seeds (the audit session: 0.05% at 6,000 is noise)
 
 
@@ -99,7 +103,7 @@ def key(s, step):
 
 
 PHASE_STEPS = {"lists": ["easy", "true"], "nopvp": ["nopvp"], "sides": ["sides"], "rank": ["rank"]}
-ORDER = ["easy", "true", "down", "nopvp", "sides", "tanks", "healers", "check", "rank"]
+ORDER = ["easy", "true", "down", "nopvp", "sides", "pairs", "tanks", "healers", "check", "rank"]
 
 
 def done(st, s, step, fresh):
@@ -109,6 +113,8 @@ def done(st, s, step, fresh):
     x = st.get(key(s, step))
     if not x or x.get("rules") != GL.RULES:
         return False
+    if x.get("fp") != MF.fingerprint():  # maker_fp
+        return False  # maker_fp
     for earlier in ORDER[:ORDER.index(step)]:
         y = st.get(key(s, earlier))
         if y and y.get("at", "") > x.get("at", ""):
@@ -118,6 +124,7 @@ def done(st, s, step, fresh):
 
 def mark(st, s, step, **kw):
     st[key(s, step)] = {"at": datetime.datetime.now().isoformat(timespec="seconds"), "rules": GL.RULES, **kw}
+    st[key(s, step)]["fp"] = MF.fingerprint()  # maker_fp
     save_state(st)
 
 
@@ -323,8 +330,14 @@ def above_in_pool(s, k, above, shown, weights, db, zones, repo):
     return sw, None
 
 
-def down(s, repo, db, zones, a, st):
-    """The top-down feedback (see the module's phase list): True BiS into True Pre-BiS's pool, then True Pre-BiS into Easy's."""
+def down(s, repo, db, zones, a, st, after_sides=False):
+    """The top-down feedback (see the module's phase list): True BiS into True Pre-BiS's pool, then True Pre-BiS into Easy's.
+    after_sides (2026-11-24, the audit session's ruling on the missed Survival set): run again from sides() when the side feedback changed
+    a list above Easy. The down phase runs before the sides, so a True BiS set the side feedback took was never fed down: hunter
+    Survival's True BiS took its Alliance set (978.5 / 977.8 against 974.2 / 974.5) after the down feedback had raced the full set in
+    True Pre-BiS's pool (962.8 / 962.0 against 964.9 / 964.1, not taken), and the phase check then found the new set in that pool 0.9%
+    ahead (973.2 / 972.6). Marked only when it changes a set: the mark makes the spec's nopvp, sides, check and rank steps stale (done()),
+    so the next run makes them again from the new set."""
     tal = talents_of(s, repo)
     entry = R.SPECS[s["cls"]][s["entry"]]
     fb, changed = {}, False
@@ -352,7 +365,8 @@ def down(s, repo, db, zones, a, st):
               f"{res[1]['shown']} / {res[2]['shown']}" + (": taken" if win else ""), flush=True)
         if win:
             p_ = ROOT / g["gear"]
-            how = f"the list above's set, in this pool (the {GL.LABEL[ab]} set swapped into {GL.LABEL[k]}'s pool)"
+            how = (f"the list above's set, in this pool (the {GL.LABEL[ab]} set swapped into {GL.LABEL[k]}'s pool"
+                   + (", fed down again after the side feedback changed a list" if after_sides else "") + ")")
             p_.write_text(json.dumps({"items": cand, "list": GL.LABEL.get(k, k), "rules": GL.RULES,
                                       "feedback": f"{how}, ahead on both seeds ({res[1]['above']} / {res[2]['above']} against "
                                                   f"{res[1]['shown']} / {res[2]['shown']}, {a.confirm} fights)"}, indent=1) + "\n",
@@ -360,10 +374,80 @@ def down(s, repo, db, zones, a, st):
             new_entry = redescribe(s, g, cand, k, db, zones, repo, how, race)
             update_record(s, lambda r, k=k, ne=new_entry: r["gear"].__setitem__(k, ne))
             changed = True
-    update_record(s, lambda r: r.setdefault("lists", {}).update(down_feedback=fb))
+    if after_sides:
+        update_record(s, lambda r: r.setdefault("lists", {}).update(down_feedback_after_sides=fb))
+    else:
+        update_record(s, lambda r: r.setdefault("lists", {}).update(down_feedback=fb))
     if changed:
         run([str(HERE / "pick_tiers.py"), s["cls"], s["spec"], "--entry", s["entry"], "--build", s["build"]], f"{s['spec']}'s race")
-    mark(st, s, "down", changed=changed)
+    if changed or not after_sides:
+        mark(st, s, "down", changed=changed, **({"after_sides": True} if after_sides else {}))
+    if changed and after_sides:
+        print(f"  {s['cls']} {s['spec']}: the down feedback after the sides changed a list: its no-PvP, side, check and rank steps are "
+              f"stale and are made again on the next run", flush=True)
+    return changed
+
+
+def pair_enchants(s, repo, db, zones, a, tiers=LISTS):
+    """One enchant per slot across a list's two side sets (2026-11-24, the audit session's page read item 6: Survival's True BiS legs
+    carried Arcanum of Rapidity on the Alliance set and another arcanum on the Horde set; the Elemental/Enhancement hybrid's Easy sets
+    the same item with two enchants in two slots). Each side's make chooses its enchants on one seed and checks them only against the
+    full set (gear_tiers.enchant_consistency), so near-ties fall either way. For every slot where the two side sets differ in enchant,
+    each side races its set with the other side's enchant there (seeds 1 and 2, the confirm's fights); the enchant with the higher sum
+    over both sides and both seeds goes on both. Rewrites the side files; returns {"<tier>-<side>": note}."""
+    tal = talents_of(s, repo)
+    entry = R.SPECS[s["cls"]][s["entry"]]
+    notes = {}
+    for tier in tiers:
+        pa, ph = (GT.set_path(s["cls"], s["spec"], tier, side=x) for x in SIDES)
+        if not (pa.exists() and ph.exists()):
+            continue
+        A, H = GT.norm17(set_items(pa)), GT.norm17(set_items(ph))
+        slots = [i for i in range(17) if A[i].get("id") and H[i].get("id") and A[i].get("enchant") != H[i].get("enchant")
+                 and all(e is None or GT.enchant_allowed(e, G.SLOT_TYPE[i], tier, zones) for e in (A[i].get("enchant"), H[i].get("enchant")))]
+        if not slots:
+            continue
+
+        def put(items, i, e):
+            v = [dict(x) for x in items]
+            v[i] = {k: x for k, x in v[i].items() if k != "enchant"}
+            if e:
+                v[i]["enchant"] = e
+            return v
+        sets = {"A": A, "H": H}
+        for i in slots:
+            sets[f"A{i}"], sets[f"H{i}"] = put(A, i, H[i].get("enchant")), put(H, i, A[i].get("enchant"))
+        res = {}
+        for seed in (1, 2):
+            rows = G.run_bench(repo, G.bench_cfg(entry, repo, [{"label": k, "talents": tal, "gear_json": {"items": v}} for k, v in sets.items()],
+                                                 a.confirm, seed, "raid"), f"pairench-{s['cls']}-{GT.SM.slug(s['spec'])}-{tier}-{seed}")
+            res[seed] = {k: round((rows.get(k) or {}).get("dps") or 0.0, 2) for k in sets}
+        rows_ = []
+        for i in slots:
+            ea, eh = A[i].get("enchant"), H[i].get("enchant")
+            with_a = sum(res[sd]["A"] + res[sd][f"H{i}"] for sd in (1, 2))
+            with_h = sum(res[sd][f"A{i}"] + res[sd]["H"] for sd in (1, 2))
+            win = ea if with_a >= with_h else eh
+            A, H = put(A, i, win), put(H, i, win)
+            # (2026-11-24, the audit session's ruling 4) which side's enchant won, the four numbers per seed, and a close call when the
+            # sums differ by less than the lists' close-call line
+            four = {sd: {"alliance_set_alliance_enchant": res[sd]["A"], "alliance_set_horde_enchant": res[sd][f"A{i}"],
+                         "horde_set_alliance_enchant": res[sd][f"H{i}"], "horde_set_horde_enchant": res[sd]["H"]} for sd in (1, 2)}
+            rows_.append({"slot": i, "alliance": ea, "horde": eh, "taken": win, "won": "alliance" if win == ea else "horde",
+                          "sum_alliance_enchant": round(with_a, 2), "sum_horde_enchant": round(with_h, 2), "numbers": four,
+                          "close_call": bool(abs(with_a - with_h) < GT.CLOSE_CALL * min(with_a, with_h))})
+            print(f"  {s['cls']} {s['spec']} {GL.LABEL[tier]} slot {i}: enchants {ea} (Alliance) / {eh} (Horde): {win} on both "
+                  f"({with_a:.1f} against {with_h:.1f}, both sides, seeds 1 and 2)", flush=True)
+        for side, items, p in (("Alliance", A, pa), ("Horde", H, ph)):
+            bad = GT.list_guard(items, tier, db, zones, repo, side=side, cls=s["cls"])
+            if bad:
+                raise SystemExit(f"make_lists: the paired enchants break {GL.LABEL[tier]} {side}'s rule: " + "; ".join(bad))
+            d = json.load(open(p, encoding="utf-8"))
+            d["items"] = items
+            d["pair_enchants"] = "one enchant per slot across the two side sets (make_lists.pair_enchants, 2026-11-24)"
+            p.write_text(json.dumps(d, indent=1) + "\n", encoding="utf-8")
+            notes[f"{tier}-{side.lower()}"] = {"fights": a.confirm, "dps": res, "slots": rows_}
+    return notes
 
 
 def sides(s, repo, db, zones, ctx, a, st):
@@ -387,6 +471,8 @@ def sides(s, repo, db, zones, ctx, a, st):
             made[f"{tier}-{side.lower()}"] = dict(keep(r), minutes=round((time.time() - t0) / 60, 1))
             print(f"  {s['cls']} {s['spec']} {GL.LABEL[tier]} {side}: {r.get('chosen')} ({r.get('chosen_source')}), "
                   f"{made[f'{tier}-{side.lower()}']['minutes']} min", flush=True)
+    for k_, v_ in pair_enchants(s, repo, db, zones, a, [t for t in LISTS if f"{t}-alliance" in made]).items():   # (2026-11-24)
+        made[k_]["pair_enchants"] = v_
     # the side feedback, from the bottom list up
     changed = False
     lower_changed = None
@@ -442,9 +528,11 @@ def sides(s, repo, db, zones, ctx, a, st):
     if changed:
         run([str(HERE / "pick_tiers.py"), s["cls"], s["spec"], "--entry", s["entry"], "--build", s["build"]], f"{s['spec']}'s race")
     mark(st, s, "sides", changed=changed)
+    if any(t_ in took for t_ in ("prebis", "bis")):   # (2026-11-24) a list above Easy changed: feed it down again (see down())
+        down(s, repo, db, zones, a, st, after_sides=True)
 
 
-PHASE_KEYS = {"lists": ("dungeon", "prebis", "bis"), "down": (), "nopvp": ("prebis-nopvp", "bis-nopvp"),
+PHASE_KEYS = {"lists": ("dungeon", "prebis", "bis"), "down": (), "pairs": (), "nopvp": ("prebis-nopvp", "bis-nopvp"),
               "sides": tuple(f"{t}-{s}" for t in LISTS for s in ("alliance", "horde")), "rank": ("prebis-rank", "bis-rank")}
 
 
@@ -507,14 +595,38 @@ def snapshot(st):
     print(f"== snapshot: {n} page set files copied to {PREV_DIR} before the makes", flush=True)
 
 
-def missed_sets(s, repo, db, zones, st):
+def above_with_own_slots(k, above, shown, db, zones, repo, cls):
+    """(2026-11-24, the audit session's page read item 7) the list above's set with every item list `k`'s pool does not allow replaced by
+    `k`'s own item in that slot, its enchant with it; an enchant `k` does not allow falls back to the shown set's on the same item, else
+    none. (items, why not). The greedy swap (above_in_pool) picks a slot's replacement by the weights; this one keeps the list's own
+    choice, so a True Pre-BiS set that differs from True BiS outside its raid slots is caught (Frost's head, Survival's five slots)."""
+    pool = GT.pool_of(k, zones, repo)
+    above, shown = GT.norm17(above), GT.norm17(shown)
+    out = []
+    for i in range(17):
+        x = above[i]
+        it = db.get(x.get("id")) if x.get("id") else None
+        out.append(dict(shown[i]) if x.get("id") and (it is None or not pool(it)) else dict(x))
+    for i, x in enumerate(out):
+        if x.get("enchant") and not GT.enchant_allowed(x["enchant"], G.SLOT_TYPE[i], k, zones):
+            e2 = shown[i].get("enchant") if shown[i].get("id") == x.get("id") else None
+            out[i] = {"id": x["id"], **({"enchant": e2} if e2 else {})}
+    bad = GT.list_guard(out, k, db, zones, repo, cls=cls)
+    if bad:
+        return None, "breaks the list's rule: " + "; ".join(bad)[:200]
+    if [(y.get("id"), y.get("enchant")) for y in out] == [(y.get("id"), y.get("enchant")) for y in shown]:
+        return None, "the same set as the shown one"
+    return out, None
+
+
+def missed_sets(s, repo, db, zones, st, adopt=False):
     """Each of the spec's three lists against its best known positive (as its make raced it) and its previous set (the snapshot, when it
     passes the list's rule), on pick_tiers' fights: the page's pick, a full raid, 10,000 fights, seeds 1 and 2. A shown set 0.5% behind
     a challenger on both seeds is a miss: printed, kept in the record (gear[list].miss_check) and the state file."""
     tal = talents_of(s, repo)
     entry = R.SPECS[s["cls"]][s["entry"]]
     rec = json.load(open(s["record"], encoding="utf-8"))
-    out, misses = {}, []
+    out, misses, adopted = {}, [], []
     for k in LISTS:
         g = (rec.get("gear") or {}).get(k) or {}
         if not g.get("gear") or not (ROOT / g["gear"]).exists():
@@ -535,6 +647,12 @@ def missed_sets(s, repo, db, zones, st):
                 why["above"] = w_
             else:
                 sets[f"the {GL.LABEL[ab]} set in this list's pool"] = sw
+            ow, w2 = above_with_own_slots(k, set_items(ROOT / ga["gear"]), sets["shown"], db, zones, repo, s["cls"])
+            if w2:
+                why["above_own_slots"] = w2
+            elif not any([(y.get("id"), y.get("enchant")) for y in GT.norm17(v)] == [(y.get("id"), y.get("enchant")) for y in ow]
+                         for v in sets.values()):
+                sets[f"the {GL.LABEL[ab]} set with this list's items in the slots it does not allow"] = ow
         pp = PREV_DIR / pathlib.Path(g["gear"]).name
         if pp.exists():
             prev = set_items(pp)
@@ -548,7 +666,7 @@ def missed_sets(s, repo, db, zones, st):
         else:
             why["previous"] = "no previous set"
         res = {}
-        if len(sets) > 1:
+        if sets:   # (2026-11-24, the audit session's page read item 3) the shown set alone too: its numbers are the page's list numbers
             for seed in (1, 2):
                 rows = G.run_bench(repo, G.bench_cfg(entry, repo, [{"label": x, "talents": tal, "gear_json": {"items": v}} for x, v in sets.items()],
                                                      CHECK_ITERS, seed, "raid"), f"missed-{s['cls']}-{GT.SM.slug(s['spec'])}-{k}-{seed}")
@@ -558,8 +676,49 @@ def missed_sets(s, repo, db, zones, st):
                     misses.append(f"{s['cls']} {s['spec']} {GL.LABEL[k]}: {x} ahead of the shown set, "
                                   + " / ".join(f"{res[sd][x]} against {res[sd]['shown']}" for sd in (1, 2)))
         out[k] = {"fights": CHECK_ITERS, "dps": res, "not_raced": why, "at": datetime.datetime.now().isoformat(timespec="seconds")}
+        if adopt and res:   # (2026-11-24, the audit session's rulings) a challenger from the list above, wholly in the list's pool
+            # (list_guard), ahead on both seeds here is raced again at the confirm budget: taken at CLOSE_CALL (0.2%) or more on both
+            # seeds (a list claims to be the best set of its pool: its own close-call line, not the 0.5% pick bar); ahead on both but
+            # under 0.2% on either, a close call on the list (miss_check.close_call), not taken
+            ahead = [x for x in sets if x not in ("shown", "previous") and not x.startswith("known: ")
+                     and all(res[sd][x] > res[sd]["shown"] for sd in (1, 2))]
+            if ahead:
+                x = max(ahead, key=lambda y: res[1][y] + res[2][y])
+                new = GT.norm17(sets[x])
+                conf = GT.args_ns().confirm
+                cr = {}
+                for sd in (1, 2):
+                    rows = G.run_bench(repo, G.bench_cfg(entry, repo, [{"label": y, "talents": tal, "gear_json": {"items": v}} for y, v in
+                                                                       (("shown", sets["shown"]), (x, new))], conf, sd, "raid"),
+                                       f"adopt-{s['cls']}-{GT.SM.slug(s['spec'])}-{k}-{sd}")
+                    cr[sd] = {y: round((rows.get(y) or {}).get("dps") or 0.0, 2) for y in ("shown", x)}
+                gain = {sd: cr[sd][x] / cr[sd]["shown"] - 1 for sd in (1, 2)}
+                shown_n = GT.norm17(sets["shown"])
+                slots = [i for i in range(17) if (new[i].get("id"), new[i].get("enchant")) != (shown_n[i].get("id"), shown_n[i].get("enchant"))]
+                race = {"fights": conf, "dps": cr, "slots": slots}
+                if all(v >= GT.CLOSE_CALL for v in gain.values()):
+                    bad = GT.list_guard(new, k, db, zones, repo, cls=s["cls"])
+                    if bad:
+                        raise SystemExit(f"make_lists: the phase check's {x} for {GL.LABEL[k]} breaks the list's rule: " + "; ".join(bad))
+                    how = (f"the phase check: {x}, ahead of the list's own set on both seeds ({cr[1][x]} / {cr[2][x]} against "
+                           f"{cr[1]['shown']} / {cr[2]['shown']}, {conf} fights; slots {slots})")
+                    p_ = ROOT / g["gear"]
+                    p_.write_text(json.dumps({"items": new, "list": GL.LABEL.get(k, k), "rules": GL.RULES, "feedback": how}, indent=1) + "\n",
+                                  encoding="utf-8")
+                    ne = redescribe(s, json.load(open(s["record"], encoding="utf-8"))["gear"][k], new, k, db, zones, repo, how, race)
+                    update_record(s, lambda r, k=k, ne=ne: r["gear"].__setitem__(k, ne))
+                    adopted.append((k, x))
+                    out[k]["adopted"] = dict(race, challenger=x)
+                    print(f"  ADOPTED {s['cls']} {s['spec']} {GL.LABEL[k]}: {how}", flush=True)
+                else:
+                    out[k]["close_call"] = dict(race, challenger=x, gain={sd: round(v, 5) for sd, v in gain.items()})
+                    print(f"  CLOSE CALL {s['cls']} {s['spec']} {GL.LABEL[k]}: {x} {cr[1][x]} / {cr[2][x]} against {cr[1]['shown']} / "
+                          f"{cr[2]['shown']} ({conf} fights): not taken", flush=True)
     update_record(s, lambda r: [r["gear"][k].update(miss_check=v) for k, v in out.items()])
     mark(st, s, "check", misses=misses)
+    if adopted:   # the spec's no-PvP, side, pairs, check and rank steps are made again from the new set on the next run (done())
+        run([str(HERE / "pick_tiers.py"), s["cls"], s["spec"], "--entry", s["entry"], "--build", s["build"]], f"{s['spec']}'s race")
+        mark(st, s, "down", adopted_by_check=[f"{k}: {x}" for k, x in adopted])
     for m in misses:
         print(f"  MISS {m}", flush=True)
     return misses
@@ -618,6 +777,8 @@ def main():
     ap.add_argument("--phases", default="lists,down,nopvp,sides,tanks-healers,check,rank")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--fresh", action="store_true")
+    ap.add_argument("--no-adopt", action="store_true", help="the check phase reports a missed set without taking it (2026-11-24: by "
+                                                             "default a miss from the list above, wholly in the list's pool, is adopted)")
     ap.add_argument("--exclude-fails", help="a play gate's play-fails.json (tonight_1123.sh): the specs whose raid page pick fails the play "
                                             "check are left out, the tanks among them too (2026-11-23, the audit session: their lists wait "
                                             "until the FAIL is fixed and read)")
@@ -650,7 +811,7 @@ def main():
     a = GT.args_ns()
     if "lists" in phases:
         snapshot(st)
-    for phase in ("lists", "down", "nopvp", "sides", "tanks-healers", "check", "rank"):
+    for phase in ("lists", "down", "nopvp", "sides", "pairs", "tanks-healers", "check", "rank"):
         if phase not in phases:
             continue
         if phase == "check":
@@ -658,7 +819,7 @@ def main():
             allm = []
             for s in sp:
                 if not done(st, s, "check", a0.fresh):
-                    allm += missed_sets(s, repo, db, zones, st)
+                    allm += missed_sets(s, repo, db, zones, st, adopt=not a0.no_adopt)
                 else:
                     allm += (st.get(key(s, "check")) or {}).get("misses") or []
             st["missed-sets"] = {"at": datetime.datetime.now().isoformat(timespec="seconds"), "rules": GL.RULES, "misses": allm}
@@ -698,6 +859,11 @@ def main():
                 nopvp(s, repo, db, zones, a, st)
             elif phase == "sides" and not done(st, s, "sides", a0.fresh):
                 sides(s, repo, db, zones, ctx, a, st)
+            elif phase == "pairs" and not done(st, s, "pairs", a0.fresh):   # (2026-11-24) the side sets made before pair_enchants
+                nts = pair_enchants(s, repo, db, zones, a)
+                update_record(s, lambda rec, nts=nts: [rec["gear"].setdefault(k, {}).update(pair_enchants=v) for k, v in nts.items()])
+                if nts:   # marked only when a file changed: the mark makes the spec's check and rank steps stale (done())
+                    mark(st, s, "pairs", changed=sorted(nts))
             elif phase == "rank" and not done(st, s, "rank", a0.fresh):
                 rank_variant(s, repo, db, zones, a, st)
         close_calls(sp, phase, st)
