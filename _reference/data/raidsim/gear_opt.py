@@ -53,6 +53,7 @@ import functools
 import importlib.util
 import itertools
 import json
+import os
 import pathlib
 import re
 import subprocess
@@ -138,6 +139,8 @@ def class_prof(cls):
 # every set as before. The Fury two-hander: {"main_types": {1, 4, 6, 8, 9}, "two_hand": True}; Combat swords: {"main_types": {9},
 # "two_hand": False, "off_types": {9}}.
 WEAPON_FAMILY = None
+if os.environ.get("WOW_FOREVER_WEAPON_FAMILY"):   # (2026-11-30) make_lists --variant sets it for the variant's subprocesses: every copy of
+    WEAPON_FAMILY = json.loads(os.environ["WOW_FOREVER_WEAPON_FAMILY"])   # this module (gear_tiers' private one too) reads the same family
 SAME_WEAPON_TYPE = {"rogue"}   # classes whose weapon slots keep the current (or missing) item's weapon type (class_picker.fits)   # RangedWeaponType of the class's relic (idol, libram, totem)
 STAT = {}   # Stat enum index -> name (load_db fills it from the simulator's proto/common.proto)
 
@@ -455,11 +458,14 @@ def class_picker(repo, cls, db, pool):
                 return False
             # a rogue's weapons name its rotation (daggers for Backstab, Ambush and Mutilate; swords, maces): the same weapon type
             # (2026-10-22: the daggers set's missing Perdition's Blade was re-filled with Greenhammer, a mace)
-            if cls in SAME_WEAPON_TYPE and curit and curit.get("weaponType") and it.get("weaponType") != curit.get("weaponType"):
+            if (cls in SAME_WEAPON_TYPE and curit and curit.get("weaponType") and it.get("weaponType") != curit.get("weaponType")
+                    and not WEAPON_FAMILY):   # a variant's family decides its weapon types (below)
                 return False
             ch = curit.get("handType") if curit else None
-            if slot == 14 and (ch == 4) != (it.get("handType") == 4):
+            if slot == 14 and (ch == 4) != (it.get("handType") == 4) and not WEAPON_FAMILY:
                 return False
+            if slot == 15 and WEAPON_FAMILY and WEAPON_FAMILY.get("two_hand"):
+                return False   # a two-hander's set holds no off hand
             if slot == 15:
                 if not curit or (it.get("weaponType") in (5, 7)) != (curit.get("weaponType") in (5, 7)):
                     return False

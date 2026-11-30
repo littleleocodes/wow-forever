@@ -1701,6 +1701,25 @@ def list_guard(items, tier, db, zones, repo, nopvp=False, side=None, cls=None, r
             bad.append(f"slot {i} {it.get('name')}: enchant {e} is not in {GL.LABEL.get(lst, lst)}'s enchants for the slot")
     if cls:   # (2026-11-23) the set can be worn
         bad += wear_check(cls, items, db)
+    bad += family_check(items, db)
+    return bad
+
+
+def family_check(items, db, family=None):
+    """(2026-11-30, the variant design) a weapon-variant set's weapons are its family's (gear_opt.WEAPON_FAMILY, set for the variant's
+    makes): the main hand of the family's types and hand, no off hand for a two-hander, the off hand of off_types when given. [] or why."""
+    fam = family if family is not None else G.WEAPON_FAMILY
+    if not fam:
+        return []
+    v = norm17(items)
+    mh, oh = (db.get(v[i].get("id")) if v[i].get("id") else None for i in (14, 15))
+    bad = []
+    if not mh or mh.get("weaponType") not in fam["main_types"] or (mh.get("handType") == 4) != bool(fam.get("two_hand")):
+        bad.append(f"slot 14 {(mh or {}).get('name')}: not the variant's main hand ({fam})")
+    if fam.get("two_hand") and oh:
+        bad.append(f"slot 15 {oh.get('name')}: a two-hander's set holds no off hand")
+    if oh and fam.get("off_types") and oh.get("weaponType") not in fam["off_types"]:
+        bad.append(f"slot 15 {oh.get('name')}: not the variant's off hand ({fam})")
     return bad
 
 
@@ -1746,6 +1765,16 @@ def make(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=N
     easy_check(tier, db, zones, repo)
     cur = json.load(open(R.sim_path(e["gear"]) if pathlib.Path(R.sim_path(e["gear"])).is_absolute() else repo / e["gear"], encoding="utf-8"))["items"]
     pool = pool_of(tier, zones, repo, nopvp=nopvp, side=side, rank=rank)
+    if G.WEAPON_FAMILY and G.WEAPON_FAMILY.get("of"):
+        # (2026-11-30, the variant design) a weapon variant starts from its spec's main set of this list with the entry's standard set's
+        # weapons (a two-hander: no off hand); the picker then re-picks every slot, the weapon slots within the family
+        mp = set_path(cls, G.WEAPON_FAMILY["of"], tier)
+        if not mp.exists():
+            raise SystemExit(f"gear_tiers.make: the variant's spec {G.WEAPON_FAMILY['of']} has no {tier} set to start from ({mp.name})")
+        std = norm17(cur)
+        cur = [dict(x) if x else {} for x in norm17(json.load(open(mp, encoding="utf-8"))["items"])]
+        cur[14] = dict(std[14])
+        cur[15] = {} if G.WEAPON_FAMILY.get("two_hand") else dict(std[15])
     p = path or set_path(cls, spec, tier, nopvp, side, rank)
     # 2026-10-09: empty enchant slots are filled from the role's template before and after the search (fill_enchants.py: a set grown
     # from a preset without enchants kept none, the Balance, feral, Retribution, Arms and Fury sets)

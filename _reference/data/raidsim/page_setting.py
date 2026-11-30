@@ -4,7 +4,13 @@ Pre-BiS main set (a build of another spec in a shared entry takes its own spec's
 10,000 fights on seeds 1 and 2, casts and shares recorded. The page number, "Other builds", the class and index rankings, the S/A/B/C
 tiers, "How to play" and "Advanced", the signature verdicts, the play check and the guides' numbers read it; True BiS takes over by
 PAGE_TIER on 2026-12-09 (a switch, not a rewrite). The entries' standard sets stay for searches, calibrations, rotation tuning and the
-filler audits. Tanks and healers keep their own measures.
+filler audits. Healers keep their own measure (the healer lab).
+Since 2026-11-30 ((d2), the audit session's rulings): the tanks run too, every tank build in its class's True Pre-BiS tank list set
+(tank-gear.json), its tank value against the reference build measured in that set in the same config (the record keeps the old reference
+and each build's value against it: "value_old_ref"); every entry's target is a creature type no worn item's condition names (target_type:
+Beast, else Undead; a paladin never Undead or Demon), so type-conditioned bonuses are excluded; a weapon variant's builds run in the
+variant's own set (entry_set_file, raidsim/weapon-variants.json); every set passes the weapon-layout gate (layout_gate.py); the hunters'
+bag is their list's (the block's "bag").
 
 Per entry: <class>/research/raid/raidsim/<entry>-page.json, rows like the environments run's ({label, ours, spec, dps: {page, seed1,
 seed2}, raid_spell_casts, raid_casts, raid_shares, raid_fp, gear: {file, sha}}); a build whose spec has no lists is left out with why.
@@ -34,6 +40,34 @@ def set_file(cls, spec, tier=PAGE_TIER):
     return TIERS_DIR / f"{cls}-{SM.slug(spec)}-{tier}.gear.json"
 
 
+VARIANTS = json.load(open(HERE / "weapon-variants.json", encoding="utf-8"))["variants"]
+
+
+def target_type(cls, items_by_label):
+    import layout_gate as LG
+    db = LG._items()
+    worn = set()
+    for its in items_by_label.values():
+        for x in its or []:
+            if x and x.get("id") in db:
+                worn |= {int(t) for t in (db[x["id"]].get("mobTypes") or [])}
+    names = {1: "Beast", 2: "Demon", 3: "Dragonkin", 4: "Elemental", 5: "Giant", 6: "Humanoid", 7: "Mechanical", 8: "Undead"}
+    order = [1, 8, 4] if cls != "paladin" else [1, 4]
+    for t in order:
+        if t not in worn:
+            return names[t]
+    raise SystemExit(f"page_setting: {cls}: every neutral target type is named by a worn item's condition ({sorted(worn)})")
+
+
+def entry_set_file(cls, ename, spec, tier=PAGE_TIER):
+    """(2026-11-30, the variant design) a build of a variant's spec in the variant's entry runs in the variant's own set (raidsim/
+    weapon-variants.json; made by make_lists --variant); with none yet, the build is left out ("no list set"), never run in the main set."""
+    for k, v in VARIANTS.items():
+        if k.split(":")[0] == cls and v["entry"] == ename and v["spec"] == spec:
+            return set_file(cls, v["label"], tier)
+    return set_file(cls, spec, tier)
+
+
 def file_sha(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()[:16]
 
@@ -54,22 +88,27 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
     trees = R.load_trees(repo, cls)
     data = {b["id"]: b for b in json.load(open(paths.builds_json("forever", cls), encoding="utf-8"))["builds"]}
     builds, left = [], []
+    tank = bool(entry.get("tank"))
+    tg = (json.load(open(HERE / "tank-gear.json", encoding="utf-8")).get(cls) or {}) if tank else {}
+    if tank and tg.get("entry") != ename:
+        raise SystemExit(f"page_setting: {cls} {ename}: a tank entry tank-gear.json does not hold (it holds {tg.get('entry')})")
+    tank_file = (ROOT / tg[PAGE_TIER]["gear"]) if tank else None   # (2026-11-30, (d2)) a tank's builds all run in its True Pre-BiS tank list set
     for bid in entry["builds"]:
         b = data.get(bid)
         if not b:
             left.append({"label": bid, "why": "no such build"})
             continue
         spec = SM.spec_of(cls, b)
-        f = set_file(cls, spec)
+        f = tank_file if tank else entry_set_file(cls, ename, spec)
         if not f.exists():
-            left.append({"label": bid, "spec": spec, "why": f"no {PAGE_TIER} list set for {spec}"})
+            left.append({"label": bid, "spec": spec, "why": f"no {PAGE_TIER} list set for {spec} ({f.name})"})
             continue
         builds.append({"label": bid, "talents": R.talents_string(trees, R.alloc_of(b)), "spec": spec, "ours": True, "file": f})
     for pr in R.sim_presets(repo, entry):
         spec = spec_of_string(cls, pr["talents"])
-        f = set_file(cls, spec)
+        f = tank_file if tank else entry_set_file(cls, ename, spec)
         if not f.exists():
-            left.append({"label": pr["label"], "spec": spec, "why": f"no {PAGE_TIER} list set for {spec}"})
+            left.append({"label": pr["label"], "spec": spec, "why": f"no {PAGE_TIER} list set for {spec} ({f.name})"})
             continue
         builds.append({"label": pr["label"], "talents": pr["talents"], "spec": spec, "ours": False, "file": f})
     if not builds:
@@ -106,6 +145,11 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
             "distanceFromTarget": entry.get("distance", 5), "inFrontOfTarget": entry.get("in_front", False), "reactionTimeMs": 200,
             "channelClipDelayMs": R.CLIP_MS, "iterations": iterations, "isTank": entry.get("tank", False), "gear": R.sim_path(entry["gear"]),
             "duration": R.FIGHT, **R.setting_cfg(entry, "raid")}
+    # (2026-11-30, (d2) a; the audit session's plan) the target: a creature type on which no worn item's condition is on, so type-
+    # conditioned bonuses are excluded (gear_lists.type_conditioned): Beast, else Undead where a worn item is Beast-conditioned; a paladin
+    # never on Undead or Demon (Exorcism, Holy Wrath); the hunters' Improved Tracking counts on both. type-test-1129.json: every True
+    # Pre-BiS block reads the same on Beast as on Undead except the paladins' (their spells on Undead)
+    base["mobType"] = target_type(cls, items)
     if cls == "hunter":   # after setting_cfg, which can replace "spec" with the raid fragment: every classOptions block takes the list's bag
         base["spec"] = json.loads(json.dumps(base["spec"]))
         hit = []
@@ -121,6 +165,28 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
         if not hit:
             raise SystemExit(f"page_setting: {cls} {ename}: no classOptions in the spec fragment to carry the bag")
     exe = repo / ("foreverbench.exe" if (repo / "foreverbench.exe").exists() else "foreverbench")
+    refs = {}
+    if tank:
+        # (2026-11-30, (d2) amended: tank references move to their True Pre-BiS list sets) the reference build in the tanks' list set, at the
+        # old reference's own budget (20,000 fights, seed 77), in this page run's config; the old reference is kept for the comparison
+        old = tg["reference"]
+        trees_ = R.load_trees(repo, cls)
+        rb = data[old["build"]]
+        rcfg = dict(base, iterations=old.get("fights", 20000), seed=old.get("seed", 77),
+                    builds=[{"label": "reference", "talents": R.talents_string(trees_, R.alloc_of(rb)),
+                             "gear_json": {"items": json.load(open(tank_file, encoding="utf-8"))["items"]}}])
+        cp = repo / "bench" / f"page-{cls}-{ename}-reference.json"
+        cp.write_text(json.dumps(rcfg, indent=1), encoding="utf-8")
+        r = subprocess.run([str(exe), "--config", str(cp), "--root", str(repo)], capture_output=True, text=True, encoding="utf-8",
+                           errors="replace", cwd=str(repo))
+        if r.returncode:
+            raise SystemExit(f"page_setting: the reference run failed for {cls} {ename}: {r.stderr[-800:]}")
+        R.check_bench_stderr(r, f"{cls} {ename} (page reference)")
+        row = next(json.loads(ln) for ln in r.stdout.splitlines() if ln.startswith("{") and '"reference"' in ln)
+        refs = {"new": {"build": old["build"], "threat": row["threat"], "dtps": row["dtps"], "fights": rcfg["iterations"], "seed": rcfg["seed"],
+                        "gear": tank_file.relative_to(ROOT).as_posix(), "gear_sha": file_sha(tank_file), "target": base["mobType"]},
+                "old": old}
+    tv = {b["label"]: {} for b in builds}
     names = R.spell_names(repo, cls)
     dps = {b["label"]: {} for b in builds}
     casts, shares = {}, {}
@@ -139,6 +205,9 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
                 d = json.loads(ln)
                 if d["label"] in dps:
                     dps[d["label"]][f"seed{sd}"] = d.get("dps")
+                    if tank:
+                        tv[d["label"]][f"seed{sd}"] = {"threat": d.get("threat"), "dtps": d.get("dtps"),
+                                                       "value": R.tank_value(d, refs["new"]), "value_old_ref": R.tank_value(d, refs["old"])}
                     if sd == seeds[0]:
                         casts[d["label"]] = R.action_casts(d.get("actions"), names)
                         shares[d["label"]] = {k: round(v, 4) for k, v in R.action_shares(d.get("actions"), names, "damage").items()} \
@@ -154,7 +223,15 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
         rows.append({"label": b["label"], "ours": b["ours"], "spec": b["spec"], "dps": {"page": round(mean, 2) if mean else None, **d},
                      "raid_spell_casts": c[0], "raid_casts": c[1], "raid_shares": shares.get(b["label"]) or {}, "raid_fp": fp,
                      "gear": {"file": b["file"].relative_to(ROOT).as_posix(), "sha": file_sha(b["file"]), "tier": PAGE_TIER}})
+        if tank:
+            t = tv[b["label"]]
+            vals = [x["value"] for x in t.values() if x.get("value") is not None]
+            olds = [x["value_old_ref"] for x in t.values() if x.get("value_old_ref") is not None]
+            rows[-1]["value"] = {"page": round(sum(vals) / len(vals), 5) if vals else None, **{k: x for k, x in t.items()}}
+            rows[-1]["value_old_ref"] = round(sum(olds) / len(olds), 5) if olds else None
     return {"class": cls, "entry": ename, "date": datetime.date.today().isoformat(), "setting": f"each build in its spec's {PAGE_TIER} list's main set",
+            "target": base["mobType"], "duration_variation": base.get("durationVariation"),
+            **({"tank": True, "reference": refs} if tank else {}),
             "sim": {"repo": sim_info.display_path(repo), "commit": commit, **R.sim_switches(repo), "iterations": iterations, "seeds": list(seeds)},
             "results": rows, "left_out": left}
 
@@ -168,7 +245,7 @@ def main():
     R.set_game("forever")
     repo = R.repo_path(argparse.Namespace(repo=None))
     for ename, e in R.SPECS[a.cls].items():
-        if not isinstance(e, dict) or (a.entry and ename not in a.entry) or e.get("tank"):
+        if not isinstance(e, dict) or (a.entry and ename not in a.entry):
             continue
         rec = page_entry(a.cls, ename, repo, a.iterations)
         if not rec:
@@ -176,7 +253,8 @@ def main():
             continue
         out = paths.raidsim_dir(a.cls) / f"{ename}-page.json"
         out.write_text(json.dumps(rec, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-        print(f"== {a.cls} {ename}: " + ", ".join(f"{r['label']} {r['dps']['page']}" for r in sorted(rec["results"], key=lambda r: -(r["dps"]["page"] or 0))[:5])
+        key_ = (lambda r: (r.get("value") or {}).get("page") or 0) if rec.get("tank") else (lambda r: r["dps"]["page"] or 0)
+        print(f"== {a.cls} {ename}: " + ", ".join(f"{r['label']} {key_(r)}" for r in sorted(rec["results"], key=lambda r: -key_(r))[:5])
               + (f"; left out {len(rec['left_out'])}" if rec["left_out"] else ""), flush=True)
 
 

@@ -1,6 +1,7 @@
 """The weapon-layout gate of every page run (the audit session's ruling of 2026-11-30; the scan was deep-runs/layout_scan_1130.py): a build's
 set must match its entry's weapon layout, and where the entry names a weapon family (2h, dw, swords, daggers in its id) that family. Entries
-whose rotation uses no weapon (casters, the druid's forms) pass. A build of ours that fails stops the page run for its entry; a simulator
+whose rotation uses no weapon (casters, the druid's forms) pass. A "swords" entry checks the main hand only (the off hand is the maker's
+choice; the variant design of 2026-11-30). A build of ours that fails stops the page run for its entry; a simulator
 preset raced in another weapon family's entry is skipped with a note (page_setting.page_entry)."""
 import json
 import os
@@ -10,7 +11,7 @@ DB = None
 WT = {1: "axe", 2: "dagger", 3: "fist", 4: "mace", 5: "held", 6: "polearm", 7: "shield", 8: "staff", 9: "sword"}
 RT = {1: "bow", 2: "crossbow", 3: "gun", 4: "thrown", 5: "wand", 6: "idol", 7: "libram", 8: "totem"}
 FAMILY = {"2h": lambda lay: lay["main"].startswith("two-hander"), "dw": lambda lay: kind(lay) == "dual-wield",
-          "swords": lambda lay: lay["main"].endswith("sword") and lay["off"].endswith("sword"),
+          "swords": lambda lay: lay["main"] == "one-hander sword",   # (2026-11-30, the audit session) the main hand only
           "daggers": lambda lay: lay["main"].endswith("dagger") and lay["off"].endswith("dagger")}
 WEAPON_FREE_CLASSES = {"mage", "priest", "warlock"}
 WEAPON_FREE_ENTRIES = {("druid", "balance-dps"), ("druid", "feral-cat-dps"), ("druid", "feral-bear-tank"), ("shaman", "elemental-dps"),

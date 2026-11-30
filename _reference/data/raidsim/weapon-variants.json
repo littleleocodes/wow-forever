@@ -1,0 +1,9 @@
+{
+ "note": "Weapon-variant list sets (the audit session's ruling of 2026-11-30, the variant design with its three changes): one True Pre-BiS set per variant, made by make_lists --variant <key> (pick_tiers --make --tiers prebis under the family limit, gear_opt.WEAPON_FAMILY through WOW_FOREVER_WEAPON_FAMILY), from the full True Pre-BiS pool with the limit on the weapon slots only. The set starts from its spec's main True Pre-BiS set with the entry's standard set's weapons (the reference a new set must beat on seed 2). page_setting.set_file reads the variant's set for every build of its spec in the variant's entry; layout_gate checks the family (swords: the main hand only). main_types and off_types are the database's weaponType (1 axe, 2 dagger, 3 fist, 4 mace, 6 polearm, 8 staff, 9 sword); off_types null: any off-hand weapon the class can wear (Combat swords: Sword Specialization pulls it to a sword if that is best; the page line says what it holds). A maker_fp data file.",
+ "variants": {
+  "warrior:2h": {"spec": "Fury", "label": "Fury two-hander", "entry": "arms-2h-raid", "build": "fury-open-raid",
+                 "family": {"main_types": [1, 4, 6, 8, 9], "two_hand": true, "off_types": null, "off_hand": "empty"}},
+  "rogue:swords": {"spec": "Combat", "label": "Combat swords", "entry": "combat-swords-raid", "build": "opt-combat-swords-raid-raid-dps",
+                   "family": {"main_types": [9], "two_hand": false, "off_types": null, "off_hand": "any one-handed weapon"}}
+ }
+}

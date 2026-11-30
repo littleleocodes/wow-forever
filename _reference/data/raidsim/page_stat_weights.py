@@ -65,7 +65,10 @@ def main():
     a = ap.parse_args()
     classes = a.classes or "druid hunter mage paladin priest rogue shaman warlock warrior".split()
     if a.list:
-        print(json.dumps({c: [[s, b, e] for s, b, e in page_specs(c)] for c in classes}))
+        import contextlib   # (2026-11-30, the audit session) the page code's warnings go to stderr: stdout is the JSON its callers read
+        with contextlib.redirect_stdout(sys.stderr):
+            rows = {c: [[s, b, e] for s, b, e in page_specs(c)] for c in classes}
+        print(json.dumps(rows))
         return
     import subprocess
     picks = json.loads(subprocess.run([sys.executable, __file__, "--list", *classes], capture_output=True, text=True, check=True).stdout)

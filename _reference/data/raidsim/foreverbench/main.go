@@ -54,6 +54,7 @@ import (
 	"github.com/wowsims/forever/sim"
 	"github.com/wowsims/forever/sim/core"
 	"github.com/wowsims/forever/sim/core/proto"
+	"github.com/wowsims/forever/sim/core/spelldata"
 	"github.com/wowsims/forever/sim/siml"
 	"google.golang.org/protobuf/encoding/protojson"
 	gproto "google.golang.org/protobuf/proto"
@@ -819,8 +820,10 @@ func legacyConsumables(raw json.RawMessage) (*proto.ConsumesSpec, string) {
 				zero = false
 			}
 		}
-		if zero {
-			fmt.Fprintf(os.Stderr, "consumables-flag: foodId %d (%s) has no stats of its own: a proc or effect food in the food slot (flag only, not re-routed)\n", id, core.GetConsumableByID(id).Name)
+		// (2026-11-30, the audit session) a food whose stats sit in its buff (Grilled Squid's "Nutritious Food" triggers "Well Fed") is a
+		// food: the guard follows the buff's trigger chain and flags only a zero-stat item that reaches no Well Fed spell
+		if zero && !wellFed(core.GetConsumableByID(id)) {
+			fmt.Fprintf(os.Stderr, "consumables-flag: foodId %d (%s) has no stats of its own and no Well Fed trigger: a proc or effect item in the food slot (flag only, not re-routed)\n", id, core.GetConsumableByID(id).Name)
 		}
 	}
 	if id := num("explosiveId"); known(id, "explosiveId") {
@@ -1009,4 +1012,35 @@ func officialGear(eq *proto.EquipmentSpec) []string {
 		}
 	}
 	return missing
+}
+
+// wellFed: whether a consumable's buff spell, or a spell it triggers (up to three steps), is named "Well Fed" (2026-11-30)
+func wellFed(c core.Consumable) bool {
+	seen := map[int32]bool{}
+	var walk func(id int32, depth int) bool
+	walk = func(id int32, depth int) bool {
+		if id == 0 || depth > 3 || seen[id] {
+			return false
+		}
+		seen[id] = true
+		sp := spelldata.Find(id)
+		if sp == nil {
+			return false
+		}
+		if sp.Name == "Well Fed" {
+			return true
+		}
+		for _, e := range sp.Effects {
+			if walk(e.TriggerID, depth+1) {
+				return true
+			}
+		}
+		return false
+	}
+	for _, ie := range c.ItemEffects {
+		if ie != nil && walk(ie.BuffId, 0) {
+			return true
+		}
+	}
+	return false
 }

@@ -9,7 +9,8 @@ import pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
 CODE = ["gear_tiers.py", "gear_opt.py", "gear_lists.py", "make_lists.py"]
-DATA = ["item-sources.json", "rep-attainable.json", "tooltip-standing.json", "class-weapons.json", "recipe-rep.json", "quest-raid-items.json"]
+DATA = ["item-sources.json", "rep-attainable.json", "tooltip-standing.json", "class-weapons.json", "recipe-rep.json", "quest-raid-items.json",
+        "weapon-variants.json"]   # (2026-11-30) the weapon variants' families
 TAG = "# maker_fp"
 _FP = {}
 

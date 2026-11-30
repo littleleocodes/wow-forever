@@ -90,7 +90,12 @@ def main():
     # delegator, the same day): a new pre-BiS and BiS beside an Easy set made under other rules would mix two rule sets in one record.
     # Without --make the sets are raced as they stand, the Easy one included.
     dg = prev_gear.get("dungeon") or {}
-    if a.make and dg.get("rules") != MP.GT.GL.RULES:
+    variant = MP.GT.G.WEAPON_FAMILY   # (2026-11-30) make_lists --variant: one True Pre-BiS set, no Easy list of its own
+    if variant:
+        if not a.make or set(a.tiers.split(",")) != {"prebis"}:
+            raise SystemExit("pick_tiers: a weapon variant makes its True Pre-BiS set only (--make --tiers prebis)")
+        rec["variant"] = {"of": variant.get("of"), "key": variant.get("key"), "family": variant, "entry": a.entry, "build": a.build}
+    if a.make and dg.get("rules") != MP.GT.GL.RULES and not variant:
         raise SystemExit(f"pick_tiers --make: the record's Easy Pre-BiS set was made under "
                          f"{dg.get('rules') or ('the rules before the three lists' if dg else 'no rules (there is none)')}, not "
                          f"{MP.GT.GL.RULES}: run dungeon_tier.py {a.cls} --spec \"{a.spec}\" --fresh first (the lists are made from the bottom)")
@@ -100,6 +105,8 @@ def main():
         rec["search"]["dungeon-raid"] = old["search"]["dungeon-raid"]
     want = set(a.tiers.split(","))
     for tier in ("prebis", "bis"):   # from the bottom (2026-11-23): the BiS make races the pre-BiS set just made (gear_tiers.make's ladder)
+        if variant and tier not in want:   # a variant has no True BiS set
+            continue
         if a.make and tier not in want and prev_gear.get(tier):   # (2026-11-25) a tier not asked for keeps its set and race rows
             rec["gear"][tier] = prev_gear[tier]
             for setting in ("dummy", "raid"):
@@ -170,8 +177,9 @@ def main():
             rec["pick_tiers"]["note_gear"] = (f"The tier sets were chosen for the search's winning talents ({', '.join(sp_)}), which lead the "
                                               f"page's pick in them on one race; each tier shows the page's pick. Which is better by gear is "
                                               f"settled in the optimality pass: each build in a set made for it, raced on two seeds.")
-    bd = rec["search"]["bis-dummy"]["winner"]
-    rec["best_dps"] = rec["search"]["bis-raid"]["winner"]["dps"]
+    top = "prebis" if variant else "bis"
+    bd = rec["search"][f"{top}-dummy"]["winner"]
+    rec["best_dps"] = rec["search"][f"{top}-raid"]["winner"]["dps"]
     rec["compare"] = {"setting": "dummy", "dps": {"winner": {"entry": a.entry, "dps": bd["dps"], "se": bd["se"]}}, "best_hand": a.build,
                       "gain_vs_hand": 0.0, "commit": commit, "pick_tiers": True}
     # the lists' other sets and the record's lists entry stay (2026-11-23, the sandbox: a race after a side or top-down feedback had

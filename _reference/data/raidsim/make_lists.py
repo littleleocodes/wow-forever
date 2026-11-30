@@ -39,6 +39,7 @@ import maker_fp as MF  # noqa: E402  # maker_fp
 
 G, R = GT.G, GT.R
 ML = HERE / "ml"
+VARIANTS = json.load(open(HERE / "weapon-variants.json", encoding="utf-8"))["variants"]   # (2026-11-30) make_lists --variant <key>
 STATE = HERE.parent / "deep-runs" / "make-lists-state.json"
 LISTS = ("dungeon", "prebis", "bis")
 SIDES = ("Alliance", "Horde")
@@ -76,6 +77,8 @@ def specs(classes, only):
             continue
         d = json.load(open(f, encoding="utf-8"))
         if not d.get("class") or (classes and d["class"] not in classes) or (only and d["spec"] not in only):
+            continue
+        if d.get("variant"):   # (2026-11-30) a weapon variant's record is made only by --variant
             continue
         pk = picks.get((d["class"], d["spec"]))
         seen.add((d["class"], d["spec"]))
@@ -154,7 +157,11 @@ def plan(sp, st, fresh, phases, db, ctx):
     total, mins = 0, 0.0
     for s in sp:
         lines, n = [], 0
-        if "lists" in phases:
+        if "lists" in phases and s.get("variant"):
+            lines.append(f"    {'done' if done(st, s, 'true', fresh) else 'to do'}: True Pre-BiS only, weapon variant {s['variant']} "
+                         f"(pick_tiers.py --make --tiers prebis, {json.dumps(GT.G.WEAPON_FAMILY)})")
+            n += 0 if done(st, s, "true", fresh) else 1
+        elif "lists" in phases:
             for step, what in (("easy", "Easy Pre-BiS (dungeon_tier.py --fresh)"), ("true", "True Pre-BiS, then True BiS (pick_tiers.py --make)")):
                 lines.append(f"    {'done' if done(st, s, step, fresh) else 'to do'}: {what}")
                 n += 0 if done(st, s, step, fresh) else (1 if step == "easy" else 2)
@@ -730,6 +737,8 @@ def close_calls(sp, phase, st, header=True):
     again at the default budgets in the second pass. Printed at the end of the phase and kept in the state file."""
     rows, n = [], 0
     for s in sp:
+        if not pathlib.Path(s["record"]).exists():   # a variant's record before its first make
+            continue
         rec = json.load(open(s["record"], encoding="utf-8"))
         for k in PHASE_KEYS[phase]:
             g = (rec.get("gear") or {}).get(k)
@@ -776,6 +785,8 @@ def main():
     ap.add_argument("--spec", nargs="*", default=[])
     ap.add_argument("--phases", default="lists,down,nopvp,sides,tanks-healers,check,rank")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--variant", choices=sorted(VARIANTS), help="(2026-11-30, the audit session's variant design) one weapon variant's True "
+                                                             "Pre-BiS set (raidsim/weapon-variants.json), the lists phase only")
     ap.add_argument("--fresh", action="store_true")
     ap.add_argument("--no-adopt", action="store_true", help="the check phase reports a missed set without taking it (2026-11-24: by "
                                                              "default a miss from the list above, wholly in the list's pool, is adopted)")
@@ -790,7 +801,18 @@ def main():
     repo = R.repo_path(argparse.Namespace(repo=None))
     db, zones = GT.load_db(repo)
     ctx = GT.rules_ctx(zones, repo)
-    sp = specs(a0.classes, a0.spec)
+    if a0.variant:
+        v = VARIANTS[a0.variant]
+        if phases != ["lists"]:
+            raise SystemExit("make_lists --variant: the lists phase only (--phases lists); the passes run after it")
+        fam = dict(v["family"], of=v["spec"], key=a0.variant)
+        os.environ["WOW_FOREVER_WEAPON_FAMILY"] = json.dumps(fam)   # the subprocesses' gear_opt copies read it at import
+        GT.G.WEAPON_FAMILY = fam
+        cls_ = a0.variant.split(":")[0]
+        sp = [{"cls": cls_, "spec": v["label"], "entry": v["entry"], "build": v["build"], "record": ML / f"{cls_}-{GT.SM.slug(v['label'])}.json",
+               "record_best": (v["build"], v["entry"]), "page": False, "mismatch": False, "variant": a0.variant}]
+    else:
+        sp = specs(a0.classes, a0.spec)
     left, tanks_left = set(), set()
     if a0.exclude_fails:
         fails = json.load(open(a0.exclude_fails, encoding="utf-8"))
@@ -809,7 +831,7 @@ def main():
     if norec:   # dungeon_tier.py makes Easy Pre-BiS from a spec's ML record: a page spec without one stops the run (2026-11-23)
         raise SystemExit("make_lists: STOP: page specs with no ML record (run pick_tiers.py for them first): " + ", ".join(norec))
     a = GT.args_ns()
-    if "lists" in phases:
+    if "lists" in phases and not a0.variant:   # a variant run keeps the lane's snapshot (the "before the lane" competitor)
         snapshot(st)
     for phase in ("lists", "down", "nopvp", "sides", "pairs", "tanks-healers", "check", "rank"):
         if phase not in phases:
@@ -844,7 +866,12 @@ def main():
         print(f"== phase {phase}", flush=True)
         close_calls(sp, phase, st, header=False)
         for s in sp:
-            if phase == "lists":
+            if phase == "lists" and s.get("variant"):
+                if not done(st, s, "true", a0.fresh):
+                    run([str(HERE / "pick_tiers.py"), s["cls"], s["spec"], "--entry", s["entry"], "--build", s["build"], "--make", "--tiers", "prebis"],
+                        f"{s['spec']}'s True Pre-BiS (weapon variant {s['variant']})")
+                    mark(st, s, "true", variant=s["variant"])
+            elif phase == "lists":
                 if not done(st, s, "easy", a0.fresh):
                     run([str(HERE / "dungeon_tier.py"), s["cls"], "--spec", s["spec"], "--fresh", "--build", s["build"], "--entry", s["entry"]],
                         f"{s['spec']}'s Easy Pre-BiS")
