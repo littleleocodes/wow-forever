@@ -1,0 +1,219 @@
+{
+ "class": "priest",
+ "entry": "shadow-dps",
+ "date": "2026-12-01",
+ "setting": "each build in its spec's prebis list's main set",
+ "target": "Beast",
+ "duration_variation": 15,
+ "sim": {
+  "repo": "~/.wow-forever-tools/wowsims-forever",
+  "commit": "03b1a2c1e",
+  "racials": "off",
+  "pet_normalize": true,
+  "patch_hash": "f0e226a0f3a7a656",
+  "simulator": "wowsims/forever",
+  "client": "1.60.1.71037",
+  "iterations": 10000,
+  "seeds": [
+   1,
+   2
+  ]
+ },
+ "results": [
+  {
+   "label": "opt-shadow-dps-raid-dps",
+   "ours": true,
+   "spec": "Shadow",
+   "dps": {
+    "page": 826.82,
+    "seed1": 826.8434877374543,
+    "seed2": 826.804963667818
+   },
+   "raid_spell_casts": {
+    "10894": 8.3816,
+    "19280": 7.575,
+    "1309636": 8.9894,
+    "10947": 22.1913,
+    "18807": 37.4023,
+    "19312": 1.0,
+    "15473": 1.0
+   },
+   "raid_casts": {
+    "OtherActionManaGain": 40.4002,
+    "Shadow Word: Pain": 8.3816,
+    "item 272438": 1.0,
+    "Devouring Plague": 7.575,
+    "Shadow Word: Death": 8.9894,
+    "item 250937": 2.0,
+    "item 13968": 1.0,
+    "Mind Blast": 22.1913,
+    "Mind Flay": 37.4023,
+    "Shadowguard": 1.0,
+    "Shadowform": 1.0,
+    "Demonic Rune": 1.9999
+   },
+   "raid_shares": {
+    "Mind Flay": 0.3958,
+    "Shadow Word: Pain": 0.1977,
+    "Mind Blast": 0.1955,
+    "Devouring Plague": 0.1177,
+    "Shadow Word: Death": 0.0807,
+    "Demonic Rune": 0.0125
+   },
+   "raid_fp": "884db02d562605fc",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-prebis.gear.json",
+    "sha": "2965ceaee2e40944",
+    "content_sha": "c3d91573d961a142",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "shadow-ml-raid",
+   "ours": true,
+   "spec": "Shadow",
+   "dps": {
+    "page": 832.85,
+    "seed1": 832.6910276082383,
+    "seed2": 833.0100623802894
+   },
+   "raid_spell_casts": {
+    "18807": 37.3866,
+    "19312": 1.0,
+    "19280": 7.5722,
+    "14751": 1.0864,
+    "10947": 22.1889,
+    "15473": 1.0,
+    "1309636": 8.9855,
+    "10894": 8.3852
+   },
+   "raid_casts": {
+    "Mind Flay": 37.3866,
+    "Shadowguard": 1.0,
+    "item 250937": 2.0,
+    "item 272438": 1.0,
+    "Devouring Plague": 7.5722,
+    "Inner Focus": 1.0864,
+    "OtherActionManaGain": 40.307,
+    "Mind Blast": 22.1889,
+    "item 13968": 1.0,
+    "Shadowform": 1.0,
+    "Shadow Word: Death": 8.9855,
+    "Shadow Word: Pain": 8.3852,
+    "Demonic Rune": 2.0
+   },
+   "raid_shares": {
+    "Mind Flay": 0.3958,
+    "Shadow Word: Pain": 0.1965,
+    "Mind Blast": 0.1942,
+    "Devouring Plague": 0.117,
+    "Shadow Word: Death": 0.084,
+    "Demonic Rune": 0.0126
+   },
+   "raid_fp": "f253c0781d600765",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-prebis.gear.json",
+    "sha": "2965ceaee2e40944",
+    "content_sha": "c3d91573d961a142",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: Standard",
+   "ours": false,
+   "spec": "Shadow",
+   "dps": {
+    "page": 827.23,
+    "seed1": 827.1002222844116,
+    "seed2": 827.3586456830568
+   },
+   "raid_spell_casts": {
+    "10894": 8.3801,
+    "14751": 1.084,
+    "19312": 1.0,
+    "15473": 1.0,
+    "18807": 37.401,
+    "10947": 22.1936,
+    "19280": 7.5746,
+    "1309636": 8.9956
+   },
+   "raid_casts": {
+    "Shadow Word: Pain": 8.3801,
+    "item 13968": 1.0,
+    "Inner Focus": 1.084,
+    "item 250937": 2.0,
+    "Shadowguard": 1.0,
+    "Demonic Rune": 1.9934,
+    "item 272438": 1.0,
+    "Shadowform": 1.0,
+    "OtherActionManaGain": 40.3752,
+    "Mind Flay": 37.401,
+    "Mind Blast": 22.1936,
+    "Devouring Plague": 7.5746,
+    "Shadow Word: Death": 8.9956
+   },
+   "raid_shares": {
+    "Mind Flay": 0.3973,
+    "Shadow Word: Pain": 0.1973,
+    "Mind Blast": 0.195,
+    "Devouring Plague": 0.1174,
+    "Shadow Word: Death": 0.0806,
+    "Demonic Rune": 0.0125
+   },
+   "raid_fp": "c57011690cd464a7",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-prebis.gear.json",
+    "sha": "2965ceaee2e40944",
+    "content_sha": "c3d91573d961a142",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: Smite",
+   "ours": false,
+   "spec": "Discipline",
+   "dps": {
+    "page": 268.01,
+    "seed1": 268.0981456647879,
+    "seed2": 267.9235762295638
+   },
+   "raid_spell_casts": {
+    "10894": 11.8101,
+    "1309636": 9.7382,
+    "19312": 1.0,
+    "10947": 19.0552,
+    "10060": 1.4929,
+    "19280": 7.7539,
+    "14751": 1.1525
+   },
+   "raid_casts": {
+    "Shadow Word: Pain": 11.8101,
+    "item 18371": 1.0,
+    "Shadow Word: Death": 9.7382,
+    "Shadowguard": 1.0,
+    "Mind Blast": 19.0552,
+    "OtherActionManaGain": 30.2574,
+    "Power Infusion": 1.4929,
+    "item 250937": 2.0,
+    "Devouring Plague": 7.7539,
+    "Inner Focus": 1.1525,
+    "Demonic Rune": 1.7143
+   },
+   "raid_shares": {
+    "Shadow Word: Pain": 0.3397,
+    "Mind Blast": 0.2857,
+    "Devouring Plague": 0.2026,
+    "Shadow Word: Death": 0.1464,
+    "Demonic Rune": 0.0256
+   },
+   "raid_fp": "712e52b4ca92e1b0",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-prebis.gear.json",
+    "sha": "417c0b01b7034d99",
+    "content_sha": "650ceb4df46acc32",
+    "tier": "prebis"
+   }
+  }
+ ],
+ "left_out": []
+}

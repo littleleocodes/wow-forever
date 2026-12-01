@@ -48,7 +48,7 @@ The Feral Combat tank build the machine-learning talent search found in the comm
 
 ## Rank among our builds and the community simulator's
 
-**5 of 6** for `feral-bear-tank` by tank value in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**5 of 6** for `feral-bear-tank` by tank value in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Tank value | vs best | Threat/s | Damage taken/s |
 |---|---|---|---|---|---|---|---|

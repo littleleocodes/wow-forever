@@ -51,7 +51,7 @@ The Frost build the machine-learning talent search found in a full raid (every r
 
 ## Rank among our builds and the community simulator's
 
-**1 of 14** for `frost-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 14** for `frost-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
@@ -63,7 +63,7 @@ The Frost build the machine-learning talent search found in a full raid (every r
 | 6 | [`frost-fingers-of-frost-raid`](frost-fingers-of-frost-raid.md) | ours: hand draft | 22/0/29 | 524 | -21.2% | 618 | -22.2% | 0 s |
 | 7 | [`opt-frost-raid-raid-dps`](opt-frost-raid-raid-dps.md) | ours: optimizer | 29/0/22 | 508 | -23.6% | 592 | -25.4% | 0 s |
 | 8 | [`frost-winters-chill-raid`](frost-winters-chill-raid.md) | ours: hand draft | 21/0/30 | 452 | -32.0% | 505 | -36.4% | 0 s |
-| 9 | *FFB* | community simulator | - | 405 | -39.1% | 461 | -42.0% | 0 s |
+| 9 | *FFB* | community simulator | - | 401 | -39.6% | 457 | -42.5% | 0 s |
 | 10 | *Arcane* | community simulator | - | 357 | -46.4% | 374 | -52.9% | 0 s |
 | 11 | *Arcane Fire* | community simulator | - | 357 | -46.4% | 374 | -52.9% | 0 s |
 | 12 | *Fire Skyborne GT 180* | community simulator | - | 325 | -51.1% | 357 | -55.1% | 0 s |

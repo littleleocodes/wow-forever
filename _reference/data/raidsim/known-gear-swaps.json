@@ -1176,6 +1176,486 @@
     ],
     "fixed_180_screen": 0.00194
    }
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "True Pre-BiS",
+   "slot": "0",
+   "item": 227021,
+   "name": "Face of The Five Thunders",
+   "gain": [
+    0.00291,
+    0.00245
+   ],
+   "sites": [
+    "wowtbc"
+   ],
+   "lists": [
+    "wowtbc enhancement-shaman default"
+   ],
+   "date": "2026-11-30",
+   "why_missed": {
+    "value_by_weights": 25.222,
+    "shown_value_by_weights": 25.248,
+    "set_bonus": {
+     "before": {
+      "The Five Thunders": 6
+     },
+     "after": {
+      "The Five Thunders": 6
+     }
+    }
+   }
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "Easy Pre-BiS",
+   "slot": 2,
+   "item": "18720",
+   "name": "Shroud of the Nathrezim",
+   "gain": [
+    0.00672,
+    0.00536
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 5,
+   "date": "2026-11-30",
+   "why_missed": {
+    "cause": [
+     "behind by weights"
+    ],
+    "make_winner": "known: wowtbc enhancement-shaman realistic+trinkets",
+    "value_by_weights": 15.244,
+    "shown_value_by_weights": 24.56
+   }
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "Easy Pre-BiS",
+   "slot": 0,
+   "item": "20134",
+   "name": "Skyfury Helm",
+   "gain": [
+    0.00436,
+    0.00545
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 4,
+   "date": "2026-11-30",
+   "why_missed": {
+    "cause": [
+     "behind by weights"
+    ],
+    "make_winner": "known: wowtbc enhancement-shaman realistic+trinkets",
+    "value_by_weights": 22.598,
+    "shown_value_by_weights": 22.972
+   }
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "Easy Pre-BiS",
+   "slot": 14,
+   "item": "13393",
+   "name": "Malown's Slam",
+   "gain": [
+    0.00266,
+    0.00205
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 15,
+   "date": "2026-11-30",
+   "why_missed": {
+    "cause": [
+     "behind by weights"
+    ],
+    "make_winner": "known: wowtbc enhancement-shaman realistic+trinkets",
+    "value_by_weights": 138.918,
+    "shown_value_by_weights": 172.647
+   }
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "list": "True Pre-BiS",
+   "slot": 16,
+   "item": "22395",
+   "name": "Totem of Rage",
+   "gain": [
+    0.00201,
+    0.00201
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 2,
+   "date": "2026-11-30",
+   "why_missed": {
+    "cause": [
+     "other"
+    ],
+    "make_winner": "all-slots",
+    "value_by_weights": 0,
+    "shown_value_by_weights": 0
+   }
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "list": "True BiS",
+   "slot": 11,
+   "item": "19325",
+   "name": "Don Julio's Band",
+   "gain": [
+    0.00562,
+    0.00557
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 1,
+   "date": "2026-11-30",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "all-slots, mean weights",
+    "value_by_weights": 16.012,
+    "shown_value_by_weights": 10.717
+   }
+  },
+  {
+   "class": "mage",
+   "spec": "Frost",
+   "list": "True BiS",
+   "slot": "14",
+   "item": 944,
+   "name": "Elemental Mage Staff",
+   "gain": [
+    0.00727,
+    0.00875
+   ],
+   "sites": [
+    "ours: the auction items' pass"
+   ],
+   "lists": [],
+   "evidence": [
+    "deep-runs/auction-race-1201.json",
+    "deep-runs/staff-race-1130.json"
+   ],
+   "date": "2026-11-30",
+   "why_missed": {
+    "cause": "an auction-seen item admitted 2026-11-30 (row 3r) or a hand type the one-slot pass does not cross (row 3s)",
+    "screen_ratio": 1.3004
+   }
+  },
+  {
+   "class": "mage",
+   "spec": "Frost",
+   "list": "True Pre-BiS",
+   "slot": "14",
+   "item": 944,
+   "name": "Elemental Mage Staff",
+   "gain": [
+    0.00979,
+    0.01083
+   ],
+   "sites": [
+    "ours: the auction items' pass"
+   ],
+   "lists": [],
+   "evidence": [
+    "deep-runs/auction-race-1201.json",
+    "deep-runs/staff-race-1130.json"
+   ],
+   "date": "2026-11-30",
+   "why_missed": {
+    "cause": "an auction-seen item admitted 2026-11-30 (row 3r) or a hand type the one-slot pass does not cross (row 3s)",
+    "screen_ratio": 1.3002
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "list": "True BiS",
+   "slot": "14",
+   "item": 647,
+   "name": "Destiny",
+   "gain": [
+    0.00625,
+    0.00681
+   ],
+   "sites": [
+    "ours: the auction items' pass"
+   ],
+   "lists": [],
+   "evidence": [
+    "deep-runs/auction-race-1201.json"
+   ],
+   "date": "2026-11-30",
+   "why_missed": {
+    "cause": "an auction-seen item admitted 2026-11-30 (row 3r) or a hand type the one-slot pass does not cross (row 3s)",
+    "screen_ratio": 1.264
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "list": "True Pre-BiS",
+   "slot": "14",
+   "item": 647,
+   "name": "Destiny",
+   "gain": [
+    0.00625,
+    0.00681
+   ],
+   "sites": [
+    "ours: the auction items' pass"
+   ],
+   "lists": [],
+   "evidence": [
+    "deep-runs/auction-race-1201.json"
+   ],
+   "date": "2026-11-30",
+   "why_missed": {
+    "cause": "an auction-seen item admitted 2026-11-30 (row 3r) or a hand type the one-slot pass does not cross (row 3s)",
+    "screen_ratio": 1.2753
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "True BiS",
+   "slot": "14",
+   "item": 647,
+   "name": "Destiny",
+   "gain": [
+    0.00481,
+    0.00411
+   ],
+   "sites": [
+    "ours: the auction items' pass"
+   ],
+   "lists": [],
+   "evidence": [
+    "deep-runs/auction-race-1201.json"
+   ],
+   "date": "2026-11-30",
+   "why_missed": {
+    "cause": "an auction-seen item admitted 2026-11-30 (row 3r) or a hand type the one-slot pass does not cross (row 3s)",
+    "screen_ratio": 1.2826
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "True Pre-BiS",
+   "slot": "14",
+   "item": 647,
+   "name": "Destiny",
+   "gain": [
+    0.00481,
+    0.00411
+   ],
+   "sites": [
+    "ours: the auction items' pass"
+   ],
+   "lists": [],
+   "evidence": [
+    "deep-runs/auction-race-1201.json"
+   ],
+   "date": "2026-11-30",
+   "why_missed": {
+    "cause": "an auction-seen item admitted 2026-11-30 (row 3r) or a hand type the one-slot pass does not cross (row 3s)",
+    "screen_ratio": 1.3045
+   }
+  },
+  {
+   "class": "warrior",
+   "spec": "Arms",
+   "list": "True BiS",
+   "slot": "14",
+   "item": 647,
+   "name": "Destiny",
+   "gain": [
+    0.03413,
+    0.03557
+   ],
+   "sites": [
+    "ours: the auction items' pass"
+   ],
+   "lists": [],
+   "evidence": [
+    "deep-runs/auction-race-1201.json"
+   ],
+   "date": "2026-11-30",
+   "why_missed": {
+    "cause": "an auction-seen item admitted 2026-11-30 (row 3r) or a hand type the one-slot pass does not cross (row 3s)",
+    "screen_ratio": 0.9731
+   }
+  },
+  {
+   "class": "warrior",
+   "spec": "Arms",
+   "list": "True Pre-BiS",
+   "slot": "14",
+   "item": 647,
+   "name": "Destiny",
+   "gain": [
+    0.03243,
+    0.03415
+   ],
+   "sites": [
+    "ours: the auction items' pass"
+   ],
+   "lists": [],
+   "evidence": [
+    "deep-runs/auction-race-1201.json"
+   ],
+   "date": "2026-11-30",
+   "why_missed": {
+    "cause": "an auction-seen item admitted 2026-11-30 (row 3r) or a hand type the one-slot pass does not cross (row 3s)",
+    "screen_ratio": 1.0786
+   }
+  },
+  {
+   "class": "warrior",
+   "spec": "Fury two-hander",
+   "list": "True Pre-BiS",
+   "slot": 14,
+   "item": "647",
+   "name": "Destiny",
+   "gain": [
+    0.04061,
+    0.04228
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 34,
+   "date": "2026-12-01",
+   "why_missed": {
+    "cause": [
+     "behind by weights"
+    ],
+    "make_winner": "all-slots, mean weights",
+    "value_by_weights": 186.187,
+    "shown_value_by_weights": 216.948
+   }
+  },
+  {
+   "class": "warrior",
+   "spec": "Fury two-hander",
+   "list": "True Pre-BiS",
+   "slot": 11,
+   "item": "12548",
+   "name": "Magni's Will",
+   "gain": [
+    0.00726,
+    0.00658
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 7,
+   "date": "2026-12-01",
+   "why_missed": {
+    "cause": [
+     "behind by weights"
+    ],
+    "make_winner": "all-slots, mean weights",
+    "value_by_weights": 12.795,
+    "shown_value_by_weights": 20.348
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "list": "True Pre-BiS",
+   "slot": 15,
+   "item": "12590",
+   "name": "Felstriker",
+   "gain": [
+    0.00814,
+    0.00934
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 29,
+   "date": "2026-12-01",
+   "why_missed": {
+    "cause": [
+     "behind by weights"
+    ],
+    "make_winner": "all-slots, weights at the pick",
+    "value_by_weights": 45.885,
+    "shown_value_by_weights": 58.603
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "list": "True BiS",
+   "slot": 15,
+   "item": "12590",
+   "name": "Felstriker",
+   "gain": [
+    0.00814,
+    0.00934
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 31,
+   "date": "2026-12-01",
+   "why_missed": {
+    "cause": [
+     "carried-over set",
+     "behind by weights"
+    ],
+    "make_winner": "the prebis set (as made)",
+    "value_by_weights": 46.536,
+    "shown_value_by_weights": 59.047
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "list": "Easy Pre-BiS",
+   "slot": 16,
+   "item": "18323",
+   "name": "Satyr's Bow",
+   "gain": [
+    0.00291,
+    0.00266
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 1,
+   "date": "2026-12-01",
+   "why_missed": {
+    "cause": [
+     "carried-over set",
+     "behind by weights"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 6.577,
+    "shown_value_by_weights": 6.595
+   }
+  },
+  {
+   "class": "mage",
+   "spec": "Frost",
+   "list": "Easy Pre-BiS",
+   "slot": 11,
+   "item": "12545",
+   "name": "Eye of Orgrimmar",
+   "gain": [
+    0.00296,
+    0.003
+   ],
+   "source": "the one-slot pool pass (o2)",
+   "rank_by_weights": 1,
+   "date": "2026-12-01",
+   "why_missed": {
+    "cause": [
+     "carried-over set"
+    ],
+    "make_winner": "previous",
+    "value_by_weights": 15.556,
+    "shown_value_by_weights": 12.274
+   }
   }
  ]
 }

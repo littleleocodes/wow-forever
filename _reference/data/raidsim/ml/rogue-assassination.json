@@ -1730,7 +1730,7 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "commit": "03b1a2c1e",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
@@ -4821,7 +4821,7 @@
     "fights": 12000,
     "kept": "own"
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
    "miss_check": {
@@ -8012,7 +8012,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
    "miss_check": {
@@ -10884,7 +10884,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 4.1,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -12716,7 +12716,16 @@
      "dungeon_drop_easy"
     ]
    },
-   "marks": {},
+   "marks": {
+    "16": {
+     "type_conditioned": {
+      "types": [
+       "Elemental"
+      ],
+      "text": "its bonus against Elemental is not counted in these numbers"
+     }
+    }
+   },
    "faction_alternatives": [],
    "pvp_alternatives": [],
    "currency_cost": {
@@ -13282,12 +13291,6 @@
     ]
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "the prebis set (as made)",
-    "margin": 0.0028,
-    "same_items": false,
-    "close_call": false
-   },
    "guard": {
     "new_dps": 888.26,
     "previous_dps": 878.92,
@@ -13439,13 +13442,48 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 4.2,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
    "enchant_ties": {},
    "enchant_optional": [],
-   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's"
+   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's",
+   "feedback_race": {
+    "restored": true
+   },
+   "before_feedback": {
+    "chosen": "the one-slot pool pass (2026-11-27, (o2)): the True Pre-BiS set in slot all, ahead of the shown set on both seeds (+0.30% / +0.26%, 12000 fights)",
+    "chosen_source": "the one-slot pool pass (2026-11-27, (o2)): the True Pre-BiS set in slot all, ahead of the shown set on both seeds (+0.30% / +0.26%, 12000 fights)",
+    "names": [
+     "Darkmantle Cap",
+     "Mark of Fordring",
+     "Stormshroud Shoulders",
+     "Cape of the Black Baron",
+     "Darkmantle Tunic",
+     "Darkmantle Bracers",
+     "Stormshroud Gloves",
+     "Assassin's Waistguard",
+     "Stormshroud Pants",
+     "Darkmantle Footpads",
+     "Don Julio's Band",
+     "Cutthroat's Signet",
+     "Heart of Wyrmthalak",
+     "Darkmoon Card: Maelstrom",
+     "Felstriker",
+     "Distracting Dagger",
+     "Satyr's Bow"
+    ],
+    "ilvl": 61.2
+   },
+   "restored": {
+    "date": "2026-12-01",
+    "how": "restored to its state before pass (b) of 2026-12-01 (raidsim/gear-links.json as written at 11:50); (b) had adopted the main True Pre-BiS set, PvP items and all, through a whole-set candidate guarded by the main list's rules",
+    "checked": [
+     "every slot's item and enchant against the page rendered at 11:51: equal",
+     "enchants resolve per slot"
+    ]
+   }
   },
   "dungeon-alliance": {
    "list": "Easy Pre-BiS",
@@ -15143,7 +15181,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 2.9,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)"
@@ -16850,7 +16888,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 2.9,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -20058,7 +20096,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 4.8,
    "made_set_slots": [],
    "guard_version": "guard-2026-11-24b",
@@ -23344,7 +23382,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 4.6,
    "made_set_slots": [
     1,

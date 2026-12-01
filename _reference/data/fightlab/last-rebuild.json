@@ -5781,7 +5781,7 @@
   }
  },
  "last_run": {
-  "date": "2026-11-23T11:51:07",
+  "date": "2026-12-01T11:07:51",
   "classes": [
    "mage",
    "priest",
@@ -5802,18 +5802,18 @@
    "report": 2000,
    "sensitivity": 1000
   },
-  "seconds": 1141,
+  "seconds": 1146,
   "refresh": null,
   "regen_log": [
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\client_gap.py --write",
     "rc": 0,
-    "seconds": 4,
+    "seconds": 10,
     "tail": [
-     "live client 1.60.1.71037 (2026-11-20)",
+     "live client 1.60.1.71139 (2026-11-25)",
      "  spell numbers on 1.60.1.70938  << BEHIND",
      "  talent data on 1.60.1.70753  << BEHIND (the older of the two; talent_client_diff.py compares the trees)",
-     "simulator pin 57df2a7a5; upstream 57df2a7a5 (2026-11-23), 0 commits ahead of the pin",
+     "simulator pin 03b1a2c1e; upstream 1c89a5e54 (2026-12-01), 642 commits ahead of the pin  << BEHIND",
      "wrote _reference\\data\\client-gap.json"
     ],
     "stderr": []
@@ -5840,9 +5840,6 @@
     "rc": 0,
     "seconds": 3,
     "tail": [
-     "formatted F:\\wow-forever\\paladin\\research\\talents\\forever\\proposed-builds.json",
-     "formatted F:\\wow-forever\\shaman\\research\\talents\\forever\\proposed-builds.json",
-     "formatted F:\\wow-forever\\druid\\research\\talents\\forever\\proposed-builds.json",
      "mage: README section + leveling-frost note written",
      "priest: README section + leveling-shadow note written",
      "warlock: README section + leveling-affliction note written",
@@ -5850,6 +5847,9 @@
      "warrior: README section + leveling-arms note written",
      "rogue: README section + leveling-combat-swords note written",
      "paladin: README section + leveling-retribution note written",
+     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now f0e226a0f3a7a656: left out of the pages until it is raced again",
+     "formatted F:\\wow-forever\\shaman\\research\\talents\\forever\\proposed-builds.json",
+     "formatted F:\\wow-forever\\druid\\research\\talents\\forever\\proposed-builds.json",
      "shaman: README section + leveling-enhancement note written",
      "druid: README section + leveling-feral note written"
     ],
@@ -5857,30 +5857,29 @@
    },
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\render_raidsim_sections.py mage priest warlock hunter warrior rogue paladin shaman druid",
-    "rc": 0,
-    "seconds": 1,
-    "tail": [
-     "druid: raid sim section written (3 specs)",
-     "hunter: raid sim section written (5 specs)",
-     "mage: raid sim section written (5 specs)",
-     "paladin: raid sim section written (3 specs)",
-     "priest: raid sim section written (2 specs)",
-     "rogue: raid sim section written (4 specs)",
-     "shaman: raid sim section written (3 specs)",
-     "warlock: raid sim section written (7 specs)",
-     "warrior: raid sim section written (4 specs)",
-     "wrote _reference\\raidsim-summary.md"
-    ],
-    "stderr": []
+    "rc": 1,
+    "seconds": 0,
+    "tail": [],
+    "stderr": [
+     "    text = render(cls, reports, classic) if cls in classes else None",
+     "           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^",
+     "  File \"F:\\wow-forever\\_reference\\data\\render_raidsim_sections.py\", line 83, in render",
+     "    rows = sorted(r[\"results\"], key=lambda x: -(x[\"dps\"] or 0))",
+     "  File \"F:\\wow-forever\\_reference\\data\\render_raidsim_sections.py\", line 83, in <lambda>",
+     "    rows = sorted(r[\"results\"], key=lambda x: -(x[\"dps\"] or 0))",
+     "                                              ^^^^^^^^^^^^^^^^",
+     "TypeError: bad operand type for unary -: 'dict'"
+    ]
    },
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\render_heallab_sections.py mage priest warlock hunter warrior rogue paladin shaman druid",
     "rc": 0,
-    "seconds": 2,
+    "seconds": 1,
     "tail": [
      "druid: healer lab section written (1 specs)",
      "paladin: healer lab section written (1 specs)",
      "priest: healer lab section written (1 specs)",
+     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now f0e226a0f3a7a656: left out of the pages until it is raced again",
      "shaman: healer lab section written (1 specs)",
      "wrote _reference\\heallab-summary.md"
     ],
@@ -5889,7 +5888,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\render_leveling_guides.py mage priest warlock hunter warrior rogue paladin shaman druid",
     "rc": 0,
-    "seconds": 3,
+    "seconds": 2,
     "tail": [
      "mage: leveling/guide.md written (arcane-open-leveling)",
      "priest: leveling/guide.md written (shadow-open-leveling)",
@@ -5898,6 +5897,7 @@
      "warrior: leveling/guide.md written (arms-open-leveling)",
      "rogue: leveling/guide.md written (combat-open-leveling)",
      "paladin: leveling/guide.md written (prot-ret-open-leveling)",
+     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now f0e226a0f3a7a656: left out of the pages until it is raced again",
      "shaman: leveling/guide.md written (enhancement-open-leveling)",
      "druid: leveling/guide.md written (feral-combat-open-leveling)"
     ],
@@ -5932,6 +5932,7 @@
      "warrior: raid and leveling rotations, DPS ranking written",
      "rogue: raid and leveling rotations, DPS ranking written",
      "paladin: raid and leveling rotations, DPS ranking written",
+     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now f0e226a0f3a7a656: left out of the pages until it is raced again",
      "shaman: raid and leveling rotations, DPS ranking written",
      "druid: raid and leveling rotations, DPS ranking written"
     ],
@@ -5940,7 +5941,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\validate_builds.py",
     "rc": 0,
-    "seconds": 1,
+    "seconds": 0,
     "tail": [
      "  ok   opt-feral-cat-dps-parse (9/30/12)",
      "  ok   feral-combat-open-raid (9/32/10)",
@@ -5960,10 +5961,10 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\render_builds.py",
     "rc": 0,
-    "seconds": 7,
+    "seconds": 4,
     "tail": [
      "rogue/classic-baseline: 5 build pages + README.md",
-     "rogue: 30 Forever build pages in leveling/builds, raid/builds, pvp/builds + scenario READMEs",
+     "rogue: 31 Forever build pages in leveling/builds, raid/builds, pvp/builds + scenario READMEs",
      "priest/classic-baseline: 4 build pages + README.md",
      "priest: 22 Forever build pages in leveling/builds, raid/builds, pvp/builds + scenario READMEs",
      "shaman/classic-baseline: 5 build pages + README.md",
@@ -5973,7 +5974,7 @@
      "warlock/classic-baseline: 4 build pages + README.md",
      "warlock: 32 Forever build pages in leveling/builds, raid/builds, pvp/builds + scenario READMEs",
      "druid/classic-baseline: 7 build pages + README.md",
-     "druid: 27 Forever build pages in leveling/builds, raid/builds, pvp/builds + scenario READMEs"
+     "druid: 28 Forever build pages in leveling/builds, raid/builds, pvp/builds + scenario READMEs"
     ],
     "stderr": []
    },
@@ -6007,7 +6008,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\signature_audit.py mage priest warlock hunter warrior rogue paladin shaman druid --write --no-default",
     "rc": 0,
-    "seconds": 109,
+    "seconds": 99,
     "tail": [
      "  Feral Combat [page: feral-combat-open-leveling 11/29/11] feral-cat-dps (tuned): casts/kill at 60 {'Claw': 3.06, 'Ferocious Bite': 1.02}, core 97% (min 80%), 22.8 s/kill; rules: -; OK",
      "      shares at 60: {'Melee': 0.232, 'Claw': 0.211, 'Ferocious Bite': 0.206, 'Ravage': 0.164, 'Rake': 0.124, 'Rip': 0.033}",
@@ -6027,8 +6028,10 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\render_modes.py",
     "rc": 0,
-    "seconds": 12,
+    "seconds": 13,
     "tail": [
+     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now f0e226a0f3a7a656: left out of the pages until it is raced again",
+     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now f0e226a0f3a7a656: left out of the pages until it is raced again",
      "druid: README.md sections and 3 mode folders written",
      "hunter: README.md sections and 3 mode folders written",
      "mage: README.md sections and 3 mode folders written",
@@ -6045,8 +6048,9 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\render_tier_list.py",
     "rc": 0,
-    "seconds": 1,
+    "seconds": 2,
     "tail": [
+     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now f0e226a0f3a7a656: left out of the pages until it is raced again",
      "wrote tier-list.md: 31 damage specs, 5 healers, 3 tanks"
     ],
     "stderr": []
@@ -6054,7 +6058,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py mage --write",
     "rc": 0,
-    "seconds": 165,
+    "seconds": 162,
     "tail": [
      "| fire-leveling -> level-20 build (0/0/11) | +2.0% | +4.2% | +43.2% | +47.7% | +55.4% | +58.9% | +62.6% | +63.6% | +65.2% | +68.3% | +69.5% |",
      "| fire-leveling -> level-30 build (0/10/11) | +1.8% | +13.1% | +25.5% | +25.9% | +55.4% | +58.9% | +62.6% | +63.6% | +65.2% | +68.3% | +69.5% |",
@@ -6074,7 +6078,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py priest --write",
     "rc": 0,
-    "seconds": 75,
+    "seconds": 76,
     "tail": [
      "| shadow-dps -> level-20 build (11/0/0) | +0.6% | +2.8% | +29.5% | +36.0% | +36.7% | +34.8% | +36.4% | +36.9% | +38.9% | +52.3% | +53.3% |",
      "| shadow-dps -> level-30 build (17/0/4) | +0.6% | +2.8% | +29.0% | +36.1% | +38.6% | +37.2% | +37.8% | +39.4% | +40.0% | +41.5% | +53.5% |",
@@ -6134,7 +6138,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py warrior --write",
     "rc": 0,
-    "seconds": 97,
+    "seconds": 98,
     "tail": [
      "| fury-dw-raid -> level-20 build (0/11/0) | +0.6% | +4.1% | +8.9% | +13.6% | +19.7% | +22.2% | +34.2% | +35.6% | +36.4% | +37.2% | +38.3% |",
      "| fury-dw-raid -> level-30 build (0/21/0) | +0.6% | +4.1% | +8.9% | +13.9% | +19.7% | +22.2% | +34.2% | +35.6% | +36.4% | +37.2% | +38.3% |",
@@ -6154,7 +6158,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py rogue --write",
     "rc": 0,
-    "seconds": 113,
+    "seconds": 114,
     "tail": [
      "| combat-daggers-raid -> level-20 build (0/9/2) | +1.6% | +3.6% | +14.1% | +16.1% | +20.2% | +23.3% | +25.2% | +27.5% | +29.5% | +30.7% | +32.1% |",
      "| combat-daggers-raid -> level-30 build (0/19/2) | +1.6% | +3.6% | +14.1% | +15.9% | +21.4% | +23.6% | +25.8% | +27.6% | +29.5% | +30.7% | +32.3% |",
@@ -6174,7 +6178,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py paladin --write",
     "rc": 0,
-    "seconds": 72,
+    "seconds": 73,
     "tail": [
      "| ret-dps -> level-20 build (0/0/11) | +1.4% | +7.5% | +17.6% | +23.1% | +26.5% | +29.3% | +33.0% | +32.6% | +35.6% | +37.1% | +39.4% |",
      "| ret-dps -> level-30 build (0/0/21) | +1.4% | +7.5% | +17.6% | +23.1% | +26.5% | +29.3% | +33.0% | +32.6% | +35.6% | +37.1% | +39.4% |",
@@ -6214,7 +6218,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py druid --write",
     "rc": 0,
-    "seconds": 230,
+    "seconds": 238,
     "tail": [
      "| balance-dps -> level-20 build (11/0/0) | +1.4% | +11.5% | +21.0% | +26.3% | +34.7% | +44.5% | +51.1% | +55.8% | +56.2% | +57.5% | +58.7% |",
      "| balance-dps -> level-30 build (21/0/0) | +1.4% | +11.5% | +19.3% | +25.5% | +35.9% | +45.9% | +53.0% | +56.9% | +57.1% | +58.7% | +59.5% |",
@@ -6288,7 +6292,7 @@
     "rc": 0,
     "seconds": 0,
     "tail": [
-     "wrote _reference\\launch-checklist.md (325 per-build questions)"
+     "wrote _reference\\launch-checklist.md (327 per-build questions)"
     ],
     "stderr": []
    },
@@ -6313,7 +6317,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\render_report_index.py",
     "rc": 0,
-    "seconds": 4,
+    "seconds": 7,
     "tail": [
      "druid: leveling 3, raid 16, classic 10",
      "hunter: leveling 6, raid 16, classic 5",
@@ -6330,18 +6334,18 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\page_lint.py --write",
     "rc": 0,
-    "seconds": 1,
+    "seconds": 4,
     "tail": [
-     "## build",
+     "- warlock: Demonology Raid BiS: the gear table (gear-links.json of 2026-11-24) is not the set file warlock-demonology-bis.gear.json (Main hand, Off hand); run raidsim/gear_links.py --write",
+     "- warlock: Destruction Quests and dungeons: the gear table (gear-links.json of 2026-11-24) is not the set file warlock-destruction-dungeon.gear.json (Chest, Trinket, Trinket, Off hand); run raidsim/gear_links.py --write",
+     "- warlock: Destruction Pre-BiS: the gear table (gear-links.json of 2026-11-24) is not the set file warlock-destruction-prebis.gear.json (Neck, Finger, Finger, Trinket, Trinket, Main hand, Off hand); run raidsim/gear_links.py --write",
+     "- warlock: Destruction Raid BiS: the gear table (gear-links.json of 2026-11-24) is not the set file warlock-destruction-bis.gear.json (Neck, Legs, Finger, Trinket, Trinket, Main hand, Off hand); run raidsim/gear_links.py --write",
+     "- and 9 more",
      "",
-     "- shaman: shaman/raid/elemental.md: the guide names Anticipation, Earth's Grasp, Mental Quickness, Reverberation, Toughness, which the page's build does not take",
-     "- shaman: shaman/raid/elemental.md: the guide says the build lacks Lightning Mastery, which the page's build takes",
-     "- shaman: shaman/raid/elemental.md: the guide gives Elemental Fury (4 said, 5 taken)",
+     "## tagline",
      "",
-     "## tiers",
-     "",
-     "- rogue: rogue/raid/combat.md: Raid BiS 794 is below the standard set's 798, a set Raid BiS allows",
-     "- rogue: rogue/raid/subtlety.md: Raid BiS 821 is below the standard set's 826, a set Raid BiS allows",
+     "- hunter: hunter/raid/beast-survival.md: the opening lines quote 864 DPS for the page's build; the page's full-raid number is 999",
+     "- priest: priest/raid/smite.md: the opening lines quote 655.4 DPS for the page's build; the page's full-raid number is 671",
      "",
      ""
     ],

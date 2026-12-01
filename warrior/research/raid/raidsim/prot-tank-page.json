@@ -1,0 +1,408 @@
+{
+ "class": "warrior",
+ "entry": "prot-tank",
+ "date": "2026-12-01",
+ "setting": "each build in its spec's prebis list's main set",
+ "target": "Beast",
+ "duration_variation": 15,
+ "tank": true,
+ "reference": {
+  "new": {
+   "build": "prot-raid-tank",
+   "threat": 1745.1432075029802,
+   "dtps": 242.99765138911238,
+   "fights": 20000,
+   "seed": 77,
+   "gear": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+   "gear_sha": "3e1920bfe002f01f",
+   "target": "Beast"
+  },
+  "old": {
+   "build": "prot-raid-tank",
+   "threat": 1745.1432075029802,
+   "dtps": 242.99765138911238,
+   "fights": 20000,
+   "seed": 77,
+   "gear": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+   "gear_sha": "26f45aa9574ebbcb",
+   "target": "Beast",
+   "simulator": "wowsims/forever 03b1a2c1e",
+   "date": "2026-11-30",
+   "note": "(d2): the reference build in the class's True Pre-BiS tank list set, measured in the page run's config (page_setting.py); the old reference under old_reference translates older values"
+  }
+ },
+ "sim": {
+  "repo": "~/.wow-forever-tools/wowsims-forever",
+  "commit": "03b1a2c1e",
+  "racials": "off",
+  "pet_normalize": true,
+  "patch_hash": "f0e226a0f3a7a656",
+  "simulator": "wowsims/forever",
+  "client": "1.60.1.71037",
+  "iterations": 10000,
+  "seeds": [
+   1,
+   2
+  ]
+ },
+ "results": [
+  {
+   "label": "prot-raid-tank",
+   "ours": true,
+   "spec": "Protection",
+   "dps": {
+    "page": 511.46,
+    "seed1": 511.58895809399456,
+    "seed2": 511.33844554906364
+   },
+   "raid_spell_casts": {
+    "23925": 27.4175,
+    "2687": 3.2008,
+    "11567": 54.8068,
+    "11597": 44.8887,
+    "871": 1.0,
+    "11601": 32.2621,
+    "2565": 35.9019,
+    "11374": 10.9247,
+    "11574": 9.6398
+   },
+   "raid_casts": {
+    "Auto Attack": 12.2348,
+    "OtherActionRageGain": 139.2324,
+    "Shield Slam": 27.4175,
+    "Bloodrage": 3.2008,
+    "Heroic Strike": 54.8068,
+    "item 272437": 1.0,
+    "Mighty Rage Potion": 2.0,
+    "Sunder Armor": 44.8887,
+    "Shield Wall": 1.0,
+    "Revenge": 32.2621,
+    "Shield Block": 35.9019,
+    "Gift of Arthas": 10.9247,
+    "Rend": 9.6398
+   },
+   "raid_shares": {
+    "Heroic Strike": 0.2872,
+    "Shield Slam": 0.2514,
+    "Revenge": 0.232,
+    "Windfury Totem": 0.1284,
+    "Auto Attack": 0.0439,
+    "Rend": 0.0408,
+    "Retribution Aura": 0.0081,
+    "Thorns": 0.0073,
+    "spell 1291099": 0.0009
+   },
+   "raid_fp": "abcc5ffb2a952cae",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+    "sha": "3e1920bfe002f01f",
+    "content_sha": "c61170b1541da353",
+    "tier": "prebis"
+   },
+   "value": {
+    "page": 1.00049,
+    "seed1": {
+     "threat": 1745.7029492870472,
+     "dtps": 242.76722979940013,
+     "value": 1.0006349443959954,
+     "value_old_ref": 1.0006349443959954
+    },
+    "seed2": {
+     "threat": 1744.507467216165,
+     "dtps": 242.73840152605115,
+     "value": 1.0003518652221566,
+     "value_old_ref": 1.0003518652221566
+    }
+   },
+   "value_old_ref": 1.00049
+  },
+  {
+   "label": "opt-prot-tank-raid-tank",
+   "ours": true,
+   "spec": "Protection",
+   "dps": {
+    "page": 512.56,
+    "seed1": 512.6746275563523,
+    "seed2": 512.4366054767336
+   },
+   "raid_spell_casts": {
+    "11601": 32.5969,
+    "2565": 35.4809,
+    "23925": 27.1489,
+    "11567": 56.5174,
+    "11574": 9.6729,
+    "2687": 3.1952,
+    "871": 1.0,
+    "11597": 44.3117,
+    "11374": 10.9243
+   },
+   "raid_casts": {
+    "Mighty Rage Potion": 2.0,
+    "Revenge": 32.5969,
+    "Shield Block": 35.4809,
+    "Shield Slam": 27.1489,
+    "Heroic Strike": 56.5174,
+    "Rend": 9.6729,
+    "Auto Attack": 10.5339,
+    "Bloodrage": 3.1952,
+    "OtherActionRageGain": 103.3584,
+    "Shield Wall": 1.0,
+    "Sunder Armor": 44.3117,
+    "item 272437": 1.0,
+    "Gift of Arthas": 10.9243
+   },
+   "raid_shares": {
+    "Heroic Strike": 0.2955,
+    "Shield Slam": 0.2482,
+    "Revenge": 0.2339,
+    "Windfury Totem": 0.1276,
+    "Rend": 0.0408,
+    "Auto Attack": 0.0377,
+    "Retribution Aura": 0.0081,
+    "Thorns": 0.0073,
+    "spell 1291099": 0.0009
+   },
+   "raid_fp": "6a13eb3922854931",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+    "sha": "3e1920bfe002f01f",
+    "content_sha": "c61170b1541da353",
+    "tier": "prebis"
+   },
+   "value": {
+    "page": 1.00013,
+    "seed1": {
+     "threat": 1748.808823266917,
+     "dtps": 243.71150878026563,
+     "value": 0.9995856793879276,
+     "value_old_ref": 0.9995856793879276
+    },
+    "seed2": {
+     "threat": 1747.7085965034635,
+     "dtps": 243.0275446502374,
+     "value": 1.000673506364985,
+     "value_old_ref": 1.000673506364985
+    }
+   },
+   "value_old_ref": 1.00013
+  },
+  {
+   "label": "protection-ml-tank",
+   "ours": true,
+   "spec": "Protection",
+   "dps": {
+    "page": 547.87,
+    "seed1": 548.1010255783132,
+    "seed2": 547.6473593564831
+   },
+   "raid_spell_casts": {
+    "2687": 3.1962,
+    "11567": 55.4015,
+    "871": 1.0,
+    "11574": 9.6445,
+    "11601": 32.5748,
+    "2565": 35.475,
+    "412609": 39.0516,
+    "11374": 10.9338,
+    "11597": 44.3667,
+    "23925": 27.1202
+   },
+   "raid_casts": {
+    "Mighty Rage Potion": 2.0,
+    "Bloodrage": 3.1962,
+    "Heroic Strike": 55.4015,
+    "Auto Attack": 11.644,
+    "item 272437": 1.0,
+    "Shield Wall": 1.0,
+    "Rend": 9.6445,
+    "Revenge": 32.5748,
+    "Shield Block": 35.475,
+    "Deep Wound": 39.0516,
+    "Gift of Arthas": 10.9338,
+    "Sunder Armor": 44.3667,
+    "Shield Slam": 27.1202,
+    "OtherActionRageGain": 104.6756
+   },
+   "raid_shares": {
+    "Heroic Strike": 0.2793,
+    "Shield Slam": 0.2391,
+    "Revenge": 0.2258,
+    "Windfury Totem": 0.1179,
+    "Rend": 0.0512,
+    "Auto Attack": 0.0382,
+    "Deep Wound": 0.0334,
+    "Retribution Aura": 0.0075,
+    "Thorns": 0.0068,
+    "spell 1291099": 0.0009
+   },
+   "raid_fp": "12f41bc3b2f50523",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+    "sha": "3e1920bfe002f01f",
+    "content_sha": "c61170b1541da353",
+    "tier": "prebis"
+   },
+   "value": {
+    "page": 1.02465,
+    "seed1": {
+     "threat": 1833.2025117162739,
+     "dtps": 243.35988324543337,
+     "value": 1.0244855909493558,
+     "value_old_ref": 1.0244855909493558
+    },
+    "seed2": {
+     "threat": 1831.7395721475282,
+     "dtps": 242.99856595473923,
+     "value": 1.0248087939530626,
+     "value_old_ref": 1.0248087939530626
+    }
+   },
+   "value_old_ref": 1.02465
+  },
+  {
+   "label": "sim preset: Offensive",
+   "ours": false,
+   "spec": "Protection",
+   "dps": {
+    "page": 544.78,
+    "seed1": 544.6872239537522,
+    "seed2": 544.8694054479112
+   },
+   "raid_spell_casts": {
+    "11567": 59.1775,
+    "871": 1.0,
+    "11597": 44.5239,
+    "2565": 35.5227,
+    "12975": 1.4895,
+    "11574": 9.6543,
+    "23925": 27.3747,
+    "11374": 12.231,
+    "2687": 3.1505,
+    "11601": 32.5241
+   },
+   "raid_casts": {
+    "Mighty Rage Potion": 2.0,
+    "Heroic Strike": 59.1775,
+    "Shield Wall": 1.0,
+    "Sunder Armor": 44.5239,
+    "Shield Block": 35.5227,
+    "Last Stand": 1.4895,
+    "Rend": 9.6543,
+    "Shield Slam": 27.3747,
+    "Gift of Arthas": 12.231,
+    "Auto Attack": 6.6449,
+    "OtherActionRageGain": 145.5456,
+    "Bloodrage": 3.1505,
+    "Revenge": 32.5241,
+    "item 272437": 1.0
+   },
+   "raid_shares": {
+    "Heroic Strike": 0.3095,
+    "Shield Slam": 0.2499,
+    "Revenge": 0.2331,
+    "Windfury Totem": 0.1264,
+    "Rend": 0.0405,
+    "Auto Attack": 0.0232,
+    "Retribution Aura": 0.0087,
+    "Thorns": 0.0078,
+    "spell 1291099": 0.0009
+   },
+   "raid_fp": "ed1ef235f437bc28",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+    "sha": "3e1920bfe002f01f",
+    "content_sha": "c61170b1541da353",
+    "tier": "prebis"
+   },
+   "value": {
+    "page": 0.96319,
+    "seed1": {
+     "threat": 1841.877836527845,
+     "dtps": 279.02929244769507,
+     "value": 0.963149329625363,
+     "value_old_ref": 0.963149329625363
+    },
+    "seed2": {
+     "threat": 1841.7865877148222,
+     "dtps": 278.9642285749864,
+     "value": 0.9632247438704865,
+     "value_old_ref": 0.9632247438704865
+    }
+   },
+   "value_old_ref": 0.96319
+  },
+  {
+   "label": "sim preset: Balanced",
+   "ours": false,
+   "spec": "Protection",
+   "dps": {
+    "page": 532.24,
+    "seed1": 532.1930690681492,
+    "seed2": 532.2826639265384
+   },
+   "raid_spell_casts": {
+    "11601": 32.5451,
+    "12975": 1.4895,
+    "871": 1.0,
+    "2565": 35.3984,
+    "23925": 26.8176,
+    "2687": 3.2075,
+    "11574": 9.649,
+    "11597": 43.7828,
+    "11567": 48.9785,
+    "11374": 10.945
+   },
+   "raid_casts": {
+    "Revenge": 32.5451,
+    "Last Stand": 1.4895,
+    "Shield Wall": 1.0,
+    "Shield Block": 35.3984,
+    "Auto Attack": 18.0657,
+    "Shield Slam": 26.8176,
+    "Bloodrage": 3.2075,
+    "Rend": 9.649,
+    "OtherActionRageGain": 153.5386,
+    "item 272437": 1.0,
+    "Mighty Rage Potion": 2.0,
+    "Sunder Armor": 43.7828,
+    "Heroic Strike": 48.9785,
+    "Gift of Arthas": 10.945
+   },
+   "raid_shares": {
+    "Heroic Strike": 0.2613,
+    "Shield Slam": 0.2494,
+    "Revenge": 0.2378,
+    "Windfury Totem": 0.1292,
+    "Auto Attack": 0.0654,
+    "Rend": 0.0413,
+    "Retribution Aura": 0.0078,
+    "Thorns": 0.007,
+    "spell 1291099": 0.0009
+   },
+   "raid_fp": "ff544a7165fda85a",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+    "sha": "3e1920bfe002f01f",
+    "content_sha": "c61170b1541da353",
+    "tier": "prebis"
+   },
+   "value": {
+    "page": 1.01493,
+    "seed1": {
+     "threat": 1797.6116914199695,
+     "dtps": 243.0546118203226,
+     "value": 1.0149155396522829,
+     "value_old_ref": 1.0149155396522829
+    },
+    "seed2": {
+     "threat": 1797.4288647996657,
+     "dtps": 243.01284934272232,
+     "value": 1.0149490644431833,
+     "value_old_ref": 1.0149490644431833
+    }
+   },
+   "value_old_ref": 1.01493
+  }
+ ],
+ "left_out": []
+}

@@ -2,10 +2,10 @@
  "class": "warlock",
  "spec": "demonology-raid",
  "game": "forever",
- "date": "2026-11-23",
+ "date": "2026-11-24",
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "57df2a7a5",
+  "commit": "03b1a2c1e",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "125d59c4f975f5df",
@@ -96,36 +96,36 @@
     "max60": 917.8625077512078
    },
    "raid_spell_casts": {
-    "11668": 10.028,
     "11672": 9.262333333333334,
     "11689": 10.306666666666667,
     "11661": 40.156,
-    "1311680": 1.1633333333333333,
-    "11713": 3.1286666666666667,
-    "17923": 20.240333333333332,
-    "603": 2.0,
     "17926": 0.41133333333333333,
+    "603": 2.0,
+    "17923": 20.240333333333332,
+    "1311680": 1.1633333333333333,
+    "11668": 10.028,
+    "11713": 3.1286666666666667,
     "11780": 15.0
    },
    "raid_casts": {
-    "Immolate": 10.028,
-    "item 272438": 1.0,
+    "Demonic Rune": 2.0,
+    "OtherActionManaGain": 50.88733333333333,
     "Corruption": 9.262333333333334,
     "Life Tap": 10.306666666666667,
-    "Talisman of Ephemeral Power": 1.855,
-    "Major Mana Potion": 2.0,
     "Shadow Bolt": 40.156,
-    "Curse of the Elements": 1.1633333333333333,
-    "Demonic Rune": 2.0,
-    "Bane of Agony": 3.1286666666666667,
-    "OtherActionManaGain": 50.88733333333333,
-    "Searing Pain": 20.240333333333332,
-    "Bane of Doom": 2.0,
     "Death Coil": 0.41133333333333333,
-    "Pet: OtherActionManaGain": 28.65,
-    "Pet: Lash of Pain": 15.0,
+    "item 272438": 1.0,
+    "Bane of Doom": 2.0,
+    "Searing Pain": 20.240333333333332,
+    "Talisman of Ephemeral Power": 1.855,
+    "Curse of the Elements": 1.1633333333333333,
+    "Major Mana Potion": 2.0,
+    "Immolate": 10.028,
+    "Bane of Agony": 3.1286666666666667,
     "Pet: OtherActionMove": 1.0,
-    "Pet: Auto Attack": 90.0
+    "Pet: Auto Attack": 90.0,
+    "Pet: OtherActionManaGain": 28.65,
+    "Pet: Lash of Pain": 15.0
    },
    "raid_shares": {
     "Shadow Bolt": 0.4105,
@@ -140,7 +140,7 @@
     "Demonic Rune": 0.0119,
     "Death Coil": 0.0008
    },
-   "raid_fp": "d4f6382388b302fa"
+   "raid_fp": "cd41f26685b77c52"
   },
   {
    "label": "demonology-ml-raid",
@@ -163,36 +163,36 @@
     "max60": 927.8842853289532
    },
    "raid_spell_casts": {
-    "603": 2.0,
     "11672": 9.173666666666668,
-    "11689": 10.981666666666667,
-    "11713": 3.046,
-    "11668": 9.905333333333333,
-    "11661": 39.989,
     "17923": 20.152,
-    "1311680": 1.1593333333333333,
+    "11713": 3.046,
+    "11661": 39.989,
     "17926": 0.344,
+    "1311680": 1.1593333333333333,
+    "603": 2.0,
+    "11689": 10.981666666666667,
+    "11668": 9.905333333333333,
     "11780": 15.0
    },
    "raid_casts": {
-    "Bane of Doom": 2.0,
-    "item 272438": 1.0,
-    "Corruption": 9.173666666666668,
-    "OtherActionManaGain": 51.69166666666667,
     "Demonic Rune": 2.0,
-    "Life Tap": 10.981666666666667,
-    "Talisman of Ephemeral Power": 1.8643333333333334,
-    "Major Mana Potion": 2.0,
-    "Bane of Agony": 3.046,
-    "Immolate": 9.905333333333333,
-    "Shadow Bolt": 39.989,
+    "Corruption": 9.173666666666668,
     "Searing Pain": 20.152,
-    "Curse of the Elements": 1.1593333333333333,
+    "Major Mana Potion": 2.0,
+    "OtherActionManaGain": 51.69166666666667,
+    "Talisman of Ephemeral Power": 1.8643333333333334,
+    "Bane of Agony": 3.046,
+    "Shadow Bolt": 39.989,
     "Death Coil": 0.344,
-    "Pet: OtherActionMove": 1.0,
-    "Pet: Auto Attack": 90.0,
+    "Curse of the Elements": 1.1593333333333333,
+    "Bane of Doom": 2.0,
+    "Life Tap": 10.981666666666667,
+    "item 272438": 1.0,
+    "Immolate": 9.905333333333333,
     "Pet: OtherActionManaGain": 28.893,
-    "Pet: Lash of Pain": 15.0
+    "Pet: Lash of Pain": 15.0,
+    "Pet: OtherActionMove": 1.0,
+    "Pet: Auto Attack": 90.0
    },
    "raid_shares": {
     "Shadow Bolt": 0.4099,
@@ -207,7 +207,7 @@
     "Demonic Rune": 0.0118,
     "Death Coil": 0.0006
    },
-   "raid_fp": "330a3a18c6755296"
+   "raid_fp": "7560526e9c6bf07d"
   },
   {
    "label": "sim preset: Demo (Fire Brand)",
@@ -230,36 +230,36 @@
     "max60": 895.6259672256093
    },
    "raid_spell_casts": {
-    "603": 2.0,
-    "11689": 10.981666666666667,
-    "11668": 9.905333333333333,
-    "11713": 3.046,
     "17923": 20.152,
-    "11661": 39.989,
-    "1311680": 1.1593333333333333,
+    "11689": 10.981666666666667,
+    "11713": 3.046,
+    "11668": 9.905333333333333,
+    "603": 2.0,
     "17926": 0.344,
+    "1311680": 1.1593333333333333,
     "11672": 9.173666666666668,
+    "11661": 39.989,
     "11780": 15.0
    },
    "raid_casts": {
-    "item 272438": 1.0,
-    "Talisman of Ephemeral Power": 1.8643333333333334,
-    "Bane of Doom": 2.0,
-    "Life Tap": 10.981666666666667,
-    "Immolate": 9.905333333333333,
     "Major Mana Potion": 2.0,
-    "Bane of Agony": 3.046,
     "Searing Pain": 20.152,
-    "OtherActionManaGain": 51.69166666666667,
-    "Shadow Bolt": 39.989,
+    "item 272438": 1.0,
+    "Life Tap": 10.981666666666667,
     "Demonic Rune": 2.0,
-    "Curse of the Elements": 1.1593333333333333,
+    "Bane of Agony": 3.046,
+    "Immolate": 9.905333333333333,
+    "Bane of Doom": 2.0,
+    "Talisman of Ephemeral Power": 1.8643333333333334,
     "Death Coil": 0.344,
+    "OtherActionManaGain": 51.69166666666667,
+    "Curse of the Elements": 1.1593333333333333,
     "Corruption": 9.173666666666668,
-    "Pet: OtherActionManaGain": 28.999333333333333,
-    "Pet: Lash of Pain": 15.0,
+    "Shadow Bolt": 39.989,
     "Pet: OtherActionMove": 1.0,
-    "Pet: Auto Attack": 90.0
+    "Pet: Auto Attack": 90.0,
+    "Pet: OtherActionManaGain": 28.999333333333333,
+    "Pet: Lash of Pain": 15.0
    },
    "raid_shares": {
     "Shadow Bolt": 0.3999,
@@ -274,7 +274,7 @@
     "Demonic Rune": 0.0122,
     "Death Coil": 0.0006
    },
-   "raid_fp": "a5fa08f5f2d63047"
+   "raid_fp": "997986b17b6f200d"
   },
   {
    "label": "sim preset: Demo (Shadow Brand)",
@@ -297,36 +297,36 @@
     "max60": 927.8842853289532
    },
    "raid_spell_casts": {
-    "1311680": 1.1593333333333333,
-    "11713": 3.046,
-    "11661": 39.989,
-    "11668": 9.905333333333333,
-    "603": 2.0,
+    "11672": 9.173666666666668,
     "17923": 20.152,
+    "1311680": 1.1593333333333333,
+    "603": 2.0,
     "17926": 0.344,
     "11689": 10.981666666666667,
-    "11672": 9.173666666666668,
+    "11661": 39.989,
+    "11713": 3.046,
+    "11668": 9.905333333333333,
     "11780": 15.0
    },
    "raid_casts": {
+    "Demonic Rune": 2.0,
+    "Corruption": 9.173666666666668,
+    "Searing Pain": 20.152,
     "Curse of the Elements": 1.1593333333333333,
-    "Bane of Agony": 3.046,
-    "Major Mana Potion": 2.0,
-    "Shadow Bolt": 39.989,
-    "Immolate": 9.905333333333333,
     "Talisman of Ephemeral Power": 1.8643333333333334,
     "Bane of Doom": 2.0,
-    "Searing Pain": 20.152,
     "Death Coil": 0.344,
-    "Life Tap": 10.981666666666667,
-    "OtherActionManaGain": 51.69166666666667,
-    "Corruption": 9.173666666666668,
     "item 272438": 1.0,
-    "Demonic Rune": 2.0,
-    "Pet: Auto Attack": 90.0,
-    "Pet: OtherActionManaGain": 28.999333333333333,
+    "OtherActionManaGain": 51.69166666666667,
+    "Life Tap": 10.981666666666667,
+    "Shadow Bolt": 39.989,
+    "Bane of Agony": 3.046,
+    "Immolate": 9.905333333333333,
+    "Major Mana Potion": 2.0,
     "Pet: Lash of Pain": 15.0,
-    "Pet: OtherActionMove": 1.0
+    "Pet: OtherActionMove": 1.0,
+    "Pet: Auto Attack": 90.0,
+    "Pet: OtherActionManaGain": 28.999333333333333
    },
    "raid_shares": {
     "Shadow Bolt": 0.4099,
@@ -341,7 +341,7 @@
     "Demonic Rune": 0.0118,
     "Death Coil": 0.0006
    },
-   "raid_fp": "cb12bda528ced61a"
+   "raid_fp": "9458f06bc30eb230"
   }
  ]
 }

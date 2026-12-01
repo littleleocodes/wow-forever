@@ -22,6 +22,7 @@ import argparse
 import datetime
 import hashlib
 import json
+import os
 import pathlib
 import re
 import sys
@@ -123,6 +124,117 @@ def render(cls, spec, mode, label, fingerprint, title="Why this rotation"):
     return o
 
 
+def own_numbers():
+    """(2026-11-24, the audit session's page read item 1: ten guides quoted DPS numbers the pages' own tables had moved away from) a
+    "<N> DPS" in a raid guide that names the page's own full-raid number (within 5% of the page pick's number, and no other build of the
+    class within 0.5% of it) and is more than 0.5% off that number. The page picks as the pages show them (page_stat_weights.py --list,
+    its own process), the numbers from render_modes.raid_numbers."""
+    import subprocess
+    sys.path[:0] = [str(HERE), str(HERE / "raidsim"), str(HERE / "scorer")]
+    import spec_modes as SM
+    import render_modes as RM
+    r = subprocess.run([sys.executable, str(HERE / "raidsim" / "page_stat_weights.py"), "--list", *SM.CLASSES], capture_output=True,
+                       text=True, cwd=str(HERE.parents[1]))
+    if r.returncode:
+        return [f"the page picks could not be read for the number check: {r.stderr[-300:]}"]
+    picks = {(c, s): b["id"] for c, rows in json.loads(r.stdout).items() for s, b, e in rows}
+    out = []
+    for cls in SM.CLASSES:
+        rn = RM.raid_numbers(cls)
+        nums = {k: v.get("group") for k, v in rn.items() if v.get("group")}
+        every = [v for x in rn.values() for v in (x.get("group"), x.get("dps")) if v]   # full raid and training dummy
+        for spec, modes in (load(cls).get("guides") or {}).items():
+            g, pick = (modes or {}).get("raid"), picks.get((cls, spec))
+            own = nums.get(pick) if pick else None
+            if not g or not own:
+                continue
+            text = json.dumps(g, ensure_ascii=False)
+            for m in re.finditer(r"\b(\d{3,4}(?:\.\d+)?) DPS\b", text):
+                n = float(m.group(1))
+                if not any(abs(n / v - 1) <= 0.005 for v in every):   # no current build of the class reads this
+                    out.append(f"{cls} {spec} raid: \"{m.group(0)}\" is no current number of a {cls} build (full raid or training "
+                               f"dummy, within 0.5%); the page's own is {own:.1f}")
+                    continue
+                if abs(n / own - 1) > 0.05 or abs(n / own - 1) <= 0.005:
+                    continue
+                if any(abs(n / v - 1) < abs(n / own - 1) for k, v in nums.items() if k != pick):   # closer to another build's
+                    continue
+                out.append(f"{cls} {spec} raid: \"{m.group(0)}\" reads as the page's own number, which is {own:.1f} ({n / own - 1:+.1%})")
+    # (2026-12-01, the audit session's ruling on (e) b) a guide's "<N> DPS in a full raid" is the page's own number: it must equal the pick
+    # table's (deep-runs/m1125/pick-table-1201.json, or WOW_FOREVER_PICK_TABLE) within the guide's own rounding
+    pt = pathlib.Path(os.environ.get("WOW_FOREVER_PICK_TABLE") or (HERE / "deep-runs" / "m1125" / "pick-table-1201.json"))
+    table = (json.loads(pt.read_text(encoding="utf-8")).get("table") or {}) if pt.exists() else {}
+    for cls in SM.CLASSES:
+        for spec, modes in (load(cls).get("guides") or {}).items():
+            g = (modes or {}).get("raid")
+            own = ((table.get(f"{cls}|{spec}") or {}).get("pick") or {}).get("number")
+            if not g or not own:
+                continue
+            for m in re.finditer(r"\b(\d{3,4}(?:\.(\d+))?) DPS in a full raid\b", json.dumps(g, ensure_ascii=False)):
+                n, dec = float(m.group(1)), len(m.group(2) or "")
+                if round(own, dec) != n:
+                    out.append(f"{cls} {spec} raid: \"{m.group(0)}\" is not the pick table's number for the page, {round(own, dec)}")
+    out += pick_checks(table)
+    return out
+
+
+OTHER_BUILD = re.compile(r"\b(earlier pick|other build|another build|against \d)", re.I)   # a sentence comparing with another build
+LACKS = re.compile(r"\b(lacks?|without|no|not|nor|neither|instead of|in place of|skip|drops?|doesn't|does not|none of)\b", re.I)
+
+
+def pick_checks(table):
+    """(2026-12-01, the audit session's ruling on (e) b) against the pick table: (a) a raid guide's stamped rotations include the entry of
+    the page's pick (a pick that moved to another entry left the Beast-Survival guide written for the old one); (b) every bold talent a
+    raid guide names is in the page's pick, unless its sentence says the build lacks it."""
+    sys.path[:0] = [str(HERE)]
+    import spec_modes as SM
+    import paths
+    out = []
+    for cls in SM.CLASSES:
+        tal = {t["name"] for tr in json.load(open(HERE / "forever-talents" / f"{cls}.json", encoding="utf-8")).get("trees", [])
+               for t in tr.get("talents", [])}
+        builds = {b["id"]: b for b in json.load(open(paths.builds_json("forever", cls), encoding="utf-8"))["builds"]}
+        for spec, modes in (load(cls).get("guides") or {}).items():
+            g = (modes or {}).get("raid")
+            pk = ((table.get(f"{cls}|{spec}") or {}).get("pick") or {})
+            if not g or not pk.get("build") or pk["build"] not in builds:
+                continue
+            if pk.get("entry") and pk["entry"] not in (g.get("rotations") or {}):
+                out.append(f"{cls} {spec} raid: the guide's rotations ({', '.join(g.get('rotations') or {}) or 'none'}) do not include the "
+                           f"pick's entry {pk['entry']} ({pk['build']}): written for another pick?")
+            # (2026-12-01, the audit session) the pet a hunter raid guide names is the entry's petType; a warlock guide's own demon ("your
+            # <demon>", "the <demon>'s") is the entry's summon
+            opts = json.dumps(((json.load(open(HERE / "raidsim" / "specs.json", encoding="utf-8")).get(cls) or {}).get(pk["entry"]) or {}))
+            txt = json.dumps(g, ensure_ascii=False)
+            if cls == "hunter":
+                m = re.search(r'"petType": "([^"]+)"', opts)
+                ptype = (m.group(1) if m else "").lower()
+                for w in sorted({x.lower() for x in re.findall(r"\b(cat|raptor|wolf|boar|bat|owl|wind serpent|carrion bird|gorilla|"
+                                                                r"scorpid|turtle|hyena|crab|crocolisk|spider|tallstrider|bear)(?:'s|s)?\b"
+                                                                r"(?! Strike)", txt, re.I)
+                                 if not re.search(r"(Lone|Aspect of the) " + x, txt)}):
+                    if w != ptype and not (ptype == "petnone" and w in ("cat", "raptor")):
+                        out.append(f"{cls} {spec} raid: names a {w} as the pet; the entry {pk['entry']} simulates petType {m.group(1) if m else '?'}")
+            if cls == "warlock":
+                m = re.search(r'"summon": "([^"]+)"', opts)
+                found = re.findall(r"\byour (Imp|Voidwalker|Succubus|Felhunter|Felguard)\b|\bthe (Imp|Voidwalker|Succubus|Felhunter|Felguard)'s",
+                                   txt)
+                for d in sorted({a or b for a, b in found}):
+                    if m and d != m.group(1):
+                        out.append(f"{cls} {spec} raid: names your {d}; the entry {pk['entry']} summons the {m.group(1)}")
+            have = {n for t in builds[pk["build"]]["allocation"].values() for n, k in t if k}
+            for key, val in g.items():
+                for s in (val if isinstance(val, list) else [val] if isinstance(val, str) else []):
+                    if not isinstance(s, str):
+                        continue
+                    for sent in re.split(r"(?<=[.!?])\s+", s):
+                        for t in re.findall(r"\*\*([^*]+)\*\*", sent):
+                            if t in tal and t not in have and not LACKS.search(sent) and not OTHER_BUILD.search(sent):
+                                out.append(f"{cls} {spec} raid {key}: names the talent **{t}**, which the pick {pk['build']} does not take: "
+                                           f"\"{sent[:140]}\"")
+    return out
+
+
 def check(write=False):
     """Validate the guides; list the page specs without one and the guides whose rotation changed (needs the pages' own view)."""
     sys.path[:0] = [str(HERE), str(HERE / "scorer")]
@@ -142,6 +254,7 @@ def check(write=False):
                 if not g.get("why"):
                     problems.append(f"{cls} {spec} {mode}: no 'why' bullets")
                 rows.append((cls, spec, mode, g.get("written"), sorted((g.get("rotations") or {}).items())))
+    problems += own_numbers()
     stale = stale_guides(rows)
     vetoed = vetoed_steps()
     out = ["# Rotation guide check (generated)", "", f"> Generated by `_reference/data/guides.py --check` on {TODAY}. Do not hand-edit.", ""]

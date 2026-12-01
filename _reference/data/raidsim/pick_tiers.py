@@ -90,7 +90,10 @@ def main():
     # delegator, the same day): a new pre-BiS and BiS beside an Easy set made under other rules would mix two rule sets in one record.
     # Without --make the sets are raced as they stand, the Easy one included.
     dg = prev_gear.get("dungeon") or {}
-    variant = MP.GT.G.WEAPON_FAMILY   # (2026-11-30) make_lists --variant: one True Pre-BiS set, no Easy list of its own
+    # (2026-11-30) make_lists --variant: one True Pre-BiS set, no Easy list of its own. (2026-12-01) A family marked "main" is a spec's own
+    # lists made under a weapon family (Combat's swords lane, the audit session's ruling): every tier, and no variant record
+    fam = MP.GT.G.WEAPON_FAMILY
+    variant = fam if (fam and not fam.get("main")) else None
     if variant:
         if not a.make or set(a.tiers.split(",")) != {"prebis"}:
             raise SystemExit("pick_tiers: a weapon variant makes its True Pre-BiS set only (--make --tiers prebis)")

@@ -1,0 +1,251 @@
+{
+ "class": "mage",
+ "entry": "arcane-dps",
+ "date": "2026-12-01",
+ "setting": "each build in its spec's prebis list's main set",
+ "target": "Beast",
+ "duration_variation": 15,
+ "sim": {
+  "repo": "~/.wow-forever-tools/wowsims-forever",
+  "commit": "03b1a2c1e",
+  "racials": "off",
+  "pet_normalize": true,
+  "patch_hash": "f0e226a0f3a7a656",
+  "simulator": "wowsims/forever",
+  "client": "1.60.1.71037",
+  "iterations": 10000,
+  "seeds": [
+   1,
+   2
+  ]
+ },
+ "results": [
+  {
+   "label": "arcane-blast-raid",
+   "ours": true,
+   "spec": "Arcane",
+   "dps": {
+    "page": 754.97,
+    "seed1": 754.5217129745481,
+    "seed2": 755.4085287429976
+   },
+   "raid_spell_casts": {
+    "12051": 0.5203,
+    "12043": 1.0432,
+    "10274": 12.6159,
+    "10199": 29.1758,
+    "1239700": 38.1355,
+    "12042": 1.1101,
+    "10207": 26.2448,
+    "10212": 12.6159
+   },
+   "raid_casts": {
+    "Mana Ruby": 0.5758,
+    "Mana Citrine": 0.0127,
+    "Major Mana Potion": 1.3124,
+    "OtherActionManaGain": 92.1464,
+    "Evocation": 0.5203,
+    "Presence of Mind": 1.0432,
+    "Robe of the Archmage": 1.0,
+    "Arcane Missiles": 25.2318,
+    "Fire Blast": 29.1758,
+    "Arcane Blast": 38.1355,
+    "Arcane Power": 1.1101,
+    "item 272438": 1.0,
+    "Demonic Rune": 1.2951,
+    "Scorch": 26.2448,
+    "item 13968": 1.0
+   },
+   "raid_shares": {
+    "Arcane Missiles": 0.2957,
+    "Arcane Blast": 0.2548,
+    "Fire Blast": 0.2331,
+    "Scorch": 0.1444,
+    "Ignite": 0.0646,
+    "Demonic Rune": 0.0075
+   },
+   "raid_fp": "78e1fdd597cb5119",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis.gear.json",
+    "sha": "b6f3c8635cd0c210",
+    "content_sha": "eccfcdeee128009d",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "arcane-open-raid",
+   "ours": true,
+   "spec": "Arcane",
+   "dps": {
+    "page": 899.63,
+    "seed1": 899.730066815326,
+    "seed2": 899.5200293437647
+   },
+   "raid_spell_casts": {
+    "1326082": 10.6163,
+    "18809": 9.1911,
+    "10212": 13.1006,
+    "12043": 1.1368,
+    "1239700": 35.7447,
+    "12042": 1.2689,
+    "10207": 5.9602,
+    "10274": 13.1006,
+    "12051": 0.9116,
+    "10199": 23.2702
+   },
+   "raid_casts": {
+    "item 272438": 1.0,
+    "Arcane Wrath": 10.6163,
+    "Pyroblast": 9.1911,
+    "Arcane Missiles": 26.2012,
+    "OtherActionManaGain": 90.0762,
+    "Presence of Mind": 1.1368,
+    "Arcane Blast": 35.7447,
+    "Demonic Rune": 1.3697,
+    "Mana Citrine": 0.0247,
+    "Robe of the Archmage": 1.0,
+    "item 13968": 1.0,
+    "Arcane Power": 1.2689,
+    "Mana Ruby": 0.6052,
+    "Scorch": 5.9602,
+    "Evocation": 0.9116,
+    "Fire Blast": 23.2702,
+    "Major Mana Potion": 1.8315
+   },
+   "raid_shares": {
+    "Arcane Missiles": 0.2544,
+    "Arcane Blast": 0.2006,
+    "Arcane Wrath": 0.1692,
+    "Fire Blast": 0.1547,
+    "Pyroblast": 0.15,
+    "Ignite": 0.0363,
+    "Scorch": 0.0281,
+    "Demonic Rune": 0.0067
+   },
+   "raid_fp": "082400ad9c577ecb",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis.gear.json",
+    "sha": "b6f3c8635cd0c210",
+    "content_sha": "eccfcdeee128009d",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "arcane-fire-raid",
+   "ours": true,
+   "spec": "Arcane",
+   "dps": {
+    "page": 904.16,
+    "seed1": 903.7825892247572,
+    "seed2": 904.5354195251616
+   },
+   "raid_spell_casts": {
+    "12042": 1.2693,
+    "12051": 0.8704,
+    "10212": 12.5258,
+    "10207": 2.6559,
+    "10199": 28.1448,
+    "1239700": 34.1604,
+    "12043": 1.0705,
+    "18809": 10.6913,
+    "1326082": 8.7472,
+    "10274": 12.5258
+   },
+   "raid_casts": {
+    "item 272438": 1.0,
+    "Arcane Power": 1.2693,
+    "Evocation": 0.8704,
+    "Major Mana Potion": 1.7762,
+    "Demonic Rune": 1.3156,
+    "Arcane Missiles": 25.0516,
+    "item 13968": 1.0,
+    "Scorch": 2.6559,
+    "Fire Blast": 28.1448,
+    "Robe of the Archmage": 1.0,
+    "OtherActionManaGain": 88.0689,
+    "Arcane Blast": 34.1604,
+    "Presence of Mind": 1.0705,
+    "Mana Citrine": 0.0194,
+    "Pyroblast": 10.6913,
+    "Mana Ruby": 0.6642,
+    "Arcane Wrath": 8.7472
+   },
+   "raid_shares": {
+    "Arcane Missiles": 0.2408,
+    "Arcane Blast": 0.1906,
+    "Fire Blast": 0.1872,
+    "Pyroblast": 0.1731,
+    "Arcane Wrath": 0.1395,
+    "Ignite": 0.05,
+    "Scorch": 0.0125,
+    "Demonic Rune": 0.0064
+   },
+   "raid_fp": "226d90edebd0977f",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis.gear.json",
+    "sha": "b6f3c8635cd0c210",
+    "content_sha": "eccfcdeee128009d",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: Arcane Fire",
+   "ours": false,
+   "spec": "Arcane",
+   "dps": {
+    "page": 904.16,
+    "seed1": 903.7825892247572,
+    "seed2": 904.5354195251616
+   },
+   "raid_spell_casts": {
+    "10207": 2.6559,
+    "1326082": 8.7472,
+    "18809": 10.6913,
+    "12051": 0.8704,
+    "1239700": 34.1604,
+    "10274": 12.5258,
+    "12042": 1.2693,
+    "10199": 28.1448,
+    "10212": 12.5258,
+    "12043": 1.0705
+   },
+   "raid_casts": {
+    "Major Mana Potion": 1.7762,
+    "OtherActionManaGain": 88.0689,
+    "Scorch": 2.6559,
+    "Demonic Rune": 1.3156,
+    "item 13968": 1.0,
+    "Mana Citrine": 0.0194,
+    "Robe of the Archmage": 1.0,
+    "Arcane Wrath": 8.7472,
+    "Pyroblast": 10.6913,
+    "Evocation": 0.8704,
+    "Arcane Blast": 34.1604,
+    "Arcane Missiles": 25.0516,
+    "item 272438": 1.0,
+    "Arcane Power": 1.2693,
+    "Mana Ruby": 0.6642,
+    "Fire Blast": 28.1448,
+    "Presence of Mind": 1.0705
+   },
+   "raid_shares": {
+    "Arcane Missiles": 0.2408,
+    "Arcane Blast": 0.1906,
+    "Fire Blast": 0.1872,
+    "Pyroblast": 0.1731,
+    "Arcane Wrath": 0.1395,
+    "Ignite": 0.05,
+    "Scorch": 0.0125,
+    "Demonic Rune": 0.0064
+   },
+   "raid_fp": "1291076c1f95589d",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis.gear.json",
+    "sha": "b6f3c8635cd0c210",
+    "content_sha": "eccfcdeee128009d",
+    "tier": "prebis"
+   }
+  }
+ ],
+ "left_out": []
+}

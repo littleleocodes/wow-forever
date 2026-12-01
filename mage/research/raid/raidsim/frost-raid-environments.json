@@ -2,10 +2,10 @@
  "class": "mage",
  "spec": "frost-raid",
  "game": "forever",
- "date": "2026-11-23",
+ "date": "2026-11-24",
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "57df2a7a5",
+  "commit": "03b1a2c1e",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "125d59c4f975f5df",
@@ -96,23 +96,23 @@
     "max60": 530.445860864485
    },
    "raid_spell_casts": {
+    "12472": 1.0,
     "10181": 62.866,
     "12051": 0.936,
-    "12472": 1.0,
     "10161": 11.637
    },
    "raid_casts": {
-    "Frostbolt": 62.866,
-    "Evocation": 0.936,
     "Cold Snap": 1.0,
+    "Frostbolt": 62.866,
     "OtherActionManaGain": 35.656,
+    "Evocation": 0.936,
     "Cone of Cold": 11.637
    },
    "raid_shares": {
     "Frostbolt": 0.7924,
     "Cone of Cold": 0.2076
    },
-   "raid_fp": "005f42390077f058"
+   "raid_fp": "12af51dba5a68174"
   },
   {
    "label": "frost-fingers-of-frost-raid",
@@ -135,23 +135,23 @@
     "max60": 626.8940669976407
    },
    "raid_spell_casts": {
-    "10161": 10.150666666666666,
-    "12043": 1.0,
+    "10181": 63.727666666666664,
     "1240047": 5.464333333333333,
-    "10181": 63.727666666666664
+    "10161": 10.150666666666666,
+    "12043": 1.0
    },
    "raid_casts": {
+    "Demonic Rune": 0.316,
+    "Frostbolt": 63.727666666666664,
+    "OtherActionManaGain": 40.58866666666667,
+    "Talisman of Ephemeral Power": 1.984,
+    "Major Mana Potion": 0.6396666666666667,
+    "Mana Ruby": 0.8276666666666667,
+    "Robe of the Archmage": 0.9996666666666667,
+    "Ice Lance": 5.464333333333333,
     "Cone of Cold": 10.150666666666666,
     "Mana Citrine": 0.115,
-    "Robe of the Archmage": 0.9996666666666667,
-    "Presence of Mind": 1.0,
-    "Mana Ruby": 0.8276666666666667,
-    "Demonic Rune": 0.316,
-    "Ice Lance": 5.464333333333333,
-    "Major Mana Potion": 0.6396666666666667,
-    "Frostbolt": 63.727666666666664,
-    "Talisman of Ephemeral Power": 1.984,
-    "OtherActionManaGain": 40.58866666666667
+    "Presence of Mind": 1.0
    },
    "raid_shares": {
     "Frostbolt": 0.7505,
@@ -159,7 +159,7 @@
     "Ice Lance": 0.0788,
     "Demonic Rune": 0.0022
    },
-   "raid_fp": "3f7b48f0dca66cb8"
+   "raid_fp": "0a3c6072c9a80cce"
   },
   {
    "label": "opt-frost-raid-raid-dps",
@@ -187,23 +187,23 @@
     "12043": 1.0
    },
    "raid_casts": {
-    "Talisman of Ephemeral Power": 1.9776666666666667,
-    "Mana Citrine": 0.10733333333333334,
-    "OtherActionManaGain": 39.525333333333336,
-    "Major Mana Potion": 0.8766666666666667,
-    "Robe of the Archmage": 1.0,
     "Ice Lance": 6.661333333333333,
+    "Major Mana Potion": 0.8766666666666667,
     "Frostbolt": 69.035,
-    "Mana Ruby": 0.7886666666666666,
+    "Talisman of Ephemeral Power": 1.9776666666666667,
+    "OtherActionManaGain": 39.525333333333336,
+    "Demonic Rune": 0.539,
+    "Robe of the Archmage": 1.0,
     "Presence of Mind": 1.0,
-    "Demonic Rune": 0.539
+    "Mana Ruby": 0.7886666666666666,
+    "Mana Citrine": 0.10733333333333334
    },
    "raid_shares": {
     "Frostbolt": 0.8911,
     "Ice Lance": 0.105,
     "Demonic Rune": 0.0039
    },
-   "raid_fp": "c345b65838e408f1"
+   "raid_fp": "317135f435c8b6c0"
   },
   {
    "label": "opt-frost-raid-raid-dps-extwc",
@@ -231,23 +231,23 @@
     "1240047": 6.606
    },
    "raid_casts": {
-    "Presence of Mind": 1.0,
-    "Major Mana Potion": 0.20366666666666666,
-    "Mana Ruby": 0.7993333333333333,
     "Mana Citrine": 0.05266666666666667,
-    "Talisman of Ephemeral Power": 1.976,
-    "Frostbolt": 69.07233333333333,
-    "OtherActionManaGain": 38.480333333333334,
+    "Mana Ruby": 0.7993333333333333,
     "Robe of the Archmage": 1.0,
-    "Demonic Rune": 0.259,
-    "Ice Lance": 6.606
+    "Presence of Mind": 1.0,
+    "OtherActionManaGain": 38.480333333333334,
+    "Frostbolt": 69.07233333333333,
+    "Major Mana Potion": 0.20366666666666666,
+    "Talisman of Ephemeral Power": 1.976,
+    "Ice Lance": 6.606,
+    "Demonic Rune": 0.259
    },
    "raid_shares": {
     "Frostbolt": 0.8926,
     "Ice Lance": 0.1055,
     "Demonic Rune": 0.0019
    },
-   "raid_fp": "d3920dbd30aff6b4"
+   "raid_fp": "d79996b59e7d3e57"
   },
   {
    "label": "frost-ml-raid",
@@ -270,26 +270,26 @@
     "max60": 802.273877161451
    },
    "raid_spell_casts": {
-    "13033": 4.0,
+    "12472": 1.0,
     "10161": 12.079,
     "1240047": 5.631,
-    "10181": 60.291,
-    "12472": 1.0,
-    "12051": 0.004
+    "13033": 4.0,
+    "12051": 0.004,
+    "10181": 60.291
    },
    "raid_casts": {
+    "Cold Snap": 1.0,
+    "Cone of Cold": 12.079,
+    "OtherActionManaGain": 40.82633333333333,
+    "Major Mana Potion": 0.9786666666666667,
+    "Mana Citrine": 0.014333333333333333,
+    "Ice Lance": 5.631,
     "Ice Barrier": 4.0,
     "Demonic Rune": 0.7703333333333333,
-    "Cone of Cold": 12.079,
-    "Ice Lance": 5.631,
-    "Frostbolt": 60.291,
-    "Mana Citrine": 0.014333333333333333,
-    "Talisman of Ephemeral Power": 1.9793333333333334,
-    "Cold Snap": 1.0,
     "Evocation": 0.004,
+    "Frostbolt": 60.291,
+    "Talisman of Ephemeral Power": 1.9793333333333334,
     "Mana Ruby": 0.776,
-    "Major Mana Potion": 0.9786666666666667,
-    "OtherActionManaGain": 40.82633333333333,
     "Robe of the Archmage": 1.0
    },
    "raid_shares": {
@@ -298,7 +298,7 @@
     "Ice Lance": 0.0783,
     "Demonic Rune": 0.0002
    },
-   "raid_fp": "ec0ee56381db05d7"
+   "raid_fp": "86852c6794364339"
   },
   {
    "label": "frost-med-raid",
@@ -321,27 +321,27 @@
     "max60": 802.6615529162461
    },
    "raid_spell_casts": {
-    "12051": 0.082,
-    "12472": 1.0,
+    "13033": 3.993333333333333,
     "10161": 12.038666666666666,
-    "1240047": 5.731,
     "10181": 60.092666666666666,
-    "13033": 3.993333333333333
+    "12051": 0.082,
+    "1240047": 5.731,
+    "12472": 1.0
    },
    "raid_casts": {
-    "Evocation": 0.082,
-    "Mana Ruby": 0.6693333333333333,
-    "Cold Snap": 1.0,
-    "Major Mana Potion": 0.9896666666666667,
-    "Demonic Rune": 1.049,
-    "Cone of Cold": 12.038666666666666,
-    "OtherActionManaGain": 40.92066666666667,
-    "Talisman of Ephemeral Power": 1.9826666666666666,
-    "Ice Lance": 5.731,
-    "Frostbolt": 60.092666666666666,
-    "Mana Citrine": 0.0006666666666666666,
     "Ice Barrier": 3.993333333333333,
-    "Robe of the Archmage": 1.0
+    "Cone of Cold": 12.038666666666666,
+    "Frostbolt": 60.092666666666666,
+    "Evocation": 0.082,
+    "Robe of the Archmage": 1.0,
+    "Ice Lance": 5.731,
+    "Demonic Rune": 1.049,
+    "Cold Snap": 1.0,
+    "Mana Ruby": 0.6693333333333333,
+    "OtherActionManaGain": 40.92066666666667,
+    "Major Mana Potion": 0.9896666666666667,
+    "Mana Citrine": 0.0006666666666666666,
+    "Talisman of Ephemeral Power": 1.9826666666666666
    },
    "raid_shares": {
     "Frostbolt": 0.6677,
@@ -349,7 +349,7 @@
     "Ice Lance": 0.0782,
     "Demonic Rune": 0.0003
    },
-   "raid_fp": "7a244f6fde6ef634"
+   "raid_fp": "4b57df566966fdd5"
   },
   {
    "label": "opt-frost-raid-parse",
@@ -372,27 +372,27 @@
     "max60": 603.1816730180191
    },
    "raid_spell_casts": {
-    "12043": 1.0,
     "10181": 69.06633333333333,
-    "1240047": 6.6113333333333335
+    "1240047": 6.6113333333333335,
+    "12043": 1.0
    },
    "raid_casts": {
-    "Mana Ruby": 0.797,
-    "Talisman of Ephemeral Power": 1.9793333333333334,
-    "Presence of Mind": 1.0,
     "Frostbolt": 69.06633333333333,
-    "Demonic Rune": 0.06433333333333334,
-    "OtherActionManaGain": 37.857,
     "Robe of the Archmage": 0.9996666666666667,
+    "Ice Lance": 6.6113333333333335,
+    "Presence of Mind": 1.0,
+    "OtherActionManaGain": 37.857,
+    "Talisman of Ephemeral Power": 1.9793333333333334,
+    "Mana Ruby": 0.797,
     "Mana Citrine": 0.001,
-    "Ice Lance": 6.6113333333333335
+    "Demonic Rune": 0.06433333333333334
    },
    "raid_shares": {
     "Frostbolt": 0.8948,
     "Ice Lance": 0.1047,
     "Demonic Rune": 0.0005
    },
-   "raid_fp": "2457227c5369b165"
+   "raid_fp": "1ff8a8c193a854da"
   },
   {
    "label": "sim preset: Arcane",
@@ -424,7 +424,7 @@
    "raid_shares": {
     "Frostbolt": 1.0
    },
-   "raid_fp": "d59328faee7cb81a"
+   "raid_fp": "6714c650b82961f3"
   },
   {
    "label": "sim preset: Arcane Fire",
@@ -450,55 +450,55 @@
     "10181": 61.0
    },
    "raid_casts": {
-    "OtherActionManaGain": 28.801333333333332,
-    "Frostbolt": 61.0
+    "Frostbolt": 61.0,
+    "OtherActionManaGain": 28.801333333333332
    },
    "raid_shares": {
     "Frostbolt": 1.0
    },
-   "raid_fp": "d20611105702446a"
+   "raid_fp": "c80eeb8d2520db53"
   },
   {
    "label": "sim preset: FFB",
    "split": "",
    "ours": false,
    "dps": {
-    "dummy": 404.5763532158239,
-    "dummy60": 423.815272730908,
-    "ladder-mana": 403.9648706452559,
-    "ladder-armor": 403.9648706452559,
-    "ladder-physical": 414.04771336717835,
-    "ladder-spell": 455.4524847038943,
-    "raid": 460.56541512137426,
-    "curve60": 409.2305681336748,
-    "curve120": 408.4131903254485,
-    "curve180": 404.5763532158239,
-    "curve240": 397.97099450938146,
-    "curve360": 395.82829399554214,
-    "max": 460.56541512137426,
-    "max60": 465.7380689628215
+    "dummy": 401.18330417891144,
+    "dummy60": 419.90054829529555,
+    "ladder-mana": 401.3016594779669,
+    "ladder-armor": 401.3016594779669,
+    "ladder-physical": 410.8954418791128,
+    "ladder-spell": 451.9849860670243,
+    "raid": 456.64889698056953,
+    "curve60": 405.09029011861065,
+    "curve120": 405.17317195856526,
+    "curve180": 401.18330417891144,
+    "curve240": 394.4339521317467,
+    "curve360": 392.317750495518,
+    "max": 456.64889698056953,
+    "max60": 462.41229462847843
    },
    "raid_spell_casts": {
-    "10181": 57.669666666666664,
-    "1240047": 6.23
+    "10181": 57.721,
+    "1240047": 6.129333333333333
    },
    "raid_casts": {
     "Robe of the Archmage": 1.0,
-    "OtherActionManaGain": 52.319,
-    "Talisman of Ephemeral Power": 1.9533333333333334,
-    "Frostbolt": 57.669666666666664,
-    "Mana Ruby": 0.734,
-    "Ice Lance": 6.23,
-    "Mana Citrine": 0.018666666666666668,
-    "Demonic Rune": 0.25666666666666665,
-    "Major Mana Potion": 0.11066666666666666
+    "Frostbolt": 57.721,
+    "Major Mana Potion": 0.10333333333333333,
+    "OtherActionManaGain": 52.25833333333333,
+    "Talisman of Ephemeral Power": 1.956,
+    "Demonic Rune": 0.282,
+    "Mana Ruby": 0.711,
+    "Mana Citrine": 0.02033333333333333,
+    "Ice Lance": 6.129333333333333
    },
    "raid_shares": {
-    "Frostbolt": 0.8736,
-    "Ice Lance": 0.1242,
-    "Demonic Rune": 0.0023
+    "Frostbolt": 0.8746,
+    "Ice Lance": 0.1229,
+    "Demonic Rune": 0.0025
    },
-   "raid_fp": "d451d3348c449d78"
+   "raid_fp": "0fa82e57d7c4fbc1"
   },
   {
    "label": "sim preset: Fire",
@@ -530,7 +530,7 @@
    "raid_shares": {
     "Frostbolt": 1.0
    },
-   "raid_fp": "7f68a00bdf861362"
+   "raid_fp": "fd2beea9588cb524"
   },
   {
    "label": "sim preset: Frost Incin",
@@ -553,27 +553,27 @@
     "max60": 805.1177384527701
    },
    "raid_spell_casts": {
-    "1240047": 5.540333333333334,
-    "12051": 0.683,
-    "10161": 11.730333333333334,
     "10181": 58.685,
     "13033": 3.941666666666667,
-    "12472": 1.0
+    "1240047": 5.540333333333334,
+    "12472": 1.0,
+    "10161": 11.730333333333334,
+    "12051": 0.683
    },
    "raid_casts": {
-    "Robe of the Archmage": 1.0,
-    "Ice Lance": 5.540333333333334,
-    "Evocation": 0.683,
-    "OtherActionManaGain": 40.19533333333333,
-    "Mana Ruby": 0.547,
-    "Cone of Cold": 11.730333333333334,
     "Frostbolt": 58.685,
-    "Ice Barrier": 3.941666666666667,
-    "Major Mana Potion": 0.9983333333333333,
-    "Demonic Rune": 1.1726666666666667,
     "Talisman of Ephemeral Power": 1.9726666666666666,
+    "Ice Barrier": 3.941666666666667,
+    "Ice Lance": 5.540333333333334,
+    "Mana Ruby": 0.547,
     "Cold Snap": 1.0,
-    "Mana Citrine": 0.004333333333333333
+    "Major Mana Potion": 0.9983333333333333,
+    "Cone of Cold": 11.730333333333334,
+    "Mana Citrine": 0.004333333333333333,
+    "Robe of the Archmage": 1.0,
+    "Demonic Rune": 1.1726666666666667,
+    "OtherActionManaGain": 40.19533333333333,
+    "Evocation": 0.683
    },
    "raid_shares": {
     "Frostbolt": 0.6651,
@@ -581,7 +581,7 @@
     "Ice Lance": 0.0824,
     "Demonic Rune": 0.0004
    },
-   "raid_fp": "cda5003f0aa8a88c"
+   "raid_fp": "a28d4764d7e71823"
   },
   {
    "label": "sim preset: Frost Med",
@@ -604,27 +604,27 @@
     "max60": 802.6615529162461
    },
    "raid_spell_casts": {
-    "1240047": 5.731,
     "12472": 1.0,
+    "13033": 3.993333333333333,
     "10161": 12.038666666666666,
-    "10181": 60.092666666666666,
     "12051": 0.082,
-    "13033": 3.993333333333333
+    "10181": 60.092666666666666,
+    "1240047": 5.731
    },
    "raid_casts": {
-    "Ice Lance": 5.731,
     "Cold Snap": 1.0,
+    "Ice Barrier": 3.993333333333333,
+    "Major Mana Potion": 0.9896666666666667,
+    "Robe of the Archmage": 1.0,
     "Cone of Cold": 12.038666666666666,
-    "Frostbolt": 60.092666666666666,
+    "Evocation": 0.082,
     "Demonic Rune": 1.049,
+    "Frostbolt": 60.092666666666666,
     "OtherActionManaGain": 40.92066666666667,
     "Talisman of Ephemeral Power": 1.9826666666666666,
+    "Ice Lance": 5.731,
     "Mana Ruby": 0.6693333333333333,
-    "Mana Citrine": 0.0006666666666666666,
-    "Evocation": 0.082,
-    "Robe of the Archmage": 1.0,
-    "Major Mana Potion": 0.9896666666666667,
-    "Ice Barrier": 3.993333333333333
+    "Mana Citrine": 0.0006666666666666666
    },
    "raid_shares": {
     "Frostbolt": 0.6677,
@@ -632,7 +632,7 @@
     "Ice Lance": 0.0782,
     "Demonic Rune": 0.0003
    },
-   "raid_fp": "ef0f613ee66bab34"
+   "raid_fp": "ae76fe7b004760c9"
   },
   {
    "label": "sim preset: Fire Skyborne LT 180",
@@ -664,7 +664,7 @@
    "raid_shares": {
     "Frostbolt": 1.0
    },
-   "raid_fp": "cd9e63e01c50a2e3"
+   "raid_fp": "7fb75c56d22932f5"
   },
   {
    "label": "sim preset: Fire Skyborne GT 180",
@@ -690,13 +690,13 @@
     "10181": 61.0
    },
    "raid_casts": {
-    "Frostbolt": 61.0,
-    "OtherActionManaGain": 37.314
+    "OtherActionManaGain": 37.314,
+    "Frostbolt": 61.0
    },
    "raid_shares": {
     "Frostbolt": 1.0
    },
-   "raid_fp": "4c54a118754e81ce"
+   "raid_fp": "fc6fa475a9c255e0"
   }
  ]
 }

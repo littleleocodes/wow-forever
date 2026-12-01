@@ -924,7 +924,7 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "commit": "03b1a2c1e",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
@@ -1209,8 +1209,8 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis.gear.json",
    "date": "2026-11-25",
    "setting": "raid",
-   "chosen": "all-slots",
-   "ilvl": 62.2,
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Eye of Orgrimmar by 0.05%",
+   "ilvl": 61.9,
    "trinkets": [
     "Weakness Analyzer",
     "Briarwood Reed"
@@ -1226,7 +1226,7 @@
     "Belt of the Archmage",
     "Virtuous Leggings",
     "Virtuous Slippers",
-    "Elemental Focus Band",
+    "Maiden's Circle",
     "Songstone of Ironforge",
     "Weakness Analyzer",
     "Briarwood Reed",
@@ -2429,7 +2429,8 @@
      "tier05"
     ],
     "10": [
-     "world_drop"
+     "container",
+     "container"
     ],
     "11": [
      "quest"
@@ -2507,7 +2508,7 @@
      "Tarnished Undermine Reals": 200
     }
    },
-   "chosen_source": "the picker",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Eye of Orgrimmar by 0.05%",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
@@ -2627,12 +2628,6 @@
     ]
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "previous",
-    "margin": 0.02043,
-    "same_items": false,
-    "close_call": false
-   },
    "guard": {
     "new_dps": 648.17,
     "previous_dps": 635.2,
@@ -2688,7 +2683,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
    "miss_check": {
@@ -2979,7 +2974,133 @@
      }
     ]
    },
-   "enchant_optional": []
+   "enchant_optional": [],
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     -0.00345,
+     -0.00341
+    ]
+   },
+   "before_feedback": {
+    "chosen": "all-slots",
+    "chosen_source": "the picker",
+    "names": [
+     "Virtuous Cowl",
+     "Orb of the Darkmoon",
+     "Virtuous Epaulets",
+     "Arcanoweave Cloak",
+     "Virtuous Gown",
+     "Dryad's Wrist Bindings",
+     "Virtuous Hands",
+     "Belt of the Archmage",
+     "Virtuous Leggings",
+     "Virtuous Slippers",
+     "Elemental Focus Band",
+     "Songstone of Ironforge",
+     "Weakness Analyzer",
+     "Briarwood Reed",
+     "Ironbark Staff",
+     null,
+     "Bonecreeper Stylus"
+    ],
+    "ilvl": 62.2
+   },
+   "forced": {
+    "at": "2026-12-01T12:17:30",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "12545@10": -0.00435,
+     "13001@10": -0.00351,
+     "275738@10": -0.00447,
+     "22339@10": -0.00528,
+     "276073@10": -0.00481,
+     "272406@10": -0.00512,
+     "22433@10": -0.0065,
+     "288931@10": -0.00744,
+     "13392@10": -0.00754,
+     "17045@10": -0.00771,
+     "6440@10": -0.00813,
+     "19518@10": -0.00751,
+     "19522@10": -0.00751,
+     "20006@10": -0.00912,
+     "16058@10": -0.00889,
+     "7553@10": -0.00968,
+     "22334@10": -0.00947,
+     "13345@10": -0.00915,
+     "281635@10": -0.01044,
+     "11824@10": -0.01058,
+     "22257@10": -0.01269,
+     "282080@10": -0.01489,
+     "18345@10": -0.01614,
+     "6693@10": -0.01879,
+     "942@10": -0.01936,
+     "19325@10": -0.01049,
+     "18314@10": -0.01148,
+     "280015@10": -0.0136
+    },
+    "screen": {
+     "12545@10": -0.00425,
+     "13001@10": -0.00338,
+     "275738@10": -0.00464,
+     "22339@10": -0.0048,
+     "276073@10": -0.00466,
+     "272406@10": -0.00484,
+     "22433@10": -0.00615,
+     "288931@10": -0.00691,
+     "13392@10": -0.00734,
+     "17045@10": -0.00763,
+     "6440@10": -0.00784,
+     "19518@10": -0.0074,
+     "19522@10": -0.0074,
+     "20006@10": -0.00859,
+     "16058@10": -0.00875,
+     "7553@10": -0.00915,
+     "22334@10": -0.00934,
+     "13345@10": -0.00914,
+     "281635@10": -0.01026,
+     "11824@10": -0.01031,
+     "22257@10": -0.01272,
+     "19325@10": -0.01012,
+     "18314@10": -0.01116
+    },
+    "seed1": {
+     "12545@10": -0.00402,
+     "13001@10": -0.00345,
+     "275738@10": -0.00463,
+     "22339@10": -0.00483,
+     "276073@10": -0.00476,
+     "272406@10": -0.00486
+    },
+    "seed2": {
+     "12545@10": -0.0039,
+     "13001@10": -0.00341,
+     "275738@10": -0.00458,
+     "22339@10": -0.00503,
+     "276073@10": -0.00467,
+     "272406@10": -0.00496
+    },
+    "winner": 13001,
+    "winner_name": "Maiden's Circle",
+    "winner_gains_vs_shown": [
+     -0.00345,
+     -0.00341
+    ],
+    "runner_up": 12545,
+    "runner_up_name": "Eye of Orgrimmar",
+    "runner_up_less": 0.00053,
+    "dps_shown": [
+     670.4006001787211,
+     670.7128482320908
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Eye of Orgrimmar by 0.05%",
+    "date": "2026-12-01"
+   }
   },
   "bis": {
    "entry": "smite-dps",
@@ -4508,7 +4629,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
    "miss_check": {
@@ -4806,8 +4927,8 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis-nopvp.gear.json",
    "date": "2026-11-26",
    "setting": "raid",
-   "chosen": "all-slots",
-   "ilvl": 62.0,
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Eye of Orgrimmar by 0.07%",
+   "ilvl": 61.8,
    "trinkets": [
     "Weakness Analyzer",
     "Briarwood Reed"
@@ -4823,7 +4944,7 @@
     "Belt of the Archmage",
     "Virtuous Leggings",
     "Virtuous Slippers",
-    "Elemental Focus Band",
+    "Maiden's Circle",
     "Songstone of Ironforge",
     "Weakness Analyzer",
     "Briarwood Reed",
@@ -5912,7 +6033,8 @@
      "tier05"
     ],
     "10": [
-     "world_drop"
+     "container",
+     "container"
     ],
     "11": [
      "quest"
@@ -5951,7 +6073,7 @@
      "Tarnished Undermine Reals": 200
     }
    },
-   "chosen_source": "the picker",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Eye of Orgrimmar by 0.07%",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
@@ -6154,12 +6276,6 @@
     ]
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "known: the full True Pre-BiS set, slot by slot without PvP",
-    "margin": 0.0,
-    "same_items": true,
-    "close_call": false
-   },
    "guard": {
     "new_dps": 640.6,
     "previous_dps": 626.32,
@@ -6216,13 +6332,137 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.7,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
    "enchant_ties": {},
    "enchant_optional": [],
-   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's"
+   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's",
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     -0.00316,
+     -0.00317
+    ]
+   },
+   "before_feedback": {
+    "chosen": "all-slots",
+    "chosen_source": "the picker",
+    "names": [
+     "Virtuous Cowl",
+     "Orb of the Darkmoon",
+     "Virtuous Epaulets",
+     "Arcanoweave Cloak",
+     "Virtuous Gown",
+     "Sublime Wristguards",
+     "Virtuous Hands",
+     "Belt of the Archmage",
+     "Virtuous Leggings",
+     "Virtuous Slippers",
+     "Elemental Focus Band",
+     "Songstone of Ironforge",
+     "Weakness Analyzer",
+     "Briarwood Reed",
+     "Headmaster's Charge",
+     null,
+     "Bonecreeper Stylus"
+    ],
+    "ilvl": 62.0
+   },
+   "forced": {
+    "at": "2026-12-01T12:19:01",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "12545@10": -0.00394,
+     "13001@10": -0.00316,
+     "22339@10": -0.00425,
+     "275738@10": -0.0042,
+     "276073@10": -0.00434,
+     "272406@10": -0.00429,
+     "22433@10": -0.0049,
+     "288931@10": -0.00584,
+     "13392@10": -0.00686,
+     "17045@10": -0.0076,
+     "6440@10": -0.0076,
+     "20006@10": -0.00756,
+     "16058@10": -0.00829,
+     "7553@10": -0.00809,
+     "22334@10": -0.00915,
+     "13345@10": -0.00878,
+     "281635@10": -0.00969,
+     "11824@10": -0.01014,
+     "272407@10": -0.01006,
+     "12038@10": -0.01049,
+     "22257@10": -0.01233,
+     "282080@10": -0.01333,
+     "18345@10": -0.01547,
+     "6693@10": -0.01801,
+     "942@10": -0.01781,
+     "18314@10": -0.01071,
+     "280015@10": -0.01262,
+     "13283@10": -0.0135
+    },
+    "screen": {
+     "12545@10": -0.00392,
+     "13001@10": -0.00315,
+     "22339@10": -0.00448,
+     "275738@10": -0.0043,
+     "276073@10": -0.00449,
+     "272406@10": -0.00468,
+     "22433@10": -0.00557,
+     "288931@10": -0.00633,
+     "13392@10": -0.00702,
+     "17045@10": -0.00762,
+     "6440@10": -0.0078,
+     "20006@10": -0.00805,
+     "16058@10": -0.00842,
+     "7553@10": -0.00857,
+     "22334@10": -0.00914,
+     "13345@10": -0.00888,
+     "281635@10": -0.00993,
+     "11824@10": -0.01009,
+     "272407@10": -0.01031,
+     "12038@10": -0.01061,
+     "22257@10": -0.01255,
+     "18314@10": -0.01101,
+     "280015@10": -0.01299
+    },
+    "seed1": {
+     "12545@10": -0.00384,
+     "13001@10": -0.00316,
+     "22339@10": -0.00479,
+     "275738@10": -0.00449,
+     "276073@10": -0.00457
+    },
+    "seed2": {
+     "12545@10": -0.0038,
+     "13001@10": -0.00317,
+     "22339@10": -0.00527,
+     "275738@10": -0.00465,
+     "276073@10": -0.00478
+    },
+    "winner": 13001,
+    "winner_name": "Maiden's Circle",
+    "winner_gains_vs_shown": [
+     -0.00316,
+     -0.00317
+    ],
+    "runner_up": 12545,
+    "runner_up_name": "Eye of Orgrimmar",
+    "runner_up_less": 0.00065,
+    "dps_shown": [
+     662.4704829648628,
+     662.9156125688028
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Eye of Orgrimmar by 0.07%",
+    "date": "2026-12-01"
+   }
   },
   "bis-nopvp": {
    "list": "True BiS",
@@ -7684,7 +7924,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.7,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -8596,7 +8836,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 0.9,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -9494,7 +9734,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 0.9,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -9509,8 +9749,8 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis-rank.gear.json",
    "date": "2026-11-27",
    "setting": "raid",
-   "chosen": "before the lane, repaired, 2h:272603",
-   "ilvl": 62.5,
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Eye of Orgrimmar the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.05%",
+   "ilvl": 62.2,
    "trinkets": [
     "Weakness Analyzer",
     "Briarwood Reed"
@@ -9526,7 +9766,7 @@
     "Belt of the Archmage",
     "Virtuous Leggings",
     "Virtuous Slippers",
-    "Elemental Focus Band",
+    "Eye of Orgrimmar",
     "Songstone of Ironforge",
     "Weakness Analyzer",
     "Briarwood Reed",
@@ -11248,7 +11488,7 @@
      "tier05"
     ],
     "10": [
-     "world_drop"
+     "quest"
     ],
     "11": [
      "quest"
@@ -11273,16 +11513,28 @@
    },
    "faction_alternatives": [
     {
+     "slot": 10,
+     "item": 12545,
+     "name": "Eye of Orgrimmar",
+     "faction": "Horde",
+     "for": "Alliance",
+     "how": "the best other item by the weights",
+     "alternative": 13001,
+     "alternative_name": "Maiden's Circle",
+     "value": 10.56,
+     "alternative_value": 10.18
+    },
+    {
      "slot": 11,
      "item": 12543,
      "name": "Songstone of Ironforge",
      "faction": "Alliance",
      "for": "Horde",
-     "how": "the other side's item with the same stats",
-     "alternative": 12545,
-     "alternative_name": "Eye of Orgrimmar",
+     "how": "the best other item by the weights",
+     "alternative": 13001,
+     "alternative_name": "Maiden's Circle",
      "value": 10.56,
-     "alternative_value": 10.56
+     "alternative_value": 10.18
     },
     {
      "slot": 14,
@@ -11290,11 +11542,11 @@
      "name": "Premier High Warlord's War Staff",
      "faction": "Horde",
      "for": "Alliance",
-     "how": "the other side's item with the same stats",
-     "alternative": 272850,
-     "alternative_name": "Premier Grand Marshal's Stave",
+     "how": "the best other item by the weights",
+     "alternative": 20069,
+     "alternative_name": "Ironbark Staff",
      "value": 51.15,
-     "alternative_value": 51.15
+     "alternative_value": 51.35
     }
    ],
    "pvp_alternatives": [
@@ -11313,7 +11565,7 @@
      "Tarnished Undermine Reals": 200
     }
    },
-   "chosen_source": "the main set with the make's honor-rank items",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Eye of Orgrimmar the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.05%",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
@@ -11511,12 +11763,6 @@
     ]
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "all-slots",
-    "margin": 0.00023,
-    "same_items": false,
-    "close_call": true
-   },
    "guard": {
     "new_dps": 648.32,
     "previous_dps": 638.19,
@@ -11572,7 +11818,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.5,
    "made_set_slots": [
     14
@@ -11590,7 +11836,126 @@
    },
    "enchant_ties": {},
    "enchant_optional": [],
-   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's"
+   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's",
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     -0.00274,
+     -0.00259
+    ]
+   },
+   "before_feedback": {
+    "chosen": "before the lane, repaired, 2h:272603",
+    "chosen_source": "the main set with the make's honor-rank items",
+    "names": [
+     "Virtuous Cowl",
+     "Orb of the Darkmoon",
+     "Virtuous Epaulets",
+     "Arcanoweave Cloak",
+     "Virtuous Gown",
+     "Dryad's Wrist Bindings",
+     "Virtuous Hands",
+     "Belt of the Archmage",
+     "Virtuous Leggings",
+     "Virtuous Slippers",
+     "Elemental Focus Band",
+     "Songstone of Ironforge",
+     "Weakness Analyzer",
+     "Briarwood Reed",
+     "Premier High Warlord's War Staff",
+     null,
+     "Bonecreeper Stylus"
+    ],
+    "ilvl": 62.5
+   },
+   "forced": {
+    "at": "2026-12-01T12:20:29",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "12545@10": -0.00281,
+     "13001@10": -0.00335,
+     "22339@10": -0.0044,
+     "275738@10": -0.00445,
+     "276073@10": -0.00443,
+     "272406@10": -0.00443,
+     "22433@10": -0.00643,
+     "288931@10": -0.00733,
+     "13392@10": -0.00735,
+     "17045@10": -0.00799,
+     "6440@10": -0.00789,
+     "19518@10": -0.00705,
+     "19522@10": -0.00705,
+     "20006@10": -0.00904,
+     "16058@10": -0.00817,
+     "7553@10": -0.00955,
+     "13345@10": -0.00872,
+     "22334@10": -0.00928,
+     "281635@10": -0.01018,
+     "11824@10": -0.0105,
+     "22257@10": -0.01275,
+     "282080@10": -0.01473,
+     "18345@10": -0.01595,
+     "6693@10": -0.0181,
+     "942@10": -0.01918,
+     "19325@10": -0.00947,
+     "18314@10": -0.01126,
+     "280015@10": -0.01248
+    },
+    "screen": {
+     "12545@10": -0.00265,
+     "13001@10": -0.00323,
+     "22339@10": -0.00467,
+     "275738@10": -0.00473,
+     "276073@10": -0.00477,
+     "272406@10": -0.00485,
+     "22433@10": -0.0062,
+     "288931@10": -0.00712,
+     "13392@10": -0.00701,
+     "17045@10": -0.00776,
+     "6440@10": -0.00809,
+     "19518@10": -0.00706,
+     "19522@10": -0.00706,
+     "20006@10": -0.00882,
+     "16058@10": -0.00825,
+     "7553@10": -0.00935,
+     "13345@10": -0.00908,
+     "22334@10": -0.00916,
+     "281635@10": -0.01002,
+     "11824@10": -0.01004,
+     "22257@10": -0.01278,
+     "19325@10": -0.00972,
+     "18314@10": -0.0112,
+     "280015@10": -0.01289
+    },
+    "seed1": {
+     "12545@10": -0.00274,
+     "13001@10": -0.00322
+    },
+    "seed2": {
+     "12545@10": -0.00259,
+     "13001@10": -0.00308
+    },
+    "winner": 12545,
+    "winner_name": "Eye of Orgrimmar",
+    "winner_gains_vs_shown": [
+     -0.00274,
+     -0.00259
+    ],
+    "runner_up": 13001,
+    "runner_up_name": "Maiden's Circle",
+    "runner_up_less": 0.00049,
+    "dps_shown": [
+     670.2984615447639,
+     670.6896844900211
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Eye of Orgrimmar the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.05%",
+    "date": "2026-12-01"
+   }
   },
   "bis-rank": {
    "list": "True BiS",
@@ -13704,7 +14069,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.6,
    "made_set_slots": [
     14
@@ -13731,8 +14096,8 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis-alliance.gear.json",
    "date": "2026-11-26",
    "setting": "raid",
-   "chosen": "all-slots",
-   "ilvl": 62.2,
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Jereman's Bauble by 0.12%",
+   "ilvl": 61.9,
    "trinkets": [
     "Weakness Analyzer",
     "Briarwood Reed"
@@ -13748,7 +14113,7 @@
     "Belt of the Archmage",
     "Virtuous Leggings",
     "Virtuous Slippers",
-    "Elemental Focus Band",
+    "Maiden's Circle",
     "Songstone of Ironforge",
     "Weakness Analyzer",
     "Briarwood Reed",
@@ -14889,7 +15254,8 @@
      "tier05"
     ],
     "10": [
-     "world_drop"
+     "container",
+     "container"
     ],
     "11": [
      "quest"
@@ -14916,7 +15282,32 @@
      "pvp": true
     }
    },
-   "faction_alternatives": [],
+   "faction_alternatives": [
+    {
+     "slot": 11,
+     "item": 12543,
+     "name": "Songstone of Ironforge",
+     "faction": "Alliance",
+     "for": "Horde",
+     "how": "the other side's item with the same stats",
+     "alternative": 12545,
+     "alternative_name": "Eye of Orgrimmar",
+     "value": 10.48,
+     "alternative_value": 10.48
+    },
+    {
+     "slot": 14,
+     "item": 20069,
+     "name": "Ironbark Staff",
+     "faction": "Alliance",
+     "for": "Horde",
+     "how": "the other side's item with the same stats",
+     "alternative": 20220,
+     "alternative_name": "Ironbark Staff",
+     "value": 51.13,
+     "alternative_value": 51.13
+    }
+   ],
    "pvp_alternatives": [
     {
      "slot": 5,
@@ -14942,7 +15333,7 @@
      "Tarnished Undermine Reals": 200
     }
    },
-   "chosen_source": "the picker",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Jereman's Bauble by 0.12%",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
@@ -15125,12 +15516,6 @@
     ]
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "known: the full True Pre-BiS set, slot by slot for the Alliance",
-    "margin": 0.0,
-    "same_items": true,
-    "close_call": false
-   },
    "side": "Alliance",
    "effect_items": {
     "screen": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis.gear.json",
@@ -15180,7 +15565,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.2,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, the first set of its kind (no base for the guard's race), at or above its known positive, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -15194,7 +15579,130 @@
     1.0,
     1.04255
    ],
-   "scores_are": "the make's ratios to its all-slots candidate, seed 1 (race_seed1) and seed 2 (confirm_seed2)"
+   "scores_are": "the make's ratios to its all-slots candidate, seed 1 (race_seed1) and seed 2 (confirm_seed2)",
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     -0.00345,
+     -0.00341
+    ]
+   },
+   "before_feedback": {
+    "chosen": "all-slots",
+    "chosen_source": "the picker",
+    "names": [
+     "Virtuous Cowl",
+     "Orb of the Darkmoon",
+     "Virtuous Epaulets",
+     "Arcanoweave Cloak",
+     "Virtuous Gown",
+     "Dryad's Wrist Bindings",
+     "Virtuous Hands",
+     "Belt of the Archmage",
+     "Virtuous Leggings",
+     "Virtuous Slippers",
+     "Elemental Focus Band",
+     "Songstone of Ironforge",
+     "Weakness Analyzer",
+     "Briarwood Reed",
+     "Ironbark Staff",
+     null,
+     "Bonecreeper Stylus"
+    ],
+    "ilvl": 62.2
+   },
+   "forced": {
+    "at": "2026-12-01T12:18:02",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "13001@10": -0.00351,
+     "275738@10": -0.00447,
+     "22339@10": -0.00528,
+     "276073@10": -0.00481,
+     "272406@10": -0.00512,
+     "22433@10": -0.0065,
+     "288931@10": -0.00744,
+     "13392@10": -0.00754,
+     "17045@10": -0.00771,
+     "6440@10": -0.00813,
+     "19522@10": -0.00751,
+     "20006@10": -0.00912,
+     "16058@10": -0.00889,
+     "7553@10": -0.00968,
+     "22334@10": -0.00947,
+     "13345@10": -0.00915,
+     "281635@10": -0.01044,
+     "11824@10": -0.01058,
+     "19325@10": -0.01049,
+     "272407@10": -0.0107,
+     "22257@10": -0.01269,
+     "282080@10": -0.01489,
+     "18345@10": -0.01614,
+     "6693@10": -0.01879,
+     "942@10": -0.01936,
+     "18314@10": -0.01148,
+     "280015@10": -0.0136,
+     "13283@10": -0.01394
+    },
+    "screen": {
+     "13001@10": -0.00338,
+     "275738@10": -0.00464,
+     "22339@10": -0.0048,
+     "276073@10": -0.00466,
+     "272406@10": -0.00484,
+     "22433@10": -0.00615,
+     "288931@10": -0.00691,
+     "13392@10": -0.00734,
+     "17045@10": -0.00763,
+     "6440@10": -0.00784,
+     "19522@10": -0.0074,
+     "20006@10": -0.00859,
+     "16058@10": -0.00875,
+     "7553@10": -0.00915,
+     "22334@10": -0.00934,
+     "13345@10": -0.00914,
+     "281635@10": -0.01026,
+     "11824@10": -0.01031,
+     "19325@10": -0.01012,
+     "272407@10": -0.01034,
+     "22257@10": -0.01272,
+     "18314@10": -0.01116
+    },
+    "seed1": {
+     "13001@10": -0.00345,
+     "275738@10": -0.00463,
+     "22339@10": -0.00483,
+     "276073@10": -0.00476,
+     "272406@10": -0.00486
+    },
+    "seed2": {
+     "13001@10": -0.00341,
+     "275738@10": -0.00458,
+     "22339@10": -0.00503,
+     "276073@10": -0.00467,
+     "272406@10": -0.00496
+    },
+    "winner": 13001,
+    "winner_name": "Maiden's Circle",
+    "winner_gains_vs_shown": [
+     -0.00345,
+     -0.00341
+    ],
+    "runner_up": 275738,
+    "runner_up_name": "Jereman's Bauble",
+    "runner_up_less": 0.00117,
+    "dps_shown": [
+     670.4006001787211,
+     670.7128482320908
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Jereman's Bauble by 0.12%",
+    "date": "2026-12-01"
+   }
   },
   "prebis-horde": {
    "list": "True Pre-BiS",
@@ -15203,8 +15711,8 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis-horde.gear.json",
    "date": "2026-11-26",
    "setting": "raid",
-   "chosen": "all-slots",
-   "ilvl": 62.2,
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Jereman's Bauble by 0.12%",
+   "ilvl": 61.9,
    "trinkets": [
     "Weakness Analyzer",
     "Briarwood Reed"
@@ -15220,7 +15728,7 @@
     "Belt of the Archmage",
     "Virtuous Leggings",
     "Virtuous Slippers",
-    "Elemental Focus Band",
+    "Maiden's Circle",
     "Eye of Orgrimmar",
     "Weakness Analyzer",
     "Briarwood Reed",
@@ -16361,7 +16869,8 @@
      "tier05"
     ],
     "10": [
-     "world_drop"
+     "container",
+     "container"
     ],
     "11": [
      "quest"
@@ -16388,7 +16897,32 @@
      "pvp": true
     }
    },
-   "faction_alternatives": [],
+   "faction_alternatives": [
+    {
+     "slot": 11,
+     "item": 12545,
+     "name": "Eye of Orgrimmar",
+     "faction": "Horde",
+     "for": "Alliance",
+     "how": "the other side's item with the same stats",
+     "alternative": 12543,
+     "alternative_name": "Songstone of Ironforge",
+     "value": 10.48,
+     "alternative_value": 10.48
+    },
+    {
+     "slot": 14,
+     "item": 20220,
+     "name": "Ironbark Staff",
+     "faction": "Horde",
+     "for": "Alliance",
+     "how": "the other side's item with the same stats",
+     "alternative": 20069,
+     "alternative_name": "Ironbark Staff",
+     "value": 51.13,
+     "alternative_value": 51.13
+    }
+   ],
    "pvp_alternatives": [
     {
      "slot": 5,
@@ -16414,7 +16948,7 @@
      "Tarnished Undermine Reals": 200
     }
    },
-   "chosen_source": "the picker",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Jereman's Bauble by 0.12%",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
@@ -16611,12 +17145,6 @@
     ]
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "known: the full True Pre-BiS set, slot by slot for the Horde",
-    "margin": 0.0,
-    "same_items": true,
-    "close_call": false
-   },
    "side": "Horde",
    "effect_items": {
     "screen": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis.gear.json",
@@ -16666,7 +17194,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.2,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, the first set of its kind (no base for the guard's race), at or above its known positive, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -16683,7 +17211,130 @@
    "scores_are": "the make's ratios to its all-slots candidate, seed 1 (race_seed1) and seed 2 (confirm_seed2)",
    "enchant_ties": {},
    "enchant_optional": [],
-   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's"
+   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's",
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     -0.00345,
+     -0.00341
+    ]
+   },
+   "before_feedback": {
+    "chosen": "all-slots",
+    "chosen_source": "the picker",
+    "names": [
+     "Virtuous Cowl",
+     "Orb of the Darkmoon",
+     "Virtuous Epaulets",
+     "Arcanoweave Cloak",
+     "Virtuous Gown",
+     "Dryad's Wrist Bindings",
+     "Virtuous Hands",
+     "Belt of the Archmage",
+     "Virtuous Leggings",
+     "Virtuous Slippers",
+     "Elemental Focus Band",
+     "Eye of Orgrimmar",
+     "Weakness Analyzer",
+     "Briarwood Reed",
+     "Ironbark Staff",
+     null,
+     "Bonecreeper Stylus"
+    ],
+    "ilvl": 62.2
+   },
+   "forced": {
+    "at": "2026-12-01T12:18:31",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "13001@10": -0.00351,
+     "275738@10": -0.00447,
+     "22339@10": -0.00528,
+     "276073@10": -0.00481,
+     "272406@10": -0.00512,
+     "22433@10": -0.0065,
+     "288931@10": -0.00744,
+     "13392@10": -0.00754,
+     "17045@10": -0.00771,
+     "6440@10": -0.00813,
+     "19518@10": -0.00751,
+     "20006@10": -0.00912,
+     "16058@10": -0.00889,
+     "7553@10": -0.00968,
+     "22334@10": -0.00947,
+     "13345@10": -0.00915,
+     "281635@10": -0.01044,
+     "11824@10": -0.01058,
+     "19325@10": -0.01049,
+     "272407@10": -0.0107,
+     "22257@10": -0.01269,
+     "282080@10": -0.01489,
+     "18345@10": -0.01614,
+     "6693@10": -0.01879,
+     "942@10": -0.01936,
+     "18314@10": -0.01148,
+     "280015@10": -0.0136,
+     "13283@10": -0.01394
+    },
+    "screen": {
+     "13001@10": -0.00338,
+     "275738@10": -0.00464,
+     "22339@10": -0.0048,
+     "276073@10": -0.00466,
+     "272406@10": -0.00484,
+     "22433@10": -0.00615,
+     "288931@10": -0.00691,
+     "13392@10": -0.00734,
+     "17045@10": -0.00763,
+     "6440@10": -0.00784,
+     "19518@10": -0.0074,
+     "20006@10": -0.00859,
+     "16058@10": -0.00875,
+     "7553@10": -0.00915,
+     "22334@10": -0.00934,
+     "13345@10": -0.00914,
+     "281635@10": -0.01026,
+     "11824@10": -0.01031,
+     "19325@10": -0.01012,
+     "272407@10": -0.01034,
+     "22257@10": -0.01272,
+     "18314@10": -0.01116
+    },
+    "seed1": {
+     "13001@10": -0.00345,
+     "275738@10": -0.00463,
+     "22339@10": -0.00483,
+     "276073@10": -0.00476,
+     "272406@10": -0.00486
+    },
+    "seed2": {
+     "13001@10": -0.00341,
+     "275738@10": -0.00458,
+     "22339@10": -0.00503,
+     "276073@10": -0.00467,
+     "272406@10": -0.00496
+    },
+    "winner": 13001,
+    "winner_name": "Maiden's Circle",
+    "winner_gains_vs_shown": [
+     -0.00345,
+     -0.00341
+    ],
+    "runner_up": 275738,
+    "runner_up_name": "Jereman's Bauble",
+    "runner_up_less": 0.00117,
+    "dps_shown": [
+     670.4006001787211,
+     670.7128482320908
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Jereman's Bauble by 0.12%",
+    "date": "2026-12-01"
+   }
   },
   "bis-alliance": {
    "list": "True BiS",
@@ -18184,7 +18835,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.3,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, the first set of its kind (no base for the guard's race), at or above its known positive, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -19713,7 +20364,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.2,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, the first set of its kind (no base for the guard's race), at or above its known positive, no empty slot to fill (deep-runs/guard_pass_1127.py)",

@@ -1327,7 +1327,7 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "commit": "03b1a2c1e",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
@@ -3587,7 +3587,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
    "miss_check": {
@@ -5820,7 +5820,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
    "miss_check": {
@@ -6153,8 +6153,8 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-prebis-nopvp.gear.json",
    "date": "2026-11-26",
    "setting": "raid",
-   "chosen": "all-slots",
-   "ilvl": 61.1,
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Eye of Orgrimmar the best legal candidate on three seeds (12000 fights, the page setting), ahead of Rune Band of Wizardry by 0.00%",
+   "ilvl": 60.8,
    "trinkets": [
     "Weakness Analyzer",
     "Eye of the Beast"
@@ -6170,7 +6170,7 @@
     "Belt of the Archmage",
     "Leggings of Torment",
     "Virtuous Slippers",
-    "Elemental Focus Band",
+    "Eye of Orgrimmar",
     "Songstone of Ironforge",
     "Weakness Analyzer",
     "Eye of the Beast",
@@ -6853,7 +6853,7 @@
      "tier05"
     ],
     "10": [
-     "world_drop"
+     "quest"
     ],
     "11": [
      "quest"
@@ -6879,16 +6879,28 @@
    },
    "faction_alternatives": [
     {
+     "slot": 10,
+     "item": 12545,
+     "name": "Eye of Orgrimmar",
+     "faction": "Horde",
+     "for": "Alliance",
+     "how": "the best other item by the weights",
+     "alternative": 21563,
+     "alternative_name": "Don Rodrigo's Band",
+     "value": 12.15,
+     "alternative_value": 12.36
+    },
+    {
      "slot": 11,
      "item": 12543,
      "name": "Songstone of Ironforge",
      "faction": "Alliance",
      "for": "Horde",
-     "how": "the other side's item with the same stats",
-     "alternative": 12545,
-     "alternative_name": "Eye of Orgrimmar",
+     "how": "the best other item by the weights",
+     "alternative": 21563,
+     "alternative_name": "Don Rodrigo's Band",
      "value": 12.15,
-     "alternative_value": 12.15
+     "alternative_value": 12.36
     }
    ],
    "pvp_alternatives": [],
@@ -6897,7 +6909,7 @@
      "Tarnished Undermine Reals": 200
     }
    },
-   "chosen_source": "the picker (the full True Pre-BiS set, slot by slot without PvP tied: 1.0002 against 1.0 on seed 2, inside 0.2%)",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Eye of Orgrimmar the best legal candidate on three seeds (12000 fights, the page setting), ahead of Rune Band of Wizardry by 0.00%",
    "ladder_case": "own make",
    "known_tie": {
     "known": "known: the full True Pre-BiS set, slot by slot without PvP",
@@ -7445,12 +7457,6 @@
     ]
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "known: the full True Pre-BiS set, slot by slot without PvP",
-    "margin": -0.00019,
-    "same_items": false,
-    "close_call": false
-   },
    "guard": {
     "new_dps": 788.28,
     "previous_dps": 776.19,
@@ -7493,7 +7499,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.5,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -7558,7 +7564,135 @@
     ]
    },
    "enchant_optional": [],
-   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's"
+   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's",
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     -0.0001,
+     -9e-05,
+     -9e-05
+    ]
+   },
+   "before_feedback": {
+    "chosen": "all-slots",
+    "chosen_source": "the picker (the full True Pre-BiS set, slot by slot without PvP tied: 1.0002 against 1.0 on seed 2, inside 0.2%)",
+    "names": [
+     "Virtuous Cowl",
+     "Dark Advisor's Pendant",
+     "Mantle of the Timbermaw",
+     "Arcanoweave Cloak",
+     "Robe of Winter Night",
+     "Netherpearl Cuffs",
+     "Gloves of Spell Mastery",
+     "Belt of the Archmage",
+     "Leggings of Torment",
+     "Virtuous Slippers",
+     "Elemental Focus Band",
+     "Songstone of Ironforge",
+     "Weakness Analyzer",
+     "Eye of the Beast",
+     "Nanaya's Control Spire",
+     null,
+     "Skul's Ghastly Touch"
+    ],
+    "ilvl": 61.1
+   },
+   "forced": {
+    "at": "2026-12-01T12:20:57",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "12545@10": -0.00018,
+     "22433@10": -0.00032,
+     "22339@10": 0.00222,
+     "272406@10": 0.00217,
+     "13001@10": -0.00326,
+     "276073@10": -0.00429,
+     "275738@10": -0.00429,
+     "288931@10": -0.00562,
+     "1980@10": -0.00597,
+     "17045@10": -0.00631,
+     "22326@10": -0.00591,
+     "13392@10": -0.00696,
+     "16058@10": -0.0071,
+     "6440@10": -0.00692,
+     "274295@10": -0.00719,
+     "7553@10": -0.00746,
+     "13098@10": -0.00711,
+     "13217@10": -0.00711,
+     "18103@10": -0.00731,
+     "13345@10": -0.00763,
+     "22257@10": -0.01111,
+     "282080@10": -0.01174,
+     "18345@10": -0.0132,
+     "942@10": -0.01541,
+     "1447@10": -0.01541,
+     "18314@10": -0.00399,
+     "280015@10": -0.00497,
+     "17713@10": -0.00581
+    },
+    "screen": {
+     "12545@10": -0.00016,
+     "22433@10": -0.0003,
+     "22339@10": 0.00064,
+     "272406@10": 0.00059,
+     "13001@10": -0.00318,
+     "276073@10": -0.00429,
+     "275738@10": -0.00429,
+     "288931@10": -0.00567,
+     "1980@10": -0.00591,
+     "17045@10": -0.00628,
+     "22326@10": -0.00599,
+     "13392@10": -0.00694,
+     "16058@10": -0.00701,
+     "6440@10": -0.0069,
+     "274295@10": -0.0073,
+     "7553@10": -0.0075,
+     "13098@10": -0.00709,
+     "13217@10": -0.00709,
+     "18103@10": -0.00735,
+     "13345@10": -0.00757,
+     "18314@10": -0.00554,
+     "280015@10": -0.00665,
+     "17713@10": -0.00737
+    },
+    "seed1": {
+     "12545@10": -0.0001,
+     "22433@10": -0.00049,
+     "22339@10": 7e-05,
+     "272406@10": -0.0
+    },
+    "seed2": {
+     "12545@10": -9e-05,
+     "22433@10": -0.00046,
+     "22339@10": -0.00035,
+     "272406@10": -0.00049
+    },
+    "seed3": {
+     "12545@10": -9e-05,
+     "22339@10": -0.0001
+    },
+    "winner": 12545,
+    "winner_name": "Eye of Orgrimmar",
+    "winner_gains_vs_shown": [
+     -0.0001,
+     -9e-05,
+     -9e-05
+    ],
+    "runner_up": 22339,
+    "runner_up_name": "Rune Band of Wizardry",
+    "runner_up_less": 4e-05,
+    "dps_shown": [
+     813.7776462722635,
+     814.3305361928392
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Eye of Orgrimmar the best legal candidate on three seeds (12000 fights, the page setting), ahead of Rune Band of Wizardry by 0.00%",
+    "date": "2026-12-01"
+   }
   },
   "bis-nopvp": {
    "list": "True BiS",
@@ -8755,7 +8889,7 @@
      "tier05"
     ],
     "10": [
-     "world_drop"
+     "summon_boss"
     ],
     "11": [
      "quest"
@@ -9385,12 +9519,6 @@
     ]
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "known: the full True BiS set, slot by slot without PvP+trinkets",
-    "margin": 0.0005,
-    "same_items": true,
-    "close_call": false
-   },
    "guard": {
     "new_dps": 789.78,
     "previous_dps": 777.57,
@@ -9433,13 +9561,48 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.8,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
    "enchant_ties": {},
    "enchant_optional": [],
-   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's"
+   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's",
+   "feedback_race": {
+    "restored": true
+   },
+   "before_feedback": {
+    "chosen": "the one-slot pool pass (2026-11-27, (o2)): the True Pre-BiS set in slot all, ahead of the shown set on both seeds (+2.12% / +2.08%, 12000 fights)",
+    "chosen_source": "the one-slot pool pass (2026-11-27, (o2)): the True Pre-BiS set in slot all, ahead of the shown set on both seeds (+2.12% / +2.08%, 12000 fights)",
+    "names": [
+     "Virtuous Cowl",
+     "Dark Advisor's Pendant",
+     "Virtuous Epaulets",
+     "Arcanoweave Cloak",
+     "Robe of Winter Night",
+     "Dryad's Wrist Bindings",
+     "Gloves of Spell Mastery",
+     "Belt of the Archmage",
+     "Leggings of Torment",
+     "Virtuous Slippers",
+     "Don Rodrigo's Band",
+     "Songstone of Ironforge",
+     "Weakness Analyzer",
+     "Eye of the Beast",
+     "Ironbark Staff",
+     null,
+     "Skul's Ghastly Touch"
+    ],
+    "ilvl": 61.8
+   },
+   "restored": {
+    "date": "2026-12-01",
+    "how": "restored to its state before pass (b) of 2026-12-01 (raidsim/gear-links.json as written at 11:50); (b) had adopted the main True Pre-BiS set, PvP items and all, through a whole-set candidate guarded by the main list's rules",
+    "checked": [
+     "content hash 3cae133155b21820 = the alternative race's 3cae133155b21820 (before (b))",
+     "enchants resolve per slot"
+    ]
+   }
   },
   "dungeon-alliance": {
    "list": "Easy Pre-BiS",
@@ -10731,7 +10894,7 @@
     "fights": 12000,
     "kept": "reference"
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 0.8,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -12047,7 +12210,7 @@
     "fights": 12000,
     "kept": "reference"
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 0.8,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -13911,7 +14074,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.3,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)"
@@ -15800,7 +15963,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.3,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -17707,7 +17870,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.3,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)"
@@ -19639,7 +19802,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.3,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -22103,7 +22266,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.5,
    "made_set_slots": [],
    "guard_version": "guard-2026-11-24b",
@@ -24614,7 +24777,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.6,
    "made_set_slots": [],
    "guard_version": "guard-2026-11-24b",

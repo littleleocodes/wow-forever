@@ -107,7 +107,7 @@ def trinket_lines(P):
     o = ["## Trinkets", "",
          "The trinket pair in each spec's own gear sets (damage specs and tanks: raced in the community simulator; healers: by the healer "
          "lab's stat weights). Each opens its Wowhead page.", "",
-         "| Spec | Pre-BiS | Phase 1 BiS |", "|---|---|---|"]
+         "| Spec | True Pre-BiS | True BiS |", "|---|---|---|"]
     n = 0
     for cls, spec, b, r, h in sorted(P, key=lambda x: (x[0], x[1])):
         role = "|tank" if r.get("tank") else "|heal" if b.get("role") == "healer" else ""

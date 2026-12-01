@@ -160,7 +160,7 @@
   },
   "priest": {
     "shadow-dps": {
-      "apl_opt_raid": "_reference/data/raidsim/apls/priest/shadow-dps-raid.apl.json",
+      "apl_opt_raid": "_reference/data/raidsim/apls/priest/upstream/shadow-testing.apl.json",
       "apl_opt": "_reference/data/raidsim/apls/priest/shadow-dps.apl.json",
       "sim_class": "ClassPriest",
       "sim_spec": "priest/dps",
@@ -608,7 +608,7 @@
       "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
       "self_debuffs": {"hunters_mark": true},
       "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches.",
-      "builds": ["survival-raptor-raid", "melee-survival-raid"],
+      "builds": ["survival-raptor-raid", "melee-survival-raid", "beast-survival-sv-melee-preset-raid"],
       "rotation_only": true,
       "preset_names": ["SV Melee"],
       "rotation_note": "2026-11-20 evening: base switched to the official simulator's own melee rotation (hunter_svpet_switch_1120.py): the parity race with Hunter's Mark fixed, full raid, 10,000 fights, seeds 1 / 2, our options: survival-raptor-raid +4.06% (915.6 / 915.3 against 879.7 / 879.8), melee-survival-raid +7.7% under it. Earlier notes describe the rotation it replaces. Survival with the simulator's option set (2026-11-20, the audit's (a) on H6): melee-dps's gear and tuned rotations (copied, with their record), a Raptor out at Faster Attack II as the simulator's SV Melee build file has it. melee-dps keeps the petless set for Beast-Survival (Lone Wolf): one option set per page."
@@ -616,7 +616,7 @@
   },
   "rogue": {
     "combat-swords-raid": {
-      "apl_opt_raid": "_reference/data/raidsim/apls/rogue/combat-swords-raid-raid.apl.json",
+      "apl_opt_raid": "_reference/data/raidsim/apls/rogue/upstream/combat-configurable.apl.json",
       "sim_class": "ClassRogue",
       "sim_spec": "rogue/dps",
       "profile": "raid-dps",
@@ -633,23 +633,24 @@
         }
       },
       "consumables": {
-        "battleElixirId": 13452,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8412,
-        "dragonbreathChili": true,
-        "foodId": 13928,
+        "foodId": 13932,
+        "potId": 250943,
         "conjuredId": 7676,
-        "mhImbueId": 26891,
-        "ohImbueId": 27186,
-        "goblinSapper": true,
-        "extraMhImbueId": 22756,
-        "extraOhImbueId": 16138
+        "elixirIds": [13452],
+        "extraIds": [12217, 12451, 12460, 8412],
+        "mhWeaponImbueId": 8928,
+        "mhImbueId": 12404,
+        "ohWeaponImbueId": 8985,
+        "ohImbueId": 12404
       },
-      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
-      "builds": ["combat-swords-raid", "opt-combat-swords-raid-raid-dps"],
+      "consumables_note": {
+        "dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build",
+        "written": "2026-12-01 (the audit session's word): the consumable pass's end set as raced (2026-12-01T06:21:17, deep-runs/cons-entry-1130.json, pick combat-venom-preset-raid), in the proper fields. Removed from the baseline: Deadly Poison V (not now: taught by \"Handbook of Deadly Poison V\", a class book (Ruins of Ahn'Qiraj in Classic); the trainer-ranks finding); Goblin Sapper Charge (an explosive: never in a page number); Elemental Sharpening Stone (not now: its plans (18264) drop only from Molten Core bosses (Golemagg, Garr); a True BiS-era consumable). Adopted: Deadly Poison IV +7.03% / +7.00%; Major Frenzy Potion +0.99% / +1.00%; Dense Sharpening Stone +0.95% / +0.95%; Poached Sunscale Salmon +0.58% / +0.58%. Held: Flask of Supreme Power, Bogling Root, Elixir of Minor Force, Greater Arcane Elixir. Tie: the off hand's stone: Dense Sharpening Stone or Shadow Oil (a tie: +0.004% / +0.042%; the page line prints both)."
+      },
+      "builds": ["combat-venom-preset-raid", "combat-swords-raid", "opt-combat-swords-raid-raid-dps"],
       "not_measured": {"Murder": "+4% against Humanoid and Giant targets only (beta tooltip); the simulator's standard target is neither, so the removal run reads 0. Raid value = 30% of the bonus (assumed share of raid boss fights against those types: Zul'Gurub's trolls, several Molten Core and AQ40 bosses; not Blackwing Lair's dragonkin or Naxxramas's undead)."},
-      "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches."
+      "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches.",
+      "rotation_note": "2026-12-01: the raid rotation is the simulator's own Configurable rotation for the Combat Venom preset (_reference/data/raidsim/apls/rogue/upstream/combat-configurable.apl.json), Combat's pick by simulator-first; ours (_reference/data/raidsim/apls/rogue/combat-swords-raid-raid.apl.json) kept in its file, +0.33% / +0.33% ahead for the preset (under the 0.5% bar)."
     },
     "combat-daggers-raid": {
       "apl_opt_raid": "_reference/data/raidsim/apls/rogue/combat-daggers-raid-raid.apl.json",
@@ -775,17 +776,16 @@
       },
       "consumables": {
         "flaskId": 13510,
-        "battleElixirId": 13452,
-        "strengthBuffId": 12451,
-        "attackPowerBuffId": 12460,
-        "zanzaId": 8410,
-        "alcoholId": 21151,
-        "dragonbreathChili": true,
         "foodId": 20452,
-        "mhImbueId": 22756,
-        "potId": 13442
+        "potId": 13442,
+        "elixirIds": [13452],
+        "extraIds": [12217, 12451, 12460, 8410, 21151],
+        "mhImbueId": 12404
       },
-      "consumables_note": {"dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build"},
+      "consumables_note": {
+        "dragonbreathChili": "kept: real in game, not scored by the simulator: the simulator implements Dragonbreath Chili (item 12217: the proc and its fire damage, sim/common/forever/consumables_dragonbreath_chili.go), but our bench drops the field as missing from the simulator's catalogue (a note of 2026-10-18 the simulator has outgrown): a bug of ours, fixed with the bench's next build",
+        "written": "2026-12-01 (the audit session's word): the consumable pass's end set as raced (2026-12-01T02:13:57, deep-runs/cons-entry-1130.json, pick fury-open-raid), in the proper fields. Removed from the baseline: Elemental Sharpening Stone (not now: its plans (18264) drop only from Molten Core bosses (Golemagg, Garr); a True BiS-era consumable). Adopted: Dense Sharpening Stone +0.86% / +0.86%. Held: Flask of Supreme Power."
+      },
       "builds": ["arms-2h-raid", "opt-arms-2h-raid-raid-dps", "fury-open-raid"]
     },
     "fury-dw-raid": {
@@ -1011,9 +1011,7 @@
       "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches."
     },
     "enhancement-dps": {
-      "buffs_off": ["windfury_totem"],
-      "never_buffs": ["windfury_totem"],
-      "apl_opt_raid": "_reference/data/raidsim/apls/shaman/enhancement-dps-raid.apl.json",
+      "apl_opt_raid": "_reference/data/raidsim/apls/shaman/upstream/enhancement-default.apl.json",
       "apl_opt": "_reference/data/raidsim/apls/shaman/enhancement-dps.apl.json",
       "sim_class": "ClassShaman",
       "sim_spec": "shaman/enhancement",
@@ -1067,15 +1065,14 @@
         "flaskId": 13512,
         "spellPowerElixirId": 13454,
         "schoolElixirId": 6373,
-        "guardianElixirId": 20007,
         "strengthBuffId": 12451,
         "attackPowerBuffId": 12460,
         "zanzaId": 8423,
         "foodId": 18254,
         "potId": 13444,
-        "conjuredId": 12662,
-        "mhImbueId": 25122
+        "conjuredId": 12662
       },
+      "consumables_note": "2026-11-30 (the audit session): Mageblood Elixir (20007) and Brilliant Wizard Oil (25122, the fork's id of 20749) removed without a race: not now (Zandalar Tribe; no Zul'Gurub). No build, no preset: nothing reaches a page.",
       "self_buffs": {"mana_spring_totem": "TristateEffectRegular"},
       "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches.",
       "builds": [],
@@ -1086,7 +1083,7 @@
   },
   "druid": {
     "balance-dps": {
-      "apl_opt_raid": "_reference/data/raidsim/apls/druid/balance-dps-raid.apl.json",
+      "apl_opt_raid": "_reference/data/raidsim/apls/druid/upstream/balance-default.apl.json",
       "apl_opt": "_reference/data/raidsim/apls/druid/balance-dps.apl.json",
       "sim_class": "ClassDruid",
       "sim_spec": "druid/balance",
@@ -1114,7 +1111,7 @@
         "extraIds": [8423],
         "mhImbueId": 20750
       },
-      "builds": ["balance-moonkin-raid", "opt-balance-dps-raid-dps"],
+      "builds": ["balance-eclipse-preset-raid", "balance-moonkin-raid", "opt-balance-dps-raid-dps"],
       "buffs_off": ["moonkin_aura"],
       "self_buffs": {"gift_of_the_wild": true},
       "self_note": "Training dummy (2026-09-27): the main runs of the Forever DPS specs use a boss-level dummy with only your own buffs: what the class code adds itself (talent auras, Arcane Brilliance, the priest buffs, the shout, curse, totems and imbues in the rotation), the spec's standard consumables, and self_buffs / self_debuffs: buffs this class casts on itself that the simulator only has as raid switches."

@@ -15,13 +15,16 @@
   "rotation": "_reference/data/raidsim/apls/warrior/prot-tank-raid.apl.json",
   "reference": {
    "build": "prot-raid-tank",
-   "threat": 1581.2731295603785,
-   "dtps": 315.9014978080933,
+   "threat": 1745.1432075029802,
+   "dtps": 242.99765138911238,
    "fights": 20000,
    "seed": 77,
-   "gear": "_reference/data/raidsim/gear_sets/forever/warrior-protection-prebis-2e6e77d.gear.json",
+   "gear": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+   "gear_sha": "26f45aa9574ebbcb",
+   "target": "Beast",
    "simulator": "wowsims/forever 03b1a2c1e",
-   "missing_gear": []
+   "date": "2026-11-30",
+   "note": "(d2): the reference build in the class's True Pre-BiS tank list set, measured in the page run's config (page_setting.py); the old reference under old_reference translates older values"
   },
   "standard_gear": "_reference/data/raidsim/gear_sets/forever/warrior-protection-prebis-2e6e77d.gear.json",
   "prebis": {
@@ -5179,6 +5182,16 @@
     "StatBlockValue": 38,
     "StatArmor": 5507
    }
+  },
+  "old_reference": {
+   "build": "prot-raid-tank",
+   "threat": 1581.2731295603785,
+   "dtps": 315.9014978080933,
+   "fights": 20000,
+   "seed": 77,
+   "gear": "_reference/data/raidsim/gear_sets/forever/warrior-protection-prebis-2e6e77d.gear.json",
+   "simulator": "wowsims/forever 03b1a2c1e",
+   "missing_gear": []
   }
  },
  "paladin": {
@@ -5188,13 +5201,16 @@
   "rotation": "_reference/data/raidsim/apls/paladin/prot-tank-raid.apl.json",
   "reference": {
    "build": "prot-tank",
-   "threat": 1049.8607671972368,
-   "dtps": 295.0222380193293,
+   "threat": 1182.6818050798665,
+   "dtps": 195.16053929892954,
    "fights": 20000,
    "seed": 77,
-   "gear": "_reference/data/raidsim/gear_sets/forever/paladin-protection-default.gear.json",
+   "gear": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-prebis.gear.json",
+   "gear_sha": "dfe446dc18d31991",
+   "target": "Beast",
    "simulator": "wowsims/forever 03b1a2c1e",
-   "missing_gear": []
+   "date": "2026-11-30",
+   "note": "(d2): the reference build in the class's True Pre-BiS tank list set, measured in the page run's config (page_setting.py); the old reference under old_reference translates older values"
   },
   "standard_gear": "_reference/data/raidsim/gear_sets/forever/paladin-protection-default.gear.json",
   "prebis": {
@@ -11674,6 +11690,16 @@
     "StatArmor": 6322,
     "StatBonusArmor": 320
    }
+  },
+  "old_reference": {
+   "build": "prot-tank",
+   "threat": 1049.8607671972368,
+   "dtps": 295.0222380193293,
+   "fights": 20000,
+   "seed": 77,
+   "gear": "_reference/data/raidsim/gear_sets/forever/paladin-protection-default.gear.json",
+   "simulator": "wowsims/forever 03b1a2c1e",
+   "missing_gear": []
   }
  },
  "druid": {
@@ -11683,13 +11709,16 @@
   "rotation": "_reference/data/raidsim/apls/druid/feral-bear-tank-raid.apl.json",
   "reference": {
    "build": "feral-bear-tank",
-   "threat": 988.6120025588202,
-   "dtps": 406.1158554646647,
+   "threat": 1112.593384969006,
+   "dtps": 402.91842822946114,
    "fights": 20000,
    "seed": 77,
-   "gear": "ui/specs/druid/feralbear/gear_sets/default.gear.json",
+   "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
+   "gear_sha": "1e9255cfb0476d04",
+   "target": "Beast",
    "simulator": "wowsims/forever 03b1a2c1e",
-   "missing_gear": []
+   "date": "2026-11-30",
+   "note": "(d2): the reference build in the class's True Pre-BiS tank list set, measured in the page run's config (page_setting.py); the old reference under old_reference translates older values"
   },
   "standard_gear": "ui/specs/druid/feralbear/gear_sets/default.gear.json",
   "prebis": {
@@ -18431,6 +18460,16 @@
     "StatArmor": 1151,
     "StatBonusArmor": 200
    }
+  },
+  "old_reference": {
+   "build": "feral-bear-tank",
+   "threat": 988.6120025588202,
+   "dtps": 406.1158554646647,
+   "fights": 20000,
+   "seed": 77,
+   "gear": "ui/specs/druid/feralbear/gear_sets/default.gear.json",
+   "simulator": "wowsims/forever 03b1a2c1e",
+   "missing_gear": []
   }
  }
 }

@@ -2,9 +2,11 @@
 
 [Shaman](../README.md) > [Raid (group)](README.md) > Elemental
 
-**✅ Recommended** for raid (the best shaman spec here, or within 3% of it).
-
 **[Elemental (optimized)](../research/raid/builds/opt-elemental-dps-raid-dps.md)** (31/11/9) — [open the talent tree](https://talentsforever.com/shaman/60/5500331003011351-05500001-0522-12)
+
+**Points with no effect on a boss:** **Elemental Reach** (1; on trash: increases the range of your Lightning Bolt, Chain Lightning, and Fire Nova spells by 6 yards) is a tier point for **Elemental Fury**; **Eye of the Storm** (3; on trash: gives your Lightning Bolt and Chain Lightning spells a 70% chance to not lose casting time when you take damage) is a tier point for **Call of Thunder**.
+
+**Taken for raid utility:** **Natural Grace** (2) changes nothing the raid simulator measures: it is there for threat.
 
 ## How to play
 
@@ -21,7 +23,7 @@
 
 **Advanced: your cooldowns and extras.** Once the list above feels easy, add these:
 
-- **Chain Lightning**: part of the rotation (about 16 times a fight)
+- **Chain Lightning**: part of the rotation (about 13 times a fight)
 - **Lightning Mastery**: a cooldown, use it at the start of the fight and again whenever it is ready (about 1 time a fight)
 - Use your trinkets and a potion together with your big cooldowns.
 
@@ -29,16 +31,16 @@
 
 ## Why this rotation
 
-**Lightning Bolt** fills every gap. Around it you keep a **Searing Totem** down and **Flame Shock** ticking, and cast **Chain Lightning** when two or more enemies stand together or when your mana is ahead of the time left. You play the same list from pull to kill. The official simulator ships no Elemental rotation, so this is the project's own: built on the deleted ElliotWood/Forever fork's preset and tuned in a full raid in 17 passes from 2026-09-28 to 2026-11-17; the play check of 2026-11-20 took out two lines that cast nothing (Lava Burst, no longer in Forever's spellbook, and an id the simulator does not know). This 29/22/0 build takes no **Lightning Mastery**. In a 3-minute raid fight: **Lightning Bolt** 68 casts, **Chain Lightning** 13, **Flame Shock** 9, **Searing Totem** 4; **Lightning Bolt** 68% of the damage, **Chain Lightning** 14%, **Flame Shock** 13%, **Searing Totem** 4%.
+**Lightning Bolt** fills every gap. Around it you keep a **Searing Totem** down and **Flame Shock** ticking, and cast **Chain Lightning** when two or more enemies stand together or when your mana is ahead of the time left. You play the same list from pull to kill. The official simulator ships no Elemental rotation, so this is the project's own: built on the deleted ElliotWood/Forever fork's preset and tuned in a full raid in 17 passes from 2026-09-28 to 2026-11-17; the play check of 2026-11-20 took out two lines that cast nothing (Lava Burst, no longer in Forever's spellbook, and an id the simulator does not know). This 31/11/9 build takes **Lightning Mastery**: about one and a half times a fight it gives 15 seconds of **Lightning Bolt** casts 0.5 seconds faster and **Chain Lightning** without its cooldown. In a 3-minute raid fight: **Lightning Bolt** 71 casts, **Chain Lightning** 13, **Flame Shock** 9, **Searing Totem** 4; **Lightning Bolt** 70% of the damage, **Chain Lightning** 14%, **Flame Shock** 11%, **Searing Totem** 4%.
 
 **Why it works**
 
 - **Searing Totem** first: a new one when the old has 2 seconds or less left, so it never lapses (it lasts 55 seconds, 4 a fight), but none in the last 10 seconds. It shoots an enemy within 20 yards; the simulator stands you 15 yards from the boss. It is 4% of your damage, with **Call of Flame**'s 15% and **Elemental Fury**'s bigger crits on it.
-- **Flame Shock** whenever it is off the boss: 13% of your damage. With 3 points in **Call of Flame** it lasts 21 seconds and hits 15% harder, so it is recast about every 21 seconds; the shocks' cooldown (5.6 seconds with 2 points in **Reverberation**) never holds it up.
+- **Flame Shock** whenever it is off the boss: 11% of your damage. With 3 points in **Call of Flame** it lasts 21 seconds and hits 15% harder, so it is recast about every 21 seconds; the shocks' 6-second cooldown never holds it up.
 - Then your cooldowns and a potion: the simulated gear's trinkets (Talisman of Ephemeral Power twice a fight, Weakness Analyzer once) and a Demonic Rune (twice) whenever ready, a Major Mana Potion below 80% mana (about twice). This build has no class cooldown on that line.
 - **Chain Lightning** (6-second cooldown) on two or more targets whenever it is ready, and on one target while your mana is at least 50 for every second of the fight left (3,000 mana with a minute to go): 13 casts, 14% of your damage. On one target it deals about 8% more per cast than a **Lightning Bolt** in the same 2 seconds (this build's full-raid damage per cast), but costs 315 mana against 220, so on one target the list casts it only while you have mana to spare by that rule. Our rotation search lowered the threshold from 100 to 50 a second on 2026-11-04 (+2.2% on two seeds), and the list no longer saves Clearcasting for **Chain Lightning**.
-- **Lightning Bolt** is the filler, 68 casts and 68% of your damage, at the top rank (rank 10); the list drops to rank 8 only when it cannot pay for rank 10, 0.2 casts a fight in a full raid. **Elemental Alacrity** (3 points) makes **Lightning Bolt** and **Chain Lightning** 2-second casts. Start the first **Lightning Bolt** 2 seconds before the pull so it lands as the fight starts.
-- The rest of the build feeds the bolts: **Concussion** adds 5% to **Lightning Bolt** and **Chain Lightning**, **Call of Thunder** and **Thundering Strikes** 5% crit each, **Elemental Fury** (4 points) 80% to your crit bonus (a spell crit deals 190% instead of 150%), **Lightning Overload** a 30% chance of a second, half-damage copy at no cost, and **Elemental Focus** sometimes makes your next damage spell free. **Convection** and **Shamanistic Focus** cut your mana costs. From Enhancement, **Ancestral Knowledge** adds 10% Intellect and **Mental Quickness** turns up to 30% of your Intellect into spell damage. **Eye of the Storm**, **Earth's Grasp**, **Anticipation** and **Toughness** are there to reach the next tiers: the simulator finds no change without any of them.
+- **Lightning Bolt** is the filler, 71 casts and 70% of your damage, at the top rank (rank 10); the list drops to rank 8 only when it cannot pay for rank 10, 0.2 casts a fight in a full raid. **Elemental Alacrity** (3 points) makes **Lightning Bolt** and **Chain Lightning** 2-second casts. Start the first **Lightning Bolt** 2 seconds before the pull so it lands as the fight starts.
+- The rest of the build feeds the bolts: **Concussion** adds 5% to **Lightning Bolt** and **Chain Lightning**, **Call of Thunder** and **Thundering Strikes** 5% crit each, **Elemental Fury** (5 points) 100% to your crit bonus (a spell crit deals 200% instead of 150%), **Lightning Overload** a 30% chance of a second, half-damage copy at no cost, and **Elemental Focus** sometimes makes your next damage spell free. **Convection** and **Shamanistic Focus** cut your mana costs. From Enhancement, **Ancestral Knowledge** adds 10% Intellect. From Restoration, **Tidal Focus** adds 5% to your chance to hit, **Mindfulness** keeps half your mana regeneration going while you cast, and **Natural Grace** takes 15% off your spells' threat. **Eye of the Storm** and **Elemental Reach** are there to reach the next tiers: the simulator finds no change without either.
 
 **Caveats**
 
@@ -72,57 +74,257 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 
 | Setting | DPS |
 |---|---|
-| Full raid, 3-minute fight (every raid buff and debuff: what this page ranks on) | 741 |
+| Full raid, 3-minute fight (every raid buff and debuff: what this page ranks on) | 858 |
 
-**By gear tier** (the spec's best talents for each tier and setting in its own gear, found by this project's machine-learning search in the community simulator, wowsims/forever 2e6e77d (client 70938); [every spec](../../_reference/dps-rankings.md)):
+**Gear: the three lists** (each list's own set for this build, chosen in a full raid in the community simulator; each item opens its Wowhead page):
 
-| Gear | Full raid DPS | Best talents |
-|---|---|---|
-| Quests and dungeons | 678 | [31/11/9](https://talentsforever.com/shaman/60/5503331010001351-05500001-05301-12) |
-| Pre-BiS | 733 | [29/22/0](https://talentsforever.com/shaman/60/550233100200134-255000013400002--12) |
-| Raid BiS | 748 | [31/11/9](https://talentsforever.com/shaman/60/5503331010001351-05500001-05301-12) |
+**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 731; True Pre-BiS 858 (+17.3% over Easy Pre-BiS); True BiS 858 (+17.3% over Easy Pre-BiS).
 
-*Each row is in that tier's own gear set; the DPS at the top of the page is this build in the standard set, so the two do not match.*
+#### Easy Pre-BiS
 
-*The tier sets were chosen for the search's winning talents (31/11/9), which lead the page's pick in them; each tier shows the better of the two. Which is better by gear is settled in the optimality pass: each build in a set made for it, raced on two seeds.*
+*dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 59.8.
 
-**The gear** (average item level: Quests and dungeons 60.6; Pre-BiS 62.9; Raid BiS 64.1; each item opens its Wowhead page, with where it drops and its enchant):
+This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
-| Slot | Quests and dungeons | Pre-BiS | Raid BiS |
+**Alliance**
+
+| Slot | Item | From | Enchant |
 |---|---|---|---|
-| Head | [Mask of the Unforgiven](https://www.wowhead.com/forever/item=13404) · *The Unforgiven, Stratholme*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11648) | [Blue Dragonscale Helm](https://www.wowhead.com/forever/item=252604) · *Leatherworking*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11648) | [Blue Dragonscale Helm](https://www.wowhead.com/forever/item=252604) · *Leatherworking*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11648) |
-| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403) · *Cannon Master Willey, Stratholme* | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403) · *Cannon Master Willey, Stratholme* | [Choker of the Fire Lord](https://www.wowhead.com/forever/item=18814) · *Ragnaros, Molten Core* |
-| Shoulders | [Soulstealer Mantle](https://www.wowhead.com/forever/item=13374) · *Ramstein the Gorger, Stratholme* | [Theramore Shoulderguards](https://www.wowhead.com/forever/item=272957) · *Theramore Expeditionary Force reputation* | [Theramore Shoulderguards](https://www.wowhead.com/forever/item=272957) · *Theramore Expeditionary Force reputation* |
-| Back | [Shroud of the Exile](https://www.wowhead.com/forever/item=15421) · *quest: In Dreams* | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) · *sold by Pix Xizzix* | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) · *sold by Pix Xizzix* |
-| Chest | [Chestplate of Tranquility](https://www.wowhead.com/forever/item=18373) · *Prince Tortheldrin, Dire Maul*<br>+ [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) | [Alanna's Embrace](https://www.wowhead.com/forever/item=13314) · *Ras Frostwhisper, Scholomance*<br>+ [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) | [Alanna's Embrace](https://www.wowhead.com/forever/item=13314) · *Ras Frostwhisper, Scholomance*<br>+ [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
-| Wrist | [Modest Armguards](https://www.wowhead.com/forever/item=18458) · *Guard Mol'dar, Dire Maul*<br>+ [Enchant Bracer - Greater Intellect](https://www.wowhead.com/forever/spell=13825) | [Modest Armguards](https://www.wowhead.com/forever/item=18458) · *Guard Mol'dar, Dire Maul*<br>+ [Enchant Bracer - Greater Intellect](https://www.wowhead.com/forever/spell=13825) | [Modest Armguards](https://www.wowhead.com/forever/item=18458) · *Guard Mol'dar, Dire Maul*<br>+ [Enchant Bracer - Greater Intellect](https://www.wowhead.com/forever/spell=13825) |
-| Hands | [Hands of Power](https://www.wowhead.com/forever/item=13253) · *Quartermaster Zigris, Blackrock Spire* | [Theramore Handguards](https://www.wowhead.com/forever/item=271950) · *Theramore Expeditionary Force reputation* | [Theramore Handguards](https://www.wowhead.com/forever/item=271950) · *Theramore Expeditionary Force reputation* |
-| Waist | [Ban'thok Sash](https://www.wowhead.com/forever/item=11662) · *Ok'thor the Breaker, Blackrock Depths* | [Belt of the Archmage](https://www.wowhead.com/forever/item=18405) · *Tailoring* | [Belt of the Archmage](https://www.wowhead.com/forever/item=18405) · *Tailoring* |
-| Legs | [Skyshroud Leggings](https://www.wowhead.com/forever/item=13170) · *Highlord Omokk, Blackrock Spire*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11648) | [Ironfeather Leggings](https://www.wowhead.com/forever/item=252486) · *Leatherworking*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11648) | [Ironfeather Leggings](https://www.wowhead.com/forever/item=252486) · *Leatherworking*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11648) |
-| Feet | [Kayser's Boots of Precision](https://www.wowhead.com/forever/item=22231) · *War Master Voone, Blackrock Spire*<br>+ [Enchant Boots - Minor Speed](https://www.wowhead.com/forever/spell=13889) | [Kayser's Boots of Precision](https://www.wowhead.com/forever/item=22231) · *War Master Voone, Blackrock Spire*<br>+ [Enchant Boots - Minor Speed](https://www.wowhead.com/forever/spell=13889) | [Kayser's Boots of Precision](https://www.wowhead.com/forever/item=22231) · *War Master Voone, Blackrock Spire*<br>+ [Enchant Boots - Minor Speed](https://www.wowhead.com/forever/spell=13889) |
-| Finger | [Songstone of Ironforge](https://www.wowhead.com/forever/item=12543) · *quest: The Princess's Surprise* | [Channeler's Ring](https://www.wowhead.com/forever/item=272406) · *sold by Pix Xizzix* | [Channeler's Ring](https://www.wowhead.com/forever/item=272406) · *sold by Pix Xizzix* |
-| Finger | [Eye of Orgrimmar](https://www.wowhead.com/forever/item=12545) · *quest: The Princess Saved?* | [Elemental Focus Band](https://www.wowhead.com/forever/item=20682) · *Prince Skaldrenox, Silithus* | [Ring of Spell Power](https://www.wowhead.com/forever/item=19147) · *Lucifron, Molten Core* |
-| Trinket | [Eye of the Beast](https://www.wowhead.com/forever/item=13968) · *quest: General Drakkisath's Demise (Alliance) or quest: For The Horde! (Horde)* | [Eye of the Beast](https://www.wowhead.com/forever/item=13968) · *quest: General Drakkisath's Demise (Alliance) or quest: For The Horde! (Horde)* | [Talisman of Ephemeral Power](https://www.wowhead.com/forever/item=18820) · *Magmadar, Molten Core* |
-| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18471) · *quest: Frost Shock and You* | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) · *sold by Pix Xizzix* | [Eye of the Beast](https://www.wowhead.com/forever/item=13968) · *quest: General Drakkisath's Demise (Alliance) or quest: For The Horde! (Horde)* |
-| Main hand | [Stoneflower Staff](https://www.wowhead.com/forever/item=18353) · *Tendris Warpwood, Dire Maul*<br>+ [Enchant Weapon - Spell Power](https://www.wowhead.com/forever/spell=22747) | [Ironbark Staff](https://www.wowhead.com/forever/item=20069) · *The League of Arathor reputation*<br>+ [Enchant Weapon - Spell Power](https://www.wowhead.com/forever/spell=22747) | [Ironbark Staff](https://www.wowhead.com/forever/item=20069) · *The League of Arathor reputation*<br>+ [Enchant Weapon - Spell Power](https://www.wowhead.com/forever/spell=22747) |
-| Ranged/relic | [Totem of the Storm](https://www.wowhead.com/forever/item=23199) | [Totem of the Storm](https://www.wowhead.com/forever/item=23199) | [Totem of the Storm](https://www.wowhead.com/forever/item=23199) |
+| Head | [Spellweaver's Turban](https://www.wowhead.com/forever/item=22267) | General Drakkisath, Blackrock Spire, about 22% a run | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403) | Cannon Master Willey, Stratholme, about 20% a run | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) (needs Pyrite x4, Rosecap x4) |
+| Shoulders | [Shroud of the Nathrezim](https://www.wowhead.com/forever/item=18720) | Grand Crusader Dathrohan, Stratholme, about 17% a run | - |
+| Back | [Spritecaster Cape](https://www.wowhead.com/forever/item=11623) | Houndmaster Grebmar, Blackrock Depths, about 26% a run | - |
+| Chest | [Robes of Dark Summons](https://www.wowhead.com/forever/item=280057) | Impaan the Imprisoner, Blackmaw Hold, about 33% a run | [Enchant Chest - Lesser Intellect](https://www.wowhead.com/forever/item=6346) |
+| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Hands | [Skyfury Gauntlets](https://www.wowhead.com/forever/item=20133) | quest: The Darkreaver Menace | - |
+| Waist | [Barrage Girdle](https://www.wowhead.com/forever/item=18721) | Cannon Master Willey, Stratholme, about 17% a run | - |
+| Legs | [Skyshroud Leggings](https://www.wowhead.com/forever/item=13170) | Highlord Omokk, Blackrock Spire, about 15% a run | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Feet | [Greaves of Withering Despair](https://www.wowhead.com/forever/item=22240) | High Interrogator Gerstahn, Blackrock Depths, about 23% a run | - |
+| Finger | [Songstone of Ironforge](https://www.wowhead.com/forever/item=12543) | quest: The Princess's Surprise | - |
+| Finger | [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433) | Darkmaster Gandling, Scholomance, about 11% a run | - |
+| Trinket | [Eye of the Beast](https://www.wowhead.com/forever/item=13968) | quest: General Drakkisath's Demise | - |
+| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18471) | quest: Frost Shock and You | - |
+| Main hand | [Witchblade](https://www.wowhead.com/forever/item=13964) | Darkmaster Gandling, Scholomance, about 13% a run | [Enchant Weapon - Mighty Spirit](https://www.wowhead.com/forever/spell=23797) (Thorium Brotherhood, Honored) |
+| Off hand | [Obsidian Bauble](https://www.wowhead.com/forever/item=18316) | Pusillin, Dire Maul, about 21% a run | [Enchant Off-Hand - Wisdom](https://www.wowhead.com/forever/spell=1219579) (needs Essence of Air, Essence of Water) |
+| Ranged/relic | [Totem of Rage](https://www.wowhead.com/forever/item=22395) | Magmus, Blackrock Depths, about 19% a run | - |
 
-*Molten Core is not in Forever: no raid is open yet, and the raids of 2026-12-09 are The Barrow Deeps, Hyjal Summit and Onyxia's Lair. These sets still count raid gear (Quests and dungeons: Enchant Weapon - Spell Power (Molten Core); Pre-BiS: Enchant Weapon - Spell Power (Molten Core); Raid BiS: Choker of the Fire Lord, Ring of Spell Power, Talisman of Ephemeral Power, Enchant Weapon - Spell Power (Molten Core)). The gear lists are being made again.*
+*Hit: spells 10.8% (cap 17%).*
 
-**Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Quests and dungeons: [full raid](https://wowsims.com/forever/shaman/elemental/#eJzElFFIFFsYx+c7Z9w5fl72rsfLvePcoGmhWhdGz8w6sS7BrkIQPbk+RT3krDu6W7q7OUvYm5IPIaTSSylBYYERSRQEEtSbsb2ET/VgD2JIvgThg48VMylI+rr0fxjOfOc73/c/v3M4eIRBBFTQIQb9UIAKjAPcBHgA8BiA/xXMEn82CdodxlhE0a5giH0qqJtNKLMbzwApe1NAyl6PocJWZkD9HEaFzc+CuhZGylaGkLLpixhi24P+GoV9XAJ1RkHKfjhI2UQOKZsdQZktzgIq7PkMqLUWlFBm919CtCNSK8beT4PYyfXeWoApIJPF20B2cvMQeug8db50PwFl8R5smtPFdZgs9rDAMmTgFTlq2yKRSJjCFEKYCds0hG0Lf2wIOyHMGqGrBDbIYgg5KloDUrZ1LapgA1LD8vgS8LxTGb5UrlR1S1inDNM0hJXSBwpOacjN6+VR3cnn3byeu65XC64+Wq461WK5pHuuMzpQ0GOe6+rusDvilqrOsJGveMZeivErpf2yVy61aWfwNE9hJB5mwOkGSL4TBBNb4s1M5g1TlDCqhVBGYnnYHP+bhTg5J2mBUVN4fjp7m+WdmoVt/GRQKLSvkHVIod1Va338X+0fbIo2omL5ZVazQXw1y2WNpCQ+cYCBMCy7Dgxag41RTnK7G0uK45qMRFX5wmHn0FkHDyk0tY5D8P0fb/WRX5C05hckzGhAP8BoiwDX1z5ePshJdNXB49415Vd/ayi6DCtZh4aN/nHECLubVekWqcE3kp+gUqD2zDbInKAU/U4a/YA0PphpnZ/z9S59bDDQh7S1TlRZT8eXifRHVM3sjeqqE0t169MVfPseZbp3A5l+/5Geg+BHWk/HKVv+r2ffWy4gCRk4C71wHgpQgTEYIz8HALYDMRQ=); Pre-BiS: [full raid](https://wowsims.com/forever/shaman/elemental/#eJzEVE1oE1sUnnNnmrk9faTp7eO96bwHb15ATQPT3pk2kgYhaUEQV01X4sZOmqmJtElMgtRdq11Iwba4EFuLP1WoiEUQK0V0W6JIyUJ00U2pBLsRxEWXInNtodhug99i5s45537nu98dDv5LIQAaGBCCQchAAcYBrgHcA3gEwP4QWeJlo6DfoZQGVL2IKn210qzVmlChV58CKvT1+wAq9HY1gD56JaN98qNK52dB2/CjQtffecnaDKBK156LfSr9uAzajIoKvVn1sm/vA8p0dhQV+qIaQJXWFkCrtKKECr27AsHOQCUbWp8GvpPqv74IU0AmszeA7KTmwffAeeJ87n0M6tIC1Kzp7CZMZvuoUA4JeEn+i0S43dVlcW5zbnV1m3YkwrlYei+7QuQqgS2y5EOGqt6AMt2+FFSxAWXTLrFlYGmnMHIuXygbNrePm5ZlcjtmDGWc3Hk3beSLhpNOu2kjddkoZ1yjmC875Ww+Z5RcpziUMUIl1zXcEXfUzZWdETNdKJl7JebPko4LpXyuXT+JJ1gMA2E/BSZvgeQpQbCwNdxCFdYwJRMq6z5UkNglbAk3Ux8jpyVdCLV4ySuna0nWrdvYzo4JIt8+IvsQot1dGwPsL/1PbAo2omp7NNWkiFeTTNFJTGITBzzgph2pgwdt4mAyI6ndg0X5EV1Bomls8bB76K6Dhhhaeuch9v0TbvMsPyvpLc+In8rCfWFjhAu7vgyw/EGfeE8dNO79puziLw15j2lH69Cw0buOEKG3kpq8TSrwlaQnZEmgI/ENFEZQCn4njV5AGh9OtM3PeXgT/39Y4EPc3iSaYsTDq0T6LSgn9lZ1xdHluvXpEc+Bh4ne3UBi0JvVcyA+pM14WKarf/ftG+kcopCAU9APZyADBRiDMfJjAIMGNDc=); Raid BiS: [full raid](https://wowsims.com/forever/shaman/elemental/#eJzEVEFIFF8Yn+/NuPP8/LOuzz///zgFTQvVujD6ZtaJdQl2FYLo5HqKLjnrju2G7m67S9hNw0MIqRhFmlRYYEReIkGirrJRyB6iDl7EWPISRAePEjMpSHpd+h2GN9/3vd/3e7/3+PA4hQAooEEIBiADBRgDuA3wBOA5APvHyxI3GwX1EaU0IKtFlOnblWal1oQS3Z0FlOi7TwGU6MNqAH30Vkb56keZzs+AsuFHia5/dJO1aUCZrr329sn0yzIo0zJK9H7VzX6459JM3AUU6cwIyrS2AEqlFQWU6OMVCHYGKtnQ+hTwnVTfnUWYBDKRnQWyk5oH31P7pf2t5wXISwtQM6aymzCR7aWeckjAG3LCsngkEjG4wTk3Ipahc8vi7lrnVoQbFSJWCWyRJR8ylNUGFOn2jaCMDSjqZoktA0vbheEr+UJZM7l5VjcMnZsxbTBj5646aS1f1Ox02klrqZtaOeNoxXzZLmfzOa3k2MXBjBYqOY7mDDsjTq5sD+vpQknfL9F/l3RcK+Vz7ep5PMdiGAj7KTBxCwRXCYKBreEWKrGGSZFQUfWhhMQsYUu4mfoYuSionlCDl9xyupZkXaqJ7eyMR+Q7QGQeQbS3a6Of/af+i03BRpRNl6aa9OLVJJNUEhPY+CEPuG5adfCgzTuYyEhq72BRfkqVkCgKWzzqHrrqoCGGhtp5hH3Hwm2u5ZcFteUV8VPRc9+z0eKeXd/7Wf6wT7y7Dhr3nym7/kdD3q2b0To0bHSvI0Tog6QibpMK/CDpcVHw0JH4CRIjKAR3SaMbEMaGEm3zcy7ex08OefgcNzeJImnx8CoR/grKif1VXXF6uW59ur1v/7NEz14gMeDO6jnwfoTNeFikq//3HhjpHKKQgAvQB5cgAwUYhVHyawCqijQJ).
+**Horde**
 
-**Points that do nothing for this spec:** **Elemental Reach** (1) only counts toward the points the tree needs before **Elemental Fury**; **Eye of the Storm** (3) only counts toward the points the tree needs before **Call of Thunder**.
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Spellweaver's Turban](https://www.wowhead.com/forever/item=22267) | General Drakkisath, Blackrock Spire, about 22% a run | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403) | Cannon Master Willey, Stratholme, about 20% a run | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) (needs Pyrite x4, Rosecap x4) |
+| Shoulders | [Shroud of the Nathrezim](https://www.wowhead.com/forever/item=18720) | Grand Crusader Dathrohan, Stratholme, about 17% a run | - |
+| Back | [Spritecaster Cape](https://www.wowhead.com/forever/item=11623) | Houndmaster Grebmar, Blackrock Depths, about 26% a run | - |
+| Chest | [Robes of Dark Summons](https://www.wowhead.com/forever/item=280057) | Impaan the Imprisoner, Blackmaw Hold, about 33% a run | [Enchant Chest - Lesser Intellect](https://www.wowhead.com/forever/item=6346) |
+| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Hands | [Skyfury Gauntlets](https://www.wowhead.com/forever/item=20133) | quest: The Darkreaver Menace | - |
+| Waist | [Barrage Girdle](https://www.wowhead.com/forever/item=18721) | Cannon Master Willey, Stratholme, about 17% a run | - |
+| Legs | [Skyshroud Leggings](https://www.wowhead.com/forever/item=13170) | Highlord Omokk, Blackrock Spire, about 15% a run | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Feet | [Greaves of Withering Despair](https://www.wowhead.com/forever/item=22240) | High Interrogator Gerstahn, Blackrock Depths, about 23% a run | - |
+| Finger | [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433) | Darkmaster Gandling, Scholomance, about 11% a run | - |
+| Finger | [Eye of Orgrimmar](https://www.wowhead.com/forever/item=12545) | quest: The Princess Saved? | - |
+| Trinket | [Eye of the Beast](https://www.wowhead.com/forever/item=13968) | quest: For The Horde! | - |
+| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18471) | quest: Frost Shock and You | - |
+| Main hand | [Witchblade](https://www.wowhead.com/forever/item=13964) | Darkmaster Gandling, Scholomance, about 13% a run | [Enchant Weapon - Mighty Spirit](https://www.wowhead.com/forever/spell=23797) (Thorium Brotherhood, Honored) |
+| Off hand | [Obsidian Bauble](https://www.wowhead.com/forever/item=18316) | Pusillin, Dire Maul, about 21% a run | [Enchant Off-Hand - Wisdom](https://www.wowhead.com/forever/spell=1219579) (needs Essence of Air, Essence of Water) |
+| Ranged/relic | [Totem of Rage](https://www.wowhead.com/forever/item=22395) | Magmus, Blackrock Depths, about 19% a run | - |
 
-**Taken for raid utility:** **Natural Grace** (2) changes nothing the raid simulator measures: it is there for threat.
+*Hit: spells 10.8% (cap 17%).*
+
+#### True Pre-BiS
+
+*everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 62.2.
+
+This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
+
+**Alliance**
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Coif of The Five Thunders](https://www.wowhead.com/forever/item=227002) | Tier 0.5 chain, sold by Deliana | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403) | Cannon Master Willey, Stratholme, about 20% a run | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/spell=1249057) (needs Cerulean Dye x4, Magenta Dye x4) |
+| Shoulders | [Pauldrons of The Five Thunders](https://www.wowhead.com/forever/item=227003) | Tier 0.5 chain, sold by Deliana | - |
+| Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Chest | [Robes of Dark Summons](https://www.wowhead.com/forever/item=280057) | Impaan the Imprisoner, Blackmaw Hold, about 33% a run | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Wrist | [Bindings of The Five Thunders](https://www.wowhead.com/forever/item=227001) | Tier 0.5 chain, sold by Deliana | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Hands | [Gauntlets of The Five Thunders](https://www.wowhead.com/forever/item=227006) | Tier 0.5 chain, sold by Deliana | [Enchant Gloves - Natural Power](https://www.wowhead.com/forever/spell=1248645) (needs Death Lotus x4) |
+| Waist | [Girdle of The Five Thunders](https://www.wowhead.com/forever/item=227018) | Tier 0.5 chain, sold by Deliana | - |
+| Legs | [Ironfeather Leggings](https://www.wowhead.com/forever/item=252486) | crafted, Leatherworking | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Feet | [Slippers of The Five Thunders](https://www.wowhead.com/forever/item=227007) | Tier 0.5 chain, sold by Deliana | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Finger | [Rune Band of Wizardry](https://www.wowhead.com/forever/item=22339) | Tier 0.5 chain, Lord Valthalak, Blackrock Spire | - |
+| Finger | [Channeler's Ring](https://www.wowhead.com/forever/item=272406) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18471) | quest: Frost Shock and You | - |
+| Main hand | [Ironbark Staff](https://www.wowhead.com/forever/item=20069) **PvP** | battleground (The League of Arathor, Exalted), The League of Arathor reputation | [Enchant 2H Weapon - Spellblasting](https://www.wowhead.com/forever/spell=1219580) (needs Blood of Heroes, Purple Lotus x6) |
+| Ranged/relic | [Totem of the Storm](https://www.wowhead.com/forever/item=23199) | world drop: the auction house, about 70 gold | - |
+
+*Hit: spells 13.8% (cap 17%).*
+*Set bonuses on: The Five Thunders (2pc), The Five Thunders (3pc), The Five Thunders (4pc), The Five Thunders (6pc).*
+*Set bonus not simulated: The Five Thunders (5 pieces): an effect the simulator does not play*
+*Currency: 275 Tarnished Undermine Reals.*
+
+**Horde**
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Coif of The Five Thunders](https://www.wowhead.com/forever/item=227002) | Tier 0.5 chain, sold by Mokvar | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403) | Cannon Master Willey, Stratholme, about 20% a run | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/spell=1249057) (needs Cerulean Dye x4, Magenta Dye x4) |
+| Shoulders | [Pauldrons of The Five Thunders](https://www.wowhead.com/forever/item=227003) | Tier 0.5 chain, sold by Mokvar | - |
+| Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Chest | [Robes of Dark Summons](https://www.wowhead.com/forever/item=280057) | Impaan the Imprisoner, Blackmaw Hold, about 33% a run | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Wrist | [Bindings of The Five Thunders](https://www.wowhead.com/forever/item=227001) | Tier 0.5 chain, sold by Mokvar | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Hands | [Gauntlets of The Five Thunders](https://www.wowhead.com/forever/item=227006) | Tier 0.5 chain, sold by Mokvar | [Enchant Gloves - Natural Power](https://www.wowhead.com/forever/spell=1248645) (needs Death Lotus x4) |
+| Waist | [Girdle of The Five Thunders](https://www.wowhead.com/forever/item=227018) | Tier 0.5 chain, sold by Mokvar | - |
+| Legs | [Ironfeather Leggings](https://www.wowhead.com/forever/item=252486) | crafted, Leatherworking | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Feet | [Slippers of The Five Thunders](https://www.wowhead.com/forever/item=227007) | Tier 0.5 chain, sold by Mokvar | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Finger | [Rune Band of Wizardry](https://www.wowhead.com/forever/item=22339) | Tier 0.5 chain, Lord Valthalak, Blackrock Spire | - |
+| Finger | [Channeler's Ring](https://www.wowhead.com/forever/item=272406) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18471) | quest: Frost Shock and You | - |
+| Main hand | [Ironbark Staff](https://www.wowhead.com/forever/item=20220) **PvP** | battleground (The Defilers, Exalted), The Defilers reputation | [Enchant 2H Weapon - Spellblasting](https://www.wowhead.com/forever/spell=1219580) (needs Blood of Heroes, Purple Lotus x6) |
+| Ranged/relic | [Totem of the Storm](https://www.wowhead.com/forever/item=23199) | world drop: the auction house, about 70 gold | - |
+
+*Hit: spells 13.8% (cap 17%).*
+*Set bonuses on: The Five Thunders (2pc), The Five Thunders (3pc), The Five Thunders (4pc), The Five Thunders (6pc).*
+*Set bonus not simulated: The Five Thunders (5 pieces): an effect the simulator does not play*
+*Currency: 275 Tarnished Undermine Reals.*
+
+**True Pre-BiS without PvP rewards** (the set most players can wear now):
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Coif of The Five Thunders](https://www.wowhead.com/forever/item=227002) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403) | Cannon Master Willey, Stratholme, about 20% a run | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/spell=1249057) (needs Cerulean Dye x4, Magenta Dye x4) |
+| Shoulders | [Pauldrons of The Five Thunders](https://www.wowhead.com/forever/item=227003) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | - |
+| Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Chest | [Robes of Dark Summons](https://www.wowhead.com/forever/item=280057) | Impaan the Imprisoner, Blackmaw Hold, about 33% a run | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Wrist | [Bindings of The Five Thunders](https://www.wowhead.com/forever/item=227001) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Hands | [Gauntlets of The Five Thunders](https://www.wowhead.com/forever/item=227006) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Gloves - Natural Power](https://www.wowhead.com/forever/spell=1248645) (needs Death Lotus x4) |
+| Waist | [Girdle of The Five Thunders](https://www.wowhead.com/forever/item=227018) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | - |
+| Legs | [Ironfeather Leggings](https://www.wowhead.com/forever/item=252486) | crafted, Leatherworking | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Feet | [Slippers of The Five Thunders](https://www.wowhead.com/forever/item=227007) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Finger | [Rune Band of Wizardry](https://www.wowhead.com/forever/item=22339) | Tier 0.5 chain, Lord Valthalak, Blackrock Spire | - |
+| Finger | [Channeler's Ring](https://www.wowhead.com/forever/item=272406) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18471) | quest: Frost Shock and You | - |
+| Main hand | [Hand of Edward the Odd](https://www.wowhead.com/forever/item=2243) *(otherwise [Headmaster's Charge](https://www.wowhead.com/forever/item=13937), about as good)* | world drop: the auction house, about 800 gold | [Enchant Weapon - Revelation](https://www.wowhead.com/forever/spell=1248806) (needs Cerulean Dye x4, Sulfuric Acid x4) |
+| Off hand | [Obsidian Bauble](https://www.wowhead.com/forever/item=18316) | Pusillin, Dire Maul, about 21% a run | [Enchant Off-Hand - Wisdom](https://www.wowhead.com/forever/spell=1219579) (needs Essence of Air, Essence of Water) |
+| Ranged/relic | [Totem of the Storm](https://www.wowhead.com/forever/item=23199) | world drop: the auction house, about 70 gold | - |
+
+*Hit: spells 13.8% (cap 17%).*
+*Set bonuses on: The Five Thunders (2pc), The Five Thunders (3pc), The Five Thunders (4pc), The Five Thunders (6pc).*
+*Set bonus not simulated: The Five Thunders (5 pieces): an effect the simulator does not play*
+*Currency: 275 Tarnished Undermine Reals.*
+
+#### True BiS
+
+*everything obtainable: True Pre-BiS plus raid content open now (today only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, open on 2026-12-09); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 62.2.
+
+This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
+
+**Alliance**
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Coif of The Five Thunders](https://www.wowhead.com/forever/item=227002) | Tier 0.5 chain, sold by Deliana | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403) | Cannon Master Willey, Stratholme, about 20% a run | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/spell=1249057) (needs Cerulean Dye x4, Magenta Dye x4) |
+| Shoulders | [Pauldrons of The Five Thunders](https://www.wowhead.com/forever/item=227003) | Tier 0.5 chain, sold by Deliana | - |
+| Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Chest | [Robes of Dark Summons](https://www.wowhead.com/forever/item=280057) | Impaan the Imprisoner, Blackmaw Hold, about 33% a run | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Wrist | [Bindings of The Five Thunders](https://www.wowhead.com/forever/item=227001) | Tier 0.5 chain, sold by Deliana | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Hands | [Gauntlets of The Five Thunders](https://www.wowhead.com/forever/item=227006) | Tier 0.5 chain, sold by Deliana | [Enchant Gloves - Natural Power](https://www.wowhead.com/forever/spell=1248645) (needs Death Lotus x4) |
+| Waist | [Girdle of The Five Thunders](https://www.wowhead.com/forever/item=227018) | Tier 0.5 chain, sold by Deliana | - |
+| Legs | [Ironfeather Leggings](https://www.wowhead.com/forever/item=252486) | crafted, Leatherworking | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Feet | [Slippers of The Five Thunders](https://www.wowhead.com/forever/item=227007) | Tier 0.5 chain, sold by Deliana | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Finger | [Rune Band of Wizardry](https://www.wowhead.com/forever/item=22339) | Tier 0.5 chain, Lord Valthalak, Blackrock Spire | - |
+| Finger | [Channeler's Ring](https://www.wowhead.com/forever/item=272406) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18471) | quest: Frost Shock and You | - |
+| Main hand | [Ironbark Staff](https://www.wowhead.com/forever/item=20069) **PvP** | battleground (The League of Arathor, Exalted), The League of Arathor reputation | [Enchant 2H Weapon - Spellblasting](https://www.wowhead.com/forever/spell=1219580) (needs Blood of Heroes, Purple Lotus x6) |
+| Ranged/relic | [Totem of the Storm](https://www.wowhead.com/forever/item=23199) | world drop: the auction house, about 70 gold | - |
+
+*Hit: spells 13.8% (cap 17%).*
+*Set bonuses on: The Five Thunders (2pc), The Five Thunders (3pc), The Five Thunders (4pc), The Five Thunders (6pc).*
+*Set bonus not simulated: The Five Thunders (5 pieces): an effect the simulator does not play*
+*Currency: 275 Tarnished Undermine Reals.*
+
+**Horde**
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Coif of The Five Thunders](https://www.wowhead.com/forever/item=227002) | Tier 0.5 chain, sold by Mokvar | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403) | Cannon Master Willey, Stratholme, about 20% a run | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/spell=1249057) (needs Cerulean Dye x4, Magenta Dye x4) |
+| Shoulders | [Pauldrons of The Five Thunders](https://www.wowhead.com/forever/item=227003) | Tier 0.5 chain, sold by Mokvar | - |
+| Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Chest | [Robes of Dark Summons](https://www.wowhead.com/forever/item=280057) | Impaan the Imprisoner, Blackmaw Hold, about 33% a run | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Wrist | [Bindings of The Five Thunders](https://www.wowhead.com/forever/item=227001) | Tier 0.5 chain, sold by Mokvar | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Hands | [Gauntlets of The Five Thunders](https://www.wowhead.com/forever/item=227006) | Tier 0.5 chain, sold by Mokvar | [Enchant Gloves - Natural Power](https://www.wowhead.com/forever/spell=1248645) (needs Death Lotus x4) |
+| Waist | [Girdle of The Five Thunders](https://www.wowhead.com/forever/item=227018) | Tier 0.5 chain, sold by Mokvar | - |
+| Legs | [Ironfeather Leggings](https://www.wowhead.com/forever/item=252486) | crafted, Leatherworking | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Feet | [Slippers of The Five Thunders](https://www.wowhead.com/forever/item=227007) | Tier 0.5 chain, sold by Mokvar | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Finger | [Rune Band of Wizardry](https://www.wowhead.com/forever/item=22339) | Tier 0.5 chain, Lord Valthalak, Blackrock Spire | - |
+| Finger | [Channeler's Ring](https://www.wowhead.com/forever/item=272406) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18471) | quest: Frost Shock and You | - |
+| Main hand | [Ironbark Staff](https://www.wowhead.com/forever/item=20220) **PvP** | battleground (The Defilers, Exalted), The Defilers reputation | [Enchant 2H Weapon - Spellblasting](https://www.wowhead.com/forever/spell=1219580) (needs Blood of Heroes, Purple Lotus x6) |
+| Ranged/relic | [Totem of the Storm](https://www.wowhead.com/forever/item=23199) | world drop: the auction house, about 70 gold | - |
+
+*Hit: spells 13.8% (cap 17%).*
+*Set bonuses on: The Five Thunders (2pc), The Five Thunders (3pc), The Five Thunders (4pc), The Five Thunders (6pc).*
+*Set bonus not simulated: The Five Thunders (5 pieces): an effect the simulator does not play*
+*Currency: 275 Tarnished Undermine Reals.*
+
+**True BiS without PvP rewards** (the set most players can wear now):
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Coif of The Five Thunders](https://www.wowhead.com/forever/item=227002) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Neck | [Nacreous Shell Necklace](https://www.wowhead.com/forever/item=22403) | Cannon Master Willey, Stratholme, about 20% a run | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/spell=1249057) (needs Cerulean Dye x4, Magenta Dye x4) |
+| Shoulders | [Pauldrons of The Five Thunders](https://www.wowhead.com/forever/item=227003) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | - |
+| Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Chest | [Robes of Dark Summons](https://www.wowhead.com/forever/item=280057) | Impaan the Imprisoner, Blackmaw Hold, about 33% a run | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Wrist | [Bindings of The Five Thunders](https://www.wowhead.com/forever/item=227001) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Hands | [Gauntlets of The Five Thunders](https://www.wowhead.com/forever/item=227006) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Gloves - Natural Power](https://www.wowhead.com/forever/spell=1248645) (needs Death Lotus x4) |
+| Waist | [Girdle of The Five Thunders](https://www.wowhead.com/forever/item=227018) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | - |
+| Legs | [Ironfeather Leggings](https://www.wowhead.com/forever/item=252486) | crafted, Leatherworking | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
+| Feet | [Slippers of The Five Thunders](https://www.wowhead.com/forever/item=227007) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Finger | [Rune Band of Wizardry](https://www.wowhead.com/forever/item=22339) | Tier 0.5 chain, Lord Valthalak, Blackrock Spire | - |
+| Finger | [Channeler's Ring](https://www.wowhead.com/forever/item=272406) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18471) | quest: Frost Shock and You | - |
+| Main hand | [Hand of Edward the Odd](https://www.wowhead.com/forever/item=2243) *(otherwise [Headmaster's Charge](https://www.wowhead.com/forever/item=13937), about as good)* | world drop: the auction house, about 800 gold | [Enchant Weapon - Revelation](https://www.wowhead.com/forever/spell=1248806) (needs Cerulean Dye x4, Sulfuric Acid x4) |
+| Off hand | [Obsidian Bauble](https://www.wowhead.com/forever/item=18316) | Pusillin, Dire Maul, about 21% a run | [Enchant Off-Hand - Wisdom](https://www.wowhead.com/forever/spell=1219579) (needs Essence of Air, Essence of Water) |
+| Ranged/relic | [Totem of the Storm](https://www.wowhead.com/forever/item=23199) | world drop: the auction house, about 70 gold | - |
+
+*Hit: spells 13.8% (cap 17%).*
+*Set bonuses on: The Five Thunders (2pc), The Five Thunders (3pc), The Five Thunders (4pc), The Five Thunders (6pc).*
+*Set bonus not simulated: The Five Thunders (5 pieces): an effect the simulator does not play*
+*Currency: 275 Tarnished Undermine Reals.*
+
+*2 of them are close calls: when made, the chosen set led the next one by less than 0.2%, inside the simulations' noise, so either is as good.*
+
+**Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Easy Pre-BiS: [full raid](https://wowsims.com/forever/shaman/elemental/#eJzEVE9IG1kYn+/NmHn5dtHkKbvj7LLMBnY3hh37ZmJKTAsZhULpyXgqXmpixiYlJqlJi70pFSxWrHiqFsHaFkshLfQkvfVS7M1TL70EoehFsB6E4qHlTQ1I9Rr6Owxvvj+/7/d+7/HwTwoB0MCAMAxDDsowCXAPYBXgOQD71csSkY2DvkIpDaj6LVTpUQ20/XZU6d1XoD1yUKGri4Ay3RlClX65H9QOAVX6dgG0zxdQoc9WABX6eBHQRw9GRadC6zXR8DWNMp3KoEwXxlCh6wuiZG5Mm+lAlc49AG1P9B+9hND/gc18eK/ADzMD82swC2Q6vwjkMLMMZKfvBfh3nrR9subzc/k6TOf7qaccHHhD/orFOI9GLc6j3LKiMcvkIsK5WNj2JpG3CGyTdR8yVPUWlOnu7ZCKLSibdoXVgGXT5cK1Urlq2Nw+b1qWye2EMZJLF6+7WaM0bqSzWTdrZO4Y1ZxrjJeq6Wq+VDQqbnp8JGeEK65ruAV3zC1W0wUzW66YjRLze0n3jUqp2KVfwossgYFIKwUmb4MklCBY2B4JUoW1zMqEyroPFSR2BYORNupj5Iqke0ItXhHl9F2K9eg2drH/PCLfCSL7DKLjro+D7De9A38J+VG1Bc1WyotvpZiik4TEpk55wE071gQPOr2NyYxkjjcW5//oChJNY2tnnUNPEzQk0NLPnWHfH5FOYfmQpAdfk1Yqe+57Nsa4Z9feICud9on3NkFj45qymz8M5L2mHW/CQL84jjChD1OavEs2YZ9kp2TJQ7dzAAojKIVmZL8ISJOjTrCR61xeEnif/HvUw4ekXSeaYiQjG0T6Kag6jVVT8W+taXN6ve/gU6fvOOAMizd7CbwfqZ6MyHTj9/4TTzuHODhwGQbgKuSgDBMwQb4NAGhoNGw=); True Pre-BiS: [full raid](https://wowsims.com/forever/shaman/elemental/#eJzEVEFoE1sUnftmmnm5/6dNXj//T+d/PmNATYNT30waSVMh04IgrpquxI1NmqmJpElsgrS7FgtKkSqCYqugVkERqyAqtYouhFJ3WblxUwql3USqi65lpg0U223wLMLLveede955w8P/KPhBAQ1CMABZKME4wBWA+wBPANifbpc43RioDyilflkdQ5ku1nzKZivK9NILUGYtlOi7mg8leqfqR5m+r/mUZ70o07c1n/K9G2X6oeZTbjq0tWuAMl161bK9/eM2U6KfngNK9FbVjyK9PowSfeMqrd0F5Vs3CijRe68heMS/nAvV8nwr3Tc9B1NAJnM3gGylZ4Gs9zwF7/rDljVjOnc1twKTuV7qugcLFsn/0SjnkYjBeYQbRiRq6NypcO4sTHOZiFUCq+SxBxnKahOKdONiUMYmFHWzzOaBZVKl/NliqaKZ3DymG4bOzbg2mE0VztkZrTiipTIZO6Olx7RK1tZGipVUJVcsaGU7NTKY1UJl29bsvD1sFyqpvJ4plfU6Rd+mdJwvFwvt6gk8zuLoDzdTYOIqCI4TBANbwwEqsaYpkVBR9aCExCxjINxCPYycElTXqMHLDp0uJVmnamI7O+wKeXYJmfsI7ez62s/+Vv/CP4JelE1Hppp069Ukk1QSF9jEngy4bkYbkEGbezCRkfTOwWL8oCohURQ2t989dDbAQxwN9eg+8f0bbnMiPyOogZekmYpu+m6MUe7GVetnxb058a4GeKx/puzCLwN5l27GGjDQ61xHiNDbSUXcIMuwSTITouCiw/oBEiMoBC+LXqcgjA9ZgXqvbXbGwefEgSEXXxLmClEkLRFeIMJvQcWqrxqKQ/MNm9Pl/vY/snp2CtaA827PgPtHWEmERbrwT++u551DDCw4CX1wGrJQglEYJT8HAF2sOB0=); True BiS: [full raid](https://wowsims.com/forever/shaman/elemental/#eJzEVEFoE1sUnftmmnm5/6dNXj//T+d/PmNATYNT30waSVMh04IgrpquxI1NmqmJpElsgrS7FgtKkSqCYqugVkERqyAqtYouhFJ3WblxUwql3USqi65lpg0U223wLMLLveede955w8P/KPhBAQ1CMABZKME4wBWA+wBPANifbpc43RioDyilflkdQ5ku1nzKZivK9NILUGYtlOi7mg8leqfqR5m+r/mUZ70o07c1n/K9G2X6oeZTbjq0tWuAMl161bK9/eM2U6KfngNK9FbVjyK9PowSfeMqrd0F5Vs3CijRe68heMS/nAvV8nwr3Tc9B1NAJnM3gGylZ4Gs9zwF7/rDljVjOnc1twKTuV7qugcLFsn/0SjnkYjBeYQbRiRq6NypcO4sTHOZiFUCq+SxBxnKahOKdONiUMYmFHWzzOaBZVKl/NliqaKZ3DymG4bOzbg2mE0VztkZrTiipTIZO6Olx7RK1tZGipVUJVcsaGU7NTKY1UJl29bsvD1sFyqpvJ4plfU6Rd+mdJwvFwvt6gk8zuLoDzdTYOIqCI4TBANbwwEqsaYpkVBR9aCExCxjINxCPYycElTXqMHLDp0uJVmnamI7O+wKeXYJmfsI7ez62s/+Vv/CP4JelE1Hppp069Ukk1QSF9jEngy4bkYbkEGbezCRkfTOwWL8oCohURQ2t989dDbAQxwN9eg+8f0bbnMiPyOogZekmYpu+m6MUe7GVetnxb058a4GeKx/puzCLwN5l27GGjDQ61xHiNDbSUXcIMuwSTITouCiw/oBEiMoBC+LXqcgjA9ZgXqvbXbGwefEgSEXXxLmClEkLRFeIMJvQcWqrxqKQ/MNm9Pl/vY/snp2CtaA827PgPtHWEmERbrwT++u551DDCw4CX1wGrJQglEYJT8HAF2sOB0=).
+
+**Consumables:** Flask: Flask of Supreme Power (made by alchemists (recipe from Scholomance or Pix Xizzix); about 21 gold); Food: Lobster Stew (made by cooks; about 12 silver); Potion: Major Mana Potion (made by alchemists; about 1 gold); Conjured: Demonic Rune (binds when picked up: dropped by satyrs and demons, best at the Jadefire camps in Felwood; Classic's drop, not checked in Forever); Elixirs: Elixir of Nature Power (made by alchemists; the recipe needs Honored with the Azeroth Commerce Authority (Alliance) or Durotar Supply and Logistics (Horde); about 1 gold), Elixir of Fire Power (made by alchemists; about 60 copper), Greater Arcane Elixir (made by alchemists; about 1 gold), Elixir of the Mongoose (made by alchemists; about 90 silver); Also: Cerebral Cortex Compound (a Blasted Lands turn-in (the quests The Basilisk's Bite and Infallible Mind)); Main hand: Wizard Oil (made by enchanters; about 57 silver). (Prices: on one realm's Alliance auction house, November 2026.) Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts).
+
+**Notes on the lists:**
+
+- Hand of Edward the Odd: its proc rate changed in the simulator's data after this page's: was 1 proc a minute, now 1.15 procs a minute; re-chosen at the next update.
+- Revelation was changed in the game on 2026-11-25 (it no longer lasts through a whole channelled spell, and rolls once per area spell, not once per target): its number here is from before that change; re-chosen at the next update.
+- Easy Pre-BiS: Waist: Barrage Girdle, or Highlander's Cloth Girdle (PvP: Arathi Basin, Honored), the same within 0.2%.
+- The simulator's own Standard build: 859 (+0.20% against this page's 858), level within the 0.5% the pages use.
 
 ## Other builds of this spec
 
-- [Elemental — Raid](../research/raid/builds/elemental-ml-raid.md) (32/11/8, 742 DPS in a full raid) — [open the talent tree](https://talentsforever.com/shaman/60/5503331002001351-05500001-053-12)
-- [Elemental — Lightning Overload / Elemental Fury](../research/raid/builds/elemental-raid-dps.md) (29/22/0, 740 DPS in a full raid) — [open the talent tree](https://talentsforever.com/shaman/60/550233100200134-255000013400002--12)
-- [Elemental — Raid](../research/raid/builds/elemental-raid.md) (30/8/13, 718 DPS in a full raid) — [open the talent tree](https://talentsforever.com/shaman/60/550033100301135-053-05305-12)
+- [Elemental — Raid (32/11/8)](../research/raid/builds/elemental-ml-raid.md) (32/11/8, 860 DPS in a full raid) — [open the talent tree](https://talentsforever.com/shaman/60/5503331002001351-05500001-053-12)
+- [Elemental — Raid (30/8/13)](../research/raid/builds/elemental-raid.md) (30/8/13, 834 DPS in a full raid) — [open the talent tree](https://talentsforever.com/shaman/60/550033100301135-053-05305-12)
+- [Elemental — Lightning Overload / Elemental Fury](../research/raid/builds/elemental-raid-dps.md) (29/22/0, 831 DPS in a full raid) — [open the talent tree](https://talentsforever.com/shaman/60/550233100200134-255000013400002--12)
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-11-23 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.70753; spell numbers: client 1.60.1.70938; raid numbers: the official wowsims/forever simulator at 57df2a7 (client 1.60.1.71037)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-01 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.70753; spell numbers: client 1.60.1.70938; raid numbers: the official wowsims/forever simulator at 03b1a2c (client 1.60.1.71037)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
 
-*The live client is 1.60.1.71037 (2026-11-20); these pages are on 1.60.1.70938; an update follows.*
+*Raid numbers: the official wowsims/forever simulator at 03b1a2c1e with game client data 1.60.1.71037 (2026-11-24); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a neutral target type (bonuses against a creature type are not counted); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. The live game is newer (client 1.60.1.71139, 2026-11-25): server hotfixes through 2026-11-25 are listed under "Changed in the game since this page's data".*
 

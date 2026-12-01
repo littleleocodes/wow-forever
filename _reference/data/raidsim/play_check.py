@@ -70,7 +70,7 @@ ROLE_SWITCHES = {
     "paladin": PHYS + ["judgement_of_the_crusader"],
     "druid:feral-cat-dps": PHYS,
     "druid:balance-dps": CASTER,
-    "shaman:enhancement-dps": [s for s in PHYS if s != "windfury_totem"],    # never_buffs: Windfury Weapon disables the totem
+    "shaman:enhancement-dps": PHYS,    # (2026-11-30) Windfury Totem back on: the hotfix of 2026-11-10 lets the shaman take both
     "shaman": CASTER,
     "hunter:melee-dps": PHYS, "hunter:survival-pet-raid": PHYS, "hunter": RANGED,
     "mage": [RAID_CRIT, "curse_of_elements"],                              # its own Arcane Intellect
@@ -167,7 +167,22 @@ SIM_ROTATIONS = {
     # each official warlock rotation is written for one build (Wrack, a demon brand, Destruction, SM/Ruin): every entry against the best
     "warlock": {e: [U + f"warlock/upstream/{n}.apl.json" for n in ("aff_wrack", "demo_shadow_brand", "demo_fire_brand", "destro", "sm_ruin")]
                 for e in ("affliction-raid", "affliction-wrack-raid", "demonology-raid", "destro-raid", "fire-destro-raid", "incinerate-raid", "sb-raid")},
+    # (2026-11-30, the upstream inventory's nine races, the audit session's ruling) the shipped rotations the inventory found outside this
+    # table, converted to apls/<class>/upstream/ by deep-runs/upstream_races_1130.py and wf_step3_1130.py: the priest and the shaman now
+    # have official rotations (testing.build.json, smite_testing.build.json, the two shaman default builds)
+    # smite-dps: no yardstick (2026-12-01, the audit session's word): smite-testing is a draft its authors withdrew (removed upstream
+    # 2026-11-26, 572038df4; its Mind Blast, Shadow Word: Death and Devouring Plague lines hidden); kept in WITHDRAWN for the record
+    "priest": {"shadow-dps": [U + "priest/upstream/shadow-testing.apl.json"], "smite-dps": []},
+    "shaman": {"elemental-dps": [U + "shaman/upstream/elemental-default.apl.json"], "enhancement-dps": [U + "shaman/upstream/enhancement-default.apl.json"]},
 }
+# official rotations withdrawn upstream: no c2 yardstick, the row kept (entry: [(file, why)])
+WITHDRAWN = {"priest": {"smite-dps": [(U + "priest/upstream/smite-testing.apl.json",
+                                      "upstream's smite_testing.build.json, removed 2026-11-26 (572038df4); lines 5-7 hidden")]}}
+SIM_ROTATIONS["paladin"]["ret-dps"].append(U + "paladin/upstream/uw_sor_sof.apl.json")
+SIM_ROTATIONS["paladin"]["shockadin-raid"].append(U + "paladin/upstream/uw_sor_sof.apl.json")
+SIM_ROTATIONS["hunter"]["survival-pet-raid"] += [U + "hunter/upstream/clean_weave.apl.json", U + "hunter/upstream/normal_weave.apl.json"]
+SIM_ROTATIONS["warrior"]["arms-2h-raid"].append(U + "warrior/upstream/fury_2h.apl.json")
+SIM_ROTATIONS["warlock"]["affliction-wrack-raid"] = SIM_ROTATIONS["warlock"]["affliction-wrack-raid"] + [U + "warlock/upstream/aff-wrack.apl.json"]
 
 
 def simulator_rotations(cls, ename, repo, ours):
@@ -188,6 +203,9 @@ def simulator_rotations(cls, ename, repo, ours):
             return [], f"the entry's raid rotation is the simulator's own ({p.name})"
         out.append((rot, p.name))
     if not out:
+        wd = (WITHDRAWN.get(cls) or {}).get(ename) or []
+        if wd:
+            return [], "no yardstick: the official rotation was withdrawn upstream (" + "; ".join(f"{pathlib.Path(f).name}: {w}" for f, w in wd) + ")"
         return [], "the official simulator ships no rotation for this spec" + (f" ({'; '.join(skipped)})" if skipped else "")
     return out, ", ".join(x[1] for x in out)
 

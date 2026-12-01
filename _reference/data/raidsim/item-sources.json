@@ -10594,13 +10594,31 @@
    "quality": 2,
    "ilvl": 55,
    "type": 13,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
+   "status": "sourced",
+   "kinds": [
+    "auction"
+   ],
+   "facts": [
+    {
+     "kind": "auction",
+     "name": "world drop or unknown source, bind on equip: listed on the auction house (75 of 531 windows, about 5.8 gold, 2026-11-05 to 11-28)",
+     "placed": "the user's auction history, characters/cache/market-110.json",
+     "windows": 75,
+     "of": 531,
+     "price_copper": 58232,
+     "from": "2026-11-05",
+     "to": "2026-11-28"
+    }
+   ],
    "lists": [],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-24T17:27:15.601Z"
+   "fetched": "2026-11-24T17:27:15.601Z",
+   "status_before": {
+    "status": "no source found",
+    "fetched": "2026-11-24T17:27:15.601Z"
+   },
+   "auction_ruling": "the audit session, 2026-11-30: an item listed on the auction house is seen on the live game"
   },
   "282027": {
    "id": 282027,
@@ -10622,13 +10640,31 @@
    "quality": 2,
    "ilvl": 58,
    "type": 14,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
+   "status": "sourced",
+   "kinds": [
+    "auction"
+   ],
+   "facts": [
+    {
+     "kind": "auction",
+     "name": "world drop or unknown source, bind on equip: listed on the auction house (102 of 531 windows, about 7.1 gold, 2026-11-05 to 11-28)",
+     "placed": "the user's auction history, characters/cache/market-110.json",
+     "windows": 102,
+     "of": 531,
+     "price_copper": 71000,
+     "from": "2026-11-05",
+     "to": "2026-11-28"
+    }
+   ],
    "lists": [],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-24T17:27:36.678Z"
+   "fetched": "2026-11-24T17:27:36.678Z",
+   "status_before": {
+    "status": "no source found",
+    "fetched": "2026-11-24T17:27:36.678Z"
+   },
+   "auction_ruling": "the audit session, 2026-11-30: an item listed on the auction house is seen on the live game"
   },
   "282048": {
    "id": 282048,
@@ -10704,13 +10740,31 @@
    "quality": 2,
    "ilvl": 56,
    "type": 10,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
+   "status": "sourced",
+   "kinds": [
+    "auction"
+   ],
+   "facts": [
+    {
+     "kind": "auction",
+     "name": "world drop or unknown source, bind on equip: listed on the auction house (202 of 531 windows, about 15 gold, 2026-11-05 to 11-28)",
+     "placed": "the user's auction history, characters/cache/market-110.json",
+     "windows": 202,
+     "of": 531,
+     "price_copper": 150000,
+     "from": "2026-11-05",
+     "to": "2026-11-28"
+    }
+   ],
    "lists": [],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-24T17:28:44.738Z"
+   "fetched": "2026-11-24T17:28:44.738Z",
+   "status_before": {
+    "status": "no source found",
+    "fetched": "2026-11-24T17:28:44.738Z"
+   },
+   "auction_ruling": "the audit session, 2026-11-30: an item listed on the auction house is seen on the live game"
   },
   "282080": {
    "id": 282080,
@@ -10766,13 +10820,31 @@
    "quality": 2,
    "ilvl": 64,
    "type": 13,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
+   "status": "sourced",
+   "kinds": [
+    "auction"
+   ],
+   "facts": [
+    {
+     "kind": "auction",
+     "name": "world drop or unknown source, bind on equip: listed on the auction house (435 of 531 windows, about 10 gold, 2026-11-05 to 11-28)",
+     "placed": "the user's auction history, characters/cache/market-110.json",
+     "windows": 435,
+     "of": 531,
+     "price_copper": 101900,
+     "from": "2026-11-05",
+     "to": "2026-11-28"
+    }
+   ],
    "lists": [],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-24T17:29:28.718Z"
+   "fetched": "2026-11-24T17:29:28.718Z",
+   "status_before": {
+    "status": "no source found",
+    "fetched": "2026-11-24T17:29:28.718Z"
+   },
+   "auction_ruling": "the audit session, 2026-11-30: an item listed on the auction house is seen on the live game"
   },
   "284070": {
    "id": 284070,
@@ -10780,13 +10852,31 @@
    "quality": 2,
    "ilvl": 60,
    "type": 14,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
+   "status": "sourced",
+   "kinds": [
+    "auction"
+   ],
+   "facts": [
+    {
+     "kind": "auction",
+     "name": "world drop or unknown source, bind on equip: listed on the auction house (48 of 531 windows, about 6.0 gold, 2026-11-05 to 11-28)",
+     "placed": "the user's auction history, characters/cache/market-110.json",
+     "windows": 48,
+     "of": 531,
+     "price_copper": 60350,
+     "from": "2026-11-05",
+     "to": "2026-11-28"
+    }
+   ],
    "lists": [],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-24T17:29:48.416Z"
+   "fetched": "2026-11-24T17:29:48.416Z",
+   "status_before": {
+    "status": "no source found",
+    "fetched": "2026-11-24T17:29:48.416Z"
+   },
+   "auction_ruling": "the audit session, 2026-11-30: an item listed on the auction house is seen on the live game"
   },
   "284079": {
    "id": 284079,
@@ -11094,13 +11184,31 @@
    "quality": 2,
    "ilvl": 60,
    "type": 8,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
+   "status": "sourced",
+   "kinds": [
+    "auction"
+   ],
+   "facts": [
+    {
+     "kind": "auction",
+     "name": "world drop or unknown source, bind on equip: listed on the auction house (248 of 531 windows, about 3.0 gold, 2026-11-05 to 11-28)",
+     "placed": "the user's auction history, characters/cache/market-110.json",
+     "windows": 248,
+     "of": 531,
+     "price_copper": 30049,
+     "from": "2026-11-05",
+     "to": "2026-11-28"
+    }
+   ],
    "lists": [],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-24T17:31:36.447Z"
+   "fetched": "2026-11-24T17:31:36.447Z",
+   "status_before": {
+    "status": "no source found",
+    "fetched": "2026-11-24T17:31:36.447Z"
+   },
+   "auction_ruling": "the audit session, 2026-11-30: an item listed on the auction house is seen on the live game"
   },
   "284161": {
    "id": 284161,
@@ -11312,13 +11420,31 @@
    "quality": 2,
    "ilvl": 59,
    "type": 7,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
+   "status": "sourced",
+   "kinds": [
+    "auction"
+   ],
+   "facts": [
+    {
+     "kind": "auction",
+     "name": "world drop or unknown source, bind on equip: listed on the auction house (286 of 531 windows, about 25 gold, 2026-11-05 to 11-28)",
+     "placed": "the user's auction history, characters/cache/market-110.json",
+     "windows": 286,
+     "of": 531,
+     "price_copper": 250000,
+     "from": "2026-11-05",
+     "to": "2026-11-28"
+    }
+   ],
    "lists": [],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-24T17:33:02.747Z"
+   "fetched": "2026-11-24T17:33:02.747Z",
+   "status_before": {
+    "status": "no source found",
+    "fetched": "2026-11-24T17:33:02.747Z"
+   },
+   "auction_ruling": "the audit session, 2026-11-30: an item listed on the auction house is seen on the live game"
   },
   "284270": {
    "id": 284270,
@@ -11538,13 +11664,31 @@
    "quality": 2,
    "ilvl": 58,
    "type": 13,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
+   "status": "sourced",
+   "kinds": [
+    "auction"
+   ],
+   "facts": [
+    {
+     "kind": "auction",
+     "name": "world drop or unknown source, bind on equip: listed on the auction house (28 of 531 windows, about 7.0 gold, 2026-11-05 to 11-28)",
+     "placed": "the user's auction history, characters/cache/market-110.json",
+     "windows": 28,
+     "of": 531,
+     "price_copper": 70000,
+     "from": "2026-11-05",
+     "to": "2026-11-28"
+    }
+   ],
    "lists": [],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-24T17:33:45.464Z"
+   "fetched": "2026-11-24T17:33:45.464Z",
+   "status_before": {
+    "status": "no source found",
+    "fetched": "2026-11-24T17:33:45.464Z"
+   },
+   "auction_ruling": "the audit session, 2026-11-30: an item listed on the auction house is seen on the live game"
   },
   "286612": {
    "id": 286612,
@@ -11552,13 +11696,31 @@
    "quality": 2,
    "ilvl": 59,
    "type": 8,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
+   "status": "sourced",
+   "kinds": [
+    "auction"
+   ],
+   "facts": [
+    {
+     "kind": "auction",
+     "name": "world drop or unknown source, bind on equip: listed on the auction house (9 of 531 windows, about 10 gold, 2026-11-05 to 11-28)",
+     "placed": "the user's auction history, characters/cache/market-110.json",
+     "windows": 9,
+     "of": 531,
+     "price_copper": 100000,
+     "from": "2026-11-05",
+     "to": "2026-11-28"
+    }
+   ],
    "lists": [],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-24T17:34:08.381Z"
+   "fetched": "2026-11-24T17:34:08.381Z",
+   "status_before": {
+    "status": "no source found",
+    "fetched": "2026-11-24T17:34:08.381Z"
+   },
+   "auction_ruling": "the audit session, 2026-11-30: an item listed on the auction house is seen on the live game"
   },
   "286613": {
    "id": 286613,
@@ -11600,13 +11762,31 @@
    "quality": 2,
    "ilvl": 56,
    "type": 7,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
+   "status": "sourced",
+   "kinds": [
+    "auction"
+   ],
+   "facts": [
+    {
+     "kind": "auction",
+     "name": "world drop or unknown source, bind on equip: listed on the auction house (63 of 531 windows, about 12 gold, 2026-11-05 to 11-28)",
+     "placed": "the user's auction history, characters/cache/market-110.json",
+     "windows": 63,
+     "of": 531,
+     "price_copper": 120000,
+     "from": "2026-11-05",
+     "to": "2026-11-28"
+    }
+   ],
    "lists": [],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-24T17:34:28.755Z"
+   "fetched": "2026-11-24T17:34:28.755Z",
+   "status_before": {
+    "status": "no source found",
+    "fetched": "2026-11-24T17:34:28.755Z"
+   },
+   "auction_ruling": "the audit session, 2026-11-30: an item listed on the auction house is seen on the live game"
   },
   "286640": {
    "id": 286640,
@@ -12104,13 +12284,31 @@
    "quality": 3,
    "ilvl": 60,
    "type": 6,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
+   "status": "sourced",
+   "kinds": [
+    "auction"
+   ],
+   "facts": [
+    {
+     "kind": "auction",
+     "name": "world drop or unknown source, bind on equip: listed on the auction house (237 of 531 windows, about 14 gold, 2026-11-05 to 11-28)",
+     "placed": "the user's auction history, characters/cache/market-110.json",
+     "windows": 237,
+     "of": 531,
+     "price_copper": 138040,
+     "from": "2026-11-05",
+     "to": "2026-11-28"
+    }
+   ],
    "lists": [],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-24T16:19:24.538Z"
+   "fetched": "2026-11-24T16:19:24.538Z",
+   "status_before": {
+    "status": "no source found",
+    "fetched": "2026-11-24T16:19:24.538Z"
+   },
+   "auction_ruling": "the audit session, 2026-11-30: an item listed on the auction house is seen on the live game"
   },
   "287040": {
    "id": 287040,
@@ -12284,13 +12482,31 @@
    "quality": 3,
    "ilvl": 60,
    "type": 11,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
+   "status": "sourced",
+   "kinds": [
+    "auction"
+   ],
+   "facts": [
+    {
+     "kind": "auction",
+     "name": "world drop or unknown source, bind on equip: listed on the auction house (336 of 531 windows, about 35 gold, 2026-11-05 to 11-28)",
+     "placed": "the user's auction history, characters/cache/market-110.json",
+     "windows": 336,
+     "of": 531,
+     "price_copper": 350000,
+     "from": "2026-11-05",
+     "to": "2026-11-28"
+    }
+   ],
    "lists": [],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-24T16:20:06.428Z"
+   "fetched": "2026-11-24T16:20:06.428Z",
+   "status_before": {
+    "status": "no source found",
+    "fetched": "2026-11-24T16:20:06.428Z"
+   },
+   "auction_ruling": "the audit session, 2026-11-30: an item listed on the auction house is seen on the live game"
   },
   "287045": {
    "id": 287045,
@@ -12461,13 +12677,31 @@
    "quality": 4,
    "ilvl": 57,
    "type": 13,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
+   "status": "sourced",
+   "kinds": [
+    "auction"
+   ],
+   "facts": [
+    {
+     "kind": "auction",
+     "name": "world drop or unknown source, bind on equip: listed on the auction house (444 of 531 windows, about 265 gold, 2026-11-05 to 11-28)",
+     "placed": "the user's auction history, characters/cache/market-110.json",
+     "windows": 444,
+     "of": 531,
+     "price_copper": 2650000,
+     "from": "2026-11-05",
+     "to": "2026-11-28"
+    }
+   ],
    "lists": [],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-25T00:20:43.372Z"
+   "fetched": "2026-11-25T00:20:43.372Z",
+   "status_before": {
+    "status": "no source found",
+    "fetched": "2026-11-25T00:20:43.372Z"
+   },
+   "auction_ruling": "the audit session, 2026-11-30: an item listed on the auction house is seen on the live game"
   },
   "812": {
    "id": 812,
@@ -12741,13 +12975,31 @@
    "quality": 4,
    "ilvl": 61,
    "type": 13,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
+   "status": "sourced",
+   "kinds": [
+    "auction"
+   ],
+   "facts": [
+    {
+     "kind": "auction",
+     "name": "world drop or unknown source, bind on equip: listed on the auction house (362 of 531 windows, about 342 gold, 2026-11-05 to 11-28)",
+     "placed": "the user's auction history, characters/cache/market-110.json",
+     "windows": 362,
+     "of": 531,
+     "price_copper": 3425000,
+     "from": "2026-11-05",
+     "to": "2026-11-28"
+    }
+   ],
    "lists": [],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-25T00:21:46.224Z"
+   "fetched": "2026-11-25T00:21:46.224Z",
+   "status_before": {
+    "status": "no source found",
+    "fetched": "2026-11-25T00:21:46.224Z"
+   },
+   "auction_ruling": "the audit session, 2026-11-30: an item listed on the auction house is seen on the live game"
   },
   "1169": {
    "id": 1169,
@@ -12888,13 +13140,31 @@
    "quality": 4,
    "ilvl": 60,
    "type": 2,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
+   "status": "sourced",
+   "kinds": [
+    "auction"
+   ],
+   "facts": [
+    {
+     "kind": "auction",
+     "name": "world drop or unknown source, bind on equip: listed on the auction house (433 of 531 windows, about 112 gold, 2026-11-05 to 11-28)",
+     "placed": "the user's auction history, characters/cache/market-110.json",
+     "windows": 433,
+     "of": 531,
+     "price_copper": 1120000,
+     "from": "2026-11-05",
+     "to": "2026-11-28"
+    }
+   ],
    "lists": [],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-25T00:22:29.592Z"
+   "fetched": "2026-11-25T00:22:29.592Z",
+   "status_before": {
+    "status": "no source found",
+    "fetched": "2026-11-25T00:22:29.592Z"
+   },
+   "auction_ruling": "the audit session, 2026-11-30: an item listed on the auction house is seen on the live game"
   },
   "1713": {
    "id": 1713,
@@ -43405,13 +43675,38 @@
    "quality": 3,
    "ilvl": 63,
    "type": 8,
-   "status": "no source found",
-   "kinds": [],
-   "facts": [],
-   "lists": [],
+   "status": "sourced",
+   "kinds": [
+    "battleground_easy"
+   ],
+   "facts": [
+    {
+     "kind": "battleground_easy",
+     "faction": 510,
+     "faction_name": "The Defilers",
+     "standing": "Honored",
+     "pvp": true,
+     "zones": [
+      "Arathi Highlands"
+     ],
+     "required_level": 58,
+     "source_line": "Arathi Basin, The Defilers, Honored; the tooltip's own requirement; the quartermaster's level brackets",
+     "evidence": "the live tooltip's reputation line (Wowhead Forever, read by the audit session 2026-12-01) and the same vendor's cloth twin 20163 Defiler's Cloth Girdle (Rutherford Twing)"
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
    "client": [],
    "classic": [],
-   "fetched": "2026-11-27T19:26:07.980Z"
+   "fetched": "2026-12-01T06:42:01.686Z",
+   "read_by": "the audit session (2026-12-01)",
+   "replaces": {
+    "status": "no source found",
+    "fetched": "2026-11-27T19:26:07.980Z"
+   }
   },
   "22749": {
    "id": 22749,
@@ -44466,8 +44761,209 @@
    "client": [],
    "classic": [],
    "fetched": "2026-11-29T04:03:44.706Z"
+  },
+  "11726": {
+   "id": 11726,
+   "name": "Savage Gladiator Chain",
+   "quality": 4,
+   "ilvl": 57,
+   "type": 5,
+   "status": "sourced",
+   "kinds": [
+    "dungeon_drop"
+   ],
+   "facts": [
+    {
+     "kind": "dungeon_drop",
+     "npc": 9027,
+     "name": "Gorosh the Dervish",
+     "zones": [
+      "Blackrock Depths"
+     ],
+     "chance": 0.0777,
+     "count": 32,
+     "outof": 412,
+     "classification": 1,
+     "env": "unchanged",
+     "counts": "Wowhead Forever's live drop counts, read by the audit session 2026-11-30",
+     "source_line": "Ring of Law, Blackrock Depths: Gorosh the Dervish, one of six that can appear"
+    }
+   ],
+   "fetched": "2026-11-30T00:00:00Z",
+   "read_by": "the audit session (2026-11-30)"
+  },
+  "11730": {
+   "id": 11730,
+   "name": "Savage Gladiator Grips",
+   "quality": 3,
+   "ilvl": 57,
+   "type": 7,
+   "status": "sourced",
+   "kinds": [
+    "dungeon_drop"
+   ],
+   "facts": [
+    {
+     "kind": "dungeon_drop",
+     "npc": 9029,
+     "name": "Eviscerator",
+     "zones": [
+      "Blackrock Depths"
+     ],
+     "chance": 0.2215,
+     "count": 107,
+     "outof": 483,
+     "classification": 1,
+     "env": "unchanged",
+     "counts": "Wowhead Forever's live drop counts, read by the audit session 2026-11-30",
+     "source_line": "Ring of Law, Blackrock Depths: Eviscerator, one of six that can appear"
+    }
+   ],
+   "fetched": "2026-11-30T00:00:00Z",
+   "read_by": "the audit session (2026-11-30)"
+  },
+  "11731": {
+   "id": 11731,
+   "name": "Savage Gladiator Greaves",
+   "quality": 3,
+   "ilvl": 57,
+   "type": 10,
+   "status": "sourced",
+   "kinds": [
+    "dungeon_drop"
+   ],
+   "facts": [
+    {
+     "kind": "dungeon_drop",
+     "npc": 9031,
+     "name": "Anub'shiah",
+     "zones": [
+      "Blackrock Depths"
+     ],
+     "chance": 0.253,
+     "count": 107,
+     "outof": 423,
+     "classification": 1,
+     "env": "unchanged",
+     "counts": "Wowhead Forever's live drop counts, read by the audit session 2026-11-30",
+     "source_line": "Ring of Law, Blackrock Depths: Anub'shiah, one of six that can appear"
+    }
+   ],
+   "fetched": "2026-11-30T00:00:00Z",
+   "read_by": "the audit session (2026-11-30)"
+  },
+  "12589": {
+   "id": 12589,
+   "name": "Dustfeather Sash",
+   "quality": 3,
+   "ilvl": 61,
+   "type": 8,
+   "status": "sourced",
+   "kinds": [
+    "dungeon_drop_easy"
+   ],
+   "facts": [
+    {
+     "kind": "dungeon_drop_easy",
+     "npc": 10264,
+     "name": "Solakar Flamewreath",
+     "zones": [
+      "Blackrock Spire"
+     ],
+     "chance": 0.1707,
+     "count": 251,
+     "outof": 1470,
+     "classification": 1,
+     "env": "unchanged",
+     "counts": "Wowhead Forever's live drop counts, read by the audit session 2026-11-30",
+     "source_line": "Blackrock Spire: Solakar Flamewreath, the Rookery event's boss, in every run that does the event"
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-11-30T22:28:17.096Z",
+   "read_by": "the audit session (2026-11-30)"
+  },
+  "20179": {
+   "id": 20179,
+   "name": "Defiler's Lamellar Girdle",
+   "quality": 3,
+   "ilvl": 53,
+   "type": 8,
+   "status": "sourced",
+   "kinds": [
+    "battleground_easy"
+   ],
+   "facts": [
+    {
+     "kind": "battleground_easy",
+     "faction": 510,
+     "faction_name": "The Defilers",
+     "standing": "Honored",
+     "pvp": true,
+     "zones": [
+      "Arathi Highlands"
+     ],
+     "required_level": 48,
+     "source_line": "Arathi Basin, The Defilers, Honored; the tooltip's own requirement; the quartermaster's level brackets",
+     "evidence": "the live tooltip's reputation line (Wowhead Forever, read by the audit session 2026-12-01) and the same vendor's cloth twin 20163 Defiler's Cloth Girdle (Rutherford Twing)"
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-01T06:41:43.106Z",
+   "read_by": "the audit session (2026-12-01)"
+  },
+  "18721": {
+   "id": 18721,
+   "name": "Barrage Girdle",
+   "quality": 3,
+   "ilvl": 61,
+   "type": 8,
+   "status": "sourced",
+   "kinds": [
+    "dungeon_drop_easy"
+   ],
+   "facts": [
+    {
+     "kind": "dungeon_drop_easy",
+     "npc": 10997,
+     "name": "Cannon Master Willey",
+     "zones": [
+      "Stratholme"
+     ],
+     "chance": 0.173,
+     "classification": 1,
+     "env": "unchanged",
+     "counts": "Wowhead Forever's live drop counts (the dropped-by listview: 376 of 2173, 17.30%, matching the tooltip's Drop Chance line); the tooltip read by the audit session 2026-12-01, the counts by the lane session the same day",
+     "source_line": "Stratholme: Cannon Master Willey, 17.30%",
+     "count": 376,
+     "outof": 2173
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "side": "None",
+   "added": "patch 1.60.1",
+   "fetched": null,
+   "read_by": "the audit session (2026-12-01)"
   }
  },
- "date": "2026-11-28",
- "note": "Sources of record, in order (the audit session's ruling):\n  1. the client's own tables: a spell whose SpellEffect creates the item (Effect 24), its profession from SkillLineAbility; the recipe's\n     own source then decides the tier by the lists' rules, else \"craft, recipe source not found\" (no lower than True Pre-BiS);\n  2. Wowhead's Forever item page, read in the user's browser by the audit session (dropped by, sold by, reward from, created by, contained\n     in), the live game's data;\n  3. Classic's dump, for a Classic id only, and only when (2) does not contradict it.\nA guide's source column or a site's list is a pointer, never a source. An item whose page was not read is \"not looked up\", apart from\n\"no source found\". Writes raidsim/item-sources.json (ids, kinds, places, dates: no page text); gear_opt's pool reads it (ADDED_SOURCES).\n    python _reference/data/raidsim/item_sources.py --parse <the saved item pages file>   (and --report)"
+ "date": "2026-11-30",
+ "note": "Sources of record, in order (the audit session's ruling):\n  1. the client's own tables: a spell whose SpellEffect creates the item (Effect 24), its profession from SkillLineAbility; the recipe's\n     own source then decides the tier by the lists' rules, else \"craft, recipe source not found\" (no lower than True Pre-BiS);\n  2. Wowhead's Forever item page, read in the user's browser by the audit session (dropped by, sold by, reward from, created by, contained\n     in), the live game's data;\n  3. Classic's dump, for a Classic id only, and only when (2) does not contradict it.\nA guide's source column or a site's list is a pointer, never a source. An item whose page was not read is \"not looked up\", apart from\n\"no source found\". Writes raidsim/item-sources.json (ids, kinds, places, dates: no page text); gear_opt's pool reads it (ADDED_SOURCES).\n    python _reference/data/raidsim/item_sources.py --parse <the saved item pages file>   (and --report)\n  2026-11-30 (the audit session's rulings): the three Savage Gladiator pieces' live drop counts; 15 items with no Wowhead source get an auction fact from the user's auction history (gear_lists' auction kind: True lists)."
 }

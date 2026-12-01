@@ -2,10 +2,10 @@
  "class": "hunter",
  "spec": "melee-dps",
  "game": "forever",
- "date": "2026-11-23",
+ "date": "2026-11-24",
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "57df2a7a5",
+  "commit": "03b1a2c1e",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "125d59c4f975f5df",
@@ -96,35 +96,35 @@
     "max60": 877.2133907415091
    },
    "raid_spell_casts": {
-    "1299447": 1.0,
-    "2643": 1.0,
-    "13555": 10.007,
-    "14271": 19.515666666666668,
     "1317257": 19.107333333333333,
-    "14266": 24.652666666666665,
     "14287": 1.4553333333333334,
-    "14305": 10.0,
+    "14271": 19.515666666666668,
+    "2643": 1.0,
     "14325": 2.0,
     "14268": 56.48133333333333,
-    "3045": 0.9996666666666667
+    "14305": 10.0,
+    "3045": 0.9996666666666667,
+    "13555": 10.007,
+    "1299447": 1.0,
+    "14266": 24.652666666666665
    },
    "raid_casts": {
-    "OtherActionMove": 21.109,
-    "Auto Attack": 157.42133333333334,
     "OtherActionManaGain": 113.36666666666666,
-    "Aspect of the Beast": 1.0,
-    "Multi-Shot": 1.0,
-    "Serpent Sting": 10.007,
-    "Mongoose Bite": 19.515666666666668,
     "Strider Kick": 19.107333333333333,
-    "item 13965": 0.9996666666666667,
-    "Raptor Strike": 24.652666666666665,
     "Arcane Shot": 1.4553333333333334,
-    "Immolation Trap": 10.0,
+    "item 13965": 0.9996666666666667,
+    "Mongoose Bite": 19.515666666666668,
+    "Auto Attack": 157.42133333333334,
+    "OtherActionMove": 21.109,
+    "Multi-Shot": 1.0,
     "Hunter's Mark": 2.0,
     "Wing Clip": 56.48133333333333,
+    "Immolation Trap": 10.0,
     "Rapid Fire": 0.9996666666666667,
-    "Auto Shot": 11.004333333333333
+    "Serpent Sting": 10.007,
+    "Aspect of the Beast": 1.0,
+    "Auto Shot": 11.004333333333333,
+    "Raptor Strike": 24.652666666666665
    },
    "raid_shares": {
     "Auto Attack": 0.3097,
@@ -140,7 +140,7 @@
     "Arcane Shot": 0.0093,
     "Multi-Shot": 0.005
    },
-   "raid_fp": "b6ead1eea174edf9"
+   "raid_fp": "5ab3aa73b146faf3"
   },
   {
    "label": "opt-melee-dps-raid-dps",
@@ -163,35 +163,35 @@
     "max60": 840.5388376701833
    },
    "raid_spell_casts": {
-    "3045": 1.0,
-    "14287": 1.515,
-    "14305": 6.0,
     "14271": 19.764666666666667,
+    "14325": 2.0,
+    "14305": 6.0,
+    "14268": 59.666,
+    "3045": 1.0,
+    "1299447": 1.0,
     "2643": 1.0,
     "13555": 10.165,
-    "1299447": 1.0,
-    "14325": 2.0,
     "1317257": 19.27466666666667,
-    "14266": 24.590333333333334,
-    "14268": 59.666
+    "14287": 1.515,
+    "14266": 24.590333333333334
    },
    "raid_casts": {
-    "item 13965": 1.0,
-    "Rapid Fire": 1.0,
     "OtherActionMove": 21.44,
-    "Auto Shot": 11.16,
-    "Arcane Shot": 1.515,
-    "Immolation Trap": 6.0,
     "Mongoose Bite": 19.764666666666667,
-    "Auto Attack": 156.7613333333333,
+    "Hunter's Mark": 2.0,
     "OtherActionManaGain": 107.64366666666666,
+    "Immolation Trap": 6.0,
+    "Wing Clip": 59.666,
+    "Rapid Fire": 1.0,
+    "Auto Shot": 11.16,
+    "item 13965": 1.0,
+    "Aspect of the Beast": 1.0,
+    "Auto Attack": 156.76133333333334,
     "Multi-Shot": 1.0,
     "Serpent Sting": 10.165,
-    "Aspect of the Beast": 1.0,
-    "Hunter's Mark": 2.0,
     "Strider Kick": 19.27466666666667,
-    "Raptor Strike": 24.590333333333334,
-    "Wing Clip": 59.666
+    "Arcane Shot": 1.515,
+    "Raptor Strike": 24.590333333333334
    },
    "raid_shares": {
     "Auto Attack": 0.3281,
@@ -207,7 +207,7 @@
     "Arcane Shot": 0.0103,
     "Multi-Shot": 0.0053
    },
-   "raid_fp": "748248d47c7573e9"
+   "raid_fp": "ca60fce88f72a6a0"
   },
   {
    "label": "survival-raid",
@@ -230,35 +230,35 @@
     "max60": 840.3122733921592
    },
    "raid_spell_casts": {
-    "14305": 10.0,
-    "14287": 1.456,
+    "1299447": 1.0,
+    "14266": 24.666666666666668,
+    "2643": 1.0,
     "14271": 19.631666666666668,
     "3045": 0.9996666666666667,
-    "14268": 56.39666666666667,
-    "2643": 1.0,
-    "13555": 10.007333333333333,
-    "14266": 24.666666666666668,
     "14325": 2.0,
     "1317257": 19.110666666666667,
-    "1299447": 1.0
+    "14305": 10.0,
+    "14268": 56.39666666666667,
+    "14287": 1.456,
+    "13555": 10.007333333333333
    },
    "raid_casts": {
-    "Immolation Trap": 10.0,
-    "Auto Shot": 11.003666666666666,
     "item 13965": 0.9996666666666667,
-    "Arcane Shot": 1.456,
+    "Aspect of the Beast": 1.0,
+    "Raptor Strike": 24.666666666666668,
+    "Multi-Shot": 1.0,
     "Mongoose Bite": 19.631666666666668,
     "Rapid Fire": 0.9996666666666667,
-    "OtherActionMove": 21.111333333333334,
-    "Auto Attack": 157.23000000000002,
-    "OtherActionManaGain": 107.95433333333334,
-    "Wing Clip": 56.39666666666667,
-    "Multi-Shot": 1.0,
-    "Serpent Sting": 10.007333333333333,
-    "Raptor Strike": 24.666666666666668,
     "Hunter's Mark": 2.0,
+    "OtherActionManaGain": 107.95433333333334,
     "Strider Kick": 19.110666666666667,
-    "Aspect of the Beast": 1.0
+    "Immolation Trap": 10.0,
+    "Auto Shot": 11.003666666666666,
+    "Wing Clip": 56.39666666666667,
+    "Arcane Shot": 1.456,
+    "OtherActionMove": 21.111333333333334,
+    "Serpent Sting": 10.007333333333333,
+    "Auto Attack": 157.23000000000002
    },
    "raid_shares": {
     "Auto Attack": 0.317,
@@ -273,7 +273,7 @@
     "Arcane Shot": 0.0095,
     "Multi-Shot": 0.0051
    },
-   "raid_fp": "f5bfd72e35c4605f"
+   "raid_fp": "31164e124907cbfa"
   },
   {
    "label": "survival-ml-parse",
@@ -296,36 +296,36 @@
     "max60": 831.2993541609471
    },
    "raid_spell_casts": {
-    "2643": 1.0,
-    "14325": 2.0,
-    "14266": 24.666666666666668,
-    "14305": 9.999666666666666,
-    "13555": 9.994666666666667,
+    "1317257": 19.105333333333334,
     "14271": 19.548666666666666,
     "3045": 0.999,
-    "1299447": 1.0,
+    "14287": 1.4653333333333334,
+    "2643": 1.0,
     "14268": 56.45933333333333,
-    "1317257": 19.105333333333334,
-    "14287": 1.4653333333333334
+    "1299447": 1.0,
+    "14266": 24.666666666666668,
+    "13555": 9.994666666666667,
+    "14305": 9.999666666666666,
+    "14325": 2.0
    },
    "raid_casts": {
-    "OtherActionManaGain": 146.47066666666666,
-    "Multi-Shot": 1.0,
-    "Hunter's Mark": 2.0,
-    "Raptor Strike": 24.666666666666668,
-    "Auto Attack": 157.23099999999997,
-    "item 13965": 0.999,
-    "Immolation Trap": 9.999666666666666,
-    "Serpent Sting": 9.994666666666667,
+    "Strider Kick": 19.105333333333334,
     "Mongoose Bite": 19.548666666666666,
     "Rapid Fire": 0.999,
-    "Aspect of the Beast": 1.0,
-    "Wing Clip": 56.45933333333333,
     "OtherActionMove": 21.083666666666666,
-    "Strider Kick": 19.105333333333334,
-    "Auto Shot": 10.992333333333333,
+    "item 13965": 0.999,
+    "Arcane Shot": 1.4653333333333334,
+    "Multi-Shot": 1.0,
+    "Wing Clip": 56.45933333333333,
+    "Aspect of the Beast": 1.0,
+    "Auto Attack": 157.23099999999997,
     "Major Mana Potion": 0.082,
-    "Arcane Shot": 1.4653333333333334
+    "Raptor Strike": 24.666666666666668,
+    "OtherActionManaGain": 146.47066666666666,
+    "Auto Shot": 10.992333333333333,
+    "Serpent Sting": 9.994666666666667,
+    "Immolation Trap": 9.999666666666666,
+    "Hunter's Mark": 2.0
    },
    "raid_shares": {
     "Auto Attack": 0.3108,
@@ -341,7 +341,7 @@
     "Arcane Shot": 0.0094,
     "Multi-Shot": 0.0051
    },
-   "raid_fp": "7635b0880f363f45"
+   "raid_fp": "de9a34c9b9ac8300"
   },
   {
    "label": "beast-survival-open-raid",
@@ -364,38 +364,38 @@
     "max60": 901.1934048621973
    },
    "raid_spell_casts": {
-    "2643": 1.2473333333333334,
-    "14287": 1.284,
-    "13555": 8.745666666666667,
-    "14266": 24.663,
-    "1317257": 19.189333333333334,
-    "3045": 1.0,
-    "1299447": 1.0,
     "14325": 2.0,
-    "14268": 36.587,
+    "14266": 24.663,
     "14271": 19.698333333333334,
     "1293527": 22.871,
-    "14305": 7.88
+    "3045": 1.0,
+    "1299447": 1.0,
+    "1317257": 19.189333333333334,
+    "13555": 8.745666666666667,
+    "14305": 7.88,
+    "14268": 36.587,
+    "14287": 1.284,
+    "2643": 1.2473333333333334
    },
    "raid_casts": {
-    "Multi-Shot": 1.2473333333333334,
-    "OtherActionMove": 18.506,
-    "item 13965": 1.0,
-    "Arcane Shot": 1.284,
-    "Serpent Sting": 8.745666666666667,
-    "Raptor Strike": 24.663,
-    "Auto Shot": 9.733333333333333,
-    "Strider Kick": 19.189333333333334,
-    "Rapid Fire": 1.0,
-    "Aspect of the Beast": 1.0,
     "Hunter's Mark": 2.0,
-    "Major Mana Potion": 0.9676666666666667,
-    "Wing Clip": 36.587,
+    "OtherActionMove": 18.506,
+    "Raptor Strike": 24.663,
     "Mongoose Bite": 19.698333333333334,
-    "Auto Attack": 161.00466666666665,
     "Summon Hawk": 22.871,
+    "Major Mana Potion": 0.9676666666666667,
+    "Rapid Fire": 1.0,
+    "Auto Attack": 161.00466666666665,
+    "item 13965": 1.0,
+    "Aspect of the Beast": 1.0,
+    "Strider Kick": 19.189333333333334,
+    "Auto Shot": 9.733333333333333,
     "OtherActionManaGain": 147.80333333333334,
+    "Serpent Sting": 8.745666666666667,
     "Immolation Trap": 7.88,
+    "Wing Clip": 36.587,
+    "Arcane Shot": 1.284,
+    "Multi-Shot": 1.2473333333333334,
     "Pet: Auto Attack": 166.8996666666667
    },
    "raid_shares": {
@@ -413,7 +413,7 @@
     "Arcane Shot": 0.0076,
     "Multi-Shot": 0.0058
    },
-   "raid_fp": "75fab0eabae72baa"
+   "raid_fp": "4a120aa01f953801"
   },
   {
    "label": "sim preset: SV Melee",
@@ -436,38 +436,38 @@
     "max60": 766.8101582277637
    },
    "raid_spell_casts": {
-    "13555": 8.18,
     "14266": 24.639333333333333,
-    "3045": 1.0,
-    "1299447": 1.0,
     "14325": 2.0,
-    "2643": 1.272,
-    "1293527": 23.361,
     "1317257": 19.055666666666667,
+    "14268": 34.898,
+    "1293527": 23.361,
+    "14271": 19.626333333333335,
+    "3045": 1.0,
+    "13555": 8.18,
+    "1299447": 1.0,
     "14305": 9.901,
     "14287": 1.272,
-    "14268": 34.898,
-    "14271": 19.626333333333335
+    "2643": 1.272
    },
    "raid_casts": {
-    "Serpent Sting": 8.18,
+    "Auto Attack": 162.81333333333336,
     "Raptor Strike": 24.639333333333333,
-    "Rapid Fire": 1.0,
-    "Aspect of the Beast": 1.0,
     "Hunter's Mark": 2.0,
-    "Auto Attack": 162.81333333333333,
-    "Multi-Shot": 1.272,
-    "Summon Hawk": 23.361,
     "Strider Kick": 19.055666666666667,
-    "Immolation Trap": 9.901,
-    "item 13965": 1.0,
-    "Arcane Shot": 1.272,
-    "OtherActionManaGain": 147.73033333333333,
-    "Major Mana Potion": 1.0136666666666667,
     "Wing Clip": 34.898,
-    "Mongoose Bite": 19.626333333333335,
     "OtherActionMove": 17.39666666666667,
+    "Summon Hawk": 23.361,
+    "Mongoose Bite": 19.626333333333335,
+    "Rapid Fire": 1.0,
+    "OtherActionManaGain": 147.73033333333333,
+    "Serpent Sting": 8.18,
+    "Aspect of the Beast": 1.0,
     "Auto Shot": 9.190666666666667,
+    "item 13965": 1.0,
+    "Major Mana Potion": 1.0136666666666667,
+    "Immolation Trap": 9.901,
+    "Arcane Shot": 1.272,
+    "Multi-Shot": 1.272,
     "Pet: Auto Attack": 167.44099999999997
    },
    "raid_shares": {
@@ -485,7 +485,7 @@
     "Arcane Shot": 0.0074,
     "Multi-Shot": 0.0058
    },
-   "raid_fp": "4a5a1387ff5d4a42"
+   "raid_fp": "373f15f4d49797c7"
   }
  ]
 }

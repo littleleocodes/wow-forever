@@ -61,7 +61,7 @@ The Enhancement raid build the open talent search found on 2026-11-17: every leg
 
 ## Rank among our builds and the community simulator's
 
-**1 of 6** for `enhancement-dps` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 6** for `enhancement-dps` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
@@ -80,7 +80,7 @@ The Enhancement raid build the open talent search found on 2026-11-17: every leg
   3. drop the condition: if mana % ≥ 60%: cast Earth Shock (+3.0%, pass 2)
   4. threshold 5 -> 3.75: if stacks of Maelstrom Weapon ≥ 5: cast Lightning Bolt (+0.8%, pass 4)
   5. insert at the end: if number of targets = 1 and not Searing Totem is on the target: cast Searing Totem (+0.4%, pass 4)
-- **A fully buffed raid:** our tuned rotation (`raidsim/apl_opt.py`, 2026-09-28, 17 passes, the last 2026-11-17, 14 changes to the base rotation; third-seed check: open winner 834 -> 908 DPS (+8.9%), enhancement-ml-raid 827 -> 893 DPS (+7.9%), sim preset: Standard 835 -> 906 DPS (+8.5%), enhancement-raid-dps 789 -> 830 DPS (+5.1%), opt-enhancement-dps-raid-dps 793 -> 856 DPS (+7.9%), elemental-enhancement-ml-raid 815 -> 883 DPS (+8.4%)):
+- **A fully buffed raid:** our tuned rotation (`raidsim/apl_opt.py`, 2026-09-28, 18 passes, the last 2026-11-17, 15 changes to the base rotation; third-seed check: open winner 834 -> 908 DPS (+8.9%), enhancement-ml-raid 827 -> 893 DPS (+7.9%), sim preset: Standard 835 -> 906 DPS (+8.5%), enhancement-raid-dps 789 -> 830 DPS (+5.1%), opt-enhancement-dps-raid-dps 793 -> 856 DPS (+7.9%), elemental-enhancement-ml-raid 815 -> 883 DPS (+8.4%)):
   1. insert in the middle: if not Flame Shock is on the target: cast Flame Shock (+1.0%, pass 1)
   2. threshold 5 -> 3.75: if stacks of Maelstrom Weapon ≥ 5: cast Lightning Bolt (+0.3%, pass 1)
   3. drop 'time left in the fight ≥ 20s' from the condition: if time left on the totem ≤ 0s and time left in the fight ≥ 20s: cast Searing Totem (+0.2%, pass 1)
@@ -95,6 +95,7 @@ The Enhancement raid build the open talent search found on 2026-11-17: every leg
   12. only above 10% mana: cast Fire Nova (+0.4%, pass 13)
   13. move to the top: if not Flame Shock is on the target and time left in the fight ≥ 10s: cast Flame Shock (+0.2%, pass 13)
   14. drop: if auraIsInactive: cast Rockbiter Weapon (+9.8%, pass 16)
+  1. the raid rotation replaced by the simulator's own Enhancement rotation (ui/specs/shaman/enhancement/builds/default.build.json's player.rotation at the pin 03b1a2c1e; our aura patches: none; trainer ranks: no change), copied to apls/shaman/upstream/enhancement-default.apl.json (gain not re-measured, pass 18)
 
 Before the pull: at -4.5s: cast Strength of Earth Totem; at -3s: cast Grace of Air Totem; at -1.5s: cast Searing Totem.
 

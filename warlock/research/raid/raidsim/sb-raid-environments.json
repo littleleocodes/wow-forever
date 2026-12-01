@@ -2,10 +2,10 @@
  "class": "warlock",
  "spec": "sb-raid",
  "game": "forever",
- "date": "2026-11-23",
+ "date": "2026-11-24",
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "57df2a7a5",
+  "commit": "03b1a2c1e",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "125d59c4f975f5df",
@@ -96,30 +96,30 @@
     "max60": 807.9529360389349
    },
    "raid_spell_casts": {
-    "11668": 11.404333333333334,
-    "11661": 48.43333333333333,
-    "17923": 1.2063333333333333,
+    "1311680": 1.0976666666666666,
     "18288": 2.0,
     "11713": 3.6096666666666666,
-    "11672": 9.968333333333334,
-    "1311680": 1.0976666666666666,
     "11689": 12.776666666666667,
+    "11672": 9.968333333333334,
+    "11661": 48.43333333333333,
+    "17923": 1.2063333333333333,
+    "11668": 11.404333333333334,
     "603": 2.0
    },
    "raid_casts": {
-    "Major Mana Potion": 2.0,
-    "Immolate": 11.404333333333334,
-    "OtherActionManaGain": 50.413666666666664,
     "item 272438": 1.0,
+    "Demonic Rune": 2.0,
+    "Curse of the Elements": 1.0976666666666666,
+    "Amplify Curse": 2.0,
+    "Talisman of Ephemeral Power": 2.0,
+    "Bane of Agony": 3.6096666666666666,
+    "Life Tap": 12.776666666666667,
+    "OtherActionManaGain": 50.413666666666664,
+    "Major Mana Potion": 2.0,
+    "Corruption": 9.968333333333334,
     "Shadow Bolt": 48.43333333333333,
     "Searing Pain": 1.2063333333333333,
-    "Amplify Curse": 2.0,
-    "Demonic Rune": 2.0,
-    "Bane of Agony": 3.6096666666666666,
-    "Corruption": 9.968333333333334,
-    "Talisman of Ephemeral Power": 2.0,
-    "Curse of the Elements": 1.0976666666666666,
-    "Life Tap": 12.776666666666667,
+    "Immolate": 11.404333333333334,
     "Bane of Doom": 2.0
    },
    "raid_shares": {
@@ -131,7 +131,7 @@
     "Demonic Rune": 0.0122,
     "Searing Pain": 0.005
    },
-   "raid_fp": "13899d46d9096b97"
+   "raid_fp": "263865c512445083"
   },
   {
    "label": "opt-sb-raid-raid-dps",
@@ -154,31 +154,31 @@
     "max60": 800.8632821253395
    },
    "raid_spell_casts": {
-    "11668": 11.445,
-    "11689": 12.042,
-    "18288": 2.0,
-    "11661": 48.812666666666665,
-    "11672": 10.043666666666667,
     "17923": 1.2303333333333333,
-    "11713": 3.5803333333333334,
     "1311680": 1.0976666666666666,
-    "603": 2.0
+    "18288": 2.0,
+    "603": 2.0,
+    "11672": 10.043666666666667,
+    "11661": 48.812666666666665,
+    "11668": 11.445,
+    "11713": 3.5803333333333334,
+    "11689": 12.042
    },
    "raid_casts": {
-    "Talisman of Ephemeral Power": 2.0,
-    "Immolate": 11.445,
-    "Life Tap": 12.042,
-    "item 272438": 1.0,
-    "Amplify Curse": 2.0,
-    "Shadow Bolt": 48.812666666666665,
-    "Corruption": 10.043666666666667,
-    "Searing Pain": 1.2303333333333333,
-    "OtherActionManaGain": 49.93633333333333,
     "Major Mana Potion": 2.0,
-    "Demonic Rune": 2.0,
-    "Bane of Agony": 3.5803333333333334,
+    "OtherActionManaGain": 49.93633333333333,
+    "Searing Pain": 1.2303333333333333,
     "Curse of the Elements": 1.0976666666666666,
-    "Bane of Doom": 2.0
+    "Amplify Curse": 2.0,
+    "Demonic Rune": 2.0,
+    "Bane of Doom": 2.0,
+    "Talisman of Ephemeral Power": 2.0,
+    "Corruption": 10.043666666666667,
+    "Shadow Bolt": 48.812666666666665,
+    "Immolate": 11.445,
+    "item 272438": 1.0,
+    "Bane of Agony": 3.5803333333333334,
+    "Life Tap": 12.042
    },
    "raid_shares": {
     "Shadow Bolt": 0.5498,
@@ -189,7 +189,7 @@
     "Demonic Rune": 0.0122,
     "Searing Pain": 0.005
    },
-   "raid_fp": "ebe263815128fb48"
+   "raid_fp": "de51bb79c28f004c"
   },
   {
    "label": "destruction-ml-raid",
@@ -212,31 +212,31 @@
     "max60": 800.0042523806153
    },
    "raid_spell_casts": {
-    "11661": 41.30466666666667,
-    "17923": 1.1143333333333334,
-    "1311680": 1.0976666666666666,
-    "11668": 11.082,
-    "11689": 9.938666666666666,
-    "18932": 15.073333333333334,
-    "11713": 3.463,
     "603": 2.0,
-    "11672": 10.127666666666666
+    "11689": 9.938666666666666,
+    "11661": 41.30466666666667,
+    "1311680": 1.0976666666666666,
+    "11672": 10.127666666666666,
+    "18932": 15.073333333333334,
+    "11668": 11.082,
+    "17923": 1.1143333333333334,
+    "11713": 3.463
    },
    "raid_casts": {
+    "Bane of Doom": 2.0,
     "Talisman of Ephemeral Power": 2.0,
-    "Shadow Bolt": 41.30466666666667,
-    "Searing Pain": 1.1143333333333334,
-    "Curse of the Elements": 1.0976666666666666,
-    "Immolate": 11.082,
-    "Demonic Rune": 2.0,
     "Life Tap": 9.938666666666666,
-    "Conflagrate": 15.073333333333334,
+    "Shadow Bolt": 41.30466666666667,
+    "Curse of the Elements": 1.0976666666666666,
+    "Corruption": 10.127666666666666,
+    "Demonic Rune": 2.0,
     "OtherActionManaGain": 51.054,
+    "Conflagrate": 15.073333333333334,
+    "Immolate": 11.082,
+    "Searing Pain": 1.1143333333333334,
     "item 272438": 1.0,
     "Major Mana Potion": 2.0,
-    "Bane of Agony": 3.463,
-    "Bane of Doom": 2.0,
-    "Corruption": 10.127666666666666
+    "Bane of Agony": 3.463
    },
    "raid_shares": {
     "Shadow Bolt": 0.4826,
@@ -248,7 +248,7 @@
     "Demonic Rune": 0.0137,
     "Searing Pain": 0.0043
    },
-   "raid_fp": "e891ba1fff7afbb5"
+   "raid_fp": "01db5f5a80c44f2c"
   },
   {
    "label": "opt-sb-raid-parse",
@@ -271,33 +271,33 @@
     "max60": 828.7227157656674
    },
    "raid_spell_casts": {
-    "18871": 0.771,
     "11713": 3.4736666666666665,
-    "11661": 39.059333333333335,
-    "603": 2.0,
     "1311680": 1.0976666666666666,
-    "11672": 9.994,
+    "603": 2.0,
     "18932": 15.133,
     "11689": 13.866,
+    "18871": 0.771,
+    "11672": 9.994,
     "11668": 10.972333333333333,
+    "11661": 39.059333333333335,
     "17923": 1.0403333333333333
    },
    "raid_casts": {
-    "OtherActionManaGain": 54.24166666666667,
-    "Shadowburn": 0.771,
     "Bane of Agony": 3.4736666666666665,
-    "Shadow Bolt": 39.059333333333335,
     "Talisman of Ephemeral Power": 2.0,
-    "Bane of Doom": 2.0,
-    "Curse of the Elements": 1.0976666666666666,
-    "Corruption": 9.994,
-    "Conflagrate": 15.133,
     "Major Mana Potion": 2.0,
-    "Demonic Rune": 2.0,
-    "Life Tap": 13.866,
+    "Curse of the Elements": 1.0976666666666666,
+    "Bane of Doom": 2.0,
     "item 272438": 1.0,
+    "Conflagrate": 15.133,
+    "Life Tap": 13.866,
+    "Shadowburn": 0.771,
+    "Demonic Rune": 2.0,
+    "Corruption": 9.994,
     "Immolate": 10.972333333333333,
-    "Searing Pain": 1.0403333333333333
+    "Shadow Bolt": 39.059333333333335,
+    "Searing Pain": 1.0403333333333333,
+    "OtherActionManaGain": 54.24166666666667
    },
    "raid_shares": {
     "Shadow Bolt": 0.461,
@@ -310,7 +310,7 @@
     "Shadowburn": 0.0059,
     "Searing Pain": 0.0041
    },
-   "raid_fp": "b016dd2b64a3a677"
+   "raid_fp": "5fa27f728bd90d5f"
   },
   {
    "label": "sim preset: Demo (Fire Brand)",
@@ -333,29 +333,29 @@
     "max60": 645.2193484317495
    },
    "raid_spell_casts": {
-    "17923": 1.2183333333333333,
-    "11661": 46.875,
-    "11689": 13.672333333333333,
+    "11672": 10.325333333333333,
     "11713": 3.8226666666666667,
+    "11668": 11.79,
+    "11661": 46.875,
+    "17923": 1.2183333333333333,
     "1311680": 1.152,
     "603": 2.0,
-    "11672": 10.325333333333333,
-    "11668": 11.79
+    "11689": 13.672333333333333
    },
    "raid_casts": {
-    "Searing Pain": 1.2183333333333333,
-    "Demonic Rune": 2.0,
-    "Shadow Bolt": 46.875,
-    "Life Tap": 13.672333333333333,
-    "item 272438": 1.0,
+    "Corruption": 10.325333333333333,
     "Bane of Agony": 3.8226666666666667,
+    "OtherActionManaGain": 49.51433333333333,
+    "Major Mana Potion": 2.0,
+    "Demonic Rune": 2.0,
+    "Immolate": 11.79,
+    "Shadow Bolt": 46.875,
+    "Searing Pain": 1.2183333333333333,
+    "item 272438": 1.0,
     "Talisman of Ephemeral Power": 2.0,
     "Curse of the Elements": 1.152,
     "Bane of Doom": 2.0,
-    "Corruption": 10.325333333333333,
-    "OtherActionManaGain": 49.51433333333333,
-    "Immolate": 11.79,
-    "Major Mana Potion": 2.0
+    "Life Tap": 13.672333333333333
    },
    "raid_shares": {
     "Shadow Bolt": 0.5394,
@@ -366,7 +366,7 @@
     "Demonic Rune": 0.0148,
     "Searing Pain": 0.0061
    },
-   "raid_fp": "41fda96cbf6f9f98"
+   "raid_fp": "e736619dceae4f4d"
   },
   {
    "label": "sim preset: Demo (Shadow Brand)",
@@ -389,29 +389,29 @@
     "max60": 674.2917077849607
    },
    "raid_spell_casts": {
-    "11713": 3.8226666666666667,
-    "11661": 46.875,
     "17923": 1.2183333333333333,
-    "11689": 13.672333333333333,
-    "11672": 10.325333333333333,
-    "11668": 11.79,
+    "603": 2.0,
     "1311680": 1.152,
-    "603": 2.0
+    "11672": 10.325333333333333,
+    "11661": 46.875,
+    "11713": 3.8226666666666667,
+    "11668": 11.79,
+    "11689": 13.672333333333333
    },
    "raid_casts": {
-    "Bane of Agony": 3.8226666666666667,
-    "item 272438": 1.0,
-    "Shadow Bolt": 46.875,
     "Searing Pain": 1.2183333333333333,
-    "OtherActionManaGain": 49.51433333333333,
-    "Life Tap": 13.672333333333333,
-    "Talisman of Ephemeral Power": 2.0,
-    "Major Mana Potion": 2.0,
+    "item 272438": 1.0,
+    "Bane of Doom": 2.0,
     "Demonic Rune": 2.0,
-    "Corruption": 10.325333333333333,
-    "Immolate": 11.79,
     "Curse of the Elements": 1.152,
-    "Bane of Doom": 2.0
+    "Corruption": 10.325333333333333,
+    "Talisman of Ephemeral Power": 2.0,
+    "Shadow Bolt": 46.875,
+    "OtherActionManaGain": 49.51433333333333,
+    "Bane of Agony": 3.8226666666666667,
+    "Immolate": 11.79,
+    "Life Tap": 13.672333333333333,
+    "Major Mana Potion": 2.0
    },
    "raid_shares": {
     "Shadow Bolt": 0.5542,
@@ -422,7 +422,7 @@
     "Demonic Rune": 0.0142,
     "Searing Pain": 0.0058
    },
-   "raid_fp": "7120a2e3f1429d43"
+   "raid_fp": "71e5130cf9e91398"
   },
   {
    "label": "sim preset: Destro",
@@ -445,35 +445,35 @@
     "max60": 760.6112463928957
    },
    "raid_spell_casts": {
-    "18288": 1.9963333333333333,
-    "18932": 15.129,
-    "11661": 40.664,
     "603": 2.0,
+    "11713": 3.4623333333333335,
     "17923": 1.1226666666666667,
+    "18871": 0.7783333333333333,
+    "18288": 1.9963333333333333,
+    "11689": 10.950333333333333,
+    "11661": 40.664,
+    "18932": 15.129,
     "11672": 10.130333333333333,
     "11668": 11.062666666666667,
-    "1311680": 1.0976666666666666,
-    "18871": 0.7783333333333333,
-    "11713": 3.4623333333333335,
-    "11689": 10.950333333333333
+    "1311680": 1.0976666666666666
    },
    "raid_casts": {
-    "Amplify Curse": 1.9963333333333333,
-    "Conflagrate": 15.129,
-    "Shadow Bolt": 40.664,
-    "Bane of Doom": 2.0,
-    "Searing Pain": 1.1226666666666667,
     "Major Mana Potion": 2.0,
+    "Bane of Doom": 2.0,
+    "Bane of Agony": 3.4623333333333335,
+    "Searing Pain": 1.1226666666666667,
+    "item 272438": 1.0,
+    "Shadowburn": 0.7783333333333333,
+    "OtherActionManaGain": 52.02033333333333,
+    "Talisman of Ephemeral Power": 2.0,
+    "Amplify Curse": 1.9963333333333333,
+    "Life Tap": 10.950333333333333,
+    "Shadow Bolt": 40.664,
+    "Conflagrate": 15.129,
     "Corruption": 10.130333333333333,
     "Immolate": 11.062666666666667,
-    "Talisman of Ephemeral Power": 2.0,
-    "OtherActionManaGain": 52.02033333333333,
-    "item 272438": 1.0,
-    "Curse of the Elements": 1.0976666666666666,
-    "Shadowburn": 0.7783333333333333,
     "Demonic Rune": 2.0,
-    "Bane of Agony": 3.4623333333333335,
-    "Life Tap": 10.950333333333333
+    "Curse of the Elements": 1.0976666666666666
    },
    "raid_shares": {
     "Shadow Bolt": 0.4331,
@@ -486,7 +486,7 @@
     "Shadowburn": 0.0053,
     "Searing Pain": 0.0049
    },
-   "raid_fp": "cd1a484a15151503"
+   "raid_fp": "5c40f4a595b3fc25"
   },
   {
    "label": "sim preset: SM/Ruin",
@@ -510,30 +510,30 @@
    },
    "raid_spell_casts": {
     "11661": 49.531333333333336,
-    "17923": 1.223,
-    "11672": 10.16,
     "1311680": 1.0976666666666666,
-    "11713": 3.6413333333333333,
-    "18288": 2.0,
     "603": 2.0,
+    "11689": 11.944666666666667,
+    "11672": 10.16,
+    "18288": 2.0,
+    "11713": 3.6413333333333333,
     "11668": 11.534333333333333,
-    "11689": 11.944666666666667
+    "17923": 1.223
    },
    "raid_casts": {
-    "Shadow Bolt": 49.531333333333336,
-    "Searing Pain": 1.223,
-    "Demonic Rune": 2.0,
-    "Corruption": 10.16,
     "Major Mana Potion": 2.0,
-    "Talisman of Ephemeral Power": 2.0,
+    "Shadow Bolt": 49.531333333333336,
+    "Demonic Rune": 2.0,
     "Curse of the Elements": 1.0976666666666666,
-    "OtherActionManaGain": 50.25366666666667,
-    "Bane of Agony": 3.6413333333333333,
+    "Bane of Doom": 2.0,
+    "Life Tap": 11.944666666666667,
+    "Talisman of Ephemeral Power": 2.0,
+    "Corruption": 10.16,
     "item 272438": 1.0,
     "Amplify Curse": 2.0,
-    "Bane of Doom": 2.0,
+    "OtherActionManaGain": 50.25366666666667,
+    "Bane of Agony": 3.6413333333333333,
     "Immolate": 11.534333333333333,
-    "Life Tap": 11.944666666666667
+    "Searing Pain": 1.223
    },
    "raid_shares": {
     "Shadow Bolt": 0.5484,
@@ -544,7 +544,7 @@
     "Demonic Rune": 0.011,
     "Searing Pain": 0.0053
    },
-   "raid_fp": "351d2dd4f7325591"
+   "raid_fp": "6b519292ceccd59d"
   },
   {
    "label": "sim preset: Aff (Wrack)",
@@ -567,31 +567,31 @@
     "max60": 686.776196309324
    },
    "raid_spell_casts": {
-    "17923": 1.0276666666666667,
-    "11689": 8.897666666666666,
-    "11672": 10.604666666666667,
-    "18288": 2.0,
-    "11713": 3.5396666666666667,
-    "11668": 11.397333333333334,
     "603": 2.0,
     "11661": 41.254333333333335,
-    "1311680": 1.0976666666666666
+    "11689": 8.897666666666666,
+    "11713": 3.5396666666666667,
+    "11672": 10.604666666666667,
+    "18288": 2.0,
+    "11668": 11.397333333333334,
+    "1311680": 1.0976666666666666,
+    "17923": 1.0276666666666667
    },
    "raid_casts": {
-    "Searing Pain": 1.0276666666666667,
-    "OtherActionManaGain": 43.39633333333333,
-    "Life Tap": 8.897666666666666,
-    "Major Mana Potion": 2.0,
-    "Corruption": 10.604666666666667,
-    "Demonic Rune": 1.9566666666666668,
-    "Amplify Curse": 2.0,
     "item 272438": 1.0,
-    "Bane of Agony": 3.5396666666666667,
-    "Immolate": 11.397333333333334,
-    "Talisman of Ephemeral Power": 2.0,
     "Bane of Doom": 2.0,
+    "Major Mana Potion": 2.0,
+    "Demonic Rune": 1.9566666666666668,
     "Shadow Bolt": 41.254333333333335,
-    "Curse of the Elements": 1.0976666666666666
+    "Life Tap": 8.897666666666666,
+    "Bane of Agony": 3.5396666666666667,
+    "Corruption": 10.604666666666667,
+    "Talisman of Ephemeral Power": 2.0,
+    "Amplify Curse": 2.0,
+    "Immolate": 11.397333333333334,
+    "OtherActionManaGain": 43.39633333333333,
+    "Curse of the Elements": 1.0976666666666666,
+    "Searing Pain": 1.0276666666666667
    },
    "raid_shares": {
     "Shadow Bolt": 0.4714,
@@ -602,7 +602,7 @@
     "Demonic Rune": 0.0135,
     "Searing Pain": 0.0038
    },
-   "raid_fp": "c4c56c0a71864bc0"
+   "raid_fp": "a01697a1183114ac"
   }
  ]
 }

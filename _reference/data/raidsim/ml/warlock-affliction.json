@@ -1341,7 +1341,7 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "commit": "03b1a2c1e",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
@@ -1745,7 +1745,7 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis.gear.json",
    "date": "2026-11-25",
    "setting": "raid",
-   "chosen": "all-slots",
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.07%",
    "ilvl": 62.6,
    "trinkets": [
     "Weakness Analyzer",
@@ -1762,7 +1762,7 @@
     "Belt of the Archmage",
     "Leggings of Torment",
     "Omnicast Boots",
-    "Elemental Focus Band",
+    "Channeler's Ring",
     "Don Mauricio's Band of Domination",
     "Weakness Analyzer",
     "Royal Seal of Eldre'Thalas",
@@ -2515,7 +2515,7 @@
      "dungeon_drop_easy"
     ],
     "10": [
-     "world_drop"
+     "dungeon_currency"
     ],
     "11": [
      "dungeon_drop_easy"
@@ -2540,6 +2540,14 @@
     },
     "5": {
      "pvp": true
+    },
+    "13": {
+     "type_conditioned": {
+      "types": [
+       "Demon"
+      ],
+      "text": "its bonus against Demon is not counted in these numbers"
+     }
     },
     "14": {
      "pvp": true
@@ -2581,10 +2589,10 @@
    ],
    "currency_cost": {
     "total": {
-     "Tarnished Undermine Reals": 200
+     "Tarnished Undermine Reals": 275
     }
    },
-   "chosen_source": "the picker",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.07%",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
@@ -2957,10 +2965,10 @@
    },
    "hit": {
     "hits": {
-     "melee_main_hand": 7,
+     "melee_main_hand": 8,
      "melee_off_hand": 0,
-     "ranged": 7,
-     "spell": 7
+     "ranged": 8,
+     "spell": 8
     },
     "caps": {
      "melee": 8.0,
@@ -2971,7 +2979,7 @@
     "used": [
      {
       "hit": "spell",
-      "value": 7,
+      "value": 8,
       "cap": 17.0
      }
     ],
@@ -2986,12 +2994,6 @@
     "active": []
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "previous",
-    "margin": 0.02595,
-    "same_items": false,
-    "close_call": false
-   },
    "guard": {
     "new_dps": 966.23,
     "previous_dps": 934.6,
@@ -3011,7 +3013,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
    "miss_check": {
@@ -3330,7 +3332,130 @@
      }
     ]
    },
-   "enchant_optional": []
+   "enchant_optional": [],
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     -0.00393,
+     -0.00391
+    ]
+   },
+   "before_feedback": {
+    "chosen": "all-slots",
+    "chosen_source": "the picker",
+    "names": [
+     "Spellweaver's Turban",
+     "Orb of the Darkmoon",
+     "Mantle of the Timbermaw",
+     "Arcanoweave Cloak",
+     "Robe of the Void",
+     "Dryad's Wrist Bindings",
+     "Felcloth Gloves",
+     "Belt of the Archmage",
+     "Leggings of Torment",
+     "Omnicast Boots",
+     "Elemental Focus Band",
+     "Don Mauricio's Band of Domination",
+     "Weakness Analyzer",
+     "Royal Seal of Eldre'Thalas",
+     "Ironbark Staff",
+     null,
+     "Skul's Ghastly Touch"
+    ],
+    "ilvl": 62.6
+   },
+   "forced": {
+    "at": "2026-12-01T12:21:32",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "12543@10": -0.00473,
+     "12545@10": -0.00473,
+     "13001@10": -0.00481,
+     "22339@10": -0.00362,
+     "272406@10": -0.00346,
+     "275738@10": -0.00579,
+     "276073@10": -0.00574,
+     "288931@10": -0.00814,
+     "19325@10": -0.00623,
+     "1980@10": -0.00852,
+     "19518@10": -0.00921,
+     "19522@10": -0.00921,
+     "17045@10": -0.00872,
+     "13392@10": -0.0101,
+     "16058@10": -0.01026,
+     "7553@10": -0.01067,
+     "6440@10": -0.0095,
+     "22334@10": -0.01156,
+     "13345@10": -0.01053,
+     "22326@10": -0.01098,
+     "22257@10": -0.01505,
+     "282080@10": -0.01657,
+     "18345@10": -0.01795,
+     "6693@10": -0.0215,
+     "942@10": -0.02162,
+     "18314@10": -0.01126,
+     "280015@10": -0.0133,
+     "17713@10": -0.01465
+    },
+    "screen": {
+     "12543@10": -0.00456,
+     "12545@10": -0.00456,
+     "13001@10": -0.00461,
+     "22339@10": -0.00425,
+     "272406@10": -0.00394,
+     "275738@10": -0.00581,
+     "276073@10": -0.00582,
+     "288931@10": -0.00785,
+     "19325@10": -0.0069,
+     "1980@10": -0.00831,
+     "19518@10": -0.00897,
+     "19522@10": -0.00897,
+     "17045@10": -0.00885,
+     "13392@10": -0.00965,
+     "16058@10": -0.01,
+     "7553@10": -0.01038,
+     "6440@10": -0.0096,
+     "22334@10": -0.01136,
+     "13345@10": -0.0101,
+     "22326@10": -0.01114,
+     "18314@10": -0.01156,
+     "280015@10": -0.01449
+    },
+    "seed1": {
+     "12543@10": -0.00459,
+     "12545@10": -0.00459,
+     "13001@10": -0.00456,
+     "22339@10": -0.00459,
+     "272406@10": -0.00393
+    },
+    "seed2": {
+     "12543@10": -0.00472,
+     "12545@10": -0.00472,
+     "13001@10": -0.00467,
+     "22339@10": -0.00472,
+     "272406@10": -0.00391
+    },
+    "winner": 272406,
+    "winner_name": "Channeler's Ring",
+    "winner_gains_vs_shown": [
+     -0.00393,
+     -0.00391
+    ],
+    "runner_up": 13001,
+    "runner_up_name": "Maiden's Circle",
+    "runner_up_less": 0.00069,
+    "dps_shown": [
+     1008.3612409592291,
+     1009.1428561159993
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.07%",
+    "date": "2026-12-01"
+   }
   },
   "bis": {
    "entry": "affliction-wrack-raid",
@@ -4633,7 +4758,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
    "miss_check": {
@@ -4958,7 +5083,7 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis-nopvp.gear.json",
    "date": "2026-11-26",
    "setting": "raid",
-   "chosen": "all-slots",
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.03%",
    "ilvl": 61.8,
    "trinkets": [
     "Weakness Analyzer",
@@ -4975,7 +5100,7 @@
     "Belt of the Archmage",
     "Leggings of Torment",
     "Omnicast Boots",
-    "Elemental Focus Band",
+    "Channeler's Ring",
     "Don Mauricio's Band of Domination",
     "Weakness Analyzer",
     "Royal Seal of Eldre'Thalas",
@@ -5666,7 +5791,7 @@
      "dungeon_drop_easy"
     ],
     "10": [
-     "world_drop"
+     "dungeon_currency"
     ],
     "11": [
      "dungeon_drop_easy"
@@ -5690,16 +5815,24 @@
     },
     "5": {
      "profession": "Tailoring"
+    },
+    "13": {
+     "type_conditioned": {
+      "types": [
+       "Demon"
+      ],
+      "text": "its bonus against Demon is not counted in these numbers"
+     }
     }
    },
    "faction_alternatives": [],
    "pvp_alternatives": [],
    "currency_cost": {
     "total": {
-     "Tarnished Undermine Reals": 200
+     "Tarnished Undermine Reals": 275
     }
    },
-   "chosen_source": "the picker",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.03%",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
@@ -6171,10 +6304,10 @@
    },
    "hit": {
     "hits": {
-     "melee_main_hand": 7,
+     "melee_main_hand": 8,
      "melee_off_hand": 0,
-     "ranged": 7,
-     "spell": 7
+     "ranged": 8,
+     "spell": 8
     },
     "caps": {
      "melee": 8.0,
@@ -6185,7 +6318,7 @@
     "used": [
      {
       "hit": "spell",
-      "value": 7,
+      "value": 8,
       "cap": 17.0
      }
     ],
@@ -6200,12 +6333,6 @@
     "active": []
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "known: the full True Pre-BiS set, slot by slot without PvP",
-    "margin": 0.0,
-    "same_items": true,
-    "close_call": false
-   },
    "guard": {
     "new_dps": 944.37,
     "previous_dps": 918.97,
@@ -6226,13 +6353,139 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.4,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
    "enchant_ties": {},
    "enchant_optional": [],
-   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's"
+   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's",
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     -0.00398,
+     -0.00412
+    ]
+   },
+   "before_feedback": {
+    "chosen": "all-slots",
+    "chosen_source": "the picker",
+    "names": [
+     "Spellweaver's Turban",
+     "Orb of the Darkmoon",
+     "Mantle of the Timbermaw",
+     "Arcanoweave Cloak",
+     "Robe of the Void",
+     "Netherpearl Cuffs",
+     "Felcloth Gloves",
+     "Belt of the Archmage",
+     "Leggings of Torment",
+     "Omnicast Boots",
+     "Elemental Focus Band",
+     "Don Mauricio's Band of Domination",
+     "Weakness Analyzer",
+     "Royal Seal of Eldre'Thalas",
+     "Headmaster's Charge",
+     null,
+     "Skul's Ghastly Touch"
+    ],
+    "ilvl": 61.8
+   },
+   "forced": {
+    "at": "2026-12-01T12:23:42",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "12543@10": -0.00415,
+     "12545@10": -0.00415,
+     "13001@10": -0.00407,
+     "22339@10": -0.00443,
+     "272406@10": -0.00446,
+     "275738@10": -0.00591,
+     "276073@10": -0.00585,
+     "288931@10": -0.00842,
+     "1980@10": -0.0082,
+     "17045@10": -0.00842,
+     "13392@10": -0.00982,
+     "16058@10": -0.00954,
+     "7553@10": -0.01096,
+     "6440@10": -0.00939,
+     "22334@10": -0.01087,
+     "13345@10": -0.01007,
+     "281635@10": -0.0116,
+     "22326@10": -0.01093,
+     "11824@10": -0.01181,
+     "272407@10": -0.01352,
+     "22257@10": -0.01489,
+     "282080@10": -0.0169,
+     "18345@10": -0.01816,
+     "6693@10": -0.02206,
+     "942@10": -0.02198,
+     "18314@10": -0.01236,
+     "280015@10": -0.01499,
+     "17713@10": -0.01551
+    },
+    "screen": {
+     "12543@10": -0.00443,
+     "12545@10": -0.00443,
+     "13001@10": -0.00435,
+     "22339@10": -0.00497,
+     "272406@10": -0.00483,
+     "275738@10": -0.00575,
+     "276073@10": -0.00576,
+     "288931@10": -0.00783,
+     "1980@10": -0.00836,
+     "17045@10": -0.00853,
+     "13392@10": -0.00964,
+     "16058@10": -0.00976,
+     "7553@10": -0.01037,
+     "6440@10": -0.00936,
+     "22334@10": -0.01115,
+     "13345@10": -0.00998,
+     "281635@10": -0.01176,
+     "22326@10": -0.01076,
+     "11824@10": -0.01204,
+     "272407@10": -0.01292,
+     "18314@10": -0.01284
+    },
+    "seed1": {
+     "12543@10": -0.00457,
+     "12545@10": -0.00457,
+     "13001@10": -0.00439,
+     "22339@10": -0.00486,
+     "272406@10": -0.00398,
+     "275738@10": -0.00585,
+     "276073@10": -0.00587
+    },
+    "seed2": {
+     "12543@10": -0.00432,
+     "12545@10": -0.00432,
+     "13001@10": -0.0043,
+     "22339@10": -0.00455,
+     "272406@10": -0.00412,
+     "275738@10": -0.00588,
+     "276073@10": -0.00587
+    },
+    "winner": 272406,
+    "winner_name": "Channeler's Ring",
+    "winner_gains_vs_shown": [
+     -0.00398,
+     -0.00412
+    ],
+    "runner_up": 13001,
+    "runner_up_name": "Maiden's Circle",
+    "runner_up_less": 0.00029,
+    "dps_shown": [
+     984.2742101960299,
+     984.3551563941942
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.03%",
+    "date": "2026-12-01"
+   }
   },
   "bis-nopvp": {
    "list": "True BiS",
@@ -7539,7 +7792,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.5,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -8853,7 +9106,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.1,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)"
@@ -10178,7 +10431,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.1,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -10193,7 +10446,7 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis-rank.gear.json",
    "date": "2026-11-27",
    "setting": "raid",
-   "chosen": "all-slots",
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.07%",
    "ilvl": 62.6,
    "trinkets": [
     "Weakness Analyzer",
@@ -10210,7 +10463,7 @@
     "Belt of the Archmage",
     "Leggings of Torment",
     "Omnicast Boots",
-    "Elemental Focus Band",
+    "Channeler's Ring",
     "Don Mauricio's Band of Domination",
     "Weakness Analyzer",
     "Royal Seal of Eldre'Thalas",
@@ -10963,7 +11216,7 @@
      "dungeon_drop_easy"
     ],
     "10": [
-     "world_drop"
+     "dungeon_currency"
     ],
     "11": [
      "dungeon_drop_easy"
@@ -10988,6 +11241,14 @@
     },
     "5": {
      "pvp": true
+    },
+    "13": {
+     "type_conditioned": {
+      "types": [
+       "Demon"
+      ],
+      "text": "its bonus against Demon is not counted in these numbers"
+     }
     },
     "14": {
      "pvp": true
@@ -11021,18 +11282,18 @@
      "slot": 14,
      "item": 20069,
      "name": "Ironbark Staff",
-     "alternative": 272603,
-     "alternative_name": "Premier High Warlord's War Staff",
+     "alternative": 13937,
+     "alternative_name": "Headmaster's Charge",
      "value": 90.34,
-     "alternative_value": 80.47
+     "alternative_value": 73.51
     }
    ],
    "currency_cost": {
     "total": {
-     "Tarnished Undermine Reals": 200
+     "Tarnished Undermine Reals": 275
     }
    },
-   "chosen_source": "the main set with the make's honor-rank items",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.07%",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
@@ -11479,10 +11740,10 @@
    },
    "hit": {
     "hits": {
-     "melee_main_hand": 7,
+     "melee_main_hand": 8,
      "melee_off_hand": 0,
-     "ranged": 7,
-     "spell": 7
+     "ranged": 8,
+     "spell": 8
     },
     "caps": {
      "melee": 8.0,
@@ -11493,7 +11754,7 @@
     "used": [
      {
       "hit": "spell",
-      "value": 7,
+      "value": 8,
       "cap": 17.0
      }
     ],
@@ -11508,12 +11769,6 @@
     "active": []
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "known: the main True Pre-BiS set",
-    "margin": 0.0,
-    "same_items": true,
-    "close_call": false
-   },
    "guard": {
     "new_dps": 966.23,
     "previous_dps": 938.2,
@@ -11533,7 +11788,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.5,
    "made_set_slots": [],
    "guard_version": "guard-2026-11-24b",
@@ -11543,6 +11798,129 @@
     "vs_main": null,
     "source": "the rank block is its main set",
     "rule": "shown only when 0.2% ahead of the main set on both seeds (the audit session's ruling of 2026-11-27)"
+   },
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     -0.00393,
+     -0.00391
+    ]
+   },
+   "before_feedback": {
+    "chosen": "all-slots",
+    "chosen_source": "the main set with the make's honor-rank items",
+    "names": [
+     "Spellweaver's Turban",
+     "Orb of the Darkmoon",
+     "Mantle of the Timbermaw",
+     "Arcanoweave Cloak",
+     "Robe of the Void",
+     "Dryad's Wrist Bindings",
+     "Felcloth Gloves",
+     "Belt of the Archmage",
+     "Leggings of Torment",
+     "Omnicast Boots",
+     "Elemental Focus Band",
+     "Don Mauricio's Band of Domination",
+     "Weakness Analyzer",
+     "Royal Seal of Eldre'Thalas",
+     "Ironbark Staff",
+     null,
+     "Skul's Ghastly Touch"
+    ],
+    "ilvl": 62.6
+   },
+   "forced": {
+    "at": "2026-12-01T12:24:31",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "22339@10": -0.00362,
+     "12543@10": -0.00473,
+     "12545@10": -0.00473,
+     "13001@10": -0.00481,
+     "272406@10": -0.00346,
+     "276073@10": -0.00574,
+     "275738@10": -0.00579,
+     "19325@10": -0.00623,
+     "288931@10": -0.00814,
+     "1980@10": -0.00852,
+     "19518@10": -0.00921,
+     "19522@10": -0.00921,
+     "17045@10": -0.00872,
+     "13392@10": -0.0101,
+     "16058@10": -0.01026,
+     "7553@10": -0.01067,
+     "6440@10": -0.0095,
+     "22334@10": -0.01156,
+     "13345@10": -0.01053,
+     "22326@10": -0.01098,
+     "22257@10": -0.01505,
+     "282080@10": -0.01657,
+     "18345@10": -0.01795,
+     "942@10": -0.02162,
+     "1447@10": -0.02162,
+     "18314@10": -0.01126,
+     "280015@10": -0.0133,
+     "17713@10": -0.01465
+    },
+    "screen": {
+     "22339@10": -0.00425,
+     "12543@10": -0.00456,
+     "12545@10": -0.00456,
+     "13001@10": -0.00461,
+     "272406@10": -0.00394,
+     "276073@10": -0.00582,
+     "275738@10": -0.00581,
+     "19325@10": -0.0069,
+     "288931@10": -0.00785,
+     "1980@10": -0.00831,
+     "19518@10": -0.00897,
+     "19522@10": -0.00897,
+     "17045@10": -0.00885,
+     "13392@10": -0.00965,
+     "16058@10": -0.01,
+     "7553@10": -0.01038,
+     "6440@10": -0.0096,
+     "22334@10": -0.01136,
+     "13345@10": -0.0101,
+     "22326@10": -0.01114,
+     "18314@10": -0.01156,
+     "280015@10": -0.01449
+    },
+    "seed1": {
+     "22339@10": -0.00459,
+     "12543@10": -0.00459,
+     "12545@10": -0.00459,
+     "13001@10": -0.00456,
+     "272406@10": -0.00393
+    },
+    "seed2": {
+     "22339@10": -0.00472,
+     "12543@10": -0.00472,
+     "12545@10": -0.00472,
+     "13001@10": -0.00467,
+     "272406@10": -0.00391
+    },
+    "winner": 272406,
+    "winner_name": "Channeler's Ring",
+    "winner_gains_vs_shown": [
+     -0.00393,
+     -0.00391
+    ],
+    "runner_up": 13001,
+    "runner_up_name": "Maiden's Circle",
+    "runner_up_less": 0.00069,
+    "dps_shown": [
+     1008.3612409592291,
+     1009.1428561159993
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.07%",
+    "date": "2026-12-01"
    }
   },
   "bis-rank": {
@@ -12922,7 +13300,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.5,
    "made_set_slots": [],
    "guard_version": "guard-2026-11-24b",
@@ -12941,7 +13319,7 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis-alliance.gear.json",
    "date": "2026-11-26",
    "setting": "raid",
-   "chosen": "all-slots",
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.07%",
    "ilvl": 62.6,
    "trinkets": [
     "Weakness Analyzer",
@@ -12958,7 +13336,7 @@
     "Belt of the Archmage",
     "Leggings of Torment",
     "Omnicast Boots",
-    "Elemental Focus Band",
+    "Channeler's Ring",
     "Don Mauricio's Band of Domination",
     "Weakness Analyzer",
     "Royal Seal of Eldre'Thalas",
@@ -13675,7 +14053,7 @@
      "dungeon_drop_easy"
     ],
     "10": [
-     "world_drop"
+     "dungeon_currency"
     ],
     "11": [
      "dungeon_drop_easy"
@@ -13701,11 +14079,32 @@
     "5": {
      "pvp": true
     },
+    "13": {
+     "type_conditioned": {
+      "types": [
+       "Demon"
+      ],
+      "text": "its bonus against Demon is not counted in these numbers"
+     }
+    },
     "14": {
      "pvp": true
     }
    },
-   "faction_alternatives": [],
+   "faction_alternatives": [
+    {
+     "slot": 14,
+     "item": 20069,
+     "name": "Ironbark Staff",
+     "faction": "Alliance",
+     "for": "Horde",
+     "how": "the other side's item with the same stats",
+     "alternative": 20220,
+     "alternative_name": "Ironbark Staff",
+     "value": 90.09,
+     "alternative_value": 90.09
+    }
+   ],
    "pvp_alternatives": [
     {
      "slot": 5,
@@ -13728,10 +14127,10 @@
    ],
    "currency_cost": {
     "total": {
-     "Tarnished Undermine Reals": 200
+     "Tarnished Undermine Reals": 275
     }
    },
-   "chosen_source": "the picker",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.07%",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
@@ -14183,10 +14582,10 @@
    },
    "hit": {
     "hits": {
-     "melee_main_hand": 7,
+     "melee_main_hand": 8,
      "melee_off_hand": 0,
-     "ranged": 7,
-     "spell": 7
+     "ranged": 8,
+     "spell": 8
     },
     "caps": {
      "melee": 8.0,
@@ -14197,7 +14596,7 @@
     "used": [
      {
       "hit": "spell",
-      "value": 7,
+      "value": 8,
       "cap": 17.0
      }
     ],
@@ -14212,12 +14611,6 @@
     "active": []
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "known: the full True Pre-BiS set, slot by slot for the Alliance",
-    "margin": 0.0,
-    "same_items": true,
-    "close_call": false
-   },
    "side": "Alliance",
    "effect_items": {
     "screen": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis.gear.json",
@@ -14230,7 +14623,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.3,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, the first set of its kind (no base for the guard's race), at or above its known positive, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -14244,7 +14637,128 @@
     1.0,
     1.03385
    ],
-   "scores_are": "the make's ratios to its all-slots candidate, seed 1 (race_seed1) and seed 2 (confirm_seed2)"
+   "scores_are": "the make's ratios to its all-slots candidate, seed 1 (race_seed1) and seed 2 (confirm_seed2)",
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     -0.00393,
+     -0.00391
+    ]
+   },
+   "before_feedback": {
+    "chosen": "all-slots",
+    "chosen_source": "the picker",
+    "names": [
+     "Spellweaver's Turban",
+     "Orb of the Darkmoon",
+     "Mantle of the Timbermaw",
+     "Arcanoweave Cloak",
+     "Robe of the Void",
+     "Dryad's Wrist Bindings",
+     "Felcloth Gloves",
+     "Belt of the Archmage",
+     "Leggings of Torment",
+     "Omnicast Boots",
+     "Elemental Focus Band",
+     "Don Mauricio's Band of Domination",
+     "Weakness Analyzer",
+     "Royal Seal of Eldre'Thalas",
+     "Ironbark Staff",
+     null,
+     "Skul's Ghastly Touch"
+    ],
+    "ilvl": 62.6
+   },
+   "forced": {
+    "at": "2026-12-01T12:22:17",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "12543@10": -0.00473,
+     "13001@10": -0.00481,
+     "22339@10": -0.00362,
+     "272406@10": -0.00346,
+     "275738@10": -0.00579,
+     "276073@10": -0.00574,
+     "288931@10": -0.00814,
+     "19325@10": -0.00623,
+     "1980@10": -0.00852,
+     "19522@10": -0.00921,
+     "17045@10": -0.00872,
+     "13392@10": -0.0101,
+     "16058@10": -0.01026,
+     "7553@10": -0.01067,
+     "6440@10": -0.0095,
+     "22334@10": -0.01156,
+     "13345@10": -0.01053,
+     "22326@10": -0.01098,
+     "281635@10": -0.01189,
+     "21563@10": -0.01325,
+     "22257@10": -0.01505,
+     "282080@10": -0.01657,
+     "18345@10": -0.01795,
+     "6693@10": -0.0215,
+     "942@10": -0.02162,
+     "18314@10": -0.01126,
+     "280015@10": -0.0133,
+     "17713@10": -0.01465
+    },
+    "screen": {
+     "12543@10": -0.00456,
+     "13001@10": -0.00461,
+     "22339@10": -0.00425,
+     "272406@10": -0.00394,
+     "275738@10": -0.00581,
+     "276073@10": -0.00582,
+     "288931@10": -0.00785,
+     "19325@10": -0.0069,
+     "1980@10": -0.00831,
+     "19522@10": -0.00897,
+     "17045@10": -0.00885,
+     "13392@10": -0.00965,
+     "16058@10": -0.01,
+     "7553@10": -0.01038,
+     "6440@10": -0.0096,
+     "22334@10": -0.01136,
+     "13345@10": -0.0101,
+     "22326@10": -0.01114,
+     "281635@10": -0.01169,
+     "21563@10": -0.01305,
+     "18314@10": -0.01156,
+     "280015@10": -0.01449
+    },
+    "seed1": {
+     "12543@10": -0.00459,
+     "13001@10": -0.00456,
+     "22339@10": -0.00459,
+     "272406@10": -0.00393
+    },
+    "seed2": {
+     "12543@10": -0.00472,
+     "13001@10": -0.00467,
+     "22339@10": -0.00472,
+     "272406@10": -0.00391
+    },
+    "winner": 272406,
+    "winner_name": "Channeler's Ring",
+    "winner_gains_vs_shown": [
+     -0.00393,
+     -0.00391
+    ],
+    "runner_up": 13001,
+    "runner_up_name": "Maiden's Circle",
+    "runner_up_less": 0.00069,
+    "dps_shown": [
+     1008.3612409592291,
+     1009.1428561159993
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.07%",
+    "date": "2026-12-01"
+   }
   },
   "prebis-horde": {
    "list": "True Pre-BiS",
@@ -14253,7 +14767,7 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis-horde.gear.json",
    "date": "2026-11-26",
    "setting": "raid",
-   "chosen": "all-slots",
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.07%",
    "ilvl": 62.6,
    "trinkets": [
     "Weakness Analyzer",
@@ -14270,7 +14784,7 @@
     "Belt of the Archmage",
     "Leggings of Torment",
     "Omnicast Boots",
-    "Elemental Focus Band",
+    "Channeler's Ring",
     "Don Mauricio's Band of Domination",
     "Weakness Analyzer",
     "Royal Seal of Eldre'Thalas",
@@ -14987,7 +15501,7 @@
      "dungeon_drop_easy"
     ],
     "10": [
-     "world_drop"
+     "dungeon_currency"
     ],
     "11": [
      "dungeon_drop_easy"
@@ -15013,11 +15527,32 @@
     "5": {
      "pvp": true
     },
+    "13": {
+     "type_conditioned": {
+      "types": [
+       "Demon"
+      ],
+      "text": "its bonus against Demon is not counted in these numbers"
+     }
+    },
     "14": {
      "pvp": true
     }
    },
-   "faction_alternatives": [],
+   "faction_alternatives": [
+    {
+     "slot": 14,
+     "item": 20220,
+     "name": "Ironbark Staff",
+     "faction": "Horde",
+     "for": "Alliance",
+     "how": "the other side's item with the same stats",
+     "alternative": 20069,
+     "alternative_name": "Ironbark Staff",
+     "value": 90.09,
+     "alternative_value": 90.09
+    }
+   ],
    "pvp_alternatives": [
     {
      "slot": 5,
@@ -15040,10 +15575,10 @@
    ],
    "currency_cost": {
     "total": {
-     "Tarnished Undermine Reals": 200
+     "Tarnished Undermine Reals": 275
     }
    },
-   "chosen_source": "the picker",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.07%",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
@@ -15497,10 +16032,10 @@
    },
    "hit": {
     "hits": {
-     "melee_main_hand": 7,
+     "melee_main_hand": 8,
      "melee_off_hand": 0,
-     "ranged": 7,
-     "spell": 7
+     "ranged": 8,
+     "spell": 8
     },
     "caps": {
      "melee": 8.0,
@@ -15511,7 +16046,7 @@
     "used": [
      {
       "hit": "spell",
-      "value": 7,
+      "value": 8,
       "cap": 17.0
      }
     ],
@@ -15526,12 +16061,6 @@
     "active": []
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "known: the full True Pre-BiS set, slot by slot for the Horde",
-    "margin": 0.0,
-    "same_items": true,
-    "close_call": false
-   },
    "side": "Horde",
    "effect_items": {
     "screen": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis.gear.json",
@@ -15544,7 +16073,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.3,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, the first set of its kind (no base for the guard's race), at or above its known positive, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -15561,7 +16090,128 @@
    "scores_are": "the make's ratios to its all-slots candidate, seed 1 (race_seed1) and seed 2 (confirm_seed2)",
    "enchant_ties": {},
    "enchant_optional": [],
-   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's"
+   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's",
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     -0.00393,
+     -0.00391
+    ]
+   },
+   "before_feedback": {
+    "chosen": "all-slots",
+    "chosen_source": "the picker",
+    "names": [
+     "Spellweaver's Turban",
+     "Orb of the Darkmoon",
+     "Mantle of the Timbermaw",
+     "Arcanoweave Cloak",
+     "Robe of the Void",
+     "Dryad's Wrist Bindings",
+     "Felcloth Gloves",
+     "Belt of the Archmage",
+     "Leggings of Torment",
+     "Omnicast Boots",
+     "Elemental Focus Band",
+     "Don Mauricio's Band of Domination",
+     "Weakness Analyzer",
+     "Royal Seal of Eldre'Thalas",
+     "Ironbark Staff",
+     null,
+     "Skul's Ghastly Touch"
+    ],
+    "ilvl": 62.6
+   },
+   "forced": {
+    "at": "2026-12-01T12:22:59",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "12545@10": -0.00473,
+     "13001@10": -0.00481,
+     "22339@10": -0.00362,
+     "272406@10": -0.00346,
+     "275738@10": -0.00579,
+     "276073@10": -0.00574,
+     "288931@10": -0.00814,
+     "19325@10": -0.00623,
+     "1980@10": -0.00852,
+     "19518@10": -0.00921,
+     "17045@10": -0.00872,
+     "13392@10": -0.0101,
+     "16058@10": -0.01026,
+     "7553@10": -0.01067,
+     "6440@10": -0.0095,
+     "22334@10": -0.01156,
+     "13345@10": -0.01053,
+     "22326@10": -0.01098,
+     "281635@10": -0.01189,
+     "21563@10": -0.01325,
+     "22257@10": -0.01505,
+     "282080@10": -0.01657,
+     "18345@10": -0.01795,
+     "6693@10": -0.0215,
+     "942@10": -0.02162,
+     "18314@10": -0.01126,
+     "280015@10": -0.0133,
+     "17713@10": -0.01465
+    },
+    "screen": {
+     "12545@10": -0.00456,
+     "13001@10": -0.00461,
+     "22339@10": -0.00425,
+     "272406@10": -0.00394,
+     "275738@10": -0.00581,
+     "276073@10": -0.00582,
+     "288931@10": -0.00785,
+     "19325@10": -0.0069,
+     "1980@10": -0.00831,
+     "19518@10": -0.00897,
+     "17045@10": -0.00885,
+     "13392@10": -0.00965,
+     "16058@10": -0.01,
+     "7553@10": -0.01038,
+     "6440@10": -0.0096,
+     "22334@10": -0.01136,
+     "13345@10": -0.0101,
+     "22326@10": -0.01114,
+     "281635@10": -0.01169,
+     "21563@10": -0.01305,
+     "18314@10": -0.01156,
+     "280015@10": -0.01449
+    },
+    "seed1": {
+     "12545@10": -0.00459,
+     "13001@10": -0.00456,
+     "22339@10": -0.00459,
+     "272406@10": -0.00393
+    },
+    "seed2": {
+     "12545@10": -0.00472,
+     "13001@10": -0.00467,
+     "22339@10": -0.00472,
+     "272406@10": -0.00391
+    },
+    "winner": 272406,
+    "winner_name": "Channeler's Ring",
+    "winner_gains_vs_shown": [
+     -0.00393,
+     -0.00391
+    ],
+    "runner_up": 13001,
+    "runner_up_name": "Maiden's Circle",
+    "runner_up_less": 0.00069,
+    "dps_shown": [
+     1008.3612409592291,
+     1009.1428561159993
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.07%",
+    "date": "2026-12-01"
+   }
   },
   "bis-alliance": {
    "list": "True BiS",
@@ -16889,7 +17539,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.3,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, the first set of its kind (no base for the guard's race), at or above its known positive, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -18233,7 +18883,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.3,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, the first set of its kind (no base for the guard's race), at or above its known positive, no empty slot to fill (deep-runs/guard_pass_1127.py)",

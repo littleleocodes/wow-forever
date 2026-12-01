@@ -48,9 +48,10 @@ HYBRID_NAMES = {
     ("hunter", "Hybrid Beast Mastery/Survival"): ("Beast-Survival", "beast-survival", {
         "leveling": "Dual-wield melee with a pet and Beast Mastery's aspect and pet talents, short of 30 Survival points.",
         # 2026-11-22 (the audit session: the 2026-11-19 comparison, 802 against 737, had outlived the simulator's own melee rotation)
-        "raid": "Dual-wield melee with no pet out: Summon Hawk and Lone Wolf from the other trees (16/11/24). The no-pet option: in a full "
-                "raid about 3% ahead of Melee Survival without a pet and 6% behind Survival with its pet (864 against 836 and 915 DPS, "
-                "2026-11-22)."}),
+        # 2026-12-01 (the audit session's GO on m1125/guide-fixes-1201b.md): the pick is the simulator's SV Melee build with the pet out
+        "raid": "Dual-wield melee with the pet out: the official simulator's own SV Melee build (16/10/25), Survival's melee talents with "
+                "Beast Mastery's pet talents and Summon Hawk; in a full raid level with the Survival page (999 against 1003 DPS, "
+                "2026-12-01)."}),
     ("mage", "Hybrid Arcane/Frost"): ("Arcane-Frost", "arcane-frost", {
         "raid": "Arcane's Missile Barrage, Arcane Wrath, Arcane Mind and Arcane Instability on a Frostbolt filler (Improved Frostbolt, Ice Shards).",
         "leveling": "Frost's Shatter and Fingers of Frost with Arcane's Missile Barrage: Frostbolt, Ice Lance into the freeze, free Arcane Missiles."}),

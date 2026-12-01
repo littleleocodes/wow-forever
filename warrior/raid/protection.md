@@ -69,45 +69,108 @@ Protection tanks in **Defensive Stance** with a shield: **Shield Block** every t
 
 ## The numbers
 
-Tank value 1.012 (threat and damage taken under a boss, relative to our reference tank build).
+Tank value 1.02: this build's threat and damage taken against the hand-written Protection build (12/5/34) (= 1.00) in the same True Pre-BiS gear; this build: threat 1833 a second, damage taken 243 a second. A class's tank value compares builds of that class only.
 
-**How this pick was checked:** a short check on 2026-11-22 (every one-move and chain-move neighbour raced in a full raid, two rounds; nothing better). A full search, talents and rotation in turns until stable, follows in the optimality pass.
+**How this pick was checked:** a short check on 2026-11-22 (every one-move and chain-move neighbour raced in a full raid, two rounds; nothing better), under the simulator and rotation of that date; none yet in the current setup (since 2026-11-24): one follows in the optimality pass.
 
-**The gear** (average item level: Pre-BiS 62.2; Raid BiS 61.3; chosen in the community simulator on tank value, threat and damage taken, for this build in a full raid. The simulator's item database lists base armor for only about one armor item in five; this project's patch fills in the rest from Classic's values (our assumption: Forever may have changed some); each item opens its Wowhead page, with where it drops and its enchant):
+**Gear: the three lists** (each list's own set for this build; each item opens its Wowhead page):
 
-| Slot | Pre-BiS | Raid BiS |
-|---|---|---|
-| Head | [Lionheart Helm](https://www.wowhead.com/forever/item=12640) · *Blacksmithing*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11647) | [Lionheart Helm](https://www.wowhead.com/forever/item=12640) · *Blacksmithing*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11647) |
-| Neck | [Talisman of Evasion](https://www.wowhead.com/forever/item=13177) · *War Master Voone, Blackrock Spire* | [Talisman of Evasion](https://www.wowhead.com/forever/item=13177) · *War Master Voone, Blackrock Spire* |
-| Shoulders | [Highlander's Plate Spaulders](https://www.wowhead.com/forever/item=20057) · *The League of Arathor reputation* | [Highlander's Plate Spaulders](https://www.wowhead.com/forever/item=20057) · *The League of Arathor reputation* |
-| Back | [Shifting Cloak](https://www.wowhead.com/forever/item=18511) · *Leatherworking*<br>+ [Enchant Cloak - Superior Defense](https://www.wowhead.com/forever/spell=20015) | [Shifting Cloak](https://www.wowhead.com/forever/item=18511) · *Leatherworking*<br>+ [Enchant Cloak - Superior Defense](https://www.wowhead.com/forever/spell=20015) |
-| Chest | [Warrior's Embrace](https://www.wowhead.com/forever/item=10845) · *Avatar of Hakkar, The Temple of Atal'Hakkar*<br>+ [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) | [Warrior's Embrace](https://www.wowhead.com/forever/item=10845) · *Avatar of Hakkar, The Temple of Atal'Hakkar*<br>+ [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
-| Wrist | [Battleborn Armbraces](https://www.wowhead.com/forever/item=12936) · *Warchief Rend Blackhand, Blackrock Spire*<br>+ [Enchant Bracer - Deflection](https://www.wowhead.com/forever/spell=13922) | [Sentinel's Wristguards](https://www.wowhead.com/forever/item=250582) · *Blacksmithing*<br>+ [Enchant Bracer - Deflection](https://www.wowhead.com/forever/spell=13922) |
-| Hands | [Theramore Gauntlets](https://www.wowhead.com/forever/item=271940) · *Theramore Expeditionary Force reputation*<br>+ [Enchant Gloves - Agility](https://www.wowhead.com/forever/item=273520) | [Theramore Gauntlets](https://www.wowhead.com/forever/item=271940) · *Theramore Expeditionary Force reputation*<br>+ [Enchant Gloves - Agility](https://www.wowhead.com/forever/item=273520) |
-| Waist | [Valiant's Waistguard](https://www.wowhead.com/forever/item=272403) · *sold by Pix Xizzix* | [Valiant's Waistguard](https://www.wowhead.com/forever/item=272403) · *sold by Pix Xizzix* |
-| Legs | [Legplates of Valor](https://www.wowhead.com/forever/item=16732) · *Baron Rivendare, Stratholme*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11647) | [Warmaster Legguards](https://www.wowhead.com/forever/item=12935) · *Warchief Rend Blackhand, Blackrock Spire*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11647) |
-| Feet | [Grimy Metal Boots](https://www.wowhead.com/forever/item=18521) · *King Gordok, Dire Maul*<br>+ [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) | [Grimy Metal Boots](https://www.wowhead.com/forever/item=18521) · *King Gordok, Dire Maul*<br>+ [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
-| Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) · *sold by Pix Xizzix* | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) · *sold by Pix Xizzix* |
-| Finger | [Watcher's Signet of Vigilance](https://www.wowhead.com/forever/item=275980) · *The Watchers reputation* | [Watcher's Signet of Vigilance](https://www.wowhead.com/forever/item=275980) · *The Watchers reputation* |
-| Trinket | [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557) · *world drop* | [Arena Grand Master](https://www.wowhead.com/forever/item=19024) · *quest: Arena Grandmaster* |
-| Trinket | [Defender's Grip Stabilizer](https://www.wowhead.com/forever/item=272440) · *sold by Pix Xizzix* | [The Lion Horn of Stormwind](https://www.wowhead.com/forever/item=14557) · *world drop* |
-| Main hand | [Greenhammer](https://www.wowhead.com/forever/item=279261) · *Blacksmithing*<br>+ [Enchant Weapon - Crusader](https://www.wowhead.com/forever/spell=20007) | [Blackguard](https://www.wowhead.com/forever/item=19168) · *Blacksmithing*<br>+ [Enchant Weapon - Crusader](https://www.wowhead.com/forever/spell=20007) |
-| Off hand | [Evergreen Shield](https://www.wowhead.com/forever/item=279262) · *Blacksmithing*<br>+ [Enchant Shield - Greater Stamina](https://www.wowhead.com/forever/item=16217) | [Evergreen Shield](https://www.wowhead.com/forever/item=279262) · *Blacksmithing*<br>+ [Enchant Shield - Greater Stamina](https://www.wowhead.com/forever/item=16217) |
-| Ranged/relic | [Ancient Bone Bow](https://www.wowhead.com/forever/item=18680) · *Instructor Malicia, Scholomance* | [Ancient Bone Bow](https://www.wowhead.com/forever/item=18680) · *Instructor Malicia, Scholomance* |
+#### Easy Pre-BiS
 
-*These sets were chosen before the tanks stood in front of the boss (2026-11-20), so they likely undervalue Expertise; they are being made again.*
+*dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 61.1.
 
-*Molten Core is not in Forever: no raid is open yet, and the raids of 2026-12-09 are The Barrow Deeps, Hyjal Summit and Onyxia's Lair. These sets still count raid gear (Raid BiS: Blackguard (Molten Core)). The gear lists are being made again.*
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Helm of Awareness](https://www.wowhead.com/forever/item=18313) | Zevrim Thornhoof, Dire Maul, about 20% a run | [Arcanum of Protection](https://www.wowhead.com/forever/item=18331) |
+| Neck | [Talisman of Evasion](https://www.wowhead.com/forever/item=13177) | War Master Voone, Blackrock Spire, about 16% a run | - |
+| Shoulders | [Stoneform Shoulders](https://www.wowhead.com/forever/item=13955) | Kirtonos the Herald, Scholomance, about 22% a run | - |
+| Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
+| Chest | [Warrior's Embrace](https://www.wowhead.com/forever/item=10845) | Shade of Hakkar, The Temple of Atal'Hakkar, about 29% a run | [Enchant Chest - Absorption](https://www.wowhead.com/forever/spell=1249072) |
+| Wrist | [Battleborn Armbraces](https://www.wowhead.com/forever/item=12936) | Warchief Rend Blackhand, Blackrock Spire, about 18% a run | [Enchant Bracer - Superior Deflection](https://www.wowhead.com/forever/spell=1248665) |
+| Hands | [Boneclenched Gauntlets](https://www.wowhead.com/forever/item=14525) | Ras Frostwhisper, Scholomance, about 14% a run | [Thick Armor Kit](https://www.wowhead.com/forever/item=8173) (needs Thick Leather x5, Silken Thread) |
+| Waist | [Handcrafted Mastersmith Girdle](https://www.wowhead.com/forever/item=13502) | Goraluk Anvilcrack, Blackrock Spire, about 21% a run | - |
+| Legs | [Warmaster Legguards](https://www.wowhead.com/forever/item=12935) | Warchief Rend Blackhand, Blackrock Spire, about 19% a run | [Arcanum of Protection](https://www.wowhead.com/forever/item=18331) |
+| Feet | [Grimy Metal Boots](https://www.wowhead.com/forever/item=18521) | King Gordok, Dire Maul, about 24% a run | [Enchant Boots - Lesser Agility](https://www.wowhead.com/forever/spell=13637) |
+| Finger | [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500) | the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | - |
+| Finger | [Legionnaire's Band](https://www.wowhead.com/forever/item=19510) **PvP** | battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Honored), sold by Kelm Hargunth | - |
+| Trinket | [Arena Grand Master](https://www.wowhead.com/forever/item=19024) | quest: Arena Grandmaster | - |
+| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18466) | quest: Codex of Defense | - |
+| Main hand | [Dal'Rend's Sacred Charge](https://www.wowhead.com/forever/item=12940) | Warchief Rend Blackhand, Blackrock Spire, about 15% a run | [Enchant Weapon - Agility](https://www.wowhead.com/forever/item=19445) (needs Essence of Air x2; Timbermaw Hold, Honored) |
+| Off hand | [Intricately Runed Shield](https://www.wowhead.com/forever/item=18696) | Ras Frostwhisper, Scholomance, about 16% a run | [Enchant Shield - Greater Stamina](https://www.wowhead.com/forever/item=16217) |
+| Ranged/relic | [Bloodseeker](https://www.wowhead.com/forever/item=19107) | quest: Korrak the Bloodrager (Alliance) or quest: The Legend of Korrak (Horde) | - |
 
-**Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Pre-BiS: [full raid](https://wowsims.com/forever/warrior/protection/#eJzEVUFoE1kYzv9mMvPmzxKmbwM7ne3CNIeSDUz3zcxmtykLSXvZPS7LHpZcttMm3WS7m2STHLqgUMVADz1UvNgqtKCCiCJ4KKVHEalitV6Uiq21FvTQgx6E6kHlTVuVem3rd0hmvu8f3vd//w8P2yjoYIAFCeiDIlRhBGAUYBrgPAD7IlCJULvAvK1RooN5CBW62m+sR1CirwZRpkunAVV6ZxyMx1FU6PLvxhPxP1owTqmo0mu3dONRFGV6YlFHlT48CuJblS6NwxZ/clFHmY5t6CjR5f9QprNB4XKzxdiIokpXmi3GiijcPA7xNv16KbE+BZOgnfEv+g96ps7BBVDGSi++aZZ6aWAYsjBH2r2Ux7nDPc5dm3s2T3FBuNzzOOeOl3LmibxG7qsYQ81UMZxQ6FQurmIYJdups2lgfX71nz8r1YblcvcH23Fs1+m2Bop++a9C3qrULD+fL+St/v+tRrFg1SoNv1GqlK16wa8NFK1EvVCwqrVKw2745SF7R7a35M6/65Xyt+ZP6LDvUE9GKTBpDUJmGCUEBzXh4yYhFAJRYaQWMhWUkXzPhVcL6OUcG9rtkNtu1x47VIUl2oyxfw8gjq05hOndT3vjadtN70tvTxUmm6Q7xKipmDIS+jM7vLtXbjupPT68NZis9GGyaR7YeRtjaFJB0ZdzwBJmB36dbKUSi16FSJDOQo4RPSyKEVLbiS3k2DE4ANcWfpls2d5HDVUMe17njylTQ9WCBBVLOXwAg4thJK6h6oq8ZnIiCTqTY5H3+7OQM6RnZB6ek/wmgSNSKEAse4VEUEOVkgTw1xB/QzTBh0YGs62TEwI3Mu2DAe5l3FViyFYmOUtCnwWN7M7TvqLj0r6dkw5+fzub7dkmsn3ibpmA4CW0mklKdParbqJD70fXEIcuyMIv8Cv8AUWowjAMk3cDAF0ecXY=); Raid BiS: [full raid](https://wowsims.com/forever/warrior/protection/#eJzEVUFIHFcY3v/N7Mybf8t2fF3oOLUw7kG2C2PfzHRbVwq7emmPpfRQ9lJHd+1ubXe3u3uw0IKFSnPwYEgC0QQUEiGEhEAOIh5DCCbExFwMBjQbIyQHD8khYHJIwhs1Ceaq5js8Zr7vzbzv//4fHrZR0MEACxLQB0WowgjAEYBpgHMA7KNAJULtAvOWRokO5t+o0Ga/sRFBiT4fRJmunAZU6e1xMB5EUaGrPxkPo6jS5ZmPjVMqqvTqTd24H0WZHlvSUaH/F8S3Kl0Zh2365JKOMh3bFOvScUCJrv6JKm2eAGNT/GhttMVYExu3jkK8Tb9WSmxMwSRoZ/wL/r2eqRk4D8pY6enno6VeGhiGLMyTdi/lce5wj3PX5p7NU1wQLvc8zrnjpZwFIq+TuyrGUDNVDCcUOpWLqxhGyXbqbBpYn1/9/ZdKtWG53P3adhzbdbqtgaJf/rWQtyo1y8/nC3mr/y+rUSxYtUrDb5QqZate8GsDRStRLxSsaq3SsBt+ecjele1tufO3eqX8hfktOuxL1JNRCkxah5AZRgnBQU34uEEIhUBUGKmFTAVlJF9x4dUCeinHhvY65Lbbtc8OVWGJjsbYH4cQx3YfwvTO+7XxtO2mD6S2RwqTTdIdYtRUTBkJ/Y79s7dWbjupfT68Neis9LazaR7YeRVjaFJB0WfzwBJmB36WbKUSi16BSJDOYo4RPSw2I6R2ElvMsf/gEFxb+EmyZWceNVQx7Hmd36RMDVULElQM5fAhNC6GkbiGqivyms2JJOhsjkXezM9izpAekwV4QvJbBP6VQgFi2cskghqqlCSAv4D4S6IJPjQymG2dnBC4nmkfDLCccZvEkK1Mco6EPgga2d2nA0XHxQM7Jx2sP57N9uwQ2T5xt0xA8BJqZpISnfu0m+jQ+841xKELsvA9/AA/QxGqMAzD5PUARdFxcA==).
+
+#### True Pre-BiS
+
+*everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 62.4.
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Lionheart Helm](https://www.wowhead.com/forever/item=12640) | crafted, Blacksmithing | [Arcanum of Protection](https://www.wowhead.com/forever/item=18331) |
+| Neck | [Talisman of Evasion](https://www.wowhead.com/forever/item=13177) | War Master Voone, Blackrock Spire, about 16% a run | [Enchant Necklace - Agility](https://www.wowhead.com/forever/item=249504) (needs Sulfuric Acid x4, Magenta Dye x4) |
+| Shoulders | [Highlander's Plate Spaulders](https://www.wowhead.com/forever/item=20057) **PvP** | battleground (The League of Arathor (Alliance) or The Defilers (Horde), Exalted), The League of Arathor reputation | - |
+| Back | [Shifting Cloak](https://www.wowhead.com/forever/item=18511) | crafted, Leatherworking | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
+| Chest | [Breastplate of the Chromatic Flight](https://www.wowhead.com/forever/item=12895) | quest (its turn-in comes from the auction house), quest: Breastplate of the Chromatic Flight | [Enchant Chest - Absorption](https://www.wowhead.com/forever/spell=1249072) |
+| Wrist | [Berserker Bracers](https://www.wowhead.com/forever/item=19578) **PvP** | battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde) | [Enchant Bracer - Superior Deflection](https://www.wowhead.com/forever/spell=1248665) |
+| Hands | [Theramore Gauntlets](https://www.wowhead.com/forever/item=271940) **PvP** | battleground (Theramore Expeditionary Force, Exalted), Theramore Expeditionary Force reputation | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
+| Waist | [Valiant's Waistguard](https://www.wowhead.com/forever/item=272403) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Legs | [Outrider's Chain Leggings](https://www.wowhead.com/forever/item=22673) **PvP** | battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Kelm Hargunth | [Arcanum of Protection](https://www.wowhead.com/forever/item=18331) |
+| Feet | [Furbolg Berserker's Boots](https://www.wowhead.com/forever/item=287033) *(no raced alternative in the records)* | world drop: the auction house, about 150 gold | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
+| Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Finger | [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500) | the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | - |
+| Trinket | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18466) | quest: Codex of Defense | - |
+| Main hand | [Persuader](https://www.wowhead.com/forever/item=22384) | crafted, Blacksmithing | [Enchant Weapon - Crusader](https://www.wowhead.com/forever/spell=20007) (needs Righteous Orb x2) |
+| Off hand | [The Immovable Object](https://www.wowhead.com/forever/item=19321) **PvP** | battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde) | [Enchant Shield - Lesser Protection](https://www.wowhead.com/forever/spell=13464) |
+| Ranged/relic | [Ancient Bone Bow](https://www.wowhead.com/forever/item=18680) | Lord Alexei Barov, Scholomance, about 2.4% a run | - |
+
+*Currency: 300 Tarnished Undermine Reals.*
+
+#### True BiS
+
+*everything obtainable: True Pre-BiS plus raid content open now (today only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, open on 2026-12-09); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 61.5. Here it also differs from True Pre-BiS outside the raid slots, in Trinket (Arena Grand Master), Ranged/relic (Blackcrow): the True BiS make chose them with its raid items in the set.
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Lionheart Helm](https://www.wowhead.com/forever/item=12640) | crafted, Blacksmithing | [Arcanum of Protection](https://www.wowhead.com/forever/item=18331) |
+| Neck | [Talisman of Evasion](https://www.wowhead.com/forever/item=13177) | War Master Voone, Blackrock Spire, about 16% a run | [Enchant Necklace - Agility](https://www.wowhead.com/forever/item=249504) (needs Sulfuric Acid x4, Magenta Dye x4) |
+| Shoulders | [Shoulders of Glory](https://www.wowhead.com/forever/item=273946) *(a raid reward, from 2026-12-09; otherwise [Highlander's Plate Spaulders](https://www.wowhead.com/forever/item=20057), not raced)* | a raid of 2026-12-09, Blacksmithing | - |
+| Back | [Shifting Cloak](https://www.wowhead.com/forever/item=18511) | crafted, Leatherworking | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
+| Chest | [Breastplate of the Chromatic Flight](https://www.wowhead.com/forever/item=12895) | quest (its turn-in comes from the auction house), quest: Breastplate of the Chromatic Flight | [Enchant Chest - Absorption](https://www.wowhead.com/forever/spell=1249072) |
+| Wrist | [Berserker Bracers](https://www.wowhead.com/forever/item=19578) **PvP** | battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde) | [Enchant Bracer - Superior Deflection](https://www.wowhead.com/forever/spell=1248665) |
+| Hands | [Heavy Thorium Gauntlets](https://www.wowhead.com/forever/item=279264) *(a raid reward, from 2026-12-09; otherwise [Theramore Gauntlets](https://www.wowhead.com/forever/item=271940), not raced)* | a raid of 2026-12-09, Blacksmithing | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
+| Waist | [Valiant's Waistguard](https://www.wowhead.com/forever/item=272403) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Legs | [Outrider's Chain Leggings](https://www.wowhead.com/forever/item=22673) **PvP** | battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Kelm Hargunth | [Arcanum of Protection](https://www.wowhead.com/forever/item=18331) |
+| Feet | [Furbolg Berserker's Boots](https://www.wowhead.com/forever/item=287033) *(no raced alternative in the records)* | world drop: the auction house, about 150 gold | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
+| Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Finger | [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500) | the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | - |
+| Trinket | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Arena Grand Master](https://www.wowhead.com/forever/item=19024) | quest: Arena Grandmaster | - |
+| Main hand | [Persuader](https://www.wowhead.com/forever/item=22384) | crafted, Blacksmithing | [Enchant Weapon - Crusader](https://www.wowhead.com/forever/spell=20007) (needs Righteous Orb x2) |
+| Off hand | [The Immovable Object](https://www.wowhead.com/forever/item=19321) **PvP** | battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde) | [Enchant Shield - Lesser Protection](https://www.wowhead.com/forever/spell=13464) |
+| Ranged/relic | [Blackcrow](https://www.wowhead.com/forever/item=12651) | Shadow Hunter Vosh'gajin, Blackrock Spire, about 14% a run | - |
+
+*Currency: 300 Tarnished Undermine Reals.*
+
+*Tank sets are chosen on tank value (threat and damage taken) in the community simulator, with the lists' pools and rules, the set bonuses and each list taking the list below's set when that is better; not yet for tanks: no-PvP and faction sets, a check against published lists, the hit line and the effect race (the next pass).*
+
+**Consumables:** Flask: Flask of the Titans (made by alchemists (recipe from General Drakkisath in Upper Blackrock Spire, or Pix Xizzix); about 20 gold); Food: Flank au Poivre (crafted; about 17 silver); Potion: Mighty Rage Potion (made by alchemists; about 84 silver); Elixirs: Elixir of the Mongoose (made by alchemists; about 90 silver), Elixir of Lesser Fortitude (made by alchemists (trainer recipe); about 10 silver), Gift of Arthas (made by alchemists; about 40 silver), Elixir of Greater Defense (made by alchemists; about 11 silver); Also: Juju Power (turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko)), Juju Might (turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko)), Ground Scorpok Assay (a Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok)), Rumsey Rum Black Label (fished; the auction house; about 3 silver). (Prices: on one realm's Alliance auction house, November 2026.) Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts).
+
+**Changed in the game since this page's data:**
+
+- In the game Windfury Totem does not roll on shield strikes (Shield Slam, Shield Bash); the simulator learned that on 2026-11-28, after this page's build, so this build's threat may read slightly high (Windfury Totem is 12% of its damage here).
+
+**Notes on the lists:**
+
+- The Immovable Object: its block value changed in the simulator's data after this page's (79 to 66): re-chosen at the next update.
 
 ## Other builds of this spec
 
-- [Protection (optimized)](../research/raid/builds/opt-prot-tank-raid-tank.md) (8/5/38) — [open the talent tree](https://talentsforever.com/warrior/60/35-05-250530022331201351-12)
 - [Protection — Raid Tank](../research/raid/builds/prot-raid-tank.md) (12/5/34) — [open the talent tree](https://talentsforever.com/warrior/60/3500301-05-150533020311001351-12)
+- [Protection (optimized)](../research/raid/builds/opt-prot-tank-raid-tank.md) (8/5/38) — [open the talent tree](https://talentsforever.com/warrior/60/35-05-250530022331201351-12)
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-11-23 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.70753; spell numbers: client 1.60.1.70938; raid numbers: the official wowsims/forever simulator at 57df2a7 (client 1.60.1.71037)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-01 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.70753; spell numbers: client 1.60.1.70938; raid numbers: the official wowsims/forever simulator at 03b1a2c (client 1.60.1.71037)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
 
-*The live client is 1.60.1.71037 (2026-11-20); these pages are on 1.60.1.70938; an update follows. Windfury Totem's buff changed in client 1.60.1.71037 and the raid simulator used here predates it: full-raid numbers of melee builds assume the old totem.*
+*Raid numbers: the official wowsims/forever simulator at 03b1a2c1e with game client data 1.60.1.71037 (2026-11-24); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a neutral target type (bonuses against a creature type are not counted); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. The live game is newer (client 1.60.1.71139, 2026-11-25): server hotfixes through 2026-11-25 are listed under "Changed in the game since this page's data".*
 

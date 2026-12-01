@@ -60,15 +60,15 @@ A Frostfire Bolt build the user brought on 2026-10-06 (talentsforever.com link):
 
 ## Rank among our builds and the community simulator's
 
-**1 of 5** for `frostfire-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 5** for `frostfire-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`frostfire-fingers-of-frost-raid`](frostfire-fingers-of-frost-raid.md)** | ours: hand draft | 0/29/22 | 533 | +0.0% | 768 | -1.8% | 38 s |
-| 2 | [`frostfire-ml-raid`](frostfire-ml-raid.md) | ours: derived (ML search) | 0/29/22 | 528 | -0.9% | 778 | -0.4% | 42 s |
-| 3 | [`frostfire-raid`](frostfire-raid.md) | ours: hand draft | 7/31/13 | 506 | -5.0% | 704 | -9.9% | 35 s |
-| 4 | [`frostfire-ffb-raid`](frostfire-ffb-raid.md) | ours: derived (simulator preset) | 0/29/22 | 501 | -5.9% | 782 | +0.0% | 50 s |
-| 5 | *FFB* | community simulator | - | 501 | -5.9% | 782 | +0.0% | 50 s |
+| 1 | **[`frostfire-fingers-of-frost-raid`](frostfire-fingers-of-frost-raid.md)** | ours: hand draft | 0/29/22 | 528 | +0.0% | 765 | -1.9% | 38 s |
+| 2 | [`frostfire-ml-raid`](frostfire-ml-raid.md) | ours: derived (ML search) | 0/29/22 | 525 | -0.6% | 775 | -0.6% | 42 s |
+| 3 | [`frostfire-raid`](frostfire-raid.md) | ours: hand draft | 7/31/13 | 503 | -4.7% | 703 | -9.9% | 35 s |
+| 4 | [`frostfire-ffb-raid`](frostfire-ffb-raid.md) | ours: derived (simulator preset) | 0/29/22 | 498 | -5.6% | 780 | +0.0% | 50 s |
+| 5 | *FFB* | community simulator | - | 498 | -5.6% | 780 | +0.0% | 50 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -92,7 +92,7 @@ Damage by ability:
 
 | Ability | [`frostfire-fingers-of-frost-raid`](frostfire-fingers-of-frost-raid.md) |
 |---|---|
-| Frostfire Bolt | 43% |
+| Frostfire Bolt | 44% |
 | Pyroblast | 21% |
 | Fire Blast | 15% |
 | Ignite | 12% |

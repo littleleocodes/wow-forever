@@ -582,7 +582,7 @@
        "enchant": 1510
       },
       {
-       "id": 20685,
+       "id": 1443,
        "enchant": 8219
       },
       {
@@ -637,7 +637,7 @@
      ],
      "names": [
       "Virtuous Crown",
-      "Wavefront Necklace",
+      "Jeweled Amulet of Cainwyn",
       "Virtuous Mantle",
       "Hide of the Wild",
       "Embrace of the Wind Serpent",
@@ -654,7 +654,7 @@
       null,
       "Oblivion's Touch"
      ],
-     "ilvl": 61.1,
+     "ilvl": 60.8,
      "rows": [
       {
        "slot": "Head",
@@ -668,10 +668,10 @@
       },
       {
        "slot": "Neck",
-       "id": 20685,
-       "name": "Wavefront Necklace",
-       "ilvl": 65,
-       "source": "Lord Skwol, Silithus",
+       "id": 1443,
+       "name": "Jeweled Amulet of Cainwyn",
+       "ilvl": 60,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant Necklace - Healing Power"
@@ -818,19 +818,20 @@
       }
      ],
      "stats": {
-      "intellect": 146,
-      "spirit": 158,
-      "healing": 609,
-      "mp5": 51,
+      "intellect": 158,
+      "spirit": 168,
+      "healing": 603,
+      "mp5": 43,
       "crit_gear": 0.01,
       "ignored": {
-       "stamina": 89,
-       "spell_damage": 213,
+       "stamina": 84,
+       "spell_damage": 211,
        "haste_rating": 0
       }
      },
      "notes": [
-      "two-hander (0.0860) over main hand + off-hand (0.0801)"
+      "two-hander (0.0860) over main hand + off-hand (0.0801)",
+      "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9981 against the removed necklace on 1,000 seeds), ahead of Animated Chain Necklace by 0.92%"
      ],
      "refresh_race": {
       "first": 0.7389677734375,
@@ -907,7 +908,74 @@
      "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9523, vs the lab's assumed gear x1.060; maker_fp 7dc013a9fc26",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.952269798846347,
-     "vs_default": 1.060350948868752
+     "vs_default": 1.060350948868752,
+     "forced": {
+      "at": "2026-12-01T12:12:38",
+      "class": "priest",
+      "spec": "Holy",
+      "build": "holy-raid-healer",
+      "removed": 20685,
+      "removed_name": "Wavefront Necklace",
+      "slot": 1,
+      "candidates": 20,
+      "screen": {
+       "1443@1": 1.0018,
+       "13141@1": 0.98795,
+       "22327@1": 0.97705,
+       "18723@1": 0.99154,
+       "10829@1": 0.99141,
+       "18317@1": 0.98718,
+       "14558@1": 0.98795,
+       "13960@1": 0.97756,
+       "279833@1": 0.98269,
+       "286614@1": 0.98731,
+       "18397@1": 0.98077,
+       "19426@1": 0.97436,
+       "19096@1": 0.98641,
+       "19098@1": 0.98641,
+       "270126@1": 0.97884,
+       "279850@1": 0.98602,
+       "10769@1": 0.97884,
+       "22149@1": 0.97731,
+       "287035@1": 0.98154,
+       "13085@1": 0.98166
+      },
+      "verify": {
+       "1443@1": {
+        "ratio": 0.99807,
+        "se": 0.00273,
+        "halves": [
+         0.99019,
+         1.00471
+        ]
+       },
+       "18723@1": {
+        "ratio": 0.98894,
+        "se": 0.00264,
+        "halves": [
+         0.98242,
+         0.9941
+        ]
+       }
+      },
+      "capacity_shown": 0.74009,
+      "winner": 1443,
+      "winner_name": "Jeweled Amulet of Cainwyn",
+      "winner_vs_shown": {
+       "ratio": 0.99807,
+       "se": 0.00273,
+       "halves": [
+        0.99019,
+        1.00471
+       ]
+      },
+      "runner_up": 18723,
+      "runner_up_name": "Animated Chain Necklace",
+      "runner_up_less": 0.00915,
+      "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+      "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9981 against the removed necklace on 1,000 seeds), ahead of Animated Chain Necklace by 0.92%",
+      "date": "2026-12-01"
+     }
     },
     "bis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-holy-bis.gear.json",
@@ -1882,7 +1950,7 @@
        "enchant": 1510
       },
       {
-       "id": 20685,
+       "id": 1443,
        "enchant": 8219
       },
       {
@@ -1937,7 +2005,7 @@
      ],
      "names": [
       "Virtuous Crown",
-      "Wavefront Necklace",
+      "Jeweled Amulet of Cainwyn",
       "Virtuous Mantle",
       "Hide of the Wild",
       "Embrace of the Wind Serpent",
@@ -1954,7 +2022,7 @@
       null,
       "Oblivion's Touch"
      ],
-     "ilvl": 60.8,
+     "ilvl": 60.4,
      "rows": [
       {
        "slot": "Head",
@@ -1968,10 +2036,10 @@
       },
       {
        "slot": "Neck",
-       "id": 20685,
-       "name": "Wavefront Necklace",
-       "ilvl": 65,
-       "source": "Lord Skwol, Silithus",
+       "id": 1443,
+       "name": "Jeweled Amulet of Cainwyn",
+       "ilvl": 60,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant Necklace - Healing Power"
@@ -2118,19 +2186,20 @@
       }
      ],
      "stats": {
-      "intellect": 187,
-      "spirit": 163,
-      "healing": 619,
-      "mp5": 33,
+      "intellect": 199,
+      "spirit": 173,
+      "healing": 613,
+      "mp5": 25,
       "crit_gear": 0.01,
       "ignored": {
-       "stamina": 111,
-       "spell_damage": 217,
+       "stamina": 106,
+       "spell_damage": 215,
        "haste_rating": 0
       }
      },
      "notes": [
-      "two-hander (0.0750) over main hand + off-hand (0.0725)"
+      "two-hander (0.0750) over main hand + off-hand (0.0725)",
+      "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9932 against the removed necklace on 1,000 seeds), ahead of Tempest Talisman by 0.47%"
      ],
      "refresh_race": {
       "first": 0.6950166015625001,
@@ -2214,7 +2283,186 @@
      "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9523, vs the lab's assumed gear x1.061; maker_fp 7dc013a9fc26",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9522704184505484,
-     "vs_default": 1.0614216279177289
+     "vs_default": 1.0614216279177289,
+     "forced": {
+      "at": "2026-12-01T12:17:01",
+      "class": "priest",
+      "spec": "Discipline",
+      "build": "discipline-ml-heal",
+      "removed": 20685,
+      "removed_name": "Wavefront Necklace",
+      "slot": 1,
+      "candidates": 20,
+      "screen": {
+       "1443@1": 0.99357,
+       "13141@1": 0.9907,
+       "22327@1": 0.99139,
+       "18723@1": 0.98223,
+       "10829@1": 0.98592,
+       "18317@1": 0.98893,
+       "13960@1": 0.9907,
+       "14558@1": 0.99125,
+       "286614@1": 0.99084,
+       "19096@1": 0.98852,
+       "19098@1": 0.98852,
+       "279833@1": 0.99139,
+       "18397@1": 0.98906,
+       "19426@1": 0.98523,
+       "279850@1": 0.98633,
+       "270126@1": 0.98742,
+       "1315@1": 0.98127,
+       "13002@1": 0.98127,
+       "13085@1": 0.98264,
+       "22149@1": 0.9866
+      },
+      "verify": {
+       "1443@1": {
+        "ratio": 0.9932,
+        "se": 0.00238,
+        "halves": [
+         0.99431,
+         0.99265
+        ]
+       },
+       "13141@1": {
+        "ratio": 0.98693,
+        "se": 0.00251,
+        "halves": [
+         0.98424,
+         0.98963
+        ]
+       },
+       "22327@1": {
+        "ratio": 0.98583,
+        "se": 0.00218,
+        "halves": [
+         0.98479,
+         0.9871
+        ]
+       },
+       "10829@1": {
+        "ratio": 0.98734,
+        "se": 0.00209,
+        "halves": [
+         0.98304,
+         0.99215
+        ]
+       },
+       "18317@1": {
+        "ratio": 0.98852,
+        "se": 0.00215,
+        "halves": [
+         0.98698,
+         0.99007
+        ]
+       },
+       "13960@1": {
+        "ratio": 0.98203,
+        "se": 0.00231,
+        "halves": [
+         0.98205,
+         0.982
+        ]
+       },
+       "14558@1": {
+        "ratio": 0.98718,
+        "se": 0.00243,
+        "halves": [
+         0.98501,
+         0.98935
+        ]
+       },
+       "286614@1": {
+        "ratio": 0.98773,
+        "se": 0.0022,
+        "halves": [
+         0.98851,
+         0.98699
+        ]
+       },
+       "19096@1": {
+        "ratio": 0.98622,
+        "se": 0.00215,
+        "halves": [
+         0.98802,
+         0.98485
+        ]
+       },
+       "19098@1": {
+        "ratio": 0.98622,
+        "se": 0.00215,
+        "halves": [
+         0.98802,
+         0.98485
+        ]
+       },
+       "279833@1": {
+        "ratio": 0.98548,
+        "se": 0.00218,
+        "halves": [
+         0.98539,
+         0.98568
+        ]
+       },
+       "18397@1": {
+        "ratio": 0.98504,
+        "se": 0.00237,
+        "halves": [
+         0.98572,
+         0.98464
+        ]
+       },
+       "19426@1": {
+        "ratio": 0.98367,
+        "se": 0.00222,
+        "halves": [
+         0.98402,
+         0.98348
+        ]
+       },
+       "279850@1": {
+        "ratio": 0.9866,
+        "se": 0.00239,
+        "halves": [
+         0.98506,
+         0.98842
+        ]
+       },
+       "270126@1": {
+        "ratio": 0.98482,
+        "se": 0.00216,
+        "halves": [
+         0.98178,
+         0.98787
+        ]
+       },
+       "22149@1": {
+        "ratio": 0.98414,
+        "se": 0.00226,
+        "halves": [
+         0.98128,
+         0.98699
+        ]
+       }
+      },
+      "capacity_shown": 0.69502,
+      "winner": 1443,
+      "winner_name": "Jeweled Amulet of Cainwyn",
+      "winner_vs_shown": {
+       "ratio": 0.9932,
+       "se": 0.00238,
+       "halves": [
+        0.99431,
+        0.99265
+       ]
+      },
+      "runner_up": 18317,
+      "runner_up_name": "Tempest Talisman",
+      "runner_up_less": 0.00471,
+      "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+      "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9932 against the removed necklace on 1,000 seeds), ahead of Tempest Talisman by 0.47%",
+      "date": "2026-12-01"
+     }
     },
     "bis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-bis.gear.json",
@@ -3167,7 +3415,7 @@
        "enchant": 1509
       },
       {
-       "id": 20685,
+       "id": 1443,
        "enchant": 8219
       },
       {
@@ -3220,7 +3468,7 @@
      ],
      "names": [
       "Living Crown",
-      "Wavefront Necklace",
+      "Jeweled Amulet of Cainwyn",
       "Shroud of the Nathrezim",
       "Hide of the Wild",
       "Breastplate of Salvation",
@@ -3237,7 +3485,7 @@
       null,
       null
      ],
-     "ilvl": 61.5,
+     "ilvl": 61.1,
      "rows": [
       {
        "slot": "Head",
@@ -3251,10 +3499,10 @@
       },
       {
        "slot": "Neck",
-       "id": 20685,
-       "name": "Wavefront Necklace",
-       "ilvl": 65,
-       "source": "Lord Skwol, Silithus",
+       "id": 1443,
+       "name": "Jeweled Amulet of Cainwyn",
+       "ilvl": 60,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant Necklace - Healing Power"
@@ -3391,20 +3639,21 @@
       }
      ],
      "stats": {
-      "intellect": 214,
-      "spirit": 109,
-      "healing": 575,
-      "mp5": 41,
+      "intellect": 226,
+      "spirit": 119,
+      "healing": 569,
+      "mp5": 33,
       "crit_gear": 0.03,
       "ignored": {
-       "stamina": 61,
-       "spell_damage": 216,
+       "stamina": 56,
+       "spell_damage": 214,
        "haste_rating": 0
       }
      },
      "notes": [
       "two-hander (0.0902) over main hand + off-hand (0.0862)",
-      "no wand or relic with static healing stats in the pool: ranged slot left empty (relic effects are not modelled)"
+      "no wand or relic with static healing stats in the pool: ranged slot left empty (relic effects are not modelled)",
+      "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9968 against the removed necklace on 1,000 seeds), ahead of Lady Maye's Pendant by 0.14%"
      ],
      "refresh_race": {
       "first": 0.6740693359375,
@@ -3472,7 +3721,138 @@
      "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9188, vs the lab's assumed gear x1.084; maker_fp 7dc013a9fc26",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9187747525104845,
-     "vs_default": 1.0839193696345373
+     "vs_default": 1.0839193696345373,
+     "forced": {
+      "at": "2026-12-01T12:29:45",
+      "class": "paladin",
+      "spec": "Holy",
+      "build": "holy-ml-heal",
+      "removed": 20685,
+      "removed_name": "Wavefront Necklace",
+      "slot": 1,
+      "candidates": 20,
+      "screen": {
+       "1443@1": 0.99279,
+       "14558@1": 0.99362,
+       "13141@1": 0.99098,
+       "18317@1": 0.98599,
+       "22327@1": 0.99293,
+       "19096@1": 0.99251,
+       "19098@1": 0.99251,
+       "287035@1": 0.98238,
+       "22149@1": 0.98516,
+       "13085@1": 0.98765,
+       "279833@1": 0.98225,
+       "18397@1": 0.98072,
+       "10769@1": 0.97864,
+       "18723@1": 0.98516,
+       "17707@1": 0.97919,
+       "15856@1": 0.97781,
+       "281636@1": 0.98266,
+       "279850@1": 0.98086,
+       "270126@1": 0.97392,
+       "281286@1": 0.97836
+      },
+      "verify": {
+       "1443@1": {
+        "ratio": 0.99681,
+        "se": 0.00267,
+        "halves": [
+         0.99462,
+         0.99922
+        ]
+       },
+       "14558@1": {
+        "ratio": 0.99545,
+        "se": 0.00254,
+        "halves": [
+         0.99701,
+         0.99388
+        ]
+       },
+       "13141@1": {
+        "ratio": 0.98903,
+        "se": 0.00297,
+        "halves": [
+         0.99346,
+         0.98471
+        ]
+       },
+       "18317@1": {
+        "ratio": 0.99053,
+        "se": 0.00295,
+        "halves": [
+         0.99496,
+         0.98666
+        ]
+       },
+       "22327@1": {
+        "ratio": 0.99012,
+        "se": 0.00288,
+        "halves": [
+         0.99346,
+         0.9871
+        ]
+       },
+       "19096@1": {
+        "ratio": 0.98815,
+        "se": 0.00307,
+        "halves": [
+         0.98847,
+         0.98821
+        ]
+       },
+       "19098@1": {
+        "ratio": 0.98815,
+        "se": 0.00307,
+        "halves": [
+         0.98847,
+         0.98821
+        ]
+       },
+       "22149@1": {
+        "ratio": 0.98323,
+        "se": 0.00282,
+        "halves": [
+         0.98753,
+         0.97926
+        ]
+       },
+       "13085@1": {
+        "ratio": 0.98309,
+        "se": 0.00296,
+        "halves": [
+         0.98182,
+         0.98438
+        ]
+       },
+       "18723@1": {
+        "ratio": 0.97718,
+        "se": 0.00289,
+        "halves": [
+         0.97461,
+         0.97976
+        ]
+       }
+      },
+      "capacity_shown": 0.68599,
+      "winner": 1443,
+      "winner_name": "Jeweled Amulet of Cainwyn",
+      "winner_vs_shown": {
+       "ratio": 0.99681,
+       "se": 0.00267,
+       "halves": [
+        0.99462,
+        0.99922
+       ]
+      },
+      "runner_up": 14558,
+      "runner_up_name": "Lady Maye's Pendant",
+      "runner_up_less": 0.00136,
+      "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+      "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9968 against the removed necklace on 1,000 seeds), ahead of Lady Maye's Pendant by 0.14%",
+      "date": "2026-12-01"
+     }
     },
     "bis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-bis.gear.json",
@@ -4418,7 +4798,7 @@
        "enchant": 1510
       },
       {
-       "id": 20685,
+       "id": 1443,
        "enchant": 8219
       },
       {
@@ -4471,7 +4851,7 @@
      ],
      "names": [
       "Living Crown",
-      "Wavefront Necklace",
+      "Jeweled Amulet of Cainwyn",
       "Feralheart Mantle",
       "Hide of the Wild",
       "Embrace of the Wind Serpent",
@@ -4488,7 +4868,7 @@
       null,
       null
      ],
-     "ilvl": 59.7,
+     "ilvl": 59.3,
      "rows": [
       {
        "slot": "Head",
@@ -4502,10 +4882,10 @@
       },
       {
        "slot": "Neck",
-       "id": 20685,
-       "name": "Wavefront Necklace",
-       "ilvl": 65,
-       "source": "Lord Skwol, Silithus",
+       "id": 1443,
+       "name": "Jeweled Amulet of Cainwyn",
+       "ilvl": 60,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant Necklace - Healing Power"
@@ -4642,20 +5022,21 @@
       }
      ],
      "stats": {
-      "intellect": 160,
-      "spirit": 219,
-      "healing": 622,
-      "mp5": 18,
+      "intellect": 172,
+      "spirit": 229,
+      "healing": 616,
+      "mp5": 10,
       "crit_gear": 0.0,
       "ignored": {
-       "stamina": 96,
-       "spell_damage": 213,
+       "stamina": 91,
+       "spell_damage": 211,
        "haste_rating": 0
       }
      },
      "notes": [
       "two-hander (0.0752) over main hand + off-hand (0.0735)",
-      "no wand or relic with static healing stats in the pool: ranged slot left empty (relic effects are not modelled)"
+      "no wand or relic with static healing stats in the pool: ranged slot left empty (relic effects are not modelled)",
+      "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x1.0041 against the removed necklace on 1,000 seeds), ahead of Lady Maye's Pendant by 1.03%"
      ],
      "refresh_race": {
       "first": 0.7488701171875001,
@@ -4738,7 +5119,74 @@
      "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9279, vs the lab's assumed gear x1.083; maker_fp 7dc013a9fc26",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9278835433067786,
-     "vs_default": 1.0833028430160692
+     "vs_default": 1.0833028430160692,
+     "forced": {
+      "at": "2026-12-01T12:35:32",
+      "class": "druid",
+      "spec": "Restoration",
+      "build": "restoration-ml-heal",
+      "removed": 20685,
+      "removed_name": "Wavefront Necklace",
+      "slot": 1,
+      "candidates": 20,
+      "screen": {
+       "1443@1": 1.00787,
+       "14558@1": 0.99975,
+       "22327@1": 0.99226,
+       "13141@1": 0.98781,
+       "279833@1": 0.98832,
+       "18723@1": 0.98883,
+       "18397@1": 0.99099,
+       "286614@1": 0.99048,
+       "10829@1": 0.9887,
+       "19096@1": 0.98743,
+       "19098@1": 0.98743,
+       "13085@1": 0.98565,
+       "287035@1": 0.98718,
+       "13960@1": 0.98565,
+       "22149@1": 0.98845,
+       "279850@1": 0.98464,
+       "270126@1": 0.98476,
+       "10769@1": 0.98223,
+       "18317@1": 0.9854,
+       "19426@1": 0.98223
+      },
+      "verify": {
+       "1443@1": {
+        "ratio": 1.00407,
+        "se": 0.00268,
+        "halves": [
+         1.00568,
+         1.00245
+        ]
+       },
+       "14558@1": {
+        "ratio": 0.99372,
+        "se": 0.00269,
+        "halves": [
+         0.99386,
+         0.99362
+        ]
+       }
+      },
+      "capacity_shown": 0.74887,
+      "winner": 1443,
+      "winner_name": "Jeweled Amulet of Cainwyn",
+      "winner_vs_shown": {
+       "ratio": 1.00407,
+       "se": 0.00268,
+       "halves": [
+        1.00568,
+        1.00245
+       ]
+      },
+      "runner_up": 14558,
+      "runner_up_name": "Lady Maye's Pendant",
+      "runner_up_less": 0.01031,
+      "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+      "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x1.0041 against the removed necklace on 1,000 seeds), ahead of Lady Maye's Pendant by 1.03%",
+      "date": "2026-12-01"
+     }
     },
     "bis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-bis.gear.json",
@@ -5691,7 +6139,7 @@
        "enchant": 1509
       },
       {
-       "id": 20685,
+       "id": 1443,
        "enchant": 8219
       },
       {
@@ -5744,7 +6192,7 @@
      ],
      "names": [
       "Living Crown",
-      "Wavefront Necklace",
+      "Jeweled Amulet of Cainwyn",
       "Wildheart Spaulders",
       "Hide of the Wild",
       "Tunic of The Five Thunders",
@@ -5761,7 +6209,7 @@
       null,
       null
      ],
-     "ilvl": 60.2,
+     "ilvl": 59.9,
      "rows": [
       {
        "slot": "Head",
@@ -5775,10 +6223,10 @@
       },
       {
        "slot": "Neck",
-       "id": 20685,
-       "name": "Wavefront Necklace",
-       "ilvl": 65,
-       "source": "Lord Skwol, Silithus",
+       "id": 1443,
+       "name": "Jeweled Amulet of Cainwyn",
+       "ilvl": 60,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant Necklace - Healing Power"
@@ -5915,20 +6363,21 @@
       }
      ],
      "stats": {
-      "intellect": 192,
-      "spirit": 89,
-      "healing": 688,
-      "mp5": 46,
+      "intellect": 204,
+      "spirit": 99,
+      "healing": 682,
+      "mp5": 38,
       "crit_gear": 0.01,
       "ignored": {
-       "stamina": 77,
-       "spell_damage": 235,
+       "stamina": 72,
+       "spell_damage": 233,
        "haste_rating": 0
       }
      },
      "notes": [
       "two-hander (0.0936) over main hand + off-hand (0.0829)",
-      "no wand or relic with static healing stats in the pool: ranged slot left empty (relic effects are not modelled)"
+      "no wand or relic with static healing stats in the pool: ranged slot left empty (relic effects are not modelled)",
+      "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9971 against the removed necklace on 1,000 seeds), ahead of Tooth of Gnarr by 0.46%"
      ],
      "refresh_race": {
       "first": 0.75981982421875,
@@ -6005,7 +6454,162 @@
      "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9267, vs the lab's assumed gear x1.089; maker_fp 7dc013a9fc26",
      "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
      "ladder_ratio": 0.9266671850529943,
-     "vs_default": 1.0892109313699068
+     "vs_default": 1.0892109313699068,
+     "forced": {
+      "at": "2026-12-01T12:37:48",
+      "class": "shaman",
+      "spec": "Restoration",
+      "build": "resto-raid-healer",
+      "removed": 20685,
+      "removed_name": "Wavefront Necklace",
+      "slot": 1,
+      "candidates": 20,
+      "screen": {
+       "1443@1": 0.99257,
+       "14558@1": 0.99484,
+       "13141@1": 0.99736,
+       "22327@1": 0.98678,
+       "19096@1": 0.99144,
+       "19098@1": 0.99144,
+       "18317@1": 0.98565,
+       "287035@1": 0.98779,
+       "279833@1": 0.98766,
+       "22149@1": 0.9864,
+       "18397@1": 0.98754,
+       "13085@1": 0.99056,
+       "18723@1": 0.9791,
+       "10769@1": 0.98955,
+       "279850@1": 0.99106,
+       "270126@1": 0.98565,
+       "17707@1": 0.9898,
+       "15856@1": 0.98074,
+       "286614@1": 0.9898,
+       "281636@1": 0.98527
+      },
+      "verify": {
+       "1443@1": {
+        "ratio": 0.99709,
+        "se": 0.00223,
+        "halves": [
+         0.99449,
+         0.9997
+        ]
+       },
+       "14558@1": {
+        "ratio": 0.9903,
+        "se": 0.00234,
+        "halves": [
+         0.99073,
+         0.98987
+        ]
+       },
+       "13141@1": {
+        "ratio": 0.99246,
+        "se": 0.00212,
+        "halves": [
+         0.99284,
+         0.99207
+        ]
+       },
+       "19096@1": {
+        "ratio": 0.98769,
+        "se": 0.00239,
+        "halves": [
+         0.98733,
+         0.98806
+        ]
+       },
+       "19098@1": {
+        "ratio": 0.98769,
+        "se": 0.00239,
+        "halves": [
+         0.98733,
+         0.98806
+        ]
+       },
+       "287035@1": {
+        "ratio": 0.98835,
+        "se": 0.00239,
+        "halves": [
+         0.98733,
+         0.98937
+        ]
+       },
+       "279833@1": {
+        "ratio": 0.98712,
+        "se": 0.00242,
+        "halves": [
+         0.98853,
+         0.9857
+        ]
+       },
+       "18397@1": {
+        "ratio": 0.98539,
+        "se": 0.0024,
+        "halves": [
+         0.98748,
+         0.9833
+        ]
+       },
+       "13085@1": {
+        "ratio": 0.98471,
+        "se": 0.00245,
+        "halves": [
+         0.98252,
+         0.98691
+        ]
+       },
+       "10769@1": {
+        "ratio": 0.98622,
+        "se": 0.00231,
+        "halves": [
+         0.98598,
+         0.98646
+        ]
+       },
+       "279850@1": {
+        "ratio": 0.98173,
+        "se": 0.0027,
+        "halves": [
+         0.98142,
+         0.98204
+        ]
+       },
+       "17707@1": {
+        "ratio": 0.98363,
+        "se": 0.00232,
+        "halves": [
+         0.98437,
+         0.98289
+        ]
+       },
+       "286614@1": {
+        "ratio": 0.98251,
+        "se": 0.00264,
+        "halves": [
+         0.97856,
+         0.98646
+        ]
+       }
+      },
+      "capacity_shown": 0.75982,
+      "winner": 1443,
+      "winner_name": "Jeweled Amulet of Cainwyn",
+      "winner_vs_shown": {
+       "ratio": 0.99709,
+       "se": 0.00223,
+       "halves": [
+        0.99449,
+        0.9997
+       ]
+      },
+      "runner_up": 13141,
+      "runner_up_name": "Tooth of Gnarr",
+      "runner_up_less": 0.00464,
+      "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+      "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Wavefront Necklace out of the neck; Jeweled Amulet of Cainwyn the best legal candidate (capacity x0.9971 against the removed necklace on 1,000 seeds), ahead of Tooth of Gnarr by 0.46%",
+      "date": "2026-12-01"
+     }
     },
     "bis": {
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-bis.gear.json",

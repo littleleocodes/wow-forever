@@ -4,11 +4,11 @@
 
 **✅ Recommended** for raid (the best hunter spec here, or within 3% of it).
 
-**[Marksmanship — Lone Wolf](../research/raid/builds/mm-lone-wolf-raid.md)** (5/41/5) — [open the talent tree](https://talentsforever.com/hunter/60/5-0053352511523051-5-12)
+**[Marksmanship — Lone Wolf (5/41/5, simulator winner adopted 2026-09-26)](../research/raid/builds/mm-lone-wolf-raid.md)** (5/41/5) — [open the talent tree](https://talentsforever.com/hunter/60/5-0053352511523051-5-12)
 
 **Other setups of this spec.** This build is the Lone Wolf setup. The spec's best build for each other setup, in a full raid:
 
-- With a pet: [Marksmanship — Raid](../research/raid/builds/marksmanship-ml-raid.md) (7/39/5, 957 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/502-0053252501523051-5-12)
+- With a pet: [Marksmanship — Raid](../research/raid/builds/marksmanship-ml-raid.md) (7/39/5, 1043 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/502-0053252501523051-5-12)
 
 ## How to play
 
@@ -50,7 +50,7 @@ Lone Wolf Marksmanship raids with no pet out: keep **Hunter's Mark** and **Serpe
 
 **Caveats**
 
-- Full raid: every raid buff and debuff, phase-1 gear, 3-minute fights. The list has no mana guard: on the simulator's training dummy (your own buffs only), the raid's mana buffs alone (Mana Spring Totem, Mana Tide Totem, Greater Blessing of Wisdom, Judgement of Wisdom) add 32% to this build's damage. **Efficiency** makes your shots and stings 9% cheaper.
+- Full raid: every raid buff and debuff, the True Pre-BiS list's gear, 3-minute fights. The list has no mana guard: on the simulator's training dummy (your own buffs only), the raid's mana buffs alone (Mana Spring Totem, Mana Tide Totem, Greater Blessing of Wisdom, Judgement of Wisdom) add 32% to this build's damage. **Efficiency** makes your shots and stings 9% cheaper.
 - Moving: **Auto Shot**, **Aimed Shot** and **Sniper Shot** need you to stand still; **Arcane Shot** and **Serpent Sting** are instant. Do not start a 4-second **Sniper Shot** when you must move soon; move right after an **Auto Shot** goes off, as the simulator's walk to its spot does ("Windup close", "Just shot").
 - Track the boss's creature type: **Improved Tracking** adds 5% only against the tracked type, and a Mechanical boss has none to track. The simulator's boss is an Elemental, so its numbers carry the full 5%.
 - **Rapid Killing**'s other half (a kill makes your next Shot within 20 seconds hit 20% harder) never happens on a boss; on trash, let the next pull's first **Aimed Shot** spend it.
@@ -60,7 +60,7 @@ Lone Wolf Marksmanship raids with no pet out: keep **Hunter's Mark** and **Serpe
 
 - Two or three targets close together: **Multi-Shot** in place of **Aimed Shot** (it hits 3 targets). For a pack, **Volley**: a 6-second channel with no cooldown.
 - In the last seconds, skip the **Serpent Sting** recast and do not start a **Sniper Shot** that will not land before the boss dies.
-- With a pet instead: the page's With a pet setup (7/39/5: Focused Fire in place of **Lone Wolf** and a point of **Efficiency**) plays these shots with a cat out, 981 DPS in a full raid against this build's 996. Its entry runs the official turret file with our search's edits of 2026-11-20; with no **Summon Hawk** talent, the only one that acts for it is a Major Mana Potion line at the end (two potions a fight, not one), and on the official file it does 973.5.
+- With a pet instead: the page's With a pet setup (7/39/5: Focused Fire in place of **Lone Wolf** and a point of **Efficiency**) plays these shots with a cat out, 1043 DPS against this build's 1093 in a full raid. Its entry runs the official turret file with our search's edits of 2026-11-20; with no **Summon Hawk** talent, the only one that acts for it is a Major Mana Potion line at the end (two potions a fight, not one).
 - Short on mana: let **Sniper Shot** go first. In this build's full-raid numbers it does about 1,670 damage for 365 mana, **Aimed Shot** 1,540 for 310, **Arcane Shot** 1,060 for 190, **Serpent Sting** 2,050 for 230.
 
 ## Talents
@@ -68,7 +68,7 @@ Lone Wolf Marksmanship raids with no pet out: keep **Hunter's Mark** and **Serpe
 | Tree | Points | Talents (ranks) |
 |---|---|---|
 | Beast Mastery | 5 | Deadly Aspects 5 |
-| Marksmanship | 41 | Lethal Attacks 5, Careful Aim 5, Improved Stings 3, Efficiency 3, Lone Wolf 1, Rapid Killing 2 (needed for Rapid Recuperation), Trueshot Aura 1, Mortal Shots 5, Barrage 3, Rapid Recuperation 2, Ranged Weapon Specialization 5, Sniper Shot 1, Improved Arcane Shot 5 |
+| Marksmanship | 41 | Lethal Attacks 5, Careful Aim 5, Improved Stings 3, Efficiency 3, Lone Wolf 1, Rapid Killing 2, Trueshot Aura 1, Mortal Shots 5, Barrage 3, Rapid Recuperation 2, Ranged Weapon Specialization 5, Sniper Shot 1, Improved Arcane Shot 5 |
 | Survival | 5 | Improved Tracking 5 |
 
 ## The numbers
@@ -77,52 +77,249 @@ Lone Wolf Marksmanship raids with no pet out: keep **Hunter's Mark** and **Serpe
 
 | Setting | DPS |
 |---|---|
-| Full raid, 3-minute fight (every raid buff and debuff: what this page ranks on) | 994 |
+| Full raid, 3-minute fight (every raid buff and debuff: what this page ranks on) | 1093 |
 
-**By gear tier** (this build in the best set each tier allows, full raid, 5,000 fights; [every spec](../../_reference/dps-rankings.md)):
+**Gear: the three lists** (each list's own set for this build, chosen in a full raid in the community simulator; each item opens its Wowhead page):
 
-| Gear | Full raid DPS | In |
-|---|---|---|
-| Quests and dungeons | 896 | its own set |
-| Pre-BiS | 944 | its own set |
-| Raid BiS | 1001 | its own set |
+**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 960; True Pre-BiS 1093 (+13.9% over Easy Pre-BiS); True BiS 1103 (+14.9% over Easy Pre-BiS).
 
-*Each tier's number is this build in its own tier set, in a lower tier's set, or in the standard set when every item of it is allowed in the tier, whichever is best. The tier sets were chosen for the builds and rotations of before 2026-11-20 and are being made again for this build.*
+#### Easy Pre-BiS
 
-**The gear** (each tier's own set; average item level: Quests and dungeons 61.1; Pre-BiS 62.5; Raid BiS 63.8; each item opens its Wowhead page, with where it drops and its enchant):
+*dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 61.5.
 
-| Slot | Quests and dungeons | Pre-BiS | Raid BiS |
+This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
+
+**Alliance**
+
+| Slot | Item | From | Enchant |
 |---|---|---|---|
-| Head | [Backwood Helm](https://www.wowhead.com/forever/item=18421) · *quest: The Treasure of the Shen'dralar*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11647) | [Black Dragonscale Helm](https://www.wowhead.com/forever/item=252605) · *Leatherworking*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11647) | [Black Dragonscale Helm](https://www.wowhead.com/forever/item=252605) · *Leatherworking*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11647) |
-| Neck | [Star of Mystaria](https://www.wowhead.com/forever/item=12103) · *Balnazzar, Stratholme* | [Mark of Fordring](https://www.wowhead.com/forever/item=15411) · *quest: In Dreams* | [Onyxia Tooth Pendant](https://www.wowhead.com/forever/item=18404) · *quest: Celebrating Good Times (Alliance) or quest: For All To See (Horde)* |
-| Shoulders | [Soulstealer Mantle](https://www.wowhead.com/forever/item=13374) · *Ramstein the Gorger, Stratholme* | [Theramore Pauldrons](https://www.wowhead.com/forever/item=271955) · *Theramore Expeditionary Force reputation* | [Theramore Pauldrons](https://www.wowhead.com/forever/item=271955) · *Theramore Expeditionary Force reputation* |
-| Back | [Heliotrope Cloak](https://www.wowhead.com/forever/item=18496) · *Guard Mol'dar, Dire Maul*<br>+ [Enchant Cloak - Lesser Agility](https://www.wowhead.com/forever/spell=13364) | [Howler's Furs](https://www.wowhead.com/forever/item=272414) · *sold by Pix Xizzix*<br>+ [Enchant Cloak - Lesser Agility](https://www.wowhead.com/forever/spell=13364) | [Heliotrope Cloak](https://www.wowhead.com/forever/item=18496) · *Guard Mol'dar, Dire Maul*<br>+ [Enchant Cloak - Lesser Agility](https://www.wowhead.com/forever/spell=13364) |
-| Chest | [Ogre Forged Hauberk](https://www.wowhead.com/forever/item=18530) · *Tribute, Dire Maul*<br>+ [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) | [Dawn Armor](https://www.wowhead.com/forever/item=252483) · *Leatherworking*<br>+ [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) | [Dawn Armor](https://www.wowhead.com/forever/item=252483) · *Leatherworking*<br>+ [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
-| Wrist | [Slashclaw Bracers](https://www.wowhead.com/forever/item=13211) · *Halycon, Blackrock Spire*<br>+ [Enchant Bracer - Superior Strength](https://www.wowhead.com/forever/spell=19984) | [Slashclaw Bracers](https://www.wowhead.com/forever/item=13211) · *Halycon, Blackrock Spire*<br>+ [Enchant Bracer - Superior Strength](https://www.wowhead.com/forever/spell=19984) | [Magister's Bindings](https://www.wowhead.com/forever/item=16683) · *Blackrock Spire*<br>+ [Enchant Bracer - Superior Strength](https://www.wowhead.com/forever/spell=19984) |
-| Hands | [Gordok's Gloves](https://www.wowhead.com/forever/item=18368) · *quest: Unfinished Gordok Business*<br>+ [Enchant Gloves - Agility](https://www.wowhead.com/forever/item=273520) | [Gauntlets of Accuracy](https://www.wowhead.com/forever/item=18349) · *Illyanna Ravenoak, Dire Maul*<br>+ [Enchant Gloves - Agility](https://www.wowhead.com/forever/item=273520) | [Gauntlets of Accuracy](https://www.wowhead.com/forever/item=18349) · *Illyanna Ravenoak, Dire Maul*<br>+ [Enchant Gloves - Agility](https://www.wowhead.com/forever/item=273520) |
-| Waist | [Highlander's Mail Girdle](https://www.wowhead.com/forever/item=20044) · *The League of Arathor reputation* | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) · *Urok Doomhowl, Blackrock Spire* | [Highlander's Mail Girdle](https://www.wowhead.com/forever/item=20044) · *The League of Arathor reputation* |
-| Legs | [Beaststalker's Pants](https://www.wowhead.com/forever/item=16678) · *Baron Rivendare, Stratholme*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11647) | [Plaguehound Leggings](https://www.wowhead.com/forever/item=18736) · *Stratholme*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11647) | [Beaststalker's Pants](https://www.wowhead.com/forever/item=16678) · *Baron Rivendare, Stratholme*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11647) |
-| Feet | [Beaststalker's Boots](https://www.wowhead.com/forever/item=16675) · *Nerub'enkan, Stratholme*<br>+ [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967) · *Kirtonos the Herald, Scholomance*<br>+ [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) | [Beaststalker's Boots](https://www.wowhead.com/forever/item=16675) · *Nerub'enkan, Stratholme*<br>+ [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
-| Finger | [Ring of Demonic Guile](https://www.wowhead.com/forever/item=18314) · *Alzzin the Wildshaper, Dire Maul* | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) · *sold by Pix Xizzix* | [Channeler's Ring](https://www.wowhead.com/forever/item=272406) · *sold by Pix Xizzix* |
-| Finger | [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500) · *Tribute, Dire Maul* | [Warden's Signet of Ferocity](https://www.wowhead.com/forever/item=275981) · *The Watchers reputation* | [Band of Sulfuras](https://www.wowhead.com/forever/item=19138) · *Ragnaros, Molten Core* |
-| Trinket | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) · *quest: General Drakkisath's Demise (Alliance) or quest: For The Horde! (Horde)* | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) · *quest: General Drakkisath's Demise (Alliance) or quest: For The Horde! (Horde)* | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) · *quest: General Drakkisath's Demise (Alliance) or quest: For The Horde! (Horde)* |
-| Trinket | [Counterattack Lodestone](https://www.wowhead.com/forever/item=18537) · *Tribute, Dire Maul* | [Counterattack Lodestone](https://www.wowhead.com/forever/item=18537) · *Tribute, Dire Maul* | [Counterattack Lodestone](https://www.wowhead.com/forever/item=18537) · *Tribute, Dire Maul* |
-| Main hand | [Beastslayer's Trident](https://www.wowhead.com/forever/item=279910) · *quest: Mapping the Way Forward*<br>+ [Enchant Weapon - Crusader](https://www.wowhead.com/forever/spell=20007) | [Legionite Glaive](https://www.wowhead.com/forever/item=250619) · *Blacksmithing*<br>+ [Enchant Weapon - Crusader](https://www.wowhead.com/forever/spell=20007) | [Legionite Glaive](https://www.wowhead.com/forever/item=250619) · *Blacksmithing*<br>+ [Enchant Weapon - Crusader](https://www.wowhead.com/forever/spell=20007) |
-| Ranged/relic | [Satyr's Bow](https://www.wowhead.com/forever/item=18323) · *Zevrim Thornhoof, Dire Maul*<br>+ [Biznicks 247x128 Accurascope](https://www.wowhead.com/forever/item=18283) | [Ancient Bone Bow](https://www.wowhead.com/forever/item=18680) · *Instructor Malicia, Scholomance*<br>+ [Biznicks 247x128 Accurascope](https://www.wowhead.com/forever/item=18283) | [Rhok'delar, Longbow of the Ancient Keepers](https://www.wowhead.com/forever/item=18713)<br>+ [Biznicks 247x128 Accurascope](https://www.wowhead.com/forever/item=18283) |
+| Head | [Backwood Helm](https://www.wowhead.com/forever/item=18421) | quest: The Treasure of the Shen'dralar | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Neck | [Mark of Fordring](https://www.wowhead.com/forever/item=15411) | quest: In Dreams | - |
+| Shoulders | [Bone Golem Shoulders](https://www.wowhead.com/forever/item=18686) | Rattlegore, Scholomance, about 11% a run | - |
+| Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
+| Chest | [Ogre Forged Hauberk](https://www.wowhead.com/forever/item=18530) | the Gordok Tribute chest, Dire Maul North (a tribute run), about 20% | [Enchant Chest - Lesser Intellect](https://www.wowhead.com/forever/item=6346) |
+| Wrist | [Slashclaw Bracers](https://www.wowhead.com/forever/item=13211) | Halycon, Blackrock Spire, about 24% a run | [Enchant Bracer - Superior Intellect](https://www.wowhead.com/forever/item=249538) |
+| Hands | [Gauntlets of Accuracy](https://www.wowhead.com/forever/item=18349) | Illyanna Ravenoak, Dire Maul, about 23% a run | - |
+| Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
+| Legs | [Beaststalker's Pants](https://www.wowhead.com/forever/item=16678) | Baron Rivendare, Stratholme, about 9.8% a run | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Feet | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967) | Kirtonos the Herald, Scholomance, about 18% a run | [Enchant Boots - Lesser Agility](https://www.wowhead.com/forever/spell=13637) |
+| Finger | [Eagle's Head Signet](https://www.wowhead.com/forever/item=260217) | quest: Blackmaw Reclamation, Blackmaw Hold | - |
+| Finger | [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500) | the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | - |
+| Trinket | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) | quest: General Drakkisath's Demise | - |
+| Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |
+| Main hand | [Beastslayer's Trident](https://www.wowhead.com/forever/item=279910) | quest: Mapping the Way Forward | [Enchant 2H Weapon - Agility](https://www.wowhead.com/forever/spell=27836) (needs Essence of Air x4; Timbermaw Hold, Friendly) |
+| Ranged/relic | [Satyr's Bow](https://www.wowhead.com/forever/item=18323) | Zevrim Thornhoof, Dire Maul, about 18% a run | - |
 
-*Molten Core is not in Forever: no raid is open yet, and the raids of 2026-12-09 are The Barrow Deeps, Hyjal Summit and Onyxia's Lair. These sets still count raid gear (Raid BiS: Band of Sulfuras, Rhok'delar, Longbow of the Ancient Keepers (Molten Core); Raid BiS: Onyxia Tooth Pendant (Onyxia's Lair)). The gear lists are being made again.*
+*Hit: ranged 7.6% (cap 8%).*
 
-**Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Quests and dungeons: [full raid](https://wowsims.com/forever/hunter/dps/#eJzEVl9oHNUX3nNndubuSX7bzU1+7fY2rbcrrWFJQjJxtQ3abApqEJRqlIqKdJqd3Rk6Ozfs3G2aJ2spKKGaYJ8aCxXqn1L0pU+lDyJFsIqgIuiDiiUWseKDVPvQPIjMbLLZrIr4UDwPmXu/c873nXNyuCxuppCBLAjogwPgwjQcBXgd4BwA64xdJHLtAn6rk9KMxmfRpDfnIXutAzX64XOo0fdcNOn7C5D93ECTLi1A9vs0GvS1SvbbdOSZh+x3adTpJ6cBTfrWsTjXpGePreBz84A6/WABUKMvV1Gn1xeiwB/murI/pzGBJj05D9mvu3M7M1e8vmtnYA7IcW8RUmftd+xvxs+8CefBPOG9fRpe8a7CcW8vjeuGIlwiPYWBoaHCyEjBKgwPF6yRocLwQOEK0T8jdIm82IH/xxQ3Mdmn05syR9FAfcCywiZs0BtNeChEgT3noQs3LBudiPvqvi9qdlBxViKGd4e4J4pZNrpww5OhIyYDb9qpiUlXKk7R6NPo5aP7cvwC2UQ11rFImhg3UEcyMMw28h7M5NPUYGQ00UAL4WiCbeVbMJNLY+cFSKFGf5OMZJLNyhnnWfxfrgNTVgRR+qvHVw/sIf4A3sdGcZD1t5ZWr1ZlICbsmUMt6Hhtyg6cuGCkSySJ2sTEeL7xYc/yp/8tCetrpGLcvk6/uvXounNqpcxPJSvyPWixob9hz+Y2/rVCC9kYv7+NoSWujaGFe62E7fwO7F42MpiOQsa9qlNa0zDoubPAtvHelpBH6r7yBuKQJGr0ix72PHvmCdcRvmOHSpTsql1xRLQCoTMlg5KQZTFlh8oLKv0ilMJTYsb2VCjqgfJ8EcjAiUKU64jQlSoU9kF52BFeKGqOXZod5P+4XEyysUll19QqT9mruGpUVBwllBTVWRFOSyVmPOXKuhK+DL2gIuxAjNeVjLkGeT9uy/dSwsyPDR1JRueNfZ90pVRx+hKk0Nxv+4eEF2S1/GnSvLHrwE5CfFlT6xe+lIdinYrtBcI57NRmo46mlCcDobyqMygmlZwWM67nO1Fas5q7QjHjBaX6dDSEKV+GjpA1UasHQTxDOyg1iKLmHHvKjecmDjplWXPEjO3HsjIY5I/h7ty9WGAjiDfo6n8cd/A7sWvZSGPn/oZKLIHpZaMDUw/XQxXznYdubJ9BBtgOxieVHZQiibKsrat7kJu5JGqX9ITF29eJxc+FqtUda0v7HrEUmpgs234YOduXeF1m+xK0OHv/tOStvD2tfbD4jRm2rJ7WF62BWgXrwfWTYffwu+P3SWfJy4TQJI9aRJHfRo1VpPsCyVDCkj+Z0S15I/pYW1vGySICjTU8McGP5Ar8QkovaInY+opz0ImIlC6+CpnlE5D7naQiR+Joubh58VRkH41tL8f25Zh1lWR1MZa/SBL/iani6um22s53b5vO7vjv428Ux1eA4gF4CeAUxJfE1bG8Ri9u2tu79lNhCHZBESZgHzwFLkzDEThC/hgAMnLIqA==); Pre-BiS: [full raid](https://wowsims.com/forever/hunter/dps/#eJzEVlFoHFUU3ftmdubtTdxMX2K7fU3r60prWJKQTFxtgzabghoEpRqlon50mp3dHTo7L+y8bZovKxSU0lqtPzYWK9RiKRakKpSCP/WnimCloIKKpfbDSj+kKtgIIjObbDarIn4U70fmvXPvPefem8tjcTUFCzIgoA92QAWmYS/AmwAnAVhn7CKRaxPwm52UWhqfRZN++EFX5moHavS9PajTS59aaNI3LlqZzw006Ufvd2W+T6NBXy9nvk2jSU8fgsx3adTpV6cBTfruYYiSDXqo2oBfu2ihTg9et1CjB6uo02svR3G/n+jKXE9jAk362yuQ+bo7u9G64PVdPQb7gezz5iB13HnH+Wb82Ak4BeYB7+2j8JJ3GfZ5W2lcNxTgHOnJDwwN5UdG8nZ+eDhvjwzlhwfyF4h+kdAr5IUOvB1T3MRkn05/lVmKBuoDth02YYPeaMJDIQrsOQUrsGve6ETcVvd9UXOCsrsQMbw5xC1RzLyxArueDF0xGXjTbk1MVqTiFI0+jZ7fuy3Lz5BVVGMdc6SJcQN1JAPDbCXvQSuXpgYjo4kGmg9HE2wtX4NWNo2dZyCFGv1FMmIlm5UzzjN4W7YDU3YEUfqzxxcP7CH+AN7HRnGQ9beWVq9WZSAmnJldLeh4bcoJ3LhgpFdIErWJifFc48Oe5U//VxLW10jFuH2dfnnz0WXn1EKZn0lW4FvQZkP/wJ7Jrvx7hRayMX5/G0NLXBtDC/dSCev5Hdg9b1iYjkLGvapbXNIw6MnjwNbx3paQR+q+8gbikCRq9FIPe44980TFFb7rhEoUnapTdkW0AqE7JYOikCUx5YTKC8r9IpTCU2LG8VQo6oHyfBHIwI1CVMUVYUWqUDg75W5XeKGouU5xdpD/63IxycYmlVNTizwlr1xRo6LsKqGkqM6KcFoqMeOpiqwr4cvQC8rCCcR4XcmYa5D347pcLyXM/MTQkVg6b+z7ZEVKFadfgRSa2x1/l/CCjJY7Spo3dg3YqxBfltT6hS/lrlin7HiBcHe7tdmooynlyUAor+oOikklp8VMxfPdKK1ZzV2hmPGCYn06GsKUL0NXyJqo1YMgnqETFBtEUXOuM1WJ5yZ2uiVZc8WM48eyMhjkj+Hm7L2YZyOIN+jifxw38DtxxbyRxs7tDZVYAtPzRgemHq6HKuY7Bd3YPgML2AbGJ5UTFCOJkqwtq3uQm9kkauf0hM3b14nFz4Wq1V17TfsesRSamCw5fhg525d4WWb7ErQ4e/+y5K28Pa19sPiNGbbtntYXrYHaefvB5ZNh9/C74/dJZ8nzhNAkj1pEkVtHjUWk+wyxKGHJH83olrwRfey1LeNkEYHGGp6Y4AdyAX4ixee1RGx9hf3QiYiUzh0Ga/4AZP8gqciR2FsqrJ47EtnHY+tLsX0xZl8mGV2M5c6SxP9iqrB4uqW28fQt09kc/338rcL4AlDYAS8CHIH4krg8ltPo2VVbe5d+KgzBJijABGyDp6AC07AH9pA/BwA1CcqU); Raid BiS: [full raid](https://wowsims.com/forever/hunter/dps/#eJzEVlFoHFUU3ft2dubtTdxMX2I7fU3r60prWJKQTFxtgzabghoEpRqlon50mp3dHTo7L+y8bVoQrKWglGpLRaGhUKFWS7U/RaEUBKk/VQpWCvqhYqn9sOKHRP0wisjMJpvNqogfxfuRee/ce8+59+byWFxNwQQLBPTBDqjANOwDeAPgNADrjF0kcm0C/nsnpWaSP4cG/eD9LutGB2r0xmFAjV69bKJBPzwC1mc6GvSj97qsbzNo0Hf2g/V1dDh7GKxvMqjRy8cBDfrWfojSDXpy/wL++hUTNXrxNcAkfbmKGr15JAr87VSX9UMGE2jQY0fB+rI7u9G85PXdOAEHgRzwZiF90nnX+Wr8xCk4A8Yh7+3j8Ip3DQ54W2lcOhTgAunJDwwN5UdG8nZ+eDhvjwzlhwfyl4h2hdDr5MUOvB3T3MBUn0Z/kVmKOmoDth02YZ3ONeGhEAX2nIEV2DWvdyJuq/u+qDlB2V2IGN4c4pYoZl5fgV1Phq6YDLxptyYmK1Jxinpfkl7cty3Lz5FVNMk6ZkkT4zpqSAaG2Ureg2YuQ3VGRhMNNB+OJthavgbNbAY7z0Eak/RnyYiZalbOOLfwtmwHpu0IovQnjy8e2EP8AbyPjeIg628trV6tykBMODO7WtDx2pQTuHHBSK+TFCYnJsZzjQ97lj/9X0lYXyMV4/Y1+sWvjy47pxfK/FSyAt+CNhv6B3Yru/LvFVrIxvj9bQwtcW0MLdxLJaznd2D3vG5iJgoZ96pucUlDp6dPAlvHe1tCHqn7yhuIQ1KYpFd72PPsmScqrvBdJ1Si6FSdsiuiFQjdKRkUhSyJKSdUXlDuF6EUnhIzjqdCUQ+U54tABm4UoiquCCtShcLZKXe7wgtFzXWKewf5vy4Xk2xsUjk1tchT8soVNSrKrhJKiupeEU5LJWY8VZF1JXwZekFZOIEYrysZcw3yflyX66WEGZ/oGhJT4419n6xIqeL065BGY7vj7xJeYCVzx0nzxm4CexXiy5Jav/Cl3BXrlB0vEO5ut7Y36mhKeTIQyqu6g2JSyWkxU/F8N0prVnNXKGa8oFifjoYw5cvQFbImavUgiGfoBMUGUdSc60xV4rmJnW5J1lwx4/ixrAwG+WO4OXsv5tkI4hxd/I/jBn4nrpjXM9i5vaESS2BmXu/A9MP1UMV8Z6Ab22dgAtvA+KRygmIkUZK1ZXUPciObwuQFLWHz9nVi8XOhanXXXtO+RyyNBqZKjh9GzvYlXpbZvgQtzt6/LHkrb09rHyx+Y4Ztu6f1RWugdt5+cPlk2D387vh90ljqIiE0xaMWUeTWUX0R6T5HTEpY6nsjuqXmoo+9tmWcLCJIsoYnJviOXIIfSfGFZCK2vsJB6ERESmePgjl/CLJ/kHTkSOwrFVbPHovs47H1pdg+H7OvEUsTY7nzJPG/mCosnm6pbTx7y3Q2x38ff7MwvgAUdsBLAMcgviSujeWS9Pyqrb1LvxaGYBMUYAK2wVNQgWnYA3vInwMAM+vKRw==).
+**Horde**
 
-**Points that do nothing for this spec:** **Rapid Killing** (2) is needed for **Rapid Recuperation**.
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Backwood Helm](https://www.wowhead.com/forever/item=18421) | quest: The Treasure of the Shen'dralar | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Neck | [Mark of Fordring](https://www.wowhead.com/forever/item=15411) | quest: In Dreams | - |
+| Shoulders | [Bone Golem Shoulders](https://www.wowhead.com/forever/item=18686) | Rattlegore, Scholomance, about 11% a run | - |
+| Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
+| Chest | [Ogre Forged Hauberk](https://www.wowhead.com/forever/item=18530) | the Gordok Tribute chest, Dire Maul North (a tribute run), about 20% | [Enchant Chest - Lesser Intellect](https://www.wowhead.com/forever/item=6346) |
+| Wrist | [Slashclaw Bracers](https://www.wowhead.com/forever/item=13211) | Halycon, Blackrock Spire, about 24% a run | [Enchant Bracer - Superior Intellect](https://www.wowhead.com/forever/item=249538) |
+| Hands | [Gauntlets of Accuracy](https://www.wowhead.com/forever/item=18349) | Illyanna Ravenoak, Dire Maul, about 23% a run | - |
+| Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
+| Legs | [Beaststalker's Pants](https://www.wowhead.com/forever/item=16678) | Baron Rivendare, Stratholme, about 9.8% a run | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Feet | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967) | Kirtonos the Herald, Scholomance, about 18% a run | [Enchant Boots - Lesser Agility](https://www.wowhead.com/forever/spell=13637) |
+| Finger | [Eagle's Head Signet](https://www.wowhead.com/forever/item=260217) | quest: Blackmaw Reclamation, Blackmaw Hold | - |
+| Finger | [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500) | the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | - |
+| Trinket | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) | quest: For The Horde! | - |
+| Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |
+| Main hand | [Flameslash Crescent](https://www.wowhead.com/forever/item=280056) | Impaan the Imprisoner, Blackmaw Hold, about 31% a run | [Enchant 2H Weapon - Agility](https://www.wowhead.com/forever/spell=27836) (needs Essence of Air x4; Timbermaw Hold, Friendly) |
+| Ranged/relic | [Satyr's Bow](https://www.wowhead.com/forever/item=18323) | Zevrim Thornhoof, Dire Maul, about 18% a run | - |
+
+*Hit: ranged 7.5% (cap 8%).*
+
+#### True Pre-BiS
+
+*everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 62.8.
+
+This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
+
+**Alliance**
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Black Dragonscale Helm](https://www.wowhead.com/forever/item=252605) | crafted, Leatherworking | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Neck | [Pendant of Celerity](https://www.wowhead.com/forever/item=22340) | Tier 0.5 chain, Lord Valthalak, Blackrock Spire | [Enchant Necklace - Agility](https://www.wowhead.com/forever/item=249504) (needs Sulfuric Acid x4, Magenta Dye x4) |
+| Shoulders | [Theramore Pauldrons](https://www.wowhead.com/forever/item=271955) **PvP** | battleground (Theramore Expeditionary Force, Exalted), Theramore Expeditionary Force reputation | - |
+| Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
+| Chest | [Dawn Armor](https://www.wowhead.com/forever/item=252483) | crafted, Leatherworking | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
+| Wrist | [Beastmaster's Bindings](https://www.wowhead.com/forever/item=226885) | Tier 0.5 chain, sold by Deliana | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
+| Hands | [Theramore Gloves](https://www.wowhead.com/forever/item=271948) **PvP** | battleground (Theramore Expeditionary Force, Exalted), Theramore Expeditionary Force reputation | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
+| Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
+| Legs | [Sentinel's Chain Leggings](https://www.wowhead.com/forever/item=22748) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Feet | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967) | Kirtonos the Herald, Scholomance, about 18% a run | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
+| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Stormpike Guard, Exalted), sold by Gaelden Hammersmith | - |
+| Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) | quest: General Drakkisath's Demise | - |
+| Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |
+| Main hand | [Legionite Glaive](https://www.wowhead.com/forever/item=250619) *(you need Blacksmithing; otherwise [Beastslayer's Trident](https://www.wowhead.com/forever/item=279910), about 0.6% less)* | crafted, Blacksmithing | [Enchant 2H Weapon - Agility](https://www.wowhead.com/forever/spell=27836) (needs Essence of Air x4; Timbermaw Hold, Friendly) |
+| Ranged/relic | [Eaglehorn Long Bow](https://www.wowhead.com/forever/item=13023) | The Razza, Feralas, about 3.3% a kill | [Sniper Scope](https://www.wowhead.com/forever/item=10548) (needs Mithril Tube, Star Ruby, Truesilver Bar x2) |
+
+*Hit: ranged 8% (cap 8%).*
+*Currency: 75 Tarnished Undermine Reals.*
+
+**Horde**
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Black Dragonscale Helm](https://www.wowhead.com/forever/item=252605) | crafted, Leatherworking | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Neck | [Pendant of Celerity](https://www.wowhead.com/forever/item=22340) | Tier 0.5 chain, Lord Valthalak, Blackrock Spire | [Enchant Necklace - Agility](https://www.wowhead.com/forever/item=249504) (needs Sulfuric Acid x4, Magenta Dye x4) |
+| Shoulders | [Darkspear Pauldrons](https://www.wowhead.com/forever/item=272105) **PvP** | battleground (Darkspear Raiders, Exalted), Darkspear Raiders reputation | - |
+| Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
+| Chest | [Dawn Armor](https://www.wowhead.com/forever/item=252483) | crafted, Leatherworking | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
+| Wrist | [Beastmaster's Bindings](https://www.wowhead.com/forever/item=226885) | Tier 0.5 chain, sold by Mokvar | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
+| Hands | [Raider Gloves](https://www.wowhead.com/forever/item=272099) **PvP** | battleground (Darkspear Raiders, Exalted), Darkspear Raiders reputation | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
+| Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
+| Legs | [Outrider's Chain Leggings](https://www.wowhead.com/forever/item=22673) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Feet | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967) | Kirtonos the Herald, Scholomance, about 18% a run | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
+| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Stormpike Guard, Exalted), sold by Grunnda Wolfheart | - |
+| Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) | quest: For The Horde! | - |
+| Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |
+| Main hand | [Legionite Glaive](https://www.wowhead.com/forever/item=250619) *(you need Blacksmithing; otherwise [Beastslayer's Trident](https://www.wowhead.com/forever/item=279910), about 0.6% less)* | crafted, Blacksmithing | [Enchant 2H Weapon - Agility](https://www.wowhead.com/forever/spell=27836) (needs Essence of Air x4; Timbermaw Hold, Friendly) |
+| Ranged/relic | [Eaglehorn Long Bow](https://www.wowhead.com/forever/item=13023) | The Razza, Feralas, about 3.3% a kill | [Sniper Scope](https://www.wowhead.com/forever/item=10548) (needs Mithril Tube, Star Ruby, Truesilver Bar x2) |
+
+*Hit: ranged 8% (cap 8%).*
+*Currency: 75 Tarnished Undermine Reals.*
+
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.2% DPS on the same fights): Ranged/relic: [Premier High Warlord's Recurve](https://www.wowhead.com/forever/item=272594) (Horde; Alliance: [Premier Grand Marshal's Bullseye](https://www.wowhead.com/forever/item=272841)) in place of [Eaglehorn Long Bow](https://www.wowhead.com/forever/item=13023).
+
+**True Pre-BiS without PvP rewards** (the set most players can wear now):
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Black Dragonscale Helm](https://www.wowhead.com/forever/item=252605) | crafted, Leatherworking | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Neck | [Mark of Fordring](https://www.wowhead.com/forever/item=15411) | quest: In Dreams | [Enchant Necklace - Agility](https://www.wowhead.com/forever/item=249504) (needs Sulfuric Acid x4, Magenta Dye x4) |
+| Shoulders | [Bone Golem Shoulders](https://www.wowhead.com/forever/item=18686) | Rattlegore, Scholomance, about 11% a run | - |
+| Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
+| Chest | [Dawn Armor](https://www.wowhead.com/forever/item=252483) | crafted, Leatherworking | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
+| Wrist | [Marksman Bands](https://www.wowhead.com/forever/item=18296) | Wildspawn Betrayer, Dire Maul, about 2.8% a run | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
+| Hands | [Devilsaur Gauntlets](https://www.wowhead.com/forever/item=15063) | crafted, Leatherworking | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
+| Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
+| Legs | [Devilsaur Leggings](https://www.wowhead.com/forever/item=15062) | crafted, Leatherworking | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Feet | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967) | Kirtonos the Herald, Scholomance, about 18% a run | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
+| Finger | [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500) | the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | - |
+| Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) | quest: General Drakkisath's Demise (Alliance) or quest: For The Horde! (Horde) | - |
+| Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |
+| Main hand | [Tooth of the Matriarch](https://www.wowhead.com/forever/item=280021) | Direhorn Matriarch, The Shaper's Terrace, about 34% a run | [Enchant Weapon - Agility](https://www.wowhead.com/forever/item=19445) (needs Essence of Air x2; Timbermaw Hold, Honored) |
+| Off hand | [King Mosh's Tooth](https://www.wowhead.com/forever/item=286613) | world drop: the auction house, rarely listed | [Enchant Weapon - Agility](https://www.wowhead.com/forever/item=19445) (needs Essence of Air x2; Timbermaw Hold, Honored) |
+| Ranged/relic | [Eaglehorn Long Bow](https://www.wowhead.com/forever/item=13023) | The Razza, Feralas, about 3.3% a kill | [Sniper Scope](https://www.wowhead.com/forever/item=10548) (needs Mithril Tube, Star Ruby, Truesilver Bar x2) |
+
+*Hit: ranged 8% (cap 8%).*
+*Set bonuses on: Devilsaur Armor (2pc).*
+*Currency: 75 Tarnished Undermine Reals.*
+
+#### True BiS
+
+*everything obtainable: True Pre-BiS plus raid content open now (today only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, open on 2026-12-09); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 62.6.
+
+This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
+
+**Alliance**
+
+This set also differs from True Pre-BiS outside the raid slots, in Wrist (Forest Stalker's Bracers): the True BiS make chose it with its raid items in the set.
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Black Dragonscale Helm](https://www.wowhead.com/forever/item=252605) | crafted, Leatherworking | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Neck | [Onyxia Tooth Pendant](https://www.wowhead.com/forever/item=18404) *(a raid reward, from 2026-12-09; otherwise [Pendant of Celerity](https://www.wowhead.com/forever/item=22340), about 0.8% less)* | Onyxia's Lair, quest: Celebrating Good Times | [Enchant Necklace - Agility](https://www.wowhead.com/forever/item=249504) (needs Sulfuric Acid x4, Magenta Dye x4) |
+| Shoulders | [Theramore Pauldrons](https://www.wowhead.com/forever/item=271955) **PvP** | battleground (Theramore Expeditionary Force, Exalted), Theramore Expeditionary Force reputation | - |
+| Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
+| Chest | [Dawn Armor](https://www.wowhead.com/forever/item=252483) | crafted, Leatherworking | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
+| Wrist | [Forest Stalker's Bracers](https://www.wowhead.com/forever/item=19587) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
+| Hands | [Wildstalker's Gauntlets](https://www.wowhead.com/forever/item=273901) *(a raid reward, from 2026-12-09; otherwise [Mourning Handguards](https://www.wowhead.com/forever/item=279257), about 0.3% less)* | a raid of 2026-12-09, Leatherworking | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
+| Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
+| Legs | [Sentinel's Chain Leggings](https://www.wowhead.com/forever/item=22748) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Feet | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967) | Kirtonos the Herald, Scholomance, about 18% a run | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
+| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Stormpike Guard, Exalted), sold by Gaelden Hammersmith | - |
+| Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) | quest: General Drakkisath's Demise | - |
+| Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |
+| Main hand | [Legionite Glaive](https://www.wowhead.com/forever/item=250619) *(you need Blacksmithing; otherwise [Beastslayer's Trident](https://www.wowhead.com/forever/item=279910), about 0.6% less)* | crafted, Blacksmithing | [Enchant 2H Weapon - Agility](https://www.wowhead.com/forever/spell=27836) (needs Essence of Air x4; Timbermaw Hold, Friendly) |
+| Ranged/relic | [Eaglehorn Long Bow](https://www.wowhead.com/forever/item=13023) | The Razza, Feralas, about 3.3% a kill | [Sniper Scope](https://www.wowhead.com/forever/item=10548) (needs Mithril Tube, Star Ruby, Truesilver Bar x2) |
+
+*Hit: ranged 8% (cap 8%).*
+*Currency: 75 Tarnished Undermine Reals.*
+
+**Horde**
+
+This set also differs from True Pre-BiS outside the raid slots, in Wrist (Forest Stalker's Bracers): the True BiS make chose it with its raid items in the set.
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Black Dragonscale Helm](https://www.wowhead.com/forever/item=252605) | crafted, Leatherworking | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Neck | [Onyxia Tooth Pendant](https://www.wowhead.com/forever/item=18404) *(a raid reward, from 2026-12-09; otherwise [Pendant of Celerity](https://www.wowhead.com/forever/item=22340), about 0.8% less)* | Onyxia's Lair, quest: For All To See | [Enchant Necklace - Agility](https://www.wowhead.com/forever/item=249504) (needs Sulfuric Acid x4, Magenta Dye x4) |
+| Shoulders | [Darkspear Pauldrons](https://www.wowhead.com/forever/item=272105) **PvP** | battleground (Darkspear Raiders, Exalted), Darkspear Raiders reputation | - |
+| Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
+| Chest | [Dawn Armor](https://www.wowhead.com/forever/item=252483) | crafted, Leatherworking | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
+| Wrist | [Forest Stalker's Bracers](https://www.wowhead.com/forever/item=19587) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Kelm Hargunth | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
+| Hands | [Wildstalker's Gauntlets](https://www.wowhead.com/forever/item=273901) *(a raid reward, from 2026-12-09; otherwise [Mourning Handguards](https://www.wowhead.com/forever/item=279257), about 0.3% less)* | a raid of 2026-12-09, Leatherworking | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
+| Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
+| Legs | [Outrider's Chain Leggings](https://www.wowhead.com/forever/item=22673) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Feet | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967) | Kirtonos the Herald, Scholomance, about 18% a run | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
+| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Stormpike Guard, Exalted), sold by Grunnda Wolfheart | - |
+| Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Trinket | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) | quest: For The Horde! | - |
+| Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |
+| Main hand | [Legionite Glaive](https://www.wowhead.com/forever/item=250619) *(you need Blacksmithing; otherwise [Beastslayer's Trident](https://www.wowhead.com/forever/item=279910), about 0.6% less)* | crafted, Blacksmithing | [Enchant 2H Weapon - Agility](https://www.wowhead.com/forever/spell=27836) (needs Essence of Air x4; Timbermaw Hold, Friendly) |
+| Ranged/relic | [Eaglehorn Long Bow](https://www.wowhead.com/forever/item=13023) | The Razza, Feralas, about 3.3% a kill | [Sniper Scope](https://www.wowhead.com/forever/item=10548) (needs Mithril Tube, Star Ruby, Truesilver Bar x2) |
+
+*Hit: ranged 8% (cap 8%).*
+*Currency: 75 Tarnished Undermine Reals.*
+
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.2% DPS on the same fights): Ranged/relic: [Premier High Warlord's Recurve](https://www.wowhead.com/forever/item=272594) (Horde; Alliance: [Premier Grand Marshal's Bullseye](https://www.wowhead.com/forever/item=272841)) in place of [Eaglehorn Long Bow](https://www.wowhead.com/forever/item=13023).
+
+**True BiS without PvP rewards** (the set most players can wear now):
+
+This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Shadowcraft Spaulders), Wrist (Beastmaster's Bindings), Legs (Plaguehound Leggings), Main hand (Legionite Glaive): the raid items (Neck, Hands) break True Pre-BiS's Devilsaur Armor (2pc), so the set is chosen again around them.
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Black Dragonscale Helm](https://www.wowhead.com/forever/item=252605) | crafted, Leatherworking | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Neck | [Onyxia Tooth Pendant](https://www.wowhead.com/forever/item=18404) *(a raid reward, from 2026-12-09; otherwise [Pendant of Celerity](https://www.wowhead.com/forever/item=22340), about 0.8% less)* | Onyxia's Lair, quest: Celebrating Good Times (Alliance) or quest: For All To See (Horde) | [Enchant Necklace - Agility](https://www.wowhead.com/forever/item=249504) (needs Sulfuric Acid x4, Magenta Dye x4) |
+| Shoulders | [Shadowcraft Spaulders](https://www.wowhead.com/forever/item=16708) | Cannon Master Willey, Stratholme, about 16% a run | - |
+| Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
+| Chest | [Dawn Armor](https://www.wowhead.com/forever/item=252483) | crafted, Leatherworking | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
+| Wrist | [Beastmaster's Bindings](https://www.wowhead.com/forever/item=226885) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
+| Hands | [Wildstalker's Gauntlets](https://www.wowhead.com/forever/item=273901) *(a raid reward, from 2026-12-09; otherwise [Mourning Handguards](https://www.wowhead.com/forever/item=279257), about 0.3% less)* | a raid of 2026-12-09, Leatherworking | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
+| Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
+| Legs | [Plaguehound Leggings](https://www.wowhead.com/forever/item=18736) *(otherwise [Sentinel's Chain Leggings](https://www.wowhead.com/forever/item=22748), about as good)* | world drop: the auction house, about 200 gold | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Feet | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967) | Kirtonos the Herald, Scholomance, about 18% a run | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
+| Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Finger | [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500) | the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | - |
+| Trinket | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) | quest: General Drakkisath's Demise (Alliance) or quest: For The Horde! (Horde) | - |
+| Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |
+| Main hand | [Legionite Glaive](https://www.wowhead.com/forever/item=250619) *(you need Blacksmithing; otherwise [Beastslayer's Trident](https://www.wowhead.com/forever/item=279910), about 0.6% less)* | crafted, Blacksmithing | [Enchant 2H Weapon - Agility](https://www.wowhead.com/forever/spell=27836) (needs Essence of Air x4; Timbermaw Hold, Friendly) |
+| Ranged/relic | [Eaglehorn Long Bow](https://www.wowhead.com/forever/item=13023) | The Razza, Feralas, about 3.3% a kill | [Sniper Scope](https://www.wowhead.com/forever/item=10548) (needs Mithril Tube, Star Ruby, Truesilver Bar x2) |
+
+*Hit: ranged 8.2% (cap 8%).*
+*Currency: 75 Tarnished Undermine Reals.*
+
+**Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Easy Pre-BiS: [full raid](https://wowsims.com/forever/hunter/dps/#eJzEVkFoHFUY3v/N7OzbPzHZvK7t9jWtryvVsCTLZuJqG7XZFNQgKNUoFfXQSXZ2Z+jsvDDztmlPVilUSiW1PTX2oChSihWsl9Jj8VC9KIjVg4cSRFQolNYWmoPIzDabzaqIh+I77Hvv+///+/7/35/H4EYKGciBgCHYCw7MwSGA9wHOALDe2EQi03bg13opzWg8wBS9tQC5n3pQo58fQJ3+8S6gQU87uZuPY4ouHYfc7Qh4r5671oc6PbcAqNMfzgGm6MdvxYEGXWjkjlVQp3eu96NOvzgOqNF3GqjTzz6N/H4+OpC7ksUE6vTkAuS3Dn33QX/p9sxRIIfdE0BuzyyC/on14+RZIMfcq3DY3UXjXKECF0m2PFIqlcfGymZ5dLRsjpXKoyPly0T/htAlcqQH78c0T2FySKe3ZJ6igfqIaYZt2KA32nApRIHZszCA/ctGL+LupueJwPLr9l2P0R0h7ox8lo0B7H85tMW0787ZgZh2pOIUjSGNXjq0O8/Pkw1UYz2LpI1xA3UkI6NsPc9iptBHDUbGEy20HI4n2Ga+CTP5Puw9D2nU6O+SkUyynTnjPIf35XswbUYQpTddvnJgz/Cn8Ak2jkU23Jlas9GQvpiy5vd1oJPBrOXbccJIl0gStampyUJrY6/zV/8rCRtqhWJcvk6/v/P8mnP6bppfS1bhO9FkpX9gz+XX/71CB9kEf7KLocOvi6GDezWFrfwBXLdsZLAvcpl0G3Z1VcOgZz4EtoUPdrg81/SUOxK7JFGj32bZG+y1lxxbeLYVKlG1GlbdFtEIhPas9KtC1sSsFSrXrw+LUApXiXnLVaFo+sr1hC99O3JRji1CR6pQWDNyvy3cUAS2VT1Y5P86XEyyiWllBWqFp+bWHTUu6rYSSorGQRHOSSXmXeXIphKeDF2/LixfTDaVjLmKfBi3FAYpYamvDB1JRueteZ92pFRx+BKkMbXH8vYJ189phdOkfWO/AjsJ8WVVbVh4Uu6LdeqW6wt7vx0cjCqaVa70hXIbdlFMKzkn5h3Xs6OwdjYPh2Le9avNuagJs54MbSEDETR9P+6h5VdbRFFxtjXrxH0TM3ZNBraYt7xYVvpF/gLuyD+GZTaGeIOu/OO4jT+IA8tGH/buaanEEti3bPRg+tlmqGK+s7AOu3uQAbaN8Wll+dVIoiaDNXkXeSqfRO2injB59zix+LlQQdM2N3XPEUtjCpM1ywsjY/cQr4nsHoIO4+BfhryTN9tZB4vfmFHTzHa+aC3ULJtPr+0Me5Q/Er9POkteIoQmeVQiisIWaqwg686TDCUs+VsquiVvRJu5uaOdLCLQWMsSE/xCLsN1Un1TS8RrqHIUehGR0sUTkFk+BvkjWjoyJA7VKgPRnkgUKxsXT0Xry4mttXhdmTCvkpwuJgoXSOJ/Waqycrqn66Fz90xnR/z74keVybtAZS+8DXAK4kvi6kRBoxc27Bpc/U4owXaowBTshlfAgTk4AAfInwMAQYDFMQ==); True Pre-BiS: [full raid](https://wowsims.com/forever/hunter/dps/#eJzEVmGIVFUUnnPfmzd3zq6zb6+TPq+rXSesZdgdZt82pVu5s0K1BIW1hVH98O3Om5mHM+8u8+64CkEGgiJWZBC6+KOoQCQFpUCE/liBhZAgWT8Cxfph0Y/QMtoI4r1xd2enIvohnR9z7/3Oud93zpnD5eEqCiZYIKAftkEVpmE3wFsARwFYd+QioWsD8F+7KTU1/iIm6Ecf9ljfdWGCfnICrH0J1OnF8yYa9EjVuvEAJujHH/RY36YwQT/9cZl1LUTOnzetV4uo06+PAybo6ychJDDoa3Xrcgp1+sebgDo9dMFEjb5SR52ePBHG/f5ej3UpjTE06GXXOhTPrOv/8u2e/M3J/UD2eAeB3JycBf1955uxY0AOeFdgj7eZRllDEc6QdGEwny8MDxfswtBQwR7OF4YGC+eIfoHQq2RvF96BSZ7AeL9Of5EZigbqg7YdLMAGvb4A5wMUmD4GvdgzZ3QjbmnWaqLh+BX3VsTQxgA3hTFzRi/2PBO4YsL3pt2GmKhKxSka/Ro9u3tLhp8iK6nGumbJAsYN1JEMDrEVPI1mNkUNRkZiLbQQjMTYGr4azUwKu09BEjX6s2TEjC9kzji3cFmmC5N2CFF6w+PzG/YofxgfZCOYYwPtqTXrdemLcWdmexs61phyfDdKGOlVEkdtfHws21rYC/y5/0rC+ltXMSpfp1/99sSSffJWml9IVuSb0Gb5f2C3Miv+XqGNbJQ/1MHQFtfB0Ma9mMI6ficunzNMTIUhY17dLS1qGPToO8DW8r62kMebNeUNRiFx1OjFNHuJPf901RU11wmUKDl1p+KKcAQCd0r6JSHLYsoJlOdXBkQghafEjOOpQDR95dWEL303DFFVVwRVqQLhTModrvAC0XCd0q4c/9fhYpKNTiinoeZ5yl6lqkZExVVCSVHfJYJpqcSMp6qyqURNBp5fEY4vxppKRlw5PoBrs32UsMTnho7E1Hlr3ieqUqro+lVIYmKrU9suPN/SskfIwol9D+wNiA6LagOiJuX2SKfieL5wd7iNXWFFU8qTvlBe3c2JCSWnxUzVq7nhtYVs7gnEjOeXmtNhE6ZqMnCFbIhG0/ejHjp+qUUUFuc6U9Wob2LSLcuGK2acWiQr/Rx/Ejdm7scCG0a8Tuf/cVzP78LeOSOF3VtbKpEEpuaMLkw+1gxUxHcMlmNnD0xg6xmfUI5fCiXKsrEk7xxPZOKondFjNu8cJxY9F6rRdO3VnXPEkpjAeNmpBaGzc4iX3OwcgjZn31+GvJ033V4Hi96YIdtOt79oLdQu2I8s7Qy7j98bvU86i58lhMZ5WCKK7FpqzCPLTxGTEhb/IRGe4tfDxV7T1k4WEmis5YkIrpFz8BMpvazFIusv7oduRKR09iCYcwcgs1dLho7Y7nKxN1xjsVxx1ezh0D4bXVeO7NKofYVYuhjNniax/8VUcX53W+3u47dNZ2P0+9S7xbFbQHEb7AM4DNEhdmU0q9HTKzf3LX4x5GEDFGEctsCzUIVp2Ak7yZ8DANOyyZk=); True BiS: [full raid](https://wowsims.com/forever/hunter/dps/#eJzEVl+IG9UXzrkzmdyc3V929ja/dnq7rbeR6hJ2Q3bWaLtqN1tQF0GprlJRHzq7mSRDk7lL5qbbgmDFQkupFitIu/RBUaEUK7QolIIv9aWKYKFYBYWW2ocqCNJqxRVBZrJ/slERH4rnIffe75z7feecHC6DqymYYIGAftgOVZiGPQBvAhwHYN2Ri4SujcB/6abU1PgLmKAffdhjXevCBL12CKz9CdTpxc9MNOixqnXzfkzQjz/osb5NYYK+fBSs6yHyw9em9WoRdfrVScAEfe0UhAQGPVS3LqdQp7+/AajTIxdM1OgrddTpqffDuN/e7bEupTGGBr3sWkfimfX9X7zVk781eQDIXu8wkFuTs6C/53wzdgLIQe8K7PW20ChrKMJZki4M5vOF4eGCXRgaKtjD+cLQYOE80S8QepXs68L/Y5InMN6v059lhqKB+qBtB4uwQW8swvkABaZPQC/2zBndiFubtZpoOH7FnY8Y2hTg5jBmzujFnqcDV0z43rTbEBNVqThFo1+j5/ZszfDTZBXVWNcsWcS4gTqSwSG2kqfRzKaowchIrIUWgpEYW8vXoJlJYfdpSKJGf5KMmPHFzBnnFv4v04VJO4QovenxhQ17hD+ED7ARzLGB9tSa9br0xbgzs6MNHWtMOb4bJYz0KomjNj4+lm0t7Hn+7L8lYf2tqxiVr9Mvf3182T45n+bnkhX5ZrRZ/m/YrczKv1ZoIxvlD3YwtMV1MLRxL6Wwnt+BK+YME1NhyJhXd0tLGgY9/jawdbyvLeSxZk15g1FIHDV6Mc1eZM89VXVFzXUCJUpO3am4IhyBwJ2SfknIsphyAuX5lQERSOEpMeN4KhBNX3k14UvfDUNU1RVBVapAOJNypyu8QDRcp7Q7x/9xuJhkoxPKaagFnrJXqaoRUXGVUFLUd4tgWiox46mqbCpRk4HnV4Tji7GmkhFXjg/gumwfJSzxqaEjMXXemveJqpQqun4VkpjY5tR2CM+3tOwxsnhi3wF7HaLDktqAqEm5I9KpOJ4v3J1uY3dY0ZTypC+UV3dzYkLJaTFT9WpueG0xm7sDMeP5peZ02ISpmgxcIRui0fT9qIeOX2oRhcW5zlQ16puYdMuy4YoZpxbJSj/Hn8BNmfuwwIYRb9CFfxw38Duxd85IYfe2lkokgak5owuTjzYDFfGdgBXY2QMT2AbGJ5Tjl0KJsmwsyzvHE5k4amf1mM07x4lFz4VqNF17TeccsSQmMF52akHo7BziZTc7h6DN2fenIW/nTbfXwaI3Zsi20+0vWgu1C/bDyzvD7uX3RO+TzuLnCKFxHpaIIruOGgvIitPEpITFv0+Ep/iNcLHXtrWThQQaa3kiguvkPPxISi9pscj6iwegGxEpnT0M5txByOzTkqEjtqdc7A3XWCxXXD17NLRPRteXI7s0al8hli5Gs2dI7D8xVVzY3Va76+Rt09kU/T75TnFsHihuh/0ARyE6xK6MZjV6ZtWWvqUvhjxshCKMw1Z4BqowDbtgF/ljAFewySk=).
+
+**Consumables:** Food: Flank au Poivre (crafted; about 17 silver); Potion: Major Mana Potion (made by alchemists; about 1 gold); Conjured: Demonic Rune (binds when picked up: dropped by satyrs and demons, best at the Jadefire camps in Felwood; Classic's drop, not checked in Forever); Elixirs: Elixir of the Mongoose (made by alchemists; about 90 silver); Also: Juju Might (turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko)), Ground Scorpok Assay (a Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok)). (Prices: on one realm's Alliance auction house, November 2026.) Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts).
+
+**Notes on the lists:**
+
+- True Pre-BiS: Quiver or ammo pouch: Harpy Hide Quiver, 15% ranged attack speed (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Revered: the Alterac Valley quartermasters). Ammo: Thorium Headed Arrow (the auction house, about 47 copper each; in Classic an engineer's Thorium Shells are traded for them in Ironforge and Orgrimmar: not checked in Forever).
+- True BiS: Quiver or ammo pouch: Harpy Hide Quiver, 15% ranged attack speed (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Revered: the Alterac Valley quartermasters). Ammo: Thorium Headed Arrow (the auction house, about 47 copper each; in Classic an engineer's Thorium Shells are traded for them in Ironforge and Orgrimmar: not checked in Forever).
+- Easy Pre-BiS: Quiver or ammo pouch: Ribbly's Quiver, 14% ranged attack speed (Ribbly Screwspigot, Blackrock Depths (about 20% a run)). Ammo: Thorium Headed Arrow (the auction house, about 47 copper each; in Classic an engineer's Thorium Shells are traded for them in Ironforge and Orgrimmar: not checked in Forever).
 
 ## Other builds of this spec
 
-- [Marksmanship — Lone Wolf](../research/raid/builds/marksmanship-lone-wolf-sim-raid.md) (5/41/5, 989 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/5-0053452511522051-5-12)
-- [Marksmanship with Beast Mastery support](../research/raid/builds/bm-mm-full-buffs-raid.md) (21/30/0, 840 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/53200005050001-005155000150305--12)
+- [Marksmanship — Lone Wolf (5/41/5, the simulator's own build)](../research/raid/builds/marksmanship-lone-wolf-sim-raid.md) (5/41/5, 1086 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/5-0053452511522051-5-12)
+- [Marksmanship with Beast Mastery support](../research/raid/builds/bm-mm-full-buffs-raid.md) (21/30/0, 914 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/53200005050001-005155000150305--12)
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-11-23 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.70753; spell numbers: client 1.60.1.70938; raid numbers: the official wowsims/forever simulator at 57df2a7 (client 1.60.1.71037)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-01 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.70753; spell numbers: client 1.60.1.70938; raid numbers: the official wowsims/forever simulator at 03b1a2c (client 1.60.1.71037)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
 
-*The live client is 1.60.1.71037 (2026-11-20); these pages are on 1.60.1.70938; an update follows. Windfury Totem's buff changed in client 1.60.1.71037 and the raid simulator used here predates it: full-raid numbers of melee builds assume the old totem.*
+*Raid numbers: the official wowsims/forever simulator at 03b1a2c1e with game client data 1.60.1.71037 (2026-11-24); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a neutral target type (bonuses against a creature type are not counted); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. The live game is newer (client 1.60.1.71139, 2026-11-25): server hotfixes through 2026-11-25 are listed under "Changed in the game since this page's data".*
 

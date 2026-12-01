@@ -2,10 +2,10 @@
  "class": "druid",
  "spec": "balance-dps",
  "game": "forever",
- "date": "2026-11-23",
+ "date": "2026-11-24",
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "57df2a7a5",
+  "commit": "03b1a2c1e",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "125d59c4f975f5df",
@@ -96,25 +96,25 @@
     "max60": 680.2937859473818
    },
    "raid_spell_casts": {
-    "9876": 48.91866666666667,
+    "9835": 12.371333333333334,
     "24977": 11.737333333333334,
-    "9835": 12.371333333333334
+    "9876": 48.91866666666667
    },
    "raid_casts": {
-    "Starfire": 48.91866666666667,
-    "OtherActionManaGain": 33.839333333333336,
+    "Moonfire": 12.371333333333334,
     "Talisman of Ephemeral Power": 2.0,
     "Insect Swarm": 11.737333333333334,
-    "Major Mana Potion": 1.0,
     "item 272438": 1.0,
-    "Moonfire": 12.371333333333334
+    "Major Mana Potion": 1.0,
+    "OtherActionManaGain": 33.839333333333336,
+    "Starfire": 48.91866666666667
    },
    "raid_shares": {
     "Starfire": 0.6647,
     "Moonfire": 0.1762,
     "Insect Swarm": 0.159
    },
-   "raid_fp": "2d45372fd25527bd"
+   "raid_fp": "729cd0c387d34aa2"
   },
   {
    "label": "opt-balance-dps-raid-dps",
@@ -142,11 +142,11 @@
     "9876": 48.91866666666667
    },
    "raid_casts": {
+    "OtherActionManaGain": 33.839333333333336,
+    "Talisman of Ephemeral Power": 2.0,
     "Moonfire": 12.371333333333334,
     "item 272438": 1.0,
     "Insect Swarm": 11.737333333333334,
-    "OtherActionManaGain": 33.839333333333336,
-    "Talisman of Ephemeral Power": 2.0,
     "Major Mana Potion": 1.0,
     "Starfire": 48.91866666666667
    },
@@ -155,7 +155,7 @@
     "Moonfire": 0.1762,
     "Insect Swarm": 0.159
    },
-   "raid_fp": "b4e9605045b629a8"
+   "raid_fp": "15ec0761a059b988"
   },
   {
    "label": "opt-balance-dps-parse",
@@ -178,25 +178,25 @@
     "max60": 680.2937859473818
    },
    "raid_spell_casts": {
-    "24977": 11.737333333333334,
+    "9835": 12.371333333333334,
     "9876": 48.91866666666667,
-    "9835": 12.371333333333334
+    "24977": 11.737333333333334
    },
    "raid_casts": {
-    "Insect Swarm": 11.737333333333334,
-    "Major Mana Potion": 1.0,
-    "Starfire": 48.91866666666667,
-    "item 272438": 1.0,
-    "Moonfire": 12.371333333333334,
     "OtherActionManaGain": 33.839333333333336,
-    "Talisman of Ephemeral Power": 2.0
+    "Major Mana Potion": 1.0,
+    "Moonfire": 12.371333333333334,
+    "Starfire": 48.91866666666667,
+    "Talisman of Ephemeral Power": 2.0,
+    "item 272438": 1.0,
+    "Insect Swarm": 11.737333333333334
    },
    "raid_shares": {
     "Starfire": 0.6647,
     "Moonfire": 0.1762,
     "Insect Swarm": 0.159
    },
-   "raid_fp": "11663ddd74aefc81"
+   "raid_fp": "bd0cd0bdf71e0537"
   },
   {
    "label": "sim preset: Moonkin",
@@ -219,20 +219,20 @@
     "max60": 716.7191983668365
    },
    "raid_spell_casts": {
-    "24977": 12.121333333333334,
-    "9835": 13.190666666666667,
     "9876": 42.67666666666667,
-    "9912": 26.077333333333332
+    "9912": 26.077333333333332,
+    "24977": 12.121333333333334,
+    "9835": 13.190666666666667
    },
    "raid_casts": {
-    "item 272438": 1.0,
-    "Insect Swarm": 12.121333333333334,
-    "Major Mana Potion": 0.9996666666666667,
-    "Moonfire": 13.190666666666667,
-    "Talisman of Ephemeral Power": 2.0,
     "Starfire": 42.67666666666667,
     "Wrath": 26.077333333333332,
-    "OtherActionManaGain": 43.40866666666667
+    "item 272438": 1.0,
+    "OtherActionManaGain": 43.40866666666667,
+    "Major Mana Potion": 0.9996666666666667,
+    "Talisman of Ephemeral Power": 2.0,
+    "Insect Swarm": 12.121333333333334,
+    "Moonfire": 13.190666666666667
    },
    "raid_shares": {
     "Starfire": 0.5476,
@@ -240,7 +240,7 @@
     "Insect Swarm": 0.1453,
     "Wrath": 0.1398
    },
-   "raid_fp": "ec70ed78220fa8e1"
+   "raid_fp": "a67c7eca94b7c964"
   }
  ]
 }

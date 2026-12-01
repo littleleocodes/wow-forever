@@ -287,6 +287,16 @@
     "gain_seed2": 0.0017626580825464977,
     "candidates": 809,
     "pass": 12
+   },
+   {
+    "round": "simulator-first",
+    "pass": 15,
+    "change": "the raid rotation set to the simulator's own Configurable rotation for its Combat Venom preset (_reference/data/raidsim/apls/rogue/upstream/combat-configurable.apl.json); ours stays in _reference/data/raidsim/apls/rogue/combat-swords-raid-raid.apl.json",
+    "gain_seed1": -0.00331,
+    "gain_seed2": -0.0033,
+    "why": "the audit session's ruling of 2026-12-01: Combat's pick is the simulator's Combat Venom, and by the simulator-first rule the pick plays the simulator's rotation unless ours is 0.5% ahead on both seeds (it is 0.3%)",
+    "source": "deep-runs/rogue-swords-race-1201.json",
+    "date": "2026-12-01"
    }
   ],
   "final": {
@@ -352,6 +362,6 @@
    "on": true
   },
   "first_date": "2026-09-28",
-  "passes": 14
+  "passes": 15
  }
 }

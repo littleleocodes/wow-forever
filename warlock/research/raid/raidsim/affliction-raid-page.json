@@ -1,0 +1,424 @@
+{
+ "class": "warlock",
+ "entry": "affliction-raid",
+ "date": "2026-12-01",
+ "setting": "each build in its spec's prebis list's main set",
+ "target": "Beast",
+ "duration_variation": 15,
+ "sim": {
+  "repo": "~/.wow-forever-tools/wowsims-forever",
+  "commit": "03b1a2c1e",
+  "racials": "off",
+  "pet_normalize": true,
+  "patch_hash": "f0e226a0f3a7a656",
+  "simulator": "wowsims/forever",
+  "client": "1.60.1.71037",
+  "iterations": 10000,
+  "seeds": [
+   1,
+   2
+  ]
+ },
+ "results": [
+  {
+   "label": "affliction-dot-raid",
+   "ours": true,
+   "spec": "Hybrid Affliction/Destruction",
+   "dps": {
+    "page": 856.25,
+    "seed1": 856.2610724486876,
+    "seed2": 856.2336095776774
+   },
+   "raid_spell_casts": {
+    "603": 2.4177,
+    "11661": 50.8123,
+    "11713": 1.7742,
+    "11672": 9.9056,
+    "11668": 11.3255,
+    "18288": 0.7389,
+    "11689": 12.1166,
+    "1311680": 1.0107,
+    "11780": 15.2464
+   },
+   "raid_casts": {
+    "Bane of Doom": 2.4177,
+    "Shadow Bolt": 50.8123,
+    "Demonic Rune": 2.0,
+    "Major Mana Potion": 2.0,
+    "Bane of Agony": 1.7742,
+    "Corruption": 9.9056,
+    "item 13968": 1.0,
+    "Immolate": 11.3255,
+    "OtherActionManaGain": 51.3176,
+    "Amplify Curse": 0.7389,
+    "Life Tap": 12.1166,
+    "Curse of the Elements": 1.0107,
+    "item 272438": 1.0,
+    "Pet: Lash of Pain": 15.2464,
+    "Pet: OtherActionMove": 1.0,
+    "Pet: Auto Attack": 89.2823,
+    "Pet: OtherActionManaGain": 22.4521
+   },
+   "raid_shares": {
+    "Shadow Bolt": 0.5164,
+    "Corruption": 0.138,
+    "Bane of Doom": 0.1226,
+    "Immolate": 0.105,
+    "Pet: Auto Attack": 0.0612,
+    "Bane of Agony": 0.0375,
+    "Demonic Rune": 0.0098,
+    "Pet: Lash of Pain": 0.0094
+   },
+   "raid_fp": "e4618078a5bb141d",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-prebis.gear.json",
+    "sha": "5af36ca482c1b3ad",
+    "content_sha": "0cbc788677dcf932",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "opt-affliction-raid-raid-dps",
+   "ours": true,
+   "spec": "Hybrid Affliction/Destruction",
+   "dps": {
+    "page": 863.55,
+    "seed1": 863.11001336824,
+    "seed2": 863.9962311394055
+   },
+   "raid_spell_casts": {
+    "11672": 9.9559,
+    "11689": 9.6627,
+    "1311680": 1.0107,
+    "11713": 1.7772,
+    "11668": 11.1392,
+    "18288": 0.7431,
+    "603": 2.417,
+    "11661": 52.3457,
+    "11780": 15.2464
+   },
+   "raid_casts": {
+    "OtherActionManaGain": 49.4336,
+    "Major Mana Potion": 2.0,
+    "Corruption": 9.9559,
+    "Life Tap": 9.6627,
+    "Curse of the Elements": 1.0107,
+    "Bane of Agony": 1.7772,
+    "Immolate": 11.1392,
+    "Amplify Curse": 0.7431,
+    "Bane of Doom": 2.417,
+    "item 13968": 1.0,
+    "item 272438": 1.0,
+    "Demonic Rune": 2.0,
+    "Shadow Bolt": 52.3457,
+    "Pet: OtherActionMove": 1.0,
+    "Pet: Auto Attack": 89.2823,
+    "Pet: OtherActionManaGain": 22.431,
+    "Pet: Lash of Pain": 15.2464
+   },
+   "raid_shares": {
+    "Shadow Bolt": 0.5282,
+    "Corruption": 0.1379,
+    "Bane of Doom": 0.1218,
+    "Immolate": 0.0949,
+    "Pet: Auto Attack": 0.0608,
+    "Bane of Agony": 0.0373,
+    "Demonic Rune": 0.0097,
+    "Pet: Lash of Pain": 0.0094
+   },
+   "raid_fp": "1814413d11623a7c",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-prebis.gear.json",
+    "sha": "5af36ca482c1b3ad",
+    "content_sha": "0cbc788677dcf932",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: Demo (Fire Brand)",
+   "ours": false,
+   "spec": "Demonology",
+   "dps": {
+    "page": 771.34,
+    "seed1": 771.4573641578128,
+    "seed2": 771.2236114370683
+   },
+   "raid_spell_casts": {
+    "11668": 11.7583,
+    "11689": 12.1411,
+    "11672": 9.6925,
+    "11661": 49.316,
+    "603": 2.4194,
+    "1311680": 1.0431,
+    "11713": 1.9479,
+    "11780": 15.2464
+   },
+   "raid_casts": {
+    "Immolate": 11.7583,
+    "OtherActionManaGain": 49.6698,
+    "Life Tap": 12.1411,
+    "Demonic Rune": 2.0,
+    "Major Mana Potion": 2.0,
+    "Corruption": 9.6925,
+    "Shadow Bolt": 49.316,
+    "item 272438": 1.0,
+    "Bane of Doom": 2.4194,
+    "item 13968": 1.0,
+    "Curse of the Elements": 1.0431,
+    "Bane of Agony": 1.9479,
+    "Pet: OtherActionManaGain": 23.4308,
+    "Pet: Lash of Pain": 15.2464,
+    "Pet: OtherActionMove": 1.0,
+    "Pet: Auto Attack": 89.2823
+   },
+   "raid_shares": {
+    "Shadow Bolt": 0.5069,
+    "Immolate": 0.1346,
+    "Corruption": 0.1153,
+    "Bane of Doom": 0.1098,
+    "Pet: Auto Attack": 0.0759,
+    "Bane of Agony": 0.0289,
+    "Pet: Lash of Pain": 0.0163,
+    "Demonic Rune": 0.0123
+   },
+   "raid_fp": "d8de826d5fd8b416",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-demonology-prebis.gear.json",
+    "sha": "75b68bf32e56a47f",
+    "content_sha": "4f6c10c5b8e63eff",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: Demo (Shadow Brand)",
+   "ours": false,
+   "spec": "Demonology",
+   "dps": {
+    "page": 816.59,
+    "seed1": 816.7731636860894,
+    "seed2": 816.4061265343875
+   },
+   "raid_spell_casts": {
+    "11672": 9.6925,
+    "11661": 49.5289,
+    "11689": 12.0977,
+    "1311680": 1.0431,
+    "11713": 1.9473,
+    "11668": 11.4489,
+    "603": 2.4194,
+    "11780": 15.2464
+   },
+   "raid_casts": {
+    "OtherActionManaGain": 49.5724,
+    "Corruption": 9.6925,
+    "Shadow Bolt": 49.5289,
+    "item 272438": 1.0,
+    "item 13968": 1.0,
+    "Life Tap": 12.0977,
+    "Curse of the Elements": 1.0431,
+    "Bane of Agony": 1.9473,
+    "Major Mana Potion": 2.0,
+    "Immolate": 11.4489,
+    "Demonic Rune": 2.0,
+    "Bane of Doom": 2.4194,
+    "Pet: OtherActionManaGain": 23.4282,
+    "Pet: Lash of Pain": 15.2464,
+    "Pet: OtherActionMove": 1.0,
+    "Pet: Auto Attack": 89.2823
+   },
+   "raid_shares": {
+    "Shadow Bolt": 0.5241,
+    "Corruption": 0.1188,
+    "Bane of Doom": 0.1146,
+    "Immolate": 0.1094,
+    "Pet: Auto Attack": 0.0717,
+    "Bane of Agony": 0.0297,
+    "Pet: Lash of Pain": 0.0201,
+    "Demonic Rune": 0.0116
+   },
+   "raid_fp": "dce54acede745b23",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-demonology-prebis.gear.json",
+    "sha": "75b68bf32e56a47f",
+    "content_sha": "4f6c10c5b8e63eff",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: Destro",
+   "ours": false,
+   "spec": "Destruction",
+   "dps": {
+    "page": 714.36,
+    "seed1": 713.8103211666382,
+    "seed2": 714.9080279196548
+   },
+   "raid_spell_casts": {
+    "1311680": 1.0908,
+    "11713": 2.0296,
+    "11672": 9.9734,
+    "11661": 51.2182,
+    "18288": 0.7726,
+    "11668": 11.598,
+    "603": 2.4134,
+    "11689": 9.2868,
+    "11780": 15.2464
+   },
+   "raid_casts": {
+    "item 13968": 1.0,
+    "Curse of the Elements": 1.0908,
+    "Bane of Agony": 2.0296,
+    "Corruption": 9.9734,
+    "Shadow Bolt": 51.2182,
+    "Amplify Curse": 0.7726,
+    "Immolate": 11.598,
+    "OtherActionManaGain": 48.9109,
+    "Major Mana Potion": 2.0,
+    "Bane of Doom": 2.4134,
+    "item 272438": 1.0,
+    "Demonic Rune": 2.0,
+    "Life Tap": 9.2868,
+    "Pet: OtherActionMove": 1.0,
+    "Pet: Auto Attack": 89.2823,
+    "Pet: OtherActionManaGain": 22.5695,
+    "Pet: Lash of Pain": 15.2464
+   },
+   "raid_shares": {
+    "Shadow Bolt": 0.4871,
+    "Immolate": 0.138,
+    "Corruption": 0.13,
+    "Bane of Doom": 0.1097,
+    "Pet: Auto Attack": 0.0734,
+    "Bane of Agony": 0.039,
+    "Demonic Rune": 0.0118,
+    "Pet: Lash of Pain": 0.011
+   },
+   "raid_fp": "ebff2637841a20dc",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-prebis.gear.json",
+    "sha": "f5181ffe3ce9b1e8",
+    "content_sha": "bdcdd17aca2bc194",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: SM/Ruin",
+   "ours": false,
+   "spec": "Affliction",
+   "dps": {
+    "page": 849.5,
+    "seed1": 849.5163775916573,
+    "seed2": 849.485208827968
+   },
+   "raid_spell_casts": {
+    "603": 2.4115,
+    "11668": 10.9232,
+    "11689": 11.7853,
+    "18288": 0.7673,
+    "1311680": 1.1048,
+    "18881": 5.7867,
+    "11672": 10.1778,
+    "11661": 47.3904,
+    "11713": 2.0736,
+    "11780": 15.2464
+   },
+   "raid_casts": {
+    "OtherActionManaGain": 51.3966,
+    "Bane of Doom": 2.4115,
+    "Immolate": 10.9232,
+    "Life Tap": 11.7853,
+    "Amplify Curse": 0.7673,
+    "Major Mana Potion": 2.0,
+    "Curse of the Elements": 1.1048,
+    "Siphon Life": 5.7867,
+    "item 272438": 1.0,
+    "Corruption": 10.1778,
+    "Shadow Bolt": 47.3904,
+    "Demonic Rune": 2.0,
+    "Bane of Agony": 2.0736,
+    "Pet: Lash of Pain": 15.2464,
+    "Pet: OtherActionMove": 1.0,
+    "Pet: Auto Attack": 89.2823,
+    "Pet: OtherActionManaGain": 23.8501
+   },
+   "raid_shares": {
+    "Shadow Bolt": 0.4799,
+    "Corruption": 0.1417,
+    "Bane of Doom": 0.119,
+    "Immolate": 0.091,
+    "Pet: Auto Attack": 0.0602,
+    "Siphon Life": 0.0457,
+    "Bane of Agony": 0.0432,
+    "Demonic Rune": 0.0098,
+    "Pet: Lash of Pain": 0.0094
+   },
+   "raid_fp": "d2a06d96ef710479",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis.gear.json",
+    "sha": "76e9282e99d94306",
+    "content_sha": "7287d1915c56d692",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: Aff (Wrack)",
+   "ours": false,
+   "spec": "Affliction",
+   "dps": {
+    "page": 701.6,
+    "seed1": 701.3259982718362,
+    "seed2": 701.8814117485977
+   },
+   "raid_spell_casts": {
+    "11713": 2.1178,
+    "11661": 42.1608,
+    "11668": 7.2284,
+    "18288": 0.7691,
+    "18881": 5.7468,
+    "11689": 8.3417,
+    "1311680": 1.1048,
+    "603": 2.402,
+    "11672": 10.0731,
+    "11780": 15.2464
+   },
+   "raid_casts": {
+    "Bane of Agony": 2.1178,
+    "Major Mana Potion": 2.0,
+    "Shadow Bolt": 42.1608,
+    "Immolate": 7.2284,
+    "Amplify Curse": 0.7691,
+    "Siphon Life": 5.7468,
+    "Life Tap": 8.3417,
+    "item 272438": 1.0,
+    "Demonic Rune": 2.0,
+    "Curse of the Elements": 1.1048,
+    "Bane of Doom": 2.402,
+    "Corruption": 10.0731,
+    "OtherActionManaGain": 43.8642,
+    "Pet: OtherActionMove": 1.0,
+    "Pet: Auto Attack": 89.2823,
+    "Pet: OtherActionManaGain": 23.9528,
+    "Pet: Lash of Pain": 15.2464
+   },
+   "raid_shares": {
+    "Shadow Bolt": 0.426,
+    "Corruption": 0.1678,
+    "Bane of Doom": 0.1419,
+    "Pet: Auto Attack": 0.0728,
+    "Immolate": 0.0616,
+    "Siphon Life": 0.0543,
+    "Bane of Agony": 0.0525,
+    "Demonic Rune": 0.0118,
+    "Pet: Lash of Pain": 0.0114
+   },
+   "raid_fp": "e3ad586466e12d1b",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis.gear.json",
+    "sha": "76e9282e99d94306",
+    "content_sha": "7287d1915c56d692",
+    "tier": "prebis"
+   }
+  }
+ ],
+ "left_out": []
+}

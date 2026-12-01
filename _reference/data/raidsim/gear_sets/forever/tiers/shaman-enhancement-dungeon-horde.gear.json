@@ -2,36 +2,36 @@
  "items": [
   {
    "id": 20134,
-   "enchant": 1509
+   "enchant": 2543
   },
   {
-   "id": 22403,
+   "id": 15411,
    "enchant": 8219
   },
   {
-   "id": 16689
+   "id": 18720
   },
   {
    "id": 18496,
    "enchant": 7667
   },
   {
-   "id": 16688,
+   "id": 13944,
    "enchant": 246
   },
   {
-   "id": 13211,
+   "id": 12966,
    "enchant": 7665
   },
   {
    "id": 20133
   },
   {
-   "id": 13956
+   "id": 18393
   },
   {
-   "id": 16687,
-   "enchant": 1509
+   "id": 12963,
+   "enchant": 2543
   },
   {
    "id": 22231,
@@ -44,13 +44,13 @@
    "id": 17713
   },
   {
-   "id": 260205
-  },
-  {
    "id": 22321
   },
   {
-   "id": 280056,
+   "id": 260205
+  },
+  {
+   "id": 13393,
    "enchant": 2646
   },
   {},
@@ -60,5 +60,6 @@
  ],
  "list": "Easy Pre-BiS",
  "rules": "lists-2026-11-25",
- "side": "Horde"
+ "side": "Horde",
+ "pair_enchants": "one enchant per slot across the two side sets (make_lists.pair_enchants, 2026-11-24)"
 }

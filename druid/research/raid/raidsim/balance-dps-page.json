@@ -1,0 +1,179 @@
+{
+ "class": "druid",
+ "entry": "balance-dps",
+ "date": "2026-12-01",
+ "setting": "each build in its spec's prebis list's main set",
+ "target": "Beast",
+ "duration_variation": 15,
+ "sim": {
+  "repo": "~/.wow-forever-tools/wowsims-forever",
+  "commit": "03b1a2c1e",
+  "racials": "off",
+  "pet_normalize": true,
+  "patch_hash": "f0e226a0f3a7a656",
+  "simulator": "wowsims/forever",
+  "client": "1.60.1.71037",
+  "iterations": 10000,
+  "seeds": [
+   1,
+   2
+  ]
+ },
+ "results": [
+  {
+   "label": "balance-eclipse-preset-raid",
+   "ours": true,
+   "spec": "Balance",
+   "dps": {
+    "page": 828.29,
+    "seed1": 828.2784145919251,
+    "seed2": 828.3030077788521
+   },
+   "raid_spell_casts": {
+    "9876": 44.2604,
+    "24977": 11.5991,
+    "29166": 0.3222,
+    "9835": 12.8356,
+    "9912": 25.2231
+   },
+   "raid_casts": {
+    "OtherActionManaGain": 45.9868,
+    "Starfire": 44.2604,
+    "item 272438": 1.0,
+    "Insect Swarm": 11.5991,
+    "Innervate": 0.3222,
+    "Moonfire": 12.8356,
+    "Wrath": 25.2231,
+    "item 13968": 1.0,
+    "item 250937": 2.0
+   },
+   "raid_shares": {
+    "Starfire": 0.5573,
+    "Moonfire": 0.1599,
+    "Insect Swarm": 0.1446,
+    "Wrath": 0.1382
+   },
+   "raid_fp": "f32ce6035f48eafb",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
+    "sha": "2e3931fa71474eec",
+    "content_sha": "6b671b60e56d91ff",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "balance-moonkin-raid",
+   "ours": true,
+   "spec": "Balance",
+   "dps": {
+    "page": 609.08,
+    "seed1": 608.9264990465025,
+    "seed2": 609.2421585312629
+   },
+   "raid_spell_casts": {
+    "9835": 12.5696,
+    "9912": 74.7731,
+    "24977": 12.0475
+   },
+   "raid_casts": {
+    "item 250937": 2.0,
+    "Moonfire": 12.5696,
+    "item 13968": 1.0,
+    "Wrath": 74.7731,
+    "Insect Swarm": 12.0475,
+    "OtherActionManaGain": 46.6055,
+    "item 272438": 1.0
+   },
+   "raid_shares": {
+    "Wrath": 0.561,
+    "Moonfire": 0.223,
+    "Insect Swarm": 0.216
+   },
+   "raid_fp": "3ad42d04508bdd25",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
+    "sha": "2e3931fa71474eec",
+    "content_sha": "6b671b60e56d91ff",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "opt-balance-dps-raid-dps",
+   "ours": true,
+   "spec": "Balance",
+   "dps": {
+    "page": 609.08,
+    "seed1": 608.9264990465025,
+    "seed2": 609.2421585312629
+   },
+   "raid_spell_casts": {
+    "24977": 12.0475,
+    "9912": 74.7731,
+    "9835": 12.5696
+   },
+   "raid_casts": {
+    "OtherActionManaGain": 46.6055,
+    "item 272438": 1.0,
+    "Insect Swarm": 12.0475,
+    "Wrath": 74.7731,
+    "item 13968": 1.0,
+    "item 250937": 2.0,
+    "Moonfire": 12.5696
+   },
+   "raid_shares": {
+    "Wrath": 0.561,
+    "Moonfire": 0.223,
+    "Insect Swarm": 0.216
+   },
+   "raid_fp": "50b9c30fcca721d6",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
+    "sha": "2e3931fa71474eec",
+    "content_sha": "6b671b60e56d91ff",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: Moonkin",
+   "ours": false,
+   "spec": "Balance",
+   "dps": {
+    "page": 828.29,
+    "seed1": 828.2784145919251,
+    "seed2": 828.3030077788521
+   },
+   "raid_spell_casts": {
+    "24977": 11.5991,
+    "29166": 0.3222,
+    "9876": 44.2604,
+    "9835": 12.8356,
+    "9912": 25.2231
+   },
+   "raid_casts": {
+    "Insect Swarm": 11.5991,
+    "item 250937": 2.0,
+    "item 13968": 1.0,
+    "Innervate": 0.3222,
+    "Starfire": 44.2604,
+    "Moonfire": 12.8356,
+    "Wrath": 25.2231,
+    "item 272438": 1.0,
+    "OtherActionManaGain": 45.9868
+   },
+   "raid_shares": {
+    "Starfire": 0.5573,
+    "Moonfire": 0.1599,
+    "Insect Swarm": 0.1446,
+    "Wrath": 0.1382
+   },
+   "raid_fp": "a013dd5b64950058",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
+    "sha": "2e3931fa71474eec",
+    "content_sha": "6b671b60e56d91ff",
+    "tier": "prebis"
+   }
+  }
+ ],
+ "left_out": []
+}

@@ -71,7 +71,7 @@ Seal Fate daggers with Vigor and Lethality: an Assassination Backstab build. It 
 
 ## Rank among our builds and the community simulator's
 
-**5 of 5** for `assassination-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**5 of 5** for `assassination-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
@@ -120,10 +120,9 @@ Damage by ability:
 | Ability | [`assassination-mutilate-raid`](assassination-mutilate-raid.md) |
 |---|---|
 | Auto Attack | 43% |
+| Item and consumable procs | 18% |
 | Eviscerate | 17% |
 | Sinister Strike | 16% |
-| spell 25349 | 11% |
-| spell 11337 | 7% |
 | Goblin Sapper Charge | 2% |
 | Shank | 2% |
 | Garrote | 2% |

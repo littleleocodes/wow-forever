@@ -42,29 +42,82 @@ The healer lab plays Discipline with the class's heal choices: **Penance** on th
 
 Healing capacity 0.65 (the raid damage it heals through in this project's healer lab), 357 healing per second. Healers are not in the community simulator.
 
-**The gear** (average item level: Pre-BiS 60.5; Raid BiS 61.2; chosen by the stat weights this project's healer lab measures for this build, the healing capacity each stat adds; healers are in no community simulator, so this is our model; each item opens its Wowhead page, with where it drops and its enchant):
+**Gear: the three lists** (each list's own set for this build; each item opens its Wowhead page):
 
-| Slot | Pre-BiS | Raid BiS |
-|---|---|---|
-| Head | [Devout Crown](https://www.wowhead.com/forever/item=16693) · *Darkmaster Gandling, Scholomance*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11649) | [Devout Crown](https://www.wowhead.com/forever/item=16693) · *Darkmaster Gandling, Scholomance*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11649) |
-| Neck | [Wavefront Necklace](https://www.wowhead.com/forever/item=20685) · *Lord Skwol, Silithus* | [Wavefront Necklace](https://www.wowhead.com/forever/item=20685) · *Lord Skwol, Silithus* |
-| Shoulders | [Shroud of the Nathrezim](https://www.wowhead.com/forever/item=18720) · *Balnazzar, Stratholme* | [Devout Mantle](https://www.wowhead.com/forever/item=16695) · *Solakar Flamewreath, Blackrock Spire* |
-| Back | [Hide of the Wild](https://www.wowhead.com/forever/item=18510) · *Leatherworking* | [Hide of the Wild](https://www.wowhead.com/forever/item=18510) · *Leatherworking* |
-| Chest | [Embrace of the Wind Serpent](https://www.wowhead.com/forever/item=12462) · *Avatar of Hakkar, The Temple of Atal'Hakkar*<br>+ [Enchant Chest - Major Intellect](https://www.wowhead.com/forever/spell=19991) | [Embrace of the Wind Serpent](https://www.wowhead.com/forever/item=12462) · *Avatar of Hakkar, The Temple of Atal'Hakkar*<br>+ [Enchant Chest - Major Intellect](https://www.wowhead.com/forever/spell=19991) |
-| Wrist | [Devout Bracers](https://www.wowhead.com/forever/item=16697) · *Stratholme*<br>+ [Enchant Bracer - Healing Power](https://www.wowhead.com/forever/spell=23796) | [Flarecore Wraps](https://www.wowhead.com/forever/item=18263) · *Tailoring*<br>+ [Enchant Bracer - Healing Power](https://www.wowhead.com/forever/spell=23796) |
-| Hands | [Hands of the Exalted Herald](https://www.wowhead.com/forever/item=12554) · *Princess Moira Bronzebeard, Blackrock Depths* | [Hands of the Exalted Herald](https://www.wowhead.com/forever/item=12554) · *Princess Moira Bronzebeard, Blackrock Depths* |
-| Waist | [Wisdom of the Timbermaw](https://www.wowhead.com/forever/item=19047) · *Tailoring* | [Whipvine Cord](https://www.wowhead.com/forever/item=18327) · *Alzzin the Wildshaper, Dire Maul* |
-| Legs | [Padre's Trousers](https://www.wowhead.com/forever/item=18386) · *Illyanna Ravenoak, Dire Maul*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11649) | [Padre's Trousers](https://www.wowhead.com/forever/item=18386) · *Illyanna Ravenoak, Dire Maul*<br>+ [Lesser Arcane Amalgamation](https://www.wowhead.com/forever/item=11649) |
-| Feet | [Ogreseer Tower Boots](https://www.wowhead.com/forever/item=13282) · *Spirestone Lord Magus, Blackrock Spire*<br>+ [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) | [Ogreseer Tower Boots](https://www.wowhead.com/forever/item=13282) · *Spirestone Lord Magus, Blackrock Spire*<br>+ [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) |
-| Finger | [Warden's Signet of Resolve](https://www.wowhead.com/forever/item=275983) · *The Watchers reputation* | [Warden's Signet of Resolve](https://www.wowhead.com/forever/item=275983) · *The Watchers reputation* |
-| Finger | [Band of Mending](https://www.wowhead.com/forever/item=22334) · *Balnazzar, Stratholme* | [Cauterizing Band](https://www.wowhead.com/forever/item=19140) · *Majordomo Executus, Molten Core* |
-| Trinket | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) · *Ambassador Flamelash, Blackrock Depths* | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) · *Ambassador Flamelash, Blackrock Depths* |
-| Trinket | [Mindtap Talisman](https://www.wowhead.com/forever/item=18371) · *Magister Kalendris, Dire Maul* | [Mindtap Talisman](https://www.wowhead.com/forever/item=18371) · *Magister Kalendris, Dire Maul* |
-| Main hand | [Gift of the Elven Magi](https://www.wowhead.com/forever/item=13360) · *Balnazzar, Stratholme*<br>+ [Enchant Weapon - Healing Power](https://www.wowhead.com/forever/spell=22748) | [Redemption](https://www.wowhead.com/forever/item=22406) · *Cannon Master Willey, Stratholme*<br>+ [Enchant Weapon - Healing Power](https://www.wowhead.com/forever/spell=22748) |
-| Off hand | [Tome of Divine Right](https://www.wowhead.com/forever/item=22319) · *Mor Grayhoof, Blackrock Spire* | - |
-| Ranged/relic | [Wand of Eternal Light](https://www.wowhead.com/forever/item=22254) · *Dark Coffer, Blackrock Depths* | [Wand of Eternal Light](https://www.wowhead.com/forever/item=22254) · *Dark Coffer, Blackrock Depths* |
+#### Easy Pre-BiS
 
-*Molten Core is not in Forever: no raid is open yet, and the raids of 2026-12-09 are The Barrow Deeps, Hyjal Summit and Onyxia's Lair. These sets still count raid gear (Pre-BiS: Enchant Weapon - Healing Power (Molten Core); Raid BiS: Flarecore Wraps, Cauterizing Band, Enchant Weapon - Healing Power (Molten Core)). The gear lists are being made again.*
+*dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.2.
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Bad Hat](https://www.wowhead.com/forever/item=260212) | quest: Deadliest Catch, Azshara | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Neck | [Tooth of Gnarr](https://www.wowhead.com/forever/item=13141) | General Drakkisath, Blackrock Spire, about 25% a run | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) (needs Pyrite x4, Rosecap x4) |
+| Shoulders | [Shroud of the Nathrezim](https://www.wowhead.com/forever/item=18720) | Grand Crusader Dathrohan, Stratholme, about 17% a run | - |
+| Back | [Amplifying Cloak](https://www.wowhead.com/forever/item=18350) | Magister Kalendris, Dire Maul, about 15% a run | - |
+| Chest | [Robes of the Exalted](https://www.wowhead.com/forever/item=13346) | Baron Rivendare, Stratholme, about 14% a run | - |
+| Wrist | [Wyrmthalak's Shackles](https://www.wowhead.com/forever/item=13958) | quest: Maxwell's Mission (Alliance) or quest: Warlord's Command (Horde) | [Enchant Bracer - Mana Regeneration](https://www.wowhead.com/forever/spell=23795) (needs Essence of Water x2; Argent Dawn, Honored) |
+| Hands | [Hands of the Exalted Herald](https://www.wowhead.com/forever/item=12554) | Princess Moira Bronzebeard, Blackrock Depths, about 20% a run | - |
+| Waist | [Whipvine Cord](https://www.wowhead.com/forever/item=18327) | Alzzin the Wildshaper, Dire Maul, about 18% a run | - |
+| Legs | [Padre's Trousers](https://www.wowhead.com/forever/item=18386) | Illyanna Ravenoak, Dire Maul, about 19% a run | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Feet | [Faith Healer's Boots](https://www.wowhead.com/forever/item=22247) | Warchief Rend Blackhand, Blackrock Spire, about 16% a run | - |
+| Finger | [Emerald Flame Ring](https://www.wowhead.com/forever/item=18395) | Prince Tortheldrin, Dire Maul, about 17% a run | - |
+| Finger | [Rosewine Circle](https://www.wowhead.com/forever/item=13178) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
+| Trinket | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) | Ambassador Flamelash, Blackrock Depths, about 23% a run | - |
+| Trinket | [Mindtap Talisman](https://www.wowhead.com/forever/item=18371) | Magister Kalendris, Dire Maul, about 17% a run | - |
+| Main hand | [Gift of the Elven Magi](https://www.wowhead.com/forever/item=13360) | Grand Crusader Dathrohan, Stratholme, about 17% a run | [Enchant Weapon - Mighty Spirit](https://www.wowhead.com/forever/spell=23797) (Thorium Brotherhood, Honored) |
+| Off hand | [Penelope's Rose](https://www.wowhead.com/forever/item=15805) | quest: Kirtonos the Herald | [Enchant Off-Hand - Wisdom](https://www.wowhead.com/forever/spell=1219579) (needs Essence of Air, Essence of Water) |
+| Ranged/relic | [Cairnstone Sliver](https://www.wowhead.com/forever/item=9654) | quest: The Morrow Stone | - |
+
+
+#### True Pre-BiS
+
+*everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 60.4.
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Virtuous Crown](https://www.wowhead.com/forever/item=226947) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Neck | [Jeweled Amulet of Cainwyn](https://www.wowhead.com/forever/item=1443) *(an epic only the auction house sells (a world drop); otherwise [Tempest Talisman](https://www.wowhead.com/forever/item=18317), about 0.5% less)* | world drop: the auction house, about 100 gold | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) (needs Pyrite x4, Rosecap x4) |
+| Shoulders | [Virtuous Mantle](https://www.wowhead.com/forever/item=226951) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | - |
+| Back | [Hide of the Wild](https://www.wowhead.com/forever/item=18510) | crafted, Leatherworking | - |
+| Chest | [Embrace of the Wind Serpent](https://www.wowhead.com/forever/item=12462) | Shade of Hakkar, The Temple of Atal'Hakkar, about 1.6% a run | [Enchant Chest - Major Intellect](https://www.wowhead.com/forever/spell=19991) |
+| Wrist | [Virtuous Bracers](https://www.wowhead.com/forever/item=226949) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Bracer - Healing Power](https://www.wowhead.com/forever/spell=23796) (needs Living Essence x6; Argent Dawn, Revered) |
+| Hands | [Virtuous Mitts](https://www.wowhead.com/forever/item=226950) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Waist | [Virtuous Belt](https://www.wowhead.com/forever/item=226948) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | - |
+| Legs | [Padre's Trousers](https://www.wowhead.com/forever/item=18386) | Illyanna Ravenoak, Dire Maul, about 19% a run | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Feet | [Virtuous Sandals](https://www.wowhead.com/forever/item=226952) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) |
+| Finger | [Band of Mending](https://www.wowhead.com/forever/item=22334) | Grand Crusader Dathrohan, Stratholme, about 2.0% a run | - |
+| Finger | [Emerald Flame Ring](https://www.wowhead.com/forever/item=18395) | Prince Tortheldrin, Dire Maul, about 17% a run | - |
+| Trinket | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) | Ambassador Flamelash, Blackrock Depths, about 23% a run | - |
+| Trinket | [Mindtap Talisman](https://www.wowhead.com/forever/item=18371) | Magister Kalendris, Dire Maul, about 17% a run | - |
+| Main hand | [Glowing Brightwood Staff](https://www.wowhead.com/forever/item=812) *(no raced alternative in the records)* | world drop: the auction house, about 130 gold | [Enchant 2H Weapon - Mighty Healing Power](https://www.wowhead.com/forever/spell=1248636) (needs Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4) |
+| Ranged/relic | [Oblivion's Touch](https://www.wowhead.com/forever/item=18761) | Death Knight Darkreaver, Scholomance, about 25% a run | - |
+
+
+#### True BiS
+
+*everything obtainable: True Pre-BiS plus raid content open now (today only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, open on 2026-12-09); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 61.2. It differs from True Pre-BiS in Neck (Wavefront Necklace, a summoned Abyssal lord's drop).
+
+| Slot | Item | From | Enchant |
+|---|---|---|---|
+| Head | [Virtuous Crown](https://www.wowhead.com/forever/item=226947) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Neck | [Wavefront Necklace](https://www.wowhead.com/forever/item=20685) *(a summoned Abyssal lord's drop: a group fight; otherwise [Tooth of Gnarr](https://www.wowhead.com/forever/item=13141), not raced)* | Lord Skwol, Silithus (a summoned Abyssal lord: wear the Twilight Trappings and the Ring of Lordship at a Greater Wind Stone; a group fight), about 32% a kill by Classic's counts | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) (needs Pyrite x4, Rosecap x4) |
+| Shoulders | [Virtuous Mantle](https://www.wowhead.com/forever/item=226951) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | - |
+| Back | [Hide of the Wild](https://www.wowhead.com/forever/item=18510) | crafted, Leatherworking | - |
+| Chest | [Embrace of the Wind Serpent](https://www.wowhead.com/forever/item=12462) | Shade of Hakkar, The Temple of Atal'Hakkar, about 1.6% a run | [Enchant Chest - Major Intellect](https://www.wowhead.com/forever/spell=19991) |
+| Wrist | [Virtuous Bracers](https://www.wowhead.com/forever/item=226949) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Bracer - Healing Power](https://www.wowhead.com/forever/spell=23796) (needs Living Essence x6; Argent Dawn, Revered) |
+| Hands | [Handguards of Conviction](https://www.wowhead.com/forever/item=273925) *(a raid reward, from 2026-12-09; otherwise [Virtuous Mitts](https://www.wowhead.com/forever/item=226950), not raced)* | a raid of 2026-12-09, Tailoring | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Waist | [Virtuous Belt](https://www.wowhead.com/forever/item=226948) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | - |
+| Legs | [Padre's Trousers](https://www.wowhead.com/forever/item=18386) | Illyanna Ravenoak, Dire Maul, about 19% a run | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Feet | [Virtuous Sandals](https://www.wowhead.com/forever/item=226952) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) |
+| Finger | [Band of Mending](https://www.wowhead.com/forever/item=22334) | Grand Crusader Dathrohan, Stratholme, about 2.0% a run | - |
+| Finger | [Emerald Flame Ring](https://www.wowhead.com/forever/item=18395) | Prince Tortheldrin, Dire Maul, about 17% a run | - |
+| Trinket | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) | Ambassador Flamelash, Blackrock Depths, about 23% a run | - |
+| Trinket | [Mindtap Talisman](https://www.wowhead.com/forever/item=18371) | Magister Kalendris, Dire Maul, about 17% a run | - |
+| Main hand | [Glowing Brightwood Staff](https://www.wowhead.com/forever/item=812) *(no raced alternative in the records)* | world drop: the auction house, about 130 gold | [Enchant 2H Weapon - Mighty Healing Power](https://www.wowhead.com/forever/spell=1248636) (needs Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4) |
+| Ranged/relic | [Torch of Light](https://www.wowhead.com/forever/item=279246) *(a raid reward, from 2026-12-09; otherwise [Oblivion's Touch](https://www.wowhead.com/forever/item=18761), not raced)* | a raid of 2026-12-09, Enchanting | - |
+
+
+*Healer sets are chosen by the stat weights of this project's healer lab (healers are in no community simulator), with the lists' pools and rules and each list taking the list below's set when that is better; not yet for healers: set bonuses and item effects (the lab does not value them), no-PvP and faction sets, a check against published lists (the next pass).*
 
 ## Other builds of this spec
 
@@ -75,7 +128,7 @@ Healing capacity 0.65 (the raid damage it heals through in this project's healer
 - Discipline/Holy — Smite (31/17/3): 30+ points in Discipline, but it plays as the [Smite](smite.md); it is ranked there
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-11-23 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.70753; spell numbers: client 1.60.1.70938). Simulations, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-01 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.70753; spell numbers: client 1.60.1.70938). Simulations, not in-game measurements. Do not hand-edit.*
 
-*The live client is 1.60.1.71037 (2026-11-20); these pages are on 1.60.1.70938; an update follows. Vampiric Embrace heals the party for 10% of your Shadow damage since client 1.60.1.71037 (20% before; you still get 20%); the raid numbers here predate it.*
+*The live client is 1.60.1.71139 (2026-11-25); the spell and talent text these pages quote is on 1.60.1.70938; an update follows.*
 

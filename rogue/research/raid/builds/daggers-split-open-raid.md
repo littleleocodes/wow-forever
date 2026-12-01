@@ -63,7 +63,7 @@ The Daggers (split) (an Assassination/Combat hybrid) raid build the open talent 
 
 ## Rank among our builds and the community simulator's
 
-**6 of 10** for `combat-daggers-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**6 of 10** for `combat-daggers-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
@@ -120,10 +120,9 @@ Damage by ability:
 | Ability | [`daggers-split-open-raid`](daggers-split-open-raid.md) |
 |---|---|
 | Auto Attack | 36% |
+| Item and consumable procs | 25% |
 | Eviscerate | 18% |
 | Sinister Strike | 16% |
-| spell 25349 | 13% |
-| spell 11337 | 12% |
 | Garrote | 2% |
 | Goblin Sapper Charge | 2% |
 | Shank | 2% |

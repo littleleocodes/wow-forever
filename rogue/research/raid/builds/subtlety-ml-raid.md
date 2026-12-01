@@ -52,7 +52,7 @@ The Subtlety build the machine-learning talent search found in a full raid (ever
 
 ## Rank among our builds and the community simulator's
 
-**1 of 4** for `subtlety-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 4** for `subtlety-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
@@ -136,9 +136,8 @@ Damage by ability:
 | Auto Attack | 26% |
 | Garrote | 14% |
 | Rupture | 12% |
+| Item and consumable procs | 9% |
 | Hemorrhage | 8% |
-| spell 25349 | 5% |
-| spell 11337 | 4% |
 | Ghostly Strike | 2% |
 | Goblin Sapper Charge | 1% |
 | Shank | 1% |

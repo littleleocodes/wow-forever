@@ -2,10 +2,10 @@
  "class": "warrior",
  "spec": "arms-2h-raid",
  "game": "forever",
- "date": "2026-11-23",
+ "date": "2026-11-24",
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "57df2a7a5",
+  "commit": "03b1a2c1e",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "125d59c4f975f5df",
@@ -97,29 +97,29 @@
    },
    "raid_spell_casts": {
     "1680": 17.807666666666666,
-    "412609": 84.08133333333333,
-    "1719": 1.0,
     "20662": 12.820333333333334,
-    "23894": 27.341666666666665,
-    "11567": 5.739,
+    "412609": 84.08133333333333,
     "2687": 2.091,
+    "1719": 1.0,
+    "7373": 55.898,
+    "11567": 5.739,
     "12328": 1.0,
-    "7373": 55.898
+    "23894": 27.341666666666665
    },
    "raid_casts": {
-    "Whirlwind": 17.807666666666666,
-    "Auto Attack": 62.96933333333334,
-    "Deep Wound": 84.08133333333333,
-    "Recklessness": 1.0,
-    "Mighty Rage Potion": 2.0,
-    "Execute": 12.820333333333334,
-    "OtherActionRageGain": 112.469,
-    "Bloodthirst": 27.341666666666665,
-    "Heroic Strike": 5.739,
     "item 13965": 1.0,
+    "Whirlwind": 17.807666666666666,
+    "Execute": 12.820333333333334,
+    "Mighty Rage Potion": 2.0,
+    "Deep Wound": 84.08133333333333,
     "Bloodrage": 2.091,
+    "Recklessness": 1.0,
+    "Auto Attack": 62.96933333333334,
+    "Hamstring": 55.898,
+    "Heroic Strike": 5.739,
+    "OtherActionRageGain": 112.469,
     "Death Wish": 1.0,
-    "Hamstring": 55.898
+    "Bloodthirst": 27.341666666666665
    },
    "raid_shares": {
     "Auto Attack": 0.2766,
@@ -131,7 +131,7 @@
     "Heroic Strike": 0.0335,
     "Hamstring": 0.0214
    },
-   "raid_fp": "75728ee8af3e8b56"
+   "raid_fp": "9fb6f532bf6caf4c"
   },
   {
    "label": "opt-arms-2h-raid-raid-dps",
@@ -154,30 +154,30 @@
     "max60": 992.6741282635982
    },
    "raid_spell_casts": {
-    "23894": 27.341666666666665,
-    "20662": 12.820333333333334,
     "412609": 84.08133333333333,
+    "1719": 1.0,
     "12328": 1.0,
+    "7373": 55.898,
     "1680": 17.807666666666666,
+    "23894": 27.341666666666665,
     "11567": 5.739,
     "2687": 2.091,
-    "7373": 55.898,
-    "1719": 1.0
+    "20662": 12.820333333333334
    },
    "raid_casts": {
-    "item 13965": 1.0,
-    "Bloodthirst": 27.341666666666665,
-    "Execute": 12.820333333333334,
+    "Auto Attack": 62.96933333333334,
     "OtherActionRageGain": 112.469,
     "Deep Wound": 84.08133333333333,
-    "Death Wish": 1.0,
-    "Whirlwind": 17.807666666666666,
     "Mighty Rage Potion": 2.0,
-    "Heroic Strike": 5.739,
-    "Bloodrage": 2.091,
+    "Recklessness": 1.0,
+    "Death Wish": 1.0,
     "Hamstring": 55.898,
-    "Auto Attack": 62.96933333333334,
-    "Recklessness": 1.0
+    "Whirlwind": 17.807666666666666,
+    "Bloodthirst": 27.341666666666665,
+    "Heroic Strike": 5.739,
+    "item 13965": 1.0,
+    "Bloodrage": 2.091,
+    "Execute": 12.820333333333334
    },
    "raid_shares": {
     "Auto Attack": 0.2726,
@@ -189,7 +189,7 @@
     "Heroic Strike": 0.0339,
     "Hamstring": 0.0217
    },
-   "raid_fp": "ecfc0b8d8df4f820"
+   "raid_fp": "f6cfc7783872fe85"
   },
   {
    "label": "fury-open-raid",
@@ -213,31 +213,31 @@
    },
    "raid_spell_casts": {
     "1329555": 2.4596666666666667,
-    "12328": 1.0,
-    "2687": 2.0646666666666667,
     "7373": 55.70433333333333,
-    "23894": 27.676,
     "20662": 12.824,
-    "412609": 84.406,
     "1719": 1.0,
+    "2687": 2.0646666666666667,
+    "412609": 84.406,
+    "23894": 27.676,
     "11567": 6.255,
+    "12328": 1.0,
     "1680": 18.087333333333333
    },
    "raid_casts": {
-    "item 13965": 1.0,
+    "Reckless Swings": 2.4596666666666667,
+    "Hamstring": 55.70433333333333,
+    "Execute": 12.824,
+    "Recklessness": 1.0,
+    "Bloodrage": 2.0646666666666667,
+    "Mighty Rage Potion": 2.0,
     "Auto Attack": 62.42033333333333,
     "OtherActionRageGain": 119.933,
-    "Reckless Swings": 2.4596666666666667,
-    "Death Wish": 1.0,
-    "Bloodrage": 2.0646666666666667,
-    "Hamstring": 55.70433333333333,
-    "Bloodthirst": 27.676,
-    "Execute": 12.824,
     "Deep Wound": 84.406,
-    "Mighty Rage Potion": 2.0,
-    "Recklessness": 1.0,
+    "Bloodthirst": 27.676,
     "Heroic Strike": 6.255,
-    "Whirlwind": 18.087333333333333
+    "Death Wish": 1.0,
+    "Whirlwind": 18.087333333333333,
+    "item 13965": 1.0
    },
    "raid_shares": {
     "Auto Attack": 0.2673,
@@ -249,7 +249,7 @@
     "Heroic Strike": 0.0365,
     "Hamstring": 0.0214
    },
-   "raid_fp": "ae30716b3dab8f35"
+   "raid_fp": "8c5482a4b73701c4"
   },
   {
    "label": "opt-arms-2h-raid-parse",
@@ -272,30 +272,30 @@
     "max60": 992.6741282635982
    },
    "raid_spell_casts": {
-    "2687": 2.091,
-    "1680": 17.807666666666666,
+    "23894": 27.341666666666665,
     "1719": 1.0,
+    "2687": 2.091,
     "11567": 5.739,
     "20662": 12.820333333333334,
     "12328": 1.0,
-    "23894": 27.341666666666665,
+    "412609": 84.08133333333333,
     "7373": 55.898,
-    "412609": 84.08133333333333
+    "1680": 17.807666666666666
    },
    "raid_casts": {
-    "Bloodrage": 2.091,
-    "Whirlwind": 17.807666666666666,
-    "Auto Attack": 62.96933333333334,
-    "Recklessness": 1.0,
-    "item 13965": 1.0,
-    "Heroic Strike": 5.739,
-    "Mighty Rage Potion": 2.0,
-    "Execute": 12.820333333333334,
-    "Death Wish": 1.0,
-    "OtherActionRageGain": 112.469,
     "Bloodthirst": 27.341666666666665,
+    "Mighty Rage Potion": 2.0,
+    "Recklessness": 1.0,
+    "Bloodrage": 2.091,
+    "Heroic Strike": 5.739,
+    "Execute": 12.820333333333334,
+    "Auto Attack": 62.96933333333334,
+    "OtherActionRageGain": 112.469,
+    "Death Wish": 1.0,
+    "Deep Wound": 84.08133333333333,
     "Hamstring": 55.898,
-    "Deep Wound": 84.08133333333333
+    "Whirlwind": 17.807666666666666,
+    "item 13965": 1.0
    },
    "raid_shares": {
     "Auto Attack": 0.2726,
@@ -307,7 +307,7 @@
     "Heroic Strike": 0.0339,
     "Hamstring": 0.0217
    },
-   "raid_fp": "c53c913b206e7b7f"
+   "raid_fp": "56537611a49ae961"
   },
   {
    "label": "sim preset: Fury",
@@ -330,32 +330,32 @@
     "max60": 948.1269393190938
    },
    "raid_spell_casts": {
-    "12328": 1.0,
-    "11567": 6.255,
-    "1680": 18.087333333333333,
-    "1719": 1.0,
-    "7373": 55.70433333333333,
-    "1329555": 2.4596666666666667,
-    "412609": 84.406,
     "23894": 27.676,
+    "20662": 12.824,
+    "7373": 55.70433333333333,
+    "1680": 18.087333333333333,
+    "12328": 1.0,
     "2687": 2.0646666666666667,
-    "20662": 12.824
+    "412609": 84.406,
+    "11567": 6.255,
+    "1329555": 2.4596666666666667,
+    "1719": 1.0
    },
    "raid_casts": {
+    "Bloodthirst": 27.676,
+    "Execute": 12.824,
     "OtherActionRageGain": 119.933,
-    "Death Wish": 1.0,
-    "Heroic Strike": 6.255,
-    "Whirlwind": 18.087333333333333,
-    "Recklessness": 1.0,
     "Hamstring": 55.70433333333333,
+    "Whirlwind": 18.087333333333333,
+    "Death Wish": 1.0,
     "Auto Attack": 62.42033333333333,
     "item 13965": 1.0,
-    "Reckless Swings": 2.4596666666666667,
-    "Deep Wound": 84.406,
-    "Bloodthirst": 27.676,
-    "Mighty Rage Potion": 2.0,
     "Bloodrage": 2.0646666666666667,
-    "Execute": 12.824
+    "Deep Wound": 84.406,
+    "Mighty Rage Potion": 2.0,
+    "Heroic Strike": 6.255,
+    "Reckless Swings": 2.4596666666666667,
+    "Recklessness": 1.0
    },
    "raid_shares": {
     "Auto Attack": 0.2661,
@@ -367,7 +367,7 @@
     "Heroic Strike": 0.0364,
     "Hamstring": 0.0215
    },
-   "raid_fp": "6f786e0854aed5cb"
+   "raid_fp": "f1ac2e4ff49a8730"
   },
   {
    "label": "sim preset: Fury Dragonkin/Giant",
@@ -390,32 +390,32 @@
     "max60": 948.1269393190938
    },
    "raid_spell_casts": {
-    "1680": 18.087333333333333,
-    "1719": 1.0,
-    "412609": 84.406,
-    "7373": 55.70433333333333,
-    "23894": 27.676,
     "2687": 2.0646666666666667,
+    "1680": 18.087333333333333,
+    "412609": 84.406,
     "1329555": 2.4596666666666667,
-    "12328": 1.0,
     "20662": 12.824,
-    "11567": 6.255
+    "12328": 1.0,
+    "1719": 1.0,
+    "23894": 27.676,
+    "11567": 6.255,
+    "7373": 55.70433333333333
    },
    "raid_casts": {
-    "Auto Attack": 62.42033333333333,
-    "Whirlwind": 18.087333333333333,
-    "Recklessness": 1.0,
-    "Deep Wound": 84.406,
-    "Hamstring": 55.70433333333333,
-    "Bloodthirst": 27.676,
     "Bloodrage": 2.0646666666666667,
-    "Reckless Swings": 2.4596666666666667,
-    "Mighty Rage Potion": 2.0,
+    "Whirlwind": 18.087333333333333,
+    "Auto Attack": 62.42033333333333,
+    "Deep Wound": 84.406,
     "OtherActionRageGain": 119.933,
+    "Reckless Swings": 2.4596666666666667,
+    "Execute": 12.824,
     "item 13965": 1.0,
     "Death Wish": 1.0,
-    "Execute": 12.824,
-    "Heroic Strike": 6.255
+    "Mighty Rage Potion": 2.0,
+    "Recklessness": 1.0,
+    "Bloodthirst": 27.676,
+    "Heroic Strike": 6.255,
+    "Hamstring": 55.70433333333333
    },
    "raid_shares": {
     "Auto Attack": 0.2661,
@@ -427,7 +427,7 @@
     "Heroic Strike": 0.0364,
     "Hamstring": 0.0215
    },
-   "raid_fp": "5ac5cb088b1fc4cd"
+   "raid_fp": "a79988b0b6939bb5"
   },
   {
    "label": "sim preset: Arms",
@@ -450,26 +450,26 @@
     "max60": 825.3460594328179
    },
    "raid_spell_casts": {
-    "2687": 2.309,
+    "7373": 59.760333333333335,
+    "1719": 1.0,
+    "1680": 16.407666666666668,
+    "412609": 84.30166666666666,
     "20662": 14.593666666666667,
     "21553": 20.639333333333333,
-    "1719": 1.0,
-    "7373": 59.760333333333335,
-    "1680": 16.407666666666668,
-    "412609": 84.30166666666666
+    "2687": 2.309
    },
    "raid_casts": {
-    "Bloodrage": 2.309,
-    "Execute": 14.593666666666667,
     "Auto Attack": 53.736666666666665,
     "Mighty Rage Potion": 2.0,
-    "Mortal Strike": 20.639333333333333,
-    "Recklessness": 1.0,
-    "item 13965": 1.0,
     "Hamstring": 59.760333333333335,
-    "Whirlwind": 16.407666666666668,
+    "Recklessness": 1.0,
     "OtherActionRageGain": 103.175,
-    "Deep Wound": 84.30166666666666
+    "item 13965": 1.0,
+    "Whirlwind": 16.407666666666668,
+    "Deep Wound": 84.30166666666666,
+    "Execute": 14.593666666666667,
+    "Mortal Strike": 20.639333333333333,
+    "Bloodrage": 2.309
    },
    "raid_shares": {
     "Auto Attack": 0.2784,
@@ -480,7 +480,7 @@
     "Deep Wound": 0.0869,
     "Hamstring": 0.0288
    },
-   "raid_fp": "250892b56a7ef1ba"
+   "raid_fp": "903fb73bfda9b3b4"
   },
   {
    "label": "sim preset: Fury 2H",
@@ -503,32 +503,32 @@
     "max60": 1000.723341053909
    },
    "raid_spell_casts": {
-    "1719": 1.0,
-    "412609": 84.406,
-    "1329555": 2.4596666666666667,
-    "11567": 6.255,
-    "20662": 12.824,
-    "7373": 55.70433333333333,
     "23894": 27.676,
+    "412609": 84.406,
+    "1719": 1.0,
+    "7373": 55.70433333333333,
     "1680": 18.087333333333333,
     "12328": 1.0,
-    "2687": 2.0646666666666667
+    "2687": 2.0646666666666667,
+    "20662": 12.824,
+    "1329555": 2.4596666666666667,
+    "11567": 6.255
    },
    "raid_casts": {
-    "Auto Attack": 62.42033333333333,
-    "Mighty Rage Potion": 2.0,
-    "Recklessness": 1.0,
-    "Deep Wound": 84.406,
-    "Reckless Swings": 2.4596666666666667,
-    "Heroic Strike": 6.255,
-    "Execute": 12.824,
-    "Hamstring": 55.70433333333333,
-    "item 13965": 1.0,
     "Bloodthirst": 27.676,
-    "Whirlwind": 18.087333333333333,
+    "Mighty Rage Potion": 2.0,
+    "Auto Attack": 62.42033333333333,
+    "Deep Wound": 84.406,
     "OtherActionRageGain": 119.933,
+    "Recklessness": 1.0,
+    "Hamstring": 55.70433333333333,
+    "Whirlwind": 18.087333333333333,
+    "item 13965": 1.0,
     "Death Wish": 1.0,
-    "Bloodrage": 2.0646666666666667
+    "Bloodrage": 2.0646666666666667,
+    "Execute": 12.824,
+    "Reckless Swings": 2.4596666666666667,
+    "Heroic Strike": 6.255
    },
    "raid_shares": {
     "Auto Attack": 0.2673,
@@ -540,7 +540,7 @@
     "Heroic Strike": 0.0365,
     "Hamstring": 0.0214
    },
-   "raid_fp": "b0aeab2cb6a95223"
+   "raid_fp": "19aa04baabd72687"
   }
  ]
 }

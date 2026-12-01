@@ -51,7 +51,7 @@ The Assassination build the machine-learning talent search found in a full raid 
 
 ## Rank among our builds and the community simulator's
 
-**3 of 5** for `assassination-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**3 of 5** for `assassination-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
@@ -100,10 +100,9 @@ Damage by ability:
 | Ability | [`assassination-ml-raid`](assassination-ml-raid.md) |
 |---|---|
 | Auto Attack | 41% |
+| Item and consumable procs | 21% |
 | Eviscerate | 17% |
 | Sinister Strike | 16% |
-| spell 25349 | 12% |
-| spell 11337 | 9% |
 | Goblin Sapper Charge | 2% |
 | Shank | 2% |
 | Garrote | 2% |

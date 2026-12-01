@@ -62,6 +62,8 @@ def main():
                     help="every damage page's pick, the ML records' too: their BiS weights were measured on the search's starting build "
                          "(2026-11-19: Frost's on the old 21/0/30 while the page shows 15/5/31)")
     ap.add_argument("--list", action="store_true", help=argparse.SUPPRESS)
+    ap.add_argument("--stems", nargs="*", default=None, help="(2026-12-01) only these <class>-<spec slug> rows, measured as with --all "
+                                                             "(the pick table's ruling 5: the rows whose build is not the page's pick)")
     a = ap.parse_args()
     classes = a.classes or "druid hunter mage paladin priest rogue shaman warlock warrior".split()
     if a.list:
@@ -90,10 +92,12 @@ def main():
             ml = json.loads(mlf.read_text(encoding="utf-8")) if mlf.exists() else {}
             bis = (ml.get("gear") or {}).get("bis") if isinstance((ml.get("gear") or {}).get("bis"), dict) else None
             builds = {x["id"] for x in json.loads((ROOT / cls / "research" / "talents" / "forever" / "proposed-builds.json").read_text(encoding="utf-8"))["builds"]}
-            covered = bool(bis and bis.get("weights")) and ml.get("best") in builds and stem in below
-            if covered and not a.all:
+            if a.stems is not None and stem not in a.stems:
                 continue
-            need_w = a.all or not (bis and bis.get("weights"))
+            covered = bool(bis and bis.get("weights")) and ml.get("best") in builds and stem in below
+            if covered and not a.all and a.stems is None:
+                continue
+            need_w = a.all or a.stems is not None or not (bis and bis.get("weights"))
             own = HERE / "gear_sets" / "forever" / "tiers" / f"{stem}-bis.gear.json"
             if bis and bis.get("gear"):
                 gear_path, why = bis["gear"], "the spec's ML record's BiS set"

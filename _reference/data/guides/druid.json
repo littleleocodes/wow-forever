@@ -4,29 +4,26 @@
  "guides": {
   "Balance": {
    "raid": {
-    "plan": "A raid Moonkin keeps **Insect Swarm** and **Moonfire** ticking on the boss and casts **Starfire** the rest of the time. **Moonkin Form** goes up before the pull, and **Innervate** is your mana button.",
+    "plan": "Balance was reworked in a later patch; this page reflects game build 71037. The rotation weaves **Wrath** to trigger **Eclipse** for **Starfire**, keeping **Moonfire** and **Insect Swarm** up: about two **Starfire** to one **Wrath**. A full guide follows the next data update.",
     "why": [
-     "**Moonkin Form** first (the rotation shifts 10 seconds before the pull) and for the whole fight: it gives all party or raid members within 45 yards 3% spell critical strike chance and doubles how often **Omen of Clarity** makes your next spell free. A feral druid's **Leader of the Pack** adds melee and ranged crit instead of competing with it, and you cannot heal while in the form.",
-     "**Insect Swarm** and **Moonfire** each do close to a fifth of your damage for one instant cast every 14 to 15 seconds (**Nature's Splendor** makes them last that long, **Genesis** adds 2% to their ticks a point, 10% at 5 points). Recast each one the moment it runs out, not before: recasting a running one throws away the ticks it had left.",
-     "Both sit at the top of the list, above your cooldowns, and when both are due **Moonfire** goes first: its direct hit lands at once and can crit into **Nature's Grace** for the next **Starfire**. The rotation search of 2026-11-01 measured that order about 0.5% better in a full raid than the old **Insect Swarm** first.",
-     "**Starfire** is your filler and about two thirds of your damage. It beats **Wrath** per second of casting at any gear: 350 to 412 damage plus all of your spell power in 3 seconds with **Improved Starfire**, against 92 to 102 plus 57% of it in 2 seconds. The raid build takes no **Eclipse**, so the list's one **Wrath** line (a weave for an Eclipse build) never fires.",
-     "Critical strikes feed the filler: **Vengeance** doubles their bonus damage, and every critical hit from **Starfire** or **Moonfire**'s first hit triggers **Nature's Grace**, 10% faster casts and global cooldown for 3 seconds.",
-     "**Innervate** at 10% mana: for 20 seconds your mana regeneration is five times higher and all of it continues while you cast (6-minute cooldown). The 2026-11-01 search moved it down from 30% (about 0.2% better in a full raid): pressed late, none of it is wasted on a full bar. With a raid's Blessing of Wisdom and Mana Spring you need it in about 1 fight in 10."
+     "**Moonkin Form** for the whole fight: it gives all party or raid members within 45 yards 3% spell critical strike chance and doubles how often **Omen of Clarity** makes your next spell free. You cannot heal while in the form.",
+     "**Moonfire** whenever it is off the boss, then **Insect Swarm** whenever it is off: 13 and 12 casts a fight, 16% and 15% of your damage. Recast each one when it runs out, not before: recasting a running one throws away the ticks it had left.",
+     "**Starfire** while **Eclipse** is up: your **Wrath** casts build it, and the list casts **Starfire** for as long as it lasts. 44 casts a fight, 55% of your damage.",
+     "**Wrath** fills every other gap and is the cast you start before the pull: 25 casts a fight, 14% of your damage.",
+     "**Innervate** when your mana runs low: in a full raid, with Blessing of Wisdom and Mana Spring, about one fight in three."
     ],
     "caveats": [
      "Moving: **Starfire** needs 3 seconds standing still. Refresh **Insect Swarm** or **Moonfire** while you move, then go back to **Starfire**.",
-     "Damage taken pushes your casts back. **Nature's Focus** gives you a 14% chance a point (70% at 5 points) to ignore each push, and **Barkskin** (1-minute cooldown) stops pushback for 15 seconds without slowing your casts as it did in Classic: press it when the raid is taking damage.",
-     "Without raid mana buffs (a small group, or alone) you run short. The training-dummy rotation then casts rank 1 **Starfire** (95 mana) whenever a full one is out of reach, which the simulator measured better than waiting for mana.",
-     "**Eclipse** (each **Wrath** takes up to 0.5 seconds off your next 2 **Starfire** casts, at 3 points) is not in the raid build despite its name, The list carries a guarded **Wrath** weave for an Eclipse build (about 7% better for such a build in the simulator, 2026-11-20), which never fires for this one; that Eclipse build is not a page build."
+     "Damage taken pushes your casts back. **Nature's Focus** gives you a 14% chance a point (70% at 5 points) to ignore each push, and **Barkskin** (1-minute cooldown) stops pushback for 15 seconds without slowing your casts as it did in Classic: press it when the raid is taking damage."
     ],
     "diverge": [
      "When the boss will die before a 3-second **Starfire** can land, cast an instant **Moonfire** instead: its first hit lands at once.",
-     "In the last 10 seconds of a fight, skip a new **Insect Swarm**: most of its 14 seconds would tick on nothing. The simulator measured that 0.2% better on the training dummy.",
-     "On a pack that will live a while, **Hurricane** hits every enemy in the area each second for 10 seconds (1,495 mana); the list itself is for one target.",
+     "In the last 10 seconds of a fight, skip a new **Insect Swarm**: most of its ticks would land on nothing.",
+     "On four or more enemies the list casts **Hurricane**: it hits every enemy in the area each second for 10 seconds.",
      "If you end fights with mana to spare, your raid may want **Innervate** on a healer instead: it works on any target."
     ],
     "rotations": {
-     "balance-dps": "4c3ea7b1c4d9"
+     "balance-dps": "ab3b127f4333"
     },
     "written": "2026-11-11"
    },
@@ -58,7 +55,7 @@
   },
   "Feral Combat": {
    "raid": {
-    "plan": "A raid cat opens from **Prowl** with **Ravage**, keeps **Rip** and **Rake** bleeding on the boss, turns mana into energy with **Shifting Power**, fills with **Shred** from behind and spends high energy on **Ferocious Bite**. This is the official simulator's own Feral rotation (again since 2026-11-20, when it beat ours by 0.8% on this build; the version of 2026-11-23 is one flat list where the earlier one picked a group by the number of targets and the points in **Blood Frenzy**, and on one boss it presses the same); the conditions it names (the lines marked \"timing: see below\") are explained here. In a 3-minute raid fight: **Shred** 47 casts, **Shifting Power** 22, **Rake** 19, **Rip** 14, **Ferocious Bite** 3; **Rip** 25% of the damage, **Shred** 24%, white swings 23%, **Rake** 16%.",
+    "plan": "A raid cat opens from **Prowl** with **Ravage**, keeps **Rip** and **Rake** bleeding on the boss, turns mana into energy with **Shifting Power**, fills with **Shred** from behind and spends high energy on **Ferocious Bite**. This is the official simulator's own Feral rotation (again since 2026-11-20, when it beat ours by 0.8% on this build; the version of 2026-11-23 is one flat list where the earlier one picked a group by the number of targets and the points in **Blood Frenzy**, and on one boss it presses the same); the conditions it names (the lines marked \"timing: see below\") are explained here. In a 3-minute raid fight: **Shred** 47 casts, **Shifting Power** 22, **Rake** 19, **Rip** 14, **Ferocious Bite** 7; **Rip** 25% of the damage, **Shred** 24%, white swings 23%, **Rake** 16%.",
     "why": [
      "The opener: **Prowl** before the pull and **Dash** to close in, then **Ravage** while still prowling, from behind: 435% weapon damage plus 98 and a combo point. The rotation drops **Prowl** instead when the approach is too long for the opener to land.",
      "**Rip** (\"Rip due\"): put it back up as soon as it falls off. With this build's 2 points in **Blood Frenzy** and **Shifting Power** that is at 5 combo points, or at 4 when one more **Shred** would not leave the energy for **Rip** on the next global cooldown, and not with under 8 seconds of the fight left. **Rend and Tear** adds 15% to your melee abilities on a bleeding target.",

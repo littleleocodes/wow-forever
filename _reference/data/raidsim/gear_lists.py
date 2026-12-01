@@ -106,7 +106,8 @@ STANDING_FROM = ("the standing, in this order: the client's MinReputation when s
 # (kind, lists, what it is, where the fact comes from): items
 ITEM_KINDS = [
     ("dungeon_drop_easy", ALL3, "a named creature's drop in a dungeon at about one run in twelve or better by live drop counts where there are "
-     "enough (300 kills of the creature: 8% a kill times its share of runs; lists-2026-11-25, the audit session's ruling 2), otherwise "
+     "enough (300 kills of the creature: 8% a run, its kill rate times its share of runs; lists-2026-11-25, the audit session's ruling 2; "
+     "per run since 2026-11-30, the audit session: the bar had been scaled by the share too), otherwise "
      "Classic's table at 10% a run or more (since 2026-11-23b, the user's approval: the "
      "chance a kill times the creature's chance to be in the run, every such creature of the dungeon together; the Blackrock Depths "
      "arena's six bosses one run in six, the rule's figure; a key or event boss every group can do counts as there; before, 5% a kill), "
@@ -147,8 +148,12 @@ ITEM_KINDS = [
      "Tarnished Undermine Reals from the bosses of Blackrock Depths, Blackrock Spire, Scholomance, Stratholme and the Temple of "
      "Atal'Hakkar); the True lists until the Reals a boss drops are known (the audit session, 2026-11-23)",
      "database soldBy; Wowhead Forever's vendor and currency pages, read by the audit session 2026-11-23"),
-    ("auction", TRUE2, "no source in the database, binds when equipped and Classic's world creatures drop it: the auction house",
-     "bind type (client ItemSparse, else Classic item_template); cmangos mob_loot.csv"),
+    ("auction", TRUE2, "no source in the database, binds when equipped and Classic's world creatures drop it: the auction house; or "
+     "(2026-11-30, the audit session's ruling: an item listed on the auction house is seen on the live game; \"never seen\" needs both no "
+     "Wowhead source and no auction listing) no source on the live game's data and listed in the user's auction history (an item-sources.json "
+     "auction fact): the True lists, never Easy; the page prints its usual price",
+     "bind type (client ItemSparse, else Classic item_template); cmangos mob_loot.csv; item-sources.json auction facts from "
+     "characters/cache/market-110.json"),
     ("vetted", TRUE2, "no source in the database, used by a launch or pre-raid preset of the simulator, item level 70 at most",
      "the simulator's presets"),
     ("onyxia", BIS, "Onyxia's Lair: her quest rewards (Dragonslayer's Signet, Onyxia Tooth Pendant, Onyxia Blood Talisman), her drops "
@@ -163,8 +168,12 @@ ITEM_KINDS = [
      "database drop zone / quest zone; cmangos reagents; gear_opt.PHASE1_RAID_MADE"),
     ("later_raid", NONE, "Blackwing Lair, Zul'Gurub, Ahn'Qiraj, Naxxramas: drops, quest rewards, crafts from their materials",
      "database zone; gear_opt.LATER_PREFIXES"),
-    ("world_boss", NONE, "a world boss's drop (Azuregos, Kazzak, the Dragons of Nightmare): a raid, and none is in the game",
-     "gear_opt.WORLD_BOSSES"),
+    ("world_boss", NONE, "a world boss's drop (Azuregos, Kazzak, the Dragons of Nightmare): a raid, and none is in the game; since "
+     "2026-12-01 any boss-class creature outside a dungeon or raid instance whose content is not live (boss_kind)",
+     "gear_opt.WORLD_BOSSES; boss_kind (the creature's classification, item-sources.json)"),
+    ("summon_boss", BIS, "a summoned boss of live content outside any instance (the Silithus wind stones' Abyssal Council: LIVE_SUMMONS): "
+     "raid-class, so True BiS only (2026-12-01, the user: \"I would count them as raids\", of the lords)",
+     "boss_kind; LIVE_SUMMONS"),
     ("event", NONE, "events: the Scourge Invasion's bosses, the Darkmoon Faire's vendors, items the client ties to a holiday",
      "gear_opt.EVENT_NPCS; client RequiredHoliday"),
     ("later", NONE, "later content: the database's phase 2, a later reputation (Brood of Nozdormu), a later quest (Paragons of Power, "
@@ -190,7 +199,50 @@ ITEM_KINDS.append(("pvp_honor", TRUE2, "an honor purchase with no rank and no st
 ITEM_KINDS.append(("container", TRUE2, "inside a container whose own source is not placed (item-sources.json: the audit session's ruling of "
                    "2026-11-24, the True lists until the container is read)", "Wowhead's Forever item page (contained-in-item)"))
 ITEM_LISTS = {k: l for k, l, _, _ in ITEM_KINDS}
-ADDED_KINDS = {"quest": "quest", "dungeon_drop_easy": "dungeon_drop_easy", "dungeon_drop": "dungeon_drop", "world_drop": "world_drop",
+
+# (2026-12-01) THE BOSS RULE. A drop from a boss-class creature (classification 3) outside any dungeon or raid instance is raid-class:
+# allowed in True BiS while its content is live (LIVE_SUMMONS), else in no list (world_boss), and never in True Pre-BiS or Easy Pre-BiS.
+# The user's word, of the summoned Abyssal lords (2026-12-01 ~12:15, through the audit session): "Yes, I haven't seen anyone do them or
+# even streamers or content creators. I believe they are pretty difficult to do so I would count them as raids". The user's reading (1)
+# of 2026-11-23, "world bosses are raids", had been implemented as six ids (gear_opt.WORLD_BOSSES), and the live-record path
+# (added_sources) never consulted them: this rule covers both paths. Classification comes from item-sources.json's facts (Wowhead
+# Forever's pages, the only record that carries it). Test cases: 6109 Azuregos, 12397 Lord Kazzak, 14887-14890 the Dragons of Nightmare
+# (world_boss); 15203 Prince Skaldrenox, 15305 Lord Skwol (summon_boss); 10997 Cannon Master Willey (inside Stratholme: no change).
+# The Abyssal LORDS (15203, 15204, 15205, 15305) are raids on the user's word; the DUKES (15206, 15207, 15208, 15220, about five players)
+# are treated the same by this rule's reach and the audit session's extension, NOT the user's word (no list holds a duke-only item today).
+LIVE_SUMMONS = {15203, 15204, 15205, 15305, 15206, 15207, 15208, 15220}
+# Classic's Gates of Ahn'Qiraj war bosses: they spawn only in that event, and Forever has no Ahn'Qiraj; Wowhead's "Forever" counts for them
+# are Classic's (the audit session, 2026-12-01): no source at all, as the event set
+WAR_BOSSES = {15818, 15740, 15741, 15742}
+
+
+def npc_class():
+    """{npc: classification} from item-sources.json's facts."""
+    global _NPC_CLASS
+    try:
+        return _NPC_CLASS
+    except NameError:
+        pass
+    _NPC_CLASS = {}
+    p = pathlib.Path(__file__).resolve().parent / "item-sources.json"
+    if p.exists():
+        for r in json.load(open(p, encoding="utf-8")).get("items", {}).values():
+            for f in r.get("facts") or []:
+                if f.get("npc") and f.get("classification") is not None:
+                    _NPC_CLASS[int(f["npc"])] = f["classification"]
+    return _NPC_CLASS
+
+
+def boss_kind(npc, classification=None):
+    """The boss rule for a drop outside any dungeon or raid instance: "event" for the war bosses, "summon_boss" for a live summon,
+    "world_boss" for any other boss-class creature, None for an ordinary world drop."""
+    if npc in WAR_BOSSES:
+        return "event"
+    cl = classification if classification is not None else npc_class().get(int(npc)) if npc else None
+    if cl == 3 or npc in LIVE_SUMMONS:
+        return "summon_boss" if npc in LIVE_SUMMONS else "world_boss"
+    return None
+ADDED_KINDS = {"auction": "auction", "quest": "quest", "dungeon_drop_easy": "dungeon_drop_easy", "dungeon_drop": "dungeon_drop", "world_drop": "world_drop",
                "vendor": "vendor", "craft_recipe_not_found": "craft", "container": "container", "onyxia": "onyxia",
                "molten_core": "molten_core", "later_raid": "later_raid", "rep_above_honored": "rep_above_honored"}
 
@@ -289,6 +341,10 @@ def added_sources():
         ks = []
         for f in r.get("facts") or []:
             k = ADDED_KINDS.get(f.get("kind"))
+            if f.get("npc") in WAR_BOSSES:   # (2026-12-01, the boss rule) no source at all
+                k = "event"
+            elif k == "world_drop" and f.get("npc"):   # the boss rule on the live-record path (it had never met WORLD_BOSSES)
+                k = boss_kind(int(f["npc"]), f.get("classification")) or k
             if k:
                 ks.append((k, f"{f.get('name')} (item-sources.json: {f.get('placed') or 'Wowhead'}"
                               + (f", {f['objectives']}" if f.get("objectives") else "") + ")"))
@@ -327,6 +383,10 @@ def context(G, Tm, zones, repo):
         return _CTX[key]
     raw = json.load(open(pathlib.Path(repo) / "assets" / "database" / "db.json", encoding="utf-8"))
     npcs = {n["id"]: n.get("name") for n in raw.get("npcs", [])}
+    # (2026-12-01, the audit session's ruling) an item's brackets: the same name, item type, armor type, hand and weapon type, quality
+    brackets = {}
+    for it_ in raw.get("items", []):
+        brackets.setdefault(bracket_key(it_), []).append(it_)
     cm = Tm.CMANGOS
     # drop chances (2026-11-23, the audit session's G13): dungeon_loot.csv, every creature with loot spawned in a dungeon or spawned nowhere
     # and every chest, by CMaNGOS's rules (dungeon_drops.csv, the planner's, holds spawned creatures at 1% or more only)
@@ -398,7 +458,7 @@ def context(G, Tm, zones, repo):
            "quests": quests, "reagents": reagents,
            "world_loot": world_loot, "quest_rep": quest_rep, "taught": taught, "bind": BT.load(), "client_reagents": BT.reagents(),
            **_enchant_data(cm),
-           "ubrs_quests": ubrs_quests, "professions": professions(repo), "added": added_sources(), "added_facts": added_facts(), "quest_raid": quest_raid(), **live_records()}
+           "ubrs_quests": ubrs_quests, "professions": professions(repo), "added": added_sources(), "added_facts": added_facts(), "quest_raid": quest_raid(), "brackets": brackets, **live_records()}
     _CTX[key] = ctx
     return ctx
 
@@ -691,6 +751,15 @@ def item_kinds(it, ctx):
                     k_ = "molten_core"
                 elif mats_ & set(ONY_MATS):
                     k_ = "onyxia"
+            if k_ == "dungeon_drop_easy":   # (2026-11-30, the audit session) a one-in-six arena boss's drop meets the same per-run bar
+                for f_ in (ctx.get("added_facts") or {}).get(iid, []):
+                    if f_.get("kind") == "dungeon_drop_easy" and f_.get("name") in ARENA_BOSSES and d_.startswith(str(f_.get("name"))):
+                        live_ = (f_.get("outof") or 0) >= LIVE_MIN_KILLS and f_.get("count", -1) >= 0
+                        ch_ = f_["count"] / f_["outof"] if live_ else (f_.get("chance") or 0.0)
+                        run_ = per_run([(f_["name"], ch_, ARENA_SHARE)])
+                        if run_ < (LIVE_RUN_MIN if live_ else Tm.RUN_MIN) - 1e-9:
+                            k_ = "dungeon_drop"
+                            d_ = f"{d_}; {run_text(run_, [(f_['name'], ch_, ARENA_SHARE)])}, under Easy's bar"
             out_.append((k_, d_))
         return out_
     out, easy_src = [], []
@@ -701,7 +770,7 @@ def item_kinds(it, ctx):
             z, npc = zones.get(d.get("zoneId")), d.get("npcId")
             if npc in G.WORLD_BOSSES:
                 out.append(("world_boss", npcs.get(npc)))
-            elif npc in G.EVENT_NPCS:
+            elif npc in G.EVENT_NPCS or npc in WAR_BOSSES:
                 out.append(("event", npcs.get(npc)))
             elif z == MC_ZONE:
                 out.append(("molten_core", "drop"))
@@ -716,8 +785,9 @@ def item_kinds(it, ctx):
                 out.append(dungeon_kind(it, npc, z, d, ctx, info=inf))
                 if inf:
                     easy_src.append((len(out) - 1, inf))
-            else:
-                out.append(("world_drop", z or d.get("otherName") or "world"))
+            else:   # (2026-12-01) the boss rule: a boss-class creature outside the instances is raid-class
+                bk = boss_kind(npc)
+                out.append((bk, npcs.get(npc)) if bk else ("world_drop", z or d.get("otherName") or "world"))
         elif "quest" in s:
             q = s["quest"]
             zone, _, _ = ctx["quests"].get(int(q.get("id") or 0), (0, 0, 0))
@@ -839,7 +909,9 @@ def item_kinds(it, ctx):
             # (2026-11-25) one creature with enough live kills: its live rate a kill, times its share of runs, at 8% a kill
             (m, (c, a)), = parts.items()
             lr = lf[0]["count"] / lf[0]["outof"]
-            run, bar = per_run([(m, lr, a)]), LIVE_RUN_MIN * a
+            # (2026-11-30, the audit session) the bar is per run like every other boss drop's: LIVE_RUN_MIN * a had cancelled a one-in-six
+            # boss's appearance out (the Ring of Law's Grips at 3.7% a run read Easy against a bar of 1.33%)
+            run, bar = per_run([(m, lr, a)]), LIVE_RUN_MIN
             how = f"; live counts {lf[0]['count']}/{lf[0]['outof']} ({lr:.1%} a kill, Wowhead), Classic's table {c:.1%}"
         else:
             how = "; Classic's table" + (" (live counts too few)" if lf else "")
@@ -863,14 +935,40 @@ def item_kinds(it, ctx):
     return out
 
 
+def bracket_key(it):
+    return (it.get("name"), it.get("type"), it.get("armorType"), it.get("handType"), it.get("weaponType"), it.get("quality"))
+
+
+# (2026-12-01, the audit session's check) names left out of the rule: a top bracket needs a higher PvP rank than the bracket it would
+# supersede (the client's ItemSparse RequiredPVPRank: First Sergeant's Mail Wristguards 16532 and Plate Bracers 18429 rank 9 against
+# Forever's 272581 / 272580 at 0; Sergeant's Cloak 18461 rank 7 against 272451 at 0); deep-runs/bracket-check-1201.json
+BRACKET_EXCLUDED = {"First Sergeant's Mail Wristguards", "First Sergeant's Plate Bracers", "Sergeant's Cloak"}
+
+
+def higher_brackets(it, ctx):
+    """The item's higher brackets (2026-12-01, the audit session's ruling: the battleground quartermasters sell one item in level brackets,
+    Defiler's Lamellar Girdle at 28, 40, 48 and 58): the same bracket_key with a higher required level."""
+    lv = it.get("reqLvl") or 0
+    if it.get("name") in BRACKET_EXCLUDED:
+        return []
+    return [x for x in (ctx.get("brackets") or {}).get(bracket_key(it), []) if x["id"] != it["id"] and (x.get("reqLvl") or 0) > lv]
+
+
 def lists_of(it, ctx):
-    """The lists the item is in (a frozenset of "bis", "prebis", "dungeon")."""
+    """The lists the item is in (a frozenset of "bis", "prebis", "dungeon"). A lower bracket of an item is in no list a higher bracket of
+    it from the same source is in (2026-12-01, the audit session's ruling: same name, slot and source, a lower required level: superseded;
+    a level-60 list holds the top bracket it can)."""
     q = it.get("quality", 0)
     if q < 2 or q >= 5 or it["id"] in ctx["G"].SUSPECT_ITEMS:
         return NONE
-    out = set()
+    out, kinds = set(), set()
     for k, _ in item_kinds(it, ctx):
         out |= ITEM_LISTS[k]
+        kinds.add(k)
+    if out:   # a higher bracket supersedes only from the same source (a kind in common: the same quartermaster, the same craft)
+        for h in higher_brackets(it, ctx):
+            if kinds & {k for k, _ in item_kinds(h, ctx)}:
+                out -= lists_of(h, ctx)
     return frozenset(out)
 
 

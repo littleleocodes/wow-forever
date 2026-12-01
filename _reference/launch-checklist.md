@@ -49,6 +49,9 @@
 - [ ] Is there a cat Mangle rank? The demo talent is bear-only.
 - [ ] Rend and Tear rank scaling.
 
+**Balance — Raid (the simulator's Moonkin, Eclipse)** (`druid/research/raid/builds/balance-eclipse-preset-raid.md`)
+- [ ] Eclipse's trigger and Wrath's weave in Forever: check the rotation's Wrath-Starfire alternation against a combat log at launch.
+
 **Balance — Moonkin / Nature's Grace (simulator winner adopted 2026-09-26)** (`druid/research/raid/builds/balance-moonkin-raid.md`)
 - [ ] Moonfury per-rank value; Eclipse charge behaviour; whether Moonkin's crit aura stacks with Leader of the Pack (demo says exclusive).
 
@@ -230,6 +233,9 @@
 
 **Marksmanship — Raid (machine-learning search)** (`hunter/research/raid/builds/marksmanship-ml-raid.md`)
 - [ ] A machine-searched Marksmanship build: check it against the community's Marksmanship builds at launch.
+
+**Beast-Survival — Raid (the simulator's SV Melee 16/10/25, Raptor)** (`hunter/research/raid/builds/beast-survival-sv-melee-preset-raid.md`)
+- [ ] Whether a Raptor's melee keeps up in Forever raids (the simulator's pet model; the old pick plays without a pet).
 
 **Beast-Survival — Raid (open talent search)** (`hunter/research/raid/builds/beast-survival-open-raid.md`)
 - [ ] An open-search Beast-Survival build: check it against the community's Beast-Survival builds at launch.

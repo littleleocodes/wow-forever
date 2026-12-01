@@ -1,0 +1,261 @@
+{
+ "class": "warrior",
+ "entry": "arms-battle-raid",
+ "date": "2026-12-01",
+ "setting": "each build in its spec's prebis list's main set",
+ "target": "Beast",
+ "duration_variation": 15,
+ "sim": {
+  "repo": "~/.wow-forever-tools/wowsims-forever",
+  "commit": "03b1a2c1e",
+  "racials": "off",
+  "pet_normalize": true,
+  "patch_hash": "f0e226a0f3a7a656",
+  "simulator": "wowsims/forever",
+  "client": "1.60.1.71037",
+  "iterations": 10000,
+  "seeds": [
+   1,
+   2
+  ]
+ },
+ "results": [
+  {
+   "label": "arms-battle-raid",
+   "ours": true,
+   "spec": "Arms",
+   "dps": {
+    "page": 947.76,
+    "seed1": 947.9975968334444,
+    "seed2": 947.5212541042656
+   },
+   "raid_spell_casts": {
+    "21553": 23.5472,
+    "7373": 38.6473,
+    "2457": 1.0,
+    "1310222": 6.5719,
+    "20662": 9.9062,
+    "11574": 8.5847,
+    "412609": 70.2755,
+    "11585": 18.3853,
+    "2687": 2.0685,
+    "11605": 15.6353
+   },
+   "raid_casts": {
+    "Mortal Strike": 23.5472,
+    "Hamstring": 38.6473,
+    "Battle Stance": 1.0,
+    "Spearing Strike": 6.5719,
+    "Execute": 9.9062,
+    "OtherActionRageGain": 94.6955,
+    "Rend": 8.5847,
+    "Deep Wound": 70.2755,
+    "Overpower": 18.3853,
+    "Mighty Rage Potion": 2.0,
+    "Bloodrage": 2.0685,
+    "Slam": 15.6353,
+    "Auto Attack": 60.1916
+   },
+   "raid_shares": {
+    "Auto Attack": 0.247,
+    "Windfury Totem": 0.1693,
+    "Overpower": 0.1335,
+    "Mortal Strike": 0.1315,
+    "Slam": 0.0834,
+    "Execute": 0.0668,
+    "Deep Wound": 0.0503,
+    "Rend": 0.0407,
+    "Spearing Strike": 0.0219,
+    "spell 27655": 0.02,
+    "spell 23687": 0.0192,
+    "Hamstring": 0.0137,
+    "Dragonbreath Chili": 0.0027
+   },
+   "raid_fp": "48d13312096e5eb3",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis.gear.json",
+    "sha": "70a799d8be9a0821",
+    "content_sha": "8a6674394010726f",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "arms-community-parse",
+   "ours": true,
+   "spec": "Arms",
+   "dps": {
+    "page": 938.19,
+    "seed1": 938.5663962528815,
+    "seed2": 937.8100249188892
+   },
+   "raid_spell_casts": {
+    "2687": 2.0696,
+    "7373": 39.6294,
+    "11605": 15.6347,
+    "11585": 18.3688,
+    "20662": 8.9078,
+    "2457": 1.0,
+    "21553": 23.513,
+    "412609": 70.2148,
+    "1310222": 6.5719,
+    "11574": 8.581
+   },
+   "raid_casts": {
+    "Bloodrage": 2.0696,
+    "Hamstring": 39.6294,
+    "Slam": 15.6347,
+    "Overpower": 18.3688,
+    "OtherActionRageGain": 94.6437,
+    "Execute": 8.9078,
+    "Battle Stance": 1.0,
+    "Auto Attack": 60.1908,
+    "Mortal Strike": 23.513,
+    "Deep Wound": 70.2148,
+    "Mighty Rage Potion": 2.0,
+    "Spearing Strike": 6.5719,
+    "Rend": 8.581
+   },
+   "raid_shares": {
+    "Auto Attack": 0.2494,
+    "Windfury Totem": 0.1701,
+    "Overpower": 0.1347,
+    "Mortal Strike": 0.1327,
+    "Slam": 0.0842,
+    "Execute": 0.0584,
+    "Deep Wound": 0.0508,
+    "Rend": 0.0411,
+    "Spearing Strike": 0.0221,
+    "spell 27655": 0.0202,
+    "spell 23687": 0.0193,
+    "Hamstring": 0.0142,
+    "Dragonbreath Chili": 0.0027
+   },
+   "raid_fp": "8070a0a9b490e63d",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis.gear.json",
+    "sha": "70a799d8be9a0821",
+    "content_sha": "8a6674394010726f",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "arms-ml-raid",
+   "ours": true,
+   "spec": "Arms",
+   "dps": {
+    "page": 942.41,
+    "seed1": 942.4029545510166,
+    "seed2": 942.426881111056
+   },
+   "raid_spell_casts": {
+    "11585": 18.4092,
+    "21553": 23.6621,
+    "7373": 39.2776,
+    "2457": 1.0,
+    "11574": 8.5985,
+    "20662": 9.3338,
+    "1310222": 6.5776,
+    "2687": 2.0679,
+    "412609": 70.432,
+    "11605": 15.6618
+   },
+   "raid_casts": {
+    "Overpower": 18.4092,
+    "Mortal Strike": 23.6621,
+    "Hamstring": 39.2776,
+    "OtherActionRageGain": 93.8955,
+    "Mighty Rage Potion": 2.0,
+    "Battle Stance": 1.0,
+    "Auto Attack": 60.2102,
+    "Rend": 8.5985,
+    "Execute": 9.3338,
+    "Spearing Strike": 6.5776,
+    "Bloodrage": 2.0679,
+    "Deep Wound": 70.432,
+    "Slam": 15.6618
+   },
+   "raid_shares": {
+    "Auto Attack": 0.2485,
+    "Windfury Totem": 0.1699,
+    "Overpower": 0.1346,
+    "Mortal Strike": 0.1325,
+    "Slam": 0.0839,
+    "Execute": 0.0606,
+    "Deep Wound": 0.0507,
+    "Rend": 0.041,
+    "Spearing Strike": 0.0223,
+    "spell 27655": 0.0201,
+    "spell 23687": 0.0192,
+    "Hamstring": 0.014,
+    "Dragonbreath Chili": 0.0027
+   },
+   "raid_fp": "da964968c978f0d6",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis.gear.json",
+    "sha": "70a799d8be9a0821",
+    "content_sha": "8a6674394010726f",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: Arms",
+   "ours": false,
+   "spec": "Arms",
+   "dps": {
+    "page": 951.18,
+    "seed1": 951.5572829689402,
+    "seed2": 950.7961990242677
+   },
+   "raid_spell_casts": {
+    "20662": 9.9935,
+    "11574": 8.5823,
+    "21553": 23.7,
+    "2687": 2.0621,
+    "7373": 38.6932,
+    "11585": 18.3895,
+    "11605": 15.6678,
+    "2457": 1.0,
+    "412609": 70.5004,
+    "1310222": 6.5721
+   },
+   "raid_casts": {
+    "Execute": 9.9935,
+    "Rend": 8.5823,
+    "Mortal Strike": 23.7,
+    "Bloodrage": 2.0621,
+    "Mighty Rage Potion": 2.0,
+    "Hamstring": 38.6932,
+    "Overpower": 18.3895,
+    "Slam": 15.6678,
+    "Battle Stance": 1.0,
+    "Deep Wound": 70.5004,
+    "Auto Attack": 60.2329,
+    "Spearing Strike": 6.5721,
+    "OtherActionRageGain": 93.9426
+   },
+   "raid_shares": {
+    "Auto Attack": 0.2462,
+    "Windfury Totem": 0.1694,
+    "Overpower": 0.1331,
+    "Mortal Strike": 0.1319,
+    "Slam": 0.0832,
+    "Execute": 0.068,
+    "Deep Wound": 0.0503,
+    "Rend": 0.0406,
+    "Spearing Strike": 0.0218,
+    "spell 27655": 0.02,
+    "spell 23687": 0.0191,
+    "Hamstring": 0.0137,
+    "Dragonbreath Chili": 0.0026
+   },
+   "raid_fp": "625fd7df6fffc42d",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis.gear.json",
+    "sha": "70a799d8be9a0821",
+    "content_sha": "8a6674394010726f",
+    "tier": "prebis"
+   }
+  }
+ ],
+ "left_out": []
+}

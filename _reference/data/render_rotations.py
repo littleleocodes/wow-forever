@@ -215,6 +215,8 @@ def named_shares(shares):
     for k, v in (shares or {}).items():
         m = re.fullmatch(r"spell (\d+)", k)
         k = id_names.spell(int(m.group(1))) if m else k
+        if re.fullmatch(r"spell \d+", k):   # (2026-12-01, the audit session) an id with no name of its own is an item's or a
+            k = "Item and consumable procs"   # consumable's proc (Enhancement: 350026, 27655, 23687): one line, never a bare id
         out[k] = out.get(k, 0) + v
     return out
 
@@ -258,6 +260,51 @@ def expand_groups(apl, depth=4):
     return [{k: v for k, v in it.items() if k != "_group"} for it in reversed(keep)]
 
 
+PAGE_SETTING = True   # (2026-11-24) the raid pages read <entry>-page.json (each build in its spec's list set) when it exists
+
+
+def _page_setting():
+    """raidsim/page_setting.py for its content hash, loaded so that it leaves sys.modules["run"] and sys.path as they were (2026-12-01:
+    page_setting imports the simulator's run.py as `run`; left in sys.modules, render_sim_presets' `from run import MODULES` (the fight
+    lab's run) failed, raid_rows swallowed the error and render had no raid numbers: every raid page ranked by hand-draft order)."""
+    if "page_setting" in sys.modules:
+        return sys.modules["page_setting"]
+    prev, path = sys.modules.get("run"), list(sys.path)
+    sys.path.insert(0, str(HERE / "raidsim"))
+    try:
+        import page_setting as m
+    finally:
+        sys.path[:] = path
+        if prev is None:
+            sys.modules.pop("run", None)
+        else:
+            sys.modules["run"] = prev
+    return m
+
+
+def page_guard(cls, spec, page):
+    """(2026-11-24, the audit session's guard) a page number's set must be its spec's current list file: each row's gear sha against the
+    file now; fatal at render when one moved (the set was made again after the page run)."""
+    import hashlib
+    root = HERE.parents[1]
+    for x in page.get("results") or []:
+        g = x.get("gear") or {}
+        f = root / (g.get("file") or "")
+        if not g.get("file") or not f.exists():
+            raise SystemExit(f"render: {cls} {spec}-page.json: {x['label']} has no set file ({g.get('file')}); run raidsim/page_setting.py {cls} --entry {spec}")
+        if g.get("content_sha"):   # (2026-11-30, the audit session's ruling) the set's items, enchants and hunter bag, not the file's bytes
+            PS_ = _page_setting()
+            now = PS_.content_sha(f, PS_.list_bag(cls, x.get("spec") or ""))
+            if now == g["content_sha"]:
+                continue
+            raise SystemExit(f"render: {cls} {spec}-page.json: {x['label']} was raced in {g['file']} at content {g['content_sha']}, its "
+                             f"items, enchants or bag are now {now}; run raidsim/page_setting.py {cls} --entry {spec}")
+        now = hashlib.sha256(f.read_bytes()).hexdigest()[:16]
+        if now != g.get("sha"):
+            raise SystemExit(f"render: {cls} {spec}-page.json: {x['label']} was raced in {g['file']} at {g.get('sha')}, the file is now {now}; "
+                             f"run raidsim/page_setting.py {cls} --entry {spec}")
+
+
 @functools.lru_cache(maxsize=None)
 def spec_data(cls, spec, setting="dummy"):
     """Everything the raid pages need for one spec model: the rotation lines and, per build, its lines, casts and damage.
@@ -271,6 +318,24 @@ def spec_data(cls, spec, setting="dummy"):
     env = _json(paths.raidsim_dir(cls) / f"{spec}-environments.json") or {"results": []}
     env_by = {x["label"]: x["dps"] for x in env["results"]}
     env_casts = {x["label"]: x.get("raid_spell_casts") for x in env["results"] if x.get("raid_spell_casts")}
+    # (2026-11-24, the user's word relayed by the audit session: "Go with your recommendations") the pages' raid setting: each page
+    # build in its own spec's True Pre-BiS main set (raidsim/page_setting.py, <entry>-page.json), when the entry has that record
+    page = _json(paths.raidsim_dir(cls) / f"{spec}-page.json") if PAGE_SETTING and setting == "raid" and not entry.get("tank") else None
+    if page:
+        page_guard(cls, spec, page)
+        env = page
+        env_by = {x["label"]: {"raid": x["dps"].get("page")} for x in page["results"]}
+        env_casts = {x["label"]: x.get("raid_spell_casts") for x in page["results"] if x.get("raid_spell_casts")}
+    # (2026-12-01, the audit session's ruling: one path for a tank page's number) a tank entry's page number, ranking and casts come from
+    # its page record (page_setting.py: the class's True Pre-BiS tank list set, tank value against the reference build in that same set,
+    # the page target and consumables), never from run.py's race (the entry's standard set against the old reference)
+    tpage = _json(paths.raidsim_dir(cls) / f"{spec}-page.json") if PAGE_SETTING and setting == "raid" and entry.get("tank") else None
+    tval = {}
+    if tpage:
+        page_guard(cls, spec, tpage)
+        env = tpage
+        tval = {x["label"]: (x.get("value") or {}).get("page") for x in tpage["results"]}
+        env_casts = {x["label"]: x.get("raid_spell_casts") for x in tpage["results"] if x.get("raid_spell_casts")}
     raid_view = setting == "raid" and not entry.get("tank") and bool(env_casts)
     apl = json.load(open(raidrun().apl_path(entry, repo(), "raid" if raid_view else None), encoding="utf-8"))   # ours when apl_opt.py found a better one
     N = names()
@@ -288,7 +353,11 @@ def spec_data(cls, spec, setting="dummy"):
     for x in rep["results"]:
         if x.get("removal") or x["label"].startswith("cand-") or not x.get("dps"):
             continue
-        casts = {int(k): v for k, v in ((env_casts.get(x["label"]) if raid_view else None) or x.get("spell_casts") or {}).items()}
+        if page and raid_view and x["label"] not in env_by:   # no number in the pages' setting (its spec has no list set): not ranked
+            continue
+        if tpage and tval.get(x["label"]) is None:   # a tank build with no page-setting number: not ranked
+            continue
+        casts = {int(k): v for k, v in ((env_casts.get(x["label"]) if (raid_view or tpage) else None) or x.get("spell_casts") or {}).items()}
         alloc = decode(cls, x.get("talents"))
         per_line = []
         for ln in lines:
@@ -301,13 +370,14 @@ def spec_data(cls, spec, setting="dummy"):
             cpm = sum(casts.get(i, 0.0) for i in cast_ids(ln["ids"])) / dur * 60
             need = [grant[i] for i in ln["ids"] if i in grant and grant[i] not in alloc]
             per_line.append({"used": cpm >= MIN_CPM, "cpm": cpm, "why": f"needs the {need[0]} talent" if need else "its condition never held in these fights"})
-        rows.append({"label": x["label"], "by": made_by(cls, x["label"]), "split": x.get("split") or "", "dps": x["dps"], "value": x.get("value"),
+        rows.append({"label": x["label"], "by": made_by(cls, x["label"]), "split": x.get("split") or "", "dps": x["dps"], "value": tval[x["label"]] if tpage else x.get("value"),
                      "threat": x.get("threat"), "dtps": x.get("dtps"), "oom": x.get("oom_seconds"), "shares": named_shares(x.get("shares")),
                      "raid": (env_by.get(x["label"]) or {}).get("raid"), "lines": per_line})
     key = (lambda r: -(r["value"] or 0)) if tank else ((lambda r: -(r["raid"] or r["dps"] or 0)) if raid_view else (lambda r: -(r["dps"] or 0)))
     rows.sort(key=key)
     return {"spec": spec, "entry": entry, "apl": raidrun().apl_label(entry, repo(), "raid" if raid_view else None), "lines": lines, "pre": pre, "rows": rows,
             "tank": tank, "view": "raid" if raid_view else "dummy",
+            "tank_reference": (tpage or {}).get("reference"), "tank_page": bool(tpage),
             "setting": rep["sim"].get("setting", "raid"), "commit": rep["sim"].get("commit", "?"), "iterations": rep["sim"].get("iterations"), "duration": dur,
             # the records' simulator blocks (2026-10-22, sim_info): the race's and the environments run's (the full-raid numbers the pages show)
             "sim": dict(rep["sim"], date=rep.get("date")), "sim_env": dict(env["sim"], date=env.get("date")) if env.get("sim") else None}

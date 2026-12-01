@@ -98,8 +98,10 @@ def raid_rows(cls, setting="dummy"):
     for spec, entry in rr.raid_specs(cls):
         try:
             d = rr.spec_data(cls, spec, setting)
-        except Exception:   # noqa: BLE001 - a missing report or rotation leaves the entry out
-            d = None
+        except Exception as e:   # noqa: BLE001 - (2026-12-01, the audit session's ruling, search-improvements 3y) fatal: a failure here
+            # had emptied every class's raid numbers silently (an import clash) and render ranked by tie-breaks
+            raise SystemExit(f"render: {cls} {spec}: the raid data failed to load ({type(e).__name__}: {e}); a page set without raid "
+                             "numbers is never written")
         if not d:
             continue
         for i, r in enumerate(d["rows"]):

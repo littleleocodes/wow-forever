@@ -1,0 +1,1322 @@
+{
+ "druid|Balance|bis|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 272406,
+  "alt_name": "Channeler's Ring",
+  "gains": [
+   4e-05,
+   0.00061
+  ],
+  "less": -0.00033,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-bis.gear.json",
+  "set_sha": "a7071ba74eb88a87"
+ },
+ "druid|Balance|bis-alliance|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 272406,
+  "alt_name": "Channeler's Ring",
+  "gains": [
+   -0.00015,
+   -0.00014
+  ],
+  "less": 0.00014,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-bis-alliance.gear.json",
+  "set_sha": "1ba590aa76fa6c55"
+ },
+ "druid|Balance|bis-horde|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 272406,
+  "alt_name": "Channeler's Ring",
+  "gains": [
+   -0.00015,
+   -0.00014
+  ],
+  "less": 0.00014,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-bis-horde.gear.json",
+  "set_sha": "f5500f236dc1fe4c"
+ },
+ "druid|Balance|bis-nopvp|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 272406,
+  "alt_name": "Channeler's Ring",
+  "gains": [
+   -2e-05,
+   0.0001
+  ],
+  "less": -4e-05,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-bis-nopvp.gear.json",
+  "set_sha": "826e6653a34696ed"
+ },
+ "druid|Balance|prebis|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 272406,
+  "alt_name": "Channeler's Ring",
+  "gains": [
+   4e-05,
+   0.00061
+  ],
+  "less": -0.00033,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
+  "set_sha": "a7071ba74eb88a87"
+ },
+ "druid|Balance|prebis-alliance|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 272406,
+  "alt_name": "Channeler's Ring",
+  "gains": [
+   -0.00015,
+   -0.00014
+  ],
+  "less": 0.00014,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis-alliance.gear.json",
+  "set_sha": "1ba590aa76fa6c55"
+ },
+ "druid|Balance|prebis-horde|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 272406,
+  "alt_name": "Channeler's Ring",
+  "gains": [
+   -0.00015,
+   -0.00014
+  ],
+  "less": 0.00014,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis-horde.gear.json",
+  "set_sha": "f5500f236dc1fe4c"
+ },
+ "druid|Balance|prebis-nopvp|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 272406,
+  "alt_name": "Channeler's Ring",
+  "gains": [
+   -2e-05,
+   0.0001
+  ],
+  "less": -4e-05,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis-nopvp.gear.json",
+  "set_sha": "826e6653a34696ed"
+ },
+ "hunter|Hybrid Beast Mastery/Survival|bis|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.00959,
+   -0.01073
+  ],
+  "less": 0.01016,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-bis.gear.json",
+  "set_sha": "fddc627e87f67590"
+ },
+ "hunter|Hybrid Beast Mastery/Survival|bis-alliance|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.01129,
+   -0.0109
+  ],
+  "less": 0.01109,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-bis-alliance.gear.json",
+  "set_sha": "3655b6e3ceaaf21c"
+ },
+ "hunter|Hybrid Beast Mastery/Survival|bis-horde|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.01129,
+   -0.0109
+  ],
+  "less": 0.01109,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-bis-horde.gear.json",
+  "set_sha": "aacf88318ea05046"
+ },
+ "hunter|Hybrid Beast Mastery/Survival|bis-nopvp|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.0112,
+   -0.01135
+  ],
+  "less": 0.01127,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-bis-nopvp.gear.json",
+  "set_sha": "b115521269959a24"
+ },
+ "hunter|Hybrid Beast Mastery/Survival|prebis|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.00959,
+   -0.01073
+  ],
+  "less": 0.01016,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-prebis.gear.json",
+  "set_sha": "fddc627e87f67590"
+ },
+ "hunter|Hybrid Beast Mastery/Survival|prebis-alliance|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.01129,
+   -0.0109
+  ],
+  "less": 0.01109,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-prebis-alliance.gear.json",
+  "set_sha": "3655b6e3ceaaf21c"
+ },
+ "hunter|Hybrid Beast Mastery/Survival|prebis-horde|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.01129,
+   -0.0109
+  ],
+  "less": 0.01109,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-prebis-horde.gear.json",
+  "set_sha": "aacf88318ea05046"
+ },
+ "hunter|Hybrid Beast Mastery/Survival|prebis-nopvp|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.0112,
+   -0.01135
+  ],
+  "less": 0.01127,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-prebis-nopvp.gear.json",
+  "set_sha": "b115521269959a24"
+ },
+ "hunter|Survival|bis|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.01167,
+   -0.00975
+  ],
+  "less": 0.01071,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-bis.gear.json",
+  "set_sha": "ba6233819261d4a0"
+ },
+ "hunter|Survival|bis-alliance|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.01167,
+   -0.00975
+  ],
+  "less": 0.01071,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-bis-alliance.gear.json",
+  "set_sha": "a5aad47a48237b22"
+ },
+ "hunter|Survival|bis-horde|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.01167,
+   -0.00975
+  ],
+  "less": 0.01071,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-bis-horde.gear.json",
+  "set_sha": "ae0b76d58e1fcb7b"
+ },
+ "hunter|Survival|bis-nopvp|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.01016,
+   -0.01028
+  ],
+  "less": 0.01022,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-bis-nopvp.gear.json",
+  "set_sha": "ca5e99d601065c46"
+ },
+ "hunter|Survival|prebis|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.01167,
+   -0.00975
+  ],
+  "less": 0.01071,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis.gear.json",
+  "set_sha": "ba6233819261d4a0"
+ },
+ "hunter|Survival|prebis-alliance|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.01167,
+   -0.00975
+  ],
+  "less": 0.01071,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis-alliance.gear.json",
+  "set_sha": "a5aad47a48237b22"
+ },
+ "hunter|Survival|prebis-horde|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.01167,
+   -0.00975
+  ],
+  "less": 0.01071,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis-horde.gear.json",
+  "set_sha": "ae0b76d58e1fcb7b"
+ },
+ "hunter|Survival|prebis-nopvp|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 12940,
+  "alt_name": "Dal'Rend's Sacred Charge",
+  "gains": [
+   -0.01003,
+   -0.00935
+  ],
+  "less": 0.00969,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis-nopvp.gear.json",
+  "set_sha": "a9ffe3dc1952dd82"
+ },
+ "mage|Arcane|bis|11": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 11,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00217,
+   -0.00151
+  ],
+  "less": 0.00184,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-bis.gear.json",
+  "set_sha": "05e4dfd8fd0e9fb5"
+ },
+ "mage|Arcane|bis-nopvp|11": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 11,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00255,
+   -0.00234
+  ],
+  "less": 0.00245,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-bis-nopvp.gear.json",
+  "set_sha": "ce8b5089bce52c06"
+ },
+ "mage|Arcane|prebis|11": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 11,
+  "alt": 19325,
+  "alt_name": "Don Julio's Band",
+  "gains": [
+   -0.00402,
+   -0.00403
+  ],
+  "less": 0.00403,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis.gear.json",
+  "set_sha": "4574856c6a6be3d6"
+ },
+ "mage|Arcane|prebis-nopvp|11": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 11,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00214,
+   -0.00265
+  ],
+  "less": 0.00239,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis-nopvp.gear.json",
+  "set_sha": "936d10a50e2de47f"
+ },
+ "mage|Hybrid Arcane/Frost|bis|11": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 11,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00219,
+   -0.00223
+  ],
+  "less": 0.00221,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-bis.gear.json",
+  "set_sha": "1ffeab10c8605f31"
+ },
+ "mage|Hybrid Arcane/Frost|bis-nopvp|11": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 11,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00261,
+   -0.00224
+  ],
+  "less": 0.00242,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-bis-nopvp.gear.json",
+  "set_sha": "cfc4325737fb01ab"
+ },
+ "mage|Hybrid Arcane/Frost|prebis|11": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 11,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00258,
+   -0.00299
+  ],
+  "less": 0.00278,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-prebis.gear.json",
+  "set_sha": "05b3fda1a7ace3b0"
+ },
+ "mage|Hybrid Arcane/Frost|prebis-nopvp|11": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 11,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00234,
+   -0.00252
+  ],
+  "less": 0.00243,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-prebis-nopvp.gear.json",
+  "set_sha": "936d10a50e2de47f"
+ },
+ "mage|Hybrid Fire/Frost|bis|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00074,
+   -0.00114
+  ],
+  "less": 0.00094,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-bis.gear.json",
+  "set_sha": "e4c016f8b065e3b7"
+ },
+ "mage|Hybrid Fire/Frost|prebis|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00074,
+   -0.00114
+  ],
+  "less": 0.00094,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-prebis.gear.json",
+  "set_sha": "e4c016f8b065e3b7"
+ },
+ "paladin|Hybrid Holy/Retribution|bis|14": {
+  "item": 2801,
+  "item_name": "Blade of Hanna",
+  "slot": 14,
+  "alt": 279260,
+  "alt_name": "Forest Defender's Axe",
+  "gains": [
+   -0.03295,
+   -0.03288
+  ],
+  "less": 0.03292,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-bis.gear.json",
+  "set_sha": "b2d81d91ff7151c3"
+ },
+ "paladin|Hybrid Holy/Retribution|bis-nopvp|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   0.00303,
+   0.00236
+  ],
+  "less": -0.0027,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-bis-nopvp.gear.json",
+  "set_sha": "78e76ba152531ca7"
+ },
+ "paladin|Hybrid Holy/Retribution|bis-nopvp|14": {
+  "item": 2801,
+  "item_name": "Blade of Hanna",
+  "slot": 14,
+  "alt": 279260,
+  "alt_name": "Forest Defender's Axe",
+  "gains": [
+   -0.04107,
+   -0.04002
+  ],
+  "less": 0.04054,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-bis-nopvp.gear.json",
+  "set_sha": "78e76ba152531ca7"
+ },
+ "paladin|Hybrid Holy/Retribution|prebis|14": {
+  "item": 2801,
+  "item_name": "Blade of Hanna",
+  "slot": 14,
+  "alt": 18538,
+  "alt_name": "Treant's Bane",
+  "gains": [
+   -0.03114,
+   -0.03144
+  ],
+  "less": 0.03129,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-prebis.gear.json",
+  "set_sha": "8a6fbc35431fc416"
+ },
+ "paladin|Hybrid Holy/Retribution|prebis-nopvp|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   0.00249,
+   0.00333
+  ],
+  "less": -0.00291,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-prebis-nopvp.gear.json",
+  "set_sha": "b41b4daf5247ed30"
+ },
+ "paladin|Hybrid Holy/Retribution|prebis-nopvp|14": {
+  "item": 2801,
+  "item_name": "Blade of Hanna",
+  "slot": 14,
+  "alt": 18538,
+  "alt_name": "Treant's Bane",
+  "gains": [
+   -0.03574,
+   -0.03577
+  ],
+  "less": 0.03575,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-prebis-nopvp.gear.json",
+  "set_sha": "b41b4daf5247ed30"
+ },
+ "paladin|Hybrid Protection/Retribution|prebis-nopvp|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 272406,
+  "alt_name": "Channeler's Ring",
+  "gains": [
+   0.01105,
+   0.01157
+  ],
+  "less": -0.01131,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-prebis-nopvp.gear.json",
+  "set_sha": "f75a5fa4ca6ea2e6"
+ },
+ "priest|Hybrid Discipline/Holy|bis|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.0034,
+   -0.00342
+  ],
+  "less": 0.00341,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-bis.gear.json",
+  "set_sha": "0d6b974b99180f57"
+ },
+ "priest|Hybrid Discipline/Holy|bis-alliance|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.0034,
+   -0.00342
+  ],
+  "less": 0.00341,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-bis-alliance.gear.json",
+  "set_sha": "0d6b974b99180f57"
+ },
+ "priest|Hybrid Discipline/Holy|bis-horde|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.0034,
+   -0.00342
+  ],
+  "less": 0.00341,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-bis-horde.gear.json",
+  "set_sha": "3a88c49315bcf8c1"
+ },
+ "priest|Hybrid Discipline/Holy|bis-nopvp|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00317,
+   -0.00319
+  ],
+  "less": 0.00318,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-bis-nopvp.gear.json",
+  "set_sha": "a0a379d02947c1bd"
+ },
+ "priest|Hybrid Discipline/Holy|prebis|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.0034,
+   -0.00342
+  ],
+  "less": 0.00341,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis.gear.json",
+  "set_sha": "0d6b974b99180f57"
+ },
+ "priest|Hybrid Discipline/Holy|prebis-alliance|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.0034,
+   -0.00342
+  ],
+  "less": 0.00341,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis-alliance.gear.json",
+  "set_sha": "0d6b974b99180f57"
+ },
+ "priest|Hybrid Discipline/Holy|prebis-horde|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.0034,
+   -0.00342
+  ],
+  "less": 0.00341,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis-horde.gear.json",
+  "set_sha": "3a88c49315bcf8c1"
+ },
+ "priest|Hybrid Discipline/Holy|prebis-nopvp|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00317,
+   -0.00319
+  ],
+  "less": 0.00318,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis-nopvp.gear.json",
+  "set_sha": "a0a379d02947c1bd"
+ },
+ "priest|Shadow|bis-nopvp|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 22433,
+  "alt_name": "Don Mauricio's Band of Domination",
+  "gains": [
+   -0.00038,
+   -0.00041
+  ],
+  "less": 0.0004,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-bis-nopvp.gear.json",
+  "set_sha": "3cae133155b21820"
+ },
+ "priest|Shadow|prebis-nopvp|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   0.00018,
+   -0.00031
+  ],
+  "less": 6e-05,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-prebis-nopvp.gear.json",
+  "set_sha": "777c7e5d9658a22e"
+ },
+ "rogue|Combat|bis|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 6622,
+  "alt_name": "Sword of Zeal",
+  "gains": [
+   -0.00495,
+   -0.00486
+  ],
+  "less": 0.00491,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-bis.gear.json",
+  "set_sha": "be89e59cd67ea69d"
+ },
+ "rogue|Combat|bis-nopvp|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 6622,
+  "alt_name": "Sword of Zeal",
+  "gains": [
+   -0.00506,
+   -0.00495
+  ],
+  "less": 0.005,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-bis-nopvp.gear.json",
+  "set_sha": "35cf56fb2b277df8"
+ },
+ "rogue|Combat|prebis|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 6622,
+  "alt_name": "Sword of Zeal",
+  "gains": [
+   -0.00495,
+   -0.00486
+  ],
+  "less": 0.00491,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-prebis.gear.json",
+  "set_sha": "be89e59cd67ea69d"
+ },
+ "rogue|Combat|prebis-nopvp|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 6622,
+  "alt_name": "Sword of Zeal",
+  "gains": [
+   -0.00506,
+   -0.00495
+  ],
+  "less": 0.005,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-prebis-nopvp.gear.json",
+  "set_sha": "35cf56fb2b277df8"
+ },
+ "rogue|Hybrid Assassination/Subtlety|bis|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 6622,
+  "alt_name": "Sword of Zeal",
+  "gains": [
+   -0.00993,
+   -0.00976
+  ],
+  "less": 0.00984,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-bis.gear.json",
+  "set_sha": "ac62f2330218cf7f"
+ },
+ "rogue|Hybrid Assassination/Subtlety|bis-alliance|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 6622,
+  "alt_name": "Sword of Zeal",
+  "gains": [
+   -0.00993,
+   -0.00976
+  ],
+  "less": 0.00984,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-bis-alliance.gear.json",
+  "set_sha": "ac62f2330218cf7f"
+ },
+ "rogue|Hybrid Assassination/Subtlety|bis-horde|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 6622,
+  "alt_name": "Sword of Zeal",
+  "gains": [
+   -0.00993,
+   -0.00976
+  ],
+  "less": 0.00984,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-bis-horde.gear.json",
+  "set_sha": "c892225e549a1974"
+ },
+ "rogue|Hybrid Assassination/Subtlety|bis-nopvp|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 6622,
+  "alt_name": "Sword of Zeal",
+  "gains": [
+   -0.0095,
+   -0.00921
+  ],
+  "less": 0.00936,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-bis-nopvp.gear.json",
+  "set_sha": "029055b4a1211a92"
+ },
+ "rogue|Hybrid Assassination/Subtlety|prebis|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 6622,
+  "alt_name": "Sword of Zeal",
+  "gains": [
+   -0.00987,
+   -0.00996
+  ],
+  "less": 0.00992,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-prebis.gear.json",
+  "set_sha": "93495d9c8fe19de5"
+ },
+ "rogue|Hybrid Assassination/Subtlety|prebis-alliance|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 6622,
+  "alt_name": "Sword of Zeal",
+  "gains": [
+   -0.00987,
+   -0.00996
+  ],
+  "less": 0.00992,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-prebis-alliance.gear.json",
+  "set_sha": "b6646d4445d1fb3a"
+ },
+ "rogue|Hybrid Assassination/Subtlety|prebis-horde|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 6622,
+  "alt_name": "Sword of Zeal",
+  "gains": [
+   -0.00987,
+   -0.00996
+  ],
+  "less": 0.00992,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-prebis-horde.gear.json",
+  "set_sha": "93495d9c8fe19de5"
+ },
+ "rogue|Hybrid Assassination/Subtlety|prebis-nopvp|14": {
+  "item": 1728,
+  "item_name": "Teebu's Blazing Longsword",
+  "slot": 14,
+  "alt": 6622,
+  "alt_name": "Sword of Zeal",
+  "gains": [
+   -0.01092,
+   -0.00953
+  ],
+  "less": 0.01023,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-prebis-nopvp.gear.json",
+  "set_sha": "acffc25307fa6165"
+ },
+ "shaman|Elemental|bis-nopvp|14": {
+  "item": 2243,
+  "item_name": "Hand of Edward the Odd",
+  "slot": 14,
+  "alt": 13937,
+  "alt_name": "Headmaster's Charge",
+  "gains": [
+   0.00034,
+   0.00171
+  ],
+  "less": -0.00103,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-bis-nopvp.gear.json",
+  "set_sha": "12a63a3dcae282cf"
+ },
+ "shaman|Elemental|prebis-nopvp|14": {
+  "item": 2243,
+  "item_name": "Hand of Edward the Odd",
+  "slot": 14,
+  "alt": 13937,
+  "alt_name": "Headmaster's Charge",
+  "gains": [
+   0.00034,
+   0.00171
+  ],
+  "less": -0.00103,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis-nopvp.gear.json",
+  "set_sha": "12a63a3dcae282cf"
+ },
+ "shaman|Hybrid Elemental/Enhancement|bis-nopvp|11": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 11,
+  "alt": 22433,
+  "alt_name": "Don Mauricio's Band of Domination",
+  "gains": [
+   0.00101,
+   0.0009
+  ],
+  "less": -0.00096,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-hybrid-elemental-enhancement-bis-nopvp.gear.json",
+  "set_sha": "5b694f06c07a7b6f"
+ },
+ "warlock|Affliction|bis|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00488,
+   -0.00476
+  ],
+  "less": 0.00482,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-bis.gear.json",
+  "set_sha": "6b618fb693ad97c5"
+ },
+ "warlock|Affliction|bis-alliance|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00488,
+   -0.00476
+  ],
+  "less": 0.00482,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-bis-alliance.gear.json",
+  "set_sha": "6b618fb693ad97c5"
+ },
+ "warlock|Affliction|bis-horde|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00488,
+   -0.00476
+  ],
+  "less": 0.00482,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-bis-horde.gear.json",
+  "set_sha": "35eb6dffa34d5fc9"
+ },
+ "warlock|Affliction|bis-nopvp|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00428,
+   -0.00453
+  ],
+  "less": 0.00441,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-bis-nopvp.gear.json",
+  "set_sha": "ed04aa497b47de4e"
+ },
+ "warlock|Affliction|prebis|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00457,
+   -0.00466
+  ],
+  "less": 0.00461,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis.gear.json",
+  "set_sha": "973b4dd70eb93d0c"
+ },
+ "warlock|Affliction|prebis-alliance|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00457,
+   -0.00466
+  ],
+  "less": 0.00461,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis-alliance.gear.json",
+  "set_sha": "973b4dd70eb93d0c"
+ },
+ "warlock|Affliction|prebis-horde|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00457,
+   -0.00466
+  ],
+  "less": 0.00461,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis-horde.gear.json",
+  "set_sha": "dcba9000f227d700"
+ },
+ "warlock|Affliction|prebis-nopvp|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00442,
+   -0.00427
+  ],
+  "less": 0.00434,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis-nopvp.gear.json",
+  "set_sha": "65fcaa3a227d1454"
+ },
+ "warlock|Destruction|bis|11": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 11,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00202,
+   -5e-05
+  ],
+  "less": 0.00103,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-bis.gear.json",
+  "set_sha": "ae9760fe4397bcb4"
+ },
+ "warlock|Destruction|bis-alliance|11": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 11,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00014,
+   -0.00143
+  ],
+  "less": 0.00078,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-bis-alliance.gear.json",
+  "set_sha": "2d2ed35f20987291"
+ },
+ "warlock|Destruction|bis-horde|11": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 11,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00014,
+   -0.00143
+  ],
+  "less": 0.00078,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-bis-horde.gear.json",
+  "set_sha": "086c845d11dae24f"
+ },
+ "warlock|Destruction|bis-nopvp|11": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 11,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00049,
+   -0.00206
+  ],
+  "less": 0.00128,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-bis-nopvp.gear.json",
+  "set_sha": "3c49f65d5e935b88"
+ },
+ "warlock|Destruction|prebis-alliance|11": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 11,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00372,
+   -0.00372
+  ],
+  "less": 0.00372,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-prebis-alliance.gear.json",
+  "set_sha": "d54d1ff167a11986"
+ },
+ "warlock|Destruction|prebis-horde|11": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 11,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00372,
+   -0.00372
+  ],
+  "less": 0.00372,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-prebis-horde.gear.json",
+  "set_sha": "3a8b57cb19674d56"
+ },
+ "warlock|Hybrid Affliction/Destruction|bis|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00432,
+   -0.00465
+  ],
+  "less": 0.00449,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-bis.gear.json",
+  "set_sha": "11d79b471e0a5fb4"
+ },
+ "warlock|Hybrid Affliction/Destruction|bis-alliance|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00431,
+   -0.00439
+  ],
+  "less": 0.00435,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-bis-alliance.gear.json",
+  "set_sha": "19794009b360a26d"
+ },
+ "warlock|Hybrid Affliction/Destruction|bis-horde|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00431,
+   -0.00439
+  ],
+  "less": 0.00435,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-bis-horde.gear.json",
+  "set_sha": "a3a435ef7a16c723"
+ },
+ "warlock|Hybrid Affliction/Destruction|bis-nopvp|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 13001,
+  "alt_name": "Maiden's Circle",
+  "gains": [
+   -0.00427,
+   -0.00413
+  ],
+  "less": 0.0042,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-bis-nopvp.gear.json",
+  "set_sha": "7c7eb4d7edb80ac6"
+ },
+ "warlock|Hybrid Affliction/Destruction|prebis|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00164,
+   -0.00187
+  ],
+  "less": 0.00176,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-prebis.gear.json",
+  "set_sha": "a58459a345fc29b1"
+ },
+ "warlock|Hybrid Affliction/Destruction|prebis-alliance|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00164,
+   -0.00187
+  ],
+  "less": 0.00176,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-prebis-alliance.gear.json",
+  "set_sha": "a58459a345fc29b1"
+ },
+ "warlock|Hybrid Affliction/Destruction|prebis-horde|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00164,
+   -0.00187
+  ],
+  "less": 0.00176,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-prebis-horde.gear.json",
+  "set_sha": "5e288edfa0e7b297"
+ },
+ "warlock|Hybrid Affliction/Destruction|prebis-nopvp|10": {
+  "item": 20682,
+  "item_name": "Elemental Focus Band",
+  "slot": 10,
+  "alt": 22339,
+  "alt_name": "Rune Band of Wizardry",
+  "gains": [
+   -0.00137,
+   -0.0019
+  ],
+  "less": 0.00163,
+  "iterations": 10000,
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-prebis-nopvp.gear.json",
+  "set_sha": "f5ed9dca53ac9d9c"
+ }
+}

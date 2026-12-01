@@ -12,6 +12,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 LINKS = HERE / "raidsim" / "gear-links.json"
 TIER_NAME = {"dungeon": "Quests and dungeons", "prebis": "Pre-BiS", "bis": "Raid BiS"}   # (2026-11-18: the third tier; "Phase 1 BiS" before)
 TIERS = ("dungeon", "prebis", "bis")
+RANK_ADDS = 0.002   # (2026-11-24) an "if you have the rank" variant prints its table only this far ahead on both seeds (gear_tiers.CLOSE_CALL)
 
 
 @functools.lru_cache(maxsize=None)
@@ -39,8 +40,20 @@ def cell(row):
         out += f" · *{row['source']}*"
     e = row.get("enchant")
     if e:
-        out += "<br>+ " + (f"[{e['name']}]({e['url']})" if e.get("url") else e["name"])
+        out += "<br>+ " + ench_text(e)
     return out
+
+
+def ench_text(e, needs=False):
+    """An enchant cell: its link (and what it needs); a tie (gear_links.enchant_ties, the audit session's ruling of 2026-11-24) as
+    "A or B (a tie in the simulator[; clause])", the measured leader first."""
+    s = (f"[{e['name']}]({e['url']})" if e.get("url") else e["name"]) + (f" ({e['needs']})" if needs and e.get("needs") else "")
+    t = e.get("tie")
+    if not t:
+        return s
+    o = f"[{t['name']}]({t['url']})" if t.get("url") else t["name"]
+    a, b = (o, s) if t.get("other_leads") else (s, o)
+    return f"{a} or {b} (a tie in the simulator" + (f"; {t['clause']}" if t.get("clause") else "") + ")"
 
 
 def table(cls, spec_name, role=None):
@@ -128,20 +141,27 @@ def sim_line(cls, spec_name, raid_first=True, role=None):
 # the caps, the set bonuses, the currency; each list's DPS on the same fights and the gap from Easy to True Pre-BiS; the footer.
 LIST_ORDER = ("dungeon", "prebis", "bis")
 LIST_NAME = {"dungeon": "Easy Pre-BiS", "prebis": "True Pre-BiS", "bis": "True BiS"}
-LIST_DEF = {"dungeon": "dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop only at 10% a "
-                       "run or more; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and "
+LIST_DEF = {"dungeon": "dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in "
+                       "twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and "
                        "ordinary materials",
-            "prebis": "everything in the game now that doesn't come from a raid: dungeons, quests, crafts, the auction house, reputation, "
-                      "battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set",
-            "bis": "everything obtainable: True Pre-BiS plus the raids open now (none until The Barrow Deeps, Hyjal Summit and Onyxia's "
-                   "Lair on 2026-12-09); the set differs from True Pre-BiS only where a raid item wins"}
+            # (2026-12-01, the user's word through the audit session: the summoned Abyssal lords count as raids, like world bosses)
+            "prebis": "everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus "
+                      "count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; "
+                      "honor-rank gear in its own line below the set",
+            "bis": "everything obtainable: True Pre-BiS plus raid content open now (today only the summoned Abyssal lords of Silithus; "
+                   "the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, open on 2026-12-09); the set differs from True Pre-BiS "
+                   "only where a raid-class item wins"}
 KIND_WORDS = {"dungeon_drop_easy": "dungeon", "dungeon_drop": "dungeon", "world_drop": "world drop", "quest": "quest", "quest_ubrs": "quest",
               "quest_traded": "quest (its turn-in comes from the auction house)",
               "tier05": "Tier 0.5 chain", "craft": "crafted", "rep_to_honored": "reputation (Honored or below)",
               "rep_above_honored": "reputation (Revered or Exalted)", "battleground_easy": "battleground (Honored or below)",
               "battleground": "battleground (Revered or Exalted)", "pvp": "honor rank", "vendor": "vendor",
               "dungeon_currency": "Pix Xizzix, for Tarnished Undermine Reals", "auction": "auction house", "vetted": "no listed source",
-              "onyxia": "Onyxia's Lair", "new_raid": "a raid of 2026-12-09"}
+              "onyxia": "Onyxia's Lair", "new_raid": "a raid of 2026-12-09",
+              "vendor_unread": "vendor (its price or requirement not read yet)",
+              "rep_unattainable": "reputation not obtainable yet (expected with the raids of 2026-12-09, not confirmed)",
+              "no_live_source": "not yet seen on the live game", "pvp_honor": "honor (no rank)"}
+RAID_KINDS = {"onyxia", "new_raid", "molten_core", "later_raid", "rep_unattainable", "no_live_source"}   # the item kinds only True BiS takes (gear_lists.ITEM_KINDS)
 HIT_NAME = {"melee_main_hand": "melee (main hand)", "melee_off_hand": "melee (off hand)", "ranged": "ranged", "spell": "spells"}
 
 
@@ -150,9 +170,265 @@ def has_lists(cls, spec_name, role=None):
     return bool((spec(cls, spec_name, role) or {}).get("lists"))
 
 
+@functools.lru_cache(maxsize=None)
+def _live():
+    """(2026-12-01, the audit session's read, finding 2) raidsim/item-sources.json's facts (Wowhead Forever's pages, read live), the
+    auction cache's usual prices (characters/cache/market-110.json: [hourly windows listed, median cheapest price in copper]) and Classic's
+    binding (the cmangos dump's item_bonding.csv: 1 = binds when picked up)."""
+    src = json.load(open(HERE / "raidsim" / "item-sources.json", encoding="utf-8")).get("items") or {}
+    mp = HERE / "characters" / "cache" / "market-110.json"
+    m = json.load(open(mp, encoding="utf-8")) if mp.exists() else {"items": {}, "windows": 0}
+    price = {}
+    for k, v in (m.get("items") or {}).items():
+        i = k.split(":")[0]
+        if i.isdigit() and (int(i) not in price or v[0] > price[int(i)][0]):
+            price[int(i)] = v
+    bop = set()
+    import csv
+    for f in sorted((HERE / "raw").glob("*cmangos-classic-db*/item_bonding.csv")):
+        for r in csv.DictReader(open(f, encoding="utf-8")):
+            if r.get("bonding") == "1":
+                bop.add(int(r["item"]))
+    return src, price, m.get("windows") or 0, bop
+
+
+def _gold(copper):
+    g = copper / 10000
+    if g >= 100:
+        return f"about {round(g, -1 if g < 1000 else -2):,.0f} gold"
+    if g >= 1:
+        return f"about {g:.0f} gold"
+    return f"about {copper / 100:.0f} silver"
+
+
+DROP_KINDS = ("dungeon_drop_easy", "dungeon_drop", "world_drop")
+# the Silithus wind stones' summoned bosses (Classic's Abyssal Council: the four Lords and the four Dukes)
+LORDS = {15203, 15204, 15205, 15305}
+DUKES = {15206, 15207, 15208, 15220}
+SUMMONED = LORDS | DUKES
+# (2026-12-01, the audit session's ruling: Wowhead's "Forever" counts include Classic's) creatures that are no Forever source: the Gates of
+# Ahn'Qiraj war's bosses (Lieutenant General Nokhor, the Colossi: they spawn only in that event, and Forever has no Ahn'Qiraj), and any
+# creature whose only zones are raids Forever lacks
+NOT_A_SOURCE = {15818, 15740, 15741, 15742}
+ABSENT_ZONES = {"Molten Core", "Blackwing Lair", "Ahn'Qiraj", "Ruins of Ahn'Qiraj", "Temple of Ahn'Qiraj", "Zul'Gurub", "Naxxramas"}
+
+
+def _facts(rec):
+    """A record's drop facts that can be a Forever source."""
+    return [f for f in rec.get("facts") or [] if f.get("kind") in DROP_KINDS and f.get("npc") not in NOT_A_SOURCE
+            and not (f.get("zones") and set(f["zones"]) <= ABSENT_ZONES)]
+# a chest's place and how it is opened, where its name alone does not say (the Classic dump's gameobject loot, dungeon_loot.csv)
+CHEST_WORDS = {"Gordok Tribute": "the Gordok Tribute chest, Dire Maul North (a tribute run)",
+               "Chest of The Seven": "the Chest of the Seven, Blackrock Depths"}
+
+
+@functools.lru_cache(maxsize=None)
+def _chests():
+    """{item: [(chest name, map id, chance)]} from the Classic dump's gameobject loot (dungeon_loot.csv's object rows)."""
+    import csv
+    out = {}
+    maps = {}
+    for f in sorted((HERE / "raw").glob("*cmangos-classic-db*/instances.csv")):
+        for r in csv.DictReader(open(f, encoding="utf-8")):
+            maps[str(r.get("map") or r.get("id"))] = r.get("name") or r.get("zone")
+    for f in sorted((HERE / "raw").glob("*cmangos-classic-db*/dungeon_loot.csv")):
+        for r in csv.DictReader(open(f, encoding="utf-8")):
+            if r["source"] == "object" and r.get("chance"):
+                out.setdefault(int(r["item"]), []).append((r["name"], maps.get(r["map"]), float(r["chance"])))
+    return out
+
+
+def _price_words(pr, windows):
+    """The auction cache's usual price in words: listed in a fifth of the hourly windows or more, "about N gold"; listed less often, the
+    median cheapest listing is an asking price ("asking about N gold (rarely sold)"); under 5% or never, "rarely listed"."""
+    if not pr or not windows or pr[0] < 0.05 * windows:
+        return "rarely listed"
+    return _gold(pr[1]) if pr[0] >= 0.2 * windows else f"asking {_gold(pr[1])} (rarely sold)"
+
+
+def _creature_words(f):
+    place = ", ".join(f.get("zones") or [])
+    pct = 100 * f["chance"]
+    chance = f"about {pct:.0f}%" if pct >= 10 else f"about {pct:.1f}%"
+    if f.get("npc") in LORDS:   # (the audit session's wording) Wowhead's counts there include Classic's
+        return (f"{f.get('name')}, {place} (a summoned Abyssal lord: wear the Twilight Trappings and the Ring of Lordship at a Greater Wind "
+                f"Stone; a group fight), {chance} a kill by Classic's counts")
+    if f.get("npc") in DUKES:
+        return (f"{f.get('name')}, {place} (a summoned Abyssal duke: wear the Twilight Trappings and the Medallion of Station at a Wind "
+                f"Stone; about five players), {chance} a kill by Classic's counts")
+    if f.get("kind") == "world_drop" and f.get("classification") == 3:
+        return f"{f.get('name')}, {place} (a world boss), {chance} a kill by Classic's counts"
+    return f"{f.get('name')}, {place}, {chance} a {'run' if f.get('kind') != 'world_drop' else 'kill'}"
+
+
+def live_words(row):
+    """The From words of a drop from item-sources.json's facts: a drop of 1% or more with its boss, place and chance ("Pusillin, Dire
+    Maul, about 21% a run"); a world drop or a drop under about 1% as an auction-house buy with its usual price ("world drop: the auction
+    house, about 5,000 gold"; "rarely listed" when the auction history holds it in under 5% of its hourly windows), or, binding when picked
+    up, "rare drop from <place>'s creatures". None when the row's list kind is no drop or the item has no record."""
+    kinds = [k for k in row.get("kinds") or [] if k in KIND_WORDS]
+    if not kinds:
+        return None
+    src, price, windows, bop = _live()
+    rec = src.get(str(row.get("id")))
+    if not rec:
+        return None
+    if kinds[0] in ("quest", "quest_ubrs") and not (row.get("source") or "").startswith("quest: "):
+        # (2026-12-01) a quest reward the database names no quest for: the live record's quest, its zone and side
+        qs = [f for f in rec.get("facts") or [] if f.get("kind") == "quest" and f.get("name")]
+        if qs:
+            names = list(dict.fromkeys(f["name"] for f in qs))
+            zone = next((f["zone"] for f in qs if f.get("zone")), None)
+            sides = {f.get("side") for f in qs}
+            side = "" if len(names) > 1 or sides >= {1, 2} or 3 in sides else {1: " (Alliance)", 2: " (Horde)"}.get(next(iter(sides)), "")
+            return "quest: " + " or ".join(names) + (f", {zone}" if zone else "") + side
+        return None
+    if kinds[0] == "auction":   # (2026-12-01) an item only the auction house sells: its usual price
+        f = next((f for f in rec.get("facts") or [] if f.get("kind") == "auction" and f.get("price_copper")), None)
+        pr = price.get(row.get("id"))
+        if pr and windows and pr[0] >= 0.05 * windows:
+            return f"auction house, {_price_words(pr, windows)}"
+        return f"auction house, {_gold(f['price_copper'])}" if (f or {}).get("price_copper") else "auction house, rarely listed"
+    if kinds[0] not in DROP_KINDS:
+        return None
+    drops = _facts(rec)
+    # a named creature at 1% or more on 50 kills or more (a 1-in-4 sample is no chance: Teebu's from Colossus of Regal)
+    named = [f for f in drops if f.get("name") and (f.get("chance") or 0) >= 0.01 and ((f.get("outof") or 0) >= 50 or f.get("outof") is None)]
+    if named:   # a named creature at 1% or more, whatever its kind (the Abyssal lords had read "rare drop from Silithus's creatures")
+        return _creature_words(max(named, key=lambda x: x.get("chance") or 0))
+    ch = _chests().get(row.get("id"))
+    if ch and any(f.get("chance") is None for f in drops):   # a fact with no chance: a chest, a tribute, an event
+        name, place, c = max(ch, key=lambda x: x[2])
+        where = CHEST_WORDS.get(name) or f"the {name}" + (f", {place}" if place else "")
+        return f"{where}, about {100 * c:.0f}%"
+    if row.get("id") in bop:
+        f = max(drops, key=lambda x: x.get("outof") or 0) if drops else {}
+        return f"rare drop from {', '.join(f.get('zones') or ['its zone'])}'s creatures" if f else None
+    return f"world drop: the auction house, {_price_words(price.get(row.get('id')), windows)}"
+
+
+@functools.lru_cache(maxsize=None)
+def _races():
+    """The raced alternatives by list and slot: the auction items' pass (deep-runs/auction-race-1201.json: an adopted item against the
+    slot's previous items, both seeds) and the one-slot pool pass (deep-runs/slot-pass-1127.json: every candidate of a slot with its gain
+    against the shown set, the screen's 3,000 fights)."""
+    D = HERE / "deep-runs"
+    auc, slot = {}, {}
+    f = D / "auction-race-1201.json"
+    for k, v in (json.load(open(f, encoding="utf-8")).items() if f.exists() else []):
+        if isinstance(v, dict) and v.get("adopted") and v.get("row"):
+            r = v["row"]
+            g = [v["race"][f"seed{x}"]["gain"] for x in (1, 2) if f"seed{x}" in (v.get("race") or {})]
+            if g:
+                auc[(r["list"], int(r["item"]))] = ([x for x in r.get("against") or [] if x], sum(g) / len(g))
+    f = D / "slot-pass-1127.json"
+    for k, v in (json.load(open(f, encoding="utf-8")).items() if f.exists() else []):
+        if not isinstance(v, dict) or "|" not in k:
+            continue
+        lst = "|".join(k.split("|")[-3:])
+        for rd in v.get("rounds") or []:
+            for c, gain in (rd.get("pre") or {}).items():
+                if c.count("@") != 1 or not c.split("@")[0].isdigit():   # pair moves ("a+b") are not one slot's candidate
+                    continue
+                iid, sl = c.split("@")
+                slot.setdefault((lst, int(sl)), {})[int(iid)] = gain
+    return auc, slot
+
+
+@functools.lru_cache(maxsize=None)
+def _forced():
+    f = HERE / "deep-runs" / "m1125" / "forced-slot-1201.json"
+    return json.load(open(f, encoding="utf-8")) if f.exists() else {}
+
+
+@functools.lru_cache(maxsize=None)
+def _forced_heal():
+    f = HERE / "deep-runs" / "m1125" / "forced-heal-1201.json"
+    return json.load(open(f, encoding="utf-8")) if f.exists() else {}
+
+
+@functools.lru_cache(maxsize=None)
+def _alt_races():
+    f = HERE / "deep-runs" / "m1125" / "alt-race-1201.json"
+    return json.load(open(f, encoding="utf-8")) if f.exists() else {}
+
+
+def _ah_buy(iid):
+    """True for an item a player buys on the auction house: auction-only, or a world drop or a sub-1% drop that does not bind."""
+    src, price, windows, bop = _live()
+    rec = src.get(str(iid)) or {}
+    ks = set(rec.get("kinds") or [])
+    if not ks or iid in bop:
+        return False
+    if ks <= {"auction", "world_drop"}:
+        return True
+    named = [f for f in _facts(rec) if (f.get("chance") or 0) >= 0.01 and ((f.get("outof") or 0) >= 50 or f.get("outof") is None)]
+    return not named and bool(ks & set(DROP_KINDS))
+
+
+def _ah_copper(iid):
+    src, price, windows, bop = _live()
+    pr = price.get(iid)
+    if pr:
+        return pr[1]
+    f = next((f for f in (src.get(str(iid)) or {}).get("facts") or [] if f.get("kind") == "auction" and f.get("price_copper")), None)
+    return (f or {}).get("price_copper")
+
+
+def raced_alt(ctx, row, non_ah=False, exclude=()):
+    """(name, url, percent less) of the raced runner-up for a row's slot in its list, or None: the auction race's previous item when that
+    item was adopted by it (unless `non_ah` and the previous item is itself an auction buy), else the one-slot pass's best candidate for
+    the slot (with `non_ah`: the best that is no auction buy)."""
+    if not ctx:
+        return None
+    cls, spec, key = ctx[:3]
+    # (2026-12-01) the forced passes' own records first: the slot's winner against its raced runner-up (damage: both seeds, the page
+    # setting; healers: capacity on 1,000 seeds)
+    fr = _forced().get(f"{cls}|{spec}|{key}|{row.get('index')}") or _forced_heal().get(f"{cls}|{spec}|{key}")
+    if fr and fr.get("winner") == row.get("id") and fr.get("runner_up"):
+        return (fr["runner_up_name"], f"https://www.wowhead.com/forever/item={fr['runner_up']}", fr["runner_up_less"])
+    ar = _alt_races().get(f"{cls}|{spec}|{key}|{row.get('index')}")
+    if ar and ar.get("alt") and ar.get("item") == row.get("id"):   # the exact race (deep-runs/alt_race_1201.py), before any screen
+        return (ar["alt_name"], f"https://www.wowhead.com/forever/item={ar['alt']}", ar["less"])
+    exclude = set(exclude) | set(ctx[3] if len(ctx) > 3 else ())   # the set's own items: never the item already in the other ring slot
+    lst = f"{cls}|{spec}|{key.split('-')[0]}"
+    auc, slot = _races()
+    src = _live()[0]
+    db = _items()
+    a = auc.get((lst, row.get("id")))
+    if a and a[0]:
+        ids = [next((int(i) for i, r in src.items() if r.get("name") == n), None) for n in a[0]]
+        if not (non_ah and any(i and _ah_buy(i) for i in ids)):
+            return (" + ".join(a[0]), None, abs(a[1]))
+    cands = slot.get((lst, row.get("index")))
+    if not cands:
+        return None
+    best = None
+    for iid, gain in cands.items():
+        if iid == row.get("id") or iid in exclude or (non_ah and _ah_buy(iid)):
+            continue
+        if best is None or gain > best[1]:
+            best = (iid, gain)
+    if not best:
+        return None
+    nm = (db.get(best[0]) or {}).get("name") or (src.get(str(best[0])) or {}).get("name") or f"item {best[0]}"
+    return (nm, f"https://www.wowhead.com/forever/item={best[0]}", -best[1])
+
+
+@functools.lru_cache(maxsize=None)
+def _items():
+    import os
+    d = json.load(open(os.path.expanduser("~/.wow-forever-tools/wowsims-forever/assets/database/db.json"), encoding="utf-8"))
+    return {x["id"]: x for x in d["items"]}
+
+
 def source_words(row):
     """Where an item comes from, in a player's words: the list kind first (dungeon, quest, crafted, reputation, battleground, honor rank,
-    auction house ...), then the database's detail (the boss and dungeon, the quest, the profession, the vendor)."""
+    auction house ...), then the database's detail (the boss and dungeon, the quest, the profession, the vendor). A drop reads from
+    item-sources.json's facts first (live_words, 2026-12-01)."""
+    lw = live_words(row)
+    if lw:
+        return lw
     kinds = [k for k in row.get("kinds") or [] if k in KIND_WORDS]
     kind = KIND_WORDS[kinds[0]] if kinds else ""
     if kinds and row.get("standing") and kinds[0] in ("rep_to_honored", "rep_above_honored", "battleground_easy", "battleground"):
@@ -167,26 +443,48 @@ def source_words(row):
     return ", ".join(x for x in (kind, detail) if x) or "-"
 
 
-def list_rows(rows):
-    """A list set's table: Slot | Item | From | Enchant; PvP items and profession-bound crafts marked."""
+def _alt_text(alt):
+    name, url, less = alt
+    # a candidate level with or ahead of the shown item on the pass's screen reads "about as good" (inside its noise: the item stays
+    # because the confirmation kept it)
+    return (f"[{name}]({url})" if url else name) + (f", about {less:.1%} less" if less >= 0.0005 else ", about as good")
+
+
+def list_rows(rows, ctx=None):
+    """A list set's table: Slot | Item | From | Enchant; PvP items and profession-bound crafts marked. `ctx` (class, spec, list key): the
+    raced runner-ups (2026-12-01, the audit session's read, findings 10 and 11): a hard row's "otherwise" is the raced runner-up with its
+    gap wherever a race exists ("not raced" only where none does), and an auction buy of 100 gold or more gets the best raced item of the
+    slot that is no auction buy."""
     o = ["| Slot | Item | From | Enchant |", "|---|---|---|---|"]
     for row in rows:
         m = row.get("marks") or {}
         tags = (" **PvP**" if m.get("pvp") else "") + (f" *(you need {m['profession']})*" if m.get("profession") else "") \
             + (" *(effect not simulated)*" if row.get("effect_not_simulated") else "")
-        h = row.get("hard")
-        if h:   # (2026-11-23b, rule 3) an item most players cannot simply get: why, and the next-best item (not raced in the first pass)
-            alt = f"; otherwise [{h['fallback']}]({h['fallback_url']}), not raced" if h.get("fallback") else ""
+        h = dict(row["hard"]) if row.get("hard") else None
+        sw = source_words(row)
+        if h and h.get("why") == "an epic only the auction house sells (a world drop)" and not sw.startswith(("world drop: the auction",
+                                                                                                                  "auction house")):
+            # (2026-12-01, finding 9) a bound boss drop is no auction buy: the Abyssal lords' rings and necklaces
+            h["why"] = ("a summoned Abyssal lord's drop: a group fight" if "Abyssal lord" in sw else
+                        "a world boss's drop" if "(a world boss)" in sw else "a drop that binds")
+        ra = raced_alt(ctx, row, non_ah=bool(h and "auction house" in h.get("why", "")))
+        if h:   # (2026-11-23b, rule 3) an item most players cannot simply get: why, and the next-best item (raced where a race exists)
+            alt = (f"; otherwise {_alt_text(ra)}" if ra else
+                   f"; otherwise [{h['fallback']}]({h['fallback_url']}), not raced" if h.get("fallback") else "")
             if m.get("profession") and h["why"].startswith("needs "):   # one tag: the profession tag above already names the need
                 tags = tags.replace(f" *(you need {m['profession']})*", f" *(you need {m['profession']}{alt})*")
             else:
                 tags += f" *({h['why']}{alt})*"
+        if not h and _ah_buy(row.get("id")) and (_ah_copper(row.get("id")) or 0) >= 1000000:
+            # (finding 11) a costly auction buy (100 gold or more) with no hard note: the best raced item of the slot that is no auction buy
+            ra2 = raced_alt(ctx, row, non_ah=True)
+            tags += f" *(otherwise {_alt_text(ra2)})*" if ra2 else " *(no raced alternative in the records)*"
         fa = row.get("faction_alt")
         if fa:   # a one-faction item in a set shown as one set: the other side's item (its twin when the stats are the same)
             tags += f" ({fa['faction']}; {fa['for']}: [{fa['name']}]({fa['url']}){', the same stats' if fa.get('twin') else ''})"
         e = row.get("enchant")
-        ench = ((f"[{e['name']}]({e['url']})" if e.get("url") else e["name"]) + (f" ({e['needs']})" if e.get("needs") else "")) if e else "-"
-        o.append(f"| {row['slot']} | [{row['name']}]({row['url']}){tags} | {source_words(row)} | {ench} |")
+        ench = ench_text(e, needs=True) if e else "-"
+        o.append(f"| {row['slot']} | [{row['name']}]({row['url']}){tags} | {sw} | {ench} |")
     return o
 
 
@@ -220,6 +518,87 @@ def list_facts(x):
     return [f"*{line}*" for line in o]
 
 
+PAIRS = {10: (10, 11), 11: (10, 11), 12: (12, 13), 13: (12, 13)}   # rings and trinkets: compared as pairs, order-blind
+
+
+def shown_tables(L, t):
+    """[(label, key)] of the tables the page shows for list t: each faction's set when the best set holds one-faction items, else the
+    list's own set (label "")."""
+    sides = [k for k in (f"{t}-alliance", f"{t}-horde") if k in L]
+    if L[t].get("faction_alternatives") and sides:
+        return [(k.split("-")[1].capitalize(), k) for k in sides]
+    return [("", t)]
+
+
+def nopvp_shown(L, t):
+    """Whether the page shows list t's without-PvP table (the list holds a PvP reward and the record has the set)."""
+    return t != "dungeon" and f"{t}-nopvp" in L and any((r.get("marks") or {}).get("pvp") for r in L[t]["rows"])
+
+
+def lord_item(row):
+    """(2026-12-01, the boss rule) True when a row's item comes only from a summoned Abyssal lord or duke (raid-class since the user's
+    word): its live facts name such a creature and no other usable source. The record blocks' stored kinds predate the rule."""
+    src = _live()[0]
+    rec = src.get(str(row.get("id"))) or {}
+    facts = _facts(rec)
+    if not facts or not any(f.get("npc") in SUMMONED for f in facts):
+        return False
+    return all(f.get("npc") in SUMMONED for f in facts) and set(rec.get("kinds") or []) <= {"world_drop"}
+
+
+def raid_row(row):
+    return bool(set(row.get("kinds") or []) & RAID_KINDS) or lord_item(row)
+
+
+def beyond_raid(L, k, label):
+    """(2026-11-24, the audit session's read, blocker 2) The True BiS header says the list differs from True Pre-BiS only where a raid
+    item wins; for one shown True BiS table (`k`: the main set, a faction's set or the without-PvP set) the rest of the sentence when that
+    does not hold against the True Pre-BiS table the page shows beside it (same faction or the without-PvP table when shown, else the
+    list's shown tables), rings and trinkets order-blind; None when it holds."""
+    if label == "without PvP rewards" and nopvp_shown(L, "prebis"):
+        pres = [("without PvP rewards", "prebis-nopvp")]
+    else:
+        st = shown_tables(L, "prebis") if "prebis" in L else []
+        pres = [p for p in st if p[0] == label] or [p for p in st if p[0] == ""] or st
+    x, parts, why = L[k], [], None
+    for plab, pk in pres:
+        pre = {r["index"]: r for r in L[pk]["rows"]}
+        other = [r for r in x["rows"] if not raid_row(r)
+                 and r["id"] not in {(pre.get(j) or {}).get("id") for j in PAIRS.get(r["index"], (r["index"],))}]
+        if not other:
+            continue
+        lost = [b for b in (L[pk].get("sets_on") or []) if b not in (x.get("sets_on") or [])]
+        raid = [r["slot"] for r in x["rows"] if raid_row(r)
+                and r["id"] not in {(pre.get(j) or {}).get("id") for j in PAIRS.get(r["index"], (r["index"],))}]
+        why = (f"the raid item{'s' if len(raid) > 1 else ''} ({', '.join(raid)}) break{'' if len(raid) > 1 else 's'} True Pre-BiS's "
+               + ", ".join(lost) + ", so the set is chosen again around them") if lost and raid else (
+               f"the True BiS make chose {'it' if len(other) == 1 else 'them'} with its raid items in the set")
+        ref = "" if plab in (label, "") else (" without PvP rewards" if plab == "without PvP rewards" else f"'s {plab} set")
+        parts.append(f" differs from True Pre-BiS{ref} outside the raid slots, in " + ", ".join(f"{r['slot']} ({r['name']})" for r in other)
+                     + f": {why}.")
+    return " It also".join(parts) if parts else None
+
+
+@functools.lru_cache(maxsize=None)
+def _page_tiers():
+    f = HERE / "raidsim" / "page-tiers.json"
+    return (json.load(open(f, encoding="utf-8")).get("rows") or {}) if f.exists() else {}
+
+
+def page_tiers(cls, spec_name):
+    """{dungeon|prebis|bis: {dps, ...}} of a damage pick from raidsim/page-tiers.json (page_tiers.py), or None."""
+    return (_page_tiers().get(f"{cls}|{spec_name}") or {}).get("tiers")
+
+
+def lord_diff(L, k, label):
+    """(2026-12-01) the slots of a shown True BiS table that hold a summoned lord's item True Pre-BiS lacks, in words: "Neck (Wavefront
+    Necklace, a summoned Abyssal lord's drop)"."""
+    st = shown_tables(L, "prebis") if "prebis" in L else []
+    pres = [p for p in st if p[0] == label] or [p for p in st if p[0] == ""] or st
+    pre_ids = {r["id"] for _, pk in pres for r in L[pk]["rows"]}
+    return ", ".join(f"{r['slot']} ({r['name']}, a summoned Abyssal lord's drop)" for r in L[k]["rows"] if lord_item(r) and r["id"] not in pre_ids)
+
+
 def lists_section(cls, spec_name, role=None, lacks=None):
     """Markdown lines of a spec's three lists (see the block comment above), or [] when its sets predate the lists. `lacks`: the line a
     tank's or healer's page carries about the rules its maker does not apply yet."""
@@ -229,28 +608,47 @@ def lists_section(cls, spec_name, role=None, lacks=None):
         return []
     o = []
     d = {t: L[t]["dps"] for t in LIST_ORDER if t in L and L[t].get("dps")}
+    pt = page_tiers(cls, spec_name) if not role else None
+    if pt:   # (2026-12-01, the audit session's read, finding 1) the one measurement in the page setting; True Pre-BiS is the page number
+        d = {t: pt[t]["dps"] for t in LIST_ORDER if (pt.get(t) or {}).get("dps")}
     if d:
         parts = []
         for t in LIST_ORDER:
             if t in d:
                 gap = f" ({d[t] / d['dungeon'] - 1:+.1%} over Easy Pre-BiS)" if t != "dungeon" and "dungeon" in d else ""
                 parts.append(f"{LIST_NAME[t]} {d[t]:.0f}{gap}")
-        o += ["**This build in each list's set** (full raid, the same fights, two seeds): " + "; ".join(parts) + ".", ""]
+        o += ["**This build in each list's set** (" + ("the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the "
+              "top of the page" if pt else "full raid, the same fights, two seeds") + "): " + "; ".join(parts) + ".", ""]
     for t in LIST_ORDER:
         if t not in L:
             continue
         x = L[t]
         o += [f"#### {LIST_NAME[t]}", "", f"*{LIST_DEF[t]}.* Average item level {x.get('ilvl', '-')}.", ""]
-        sides = [k for k in (f"{t}-alliance", f"{t}-horde") if k in L]
-        if x.get("faction_alternatives") and sides:
+        shown = shown_tables(L, t)
+        if t == "bis" and shown == [("", t)]:   # (2026-11-24, the audit session's ruling 3) where the header's sentence does not hold, say so
+            lords = lord_diff(L, t, "")
+            if lords:
+                o[-2] += " It differs from True Pre-BiS in " + lords + "."
+            d_ = beyond_raid(L, t, "")
+            if d_:
+                o[-2] += " Here it also" + d_
+        if shown != [("", t)]:
             o += ["This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.", ""]
-            for k in sides:
-                head = f"**{k.split('-')[1].capitalize()}**" + (f" ({L[k]['dps']:.0f})" if L[k].get("dps") else "")
-                o += [head, ""] + list_rows(L[k]["rows"]) + [""] + list_facts(L[k]) + [""]
+            for lab, k in shown:
+                head = f"**{lab}**" + (f" ({L[k]['dps']:.0f})" if L[k].get("dps") else "")
+                d_ = beyond_raid(L, k, lab) if t == "bis" else None
+                ld_ = lord_diff(L, k, lab) if t == "bis" else ""
+                o += [head, ""] + ([f"It differs from True Pre-BiS in {ld_}.", ""] if ld_ else []) + ([f"This set also{d_}", ""] if d_ else []) + list_rows(L[k]["rows"], (cls, spec_name, k, frozenset(r_["id"] for r_ in L[k]["rows"]))) + [""] + list_facts(L[k]) + [""]
         else:
-            o += list_rows(x["rows"]) + [""] + list_facts(x) + [""]
+            o += list_rows(x["rows"], (cls, spec_name, t, frozenset(r_["id"] for r_ in x["rows"]))) + [""] + list_facts(x) + [""]
         rv = x.get("rank_variant")
-        if rv and rv.get("slots"):   # (2026-11-23b) honor-rank gear: a short variant under the list, never in its set
+        rd = (rv or {}).get("dps") or {}
+        rg = [rd[sd]["rank"] / rd[sd]["main"] - 1 for sd in rd if (rd[sd] or {}).get("main")]
+        if rv and rv.get("slots") and not (len(rg) >= 2 and all(v >= RANK_ADDS for v in rg)):
+            # (2026-11-24, the audit session's ruling) a variant not 0.2% ahead on both seeds prints no table, only this line; the
+            # record keeps it with its numbers
+            o += ["If you have the rank: honor-rank gear adds nothing to this list in the simulator (under 0.2% on two seeds).", ""]
+        elif rv and rv.get("slots"):   # (2026-11-23b) honor-rank gear: a short variant under the list, never in its set
             parts = []
             for y in rv["slots"]:
                 twin = (f" ({y['faction']}; {y['twin_for']}: [{y['twin_name']}]({y['twin_url']}))" if y.get("twin_name") else "")
@@ -260,15 +658,25 @@ def lists_section(cls, spec_name, role=None, lacks=None):
             o += ["**If you have the honor rank** (rank gear is not in the set above; with it allowed"
                   + (f", {g:+.1%} DPS on the same fights" if g is not None else "") + "): " + "; ".join(parts) + ".", ""]
         nk = f"{t}-nopvp"
-        if t != "dungeon" and nk in L and any((r.get("marks") or {}).get("pvp") for r in x["rows"]):
-            o += [f"**{LIST_NAME[t]} without PvP rewards** (the set most players can wear now):", ""] + list_rows(L[nk]["rows"]) + [""]
-            o += list_facts(L[nk]) + [""]
+        if nopvp_shown(L, t):
+            d_ = beyond_raid(L, nk, "without PvP rewards") if t == "bis" else None
+            ld_ = lord_diff(L, nk, "without PvP rewards") if t == "bis" else ""
+            o += [f"**{LIST_NAME[t]} without PvP rewards** (the set most players can wear now):", ""] + (
+                [f"It differs from True Pre-BiS in {ld_}.", ""] if ld_ else []) + ([f"This set also{d_}", ""] if d_ else [])
+            o += list_rows(L[nk]["rows"], (cls, spec_name, nk, frozenset(r_["id"] for r_ in L[nk]["rows"]))) + [""] + list_facts(L[nk]) + [""]
     foot = []
-    if any((L[k].get("budget") or "default") == "first-pass" for k in L):
-        foot.append("Sets chosen at the first-pass budgets (1,000 fights a candidate, 6,000 to confirm); close calls are being made again "
-                    "at the full budgets.")
-    if any(L[k].get("close_call") for k in L):
-        foot.append("A set marked as a close call here led the next set by less than 0.2%: it is being made again.")
+    # (2026-11-24, the audit session's page read item 4: no page says work is in progress that is not) the budgets as made, and this
+    # page's own close calls by count; the second pass at the full budgets has not run
+    fp = [k for k in L if (L[k].get("budget") or "default") == "first-pass"]
+    cc = [k for k in L if L[k].get("close_call")]
+    if fp:
+        foot.append(f"{len(fp)} of the {len(L)} sets here {'was' if len(fp) == 1 else 'were'} chosen at the first-pass budgets (1,000 fights "
+                    "a candidate, 6,000 to confirm)" + ("; the rest at the full budgets (3,000 and 12,000)." if len(fp) < len(L) else "."))
+    if cc:
+        # (2026-12-01, the audit session's read, finding 4) the second pass at the full budgets ran (2026-11-24 to 11-27; every set is at
+        # the full budgets now), so the sentence says what a close call is, not that a pass is to come
+        foot.append(f"{len(cc)} of them {'is a close call' if len(cc) == 1 else 'are close calls'}: when made, the chosen set led the next "
+                    "one by less than 0.2%, inside the simulations' noise, so either is as good.")
     ns = sorted({r["name"] for k in L for r in L[k]["rows"] if r.get("effect_not_simulated")})
     if ns:
         foot.append("Effects not simulated (the item counts for its stats only): " + ", ".join(ns) + ".")

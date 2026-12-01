@@ -4,7 +4,7 @@
  "game": "forever",
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "57df2a7a5",
+  "commit": "03b1a2c1e",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "125d59c4f975f5df",
@@ -33,7 +33,7 @@
   "seed": 1,
   "duration": 180.0
  },
- "date": "2026-11-23",
+ "date": "2026-11-24",
  "results": [
   {
    "label": "frost-winters-chill-raid",
@@ -42,23 +42,23 @@
    "ours": true,
    "measured": true,
    "spell_casts": {
-    "12043": 1.0,
+    "10181": 62.638333333333335,
     "12051": 1.0,
     "12472": 1.0,
-    "10161": 11.583,
-    "10181": 62.638333333333335
+    "12043": 1.0,
+    "10161": 11.583
    },
    "casts": {
-    "Mana Ruby": 1.0,
-    "Robe of the Archmage": 1.0,
-    "Presence of Mind": 1.0,
+    "Frostbolt": 62.638333333333335,
     "Evocation": 1.0,
     "OtherActionManaGain": 4.776,
-    "Demonic Rune": 1.0,
     "Talisman of Ephemeral Power": 2.0,
+    "Robe of the Archmage": 1.0,
     "Cold Snap": 1.0,
+    "Mana Ruby": 1.0,
+    "Presence of Mind": 1.0,
+    "Demonic Rune": 1.0,
     "Cone of Cold": 11.583,
-    "Frostbolt": 62.638333333333335,
     "Major Mana Potion": 1.776
    },
    "dps": 452.3029601583221,
@@ -88,24 +88,24 @@
    "ours": true,
    "measured": true,
    "spell_casts": {
-    "12043": 1.0146666666666666,
-    "12051": 0.9423333333333334,
-    "1240047": 5.701333333333333,
     "10161": 9.665,
+    "12043": 1.0146666666666666,
+    "1240047": 5.701333333333333,
+    "12051": 0.9423333333333334,
     "10181": 60.907333333333334
    },
    "casts": {
-    "Presence of Mind": 1.0146666666666666,
-    "Demonic Rune": 1.0,
-    "Evocation": 0.9423333333333334,
     "Robe of the Archmage": 1.0,
-    "Ice Lance": 5.701333333333333,
+    "Demonic Rune": 1.0,
     "Cone of Cold": 9.665,
-    "Frostbolt": 60.907333333333334,
-    "Mana Ruby": 1.0,
+    "Presence of Mind": 1.0146666666666666,
+    "Ice Lance": 5.701333333333333,
     "OtherActionManaGain": 4.195,
     "Talisman of Ephemeral Power": 2.003,
-    "Major Mana Potion": 1.195
+    "Evocation": 0.9423333333333334,
+    "Frostbolt": 60.907333333333334,
+    "Major Mana Potion": 1.195,
+    "Mana Ruby": 1.0
    },
    "dps": 523.9625247235135,
    "dps_stdev": 31.859324707729165,
@@ -137,21 +137,21 @@
    "measured": true,
    "spell_casts": {
     "12043": 1.025,
-    "1240047": 7.019,
+    "10181": 66.43633333333334,
     "12051": 0.8453333333333334,
-    "10181": 66.43633333333334
+    "1240047": 7.019
    },
    "casts": {
-    "Presence of Mind": 1.025,
-    "Ice Lance": 7.019,
-    "Evocation": 0.8453333333333334,
-    "Frostbolt": 66.43633333333334,
-    "Talisman of Ephemeral Power": 2.0073333333333334,
-    "OtherActionManaGain": 4.2763333333333335,
+    "Mana Ruby": 1.0,
     "Robe of the Archmage": 1.0,
+    "OtherActionManaGain": 4.2763333333333335,
+    "Talisman of Ephemeral Power": 2.0073333333333334,
+    "Presence of Mind": 1.025,
+    "Frostbolt": 66.43633333333334,
     "Major Mana Potion": 1.2763333333333333,
+    "Evocation": 0.8453333333333334,
     "Demonic Rune": 1.0,
-    "Mana Ruby": 1.0
+    "Ice Lance": 7.019
    },
    "dps": 507.98695387879485,
    "dps_stdev": 32.75644737275911,
@@ -180,22 +180,22 @@
    "ours": true,
    "measured": true,
    "spell_casts": {
+    "12051": 0.108,
     "1240047": 7.363333333333333,
-    "12043": 1.1713333333333333,
     "10181": 68.62233333333333,
-    "12051": 0.108
+    "12043": 1.1713333333333333
    },
    "casts": {
-    "Ice Lance": 7.363333333333333,
-    "Major Mana Potion": 1.0006666666666666,
     "Robe of the Archmage": 1.0,
-    "Presence of Mind": 1.1713333333333333,
-    "OtherActionManaGain": 4.000666666666667,
-    "Frostbolt": 68.62233333333333,
+    "Major Mana Potion": 1.0006666666666666,
     "Talisman of Ephemeral Power": 2.05,
+    "Evocation": 0.108,
+    "Ice Lance": 7.363333333333333,
+    "Frostbolt": 68.62233333333333,
     "Demonic Rune": 1.0,
-    "Mana Ruby": 1.0,
-    "Evocation": 0.108
+    "OtherActionManaGain": 4.000666666666667,
+    "Presence of Mind": 1.1713333333333333,
+    "Mana Ruby": 1.0
    },
    "dps": 524.4443675370776,
    "dps_stdev": 31.129029505400787,
@@ -224,26 +224,26 @@
    "ours": true,
    "measured": true,
    "spell_casts": {
-    "1240047": 5.328,
     "10161": 11.456333333333333,
     "12051": 1.0,
-    "12472": 1.0,
+    "1240047": 5.328,
     "13033": 3.8766666666666665,
-    "10181": 57.53633333333333
+    "10181": 57.53633333333333,
+    "12472": 1.0
    },
    "casts": {
-    "Robe of the Archmage": 1.0,
-    "Ice Lance": 5.328,
     "Demonic Rune": 1.0006666666666666,
     "OtherActionManaGain": 4.95,
+    "Major Mana Potion": 1.95,
     "Cone of Cold": 11.456333333333333,
     "Evocation": 1.0,
-    "Talisman of Ephemeral Power": 2.004,
-    "Cold Snap": 1.0,
-    "Mana Ruby": 0.9993333333333333,
+    "Robe of the Archmage": 1.0,
+    "Ice Lance": 5.328,
     "Ice Barrier": 3.8766666666666665,
-    "Major Mana Potion": 1.95,
-    "Frostbolt": 57.53633333333333
+    "Talisman of Ephemeral Power": 2.004,
+    "Frostbolt": 57.53633333333333,
+    "Cold Snap": 1.0,
+    "Mana Ruby": 0.9993333333333333
    },
    "dps": 664.7476937699764,
    "dps_stdev": 42.14926233440268,
@@ -275,26 +275,26 @@
    "measured": true,
    "preset": "Frost Med",
    "spell_casts": {
-    "12472": 1.0,
+    "10181": 56.196333333333335,
     "12051": 1.0,
-    "10161": 10.945,
-    "1240047": 5.148666666666666,
     "13033": 3.92,
-    "10181": 56.196333333333335
+    "1240047": 5.148666666666666,
+    "10161": 10.945,
+    "12472": 1.0
    },
    "casts": {
-    "Cold Snap": 1.0,
-    "Talisman of Ephemeral Power": 2.0256666666666665,
-    "Robe of the Archmage": 1.0,
-    "Evocation": 1.0,
     "Major Mana Potion": 1.9993333333333334,
+    "Talisman of Ephemeral Power": 2.0256666666666665,
     "Demonic Rune": 1.0403333333333333,
-    "OtherActionManaGain": 4.999333333333333,
-    "Cone of Cold": 10.945,
-    "Mana Ruby": 0.9596666666666667,
-    "Ice Lance": 5.148666666666666,
+    "Frostbolt": 56.196333333333335,
+    "Evocation": 1.0,
     "Ice Barrier": 3.92,
-    "Frostbolt": 56.196333333333335
+    "OtherActionManaGain": 4.999333333333333,
+    "Ice Lance": 5.148666666666666,
+    "Mana Ruby": 0.9596666666666667,
+    "Cone of Cold": 10.945,
+    "Robe of the Archmage": 1.0,
+    "Cold Snap": 1.0
    },
    "dps": 643.2233032268014,
    "dps_stdev": 44.70461083026349,
@@ -324,21 +324,21 @@
    "split": "",
    "ours": false,
    "spell_casts": {
-    "10181": 61.0,
     "12043": 1.0,
-    "12042": 1.0
+    "12042": 1.0,
+    "10181": 61.0
    },
    "casts": {
-    "OtherActionManaGain": 4.0,
-    "Talisman of Ephemeral Power": 2.0,
-    "Frostbolt": 61.0,
-    "Mana Citrine": 0.0003333333333333333,
     "Presence of Mind": 1.0,
     "Mana Ruby": 1.0,
-    "Major Mana Potion": 1.0,
-    "Demonic Rune": 0.9996666666666667,
+    "Mana Citrine": 0.0003333333333333333,
     "Arcane Power": 1.0,
-    "Robe of the Archmage": 1.0
+    "Major Mana Potion": 1.0,
+    "Frostbolt": 61.0,
+    "OtherActionManaGain": 4.0,
+    "Robe of the Archmage": 1.0,
+    "Demonic Rune": 0.9996666666666667,
+    "Talisman of Ephemeral Power": 2.0
    },
    "dps": 356.5537615873057,
    "dps_stdev": 12.597789259471085,
@@ -364,21 +364,21 @@
    "split": "",
    "ours": false,
    "spell_casts": {
-    "12042": 1.0,
+    "12043": 1.0,
     "10181": 61.0,
-    "12043": 1.0
+    "12042": 1.0
    },
    "casts": {
-    "Demonic Rune": 0.9996666666666667,
-    "Robe of the Archmage": 1.0,
-    "Arcane Power": 1.0,
-    "Mana Citrine": 0.0003333333333333333,
     "OtherActionManaGain": 4.0,
     "Major Mana Potion": 1.0,
-    "Frostbolt": 61.0,
     "Mana Ruby": 1.0,
+    "Mana Citrine": 0.0003333333333333333,
     "Presence of Mind": 1.0,
-    "Talisman of Ephemeral Power": 2.0
+    "Robe of the Archmage": 1.0,
+    "Frostbolt": 61.0,
+    "Demonic Rune": 0.9996666666666667,
+    "Talisman of Ephemeral Power": 2.0,
+    "Arcane Power": 1.0
    },
    "dps": 356.5537615873057,
    "dps_stdev": 12.597789259471085,
@@ -404,40 +404,38 @@
    "split": "",
    "ours": false,
    "spell_casts": {
-    "10181": 57.707,
-    "1240047": 6.167333333333334,
-    "12051": 0.0006666666666666666
+    "1240047": 6.144333333333333,
+    "10181": 57.714
    },
    "casts": {
-    "Talisman of Ephemeral Power": 2.287,
-    "Frostbolt": 57.707,
-    "OtherActionManaGain": 21.373,
-    "Major Mana Potion": 1.0,
-    "Ice Lance": 6.167333333333334,
-    "Demonic Rune": 1.0,
-    "Evocation": 0.0006666666666666666,
+    "OtherActionManaGain": 21.305666666666667,
+    "Ice Lance": 6.144333333333333,
     "Robe of the Archmage": 1.0,
-    "Mana Ruby": 1.0
+    "Talisman of Ephemeral Power": 2.2736666666666667,
+    "Frostbolt": 57.714,
+    "Demonic Rune": 1.0,
+    "Mana Ruby": 1.0,
+    "Major Mana Potion": 1.0
    },
-   "dps": 404.5763532158239,
-   "dps_stdev": 26.795830233556426,
-   "threat": 298.1057831459346,
-   "dtps": 4.502874475750819,
+   "dps": 401.18330417891144,
+   "dps_stdev": 26.768552610623466,
+   "threat": 295.7443634273103,
+   "dtps": 4.534629853406617,
    "tmi": 0,
    "hps": 0,
    "oom_seconds": 0,
    "error": null,
    "scorer": null,
    "shares": {
-    "Frostbolt": 0.8675737036142623,
-    "Ice Lance": 0.12141895557999585,
-    "Demonic Rune": 0.01100734080574184
+    "Frostbolt": 0.8681092321190569,
+    "Ice Lance": 0.12071396381823335,
+    "Demonic Rune": 0.011176804062709721
    },
    "source_shares": {
-    "frostbolt": 0.8772,
-    "ice_lance": 0.1228
+    "frostbolt": 0.8779,
+    "ice_lance": 0.1221
    },
-   "unmatched_share": 0.011
+   "unmatched_share": 0.0112
   },
   {
    "label": "sim preset: Fire",
@@ -445,20 +443,20 @@
    "split": "",
    "ours": false,
    "spell_casts": {
+    "12051": 0.055,
     "10181": 60.951,
-    "11129": 1.0,
-    "12051": 0.055
+    "11129": 1.0
    },
    "casts": {
-    "Major Mana Potion": 1.0,
-    "Frostbolt": 60.951,
-    "Robe of the Archmage": 1.0,
     "Talisman of Ephemeral Power": 2.945,
+    "Evocation": 0.055,
     "Mana Ruby": 1.0,
     "OtherActionManaGain": 10.294666666666666,
-    "Combustion": 1.0,
-    "Evocation": 0.055,
-    "Demonic Rune": 1.0
+    "Major Mana Potion": 1.0,
+    "Frostbolt": 60.951,
+    "Demonic Rune": 1.0,
+    "Robe of the Archmage": 1.0,
+    "Combustion": 1.0
    },
    "dps": 324.7727595470267,
    "dps_stdev": 11.188635858326608,
@@ -484,26 +482,26 @@
    "split": "",
    "ours": false,
    "spell_casts": {
+    "10161": 10.468333333333334,
+    "13033": 3.9403333333333332,
+    "12051": 1.0,
     "1240047": 4.903666666666667,
     "12472": 1.0,
-    "12051": 1.0,
-    "13033": 3.9403333333333332,
-    "10161": 10.468333333333334,
     "10181": 54.455666666666666
    },
    "casts": {
-    "Demonic Rune": 1.224,
-    "Mana Ruby": 0.776,
-    "Ice Lance": 4.903666666666667,
     "Talisman of Ephemeral Power": 2.0383333333333336,
-    "Cold Snap": 1.0,
-    "Major Mana Potion": 2.0,
-    "Evocation": 1.0,
-    "OtherActionManaGain": 5.0,
-    "Robe of the Archmage": 1.0,
-    "Ice Barrier": 3.9403333333333332,
     "Cone of Cold": 10.468333333333334,
-    "Frostbolt": 54.455666666666666
+    "Ice Barrier": 3.9403333333333332,
+    "Evocation": 1.0,
+    "Robe of the Archmage": 1.0,
+    "Ice Lance": 4.903666666666667,
+    "Major Mana Potion": 2.0,
+    "OtherActionManaGain": 5.0,
+    "Cold Snap": 1.0,
+    "Demonic Rune": 1.224,
+    "Frostbolt": 54.455666666666666,
+    "Mana Ruby": 0.776
    },
    "dps": 621.9726677152094,
    "dps_stdev": 46.194573657743554,
@@ -534,25 +532,25 @@
    "ours": false,
    "spell_casts": {
     "12472": 1.0,
-    "12051": 1.0,
     "10161": 10.945,
-    "13033": 3.92,
+    "12051": 1.0,
     "1240047": 5.148666666666666,
-    "10181": 56.196333333333335
+    "10181": 56.196333333333335,
+    "13033": 3.92
    },
    "casts": {
-    "Cold Snap": 1.0,
-    "Evocation": 1.0,
-    "Mana Ruby": 0.9596666666666667,
-    "Talisman of Ephemeral Power": 2.0256666666666665,
-    "Cone of Cold": 10.945,
-    "Ice Barrier": 3.92,
     "OtherActionManaGain": 4.999333333333333,
+    "Mana Ruby": 0.9596666666666667,
+    "Major Mana Potion": 1.9993333333333334,
+    "Talisman of Ephemeral Power": 2.0256666666666665,
+    "Cold Snap": 1.0,
+    "Cone of Cold": 10.945,
+    "Evocation": 1.0,
+    "Demonic Rune": 1.0403333333333333,
     "Robe of the Archmage": 1.0,
     "Ice Lance": 5.148666666666666,
     "Frostbolt": 56.196333333333335,
-    "Major Mana Potion": 1.9993333333333334,
-    "Demonic Rune": 1.0403333333333333
+    "Ice Barrier": 3.92
    },
    "dps": 643.2233032268014,
    "dps_stdev": 44.70461083026349,
@@ -582,20 +580,20 @@
    "split": "",
    "ours": false,
    "spell_casts": {
-    "10181": 60.951,
+    "11129": 1.0,
     "12051": 0.055,
-    "11129": 1.0
+    "10181": 60.951
    },
    "casts": {
-    "OtherActionManaGain": 10.294666666666666,
-    "Talisman of Ephemeral Power": 2.945,
-    "Demonic Rune": 1.0,
-    "Robe of the Archmage": 1.0,
-    "Frostbolt": 60.951,
-    "Evocation": 0.055,
     "Combustion": 1.0,
-    "Mana Ruby": 1.0,
-    "Major Mana Potion": 1.0
+    "Evocation": 0.055,
+    "OtherActionManaGain": 10.294666666666666,
+    "Major Mana Potion": 1.0,
+    "Robe of the Archmage": 1.0,
+    "Demonic Rune": 1.0,
+    "Frostbolt": 60.951,
+    "Talisman of Ephemeral Power": 2.945,
+    "Mana Ruby": 1.0
    },
    "dps": 324.7727595470267,
    "dps_stdev": 11.188635858326608,
@@ -621,20 +619,20 @@
    "split": "",
    "ours": false,
    "spell_casts": {
-    "12051": 0.0003333333333333333,
     "10181": 61.0,
-    "11129": 1.0
+    "11129": 1.0,
+    "12051": 0.0003333333333333333
    },
    "casts": {
+    "Mana Ruby": 1.0,
     "Robe of the Archmage": 1.0,
-    "Evocation": 0.0003333333333333333,
     "Frostbolt": 61.0,
     "OtherActionManaGain": 10.252666666666666,
-    "Major Mana Potion": 1.0,
-    "Demonic Rune": 1.0,
     "Talisman of Ephemeral Power": 2.9996666666666667,
-    "Mana Ruby": 1.0,
-    "Combustion": 1.0
+    "Combustion": 1.0,
+    "Major Mana Potion": 1.0,
+    "Evocation": 0.0003333333333333333,
+    "Demonic Rune": 1.0
    },
    "dps": 324.77788748726766,
    "dps_stdev": 11.039117544905126,

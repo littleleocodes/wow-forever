@@ -1,0 +1,163 @@
+{
+ "class": "warlock",
+ "entry": "destro-raid",
+ "date": "2026-12-01",
+ "setting": "each build in its spec's prebis list's main set",
+ "target": "Beast",
+ "duration_variation": 15,
+ "sim": {
+  "repo": "~/.wow-forever-tools/wowsims-forever",
+  "commit": "03b1a2c1e",
+  "racials": "off",
+  "pet_normalize": true,
+  "patch_hash": "f0e226a0f3a7a656",
+  "simulator": "wowsims/forever",
+  "client": "1.60.1.71037",
+  "iterations": 10000,
+  "seeds": [
+   1,
+   2
+  ]
+ },
+ "results": [
+  {
+   "label": "destruction-succubus-raid",
+   "ours": true,
+   "spec": "Destruction",
+   "dps": {
+    "page": 940.78,
+    "seed1": 940.4926620547197,
+    "seed2": 941.072553820508
+   },
+   "raid_spell_casts": {
+    "18288": 0.6128,
+    "1311680": 1.0856,
+    "17923": 0.6195,
+    "1293813": 40.9936,
+    "11672": 9.3392,
+    "17924": 1.0,
+    "603": 2.3559,
+    "11713": 1.626,
+    "11689": 11.4369,
+    "18871": 10.8729,
+    "11668": 12.1402,
+    "18932": 15.8173,
+    "11780": 15.3422
+   },
+   "raid_casts": {
+    "item 13968": 1.0,
+    "Amplify Curse": 0.6128,
+    "Curse of the Elements": 1.0856,
+    "Searing Pain": 0.6195,
+    "Incinerate": 40.9936,
+    "Corruption": 9.3392,
+    "Soul Fire": 1.0,
+    "Major Mana Potion": 2.0,
+    "Bane of Doom": 2.3559,
+    "Bane of Agony": 1.626,
+    "Life Tap": 11.4369,
+    "Shadowburn": 10.8729,
+    "Immolate": 12.1402,
+    "OtherActionManaGain": 59.4386,
+    "item 272438": 1.0,
+    "Conflagrate": 15.8173,
+    "Demonic Rune": 2.0,
+    "Pet: OtherActionMove": 1.0,
+    "Pet: Auto Attack": 89.7728,
+    "Pet: OtherActionManaGain": 22.9598,
+    "Pet: Lash of Pain": 15.3422
+   },
+   "raid_shares": {
+    "Incinerate": 0.3678,
+    "Immolate": 0.1322,
+    "Corruption": 0.1124,
+    "Conflagrate": 0.1091,
+    "Bane of Doom": 0.0975,
+    "Shadowburn": 0.0628,
+    "Pet: Auto Attack": 0.057,
+    "Bane of Agony": 0.0307,
+    "Demonic Rune": 0.0108,
+    "Soul Fire": 0.0086,
+    "Pet: Lash of Pain": 0.0084,
+    "Searing Pain": 0.0028
+   },
+   "raid_fp": "b4dba0b1759cf926",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-prebis.gear.json",
+    "sha": "f5181ffe3ce9b1e8",
+    "content_sha": "bdcdd17aca2bc194",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: Destro",
+   "ours": false,
+   "spec": "Destruction",
+   "dps": {
+    "page": 940.78,
+    "seed1": 940.4926620547197,
+    "seed2": 941.072553820508
+   },
+   "raid_spell_casts": {
+    "18871": 10.8729,
+    "11713": 1.626,
+    "11672": 9.3392,
+    "17924": 1.0,
+    "603": 2.3559,
+    "1311680": 1.0856,
+    "17923": 0.6195,
+    "18288": 0.6128,
+    "1293813": 40.9936,
+    "18932": 15.8173,
+    "11668": 12.1402,
+    "11689": 11.4369,
+    "11780": 15.3422
+   },
+   "raid_casts": {
+    "Shadowburn": 10.8729,
+    "Bane of Agony": 1.626,
+    "Corruption": 9.3392,
+    "Soul Fire": 1.0,
+    "Major Mana Potion": 2.0,
+    "Bane of Doom": 2.3559,
+    "item 272438": 1.0,
+    "Curse of the Elements": 1.0856,
+    "Searing Pain": 0.6195,
+    "Amplify Curse": 0.6128,
+    "Demonic Rune": 2.0,
+    "Incinerate": 40.9936,
+    "OtherActionManaGain": 59.4386,
+    "item 13968": 1.0,
+    "Conflagrate": 15.8173,
+    "Immolate": 12.1402,
+    "Life Tap": 11.4369,
+    "Pet: Auto Attack": 89.7728,
+    "Pet: OtherActionManaGain": 22.9598,
+    "Pet: Lash of Pain": 15.3422,
+    "Pet: OtherActionMove": 1.0
+   },
+   "raid_shares": {
+    "Incinerate": 0.3678,
+    "Immolate": 0.1322,
+    "Corruption": 0.1124,
+    "Conflagrate": 0.1091,
+    "Bane of Doom": 0.0975,
+    "Shadowburn": 0.0628,
+    "Pet: Auto Attack": 0.057,
+    "Bane of Agony": 0.0307,
+    "Demonic Rune": 0.0108,
+    "Soul Fire": 0.0086,
+    "Pet: Lash of Pain": 0.0084,
+    "Searing Pain": 0.0028
+   },
+   "raid_fp": "c3a8111cc42aa818",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-prebis.gear.json",
+    "sha": "f5181ffe3ce9b1e8",
+    "content_sha": "bdcdd17aca2bc194",
+    "tier": "prebis"
+   }
+  }
+ ],
+ "left_out": []
+}

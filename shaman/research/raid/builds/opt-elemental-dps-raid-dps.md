@@ -59,16 +59,16 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `elementa
 
 ## Rank among our builds and the community simulator's
 
-**3 of 6** for `elemental-dps` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**3 of 6** for `elemental-dps` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`elemental-ml-raid`](elemental-ml-raid.md) | ours: derived (ML search) | 32/11/8 | 576 | +0.0% | 742 | +0.0% | 1 s |
-| 2 | *Standard* | community simulator | - | 575 | -0.1% | 742 | -0.1% | 1 s |
-| 3 | **[`opt-elemental-dps-raid-dps`](opt-elemental-dps-raid-dps.md)** | ours: optimizer | 31/11/9 | 572 | -0.7% | 741 | -0.2% | 2 s |
-| 4 | [`elemental-raid-dps`](elemental-raid-dps.md) | ours: hand draft | 29/22/0 | 557 | -3.3% | 740 | -0.4% | 8 s |
-| 5 | *Mana Tide* | community simulator | - | 553 | -3.9% | 722 | -2.7% | 5 s |
-| 6 | [`elemental-raid`](elemental-raid.md) | ours: generated | 30/8/13 | 552 | -4.2% | 718 | -3.2% | 5 s |
+| 1 | [`elemental-ml-raid`](elemental-ml-raid.md) | ours: derived (ML search) | 32/11/8 | 571 | +0.0% | 736 | +0.0% | 1 s |
+| 2 | *Standard* | community simulator | - | 570 | -0.1% | 736 | -0.1% | 0 s |
+| 3 | **[`opt-elemental-dps-raid-dps`](opt-elemental-dps-raid-dps.md)** | ours: optimizer | 31/11/9 | 566 | -0.7% | 736 | -0.1% | 2 s |
+| 4 | [`elemental-raid-dps`](elemental-raid-dps.md) | ours: hand draft | 29/22/0 | 552 | -3.2% | 733 | -0.5% | 8 s |
+| 5 | *Mana Tide* | community simulator | - | 548 | -4.0% | 715 | -2.9% | 5 s |
+| 6 | [`elemental-raid`](elemental-raid.md) | ours: generated | 30/8/13 | 547 | -4.1% | 711 | -3.4% | 5 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -109,7 +109,7 @@ Damage by ability:
 | Ability | [`opt-elemental-dps-raid-dps`](opt-elemental-dps-raid-dps.md) |
 |---|---|
 | Lightning Bolt | 70% |
-| Flame Shock | 13% |
+| Flame Shock | 14% |
 | Chain Lightning | 10% |
 | Searing Totem | 5% |
 | Demonic Rune | 2% |

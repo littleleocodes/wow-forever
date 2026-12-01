@@ -299,6 +299,16 @@
     "gain_seed2": 0.09769565375993627,
     "candidates": 316,
     "pass": 16
+   },
+   {
+    "round": 1,
+    "pass": 18,
+    "change": "the raid rotation replaced by the simulator's own Enhancement rotation (ui/specs/shaman/enhancement/builds/default.build.json's player.rotation at the pin 03b1a2c1e; our aura patches: none; trainer ranks: no change), copied to apls/shaman/upstream/enhancement-default.apl.json",
+    "source": "ui/specs/shaman/enhancement/builds/default.build.json",
+    "commit": "03b1a2c1e",
+    "date": "2026-11-30",
+    "why": "Windfury step 3, the audit session's rulings of 2026-11-30: with Windfury Totem back on for enhancement-dps (Blizzard's hotfix of 2026-11-10), the official rotation leads our 11-18 tune by 0.5% on both seeds for the pick: enhancement-open-raid 959.12 / 960.91 against 952.26 / 952.67 (+0.72% / +0.87%), every build of the entry level or ahead (deep-runs/wf-step3-1130.json, page setting, 10,000 fights, seeds 1-2); the tuned file apls/shaman/enhancement-dps-raid.apl.json stays for research",
+    "replaced_file": "_reference/data/raidsim/apls/shaman/enhancement-dps-raid.apl.json"
    }
   ],
   "final": {
@@ -375,6 +385,6 @@
    "on": true
   },
   "first_date": "2026-09-28",
-  "passes": 17
+  "passes": 18
  }
 }

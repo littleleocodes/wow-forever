@@ -59,13 +59,14 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `balance-
 
 ## Rank among our builds and the community simulator's
 
-**3 of 3** for `balance-dps` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**4 of 4** for `balance-dps` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *Moonkin* | community simulator | - | 643 | +0.0% | 726 | +0.0% | 0 s |
-| 2 | [`balance-moonkin-raid`](balance-moonkin-raid.md) | ours: hand draft | 33/0/18 | 612 | -4.9% | 689 | -5.0% | 0 s |
-| 3 | **[`opt-balance-dps-raid-dps`](opt-balance-dps-raid-dps.md)** | ours: optimizer | 36/0/15 | 612 | -4.9% | 689 | -5.0% | 0 s |
+| 1 | [`balance-eclipse-preset-raid`](balance-eclipse-preset-raid.md) | ours: derived (simulator preset) | 38/0/13 | 590 | +0.0% | - | - | 40 s |
+| 2 | *Moonkin* | community simulator | - | 590 | +0.0% | 726 | +0.0% | 40 s |
+| 3 | [`balance-moonkin-raid`](balance-moonkin-raid.md) | ours: hand draft | 33/0/18 | 546 | -7.6% | 689 | -5.0% | 37 s |
+| 4 | **[`opt-balance-dps-raid-dps`](opt-balance-dps-raid-dps.md)** | ours: optimizer | 36/0/15 | 546 | -7.6% | 689 | -5.0% | 37 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -76,11 +77,12 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `balance-
   4. move down below 'cast Starfire': if mana % < 15%: cast Starfire (+0.3%, pass 1)
   5. only with 10s or more of the fight left: keep Insect Swarm on up to 1 targets (refresh under 0ms) (+0.2%, pass 2)
   6. insert at the end: cast Wrath (+0.2%, pass 5)
-- **A fully buffed raid:** our tuned rotation (`raidsim/apl_opt.py`, 2026-10-01, 6 passes, the last 2026-11-01, 4 changes to the base rotation; third-seed check: balance-moonkin-raid 526 -> 645 DPS (+22.7%), sim preset: Moonkin 677 -> 631 DPS (-6.9%)):
+- **A fully buffed raid:** our tuned rotation (`raidsim/apl_opt.py`, 2026-10-01, 7 passes, the last 2026-11-01, 5 changes to the base rotation; third-seed check: balance-moonkin-raid 526 -> 645 DPS (+22.7%), sim preset: Moonkin 677 -> 631 DPS (-6.9%)):
   1. move down below 'keep Insect Swarm on up to 1 targets (refresh under 0ms)': keep Moonfire on up to 1 targets (refresh under 0ms) (+0.3%, pass 1)
   2. move to the top: keep Insect Swarm on up to 1 targets (refresh under 0ms) (+0.2%, pass 3)
   3. move to the top: keep Moonfire on up to 1 targets (refresh under 0ms) (+0.5%, pass 4)
   4. threshold 30% -> 10%: if mana % ≤ 30%: cast Innervate (+0.2%, pass 5)
+  1. the raid rotation replaced by the simulator's own Balance rotation (ui/specs/druid/balance/apls/default.apl.json at the pin 03b1a2c1e, last changed upstream in b90e2b958; trainer ranks: no change), copied to apls/druid/upstream/balance-default.apl.json (gain not re-measured, pass 7)
 
 Before the pull: at -10s: activate Moonkin Form.
 
@@ -88,21 +90,21 @@ Before the pull: at -10s: activate Moonkin Form.
 |---|---|---|
 | 1 | use every other cooldown when ready | as ready |
 | 2 | if mana % ≤ 30%: cast Innervate | 0.3 |
-| 3 | if time left in the fight ≥ 10s: keep Insect Swarm on up to 1 targets (refresh under 0ms) | 3.7 |
-| 4 | keep Moonfire on up to 1 targets (refresh under 0ms) | 4.0 |
-| 5 | cast Starfire | 16.3 |
-| 6 | if mana % < 15%: cast Starfire | 16.3 |
-
-Lines of the simulator's rotation these builds never cast: cast Wrath (its condition never held in these fights).
+| 3 | if time left in the fight ≥ 10s: keep Insect Swarm on up to 1 targets (refresh under 0ms) | 3.3 |
+| 4 | keep Moonfire on up to 1 targets (refresh under 0ms) | 3.2 |
+| 5 | if Eclipse is known and stacks of Eclipse on you < 2: cast Wrath | 2.7 |
+| 6 | cast Starfire | 12.6 |
+| 7 | if mana % < 15%: cast Starfire | 12.6 |
+| 8 | cast Wrath | 2.7 |
 
 Damage by ability:
 
 | Ability | [`opt-balance-dps-raid-dps`](opt-balance-dps-raid-dps.md) |
 |---|---|
-| Starfire | 67% |
-| Moonfire | 17% |
-| Insect Swarm | 16% |
-| Wrath | 0% |
+| Starfire | 61% |
+| Insect Swarm | 17% |
+| Moonfire | 16% |
+| Wrath | 6% |
 
 ## Notes
 

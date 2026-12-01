@@ -3,5 +3,11 @@
   "balance-dps": {
    "*": "explained (2026-11-20 night): the official default casts Starfire only while Eclipse is up (aura 408255) and Wrath otherwise, a rotation for an Eclipse build; these builds have no Eclipse, so under it they spam Wrath (74 a fight) where ours fills with Starfire (49 of about 3 s, plus 24 instants: within the 180 s fight; 2,000 fights, seed 1)"
   }
+ },
+ "priest": {
+  "smite-dps": {
+   "smite-open-raid": "explained (2026-12-01, the audit session's word): smite-testing, upstream's draft (removed upstream on 2026-11-26, 572038df4), has Mind Blast, Shadow Word: Death and Devouring Plague hidden (\"hide\": true in its shipped file, lines 5-7) and wands below 10% mana; ours casts Mind Blast 22.6 times and Shadow Word: Death 8.9 times a fight, and downranks Smite to R4 (taught at 22) as its filler. The pick smite-open-raid: ours 670.5 against 586.8 (page setting, 10,000 fights, seed 1; the same under both condition semantics; deep-runs/smite-casts-1201.json, absent-parity-1201.json). c2 compares against a withdrawn draft; re-checked when upstream ships a Smite rotation.",
+   "smite-discipline-raid": "explained (2026-12-01, the audit session's word): smite-testing, upstream's draft (removed upstream on 2026-11-26, 572038df4), has Mind Blast, Shadow Word: Death and Devouring Plague hidden (\"hide\": true in its shipped file, lines 5-7) and wands below 10% mana; ours casts Mind Blast 22.6 times and Shadow Word: Death 8.9 times a fight, and downranks Smite to R4 (taught at 22) as its filler. smite-discipline-raid: ours 655.0 against 507.6 (page setting, 10,000 fights, seed 1; the same under both condition semantics; deep-runs/smite-casts-1201.json, absent-parity-1201.json). c2 compares against a withdrawn draft; re-checked when upstream ships a Smite rotation."
+  }
  }
 }

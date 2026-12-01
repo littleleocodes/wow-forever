@@ -2,10 +2,10 @@
  "class": "priest",
  "spec": "smite-dps",
  "game": "forever",
- "date": "2026-11-23",
+ "date": "2026-11-24",
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "57df2a7a5",
+  "commit": "03b1a2c1e",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "125d59c4f975f5df",
@@ -96,30 +96,30 @@
     "max60": 636.2696811617033
    },
    "raid_spell_casts": {
+    "19280": 1.0,
     "984": 29.243666666666666,
+    "1309635": 8.831666666666667,
+    "10894": 10.031666666666666,
+    "10947": 16.051666666666666,
+    "10934": 22.299,
+    "15261": 6.118,
     "10933": 3.027,
     "10060": 1.0646666666666667,
-    "15261": 6.118,
-    "19280": 1.0,
-    "1309635": 8.831666666666667,
-    "10934": 22.299,
-    "10947": 16.051666666666666,
-    "10894": 10.031666666666666,
     "14751": 1.0
    },
    "raid_casts": {
-    "Major Mana Potion": 2.0,
-    "Smite": 54.56966666666666,
-    "Power Infusion": 1.0646666666666667,
-    "OtherActionManaGain": 60.037,
-    "item 11819": 1.0,
-    "Holy Fire": 6.118,
-    "Talisman of Ephemeral Power": 2.0256666666666665,
     "Devouring Plague": 1.0,
-    "Demonic Rune": 2.0,
+    "Smite": 54.56966666666666,
     "Shadow Word: Death": 8.831666666666667,
-    "Mind Blast": 16.051666666666666,
+    "item 11819": 1.0,
     "Shadow Word: Pain": 10.031666666666666,
+    "Mind Blast": 16.051666666666666,
+    "OtherActionManaGain": 60.037,
+    "Major Mana Potion": 2.0,
+    "Holy Fire": 6.118,
+    "Power Infusion": 1.0646666666666667,
+    "Talisman of Ephemeral Power": 2.0256666666666665,
+    "Demonic Rune": 2.0,
     "Inner Focus": 1.0
    },
    "raid_shares": {
@@ -131,7 +131,7 @@
     "Devouring Plague": 0.017,
     "Demonic Rune": 0.0163
    },
-   "raid_fp": "effcb9bba3eed9c0"
+   "raid_fp": "3310d7c0e32d2320"
   },
   {
    "label": "smite-open-raid",
@@ -154,31 +154,31 @@
     "max60": 626.8463831101888
    },
    "raid_spell_casts": {
-    "19280": 1.0,
-    "10934": 20.196666666666665,
     "984": 31.197333333333333,
+    "19280": 1.0,
     "14751": 1.0,
-    "10947": 19.609666666666666,
-    "1309635": 8.389333333333333,
-    "10894": 7.63,
     "10933": 2.3913333333333333,
+    "10947": 19.609666666666666,
+    "10934": 20.196666666666665,
+    "15261": 5.895,
     "18807": 0.17133333333333334,
-    "15261": 5.895
+    "1309635": 8.389333333333333,
+    "10894": 7.63
    },
    "raid_casts": {
-    "Devouring Plague": 1.0,
-    "Major Mana Potion": 2.0,
-    "item 11819": 1.0,
-    "Demonic Rune": 2.0,
-    "Smite": 53.785333333333334,
     "OtherActionManaGain": 60.222,
+    "item 11819": 1.0,
+    "Smite": 53.785333333333334,
+    "Devouring Plague": 1.0,
     "Inner Focus": 1.0,
-    "Mind Blast": 19.609666666666666,
-    "Shadow Word: Death": 8.389333333333333,
-    "Shadow Word: Pain": 7.63,
-    "Mind Flay": 0.17133333333333334,
     "Talisman of Ephemeral Power": 2.0176666666666665,
-    "Holy Fire": 5.895
+    "Major Mana Potion": 2.0,
+    "Mind Blast": 19.609666666666666,
+    "Holy Fire": 5.895,
+    "Mind Flay": 0.17133333333333334,
+    "Shadow Word: Death": 8.389333333333333,
+    "Demonic Rune": 2.0,
+    "Shadow Word: Pain": 7.63
    },
    "raid_shares": {
     "Smite": 0.4731,
@@ -190,7 +190,7 @@
     "Demonic Rune": 0.0144,
     "Mind Flay": 0.0008
    },
-   "raid_fp": "11e219b5dd3d4ac2"
+   "raid_fp": "1ca56cbf2188691c"
   },
   {
    "label": "sim preset: Smite",
@@ -213,31 +213,31 @@
     "max60": 636.2696811617033
    },
    "raid_spell_casts": {
-    "15261": 6.118,
-    "10934": 22.299,
-    "1309635": 8.831666666666667,
-    "19280": 1.0,
+    "10947": 16.051666666666666,
+    "10060": 1.0646666666666667,
     "10894": 10.031666666666666,
     "984": 29.243666666666666,
+    "10934": 22.299,
+    "10933": 3.027,
     "14751": 1.0,
-    "10060": 1.0646666666666667,
-    "10947": 16.051666666666666,
-    "10933": 3.027
+    "15261": 6.118,
+    "19280": 1.0,
+    "1309635": 8.831666666666667
    },
    "raid_casts": {
-    "Major Mana Potion": 2.0,
-    "Holy Fire": 6.118,
-    "Smite": 54.56966666666666,
-    "Shadow Word: Death": 8.831666666666667,
-    "Devouring Plague": 1.0,
-    "Demonic Rune": 2.0,
-    "Shadow Word: Pain": 10.031666666666666,
-    "OtherActionManaGain": 60.037,
-    "Inner Focus": 1.0,
-    "Power Infusion": 1.0646666666666667,
     "Mind Blast": 16.051666666666666,
     "Talisman of Ephemeral Power": 2.0256666666666665,
-    "item 11819": 1.0
+    "Power Infusion": 1.0646666666666667,
+    "Demonic Rune": 2.0,
+    "Shadow Word: Pain": 10.031666666666666,
+    "Smite": 54.56966666666666,
+    "OtherActionManaGain": 60.037,
+    "item 11819": 1.0,
+    "Inner Focus": 1.0,
+    "Holy Fire": 6.118,
+    "Major Mana Potion": 2.0,
+    "Devouring Plague": 1.0,
+    "Shadow Word: Death": 8.831666666666667
    },
    "raid_shares": {
     "Smite": 0.4994,
@@ -248,7 +248,7 @@
     "Devouring Plague": 0.017,
     "Demonic Rune": 0.016
    },
-   "raid_fp": "97f8c7dc9ee6df0c"
+   "raid_fp": "58516b460924ee4e"
   }
  ]
 }

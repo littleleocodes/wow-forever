@@ -147,6 +147,152 @@
     "gain_seed2": 0.002845705300023482,
     "candidates": 234,
     "pass": 8
+   },
+   {
+    "round": 1,
+    "pass": 10,
+    "change": "the raid rotation replaced by upstream's testing rotation (ui/specs/priest/dps/builds/testing.build.json's player.rotation at the pin 03b1a2c1e; our aura patches and trainer ranks applied), copied to apls/priest/upstream/shadow-testing.apl.json",
+    "source": "ui/specs/priest/dps/builds/testing.build.json",
+    "commit": "03b1a2c1e",
+    "date": "2026-11-30",
+    "why": "the upstream inventory's parity race (the audit session's ruling of 2026-11-30, case (b)): the pick shadow-ml-raid under the testing rotation leads ours in all three lists' sets (Easy +0.50% / +0.47%, True Pre-BiS +0.59% / +0.60%, True BiS +0.52% / +0.61%; deep-runs/shadow-checks-1130.json, shadow-haste-1130.json); play check and signature pass; the testing rotation is flatter in added haste (its Mind Flay clip and Shadow Word: Pain refresh) and no list holds haste, so the lists stand; the tuned file apls/priest/shadow-dps-raid.apl.json stays for research and for gear with haste",
+    "replaced_file": "_reference/data/raidsim/apls/priest/shadow-dps-raid.apl.json",
+    "haste_curve": {
+     "setting": "the pick in its True Pre-BiS set, page setting, 12,000 fights, seeds 1 and 2; bonus haste rating",
+     "ours": {
+      "-50": {
+       "seed1": 809.28,
+       "seed2": 809.49,
+       "vs_0": [
+        -0.0225,
+        -0.0225
+       ],
+       "dps_per_rating": [
+        0.3726,
+        0.3726
+       ]
+      },
+      "0": {
+       "seed1": 827.91,
+       "seed2": 828.12,
+       "vs_0": [
+        0.0,
+        0.0
+       ],
+       "dps_per_rating": [
+        null,
+        null
+       ]
+      },
+      "50": {
+       "seed1": 840.34,
+       "seed2": 840.57,
+       "vs_0": [
+        0.01501,
+        0.01503
+       ],
+       "dps_per_rating": [
+        0.2486,
+        0.249
+       ]
+      },
+      "100": {
+       "seed1": 844.16,
+       "seed2": 844.26,
+       "vs_0": [
+        0.01963,
+        0.01949
+       ],
+       "dps_per_rating": [
+        0.1625,
+        0.1614
+       ]
+      }
+     },
+     "testing": {
+      "-50": {
+       "seed1": 813.66,
+       "seed2": 813.96,
+       "vs_0": [
+        -0.02274,
+        -0.02276
+       ],
+       "dps_per_rating": [
+        0.3786,
+        0.3792
+       ]
+      },
+      "0": {
+       "seed1": 832.59,
+       "seed2": 832.92,
+       "vs_0": [
+        0.0,
+        0.0
+       ],
+       "dps_per_rating": [
+        null,
+        null
+       ]
+      },
+      "50": {
+       "seed1": 837.15,
+       "seed2": 837.73,
+       "vs_0": [
+        0.00548,
+        0.00577
+       ],
+       "dps_per_rating": [
+        0.0912,
+        0.0962
+       ]
+      },
+      "100": {
+       "seed1": 839.61,
+       "seed2": 839.63,
+       "vs_0": [
+        0.00843,
+        0.00806
+       ],
+       "dps_per_rating": [
+        0.0702,
+        0.0671
+       ]
+      }
+     },
+     "reading": "testing gains about a third of what ours gains from added haste; ours leads from about +50 rating (+0.38% at +50, +0.54% at +100)"
+    },
+    "three_lists": {
+     "dungeon": {
+      "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-dungeon.gear.json",
+      "ours": {
+       "seed1": 743.15,
+       "seed2": 743.59
+      },
+      "testing": {
+       "seed1": 746.84,
+       "seed2": 747.11
+      },
+      "testing_vs_ours": [
+       0.00497,
+       0.00473
+      ]
+     },
+     "bis": {
+      "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-bis.gear.json",
+      "ours": {
+       "seed1": 829.55,
+       "seed2": 829.5
+      },
+      "testing": {
+       "seed1": 833.88,
+       "seed2": 834.58
+      },
+      "testing_vs_ours": [
+       0.00522,
+       0.00612
+      ]
+     }
+    }
    }
   ],
   "final": {
@@ -197,6 +343,6 @@
    "on": true
   },
   "first_date": "2026-09-27",
-  "passes": 9
+  "passes": 10
  }
 }

@@ -63,12 +63,12 @@ The Shockadin (a Holy/Retribution hybrid) raid build the open talent search foun
 
 ## Rank among our builds and the community simulator's
 
-**2 of 2** for `shockadin-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**2 of 2** for `shockadin-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`shockadin-holy-shock-raid`](shockadin-holy-shock-raid.md) | ours: derived (simulator preset) | 23/0/28 | 487 | +0.0% | 819 | +0.0% | 48 s |
-| 2 | **[`shockadin-open-raid`](shockadin-open-raid.md)** | ours: derived (open search) | 23/0/28 | 486 | -0.1% | 814 | -0.6% | 48 s |
+| 1 | [`shockadin-holy-shock-raid`](shockadin-holy-shock-raid.md) | ours: derived (simulator preset) | 23/0/28 | 511 | +0.0% | 825 | +0.0% | 36 s |
+| 2 | **[`shockadin-open-raid`](shockadin-open-raid.md)** | ours: derived (open search) | 23/0/28 | 510 | -0.1% | 820 | -0.5% | 36 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -84,12 +84,12 @@ Before the pull: at -20s: groupReference; at -30s: if Manual Crowd Pummeler is k
 | 1 | if time into the fight ≥ “Delay Major CDs”: use every other cooldown when ready | as ready |
 | 2 | if “Should swap from MCP”: swap to the Main item set | as ready |
 | 3 | if “Should swap to MCP”: swap to the Swap1 item set | as ready |
-| 4 | cast Judgement | 6.9 |
-| 5 | cast Consecration | 5.6 |
-| 6 | if “Should refresh seal” and “Is using Seal of Righteousness”: cast Seal of Righteousness | 2.7 |
+| 4 | cast Judgement | 7.1 |
+| 5 | cast Consecration | 6.1 |
+| 6 | if “Should refresh seal” and “Is using Seal of Righteousness”: cast Seal of Righteousness | 2.8 |
 | 7 | cast Holy Strike | 6.0 |
 | 8 | if Holy Shock is ready: cast Divine Favor | 0.6 |
-| 9 | cast Holy Shock | 4.3 |
+| 9 | cast Holy Shock | 4.6 |
 | 10 | if (cast time of Hammer of Wrath = 0s or autoTimeSinceLast < 0.2s): cast Hammer of Wrath | 0.8 |
 
 Lines of the simulator's rotation these builds never cast: cast Seal of Command (a switch this rotation keeps off); cast Exorcism (its condition never held in these fights).
@@ -98,14 +98,15 @@ Damage by ability:
 
 | Ability | [`shockadin-open-raid`](shockadin-open-raid.md) |
 |---|---|
-| Auto Attack | 19% |
 | Seal of Righteousness | 18% |
 | Judgement of Righteousness | 17% |
+| Auto Attack | 17% |
 | Consecration | 14% |
 | Holy Shock | 14% |
 | Holy Strike | 13% |
 | Hammer of Wrath | 3% |
 | Demonic Rune | 2% |
+| Item and consumable procs | 1% |
 
 ## Notes
 

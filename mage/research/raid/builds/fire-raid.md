@@ -70,7 +70,7 @@ Allocation adopted on 2026-09-28 from `cand-fire-raid-r5`, the best build in the
 
 ## Rank among our builds and the community simulator's
 
-**5 of 11** for `fire-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**5 of 11** for `fire-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
@@ -80,7 +80,7 @@ Allocation adopted on 2026-09-28 from `cand-fire-raid-r5`, the best build in the
 | 4 | *Fire Skyborne LT 180* | community simulator | - | 574 | -0.9% | 861 | -1.1% | 3 s |
 | 5 | **[`fire-raid`](fire-raid.md)** | ours: hand draft | 16/32/3 | 571 | -1.3% | 840 | -3.6% | 4 s |
 | 6 | [`opt-fire-raid-raid-dps`](opt-fire-raid-raid-dps.md) | ours: optimizer | 18/31/2 | 566 | -2.3% | 828 | -4.9% | 1 s |
-| 7 | *FFB* | community simulator | - | 478 | -17.4% | 626 | -28.1% | 30 s |
+| 7 | *FFB* | community simulator | - | 476 | -17.8% | 622 | -28.6% | 30 s |
 | 8 | *Arcane Fire* | community simulator | - | 406 | -29.9% | 597 | -31.4% | 1 s |
 | 9 | *Arcane* | community simulator | - | 360 | -37.9% | 430 | -50.6% | 1 s |
 | 10 | *Frost Incin* | community simulator | - | 314 | -45.9% | 363 | -58.3% | 0 s |

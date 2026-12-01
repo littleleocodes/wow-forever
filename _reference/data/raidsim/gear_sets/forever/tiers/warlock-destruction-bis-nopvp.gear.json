@@ -38,10 +38,10 @@
    "enchant": 8492
   },
   {
-   "id": 20682
+   "id": 272406
   },
   {
-   "id": 272406
+   "id": 20682
   },
   {
    "id": 272438
@@ -60,5 +60,6 @@
  ],
  "list": "True BiS",
  "rules": "lists-2026-11-25",
- "without_pvp": true
+ "without_pvp": true,
+ "feedback": "restored to its state before pass (b) of 2026-12-01 (raidsim/gear-links.json as written at 11:50); (b) had adopted the main True Pre-BiS set, PvP items and all, through a whole-set candidate guarded by the main list's rules"
 }

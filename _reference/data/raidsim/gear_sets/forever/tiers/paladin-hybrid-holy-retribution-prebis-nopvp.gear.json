@@ -2,7 +2,7 @@
  "items": [
   {
    "id": 250599,
-   "enchant": 2543
+   "enchant": 2544
   },
   {
    "id": 22403,
@@ -32,23 +32,23 @@
   },
   {
    "id": 250598,
-   "enchant": 2543
+   "enchant": 2544
   },
   {
    "id": 226974,
    "enchant": 8492
   },
   {
-   "id": 20682
+   "id": 22339
   },
   {
    "id": 272406
   },
   {
-   "id": 13213
+   "id": 272438
   },
   {
-   "id": 13965
+   "id": 13213
   },
   {
    "id": 2801,
@@ -61,5 +61,6 @@
  ],
  "list": "True Pre-BiS",
  "rules": "lists-2026-11-25",
- "without_pvp": true
+ "without_pvp": true,
+ "feedback": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Rune Band of Wizardry the best legal candidate on both seeds (12000 fights, the page setting), ahead of Cutthroat's Signet by 0.27%"
 }

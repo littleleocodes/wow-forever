@@ -2,10 +2,10 @@
  "class": "shaman",
  "spec": "enhancement-dps",
  "game": "forever",
- "date": "2026-11-23",
+ "date": "2026-11-24",
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "57df2a7a5",
+  "commit": "03b1a2c1e",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "125d59c4f975f5df",
@@ -96,32 +96,32 @@
     "max60": 698.823169058574
    },
    "raid_spell_casts": {
-    "17364": 21.730333333333334,
-    "10587": 7.412333333333334,
-    "425336": 1.0,
-    "15208": 11.269,
-    "10448": 12.775,
-    "10438": 2.449333333333333,
-    "10442": 1.0,
     "10414": 15.216333333333333,
-    "408345": 15.295333333333334,
-    "10627": 1.0
+    "425336": 1.0,
+    "10627": 1.0,
+    "10587": 7.412333333333334,
+    "10438": 2.449333333333333,
+    "15208": 11.269,
+    "10442": 1.0,
+    "10448": 12.775,
+    "17364": 21.730333333333334,
+    "408345": 15.295333333333334
    },
    "raid_casts": {
-    "OtherActionManaGain": 78.57233333333333,
-    "Stormstrike": 21.730333333333334,
-    "Magma Totem": 7.412333333333334,
-    "Talisman of Ephemeral Power": 2.0,
-    "Rage of the Farseer": 1.0,
-    "Lightning Bolt": 11.269,
-    "Flame Shock": 12.775,
-    "Auto Attack": 69.21633333333334,
-    "Searing Totem": 2.449333333333333,
-    "Strength of Earth Totem": 1.0,
     "Earth Shock": 15.216333333333333,
-    "Fire Nova": 15.295333333333334,
+    "Rage of the Farseer": 1.0,
     "Grace of Air Totem": 1.0,
-    "Major Mana Potion": 1.8513333333333333
+    "Magma Totem": 7.412333333333334,
+    "Searing Totem": 2.449333333333333,
+    "OtherActionManaGain": 78.57233333333333,
+    "Auto Attack": 69.21633333333334,
+    "Talisman of Ephemeral Power": 2.0,
+    "Lightning Bolt": 11.269,
+    "Strength of Earth Totem": 1.0,
+    "Flame Shock": 12.775,
+    "Stormstrike": 21.730333333333334,
+    "Major Mana Potion": 1.8513333333333333,
+    "Fire Nova": 15.295333333333334
    },
    "raid_shares": {
     "Auto Attack": 0.2906,
@@ -134,7 +134,7 @@
     "Fire Nova": 0.0473,
     "Searing Totem": 0.0059
    },
-   "raid_fp": "7b0ba8122e1be0ba"
+   "raid_fp": "561720dca35a344c"
   },
   {
    "label": "opt-enhancement-dps-raid-dps",
@@ -157,32 +157,32 @@
     "max60": 732.9175442639377
    },
    "raid_spell_casts": {
-    "10438": 2.8573333333333335,
-    "10448": 8.058666666666667,
-    "425336": 1.0,
     "10442": 1.0,
-    "17364": 22.109333333333332,
-    "10587": 6.569333333333334,
-    "10627": 1.0,
-    "15208": 11.229666666666667,
+    "10438": 2.8573333333333335,
     "10414": 24.008666666666667,
-    "408345": 14.122666666666667
+    "425336": 1.0,
+    "15208": 11.229666666666667,
+    "10587": 6.569333333333334,
+    "17364": 22.109333333333332,
+    "10448": 8.058666666666667,
+    "408345": 14.122666666666667,
+    "10627": 1.0
    },
    "raid_casts": {
-    "Searing Totem": 2.8573333333333335,
-    "Flame Shock": 8.058666666666667,
-    "Rage of the Farseer": 1.0,
     "Strength of Earth Totem": 1.0,
-    "Stormstrike": 22.109333333333332,
-    "Magma Totem": 6.569333333333334,
-    "Grace of Air Totem": 1.0,
-    "Talisman of Ephemeral Power": 2.0,
-    "Major Mana Potion": 1.9693333333333334,
-    "Lightning Bolt": 11.229666666666667,
-    "Earth Shock": 24.008666666666667,
-    "Fire Nova": 14.122666666666667,
     "OtherActionManaGain": 80.479,
-    "Auto Attack": 68.34333333333333
+    "Searing Totem": 2.8573333333333335,
+    "Earth Shock": 24.008666666666667,
+    "Talisman of Ephemeral Power": 2.0,
+    "Rage of the Farseer": 1.0,
+    "Lightning Bolt": 11.229666666666667,
+    "Magma Totem": 6.569333333333334,
+    "Stormstrike": 22.109333333333332,
+    "Flame Shock": 8.058666666666667,
+    "Auto Attack": 68.34333333333333,
+    "Major Mana Potion": 1.9693333333333334,
+    "Fire Nova": 14.122666666666667,
+    "Grace of Air Totem": 1.0
    },
    "raid_shares": {
     "Auto Attack": 0.2659,
@@ -195,7 +195,7 @@
     "Fire Nova": 0.0483,
     "Searing Totem": 0.0102
    },
-   "raid_fp": "920d52930554e0af"
+   "raid_fp": "b1c989b415438c98"
   },
   {
    "label": "enhancement-ml-raid",
@@ -218,32 +218,32 @@
     "max60": 754.6833070324059
    },
    "raid_spell_casts": {
-    "408345": 23.277666666666665,
     "10442": 1.0,
     "10587": 4.185,
-    "15208": 11.247,
     "10414": 20.620333333333335,
-    "425336": 1.0,
-    "10448": 7.647333333333333,
-    "17364": 21.498333333333335,
+    "15208": 11.247,
     "10438": 1.814,
-    "10627": 1.0
+    "10627": 1.0,
+    "17364": 21.498333333333335,
+    "10448": 7.647333333333333,
+    "425336": 1.0,
+    "408345": 23.277666666666665
    },
    "raid_casts": {
-    "Fire Nova": 23.277666666666665,
     "Strength of Earth Totem": 1.0,
-    "Major Mana Potion": 1.789,
-    "Magma Totem": 4.185,
-    "Talisman of Ephemeral Power": 2.0,
-    "Lightning Bolt": 11.247,
-    "Earth Shock": 20.620333333333335,
-    "Rage of the Farseer": 1.0,
-    "Flame Shock": 7.647333333333333,
     "Auto Attack": 69.17166666666667,
+    "Magma Totem": 4.185,
+    "Earth Shock": 20.620333333333335,
     "OtherActionManaGain": 78.47666666666667,
-    "Stormstrike": 21.498333333333335,
+    "Lightning Bolt": 11.247,
     "Searing Totem": 1.814,
-    "Grace of Air Totem": 1.0
+    "Grace of Air Totem": 1.0,
+    "Talisman of Ephemeral Power": 2.0,
+    "Stormstrike": 21.498333333333335,
+    "Major Mana Potion": 1.789,
+    "Flame Shock": 7.647333333333333,
+    "Rage of the Farseer": 1.0,
+    "Fire Nova": 23.277666666666665
    },
    "raid_shares": {
     "Auto Attack": 0.2644,
@@ -256,7 +256,7 @@
     "Magma Totem": 0.0693,
     "Searing Totem": 0.0045
    },
-   "raid_fp": "8030aad53c24b2b8"
+   "raid_fp": "c84dc9af9311a056"
   },
   {
    "label": "elemental-enhancement-ml-raid",
@@ -279,30 +279,30 @@
     "max60": 734.7496352665861
    },
    "raid_spell_casts": {
-    "15208": 9.851,
-    "10587": 4.104333333333333,
-    "10438": 1.8966666666666667,
-    "10442": 1.0,
+    "17364": 21.744333333333334,
     "10627": 1.0,
     "10414": 22.844666666666665,
-    "10448": 8.076,
+    "10587": 4.104333333333333,
+    "10438": 1.8966666666666667,
+    "15208": 9.851,
     "408345": 21.638333333333332,
-    "17364": 21.744333333333334
+    "10442": 1.0,
+    "10448": 8.076
    },
    "raid_casts": {
-    "OtherActionManaGain": 77.861,
-    "Talisman of Ephemeral Power": 2.0,
-    "Auto Attack": 66.49033333333334,
-    "Lightning Bolt": 9.851,
-    "Magma Totem": 4.104333333333333,
-    "Searing Totem": 1.8966666666666667,
-    "Strength of Earth Totem": 1.0,
+    "Stormstrike": 21.744333333333334,
     "Grace of Air Totem": 1.0,
     "Earth Shock": 22.844666666666665,
-    "Flame Shock": 8.076,
+    "Talisman of Ephemeral Power": 2.0,
+    "Magma Totem": 4.104333333333333,
+    "Searing Totem": 1.8966666666666667,
+    "Auto Attack": 66.49033333333334,
+    "OtherActionManaGain": 77.861,
     "Major Mana Potion": 1.9066666666666667,
+    "Lightning Bolt": 9.851,
     "Fire Nova": 21.638333333333332,
-    "Stormstrike": 21.744333333333334
+    "Strength of Earth Totem": 1.0,
+    "Flame Shock": 8.076
    },
    "raid_shares": {
     "Auto Attack": 0.2543,
@@ -315,7 +315,7 @@
     "Magma Totem": 0.0704,
     "Searing Totem": 0.0048
    },
-   "raid_fp": "0db0c25ffdbf7fff"
+   "raid_fp": "67ffb7d9dbf736e6"
   },
   {
    "label": "enhancement-open-raid",
@@ -338,32 +338,32 @@
     "max60": 769.3648090739094
    },
    "raid_spell_casts": {
+    "10627": 1.0,
     "10587": 4.137666666666667,
     "408345": 21.753666666666668,
     "10442": 1.0,
-    "10438": 1.8626666666666667,
-    "10627": 1.0,
-    "10448": 8.289,
-    "17364": 21.943666666666665,
     "15208": 11.275,
     "425336": 1.0,
-    "10414": 23.037333333333333
+    "10414": 23.037333333333333,
+    "10448": 8.289,
+    "17364": 21.943666666666665,
+    "10438": 1.8626666666666667
    },
    "raid_casts": {
+    "Grace of Air Totem": 1.0,
+    "Auto Attack": 69.202,
     "Magma Totem": 4.137666666666667,
     "Fire Nova": 21.753666666666668,
     "Strength of Earth Totem": 1.0,
-    "Auto Attack": 69.202,
+    "Lightning Bolt": 11.275,
+    "Rage of the Farseer": 1.0,
+    "Earth Shock": 23.037333333333333,
+    "OtherActionManaGain": 80.02866666666667,
     "Talisman of Ephemeral Power": 2.0,
-    "Searing Totem": 1.8626666666666667,
-    "Grace of Air Totem": 1.0,
     "Flame Shock": 8.289,
     "Stormstrike": 21.943666666666665,
     "Major Mana Potion": 1.837,
-    "Lightning Bolt": 11.275,
-    "OtherActionManaGain": 80.02866666666667,
-    "Rage of the Farseer": 1.0,
-    "Earth Shock": 23.037333333333333
+    "Searing Totem": 1.8626666666666667
    },
    "raid_shares": {
     "Auto Attack": 0.2617,
@@ -376,7 +376,7 @@
     "Magma Totem": 0.0672,
     "Searing Totem": 0.0047
    },
-   "raid_fp": "3d466584a2715321"
+   "raid_fp": "730d144187f6daab"
   },
   {
    "label": "opt-enhancement-dps-parse",
@@ -399,32 +399,32 @@
     "max60": 751.9488436234037
    },
    "raid_spell_casts": {
-    "10414": 23.398333333333333,
-    "408345": 12.540666666666667,
+    "10438": 3.075,
     "10442": 1.0,
-    "10587": 5.917,
+    "10414": 23.398333333333333,
+    "10448": 8.027,
     "17364": 22.059333333333335,
     "15208": 11.353666666666667,
-    "10448": 8.027,
-    "10438": 3.075,
+    "425336": 1.0,
+    "408345": 12.540666666666667,
     "10627": 1.0,
-    "425336": 1.0
+    "10587": 5.917
    },
    "raid_casts": {
-    "Earth Shock": 23.398333333333333,
-    "Fire Nova": 12.540666666666667,
-    "Strength of Earth Totem": 1.0,
+    "Searing Totem": 3.075,
     "OtherActionManaGain": 80.736,
-    "Magma Totem": 5.917,
+    "Strength of Earth Totem": 1.0,
+    "Earth Shock": 23.398333333333333,
+    "Flame Shock": 8.027,
     "Stormstrike": 22.059333333333335,
     "Lightning Bolt": 11.353666666666667,
-    "Auto Attack": 69.0,
-    "Flame Shock": 8.027,
-    "Searing Totem": 3.075,
-    "Major Mana Potion": 2.0,
-    "Talisman of Ephemeral Power": 2.0,
+    "Rage of the Farseer": 1.0,
+    "Fire Nova": 12.540666666666667,
     "Grace of Air Totem": 1.0,
-    "Rage of the Farseer": 1.0
+    "Major Mana Potion": 2.0,
+    "Magma Totem": 5.917,
+    "Auto Attack": 69.0,
+    "Talisman of Ephemeral Power": 2.0
    },
    "raid_shares": {
     "Auto Attack": 0.2709,
@@ -437,7 +437,7 @@
     "Fire Nova": 0.0423,
     "Searing Totem": 0.013
    },
-   "raid_fp": "2113c005fd8b854f"
+   "raid_fp": "39792d02178de3dc"
   },
   {
    "label": "sim preset: Standard",
@@ -460,32 +460,32 @@
     "max60": 767.4825141972256
    },
    "raid_spell_casts": {
-    "15208": 11.273333333333333,
-    "425336": 1.0,
-    "10442": 1.0,
-    "10627": 1.0,
     "17364": 21.779,
-    "10587": 4.152666666666667,
-    "10448": 8.215,
     "10438": 1.8436666666666666,
+    "15208": 11.273333333333333,
+    "10587": 4.152666666666667,
+    "425336": 1.0,
+    "10627": 1.0,
+    "10414": 22.546333333333333,
+    "10442": 1.0,
     "408345": 21.574666666666666,
-    "10414": 22.546333333333333
+    "10448": 8.215
    },
    "raid_casts": {
-    "Lightning Bolt": 11.273333333333333,
-    "Auto Attack": 69.20266666666667,
-    "Rage of the Farseer": 1.0,
-    "Strength of Earth Totem": 1.0,
-    "Grace of Air Totem": 1.0,
-    "Talisman of Ephemeral Power": 2.0,
     "Stormstrike": 21.779,
-    "Magma Totem": 4.152666666666667,
-    "Flame Shock": 8.215,
-    "Searing Totem": 1.8436666666666666,
-    "Fire Nova": 21.574666666666666,
     "OtherActionManaGain": 79.62133333333334,
+    "Searing Totem": 1.8436666666666666,
+    "Lightning Bolt": 11.273333333333333,
+    "Magma Totem": 4.152666666666667,
+    "Talisman of Ephemeral Power": 2.0,
+    "Rage of the Farseer": 1.0,
+    "Grace of Air Totem": 1.0,
+    "Auto Attack": 69.20266666666667,
+    "Earth Shock": 22.546333333333333,
+    "Strength of Earth Totem": 1.0,
     "Major Mana Potion": 1.836,
-    "Earth Shock": 22.546333333333333
+    "Fire Nova": 21.574666666666666,
+    "Flame Shock": 8.215
    },
    "raid_shares": {
     "Auto Attack": 0.2627,
@@ -498,7 +498,7 @@
     "Magma Totem": 0.0674,
     "Searing Totem": 0.0047
    },
-   "raid_fp": "ade50ae8f1314c9a"
+   "raid_fp": "b40b3262b3899ce0"
   }
  ]
 }

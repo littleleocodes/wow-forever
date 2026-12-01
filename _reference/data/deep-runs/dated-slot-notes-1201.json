@@ -1,0 +1,44 @@
+{
+ "made": "2026-12-01",
+ "by": "proc_check (the audit session's request)",
+ "notes": [
+  {
+   "item": 12590,
+   "name": "Felstriker",
+   "lists": [
+    "rogue|Assassination|bis",
+    "rogue|Assassination|bis-nopvp",
+    "rogue|Assassination|bis-rank",
+    "rogue|Assassination|prebis",
+    "rogue|Assassination|prebis-nopvp",
+    "rogue|Assassination|prebis-rank",
+    "rogue|Combat|bis",
+    "rogue|Combat|bis-nopvp",
+    "rogue|Combat|prebis",
+    "rogue|Combat|prebis-nopvp",
+    "rogue|Hybrid Assassination/Combat|bis",
+    "rogue|Hybrid Assassination/Combat|bis-nopvp",
+    "rogue|Hybrid Assassination/Combat|prebis",
+    "rogue|Hybrid Assassination/Combat|prebis-nopvp",
+    "rogue|Subtlety|bis",
+    "rogue|Subtlety|bis-nopvp",
+    "rogue|Subtlety|prebis",
+    "rogue|Subtlety|prebis-nopvp"
+   ],
+   "slot_kind": "weapon",
+   "note": "its proc rate changed in the simulator's data after this page's: was 0.55 procs a minute, now 0.5 procs a minute; its buff now goes up within the swing that procs it; re-chosen at the next update",
+   "source": "upstream wowsims/forever head 87ce9ed8a against our pin 03b1a2c1e (db.json itemEffects; sim/common Felstriker extras), read 2026-12-01"
+  },
+  {
+   "item": 2243,
+   "name": "Hand of Edward the Odd",
+   "lists": [
+    "shaman|Elemental|bis-nopvp",
+    "shaman|Elemental|prebis-nopvp"
+   ],
+   "slot_kind": "weapon",
+   "note": "its proc rate changed in the simulator's data after this page's: was 1 proc a minute, now 1.15 procs a minute; re-chosen at the next update",
+   "source": "upstream wowsims/forever head 87ce9ed8a against our pin 03b1a2c1e (db.json itemEffects; sim/common Felstriker extras), read 2026-12-01"
+  }
+ ]
+}

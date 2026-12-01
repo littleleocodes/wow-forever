@@ -1331,7 +1331,7 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "commit": "03b1a2c1e",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
@@ -1734,7 +1734,7 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
    "date": "2026-11-25",
    "setting": "raid",
-   "chosen": "all-slots, weights at the pick",
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Songstone of Ironforge by 0.10%",
    "ilvl": 62.6,
    "trinkets": [
     "Weakness Analyzer",
@@ -1751,7 +1751,7 @@
     "Feralheart Sash",
     "Ironfeather Leggings",
     "Feralheart Galoshes",
-    "Elemental Focus Band",
+    "Channeler's Ring",
     "Rune Band of Wizardry",
     "Weakness Analyzer",
     "Eye of the Beast",
@@ -3755,7 +3755,7 @@
      "tier05"
     ],
     "10": [
-     "world_drop"
+     "dungeon_currency"
     ],
     "11": [
      "tier05"
@@ -3819,10 +3819,10 @@
    ],
    "currency_cost": {
     "total": {
-     "Tarnished Undermine Reals": 250
+     "Tarnished Undermine Reals": 325
     }
    },
-   "chosen_source": "the picker",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Songstone of Ironforge by 0.10%",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots, weights at the pick",
@@ -4174,10 +4174,10 @@
    },
    "hit": {
     "hits": {
-     "melee_main_hand": 7,
+     "melee_main_hand": 8,
      "melee_off_hand": 0,
-     "ranged": 7,
-     "spell": 7
+     "ranged": 8,
+     "spell": 8
     },
     "caps": {
      "melee": 8.0,
@@ -4188,7 +4188,7 @@
     "used": [
      {
       "hit": "spell",
-      "value": 7,
+      "value": 8,
       "cap": 17.0
      }
     ],
@@ -4221,12 +4221,6 @@
     ]
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "previous",
-    "margin": 0.01322,
-    "same_items": false,
-    "close_call": false
-   },
    "guard": {
     "new_dps": 745.42,
     "previous_dps": 744.85,
@@ -4245,7 +4239,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
    "miss_check": {
@@ -4537,7 +4531,123 @@
      }
     ]
    },
-   "enchant_optional": []
+   "enchant_optional": [],
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     0.00027,
+     0.00055
+    ]
+   },
+   "before_feedback": {
+    "chosen": "all-slots, weights at the pick",
+    "chosen_source": "the picker",
+    "names": [
+     "Feralheart Cowl",
+     "Orb of the Darkmoon",
+     "Feralheart Spaulders",
+     "Arcanoweave Cloak",
+     "Feralheart Vest",
+     "Dryad's Wrist Bindings",
+     "Feralheart Hands",
+     "Feralheart Sash",
+     "Ironfeather Leggings",
+     "Feralheart Galoshes",
+     "Elemental Focus Band",
+     "Rune Band of Wizardry",
+     "Weakness Analyzer",
+     "Eye of the Beast",
+     "Ironbark Staff",
+     null,
+     "Swarming Idol"
+    ],
+    "ilvl": 62.6
+   },
+   "forced": {
+    "at": "2026-12-01T12:09:53",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "12543@10": -0.00016,
+     "12545@10": -0.00016,
+     "272406@10": -0.00053,
+     "22433@10": -0.00323,
+     "19325@10": -0.00272,
+     "13001@10": -0.00361,
+     "275738@10": -0.00542,
+     "276073@10": -0.00527,
+     "288931@10": -0.00635,
+     "19518@10": -0.00767,
+     "19522@10": -0.00767,
+     "17045@10": -0.00857,
+     "13392@10": -0.00796,
+     "16058@10": -0.00857,
+     "7553@10": -0.00892,
+     "6440@10": -0.00876,
+     "18314@10": -0.00865,
+     "274295@10": -0.00994,
+     "22334@10": -0.01047,
+     "13345@10": -0.01024,
+     "22257@10": -0.01422,
+     "282080@10": -0.01492,
+     "18345@10": -0.01791,
+     "6693@10": -0.01948,
+     "942@10": -0.02006,
+     "280015@10": -0.00915,
+     "17713@10": -0.01108,
+     "18500@10": -0.01108
+    },
+    "screen": {
+     "12543@10": -0.00055,
+     "12545@10": -0.00055,
+     "272406@10": 0.00059,
+     "22433@10": -0.00296,
+     "19325@10": -0.00158,
+     "13001@10": -0.00382,
+     "275738@10": -0.00557,
+     "276073@10": -0.00561,
+     "288931@10": -0.00723,
+     "19518@10": -0.0084,
+     "19522@10": -0.0084,
+     "17045@10": -0.00875,
+     "13392@10": -0.00853,
+     "16058@10": -0.00919,
+     "7553@10": -0.0098,
+     "6440@10": -0.0092,
+     "18314@10": -0.00762,
+     "274295@10": -0.01073,
+     "280015@10": -0.00861
+    },
+    "seed1": {
+     "12543@10": -0.0005,
+     "12545@10": -0.0005,
+     "272406@10": 0.00027
+    },
+    "seed2": {
+     "12543@10": -0.00068,
+     "12545@10": -0.00068,
+     "272406@10": 0.00055
+    },
+    "winner": 272406,
+    "winner_name": "Channeler's Ring",
+    "winner_gains_vs_shown": [
+     0.00027,
+     0.00055
+    ],
+    "runner_up": 12543,
+    "runner_up_name": "Songstone of Ironforge",
+    "runner_up_less": 0.001,
+    "dps_shown": [
+     828.2361047914908,
+     827.9200080720658
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Songstone of Ironforge by 0.10%",
+    "date": "2026-12-01"
+   }
   },
   "bis": {
    "entry": "balance-dps",
@@ -7140,7 +7250,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
    "miss_check": {
@@ -7439,7 +7549,7 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis-nopvp.gear.json",
    "date": "2026-11-26",
    "setting": "raid",
-   "chosen": "all-slots",
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Songstone of Ironforge by 0.07%",
    "ilvl": 62.6,
    "trinkets": [
     "Weakness Analyzer",
@@ -7456,7 +7566,7 @@
     "Belt of the Archmage",
     "Ironfeather Leggings",
     "Feralheart Galoshes",
-    "Elemental Focus Band",
+    "Channeler's Ring",
     "Rune Band of Wizardry",
     "Weakness Analyzer",
     "Eye of the Beast",
@@ -9126,7 +9236,7 @@
      "tier05"
     ],
     "10": [
-     "world_drop"
+     "dungeon_currency"
     ],
     "11": [
      "tier05"
@@ -9150,10 +9260,10 @@
    "pvp_alternatives": [],
    "currency_cost": {
     "total": {
-     "Tarnished Undermine Reals": 250
+     "Tarnished Undermine Reals": 325
     }
    },
-   "chosen_source": "the picker",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Songstone of Ironforge by 0.07%",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
@@ -9598,10 +9708,10 @@
    },
    "hit": {
     "hits": {
-     "melee_main_hand": 7,
+     "melee_main_hand": 8,
      "melee_off_hand": 0,
-     "ranged": 7,
-     "spell": 7
+     "ranged": 8,
+     "spell": 8
     },
     "caps": {
      "melee": 8.0,
@@ -9612,7 +9722,7 @@
     "used": [
      {
       "hit": "spell",
-      "value": 7,
+      "value": 8,
       "cap": 17.0
      }
     ],
@@ -9645,12 +9755,6 @@
     ]
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "known: the full True Pre-BiS set, slot by slot without PvP",
-    "margin": 0.00476,
-    "same_items": false,
-    "close_call": false
-   },
    "guard": {
     "new_dps": 732.55,
     "previous_dps": 731.96,
@@ -9670,13 +9774,124 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.4,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
    "enchant_ties": {},
    "enchant_optional": [],
-   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's"
+   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's",
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     3e-05,
+     5e-05
+    ]
+   },
+   "before_feedback": {
+    "chosen": "all-slots",
+    "chosen_source": "the picker",
+    "names": [
+     "Feralheart Cowl",
+     "Orb of the Darkmoon",
+     "Feralheart Spaulders",
+     "Arcanoweave Cloak",
+     "Feralheart Vest",
+     "Feralheart Wraps",
+     "Feralheart Hands",
+     "Belt of the Archmage",
+     "Ironfeather Leggings",
+     "Feralheart Galoshes",
+     "Elemental Focus Band",
+     "Rune Band of Wizardry",
+     "Weakness Analyzer",
+     "Eye of the Beast",
+     "Headmaster's Charge",
+     null,
+     "Swarming Idol"
+    ],
+    "ilvl": 62.6
+   },
+   "forced": {
+    "at": "2026-12-01T12:10:42",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "12543@10": -0.00074,
+     "12545@10": -0.00074,
+     "272406@10": -0.00067,
+     "22433@10": -0.00214,
+     "13001@10": -0.00394,
+     "276073@10": -0.00578,
+     "275738@10": -0.00605,
+     "288931@10": -0.00757,
+     "17045@10": -0.0087,
+     "13392@10": -0.00905,
+     "16058@10": -0.00942,
+     "7553@10": -0.01015,
+     "6440@10": -0.00964,
+     "18314@10": -0.00885,
+     "274295@10": -0.01119,
+     "22334@10": -0.01081,
+     "13345@10": -0.01112,
+     "281635@10": -0.01149,
+     "280015@10": -0.01014,
+     "22326@10": -0.01036,
+     "22257@10": -0.0152,
+     "282080@10": -0.01615,
+     "18345@10": -0.0185,
+     "942@10": -0.0213,
+     "1447@10": -0.0213,
+     "17713@10": -0.01159,
+     "18500@10": -0.01159,
+     "272408@10": -0.01159
+    },
+    "screen": {
+     "12543@10": -0.00095,
+     "12545@10": -0.00095,
+     "272406@10": 0.00101,
+     "22433@10": -0.00188,
+     "13001@10": -0.00409,
+     "276073@10": -0.00608,
+     "275738@10": -0.00619,
+     "288931@10": -0.00745,
+     "17045@10": -0.00877,
+     "13392@10": -0.00917,
+     "16058@10": -0.00968,
+     "7553@10": -0.01003,
+     "6440@10": -0.0098,
+     "18314@10": -0.00751,
+     "280015@10": -0.00872,
+     "22326@10": -0.01001
+    },
+    "seed1": {
+     "272406@10": 3e-05,
+     "12543@10": -0.00079
+    },
+    "seed2": {
+     "272406@10": 5e-05,
+     "12543@10": -0.00056
+    },
+    "winner": 272406,
+    "winner_name": "Channeler's Ring",
+    "winner_gains_vs_shown": [
+     3e-05,
+     5e-05
+    ],
+    "runner_up": 12543,
+    "runner_up_name": "Songstone of Ironforge",
+    "runner_up_less": 0.00071,
+    "dps_shown": [
+     812.8749248485932,
+     812.454772352238
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Songstone of Ironforge by 0.07%",
+    "date": "2026-12-01"
+   }
   },
   "bis-nopvp": {
    "list": "True BiS",
@@ -12001,7 +12216,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.6,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -13295,7 +13510,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 0.7,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -14601,7 +14816,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 0.7,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -14616,8 +14831,8 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis-alliance.gear.json",
    "date": "2026-11-26",
    "setting": "raid",
-   "chosen": "all-slots",
-   "ilvl": 62.4,
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Rune Band of Wizardry the best legal candidate on both seeds (12000 fights, the page setting), ahead of Channeler's Ring by 0.09%",
+   "ilvl": 62.3,
    "trinkets": [
     "Weakness Analyzer",
     "Eye of the Beast"
@@ -14633,7 +14848,7 @@
     "Feralheart Sash",
     "Ironfeather Leggings",
     "Feralheart Galoshes",
-    "Elemental Focus Band",
+    "Rune Band of Wizardry",
     "Songstone of Ironforge",
     "Weakness Analyzer",
     "Eye of the Beast",
@@ -16471,7 +16686,7 @@
      "tier05"
     ],
     "10": [
-     "world_drop"
+     "tier05"
     ],
     "11": [
      "quest"
@@ -16499,7 +16714,32 @@
      "pvp": true
     }
    },
-   "faction_alternatives": [],
+   "faction_alternatives": [
+    {
+     "slot": 11,
+     "item": 12543,
+     "name": "Songstone of Ironforge",
+     "faction": "Alliance",
+     "for": "Horde",
+     "how": "the other side's item with the same stats",
+     "alternative": 12545,
+     "alternative_name": "Eye of Orgrimmar",
+     "value": 14.33,
+     "alternative_value": 14.33
+    },
+    {
+     "slot": 14,
+     "item": 20069,
+     "name": "Ironbark Staff",
+     "faction": "Alliance",
+     "for": "Horde",
+     "how": "the other side's item with the same stats",
+     "alternative": 20220,
+     "alternative_name": "Ironbark Staff",
+     "value": 68.94,
+     "alternative_value": 68.94
+    }
+   ],
    "pvp_alternatives": [
     {
      "slot": 5,
@@ -16525,7 +16765,7 @@
      "Tarnished Undermine Reals": 250
     }
    },
-   "chosen_source": "the picker",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Rune Band of Wizardry the best legal candidate on both seeds (12000 fights, the page setting), ahead of Channeler's Ring by 0.09%",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots, weights at the pick",
@@ -16951,10 +17191,10 @@
    },
    "hit": {
     "hits": {
-     "melee_main_hand": 6,
+     "melee_main_hand": 7,
      "melee_off_hand": 0,
-     "ranged": 6,
-     "spell": 6
+     "ranged": 7,
+     "spell": 7
     },
     "caps": {
      "melee": 8.0,
@@ -16965,7 +17205,7 @@
     "used": [
      {
       "hit": "spell",
-      "value": 6,
+      "value": 7,
       "cap": 17.0
      }
     ],
@@ -16998,12 +17238,6 @@
     ]
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "all-slots, weights at the pick",
-    "margin": 9e-05,
-    "same_items": false,
-    "close_call": true
-   },
    "guard": {
     "new_dps": 745.48,
     "previous_dps": 744.85,
@@ -17023,13 +17257,126 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.2,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
    "enchant_ties": {},
    "enchant_optional": [],
-   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's"
+   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's",
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     0.0011,
+     0.0004
+    ]
+   },
+   "before_feedback": {
+    "chosen": "all-slots",
+    "chosen_source": "the picker",
+    "names": [
+     "Feralheart Cowl",
+     "Orb of the Darkmoon",
+     "Feralheart Spaulders",
+     "Arcanoweave Cloak",
+     "Feralheart Vest",
+     "Dryad's Wrist Bindings",
+     "Feralheart Hands",
+     "Feralheart Sash",
+     "Ironfeather Leggings",
+     "Feralheart Galoshes",
+     "Elemental Focus Band",
+     "Songstone of Ironforge",
+     "Weakness Analyzer",
+     "Eye of the Beast",
+     "Ironbark Staff",
+     null,
+     "Swarming Idol"
+    ],
+    "ilvl": 62.4
+   },
+   "forced": {
+    "at": "2026-12-01T12:10:15",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "22339@10": -0.00088,
+     "272406@10": -0.0019,
+     "22433@10": -0.00469,
+     "19325@10": -0.00403,
+     "13001@10": -0.00405,
+     "275738@10": -0.00595,
+     "276073@10": -0.00611,
+     "288931@10": -0.00793,
+     "19522@10": -0.00892,
+     "17045@10": -0.00876,
+     "13392@10": -0.00919,
+     "16058@10": -0.00939,
+     "7553@10": -0.01049,
+     "6440@10": -0.00954,
+     "18314@10": -0.00947,
+     "274295@10": -0.01161,
+     "22334@10": -0.01088,
+     "13345@10": -0.0108,
+     "281635@10": -0.01191,
+     "280015@10": -0.01026,
+     "22257@10": -0.01499,
+     "282080@10": -0.01645,
+     "18345@10": -0.0188,
+     "6693@10": -0.02107,
+     "942@10": -0.02156,
+     "17713@10": -0.01205,
+     "18500@10": -0.01205,
+     "272408@10": -0.01205
+    },
+    "screen": {
+     "22339@10": 0.00115,
+     "272406@10": 0.00014,
+     "22433@10": -0.00303,
+     "19325@10": -0.00173,
+     "13001@10": -0.0039,
+     "275738@10": -0.0057,
+     "276073@10": -0.00592,
+     "288931@10": -0.00697,
+     "19522@10": -0.00856,
+     "17045@10": -0.00875,
+     "13392@10": -0.00895,
+     "16058@10": -0.00911,
+     "7553@10": -0.00953,
+     "6440@10": -0.00946,
+     "18314@10": -0.00774,
+     "22334@10": -0.01074,
+     "13345@10": -0.01078,
+     "280015@10": -0.00851
+    },
+    "seed1": {
+     "22339@10": 0.0011,
+     "272406@10": -4e-05
+    },
+    "seed2": {
+     "22339@10": 0.0004,
+     "272406@10": -0.00027
+    },
+    "winner": 22339,
+    "winner_name": "Rune Band of Wizardry",
+    "winner_gains_vs_shown": [
+     0.0011,
+     0.0004
+    ],
+    "runner_up": 272406,
+    "runner_up_name": "Channeler's Ring",
+    "runner_up_less": 0.00091,
+    "dps_shown": [
+     826.9162293063905,
+     827.0291020779392
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Rune Band of Wizardry the best legal candidate on both seeds (12000 fights, the page setting), ahead of Channeler's Ring by 0.09%",
+    "date": "2026-12-01"
+   }
   },
   "prebis-horde": {
    "list": "True Pre-BiS",
@@ -17038,8 +17385,8 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis-horde.gear.json",
    "date": "2026-11-26",
    "setting": "raid",
-   "chosen": "all-slots",
-   "ilvl": 62.4,
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Rune Band of Wizardry the best legal candidate on both seeds (12000 fights, the page setting), ahead of Channeler's Ring by 0.09%",
+   "ilvl": 62.3,
    "trinkets": [
     "Weakness Analyzer",
     "Eye of the Beast"
@@ -17055,7 +17402,7 @@
     "Feralheart Sash",
     "Ironfeather Leggings",
     "Feralheart Galoshes",
-    "Elemental Focus Band",
+    "Rune Band of Wizardry",
     "Eye of Orgrimmar",
     "Weakness Analyzer",
     "Eye of the Beast",
@@ -18893,7 +19240,7 @@
      "tier05"
     ],
     "10": [
-     "world_drop"
+     "tier05"
     ],
     "11": [
      "quest"
@@ -18921,7 +19268,32 @@
      "pvp": true
     }
    },
-   "faction_alternatives": [],
+   "faction_alternatives": [
+    {
+     "slot": 11,
+     "item": 12545,
+     "name": "Eye of Orgrimmar",
+     "faction": "Horde",
+     "for": "Alliance",
+     "how": "the other side's item with the same stats",
+     "alternative": 12543,
+     "alternative_name": "Songstone of Ironforge",
+     "value": 14.33,
+     "alternative_value": 14.33
+    },
+    {
+     "slot": 14,
+     "item": 20220,
+     "name": "Ironbark Staff",
+     "faction": "Horde",
+     "for": "Alliance",
+     "how": "the other side's item with the same stats",
+     "alternative": 20069,
+     "alternative_name": "Ironbark Staff",
+     "value": 68.94,
+     "alternative_value": 68.94
+    }
+   ],
    "pvp_alternatives": [
     {
      "slot": 5,
@@ -18947,7 +19319,7 @@
      "Tarnished Undermine Reals": 250
     }
    },
-   "chosen_source": "the picker",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Rune Band of Wizardry the best legal candidate on both seeds (12000 fights, the page setting), ahead of Channeler's Ring by 0.09%",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots, weights at the pick",
@@ -19394,10 +19766,10 @@
    },
    "hit": {
     "hits": {
-     "melee_main_hand": 6,
+     "melee_main_hand": 7,
      "melee_off_hand": 0,
-     "ranged": 6,
-     "spell": 6
+     "ranged": 7,
+     "spell": 7
     },
     "caps": {
      "melee": 8.0,
@@ -19408,7 +19780,7 @@
     "used": [
      {
       "hit": "spell",
-      "value": 6,
+      "value": 7,
       "cap": 17.0
      }
     ],
@@ -19441,12 +19813,6 @@
     ]
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "all-slots, weights at the pick",
-    "margin": 9e-05,
-    "same_items": false,
-    "close_call": true
-   },
    "guard": {
     "new_dps": 745.48,
     "previous_dps": 744.85,
@@ -19466,13 +19832,126 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.2,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
    "enchant_ties": {},
    "enchant_optional": [],
-   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's"
+   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's",
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     0.0011,
+     0.0004
+    ]
+   },
+   "before_feedback": {
+    "chosen": "all-slots",
+    "chosen_source": "the picker",
+    "names": [
+     "Feralheart Cowl",
+     "Orb of the Darkmoon",
+     "Feralheart Spaulders",
+     "Arcanoweave Cloak",
+     "Feralheart Vest",
+     "Dryad's Wrist Bindings",
+     "Feralheart Hands",
+     "Feralheart Sash",
+     "Ironfeather Leggings",
+     "Feralheart Galoshes",
+     "Elemental Focus Band",
+     "Eye of Orgrimmar",
+     "Weakness Analyzer",
+     "Eye of the Beast",
+     "Ironbark Staff",
+     null,
+     "Swarming Idol"
+    ],
+    "ilvl": 62.4
+   },
+   "forced": {
+    "at": "2026-12-01T12:10:29",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "22339@10": -0.00088,
+     "272406@10": -0.0019,
+     "22433@10": -0.00469,
+     "19325@10": -0.00403,
+     "13001@10": -0.00405,
+     "275738@10": -0.00595,
+     "276073@10": -0.00611,
+     "288931@10": -0.00793,
+     "19518@10": -0.00892,
+     "17045@10": -0.00876,
+     "13392@10": -0.00919,
+     "16058@10": -0.00939,
+     "7553@10": -0.01049,
+     "6440@10": -0.00954,
+     "18314@10": -0.00947,
+     "274295@10": -0.01161,
+     "22334@10": -0.01088,
+     "13345@10": -0.0108,
+     "281635@10": -0.01191,
+     "280015@10": -0.01026,
+     "22257@10": -0.01499,
+     "282080@10": -0.01645,
+     "18345@10": -0.0188,
+     "6693@10": -0.02107,
+     "942@10": -0.02156,
+     "17713@10": -0.01205,
+     "18500@10": -0.01205,
+     "272408@10": -0.01205
+    },
+    "screen": {
+     "22339@10": 0.00115,
+     "272406@10": 0.00014,
+     "22433@10": -0.00303,
+     "19325@10": -0.00173,
+     "13001@10": -0.0039,
+     "275738@10": -0.0057,
+     "276073@10": -0.00592,
+     "288931@10": -0.00697,
+     "19518@10": -0.00856,
+     "17045@10": -0.00875,
+     "13392@10": -0.00895,
+     "16058@10": -0.00911,
+     "7553@10": -0.00953,
+     "6440@10": -0.00946,
+     "18314@10": -0.00774,
+     "22334@10": -0.01074,
+     "13345@10": -0.01078,
+     "280015@10": -0.00851
+    },
+    "seed1": {
+     "22339@10": 0.0011,
+     "272406@10": -4e-05
+    },
+    "seed2": {
+     "22339@10": 0.0004,
+     "272406@10": -0.00027
+    },
+    "winner": 22339,
+    "winner_name": "Rune Band of Wizardry",
+    "winner_gains_vs_shown": [
+     0.0011,
+     0.0004
+    ],
+    "runner_up": 272406,
+    "runner_up_name": "Channeler's Ring",
+    "runner_up_less": 0.00091,
+    "dps_shown": [
+     826.9162293063905,
+     827.0291020779392
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Rune Band of Wizardry the best legal candidate on both seeds (12000 fights, the page setting), ahead of Channeler's Ring by 0.09%",
+    "date": "2026-12-01"
+   }
   },
   "bis-alliance": {
    "list": "True BiS",
@@ -21973,7 +22452,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.3,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -24501,7 +24980,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.3,
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -24516,8 +24995,8 @@
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis-rank.gear.json",
    "date": "2026-11-27",
    "setting": "raid",
-   "chosen": "all-slots",
-   "ilvl": 62.4,
+   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Songstone of Ironforge by 0.10%",
+   "ilvl": 62.6,
    "trinkets": [
     "Weakness Analyzer",
     "Eye of the Beast"
@@ -24533,7 +25012,7 @@
     "Feralheart Sash",
     "Ironfeather Leggings",
     "Feralheart Galoshes",
-    "Elemental Focus Band",
+    "Channeler's Ring",
     "Rune Band of Wizardry",
     "Weakness Analyzer",
     "Eye of the Beast",
@@ -27087,10 +27566,10 @@
      "tier05"
     ],
     "10": [
-     "world_drop"
+     "dungeon_currency"
     ],
     "11": [
-     "quest"
+     "tier05"
     ],
     "12": [
      "dungeon_currency"
@@ -27116,18 +27595,6 @@
     }
    },
    "faction_alternatives": [
-    {
-     "slot": 11,
-     "item": 12543,
-     "name": "Songstone of Ironforge",
-     "faction": "Alliance",
-     "for": "Horde",
-     "how": "the other side's item with the same stats",
-     "alternative": 12545,
-     "alternative_name": "Eye of Orgrimmar",
-     "value": 14.33,
-     "alternative_value": 14.33
-    },
     {
      "slot": 14,
      "item": 20069,
@@ -27155,18 +27622,18 @@
      "slot": 14,
      "item": 20069,
      "name": "Ironbark Staff",
-     "alternative": 272603,
-     "alternative_name": "Premier High Warlord's War Staff",
+     "alternative": 13937,
+     "alternative_name": "Headmaster's Charge",
      "value": 68.94,
-     "alternative_value": 66.76
+     "alternative_value": 56.27
     }
    ],
    "currency_cost": {
     "total": {
-     "Tarnished Undermine Reals": 250
+     "Tarnished Undermine Reals": 325
     }
    },
-   "chosen_source": "the main set with the make's honor-rank items",
+   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Songstone of Ironforge by 0.10%",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots, weights at the pick",
@@ -27592,10 +28059,10 @@
    },
    "hit": {
     "hits": {
-     "melee_main_hand": 6,
+     "melee_main_hand": 8,
      "melee_off_hand": 0,
-     "ranged": 6,
-     "spell": 6
+     "ranged": 8,
+     "spell": 8
     },
     "caps": {
      "melee": 8.0,
@@ -27606,7 +28073,7 @@
     "used": [
      {
       "hit": "spell",
-      "value": 6,
+      "value": 8,
       "cap": 17.0
      }
     ],
@@ -27639,12 +28106,6 @@
     ]
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "all-slots, weights at the pick",
-    "margin": 9e-05,
-    "same_items": false,
-    "close_call": true
-   },
    "guard": {
     "new_dps": 745.48,
     "previous_dps": 744.85,
@@ -27663,7 +28124,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.6,
    "made_set_slots": [
     11
@@ -27675,6 +28136,122 @@
     "vs_main": null,
     "source": "the rank block is its main set",
     "rule": "shown only when 0.2% ahead of the main set on both seeds (the audit session's ruling of 2026-11-27)"
+   },
+   "feedback_race": {
+    "fights": 12000,
+    "gains": [
+     0.00027,
+     0.00055
+    ]
+   },
+   "before_feedback": {
+    "chosen": "all-slots",
+    "chosen_source": "the main set with the make's honor-rank items",
+    "names": [
+     "Feralheart Cowl",
+     "Orb of the Darkmoon",
+     "Feralheart Spaulders",
+     "Arcanoweave Cloak",
+     "Feralheart Vest",
+     "Dryad's Wrist Bindings",
+     "Feralheart Hands",
+     "Feralheart Sash",
+     "Ironfeather Leggings",
+     "Feralheart Galoshes",
+     "Elemental Focus Band",
+     "Rune Band of Wizardry",
+     "Weakness Analyzer",
+     "Eye of the Beast",
+     "Ironbark Staff",
+     null,
+     "Swarming Idol"
+    ],
+    "ilvl": 62.4
+   },
+   "forced": {
+    "at": "2026-12-01T12:10:56",
+    "removed": 20682,
+    "removed_name": "Elemental Focus Band",
+    "slot": 10,
+    "candidates": 28,
+    "excluded": {},
+    "pre": {
+     "12543@10": -0.00016,
+     "12545@10": -0.00016,
+     "272406@10": -0.00053,
+     "22433@10": -0.00323,
+     "19325@10": -0.00272,
+     "13001@10": -0.00361,
+     "275738@10": -0.00542,
+     "276073@10": -0.00527,
+     "288931@10": -0.00635,
+     "19518@10": -0.00767,
+     "19522@10": -0.00767,
+     "17045@10": -0.00857,
+     "13392@10": -0.00796,
+     "16058@10": -0.00857,
+     "7553@10": -0.00892,
+     "6440@10": -0.00876,
+     "18314@10": -0.00865,
+     "274295@10": -0.00994,
+     "22334@10": -0.01047,
+     "13345@10": -0.01024,
+     "22257@10": -0.01422,
+     "282080@10": -0.01492,
+     "18345@10": -0.01791,
+     "6693@10": -0.01948,
+     "942@10": -0.02006,
+     "280015@10": -0.00915,
+     "17713@10": -0.01108,
+     "18500@10": -0.01108
+    },
+    "screen": {
+     "12543@10": -0.00055,
+     "12545@10": -0.00055,
+     "272406@10": 0.00059,
+     "22433@10": -0.00296,
+     "19325@10": -0.00158,
+     "13001@10": -0.00382,
+     "275738@10": -0.00557,
+     "276073@10": -0.00561,
+     "288931@10": -0.00723,
+     "19518@10": -0.0084,
+     "19522@10": -0.0084,
+     "17045@10": -0.00875,
+     "13392@10": -0.00853,
+     "16058@10": -0.00919,
+     "7553@10": -0.0098,
+     "6440@10": -0.0092,
+     "18314@10": -0.00762,
+     "274295@10": -0.01073,
+     "280015@10": -0.00861
+    },
+    "seed1": {
+     "12543@10": -0.0005,
+     "12545@10": -0.0005,
+     "272406@10": 0.00027
+    },
+    "seed2": {
+     "12543@10": -0.00068,
+     "12545@10": -0.00068,
+     "272406@10": 0.00055
+    },
+    "winner": 272406,
+    "winner_name": "Channeler's Ring",
+    "winner_gains_vs_shown": [
+     0.00027,
+     0.00055
+    ],
+    "runner_up": 12543,
+    "runner_up_name": "Songstone of Ironforge",
+    "runner_up_less": 0.001,
+    "dps_shown": [
+     828.2361047914908,
+     827.9200080720658
+    ],
+    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
+    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Channeler's Ring the best legal candidate on both seeds (12000 fights, the page setting), ahead of Songstone of Ironforge by 0.10%",
+    "date": "2026-12-01"
    }
   },
   "bis-rank": {
@@ -30915,7 +31492,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "a056544c8195",
+   "maker_fp": "55fd2e32b3de",
    "minutes": 1.6,
    "made_set_slots": [
     11

@@ -52,7 +52,7 @@ The Combat build the machine-learning talent search found in a full raid (every 
 
 ## Rank among our builds and the community simulator's
 
-**5 of 10** for `combat-daggers-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**5 of 10** for `combat-daggers-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
@@ -109,9 +109,8 @@ Damage by ability:
 | Ability | [`combat-ml-raid`](combat-ml-raid.md) |
 |---|---|
 | Auto Attack | 37% |
+| Item and consumable procs | 28% |
 | Sinister Strike | 16% |
-| spell 25349 | 14% |
-| spell 11337 | 14% |
 | Eviscerate | 13% |
 | Garrote | 2% |
 | Shank | 2% |

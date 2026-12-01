@@ -60,7 +60,7 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `feral-ca
 
 ## Rank among our builds and the community simulator's
 
-**5 of 6** for `feral-cat-dps` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**5 of 6** for `feral-cat-dps` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
@@ -111,7 +111,7 @@ Damage by ability:
 | Shred | 16% |
 | Goblin Sapper Charge | 1% |
 | Ferocious Bite | 1% |
-| spell 18211 | 0% |
+| Item and consumable procs | 0% |
 
 ## Notes
 

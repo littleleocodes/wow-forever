@@ -80,7 +80,9 @@ def footer_line(rec=None):
     if not live or not data or vkey(live) <= vkey(data):
         return ""
     when = (rec.get("live") or {}).get("date")
-    return f"The live client is {live}" + (f" ({when})" if when else "") + f"; these pages are on {data}; an update follows."
+    # (2026-11-24, the audit session's page read item 5) the raid numbers name their own simulator and client; what lags is our text data
+    return (f"The live client is {live}" + (f" ({when})" if when else "") + f"; the spell and talent text these pages quote is on {data}"
+            + "; an update follows.")
 
 
 def known(cls, mode):

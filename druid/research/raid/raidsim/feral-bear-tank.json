@@ -4,7 +4,7 @@
  "game": "forever",
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "57df2a7a5",
+  "commit": "03b1a2c1e",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "125d59c4f975f5df",
@@ -34,7 +34,7 @@
   "seed": 1,
   "duration": 180.0
  },
- "date": "2026-11-23",
+ "date": "2026-11-24",
  "results": [
   {
    "label": "feral-bear-tank",
@@ -43,21 +43,21 @@
    "ours": true,
    "measured": true,
    "spell_casts": {
+    "5229": 4.0,
+    "9881": 71.61333333333333,
     "22812": 3.0,
     "9634": 1.0,
-    "22842": 1.0,
-    "9881": 71.61333333333333,
-    "5229": 4.0
+    "22842": 1.0
    },
    "casts": {
-    "Barkskin": 3.0,
-    "Dire Bear Form": 1.0,
-    "Auto Attack": 0.392,
-    "OtherActionRageGain": 52.45033333333333,
-    "Frenzied Regeneration": 1.0,
-    "OtherActionManaGain": 1.5246666666666666,
+    "Enrage": 4.0,
     "Maul": 71.61333333333333,
-    "Enrage": 4.0
+    "Barkskin": 3.0,
+    "OtherActionRageGain": 52.45033333333333,
+    "Dire Bear Form": 1.0,
+    "Frenzied Regeneration": 1.0,
+    "Auto Attack": 0.392,
+    "OtherActionManaGain": 1.5246666666666666
    },
    "dps": 257.5860944195814,
    "dps_stdev": 22.788110607142535,
@@ -94,20 +94,20 @@
    "ours": true,
    "measured": true,
    "spell_casts": {
+    "22812": 3.0,
     "5229": 4.0,
-    "1238070": 29.998666666666665,
-    "9881": 70.551,
     "22842": 1.0,
-    "22812": 3.0
+    "9881": 70.551,
+    "1238070": 29.998666666666665
    },
    "casts": {
+    "Barkskin": 3.0,
     "Enrage": 4.0,
-    "Primal Bite": 29.998666666666665,
-    "Maul": 70.551,
     "Auto Attack": 1.4533333333333334,
     "OtherActionRageGain": 78.62333333333333,
     "Frenzied Regeneration": 1.0,
-    "Barkskin": 3.0
+    "Maul": 70.551,
+    "Primal Bite": 29.998666666666665
    },
    "dps": 363.76529092483884,
    "dps_stdev": 25.5467050653206,
@@ -144,21 +144,21 @@
    "ours": true,
    "measured": true,
    "spell_casts": {
-    "5229": 4.0,
     "22812": 3.0,
-    "9881": 71.59933333333333,
     "22842": 1.0,
-    "9634": 1.0
+    "5229": 4.0,
+    "9634": 1.0,
+    "9881": 71.59933333333333
    },
    "casts": {
-    "Enrage": 4.0,
-    "Barkskin": 3.0,
-    "OtherActionRageGain": 53.008,
-    "Maul": 71.59933333333333,
-    "Auto Attack": 0.406,
     "OtherActionManaGain": 1.6113333333333333,
+    "Barkskin": 3.0,
     "Frenzied Regeneration": 1.0,
-    "Dire Bear Form": 1.0
+    "OtherActionRageGain": 53.008,
+    "Enrage": 4.0,
+    "Dire Bear Form": 1.0,
+    "Auto Attack": 0.406,
+    "Maul": 71.59933333333333
    },
    "dps": 263.10323477044506,
    "dps_stdev": 21.409347783416866,
@@ -196,21 +196,21 @@
    "measured": true,
    "preset": "Bear",
    "spell_casts": {
+    "1235827": 80.683,
+    "9881": 59.83733333333333,
+    "5229": 2.6653333333333333,
     "1238070": 29.451666666666668,
     "22842": 1.0,
-    "5229": 2.6653333333333333,
-    "9881": 59.83733333333333,
-    "1235827": 80.683,
     "22812": 3.0
    },
    "casts": {
-    "Primal Bite": 29.451666666666668,
-    "Frenzied Regeneration": 1.0,
-    "OtherActionRageGain": 57.48533333333334,
-    "Enrage": 2.6653333333333333,
-    "Maul": 59.83733333333333,
-    "Auto Attack": 12.167,
     "Lacerate": 80.683,
+    "Maul": 59.83733333333333,
+    "Enrage": 2.6653333333333333,
+    "Auto Attack": 12.167,
+    "Primal Bite": 29.451666666666668,
+    "OtherActionRageGain": 57.48533333333334,
+    "Frenzied Regeneration": 1.0,
     "Barkskin": 3.0
    },
    "dps": 562.5944142556749,
@@ -249,22 +249,22 @@
    "split": "",
    "ours": false,
    "spell_casts": {
-    "22812": 3.0,
-    "22842": 1.0,
     "1235827": 80.683,
     "9881": 59.83733333333333,
     "1238070": 29.451666666666668,
-    "5229": 2.6653333333333333
+    "5229": 2.6653333333333333,
+    "22812": 3.0,
+    "22842": 1.0
    },
    "casts": {
-    "Barkskin": 3.0,
-    "Frenzied Regeneration": 1.0,
     "Lacerate": 80.683,
-    "OtherActionRageGain": 57.48533333333334,
     "Maul": 59.83733333333333,
     "Primal Bite": 29.451666666666668,
     "Enrage": 2.6653333333333333,
-    "Auto Attack": 12.167
+    "Barkskin": 3.0,
+    "OtherActionRageGain": 57.48533333333334,
+    "Auto Attack": 12.167,
+    "Frenzied Regeneration": 1.0
    },
    "dps": 562.5944142556749,
    "dps_stdev": 35.03452414329842,
@@ -303,21 +303,21 @@
    "ours": false,
    "spell_casts": {
     "9881": 55.903,
-    "5229": 2.901,
-    "22812": 3.0,
+    "1238070": 29.120333333333335,
     "1235827": 78.71,
+    "5229": 2.901,
     "22842": 1.0,
-    "1238070": 29.120333333333335
+    "22812": 3.0
    },
    "casts": {
     "Maul": 55.903,
-    "Enrage": 2.901,
-    "Barkskin": 3.0,
+    "Primal Bite": 29.120333333333335,
     "Lacerate": 78.71,
+    "Enrage": 2.901,
     "Frenzied Regeneration": 1.0,
     "Auto Attack": 16.101333333333333,
     "OtherActionRageGain": 31.22,
-    "Primal Bite": 29.120333333333335
+    "Barkskin": 3.0
    },
    "dps": 542.4822413138736,
    "dps_stdev": 33.384252726320845,

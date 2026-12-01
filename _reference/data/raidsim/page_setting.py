@@ -72,6 +72,25 @@ def file_sha(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()[:16]
 
 
+def content_sha(p, bag=None):
+    """(2026-11-30, the audit session's ruling) what a page number was raced on: the set's items with their enchants (the file's
+    "items", trailing empty slots dropped) and the hunter's bag (its list block's quiverBonus), not the file's bytes: a carry's maker_fp
+    stamp or a feedback line moves no number, so it must not stale a page record. render_rotations.page_guard compares it."""
+    items = [x or {} for x in json.load(open(p, encoding="utf-8"))["items"]]
+    while items and not items[-1]:
+        items.pop()
+    return hashlib.sha256(json.dumps({"items": items, "bag": bag}, sort_keys=True).encode("utf-8")).hexdigest()[:16]
+
+
+def list_bag(cls, spec, tier=PAGE_TIER):
+    """The hunter's bag of a spec's list block (quiverBonus), else None (every other class)."""
+    if cls != "hunter":
+        return None
+    rec = HERE / "ml" / f"{cls}-{SM.slug(spec)}.json"
+    bag = ((json.load(open(rec, encoding="utf-8")).get("gear") or {}).get(tier) or {}).get("bag") if rec.exists() else None
+    return (bag or {}).get("quiverBonus")
+
+
 def spec_of_string(cls, talents):
     """The spec a talent string makes (a preset's): tree points in the class's tree order, SM.spec_of's rule."""
     pts = [sum(int(c) for c in part if c.isdigit()) for part in (talents.split("-") + ["", "", ""])[:3]]
@@ -81,6 +100,33 @@ def spec_of_string(cls, talents):
     if by[top[0]] >= SM.SPEC_POINTS:
         return top[0]
     return "Hybrid " + "/".join(t for t in names if t in top[:2])
+
+
+def page_config(cls, ename, entry, repo, iterations, mob_type, bag=None):
+    """The page setting's bench config for an entry, without its builds (2026-12-01: factored out of page_entry, unchanged, so the add-on's
+    stat values are measured in exactly this setting): full raid, the entry's raid rotation and options and written consumables, 180 s at
+    run.DURATION_VARIATION, the channel clip delay, the given target type, and for a hunter the list's bag in every classOptions block."""
+    base = {"class": entry["sim_class"], "race": entry.get("race", "RaceHuman"), "apl": str(R.apl_path(entry, repo, "raid")),
+            "spec": entry.get("spec", {}), "profession1": entry.get("profession1", "Engineering"), "profession2": entry.get("profession2", ""),
+            "distanceFromTarget": entry.get("distance", 5), "inFrontOfTarget": entry.get("in_front", False), "reactionTimeMs": 200,
+            "channelClipDelayMs": R.CLIP_MS, "iterations": iterations, "isTank": entry.get("tank", False), "gear": R.sim_path(entry["gear"]),
+            "duration": R.FIGHT, **R.setting_cfg(entry, "raid")}
+    base["mobType"] = mob_type
+    if cls == "hunter":   # after setting_cfg, which can replace "spec" with the raid fragment: every classOptions block takes the list's bag
+        base["spec"] = json.loads(json.dumps(base["spec"]))
+        hit = []
+
+        def put_bag(x):
+            if isinstance(x, dict):
+                if isinstance(x.get("classOptions"), dict):
+                    x["classOptions"]["quiverBonus"] = bag
+                    hit.append(1)
+                for v in x.values():
+                    put_bag(v)
+        put_bag(base["spec"])
+        if not hit:
+            raise SystemExit(f"page_setting: {cls} {ename}: no classOptions in the spec fragment to carry the bag")
+    return base
 
 
 def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
@@ -140,30 +186,11 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
             bags.add(bag["quiverBonus"])
         if len(bags) > 1:
             raise SystemExit(f"page_setting: {cls} {ename}: the builds' {PAGE_TIER} lists hold different bags {sorted(bags)}")
-    base = {"class": entry["sim_class"], "race": entry.get("race", "RaceHuman"), "apl": str(R.apl_path(entry, repo, "raid")),
-            "spec": entry.get("spec", {}), "profession1": entry.get("profession1", "Engineering"), "profession2": entry.get("profession2", ""),
-            "distanceFromTarget": entry.get("distance", 5), "inFrontOfTarget": entry.get("in_front", False), "reactionTimeMs": 200,
-            "channelClipDelayMs": R.CLIP_MS, "iterations": iterations, "isTank": entry.get("tank", False), "gear": R.sim_path(entry["gear"]),
-            "duration": R.FIGHT, **R.setting_cfg(entry, "raid")}
     # (2026-11-30, (d2) a; the audit session's plan) the target: a creature type on which no worn item's condition is on, so type-
     # conditioned bonuses are excluded (gear_lists.type_conditioned): Beast, else Undead where a worn item is Beast-conditioned; a paladin
     # never on Undead or Demon (Exorcism, Holy Wrath); the hunters' Improved Tracking counts on both. type-test-1129.json: every True
     # Pre-BiS block reads the same on Beast as on Undead except the paladins' (their spells on Undead)
-    base["mobType"] = target_type(cls, items)
-    if cls == "hunter":   # after setting_cfg, which can replace "spec" with the raid fragment: every classOptions block takes the list's bag
-        base["spec"] = json.loads(json.dumps(base["spec"]))
-        hit = []
-
-        def put_bag(x):
-            if isinstance(x, dict):
-                if isinstance(x.get("classOptions"), dict):
-                    x["classOptions"]["quiverBonus"] = next(iter(bags))
-                    hit.append(1)
-                for v in x.values():
-                    put_bag(v)
-        put_bag(base["spec"])
-        if not hit:
-            raise SystemExit(f"page_setting: {cls} {ename}: no classOptions in the spec fragment to carry the bag")
+    base = page_config(cls, ename, entry, repo, iterations, target_type(cls, items), next(iter(bags)) if cls == "hunter" else None)
     exe = repo / ("foreverbench.exe" if (repo / "foreverbench.exe").exists() else "foreverbench")
     refs = {}
     if tank:
@@ -222,7 +249,8 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
         c = casts.get(b["label"]) or ({}, {})
         rows.append({"label": b["label"], "ours": b["ours"], "spec": b["spec"], "dps": {"page": round(mean, 2) if mean else None, **d},
                      "raid_spell_casts": c[0], "raid_casts": c[1], "raid_shares": shares.get(b["label"]) or {}, "raid_fp": fp,
-                     "gear": {"file": b["file"].relative_to(ROOT).as_posix(), "sha": file_sha(b["file"]), "tier": PAGE_TIER}})
+                     "gear": {"file": b["file"].relative_to(ROOT).as_posix(), "sha": file_sha(b["file"]),
+                              "content_sha": content_sha(b["file"], list_bag(cls, b["spec"])), "tier": PAGE_TIER}})
         if tank:
             t = tv[b["label"]]
             vals = [x["value"] for x in t.values() if x.get("value") is not None]

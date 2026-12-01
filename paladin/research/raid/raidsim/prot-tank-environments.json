@@ -2,10 +2,10 @@
  "class": "paladin",
  "spec": "prot-tank",
  "game": "forever",
- "date": "2026-11-23",
+ "date": "2026-11-24",
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "57df2a7a5",
+  "commit": "03b1a2c1e",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "125d59c4f975f5df",
@@ -87,38 +87,38 @@
     "max60": 411.1231777181818
    },
    "raid_spell_casts": {
-    "1239570": 16.721333333333334,
+    "20303": 1.0,
     "20414": 24.919333333333334,
+    "10333": 28.999333333333333,
     "10301": 1.0,
     "10310": 1.0,
+    "20924": 13.960333333333333,
+    "1239570": 16.721333333333334,
+    "25780": 1.0,
     "20423": 6.0,
     "24239": 2.925666666666667,
-    "25780": 1.0,
-    "20303": 1.0,
+    "20308": 1.0,
     "20232": 24.919333333333334,
     "20928": 0.20066666666666666,
-    "20308": 1.0,
-    "20924": 13.960333333333333,
-    "1311015": 1.0,
-    "10333": 28.999333333333333
+    "1311015": 1.0
    },
    "raid_casts": {
-    "Holy Shield": 16.922,
-    "Judgement of Fury": 49.83866666666667,
-    "Retribution Aura": 1.0,
-    "OtherActionManaGain": 67.33133333333333,
-    "Lay on Hands": 1.0,
-    "Auto Attack": 76.60066666666667,
-    "Seal of Fury": 6.0,
     "item 19024": 1.0,
-    "Hammer of Wrath": 2.925666666666667,
-    "Righteous Fury": 1.0,
-    "item 272440": 1.0,
     "Judgement of the Crusader": 1.0,
-    "Seal of the Crusader": 1.0,
+    "Judgement of Fury": 49.83866666666667,
+    "Holy Strike": 28.999333333333333,
+    "item 272440": 1.0,
+    "Retribution Aura": 1.0,
+    "Auto Attack": 76.60066666666667,
+    "Lay on Hands": 1.0,
     "Consecration": 13.960333333333333,
+    "Holy Shield": 16.922,
+    "Righteous Fury": 1.0,
+    "Seal of Fury": 6.0,
+    "Hammer of Wrath": 2.925666666666667,
+    "Seal of the Crusader": 1.0,
     "Templar's Bulwark": 1.0,
-    "Holy Strike": 28.999333333333333
+    "OtherActionManaGain": 67.33133333333333
    },
    "raid_shares": {
     "Auto Attack": 0.2273,
@@ -133,7 +133,7 @@
     "Thorns": 0.0119,
     "Eye for an Eye": 0.0015
    },
-   "raid_fp": "9163c8e942fc791a"
+   "raid_fp": "df928d1bc5c9f19a"
   },
   {
    "label": "opt-prot-tank-raid-tank",
@@ -147,38 +147,38 @@
     "max60": 390.1783102764313
    },
    "raid_spell_casts": {
-    "20928": 0.19366666666666665,
+    "25780": 1.0,
+    "20308": 1.0,
+    "20924": 13.013333333333334,
     "10310": 1.0,
     "24239": 2.921666666666667,
-    "1311015": 1.0,
-    "20924": 13.013333333333334,
-    "20414": 16.995,
-    "20308": 1.0,
-    "1239570": 16.744,
-    "20303": 1.0,
-    "20423": 6.0,
     "10333": 29.057333333333332,
+    "1311015": 1.0,
+    "20423": 6.0,
+    "1239570": 16.744,
+    "20414": 16.995,
     "20232": 16.995,
     "10301": 1.0,
-    "25780": 1.0
+    "20928": 0.19366666666666665,
+    "20303": 1.0
    },
    "raid_casts": {
-    "item 19024": 1.0,
-    "Holy Shield": 16.937666666666665,
-    "Lay on Hands": 1.0,
+    "Righteous Fury": 1.0,
     "OtherActionManaGain": 62.91866666666667,
-    "Hammer of Wrath": 2.921666666666667,
-    "Templar's Bulwark": 1.0,
-    "Consecration": 13.013333333333334,
-    "Judgement of Fury": 33.99,
-    "item 272440": 1.0,
     "Seal of the Crusader": 1.0,
-    "Auto Attack": 76.611,
-    "Judgement of the Crusader": 1.0,
-    "Seal of Fury": 6.0,
+    "Consecration": 13.013333333333334,
+    "Lay on Hands": 1.0,
+    "Hammer of Wrath": 2.921666666666667,
     "Holy Strike": 29.057333333333332,
+    "item 272440": 1.0,
+    "Templar's Bulwark": 1.0,
+    "Seal of Fury": 6.0,
+    "Holy Shield": 16.937666666666665,
+    "Judgement of Fury": 33.99,
     "Retribution Aura": 1.0,
-    "Righteous Fury": 1.0
+    "item 19024": 1.0,
+    "Auto Attack": 76.611,
+    "Judgement of the Crusader": 1.0
    },
    "raid_shares": {
     "Auto Attack": 0.2413,
@@ -192,7 +192,7 @@
     "Retribution Aura": 0.0212,
     "Thorns": 0.0124
    },
-   "raid_fp": "380402c1154f9b21"
+   "raid_fp": "15928e9c97ac321d"
   },
   {
    "label": "protection-ml-tank",
@@ -206,38 +206,38 @@
     "max60": 437.46262694840834
    },
    "raid_spell_casts": {
-    "10301": 1.0,
-    "20303": 1.0,
-    "20414": 24.955666666666666,
-    "20308": 1.0,
-    "1239570": 16.777666666666665,
-    "10333": 28.988,
-    "20423": 6.0,
-    "20232": 24.955666666666666,
     "20924": 15.78,
-    "10310": 1.0,
     "24239": 2.9463333333333335,
-    "20928": 0.13766666666666666,
+    "10310": 1.0,
+    "20414": 24.955666666666666,
+    "25780": 1.0,
+    "20232": 24.955666666666666,
     "1311015": 1.0,
-    "25780": 1.0
+    "1239570": 16.777666666666665,
+    "20423": 6.0,
+    "10333": 28.988,
+    "20308": 1.0,
+    "20928": 0.13766666666666666,
+    "20303": 1.0,
+    "10301": 1.0
    },
    "raid_casts": {
-    "Retribution Aura": 1.0,
-    "item 19024": 1.0,
-    "Auto Attack": 90.60133333333333,
-    "Judgement of the Crusader": 1.0,
-    "Judgement of Fury": 49.91133333333333,
-    "Seal of the Crusader": 1.0,
-    "Holy Shield": 16.915333333333333,
     "item 272440": 1.0,
-    "Holy Strike": 28.988,
-    "Seal of Fury": 6.0,
-    "OtherActionManaGain": 74.42166666666667,
     "Consecration": 15.78,
-    "Lay on Hands": 1.0,
     "Hammer of Wrath": 2.9463333333333335,
+    "Auto Attack": 90.60133333333333,
+    "Lay on Hands": 1.0,
+    "Judgement of Fury": 49.91133333333333,
+    "item 19024": 1.0,
+    "Righteous Fury": 1.0,
     "Templar's Bulwark": 1.0,
-    "Righteous Fury": 1.0
+    "OtherActionManaGain": 74.42166666666667,
+    "Holy Shield": 16.915333333333333,
+    "Seal of Fury": 6.0,
+    "Holy Strike": 28.988,
+    "Seal of the Crusader": 1.0,
+    "Judgement of the Crusader": 1.0,
+    "Retribution Aura": 1.0
    },
    "raid_shares": {
     "Auto Attack": 0.2503,
@@ -251,7 +251,7 @@
     "Retribution Aura": 0.0192,
     "Thorns": 0.0113
    },
-   "raid_fp": "3ce30148a1a7e0de"
+   "raid_fp": "6461878eea1be344"
   },
   {
    "label": "sim preset: Default",
@@ -265,38 +265,38 @@
     "max60": 422.5616425607362
    },
    "raid_spell_casts": {
-    "20232": 24.979666666666667,
-    "20928": 0.052333333333333336,
-    "25780": 1.0,
+    "20308": 1.0,
+    "20924": 15.933,
     "20423": 6.0,
+    "20414": 24.979666666666667,
+    "25780": 1.0,
     "24239": 3.1843333333333335,
     "1311015": 1.0,
-    "20414": 24.979666666666667,
-    "20303": 1.0,
-    "20308": 1.0,
-    "10333": 28.942,
     "10310": 1.0,
-    "1239570": 16.873666666666665,
-    "20924": 15.933,
-    "10301": 1.0
+    "20303": 1.0,
+    "20232": 24.979666666666667,
+    "10333": 28.942,
+    "20928": 0.052333333333333336,
+    "10301": 1.0,
+    "1239570": 16.873666666666665
    },
    "raid_casts": {
-    "Judgement of Fury": 49.95933333333333,
-    "Holy Shield": 16.926,
-    "item 19024": 1.0,
-    "Righteous Fury": 1.0,
+    "Seal of the Crusader": 1.0,
+    "Consecration": 15.933,
     "Seal of Fury": 6.0,
+    "Auto Attack": 90.47166666666666,
+    "item 272440": 1.0,
+    "Judgement of Fury": 49.95933333333333,
+    "Righteous Fury": 1.0,
     "Hammer of Wrath": 3.1843333333333335,
     "Templar's Bulwark": 1.0,
-    "Judgement of the Crusader": 1.0,
-    "Seal of the Crusader": 1.0,
-    "Holy Strike": 28.942,
-    "Auto Attack": 90.47166666666666,
     "Lay on Hands": 1.0,
-    "item 272440": 1.0,
+    "Judgement of the Crusader": 1.0,
+    "Holy Strike": 28.942,
     "OtherActionManaGain": 74.59366666666666,
-    "Consecration": 15.933,
-    "Retribution Aura": 1.0
+    "Holy Shield": 16.926,
+    "Retribution Aura": 1.0,
+    "item 19024": 1.0
    },
    "raid_shares": {
     "Auto Attack": 0.246,
@@ -310,7 +310,7 @@
     "Retribution Aura": 0.0196,
     "Thorns": 0.0115
    },
-   "raid_fp": "2408a6a0325686cd"
+   "raid_fp": "ae6bc0f5bfc8f32b"
   }
  ]
 }

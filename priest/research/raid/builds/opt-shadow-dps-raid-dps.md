@@ -61,7 +61,7 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `shadow-d
 
 ## Rank among our builds and the community simulator's
 
-**1 of 4** for `shadow-dps` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 4** for `shadow-dps` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
@@ -76,11 +76,12 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `shadow-d
   1. always rank 2 instead of rank 4: cast Shadow Word: Death (+1.7%, pass 1)
   2. move down below 'cast Shadow Word: Death': cast Mind Blast (+0.3%, pass 1)
   3. insert in the middle: cast Shadow Word: Death (+1.1%, pass 2)
-- **A fully buffed raid:** our tuned rotation (`raidsim/apl_opt.py`, 2026-09-27, 9 passes, the last 2026-11-20, 4 changes to the base rotation; third-seed check: shadow-ml-raid 772 -> 773 DPS (+0.2%), sim preset: Standard 767 -> 768 DPS (+0.2%), opt-shadow-dps-raid-dps 768 -> 770 DPS (+0.2%)):
+- **A fully buffed raid:** our tuned rotation (`raidsim/apl_opt.py`, 2026-09-27, 10 passes, the last 2026-11-20, 5 changes to the base rotation; third-seed check: shadow-ml-raid 772 -> 773 DPS (+0.2%), sim preset: Standard 767 -> 768 DPS (+0.2%), opt-shadow-dps-raid-dps 768 -> 770 DPS (+0.2%)):
   1. move down below 'cast Shadow Word: Death': cast Mind Blast (+0.4%, pass 1)
   2. insert before the filler: cast Devouring Plague (+2.5%, pass 5)
   3. insert at the end: cast Dark Sacrifice (+0.3%, pass 5)
   4. move to the top: cast Mind Blast (+0.3%, pass 8)
+  1. the raid rotation replaced by upstream's testing rotation (ui/specs/priest/dps/builds/testing.build.json's player.rotation at the pin 03b1a2c1e; our aura patches and trainer ranks applied), copied to apls/priest/upstream/shadow-testing.apl.json (gain not re-measured, pass 10)
 
 Before the pull: at -1s: cast Shadowform.
 

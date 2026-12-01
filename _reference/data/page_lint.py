@@ -727,7 +727,8 @@ def check_privacy(out):
         out.append(("privacy", "all", f"... and {len(rows) - 40} more files"))
 
 
-NOT_SPELL_MARKS = {"PvP"}   # (2026-11-23) the gear lists' bold mark of an item only PvP puts in a list (gear_tables.list_rows)
+NOT_SPELL_MARKS = {"PvP",   # (2026-11-23) the gear lists' bold mark of an item only PvP puts in a list (gear_tables.list_rows)
+                   "Alliance", "Horde"}   # (2026-11-24) the faction headings of a gear table whose sets differ by faction
 
 
 def check_names(tree, cls, pages, known, out):

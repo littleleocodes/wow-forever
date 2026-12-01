@@ -5,7 +5,7 @@
    "enchant": 2543
   },
   {
-   "id": 18404,
+   "id": 15411,
    "enchant": 904
   },
   {
@@ -51,18 +51,20 @@
    "id": 19289
   },
   {
+   "id": 1728,
+   "enchant": 1900
+  },
+  {
    "id": 12590,
    "enchant": 1900
   },
   {
-   "id": 18392,
-   "enchant": 2564
-  },
-  {
-   "id": 18323
+   "id": 2100
   }
  ],
  "list": "True BiS",
  "rules": "lists-2026-11-25",
- "without_pvp": true
+ "without_pvp": true,
+ "ladder": "the prebis set (as made): no item of the larger pool beat it on seed 2 (known: the full True BiS set, slot by slot without PvP (as listed) 1.0014 against 1.0014)",
+ "feedback": "restored to its state before pass (b) of 2026-12-01 (raidsim/gear-links.json as written at 11:50); (b) had adopted the main True Pre-BiS set, PvP items and all, through a whole-set candidate guarded by the main list's rules"
 }

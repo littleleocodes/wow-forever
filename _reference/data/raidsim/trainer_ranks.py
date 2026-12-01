@@ -92,6 +92,12 @@ SPELL = re.compile(r'("spellId"\s*:\s*)(\d+)(\s*,\s*"rank"\s*:\s*\d+)?')
 
 def swap_text(text, mp):
     """The text with every spellId of `mp` swapped ({old id: (new id, new rank)}), a "rank" right after it set to the new rank."""
+    # (2026-11-30, the audit session) load_map()'s rows ({trainer, trainer_rank, ...}) are not pairs: refused, never passed through silently
+    bad = next((v for v in mp.values() if not (isinstance(v, (tuple, list)) and len(v) == 2)), None) if mp else None
+    if bad is not None:
+        raise ValueError(f"trainer_ranks.swap_text: the map's values must be (new id, new rank) pairs, got {type(bad).__name__} {str(bad)[:80]}; "
+                         "build them as {b: (v['trainer'], v['trainer_rank']) for b, v in load_map().items()}")
+
     def sub(m):
         old = int(m.group(2))
         if old not in mp:

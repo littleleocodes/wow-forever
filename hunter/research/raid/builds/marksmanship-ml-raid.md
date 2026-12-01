@@ -47,19 +47,19 @@ The Marksmanship build the machine-learning talent search found in a full raid (
 
 ## Rank among our builds and the community simulator's
 
-**4 of 9** for `mm-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**4 of 9** for `mm-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`bm-mm-raid`](bm-mm-raid.md) | ours: hand draft | 22/29/0 | 474 | +0.0% | 864 | -9.7% | 58 s |
-| 2 | [`opt-mm-raid-raid-dps`](opt-mm-raid-raid-dps.md) | ours: optimizer | 31/16/4 | 471 | -0.8% | 816 | -14.8% | 63 s |
-| 3 | [`bm-mm-full-buffs-raid`](bm-mm-full-buffs-raid.md) | ours: hand draft | 21/30/0 | 466 | -1.8% | 840 | -12.2% | 64 s |
-| 4 | **[`marksmanship-ml-raid`](marksmanship-ml-raid.md)** | ours: derived (ML search) | 7/39/5 | 462 | -2.6% | 957 | +0.0% | 97 s |
-| 5 | *BM* | community simulator | - | 458 | -3.4% | 880 | -8.0% | 86 s |
-| 6 | *MM* | community simulator | - | 454 | -4.3% | 917 | -4.2% | 89 s |
-| 7 | *SV* | community simulator | - | 409 | -13.7% | 793 | -17.1% | 83 s |
-| 8 | *SV Weave* | community simulator | - | 409 | -13.7% | 774 | -19.1% | 77 s |
-| 9 | *SV Melee* | community simulator | - | 393 | -17.2% | 774 | -19.1% | 86 s |
+| 1 | [`bm-mm-raid`](bm-mm-raid.md) | ours: hand draft | 22/29/0 | 474 | +0.0% | 864 | -9.6% | 58 s |
+| 2 | [`opt-mm-raid-raid-dps`](opt-mm-raid-raid-dps.md) | ours: optimizer | 31/16/4 | 470 | -0.8% | 815 | -14.8% | 63 s |
+| 3 | [`bm-mm-full-buffs-raid`](bm-mm-full-buffs-raid.md) | ours: hand draft | 21/30/0 | 465 | -1.8% | 839 | -12.3% | 64 s |
+| 4 | **[`marksmanship-ml-raid`](marksmanship-ml-raid.md)** | ours: derived (ML search) | 7/39/5 | 462 | -2.4% | 957 | +0.0% | 97 s |
+| 5 | *BM* | community simulator | - | 457 | -3.4% | 881 | -7.9% | 86 s |
+| 6 | *MM* | community simulator | - | 454 | -4.1% | 917 | -4.2% | 89 s |
+| 7 | *SV* | community simulator | - | 409 | -13.7% | 792 | -17.2% | 84 s |
+| 8 | *SV Weave* | community simulator | - | 409 | -13.7% | 773 | -19.2% | 77 s |
+| 9 | *SV Melee* | community simulator | - | 393 | -17.1% | 775 | -19.0% | 86 s |
 
 ## Rotation (community simulator, training dummy)
 

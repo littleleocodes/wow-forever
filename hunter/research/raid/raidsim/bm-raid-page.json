@@ -1,0 +1,265 @@
+{
+ "class": "hunter",
+ "entry": "bm-raid",
+ "date": "2026-12-01",
+ "setting": "each build in its spec's prebis list's main set",
+ "target": "Beast",
+ "duration_variation": 15,
+ "sim": {
+  "repo": "~/.wow-forever-tools/wowsims-forever",
+  "commit": "03b1a2c1e",
+  "racials": "off",
+  "pet_normalize": true,
+  "patch_hash": "f0e226a0f3a7a656",
+  "simulator": "wowsims/forever",
+  "client": "1.60.1.71037",
+  "iterations": 10000,
+  "seeds": [
+   1,
+   2
+  ]
+ },
+ "results": [
+  {
+   "label": "mm-hawk-raid",
+   "ours": true,
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "dps": {
+    "page": 953.52,
+    "seed1": 953.7098959702893,
+    "seed2": 953.3304866192028
+   },
+   "raid_spell_casts": {
+    "3045": 1.0,
+    "1293527": 19.9156,
+    "14287": 9.4869,
+    "20904": 22.7374,
+    "13555": 12.1042,
+    "14322": 1.0,
+    "14325": 2.0,
+    "23110": 1.0,
+    "17261": 1.004,
+    "3009": 80.4812
+   },
+   "raid_casts": {
+    "Rapid Fire": 1.0,
+    "Summon Hawk": 19.9156,
+    "Arcane Shot": 9.4869,
+    "item 13965": 1.0,
+    "Aimed Shot": 22.7374,
+    "Serpent Sting": 12.1042,
+    "OtherActionManaGain": 101.5426,
+    "item 250943": 2.0,
+    "OtherActionMove": 6.0017,
+    "Aspect of the Hawk": 1.0,
+    "Hunter's Mark": 2.0,
+    "Auto Shot": 141.8866,
+    "Pet: Dash": 1.0,
+    "Pet: OtherActionMove": 1.0,
+    "Pet: Auto Attack": 360.8715,
+    "Pet: Bite": 1.004,
+    "Pet: Claw": 80.4812
+   },
+   "raid_shares": {
+    "Auto Shot": 0.367,
+    "Pet: Auto Attack": 0.2272,
+    "Aimed Shot": 0.1385,
+    "Serpent Sting": 0.1268,
+    "Arcane Shot": 0.0506,
+    "Pet: Claw": 0.0469,
+    "Summon Hawk": 0.0317,
+    "spell 27655": 0.0103,
+    "Pet: Bite": 0.001
+   },
+   "raid_fp": "0f4766b792b25fcd",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-prebis.gear.json",
+    "sha": "d0c4fcaae768f960",
+    "content_sha": "8404c31bf6fa39aa",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "beast-mastery-ml-raid",
+   "ours": true,
+   "spec": "Beast Mastery",
+   "dps": {
+    "page": 974.57,
+    "seed1": 974.8533823867646,
+    "seed2": 974.2822310971837
+   },
+   "raid_spell_casts": {
+    "20904": 22.6721,
+    "13555": 11.9911,
+    "14322": 1.0,
+    "14287": 9.5797,
+    "3045": 1.0,
+    "1293527": 20.3175,
+    "14325": 2.0,
+    "19574": 2.0,
+    "17261": 2.0,
+    "3009": 86.2641,
+    "23110": 1.0
+   },
+   "raid_casts": {
+    "OtherActionMove": 6.0176,
+    "Auto Shot": 141.8738,
+    "OtherActionManaGain": 102.88,
+    "Aimed Shot": 22.6721,
+    "Serpent Sting": 11.9911,
+    "Aspect of the Hawk": 1.0,
+    "Arcane Shot": 9.5797,
+    "Rapid Fire": 1.0,
+    "Summon Hawk": 20.3175,
+    "item 250943": 2.0,
+    "Hunter's Mark": 2.0,
+    "item 13965": 1.0,
+    "Bestial Wrath": 2.0,
+    "Pet: Bite": 2.0,
+    "Pet: Claw": 86.2641,
+    "Pet: Dash": 1.0,
+    "Pet: OtherActionMove": 1.0,
+    "Pet: Auto Attack": 405.2455
+   },
+   "raid_shares": {
+    "Auto Shot": 0.3438,
+    "Pet: Auto Attack": 0.2645,
+    "Aimed Shot": 0.1292,
+    "Serpent Sting": 0.1179,
+    "Pet: Claw": 0.0537,
+    "Arcane Shot": 0.0478,
+    "Summon Hawk": 0.0304,
+    "spell 27655": 0.0103,
+    "Pet: Bite": 0.0024
+   },
+   "raid_fp": "b178685342841af4",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-prebis.gear.json",
+    "sha": "7e34146c51eb299b",
+    "content_sha": "98cc3392d82692be",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "beast-marks-ml-raid",
+   "ours": true,
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "dps": {
+    "page": 974.83,
+    "seed1": 974.5993996329837,
+    "seed2": 975.0595490201175
+   },
+   "raid_spell_casts": {
+    "14322": 1.0,
+    "1293527": 20.3117,
+    "20904": 22.6348,
+    "13555": 11.981,
+    "14325": 2.0,
+    "14287": 9.5766,
+    "3045": 1.0,
+    "17261": 2.0,
+    "3009": 86.2657,
+    "23110": 1.0
+   },
+   "raid_casts": {
+    "item 250943": 2.0,
+    "Aspect of the Hawk": 1.0,
+    "item 13965": 1.0,
+    "Auto Shot": 141.7763,
+    "Summon Hawk": 20.3117,
+    "Aimed Shot": 22.6348,
+    "Serpent Sting": 11.981,
+    "Hunter's Mark": 2.0,
+    "OtherActionMove": 5.9987,
+    "OtherActionManaGain": 102.7557,
+    "Arcane Shot": 9.5766,
+    "Rapid Fire": 1.0,
+    "Pet: Bite": 2.0,
+    "Pet: Claw": 86.2657,
+    "Pet: Dash": 1.0,
+    "Pet: OtherActionMove": 1.0,
+    "Pet: Auto Attack": 389.0176
+   },
+   "raid_shares": {
+    "Auto Shot": 0.3518,
+    "Pet: Auto Attack": 0.2405,
+    "Aimed Shot": 0.1454,
+    "Serpent Sting": 0.1209,
+    "Pet: Claw": 0.0492,
+    "Arcane Shot": 0.0489,
+    "Summon Hawk": 0.0311,
+    "spell 27655": 0.0103,
+    "Pet: Bite": 0.0019
+   },
+   "raid_fp": "3e5d719b9b381492",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-prebis.gear.json",
+    "sha": "d0c4fcaae768f960",
+    "content_sha": "8404c31bf6fa39aa",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: BM",
+   "ours": false,
+   "spec": "Beast Mastery",
+   "dps": {
+    "page": 967.68,
+    "seed1": 967.9557000576552,
+    "seed2": 967.402725192018
+   },
+   "raid_spell_casts": {
+    "3045": 1.0,
+    "14322": 1.0,
+    "14287": 9.5797,
+    "13555": 11.9911,
+    "14325": 2.0,
+    "1293527": 20.3175,
+    "20904": 22.6721,
+    "19574": 2.0,
+    "17261": 2.0,
+    "3009": 86.2641,
+    "23110": 1.0
+   },
+   "raid_casts": {
+    "Rapid Fire": 1.0,
+    "item 13965": 1.0,
+    "item 250943": 2.0,
+    "Aspect of the Hawk": 1.0,
+    "Arcane Shot": 9.5797,
+    "Serpent Sting": 11.9911,
+    "Hunter's Mark": 2.0,
+    "OtherActionManaGain": 102.88,
+    "Summon Hawk": 20.3175,
+    "Aimed Shot": 22.6721,
+    "Auto Shot": 141.8738,
+    "Bestial Wrath": 2.0,
+    "OtherActionMove": 6.0176,
+    "Pet: OtherActionMove": 1.0,
+    "Pet: Auto Attack": 405.2455,
+    "Pet: Bite": 2.0,
+    "Pet: Claw": 86.2641,
+    "Pet: Dash": 1.0
+   },
+   "raid_shares": {
+    "Auto Shot": 0.3424,
+    "Pet: Auto Attack": 0.2664,
+    "Aimed Shot": 0.1287,
+    "Serpent Sting": 0.1175,
+    "Pet: Claw": 0.0541,
+    "Arcane Shot": 0.0476,
+    "Summon Hawk": 0.0306,
+    "spell 27655": 0.0104,
+    "Pet: Bite": 0.0024
+   },
+   "raid_fp": "936170f67f4f17d5",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-prebis.gear.json",
+    "sha": "7e34146c51eb299b",
+    "content_sha": "98cc3392d82692be",
+    "tier": "prebis"
+   }
+  }
+ ],
+ "left_out": []
+}

@@ -486,7 +486,8 @@ def _parse(cls, t):
     fl = re.fullmatch(r"time left in the fight (?:≥|>) ([\d.]+)s?", whole)
     if fl and float(fl.group(1)) <= 10 and cooldowns(cls).get(sp) is False:
         FLOOR[0] = (sp, float(fl.group(1)))   # an always-ready spell cast until the last seconds: what follows is end-of-fight play
-        return ([sp], f"**{sp}**", swing)
+        # (2026-11-24, the audit session's page read item 2: the Smite list's rank-4 filler lost its rank here and read as top-rank Smite)
+        return ([sp], f"**{sp}**" + (f" (rank {rk.group(1)})" if rk else ""), swing)
     # a spell cast only when the filler's cast would not land before the fight ends (2026-11-20: the official Destruction list's Searing
     # Pain, "(cast time of Incinerate + spellTravelTime) > time left in the fight", had read as a plain line above Incinerate)
     lf = re.fullmatch(r"\(?cast time of (.+?)(?: \+ spellTravelTime)?\)? (?:>|≥) time left in the fight", whole)
@@ -602,7 +603,8 @@ def simplify(cls, texts, late=None, extras=None):
     shown = {}   # spell -> the texts shown for it
     done = set()   # spells shown with no condition: a later line of theirs adds nothing
     pend = []   # (spell, seconds, filler or None) for `late`
-    for sp, txt, sw, floor in parsed:
+    closed_at = None   # the index of the line that closes the list (an always-ready filler cast until the last seconds)
+    for pi, (sp, txt, sw, floor) in enumerate(parsed):
         if sw and all(s in plain for s in sp):
             continue
         if txt.startswith("LATE:"):
@@ -627,8 +629,10 @@ def simplify(cls, texts, late=None, extras=None):
             prev = shown[sp[0]]
             if ("keep it" in txt or "stack it" in txt) and any("keep it" in p or "stack it" in p for p in prev):
                 continue   # the spell is already kept up
-            if " when " not in txt and not all(", then straight away " in p for p in prev):
+            if " when " not in txt and not floor and not all(", then straight away " in p for p in prev):
                 continue   # a fallback with no condition of its own (Ret's rank-1 Consecration, a second Judgement): fine tuning
+                # (never the line that closes the list: 2026-11-24, Smite's rank-4 filler until the last 10 seconds had been skipped
+                # here, so the last-seconds rank-7 line read as the filler)
             if " when " in txt and any(txt.split(" when ", 1)[1] in p for p in prev):
                 continue
             k, n = _cp_key(txt)
@@ -640,6 +644,8 @@ def simplify(cls, texts, late=None, extras=None):
         if len(sp) == 1 and txt in (f"**{sp[0]}**", f"**{sp[0]}** {REACTIVE.get(sp[0], '')}".strip()):
             done.add(sp[0])
         closed = floor
+        if floor and closed_at is None:
+            closed_at = pi
     # dots kept on the target, one line (2026-11-20: with the official simulator's groups expanded, Destruction listed Bane of Agony,
     # Immolate and Corruption on three lines and its filler fell past the limit): consecutive plain "keep it on the target" lines merge
     merged = []
@@ -654,7 +660,7 @@ def simplify(cls, texts, late=None, extras=None):
     out = merged
     # the filler always ends the list: the last line of an always-ready damage spell with no condition (never a mana tool: a
     # warlock's closing Life Tap is the out-of-mana fallback), in place of the eighth line when the list is longer
-    fill_ln = next((txt for sp, txt, sw, fl in reversed(parsed)
+    fill_ln = next((txt for sp, txt, sw, fl in reversed(parsed if closed_at is None else parsed[:closed_at + 1])
                     if len(sp) == 1 and sp[0] not in MANA_TOOLS and cooldowns(cls).get(sp[0]) is False
                     and re.fullmatch(r"\*\*" + re.escape(sp[0]) + r"\*\*(?: \(rank \d+\))?", txt)), None)
     if fill_ln and fill_ln not in out and not any(fill_ln[2:].split("**")[0] in done for _ in [0]):
@@ -758,8 +764,10 @@ def advanced(cls, casts, shown, window=None):
             when = f"in the last {_n(window)} seconds of the fight" if window else "at the start of the fight"
             if cds.get(sp, 0) >= 600:   # Recklessness (30 min), Preparation (10 min): once a fight
                 out.append(f"**{sp}**: once a fight, {when}")
-            elif window:
+            elif window and (round(n) - 1) * cds.get(sp, 0) <= window:
                 out.append(f"**{sp}**: a cooldown, use it {when} ({times})")
+            elif window:   # (2026-12-01, the audit session's read, finding 8) uses that do not fit in the window: Berserker Rage 3 a
+                out.append(f"**{sp}**: a cooldown, use it whenever it is ready ({times})")   # fight on a 30-second cooldown, not "the last 45 s"
             else:
                 out.append(f"**{sp}**: a cooldown, use it at the start of the fight and again whenever it is ready ({times})")
         else:

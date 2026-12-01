@@ -47,14 +47,14 @@ The Beast Mastery build the machine-learning talent search found in a full raid 
 
 ## Rank among our builds and the community simulator's
 
-**3 of 4** for `bm-raid` by training-dummy DPS in the community simulator (wowsims/forever 57df2a7 (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**3 of 4** for `bm-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`mm-hawk-raid`](mm-hawk-raid.md) | ours: hand draft | 22/29/0 | 463 | +0.0% | 864 | -2.5% | 64 s |
-| 2 | *BM* | community simulator | - | 461 | -0.4% | 880 | -0.7% | 82 s |
-| 3 | **[`beast-mastery-ml-raid`](beast-mastery-ml-raid.md)** | ours: derived (ML search) | 31/20/0 | 450 | -2.7% | 886 | +0.0% | 82 s |
-| 4 | [`beast-marks-ml-raid`](beast-marks-ml-raid.md) | ours: derived (ML search) | 27/22/2 | 450 | -2.8% | 886 | -0.0% | 74 s |
+| 1 | [`mm-hawk-raid`](mm-hawk-raid.md) | ours: hand draft | 22/29/0 | 463 | +0.0% | 863 | -2.7% | 64 s |
+| 2 | *BM* | community simulator | - | 462 | -0.3% | 881 | -0.7% | 82 s |
+| 3 | **[`beast-mastery-ml-raid`](beast-mastery-ml-raid.md)** | ours: derived (ML search) | 31/20/0 | 451 | -2.6% | 887 | +0.0% | 82 s |
+| 4 | [`beast-marks-ml-raid`](beast-marks-ml-raid.md) | ours: derived (ML search) | 27/22/2 | 450 | -2.8% | 885 | -0.2% | 73 s |
 
 ## Rotation (community simulator, training dummy)
 

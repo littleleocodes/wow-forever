@@ -403,9 +403,10 @@ def sim_base(entry, repo):
 NOT_COMBAT = ("Teleport", "Revive", "Call of the", "Totemic Recall", "Totemic Projection", "Enchanted Flare", "Confounding Flash",
               "Contingency Plan", "Voice of Truth",
               # 2026-11-19 (the independent audit, D7 and blind spot 6): Dark Sacrifice is a racial the simulator does not know (the priest
-              # raid rotations carried a dead line of it); the shaman's own Windfury Totem gives the Enhancement shaman a benefit the game
-              # forbids ("disables any benefit you personally receive from Windfury Totem" with Windfury Weapon on the main hand: +11.6% in
-              # upstream's rotation), and a caster nothing
+              # raid rotations carried a dead line of it); Windfury Totem stays out of the pool for the raid settings' reason: the full
+              # raid already holds the totem, so the shaman's own cast adds nothing there, and a caster gains nothing from it. (Until
+              # 2026-11-30 this read that the game forbids the Enhancement shaman the totem's benefit with Windfury Weapon on the main
+              # hand; Blizzard's hotfix of 2026-11-10 removed that, and client 71139's tooltip no longer says it.)
               "Dark Sacrifice", "Windfury Totem")
 
 

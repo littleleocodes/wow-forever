@@ -1,0 +1,448 @@
+{
+ "class": "rogue",
+ "entry": "combat-swords-raid",
+ "date": "2026-12-01",
+ "setting": "each build in its spec's prebis list's main set",
+ "target": "Beast",
+ "duration_variation": 15,
+ "sim": {
+  "repo": "~/.wow-forever-tools/wowsims-forever",
+  "commit": "03b1a2c1e",
+  "racials": "off",
+  "pet_normalize": true,
+  "patch_hash": "f0e226a0f3a7a656",
+  "simulator": "wowsims/forever",
+  "client": "1.60.1.71037",
+  "iterations": 10000,
+  "seeds": [
+   1,
+   2
+  ]
+ },
+ "results": [
+  {
+   "label": "combat-venom-preset-raid",
+   "ours": true,
+   "spec": "Combat",
+   "dps": {
+    "page": 864.17,
+    "seed1": 864.0038583348665,
+    "seed2": 864.3280973247502
+   },
+   "raid_spell_casts": {
+    "11300": 10.5732,
+    "13877": 2.0,
+    "11354": 58.5596,
+    "11294": 62.1199,
+    "6774": 8.9193,
+    "1329549": 22.5913,
+    "11337": 59.0357,
+    "11290": 1.0,
+    "1857": 1.0,
+    "14177": 1.0008
+   },
+   "raid_casts": {
+    "item 250943": 2.0,
+    "Thistle Tea": 1.0,
+    "Eviscerate": 10.5732,
+    "Auto Attack": 226.76909999999998,
+    "Blade Flurry": 2.0,
+    "spell 11354": 58.5596,
+    "Sinister Strike": 62.1199,
+    "Slice and Dice": 8.9193,
+    "Shank": 22.5913,
+    "spell 11337": 59.0357,
+    "Garrote": 1.0,
+    "Vanish": 1.0,
+    "Cold Blood": 1.0008
+   },
+   "raid_shares": {
+    "Auto Attack": 0.3508,
+    "Sinister Strike": 0.2359,
+    "Eviscerate": 0.1165,
+    "Windfury Totem": 0.0934,
+    "spell 11337": 0.0652,
+    "spell 11354": 0.064,
+    "spell 27655": 0.024,
+    "spell 23687": 0.0221,
+    "Shank": 0.0169,
+    "Garrote": 0.0073,
+    "Dragonbreath Chili": 0.0041
+   },
+   "raid_fp": "632b18c49492553b",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-prebis.gear.json",
+    "sha": "b4f5f123ccbdced5",
+    "content_sha": "be89e59cd67ea69d",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "combat-swords-raid",
+   "ours": true,
+   "spec": "Combat",
+   "dps": {
+    "page": 769.55,
+    "seed1": 769.4197739785508,
+    "seed2": 769.6765992284886
+   },
+   "raid_spell_casts": {
+    "11294": 54.1388,
+    "1857": 1.0,
+    "1329549": 18.2094,
+    "14177": 1.0002,
+    "13877": 2.0,
+    "11300": 8.4136,
+    "6774": 8.6026,
+    "11337": 32.0062,
+    "11354": 40.049,
+    "11290": 1.0
+   },
+   "raid_casts": {
+    "Sinister Strike": 54.1388,
+    "Vanish": 1.0,
+    "Shank": 18.2094,
+    "Cold Blood": 1.0002,
+    "Blade Flurry": 2.0,
+    "Eviscerate": 8.4136,
+    "Slice and Dice": 8.6026,
+    "Auto Attack": 233.019,
+    "item 250943": 2.0,
+    "spell 11337": 32.0062,
+    "spell 11354": 40.049,
+    "Thistle Tea": 1.0,
+    "Garrote": 1.0
+   },
+   "raid_shares": {
+    "Auto Attack": 0.4163,
+    "Sinister Strike": 0.2305,
+    "Eviscerate": 0.105,
+    "Windfury Totem": 0.0997,
+    "spell 11354": 0.0431,
+    "spell 11337": 0.0271,
+    "spell 27655": 0.0261,
+    "spell 23687": 0.0239,
+    "Shank": 0.0157,
+    "Garrote": 0.0082,
+    "Dragonbreath Chili": 0.0045
+   },
+   "raid_fp": "273ade7d0e0ba2f5",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-prebis.gear.json",
+    "sha": "b4f5f123ccbdced5",
+    "content_sha": "be89e59cd67ea69d",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "opt-combat-swords-raid-raid-dps",
+   "ours": true,
+   "spec": "Combat",
+   "dps": {
+    "page": 779.89,
+    "seed1": 779.9744438306373,
+    "seed2": 779.8037801123205
+   },
+   "raid_spell_casts": {
+    "6774": 8.606300000000001,
+    "11337": 47.9276,
+    "13877": 2.0,
+    "11294": 54.163,
+    "11354": 53.4237,
+    "11300": 8.4085,
+    "1857": 1.0,
+    "1329549": 18.2106,
+    "11290": 1.0
+   },
+   "raid_casts": {
+    "Slice and Dice": 8.606300000000001,
+    "Thistle Tea": 1.0,
+    "spell 11337": 47.9276,
+    "Blade Flurry": 2.0,
+    "Sinister Strike": 54.163,
+    "spell 11354": 53.4237,
+    "Eviscerate": 8.4085,
+    "Auto Attack": 232.9982,
+    "Vanish": 1.0,
+    "Shank": 18.2106,
+    "item 250943": 2.0,
+    "Garrote": 1.0
+   },
+   "raid_shares": {
+    "Auto Attack": 0.4106,
+    "Sinister Strike": 0.2275,
+    "Windfury Totem": 0.0982,
+    "Eviscerate": 0.0978,
+    "spell 11354": 0.0487,
+    "spell 11337": 0.0399,
+    "spell 27655": 0.0256,
+    "spell 23687": 0.0237,
+    "Shank": 0.0155,
+    "Garrote": 0.0081,
+    "Dragonbreath Chili": 0.0044
+   },
+   "raid_fp": "e5f02f9afda312f1",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-prebis.gear.json",
+    "sha": "b4f5f123ccbdced5",
+    "content_sha": "be89e59cd67ea69d",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: Combat SS",
+   "ours": false,
+   "spec": "Combat",
+   "dps": {
+    "page": 854.62,
+    "seed1": 854.7226124906073,
+    "seed2": 854.5173600243795
+   },
+   "raid_spell_casts": {
+    "6774": 8.9693,
+    "13750": 1.0,
+    "11300": 11.3136,
+    "13877": 2.0,
+    "11290": 1.0,
+    "11354": 41.3099,
+    "11337": 35.4157,
+    "1857": 1.0,
+    "14177": 1.0002,
+    "11294": 65.6658,
+    "1329549": 22.5572
+   },
+   "raid_casts": {
+    "Slice and Dice": 8.9693,
+    "Adrenaline Rush": 1.0,
+    "Eviscerate": 11.3136,
+    "Blade Flurry": 2.0,
+    "Garrote": 1.0,
+    "spell 11354": 41.3099,
+    "Auto Attack": 233.76370000000003,
+    "spell 11337": 35.4157,
+    "Thistle Tea": 1.0,
+    "Vanish": 1.0,
+    "Cold Blood": 1.0002,
+    "item 250943": 2.0,
+    "Sinister Strike": 65.6658,
+    "Shank": 22.5572
+   },
+   "raid_shares": {
+    "Auto Attack": 0.3775,
+    "Sinister Strike": 0.2524,
+    "Eviscerate": 0.1261,
+    "Windfury Totem": 0.0998,
+    "spell 11354": 0.0395,
+    "spell 11337": 0.027,
+    "spell 27655": 0.0254,
+    "spell 23687": 0.0232,
+    "Shank": 0.0176,
+    "Garrote": 0.0074,
+    "Dragonbreath Chili": 0.0042
+   },
+   "raid_fp": "de6ebcb7fef2944a",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-prebis.gear.json",
+    "sha": "b4f5f123ccbdced5",
+    "content_sha": "be89e59cd67ea69d",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: Combat BS",
+   "ours": false,
+   "spec": "Combat",
+   "dps": {
+    "page": 835.78,
+    "seed1": 836.3003729960889,
+    "seed2": 835.2684087419003
+   },
+   "raid_spell_casts": {
+    "11294": 65.0872,
+    "6774": 8.9033,
+    "11300": 11.1633,
+    "11290": 1.0,
+    "11337": 34.6205,
+    "1857": 1.0,
+    "11354": 41.281,
+    "1329549": 22.5597,
+    "13750": 1.0,
+    "13877": 2.0
+   },
+   "raid_casts": {
+    "Sinister Strike": 65.0872,
+    "Auto Attack": 230.4453,
+    "Slice and Dice": 8.9033,
+    "Eviscerate": 11.1633,
+    "Garrote": 1.0,
+    "spell 11337": 34.6205,
+    "Vanish": 1.0,
+    "Thistle Tea": 1.0,
+    "item 250943": 2.0,
+    "spell 11354": 41.281,
+    "Shank": 22.5597,
+    "Adrenaline Rush": 1.0,
+    "Blade Flurry": 2.0
+   },
+   "raid_shares": {
+    "Auto Attack": 0.3751,
+    "Sinister Strike": 0.256,
+    "Eviscerate": 0.1215,
+    "Windfury Totem": 0.1,
+    "spell 11354": 0.0403,
+    "spell 11337": 0.027,
+    "spell 27655": 0.0255,
+    "spell 23687": 0.0236,
+    "Shank": 0.0177,
+    "Garrote": 0.0089,
+    "Dragonbreath Chili": 0.0042
+   },
+   "raid_fp": "ba1b919113bc6891",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-prebis.gear.json",
+    "sha": "b4f5f123ccbdced5",
+    "content_sha": "be89e59cd67ea69d",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: Combat Venom",
+   "ours": false,
+   "spec": "Combat",
+   "dps": {
+    "page": 864.17,
+    "seed1": 864.0038583348665,
+    "seed2": 864.3280973247502
+   },
+   "raid_spell_casts": {
+    "11337": 59.0357,
+    "6774": 8.9193,
+    "11294": 62.1199,
+    "11300": 10.5732,
+    "11354": 58.5596,
+    "13877": 2.0,
+    "1329549": 22.5913,
+    "11290": 1.0,
+    "1857": 1.0,
+    "14177": 1.0008
+   },
+   "raid_casts": {
+    "Thistle Tea": 1.0,
+    "spell 11337": 59.0357,
+    "Slice and Dice": 8.9193,
+    "Sinister Strike": 62.1199,
+    "Eviscerate": 10.5732,
+    "spell 11354": 58.5596,
+    "Blade Flurry": 2.0,
+    "Auto Attack": 226.76909999999998,
+    "item 250943": 2.0,
+    "Shank": 22.5913,
+    "Garrote": 1.0,
+    "Vanish": 1.0,
+    "Cold Blood": 1.0008
+   },
+   "raid_shares": {
+    "Auto Attack": 0.3508,
+    "Sinister Strike": 0.2359,
+    "Eviscerate": 0.1165,
+    "Windfury Totem": 0.0934,
+    "spell 11337": 0.0652,
+    "spell 11354": 0.064,
+    "spell 27655": 0.024,
+    "spell 23687": 0.0221,
+    "Shank": 0.0169,
+    "Garrote": 0.0073,
+    "Dragonbreath Chili": 0.0041
+   },
+   "raid_fp": "1c16b6981e2690b9",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-prebis.gear.json",
+    "sha": "b4f5f123ccbdced5",
+    "content_sha": "be89e59cd67ea69d",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: Hemo Seal Fate",
+   "ours": false,
+   "spec": "Hybrid Assassination/Subtlety",
+   "dps": {
+    "page": 873.21,
+    "seed1": 873.1802392601521,
+    "seed2": 873.2463686530605
+   },
+   "raid_spell_casts": {
+    "11354": 39.4106,
+    "6774": 8.4522,
+    "11275": 9.1062,
+    "1857": 1.0,
+    "11337": 67.0253,
+    "11300": 9.862499999999999,
+    "14278": 7.3489,
+    "1329549": 18.0455,
+    "14183": 2.0,
+    "13049": 3.6016,
+    "16511": 59.631,
+    "14177": 1.0125,
+    "11290": 6.7981,
+    "9591": 9.7713
+   },
+   "raid_casts": {
+    "Thistle Tea": 0.9776,
+    "spell 11354": 39.4106,
+    "Slice and Dice": 8.4522,
+    "Rupture": 9.1062,
+    "Vanish": 1.0,
+    "spell 11337": 67.0253,
+    "Eviscerate": 9.862499999999999,
+    "Ghostly Strike": 7.3489,
+    "Auto Attack": 173.0762,
+    "Shank": 18.0455,
+    "item 250943": 2.0,
+    "Premeditation": 2.0,
+    "spell 13049": 3.6016,
+    "Hemorrhage": 59.631,
+    "Cold Blood": 1.0125,
+    "Garrote": 6.7981,
+    "Pet: spell 9591": 9.7713,
+    "Pet: Auto Attack": 7.2439
+   },
+   "raid_shares": {
+    "Auto Attack": 0.2644,
+    "Hemorrhage": 0.1642,
+    "Rupture": 0.1023,
+    "Windfury Totem": 0.096,
+    "Garrote": 0.0901,
+    "Eviscerate": 0.078,
+    "spell 11337": 0.0593,
+    "spell 11354": 0.0455,
+    "Ghostly Strike": 0.0251,
+    "spell 27655": 0.021,
+    "spell 23687": 0.0204,
+    "Pet: spell 9591": 0.015,
+    "Shank": 0.0128,
+    "Dragonbreath Chili": 0.0033,
+    "Pet: Auto Attack": 0.0027
+   },
+   "raid_fp": "9eee152e2e9ec775",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-prebis.gear.json",
+    "sha": "a8415b130588d72b",
+    "content_sha": "93495d9c8fe19de5",
+    "tier": "prebis"
+   }
+  }
+ ],
+ "left_out": [
+  {
+   "label": "sim preset: Asn Muti",
+   "spec": "Assassination",
+   "why": "weapon-layout gate: the entry names swords; the set holds one-hander dagger and off hand weapon dagger (a preset of another weapon family)"
+  },
+  {
+   "label": "sim preset: Subtlety Hemo",
+   "spec": "Subtlety",
+   "why": "weapon-layout gate: the entry names swords; the set holds one-hander dagger and off hand weapon dagger (a preset of another weapon family)"
+  }
+ ]
+}

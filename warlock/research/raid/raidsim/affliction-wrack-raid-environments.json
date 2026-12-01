@@ -2,10 +2,10 @@
  "class": "warlock",
  "spec": "affliction-wrack-raid",
  "game": "forever",
- "date": "2026-11-23",
+ "date": "2026-11-24",
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "57df2a7a5",
+  "commit": "03b1a2c1e",
   "racials": "off",
   "pet_normalize": true,
   "patch_hash": "125d59c4f975f5df",
@@ -96,31 +96,31 @@
     "max60": 943.5068212166983
    },
    "raid_spell_casts": {
-    "18288": 1.0,
-    "18881": 5.308,
-    "11713": 7.6803333333333335,
+    "17926": 0.9496666666666667,
     "1311680": 1.1016666666666666,
     "1316697": 28.359,
-    "17926": 0.9496666666666667,
+    "11661": 8.276,
     "11689": 0.057,
-    "11672": 10.067666666666666,
-    "11661": 8.276
+    "11713": 7.6803333333333335,
+    "18288": 1.0,
+    "18881": 5.308,
+    "11672": 10.067666666666666
    },
    "raid_casts": {
-    "Demonic Rune": 1.9956666666666667,
-    "OtherActionManaGain": 30.825666666666667,
     "item 272438": 1.0,
+    "Death Coil": 0.9496666666666667,
+    "Curse of the Elements": 1.1016666666666666,
+    "Major Mana Potion": 1.1156666666666666,
+    "Wrack": 28.359,
+    "Shadow Bolt": 8.276,
+    "Life Tap": 0.057,
+    "Demonic Rune": 1.9956666666666667,
+    "Bane of Agony": 7.6803333333333335,
     "Amplify Curse": 1.0,
     "Siphon Life": 5.308,
-    "Bane of Agony": 7.6803333333333335,
-    "Curse of the Elements": 1.1016666666666666,
-    "Wrack": 28.359,
-    "Death Coil": 0.9496666666666667,
-    "Life Tap": 0.057,
+    "OtherActionManaGain": 30.825666666666667,
     "Talisman of Ephemeral Power": 2.0,
-    "Major Mana Potion": 1.1156666666666666,
-    "Corruption": 10.067666666666666,
-    "Shadow Bolt": 8.276
+    "Corruption": 10.067666666666666
    },
    "raid_shares": {
     "Wrack": 0.369,
@@ -131,7 +131,7 @@
     "Demonic Rune": 0.0099,
     "Death Coil": 0.0049
    },
-   "raid_fp": "d12adcc6dbc146d4"
+   "raid_fp": "611c7a9e36de619c"
   },
   {
    "label": "sim preset: Aff (Wrack)",
@@ -154,31 +154,31 @@
     "max60": 943.5068212166983
    },
    "raid_spell_casts": {
-    "11672": 10.067666666666666,
     "18881": 5.308,
-    "11661": 8.276,
     "11689": 0.057,
-    "18288": 1.0,
+    "11672": 10.067666666666666,
+    "11661": 8.276,
     "11713": 7.6803333333333335,
+    "17926": 0.9496666666666667,
+    "18288": 1.0,
     "1316697": 28.359,
-    "1311680": 1.1016666666666666,
-    "17926": 0.9496666666666667
+    "1311680": 1.1016666666666666
    },
    "raid_casts": {
-    "OtherActionManaGain": 30.825666666666667,
-    "item 272438": 1.0,
+    "Siphon Life": 5.308,
+    "Life Tap": 0.057,
     "Talisman of Ephemeral Power": 2.0,
     "Corruption": 10.067666666666666,
-    "Siphon Life": 5.308,
     "Shadow Bolt": 8.276,
-    "Life Tap": 0.057,
-    "Amplify Curse": 1.0,
     "Bane of Agony": 7.6803333333333335,
-    "Wrack": 28.359,
-    "Major Mana Potion": 1.1156666666666666,
+    "Death Coil": 0.9496666666666667,
+    "OtherActionManaGain": 30.825666666666667,
+    "Amplify Curse": 1.0,
     "Demonic Rune": 1.9956666666666667,
-    "Curse of the Elements": 1.1016666666666666,
-    "Death Coil": 0.9496666666666667
+    "Major Mana Potion": 1.1156666666666666,
+    "item 272438": 1.0,
+    "Wrack": 28.359,
+    "Curse of the Elements": 1.1016666666666666
    },
    "raid_shares": {
     "Wrack": 0.369,
@@ -189,7 +189,7 @@
     "Demonic Rune": 0.0099,
     "Death Coil": 0.0049
    },
-   "raid_fp": "c64c47013b9fce0c"
+   "raid_fp": "462098162b519caa"
   }
  ]
 }

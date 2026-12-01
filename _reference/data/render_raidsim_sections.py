@@ -28,7 +28,8 @@ def load(cls, game="forever"):
         return []
     out = []
     for p in sorted(d.glob("*.json")):
-        if p.name.endswith("-calibration.json") or p.name.endswith("-environments.json"):
+        # (2026-12-01) <entry>-page.json, the page setting's record, is no race report: its "dps" is {page, seed1, seed2}
+        if p.name.endswith(("-calibration.json", "-environments.json", "-page.json")):
             continue
         r = json.load(open(p, encoding="utf-8"))
         if "results" in r:
