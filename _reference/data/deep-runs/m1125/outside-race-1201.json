@@ -1,0 +1,4402 @@
+{
+ "druid|Balance|prebis": {
+  "at": "2026-12-01T15:44:17",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
+  "variants": 5,
+  "screen": {
+   "22403@1": {
+    "gap": -0.00092,
+    "name": "Nacreous Shell Necklace",
+    "from": [
+     "mythicsim balance-druid",
+     "zockify druid/balance list 1 (either)",
+     "zockify druid/balance list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00076,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.0007,
+      -0.00076
+     ]
+    }
+   },
+   "12543@10": {
+    "gap": -0.00114,
+    "name": "Songstone of Ironforge",
+    "from": [
+     "mythicsim balance-druid"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.001,
+     "source": "forced one-slot pass 2026-12-01",
+     "date": "2026-12-01"
+    }
+   },
+   "12543@11": {
+    "gap": -0.00215,
+    "name": "Songstone of Ironforge",
+    "from": [
+     "mythicsim balance-druid"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.001,
+     "source": "forced one-slot pass 2026-12-01",
+     "date": "2026-12-01"
+    }
+   },
+   "22268@12": {
+    "gap": -0.00839,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim balance-druid",
+     "zockify druid/balance list 1 (either)",
+     "zockify druid/balance list 2 (either)"
+    ],
+    "why": "never raced"
+   },
+   "22268@13": {
+    "gap": -0.00956,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim balance-druid",
+     "zockify druid/balance list 1 (either)",
+     "zockify druid/balance list 2 (either)"
+    ],
+    "why": "never raced"
+   }
+  },
+  "shown_screen": 829.51,
+  "races": [
+   {
+    "swap": "22403@1",
+    "name": "Nacreous Shell Necklace",
+    "from": [
+     "mythicsim balance-druid",
+     "zockify druid/balance list 1 (either)",
+     "zockify druid/balance list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00076,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.0007,
+      -0.00076
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 828.46,
+      "22403@1": 828.32
+     },
+     "2": {
+      "shown": 828.38,
+      "22403@1": 828.63
+     }
+    },
+    "gain": [
+     -0.00018,
+     0.0003
+    ],
+    "lead": false
+   },
+   {
+    "swap": "12543@10",
+    "name": "Songstone of Ironforge",
+    "from": [
+     "mythicsim balance-druid"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.001,
+     "source": "forced one-slot pass 2026-12-01",
+     "date": "2026-12-01"
+    },
+    "dps": {
+     "1": {
+      "shown": 828.46,
+      "12543@10": 827.82
+     },
+     "2": {
+      "shown": 828.38,
+      "12543@10": 827.36
+     }
+    },
+    "gain": [
+     -0.00077,
+     -0.00123
+    ],
+    "lead": false
+   },
+   {
+    "swap": "12543@11",
+    "name": "Songstone of Ironforge",
+    "from": [
+     "mythicsim balance-druid"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.001,
+     "source": "forced one-slot pass 2026-12-01",
+     "date": "2026-12-01"
+    },
+    "dps": {
+     "1": {
+      "shown": 828.46,
+      "12543@11": 826.88
+     },
+     "2": {
+      "shown": 828.38,
+      "12543@11": 826.81
+     }
+    },
+    "gain": [
+     -0.00191,
+     -0.0019
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "druid|Feral Combat|prebis": {
+  "at": "2026-12-01T15:45:13",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-prebis.gear.json",
+  "variants": 3,
+  "screen": {
+   "271955@2": {
+    "gap": -0.00076,
+    "name": "Theramore Pauldrons",
+    "from": [
+     "mythicsim feral-druid"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00072,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00072,
+      -0.00059
+     ]
+    }
+   },
+   "22321@12": {
+    "gap": -0.00521,
+    "name": "Heart of Wyrmthalak",
+    "from": [
+     "mythicsim feral-druid"
+    ],
+    "why": "never raced"
+   },
+   "22321@13": {
+    "gap": -0.00012,
+    "name": "Heart of Wyrmthalak",
+    "from": [
+     "mythicsim feral-druid"
+    ],
+    "why": "never raced"
+   }
+  },
+  "shown_screen": 1039.15,
+  "races": [
+   {
+    "swap": "22321@13",
+    "name": "Heart of Wyrmthalak",
+    "from": [
+     "mythicsim feral-druid"
+    ],
+    "why": "never raced",
+    "dps": {
+     "1": {
+      "shown": 1038.52,
+      "22321@13": 1038.32
+     },
+     "2": {
+      "shown": 1039.3,
+      "22321@13": 1038.07
+     }
+    },
+    "gain": [
+     -0.00019,
+     -0.00119
+    ],
+    "lead": false
+   },
+   {
+    "swap": "271955@2",
+    "name": "Theramore Pauldrons",
+    "from": [
+     "mythicsim feral-druid"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00072,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00072,
+      -0.00059
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 1038.52,
+      "271955@2": 1038.31
+     },
+     "2": {
+      "shown": 1039.3,
+      "271955@2": 1038.44
+     }
+    },
+    "gain": [
+     -0.0002,
+     -0.00083
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "druid|Feral Combat|prebis-alliance": {
+  "at": "2026-12-01T15:45:42",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-prebis-alliance.gear.json",
+  "variants": 1,
+  "screen": {
+   "271955@2": {
+    "gap": -0.00076,
+    "name": "Theramore Pauldrons",
+    "from": [
+     "zockify druid/feral list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00072,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00072,
+      -0.00059
+     ]
+    }
+   }
+  },
+  "shown_screen": 1039.15,
+  "races": [
+   {
+    "swap": "271955@2",
+    "name": "Theramore Pauldrons",
+    "from": [
+     "zockify druid/feral list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00072,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00072,
+      -0.00059
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 1038.52,
+      "271955@2": 1038.31
+     },
+     "2": {
+      "shown": 1039.3,
+      "271955@2": 1038.44
+     }
+    },
+    "gain": [
+     -0.0002,
+     -0.00083
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "druid|Feral Combat|prebis-horde": {
+  "at": "2026-12-01T15:46:11",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-prebis-horde.gear.json",
+  "variants": 1,
+  "screen": {
+   "272105@2": {
+    "gap": -0.00076,
+    "name": "Darkspear Pauldrons",
+    "from": [
+     "zockify druid/feral list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00018,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    }
+   }
+  },
+  "shown_screen": 1039.15,
+  "races": [
+   {
+    "swap": "272105@2",
+    "name": "Darkspear Pauldrons",
+    "from": [
+     "zockify druid/feral list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00018,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    },
+    "dps": {
+     "1": {
+      "shown": 1038.52,
+      "272105@2": 1038.31
+     },
+     "2": {
+      "shown": 1039.3,
+      "272105@2": 1038.44
+     }
+    },
+    "gain": [
+     -0.0002,
+     -0.00083
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "hunter|Beast Mastery|prebis": {
+  "at": "2026-12-01T15:46:41",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-prebis.gear.json",
+  "variants": 1,
+  "screen": {
+   "271956@2": {
+    "gap": 0.0,
+    "name": "Theramore Epaulets",
+    "from": [
+     "mythicsim hunter-turret"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.0,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "shown_screen": 975.35,
+  "races": [
+   {
+    "swap": "271956@2",
+    "name": "Theramore Epaulets",
+    "from": [
+     "mythicsim hunter-turret"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.0,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.0,
+      0.0
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 974.67,
+      "271956@2": 974.67
+     },
+     "2": {
+      "shown": 974.24,
+      "271956@2": 974.24
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "hunter|Beast Mastery|prebis-horde": {
+  "at": "2026-12-01T15:47:11",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-prebis-horde.gear.json",
+  "variants": 1,
+  "screen": {
+   "272106@2": {
+    "gap": 0.0,
+    "name": "Darkspear Epaulets",
+    "from": [
+     "zockify hunter/beast-mastery list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.0,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "shown_screen": 975.35,
+  "races": [
+   {
+    "swap": "272106@2",
+    "name": "Darkspear Epaulets",
+    "from": [
+     "zockify hunter/beast-mastery list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.0,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.0,
+      0.0
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 974.67,
+      "272106@2": 974.67
+     },
+     "2": {
+      "shown": 974.24,
+      "272106@2": 974.24
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "hunter|Hybrid Beast Mastery/Marksmanship|prebis": {
+  "at": "2026-12-01T15:48:06",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-prebis.gear.json",
+  "variants": 3,
+  "screen": {
+   "15411@1": {
+    "gap": -0.00187,
+    "name": "Mark of Fordring",
+    "from": [
+     "mythicsim hunter-turret"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00158,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    }
+   },
+   "271956@2": {
+    "gap": 0.0,
+    "name": "Theramore Epaulets",
+    "from": [
+     "mythicsim hunter-turret"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    }
+   },
+   "272414@3": {
+    "gap": -0.00859,
+    "name": "Howler's Furs",
+    "from": [
+     "mythicsim hunter-turret"
+    ],
+    "why": "never raced"
+   }
+  },
+  "shown_screen": 974.5,
+  "races": [
+   {
+    "swap": "271956@2",
+    "name": "Theramore Epaulets",
+    "from": [
+     "mythicsim hunter-turret"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    },
+    "dps": {
+     "1": {
+      "shown": 974.44,
+      "271956@2": 974.44
+     },
+     "2": {
+      "shown": 975.16,
+      "271956@2": 975.16
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "15411@1",
+    "name": "Mark of Fordring",
+    "from": [
+     "mythicsim hunter-turret"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00158,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    },
+    "dps": {
+     "1": {
+      "shown": 974.44,
+      "15411@1": 972.63
+     },
+     "2": {
+      "shown": 975.16,
+      "15411@1": 972.93
+     }
+    },
+    "gain": [
+     -0.00186,
+     -0.00229
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "hunter|Hybrid Beast Mastery/Survival|prebis": {
+  "at": "2026-12-01T15:49:55",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-prebis.gear.json",
+  "variants": 4,
+  "screen": {
+   "271956@2": {
+    "gap": 0.0,
+    "name": "Theramore Epaulets",
+    "from": [
+     "mythicsim survival-hunter-melee"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-30"
+    }
+   },
+   "19587@5": {
+    "gap": -0.00034,
+    "name": "Forest Stalker's Bracers",
+    "from": [
+     "mythicsim survival-hunter-melee"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00034,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-30"
+    }
+   },
+   "14551@6": {
+    "gap": -0.00671,
+    "name": "Edgemaster's Handguards",
+    "from": [
+     "mythicsim survival-hunter-melee"
+    ],
+    "why": "never raced",
+    "held": "no source record"
+   },
+   "22748@8": {
+    "gap": 0.0,
+    "name": "Sentinel's Chain Leggings",
+    "from": [
+     "mythicsim survival-hunter-melee"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-30"
+    }
+   }
+  },
+  "shown_screen": 999.28,
+  "races": [
+   {
+    "swap": "271956@2",
+    "name": "Theramore Epaulets",
+    "from": [
+     "mythicsim survival-hunter-melee"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-30"
+    },
+    "dps": {
+     "1": {
+      "shown": 998.42,
+      "271956@2": 998.42
+     },
+     "2": {
+      "shown": 998.77,
+      "271956@2": 998.77
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "22748@8",
+    "name": "Sentinel's Chain Leggings",
+    "from": [
+     "mythicsim survival-hunter-melee"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-30"
+    },
+    "dps": {
+     "1": {
+      "shown": 998.42,
+      "22748@8": 998.42
+     },
+     "2": {
+      "shown": 998.77,
+      "22748@8": 998.77
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "19587@5",
+    "name": "Forest Stalker's Bracers",
+    "from": [
+     "mythicsim survival-hunter-melee"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00034,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-30"
+    },
+    "dps": {
+     "1": {
+      "shown": 998.42,
+      "19587@5": 998.06
+     },
+     "2": {
+      "shown": 998.77,
+      "19587@5": 998.43
+     }
+    },
+    "gain": [
+     -0.00036,
+     -0.00033
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "hunter|Marksmanship|prebis": {
+  "at": "2026-12-01T15:50:40",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-prebis.gear.json",
+  "variants": 3,
+  "screen": {
+   "15411@1": {
+    "gap": -0.00029,
+    "name": "Mark of Fordring",
+    "from": [
+     "mythicsim marksmanship-hunter-turret"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00113,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00113,
+      -0.00101
+     ]
+    }
+   },
+   "271956@2": {
+    "gap": 0.0,
+    "name": "Theramore Epaulets",
+    "from": [
+     "mythicsim marksmanship-hunter-turret"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.0,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "22748@8": {
+    "gap": 0.0,
+    "name": "Sentinel's Chain Leggings",
+    "from": [
+     "mythicsim marksmanship-hunter-turret"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    }
+   }
+  },
+  "shown_screen": 1093.31,
+  "races": [
+   {
+    "swap": "271956@2",
+    "name": "Theramore Epaulets",
+    "from": [
+     "mythicsim marksmanship-hunter-turret"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.0,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.0,
+      0.0
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 1092.98,
+      "271956@2": 1092.98
+     },
+     "2": {
+      "shown": 1093.16,
+      "271956@2": 1093.16
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "22748@8",
+    "name": "Sentinel's Chain Leggings",
+    "from": [
+     "mythicsim marksmanship-hunter-turret"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    },
+    "dps": {
+     "1": {
+      "shown": 1092.98,
+      "22748@8": 1092.98
+     },
+     "2": {
+      "shown": 1093.16,
+      "22748@8": 1093.16
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "15411@1",
+    "name": "Mark of Fordring",
+    "from": [
+     "mythicsim marksmanship-hunter-turret"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00113,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00113,
+      -0.00101
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 1092.98,
+      "15411@1": 1092.41
+     },
+     "2": {
+      "shown": 1093.16,
+      "15411@1": 1092.34
+     }
+    },
+    "gain": [
+     -0.00052,
+     -0.00074
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "hunter|Survival|prebis": {
+  "at": "2026-12-01T15:51:54",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis.gear.json",
+  "variants": 3,
+  "screen": {
+   "271956@2": {
+    "gap": 0.0,
+    "name": "Theramore Epaulets",
+    "from": [
+     "mythicsim survival-hunter-melee"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    }
+   },
+   "272397@7": {
+    "gap": -0.01099,
+    "name": "Ranger's Belt",
+    "from": [
+     "mythicsim survival-hunter-melee"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00166,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00116,
+      -0.00166
+     ]
+    }
+   },
+   "22748@8": {
+    "gap": 0.0,
+    "name": "Sentinel's Chain Leggings",
+    "from": [
+     "mythicsim survival-hunter-melee"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    }
+   }
+  },
+  "shown_screen": 1003.21,
+  "races": [
+   {
+    "swap": "271956@2",
+    "name": "Theramore Epaulets",
+    "from": [
+     "mythicsim survival-hunter-melee"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    },
+    "dps": {
+     "1": {
+      "shown": 1003.23,
+      "271956@2": 1003.23
+     },
+     "2": {
+      "shown": 1002.49,
+      "271956@2": 1002.49
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "22748@8",
+    "name": "Sentinel's Chain Leggings",
+    "from": [
+     "mythicsim survival-hunter-melee"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    },
+    "dps": {
+     "1": {
+      "shown": 1003.23,
+      "22748@8": 1003.23
+     },
+     "2": {
+      "shown": 1002.49,
+      "22748@8": 1002.49
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "hunter|Survival|prebis-alliance": {
+  "at": "2026-12-01T15:51:58",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis-alliance.gear.json",
+  "variants": 2,
+  "screen": {
+   "272397@7": {
+    "gap": -0.01099,
+    "name": "Ranger's Belt",
+    "from": [
+     "zockify hunter/survival list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00166,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00116,
+      -0.00166
+     ]
+    }
+   },
+   "12784@14": {
+    "gap": -0.09418,
+    "name": "Arcanite Reaper",
+    "from": [
+     "zockify hunter/survival list 2 (Alliance)"
+    ],
+    "why": "never raced",
+    "held": "no source record"
+   }
+  },
+  "shown_screen": 1003.21,
+  "races": [],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "hunter|Survival|prebis-horde": {
+  "at": "2026-12-01T15:52:39",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis-horde.gear.json",
+  "variants": 3,
+  "screen": {
+   "272106@2": {
+    "gap": 0.0,
+    "name": "Darkspear Epaulets",
+    "from": [
+     "zockify hunter/survival list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.0,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "272397@7": {
+    "gap": -0.01099,
+    "name": "Ranger's Belt",
+    "from": [
+     "zockify hunter/survival list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00166,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00116,
+      -0.00166
+     ]
+    }
+   },
+   "12784@14": {
+    "gap": -0.09418,
+    "name": "Arcanite Reaper",
+    "from": [
+     "zockify hunter/survival list 1 (Horde)"
+    ],
+    "why": "never raced",
+    "held": "no source record"
+   }
+  },
+  "shown_screen": 1003.21,
+  "races": [
+   {
+    "swap": "272106@2",
+    "name": "Darkspear Epaulets",
+    "from": [
+     "zockify hunter/survival list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.0,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.0,
+      0.0
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 1003.23,
+      "272106@2": 1003.23
+     },
+     "2": {
+      "shown": 1002.49,
+      "272106@2": 1002.49
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "mage|Arcane|prebis": {
+  "at": "2026-12-01T15:52:50",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis.gear.json",
+  "variants": 7,
+  "screen": {
+   "22339@10": {
+    "gap": -0.00533,
+    "name": "Rune Band of Wizardry",
+    "from": [
+     "mythicsim arcane-mage",
+     "zockify mage/arcane list 1 (Horde)",
+     "zockify mage/arcane list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00167,
+     "source": "forced one-slot pass 2026-12-01",
+     "date": "2026-12-01"
+    }
+   },
+   "22339@11": {
+    "gap": -0.00043,
+    "name": "Rune Band of Wizardry",
+    "from": [
+     "mythicsim arcane-mage",
+     "zockify mage/arcane list 1 (Horde)",
+     "zockify mage/arcane list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00167,
+     "source": "forced one-slot pass 2026-12-01",
+     "date": "2026-12-01"
+    }
+   },
+   "22268@12": {
+    "gap": -0.00355,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim arcane-mage",
+     "zockify mage/arcane list 1 (Horde)",
+     "zockify mage/arcane list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00134,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00067,
+      -0.00134
+     ]
+    }
+   },
+   "22268@13": {
+    "gap": -0.0032,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim arcane-mage",
+     "zockify mage/arcane list 1 (Horde)",
+     "zockify mage/arcane list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00134,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00067,
+      -0.00134
+     ]
+    }
+   },
+   "11832@12": {
+    "gap": -0.01293,
+    "name": "Burst of Knowledge",
+    "from": [
+     "mythicsim arcane-mage"
+    ],
+    "why": "never raced"
+   },
+   "11832@13": {
+    "gap": -0.01138,
+    "name": "Burst of Knowledge",
+    "from": [
+     "mythicsim arcane-mage"
+    ],
+    "why": "never raced"
+   },
+   "20069@14": {
+    "gap": -0.00816,
+    "name": "Ironbark Staff",
+    "from": [
+     "mythicsim arcane-mage"
+    ],
+    "why": "never raced"
+   }
+  },
+  "shown_screen": 903.46,
+  "races": [
+   {
+    "swap": "22339@11",
+    "name": "Rune Band of Wizardry",
+    "from": [
+     "mythicsim arcane-mage",
+     "zockify mage/arcane list 1 (Horde)",
+     "zockify mage/arcane list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00167,
+     "source": "forced one-slot pass 2026-12-01",
+     "date": "2026-12-01"
+    },
+    "dps": {
+     "1": {
+      "shown": 903.7,
+      "22339@11": 903.12
+     },
+     "2": {
+      "shown": 904.29,
+      "22339@11": 903.46
+     }
+    },
+    "gain": [
+     -0.00064,
+     -0.00092
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "mage|Fire|prebis": {
+  "at": "2026-12-01T15:53:21",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json",
+  "variants": 6,
+  "screen": {
+   "22268@12": {
+    "gap": -0.00485,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim fire-mage",
+     "zockify mage/fire list 1 (Horde)",
+     "zockify mage/fire list 2 (either)"
+    ],
+    "why": "never raced"
+   },
+   "22268@13": {
+    "gap": -0.00472,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim fire-mage",
+     "zockify mage/fire list 1 (Horde)",
+     "zockify mage/fire list 2 (either)"
+    ],
+    "why": "never raced"
+   },
+   "13213@12": {
+    "gap": -0.00044,
+    "name": "Smolderweb's Eye",
+    "from": [
+     "mythicsim fire-mage"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00154,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    }
+   },
+   "13213@13": {
+    "gap": -0.003,
+    "name": "Smolderweb's Eye",
+    "from": [
+     "mythicsim fire-mage"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00154,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    }
+   },
+   "944@14": {
+    "gap": -0.0112,
+    "name": "Elemental Mage Staff",
+    "from": [
+     "mythicsim fire-mage",
+     "zockify mage/fire list 2 (either)"
+    ],
+    "why": "never raced"
+   },
+   "22408@16": {
+    "gap": -0.00165,
+    "name": "Ritssyn's Wand of Bad Mojo",
+    "from": [
+     "mythicsim fire-mage"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00126,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-27"
+    },
+    "held": "no source record"
+   }
+  },
+  "shown_screen": 944.7,
+  "races": [
+   {
+    "swap": "13213@12",
+    "name": "Smolderweb's Eye",
+    "from": [
+     "mythicsim fire-mage"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00154,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    },
+    "dps": {
+     "1": {
+      "shown": 944.2,
+      "13213@12": 944.47
+     },
+     "2": {
+      "shown": 945.36,
+      "13213@12": 943.73
+     }
+    },
+    "gain": [
+     0.00029,
+     -0.00172
+    ],
+    "lead": false
+   },
+   {
+    "swap": "22408@16",
+    "name": "Ritssyn's Wand of Bad Mojo",
+    "from": [
+     "mythicsim fire-mage"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00126,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-27"
+    },
+    "held": "no source record",
+    "dps": {
+     "1": {
+      "shown": 944.2,
+      "22408@16": 943.16
+     },
+     "2": {
+      "shown": 945.36,
+      "22408@16": 944.17
+     }
+    },
+    "gain": [
+     -0.0011,
+     -0.00126
+    ],
+    "lead": false
+   },
+   {
+    "swap": "13213@13",
+    "name": "Smolderweb's Eye",
+    "from": [
+     "mythicsim fire-mage"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00154,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    },
+    "dps": {
+     "1": {
+      "shown": 944.2,
+      "13213@13": 941.36
+     },
+     "2": {
+      "shown": 945.36,
+      "13213@13": 941.68
+     }
+    },
+    "gain": [
+     -0.00301,
+     -0.00389
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "mage|Frost|prebis": {
+  "at": "2026-12-01T15:53:28",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-prebis.gear.json",
+  "variants": 1,
+  "screen": {
+   "11662@7": {
+    "gap": -0.00173,
+    "name": "Ban'thok Sash",
+    "from": [
+     "mythicsim frost-mage"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00187,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00165,
+      -0.00187
+     ]
+    }
+   }
+  },
+  "shown_screen": 853.27,
+  "races": [
+   {
+    "swap": "11662@7",
+    "name": "Ban'thok Sash",
+    "from": [
+     "mythicsim frost-mage"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00187,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00165,
+      -0.00187
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 852.59,
+      "11662@7": 850.56
+     },
+     "2": {
+      "shown": 852.66,
+      "11662@7": 851.03
+     }
+    },
+    "gain": [
+     -0.00237,
+     -0.00191
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "mage|Hybrid Fire/Frost|prebis": {
+  "at": "2026-12-01T15:53:44",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-prebis.gear.json",
+  "variants": 8,
+  "screen": {
+   "14146@6": {
+    "gap": -0.00092,
+    "name": "Gloves of Spell Mastery",
+    "from": [
+     "mythicsim frostfire-mage",
+     "zockify mage/frostfire list 1 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00081,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-27"
+    }
+   },
+   "19325@10": {
+    "gap": -0.00092,
+    "name": "Don Julio's Band",
+    "from": [
+     "zockify mage/frostfire list 1 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00121,
+     "source": "forced one-slot pass 2026-12-01",
+     "date": "2026-12-01"
+    }
+   },
+   "19325@11": {
+    "gap": -0.00663,
+    "name": "Don Julio's Band",
+    "from": [
+     "zockify mage/frostfire list 1 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00121,
+     "source": "forced one-slot pass 2026-12-01",
+     "date": "2026-12-01"
+    }
+   },
+   "22268@12": {
+    "gap": -0.01161,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim frostfire-mage"
+    ],
+    "why": "never raced"
+   },
+   "22268@13": {
+    "gap": -0.01129,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim frostfire-mage"
+    ],
+    "why": "never raced"
+   },
+   "18371@12": {
+    "gap": -0.03838,
+    "name": "Mindtap Talisman",
+    "from": [
+     "mythicsim frostfire-mage"
+    ],
+    "why": "never raced"
+   },
+   "18371@13": {
+    "gap": -0.04051,
+    "name": "Mindtap Talisman",
+    "from": [
+     "mythicsim frostfire-mage"
+    ],
+    "why": "never raced"
+   },
+   "944@14": {
+    "gap": -0.01371,
+    "name": "Elemental Mage Staff",
+    "from": [
+     "mythicsim frostfire-mage",
+     "zockify mage/frostfire list 1 (either)",
+     "zockify mage/frostfire list 2 (either)"
+    ],
+    "why": "never raced"
+   }
+  },
+  "shown_screen": 871.9,
+  "races": [
+   {
+    "swap": "14146@6",
+    "name": "Gloves of Spell Mastery",
+    "from": [
+     "mythicsim frostfire-mage",
+     "zockify mage/frostfire list 1 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00081,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-27"
+    },
+    "dps": {
+     "1": {
+      "shown": 870.74,
+      "14146@6": 869.84
+     },
+     "2": {
+      "shown": 871.01,
+      "14146@6": 870.73
+     }
+    },
+    "gain": [
+     -0.00103,
+     -0.00032
+    ],
+    "lead": false
+   },
+   {
+    "swap": "19325@10",
+    "name": "Don Julio's Band",
+    "from": [
+     "zockify mage/frostfire list 1 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00121,
+     "source": "forced one-slot pass 2026-12-01",
+     "date": "2026-12-01"
+    },
+    "dps": {
+     "1": {
+      "shown": 870.74,
+      "19325@10": 869.29
+     },
+     "2": {
+      "shown": 871.01,
+      "19325@10": 870.35
+     }
+    },
+    "gain": [
+     -0.00167,
+     -0.00076
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "paladin|Hybrid Holy/Retribution|prebis": {
+  "at": "2026-12-01T15:54:10",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-prebis.gear.json",
+  "variants": 10,
+  "screen": {
+   "19050@2": {
+    "gap": -0.00958,
+    "name": "Mantle of the Timbermaw",
+    "from": [
+     "zockify paladin/shockadin list 1 (Horde)",
+     "zockify paladin/shockadin list 2 (Alliance)"
+    ],
+    "why": "never raced"
+   },
+   "12936@5": {
+    "gap": -0.01254,
+    "name": "Battleborn Armbraces",
+    "from": [
+     "mythicsim shockadin-paladin"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00401,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00401,
+      0.00468
+     ]
+    }
+   },
+   "12632@6": {
+    "gap": -0.01415,
+    "name": "Storm Gauntlets",
+    "from": [
+     "zockify paladin/shockadin list 1 (Horde)",
+     "zockify paladin/shockadin list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00287,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00287,
+      0.00364
+     ]
+    }
+   },
+   "18405@7": {
+    "gap": -0.01199,
+    "name": "Belt of the Archmage",
+    "from": [
+     "zockify paladin/shockadin list 1 (Horde)",
+     "zockify paladin/shockadin list 2 (Alliance)"
+    ],
+    "why": "never raced"
+   },
+   "252486@8": {
+    "gap": -0.00113,
+    "name": "Ironfeather Leggings",
+    "from": [
+     "mythicsim shockadin-paladin"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00178,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00177,
+      -0.00178
+     ]
+    }
+   },
+   "18322@9": {
+    "gap": -0.01267,
+    "name": "Waterspout Boots",
+    "from": [
+     "zockify paladin/shockadin list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00046,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    }
+   },
+   "22433@10": {
+    "gap": -0.00669,
+    "name": "Don Mauricio's Band of Domination",
+    "from": [
+     "zockify paladin/shockadin list 1 (Horde)",
+     "zockify paladin/shockadin list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00107,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00089,
+      -0.00107
+     ]
+    }
+   },
+   "22433@11": {
+    "gap": -0.00626,
+    "name": "Don Mauricio's Band of Domination",
+    "from": [
+     "zockify paladin/shockadin list 1 (Horde)",
+     "zockify paladin/shockadin list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00107,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00089,
+      -0.00107
+     ]
+    }
+   },
+   "22268@12": {
+    "gap": -0.00828,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim shockadin-paladin"
+    ],
+    "why": "never raced"
+   },
+   "22268@13": {
+    "gap": -0.0083,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim shockadin-paladin"
+    ],
+    "why": "never raced"
+   }
+  },
+  "shown_screen": 923.71,
+  "races": [
+   {
+    "swap": "252486@8",
+    "name": "Ironfeather Leggings",
+    "from": [
+     "mythicsim shockadin-paladin"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00178,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00177,
+      -0.00178
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 923.01,
+      "252486@8": 921.97
+     },
+     "2": {
+      "shown": 923.44,
+      "252486@8": 922.42
+     }
+    },
+    "gain": [
+     -0.00113,
+     -0.0011
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "paladin|Retribution|prebis": {
+  "at": "2026-12-01T15:54:12",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-prebis.gear.json",
+  "variants": 2,
+  "screen": {
+   "22268@12": {
+    "gap": -0.01692,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim retribution-paladin"
+    ],
+    "why": "never raced"
+   },
+   "22268@13": {
+    "gap": -0.01438,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim retribution-paladin"
+    ],
+    "why": "never raced"
+   }
+  },
+  "shown_screen": 949.11,
+  "races": [],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "priest|Hybrid Discipline/Holy|prebis": {
+  "at": "2026-12-01T15:54:34",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis.gear.json",
+  "variants": 5,
+  "screen": {
+   "12545@10": {
+    "gap": -0.00088,
+    "name": "Eye of Orgrimmar",
+    "from": [
+     "mythicsim smite-priest"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00053,
+     "source": "forced one-slot pass 2026-12-01",
+     "date": "2026-12-01"
+    }
+   },
+   "12545@11": {
+    "gap": 0.0,
+    "name": "Eye of Orgrimmar",
+    "from": [
+     "mythicsim smite-priest"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00053,
+     "source": "forced one-slot pass 2026-12-01",
+     "date": "2026-12-01"
+    }
+   },
+   "22268@12": {
+    "gap": -0.00814,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim smite-priest"
+    ],
+    "why": "never raced"
+   },
+   "22268@13": {
+    "gap": -0.00481,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim smite-priest"
+    ],
+    "why": "never raced"
+   },
+   "20220@14": {
+    "gap": 0.0,
+    "name": "Ironbark Staff",
+    "from": [
+     "mythicsim smite-priest"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    }
+   }
+  },
+  "shown_screen": 669.15,
+  "races": [
+   {
+    "swap": "12545@11",
+    "name": "Eye of Orgrimmar",
+    "from": [
+     "mythicsim smite-priest"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00053,
+     "source": "forced one-slot pass 2026-12-01",
+     "date": "2026-12-01"
+    },
+    "dps": {
+     "1": {
+      "shown": 668.09,
+      "12545@11": 668.09
+     },
+     "2": {
+      "shown": 668.43,
+      "12545@11": 668.43
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "20220@14",
+    "name": "Ironbark Staff",
+    "from": [
+     "mythicsim smite-priest"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    },
+    "dps": {
+     "1": {
+      "shown": 668.09,
+      "20220@14": 668.09
+     },
+     "2": {
+      "shown": 668.43,
+      "20220@14": 668.43
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "12545@10",
+    "name": "Eye of Orgrimmar",
+    "from": [
+     "mythicsim smite-priest"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00053,
+     "source": "forced one-slot pass 2026-12-01",
+     "date": "2026-12-01"
+    },
+    "dps": {
+     "1": {
+      "shown": 668.09,
+      "12545@10": 667.71
+     },
+     "2": {
+      "shown": 668.43,
+      "12545@10": 668.09
+     }
+    },
+    "gain": [
+     -0.00058,
+     -0.0005
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "priest|Shadow|prebis": {
+  "at": "2026-12-01T15:54:54",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-prebis.gear.json",
+  "variants": 5,
+  "screen": {
+   "22267@0": {
+    "gap": -0.00018,
+    "name": "Spellweaver's Turban",
+    "from": [
+     "mythicsim shadow-priest",
+     "zockify priest/shadow list 1 (either)",
+     "zockify priest/shadow list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00021,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00021,
+      0.00025
+     ]
+    }
+   },
+   "22403@1": {
+    "gap": -0.00011,
+    "name": "Nacreous Shell Necklace",
+    "from": [
+     "mythicsim shadow-priest",
+     "zockify priest/shadow list 1 (either)",
+     "zockify priest/shadow list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00041,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00041,
+      0.00066
+     ]
+    }
+   },
+   "19050@2": {
+    "gap": -0.00118,
+    "name": "Mantle of the Timbermaw",
+    "from": [
+     "mythicsim shadow-priest",
+     "zockify priest/shadow list 1 (either)",
+     "zockify priest/shadow list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00035,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00035,
+      2e-05
+     ]
+    }
+   },
+   "22268@12": {
+    "gap": -0.0083,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim shadow-priest"
+    ],
+    "why": "never raced"
+   },
+   "22268@13": {
+    "gap": -0.00919,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim shadow-priest"
+    ],
+    "why": "never raced"
+   }
+  },
+  "shown_screen": 832.98,
+  "races": [
+   {
+    "swap": "22403@1",
+    "name": "Nacreous Shell Necklace",
+    "from": [
+     "mythicsim shadow-priest",
+     "zockify priest/shadow list 1 (either)",
+     "zockify priest/shadow list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00041,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00041,
+      0.00066
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 832.59,
+      "22403@1": 832.84
+     },
+     "2": {
+      "shown": 832.92,
+      "22403@1": 833.54
+     }
+    },
+    "gain": [
+     0.0003,
+     0.00074
+    ],
+    "lead": false
+   },
+   {
+    "swap": "22267@0",
+    "name": "Spellweaver's Turban",
+    "from": [
+     "mythicsim shadow-priest",
+     "zockify priest/shadow list 1 (either)",
+     "zockify priest/shadow list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00021,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00021,
+      0.00025
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 832.59,
+      "22267@0": 832.69
+     },
+     "2": {
+      "shown": 832.92,
+      "22267@0": 833.24
+     }
+    },
+    "gain": [
+     0.00013,
+     0.00038
+    ],
+    "lead": false
+   },
+   {
+    "swap": "19050@2",
+    "name": "Mantle of the Timbermaw",
+    "from": [
+     "mythicsim shadow-priest",
+     "zockify priest/shadow list 1 (either)",
+     "zockify priest/shadow list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00035,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00035,
+      2e-05
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 832.59,
+      "19050@2": 832.17
+     },
+     "2": {
+      "shown": 832.92,
+      "19050@2": 832.79
+     }
+    },
+    "gain": [
+     -0.0005,
+     -0.00016
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "rogue|Assassination|prebis": {
+  "at": "2026-12-01T15:55:46",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-assassination-prebis.gear.json",
+  "variants": 2,
+  "screen": {
+   "2100@16": {
+    "gap": 0.00063,
+    "name": "Precisely Calibrated Boomstick",
+    "from": [
+     "mythicsim assassination-rogue",
+     "zockify rogue/assassination list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00142,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-27"
+    }
+   },
+   "12651@16": {
+    "gap": -0.00042,
+    "name": "Blackcrow",
+    "from": [
+     "zockify rogue/assassination list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00166,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-27"
+    }
+   }
+  },
+  "shown_screen": 884.98,
+  "races": [
+   {
+    "swap": "2100@16",
+    "name": "Precisely Calibrated Boomstick",
+    "from": [
+     "mythicsim assassination-rogue",
+     "zockify rogue/assassination list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00142,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-27"
+    },
+    "dps": {
+     "1": {
+      "shown": 885.59,
+      "2100@16": 885.75
+     },
+     "2": {
+      "shown": 885.44,
+      "2100@16": 886.11
+     }
+    },
+    "gain": [
+     0.00018,
+     0.00076
+    ],
+    "lead": false
+   },
+   {
+    "swap": "12651@16",
+    "name": "Blackcrow",
+    "from": [
+     "zockify rogue/assassination list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00166,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-27"
+    },
+    "dps": {
+     "1": {
+      "shown": 885.59,
+      "12651@16": 885.19
+     },
+     "2": {
+      "shown": 885.44,
+      "12651@16": 885.05
+     }
+    },
+    "gain": [
+     -0.00045,
+     -0.00043
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "rogue|Combat|prebis": {
+  "at": "2026-12-01T15:56:30",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-prebis.gear.json",
+  "variants": 4,
+  "screen": {
+   "13340@3": {
+    "gap": 0.00036,
+    "name": "Cape of the Black Baron",
+    "from": [
+     "zockify rogue/combat list 1 (Horde)",
+     "zockify rogue/combat list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00063,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-12-01",
+     "gaps": [
+      -0.00063,
+      -0.00025
+     ]
+    }
+   },
+   "11684@14": {
+    "gap": -0.00918,
+    "name": "Ironfoe",
+    "from": [
+     "mythicsim combat-rogue"
+    ],
+    "why": "never raced"
+   },
+   "22384@14": {
+    "gap": -0.00543,
+    "name": "Persuader",
+    "from": [
+     "zockify rogue/combat list 1 (Horde)",
+     "zockify rogue/combat list 2 (Alliance)"
+    ],
+    "why": "never raced"
+   },
+   "18323@16": {
+    "gap": 0.0005,
+    "name": "Satyr's Bow",
+    "from": [
+     "mythicsim combat-rogue"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00201,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-12-01",
+     "gaps": [
+      0.00201,
+      0.00243
+     ]
+    }
+   }
+  },
+  "shown_screen": 864.04,
+  "races": [
+   {
+    "swap": "18323@16",
+    "name": "Satyr's Bow",
+    "from": [
+     "mythicsim combat-rogue"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00201,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-12-01",
+     "gaps": [
+      0.00201,
+      0.00243
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 863.96,
+      "18323@16": 863.69
+     },
+     "2": {
+      "shown": 864.15,
+      "18323@16": 863.22
+     }
+    },
+    "gain": [
+     -0.00032,
+     -0.00107
+    ],
+    "lead": false
+   },
+   {
+    "swap": "13340@3",
+    "name": "Cape of the Black Baron",
+    "from": [
+     "zockify rogue/combat list 1 (Horde)",
+     "zockify rogue/combat list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00063,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-12-01",
+     "gaps": [
+      -0.00063,
+      -0.00025
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 863.96,
+      "13340@3": 864.64
+     },
+     "2": {
+      "shown": 864.15,
+      "13340@3": 864.16
+     }
+    },
+    "gain": [
+     0.00078,
+     1e-05
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "rogue|Subtlety|prebis": {
+  "at": "2026-12-01T15:56:58",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-subtlety-prebis.gear.json",
+  "variants": 1,
+  "screen": {
+   "13340@3": {
+    "gap": -0.00065,
+    "name": "Cape of the Black Baron",
+    "from": [
+     "mythicsim subtlety-rogue"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00017,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00017,
+      0.00058
+     ]
+    }
+   }
+  },
+  "shown_screen": 893.01,
+  "races": [
+   {
+    "swap": "13340@3",
+    "name": "Cape of the Black Baron",
+    "from": [
+     "mythicsim subtlety-rogue"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00017,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00017,
+      0.00058
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 892.35,
+      "13340@3": 892.42
+     },
+     "2": {
+      "shown": 892.01,
+      "13340@3": 892.52
+     }
+    },
+    "gain": [
+     7e-05,
+     0.00057
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "shaman|Elemental|prebis": {
+  "at": "2026-12-01T15:57:39",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis.gear.json",
+  "variants": 7,
+  "screen": {
+   "12545@10": {
+    "gap": -0.00081,
+    "name": "Eye of Orgrimmar",
+    "from": [
+     "mythicsim elemental-shaman"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00174,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    }
+   },
+   "12545@11": {
+    "gap": -0.00178,
+    "name": "Eye of Orgrimmar",
+    "from": [
+     "mythicsim elemental-shaman"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00174,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    }
+   },
+   "22268@12": {
+    "gap": -0.00952,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim elemental-shaman"
+    ],
+    "why": "never raced"
+   },
+   "22268@13": {
+    "gap": -0.00703,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim elemental-shaman"
+    ],
+    "why": "never raced"
+   },
+   "18471@12": {
+    "gap": -0.0029,
+    "name": "Royal Seal of Eldre'Thalas",
+    "from": [
+     "mythicsim elemental-shaman"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00096,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00096,
+      -0.00095
+     ]
+    }
+   },
+   "18471@13": {
+    "gap": -0.00093,
+    "name": "Royal Seal of Eldre'Thalas",
+    "from": [
+     "mythicsim elemental-shaman"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00096,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00096,
+      -0.00095
+     ]
+    }
+   },
+   "20220@14": {
+    "gap": 0.0,
+    "name": "Ironbark Staff",
+    "from": [
+     "mythicsim elemental-shaman"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    }
+   }
+  },
+  "shown_screen": 857.44,
+  "races": [
+   {
+    "swap": "20220@14",
+    "name": "Ironbark Staff",
+    "from": [
+     "mythicsim elemental-shaman"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    },
+    "dps": {
+     "1": {
+      "shown": 857.53,
+      "20220@14": 857.53
+     },
+     "2": {
+      "shown": 857.47,
+      "20220@14": 857.47
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "12545@10",
+    "name": "Eye of Orgrimmar",
+    "from": [
+     "mythicsim elemental-shaman"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00174,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    },
+    "dps": {
+     "1": {
+      "shown": 857.53,
+      "12545@10": 855.67
+     },
+     "2": {
+      "shown": 857.47,
+      "12545@10": 855.91
+     }
+    },
+    "gain": [
+     -0.00217,
+     -0.00182
+    ],
+    "lead": false
+   },
+   {
+    "swap": "18471@13",
+    "name": "Royal Seal of Eldre'Thalas",
+    "from": [
+     "mythicsim elemental-shaman"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00096,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00096,
+      -0.00095
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 857.53,
+      "18471@13": 856.75
+     },
+     "2": {
+      "shown": 857.47,
+      "18471@13": 856.66
+     }
+    },
+    "gain": [
+     -0.00091,
+     -0.00095
+    ],
+    "lead": false
+   },
+   {
+    "swap": "12545@11",
+    "name": "Eye of Orgrimmar",
+    "from": [
+     "mythicsim elemental-shaman"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00174,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-27"
+    },
+    "dps": {
+     "1": {
+      "shown": 857.53,
+      "12545@11": 855.21
+     },
+     "2": {
+      "shown": 857.47,
+      "12545@11": 855.94
+     }
+    },
+    "gain": [
+     -0.00271,
+     -0.00179
+    ],
+    "lead": false
+   },
+   {
+    "swap": "18471@12",
+    "name": "Royal Seal of Eldre'Thalas",
+    "from": [
+     "mythicsim elemental-shaman"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00096,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00096,
+      -0.00095
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 857.53,
+      "18471@12": 854.17
+     },
+     "2": {
+      "shown": 857.47,
+      "18471@12": 854.54
+     }
+    },
+    "gain": [
+     -0.00392,
+     -0.00342
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "shaman|Elemental|prebis-alliance": {
+  "at": "2026-12-01T15:57:40",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis-alliance.gear.json",
+  "variants": 3,
+  "screen": {
+   "18405@7": {
+    "gap": -0.01052,
+    "name": "Belt of the Archmage",
+    "from": [
+     "zockify shaman/elemental list 2 (Alliance)"
+    ],
+    "why": "never raced"
+   },
+   "22268@12": {
+    "gap": -0.00535,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "zockify shaman/elemental list 2 (Alliance)"
+    ],
+    "why": "never raced"
+   },
+   "22268@13": {
+    "gap": -0.00443,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "zockify shaman/elemental list 2 (Alliance)"
+    ],
+    "why": "never raced"
+   }
+  },
+  "shown_screen": 857.51,
+  "races": [],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "shaman|Elemental|prebis-horde": {
+  "at": "2026-12-01T15:57:41",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis-horde.gear.json",
+  "variants": 3,
+  "screen": {
+   "18405@7": {
+    "gap": -0.01052,
+    "name": "Belt of the Archmage",
+    "from": [
+     "zockify shaman/elemental list 1 (Horde)"
+    ],
+    "why": "never raced"
+   },
+   "22268@12": {
+    "gap": -0.00535,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "zockify shaman/elemental list 1 (Horde)"
+    ],
+    "why": "never raced"
+   },
+   "22268@13": {
+    "gap": -0.00443,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "zockify shaman/elemental list 1 (Horde)"
+    ],
+    "why": "never raced"
+   }
+  },
+  "shown_screen": 857.51,
+  "races": [],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "shaman|Enhancement|prebis": {
+  "at": "2026-12-01T15:58:11",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-enhancement-prebis.gear.json",
+  "variants": 2,
+  "screen": {
+   "252486@8": {
+    "gap": -0.00198,
+    "name": "Ironfeather Leggings",
+    "from": [
+     "mythicsim enhancement-shaman"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00198,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-30"
+    }
+   },
+   "272432@16": {
+    "gap": -4e-05,
+    "name": "Totem of the Maelstrom",
+    "from": [
+     "zockify shaman/enhancement list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00131,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-30",
+     "gaps": [
+      -0.00032,
+      -0.00131
+     ]
+    }
+   }
+  },
+  "shown_screen": 964.17,
+  "races": [
+   {
+    "swap": "272432@16",
+    "name": "Totem of the Maelstrom",
+    "from": [
+     "zockify shaman/enhancement list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00131,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-30",
+     "gaps": [
+      -0.00032,
+      -0.00131
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 964.78,
+      "272432@16": 963.72
+     },
+     "2": {
+      "shown": 964.6,
+      "272432@16": 963.3
+     }
+    },
+    "gain": [
+     -0.0011,
+     -0.00134
+    ],
+    "lead": false
+   },
+   {
+    "swap": "252486@8",
+    "name": "Ironfeather Leggings",
+    "from": [
+     "mythicsim enhancement-shaman"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00198,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-30"
+    },
+    "dps": {
+     "1": {
+      "shown": 964.78,
+      "252486@8": 963.08
+     },
+     "2": {
+      "shown": 964.6,
+      "252486@8": 963.36
+     }
+    },
+    "gain": [
+     -0.00177,
+     -0.00128
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "warlock|Affliction|prebis": {
+  "at": "2026-12-01T15:58:43",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis.gear.json",
+  "variants": 7,
+  "screen": {
+   "18691@1": {
+    "gap": 0.00078,
+    "name": "Dark Advisor's Pendant",
+    "from": [
+     "mythicsim affliction-warlock",
+     "zockify warlock/affliction list 1 (either)",
+     "zockify warlock/affliction list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00025,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00025,
+      -0.00024
+     ]
+    }
+   },
+   "14146@6": {
+    "gap": -0.00132,
+    "name": "Gloves of Spell Mastery",
+    "from": [
+     "zockify warlock/affliction list 1 (either)",
+     "zockify warlock/affliction list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00154,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    }
+   },
+   "21563@10": {
+    "gap": -0.00915,
+    "name": "Don Rodrigo's Band",
+    "from": [
+     "mythicsim affliction-warlock"
+    ],
+    "why": "never raced"
+   },
+   "21563@11": {
+    "gap": -0.0094,
+    "name": "Don Rodrigo's Band",
+    "from": [
+     "mythicsim affliction-warlock"
+    ],
+    "why": "never raced"
+   },
+   "22268@12": {
+    "gap": -0.01369,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim affliction-warlock"
+    ],
+    "why": "never raced"
+   },
+   "22268@13": {
+    "gap": -0.00827,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim affliction-warlock"
+    ],
+    "why": "never raced"
+   },
+   "20220@14": {
+    "gap": 0.0,
+    "name": "Ironbark Staff",
+    "from": [
+     "mythicsim affliction-warlock"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.0,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "shown_screen": 1004.96,
+  "races": [
+   {
+    "swap": "18691@1",
+    "name": "Dark Advisor's Pendant",
+    "from": [
+     "mythicsim affliction-warlock",
+     "zockify warlock/affliction list 1 (either)",
+     "zockify warlock/affliction list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00025,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00025,
+      -0.00024
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 1004.4,
+      "18691@1": 1004.8
+     },
+     "2": {
+      "shown": 1005.2,
+      "18691@1": 1005.75
+     }
+    },
+    "gain": [
+     0.0004,
+     0.00055
+    ],
+    "lead": false
+   },
+   {
+    "swap": "20220@14",
+    "name": "Ironbark Staff",
+    "from": [
+     "mythicsim affliction-warlock"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.0,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.0,
+      0.0
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 1004.4,
+      "20220@14": 1004.4
+     },
+     "2": {
+      "shown": 1005.2,
+      "20220@14": 1005.2
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "14146@6",
+    "name": "Gloves of Spell Mastery",
+    "from": [
+     "zockify warlock/affliction list 1 (either)",
+     "zockify warlock/affliction list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00154,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    },
+    "dps": {
+     "1": {
+      "shown": 1004.4,
+      "14146@6": 1003.2
+     },
+     "2": {
+      "shown": 1005.2,
+      "14146@6": 1004.05
+     }
+    },
+    "gain": [
+     -0.0012,
+     -0.00115
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "warlock|Demonology|prebis": {
+  "at": "2026-12-01T15:59:29",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-demonology-prebis.gear.json",
+  "variants": 7,
+  "screen": {
+   "22752@8": {
+    "gap": 0.0,
+    "name": "Sentinel's Silk Leggings",
+    "from": [
+     "zockify warlock/demonology list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    }
+   },
+   "22231@9": {
+    "gap": 0.00083,
+    "name": "Kayser's Boots of Precision",
+    "from": [
+     "mythicsim demonology-warlock",
+     "zockify warlock/demonology list 1 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00061,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00032,
+      -0.00061
+     ]
+    }
+   },
+   "22268@12": {
+    "gap": -0.01002,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim demonology-warlock",
+     "zockify warlock/demonology list 1 (either)",
+     "zockify warlock/demonology list 2 (either)"
+    ],
+    "why": "never raced"
+   },
+   "22268@13": {
+    "gap": -0.00708,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim demonology-warlock",
+     "zockify warlock/demonology list 1 (either)",
+     "zockify warlock/demonology list 2 (either)"
+    ],
+    "why": "never raced"
+   },
+   "18371@12": {
+    "gap": -0.02647,
+    "name": "Mindtap Talisman",
+    "from": [
+     "mythicsim demonology-warlock"
+    ],
+    "why": "never raced"
+   },
+   "18371@13": {
+    "gap": -0.02262,
+    "name": "Mindtap Talisman",
+    "from": [
+     "mythicsim demonology-warlock"
+    ],
+    "why": "never raced"
+   },
+   "20220@14": {
+    "gap": 0.0,
+    "name": "Ironbark Staff",
+    "from": [
+     "mythicsim demonology-warlock"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.0,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "shown_screen": 958.52,
+  "races": [
+   {
+    "swap": "22231@9",
+    "name": "Kayser's Boots of Precision",
+    "from": [
+     "mythicsim demonology-warlock",
+     "zockify warlock/demonology list 1 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00061,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00032,
+      -0.00061
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 959.3,
+      "22231@9": 960.24
+     },
+     "2": {
+      "shown": 960.63,
+      "22231@9": 961.17
+     }
+    },
+    "gain": [
+     0.00098,
+     0.00056
+    ],
+    "lead": false
+   },
+   {
+    "swap": "22752@8",
+    "name": "Sentinel's Silk Leggings",
+    "from": [
+     "zockify warlock/demonology list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    },
+    "dps": {
+     "1": {
+      "shown": 959.3,
+      "22752@8": 959.3
+     },
+     "2": {
+      "shown": 960.63,
+      "22752@8": 960.63
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "20220@14",
+    "name": "Ironbark Staff",
+    "from": [
+     "mythicsim demonology-warlock"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.0,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.0,
+      0.0
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 959.3,
+      "20220@14": 959.3
+     },
+     "2": {
+      "shown": 960.63,
+      "20220@14": 960.63
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "warlock|Destruction|prebis": {
+  "at": "2026-12-01T16:01:16",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-prebis.gear.json",
+  "variants": 8,
+  "screen": {
+   "22403@1": {
+    "gap": 0.00188,
+    "name": "Nacreous Shell Necklace",
+    "from": [
+     "mythicsim destruction-warlock",
+     "zockify warlock/destruction list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00015,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00071,
+      -0.00015
+     ]
+    }
+   },
+   "22752@8": {
+    "gap": 0.0,
+    "name": "Sentinel's Silk Leggings",
+    "from": [
+     "mythicsim destruction-warlock",
+     "zockify warlock/destruction list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    }
+   },
+   "22231@9": {
+    "gap": 5e-05,
+    "name": "Kayser's Boots of Precision",
+    "from": [
+     "mythicsim destruction-warlock"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00184,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    }
+   },
+   "22268@12": {
+    "gap": -0.00678,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim destruction-warlock",
+     "zockify warlock/destruction list 2 (either)"
+    ],
+    "why": "never raced"
+   },
+   "22268@13": {
+    "gap": -0.00849,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "mythicsim destruction-warlock",
+     "zockify warlock/destruction list 2 (either)"
+    ],
+    "why": "never raced"
+   },
+   "18467@12": {
+    "gap": -0.00113,
+    "name": "Royal Seal of Eldre'Thalas",
+    "from": [
+     "mythicsim destruction-warlock"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00185,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00169,
+      -0.00185
+     ]
+    }
+   },
+   "18467@13": {
+    "gap": -0.00347,
+    "name": "Royal Seal of Eldre'Thalas",
+    "from": [
+     "mythicsim destruction-warlock"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00185,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00169,
+      -0.00185
+     ]
+    }
+   },
+   "20069@14": {
+    "gap": 0.0,
+    "name": "Ironbark Staff",
+    "from": [
+     "mythicsim destruction-warlock"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    }
+   }
+  },
+  "shown_screen": 940.87,
+  "races": [
+   {
+    "swap": "22403@1",
+    "name": "Nacreous Shell Necklace",
+    "from": [
+     "mythicsim destruction-warlock",
+     "zockify warlock/destruction list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00015,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00071,
+      -0.00015
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 940.48,
+      "22403@1": 941.79
+     },
+     "2": {
+      "shown": 940.81,
+      "22403@1": 941.91
+     }
+    },
+    "gain": [
+     0.00139,
+     0.00117
+    ],
+    "lead": false
+   },
+   {
+    "swap": "22231@9",
+    "name": "Kayser's Boots of Precision",
+    "from": [
+     "mythicsim destruction-warlock"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00184,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    },
+    "dps": {
+     "1": {
+      "shown": 940.48,
+      "22231@9": 939.77
+     },
+     "2": {
+      "shown": 940.81,
+      "22231@9": 940.22
+     }
+    },
+    "gain": [
+     -0.00076,
+     -0.00062
+    ],
+    "lead": false
+   },
+   {
+    "swap": "22752@8",
+    "name": "Sentinel's Silk Leggings",
+    "from": [
+     "mythicsim destruction-warlock",
+     "zockify warlock/destruction list 2 (either)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    },
+    "dps": {
+     "1": {
+      "shown": 940.48,
+      "22752@8": 940.48
+     },
+     "2": {
+      "shown": 940.81,
+      "22752@8": 940.81
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "20069@14",
+    "name": "Ironbark Staff",
+    "from": [
+     "mythicsim destruction-warlock"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    },
+    "dps": {
+     "1": {
+      "shown": 940.48,
+      "20069@14": 940.48
+     },
+     "2": {
+      "shown": 940.81,
+      "20069@14": 940.81
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "18467@12",
+    "name": "Royal Seal of Eldre'Thalas",
+    "from": [
+     "mythicsim destruction-warlock"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": -0.00185,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      -0.00169,
+      -0.00185
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 940.48,
+      "18467@12": 939.45
+     },
+     "2": {
+      "shown": 940.81,
+      "18467@12": 940.13
+     }
+    },
+    "gain": [
+     -0.00109,
+     -0.00072
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "warlock|Destruction|prebis-horde": {
+  "at": "2026-12-01T16:01:40",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-prebis-horde.gear.json",
+  "variants": 3,
+  "screen": {
+   "18102@9": {
+    "gap": -0.00067,
+    "name": "Dragonrider Boots",
+    "from": [
+     "zockify warlock/destruction list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00029,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-28"
+    }
+   },
+   "22268@12": {
+    "gap": -0.00772,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "zockify warlock/destruction list 1 (Horde)"
+    ],
+    "why": "never raced"
+   },
+   "22268@13": {
+    "gap": -0.00665,
+    "name": "Draconic Infused Emblem",
+    "from": [
+     "zockify warlock/destruction list 1 (Horde)"
+    ],
+    "why": "never raced"
+   }
+  },
+  "shown_screen": 942.55,
+  "races": [
+   {
+    "swap": "18102@9",
+    "name": "Dragonrider Boots",
+    "from": [
+     "zockify warlock/destruction list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00029,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-28"
+    },
+    "dps": {
+     "1": {
+      "shown": 942.22,
+      "18102@9": 941.31
+     },
+     "2": {
+      "shown": 942.28,
+      "18102@9": 941.96
+     }
+    },
+    "gain": [
+     -0.00097,
+     -0.00034
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "warrior|Arms|prebis": {
+  "at": "2026-12-01T16:01:42",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis.gear.json",
+  "variants": 4,
+  "screen": {
+   "12927@2": {
+    "gap": -0.01855,
+    "name": "Truestrike Shoulders",
+    "from": [
+     "mythicsim arms-warrior"
+    ],
+    "why": "never raced"
+   },
+   "272408@10": {
+    "gap": -0.00654,
+    "name": "Cutthroat's Signet",
+    "from": [
+     "mythicsim arms-warrior"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00962,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00962,
+      0.01039
+     ]
+    }
+   },
+   "272408@11": {
+    "gap": -0.00541,
+    "name": "Cutthroat's Signet",
+    "from": [
+     "mythicsim arms-warrior"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00962,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00962,
+      0.01039
+     ]
+    }
+   },
+   "12651@16": {
+    "gap": -0.00697,
+    "name": "Blackcrow",
+    "from": [
+     "mythicsim arms-warrior"
+    ],
+    "why": "never raced"
+   }
+  },
+  "shown_screen": 948.6,
+  "races": [],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "warrior|Arms|prebis-alliance": {
+  "at": "2026-12-01T16:02:10",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis-alliance.gear.json",
+  "variants": 4,
+  "screen": {
+   "271956@2": {
+    "gap": 0.0,
+    "name": "Theramore Epaulets",
+    "from": [
+     "zockify warrior/arms list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    }
+   },
+   "260219@10": {
+    "gap": -0.01589,
+    "name": "Engraved Band",
+    "from": [
+     "zockify warrior/arms list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00026,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-28"
+    }
+   },
+   "260219@11": {
+    "gap": -0.00044,
+    "name": "Engraved Band",
+    "from": [
+     "zockify warrior/arms list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00026,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-28"
+    }
+   },
+   "18323@16": {
+    "gap": -0.00754,
+    "name": "Satyr's Bow",
+    "from": [
+     "zockify warrior/arms list 2 (Alliance)"
+    ],
+    "why": "never raced"
+   }
+  },
+  "shown_screen": 948.13,
+  "races": [
+   {
+    "swap": "271956@2",
+    "name": "Theramore Epaulets",
+    "from": [
+     "zockify warrior/arms list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    },
+    "dps": {
+     "1": {
+      "shown": 947.52,
+      "271956@2": 947.52
+     },
+     "2": {
+      "shown": 947.66,
+      "271956@2": 947.66
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "260219@11",
+    "name": "Engraved Band",
+    "from": [
+     "zockify warrior/arms list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00026,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-28"
+    },
+    "dps": {
+     "1": {
+      "shown": 947.52,
+      "260219@11": 947.33
+     },
+     "2": {
+      "shown": 947.66,
+      "260219@11": 947.45
+     }
+    },
+    "gain": [
+     -0.0002,
+     -0.00022
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "warrior|Arms|prebis-horde": {
+  "at": "2026-12-01T16:02:39",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis-horde.gear.json",
+  "variants": 4,
+  "screen": {
+   "272106@2": {
+    "gap": 0.0,
+    "name": "Darkspear Epaulets",
+    "from": [
+     "zockify warrior/arms list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    }
+   },
+   "260219@10": {
+    "gap": -0.01847,
+    "name": "Engraved Band",
+    "from": [
+     "zockify warrior/arms list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00026,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-28"
+    }
+   },
+   "260219@11": {
+    "gap": 0.00015,
+    "name": "Engraved Band",
+    "from": [
+     "zockify warrior/arms list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00026,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-28"
+    }
+   },
+   "18323@16": {
+    "gap": -0.00712,
+    "name": "Satyr's Bow",
+    "from": [
+     "zockify warrior/arms list 1 (Horde)"
+    ],
+    "why": "never raced"
+   }
+  },
+  "shown_screen": 948.6,
+  "races": [
+   {
+    "swap": "260219@11",
+    "name": "Engraved Band",
+    "from": [
+     "zockify warrior/arms list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00026,
+     "source": "slot pass 2026-11-27 (seed 1 only)",
+     "date": "2026-11-28"
+    },
+    "dps": {
+     "1": {
+      "shown": 947.95,
+      "260219@11": 947.93
+     },
+     "2": {
+      "shown": 947.49,
+      "260219@11": 947.49
+     }
+    },
+    "gain": [
+     -3e-05,
+     1e-05
+    ],
+    "lead": false
+   },
+   {
+    "swap": "272106@2",
+    "name": "Darkspear Epaulets",
+    "from": [
+     "zockify warrior/arms list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    },
+    "dps": {
+     "1": {
+      "shown": 947.95,
+      "272106@2": 947.95
+     },
+     "2": {
+      "shown": 947.49,
+      "272106@2": 947.49
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "warrior|Fury|prebis": {
+  "at": "2026-12-01T16:03:19",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-prebis.gear.json",
+  "variants": 2,
+  "screen": {
+   "271956@2": {
+    "gap": 0.0,
+    "name": "Theramore Epaulets",
+    "from": [
+     "mythicsim warrior"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    }
+   },
+   "12936@5": {
+    "gap": -0.00054,
+    "name": "Battleborn Armbraces",
+    "from": [
+     "mythicsim warrior"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00038,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00084,
+      0.00038
+     ]
+    }
+   }
+  },
+  "shown_screen": 996.54,
+  "races": [
+   {
+    "swap": "271956@2",
+    "name": "Theramore Epaulets",
+    "from": [
+     "mythicsim warrior"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    },
+    "dps": {
+     "1": {
+      "shown": 996.14,
+      "271956@2": 996.14
+     },
+     "2": {
+      "shown": 995.67,
+      "271956@2": 995.67
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "12936@5",
+    "name": "Battleborn Armbraces",
+    "from": [
+     "mythicsim warrior"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "race",
+     "gap": 0.00038,
+     "source": "outside swaps 2026-11-27",
+     "date": "2026-11-27",
+     "gaps": [
+      0.00084,
+      0.00038
+     ]
+    },
+    "dps": {
+     "1": {
+      "shown": 996.14,
+      "12936@5": 995.81
+     },
+     "2": {
+      "shown": 995.67,
+      "12936@5": 995.47
+     }
+    },
+    "gain": [
+     -0.00033,
+     -0.00021
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "warrior|Fury|prebis-alliance": {
+  "at": "2026-12-01T16:04:17",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-prebis-alliance.gear.json",
+  "variants": 4,
+  "screen": {
+   "271956@2": {
+    "gap": 0.0,
+    "name": "Theramore Epaulets",
+    "from": [
+     "zockify warrior/fury list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    }
+   },
+   "12548@10": {
+    "gap": -0.00693,
+    "name": "Magni's Will",
+    "from": [
+     "zockify warrior/fury list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00116,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    }
+   },
+   "12548@11": {
+    "gap": -0.00036,
+    "name": "Magni's Will",
+    "from": [
+     "zockify warrior/fury list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00116,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    }
+   },
+   "18323@16": {
+    "gap": 0.0008,
+    "name": "Satyr's Bow",
+    "from": [
+     "zockify warrior/fury list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00295,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    }
+   }
+  },
+  "shown_screen": 996.54,
+  "races": [
+   {
+    "swap": "18323@16",
+    "name": "Satyr's Bow",
+    "from": [
+     "zockify warrior/fury list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00295,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    },
+    "dps": {
+     "1": {
+      "shown": 996.14,
+      "18323@16": 996.6
+     },
+     "2": {
+      "shown": 995.67,
+      "18323@16": 996.44
+     }
+    },
+    "gain": [
+     0.00047,
+     0.00077
+    ],
+    "lead": false
+   },
+   {
+    "swap": "271956@2",
+    "name": "Theramore Epaulets",
+    "from": [
+     "zockify warrior/fury list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.0,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    },
+    "dps": {
+     "1": {
+      "shown": 996.14,
+      "271956@2": 996.14
+     },
+     "2": {
+      "shown": 995.67,
+      "271956@2": 995.67
+     }
+    },
+    "gain": [
+     0.0,
+     0.0
+    ],
+    "lead": false
+   },
+   {
+    "swap": "12548@11",
+    "name": "Magni's Will",
+    "from": [
+     "zockify warrior/fury list 2 (Alliance)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": -0.00116,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    },
+    "dps": {
+     "1": {
+      "shown": 996.14,
+      "12548@11": 995.96
+     },
+     "2": {
+      "shown": 995.67,
+      "12548@11": 996.31
+     }
+    },
+    "gain": [
+     -0.00018,
+     0.00063
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ },
+ "warrior|Fury|prebis-horde": {
+  "at": "2026-12-01T16:04:38",
+  "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-prebis-horde.gear.json",
+  "variants": 1,
+  "screen": {
+   "18323@16": {
+    "gap": 0.0008,
+    "name": "Satyr's Bow",
+    "from": [
+     "zockify warrior/fury list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00295,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    }
+   }
+  },
+  "shown_screen": 996.54,
+  "races": [
+   {
+    "swap": "18323@16",
+    "name": "Satyr's Bow",
+    "from": [
+     "zockify warrior/fury list 1 (Horde)"
+    ],
+    "why": "raced, lost",
+    "evidence": {
+     "level": "screen",
+     "gap": 0.00295,
+     "source": "slot pass 2026-11-27",
+     "date": "2026-11-28"
+    },
+    "dps": {
+     "1": {
+      "shown": 996.14,
+      "18323@16": 996.6
+     },
+     "2": {
+      "shown": 995.67,
+      "18323@16": 996.44
+     }
+    },
+    "gain": [
+     0.00047,
+     0.00077
+    ],
+    "lead": false
+   }
+  ],
+  "leads": [],
+  "excluded": [],
+  "done": true
+ }
+}
