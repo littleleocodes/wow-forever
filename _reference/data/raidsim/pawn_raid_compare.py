@@ -37,16 +37,87 @@ def pawn_value_fn(scale):
         raw = {int(k): v for k, v in (so.get("stats") or {}).items()}
         dps = 0.0
         if it.get("type") in (13, 14) and so.get("weaponDamageMax") and it.get("weaponSpeed"):
-            dps = (so["weaponDamageMin"] + so["weaponDamageMax"]) / 2 / it["weaponSpeed"]
+            dps = (so.get("weaponDamageMin", 0) + so["weaponDamageMax"]) / 2 / it["weaponSpeed"]
         return PC.pawn_score(scale, PC.pawn_item_stats(raw, dps, it.get("type") == 14))
     return value
+
+
+def page_main(a):
+    """--page: the page picks, the page setting, the True Pre-BiS list against Pawn's True Pre-BiS pick; record pawn-raid-compare.json."""
+    import page_setting as PS
+    import paths
+    R.set_game("forever")
+    repo = R.repo_path(argparse.Namespace(repo=None))
+    db, zones = GT.load_db(repo)
+    pool = GT.pool_of("prebis", zones)
+    scales = PC.pawn_scales()
+    table = json.load(open(DATA / "deep-runs" / "m1125" / "pick-table-1201.json", encoding="utf-8"))["table"]
+    rows = []
+    for key, trow in sorted(table.items()):
+        cls, spec = key.split("|")
+        pk = trow.get("pick") or {}
+        if "(tank)" in key or not pk.get("build") or a.classes and cls not in a.classes:
+            continue
+        b = {x["id"]: x for x in json.load(open(paths.builds_json("forever", cls), encoding="utf-8"))["builds"]}[pk["build"]]
+        alloc = {n: r for n, r in R.alloc_of(b).items() if r}
+        ti, tn = PC.tree_of(cls, alloc)
+        scale = scales.get((PC.PAWN_CLASS[cls], PC.pawn_spec(cls, ti, tn, spec)))
+        e = R.SPECS[cls][pk["entry"]]
+        f = PS.entry_set_file(cls, pk["entry"], spec, "prebis")
+        ours = json.load(open(f, encoding="utf-8"))["items"]
+        _, trinkets, greedy = G.class_picker(repo, cls, db, pool)
+        orig = G.value
+        G.value = pawn_value_fn(scale)
+        try:
+            pawn = greedy(ours, {}, False)
+            tv = sorted((t for t in trinkets if t in db), key=lambda i: G.value(db[i], {}, 12), reverse=True)
+            picked = []
+            for t in tv:
+                if len(picked) == 2:
+                    break
+                if not picked or G.pair_ok(db, (picked[0], t)):
+                    picked.append(t)
+            if len(picked) == 2:
+                pawn[12], pawn[13] = {"id": picked[0]}, {"id": picked[1]}
+        finally:
+            G.value = orig
+        tal = R.talents_string(R.load_trees(repo, cls), alloc)
+        page = json.load(open(paths.raidsim_dir(cls) / f"{pk['entry']}-page.json", encoding="utf-8"))
+        bag = PS.list_bag(cls, spec, "prebis") if cls == "hunter" else None
+        res = {}
+        for seed in (1, 2):
+            cfg = PS.page_config(cls, pk["entry"], e, repo, a.iterations, page.get("target"), bag)
+            cfg.update(seed=R.sim_seed(seed), builds=[{"label": "ours", "talents": tal, "gear_json": {"items": ours}},
+                                                      {"label": "pawn", "talents": tal, "gear_json": {"items": pawn}}])
+            out = G.run_bench(repo, cfg, f"pawn-{cls}-{SM.slug(spec)}")
+            for k in ("ours", "pawn"):
+                res.setdefault(k, []).append(out[k].get("dps") or 0.0)
+        o, p = sum(res["ours"]) / 2, sum(res["pawn"]) / 2
+        name = lambda items, i: (db.get(items[i].get("id"), {}).get("name") if i < len(items) and items[i] and items[i].get("id") else None)  # noqa: E731
+        diff = {i: (name(pawn, i), name(ours, i)) for i in range(17)
+                if ((pawn[i] or {}).get("id") if i < len(pawn) else None) != ((ours[i] or {}).get("id") if i < len(ours) else None)}
+        row = {"class": cls, "spec": spec, "build": pk["build"], "entry": pk["entry"], "pawn_scale": f"{cls} {PC.TREES[cls][ti - 1]}",
+               "ours_dps": round(o, 1), "pawn_dps": round(p, 1), "ours_ahead": round(o / p - 1, 4) if p else None,
+               "slots_differ": len(diff), "diff": {str(k): {"pawn": v[0], "ours": v[1]} for k, v in diff.items()},
+               "set": str(f.relative_to(ROOT)).replace("\\", "/"), "date": datetime.date.today().isoformat()}
+        rows.append(row)
+        print(f"{cls:8s} {spec[:30]:30s}: ours {o:7.1f}, Pawn {p:7.1f} ({100 * row['ours_ahead']:+.1f}%), {len(diff)} slots differ", flush=True)
+    rec = {"date": datetime.date.today().isoformat(), "iterations": a.iterations, "seeds": [1, 2], "rows": rows,
+           "setting": "the page setting; each page pick in its True Pre-BiS list set against Pawn's pick from the same True Pre-BiS pool",
+           "pawn": "Pawn 2.14.2, ClassicHawsJon.lua Forever weights"}
+    (HERE / "pawn-raid-compare.json").write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8", newline="\n")
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("classes", nargs="*")
     ap.add_argument("--iterations", type=int, default=10000)
+    ap.add_argument("--page", action="store_true",
+                    help="(2026-12-01, the add-on order) every page pick of the pick table in its True Pre-BiS list set, in the page "
+                         "setting (page_setting.page_config), against Pawn's pick from the same True Pre-BiS pool")
     a = ap.parse_args()
+    if a.page:
+        return page_main(a)
     R.set_game("forever")
     repo = R.repo_path(argparse.Namespace(repo=None))
     db, zones = GT.load_db(repo)

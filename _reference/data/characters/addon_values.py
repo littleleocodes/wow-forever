@@ -22,6 +22,7 @@ Numbers are models of the beta (fight lab, simulator), not measurements.
 import datetime
 import json
 import math
+import os
 import pathlib
 import sys
 
@@ -49,7 +50,9 @@ CAPS = {
                 "note": "A boss crits a tank 5.6% at 300 defense skill, 0.04% less per point: 440 at 60. Below 60: 5 x level + 140 "
                         "against a boss three levels up."},
     "spell_penetration": {"note": "Spell Piercing: past the target's resistance it is bonus damage, on average P / (P + 8 x your level + 19) of a "
-                                   "spell's damage, a tenth on DoT ticks, none on Holy (wowsims/forever issue #76, 138 Forever combat logs). "
+                                   "spell's damage, a tenth on DoT ticks, none on Holy (wowsims/forever issue #76, 138 Forever combat logs; EV-0142). "
+                                   "A bonus under 1% pays nothing: with fewer than about 5 points in total it reads 0, so the raid value is "
+                                   "the slope at the measured set's own penetration; raid targets carry no resistance. "
                                    "Leveling values from the fight lab (2026-11-13), raid values from the simulator."},
     "haste": {"note": "10 rating = 1% faster casts and swings at every level. Whether haste shortens the global cooldown is open "
                       "(the simulator says yes for spells, the client's Nature's Grace suggests no; _reference/forever-stats.md row 7)."},
@@ -554,13 +557,13 @@ def error_note(note, *ents):
     return note
 
 
-def raid_row(cls, spec, slug, bid, B, vals, source, main=None, hit=None):
+def raid_row(cls, spec, slug, bid, B, vals, source, main=None, hit=None, unit=None):
     """vals: our keys (sim_keys). Dual wield = the set's off-hand weapon DPS has a value. A dual-wielder's white swings miss 19 points
     more than its special attacks (caps.melee_hit): its phase-1 BiS set sits past the special-attack cap (gear hit 70-90 rating plus
     talents), so the BiS reading of hit is hit's value from that cap to the white cap (hit_rating_above_cap); below the special-attack
     cap a hit point is worth hit_rating_below_cap (hit_below_cap.py). Everyone else: 0 above the cap. main, hit: the values' entries in
     raidsim/weight-errors.json (raid_errors)."""
-    unit = max(("spell_power", "attack_power", "ranged_attack_power"), key=lambda k: vals.get(k, 0.0))
+    unit = unit or max(("spell_power", "attack_power", "ranged_attack_power"), key=lambda k: vals.get(k, 0.0))
     base = vals.get(unit) or 1.0
     b = B.get(bid)
     dual = vals.get("oh_weapon_dps", 0.0) > 0
@@ -645,7 +648,30 @@ def heal(cls, hv):
                     "errors": {k: x["healing_eq_se"] for k, x in row["values"].items()},
                     "errors_note": "the bootstrap standard error of each value, same unit; for Shift details at most, not the main line",
                     "haste_rating_if_gcd_hasted": r(max(0.0, row["haste_if_gcd_hasted"]["healing_eq"]))})
+        # (2026-12-01, shape A) the two gear points: True Pre-BiS (this record, --tier prebis) and Easy Pre-BiS (heal-values-easy.json)
+        pts = []
+        for label, rr in (("True Pre-BiS", row), ("Easy Pre-BiS", (HV_EASY.get("specs") or {}).get(key))):
+            if not rr or rr.get("tier") not in (None, "prebis", "dungeon"):
+                continue
+            st = rr.get("stats") or {}
+            ist = {k: st[k] for k in ("intellect", "spirit", "mp5", "stamina") if st.get(k)}
+            if st.get("healing"):
+                ist["spell_healing"] = st["healing"]   # the heal values' key for "+N Spell Healing" (healing power)
+            for g, rk in (("crit_gear", "crit_rating"), ("haste_gear", "haste_rating")):
+                if st.get(g):
+                    ist[rk] = round(st[g] * 100 * {"crit_rating": 14.0, "haste_rating": 10.0}[rk], 1)
+            pts.append({"label": label, "item_stats": ist, "set": rr.get("gear"), "capacity": rr.get("capacity"),
+                        "values": norm({k: max(0.0, x["healing_eq"]) for k, x in rr["values"].items()}, "heal", cls),
+                        "errors": {k: x["healing_eq_se"] for k, x in rr["values"].items()}})
+        if len(pts) == 2 or (pts and row.get("tier") == "prebis"):
+            out[-1]["gear"] = pts
+            out[-1]["gear_note"] = ("healer lab, the fixed 300 s fight: item_stats are the set's healing, Intellect, Spirit, mp5 and crit "
+                                    "and haste rating; place the player between the points by their own items, as the raid entries")
     return out
+
+
+HV_EASY = (json.loads((DATA / "heallab" / "heal-values-easy.json").read_text(encoding="utf-8"))
+           if (DATA / "heallab" / "heal-values-easy.json").exists() else {})
 
 
 def tank_errors(cls, w, e):
@@ -685,7 +711,63 @@ def tank(cls, werr=None):
     if errs is not None:
         row["errors"] = {k: x for k, x in errs.items() if k in row["values"]}
         row["errors_note"] = error_note(TANK_ERRORS_NOTE, e)
+    # (2026-12-01, shape A) the two gear points: True Pre-BiS (<class>-tank.json, tank_weights.py --gear in the class's True Pre-BiS tank
+    # list set) and Easy Pre-BiS (<class>-tank-easy.json, its dungeon set), each in Stamina units with its set's summed item stats
+    pts = []
+    for label, fn in (("True Pre-BiS", f"{cls}-tank.json"), ("Easy Pre-BiS", f"{cls}-tank-easy.json")):
+        pf = HERE / "weights" / fn
+        if not pf.exists():
+            continue
+        pw = json.loads(pf.read_text(encoding="utf-8"))
+        if not pw.get("gear") or pw.get("build") != w["build"]:
+            continue
+        psp = pw["share_per_point"]
+        pts.append({"label": label, "set": pw["gear"].replace("\\", "/"), "item_stats": tank_item_stats(pw["gear"]),
+                    "values": norm({TANK_STAT.get(k, k): x / psp["stamina"] for k, x in psp.items()}, "tank", cls),
+                    "hit_below_cap": (pw.get("hit_below_cap") or {}).get("share_per_point") and
+                    round(pw["hit_below_cap"]["share_per_point"] / psp["stamina"], 5)})
+    if pts:
+        row["gear"] = pts
+        row["gear_note"] = ("tank value per point in Stamina units at each gear point (in front of the boss, the entry's raid setting); "
+                            "place the player between the points by their own items")
     return row
+
+
+def tank_item_stats(path):
+    """The set's items and enchants summed, in the gear values' keys (raidsim/addon_weights.item_stats's reading)."""
+    import addon_block
+    db = addon_block._db()
+    names = addon_block.stat_index()
+    dbj = json.load(open(os.path.expanduser("~/.wow-forever-tools/wowsims-forever/assets/database/db.json"), encoding="utf-8"))
+    ench = {x.get("effectId"): x for x in dbj.get("enchants", [])}
+    tot = {}
+    for x in json.load(open(ROOT / path, encoding="utf-8"))["items"]:
+        if not x:
+            continue
+        for k, v in (((db.get(x.get("id")) or {}).get("scalingOptions") or {}).get("0", {}).get("stats") or {}).items():
+            tot[names.get(int(k), k)] = tot.get(names.get(int(k), k), 0) + v
+        es = (ench.get(x.get("enchant")) or {}).get("stats") or {}
+        for k, v in (enumerate(es) if isinstance(es, list) else es.items()):
+            if v:
+                n = names.get(int(k), k)
+                tot[n] = tot.get(n, 0) + v
+    return dict({k: round(v, 2) for k, v in sorted(sim_keys(tot).items()) if v}, **weapon_stats(path))
+
+
+def weapon_stats(path):
+    """(2026-12-01) the set's weapon DPS in the values' keys (mh_weapon_dps, oh_weapon_dps, ranged_weapon_dps): the item stats alone
+    left the melee rows' biggest value out of the placement between gear points."""
+    import addon_block
+    db = addon_block._db()
+    items = json.load(open(ROOT / path, encoding="utf-8"))["items"]
+    out = {}
+    for slot, key in ((14, "mh_weapon_dps"), (15, "oh_weapon_dps"), (16, "ranged_weapon_dps")):
+        x = items[slot] if len(items) > slot else None
+        it = db.get((x or {}).get("id")) or {}
+        so = (it.get("scalingOptions") or {}).get("0") or {}
+        if so.get("weaponDamageMax") and it.get("weaponSpeed"):
+            out[key] = round((so.get("weaponDamageMin", 0) + so["weaponDamageMax"]) / 2 / it["weaponSpeed"], 2)
+    return out
 
 
 # ------------------------------------------------------------------ the add-on's math, as a reference for the test vectors
@@ -899,6 +981,194 @@ def test_vectors(o):
     return out
 
 
+AW_FILE = RAID / "addon-weights.json"
+
+
+def raid_points(cls):
+    """(2026-12-01, the user's order through the audit session; the Addons session's shape A) the class's raid entries from
+    raidsim/addon-weights.json (addon_weights.py: each page pick in the page setting at two gear points, True Pre-BiS and Easy Pre-BiS):
+    the entry's values are the True Pre-BiS point's, "gear" carries both points with their item_stats, values and errors (the bench's
+    weights_se over the unit's weight). A point whose set content or rotation file changed since it was measured is refused (the guard of
+    render's page_guard). None when the file has no rows for the class (the older readings then stand)."""
+    if not AW_FILE.exists():
+        return None
+    import hashlib
+
+    def content_sha(path, bag=None):   # raidsim/page_setting.content_sha, here (page_setting imports the simulator's run.py, a name
+        items = [x or {} for x in json.load(open(path, encoding="utf-8"))["items"]]   # this file's path gives to the fight lab's)
+        while items and not items[-1]:
+            items.pop()
+        return hashlib.sha256(json.dumps({"items": items, "bag": bag}, sort_keys=True).encode("utf-8")).hexdigest()[:16]
+    aw = json.loads(AW_FILE.read_text(encoding="utf-8"))
+    rows = [r for k, r in sorted(aw.get("rows", {}).items()) if r.get("class") == cls and not r.get("tank")]
+    if not rows:
+        return None
+    B = builds_of(cls)
+    pf = RAID / "piercing-share.json"
+    pierce = json.loads(pf.read_text(encoding="utf-8"))["rows"] if pf.exists() else {}
+    INV_SIM = {v: k for k, v in SIM_STAT.items()}
+    out = []
+    for r in rows:
+        rot = ROOT / r["rotation"]
+        if hashlib.sha256(rot.read_bytes()).hexdigest()[:16] != r["rotation_sha"]:
+            raise SystemExit(f"addon_values: {cls} {r['spec']}: the rotation {r['rotation']} changed since its stat values were measured: "
+                             "run raidsim/addon_weights.py again")
+        pts = []
+        for label in ("True Pre-BiS", "Easy Pre-BiS"):
+            p = (r.get("points") or {}).get(label)
+            if not p or p.get("missing"):
+                continue
+            f = ROOT / p["set"]
+            if content_sha(f, p.get("bag")) != p["content_sha"]:
+                raise SystemExit(f"addon_values: {cls} {r['spec']} {label}: {p['set']} changed since its stat values were measured: run "
+                                 "raidsim/addon_weights.py again")
+            vals = sim_keys(p["weights"])
+            if p.get("hit_below_cap") is not None:
+                vals["hit_rating_below_cap"] = p["hit_below_cap"]
+            src = (f"raid simulator, raidsim/addon-weights.json ({p['made']}): the page's pick in its {label} list set, "
+                   f"{aw.get('setting')}, {p['iterations']} fights")
+            # (2026-12-01, order item 5) the unit is the stat the set's damage rests on: weight x the set's own total of it, not the
+            # largest weight per point (Retribution, Prot/Ret, the Shockadin and Enhancement had read in spell power, whose one point
+            # is worth more than one attack power, while their sets carry attack power). Shares (gain / score) do not depend on it.
+            ist = sim_keys(p.get("item_stats") or {})
+            u = max(("spell_power", "attack_power", "ranged_attack_power"),
+                    key=lambda k: vals.get(k, 0.0) * (ist.get(k, 0.0) + (ist.get("agility", 0.0) + ist.get("strength", 0.0)
+                                                                          if k != "spell_power" else 0.0) + 1.0))
+            row = raid_row(cls, r["spec"], SM_slug(r["spec"]), r["build"], B, vals, src, unit=u if label == "True Pre-BiS" else pts[0][1]["unit"])
+            base = vals.get(row["unit"]) or 1.0
+            se = sim_keys(p.get("weights_se") or {})
+            row["errors"] = {k: round(x / base, 6) for k, x in se.items() if k in row["values"]}
+            row["errors_note"] = ("one standard error of each value in the same unit (the simulator's weights_stdev over the root of its "
+                                  "sample counts, stored by addon_weights.py when it measured)")
+            pts.append((label, row, dict(sim_keys(p.get("item_stats") or {}), **weapon_stats(p["set"]))))
+        if not pts:
+            continue
+        top = dict(pts[0][1])
+        top["unit_rule"] = ("the stat the True Pre-BiS set's damage rests on: the largest of spell power, attack power and ranged attack "
+                            "power by its DPS weight x the set's own total of it (Strength and Agility counted with attack power); an "
+                            "item's share (gain / score) does not depend on the unit")
+        top["unit_by_weight_alone"] = max(("spell_power", "attack_power", "ranged_attack_power"), key=lambda k: sim_keys(
+            ((r.get("points") or {}).get("True Pre-BiS") or {}).get("weights") or {}).get(k, 0.0))
+        top["gear"] = [{"label": lab, "item_stats": ist, "values": rw["values"], "errors": rw.get("errors")} for lab, rw, ist in pts]
+        top["gear_note"] = ("two gear points (the Addons session's shape A): place the player between them by their own worn items' "
+                            "stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's")
+        pr = pierce.get(f"{cls}|{r['spec']}")
+        if pr and pr.get("f", 0) > 0 and pr.get("rotation_sha") == r["rotation_sha"]:
+            p0 = (r.get("points") or {}).get("True Pre-BiS") or {}
+            uw = (p0.get("weights") or {}).get(INV_SIM.get(top["unit"], ""), 0)
+            if uw:
+                top["piercing"] = {
+                    "k": "8 x level + 19 (499 at 60)", "k_at_60": 8 * 60 + 19, "floor_share": 0.01, "min_points_at_60": 5.04,
+                    "full_share": pr["f"], "dps_at_0": pr["dps_p0"], "unit_dps_per_point": round(uw, 5),
+                    "linear_fallback": top["values"].get("spell_penetration"),
+                    "talent_points_in_measure": pr.get("p_talent", 0),
+                    "note": ("score piercing from the player's own total P, gear and talents (the mage's Arcane Subtlety: 8 or 15 by rank, "
+                             "the only talent that pierces): worth (unit points) = full_share x b(P) x dps_at_0 / "
+                             "unit_dps_per_point, b(P) = P / (P + k) and 0 while that is under floor_share; an item's gain is "
+                             "worth(P with it) - worth(P without it). full_share is measured (the pick in its True Pre-BiS set at P = 0 "
+                             "and 50, raidsim/piercing-share.json); the linear value is the fallback")}
+        out.append(top)
+    return out
+
+
+def unit_vectors(o):
+    """(2026-12-01, the audit session) for every entry whose unit the set rule changed: the main hand of its True Pre-BiS set as a share
+    of the set's score in both units, identical, so a reader sees that only the unit's label moved."""
+    import addon_block
+    out = []
+    aw = json.loads(AW_FILE.read_text(encoding="utf-8"))["rows"] if AW_FILE.exists() else {}
+    db = None
+    for cls, c in o["classes"].items():
+        for e in c.get("raid") or []:
+            if e.get("unit_by_weight_alone") in (None, e["unit"]):
+                continue
+            p = ((aw.get(f"{cls}|{e['spec']}") or {}).get("points") or {}).get("True Pre-BiS") or {}
+            raw = sim_keys(p.get("weights") or {})
+            ist = sim_keys(p.get("item_stats") or {})
+            items = json.load(open(ROOT / p["set"], encoding="utf-8"))["items"]
+            mh = items[14] if len(items) > 14 and items[14] else None
+            if not mh:
+                continue
+            db = db or addon_block._db()
+            names = addon_block.stat_index()
+            st = sim_keys({names.get(int(k), ""): v for k, v in ((db.get(mh["id"]) or {}).get("scalingOptions", {}).get("0", {})
+                                                                   .get("stats", {}) or {}).items()})
+            for u in (e["unit"], e["unit_by_weight_alone"]):
+                v = {k: max(0.0, x) / raw[u] for k, x in raw.items()}
+                score = sum(v.get(k, 0.0) * x for k, x in ist.items())
+                item = sum(v.get(k, 0.0) * x for k, x in st.items())
+                out.append({"class": cls, "spec": e["spec"], "unit": u, "item": mh["id"], "item_score": round(item, 4),
+                            "set_score": round(score, 4), "share": round(item / score, 6) if score else None, "tolerance": 1e-6})
+    return out
+
+
+def point_share(e, item_stats):
+    """Where a raid, heal or tank character sits between its entry's two gear points (0 = Easy Pre-BiS, 1 = True Pre-BiS): the gain
+    from the Easy set's item_stats to the character's own over the gain from the Easy set to the True set, both scored with the Easy
+    point's values, hit and expertise left out (the leveling entries' gear_share, with Easy as the low point), clamped 0-1. Values at
+    the character's gear = Easy + share x (True - Easy)."""
+    g = {x["label"]: x for x in e.get("gear") or []}
+    lo, hi = g.get("Easy Pre-BiS"), g.get("True Pre-BiS")
+    if not lo or not hi:
+        return None
+    skip = ("hit_rating", "expertise_rating")
+    v = lo["values"]
+    den = delta(v, {k: x for k, x in lo["item_stats"].items() if k not in skip}, {k: x for k, x in hi["item_stats"].items() if k not in skip}, {})
+    if den <= 0:
+        return 0.0
+    mine = {k: x for k, x in item_stats.items() if k not in skip}
+    return min(1.0, max(0.0, delta(v, {k: x for k, x in lo["item_stats"].items() if k not in skip}, mine, {}) / den))
+
+
+def placement_vectors(o):
+    """(2026-12-01, shape A's test vectors) per raid, heal and tank entry with two points: a character at 30% of the way from the Easy
+    set to the True set by item stats, its share and one value there."""
+    out = []
+    for cls, c in o["classes"].items():
+        ents = [("raid", e) for e in c.get("raid") or []] + [("heal", e) for e in c.get("heal") or []]
+        if c.get("tank"):
+            ents.append(("tank", c["tank"]))
+        for mode, e in ents:
+            g = {x["label"]: x for x in e.get("gear") or []}
+            lo, hi = g.get("Easy Pre-BiS"), g.get("True Pre-BiS")
+            if not lo or not hi:
+                continue
+            keys = set(lo["item_stats"]) | set(hi["item_stats"])
+            mine = {k: round(lo["item_stats"].get(k, 0.0) + 0.3 * (hi["item_stats"].get(k, 0.0) - lo["item_stats"].get(k, 0.0)), 4) for k in keys}
+            sh = point_share(e, mine)
+            if sh is None:
+                continue
+            stat = max((k for k in hi["values"] if k != e.get("unit")), key=lambda k: hi["values"][k], default=None)
+            val = (lo["values"].get(stat, 0.0) + sh * (hi["values"].get(stat, 0.0) - lo["values"].get(stat, 0.0))) if stat else None
+            out.append({"class": cls, "mode": mode, "spec": e["spec"], "item_stats": mine, "expected_share": round(sh, 6),
+                        "stat": stat, "expected_value": round(val, 5) if val is not None else None, "tolerance": 1e-5})
+    return out
+
+
+def pierce_worth(pb, P):
+    """The worth in unit points of P total Spell Piercing for an entry's piercing block (the formula its note gives)."""
+    b = P / (P + pb["k_at_60"]) if P > 0 else 0.0
+    if b < pb["floor_share"]:
+        return 0.0
+    return pb["full_share"] * b * pb["dps_at_0"] / pb["unit_dps_per_point"]
+
+
+def pierce_vectors(o):
+    out = []
+    for cls, c in o["classes"].items():
+        for e in c.get("raid") or []:
+            pb = e.get("piercing")
+            if pb:
+                for P in (0, 4, 15, 50):
+                    out.append({"class": cls, "spec": e["spec"], "P": P, "expected": round(pierce_worth(pb, P), 4), "tolerance": 1e-3})
+    return out
+
+
+def SM_slug(spec):
+    import spec_modes as SM
+    return SM.slug(spec)
+
+
 def main():
     below = json.loads((RAID / "hit-below-cap.json").read_text(encoding="utf-8")) if (RAID / "hit-below-cap.json").exists() else {}
     page = json.loads((RAID / "page-stat-weights.json").read_text(encoding="utf-8")).get("specs", {}) if (RAID / "page-stat-weights.json").exists() else {}
@@ -926,7 +1196,9 @@ def main():
                   "the beta (fight lab, raid simulator, healer lab), not measurements."),
          "classes": {}}
     for cls in CLASSES:
-        o["classes"][cls] = {"leveling": leveling(cls), "raid": raid(cls, below, page, werr), "heal": heal(cls, hv), "tank": tank(cls, werr)}
+        rp = raid_points(cls)   # (2026-12-01) the page picks' two gear points, when measured; else the older readings
+        o["classes"][cls] = {"leveling": leveling(cls), "raid": rp if rp is not None else raid(cls, below, page, werr), "heal": heal(cls, hv),
+                             "tank": tank(cls, werr)}
         print(f"{cls}: {len(o['classes'][cls]['leveling'])} leveling builds, {len(o['classes'][cls]['raid'])} raid specs, "
               f"{len(o['classes'][cls]['heal'])} healer specs, tank {'yes' if o['classes'][cls]['tank'] else 'no'}", flush=True)
     # exact-tie defaults for the raid and heal lists too (Addons, 2026-11-13: a priest halfway between Holy and Discipline): the healer
@@ -979,6 +1251,17 @@ def main():
         "as measured. talent_vectors: reproduce expected within tolerance (1e-5: expected is rounded to 5 decimals). A first-order "
         "re-statement, not a new measurement.")
     o["talent_vectors"] = talent_vectors(o)
+    o["piercing_vectors"] = pierce_vectors(o)
+    o["unit_vectors"] = unit_vectors(o)
+    o["placement_vectors"] = placement_vectors(o)   # (2026-12-01) a character between a raid, heal or tank entry's two gear points
+    o["placement_note"] = ("Raid, heal and tank entries carry two gear points (gear: True Pre-BiS, Easy Pre-BiS). Place the character "
+                           "by its own items as the leveling entries do, with Easy as the low point: share = delta(Easy values, Easy "
+                           "item_stats, your summed item stats) / delta(Easy values, Easy item_stats, True item_stats), hit and "
+                           "expertise left out, clamped 0-1; values = Easy + share x (True - Easy). placement_vectors reproduce it.")   # (2026-12-01) the same item's share in the new unit and the old one: identical   # (2026-12-01) each caster entry's piercing block at P = 0, 4, 15 and 50
+    # (2026-12-01, the Addons session's shapes B-H) the record-made block: lists, unobtainable, item_values, sets, weapons,
+    # type_conditioned, ranged_haste_pct and its note (characters/addon_block.py); new keys only, so GearCheck 0.2.5 reads the file as before
+    import addon_block
+    o.update(addon_block.block())
     OUT.mkdir(exist_ok=True)
     p = OUT / "forever-gear-values.json"
     p.write_text(json.dumps(o, indent=1) + "\n", encoding="utf-8", newline="\n")

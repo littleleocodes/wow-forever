@@ -1,34 +1,33 @@
 {
- "date": "2026-11-13",
+ "date": "2026-12-01",
  "iterations": 10000,
  "seeds": [
   1,
   2
  ],
- "setting": "raid",
  "rows": [
   {
    "class": "druid",
    "spec": "Balance",
-   "build": "balance-moonkin-raid",
+   "build": "balance-eclipse-preset-raid",
    "entry": "balance-dps",
    "pawn_scale": "druid Balance",
-   "ours_dps": 727.1,
-   "pawn_dps": 529.5,
-   "ours_ahead": 0.3732,
-   "slots_differ": 14,
+   "ours_dps": 828.0,
+   "pawn_dps": 610.8,
+   "ours_ahead": 0.3557,
+   "slots_differ": 15,
    "diff": {
     "0": {
-     "pawn": "Ragefury Eyepatch",
-     "ours": "Crimson Felt Hat"
+     "pawn": "Mask of the Unforgiven",
+     "ours": "Feralheart Cowl"
     },
     "1": {
-     "pawn": "Onyxia Tooth Pendant",
-     "ours": "Choker of the Fire Lord"
+     "pawn": "Star of Mystaria",
+     "ours": "Orb of the Darkmoon"
     },
     "2": {
-     "pawn": "Soulstealer Mantle",
-     "ours": "Mantle of the Timbermaw"
+     "pawn": "Truestrike Shoulders",
+     "ours": "Feralheart Spaulders"
     },
     "3": {
      "pawn": "Heliotrope Cloak",
@@ -36,64 +35,74 @@
     },
     "4": {
      "pawn": "Stormshroud Armor",
-     "ours": "Earthpower Vest"
+     "ours": "Feralheart Vest"
+    },
+    "5": {
+     "pawn": "Blackmist Armguards",
+     "ours": "Dryad's Wrist Bindings"
     },
     "6": {
      "pawn": "Stormshroud Gloves",
-     "ours": "Gloves of Earthen Power"
+     "ours": "Feralheart Hands"
     },
     "7": {
-     "pawn": "Highlander's Lizardhide Girdle",
-     "ours": "Belt of the Archmage"
+     "pawn": "Deeproar Cord",
+     "ours": "Feralheart Sash"
     },
     "8": {
-     "pawn": "Stormshroud Pants",
+     "pawn": "Blademaster Leggings",
      "ours": "Ironfeather Leggings"
     },
     "9": {
      "pawn": "Kayser's Boots of Precision",
-     "ours": "Earthen Silk Slippers"
+     "ours": "Feralheart Galoshes"
     },
     "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Ring of Spell Power"
+     "pawn": "Don Julio's Band",
+     "ours": "Elemental Focus Band"
     },
     "11": {
-     "pawn": "Blessed Band of Light",
-     "ours": "Warden's Signet of Brilliance"
+     "pawn": "Venomvessel Ring",
+     "ours": "Rune Band of Wizardry"
     },
     "12": {
      "pawn": "Smolderweb's Eye",
-     "ours": "Talisman of Ephemeral Power"
+     "ours": "Weakness Analyzer"
     },
     "13": {
      "pawn": "Frozen Heart of the Mountain",
-     "ours": "Weakness Analyzer"
+     "ours": "Eye of the Beast"
     },
     "14": {
      "pawn": "Impervious Giant",
      "ours": "Ironbark Staff"
     }
-   }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
+   "date": "2026-12-01"
   },
   {
    "class": "druid",
    "spec": "Feral Combat",
-   "build": "feral-combat-shifting-power-raid",
+   "build": "feral-combat-open-raid",
    "entry": "feral-cat-dps",
    "pawn_scale": "druid Feral Combat",
-   "ours_dps": 905.5,
-   "pawn_dps": 786.0,
-   "ours_ahead": 0.1521,
+   "ours_dps": 1038.9,
+   "pawn_dps": 926.9,
+   "ours_ahead": 0.1208,
    "slots_differ": 14,
    "diff": {
     "0": {
-     "pawn": "Ragefury Eyepatch",
-     "ours": "Outlaw's Collar"
+     "pawn": "Mask of the Unforgiven",
+     "ours": "Feralheart Cap"
     },
     "1": {
-     "pawn": "Onyxia Tooth Pendant",
+     "pawn": "Mark of Fordring",
      "ours": "Amulet of the Darkmoon"
+    },
+    "2": {
+     "pawn": "Theramore Pauldrons",
+     "ours": "Feralheart Epaulets"
     },
     "3": {
      "pawn": "Chromatic Cloak",
@@ -104,8 +113,8 @@
      "ours": "Timbermaw Tunic"
     },
     "5": {
-     "pawn": "Rockfury Bracers",
-     "ours": "Bracers of the Eclipse"
+     "pawn": "Blackmist Armguards",
+     "ours": "Feralheart Bands"
     },
     "6": {
      "pawn": "Stormshroud Gloves",
@@ -116,34 +125,32 @@
      "ours": "Shifter's Belt"
     },
     "8": {
-     "pawn": "Stormshroud Pants",
+     "pawn": "Blademaster Leggings",
      "ours": "Warbear Woolies"
     },
     "9": {
-     "pawn": "Kayser's Boots of Precision",
-     "ours": "Dunestalker's Boots"
+     "pawn": "Apprentice's Protective Treads",
+     "ours": "Feralheart Walkers"
     },
     "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Quick Strike Ring"
+     "pawn": "Don Julio's Band",
+     "ours": "Cutthroat's Signet"
     },
     "11": {
-     "pawn": "Quick Strike Ring",
-     "ours": "Band of Earthen Might"
+     "pawn": "Magni's Will",
+     "ours": "Don Julio's Band"
     },
     "12": {
      "pawn": "Smolderweb's Eye",
-     "ours": "Hand of Justice"
+     "ours": "Blackhand's Breadth"
     },
     "13": {
      "pawn": "Frozen Heart of the Mountain",
-     "ours": "Blackhand's Breadth"
-    },
-    "14": {
-     "pawn": "Persuader",
-     "ours": "Ebon Hand"
+     "ours": "Behemoth Bones"
     }
-   }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-prebis.gear.json",
+   "date": "2026-12-01"
   },
   {
    "class": "hunter",
@@ -151,60 +158,66 @@
    "build": "beast-mastery-ml-raid",
    "entry": "bm-raid",
    "pawn_scale": "hunter Beast Mastery",
-   "ours_dps": 1028.6,
-   "pawn_dps": 937.3,
-   "ours_ahead": 0.0974,
-   "slots_differ": 12,
+   "ours_dps": 974.6,
+   "pawn_dps": 795.0,
+   "ours_ahead": 0.2258,
+   "slots_differ": 13,
    "diff": {
     "0": {
-     "pawn": "Ragefury Eyepatch",
+     "pawn": "Mask of the Unforgiven",
      "ours": "Black Dragonscale Helm"
     },
-    "2": {
-     "pawn": "Hermit's Pauldron",
-     "ours": "Theramore Pauldrons"
+    "1": {
+     "pawn": "Star of Mystaria",
+     "ours": "Pendant of Celerity"
     },
-    "3": {
-     "pawn": "Howler's Furs",
-     "ours": "Earthweave Cloak"
+    "2": {
+     "pawn": "Truestrike Shoulders",
+     "ours": "Theramore Pauldrons"
     },
     "5": {
      "pawn": "Slashclaw Bracers",
-     "ours": "Beaststalker's Bindings"
+     "ours": "Beastmaster's Bindings"
     },
     "6": {
      "pawn": "Stormshroud Gloves",
-     "ours": "Theramore Gloves"
+     "ours": "Beastmaster's Gauntlets"
     },
     "7": {
      "pawn": "Highlander's Chain Girdle",
-     "ours": "Molten Belt"
+     "ours": "Marksman's Girdle"
     },
     "8": {
-     "pawn": "Stormshroud Pants",
-     "ours": "Beaststalker's Pants"
+     "pawn": "Outrider's Chain Leggings",
+     "ours": "Sentinel's Chain Leggings"
     },
     "9": {
      "pawn": "Windreaver Greaves",
-     "ours": "Shadowcraft Boots"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Cutthroat's Signet"
+     "ours": "Beastmaster's Treads"
     },
     "11": {
-     "pawn": "Warden's Signet of Ferocity",
-     "ours": "Band of Earthen Might"
+     "pawn": "Blackstone Ring",
+     "ours": "Cutthroat's Signet"
     },
     "12": {
      "pawn": "Smolderweb's Eye",
-     "ours": "Blackhand's Breadth"
+     "ours": "Heart of Wyrmthalak"
     },
     "13": {
      "pawn": "Frozen Heart of the Mountain",
-     "ours": "Counterattack Lodestone"
+     "ours": "Blackhand's Breadth"
+    },
+    "14": {
+     "pawn": "Warmonger",
+     "ours": "Legionite Glaive"
+    },
+    "16": {
+     "pawn": "Satyr's Bow",
+     "ours": "Eaglehorn Long Bow"
     }
-   }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-prebis.gear.json",
+   "date": "2026-12-01"
   },
   {
    "class": "hunter",
@@ -212,45 +225,49 @@
    "build": "beast-marks-ml-raid",
    "entry": "bm-raid",
    "pawn_scale": "hunter Beast Mastery",
-   "ours_dps": 1015.8,
-   "pawn_dps": 923.2,
-   "ours_ahead": 0.1003,
-   "slots_differ": 11,
+   "ours_dps": 974.8,
+   "pawn_dps": 798.4,
+   "ours_ahead": 0.221,
+   "slots_differ": 14,
    "diff": {
     "0": {
-     "pawn": "Ragefury Eyepatch",
+     "pawn": "Mask of the Unforgiven",
      "ours": "Black Dragonscale Helm"
     },
+    "1": {
+     "pawn": "Star of Mystaria",
+     "ours": "Pendant of Celerity"
+    },
     "2": {
-     "pawn": "Hermit's Pauldron",
+     "pawn": "Truestrike Shoulders",
      "ours": "Theramore Pauldrons"
     },
     "3": {
      "pawn": "Howler's Furs",
-     "ours": "Earthweave Cloak"
+     "ours": "Cape of the Black Baron"
     },
     "5": {
      "pawn": "Slashclaw Bracers",
-     "ours": "Beaststalker's Bindings"
+     "ours": "Marksman Bands"
     },
     "6": {
      "pawn": "Stormshroud Gloves",
-     "ours": "Theramore Gloves"
+     "ours": "Beastmaster's Gauntlets"
     },
     "7": {
      "pawn": "Highlander's Chain Girdle",
-     "ours": "Molten Belt"
+     "ours": "Marksman's Girdle"
     },
     "8": {
-     "pawn": "Stormshroud Pants",
-     "ours": "Beaststalker's Pants"
+     "pawn": "Outrider's Chain Leggings",
+     "ours": "Sentinel's Chain Leggings"
     },
     "9": {
      "pawn": "Windreaver Greaves",
-     "ours": "Shadowcraft Boots"
+     "ours": "Beastmaster's Treads"
     },
     "11": {
-     "pawn": "Warden's Signet of Ferocity",
+     "pawn": "Blackstone Ring",
      "ours": "Cutthroat's Signet"
     },
     "12": {
@@ -259,60 +276,133 @@
     },
     "13": {
      "pawn": "Frozen Heart of the Mountain",
-     "ours": "Counterattack Lodestone"
+     "ours": "Heart of Wyrmthalak"
+    },
+    "14": {
+     "pawn": "Warmonger",
+     "ours": "Legionite Glaive"
+    },
+    "16": {
+     "pawn": "Satyr's Bow",
+     "ours": "Eaglehorn Long Bow"
     }
-   }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Survival",
+   "build": "beast-survival-sv-melee-preset-raid",
+   "entry": "survival-pet-raid",
+   "pawn_scale": "hunter Survival",
+   "ours_dps": 998.7,
+   "pawn_dps": 852.4,
+   "ours_ahead": 0.1716,
+   "slots_differ": 14,
+   "diff": {
+    "0": {
+     "pawn": "Mask of the Unforgiven",
+     "ours": "Black Dragonscale Helm"
+    },
+    "1": {
+     "pawn": "Star of Mystaria",
+     "ours": "Mark of Fordring"
+    },
+    "2": {
+     "pawn": "Truestrike Shoulders",
+     "ours": "Theramore Pauldrons"
+    },
+    "3": {
+     "pawn": "Howler's Furs",
+     "ours": "Cape of the Black Baron"
+    },
+    "5": {
+     "pawn": "Slashclaw Bracers",
+     "ours": "Windtalker's Wristguards"
+    },
+    "6": {
+     "pawn": "Stormshroud Gloves",
+     "ours": "Bloodmail Gauntlets"
+    },
+    "7": {
+     "pawn": "Marksman's Girdle",
+     "ours": "Bloodmail Belt"
+    },
+    "9": {
+     "pawn": "Windreaver Greaves",
+     "ours": "Bloodmail Boots"
+    },
+    "11": {
+     "pawn": "Blackstone Ring",
+     "ours": "Cutthroat's Signet"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Heart of Wyrmthalak"
+    },
+    "13": {
+     "pawn": "Frozen Heart of the Mountain",
+     "ours": "Highborne Research Tablet"
+    },
+    "14": {
+     "pawn": "Shadowblade",
+     "ours": "Teebu's Blazing Longsword"
+    },
+    "15": {
+     "pawn": "Heartseeker",
+     "ours": "Distracting Dagger"
+    },
+    "16": {
+     "pawn": "Satyr's Bow",
+     "ours": "Precisely Calibrated Boomstick"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-prebis.gear.json",
+   "date": "2026-12-01"
   },
   {
    "class": "hunter",
    "spec": "Marksmanship",
-   "build": "bm-mm-full-buffs-raid",
-   "entry": "mm-raid",
+   "build": "mm-lone-wolf-raid",
+   "entry": "mm-lonewolf-raid",
    "pawn_scale": "hunter Marksmanship",
-   "ours_dps": 949.0,
-   "pawn_dps": 869.4,
-   "ours_ahead": 0.0916,
+   "ours_dps": 1093.1,
+   "pawn_dps": 887.9,
+   "ours_ahead": 0.231,
    "slots_differ": 12,
    "diff": {
     "0": {
-     "pawn": "Ragefury Eyepatch",
+     "pawn": "Mask of the Unforgiven",
      "ours": "Black Dragonscale Helm"
     },
+    "1": {
+     "pawn": "Star of Mystaria",
+     "ours": "Pendant of Celerity"
+    },
     "2": {
-     "pawn": "Hermit's Pauldron",
+     "pawn": "Truestrike Shoulders",
      "ours": "Theramore Pauldrons"
     },
     "3": {
      "pawn": "Howler's Furs",
-     "ours": "Earthweave Cloak"
+     "ours": "Cape of the Black Baron"
     },
     "5": {
      "pawn": "Slashclaw Bracers",
-     "ours": "Beaststalker's Bindings"
+     "ours": "Beastmaster's Bindings"
     },
     "6": {
      "pawn": "Stormshroud Gloves",
      "ours": "Theramore Gloves"
     },
-    "7": {
-     "pawn": "Marksman's Girdle",
-     "ours": "Molten Belt"
-    },
     "8": {
-     "pawn": "Stormshroud Pants",
-     "ours": "Beaststalker's Pants"
-    },
-    "9": {
-     "pawn": "Windreaver Greaves",
-     "ours": "Shadowcraft Boots"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Cutthroat's Signet"
+     "pawn": "Blademaster Leggings",
+     "ours": "Outrider's Chain Leggings"
     },
     "11": {
-     "pawn": "Warden's Signet of Ferocity",
-     "ours": "Band of Earthen Might"
+     "pawn": "Blackstone Ring",
+     "ours": "Cutthroat's Signet"
     },
     "12": {
      "pawn": "Smolderweb's Eye",
@@ -320,186 +410,224 @@
     },
     "13": {
      "pawn": "Frozen Heart of the Mountain",
-     "ours": "Counterattack Lodestone"
+     "ours": "Heart of Wyrmthalak"
+    },
+    "14": {
+     "pawn": "Warmonger",
+     "ours": "Legionite Glaive"
+    },
+    "16": {
+     "pawn": "Satyr's Bow",
+     "ours": "Eaglehorn Long Bow"
     }
-   }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-prebis.gear.json",
+   "date": "2026-12-01"
   },
   {
    "class": "hunter",
    "spec": "Survival",
-   "build": "survival-raid",
-   "entry": "melee-dps",
+   "build": "survival-raptor-raid",
+   "entry": "survival-pet-raid",
    "pawn_scale": "hunter Survival",
-   "ours_dps": 705.8,
-   "pawn_dps": 675.2,
-   "ours_ahead": 0.0454,
+   "ours_dps": 1003.1,
+   "pawn_dps": 853.2,
+   "ours_ahead": 0.1757,
    "slots_differ": 13,
    "diff": {
     "0": {
-     "pawn": "Ragefury Eyepatch",
+     "pawn": "Mask of the Unforgiven",
      "ours": "Black Dragonscale Helm"
     },
+    "1": {
+     "pawn": "Star of Mystaria",
+     "ours": "Mark of Fordring"
+    },
     "2": {
-     "pawn": "Hermit's Pauldron",
+     "pawn": "Truestrike Shoulders",
      "ours": "Theramore Pauldrons"
     },
     "3": {
      "pawn": "Howler's Furs",
-     "ours": "Earthweave Cloak"
+     "ours": "Cape of the Black Baron"
     },
     "5": {
      "pawn": "Slashclaw Bracers",
-     "ours": "Bracers of the Eclipse"
+     "ours": "Forest Stalker's Bracers"
     },
     "6": {
      "pawn": "Stormshroud Gloves",
      "ours": "Theramore Gloves"
     },
-    "7": {
-     "pawn": "Marksman's Girdle",
-     "ours": "Highlander's Chain Girdle"
-    },
-    "8": {
-     "pawn": "Stormshroud Pants",
-     "ours": "Devilsaur Leggings"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Quick Strike Ring"
+    "9": {
+     "pawn": "Windreaver Greaves",
+     "ours": "Beastmaster's Treads"
     },
     "11": {
-     "pawn": "Warden's Signet of Ferocity",
-     "ours": "Band of Earthen Might"
+     "pawn": "Blackstone Ring",
+     "ours": "Cutthroat's Signet"
     },
     "12": {
      "pawn": "Smolderweb's Eye",
-     "ours": "Hand of Justice"
+     "ours": "Heart of Wyrmthalak"
     },
     "13": {
      "pawn": "Frozen Heart of the Mountain",
-     "ours": "Adaptive Combat Assistant"
+     "ours": "Highborne Research Tablet"
     },
     "14": {
-     "pawn": "Ironwood Blade",
-     "ours": "Blackguard"
+     "pawn": "Shadowblade",
+     "ours": "Teebu's Blazing Longsword"
     },
     "15": {
      "pawn": "Heartseeker",
-     "ours": "Ironwood Blade"
+     "ours": "Distracting Dagger"
+    },
+    "16": {
+     "pawn": "Satyr's Bow",
+     "ours": "Precisely Calibrated Boomstick"
     }
-   }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis.gear.json",
+   "date": "2026-12-01"
   },
   {
    "class": "mage",
    "spec": "Arcane",
-   "build": "arcane-blast-raid",
+   "build": "arcane-fire-raid",
    "entry": "arcane-dps",
    "pawn_scale": "mage Arcane",
-   "ours_dps": 698.8,
-   "pawn_dps": 632.9,
-   "ours_ahead": 0.1041,
-   "slots_differ": 12,
+   "ours_dps": 905.6,
+   "pawn_dps": 773.6,
+   "ours_ahead": 0.1706,
+   "slots_differ": 14,
    "diff": {
     "0": {
      "pawn": "Chief Architect's Monocle",
-     "ours": "Crimson Felt Hat"
+     "ours": "Sorcerer's Crown"
     },
     "1": {
-     "pawn": "Onyxia Tooth Pendant",
-     "ours": "Choker of the Fire Lord"
+     "pawn": "Star of Mystaria",
+     "ours": "Nacreous Shell Necklace"
     },
     "2": {
      "pawn": "Soulstealer Mantle",
-     "ours": "Mantle of the Timbermaw"
+     "ours": "Sorcerer's Mantle"
     },
     "4": {
-     "pawn": "Earthpower Vest",
+     "pawn": "Robes of Dark Summons",
      "ours": "Robe of the Archmage"
+    },
+    "5": {
+     "pawn": "Ironweave Bracers",
+     "ours": "Sorcerer's Bindings"
+    },
+    "6": {
+     "pawn": "Gloves of Spell Mastery",
+     "ours": "Sorcerer's Gauntlets"
     },
     "7": {
      "pawn": "Clutch of Andros",
      "ours": "Belt of the Archmage"
     },
-    "8": {
-     "pawn": "Magister's Leggings",
-     "ours": "Flarecore Leggings"
+    "9": {
+     "pawn": "Kayser's Boots of Precision",
+     "ours": "Sorcerer's Sandals"
     },
     "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Ring of Spell Power"
+     "pawn": "Don Julio's Band",
+     "ours": "Channeler's Ring"
     },
     "11": {
-     "pawn": "Blessed Band of Light",
-     "ours": "Ring of Spell Power"
+     "pawn": "Venomvessel Ring",
+     "ours": "Elemental Focus Band"
     },
     "12": {
      "pawn": "Smolderweb's Eye",
-     "ours": "Talisman of Ephemeral Power"
+     "ours": "Eye of the Beast"
     },
     "13": {
      "pawn": "Frozen Heart of the Mountain",
-     "ours": "Eye of the Beast"
+     "ours": "Weakness Analyzer"
     },
     "15": {
      "pawn": "Skull of Burning Shadows",
-     "ours": "Cloud Stone"
+     "ours": "Therazane's Touch"
     },
     "16": {
-     "pawn": "Wand of Arcane Potency",
-     "ours": "Brilliant Wand"
+     "pawn": "Sparklance Wand",
+     "ours": "Bonecreeper Stylus"
     }
-   }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis.gear.json",
+   "date": "2026-12-01"
   },
   {
    "class": "mage",
    "spec": "Fire",
-   "build": "fire-raid",
+   "build": "fire-open-raid",
    "entry": "fire-raid",
    "pawn_scale": "mage Fire",
-   "ours_dps": 822.2,
-   "pawn_dps": 753.3,
-   "ours_ahead": 0.0914,
-   "slots_differ": 12,
+   "ours_dps": 944.8,
+   "pawn_dps": 777.1,
+   "ours_ahead": 0.2158,
+   "slots_differ": 17,
    "diff": {
     "0": {
      "pawn": "Eye of Theradras",
-     "ours": "Crimson Felt Hat"
+     "ours": "Sorcerer's Crown"
     },
     "1": {
-     "pawn": "Onyxia Tooth Pendant",
-     "ours": "Choker of the Fire Lord"
+     "pawn": "Tempest Talisman",
+     "ours": "Nacreous Shell Necklace"
+    },
+    "2": {
+     "pawn": "Shroud of the Nathrezim",
+     "ours": "Sorcerer's Mantle"
     },
     "3": {
      "pawn": "Heliotrope Cloak",
      "ours": "Arcanoweave Cloak"
     },
     "4": {
-     "pawn": "Earthpower Vest",
+     "pawn": "Robes of Dark Summons",
      "ours": "Robe of the Archmage"
     },
+    "5": {
+     "pawn": "Ironweave Bracers",
+     "ours": "Sorcerer's Bindings"
+    },
+    "6": {
+     "pawn": "Gloves of Spell Mastery",
+     "ours": "Sorcerer's Gauntlets"
+    },
+    "7": {
+     "pawn": "Deeproar Cord",
+     "ours": "Belt of the Archmage"
+    },
     "8": {
-     "pawn": "Magister's Leggings",
-     "ours": "Flarecore Leggings"
+     "pawn": "Skullsmoke Pants",
+     "ours": "Sorcerer's Leggings"
     },
     "9": {
      "pawn": "Kayser's Boots of Precision",
-     "ours": "Fire Striders"
+     "ours": "Sorcerer's Sandals"
     },
     "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Ring of Spell Power"
+     "pawn": "Don Julio's Band",
+     "ours": "Channeler's Ring"
     },
     "11": {
-     "pawn": "Warden's Signet of Brilliance",
-     "ours": "Ring of Spell Power"
+     "pawn": "Amalgam's Band",
+     "ours": "Rune Band of Wizardry"
     },
     "12": {
      "pawn": "Smolderweb's Eye",
-     "ours": "Talisman of Ephemeral Power"
+     "ours": "Eye of the Beast"
     },
     "13": {
      "pawn": "Frozen Heart of the Mountain",
-     "ours": "Eye of the Beast"
+     "ours": "Weakness Analyzer"
     },
     "14": {
      "pawn": "Sageclaw",
@@ -507,9 +635,15 @@
     },
     "15": {
      "pawn": "Skull of Burning Shadows",
-     "ours": "Cloud Stone"
+     "ours": "Tome of Fiery Arcana"
+    },
+    "16": {
+     "pawn": "Sparklance Wand",
+     "ours": "Bonecreeper Stylus"
     }
-   }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json",
+   "date": "2026-12-01"
   },
   {
    "class": "mage",
@@ -517,835 +651,196 @@
    "build": "frost-ml-raid",
    "entry": "frost-raid",
    "pawn_scale": "mage Frost",
-   "ours_dps": 623.8,
-   "pawn_dps": 547.8,
-   "ours_ahead": 0.1387,
-   "slots_differ": 12,
-   "diff": {
-    "0": {
-     "pawn": "Chief Architect's Monocle",
-     "ours": "Crimson Felt Hat"
-    },
-    "1": {
-     "pawn": "Onyxia Tooth Pendant",
-     "ours": "Choker of the Fire Lord"
-    },
-    "2": {
-     "pawn": "Soulstealer Mantle",
-     "ours": "Mantle of the Timbermaw"
-    },
-    "4": {
-     "pawn": "Earthpower Vest",
-     "ours": "Robe of the Archmage"
-    },
-    "7": {
-     "pawn": "Clutch of Andros",
-     "ours": "Belt of the Archmage"
-    },
-    "8": {
-     "pawn": "Ironweave Pants",
-     "ours": "Flarecore Leggings"
-    },
-    "9": {
-     "pawn": "Kayser's Boots of Precision",
-     "ours": "Earthen Silk Slippers"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Ring of Spell Power"
-    },
-    "11": {
-     "pawn": "Blessed Band of Light",
-     "ours": "Ring of Spell Power"
-    },
-    "12": {
-     "pawn": "Smolderweb's Eye",
-     "ours": "Talisman of Ephemeral Power"
-    },
-    "13": {
-     "pawn": "Frozen Heart of the Mountain",
-     "ours": "Eye of the Beast"
-    },
-    "15": {
-     "pawn": "Skull of Burning Shadows",
-     "ours": "Orb of the Forgotten Seer"
-    }
-   }
-  },
-  {
-   "class": "mage",
-   "spec": "Hybrid Arcane/Frost",
-   "build": "frost-fingers-of-frost-raid",
-   "entry": "frost-raid",
-   "pawn_scale": "mage Frost",
-   "ours_dps": 597.9,
-   "pawn_dps": 513.7,
-   "ours_ahead": 0.1639,
-   "slots_differ": 12,
-   "diff": {
-    "0": {
-     "pawn": "Chief Architect's Monocle",
-     "ours": "Crimson Felt Hat"
-    },
-    "1": {
-     "pawn": "Onyxia Tooth Pendant",
-     "ours": "Choker of the Fire Lord"
-    },
-    "2": {
-     "pawn": "Soulstealer Mantle",
-     "ours": "Mantle of the Timbermaw"
-    },
-    "4": {
-     "pawn": "Earthpower Vest",
-     "ours": "Robe of the Archmage"
-    },
-    "7": {
-     "pawn": "Clutch of Andros",
-     "ours": "Belt of the Archmage"
-    },
-    "8": {
-     "pawn": "Ironweave Pants",
-     "ours": "Flarecore Leggings"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Ring of Spell Power"
-    },
-    "11": {
-     "pawn": "Blessed Band of Light",
-     "ours": "Ring of Spell Power"
-    },
-    "12": {
-     "pawn": "Smolderweb's Eye",
-     "ours": "Talisman of Ephemeral Power"
-    },
-    "13": {
-     "pawn": "Frozen Heart of the Mountain",
-     "ours": "Eye of the Beast"
-    },
-    "15": {
-     "pawn": "Skull of Burning Shadows",
-     "ours": "Cloud Stone"
-    },
-    "16": {
-     "pawn": "Wand of Biting Cold",
-     "ours": "Brilliant Wand"
-    }
-   }
-  },
-  {
-   "class": "mage",
-   "spec": "Hybrid Fire/Frost",
-   "build": "frostfire-raid",
-   "entry": "frostfire-raid",
-   "pawn_scale": "mage Fire",
-   "ours_dps": 740.5,
-   "pawn_dps": 661.1,
-   "ours_ahead": 0.1201,
-   "slots_differ": 12,
-   "diff": {
-    "0": {
-     "pawn": "Eye of Theradras",
-     "ours": "Crimson Felt Hat"
-    },
-    "1": {
-     "pawn": "Onyxia Tooth Pendant",
-     "ours": "Choker of the Fire Lord"
-    },
-    "3": {
-     "pawn": "Heliotrope Cloak",
-     "ours": "Arcanoweave Cloak"
-    },
-    "4": {
-     "pawn": "Earthpower Vest",
-     "ours": "Robe of the Archmage"
-    },
-    "8": {
-     "pawn": "Magister's Leggings",
-     "ours": "Flarecore Leggings"
-    },
-    "9": {
-     "pawn": "Kayser's Boots of Precision",
-     "ours": "Fire Striders"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Ring of Spell Power"
-    },
-    "11": {
-     "pawn": "Warden's Signet of Brilliance",
-     "ours": "Ring of Spell Power"
-    },
-    "12": {
-     "pawn": "Smolderweb's Eye",
-     "ours": "Talisman of Ephemeral Power"
-    },
-    "13": {
-     "pawn": "Frozen Heart of the Mountain",
-     "ours": "Eye of the Beast"
-    },
-    "14": {
-     "pawn": "Sageclaw",
-     "ours": "Sageblade"
-    },
-    "15": {
-     "pawn": "Skull of Burning Shadows",
-     "ours": "Cloud Stone"
-    }
-   }
-  },
-  {
-   "class": "paladin",
-   "spec": "Retribution",
-   "build": "opt-ret-dps-raid-dps",
-   "entry": "ret-dps",
-   "pawn_scale": "paladin Retribution",
-   "ours_dps": 675.6,
-   "pawn_dps": 647.8,
-   "ours_ahead": 0.0428,
-   "slots_differ": 9,
-   "diff": {
-    "2": {
-     "pawn": "Hermit's Pauldron",
-     "ours": "Highlander's Lamellar Spaulders"
-    },
-    "3": {
-     "pawn": "Howler's Furs",
-     "ours": "Arcanoweave Cloak"
-    },
-    "4": {
-     "pawn": "Tombstone Breastplate",
-     "ours": "Dawn Armor"
-    },
-    "5": {
-     "pawn": "Vambraces of the Sadist",
-     "ours": "Rockfury Bracers"
-    },
-    "7": {
-     "pawn": "Highlander's Lamellar Girdle",
-     "ours": "Marksman's Girdle"
-    },
-    "9": {
-     "pawn": "Bloodmail Boots",
-     "ours": "Highlander's Lamellar Greaves"
-    },
-    "11": {
-     "pawn": "Quick Strike Ring",
-     "ours": "Warden's Signet of Ferocity"
-    },
-    "12": {
-     "pawn": "Smolderweb's Eye",
-     "ours": "Hand of Justice"
-    },
-    "13": {
-     "pawn": "Frozen Heart of the Mountain",
-     "ours": "Talisman of Ephemeral Power"
-    }
-   }
-  },
-  {
-   "class": "priest",
-   "spec": "Hybrid Discipline/Holy",
-   "build": "smite-discipline-raid",
-   "entry": "smite-dps",
-   "pawn_scale": "priest Discipline",
-   "ours_dps": 620.3,
-   "pawn_dps": 491.0,
-   "ours_ahead": 0.2634,
-   "slots_differ": 15,
-   "diff": {
-    "0": {
-     "pawn": "Eye of Theradras",
-     "ours": "Crimson Felt Hat"
-    },
-    "1": {
-     "pawn": "Tempest Talisman",
-     "ours": "Choker of the Fire Lord"
-    },
-    "2": {
-     "pawn": "Mantle of the Timbermaw",
-     "ours": "Argent Shoulders"
-    },
-    "3": {
-     "pawn": "Heliotrope Cloak",
-     "ours": "Arcanoweave Cloak"
-    },
-    "5": {
-     "pawn": "Nethergeld Cuffs",
-     "ours": "Rockfury Bracers"
-    },
-    "6": {
-     "pawn": "Gloves of Spell Mastery",
-     "ours": "Sandworm Skin Gloves"
-    },
-    "8": {
-     "pawn": "Devout Skirt",
-     "ours": "Flarecore Leggings"
-    },
-    "9": {
-     "pawn": "Ogreseer Tower Boots",
-     "ours": "Earthen Silk Slippers"
-    },
-    "10": {
-     "pawn": "Warden's Signet of Brilliance",
-     "ours": "Ring of Spell Power"
-    },
-    "11": {
-     "pawn": "Don Mauricio's Band of Domination",
-     "ours": "Elemental Focus Band"
-    },
-    "12": {
-     "pawn": "Jewel of the Guard Captain",
-     "ours": "Talisman of Ephemeral Power"
-    },
-    "13": {
-     "pawn": "Serenity Field",
-     "ours": "Weakness Analyzer"
-    },
-    "14": {
-     "pawn": "Gift of the Elven Magi",
-     "ours": "Sageclaw"
-    },
-    "15": {
-     "pawn": "Thaurissan's Royal Scepter",
-     "ours": "Orb of the Forgotten Seer"
-    },
-    "16": {
-     "pawn": "Wand of Eternal Light",
-     "ours": "Ritssyn's Wand of Bad Mojo"
-    }
-   }
-  },
-  {
-   "class": "priest",
-   "spec": "Shadow",
-   "build": "opt-shadow-dps-raid-dps",
-   "entry": "shadow-dps",
-   "pawn_scale": "priest Shadow",
-   "ours_dps": 789.0,
-   "pawn_dps": 678.7,
-   "ours_ahead": 0.1625,
-   "slots_differ": 12,
-   "diff": {
-    "0": {
-     "pawn": "Eye of Theradras",
-     "ours": "Felcloth Hood"
-    },
-    "1": {
-     "pawn": "Onyxia Tooth Pendant",
-     "ours": "Choker of the Fire Lord"
-    },
-    "3": {
-     "pawn": "Heliotrope Cloak",
-     "ours": "Arcanoweave Cloak"
-    },
-    "8": {
-     "pawn": "Magister's Leggings",
-     "ours": "Flarecore Leggings"
-    },
-    "9": {
-     "pawn": "Kayser's Boots of Precision",
-     "ours": "Earthen Silk Slippers"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Ring of Spell Power"
-    },
-    "11": {
-     "pawn": "Blessed Band of Light",
-     "ours": "Warden's Signet of Brilliance"
-    },
-    "12": {
-     "pawn": "Smolderweb's Eye",
-     "ours": "Talisman of Ephemeral Power"
-    },
-    "13": {
-     "pawn": "Frozen Heart of the Mountain",
-     "ours": "Weakness Analyzer"
-    },
-    "14": {
-     "pawn": "Persuader",
-     "ours": "Sageclaw"
-    },
-    "15": {
-     "pawn": "Skull of Burning Shadows",
-     "ours": "Mordresh's Lifeless Skull"
-    },
-    "16": {
-     "pawn": "Wand of Eternal Light",
-     "ours": "Ritssyn's Wand of Bad Mojo"
-    }
-   }
-  },
-  {
-   "class": "rogue",
-   "spec": "Assassination",
-   "build": "assassination-seal-fate-raid",
-   "entry": "assassination-raid",
-   "pawn_scale": "rogue Assassination",
-   "ours_dps": 700.7,
-   "pawn_dps": 659.5,
-   "ours_ahead": 0.0626,
-   "slots_differ": 12,
-   "diff": {
-    "0": {
-     "pawn": "Ragefury Eyepatch",
-     "ours": "Outlaw's Collar"
-    },
-    "3": {
-     "pawn": "Howler's Furs",
-     "ours": "Earthweave Cloak"
-    },
-    "5": {
-     "pawn": "Rockfury Bracers",
-     "ours": "Bracers of the Eclipse"
-    },
-    "6": {
-     "pawn": "Stormshroud Gloves",
-     "ours": "Theramore Gloves"
-    },
-    "8": {
-     "pawn": "Stormshroud Pants",
-     "ours": "Devilsaur Leggings"
-    },
-    "9": {
-     "pawn": "Kayser's Boots of Precision",
-     "ours": "Shadowcraft Boots"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Quick Strike Ring"
-    },
-    "11": {
-     "pawn": "Quick Strike Ring",
-     "ours": "Band of Earthen Might"
-    },
-    "12": {
-     "pawn": "Smolderweb's Eye",
-     "ours": "Hand of Justice"
-    },
-    "13": {
-     "pawn": "Royal Seal of Eldre'Thalas",
-     "ours": "Counterattack Lodestone"
-    },
-    "14": {
-     "pawn": "Heartseeker",
-     "ours": "Black Amnesty"
-    },
-    "15": {
-     "pawn": "Black Amnesty",
-     "ours": "Heartseeker"
-    }
-   }
-  },
-  {
-   "class": "rogue",
-   "spec": "Combat",
-   "build": "opt-combat-daggers-raid-raid-dps",
-   "entry": "combat-daggers-raid",
-   "pawn_scale": "rogue Combat",
-   "ours_dps": 686.4,
-   "pawn_dps": 645.4,
-   "ours_ahead": 0.0636,
-   "slots_differ": 11,
-   "diff": {
-    "0": {
-     "pawn": "Ragefury Eyepatch",
-     "ours": "Outlaw's Collar"
-    },
-    "3": {
-     "pawn": "Howler's Furs",
-     "ours": "Earthweave Cloak"
-    },
-    "5": {
-     "pawn": "Rockfury Bracers",
-     "ours": "Bracers of the Eclipse"
-    },
-    "6": {
-     "pawn": "Stormshroud Gloves",
-     "ours": "Theramore Gloves"
-    },
-    "8": {
-     "pawn": "Stormshroud Pants",
-     "ours": "Devilsaur Leggings"
-    },
-    "9": {
-     "pawn": "Kayser's Boots of Precision",
-     "ours": "Shadowcraft Boots"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Warden's Signet of Ferocity"
-    },
-    "12": {
-     "pawn": "Smolderweb's Eye",
-     "ours": "Hand of Justice"
-    },
-    "13": {
-     "pawn": "Royal Seal of Eldre'Thalas",
-     "ours": "Rune of the Guard Captain"
-    },
-    "14": {
-     "pawn": "Heartseeker",
-     "ours": "Black Amnesty"
-    },
-    "15": {
-     "pawn": "Black Amnesty",
-     "ours": "Heartseeker"
-    }
-   }
-  },
-  {
-   "class": "rogue",
-   "spec": "Hybrid Assassination/Combat",
-   "build": "daggers-split-open-raid",
-   "entry": "assassination-raid",
-   "pawn_scale": "rogue Assassination",
-   "ours_dps": 801.9,
-   "pawn_dps": 756.0,
-   "ours_ahead": 0.0607,
-   "slots_differ": 12,
-   "diff": {
-    "0": {
-     "pawn": "Ragefury Eyepatch",
-     "ours": "Outlaw's Collar"
-    },
-    "3": {
-     "pawn": "Howler's Furs",
-     "ours": "Earthweave Cloak"
-    },
-    "5": {
-     "pawn": "Rockfury Bracers",
-     "ours": "Bracers of the Eclipse"
-    },
-    "6": {
-     "pawn": "Stormshroud Gloves",
-     "ours": "Theramore Gloves"
-    },
-    "8": {
-     "pawn": "Stormshroud Pants",
-     "ours": "Devilsaur Leggings"
-    },
-    "9": {
-     "pawn": "Kayser's Boots of Precision",
-     "ours": "Shadowcraft Boots"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Quick Strike Ring"
-    },
-    "11": {
-     "pawn": "Quick Strike Ring",
-     "ours": "Band of Earthen Might"
-    },
-    "12": {
-     "pawn": "Smolderweb's Eye",
-     "ours": "Hand of Justice"
-    },
-    "13": {
-     "pawn": "Royal Seal of Eldre'Thalas",
-     "ours": "Rune of the Guard Captain"
-    },
-    "14": {
-     "pawn": "Heartseeker",
-     "ours": "Black Amnesty"
-    },
-    "15": {
-     "pawn": "Black Amnesty",
-     "ours": "Heartseeker"
-    }
-   }
-  },
-  {
-   "class": "rogue",
-   "spec": "Subtlety",
-   "build": "subtlety-hemo-raid",
-   "entry": "subtlety-raid",
-   "pawn_scale": "rogue Subtlety",
-   "ours_dps": 651.9,
-   "pawn_dps": 622.6,
-   "ours_ahead": 0.047,
-   "slots_differ": 12,
-   "diff": {
-    "0": {
-     "pawn": "Ragefury Eyepatch",
-     "ours": "Outlaw's Collar"
-    },
-    "3": {
-     "pawn": "Howler's Furs",
-     "ours": "Earthweave Cloak"
-    },
-    "5": {
-     "pawn": "Rockfury Bracers",
-     "ours": "Bracers of the Eclipse"
-    },
-    "6": {
-     "pawn": "Stormshroud Gloves",
-     "ours": "Theramore Gloves"
-    },
-    "8": {
-     "pawn": "Stormshroud Pants",
-     "ours": "Devilsaur Leggings"
-    },
-    "9": {
-     "pawn": "Kayser's Boots of Precision",
-     "ours": "Shadowcraft Boots"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Quick Strike Ring"
-    },
-    "11": {
-     "pawn": "Quick Strike Ring",
-     "ours": "Warden's Signet of Ferocity"
-    },
-    "12": {
-     "pawn": "Smolderweb's Eye",
-     "ours": "Hand of Justice"
-    },
-    "13": {
-     "pawn": "Royal Seal of Eldre'Thalas",
-     "ours": "Rune of the Guard Captain"
-    },
-    "14": {
-     "pawn": "Ironwood Blade",
-     "ours": "Blackguard"
-    },
-    "15": {
-     "pawn": "Blackguard",
-     "ours": "Ironwood Blade"
-    }
-   }
-  },
-  {
-   "class": "shaman",
-   "spec": "Elemental",
-   "build": "elemental-raid",
-   "entry": "elemental-dps",
-   "pawn_scale": "shaman Elemental",
-   "ours_dps": 773.7,
-   "pawn_dps": 641.3,
-   "ours_ahead": 0.2065,
+   "ours_dps": 852.6,
+   "pawn_dps": 743.2,
+   "ours_ahead": 0.1472,
    "slots_differ": 13,
    "diff": {
     "0": {
-     "pawn": "Ragefury Eyepatch",
-     "ours": "Blue Dragonscale Helm"
+     "pawn": "Chief Architect's Monocle",
+     "ours": "Sorcerer's Crown"
     },
     "1": {
-     "pawn": "Onyxia Tooth Pendant",
-     "ours": "Choker of the Fire Lord"
+     "pawn": "Star of Mystaria",
+     "ours": "Nacreous Shell Necklace"
     },
-    "3": {
-     "pawn": "Heliotrope Cloak",
-     "ours": "Arcanoweave Cloak"
+    "2": {
+     "pawn": "Soulstealer Mantle",
+     "ours": "Sorcerer's Mantle"
     },
     "4": {
-     "pawn": "Stormshroud Armor",
-     "ours": "Earthpower Vest"
+     "pawn": "Robes of Dark Summons",
+     "ours": "Robe of the Archmage"
     },
     "5": {
-     "pawn": "Slashclaw Bracers",
-     "ours": "Rockfury Bracers"
+     "pawn": "Ironweave Bracers",
+     "ours": "Sorcerer's Bindings"
     },
     "6": {
-     "pawn": "Stormshroud Gloves",
-     "ours": "Storm Gauntlets"
+     "pawn": "Gloves of Spell Mastery",
+     "ours": "Sorcerer's Gauntlets"
     },
     "7": {
-     "pawn": "Highlander's Mail Girdle",
+     "pawn": "Clutch of Andros",
      "ours": "Belt of the Archmage"
-    },
-    "8": {
-     "pawn": "Stormshroud Pants",
-     "ours": "Ironfeather Leggings"
     },
     "9": {
      "pawn": "Kayser's Boots of Precision",
-     "ours": "Greaves of Withering Despair"
+     "ours": "Sorcerer's Sandals"
     },
     "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Ring of Spell Power"
+     "pawn": "Don Julio's Band",
+     "ours": "Rune Band of Wizardry"
     },
     "11": {
-     "pawn": "Warden's Signet of Brilliance",
-     "ours": "Ring of Spell Power"
-    },
-    "12": {
-     "pawn": "Smolderweb's Eye",
-     "ours": "Talisman of Ephemeral Power"
-    },
-    "13": {
-     "pawn": "Frozen Heart of the Mountain",
-     "ours": "Eye of the Beast"
-    }
-   }
-  },
-  {
-   "class": "shaman",
-   "spec": "Enhancement",
-   "build": "opt-enhancement-dps-raid-dps",
-   "entry": "enhancement-dps",
-   "pawn_scale": "shaman Enhancement",
-   "ours_dps": 910.8,
-   "pawn_dps": 839.3,
-   "ours_ahead": 0.0853,
-   "slots_differ": 10,
-   "diff": {
-    "0": {
-     "pawn": "Ragefury Eyepatch",
-     "ours": "Black Dragonscale Helm"
-    },
-    "2": {
-     "pawn": "Theramore Epaulets",
-     "ours": "Soulstealer Mantle"
-    },
-    "3": {
-     "pawn": "Heliotrope Cloak",
-     "ours": "Arcanoweave Cloak"
-    },
-    "4": {
-     "pawn": "Tombstone Breastplate",
-     "ours": "Magister's Robes"
-    },
-    "5": {
-     "pawn": "Slashclaw Bracers",
-     "ours": "Wildheart Bracers"
-    },
-    "7": {
-     "pawn": "Highlander's Chain Girdle",
-     "ours": "Belt of the Archmage"
-    },
-    "8": {
-     "pawn": "Stormshroud Pants",
-     "ours": "Ironfeather Leggings"
-    },
-    "11": {
-     "pawn": "Quick Strike Ring",
+     "pawn": "Venomvessel Ring",
      "ours": "Channeler's Ring"
     },
     "12": {
      "pawn": "Smolderweb's Eye",
-     "ours": "Hand of Justice"
+     "ours": "Weakness Analyzer"
     },
-    "13": {
-     "pawn": "Frozen Heart of the Mountain",
-     "ours": "Talisman of Ephemeral Power"
+    "14": {
+     "pawn": "Ironbark Staff",
+     "ours": "Elemental Mage Staff"
+    },
+    "16": {
+     "pawn": "Satyr's Touch",
+     "ours": "Wand of Biting Cold"
     }
-   }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-prebis.gear.json",
+   "date": "2026-12-01"
   },
   {
-   "class": "shaman",
-   "spec": "Hybrid Elemental/Enhancement",
-   "build": "elemental-raid-dps",
-   "entry": "elemental-dps",
-   "pawn_scale": "shaman Elemental",
-   "ours_dps": 769.5,
-   "pawn_dps": 638.6,
-   "ours_ahead": 0.205,
+   "class": "mage",
+   "spec": "Hybrid Arcane/Frost",
+   "build": "arcane-frost-open-raid",
+   "entry": "arcane-frost-raid",
+   "pawn_scale": "mage Arcane",
+   "ours_dps": 759.6,
+   "pawn_dps": 642.9,
+   "ours_ahead": 0.1815,
    "slots_differ": 14,
    "diff": {
     "0": {
-     "pawn": "Ragefury Eyepatch",
-     "ours": "Blue Dragonscale Helm"
+     "pawn": "Chief Architect's Monocle",
+     "ours": "Sorcerer's Crown"
     },
     "1": {
-     "pawn": "Onyxia Tooth Pendant",
-     "ours": "Choker of the Fire Lord"
+     "pawn": "Star of Mystaria",
+     "ours": "Nacreous Shell Necklace"
     },
     "2": {
-     "pawn": "Mantle of the Timbermaw",
-     "ours": "Theramore Shoulderguards"
+     "pawn": "Soulstealer Mantle",
+     "ours": "Sorcerer's Mantle"
+    },
+    "4": {
+     "pawn": "Robes of Dark Summons",
+     "ours": "Robe of the Archmage"
+    },
+    "5": {
+     "pawn": "Ironweave Bracers",
+     "ours": "Sorcerer's Bindings"
+    },
+    "6": {
+     "pawn": "Gloves of Spell Mastery",
+     "ours": "Sorcerer's Gauntlets"
+    },
+    "7": {
+     "pawn": "Clutch of Andros",
+     "ours": "Belt of the Archmage"
+    },
+    "9": {
+     "pawn": "Kayser's Boots of Precision",
+     "ours": "Sorcerer's Sandals"
+    },
+    "10": {
+     "pawn": "Don Julio's Band",
+     "ours": "Channeler's Ring"
+    },
+    "11": {
+     "pawn": "Venomvessel Ring",
+     "ours": "Elemental Focus Band"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Weakness Analyzer"
+    },
+    "13": {
+     "pawn": "Frozen Heart of the Mountain",
+     "ours": "Eye of the Beast"
+    },
+    "15": {
+     "pawn": "Skull of Burning Shadows",
+     "ours": "Therazane's Touch"
+    },
+    "16": {
+     "pawn": "Sparklance Wand",
+     "ours": "Bonecreeper Stylus"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Fire/Frost",
+   "build": "frostfire-ffb-raid",
+   "entry": "frostfire-raid",
+   "pawn_scale": "mage Fire",
+   "ours_dps": 871.5,
+   "pawn_dps": 703.4,
+   "ours_ahead": 0.239,
+   "slots_differ": 17,
+   "diff": {
+    "0": {
+     "pawn": "Eye of Theradras",
+     "ours": "Spellweaver's Turban"
+    },
+    "1": {
+     "pawn": "Tempest Talisman",
+     "ours": "Nacreous Shell Necklace"
+    },
+    "2": {
+     "pawn": "Shroud of the Nathrezim",
+     "ours": "Mantle of the Timbermaw"
     },
     "3": {
      "pawn": "Heliotrope Cloak",
      "ours": "Arcanoweave Cloak"
     },
     "4": {
-     "pawn": "Stormshroud Armor",
-     "ours": "Earthpower Vest"
+     "pawn": "Robes of Dark Summons",
+     "ours": "Robe of the Archmage"
     },
     "5": {
-     "pawn": "Slashclaw Bracers",
-     "ours": "Rockfury Bracers"
+     "pawn": "Ironweave Bracers",
+     "ours": "Dryad's Wrist Bindings"
     },
     "6": {
-     "pawn": "Stormshroud Gloves",
-     "ours": "Storm Gauntlets"
+     "pawn": "Gloves of Spell Mastery",
+     "ours": "Inferno Gloves"
     },
     "7": {
-     "pawn": "Highlander's Mail Girdle",
+     "pawn": "Deeproar Cord",
      "ours": "Belt of the Archmage"
     },
     "8": {
-     "pawn": "Stormshroud Pants",
-     "ours": "Ironfeather Leggings"
+     "pawn": "Skullsmoke Pants",
+     "ours": "Sorcerer's Leggings"
     },
     "9": {
      "pawn": "Kayser's Boots of Precision",
-     "ours": "Greaves of Withering Despair"
+     "ours": "Sorcerer's Sandals"
     },
     "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Ring of Spell Power"
+     "pawn": "Don Julio's Band",
+     "ours": "Elemental Focus Band"
     },
     "11": {
-     "pawn": "Warden's Signet of Brilliance",
-     "ours": "Ring of Spell Power"
-    },
-    "12": {
-     "pawn": "Smolderweb's Eye",
-     "ours": "Talisman of Ephemeral Power"
-    },
-    "13": {
-     "pawn": "Frozen Heart of the Mountain",
-     "ours": "Weakness Analyzer"
-    }
-   }
-  },
-  {
-   "class": "warlock",
-   "spec": "Affliction",
-   "build": "opt-affliction-raid-raid-dps",
-   "entry": "affliction-raid",
-   "pawn_scale": "warlock Affliction",
-   "ours_dps": 830.0,
-   "pawn_dps": 711.3,
-   "ours_ahead": 0.1669,
-   "slots_differ": 13,
-   "diff": {
-    "0": {
-     "pawn": "Eye of Theradras",
-     "ours": "Crimson Felt Hat"
-    },
-    "1": {
-     "pawn": "Onyxia Tooth Pendant",
-     "ours": "Choker of the Fire Lord"
-    },
-    "3": {
-     "pawn": "Heliotrope Cloak",
-     "ours": "Arcanoweave Cloak"
-    },
-    "4": {
-     "pawn": "Earthpower Vest",
-     "ours": "Robe of the Void"
-    },
-    "8": {
-     "pawn": "Magister's Leggings",
-     "ours": "Flarecore Leggings"
-    },
-    "9": {
-     "pawn": "Kayser's Boots of Precision",
-     "ours": "Omnicast Boots"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Ring of Spell Power"
-    },
-    "11": {
-     "pawn": "Warden's Signet of Brilliance",
-     "ours": "Ring of Spell Power"
+     "pawn": "Amalgam's Band",
+     "ours": "Channeler's Ring"
     },
     "12": {
      "pawn": "Smolderweb's Eye",
@@ -1353,72 +848,7 @@
     },
     "13": {
      "pawn": "Frozen Heart of the Mountain",
-     "ours": "Talisman of Ephemeral Power"
-    },
-    "14": {
-     "pawn": "Blade of the New Moon",
-     "ours": "Sageblade"
-    },
-    "15": {
-     "pawn": "Skull of Burning Shadows",
-     "ours": "Mordresh's Lifeless Skull"
-    },
-    "16": {
-     "pawn": "Wand of Eternal Light",
-     "ours": "Brilliant Wand"
-    }
-   }
-  },
-  {
-   "class": "warlock",
-   "spec": "Demonology",
-   "build": "demonology-ml-raid",
-   "entry": "demonology-raid",
-   "pawn_scale": "warlock Demonology",
-   "ours_dps": 858.5,
-   "pawn_dps": 766.3,
-   "ours_ahead": 0.1203,
-   "slots_differ": 13,
-   "diff": {
-    "0": {
-     "pawn": "Eye of Theradras",
-     "ours": "Crimson Felt Hat"
-    },
-    "1": {
-     "pawn": "Onyxia Tooth Pendant",
-     "ours": "Choker of the Fire Lord"
-    },
-    "3": {
-     "pawn": "Heliotrope Cloak",
-     "ours": "Arcanoweave Cloak"
-    },
-    "4": {
-     "pawn": "Earthpower Vest",
-     "ours": "Robe of the Void"
-    },
-    "8": {
-     "pawn": "Magister's Leggings",
-     "ours": "Flarecore Leggings"
-    },
-    "9": {
-     "pawn": "Kayser's Boots of Precision",
-     "ours": "Earthen Silk Slippers"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Ring of Spell Power"
-    },
-    "11": {
-     "pawn": "Warden's Signet of Brilliance",
-     "ours": "Ring of Spell Power"
-    },
-    "12": {
-     "pawn": "Smolderweb's Eye",
-     "ours": "Weakness Analyzer"
-    },
-    "13": {
-     "pawn": "Frozen Heart of the Mountain",
-     "ours": "Talisman of Ephemeral Power"
+     "ours": "Eye of the Beast"
     },
     "14": {
      "pawn": "Sageclaw",
@@ -1426,165 +856,104 @@
     },
     "15": {
      "pawn": "Skull of Burning Shadows",
-     "ours": "Mordresh's Lifeless Skull"
+     "ours": "Tome of Fiery Arcana"
     },
     "16": {
-     "pawn": "Pyric Caduceus",
-     "ours": "Brilliant Wand"
+     "pawn": "Sparklance Wand",
+     "ours": "Pyric Caduceus"
     }
-   }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-prebis.gear.json",
+   "date": "2026-12-01"
   },
   {
-   "class": "warlock",
-   "spec": "Destruction",
-   "build": "destruction-ml-raid",
-   "entry": "sb-raid",
-   "pawn_scale": "warlock Destruction",
-   "ours_dps": 814.9,
-   "pawn_dps": 706.1,
-   "ours_ahead": 0.1541,
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "build": "shockadin-holy-shock-raid",
+   "entry": "shockadin-raid",
+   "pawn_scale": "paladin Retribution",
+   "ours_dps": 923.1,
+   "pawn_dps": 805.0,
+   "ours_ahead": 0.1467,
    "slots_differ": 13,
    "diff": {
     "0": {
-     "pawn": "Eye of Theradras",
-     "ours": "Crimson Felt Hat"
+     "pawn": "Lionheart Helm",
+     "ours": "Stalwart Helm"
     },
     "1": {
-     "pawn": "Onyxia Tooth Pendant",
-     "ours": "Choker of the Fire Lord"
+     "pawn": "Star of Mystaria",
+     "ours": "Nacreous Shell Necklace"
+    },
+    "2": {
+     "pawn": "Truestrike Shoulders",
+     "ours": "Soulforge Spaulders"
     },
     "3": {
-     "pawn": "Heliotrope Cloak",
+     "pawn": "Howler's Furs",
      "ours": "Arcanoweave Cloak"
     },
     "4": {
-     "pawn": "Earthpower Vest",
-     "ours": "Robe of the Void"
+     "pawn": "Tombstone Breastplate",
+     "ours": "Soulforge Breastplate"
+    },
+    "5": {
+     "pawn": "Battleborn Armbraces",
+     "ours": "Soulforge Bracers"
+    },
+    "6": {
+     "pawn": "Stormshroud Gloves",
+     "ours": "Soulforge Gauntlets"
+    },
+    "7": {
+     "pawn": "Highlander's Lamellar Girdle",
+     "ours": "Soulforge Belt"
     },
     "8": {
-     "pawn": "Magister's Leggings",
-     "ours": "Flarecore Leggings"
+     "pawn": "Titanic Leggings",
+     "ours": "Champion's Legplates"
     },
     "9": {
-     "pawn": "Kayser's Boots of Precision",
-     "ours": "Earthen Silk Slippers"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Ring of Spell Power"
+     "pawn": "Bloodmail Boots",
+     "ours": "Soulforge Warboots"
     },
     "11": {
-     "pawn": "Warden's Signet of Brilliance",
-     "ours": "Ring of Spell Power"
-    },
-    "12": {
-     "pawn": "Smolderweb's Eye",
-     "ours": "Weakness Analyzer"
+     "pawn": "Magni's Will",
+     "ours": "Channeler's Ring"
     },
     "13": {
      "pawn": "Frozen Heart of the Mountain",
-     "ours": "Talisman of Ephemeral Power"
+     "ours": "Blackhand's Breadth"
     },
     "14": {
-     "pawn": "Sageclaw",
-     "ours": "Sageblade"
-    },
-    "15": {
-     "pawn": "Skull of Burning Shadows",
-     "ours": "Mordresh's Lifeless Skull"
-    },
-    "16": {
-     "pawn": "Pyric Caduceus",
-     "ours": "Brilliant Wand"
+     "pawn": "Treant's Bane",
+     "ours": "Blade of Hanna"
     }
-   }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-prebis.gear.json",
+   "date": "2026-12-01"
   },
   {
-   "class": "warlock",
-   "spec": "Hybrid Affliction/Destruction",
-   "build": "shadow-bolt-hybrid-open-raid",
-   "entry": "sb-raid",
-   "pawn_scale": "warlock Destruction",
-   "ours_dps": 814.9,
-   "pawn_dps": 706.1,
-   "ours_ahead": 0.1541,
-   "slots_differ": 13,
-   "diff": {
-    "0": {
-     "pawn": "Eye of Theradras",
-     "ours": "Crimson Felt Hat"
-    },
-    "1": {
-     "pawn": "Onyxia Tooth Pendant",
-     "ours": "Choker of the Fire Lord"
-    },
-    "3": {
-     "pawn": "Heliotrope Cloak",
-     "ours": "Arcanoweave Cloak"
-    },
-    "4": {
-     "pawn": "Earthpower Vest",
-     "ours": "Robe of the Void"
-    },
-    "8": {
-     "pawn": "Magister's Leggings",
-     "ours": "Flarecore Leggings"
-    },
-    "9": {
-     "pawn": "Kayser's Boots of Precision",
-     "ours": "Earthen Silk Slippers"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Ring of Spell Power"
-    },
-    "11": {
-     "pawn": "Warden's Signet of Brilliance",
-     "ours": "Ring of Spell Power"
-    },
-    "12": {
-     "pawn": "Smolderweb's Eye",
-     "ours": "Weakness Analyzer"
-    },
-    "13": {
-     "pawn": "Frozen Heart of the Mountain",
-     "ours": "Talisman of Ephemeral Power"
-    },
-    "14": {
-     "pawn": "Sageclaw",
-     "ours": "Sageblade"
-    },
-    "15": {
-     "pawn": "Skull of Burning Shadows",
-     "ours": "Mordresh's Lifeless Skull"
-    },
-    "16": {
-     "pawn": "Pyric Caduceus",
-     "ours": "Brilliant Wand"
-    }
-   }
-  },
-  {
-   "class": "warrior",
-   "spec": "Arms",
-   "build": "arms-battle-raid",
-   "entry": "arms-battle-raid",
-   "pawn_scale": "warrior Arms",
-   "ours_dps": 890.8,
-   "pawn_dps": 802.3,
-   "ours_ahead": 0.1103,
-   "slots_differ": 14,
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "build": "prot-ret-ml-raid",
+   "entry": "ret-dps",
+   "pawn_scale": "paladin Retribution",
+   "ours_dps": 815.6,
+   "pawn_dps": 690.8,
+   "ours_ahead": 0.1807,
+   "slots_differ": 11,
    "diff": {
     "1": {
-     "pawn": "Onyxia Tooth Pendant",
+     "pawn": "Star of Mystaria",
      "ours": "Mark of Fordring"
     },
     "2": {
-     "pawn": "Theramore Epaulets",
-     "ours": "Theramore Pauldrons"
+     "pawn": "Truestrike Shoulders",
+     "ours": "Soulforge Spaulders"
     },
     "3": {
-     "pawn": "Chromatic Cloak",
+     "pawn": "Howler's Furs",
      "ours": "Cape of the Black Baron"
     },
     "4": {
@@ -1592,8 +961,1088 @@
      "ours": "Timbermaw Tunic"
     },
     "5": {
-     "pawn": "Vambraces of the Sadist",
-     "ours": "Deeprock Bracers"
+     "pawn": "Battleborn Armbraces",
+     "ours": "Berserker Bracers"
+    },
+    "6": {
+     "pawn": "Stormshroud Gloves",
+     "ours": "Bloodmail Gauntlets"
+    },
+    "7": {
+     "pawn": "Highlander's Lamellar Girdle",
+     "ours": "Bloodmail Belt"
+    },
+    "11": {
+     "pawn": "Magni's Will",
+     "ours": "Don Mauricio's Band of Domination"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Heart of Wyrmthalak"
+    },
+    "13": {
+     "pawn": "Frozen Heart of the Mountain",
+     "ours": "Darkmoon Card: Maelstrom"
+    },
+    "14": {
+     "pawn": "Treant's Bane",
+     "ours": "Destiny"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "build": "retribution-unsealed-wrath-raid",
+   "entry": "ret-dps",
+   "pawn_scale": "paladin Retribution",
+   "ours_dps": 947.8,
+   "pawn_dps": 806.9,
+   "ours_ahead": 0.1747,
+   "slots_differ": 12,
+   "diff": {
+    "1": {
+     "pawn": "Star of Mystaria",
+     "ours": "Mark of Fordring"
+    },
+    "2": {
+     "pawn": "Truestrike Shoulders",
+     "ours": "Soulforge Spaulders"
+    },
+    "3": {
+     "pawn": "Howler's Furs",
+     "ours": "Arcanoweave Cloak"
+    },
+    "4": {
+     "pawn": "Tombstone Breastplate",
+     "ours": "Timbermaw Tunic"
+    },
+    "5": {
+     "pawn": "Battleborn Armbraces",
+     "ours": "Soulforge Bracers"
+    },
+    "6": {
+     "pawn": "Stormshroud Gloves",
+     "ours": "Soulforge Gauntlets"
+    },
+    "7": {
+     "pawn": "Highlander's Lamellar Girdle",
+     "ours": "Soulforge Belt"
+    },
+    "8": {
+     "pawn": "Titanic Leggings",
+     "ours": "Pristine Scorpid Leggings"
+    },
+    "9": {
+     "pawn": "Bloodmail Boots",
+     "ours": "Furbolg Berserker's Boots"
+    },
+    "11": {
+     "pawn": "Magni's Will",
+     "ours": "Channeler's Ring"
+    },
+    "13": {
+     "pawn": "Frozen Heart of the Mountain",
+     "ours": "Heart of Wyrmthalak"
+    },
+    "14": {
+     "pawn": "Treant's Bane",
+     "ours": "Destiny"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "priest",
+   "spec": "Hybrid Discipline/Holy",
+   "build": "smite-open-raid",
+   "entry": "smite-dps",
+   "pawn_scale": "priest Discipline",
+   "ours_dps": 670.6,
+   "pawn_dps": 562.6,
+   "ours_ahead": 0.1919,
+   "slots_differ": 15,
+   "diff": {
+    "0": {
+     "pawn": "Virtuous Crown",
+     "ours": "Virtuous Cowl"
+    },
+    "1": {
+     "pawn": "Tempest Talisman",
+     "ours": "Orb of the Darkmoon"
+    },
+    "2": {
+     "pawn": "Shroud of the Nathrezim",
+     "ours": "Virtuous Epaulets"
+    },
+    "3": {
+     "pawn": "Heliotrope Cloak",
+     "ours": "Arcanoweave Cloak"
+    },
+    "4": {
+     "pawn": "Virtuous Robe",
+     "ours": "Virtuous Gown"
+    },
+    "5": {
+     "pawn": "Virtuous Bracers",
+     "ours": "Dryad's Wrist Bindings"
+    },
+    "6": {
+     "pawn": "Gloves of Spell Mastery",
+     "ours": "Virtuous Hands"
+    },
+    "7": {
+     "pawn": "Deeproar Cord",
+     "ours": "Belt of the Archmage"
+    },
+    "8": {
+     "pawn": "Skullsmoke Pants",
+     "ours": "Virtuous Leggings"
+    },
+    "9": {
+     "pawn": "Virtuous Sandals",
+     "ours": "Virtuous Slippers"
+    },
+    "10": {
+     "pawn": "Amalgam's Band",
+     "ours": "Elemental Focus Band"
+    },
+    "11": {
+     "pawn": "Band of Rumination",
+     "ours": "Songstone of Ironforge"
+    },
+    "12": {
+     "pawn": "Jewel of the Guard Captain",
+     "ours": "Weakness Analyzer"
+    },
+    "13": {
+     "pawn": "Royal Seal of Eldre'Thalas",
+     "ours": "Briarwood Reed"
+    },
+    "16": {
+     "pawn": "Sparklance Wand",
+     "ours": "Bonecreeper Stylus"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "priest",
+   "spec": "Shadow",
+   "build": "shadow-ml-raid",
+   "entry": "shadow-dps",
+   "pawn_scale": "priest Shadow",
+   "ours_dps": 832.9,
+   "pawn_dps": 752.4,
+   "ours_ahead": 0.1069,
+   "slots_differ": 14,
+   "diff": {
+    "0": {
+     "pawn": "Virtuous Crown",
+     "ours": "Virtuous Cowl"
+    },
+    "1": {
+     "pawn": "Star of Mystaria",
+     "ours": "Dark Advisor's Pendant"
+    },
+    "2": {
+     "pawn": "Shroud of the Nathrezim",
+     "ours": "Virtuous Epaulets"
+    },
+    "3": {
+     "pawn": "Heliotrope Cloak",
+     "ours": "Arcanoweave Cloak"
+    },
+    "4": {
+     "pawn": "Robes of Dark Summons",
+     "ours": "Robe of Winter Night"
+    },
+    "5": {
+     "pawn": "Ironweave Bracers",
+     "ours": "Dryad's Wrist Bindings"
+    },
+    "7": {
+     "pawn": "Deeproar Cord",
+     "ours": "Belt of the Archmage"
+    },
+    "8": {
+     "pawn": "Skullsmoke Pants",
+     "ours": "Leggings of Torment"
+    },
+    "9": {
+     "pawn": "Kayser's Boots of Precision",
+     "ours": "Virtuous Slippers"
+    },
+    "10": {
+     "pawn": "Don Julio's Band",
+     "ours": "Don Rodrigo's Band"
+    },
+    "11": {
+     "pawn": "Amalgam's Band",
+     "ours": "Songstone of Ironforge"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Weakness Analyzer"
+    },
+    "13": {
+     "pawn": "Frozen Heart of the Mountain",
+     "ours": "Eye of the Beast"
+    },
+    "16": {
+     "pawn": "Sparklance Wand",
+     "ours": "Skul's Ghastly Touch"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "rogue",
+   "spec": "Assassination",
+   "build": "assassination-open-raid",
+   "entry": "assassination-raid",
+   "pawn_scale": "rogue Assassination",
+   "ours_dps": 885.5,
+   "pawn_dps": 771.0,
+   "ours_ahead": 0.1485,
+   "slots_differ": 12,
+   "diff": {
+    "0": {
+     "pawn": "Mask of the Unforgiven",
+     "ours": "Darkmantle Cap"
+    },
+    "2": {
+     "pawn": "Truestrike Shoulders",
+     "ours": "Stormshroud Shoulders"
+    },
+    "3": {
+     "pawn": "Howler's Furs",
+     "ours": "Cape of the Black Baron"
+    },
+    "4": {
+     "pawn": "Dawn Armor",
+     "ours": "Darkmantle Tunic"
+    },
+    "5": {
+     "pawn": "Blackmist Armguards",
+     "ours": "Darkmantle Bracers"
+    },
+    "8": {
+     "pawn": "Blademaster Leggings",
+     "ours": "Stormshroud Pants"
+    },
+    "9": {
+     "pawn": "Apprentice's Protective Treads",
+     "ours": "Darkmantle Footpads"
+    },
+    "11": {
+     "pawn": "Painweaver Band",
+     "ours": "Cutthroat's Signet"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Heart of Wyrmthalak"
+    },
+    "13": {
+     "pawn": "Royal Seal of Eldre'Thalas",
+     "ours": "Darkmoon Card: Maelstrom"
+    },
+    "14": {
+     "pawn": "Heartseeker",
+     "ours": "Felstriker"
+    },
+    "15": {
+     "pawn": "Shadowblade",
+     "ours": "Distracting Dagger"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-assassination-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "build": "combat-venom-preset-raid",
+   "entry": "combat-swords-raid",
+   "pawn_scale": "rogue Combat",
+   "ours_dps": 864.2,
+   "pawn_dps": 762.0,
+   "ours_ahead": 0.1341,
+   "slots_differ": 12,
+   "diff": {
+    "0": {
+     "pawn": "Mask of the Unforgiven",
+     "ours": "Darkmantle Cap"
+    },
+    "2": {
+     "pawn": "Truestrike Shoulders",
+     "ours": "Darkmantle Spaulders"
+    },
+    "5": {
+     "pawn": "Blackmist Armguards",
+     "ours": "Darkmantle Bracers"
+    },
+    "6": {
+     "pawn": "Stormshroud Gloves",
+     "ours": "Devilsaur Gauntlets"
+    },
+    "8": {
+     "pawn": "Blademaster Leggings",
+     "ours": "Devilsaur Leggings"
+    },
+    "9": {
+     "pawn": "Apprentice's Protective Treads",
+     "ours": "Darkmantle Footpads"
+    },
+    "11": {
+     "pawn": "Painweaver Band",
+     "ours": "Cutthroat's Signet"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Heart of Wyrmthalak"
+    },
+    "13": {
+     "pawn": "Royal Seal of Eldre'Thalas",
+     "ours": "Darkmoon Card: Maelstrom"
+    },
+    "14": {
+     "pawn": "Krol Blade",
+     "ours": "Teebu's Blazing Longsword"
+    },
+    "15": {
+     "pawn": "Heartseeker",
+     "ours": "Felstriker"
+    },
+    "16": {
+     "pawn": "Satyr's Bow",
+     "ours": "Precisely Calibrated Boomstick"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Combat",
+   "build": "daggers-split-open-raid",
+   "entry": "combat-daggers-raid",
+   "pawn_scale": "rogue Assassination",
+   "ours_dps": 857.0,
+   "pawn_dps": 763.4,
+   "ours_ahead": 0.1227,
+   "slots_differ": 12,
+   "diff": {
+    "0": {
+     "pawn": "Mask of the Unforgiven",
+     "ours": "Darkmantle Cap"
+    },
+    "2": {
+     "pawn": "Truestrike Shoulders",
+     "ours": "Darkmantle Spaulders"
+    },
+    "3": {
+     "pawn": "Howler's Furs",
+     "ours": "Cape of the Black Baron"
+    },
+    "5": {
+     "pawn": "Blackmist Armguards",
+     "ours": "Darkmantle Bracers"
+    },
+    "6": {
+     "pawn": "Stormshroud Gloves",
+     "ours": "Devilsaur Gauntlets"
+    },
+    "8": {
+     "pawn": "Blademaster Leggings",
+     "ours": "Devilsaur Leggings"
+    },
+    "9": {
+     "pawn": "Apprentice's Protective Treads",
+     "ours": "Darkmantle Footpads"
+    },
+    "11": {
+     "pawn": "Painweaver Band",
+     "ours": "Cutthroat's Signet"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Heart of Wyrmthalak"
+    },
+    "13": {
+     "pawn": "Royal Seal of Eldre'Thalas",
+     "ours": "Darkmoon Card: Maelstrom"
+    },
+    "14": {
+     "pawn": "Heartseeker",
+     "ours": "Felstriker"
+    },
+    "15": {
+     "pawn": "Shadowblade",
+     "ours": "Distracting Dagger"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-combat-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Subtlety",
+   "build": "hybrid-assassination-subtlety-open-raid",
+   "entry": "subtlety-raid",
+   "pawn_scale": "rogue Assassination",
+   "ours_dps": 871.1,
+   "pawn_dps": 776.6,
+   "ours_ahead": 0.1217,
+   "slots_differ": 13,
+   "diff": {
+    "0": {
+     "pawn": "Mask of the Unforgiven",
+     "ours": "Darkmantle Cap"
+    },
+    "2": {
+     "pawn": "Truestrike Shoulders",
+     "ours": "Darkmantle Spaulders"
+    },
+    "3": {
+     "pawn": "Howler's Furs",
+     "ours": "Cape of the Black Baron"
+    },
+    "4": {
+     "pawn": "Dawn Armor",
+     "ours": "Darkmantle Tunic"
+    },
+    "5": {
+     "pawn": "Blackmist Armguards",
+     "ours": "Darkmantle Bracers"
+    },
+    "6": {
+     "pawn": "Stormshroud Gloves",
+     "ours": "Darkmantle Grips"
+    },
+    "8": {
+     "pawn": "Blademaster Leggings",
+     "ours": "Outrider's Leather Pants"
+    },
+    "9": {
+     "pawn": "Apprentice's Protective Treads",
+     "ours": "Darkmantle Footpads"
+    },
+    "11": {
+     "pawn": "Painweaver Band",
+     "ours": "Cutthroat's Signet"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Heart of Wyrmthalak"
+    },
+    "13": {
+     "pawn": "Royal Seal of Eldre'Thalas",
+     "ours": "Darkmoon Card: Maelstrom"
+    },
+    "14": {
+     "pawn": "Krol Blade",
+     "ours": "Teebu's Blazing Longsword"
+    },
+    "15": {
+     "pawn": "Assassination Blade",
+     "ours": "Dragon's Call"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "rogue",
+   "spec": "Subtlety",
+   "build": "subtlety-ml-raid",
+   "entry": "subtlety-raid",
+   "pawn_scale": "rogue Subtlety",
+   "ours_dps": 892.3,
+   "pawn_dps": 789.7,
+   "ours_ahead": 0.1299,
+   "slots_differ": 12,
+   "diff": {
+    "0": {
+     "pawn": "Mask of the Unforgiven",
+     "ours": "Darkmantle Cap"
+    },
+    "2": {
+     "pawn": "Truestrike Shoulders",
+     "ours": "Darkmantle Spaulders"
+    },
+    "5": {
+     "pawn": "Blackmist Armguards",
+     "ours": "Darkmantle Bracers"
+    },
+    "6": {
+     "pawn": "Stormshroud Gloves",
+     "ours": "Devilsaur Gauntlets"
+    },
+    "8": {
+     "pawn": "Blademaster Leggings",
+     "ours": "Devilsaur Leggings"
+    },
+    "9": {
+     "pawn": "Apprentice's Protective Treads",
+     "ours": "Darkmantle Footpads"
+    },
+    "11": {
+     "pawn": "Painweaver Band",
+     "ours": "Cutthroat's Signet"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Darkmoon Card: Maelstrom"
+    },
+    "13": {
+     "pawn": "Royal Seal of Eldre'Thalas",
+     "ours": "Heart of Wyrmthalak"
+    },
+    "14": {
+     "pawn": "Heartseeker",
+     "ours": "Felstriker"
+    },
+    "15": {
+     "pawn": "Shadowblade",
+     "ours": "Distracting Dagger"
+    },
+    "16": {
+     "pawn": "Satyr's Bow",
+     "ours": "Precisely Calibrated Boomstick"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-subtlety-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "shaman",
+   "spec": "Elemental",
+   "build": "opt-elemental-dps-raid-dps",
+   "entry": "elemental-dps",
+   "pawn_scale": "shaman Elemental",
+   "ours_dps": 857.6,
+   "pawn_dps": 727.3,
+   "ours_ahead": 0.1791,
+   "slots_differ": 14,
+   "diff": {
+    "0": {
+     "pawn": "Mask of the Unforgiven",
+     "ours": "Coif of The Five Thunders"
+    },
+    "1": {
+     "pawn": "Tempest Talisman",
+     "ours": "Nacreous Shell Necklace"
+    },
+    "2": {
+     "pawn": "Shroud of the Nathrezim",
+     "ours": "Pauldrons of The Five Thunders"
+    },
+    "3": {
+     "pawn": "Heliotrope Cloak",
+     "ours": "Arcanoweave Cloak"
+    },
+    "4": {
+     "pawn": "Stormshroud Armor",
+     "ours": "Vest of The Five Thunders"
+    },
+    "5": {
+     "pawn": "Slashclaw Bracers",
+     "ours": "Bindings of The Five Thunders"
+    },
+    "6": {
+     "pawn": "Skyfury Gauntlets",
+     "ours": "Gauntlets of The Five Thunders"
+    },
+    "7": {
+     "pawn": "Deeproar Cord",
+     "ours": "Belt of the Archmage"
+    },
+    "8": {
+     "pawn": "Stormshroud Pants",
+     "ours": "Ironfeather Leggings"
+    },
+    "9": {
+     "pawn": "Apprentice's Protective Treads",
+     "ours": "Slippers of The Five Thunders"
+    },
+    "10": {
+     "pawn": "Don Julio's Band",
+     "ours": "Rune Band of Wizardry"
+    },
+    "11": {
+     "pawn": "Amalgam's Band",
+     "ours": "Channeler's Ring"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Eye of the Beast"
+    },
+    "13": {
+     "pawn": "Frozen Heart of the Mountain",
+     "ours": "Weakness Analyzer"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "build": "enhancement-open-raid",
+   "entry": "enhancement-dps",
+   "pawn_scale": "shaman Enhancement",
+   "ours_dps": 964.6,
+   "pawn_dps": 873.4,
+   "ours_ahead": 0.1043,
+   "slots_differ": 13,
+   "diff": {
+    "0": {
+     "pawn": "Mask of the Unforgiven",
+     "ours": "Face of The Five Thunders"
+    },
+    "2": {
+     "pawn": "Shroud of the Nathrezim",
+     "ours": "Pauldrons of The Five Thunders"
+    },
+    "3": {
+     "pawn": "Heliotrope Cloak",
+     "ours": "Arcanoweave Cloak"
+    },
+    "4": {
+     "pawn": "Tombstone Breastplate",
+     "ours": "Chain of The Five Thunders"
+    },
+    "5": {
+     "pawn": "Slashclaw Bracers",
+     "ours": "Bands of The Five Thunders"
+    },
+    "6": {
+     "pawn": "Skyfury Gauntlets",
+     "ours": "Fists of The Five Thunders"
+    },
+    "7": {
+     "pawn": "Highlander's Chain Girdle",
+     "ours": "Girdle of The Five Thunders"
+    },
+    "8": {
+     "pawn": "Stormshroud Pants",
+     "ours": "Pristine Scorpid Leggings"
+    },
+    "9": {
+     "pawn": "Apprentice's Protective Treads",
+     "ours": "Bloodmail Boots"
+    },
+    "11": {
+     "pawn": "Magni's Will",
+     "ours": "Channeler's Ring"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Darkmoon Card: Maelstrom"
+    },
+    "13": {
+     "pawn": "Frozen Heart of the Mountain",
+     "ours": "Heart of Wyrmthalak"
+    },
+    "14": {
+     "pawn": "Treant's Bane",
+     "ours": "The Unstoppable Force"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-enhancement-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "build": "elemental-enhancement-ml-raid",
+   "entry": "enhancement-dps",
+   "pawn_scale": "shaman Enhancement",
+   "ours_dps": 953.8,
+   "pawn_dps": 855.4,
+   "ours_ahead": 0.1149,
+   "slots_differ": 14,
+   "diff": {
+    "0": {
+     "pawn": "Mask of the Unforgiven",
+     "ours": "Black Dragonscale Helm"
+    },
+    "2": {
+     "pawn": "Shroud of the Nathrezim",
+     "ours": "Spaulders of The Five Thunders"
+    },
+    "3": {
+     "pawn": "Heliotrope Cloak",
+     "ours": "Arcanoweave Cloak"
+    },
+    "4": {
+     "pawn": "Tombstone Breastplate",
+     "ours": "Chain of The Five Thunders"
+    },
+    "5": {
+     "pawn": "Slashclaw Bracers",
+     "ours": "Bands of The Five Thunders"
+    },
+    "6": {
+     "pawn": "Skyfury Gauntlets",
+     "ours": "Fists of The Five Thunders"
+    },
+    "7": {
+     "pawn": "Highlander's Chain Girdle",
+     "ours": "Cord of The Five Thunders"
+    },
+    "8": {
+     "pawn": "Stormshroud Pants",
+     "ours": "Pristine Scorpid Leggings"
+    },
+    "9": {
+     "pawn": "Apprentice's Protective Treads",
+     "ours": "Treads of The Five Thunders"
+    },
+    "10": {
+     "pawn": "Don Julio's Band",
+     "ours": "Channeler's Ring"
+    },
+    "11": {
+     "pawn": "Magni's Will",
+     "ours": "Don Julio's Band"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Heart of Wyrmthalak"
+    },
+    "13": {
+     "pawn": "Frozen Heart of the Mountain",
+     "ours": "Darkmoon Card: Maelstrom"
+    },
+    "14": {
+     "pawn": "Treant's Bane",
+     "ours": "The Blackrock Slicer"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-hybrid-elemental-enhancement-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "warlock",
+   "spec": "Affliction",
+   "build": "affliction-wrack-raid",
+   "entry": "affliction-wrack-raid",
+   "pawn_scale": "warlock Affliction",
+   "ours_dps": 1008.9,
+   "pawn_dps": 822.5,
+   "ours_ahead": 0.2267,
+   "slots_differ": 15,
+   "diff": {
+    "0": {
+     "pawn": "Eye of Theradras",
+     "ours": "Spellweaver's Turban"
+    },
+    "1": {
+     "pawn": "Star of Mystaria",
+     "ours": "Orb of the Darkmoon"
+    },
+    "2": {
+     "pawn": "Shroud of the Nathrezim",
+     "ours": "Mantle of the Timbermaw"
+    },
+    "3": {
+     "pawn": "Heliotrope Cloak",
+     "ours": "Arcanoweave Cloak"
+    },
+    "4": {
+     "pawn": "Robes of Dark Summons",
+     "ours": "Robe of the Void"
+    },
+    "5": {
+     "pawn": "Ironweave Bracers",
+     "ours": "Dryad's Wrist Bindings"
+    },
+    "6": {
+     "pawn": "Gloves of Spell Mastery",
+     "ours": "Felcloth Gloves"
+    },
+    "7": {
+     "pawn": "Deeproar Cord",
+     "ours": "Belt of the Archmage"
+    },
+    "8": {
+     "pawn": "Skullsmoke Pants",
+     "ours": "Leggings of Torment"
+    },
+    "9": {
+     "pawn": "Kayser's Boots of Precision",
+     "ours": "Omnicast Boots"
+    },
+    "10": {
+     "pawn": "Don Julio's Band",
+     "ours": "Elemental Focus Band"
+    },
+    "11": {
+     "pawn": "Amalgam's Band",
+     "ours": "Don Mauricio's Band of Domination"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Weakness Analyzer"
+    },
+    "13": {
+     "pawn": "Frozen Heart of the Mountain",
+     "ours": "Royal Seal of Eldre'Thalas"
+    },
+    "16": {
+     "pawn": "Sparklance Wand",
+     "ours": "Skul's Ghastly Touch"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "warlock",
+   "spec": "Demonology",
+   "build": "demonology-ml-raid",
+   "entry": "demonology-raid",
+   "pawn_scale": "warlock Demonology",
+   "ours_dps": 960.0,
+   "pawn_dps": 833.9,
+   "ours_ahead": 0.1512,
+   "slots_differ": 14,
+   "diff": {
+    "0": {
+     "pawn": "Eye of Theradras",
+     "ours": "Spellweaver's Turban"
+    },
+    "1": {
+     "pawn": "Star of Mystaria",
+     "ours": "Nacreous Shell Necklace"
+    },
+    "2": {
+     "pawn": "Shroud of the Nathrezim",
+     "ours": "Mantle of the Timbermaw"
+    },
+    "3": {
+     "pawn": "Heliotrope Cloak",
+     "ours": "Arcanoweave Cloak"
+    },
+    "4": {
+     "pawn": "Robes of Dark Summons",
+     "ours": "Robe of the Void"
+    },
+    "5": {
+     "pawn": "Ironweave Bracers",
+     "ours": "Dryad's Wrist Bindings"
+    },
+    "7": {
+     "pawn": "Deeproar Cord",
+     "ours": "Belt of the Archmage"
+    },
+    "8": {
+     "pawn": "Skullsmoke Pants",
+     "ours": "Outrider's Silk Leggings"
+    },
+    "9": {
+     "pawn": "Kayser's Boots of Precision",
+     "ours": "Omnicast Boots"
+    },
+    "10": {
+     "pawn": "Don Julio's Band",
+     "ours": "Channeler's Ring"
+    },
+    "11": {
+     "pawn": "Amalgam's Band",
+     "ours": "Rune Band of Wizardry"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Eye of the Beast"
+    },
+    "13": {
+     "pawn": "Frozen Heart of the Mountain",
+     "ours": "Weakness Analyzer"
+    },
+    "16": {
+     "pawn": "Sparklance Wand",
+     "ours": "Bonecreeper Stylus"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-demonology-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "warlock",
+   "spec": "Destruction",
+   "build": "destruction-succubus-raid",
+   "entry": "destro-raid",
+   "pawn_scale": "warlock Destruction",
+   "ours_dps": 940.8,
+   "pawn_dps": 802.6,
+   "ours_ahead": 0.1721,
+   "slots_differ": 15,
+   "diff": {
+    "0": {
+     "pawn": "Eye of Theradras",
+     "ours": "Spellweaver's Turban"
+    },
+    "1": {
+     "pawn": "Tempest Talisman",
+     "ours": "Orb of the Darkmoon"
+    },
+    "2": {
+     "pawn": "Shroud of the Nathrezim",
+     "ours": "Mantle of the Timbermaw"
+    },
+    "3": {
+     "pawn": "Heliotrope Cloak",
+     "ours": "Arcanoweave Cloak"
+    },
+    "4": {
+     "pawn": "Robes of Dark Summons",
+     "ours": "Robe of the Void"
+    },
+    "5": {
+     "pawn": "Ironweave Bracers",
+     "ours": "Dryad's Wrist Bindings"
+    },
+    "7": {
+     "pawn": "Deeproar Cord",
+     "ours": "Belt of the Archmage"
+    },
+    "8": {
+     "pawn": "Skullsmoke Pants",
+     "ours": "Outrider's Silk Leggings"
+    },
+    "9": {
+     "pawn": "Kayser's Boots of Precision",
+     "ours": "Omnicast Boots"
+    },
+    "10": {
+     "pawn": "Don Julio's Band",
+     "ours": "Rune Band of Wizardry"
+    },
+    "11": {
+     "pawn": "Amalgam's Band",
+     "ours": "Channeler's Ring"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Weakness Analyzer"
+    },
+    "13": {
+     "pawn": "Frozen Heart of the Mountain",
+     "ours": "Eye of the Beast"
+    },
+    "14": {
+     "pawn": "Ironbark Staff",
+     "ours": "Ironbark Staff"
+    },
+    "16": {
+     "pawn": "Sparklance Wand",
+     "ours": "Bonecreeper Stylus"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "warlock",
+   "spec": "Hybrid Affliction/Destruction",
+   "build": "opt-affliction-raid-raid-dps",
+   "entry": "affliction-raid",
+   "pawn_scale": "warlock Affliction",
+   "ours_dps": 865.1,
+   "pawn_dps": 737.5,
+   "ours_ahead": 0.173,
+   "slots_differ": 14,
+   "diff": {
+    "0": {
+     "pawn": "Eye of Theradras",
+     "ours": "Spellweaver's Turban"
+    },
+    "1": {
+     "pawn": "Star of Mystaria",
+     "ours": "Orb of the Darkmoon"
+    },
+    "2": {
+     "pawn": "Shroud of the Nathrezim",
+     "ours": "Mantle of the Timbermaw"
+    },
+    "3": {
+     "pawn": "Heliotrope Cloak",
+     "ours": "Arcanoweave Cloak"
+    },
+    "4": {
+     "pawn": "Robes of Dark Summons",
+     "ours": "Robe of the Void"
+    },
+    "5": {
+     "pawn": "Ironweave Bracers",
+     "ours": "Dryad's Wrist Bindings"
+    },
+    "7": {
+     "pawn": "Deeproar Cord",
+     "ours": "Belt of the Archmage"
+    },
+    "8": {
+     "pawn": "Skullsmoke Pants",
+     "ours": "Leggings of Torment"
+    },
+    "9": {
+     "pawn": "Kayser's Boots of Precision",
+     "ours": "Omnicast Boots"
+    },
+    "10": {
+     "pawn": "Don Julio's Band",
+     "ours": "Elemental Focus Band"
+    },
+    "11": {
+     "pawn": "Amalgam's Band",
+     "ours": "Channeler's Ring"
+    },
+    "12": {
+     "pawn": "Smolderweb's Eye",
+     "ours": "Eye of the Beast"
+    },
+    "13": {
+     "pawn": "Frozen Heart of the Mountain",
+     "ours": "Weakness Analyzer"
+    },
+    "16": {
+     "pawn": "Sparklance Wand",
+     "ours": "Bonecreeper Stylus"
+    }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-prebis.gear.json",
+   "date": "2026-12-01"
+  },
+  {
+   "class": "warrior",
+   "spec": "Arms",
+   "build": "arms-battle-raid",
+   "entry": "arms-battle-raid",
+   "pawn_scale": "warrior Arms",
+   "ours_dps": 947.8,
+   "pawn_dps": 769.8,
+   "ours_ahead": 0.2312,
+   "slots_differ": 11,
+   "diff": {
+    "2": {
+     "pawn": "Truestrike Shoulders",
+     "ours": "Theramore Pauldrons"
+    },
+    "3": {
+     "pawn": "Chromatic Cloak",
+     "ours": "Howler's Furs"
+    },
+    "4": {
+     "pawn": "Tombstone Breastplate",
+     "ours": "Timbermaw Tunic"
     },
     "6": {
      "pawn": "Stormshroud Gloves",
@@ -1604,100 +2053,101 @@
      "ours": "Valiant's Waistguard"
     },
     "9": {
-     "pawn": "Bloodmail Boots",
-     "ours": "Dunestalker's Boots"
-    },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Quick Strike Ring"
+     "pawn": "Apprentice's Protective Treads",
+     "ours": "Battleboots of Heroism"
     },
     "11": {
-     "pawn": "Quick Strike Ring",
-     "ours": "Band of Earthen Might"
+     "pawn": "Magni's Will",
+     "ours": "Painweaver Band"
     },
     "12": {
      "pawn": "Smolderweb's Eye",
-     "ours": "Hand of Justice"
+     "ours": "Darkmoon Card: Maelstrom"
     },
     "13": {
      "pawn": "Frozen Heart of the Mountain",
-     "ours": "Smolderweb's Eye"
+     "ours": "Heart of Wyrmthalak"
     },
     "14": {
-     "pawn": "Fist of Cenarius",
-     "ours": "Nightfall"
+     "pawn": "Treant's Bane",
+     "ours": "Destiny"
     },
     "16": {
      "pawn": "Satyr's Bow",
-     "ours": "Riphook"
+     "ours": "Bloodseeker"
     }
-   }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis.gear.json",
+   "date": "2026-12-01"
   },
   {
    "class": "warrior",
    "spec": "Fury",
-   "build": "fury-open-raid",
+   "build": "fury-dual-wield-open-raid",
    "entry": "fury-dw-raid",
    "pawn_scale": "warrior Fury",
-   "ours_dps": 799.8,
-   "pawn_dps": 792.9,
-   "ours_ahead": 0.0087,
+   "ours_dps": 995.9,
+   "pawn_dps": 891.3,
+   "ours_ahead": 0.1174,
    "slots_differ": 13,
    "diff": {
-    "1": {
-     "pawn": "Onyxia Tooth Pendant",
-     "ours": "Mark of Fordring"
-    },
     "2": {
-     "pawn": "Theramore Spaulders",
+     "pawn": "Truestrike Shoulders",
      "ours": "Theramore Pauldrons"
     },
     "3": {
      "pawn": "Chromatic Cloak",
-     "ours": "Cape of the Black Baron"
+     "ours": "Howler's Furs"
     },
     "4": {
      "pawn": "Tombstone Breastplate",
      "ours": "Timbermaw Tunic"
     },
     "5": {
-     "pawn": "Vambraces of the Sadist",
-     "ours": "Deeprock Bracers"
+     "pawn": "Battleborn Armbraces",
+     "ours": "Forest Stalker's Bracers"
+    },
+    "6": {
+     "pawn": "Stormshroud Gloves",
+     "ours": "Theramore Gauntlets"
     },
     "7": {
      "pawn": "Highlander's Plate Girdle",
      "ours": "Valiant's Waistguard"
     },
-    "10": {
-     "pawn": "Band of Earthen Might",
-     "ours": "Quick Strike Ring"
+    "9": {
+     "pawn": "Apprentice's Protective Treads",
+     "ours": "Furbolg Berserker's Boots"
     },
     "11": {
-     "pawn": "Quick Strike Ring",
-     "ours": "Band of Earthen Might"
+     "pawn": "Magni's Will",
+     "ours": "Cutthroat's Signet"
     },
     "12": {
      "pawn": "Smolderweb's Eye",
-     "ours": "Hand of Justice"
+     "ours": "Heart of Wyrmthalak"
     },
     "13": {
      "pawn": "Frozen Heart of the Mountain",
-     "ours": "Adaptive Combat Assistant"
+     "ours": "Darkmoon Card: Maelstrom"
     },
     "14": {
      "pawn": "Persuader",
-     "ours": "Blackguard"
+     "ours": "Ironfoe"
     },
     "15": {
-     "pawn": "Ironwood Blade",
+     "pawn": "Heartseeker",
      "ours": "Persuader"
     },
     "16": {
      "pawn": "Satyr's Bow",
-     "ours": "Riphook"
+     "ours": "Blackcrow"
     }
-   }
+   },
+   "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-prebis.gear.json",
+   "date": "2026-12-01"
   }
  ],
+ "setting": "the page setting; each page pick in its True Pre-BiS list set against Pawn's pick from the same True Pre-BiS pool",
  "pawn": "Pawn 2.14.2, ClassicHawsJon.lua Forever weights"
 }

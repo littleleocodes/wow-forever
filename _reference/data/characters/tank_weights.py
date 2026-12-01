@@ -52,6 +52,9 @@ def main():
     ap.add_argument("--sta-base", type=float, default=105, help="the race and class's base Stamina at 60 (Human paladin about 105)")
     ap.add_argument("--agi-base", type=float, default=65, help="base Agility at 60 (Human paladin about 65)")
     ap.add_argument("--armor-mult", type=float, default=1.10, help="Toughness' bonus on the items' armor (5/5: 10%%)")
+    ap.add_argument("--out", help="(2026-12-01) the file name under weights/ (default <class>-tank.json; the Easy point: <class>-tank-easy.json)")
+    ap.add_argument("--gear", help="(2026-12-01, the add-on order) a set file to wear in place of the entry's standard set (the class's True "
+                                   "Pre-BiS tank list set); also measures hit below the cap in it")
     a = ap.parse_args()
     repo = setup.checkout()
     entry = R.SPECS[a.cls][a.entry]
@@ -60,8 +63,9 @@ def main():
     flat = {n: r for items in b["allocation"].values() for n, r in items if r}
     tal = R.talents_string(R.load_trees(repo, a.cls), flat)
     where = R.setting(entry)
-    base = GO.run_bench(repo, GO.bench_cfg(entry, repo, [{"label": "b", "talents": tal}], a.iterations, 1, where), f"tw-{a.cls}")["b"]
-    sw = GO.run_bench(repo, GO.bench_cfg(entry, repo, [{"label": "w", "talents": tal}], a.iterations, 1, where, statweights=True),
+    gj = {"gear_json": {"items": json.load(open(a.gear, encoding="utf-8"))["items"]}} if a.gear else {}
+    base = GO.run_bench(repo, GO.bench_cfg(entry, repo, [{"label": "b", "talents": tal, **gj}], a.iterations, 1, where), f"tw-{a.cls}")["b"]
+    sw = GO.run_bench(repo, GO.bench_cfg(entry, repo, [{"label": "w", "talents": tal, **gj}], a.iterations, 1, where, statweights=True),
                       f"tw-{a.cls}")["w"]
     if sw.get("error") or not base.get("threat") or not base.get("dtps"):
         raise SystemExit(f"stat weights failed: {sw.get('error') or base}")
@@ -69,7 +73,7 @@ def main():
     import item_pool as IP
     db = {it["id"]: it for it in IP.sim_db()["items"]}
     gear = {}
-    gp = pathlib.Path(R.sim_path(entry["gear"]))   # a project set, or one of the simulator's own (warrior and bear tanks, 2026-11-13)
+    gp = pathlib.Path(a.gear).resolve() if a.gear else pathlib.Path(R.sim_path(entry["gear"]))   # a project set, or one of the simulator's own
     for x in json.load(open(gp if gp.is_absolute() else pathlib.Path(repo) / entry["gear"], encoding="utf-8"))["items"]:
         for k, v in IP.lab_stats(db.get(x.get("id")) or {}, {}).items():
             gear[k] = gear.get(k, 0) + v
@@ -95,13 +99,27 @@ def main():
 
     levels = {str(L): {"time_per_kill": round(t_at(L), 3), "weights": {k: round(v * t_at(L), 6) for k, v in share.items()}}
               for L in range(10, 61)}
+    hit_below = None
+    if a.gear:   # (2026-12-01) hit below the cap: the same run with the set's hit rating taken off
+        hit_in = sum(((db.get(x.get("id")) or {}).get("scalingOptions", {}).get("0", {}).get("stats", {}).get("17", 0) or 0)
+                     for x in gj["gear_json"]["items"] if x)
+        if hit_in:
+            nb = [{"label": "w", "talents": tal, **gj, "bonus_stats": {"StatHitRating": -float(hit_in)}}]
+            hb = GO.run_bench(repo, GO.bench_cfg(entry, repo, [dict(nb[0], label="b")], a.iterations, 1, where), f"tw-{a.cls}-hitb")["b"]
+            hw = GO.run_bench(repo, GO.bench_cfg(entry, repo, nb, a.iterations, 1, where, statweights=True), f"tw-{a.cls}-hit")["w"]
+            ht, hd = (hw.get("weights") or {}).get("StatHitRating", 0.0), (hw.get("dtps_weights") or {}).get("StatHitRating", 0.0)
+            hit_below = {"hit_rating_in_set": hit_in, "tps": hb.get("threat"), "dtps": hb.get("dtps"),
+                         "share_per_point": round(0.5 * ht / hb["threat"] + 0.25 * (-hd) / hb["dtps"], 7)
+                         if hb.get("threat") and hb.get("dtps") else None}
     out = {"class": a.cls, "spec": a.spec, "build": a.build, "entry": a.entry, "kind": "tank", "date": datetime.date.today().isoformat(),
+           **({"gear": str(gp), "setting": "the class's True Pre-BiS tank list set, in front of the boss, the entry's raid setting",
+               "se": sw.get("weights_se"), "dtps_se": sw.get("dtps_se"), "hit_below_cap": hit_below} if a.gear else {}),
            "iterations": a.iterations, "tps": tps, "dtps": dtps, "health": round(hp), "armor": round(armor),
            "share_per_point": {k: round(v, 7) for k, v in share.items()}, "raw_weights": raw,
            "unit": "seconds per kill per point: the share of tank value it adds (raid simulator, level-60 tank build in its gear) times the "
                    "spec's measured solo seconds per kill at that level",
            "levels": levels}
-    p = HERE / "weights" / f"{a.cls}-tank.json"
+    p = HERE / "weights" / (a.out or f"{a.cls}-tank.json")
     p.write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
     print(f"wrote {p}: TPS {tps:.0f}, DTPS {dtps:.0f}, health about {hp:.0f}, armor about {armor:.0f}")
     for k, v in sorted(share.items(), key=lambda kv: -abs(kv[1])):

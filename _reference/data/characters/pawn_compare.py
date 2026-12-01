@@ -490,10 +490,18 @@ def write_page(rec):
         rr = json.loads(rf.read_text(encoding="utf-8"))
         o[o.index("## Where the sets differ"):o.index("## Where the sets differ")] = [
             "## Level 60, raid", "",
-            f"From `raidsim/pawn_raid_compare.py` ({rr['date']}): our set is the spec's phase-1 BiS set (the simulator's stat weights, trinkets "
-            "and variants raced); Pawn's comes from the same pool by the same per-slot step with Pawn's weights. Both raced by the official "
-            f"simulator in a full raid ({rr['iterations']} iterations on seeds 1 and 2): its engine plays the real items, procs, set bonuses and "
-            "caps, independent of either weight list.", "",
+            (f"From `raidsim/pawn_raid_compare.py --page` ({rr['date']}): each raid page's pick in its True Pre-BiS list set against Pawn's "
+             "pick from the same True Pre-BiS pool (the same per-slot step with Pawn 2.14.2's Forever weights, its two best trinkets), both "
+             f"raced by the official simulator in the page setting ({rr['iterations']} fights on seeds 1 and 2). "
+             if "page setting" in (rr.get("setting") or "") else
+             f"From `raidsim/pawn_raid_compare.py` ({rr['date']}): our set is the spec's phase-1 BiS set; Pawn's comes from the same pool by "
+             f"the same per-slot step with Pawn's weights; both raced by the official simulator in a full raid ({rr['iterations']} iterations "
+             "on seeds 1 and 2). ")
+            + (lambda ah: f"Ours is ahead on {sum(1 for x in ah if x > 0)} of {len(ah)} specs, median {100 * sorted(ah)[len(ah) // 2]:+.1f}% "
+               f"(from {100 * min(ah):+.1f}% to {100 * max(ah):+.1f}%). " if ah else "")([r["ours_ahead"] for r in rr["rows"]
+                                                                                       if r.get("ours_ahead") is not None])
+            + "The caveat: our sets were chosen in the same simulator that judges this race, so it tests Pawn's Forever scale (\"+N Spell "
+              "Power\" counted 0, ratings about 8x high), not our lists against the game.", "",
             "| Class | Spec | Pawn's weights | Pawn's set | Ours | Ours ahead | Slots that differ |", "|---|---|---|---|---|---|---|"] + [
             f"| {r['class']} | {r['spec']} | {r['pawn_scale']} | {r['pawn_dps']:.0f} DPS | {r['ours_dps']:.0f} DPS | {100 * (r['ours_ahead'] or 0):+.1f}% "
             f"| {r['slots_differ']} |" for r in rr["rows"]] + [""]

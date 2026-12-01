@@ -85,7 +85,13 @@ def main():
     ap.add_argument("--jobs", type=int, default=10)
     ap.add_argument("--smoke", action="store_true")
     ap.add_argument("--haste-only", action="store_true", help="measure haste alone (both global-cooldown readings) into the record's specs")
+    ap.add_argument("--tier", default="bis", choices=["bis", "prebis", "dungeon"],
+                    help="(2026-12-01, the add-on order: two gear points) which of the spec's list sets the values are measured in")
+    ap.add_argument("--record", default=None, help="the record to write (default heal-values.json; a gear point's own record)")
     a = ap.parse_args()
+    global RECORD
+    if a.record:
+        RECORD = HERE / a.record
     B = dict(weight_seeds=40, weight_steps=4, boot=50) if a.smoke else dict(weight_seeds=800, weight_steps=12, boot=400)
     rec = json.loads(HG.RECORD.read_text(encoding="utf-8"))
     if a.haste_only:
@@ -108,8 +114,9 @@ def main():
                 out["specs"][key] = kept.pop(key)
             continue
         bid, alloc, _ = HG.raid_pick(cls, spec)
-        gear, st = lab_stats(r["sets"]["bis"]["gear"])
-        row = {"class": cls, "spec": spec, "build": bid, "date": today, "gear": r["sets"]["bis"]["gear"], "stats": gear}
+        gear, st = lab_stats(r["sets"][a.tier]["gear"])
+        row = {"class": cls, "spec": spec, "build": bid, "date": today, "gear": r["sets"][a.tier]["gear"], "tier": a.tier, "stats": gear,
+               "fight": "the healer lab's fixed 300 s fight (its audit is an after-push item)"}
         for gcd in (False, True):
             os.environ["WOW_HL_HASTE_GCD"] = "1" if gcd else "0"
             lab = HG.Lab(cls, alloc, a.jobs)
