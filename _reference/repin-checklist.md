@@ -197,3 +197,10 @@ Hargunth), Alterac Valley vendors (Gaelden Hammersmith, Grunnda Wolfheart).
   fact with the re-make's data (above). The two Royal Seals and the Helm of Latent Power stay open to anyone, as not established.
 - **Track lines**: the Beast Mastery pick (beast-mastery-ml-raid) takes no Improved Tracking, so its guide carries no Track sentence; the
   other four hunter raid guides do.
+- **The exact filler pass and the raid-utility table** (STOP B part 2a): deep-runs/credited_fillers_1120.py moves a point by
+  utility_tags' order, which does not read trash_tags.RAID_UTILITY or trash_use, so on the simulator's Moonkin build it moved Dreamstate
+  (credited raid utility since 2026-12-04) into Improved Entangling Roots. At the re-make: the pass treats a talent the play check
+  credits (trash value, RAID_UTILITY) as useful, never a free point to move.
+- **Short checks in a hit-starved set** (STOP B part 2a): talent_opt's short checks run in the entry's standard gear; Retribution's is
+  short of hit, so the check proposed 2 points Reverence -> Precision (+2.85% there, +0.20% / +0.50% in the page's True Pre-BiS set). At
+  the re-make: run the short checks in the page setting (the pick's own list set), or re-race every escalation there before it counts.
