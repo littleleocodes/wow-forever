@@ -392,14 +392,17 @@ def action_shares(actions, names, key="damage"):
 
 def action_casts(actions, names):
     """({spell id: casts per fight}, {action name: casts per fight}) from the bench's per-action rows (player and pet, cast-only
-    actions included): what a build actually casts, for the rotation pages."""
-    by_id, by_name = {}, {}
+    actions included): what a build actually casts, for the rotation pages.
+    Rows of one id or one name are summed with math.fsum over their values in sorted order (2026-12-03, re-pin prep: the 2026-11-23
+    pause found by-name sums 1 ulp apart between two runs of identical results, from the bench's row order)."""
+    import math
+    ids, names_ = {}, {}
     for a in actions or []:
         c = float(a.get("casts") or 0.0)
         if c <= 0:
             continue
         if a.get("spellId"):
-            by_id[str(a["spellId"])] = by_id.get(str(a["spellId"]), 0.0) + c
+            ids.setdefault(str(a["spellId"]), []).append(c)
             name = names.get(int(a["spellId"])) or id_names.spell(a["spellId"])
         elif a.get("itemId"):
             name = id_names.item(a["itemId"])
@@ -407,8 +410,8 @@ def action_casts(actions, names):
             name = {"OtherActionAttack": "Auto Attack", "OtherActionShoot": "Auto Shot"}.get(a.get("other", ""), a.get("other", "other"))
         if a.get("pet"):
             name = "Pet: " + name
-        by_name[name] = by_name.get(name, 0.0) + c
-    return by_id, by_name
+        names_.setdefault(name, []).append(c)
+    return ({k: math.fsum(sorted(v)) for k, v in ids.items()}, {k: math.fsum(sorted(v)) for k, v in names_.items()})
 
 
 def tank_weights():
