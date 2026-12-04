@@ -70,5 +70,29 @@
   "replace": "\t\t}\n\t}\n\n\treturn bonusDamage\n}",
   "with": "\t\t}\n\t\tbonusDamage *= foreverLowLevel(spell) // wow-forever patch: ranks taught below 20 (patches/forever/sim/core/forever_low_level.go)\n\t}\n\n\treturn bonusDamage\n}",
   "why": "Classic's below-20 coefficient rule for low ranks of spells with a rank at 20+ (D12 guard, 2026-11-20; added 2026-12-03 for the re-pin)"
+ },
+ {
+  "file": "sim/core/spell_result.go",
+  "replace": "\t\t\tresult.Damage += spell.takenBonusCoefficient(attackTable.Defender, isPeriodic) * attackTable.Defender.PseudoStats.SchoolBonusSpellDamage[spell.SchoolIndex]",
+  "with": "\t\t\tresult.Damage += spell.takenBonusCoefficient(attackTable.Defender, isPeriodic) * foreverLowLevel(spell) * attackTable.Defender.PseudoStats.SchoolBonusSpellDamage[spell.SchoolIndex] // wow-forever patch: below-20 ranks (forever_low_level.go)",
+  "why": "the below-20 rule on the target's flat school bonus (Judgement of the Crusader); the Delegator's finding 3, 2026-12-03; not established, the conservative reading"
+ },
+ {
+  "file": "sim/paladin/holy_strike.go",
+  "replace": "coefficient*spell.SpellDamage(target))",
+  "with": "coefficient*spell.SpellDamage(target)*core.ForeverLowLevel(spell)) // wow-forever patch: below-20 ranks",
+  "why": "Holy Strike adds its spell power by hand, outside BonusDamage (the Delegator's finding 2B, 2026-12-03)"
+ },
+ {
+  "file": "sim/paladin/seal_of_fury.go",
+  "replace": "judgementDamage.Average()+judgementCoefficient*spell.SpellDamage(target),",
+  "with": "judgementDamage.Average()+judgementCoefficient*spell.SpellDamage(target)*core.ForeverLowLevel(spell), /* wow-forever patch: below-20 ranks */",
+  "why": "Judgement of Fury adds its spell power by hand (finding 2B)"
+ },
+ {
+  "file": "sim/paladin/seal_of_fury.go",
+  "replace": "damage+procCoefficient*spell.SpellDamage(target),",
+  "with": "damage+procCoefficient*spell.SpellDamage(target)*core.ForeverLowLevel(spell), /* wow-forever patch: below-20 ranks */",
+  "why": "Seal of Fury's proc adds its spell power by hand (finding 2B)"
  }
 ]

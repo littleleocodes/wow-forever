@@ -228,12 +228,53 @@ def rank_level(cls, sid):
     return rank_levels(cls).get(int(sid), 60)
 
 
-def low_level_modelled():
+# Class code that reads spell power itself, outside BonusDamage, and stays outside the below-20 rule with a reason (2026-12-03, the
+# Delegator's finding 2B): {file: why}. A site with ForeverLowLevel on its line is wrapped (edits.json). Any other site in the checkout
+# makes low_level_modelled() False, so the low ranks close again until it is wrapped or listed.
+HAND_PRICED_OK = {
+    "sim/core/spell_result.go": "BonusDamage itself (wrapped as a whole) and a debug log line",
+    "sim/core/unit.go": "GetSpellDamageValue's own body, read through Spell.SpellDamage by the sites above",
+    "sim/paladin/seal_of_command.go": "every rank is taught at 20 or above",
+    "sim/mage/ice_barrier.go": "an absorb, not damage",
+    "sim/mage/defensives.go": "an absorb, not damage",
+    "sim/warlock/hellfire.go": "the burn on the caster; Hellfire is taught from 30",
+    "sim/warlock/pets.go": "the demons' own stats and Demonic Brand, one rank",
+}
+_HAND_SITE = re.compile(r"\.SpellDamage\(|GetStat\(stats\.SpellDamage\)|GetSpellDamageValue\(|ownerStats\[stats\.SpellDamage\]")
+
+
+def hand_priced_unlisted(repo=None):
+    """[(file, line, text)]: spell power read by class code outside BonusDamage, neither wrapped with core.ForeverLowLevel nor listed in
+    HAND_PRICED_OK, in the simulator checkout (default: the one run.py uses)."""
+    import setup as S
+    repo = pathlib.Path(repo) if repo else S.checkout("forever")
+    out = []
+    for f in sorted((repo / "sim").rglob("*.go")):
+        rel = f.relative_to(repo).as_posix()
+        if rel.endswith("_test.go") or rel in HAND_PRICED_OK or "/spelldata/" in rel or rel.startswith("sim/core/proto/"):
+            continue
+        for i, line in enumerate(f.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+            if _HAND_SITE.search(line) and "ForeverLowLevel" not in line and not line.lstrip().startswith("//") and "func " not in line:
+                out.append((rel, i, line.strip()[:140]))
+    return out
+
+
+@functools.lru_cache(maxsize=None)
+def _low_level_sites_ok(repo_s):
+    bad = hand_priced_unlisted(repo_s or None)
+    for rel, i, line in bad:
+        print(f"  low-level rule: {rel}:{i} reads spell power outside BonusDamage, unwrapped and unlisted: {line}", file=sys.stderr)
+    return not bad
+
+
+def low_level_modelled(repo=None):
     """Whether the simulator models Classic's below-20 rule (2026-12-03, re-pin prep): our patch
-    patches/forever/sim/core/forever_low_level.go is in the patch set and WOW_FOREVER_LOW_LEVEL_PENALTY is not 0. While it holds, a low
-    rank is priced by the simulator itself, so the search may offer it and the play check does not fail it."""
-    import os
-    return (HERE / "patches" / "forever" / "sim" / "core" / "forever_low_level.go").exists() and os.environ.get("WOW_FOREVER_LOW_LEVEL_PENALTY") != "0"
+    patches/forever/sim/core/forever_low_level.go is in the patch set, WOW_FOREVER_LOW_LEVEL_PENALTY is not 0, and no class code in the
+    checkout reads spell power outside the rule (hand_priced_unlisted; the Delegator's finding 2B). While it holds, a low rank is priced by
+    the simulator itself, so the search may offer it and the play check does not fail it."""
+    if not (HERE / "patches" / "forever" / "sim" / "core" / "forever_low_level.go").exists() or os.environ.get("WOW_FOREVER_LOW_LEVEL_PENALTY") == "0":
+        return False
+    return _low_level_sites_ok(str(repo) if repo else "")
 
 
 def low_ranks(cls, apl):
