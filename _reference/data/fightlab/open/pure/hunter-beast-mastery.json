@@ -177,7 +177,7 @@
      ]
     },
     "split": "31/16/4",
-    "picked_by": "the 20-60 race among the finalists (the previous record's winner, with its own order)"
+    "picked_by": "the 20-60 race among the finalists"
    },
    "runs_agree": 3,
    "simulated_builds": 22683,
@@ -406,9 +406,8 @@
     }
    ],
    "order_signature_first": {
-    "date": "2026-11-21",
+    "date": "2026-12-04",
     "moved_in": [
-     "stats model",
      "own tree last"
     ]
    },
@@ -516,132 +515,15 @@
      "points": 4
     }
    ],
-   "order_label": "stats model",
-   "order_stats": [
-    {
-     "levels": "10-14",
-     "tree": "Marksmanship",
-     "talent": "Lethal Attacks",
-     "points": 5
-    },
-    {
-     "levels": "15-19",
-     "tree": "Marksmanship",
-     "talent": "Efficiency",
-     "points": 5
-    },
-    {
-     "levels": "20-22",
-     "tree": "Marksmanship",
-     "talent": "Improved Stings",
-     "points": 3
-    },
-    {
-     "levels": "23-24",
-     "tree": "Marksmanship",
-     "talent": "Careful Aim",
-     "points": 2
-    },
-    {
-     "levels": "25",
-     "tree": "Marksmanship",
-     "talent": "Trueshot Aura",
-     "points": 1
-    },
-    {
-     "levels": "26-30",
-     "tree": "Beast Mastery",
-     "talent": "Deadly Aspects",
-     "points": 5
-    },
-    {
-     "levels": "31-32",
-     "tree": "Beast Mastery",
-     "talent": "Focused Fire",
-     "points": 2
-    },
-    {
-     "levels": "33-35",
-     "tree": "Beast Mastery",
-     "talent": "Endurance Training",
-     "points": 3
-    },
-    {
-     "levels": "36-40",
-     "tree": "Beast Mastery",
-     "talent": "Unleashed Fury",
-     "points": 5
-    },
-    {
-     "levels": "41-45",
-     "tree": "Beast Mastery",
-     "talent": "Ferocity",
-     "points": 5
-    },
-    {
-     "levels": "46-47",
-     "tree": "Beast Mastery",
-     "talent": "Bestial Discipline",
-     "points": 2
-    },
-    {
-     "levels": "48",
-     "tree": "Beast Mastery",
-     "talent": "Spirit Bond",
-     "points": 1
-    },
-    {
-     "levels": "49",
-     "tree": "Beast Mastery",
-     "talent": "Bestial Swiftness",
-     "points": 1
-    },
-    {
-     "levels": "50",
-     "tree": "Beast Mastery",
-     "talent": "Intimidation",
-     "points": 1
-    },
-    {
-     "levels": "51-55",
-     "tree": "Beast Mastery",
-     "talent": "Frenzy",
-     "points": 5
-    },
-    {
-     "levels": "56",
-     "tree": "Beast Mastery",
-     "talent": "Bestial Wrath",
-     "points": 1
-    },
-    {
-     "levels": "57-60",
-     "tree": "Survival",
-     "talent": "Improved Tracking",
-     "points": 4
-    }
-   ],
-   "order_stats_split": "31/16/4",
    "race": {
-    "finalist 31/17/3": {
-     "weighted": 22.24,
-     "levels": {
-      "20": 16.15,
-      "30": 19.24,
-      "40": 22.97,
-      "50": 23.35,
-      "60": 24.35
-     },
-     "signature": "OK"
-    },
     "finalist 31/20/0": {
-     "weighted": 22.32,
+     "weighted": 22.3,
      "levels": {
       "20": 16.15,
       "30": 19.24,
-      "40": 22.97,
-      "50": 23.41,
-      "60": 24.56
+      "40": 22.98,
+      "50": 23.36,
+      "60": 24.55
      },
      "signature": "OK"
     },
@@ -652,7 +534,7 @@
       "30": 19.79,
       "40": 23.93,
       "50": 24.19,
-      "60": 25.79
+      "60": 25.78
      }
     },
     "beast-mastery-leveling": {
@@ -660,19 +542,19 @@
      "levels": {
       "20": 15.58,
       "30": 18.71,
-      "40": 22.84,
+      "40": 22.83,
       "50": 23.27,
       "60": 24.78
      }
     },
     "beast-marks-open-leveling": {
-     "weighted": 22.09,
+     "weighted": 22.06,
      "levels": {
       "20": 15.58,
-      "30": 18.66,
+      "30": 18.65,
       "40": 22.59,
-      "50": 23.15,
-      "60": 24.76
+      "50": 23.14,
+      "60": 24.69
      }
     },
     "beast-mastery-open-leveling": {
@@ -680,35 +562,129 @@
      "levels": {
       "20": 16.15,
       "30": 19.24,
-      "40": 22.97,
-      "50": 23.35,
+      "40": 22.98,
+      "50": 23.36,
       "60": 24.42
      }
     },
     "open winner": {
-     "weighted": 22.24,
+     "weighted": 22.25,
      "levels": {
       "20": 16.15,
       "30": 19.24,
-      "40": 22.97,
-      "50": 23.35,
-      "60": 24.34
+      "40": 22.98,
+      "50": 23.36,
+      "60": 24.37
      }
-    },
-    "finalist 31/16/4 (previous order)": {
-     "weighted": 22.24,
-     "levels": {
-      "20": 16.15,
-      "30": 19.24,
-      "40": 22.97,
-      "50": 23.35,
-      "60": 24.34
-     },
-     "signature": "OK"
     }
    },
+   "order_stats": [
+    {
+     "levels": "10-14",
+     "tree": "Beast Mastery",
+     "talent": "Deadly Aspects",
+     "points": 5
+    },
+    {
+     "levels": "15-16",
+     "tree": "Beast Mastery",
+     "talent": "Focused Fire",
+     "points": 2
+    },
+    {
+     "levels": "17-19",
+     "tree": "Beast Mastery",
+     "talent": "Endurance Training",
+     "points": 3
+    },
+    {
+     "levels": "20-24",
+     "tree": "Beast Mastery",
+     "talent": "Unleashed Fury",
+     "points": 5
+    },
+    {
+     "levels": "25-29",
+     "tree": "Beast Mastery",
+     "talent": "Ferocity",
+     "points": 5
+    },
+    {
+     "levels": "30-31",
+     "tree": "Beast Mastery",
+     "talent": "Bestial Discipline",
+     "points": 2
+    },
+    {
+     "levels": "32",
+     "tree": "Beast Mastery",
+     "talent": "Spirit Bond",
+     "points": 1
+    },
+    {
+     "levels": "33",
+     "tree": "Beast Mastery",
+     "talent": "Bestial Swiftness",
+     "points": 1
+    },
+    {
+     "levels": "34",
+     "tree": "Beast Mastery",
+     "talent": "Intimidation",
+     "points": 1
+    },
+    {
+     "levels": "35-39",
+     "tree": "Beast Mastery",
+     "talent": "Frenzy",
+     "points": 5
+    },
+    {
+     "levels": "40",
+     "tree": "Beast Mastery",
+     "talent": "Bestial Wrath",
+     "points": 1
+    },
+    {
+     "levels": "41-45",
+     "tree": "Marksmanship",
+     "talent": "Lethal Attacks",
+     "points": 5
+    },
+    {
+     "levels": "46-50",
+     "tree": "Marksmanship",
+     "talent": "Efficiency",
+     "points": 5
+    },
+    {
+     "levels": "51-53",
+     "tree": "Marksmanship",
+     "talent": "Improved Stings",
+     "points": 3
+    },
+    {
+     "levels": "54-55",
+     "tree": "Marksmanship",
+     "talent": "Careful Aim",
+     "points": 2
+    },
+    {
+     "levels": "56",
+     "tree": "Marksmanship",
+     "talent": "Trueshot Aura",
+     "points": 1
+    },
+    {
+     "levels": "57-60",
+     "tree": "Survival",
+     "talent": "Improved Tracking",
+     "points": 4
+    }
+   ],
+   "order_stats_split": "31/16/4",
    "level_polish": {
-    "date": "2026-11-21",
+    "date": "2026-12-04",
     "levels": [
      40,
      50,
@@ -716,14 +692,15 @@
     ],
     "from": "31/16/4",
     "steps": [],
-    "neighbours_tried": 120,
-    "twins_skipped": 3,
-    "minutes": 10.8,
+    "neighbours_tried": 40,
+    "twins_skipped": 0,
+    "minutes": 1.4,
     "changed": false
    },
+   "order_label": "stats model",
    "orders_raced": "31/16/4",
    "order_polish": {
-    "date": "2026-11-21",
+    "date": "2026-12-04",
     "levels": [
      30,
      40,
@@ -734,14 +711,14 @@
     "orders_scored": 9,
     "twins_skipped": 0,
     "repeats_skipped": 0,
-    "minutes": 0.1,
+    "minutes": 0.0,
     "changed": false
    },
    "split": "31/16/4",
    "family": "Beast Mastery",
    "link": "https://talentsforever.com/hunter/60/5320001505011251-0053520001-4-12",
    "ours_best": "beast-marks-open-leveling",
-   "gain_vs_ours": -0.0067,
+   "gain_vs_ours": -0.0085,
    "values": {
     "Unleashed Fury": {
      "ranks": 5,
@@ -755,8 +732,8 @@
     },
     "Bestial Discipline": {
      "ranks": 2,
-     "seconds": 0.71,
-     "per_point": 0.36
+     "seconds": 0.68,
+     "per_point": 0.34
     },
     "Frenzy": {
      "ranks": 5,
@@ -765,8 +742,8 @@
     },
     "Lethal Attacks": {
      "ranks": 5,
-     "seconds": 0.57,
-     "per_point": 0.11
+     "seconds": 0.6,
+     "per_point": 0.12
     },
     "Efficiency": {
      "ranks": 5,
@@ -775,8 +752,8 @@
     },
     "Improved Stings": {
      "ranks": 3,
-     "seconds": 0.33,
-     "per_point": 0.11
+     "seconds": 0.36,
+     "per_point": 0.12
     },
     "Trueshot Aura": {
      "ranks": 1,
@@ -785,18 +762,18 @@
     },
     "Deadly Aspects": {
      "ranks": 5,
-     "seconds": 0.29,
+     "seconds": 0.28,
      "per_point": 0.06
-    },
-    "Focused Fire": {
-     "ranks": 2,
-     "seconds": 0.22,
-     "per_point": 0.11
     },
     "Improved Tracking": {
      "ranks": 4,
      "seconds": 0.22,
-     "per_point": 0.06
+     "per_point": 0.05
+    },
+    "Focused Fire": {
+     "ranks": 2,
+     "seconds": 0.21,
+     "per_point": 0.11
     },
     "Bestial Wrath": {
      "ranks": 1,
@@ -805,8 +782,8 @@
     },
     "Careful Aim": {
      "ranks": 2,
-     "seconds": 0.05,
-     "per_point": 0.03
+     "seconds": 0.08,
+     "per_point": 0.04
     },
     "Endurance Training": {
      "ranks": 3,
@@ -831,7 +808,7 @@
    },
    "values_base": 24.34,
    "synergy": {
-    "date": "2026-11-21",
+    "date": "2026-12-04",
     "winner": "31/16/4",
     "relevant": 36,
     "missing": 22,
@@ -917,44 +894,44 @@
     "top_interactions": [
      {
       "pair": "Lone Wolf + Bestial Wrath",
-      "gain": -0.97,
+      "gain": -0.9698,
       "interaction": 0.5542,
       "kind": "swap"
      },
      {
       "pair": "Lone Wolf + Unleashed Fury",
-      "gain": -0.5655,
-      "interaction": 0.4477,
+      "gain": -0.5632,
+      "interaction": 0.4498,
       "kind": "swap"
      },
      {
       "pair": "Lone Wolf + Ferocity",
-      "gain": -0.5655,
-      "interaction": 0.4348,
+      "gain": -0.5632,
+      "interaction": 0.4369,
       "kind": "swap"
      },
      {
       "pair": "Lone Wolf + Frenzy",
-      "gain": -0.5655,
-      "interaction": 0.4297,
+      "gain": -0.5632,
+      "interaction": 0.4318,
       "kind": "swap"
      },
      {
       "pair": "Lone Wolf + Bestial Discipline",
-      "gain": -0.5701,
-      "interaction": 0.4294,
-      "kind": "swap"
-     },
-     {
-      "pair": "Lone Wolf + Deadly Aspects",
-      "gain": -0.5623,
-      "interaction": 0.4231,
+      "gain": -0.5677,
+      "interaction": 0.4316,
       "kind": "swap"
      },
      {
       "pair": "Lone Wolf + Focused Fire",
-      "gain": -0.5655,
-      "interaction": 0.4193,
+      "gain": -0.5632,
+      "interaction": 0.4214,
+      "kind": "swap"
+     },
+     {
+      "pair": "Lone Wolf + Deadly Aspects",
+      "gain": -0.5658,
+      "interaction": 0.4194,
       "kind": "swap"
      },
      {
@@ -965,8 +942,8 @@
      },
      {
       "pair": "Lone Wolf + Improved Tracking",
-      "gain": -0.9715,
-      "interaction": 0.0142,
+      "gain": -0.9716,
+      "interaction": 0.0139,
       "kind": "swap"
      },
      {
@@ -1071,7 +1048,7 @@
      "Improved Concussive Shot": 0.0,
      "Rapid Killing": -0.0025,
      "Improved Arcane Shot": 0.0,
-     "Lone Wolf": -0.97,
+     "Lone Wolf": -0.9698,
      "Mortal Shots": 0.0009,
      "Rapid Recuperation": 0.0,
      "Barrage": -0.0015,
@@ -1137,8 +1114,8 @@
       "interaction": 0.0
      },
      "Summon Hawk + Lone Wolf": {
-      "gain": -0.97,
-      "interaction": 0.0
+      "gain": -0.9698,
+      "interaction": -0.0
      },
      "Summon Hawk + Mortal Shots": {
       "gain": 0.0009,
@@ -1217,8 +1194,8 @@
       "interaction": 0.0
      },
      "Improved Concussive Shot + Lone Wolf": {
-      "gain": -0.97,
-      "interaction": 0.0
+      "gain": -0.9698,
+      "interaction": -0.0
      },
      "Improved Concussive Shot + Mortal Shots": {
       "gain": 0.0009,
@@ -1293,8 +1270,8 @@
       "interaction": 0.0
      },
      "Rapid Killing + Lone Wolf": {
-      "gain": -0.9697,
-      "interaction": 0.0028
+      "gain": -0.9694,
+      "interaction": 0.0029
      },
      "Rapid Killing + Mortal Shots": {
       "gain": -0.0016,
@@ -1365,8 +1342,8 @@
       "interaction": 0.0
      },
      "Improved Arcane Shot + Lone Wolf": {
-      "gain": -0.97,
-      "interaction": 0.0
+      "gain": -0.9698,
+      "interaction": -0.0
      },
      "Improved Arcane Shot + Mortal Shots": {
       "gain": 0.0009,
@@ -1437,72 +1414,72 @@
       "interaction": 0.0
      },
      "Lone Wolf + Mortal Shots": {
-      "gain": -0.9693,
+      "gain": -0.9691,
       "interaction": -0.0002
      },
      "Lone Wolf + Rapid Recuperation": {
-      "gain": -0.97,
-      "interaction": 0.0
+      "gain": -0.9698,
+      "interaction": -0.0
      },
      "Lone Wolf + Barrage": {
-      "gain": -0.9688,
-      "interaction": 0.0027
+      "gain": -0.9689,
+      "interaction": 0.0024
      },
      "Lone Wolf + Scatter Shot": {
-      "gain": -0.97,
-      "interaction": 0.0
+      "gain": -0.9698,
+      "interaction": -0.0
      },
      "Lone Wolf + Ranged Weapon Specialization": {
-      "gain": -0.9686,
-      "interaction": -0.004
+      "gain": -0.9685,
+      "interaction": -0.0041
      },
      "Lone Wolf + Sniper Shot": {
-      "gain": -0.97,
-      "interaction": 0.0
+      "gain": -0.9698,
+      "interaction": -0.0
      },
      "Lone Wolf + Savage Strikes": {
-      "gain": -0.9696,
-      "interaction": 0.0004
+      "gain": -0.9691,
+      "interaction": 0.0007
      },
      "Lone Wolf + Clever Traps": {
-      "gain": -0.97,
-      "interaction": 0.0
+      "gain": -0.9698,
+      "interaction": -0.0
      },
      "Lone Wolf + Surefooted": {
-      "gain": -0.9684,
-      "interaction": -0.0139
+      "gain": -0.9683,
+      "interaction": -0.014
      },
      "Lone Wolf + Survival Tactics": {
-      "gain": -0.97,
-      "interaction": 0.0
+      "gain": -0.9698,
+      "interaction": -0.0
      },
      "Lone Wolf + Predator's Edge": {
       "gain": -0.9695,
-      "interaction": 0.0005
+      "interaction": 0.0003
      },
      "Lone Wolf + Counterattack": {
-      "gain": -0.97,
-      "interaction": 0.0
+      "gain": -0.9698,
+      "interaction": -0.0
      },
      "Lone Wolf + Resourcefulness": {
-      "gain": -0.9697,
-      "interaction": 0.0026
+      "gain": -0.9694,
+      "interaction": 0.0027
      },
      "Lone Wolf + Expose Prey": {
-      "gain": -0.97,
-      "interaction": 0.0
+      "gain": -0.9698,
+      "interaction": -0.0
      },
      "Lone Wolf + Survivalist's Discipline": {
-      "gain": -0.97,
-      "interaction": 0.0
+      "gain": -0.9698,
+      "interaction": -0.0
      },
      "Lone Wolf + Strider Kick": {
-      "gain": -0.97,
-      "interaction": 0.0
+      "gain": -0.9698,
+      "interaction": -0.0
      },
      "Lone Wolf + Lacerating Strikes": {
-      "gain": -0.97,
-      "interaction": 0.0
+      "gain": -0.9698,
+      "interaction": -0.0
      },
      "Mortal Shots + Rapid Recuperation": {
       "gain": 0.0009,
@@ -2214,48 +2191,48 @@
       "kind": "swap"
      },
      "Lone Wolf + Deadly Aspects": {
-      "gain": -0.5623,
-      "interaction": 0.4231,
+      "gain": -0.5658,
+      "interaction": 0.4194,
       "kind": "swap"
      },
      "Lone Wolf + Focused Fire": {
-      "gain": -0.5655,
-      "interaction": 0.4193,
+      "gain": -0.5632,
+      "interaction": 0.4214,
       "kind": "swap"
      },
      "Lone Wolf + Unleashed Fury": {
-      "gain": -0.5655,
-      "interaction": 0.4477,
+      "gain": -0.5632,
+      "interaction": 0.4498,
       "kind": "swap"
      },
      "Lone Wolf + Ferocity": {
-      "gain": -0.5655,
-      "interaction": 0.4348,
+      "gain": -0.5632,
+      "interaction": 0.4369,
       "kind": "swap"
      },
      "Lone Wolf + Intimidation": {
-      "gain": -0.97,
+      "gain": -0.9698,
       "interaction": -0.0019,
       "kind": "swap"
      },
      "Lone Wolf + Bestial Discipline": {
-      "gain": -0.5701,
-      "interaction": 0.4294,
+      "gain": -0.5677,
+      "interaction": 0.4316,
       "kind": "swap"
      },
      "Lone Wolf + Frenzy": {
-      "gain": -0.5655,
-      "interaction": 0.4297,
+      "gain": -0.5632,
+      "interaction": 0.4318,
       "kind": "swap"
      },
      "Lone Wolf + Bestial Wrath": {
-      "gain": -0.97,
+      "gain": -0.9698,
       "interaction": 0.5542,
       "kind": "swap"
      },
      "Lone Wolf + Improved Tracking": {
-      "gain": -0.9715,
-      "interaction": 0.0142,
+      "gain": -0.9716,
+      "interaction": 0.0139,
       "kind": "swap"
      },
      "Mortal Shots + Deadly Aspects": {
@@ -2959,8 +2936,8 @@
       "kind": "swap"
      },
      "Resourcefulness + Lethal Attacks": {
-      "gain": -0.0272,
-      "interaction": 0.003,
+      "gain": -0.0274,
+      "interaction": 0.0028,
       "kind": "swap"
      },
      "Resourcefulness + Improved Stings": {
@@ -3254,8 +3231,8 @@
       "interaction": 0.0027
      },
      "Deadly Aspects + Ferocity": {
-      "gain": -0.0486,
-      "interaction": -0.0029
+      "gain": -0.0503,
+      "interaction": -0.0046
      },
      "Deadly Aspects + Intimidation": {
       "gain": -0.0076,
@@ -3442,8 +3419,8 @@
       "interaction": 0.5456
      },
      "Intimidation + Lethal Attacks": {
-      "gain": -0.0234,
-      "interaction": 0.0026
+      "gain": -0.019,
+      "interaction": 0.007
      },
      "Intimidation + Improved Stings": {
       "gain": -0.0158,
@@ -3578,8 +3555,8 @@
       "interaction": -0.0001
      },
      "Improved Stings + Trueshot Aura": {
-      "gain": -0.0384,
-      "interaction": -0.0008
+      "gain": -0.0358,
+      "interaction": 0.0018
      },
      "Improved Stings + Improved Tracking": {
       "gain": -0.0251,
@@ -3606,8 +3583,8 @@
       "interaction": 0.0049
      },
      "Trueshot Aura + Improved Tracking": {
-      "gain": -0.032,
-      "interaction": 0.003
+      "gain": -0.033,
+      "interaction": 0.002
      }
     },
     "builds_all": {
@@ -3644,7 +3621,7 @@
        "Lone Wolf": 1
       },
       "removed": {},
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Mortal Shots": {
       "added": {
@@ -4026,7 +4003,7 @@
        "Lone Wolf": 1
       },
       "removed": {},
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Summon Hawk + Mortal Shots": {
       "added": {
@@ -4186,7 +4163,7 @@
        "Lone Wolf": 1
       },
       "removed": {},
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Improved Concussive Shot + Mortal Shots": {
       "added": {
@@ -4338,7 +4315,7 @@
        "Lone Wolf": 1
       },
       "removed": {},
-      "gain": -0.9697
+      "gain": -0.96943
      },
      "Rapid Killing + Mortal Shots": {
       "added": {
@@ -4482,7 +4459,7 @@
        "Lone Wolf": 1
       },
       "removed": {},
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Improved Arcane Shot + Mortal Shots": {
       "added": {
@@ -4626,7 +4603,7 @@
        "Mortal Shots": 5
       },
       "removed": {},
-      "gain": -0.96934
+      "gain": -0.96908
      },
      "Lone Wolf + Rapid Recuperation": {
       "added": {
@@ -4634,7 +4611,7 @@
        "Rapid Recuperation": 2
       },
       "removed": {},
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Lone Wolf + Barrage": {
       "added": {
@@ -4642,7 +4619,7 @@
        "Barrage": 3
       },
       "removed": {},
-      "gain": -0.96884
+      "gain": -0.96891
      },
      "Lone Wolf + Scatter Shot": {
       "added": {
@@ -4650,7 +4627,7 @@
        "Scatter Shot": 1
       },
       "removed": {},
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Lone Wolf + Ranged Weapon Specialization": {
       "added": {
@@ -4658,7 +4635,7 @@
        "Ranged Weapon Specialization": 5
       },
       "removed": {},
-      "gain": -0.96861
+      "gain": -0.96849
      },
      "Lone Wolf + Sniper Shot": {
       "added": {
@@ -4666,7 +4643,7 @@
        "Sniper Shot": 1
       },
       "removed": {},
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Lone Wolf + Savage Strikes": {
       "added": {
@@ -4674,7 +4651,7 @@
        "Savage Strikes": 2
       },
       "removed": {},
-      "gain": -0.9696
+      "gain": -0.96906
      },
      "Lone Wolf + Clever Traps": {
       "added": {
@@ -4682,7 +4659,7 @@
        "Clever Traps": 2
       },
       "removed": {},
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Lone Wolf + Surefooted": {
       "added": {
@@ -4690,7 +4667,7 @@
        "Surefooted": 3
       },
       "removed": {},
-      "gain": -0.96845
+      "gain": -0.96826
      },
      "Lone Wolf + Survival Tactics": {
       "added": {
@@ -4698,7 +4675,7 @@
        "Survival Tactics": 2
       },
       "removed": {},
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Lone Wolf + Predator's Edge": {
       "added": {
@@ -4706,7 +4683,7 @@
        "Predator's Edge": 5
       },
       "removed": {},
-      "gain": -0.96954
+      "gain": -0.96947
      },
      "Lone Wolf + Counterattack": {
       "added": {
@@ -4714,7 +4691,7 @@
        "Counterattack": 1
       },
       "removed": {},
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Lone Wolf + Resourcefulness": {
       "added": {
@@ -4722,7 +4699,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.96971
+      "gain": -0.96945
      },
      "Lone Wolf + Expose Prey": {
       "added": {
@@ -4730,7 +4707,7 @@
        "Expose Prey": 2
       },
       "removed": {},
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Lone Wolf + Survivalist's Discipline": {
       "added": {
@@ -4738,7 +4715,7 @@
        "Survivalist's Discipline": 2
       },
       "removed": {},
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Lone Wolf + Strider Kick": {
       "added": {
@@ -4746,7 +4723,7 @@
        "Strider Kick": 1
       },
       "removed": {},
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Lone Wolf + Lacerating Strikes": {
       "added": {
@@ -4754,7 +4731,7 @@
        "Lacerating Strikes": 1
       },
       "removed": {},
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Mortal Shots + Rapid Recuperation": {
       "added": {
@@ -6148,7 +6125,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.56226
+      "gain": -0.56581
      },
      "Lone Wolf - Focused Fire": {
       "added": {
@@ -6157,7 +6134,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.56551
+      "gain": -0.56324
      },
      "Lone Wolf - Unleashed Fury": {
       "added": {
@@ -6166,7 +6143,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.56551
+      "gain": -0.56324
      },
      "Lone Wolf - Ferocity": {
       "added": {
@@ -6175,7 +6152,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.56551
+      "gain": -0.56324
      },
      "Lone Wolf - Intimidation": {
       "added": {
@@ -6184,7 +6161,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Lone Wolf - Bestial Discipline": {
       "added": {
@@ -6193,7 +6170,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.57007
+      "gain": -0.56772
      },
      "Lone Wolf - Frenzy": {
       "added": {
@@ -6202,7 +6179,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.56551
+      "gain": -0.56324
      },
      "Lone Wolf - Bestial Wrath": {
       "added": {
@@ -6211,7 +6188,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.97
+      "gain": -0.96983
      },
      "Lone Wolf - Improved Tracking": {
       "added": {
@@ -6220,7 +6197,7 @@
       "removed": {
        "Improved Tracking": 4
       },
-      "gain": -0.97154
+      "gain": -0.97163
      },
      "Mortal Shots - Deadly Aspects": {
       "added": {
@@ -7489,7 +7466,7 @@
       "removed": {
        "Lethal Attacks": 5
       },
-      "gain": -0.02725
+      "gain": -0.02736
      },
      "Resourcefulness - Improved Stings": {
       "added": {
@@ -8017,7 +7994,7 @@
        "Deadly Aspects": 5,
        "Ferocity": 5
       },
-      "gain": -0.04856
+      "gain": -0.05033
      },
      "-Deadly Aspects - Intimidation": {
       "added": {},
@@ -8393,7 +8370,7 @@
        "Intimidation": 1,
        "Lethal Attacks": 5
       },
-      "gain": -0.02341
+      "gain": -0.01896
      },
      "-Intimidation - Improved Stings": {
       "added": {},
@@ -8665,7 +8642,7 @@
        "Improved Stings": 3,
        "Trueshot Aura": 1
       },
-      "gain": -0.0384
+      "gain": -0.0358
      },
      "-Improved Stings - Improved Tracking": {
       "added": {},
@@ -8721,20 +8698,20 @@
        "Trueshot Aura": 1,
        "Improved Tracking": 4
       },
-      "gain": -0.03203
+      "gain": -0.033
      }
     },
-    "minutes": 7.2
+    "minutes": 2.8
    },
    "signature": {
     "spec": "Beast Mastery",
     "rotation": "bm-leveling",
-    "date": "2026-11-21",
+    "date": "2026-12-04",
     "fights": 600,
     "split": "31/16/4",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.3717,
+    "core_share": 0.3718,
     "min_share": 0.3,
     "required": [
      "Bestial Wrath"
@@ -8756,17 +8733,9 @@
     },
     "fingerprint": "bdbcaa0912b4"
    },
-   "minutes": 23.4,
+   "minutes": 6.4,
    "done": true,
-   "date": "2026-11-21",
-   "builds": {
-    "written": [
-     "beast-mastery-open-leveling"
-    ],
-    "why": null,
-    "spec": "Beast Mastery",
-    "date": "2026-11-22"
-   }
+   "date": "2026-12-04"
   }
  },
  "tree": "Beast Mastery"

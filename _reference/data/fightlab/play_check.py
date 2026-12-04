@@ -69,7 +69,9 @@ DAMAGE = re.compile(r"\d+ (?:to \d+ )?(?:\w+ ){0,2}damage|\babsorb|restores? [^.
                     re.I)
 CHECK_LEVELS = [20, 30, 40, 50, 60]
 # module_lint rows that read a retired mechanism behind a switch that is off (not a misread): Ll records them as notes
-LINT_RETIRED = {"mage": {"MB_MISSILE": "the 70425 wording of Missile Barrage's missile procs, hotfixed out (mage.MB_MISSILE_PROCS False)"},
+LINT_RETIRED = {"hunter": {"BLEED": "Lacerate's wording: Lacerate is gone from the hunter's spells since client 1.60.1.71139 (not learnable), so "
+                                     "the module never casts it (2026-12-04)"},
+                "mage": {"MB_MISSILE": "the 70425 wording of Missile Barrage's missile procs, hotfixed out (mage.MB_MISSILE_PROCS False)"},
                 "warlock": {"WRACK_DEBUFF": "Wrack's wording before 2026-11-10 (a debuff on the target); Wrack now speeds up the dots, read by "
                                             "WRACK_SPEED",
                             "TICK": "an unused pattern: the module reads periodic damage through TICK_FOR"}}

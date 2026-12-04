@@ -4,7 +4,7 @@
   "EVO_BELOW": 0.15,
   "REST_TOGETHER": true,
   "MAGE_ARMOR": 1,
-  "PYRO_HARDCAST": 1
+  "PYRO_HARDCAST": 0
  },
  "veto": {
   "Fireball": {
@@ -28,12 +28,16 @@
  "build": "fire-open-leveling",
  "levels": [
   20,
+  25,
   30,
+  35,
   40,
+  45,
   50,
+  55,
   60
  ],
- "date": "2026-11-20",
+ "date": "2026-12-04",
  "signature": {
   "required": [
    "Fireball",
@@ -41,8 +45,8 @@
   ],
   "build_spec": "Fire",
   "dropped_saved_rules": [],
-  "core_share_before": 0.732727554159133,
-  "core_share_after": 0.7204243544255665,
+  "core_share_before": 0.7222735773868793,
+  "core_share_after": 0.7201569018076626,
   "min_share": 0.6,
   "floor_reached": null,
   "played_before": true,
@@ -53,66 +57,78 @@
  "changes": [
   {
    "round": 1,
-   "change": "eat below 80% health",
-   "rule": [
-    "eat_below",
-    null,
-    0.8
-   ],
-   "gain_seed1": 0.01971850768498873,
-   "gain_seed2": 0.02612749926144986
-  },
-  {
-   "round": 2,
-   "change": "PYRO_HARDCAST = 1",
+   "change": "PYRO_HARDCAST = 0",
    "rule": [
     "knob",
     "PYRO_HARDCAST",
-    1
+    0
    ],
-   "gain_seed1": 0.009029841500240221,
-   "gain_seed2": 0.009461482826884526
+   "gain_seed1": 0.005152640537008368,
+   "gain_seed2": 0.004572304814397965
   }
  ],
- "weighted_before": 36.794486752011984,
- "weighted_after": 35.56995925210912,
+ "weighted_before": 32.97874212985067,
+ "weighted_after": 32.81867083354407,
  "per_level": {
   "20": {
-   "before": 33.189255471392116,
-   "after": 33.41312016591854,
-   "deaths_before": 0.16666666666666666,
+   "before": 31.187566666846465,
+   "after": 31.187566666846465,
+   "deaths_before": 0.0,
+   "deaths_after": 0.0
+  },
+  "25": {
+   "before": 31.57280000017188,
+   "after": 31.26460000015474,
+   "deaths_before": 0.0,
    "deaths_after": 0.0
   },
   "30": {
-   "before": 39.27012717990743,
-   "after": 39.88525870084535,
+   "before": 34.85860000025963,
+   "after": 34.83340000025359,
+   "deaths_before": 0.0,
+   "deaths_after": 0.0
+  },
+  "35": {
+   "before": 34.673066666956586,
+   "after": 34.2974666669368,
    "deaths_before": 0.0,
    "deaths_after": 0.0
   },
   "40": {
-   "before": 47.11913543647742,
-   "after": 42.02072388462004,
-   "deaths_before": 7.433333333333334,
-   "deaths_after": 0.5333333333333333
+   "before": 35.54880000029798,
+   "after": 35.50116666695577,
+   "deaths_before": 0.03333333333333333,
+   "deaths_after": 0.1
+  },
+  "45": {
+   "before": 33.81740000024792,
+   "after": 33.70426666690421,
+   "deaths_before": 0.0,
+   "deaths_after": 0.0
   },
   "50": {
-   "before": 34.98745235658566,
-   "after": 34.10126408021188,
-   "deaths_before": 0.6,
-   "deaths_after": 0.03333333333333333
+   "before": 33.81340000024411,
+   "after": 33.637800000234606,
+   "deaths_before": 0.0,
+   "deaths_after": 0.0
+  },
+  "55": {
+   "before": 32.47290000020299,
+   "after": 32.27416666685974,
+   "deaths_before": 0.0,
+   "deaths_after": 0.0
   },
   "60": {
-   "before": 31.381173171482516,
-   "after": 31.054658778044974,
-   "deaths_before": 0.36666666666666664,
+   "before": 29.65910000012168,
+   "after": 29.503900000112225,
+   "deaths_before": 0.0,
    "deaths_after": 0.0
   }
  },
  "retune": {
   "times": {
-   "saved": 36.794,
-   "from scratch": 38.362,
-   "continued": 35.57
+   "saved": 32.979,
+   "continued": 32.819
   },
   "installed": "continued",
   "reference_ok": true

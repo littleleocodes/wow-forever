@@ -1,6 +1,6 @@
 {
  "class": "priest",
- "date": "2026-11-23",
+ "date": "2026-12-04",
  "fights": 400,
  "seed": 3,
  "guides": {
@@ -8,17 +8,17 @@
    "build": "shadow-open-leveling",
    "rotation": "shadow-dps",
    "provisional_order": false,
-   "fingerprint": "226dc9c2a411",
+   "fingerprint": "f8252f3b0727",
    "levels": {
     "1": {
-     "seconds": 12.9,
+     "seconds": 12.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Wand": 3.66
      },
-     "idle_share": 0.004,
+     "idle_share": 0.0,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.05,
+     "eat_per_kill": 0,
      "shares": {
       "Wand": 1.0
      },
@@ -31,12 +31,11 @@
      "deaths_per_100": 0.0,
      "casts": {
       "Shadow Word: Pain": 1.03,
-      "Wand": 6.01,
-      "Lesser Heal": 0.01
+      "Wand": 6.01
      },
-     "idle_share": 0.021,
+     "idle_share": 0.027,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.39,
+     "eat_per_kill": 0.49,
      "shares": {
       "Wand": 0.855,
       "Shadow Word: Pain": 0.145
@@ -51,8 +50,7 @@
      "casts": {
       "Shadow Word: Pain": 1.03,
       "Wand": 10.37,
-      "Lesser Heal": 0.01,
-      "Power Word: Shield": 0.02
+      "Power Word: Shield": 0.03
      },
      "idle_share": 0.074,
      "drink_per_kill": 0,
@@ -73,9 +71,9 @@
       "Mind Blast": 1.81,
       "Wand": 5.72
      },
-     "idle_share": 0.061,
-     "drink_per_kill": 0,
-     "eat_per_kill": 0.05,
+     "idle_share": 0.057,
+     "drink_per_kill": 0.04,
+     "eat_per_kill": 0,
      "shares": {
       "Wand": 0.424,
       "Mind Blast": 0.361,
@@ -86,165 +84,163 @@
      "standing": "none"
     },
     "19": {
-     "seconds": 29.0,
+     "seconds": 29.1,
      "deaths_per_100": 0.0,
      "casts": {
       "Shadow Word: Pain": 1.0,
-      "Mind Blast": 2.15,
-      "Wand": 8.14,
-      "Psychic Scream": 0.2,
-      "Power Word: Shield": 0.06,
-      "Lesser Heal": 0.08
+      "Mind Blast": 2.16,
+      "Wand": 8.16,
+      "Psychic Scream": 0.18,
+      "Power Word: Shield": 0.07,
+      "Lesser Heal": 0.05
      },
-     "idle_share": 0.104,
+     "idle_share": 0.111,
      "drink_per_kill": 0.4,
-     "eat_per_kill": 1.3,
+     "eat_per_kill": 1.53,
      "shares": {
-      "Wand": 0.417,
-      "Mind Blast": 0.355,
-      "Shadow Word: Pain": 0.229
+      "Wand": 0.416,
+      "Mind Blast": 0.356,
+      "Shadow Word: Pain": 0.228
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "20": {
-     "seconds": 30.4,
+     "seconds": 30.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Shadow Word: Pain": 1.0,
       "Mind Blast": 2.04,
-      "Mind Flay": 2.19,
-      "Wand": 3.51
+      "Mind Flay": 2.12,
+      "Wand": 3.66
      },
-     "idle_share": 0.192,
-     "drink_per_kill": 4.43,
-     "eat_per_kill": 0.08,
+     "idle_share": 0.181,
+     "drink_per_kill": 4.16,
+     "eat_per_kill": 0.05,
      "shares": {
-      "Mind Blast": 0.321,
-      "Mind Flay": 0.302,
-      "Shadow Word: Pain": 0.2,
-      "Wand": 0.177
+      "Mind Blast": 0.322,
+      "Mind Flay": 0.294,
+      "Shadow Word: Pain": 0.202,
+      "Wand": 0.183
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "30": {
-     "seconds": 32.5,
+     "seconds": 32.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Shadow Word: Pain": 1.02,
+      "Shadow Word: Pain": 1.01,
       "Mind Blast": 2.24,
-      "Mind Flay": 2.06,
-      "Wand": 5.11,
-      "Psychic Scream": 0.01
+      "Mind Flay": 2.13,
+      "Wand": 4.89
      },
-     "idle_share": 0.183,
-     "drink_per_kill": 4.67,
-     "eat_per_kill": 0.23,
+     "idle_share": 0.175,
+     "drink_per_kill": 4.44,
+     "eat_per_kill": 0.2,
      "shares": {
-      "Mind Blast": 0.37,
-      "Mind Flay": 0.279,
-      "Wand": 0.183,
-      "Shadow Word: Pain": 0.167
+      "Mind Blast": 0.372,
+      "Mind Flay": 0.288,
+      "Wand": 0.173,
+      "Shadow Word: Pain": 0.166
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "31": {
-     "seconds": 33.3,
+     "seconds": 33.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Shadow Word: Pain": 1.03,
-      "Mind Blast": 2.32,
-      "Mind Flay": 2.19,
-      "Wand": 5.3,
-      "Psychic Scream": 0.04,
-      "Flash Heal": 0.01
+      "Mind Blast": 2.31,
+      "Mind Flay": 2.16,
+      "Wand": 5.47,
+      "Psychic Scream": 0.02
      },
-     "idle_share": 0.186,
-     "drink_per_kill": 4.87,
-     "eat_per_kill": 0.35,
+     "idle_share": 0.176,
+     "drink_per_kill": 4.55,
+     "eat_per_kill": 0.31,
      "shares": {
-      "Mind Blast": 0.367,
-      "Mind Flay": 0.281,
-      "Wand": 0.189,
-      "Shadow Word: Pain": 0.163
+      "Mind Blast": 0.365,
+      "Mind Flay": 0.278,
+      "Wand": 0.193,
+      "Shadow Word: Pain": 0.164
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "32": {
-     "seconds": 31.4,
+     "seconds": 30.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Shadow Word: Pain": 1.03,
-      "Mind Blast": 2.0,
-      "Mind Flay": 2.38,
-      "Shadow Word: Death": 0.99,
-      "Wand": 2.21
+      "Mind Blast": 1.98,
+      "Mind Flay": 2.42,
+      "Shadow Word: Death": 1.0,
+      "Wand": 2.14
      },
-     "idle_share": 0.256,
-     "drink_per_kill": 7.06,
+     "idle_share": 0.244,
+     "drink_per_kill": 6.67,
      "eat_per_kill": 0,
      "shares": {
-      "Mind Blast": 0.277,
-      "Mind Flay": 0.27,
-      "Shadow Word: Death": 0.267,
-      "Shadow Word: Pain": 0.117,
-      "Wand": 0.07
+      "Mind Flay": 0.273,
+      "Mind Blast": 0.273,
+      "Shadow Word: Death": 0.268,
+      "Shadow Word: Pain": 0.116,
+      "Wand": 0.069
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "38": {
-     "seconds": 32.8,
+     "seconds": 32.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Shadow Word: Pain": 1.0,
-      "Mind Blast": 2.2,
-      "Mind Flay": 2.07,
+      "Mind Blast": 2.21,
+      "Mind Flay": 2.08,
       "Shadow Word: Death": 0.98,
-      "Wand": 2.75
+      "Wand": 2.7
      },
-     "idle_share": 0.292,
-     "drink_per_kill": 8.56,
-     "eat_per_kill": 0.05,
+     "idle_share": 0.278,
+     "drink_per_kill": 8.13,
+     "eat_per_kill": 0.14,
      "shares": {
       "Mind Blast": 0.3,
-      "Mind Flay": 0.269,
-      "Shadow Word: Death": 0.217,
+      "Mind Flay": 0.27,
+      "Shadow Word: Death": 0.219,
       "Shadow Word: Pain": 0.139,
-      "Wand": 0.074
+      "Wand": 0.072
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "39": {
-     "seconds": 33.6,
+     "seconds": 33.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Vampiric Embrace": 0.81,
       "Shadow Word: Pain": 1.04,
-      "Mind Blast": 2.32,
-      "Mind Flay": 2.16,
+      "Mind Blast": 2.31,
+      "Mind Flay": 2.15,
       "Shadow Word: Death": 0.97,
-      "Wand": 2.9
+      "Wand": 2.95
      },
-     "idle_share": 0.243,
-     "drink_per_kill": 7.81,
-     "eat_per_kill": 0.05,
+     "idle_share": 0.238,
+     "drink_per_kill": 7.66,
+     "eat_per_kill": 0,
      "shares": {
-      "Mind Blast": 0.3,
-      "Mind Flay": 0.266,
-      "Shadow Word: Death": 0.209,
+      "Mind Blast": 0.299,
+      "Mind Flay": 0.265,
+      "Shadow Word: Death": 0.21,
       "Shadow Word: Pain": 0.151,
-      "Wand": 0.073
+      "Wand": 0.075
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -311,9 +307,9 @@
       "Shadow Word: Death": 0.81,
       "Wand": 0.48
      },
-     "idle_share": 0.004,
+     "idle_share": 0.005,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.09,
+     "eat_per_kill": 0.1,
      "shares": {
       "Mind Flay": 0.359,
       "Mind Blast": 0.31,
@@ -331,7 +327,7 @@
    "build": "discipline-leveling",
    "rotation": "discipline-leveling",
    "provisional_order": false,
-   "fingerprint": "bd9382472f84",
+   "fingerprint": "0785dba877d2",
    "levels": {
     "1": {
      "seconds": 12.8,
@@ -340,9 +336,9 @@
       "Smite": 2.4,
       "Wand": 1.19
      },
-     "idle_share": 0.002,
+     "idle_share": 0.003,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.03,
+     "eat_per_kill": 0.04,
      "shares": {
       "Smite": 0.676,
       "Wand": 0.324
@@ -352,19 +348,19 @@
      "standing": "none"
     },
     "4": {
-     "seconds": 20.0,
+     "seconds": 19.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Shadow Word: Pain": 1.03,
-      "Smite": 3.77,
-      "Wand": 2.0
+      "Smite": 3.69,
+      "Wand": 2.07
      },
-     "idle_share": 0.063,
+     "idle_share": 0.057,
      "drink_per_kill": 0,
-     "eat_per_kill": 1.26,
+     "eat_per_kill": 1.14,
      "shares": {
-      "Smite": 0.55,
-      "Wand": 0.287,
+      "Smite": 0.538,
+      "Wand": 0.299,
       "Shadow Word: Pain": 0.163
      },
      "pet_sources": [],
@@ -372,20 +368,20 @@
      "standing": "none"
     },
     "9": {
-     "seconds": 25.5,
+     "seconds": 25.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Shadow Word: Pain": 1.03,
-      "Smite": 2.29,
-      "Wand": 6.14,
-      "Power Word: Shield": 0.49
+      "Smite": 2.42,
+      "Wand": 5.92,
+      "Power Word: Shield": 0.35
      },
-     "idle_share": 0.042,
+     "idle_share": 0.044,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.07,
+     "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.506,
-      "Smite": 0.348,
+      "Wand": 0.487,
+      "Smite": 0.368,
       "Shadow Word: Pain": 0.145
      },
      "pet_sources": [],
@@ -393,122 +389,122 @@
      "standing": "none"
     },
     "10": {
-     "seconds": 25.4,
+     "seconds": 25.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Shadow Word: Pain": 1.03,
-      "Mind Blast": 1.73,
-      "Smite": 1.27,
-      "Wand": 3.47,
-      "Power Word: Shield": 0.23
+      "Mind Blast": 1.76,
+      "Smite": 1.23,
+      "Wand": 3.58,
+      "Power Word: Shield": 0.2
      },
-     "idle_share": 0.166,
-     "drink_per_kill": 3.35,
-     "eat_per_kill": 0.2,
+     "idle_share": 0.156,
+     "drink_per_kill": 3.2,
+     "eat_per_kill": 0.07,
      "shares": {
-      "Mind Blast": 0.345,
-      "Wand": 0.259,
-      "Shadow Word: Pain": 0.215,
-      "Smite": 0.181
+      "Mind Blast": 0.35,
+      "Wand": 0.265,
+      "Shadow Word: Pain": 0.214,
+      "Smite": 0.172
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "none"
     },
     "19": {
-     "seconds": 35.4,
+     "seconds": 35.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Shadow Word: Pain": 1.04,
-      "Mind Blast": 2.02,
-      "Smite": 1.87,
-      "Power Word: Shield": 0.5,
-      "Wand": 4.63
+      "Mind Blast": 2.04,
+      "Smite": 1.88,
+      "Power Word: Shield": 0.42,
+      "Wand": 4.59
      },
-     "idle_share": 0.27,
-     "drink_per_kill": 8.46,
-     "eat_per_kill": 0.32,
+     "idle_share": 0.265,
+     "drink_per_kill": 8.24,
+     "eat_per_kill": 0.16,
      "shares": {
-      "Mind Blast": 0.326,
-      "Wand": 0.236,
+      "Mind Blast": 0.324,
       "Shadow Word: Pain": 0.236,
-      "Smite": 0.202
+      "Wand": 0.235,
+      "Smite": 0.206
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "20": {
-     "seconds": 35.5,
+     "seconds": 34.7,
      "deaths_per_100": 0.0,
      "casts": {
       "Shadow Word: Pain": 1.04,
       "Devouring Plague": 0.91,
-      "Mind Blast": 1.89,
-      "Smite": 1.11,
-      "Wand": 4.88,
-      "Power Word: Shield": 0.1
+      "Mind Blast": 1.87,
+      "Smite": 1.05,
+      "Wand": 5.01,
+      "Power Word: Shield": 0.08
      },
-     "idle_share": 0.291,
-     "drink_per_kill": 9.68,
-     "eat_per_kill": 0.48,
+     "idle_share": 0.275,
+     "drink_per_kill": 9.07,
+     "eat_per_kill": 0.37,
      "shares": {
-      "Mind Blast": 0.286,
-      "Wand": 0.241,
-      "Shadow Word: Pain": 0.217,
-      "Devouring Plague": 0.142,
-      "Smite": 0.114
+      "Mind Blast": 0.282,
+      "Wand": 0.25,
+      "Shadow Word: Pain": 0.216,
+      "Devouring Plague": 0.143,
+      "Smite": 0.109
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "29": {
-     "seconds": 37.9,
+     "seconds": 37.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Shadow Word: Pain": 1.06,
+      "Shadow Word: Pain": 1.05,
       "Devouring Plague": 0.99,
       "Mind Blast": 2.01,
-      "Smite": 1.69,
-      "Wand": 4.96,
-      "Power Word: Shield": 0.08
+      "Smite": 1.66,
+      "Wand": 5.1,
+      "Power Word: Shield": 0.07
      },
-     "idle_share": 0.275,
-     "drink_per_kill": 9.77,
-     "eat_per_kill": 0.03,
+     "idle_share": 0.266,
+     "drink_per_kill": 9.48,
+     "eat_per_kill": 0,
      "shares": {
-      "Mind Blast": 0.326,
-      "Shadow Word: Pain": 0.195,
-      "Wand": 0.187,
+      "Mind Blast": 0.323,
+      "Shadow Word: Pain": 0.196,
+      "Wand": 0.193,
       "Devouring Plague": 0.173,
-      "Smite": 0.118
+      "Smite": 0.116
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "30": {
-     "seconds": 37.9,
+     "seconds": 37.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Shadow Word: Pain": 1.04,
-      "Devouring Plague": 1.0,
+      "Shadow Word: Pain": 1.03,
+      "Devouring Plague": 0.99,
       "Penance": 1.01,
-      "Mind Blast": 1.71,
-      "Smite": 1.23,
-      "Wand": 4.55,
-      "Power Word: Shield": 0.06
+      "Mind Blast": 1.72,
+      "Smite": 1.25,
+      "Wand": 4.51,
+      "Power Word: Shield": 0.03
      },
-     "idle_share": 0.292,
-     "drink_per_kill": 10.57,
-     "eat_per_kill": 0.07,
+     "idle_share": 0.284,
+     "drink_per_kill": 10.3,
+     "eat_per_kill": 0.16,
      "shares": {
-      "Mind Blast": 0.259,
-      "Shadow Word: Pain": 0.177,
-      "Wand": 0.166,
-      "Devouring Plague": 0.156,
-      "Penance": 0.14,
+      "Mind Blast": 0.262,
+      "Shadow Word: Pain": 0.176,
+      "Wand": 0.163,
+      "Devouring Plague": 0.154,
+      "Penance": 0.141,
       "Smite": 0.102
      },
      "pet_sources": [],
@@ -516,81 +512,81 @@
      "standing": "Inner Fire"
     },
     "40": {
-     "seconds": 44.4,
+     "seconds": 44.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Shadow Word: Pain": 1.11,
-      "Devouring Plague": 0.98,
-      "Penance": 1.04,
-      "Mind Blast": 1.95,
-      "Smite": 1.35,
-      "Wand": 7.32,
-      "Power Word: Shield": 0.1
+      "Shadow Word: Pain": 1.1,
+      "Devouring Plague": 0.99,
+      "Penance": 1.03,
+      "Mind Blast": 1.93,
+      "Smite": 1.33,
+      "Wand": 7.51,
+      "Power Word: Shield": 0.05
      },
-     "idle_share": 0.309,
-     "drink_per_kill": 13.23,
-     "eat_per_kill": 0.35,
+     "idle_share": 0.302,
+     "drink_per_kill": 12.86,
+     "eat_per_kill": 0.12,
      "shares": {
-      "Mind Blast": 0.281,
-      "Wand": 0.193,
-      "Shadow Word: Pain": 0.184,
-      "Devouring Plague": 0.158,
-      "Penance": 0.101,
-      "Smite": 0.083
+      "Mind Blast": 0.278,
+      "Wand": 0.199,
+      "Shadow Word: Pain": 0.182,
+      "Devouring Plague": 0.16,
+      "Penance": 0.1,
+      "Smite": 0.08
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "50": {
-     "seconds": 43.1,
+     "seconds": 42.8,
      "deaths_per_100": 0.0,
      "casts": {
-      "Shadow Word: Pain": 1.05,
-      "Devouring Plague": 0.97,
+      "Shadow Word: Pain": 1.04,
+      "Devouring Plague": 0.98,
       "Penance": 1.06,
-      "Mind Blast": 1.99,
-      "Smite": 1.37,
-      "Wand": 7.56,
-      "Power Word: Shield": 0.04
+      "Mind Blast": 2.0,
+      "Smite": 1.35,
+      "Wand": 7.6,
+      "Power Word: Shield": 0.02
      },
-     "idle_share": 0.282,
-     "drink_per_kill": 11.76,
-     "eat_per_kill": 0.45,
+     "idle_share": 0.277,
+     "drink_per_kill": 11.54,
+     "eat_per_kill": 0.33,
      "shares": {
       "Mind Blast": 0.254,
-      "Shadow Word: Pain": 0.243,
-      "Wand": 0.171,
+      "Shadow Word: Pain": 0.242,
+      "Wand": 0.174,
       "Devouring Plague": 0.154,
-      "Penance": 0.097,
-      "Smite": 0.081
+      "Penance": 0.098,
+      "Smite": 0.079
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "60": {
-     "seconds": 43.0,
+     "seconds": 43.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Shadow Word: Pain": 1.04,
+      "Shadow Word: Pain": 1.05,
       "Devouring Plague": 0.9,
-      "Penance": 1.03,
-      "Mind Blast": 1.99,
-      "Smite": 1.27,
-      "Wand": 7.9,
-      "Power Word: Shield": 0.06
+      "Penance": 1.02,
+      "Mind Blast": 2.04,
+      "Smite": 1.24,
+      "Wand": 7.88,
+      "Power Word: Shield": 0.02
      },
-     "idle_share": 0.274,
-     "drink_per_kill": 11.69,
-     "eat_per_kill": 0.67,
+     "idle_share": 0.276,
+     "drink_per_kill": 11.75,
+     "eat_per_kill": 0.47,
      "shares": {
-      "Mind Blast": 0.268,
-      "Shadow Word: Pain": 0.226,
-      "Devouring Plague": 0.168,
-      "Wand": 0.164,
+      "Mind Blast": 0.271,
+      "Shadow Word: Pain": 0.229,
+      "Devouring Plague": 0.167,
+      "Wand": 0.163,
       "Penance": 0.094,
-      "Smite": 0.08
+      "Smite": 0.077
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -602,18 +598,18 @@
    "build": "holy-leveling",
    "rotation": "holy-leveling",
    "provisional_order": false,
-   "fingerprint": "5d7b06d238ed",
+   "fingerprint": "2469d5b8b0bc",
    "levels": {
     "1": {
-     "seconds": 13.0,
+     "seconds": 12.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Smite": 2.58,
       "Wand": 1.01
      },
-     "idle_share": 0.012,
+     "idle_share": 0.007,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.16,
+     "eat_per_kill": 0.1,
      "shares": {
       "Smite": 0.723,
       "Wand": 0.277
@@ -623,37 +619,37 @@
      "standing": "none"
     },
     "4": {
-     "seconds": 22.4,
+     "seconds": 22.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Shadow Word: Pain": 1.03,
       "Smite": 4.95,
       "Wand": 0.8
      },
-     "idle_share": 0.137,
-     "drink_per_kill": 0.85,
-     "eat_per_kill": 2.33,
+     "idle_share": 0.131,
+     "drink_per_kill": 1.3,
+     "eat_per_kill": 1.8,
      "shares": {
-      "Smite": 0.721,
+      "Smite": 0.72,
       "Shadow Word: Pain": 0.167,
-      "Wand": 0.112
+      "Wand": 0.113
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "none"
     },
     "9": {
-     "seconds": 28.2,
+     "seconds": 28.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Power Word: Shield": 0.92,
+      "Power Word: Shield": 0.91,
       "Shadow Word: Pain": 1.03,
-      "Smite": 5.28,
+      "Smite": 5.27,
       "Wand": 0.96
      },
-     "idle_share": 0.218,
-     "drink_per_kill": 6.09,
-     "eat_per_kill": 0.85,
+     "idle_share": 0.216,
+     "drink_per_kill": 6.04,
+     "eat_per_kill": 0.68,
      "shares": {
       "Smite": 0.794,
       "Shadow Word: Pain": 0.123,
@@ -675,7 +671,7 @@
      },
      "idle_share": 0.251,
      "drink_per_kill": 6.67,
-     "eat_per_kill": 0.29,
+     "eat_per_kill": 0.15,
      "shares": {
       "Smite": 0.495,
       "Mind Blast": 0.231,
@@ -687,67 +683,67 @@
      "standing": "none"
     },
     "19": {
-     "seconds": 37.6,
+     "seconds": 37.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Power Word: Shield": 1.0,
       "Shadow Word: Pain": 1.03,
-      "Mind Blast": 1.65,
+      "Mind Blast": 1.66,
       "Smite": 4.28,
-      "Wand": 1.27
+      "Wand": 1.24
      },
      "idle_share": 0.341,
      "drink_per_kill": 12.77,
-     "eat_per_kill": 0.21,
+     "eat_per_kill": 0.07,
      "shares": {
       "Smite": 0.453,
-      "Mind Blast": 0.26,
+      "Mind Blast": 0.261,
       "Shadow Word: Pain": 0.222,
-      "Wand": 0.065
+      "Wand": 0.064
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "20": {
-     "seconds": 39.3,
+     "seconds": 39.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Power Word: Shield": 1.0,
       "Holy Fire": 1.06,
-      "Shadow Word: Pain": 1.02,
-      "Mind Blast": 1.55,
-      "Smite": 3.65,
-      "Wand": 1.04
+      "Shadow Word: Pain": 1.01,
+      "Mind Blast": 1.54,
+      "Smite": 3.66,
+      "Wand": 1.06
      },
-     "idle_share": 0.32,
-     "drink_per_kill": 12.44,
-     "eat_per_kill": 0.36,
+     "idle_share": 0.318,
+     "drink_per_kill": 12.42,
+     "eat_per_kill": 0.32,
      "shares": {
       "Smite": 0.365,
       "Mind Blast": 0.234,
-      "Shadow Word: Pain": 0.186,
+      "Shadow Word: Pain": 0.185,
       "Holy Fire": 0.165,
-      "Wand": 0.05
+      "Wand": 0.051
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "29": {
-     "seconds": 45.6,
+     "seconds": 45.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Power Word: Shield": 1.0,
-      "Holy Fire": 1.5,
+      "Holy Fire": 1.49,
       "Shadow Word: Pain": 1.03,
-      "Mind Blast": 1.76,
+      "Mind Blast": 1.77,
       "Smite": 4.38,
-      "Wand": 1.92
+      "Wand": 1.9
      },
-     "idle_share": 0.297,
-     "drink_per_kill": 13.24,
-     "eat_per_kill": 1.05,
+     "idle_share": 0.294,
+     "drink_per_kill": 13.12,
+     "eat_per_kill": 0.8,
      "shares": {
       "Smite": 0.296,
       "Mind Blast": 0.289,
@@ -766,16 +762,16 @@
       "Power Word: Shield": 1.0,
       "Holy Fire": 1.46,
       "Shadow Word: Pain": 1.03,
-      "Mind Blast": 1.9,
-      "Smite": 4.22,
+      "Mind Blast": 1.91,
+      "Smite": 4.23,
       "Wand": 1.11
      },
      "idle_share": 0.353,
      "drink_per_kill": 16.23,
-     "eat_per_kill": 0.09,
+     "eat_per_kill": 0.03,
      "shares": {
       "Smite": 0.341,
-      "Mind Blast": 0.293,
+      "Mind Blast": 0.294,
       "Shadow Word: Pain": 0.169,
       "Holy Fire": 0.157,
       "Wand": 0.04
@@ -794,97 +790,97 @@
       "Mind Blast": 1.84,
       "Smite": 3.73,
       "Shadow Word: Death": 0.88,
-      "Wand": 0.84
+      "Wand": 0.83
      },
      "idle_share": 0.358,
      "drink_per_kill": 16.2,
-     "eat_per_kill": 0.21,
+     "eat_per_kill": 0.07,
      "shares": {
       "Smite": 0.248,
       "Mind Blast": 0.235,
-      "Shadow Word: Death": 0.215,
+      "Shadow Word: Death": 0.216,
       "Holy Fire": 0.143,
-      "Shadow Word: Pain": 0.134,
-      "Wand": 0.026
+      "Shadow Word: Pain": 0.133,
+      "Wand": 0.025
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "40": {
-     "seconds": 51.0,
+     "seconds": 50.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Power Word: Shield": 1.0,
-      "Holy Fire": 1.84,
+      "Holy Fire": 1.85,
       "Shadow Word: Pain": 1.05,
       "Mind Blast": 1.85,
       "Smite": 3.98,
       "Shadow Word: Death": 0.84,
-      "Wand": 1.99
+      "Wand": 1.97
      },
-     "idle_share": 0.374,
-     "drink_per_kill": 18.92,
-     "eat_per_kill": 1.4,
+     "idle_share": 0.373,
+     "drink_per_kill": 18.81,
+     "eat_per_kill": 1.2,
      "shares": {
       "Mind Blast": 0.259,
       "Smite": 0.227,
-      "Shadow Word: Death": 0.167,
+      "Shadow Word: Death": 0.166,
       "Shadow Word: Pain": 0.157,
-      "Holy Fire": 0.14,
-      "Wand": 0.051
+      "Holy Fire": 0.141,
+      "Wand": 0.05
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "49": {
-     "seconds": 51.2,
+     "seconds": 51.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Power Word: Shield": 1.0,
       "Holy Fire": 1.85,
       "Shadow Word: Pain": 1.06,
-      "Mind Blast": 1.83,
-      "Smite": 3.88,
-      "Shadow Word: Death": 0.86,
-      "Wand": 3.29
+      "Mind Blast": 1.84,
+      "Smite": 3.9,
+      "Shadow Word: Death": 0.88,
+      "Wand": 3.23
      },
-     "idle_share": 0.354,
-     "drink_per_kill": 17.72,
-     "eat_per_kill": 2.26,
+     "idle_share": 0.355,
+     "drink_per_kill": 17.68,
+     "eat_per_kill": 2.6,
      "shares": {
       "Mind Blast": 0.238,
-      "Smite": 0.22,
-      "Shadow Word: Pain": 0.175,
-      "Holy Fire": 0.15,
-      "Shadow Word: Death": 0.142,
-      "Wand": 0.075
+      "Smite": 0.221,
+      "Shadow Word: Pain": 0.173,
+      "Holy Fire": 0.149,
+      "Shadow Word: Death": 0.145,
+      "Wand": 0.073
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "50": {
-     "seconds": 52.9,
+     "seconds": 52.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Power Word: Shield": 1.0,
       "Holy Fire": 1.77,
       "Shadow Word: Pain": 1.05,
-      "Mind Blast": 2.05,
+      "Mind Blast": 2.08,
       "Smite": 4.54,
-      "Wand": 4.06
+      "Wand": 4.01
      },
-     "idle_share": 0.328,
-     "drink_per_kill": 17.21,
-     "eat_per_kill": 1.54,
+     "idle_share": 0.327,
+     "drink_per_kill": 17.2,
+     "eat_per_kill": 1.36,
      "shares": {
-      "Mind Blast": 0.262,
-      "Smite": 0.258,
+      "Mind Blast": 0.266,
+      "Smite": 0.257,
       "Shadow Word: Pain": 0.24,
-      "Holy Fire": 0.148,
-      "Wand": 0.091
+      "Holy Fire": 0.147,
+      "Wand": 0.09
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -903,7 +899,7 @@
      },
      "idle_share": 0.293,
      "drink_per_kill": 15.02,
-     "eat_per_kill": 0.77,
+     "eat_per_kill": 0.49,
      "shares": {
       "Smite": 0.277,
       "Shadow Word: Pain": 0.228,
@@ -921,18 +917,18 @@
    "build": "smite-open-leveling",
    "rotation": "holy-leveling",
    "provisional_order": false,
-   "fingerprint": "2c73f75e0f1b",
+   "fingerprint": "00e511ff9061",
    "levels": {
     "1": {
-     "seconds": 13.0,
+     "seconds": 12.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Smite": 2.58,
       "Wand": 1.01
      },
-     "idle_share": 0.012,
+     "idle_share": 0.007,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.16,
+     "eat_per_kill": 0.1,
      "shares": {
       "Smite": 0.723,
       "Wand": 0.277
@@ -942,37 +938,37 @@
      "standing": "none"
     },
     "4": {
-     "seconds": 22.4,
+     "seconds": 22.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Shadow Word: Pain": 1.03,
       "Smite": 4.95,
       "Wand": 0.8
      },
-     "idle_share": 0.137,
-     "drink_per_kill": 0.85,
-     "eat_per_kill": 2.33,
+     "idle_share": 0.131,
+     "drink_per_kill": 1.3,
+     "eat_per_kill": 1.8,
      "shares": {
-      "Smite": 0.721,
+      "Smite": 0.72,
       "Shadow Word: Pain": 0.167,
-      "Wand": 0.112
+      "Wand": 0.113
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "none"
     },
     "9": {
-     "seconds": 28.2,
+     "seconds": 28.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Power Word: Shield": 0.92,
+      "Power Word: Shield": 0.91,
       "Shadow Word: Pain": 1.03,
-      "Smite": 5.28,
+      "Smite": 5.27,
       "Wand": 0.96
      },
-     "idle_share": 0.218,
-     "drink_per_kill": 6.09,
-     "eat_per_kill": 0.85,
+     "idle_share": 0.216,
+     "drink_per_kill": 6.04,
+     "eat_per_kill": 0.68,
      "shares": {
       "Smite": 0.794,
       "Shadow Word: Pain": 0.123,
@@ -990,16 +986,16 @@
       "Shadow Word: Pain": 1.03,
       "Mind Blast": 1.15,
       "Smite": 3.44,
-      "Wand": 1.05
+      "Wand": 1.04
      },
      "idle_share": 0.253,
      "drink_per_kill": 6.68,
-     "eat_per_kill": 0.24,
+     "eat_per_kill": 0.09,
      "shares": {
       "Smite": 0.492,
       "Mind Blast": 0.229,
       "Shadow Word: Pain": 0.189,
-      "Wand": 0.09
+      "Wand": 0.089
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -1017,7 +1013,7 @@
      },
      "idle_share": 0.336,
      "drink_per_kill": 11.96,
-     "eat_per_kill": 0.08,
+     "eat_per_kill": 0,
      "shares": {
       "Smite": 0.477,
       "Mind Blast": 0.227,
@@ -1029,82 +1025,82 @@
      "standing": "Inner Fire"
     },
     "20": {
-     "seconds": 37.9,
+     "seconds": 37.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Power Word: Shield": 1.0,
       "Holy Fire": 1.0,
       "Shadow Word: Pain": 1.03,
-      "Mind Blast": 1.28,
-      "Smite": 3.29,
-      "Wand": 1.65
+      "Mind Blast": 1.27,
+      "Smite": 3.32,
+      "Wand": 1.61
      },
-     "idle_share": 0.32,
-     "drink_per_kill": 12.03,
-     "eat_per_kill": 0.19,
+     "idle_share": 0.319,
+     "drink_per_kill": 12.04,
+     "eat_per_kill": 0.04,
      "shares": {
-      "Smite": 0.374,
+      "Smite": 0.377,
       "Mind Blast": 0.19,
       "Shadow Word: Pain": 0.172,
       "Holy Fire": 0.163,
-      "Wand": 0.101
+      "Wand": 0.098
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "29": {
-     "seconds": 40.8,
+     "seconds": 40.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Power Word: Shield": 1.0,
-      "Holy Fire": 1.27,
+      "Holy Fire": 1.28,
       "Shadow Word: Pain": 1.03,
       "Mind Blast": 1.9,
-      "Smite": 4.41,
-      "Wand": 0.94
+      "Smite": 4.39,
+      "Wand": 0.93
      },
-     "idle_share": 0.254,
-     "drink_per_kill": 9.86,
-     "eat_per_kill": 1.07,
+     "idle_share": 0.248,
+     "drink_per_kill": 9.69,
+     "eat_per_kill": 1.06,
      "shares": {
-      "Smite": 0.336,
-      "Mind Blast": 0.307,
+      "Smite": 0.334,
+      "Mind Blast": 0.309,
       "Shadow Word: Pain": 0.181,
-      "Holy Fire": 0.132,
-      "Wand": 0.044
+      "Holy Fire": 0.133,
+      "Wand": 0.043
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "30": {
-     "seconds": 39.6,
+     "seconds": 39.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Power Word: Shield": 1.0,
       "Holy Fire": 1.28,
       "Shadow Word: Pain": 1.03,
-      "Mind Blast": 1.78,
-      "Smite": 4.1,
-      "Wand": 1.16
+      "Mind Blast": 1.76,
+      "Smite": 4.08,
+      "Wand": 1.26
      },
-     "idle_share": 0.267,
-     "drink_per_kill": 10.47,
-     "eat_per_kill": 0.34,
+     "idle_share": 0.261,
+     "drink_per_kill": 10.26,
+     "eat_per_kill": 0.23,
      "shares": {
-      "Smite": 0.373,
-      "Mind Blast": 0.27,
+      "Smite": 0.372,
+      "Mind Blast": 0.267,
       "Shadow Word: Pain": 0.161,
       "Holy Fire": 0.143,
-      "Wand": 0.052
+      "Wand": 0.057
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "32": {
-     "seconds": 38.5,
+     "seconds": 38.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Power Word: Shield": 1.0,
@@ -1113,43 +1109,43 @@
       "Mind Blast": 1.88,
       "Smite": 3.56,
       "Shadow Word: Death": 0.77,
-      "Wand": 0.86
+      "Wand": 0.81
      },
-     "idle_share": 0.266,
-     "drink_per_kill": 10.15,
-     "eat_per_kill": 0.58,
+     "idle_share": 0.264,
+     "drink_per_kill": 10.08,
+     "eat_per_kill": 0.38,
      "shares": {
-      "Smite": 0.277,
+      "Smite": 0.278,
       "Mind Blast": 0.242,
-      "Shadow Word: Death": 0.183,
-      "Holy Fire": 0.135,
+      "Shadow Word: Death": 0.184,
+      "Holy Fire": 0.134,
       "Shadow Word: Pain": 0.128,
-      "Wand": 0.035
+      "Wand": 0.033
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "40": {
-     "seconds": 44.4,
+     "seconds": 44.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Power Word: Shield": 1.0,
-      "Holy Fire": 1.69,
+      "Holy Fire": 1.68,
       "Shadow Word: Pain": 1.06,
       "Mind Blast": 1.83,
       "Smite": 3.96,
-      "Shadow Word: Death": 0.84,
-      "Wand": 1.35
+      "Shadow Word: Death": 0.83,
+      "Wand": 1.34
      },
-     "idle_share": 0.321,
-     "drink_per_kill": 14.08,
-     "eat_per_kill": 1.45,
+     "idle_share": 0.32,
+     "drink_per_kill": 13.92,
+     "eat_per_kill": 1.33,
      "shares": {
       "Smite": 0.258,
       "Mind Blast": 0.254,
-      "Shadow Word: Death": 0.166,
-      "Shadow Word: Pain": 0.148,
+      "Shadow Word: Death": 0.164,
+      "Shadow Word: Pain": 0.149,
       "Holy Fire": 0.132,
       "Wand": 0.042
      },
@@ -1158,52 +1154,52 @@
      "standing": "Inner Fire"
     },
     "49": {
-     "seconds": 43.7,
+     "seconds": 43.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Power Word: Shield": 1.0,
       "Holy Fire": 1.5,
       "Shadow Word: Pain": 1.03,
-      "Mind Blast": 1.88,
-      "Smite": 4.67,
-      "Shadow Word: Death": 0.77,
-      "Wand": 1.53
+      "Mind Blast": 1.89,
+      "Smite": 4.62,
+      "Shadow Word: Death": 0.76,
+      "Wand": 1.62
      },
-     "idle_share": 0.343,
-     "drink_per_kill": 14.56,
-     "eat_per_kill": 1.18,
+     "idle_share": 0.339,
+     "drink_per_kill": 14.32,
+     "eat_per_kill": 1.22,
      "shares": {
-      "Smite": 0.306,
-      "Mind Blast": 0.246,
-      "Shadow Word: Pain": 0.153,
-      "Holy Fire": 0.127,
-      "Shadow Word: Death": 0.124,
-      "Wand": 0.044
+      "Smite": 0.302,
+      "Mind Blast": 0.248,
+      "Shadow Word: Pain": 0.154,
+      "Holy Fire": 0.128,
+      "Shadow Word: Death": 0.121,
+      "Wand": 0.047
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Inner Fire"
     },
     "50": {
-     "seconds": 44.2,
+     "seconds": 44.1,
      "deaths_per_100": 0.0,
      "casts": {
       "Power Word: Shield": 1.0,
       "Holy Fire": 1.44,
       "Shadow Word: Pain": 1.03,
-      "Mind Blast": 1.95,
-      "Smite": 5.57,
-      "Wand": 1.58
+      "Mind Blast": 1.96,
+      "Smite": 5.58,
+      "Wand": 1.52
      },
-     "idle_share": 0.314,
-     "drink_per_kill": 13.85,
-     "eat_per_kill": 0.37,
+     "idle_share": 0.315,
+     "drink_per_kill": 13.86,
+     "eat_per_kill": 0.19,
      "shares": {
-      "Smite": 0.361,
-      "Mind Blast": 0.251,
+      "Smite": 0.362,
+      "Mind Blast": 0.252,
       "Shadow Word: Pain": 0.219,
       "Holy Fire": 0.124,
-      "Wand": 0.045
+      "Wand": 0.044
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -1222,7 +1218,7 @@
      },
      "idle_share": 0.3,
      "drink_per_kill": 12.57,
-     "eat_per_kill": 0.02,
+     "eat_per_kill": 0,
      "shares": {
       "Smite": 0.368,
       "Mind Blast": 0.235,

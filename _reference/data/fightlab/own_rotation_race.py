@@ -25,6 +25,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path[:0] = [str(HERE), str(ROOT / "_reference/data/scorer"), str(ROOT / "_reference/data")]
 import fl_talent_opt as FT  # noqa: E402
+import data_build as DB  # noqa: E402
 
 OUT = HERE / "own-rotation.json"
 TODAY = datetime.date.today().isoformat()
@@ -66,7 +67,10 @@ def main():
     classes = a.classes or SM.CLASSES
     with multiprocessing.Pool(a.jobs, initializer=FT._init, initargs=("greens",)) as pool:
         for cls in classes:
-            todo = [x for x in mismatched(cls) if a.fresh or x[0]["id"] not in (st.get(cls) or {})]
+            # 2026-12-04 (the narrow re-pin): a row older than the current data counts as missing. render_modes ignores it (current_record),
+            # so the build fell back to the other rotation's numbers and left its page (the Affliction-Demonology pick), while this skipped it
+            have = {b: r for b, r in (st.get(cls) or {}).items() if (r.get("date") or "")[:10] >= DB.CAPTURED}
+            todo = [x for x in mismatched(cls) if a.fresh or x[0]["id"] not in have]
             if not todo:
                 print(f"== {cls}: every leveling page build plays its own spec's rotation", flush=True)
                 continue

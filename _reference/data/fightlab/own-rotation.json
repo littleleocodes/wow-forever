@@ -3,106 +3,106 @@
   "leveling-beast-mastery": {
    "rotation": "mm-raid",
    "levels": {
-    "20": 16.81,
-    "30": 22.15,
-    "40": 26.17,
-    "50": 26.77,
-    "60": 28.51
+    "20": 16.21,
+    "30": 19.77,
+    "40": 23.04,
+    "50": 24.07,
+    "60": 25.91
    },
-   "weighted": 25.48,
+   "weighted": 22.99,
    "was": "bm-leveling",
    "spec": "Marksmanship",
-   "date": "2026-10-24"
+   "date": "2026-12-04"
   },
   "opt-bm-leveling-leveling-st": {
    "rotation": "mm-raid",
    "levels": {
-    "20": 16.14,
-    "30": 20.52,
-    "40": 24.56,
-    "50": 26.79,
-    "60": 27.95
+    "20": 15.75,
+    "30": 19.24,
+    "40": 22.62,
+    "50": 23.63,
+    "60": 24.5
    },
-   "weighted": 24.69,
+   "weighted": 22.24,
    "was": "bm-leveling",
    "spec": "Marksmanship",
-   "date": "2026-10-24"
+   "date": "2026-12-04"
   }
  },
  "rogue": {
   "leveling-combat-swords": {
    "rotation": "combat-daggers-raid",
    "levels": {
-    "20": 20.35,
-    "30": 23.57,
-    "40": 23.88,
-    "50": 23.79,
-    "60": 21.93
+    "20": 19.78,
+    "30": 22.28,
+    "40": 23.29,
+    "50": 23.41,
+    "60": 22.09
    },
-   "weighted": 22.87,
+   "weighted": 22.46,
    "was": "combat-swords-raid",
    "spec": "Assassination",
-   "date": "2026-11-16"
+   "date": "2026-12-04"
   },
   "opt-combat-swords-raid-leveling-st": {
    "rotation": "combat-daggers-raid",
    "levels": {
-    "20": 19.61,
-    "30": 21.06,
-    "40": 24.75,
-    "50": 25.07,
-    "60": 24.79
+    "20": 19.24,
+    "30": 20.33,
+    "40": 23.36,
+    "50": 23.53,
+    "60": 23.69
    },
-   "weighted": 23.77,
+   "weighted": 22.63,
    "was": "combat-swords-raid",
    "spec": "Assassination",
-   "date": "2026-11-16"
+   "date": "2026-12-04"
   }
  },
  "mage": {
   "opt-frost-leveling-leveling-st": {
    "rotation": "barrage-frost-leveling",
    "levels": {
-    "20": 27.41,
-    "30": 34.24,
-    "40": 35.08,
-    "50": 27.28,
-    "60": 24.76
+    "20": 25.89,
+    "30": 32.46,
+    "40": 32.79,
+    "50": 26.13,
+    "60": 25.67
    },
-   "weighted": 29.14,
+   "weighted": 28.25,
    "was": "frost-leveling",
    "spec": "Hybrid Arcane/Frost",
-   "date": "2026-11-15"
+   "date": "2026-12-04"
   }
  },
  "warlock": {
   "leveling-affliction": {
    "rotation": "demonology-leveling",
    "levels": {
-    "20": 24.02,
-    "30": 29.08,
-    "40": 33.66,
-    "50": 35.27,
-    "60": 34.46
+    "20": 26.07,
+    "30": 32.18,
+    "40": 36.56,
+    "50": 37.38,
+    "60": 35.76
    },
-   "weighted": 32.65,
+   "weighted": 34.82,
    "was": "affliction-leveling",
    "spec": "Hybrid Affliction/Demonology",
-   "date": "2026-11-16"
+   "date": "2026-12-04"
   },
   "opt-affliction-leveling-leveling-st": {
    "rotation": "demonology-leveling",
    "levels": {
-    "20": 23.58,
-    "30": 29.54,
-    "40": 34.42,
-    "50": 35.17,
-    "60": 33.53
+    "20": 25.66,
+    "30": 31.78,
+    "40": 36.94,
+    "50": 36.98,
+    "60": 34.77
    },
-   "weighted": 32.52,
+   "weighted": 34.4,
    "was": "affliction-leveling",
    "spec": "Hybrid Affliction/Demonology",
-   "date": "2026-11-16"
+   "date": "2026-12-04"
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "class": "rogue",
- "date": "2026-11-22",
+ "date": "2026-12-04",
  "fights": 400,
  "seed": 3,
  "guides": {
@@ -8,7 +8,7 @@
    "build": "combat-open-leveling",
    "rotation": "combat-swords-raid",
    "provisional_order": false,
-   "fingerprint": "ff30c7919b52",
+   "fingerprint": "f7ff34b3c122",
    "levels": {
     "1": {
      "seconds": 8.9,
@@ -16,7 +16,8 @@
      "casts": {
       "Sinister Strike": 1.44,
       "Melee": 0.89,
-      "Melee (off-hand)": 0.16
+      "Melee (off-hand)": 0.16,
+      "Eviscerate": 0.04
      },
      "idle_share": 0.0,
      "drink_per_kill": 0,
@@ -98,7 +99,7 @@
      "standing": "none / none"
     },
     "14": {
-     "seconds": 18.1,
+     "seconds": 17.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
@@ -107,7 +108,7 @@
       "Melee (off-hand)": 3.47,
       "Eviscerate": 0.41
      },
-     "idle_share": 0.03,
+     "idle_share": 0.02,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -122,16 +123,16 @@
      "standing": "none / none"
     },
     "20": {
-     "seconds": 18.3,
+     "seconds": 18.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
       "Melee": 4.21,
       "Sinister Strike": 3.2,
       "Melee (off-hand)": 3.54,
-      "Eviscerate": 0.46
+      "Eviscerate": 0.47
      },
-     "idle_share": 0.033,
+     "idle_share": 0.019,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -147,7 +148,7 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "21": {
-     "seconds": 18.4,
+     "seconds": 18.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
@@ -157,7 +158,7 @@
       "Riposte": 0.55,
       "Eviscerate": 0.36
      },
-     "idle_share": 0.029,
+     "idle_share": 0.021,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -174,25 +175,25 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "24": {
-     "seconds": 17.8,
+     "seconds": 17.7,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
       "Melee": 3.94,
-      "Sinister Strike": 3.58,
+      "Sinister Strike": 3.59,
       "Melee (off-hand)": 3.46,
       "Riposte": 0.61,
-      "Shank": 1.18,
+      "Shank": 1.19,
       "Eviscerate": 0.52
      },
-     "idle_share": 0.026,
+     "idle_share": 0.017,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
       "Sinister Strike": 0.295,
       "Melee": 0.215,
-      "Garrote": 0.16,
-      "Eviscerate": 0.108,
+      "Garrote": 0.161,
+      "Eviscerate": 0.109,
       "Melee (off-hand)": 0.089,
       "Riposte": 0.059,
       "Instant Poison": 0.054,
@@ -203,7 +204,7 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "29": {
-     "seconds": 19.1,
+     "seconds": 18.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
@@ -211,10 +212,10 @@
       "Shank": 1.24,
       "Melee (off-hand)": 3.89,
       "Sinister Strike": 4.05,
-      "Riposte": 0.36,
+      "Riposte": 0.37,
       "Eviscerate": 0.86
      },
-     "idle_share": 0.038,
+     "idle_share": 0.029,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -232,7 +233,7 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "30": {
-     "seconds": 18.5,
+     "seconds": 18.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
@@ -243,17 +244,17 @@
       "Riposte": 0.35,
       "Eviscerate": 0.82
      },
-     "idle_share": 0.033,
+     "idle_share": 0.026,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
       "Sinister Strike": 0.321,
       "Melee": 0.187,
-      "Garrote": 0.153,
+      "Garrote": 0.154,
       "Eviscerate": 0.152,
       "Melee (off-hand)": 0.084,
       "Instant Poison": 0.057,
-      "Riposte": 0.028,
+      "Riposte": 0.029,
       "Shank": 0.016
      },
      "pet_sources": [],
@@ -261,7 +262,7 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "39": {
-     "seconds": 21.1,
+     "seconds": 20.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
@@ -271,9 +272,9 @@
       "Sinister Strike": 4.62,
       "Eviscerate": 1.04,
       "Riposte": 0.51,
-      "Hack and Slash": 0.3
+      "Hack and Slash": 0.29
      },
-     "idle_share": 0.064,
+     "idle_share": 0.052,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -285,26 +286,26 @@
       "Instant Poison": 0.062,
       "Riposte": 0.032,
       "Shank": 0.03,
-      "Hack and Slash": 0.011
+      "Hack and Slash": 0.01
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Instant Poison / Instant Poison"
     },
     "40": {
-     "seconds": 20.8,
+     "seconds": 20.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
       "Melee": 4.71,
-      "Shank": 1.8,
+      "Shank": 1.79,
       "Melee (off-hand)": 4.3,
       "Sinister Strike": 4.51,
       "Eviscerate": 1.09,
       "Riposte": 0.5,
       "Hack and Slash": 0.29
      },
-     "idle_share": 0.066,
+     "idle_share": 0.054,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -323,21 +324,21 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "50": {
-     "seconds": 20.5,
+     "seconds": 20.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
-      "Melee": 4.5,
-      "Sinister Strike": 4.75,
-      "Melee (off-hand)": 4.11,
+      "Melee": 4.49,
+      "Sinister Strike": 4.74,
+      "Melee (off-hand)": 4.1,
       "Shank": 1.56,
-      "Eviscerate": 1.32,
+      "Eviscerate": 1.33,
       "Riposte": 0.51,
       "Hack and Slash": 0.28
      },
-     "idle_share": 0.077,
+     "idle_share": 0.064,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.05,
+     "eat_per_kill": 0,
      "shares": {
       "Sinister Strike": 0.29,
       "Eviscerate": 0.258,
@@ -354,7 +355,7 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "54": {
-     "seconds": 20.8,
+     "seconds": 20.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
@@ -362,21 +363,22 @@
       "Sinister Strike": 4.87,
       "Melee (off-hand)": 4.21,
       "Shank": 1.58,
-      "Eviscerate": 1.38,
-      "Riposte": 0.53,
-      "Hack and Slash": 0.29
+      "Eviscerate": 1.39,
+      "Riposte": 0.52,
+      "Hack and Slash": 0.29,
+      "Evasion": 0.01
      },
-     "idle_share": 0.079,
+     "idle_share": 0.062,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.1,
+     "eat_per_kill": 0,
      "shares": {
       "Sinister Strike": 0.303,
-      "Eviscerate": 0.236,
+      "Eviscerate": 0.237,
       "Melee": 0.126,
-      "Garrote": 0.118,
+      "Garrote": 0.119,
       "Melee (off-hand)": 0.09,
       "Instant Poison": 0.071,
-      "Riposte": 0.026,
+      "Riposte": 0.025,
       "Shank": 0.021,
       "Hack and Slash": 0.008
      },
@@ -385,59 +387,60 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "55": {
-     "seconds": 20.9,
+     "seconds": 20.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
       "Melee": 4.6,
-      "Sinister Strike": 4.88,
+      "Sinister Strike": 4.89,
       "Melee (off-hand)": 4.25,
       "Shank": 1.59,
-      "Eviscerate": 1.41,
+      "Eviscerate": 1.38,
       "Riposte": 0.53,
       "Cold Blood": 0.11,
-      "Hack and Slash": 0.3
+      "Hack and Slash": 0.29,
+      "Evasion": 0.02
      },
-     "idle_share": 0.078,
+     "idle_share": 0.064,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.1,
+     "eat_per_kill": 0,
      "shares": {
-      "Sinister Strike": 0.299,
-      "Eviscerate": 0.248,
+      "Sinister Strike": 0.3,
+      "Eviscerate": 0.247,
       "Melee": 0.124,
       "Garrote": 0.116,
       "Melee (off-hand)": 0.089,
       "Instant Poison": 0.069,
-      "Riposte": 0.026,
+      "Riposte": 0.025,
       "Shank": 0.021,
-      "Hack and Slash": 0.009
+      "Hack and Slash": 0.008
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Instant Poison / Instant Poison"
     },
     "60": {
-     "seconds": 20.5,
+     "seconds": 20.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
-      "Melee": 4.53,
+      "Melee": 4.52,
       "Sinister Strike": 4.87,
-      "Melee (off-hand)": 4.13,
-      "Shank": 1.58,
+      "Melee (off-hand)": 4.14,
+      "Shank": 1.57,
       "Eviscerate": 1.38,
       "Hack and Slash": 0.3,
       "Cold Blood": 0.1,
-      "Riposte": 0.51
+      "Riposte": 0.5
      },
-     "idle_share": 0.069,
+     "idle_share": 0.057,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Eviscerate": 0.264,
+      "Eviscerate": 0.266,
       "Sinister Strike": 0.257,
-      "Instant Poison": 0.151,
-      "Melee": 0.11,
+      "Instant Poison": 0.15,
+      "Melee": 0.111,
       "Garrote": 0.093,
       "Melee (off-hand)": 0.076,
       "Riposte": 0.022,
@@ -454,7 +457,7 @@
    "build": "assassination-open-leveling",
    "rotation": "combat-daggers-raid",
    "provisional_order": false,
-   "fingerprint": "fe0161f47e4d",
+   "fingerprint": "fdba903808dc",
    "levels": {
     "1": {
      "seconds": 9.4,
@@ -545,22 +548,22 @@
      "standing": "none / none"
     },
     "14": {
-     "seconds": 18.5,
+     "seconds": 18.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
       "Melee": 5.71,
-      "Melee (off-hand)": 5.23,
+      "Melee (off-hand)": 5.22,
       "Sinister Strike": 2.79,
       "Eviscerate": 0.55
      },
-     "idle_share": 0.039,
+     "idle_share": 0.025,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
       "Melee": 0.299,
-      "Garrote": 0.253,
-      "Sinister Strike": 0.244,
+      "Garrote": 0.252,
+      "Sinister Strike": 0.245,
       "Melee (off-hand)": 0.134,
       "Eviscerate": 0.07
      },
@@ -569,16 +572,16 @@
      "standing": "none / none"
     },
     "20": {
-     "seconds": 19.6,
+     "seconds": 19.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
-      "Melee": 6.18,
-      "Melee (off-hand)": 5.66,
-      "Sinister Strike": 3.27,
-      "Eviscerate": 0.51
+      "Melee": 6.2,
+      "Melee (off-hand)": 5.68,
+      "Sinister Strike": 3.28,
+      "Eviscerate": 0.49
      },
-     "idle_share": 0.052,
+     "idle_share": 0.038,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -586,29 +589,29 @@
       "Sinister Strike": 0.263,
       "Garrote": 0.186,
       "Melee (off-hand)": 0.124,
-      "Instant Poison": 0.079,
-      "Eviscerate": 0.076
+      "Instant Poison": 0.078,
+      "Eviscerate": 0.074
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Instant Poison / Instant Poison"
     },
     "23": {
-     "seconds": 20.1,
+     "seconds": 19.7,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
       "Melee": 6.34,
       "Melee (off-hand)": 5.88,
       "Sinister Strike": 3.6,
-      "Eviscerate": 0.52
+      "Eviscerate": 0.51
      },
-     "idle_share": 0.06,
+     "idle_share": 0.042,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.04,
+     "eat_per_kill": 0,
      "shares": {
       "Sinister Strike": 0.282,
-      "Melee": 0.257,
+      "Melee": 0.258,
       "Garrote": 0.209,
       "Melee (off-hand)": 0.118,
       "Instant Poison": 0.068,
@@ -619,17 +622,17 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "24": {
-     "seconds": 19.8,
+     "seconds": 19.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
-      "Melee": 6.18,
+      "Melee": 6.19,
       "Melee (off-hand)": 5.72,
-      "Sinister Strike": 3.61,
+      "Sinister Strike": 3.6,
       "Shank": 1.32,
       "Eviscerate": 0.61
      },
-     "idle_share": 0.06,
+     "idle_share": 0.046,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -646,25 +649,26 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "25": {
-     "seconds": 20.4,
+     "seconds": 20.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
-      "Melee": 6.45,
-      "Melee (off-hand)": 5.99,
-      "Sinister Strike": 3.74,
-      "Shank": 1.37,
-      "Eviscerate": 0.61
+      "Melee": 6.43,
+      "Melee (off-hand)": 5.97,
+      "Sinister Strike": 3.75,
+      "Shank": 1.38,
+      "Eviscerate": 0.63,
+      "Cold Blood": 0.02
      },
-     "idle_share": 0.065,
+     "idle_share": 0.048,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Sinister Strike": 0.267,
+      "Sinister Strike": 0.266,
       "Melee": 0.246,
-      "Garrote": 0.186,
-      "Melee (off-hand)": 0.112,
-      "Eviscerate": 0.109,
+      "Garrote": 0.185,
+      "Melee (off-hand)": 0.111,
+      "Eviscerate": 0.111,
       "Instant Poison": 0.065,
       "Shank": 0.016
      },
@@ -673,22 +677,23 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "30": {
-     "seconds": 21.4,
+     "seconds": 21.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
       "Melee": 6.87,
-      "Melee (off-hand)": 6.43,
-      "Sinister Strike": 4.07,
+      "Melee (off-hand)": 6.42,
+      "Sinister Strike": 4.06,
       "Shank": 1.5,
-      "Eviscerate": 0.56
+      "Eviscerate": 0.56,
+      "Cold Blood": 0.04
      },
-     "idle_share": 0.069,
+     "idle_share": 0.055,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
       "Sinister Strike": 0.253,
-      "Melee": 0.213,
+      "Melee": 0.212,
       "Garrote": 0.187,
       "Instant Poison": 0.155,
       "Melee (off-hand)": 0.102,
@@ -700,25 +705,25 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "39": {
-     "seconds": 24.2,
+     "seconds": 23.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
-      "Melee": 8.08,
-      "Melee (off-hand)": 7.68,
+      "Melee": 8.06,
+      "Melee (off-hand)": 7.65,
       "Sinister Strike": 4.53,
-      "Shank": 1.86,
+      "Shank": 1.85,
       "Cold Blood": 0.12,
-      "Eviscerate": 1.38
+      "Eviscerate": 1.34
      },
-     "idle_share": 0.086,
+     "idle_share": 0.071,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
       "Sinister Strike": 0.212,
-      "Melee": 0.188,
-      "Instant Poison": 0.173,
-      "Garrote": 0.171,
+      "Melee": 0.187,
+      "Instant Poison": 0.174,
+      "Garrote": 0.17,
       "Eviscerate": 0.152,
       "Melee (off-hand)": 0.091,
       "Shank": 0.014
@@ -728,28 +733,29 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "40": {
-     "seconds": 22.8,
+     "seconds": 22.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
-      "Melee": 7.43,
-      "Melee (off-hand)": 6.99,
-      "Mutilate": 2.69,
-      "Shank": 1.7,
+      "Melee": 7.45,
+      "Melee (off-hand)": 7.02,
+      "Mutilate": 2.7,
+      "Shank": 1.71,
       "Cold Blood": 0.12,
-      "Eviscerate": 1.52
+      "Eviscerate": 1.53,
+      "Evasion": 0.01
      },
-     "idle_share": 0.083,
+     "idle_share": 0.07,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
       "Eviscerate": 0.225,
-      "Mutilate": 0.204,
-      "Melee": 0.169,
-      "Instant Poison": 0.168,
-      "Garrote": 0.143,
+      "Mutilate": 0.206,
+      "Instant Poison": 0.169,
+      "Melee": 0.168,
+      "Garrote": 0.142,
       "Melee (off-hand)": 0.077,
-      "Shank": 0.012
+      "Shank": 0.013
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -760,23 +766,24 @@
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
-      "Melee": 6.89,
-      "Melee (off-hand)": 6.52,
-      "Mutilate": 2.82,
-      "Shank": 1.56,
+      "Melee": 7.1,
+      "Melee (off-hand)": 6.75,
+      "Mutilate": 2.85,
+      "Shank": 1.61,
       "Cold Blood": 0.12,
-      "Eviscerate": 1.66
+      "Eviscerate": 1.76,
+      "Evasion": 0.01
      },
-     "idle_share": 0.089,
+     "idle_share": 0.075,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.05,
+     "eat_per_kill": 0,
      "shares": {
-      "Eviscerate": 0.302,
-      "Mutilate": 0.212,
-      "Instant Poison": 0.168,
-      "Melee": 0.131,
-      "Garrote": 0.115,
-      "Melee (off-hand)": 0.062,
+      "Eviscerate": 0.316,
+      "Mutilate": 0.184,
+      "Instant Poison": 0.173,
+      "Melee": 0.134,
+      "Garrote": 0.119,
+      "Melee (off-hand)": 0.064,
       "Shank": 0.01
      },
      "pet_sources": [],
@@ -784,28 +791,28 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "60": {
-     "seconds": 20.0,
+     "seconds": 20.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
-      "Melee": 6.15,
-      "Melee (off-hand)": 5.7,
-      "Shank": 1.46,
-      "Mutilate": 2.9,
-      "Cold Blood": 0.1,
-      "Eviscerate": 1.88
+      "Melee": 6.36,
+      "Melee (off-hand)": 5.93,
+      "Shank": 1.49,
+      "Mutilate": 2.97,
+      "Cold Blood": 0.11,
+      "Eviscerate": 1.86
      },
-     "idle_share": 0.069,
+     "idle_share": 0.058,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Eviscerate": 0.353,
-      "Instant Poison": 0.2,
-      "Mutilate": 0.197,
-      "Melee": 0.103,
-      "Garrote": 0.089,
-      "Melee (off-hand)": 0.049,
-      "Shank": 0.007
+      "Eviscerate": 0.361,
+      "Instant Poison": 0.204,
+      "Mutilate": 0.174,
+      "Melee": 0.108,
+      "Garrote": 0.094,
+      "Melee (off-hand)": 0.051,
+      "Shank": 0.008
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -817,7 +824,7 @@
    "build": "subtlety-open-leveling",
    "rotation": "subtlety-leveling",
    "provisional_order": false,
-   "fingerprint": "4f08fcff235e",
+   "fingerprint": "7e6f35ecd35c",
    "levels": {
     "1": {
      "seconds": 9.4,
@@ -908,7 +915,7 @@
      "standing": "none / none"
     },
     "14": {
-     "seconds": 18.9,
+     "seconds": 18.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
@@ -917,7 +924,7 @@
       "Sinister Strike": 2.77,
       "Eviscerate": 0.67
      },
-     "idle_share": 0.042,
+     "idle_share": 0.028,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -932,7 +939,7 @@
      "standing": "none / none"
     },
     "18": {
-     "seconds": 18.6,
+     "seconds": 18.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Ambush": 0.94,
@@ -942,14 +949,14 @@
       "Eviscerate": 0.81,
       "Garrote": 0.06
      },
-     "idle_share": 0.049,
+     "idle_share": 0.034,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
       "Ambush": 0.309,
       "Melee": 0.245,
       "Sinister Strike": 0.191,
-      "Eviscerate": 0.133,
+      "Eviscerate": 0.134,
       "Melee (off-hand)": 0.107,
       "Garrote": 0.015
      },
@@ -958,23 +965,23 @@
      "standing": "none / none"
     },
     "20": {
-     "seconds": 17.6,
+     "seconds": 17.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Ambush": 1.0,
       "Melee": 5.24,
       "Melee (off-hand)": 4.75,
-      "Sinister Strike": 2.59,
+      "Sinister Strike": 2.6,
       "Eviscerate": 0.72
      },
-     "idle_share": 0.035,
+     "idle_share": 0.025,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
       "Ambush": 0.344,
       "Melee": 0.211,
-      "Sinister Strike": 0.172,
-      "Eviscerate": 0.104,
+      "Sinister Strike": 0.173,
+      "Eviscerate": 0.105,
       "Melee (off-hand)": 0.1,
       "Instant Poison": 0.067
      },
@@ -983,25 +990,25 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "22": {
-     "seconds": 18.8,
+     "seconds": 18.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Ambush": 0.65,
       "Melee": 5.78,
-      "Melee (off-hand)": 5.27,
-      "Sinister Strike": 3.08,
+      "Melee (off-hand)": 5.28,
+      "Sinister Strike": 3.09,
       "Eviscerate": 0.69,
       "Garrote": 0.35
      },
-     "idle_share": 0.048,
+     "idle_share": 0.035,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.227,
+      "Melee": 0.226,
       "Sinister Strike": 0.209,
       "Ambush": 0.209,
       "Melee (off-hand)": 0.105,
-      "Eviscerate": 0.097,
+      "Eviscerate": 0.096,
       "Garrote": 0.089,
       "Instant Poison": 0.066
      },
@@ -1010,27 +1017,27 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "24": {
-     "seconds": 19.0,
+     "seconds": 18.7,
      "deaths_per_100": 0.0,
      "casts": {
-      "Premeditation": 0.15,
+      "Premeditation": 0.14,
       "Ambush": 0.56,
-      "Melee": 5.81,
+      "Melee": 5.82,
       "Melee (off-hand)": 5.35,
-      "Shank": 1.38,
-      "Sinister Strike": 3.12,
-      "Eviscerate": 0.95,
+      "Shank": 1.37,
+      "Sinister Strike": 3.11,
+      "Eviscerate": 0.97,
       "Garrote": 0.44
      },
-     "idle_share": 0.052,
+     "idle_share": 0.036,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.204,
+      "Melee": 0.206,
       "Sinister Strike": 0.19,
       "Eviscerate": 0.177,
-      "Ambush": 0.161,
-      "Melee (off-hand)": 0.1,
+      "Ambush": 0.16,
+      "Melee (off-hand)": 0.099,
       "Garrote": 0.09,
       "Instant Poison": 0.062,
       "Shank": 0.016
@@ -1040,31 +1047,31 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "25": {
-     "seconds": 18.8,
+     "seconds": 18.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Premeditation": 0.14,
       "Ambush": 0.52,
-      "Melee": 5.78,
-      "Melee (off-hand)": 5.31,
+      "Melee": 5.79,
+      "Melee (off-hand)": 5.33,
       "Shank": 1.35,
       "Ghostly Strike": 0.76,
-      "Garrote": 0.57,
-      "Eviscerate": 0.98,
-      "Sinister Strike": 2.33
+      "Garrote": 0.55,
+      "Eviscerate": 0.97,
+      "Sinister Strike": 2.4
      },
-     "idle_share": 0.043,
+     "idle_share": 0.031,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.205,
-      "Eviscerate": 0.165,
+      "Melee": 0.206,
+      "Eviscerate": 0.173,
       "Ambush": 0.149,
-      "Sinister Strike": 0.14,
-      "Garrote": 0.104,
-      "Melee (off-hand)": 0.097,
-      "Ghostly Strike": 0.064,
-      "Instant Poison": 0.059,
+      "Sinister Strike": 0.142,
+      "Garrote": 0.1,
+      "Melee (off-hand)": 0.098,
+      "Instant Poison": 0.058,
+      "Ghostly Strike": 0.058,
       "Shank": 0.016
      },
      "pet_sources": [],
@@ -1072,30 +1079,30 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "30": {
-     "seconds": 19.8,
+     "seconds": 19.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Premeditation": 0.15,
-      "Garrote": 1.01,
-      "Melee": 6.26,
-      "Melee (off-hand)": 5.83,
+      "Garrote": 1.0,
+      "Melee": 6.29,
+      "Melee (off-hand)": 5.84,
       "Ghostly Strike": 0.81,
-      "Shank": 1.37,
-      "Eviscerate": 1.25,
-      "Hemorrhage": 3.18,
+      "Shank": 1.38,
+      "Eviscerate": 1.28,
+      "Hemorrhage": 3.21,
       "Ambush": 0.06
      },
-     "idle_share": 0.05,
+     "idle_share": 0.04,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Garrote": 0.196,
-      "Melee": 0.191,
+      "Garrote": 0.194,
+      "Melee": 0.19,
       "Hemorrhage": 0.181,
-      "Eviscerate": 0.181,
-      "Melee (off-hand)": 0.092,
-      "Instant Poison": 0.072,
-      "Ghostly Strike": 0.057,
+      "Eviscerate": 0.179,
+      "Melee (off-hand)": 0.093,
+      "Instant Poison": 0.074,
+      "Ghostly Strike": 0.058,
       "Ambush": 0.016,
       "Shank": 0.014
      },
@@ -1104,31 +1111,31 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "35": {
-     "seconds": 20.7,
+     "seconds": 20.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Premeditation": 0.16,
       "Ambush": 0.55,
       "Melee": 6.7,
-      "Melee (off-hand)": 6.22,
-      "Shank": 1.54,
-      "Ghostly Strike": 0.86,
-      "Garrote": 0.58,
-      "Eviscerate": 1.41,
-      "Hemorrhage": 2.98
+      "Melee (off-hand)": 6.21,
+      "Shank": 1.56,
+      "Ghostly Strike": 0.85,
+      "Garrote": 0.57,
+      "Eviscerate": 1.42,
+      "Hemorrhage": 2.99
      },
-     "idle_share": 0.055,
+     "idle_share": 0.043,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Eviscerate": 0.201,
-      "Melee": 0.179,
-      "Ambush": 0.157,
+      "Eviscerate": 0.203,
+      "Melee": 0.178,
+      "Ambush": 0.158,
       "Hemorrhage": 0.147,
-      "Garrote": 0.107,
-      "Melee (off-hand)": 0.087,
-      "Instant Poison": 0.057,
-      "Ghostly Strike": 0.053,
+      "Garrote": 0.104,
+      "Melee (off-hand)": 0.086,
+      "Instant Poison": 0.056,
+      "Ghostly Strike": 0.055,
       "Shank": 0.014
      },
      "pet_sources": [],
@@ -1136,31 +1143,32 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "40": {
-     "seconds": 22.2,
+     "seconds": 21.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Premeditation": 0.17,
-      "Garrote": 1.06,
-      "Melee": 7.21,
-      "Melee (off-hand)": 6.84,
-      "Shank": 1.69,
-      "Ghostly Strike": 0.93,
+      "Garrote": 1.07,
+      "Melee": 7.17,
+      "Melee (off-hand)": 6.82,
+      "Shank": 1.68,
+      "Ghostly Strike": 0.94,
       "Death Mark": 0.99,
-      "Hemorrhage": 3.5,
-      "Eviscerate": 0.73
+      "Hemorrhage": 3.48,
+      "Eviscerate": 0.74,
+      "Ambush": 0.01
      },
-     "idle_share": 0.075,
+     "idle_share": 0.063,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Death Mark": 0.251,
+      "Death Mark": 0.254,
       "Garrote": 0.171,
       "Melee": 0.151,
-      "Hemorrhage": 0.135,
-      "Eviscerate": 0.1,
-      "Melee (off-hand)": 0.073,
-      "Instant Poison": 0.06,
-      "Ghostly Strike": 0.045,
+      "Hemorrhage": 0.136,
+      "Eviscerate": 0.101,
+      "Melee (off-hand)": 0.072,
+      "Instant Poison": 0.059,
+      "Ghostly Strike": 0.044,
       "Shank": 0.011
      },
      "pet_sources": [],
@@ -1168,31 +1176,32 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "50": {
-     "seconds": 22.0,
+     "seconds": 21.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Premeditation": 0.17,
       "Garrote": 1.05,
-      "Melee": 6.96,
-      "Melee (off-hand)": 6.62,
-      "Shank": 1.7,
-      "Ghostly Strike": 0.95,
+      "Melee": 6.98,
+      "Melee (off-hand)": 6.63,
+      "Shank": 1.69,
+      "Ghostly Strike": 0.94,
       "Death Mark": 1.0,
-      "Hemorrhage": 3.9,
-      "Eviscerate": 0.88
+      "Hemorrhage": 3.93,
+      "Eviscerate": 0.86,
+      "Evasion": 0.01
      },
-     "idle_share": 0.081,
+     "idle_share": 0.066,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.05,
+     "eat_per_kill": 0,
      "shares": {
       "Death Mark": 0.284,
-      "Eviscerate": 0.147,
-      "Garrote": 0.144,
-      "Hemorrhage": 0.129,
-      "Melee": 0.126,
-      "Instant Poison": 0.062,
-      "Melee (off-hand)": 0.06,
-      "Ghostly Strike": 0.037,
+      "Garrote": 0.145,
+      "Eviscerate": 0.141,
+      "Hemorrhage": 0.13,
+      "Melee": 0.128,
+      "Instant Poison": 0.063,
+      "Melee (off-hand)": 0.061,
+      "Ghostly Strike": 0.038,
       "Shank": 0.01
      },
      "pet_sources": [],
@@ -1200,31 +1209,31 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "60": {
-     "seconds": 21.2,
+     "seconds": 21.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Premeditation": 0.17,
+      "Premeditation": 0.16,
       "Garrote": 1.04,
-      "Melee": 6.8,
-      "Melee (off-hand)": 6.43,
-      "Ghostly Strike": 0.92,
-      "Death Mark": 0.98,
-      "Shank": 1.58,
-      "Hemorrhage": 4.05,
+      "Melee": 6.83,
+      "Melee (off-hand)": 6.5,
+      "Ghostly Strike": 0.91,
+      "Death Mark": 0.99,
+      "Shank": 1.62,
+      "Hemorrhage": 4.1,
       "Eviscerate": 1.19
      },
-     "idle_share": 0.062,
+     "idle_share": 0.052,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Death Mark": 0.267,
+      "Death Mark": 0.265,
       "Eviscerate": 0.212,
-      "Garrote": 0.121,
-      "Hemorrhage": 0.117,
-      "Melee": 0.11,
-      "Instant Poison": 0.079,
+      "Garrote": 0.122,
+      "Hemorrhage": 0.12,
+      "Melee": 0.111,
+      "Instant Poison": 0.078,
       "Melee (off-hand)": 0.053,
-      "Ghostly Strike": 0.033,
+      "Ghostly Strike": 0.031,
       "Shank": 0.008
      },
      "pet_sources": [],
@@ -1237,7 +1246,7 @@
    "build": "combat-subtlety-open-leveling",
    "rotation": "subtlety-leveling",
    "provisional_order": false,
-   "fingerprint": "50bd281c6cf1",
+   "fingerprint": "0ac7136c0e36",
    "levels": {
     "1": {
      "seconds": 9.4,
@@ -1328,7 +1337,7 @@
      "standing": "none / none"
     },
     "14": {
-     "seconds": 18.9,
+     "seconds": 18.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Garrote": 1.0,
@@ -1337,7 +1346,7 @@
       "Sinister Strike": 2.77,
       "Eviscerate": 0.67
      },
-     "idle_share": 0.042,
+     "idle_share": 0.028,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -1352,7 +1361,7 @@
      "standing": "none / none"
     },
     "18": {
-     "seconds": 19.0,
+     "seconds": 18.7,
      "deaths_per_100": 0.0,
      "casts": {
       "Ambush": 0.84,
@@ -1362,7 +1371,7 @@
       "Eviscerate": 0.8,
       "Garrote": 0.16
      },
-     "idle_share": 0.054,
+     "idle_share": 0.035,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -1378,7 +1387,7 @@
      "standing": "none / none"
     },
     "20": {
-     "seconds": 17.7,
+     "seconds": 17.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Ambush": 1.0,
@@ -1387,7 +1396,7 @@
       "Sinister Strike": 2.6,
       "Eviscerate": 0.71
      },
-     "idle_share": 0.036,
+     "idle_share": 0.026,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -1403,17 +1412,17 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "23": {
-     "seconds": 19.7,
+     "seconds": 19.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Ambush": 0.51,
-      "Melee": 6.2,
-      "Melee (off-hand)": 5.71,
+      "Melee": 6.19,
+      "Melee (off-hand)": 5.7,
       "Sinister Strike": 3.23,
       "Eviscerate": 0.72,
       "Garrote": 0.49
      },
-     "idle_share": 0.056,
+     "idle_share": 0.04,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -1430,29 +1439,29 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "24": {
-     "seconds": 19.0,
+     "seconds": 18.8,
      "deaths_per_100": 0.0,
      "casts": {
-      "Premeditation": 0.15,
+      "Premeditation": 0.14,
       "Ambush": 0.51,
-      "Melee": 5.83,
-      "Melee (off-hand)": 5.35,
-      "Shank": 1.34,
-      "Sinister Strike": 3.11,
-      "Eviscerate": 0.89,
+      "Melee": 5.86,
+      "Melee (off-hand)": 5.39,
+      "Shank": 1.35,
+      "Sinister Strike": 3.1,
+      "Eviscerate": 0.9,
       "Garrote": 0.49
      },
-     "idle_share": 0.053,
+     "idle_share": 0.038,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
       "Melee": 0.209,
-      "Sinister Strike": 0.188,
-      "Eviscerate": 0.168,
+      "Sinister Strike": 0.19,
+      "Eviscerate": 0.163,
       "Ambush": 0.147,
       "Garrote": 0.111,
-      "Melee (off-hand)": 0.1,
-      "Instant Poison": 0.06,
+      "Melee (off-hand)": 0.102,
+      "Instant Poison": 0.062,
       "Shank": 0.016
      },
      "pet_sources": [],
@@ -1460,31 +1469,31 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "25": {
-     "seconds": 19.0,
+     "seconds": 18.7,
      "deaths_per_100": 0.0,
      "casts": {
-      "Premeditation": 0.15,
+      "Premeditation": 0.14,
       "Ambush": 0.46,
-      "Melee": 5.89,
-      "Melee (off-hand)": 5.41,
-      "Shank": 1.35,
-      "Ghostly Strike": 0.78,
+      "Melee": 5.92,
+      "Melee (off-hand)": 5.42,
+      "Shank": 1.37,
+      "Ghostly Strike": 0.77,
       "Garrote": 0.62,
-      "Eviscerate": 0.94,
+      "Eviscerate": 0.93,
       "Sinister Strike": 2.35
      },
-     "idle_share": 0.046,
+     "idle_share": 0.029,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.205,
-      "Eviscerate": 0.168,
-      "Sinister Strike": 0.136,
+      "Melee": 0.203,
+      "Eviscerate": 0.169,
+      "Sinister Strike": 0.138,
       "Garrote": 0.128,
-      "Ambush": 0.127,
+      "Ambush": 0.126,
       "Melee (off-hand)": 0.099,
-      "Ghostly Strike": 0.064,
-      "Instant Poison": 0.058,
+      "Ghostly Strike": 0.061,
+      "Instant Poison": 0.059,
       "Shank": 0.016
      },
      "pet_sources": [],
@@ -1492,95 +1501,95 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "30": {
-     "seconds": 19.0,
+     "seconds": 18.8,
      "deaths_per_100": 0.0,
      "casts": {
-      "Premeditation": 0.15,
+      "Premeditation": 0.14,
       "Ambush": 1.0,
-      "Melee": 5.96,
+      "Melee": 5.93,
       "Melee (off-hand)": 5.42,
-      "Shank": 1.44,
-      "Ghostly Strike": 0.78,
-      "Garrote": 0.09,
-      "Eviscerate": 0.94,
-      "Sinister Strike": 2.13
+      "Shank": 1.42,
+      "Ghostly Strike": 0.77,
+      "Garrote": 0.08,
+      "Eviscerate": 0.96,
+      "Sinister Strike": 2.11
      },
-     "idle_share": 0.04,
+     "idle_share": 0.031,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Ambush": 0.357,
-      "Melee": 0.177,
-      "Eviscerate": 0.131,
-      "Sinister Strike": 0.112,
+      "Ambush": 0.356,
+      "Melee": 0.176,
+      "Eviscerate": 0.128,
+      "Sinister Strike": 0.111,
       "Melee (off-hand)": 0.084,
-      "Instant Poison": 0.061,
-      "Ghostly Strike": 0.054,
-      "Shank": 0.014,
-      "Garrote": 0.011
+      "Instant Poison": 0.062,
+      "Ghostly Strike": 0.055,
+      "Garrote": 0.014,
+      "Shank": 0.013
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Instant Poison / Instant Poison"
     },
     "32": {
-     "seconds": 18.3,
+     "seconds": 18.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Premeditation": 0.14,
       "Ambush": 1.0,
-      "Melee": 5.58,
-      "Melee (off-hand)": 5.09,
-      "Shank": 1.26,
+      "Melee": 5.62,
+      "Melee (off-hand)": 5.13,
+      "Shank": 1.28,
       "Ghostly Strike": 0.71,
       "Garrote": 0.09,
       "Eviscerate": 1.12,
-      "Hemorrhage": 2.47
+      "Hemorrhage": 2.51
      },
-     "idle_share": 0.039,
+     "idle_share": 0.03,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Ambush": 0.342,
-      "Eviscerate": 0.19,
-      "Melee": 0.154,
+      "Ambush": 0.341,
+      "Eviscerate": 0.188,
+      "Melee": 0.155,
       "Hemorrhage": 0.127,
       "Melee (off-hand)": 0.072,
       "Instant Poison": 0.051,
-      "Ghostly Strike": 0.043,
-      "Garrote": 0.011,
-      "Shank": 0.011
+      "Ghostly Strike": 0.044,
+      "Shank": 0.011,
+      "Garrote": 0.011
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Instant Poison / Instant Poison"
     },
     "39": {
-     "seconds": 22.6,
+     "seconds": 22.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Premeditation": 0.17,
-      "Garrote": 0.36,
-      "Melee": 7.48,
-      "Melee (off-hand)": 7.07,
-      "Ghostly Strike": 0.92,
-      "Shank": 1.67,
-      "Eviscerate": 1.4,
-      "Hemorrhage": 2.72,
+      "Garrote": 0.34,
+      "Melee": 7.56,
+      "Melee (off-hand)": 7.15,
+      "Ghostly Strike": 0.93,
+      "Shank": 1.69,
+      "Eviscerate": 1.41,
+      "Hemorrhage": 2.76,
       "Ambush": 1.0
      },
-     "idle_share": 0.071,
+     "idle_share": 0.06,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
       "Ambush": 0.275,
       "Eviscerate": 0.179,
       "Melee": 0.173,
-      "Hemorrhage": 0.113,
+      "Hemorrhage": 0.117,
       "Melee (off-hand)": 0.082,
-      "Instant Poison": 0.07,
-      "Garrote": 0.05,
-      "Ghostly Strike": 0.047,
+      "Instant Poison": 0.067,
+      "Ghostly Strike": 0.049,
+      "Garrote": 0.046,
       "Shank": 0.012
      },
      "pet_sources": [],
@@ -1588,31 +1597,31 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "40": {
-     "seconds": 22.1,
+     "seconds": 21.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Premeditation": 0.17,
-      "Garrote": 0.39,
-      "Melee": 7.23,
-      "Melee (off-hand)": 6.79,
+      "Garrote": 0.34,
+      "Melee": 7.2,
+      "Melee (off-hand)": 6.78,
       "Ghostly Strike": 0.9,
-      "Shank": 1.6,
-      "Eviscerate": 1.43,
-      "Hemorrhage": 2.47,
+      "Shank": 1.61,
+      "Eviscerate": 1.4,
+      "Hemorrhage": 2.54,
       "Ambush": 1.0
      },
-     "idle_share": 0.071,
+     "idle_share": 0.058,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Ambush": 0.261,
-      "Eviscerate": 0.242,
-      "Melee": 0.159,
-      "Hemorrhage": 0.099,
+      "Ambush": 0.26,
+      "Eviscerate": 0.244,
+      "Melee": 0.161,
+      "Hemorrhage": 0.103,
       "Melee (off-hand)": 0.075,
       "Instant Poison": 0.063,
-      "Garrote": 0.046,
-      "Ghostly Strike": 0.045,
+      "Ghostly Strike": 0.044,
+      "Garrote": 0.04,
       "Shank": 0.011
      },
      "pet_sources": [],
@@ -1620,31 +1629,31 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "50": {
-     "seconds": 20.0,
+     "seconds": 19.7,
      "deaths_per_100": 0.0,
      "casts": {
       "Premeditation": 0.15,
       "Garrote": 0.39,
-      "Melee": 6.17,
-      "Melee (off-hand)": 5.74,
+      "Melee": 6.09,
+      "Melee (off-hand)": 5.7,
       "Shank": 1.36,
-      "Ghostly Strike": 0.84,
-      "Eviscerate": 1.79,
-      "Hemorrhage": 3.44,
+      "Ghostly Strike": 0.81,
+      "Eviscerate": 1.86,
+      "Hemorrhage": 3.38,
       "Ambush": 1.0
      },
-     "idle_share": 0.067,
+     "idle_share": 0.053,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Eviscerate": 0.293,
-      "Ambush": 0.257,
-      "Hemorrhage": 0.124,
-      "Melee": 0.123,
-      "Instant Poison": 0.067,
+      "Eviscerate": 0.298,
+      "Ambush": 0.256,
+      "Melee": 0.122,
+      "Hemorrhage": 0.121,
+      "Instant Poison": 0.068,
       "Melee (off-hand)": 0.057,
       "Ghostly Strike": 0.036,
-      "Garrote": 0.035,
+      "Garrote": 0.034,
       "Shank": 0.008
      },
      "pet_sources": [],
@@ -1652,31 +1661,31 @@
      "standing": "Instant Poison / Instant Poison"
     },
     "60": {
-     "seconds": 20.1,
+     "seconds": 19.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Premeditation": 0.15,
-      "Garrote": 0.42,
-      "Melee": 6.29,
-      "Melee (off-hand)": 5.84,
-      "Ghostly Strike": 0.83,
+      "Garrote": 0.45,
+      "Melee": 6.18,
+      "Melee (off-hand)": 5.71,
+      "Ghostly Strike": 0.82,
       "Shank": 1.43,
-      "Eviscerate": 1.9,
-      "Hemorrhage": 3.58,
+      "Eviscerate": 1.83,
+      "Hemorrhage": 3.47,
       "Ambush": 1.0
      },
-     "idle_share": 0.06,
+     "idle_share": 0.047,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Eviscerate": 0.339,
+      "Eviscerate": 0.341,
       "Ambush": 0.218,
-      "Hemorrhage": 0.108,
       "Melee": 0.108,
-      "Instant Poison": 0.077,
-      "Melee (off-hand)": 0.076,
-      "Ghostly Strike": 0.032,
-      "Garrote": 0.031,
+      "Hemorrhage": 0.106,
+      "Instant Poison": 0.078,
+      "Melee (off-hand)": 0.074,
+      "Garrote": 0.032,
+      "Ghostly Strike": 0.031,
       "Shank": 0.011
      },
      "pet_sources": [],
