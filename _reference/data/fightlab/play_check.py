@@ -488,7 +488,11 @@ def check_class(cls, pool, fights, removal):
                 continue
             share = sum(v for k, v in (r.get("shares") or {}).items() if k in ps)
             if share < PET_SHARE:
-                f["fail"].append(f"Lj: the pet deals {share:.0%} of the damage at {L}")
+                # a recorded reason for a pet that is not there for its damage (2026-12-04, the Delegator's ruling on the Affliction
+                # Voidwalker): play-check-notes.json {cls: {spec: {"pet": {level: why}}}} turns the row into a note
+                pet_why = ((notes.get(spec) or {}).get("pet") or {}).get(str(L))
+                (f["notes"] if pet_why else f["fail"]).append(f"Lj: the pet deals {share:.0%} of the damage at {L}"
+                                                               + (f" ({pet_why})" if pet_why else ""))
             if (r.get("pet_deaths_per_100") or 0) > PET_DEATHS:
                 f["fail"].append(f"Lj: the pet dies in {r['pet_deaths_per_100']} of 100 pulls at {L}")
         if "idle_share" not in next(iter(lv.values()), {}):

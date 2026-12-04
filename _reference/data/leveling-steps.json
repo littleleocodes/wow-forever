@@ -26,8 +26,8 @@
    ],
    "steps": [
     "**Moonfire** on a mob above a third of its health.",
-    "Through level 32: **Starfire** whenever you can afford it, while the mob has more than about half a **Starfire** hit of health left; **Wrath** to finish.",
-    "From 33 (**Eclipse** 3/3), **Wrath** while the mob walks in and whenever nothing below applies: each one stores **Eclipse** charges.",
+    "Through level 31: **Starfire** whenever you can afford it, while the mob has more than about half a **Starfire** hit of health left; **Wrath** to finish.",
+    "From 32 (**Eclipse** 3/3), **Wrath** while the mob walks in and whenever nothing below applies: each one stores **Eclipse** charges.",
     "**Starfire** while **Eclipse** has charges, or while the mob is rooted or stunned.",
     "A nearly dead mob: finish it with **Wrath**.",
     "Low on health: **Entangling Roots** on the mob, step out of melee. The tuned rules cast no heal in a fight."
@@ -86,7 +86,6 @@
     "**Strider Kick** (a talent; Survival takes it at 54) once the mob is below 20% of its health, on its 8-second cooldown, next to **Raptor Strike**.",
     "Below 40% health while the mob has more than 30% of its health: **Deterrence**.",
     "**Counterattack** after you parry, **Mongoose Bite** when it lights up (after you dodge, or from **Expose Prey**).",
-    "**Lacerate** (from level 30) while the mob has more than half its health and you have 80% of your mana or more.",
     "**Immolation Trap** at your feet while the mob has more than 40% of its health.",
     "**Mend Pet** when the pet drops below a third of its health."
    ],
@@ -120,10 +119,10 @@
     "Pull from as far away as you can."
    ],
    "steps": [
-    "From level 20 (the **Pyroblast** talent), open every pull with a hard-cast **Pyroblast**, and cast it again whenever its whole cast ends before the mob reaches you; before that, and after it, **Fireball** while the mob walks in and whenever nothing below applies, while the mob has more than about a third (35%) of its health and you have more than 15% of your mana.",
+    "From level 20 (the **Pyroblast** talent), open every pull with a hard-cast **Pyroblast**; before that, and after it, **Fireball** while the mob walks in and whenever nothing below applies, while the mob has more than about a third (35%) of its health and you have more than 15% of your mana.",
     "**Fire Blast** when the mob would reach you before a **Fireball** lands, once it is on you, or when it will kill. No Scorch: the tuned rules never cast it.",
     "**Frost Nova** when it reaches you, then step back; Blast Wave, in a build that takes it, if **Frost Nova** is on cooldown and the mob has more than about a third of its health.",
-    "**Ice Lance** while the mob is frozen (from level 52); **Pyroblast** again at 3 stacks of **Heating Up** (from level 25), or hard-cast when its cast ends before the mob can hit you (in practice inside a **Frost Nova** freeze), both while the mob has more than 35% of its health.",
+    "**Ice Lance** while the mob is frozen (from level 52); **Pyroblast** again at 3 stacks of **Heating Up** (from level 25), while the mob has more than 35% of its health.",
     "Below about a third of the mob's health, or under 15% of your mana, no **Fireball**: finish with **Fire Blast**, an **Ice Lance** or your wand.",
     "**Counterspell** a mob that casts spells."
    ],
@@ -425,7 +424,7 @@
    "steps": [
     "**Corruption**, **Bane of Agony** and **Siphon Life** once each, none of them on a mob below about a third of its health; **Corruption** only while you have more than 15% mana.",
     "**Immolate** only on a mob above about half its health and while you have more than half your mana (from **Wrack** on, that mana goes to **Wrack**).",
-    "With **Wrack**: channel it once **Corruption** is up, on a mob above a quarter of its health, while you have more than 30% mana.",
+    "With **Wrack**: channel it once **Corruption** is up, on a mob above a quarter of its health.",
     "Your wand while the dots finish the mob, never **Shadow Bolt**: the fight lab levels faster without it, since its mana costs more time than it saves.",
     "**Drain Life** whenever you drop below 60% health, and in place of the wand while you are below 85%.",
     "**Life Tap** in a fight only when your mana is down to about 15%, you stay above 60% health after it and the mob is not nearly dead.",

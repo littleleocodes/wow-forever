@@ -648,7 +648,7 @@
   },
   {
    "spec": "Balance",
-   "intro": "What a Balance druid presses from level 1 to 60, stage by stage, as the trainer and the talent tree hand you new buttons. Balance stays a caster the whole way: **Wrath** from level 1, **Moonfire** at the pull from 4, **Starfire** as your nuke from 20, woven with **Eclipse** charges from 33 and **Moonkin Form** from 40; you eat between fights, and **Regrowth** (12) is for a pull that goes wrong. The page build (36/0/15) puts 36 points in Balance and 15 in Restoration for Intellect, pushback, mana and damage; it skips **Insect Swarm**. Each stage lists the full priority, so you can jump in at your level.",
+   "intro": "What a Balance druid presses from level 1 to 60, stage by stage, as the trainer and the talent tree hand you new buttons. Balance stays a caster the whole way: **Wrath** from level 1, **Moonfire** at the pull from 4, **Starfire** as your nuke from 20, woven with **Eclipse** charges from 32 and **Moonkin Form** from 40; you eat between fights, and **Regrowth** (12) is for a pull that goes wrong. The page build (31/0/20) puts 31 points in Balance and 20 in Restoration for Intellect, pushback, mana and damage; it skips **Insect Swarm**. Each stage lists the full priority, so you can jump in at your level.",
    "stages": [
     {
      "from": 1,
@@ -678,7 +678,7 @@
       "**Rejuvenation** (4) is for a pull that goes wrong: the tuned rules cast no heal between fights (eating while you drink measured 2.1-2.3% faster per kill).",
       "**Thorns** (6) is a buff: keep it on, no key. Every mob that hits you takes its damage.",
       "**Entangling Roots** (8) is for the emergency of the next stage: root the mob, step out of its reach, heal. A direct hit can break it.",
-      "From 10, **Improved Wrath**, one point a level: by 14 **Wrath** is a 1.5-second cast for half the mana.",
+      "From 10, **Starlight Wrath**, one point a level: by 14 **Wrath** is a 1.5-second cast for half the mana (and from 20 **Starfire** is half a second faster too).",
       "**Nature's Grasp** (10) roots the next mob that hits you: your way out. **Bear Form** (10) is for the Feral build; this one stays a caster."
      ]
     },
@@ -694,7 +694,7 @@
      "if_hurt": "Below 35% of your health while the mob has more than 30% of its own: **Entangling Roots** on it and step out of its reach: a rooted mob still hits you if you stand next to it. A mob with less left: finish it instead. The tuned rules (2026-11-20) cast no **Regrowth** in a fight: against a mob of your level it never paid in the fight lab, which lost no fights at any level; heal if a pull goes wrong.",
      "notes": [
       "**Regrowth** (12) is for a pull that goes wrong: between fights you eat below 40% of your health.",
-      "**Moonglow** (15, 17, 19): your damage spells cost up to 25% less. **Improved Moonfire** (16, 18): **Moonfire** gets 10% more damage and critical strike chance.",
+      "**Moon and Stars** (15-16): **Moonfire** gets 10% more damage and critical strike chance, and from 20 the mob's hits no longer push back your **Starfire**. **Moonglow** (17-19): your damage spells cost up to 25% less.",
       "**Hibernate** (18) sleeps a second beast or dragonkin for up to 20 s: cast it before the pull.",
       "**Faerie Fire** (18) lowers armor, which your spells ignore: no key."
      ]
@@ -710,20 +710,19 @@
      ],
      "if_hurt": "Below 35% of your health while the mob has more than 30% of its own: **Entangling Roots** on it and step out of its reach: a rooted mob still hits you if you stand next to it. While the roots hold, a **Starfire**. A mob with less left: finish it instead.",
      "notes": [
-      "**Starfire** (20) is your biggest hit, a 3.5-second cast (3 seconds with all five points of **Improved Starfire**, 29) that the mob's hits push back. From 20 it does three quarters of your damage in the fight lab, **Wrath** almost none (2026-11-23).",
-      "**Improved Starfire** (25-29): **Starfire** casts 0.5 s faster and stuns the mob for 3 s 15% of the time.",
+      "**Starfire** (20) is your biggest hit, a 3-second cast with **Starlight Wrath** that the mob's hits do not push back (**Moon and Stars**). From 20 it does three quarters of your damage in the fight lab, **Wrath** almost none (2026-12-04).",
+      "**Vengeance** (25-29): your Arcane and Nature critical hits do double the bonus at 5 points.",
       "**Nature's Majesty** (20-21): 4% more critical strike chance. **Nature's Splendor** (22): **Moonfire** burns 3 s longer.",
-      "**Nature's Grace** (30): a spell critical hit makes your casts and your global cooldown 10% faster for 3 s.",
-      "**Genesis** (23-24): **Moonfire**'s burn and your heals over time do 2% more a point. Small; its two points open the rows above.",
+      "**Improved Entangling Roots** (23-24, and its third point at 36): the roots hold through more of your damage, so you can cast while the mob is held.",
       "**Omen of Clarity** (20) is a buff: keep it on, no key. **Cat Form** (20) is for the Feral build.",
       "**Travel Form** (30) is the road between mobs.",
       "**Insect Swarm** is a talent this build skips."
      ]
     },
     {
-     "from": 31,
+     "from": 30,
      "title": "Eclipse's first points",
-     "change": "**Eclipse** (31-32, talent): its first two points change nothing you press. The list keeps **Starfire** as your nuke until all three are in (33): one or two take too little off a charged **Starfire** to pay for the **Wrath** casts (the fight lab, 2026-11-23: 2.7-2.9% faster per kill at 31 without the weave).",
+     "change": "**Eclipse** (30-31, talent): its first two points change nothing you press. The list keeps **Starfire** as your nuke until all three are in (32): one or two take too little off a charged **Starfire** to pay for the **Wrath** casts (the fight lab, 2026-11-23: 2.7-2.9% faster per kill with two points and no weave).",
      "press": [
       "**Moonfire** as the mob comes, and again when it runs out, while the mob has more than a third of its health: the hit, then the burn.",
       "**Starfire** while the mob has more than about half a **Starfire** hit of health left, from the pull on.",
@@ -731,13 +730,13 @@
      ],
      "if_hurt": "Below 35% of your health while the mob has more than 30% of its own: **Entangling Roots** on it and step out of its reach: a rooted mob still hits you if you stand next to it. While the roots hold, a **Starfire**. A mob with less left: finish it instead.",
      "notes": [
-      "**Eclipse** (31-33) takes 0.17 s off each charged **Starfire** at 1 point, 0.33 s at 2 and 0.5 s at 3."
+      "**Eclipse** (30-32) takes 0.17 s off each charged **Starfire** at 1 point, 0.33 s at 2 and 0.5 s at 3."
      ]
     },
     {
-     "from": 33,
+     "from": 32,
      "title": "Eclipse 3/3: Wrath, then Starfire",
-     "change": "**Eclipse** 3/3: each **Wrath** speeds up your next two **Starfire** casts by half a second. About two **Starfire** to each **Wrath**.",
+     "change": "**Eclipse** 3/3: each **Wrath** speeds up your next two **Starfire** casts by half a second. About two **Starfire** to each **Wrath**: from here **Wrath** is 10-13% of your damage.",
      "press": [
       "**Moonfire** as the mob comes, and again when it runs out, while the mob has more than a third of its health: the hit, then the burn.",
       "**Wrath** whenever **Eclipse** has no charges: each one stores 2 (up to 4, for 15 s). So the first **Wrath** comes as the mob walks in.",
@@ -746,7 +745,7 @@
      ],
      "if_hurt": "Below 35% of your health while the mob has more than 30% of its own: **Entangling Roots** on it and step out of its reach: a rooted mob still hits you if you stand next to it. While the roots hold, a **Starfire**. A mob with less left: finish it instead.",
      "notes": [
-      "**Vengeance** (34 and 39, then 55 and 57-58): your Arcane and Nature critical hits do more damage. **Moonfury** (35-38, then 41): 10% more Arcane and Nature damage at 5 points."
+      "**Nature's Grace** (33): a spell critical hit makes your casts and your global cooldown 10% faster for 3 s. **Improved Starfire** (34-35): **Starfire** stuns the mob for 3 s 15% of the time. **Genesis** (37-39): **Moonfire**'s burn and your heals over time do 2% more a point."
      ]
     },
     {
@@ -763,7 +762,7 @@
      "if_hurt": "Below 35% of your health while the mob has more than 30% of its own: **Entangling Roots** and step out of its reach. The tuned rules heal in no fight: a **Regrowth** means leaving **Moonkin Form** (no heal works in it) and 35% of your base mana to go back. If a pull goes wrong, heal anyway and go back in once you have half your health.",
      "notes": [
       "**Moonkin Form** (40): 360% more armor from your items, 3% more critical strike chance for your party or raid within 45 yards and **Omen of Clarity** twice as often. Going in costs 35% of your base mana each time, so you stay in it.",
-      "**Nature's Focus** (42-46): **Wrath** and **Starfire** ignore the mob's pushback 70% of the time at 5 points.",
+      "**Heart of the Wild** (41): 2% more Intellect. **Nature's Focus** (42-45, its fifth point at 59): **Wrath** ignores the mob's pushback up to 70% of the time (**Starfire** already does, with **Moon and Stars**).",
       "**Hurricane** (40) is a channelled storm for packs. The fight lab fights one mob at a time and never casts it.",
       "**Innervate** (40): mana for you after a run of hard pulls, or for a group's healer.",
       "**Barkskin** (44): 20% less physical damage for 15 s, and the mob's hits no longer push your casts back. The form blocks only heals, so it works in **Moonkin Form**; the fight lab does not cast it."
@@ -775,7 +774,7 @@
     {
      "from": 46,
      "title": "The same play to 60",
-     "change": "Nothing new to press: your last points go to Restoration for mana and damage, and to **Vengeance**.",
+     "change": "Nothing new to press: your last points go to Restoration for mana and damage, and to Balance's periodic damage and hit chance.",
      "press": [
       "**Moonkin Form** before the pull, and stay in it.",
       "**Moonfire** as the mob comes, and again when it runs out, while the mob has more than a third of its health: the hit, then the burn.",
@@ -785,10 +784,11 @@
      ],
      "if_hurt": "Below 35% of your health while the mob has more than 30% of its own: **Entangling Roots** and step out of its reach. The tuned rules heal in no fight: a **Regrowth** means leaving **Moonkin Form** (no heal works in it) and 35% of your base mana to go back. If a pull goes wrong, heal anyway and go back in once you have half your health.",
      "notes": [
-      "**Reflection** (47-49): half your mana regeneration keeps going while you cast.",
-      "**Naturalist** (50-54): 10% more damage at 5 points.",
-      "**Vengeance** fills to 5 points at 55 and 57-58: your Arcane and Nature critical hits do double the bonus.",
-      "**Genesis**'s third point (56: **Moonfire**'s burn 6% stronger) and **Vengeance**'s last three (55, 57-58) end the damage talents. **Natural Shapeshifter** (59: shapeshifting costs 10% less mana) does something the fight lab cannot measure, and **Heart of the Wild** (60: 2% more Intellect) is the last point. The point at 56 was Ferocity until 2026-11-18, which only cheapens cat and bear attacks this build never uses; the point at 60 was **Gift of Nature** (your heals 2% stronger) until 2026-11-22, when the build stopped healing between fights."
+      "**Reflection** (46, then 52-53): half your mana regeneration keeps going while you cast.",
+      "**Naturalist** (47-51): 10% more damage at 5 points.",
+      "**Genesis** (54-55): **Moonfire**'s burn 10% stronger at 5 points. **Nature's Reach** (56-57): 4% more chance to hit and 20% more range for your Balance spells.",
+      "**Overgrowth** (58): **Entangling Roots** holds up to two more mobs, worth something on trash and a pack, nothing in the fight lab's single pulls. **Nature's Focus**'s fifth point (59) and **Natural Shapeshifter** (60: shapeshifting costs 10% less mana) end the build.",
+      "The order moved on 2026-12-04 with client 1.60.1.71139's Balance rework: Improved Wrath became **Starlight Wrath**, Improved Moonfire became **Moon and Stars**, Moonfury left the tree and **Improved Starfire** is a stun of two points."
      ],
      "unsimulated": [
       "Moonkin Form"
@@ -1104,7 +1104,7 @@
      ],
      "if_hurt": "Below 30% of your health while the mob has more than a quarter of its own: leave **Bear Form**, **Healing Touch** or **Rejuvenation**, then **Bear Form** again. At these levels the mob usually dies first.",
      "notes": [
-      "Your first points, **Improved Wrath** (10-11) and **Genesis** (12-14), do nothing for the bear. **Genesis** makes your heals over time, and from 20 your bleeds, stronger.",
+      "Your first points, **Starlight Wrath** (10-11) and **Genesis** (12-14), do nothing for the bear. **Genesis** makes your heals over time, and from 20 your bleeds, stronger.",
       "From 12, **Enrage** at the pull: 10 rage now and 20 more over 10 s, for 27% of your armor. The fight lab presses it on a mob above 40% of its health.",
       "**Regrowth** (12) is your fight heal from here: a big heal plus a heal over time.",
       "**Nature's Grasp** (10) can be cast in a form: the next mob that hits you is rooted. Walk away and heal.",

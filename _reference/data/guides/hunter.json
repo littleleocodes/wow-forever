@@ -55,7 +55,7 @@
     "rotations": {
      "leveling:bm-leveling": "77f174ea0a4d",
      "leveling:mm-raid": "2ed9006ff9b5",
-     "leveling:melee-dps": "c91e51504eb8"
+     "leveling:melee-dps": "7d7e11f5a76f"
     },
     "written": "2026-11-15"
    }
@@ -117,7 +117,7 @@
     "rotations": {
      "leveling:bm-leveling": "77f174ea0a4d",
      "leveling:mm-raid": "2ed9006ff9b5",
-     "leveling:melee-dps": "c91e51504eb8"
+     "leveling:melee-dps": "7d7e11f5a76f"
     },
     "written": "2026-10-26"
    }
@@ -157,14 +157,13 @@
     "written": "2026-11-21"
    },
    "leveling": {
-    "plan": "Melee Survival levels with the pet as the tank: you walk in behind it and fight beside it with two one-handers. **Raptor Strike** finishes the mob (with **Strider Kick** from level 54), **Mongoose Bite** comes when it lights up, **Immolation Trap** burns the longer fights, **Lacerate** adds a bleed from level 30, and white swings do the rest. The build puts 32 points into Survival and 19 into Marksmanship (**Lethal Attacks**, **Careful Aim**, **Improved Stings**, **Efficiency**, **Trueshot Aura**).",
+    "plan": "Melee Survival levels with the pet as the tank: you walk in behind it and fight beside it with two one-handers. **Raptor Strike** finishes the mob (with **Strider Kick** from level 54), **Mongoose Bite** comes when it lights up, **Immolation Trap** burns the longer fights, and white swings do the rest. The build puts 32 points into Survival and 19 into Marksmanship (**Lethal Attacks**, **Careful Aim**, **Improved Stings**, **Efficiency**, **Trueshot Aura**).",
     "why": [
      "**Serpent Sting** as the mob comes in: the lab casts it from range, while the mob is still 8 yards or more away and has more than 40% of its health, then you walk in behind the pet. The tuned rules (2026-11-03) never cast **Hunter's Mark** for a melee hunter: it measured slower even with **Expose Prey**, the mark's only use for one, and this build does not take **Expose Prey**.",
-     "**Raptor Strike** is kept for the finish: the tuned rules cast it only once the mob is below 20% of its health. It replaces your next main-hand swing and costs no global cooldown, so queue it first when it is up. Held back, its mana buys more in the sting, the trap and **Lacerate**.",
+     "**Raptor Strike** is kept for the finish: the tuned rules cast it only once the mob is below 20% of its health. It replaces your next main-hand swing and costs no global cooldown, so queue it first when it is up. Held back, its mana buys more in the sting and the trap.",
      "**Immolation Trap** goes at your feet beside the mob (traps work in combat in Forever but land where you stand), while the mob has more than 40% of its health (the burn lasts 15 seconds). **Resourcefulness** (levels 30 and 32) cuts the cost of traps and melee abilities by 60%.",
-     "**Lacerate** (trained at 30) only while the mob has more than half its health and you have 80% of your mana or more: cast freely, its mana cost more time than its bleed saved.",
      "**Mongoose Bite** lights up after you dodge, so **Aspect of the Monkey** (its dodges) until level 30; then **Aspect of the Beast**: melee attack power. **Deflection** raises your parry.",
-     "In the fight lab's removal runs at 60 (seconds a kill costs without the talent), **Resourcefulness** is worth about 2.5 seconds, **Survivalist's Discipline** (33-34, the trap every 18 seconds) 0.6, **Lethal Attacks** and **Surefooted** 0.5 each, **Efficiency** and **Clever Traps** 0.3 each: the build's most valuable talents. Melee, Strider Kick, Raptor Strike, Mongoose Bite, Lacerate and the pet are 58% of the damage at 60.",
+     "In the fight lab's removal runs at 60 (seconds a kill costs without the talent), **Resourcefulness** is worth about 2.5 seconds, **Survivalist's Discipline** (33-34, the trap every 18 seconds) 0.6, **Lethal Attacks** and **Surefooted** 0.5 each, **Efficiency** and **Clever Traps** 0.3 each: the build's most valuable talents. Melee, Strider Kick, Raptor Strike, Mongoose Bite and the pet are 57% of the damage at 60 (client 1.60.1.71139: Lacerate is no longer learnable).",
      "Between fights the lab drinks below 35% of your mana and eats below 65% of your health: the tuned rules change neither. Whenever you sit down to drink or eat, do both while the other bar is not full: it costs no extra time (the tuned rules of 2026-11-17)."
     ],
     "caveats": [
@@ -182,7 +181,7 @@
     "rotations": {
      "leveling:bm-leveling": "77f174ea0a4d",
      "leveling:mm-raid": "2ed9006ff9b5",
-     "leveling:melee-dps": "c91e51504eb8"
+     "leveling:melee-dps": "7d7e11f5a76f"
     },
     "written": "2026-11-15"
    }
@@ -243,7 +242,7 @@
     "rotations": {
      "leveling:bm-leveling": "77f174ea0a4d",
      "leveling:mm-raid": "2ed9006ff9b5",
-     "leveling:melee-dps": "c91e51504eb8"
+     "leveling:melee-dps": "7d7e11f5a76f"
     },
     "written": "2026-11-15"
    }
@@ -254,13 +253,13 @@
     "why": [
      "**Serpent Sting** as the mob runs in, from range, then walk in behind the pet: the fight lab's tuned rules (2026-11-03) cast it while the mob has more than 40% of its health, and never cast **Hunter's Mark** for a melee hunter.",
      "**Immolation Trap** at your feet beside the mob, while it has more than 40% of its health (the burn lasts 15 seconds). **Survivalist's Discipline** cuts its cooldown from 30 to 18 seconds.",
-     "**Raptor Strike** once the mob is below 20% of its health (it replaces your next main-hand swing and costs no global cooldown). **Lacerate** only while the mob has more than half its health and you have 80% of your mana or more.",
+     "**Raptor Strike** once the mob is below 20% of its health (it replaces your next main-hand swing and costs no global cooldown).",
      "**Mongoose Bite** when it lights up after you dodge. **Expose Prey** would also light it up from your hits on a marked mob, but the tuned rules never cast **Hunter's Mark**. **Counterattack** after you parry; **Deflection** raises your parry.",
      "**Deterrence** below 40% health while the mob has more than 30% of its health: +25% dodge and parry for 10 seconds, every 3 minutes with **Survivalist's Discipline**, and those dodges and parries light up **Mongoose Bite** and **Counterattack**.",
      "Between fights the lab drinks below 35% of your mana and eats below 65% of your health: the tuned rules change neither. Whenever you sit down to drink or eat, do both while the other bar is not full: it costs no extra time (the tuned rules of 2026-11-17)."
     ],
     "caveats": [
-     "The tuned rules cast **Raptor Strike** and **Strider Kick** only once the mob is below 20% of its health, and **Lacerate** only above half its health with 80% of your mana. The project counts a melee hunter's damage as swings, strikes, bleeds and the pet (at least half at 60).",
+     "The tuned rules cast **Raptor Strike** and **Strider Kick** only once the mob is below 20% of its health. The project counts a melee hunter's damage as swings, strikes, bleeds and the pet (at least half at 60).",
      "**Aspect of the Monkey** until level 30, then **Aspect of the Beast** for its melee attack power; **Deadly Aspects** adds its swing-speed chance to **Aspect of the Beast**.",
      "**Improved Tracking** (levels 10-14) adds damage only against the creature type you are tracking: keep tracking set to what you are killing.",
      "Buy the new ranks: in the beta client (build 70753) the top ranks are the strongest. **Aspect of the Beast** rank 4 gives +110 melee attack power at 60 (rank 3 +90); the other ranks of the spells you press only add damage. Cast the highest rank you know; the fight lab does."
@@ -272,7 +271,7 @@
     "rotations": {
      "leveling:bm-leveling": "77f174ea0a4d",
      "leveling:mm-raid": "2ed9006ff9b5",
-     "leveling:melee-dps": "c91e51504eb8"
+     "leveling:melee-dps": "7d7e11f5a76f"
     },
     "written": "2026-10-26"
    }
@@ -314,7 +313,7 @@
     "why": [
      "**Immolation Trap** is the heart of the build: **Clever Traps** (levels 23-24) adds to it, **Survival Tactics** (29) helps it hit, and **Survivalist's Discipline** (33-34) brings it back every 18 seconds. In the fight lab's removal runs at 60 (seconds a kill costs without the talent), **Resourcefulness** (levels 30 and 32: cheaper traps and strikes) is worth about 2.0 seconds and **Survivalist's Discipline** 1.1, the build's most valuable talents; **Bestial Discipline** and **Unleashed Fury**, about 0.6 each, and **Clever Traps**, 0.55, come next.",
      "Set the trap at your feet beside the mob (traps work in combat in Forever but land where you stand), only while the mob has more than 40% of its health (the burn lasts 15 seconds).",
-     "**Serpent Sting** as the mob runs in, from range (more than 8 yards away, mob above 40% of its health), then walk in behind the pet. **Raptor Strike** only once the mob is below 20% of its health: the tuned rules (2026-11-03) hold it for the finish (it replaces your next main-hand swing and costs no global cooldown). **Mongoose Bite** lights up only after you dodge, which is rare while the pet holds the mob: the fight lab casts it almost never (none at 60). **Lacerate** (from level 30) only while the mob has more than half its health and you have 80% of your mana or more.",
+     "**Serpent Sting** as the mob runs in, from range (more than 8 yards away, mob above 40% of its health), then walk in behind the pet. **Raptor Strike** only once the mob is below 20% of its health: the tuned rules (2026-11-03) hold it for the finish (it replaces your next main-hand swing and costs no global cooldown). **Mongoose Bite** lights up only after you dodge, which is rare while the pet holds the mob: the fight lab casts it almost never (none at 60).",
      "From level 35 the points go to **Lethal Attacks** (35-37, after a first point at 31) and then Beast Mastery: **Deadly Aspects** (38-42) for your swings, then the pet: **Focused Fire** (43-44), **Endurance Training** (45-47), **Unleashed Fury** (48-52), **Ferocity** (53-57) and **Bestial Discipline** (58-59); the fifth **Predator's Edge** point comes at 60. The cat's swings and Claw are a large part of the damage at 60: send it first and let it hold the mob.",
      "The tuned rules never cast **Hunter's Mark**, so the build takes no **Expose Prey**, which lights up **Mongoose Bite** only from hits on a marked mob: the leveling filler pass of 2026-11-15 moved that point to **Lethal Attacks** (31), 0.4% faster per kill. **Aspect of the Monkey** until level 30, then **Aspect of the Beast**. Between fights the lab drinks below 35% of your mana and eats below 65% of your health. Whenever you sit down to drink or eat, do both while the other bar is not full: it costs no extra time (the tuned rules of 2026-11-17)."
     ],
@@ -332,7 +331,7 @@
     "rotations": {
      "leveling:bm-leveling": "77f174ea0a4d",
      "leveling:mm-raid": "2ed9006ff9b5",
-     "leveling:melee-dps": "c91e51504eb8"
+     "leveling:melee-dps": "7d7e11f5a76f"
     },
     "written": "2026-11-15"
    }

@@ -93,11 +93,10 @@
     },
     {
      "from": 30,
-     "title": "Lacerate, Feign Death, Aspect of the Beast",
-     "change": "**Lacerate** is a bleed for when your mana is full. **Feign Death** is the exit. **Aspect of the Beast** replaces the Monkey.",
+     "title": "Feign Death, Aspect of the Beast",
+     "change": "**Feign Death** is the exit. **Aspect of the Beast** replaces the Monkey.",
      "press": [
       "Send the pet in, then **Serpent Sting** as you walk in behind it.",
-      "**Lacerate** while the mob has more than half its health and you have 80% of your mana or more.",
       "**Immolation Trap** at your feet while the mob has more than 40% of its health.",
       "**Mongoose Bite** when it lights up, after you dodge.",
       "Melee until the mob is dead.",
@@ -119,7 +118,6 @@
      "change": "The rotation is complete. The remaining points go to the pet. Buy every new rank.",
      "press": [
       "Send the pet in, then **Serpent Sting** as you walk in behind it.",
-      "**Lacerate** while the mob has more than half its health and you have 80% of your mana or more.",
       "**Immolation Trap** at your feet while the mob has more than 40% of its health.",
       "Melee until the mob is dead.",
       "**Raptor Strike** once the mob is below 20% of its health."
@@ -205,16 +203,6 @@
          {
           "from": 4,
           "spell": "Serpent Sting"
-         }
-        ]
-       },
-       {
-        "key": "1",
-        "role": "The bleed when your mana is full",
-        "binds": [
-         {
-          "from": 30,
-          "spell": "Lacerate"
          }
         ]
        },
@@ -798,7 +786,7 @@
      "Auto Shot"
     ],
     "notes": [
-     "The keys of the [Beast-Survival guide](beast-survival-by-level.md) where the spells are the same: **Wing Clip** E, **Feign Death** F, **Mongoose Bite** Mouse 5, the **Serpent Sting** macro Mouse 4, **Freezing Trap** 2, **Mend Pet** 3 and the Shift bar's shots and traps. Changed for a ranged hunter: **Aimed Shot**, the shot you press most, takes Q; **Raptor Strike**, only for a mob that reaches you, moves from Q to 4 (Auto Shot needs no key here); **Hunter's Mark** takes 1 (no **Lacerate** at range); **Bestial Wrath** takes R (no **Immolation Trap**: the trap belongs to the melee hunter); **Intimidation** takes the middle mouse button; **Rapid Fire** on C; **Multi-Shot** and **Volley** on Shift+2 and Shift+3.",
+     "The keys of the [Beast-Survival guide](beast-survival-by-level.md) where the spells are the same: **Wing Clip** E, **Feign Death** F, **Mongoose Bite** Mouse 5, the **Serpent Sting** macro Mouse 4, **Freezing Trap** 2, **Mend Pet** 3 and the Shift bar's shots and traps. Changed for a ranged hunter: **Aimed Shot**, the shot you press most, takes Q; **Raptor Strike**, only for a mob that reaches you, moves from Q to 4 (Auto Shot needs no key here); **Hunter's Mark** takes 1 (free in the melee guides); **Bestial Wrath** takes R (no **Immolation Trap**: the trap belongs to the melee hunter); **Intimidation** takes the middle mouse button; **Rapid Fire** on C; **Multi-Shot** and **Volley** on Shift+2 and Shift+3.",
      "Nothing on bar 1 ever swaps: every key gets its spell once and keeps it. The Mouse 4 macro gains its **Serpent Sting** line at 4. Q waits for **Aimed Shot** at 20: before that, the pull keys and **Auto Shot** do the work.",
      "Mouse 4 and 1 are macros that also send the pet, so the first press of a pull sends it, whichever key that is. Mouse 4 is the Sting and send macro of the [macro page](../macros.md): `#showtooltip Serpent Sting`, `/petattack`, `/cast !Auto Shot`, `/cast Serpent Sting` (at levels 1-3 leave out the sting line). 1: `#showtooltip Hunter's Mark`, `/petattack`, `/cast Hunter's Mark`. The `!` keeps a second press from turning **Auto Shot** off. Pet commands and **Auto Shot** are off the global cooldown, so one press does all of it.",
      "The Everything at the pull macro of the [macro page](../macros.md) casts **Bestial Wrath**, **Rapid Fire** and **Intimidation** in one press (the first two are off the global cooldown) and frees C and the middle mouse button.",
@@ -1222,7 +1210,7 @@
      "Auto Shot"
     ],
     "notes": [
-     "The keys of the [Beast-Survival guide](beast-survival-by-level.md) where the spells are the same: **Wing Clip** E, **Feign Death** F, **Mongoose Bite** Mouse 5, the **Serpent Sting** macro Mouse 4, **Freezing Trap** 2, **Mend Pet** 3 and the Shift bar's shots and traps. Changed for a ranged hunter: **Aimed Shot**, the shot you press most, takes Q; **Raptor Strike**, only for a mob that reaches you, moves from Q to 4 (Auto Shot needs no key here); **Hunter's Mark** takes 1 (no **Lacerate** at range); **Arcane Shot**, cast in every fight, moves up from Shift+Mouse 5 to R (no **Immolation Trap**: the trap belongs to the melee hunter); **Rapid Fire** on C; **Multi-Shot** and **Volley** on Shift+2 and Shift+3.",
+     "The keys of the [Beast-Survival guide](beast-survival-by-level.md) where the spells are the same: **Wing Clip** E, **Feign Death** F, **Mongoose Bite** Mouse 5, the **Serpent Sting** macro Mouse 4, **Freezing Trap** 2, **Mend Pet** 3 and the Shift bar's shots and traps. Changed for a ranged hunter: **Aimed Shot**, the shot you press most, takes Q; **Raptor Strike**, only for a mob that reaches you, moves from Q to 4 (Auto Shot needs no key here); **Hunter's Mark** takes 1 (free in the melee guides); **Arcane Shot**, cast in every fight, moves up from Shift+Mouse 5 to R (no **Immolation Trap**: the trap belongs to the melee hunter); **Rapid Fire** on C; **Multi-Shot** and **Volley** on Shift+2 and Shift+3.",
      "Nothing on bar 1 ever swaps: every key gets its spell once and keeps it. The Mouse 4 macro gains its **Serpent Sting** line at 4. Q waits for **Aimed Shot** at 20: before that, the pull keys and **Auto Shot** do the work.",
      "Mouse 4 and 1 are macros that also send the pet, so the first press of a pull sends it, whichever key that is. Mouse 4 is the Sting and send macro of the [macro page](../macros.md): `#showtooltip Serpent Sting`, `/petattack`, `/cast !Auto Shot`, `/cast Serpent Sting` (at levels 1-3 leave out the sting line). 1: `#showtooltip Hunter's Mark`, `/petattack`, `/cast Hunter's Mark`. The `!` keeps a second press from turning **Auto Shot** off. Pet commands and **Auto Shot** are off the global cooldown, so one press does all of it.",
      "Two more on the [macro page](../macros.md): **Aimed Shot** with `/cast !Auto Shot` on Q, and **Rapid Fire** with **Aimed Shot** in one press (**Rapid Fire** is off the global cooldown).",
@@ -1349,14 +1337,13 @@
     },
     {
      "from": 30,
-     "title": "Lacerate, Feign Death, Aspect of the Beast",
-     "change": "**Lacerate** is a bleed for when your mana is full. **Feign Death** is the exit. **Aspect of the Beast** replaces the Monkey.",
+     "title": "Feign Death, Aspect of the Beast",
+     "change": "**Feign Death** is the exit. **Aspect of the Beast** replaces the Monkey.",
      "press": [
       "Send the pet in, then **Serpent Sting** as you walk in behind it.",
       "**Rapid Fire** at the pull when it is ready.",
       "**Raptor Strike** once the mob is below 20% of its health. It replaces your next swing and costs no global cooldown.",
       "**Mongoose Bite** when it lights up, after you dodge.",
-      "**Lacerate** while the mob has more than half its health and you have 80% of your mana or more.",
       "**Immolation Trap** at your feet while the mob has more than 40% of its health.",
       "Melee in between."
      ],
@@ -1381,7 +1368,6 @@
       "**Rapid Fire** at the pull when it is ready.",
       "**Raptor Strike** once the mob is below 20% of its health. It replaces your next swing and costs no global cooldown.",
       "**Mongoose Bite** when it lights up, after you dodge.",
-      "**Lacerate** while the mob has more than half its health and you have 80% of your mana or more.",
       "**Immolation Trap** at your feet while the mob has more than 40% of its health.",
       "Melee in between."
      ],
@@ -1406,7 +1392,6 @@
       "**Raptor Strike** once the mob is below 20% of its health. It replaces your next swing and costs no global cooldown.",
       "**Mongoose Bite** when it lights up, after you dodge.",
       "**Strider Kick** once the mob is below 20% of its health, when it is ready.",
-      "**Lacerate** while the mob has more than half its health and you have 80% of your mana or more.",
       "**Immolation Trap** at your feet while the mob has more than 40% of its health.",
       "Melee in between."
      ],
@@ -1495,16 +1480,6 @@
          {
           "from": 4,
           "spell": "Serpent Sting"
-         }
-        ]
-       },
-       {
-        "key": "1",
-        "role": "The bleed when your mana is full",
-        "binds": [
-         {
-          "from": 30,
-          "spell": "Lacerate"
          }
         ]
        },
@@ -2066,7 +2041,7 @@
      "Auto Shot"
     ],
     "notes": [
-     "The keys of the [Beast-Survival guide](beast-survival-by-level.md) where the spells are the same: **Wing Clip** E, **Feign Death** F, **Mongoose Bite** Mouse 5, the **Serpent Sting** macro Mouse 4, **Freezing Trap** 2, **Mend Pet** 3 and the Shift bar's shots and traps. Changed for a ranged hunter: **Aimed Shot**, the shot you press most, takes Q; **Raptor Strike**, only for a mob that reaches you, moves from Q to 4 (Auto Shot needs no key here); **Hunter's Mark** takes 1 (no **Lacerate** at range); R stays free (no **Immolation Trap**: the trap belongs to the melee hunter); **Rapid Fire** on C; **Multi-Shot** and **Volley** on Shift+2 and Shift+3.",
+     "The keys of the [Beast-Survival guide](beast-survival-by-level.md) where the spells are the same: **Wing Clip** E, **Feign Death** F, **Mongoose Bite** Mouse 5, the **Serpent Sting** macro Mouse 4, **Freezing Trap** 2, **Mend Pet** 3 and the Shift bar's shots and traps. Changed for a ranged hunter: **Aimed Shot**, the shot you press most, takes Q; **Raptor Strike**, only for a mob that reaches you, moves from Q to 4 (Auto Shot needs no key here); **Hunter's Mark** takes 1 (free in the melee guides); R stays free (no **Immolation Trap**: the trap belongs to the melee hunter); **Rapid Fire** on C; **Multi-Shot** and **Volley** on Shift+2 and Shift+3.",
      "The keys of the [Beast Mastery guide](beast-mastery-by-level.md) as well, except two: R and the middle mouse button stay free, because this build takes neither **Bestial Wrath** nor **Intimidation**.",
      "Nothing on bar 1 ever swaps: every key gets its spell once and keeps it. The Mouse 4 macro gains its **Serpent Sting** line at 4. Q waits for **Aimed Shot** at 20: before that, the pull keys and **Auto Shot** do the work.",
      "Mouse 4 and 1 are macros that also send the pet, so the first press of a pull sends it, whichever key that is. Mouse 4 is the Sting and send macro of the [macro page](../macros.md): `#showtooltip Serpent Sting`, `/petattack`, `/cast !Auto Shot`, `/cast Serpent Sting` (at levels 1-3 leave out the sting line). 1: `#showtooltip Hunter's Mark`, `/petattack`, `/cast Hunter's Mark`. The `!` keeps a second press from turning **Auto Shot** off. Pet commands and **Auto Shot** are off the global cooldown, so one press does all of it.",
