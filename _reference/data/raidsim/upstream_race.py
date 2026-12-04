@@ -22,6 +22,7 @@ sys.path[:0] = [str(HERE), str(HERE.parent)]
 import run as R  # noqa: E402
 import apl_opt as A  # noqa: E402
 import trainer_ranks as TR  # noqa: E402
+import upstream_lint as UL  # noqa: E402
 
 OUT = HERE / "upstream-race.json"
 # per class and entry: the simulator's rotations of that entry's tree (ui/specs/<spec dir>/apls/<file>) and its presets' talents
@@ -95,10 +96,12 @@ def main():
             if t not in builds.values():
                 builds[f"up:{n}"] = t
         print(f"== {a.cls} {e}: rotations {list(rots)}, builds {list(builds)}", flush=True)
+        lint = UL.lint_rotations(rots, builds, trees, repo, entry)   # 3x: what each official rotation leans on, and its hidden lines
         bl = [{"label": f"{rn}|{bn}", "talents": t, "apl": rp} for rn, rp in rots.items() for bn, t in builds.items()]
         res = {}
         for seed in (1, 2):
             rows = A.bench(entry, repo, bl, a.fights, seed, "raid", f"upr-{a.cls}-{e}")
+            rows.update(UL.under_upstream_rule(lambda b_, env_: A.bench(entry, repo, b_, a.fights, seed, "raid", f"upr-{a.cls}-{e}-u", env=env_), bl))
             for lab, row in rows.items():
                 res.setdefault(lab, {})[str(seed)] = round(row.get("dps") or 0.0, 2)
         mean = {lab: sum(v.values()) / len(v) for lab, v in res.items() if len(v) == 2}
@@ -106,7 +109,8 @@ def main():
         best = max(mean, key=mean.get)
         rec.setdefault(a.cls, {})[e] = {"fights": a.fights, "rotations": {k: str(pathlib.Path(v).resolve().relative_to(ROOT)) if str(v).startswith(str(ROOT)) else v
                                                                           for k, v in rots.items()},
-                                         "builds": builds, "dps": res, "our_best": our_best, "best": best,
+                                         "builds": builds, "dps": res, "our_best": our_best, "best": best, "lint": lint,
+                                         "rules": "official rows under our condition rule and, tagged '" + UL.UPSTREAM_TAG + "', upstream's; best is the higher",
                                          "gain": round(mean[best] / mean[our_best] - 1, 4)}
         for lab in sorted(mean, key=mean.get, reverse=True)[:10]:
             print(f"   {lab:58s} {res[lab]['1']:8.1f} {res[lab]['2']:8.1f}", flush=True)

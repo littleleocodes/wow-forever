@@ -28,6 +28,7 @@ sys.path[:0] = [str(DATA / "raidsim"), str(DATA)]
 import run as R  # noqa: E402
 import apl_opt as A  # noqa: E402
 import trainer_ranks as TR  # noqa: E402
+import upstream_lint as UL  # noqa: E402
 
 OUT = DATA / "raidsim" / "siml-upstream-race.json"
 BUILDS = {"hunter": ("ui/specs/hunter/dps/builds", ["bm", "mm", "sv", "sv_melee", "sv_weave"]),
@@ -181,6 +182,7 @@ def main():
             if up[cls][n]["talents"] not in builds.values():
                 builds[f"up:{n}"] = up[cls][n]["talents"]
         print(f"== {e}: rotations {list(rots)}, option sets {list(opts)}, builds {list(builds)}", flush=True)
+        lint = UL.lint_rotations(rots, builds, trees, repo, entry)   # 3x
         res = {}
         for on, o in opts.items():
             ent = copy.deepcopy(entry)
@@ -188,6 +190,8 @@ def main():
             bl = [{"label": f"{rn}|{on}|{bn}", "talents": t, "apl": rp} for rn, rp in rots.items() for bn, t in builds.items()]
             for seed in (1, 2):
                 rows = A.bench(ent, repo, bl, a.fights, seed, "raid", f"simlup-{e.replace('@', '-')}")
+                rows.update(UL.under_upstream_rule(lambda b_, env_: A.bench(ent, repo, b_, a.fights, seed, "raid", f"simlup-{e.replace('@', '-')}-u",
+                                                                            env=env_), bl))
                 for lab, row in rows.items():
                     res.setdefault(lab, {})[str(seed)] = round(row.get("dps") or 0.0, 2)
         mean = {lab: sum(v.values()) / len(v) for lab, v in res.items() if len(v) == 2}
@@ -196,7 +200,8 @@ def main():
         best = max(mean, key=mean.get)
         rec[e] = {"class": cls, "fights": a.fights, "commit": commit, "sim": {"repo": str(repo), **R.sim_switches(repo)},
                   "rotations": rots, "options": opts, "builds": builds, "dps": res,
-                  "our_best": our_best, "best": best,
+                  "our_best": our_best, "best": best, "lint": lint,
+                  "rules": "official rows under our condition rule and, tagged '" + UL.UPSTREAM_TAG + "', upstream's; best is the higher",
                   "gain": round(mean[best] / mean[our_best] - 1, 4) if our_best else None,
                   "note": ("upstream's weave, reported apart" if "@weave" in e else
                            "the Holy Shock rotation's itemSwap lines (the Manual Crowd Pummeler) do nothing here" if e == "shockadin-raid" else "")}

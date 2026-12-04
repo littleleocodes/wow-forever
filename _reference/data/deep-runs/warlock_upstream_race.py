@@ -21,6 +21,7 @@ sys.path[:0] = [str(DATA / "raidsim"), str(DATA)]
 import run as R  # noqa: E402
 import apl_opt as A  # noqa: E402
 import spec_modes as SM  # noqa: E402
+import upstream_lint as UL  # noqa: E402
 
 UP = DATA / "raidsim" / "apls" / "warlock" / "upstream"
 SIM_BUILDS = pathlib.Path.home() / ".wow-forever-tools" / "wowsims-forever" / "ui" / "specs" / "warlock" / "dps" / "builds"
@@ -74,6 +75,7 @@ def main():
             if UP_TREE[n] == tree and OURS_AS.get(n) not in builds:
                 builds[f"up:{n}"] = u["talents"]
         print(f"== {e} ({tree}): rotations {list(rots)}, option sets {list(opts)}, builds {list(builds)}", flush=True)
+        lint = UL.lint_rotations(rots, builds, trees, repo, entry)   # 3x
         res = {}
         for on, o in opts.items():
             ent = copy.deepcopy(entry)
@@ -81,13 +83,15 @@ def main():
             bl = [{"label": f"{rn}|{on}|{bn}", "talents": t, "apl": rp} for rn, rp in rots.items() for bn, t in builds.items()]
             for seed in (1, 2):
                 rows = A.bench(ent, repo, bl, a.fights, seed, "raid", f"wlup-{e}")
+                rows.update(UL.under_upstream_rule(lambda b_, env_: A.bench(ent, repo, b_, a.fights, seed, "raid", f"wlup-{e}-u", env=env_), bl))
                 for lab, row in rows.items():
                     res.setdefault(lab, {})[str(seed)] = round(row.get("dps") or 0.0, 2)
         mean = {lab: sum(v.values()) / len(v) for lab, v in res.items() if len(v) == 2}
         our_best = max((lab for lab in mean if lab.startswith("ours|ours|")), key=mean.get)
         best = max(mean, key=mean.get)
         rec[e] = {"tree": tree, "fights": a.fights, "shards": a.shards, "rotations": rots, "options": opts, "builds": builds, "dps": res,
-                  "our_best": our_best, "best": best, "gain": round(mean[best] / mean[our_best] - 1, 4)}
+                  "our_best": our_best, "best": best, "gain": round(mean[best] / mean[our_best] - 1, 4), "lint": lint,
+                  "rules": "official rows under our condition rule and, tagged '" + UL.UPSTREAM_TAG + "', upstream's; best is the higher"}
         for lab in sorted(mean, key=mean.get, reverse=True)[:12]:
             print(f"   {lab:60s} {res[lab]['1']:8.1f} {res[lab]['2']:8.1f}", flush=True)
         print(f"   ours: {our_best} {mean[our_best]:.1f}; best: {best} {mean[best]:.1f} ({rec[e]['gain']:+.2%})", flush=True)

@@ -49,6 +49,7 @@ import apl_opt as A  # noqa: E402
 import filler_audit as FA  # noqa: E402
 import render_rotations as RR  # noqa: E402
 import trainer_ranks as TR  # noqa: E402
+import upstream_lint as UL  # noqa: E402
 import validate_builds as VB  # noqa: E402
 import utility_tags as UT  # noqa: E402
 import paths  # noqa: E402
@@ -565,10 +566,13 @@ def check_entry(cls, ename, entry, repo, fights, switches=True):
     sims, simname = simulator_rotations(cls, ename, repo, apl)
     sim_rows = {}   # {build: [row under each simulator rotation]}
     for k, (srot, sname) in enumerate(sims):
-        rr = A.bench(entry, repo, [gb(b, t, apl_json=srot) for b, t in strings.items()], fights, 1, "raid", f"{tag}-sim{k}")
-        for b in strings:
-            if rr.get(b) and not rr[b].get("error"):
-                sim_rows.setdefault(b, []).append((sname, rr[b]))
+        # (2026-12-03, 3x) under our condition rule and under upstream's, for which its rotations are written: the higher is the yardstick
+        for rname, env in UL.RULES:
+            rr = A.bench(entry, repo, [gb(b, t, apl_json=srot) for b, t in strings.items()], fights, 1, "raid",
+                         f"{tag}-sim{k}" + ("-u" if env else ""), env=env)
+            for b in strings:
+                if rr.get(b) and not rr[b].get("error"):
+                    sim_rows.setdefault(b, []).append((sname + (f" ({rname})" if env else ""), rr[b]))
     res["simulator_rotation"] = simname
     try:
         too_good_notes = ((json.loads(TOO_GOOD_NOTES.read_text(encoding="utf-8")) if TOO_GOOD_NOTES.exists() else {}).get(cls) or {}).get(ename) or {}

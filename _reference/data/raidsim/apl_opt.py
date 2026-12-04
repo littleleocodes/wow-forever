@@ -60,7 +60,7 @@ CLASS = [None]   # the class being searched (spell_ranks)
 
 
 # ------------------------------------------------------------------------------------------------ simulator calls
-def bench(entry, repo, builds, iterations, seed, setting, tag, extra=None):
+def bench(entry, repo, builds, iterations, seed, setting, tag, extra=None, env=None):
     """{label: result row} for builds [{label, talents, apl_json?, gear_json?}] in one simulator run. The rotation is the setting's own
     (run.py apl_path(entry, repo, setting)): until 2026-10-01 this took the entry's ranking setting, so raid-setting calls of damage
     entries (talent_opt.py --setting raid, fullraid_search.py, setting_audit.py's raid half) ran the dummy rotation in a full raid."""
@@ -77,7 +77,9 @@ def bench(entry, repo, builds, iterations, seed, setting, tag, extra=None):
     p = d / (f"aplopt-{tag}-{os.getpid()}" + (f"-t{threading.get_ident()}" if worker else "") + ".json")
     p.write_text(json.dumps(cfg), encoding="utf-8")
     bench_exe = repo / ("foreverbench.exe" if (repo / "foreverbench.exe").exists() else "foreverbench")
-    r = subprocess.run([str(bench_exe), "--config", str(p), "--root", str(repo)], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    # env: switches for this call only (2026-12-03, 3x: upstream_lint.UPSTREAM_RULE for the official side of a parity race)
+    r = subprocess.run([str(bench_exe), "--config", str(p), "--root", str(repo)], capture_output=True, text=True, encoding="utf-8", errors="replace",
+                       env={**os.environ, **env} if env else None)
     if r.returncode:
         raise SystemExit(f"bench failed: {r.stderr[-1500:]}")
     R.check_bench_stderr(r, f"bench {tag}")
