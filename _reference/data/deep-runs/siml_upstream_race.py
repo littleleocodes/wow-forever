@@ -29,6 +29,7 @@ import run as R  # noqa: E402
 import apl_opt as A  # noqa: E402
 import trainer_ranks as TR  # noqa: E402
 import upstream_lint as UL  # noqa: E402
+import sim_info as SI  # noqa: E402
 
 OUT = DATA / "raidsim" / "siml-upstream-race.json"
 BUILDS = {"hunter": ("ui/specs/hunter/dps/builds", ["bm", "mm", "sv", "sv_melee", "sv_weave"]),
@@ -198,7 +199,7 @@ def main():
         ours_arms = [lab for lab in mean if lab.startswith("ours|ours|")]
         our_best = max(ours_arms, key=mean.get) if ours_arms else None
         best = max(mean, key=mean.get)
-        rec[e] = {"class": cls, "fights": a.fights, "commit": commit, "sim": {"repo": str(repo), **R.sim_switches(repo)},
+        rec[e] = {"class": cls, "fights": a.fights, "commit": commit, "sim": {"repo": SI.display_path(repo), **R.sim_switches(repo)},
                   "rotations": rots, "options": opts, "builds": builds, "dps": res,
                   "our_best": our_best, "best": best, "lint": lint,
                   "rules": "official rows under our condition rule and, tagged '" + UL.UPSTREAM_TAG + "', upstream's; best is the higher",
