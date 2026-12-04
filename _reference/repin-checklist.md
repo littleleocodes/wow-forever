@@ -52,6 +52,11 @@ Pointers found at the head 9fdf463ea on 2026-12-03; not yet read to a verdict.
 - [ ] Before any run that may cast a low rank: apl_opt.hand_priced_unlisted() on the new pin's checkout is empty (a new class file reading
       spell power by hand closes the low ranks again until it is wrapped or listed in HAND_PRICED_OK).
 
+- [ ] Preset coverage (the Delegator, after finding 12): every simulator preset is raced in at least one damage entry (its own presets
+      after preset_names, or a gated row the layout gate admits), so the "ahead of or on par with the simulator builds" rule keeps full
+      coverage. Pin, branch code, 2026-12-03: 38 presets, 0 raced nowhere. Re-check on the new pin's presets and in the pick table's
+      presets block.
+
 ## specs.json evidence re-reads (row 3o)
 
 - [ ] Every `buffs_off_notes` and `not_measured_notes` entry against the new code and the hotfix list (written 2026-12-03: Trueshot Aura,
