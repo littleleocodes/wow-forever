@@ -623,6 +623,19 @@ def check_entry(cls, ename, entry, repo, fights, switches=True):
                         f.setdefault("notes", []).append(txt + f": {why}")
                     else:
                         f["fail"].append(txt + ": suspect until the casts explain it (raidsim/too-good-notes.json)")
+            # (2026-12-03, the Delegator's finding 9) the yardstick is the higher of the two condition rules (an official rotation as its
+            # author wrote it); a gap only the our-rule rows show is written down, not dropped
+            ours_rule = [x for x in srows if not x[0].endswith(" (" + UL.RULES[1][0] + ")")]
+            for k in best:
+                if not ours_rule:
+                    break
+                o_ = row.get(k) or 0
+                bo = max(ours_rule, key=lambda x: x[1].get(k) or 0)
+                t_o = bo[1].get(k) or 0
+                t_b = best[k][1].get(k) or 0
+                if t_o > 0 and o_ / t_o - 1 > TOO_GOOD and not (t_b > 0 and o_ / t_b - 1 > TOO_GOOD):
+                    f.setdefault("notes", []).append(f"c2, our rule only: ours beats {bo[0]} by {o_ / t_o - 1:.0%} in {k} under our condition "
+                                                     f"rule; under upstream's ({best[k][0]}) it does not")
         # the build without each talent, first: an ability whose casts are booked under another id (Swift Judgement under the judged
         # seal, as Judgement) is used when its removal changes the result
         rm = A.bench(entry, repo, [{"label": t, "talents": R.talents_string(trees_sim, {k: v for k, v in have.items() if k != t}),

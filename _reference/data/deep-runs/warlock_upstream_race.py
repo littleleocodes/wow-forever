@@ -88,10 +88,12 @@ def main():
                     res.setdefault(lab, {})[str(seed)] = round(row.get("dps") or 0.0, 2)
         mean = {lab: sum(v.values()) / len(v) for lab, v in res.items() if len(v) == 2}
         our_best = max((lab for lab in mean if lab.startswith("ours|ours|")), key=mean.get)
-        best = max(mean, key=mean.get)
+        best = max((lab for lab in mean if not lab.endswith(UL.UPSTREAM_TAG)), key=mean.get)   # finding 9: our rule's rows only
+        best_any = max(mean, key=mean.get)
         rec[e] = {"tree": tree, "fights": a.fights, "shards": a.shards, "rotations": rots, "options": opts, "builds": builds, "dps": res,
                   "our_best": our_best, "best": best, "gain": round(mean[best] / mean[our_best] - 1, 4), "lint": lint,
-                  "rules": "official rows under our condition rule and, tagged '" + UL.UPSTREAM_TAG + "', upstream's; best is the higher"}
+                  "best_any_rule": best_any, "gain_any_rule": round(mean[best_any] / mean[our_best] - 1, 4),
+                  "rules": "official rows under our condition rule and, tagged '" + UL.UPSTREAM_TAG + "', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both"}
         for lab in sorted(mean, key=mean.get, reverse=True)[:12]:
             print(f"   {lab:60s} {res[lab]['1']:8.1f} {res[lab]['2']:8.1f}", flush=True)
         print(f"   ours: {our_best} {mean[our_best]:.1f}; best: {best} {mean[best]:.1f} ({rec[e]['gain']:+.2%})", flush=True)
