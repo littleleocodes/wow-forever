@@ -129,6 +129,28 @@ def page_config(cls, ename, entry, repo, iterations, mob_type, bag=None):
     return base
 
 
+def gated_elsewhere(cls, ename, repo):
+    """[(entry, preset, spec)]: the simulator's presets the weapon-layout gate leaves out of another entry of the class (2026-12-03, re-pin
+    prep; search-improvements 3w: Combat Venom, skipped in the daggers entry, read +2.4% over Combat's pick in the swords entry's set and
+    nothing had raced it there). page_entry races each in this entry when its spec is one this entry races and its set here passes the gate."""
+    import layout_gate as LG
+    out = []
+    for e2, ent2 in R.SPECS[cls].items():
+        if e2 == ename or not isinstance(ent2, dict) or ent2.get("tank"):
+            continue
+        std2 = None
+        for pr in R.sim_presets(repo, ent2):
+            spec = spec_of_string(cls, pr["talents"])
+            f2 = entry_set_file(cls, e2, spec)
+            if not f2.exists():
+                continue
+            if std2 is None:
+                std2 = LG.standard_items(ent2, repo)
+            if LG.gate(cls, e2, std2, json.load(open(f2, encoding="utf-8"))["items"]):
+                out.append((e2, pr, spec))
+    return out
+
+
 def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
     entry = R.SPECS[cls][ename]
     trees = R.load_trees(repo, cls)
@@ -157,6 +179,19 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
             left.append({"label": pr["label"], "spec": spec, "why": f"no {PAGE_TIER} list set for {spec} ({f.name})"})
             continue
         builds.append({"label": pr["label"], "talents": pr["talents"], "spec": spec, "ours": False, "file": f})
+    if not tank:
+        # (3w) the presets the gate leaves out of a sibling entry, raced here when this entry races their spec and admits their set
+        import layout_gate as LG
+        std_here, have, specs_here = None, {b["label"] for b in builds}, {b["spec"] for b in builds}
+        for e2, pr, spec in gated_elsewhere(cls, ename, repo):
+            f = entry_set_file(cls, ename, spec)
+            if pr["label"] in have or spec not in specs_here or not f.exists():
+                continue
+            std_here = std_here if std_here is not None else LG.standard_items(entry, repo)
+            if LG.gate(cls, ename, std_here, json.load(open(f, encoding="utf-8"))["items"]):
+                continue
+            builds.append({"label": pr["label"], "talents": pr["talents"], "spec": spec, "ours": False, "file": f, "gated_from": e2})
+            have.add(pr["label"])
     if not builds:
         return None
     items = {b["label"]: json.load(open(b["file"], encoding="utf-8"))["items"] for b in builds}
@@ -248,6 +283,7 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
                                                                              "gear_json": {"items": items[b["label"]]}}]), exe, repo, commit)
         c = casts.get(b["label"]) or ({}, {})
         rows.append({"label": b["label"], "ours": b["ours"], "spec": b["spec"], "talents": b["talents"],   # talents: 3z, render reads them
+                     **({"gated_from": b["gated_from"]} if b.get("gated_from") else {}),   # 3w: a preset the gate left out of that entry
                      "dps": {"page": round(mean, 2) if mean else None, **d},
                      "raid_spell_casts": c[0], "raid_casts": c[1], "raid_shares": shares.get(b["label"]) or {}, "raid_fp": fp,
                      "gear": {"file": b["file"].relative_to(ROOT).as_posix(), "sha": file_sha(b["file"]),
