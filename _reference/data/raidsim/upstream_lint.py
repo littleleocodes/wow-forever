@@ -80,14 +80,16 @@ def ranks(trees, talents):
 
 
 def _places(rot):
-    """(place, item, whole): every line of the prepull, the priority list and each group, and every value variable (its whole value is
-    a condition: whole=True)."""
+    """(place, item, whole): every line of the prepull, the priority list and each group, each group's own variables, and every value
+    variable (its whole value is a condition: whole=True)."""
     for part in ("prepullActions", "priorityList"):
         for i, item in enumerate(rot.get(part) or []):
             yield f"{part}[{i}]", item, False
     for g in rot.get("groups") or []:
         for i, item in enumerate(g.get("actions") or []):
             yield f"group \"{g.get('name')}\"[{i}]", item, False
+        for v in g.get("variables") or []:   # APLGroup.variables, proto field 3 (the Delegator's finding 7, 2026-12-03)
+            yield f"group \"{g.get('name')}\" variable \"{v.get('name')}\"", {"action": {"condition": v.get("value")}}, True
     for v in rot.get("valueVariables") or []:
         yield f"variable \"{v.get('name')}\"", {"action": {"condition": v.get("value")}}, True
 
