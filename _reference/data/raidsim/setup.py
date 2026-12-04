@@ -145,6 +145,15 @@ def main():
     win = sys.platform.startswith("win")
     exe = ".exe" if win else ""
     go_dir, protoc_dir, gopath, repo = tools / "go", tools / "protoc", tools / "gopath", tools / G["dir"]
+    if os.environ.get(ENV[a.game]):
+        # (2026-12-03) the checkout WOW_FOREVER_SIM names, as checkout() and run.py read it: --rebuild had built <tools>/<dir> whatever
+        # the variable said, and a test build meant for a worktree of upstream's head patched and rebuilt the pinned checkout instead
+        repo = pathlib.Path(os.environ[ENV[a.game]])
+        if not (repo / ".git").exists():
+            raise SystemExit(f"setup: {ENV[a.game]}={repo} is not a checkout; a clone goes only to {tools / G['dir']} (unset the variable)")
+        if a.update:
+            raise SystemExit(f"setup: --update moves only {tools / G['dir']}; unset {ENV[a.game]}")
+    print(f"  building {repo}")
     # ---- toolchains
     go = go_dir / "bin" / f"go{exe}"
     if not go.exists():
