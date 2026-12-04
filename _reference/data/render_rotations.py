@@ -350,7 +350,27 @@ def spec_data(cls, spec, setting="dummy"):
     dur = float(rep["sim"].get("duration") or 120.0)
     tank = any(x.get("value") is not None for x in rep["results"])
     rows = []
-    for x in rep["results"]:
+    # (2026-12-03, re-pin prep; search-improvements 3z) a page record is the row source: every build it numbers is a row, with the race
+    # record only for what the page record lacks (split, threat, the dummy's casts and shares). A build the page record numbers and the
+    # race record lacks (Balance's pick and the Beast/Survival hybrid's, 2026-11-30) had vanished from its page.
+    race_by = {x["label"]: x for x in rep["results"] if not x.get("removal")}
+    src = tpage if tpage else (page if (page and raid_view) else None)
+    if src:
+        order = []
+        for pr in src["results"]:
+            raced = pr["label"] in race_by
+            x = dict(race_by.get(pr["label"]) or {}, label=pr["label"])
+            x.setdefault("talents", pr.get("talents"))
+            if not raced and x.get("talents"):   # a build the race record lacks: its split from its talents
+                x["split"] = "/".join(str(sum(int(c) for c in part if c.isdigit())) for part in (x["talents"].split("-") + ["", "", ""])[:3])
+            if not x.get("dps"):
+                x["dps"] = (pr.get("dps") or {}).get("page")
+            x.setdefault("shares", pr.get("raid_shares"))
+            order.append(x)
+        results = order
+    else:
+        results = rep["results"]
+    for x in results:
         if x.get("removal") or x["label"].startswith("cand-") or not x.get("dps"):
             continue
         if page and raid_view and x["label"] not in env_by:   # no number in the pages' setting (its spec has no list set): not ranked

@@ -247,7 +247,8 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
         fp = R.cfg_fingerprint(dict(base, seed=R.sim_seed(seeds[0]), builds=[{"label": b["label"], "talents": b["talents"],
                                                                              "gear_json": {"items": items[b["label"]]}}]), exe, repo, commit)
         c = casts.get(b["label"]) or ({}, {})
-        rows.append({"label": b["label"], "ours": b["ours"], "spec": b["spec"], "dps": {"page": round(mean, 2) if mean else None, **d},
+        rows.append({"label": b["label"], "ours": b["ours"], "spec": b["spec"], "talents": b["talents"],   # talents: 3z, render reads them
+                     "dps": {"page": round(mean, 2) if mean else None, **d},
                      "raid_spell_casts": c[0], "raid_casts": c[1], "raid_shares": shares.get(b["label"]) or {}, "raid_fp": fp,
                      "gear": {"file": b["file"].relative_to(ROOT).as_posix(), "sha": file_sha(b["file"]),
                               "content_sha": content_sha(b["file"], list_bag(cls, b["spec"])), "tier": PAGE_TIER}})
