@@ -45,6 +45,12 @@ Pointers found at the head 9fdf463ea on 2026-12-03; not yet read to a verdict.
 - [ ] Judgement's refresh and Oath of Light at 60 min (2026-11-25): upstream 456c2a825 sets Oath of Light to 60 min; Judgement's refresh unread.
 - [ ] Chain Lightning consuming Clearcasting with 5 Maelstrom stacks (2026-11-25): sim/shaman/shaman.go maelstromReadyAura,
       talents_elemental.go clearcastingBuff.
+- [ ] Not established, assumed (2026-12-03, the Delegator's finding 3): the below-20 rank penalty on the target's flat school bonus
+      (Judgement of the Crusader). Our patch cuts it like the rank's own spell power (0ae4f8b3), the conservative reading. Blizzard's rule
+      is not documented; CMaNGOS-Classic does the same (Unit::SpellDamageBonusTaken -> SpellBonusWithCoeffs(..., donePart=false), whose
+      benefit term carries CalculateLevelPenalty). A combat log of a low-rank Smite or Holy Strike on a Crusader-judged target would settle it.
+- [ ] Before any run that may cast a low rank: apl_opt.hand_priced_unlisted() on the new pin's checkout is empty (a new class file reading
+      spell power by hand closes the low ranks again until it is wrapped or listed in HAND_PRICED_OK).
 
 ## specs.json evidence re-reads (row 3o)
 
