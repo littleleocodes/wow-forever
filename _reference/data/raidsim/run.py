@@ -1021,6 +1021,9 @@ def sim_switches(repo=None):
     return {"racials": "off" if os.environ.get("WOW_FOREVER_NO_RACIALS") == "1" else "on",
             # the pet swing rule (H15, 2026-11-19): normalized, the official simulator's, unless WOW_FOREVER_PET_NORMALIZE=0
             "pet_normalize": os.environ.get("WOW_FOREVER_PET_NORMALIZE") != "0",
+            # the below-20 rule (2026-12-03, the Delegator's finding 8): named only when switched off, so a record made with the rule on
+            # keeps its fingerprint and one made with WOW_FOREVER_LOW_LEVEL_PENALTY=0 differs (play_fingerprint reads this, not the env)
+            **({"low_level_penalty": "off"} if os.environ.get("WOW_FOREVER_LOW_LEVEL_PENALTY") == "0" else {}),
             **({"patch_hash": bench_stamp(repo)} if repo and bench_stamp(repo) else {}),
             **(sim_info.identity(repo) if repo else {})}
 
