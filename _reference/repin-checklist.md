@@ -1,0 +1,90 @@
+# Re-pin checklist (hand-kept; started 2026-12-03 for the move from 03b1a2c1e to upstream's head)
+
+The order and estimates are the plan sent to the delegator on 2026-12-03 (steps 0 to 7); this file is the list of named checks that
+plan carries, so none is left to memory (search-improvements 3m). Tick each with its date, the commit it was read at and the result.
+Candidate head: wowsims/forever 9fdf463ea (2026-12-03 20:29 -0500; 970 commits after the pin, 678 without merges), items on client
+1.60.1.71139 with the hotfixes as of 2026-12-03. A later head (after the raids of 2026-12-09) replaces it; redo the reads then.
+
+## Before the pin moves (step 1, the client data)
+
+- [ ] wago.tools tables at 1.60.1.71139 (its newest wowf build on 2026-12-03); TraitTree and the talent rows; `refresh_forever_talents.py`.
+      Check first whether talentsforever's export carries the Balance rework (push 114344): Improved Wrath -> Starlight Wrath,
+      Improved Moonfire -> Moon and Stars, Improved Starfire 5 -> 2 ranks, Moonfury removed, Dreamstate. The head's simulator refuses
+      our Balance builds and the bear's ("talents unknown to the simulator: Improved Wrath, Improved Moonfire, Moonfury").
+- [ ] `live_spells.py` pull at 71139, `hotfix_text.py` for every Blizzard hotfix date since 2026-11-23 (row 3k: the hotfix list too,
+      not only the client tables), `build_forever_spells.py`, `effects.py`, `render_trees.py`, `validate_builds.py`, `render_builds.py`.
+- [ ] Repair every build the new trees break (Balance first); `fightlab/module_lint.py --write` and act on every row; `guides.py --check`.
+- [ ] Stamina gives 15 health above 20 (hotfix of 2026-12-01, upstream f56d0f214): the fight lab and the healer lab follow
+      (`tables.STAT_FIRST_20` and the health per Stamina), tanks first.
+
+## At the pin move (step 2)
+
+- [ ] Merge the `repin-prep` branch (F:/wow-forever-prep). Hash-movers: lf_bytes (every race fingerprint, signature verdict, play-check
+      record, page-setting sha, add-on rotation sha), the below-20 patch (a new bench binary: every cfg_fingerprint), every change to
+      gear_tiers / gear_opt / gear_lists / make_lists or the pool data (maker_fp: every list set reads as made under another fingerprint).
+- [ ] `setup.py --update`, the pin in `setup.py`, `sim_info.OFFICIAL_COMMITS` with its client build, `apl_validate.py --all-talents --write`
+      (act on every warning the record lacks), `spec_check.py --all-checkouts`, `config_check.py`, `options_check.py --write` (one new
+      open row on 2026-12-03: shaman classOptions.name), `gear_check.py`, `flags_bench.py --build --write`, `stats_bench.py --build`,
+      `sim_value_audit.py --write`, `spelldata_diff.py`, `client_gap.py --write`.
+- [ ] `deep-runs/track_lines_1203.py --write` after the head's hunter rotations are converted (upstream e26d635da: Improved Tracking only
+      while Track is up). Rehearsed 2026-12-03: Survival, Lone Wolf back to the pin's numbers. Then flags_bench: every Track id "rotation".
+- [ ] The official rotations re-converted from the head's `.siml` files (Balance's, Shadow's and Elemental's now in `defaults.siml`; the
+      feral `adaptive.apl.siml`; the hunter's `*.apl.siml`): play_check.SIM_ROTATIONS's Balance yardstick moves from the vendored pin file
+      (`raidsim/presets/wowsims-03b1a2c/`) to the converted head rotation. The converter lists every condition naming something the
+      entry's builds lack and every hidden line; parity and the play check's c2 run the official side under both condition rules
+      (row 3x). `shadow_checks_1130.py` and `cat_sub_parity_1120.py` name deleted upstream files (testing.build.json, adaptive.apl.json).
+
+## Named checks in the new pin's code (row 3m; each read before its pages are pushed)
+
+Pointers found at the head 9fdf463ea on 2026-12-03; not yet read to a verdict.
+- [ ] Fury's Cleave and Heroic Strike with Unbridled Wrath and Flurry (hotfix 2026-11-16): sim/warrior/talents_fury.go registerUnbridledWrath.
+- [ ] Flurry keeping its stacks on Windfury Totem attacks (2026-11-17): sim/core/buffs/drivers.go (windfuryTotemStrike, IsWindfuryTotemStrike);
+      the shaman's test TestFlurrySpendsOnSwingsAndWindfuryStrikes covers Windfury Weapon, not the totem.
+- [ ] Windfury Totem respecting armor (2026-11-16): sim/core/buffs/drivers.go.
+- [ ] Demonic Aegis no longer snapshotting (2026-11-20): sim/warlock/armors.go.
+- [ ] Judgement's refresh and Oath of Light at 60 min (2026-11-25): upstream 456c2a825 sets Oath of Light to 60 min; Judgement's refresh unread.
+- [ ] Chain Lightning consuming Clearcasting with 5 Maelstrom stacks (2026-11-25): sim/shaman/shaman.go maelstromReadyAura,
+      talents_elemental.go clearcastingBuff.
+
+## specs.json evidence re-reads (row 3o)
+
+- [ ] Every `buffs_off_notes` and `not_measured_notes` entry against the new code and the hotfix list (written 2026-12-03: Trueshot Aura,
+      the Moonkin aura and Leader of the Pack are still set by the class itself at the pin and the head).
+- [ ] Murder's 30% raid share names Classic's raids; re-derive it from Forever's raid bosses once the raids of 2026-12-09 are known.
+
+## Items and gear (step 5; row 3l)
+
+The head's item database against the pin, 2026-12-03: 7,422 -> 7,424 items, none removed; 174 changed outside their sources; quest sources
+1,137 -> 1,414 (QuestieDB reward links), items with no source 2,270 -> 1,809. Our 385 set files hold 490 items, all present; 13 changed:
+
+| Item | Set files | Change at the head |
+|---|---|---|
+| Don Julio's Band 19325 | 112 | unique -> limitCategory 722 (shared with Don Rodrigo's Band) |
+| Don Rodrigo's Band 21563 | 8 | limitCategory 722; class allowlist removed (more classes may wear it) |
+| Felstriker 12590 | 19 | 0.55 -> 0.5 PPM; the buff applies at the proccing hit |
+| Spiritcaller Leggings 273932 | 6 | Strength 16 -> 18, Agility 14 -> 12, Intellect 15 -> 14, Expertise 12 -> 0, +11 healing and spell damage |
+| Second Wind 11819 | 5 | gated to an area type (Mountainous) |
+| The Immovable Object 19321 | 4 | block value 79 -> 66 |
+| Warpwood Bracers 270124 | 3 | +9 health every 5 s |
+| Hand of Edward the Odd 2243 | 2 | 1.0 -> 1.15 PPM |
+| Stormpike Insignia Rank 6 17904 | 2 | +30 health every 5 s |
+| Mark of Tyranny 13966 | 1 | gated to Strongholds/Cities |
+| Grovekeeper Leggings 273896 | 1 | Expertise 15 -> Agility 15 |
+| Ring of Nature's Cycles 275740 | 1 | +9 health every 5 s |
+| Evergreen Shield 279262 | 1 | block value 58 -> 44 |
+
+Zarla's Snack Pouch 276744 and Dragon's Call 10847 (8 files each) are now simulated as guardians.
+- [ ] Category 722: ASSUMPTION, quantity 1 (one ring of the two per set). The category is not in wago's ItemLimitCategory table at 71139;
+      upstream's db.json sets it. gear_opt.unique_keys already reads one item per category; 0 of our files hold two. Read the two rings'
+      Wowhead Forever tooltips for the unique-equipped line before any in-game question to the user. Write it into the eligibility notes.
+- [ ] Second Wind and Mark of Tyranny: an area-gated item may do nothing in a raid; read the gate before a make keeps them.
+- [ ] Infernal Lasso 219345: still absent at the head (upstream's ItemDenyList, tools/database/overrides.go:285): stays out; nothing to do.
+- [ ] The faction check: at the head, QuestieDB's links make gear_lists.faction_of read the Highborne Research Tablet as Alliance-only
+      (quest 89053); Songstone of Ironforge, Magni's Will and Royal Seal of Eldre'Thalas still read "anyone's". The fallback to
+      item-sources.json's side is a proposal waiting for the user (2026-12-03), as is splitting neutral lists by faction.
+
+## Moved builds to read at STOP B (the smoke of 2026-12-03: full raid, 1,000 fights, seed 1, standard sets; noise under about 1%)
+
+Hunters -4.8% to +7.9% (Track; pet focus, hawk crit, pet white crit), rogues +1% to +5%, Demonology +3%, Enhancement -1.4% to -2.5%,
+the tanks -1.6% to -3%; upstream changed its own builds or rotations for Balance, Retribution, Shadow, SV Melee, Combat, Elemental, the
+warlock's Wrack and Demonology, and the Protection warrior: the "simulator build first" re-checks (step 4).
