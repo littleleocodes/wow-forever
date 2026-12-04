@@ -83,6 +83,33 @@ Zarla's Snack Pouch 276744 and Dragon's Call 10847 (8 files each) are now simula
       (quest 89053); Songstone of Ironforge, Magni's Will and Royal Seal of Eldre'Thalas still read "anyone's". The fallback to
       item-sources.json's side is a proposal waiting for the user (2026-12-03), as is splitting neutral lists by faction.
 
+## The 66 list-rule rows under the head's database (read-only, 2026-12-03; gear_check --lists-final with WOW_FOREVER_SIM at the head)
+
+66 set files, nine items. Each item had no source in the pin's database; the head's database gives it one. gear_lists.item_kinds reads
+item-sources.json's facts only when the database has no source (`if not it.get("sources") and iid in ctx["added"]`), so at the head the
+database row wins over our read of the live game.
+
+| Rule broken | Item | Set files | Kinds at the pin (our facts) | Kinds at the head (the database's row) | Reading |
+|---|---|---|---|---|---|
+| not in Easy Pre-BiS | Robes of Dark Summons 280057 | 39 | dungeon_drop_easy: Impaan the Imprisoner, Blackmaw Hold, 33.5% | dungeon_drop, chance unknown | pool fault |
+| not in Easy Pre-BiS | Zarla's Snack Pouch 276744 | 8 | dungeon_drop_easy: Blazeroar, Alcaz Prison, 32.9% | dungeon_drop, chance unknown | pool fault |
+| not in Easy Pre-BiS | Heartflame Gauntlets 280028 | 7 | dungeon_drop_easy: Cinder and Vitrix, The Shaper's Terrace, 49.9% | dungeon_drop, chance unknown | pool fault |
+| not in Easy Pre-BiS | Behemoth Bones 280065 | 4 | dungeon_drop_easy: Blackmaw Behemoth, 32.7% | dungeon_drop, chance unknown | pool fault |
+| not in Easy Pre-BiS | Flameslash Crescent 280056 | 3 | dungeon_drop_easy: Impaan the Imprisoner, 30.9% | dungeon_drop, chance unknown | pool fault |
+| not in Easy Pre-BiS | Blackmaw Chain Belt 280067 | 1 | dungeon_drop_easy: Blackmaw Behemoth, 29.1% | dungeon_drop, chance unknown | pool fault |
+| not in Easy Pre-BiS | Lucky Shovelnose Tuft 280060 | 1 | dungeon_drop_easy: Bonesnout the Unbroken, 33.0% | dungeon_drop, chance unknown | pool fault |
+| not in Easy Pre-BiS | Tuskblade Halberd 280059 | 1 | dungeon_drop_easy: Bonesnout the Unbroken, 32.4% | dungeon_drop, chance unknown | pool fault |
+| Alliance only | Highborne Research Tablet 260205 | 12 (Horde sides) | quest, all three lists, faction read "anyone's" | quest 89053 "Your Final Reward", faction 1 | a real side, now seen |
+
+- The eight drops: Blackmaw Hold, The Shaper's Terrace and Alcaz Prison are Forever's own 5-player dungeons (gear_tiers.DUNGEONS since
+  2026-11-24). The Easy drop rule takes its chance from the Classic dump (dungeon_drops.csv), which has none of them, so the database's row
+  reads "chance unknown" and the item drops to the True lists. Our facts carry Wowhead Forever's chance (29-50%). Not a change in the game:
+  a pool fault of the Tablet's kind. Proposal for the re-pin (not done, needs a go): where the database's drop row has no chance and
+  item-sources.json holds a drop fact for the same creature, take the fact's chance.
+- The Tablet: our own fact says side 1 (Alliance) as well; the pin's pool read it as anyone's because the database had no row. Its 12 Horde
+  rows are the faction check above (the fallback proposal waits for the user).
+- [ ] At the re-pin, before any make: the fix for the eight (or a ruling), then lists-final under the new pin shows 0 of these rows.
+
 ## Moved builds to read at STOP B (the smoke of 2026-12-03: full raid, 1,000 fights, seed 1, standard sets; noise under about 1%)
 
 Hunters -4.8% to +7.9% (Track; pet focus, hawk crit, pet white crit), rogues +1% to +5%, Demonology +3%, Enhancement -1.4% to -2.5%,
