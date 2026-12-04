@@ -189,8 +189,11 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
         std_here, have = None, {b["label"] for b in builds}
         for e2, pr, spec in gated_elsewhere(cls, ename, repo):
             f = entry_set_file(cls, ename, spec)
-            trees_ = set(spec[len("Hybrid "):].split("/")) if spec.startswith("Hybrid ") else {spec}
-            if pr["label"] in have or not (trees_ & own) or not f.exists():
+            # (2026-12-03, the Delegator's finding 12) SM.rotation_allows, as the rest of the code asks it: a hybrid preset in its own
+            # hybrid entry too; and an entry that names its presets (preset_names, a rotation-only tree) takes only those
+            named = entry.get("preset_names")
+            if (pr["label"] in have or not SM.rotation_allows(spec, own) or not f.exists()
+                    or (named is not None and pr["label"][len("sim preset: "):] not in named)):
                 continue
             std_here = std_here if std_here is not None else LG.standard_items(entry, repo)
             if LG.gate(cls, ename, std_here, json.load(open(f, encoding="utf-8"))["items"]):
