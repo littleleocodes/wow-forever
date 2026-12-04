@@ -315,9 +315,8 @@ CLASSES = ("druid", "hunter", "mage", "paladin", "priest", "rogue", "shaman", "w
 def stale_entries(classes=CLASSES):
     """{class: {entry: [labels]}}: every page record whose rows were raced in a set whose content (items, enchants, the hunter's bag) has
     changed since (2026-12-03, re-pin prep; search-improvements 4i: a set change stales every page record that races a build in that set,
-    not only the pick's entry; deep-runs/stale_pages_1201.py made standing). A row with no content_sha is read by the file's sha (LF)."""
-    import hashlib
-    from lf_bytes import bytes_lf
+    not only the pick's entry; deep-runs/stale_pages_1201.py made standing). A row with no content_sha is read by file_sha, as the record
+    stores it (the narrow re-pin of 2026-12-04 holds the CRLF switch back: lf_bytes comes with the re-make)."""
     out = {}
     for cls in classes:
         d = paths.raidsim_dir(cls)
@@ -331,7 +330,7 @@ def stale_entries(classes=CLASSES):
                 elif g.get("content_sha"):
                     stale = content_sha(gf, list_bag(cls, r.get("spec") or "", g.get("tier") or PAGE_TIER)) != g["content_sha"]
                 else:
-                    stale = hashlib.sha256(bytes_lf(gf)).hexdigest()[:16] != g.get("sha")
+                    stale = file_sha(gf) != g.get("sha")
                 if stale:
                     out.setdefault(cls, {}).setdefault(p.get("entry") or f.name[:-len("-page.json")], []).append(r["label"])
     return out
