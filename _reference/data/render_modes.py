@@ -360,6 +360,8 @@ def idle_note(cls, b, text, entry=None, spec=None):
         tu = UTG.trash_use(cls, t) if raid else None
         if tu:
             return f"**{t}** ({r}; on trash: {tu})"
+        if raid and UTG.raid_utility(cls, t):   # (2026-12-04) raid value the simulator does not play: Dreamstate's Innervate on a healer
+            return f"**{t}** ({r}; {UTG.raid_utility(cls, t)})"
         if raid and t in book_ and UTG.defensive_button(cls, t):
             return f"**{t}** ({r}; a defensive button you press)"
         return f"**{t}** ({r})"

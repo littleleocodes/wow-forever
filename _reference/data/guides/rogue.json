@@ -4,7 +4,7 @@
  "guides": {
   "Combat": {
    "raid": {
-    "plan": "Combat in a raid is a sword rotation run on energy: **Sinister Strike** builds combo points, **Slice and Dice** stays up, and the points go into **Eviscerate**. **Shank** goes on cooldown, **Blade Flurry** before the pull and again when it is back, **Cold Blood** before one **Eviscerate**. Instant Poison on the main hand, Deadly Poison IV on the off hand. 864 DPS in a full raid. With daggers, see the daggers line below (845 DPS, **Backstab** from behind).",
+    "plan": "Combat in a raid is a sword rotation run on energy: **Sinister Strike** builds combo points, **Slice and Dice** stays up, and the points go into **Eviscerate**. **Shank** goes on cooldown, **Blade Flurry** before the pull and again when it is back, **Cold Blood** before one **Eviscerate**. Instant Poison on the main hand, Deadly Poison IV on the off hand. 908 DPS in a full raid. With daggers, see the daggers line below (**Backstab** from behind).",
     "why": [
      "**Slice and Dice** comes first: 30% more attack speed, and white hits (with Windfury Totem's extra swings) are about 44% of this build's damage in a full raid. Put it back up the moment it drops, even with 1 combo point: it lasts 9 seconds at 1 point and 21 at 5, and **Improved Slice and Dice** makes that 45% longer. The list never refreshes it early: while it is up, your points go into **Eviscerate**.",
      "**Eviscerate** spends your points while **Slice and Dice** is up: about 11 a fight and 12% of the damage. **Ruthlessness** adds a point after 60% of your finishers. **Flawless Execution** cuts its cost from 35 to 20 energy, and **Coup de Grace** and **Aggression** add 20% and 10% to its damage.",
@@ -71,7 +71,7 @@
     "caveats": [
      "**Garrote** is on the list, but it only works from stealth: the simulator presses **Vanish** a second into the fight and opens a **Garrote** right after, once a fight (**Vanish** has a 5-minute cooldown; that **Garrote** is under 1% of your damage). Starting the fight in **Stealth** was not simulated.",
      "There is no **Expose Armor** in the list: in a full raid a warrior keeps Sunder Armor on the boss, and the two do not stack (only the stronger one counts).",
-     "The list ends with **Backstab**, but this build never casts it: **Mutilate** is the builder whenever you have under 5 points. Blizzard built Forever's Assassination around **Mutilate** and **Venom**, and the simulator agrees: our hand-made Seal Fate **Backstab** build (assassination-seal-fate-raid, 28/21/2, under Other builds in the research pages) does 755 DPS against this build's 885 in a full raid.",
+     "The list ends with **Backstab**, but this build never casts it: **Mutilate** is the builder whenever you have under 5 points. Blizzard built Forever's Assassination around **Mutilate** and **Venom**, and the simulator agrees: our hand-made Seal Fate **Backstab** build (assassination-seal-fate-raid, 28/21/2, under Other builds in the research pages) is far behind it in a full raid (15% on the earlier simulator version; not raced again).",
      "Poisons now go on a weapon together with a sharpening stone (Blizzard's rogue deep dive, 2026-10-07), so use both."
     ],
     "diverge": [

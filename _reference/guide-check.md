@@ -6,8 +6,6 @@
 
 - druid Balance leveling: **Improved Wrath** is not a spell or talent of the class
 - druid Balance leveling: **Moonfury** is not a spell or talent of the class
-- druid Restoration raid: **Improved Wrath** is not a spell or talent of the class
-- druid Restoration raid: **Improved Wrath** is not a spell or talent of the class
 - druid Restoration leveling: **Improved Wrath** is not a spell or talent of the class
 - hunter Survival leveling: **Lacerate** is not a spell or talent of the class
 - hunter Survival leveling: **Lacerate** is not a spell or talent of the class
@@ -15,12 +13,16 @@
 - hunter Hybrid Marksmanship/Survival leveling: **Lacerate** is not a spell or talent of the class
 - hunter Hybrid Marksmanship/Survival leveling: **Lacerate** is not a spell or talent of the class
 - hunter Hybrid Beast Mastery/Survival leveling: **Lacerate** is not a spell or talent of the class
-- the page picks could not be read for the number check: the bench in C:\Users\leohu\.wow-forever-tools\wowsims-forever was built from another patch set (f0e226a0f3a7a656, now ad349b6565df3bf8): rebuild it (python _reference/data/raidsim/setup.py --rebuild, with WOW_FOREVER_SIM=C:\Users\leohu\.wow-forever-tools\wowsims-forever for that checkout)
 
+Guides whose rotation changed since they were stamped (7; rewrite or confirm, then `--stamp`):
 
-Guides whose rotation changed since they were stamped (0; rewrite or confirm, then `--stamp`):
-
-- none
+- druid Balance raid: balance-dps
+- warlock Affliction leveling: leveling:affliction-leveling
+- warlock Demonology leveling: leveling:affliction-leveling
+- warlock Destruction leveling: leveling:affliction-leveling
+- warlock Hybrid Affliction/Destruction leveling: leveling:affliction-leveling
+- warlock Hybrid Affliction/Demonology leveling: leveling:affliction-leveling
+- warlock Hybrid Demonology/Destruction leveling: leveling:affliction-leveling
 
 Leveling steps that name a spell the tuned rules never cast (0; `fightlab/rotations/<class>-<model>.json` veto `off`; rewrite the steps in leveling-steps.json when the rules settle):
 
@@ -30,20 +32,20 @@ Leveling steps that name a spell the tuned rules never cast (0; `fightlab/rotati
 |---|---|---|---|---|
 | druid | Balance | raid | 2026-11-11 | balance-dps ab3b127f4333 |
 | druid | Balance | leveling | 2026-11-08 | leveling:balance-dps e80a55a40832, leveling:feral-cat-dps a0616ca097da |
-| druid | Feral Combat | raid | 2026-11-21 | feral-bear-tank 5065a32aa1af, feral-cat-dps b275e35bd094 |
+| druid | Feral Combat | raid | 2026-11-21 | feral-bear-tank 5065a32aa1af, feral-cat-dps 009fd2dc0fa6 |
 | druid | Feral Combat | leveling | 2026-11-08 | leveling:balance-dps e80a55a40832, leveling:feral-cat-dps a0616ca097da |
 | druid | Restoration | raid | 2026-11-16 | healer-policy 233a8205bab4 |
 | druid | Restoration | leveling | 2026-11-08 | leveling:balance-dps e80a55a40832, leveling:feral-cat-dps a0616ca097da |
-| hunter | Beast Mastery | raid | 2026-11-21 | bm-raid 221cca45c527 |
+| hunter | Beast Mastery | raid | 2026-11-21 | bm-raid e4559ca39160 |
 | hunter | Beast Mastery | leveling | 2026-11-15 | leveling:bm-leveling 77f174ea0a4d, leveling:melee-dps c91e51504eb8, leveling:mm-raid 2ed9006ff9b5 |
-| hunter | Marksmanship | raid | 2026-11-21 | mm-lonewolf-raid 24fad0b95890, mm-raid 11714823681b |
+| hunter | Marksmanship | raid | 2026-11-21 | mm-lonewolf-raid cfdd01bf5bf5, mm-raid 365288736355 |
 | hunter | Marksmanship | leveling | 2026-10-26 | leveling:bm-leveling 77f174ea0a4d, leveling:melee-dps c91e51504eb8, leveling:mm-raid 2ed9006ff9b5 |
-| hunter | Survival | raid | 2026-11-21 | melee-dps 1c3955fe777c, survival-pet-raid 1c3955fe777c |
+| hunter | Survival | raid | 2026-11-21 | melee-dps 5b1b1d573c82, survival-pet-raid 5b1b1d573c82 |
 | hunter | Survival | leveling | 2026-11-15 | leveling:bm-leveling 77f174ea0a4d, leveling:melee-dps c91e51504eb8, leveling:mm-raid 2ed9006ff9b5 |
-| hunter | Hybrid Beast Mastery/Marksmanship | raid | 2026-11-21 | bm-raid 221cca45c527, mm-lonewolf-raid 24fad0b95890, mm-raid 11714823681b |
+| hunter | Hybrid Beast Mastery/Marksmanship | raid | 2026-11-21 | bm-raid e4559ca39160, mm-lonewolf-raid cfdd01bf5bf5, mm-raid 365288736355 |
 | hunter | Hybrid Beast Mastery/Marksmanship | leveling | 2026-11-15 | leveling:bm-leveling 77f174ea0a4d, leveling:melee-dps c91e51504eb8, leveling:mm-raid 2ed9006ff9b5 |
 | hunter | Hybrid Marksmanship/Survival | leveling | 2026-10-26 | leveling:bm-leveling 77f174ea0a4d, leveling:melee-dps c91e51504eb8, leveling:mm-raid 2ed9006ff9b5 |
-| hunter | Hybrid Beast Mastery/Survival | raid | 2026-11-21 | bm-raid 221cca45c527, melee-dps 1c3955fe777c, survival-pet-raid 1c3955fe777c |
+| hunter | Hybrid Beast Mastery/Survival | raid | 2026-11-21 | bm-raid e4559ca39160, melee-dps 5b1b1d573c82, survival-pet-raid 5b1b1d573c82 |
 | hunter | Hybrid Beast Mastery/Survival | leveling | 2026-11-15 | leveling:bm-leveling 77f174ea0a4d, leveling:melee-dps c91e51504eb8, leveling:mm-raid 2ed9006ff9b5 |
 | mage | Frost | raid | 2026-11-20 | frost-raid 42c56f53d8e8 |
 | mage | Frost | leveling | 2026-11-15 | leveling:arcane-leveling 48b0f2bbbab2, leveling:barrage-frost-leveling d43339d13576, leveling:fire-leveling edd0fd77e9da, leveling:frost-aoe 2943a8d95023, leveling:frost-leveling 95849d9ecb2e, leveling:frostfire-leveling ca8a587c2d86 |
@@ -53,7 +55,7 @@ Leveling steps that name a spell the tuned rules never cast (0; `fightlab/rotati
 | mage | Arcane | leveling | 2026-11-15 | leveling:arcane-leveling 48b0f2bbbab2, leveling:barrage-frost-leveling d43339d13576, leveling:fire-leveling edd0fd77e9da, leveling:frost-aoe 2943a8d95023, leveling:frost-leveling 95849d9ecb2e, leveling:frostfire-leveling ca8a587c2d86 |
 | mage | Fire | raid | 2026-11-10 | fire-raid bcd0addba112 |
 | mage | Fire | leveling | 2026-11-15 | leveling:arcane-leveling 48b0f2bbbab2, leveling:barrage-frost-leveling d43339d13576, leveling:fire-leveling edd0fd77e9da, leveling:frost-aoe 2943a8d95023, leveling:frost-leveling 95849d9ecb2e, leveling:frostfire-leveling ca8a587c2d86 |
-| mage | Hybrid Fire/Frost | raid | 2026-11-21 | fire-raid bcd0addba112, frost-raid 42c56f53d8e8, frostfire-raid 3211574df0c3 |
+| mage | Hybrid Fire/Frost | raid | 2026-11-21 | fire-raid bcd0addba112, frost-raid 42c56f53d8e8, frostfire-raid a9c0c67a26f2 |
 | paladin | Retribution | raid | 2026-10-15 | ret-dps b8271e4a77aa |
 | paladin | Retribution | leveling | 2026-11-08 | leveling:holy-leveling 8e1c6c226a67, leveling:prot-leveling 62de9d871f8e, leveling:ret-dps 6531426c65c2 |
 | paladin | Protection | raid | 2026-11-22 | prot-tank f886adf3a611 |
@@ -62,7 +64,7 @@ Leveling steps that name a spell the tuned rules never cast (0; `fightlab/rotati
 | paladin | Holy | leveling | 2026-11-16 | leveling:holy-leveling 8e1c6c226a67, leveling:prot-leveling 62de9d871f8e, leveling:ret-dps 6531426c65c2 |
 | paladin | Hybrid Protection/Retribution | leveling | 2026-11-15 | leveling:holy-leveling 8e1c6c226a67, leveling:prot-leveling 62de9d871f8e, leveling:ret-dps 6531426c65c2 |
 | paladin | Hybrid Holy/Retribution | leveling | 2026-11-16 | leveling:holy-leveling 8e1c6c226a67, leveling:prot-leveling 62de9d871f8e, leveling:ret-dps 6531426c65c2 |
-| priest | Shadow | raid | 2026-11-04 | shadow-dps 69048bb1d618 |
+| priest | Shadow | raid | 2026-11-04 | shadow-dps d643df9b5423 |
 | priest | Shadow | leveling | 2026-11-15 | leveling:discipline-leveling 5fd49f4613a7, leveling:holy-leveling 4eaaffdacec0, leveling:shadow-dps cade49498bb2 |
 | priest | Hybrid Discipline/Holy | raid | 2026-11-04 | smite-dps 00849f9a3fd5 |
 | priest | Hybrid Discipline/Holy | leveling | 2026-11-15 | leveling:discipline-leveling 5fd49f4613a7, leveling:holy-leveling 4eaaffdacec0, leveling:shadow-dps cade49498bb2 |
@@ -84,11 +86,11 @@ Leveling steps that name a spell the tuned rules never cast (0; `fightlab/rotati
 | rogue | Hybrid Assassination/Subtlety | raid | 2026-11-21 | assassination-raid e1f459e750a1, subtlety-raid b3a52a0b7ae1 |
 | shaman | Elemental | raid | 2026-11-21 | elemental-dps 8c077f2cce20, stormcaller-dps c1614c103cf9 |
 | shaman | Elemental | leveling | 2026-10-22 | leveling:elemental-dps 6b3c67b207c5, leveling:enhancement-dps e7c9e04e7e05 |
-| shaman | Enhancement | raid | 2026-11-17 | enhancement-dps 34ed35ac1eab |
+| shaman | Enhancement | raid | 2026-11-17 | enhancement-dps 72de53474751 |
 | shaman | Enhancement | leveling | 2026-11-15 | leveling:elemental-dps 6b3c67b207c5, leveling:enhancement-dps e7c9e04e7e05 |
 | shaman | Restoration | raid | 2026-10-22 | healer-policy f1d7847a3163 |
 | shaman | Restoration | leveling | 2026-10-22 | leveling:elemental-dps 6b3c67b207c5, leveling:enhancement-dps e7c9e04e7e05 |
-| shaman | Hybrid Elemental/Enhancement | raid | 2026-11-17 | elemental-dps 8c077f2cce20, enhancement-dps 34ed35ac1eab, stormcaller-dps c1614c103cf9 |
+| shaman | Hybrid Elemental/Enhancement | raid | 2026-11-17 | elemental-dps 8c077f2cce20, enhancement-dps 72de53474751, stormcaller-dps c1614c103cf9 |
 | warlock | Affliction | raid | 2026-11-21 | affliction-wrack-raid ffd6a8ff3d29 |
 | warlock | Affliction | leveling | 2026-11-16 | leveling:affliction-leveling 6c5b4640a71a, leveling:demonology-leveling 7b9fece8fe69, leveling:destruction-leveling 9e7a0708be0b |
 | warlock | Demonology | raid | 2026-11-21 | demonology-raid f6be2909a51e |
@@ -99,9 +101,9 @@ Leveling steps that name a spell the tuned rules never cast (0; `fightlab/rotati
 | warlock | Hybrid Affliction/Destruction | leveling | 2026-11-08 | leveling:affliction-leveling 6c5b4640a71a, leveling:demonology-leveling 7b9fece8fe69, leveling:destruction-leveling 9e7a0708be0b |
 | warlock | Hybrid Affliction/Demonology | leveling | 2026-11-21 | leveling:affliction-leveling 6c5b4640a71a, leveling:demonology-leveling 7b9fece8fe69, leveling:destruction-leveling 9e7a0708be0b |
 | warlock | Hybrid Demonology/Destruction | leveling | 2026-11-08 | leveling:affliction-leveling 6c5b4640a71a, leveling:demonology-leveling 7b9fece8fe69, leveling:destruction-leveling 9e7a0708be0b |
-| warrior | Arms | raid | 2026-11-09 | arms-2h-raid fa2ebb4b40c6, arms-battle-raid 13fdeba6cda9, fury-dw-raid 1368eba84934 |
+| warrior | Arms | raid | 2026-11-09 | arms-2h-raid a92484f758e0, arms-battle-raid d329fe3eab81, fury-dw-raid 387c46a7ad34 |
 | warrior | Arms | leveling | 2026-11-15 | leveling:arms-2h-raid 37b95d3dbf23, leveling:fury-dw-raid 650a88ea30a6, leveling:prot-leveling 6403db7641f0 |
-| warrior | Fury | raid | 2026-11-09 | arms-2h-raid fa2ebb4b40c6, fury-dw-raid 1368eba84934 |
+| warrior | Fury | raid | 2026-11-09 | arms-2h-raid a92484f758e0, fury-dw-raid 387c46a7ad34 |
 | warrior | Fury | leveling | 2026-11-15 | leveling:arms-2h-raid 37b95d3dbf23, leveling:fury-dw-raid 650a88ea30a6, leveling:prot-leveling 6403db7641f0 |
-| warrior | Protection | raid | 2026-11-09 | prot-tank cf9561d78081 |
+| warrior | Protection | raid | 2026-11-09 | prot-tank 5e95b8713bcc |
 | warrior | Protection | leveling | 2026-11-09 | leveling:arms-2h-raid 37b95d3dbf23, leveling:fury-dw-raid 650a88ea30a6, leveling:prot-leveling 6403db7641f0 |

@@ -520,6 +520,10 @@ def check_dead(tree, cls, pages, out):
             what = "is a talent ability the page never uses" if names is None else f"improves only {', '.join(names)}, which the page never uses"
             if w["free"] and "/raid/" in p and raid_utility(cls, n) and f"**{n}** ({r}) is not in the rotation" in lead:
                 continue   # the raid filler audit's utility, and the page says so (render_modes.idle_note)
+            if "/raid/" in p and f"**{n}** ({r}; " in lead:
+                import trash_tags as TTG   # (2026-12-04) a point that works on trash or has raid value the simulator does not play,
+                if TTG.trash_use(cls, n) or TTG.raid_utility(cls, n):   # and the page says so ("on trash: ..."): the play check's (c)
+                    continue                                              # credits it (the Delegator's design answer on Balance)
             if w["free"]:
                 out.append(("dead", cls, f"{p}: {n} ({r}) {what}; {w['free']} of its points could go elsewhere"))
             elif not noted:

@@ -26,7 +26,7 @@
      "Short on mana: let **Aimed Shot** go first. In this build's full-raid numbers it does about 1,030 damage for 310 mana, **Arcane Shot** 810 for 190, **Serpent Sting** 1,600 for 230."
     ],
     "rotations": {
-     "bm-raid": "221cca45c527"
+     "bm-raid": "e4559ca39160"
     },
     "written": "2026-11-21"
    },
@@ -75,7 +75,7 @@
     "caveats": [
      "Full raid: every raid buff and debuff, the True Pre-BiS list's gear, 3-minute fights. The list has no mana guard: on the simulator's training dummy (your own buffs only), the raid's mana buffs alone (Mana Spring Totem, Mana Tide Totem, Greater Blessing of Wisdom, Judgement of Wisdom) add 32% to this build's damage. **Efficiency** makes your shots and stings 9% cheaper.",
      "Moving: **Auto Shot**, **Aimed Shot** and **Sniper Shot** need you to stand still; **Arcane Shot** and **Serpent Sting** are instant. Do not start a 4-second **Sniper Shot** when you must move soon; move right after an **Auto Shot** goes off, as the simulator's walk to its spot does (\"Windup close\", \"Just shot\").",
-     "Track the boss's creature type: **Improved Tracking** adds 5% only against the tracked type, and a Mechanical boss has none to track. The simulator's boss is an Elemental, so its numbers carry the full 5%.",
+     "Before the pull, turn on the Track for the boss's creature type (**Track Beasts**, Demons, Dragonkin, Elementals, Giants, Humanoids or Undead) and leave it on: **Improved Tracking** adds 5% only while it is up. Against a Mechanical boss no Track counts. The page's numbers are against a Beast, with **Track Beasts** up from the pull.",
      "**Rapid Killing**'s other half (a kill makes your next Shot within 20 seconds hit 20% harder) never happens on a boss; on trash, let the next pull's first **Aimed Shot** spend it.",
      "Ranks: the list casts the trainer's top ranks, **Serpent Sting** rank 8 and **Aspect of the Hawk** rank 6 (ranks 9 and 7 are class books, not in Forever on the evidence there is; checked again when the raids open on 2026-12-09). For **Hunter's Mark** the simulator uses rank 3's +98 ranged attack power, as the client data it reads lists rank 4 lower; the beta tooltip (build 70753) reads rank 4 +143. Cast whichever rank your tooltip shows higher."
     ],
@@ -86,8 +86,8 @@
      "Short on mana: let **Sniper Shot** go first. In this build's full-raid numbers it does about 1,670 damage for 365 mana, **Aimed Shot** 1,540 for 310, **Arcane Shot** 1,060 for 190, **Serpent Sting** 2,050 for 230."
     ],
     "rotations": {
-     "mm-raid": "11714823681b",
-     "mm-lonewolf-raid": "24fad0b95890"
+     "mm-raid": "365288736355",
+     "mm-lonewolf-raid": "cfdd01bf5bf5"
     },
     "written": "2026-11-21"
    },
@@ -141,7 +141,8 @@
      "The class page says **Expose Prey** needs your own **Hunter's Mark**; the simulator accepts any hunter's. With several hunters, make sure the mark on the boss is yours.",
      "Traps in combat are the simulator's assumption, still to check in game: a trap lies where you stand and springs on the boss beside you, so the list sets it only in melee.",
      "Keep the Raptor alive with **Mend Pet**: Forever pets take no stat buffs from players. The hawks' attacks after the dive are the simulator's fit to combat logs.",
-     "Ranks: **Serpent Sting** rank 8 (rank 9 is a class book, not in Forever on the evidence there is, 2026-11-20) and **Aspect of the Beast** rank 4."
+     "Ranks: **Serpent Sting** rank 8 (rank 9 is a class book, not in Forever on the evidence there is, 2026-11-20) and **Aspect of the Beast** rank 4.",
+     "Before the pull, turn on the Track for the boss's creature type (**Track Beasts**, Demons, Dragonkin, Elementals, Giants, Humanoids or Undead) and leave it on: **Improved Tracking** adds 5% only while it is up. Against a Mechanical boss no Track counts. The page's numbers are against a Beast, with **Track Beasts** up from the pull."
     ],
     "diverge": [
      "Adds around you: **Multi-Shot** on the way in hits 3 targets, and for a pack set **Explosive Trap** instead of **Immolation Trap** (everything within 10 yards). The official list never casts it, and the simulator gives all traps one cooldown, so it is one or the other.",
@@ -150,8 +151,8 @@
      "Short on mana: the list already skips the **Serpent Sting** trips below 30%; let **Wing Clip** go next, about 70 damage for 80 mana in this build's full-raid numbers, the least for its mana of anything you press."
     ],
     "rotations": {
-     "survival-pet-raid": "1c3955fe777c",
-     "melee-dps": "1c3955fe777c"
+     "survival-pet-raid": "5b1b1d573c82",
+     "melee-dps": "5b1b1d573c82"
     },
     "written": "2026-11-21"
    },
@@ -188,7 +189,7 @@
   },
   "Hybrid Beast Mastery/Marksmanship": {
    "raid": {
-    "plan": "Beast-Marks puts Beast Mastery's pet talents on a Marksmanship shot core and plays the Beast Mastery list exactly, without **Bestial Wrath**: keep **Hunter's Mark** and **Serpent Sting** on the boss, spend the cooldown **Summon Hawk** shares with **Arcane Shot** as hawk, hawk, **Arcane Shot**, and fire **Aimed Shot** whenever it is ready. This is the official simulator's own rotation with hawks (its turret_hawk file; since 2026-11-20, when it beat ours by 2.1% on this build). In a 3-minute raid fight: **Aimed Shot** 23 casts, **Summon Hawk** 20, **Serpent Sting** 12, **Arcane Shot** 10, **Rapid Fire** 1; **Auto Shot** 32% of the damage, the cat's and the hawks' swings 28% (one line in the record), **Aimed Shot** 15%, **Serpent Sting** 12%, the cat's Claw 5%, **Arcane Shot** 5%, the hawks' dives 3%. In the same raid it does 975 DPS (974.8), level with the Beast Mastery page's build (974.6).",
+    "plan": "Beast-Marks puts Beast Mastery's pet talents on a Marksmanship shot core and plays the Beast Mastery list exactly, without **Bestial Wrath**: keep **Hunter's Mark** and **Serpent Sting** on the boss, spend the cooldown **Summon Hawk** shares with **Arcane Shot** as hawk, hawk, **Arcane Shot**, and fire **Aimed Shot** whenever it is ready. This is the official simulator's own rotation with hawks (its turret_hawk file; since 2026-11-20, when it beat ours by 2.1% on this build). In a 3-minute raid fight: **Aimed Shot** 23 casts, **Summon Hawk** 20, **Serpent Sting** 12, **Arcane Shot** 10, **Rapid Fire** 1; **Auto Shot** 32% of the damage, the cat's and the hawks' swings 28% (one line in the record), **Aimed Shot** 15%, **Serpent Sting** 12%, the cat's Claw 5%, **Arcane Shot** 5%, the hawks' dives 3%. In the same raid it does 1052 DPS (1052.2), level with the Beast Mastery page's build (1053.4).",
     "why": [
      "**Hunter's Mark** and **Serpent Sting** come first, each cast only when it is missing from the boss: the mark lasts 2 minutes (2 casts a fight), the sting 15 seconds (12 casts, never refreshed early; 20% stronger with **Improved Stings**). The mark and **Aspect of the Hawk** go up before the pull; **Deadly Aspects** needs the aspect: each **Auto Shot** then has a 10% chance to speed your shots by 30% for 12 seconds.",
      "**Summon Hawk** and **Arcane Shot** share one cooldown, spent in a fixed order: hawk, hawk, **Arcane Shot**, then again (20 hawks and 10 Arcane Shots a fight, a use about every 6 seconds). A hawk dives for 108 plus 5% of your ranged attack power, then attacks for 18 seconds; only 2 can be out, and one every 9 seconds keeps both out nearly all fight.",
@@ -200,10 +201,10 @@
      "Full raid: every raid buff and debuff, the True Pre-BiS list's gear, 3-minute fights. The list has no mana guard: on the simulator's training dummy (your own buffs only), the raid's mana buffs alone (Mana Spring Totem, Mana Tide Totem, Greater Blessing of Wisdom, Judgement of Wisdom) add 18% to this build's damage.",
      "Keep the cat alive with **Mend Pet**: Forever pets take no stat buffs from players. In the simulator a pet keeps the attack power it took from you when called until it is dismissed (its authors' reading of combat logs), so call it after your buffs are up.",
      "The pet and the hawks are the simulator's models, unmeasured at 60: since 2026-11-19 a faster pet's swing hits for less, so its damage a second stays the same (fitted to one level-30 combat log), and the hawks' attacks after the dive, which the game files do not describe, are fitted to combat logs.",
-     "Track the boss's creature type: **Improved Tracking** (2 points here) adds 2% only against the tracked type; the simulator's boss is an Elemental.",
+     "Before the pull, turn on the Track for the boss's creature type (**Track Beasts**, Demons, Dragonkin, Elementals, Giants, Humanoids or Undead) and leave it on: **Improved Tracking** adds 2% (2 points here) only while it is up. Against a Mechanical boss no Track counts. The page's numbers are against a Beast, with **Track Beasts** up from the pull.",
      "Ranks: the list casts the trainer's top ranks, **Serpent Sting** rank 8 and **Aspect of the Hawk** rank 6 (ranks 9 and 7 are class books, not in Forever on the evidence there is; checked again when the raids open on 2026-12-09). For **Hunter's Mark** the simulator uses rank 3's +98 ranged attack power, as the client data it reads lists rank 4 lower; the beta tooltip (build 70753) reads rank 4 +143. Cast whichever rank your tooltip shows higher.",
      "Moving: **Auto Shot** and **Aimed Shot** stop while you move; **Arcane Shot**, **Serpent Sting** and **Summon Hawk** are instant. Move right after an **Auto Shot** goes off, as the simulator's walk to its spot does (\"Windup close\", \"Just shot\").",
-     "The page's With a pet setup (22/29/0, also with **Summon Hawk**) runs another entry's list: the official turret file with our search's edits of 2026-11-20, which drop the turret file's hawk switch, add a **Summon Hawk** line above 60% mana and put a Major Mana Potion at the end. It plays like this page's list (20 hawks, 9 Arcane Shots, 23 Aimed Shots a fight) with a second Major Mana Potion: 946 DPS there."
+     "The page's With a pet setup (22/29/0, also with **Summon Hawk**) runs another entry's list: the official turret file with our search's edits of 2026-11-20, which drop the turret file's hawk switch, add a **Summon Hawk** line above 60% mana and put a Major Mana Potion at the end. It plays like this page's list (20 hawks, 9 Arcane Shots, 23 Aimed Shots a fight) with a second Major Mana Potion."
     ],
     "diverge": [
      "Two or more targets close together: **Multi-Shot** in place of **Aimed Shot** (it hits 3 targets). For a pack, **Volley**: a 6-second channel with no cooldown.",
@@ -212,9 +213,9 @@
      "Short on mana: let **Aimed Shot** go first. In this build's full-raid numbers it does about 1,160 damage for 310 mana, **Arcane Shot** 830 for 190, **Serpent Sting** 1,640 for 230."
     ],
     "rotations": {
-     "mm-raid": "11714823681b",
-     "mm-lonewolf-raid": "24fad0b95890",
-     "bm-raid": "221cca45c527"
+     "mm-raid": "365288736355",
+     "mm-lonewolf-raid": "cfdd01bf5bf5",
+     "bm-raid": "e4559ca39160"
     },
     "written": "2026-11-21"
    },
@@ -278,7 +279,7 @@
   },
   "Hybrid Beast Mastery/Survival": {
    "raid": {
-    "plan": "Beast-Survival in a raid is the official simulator's own SV Melee build (16/10/25) with its pet out: your raptor, the hawks of **Summon Hawk** and you in melee, on the Survival raid list. In a 3-minute raid fight: **Wing Clip** 32 casts, **Raptor Strike** 24, **Summon Hawk** 24, **Mongoose Bite** 20, **Strider Kick** 19, **Serpent Sting** 10, **Immolation Trap** 10, and the raptor's Claw 72; your white swings 19% of the damage, the raptor's 22%, **Raptor Strike** 9%, Windfury Totem's extra swings 8%, **Serpent Sting** 7%, **Immolation Trap** 7%, **Mongoose Bite** 6%, **Strider Kick** 5%. 999 DPS in a full raid. The page's earlier pick, the petless build with Lone Wolf, does 978 against it in its own entry.",
+    "plan": "Beast-Survival in a raid is the official simulator's own SV Melee build (16/10/25) with its pet out: your raptor, the hawks of **Summon Hawk** and you in melee, on the Survival raid list. In a 3-minute raid fight: **Wing Clip** 32 casts, **Raptor Strike** 24, **Summon Hawk** 24, **Mongoose Bite** 20, **Strider Kick** 19, **Serpent Sting** 10, **Immolation Trap** 10, and the raptor's Claw 72; your white swings 19% of the damage, the raptor's 22%, **Raptor Strike** 9%, Windfury Totem's extra swings 8%, **Serpent Sting** 7%, **Immolation Trap** 7%, **Mongoose Bite** 6%, **Strider Kick** 5%. 1035 DPS in a full raid. The page's earlier pick was the petless build with Lone Wolf.",
     "why": [
      "Before the pull: your raptor out, **Hunter's Mark** and **Aspect of the Beast** (+110 melee attack power; with **Deadly Aspects** each melee auto attack has a 10% chance to speed your swings by 30% for 12 seconds). The simulator walks you in from 25 yards, casting **Serpent Sting**, **Arcane Shot** and **Multi-Shot** on the way. From 5 seconds in the other cooldowns go as they come ready: **Rapid Fire** (40% faster melee attacks too, for 15 seconds) once, on-use trinkets and a Major Frenzy Potion.",
      "**Raptor Strike** first: it replaces your next main-hand swing and costs no global cooldown, so queue it whenever its 6-second cooldown ends.",
@@ -293,7 +294,7 @@
      "Mana: no **Resourcefulness** or **Efficiency**, and each hawk costs 190 mana. On the simulator's training dummy (your own buffs only), the raid's mana buffs alone (Mana Spring Totem, Mana Tide Totem, Greater Blessing of Wisdom, Judgement of Wisdom) add 43% to its damage. Without Blessing of Wisdom or Mana Spring Totem, play Survival.",
      "The class page says **Expose Prey** needs your own **Hunter's Mark**; the simulator accepts any hunter's. With several hunters, make sure the mark on the boss is yours.",
      "Traps in combat are the simulator's assumption, still to check in game: a trap lies where you stand and springs on the boss beside you, so the list sets it only in melee.",
-     "Track the boss's creature type: **Improved Tracking** adds 5% only against the tracked type. Ranks: **Serpent Sting** rank 8 (rank 9 is a class book, not in Forever on the evidence there is) and **Aspect of the Beast** rank 4."
+     "Before the pull, turn on the Track for the boss's creature type (**Track Beasts**, Demons, Dragonkin, Elementals, Giants, Humanoids or Undead) and leave it on: **Improved Tracking** adds 5% only while it is up. Against a Mechanical boss no Track counts. The page's numbers are against a Beast, with **Track Beasts** up from the pull. Ranks: **Serpent Sting** rank 8 (rank 9 is a class book, not in Forever on the evidence there is) and **Aspect of the Beast** rank 4."
     ],
     "diverge": [
      "Adds around you: **Multi-Shot** on the way in hits 3 targets, and for a pack set **Explosive Trap** instead of **Immolation Trap** (everything within 10 yards). The official list never casts it, and the simulator gives all traps one cooldown, so it is one or the other.",
@@ -302,9 +303,9 @@
      "If you pull threat, **Feign Death** (30-second cooldown)."
     ],
     "rotations": {
-     "survival-pet-raid": "1c3955fe777c",
-     "bm-raid": "221cca45c527",
-     "melee-dps": "1c3955fe777c"
+     "survival-pet-raid": "5b1b1d573c82",
+     "bm-raid": "e4559ca39160",
+     "melee-dps": "5b1b1d573c82"
     },
     "written": "2026-11-21"
    },

@@ -772,6 +772,13 @@ def check_entry(cls, ename, entry, repo, fights, switches=True):
                 why = f"utility filler ({[g for g, _ in UT.TAGS][use[t]]})"   # (the audit session's ruling, 2026-11-20: Flame Throwing)
             if not why and t in RAID_BUFF_TALENT:
                 why = f"the raid's {RAID_BUFF_TALENT[t]} itself (the full raid already holds it; in a real raid this build is its source)"
+            if not why:   # (2026-12-04, the Delegator's design answer, applying the user's rule of 2026-11-23: "a talent dead on a boss
+                import trash_tags as TT   # (freeze, slow, AoE) is not useless in a raid") a point that works on trash: area, control
+                tu = TT.trash_use(cls, t)   # put on enemies, more damage to a controlled enemy (the page's "on trash: ..." words)
+                if tu:
+                    why = f"trash value ({tu})"
+                elif TT.raid_utility(cls, t):   # value to the raid the simulator does not play (Dreamstate's Innervate on a healer)
+                    why = f"raid utility ({TT.raid_utility(cls, t)})"
             f["zero_talents"].append(f"{t} {have[t]}: {why or 'WORTH NOTHING, not a gate or a recorded filler'}")
             if not why:
                 f["fail"].append(f"c: {t} worth nothing and not a gate or a recorded filler")

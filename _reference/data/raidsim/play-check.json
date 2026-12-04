@@ -8371,15 +8371,12 @@
      ],
      "zero_talents": [
       "Improved Entangling Roots 3: utility filler (interrupt)",
-      "Improved Starfire 2: WORTH NOTHING, not a gate or a recorded filler",
+      "Improved Starfire 2: trash value (your Starfire spell has a 15% chance to stun its target for 3 sec)",
       "Nature's Focus 5: gate: tier point for Naturalist (tier 2)",
-      "Overgrowth 2: WORTH NOTHING, not a gate or a recorded filler"
+      "Overgrowth 2: trash value (increases the maximum number of targets you may have affected by Entangling Roots by 2)"
      ],
      "inert_switches": [],
-     "fail": [
-      "c: Improved Starfire worth nothing and not a gate or a recorded filler",
-      "c: Overgrowth worth nothing and not a gate or a recorded filler"
-     ],
+     "fail": [],
      "physical": {
       "queued_hits": 0,
       "white_mh_swings": 0,
@@ -8418,14 +8415,13 @@
      ],
      "zero_talents": [
       "Improved Entangling Roots 3: gate: tier point for Moonkin Form (tier 7)",
-      "Improved Starfire 2: WORTH NOTHING, not a gate or a recorded filler",
+      "Improved Starfire 2: trash value (your Starfire spell has a 15% chance to stun its target for 3 sec)",
       "Moonglow 3: gate: tier point for Moonkin Form (tier 7)",
       "Nature's Focus 5: WORTH NOTHING, not a gate or a recorded filler",
       "Reflection 3: utility filler (mana)"
      ],
      "inert_switches": [],
      "fail": [
-      "c: Improved Starfire worth nothing and not a gate or a recorded filler",
       "c: Nature's Focus worth nothing and not a gate or a recorded filler"
      ],
      "physical": {
@@ -8460,15 +8456,12 @@
      ],
      "zero_talents": [
       "Improved Entangling Roots 3: utility filler (interrupt)",
-      "Improved Starfire 2: WORTH NOTHING, not a gate or a recorded filler",
-      "Overgrowth 2: WORTH NOTHING, not a gate or a recorded filler",
+      "Improved Starfire 2: trash value (your Starfire spell has a 15% chance to stun its target for 3 sec)",
+      "Overgrowth 2: trash value (increases the maximum number of targets you may have affected by Entangling Roots by 2)",
       "Subtlety 2: utility filler (threat)"
      ],
      "inert_switches": [],
-     "fail": [
-      "c: Improved Starfire worth nothing and not a gate or a recorded filler",
-      "c: Overgrowth worth nothing and not a gate or a recorded filler"
-     ],
+     "fail": [],
      "physical": {
       "queued_hits": 0,
       "white_mh_swings": 0,
@@ -8499,9 +8492,7 @@
    "rotation_fail": [],
    "simulator_rotation": "the entry's raid rotation is the simulator's own (balance-default.apl.json)",
    "fail": [
-    "balance-eclipse-preset-raid",
-    "balance-moonkin-raid",
-    "opt-balance-dps-raid-dps"
+    "balance-moonkin-raid"
    ],
    "date": "2026-12-04"
   },

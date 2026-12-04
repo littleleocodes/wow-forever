@@ -28,7 +28,13 @@ MARK = "🔬"
 TITLE = "PvP (duels)"
 WHITE = {"Melee", "Melee (off-hand)", "Auto Shot", "Wand", "Shoot"}   # auto attacks: named once, not as presses
 PET = {"hunter": {"Claw", "Bite", "Growl"}}   # the pet's own abilities in a hunter's casts (fightlab/hunter.py's pet decisions)
-EVENTS = {"Shield block"}   # counters, not presses (fightlab/paladin.py on_block counts blocks there)
+EVENTS = {"Shield block"}
+# (2026-12-04, the narrow re-pin; the Delegator's design answer: "a page that opens the wrong talents is worse than a banner") a spec
+# whose duel builds the talent data no longer allows: the page carries a banner and no talent links until the duel lab runs it again
+HOLD = {("druid", "Balance"): "the duel lab's Balance builds were made before Balance's rework (client 1.60.1.71139: Improved Starfire "
+                              "has 2 ranks, the builds hold 5), so their talent links would open other talents. They come back when the "
+                              "duel lab has run Balance again."}
+HELD_LINK = "talent link withheld while this page is being checked"   # counters, not presses (fightlab/paladin.py on_block counts blocks there)
 _cache = {}
 
 
@@ -192,12 +198,16 @@ def leaves_out(cls, x):
 
 
 def page(cls, x, rank, n):
-    o = [f"# {x['name']} {cls.capitalize()} — {TITLE}", "", f"[{cls.capitalize()}](../README.md) > [{TITLE}](README.md) > {x['name']}", "",
-         f"**Duel build** {MARK} ({x['split']}) — [open the talent tree]({x['link']}). It wins {pct(x['win'])} of its duels against the "
+    held = HOLD.get((cls, x["name"]))
+    o = [f"# {x['name']} {cls.capitalize()} — {TITLE}", "", f"[{cls.capitalize()}](../README.md) > [{TITLE}](README.md) > {x['name']}", ""]
+    if held:
+        o += [f"> **Being checked:** {held}", ""]
+    o += [f"**Duel build** {MARK} ({x['split']}) — " + (HELD_LINK if held else f"[open the talent tree]({x['link']})") + f". It wins {pct(x['win'])} of its duels against the "
          f"field, number {rank} of the {n} {cls} specs.", ""]
     b = x["bg"]
     if b:
-        o += [f"**Battleground version** ({RP.split_of(cls, b['allocation'])}) — [open the talent tree]({RS.tf_link(cls, b['allocation'])}): "
+        o += [f"**Battleground version** ({RP.split_of(cls, b['allocation'])}) — "
+              + (HELD_LINK if held else f"[open the talent tree]({RS.tf_link(cls, b['allocation'])})") + ": "
               f"the duel build with {', '.join(f'**{t}**' for t in b['added'])} put back, talents for escapes, defense and control that "
               f"duels undervalue. It wins {abs(b['dwin']) * 100:.1f} points {'fewer' if b['dwin'] < 0 else 'more'} of its duels. Judged "
               "by duels only: no battleground is simulated yet.", ""]

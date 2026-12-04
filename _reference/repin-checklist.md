@@ -180,3 +180,20 @@ Hargunth), Alterac Valley vendors (Gaelden Hammersmith, Grunnda Wolfheart).
   rest lack.
 - Only looks unanswered, to check: Theramore Gauntlets (Protection warrior True Pre-BiS) is marked PvP, but its source is Theramore
   Expeditionary Force reputation. If that faction is no battleground faction, the mark is wrong and the slot needs no answer.
+
+## From STOP B part 1 (2026-12-04, the Delegator's answers)
+
+- **Sunder Armor and Expose Armor** (upstream's EV-0256, at 496baf7f1 in sim/core/buffs/drivers.go): observed in game, not read from a
+  tooltip or a note. Warcraft Logs, 279 reports on forever.warcraftlogs.com, 2026-11-26 to 12-04, client 1.60.1.71139 by report date:
+  Expose Armor landed on a Sunder-stacked target 48 times in 10 reports and Sunder Armor came off in the same millisecond each time; no
+  Sunder Armor apply, refresh or stack logs while Expose Armor is up (how many casts fell under it is not counted). The warrior guides
+  say it as observed: "in Forever, Expose Armor removes Sunder Armor and stops it stacking (combat logs on client 71139)". Re-read the
+  note at every re-pin; a later note that narrows it changes the guides.
+- **Hunter melee-dps parity lead** (+5.37%, upstream's SV Melee option set): an artefact of the no-pet entry (petType PetNone, uptime 0;
+  upstream's set has a Raptor at full uptime). No page uses melee-dps; the pet pages run in survival-pet-raid, where upstream's current
+  SV Melee string and our copy (beast-survival-sv-melee-preset-raid) race the same to the cent (page setting, 10,000 fights, seeds 1-2).
+  At the re-make: mark melee-dps a no-pet variant in the parity list (or retire it there).
+- **Hammer of the Fallen Thane** (227935): item-sources.json has it Alliance only; Wowhead Forever's quest 84332 is Side: Both. Fix the
+  fact with the re-make's data (above). The two Royal Seals and the Helm of Latent Power stay open to anyone, as not established.
+- **Track lines**: the Beast Mastery pick (beast-mastery-ml-raid) takes no Improved Tracking, so its guide carries no Track sentence; the
+  other four hunter raid guides do.

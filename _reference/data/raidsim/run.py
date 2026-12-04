@@ -83,8 +83,10 @@ def bench_current(p):
     if st.exists():
         got = (json.loads(st.read_text(encoding="utf-8")) or {}).get("patch_hash")
         if got != cur:
-            raise SystemExit(f"the bench in {p} was built from another patch set ({got}, now {cur}): rebuild it "
-                             f"(python _reference/data/raidsim/setup.py --rebuild, with WOW_FOREVER_SIM={p} for that checkout)")
+            import sim_info   # (2026-12-04) the message reaches tracked reports (guide-check.md): no home folder in it
+            dp = sim_info.display_path(p)
+            raise SystemExit(f"the bench in {dp} was built from another patch set ({got}, now {cur}): rebuild it "
+                             f"(python _reference/data/raidsim/setup.py --rebuild, with WOW_FOREVER_SIM={dp} for that checkout)")
         return
     exe = p / "foreverbench.exe" if (p / "foreverbench.exe").exists() else p / "foreverbench"
     files = [f for f in (HERE / "patches" / "forever").rglob("*") if f.is_file()] + [HERE / "foreverbench" / "main.go"]

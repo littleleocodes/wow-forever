@@ -17,7 +17,8 @@
      "This list is for a full raid. With fewer buffs you will not have the rage for free **Hamstring** casts: the simulator's rotation for a warrior alone on a training dummy never casts it and stacks **Sunder Armor** instead.",
      "Several targets: **Whirlwind** needs **Berserker Stance**, so this list never uses it. With a second target in reach, press **Sweeping Strikes** (30 rage, 30-second cooldown: your next 5 melee attacks also hit a second target), and above 40 rage use **Cleave** in place of **Hamstring**.",
      "Never use **Mocking Blow** on a boss: it forces the boss to attack you for 6 seconds (the line the simulator's list kept for it never fired and was removed on 2026-11-20).",
-     "Stand behind the boss: from the front it can parry and block, and a swing that does not land gives you no rage."
+     "Stand behind the boss: from the front it can parry and block, and a swing that does not land gives you no rage.",
+     "Don't press **Sunder Armor** in a raid: the tank keeps the stack up, and in Forever, Expose Armor removes **Sunder Armor** and stops it stacking (combat logs on client 71139), so with a rogue's Expose Armor up no stack lands at all."
     ],
     "diverge": [
      "If nobody in your group has **Battle Shout** up, cast it before the pull and again every 3 minutes: the list leaves it out because the simulator's raid already had one.",
@@ -25,9 +26,9 @@
      "Against Giants and Dragonkin, **Spearing Strike** deals an extra 80% of weapon damage (three times as much), so press it right after **Mortal Strike**. The simulator's boss is neither, so that order is untested."
     ],
     "rotations": {
-     "arms-2h-raid": "fa2ebb4b40c6",
-     "fury-dw-raid": "1368eba84934",
-     "arms-battle-raid": "13fdeba6cda9"
+     "arms-2h-raid": "a92484f758e0",
+     "fury-dw-raid": "387c46a7ad34",
+     "arms-battle-raid": "d329fe3eab81"
     },
     "written": "2026-11-09"
    },
@@ -75,7 +76,8 @@
      "The page's numbers assume a **Recklessness** in every fight and two Mighty Rage Potions (one at the pull, one when its cooldown is back). **Recklessness** has a 30-minute cooldown, so you will not have it on every boss: the simulator measured 13% more damage with it than without.",
      "With several targets, **Whirlwind** hits up to 4 of them, and above 40 rage the full list adds **Cleave**.",
      "The simulator ignores threat. **Heroic Strike** causes a high amount of threat, so it is the first thing to stop if you pull aggro. **Death Wish** and **Recklessness** also make you take 5% and 20% more damage.",
-     "Stand behind the boss: from the front it can parry and block, and a swing that does not land gives you no rage."
+     "Stand behind the boss: from the front it can parry and block, and a swing that does not land gives you no rage.",
+     "Don't press **Sunder Armor** in a raid: the tank keeps the stack up, and in Forever, Expose Armor removes **Sunder Armor** and stops it stacking (combat logs on client 71139), so with a rogue's Expose Armor up no stack lands at all."
     ],
     "diverge": [
      "Alone or in a small group (fewer buffs, less rage), put **Execute** first below 20%, stack **Sunder Armor** to 5 yourself and use **Hamstring** only above 80 rage. That is the simulator's two-handed rotation for a warrior alone on a training dummy, where stacking **Sunder Armor** to 5 was worth 5.8%.",
@@ -84,8 +86,8 @@
      "With a weapon in each hand (the page's dual-wield option), the simulator's dual-wield raid rotation differs: **Reckless Swings** on cooldown, **Heroic Strike** from 67.5 rage on a single target, **Hamstring** only when **Bloodthirst** is more than a second away and **Whirlwind** more than 2 seconds, **Recklessness** with **Death Wish** in the last 45 seconds, and no **Bloodthirst** in the last 30 seconds. **Whirlwind** hits with both weapons there."
     ],
     "rotations": {
-     "arms-2h-raid": "fa2ebb4b40c6",
-     "fury-dw-raid": "1368eba84934"
+     "arms-2h-raid": "a92484f758e0",
+     "fury-dw-raid": "387c46a7ad34"
     },
     "written": "2026-11-09"
    },
@@ -132,7 +134,8 @@
     "caveats": [
      "The list has no **Thunder Clap** or **Demoralizing Shout** because the simulator's raid already has those debuffs on the boss (a druid's Demoralizing Roar stands in for the shout), so casting them only cost rage there; dropping **Thunder Clap** measured 0.8% better. In a real raid they are usually yours.",
      "**Shield Bash** is your interrupt (12-second cooldown). Dropping it as a filler measured 0.4% better, so the list leaves it out: keep it ready for a spell the boss must not finish.",
-     "The simulator's boss only melees you: it does not model adds, tank swaps or damage spikes, so it never needs a **Taunt**."
+     "The simulator's boss only melees you: it does not model adds, tank swaps or damage spikes, so it never needs a **Taunt**.",
+     "Build **Sunder Armor** to five stacks unless a rogue keeps Expose Armor up: in Forever, Expose Armor removes **Sunder Armor** and stops it stacking (combat logs on client 71139)."
     ],
     "diverge": [
      "The simulator's raid already keeps 5 **Sunder Armor** stacks on the boss, so its list casts it for threat. When the stacks are yours, build them to 5 on the pull and refresh them before their 30 seconds run out.",
@@ -141,7 +144,7 @@
      "Adds: **Thunder Clap** hits up to 4 targets, **Challenging Shout** (10-minute cooldown) turns everything within 10 yards onto you for 6 seconds, and **Taunt** (8-second cooldown in Forever) takes back a single target."
     ],
     "rotations": {
-     "prot-tank": "cf9561d78081"
+     "prot-tank": "5e95b8713bcc"
     },
     "written": "2026-11-09"
    },

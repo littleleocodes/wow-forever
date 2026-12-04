@@ -46,6 +46,17 @@ def trash_use(cls, name):
     return None
 
 
+# (2026-12-04, the narrow re-pin; the Delegator's design answer on Balance) value to the raid the simulator does not play and no tag reads:
+# a talent named here is credited by the raid play check's (c) and the page says what it does in one line
+RAID_UTILITY = {("druid", "Dreamstate"): "in a raid your Innervate goes to a healer, and this gives you its effect as well; the simulator "
+                                         "casts Innervate only on yourself"}
+
+
+def raid_utility(cls, name):
+    """The one-line raid value of a talent the simulator cannot see (RAID_UTILITY), or None."""
+    return RAID_UTILITY.get((cls, name))
+
+
 def defensive_button(cls, name):
     """True for a talent whose tooltip is a protection you press (2026-11-23: Ice Block, kept as a raid button though it changes no boss
     damage): "protecting you", immunity, an absorb, less damage taken."""
