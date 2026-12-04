@@ -1,0 +1,245 @@
+{
+ "druid/sim-preset-moonkin-1204": {
+  "entry": "balance-dps",
+  "date": "2026-12-04",
+  "free": [
+   "Dreamstate",
+   "Nature's Focus"
+  ],
+  "moves": [
+   {
+    "round": 1,
+    "kind": "utility",
+    "from": "Dreamstate",
+    "to": "Improved Entangling Roots",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "interrupt"
+   },
+   {
+    "round": 2,
+    "kind": "utility",
+    "from": "Dreamstate",
+    "to": "Improved Entangling Roots",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "interrupt"
+   },
+   {
+    "round": 3,
+    "kind": "utility",
+    "from": "Nature's Focus",
+    "to": "Improved Entangling Roots",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "interrupt"
+   },
+   {
+    "round": 4,
+    "kind": "utility",
+    "from": "Nature's Focus",
+    "to": "Subtlety",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "threat"
+   },
+   {
+    "round": 5,
+    "kind": "utility",
+    "from": "Nature's Focus",
+    "to": "Subtlety",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "threat"
+   },
+   {
+    "round": 6,
+    "kind": "utility",
+    "from": "Nature's Focus",
+    "to": "Subtlety",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "threat"
+   },
+   {
+    "round": 7,
+    "kind": "utility",
+    "from": "Nature's Focus",
+    "to": "Natural Shapeshifter",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "mana"
+   }
+  ],
+  "final_seed3_same": true,
+  "start": {
+   "Balance": [
+    [
+     "Starlight Wrath",
+     5
+    ],
+    [
+     "Genesis",
+     5
+    ],
+    [
+     "Moonglow",
+     3
+    ],
+    [
+     "Moon and Stars",
+     2
+    ],
+    [
+     "Nature's Majesty",
+     2
+    ],
+    [
+     "Nature's Reach",
+     2
+    ],
+    [
+     "Nature's Splendor",
+     1
+    ],
+    [
+     "Insect Swarm",
+     1
+    ],
+    [
+     "Vengeance",
+     5
+    ],
+    [
+     "Nature's Grace",
+     1
+    ],
+    [
+     "Eclipse",
+     3
+    ],
+    [
+     "Dreamstate",
+     2
+    ],
+    [
+     "Moonkin Form",
+     1
+    ]
+   ],
+   "Feral Combat": [],
+   "Restoration": [
+    [
+     "Nature's Focus",
+     5
+    ],
+    [
+     "Heart of the Wild",
+     5
+    ],
+    [
+     "Naturalist",
+     5
+    ],
+    [
+     "Reflection",
+     3
+    ]
+   ]
+  },
+  "allocation": {
+   "Balance": [
+    [
+     "Starlight Wrath",
+     5
+    ],
+    [
+     "Genesis",
+     5
+    ],
+    [
+     "Moonglow",
+     3
+    ],
+    [
+     "Moon and Stars",
+     2
+    ],
+    [
+     "Nature's Majesty",
+     2
+    ],
+    [
+     "Nature's Reach",
+     2
+    ],
+    [
+     "Nature's Splendor",
+     1
+    ],
+    [
+     "Insect Swarm",
+     1
+    ],
+    [
+     "Vengeance",
+     5
+    ],
+    [
+     "Nature's Grace",
+     1
+    ],
+    [
+     "Eclipse",
+     3
+    ],
+    [
+     "Moonkin Form",
+     1
+    ],
+    [
+     "Improved Entangling Roots",
+     3
+    ]
+   ],
+   "Feral Combat": [],
+   "Restoration": [
+    [
+     "Heart of the Wild",
+     5
+    ],
+    [
+     "Naturalist",
+     5
+    ],
+    [
+     "Reflection",
+     3
+    ],
+    [
+     "Subtlety",
+     3
+    ],
+    [
+     "Natural Shapeshifter",
+     1
+    ]
+   ]
+  },
+  "kept_for_rotation": [
+   "Eclipse"
+  ],
+  "banned": [],
+  "dummy": [
+   640.5168350553613,
+   640.5168350553613,
+   640.5168350553613,
+   640.5168350553613,
+   640.5168350553613,
+   640.5168350553613,
+   640.5168350553613,
+   640.5168350553613
+  ],
+  "ok": true
+ }
+}

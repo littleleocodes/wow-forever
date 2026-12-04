@@ -207,6 +207,49 @@
       "sources": ["https://warcraftforever.games/talents/druid"]
     },
     {
+      "id": "balance-moonkin-sim-raid",
+      "name": "Balance — Raid (the simulator's Moonkin, Nature's Focus moved)",
+      "role": "dps",
+      "content": "raid",
+      "tier": "draft",
+      "spec": "Balance",
+      "generated": "2026-12-04",
+      "derived": "raid",
+      "preset": "Moonkin",
+      "summary": "The official simulator's own Moonkin preset (33/0/18) with its 5 **Nature's Focus** points moved (34/0/17 after the move) (nothing in a raid: they only protect Wrath and Healing Touch from pushback, which the simulator does not model and NO_RAID keeps out) into **Improved Entangling Roots** 1, **Subtlety** 3 and **Natural Shapeshifter** 1, each move the same DPS bit for bit in a full raid on seeds 1, 2 and 3 and on the training dummy. The Balance raid pick by \"simulator build first\" on the narrow re-pin (pin 496baf7f1, client 71139; the user's yes of 2026-12-04): in the page setting (the Balance True Pre-BiS list set, full raid, 10,000 fights) 878.8 DPS against 873.4 for balance-eclipse-preset-raid, +0.59% on seed 1 and +0.64% on seed 2. It keeps the simulator's **Dreamstate** 2: in a raid your Innervate goes to a healer, and Dreamstate gives you its effect as well. The simulator's model of the beta, not an in-game measurement.",
+      "allocation": {
+        "Balance": [
+          ["Starlight Wrath", 5],
+          ["Genesis", 5],
+          ["Moonglow", 3],
+          ["Moon and Stars", 2],
+          ["Nature's Majesty", 2],
+          ["Nature's Reach", 2],
+          ["Improved Entangling Roots", 1],
+          ["Nature's Splendor", 1],
+          ["Insect Swarm", 1],
+          ["Vengeance", 5],
+          ["Nature's Grace", 1],
+          ["Eclipse", 3],
+          ["Dreamstate", 2],
+          ["Moonkin Form", 1]
+        ],
+        "Feral Combat": [],
+        "Restoration": [
+          ["Heart of the Wild", 5],
+          ["Naturalist", 5],
+          ["Reflection", 3],
+          ["Natural Shapeshifter", 1],
+          ["Subtlety", 3]
+        ]
+      },
+      "core": [],
+      "flex": [],
+      "notes": ["2026-12-04: the simulator's Moonkin preset through deep-runs/credited_fillers_1120.py's exact pass (deep-runs/moonkin_fillers_1204.py; record deep-runs/m1125/step4/moonkin-fillers-1204.json); only the Nature's Focus moves taken, Dreamstate kept as raid utility (the Delegator's design answer on STOP B part 1, trash_tags.RAID_UTILITY). Raced in the page setting by deep-runs/step4b_races_1204.py, play check without a failure (deep-runs/step4b_playcheck_1204.py). Against balance-eclipse-preset-raid it lacks Improved Starfire 2 (a 15% chance for Starfire to stun, trash only) and Overgrowth 2 (two more Entangling Roots targets)."],
+      "open_questions": ["Eclipse's trigger and Wrath's weave in Forever: check the rotation's Wrath-Starfire alternation against a combat log at launch."],
+      "sources": ["https://github.com/wowsims/forever (ui/specs/druid/balance/presets.ts: Moonkin)"]
+    },
+    {
       "id": "balance-eclipse-preset-raid",
       "name": "Balance — Raid (the simulator's Moonkin, Eclipse)",
       "role": "dps",

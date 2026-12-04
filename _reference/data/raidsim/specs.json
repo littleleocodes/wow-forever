@@ -96,7 +96,7 @@
       "builds": ["fire-raid", "opt-fire-raid-raid-dps", "fire-open-raid"]
     },
     "arcane-dps": {
-      "apl_opt_raid": "_reference/data/raidsim/apls/mage/arcane-dps-raid.apl.json",
+      "apl_opt_raid": "_reference/data/raidsim/apls/mage/upstream/arcaneFireFill.apl.json",
       "apl_opt": "_reference/data/raidsim/apls/mage/arcane-dps.apl.json",
       "sim_class": "ClassMage",
       "sim_spec": "mage/dps",
@@ -125,7 +125,7 @@
       "builds": ["arcane-blast-raid", "arcane-open-raid", "arcane-fire-raid"],
       "rotation_only": true,
       "preset_names": ["Arcane Frost", "Arcane Fire"],
-      "rotation_note": "the official simulator's own arcaneFireFill rotation (2e6e77d84, trainer ranks), adopted 2026-11-20 (the independent audit's D4 and its decision that Arcane may fill with Fire: +4.5% / +4.8% on arcane-open-raid in a full raid, seeds 1 / 2; raidsim/upstream_race.py); before: upstream's arcane rotation. Rotation-only target (2026-09-27): a talent tree none of our scorer spec models covers. The rotation search tunes its rotation on the simulator's own builds for the tree (preset_names) or ours when listed; no talent calibration or optimizer runs."
+      "rotation_note": "the official simulator's own arcaneFireFill rotation (2e6e77d84, trainer ranks), also the raid rotation since 2026-12-04 (the narrow re-pin: +1.33% over our tuned arcane-dps-raid.apl.json on arcane-fire-raid in the page setting, seeds 1 and 2; the user's yes), the entry's base since 2026-11-20 (the independent audit's D4 and its decision that Arcane may fill with Fire: +4.5% / +4.8% on arcane-open-raid in a full raid, seeds 1 / 2; raidsim/upstream_race.py); before: upstream's arcane rotation. Rotation-only target (2026-09-27): a talent tree none of our scorer spec models covers. The rotation search tunes its rotation on the simulator's own builds for the tree (preset_names) or ours when listed; no talent calibration or optimizer runs."
     },
     "frostfire-raid": {
       "sim_class": "ClassMage",
@@ -1115,7 +1115,7 @@
         "extraIds": [8423],
         "mhImbueId": 20750
       },
-      "builds": ["balance-eclipse-preset-raid", "balance-moonkin-raid", "opt-balance-dps-raid-dps"],
+      "builds": ["balance-moonkin-sim-raid", "balance-eclipse-preset-raid", "balance-moonkin-raid", "opt-balance-dps-raid-dps"],
       "buffs_off": ["moonkin_aura"],
       "buffs_off_notes": {"moonkin_aura": {"why": "Moonkin Form's aura is this entry's own: the full raid's copy would make Moonkin Form read 0 in removal runs, and a Balance druid in form supplies the party's (CLAUDE.md, the buffs_off rule).", "source": "the Moonkin Form talent's tooltip (our talent text, client 1.60.1.70753; the Balance rework of push 114344 changed Moonkin Form's damage bonus, not its aura)", "checked": "checked 2026-12-03 in the pinned simulator (03b1a2c1e) and upstream's head (9fdf463ea): the class still sets the raid buff itself when it has the talent (sim/druid/druid.go sets the Moonkin aura). Re-read at every re-pin against the new code and Blizzard's hotfix list (3m checklist)."}},
       "self_buffs": {"gift_of_the_wild": true},

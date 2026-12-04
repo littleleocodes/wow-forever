@@ -1,0 +1,41 @@
+{
+ "id": "r3-druid-balance-battleground",
+ "class": "druid",
+ "tree": "Balance",
+ "kind": "repaired-1204",
+ "from": "_reference/data/duellab/seeds/r2/druid-balance-battleground.json",
+ "repair": [
+  "Improved Wrath -> Starlight Wrath (renamed)",
+  "Improved Moonfire -> Moon and Stars (renamed)",
+  "Improved Starfire 5 -> 2 (rank cap)",
+  "Moonfury 3 gone",
+  "+1 Nature's Grace (tier gating for Moonkin Form)",
+  "+1 Vengeance (tier gating for Moonkin Form)",
+  "+1 Vengeance (tier gating for Moonkin Form)",
+  "+1 Improved Entangling Roots (tier gating for Moonkin Form)",
+  "+1 Improved Entangling Roots (tier gating for Moonkin Form)",
+  "+1 Nature's Reach (tier gating for Moonkin Form)"
+ ],
+ "allocation": {
+  "Starlight Wrath": 5,
+  "Moon and Stars": 2,
+  "Moonglow": 3,
+  "Nature's Majesty": 2,
+  "Nature's Reach": 2,
+  "Improved Entangling Roots": 3,
+  "Nature's Splendor": 1,
+  "Improved Starfire": 2,
+  "Vengeance": 5,
+  "Eclipse": 3,
+  "Moonkin Form": 1,
+  "Insect Swarm": 1,
+  "Furor": 5,
+  "Feral Instinct": 3,
+  "Feral Swiftness": 2,
+  "Feral Charge": 1,
+  "Nature's Focus": 5,
+  "Natural Shapeshifter": 3,
+  "Naturalist": 1,
+  "Nature's Grace": 1
+ }
+}

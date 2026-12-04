@@ -4,28 +4,30 @@
  "guides": {
   "Balance": {
    "raid": {
-    "plan": "Balance was reworked in a later patch; this page reflects game build 71037. The rotation weaves **Wrath** to trigger **Eclipse** for **Starfire**, keeping **Moonfire** and **Insect Swarm** up: about two **Starfire** to one **Wrath**. A full guide follows the next data update.",
+    "plan": "The simulator's own Balance rotation on the simulator's Moonkin build: start two **Wrath** casts before the pull, keep **Moonfire** and **Insect Swarm** on the boss, cast **Starfire** while **Eclipse** has a charge and **Wrath** otherwise, about three **Starfire** to two **Wrath**. In the last 2.5 seconds, an instant **Moonfire**.",
     "why": [
-     "**Moonkin Form** for the whole fight: it gives all party or raid members within 45 yards 3% spell critical strike chance and doubles how often **Omen of Clarity** makes your next spell free. You cannot heal while in the form.",
-     "**Moonfire** whenever it is off the boss, then **Insect Swarm** whenever it is off: 13 and 12 casts a fight, 16% and 15% of your damage. Recast each one when it runs out, not before: recasting a running one throws away the ticks it had left.",
-     "**Starfire** while **Eclipse** is up: your **Wrath** casts build it, and the list casts **Starfire** for as long as it lasts. 44 casts a fight, 55% of your damage.",
-     "**Wrath** fills every other gap and is the cast you start before the pull: 25 casts a fight, 14% of your damage.",
-     "**Innervate** when your mana runs low: in a full raid, with Blessing of Wisdom and Mana Spring, about one fight in three."
+     "**Moonkin Form** for the whole fight: it gives all party or raid members within 45 yards 3% spell critical strike chance. You cannot heal while in the form.",
+     "**Wrath** first: the rotation starts two before the pull, timed so the first lands as the fight begins, because each landed **Wrath** gives **Eclipse** 2 charges (up to 4, for 15 seconds) and each charge makes one **Starfire** faster.",
+     "**Moonfire** whenever it has fallen off the boss, then **Insect Swarm** whenever it has fallen off, while more than 8 seconds of the fight are left: 14 and 11.5 casts a fight, 16% and 15% of your damage. Recast each one when it runs out, not before: recasting a running one throws away the ticks it had left.",
+     "**Starfire** while **Eclipse** has a charge left after the cast you are in: 44 casts a fight, 52% of your damage.",
+     "**Wrath** fills every other gap, and it goes first when **Moonfire** or **Insect Swarm** would run out during the cast, so the landing **Wrath** renews **Eclipse** before you recast the damage over time: 28 casts a fight, 17% of your damage."
     ],
     "caveats": [
      "Moving: **Starfire** needs 3 seconds standing still. Refresh **Insect Swarm** or **Moonfire** while you move, then go back to **Starfire**.",
-     "Damage taken pushes your casts back. **Nature's Focus** gives you a 14% chance a point (70% at 5 points) to ignore each push, and **Barkskin** (1-minute cooldown) stops pushback for 15 seconds without slowing your casts as it did in Classic: press it when the raid is taking damage."
+     "Damage taken pushes your casts back, and this build has no **Nature's Focus**: press **Barkskin** (1-minute cooldown, no pushback for 15 seconds) when the raid is taking damage. The alternative below keeps **Nature's Focus** for 0.6% less damage.",
+     "Five of the build's points do nothing on a boss: **Improved Entangling Roots** (Roots resists pushback), **Subtlety** 3 (less threat from your spells) and **Natural Shapeshifter** (cheaper shapeshifts). On trash they keep a Roots cast going under hits, your threat lower and your mana for a form change.",
+     "**Dreamstate** 2 does nothing in the simulator, which casts **Innervate** only on yourself (0.2 times a fight). In a raid your **Innervate** goes to a healer, and **Dreamstate** gives you its effect as well."
     ],
     "diverge": [
-     "When the boss will die before a 3-second **Starfire** can land, cast an instant **Moonfire** instead: its first hit lands at once.",
-     "In the last 10 seconds of a fight, skip a new **Insect Swarm**: most of its ticks would land on nothing.",
-     "On four or more enemies the list casts **Hurricane**: it hits every enemy in the area each second for 10 seconds.",
-     "If you end fights with mana to spare, your raid may want **Innervate** on a healer instead: it works on any target."
+     "In the last 2.5 seconds of a fight, cast **Moonfire**: its first hit lands at once, where a **Starfire** would not finish.",
+     "In the last 8 seconds, recast neither **Moonfire** nor **Insect Swarm** for their ticks: most would land on nothing.",
+     "On several enemies the list casts **Hurricane**: on 5 or more, on 3 or more with under 14 seconds left, and on 4 once **Moonfire** and **Insect Swarm** tick on every one; below that it keeps up to four **Moonfire** and **Insect Swarm** at once.",
+     "If you end fights with mana to spare, give your **Innervate** to a healer: with **Dreamstate** you get its effect as well."
     ],
     "rotations": {
-     "balance-dps": "ab3b127f4333"
+     "balance-dps": "edf6f5794bcc"
     },
-    "written": "2026-11-11"
+    "written": "2026-12-04"
    },
    "leveling": {
     "plan": "From 20 to 32 **Starfire** is your nuke whenever you can afford it, with **Moonfire** at the pull and **Wrath** to finish. From 33 (**Eclipse** 3/3) pull with an instant, then cast: **Moonfire** on the mob, **Wrath** while it runs in, then **Starfire** whenever **Eclipse** has shortened it or the mob cannot hit you, **Wrath** otherwise, and **Wrath** to finish. Eat between fights below 40% health: the tuned rules cast no heal, in a fight or between fights.",

@@ -3,13 +3,43 @@
  "note": "(d2) f, the pick table (the audit session's ruling of 2026-12-01 ~04:2x): one table every tool downstream reads, computed from the page\nrecords alone (each entry's <entry>-page.json, fresh), the stored signature verdicts and the play check.\nPer damage spec (the ML records, the weapon variants left out) and per tank (the prot-tank and feral-bear-tank pages):\n  pick = the best build of ours shown for that spec (player_page not false) that passes its stored signature verdict and its play check,\n         with its entry, rotation file, set, consumables and number; the stability rule: the current pick (the ML record's best) stays\n         unless another passing build is 0.5% ahead on both seeds;\n  next = the next best passing build of ours;\n  preset = the best simulator preset of that spec in any entry, with its number and gap;\n  presets = every simulator preset row of that spec in any entry (including those page_setting raced in a sibling family's entry\n         because the weapon-layout gate left them out of their own: gated_from), each with its seeds and gap against the pick (2026-12-03,\n         search-improvements 3w);\n  columns: the pick the page records named before (page_stat_weights --list), the ML record's best, the build the lists were made for\n           (pick_tiers.build and the True Pre-BiS block's evaluated_on), the first build of the pick's entry in specs.json.\nHealers: the healer lab's own records (heallab/deep/<class>-<spec>.json best), listed as they stand.\nEvery disagreement between the pick and any column is listed. Read-only: writes deep-runs/m1125/pick-table-1201.json and .md.",
  "table": {
   "druid|Balance": {
-   "pick": null,
-   "next": null,
+   "pick": {
+    "build": "balance-moonkin-sim-raid",
+    "entry": "balance-dps",
+    "number": 878.8,
+    "seeds": [
+     878.697603978457,
+     878.8951759285936
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/druid/upstream/balance-default.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 13933,
+     "potId": 250937,
+     "elixirIds": [
+      250343,
+      13452,
+      13454
+     ],
+     "extraIds": [
+      8423
+     ],
+     "mhImbueId": 20750
+    }
+   },
+   "next": {
+    "build": "balance-eclipse-preset-raid",
+    "entry": "balance-dps",
+    "number": 873.42
+   },
    "preset": {
     "label": "sim preset: Moonkin",
     "entry": "balance-dps",
     "number": 878.8,
-    "gap": null
+    "gap": 0.0
    },
    "presets": [
     {
@@ -21,7 +51,7 @@
       878.8951759285936
      ],
      "gated_from": null,
-     "gap": null,
+     "gap": 0.0,
      "ahead_both_seeds": false
     },
     {
@@ -33,28 +63,34 @@
       878.8951759285936
      ],
      "gated_from": null,
-     "gap": null,
+     "gap": 0.0,
      "ahead_both_seeds": false
     }
    ],
    "named_before": {
-    "build": "balance-eclipse-preset-raid",
+    "build": "balance-moonkin-sim-raid",
     "entry": "balance-dps",
     "rank": {
-     "top": "balance-eclipse-preset-raid",
+     "top": "balance-moonkin-sim-raid",
      "order": [
+      "balance-moonkin-sim-raid",
       "balance-eclipse-preset-raid",
       "opt-balance-dps-raid-dps",
       "balance-moonkin-raid",
       "opt-balance-dps-parse"
      ],
      "in_grid": [
+      "balance-moonkin-sim-raid",
       "balance-eclipse-preset-raid",
       "balance-moonkin-raid",
       "opt-balance-dps-raid-dps",
       "opt-balance-dps-parse"
      ],
      "nums": {
+      "balance-moonkin-sim-raid": {
+       "entry": "balance-dps",
+       "group": 878.8
+      },
       "balance-eclipse-preset-raid": {
        "entry": "balance-dps",
        "group": 873.42
@@ -73,6 +109,14 @@
       }
      },
      "flags": {
+      "balance-moonkin-sim-raid": {
+       "derived": "raid",
+       "preset": "Moonkin",
+       "generated": "2026-12-04",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
       "balance-eclipse-preset-raid": {
        "derived": "raid",
        "preset": "Moonkin",
@@ -115,14 +159,21 @@
      "balance-dps: balance-moonkin-raid"
     ]
    },
-   "first_in_entry": null,
+   "first_in_entry": "balance-moonkin-sim-raid",
    "candidates": [
+    {
+     "build": "balance-moonkin-sim-raid",
+     "entry": "balance-dps",
+     "number": 878.8,
+     "signature": "PASS",
+     "play": "pass"
+    },
     {
      "build": "balance-eclipse-preset-raid",
      "entry": "balance-dps",
      "number": 873.42,
      "signature": "PASS",
-     "play": "FAIL: c: Improved Starfire worth nothing and not a gate or a recorded filler; c: Overgrowth worth nothing and not a gate or a recorded filler"
+     "play": "pass"
     }
    ]
   },
@@ -1288,14 +1339,14 @@
    "pick": {
     "build": "arcane-fire-raid",
     "entry": "arcane-dps",
-    "number": 908.44,
+    "number": 920.51,
     "seeds": [
-     908.1816663469061,
-     908.6910611286206
+     920.2854928566888,
+     920.7425025932387
     ],
     "signature": "PASS",
     "play": "pass",
-    "rotation": "_reference/data/raidsim/apls/mage/arcane-dps-raid.apl.json",
+    "rotation": "_reference/data/raidsim/apls/mage/upstream/arcaneFireFill.apl.json",
     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis.gear.json",
     "consumables": {
      "flaskId": 13512,
@@ -1322,17 +1373,17 @@
    "preset": {
     "label": "sim preset: Arcane Fire",
     "entry": "arcane-dps",
-    "number": 908.44,
+    "number": 920.51,
     "gap": 0.0
    },
    "presets": [
     {
      "label": "sim preset: Arcane Fire",
      "entry": "arcane-dps",
-     "number": 908.44,
+     "number": 920.51,
      "seeds": [
-      908.1816663469061,
-      908.6910611286206
+      920.2854928566888,
+      920.7425025932387
      ],
      "gated_from": null,
      "gap": 0.0,
@@ -1347,7 +1398,7 @@
       667.6385989632015
      ],
      "gated_from": null,
-     "gap": -0.2655,
+     "gap": -0.27513,
      "ahead_both_seeds": false
     },
     {
@@ -1359,7 +1410,7 @@
       449.26067699340564
      ],
      "gated_from": null,
-     "gap": -0.50544,
+     "gap": -0.51192,
      "ahead_both_seeds": false
     },
     {
@@ -1371,7 +1422,7 @@
       396.24604659630603
      ],
      "gated_from": null,
-     "gap": -0.56388,
+     "gap": -0.5696,
      "ahead_both_seeds": false
     },
     {
@@ -1383,7 +1434,7 @@
       396.24604659630603
      ],
      "gated_from": null,
-     "gap": -0.56388,
+     "gap": -0.5696,
      "ahead_both_seeds": false
     }
    ],
@@ -1405,7 +1456,7 @@
      "nums": {
       "arcane-blast-raid": {
        "entry": "arcane-dps",
-       "group": 759.73
+       "group": 768.94
       },
       "arcane-open-raid": {
        "entry": "arcane-dps",
@@ -1413,7 +1464,7 @@
       },
       "arcane-fire-raid": {
        "entry": "arcane-dps",
-       "group": 908.44
+       "group": 920.51
       }
      },
      "flags": {
@@ -1456,7 +1507,7 @@
     {
      "build": "arcane-fire-raid",
      "entry": "arcane-dps",
-     "number": 908.44,
+     "number": 920.51,
      "signature": "PASS",
      "play": "pass"
     },
@@ -5805,6 +5856,51 @@
   }
  },
  "disagreements": [
+  {
+   "spec": "druid|Balance",
+   "column": "record best",
+   "pick": "balance-moonkin-sim-raid",
+   "other": "balance-moonkin-raid",
+   "gap": -0.16383,
+   "other_seeds": [
+    734.7393035832811,
+    734.9202125326473
+   ],
+   "pick_seeds": [
+    878.697603978457,
+    878.8951759285936
+   ]
+  },
+  {
+   "spec": "druid|Balance",
+   "column": "lists made for",
+   "pick": "balance-moonkin-sim-raid",
+   "other": "balance-moonkin-raid",
+   "gap": -0.16383,
+   "other_seeds": [
+    734.7393035832811,
+    734.9202125326473
+   ],
+   "pick_seeds": [
+    878.697603978457,
+    878.8951759285936
+   ]
+  },
+  {
+   "spec": "druid|Balance",
+   "column": "True Pre-BiS evaluated on",
+   "pick": "balance-moonkin-sim-raid",
+   "other": "balance-dps: balance-moonkin-raid",
+   "gap": -0.16383,
+   "other_seeds": [
+    734.7393035832811,
+    734.9202125326473
+   ],
+   "pick_seeds": [
+    878.697603978457,
+    878.8951759285936
+   ]
+  },
   {
    "spec": "mage|Frost",
    "column": "True Pre-BiS evaluated on",

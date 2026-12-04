@@ -1,0 +1,249 @@
+{
+ "balance": {
+  "set": "F:\\wow-forever\\_reference\\data\\raidsim\\gear_sets\\forever\\tiers\\druid-balance-prebis.gear.json",
+  "target": "Beast",
+  "fights": 10000,
+  "pin": "496baf7f1",
+  "rows": {
+   "ours": {
+    "seed1": 873.5386728893025,
+    "casts": {
+     "24977": 11.5328,
+     "9912": 27.6586,
+     "None": 47.5214,
+     "9876": 43.726,
+     "29166": 0.2996,
+     "9835": 13.9949
+    },
+    "seed2": 873.2937617709304,
+    "dps": 873.42,
+    "vs_ours": [
+     0.0,
+     0.0
+    ]
+   },
+   "moonkin": {
+    "seed1": 878.697603978457,
+    "casts": {
+     "24977": 11.5276,
+     "None": 1,
+     "9912": 27.7033,
+     "9835": 14.0103,
+     "29166": 0.1672,
+     "9876": 43.8207
+    },
+    "seed2": 878.8951759285936,
+    "dps": 878.8,
+    "vs_ours": [
+     0.00591,
+     0.00641
+    ]
+   },
+   "moonkin-repaired": {
+    "seed1": 878.697603978457,
+    "casts": {
+     "9835": 14.0103,
+     "None": 2,
+     "24977": 11.5276,
+     "9876": 43.8207,
+     "9912": 27.7033,
+     "29166": 0.1672
+    },
+    "seed2": 878.8951759285936,
+    "dps": 878.8,
+    "vs_ours": [
+     0.00591,
+     0.00641
+    ]
+   }
+  },
+  "filler_moves": [
+   {
+    "round": 1,
+    "kind": "utility",
+    "from": "Dreamstate",
+    "to": "Improved Entangling Roots",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "interrupt"
+   },
+   {
+    "round": 2,
+    "kind": "utility",
+    "from": "Dreamstate",
+    "to": "Improved Entangling Roots",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "interrupt"
+   },
+   {
+    "round": 3,
+    "kind": "utility",
+    "from": "Nature's Focus",
+    "to": "Improved Entangling Roots",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "interrupt"
+   },
+   {
+    "round": 4,
+    "kind": "utility",
+    "from": "Nature's Focus",
+    "to": "Subtlety",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "threat"
+   },
+   {
+    "round": 5,
+    "kind": "utility",
+    "from": "Nature's Focus",
+    "to": "Subtlety",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "threat"
+   },
+   {
+    "round": 6,
+    "kind": "utility",
+    "from": "Nature's Focus",
+    "to": "Subtlety",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "threat"
+   },
+   {
+    "round": 7,
+    "kind": "utility",
+    "from": "Nature's Focus",
+    "to": "Natural Shapeshifter",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "mana"
+   }
+  ],
+  "filler_free": [
+   "Dreamstate",
+   "Nature's Focus"
+  ]
+ },
+ "arcane": {
+  "set": "F:\\wow-forever\\_reference\\data\\raidsim\\gear_sets\\forever\\tiers\\mage-arcane-prebis.gear.json",
+  "target": "Beast",
+  "fights": 10000,
+  "pin": "496baf7f1",
+  "rows": {
+   "ours": {
+    "seed1": 908.1816663469043,
+    "casts": {
+     "1239700": 34.1527,
+     "12051": 0.8728,
+     "None": 1.7742,
+     "1326082": 8.7515,
+     "12043": 1.0693,
+     "10274": 12.5207,
+     "10212": 12.5207,
+     "10207": 2.6585,
+     "12042": 1.2693,
+     "18809": 10.6957,
+     "10199": 28.1471
+    },
+    "seed2": 908.6910611286226,
+    "dps": 908.44,
+    "vs_ours": [
+     0.0,
+     0.0
+    ]
+   },
+   "upstream-arcaneFireFill": {
+    "seed1": 920.2854928566874,
+    "casts": {
+     "10199": 26.0201,
+     "None": 0.6864,
+     "10274": 12.9882,
+     "1326082": 9.7865,
+     "10212": 12.9882,
+     "12043": 1.0926,
+     "12051": 0.8289,
+     "1239700": 35.0764,
+     "10207": 3.8663,
+     "18809": 9.9661,
+     "12042": 1.2591
+    },
+    "seed2": 920.7425025932358,
+    "dps": 920.51,
+    "vs_ours": [
+     0.01333,
+     0.01326
+    ]
+   }
+  },
+  "rotations": {
+   "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\mage\\arcane-dps-raid.apl.json",
+   "upstream-arcaneFireFill": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\mage\\upstream\\arcaneFireFill.apl.json"
+  }
+ },
+ "check:paladin|Retribution": {
+  "set": "F:\\wow-forever\\_reference\\data\\raidsim\\gear_sets\\forever\\tiers\\paladin-retribution-prebis.gear.json",
+  "target": "Beast",
+  "fights": 10000,
+  "pin": "496baf7f1",
+  "rows": {
+   "pick": {
+    "seed1": 938.2797512744745,
+    "casts": {
+     "20303": 1,
+     "20924": 22.0029,
+     "24239": 6.1556,
+     "None": 80.2068,
+     "20286": 6.0804,
+     "10301": 1,
+     "20920": 12.3667,
+     "10333": 17.1923,
+     "20308": 1,
+     "20968": 15.6589,
+     "20293": 11.6651
+    },
+    "seed2": 936.9406464729148,
+    "dps": 937.61,
+    "vs_pick": [
+     0.0,
+     0.0
+    ]
+   },
+   "moved": {
+    "seed1": 940.1500547487863,
+    "casts": {
+     "20924": 22.0027,
+     "20293": 11.6701,
+     "None": 1,
+     "20920": 12.3604,
+     "20308": 1,
+     "20303": 1,
+     "10301": 1,
+     "10333": 17.1897,
+     "20968": 15.6457,
+     "20286": 6.0938,
+     "24239": 6.1549
+    },
+    "seed2": 941.6555153712178,
+    "dps": 940.9,
+    "vs_pick": [
+     0.00199,
+     0.00503
+    ]
+   }
+  },
+  "start": "retribution-unsealed-wrath-raid",
+  "moves": [
+   {
+    "round": 1,
+    "move": "2 points Reverence -> Precision",
+    "gain_seed1": 0.028622645563651572,
+    "gain_seed2": 0.027974164150981418,
+    "split": "12/8/31"
+   }
+  ],
+  "entry_gear_gain": 0.028525596346058002
+ }
+}

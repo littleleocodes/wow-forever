@@ -21,6 +21,48 @@
  },
  "results": [
   {
+   "label": "balance-moonkin-sim-raid",
+   "ours": true,
+   "spec": "Balance",
+   "talents": "5532221115001321--055313",
+   "dps": {
+    "page": 878.8,
+    "seed1": 878.697603978457,
+    "seed2": 878.8951759285936
+   },
+   "raid_spell_casts": {
+    "9912": 27.7033,
+    "24977": 11.5276,
+    "29166": 0.1672,
+    "9835": 14.0103,
+    "9876": 43.8207
+   },
+   "raid_casts": {
+    "item 13968": 1.0,
+    "Wrath": 27.7033,
+    "Insect Swarm": 11.5276,
+    "Innervate": 0.1672,
+    "Moonfire": 14.0103,
+    "Starfire": 43.8207,
+    "OtherActionManaGain": 47.5646,
+    "item 250937": 2.0,
+    "item 272438": 1.0
+   },
+   "raid_shares": {
+    "Starfire": 0.5223,
+    "Wrath": 0.1674,
+    "Moonfire": 0.1614,
+    "Insect Swarm": 0.1489
+   },
+   "raid_fp": "564cae8cd2b49602",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
+    "sha": "2e3931fa71474eec",
+    "content_sha": "6b671b60e56d91ff",
+    "tier": "prebis"
+   }
+  },
+  {
    "label": "balance-eclipse-preset-raid",
    "ours": true,
    "spec": "Balance",
@@ -31,22 +73,22 @@
     "seed2": 873.2937617709304
    },
    "raid_spell_casts": {
-    "9912": 27.6586,
-    "24977": 11.5328,
     "9835": 13.9949,
+    "24977": 11.5328,
+    "9876": 43.726,
     "29166": 0.2996,
-    "9876": 43.726
+    "9912": 27.6586
    },
    "raid_casts": {
-    "item 13968": 1.0,
-    "Wrath": 27.6586,
-    "Insect Swarm": 11.5328,
-    "OtherActionManaGain": 47.5214,
     "Moonfire": 13.9949,
-    "Innervate": 0.2996,
-    "item 272438": 1.0,
+    "OtherActionManaGain": 47.5214,
+    "Insect Swarm": 11.5328,
+    "Starfire": 43.726,
     "item 250937": 2.0,
-    "Starfire": 43.726
+    "item 272438": 1.0,
+    "Innervate": 0.2996,
+    "item 13968": 1.0,
+    "Wrath": 27.6586
    },
    "raid_shares": {
     "Starfire": 0.5218,
@@ -73,18 +115,18 @@
     "seed2": 734.9202125326473
    },
    "raid_spell_casts": {
-    "24977": 11.4329,
+    "9835": 14.0698,
     "9912": 101.3424,
-    "9835": 14.0698
+    "24977": 11.4329
    },
    "raid_casts": {
-    "item 272438": 1.0,
-    "Insect Swarm": 11.4329,
-    "Wrath": 101.3424,
     "item 13968": 1.0,
-    "Moonfire": 14.0698,
     "item 250937": 2.0,
-    "OtherActionManaGain": 56.1544
+    "Moonfire": 14.0698,
+    "OtherActionManaGain": 56.1544,
+    "item 272438": 1.0,
+    "Wrath": 101.3424,
+    "Insect Swarm": 11.4329
    },
    "raid_shares": {
     "Wrath": 0.6322,
@@ -112,20 +154,20 @@
    "raid_spell_casts": {
     "9912": 24.7456,
     "9876": 39.9952,
-    "9835": 13.9099,
+    "29166": 0.0214,
     "24977": 11.3916,
-    "29166": 0.0214
+    "9835": 13.9099
    },
    "raid_casts": {
-    "Wrath": 24.7456,
     "item 13968": 1.0,
-    "item 272438": 1.0,
-    "Starfire": 39.9952,
-    "Moonfire": 13.9099,
     "OtherActionManaGain": 44.2453,
-    "Insect Swarm": 11.3916,
     "item 250937": 2.0,
-    "Innervate": 0.0214
+    "Wrath": 24.7456,
+    "Starfire": 39.9952,
+    "item 272438": 1.0,
+    "Innervate": 0.0214,
+    "Insect Swarm": 11.3916,
+    "Moonfire": 13.9099
    },
    "raid_shares": {
     "Starfire": 0.5179,
@@ -152,22 +194,22 @@
     "seed2": 878.8951759285936
    },
    "raid_spell_casts": {
-    "29166": 0.1672,
-    "24977": 11.5276,
     "9876": 43.8207,
     "9912": 27.7033,
-    "9835": 14.0103
+    "29166": 0.1672,
+    "9835": 14.0103,
+    "24977": 11.5276
    },
    "raid_casts": {
-    "OtherActionManaGain": 47.5646,
-    "Innervate": 0.1672,
-    "item 272438": 1.0,
     "item 13968": 1.0,
-    "item 250937": 2.0,
-    "Insect Swarm": 11.5276,
     "Starfire": 43.8207,
+    "OtherActionManaGain": 47.5646,
     "Wrath": 27.7033,
-    "Moonfire": 14.0103
+    "Innervate": 0.1672,
+    "Moonfire": 14.0103,
+    "Insect Swarm": 11.5276,
+    "item 272438": 1.0,
+    "item 250937": 2.0
    },
    "raid_shares": {
     "Starfire": 0.5223,
@@ -194,22 +236,22 @@
     "seed2": 878.8951759285936
    },
    "raid_spell_casts": {
-    "24977": 11.5276,
-    "29166": 0.1672,
     "9876": 43.8207,
+    "24977": 11.5276,
     "9835": 14.0103,
-    "9912": 27.7033
+    "9912": 27.7033,
+    "29166": 0.1672
    },
    "raid_casts": {
-    "Insect Swarm": 11.5276,
-    "Innervate": 0.1672,
-    "item 272438": 1.0,
-    "OtherActionManaGain": 47.5646,
-    "Starfire": 43.8207,
     "item 250937": 2.0,
+    "Starfire": 43.8207,
+    "OtherActionManaGain": 47.5646,
+    "Insect Swarm": 11.5276,
     "Moonfire": 14.0103,
     "Wrath": 27.7033,
-    "item 13968": 1.0
+    "item 272438": 1.0,
+    "item 13968": 1.0,
+    "Innervate": 0.1672
    },
    "raid_shares": {
     "Starfire": 0.5223,

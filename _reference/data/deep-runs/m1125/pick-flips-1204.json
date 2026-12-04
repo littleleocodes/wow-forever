@@ -8,11 +8,11 @@
     "number": 828.29
    },
    "after": {
-    "build": null,
-    "entry": null,
-    "number": null
+    "build": "balance-moonkin-sim-raid",
+    "entry": "balance-dps",
+    "number": 878.8
    },
-   "change": null,
+   "change": 0.06098,
    "flip": true
   },
   {
@@ -130,9 +130,9 @@
    "after": {
     "build": "arcane-fire-raid",
     "entry": "arcane-dps",
-    "number": 908.44
+    "number": 920.51
    },
-   "change": 0.00473,
+   "change": 0.01808,
    "flip": false
   },
   {
@@ -520,11 +520,11 @@
     "number": 828.29
    },
    "after": {
-    "build": null,
-    "entry": null,
-    "number": null
+    "build": "balance-moonkin-sim-raid",
+    "entry": "balance-dps",
+    "number": 878.8
    },
-   "change": null,
+   "change": 0.06098,
    "flip": true
   }
  ]

@@ -22549,7 +22549,7 @@
     "Blackstone Ring",
     "Tarnished Elven Ring",
     "Heart of Wyrmthalak",
-    "Highborne Research Tablet",
+    "Hand of Justice",
     "Blackhand Doomsaw",
     null,
     "Libram of Truth"
@@ -23355,7 +23355,7 @@
      "dungeon_drop_easy"
     ],
     "13": [
-     "quest"
+     "dungeon_drop_easy"
     ],
     "14": [
      "dungeon_drop_easy"
@@ -23785,7 +23785,10 @@
      -0.006,
      -0.00561
     ]
-   }
+   },
+   "edits": [
+    "2026-12-04: slot 13 Highborne Research Tablet (Alliance only on the 496baf7f1 database) -> Hand of Justice (11815), the best Horde trinket of the block's pool in the page setting (-0.33% / -0.33% against the Tablet on seeds 1 and 2; deep-runs/horde_tablet_1204.py, horde_tablet_apply_1204.py; the user's yes on STOP B). Nothing else in the block was re-made."
+   ]
   }
  },
  "search": {

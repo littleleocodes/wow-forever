@@ -17756,7 +17756,7 @@
     "Don Julio's Band",
     "Cutthroat's Signet",
     "Heart of Wyrmthalak",
-    "Highborne Research Tablet",
+    "Adaptive Combat Assistant",
     "Teebu's Blazing Longsword",
     "Distracting Dagger",
     "Precisely Calibrated Boomstick"
@@ -19248,7 +19248,7 @@
      "dungeon_drop_easy"
     ],
     "13": [
-     "quest"
+     "dungeon_currency"
     ],
     "14": [
      "dungeon_drop",
@@ -19341,7 +19341,7 @@
    ],
    "currency_cost": {
     "total": {
-     "Tarnished Undermine Reals": 75
+     "Tarnished Undermine Reals": 200
     }
    },
    "chosen_source": "a known positive: the full True Pre-BiS set, slot by slot for the Horde (the list's full set, swapped slot by slot (gear_lists.alternatives / pvp_alternatives, current rules))",
@@ -20218,7 +20218,10 @@
     "quiverBonus": "AncientSinewWrappedLamina",
     "pvp": true,
     "source": "Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Revered: the Alterac Valley quartermasters"
-   }
+   },
+   "edits": [
+    "2026-12-04: slot 13 Highborne Research Tablet (Alliance only on the 496baf7f1 database) -> Adaptive Combat Assistant (272437), the best Horde trinket of the block's pool in the page setting (-0.45% / -0.46% against the Tablet on seeds 1 and 2; deep-runs/horde_tablet_1204.py, horde_tablet_apply_1204.py; the user's yes on STOP B). Nothing else in the block was re-made."
+   ]
   },
   "bis-alliance": {
    "list": "True BiS",
@@ -22746,7 +22749,7 @@
     "Don Julio's Band",
     "Cutthroat's Signet",
     "Heart of Wyrmthalak",
-    "Highborne Research Tablet",
+    "Adaptive Combat Assistant",
     "Teebu's Blazing Longsword",
     "Distracting Dagger",
     "Precisely Calibrated Boomstick"
@@ -24265,7 +24268,7 @@
      "dungeon_drop_easy"
     ],
     "13": [
-     "quest"
+     "dungeon_currency"
     ],
     "14": [
      "dungeon_drop",
@@ -24358,7 +24361,7 @@
    ],
    "currency_cost": {
     "total": {
-     "Tarnished Undermine Reals": 75
+     "Tarnished Undermine Reals": 200
     }
    },
    "chosen_source": "a lower list's set",
@@ -25249,7 +25252,10 @@
     "quiverBonus": "AncientSinewWrappedLamina",
     "pvp": true,
     "source": "Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Revered: the Alterac Valley quartermasters"
-   }
+   },
+   "edits": [
+    "2026-12-04: slot 13 Highborne Research Tablet (Alliance only on the 496baf7f1 database) -> Adaptive Combat Assistant (272437), the best Horde trinket of the block's pool in the page setting (-0.45% / -0.46% against the Tablet on seeds 1 and 2; deep-runs/horde_tablet_1204.py, horde_tablet_apply_1204.py; the user's yes on STOP B). Nothing else in the block was re-made."
+   ]
   },
   "prebis-rank": {
    "list": "True Pre-BiS",

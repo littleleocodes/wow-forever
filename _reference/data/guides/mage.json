@@ -63,7 +63,7 @@
   },
   "Hybrid Arcane/Frost": {
    "raid": {
-    "plan": "Arcane-Frost is an Arcane list with a **Frostbolt** filler: keep two stacks of your **Arcane Blast** buff up, **Arcane Wrath** whenever it is ready, a free **Arcane Missiles** on every **Missile Barrage** proc, and **Frostbolt** in every gap, which rolls for the proc too. There is no cooldown to press: the build takes neither Presence of Mind nor Arcane Power. 762 DPS in a full raid, in its own entry (arcane-frost-raid, the rotation its search tuned), 16% behind the Arcane page.",
+    "plan": "Arcane-Frost is an Arcane list with a **Frostbolt** filler: keep two stacks of your **Arcane Blast** buff up, **Arcane Wrath** whenever it is ready, a free **Arcane Missiles** on every **Missile Barrage** proc, and **Frostbolt** in every gap, which rolls for the proc too. There is no cooldown to press: the build takes neither Presence of Mind nor Arcane Power. 762 DPS in a full raid, in its own entry (arcane-frost-raid, the rotation its search tuned), 17% behind the Arcane page.",
     "why": [
      "**Arcane Missiles** on **Missile Barrage** comes first: 14 casts and 29% of the damage. **Arcane Blast** gives a 40% chance per cast, **Arcane Wrath** and **Frostbolt** 20% each, so with three sources the proc is up often; it makes the next Missiles free, 2.5 seconds long and twice as dense. **Arcane Impact** adds 6% crit, **Arcane Mind** doubles the crit bonus of your Arcane spells, and **Arcane Instability** adds 3% damage and 3% crit to everything.",
      "**Arcane Blast**, 24 casts and 16%: keep its buff stacked on you. Each cast gives you 12% of your Intellect as spell damage for 18 seconds, stacking to 4, and adds 100% to its mana cost per stack; the list casts it when the buff is missing or about to run out and until it has 2 stacks, then lets **Frostbolt** fill. Adding that line was the raid search's biggest gain for this entry (+6.1%).",
@@ -73,7 +73,7 @@
      "Mana: a Demonic Rune below 80% mana (it shares its cooldown with your mana gem, and the simulator measured the rune better), a mana potion, **Arcane Concentration** at 4 points (8% free casts) and **Magic Absorption** (2% of your mana back for each spell you fully resist). With a raid's buffs the simulator almost never needed **Evocation** here (one fight in 3,000); its line fires below 20% mana with more than 25 seconds left."
     ],
     "caveats": [
-     "The Arcane page's build (the official simulator's Arcane Fire, since 2026-11-20) is the same Arcane core with Arcane's cooldowns and a Fire half: it takes Presence of Mind, Arcane Power, Pyroblast and Heating Up, casts **Fire Blast** on cooldown and a 1.5-second Pyroblast at three Heating Up stacks: 829 against 692. This page exists because the hybrid split is its own spec on these pages.",
+     "The Arcane page's build (the official simulator's Arcane Fire, since 2026-11-20) is the same Arcane core with Arcane's cooldowns and a Fire half: it takes Presence of Mind, Arcane Power, Pyroblast and Heating Up, casts **Fire Blast** on cooldown and a 1.5-second Pyroblast at three Heating Up stacks: 921 against 762. This page exists because the hybrid split is its own spec on these pages.",
      "Several targets: **Arcane Explosion**, **Blizzard** and **Cone of Cold**; the simulator fights one boss.",
      "Moving: **Fire Blast** is your only instant. Threat: **Arcane Subtlety** cuts Arcane threat by 30%; the simulator ignores threat."
     ],
@@ -84,7 +84,7 @@
     "written": "2026-11-20",
     "rotations": {
      "frost-raid": "42c56f53d8e8",
-     "arcane-dps": "bb0d0413bb3e",
+     "arcane-dps": "73fe4d121543",
      "arcane-frost-raid": "ce303d213c2f"
     }
    },
@@ -121,14 +121,14 @@
   },
   "Arcane": {
    "raid": {
-    "plan": "Arcane with a Fire filler: **Fire Blast** on every cooldown and **Pyroblast** whenever three **Heating Up** stacks make it a 1.5-second cast, between the Arcane spells: **Arcane Missiles** on every **Missile Barrage** proc, **Arcane Blast** kept at three stacks of its buff, and **Arcane Wrath**. 908 DPS in a full raid. This is the official simulator's own Arcane build and list (its Arcane Fire preset), which the page starts from since 2026-11-20; our own Arcane build (under Other builds) is 0.5% behind in the same fights.",
+    "plan": "Arcane with a Fire filler: **Fire Blast** on every cooldown and **Pyroblast** whenever three **Heating Up** stacks make it a 1.5-second cast, between the Arcane spells: **Arcane Missiles** on every **Missile Barrage** proc, **Arcane Blast** kept at three stacks of its buff, and **Arcane Wrath**. 921 DPS in a full raid. This is the official simulator's own Arcane build (its Arcane Fire preset, the page's pick since 2026-11-20) under its own list (arcaneFireFill, since 2026-12-04: 1.3% ahead of our tuned list in the same fights); our own Arcane build (under Other builds) is 1.8% behind.",
     "why": [
-     "**Pyroblast** first, at three **Heating Up** stacks (10-11 casts, 17.5% of the damage): every Fire Blast hit and every critical Fire Blast or Scorch adds a stack, each taking 25% off its cast. **Ignite** adds 40% of each Fire critical strike over 4 seconds (4%).",
-     "**Fire Blast** whenever it is ready (28 casts, 20%): a 6-second cooldown with **Improved Fire Blast**, an instant that feeds Heating Up. **Incineration** adds 10% critical chance to it, to **Arcane Blast** and to **Scorch**.",
-     "**Arcane Missiles** on **Missile Barrage** (12-13 casts, 24%): **Arcane Blast** procs it 40% of the time and **Arcane Wrath** 20%, and the proc makes the next Missiles free and twice as fast. Rank 7 is your top rank.",
-     "**Arcane Blast** to three stacks of its buff (34 casts, 19%): each cast gives you 12% of your Intellect as spell damage for 18 seconds and doubles the next one's mana cost. The list keeps three up and casts a fourth only while your mana is above a share that falls as the fight goes on.",
-     "**Arcane Wrath** whenever it is ready (8 casts, 13%), the first one made instant by **Presence of Mind**: it gains 5% of your maximum mana as spell damage. **Arcane Power** goes out with a Missile Barrage proc or Arcane Wrath.",
-     "**Scorch** is the filler when your mana is short (3 casts)."
+     "**Pyroblast** first, at three **Heating Up** stacks (10 casts, 16% of the damage): every Fire Blast hit and every critical Fire Blast or Scorch adds a stack, each taking 25% off its cast. **Ignite** adds 40% of each Fire critical strike over 4 seconds (5%).",
+     "**Fire Blast** whenever it is ready (26 casts, 17%): a 6-second cooldown with **Improved Fire Blast**, an instant that feeds Heating Up. **Incineration** adds 10% critical chance to it, to **Arcane Blast** and to **Scorch**.",
+     "**Arcane Missiles** on **Missile Barrage** (13 casts, 24%): **Arcane Blast** procs it 40% of the time and **Arcane Wrath** 20%, and the proc makes the next Missiles free and twice as fast. Rank 7 is your top rank.",
+     "**Arcane Blast** to three stacks of its buff (35 casts, 20%): each cast gives you 12% of your Intellect as spell damage for 18 seconds and doubles the next one's mana cost. The list keeps three up and casts a fourth only while your mana is above a share that falls as the fight goes on.",
+     "**Arcane Wrath** whenever it is ready (10 casts, 16%), the first one made instant by **Presence of Mind**: it gains 5% of your maximum mana as spell damage. **Arcane Power** goes out with a Missile Barrage proc or Arcane Wrath.",
+     "**Scorch** is the filler when your mana is short (4 casts)."
     ],
     "caveats": [
      "Mana: the list spends fast. Below 10% it uses your mana gem and channels **Evocation**; a fight longer than 3 minutes needs them.",
@@ -140,9 +140,9 @@
      "When mana runs short before the end, stop at three **Arcane Blast** stacks and fill with **Scorch**, as the list does below its mana line.",
      "In a fight longer than 3 minutes, use **Arcane Power** and **Presence of Mind** again when they are back."
     ],
-    "written": "2026-11-20",
+    "written": "2026-12-04",
     "rotations": {
-     "arcane-dps": "bb0d0413bb3e"
+     "arcane-dps": "73fe4d121543"
     }
    },
    "leveling": {

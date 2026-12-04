@@ -12951,7 +12951,7 @@
    "ilvl": 59.8,
    "trinkets": [
     "Heart of Wyrmthalak",
-    "Highborne Research Tablet"
+    "Hand of Justice"
    ],
    "names": [
     "Mask of the Unforgiven",
@@ -12967,7 +12967,7 @@
     "Tarnished Elven Ring",
     "Blackstone Ring",
     "Heart of Wyrmthalak",
-    "Highborne Research Tablet",
+    "Hand of Justice",
     "Barman Shanker",
     "Distracting Dagger",
     "Satyr's Bow"
@@ -13878,7 +13878,7 @@
      "dungeon_drop_easy"
     ],
     "13": [
-     "quest"
+     "dungeon_drop_easy"
     ],
     "14": [
      "dungeon_drop_easy"
@@ -14211,7 +14211,10 @@
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
    "enchant_ties": {},
    "enchant_optional": [],
-   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's"
+   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's",
+   "edits": [
+    "2026-12-04: slot 13 Highborne Research Tablet (Alliance only on the 496baf7f1 database) -> Hand of Justice (11815), the best Horde trinket of the block's pool in the page setting (-0.30% / -0.49% against the Tablet on seeds 1 and 2; deep-runs/horde_tablet_1204.py, horde_tablet_apply_1204.py; the user's yes on STOP B). Nothing else in the block was re-made."
+   ]
   },
   "prebis-rank": {
    "list": "True Pre-BiS",

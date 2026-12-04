@@ -204,3 +204,9 @@ Hargunth), Alterac Valley vendors (Gaelden Hammersmith, Grunnda Wolfheart).
 - **Short checks in a hit-starved set** (STOP B part 2a): talent_opt's short checks run in the entry's standard gear; Retribution's is
   short of hit, so the check proposed 2 points Reverence -> Precision (+2.85% there, +0.20% / +0.50% in the page's True Pre-BiS set). At
   the re-make: run the short checks in the page setting (the pick's own list set), or re-race every escalation there before it counts.
+- **The Horde Tablet swap's leftovers** (2026-12-04, horde_tablet_apply_1204.py; the user's yes on STOP B): 12 Horde blocks got Hand of
+  Justice (10) or Adaptive Combat Assistant (the two Survival lists) in the Tablet's slot, their record blocks the slot's name, kinds
+  and trinkets (an `edits` line each). gear_lists.marks today also gives five of them (the rogue Assassination, both Assassination
+  hybrids, Subtlety and Fury Easy Horde blocks) a slot-16 "type_conditioned" mark (an Elemental bonus not counted) the records lack:
+  left out of this one-slot write, and very likely missing from the other sides' blocks too. At the re-make: the marks come with the
+  lists. The page-setting race behind the swap: deep-runs/m1125/horde-tablet-1204.json (-0.03% to -0.60% against the Tablet).

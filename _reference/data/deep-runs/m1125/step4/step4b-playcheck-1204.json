@@ -1,0 +1,232 @@
+{
+ "balance": {
+  "fingerprint": "311b6ea579547404",
+  "fights": 3000,
+  "setting": "page",
+  "rotation": "_reference/data/raidsim/apls/druid/upstream/balance-default.apl.json",
+  "builds": {
+   "balance-eclipse-preset-raid": {
+    "dps": 875.02,
+    "never_cast": [
+     "priority[4] Hurricane (17402): condition never held"
+    ],
+    "abilities": [
+     "Moonkin Form: used: its casts are booked under another id (removing it changes the result)"
+    ],
+    "zero_talents": [
+     "Improved Entangling Roots 3: utility filler (interrupt)",
+     "Improved Starfire 2: trash value (your Starfire spell has a 15% chance to stun its target for 3 sec)",
+     "Nature's Focus 5: gate: tier point for Naturalist (tier 2)",
+     "Overgrowth 2: trash value (increases the maximum number of targets you may have affected by Entangling Roots by 2)"
+    ],
+    "inert_switches": [],
+    "fail": [],
+    "physical": {
+     "queued_hits": 0,
+     "white_mh_swings": 0,
+     "mh_speed": 1.0,
+     "gcd_casts": 85.6
+    },
+    "casts": {
+     "Starfire": 43.7,
+     "Wrath": 27.65,
+     "Moonfire": 13.99,
+     "Innervate": 0.3
+    },
+    "procs_and_triggered": {
+     "Insect Swarm": 11.53
+    },
+    "pet_casts": {},
+    "casts_by_id": {
+     "9876": 43.7,
+     "9912": 27.65,
+     "9835": 13.99,
+     "24977": 11.53,
+     "29166": 0.3
+    },
+    "cooldown_bound": [],
+    "explain": []
+   },
+   "moonkin-repaired-1204": {
+    "dps": 814.58,
+    "never_cast": [
+     "priority[4] Hurricane (17402): condition never held"
+    ],
+    "abilities": [
+     "Moonkin Form: used: its casts are booked under another id (removing it changes the result)"
+    ],
+    "zero_talents": [
+     "Improved Entangling Roots 3: utility filler (interrupt)",
+     "Natural Shapeshifter 1: utility filler (mana)",
+     "Subtlety 3: utility filler (threat)"
+    ],
+    "inert_switches": [],
+    "fail": [],
+    "physical": {
+     "queued_hits": 0,
+     "white_mh_swings": 0,
+     "mh_speed": 1.0,
+     "gcd_casts": 85.6
+    },
+    "casts": {
+     "Starfire": 43.24,
+     "Wrath": 27.85,
+     "Moonfire": 14.18,
+     "Innervate": 0.31
+    },
+    "procs_and_triggered": {
+     "Insect Swarm": 11.73
+    },
+    "pet_casts": {},
+    "casts_by_id": {
+     "9876": 43.24,
+     "9912": 27.85,
+     "9835": 14.18,
+     "24977": 11.73,
+     "29166": 0.31
+    },
+    "cooldown_bound": [],
+    "explain": []
+   },
+   "moonkin-repaired-keep-dreamstate-1204": {
+    "dps": 814.58,
+    "never_cast": [
+     "priority[4] Hurricane (17402): condition never held"
+    ],
+    "abilities": [
+     "Moonkin Form: used: its casts are booked under another id (removing it changes the result)"
+    ],
+    "zero_talents": [
+     "Dreamstate 2: raid utility (in a raid your Innervate goes to a healer, and this gives you its effect as well; the simulator casts Innervate only on yourself)",
+     "Improved Entangling Roots 1: utility filler (interrupt)",
+     "Natural Shapeshifter 1: utility filler (mana)",
+     "Subtlety 3: utility filler (threat)"
+    ],
+    "inert_switches": [],
+    "fail": [],
+    "physical": {
+     "queued_hits": 0,
+     "white_mh_swings": 0,
+     "mh_speed": 1.0,
+     "gcd_casts": 85.6
+    },
+    "casts": {
+     "Starfire": 43.24,
+     "Wrath": 27.85,
+     "Moonfire": 14.18,
+     "Innervate": 0.31
+    },
+    "procs_and_triggered": {
+     "Insect Swarm": 11.73
+    },
+    "pet_casts": {},
+    "casts_by_id": {
+     "9876": 43.24,
+     "9912": 27.85,
+     "9835": 14.18,
+     "24977": 11.73,
+     "29166": 0.31
+    },
+    "cooldown_bound": [],
+    "explain": []
+   }
+  },
+  "rotation_fail": [],
+  "simulator_rotation": "the entry's raid rotation is the simulator's own (balance-default.apl.json)",
+  "fail": []
+ },
+ "arcane-arcaneFireFill": {
+  "fingerprint": "7adfd0583aef5497",
+  "fights": 3000,
+  "setting": "page",
+  "rotation": "_reference/data/raidsim/apls/mage/upstream/arcaneFireFill.apl.json",
+  "builds": {
+   "arcane-fire-raid": {
+    "dps": 920.86,
+    "never_cast": [
+     "prepull[1] Read Leyline (1259705): racial (racials are off)"
+    ],
+    "abilities": [],
+    "zero_talents": [
+     "Improved Channeling 5: gate: tier point for Arcane Subtlety (tier 2)"
+    ],
+    "inert_switches": [],
+    "fail": [],
+    "physical": {
+     "queued_hits": 0,
+     "white_mh_swings": 0,
+     "mh_speed": 1.8,
+     "gcd_casts": 98.4
+    },
+    "casts": {
+     "Arcane Blast": 35.05,
+     "Fire Blast": 26.0,
+     "Arcane Missiles": 12.99,
+     "Pyroblast": 9.96,
+     "Arcane Wrath": 9.77,
+     "Scorch": 3.82,
+     "Presence of Mind": 1.09,
+     "Evocation": 0.84
+    },
+    "procs_and_triggered": {
+     "Arcane Missiles": 12.99,
+     "Arcane Power": 1.26
+    },
+    "pet_casts": {},
+    "casts_by_id": {
+     "1239700": 35.05,
+     "10199": 26.0,
+     "10212": 12.99,
+     "10274": 12.99,
+     "18809": 9.96,
+     "1326082": 9.77,
+     "10207": 3.82,
+     "12042": 1.26,
+     "12043": 1.09,
+     "12051": 0.84
+    },
+    "cooldown_bound": [
+     {
+      "spell": "Fire Blast",
+      "id": 10199,
+      "casts": 26.0,
+      "cooldown": 8.0,
+      "effective": 6.0,
+      "at_most": 31,
+      "by": [
+       "Improved Fire Blast -2 s"
+      ]
+     },
+     {
+      "spell": "Arcane Wrath",
+      "id": 1326082,
+      "casts": 9.77,
+      "cooldown": 6.0,
+      "effective": 6.0,
+      "at_most": 31
+     },
+     {
+      "spell": "Arcane Power",
+      "id": 12042,
+      "casts": 1.26,
+      "cooldown": 180.0,
+      "effective": 180.0,
+      "at_most": 2
+     },
+     {
+      "spell": "Presence of Mind",
+      "id": 12043,
+      "casts": 1.09,
+      "cooldown": 180.0,
+      "effective": 180.0,
+      "at_most": 2
+     }
+    ],
+    "explain": []
+   }
+  },
+  "rotation_fail": [],
+  "simulator_rotation": "the entry's raid rotation is the simulator's own (arcaneFireFill.apl.json)",
+  "fail": []
+ }
+}

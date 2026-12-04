@@ -2,7 +2,7 @@
 
 | spec | pick | entry | number | next | best preset (gap) | named before | record best | lists made for |
 |---|---|---|---|---|---|---|---|---|
-| druid|Balance | None | None | None | None  | sim preset: Moonkin 878.8 (+0.00%) | balance-eclipse-preset-raid | balance-moonkin-raid | balance-moonkin-raid |
+| druid|Balance | balance-moonkin-sim-raid | balance-dps | 878.8 | balance-eclipse-preset-raid 873.42 | sim preset: Moonkin 878.8 (+0.00%) | balance-moonkin-sim-raid | balance-moonkin-raid | balance-moonkin-raid |
 | druid|Feral Combat | feral-combat-open-raid | feral-cat-dps | 1030.6 | feral-combat-shifting-power-raid 1012.13 | sim preset: Cat 1018.38 (-1.19%) | feral-combat-open-raid | feral-combat-open-raid | feral-combat-open-raid |
 | druid|Feral Combat (tank) | feral-combat-bear-preset-tank | feral-bear-tank | 1.93436 | None  | sim preset: Bear 1.93436 (+0.00%) | None | None | None |
 | hunter|Beast Mastery | beast-mastery-ml-raid | bm-raid | 1053.35 | None  | sim preset: BM 1046.45 (-0.66%) | beast-mastery-ml-raid | beast-mastery-ml-raid | beast-mastery-ml-raid |
@@ -10,7 +10,7 @@
 | hunter|Hybrid Beast Mastery/Survival | beast-survival-sv-melee-preset-raid | survival-pet-raid | 1034.83 | beast-survival-open-raid 986.23 | sim preset: SV Melee 1034.83 (+0.00%) | beast-survival-sv-melee-preset-raid | beast-survival-sv-melee-preset-raid | beast-survival-sv-melee-preset-raid |
 | hunter|Marksmanship | mm-lone-wolf-raid | mm-lonewolf-raid | 1093.06 | marksmanship-lone-wolf-sim-raid 1085.79 | sim preset: MM 1085.79 (-0.66%) | mm-lone-wolf-raid | mm-lone-wolf-raid | mm-lone-wolf-raid |
 | hunter|Survival | survival-raptor-raid | survival-pet-raid | 1048.9 | melee-survival-raid 957.96 | none | survival-raptor-raid | survival-raptor-raid | survival-raptor-raid |
-| mage|Arcane | arcane-fire-raid | arcane-dps | 908.44 | arcane-open-raid 904.02 | sim preset: Arcane Fire 908.44 (+0.00%) | arcane-fire-raid | arcane-fire-raid | arcane-fire-raid |
+| mage|Arcane | arcane-fire-raid | arcane-dps | 920.51 | arcane-open-raid 904.02 | sim preset: Arcane Fire 920.51 (+0.00%) | arcane-fire-raid | arcane-fire-raid | arcane-fire-raid |
 | mage|Fire | fire-open-raid | fire-raid | 945.13 | fire-raid 924.22 | sim preset: Fire 944.71 (-0.04%) | fire-open-raid | fire-open-raid | fire-open-raid |
 | mage|Frost | frost-ml-raid | frost-raid | 853.61 | frost-med-raid 847.02 | sim preset: Frost Med 847.02 (-0.77%) | frost-ml-raid | frost-ml-raid | frost-ml-raid |
 | mage|Hybrid Arcane/Frost | arcane-frost-open-raid | arcane-frost-raid | 761.82 | frost-arcane-power-raid 752.37 | none | arcane-frost-open-raid | arcane-frost-open-raid | arcane-frost-open-raid |
@@ -39,6 +39,9 @@
 
 ## Disagreements
 
+- druid|Balance: record best is balance-moonkin-raid against the pick balance-moonkin-sim-raid (-16.38% for it; seeds [734.7393035832811, 734.9202125326473] against [878.697603978457, 878.8951759285936])
+- druid|Balance: lists made for is balance-moonkin-raid against the pick balance-moonkin-sim-raid (-16.38% for it; seeds [734.7393035832811, 734.9202125326473] against [878.697603978457, 878.8951759285936])
+- druid|Balance: True Pre-BiS evaluated on is balance-dps: balance-moonkin-raid against the pick balance-moonkin-sim-raid (-16.38% for it; seeds [734.7393035832811, 734.9202125326473] against [878.697603978457, 878.8951759285936])
 - mage|Frost: True Pre-BiS evaluated on is frost-raid: frost-med-raid against the pick frost-ml-raid (-0.77% for it; seeds [846.712363406376, 847.3205550922318] against [853.5697379781708, 853.6537472235893])
 - priest|Shadow: record best is opt-shadow-dps-raid-dps against the pick shadow-ml-raid (-0.72% for it; seeds [826.3095912691425, 826.3440524531181] against [832.0973658032902, 832.6062295726277])
 - priest|Shadow: lists made for is opt-shadow-dps-raid-dps against the pick shadow-ml-raid (-0.72% for it; seeds [826.3095912691425, 826.3440524531181] against [832.0973658032902, 832.6062295726277])
@@ -49,8 +52,8 @@
 
 ## Every preset row against the pick (3w; 0.5% ahead on both seeds marked AHEAD)
 
-- druid|Balance: sim preset: Moonkin in balance-dps: 878.8
-- druid|Balance: sim preset: Default in balance-dps: 878.8
+- druid|Balance: sim preset: Moonkin in balance-dps: 878.8 (+0.00%)
+- druid|Balance: sim preset: Default in balance-dps: 878.8 (+0.00%)
 - druid|Feral Combat: sim preset: Cat in feral-cat-dps: 1018.38 (-1.19%)
 - druid|Feral Combat: sim preset: Hybrid in feral-cat-dps: 957.24 (-7.12%)
 - druid|Feral Combat (tank): sim preset: Bear in feral-bear-tank: 1.93436 (+0.00%)
@@ -62,11 +65,11 @@
 - hunter|Hybrid Beast Mastery/Survival: sim preset: SV Melee in melee-dps: 838.54 (-18.97%)
 - hunter|Marksmanship: sim preset: MM in mm-lonewolf-raid: 1085.79 (-0.66%)
 - hunter|Marksmanship: sim preset: MM in mm-raid: 1026.13 (-6.12%)
-- mage|Arcane: sim preset: Arcane Fire in arcane-dps: 908.44 (+0.00%)
-- mage|Arcane: sim preset: Arcane Fire in fire-raid: 667.25 (-26.55%)
-- mage|Arcane: sim preset: Arcane in fire-raid: 449.28 (-50.54%)
-- mage|Arcane: sim preset: Arcane in frost-raid: 396.19 (-56.39%)
-- mage|Arcane: sim preset: Arcane Fire in frost-raid: 396.19 (-56.39%)
+- mage|Arcane: sim preset: Arcane Fire in arcane-dps: 920.51 (+0.00%)
+- mage|Arcane: sim preset: Arcane Fire in fire-raid: 667.25 (-27.51%)
+- mage|Arcane: sim preset: Arcane in fire-raid: 449.28 (-51.19%)
+- mage|Arcane: sim preset: Arcane in frost-raid: 396.19 (-56.96%)
+- mage|Arcane: sim preset: Arcane Fire in frost-raid: 396.19 (-56.96%)
 - mage|Fire: sim preset: Fire in fire-raid: 944.71 (-0.04%)
 - mage|Fire: sim preset: Fire Skyborne GT 180 in fire-raid: 936.09 (-0.96%)
 - mage|Fire: sim preset: Fire Skyborne LT 180 in fire-raid: 935.93 (-0.97%)

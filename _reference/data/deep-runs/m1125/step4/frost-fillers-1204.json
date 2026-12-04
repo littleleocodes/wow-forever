@@ -1,0 +1,221 @@
+{
+ "mage/frost-ml-raid": {
+  "entry": "frost-raid",
+  "date": "2026-12-04",
+  "free": [
+   "Arcane Resilience",
+   "Improved Channeling"
+  ],
+  "moves": [
+   {
+    "round": 1,
+    "kind": "utility",
+    "from": "Improved Channeling",
+    "to": "Arcane Resilience",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "survival"
+   },
+   {
+    "round": 2,
+    "kind": "utility",
+    "from": "Improved Channeling",
+    "to": "Arcane Resilience",
+    "seed1": 0.0,
+    "seed2": 0.0,
+    "utility": "survival"
+   }
+  ],
+  "final_seed3_same": true,
+  "start": {
+   "Arcane": [
+    [
+     "Improved Channeling",
+     4
+    ],
+    [
+     "Arcane Resilience",
+     1
+    ],
+    [
+     "Arcane Subtlety",
+     2
+    ],
+    [
+     "Magic Absorption",
+     1
+    ],
+    [
+     "Arcane Concentration",
+     5
+    ],
+    [
+     "Missile Barrage",
+     2
+    ],
+    [
+     "Arcane Meditation",
+     2
+    ]
+   ],
+   "Fire": [
+    [
+     "Incineration",
+     2
+    ]
+   ],
+   "Frost": [
+    [
+     "Improved Frostbolt",
+     5
+    ],
+    [
+     "Precision",
+     3
+    ],
+    [
+     "Ice Shards",
+     5
+    ],
+    [
+     "Frost Channeling",
+     3
+    ],
+    [
+     "Ice Lance",
+     1
+    ],
+    [
+     "Shatter",
+     3
+    ],
+    [
+     "Improved Cone of Cold",
+     3
+    ],
+    [
+     "Cold Snap",
+     1
+    ],
+    [
+     "Fingers of Frost",
+     2
+    ],
+    [
+     "Winter's Chill",
+     5
+    ],
+    [
+     "Ice Barrier",
+     1
+    ]
+   ]
+  },
+  "allocation": {
+   "Arcane": [
+    [
+     "Improved Channeling",
+     2
+    ],
+    [
+     "Arcane Resilience",
+     3
+    ],
+    [
+     "Arcane Subtlety",
+     2
+    ],
+    [
+     "Magic Absorption",
+     1
+    ],
+    [
+     "Arcane Concentration",
+     5
+    ],
+    [
+     "Missile Barrage",
+     2
+    ],
+    [
+     "Arcane Meditation",
+     2
+    ]
+   ],
+   "Fire": [
+    [
+     "Incineration",
+     2
+    ]
+   ],
+   "Frost": [
+    [
+     "Improved Frostbolt",
+     5
+    ],
+    [
+     "Precision",
+     3
+    ],
+    [
+     "Ice Shards",
+     5
+    ],
+    [
+     "Frost Channeling",
+     3
+    ],
+    [
+     "Ice Lance",
+     1
+    ],
+    [
+     "Shatter",
+     3
+    ],
+    [
+     "Improved Cone of Cold",
+     3
+    ],
+    [
+     "Cold Snap",
+     1
+    ],
+    [
+     "Fingers of Frost",
+     2
+    ],
+    [
+     "Winter's Chill",
+     5
+    ],
+    [
+     "Ice Barrier",
+     1
+    ]
+   ]
+  },
+  "kept_for_rotation": [
+   "Fingers of Frost",
+   "Ice Barrier",
+   "Winter's Chill"
+  ],
+  "banned": [],
+  "dummy": [
+   670.6525439339532,
+   670.6525439339532,
+   670.6525439339532
+  ],
+  "ok": true,
+  "check": {
+   "raid seed 1": [
+    801.1372389048703,
+    801.1372389048703
+   ],
+   "raid seed 2": [
+    800.99563064783,
+    800.99563064783
+   ]
+  }
+ }
+}

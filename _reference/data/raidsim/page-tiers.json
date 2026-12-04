@@ -203,27 +203,27 @@
    "entry": "arcane-dps",
    "tiers": {
     "prebis": {
-     "dps": 908.44,
-     "seed1": 908.1816663469061,
-     "seed2": 908.6910611286206,
+     "dps": 920.51,
+     "seed1": 920.2854928566888,
+     "seed2": 920.7425025932387,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis.gear.json",
      "content_sha": "eccfcdeee128009d",
      "target": "Beast",
      "source": "the page record (arcane-dps-page.json, 2026-12-04)"
     },
     "dungeon": {
-     "dps": 781.85,
-     "seed1": 781.7730316129091,
-     "seed2": 781.9328315892714,
+     "dps": 789.84,
+     "seed1": 790.3108168242246,
+     "seed2": 789.359840400821,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-dungeon.gear.json",
      "content_sha": "8a90817f388966bd",
      "target": "Beast",
      "source": "page_tiers.py (2026-12-04)"
     },
     "bis": {
-     "dps": 912.8,
-     "seed1": 912.1587149646188,
-     "seed2": 913.4402152917067,
+     "dps": 925.57,
+     "seed1": 925.8068008614782,
+     "seed2": 925.3260717595142,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-bis.gear.json",
      "content_sha": "05e4dfd8fd0e9fb5",
      "target": "Beast",
@@ -1175,6 +1175,39 @@
      "content_sha": "a443a40566b32de9",
      "target": "Beast",
      "reference": "prot-raid-tank",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "druid|Balance": {
+   "build": "balance-moonkin-sim-raid",
+   "entry": "balance-dps",
+   "tiers": {
+    "prebis": {
+     "dps": 878.8,
+     "seed1": 878.697603978457,
+     "seed2": 878.8951759285936,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
+     "content_sha": "6b671b60e56d91ff",
+     "target": "Beast",
+     "source": "the page record (balance-dps-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 736.91,
+     "seed1": 737.0802900878988,
+     "seed2": 736.7351197714441,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-dungeon.gear.json",
+     "content_sha": "67a421ffa7e1cd7c",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 879.71,
+     "seed1": 879.490807983241,
+     "seed2": 879.9238219737861,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-bis.gear.json",
+     "content_sha": "a7071ba74eb88a87",
+     "target": "Beast",
      "source": "page_tiers.py (2026-12-04)"
     }
    }

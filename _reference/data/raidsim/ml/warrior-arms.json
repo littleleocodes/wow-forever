@@ -17394,7 +17394,7 @@
    "ilvl": 60.4,
    "trinkets": [
     "Heart of Wyrmthalak",
-    "Highborne Research Tablet"
+    "Hand of Justice"
    ],
    "names": [
     "Fury Visor",
@@ -17410,7 +17410,7 @@
     "Blackstone Ring",
     "Engraved Band",
     "Heart of Wyrmthalak",
-    "Highborne Research Tablet",
+    "Hand of Justice",
     "Demonshear",
     null,
     "Satyr's Bow"
@@ -18232,7 +18232,7 @@
      "dungeon_drop_easy"
     ],
     "13": [
-     "quest"
+     "dungeon_drop_easy"
     ],
     "14": [
      "dungeon_drop_easy"
@@ -18944,7 +18944,10 @@
    "maker_fp": "55fd2e32b3de",
    "minutes": 1.6,
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 08a9083a0bf1, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)"
+   "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 08a9083a0bf1, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
+   "edits": [
+    "2026-12-04: slot 13 Highborne Research Tablet (Alliance only on the 496baf7f1 database) -> Hand of Justice (11815), the best Horde trinket of the block's pool in the page setting (-0.16% / -0.03% against the Tablet on seeds 1 and 2; deep-runs/horde_tablet_1204.py, horde_tablet_apply_1204.py; the user's yes on STOP B). Nothing else in the block was re-made."
+   ]
   },
   "prebis-alliance": {
    "list": "True Pre-BiS",
