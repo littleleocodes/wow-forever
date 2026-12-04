@@ -83,6 +83,8 @@ Zarla's Snack Pouch 276744 and Dragon's Call 10847 (8 files each) are now simula
       Requires Level 60, the same two reputations, 1% crit, spells pierce 5 resistance; no class line. The page's "unique" mentions are
       comments imported from Classic (2006). So the tooltip neither confirms nor refutes the category: the quantity-1 assumption stays
       (upstream's db.json is its only source), and the in-game check is "can one character wear both rings at once?".
+      DECIDED 2026-12-03 (the Delegator): the assumption stays and the in-game check is not asked (the rings need levels 55 and 60 and both
+      Exalted reputations, which the user's characters do not have); a combat log or a profile with both rings worn would settle it.
 - [ ] Onyxia's three (Master's Robe 10254, Exalted Shield 14982, Holy War Sword 15221), READ 2026-12-03 on Wowhead Forever's item pages
       (dropped-by lists): 35, 18 and 51 creatures, none of them a Forever-only creature (no id from 200000 up). The rows spread over
       Molten Core, Blackwing Lair, Zul'Gurub, both Ahn'Qiraj, Naxxramas, Upper Blackrock Spire, Stratholme, Scholomance, Kazzak, Azuregos and
@@ -90,7 +92,8 @@ Zarla's Snack Pouch 276744 and Dragon's Call 10847 (8 files each) are now simula
       the kill counts include Classic's (search-improvements 4d). The robe and the sword are also in Eternium Lockbox. No Forever-only
       source fact exists for any of them. All three are random-suffix items (db.json randomSuffixOptions 24, 34, 35; the tooltips read
       "<Random enchantment>"), which gear_opt.class_picker's fits refuses, so no maker can place them: keeping or dropping them changes no
-      set. Ruling for the Delegator and the user.
+      set. DECIDED 2026-12-03 (the Delegator): kept as they are, no ruling needed now; they are inert because no maker can place a
+      random-suffix item. If the makers ever learn random suffixes, the source question comes back.
 - [ ] Second Wind and Mark of Tyranny: an area-gated item may do nothing in a raid; read the gate before a make keeps them.
 - [ ] Infernal Lasso 219345: still absent at the head (upstream's ItemDenyList, tools/database/overrides.go:285): stays out; nothing to do.
 - [ ] The faction check: at the head, QuestieDB's links make gear_lists.faction_of read the Highborne Research Tablet as Alliance-only
@@ -120,8 +123,9 @@ database row wins over our read of the live game.
   reads "chance unknown" and the item drops to the True lists. Our facts carry Wowhead Forever's chance (29-50%). Not a change in the game:
   a pool fault of the Tablet's kind. Proposal for the re-pin (not done, needs a go): where the database's drop row has no chance and
   item-sources.json holds a drop fact for the same creature, take the fact's chance.
-- The Tablet: our own fact says side 1 (Alliance) as well; the pin's pool read it as anyone's because the database had no row. Its 12 Horde
-  rows are the faction check above (the fallback proposal waits for the user).
+- The Tablet: our own fact says side 1 (Alliance) as well; the pin's pool read it as anyone's because the database had no row. At the head
+  the Tablet flips by the database alone, so its 12 Horde files change in the re-make whether or not the faction fallback is approved; the
+  fallback (still the user's) only decides Songstone of Ironforge, Magni's Will and Royal Seal of Eldre'Thalas.
 - [ ] At the re-pin, before any make: the fix for the eight (or a ruling), then lists-final under the new pin shows 0 of these rows.
 
 ## Moved builds to read at STOP B (the smoke of 2026-12-03: full raid, 1,000 fights, seed 1, standard sets; noise under about 1%)
