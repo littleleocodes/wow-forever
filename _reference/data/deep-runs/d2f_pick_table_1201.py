@@ -6,11 +6,15 @@ Per damage spec (the ML records, the weapon variants left out) and per tank (the
          unless another passing build is 0.5% ahead on both seeds;
   next = the next best passing build of ours;
   preset = the best simulator preset of that spec in any entry, with its number and gap;
+  presets = every simulator preset row of that spec in any entry (including those page_setting raced in a sibling family's entry
+         because the weapon-layout gate left them out of their own: gated_from), each with its seeds and gap against the pick (2026-12-03,
+         search-improvements 3w);
   columns: the pick the page records named before (page_stat_weights --list), the ML record's best, the build the lists were made for
            (pick_tiers.build and the True Pre-BiS block's evaluated_on), the first build of the pick's entry in specs.json.
 Healers: the healer lab's own records (heallab/deep/<class>-<spec>.json best), listed as they stand.
 Every disagreement between the pick and any column is listed. Read-only: writes deep-runs/m1125/pick-table-1201.json and .md."""
 import json
+import os
 import pathlib
 import subprocess
 import sys
@@ -123,6 +127,12 @@ def main():
                    "next": None if not nxt else {"build": nxt["label"], "entry": nxt["entry"], "number": nxt["number"]},
                    "preset": None if not pr else {"label": pr["label"], "entry": pr["entry"], "number": pr["number"],
                                                   "gap": round(pr["number"] / pick["number"] - 1, 5) if pick and pick["number"] else None},
+                   "presets": [{"label": x["label"], "entry": x["entry"], "number": x["number"], "seeds": [x["s1"], x["s2"]],
+                                "gated_from": x.get("gated_from"),
+                                "gap": round(x["number"] / pick["number"] - 1, 5) if pick and pick["number"] else None,
+                                "ahead_both_seeds": bool(pick and all(isinstance(v, (int, float)) and v for v in (pick["s1"], pick["s2"], x["s1"], x["s2"]))
+                                                         and x["s1"] / pick["s1"] - 1 >= BAR and x["s2"] / pick["s2"] - 1 >= BAR)}
+                               for x in pres],
                    "named_before": named.get(key) if not tank else (named.get(f"{cls}|{spec}") if (named.get(f"{cls}|{spec}") or {}).get("build") in {r["label"] for r in allr} else None),
                    "record_best": rec.get("best"),
                    "lists_for": {"pick_tiers": (rec.get("pick_tiers") or {}).get("build"),
@@ -163,7 +173,8 @@ def main():
         heal[f.stem] = {"render_pick": rn.get("build"), "deep_written": (d.get("build") or {}).get("written"), "date": d.get("date"),
                         "capacity": {k: (v or {}).get("capacity") for k, v in (d.get("final") or {}).items()}}
     out = {"made": "2026-12-01", "note": __doc__, "table": table, "healers": heal, "disagreements": issues}
-    (HERE / "m1125" / "pick-table-1201.json").write_text(json.dumps(out, indent=1, ensure_ascii=False, default=str) + "\n", encoding="utf-8")
+    out_dir = pathlib.Path(os.environ.get("WOW_FOREVER_PICK_TABLE_OUT") or (HERE / "m1125"))   # a test run writes elsewhere
+    (out_dir / "pick-table-1201.json").write_text(json.dumps(out, indent=1, ensure_ascii=False, default=str) + "\n", encoding="utf-8")
     md = ["# The pick table (2026-12-01, (d2) f)", "", "| spec | pick | entry | number | next | best preset (gap) | named before | record best | lists made for |",
           "|---|---|---|---|---|---|---|---|---|"]
     for k, r in sorted(table.items()):
@@ -177,10 +188,16 @@ def main():
                                           + ("; THE LIVE PAGE SHOWS THE WRONG BUILD" if i.get("wrong_live") else "") for i in issues]
     wl = [i for i in issues if i.get("wrong_live")]
     md += ["", "## Live pages showing the wrong build (render's pick, the table's pick 0.5% ahead on both seeds and passing)", ""] +           [f"- {i['spec']}: render shows {i['other']} ({(i['gap'] or 0) * 100:+.2f}% against the pick {i['pick']}); {i['why']}" for i in wl]
+    md += ["", "## Every preset row against the pick (3w; 0.5% ahead on both seeds marked AHEAD)", ""]
+    for k, r in sorted(table.items()):
+        for x in r.get("presets") or []:
+            md.append(f"- {k}: {x['label']} in {x['entry']}" + (f" (left out of {x['gated_from']} by the gate)" if x.get("gated_from") else "")
+                      + f": {x['number']}" + (f" ({x['gap'] * 100:+.2f}%)" if x["gap"] is not None else "")
+                      + ("; AHEAD" if x["ahead_both_seeds"] else ""))
     md += ["", "## Healers (the healer lab's records; render's pick by its capacity reports)", ""] + [
         f"- {k}: render shows {v['render_pick']}; the deep search wrote {v['deep_written']} ({v['date']}); capacities "
         + ", ".join(f"{a} {c}" for a, c in v["capacity"].items()) for k, v in sorted(heal.items())]
-    (HERE / "m1125" / "pick-table-1201.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    (out_dir / "pick-table-1201.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print(f"specs {len(table)}; disagreements {len(issues)}; healers {len(heal)}")
     for i in issues:
         print("  ", i)
