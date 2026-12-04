@@ -175,12 +175,12 @@
       }
     ]
   },
-  "Improved Wrath": {
-    "note": "-0.1s/rank Wrath cast (parsed) and -10%/rank Wrath mana. Fight lab calibration [balance-dps, leveling-st] (2026-10-19, beta client 1.60.1.70425, levels 30,60): removing it costs 5.6% time per kill in the simulator (scorer said 1.8% on the same scale); leveling-st/solo-60 values scaled x1.00, the cap on effect size stops short of the target (1.2%). Other modes unchanged. Raid sim calibration [balance-dps] (2026-10-26, wowsims/forever 30f67f5d2, balance-dps, training dummy): removing it costs 1.4% DPS in the simulator (scorer said 0.2% on the same scale); raid values scaled x43.49, the cap on effect size stops short of the target (0.2%). Other modes unchanged.",
+  "Starlight Wrath": {
+    "note": "-0.1s/rank Wrath cast (parsed) and -10%/rank Wrath mana. Fight lab calibration [balance-dps, leveling-st] (2026-10-19, beta client 1.60.1.70425, levels 30,60): removing it costs 5.6% time per kill in the simulator (scorer said 1.8% on the same scale); leveling-st/solo-60 values scaled x1.00, the cap on effect size stops short of the target (1.2%). Other modes unchanged. Raid sim calibration [balance-dps] (2026-10-26, wowsims/forever 30f67f5d2, balance-dps, training dummy): removing it costs 1.4% DPS in the simulator (scorer said 0.2% on the same scale); raid values scaled x43.49, the cap on effect size stops short of the target (0.2%). Other modes unchanged. 71139 Balance rework (data refresh of 2026-12-04): Improved Wrath's cell, renamed; it also cuts Starfire's cast time by 0.1 s a rank; the fitted values are carried until the next fight-lab and raid-sim calibrations of balance-dps.",
     "effects": [
       {
         "channel": "cast_time",
-        "scope": ["ability:Wrath"],
+        "scope": ["ability:Wrath", "ability:Starfire"],
         "per_rank": 0.1,
         "values": [0.1, 0.2, 0.3, 0.4, 0.5],
         "modes": ["raid"],
@@ -188,14 +188,14 @@
       },
       {
         "channel": "cast_time",
-        "scope": ["ability:Wrath"],
+        "scope": ["ability:Wrath", "ability:Starfire"],
         "per_rank": 0.1,
         "values": [0.1, 0.2, 0.3, 0.4, 0.5],
         "modes": ["leveling-aoe", "heal", "tank"]
       },
       {
         "channel": "cast_time",
-        "scope": ["ability:Wrath"],
+        "scope": ["ability:Wrath", "ability:Starfire"],
         "per_rank": 0.1,
         "values": [0.1, 0.2, 0.3, 0.4, 0.5],
         "modes": ["leveling-st", "solo-60"],
@@ -231,6 +231,15 @@
         "values": [0.3, 0.6, 0.9, 1.2, 1.5],
         "modes": ["leveling-st", "solo-60"],
         "specs": ["balance-dps"]
+      },
+      {
+        "channel": "cast_time",
+        "scope": ["ability:Starfire"],
+        "per_rank": 0.1,
+        "values": [0.1, 0.2, 0.3, 0.4, 0.5],
+        "modes": ["leveling-st", "solo-60"],
+        "specs": ["balance-dps"],
+        "source": "parsed (71139)"
       },
       {
         "channel": "mana_cost",
@@ -247,6 +256,15 @@
         "values": [0.300017, 0.599991, 0.900009, 1.200026, 1.5],
         "modes": ["raid"],
         "specs": ["balance-dps"]
+      },
+      {
+        "channel": "cast_time",
+        "scope": ["ability:Starfire"],
+        "per_rank": 0.1,
+        "values": [0.1, 0.2, 0.3, 0.4, 0.5],
+        "modes": ["raid"],
+        "specs": ["balance-dps"],
+        "source": "parsed (71139)"
       },
       {
         "channel": "mana_cost",
@@ -647,61 +665,34 @@
     ]
   },
   "Improved Starfire": {
-    "note": "-0.1s/rank Starfire cast (parsed) and a 3%/rank stun chance (leveling). Raid sim calibration [balance-dps] (2026-10-26, wowsims/forever 30f67f5d2, balance-dps, training dummy): removing it costs 7.6% DPS in the simulator (scorer said 6.6% on the same scale); already within tolerance, raid effects split off unchanged (6.6%). Other modes unchanged.",
+    "note": "-0.1s/rank Starfire cast (parsed) and a 3%/rank stun chance (leveling). Raid sim calibration [balance-dps] (2026-10-26, wowsims/forever 30f67f5d2, balance-dps, training dummy): removing it costs 7.6% DPS in the simulator (scorer said 6.6% on the same scale); already within tolerance, raid effects split off unchanged (6.6%). Other modes unchanged. 71139 Balance rework (data refresh of 2026-12-04): 2 ranks, the stun only (8%/15%), no cast-time cut (now in Starlight Wrath): the cast-time rows are gone and the stun's utility is scaled to the new chances; the fitted values are carried until the next fight-lab and raid-sim calibrations of balance-dps.",
     "effects": [
       {
-        "channel": "cast_time",
-        "scope": ["ability:Starfire"],
-        "per_rank": 0.1,
-        "values": [0.1, 0.2, 0.3, 0.4, 0.5],
-        "modes": ["raid"],
-        "specs": ["resto-heal", "feral-cat-dps", "feral-bear-tank"]
-      },
-      {
-        "channel": "cast_time",
-        "scope": ["ability:Starfire"],
-        "per_rank": 0.1,
-        "values": [0.1, 0.2, 0.3, 0.4, 0.5],
-        "modes": ["leveling-st", "solo-60", "leveling-aoe", "heal", "tank"]
-      },
-      {
         "channel": "utility",
         "scope": ["mode:leveling"],
-        "per_rank": 0.002,
-        "values": [0.002, 0.004, 0.006, 0.008, 0.01],
+        "values": [0.005333, 0.01],
         "modes": ["raid"],
         "specs": ["resto-heal", "feral-cat-dps", "feral-bear-tank"]
       },
       {
         "channel": "utility",
         "scope": ["mode:leveling"],
-        "per_rank": 0.002,
-        "values": [0.002, 0.004, 0.006, 0.008, 0.01],
+        "values": [0.005333, 0.01],
         "modes": ["leveling-st", "solo-60", "leveling-aoe", "heal", "tank"]
       },
       {
         "channel": "utility",
         "scope": ["mode:leveling"],
-        "per_rank": 0.002,
-        "values": [0.002, 0.004, 0.006, 0.008, 0.01],
+        "values": [0.005333, 0.01],
         "modes": ["raid"],
         "specs": ["balance-dps"]
       },
       {
         "channel": "utility",
         "scope": ["mode:pvp"],
-        "per_rank": 0.003,
         "modes": ["pvp"],
         "kind": "stun",
-        "values": [0.003, 0.006, 0.009, 0.012, 0.015]
-      },
-      {
-        "channel": "cast_time",
-        "scope": ["ability:Starfire"],
-        "per_rank": 0.064503,
-        "values": [0.064503, 0.129009, 0.193511, 0.258015, 0.322517],
-        "modes": ["raid"],
-        "specs": ["balance-dps"]
+        "values": [0.008, 0.015]
       }
     ]
   },
@@ -779,7 +770,7 @@
     ]
   },
   "Eclipse": {
-    "note": "Each Wrath cuts the next 2 Starfires by 0.17s/rank: with one Wrath per two Starfires nearly every Starfire is eclipsed. Raid sim calibration (2026-09-27, ElliotWood/Forever 40be98e, balance-dps): removing it costs 0.0% DPS in the simulator (scorer said 0.6% on the same scale); raid values scaled x0.00 to match (0.0%). Other modes unchanged.",
+    "note": "Each Wrath cuts the next 2 Starfires by 0.17s/rank: with one Wrath per two Starfires nearly every Starfire is eclipsed. Raid sim calibration (2026-09-27, ElliotWood/Forever 40be98e, balance-dps): removing it costs 0.0% DPS in the simulator (scorer said 0.6% on the same scale); raid values scaled x0.00 to match (0.0%). Other modes unchanged. 71139 Balance rework (data refresh of 2026-12-04): +7/13/20% Wrath critical strike chance added at the tooltip values; the fitted values are carried until the next fight-lab and raid-sim calibrations of balance-dps.",
     "effects": [
       {
         "channel": "cast_time",
@@ -798,6 +789,29 @@
         "channel": "cast_time",
         "scope": ["ability:Starfire"],
         "values": [0.0, 0.0, 0.0],
+        "modes": ["raid"],
+        "specs": ["balance-dps"]
+      },
+      {
+        "channel": "crit",
+        "scope": ["ability:Wrath"],
+        "values": [0.07, 0.13, 0.2],
+        "source": "parsed (71139)",
+        "modes": ["raid"],
+        "specs": ["resto-heal", "feral-cat-dps", "feral-bear-tank"]
+      },
+      {
+        "channel": "crit",
+        "scope": ["ability:Wrath"],
+        "values": [0.07, 0.13, 0.2],
+        "source": "parsed (71139)",
+        "modes": ["leveling-st", "solo-60", "leveling-aoe", "heal", "tank"]
+      },
+      {
+        "channel": "crit",
+        "scope": ["ability:Wrath"],
+        "values": [0.07, 0.13, 0.2],
+        "source": "parsed (71139)",
         "modes": ["raid"],
         "specs": ["balance-dps"]
       }
@@ -870,7 +884,7 @@
     ]
   },
   "Moonkin Form": {
-    "note": "+3% crit for the party (and you), +360% item armor, and (beta) Omen of Clarity triggers twice as often (~+3% mana): caster survivability while leveling. Raid sim calibration [balance-dps] (2026-10-26, wowsims/forever 30f67f5d2, balance-dps, training dummy): removing it costs 7.6% DPS in the simulator (scorer said 7.9% on the same scale); already within tolerance, raid effects split off unchanged (7.9%). Other modes unchanged.",
+    "note": "+3% crit for the party (and you), +360% item armor, and (beta) Omen of Clarity triggers twice as often (~+3% mana): caster survivability while leveling. Raid sim calibration [balance-dps] (2026-10-26, wowsims/forever 30f67f5d2, balance-dps, training dummy): removing it costs 7.6% DPS in the simulator (scorer said 7.9% on the same scale); already within tolerance, raid effects split off unchanged (7.9%). Other modes unchanged. 71139 Balance rework (data refresh of 2026-12-04): the form now gives +10% Arcane and Nature damage (Moonfury's 5/5 before; the Moonfury rows moved here); the fitted values are carried until the next fight-lab and raid-sim calibrations of balance-dps.",
     "effects": [
       {
         "channel": "crit",
@@ -944,6 +958,29 @@
         "channel": "sustain",
         "scope": ["all"],
         "values": [0.015],
+        "modes": ["raid"],
+        "specs": ["balance-dps"]
+      },
+      {
+        "channel": "dmg",
+        "scope": ["school:arcane", "school:nature"],
+        "values": [0.1],
+        "source": "parsed (71139)",
+        "modes": ["raid"],
+        "specs": ["resto-heal", "feral-cat-dps", "feral-bear-tank"]
+      },
+      {
+        "channel": "dmg",
+        "scope": ["school:arcane", "school:nature"],
+        "values": [0.1],
+        "source": "parsed (71139)",
+        "modes": ["leveling-st", "solo-60", "leveling-aoe", "heal", "tank"]
+      },
+      {
+        "channel": "dmg",
+        "scope": ["school:arcane", "school:nature"],
+        "values": [0.1],
+        "source": "parsed (71139)",
         "modes": ["raid"],
         "specs": ["balance-dps"]
       }
@@ -3253,8 +3290,8 @@
       }
     ]
   },
-  "Improved Moonfire": {
-    "note": "Parsed values kept for the other modes; raid values fitted to the community simulator. Fight lab calibration [balance-dps, leveling-st] (2026-10-19, beta client 1.60.1.70425, levels 30,60): removing it costs 2.6% time per kill in the simulator (scorer said 3.0% on the same scale); already within tolerance, leveling-st/solo-60 effects split off unchanged (3.0%). Other modes unchanged. Raid sim calibration [balance-dps] (2026-10-26, wowsims/forever 30f67f5d2, balance-dps, training dummy): removing it costs 2.9% DPS in the simulator (scorer said 3.4% on the same scale); already within tolerance, raid effects split off unchanged (3.4%). Other modes unchanged.",
+  "Moon and Stars": {
+    "note": "Parsed values kept for the other modes; raid values fitted to the community simulator. Fight lab calibration [balance-dps, leveling-st] (2026-10-19, beta client 1.60.1.70425, levels 30,60): removing it costs 2.6% time per kill in the simulator (scorer said 3.0% on the same scale); already within tolerance, leveling-st/solo-60 effects split off unchanged (3.0%). Other modes unchanged. Raid sim calibration [balance-dps] (2026-10-26, wowsims/forever 30f67f5d2, balance-dps, training dummy): removing it costs 2.9% DPS in the simulator (scorer said 3.4% on the same scale); already within tolerance, raid effects split off unchanged (3.4%). Other modes unchanged. 71139 Balance rework (data refresh of 2026-12-04): Improved Moonfire's cell, renamed, the same Moonfire numbers; its chance that Starfire loses no casting time to a hit is not modelled here; the fitted values are carried until the next fight-lab and raid-sim calibrations of balance-dps.",
     "effects": [
       {
         "channel": "dmg",
@@ -3330,34 +3367,6 @@
         "channel": "crit",
         "scope": ["ability:Moonfire"],
         "values": [0.05, 0.1],
-        "source": "parsed",
-        "modes": ["raid"],
-        "specs": ["balance-dps"]
-      }
-    ]
-  },
-  "Moonfury": {
-    "note": "Parsed values kept for the other modes; raid values fitted to the community simulator. Raid sim calibration [balance-dps] (2026-10-26, wowsims/forever 30f67f5d2, balance-dps, training dummy): removing it costs 10.0% DPS in the simulator (scorer said 10.0% on the same scale); already within tolerance, raid effects split off unchanged (10.0%). Other modes unchanged.",
-    "effects": [
-      {
-        "channel": "dmg",
-        "scope": ["school:arcane", "school:nature"],
-        "values": [0.02, 0.04, 0.06, 0.08, 0.1],
-        "source": "parsed",
-        "modes": ["raid"],
-        "specs": ["resto-heal", "feral-cat-dps", "feral-bear-tank"]
-      },
-      {
-        "channel": "dmg",
-        "scope": ["school:arcane", "school:nature"],
-        "values": [0.02, 0.04, 0.06, 0.08, 0.1],
-        "source": "parsed",
-        "modes": ["leveling-st", "solo-60", "leveling-aoe", "heal", "tank"]
-      },
-      {
-        "channel": "dmg",
-        "scope": ["school:arcane", "school:nature"],
-        "values": [0.02, 0.04, 0.06, 0.08, 0.1],
         "source": "parsed",
         "modes": ["raid"],
         "specs": ["balance-dps"]

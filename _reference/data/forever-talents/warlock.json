@@ -1,15 +1,15 @@
 {
   "slug": "warlock",
   "name": "Warlock",
-  "build": "1.60.1.70753",
-  "captured": "2026-11-03",
+  "build": "1.60.1.71139",
+  "captured": "2026-12-04",
   "tooltip_level": 60,
-  "source": "World of Warcraft: Forever beta client, build 1.60.1.70753: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-11-03, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo).",
+  "source": "World of Warcraft: Forever beta client, build 1.60.1.71139: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-11-27, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71139 with its hotfix caches); talents the export lacks take Wowhead's tooltip.",
   "sources": {
     "talentsforever": {
       "url": "https://talentsforever.com/data.json",
-      "generated": "2026-11-03",
-      "build": "1.60.1.70753",
+      "generated": "2026-11-27",
+      "build": "1.60.1.71139",
       "license": "CC-BY-4.0",
       "attribution": "Data from talentsforever.com (https://talentsforever.com)"
     },
@@ -24,6 +24,11 @@
       "url": "https://warcraftforever.games/talents/warlock",
       "build": "1.60.1.70205",
       "captured": "2026-10-04"
+    },
+    "simulator_trees": {
+      "path": "wowsims/forever ui/sim/talents/trees",
+      "build": "1.60.1.71139",
+      "note": "tree structure (positions, rank caps, prerequisites) from the simulator's live-client trees"
     }
   },
   "removed_since_demo": [],
@@ -32,12 +37,10 @@
       "tree": "Affliction",
       "from": "Malediction",
       "to": "Grim Reach",
-      "build": "1.60.1.70753"
+      "build": "1.60.1.71139"
     }
   ],
-  "merge_notes": [
-    "live hotfix of 2026-11-10 written into Wrack (hotfix_text.py; source https://us.forums.blizzard.com/en/wow/t/2403040, https://www.wowhead.com/forever/spell=1316697; applied 2026-11-16)"
-  ],
+  "merge_notes": [],
   "trees": [
     {
       "id": "affliction",
@@ -134,9 +137,9 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "renamed from Malediction in build 1.60.1.70753",
-            "max rank 5 -> 2 in build 1.60.1.70753",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2)"
+            "renamed from Malediction in build 1.60.1.71139",
+            "max rank 5 -> 2 in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)"
           ]
         },
         {
@@ -173,7 +176,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -219,7 +222,7 @@
           "diff": [
             "max rank 5 → 3",
             "tooltip changed",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -341,12 +344,20 @@
           "icon": "spell_shadow_lifedrain02",
           "maxRank": 3,
           "ranks": [
+            "Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by 4% per each of your Corruption, Siphon Life, and Bane of Agony effects active on the target, up to a maximum increase of 12%.",
+            "Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by 8% per each of your Corruption, Siphon Life, and Bane of Agony effects active on the target, up to a maximum increase of 24%.",
+            "Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by 12% per each of your Corruption, Siphon Life, and Bane of Agony effects active on the target, up to a maximum increase of 36%."
+          ],
+          "status": "new",
+          "ranks_prev": [
             "Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by 4% per each of your other Affliction effects active on the target, up to a maximum increase of 12%.",
             "Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by 8% per each of your other Affliction effects active on the target, up to a maximum increase of 24%.",
             "Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by 12% per each of your other Affliction effects active on the target, up to a maximum increase of 36%."
           ],
-          "status": "new",
-          "diff": []
+          "ranks_prev_build": "1.60.1.70205",
+          "diff": [
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
+          ]
         },
         {
           "id": "affliction/shadow-mastery",
@@ -381,7 +392,7 @@
           "diff": [
             "tooltip changed",
             "was Affliction row 6, col 2",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -400,24 +411,11 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.70753 (ranks 1)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1)"
           ],
           "prereq": {
             "id": "affliction/siphon-life",
             "rank": 1
-          },
-          "hotfix": {
-            "date": "2026-11-10",
-            "sources": [
-              "https://us.forums.blizzard.com/en/wow/t/2403040",
-              "https://www.wowhead.com/forever/spell=1316697"
-            ],
-            "ranks": [
-              1
-            ],
-            "before": {
-              "1": "Tears the target apart from within, inflicting 86 Shadow damage every 1 sec and increasing the damage they take from your other Shadow damage over time effects by 10% for 6 sec."
-            }
           }
         }
       ],
@@ -627,7 +625,7 @@
           "diff": [
             "tooltip changed",
             "was Demonology row 5, col 2",
-            "tooltip changed in build 1.60.1.70753 (ranks 1)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1)"
           ]
         },
         {
@@ -703,7 +701,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -842,7 +840,7 @@
           "diff": [
             "tooltip changed",
             "was Destruction row 4, col 2",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)"
           ]
         },
         {
@@ -1012,7 +1010,7 @@
           "diff": [
             "tooltip changed",
             "was Destruction row 3, col 4",
-            "tooltip changed in build 1.60.1.70753 (ranks 1)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1)"
           ]
         },
         {
@@ -1041,7 +1039,7 @@
           "diff": [
             "max rank 2 → 3",
             "tooltip changed",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -1080,7 +1078,7 @@
           "diff": [
             "tooltip changed",
             "was Destruction row 7, col 2",
-            "tooltip changed in build 1.60.1.70753 (ranks 1)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1)"
           ]
         },
         {
@@ -1163,7 +1161,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -1182,7 +1180,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.70753 (ranks 1)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1)"
           ],
           "prereq": {
             "id": "destruction/bane-of-havoc",

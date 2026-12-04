@@ -1,5 +1,11 @@
 {
  "type": "TypeAPL",
+ "simple": {
+  "specRotationJson": "{}",
+  "cooldowns": {
+   "hpPercentForDefensives": 0.4
+  }
+ },
  "prepullActions": [
   {
    "action": {
@@ -146,16 +152,29 @@
    "notes": "Activate the equipped MCP once in melee",
    "action": {
     "condition": {
-     "cmp": {
-      "op": "OpLe",
-      "lhs": {
-       "unitDistance": {}
-      },
-      "rhs": {
-       "const": {
-        "val": "5"
+     "and": {
+      "vals": [
+       {
+        "spellIsKnown": {
+         "spellId": {
+          "itemId": 9449
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpLe",
+         "lhs": {
+          "unitDistance": {}
+         },
+         "rhs": {
+          "const": {
+           "val": "5"
+          }
+         }
+        }
        }
-      }
+      ]
      }
     },
     "castSpell": {
@@ -185,6 +204,14 @@
      "spellId": {
       "spellId": 22812
      }
+    }
+   }
+  },
+  {
+   "notes": "Use equipped defensive trinkets when health falls",
+   "action": {
+    "groupReference": {
+     "groupName": "Reactive defensive trinkets"
     }
    }
   },
@@ -293,6 +320,13 @@
      "and": {
       "vals": [
        {
+        "spellIsKnown": {
+         "spellId": {
+          "itemId": 9421
+         }
+        }
+       },
+       {
         "selectedConjured": {
          "conjuredId": {
           "itemId": 9421
@@ -334,17 +368,17 @@
    }
   },
   {
-   "notes": "Use Frenzied Regeneration at the low-health threshold",
+   "notes": "Use Frenzied Regeneration at 28% health or lower",
    "action": {
     "condition": {
      "cmp": {
-      "op": "OpLt",
+      "op": "OpLe",
       "lhs": {
        "currentHealthPercent": {}
       },
       "rhs": {
        "const": {
-        "val": "25%"
+        "val": "28%"
        }
       }
      }
@@ -352,47 +386,6 @@
     "castSpell": {
      "spellId": {
       "spellId": 22842
-     }
-    }
-   }
-  },
-  {
-   "notes": "Use Enrage when rage is below Lacerate\u2019s cost",
-   "action": {
-    "condition": {
-     "and": {
-      "vals": [
-       {
-        "spellIsKnown": {
-         "spellId": {
-          "spellId": 1235827
-         }
-        }
-       },
-       {
-        "gcdIsReady": {}
-       },
-       {
-        "cmp": {
-         "op": "OpLt",
-         "lhs": {
-          "currentRage": {}
-         },
-         "rhs": {
-          "spellCurrentCost": {
-           "spellId": {
-            "spellId": 1235827
-           }
-          }
-         }
-        }
-       }
-      ]
-     }
-    },
-    "castSpell": {
-     "spellId": {
-      "spellId": 5229
      }
     }
    }
@@ -419,12 +412,16 @@
        {
         "spellIsKnown": {
          "spellId": {
-          "spellId": 9907
+          "spellId": 9907,
+          "rank": 4
          }
         }
        },
        {
         "auraShouldRefresh": {
+         "sourceUnit": {
+          "type": "CurrentTarget"
+         },
          "auraId": {
           "spellId": 9907
          },
@@ -432,9 +429,6 @@
           "const": {
            "val": "0s"
           }
-         },
-         "sourceUnit": {
-          "type": "CurrentTarget"
          }
         }
        }
@@ -443,7 +437,8 @@
     },
     "castSpell": {
      "spellId": {
-      "spellId": 9907
+      "spellId": 9907,
+      "rank": 4
      }
     }
    }
@@ -462,7 +457,8 @@
     },
     "castSpell": {
      "spellId": {
-      "spellId": 9898
+      "spellId": 9898,
+      "rank": 5
      }
     }
    }
@@ -473,52 +469,108 @@
     "condition": {
      "spellIsKnown": {
       "spellId": {
-       "spellId": 1238070
+       "spellId": 1238070,
+       "rank": 3
       }
      }
     },
     "castSpell": {
      "spellId": {
-      "spellId": 1238070
+      "spellId": 1238070,
+      "rank": 3
      }
     }
    }
   },
   {
-   "notes": "Build or refresh Lacerate when no higher-priority attack needs the global",
-   "action": {
-    "castSpell": {
-     "spellId": {
-      "spellId": 1235827
-     }
-    }
-   }
-  },
-  {
-   "notes": "Queue Maul with enough rage left for a nearby Primal Bite",
+   "notes": "Build or refresh Lacerate when no higher-priority attack needs the global and bleeds can land",
    "action": {
     "condition": {
      "and": {
       "vals": [
        {
-        "cmp": {
-         "op": "OpGe",
-         "lhs": {
-          "currentRage": {}
-         },
-         "rhs": {
-          "variableRef": {
-           "name": "Maul minimum rage"
+        "spellIsKnown": {
+         "spellId": {
+          "spellId": 1235827,
+          "rank": 3
+         }
+        }
+       },
+       {
+        "not": {
+         "val": {
+          "targetIsBleedImmune": {}
+         }
+        }
+       }
+      ]
+     }
+    },
+    "castSpell": {
+     "spellId": {
+      "spellId": 1235827,
+      "rank": 3
+     }
+    }
+   }
+  },
+  {
+   "notes": "Use Swipe when Lacerate is unavailable, or against bleed-immune targets with enough rage",
+   "action": {
+    "condition": {
+     "or": {
+      "vals": [
+       {
+        "not": {
+         "val": {
+          "spellIsKnown": {
+           "spellId": {
+            "spellId": 1235827,
+            "rank": 3
+           }
           }
          }
         }
        },
        {
-        "variableRef": {
-         "name": "Maul leaves rage for a nearby Primal Bite"
+        "and": {
+         "vals": [
+          {
+           "targetIsBleedImmune": {}
+          },
+          {
+           "cmp": {
+            "op": "OpGe",
+            "lhs": {
+             "currentRage": {}
+            },
+            "rhs": {
+             "variableRef": {
+              "name": "Bleed-immune Swipe minimum rage"
+             }
+            }
+           }
+          }
+         ]
         }
        }
       ]
+     }
+    },
+    "castSpell": {
+     "spellId": {
+      "spellId": 9908,
+      "rank": 5
+     }
+    }
+   }
+  },
+  {
+   "notes": "Queue Maul when affordable, leaving rage for a nearby Primal Bite",
+   "action": {
+    "condition": {
+     "variableRef": {
+      "name": "Maul leaves rage for a nearby Primal Bite"
      }
     },
     "castSpell": {
@@ -529,143 +581,210 @@
    }
   }
  ],
- "simple": {
-  "cooldowns": {
-   "hpPercentForDefensives": 0.4
-  }
- },
  "groups": [
   {
-   "name": "Optional on-use items",
+   "name": "Reactive defensive trinkets",
    "actions": [
     {
-     "notes": "Enable Earthstrike when equipped",
+     "notes": "Use Vigilance Charm at 40% health or lower; avoid Barkskin overlap above 30%",
      "action": {
       "condition": {
-       "spellIsKnown": {
-        "spellId": {
-         "itemId": 21180
-        }
+       "and": {
+        "vals": [
+         {
+          "spellIsKnown": {
+           "spellId": {
+            "itemId": 18370
+           }
+          }
+         },
+         {
+          "cmp": {
+           "op": "OpLe",
+           "lhs": {
+            "currentHealthPercent": {}
+           },
+           "rhs": {
+            "const": {
+             "val": "40%"
+            }
+           }
+          }
+         },
+         {
+          "or": {
+           "vals": [
+            {
+             "not": {
+              "val": {
+               "auraIsActive": {
+                "auraId": {
+                 "spellId": 22812
+                }
+               }
+              }
+             }
+            },
+            {
+             "cmp": {
+              "op": "OpLe",
+              "lhs": {
+               "currentHealthPercent": {}
+              },
+              "rhs": {
+               "const": {
+                "val": "30%"
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        ]
        }
       },
       "castSpell": {
        "spellId": {
-        "itemId": 21180
+        "itemId": 18370
        }
       }
-     },
-     "hide": true
+     }
     },
     {
-     "notes": "Enable Slayer\u2019s Crest when equipped",
+     "notes": "Use Defiler's Talisman at 50% health or lower; avoid Barkskin overlap above 30%",
      "action": {
       "condition": {
-       "spellIsKnown": {
-        "spellId": {
-         "itemId": 23041
-        }
+       "and": {
+        "vals": [
+         {
+          "spellIsKnown": {
+           "spellId": {
+            "itemId": 20072
+           }
+          }
+         },
+         {
+          "cmp": {
+           "op": "OpLe",
+           "lhs": {
+            "currentHealthPercent": {}
+           },
+           "rhs": {
+            "const": {
+             "val": "50%"
+            }
+           }
+          }
+         },
+         {
+          "or": {
+           "vals": [
+            {
+             "not": {
+              "val": {
+               "auraIsActive": {
+                "auraId": {
+                 "spellId": 22812
+                }
+               }
+              }
+             }
+            },
+            {
+             "cmp": {
+              "op": "OpLe",
+              "lhs": {
+               "currentHealthPercent": {}
+              },
+              "rhs": {
+               "const": {
+                "val": "30%"
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        ]
        }
       },
       "castSpell": {
        "spellId": {
-        "itemId": 23041
+        "itemId": 20072
        }
       }
-     },
-     "hide": true
+     }
     },
     {
-     "notes": "Enable Badge of the Swarmguard when equipped",
+     "notes": "Use Arathor's Talisman at 50% health or lower; avoid Barkskin overlap above 30%",
      "action": {
       "condition": {
-       "spellIsKnown": {
-        "spellId": {
-         "itemId": 21670
-        }
+       "and": {
+        "vals": [
+         {
+          "spellIsKnown": {
+           "spellId": {
+            "itemId": 20071
+           }
+          }
+         },
+         {
+          "cmp": {
+           "op": "OpLe",
+           "lhs": {
+            "currentHealthPercent": {}
+           },
+           "rhs": {
+            "const": {
+             "val": "50%"
+            }
+           }
+          }
+         },
+         {
+          "or": {
+           "vals": [
+            {
+             "not": {
+              "val": {
+               "auraIsActive": {
+                "auraId": {
+                 "spellId": 22812
+                }
+               }
+              }
+             }
+            },
+            {
+             "cmp": {
+              "op": "OpLe",
+              "lhs": {
+               "currentHealthPercent": {}
+              },
+              "rhs": {
+               "const": {
+                "val": "30%"
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        ]
        }
       },
       "castSpell": {
        "spellId": {
-        "itemId": 21670
+        "itemId": 20071
        }
       }
-     },
-     "hide": true
+     }
     },
     {
-     "notes": "Enable Jom Gabbar when equipped",
-     "action": {
-      "condition": {
-       "spellIsKnown": {
-        "spellId": {
-         "spellId": 29602
-        }
-       }
-      },
-      "castSpell": {
-       "spellId": {
-        "spellId": 29602
-       }
-      }
-     },
-     "hide": true
-    },
-    {
-     "notes": "Enable Kiss of the Spider when equipped",
-     "action": {
-      "condition": {
-       "spellIsKnown": {
-        "spellId": {
-         "itemId": 22954
-        }
-       }
-      },
-      "castSpell": {
-       "spellId": {
-        "itemId": 22954
-       }
-      }
-     },
-     "hide": true
-    },
-    {
-     "notes": "Enable Molten Heart of the Mountain when equipped",
-     "action": {
-      "condition": {
-       "spellIsKnown": {
-        "spellId": {
-         "itemId": 249470
-        }
-       }
-      },
-      "castSpell": {
-       "spellId": {
-        "itemId": 249470
-       }
-      }
-     },
-     "hide": true
-    },
-    {
-     "notes": "Enable Flamebreak Talisman when equipped",
-     "action": {
-      "condition": {
-       "spellIsKnown": {
-        "spellId": {
-         "itemId": 280071
-        }
-       }
-      },
-      "castSpell": {
-       "spellId": {
-        "itemId": 280071
-       }
-      }
-     },
-     "hide": true
-    },
-    {
-     "notes": "Enable Adaptive Combat Assistant at 40% health or lower",
+     "notes": "Use Adaptive Combat Assistant at 20% health or lower",
      "action": {
       "condition": {
        "and": {
@@ -685,7 +804,7 @@
            },
            "rhs": {
             "const": {
-             "val": "40%"
+             "val": "20%"
             }
            }
           }
@@ -698,10 +817,141 @@
         "itemId": 272437
        }
       }
-     },
-     "hide": true
+     }
+    }
+   ]
+  },
+  {
+   "name": "Optional on-use items",
+   "actions": [
+    {
+     "hide": true,
+     "notes": "Enable Earthstrike when equipped",
+     "action": {
+      "condition": {
+       "spellIsKnown": {
+        "spellId": {
+         "itemId": 21180
+        }
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "itemId": 21180
+       }
+      }
+     }
     },
     {
+     "hide": true,
+     "notes": "Enable Slayer\u2019s Crest when equipped",
+     "action": {
+      "condition": {
+       "spellIsKnown": {
+        "spellId": {
+         "itemId": 23041
+        }
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "itemId": 23041
+       }
+      }
+     }
+    },
+    {
+     "hide": true,
+     "notes": "Enable Badge of the Swarmguard when equipped",
+     "action": {
+      "condition": {
+       "spellIsKnown": {
+        "spellId": {
+         "itemId": 21670
+        }
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "itemId": 21670
+       }
+      }
+     }
+    },
+    {
+     "hide": true,
+     "notes": "Enable Jom Gabbar when equipped",
+     "action": {
+      "condition": {
+       "spellIsKnown": {
+        "spellId": {
+         "spellId": 29602
+        }
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "spellId": 29602
+       }
+      }
+     }
+    },
+    {
+     "hide": true,
+     "notes": "Enable Kiss of the Spider when equipped",
+     "action": {
+      "condition": {
+       "spellIsKnown": {
+        "spellId": {
+         "itemId": 22954
+        }
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "itemId": 22954
+       }
+      }
+     }
+    },
+    {
+     "hide": true,
+     "notes": "Enable Molten Heart of the Mountain when equipped",
+     "action": {
+      "condition": {
+       "spellIsKnown": {
+        "spellId": {
+         "itemId": 249470
+        }
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "itemId": 249470
+       }
+      }
+     }
+    },
+    {
+     "hide": true,
+     "notes": "Enable Flamebreak Talisman when equipped",
+     "action": {
+      "condition": {
+       "spellIsKnown": {
+        "spellId": {
+         "itemId": 280071
+        }
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "itemId": 280071
+       }
+      }
+     }
+    },
+    {
+     "hide": true,
      "notes": "Enable Smoking Heart of the Mountain at 40% health or lower",
      "action": {
       "condition": {
@@ -735,10 +985,10 @@
         "itemId": 11811
        }
       }
-     },
-     "hide": true
+     }
     },
     {
+     "hide": true,
      "notes": "Enable Arena Grand Master at 40% health or lower",
      "action": {
       "condition": {
@@ -772,8 +1022,7 @@
         "itemId": 19024
        }
       }
-     },
-     "hide": true
+     }
     }
    ]
   }
@@ -796,10 +1045,10 @@
    }
   },
   {
-   "name": "Maul minimum rage",
+   "name": "Bleed-immune Swipe minimum rage",
    "value": {
     "const": {
-     "val": "20"
+     "val": "30"
     }
    }
   },
@@ -812,6 +1061,9 @@
        "not": {
         "val": {
          "auraShouldRefresh": {
+          "sourceUnit": {
+           "type": "CurrentTarget"
+          },
           "auraId": {
            "spellId": 9898
           },
@@ -919,7 +1171,8 @@
         "val": {
          "spellIsKnown": {
           "spellId": {
-           "spellId": 1238070
+           "spellId": 1238070,
+           "rank": 3
           }
          }
         }
@@ -931,7 +1184,8 @@
         "lhs": {
          "spellTimeToReady": {
           "spellId": {
-           "spellId": 1238070
+           "spellId": 1238070,
+           "rank": 3
           }
          }
         },
@@ -955,7 +1209,8 @@
            "spellCurrentCost": {
             "spellId": {
              "spellId": 9881,
-             "tag": 1
+             "tag": 1,
+             "rank": 7
             }
            }
           }
@@ -964,7 +1219,8 @@
         "rhs": {
          "spellCurrentCost": {
           "spellId": {
-           "spellId": 1238070
+           "spellId": 1238070,
+           "rank": 3
           }
          }
         }

@@ -5,6 +5,20 @@
    "action": {
     "castSpell": {
      "spellId": {
+      "itemId": 13937
+     }
+    }
+   },
+   "doAtValue": {
+    "const": {
+     "val": "-5.5s"
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
       "spellId": 408510
      }
     }
@@ -34,7 +48,8 @@
    "action": {
     "castSpell": {
      "spellId": {
-      "spellId": 10614
+      "spellId": 10614,
+      "rank": 3
      }
     }
    },
@@ -48,7 +63,8 @@
    "action": {
     "castSpell": {
      "spellId": {
-      "spellId": 10497
+      "spellId": 10497,
+      "rank": 4
      }
     }
    },
@@ -67,7 +83,8 @@
     },
     "castSpell": {
      "spellId": {
-      "spellId": 10438
+      "spellId": 10438,
+      "rank": 6
      }
     }
    },
@@ -86,7 +103,8 @@
     },
     "castSpell": {
      "spellId": {
-      "spellId": 10587
+      "spellId": 10587,
+      "rank": 4
      }
     }
    },
@@ -116,6 +134,41 @@
     "castSpell": {
      "spellId": {
       "otherId": "OtherActionResourcePotion"
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "selectedConjured": {
+         "conjuredId": {
+          "itemId": 20520
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpLt",
+         "lhs": {
+          "currentManaPercent": {}
+         },
+         "rhs": {
+          "const": {
+           "val": "70%"
+          }
+         }
+        }
+       }
+      ]
+     }
+    },
+    "castSpell": {
+     "spellId": {
+      "itemId": 20520
      }
     }
    }
@@ -159,12 +212,14 @@
     },
     "castSpell": {
      "spellId": {
-      "spellId": 1325256
+      "spellId": 1325256,
+      "rank": 4
      }
     }
    }
   },
   {
+   "hide": true,
    "action": {
     "condition": {
      "not": {
@@ -187,93 +242,14 @@
   },
   {
    "action": {
+    "groupReference": {
+     "groupName": "Recast Totems"
+    }
+   }
+  },
+  {
+   "action": {
     "autocastOtherCooldowns": {}
-   }
-  },
-  {
-   "action": {
-    "condition": {
-     "and": {
-      "vals": [
-       {
-        "cmp": {
-         "op": "OpEq",
-         "lhs": {
-          "numberTargets": {}
-         },
-         "rhs": {
-          "const": {
-           "val": "1"
-          }
-         }
-        }
-       },
-       {
-        "cmp": {
-         "op": "OpLe",
-         "lhs": {
-          "totemRemainingTime": {
-           "totemType": "Fire"
-          }
-         },
-         "rhs": {
-          "const": {
-           "val": "0s"
-          }
-         }
-        }
-       }
-      ]
-     }
-    },
-    "castSpell": {
-     "spellId": {
-      "spellId": 10438
-     }
-    }
-   }
-  },
-  {
-   "action": {
-    "condition": {
-     "and": {
-      "vals": [
-       {
-        "cmp": {
-         "op": "OpGt",
-         "lhs": {
-          "numberTargets": {}
-         },
-         "rhs": {
-          "const": {
-           "val": "1"
-          }
-         }
-        }
-       },
-       {
-        "cmp": {
-         "op": "OpLe",
-         "lhs": {
-          "totemRemainingTime": {
-           "totemType": "Fire"
-          }
-         },
-         "rhs": {
-          "const": {
-           "val": "0s"
-          }
-         }
-        }
-       }
-      ]
-     }
-    },
-    "castSpell": {
-     "spellId": {
-      "spellId": 10587
-     }
-    }
    }
   },
   {
@@ -321,27 +297,22 @@
   {
    "action": {
     "condition": {
-     "and": {
+     "or": {
       "vals": [
        {
-        "cmp": {
-         "op": "OpGt",
-         "lhs": {
-          "currentManaPercent": {}
-         },
-         "rhs": {
-          "const": {
-           "val": "40%"
-          }
-         }
+        "variableRef": {
+         "name": "Multi Target"
         }
        },
        {
-        "or": {
+        "and": {
          "vals": [
           {
-           "variableRef": {
-            "name": "Multi Target"
+           "auraIsActive": {
+            "auraId": {
+             "spellId": 16246
+            },
+            "includeReactionTime": true
            }
           },
           {
@@ -364,7 +335,8 @@
     },
     "castSpell": {
      "spellId": {
-      "spellId": 10605
+      "spellId": 10605,
+      "rank": 4
      }
     }
    }
@@ -378,7 +350,8 @@
     },
     "castSpell": {
      "spellId": {
-      "spellId": 408345
+      "spellId": 408345,
+      "rank": 5
      }
     }
    }
@@ -462,10 +435,170 @@
    "action": {
     "castSpell": {
      "spellId": {
-      "spellId": 15208
+      "spellId": 15208,
+      "rank": 10
      }
     }
    }
+  }
+ ],
+ "groups": [
+  {
+   "name": "Recast Totems",
+   "actions": [
+    {
+     "action": {
+      "condition": {
+       "cmp": {
+        "op": "OpEq",
+        "lhs": {
+         "totemRemainingTime": {
+          "totemType": "Earth",
+          "includeReactionTime": true
+         }
+        },
+        "rhs": {
+         "const": {
+          "val": "0"
+         }
+        }
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "spellId": 10442,
+        "rank": 4
+       }
+      }
+     }
+    },
+    {
+     "action": {
+      "condition": {
+       "and": {
+        "vals": [
+         {
+          "variableRef": {
+           "name": "Single Target"
+          }
+         },
+         {
+          "cmp": {
+           "op": "OpEq",
+           "lhs": {
+            "totemRemainingTime": {
+             "totemType": "Fire",
+             "includeReactionTime": true
+            }
+           },
+           "rhs": {
+            "const": {
+             "val": "0"
+            }
+           }
+          }
+         }
+        ]
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "spellId": 10438,
+        "rank": 6
+       }
+      }
+     }
+    },
+    {
+     "action": {
+      "condition": {
+       "and": {
+        "vals": [
+         {
+          "variableRef": {
+           "name": "Multi Target"
+          }
+         },
+         {
+          "cmp": {
+           "op": "OpEq",
+           "lhs": {
+            "totemRemainingTime": {
+             "totemType": "Fire",
+             "includeReactionTime": true
+            }
+           },
+           "rhs": {
+            "const": {
+             "val": "0"
+            }
+           }
+          }
+         }
+        ]
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "spellId": 10587,
+        "rank": 4
+       }
+      }
+     }
+    },
+    {
+     "action": {
+      "condition": {
+       "cmp": {
+        "op": "OpEq",
+        "lhs": {
+         "totemRemainingTime": {
+          "totemType": "Water",
+          "includeReactionTime": true
+         }
+        },
+        "rhs": {
+         "const": {
+          "val": "0"
+         }
+        }
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "spellId": 10497,
+        "rank": 4
+       }
+      }
+     }
+    },
+    {
+     "action": {
+      "condition": {
+       "cmp": {
+        "op": "OpEq",
+        "lhs": {
+         "totemRemainingTime": {
+          "totemType": "Air",
+          "includeReactionTime": true
+         }
+        },
+        "rhs": {
+         "const": {
+          "val": "0"
+         }
+        }
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "spellId": 10614,
+        "rank": 3
+       }
+      }
+     }
+    }
+   ]
   }
  ],
  "valueVariables": [

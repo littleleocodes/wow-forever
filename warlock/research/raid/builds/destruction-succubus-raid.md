@@ -7,7 +7,7 @@
 | **Build** | 18/0/33 (Affliction / Demonology / Destruction) |
 | **Role** | DPS — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.70753 (2026-11-03 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -69,7 +69,7 @@ The official wowsims/forever simulator's own Destruction build (its destro build
 - **The training dummy:** the simulator's own rotation (no rotation search recorded).
 - **A fully buffed raid:** the simulator's own rotation: no single change (and no pair of changes) beat it on two seeds (`raidsim/apl_opt.py`, 2026-11-20).
 
-Before the pull: cast Soul Fire; at -1s: petAttack; at -0.1s: cast Immolate.
+Before the pull: cast Headmaster's Charge; cast Soul Fire; at -1s: petAttack; at -0.1s: cast Immolate.
 
 | # | Priority (the first line whose condition holds is cast) | [`destruction-succubus-raid`](destruction-succubus-raid.md) casts/min |
 |---|---|---|

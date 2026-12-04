@@ -7,7 +7,7 @@
 | **Build** | 20/31/0 (Arms / Fury / Protection) |
 | **Role** | DPS — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.70753 (2026-11-03 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -31,7 +31,7 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `arms-2h-
 
 | Talent | Pts | vs Classic | Effect at this rank |
 |---|---|---|---|
-| **Booming Voice** | 2/5 | changed | Increases the area of effect of your Shouts by 20% and reduces their Rage cost by 10%. Also reduces the Rage cost of Piercing Howl by 10%. |
+| **Booming Voice** | 2/5 | changed | Increases the area of effect of your Shouts by 20% and reduces the Rage cost by of your Shouts and Howls by 10%. |
 | **Cruelty** | 5/5 | changed | Improves your chance to get a critical strike with melee attacks by 5%. |
 | **Unbridled Wrath** | 5/5 | changed | Gives you a 60% chance to generate 1 additional Rage when you deal melee damage with a weapon. |
 | **Blood Craze** | 3/3 | changed | Regenerates 3% of your total Health over 6 sec after being the victim of a critical strike or suffering more than 20% of your maximum Health from a single attack. |
@@ -40,7 +40,7 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `arms-2h-
 | **Death Wish** | 1/1 | changed | When activated, increases your Physical damage done by 20% and makes you immune to Fear effects, but increases all damage you take by 5%. Lasts 30 sec. |
 | **Improved Berserker Rage** | 2/2 | changed | Your Berserker Rage ability will instantly generate 10 Rage and has a 100% chance to remove all movement impairing effects when activated. |
 | **Flurry** | 3/3 | changed | Increases your melee attack speed by 30% for your next 3 swings after dealing a melee critical strike. |
-| **Improved Whirlwind** | 2/2 | **NEW** | Reduces the cooldown of your Whirlwind ability by 2 seconds and increases the damage it deals to the closest enemy by 30%. |
+| **Improved Whirlwind** | 2/2 | **NEW** | Reduces the cooldown of your Whirlwind ability by 2 sec and increases the damage it deals to the closest enemy by 30%. |
 | **Bloodthirst** | 1/1 | changed | Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec. |
 
 ### Protection (0)

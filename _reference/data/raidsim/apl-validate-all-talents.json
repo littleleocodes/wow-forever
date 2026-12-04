@@ -2,7 +2,14 @@
  "mage": {
   "frost-raid:frost-raid.apl.json": {},
   "frost-raid:frost-raid-raid.apl.json": {},
-  "frost-raid:frost.apl.json": {},
+  "frost-raid:frost.apl.json": {
+   "prepull[0]": {
+    "messages": [
+     "Warning:  (#1) does not know spell {ItemID: 13937}"
+    ],
+    "line": ""
+   }
+  },
   "arcane-frost-raid:arcane-frost-raid.apl.json": {},
   "arcane-frost-raid:arcane-frost-raid-raid.apl.json": {},
   "arcane-frost-raid:frost-raid.base.apl.json": {},
@@ -22,17 +29,61 @@
   "arcane-dps:arcaneFireFill.apl.json": {
    "prepull[0]": {
     "messages": [
+     "Warning:  (#1) does not know spell {ItemID: 13937}"
+    ],
+    "line": ""
+   },
+   "prepull[1]": {
+    "messages": [
      "Warning:  (#1) does not know spell {SpellID: 1259705}",
      "Warning: 'Do At' needs a time, ignoring this Prepull Action"
     ],
     "line": ""
    }
   },
-  "frostfire-raid:ffb.apl.json": {}
+  "frostfire-raid:ffb.apl.json": {
+   "prepull[0]": {
+    "messages": [
+     "Warning:  (#1) does not know spell {ItemID: 13937}"
+    ],
+    "line": ""
+   }
+  }
  },
  "priest": {
   "shadow-dps:shadow-dps.apl.json": {},
-  "shadow-dps:shadow-dps-raid.apl.json": {},
+  "shadow-dps:shadow-testing.apl.json": {
+   "priority[1]": {
+    "messages": [
+     "Warning:  (#1) does not know spell {SpellID: 1277328}"
+    ],
+    "line": "{\"condition\": {\"variableRef\": {\"name\": \"Dark Sac\"}}, \"castSpell\": {\"spellId\": {\"spellId\": 1277328, \"rank\": 5}}}"
+   },
+   "priority[11]": {
+    "messages": [
+     "Warning:  (#1) does not know spell {SpellID: 19305}"
+    ],
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpGt\", \"lhs\": {\"spellExpectedDpet\": {\"spellId\": {\"spellId\": 19305, \"rank\": 7}}}, \"rhs\": {\"spellExpectedDpet\": {\"spellId\": {\"spellId\": 18807, \"rank\": 6}}}}}, {\"cmp\": {\"op\": "
+   },
+   "priority[2]": {
+    "messages": [
+     "Warning:  (#1) does not know spell {SpellID: 1259799}"
+    ],
+    "line": "{\"condition\": {\"variableRef\": {\"name\": \"Night Elf\"}}, \"castSpell\": {\"spellId\": {\"spellId\": 1259799}}}"
+   },
+   "priority[3]": {
+    "messages": [
+     "Warning:  (#1) does not know spell {SpellID: 1259823}"
+    ],
+    "line": "{\"condition\": {\"variableRef\": {\"name\": \"Gnome\"}}, \"castSpell\": {\"spellId\": {\"spellId\": 1259823}}}"
+   },
+   "prepull[0]": {
+    "messages": [
+     "Warning:  (#1) does not know spell {ItemID: 13937}"
+    ],
+    "line": ""
+   }
+  },
   "shadow-dps:shadow.apl.json": {},
   "smite-dps:smite-dps.apl.json": {},
   "smite-dps:smite-dps-raid.apl.json": {},
@@ -90,6 +141,12 @@
      "Warning: Encounter only has 1 targets. Using that for Max Dots instead of 10"
     ],
     "line": "{\"condition\": {\"cmp\": {\"op\": \"OpGt\", \"lhs\": {\"spellExpectedDpet\": {\"spellId\": {\"spellId\": 11668}}}, \"rhs\": {\"variableRef\": {\"name\": \"DPET Non DoT\"}}}}, \"strictMultidot\": {\"spellId\": {\"spellId\": 11668}, \"maxDots\": 10, \"ma"
+   },
+   "prepull[0]": {
+    "messages": [
+     "Warning:  (#1) does not know spell {ItemID: 13937}"
+    ],
+    "line": ""
    }
   },
   "affliction-wrack-raid:affliction-wrack-raid.apl.json": {
@@ -135,24 +192,11 @@
    }
   },
   "affliction-wrack-raid:aff_wrack.apl.json": {
-   "priority[10]": {
+   "prepull[1]": {
     "messages": [
-     "Warning:  (#1) does not know spell {SpellID: 20572}",
-     "Warning: No aura found on  (#1) for: {SpellID: 20572}"
+     "Warning:  (#1) does not know spell {ItemID: 13937}"
     ],
-    "line": "{\"channelSpell\": {\"spellId\": {\"spellId\": 1316697, \"rank\": 1}, \"interruptIf\": {\"or\": {\"vals\": [{\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpGe\", \"lhs\": {\"spellChanneledTicks\": {\"spellId\": {\"spellId\": 1316697, \"rank\": 1}}}, \"rhs\": "
-   },
-   "priority[5]": {
-    "messages": [
-     "Warning: No aura found on  (#1) for: {SpellID: 1323392}"
-    ],
-    "line": "{\"condition\": {\"or\": {\"vals\": [{\"auraIsActive\": {\"auraId\": {\"spellId\": 17941}, \"includeReactionTime\": true}}, {\"and\": {\"vals\": [{\"variableRef\": {\"name\": \"Improved Shadow Bolt Known\"}}, {\"auraIsKnown\": {\"auraId\": {\"spellI"
-   },
-   "priority[6]": {
-    "messages": [
-     "Warning: No aura found on  (#1) for: {SpellID: 1323392}"
-    ],
-    "line": "{\"condition\": {\"or\": {\"vals\": [{\"and\": {\"vals\": [{\"auraIsActive\": {\"auraId\": {\"spellId\": 17941}, \"includeReactionTime\": true}}]}}, {\"and\": {\"vals\": [{\"variableRef\": {\"name\": \"Improved Shadow Bolt Known\"}}, {\"auraIsKnown\""
+    "line": ""
    }
   },
   "destro-raid:destro.apl.json": {
@@ -161,6 +205,12 @@
      "Warning: No unit found matching reference: type:Target index:1"
     ],
     "line": "{\"condition\": {\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpGt\", \"lhs\": {\"numberTargets\": {}}, \"rhs\": {\"const\": {\"val\": \"1\"}}}}, {\"not\": {\"val\": {\"auraIsActiveOnAnyTarget\": {\"auraId\": {\"spellId\": 1225228}}}}}]}}, \"castSpell\": {\"sp"
+   },
+   "prepull[0]": {
+    "messages": [
+     "Warning:  (#1) does not know spell {ItemID: 13937}"
+    ],
+    "line": ""
    }
   },
   "destro-raid:destro-raid-raid.apl.json": {
@@ -261,12 +311,6 @@
     ],
     "line": "{\"condition\": {\"variableRef\": {\"name\": \"Gnome Eureka - Should Cast\"}}, \"castSpell\": {\"spellId\": {\"spellId\": 1259812}}}"
    },
-   "priority[16]": {
-    "messages": [
-     "Warning:  (#1) picks no potion for {OtherID: 26}"
-    ],
-    "line": "{\"condition\": {\"or\": {\"vals\": [{\"not\": {\"val\": {\"spellIsKnown\": {\"spellId\": {\"spellId\": 13877}}}}}, {\"auraIsActive\": {\"auraId\": {\"spellId\": 13877}, \"includeReactionTime\": true}}]}}, \"castSpell\": {\"spellId\": {\"otherId\": \""
-   },
    "priority[17]": {
     "messages": [
      "Warning:  (#1) does not know spell {SpellID: 1259812}",
@@ -327,7 +371,7 @@
     "line": "{\"groupReference\": {\"groupName\": \"Energy Pooling Checks\"}}"
    }
   },
-  "combat-swords-raid:combat-swords-raid-raid.apl.json": {
+  "combat-swords-raid:combat-configurable.apl.json": {
    "priority[11]": {
     "messages": [
      "Warning:  (#1) does not know spell {SpellID: 1259799}",
@@ -360,12 +404,6 @@
     ],
     "line": "{\"condition\": {\"variableRef\": {\"name\": \"Gnome Eureka - Should Cast\"}}, \"castSpell\": {\"spellId\": {\"spellId\": 1259812}}}"
    },
-   "priority[16]": {
-    "messages": [
-     "Warning:  (#1) picks no potion for {OtherID: 26}"
-    ],
-    "line": "{\"condition\": {\"or\": {\"vals\": [{\"not\": {\"val\": {\"spellIsKnown\": {\"spellId\": {\"spellId\": 13877}}}}}, {\"auraIsActive\": {\"auraId\": {\"spellId\": 13877}, \"includeReactionTime\": true}}]}}, \"castSpell\": {\"spellId\": {\"otherId\": \""
-   },
    "priority[17]": {
     "messages": [
      "Warning:  (#1) does not know spell {SpellID: 1259812}",
@@ -377,7 +415,7 @@
     "messages": [
      "Warning: No aura found on  (#1) for: {SpellID: 1259799}"
     ],
-    "line": "{\"condition\": {\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpEq\", \"lhs\": {\"currentComboPoints\": {}}, \"rhs\": {\"const\": {\"val\": \"5\"}}}}, {\"not\": {\"val\": {\"variableRef\": {\"name\": \"SnD Fall Imminent\"}}}}, {\"cmp\": {\"op\": \"OpGe\", \"lhs\": "
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"or\": {\"vals\": [{\"cmp\": {\"op\": \"OpEq\", \"lhs\": {\"currentComboPoints\": {}}, \"rhs\": {\"const\": {\"val\": \"5\"}}}}, {\"and\": {\"vals\": [{\"talentIsKnown\": {\"talentId\": {\"spellId\": 399956, \"rank\": 1}"
    },
    "priority[26]": {
     "messages": [
@@ -458,12 +496,6 @@
      "Warning:  (#1) does not know spell {SpellID: 1259812}"
     ],
     "line": "{\"condition\": {\"variableRef\": {\"name\": \"Gnome Eureka - Should Cast\"}}, \"castSpell\": {\"spellId\": {\"spellId\": 1259812}}}"
-   },
-   "priority[16]": {
-    "messages": [
-     "Warning:  (#1) picks no potion for {OtherID: 26}"
-    ],
-    "line": "{\"condition\": {\"or\": {\"vals\": [{\"not\": {\"val\": {\"spellIsKnown\": {\"spellId\": {\"spellId\": 13877}}}}}, {\"auraIsActive\": {\"auraId\": {\"spellId\": 13877}, \"includeReactionTime\": true}}]}}, \"castSpell\": {\"spellId\": {\"otherId\": \""
    },
    "priority[17]": {
     "messages": [
@@ -558,12 +590,6 @@
     ],
     "line": "{\"condition\": {\"variableRef\": {\"name\": \"Gnome Eureka - Should Cast\"}}, \"castSpell\": {\"spellId\": {\"spellId\": 1259812}}}"
    },
-   "priority[16]": {
-    "messages": [
-     "Warning:  (#1) picks no potion for {OtherID: 26}"
-    ],
-    "line": "{\"condition\": {\"or\": {\"vals\": [{\"not\": {\"val\": {\"spellIsKnown\": {\"spellId\": {\"spellId\": 13877}}}}}, {\"auraIsActive\": {\"auraId\": {\"spellId\": 13877}, \"includeReactionTime\": true}}]}}, \"castSpell\": {\"spellId\": {\"otherId\": \""
-   },
    "priority[17]": {
     "messages": [
      "Warning:  (#1) does not know spell {SpellID: 1259812}",
@@ -649,12 +675,6 @@
      "Warning:  (#1) does not know spell {SpellID: 1259812}"
     ],
     "line": "{\"condition\": {\"variableRef\": {\"name\": \"Gnome Eureka - Should Cast\"}}, \"castSpell\": {\"spellId\": {\"spellId\": 1259812}}}"
-   },
-   "priority[16]": {
-    "messages": [
-     "Warning:  (#1) picks no potion for {OtherID: 26}"
-    ],
-    "line": "{\"condition\": {\"or\": {\"vals\": [{\"not\": {\"val\": {\"spellIsKnown\": {\"spellId\": {\"spellId\": 13877}}}}}, {\"auraIsActive\": {\"auraId\": {\"spellId\": 13877}, \"includeReactionTime\": true}}]}}, \"castSpell\": {\"spellId\": {\"otherId\": \""
    },
    "priority[17]": {
     "messages": [
@@ -749,12 +769,6 @@
     ],
     "line": "{\"condition\": {\"variableRef\": {\"name\": \"Gnome Eureka - Should Cast\"}}, \"castSpell\": {\"spellId\": {\"spellId\": 1259812}}}"
    },
-   "priority[16]": {
-    "messages": [
-     "Warning:  (#1) picks no potion for {OtherID: 26}"
-    ],
-    "line": "{\"condition\": {\"or\": {\"vals\": [{\"not\": {\"val\": {\"spellIsKnown\": {\"spellId\": {\"spellId\": 13877}}}}}, {\"auraIsActive\": {\"auraId\": {\"spellId\": 13877}, \"includeReactionTime\": true}}]}}, \"castSpell\": {\"spellId\": {\"otherId\": \""
-   },
    "priority[17]": {
     "messages": [
      "Warning:  (#1) does not know spell {SpellID: 1259812}",
@@ -840,12 +854,6 @@
      "Warning:  (#1) does not know spell {SpellID: 1259812}"
     ],
     "line": "{\"condition\": {\"variableRef\": {\"name\": \"Gnome Eureka - Should Cast\"}}, \"castSpell\": {\"spellId\": {\"spellId\": 1259812}}}"
-   },
-   "priority[15]": {
-    "messages": [
-     "Warning:  (#1) picks no potion for {OtherID: 26}"
-    ],
-    "line": "{\"condition\": {\"or\": {\"vals\": [{\"not\": {\"val\": {\"spellIsKnown\": {\"spellId\": {\"spellId\": 13877}}}}}, {\"auraIsActive\": {\"auraId\": {\"spellId\": 13877}, \"includeReactionTime\": true}}]}}, \"castSpell\": {\"spellId\": {\"otherId\": \""
    },
    "priority[16]": {
     "messages": [
@@ -940,12 +948,6 @@
     ],
     "line": "{\"condition\": {\"variableRef\": {\"name\": \"Gnome Eureka - Should Cast\"}}, \"castSpell\": {\"spellId\": {\"spellId\": 1259812}}}"
    },
-   "priority[15]": {
-    "messages": [
-     "Warning:  (#1) picks no potion for {OtherID: 26}"
-    ],
-    "line": "{\"condition\": {\"or\": {\"vals\": [{\"not\": {\"val\": {\"spellIsKnown\": {\"spellId\": {\"spellId\": 13877}}}}}, {\"auraIsActive\": {\"auraId\": {\"spellId\": 13877}, \"includeReactionTime\": true}}]}}, \"castSpell\": {\"spellId\": {\"otherId\": \""
-   },
    "priority[16]": {
     "messages": [
      "Warning:  (#1) does not know spell {SpellID: 1259812}",
@@ -1017,15 +1019,23 @@
    },
    "priority[11]": {
     "messages": [
+     "Warning: No aura found on Target 1 for: {SpellID: 11198, Tag: -1}",
      "Warning: No aura found on Target 1 for: {SpellID: 11198}"
     ],
-    "line": "{\"condition\": {\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpLt\", \"lhs\": {\"auraNumStacks\": {\"sourceUnit\": {\"type\": \"CurrentTarget\"}, \"auraId\": {\"spellId\": 11597, \"rank\": 5}}}, \"rhs\": {\"const\": {\"val\": \"4\"}}}}, {\"not\": {\"val\": {\"aur"
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpLt\", \"lhs\": {\"auraNumStacks\": {\"sourceUnit\": {\"type\": \"CurrentTarget\"}, \"auraId\": {\"spellId\": 11597, \"rank\": 5}}}, \"rhs\": {\"const\": {\"val\": \"4\"}}}}, {\"n"
    },
    "priority[12]": {
     "messages": [
      "Warning:  (#1) does not know spell {ItemID: 23041}"
     ],
     "line": "{\"condition\": {\"or\": {\"vals\": [{\"cmp\": {\"op\": \"OpLe\", \"lhs\": {\"remainingTime\": {}}, \"rhs\": {\"const\": {\"val\": \"30s\"}}}}, {\"cmp\": {\"op\": \"OpGe\", \"lhs\": {\"remainingTime\": {}}, \"rhs\": {\"const\": {\"val\": \"130s\"}}}}]}}, \"castSp"
+   },
+   "priority[22]": {
+    "messages": [
+     "Warning: No aura found on Target 1 for: {SpellID: 11198, Tag: -1}",
+     "Warning: No aura found on Target 1 for: {SpellID: 11198}"
+    ],
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpLt\", \"lhs\": {\"auraNumStacks\": {\"sourceUnit\": {\"type\": \"CurrentTarget\"}, \"auraId\": {\"spellId\": 11597, \"rank\": 5}}}, \"rhs\": {\"const\": {\"val\": \"5\"}}}}, {\"not\": {\"val\": {\"or\""
    },
    "priority[3]": {
     "messages": [
@@ -1082,7 +1092,7 @@
     "messages": [
      "Warning: No aura found on Target 1 for: {SpellID: 11198}"
     ],
-    "line": "{\"condition\": {\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpLt\", \"lhs\": {\"auraNumStacks\": {\"sourceUnit\": {\"type\": \"CurrentTarget\"}, \"auraId\": {\"spellId\": 11597, \"rank\": 5}}}, \"rhs\": {\"const\": {\"val\": \"1\"}}}}, {\"not\": {\"val\": {\"aur"
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpLt\", \"lhs\": {\"auraNumStacks\": {\"sourceUnit\": {\"type\": \"CurrentTarget\"}, \"auraId\": {\"spellId\": 11597, \"rank\": 5}}}, \"rhs\": {\"const\": {\"val\": \"1\"}}}}, {\"n"
    },
    "priority[4]": {
     "messages": [
@@ -1197,6 +1207,13 @@
     ],
     "line": "{\"condition\": {\"or\": {\"vals\": [{\"cmp\": {\"op\": \"OpLe\", \"lhs\": {\"remainingTime\": {}}, \"rhs\": {\"const\": {\"val\": \"30s\"}}}}, {\"cmp\": {\"op\": \"OpGe\", \"lhs\": {\"remainingTime\": {}}, \"rhs\": {\"const\": {\"val\": \"130s\"}}}}]}}, \"castSp"
    },
+   "priority[22]": {
+    "messages": [
+     "Warning: No aura found on Target 1 for: {SpellID: 11198, Tag: -1}",
+     "Warning: No aura found on Target 1 for: {SpellID: 11198}"
+    ],
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpLt\", \"lhs\": {\"auraNumStacks\": {\"sourceUnit\": {\"type\": \"CurrentTarget\"}, \"auraId\": {\"spellId\": 11597, \"rank\": 5}}}, \"rhs\": {\"const\": {\"val\": \"5\"}}}}, {\"not\": {\"val\": {\"or\""
+   },
    "priority[4]": {
     "messages": [
      "Warning:  (#1) does not know spell {ItemID: 10646}"
@@ -1221,7 +1238,7 @@
     "messages": [
      "Warning: No aura found on Target 1 for: {SpellID: 11198}"
     ],
-    "line": "{\"condition\": {\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpLt\", \"lhs\": {\"auraNumStacks\": {\"sourceUnit\": {\"type\": \"CurrentTarget\"}, \"auraId\": {\"spellId\": 11597, \"rank\": 5}}}, \"rhs\": {\"const\": {\"val\": \"1\"}}}}, {\"not\": {\"val\": {\"aur"
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpLt\", \"lhs\": {\"auraNumStacks\": {\"sourceUnit\": {\"type\": \"CurrentTarget\"}, \"auraId\": {\"spellId\": 11597, \"rank\": 5}}}, \"rhs\": {\"const\": {\"val\": \"1\"}}}}, {\"n"
    },
    "priority[10]": {
     "messages": [
@@ -1336,7 +1353,14 @@
    }
   },
   "prot-tank:protection.apl.json": {},
-  "prot-tank:prot-tank-raid.apl.json": {},
+  "prot-tank:prot-tank-raid.apl.json": {
+   "priority[8]": {
+    "messages": [
+     "Warning: No aura found on Target 1 for: {SpellID: 11198}"
+    ],
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpLt\", \"lhs\": {\"auraNumStacks\": {\"sourceUnit\": {\"type\": \"CurrentTarget\"}, \"auraId\": {\"spellId\": 11597, \"rank\": 5}}}, \"rhs\": {\"const\": {\"val\": \"5\"}}}}, {\"not\": {\"val\": {\"or\""
+   }
+  },
   "arms-battle-raid:arms-battle-raid.apl.json": {
    "priority[10]": {
     "messages": [
@@ -1349,6 +1373,13 @@
      "Warning:  (#1) does not know spell {ItemID: 23041}"
     ],
     "line": "{\"condition\": {\"or\": {\"vals\": [{\"cmp\": {\"op\": \"OpLe\", \"lhs\": {\"remainingTime\": {}}, \"rhs\": {\"const\": {\"val\": \"30s\"}}}}, {\"cmp\": {\"op\": \"OpGe\", \"lhs\": {\"remainingTime\": {}}, \"rhs\": {\"const\": {\"val\": \"130s\"}}}}]}}, \"castSp"
+   },
+   "priority[23]": {
+    "messages": [
+     "Warning: No aura found on Target 1 for: {SpellID: 11198, Tag: -1}",
+     "Warning: No aura found on Target 1 for: {SpellID: 11198}"
+    ],
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpLt\", \"lhs\": {\"auraNumStacks\": {\"sourceUnit\": {\"type\": \"CurrentTarget\"}, \"auraId\": {\"spellId\": 11597, \"rank\": 5}}}, \"rhs\": {\"const\": {\"val\": \"5\"}}}}, {\"not\": {\"val\": {\"or\""
    },
    "priority[3]": {
     "messages": [
@@ -1392,7 +1423,7 @@
     "messages": [
      "Warning: No aura found on Target 1 for: {SpellID: 11198}"
     ],
-    "line": "{\"condition\": {\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpLt\", \"lhs\": {\"auraNumStacks\": {\"sourceUnit\": {\"type\": \"CurrentTarget\"}, \"auraId\": {\"spellId\": 11597, \"rank\": 5}}}, \"rhs\": {\"const\": {\"val\": \"1\"}}}}, {\"not\": {\"val\": {\"aur"
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpLt\", \"lhs\": {\"auraNumStacks\": {\"sourceUnit\": {\"type\": \"CurrentTarget\"}, \"auraId\": {\"spellId\": 11597, \"rank\": 5}}}, \"rhs\": {\"const\": {\"val\": \"1\"}}}}, {\"n"
    },
    "priority[22]": {
     "messages": [
@@ -1437,6 +1468,13 @@
      "Warning:  (#1) does not know spell {ItemID: 18641}"
     ],
     "line": "{\"castSpell\": {\"spellId\": {\"itemId\": 18641}}}"
+   },
+   "priority[23]": {
+    "messages": [
+     "Warning: No aura found on Target 1 for: {SpellID: 11198, Tag: -1}",
+     "Warning: No aura found on Target 1 for: {SpellID: 11198}"
+    ],
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpLt\", \"lhs\": {\"auraNumStacks\": {\"sourceUnit\": {\"type\": \"CurrentTarget\"}, \"auraId\": {\"spellId\": 11597, \"rank\": 5}}}, \"rhs\": {\"const\": {\"val\": \"5\"}}}}, {\"not\": {\"val\": {\"or\""
    },
    "priority[6]": {
     "messages": [
@@ -1492,19 +1530,63 @@
    }
   },
   "enhancement-dps:enhancement-dps.apl.json": {},
-  "enhancement-dps:enhancement-dps-raid.apl.json": {},
+  "enhancement-dps:enhancement-default.apl.json": {
+   "priority[1]": {
+    "messages": [
+     "Warning:  (#1) does not know spell {ItemID: 20520}"
+    ],
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"selectedConjured\": {\"conjuredId\": {\"itemId\": 20520}}}, {\"cmp\": {\"op\": \"OpLt\", \"lhs\": {\"currentManaPercent\": {}}, \"rhs\": {\"const\": {\"val\": \"70%\"}}}}]}}, \"castSpell\": {\"spellId\": {\"itemId\""
+   },
+   "priority[9]": {
+    "messages": [
+     "Warning: No swap set configured in Settings."
+    ],
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"spellIsKnown\": {\"spellId\": {\"itemId\": 9449}}}, {\"not\": {\"val\": {\"spellIsReady\": {\"spellId\": {\"itemId\": 9449}}}}}, {\"not\": {\"val\": {\"auraIsActive\": {\"auraId\": {\"spellId\": 13494}}}}}]}}, \""
+   }
+  },
   "enhancement-dps:forever.apl.json": {}
  },
  "druid": {
   "balance-dps:balance-dps.apl.json": {},
-  "balance-dps:balance-dps-raid.apl.json": {},
+  "balance-dps:balance-default.apl.json": {
+   "priority[0]": {
+    "messages": [
+     "Warning:  (#1) does not know spell {ItemID: 12662}"
+    ],
+    "line": "{\"groupReference\": {\"groupName\": \"Spellblasting or a mana potion\"}}"
+   },
+   "prepull[0]": {
+    "messages": [
+     "Warning:  (#1) does not know spell {ItemID: 13937}"
+    ],
+    "line": ""
+   },
+   "prepull[1]": {
+    "messages": [
+     "Warning:  (#1) does not know spell {SpellID: 1259705}"
+    ],
+    "line": ""
+   },
+   "prepull[3]": {
+    "messages": [
+     "Warning: Invalid time for 'Do At', ignoring this Prepull Action"
+    ],
+    "line": ""
+   }
+  },
   "balance-dps:default.apl.json": {},
   "feral-cat-dps:adaptive.apl.json": {
    "priority[1]": {
     "messages": [
      "Warning: No aura found on Target 1 for: {SpellID: 9907, Tag: -1}"
     ],
-    "line": "{\"condition\": {\"variableRef\": {\"name\": \"Drop Prowl for this opener\"}}, \"cancelAura\": {\"auraId\": {\"spellId\": 9913}}}"
+    "line": "{\"condition\": {\"variableRef\": {\"name\": \"Drop Prowl for this opener\"}}, \"cancelAura\": {\"auraId\": {\"spellId\": 9913, \"rank\": 3}}}"
+   },
+   "priority[10]": {
+    "messages": [
+     "Warning:  (#1) picks no potion for {OtherID: 24}"
+    ],
+    "line": "{\"condition\": {\"variableRef\": {\"name\": \"Mana potion fits and is needed\"}}, \"castSpell\": {\"spellId\": {\"otherId\": \"OtherActionResourcePotion\"}, \"target\": {\"type\": \"Self\"}}}"
    },
    "priority[11]": {
     "messages": [
@@ -1516,46 +1598,45 @@
     "messages": [
      "Warning: No aura found on  (#1) for: {SpellID: 27851}"
     ],
-    "line": "{\"condition\": {\"variableRef\": {\"name\": \"Midfight Bite is worthwhile\"}}, \"castSpell\": {\"spellId\": {\"spellId\": 22829}}}"
+    "line": "{\"condition\": {\"variableRef\": {\"name\": \"Midfight Bite is worthwhile\"}}, \"castSpell\": {\"spellId\": {\"spellId\": 22829, \"rank\": 5}}}"
    },
    "priority[14]": {
     "messages": [
-     "Warning:  (#1) does not know spell {ItemID: 7676}"
+     "Warning: No aura found on  (#1) for: {SpellID: 27851}"
     ],
-    "line": "{\"condition\": {\"variableRef\": {\"name\": \"Tea is selected and energy is low\"}}, \"castSpell\": {\"spellId\": {\"itemId\": 7676}}}"
-   },
-   "priority[15]": {
-    "messages": [
-     "Warning:  (#1) does not know spell {ItemID: 7676}",
-     "Warning: A condition branch in this 'And' check could not be resolved and was dropped."
-    ],
-    "line": "{\"condition\": {\"variableRef\": {\"name\": \"Rune can restore mana after Tea\"}}, \"castSpell\": {\"spellId\": {\"itemId\": 12662}}}"
+    "line": "{\"condition\": {\"variableRef\": {\"name\": \"Shifting Power ready\"}}, \"castSpell\": {\"spellId\": {\"spellId\": 1322605}}}"
    },
    "priority[16]": {
     "messages": [
-     "Warning:  (#1) picks no potion for {OtherID: 26}"
+     "Warning:  (#1) does not know spell {ItemID: 12662}"
     ],
-    "line": "{\"condition\": {\"auraIsActive\": {\"auraId\": {\"spellId\": 768}}}, \"castSpell\": {\"spellId\": {\"otherId\": \"OtherActionOffensivePotion\"}}}"
+    "line": "{\"condition\": {\"variableRef\": {\"name\": \"Demonic Rune can restore mana after Tea\"}}, \"castSpell\": {\"spellId\": {\"itemId\": 12662}}}"
    },
-   "priority[21]": {
+   "priority[17]": {
     "messages": [
-     "Warning: No aura found on  (#1) for: {SpellID: 27851}"
+     "Warning:  (#1) does not know spell {ItemID: 20520}"
     ],
-    "line": "{\"condition\": {\"and\": {\"vals\": [{\"auraIsActive\": {\"auraId\": {\"spellId\": 768}}}, {\"talentIsKnown\": {\"talentId\": {\"spellId\": 16966}}}, {\"cmp\": {\"op\": \"OpGe\", \"lhs\": {\"currentEnergy\": {}}, \"rhs\": {\"spellCurrentCost\": {\"spel"
-   },
-   "priority[22]": {
-    "messages": [
-     "Warning: No aura found on  (#1) for: {SpellID: 27851}"
-    ],
-    "line": "{\"condition\": {\"and\": {\"vals\": [{\"auraIsActive\": {\"auraId\": {\"spellId\": 768}}}, {\"not\": {\"val\": {\"talentIsKnown\": {\"talentId\": {\"spellId\": 16966}}}}}, {\"cmp\": {\"op\": \"OpGe\", \"lhs\": {\"currentEnergy\": {}}, \"rhs\": {\"spellCu"
+    "line": "{\"condition\": {\"variableRef\": {\"name\": \"Dark Rune can restore mana after Tea\"}}, \"castSpell\": {\"spellId\": {\"itemId\": 20520}}}"
    },
    "priority[23]": {
     "messages": [
      "Warning: No aura found on  (#1) for: {SpellID: 27851}"
     ],
-    "line": "{\"condition\": {\"and\": {\"vals\": [{\"variableRef\": {\"name\": \"Claw can replace Shred\"}}, {\"cmp\": {\"op\": \"OpGe\", \"lhs\": {\"currentEnergy\": {}}, \"rhs\": {\"spellCurrentCost\": {\"spellId\": {\"spellId\": 9850}}}}}]}}, \"castSpell\": {\"s"
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"auraIsActive\": {\"auraId\": {\"spellId\": 768}}}, {\"talentIsKnown\": {\"talentId\": {\"spellId\": 16966}}}, {\"cmp\": {\"op\": \"OpGe\", \"lhs\": {\"currentEnergy\": {}}, \"rhs\": {\"spellCurrentCost\": {\"spel"
    },
    "priority[24]": {
+    "messages": [
+     "Warning: No aura found on  (#1) for: {SpellID: 27851}"
+    ],
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"auraIsActive\": {\"auraId\": {\"spellId\": 768}}}, {\"not\": {\"val\": {\"talentIsKnown\": {\"talentId\": {\"spellId\": 16966}}}}}, {\"cmp\": {\"op\": \"OpGe\", \"lhs\": {\"currentEnergy\": {}}, \"rhs\": {\"spellCu"
+   },
+   "priority[25]": {
+    "messages": [
+     "Warning: No aura found on  (#1) for: {SpellID: 27851}"
+    ],
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"variableRef\": {\"name\": \"Claw can replace Shred\"}}, {\"cmp\": {\"op\": \"OpGe\", \"lhs\": {\"currentEnergy\": {}}, \"rhs\": {\"spellCurrentCost\": {\"spellId\": {\"spellId\": 9850, \"rank\": 5}}}}}]}}, \"cast"
+   },
+   "priority[26]": {
     "messages": [
      "Warning: No aura found on  (#1) for: {SpellID: 1270842}"
     ],
@@ -1565,7 +1646,7 @@
     "messages": [
      "Warning:  (#1) does not know spell {ItemID: 9449}"
     ],
-    "line": "{\"condition\": {\"variableRef\": {\"name\": \"Ready to activate MCP\"}}, \"castSpell\": {\"spellId\": {\"itemId\": 9449}}}"
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"spellIsKnown\": {\"spellId\": {\"itemId\": 9449}}}, {\"variableRef\": {\"name\": \"Ready to activate MCP\"}}]}}, \"castSpell\": {\"spellId\": {\"itemId\": 9449}}}"
    },
    "prepull[0]": {
     "messages": [
@@ -1575,47 +1656,47 @@
    }
   },
   "feral-bear-tank:feralbear-adaptive.apl.json": {
+   "priority[10]": {
+    "messages": [
+     "Warning:  (#1) does not know spell {ItemID: 9421}"
+    ],
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"spellIsKnown\": {\"spellId\": {\"itemId\": 9421}}}, {\"selectedConjured\": {\"conjuredId\": {\"itemId\": 9421}}}, {\"cmp\": {\"op\": \"OpLe\", \"lhs\": {\"currentHealthPercent\": {}}, \"rhs\": {\"variableRef\": "
+   },
    "priority[15]": {
     "messages": [
      "Warning: No aura found on Target 1 for: {SpellID: 440667, Tag: -1}"
     ],
-    "line": "{\"condition\": {\"not\": {\"val\": {\"variableRef\": {\"name\": \"Attack-power reduction is covered\"}}}}, \"castSpell\": {\"spellId\": {\"spellId\": 9898}}}"
+    "line": "{\"condition\": {\"not\": {\"val\": {\"variableRef\": {\"name\": \"Attack-power reduction is covered\"}}}}, \"castSpell\": {\"spellId\": {\"spellId\": 9898, \"rank\": 5}}}"
    },
    "priority[3]": {
     "messages": [
      "Warning:  (#1) does not know spell {ItemID: 9449}"
     ],
-    "line": "{\"condition\": {\"cmp\": {\"op\": \"OpLe\", \"lhs\": {\"unitDistance\": {}}, \"rhs\": {\"const\": {\"val\": \"5\"}}}}, \"castSpell\": {\"spellId\": {\"itemId\": 9449}}}"
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"spellIsKnown\": {\"spellId\": {\"itemId\": 9449}}}, {\"cmp\": {\"op\": \"OpLe\", \"lhs\": {\"unitDistance\": {}}, \"rhs\": {\"const\": {\"val\": \"5\"}}}}]}}, \"castSpell\": {\"spellId\": {\"itemId\": 9449}}}"
    },
-   "priority[5]": {
+   "priority[6]": {
     "messages": [
      "Warning:  (#1) does not know spell {SpellID: 1259799}"
     ],
     "line": "{\"condition\": {\"spellIsKnown\": {\"spellId\": {\"spellId\": 1259799}}}, \"castSpell\": {\"spellId\": {\"spellId\": 1259799}}}"
    },
-   "priority[6]": {
+   "priority[7]": {
     "messages": [
      "Warning:  (#1) does not know spell {ItemID: 10646}"
     ],
     "line": "{\"condition\": {\"spellIsKnown\": {\"spellId\": {\"itemId\": 10646}}}, \"castSpell\": {\"spellId\": {\"itemId\": 10646}}}"
    },
-   "priority[7]": {
+   "priority[8]": {
     "messages": [
      "Warning:  (#1) picks no potion for {OtherID: 25}"
     ],
     "line": "{\"condition\": {\"spellIsKnown\": {\"spellId\": {\"otherId\": \"OtherActionDefensivePotion\"}}}, \"castSpell\": {\"spellId\": {\"otherId\": \"OtherActionDefensivePotion\"}}}"
    },
-   "priority[8]": {
-    "messages": [
-     "Warning:  (#1) picks no potion for {OtherID: 26}"
-    ],
-    "line": "{\"condition\": {\"and\": {\"vals\": [{\"spellIsKnown\": {\"spellId\": {\"otherId\": \"OtherActionOffensivePotion\"}}}, {\"not\": {\"val\": {\"spellIsKnown\": {\"spellId\": {\"otherId\": \"OtherActionDefensivePotion\"}}}}}, {\"cmp\": {\"op\": \"OpLt\","
-   },
    "priority[9]": {
     "messages": [
-     "Warning:  (#1) does not know spell {ItemID: 9421}"
+     "Warning:  (#1) picks no potion for {OtherID: 25}"
     ],
-    "line": "{\"condition\": {\"and\": {\"vals\": [{\"selectedConjured\": {\"conjuredId\": {\"itemId\": 9421}}}, {\"cmp\": {\"op\": \"OpLe\", \"lhs\": {\"currentHealthPercent\": {}}, \"rhs\": {\"variableRef\": {\"name\": \"Healthstone health threshold\"}}}}]}}, \""
+    "line": "{\"condition\": {\"and\": {\"vals\": [{\"spellIsKnown\": {\"spellId\": {\"otherId\": \"OtherActionOffensivePotion\"}}}, {\"not\": {\"val\": {\"spellIsKnown\": {\"spellId\": {\"otherId\": \"OtherActionDefensivePotion\"}}}}}, {\"cmp\": {\"op\": \"OpLt\","
    },
    "prepull[1]": {
     "messages": [
@@ -1669,7 +1750,7 @@
    },
    "priority[7]": {
     "messages": [
-     "Warning:  (#1) picks no potion for {OtherID: 26}"
+     "Warning:  (#1) picks no potion for {OtherID: 25}"
     ],
     "line": "{\"condition\": {\"variableRef\": {\"name\": \"Offensive potion is useful without a defensive potion\"}}, \"castSpell\": {\"spellId\": {\"otherId\": \"OtherActionOffensivePotion\"}}}"
    },

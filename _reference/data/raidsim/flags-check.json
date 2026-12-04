@@ -1,5 +1,5 @@
 {
- "date": "2026-11-24",
+ "date": "2026-12-04",
  "classes": {
   "mage": {
    "frost-raid": {
@@ -77,7 +77,48 @@
   },
   "priest": {
    "shadow-dps": {
-    "raidsim/apls/priest/shadow-dps-raid.apl.json": [],
+    "raidsim/apls/priest/upstream/shadow-testing.apl.json": [
+     {
+      "part": "priorityList",
+      "index": 1,
+      "id": 1277328,
+      "tag": 0,
+      "name": "Dark Sacrifice",
+      "verdict": "unknown"
+     },
+     {
+      "part": "priorityList",
+      "index": 2,
+      "id": 1259799,
+      "tag": 0,
+      "name": "Elune's Light",
+      "verdict": "unknown"
+     },
+     {
+      "part": "priorityList",
+      "index": 3,
+      "id": 1259823,
+      "tag": 0,
+      "name": "Eureka!",
+      "verdict": "unknown"
+     },
+     {
+      "part": "priorityList",
+      "index": 11,
+      "id": 19305,
+      "tag": 0,
+      "name": "Starshards",
+      "verdict": "unknown"
+     },
+     {
+      "part": "priorityList",
+      "index": 12,
+      "id": 19305,
+      "tag": 0,
+      "name": "Starshards",
+      "verdict": "unknown"
+     }
+    ],
     "raidsim/apls/priest/shadow-dps.apl.json": []
    },
    "smite-dps": {
@@ -262,7 +303,7 @@
   },
   "rogue": {
    "combat-swords-raid": {
-    "raidsim/apls/rogue/combat-swords-raid-raid.apl.json": [
+    "raidsim/apls/rogue/upstream/combat-configurable.apl.json": [
      {
       "part": "priorityList",
       "index": 6,
@@ -710,7 +751,7 @@
     "raidsim/apls/shaman/elemental-dps.apl.json": []
    },
    "enhancement-dps": {
-    "raidsim/apls/shaman/enhancement-dps-raid.apl.json": [],
+    "raidsim/apls/shaman/upstream/enhancement-default.apl.json": [],
     "raidsim/apls/shaman/enhancement-dps.apl.json": []
    },
    "stormcaller-dps": {
@@ -729,7 +770,16 @@
   },
   "druid": {
    "balance-dps": {
-    "raidsim/apls/druid/balance-dps-raid.apl.json": [],
+    "raidsim/apls/druid/upstream/balance-default.apl.json": [
+     {
+      "part": "group Read Leyline, then Wrath twice",
+      "index": 0,
+      "id": 1259705,
+      "tag": 0,
+      "name": "Read Leyline",
+      "verdict": "unknown"
+     }
+    ],
     "raidsim/apls/druid/balance-dps.apl.json": []
    },
    "feral-cat-dps": {

@@ -7,7 +7,7 @@
 | **Build** | 2/31/18 (Assassination / Combat / Subtlety) |
 | **Role** | DPS — PvP |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.70753 (2026-11-03 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -26,14 +26,14 @@ The Combat PvP build derived on 2026-09-30 (derive_pvp.py): the stats model's Pv
 | Talent | Pts | vs Classic | Effect at this rank |
 |---|---|---|---|
 | **Coup de Grace** | 3/3 | changed | Increases the damage done by your Eviscerate ability by 20%, and the damage and storage rate of your Death Mark ability by 20%. |
-| **Efficient Strikes** | 2/2 | unchanged | Reduces the Energy costs of Sinister Strike and Hemorrhage by 5. |
+| **Efficient Strikes** | 2/2 | unchanged | Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 5. |
 | **Lightning Reflexes** | 5/5 | unchanged | Increases your Dodge chance by 5%. |
 | **Deflection** | 3/3 | changed | Increases your Parry chance by 6%. |
 | **Improved Sprint** | 2/2 | unchanged | Gives a 100% chance to remove all movement impairing effects when you activate your Sprint ability. |
 | **Precision** | 3/3 | changed | Improves your chance to hit by 3%. |
 | **Endurance** | 2/2 | changed | Reduces the cooldown of your Sprint and Evasion abilities by 60%. |
 | **Riposte** | 1/1 | unchanged | A strike that becomes active after parrying an opponent's attack. This attack deals 150% weapon damage and disarms the target for 6 sec. |
-| **Aggression** | 3/3 | changed | Increases the damage of Sinister Strike and Eviscerate by 15%. |
+| **Aggression** | 3/3 | changed | Increases the damage of your Sinister Strike and Eviscerate abilities by 15%. |
 | **Flawless Execution** | 1/1 | **NEW** | Reduces the Energy cost of your Eviscerate ability by 15. |
 | **Improved Kick** | 2/2 | unchanged | Gives your Kick ability a 100% chance to Silence the target for 2 sec. |
 | **Weapon Expertise** | 2/2 | changed | Reduces the chance for your attacks to be Dodged or Parried by 2%. |
@@ -52,7 +52,7 @@ The Combat PvP build derived on 2026-09-30 (derive_pvp.py): the stats model's Pv
 | **Initiative** | 3/3 | changed | Gives you a 100% chance to add an additional combo point to your target when using your Ambush, Garrote, or Cheap Shot ability. |
 | **Premeditation** | 1/1 | changed | Adds 2 Combo Points to your target. You must add to or use those combo points within 20 sec or the combo points are lost. |
 | **Elusiveness** | 2/2 | unchanged | Reduces the cooldown of your Vanish and Blind abilities by 90 sec. |
-| **Ghostly Strike** | 1/1 | changed | A strike that deals 125% (180% if a Dagger is equipped in your Main Hand) weapon damage and increases your chance to dodge by 15% for 7 sec. Awards 1 combo point. Also causes your next Ambush or Garrote cast within 7 seconds to not require Stealth. |
+| **Ghostly Strike** | 1/1 | changed | A strike that deals 125% (180% if a Dagger is equipped in your Main Hand) weapon damage, increases your chance to dodge by 15% for 7 sec, and causes your next Ambush or Garrote cast within 7 sec to not require Stealth. Awards 1 combo point. |
 
 ## Core talents (priority order)
 

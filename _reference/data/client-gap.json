@@ -1,23 +1,23 @@
 {
- "checked": "2026-12-01T10:48",
+ "checked": "2026-12-04T06:52",
  "data": {
-  "talents": "1.60.1.70753",
-  "spells": "1.60.1.70938",
-  "client": "1.60.1.70938"
+  "talents": "1.60.1.71139",
+  "spells": "1.60.1.71139",
+  "client": "1.60.1.71139"
  },
  "errors": [],
  "sim": {
-  "pin": "03b1a2c1e7b7893d96137786e08861d458da4753",
+  "pin": "496baf7f10b43bb00f7bdbb536e97c97369b1820",
   "upstream": {
-   "head": "1c89a5e5468e6157504a168d19cee5fbef931ecd",
-   "date": "2026-12-01",
-   "behind": 642
+   "head": "496baf7f10b43bb00f7bdbb536e97c97369b1820",
+   "date": "2026-12-04",
+   "behind": 0
   }
  },
  "live": {
   "build": "1.60.1.71139",
   "date": "2026-11-25"
  },
- "client_behind": true,
- "talents_behind": true
+ "client_behind": false,
+ "talents_behind": false
 }

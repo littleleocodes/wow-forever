@@ -79,18 +79,18 @@ Talent-by-talent check against the Forever beta-client trees (`../forever/talent
 
 | Tree | Talent | Pts | In Forever | Detail |
 |---|---|---|---|---|
-| Elemental | Convection | 5 | changed | tier 1, max 5 — tooltip changed; tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5) |
+| Elemental | Convection | 5 | changed | tier 1, max 5 — tooltip changed; tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5) |
 | Elemental | Concussion | 5 | changed | tier 1, max 5 — tooltip changed |
-| Elemental | Call of Flame | 3 | changed | tier 2, max 3 — tooltip changed; moved in build 1.60.1.70753: was row 2, col 3; tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3) |
-| Elemental | Elemental Focus | 1 | moved | tier 3, max 1 — was Elemental row 3, col 1; moved in build 1.60.1.70753: was row 3, col 2 |
-| Elemental | Call of Thunder | 5 | changed | tier 5, max 1 — max rank 5 → 1; tooltip changed; was Elemental row 3, col 3; moved in build 1.60.1.70753: was row 4, col 3; tooltip changed in build 1.60.1.70753 (ranks 1); prerequisite changed in build 1.60.1.70753: was elemental alacrity |
-| Elemental | Eye of the Storm | 3 | changed | tier 4, max 3 — tooltip changed; tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3) |
-| Elemental | Elemental Fury | 1 | changed | tier 6, max 5 — max rank 1 → 5; tooltip changed; was Elemental row 5, col 2; prerequisite changed in build 1.60.1.70753: was call of thunder |
+| Elemental | Call of Flame | 3 | changed | tier 2, max 3 — tooltip changed; moved in build 1.60.1.71139: was row 2, col 3; tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3) |
+| Elemental | Elemental Focus | 1 | moved | tier 3, max 1 — was Elemental row 3, col 1; moved in build 1.60.1.71139: was row 3, col 2 |
+| Elemental | Call of Thunder | 5 | changed | tier 5, max 1 — max rank 5 → 1; tooltip changed; was Elemental row 3, col 3; moved in build 1.60.1.71139: was row 4, col 3; tooltip changed in build 1.60.1.71139 (ranks 1); prerequisite changed in build 1.60.1.71139: was elemental alacrity |
+| Elemental | Eye of the Storm | 3 | changed | tier 4, max 3 — tooltip changed; tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3) |
+| Elemental | Elemental Fury | 1 | changed | tier 6, max 5 — max rank 1 → 5; tooltip changed; was Elemental row 5, col 2; prerequisite changed in build 1.60.1.71139: was call of thunder |
 | Elemental | Storm Reach | 2 | **REMOVED** | removed from Classic |
-| Elemental | Lightning Mastery | 5 | new | tier 7, max 1 — renamed from Lava Burst in build 1.60.1.70753; tooltip changed in build 1.60.1.70753 (ranks 1); prerequisite changed in build 1.60.1.70753: was lightning overload |
+| Elemental | Lightning Mastery | 5 | new | tier 7, max 1 — renamed from Lava Burst in build 1.60.1.71139; tooltip changed in build 1.60.1.71139 (ranks 1); prerequisite changed in build 1.60.1.71139: was lightning overload |
 | Elemental | Elemental Mastery | 1 | **REMOVED** | removed from Classic |
-| Restoration | Tidal Focus | 5 | changed | tier 1, max 5 — tooltip changed; was Restoration row 1, col 3; moved in build 1.60.1.70753: was row 2, col 3 |
-| Restoration | Totemic Focus | 5 | changed | tier 2, max 5 — tooltip changed; was Restoration row 2, col 3; moved in build 1.60.1.70753: was row 1, col 3 |
+| Restoration | Tidal Focus | 5 | changed | tier 1, max 5 — tooltip changed; was Restoration row 1, col 3; moved in build 1.60.1.71139: was row 2, col 3 |
+| Restoration | Totemic Focus | 5 | changed | tier 2, max 5 — tooltip changed; was Restoration row 2, col 3; moved in build 1.60.1.71139: was row 1, col 3 |
 | Restoration | Improved Reincarnation | 1 | changed | tier 2, max 2 — tooltip changed; was Restoration row 2, col 1 |
 | Restoration | Nature's Guidance | 3 | **REMOVED** | removed from Classic |
 | Restoration | Totemic Mastery | 1 | **REMOVED** | removed from Classic |

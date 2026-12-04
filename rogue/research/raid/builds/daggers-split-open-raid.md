@@ -7,7 +7,7 @@
 | **Build** | 29/22/0 (Assassination / Combat / Subtlety) |
 | **Role** | DPS — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.70753 (2026-11-03 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -23,13 +23,13 @@ The Daggers (split) (an Assassination/Combat hybrid) raid build the open talent 
 | **Ruthlessness** | 3/3 | unchanged | Gives your finishing moves a 60% chance to add a Combo Point to your target. |
 | **Improved Slice and Dice** | 3/3 | unchanged | Increases the duration of your Slice and Dice ability by 45%. |
 | **Vigor** | 1/2 | changed | Increases your maximum Energy by 5. |
-| **Blood Splatter** | 1/1 | **NEW** | Increases the duration of your Rupture ability by 6 seconds and your Garrote ability by 9 seconds. |
-| **Lethality** | 2/2 | changed | Grants 20% increased Critical Strike damage to your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities. |
+| **Blood Splatter** | 1/1 | **NEW** | Increases the duration of your Rupture ability by 6 sec and your Garrote ability by 9 sec. |
+| **Lethality** | 2/2 | changed | Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 20%. |
 | **Vile Poisons** | 2/5 | moved | Increases the damage dealt by your poisons by 8% and gives your poisons an additional 16% chance to resist dispel effects. |
 | **Cold Blood** | 1/1 | changed | When activated, increases the critical strike chance of your next Sinister Strike, Backstab, Ambush, Eviscerate, or Mutilate by 100%. |
 | **Improved Poisons** | 2/5 | changed | Increases the chance to apply Poisons to your target by 4%, and gives Poison applications a 20% chance to not consume a charge. |
 | **Relentless Strikes** | 5/5 | unchanged | Your finishing moves have a 20% chance per Combo Point to restore 25 Energy. |
-| **Venom** | 1/1 | **NEW** | Causes your Shank ability to increase your Poison damage by 30% and your chance to apply Poisons by 20% for 6 seconds. |
+| **Venom** | 1/1 | **NEW** | Causes your Shank ability to increase your Poison damage by 30% and your chance to apply Poisons by 20% for 6 sec. |
 | **Seal Fate** | 3/3 | moved | Your critical strikes from abilities that add Combo Points have a 100% chance to add an additional Combo Point. |
 
 ### Combat (22)
@@ -43,7 +43,7 @@ The Daggers (split) (an Assassination/Combat hybrid) raid build the open talent 
 | **Composure** | 2/2 | **NEW** | Increases the Energy cost reduction of your Poised ability by 10. |
 | **Flawless Execution** | 1/1 | **NEW** | Reduces the Energy cost of your Eviscerate ability by 15. |
 | **Weapon Expertise** | 1/2 | changed | Reduces the chance for your attacks to be Dodged or Parried by 1%. |
-| **Aggression** | 3/3 | changed | Increases the damage of Sinister Strike and Eviscerate by 15%. |
+| **Aggression** | 3/3 | changed | Increases the damage of your Sinister Strike and Eviscerate abilities by 15%. |
 | **Dual Wield Specialization** | 2/2 | changed | Increases the damage done by your off-hand weapon by 50%. |
 
 ### Subtlety (0)

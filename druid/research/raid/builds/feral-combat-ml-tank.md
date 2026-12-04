@@ -7,7 +7,7 @@
 | **Build** | 9/35/7 (Balance / Feral Combat / Restoration) |
 | **Role** | TANK — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.70753 (2026-11-03 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -19,7 +19,7 @@ The Feral Combat tank build the machine-learning talent search found in the comm
 
 | Talent | Pts | vs Classic | Effect at this rank |
 |---|---|---|---|
-| **Improved Wrath** | 5/5 | changed | Reduces the cast time of your Wrath spell by 0.5 sec and its Mana cost by 50%. |
+| **Starlight Wrath** | 5/5 | changed | Reduces the cast time of your Wrath and Starfire spells by 0.5 sec and the Mana cost of your Wrath spell by 50%. |
 | **Nature's Majesty** | 2/2 | **NEW** | Increases your critical strike chance with spells and melee attacks by 4%. |
 | **Nature's Reach** | 2/2 | changed | Increases the range of your offensive Balance spells by 20% and improves your chance to hit by 4%. |
 
@@ -113,6 +113,7 @@ Damage by ability (threat for tanks):
 - Independent runs agreeing in the last cycle: 3/3; two-move check: 350 one-move and 47,117 two-move builds, none better.
 - 2026-10-29 filler audit (raidsim/filler_audit.py, user question on zero-value fillers): points the simulator measures at 0 moved, one at a time, to talents that help in a real raid (interrupt protection, threat, mana, range, survival; the simulator cannot see these, so the order is our judgment) or that gain DPS: Genesis -> Improved Wrath (range); Genesis -> Improved Wrath (range); Genesis -> Improved Wrath (range); Genesis -> Improved Wrath (range); Genesis -> Improved Wrath (range). Net -0.03% on a third seed.
 - 2026-10-30 (repair_builds.py, client build 1.60.1.70707 trees): 9/35/7 -> 9/35/7; +1 Heart of the Wild (tier gating for Naturalist); +1 Heart of the Wild (tier gating for Naturalist); +1 Heart of the Wild (tier gating for Naturalist); +1 Heart of the Wild (tier gating for Naturalist); +1 Heart of the Wild (tier gating for Naturalist); -1 Feral Swiftness (over 51); -1 Feral Swiftness (over 51); -1 Savage Fury (over 51); -1 Savage Fury (over 51); -1 Blood Frenzy (over 51) (refill: the feral-bear-tank model, raid-dps).
+- 2026-12-04 (repair_builds.py, client build 1.60.1.71139 trees): 9/35/7 -> 9/35/7; Improved Wrath -> Starlight Wrath (renamed) (refill: the feral-bear-tank model, raid-tank).
 
 ## Open questions (verify in the live game)
 

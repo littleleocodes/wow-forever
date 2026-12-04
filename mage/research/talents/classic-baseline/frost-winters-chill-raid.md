@@ -87,11 +87,11 @@ Talent-by-talent check against the Forever beta-client trees (`../forever/talent
 | Frost | Improved Frost Nova | 2 | unchanged | tier 2, max 2 |
 | Frost | Piercing Ice | 3 | unknown | not found in Forever data |
 | Frost | Cold Snap | 1 | changed | tier 5, max 1 — tooltip changed; was Frost row 3, col 2 |
-| Frost | Frost Channeling | 3 | moved | tier 3, max 3 — was Frost row 4, col 2; moved in build 1.60.1.70753: was row 3, col 2 |
+| Frost | Frost Channeling | 3 | moved | tier 3, max 3 — was Frost row 4, col 2; moved in build 1.60.1.71139: was row 3, col 2 |
 | Frost | Shatter | 5 | changed | tier 4, max 3 — max rank 5 → 3; tooltip changed; was Frost row 4, col 3 |
 | Frost | Ice Block | 1 | moved | tier 4, max 1 — was Frost row 5, col 2 |
-| Frost | Winter's Chill | 5 | changed | tier 6, max 5 — tooltip changed; tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5) |
-| Frost | Ice Barrier | 1 | changed | tier 7, max 1 — tooltip changed; tooltip changed in build 1.60.1.70753 (ranks 1) |
+| Frost | Winter's Chill | 5 | changed | tier 6, max 5 — tooltip changed; tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5) |
+| Frost | Ice Barrier | 1 | changed | tier 7, max 1 — tooltip changed; tooltip changed in build 1.60.1.71139 (ranks 1) |
 
 **3 point(s) of this build no longer exist in Forever** and must be re-spent; see `../forever/README.md` for how they were re-spent.
 

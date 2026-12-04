@@ -201,7 +201,7 @@
  "Call of Thunder": {
   "tree": "Elemental",
   "max": 1,
-  "text": "Increases critical strike chance of Lightning Bolt and Chain Lightning by 5%.",
+  "text": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%.",
   "effects": [
    {
     "channel": "crit",
@@ -250,7 +250,7 @@
  "Lightning Mastery": {
   "tree": "Elemental",
   "max": 1,
-  "text": "Gain mastery over Fire and Lightning, reducing the cast time of Lightning Bolt by 0.5 sec, and removing the cooldown from Chain Lightning. Lasts 15 sec.",
+  "text": "Gain mastery over Lightning, reducing the cast time of your Lightning Bolt spell by 0.5 sec, and removing the cooldown from your Chain Lightning spell. Lasts 15 sec.",
   "effects": []
  },
  "Earth's Grasp": {
@@ -323,7 +323,7 @@
  "Mental Dexterity": {
   "tree": "Enhancement",
   "max": 3,
-  "text": "Increases your Attack Power by an amount equal to 50% of your Intellect.",
+  "text": "Increases your Attack Power by an amount equal to 33% of your Intellect.",
   "effects": []
  },
  "Improved Lightning Shield": {
@@ -405,7 +405,7 @@
  "Stormstrike": {
   "tree": "Enhancement",
   "max": 1,
-  "text": "Instantly strike for 100% normalized weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
+  "text": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
   "effects": []
  },
  "Improved Ghost Wolf": {
@@ -468,7 +468,7 @@
  "Maelstrom Weapon": {
   "tree": "Enhancement",
   "max": 5,
-  "text": "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+  "text": "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 6 times per minute.",
   "effects": []
  },
  "Rage of the Farseer": {

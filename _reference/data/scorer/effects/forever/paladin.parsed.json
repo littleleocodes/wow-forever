@@ -181,7 +181,7 @@
  "Oath of Light": {
   "tree": "Holy",
   "max": 1,
-  "text": "Swear an Oath to protect target ally for 5 min, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 229. Only one Oath of Light may be sworn by t",
+  "text": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 229. Only one Oath of Light may be sworn by ",
   "effects": []
  },
  "Consecrated Ground": {
@@ -586,7 +586,7 @@
  "Two-Handed Weapon Specialization": {
   "tree": "Retribution",
   "max": 3,
-  "text": "Increases the Holy and Physical damage you deal by 2%, and reduces all threat you generate by 7% while a two-handed melee weapon is equipped.",
+  "text": "Increases the Physical and Holy damage you deal by 2%, and reduces all threat you generate by 7% while a two-handed melee weapon is equipped.",
   "effects": [
    {
     "channel": "threat",

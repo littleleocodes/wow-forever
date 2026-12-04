@@ -158,6 +158,22 @@ def talent_numbers():
 TNUM = talent_numbers()
 
 
+def _ve_self_share():
+    """Vampiric Embrace's heal on the priest: the party share times the self bonus. 71139 (data refresh of 2026-12-04): "healed for 10% ...
+    You receive 100% increased healing on yourself from this effect" = 20% for the priest, as the 20% of the text before."""
+    for tr in TREE["trees"]:
+        for x in tr["talents"]:
+            if x["name"] == "Vampiric Embrace":
+                txt = x["ranks"][-1] or ""
+                share = re.search(r"healed for (\d+)% of any Shadow spell damage", txt)
+                bonus = re.search(r"receive (\d+)% increased healing on yourself", txt)
+                return (float(share.group(1)) if share else 0.0) / 100 * (1 + (float(bonus.group(1)) if bonus else 0.0) / 100)
+    return 0.0
+
+
+VE_SELF = _ve_self_share()
+
+
 def swd_backlash():
     """Shadow Word: Death's backlash as a share of maximum health, from the spell's text (10% until the 2026-10-30 hotfix, 30% since)."""
     for tab in SPELLBOOK.get("tabs", []):
@@ -181,7 +197,7 @@ MECHANICS = {
     "Improved Psychic Scream": "-2s/rank Psychic Scream cooldown",
     "Mind Flay": "unlocks Mind Flay (3s channel, 3 ticks, 50% slow)",
     "Improved Mind Flay": "each Mind Flay tick deals 10%/rank more than the one before it in the same channel (client 70425; compounding: 1, 1.2, 1.44 at 2/2; was +10%/rank, range and a weaker slow)",
-    "Vampiric Embrace": "20% of Shadow damage dealt heals you for 30s (30 s cooldown since client 70425, 40 mana)",
+    "Vampiric Embrace": "20% of Shadow damage dealt heals you for 30s (71139: 10% for the party, doubled on the priest) (30 s cooldown since client 70425, 40 mana)",
     "Shadow Weaving": "33%/rank chance per Shadow hit: +2% Shadow damage the target takes from you per stack (5 stacks, 15s; a debuff on the mob since client 70425, so the stacks start over on every mob)",
     "Dark Inspiration": "+3%/rank Spirit (mana regeneration) for 10 s after a Mind Blast hit or a fully channelled Mind Flay (client 70425; its party share does nothing solo)",
     "Devouring Contagion": "-25%/rank Devouring Plague mana cost (the spread on a kill: not modelled)",
@@ -625,7 +641,7 @@ class PriestModule(BaseModule):
                 fight.note("Blackout stun")
             ve = m.debuffs.get("Vampiric Embrace")
             if ve and ve["until"] > t:
-                fight.heal(Spell("Vampiric Embrace", "shadow"), 0.20 * amount)
+                fight.heal(Spell("Vampiric Embrace", "shadow"), VE_SELF * amount)
             if spell.name.startswith("Devouring Plague"):
                 fight.heal(Spell("Devouring Plague heal", "shadow"), amount)
 

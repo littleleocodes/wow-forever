@@ -1,15 +1,15 @@
 {
   "slug": "paladin",
   "name": "Paladin",
-  "build": "1.60.1.70753",
-  "captured": "2026-11-03",
+  "build": "1.60.1.71139",
+  "captured": "2026-12-04",
   "tooltip_level": 60,
-  "source": "World of Warcraft: Forever beta client, build 1.60.1.70753: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-11-03, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo).",
+  "source": "World of Warcraft: Forever beta client, build 1.60.1.71139: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-11-27, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71139 with its hotfix caches); talents the export lacks take Wowhead's tooltip.",
   "sources": {
     "talentsforever": {
       "url": "https://talentsforever.com/data.json",
-      "generated": "2026-11-03",
-      "build": "1.60.1.70753",
+      "generated": "2026-11-27",
+      "build": "1.60.1.71139",
       "license": "CC-BY-4.0",
       "attribution": "Data from talentsforever.com (https://talentsforever.com)"
     },
@@ -24,13 +24,18 @@
       "url": "https://warcraftforever.games/talents/paladin",
       "build": "1.60.1.70205",
       "captured": "2026-10-04"
+    },
+    "simulator_trees": {
+      "path": "wowsims/forever ui/sim/talents/trees",
+      "build": "1.60.1.71139",
+      "note": "tree structure (positions, rank caps, prerequisites) from the simulator's live-client trees"
     }
   },
   "removed_since_demo": [
     {
       "tree": "Holy",
       "name": "Voice of Truth",
-      "build": "1.60.1.70753",
+      "build": "1.60.1.71139",
       "row": 3,
       "col": 1,
       "maxRank": 1,
@@ -39,7 +44,7 @@
     {
       "tree": "Protection",
       "name": "Improved Seal of Fury",
-      "build": "1.60.1.70753",
+      "build": "1.60.1.71139",
       "row": 3,
       "col": 1,
       "maxRank": 1,
@@ -48,7 +53,7 @@
     {
       "tree": "Protection",
       "name": "One-Handed Weapon Specialization",
-      "build": "1.60.1.70753",
+      "build": "1.60.1.71139",
       "row": 4,
       "col": 2,
       "maxRank": 3,
@@ -57,7 +62,7 @@
     {
       "tree": "Retribution",
       "name": "Instrument of Law",
-      "build": "1.60.1.70753",
+      "build": "1.60.1.71139",
       "row": 6,
       "col": 3,
       "maxRank": 2,
@@ -69,13 +74,10 @@
       "tree": "Retribution",
       "from": "Twist of Light",
       "to": "Unsealed Wrath",
-      "build": "1.60.1.70753"
+      "build": "1.60.1.71139"
     }
   ],
   "merge_notes": [
-    "Holy: the Trait-edge snapshot disagrees with the talentsforever export (only in the snapshot: Divine Intellect, Unyielding Faith, Voice of Truth; only in the export: Boundless Light, Holy Conduit, Oath of Light; moved or re-capped: Consecrated Ground, Divine Favor, Divine Precision, Divine Strength, Illumination, Improved Seals, Infusion of Light, Purifying Power, Reverence, Spiritual Focus); the export's positions, rank caps and prerequisites used for this tree",
-    "Protection: the Trait-edge snapshot disagrees with the talentsforever export (only in the snapshot: Improved Seal of Fury, One-Handed Weapon Specialization; only in the export: Divine Intellect, Shieldsworn, Stoicism; moved or re-capped: Anticipation, Holy Shield, Improved Hammer of Justice, Improved Righteous Fury, Iron Creed, Sacred Duty, Shield Specialization, Templar's Bulwark, Toughness); the export's positions, rank caps and prerequisites used for this tree",
-    "Retribution: the Trait-edge snapshot disagrees with the talentsforever export (only in the snapshot: Holy Conduit, Instrument of Law, Twist of Light; only in the export: Turn Evil, Unsealed Wrath, Unyielding Faith; moved or re-capped: Champion of the Light, Conviction, Repentance, Sacred Arbiter, Sanctified Judgement, Two-Handed Weapon Specialization, Vengeance); the export's positions, rank caps and prerequisites used for this tree",
     "live hotfix numbers of 2026-10-30 written into Oath of Light (hotfix_text.py; sources https://foreverchanges.pro/patch-notes, https://wowforever.be/news/druids-and-paladins-get-reshuffled-talent-trees/)"
   ],
   "trees": [
@@ -116,9 +118,9 @@
           "diff": [
             "max rank 5 → 2",
             "tooltip changed",
-            "moved in build 1.60.1.70753: was row 2, col 2",
-            "max rank 2 -> 5 in build 1.60.1.70753",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5)"
+            "moved in build 1.60.1.71139: was row 2, col 2",
+            "max rank 2 -> 5 in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -138,7 +140,7 @@
           "status": "same",
           "evidence": "paladin/02-paladin-holy-divine-strength.jpg",
           "diff": [
-            "moved in build 1.60.1.70753: was row 1, col 2"
+            "moved in build 1.60.1.71139: was row 1, col 2"
           ]
         },
         {
@@ -185,9 +187,9 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "moved in build 1.60.1.70753: was row 3, col 2",
-            "max rank 3 -> 2 in build 1.60.1.70753",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2)"
+            "moved in build 1.60.1.71139: was row 3, col 2",
+            "max rank 3 -> 2 in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)"
           ]
         },
         {
@@ -213,8 +215,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "max rank 3 -> 5 in build 1.60.1.70753",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5)"
+            "max rank 3 -> 5 in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -231,7 +233,7 @@
           "status": "new",
           "evidence": "paladin/10-paladin-holy-purifying-power.jpg",
           "diff": [
-            "moved in build 1.60.1.70753: was row 3, col 3"
+            "moved in build 1.60.1.71139: was row 3, col 3"
           ]
         },
         {
@@ -248,7 +250,7 @@
           "evidence": "paladin/13-paladin-holy-divine-favor.jpg",
           "diff": [
             "was Holy row 5, col 2",
-            "moved in build 1.60.1.70753: was row 4, col 3"
+            "moved in build 1.60.1.71139: was row 4, col 3"
           ]
         },
         {
@@ -276,7 +278,7 @@
           "evidence": "paladin/12-paladin-holy-illumination.jpg",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.70753: was row 4, col 2"
+            "moved in build 1.60.1.71139: was row 4, col 2"
           ],
           "prereq": {
             "id": "holy/reverence",
@@ -297,7 +299,7 @@
           "status": "new",
           "evidence": "paladin/38-paladin-retribution-holy-conduit.jpg",
           "diff": [
-            "moved in build 1.60.1.70753: was row 2, col 2"
+            "moved in build 1.60.1.71139: was row 2, col 2"
           ]
         },
         {
@@ -320,10 +322,10 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "moved in build 1.60.1.70753: was row 5, col 1",
-            "max rank 3 -> 2 in build 1.60.1.70753",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2)",
-            "prerequisite changed in build 1.60.1.70753: was holy shock"
+            "moved in build 1.60.1.71139: was row 5, col 1",
+            "max rank 3 -> 2 in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)",
+            "prerequisite changed in build 1.60.1.71139: was holy shock"
           ]
         },
         {
@@ -340,7 +342,7 @@
           "status": "new",
           "evidence": "paladin/11-paladin-holy-infusion-of-light.jpg",
           "diff": [
-            "moved in build 1.60.1.70753: was row 4, col 1"
+            "moved in build 1.60.1.71139: was row 4, col 1"
           ]
         },
         {
@@ -351,11 +353,11 @@
           "icon": "spell_holy_greaterblessingoflight",
           "maxRank": 1,
           "ranks": [
-            "Swear an Oath to protect target ally for 5 min, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 229. Only one Oath of Light may be sworn by the Paladin at any one time."
+            "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 229. Only one Oath of Light may be sworn by the Paladin at any one time."
           ],
           "status": "new",
           "diff": [
-            "added in build 1.60.1.70753"
+            "added in build 1.60.1.71139"
           ],
           "hotfix": {
             "date": "2026-10-30",
@@ -367,7 +369,7 @@
               1
             ],
             "before": {
-              "1": "Swear an Oath to protect target ally for 5 min, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 230. Only one Oath of Light may be sworn by the Paladin at any one time."
+              "1": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 230. Only one Oath of Light may be sworn by the Paladin at any one time."
             }
           }
         },
@@ -385,7 +387,7 @@
           "status": "new",
           "evidence": "paladin/16-paladin-holy-consecrated-ground.jpg",
           "diff": [
-            "moved in build 1.60.1.70753: was row 5, col 3"
+            "moved in build 1.60.1.71139: was row 5, col 3"
           ]
         },
         {
@@ -421,7 +423,7 @@
           ],
           "status": "new",
           "diff": [
-            "added in build 1.60.1.70753"
+            "added in build 1.60.1.71139"
           ],
           "prereq": {
             "id": "holy/holy-shock",
@@ -461,7 +463,7 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -481,7 +483,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.70753 (ranks 1)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1)"
           ],
           "prereq": {
             "id": "holy/holy-shock",
@@ -520,7 +522,7 @@
           "status": "same",
           "evidence": "paladin/03-paladin-holy-divine-intellect.jpg",
           "diff": [
-            "moved in build 1.60.1.70753: was row 1, col 3"
+            "moved in build 1.60.1.71139: was row 1, col 3"
           ]
         },
         {
@@ -556,7 +558,7 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -622,8 +624,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "moved in build 1.60.1.70753: was row 3, col 4",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2)"
+            "moved in build 1.60.1.71139: was row 3, col 4",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)"
           ]
         },
         {
@@ -639,7 +641,7 @@
           "status": "new",
           "evidence": "paladin/31-paladin-protection-templars-bulwark.jpg",
           "diff": [
-            "moved in build 1.60.1.70753: was row 5, col 2"
+            "moved in build 1.60.1.71139: was row 5, col 2"
           ]
         },
         {
@@ -658,7 +660,7 @@
           "evidence": "paladin/30-paladin-protection-improved-hammer-of-justice.jpg",
           "diff": [
             "was Protection row 4, col 2",
-            "moved in build 1.60.1.70753: was row 4, col 3"
+            "moved in build 1.60.1.71139: was row 4, col 3"
           ]
         },
         {
@@ -687,8 +689,8 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "max rank 3 -> 2 in build 1.60.1.70753",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2)"
+            "max rank 3 -> 2 in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)"
           ],
           "prereq": {
             "id": "protection/redoubt",
@@ -713,7 +715,7 @@
           "evidence": "paladin/19-paladin-protection-toughness.jpg",
           "diff": [
             "was Protection row 2, col 4",
-            "moved in build 1.60.1.70753: was row 1, col 2"
+            "moved in build 1.60.1.71139: was row 1, col 2"
           ]
         },
         {
@@ -733,8 +735,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.70753 (ranks 1)",
-            "prerequisite changed in build 1.60.1.70753: was improved seal of fury"
+            "tooltip changed in build 1.60.1.71139 (ranks 1)",
+            "prerequisite changed in build 1.60.1.71139: was improved seal of fury"
           ],
           "prereq": {
             "id": "protection/templar-s-bulwark",
@@ -768,8 +770,8 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.70753: was row 3, col 2",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3)"
+            "moved in build 1.60.1.71139: was row 3, col 2",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -798,7 +800,7 @@
           "diff": [
             "tooltip changed",
             "was Protection row 3, col 4",
-            "moved in build 1.60.1.70753: was row 2, col 4"
+            "moved in build 1.60.1.71139: was row 2, col 4"
           ]
         },
         {
@@ -814,7 +816,7 @@
           ],
           "status": "new",
           "diff": [
-            "added in build 1.60.1.70753"
+            "added in build 1.60.1.71139"
           ]
         },
         {
@@ -838,9 +840,9 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.70753: was row 7, col 2",
-            "tooltip changed in build 1.60.1.70753 (ranks 1)",
-            "prerequisite changed in build 1.60.1.70753: was templar s bulwark"
+            "moved in build 1.60.1.71139: was row 7, col 2",
+            "tooltip changed in build 1.60.1.71139 (ranks 1)",
+            "prerequisite changed in build 1.60.1.71139: was templar s bulwark"
           ]
         },
         {
@@ -876,7 +878,7 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -902,8 +904,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "max rank 5 -> 3 in build 1.60.1.70753",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3)"
+            "max rank 5 -> 3 in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -918,7 +920,7 @@
           ],
           "status": "new",
           "diff": [
-            "added in build 1.60.1.70753"
+            "added in build 1.60.1.71139"
           ],
           "prereq": {
             "id": "protection/holy-shield",
@@ -1039,9 +1041,9 @@
           "diff": [
             "tooltip changed",
             "was Retribution row 3, col 2",
-            "moved in build 1.60.1.70753: was row 2, col 3",
-            "max rank 5 -> 3 in build 1.60.1.70753",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3)"
+            "moved in build 1.60.1.71139: was row 2, col 3",
+            "max rank 5 -> 3 in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -1059,7 +1061,7 @@
           "status": "new",
           "evidence": "paladin/41-paladin-retribution-sanctified-judgement.jpg",
           "diff": [
-            "moved in build 1.60.1.70753: was row 3, col 2"
+            "moved in build 1.60.1.71139: was row 3, col 2"
           ]
         },
         {
@@ -1089,7 +1091,7 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -1112,7 +1114,7 @@
           "diff": [
             "tooltip changed",
             "was Holy row 3, col 4",
-            "moved in build 1.60.1.70753: was row 2, col 4"
+            "moved in build 1.60.1.71139: was row 2, col 4"
           ]
         },
         {
@@ -1136,7 +1138,7 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "tooltip changed in build 1.60.1.70753 (ranks 1)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1)"
           ]
         },
         {
@@ -1194,7 +1196,7 @@
           "status": "new",
           "evidence": "paladin/45-paladin-retribution-sacred-arbiter.jpg",
           "diff": [
-            "moved in build 1.60.1.70753: was row 4, col 3"
+            "moved in build 1.60.1.71139: was row 4, col 3"
           ]
         },
         {
@@ -1205,9 +1207,9 @@
           "icon": "inv_hammer_04",
           "maxRank": 3,
           "ranks": [
-            "Increases the Holy and Physical damage you deal by 2%, and reduces all threat you generate by 7% while a two-handed melee weapon is equipped.",
-            "Increases the Holy and Physical damage you deal by 4%, and reduces all threat you generate by 14% while a two-handed melee weapon is equipped.",
-            "Increases the Holy and Physical damage you deal by 6%, and reduces all threat you generate by 20% while a two-handed melee weapon is equipped."
+            "Increases the Physical and Holy damage you deal by 2%, and reduces all threat you generate by 7% while a two-handed melee weapon is equipped.",
+            "Increases the Physical and Holy damage you deal by 4%, and reduces all threat you generate by 14% while a two-handed melee weapon is equipped.",
+            "Increases the Physical and Holy damage you deal by 6%, and reduces all threat you generate by 20% while a two-handed melee weapon is equipped."
           ],
           "status": "same",
           "evidence": "paladin/47-paladin-retribution-two-handed-weapon-specialization.jpg",
@@ -1218,8 +1220,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "moved in build 1.60.1.70753: was row 5, col 1",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3)"
+            "moved in build 1.60.1.71139: was row 5, col 1",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -1235,7 +1237,7 @@
           ],
           "status": "new",
           "diff": [
-            "added in build 1.60.1.70753"
+            "added in build 1.60.1.71139"
           ]
         },
         {
@@ -1252,7 +1254,7 @@
           "evidence": "paladin/49-paladin-retribution-repentance.jpg",
           "diff": [
             "was Retribution row 7, col 2",
-            "moved in build 1.60.1.70753: was row 5, col 3"
+            "moved in build 1.60.1.71139: was row 5, col 3"
           ]
         },
         {
@@ -1286,9 +1288,9 @@
             "max rank 5 → 3",
             "tooltip changed",
             "was Retribution row 6, col 2",
-            "moved in build 1.60.1.70753: was row 5, col 2",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3)",
-            "prerequisite changed in build 1.60.1.70753: was sanctified judgement"
+            "moved in build 1.60.1.71139: was row 5, col 2",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)",
+            "prerequisite changed in build 1.60.1.71139: was sanctified judgement"
           ],
           "prereq": {
             "id": "retribution/seal-of-command",
@@ -1318,9 +1320,9 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "moved in build 1.60.1.70753: was row 6, col 2",
-            "max rank 3 -> 5 in build 1.60.1.70753",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5)"
+            "moved in build 1.60.1.71139: was row 6, col 2",
+            "max rank 3 -> 5 in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -1340,8 +1342,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "renamed from Twist of Light in build 1.60.1.70753",
-            "tooltip changed in build 1.60.1.70753 (ranks 1)"
+            "renamed from Twist of Light in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1)"
           ],
           "prereq": {
             "id": "retribution/repentance",

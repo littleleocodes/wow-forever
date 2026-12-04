@@ -1,5 +1,21 @@
 {
  "type": "TypeAPL",
+ "prepullActions": [
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "itemId": 13937
+     }
+    }
+   },
+   "doAtValue": {
+    "const": {
+     "val": "-1.5s"
+    }
+   }
+  }
+ ],
  "priorityList": [
   {
    "action": {

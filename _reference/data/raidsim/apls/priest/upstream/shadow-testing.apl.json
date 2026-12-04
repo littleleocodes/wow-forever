@@ -3,6 +3,20 @@
  "prepullActions": [
   {
    "action": {
+    "castSpell": {
+     "spellId": {
+      "itemId": 13937
+     }
+    }
+   },
+   "doAtValue": {
+    "const": {
+     "val": "-3s"
+    }
+   }
+  },
+  {
+   "action": {
     "condition": {
      "variableRef": {
       "name": "Troll"
@@ -67,7 +81,8 @@
     },
     "castSpell": {
      "spellId": {
-      "spellId": 1277328
+      "spellId": 1277328,
+      "rank": 5
      }
     }
    }
@@ -102,6 +117,13 @@
   },
   {
    "action": {
+    "groupReference": {
+     "groupName": "Cooldowns"
+    }
+   }
+  },
+  {
+   "action": {
     "autocastOtherCooldowns": {}
    }
   },
@@ -114,7 +136,8 @@
     },
     "castSpell": {
      "spellId": {
-      "spellId": 10894
+      "spellId": 10894,
+      "rank": 8
      }
     }
    }
@@ -126,7 +149,8 @@
       "val": {
        "dotIsActive": {
         "spellId": {
-         "spellId": 19280
+         "spellId": 19280,
+         "rank": 6
         }
        }
       }
@@ -134,7 +158,8 @@
     },
     "castSpell": {
      "spellId": {
-      "spellId": 19280
+      "spellId": 19280,
+      "rank": 6
      }
     }
    }
@@ -143,7 +168,8 @@
    "action": {
     "castSpell": {
      "spellId": {
-      "spellId": 10947
+      "spellId": 10947,
+      "rank": 9
      }
     }
    }
@@ -152,7 +178,8 @@
    "action": {
     "castSpell": {
      "spellId": {
-      "spellId": 1309636
+      "spellId": 1309636,
+      "rank": 4
      }
     }
    }
@@ -216,7 +243,8 @@
     },
     "castSpell": {
      "spellId": {
-      "spellId": 19305
+      "spellId": 19305,
+      "rank": 7
      }
     }
    }
@@ -272,7 +300,8 @@
    "action": {
     "channelSpell": {
      "spellId": {
-      "spellId": 18807
+      "spellId": 18807,
+      "rank": 6
      },
      "interruptIf": {
       "or": {
@@ -294,16 +323,22 @@
    "name": "Cooldowns",
    "actions": [
     {
-     "action": {}
+     "action": {
+      "castSpell": {
+       "spellId": {
+        "itemId": 272438
+       }
+      }
+     }
     },
     {
-     "action": {}
-    },
-    {
-     "action": {}
-    },
-    {
-     "action": {}
+     "action": {
+      "castSpell": {
+       "spellId": {
+        "itemId": 13968
+       }
+      }
+     }
     }
    ]
   }
@@ -335,7 +370,8 @@
         "val": {
          "spellIsReady": {
           "spellId": {
-           "spellId": 10947
+           "spellId": 10947,
+           "rank": 9
           }
          }
         }
@@ -365,7 +401,8 @@
      "val": {
       "dotIsActive": {
        "spellId": {
-        "spellId": 10894
+        "spellId": 10894,
+        "rank": 8
        }
       }
      }

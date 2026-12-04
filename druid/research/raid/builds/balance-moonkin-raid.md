@@ -7,7 +7,7 @@
 | **Build** | 33/0/18 (Balance / Feral Combat / Restoration) |
 | **Role** | DPS — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.70753 (2026-11-03 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 | **Based on** | Classic baseline `balance-moonkin-raid` |
 
 ## Summary
@@ -21,17 +21,18 @@ Allocation adopted on 2026-09-26 from `opt-balance-dps-raid-dps`, the best build
 | Talent | Pts | vs Classic | Effect at this rank |
 |---|---|---|---|
 | **Genesis** | 5/5 | **NEW** | Increases the periodic damage and healing done by your spells and abilities by 10%. |
-| **Improved Moonfire** | 2/2 | changed | Increases the damage and critical strike chance of your Moonfire spell by 10%. |
+| **Starlight Wrath** | 5/5 | changed | Reduces the cast time of your Wrath and Starfire spells by 0.5 sec and the Mana cost of your Wrath spell by 50%. |
+| **Moon and Stars** | 2/2 | changed | Increases the damage and critical strike chance of your Moonfire spell by 10% and gives your Starfire spell a 100% chance not to lose casting time from taking damage. |
 | **Moonglow** | 3/3 | changed | Reduces the Mana cost of your damaging spells by 25%. |
 | **Nature's Majesty** | 2/2 | **NEW** | Increases your critical strike chance with spells and melee attacks by 4%. |
 | **Nature's Reach** | 2/2 | changed | Increases the range of your offensive Balance spells by 20% and improves your chance to hit by 4%. |
+| **Improved Entangling Roots** | 3/3 | changed | Increases the damage done by your Entangling Roots spell by 75%, and its victims can take up to 75% more damage without interrupting the effect. |
 | **Nature's Splendor** | 1/1 | **NEW** | Increases the duration of your Moonfire and Rejuvenation spells by 3 sec, your Regrowth spell by 6 sec, and your Insect Swarm spell by 2 sec. |
-| **Improved Starfire** | 5/5 | changed | Reduces the cast time of Starfire by 0.5 sec and Starfire has a 15% chance to stun its target for 3 sec. |
+| **Improved Starfire** | 2/2 | changed | Your Starfire spell has a 15% chance to stun its target for 3 sec. |
 | **Insect Swarm** | 1/1 | changed | The enemy target is swarmed by insects, decreasing their chance to hit with attacks by 2% and causing 48 Nature damage over 12 sec. |
 | **Vengeance** | 5/5 | changed | Increases the critical strike damage bonus of your Arcane and Nature spells by 100%. |
 | **Nature's Grace** | 1/1 | changed | All non-periodic spell criticals grace you with a blessing of nature, increasing your spellcasting speed and reducing your global cooldown by 10% for 3 sec. |
-| **Moonfury** | 5/5 | changed | Increases the damage done by your Arcane and Nature spells by 10%. |
-| **Moonkin Form** | 1/1 | changed | Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.  The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects. |
+| **Moonkin Form** | 1/1 | changed | Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.  The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects. |
 
 ### Feral Combat (0)
 
@@ -50,12 +51,10 @@ Allocation adopted on 2026-09-26 from `opt-balance-dps-raid-dps`, the best build
 
 1. **Improved Starfire** — -0.5s Starfire (est.) and stun procs. Raid sim (2026-09-26): removing it costs +11% DPS.
 2. **Vengeance** — +100% crit damage on Arcane/Nature (est.). Raid sim (2026-09-26): removing it costs +11% DPS.
-3. **Moonfury** — Arcane/Nature damage (demo rank 1 = 1%; Classic was 2%/rank — verify). Raid sim (2026-09-26): removing it costs +10% DPS.
-4. **Insect Swarm** — DoT and -2% hit on the target. Raid sim (2026-09-26): removing it costs +8% DPS.
-5. **Naturalist** — Raid sim (2026-09-26): removing it costs +5% DPS.
-6. **Nature's Reach** — +4% spell hit (est.). Raid sim (2026-09-26): removing it costs +4% DPS.
-7. **Nature's Majesty** — +4% crit (est.). Raid sim (2026-09-26): removing it costs +4% DPS.
-8. **Improved Moonfire** — Raid sim (2026-09-26): removing it costs +3% DPS.
+3. **Insect Swarm** — DoT and -2% hit on the target. Raid sim (2026-09-26): removing it costs +8% DPS.
+4. **Naturalist** — Raid sim (2026-09-26): removing it costs +5% DPS.
+5. **Nature's Reach** — +4% spell hit (est.). Raid sim (2026-09-26): removing it costs +4% DPS.
+6. **Nature's Majesty** — +4% crit (est.). Raid sim (2026-09-26): removing it costs +4% DPS.
 
 ## Flex points
 
@@ -123,6 +122,7 @@ Damage by ability:
 - 2026-09-29 filler audit (raidsim/filler_audit.py, user question on zero-value fillers): points the simulator measures at 0 moved, one at a time, to talents that help in a real raid (interrupt protection, threat, mana, range, survival; the simulator cannot see these, so the order is our judgment) or that gain DPS: Subtlety -> Heart of the Wild (+0.4% DPS); Subtlety -> Heart of the Wild (+0.4% DPS). Net +0.84% on a third seed.
 - 2026-10-15: the 70291 machine-learning search (ElliotWood/Forever 2ce8265 with this project's patches, ml_pipeline.py --fresh) confirms this build for Balance: its full-raid winner is +0.00% against it, under the 0.5% bar for a new build.
 - 2026-10-30 (repair_builds.py, client build 1.60.1.70707 trees): 33/5/13 -> 33/0/18;  (refill: the balance-dps model, raid-dps).
+- 2026-12-04 (repair_builds.py, client build 1.60.1.71139 trees): 33/0/18 -> 33/0/18; Improved Moonfire -> Moon and Stars (renamed); Improved Starfire 5 -> 2 (rank cap); Moonfury 5 gone; +1 Starlight Wrath (tier gating for Moonkin Form); +1 Starlight Wrath (tier gating for Moonkin Form); +1 Starlight Wrath (tier gating for Moonkin Form); +1 Starlight Wrath (tier gating for Moonkin Form); +1 Starlight Wrath (tier gating for Moonkin Form); +1 Improved Entangling Roots (tier gating for Moonkin Form); +1 Improved Entangling Roots (back into Balance); +1 Improved Entangling Roots (back into Balance) (refill: the balance-dps model, raid-dps).
 
 ## Open questions (verify in the live game)
 

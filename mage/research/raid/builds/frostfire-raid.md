@@ -7,7 +7,7 @@
 | **Build** | 7/31/13 (Arcane / Fire / Frost) |
 | **Role** | DPS — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.70753 (2026-11-03 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 | **Based on** | Classic baseline `fire-raid` |
 
 ## Summary
@@ -82,7 +82,7 @@ A Fire/Frost hybrid built on Frostfire Bolt, new in Forever (trained at 40, 50 a
 - **The training dummy:** the entry's base rotation (`_reference/data/raidsim/apls/mage/upstream/ffb.apl.json`), untuned. The rotation search of 2026-09-28 to 2026-10-24 (18 changes, `frostfire-raid-rotation-search.json`) tuned an earlier base that this entry no longer plays.
 - **A fully buffed raid:** the entry's base rotation (`_reference/data/raidsim/apls/mage/upstream/ffb.apl.json`), untuned. The rotation search of 2026-09-28 to 2026-10-31 (37 changes, `frostfire-raid-rotation-search.json`) tuned an earlier base that this entry no longer plays.
 
-Before the pull: cast Pyroblast.
+Before the pull: cast Headmaster's Charge; cast Pyroblast.
 
 | # | Priority (the first line whose condition holds is cast) | [`frostfire-raid`](frostfire-raid.md) casts/min |
 |---|---|---|

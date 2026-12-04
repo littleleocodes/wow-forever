@@ -7,7 +7,7 @@
 | **Build** | 17/3/31 (Arms / Fury / Protection) |
 | **Role** | TANK — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.70753 (2026-11-03 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -86,7 +86,7 @@ Before the pull: at -1s: cast Battle Shout.
 | 5 | use every other cooldown when ready | as ready |
 | 6 | if rage < 90: cast Bloodrage | 1.0 |
 | 7 | cast Shield Slam | 8.9 |
-| 8 | if stacks of Sunder Armor on the target < 5: cast Sunder Armor | 14.8 |
+| 8 | if stacks of Sunder Armor on the target < 5 and not (Expose Armor is on the target or Expose Armor is on the target): cast Sunder Armor | 14.8 |
 | 9 | if rage ≥ 33.75: cast Heroic Strike | 18.9 |
 | 10 | if not Rend is on the target: cast Rend | 3.3 |
 | 11 | cast Sunder Armor | 14.8 |

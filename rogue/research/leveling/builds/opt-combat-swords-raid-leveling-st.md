@@ -7,7 +7,7 @@
 | **Build** | 33/16/2 (Assassination / Combat / Subtlety) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.70753 (2026-11-03 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -24,7 +24,7 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `combat-s
 | **Remorseless Attacks** | 2/2 | changed | After killing a non-trivial enemy, gives you a 40% increased critical strike chance on your next Sinister Strike, Backstab, Ambush, Mutilate, or Ghostly Strike. Lasts 20 sec. |
 | **Improved Expose Armor** | 1/2 | changed | Reduces the Energy cost of your Expose Armor ability by 5, and refunds 1 Combo Point when cast with 5 Combo Points. |
 | **Ruthlessness** | 3/3 | unchanged | Gives your finishing moves a 60% chance to add a Combo Point to your target. |
-| **Lethality** | 2/2 | changed | Grants 20% increased Critical Strike damage to your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities. |
+| **Lethality** | 2/2 | changed | Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 20%. |
 | **Vigor** | 2/2 | changed | Increases your maximum Energy by 10. |
 | **Cold Blood** | 1/1 | changed | When activated, increases the critical strike chance of your next Sinister Strike, Backstab, Ambush, Eviscerate, or Mutilate by 100%. |
 | **Improved Poisons** | 5/5 | changed | Increases the chance to apply Poisons to your target by 10%, and gives Poison applications a 50% chance to not consume a charge. |
@@ -37,7 +37,7 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `combat-s
 | Talent | Pts | vs Classic | Effect at this rank |
 |---|---|---|---|
 | **Coup de Grace** | 3/3 | changed | Increases the damage done by your Eviscerate ability by 20%, and the damage and storage rate of your Death Mark ability by 20%. |
-| **Efficient Strikes** | 2/2 | unchanged | Reduces the Energy costs of Sinister Strike and Hemorrhage by 5. |
+| **Efficient Strikes** | 2/2 | unchanged | Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 5. |
 | **Lightning Reflexes** | 3/5 | unchanged | Increases your Dodge chance by 3%. |
 | **Deflection** | 3/3 | changed | Increases your Parry chance by 6%. |
 | **Precision** | 3/3 | changed | Improves your chance to hit by 3%. |

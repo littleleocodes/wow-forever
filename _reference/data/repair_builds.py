@@ -35,7 +35,11 @@ TODAY = datetime.date.today().isoformat()
 # Hemorrhage) and Improved Eviscerate -> Coup de Grace (same cell, still 7/13/20% Eviscerate, plus Death Mark), Elemental Mastery ->
 # Lightning Mastery (the notes call it a rename; now a 15 s Lightning Bolt and Chain Lightning cooldown). Lava Burst's cell holds Call of
 # Thunder, a different effect: not a rename.
-RENAMES = {"shaman": {"Improved Fire Nova": "Trial by Fire", "Elemental Mastery": "Lightning Mastery"},
+# 71139 (the Balance rework, 2026-12-04 refresh): Improved Wrath -> Starlight Wrath (same cell, still Wrath's cast time and cost, plus
+# Starfire's cast time), Improved Moonfire -> Moon and Stars (same cell, still Moonfire's damage and crit, plus Starfire's pushback; the
+# Vengeance arrow follows it). Moonfury's cell holds Dreamstate, an Innervate talent (Moonfury's 10% moved into Moonkin Form): not a rename.
+RENAMES = {"druid": {"Improved Wrath": "Starlight Wrath", "Improved Moonfire": "Moon and Stars"},
+           "shaman": {"Improved Fire Nova": "Trial by Fire", "Elemental Mastery": "Lightning Mastery"},
            "rogue": {"Improved Sinister Strike": "Efficient Strikes", "Improved Eviscerate": "Coup de Grace"},
            "priest": {"Binding Heal": "Holy Binding"},   # 70707 hotfix 113554: the same Holy slot, 1 rank
            "mage": {"Wake of Fire": "Improved Fire Blast", "Improved Fireball": "Accelerant", "Elemental Precision": "Precision"}}

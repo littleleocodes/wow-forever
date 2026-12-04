@@ -7,7 +7,7 @@
 | **Build** | 3/17/31 (Arms / Fury / Protection) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.70753 (2026-11-03 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -25,7 +25,7 @@ The Protection leveling build the open leveling search found on 2026-11-21: ever
 
 | Talent | Pts | vs Classic | Effect at this rank |
 |---|---|---|---|
-| **Booming Voice** | 1/5 | changed | Increases the area of effect of your Shouts by 10% and reduces their Rage cost by 5%. Also reduces the Rage cost of Piercing Howl by 5%. |
+| **Booming Voice** | 1/5 | changed | Increases the area of effect of your Shouts by 10% and reduces the Rage cost by of your Shouts and Howls by 5%. |
 | **Cruelty** | 5/5 | changed | Improves your chance to get a critical strike with melee attacks by 5%. |
 | **Lingering Rage** | 2/5 | changed | Increases the time before your Rage begins to decay after leaving combat by 4 sec. |
 | **Unbridled Wrath** | 2/5 | changed | Gives you a 24% chance to generate 1 additional Rage when you deal melee damage with a weapon. |

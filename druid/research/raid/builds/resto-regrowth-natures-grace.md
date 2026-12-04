@@ -7,7 +7,7 @@
 | **Build** | 21/0/30 (Balance / Feral Combat / Restoration) |
 | **Role** | HEALER — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.70753 (2026-11-03 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 | **Based on** | Classic baseline `resto-regrowth-natures-grace` |
 
 ## Summary
@@ -21,8 +21,8 @@ The Classic endgame Regrowth build, adapted: Nature's Grace (now +10% cast speed
 | Talent | Pts | vs Classic | Effect at this rank |
 |---|---|---|---|
 | **Genesis** | 5/5 | **NEW** | Increases the periodic damage and healing done by your spells and abilities by 10%. |
-| **Improved Wrath** | 1/5 | changed | Reduces the cast time of your Wrath spell by 0.1 sec and its Mana cost by 10%. |
-| **Improved Moonfire** | 2/2 | changed | Increases the damage and critical strike chance of your Moonfire spell by 10%. |
+| **Starlight Wrath** | 1/5 | changed | Reduces the cast time of your Wrath and Starfire spells by 0.1 sec and the Mana cost of your Wrath spell by 10%. |
+| **Moon and Stars** | 2/2 | changed | Increases the damage and critical strike chance of your Moonfire spell by 10% and gives your Starfire spell a 100% chance not to lose casting time from taking damage. |
 | **Moonglow** | 3/3 | changed | Reduces the Mana cost of your damaging spells by 25%. |
 | **Nature's Majesty** | 2/2 | **NEW** | Increases your critical strike chance with spells and melee attacks by 4%. |
 | **Nature's Reach** | 2/2 | changed | Increases the range of your offensive Balance spells by 20% and improves your chance to hit by 4%. |
@@ -44,7 +44,7 @@ The Classic endgame Regrowth build, adapted: Nature's Grace (now +10% cast speed
 | **Reflection** | 3/3 | changed | Allows 50% of your Mana regeneration to continue while casting. |
 | **Gift of Nature** | 5/5 | changed | Increases the effect of all your healing spells by 10%. |
 | **Improved Rejuvenation** | 3/3 | moved | Increases the effect of your Rejuvenation spell by 15%. |
-| **Swiftmend** | 1/1 | changed | Instantly heals a target with your active Rejuvenation or Regrowth effect for an amount equal to the full duration of the periodic effect of the consumed spell. |
+| **Swiftmend** | 1/1 | changed | Instantly heals a target with your active Rejuvenation or Regrowth effect for an amount equal to the full duration of the periodic effect. |
 | **Living Spirit** | 2/3 | **NEW** | Increases your Spirit by 10%. |
 | **Nature's Swiftness** | 1/1 | unchanged | When activated, your next Nature spell becomes an instant cast spell. |
 | **Improved Regrowth** | 5/5 | unchanged | Increases the critical effect chance of your Regrowth spell by 50%. |
@@ -69,6 +69,7 @@ A healer: not in the community simulator, see the healer lab section of the [rai
 - Beta client 1.60.1.69893 removed Balance of Nature: its 1 gating point moved to Improved Wrath.
 - 2026-09-30: renamed from "Restoration / Balance — Regrowth / Nature's Grace (21/0/30)" so the name matches the spec the pages file it under (the point split decides the spec, spec_modes.py).
 - 2026-10-30 (repair_builds.py, client build 1.60.1.70707 trees): 21/0/30 -> 21/0/30; Gift of the Earthmother 1 gone; +1 Living Spirit (tier gating for Improved Regrowth) (refill: the resto-heal model, raid-heal).
+- 2026-12-04 (repair_builds.py, client build 1.60.1.71139 trees): 21/0/30 -> 21/0/30; Improved Wrath -> Starlight Wrath (renamed); Improved Moonfire -> Moon and Stars (renamed) (refill: the resto-heal model, raid-heal).
 
 ## Open questions (verify in the live game)
 

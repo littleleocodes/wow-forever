@@ -1,20 +1,20 @@
 {
  "class": "Hunter",
  "slug": "hunter",
- "build": "1.60.1.70753",
- "captured": "2026-11-03",
- "export_generated": "2026-11-03",
+ "build": "1.60.1.70755",
+ "captured": "2026-12-04",
+ "export_generated": "2026-11-27",
  "tooltip_level": 60,
- "source": "talentsforever.com data export (generated 2026-11-03, CC-BY-4.0, Data from talentsforever.com (https://talentsforever.com)): trainer spellbook and level-60 tooltips read from the WoW: Forever beta client build 1.60.1.70753; 'classic' blocks quote Classic Era where the tooltip differs.",
+ "source": "talentsforever.com data export (generated 2026-11-27, CC-BY-4.0, Data from talentsforever.com (https://talentsforever.com)): trainer spellbook and level-60 tooltips read from the WoW: Forever beta client build 1.60.1.70755; 'classic' blocks quote Classic Era where the tooltip differs.",
  "tooltip_sources": {
-  "beta": 298,
+  "beta": 293,
   "demo": 0,
   "classic": 0
  },
  "classic_status_counts": {
-  "changed": 107,
-  "new": 66,
-  "same": 125
+  "changed": 117,
+  "new": 61,
+  "same": 115
  },
  "tabs": [
   {
@@ -30,7 +30,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "50 Mana",
        "range": "",
        "cast": "Instant",
@@ -50,7 +50,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "70 Mana",
        "range": "",
        "cast": "Instant",
@@ -68,7 +68,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "90 Mana",
        "range": "",
        "cast": "Instant",
@@ -86,7 +86,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "110 Mana",
        "range": "",
        "cast": "Instant",
@@ -109,7 +109,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "40 Mana",
        "range": "",
        "cast": "Instant",
@@ -132,7 +132,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753, Blizzard's notes 2026-11-02",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "20 Mana",
        "range": "",
        "cast": "Instant",
@@ -150,7 +150,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753, Blizzard's notes 2026-11-02",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "35 Mana",
        "range": "",
        "cast": "Instant",
@@ -168,7 +168,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753, Blizzard's notes 2026-11-02",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "50 Mana",
        "range": "",
        "cast": "Instant",
@@ -186,7 +186,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753, Blizzard's notes 2026-11-02",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "70 Mana",
        "range": "",
        "cast": "Instant",
@@ -204,7 +204,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753, Blizzard's notes 2026-11-02",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "90 Mana",
        "range": "",
        "cast": "Instant",
@@ -222,7 +222,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753, Blizzard's notes 2026-11-02",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "110 Mana",
        "range": "",
        "cast": "Instant",
@@ -240,7 +240,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "120 Mana",
        "range": "",
        "cast": "Instant",
@@ -263,7 +263,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "20 Mana",
        "range": "100 yd range",
        "cast": "Instant",
@@ -289,7 +289,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "100 Mana",
        "range": "",
        "cast": "Instant",
@@ -312,7 +312,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "90 Mana",
        "range": "",
        "cast": "Instant",
@@ -332,7 +332,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "115 Mana",
        "range": "",
        "cast": "Instant",
@@ -357,7 +357,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "40 Mana",
        "range": "40 yd range",
        "cast": "Instant",
@@ -380,7 +380,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "12% of base mana",
        "range": "100 yd range",
        "cast": "Instant",
@@ -404,7 +404,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -427,7 +427,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "10 yd range",
        "cast": "5 sec cast",
@@ -450,7 +450,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "25 Mana",
        "range": "Unlimited range",
        "cast": "Channeled",
@@ -473,7 +473,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "20 Mana",
        "range": "Unlimited range",
        "cast": "2 sec cast",
@@ -498,7 +498,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "10 yd range",
        "cast": "Instant",
@@ -521,7 +521,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "8% of base mana",
        "range": "100 yd range",
        "cast": "Instant",
@@ -547,7 +547,7 @@
        "school": "Nature",
        "coefficient": "14% of spell power (per tick)",
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "50 Mana",
        "range": "20 yd range",
        "cast": "Channeled",
@@ -565,7 +565,7 @@
        "school": "Nature",
        "coefficient": "20% of spell power (per tick)",
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "90 Mana",
        "range": "20 yd range",
        "cast": "Channeled",
@@ -583,7 +583,7 @@
        "school": "Nature",
        "coefficient": "20% of spell power (per tick)",
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "155 Mana",
        "range": "20 yd range",
        "cast": "Channeled",
@@ -601,7 +601,7 @@
        "school": "Nature",
        "coefficient": "20% of spell power (per tick)",
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "225 Mana",
        "range": "20 yd range",
        "cast": "Channeled",
@@ -619,7 +619,7 @@
        "school": "Nature",
        "coefficient": "20% of spell power (per tick)",
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "300 Mana",
        "range": "20 yd range",
        "cast": "Channeled",
@@ -637,7 +637,7 @@
        "school": "Nature",
        "coefficient": "20% of spell power (per tick)",
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "385 Mana",
        "range": "20 yd range",
        "cast": "Channeled",
@@ -655,7 +655,7 @@
        "school": "Nature",
        "coefficient": "20% of spell power (per tick)",
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "480 Mana",
        "range": "20 yd range",
        "cast": "Channeled",
@@ -678,7 +678,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "100% of base mana",
        "range": "",
        "cast": "10 sec cast",
@@ -701,7 +701,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "35 Mana",
        "range": "10 yd range",
        "cast": "1.5 sec cast",
@@ -719,7 +719,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "50 Mana",
        "range": "10 yd range",
        "cast": "1.5 sec cast",
@@ -737,7 +737,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "75 Mana",
        "range": "10 yd range",
        "cast": "1.5 sec cast",
@@ -760,8 +760,8 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "80 Mana",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "cost": "11% of base mana",
        "range": "35 yd range",
        "cast": "Instant",
        "cooldown": "6 sec cooldown",
@@ -779,8 +779,8 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "105 Mana",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "cost": "11% of base mana",
        "range": "35 yd range",
        "cast": "Instant",
        "cooldown": "6 sec cooldown",
@@ -797,8 +797,8 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "135 Mana",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "cost": "11% of base mana",
        "range": "35 yd range",
        "cast": "Instant",
        "cooldown": "6 sec cooldown",
@@ -815,8 +815,8 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "190 Mana",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "cost": "11% of base mana",
        "range": "35 yd range",
        "cast": "Instant",
        "cooldown": "6 sec cooldown",
@@ -838,7 +838,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "60% of base mana",
        "range": "30 yd range",
        "cast": "Channeled",
@@ -861,7 +861,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "270 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -889,7 +889,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "75 Mana",
        "range": "8-35 yd range",
        "cast": "2 sec cast",
@@ -904,21 +904,6 @@
         "classic_cast": "3 sec cast",
         "classic_cooldown": "6 sec cooldown",
         "change_kind": "reworded"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "An aimed shot that increases ranged damage by 20. Aimed Shot shares its cooldown with Multi-Shot."
-         }
-        }
        }
       },
       {
@@ -928,7 +913,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "115 Mana",
        "range": "8-35 yd range",
        "cast": "2 sec cast",
@@ -943,21 +928,6 @@
         "classic_cast": "3 sec cast",
         "classic_cooldown": "6 sec cooldown",
         "change_kind": "reworded"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "An aimed shot that increases ranged damage by 34. Aimed Shot shares its cooldown with Multi-Shot."
-         }
-        }
        }
       },
       {
@@ -967,7 +937,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "160 Mana",
        "range": "8-35 yd range",
        "cast": "2 sec cast",
@@ -982,21 +952,6 @@
         "classic_cast": "3 sec cast",
         "classic_cooldown": "6 sec cooldown",
         "change_kind": "reworded"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "An aimed shot that increases ranged damage by 55. Aimed Shot shares its cooldown with Multi-Shot."
-         }
-        }
        }
       },
       {
@@ -1006,7 +961,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "210 Mana",
        "range": "8-35 yd range",
        "cast": "2 sec cast",
@@ -1021,21 +976,6 @@
         "classic_cast": "3 sec cast",
         "classic_cooldown": "6 sec cooldown",
         "change_kind": "reworded"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "An aimed shot that increases ranged damage by 89. Aimed Shot shares its cooldown with Multi-Shot."
-         }
-        }
        }
       },
       {
@@ -1045,7 +985,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "260 Mana",
        "range": "8-35 yd range",
        "cast": "2 sec cast",
@@ -1060,21 +1000,6 @@
         "classic_cast": "3 sec cast",
         "classic_cooldown": "6 sec cooldown",
         "change_kind": "reworded"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "An aimed shot that increases ranged damage by 125. Aimed Shot shares its cooldown with Multi-Shot."
-         }
-        }
        }
       },
       {
@@ -1084,7 +1009,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "310 Mana",
        "range": "8-35 yd range",
        "cast": "2 sec cast",
@@ -1099,21 +1024,6 @@
         "classic_cast": "3 sec cast",
         "classic_cooldown": "6 sec cooldown",
         "change_kind": "reworded"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "An aimed shot that increases ranged damage by 166. Aimed Shot shares its cooldown with Multi-Shot."
-         }
-        }
        }
       }
      ]
@@ -1128,8 +1038,8 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "25 Mana",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
        "cooldown": "6 sec cooldown",
@@ -1138,22 +1048,11 @@
        "classic": {
         "status": "changed",
         "text": "An instant shot that causes 13 Arcane damage.",
-        "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "An instant shot that causes 20 Arcane damage."
-         }
-        }
+        "classic_cost": "25 Mana",
+        "classic_range": "8-35 yd range",
+        "classic_cast": "Instant",
+        "classic_cooldown": "6 sec cooldown",
+        "change_kind": "reworded"
        }
       },
       {
@@ -1163,8 +1062,8 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "35 Mana",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
        "cooldown": "6 sec cooldown",
@@ -1173,22 +1072,11 @@
        "classic": {
         "status": "changed",
         "text": "An instant shot that causes 21 Arcane damage.",
-        "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "An instant shot that causes 26 Arcane damage."
-         }
-        }
+        "classic_cost": "35 Mana",
+        "classic_range": "8-35 yd range",
+        "classic_cast": "Instant",
+        "classic_cooldown": "6 sec cooldown",
+        "change_kind": "reworded"
        }
       },
       {
@@ -1198,8 +1086,8 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "50 Mana",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
        "cooldown": "6 sec cooldown",
@@ -1208,22 +1096,11 @@
        "classic": {
         "status": "changed",
         "text": "An instant shot that causes 33 Arcane damage.",
-        "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "An instant shot that causes 39 Arcane damage."
-         }
-        }
+        "classic_cost": "50 Mana",
+        "classic_range": "8-35 yd range",
+        "classic_cast": "Instant",
+        "classic_cooldown": "6 sec cooldown",
+        "change_kind": "reworded"
        }
       },
       {
@@ -1233,8 +1110,8 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "80 Mana",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
        "cooldown": "6 sec cooldown",
@@ -1243,22 +1120,11 @@
        "classic": {
         "status": "changed",
         "text": "An instant shot that causes 59 Arcane damage.",
-        "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "An instant shot that causes 65 Arcane damage."
-         }
-        }
+        "classic_cost": "80 Mana",
+        "classic_range": "8-35 yd range",
+        "classic_cast": "Instant",
+        "classic_cooldown": "6 sec cooldown",
+        "change_kind": "reworded"
        }
       },
       {
@@ -1268,8 +1134,8 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "105 Mana",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
        "cooldown": "6 sec cooldown",
@@ -1278,22 +1144,11 @@
        "classic": {
         "status": "changed",
         "text": "An instant shot that causes 83 Arcane damage.",
-        "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "An instant shot that causes 94 Arcane damage."
-         }
-        }
+        "classic_cost": "105 Mana",
+        "classic_range": "8-35 yd range",
+        "classic_cast": "Instant",
+        "classic_cooldown": "6 sec cooldown",
+        "change_kind": "reworded"
        }
       },
       {
@@ -1303,8 +1158,8 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "135 Mana",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
        "cooldown": "6 sec cooldown",
@@ -1313,22 +1168,11 @@
        "classic": {
         "status": "changed",
         "text": "An instant shot that causes 115 Arcane damage.",
-        "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "An instant shot that causes 134 Arcane damage."
-         }
-        }
+        "classic_cost": "135 Mana",
+        "classic_range": "8-35 yd range",
+        "classic_cast": "Instant",
+        "classic_cooldown": "6 sec cooldown",
+        "change_kind": "reworded"
        }
       },
       {
@@ -1338,8 +1182,8 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "160 Mana",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
        "cooldown": "6 sec cooldown",
@@ -1348,22 +1192,11 @@
        "classic": {
         "status": "changed",
         "text": "An instant shot that causes 145 Arcane damage.",
-        "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "An instant shot that causes 170 Arcane damage."
-         }
-        }
+        "classic_cost": "160 Mana",
+        "classic_range": "8-35 yd range",
+        "classic_cast": "Instant",
+        "classic_cooldown": "6 sec cooldown",
+        "change_kind": "reworded"
        }
       },
       {
@@ -1373,8 +1206,8 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "190 Mana",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
        "cooldown": "6 sec cooldown",
@@ -1383,22 +1216,11 @@
        "classic": {
         "status": "changed",
         "text": "An instant shot that causes 183 Arcane damage.",
-        "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "An instant shot that causes 217 Arcane damage."
-         }
-        }
+        "classic_cost": "190 Mana",
+        "classic_range": "8-35 yd range",
+        "classic_cast": "Instant",
+        "classic_cooldown": "6 sec cooldown",
+        "change_kind": "reworded"
        }
       }
      ]
@@ -1413,7 +1235,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1436,7 +1258,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "8% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1459,7 +1281,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "20 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1477,7 +1299,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "30 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1495,7 +1317,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "50 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1513,7 +1335,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "70 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1531,7 +1353,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "90 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1549,7 +1371,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "110 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1558,29 +1380,6 @@
        "level": 60,
        "classic": {
         "status": "same"
-       }
-      }
-     ]
-    },
-    {
-     "name": "Enchanted Flare",
-     "ranks": [
-      {
-       "rank": "",
-       "id": 1221404,
-       "text": "Exposes all hidden and invisible enemies within 10 yards of the targeted area, and staves off magical darkness for 30 sec.",
-       "school": "Arcane",
-       "coefficient": null,
-       "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "50 Mana",
-       "range": "30 yd range",
-       "cast": "Instant",
-       "cooldown": "30 sec cooldown",
-       "requires": "",
-       "level": 32,
-       "classic": {
-        "status": "new"
        }
       }
      ]
@@ -1595,7 +1394,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "50 Mana",
        "range": "30 yd range",
        "cast": "Instant",
@@ -1618,7 +1417,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "15 Mana",
        "range": "100 yd range",
        "cast": "Instant",
@@ -1638,7 +1437,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "30 Mana",
        "range": "100 yd range",
        "cast": "Instant",
@@ -1658,7 +1457,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "45 Mana",
        "range": "100 yd range",
        "cast": "Instant",
@@ -1678,7 +1477,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "60 Mana",
        "range": "100 yd range",
        "cast": "Instant",
@@ -1703,7 +1502,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "13.9% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1732,7 +1531,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "100 Mana",
        "range": "",
        "cast": "Instant",
@@ -1757,7 +1556,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "8% of base mana",
        "range": "15 yd range",
        "cast": "Instant",
@@ -1781,7 +1580,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "9% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1809,7 +1608,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "15 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1820,21 +1619,6 @@
         "status": "changed",
         "text": "Stings the target, causing 20 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
         "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "Stings the target, causing 10 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target."
-         }
-        }
        }
       },
       {
@@ -1844,7 +1628,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "30 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1855,21 +1639,6 @@
         "status": "changed",
         "text": "Stings the target, causing 40 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
         "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "Stings the target, causing 30 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target."
-         }
-        }
        }
       },
       {
@@ -1879,7 +1648,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "50 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1890,21 +1659,6 @@
         "status": "changed",
         "text": "Stings the target, causing 80 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
         "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "Stings the target, causing 60 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target."
-         }
-        }
        }
       },
       {
@@ -1914,7 +1668,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "80 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1925,21 +1679,6 @@
         "status": "changed",
         "text": "Stings the target, causing 140 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
         "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "Stings the target, causing 110 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target."
-         }
-        }
        }
       },
       {
@@ -1949,7 +1688,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "115 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1960,21 +1699,6 @@
         "status": "changed",
         "text": "Stings the target, causing 210 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
         "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "Stings the target, causing 170 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target."
-         }
-        }
        }
       },
       {
@@ -1984,7 +1708,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "150 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1992,24 +1716,7 @@
        "requires": "",
        "level": 42,
        "classic": {
-        "status": "changed",
-        "text": "Stings the target, causing 290 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
-        "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "Stings the target, causing 240 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target."
-         }
-        }
+        "status": "same"
        }
       },
       {
@@ -2019,7 +1726,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "190 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -2030,21 +1737,6 @@
         "status": "changed",
         "text": "Stings the target, causing 385 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
         "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "Stings the target, causing 320 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target."
-         }
-        }
        }
       },
       {
@@ -2054,7 +1746,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "230 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -2065,21 +1757,6 @@
         "status": "changed",
         "text": "Stings the target, causing 490 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
         "change_kind": "numbers"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "Stings the target, causing 415 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target."
-         }
-        }
        }
       },
       {
@@ -2089,7 +1766,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "250 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -2097,22 +1774,9 @@
        "requires": "",
        "level": 60,
        "classic": {
-        "status": "same"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "Stings the target, causing 555 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target."
-         }
-        }
+        "status": "changed",
+        "text": "Stings the target, causing 555 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
+        "change_kind": "numbers"
        }
       }
      ]
@@ -2127,7 +1791,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "365 Mana",
        "range": "8-45 yd range",
        "cast": "4 sec cast",
@@ -2137,21 +1801,6 @@
        "not_from_class_trainer": "talent-taught",
        "classic": {
         "status": "new"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "A long-range shot that deals ranged damage plus 160 and increases the range of your next 3 Shots by 10 yards for 10 sec."
-         }
-        }
        }
       },
       {
@@ -2161,7 +1810,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "365 Mana",
        "range": "8-45 yd range",
        "cast": "4 sec cast",
@@ -2170,21 +1819,6 @@
        "level": 48,
        "classic": {
         "status": "new"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "A long-range shot that deals ranged damage plus 225 and increases the range of your next 3 Shots by 10 yards for 10 sec."
-         }
-        }
        }
       },
       {
@@ -2194,7 +1828,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "365 Mana",
        "range": "8-45 yd range",
        "cast": "4 sec cast",
@@ -2203,21 +1837,6 @@
        "level": 58,
        "classic": {
         "status": "new"
-       },
-       "hotfix": {
-        "date": "2026-11-03",
-        "sources": [
-         "https://foreverchanges.pro/patch-notes",
-         "https://github.com/wowsims/forever/pull/824"
-        ],
-        "ranks": [
-         1
-        ],
-        "before": {
-         "1": {
-          "text": "A long-range shot that deals ranged damage plus 295 and increases the range of your next 3 Shots by 10 yards for 10 sec."
-         }
-        }
        }
       }
      ]
@@ -2232,7 +1851,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753, Blizzard's notes 2026-11-02",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "180 Mana",
        "range": "",
        "cast": "Instant",
@@ -2251,7 +1870,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753, Blizzard's notes 2026-11-02",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "245 Mana",
        "range": "",
        "cast": "Instant",
@@ -2269,7 +1888,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753, Blizzard's notes 2026-11-02",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "325 Mana",
        "range": "",
        "cast": "Instant",
@@ -2289,7 +1908,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753, Blizzard's notes 2026-11-02",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "425 Mana",
        "range": "",
        "cast": "Instant",
@@ -2309,7 +1928,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753, Blizzard's notes 2026-11-02",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
        "cost": "525 Mana",
        "range": "",
        "cast": "Instant",
@@ -2334,7 +1953,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "135 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -2356,7 +1975,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "175 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -2378,7 +1997,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "215 Mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -2405,7 +2024,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "350 Mana",
        "range": "35 yd range",
        "cast": "Channeled",
@@ -2429,7 +2048,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "420 Mana",
        "range": "35 yd range",
        "cast": "Channeled",
@@ -2453,7 +2072,7 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "490 Mana",
        "range": "35 yd range",
        "cast": "Channeled",
@@ -2487,7 +2106,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "30 Mana",
        "range": "Melee Range",
        "cast": "Instant",
@@ -2512,7 +2131,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "45 Mana",
        "range": "Melee Range",
        "cast": "Instant",
@@ -2530,7 +2149,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "65 Mana",
        "range": "Melee Range",
        "cast": "Instant",
@@ -2550,7 +2169,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "85 Mana",
        "range": "Melee Range",
        "cast": "Instant",
@@ -2575,7 +2194,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -2599,7 +2218,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "50 Mana",
        "range": "Melee Range",
        "cast": "Instant",
@@ -2619,7 +2238,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "100 Mana",
        "range": "Melee Range",
        "cast": "Instant",
@@ -2639,7 +2258,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "150 Mana",
        "range": "Melee Range",
        "cast": "Instant",
@@ -2664,7 +2283,7 @@
        "school": "Fire",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "275 Mana",
        "range": "",
        "cast": "Instant",
@@ -2687,7 +2306,7 @@
        "school": "Fire",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "395 Mana",
        "range": "",
        "cast": "Instant",
@@ -2710,7 +2329,7 @@
        "school": "Fire",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "520 Mana",
        "range": "",
        "cast": "Instant",
@@ -2738,7 +2357,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "80 Mana",
        "range": "",
        "cast": "Instant",
@@ -2763,7 +2382,7 @@
        "school": "Frost",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "50 Mana",
        "range": "",
        "cast": "Instant",
@@ -2786,7 +2405,7 @@
        "school": "Frost",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "75 Mana",
        "range": "",
        "cast": "Instant",
@@ -2809,7 +2428,7 @@
        "school": "Frost",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "100 Mana",
        "range": "",
        "cast": "Instant",
@@ -2837,7 +2456,7 @@
        "school": "Frost",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "60 Mana",
        "range": "",
        "cast": "Instant",
@@ -2865,7 +2484,7 @@
        "school": "Fire",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "50 Mana",
        "range": "",
        "cast": "Instant",
@@ -2888,7 +2507,7 @@
        "school": "Fire",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "90 Mana",
        "range": "",
        "cast": "Instant",
@@ -2911,7 +2530,7 @@
        "school": "Fire",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "135 Mana",
        "range": "",
        "cast": "Instant",
@@ -2934,7 +2553,7 @@
        "school": "Fire",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "190 Mana",
        "range": "",
        "cast": "Instant",
@@ -2957,7 +2576,7 @@
        "school": "Fire",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "245 Mana",
        "range": "",
        "cast": "Instant",
@@ -2976,88 +2595,6 @@
      ]
     },
     {
-     "name": "Lacerate",
-     "ranks": [
-      {
-       "rank": "Rank 1",
-       "id": 24118,
-       "text": "Wounds the target causing them to bleed for 147 damage over 21 sec.",
-       "school": "Physical",
-       "coefficient": null,
-       "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "40 Mana",
-       "range": "Melee Range",
-       "cast": "Instant",
-       "cooldown": "",
-       "requires": "",
-       "level": 30,
-       "classic": {
-        "status": "new"
-       }
-      },
-      {
-       "rank": "Rank 2",
-       "id": 24119,
-       "text": "Wounds the target causing them to bleed for 230 damage over 21 sec.",
-       "school": "Physical",
-       "coefficient": null,
-       "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "65 Mana",
-       "range": "Melee Range",
-       "cast": "Instant",
-       "cooldown": "",
-       "requires": "",
-       "level": 40,
-       "classic": {
-        "status": "new"
-       },
-       "live": {
-        "build": "1.60.1.70888",
-        "before": "Wounds the target causing them to bleed for 224 damage over 21 sec.",
-        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3d67a0a1a's spell data (https://www.wowhead.com/forever/spell=24119)"
-       }
-      },
-      {
-       "rank": "Rank 3",
-       "id": 24120,
-       "text": "Wounds the target causing them to bleed for 315 damage over 21 sec.",
-       "school": "Physical",
-       "coefficient": null,
-       "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "80 Mana",
-       "range": "Melee Range",
-       "cast": "Instant",
-       "cooldown": "",
-       "requires": "",
-       "level": 50,
-       "classic": {
-        "status": "new"
-       }
-      },
-      {
-       "rank": "Rank 4",
-       "id": 1299332,
-       "text": "Wounds the target causing them to bleed for 406 damage over 21 sec.",
-       "school": "Physical",
-       "coefficient": null,
-       "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
-       "cost": "95 Mana",
-       "range": "Melee Range",
-       "cast": "Instant",
-       "cooldown": "",
-       "requires": "",
-       "level": 60,
-       "classic": {
-        "status": "new"
-       }
-      }
-     ]
-    },
-    {
      "name": "Mongoose Bite",
      "ranks": [
       {
@@ -3067,7 +2604,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "30 Mana",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3087,7 +2624,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "40 Mana",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3107,7 +2644,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "50 Mana",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3127,7 +2664,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "65 Mana",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3152,7 +2689,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "10 Mana",
        "range": "",
        "cast": "",
@@ -3175,7 +2712,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "25 Mana",
        "range": "",
        "cast": "",
@@ -3195,7 +2732,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "35 Mana",
        "range": "",
        "cast": "",
@@ -3215,7 +2752,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "45 Mana",
        "range": "",
        "cast": "",
@@ -3235,7 +2772,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "55 Mana",
        "range": "",
        "cast": "",
@@ -3255,7 +2792,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "70 Mana",
        "range": "",
        "cast": "",
@@ -3275,7 +2812,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "85 Mana",
        "range": "",
        "cast": "",
@@ -3295,7 +2832,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "100 Mana",
        "range": "",
        "cast": "",
@@ -3320,7 +2857,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "5.81% of base mana",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3344,7 +2881,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -3367,7 +2904,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -3390,7 +2927,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -3413,7 +2950,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -3436,7 +2973,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -3459,7 +2996,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -3482,7 +3019,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -3505,7 +3042,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -3528,7 +3065,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "40 Mana",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3546,7 +3083,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "60 Mana",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3564,7 +3101,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "80 Mana",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3592,7 +3129,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -3610,7 +3147,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -3628,7 +3165,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -3646,7 +3183,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -3669,7 +3206,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3687,7 +3224,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3705,7 +3242,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3723,7 +3260,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3741,7 +3278,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3759,7 +3296,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3777,7 +3314,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3795,7 +3332,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3818,7 +3355,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "8-25 yd range",
        "cast": "Instant",
@@ -3838,7 +3375,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "8-25 yd range",
        "cast": "Instant",
@@ -3858,7 +3395,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "8-25 yd range",
        "cast": "Instant",
@@ -3878,7 +3415,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "8-25 yd range",
        "cast": "Instant",
@@ -3898,7 +3435,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "8-25 yd range",
        "cast": "Instant",
@@ -3918,7 +3455,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "8-25 yd range",
        "cast": "Instant",
@@ -3943,7 +3480,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3961,7 +3498,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3979,7 +3516,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -3997,7 +3534,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4015,7 +3552,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4033,7 +3570,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4051,7 +3588,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4069,7 +3606,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4092,7 +3629,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4110,7 +3647,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4128,7 +3665,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4146,7 +3683,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4164,7 +3701,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4182,7 +3719,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4205,7 +3742,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -4227,7 +3764,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -4249,7 +3786,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -4276,7 +3813,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4299,7 +3836,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4322,7 +3859,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4345,7 +3882,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4373,7 +3910,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4391,7 +3928,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4409,7 +3946,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4427,7 +3964,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4445,7 +3982,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4468,7 +4005,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -4490,7 +4027,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -4508,7 +4045,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -4531,7 +4068,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4549,7 +4086,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4567,7 +4104,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4585,7 +4122,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4603,7 +4140,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -4626,7 +4163,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -4644,7 +4181,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -4662,7 +4199,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -4680,7 +4217,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -4703,7 +4240,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -4721,7 +4258,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -4739,7 +4276,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -4757,7 +4294,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -4780,7 +4317,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -4803,7 +4340,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -4826,7 +4363,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -4849,7 +4386,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "30 yd range",
        "cast": "Instant",
@@ -4874,11 +4411,11 @@
       {
        "rank": "Rank 1",
        "id": 4187,
-       "text": "Stamina increased by 3.",
+       "text": "Health increased by 30.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
        "cost": "",
        "range": "",
        "cast": "",
@@ -4886,17 +4423,19 @@
        "requires": "",
        "level": 10,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Stamina increased by 3.",
+        "change_kind": "reworded"
        }
       },
       {
        "rank": "Rank 2",
        "id": 4188,
-       "text": "Stamina increased by 5.",
+       "text": "Health increased by 50.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
        "cost": "",
        "range": "",
        "cast": "",
@@ -4904,17 +4443,19 @@
        "requires": "",
        "level": 12,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Stamina increased by 5.",
+        "change_kind": "reworded"
        }
       },
       {
        "rank": "Rank 3",
        "id": 4189,
-       "text": "Stamina increased by 7.",
+       "text": "Health increased by 70.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
        "cost": "",
        "range": "",
        "cast": "",
@@ -4922,17 +4463,19 @@
        "requires": "",
        "level": 18,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Stamina increased by 7.",
+        "change_kind": "reworded"
        }
       },
       {
        "rank": "Rank 4",
        "id": 4190,
-       "text": "Stamina increased by 10.",
+       "text": "Health increased by 100.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
        "cost": "",
        "range": "",
        "cast": "",
@@ -4940,17 +4483,19 @@
        "requires": "",
        "level": 24,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Stamina increased by 10.",
+        "change_kind": "reworded"
        }
       },
       {
        "rank": "Rank 5",
        "id": 4191,
-       "text": "Stamina increased by 13.",
+       "text": "Health increased by 130.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
        "cost": "",
        "range": "",
        "cast": "",
@@ -4958,17 +4503,19 @@
        "requires": "",
        "level": 30,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Stamina increased by 13.",
+        "change_kind": "reworded"
        }
       },
       {
        "rank": "Rank 6",
        "id": 4192,
-       "text": "Stamina increased by 17.",
+       "text": "Health increased by 170.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
        "cost": "",
        "range": "",
        "cast": "",
@@ -4976,17 +4523,19 @@
        "requires": "",
        "level": 36,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Stamina increased by 17.",
+        "change_kind": "reworded"
        }
       },
       {
        "rank": "Rank 7",
        "id": 4193,
-       "text": "Stamina increased by 21.",
+       "text": "Health increased by 210.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
        "cost": "",
        "range": "",
        "cast": "",
@@ -4994,17 +4543,19 @@
        "requires": "",
        "level": 42,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Stamina increased by 21.",
+        "change_kind": "reworded"
        }
       },
       {
        "rank": "Rank 8",
        "id": 4194,
-       "text": "Stamina increased by 26.",
+       "text": "Health increased by 260.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5012,17 +4563,19 @@
        "requires": "",
        "level": 48,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Stamina increased by 26.",
+        "change_kind": "reworded"
        }
       },
       {
        "rank": "Rank 9",
        "id": 5041,
-       "text": "Stamina increased by 32.",
+       "text": "Health increased by 320.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5030,17 +4583,19 @@
        "requires": "",
        "level": 54,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Stamina increased by 32.",
+        "change_kind": "reworded"
        }
       },
       {
        "rank": "Rank 10",
        "id": 5042,
-       "text": "Stamina increased by 40.",
+       "text": "Health increased by 400.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5048,7 +4603,9 @@
        "requires": "",
        "level": 60,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Stamina increased by 40.",
+        "change_kind": "reworded"
        }
       }
      ]
@@ -5063,7 +4620,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5081,7 +4638,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5099,7 +4656,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5117,7 +4674,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5135,7 +4692,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5153,7 +4710,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5171,7 +4728,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5194,7 +4751,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "20 yd range",
        "cast": "Instant",
@@ -5214,7 +4771,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "20 yd range",
        "cast": "Instant",
@@ -5234,7 +4791,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "20 yd range",
        "cast": "Instant",
@@ -5254,7 +4811,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "20 yd range",
        "cast": "Instant",
@@ -5274,7 +4831,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "20 yd range",
        "cast": "Instant",
@@ -5294,7 +4851,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "20 yd range",
        "cast": "Instant",
@@ -5319,7 +4876,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5337,7 +4894,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5355,7 +4912,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5373,7 +4930,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5391,7 +4948,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5414,7 +4971,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5432,7 +4989,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5450,7 +5007,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5468,7 +5025,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5486,7 +5043,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5504,7 +5061,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5522,7 +5079,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5540,7 +5097,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5558,7 +5115,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5576,7 +5133,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5599,7 +5156,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5617,7 +5174,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5635,7 +5192,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5653,7 +5210,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -5676,7 +5233,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5694,7 +5251,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5712,7 +5269,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5730,7 +5287,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5748,7 +5305,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5771,7 +5328,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -5789,7 +5346,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -5807,7 +5364,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -5830,7 +5387,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5848,7 +5405,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5866,7 +5423,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5884,7 +5441,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5902,7 +5459,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5925,7 +5482,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5945,7 +5502,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5965,7 +5522,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -5985,7 +5542,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6010,7 +5567,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -6028,7 +5585,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -6046,7 +5603,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -6064,7 +5621,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "",
@@ -6087,7 +5644,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -6112,7 +5669,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6130,7 +5687,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6148,7 +5705,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6166,7 +5723,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6184,7 +5741,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6207,7 +5764,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6225,7 +5782,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6243,7 +5800,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6261,7 +5818,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6279,7 +5836,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6302,7 +5859,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6320,7 +5877,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6338,7 +5895,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6356,7 +5913,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6374,7 +5931,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "Melee Range",
        "cast": "Instant",
@@ -6397,7 +5954,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -6417,7 +5974,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -6437,7 +5994,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -6457,7 +6014,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -6480,7 +6037,7 @@
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "",
        "cast": "Instant",
@@ -6503,7 +6060,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "20 yd range",
        "cast": "Instant",
@@ -6521,7 +6078,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "20 yd range",
        "cast": "Instant",
@@ -6539,7 +6096,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "20 yd range",
        "cast": "Instant",
@@ -6557,7 +6114,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "20 yd range",
        "cast": "Instant",
@@ -6575,7 +6132,7 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "beta client 1.60.1.70753",
+       "source": "game client 1.60.1.70755",
        "cost": "",
        "range": "20 yd range",
        "cast": "Instant",

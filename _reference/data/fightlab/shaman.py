@@ -58,7 +58,8 @@ SEARING = re.compile(r"for (\d+) sec that repeatedly attacks an enemy within (\d
 CLAW = re.compile(r"Stoneclaw Totem with (\d+) health at the feet of the caster for (\d+) sec")
 SLOW = re.compile(r"slowing movement speed by (\d+)%\. Lasts (\d+) sec")
 COEF = re.compile(r"([\d.]+)% of spell power \((\w+(?: \w+)?)\)")
-NORM = re.compile(r"(\d+)% normalized weapon damage")
+NORM = re.compile(r"(\d+)% (?:normalized )?weapon damage")   # Stormstrike; the export of 2026-11-27 dropped "normalized" from the text, but the
+# simulator's spell data (496baf7f1, stormstrike.go: effect 1 a normalized main-hand strike) keeps it: still read as normalized
 NORMALIZED_2H = 3.3   # Classic's normalized speed of a two-hander (the client's rule for "normalized weapon damage")
 BOLT = re.compile(r"for (\d[\d,]*) to (\d[\d,]*) Nature damage")
 # Lightning Bolt and Chain Lightning, Blizzard's notes of 2026-11-02 (client 70753): "Lightning Bolt: Base damage of all ranks increased, with

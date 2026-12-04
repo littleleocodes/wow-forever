@@ -474,10 +474,13 @@ def class_base_health(cls, level):
 # official simulator's health.go and the game: a human paladin at 22 has 689 mana = 459 + 20 + 15 x (34 - 20) exactly; 2026-11-19, the
 # independent audit's H17). The lab had 10 and 15 for every point: 180 health and 280 mana more at every level. False = that.
 STAT_FIRST_20 = True
+# The hotfix of 2026-12-01 (client 1.60.1.71139; the official simulator's f56d0f214, HealthPerStamina): a player gets 15 health per Stamina
+# point above the first 20 (10 before), base Stamina included; pets keep their own rate. 10 = the lab before the 2026-12-04 refresh.
+HEALTH_PER_STAMINA = 15.0
 
 
 def health_from_stamina(stamina):
-    return min(20.0, stamina) + 10.0 * max(0.0, stamina - 20.0) if STAT_FIRST_20 else 10.0 * stamina
+    return min(20.0, stamina) + HEALTH_PER_STAMINA * max(0.0, stamina - 20.0) if STAT_FIRST_20 else HEALTH_PER_STAMINA * stamina
 
 
 def mana_from_intellect(intellect):

@@ -304,6 +304,24 @@ def talent_numbers():
 
 
 TNUM = talent_numbers()
+TTEXT = {t["name"]: [(r or "") for r in t["ranks"]] for tr in TREE["trees"] for t in tr["talents"]}
+# The 71139 Balance rework (data refresh of 2026-12-04, talentsforever's export of 2026-11-27 and the simulator at 496baf7f1): Improved
+# Wrath -> Starlight Wrath (Wrath and Starfire cast time, Wrath's cost), Improved Moonfire -> Moon and Stars (Moonfire's damage and crit,
+# plus a chance that Starfire ignores pushback), Improved Starfire 2 ranks (the stun only), Eclipse adds Wrath crit, Moonfury's cell holds
+# Dreamstate (Innervate on another player) and its 10% Arcane and Nature damage moved into Moonkin Form. The new Eclipse and Moonkin Form
+# texts put a number first, so their numbers are read by wording (tx), not by position.
+SW_CAST = re.compile(r"cast time of your Wrath and Starfire spells by ([\d.]+) sec")
+SW_MANA = re.compile(r"Mana cost of your Wrath spell by (\d+)%")
+MS_PUSH = re.compile(r"Starfire spell a (\d+)% chance not to lose casting time")
+STAR_STUN = re.compile(r"(\d+(?:\.\d+)?)% chance to stun its target for (\d+(?:\.\d+)?) sec")
+ECL_CRIT = re.compile(r"critical strike chance of your Wrath spell by (\d+)%")
+ECL_CUT = re.compile(r"next (\d+) Starfire spells by ([\d.]+) sec")
+ECL_MAX = re.compile(r"Stores up to (\d+) charges")
+ECL_DUR = re.compile(r"Lasts (\d+) sec")
+MK_DMG = re.compile(r"Arcane and Nature damage done by (\d+)%")
+MK_OMEN = re.compile(r"Omen of Clarity's chance to trigger by (\d+)%")
+MK_ARMOR = re.compile(r"Armor contribution from items by (\d+)%")
+MK_CRIT = re.compile(r"Critical Strike chance increased by (\d+)%")
 
 MECHANICS = {
     "Ferocity": "-1 energy/rank on Claw and Rake, -1 rage/rank on Maul, Swipe and Primal Bite",
@@ -330,15 +348,17 @@ MECHANICS = {
     "Nature's Majesty": "+2%/rank crit with spells and melee",
     "Nature's Reach": "+2%/rank hit",
     "Moonglow": "caster form only",
-    "Improved Moonfire": "Balance: +5%/rank Moonfire damage and critical strike chance (cat: no Moonfire)",
-    "Improved Wrath": "Balance: -0.1 s/rank Wrath cast, -10%/rank mana (cat: not used)",
+    "Moon and Stars": "Balance: +5%/rank Moonfire damage and critical strike chance (cat: no Moonfire); 50%/rank chance that a hit costs "
+                      "Starfire no casting time",
+    "Starlight Wrath": "Balance: -0.1 s/rank Wrath and Starfire cast, -10%/rank Wrath mana (cat: not used)",
     "Vengeance": "Balance: +20%/rank Arcane / Nature crit damage bonus",
-    "Moonfury": "Balance: +2%/rank Arcane / Nature damage",
+    "Dreamstate": "not used: Innervate cast on another player (the lab plays alone)",
     "Nature's Grace": "Balance: a critical hit from a non-periodic damage spell gives 10% faster casts and a 10% shorter global cooldown for 3 s",
     "Insect Swarm": "Balance: a Nature DoT kept up",
-    "Improved Starfire": "Balance: -0.1 s/rank Starfire cast, 3%/rank chance of a 3 s stun",
-    "Eclipse": "Balance: each Wrath stores 2 charges (up to 4, 15 s); each charge takes 0.17/0.33/0.5 s (by rank) off one Starfire",
-    "Moonkin Form": "Balance: +360% armor from items from 40, +3% spell crit while in the form, Omen of Clarity twice as likely; healing spells need you out of the form "
+    "Improved Starfire": "Balance: an 8/15% chance (by rank) of a 3 s stun from Starfire",
+    "Eclipse": "Balance: +7/13/20% Wrath crit (by rank); each Wrath stores 2 charges (up to 4, 15 s); each charge takes 0.17/0.33/0.5 s off one Starfire",
+    "Moonkin Form": "Balance: +10% Arcane and Nature damage, +360% armor from items from 40, +3% spell crit while in the form, Omen of Clarity twice "
+                    "as likely; healing spells need you out of the form "
                     "(35% of base mana to go back); between fights a Moonkin eats instead of shifting out to heal",
     "Nature's Splendor": "Moonfire and Rejuvenation +3 s, Regrowth +6 s, Insect Swarm +2 s: one or two more ticks of the same size",
     "Furor": "Cat Form: back in with 20%/rank of the energy you left with plus 2/rank energy a second out of form (at most 20/rank); "
@@ -361,7 +381,7 @@ FIT = {
     "Shifting Power": "scale", "Natural Reaction": "scale", "Rend and Tear": "scale", "Genesis": "scale", "Nature's Majesty": "scale",
     "Nature's Reach": "scale", "Furor": "scale", "Naturalist": "scale", "Natural Shapeshifter": "scale", "Reflection": "scale", "Gift of Nature": "scale",
     "Improved Rejuvenation": "scale", "Tranquil Spirit": "scale", "Nature's Swiftness": "scale", "Living Spirit": "scale", "Swiftmend": "scale", "Blood Frenzy": "scale",
-    "Feral Charge": "scale", "Feral Instinct": "scale", "Moonglow": "scale", "Improved Moonfire": "scale", "Improved Wrath": "scale", "Nature's Focus": "scale",
+    "Feral Charge": "scale", "Feral Instinct": "scale", "Moonglow": "scale", "Moon and Stars": "scale", "Starlight Wrath": "scale", "Nature's Focus": "scale",
 }
 SHARE_SOURCE = {"Melee": "white", "Shred": "shred", "Ferocious Bite": "ferocious_bite", "Rip": "rip", "Claw": "claw_rake", "Rake": "claw_rake", "Ravage": "shred",
                 "Pounce": "claw_rake"}
@@ -473,6 +493,15 @@ class DruidModule(BaseModule):
             return nums[r - 1][idx]
         return 0.0
 
+    def tx(self, name, rx, group=1):
+        """A talent's number by its wording at the build's rank (0 without the talent or the wording)."""
+        r = self.rank(name)
+        texts = TTEXT.get(name, [])
+        if not r or r - 1 >= len(texts):
+            return 0.0
+        m = rx.search(texts[r - 1])
+        return float(m.group(group)) if m else 0.0
+
     def not_simulated(self):
         return sorted(n for n in self.t if n not in MECHANICS)
 
@@ -498,7 +527,7 @@ class DruidModule(BaseModule):
         spirit = (base["spirit"] + g["spirit"] + attr) * (1 + self.tv("Living Spirit", 0) / 100)
         # the animal form's own numbers (a Balance druid's form_spell is Bear Form, never used: no form stats; they had read 0 until 2026-10-18)
         form = self.form_spell if self.form in ("cat", "bear") else None
-        moonkin_pct = self.tv("Moonkin Form", 1) / 100 if self.moonkin else 0.0   # "Armor contribution from items by 360%"
+        moonkin_pct = self.tx("Moonkin Form", MK_ARMOR) / 100 if self.moonkin else 0.0   # "Armor contribution from items by 360%"
         # Thick Hide (70425): "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 1/2/3 additional base Armor per level
         # ... further increased by multipliers from those forms": inside the form's multiplier, nothing in caster form (until 2026-10-18 it
         # counted in caster form too and outside the multiplier: audit 2 row 24). The defense-skill half is 0 (no defense above 5 x level).
@@ -590,7 +619,7 @@ class DruidModule(BaseModule):
         if "Omen of Clarity" not in self.spells or fight.t < self._omen_ready:
             return
         moonkin = self.balance and self.in_moonkin
-        chance = OMEN_PPM * seconds / 60.0 * ((1 + self.tv("Moonkin Form", 0) / 100) if moonkin else 1.0)
+        chance = OMEN_PPM * seconds / 60.0 * ((1 + self.tx("Moonkin Form", MK_OMEN) / 100) if moonkin else 1.0)
         if fight.rng.random() < chance:
             fight.p.buffs["Clearcasting"] = {"until": fight.t + CLEARCASTING_DURATION}
             self._omen_ready = fight.t + OMEN_ICD * (OMEN_MOONKIN_ICD if moonkin else 1.0)
@@ -600,10 +629,8 @@ class DruidModule(BaseModule):
         c = spell.cast
         if spell.name == "Healing Touch":
             c = max(GCD, c - self.tv("Naturalist", 0))
-        elif spell.name == "Wrath":
-            c = max(GCD, c - self.tv("Improved Wrath", 0))
-        elif spell.name == "Starfire":
-            c = max(GCD, c - self.tv("Improved Starfire", 0))
+        elif spell.name in ("Wrath", "Starfire"):
+            c = max(GCD, c - self.tx("Starlight Wrath", SW_CAST))
         return c
 
     # ------------------------------------------------------------ engine hooks: numbers
@@ -612,7 +639,7 @@ class DruidModule(BaseModule):
         if "cost_pct" in spell.tags:
             cost = cost / 100 * self._base_mana
         if spell.name == "Wrath":
-            cost *= 1 - self.tv("Improved Wrath", 1) / 100
+            cost *= 1 - self.tx("Starlight Wrath", SW_MANA) / 100
         if spell.kind == "spell" and spell.school in ("arcane", "nature") and spell.dmg_max + spell.dot > 0:
             cost *= 1 - self.tv("Moonglow", 0) / 100
         if spell.name in ("Claw", "Rake", "Maul", "Swipe", "Primal Bite"):
@@ -640,7 +667,7 @@ class DruidModule(BaseModule):
         f = self._fight
         c = self.base_cast(spell)
         if spell.name == "Starfire" and self.rank("Eclipse") and self.eclipse_charges(f) > 0:
-            c = max(GCD, c - self.tv("Eclipse", 1))
+            c = max(GCD, c - self.tx("Eclipse", ECL_CUT, 2))
         if c > 0 and f and f.p.buff("Nature's Swiftness", f.t) and spell.school == "nature":
             return 0.0
         if c > 0 and f and self.rank("Nature's Grace") and f.p.buff("Nature's Grace", f.t):
@@ -654,9 +681,11 @@ class DruidModule(BaseModule):
         if f and spell.combo > 0 and f.p.buff("Berserk", f.t):
             bonus += 1.0
         if spell.name == "Moonfire":
-            bonus += self.tv("Improved Moonfire", 0) / 100   # "damage and critical strike chance of your Moonfire spell"
+            bonus += self.tv("Moon and Stars", 0) / 100   # "damage and critical strike chance of your Moonfire spell"
+        if spell.name == "Wrath":
+            bonus += self.tx("Eclipse", ECL_CRIT) / 100   # 71139: "Increases the critical strike chance of your Wrath spell by 20%"
         if self.balance and self.in_moonkin and spell.kind == "spell":   # Moonkin Form's aura: "spell Critical Strike chance increased by 3%" (until 2026-10-17 left out)
-            bonus += self.tv("Moonkin Form", 3) / 100
+            bonus += self.tx("Moonkin Form", MK_CRIT) / 100
         return bonus
 
     def crit_damage_bonus(self, spell):
@@ -669,9 +698,10 @@ class DruidModule(BaseModule):
     def damage_multiplier(self, spell, frozen):
         m = 1 + self.tv("Naturalist", 1) / 100
         if spell.kind == "spell" and spell.school in ("arcane", "nature"):
-            m *= 1 + self.tv("Moonfury", 0) / 100
+            if self.balance and self.in_moonkin:   # 71139: Moonkin Form "increasing Arcane and Nature damage done by 10%" (Moonfury's before)
+                m *= 1 + self.tx("Moonkin Form", MK_DMG) / 100
             if spell.name == "Moonfire":
-                m *= 1 + self.tv("Improved Moonfire", 0) / 100
+                m *= 1 + self.tv("Moon and Stars", 0) / 100
         f = self._fight
         if f and spell.school == "physical" and f.p.buff("Tiger's Fury", f.t):
             m *= 1 + TIGERS_FURY_BONUS
@@ -716,6 +746,10 @@ class DruidModule(BaseModule):
         return class_health_regen_tick("druid", p.spirit)
 
     def pushback_resisted(self, fight, spell):
+        # Moon and Stars (71139): "gives your Starfire spell a 50/100% chance not to lose casting time from taking damage"; rolled only with
+        # the talent, so builds without it draw the same numbers as before
+        if spell.name == "Starfire" and self.rank("Moon and Stars") and fight.rng.random() < self.tx("Moon and Stars", MS_PUSH) / 100:
+            return True
         # Nature's Focus (Forever): "avoid interruption caused by damage while casting Arcane and Nature spells", damage spells included
         if self.rank("Nature's Focus") and spell.school in ("arcane", "nature") and spell.kind in ("spell", "heal", "channel"):
             return fight.rng.random() < self.tv("Nature's Focus", 0) / 100
@@ -850,8 +884,8 @@ class DruidModule(BaseModule):
             # Nature's Grace (Forever): any critical non-periodic damage spell, 10% faster casts and global cooldown for 3 s
             if crit and amount > 0 and self.rank("Nature's Grace"):
                 p.buffs["Nature's Grace"] = {"until": t + self.tv("Nature's Grace", 1)}
-            if spell.name == "Starfire" and self.rank("Improved Starfire") and fight.rng.random() < self.tv("Improved Starfire", 1) / 100:
-                m.stun_until = max(m.stun_until, t + self.tv("Improved Starfire", 2))
+            if spell.name == "Starfire" and self.rank("Improved Starfire") and fight.rng.random() < self.tx("Improved Starfire", STAR_STUN) / 100:
+                m.stun_until = max(m.stun_until, t + self.tx("Improved Starfire", STAR_STUN, 2))
         if spell.name == "Tiger's Fury":
             p.buffs["Tiger's Fury"] = {"until": t + TIGERS_FURY_DURATION}
         if spell.name == "Shifting Power":
@@ -882,8 +916,8 @@ class DruidModule(BaseModule):
             # Eclipse: a completed Wrath stores 2 charges (up to 4, 15 s); a completed Starfire spends one (its cast time read the charge)
             e = p.buff("Eclipse", t)
             if spell.name == "Wrath":
-                charges = min(int(self.tv("Eclipse", 2)), (e.get("charges", 0) if e else 0) + int(self.tv("Eclipse", 0)))
-                p.buffs["Eclipse"] = {"until": t + self.tv("Eclipse", 3), "charges": charges}
+                charges = min(int(self.tx("Eclipse", ECL_MAX)), (e.get("charges", 0) if e else 0) + int(self.tx("Eclipse", ECL_CUT)))
+                p.buffs["Eclipse"] = {"until": t + self.tx("Eclipse", ECL_DUR), "charges": charges}
             elif spell.name == "Starfire" and e and e.get("charges", 0) > 0:
                 e["charges"] -= 1
         if self.balance and spell.kind in ("spell", "heal"):

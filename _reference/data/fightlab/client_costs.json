@@ -1,7 +1,7 @@
 {
- "build": "1.60.1.71037",
- "date": "2026-11-21",
- "source": "wago.tools SpellPower, product wowf, build 1.60.1.71037",
+ "build": "1.60.1.71139",
+ "date": "2026-12-04",
+ "source": "wago.tools SpellPower, product wowf, build 1.60.1.71139",
  "note": "Ranks whose forever-spells cost differs from the live client's; applied by tables.CLIENT_COSTS. Made by client_costs.py.",
  "costs": {
   "1293241": {

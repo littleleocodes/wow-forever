@@ -89,8 +89,10 @@ RUPTURE_POINTS = re.compile(r"(\d) points?\s*:\s*(\d[\d,]*) damage over (\d+) se
 MUT_POISONED = re.compile(r"[Dd]amage increased by (\d+)% against Poisoned")    # Mutilate: "Damage increased by 20% against Poisoned targets"
 DAGGER_PCT = re.compile(r"(\d+)% (?:weapon damage )?\((\d+)% if a Dagger is equipped")            # Hemorrhage, Ghostly Strike: "100% weapon damage (145% if a Dagger is equipped)"
 SHANK_ENERGY = re.compile(r"generating (\d+) Energy")                           # Shank: "... dealing 50% weapon damage and generating 15 Energy"
-POISED = re.compile(r"Energy cost of your next Energy ability by (\d+)")       # Poised: "... reduces the Energy cost of your next Energy ability by 10"
-HEMO_BLEED = re.compile(r"Rupture and Garrote abilities by (\d+)%")             # Hemorrhage: "... increases the damage of the caster's Rupture and Garrote abilities by 15%"
+POISED = re.compile(r"Energy cost of your next (?:Energy )?ability by (\d+)")   # Poised: "... reduces the Energy cost of your next Energy ability by 10"
+# (export of 2026-11-27: "While at maximum Energy, and out of combat, reduce the Energy cost of your next ability by 10")
+HEMO_BLEED = re.compile(r"Rupture and Garrote abilities by (\d+)%|take (\d+)% increased Rupture and Garrote damage")   # Hemorrhage: "... increases the damage of the caster's Rupture and Garrote abilities by 15%"
+# (export of 2026-11-27: "causes the target to take 15% increased Rupture and Garrote damage from the Rogue", the same effect)
 
 # Mutilate's flat amount per hand by rank: the 70753 tooltip says only "plus an additional amount with each weapon (Blizzard: the amount was
 # also increased)". These are the strike spells' NORMALIZED_WEAPON_DMG base points in the raid simulator's spell store (wowsims/forever
@@ -180,7 +182,7 @@ def load_spellbook():
                     s.poised = float(po_.group(1)) if po_ else 0.0
                 hb = HEMO_BLEED.search(txt)
                 if hb:
-                    s.hemo_bleed = float(hb.group(1)) / 100
+                    s.hemo_bleed = float(hb.group(1) or hb.group(2)) / 100
                 dg = DAGGER_PCT.search(txt)
                 if dg:   # Hemorrhage, Ghostly Strike: the weapon share without and with a dagger in the main hand
                     s.weapon_pct, s.dagger_pct = float(dg.group(1)) / 100, float(dg.group(2)) / 100

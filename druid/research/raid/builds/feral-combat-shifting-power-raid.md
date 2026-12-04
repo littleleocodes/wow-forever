@@ -7,7 +7,7 @@
 | **Build** | 9/33/9 (Balance / Feral Combat / Restoration) |
 | **Role** | DPS — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.70753 (2026-11-03 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -75,22 +75,24 @@ Before the pull: at -33s: if Manual Crowd Pummeler is known: swap to the Swap1 i
 | 3 | if Faerie Fire is known and Faerie Fire should be refreshed: cast Faerie Fire | 1.9 |
 | 4 | if unitDistance > 5: move to 5 yd | as ready |
 | 5 | if unitDistance > 5: wait until not (unitDistance > 5) | as ready |
-| 6 | if “Ready to activate MCP”: cast Manual Crowd Pummeler | as ready |
+| 6 | if Manual Crowd Pummeler is known and “Ready to activate MCP”: cast Manual Crowd Pummeler | as ready |
 | 7 | if not Cat Form is up: cast Cat Form | 0.3 |
 | 8 | if “Final-global Bite”: cast Ferocious Bite | 0.8 |
 | 9 | use every other cooldown when ready | as ready |
 | 10 | if “Mana potion fits and is needed”: cast ResourcePotion on self | as ready |
 | 11 | if “Midfight Bite is worthwhile”: cast Ferocious Bite | 0.8 |
-| 12 | if “Shifting Power ready”: cast Shifting Power | 6.2 |
-| 13 | if “Tea is selected and energy is low”: cast Thistle Tea | as ready |
-| 14 | if “Rune can restore mana after Tea”: cast Demonic Rune | as ready |
-| 15 | if Cat Form is up: cast OffensivePotion | as ready |
-| 16 | if “Fight-end Bite is worthwhile”: cast Ferocious Bite | 0.8 |
-| 17 | if Cat Form is up and Clearcasting is up: cast Shred | 15.1 |
-| 18 | if Cat Form is up and “Rip due”: cast Rip | 4.7 |
-| 19 | if Cat Form is up and “Rake due”: cast Rake | 6.2 |
-| 20 | if Cat Form is up and Shredding Attacks is taken and energy ≥ current cost and “Paid builder fits the energy pool”: cast Shred | 15.1 |
-| 21 | if “Innervate can restore needed mana”: cast Innervate | 0.3 |
+| 12 | if “Bleed-immune Bite is ready”: cast Ferocious Bite | 0.8 |
+| 13 | if “Shifting Power ready”: cast Shifting Power | 6.2 |
+| 14 | if “Tea is selected and energy is low”: cast Thistle Tea | as ready |
+| 15 | if “Demonic Rune can restore mana after Tea”: cast Demonic Rune | as ready |
+| 16 | if “Dark Rune can restore mana after Tea”: cast Dark Rune | as ready |
+| 17 | if OffensivePotion is known and Cat Form is up: cast OffensivePotion | as ready |
+| 18 | if “Fight-end Bite is worthwhile”: cast Ferocious Bite | 0.8 |
+| 19 | if Cat Form is up and Clearcasting is up: cast Shred | 15.1 |
+| 20 | if Cat Form is up and “Rip due”: cast Rip | 4.7 |
+| 21 | if Cat Form is up and “Rake due”: cast Rake | 6.2 |
+| 22 | if Cat Form is up and Shredding Attacks is taken and energy ≥ current cost and “Paid builder fits the energy pool”: cast Shred | 15.1 |
+| 23 | if “Innervate can restore needed mana”: cast Innervate | 0.3 |
 
 Lines of the simulator's rotation these builds never cast: cast Ravage, cast Elune's Light, cast Claw (its condition never held in these fights).
 

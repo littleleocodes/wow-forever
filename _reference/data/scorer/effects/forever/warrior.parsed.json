@@ -104,7 +104,7 @@
  "Spearing Strike": {
   "tree": "Arms",
   "max": 1,
-  "text": "A brutal attack that deals 40% weapon damage. Deals an additional 80% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.",
+  "text": "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.",
   "effects": []
  },
  "Two-Handed Weapon Specialization": {
@@ -180,8 +180,20 @@
  "Improved Slam": {
   "tree": "Arms",
   "max": 2,
-  "text": "Reduces the global cooldown and cast time of your Slam ability by 0.25 sec. In addition, Slam no longer interrupts or delays your melee swing and Slam's cooldown is reduced by 2.5 sec.",
-  "effects": []
+  "text": "Reduces the cooldown of your Slam ability by 2.5 sec, the cast time and global cooldown by 0.25 sec, and Slam no longer interrupts or delays your melee swing.",
+  "effects": [
+   {
+    "channel": "cooldown",
+    "scope": [
+     "ability:Slam"
+    ],
+    "values": [
+     2.5,
+     5.0
+    ],
+    "source": "parsed"
+   }
+  ]
  },
  "Improved Hamstring": {
   "tree": "Arms",
@@ -198,7 +210,7 @@
  "Booming Voice": {
   "tree": "Fury",
   "max": 5,
-  "text": "Increases the area of effect of your Shouts by 10% and reduces their Rage cost by 5%. Also reduces the Rage cost of Piercing Howl by 5%.",
+  "text": "Increases the area of effect of your Shouts by 10% and reduces the Rage cost by of your Shouts and Howls by 5%.",
   "effects": []
  },
  "Cruelty": {
@@ -295,7 +307,7 @@
  "Reckless Swings": {
   "tree": "Fury",
   "max": 1,
-  "text": "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 seconds.",
+  "text": "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec.",
   "effects": []
  },
  "Improved Execute": {
@@ -342,7 +354,7 @@
  "Gore Drinker": {
   "tree": "Fury",
   "max": 2,
-  "text": "Your Enrage, Berserker Rage, Bloodrage, Death Wish, and Bloodthirst abilities cause your next 3 melee attacks to restore 0.5% of your maximum Health.",
+  "text": "Your Enrage, Berserker Rage, Bloodrage, Death Wish, Reckless Swings, and Bloodthirst abilities cause your next 3 melee attacks to restore 0.5% of your maximum Health.",
   "effects": []
  },
  "Improved Intercept": {
@@ -366,7 +378,7 @@
  "Improved Whirlwind": {
   "tree": "Fury",
   "max": 2,
-  "text": "Reduces the cooldown of your Whirlwind ability by 1 second and increases the damage it deals to the closest enemy by 15%.",
+  "text": "Reduces the cooldown of your Whirlwind ability by 1 sec and increases the damage it deals to the closest enemy by 15%.",
   "effects": [
    {
     "channel": "cooldown",

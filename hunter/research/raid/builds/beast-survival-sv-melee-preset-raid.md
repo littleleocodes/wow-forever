@@ -7,7 +7,7 @@
 | **Build** | 16/10/25 (Beast Mastery / Marksmanship / Survival) |
 | **Role** | DPS — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.70753 (2026-11-03 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -62,7 +62,7 @@ The official simulator's current SV Melee preset (16/10/25), the Beast-Survival 
 - **The training dummy:** the entry's base rotation (`_reference/data/raidsim/apls/hunter/upstream/melee.apl.json`), untuned. The rotation search of 2026-09-29 to 2026-10-05 (9 changes, `survival-pet-raid-rotation-search.json`) tuned an earlier base that this entry no longer plays.
 - **A fully buffed raid:** the entry's base rotation (`_reference/data/raidsim/apls/hunter/upstream/melee.apl.json`), untuned. The rotation search of 2026-09-29 to 2026-11-10 (7 changes, `survival-pet-raid-rotation-search.json`) tuned an earlier base that this entry no longer plays.
 
-Before the pull: at -22s: cast Hunter's Mark; at -20s: cast Aspect of the Beast; at -19s: groupReference.
+Before the pull: at -24s: groupReference; at -22s: cast Hunter's Mark; at -20s: cast Aspect of the Beast; at -19s: groupReference.
 
 | # | Priority (the first line whose condition holds is cast) | [`beast-survival-sv-melee-preset-raid`](beast-survival-sv-melee-preset-raid.md) casts/min |
 |---|---|---|

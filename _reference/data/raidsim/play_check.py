@@ -155,7 +155,9 @@ SIM_ROTATIONS = {
     "mage": {"frost-raid": [U + "mage/upstream/frost.apl.json"], "arcane-dps": [U + "mage/upstream/arcane.apl.json", U + "mage/upstream/arcaneFireFill.apl.json"],
              "fire-raid": [U + "mage/upstream/deepFire.apl.json"], "frostfire-raid": [U + "mage/upstream/ffb.apl.json"],
              "arcane-frost-raid": [U + "mage/upstream/frost.apl.json", U + "mage/upstream/arcane.apl.json"]},
-    "druid": {"balance-dps": ["_reference/data/raidsim/presets/wowsims-03b1a2c/ui/specs/druid/balance/apls/default.apl.json"], "feral-cat-dps": [U + "druid/upstream/adaptive.apl.json"],
+    # balance-dps: the head's rotation (ui/specs/druid/balance/defaults.siml, converted 2026-12-04 by deep-runs/reconvert_upstream_1204.py);
+    # the vendored 03b1a2c file before (presets/wowsims-03b1a2c/, kept for the record)
+    "druid": {"balance-dps": [U + "druid/upstream/balance-default.apl.json"], "feral-cat-dps": [U + "druid/upstream/adaptive.apl.json"],
               "feral-bear-tank": [U + "druid/upstream/feralbear-adaptive.apl.json"]},
     "hunter": {e: [U + f"hunter/upstream/{n}.apl.json" for n in ("default", "turret", "turret_hawk", "melee")]
                for e in ("mm-raid", "mm-lonewolf-raid", "bm-raid", "melee-dps", "survival-pet-raid")},

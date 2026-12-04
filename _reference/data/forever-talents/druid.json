@@ -1,15 +1,15 @@
 {
   "slug": "druid",
   "name": "Druid",
-  "build": "1.60.1.70753",
-  "captured": "2026-11-03",
+  "build": "1.60.1.71139",
+  "captured": "2026-12-04",
   "tooltip_level": 60,
-  "source": "World of Warcraft: Forever beta client, build 1.60.1.70753: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-11-03, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo).",
+  "source": "World of Warcraft: Forever beta client, build 1.60.1.71139: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-11-27, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71139 with its hotfix caches); talents the export lacks take Wowhead's tooltip.",
   "sources": {
     "talentsforever": {
       "url": "https://talentsforever.com/data.json",
-      "generated": "2026-11-03",
-      "build": "1.60.1.70753",
+      "generated": "2026-11-27",
+      "build": "1.60.1.71139",
       "license": "CC-BY-4.0",
       "attribution": "Data from talentsforever.com (https://talentsforever.com)"
     },
@@ -24,13 +24,18 @@
       "url": "https://warcraftforever.games/talents/druid",
       "build": "1.60.1.70205",
       "captured": "2026-10-04"
+    },
+    "simulator_trees": {
+      "path": "wowsims/forever ui/sim/talents/trees",
+      "build": "1.60.1.71139",
+      "note": "tree structure (positions, rank caps, prerequisites) from the simulator's live-client trees"
     }
   },
   "removed_since_demo": [
     {
       "tree": "Feral Combat",
       "name": "Improved Shifting Power",
-      "build": "1.60.1.70753",
+      "build": "1.60.1.71139",
       "row": 5,
       "col": 1,
       "maxRank": 2,
@@ -39,7 +44,7 @@
     {
       "tree": "Feral Combat",
       "name": "Berserk",
-      "build": "1.60.1.70753",
+      "build": "1.60.1.71139",
       "row": 7,
       "col": 2,
       "maxRank": 1,
@@ -48,23 +53,37 @@
   ],
   "renamed_since_demo": [
     {
+      "tree": "Balance",
+      "from": "Improved Wrath",
+      "to": "Starlight Wrath",
+      "build": "1.60.1.71139"
+    },
+    {
+      "tree": "Balance",
+      "from": "Improved Moonfire",
+      "to": "Moon and Stars",
+      "build": "1.60.1.71139"
+    },
+    {
+      "tree": "Balance",
+      "from": "Moonfury",
+      "to": "Dreamstate",
+      "build": "1.60.1.71139"
+    },
+    {
       "tree": "Feral Combat",
       "from": "Predatory Instincts",
       "to": "Natural Instinct",
-      "build": "1.60.1.70753"
+      "build": "1.60.1.71139"
     },
     {
       "tree": "Restoration",
       "from": "Gift of the Earthmother",
       "to": "Bloom",
-      "build": "1.60.1.70753"
+      "build": "1.60.1.71139"
     }
   ],
-  "merge_notes": [
-    "Balance/Nature's Splendor: Trait-edge snapshot has no prerequisite arrow, but the 69893 payload and the 70009 export both require Nature's Majesty rank 2 (kept)",
-    "Feral Combat: the Trait-edge snapshot disagrees with the talentsforever export (only in the snapshot: Berserk, Heart of the Wild, Improved Shifting Power; only in the export: Furor, Lacerate, Predatory Discipline; moved or re-capped: Natural Reaction, Predatory Strikes, Primal Bite, Rend and Tear, Shifting Power); the export's positions, rank caps and prerequisites used for this tree",
-    "Restoration: the Trait-edge snapshot disagrees with the talentsforever export (only in the snapshot: Furor, Gift of the Earthmother; only in the export: Bloom, Heart of the Wild; moved or re-capped: Reflection, Subtlety); the export's positions, rank caps and prerequisites used for this tree"
-  ],
+  "merge_notes": [],
   "trees": [
     {
       "id": "balance",
@@ -73,18 +92,18 @@
       "background": "DruidBalance",
       "talents": [
         {
-          "id": "balance/improved-wrath",
+          "id": "balance/starlight-wrath",
           "row": 0,
           "col": 1,
-          "name": "Improved Wrath",
+          "name": "Starlight Wrath",
           "icon": "spell_nature_abolishmagic",
           "maxRank": 5,
           "ranks": [
-            "Reduces the cast time of your Wrath spell by 0.1 sec and its Mana cost by 10%.",
-            "Reduces the cast time of your Wrath spell by 0.2 sec and its Mana cost by 20%.",
-            "Reduces the cast time of your Wrath spell by 0.3 sec and its Mana cost by 30%.",
-            "Reduces the cast time of your Wrath spell by 0.4 sec and its Mana cost by 40%.",
-            "Reduces the cast time of your Wrath spell by 0.5 sec and its Mana cost by 50%."
+            "Reduces the cast time of your Wrath and Starfire spells by 0.1 sec and the Mana cost of your Wrath spell by 10%.",
+            "Reduces the cast time of your Wrath and Starfire spells by 0.2 sec and the Mana cost of your Wrath spell by 20%.",
+            "Reduces the cast time of your Wrath and Starfire spells by 0.3 sec and the Mana cost of your Wrath spell by 30%.",
+            "Reduces the cast time of your Wrath and Starfire spells by 0.4 sec and the Mana cost of your Wrath spell by 40%.",
+            "Reduces the cast time of your Wrath and Starfire spells by 0.5 sec and the Mana cost of your Wrath spell by 50%."
           ],
           "status": "changed",
           "classic": [
@@ -95,9 +114,19 @@
             "Reduces the cast time of your Wrath spell by 1 sec."
           ],
           "evidence": "druid/01-druid-balance-improved-wrath.png",
+          "ranks_prev": [
+            "Reduces the cast time of your Wrath spell by 0.1 sec and its Mana cost by 10%.",
+            "Reduces the cast time of your Wrath spell by 0.2 sec and its Mana cost by 20%.",
+            "Reduces the cast time of your Wrath spell by 0.3 sec and its Mana cost by 30%.",
+            "Reduces the cast time of your Wrath spell by 0.4 sec and its Mana cost by 40%.",
+            "Reduces the cast time of your Wrath spell by 0.5 sec and its Mana cost by 50%."
+          ],
+          "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "was Balance row 1, col 1"
+            "was Balance row 1, col 1",
+            "renamed from Improved Wrath in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -125,7 +154,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -153,15 +182,15 @@
           ]
         },
         {
-          "id": "balance/improved-moonfire",
+          "id": "balance/moon-and-stars",
           "row": 1,
           "col": 1,
-          "name": "Improved Moonfire",
+          "name": "Moon and Stars",
           "icon": "spell_nature_starfall",
           "maxRank": 2,
           "ranks": [
-            "Increases the damage and critical strike chance of your Moonfire spell by 5%.",
-            "Increases the damage and critical strike chance of your Moonfire spell by 10%."
+            "Increases the damage and critical strike chance of your Moonfire spell by 5% and gives your Starfire spell a 50% chance not to lose casting time from taking damage.",
+            "Increases the damage and critical strike chance of your Moonfire spell by 10% and gives your Starfire spell a 100% chance not to lose casting time from taking damage."
           ],
           "status": "changed",
           "classic": [
@@ -172,9 +201,16 @@
             "Increases the damage and critical strike chance of your Moonfire spell by 10%."
           ],
           "evidence": "druid/04-druid-balance-improved-moonfire.png",
+          "ranks_prev": [
+            "Increases the damage and critical strike chance of your Moonfire spell by 5%.",
+            "Increases the damage and critical strike chance of your Moonfire spell by 10%."
+          ],
+          "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "max rank 5 → 2",
-            "tooltip changed"
+            "tooltip changed",
+            "renamed from Improved Moonfire in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)"
           ]
         },
         {
@@ -300,10 +336,11 @@
           ],
           "evidence": "druid/11-druid-balance-vengeance.png",
           "diff": [
-            "tooltip changed"
+            "tooltip changed",
+            "prerequisite changed in build 1.60.1.71139: was improved moonfire"
           ],
           "prereq": {
-            "id": "balance/improved-moonfire",
+            "id": "balance/moon-and-stars",
             "rank": 2
           }
         },
@@ -313,13 +350,10 @@
           "col": 2,
           "name": "Improved Starfire",
           "icon": "spell_arcane_starfire",
-          "maxRank": 5,
+          "maxRank": 2,
           "ranks": [
-            "Reduces the cast time of Starfire by 0.1 sec and Starfire has a 3% chance to stun its target for 3 sec.",
-            "Reduces the cast time of Starfire by 0.2 sec and Starfire has a 6% chance to stun its target for 3 sec.",
-            "Reduces the cast time of Starfire by 0.3 sec and Starfire has a 9% chance to stun its target for 3 sec.",
-            "Reduces the cast time of Starfire by 0.4 sec and Starfire has a 12% chance to stun its target for 3 sec.",
-            "Reduces the cast time of Starfire by 0.5 sec and Starfire has a 15% chance to stun its target for 3 sec."
+            "Your Starfire spell has a 8% chance to stun its target for 3 sec.",
+            "Your Starfire spell has a 15% chance to stun its target for 3 sec."
           ],
           "status": "changed",
           "classic": [
@@ -330,8 +364,18 @@
             "Reduces the cast time of Starfire by 1 sec and has a 15% chance to stun the target for 3 sec."
           ],
           "evidence": "druid/12-druid-balance-improved-starfire.png",
+          "ranks_prev": [
+            "Reduces the cast time of Starfire by 0.1 sec and Starfire has a 3% chance to stun its target for 3 sec.",
+            "Reduces the cast time of Starfire by 0.2 sec and Starfire has a 6% chance to stun its target for 3 sec.",
+            "Reduces the cast time of Starfire by 0.3 sec and Starfire has a 9% chance to stun its target for 3 sec.",
+            "Reduces the cast time of Starfire by 0.4 sec and Starfire has a 12% chance to stun its target for 3 sec.",
+            "Reduces the cast time of Starfire by 0.5 sec and Starfire has a 15% chance to stun its target for 3 sec."
+          ],
+          "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed"
+            "tooltip changed",
+            "max rank 5 -> 2 in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)"
           ]
         },
         {
@@ -376,27 +420,35 @@
           "icon": "ability_druid_eclipse",
           "maxRank": 3,
           "ranks": [
+            "Increases the critical strike chance of your Wrath spell by 7%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
+            "Increases the critical strike chance of your Wrath spell by 13%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.33 sec. Stores up to 4 charges. Lasts 15 sec.",
+            "Increases the critical strike chance of your Wrath spell by 20%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec."
+          ],
+          "status": "new",
+          "evidence": "druid/15-druid-balance-eclipse.png",
+          "ranks_prev": [
             "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
             "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.33 sec. Stores up to 4 charges. Lasts 15 sec.",
             "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec."
           ],
-          "status": "new",
-          "evidence": "druid/15-druid-balance-eclipse.png",
-          "diff": []
+          "ranks_prev_build": "1.60.1.70205",
+          "diff": [
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
+          ]
         },
         {
-          "id": "balance/moonfury",
+          "id": "balance/dreamstate",
           "row": 5,
           "col": 1,
-          "name": "Moonfury",
+          "name": "Dreamstate",
           "icon": "spell_nature_moonglow",
           "maxRank": 5,
           "ranks": [
-            "Increases the damage done by your Arcane and Nature spells by 2%.",
-            "Increases the damage done by your Arcane and Nature spells by 4%.",
-            "Increases the damage done by your Arcane and Nature spells by 6%.",
-            "Increases the damage done by your Arcane and Nature spells by 8%.",
-            "Increases the damage done by your Arcane and Nature spells by 10%."
+            "When you cast Innervate on a target other than yourself, you gain 20% of the effect as well.",
+            "When you cast Innervate on a target other than yourself, you gain 40% of the effect as well.",
+            "When you cast Innervate on a target other than yourself, you gain 60% of the effect as well.",
+            "When you cast Innervate on a target other than yourself, you gain 80% of the effect as well.",
+            "When you cast Innervate on a target other than yourself, you gain 100% of the effect as well."
           ],
           "status": "changed",
           "classic": [
@@ -407,8 +459,18 @@
             "Increases the damage done by your Starfire, Moonfire and Wrath spells by 10%. ."
           ],
           "evidence": "druid/16-druid-balance-moonfury.png",
+          "ranks_prev": [
+            "Increases the damage done by your Arcane and Nature spells by 2%.",
+            "Increases the damage done by your Arcane and Nature spells by 4%.",
+            "Increases the damage done by your Arcane and Nature spells by 6%.",
+            "Increases the damage done by your Arcane and Nature spells by 8%.",
+            "Increases the damage done by your Arcane and Nature spells by 10%."
+          ],
+          "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed"
+            "tooltip changed",
+            "renamed from Moonfury in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -419,7 +481,7 @@
           "icon": "spell_nature_forceofnature",
           "maxRank": 1,
           "ranks": [
-            "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects."
+            "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects."
           ],
           "status": "changed",
           "classic": [
@@ -432,7 +494,7 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "tooltip changed in build 1.60.1.70753 (ranks 1)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1)"
           ]
         }
       ],
@@ -510,7 +572,7 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -664,7 +726,7 @@
           "diff": [
             "tooltip changed",
             "was Feral Combat row 3, col 2",
-            "tooltip changed in build 1.60.1.70753 (ranks 1)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1)"
           ]
         },
         {
@@ -713,7 +775,7 @@
           "diff": [
             "tooltip changed",
             "was Feral Combat row 4, col 2",
-            "moved in build 1.60.1.70753: was row 4, col 3"
+            "moved in build 1.60.1.71139: was row 4, col 3"
           ]
         },
         {
@@ -728,7 +790,7 @@
           ],
           "status": "new",
           "diff": [
-            "added in build 1.60.1.70753"
+            "added in build 1.60.1.71139"
           ],
           "prereq": {
             "id": "feral-combat/savage-fury",
@@ -747,7 +809,7 @@
           ],
           "status": "new",
           "diff": [
-            "added in build 1.60.1.70753"
+            "added in build 1.60.1.71139"
           ]
         },
         {
@@ -797,7 +859,7 @@
           "diff": [
             "tooltip changed",
             "was Feral Combat row 7, col 2",
-            "tooltip changed in build 1.60.1.70753 (ranks 1)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1)"
           ]
         },
         {
@@ -819,8 +881,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "renamed from Predatory Instincts in build 1.60.1.70753",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2)"
+            "renamed from Predatory Instincts in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)"
           ]
         },
         {
@@ -848,8 +910,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "moved in build 1.60.1.70753: was row 6, col 3",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5)"
+            "moved in build 1.60.1.71139: was row 6, col 3",
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
           ],
           "prereq": {
             "id": "feral-combat/predatory-strikes",
@@ -873,7 +935,7 @@
           "status": "new",
           "evidence": "druid/34-druid-feral-combat-natural-reaction.png",
           "diff": [
-            "moved in build 1.60.1.70753: was row 6, col 1"
+            "moved in build 1.60.1.71139: was row 6, col 1"
           ]
         },
         {
@@ -892,9 +954,9 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "moved in build 1.60.1.70753: was row 4, col 2",
-            "tooltip changed in build 1.60.1.70753 (ranks 1)",
-            "prerequisite changed in build 1.60.1.70753: was savage fury"
+            "moved in build 1.60.1.71139: was row 4, col 2",
+            "tooltip changed in build 1.60.1.71139 (ranks 1)",
+            "prerequisite changed in build 1.60.1.71139: was savage fury"
           ],
           "prereq": {
             "id": "feral-combat/leader-of-the-pack",
@@ -917,9 +979,9 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "moved in build 1.60.1.70753: was row 4, col 1",
-            "tooltip changed in build 1.60.1.70753 (ranks 1)",
-            "prerequisite changed in build 1.60.1.70753: was shredding attacks"
+            "moved in build 1.60.1.71139: was row 4, col 1",
+            "tooltip changed in build 1.60.1.71139 (ranks 1)",
+            "prerequisite changed in build 1.60.1.71139: was shredding attacks"
           ],
           "prereq": {
             "id": "feral-combat/predatory-discipline",
@@ -975,7 +1037,7 @@
           "diff": [
             "tooltip changed",
             "was Restoration row 2, col 2",
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -1031,7 +1093,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -1055,7 +1117,7 @@
           "evidence": "druid/42-druid-restoration-reflection.png",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.70753: was row 3, col 2"
+            "moved in build 1.60.1.71139: was row 3, col 2"
           ]
         },
         {
@@ -1101,7 +1163,7 @@
             "max rank 5 → 3",
             "tooltip changed",
             "was Restoration row 3, col 4",
-            "moved in build 1.60.1.70753: was row 2, col 2"
+            "moved in build 1.60.1.71139: was row 2, col 2"
           ]
         },
         {
@@ -1149,8 +1211,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "renamed from Gift of the Earthmother in build 1.60.1.70753",
-            "tooltip changed in build 1.60.1.70753 (ranks 1)"
+            "renamed from Gift of the Earthmother in build 1.60.1.71139",
+            "tooltip changed in build 1.60.1.71139 (ranks 1)"
           ]
         },
         {
@@ -1197,7 +1259,7 @@
           "icon": "inv_relics_idolofrejuvenation",
           "maxRank": 1,
           "ranks": [
-            "Instantly heals a target with your active Rejuvenation or Regrowth effect for an amount equal to the full duration of the periodic effect of the consumed spell."
+            "Instantly heals a target with your active Rejuvenation or Regrowth effect for an amount equal to the full duration of the periodic effect."
           ],
           "status": "changed",
           "classic": [
@@ -1211,7 +1273,7 @@
           "diff": [
             "tooltip changed",
             "was Restoration row 7, col 2",
-            "tooltip changed in build 1.60.1.70753 (ranks 1)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1)"
           ]
         },
         {
@@ -1308,7 +1370,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.70753 (ranks 1)"
+            "tooltip changed in build 1.60.1.71139 (ranks 1)"
           ],
           "prereq": {
             "id": "restoration/living-spirit",

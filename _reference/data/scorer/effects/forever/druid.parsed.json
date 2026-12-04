@@ -1,13 +1,14 @@
 {
- "Improved Wrath": {
+ "Starlight Wrath": {
   "tree": "Balance",
   "max": 5,
-  "text": "Reduces the cast time of your Wrath spell by 0.1 sec and its Mana cost by 10%.",
+  "text": "Reduces the cast time of your Wrath and Starfire spells by 0.1 sec and the Mana cost of your Wrath spell by 10%.",
   "effects": [
    {
     "channel": "cast_time",
     "scope": [
-     "ability:Wrath"
+     "ability:Wrath",
+     "ability:Starfire"
     ],
     "values": [
      0.1,
@@ -45,10 +46,10 @@
    }
   ]
  },
- "Improved Moonfire": {
+ "Moon and Stars": {
   "tree": "Balance",
   "max": 2,
-  "text": "Increases the damage and critical strike chance of your Moonfire spell by 5%.",
+  "text": "Increases the damage and critical strike chance of your Moonfire spell by 5% and gives your Starfire spell a 50% chance not to lose casting time from taking damage.",
   "effects": [
    {
     "channel": "dmg",
@@ -177,24 +178,9 @@
  },
  "Improved Starfire": {
   "tree": "Balance",
-  "max": 5,
-  "text": "Reduces the cast time of Starfire by 0.1 sec and Starfire has a 3% chance to stun its target for 3 sec.",
-  "effects": [
-   {
-    "channel": "cast_time",
-    "scope": [
-     "ability:Starfire"
-    ],
-    "values": [
-     0.1,
-     0.2,
-     0.3,
-     0.4,
-     0.5
-    ],
-    "source": "parsed"
-   }
-  ]
+  "max": 2,
+  "text": "Your Starfire spell has a 8% chance to stun its target for 3 sec.",
+  "effects": []
  },
  "Overgrowth": {
   "tree": "Balance",
@@ -211,8 +197,20 @@
  "Eclipse": {
   "tree": "Balance",
   "max": 3,
-  "text": "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
+  "text": "Increases the critical strike chance of your Wrath spell by 7%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
   "effects": [
+   {
+    "channel": "crit",
+    "scope": [
+     "ability:Wrath"
+    ],
+    "values": [
+     0.07,
+     0.13,
+     0.2
+    ],
+    "source": "parsed"
+   },
    {
     "channel": "cast_time",
     "scope": [
@@ -227,32 +225,16 @@
    }
   ]
  },
- "Moonfury": {
+ "Dreamstate": {
   "tree": "Balance",
   "max": 5,
-  "text": "Increases the damage done by your Arcane and Nature spells by 2%.",
-  "effects": [
-   {
-    "channel": "dmg",
-    "scope": [
-     "school:arcane",
-     "school:nature"
-    ],
-    "values": [
-     0.02,
-     0.04,
-     0.06,
-     0.08,
-     0.1
-    ],
-    "source": "parsed"
-   }
-  ]
+  "text": "When you cast Innervate on a target other than yourself, you gain 20% of the effect as well.",
+  "effects": []
  },
  "Moonkin Form": {
   "tree": "Balance",
   "max": 1,
-  "text": "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%",
+  "text": "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their ",
   "effects": []
  },
  "Ferocity": {
@@ -747,7 +729,7 @@
  "Swiftmend": {
   "tree": "Restoration",
   "max": 1,
-  "text": "Instantly heals a target with your active Rejuvenation or Regrowth effect for an amount equal to the full duration of the periodic effect of the consumed spell.",
+  "text": "Instantly heals a target with your active Rejuvenation or Regrowth effect for an amount equal to the full duration of the periodic effect.",
   "effects": []
  },
  "Nature's Swiftness": {

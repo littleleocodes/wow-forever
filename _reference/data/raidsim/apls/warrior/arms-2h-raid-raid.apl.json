@@ -61,37 +61,74 @@
      "and": {
       "vals": [
        {
-        "cmp": {
-         "op": "OpLt",
-         "lhs": {
-          "auraNumStacks": {
-           "sourceUnit": {
-            "type": "CurrentTarget"
-           },
-           "auraId": {
-            "spellId": 11597,
-            "rank": 5
+        "and": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLt",
+            "lhs": {
+             "auraNumStacks": {
+              "sourceUnit": {
+               "type": "CurrentTarget"
+              },
+              "auraId": {
+               "spellId": 11597,
+               "rank": 5
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "1"
+             }
+            }
+           }
+          },
+          {
+           "not": {
+            "val": {
+             "auraIsActive": {
+              "sourceUnit": {
+               "type": "CurrentTarget"
+              },
+              "auraId": {
+               "spellId": 11198,
+               "rank": 5
+              }
+             }
+            }
            }
           }
-         },
-         "rhs": {
-          "const": {
-           "val": "1"
-          }
-         }
+         ]
         }
        },
        {
         "not": {
          "val": {
-          "auraIsActive": {
-           "sourceUnit": {
-            "type": "CurrentTarget"
-           },
-           "auraId": {
-            "spellId": 11198,
-            "rank": 5
-           }
+          "or": {
+           "vals": [
+            {
+             "auraIsActive": {
+              "sourceUnit": {
+               "type": "CurrentTarget"
+              },
+              "auraId": {
+               "spellId": 11198,
+               "tag": -1
+              }
+             }
+            },
+            {
+             "auraIsActive": {
+              "sourceUnit": {
+               "type": "CurrentTarget"
+              },
+              "auraId": {
+               "spellId": 11198
+              }
+             }
+            }
+           ]
           }
          }
         }
@@ -105,7 +142,8 @@
       "rank": 5
      }
     }
-   }
+   },
+   "notes": "sunder_guard_1204: skips while any Expose Armor copy is on the target (upstream 7780b14f1, EV-0256)"
   },
   {
    "action": {

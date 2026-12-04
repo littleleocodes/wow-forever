@@ -1,6 +1,6 @@
-# Mage — WoW: Forever talent trees (beta client 1.60.1.70753)
+# Mage — WoW: Forever talent trees (beta client 1.60.1.71139)
 
-> **Data status:** WoW: Forever beta client build 1.60.1.70753, captured 2026-11-03. World of Warcraft: Forever beta client, build 1.60.1.70753: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-11-03, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Every rank's tooltip is the client's (level-60 values, no gear); talents whose text changed between beta builds keep the older text in the JSON (`ranks_prev`). **Everything here can change before the November 4, 2026 launch** — re-verify against the live game or the [Wowhead Forever calculator](https://www.wowhead.com/forever/talent-calc) before locking a build.
+> **Data status:** WoW: Forever beta client build 1.60.1.71139, captured 2026-12-04. World of Warcraft: Forever beta client, build 1.60.1.71139: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-11-27, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71139 with its hotfix caches); talents the export lacks take Wowhead's tooltip. Every rank's tooltip is the client's (level-60 values, no gear); talents whose text changed between beta builds keep the older text in the JSON (`ranks_prev`). **Everything here can change before the November 4, 2026 launch** — re-verify against the live game or the [Wowhead Forever calculator](https://www.wowhead.com/forever/talent-calc) before locking a build.
 
 > Tier rule (same as Classic): tier *n* unlocks after 5 × (*n* − 1) points in that tree. 51 points total at level 60. Prerequisites are listed where the calculator shows an arrow.
 
@@ -186,7 +186,7 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 
 ### Arcane
 
-- **Arcane Resilience** (max rank 1 → 2, tooltip changed, was Arcane row 3, col 3, moved in build 1.60.1.70753: was row 2, col 4, max rank 2 -> 3 in build 1.60.1.70753, tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3))
+- **Arcane Resilience** (max rank 1 → 2, tooltip changed, was Arcane row 3, col 3, moved in build 1.60.1.71139: was row 2, col 4, max rank 2 -> 3 in build 1.60.1.71139, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3))
   - Classic: Increases your armor by an amount equal to 50% of your Intellect.
   - Forever: Increases your Armor by an amount equal to 25% of your Intellect.
 - **Arcane Subtlety** (tooltip changed, was Arcane row 1, col 1)
@@ -213,7 +213,7 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 
 ### Fire
 
-- **Accelerant** (tooltip changed, was Fire row 1, col 2, renamed from Improved Fireball in build 1.60.1.70753, tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5))
+- **Accelerant** (tooltip changed, was Fire row 1, col 2, renamed from Improved Fireball in build 1.60.1.71139, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5))
   - Classic: Reduces the casting time of your Fireball spell by 0 sec.
   - Forever: Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.1 sec.
 - **Impact** (max rank 5 → 3, tooltip changed, was Fire row 1, col 3)
@@ -222,7 +222,7 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Burning Soul** (max rank 2 → 3, tooltip changed, was Fire row 3, col 4)
   - Classic: Gives your Fire spells a 35% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 15%.
   - Forever: Gives your Fire spells a 23% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 10%.
-- **Pyroblast** (tooltip changed, tooltip changed in build 1.60.1.70753 (ranks 1))
+- **Pyroblast** (tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1))
   - Classic: Hurls an immense fiery boulder that causes 187 Fire damage and an additional 56 Fire damage over 12 sec.
   - Forever: Hurls an immense fiery boulder that causes 101 to 131 Fire damage and an additional 44 Fire damage over 12 sec.
 - **Improved Scorch** (tooltip changed)
@@ -231,7 +231,7 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Master of Elements** (tooltip changed)
   - Classic: Your Fire and Frost spell criticals will refund 10% of their base mana cost.
   - Forever: Your Fire and Frost critical strikes will refund 10% of their base mana cost.
-- **Blast Wave** (tooltip changed, tooltip changed in build 1.60.1.70753 (ranks 1))
+- **Blast Wave** (tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1))
   - Classic: A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 186 Fire damage, and dazing them for 6 sec.
   - Forever: A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 154 to 184 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.
 - **Combustion** (tooltip changed)
@@ -240,19 +240,19 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 
 ### Frost
 
-- **Frost Warding** (tooltip changed, tooltip changed in build 1.60.1.70753 (ranks 1, 2))
+- **Frost Warding** (tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1, 2))
   - Classic: Increases the armor and resistances given by your Frost Armor and Ice Armor spells by 15%. In addition, gives your Frost Ward a 10% chance to reflect Frost spells and effects while active.
   - Forever: Increases the Armor and resistances granted by your Frost Armor and Ice Armor spells by 15%, gives your Frost Ward a 10% chance to negate the warded damage spell, and increases the amount absorbed by your Ice Barrier and Frost Ward by 10%.
 - **Improved Frostbolt** (tooltip changed)
   - Classic: Reduces the casting time of your Frostbolt spell by 0 sec.
   - Forever: Reduces the casting time of your Frostbolt spell by 0.1 sec.
-- **Precision** (max rank 3 → 5, tooltip changed, renamed from Elemental Precision in build 1.60.1.70753, max rank 5 -> 3 in build 1.60.1.70753, tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3))
+- **Precision** (max rank 3 → 5, tooltip changed, renamed from Elemental Precision in build 1.60.1.71139, max rank 5 -> 3 in build 1.60.1.71139, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3))
   - Classic: Reduces the chance that the opponent can resist your Frost and Fire spells by 2%.
   - Forever: Improves your chance to hit with all spells by 2%.
-- **Permafrost** (tooltip changed, was Frost row 2, col 4, moved in build 1.60.1.70753: was row 2, col 2)
+- **Permafrost** (tooltip changed, was Frost row 2, col 4, moved in build 1.60.1.71139: was row 2, col 2)
   - Classic: Increases the duration of your Chill effects by 1 sec and reduces the target's speed by an additional 4%.
   - Forever: Increases the duration of your Chill effects by 11% and reduces the target's speed by an additional 3%.
-- **Improved Blizzard** (tooltip changed, moved in build 1.60.1.70753: was row 3, col 4)
+- **Improved Blizzard** (tooltip changed, moved in build 1.60.1.71139: was row 3, col 4)
   - Classic: Adds a chill effect to your Blizzard spell. This effect lowers the target's movement speed by 30%. Lasts 1.5 sec.
   - Forever: Adds a Chill effect to your Blizzard spell. This effect lowers the target's movement speed by 15% for 1.5 sec.
 - **Shatter** (max rank 5 → 3, tooltip changed, was Frost row 4, col 3)
@@ -264,10 +264,10 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Cold Snap** (tooltip changed, was Frost row 3, col 2)
   - Classic: When activated, this spell finishes the cooldown on all of your Frost spells.
   - Forever: Finishes the remaining cooldown on all your other Frost spells.
-- **Winter's Chill** (tooltip changed, tooltip changed in build 1.60.1.70753 (ranks 1, 2, 3, 4, 5))
+- **Winter's Chill** (tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5))
   - Classic: Gives your Frost damage spells a 20% chance to apply the Winter's Chill effect, which increases the chance a Frost spell will critically hit the target by 2% for 15 sec. Stacks up to 5 times.
   - Forever: Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 20% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.
-- **Ice Barrier** (tooltip changed, tooltip changed in build 1.60.1.70753 (ranks 1))
+- **Ice Barrier** (tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1))
   - Classic: Instantly shields you, absorbing 438 damage. Lasts 1 min. While the shield holds, spells will not be interrupted.
   - Forever: Shield yourself, absorbing 447 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.
 

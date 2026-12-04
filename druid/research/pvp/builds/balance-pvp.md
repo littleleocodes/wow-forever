@@ -7,7 +7,7 @@
 | **Build** | 32/11/8 (Balance / Feral Combat / Restoration) |
 | **Role** | DPS — PvP |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.70753 (2026-11-03 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -19,19 +19,19 @@ The Balance PvP build derived on 2026-09-30 (derive_pvp.py): the stats model's P
 
 | Talent | Pts | vs Classic | Effect at this rank |
 |---|---|---|---|
-| **Improved Wrath** | 5/5 | changed | Reduces the cast time of your Wrath spell by 0.5 sec and its Mana cost by 50%. |
-| **Improved Moonfire** | 2/2 | changed | Increases the damage and critical strike chance of your Moonfire spell by 10%. |
+| **Starlight Wrath** | 5/5 | changed | Reduces the cast time of your Wrath and Starfire spells by 0.5 sec and the Mana cost of your Wrath spell by 50%. |
+| **Moon and Stars** | 2/2 | changed | Increases the damage and critical strike chance of your Moonfire spell by 10% and gives your Starfire spell a 100% chance not to lose casting time from taking damage. |
 | **Moonglow** | 3/3 | changed | Reduces the Mana cost of your damaging spells by 25%. |
 | **Nature's Majesty** | 2/2 | **NEW** | Increases your critical strike chance with spells and melee attacks by 4%. |
-| **Nature's Reach** | 1/2 | changed | Increases the range of your offensive Balance spells by 10% and improves your chance to hit by 2%. |
-| **Improved Entangling Roots** | 2/3 | changed | Increases the damage done by your Entangling Roots spell by 50%, and its victims can take up to 50% more damage without interrupting the effect. |
+| **Nature's Reach** | 2/2 | changed | Increases the range of your offensive Balance spells by 20% and improves your chance to hit by 4%. |
+| **Improved Entangling Roots** | 3/3 | changed | Increases the damage done by your Entangling Roots spell by 75%, and its victims can take up to 75% more damage without interrupting the effect. |
 | **Nature's Splendor** | 1/1 | **NEW** | Increases the duration of your Moonfire and Rejuvenation spells by 3 sec, your Regrowth spell by 6 sec, and your Insect Swarm spell by 2 sec. |
-| **Improved Starfire** | 5/5 | changed | Reduces the cast time of Starfire by 0.5 sec and Starfire has a 15% chance to stun its target for 3 sec. |
+| **Improved Starfire** | 2/2 | changed | Your Starfire spell has a 15% chance to stun its target for 3 sec. |
 | **Vengeance** | 5/5 | changed | Increases the critical strike damage bonus of your Arcane and Nature spells by 100%. |
-| **Eclipse** | 3/3 | **NEW** | Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec. |
+| **Eclipse** | 3/3 | **NEW** | Increases the critical strike chance of your Wrath spell by 20%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec. |
 | **Nature's Grace** | 1/1 | changed | All non-periodic spell criticals grace you with a blessing of nature, increasing your spellcasting speed and reducing your global cooldown by 10% for 3 sec. |
-| **Moonfury** | 1/5 | changed | Increases the damage done by your Arcane and Nature spells by 2%. |
-| **Moonkin Form** | 1/1 | changed | Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.  The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects. |
+| **Overgrowth** | 2/2 | **NEW** | Increases the maximum number of targets you may have affected by Entangling Roots by 2. |
+| **Moonkin Form** | 1/1 | changed | Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.  The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects. |
 
 ### Feral Combat (11)
 
@@ -65,6 +65,7 @@ The Balance PvP build derived on 2026-09-30 (derive_pvp.py): the stats model's P
 - Where we disagree with the community: most Balance builds take Insect Swarm (91% take it), which the model values below this build's weakest point; this build takes Brutal Impact (10%), Feral Charge (9%), Feral Instinct (5%), Feral Swiftness (10%), which few Balance builds take (the model values them). Pick rates cover every level-60 build on the site, not PvP builds only.
 - PvP values are assumptions: no simulator plays PvP.
 - 2026-10-30 (repair_builds.py, client build 1.60.1.70707 trees): 32/11/8 -> 32/11/8; +1 Furor (tier gating for Brutal Impact); +1 Furor (tier gating for Brutal Impact); +1 Furor (tier gating for Brutal Impact); +1 Furor (tier gating for Brutal Impact); +1 Furor (tier gating for Brutal Impact); -1 Heart of the Wild (over 51); -1 Heart of the Wild (over 51); -1 Heart of the Wild (over 51); -1 Heart of the Wild (over 51); -1 Heart of the Wild (over 51) (refill: the balance-dps model, pvp).
+- 2026-12-04 (repair_builds.py, client build 1.60.1.71139 trees): 32/11/8 -> 32/11/8; Improved Wrath -> Starlight Wrath (renamed); Improved Moonfire -> Moon and Stars (renamed); Improved Starfire 5 -> 2 (rank cap); Moonfury 1 gone; +1 Improved Entangling Roots (tier gating for Moonkin Form); +1 Nature's Reach (tier gating for Moonkin Form); +1 Overgrowth (tier gating for Moonkin Form); +1 Overgrowth (back into Balance) (refill: the balance-dps model, pvp).
 
 ## Open questions (verify in the live game)
 

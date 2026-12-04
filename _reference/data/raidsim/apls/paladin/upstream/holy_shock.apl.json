@@ -509,7 +509,7 @@
    "name": "Use Seal of Righteousness",
    "value": {
     "const": {
-     "val": "true"
+     "val": "false"
     }
    }
   },
@@ -1039,22 +1039,42 @@
        }
       },
       {
+       "not": {
+        "val": {
+         "variableRef": {
+          "name": "Use Seal of Command"
+         }
+        }
+       }
+      },
+      {
+       "auraIsActive": {
+        "auraId": {
+         "spellId": 13494
+        }
+       }
+      },
+      {
        "and": {
         "vals": [
          {
-          "not": {
-           "val": {
-            "variableRef": {
-             "name": "Use Seal of Righteousness"
-            }
-           }
+          "activeItemSwapSet": {
+           "swapSet": "Swap1"
           }
          },
          {
-          "not": {
-           "val": {
-            "variableRef": {
-             "name": "Use Seal of Command"
+          "cmp": {
+           "op": "OpLe",
+           "lhs": {
+            "spellTimeToReady": {
+             "spellId": {
+              "itemId": 9449
+             }
+            }
+           },
+           "rhs": {
+            "const": {
+             "val": "10s"
             }
            }
           }
@@ -1088,7 +1108,7 @@
        "not": {
         "val": {
          "variableRef": {
-          "name": "Use Seal of Righteousness"
+          "name": "Is using Seal of Righteousness"
          }
         }
        }
