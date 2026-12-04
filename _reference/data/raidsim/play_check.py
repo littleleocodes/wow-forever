@@ -154,7 +154,7 @@ SIM_ROTATIONS = {
     "mage": {"frost-raid": [U + "mage/upstream/frost.apl.json"], "arcane-dps": [U + "mage/upstream/arcane.apl.json", U + "mage/upstream/arcaneFireFill.apl.json"],
              "fire-raid": [U + "mage/upstream/deepFire.apl.json"], "frostfire-raid": [U + "mage/upstream/ffb.apl.json"],
              "arcane-frost-raid": [U + "mage/upstream/frost.apl.json", U + "mage/upstream/arcane.apl.json"]},
-    "druid": {"balance-dps": ["ui/specs/druid/balance/apls/default.apl.json"], "feral-cat-dps": [U + "druid/upstream/adaptive.apl.json"],
+    "druid": {"balance-dps": ["_reference/data/raidsim/presets/wowsims-03b1a2c/ui/specs/druid/balance/apls/default.apl.json"], "feral-cat-dps": [U + "druid/upstream/adaptive.apl.json"],
               "feral-bear-tank": [U + "druid/upstream/feralbear-adaptive.apl.json"]},
     "hunter": {e: [U + f"hunter/upstream/{n}.apl.json" for n in ("default", "turret", "turret_hawk", "melee")]
                for e in ("mm-raid", "mm-lonewolf-raid", "bm-raid", "melee-dps", "survival-pet-raid")},
@@ -195,7 +195,7 @@ def simulator_rotations(cls, ename, repo, ours):
             skipped.append(f"{p.name} missing")
             continue
         rot = json.loads(p.read_text(encoding="utf-8"))
-        if ap.startswith("ui/"):
+        if ap.startswith("ui/") or "/presets/wowsims-" in ap:   # an upstream file, shipped or vendored from a pin: trainer ranks swapped
             if fwd is None:
                 fwd = {b: (v["trainer"], v["trainer_rank"]) for b, v in TR.load_map().items()}
             rot = json.loads(TR.swap_text(json.dumps(rot), fwd))
