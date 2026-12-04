@@ -132,7 +132,8 @@ def page_config(cls, ename, entry, repo, iterations, mob_type, bag=None):
 def gated_elsewhere(cls, ename, repo):
     """[(entry, preset, spec)]: the simulator's presets the weapon-layout gate leaves out of another entry of the class (2026-12-03, re-pin
     prep; search-improvements 3w: Combat Venom, skipped in the daggers entry, read +2.4% over Combat's pick in the swords entry's set and
-    nothing had raced it there). page_entry races each in this entry when its spec is one this entry races and its set here passes the gate."""
+    nothing had raced it there). page_entry races each in this entry when its spec is this entry's own tree (SM.RAID_ENTRY_TREES; a hybrid:
+    either tree) and its set here passes the gate."""
     import layout_gate as LG
     out = []
     for e2, ent2 in R.SPECS[cls].items():
@@ -182,10 +183,14 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
     if not tank:
         # (3w) the presets the gate leaves out of a sibling entry, raced here when this entry races their spec and admits their set
         import layout_gate as LG
-        std_here, have, specs_here = None, {b["label"] for b in builds}, {b["spec"] for b in builds}
+        # each spec plays its own rotation (user rule 2026-10-08): only a preset whose spec is this entry's tree (a hybrid: either of its
+        # two trees) is raced here; an entry also races other specs' builds for comparison, which does not make it their rotation
+        own = SM.RAID_ENTRY_TREES.get((cls, ename)) or set()
+        std_here, have = None, {b["label"] for b in builds}
         for e2, pr, spec in gated_elsewhere(cls, ename, repo):
             f = entry_set_file(cls, ename, spec)
-            if pr["label"] in have or spec not in specs_here or not f.exists():
+            trees_ = set(spec[len("Hybrid "):].split("/")) if spec.startswith("Hybrid ") else {spec}
+            if pr["label"] in have or not (trees_ & own) or not f.exists():
                 continue
             std_here = std_here if std_here is not None else LG.standard_items(entry, repo)
             if LG.gate(cls, ename, std_here, json.load(open(f, encoding="utf-8"))["items"]):
