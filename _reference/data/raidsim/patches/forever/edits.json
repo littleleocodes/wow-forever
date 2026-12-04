@@ -64,5 +64,11 @@
   "replace": "\tif spell == nil {\n\t\treturn nil\n\t}\n\treturn &APLValueSpellCanCast{",
   "with": "\tif spell == nil {\n\t\treturn rot.foreverAbsent(\"false\") // wow-forever patch: absent reads as false (patches/forever/sim/core/forever_absent.go)\n\t}\n\treturn &APLValueSpellCanCast{",
   "why": "a condition on an aura/dot/spell the build lacks reads false (upstream drops it and the action casts always)"
+ },
+ {
+  "file": "sim/core/spell_result.go",
+  "replace": "\t\t}\n\t}\n\n\treturn bonusDamage\n}",
+  "with": "\t\t}\n\t\tbonusDamage *= foreverLowLevel(spell) // wow-forever patch: ranks taught below 20 (patches/forever/sim/core/forever_low_level.go)\n\t}\n\n\treturn bonusDamage\n}",
+  "why": "Classic's below-20 coefficient rule for low ranks of spells with a rank at 20+ (D12 guard, 2026-11-20; added 2026-12-03 for the re-pin)"
  }
 ]

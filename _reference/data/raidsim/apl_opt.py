@@ -226,6 +226,14 @@ def rank_level(cls, sid):
     return rank_levels(cls).get(int(sid), 60)
 
 
+def low_level_modelled():
+    """Whether the simulator models Classic's below-20 rule (2026-12-03, re-pin prep): our patch
+    patches/forever/sim/core/forever_low_level.go is in the patch set and WOW_FOREVER_LOW_LEVEL_PENALTY is not 0. While it holds, a low
+    rank is priced by the simulator itself, so the search may offer it and the play check does not fail it."""
+    import os
+    return (HERE / "patches" / "forever" / "sim" / "core" / "forever_low_level.go").exists() and os.environ.get("WOW_FOREVER_LOW_LEVEL_PENALTY") != "0"
+
+
 def low_ranks(cls, apl):
     """[(part, index, id, level)]: casts of a rank the trainer teaches below level 20 of a spell that has a rank taught at 20 or above
     (a deliberate low rank; single-rank abilities such as Judgement or Bloodrage are not one). The simulator does not model Classic's
@@ -337,7 +345,7 @@ def neighbors(apl, pool, N):
         # its full spell power coefficient, where Classic's rule cuts it by 3.75% a level below 20 (Smite rank 2, level 6: x0.475), so
         # a low rank won as a mana tool on a model gap; the rule goes in as a simulator patch at the next re-pin, and the low ranks with it
         lower = sorted({r for r in (rk - 1, rk - 2, max(1, rk // 2)) if any(r == x for x, _ in ranks) and r < rk
-                        and rank_level(CLASS[0], next(i2 for x, i2 in ranks if x == r)) >= 20}, reverse=True)
+                        and (low_level_modelled() or rank_level(CLASS[0], next(i2 for x, i2 in ranks if x == r)) >= 20)}, reverse=True)
         for r in lower:
             rid = next(i2 for x, i2 in ranks if x == r)
             low = copy.deepcopy(it)

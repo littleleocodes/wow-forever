@@ -550,10 +550,10 @@ def check_entry(cls, ename, entry, repo, fights, switches=True):
         res["rotation_fail"].append(f"the internal-cast check could not run ({e})")
     # a: a rank the trainer teaches below level 20 of a spell with a rank taught at 20 or above (2026-11-20, the audit session): the
     # simulator gives it its full spell power coefficient, Classic's rule a cut of 3.75% a level below 20 (Smite rank 2 at level 6 had won
-    # as a mana tool on the gap); allowed again when the rule is patched in at the next re-pin
+    # as a mana tool on the gap); allowed again since the rule is patched in (apl_opt.low_level_modelled, 2026-12-03)
     sr = A.spell_ranks(cls)
     res["rotation_fail"] += [f"{part}[{i}] casts {sr[sid][0]} rank {sr[sid][1]} (taught at level {lv}): below-20 rank, penalty not modelled"
-                             for part, i, sid, lv in A.low_ranks(cls, apl)]
+                             for part, i, sid, lv in (A.low_ranks(cls, apl) if not A.low_level_modelled() else [])]
     # a: a class book's rank (2026-11-22, the audit session): trainer ranks only (trainer-ranks.json). The warrior tank tune of 2026-11-21
     # had inserted Heroic Strike 25286 and Revenge 25288 from the simulator's own rotations; the only book check, rule e, looked for book
     # ranks the simulator does not register, and it registers these
