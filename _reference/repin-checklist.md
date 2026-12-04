@@ -77,6 +77,20 @@ Zarla's Snack Pouch 276744 and Dragon's Call 10847 (8 files each) are now simula
 - [ ] Category 722: ASSUMPTION, quantity 1 (one ring of the two per set). The category is not in wago's ItemLimitCategory table at 71139;
       upstream's db.json sets it. gear_opt.unique_keys already reads one item per category; 0 of our files hold two. Read the two rings'
       Wowhead Forever tooltips for the unique-equipped line before any in-game question to the user. Write it into the eligibility notes.
+      READ 2026-12-03 (Wowhead Forever, tooltip endpoint and item pages): neither ring's Forever tooltip carries a "Unique" or
+      "Unique-Equipped" line. Don Julio's Band: Binds when picked up, Finger, +10 Stamina, Requires Level 55, Requires Stormpike Guard -
+      Exalted and Frostwolf Clan - Exalted, 1% hit, 1% crit, +14 attack power. Don Rodrigo's Band: Binds when picked up, Finger, +6 Stamina,
+      Requires Level 60, the same two reputations, 1% crit, spells pierce 5 resistance; no class line. The page's "unique" mentions are
+      comments imported from Classic (2006). So the tooltip neither confirms nor refutes the category: the quantity-1 assumption stays
+      (upstream's db.json is its only source), and the in-game check is "can one character wear both rings at once?".
+- [ ] Onyxia's three (Master's Robe 10254, Exalted Shield 14982, Holy War Sword 15221), READ 2026-12-03 on Wowhead Forever's item pages
+      (dropped-by lists): 35, 18 and 51 creatures, none of them a Forever-only creature (no id from 200000 up). The rows spread over
+      Molten Core, Blackwing Lair, Zul'Gurub, both Ahn'Qiraj, Naxxramas, Upper Blackrock Spire, Stratholme, Scholomance, Kazzak, Azuregos and
+      the Dragons: Classic's world-drop table. Onyxia's row (1,321, 866 and 1,105 of 37,824 kills; classification 3) carries no location;
+      the kill counts include Classic's (search-improvements 4d). The robe and the sword are also in Eternium Lockbox. No Forever-only
+      source fact exists for any of them. All three are random-suffix items (db.json randomSuffixOptions 24, 34, 35; the tooltips read
+      "<Random enchantment>"), which gear_opt.class_picker's fits refuses, so no maker can place them: keeping or dropping them changes no
+      set. Ruling for the Delegator and the user.
 - [ ] Second Wind and Mark of Tyranny: an area-gated item may do nothing in a raid; read the gate before a make keeps them.
 - [ ] Infernal Lasso 219345: still absent at the head (upstream's ItemDenyList, tools/database/overrides.go:285): stays out; nothing to do.
 - [ ] The faction check: at the head, QuestieDB's links make gear_lists.faction_of read the Highborne Research Tablet as Alliance-only
