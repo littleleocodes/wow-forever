@@ -192,6 +192,11 @@ def main():
         d = {k: v for k, v in d.items() if k in a.only}
     p = record_path(a.date)
     out = load_out(p)
+    if a.only and not p.exists():   # 2026-12-04: a new date's record started empty and the pages lost every other tree's results
+        prev = sorted((f for f in HERE.glob("results-*.json") if f != p),
+                      key=lambda f: json.loads(f.read_text(encoding="utf-8")).get("date") or "")
+        if prev:
+            out = dict(json.loads(prev[-1].read_text(encoding="utf-8")), date=out["date"])
     key = "improved" if a.step == "improve" else "battleground"
     keep = {k: v for k, v in (out.get(key) or {}).items() if a.only and k not in a.only}
     with CF.ProcessPoolExecutor(max_workers=a.workers) as pool:

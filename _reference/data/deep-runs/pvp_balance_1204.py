@@ -2,7 +2,7 @@
 re-run (about an hour), so the Balance PvP page can leave 'Being checked'"; Balance only, the other classes' duel numbers wait for the
 re-make). Client 1.60.1.71139's Balance rework left the round-2 Balance seeds illegal (Improved Wrath and Improved Moonfire renamed,
 Improved Starfire 5 -> 2 ranks, Moonfury gone), so:
-1. the round-2 record duellab/search/druid-balance.json is kept as druid-balance.r2.json;
+1. the round-2 record duellab/search/druid-balance.json is kept as duellab/search-r2-druid-balance.json (outside search/, which the renderers read whole);
 2. every Balance start pvp_search_all.starts_for gives is checked against the current trees; an illegal one is repaired with
    repair_builds.repair (renames, rank caps, refill by the stats model, as the builds of 2026-12-04 were) into
    deep-runs/m1125/pvp-balance-1204/<name>.json, a legal one used as it is;
@@ -87,7 +87,7 @@ def main():
     if a.dry_run or not use:
         return
     out = DATA / "duellab" / "search" / "druid-balance.json"
-    old = out.with_name("druid-balance.r2.json")
+    old = DATA / "duellab" / "search-r2-druid-balance.json"   # outside search/: the renderers read every file there
     if out.exists() and not old.exists():
         shutil.copyfile(out, old)
     t0 = time.time()

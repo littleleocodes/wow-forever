@@ -2,33 +2,31 @@
 
 [Druid](../README.md) > [PvP (duels)](README.md) > Balance
 
-> **Being checked:** the duel lab's Balance builds were made before Balance's rework (client 1.60.1.71139: Improved Starfire has 2 ranks, the builds hold 5), so their talent links would open other talents. They come back when the duel lab has run Balance again.
+**Duel build** 🔬 (31/8/12) — [open the talent tree](https://talentsforever.com/druid/60/5432200115211301-0521-5050101-12). It wins 31% of its duels against the field, number 3 of the 3 druid specs.
 
-**Duel build** 🔬 (22/11/8) — talent link withheld while this page is being checked. It wins 23% of its duels against the field, number 3 of the 3 druid specs.
-
-**Battleground version** (21/11/9) — talent link withheld while this page is being checked: the duel build with **Feral Instinct 3**, **Natural Shapeshifter 3** put back, talents for escapes, defense and control that duels undervalue. It wins 0.8 points fewer of its duels. Judged by duels only: no battleground is simulated yet.
+**Battleground version** (33/7/11) — [open the talent tree](https://talentsforever.com/druid/60/5432203115201301-052-5050001-12): the duel build with **Improved Entangling Roots 3** put back, talents for escapes, defense and control that duels undervalue. It wins 0.1 points fewer of its duels. Judged by duels only: no battleground is simulated yet.
 
 ## How it plays
 
 In the lab's duels (averages a duel, against the whole field):
 
-- **Presses:** Moonfire 2.6, Starfire 1.8, Insect Swarm 1.2, Wrath 1.2, Entangling Roots 1.1, Barkskin 0.5, Regrowth 0.4, Faerie Fire 0.2, Moonkin Form 0.1, Innervate 0.1.
-- **Damage:** Starfire 43%, Moonfire 31%, Insect Swarm 9%, Thorns 8%, Wrath 6%.
-- **Control on the foe:** Entangling Roots 8.8 s, Starfire Stun 0.7 s.
+- **Presses:** Moonfire 2.9, Starfire 2.4, Wrath 1.4, Entangling Roots 1.3, Insect Swarm 1.3, Barkskin 0.6, Regrowth 0.5, Faerie Fire 0.2, Moonkin Form 0.1, Innervate 0.1.
+- **Damage:** Starfire 42%, Moonfire 30%, Insect Swarm 10%, Thorns 7%, Wrath 7%.
+- **Control on the foe:** Entangling Roots 9.5 s, Starfire Stun 0.9 s.
 
 ## Matchups
 
 | Against | Their build | Wins | Health margin |
 |---|---|---|---|
-| Warrior | [31/20/0](https://talentsforever.com/warrior/60/03303213032215111-5500013501--12) | 69% | +14 |
-| Rogue | [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | 10% | -62 |
-| Priest | [14/3/34](https://talentsforever.com/priest/60/00531010103-3-45002221211312251-12) | 0% | -68 |
-| Hunter | [5/46/0](https://talentsforever.com/hunter/60/5-3453552011523151--12) | 0% | -56 |
-| Warlock | [5/36/10](https://talentsforever.com/warlock/60/14-0055203201221301351-0055-12) | 0% | -82 |
-| Paladin | [0/20/31](https://talentsforever.com/paladin/60/-50322130013-05233011201301351-12) | 24% | -39 |
-| Shaman | [8/39/4](https://talentsforever.com/shaman/60/053-055030313051212251-04-12) | 3% | -47 |
-| Druid | [11/24/16](https://talentsforever.com/druid/60/05102201-0523200212011212-05033031001-12) | 36% | -24 |
-| Mage | [3/5/43](https://talentsforever.com/mage/60/003-5-053532330121331251-12) | 62% | +12 |
+| Warrior | [31/20/0](https://talentsforever.com/warrior/60/03303213032215111-5500013501--12) | 67% (1% draws) | +13 |
+| Rogue | [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | 13% | -43 |
+| Priest | [14/3/34](https://talentsforever.com/priest/60/00531010103-3-45002221211312251-12) | 0% | -61 |
+| Hunter | [5/46/0](https://talentsforever.com/hunter/60/5-3453552011523151--12) | 5% | -40 |
+| Warlock | [5/36/10](https://talentsforever.com/warlock/60/14-0055203201221301351-0055-12) | 2% | -75 |
+| Paladin | [0/20/31](https://talentsforever.com/paladin/60/-50322130013-05233011201301351-12) | 46% | -11 |
+| Shaman | [8/39/4](https://talentsforever.com/shaman/60/053-055030313051212251-04-12) | 5% | -42 |
+| Druid | [11/24/16](https://talentsforever.com/druid/60/05102201-0523200212011212-05033031001-12) | 60% | -3 |
+| Mage | [3/5/43](https://talentsforever.com/mage/60/003-5-053532330121331251-12) | 78% | +28 |
 
 **Their build:** the class's most-tagged PvP build on talentsforever.com (the field). **Health margin:** your share of health left at the end minus theirs, in points, averaged over the duels (above 0: you end healthier).
 
@@ -36,12 +34,12 @@ In the lab's duels (averages a duel, against the whole field):
 
 What taking each would change in the duels (points of win rate, its points taken from the build's cheapest talents), and who rates it:
 
-- **Nature's Reach** 1 -> 2: +0.1 (3 of 3 TBC/WotLK builds); [that build](https://talentsforever.com/druid/60/0030220113201301-052120001-50201-12)
-- **Feral Instinct** 1 -> 3: +0.0 (class audit: medium, stealth); [that build](https://talentsforever.com/druid/60/0030211113201301-052300001-50201-12)
-- **Reflection** 0 -> 3: -0.5 (2 of 3 TBC/WotLK builds); [that build](https://talentsforever.com/druid/60/0030211113200301-052120001-5013-12)
-- **Gift of Nature** 0 -> 4: -0.8 (2 of 3 TBC/WotLK builds); [that build](https://talentsforever.com/druid/60/0030211113200301-051-5040104-12)
-- **Natural Shapeshifter** 1 -> 3: -0.8 (3 of 3 TBC/WotLK builds; class audit: escape); [that build](https://talentsforever.com/druid/60/0030211113200301-052120001-50103-12)
-- **Subtlety** 0 -> 3: -1.3 (3 of 3 TBC/WotLK builds); [that build](https://talentsforever.com/druid/60/0030211113200301-052-504013-12)
+- **Gift of Nature** 1 -> 4: +0.5 (2 of 3 TBC/WotLK builds); [that build](https://talentsforever.com/druid/60/5432200115211301-051-5050004-12)
+- **Natural Shapeshifter** 1 -> 3: +0.2 (3 of 3 TBC/WotLK builds; class audit: escape); [that build](https://talentsforever.com/druid/60/5432200115211301-052-50503-12)
+- **Reflection** 0 -> 3: +0.1 (2 of 3 TBC/WotLK builds); [that build](https://talentsforever.com/druid/60/5432200115211301-052-5053-12)
+- **Nature's Reach** 0 -> 2: +0.1 (3 of 3 TBC/WotLK builds); [that build](https://talentsforever.com/druid/60/5432220115201301-052-5050101-12)
+- **Overgrowth** 1 -> 2: +0.0 (class audit: low, kite); [that build](https://talentsforever.com/druid/60/5432200115221301-052-5050101-12)
+- **Brutal Impact** 0 -> 2: -0.1 (class audit: stun); [that build](https://talentsforever.com/druid/60/5432200115211301-05202-5050001-12)
 
 ## Limits
 
@@ -52,5 +50,5 @@ More: [the research page](../research/pvp/README.md) (every tree's search, the b
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-04 from the duel lab's records (the newest: 2026-11-18). Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-04 from the duel lab's records (the newest: 2026-12-04). Do not hand-edit.*
 

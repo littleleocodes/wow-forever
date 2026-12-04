@@ -74,6 +74,32 @@ def split_of(cls, al):
     return "/".join(str(sum(al.get(t["name"], 0) for t in tr["talents"])) for tr in T)
 
 
+def legal(cls, al):
+    """True when the current talent data allows the allocation (2026-12-04: rows measured before client 71139's Balance rework hold
+    Improved Moonfire, Improved Wrath and 5 ranks of Improved Starfire; their links opened illegal builds)."""
+    import validate_builds as VB
+    trees = _TREES.setdefault("all", VB.load_forever())[cls]
+    if any(n not in {t for tr in trees.values() for t in tr["talents"]} for n, r in al.items() if r):
+        return False
+    b = {"id": "x", "allocation": {t: [[n, al[n]] for n in trees[t]["talents"] if al.get(n)] for t in trees}}
+    return not VB.validate_build(trees, b, "x")
+
+
+def known(cls, name):
+    """The talent still exists in the current talent data (a row about a talent the rework removed or renamed is left out)."""
+    import validate_builds as VB
+    trees = _TREES.setdefault("all", VB.load_forever())[cls]
+    return any(name in tr["talents"] for tr in trees.values())
+
+
+def row_link(cls, al, text="build"):
+    """A row's talent link, or a note when the talent data changed since the row was measured."""
+    return f"[{text}]({RS.tf_link(cls, al)})" if legal(cls, al) else "link withheld: the talents changed since this was measured"
+
+
+_TREES = {}
+
+
 def pct(x, d=1):
     return f"{x * 100:.{d}f}%"
 
@@ -215,12 +241,12 @@ def section(cls, recs, bs, extra):
         if im:
             d.append(f"The blind-spot check improved it: {', '.join(im['added'])} put back wins {pct(im['win3'])} and {pct(im['win4'])} on two "
                      f"independent sets of duels ({pts(im['dwin3'])} and {pts(im['dwin4'])} points).")
-        rr = rows_of(e, repay.get(k))
+        rr = [x for x in rows_of(e, repay.get(k)) if known(cls, x["talent"])]
         if rr:
             d += ["", "What real PvP rates highly that the winner lacks, and the cost of keeping it (points of win rate; its points "
                   "taken from the winner's cheapest):", ""]
             d += [f"- **{x['talent']}** {x['held']} -> {x['rank']} ({evidence(x)}): {pts(x['dwin'])}; "
-                  f"[build]({RS.tf_link(cls, x['allocation'])})" for x in rr[:10]]
+                  f"{row_link(cls, x['allocation'])}" for x in rr[:10]]
         never = [f"{a['talent']} ({NEVER_NOTE[a['talent']]})" if a["talent"] in NEVER_NOTE else a["talent"]
                  for a in e.get("abilities", []) if a["casts"] < 0.01 and a["talent"] not in APPLIED]
         if never:

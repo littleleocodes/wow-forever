@@ -31,9 +31,7 @@ PET = {"hunter": {"Claw", "Bite", "Growl"}}   # the pet's own abilities in a hun
 EVENTS = {"Shield block"}
 # (2026-12-04, the narrow re-pin; the Delegator's design answer: "a page that opens the wrong talents is worse than a banner") a spec
 # whose duel builds the talent data no longer allows: the page carries a banner and no talent links until the duel lab runs it again
-HOLD = {("druid", "Balance"): "the duel lab's Balance builds were made before Balance's rework (client 1.60.1.71139: Improved Starfire "
-                              "has 2 ranks, the builds hold 5), so their talent links would open other talents. They come back when the "
-                              "duel lab has run Balance again."}
+HOLD = {}   # Balance released 2026-12-04: the duel lab ran it again on client 71139 (round "r3-balance-1204")
 HELD_LINK = "talent link withheld while this page is being checked"   # counters, not presses (fightlab/paladin.py on_block counts blocks there)
 _cache = {}
 
@@ -186,13 +184,13 @@ def leaves_out(cls, x):
     e = x["blind"]
     if not e:
         return []
-    rr = RP.rows_of(e, ((records()[2].get("repay") or {}).get(f"{cls}:{x['tree']}")))[:6]
+    rr = [t for t in RP.rows_of(e, ((records()[2].get("repay") or {}).get(f"{cls}:{x['tree']}"))) if RP.known(cls, t["talent"])][:6]
     if not rr:
         return []
     o = ["## Talents real PvP rates that it leaves out", "",
          "What taking each would change in the duels (points of win rate, its points taken from the build's cheapest talents), and who "
          "rates it:", ""]
-    o += [f"- **{t['talent']}** {t['held']} -> {t['rank']}: {RP.pts(t['dwin'])} ({RP.evidence(t)}); [that build]({RS.tf_link(cls, t['allocation'])})"
+    o += [f"- **{t['talent']}** {t['held']} -> {t['rank']}: {RP.pts(t['dwin'])} ({RP.evidence(t)}); {RP.row_link(cls, t['allocation'], 'that build')}"
           for t in rr]
     return o + [""]
 

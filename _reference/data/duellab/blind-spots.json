@@ -3,218 +3,189 @@
   "druid:Balance": {
    "class": "druid",
    "tree": "Balance",
-   "date": "2026-11-18",
-   "record_J": 0.1302,
-   "record_win": 0.2278,
+   "date": "2026-12-04",
+   "record_J": 0.2397,
+   "record_win": 0.3051,
    "winner": {
-    "Improved Wrath": 5,
-    "Improved Moonfire": 2,
+    "Starlight Wrath": 5,
+    "Moon and Stars": 2,
     "Moonglow": 3,
     "Nature's Majesty": 2,
-    "Nature's Reach": 1,
-    "Improved Entangling Roots": 1,
     "Nature's Splendor": 1,
-    "Improved Starfire": 5,
-    "Vengeance": 3,
+    "Improved Starfire": 2,
+    "Vengeance": 5,
     "Eclipse": 3,
     "Nature's Grace": 1,
-    "Moonfury": 3,
     "Moonkin Form": 1,
+    "Insect Swarm": 1,
     "Furor": 5,
-    "Brutal Impact": 2,
     "Feral Instinct": 1,
     "Feral Swiftness": 2,
-    "Feral Charge": 1,
     "Nature's Focus": 5,
     "Natural Shapeshifter": 1,
-    "Insect Swarm": 1,
-    "Naturalist": 2
+    "Naturalist": 5,
+    "Overgrowth": 1,
+    "Gift of Nature": 1,
+    "Genesis": 4
    },
-   "J": 0.1302,
-   "win": 0.2278,
-   "margin": -0.3903,
+   "J": 0.2397,
+   "win": 0.3051,
+   "margin": -0.2616,
    "by": {
     "warrior": [
-     0.6917,
-     0.0042,
-     0.1403
+     0.6708,
+     0.0083,
+     0.1254
     ],
     "rogue": [
-     0.1,
+     0.1292,
      0.0,
-     -0.6222
+     -0.4306
     ],
     "priest": [
      0.0,
      0.0,
-     -0.6785
+     -0.6103
     ],
     "hunter": [
-     0.0,
-     0.0,
-     -0.5605
+     0.0458,
+     0.0042,
+     -0.4
     ],
     "warlock": [
-     0.0042,
+     0.0167,
      0.0,
-     -0.8211
+     -0.7544
     ],
     "paladin": [
-     0.2375,
+     0.4583,
      0.0,
-     -0.3857
+     -0.114
     ],
     "shaman": [
-     0.0292,
-     0.0042,
-     -0.4698
+     0.0458,
+     0.0,
+     -0.4151
     ],
     "druid": [
-     0.3625,
+     0.6,
      0.0,
-     -0.2352
+     -0.0338
     ],
     "mage": [
-     0.625,
+     0.7792,
      0.0042,
-     0.1201
+     0.2787
     ]
    },
    "casts": {
-    "Moonfire": 2.64,
-    "Starfire": 1.75,
-    "Insect Swarm": 1.23,
-    "Wrath": 1.16,
-    "Entangling Roots": 1.1,
-    "Barkskin": 0.54,
-    "Regrowth": 0.36,
-    "Faerie Fire": 0.24,
-    "Moonkin Form": 0.12,
-    "Innervate": 0.1
+    "Moonfire": 2.91,
+    "Starfire": 2.43,
+    "Wrath": 1.43,
+    "Entangling Roots": 1.3,
+    "Insect Swarm": 1.27,
+    "Barkskin": 0.57,
+    "Regrowth": 0.47,
+    "Faerie Fire": 0.25,
+    "Moonkin Form": 0.14,
+    "Innervate": 0.14
    },
    "dmg_share": {
-    "Starfire": 0.4286,
-    "Moonfire": 0.3106,
-    "Insect Swarm": 0.0919,
-    "Thorns": 0.0794,
-    "Wrath": 0.0591,
-    "Entangling Roots": 0.0304
+    "Starfire": 0.4208,
+    "Moonfire": 0.3011,
+    "Insect Swarm": 0.0991,
+    "Thorns": 0.0724,
+    "Wrath": 0.0724,
+    "Entangling Roots": 0.0342
    },
    "foe_cc": {
-    "Entangling Roots": 8.82,
-    "Starfire Stun": 0.69
+    "Entangling Roots": 9.46,
+    "Starfire Stun": 0.89
    },
+   "gear": null,
    "abilities": [
     {
-     "talent": "Feral Charge",
-     "casts": 0.0,
-     "by": {
-      "warrior": 0.0,
-      "rogue": 0.0,
-      "priest": 0.0,
-      "hunter": 0.0,
-      "warlock": 0.0,
-      "paladin": 0.0,
-      "shaman": 0.0,
-      "druid": 0.0,
-      "mage": 0.0
-     }
-    },
-    {
      "talent": "Insect Swarm",
-     "casts": 1.23,
+     "casts": 1.27,
      "by": {
-      "warrior": 0.87,
-      "rogue": 0.26,
-      "priest": 1.04,
-      "hunter": 1.04,
-      "warlock": 2.05,
-      "paladin": 1.96,
-      "shaman": 1.05,
-      "druid": 1.76,
-      "mage": 1.02
+      "warrior": 0.99,
+      "rogue": 0.43,
+      "priest": 1.13,
+      "hunter": 1.05,
+      "warlock": 2.2,
+      "paladin": 1.77,
+      "shaman": 1.13,
+      "druid": 1.7,
+      "mage": 1.04
      }
     },
     {
      "talent": "Moonkin Form",
-     "casts": 0.12,
+     "casts": 0.14,
      "by": {
       "warrior": 0.09,
-      "rogue": 0.06,
-      "priest": 0.02,
+      "rogue": 0.14,
+      "priest": 0.01,
       "hunter": 0.08,
-      "warlock": 0.03,
-      "paladin": 0.33,
-      "shaman": 0.06,
-      "druid": 0.44,
+      "warlock": 0.04,
+      "paladin": 0.46,
+      "shaman": 0.07,
+      "druid": 0.37,
       "mage": 0.01
      }
     }
    ],
    "inert": [
-    "Improved Entangling Roots",
     "Furor",
-    "Brutal Impact",
-    "Feral Instinct"
+    "Feral Instinct",
+    "Overgrowth"
    ],
    "costs": {
-    "Improved Wrath": [
-     0.005,
-     -0.0009
+    "Starlight Wrath": [
+     0.0095,
+     0.069
     ],
-    "Improved Moonfire": [
-     0.0165,
-     0.0183
+    "Moon and Stars": [
+     0.0264,
+     0.0618
     ],
     "Moonglow": [
-     0.0137,
-     0.0349
+     0.0096,
+     0.0708
     ],
     "Nature's Majesty": [
-     0.0078,
-     0.0181
-    ],
-    "Nature's Reach": [
-     0.0095,
-     0.0095
-    ],
-    "Improved Entangling Roots": [
-     0.0,
-     0.0
+     0.0135,
+     0.0399
     ],
     "Nature's Splendor": [
-     0.0823,
-     0.0823
+     0.0516,
+     0.0516
     ],
     "Improved Starfire": [
-     0.0145,
-     0.0802
+     0.0137,
+     0.0186
     ],
     "Vengeance": [
-     0.0025,
-     0.0109
+     0.027,
+     0.0519
     ],
     "Eclipse": [
-     0.026,
-     0.0729
+     0.0239,
+     0.0606
     ],
     "Nature's Grace": [
-     0.0019,
-     0.0019
-    ],
-    "Moonfury": [
      0.0152,
-     0.074
+     0.0152
     ],
     "Moonkin Form": [
-     0.0976,
-     0.0976
+     0.1971,
+     0.1971
+    ],
+    "Insect Swarm": [
+     0.0723,
+     0.0723
     ],
     "Furor": [
-     0.0,
-     0.0
-    ],
-    "Brutal Impact": [
      0.0,
      0.0
     ],
@@ -223,137 +194,138 @@
      0.0
     ],
     "Feral Swiftness": [
-     0.0422,
-     0.0476
-    ],
-    "Feral Charge": [
-     0.0574,
-     0.0574
+     0.022,
+     0.0452
     ],
     "Nature's Focus": [
-     0.0113,
-     0.0697
+     0.027,
+     0.0509
     ],
     "Natural Shapeshifter": [
-     0.0034,
-     0.0034
-    ],
-    "Insect Swarm": [
-     0.0311,
-     0.0311
+     -0.0007,
+     -0.0007
     ],
     "Naturalist": [
-     0.0153,
-     0.0409
+     0.0275,
+     0.0916
+    ],
+    "Overgrowth": [
+     0.0,
+     0.0
+    ],
+    "Gift of Nature": [
+     0.0011,
+     0.0011
+    ],
+    "Genesis": [
+     0.0118,
+     0.0289
     ]
    },
    "rows": [
     {
-     "talent": "Nature's Reach",
-     "rank": 2,
+     "talent": "Gift of Nature",
+     "rank": 4,
      "held": 1,
      "sources": [
-      "expansions 3 of 3 (2)"
+      "expansions 2 of 3 (4)"
      ],
-     "move": "1 Improved Entangling Roots -> 1 Nature's Reach",
+     "move": "1 Natural Shapeshifter + 1 Feral Instinct + 1 Feral Swiftness -> 3 Gift of Nature",
      "allocation": {
-      "Improved Wrath": 5,
-      "Improved Moonfire": 2,
+      "Starlight Wrath": 5,
+      "Moon and Stars": 2,
       "Moonglow": 3,
       "Nature's Majesty": 2,
-      "Nature's Reach": 2,
       "Nature's Splendor": 1,
-      "Improved Starfire": 5,
-      "Vengeance": 3,
+      "Improved Starfire": 2,
+      "Vengeance": 5,
       "Eclipse": 3,
       "Nature's Grace": 1,
-      "Moonfury": 3,
       "Moonkin Form": 1,
-      "Furor": 5,
-      "Brutal Impact": 2,
-      "Feral Instinct": 1,
-      "Feral Swiftness": 2,
-      "Feral Charge": 1,
-      "Nature's Focus": 5,
-      "Natural Shapeshifter": 1,
       "Insect Swarm": 1,
-      "Naturalist": 2
+      "Furor": 5,
+      "Feral Swiftness": 1,
+      "Nature's Focus": 5,
+      "Naturalist": 5,
+      "Overgrowth": 1,
+      "Gift of Nature": 4,
+      "Genesis": 4
      },
-     "J": 0.1314,
-     "dJ": 0.0012,
-     "win": 0.2287,
-     "dwin": 0.0009,
-     "margin": -0.3891,
+     "J": 0.2469,
+     "dJ": 0.0072,
+     "win": 0.3102,
+     "dwin": 0.0051,
+     "margin": -0.2532,
      "by": {
       "warrior": [
-       0.6917,
+       0.6667,
        0.0042,
-       0.1403
+       0.1181
       ],
       "rogue": [
-       0.1,
+       0.1125,
        0.0,
-       -0.6222
+       -0.4461
       ],
       "priest": [
        0.0,
        0.0,
-       -0.6785
+       -0.6108
       ],
       "hunter": [
-       0.0,
-       0.0,
-       -0.5605
+       0.0458,
+       0.0042,
+       -0.3962
       ],
       "warlock": [
-       0.0042,
+       0.0167,
        0.0,
-       -0.8211
+       -0.7499
       ],
       "paladin": [
-       0.2375,
+       0.5042,
        0.0,
-       -0.3857
+       -0.0633
       ],
       "shaman": [
-       0.0292,
-       0.0042,
-       -0.4698
+       0.0458,
+       0.0,
+       -0.4173
       ],
       "druid": [
-       0.3625,
+       0.6208,
        0.0,
-       -0.2352
+       0.0023
       ],
       "mage": [
-       0.6333,
-       0.0083,
-       0.1309
+       0.7792,
+       0.0042,
+       0.2841
       ]
      },
      "casts": {
-      "Moonfire": 2.64,
-      "Starfire": 1.76,
-      "Insect Swarm": 1.23,
-      "Wrath": 1.15,
-      "Entangling Roots": 1.1,
-      "Barkskin": 0.54,
-      "Regrowth": 0.36,
-      "Faerie Fire": 0.24,
-      "Moonkin Form": 0.12,
-      "Innervate": 0.1
+      "Moonfire": 2.91,
+      "Starfire": 2.45,
+      "Wrath": 1.43,
+      "Insect Swarm": 1.28,
+      "Entangling Roots": 1.27,
+      "Barkskin": 0.57,
+      "Regrowth": 0.46,
+      "Faerie Fire": 0.25,
+      "Moonkin Form": 0.16,
+      "Innervate": 0.14
      },
      "foe_cc": {
-      "Entangling Roots": 8.82,
-      "Starfire Stun": 0.69
+      "Entangling Roots": 9.54,
+      "Starfire Stun": 0.87
      },
      "dmg_share": {
-      "Starfire": 0.4302,
-      "Moonfire": 0.3098,
-      "Insect Swarm": 0.0918,
-      "Thorns": 0.0793,
-      "Wrath": 0.0585,
-      "Entangling Roots": 0.0303
+      "Starfire": 0.4231,
+      "Moonfire": 0.2993,
+      "Insect Swarm": 0.0991,
+      "Thorns": 0.0731,
+      "Wrath": 0.071,
+      "Entangling Roots": 0.0343
      },
      "own_casts": 0.0,
      "own_casts_by": {
@@ -367,114 +339,118 @@
       "druid": 0.0,
       "mage": 0.0
      },
-     "filler_options": 1
+     "filler_options": 1,
+     "confirm": {
+      "seed": 4,
+      "dJ": -0.0054,
+      "dwin": -0.0051
+     },
+     "confirmed": false
     },
     {
-     "talent": "Feral Instinct",
+     "talent": "Natural Shapeshifter",
      "rank": 3,
      "held": 1,
      "sources": [
-      "stats model: medium, stealth"
+      "expansions 3 of 3 (3)",
+      "stats model: escape"
      ],
-     "move": "2 Brutal Impact -> 2 Feral Instinct",
+     "move": "1 Feral Instinct + 1 Gift of Nature -> 2 Natural Shapeshifter",
      "allocation": {
-      "Improved Wrath": 5,
-      "Improved Moonfire": 2,
+      "Starlight Wrath": 5,
+      "Moon and Stars": 2,
       "Moonglow": 3,
       "Nature's Majesty": 2,
-      "Nature's Reach": 1,
-      "Improved Entangling Roots": 1,
       "Nature's Splendor": 1,
-      "Improved Starfire": 5,
-      "Vengeance": 3,
+      "Improved Starfire": 2,
+      "Vengeance": 5,
       "Eclipse": 3,
       "Nature's Grace": 1,
-      "Moonfury": 3,
       "Moonkin Form": 1,
-      "Furor": 5,
-      "Feral Instinct": 3,
-      "Feral Swiftness": 2,
-      "Feral Charge": 1,
-      "Nature's Focus": 5,
-      "Natural Shapeshifter": 1,
       "Insect Swarm": 1,
-      "Naturalist": 2
+      "Furor": 5,
+      "Feral Swiftness": 2,
+      "Nature's Focus": 5,
+      "Natural Shapeshifter": 3,
+      "Naturalist": 5,
+      "Overgrowth": 1,
+      "Genesis": 4
      },
-     "J": 0.1302,
-     "dJ": 0.0,
-     "win": 0.2278,
-     "dwin": 0.0,
-     "margin": -0.3903,
+     "J": 0.2424,
+     "dJ": 0.0027,
+     "win": 0.3074,
+     "dwin": 0.0023,
+     "margin": -0.2601,
      "by": {
       "warrior": [
-       0.6917,
-       0.0042,
-       0.1403
+       0.6708,
+       0.0083,
+       0.125
       ],
       "rogue": [
-       0.1,
+       0.1208,
        0.0,
-       -0.6222
+       -0.4421
       ],
       "priest": [
        0.0,
        0.0,
-       -0.6785
+       -0.6097
       ],
       "hunter": [
-       0.0,
-       0.0,
-       -0.5605
+       0.0417,
+       0.0042,
+       -0.405
       ],
       "warlock": [
-       0.0042,
+       0.0208,
        0.0,
-       -0.8211
+       -0.7507
       ],
       "paladin": [
-       0.2375,
+       0.4667,
        0.0,
-       -0.3857
+       -0.0982
       ],
       "shaman": [
-       0.0292,
-       0.0042,
-       -0.4698
+       0.0542,
+       0.0,
+       -0.4119
       ],
       "druid": [
-       0.3625,
+       0.6042,
        0.0,
-       -0.2352
+       -0.0286
       ],
       "mage": [
-       0.625,
+       0.7875,
        0.0042,
-       0.1201
+       0.2802
       ]
      },
      "casts": {
-      "Moonfire": 2.64,
-      "Starfire": 1.75,
-      "Insect Swarm": 1.23,
-      "Wrath": 1.16,
-      "Entangling Roots": 1.1,
-      "Barkskin": 0.54,
-      "Regrowth": 0.36,
-      "Faerie Fire": 0.24,
-      "Moonkin Form": 0.12,
-      "Innervate": 0.1
+      "Moonfire": 2.91,
+      "Starfire": 2.42,
+      "Wrath": 1.43,
+      "Entangling Roots": 1.3,
+      "Insect Swarm": 1.27,
+      "Barkskin": 0.57,
+      "Regrowth": 0.48,
+      "Faerie Fire": 0.25,
+      "Moonkin Form": 0.14,
+      "Innervate": 0.14
      },
      "foe_cc": {
-      "Entangling Roots": 8.82,
-      "Starfire Stun": 0.69
+      "Entangling Roots": 9.51,
+      "Starfire Stun": 0.88
      },
      "dmg_share": {
-      "Starfire": 0.4286,
-      "Moonfire": 0.3106,
-      "Insect Swarm": 0.0919,
-      "Thorns": 0.0794,
-      "Wrath": 0.0591,
-      "Entangling Roots": 0.0304
+      "Starfire": 0.4204,
+      "Moonfire": 0.3012,
+      "Insect Swarm": 0.0993,
+      "Wrath": 0.0725,
+      "Thorns": 0.0724,
+      "Entangling Roots": 0.0342
      },
      "own_casts": 0.0,
      "own_casts_by": {
@@ -497,105 +473,102 @@
      "sources": [
       "expansions 2 of 3 (3)"
      ],
-     "move": "1 Nature's Grace + 1 Natural Shapeshifter + 1 Naturalist -> 3 Reflection",
+     "move": "1 Natural Shapeshifter + 1 Feral Instinct + 1 Gift of Nature -> 3 Reflection",
      "allocation": {
-      "Improved Wrath": 5,
-      "Improved Moonfire": 2,
+      "Starlight Wrath": 5,
+      "Moon and Stars": 2,
       "Moonglow": 3,
       "Nature's Majesty": 2,
-      "Nature's Reach": 1,
-      "Improved Entangling Roots": 1,
       "Nature's Splendor": 1,
-      "Improved Starfire": 5,
-      "Vengeance": 3,
+      "Improved Starfire": 2,
+      "Vengeance": 5,
       "Eclipse": 3,
-      "Moonfury": 3,
+      "Nature's Grace": 1,
       "Moonkin Form": 1,
-      "Furor": 5,
-      "Brutal Impact": 2,
-      "Feral Instinct": 1,
-      "Feral Swiftness": 2,
-      "Feral Charge": 1,
-      "Nature's Focus": 5,
       "Insect Swarm": 1,
-      "Naturalist": 1,
+      "Furor": 5,
+      "Feral Swiftness": 2,
+      "Nature's Focus": 5,
+      "Naturalist": 5,
+      "Overgrowth": 1,
+      "Genesis": 4,
       "Reflection": 3
      },
-     "J": 0.1217,
-     "dJ": -0.0085,
-     "win": 0.2231,
-     "dwin": -0.0046,
-     "margin": -0.4058,
+     "J": 0.2405,
+     "dJ": 0.0008,
+     "win": 0.306,
+     "dwin": 0.0009,
+     "margin": -0.2619,
      "by": {
       "warrior": [
-       0.6583,
+       0.6708,
        0.0083,
-       0.1269
+       0.125
       ],
       "rogue": [
-       0.0917,
+       0.1208,
        0.0,
-       -0.6359
+       -0.4421
       ],
       "priest": [
        0.0,
        0.0,
-       -0.7028
+       -0.6094
       ],
       "hunter": [
-       0.0,
+       0.0417,
        0.0042,
-       -0.5695
+       -0.405
       ],
       "warlock": [
-       0.0042,
+       0.0125,
        0.0,
-       -0.8318
+       -0.7571
       ],
       "paladin": [
-       0.2792,
+       0.4833,
        0.0,
-       -0.3846
+       -0.0855
       ],
       "shaman": [
-       0.025,
-       0.0042,
-       -0.4808
+       0.05,
+       0.0,
+       -0.4147
       ],
       "druid": [
-       0.3292,
+       0.5875,
        0.0,
-       -0.2852
+       -0.0492
       ],
       "mage": [
-       0.6208,
-       0.0,
-       0.1112
+       0.7875,
+       0.0042,
+       0.2805
       ]
      },
      "casts": {
-      "Moonfire": 2.01,
-      "Starfire": 1.76,
-      "Insect Swarm": 1.61,
-      "Entangling Roots": 1.2,
-      "Wrath": 1.15,
-      "Barkskin": 0.55,
-      "Regrowth": 0.4,
-      "Faerie Fire": 0.24,
-      "Moonkin Form": 0.16,
-      "Innervate": 0.08
+      "Moonfire": 2.92,
+      "Starfire": 2.44,
+      "Wrath": 1.42,
+      "Entangling Roots": 1.32,
+      "Insect Swarm": 1.27,
+      "Barkskin": 0.57,
+      "Regrowth": 0.48,
+      "Faerie Fire": 0.25,
+      "Moonkin Form": 0.14,
+      "Innervate": 0.12
      },
      "foe_cc": {
-      "Entangling Roots": 9.39,
-      "Starfire Stun": 0.71
+      "Entangling Roots": 9.5,
+      "Starfire Stun": 0.9
      },
      "dmg_share": {
-      "Starfire": 0.436,
-      "Moonfire": 0.2827,
-      "Insect Swarm": 0.1008,
-      "Thorns": 0.0839,
-      "Wrath": 0.0614,
-      "Entangling Roots": 0.0353
+      "Starfire": 0.4213,
+      "Moonfire": 0.3015,
+      "Insect Swarm": 0.0988,
+      "Thorns": 0.0725,
+      "Wrath": 0.0719,
+      "Entangling Roots": 0.034
      },
      "own_casts": 0.0,
      "own_casts_by": {
@@ -612,109 +585,109 @@
      "filler_options": 1
     },
     {
-     "talent": "Gift of Nature",
-     "rank": 4,
+     "talent": "Nature's Reach",
+     "rank": 2,
      "held": 0,
      "sources": [
-      "expansions 2 of 3 (4)"
+      "expansions 3 of 3 (2)"
      ],
-     "move": "2 Brutal Impact + 1 Feral Charge + 1 Feral Instinct + 1 Nature's Grace + 1 Feral Swiftness -> 4 Gift of Nature + 2 Naturalist (tier points)",
+     "move": "1 Feral Instinct + 1 Overgrowth -> 2 Nature's Reach",
      "allocation": {
-      "Improved Wrath": 5,
-      "Improved Moonfire": 2,
+      "Starlight Wrath": 5,
+      "Moon and Stars": 2,
       "Moonglow": 3,
       "Nature's Majesty": 2,
-      "Nature's Reach": 1,
-      "Improved Entangling Roots": 1,
       "Nature's Splendor": 1,
-      "Improved Starfire": 5,
-      "Vengeance": 3,
+      "Improved Starfire": 2,
+      "Vengeance": 5,
       "Eclipse": 3,
-      "Moonfury": 3,
+      "Nature's Grace": 1,
       "Moonkin Form": 1,
+      "Insect Swarm": 1,
       "Furor": 5,
-      "Feral Swiftness": 1,
+      "Feral Swiftness": 2,
       "Nature's Focus": 5,
       "Natural Shapeshifter": 1,
-      "Insect Swarm": 1,
-      "Naturalist": 4,
-      "Gift of Nature": 4
+      "Naturalist": 5,
+      "Gift of Nature": 1,
+      "Genesis": 4,
+      "Nature's Reach": 2
      },
-     "J": 0.1193,
-     "dJ": -0.0109,
-     "win": 0.2199,
-     "dwin": -0.0079,
-     "margin": -0.4024,
+     "J": 0.2402,
+     "dJ": 0.0005,
+     "win": 0.3056,
+     "dwin": 0.0005,
+     "margin": -0.2613,
      "by": {
       "warrior": [
-       0.7,
-       0.0042,
-       0.1561
+       0.6708,
+       0.0083,
+       0.1254
       ],
       "rogue": [
-       0.0875,
+       0.1292,
        0.0,
-       -0.6342
+       -0.4306
       ],
       "priest": [
-       0.0042,
        0.0,
-       -0.6627
+       0.0,
+       -0.6103
       ],
       "hunter": [
-       0.0083,
+       0.0458,
        0.0042,
-       -0.5376
+       -0.4
       ],
       "warlock": [
+       0.0167,
        0.0,
-       0.0,
-       -0.8208
+       -0.7579
       ],
       "paladin": [
-       0.2917,
+       0.4583,
        0.0,
-       -0.3406
+       -0.114
       ],
       "shaman": [
-       0.0417,
+       0.0458,
        0.0,
-       -0.4551
+       -0.4151
       ],
       "druid": [
-       0.3625,
+       0.6,
        0.0,
-       -0.2452
+       -0.0338
       ],
       "mage": [
-       0.4833,
-       0.0083,
-       -0.0819
+       0.7833,
+       0.0042,
+       0.2849
       ]
      },
      "casts": {
-      "Moonfire": 2.61,
-      "Starfire": 1.64,
-      "Insect Swarm": 1.22,
-      "Entangling Roots": 1.07,
-      "Wrath": 1.04,
-      "Barkskin": 0.53,
-      "Regrowth": 0.32,
-      "Faerie Fire": 0.24,
-      "Moonkin Form": 0.13,
-      "Innervate": 0.09
+      "Moonfire": 2.91,
+      "Starfire": 2.43,
+      "Wrath": 1.42,
+      "Entangling Roots": 1.3,
+      "Insect Swarm": 1.27,
+      "Barkskin": 0.57,
+      "Regrowth": 0.46,
+      "Faerie Fire": 0.25,
+      "Moonkin Form": 0.14,
+      "Innervate": 0.13
      },
      "foe_cc": {
-      "Entangling Roots": 8.93,
-      "Starfire Stun": 0.64
+      "Entangling Roots": 9.46,
+      "Starfire Stun": 0.9
      },
      "dmg_share": {
-      "Starfire": 0.419,
-      "Moonfire": 0.3155,
-      "Insect Swarm": 0.093,
-      "Thorns": 0.0822,
-      "Wrath": 0.0589,
-      "Entangling Roots": 0.0314
+      "Starfire": 0.4215,
+      "Moonfire": 0.301,
+      "Insect Swarm": 0.099,
+      "Thorns": 0.0724,
+      "Wrath": 0.0719,
+      "Entangling Roots": 0.0342
      },
      "own_casts": 0.0,
      "own_casts_by": {
@@ -728,115 +701,467 @@
       "druid": 0.0,
       "mage": 0.0
      },
-     "filler_options": 3
+     "filler_options": 2
     },
     {
-     "talent": "Natural Shapeshifter",
-     "rank": 3,
+     "talent": "Overgrowth",
+     "rank": 2,
      "held": 1,
      "sources": [
-      "expansions 3 of 3 (3)",
-      "stats model: escape"
+      "stats model: low, kite"
      ],
-     "move": "1 Nature's Grace + 1 Naturalist -> 2 Natural Shapeshifter",
+     "move": "1 Feral Instinct -> 1 Overgrowth",
      "allocation": {
-      "Improved Wrath": 5,
-      "Improved Moonfire": 2,
+      "Starlight Wrath": 5,
+      "Moon and Stars": 2,
       "Moonglow": 3,
       "Nature's Majesty": 2,
-      "Nature's Reach": 1,
-      "Improved Entangling Roots": 1,
       "Nature's Splendor": 1,
-      "Improved Starfire": 5,
-      "Vengeance": 3,
+      "Improved Starfire": 2,
+      "Vengeance": 5,
       "Eclipse": 3,
-      "Moonfury": 3,
+      "Nature's Grace": 1,
       "Moonkin Form": 1,
-      "Furor": 5,
-      "Brutal Impact": 2,
-      "Feral Instinct": 1,
-      "Feral Swiftness": 2,
-      "Feral Charge": 1,
-      "Nature's Focus": 5,
-      "Natural Shapeshifter": 3,
       "Insect Swarm": 1,
-      "Naturalist": 1
+      "Furor": 5,
+      "Feral Swiftness": 2,
+      "Nature's Focus": 5,
+      "Natural Shapeshifter": 1,
+      "Naturalist": 5,
+      "Overgrowth": 2,
+      "Gift of Nature": 1,
+      "Genesis": 4
      },
-     "J": 0.1178,
-     "dJ": -0.0124,
-     "win": 0.2199,
-     "dwin": -0.0079,
-     "margin": -0.4084,
+     "J": 0.2397,
+     "dJ": 0.0,
+     "win": 0.3051,
+     "dwin": 0.0,
+     "margin": -0.2616,
      "by": {
       "warrior": [
-       0.6583,
+       0.6708,
        0.0083,
-       0.1269
+       0.1254
       ],
       "rogue": [
-       0.0917,
+       0.1292,
        0.0,
-       -0.6359
+       -0.4306
       ],
       "priest": [
        0.0,
        0.0,
-       -0.7031
+       -0.6103
       ],
       "hunter": [
-       0.0,
+       0.0458,
        0.0042,
-       -0.5695
+       -0.4
       ],
       "warlock": [
-       0.0042,
+       0.0167,
        0.0,
-       -0.833
+       -0.7544
       ],
       "paladin": [
-       0.25,
+       0.4583,
        0.0,
-       -0.4099
+       -0.114
       ],
       "shaman": [
-       0.025,
-       0.0042,
-       -0.4808
+       0.0458,
+       0.0,
+       -0.4151
       ],
       "druid": [
-       0.3292,
+       0.6,
        0.0,
-       -0.2817
+       -0.0338
       ],
       "mage": [
-       0.6208,
-       0.0,
-       0.1112
+       0.7792,
+       0.0042,
+       0.2787
       ]
      },
      "casts": {
-      "Moonfire": 2.02,
-      "Starfire": 1.76,
-      "Insect Swarm": 1.61,
-      "Entangling Roots": 1.18,
-      "Wrath": 1.16,
-      "Barkskin": 0.55,
-      "Regrowth": 0.4,
-      "Faerie Fire": 0.24,
-      "Moonkin Form": 0.15,
-      "Innervate": 0.09
+      "Moonfire": 2.91,
+      "Starfire": 2.43,
+      "Wrath": 1.43,
+      "Entangling Roots": 1.3,
+      "Insect Swarm": 1.27,
+      "Barkskin": 0.57,
+      "Regrowth": 0.47,
+      "Faerie Fire": 0.25,
+      "Moonkin Form": 0.14,
+      "Innervate": 0.14
      },
      "foe_cc": {
-      "Entangling Roots": 9.39,
-      "Starfire Stun": 0.69
+      "Entangling Roots": 9.46,
+      "Starfire Stun": 0.89
      },
      "dmg_share": {
-      "Starfire": 0.4349,
-      "Moonfire": 0.2832,
-      "Insect Swarm": 0.1009,
-      "Thorns": 0.0837,
-      "Wrath": 0.0618,
-      "Entangling Roots": 0.0355
+      "Starfire": 0.4208,
+      "Moonfire": 0.3011,
+      "Insect Swarm": 0.0991,
+      "Thorns": 0.0724,
+      "Wrath": 0.0724,
+      "Entangling Roots": 0.0342
+     },
+     "own_casts": 0.0,
+     "own_casts_by": {
+      "warrior": 0.0,
+      "rogue": 0.0,
+      "priest": 0.0,
+      "hunter": 0.0,
+      "warlock": 0.0,
+      "paladin": 0.0,
+      "shaman": 0.0,
+      "druid": 0.0,
+      "mage": 0.0
+     },
+     "filler_options": 2
+    },
+    {
+     "talent": "Brutal Impact",
+     "rank": 2,
+     "held": 0,
+     "sources": [
+      "stats model: stun"
+     ],
+     "move": "1 Natural Shapeshifter + 1 Feral Instinct -> 2 Brutal Impact",
+     "allocation": {
+      "Starlight Wrath": 5,
+      "Moon and Stars": 2,
+      "Moonglow": 3,
+      "Nature's Majesty": 2,
+      "Nature's Splendor": 1,
+      "Improved Starfire": 2,
+      "Vengeance": 5,
+      "Eclipse": 3,
+      "Nature's Grace": 1,
+      "Moonkin Form": 1,
+      "Insect Swarm": 1,
+      "Furor": 5,
+      "Feral Swiftness": 2,
+      "Nature's Focus": 5,
+      "Naturalist": 5,
+      "Overgrowth": 1,
+      "Gift of Nature": 1,
+      "Genesis": 4,
+      "Brutal Impact": 2
+     },
+     "J": 0.2382,
+     "dJ": -0.0015,
+     "win": 0.3037,
+     "dwin": -0.0014,
+     "margin": -0.2621,
+     "by": {
+      "warrior": [
+       0.6708,
+       0.0083,
+       0.1254
+      ],
+      "rogue": [
+       0.1292,
+       0.0,
+       -0.4306
+      ],
+      "priest": [
+       0.0,
+       0.0,
+       -0.6103
+      ],
+      "hunter": [
+       0.0458,
+       0.0042,
+       -0.3984
+      ],
+      "warlock": [
+       0.0167,
+       0.0,
+       -0.7541
+      ],
+      "paladin": [
+       0.4583,
+       0.0,
+       -0.1143
+      ],
+      "shaman": [
+       0.0458,
+       0.0,
+       -0.4151
+      ],
+      "druid": [
+       0.5875,
+       0.0,
+       -0.0399
+      ],
+      "mage": [
+       0.7792,
+       0.0042,
+       0.2787
+      ]
+     },
+     "casts": {
+      "Moonfire": 2.91,
+      "Starfire": 2.43,
+      "Wrath": 1.43,
+      "Entangling Roots": 1.3,
+      "Insect Swarm": 1.27,
+      "Barkskin": 0.57,
+      "Regrowth": 0.47,
+      "Faerie Fire": 0.25,
+      "Moonkin Form": 0.14,
+      "Innervate": 0.14
+     },
+     "foe_cc": {
+      "Entangling Roots": 9.46,
+      "Starfire Stun": 0.89
+     },
+     "dmg_share": {
+      "Starfire": 0.4207,
+      "Moonfire": 0.3009,
+      "Insect Swarm": 0.0993,
+      "Thorns": 0.0726,
+      "Wrath": 0.0722,
+      "Entangling Roots": 0.0343
+     },
+     "own_casts": 0.0,
+     "own_casts_by": {
+      "warrior": 0.0,
+      "rogue": 0.0,
+      "priest": 0.0,
+      "hunter": 0.0,
+      "warlock": 0.0,
+      "paladin": 0.0,
+      "shaman": 0.0,
+      "druid": 0.0,
+      "mage": 0.0
+     },
+     "filler_options": 1
+    },
+    {
+     "talent": "Improved Entangling Roots",
+     "rank": 3,
+     "held": 0,
+     "sources": [
+      "stats model: high, kite"
+     ],
+     "move": "1 Natural Shapeshifter + 1 Feral Instinct + 1 Overgrowth -> 3 Improved Entangling Roots",
+     "allocation": {
+      "Starlight Wrath": 5,
+      "Moon and Stars": 2,
+      "Moonglow": 3,
+      "Nature's Majesty": 2,
+      "Nature's Splendor": 1,
+      "Improved Starfire": 2,
+      "Vengeance": 5,
+      "Eclipse": 3,
+      "Nature's Grace": 1,
+      "Moonkin Form": 1,
+      "Insect Swarm": 1,
+      "Furor": 5,
+      "Feral Swiftness": 2,
+      "Nature's Focus": 5,
+      "Naturalist": 5,
+      "Gift of Nature": 1,
+      "Genesis": 4,
+      "Improved Entangling Roots": 3
+     },
+     "J": 0.2382,
+     "dJ": -0.0015,
+     "win": 0.3037,
+     "dwin": -0.0014,
+     "margin": -0.2621,
+     "by": {
+      "warrior": [
+       0.6708,
+       0.0083,
+       0.1254
+      ],
+      "rogue": [
+       0.1292,
+       0.0,
+       -0.4306
+      ],
+      "priest": [
+       0.0,
+       0.0,
+       -0.6103
+      ],
+      "hunter": [
+       0.0458,
+       0.0042,
+       -0.3984
+      ],
+      "warlock": [
+       0.0167,
+       0.0,
+       -0.7541
+      ],
+      "paladin": [
+       0.4583,
+       0.0,
+       -0.1143
+      ],
+      "shaman": [
+       0.0458,
+       0.0,
+       -0.4151
+      ],
+      "druid": [
+       0.5875,
+       0.0,
+       -0.0399
+      ],
+      "mage": [
+       0.7792,
+       0.0042,
+       0.2787
+      ]
+     },
+     "casts": {
+      "Moonfire": 2.91,
+      "Starfire": 2.43,
+      "Wrath": 1.43,
+      "Entangling Roots": 1.3,
+      "Insect Swarm": 1.27,
+      "Barkskin": 0.57,
+      "Regrowth": 0.47,
+      "Faerie Fire": 0.25,
+      "Moonkin Form": 0.14,
+      "Innervate": 0.14
+     },
+     "foe_cc": {
+      "Entangling Roots": 9.46,
+      "Starfire Stun": 0.89
+     },
+     "dmg_share": {
+      "Starfire": 0.4207,
+      "Moonfire": 0.3009,
+      "Insect Swarm": 0.0993,
+      "Thorns": 0.0726,
+      "Wrath": 0.0722,
+      "Entangling Roots": 0.0343
+     },
+     "own_casts": 0.0,
+     "own_casts_by": {
+      "warrior": 0.0,
+      "rogue": 0.0,
+      "priest": 0.0,
+      "hunter": 0.0,
+      "warlock": 0.0,
+      "paladin": 0.0,
+      "shaman": 0.0,
+      "druid": 0.0,
+      "mage": 0.0
+     },
+     "filler_options": 1
+    },
+    {
+     "talent": "Feral Instinct",
+     "rank": 3,
+     "held": 1,
+     "sources": [
+      "stats model: medium, stealth"
+     ],
+     "move": "1 Natural Shapeshifter + 1 Gift of Nature -> 2 Feral Instinct",
+     "allocation": {
+      "Starlight Wrath": 5,
+      "Moon and Stars": 2,
+      "Moonglow": 3,
+      "Nature's Majesty": 2,
+      "Nature's Splendor": 1,
+      "Improved Starfire": 2,
+      "Vengeance": 5,
+      "Eclipse": 3,
+      "Nature's Grace": 1,
+      "Moonkin Form": 1,
+      "Insect Swarm": 1,
+      "Furor": 5,
+      "Feral Instinct": 3,
+      "Feral Swiftness": 2,
+      "Nature's Focus": 5,
+      "Naturalist": 5,
+      "Overgrowth": 1,
+      "Genesis": 4
+     },
+     "J": 0.2379,
+     "dJ": -0.0018,
+     "win": 0.3037,
+     "dwin": -0.0014,
+     "margin": -0.2633,
+     "by": {
+      "warrior": [
+       0.6708,
+       0.0083,
+       0.125
+      ],
+      "rogue": [
+       0.1208,
+       0.0,
+       -0.4421
+      ],
+      "priest": [
+       0.0,
+       0.0,
+       -0.6097
+      ],
+      "hunter": [
+       0.0417,
+       0.0042,
+       -0.403
+      ],
+      "warlock": [
+       0.0208,
+       0.0,
+       -0.7521
+      ],
+      "paladin": [
+       0.45,
+       0.0,
+       -0.1136
+      ],
+      "shaman": [
+       0.0542,
+       0.0,
+       -0.4113
+      ],
+      "druid": [
+       0.5875,
+       0.0,
+       -0.0435
+      ],
+      "mage": [
+       0.7875,
+       0.0042,
+       0.2802
+      ]
+     },
+     "casts": {
+      "Moonfire": 2.9,
+      "Starfire": 2.42,
+      "Wrath": 1.42,
+      "Entangling Roots": 1.3,
+      "Insect Swarm": 1.27,
+      "Barkskin": 0.57,
+      "Regrowth": 0.48,
+      "Faerie Fire": 0.25,
+      "Moonkin Form": 0.14,
+      "Innervate": 0.14
+     },
+     "foe_cc": {
+      "Entangling Roots": 9.46,
+      "Starfire Stun": 0.89
+     },
+     "dmg_share": {
+      "Starfire": 0.4212,
+      "Moonfire": 0.3008,
+      "Insect Swarm": 0.0995,
+      "Thorns": 0.0724,
+      "Wrath": 0.0719,
+      "Entangling Roots": 0.0341
      },
      "own_casts": 0.0,
      "own_casts_by": {
@@ -859,103 +1184,221 @@
      "sources": [
       "expansions 3 of 3 (3)"
      ],
-     "move": "2 Brutal Impact + 1 Feral Charge + 1 Feral Instinct + 1 Nature's Grace -> 3 Subtlety + 2 Naturalist (tier points)",
+     "move": "1 Natural Shapeshifter + 1 Feral Instinct + 1 Gift of Nature -> 3 Subtlety",
      "allocation": {
-      "Improved Wrath": 5,
-      "Improved Moonfire": 2,
+      "Starlight Wrath": 5,
+      "Moon and Stars": 2,
       "Moonglow": 3,
       "Nature's Majesty": 2,
-      "Nature's Reach": 1,
-      "Improved Entangling Roots": 1,
       "Nature's Splendor": 1,
-      "Improved Starfire": 5,
-      "Vengeance": 3,
+      "Improved Starfire": 2,
+      "Vengeance": 5,
       "Eclipse": 3,
-      "Moonfury": 3,
+      "Nature's Grace": 1,
       "Moonkin Form": 1,
+      "Insect Swarm": 1,
       "Furor": 5,
       "Feral Swiftness": 2,
       "Nature's Focus": 5,
-      "Natural Shapeshifter": 1,
-      "Insect Swarm": 1,
-      "Naturalist": 4,
+      "Naturalist": 5,
+      "Overgrowth": 1,
+      "Genesis": 4,
       "Subtlety": 3
      },
-     "J": 0.1126,
-     "dJ": -0.0176,
-     "win": 0.2148,
-     "dwin": -0.013,
-     "margin": -0.4088,
+     "J": 0.2379,
+     "dJ": -0.0018,
+     "win": 0.3037,
+     "dwin": -0.0014,
+     "margin": -0.2633,
      "by": {
       "warrior": [
-       0.6917,
-       0.0,
-       0.1561
+       0.6708,
+       0.0083,
+       0.125
       ],
       "rogue": [
-       0.1,
+       0.1208,
        0.0,
-       -0.6193
+       -0.4421
       ],
       "priest": [
-       0.0042,
        0.0,
-       -0.6617
+       0.0,
+       -0.6097
       ],
       "hunter": [
-       0.0,
-       0.0083,
-       -0.5481
+       0.0417,
+       0.0042,
+       -0.403
       ],
       "warlock": [
+       0.0208,
        0.0,
-       0.0,
-       -0.8227
+       -0.7521
       ],
       "paladin": [
-       0.2667,
+       0.45,
        0.0,
-       -0.3741
+       -0.1136
       ],
       "shaman": [
-       0.0292,
+       0.0542,
        0.0,
-       -0.4548
+       -0.4113
       ],
       "druid": [
-       0.3583,
+       0.5875,
        0.0,
-       -0.2696
+       -0.0435
       ],
       "mage": [
-       0.4833,
-       0.0083,
-       -0.0849
+       0.7875,
+       0.0042,
+       0.2802
       ]
      },
      "casts": {
-      "Moonfire": 2.59,
-      "Starfire": 1.63,
-      "Insect Swarm": 1.21,
-      "Entangling Roots": 1.08,
-      "Wrath": 1.03,
-      "Barkskin": 0.54,
-      "Regrowth": 0.32,
-      "Faerie Fire": 0.24,
-      "Moonkin Form": 0.12,
-      "Innervate": 0.09
+      "Moonfire": 2.9,
+      "Starfire": 2.42,
+      "Wrath": 1.42,
+      "Entangling Roots": 1.3,
+      "Insect Swarm": 1.27,
+      "Barkskin": 0.57,
+      "Regrowth": 0.48,
+      "Faerie Fire": 0.25,
+      "Moonkin Form": 0.14,
+      "Innervate": 0.14
      },
      "foe_cc": {
-      "Entangling Roots": 8.86,
-      "Starfire Stun": 0.65
+      "Entangling Roots": 9.46,
+      "Starfire Stun": 0.89
      },
      "dmg_share": {
-      "Starfire": 0.4203,
-      "Moonfire": 0.3148,
-      "Insect Swarm": 0.0926,
-      "Thorns": 0.0817,
-      "Wrath": 0.0593,
-      "Entangling Roots": 0.0313
+      "Starfire": 0.4212,
+      "Moonfire": 0.3008,
+      "Insect Swarm": 0.0995,
+      "Thorns": 0.0724,
+      "Wrath": 0.0719,
+      "Entangling Roots": 0.0341
+     },
+     "own_casts": 0.0,
+     "own_casts_by": {
+      "warrior": 0.0,
+      "rogue": 0.0,
+      "priest": 0.0,
+      "hunter": 0.0,
+      "warlock": 0.0,
+      "paladin": 0.0,
+      "shaman": 0.0,
+      "druid": 0.0,
+      "mage": 0.0
+     },
+     "filler_options": 1
+    },
+    {
+     "talent": "Improved Rejuvenation",
+     "rank": 3,
+     "held": 0,
+     "sources": [
+      "expansions 2 of 3 (3)"
+     ],
+     "move": "3 Furor + 2 Feral Swiftness + 1 Feral Instinct -> 3 Improved Rejuvenation + 3 Gift of Nature (tier points)",
+     "allocation": {
+      "Starlight Wrath": 5,
+      "Moon and Stars": 2,
+      "Moonglow": 3,
+      "Nature's Majesty": 2,
+      "Nature's Splendor": 1,
+      "Improved Starfire": 2,
+      "Vengeance": 5,
+      "Eclipse": 3,
+      "Nature's Grace": 1,
+      "Moonkin Form": 1,
+      "Insect Swarm": 1,
+      "Furor": 2,
+      "Nature's Focus": 5,
+      "Natural Shapeshifter": 1,
+      "Naturalist": 5,
+      "Overgrowth": 1,
+      "Gift of Nature": 4,
+      "Genesis": 4,
+      "Improved Rejuvenation": 3
+     },
+     "J": 0.2368,
+     "dJ": -0.0029,
+     "win": 0.3019,
+     "dwin": -0.0032,
+     "margin": -0.2603,
+     "by": {
+      "warrior": [
+       0.6333,
+       0.0083,
+       0.1053
+      ],
+      "rogue": [
+       0.0917,
+       0.0042,
+       -0.4629
+      ],
+      "priest": [
+       0.0,
+       0.0,
+       -0.6108
+      ],
+      "hunter": [
+       0.0458,
+       0.0042,
+       -0.3962
+      ],
+      "warlock": [
+       0.0208,
+       0.0,
+       -0.7467
+      ],
+      "paladin": [
+       0.5,
+       0.0,
+       -0.0802
+      ],
+      "shaman": [
+       0.0417,
+       0.0,
+       -0.4313
+      ],
+      "druid": [
+       0.6042,
+       0.0,
+       -0.0043
+      ],
+      "mage": [
+       0.7792,
+       0.0042,
+       0.2841
+      ]
+     },
+     "casts": {
+      "Moonfire": 2.91,
+      "Starfire": 2.45,
+      "Wrath": 1.42,
+      "Entangling Roots": 1.31,
+      "Insect Swarm": 1.28,
+      "Barkskin": 0.57,
+      "Regrowth": 0.47,
+      "Faerie Fire": 0.26,
+      "Moonkin Form": 0.17,
+      "Innervate": 0.14
+     },
+     "foe_cc": {
+      "Entangling Roots": 9.59,
+      "Starfire Stun": 0.88
+     },
+     "dmg_share": {
+      "Starfire": 0.4209,
+      "Moonfire": 0.2997,
+      "Insect Swarm": 0.0994,
+      "Thorns": 0.0746,
+      "Wrath": 0.0711,
+      "Entangling Roots": 0.0343
      },
      "own_casts": 0.0,
      "own_casts_by": {
@@ -972,233 +1415,109 @@
      "filler_options": 3
     },
     {
-     "talent": "Improved Entangling Roots",
-     "rank": 3,
-     "held": 1,
-     "sources": [
-      "stats model: high, kite"
-     ],
-     "move": "1 Nature's Grace + 1 Vengeance -> 2 Improved Entangling Roots",
-     "allocation": {
-      "Improved Wrath": 5,
-      "Improved Moonfire": 2,
-      "Moonglow": 3,
-      "Nature's Majesty": 2,
-      "Nature's Reach": 1,
-      "Improved Entangling Roots": 3,
-      "Nature's Splendor": 1,
-      "Improved Starfire": 5,
-      "Vengeance": 2,
-      "Eclipse": 3,
-      "Moonfury": 3,
-      "Moonkin Form": 1,
-      "Furor": 5,
-      "Brutal Impact": 2,
-      "Feral Instinct": 1,
-      "Feral Swiftness": 2,
-      "Feral Charge": 1,
-      "Nature's Focus": 5,
-      "Natural Shapeshifter": 1,
-      "Insect Swarm": 1,
-      "Naturalist": 2
-     },
-     "J": 0.1111,
-     "dJ": -0.0191,
-     "win": 0.2139,
-     "dwin": -0.0139,
-     "margin": -0.4111,
-     "by": {
-      "warrior": [
-       0.6792,
-       0.0,
-       0.1322
-      ],
-      "rogue": [
-       0.0875,
-       0.0,
-       -0.6335
-      ],
-      "priest": [
-       0.0,
-       0.0,
-       -0.6993
-      ],
-      "hunter": [
-       0.0,
-       0.0,
-       -0.5679
-      ],
-      "warlock": [
-       0.0042,
-       0.0,
-       -0.8327
-      ],
-      "paladin": [
-       0.2292,
-       0.0,
-       -0.3994
-      ],
-      "shaman": [
-       0.025,
-       0.0042,
-       -0.4771
-      ],
-      "druid": [
-       0.2833,
-       0.0,
-       -0.3298
-      ],
-      "mage": [
-       0.6167,
-       0.0,
-       0.1077
-      ]
-     },
-     "casts": {
-      "Moonfire": 2.68,
-      "Starfire": 1.74,
-      "Insect Swarm": 1.21,
-      "Wrath": 1.11,
-      "Entangling Roots": 1.06,
-      "Barkskin": 0.54,
-      "Regrowth": 0.37,
-      "Faerie Fire": 0.24,
-      "Moonkin Form": 0.13,
-      "Innervate": 0.09
-     },
-     "foe_cc": {
-      "Entangling Roots": 9.02,
-      "Starfire Stun": 0.7
-     },
-     "dmg_share": {
-      "Starfire": 0.4223,
-      "Moonfire": 0.3116,
-      "Insect Swarm": 0.0928,
-      "Thorns": 0.0815,
-      "Wrath": 0.0599,
-      "Entangling Roots": 0.0319
-     },
-     "own_casts": 0.0,
-     "own_casts_by": {
-      "warrior": 0.0,
-      "rogue": 0.0,
-      "priest": 0.0,
-      "hunter": 0.0,
-      "warlock": 0.0,
-      "paladin": 0.0,
-      "shaman": 0.0,
-      "druid": 0.0,
-      "mage": 0.0
-     },
-     "filler_options": 1
-    },
-    {
-     "talent": "Overgrowth",
-     "rank": 2,
+     "talent": "Feral Charge",
+     "rank": 1,
      "held": 0,
      "sources": [
-      "stats model: low, kite"
+      "stats model: stick"
      ],
-     "move": "1 Nature's Grace + 1 Vengeance -> 2 Overgrowth",
+     "move": "1 Natural Shapeshifter + 1 Gift of Nature + 1 Naturalist -> 1 Feral Charge + 2 Feral Instinct (tier points)",
      "allocation": {
-      "Improved Wrath": 5,
-      "Improved Moonfire": 2,
+      "Starlight Wrath": 5,
+      "Moon and Stars": 2,
       "Moonglow": 3,
       "Nature's Majesty": 2,
-      "Nature's Reach": 1,
-      "Improved Entangling Roots": 1,
       "Nature's Splendor": 1,
-      "Improved Starfire": 5,
-      "Vengeance": 2,
+      "Improved Starfire": 2,
+      "Vengeance": 5,
       "Eclipse": 3,
-      "Moonfury": 3,
+      "Nature's Grace": 1,
       "Moonkin Form": 1,
-      "Furor": 5,
-      "Brutal Impact": 2,
-      "Feral Instinct": 1,
-      "Feral Swiftness": 2,
-      "Feral Charge": 1,
-      "Nature's Focus": 5,
-      "Natural Shapeshifter": 1,
       "Insect Swarm": 1,
-      "Naturalist": 2,
-      "Overgrowth": 2
+      "Furor": 5,
+      "Feral Instinct": 3,
+      "Feral Swiftness": 2,
+      "Nature's Focus": 5,
+      "Naturalist": 4,
+      "Overgrowth": 1,
+      "Genesis": 4,
+      "Feral Charge": 1
      },
-     "J": 0.1111,
-     "dJ": -0.0191,
-     "win": 0.2139,
-     "dwin": -0.0139,
-     "margin": -0.4111,
+     "J": 0.2314,
+     "dJ": -0.0083,
+     "win": 0.3,
+     "dwin": -0.0051,
+     "margin": -0.2743,
      "by": {
       "warrior": [
-       0.6792,
-       0.0,
-       0.1322
+       0.6167,
+       0.0125,
+       0.1041
       ],
       "rogue": [
-       0.0875,
+       0.1042,
        0.0,
-       -0.6335
+       -0.4563
       ],
       "priest": [
        0.0,
        0.0,
-       -0.6993
+       -0.6219
       ],
       "hunter": [
-       0.0,
-       0.0,
-       -0.5679
+       0.0333,
+       0.0042,
+       -0.4149
       ],
       "warlock": [
-       0.0042,
+       0.0083,
        0.0,
-       -0.8327
+       -0.7721
       ],
       "paladin": [
-       0.2292,
+       0.4125,
        0.0,
-       -0.3994
+       -0.1515
       ],
       "shaman": [
-       0.025,
-       0.0042,
-       -0.4771
+       0.0417,
+       0.0,
+       -0.4238
       ],
       "druid": [
-       0.2833,
+       0.5958,
        0.0,
-       -0.3298
+       -0.0427
       ],
       "mage": [
-       0.6167,
-       0.0,
-       0.1077
+       0.8875,
+       0.0083,
+       0.3099
       ]
      },
      "casts": {
-      "Moonfire": 2.68,
-      "Starfire": 1.74,
-      "Insect Swarm": 1.21,
-      "Wrath": 1.11,
-      "Entangling Roots": 1.06,
-      "Barkskin": 0.54,
-      "Regrowth": 0.37,
-      "Faerie Fire": 0.24,
-      "Moonkin Form": 0.13,
-      "Innervate": 0.09
+      "Moonfire": 2.94,
+      "Starfire": 2.42,
+      "Wrath": 1.43,
+      "Entangling Roots": 1.32,
+      "Insect Swarm": 1.25,
+      "Barkskin": 0.57,
+      "Regrowth": 0.46,
+      "Faerie Fire": 0.25,
+      "Innervate": 0.14,
+      "Moonkin Form": 0.14
      },
      "foe_cc": {
-      "Entangling Roots": 9.02,
-      "Starfire Stun": 0.7
+      "Entangling Roots": 9.5,
+      "Starfire Stun": 0.88
      },
      "dmg_share": {
-      "Starfire": 0.4223,
-      "Moonfire": 0.3116,
-      "Insect Swarm": 0.0928,
-      "Thorns": 0.0815,
-      "Wrath": 0.0599,
-      "Entangling Roots": 0.0319
+      "Starfire": 0.4227,
+      "Moonfire": 0.3018,
+      "Insect Swarm": 0.0984,
+      "Thorns": 0.0723,
+      "Wrath": 0.0709,
+      "Entangling Roots": 0.0339
      },
      "own_casts": 0.0,
      "own_casts_by": {
@@ -1212,25 +1531,17 @@
       "druid": 0.0,
       "mage": 0.0
      },
-     "filler_options": 1
+     "filler_options": 3
     }
    ],
    "out_of_reach": [
-    {
-     "talent": "Improved Rejuvenation",
-     "rank": 3,
-     "sources": [
-      "expansions 2 of 3 (3)"
-     ],
-     "why": "needs 7 more points in Restoration below row 4"
-    },
     {
      "talent": "Nature's Swiftness",
      "rank": 1,
      "sources": [
       "expansions 2 of 3 (1)"
      ],
-     "why": "needs 9 more points in Restoration below row 5"
+     "why": "needs 8 more points in Restoration below row 5"
     },
     {
      "talent": "Wild Growth",
@@ -1238,7 +1549,7 @@
      "sources": [
       "tooltip: slows"
      ],
-     "why": "needs 19 more points in Restoration below row 7"
+     "why": "needs 15 more points in Restoration below row 7"
     }
    ],
    "settings": {

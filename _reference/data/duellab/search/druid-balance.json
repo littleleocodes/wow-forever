@@ -3,30 +3,30 @@
  "tree": "Balance",
  "starts": [
   "balance-pvp",
-  "_reference/data/duellab/seeds/druid-balance.json",
-  "_reference/data/duellab/seeds/r2/druid-balance-battleground.json",
-  "_reference/data/duellab/seeds/r2/druid-balance-winner.json"
+  "_reference/data/deep-runs/m1125/pvp-balance-1204/druid-balance.json",
+  "_reference/data/deep-runs/m1125/pvp-balance-1204/druid-balance-battleground.json",
+  "_reference/data/deep-runs/m1125/pvp-balance-1204/druid-balance-winner.json"
  ],
  "history": [
   {
    "step": 0,
-   "from": "_reference/data/duellab/seeds/r2/druid-balance-winner.json",
-   "J": 0.1504,
-   "win": 0.2463,
+   "from": "_reference/data/deep-runs/m1125/pvp-balance-1204/druid-balance-winner.json",
+   "J": 0.1651,
+   "win": 0.2491,
    "alloc": {
-    "Improved Wrath": 5,
-    "Improved Moonfire": 2,
+    "Starlight Wrath": 5,
+    "Moon and Stars": 2,
     "Moonglow": 3,
     "Nature's Majesty": 2,
-    "Nature's Reach": 1,
-    "Improved Entangling Roots": 1,
+    "Nature's Reach": 2,
+    "Improved Entangling Roots": 3,
     "Nature's Splendor": 1,
-    "Improved Starfire": 5,
-    "Vengeance": 3,
+    "Improved Starfire": 2,
+    "Vengeance": 5,
     "Eclipse": 3,
     "Nature's Grace": 1,
-    "Moonfury": 3,
     "Moonkin Form": 1,
+    "Insect Swarm": 1,
     "Furor": 5,
     "Brutal Impact": 2,
     "Feral Instinct": 1,
@@ -34,124 +34,150 @@
     "Feral Charge": 1,
     "Nature's Focus": 5,
     "Natural Shapeshifter": 1,
-    "Insect Swarm": 1,
-    "Naturalist": 2
+    "Naturalist": 2,
+    "Overgrowth": 1
    }
+  },
+  {
+   "step": 1,
+   "move": "2 Brutal Impact + 1 Feral Charge -> 2 Naturalist + 1 Gift of Nature (tier chain)",
+   "J": 0.2127,
+   "win": 0.2852,
+   "gain": 0.0476
+  },
+  {
+   "step": 2,
+   "move": "1 point Improved Entangling Roots -> Naturalist",
+   "J": 0.2206,
+   "win": 0.2907,
+   "gain": 0.0079
+  },
+  {
+   "step": 4,
+   "move": "2 points Nature's Reach -> Genesis",
+   "J": 0.2526,
+   "win": 0.3157,
+   "gain": 0.032
+  },
+  {
+   "step": 9,
+   "move": "2 points Improved Entangling Roots -> Genesis",
+   "J": 0.2691,
+   "win": 0.3278,
+   "gain": 0.0166
   }
  ],
  "final": {
-  "Improved Wrath": 5,
-  "Improved Moonfire": 2,
+  "Starlight Wrath": 5,
+  "Moon and Stars": 2,
   "Moonglow": 3,
   "Nature's Majesty": 2,
-  "Nature's Reach": 1,
-  "Improved Entangling Roots": 1,
   "Nature's Splendor": 1,
-  "Improved Starfire": 5,
-  "Vengeance": 3,
+  "Improved Starfire": 2,
+  "Vengeance": 5,
   "Eclipse": 3,
   "Nature's Grace": 1,
-  "Moonfury": 3,
   "Moonkin Form": 1,
+  "Insect Swarm": 1,
   "Furor": 5,
-  "Brutal Impact": 2,
   "Feral Instinct": 1,
   "Feral Swiftness": 2,
-  "Feral Charge": 1,
   "Nature's Focus": 5,
   "Natural Shapeshifter": 1,
-  "Insect Swarm": 1,
-  "Naturalist": 2
+  "Naturalist": 5,
+  "Overgrowth": 1,
+  "Gift of Nature": 1,
+  "Genesis": 4
  },
- "J": 0.1302,
- "win": 0.2278,
- "margin": -0.3903,
+ "J": 0.2397,
+ "win": 0.3051,
+ "margin": -0.2616,
  "by": {
   "warrior": [
-   0.6917,
-   0.0042,
-   0.1403
+   0.6708,
+   0.0083,
+   0.1254
   ],
   "rogue": [
-   0.1,
+   0.1292,
    0.0,
-   -0.6222
+   -0.4306
   ],
   "priest": [
    0.0,
    0.0,
-   -0.6785
+   -0.6103
   ],
   "hunter": [
-   0.0,
-   0.0,
-   -0.5605
+   0.0458,
+   0.0042,
+   -0.4
   ],
   "warlock": [
-   0.0042,
+   0.0167,
    0.0,
-   -0.8211
+   -0.7544
   ],
   "paladin": [
-   0.2375,
+   0.4583,
    0.0,
-   -0.3857
+   -0.114
   ],
   "shaman": [
-   0.0292,
-   0.0042,
-   -0.4698
+   0.0458,
+   0.0,
+   -0.4151
   ],
   "druid": [
-   0.3625,
+   0.6,
    0.0,
-   -0.2352
+   -0.0338
   ],
   "mage": [
-   0.625,
+   0.7792,
    0.0042,
-   0.1201
+   0.2787
   ]
  },
  "signature": {},
  "gear": null,
  "casts": {
-  "Moonfire": 2.64,
-  "Starfire": 1.75,
-  "Insect Swarm": 1.23,
-  "Wrath": 1.16,
-  "Entangling Roots": 1.1,
-  "Barkskin": 0.54,
-  "Regrowth": 0.36,
-  "Faerie Fire": 0.24,
-  "Moonkin Form": 0.12,
-  "Innervate": 0.1
+  "Moonfire": 2.91,
+  "Starfire": 2.43,
+  "Wrath": 1.43,
+  "Entangling Roots": 1.3,
+  "Insect Swarm": 1.27,
+  "Barkskin": 0.57,
+  "Regrowth": 0.47,
+  "Faerie Fire": 0.25,
+  "Moonkin Form": 0.14,
+  "Innervate": 0.14
  },
  "race": {
   "final": {
-   "J": 0.1302,
-   "win": 0.2278,
-   "margin": -0.3903
+   "J": 0.2397,
+   "win": 0.3051,
+   "margin": -0.2616
   },
   "balance-pvp": {
-   "J": 0.0416,
-   "win": 0.1648,
-   "margin": -0.4928
+   "J": 0.1145,
+   "win": 0.212,
+   "margin": -0.3901
   },
-  "_reference/data/duellab/seeds/druid-balance.json": {
-   "J": 0.0438,
-   "win": 0.1653,
-   "margin": -0.4859
+  "_reference/data/deep-runs/m1125/pvp-balance-1204/druid-balance.json": {
+   "J": 0.1308,
+   "win": 0.2227,
+   "margin": -0.3675
   },
-  "_reference/data/duellab/seeds/r2/druid-balance-battleground.json": {
-   "J": 0.1178,
-   "win": 0.2199,
-   "margin": -0.4084
+  "_reference/data/deep-runs/m1125/pvp-balance-1204/druid-balance-battleground.json": {
+   "J": 0.154,
+   "win": 0.2407,
+   "margin": -0.3471
   },
-  "_reference/data/duellab/seeds/r2/druid-balance-winner.json": {
-   "J": 0.1302,
-   "win": 0.2278,
-   "margin": -0.3903
+  "_reference/data/deep-runs/m1125/pvp-balance-1204/druid-balance-winner.json": {
+   "J": 0.1688,
+   "win": 0.2519,
+   "margin": -0.3322
   }
  },
  "settings": {
@@ -205,7 +231,7 @@
   "signature": [],
   "gear_race": true
  },
- "date": "2026-11-18",
- "round": "r2",
- "minutes": 5.9
+ "date": "2026-12-04",
+ "round": "r3-balance-1204",
+ "minutes": 78.4
 }
