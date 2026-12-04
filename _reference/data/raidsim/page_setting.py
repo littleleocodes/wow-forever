@@ -265,12 +265,56 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
             "results": rows, "left_out": left}
 
 
+CLASSES = ("druid", "hunter", "mage", "paladin", "priest", "rogue", "shaman", "warlock", "warrior")
+
+
+def stale_entries(classes=CLASSES):
+    """{class: {entry: [labels]}}: every page record whose rows were raced in a set whose content (items, enchants, the hunter's bag) has
+    changed since (2026-12-03, re-pin prep; search-improvements 4i: a set change stales every page record that races a build in that set,
+    not only the pick's entry; deep-runs/stale_pages_1201.py made standing). A row with no content_sha is read by the file's sha (LF)."""
+    import hashlib
+    from lf_bytes import bytes_lf
+    out = {}
+    for cls in classes:
+        d = paths.raidsim_dir(cls)
+        for f in sorted(d.glob("*-page.json")) if d.exists() else []:
+            p = json.load(open(f, encoding="utf-8"))
+            for r in p.get("results") or []:
+                g = r.get("gear") or {}
+                gf = ROOT / (g.get("file") or "")
+                if not g.get("file") or not gf.exists():
+                    stale = True
+                elif g.get("content_sha"):
+                    stale = content_sha(gf, list_bag(cls, r.get("spec") or "", g.get("tier") or PAGE_TIER)) != g["content_sha"]
+                else:
+                    stale = hashlib.sha256(bytes_lf(gf)).hexdigest()[:16] != g.get("sha")
+                if stale:
+                    out.setdefault(cls, {}).setdefault(p.get("entry") or f.name[:-len("-page.json")], []).append(r["label"])
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cls")
+    ap.add_argument("cls", nargs="?", help="a class, or none with --list-stale (every class)")
     ap.add_argument("--entry", nargs="*", default=[])
     ap.add_argument("--iterations", type=int, default=10000)
+    ap.add_argument("--list-stale", action="store_true", help="list every stale page record (4i) and exit 1 if any; runs nothing")
+    ap.add_argument("--stale", action="store_true", help="run only the class's stale entries (after a set change, before a render)")
     a = ap.parse_args()
+    if a.list_stale:
+        st = stale_entries((a.cls,) if a.cls else CLASSES)
+        for cls, es in sorted(st.items()):
+            for en, labels in sorted(es.items()):
+                print(f"STALE {cls} {en}: {', '.join(labels)}")
+        print(f"{sum(len(v) for v in st.values())} stale page records")
+        raise SystemExit(1 if st else 0)
+    if not a.cls:
+        ap.error("a class (or --list-stale)")
+    if a.stale:
+        a.entry = sorted((stale_entries((a.cls,)).get(a.cls) or {}))
+        print(f"== {a.cls}: stale entries {a.entry or 'none'}", flush=True)
+        if not a.entry:
+            return
     R.set_game("forever")
     repo = R.repo_path(argparse.Namespace(repo=None))
     for ename, e in R.SPECS[a.cls].items():
