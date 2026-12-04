@@ -1,18 +1,18 @@
 {
  "class": "druid",
  "entry": "balance-dps",
- "date": "2026-12-01",
+ "date": "2026-12-04",
  "setting": "each build in its spec's prebis list's main set",
  "target": "Beast",
  "duration_variation": 15,
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "03b1a2c1e",
+  "commit": "496baf7f1",
   "racials": "off",
   "pet_normalize": true,
-  "patch_hash": "f0e226a0f3a7a656",
+  "patch_hash": "ad349b6565df3bf8",
   "simulator": "wowsims/forever",
-  "client": "1.60.1.71037",
+  "client": null,
   "iterations": 10000,
   "seeds": [
    1,
@@ -24,36 +24,37 @@
    "label": "balance-eclipse-preset-raid",
    "ours": true,
    "spec": "Balance",
+   "talents": "5532223115221301--5053",
    "dps": {
-    "page": 828.29,
-    "seed1": 828.2784145919251,
-    "seed2": 828.3030077788521
+    "page": 873.42,
+    "seed1": 873.5386728893025,
+    "seed2": 873.2937617709304
    },
    "raid_spell_casts": {
-    "9876": 44.2604,
-    "24977": 11.5991,
-    "29166": 0.3222,
-    "9835": 12.8356,
-    "9912": 25.2231
+    "9912": 27.6586,
+    "24977": 11.5328,
+    "9835": 13.9949,
+    "29166": 0.2996,
+    "9876": 43.726
    },
    "raid_casts": {
-    "OtherActionManaGain": 45.9868,
-    "Starfire": 44.2604,
-    "item 272438": 1.0,
-    "Insect Swarm": 11.5991,
-    "Innervate": 0.3222,
-    "Moonfire": 12.8356,
-    "Wrath": 25.2231,
     "item 13968": 1.0,
-    "item 250937": 2.0
+    "Wrath": 27.6586,
+    "Insect Swarm": 11.5328,
+    "OtherActionManaGain": 47.5214,
+    "Moonfire": 13.9949,
+    "Innervate": 0.2996,
+    "item 272438": 1.0,
+    "item 250937": 2.0,
+    "Starfire": 43.726
    },
    "raid_shares": {
-    "Starfire": 0.5573,
-    "Moonfire": 0.1599,
-    "Insect Swarm": 0.1446,
-    "Wrath": 0.1382
+    "Starfire": 0.5218,
+    "Wrath": 0.1676,
+    "Moonfire": 0.1616,
+    "Insect Swarm": 0.149
    },
-   "raid_fp": "f32ce6035f48eafb",
+   "raid_fp": "c1a0d2eca3a1e504",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
     "sha": "2e3931fa71474eec",
@@ -65,31 +66,32 @@
    "label": "balance-moonkin-raid",
    "ours": true,
    "spec": "Balance",
+   "talents": "5532223115201001--5553",
    "dps": {
-    "page": 609.08,
-    "seed1": 608.9264990465025,
-    "seed2": 609.2421585312629
+    "page": 734.83,
+    "seed1": 734.7393035832811,
+    "seed2": 734.9202125326473
    },
    "raid_spell_casts": {
-    "9835": 12.5696,
-    "9912": 74.7731,
-    "24977": 12.0475
+    "24977": 11.4329,
+    "9912": 101.3424,
+    "9835": 14.0698
    },
    "raid_casts": {
-    "item 250937": 2.0,
-    "Moonfire": 12.5696,
+    "item 272438": 1.0,
+    "Insect Swarm": 11.4329,
+    "Wrath": 101.3424,
     "item 13968": 1.0,
-    "Wrath": 74.7731,
-    "Insect Swarm": 12.0475,
-    "OtherActionManaGain": 46.6055,
-    "item 272438": 1.0
+    "Moonfire": 14.0698,
+    "item 250937": 2.0,
+    "OtherActionManaGain": 56.1544
    },
    "raid_shares": {
-    "Wrath": 0.561,
-    "Moonfire": 0.223,
-    "Insect Swarm": 0.216
+    "Wrath": 0.6322,
+    "Moonfire": 0.1915,
+    "Insect Swarm": 0.1763
    },
-   "raid_fp": "3ad42d04508bdd25",
+   "raid_fp": "f026f263606c7227",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
     "sha": "2e3931fa71474eec",
@@ -101,31 +103,37 @@
    "label": "opt-balance-dps-raid-dps",
    "ours": true,
    "spec": "Balance",
+   "talents": "5532223115221101--055302",
    "dps": {
-    "page": 609.08,
-    "seed1": 608.9264990465025,
-    "seed2": 609.2421585312629
+    "page": 809.67,
+    "seed1": 809.6142654256303,
+    "seed2": 809.716858265591
    },
    "raid_spell_casts": {
-    "24977": 12.0475,
-    "9912": 74.7731,
-    "9835": 12.5696
+    "9912": 24.7456,
+    "9876": 39.9952,
+    "9835": 13.9099,
+    "24977": 11.3916,
+    "29166": 0.0214
    },
    "raid_casts": {
-    "OtherActionManaGain": 46.6055,
-    "item 272438": 1.0,
-    "Insect Swarm": 12.0475,
-    "Wrath": 74.7731,
+    "Wrath": 24.7456,
     "item 13968": 1.0,
+    "item 272438": 1.0,
+    "Starfire": 39.9952,
+    "Moonfire": 13.9099,
+    "OtherActionManaGain": 44.2453,
+    "Insect Swarm": 11.3916,
     "item 250937": 2.0,
-    "Moonfire": 12.5696
+    "Innervate": 0.0214
    },
    "raid_shares": {
-    "Wrath": 0.561,
-    "Moonfire": 0.223,
-    "Insect Swarm": 0.216
+    "Starfire": 0.5179,
+    "Moonfire": 0.1751,
+    "Insect Swarm": 0.1595,
+    "Wrath": 0.1475
    },
-   "raid_fp": "50b9c30fcca721d6",
+   "raid_fp": "361f7936a827bf7d",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
     "sha": "2e3931fa71474eec",
@@ -137,36 +145,79 @@
    "label": "sim preset: Moonkin",
    "ours": false,
    "spec": "Balance",
+   "talents": "5532220115001321--5553",
    "dps": {
-    "page": 828.29,
-    "seed1": 828.2784145919251,
-    "seed2": 828.3030077788521
+    "page": 878.8,
+    "seed1": 878.697603978457,
+    "seed2": 878.8951759285936
    },
    "raid_spell_casts": {
-    "24977": 11.5991,
-    "29166": 0.3222,
-    "9876": 44.2604,
-    "9835": 12.8356,
-    "9912": 25.2231
+    "29166": 0.1672,
+    "24977": 11.5276,
+    "9876": 43.8207,
+    "9912": 27.7033,
+    "9835": 14.0103
    },
    "raid_casts": {
-    "Insect Swarm": 11.5991,
-    "item 250937": 2.0,
-    "item 13968": 1.0,
-    "Innervate": 0.3222,
-    "Starfire": 44.2604,
-    "Moonfire": 12.8356,
-    "Wrath": 25.2231,
+    "OtherActionManaGain": 47.5646,
+    "Innervate": 0.1672,
     "item 272438": 1.0,
-    "OtherActionManaGain": 45.9868
+    "item 13968": 1.0,
+    "item 250937": 2.0,
+    "Insect Swarm": 11.5276,
+    "Starfire": 43.8207,
+    "Wrath": 27.7033,
+    "Moonfire": 14.0103
    },
    "raid_shares": {
-    "Starfire": 0.5573,
-    "Moonfire": 0.1599,
-    "Insect Swarm": 0.1446,
-    "Wrath": 0.1382
+    "Starfire": 0.5223,
+    "Wrath": 0.1674,
+    "Moonfire": 0.1614,
+    "Insect Swarm": 0.1489
    },
-   "raid_fp": "a013dd5b64950058",
+   "raid_fp": "d427e96fee78c3a0",
+   "gear": {
+    "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
+    "sha": "2e3931fa71474eec",
+    "content_sha": "6b671b60e56d91ff",
+    "tier": "prebis"
+   }
+  },
+  {
+   "label": "sim preset: Default",
+   "ours": false,
+   "spec": "Balance",
+   "talents": "5532220115001321--5553",
+   "dps": {
+    "page": 878.8,
+    "seed1": 878.697603978457,
+    "seed2": 878.8951759285936
+   },
+   "raid_spell_casts": {
+    "24977": 11.5276,
+    "29166": 0.1672,
+    "9876": 43.8207,
+    "9835": 14.0103,
+    "9912": 27.7033
+   },
+   "raid_casts": {
+    "Insect Swarm": 11.5276,
+    "Innervate": 0.1672,
+    "item 272438": 1.0,
+    "OtherActionManaGain": 47.5646,
+    "Starfire": 43.8207,
+    "item 250937": 2.0,
+    "Moonfire": 14.0103,
+    "Wrath": 27.7033,
+    "item 13968": 1.0
+   },
+   "raid_shares": {
+    "Starfire": 0.5223,
+    "Wrath": 0.1674,
+    "Moonfire": 0.1614,
+    "Insect Swarm": 0.1489
+   },
+   "raid_fp": "9dce8733b59250ae",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
     "sha": "2e3931fa71474eec",

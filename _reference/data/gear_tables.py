@@ -585,9 +585,10 @@ def _page_tiers():
     return (json.load(open(f, encoding="utf-8")).get("rows") or {}) if f.exists() else {}
 
 
-def page_tiers(cls, spec_name):
-    """{dungeon|prebis|bis: {dps, ...}} of a damage pick from raidsim/page-tiers.json (page_tiers.py), or None."""
-    return (_page_tiers().get(f"{cls}|{spec_name}") or {}).get("tiers")
+def page_tiers(cls, spec_name, role=None):
+    """{dungeon|prebis|bis: {dps, ...}} of a damage pick from raidsim/page-tiers.json (page_tiers.py), or None; role "tank": the tank
+    pick's row ({value, ...}: tank value against the page record's reference; 2026-12-04, one simulator per page, the tanks too)."""
+    return (_page_tiers().get(f"{cls}|{spec_name}" + (" (tank)" if role == "tank" else "")) or {}).get("tiers")
 
 
 def lord_diff(L, k, label):
@@ -608,17 +609,22 @@ def lists_section(cls, spec_name, role=None, lacks=None):
         return []
     o = []
     d = {t: L[t]["dps"] for t in LIST_ORDER if t in L and L[t].get("dps")}
-    pt = page_tiers(cls, spec_name) if not role else None
-    if pt:   # (2026-12-01, the audit session's read, finding 1) the one measurement in the page setting; True Pre-BiS is the page number
+    pt = page_tiers(cls, spec_name, role) if role in (None, "tank") else None
+    tank = role == "tank"
+    if tank:   # (2026-12-04) the tank lists' own numbers were never measured on the current simulator: only page_tiers' are shown
+        d = {t: pt[t]["value"] for t in LIST_ORDER if (pt.get(t) or {}).get("value")} if pt else {}
+    elif pt:   # (2026-12-01, the audit session's read, finding 1) the one measurement in the page setting; True Pre-BiS is the page number
         d = {t: pt[t]["dps"] for t in LIST_ORDER if (pt.get(t) or {}).get("dps")}
     if d:
         parts = []
         for t in LIST_ORDER:
             if t in d:
                 gap = f" ({d[t] / d['dungeon'] - 1:+.1%} over Easy Pre-BiS)" if t != "dungeon" and "dungeon" in d else ""
-                parts.append(f"{LIST_NAME[t]} {d[t]:.0f}{gap}")
-        o += ["**This build in each list's set** (" + ("the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the "
-              "top of the page" if pt else "full raid, the same fights, two seeds") + "): " + "; ".join(parts) + ".", ""]
+                parts.append(f"{LIST_NAME[t]} {d[t]:.2f}{gap}" if tank else f"{LIST_NAME[t]} {d[t]:.0f}{gap}")
+        o += ["**This build in each list's set** (" + ("tank value against the page's reference build, the page setting, 10,000 fights "
+              "on two seeds; True Pre-BiS is the page's tank value" if tank else "the page setting, 10,000 fights on two seeds; "
+              "True Pre-BiS is the number at the top of the page" if pt else "full raid, the same fights, two seeds") + "): "
+              + "; ".join(parts) + ".", ""]
     for t in LIST_ORDER:
         if t not in L:
             continue

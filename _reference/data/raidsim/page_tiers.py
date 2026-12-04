@@ -46,6 +46,49 @@ def bench(repo, cfg, tag):
     return {x["label"]: x for x in (json.loads(ln) for ln in r.stdout.splitlines() if ln.startswith("{"))}
 
 
+def tank_row(rec, key, cls, pk, repo, iterations):
+    """(2026-12-04, the narrow re-pin; the Delegator's GO (a): one simulator per page, the tank pages too) a tank pick in its class's three
+    tank list sets (tank-gear.json): True Pre-BiS is the page record's own row (value against the record's reference, made in that set);
+    Easy Pre-BiS and True BiS the same config with the tier's tank set, 10,000 fights, seeds 1 and 2, tank value against the same
+    reference (threat and damage taken per second kept)."""
+    entry = R.SPECS[cls][pk["entry"]]
+    page = json.load(open(paths.raidsim_dir(cls) / f"{pk['entry']}-page.json", encoding="utf-8"))
+    pr = next((x for x in page["results"] if x["label"] == pk["build"]), None)
+    if not pr or not (pr.get("value") or {}).get("page"):
+        raise SystemExit(f"page_tiers: {key}: {pk['build']} has no tank value in {pk['entry']}-page.json")
+    ref = (page.get("reference") or {}).get("new")
+    if not ref:
+        raise SystemExit(f"page_tiers: {key}: {pk['entry']}-page.json holds no reference")
+    if PS.content_sha(ROOT / pr["gear"]["file"], None) != pr["gear"]["content_sha"]:
+        raise SystemExit(f"page_tiers: {key}: {pr['gear']['file']} changed since the page record raced it: run the page record again")
+    tg = json.load(open(HERE / "tank-gear.json", encoding="utf-8"))[cls]
+    tiers = {"prebis": {"value": pr["value"]["page"], "seed1": pr["value"].get("seed1"), "seed2": pr["value"].get("seed2"),
+                        "set": pr["gear"]["file"], "content_sha": pr["gear"]["content_sha"], "target": page.get("target"),
+                        "reference": ref.get("build"), "source": f"the page record ({pk['entry']}-page.json, {page.get('date')})"}}
+    b = {x["id"]: x for x in json.load(open(paths.builds_json("forever", cls), encoding="utf-8"))["builds"]}[pk["build"]]
+    tal = R.talents_string(R.load_trees(repo, cls), R.alloc_of(b))
+    for tier in ("dungeon", "bis"):
+        f = ROOT / ((tg.get(tier) or {}).get("gear") or "")
+        if not (tg.get(tier) or {}).get("gear") or not f.exists():
+            tiers[tier] = {"missing": f"no {LABELS[tier]} tank list set"}
+            continue
+        items = json.load(open(f, encoding="utf-8"))["items"]
+        tt = PS.target_type(cls, {pk["build"]: items})
+        seeds = {}
+        for s in (1, 2):
+            cfg = PS.page_config(cls, pk["entry"], entry, repo, iterations, tt, None)
+            cfg.update(seed=R.sim_seed(s), builds=[{"label": "t", "talents": tal, "gear_json": {"items": items}}])
+            d = bench(repo, cfg, f"{cls}-tank-{tier}-{s}")["t"]
+            seeds[f"seed{s}"] = {"threat": d.get("threat"), "dtps": d.get("dtps"), "value": R.tank_value(d, ref)}
+        v = [x["value"] for x in seeds.values()]
+        tiers[tier] = {"value": round(sum(v) / 2, 5), **seeds, "set": str(f.relative_to(ROOT)).replace("\\", "/"),
+                       "content_sha": PS.content_sha(f, None), "target": tt, "reference": ref.get("build"),
+                       "source": f"page_tiers.py ({rec['made']})"}
+    rec["rows"][key] = {"build": pk["build"], "entry": pk["entry"], "tank": True, "tiers": tiers}
+    print(f"{key}: " + ", ".join(f"{LABELS[t]} {tiers[t].get('value', 'missing')}" for t in ("dungeon", "prebis", "bis")), flush=True)
+    OUT.write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8", newline="\n")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("classes", nargs="*")
@@ -61,7 +104,10 @@ def main():
     for key, row in sorted(table.items()):
         cls, spec = key.split("|")
         pk = row.get("pick") or {}
-        if "(tank)" in key or not pk.get("build") or a.classes and cls not in a.classes:
+        if not pk.get("build") or a.classes and cls not in a.classes:
+            continue
+        if "(tank)" in key:
+            tank_row(rec, key, cls, pk, repo, a.iterations)
             continue
         entry = R.SPECS[cls][pk["entry"]]
         page = json.load(open(paths.raidsim_dir(cls) / f"{pk['entry']}-page.json", encoding="utf-8"))

@@ -2,14 +2,14 @@
  "bm-raid": {
   "class": "hunter",
   "fights": 10000,
-  "commit": "03b1a2c1e",
+  "commit": "496baf7f1",
   "sim": {
    "repo": "~/.wow-forever-tools/wowsims-forever",
    "racials": "off",
    "pet_normalize": true,
-   "patch_hash": "125d59c4f975f5df",
+   "patch_hash": "ad349b6565df3bf8",
    "simulator": "wowsims/forever",
-   "client": "1.60.1.71037"
+   "client": null
   },
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\turret_hawk.apl.json",
@@ -27,8 +27,7 @@
     "quiverBonus": "AncientSinewWrappedLamina",
     "ammo": "ThoriumHeadedArrow",
     "petType": "Raptor",
-    "petUptime": 1,
-    "petAttackSpeed": "FasterAttackII"
+    "petUptime": 1
    }
   },
   "builds": {
@@ -39,86 +38,128 @@
   },
   "dps": {
    "ours|ours|mm-hawk-raid": {
-    "1": 863.05,
-    "2": 863.51
+    "1": 934.31,
+    "2": 934.21
    },
    "ours|ours|beast-mastery-ml-raid": {
-    "1": 887.31,
-    "2": 886.67
+    "1": 969.65,
+    "2": 969.54
    },
    "ours|ours|beast-marks-ml-raid": {
-    "1": 885.5,
-    "2": 885.39
+    "1": 969.65,
+    "2": 968.78
    },
    "ours|ours|up:bm": {
-    "1": 881.23,
-    "2": 880.6
+    "1": 963.39,
+    "2": 963.27
    },
    "turret_hawk|ours|mm-hawk-raid": {
-    "1": 863.05,
-    "2": 863.51
+    "1": 934.31,
+    "2": 934.21
    },
    "turret_hawk|ours|beast-mastery-ml-raid": {
-    "1": 887.31,
-    "2": 886.67
+    "1": 969.65,
+    "2": 969.54
    },
    "turret_hawk|ours|beast-marks-ml-raid": {
-    "1": 885.5,
-    "2": 885.39
+    "1": 969.65,
+    "2": 968.78
    },
    "turret_hawk|ours|up:bm": {
-    "1": 881.23,
-    "2": 880.6
+    "1": 963.39,
+    "2": 963.27
+   },
+   "turret_hawk|ours|mm-hawk-raid|upstream rule": {
+    "1": 934.31,
+    "2": 934.21
+   },
+   "turret_hawk|ours|beast-mastery-ml-raid|upstream rule": {
+    "1": 969.65,
+    "2": 969.54
+   },
+   "turret_hawk|ours|beast-marks-ml-raid|upstream rule": {
+    "1": 969.65,
+    "2": 968.78
+   },
+   "turret_hawk|ours|up:bm|upstream rule": {
+    "1": 963.39,
+    "2": 963.27
    },
    "ours|up:bm|mm-hawk-raid": {
-    "1": 863.04,
-    "2": 863.9
+    "1": 931.73,
+    "2": 931.66
    },
    "ours|up:bm|beast-mastery-ml-raid": {
-    "1": 885.59,
-    "2": 886.44
+    "1": 965.39,
+    "2": 966.0
    },
    "ours|up:bm|beast-marks-ml-raid": {
-    "1": 884.62,
-    "2": 884.19
+    "1": 962.78,
+    "2": 962.52
    },
    "ours|up:bm|up:bm": {
-    "1": 879.53,
-    "2": 880.36
+    "1": 959.13,
+    "2": 959.73
    },
    "turret_hawk|up:bm|mm-hawk-raid": {
-    "1": 863.04,
-    "2": 863.9
+    "1": 931.73,
+    "2": 931.66
    },
    "turret_hawk|up:bm|beast-mastery-ml-raid": {
-    "1": 885.59,
-    "2": 886.44
+    "1": 965.39,
+    "2": 966.0
    },
    "turret_hawk|up:bm|beast-marks-ml-raid": {
-    "1": 884.62,
-    "2": 884.19
+    "1": 962.78,
+    "2": 962.52
    },
    "turret_hawk|up:bm|up:bm": {
-    "1": 879.53,
-    "2": 880.36
+    "1": 959.13,
+    "2": 959.73
+   },
+   "turret_hawk|up:bm|mm-hawk-raid|upstream rule": {
+    "1": 931.73,
+    "2": 931.66
+   },
+   "turret_hawk|up:bm|beast-mastery-ml-raid|upstream rule": {
+    "1": 965.39,
+    "2": 966.0
+   },
+   "turret_hawk|up:bm|beast-marks-ml-raid|upstream rule": {
+    "1": 962.78,
+    "2": 962.52
+   },
+   "turret_hawk|up:bm|up:bm|upstream rule": {
+    "1": 959.13,
+    "2": 959.73
    }
   },
   "our_best": "ours|ours|beast-mastery-ml-raid",
   "best": "ours|ours|beast-mastery-ml-raid",
+  "lint": {
+   "turret_hawk": {
+    "hidden": [],
+    "absent": [],
+    "unresolved": []
+   }
+  },
+  "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both",
   "gain": 0.0,
+  "best_any_rule": "ours|ours|beast-mastery-ml-raid",
+  "gain_any_rule": 0.0,
   "note": ""
  },
  "mm-raid": {
   "class": "hunter",
   "fights": 10000,
-  "commit": "03b1a2c1e",
+  "commit": "496baf7f1",
   "sim": {
    "repo": "~/.wow-forever-tools/wowsims-forever",
    "racials": "off",
    "pet_normalize": true,
-   "patch_hash": "125d59c4f975f5df",
+   "patch_hash": "ad349b6565df3bf8",
    "simulator": "wowsims/forever",
-   "client": "1.60.1.71037"
+   "client": null
   },
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\mm-raid-raid.apl.json",
@@ -141,54 +182,92 @@
   },
   "dps": {
    "ours|ours|bm-mm-raid": {
-    "1": 864.13,
-    "2": 864.7
+    "1": 927.28,
+    "2": 927.42
    },
    "ours|ours|bm-mm-full-buffs-raid": {
-    "1": 839.02,
-    "2": 839.27
+    "1": 889.11,
+    "2": 889.51
    },
    "ours|ours|opt-mm-raid-raid-dps": {
-    "1": 815.44,
-    "2": 815.07
+    "1": 882.27,
+    "2": 882.48
    },
    "ours|ours|marksmanship-ml-raid": {
-    "1": 956.37,
-    "2": 956.49
+    "1": 999.67,
+    "2": 999.94
    },
    "turret|ours|bm-mm-raid": {
-    "1": 830.22,
-    "2": 830.07
+    "1": 880.04,
+    "2": 879.76
    },
    "turret|ours|bm-mm-full-buffs-raid": {
-    "1": 839.42,
-    "2": 839.48
+    "1": 888.91,
+    "2": 889.09
    },
    "turret|ours|opt-mm-raid-raid-dps": {
-    "1": 815.0,
-    "2": 815.35
+    "1": 881.85,
+    "2": 882.23
    },
    "turret|ours|marksmanship-ml-raid": {
-    "1": 948.66,
-    "2": 948.61
+    "1": 996.41,
+    "2": 996.58
+   },
+   "turret|ours|bm-mm-raid|upstream rule": {
+    "1": 880.04,
+    "2": 879.76
+   },
+   "turret|ours|bm-mm-full-buffs-raid|upstream rule": {
+    "1": 888.91,
+    "2": 889.09
+   },
+   "turret|ours|opt-mm-raid-raid-dps|upstream rule": {
+    "1": 881.85,
+    "2": 882.23
+   },
+   "turret|ours|marksmanship-ml-raid|upstream rule": {
+    "1": 996.41,
+    "2": 996.58
    }
   },
   "our_best": "ours|ours|marksmanship-ml-raid",
   "best": "ours|ours|marksmanship-ml-raid",
+  "lint": {
+   "turret": {
+    "hidden": [],
+    "absent": [
+     {
+      "line": "priorityList[4]",
+      "action": "sequence",
+      "spell": 1293527,
+      "talent": "Summon Hawk",
+      "builds_lacking": [
+       "bm-mm-full-buffs-raid",
+       "marksmanship-ml-raid",
+       "opt-mm-raid-raid-dps"
+      ]
+     }
+    ],
+    "unresolved": []
+   }
+  },
+  "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both",
   "gain": 0.0,
+  "best_any_rule": "ours|ours|marksmanship-ml-raid",
+  "gain_any_rule": 0.0,
   "note": ""
  },
  "mm-lonewolf-raid": {
   "class": "hunter",
   "fights": 10000,
-  "commit": "03b1a2c1e",
+  "commit": "496baf7f1",
   "sim": {
    "repo": "~/.wow-forever-tools/wowsims-forever",
    "racials": "off",
    "pet_normalize": true,
-   "patch_hash": "125d59c4f975f5df",
+   "patch_hash": "ad349b6565df3bf8",
    "simulator": "wowsims/forever",
-   "client": "1.60.1.71037"
+   "client": null
   },
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\turret.apl.json",
@@ -218,102 +297,166 @@
   },
   "dps": {
    "ours|ours|mm-lone-wolf-raid": {
-    "1": 993.83,
-    "2": 992.96
+    "1": 1013.33,
+    "2": 1012.78
    },
    "ours|ours|opt-mm-lonewolf-raid-raid-dps": {
-    "1": 933.07,
-    "2": 933.7
+    "1": 950.12,
+    "2": 949.93
    },
    "ours|ours|marksmanship-ml-raid": {
-    "1": 824.52,
-    "2": 824.22
+    "1": 845.04,
+    "2": 845.22
    },
    "ours|ours|marksmanship-lone-wolf-sim-raid": {
-    "1": 987.68,
-    "2": 987.12
+    "1": 1006.19,
+    "2": 1005.77
    },
    "ours|ours|up:sv": {
-    "1": 840.97,
-    "2": 840.9
+    "1": 857.29,
+    "2": 857.49
    },
    "turret|ours|mm-lone-wolf-raid": {
-    "1": 993.83,
-    "2": 992.96
+    "1": 1013.33,
+    "2": 1012.78
    },
    "turret|ours|opt-mm-lonewolf-raid-raid-dps": {
-    "1": 933.07,
-    "2": 933.7
+    "1": 950.12,
+    "2": 949.93
    },
    "turret|ours|marksmanship-ml-raid": {
-    "1": 824.52,
-    "2": 824.22
+    "1": 845.04,
+    "2": 845.22
    },
    "turret|ours|marksmanship-lone-wolf-sim-raid": {
-    "1": 987.68,
-    "2": 987.12
+    "1": 1006.19,
+    "2": 1005.77
    },
    "turret|ours|up:sv": {
-    "1": 840.97,
-    "2": 840.9
+    "1": 857.29,
+    "2": 857.49
+   },
+   "turret|ours|mm-lone-wolf-raid|upstream rule": {
+    "1": 1013.33,
+    "2": 1012.78
+   },
+   "turret|ours|opt-mm-lonewolf-raid-raid-dps|upstream rule": {
+    "1": 950.12,
+    "2": 949.93
+   },
+   "turret|ours|marksmanship-ml-raid|upstream rule": {
+    "1": 845.04,
+    "2": 845.22
+   },
+   "turret|ours|marksmanship-lone-wolf-sim-raid|upstream rule": {
+    "1": 1006.19,
+    "2": 1005.77
+   },
+   "turret|ours|up:sv|upstream rule": {
+    "1": 857.29,
+    "2": 857.49
    },
    "ours|up:mm|mm-lone-wolf-raid": {
-    "1": 993.83,
-    "2": 992.96
+    "1": 1013.33,
+    "2": 1012.78
    },
    "ours|up:mm|opt-mm-lonewolf-raid-raid-dps": {
-    "1": 933.07,
-    "2": 933.7
+    "1": 950.12,
+    "2": 949.93
    },
    "ours|up:mm|marksmanship-ml-raid": {
-    "1": 824.52,
-    "2": 824.22
+    "1": 845.04,
+    "2": 845.22
    },
    "ours|up:mm|marksmanship-lone-wolf-sim-raid": {
-    "1": 987.68,
-    "2": 987.12
+    "1": 1006.19,
+    "2": 1005.77
    },
    "ours|up:mm|up:sv": {
-    "1": 840.97,
-    "2": 840.9
+    "1": 857.29,
+    "2": 857.49
    },
    "turret|up:mm|mm-lone-wolf-raid": {
-    "1": 993.83,
-    "2": 992.96
+    "1": 1013.33,
+    "2": 1012.78
    },
    "turret|up:mm|opt-mm-lonewolf-raid-raid-dps": {
-    "1": 933.07,
-    "2": 933.7
+    "1": 950.12,
+    "2": 949.93
    },
    "turret|up:mm|marksmanship-ml-raid": {
-    "1": 824.52,
-    "2": 824.22
+    "1": 845.04,
+    "2": 845.22
    },
    "turret|up:mm|marksmanship-lone-wolf-sim-raid": {
-    "1": 987.68,
-    "2": 987.12
+    "1": 1006.19,
+    "2": 1005.77
    },
    "turret|up:mm|up:sv": {
-    "1": 840.97,
-    "2": 840.9
+    "1": 857.29,
+    "2": 857.49
+   },
+   "turret|up:mm|mm-lone-wolf-raid|upstream rule": {
+    "1": 1013.33,
+    "2": 1012.78
+   },
+   "turret|up:mm|opt-mm-lonewolf-raid-raid-dps|upstream rule": {
+    "1": 950.12,
+    "2": 949.93
+   },
+   "turret|up:mm|marksmanship-ml-raid|upstream rule": {
+    "1": 845.04,
+    "2": 845.22
+   },
+   "turret|up:mm|marksmanship-lone-wolf-sim-raid|upstream rule": {
+    "1": 1006.19,
+    "2": 1005.77
+   },
+   "turret|up:mm|up:sv|upstream rule": {
+    "1": 857.29,
+    "2": 857.49
    }
   },
   "our_best": "ours|ours|mm-lone-wolf-raid",
   "best": "ours|ours|mm-lone-wolf-raid",
+  "lint": {
+   "turret": {
+    "hidden": [],
+    "absent": [
+     {
+      "line": "priorityList[4]",
+      "action": "sequence",
+      "spell": 1293527,
+      "talent": "Summon Hawk",
+      "builds_lacking": [
+       "marksmanship-lone-wolf-sim-raid",
+       "marksmanship-ml-raid",
+       "mm-lone-wolf-raid",
+       "opt-mm-lonewolf-raid-raid-dps",
+       "up:sv"
+      ]
+     }
+    ],
+    "unresolved": []
+   }
+  },
+  "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both",
   "gain": 0.0,
+  "best_any_rule": "ours|ours|mm-lone-wolf-raid",
+  "gain_any_rule": 0.0,
   "note": ""
  },
  "melee-dps": {
   "class": "hunter",
   "fights": 10000,
-  "commit": "03b1a2c1e",
+  "commit": "496baf7f1",
   "sim": {
    "repo": "~/.wow-forever-tools/wowsims-forever",
    "racials": "off",
    "pet_normalize": true,
-   "patch_hash": "125d59c4f975f5df",
+   "patch_hash": "ad349b6565df3bf8",
    "simulator": "wowsims/forever",
-   "client": "1.60.1.71037"
+   "client": null
   },
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\melee.apl.json",
@@ -330,8 +473,7 @@
     "quiverBonus": "AncientSinewWrappedLamina",
     "ammo": "ThoriumHeadedArrow",
     "petType": "Raptor",
-    "petUptime": 1,
-    "petAttackSpeed": "FasterAttackII"
+    "petUptime": 1
    }
   },
   "builds": {
@@ -340,122 +482,180 @@
    "survival-raid": "5-005055001-50023023005022213",
    "survival-ml-parse": "5-005035001-050230230150022151",
    "beast-survival-open-raid": "55000005001-005005001-5002302300500211",
-   "up:sv_melee": "53200005001-005005-5302002300500221"
+   "up:sv_melee": "53200005001-005005-5002302300500221"
   },
   "dps": {
    "ours|ours|melee-survival-raid": {
-    "1": 849.7,
-    "2": 850.28
+    "1": 857.78,
+    "2": 858.01
    },
    "ours|ours|opt-melee-dps-raid-dps": {
-    "1": 800.57,
-    "2": 799.2
+    "1": 808.2,
+    "2": 808.78
    },
    "ours|ours|survival-raid": {
-    "1": 811.72,
-    "2": 811.9
+    "1": 820.12,
+    "2": 819.67
    },
    "ours|ours|survival-ml-parse": {
-    "1": 805.71,
-    "2": 806.34
+    "1": 813.91,
+    "2": 813.64
    },
    "ours|ours|beast-survival-open-raid": {
-    "1": 868.48,
-    "2": 867.38
+    "1": 893.34,
+    "2": 894.43
    },
    "ours|ours|up:sv_melee": {
-    "1": 740.96,
-    "2": 740.96
+    "1": 757.95,
+    "2": 758.43
    },
    "melee|ours|melee-survival-raid": {
-    "1": 849.7,
-    "2": 850.28
+    "1": 857.78,
+    "2": 858.01
    },
    "melee|ours|opt-melee-dps-raid-dps": {
-    "1": 800.57,
-    "2": 799.2
+    "1": 808.2,
+    "2": 808.78
    },
    "melee|ours|survival-raid": {
-    "1": 811.72,
-    "2": 811.9
+    "1": 820.12,
+    "2": 819.67
    },
    "melee|ours|survival-ml-parse": {
-    "1": 805.71,
-    "2": 806.34
+    "1": 813.91,
+    "2": 813.64
    },
    "melee|ours|beast-survival-open-raid": {
-    "1": 868.48,
-    "2": 867.38
+    "1": 893.34,
+    "2": 894.43
    },
    "melee|ours|up:sv_melee": {
-    "1": 740.96,
-    "2": 740.96
+    "1": 757.95,
+    "2": 758.43
+   },
+   "melee|ours|melee-survival-raid|upstream rule": {
+    "1": 857.78,
+    "2": 858.01
+   },
+   "melee|ours|opt-melee-dps-raid-dps|upstream rule": {
+    "1": 808.2,
+    "2": 808.78
+   },
+   "melee|ours|survival-raid|upstream rule": {
+    "1": 820.12,
+    "2": 819.67
+   },
+   "melee|ours|survival-ml-parse|upstream rule": {
+    "1": 813.91,
+    "2": 813.64
+   },
+   "melee|ours|beast-survival-open-raid|upstream rule": {
+    "1": 893.34,
+    "2": 894.43
+   },
+   "melee|ours|up:sv_melee|upstream rule": {
+    "1": 757.95,
+    "2": 758.43
    },
    "ours|up:sv_melee|melee-survival-raid": {
-    "1": 811.98,
-    "2": 812.22
+    "1": 841.6,
+    "2": 841.44
    },
    "ours|up:sv_melee|opt-melee-dps-raid-dps": {
-    "1": 770.92,
-    "2": 770.55
+    "1": 800.22,
+    "2": 800.9
    },
    "ours|up:sv_melee|survival-raid": {
-    "1": 779.95,
-    "2": 779.78
+    "1": 808.9,
+    "2": 808.83
    },
    "ours|up:sv_melee|survival-ml-parse": {
-    "1": 775.45,
-    "2": 775.75
+    "1": 805.16,
+    "2": 804.88
    },
    "ours|up:sv_melee|beast-survival-open-raid": {
-    "1": 840.83,
-    "2": 840.66
+    "1": 886.9,
+    "2": 887.16
    },
    "ours|up:sv_melee|up:sv_melee": {
-    "1": 893.98,
-    "2": 893.86
+    "1": 942.1,
+    "2": 941.69
    },
    "melee|up:sv_melee|melee-survival-raid": {
-    "1": 811.98,
-    "2": 812.22
+    "1": 841.6,
+    "2": 841.44
    },
    "melee|up:sv_melee|opt-melee-dps-raid-dps": {
-    "1": 770.92,
-    "2": 770.55
+    "1": 800.22,
+    "2": 800.9
    },
    "melee|up:sv_melee|survival-raid": {
-    "1": 779.95,
-    "2": 779.78
+    "1": 808.9,
+    "2": 808.83
    },
    "melee|up:sv_melee|survival-ml-parse": {
-    "1": 775.45,
-    "2": 775.75
+    "1": 805.16,
+    "2": 804.88
    },
    "melee|up:sv_melee|beast-survival-open-raid": {
-    "1": 840.83,
-    "2": 840.66
+    "1": 886.9,
+    "2": 887.16
    },
    "melee|up:sv_melee|up:sv_melee": {
-    "1": 893.98,
-    "2": 893.86
+    "1": 942.1,
+    "2": 941.69
+   },
+   "melee|up:sv_melee|melee-survival-raid|upstream rule": {
+    "1": 841.6,
+    "2": 841.44
+   },
+   "melee|up:sv_melee|opt-melee-dps-raid-dps|upstream rule": {
+    "1": 800.22,
+    "2": 800.9
+   },
+   "melee|up:sv_melee|survival-raid|upstream rule": {
+    "1": 808.9,
+    "2": 808.83
+   },
+   "melee|up:sv_melee|survival-ml-parse|upstream rule": {
+    "1": 805.16,
+    "2": 804.88
+   },
+   "melee|up:sv_melee|beast-survival-open-raid|upstream rule": {
+    "1": 886.9,
+    "2": 887.16
+   },
+   "melee|up:sv_melee|up:sv_melee|upstream rule": {
+    "1": 942.1,
+    "2": 941.69
    }
   },
   "our_best": "ours|ours|beast-survival-open-raid",
   "best": "ours|up:sv_melee|up:sv_melee",
-  "gain": 0.0299,
+  "lint": {
+   "melee": {
+    "hidden": [],
+    "absent": [],
+    "unresolved": []
+   }
+  },
+  "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both",
+  "gain": 0.0537,
+  "best_any_rule": "ours|up:sv_melee|up:sv_melee",
+  "gain_any_rule": 0.0537,
   "note": ""
  },
  "melee-dps@weave": {
   "class": "hunter",
   "fights": 10000,
-  "commit": "03b1a2c1e",
+  "commit": "496baf7f1",
   "sim": {
    "repo": "~/.wow-forever-tools/wowsims-forever",
    "racials": "off",
    "pet_normalize": true,
-   "patch_hash": "125d59c4f975f5df",
+   "patch_hash": "ad349b6565df3bf8",
    "simulator": "wowsims/forever",
-   "client": "1.60.1.71037"
+   "client": null
   },
   "rotations": {
    "default": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\default.apl.json"
@@ -485,70 +685,142 @@
   },
   "dps": {
    "default|ours|melee-survival-raid": {
-    "1": 892.23,
-    "2": 892.09
+    "1": 903.81,
+    "2": 903.9
    },
    "default|ours|opt-melee-dps-raid-dps": {
-    "1": 849.8,
-    "2": 849.98
+    "1": 861.98,
+    "2": 862.53
    },
    "default|ours|survival-raid": {
-    "1": 854.01,
-    "2": 854.58
+    "1": 866.12,
+    "2": 865.96
    },
    "default|ours|survival-ml-parse": {
-    "1": 794.55,
-    "2": 795.32
+    "1": 794.57,
+    "2": 794.57
    },
    "default|ours|beast-survival-open-raid": {
-    "1": 745.58,
-    "2": 745.56
+    "1": 747.95,
+    "2": 747.29
    },
    "default|ours|up:sv_weave": {
-    "1": 874.92,
-    "2": 875.07
+    "1": 883.8,
+    "2": 884.13
+   },
+   "default|ours|melee-survival-raid|upstream rule": {
+    "1": 903.81,
+    "2": 903.9
+   },
+   "default|ours|opt-melee-dps-raid-dps|upstream rule": {
+    "1": 861.98,
+    "2": 862.53
+   },
+   "default|ours|survival-raid|upstream rule": {
+    "1": 866.12,
+    "2": 865.96
+   },
+   "default|ours|survival-ml-parse|upstream rule": {
+    "1": 794.57,
+    "2": 794.57
+   },
+   "default|ours|beast-survival-open-raid|upstream rule": {
+    "1": 747.95,
+    "2": 747.29
+   },
+   "default|ours|up:sv_weave|upstream rule": {
+    "1": 883.8,
+    "2": 884.13
    },
    "default|up:sv_weave|melee-survival-raid": {
-    "1": 892.23,
-    "2": 892.09
+    "1": 903.81,
+    "2": 903.9
    },
    "default|up:sv_weave|opt-melee-dps-raid-dps": {
-    "1": 849.8,
-    "2": 849.98
+    "1": 861.98,
+    "2": 862.53
    },
    "default|up:sv_weave|survival-raid": {
-    "1": 854.01,
-    "2": 854.58
+    "1": 866.12,
+    "2": 865.96
    },
    "default|up:sv_weave|survival-ml-parse": {
-    "1": 794.55,
-    "2": 795.32
+    "1": 794.57,
+    "2": 794.57
    },
    "default|up:sv_weave|beast-survival-open-raid": {
-    "1": 745.58,
-    "2": 745.56
+    "1": 747.95,
+    "2": 747.29
    },
    "default|up:sv_weave|up:sv_weave": {
-    "1": 874.92,
-    "2": 875.07
+    "1": 883.8,
+    "2": 884.13
+   },
+   "default|up:sv_weave|melee-survival-raid|upstream rule": {
+    "1": 903.81,
+    "2": 903.9
+   },
+   "default|up:sv_weave|opt-melee-dps-raid-dps|upstream rule": {
+    "1": 861.98,
+    "2": 862.53
+   },
+   "default|up:sv_weave|survival-raid|upstream rule": {
+    "1": 866.12,
+    "2": 865.96
+   },
+   "default|up:sv_weave|survival-ml-parse|upstream rule": {
+    "1": 794.57,
+    "2": 794.57
+   },
+   "default|up:sv_weave|beast-survival-open-raid|upstream rule": {
+    "1": 747.95,
+    "2": 747.29
+   },
+   "default|up:sv_weave|up:sv_weave|upstream rule": {
+    "1": 883.8,
+    "2": 884.13
    }
   },
   "our_best": null,
   "best": "default|ours|melee-survival-raid",
+  "lint": {
+   "default": {
+    "hidden": [],
+    "absent": [
+     {
+      "line": "priorityList[10]",
+      "action": "sequence",
+      "spell": 1293527,
+      "talent": "Summon Hawk",
+      "builds_lacking": [
+       "melee-survival-raid",
+       "opt-melee-dps-raid-dps",
+       "survival-ml-parse",
+       "survival-raid",
+       "up:sv_weave"
+      ]
+     }
+    ],
+    "unresolved": []
+   }
+  },
+  "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both",
   "gain": null,
+  "best_any_rule": "default|ours|melee-survival-raid",
+  "gain_any_rule": null,
   "note": "upstream's weave, reported apart"
  },
  "ret-dps": {
   "class": "paladin",
   "fights": 10000,
-  "commit": "03b1a2c1e",
+  "commit": "496baf7f1",
   "sim": {
    "repo": "~/.wow-forever-tools/wowsims-forever",
    "racials": "off",
    "pet_normalize": true,
-   "patch_hash": "125d59c4f975f5df",
+   "patch_hash": "ad349b6565df3bf8",
    "simulator": "wowsims/forever",
-   "client": "1.60.1.71037"
+   "client": null
   },
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\paladin\\ret-dps-raid.apl.json",
@@ -564,82 +836,269 @@
    "retribution-ml-raid": "05013-053020004-1523330100130033",
    "retribution-open-raid": "0502510021-4-14232021201301351",
    "prot-ret-ml-raid": "05005-532001001-0523312100130134",
-   "retribution-unsealed-wrath-raid": "050250002-501-05233011201301351"
+   "retribution-unsealed-wrath-raid": "050250002-501-05233011201301351",
+   "up:unsealed_wrath": "050050002-503-05233011201301351"
   },
   "dps": {
    "ours|ours|ret-raid-dps": {
-    "1": 634.73,
-    "2": 634.6
+    "1": 677.42,
+    "2": 678.46
    },
    "ours|ours|ret-full-buffs-raid": {
-    "1": 641.83,
-    "2": 641.85
+    "1": 687.16,
+    "2": 686.87
    },
    "ours|ours|opt-ret-dps-raid-dps": {
-    "1": 634.73,
-    "2": 634.6
+    "1": 677.42,
+    "2": 678.46
    },
    "ours|ours|retribution-ml-raid": {
-    "1": 641.5,
-    "2": 641.88
+    "1": 686.71,
+    "2": 686.59
    },
    "ours|ours|retribution-open-raid": {
-    "1": 770.08,
-    "2": 770.44
+    "1": 820.45,
+    "2": 821.0
    },
    "ours|ours|prot-ret-ml-raid": {
-    "1": 662.78,
-    "2": 663.03
+    "1": 706.49,
+    "2": 706.29
    },
    "ours|ours|retribution-unsealed-wrath-raid": {
-    "1": 774.56,
-    "2": 774.7
+    "1": 826.87,
+    "2": 827.23
+   },
+   "ours|ours|up:unsealed_wrath": {
+    "1": 850.69,
+    "2": 850.3
    },
    "default|ours|ret-raid-dps": {
-    "1": 633.79,
-    "2": 634.88
+    "1": 677.81,
+    "2": 677.77
    },
    "default|ours|ret-full-buffs-raid": {
-    "1": 641.87,
-    "2": 642.37
+    "1": 686.39,
+    "2": 686.76
    },
    "default|ours|opt-ret-dps-raid-dps": {
-    "1": 633.79,
-    "2": 634.88
+    "1": 677.81,
+    "2": 677.77
    },
    "default|ours|retribution-ml-raid": {
-    "1": 642.0,
-    "2": 642.07
+    "1": 686.6,
+    "2": 686.8
    },
    "default|ours|retribution-open-raid": {
-    "1": 765.57,
-    "2": 765.76
+    "1": 820.81,
+    "2": 820.71
    },
    "default|ours|prot-ret-ml-raid": {
-    "1": 649.93,
-    "2": 650.22
+    "1": 706.41,
+    "2": 706.33
    },
    "default|ours|retribution-unsealed-wrath-raid": {
-    "1": 771.27,
-    "2": 771.23
+    "1": 826.47,
+    "2": 826.9
+   },
+   "default|ours|up:unsealed_wrath": {
+    "1": 850.29,
+    "2": 850.13
+   },
+   "default|ours|ret-raid-dps|upstream rule": {
+    "1": 677.81,
+    "2": 677.77
+   },
+   "default|ours|ret-full-buffs-raid|upstream rule": {
+    "1": 686.39,
+    "2": 686.76
+   },
+   "default|ours|opt-ret-dps-raid-dps|upstream rule": {
+    "1": 677.81,
+    "2": 677.77
+   },
+   "default|ours|retribution-ml-raid|upstream rule": {
+    "1": 686.6,
+    "2": 686.8
+   },
+   "default|ours|retribution-open-raid|upstream rule": {
+    "1": 820.81,
+    "2": 820.71
+   },
+   "default|ours|prot-ret-ml-raid|upstream rule": {
+    "1": 706.41,
+    "2": 706.33
+   },
+   "default|ours|retribution-unsealed-wrath-raid|upstream rule": {
+    "1": 826.47,
+    "2": 826.9
+   },
+   "default|ours|up:unsealed_wrath|upstream rule": {
+    "1": 850.29,
+    "2": 850.13
    }
   },
-  "our_best": "ours|ours|retribution-unsealed-wrath-raid",
-  "best": "ours|ours|retribution-unsealed-wrath-raid",
+  "our_best": "ours|ours|up:unsealed_wrath",
+  "best": "ours|ours|up:unsealed_wrath",
+  "lint": {
+   "default": {
+    "hidden": [],
+    "absent": [
+     {
+      "line": "prepullActions[0]",
+      "action": "itemSwap",
+      "spell": 1310735,
+      "talent": "Unsealed Wrath",
+      "builds_lacking": [
+       "opt-ret-dps-raid-dps",
+       "prot-ret-ml-raid",
+       "ret-full-buffs-raid",
+       "ret-raid-dps",
+       "retribution-ml-raid"
+      ]
+     },
+     {
+      "line": "group \"Move to melee\"[0]",
+      "action": "sequence",
+      "spell": 1310735,
+      "talent": "Unsealed Wrath",
+      "builds_lacking": [
+       "opt-ret-dps-raid-dps",
+       "prot-ret-ml-raid",
+       "ret-full-buffs-raid",
+       "ret-raid-dps",
+       "retribution-ml-raid"
+      ]
+     },
+     {
+      "line": "group \"Move to melee\"[1]",
+      "action": "sequence",
+      "spell": 1310735,
+      "talent": "Unsealed Wrath",
+      "builds_lacking": [
+       "opt-ret-dps-raid-dps",
+       "prot-ret-ml-raid",
+       "ret-full-buffs-raid",
+       "ret-raid-dps",
+       "retribution-ml-raid"
+      ]
+     },
+     {
+      "line": "variable \"MCP twist\"",
+      "action": "its value",
+      "spell": 1310735,
+      "talent": "Unsealed Wrath",
+      "builds_lacking": [
+       "opt-ret-dps-raid-dps",
+       "prot-ret-ml-raid",
+       "ret-full-buffs-raid",
+       "ret-raid-dps",
+       "retribution-ml-raid"
+      ]
+     },
+     {
+      "line": "variable \"Should swap\"",
+      "action": "its value",
+      "spell": 1310735,
+      "talent": "Unsealed Wrath",
+      "builds_lacking": [
+       "opt-ret-dps-raid-dps",
+       "prot-ret-ml-raid",
+       "ret-full-buffs-raid",
+       "ret-raid-dps",
+       "retribution-ml-raid"
+      ]
+     },
+     {
+      "line": "variable \"Should swap to SoR from SoF\"",
+      "action": "its value",
+      "spell": 1311701,
+      "talent": "Unsealed Wrath",
+      "builds_lacking": [
+       "opt-ret-dps-raid-dps",
+       "prot-ret-ml-raid",
+       "ret-full-buffs-raid",
+       "ret-raid-dps",
+       "retribution-ml-raid"
+      ]
+     },
+     {
+      "line": "variable \"Should refresh SoC\"",
+      "action": "its value",
+      "spell": 1310735,
+      "talent": "Unsealed Wrath",
+      "builds_lacking": [
+       "opt-ret-dps-raid-dps",
+       "prot-ret-ml-raid",
+       "ret-full-buffs-raid",
+       "ret-raid-dps",
+       "retribution-ml-raid"
+      ]
+     },
+     {
+      "line": "variable \"Should refresh SoR\"",
+      "action": "its value",
+      "spell": 1310735,
+      "talent": "Unsealed Wrath",
+      "builds_lacking": [
+       "opt-ret-dps-raid-dps",
+       "prot-ret-ml-raid",
+       "ret-full-buffs-raid",
+       "ret-raid-dps",
+       "retribution-ml-raid"
+      ]
+     }
+    ],
+    "unresolved": [
+     {
+      "line": "variable \"Should swap\"",
+      "action": "its value",
+      "spell": 13494
+     },
+     {
+      "line": "variable \"Should swap to SoF\"",
+      "action": "its value",
+      "spell": 1311704
+     },
+     {
+      "line": "variable \"Should refresh SoC\"",
+      "action": "its value",
+      "spell": 1311704
+     },
+     {
+      "line": "variable \"Should refresh SoR\"",
+      "action": "its value",
+      "spell": 1311703
+     },
+     {
+      "line": "variable \"Twist has stopped\"",
+      "action": "its value",
+      "spell": 1311703
+     },
+     {
+      "line": "variable \"Twist has stopped\"",
+      "action": "its value",
+      "spell": 1311704
+     }
+    ]
+   }
+  },
+  "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both",
   "gain": 0.0,
+  "best_any_rule": "ours|ours|up:unsealed_wrath",
+  "gain_any_rule": 0.0,
   "note": ""
  },
  "shockadin-raid": {
   "class": "paladin",
   "fights": 10000,
-  "commit": "03b1a2c1e",
+  "commit": "496baf7f1",
   "sim": {
    "repo": "~/.wow-forever-tools/wowsims-forever",
    "racials": "off",
    "pet_normalize": true,
-   "patch_hash": "125d59c4f975f5df",
+   "patch_hash": "ad349b6565df3bf8",
    "simulator": "wowsims/forever",
-   "client": "1.60.1.71037"
+   "client": null
   },
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\paladin\\shockadin-raid-raid.apl.json",
@@ -655,47 +1114,80 @@
   },
   "dps": {
    "ours|ours|shockadin-open-raid": {
-    "1": 819.7,
-    "2": 820.18
+    "1": 853.26,
+    "2": 852.76
    },
    "ours|ours|shockadin-holy-shock-raid": {
-    "1": 824.7,
-    "2": 824.37
+    "1": 853.96,
+    "2": 854.28
    },
    "ours|ours|up:holy_shock": {
-    "1": 811.39,
-    "2": 810.99
+    "1": 851.15,
+    "2": 851.49
    },
    "holy_shock|ours|shockadin-open-raid": {
-    "1": 808.95,
-    "2": 808.67
+    "1": 815.5,
+    "2": 815.16
    },
    "holy_shock|ours|shockadin-holy-shock-raid": {
-    "1": 808.34,
-    "2": 809.31
+    "1": 815.34,
+    "2": 817.02
    },
    "holy_shock|ours|up:holy_shock": {
-    "1": 805.95,
-    "2": 806.74
+    "1": 810.94,
+    "2": 811.87
+   },
+   "holy_shock|ours|shockadin-open-raid|upstream rule": {
+    "1": 815.5,
+    "2": 815.16
+   },
+   "holy_shock|ours|shockadin-holy-shock-raid|upstream rule": {
+    "1": 815.34,
+    "2": 817.02
+   },
+   "holy_shock|ours|up:holy_shock|upstream rule": {
+    "1": 810.94,
+    "2": 811.87
    }
   },
   "our_best": "ours|ours|shockadin-holy-shock-raid",
   "best": "ours|ours|shockadin-holy-shock-raid",
+  "lint": {
+   "holy_shock": {
+    "hidden": [],
+    "absent": [],
+    "unresolved": [
+     {
+      "line": "variable \"Should swap\"",
+      "action": "its value",
+      "spell": 13494
+     },
+     {
+      "line": "variable \"Is using Seal of Righteousness\"",
+      "action": "its value",
+      "spell": 13494
+     }
+    ]
+   }
+  },
+  "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both",
   "gain": 0.0,
+  "best_any_rule": "ours|ours|shockadin-holy-shock-raid",
+  "gain_any_rule": 0.0,
   "note": "the Holy Shock rotation's itemSwap lines (the Manual Crowd Pummeler) do nothing here"
  },
  "_open": "2026-11-20 (search-improvements 0p): every upstream hunter rotation scores 360-500 DPS here on every build and option set, against 800-960 under ours: a conversion or setup gap, not a verdict; the hunter's talents were raced fairly (under our rotations), its rotations not. The paladin's rotations ran normally (the Holy Shock one without its Manual Crowd Pummeler swap).",
  "survival-pet-raid": {
   "class": "hunter",
   "fights": 10000,
-  "commit": "03b1a2c1e",
+  "commit": "496baf7f1",
   "sim": {
    "repo": "~/.wow-forever-tools/wowsims-forever",
    "racials": "off",
    "pet_normalize": true,
-   "patch_hash": "125d59c4f975f5df",
+   "patch_hash": "ad349b6565df3bf8",
    "simulator": "wowsims/forever",
-   "client": "1.60.1.71037"
+   "client": null
   },
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\hunter\\upstream\\melee.apl.json",
@@ -708,42 +1200,131 @@
     "petType": "Raptor",
     "petUptime": 1,
     "petAttackSpeed": "FasterAttackII"
+   },
+   "up:sv_melee": {
+    "quiverBonus": "AncientSinewWrappedLamina",
+    "ammo": "ThoriumHeadedArrow",
+    "petType": "Raptor",
+    "petUptime": 1
    }
   },
   "builds": {
    "survival-raptor-raid": "53200005001-004-500230230050022151",
    "melee-survival-raid": "5-005005001-500230230250222151",
-   "up:sv_melee": "53200005001-005005-5302002300500221"
+   "beast-survival-sv-melee-preset-raid": "53200005001-005005-5302002300500221",
+   "up:sv_melee": "53200005001-005005-5002302300500221"
   },
   "dps": {
    "ours|ours|survival-raptor-raid": {
-    "1": 889.75,
-    "2": 890.45
+    "1": 957.04,
+    "2": 956.54
    },
    "ours|ours|melee-survival-raid": {
-    "1": 811.98,
-    "2": 812.22
+    "1": 846.3,
+    "2": 846.13
+   },
+   "ours|ours|beast-survival-sv-melee-preset-raid": {
+    "1": 958.58,
+    "2": 958.18
    },
    "ours|ours|up:sv_melee": {
-    "1": 893.98,
-    "2": 893.86
+    "1": 958.58,
+    "2": 958.18
    },
    "melee|ours|survival-raptor-raid": {
-    "1": 889.75,
-    "2": 890.45
+    "1": 957.04,
+    "2": 956.54
    },
    "melee|ours|melee-survival-raid": {
-    "1": 811.98,
-    "2": 812.22
+    "1": 846.3,
+    "2": 846.13
+   },
+   "melee|ours|beast-survival-sv-melee-preset-raid": {
+    "1": 958.58,
+    "2": 958.18
    },
    "melee|ours|up:sv_melee": {
-    "1": 893.98,
-    "2": 893.86
+    "1": 958.58,
+    "2": 958.18
+   },
+   "melee|ours|survival-raptor-raid|upstream rule": {
+    "1": 957.04,
+    "2": 956.54
+   },
+   "melee|ours|melee-survival-raid|upstream rule": {
+    "1": 846.3,
+    "2": 846.13
+   },
+   "melee|ours|beast-survival-sv-melee-preset-raid|upstream rule": {
+    "1": 958.58,
+    "2": 958.18
+   },
+   "melee|ours|up:sv_melee|upstream rule": {
+    "1": 958.58,
+    "2": 958.18
+   },
+   "ours|up:sv_melee|survival-raptor-raid": {
+    "1": 957.04,
+    "2": 956.54
+   },
+   "ours|up:sv_melee|melee-survival-raid": {
+    "1": 846.3,
+    "2": 846.13
+   },
+   "ours|up:sv_melee|beast-survival-sv-melee-preset-raid": {
+    "1": 958.58,
+    "2": 958.18
+   },
+   "ours|up:sv_melee|up:sv_melee": {
+    "1": 958.58,
+    "2": 958.18
+   },
+   "melee|up:sv_melee|survival-raptor-raid": {
+    "1": 957.04,
+    "2": 956.54
+   },
+   "melee|up:sv_melee|melee-survival-raid": {
+    "1": 846.3,
+    "2": 846.13
+   },
+   "melee|up:sv_melee|beast-survival-sv-melee-preset-raid": {
+    "1": 958.58,
+    "2": 958.18
+   },
+   "melee|up:sv_melee|up:sv_melee": {
+    "1": 958.58,
+    "2": 958.18
+   },
+   "melee|up:sv_melee|survival-raptor-raid|upstream rule": {
+    "1": 957.04,
+    "2": 956.54
+   },
+   "melee|up:sv_melee|melee-survival-raid|upstream rule": {
+    "1": 846.3,
+    "2": 846.13
+   },
+   "melee|up:sv_melee|beast-survival-sv-melee-preset-raid|upstream rule": {
+    "1": 958.58,
+    "2": 958.18
+   },
+   "melee|up:sv_melee|up:sv_melee|upstream rule": {
+    "1": 958.58,
+    "2": 958.18
    }
   },
-  "our_best": "ours|ours|up:sv_melee",
-  "best": "ours|ours|up:sv_melee",
+  "our_best": "ours|ours|beast-survival-sv-melee-preset-raid",
+  "best": "ours|ours|beast-survival-sv-melee-preset-raid",
+  "lint": {
+   "melee": {
+    "hidden": [],
+    "absent": [],
+    "unresolved": []
+   }
+  },
+  "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both",
   "gain": 0.0,
+  "best_any_rule": "ours|ours|beast-survival-sv-melee-preset-raid",
+  "gain_any_rule": 0.0,
   "note": ""
  }
 }

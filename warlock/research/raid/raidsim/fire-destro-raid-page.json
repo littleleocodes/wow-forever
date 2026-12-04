@@ -1,18 +1,18 @@
 {
  "class": "warlock",
  "entry": "fire-destro-raid",
- "date": "2026-12-01",
+ "date": "2026-12-04",
  "setting": "each build in its spec's prebis list's main set",
  "target": "Beast",
  "duration_variation": 15,
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "03b1a2c1e",
+  "commit": "496baf7f1",
   "racials": "off",
   "pet_normalize": true,
-  "patch_hash": "f0e226a0f3a7a656",
+  "patch_hash": "ad349b6565df3bf8",
   "simulator": "wowsims/forever",
-  "client": "1.60.1.71037",
+  "client": null,
   "iterations": 10000,
   "seeds": [
    1,
@@ -24,6 +24,7 @@
    "label": "destruction-fire-raid",
    "ours": true,
    "spec": "Hybrid Affliction/Destruction",
+   "talents": "25500010135-0050203001-0550004103",
    "dps": {
     "page": 790.78,
     "seed1": 790.7128932160388,
@@ -31,30 +32,30 @@
    },
    "raid_spell_casts": {
     "17923": 1.2158,
-    "11713": 2.0804,
-    "11689": 13.3975,
     "603": 2.3989,
-    "18871": 10.8505,
-    "11672": 10.2422,
-    "11661": 42.2174,
+    "11668": 11.3635,
+    "11689": 13.3975,
     "1311680": 1.0107,
-    "11668": 11.3635
+    "11713": 2.0804,
+    "11672": 10.2422,
+    "18871": 10.8505,
+    "11661": 42.2174
    },
    "raid_casts": {
-    "item 13968": 1.0,
     "Searing Pain": 1.2158,
-    "Bane of Agony": 2.0804,
-    "Life Tap": 13.3975,
-    "Bane of Doom": 2.3989,
-    "Shadowburn": 10.8505,
-    "Major Mana Potion": 2.0,
-    "Corruption": 10.2422,
-    "Demonic Rune": 1.9016,
-    "Shadow Bolt": 42.2174,
     "OtherActionManaGain": 53.373,
-    "Curse of the Elements": 1.0107,
+    "Bane of Doom": 2.3989,
     "Immolate": 11.3635,
-    "item 272438": 1.0
+    "Life Tap": 13.3975,
+    "Curse of the Elements": 1.0107,
+    "Bane of Agony": 2.0804,
+    "Demonic Rune": 1.9016,
+    "Corruption": 10.2422,
+    "item 13968": 1.0,
+    "item 272438": 1.0,
+    "Major Mana Potion": 2.0,
+    "Shadowburn": 10.8505,
+    "Shadow Bolt": 42.2174
    },
    "raid_shares": {
     "Shadow Bolt": 0.4732,
@@ -66,7 +67,7 @@
     "Demonic Rune": 0.0116,
     "Searing Pain": 0.005
    },
-   "raid_fp": "6620ef2aaa7b69e8",
+   "raid_fp": "4c9b0e2e1e5956c0",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-prebis.gear.json",
     "sha": "5af36ca482c1b3ad",
@@ -78,35 +79,36 @@
    "label": "opt-fire-destro-raid-raid-dps",
    "ours": true,
    "spec": "Hybrid Affliction/Destruction",
+   "talents": "25500000035-2300203001-0550304003",
    "dps": {
     "page": 808.9,
     "seed1": 808.905583576557,
     "seed2": 808.8846226372001
    },
    "raid_spell_casts": {
-    "11661": 50.8595,
-    "1311680": 1.0107,
-    "603": 2.3984,
-    "11672": 10.1273,
-    "11689": 9.8727,
-    "11713": 2.0819,
     "11668": 11.3449,
-    "17923": 1.1957
+    "603": 2.3984,
+    "17923": 1.1957,
+    "1311680": 1.0107,
+    "11661": 50.8595,
+    "11713": 2.0819,
+    "11672": 10.1273,
+    "11689": 9.8727
    },
    "raid_casts": {
-    "Shadow Bolt": 50.8595,
-    "item 13968": 1.0,
-    "Curse of the Elements": 1.0107,
-    "Bane of Doom": 2.3984,
-    "Corruption": 10.1273,
-    "Life Tap": 9.8727,
     "Major Mana Potion": 2.0,
-    "Bane of Agony": 2.0819,
+    "Immolate": 11.3449,
+    "Bane of Doom": 2.3984,
+    "Searing Pain": 1.1957,
+    "Curse of the Elements": 1.0107,
+    "Shadow Bolt": 50.8595,
+    "OtherActionManaGain": 48.6096,
     "item 272438": 1.0,
     "Demonic Rune": 1.7188,
-    "Immolate": 11.3449,
-    "Searing Pain": 1.1957,
-    "OtherActionManaGain": 48.6096
+    "item 13968": 1.0,
+    "Bane of Agony": 2.0819,
+    "Corruption": 10.1273,
+    "Life Tap": 9.8727
    },
    "raid_shares": {
     "Shadow Bolt": 0.5651,
@@ -117,7 +119,7 @@
     "Demonic Rune": 0.0102,
     "Searing Pain": 0.0048
    },
-   "raid_fp": "bd297d41da4bec0e",
+   "raid_fp": "26605de642610e41",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-prebis.gear.json",
     "sha": "5af36ca482c1b3ad",
@@ -129,37 +131,38 @@
    "label": "shadow-bolt-hybrid-fire-open-raid",
    "ours": true,
    "spec": "Hybrid Affliction/Destruction",
+   "talents": "252-0050203001-055031500310035",
    "dps": {
     "page": 859.62,
     "seed1": 860.0336184918593,
-    "seed2": 859.2022308145556
+    "seed2": 859.2022013779238
    },
    "raid_spell_casts": {
-    "603": 2.3911,
-    "11713": 2.047,
-    "11689": 10.0899,
-    "17923": 1.0342,
-    "18932": 15.0935,
     "11668": 11.1314,
     "11672": 10.1777,
+    "11689": 10.0899,
+    "11661": 41.9,
+    "603": 2.3911,
+    "11713": 2.047,
+    "17923": 1.0342,
     "1311680": 1.0107,
-    "11661": 41.9
+    "18932": 15.0935
    },
    "raid_casts": {
-    "OtherActionManaGain": 51.4438,
-    "Bane of Doom": 2.3911,
-    "Bane of Agony": 2.047,
-    "Life Tap": 10.0899,
-    "Searing Pain": 1.0342,
-    "Conflagrate": 15.0935,
-    "Major Mana Potion": 2.0,
     "Immolate": 11.1314,
     "Corruption": 10.1777,
-    "Curse of the Elements": 1.0107,
-    "item 13968": 1.0,
+    "Life Tap": 10.0899,
     "item 272438": 1.0,
     "Demonic Rune": 1.7242,
-    "Shadow Bolt": 41.9
+    "Shadow Bolt": 41.9,
+    "item 13968": 1.0,
+    "Major Mana Potion": 2.0,
+    "Bane of Doom": 2.3911,
+    "Bane of Agony": 2.047,
+    "Searing Pain": 1.0342,
+    "OtherActionManaGain": 51.4438,
+    "Curse of the Elements": 1.0107,
+    "Conflagrate": 15.0935
    },
    "raid_shares": {
     "Shadow Bolt": 0.4959,
@@ -171,7 +174,7 @@
     "Demonic Rune": 0.0115,
     "Searing Pain": 0.004
    },
-   "raid_fp": "c44593eb5e24e082",
+   "raid_fp": "82e266c7d34726c7",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-prebis.gear.json",
     "sha": "5af36ca482c1b3ad",
@@ -183,46 +186,47 @@
    "label": "sim preset: Demo (Fire Brand)",
    "ours": false,
    "spec": "Demonology",
+   "talents": "011-0305003201220301351-0050055003",
    "dps": {
-    "page": 664.72,
-    "seed1": 664.4988821021418,
-    "seed2": 664.934856396068
+    "page": 679.7,
+    "seed1": 679.4920036251233,
+    "seed2": 679.9173445442035
    },
    "raid_spell_casts": {
-    "11689": 13.4206,
-    "603": 2.3874,
-    "11672": 10.1308,
-    "11668": 11.6125,
-    "11661": 47.9958,
     "11713": 2.3709,
+    "11689": 13.4206,
+    "11672": 10.1308,
+    "603": 2.3874,
+    "11661": 47.9958,
     "17923": 1.2167,
+    "11668": 11.6125,
     "1311680": 1.0432
    },
    "raid_casts": {
-    "Life Tap": 13.4206,
+    "Bane of Agony": 2.3709,
+    "item 272438": 1.0,
     "Demonic Rune": 1.8053,
     "item 13968": 1.0,
-    "Major Mana Potion": 2.0,
-    "Bane of Doom": 2.3874,
+    "Life Tap": 13.4206,
     "Corruption": 10.1308,
-    "item 272438": 1.0,
-    "Immolate": 11.6125,
+    "Bane of Doom": 2.3874,
     "Shadow Bolt": 47.9958,
-    "Bane of Agony": 2.3709,
+    "Major Mana Potion": 2.0,
     "Searing Pain": 1.2167,
+    "Immolate": 11.6125,
     "Curse of the Elements": 1.0432,
     "OtherActionManaGain": 49.9756
    },
    "raid_shares": {
-    "Shadow Bolt": 0.5531,
-    "Immolate": 0.1421,
-    "Corruption": 0.1293,
-    "Bane of Doom": 0.1218,
-    "Bane of Agony": 0.0343,
-    "Demonic Rune": 0.0131,
-    "Searing Pain": 0.0063
+    "Shadow Bolt": 0.5628,
+    "Immolate": 0.139,
+    "Corruption": 0.1265,
+    "Bane of Doom": 0.1191,
+    "Bane of Agony": 0.0336,
+    "Demonic Rune": 0.0128,
+    "Searing Pain": 0.0062
    },
-   "raid_fp": "36c419f817a7ca63",
+   "raid_fp": "eaa6c313023dfc2d",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-demonology-prebis.gear.json",
     "sha": "75b68bf32e56a47f",
@@ -234,46 +238,47 @@
    "label": "sim preset: Demo (Shadow Brand)",
    "ours": false,
    "spec": "Demonology",
+   "talents": "011-0005003231220301351-0550005003",
    "dps": {
-    "page": 703.47,
-    "seed1": 703.3250319060752,
-    "seed2": 703.6069207336861
+    "page": 719.83,
+    "seed1": 719.6954846279276,
+    "seed2": 719.9610440375398
    },
    "raid_spell_casts": {
+    "11713": 2.3709,
+    "17923": 1.2167,
+    "11668": 11.6125,
+    "11689": 13.4206,
     "603": 2.3874,
     "1311680": 1.0432,
     "11672": 10.1308,
-    "11689": 13.4206,
-    "11661": 47.9958,
-    "11713": 2.3709,
-    "11668": 11.6125,
-    "17923": 1.2167
+    "11661": 47.9958
    },
    "raid_casts": {
-    "item 272438": 1.0,
-    "Bane of Doom": 2.3874,
-    "item 13968": 1.0,
-    "Curse of the Elements": 1.0432,
-    "Corruption": 10.1308,
-    "Life Tap": 13.4206,
-    "Shadow Bolt": 47.9958,
-    "Demonic Rune": 1.8053,
     "Bane of Agony": 2.3709,
+    "Searing Pain": 1.2167,
     "Immolate": 11.6125,
-    "OtherActionManaGain": 49.9756,
     "Major Mana Potion": 2.0,
-    "Searing Pain": 1.2167
+    "Life Tap": 13.4206,
+    "Bane of Doom": 2.3874,
+    "Curse of the Elements": 1.0432,
+    "Demonic Rune": 1.8053,
+    "Corruption": 10.1308,
+    "Shadow Bolt": 47.9958,
+    "item 13968": 1.0,
+    "item 272438": 1.0,
+    "OtherActionManaGain": 49.9756
    },
    "raid_shares": {
-    "Shadow Bolt": 0.5691,
-    "Corruption": 0.1331,
-    "Bane of Doom": 0.1271,
-    "Immolate": 0.1172,
-    "Bane of Agony": 0.0351,
-    "Demonic Rune": 0.0124,
-    "Searing Pain": 0.006
+    "Shadow Bolt": 0.5787,
+    "Corruption": 0.1302,
+    "Bane of Doom": 0.1242,
+    "Immolate": 0.1146,
+    "Bane of Agony": 0.0344,
+    "Demonic Rune": 0.0121,
+    "Searing Pain": 0.0058
    },
-   "raid_fp": "b66529ce7480393e",
+   "raid_fp": "cefa5c693b1db0d3",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-demonology-prebis.gear.json",
     "sha": "75b68bf32e56a47f",
@@ -285,39 +290,40 @@
    "label": "sim preset: Destro",
    "ours": false,
    "spec": "Destruction",
+   "talents": "2550002013--0050355103101351",
    "dps": {
     "page": 789.12,
     "seed1": 789.0542318459934,
-    "seed2": 789.1927832424226
+    "seed2": 789.1927394192725
    },
    "raid_spell_casts": {
-    "18871": 10.4038,
-    "11672": 9.9928,
-    "603": 2.3523,
-    "1311680": 1.0907,
-    "11713": 2.3083,
-    "18932": 15.8687,
-    "17923": 1.0595,
-    "11689": 11.8746,
     "11668": 11.1821,
-    "11661": 34.0115
+    "11713": 2.3083,
+    "11661": 34.0115,
+    "17923": 1.0595,
+    "18871": 10.4038,
+    "1311680": 1.0907,
+    "11689": 11.8746,
+    "18932": 15.8687,
+    "11672": 9.9928,
+    "603": 2.3523
    },
    "raid_casts": {
-    "Shadowburn": 10.4038,
     "Major Mana Potion": 2.0,
-    "Corruption": 9.9928,
-    "OtherActionManaGain": 54.9866,
-    "item 13968": 1.0,
-    "Bane of Doom": 2.3523,
-    "item 272438": 1.0,
-    "Curse of the Elements": 1.0907,
-    "Bane of Agony": 2.3083,
-    "Conflagrate": 15.8687,
-    "Demonic Rune": 1.922,
-    "Searing Pain": 1.0595,
-    "Life Tap": 11.8746,
     "Immolate": 11.1821,
-    "Shadow Bolt": 34.0115
+    "Bane of Agony": 2.3083,
+    "Shadow Bolt": 34.0115,
+    "Searing Pain": 1.0595,
+    "Shadowburn": 10.4038,
+    "Curse of the Elements": 1.0907,
+    "Life Tap": 11.8746,
+    "OtherActionManaGain": 54.9866,
+    "Conflagrate": 15.8687,
+    "item 13968": 1.0,
+    "Corruption": 9.9928,
+    "Demonic Rune": 1.922,
+    "Bane of Doom": 2.3523,
+    "item 272438": 1.0
    },
    "raid_shares": {
     "Shadow Bolt": 0.3518,
@@ -330,7 +336,7 @@
     "Demonic Rune": 0.0122,
     "Searing Pain": 0.0053
    },
-   "raid_fp": "10d1f368ab2a1803",
+   "raid_fp": "6972a9a9bb7f331b",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-prebis.gear.json",
     "sha": "f5181ffe3ce9b1e8",
@@ -342,34 +348,35 @@
    "label": "sim preset: SM/Ruin",
    "ours": false,
    "spec": "Affliction",
+   "talents": "2550002013520105--0550205003",
    "dps": {
     "page": 779.13,
     "seed1": 778.5299688930751,
     "seed2": 779.7240843550177
    },
    "raid_spell_casts": {
+    "11661": 49.8207,
+    "11672": 10.3262,
+    "17923": 1.2069,
     "603": 2.402,
     "11713": 2.3667,
-    "11661": 49.8207,
-    "17923": 1.2069,
     "1311680": 1.1045,
-    "11672": 10.3262,
-    "11668": 11.5594,
-    "11689": 12.2058
+    "11689": 12.2058,
+    "11668": 11.5594
    },
    "raid_casts": {
+    "Shadow Bolt": 49.8207,
+    "Major Mana Potion": 2.0,
+    "Corruption": 10.3262,
+    "OtherActionManaGain": 50.1779,
+    "item 272438": 1.0,
+    "Searing Pain": 1.2069,
+    "Demonic Rune": 1.9546,
     "Bane of Doom": 2.402,
     "Bane of Agony": 2.3667,
-    "OtherActionManaGain": 50.1779,
-    "Major Mana Potion": 2.0,
-    "Demonic Rune": 1.9546,
-    "Shadow Bolt": 49.8207,
-    "Searing Pain": 1.2069,
     "Curse of the Elements": 1.1045,
-    "item 272438": 1.0,
-    "Corruption": 10.3262,
-    "Immolate": 11.5594,
-    "Life Tap": 12.2058
+    "Life Tap": 12.2058,
+    "Immolate": 11.5594
    },
    "raid_shares": {
     "Shadow Bolt": 0.5567,
@@ -380,7 +387,7 @@
     "Demonic Rune": 0.0104,
     "Searing Pain": 0.005
    },
-   "raid_fp": "273aabc1e7cf53fc",
+   "raid_fp": "56b9710211556849",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis.gear.json",
     "sha": "76e9282e99d94306",
@@ -392,34 +399,35 @@
    "label": "sim preset: Aff (Wrack)",
    "ours": false,
    "spec": "Affliction",
+   "talents": "25500020135201351-0050203001-05",
    "dps": {
     "page": 702.5,
     "seed1": 701.9275166577415,
     "seed2": 703.0732849753288
    },
    "raid_spell_casts": {
-    "11668": 11.4472,
-    "11713": 2.4579,
     "1311680": 1.1045,
-    "603": 2.3553,
-    "11672": 10.471,
     "11661": 41.4085,
+    "11672": 10.471,
+    "11689": 9.3496,
+    "603": 2.3553,
+    "11668": 11.4472,
     "17923": 1.0978,
-    "11689": 9.3496
+    "11713": 2.4579
    },
    "raid_casts": {
-    "Immolate": 11.4472,
-    "item 272438": 1.0,
-    "Bane of Agony": 2.4579,
-    "Demonic Rune": 1.6917,
     "Curse of the Elements": 1.1045,
-    "Major Mana Potion": 2.0,
-    "Bane of Doom": 2.3553,
-    "Corruption": 10.471,
     "Shadow Bolt": 41.4085,
-    "Searing Pain": 1.0978,
+    "Corruption": 10.471,
     "Life Tap": 9.3496,
-    "OtherActionManaGain": 43.3103
+    "Bane of Doom": 2.3553,
+    "Demonic Rune": 1.6917,
+    "item 272438": 1.0,
+    "Immolate": 11.4472,
+    "Searing Pain": 1.0978,
+    "Major Mana Potion": 2.0,
+    "OtherActionManaGain": 43.3103,
+    "Bane of Agony": 2.4579
    },
    "raid_shares": {
     "Shadow Bolt": 0.4792,
@@ -430,7 +438,7 @@
     "Demonic Rune": 0.0114,
     "Searing Pain": 0.0039
    },
-   "raid_fp": "f3cf7f84148c04f3",
+   "raid_fp": "735e29def05f098f",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis.gear.json",
     "sha": "76e9282e99d94306",

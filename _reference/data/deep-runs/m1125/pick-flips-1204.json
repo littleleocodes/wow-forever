@@ -1,0 +1,531 @@
+{
+ "rows": [
+  {
+   "spec": "druid|Balance",
+   "before": {
+    "build": "balance-eclipse-preset-raid",
+    "entry": "balance-dps",
+    "number": 828.29
+   },
+   "after": {
+    "build": null,
+    "entry": null,
+    "number": null
+   },
+   "change": null,
+   "flip": true
+  },
+  {
+   "spec": "druid|Feral Combat",
+   "before": {
+    "build": "feral-combat-open-raid",
+    "entry": "feral-cat-dps",
+    "number": 1038.88
+   },
+   "after": {
+    "build": "feral-combat-open-raid",
+    "entry": "feral-cat-dps",
+    "number": 1030.6
+   },
+   "change": -0.00797,
+   "flip": false
+  },
+  {
+   "spec": "druid|Feral Combat (tank)",
+   "before": {
+    "build": "feral-combat-bear-preset-tank",
+    "entry": "feral-bear-tank",
+    "number": 1.95663
+   },
+   "after": {
+    "build": "feral-combat-bear-preset-tank",
+    "entry": "feral-bear-tank",
+    "number": 1.93436
+   },
+   "change": -0.01138,
+   "flip": false
+  },
+  {
+   "spec": "hunter|Beast Mastery",
+   "before": {
+    "build": "beast-mastery-ml-raid",
+    "entry": "bm-raid",
+    "number": 974.57
+   },
+   "after": {
+    "build": "beast-mastery-ml-raid",
+    "entry": "bm-raid",
+    "number": 1053.35
+   },
+   "change": 0.08084,
+   "flip": false
+  },
+  {
+   "spec": "hunter|Hybrid Beast Mastery/Marksmanship",
+   "before": {
+    "build": "beast-marks-ml-raid",
+    "entry": "bm-raid",
+    "number": 974.83
+   },
+   "after": {
+    "build": "beast-marks-ml-raid",
+    "entry": "bm-raid",
+    "number": 1052.22
+   },
+   "change": 0.07939,
+   "flip": false
+  },
+  {
+   "spec": "hunter|Hybrid Beast Mastery/Survival",
+   "before": {
+    "build": "beast-survival-sv-melee-preset-raid",
+    "entry": "survival-pet-raid",
+    "number": 998.68
+   },
+   "after": {
+    "build": "beast-survival-sv-melee-preset-raid",
+    "entry": "survival-pet-raid",
+    "number": 1034.83
+   },
+   "change": 0.0362,
+   "flip": false
+  },
+  {
+   "spec": "hunter|Marksmanship",
+   "before": {
+    "build": "mm-lone-wolf-raid",
+    "entry": "mm-lonewolf-raid",
+    "number": 1093.06
+   },
+   "after": {
+    "build": "mm-lone-wolf-raid",
+    "entry": "mm-lonewolf-raid",
+    "number": 1093.06
+   },
+   "change": 0.0,
+   "flip": false
+  },
+  {
+   "spec": "hunter|Survival",
+   "before": {
+    "build": "survival-raptor-raid",
+    "entry": "survival-pet-raid",
+    "number": 1003.15
+   },
+   "after": {
+    "build": "survival-raptor-raid",
+    "entry": "survival-pet-raid",
+    "number": 1048.9
+   },
+   "change": 0.04561,
+   "flip": false
+  },
+  {
+   "spec": "mage|Arcane",
+   "before": {
+    "build": "arcane-fire-raid",
+    "entry": "arcane-dps",
+    "number": 904.16
+   },
+   "after": {
+    "build": "arcane-fire-raid",
+    "entry": "arcane-dps",
+    "number": 908.44
+   },
+   "change": 0.00473,
+   "flip": false
+  },
+  {
+   "spec": "mage|Fire",
+   "before": {
+    "build": "fire-open-raid",
+    "entry": "fire-raid",
+    "number": 944.82
+   },
+   "after": {
+    "build": "fire-open-raid",
+    "entry": "fire-raid",
+    "number": 945.13
+   },
+   "change": 0.00033,
+   "flip": false
+  },
+  {
+   "spec": "mage|Frost",
+   "before": {
+    "build": "frost-ml-raid",
+    "entry": "frost-raid",
+    "number": 852.59
+   },
+   "after": {
+    "build": "frost-ml-raid",
+    "entry": "frost-raid",
+    "number": 853.61
+   },
+   "change": 0.0012,
+   "flip": false
+  },
+  {
+   "spec": "mage|Hybrid Arcane/Frost",
+   "before": {
+    "build": "arcane-frost-open-raid",
+    "entry": "arcane-frost-raid",
+    "number": 758.51
+   },
+   "after": {
+    "build": "arcane-frost-open-raid",
+    "entry": "arcane-frost-raid",
+    "number": 761.82
+   },
+   "change": 0.00436,
+   "flip": false
+  },
+  {
+   "spec": "mage|Hybrid Fire/Frost",
+   "before": {
+    "build": "frostfire-ffb-raid",
+    "entry": "frostfire-raid",
+    "number": 870.64
+   },
+   "after": {
+    "build": "frostfire-ffb-raid",
+    "entry": "frostfire-raid",
+    "number": 870.64
+   },
+   "change": 0.0,
+   "flip": false
+  },
+  {
+   "spec": "paladin|Hybrid Holy/Retribution",
+   "before": {
+    "build": "shockadin-holy-shock-raid",
+    "entry": "shockadin-raid",
+    "number": 923.1
+   },
+   "after": {
+    "build": "shockadin-holy-shock-raid",
+    "entry": "shockadin-raid",
+    "number": 914.42
+   },
+   "change": -0.0094,
+   "flip": false
+  },
+  {
+   "spec": "paladin|Hybrid Protection/Retribution",
+   "before": {
+    "build": "prot-ret-ml-raid",
+    "entry": "ret-dps",
+    "number": 815.65
+   },
+   "after": {
+    "build": "prot-ret-ml-raid",
+    "entry": "ret-dps",
+    "number": 803.37
+   },
+   "change": -0.01506,
+   "flip": false
+  },
+  {
+   "spec": "paladin|Protection (tank)",
+   "before": {
+    "build": "prot-tank",
+    "entry": "prot-tank",
+    "number": 1.00095
+   },
+   "after": {
+    "build": "prot-tank",
+    "entry": "prot-tank",
+    "number": 1.00013
+   },
+   "change": -0.00082,
+   "flip": false
+  },
+  {
+   "spec": "paladin|Retribution",
+   "before": {
+    "build": "retribution-unsealed-wrath-raid",
+    "entry": "ret-dps",
+    "number": 947.81
+   },
+   "after": {
+    "build": "retribution-unsealed-wrath-raid",
+    "entry": "ret-dps",
+    "number": 937.61
+   },
+   "change": -0.01076,
+   "flip": false
+  },
+  {
+   "spec": "priest|Hybrid Discipline/Holy",
+   "before": {
+    "build": "smite-open-raid",
+    "entry": "smite-dps",
+    "number": 668.33
+   },
+   "after": {
+    "build": "smite-open-raid",
+    "entry": "smite-dps",
+    "number": 668.33
+   },
+   "change": 0.0,
+   "flip": false
+  },
+  {
+   "spec": "priest|Shadow",
+   "before": {
+    "build": "shadow-ml-raid",
+    "entry": "shadow-dps",
+    "number": 832.85
+   },
+   "after": {
+    "build": "shadow-ml-raid",
+    "entry": "shadow-dps",
+    "number": 832.35
+   },
+   "change": -0.0006,
+   "flip": false
+  },
+  {
+   "spec": "rogue|Assassination",
+   "before": {
+    "build": "assassination-open-raid",
+    "entry": "assassination-raid",
+    "number": 885.49
+   },
+   "after": {
+    "build": "assassination-open-raid",
+    "entry": "assassination-raid",
+    "number": 917.07
+   },
+   "change": 0.03566,
+   "flip": false
+  },
+  {
+   "spec": "rogue|Combat",
+   "before": {
+    "build": "combat-venom-preset-raid",
+    "entry": "combat-swords-raid",
+    "number": 864.17
+   },
+   "after": {
+    "build": "combat-venom-preset-raid",
+    "entry": "combat-swords-raid",
+    "number": 907.89
+   },
+   "change": 0.05059,
+   "flip": false
+  },
+  {
+   "spec": "rogue|Hybrid Assassination/Combat",
+   "before": {
+    "build": "daggers-split-open-raid",
+    "entry": "combat-daggers-raid",
+    "number": 856.99
+   },
+   "after": {
+    "build": "daggers-split-open-raid",
+    "entry": "combat-daggers-raid",
+    "number": 887.07
+   },
+   "change": 0.0351,
+   "flip": false
+  },
+  {
+   "spec": "rogue|Hybrid Assassination/Subtlety",
+   "before": {
+    "build": "hybrid-assassination-subtlety-open-raid",
+    "entry": "subtlety-raid",
+    "number": 871.15
+   },
+   "after": {
+    "build": "hybrid-assassination-subtlety-open-raid",
+    "entry": "subtlety-raid",
+    "number": 893.61
+   },
+   "change": 0.02578,
+   "flip": false
+  },
+  {
+   "spec": "rogue|Subtlety",
+   "before": {
+    "build": "subtlety-ml-raid",
+    "entry": "subtlety-raid",
+    "number": 892.25
+   },
+   "after": {
+    "build": "subtlety-ml-raid",
+    "entry": "subtlety-raid",
+    "number": 898.67
+   },
+   "change": 0.0072,
+   "flip": false
+  },
+  {
+   "spec": "shaman|Elemental",
+   "before": {
+    "build": "opt-elemental-dps-raid-dps",
+    "entry": "elemental-dps",
+    "number": 857.58
+   },
+   "after": {
+    "build": "opt-elemental-dps-raid-dps",
+    "entry": "elemental-dps",
+    "number": 857.58
+   },
+   "change": 0.0,
+   "flip": false
+  },
+  {
+   "spec": "shaman|Enhancement",
+   "before": {
+    "build": "enhancement-open-raid",
+    "entry": "enhancement-dps",
+    "number": 964.56
+   },
+   "after": {
+    "build": "enhancement-open-raid",
+    "entry": "enhancement-dps",
+    "number": 945.46
+   },
+   "change": -0.0198,
+   "flip": false
+  },
+  {
+   "spec": "shaman|Hybrid Elemental/Enhancement",
+   "before": {
+    "build": "elemental-enhancement-ml-raid",
+    "entry": "enhancement-dps",
+    "number": 953.75
+   },
+   "after": {
+    "build": "elemental-enhancement-ml-raid",
+    "entry": "enhancement-dps",
+    "number": 926.77
+   },
+   "change": -0.02829,
+   "flip": false
+  },
+  {
+   "spec": "warlock|Affliction",
+   "before": {
+    "build": "affliction-wrack-raid",
+    "entry": "affliction-wrack-raid",
+    "number": 1004.91
+   },
+   "after": {
+    "build": "affliction-wrack-raid",
+    "entry": "affliction-wrack-raid",
+    "number": 987.12
+   },
+   "change": -0.0177,
+   "flip": false
+  },
+  {
+   "spec": "warlock|Demonology",
+   "before": {
+    "build": "demonology-ml-raid",
+    "entry": "demonology-raid",
+    "number": 959.99
+   },
+   "after": {
+    "build": "demonology-ml-raid",
+    "entry": "demonology-raid",
+    "number": 986.53
+   },
+   "change": 0.02765,
+   "flip": false
+  },
+  {
+   "spec": "warlock|Destruction",
+   "before": {
+    "build": "destruction-succubus-raid",
+    "entry": "destro-raid",
+    "number": 940.78
+   },
+   "after": {
+    "build": "destruction-succubus-raid",
+    "entry": "destro-raid",
+    "number": 941.16
+   },
+   "change": 0.0004,
+   "flip": false
+  },
+  {
+   "spec": "warlock|Hybrid Affliction/Destruction",
+   "before": {
+    "build": "opt-affliction-raid-raid-dps",
+    "entry": "affliction-raid",
+    "number": 863.55
+   },
+   "after": {
+    "build": "opt-affliction-raid-raid-dps",
+    "entry": "affliction-raid",
+    "number": 864.06
+   },
+   "change": 0.00059,
+   "flip": false
+  },
+  {
+   "spec": "warrior|Arms",
+   "before": {
+    "build": "arms-battle-raid",
+    "entry": "arms-battle-raid",
+    "number": 947.76
+   },
+   "after": {
+    "build": "arms-battle-raid",
+    "entry": "arms-battle-raid",
+    "number": 941.87
+   },
+   "change": -0.00621,
+   "flip": false
+  },
+  {
+   "spec": "warrior|Fury",
+   "before": {
+    "build": "fury-dual-wield-open-raid",
+    "entry": "fury-dw-raid",
+    "number": 995.9
+   },
+   "after": {
+    "build": "fury-dual-wield-open-raid",
+    "entry": "fury-dw-raid",
+    "number": 993.27
+   },
+   "change": -0.00264,
+   "flip": false
+  },
+  {
+   "spec": "warrior|Protection (tank)",
+   "before": {
+    "build": "protection-ml-tank",
+    "entry": "prot-tank",
+    "number": 1.02465
+   },
+   "after": {
+    "build": "protection-ml-tank",
+    "entry": "prot-tank",
+    "number": 1.02284
+   },
+   "change": -0.00177,
+   "flip": false
+  }
+ ],
+ "flips": [
+  {
+   "spec": "druid|Balance",
+   "before": {
+    "build": "balance-eclipse-preset-raid",
+    "entry": "balance-dps",
+    "number": 828.29
+   },
+   "after": {
+    "build": null,
+    "entry": null,
+    "number": null
+   },
+   "change": null,
+   "flip": true
+  }
+ ]
+}

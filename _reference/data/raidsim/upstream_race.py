@@ -54,7 +54,17 @@ def copy_rotations(cls, repo_src):
     names = sorted({r for e in cfg["entries"].values() for r in e["rots"]})
     for n in names:
         src = pathlib.Path(repo_src) / cfg["dir"] / "apls" / f"{n}.apl.json"
-        text = TR.swap_text(json.dumps(json.loads(src.read_text(encoding="utf-8")), indent=1) + "\n", fwd)
+        if src.exists():
+            rot = json.loads(src.read_text(encoding="utf-8"))
+        else:
+            # (2026-12-04, the re-pin to 496baf7f1) upstream ships some rotations as SIML only (the feral cat's adaptive.apl.siml): read
+            # with the bench's -siml2json and given the aura patches, as deep-runs/reconvert_upstream_1204.py and siml_upstream_race do
+            sys.path.insert(0, str(HERE.parent / "deep-runs"))
+            import siml_upstream_race as SU
+            d = SU.siml2json(repo_src, src.with_suffix("").with_suffix(".apl.siml"))
+            rot = (d.get("player") or {}).get("rotation") if "player" in d else d
+            SU.patch_auras(rot)
+        text = TR.swap_text(json.dumps(rot, indent=1) + "\n", fwd)
         (dst / f"{n}.apl.json").write_text(text, encoding="utf-8", newline="")
     readme = dst / "README.md"
     if not readme.exists():

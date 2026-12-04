@@ -15,57 +15,204 @@
    },
    "dps": {
     "ours|arcane-blast-raid": {
-     "1": 692.65,
-     "2": 692.64
+     "1": 711.59,
+     "2": 711.72
     },
     "ours|arcane-open-raid": {
-     "1": 824.87,
-     "2": 825.06
+     "1": 846.45,
+     "2": 846.32
     },
     "ours|arcane-fire-raid": {
-     "1": 828.61,
-     "2": 828.97
+     "1": 850.12,
+     "2": 850.42
     },
     "ours|up:Arcane": {
-     "1": 736.23,
-     "2": 736.61
+     "1": 754.4,
+     "2": 754.9
     },
     "arcane|arcane-blast-raid": {
-     "1": 643.81,
-     "2": 645.23
+     "1": 663.26,
+     "2": 663.38
     },
     "arcane|arcane-open-raid": {
-     "1": 754.43,
-     "2": 754.89
+     "1": 771.3,
+     "2": 771.4
     },
     "arcane|arcane-fire-raid": {
-     "1": 742.67,
-     "2": 744.05
+     "1": 760.26,
+     "2": 760.61
     },
     "arcane|up:Arcane": {
-     "1": 745.48,
-     "2": 745.38
+     "1": 761.63,
+     "2": 762.63
     },
     "arcaneFireFill|arcane-blast-raid": {
-     "1": 692.65,
-     "2": 692.64
+     "1": 720.25,
+     "2": 720.4
     },
     "arcaneFireFill|arcane-open-raid": {
-     "1": 824.87,
-     "2": 825.06
+     "1": 846.45,
+     "2": 846.32
     },
     "arcaneFireFill|arcane-fire-raid": {
-     "1": 828.61,
-     "2": 828.97
+     "1": 859.2,
+     "2": 859.75
     },
     "arcaneFireFill|up:Arcane": {
-     "1": 736.23,
-     "2": 736.61
+     "1": 754.4,
+     "2": 754.9
+    },
+    "arcane|arcane-blast-raid|upstream rule": {
+     "1": 664.41,
+     "2": 665.09
+    },
+    "arcane|arcane-open-raid|upstream rule": {
+     "1": 771.3,
+     "2": 771.4
+    },
+    "arcane|arcane-fire-raid|upstream rule": {
+     "1": 760.26,
+     "2": 760.61
+    },
+    "arcane|up:Arcane|upstream rule": {
+     "1": 761.63,
+     "2": 762.63
+    },
+    "arcaneFireFill|arcane-blast-raid|upstream rule": {
+     "1": 722.34,
+     "2": 721.97
+    },
+    "arcaneFireFill|arcane-open-raid|upstream rule": {
+     "1": 846.45,
+     "2": 846.32
+    },
+    "arcaneFireFill|arcane-fire-raid|upstream rule": {
+     "1": 859.2,
+     "2": 859.75
+    },
+    "arcaneFireFill|up:Arcane|upstream rule": {
+     "1": 754.4,
+     "2": 754.9
     }
    },
    "our_best": "ours|arcane-fire-raid",
-   "best": "ours|arcane-fire-raid",
-   "gain": 0.0
+   "best": "arcaneFireFill|arcane-fire-raid",
+   "lint": {
+    "arcane": {
+     "hidden": [],
+     "absent": [
+      {
+       "line": "priorityList[1]",
+       "action": "autocastOtherCooldowns",
+       "spell": 1326082,
+       "talent": "Arcane Wrath",
+       "builds_lacking": [
+        "arcane-blast-raid"
+       ]
+      },
+      {
+       "line": "priorityList[3]",
+       "action": "strictSequence",
+       "spell": 1326082,
+       "talent": "Arcane Wrath",
+       "builds_lacking": [
+        "arcane-blast-raid"
+       ]
+      }
+     ],
+     "unresolved": [
+      {
+       "line": "group \"Evocation\"[0]",
+       "action": "strictSequence",
+       "spell": 1259705
+      },
+      {
+       "line": "group \"Evocation\"[0]",
+       "action": "strictSequence",
+       "spell": 1270842
+      },
+      {
+       "line": "group \"Evocation\"[1]",
+       "action": "channelSpell",
+       "spell": 1259705
+      },
+      {
+       "line": "group \"Evocation\"[1]",
+       "action": "channelSpell",
+       "spell": 1270842
+      }
+     ]
+    },
+    "arcaneFireFill": {
+     "hidden": [],
+     "absent": [
+      {
+       "line": "priorityList[0]",
+       "action": "cast 18809",
+       "spell": 18809,
+       "talent": "Pyroblast",
+       "builds_lacking": [
+        "arcane-blast-raid",
+        "up:Arcane"
+       ]
+      },
+      {
+       "line": "priorityList[0]",
+       "action": "cast 18809",
+       "spell": 400625,
+       "talent": "Heating Up",
+       "builds_lacking": [
+        "arcane-blast-raid",
+        "up:Arcane"
+       ]
+      },
+      {
+       "line": "priorityList[3]",
+       "action": "autocastOtherCooldowns",
+       "spell": 1326082,
+       "talent": "Arcane Wrath",
+       "builds_lacking": [
+        "arcane-blast-raid"
+       ]
+      },
+      {
+       "line": "priorityList[5]",
+       "action": "strictSequence",
+       "spell": 1326082,
+       "talent": "Arcane Wrath",
+       "builds_lacking": [
+        "arcane-blast-raid"
+       ]
+      }
+     ],
+     "unresolved": [
+      {
+       "line": "group \"Evocation\"[0]",
+       "action": "strictSequence",
+       "spell": 1259705
+      },
+      {
+       "line": "group \"Evocation\"[0]",
+       "action": "strictSequence",
+       "spell": 1270842
+      },
+      {
+       "line": "group \"Evocation\"[1]",
+       "action": "channelSpell",
+       "spell": 1259705
+      },
+      {
+       "line": "group \"Evocation\"[1]",
+       "action": "channelSpell",
+       "spell": 1270842
+      }
+     ]
+    }
+   },
+   "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both",
+   "gain": 0.0108,
+   "best_any_rule": "arcaneFireFill|arcane-fire-raid",
+   "gain_any_rule": 0.0108
   },
   "fire-raid": {
    "fights": 10000,
@@ -81,41 +228,109 @@
    },
    "dps": {
     "ours|fire-raid": {
-     "1": 840.0,
-     "2": 839.26
+     "1": 854.95,
+     "2": 854.72
     },
     "ours|opt-fire-raid-raid-dps": {
-     "1": 828.72,
-     "2": 828.12
+     "1": 845.15,
+     "2": 844.16
     },
     "ours|fire-open-raid": {
-     "1": 871.1,
-     "2": 870.75
+     "1": 886.96,
+     "2": 886.4
     },
     "ours|up:Fire": {
-     "1": 869.58,
-     "2": 869.49
+     "1": 885.12,
+     "2": 884.48
     },
     "deepFire|fire-raid": {
-     "1": 832.24,
-     "2": 832.57
+     "1": 848.7,
+     "2": 849.25
     },
     "deepFire|opt-fire-raid-raid-dps": {
-     "1": 826.49,
-     "2": 825.82
+     "1": 841.92,
+     "2": 841.77
     },
     "deepFire|fire-open-raid": {
-     "1": 865.07,
-     "2": 865.49
+     "1": 879.87,
+     "2": 880.61
     },
     "deepFire|up:Fire": {
-     "1": 863.04,
-     "2": 862.81
+     "1": 877.67,
+     "2": 877.26
+    },
+    "deepFire|fire-raid|upstream rule": {
+     "1": 848.7,
+     "2": 849.25
+    },
+    "deepFire|opt-fire-raid-raid-dps|upstream rule": {
+     "1": 841.92,
+     "2": 841.77
+    },
+    "deepFire|fire-open-raid|upstream rule": {
+     "1": 879.87,
+     "2": 880.61
+    },
+    "deepFire|up:Fire|upstream rule": {
+     "1": 877.67,
+     "2": 877.26
     }
    },
    "our_best": "ours|fire-open-raid",
    "best": "ours|fire-open-raid",
-   "gain": 0.0
+   "lint": {
+    "deepFire": {
+     "hidden": [],
+     "absent": [
+      {
+       "line": "priorityList[5]",
+       "action": "cast 1239700",
+       "spell": 400573,
+       "talent": "Arcane Blast",
+       "builds_lacking": [
+        "fire-raid",
+        "opt-fire-raid-raid-dps"
+       ]
+      },
+      {
+       "line": "priorityList[5]",
+       "action": "cast 1239700",
+       "spell": 1239700,
+       "talent": "Arcane Blast",
+       "builds_lacking": [
+        "fire-raid",
+        "opt-fire-raid-raid-dps"
+       ]
+      }
+     ],
+     "unresolved": [
+      {
+       "line": "group \"Evocation\"[0]",
+       "action": "strictSequence",
+       "spell": 1259705
+      },
+      {
+       "line": "group \"Evocation\"[0]",
+       "action": "strictSequence",
+       "spell": 1270842
+      },
+      {
+       "line": "group \"Evocation\"[1]",
+       "action": "channelSpell",
+       "spell": 1259705
+      },
+      {
+       "line": "group \"Evocation\"[1]",
+       "action": "channelSpell",
+       "spell": 1270842
+      }
+     ]
+    }
+   },
+   "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both",
+   "gain": 0.0,
+   "best_any_rule": "ours|fire-open-raid",
+   "gain_any_rule": 0.0
   },
   "frost-raid": {
    "fights": 10000,
@@ -134,65 +349,174 @@
    },
    "dps": {
     "ours|frost-winters-chill-raid": {
-     "1": 504.17,
-     "2": 504.37
+     "1": 503.7,
+     "2": 503.79
     },
     "ours|frost-fingers-of-frost-raid": {
-     "1": 616.79,
-     "2": 617.13
+     "1": 621.18,
+     "2": 622.41
     },
     "ours|opt-frost-raid-raid-dps": {
-     "1": 592.36,
-     "2": 591.99
+     "1": 596.34,
+     "2": 596.27
     },
     "ours|opt-frost-raid-raid-dps-extwc": {
-     "1": 592.0,
-     "2": 591.7
+     "1": 596.43,
+     "2": 596.21
     },
     "ours|frost-ml-raid": {
-     "1": 792.89,
-     "2": 794.24
+     "1": 801.14,
+     "2": 801.0
     },
     "ours|frost-med-raid": {
-     "1": 790.14,
-     "2": 790.07
+     "1": 793.54,
+     "2": 794.31
     },
     "ours|up:Frost Incin": {
-     "1": 774.28,
-     "2": 774.48
+     "1": 774.5,
+     "2": 775.61
     },
     "frost|frost-winters-chill-raid": {
-     "1": 504.17,
-     "2": 504.37
+     "1": 503.7,
+     "2": 503.79
     },
     "frost|frost-fingers-of-frost-raid": {
-     "1": 616.79,
-     "2": 617.13
+     "1": 621.18,
+     "2": 622.41
     },
     "frost|opt-frost-raid-raid-dps": {
-     "1": 592.36,
-     "2": 591.99
+     "1": 596.34,
+     "2": 596.27
     },
     "frost|opt-frost-raid-raid-dps-extwc": {
-     "1": 592.0,
-     "2": 591.7
+     "1": 596.43,
+     "2": 596.21
     },
     "frost|frost-ml-raid": {
-     "1": 792.89,
-     "2": 794.24
+     "1": 801.14,
+     "2": 801.0
     },
     "frost|frost-med-raid": {
-     "1": 790.14,
-     "2": 790.07
+     "1": 793.54,
+     "2": 794.31
     },
     "frost|up:Frost Incin": {
-     "1": 774.28,
-     "2": 774.48
+     "1": 774.5,
+     "2": 775.61
+    },
+    "frost|frost-winters-chill-raid|upstream rule": {
+     "1": 545.16,
+     "2": 545.05
+    },
+    "frost|frost-fingers-of-frost-raid|upstream rule": {
+     "1": 621.18,
+     "2": 622.41
+    },
+    "frost|opt-frost-raid-raid-dps|upstream rule": {
+     "1": 567.67,
+     "2": 567.72
+    },
+    "frost|opt-frost-raid-raid-dps-extwc|upstream rule": {
+     "1": 575.55,
+     "2": 576.22
+    },
+    "frost|frost-ml-raid|upstream rule": {
+     "1": 801.14,
+     "2": 801.0
+    },
+    "frost|frost-med-raid|upstream rule": {
+     "1": 793.54,
+     "2": 794.31
+    },
+    "frost|up:Frost Incin|upstream rule": {
+     "1": 774.5,
+     "2": 775.61
     }
    },
    "our_best": "ours|frost-ml-raid",
    "best": "ours|frost-ml-raid",
-   "gain": 0.0
+   "lint": {
+    "frost": {
+     "hidden": [],
+     "absent": [
+      {
+       "line": "priorityList[1]",
+       "action": "autocastOtherCooldowns",
+       "spell": 400669,
+       "talent": "Fingers of Frost",
+       "builds_lacking": [
+        "frost-winters-chill-raid"
+       ]
+      },
+      {
+       "line": "priorityList[4]",
+       "action": "cast 10161",
+       "spell": 12579,
+       "talent": "Winter's Chill",
+       "builds_lacking": [
+        "opt-frost-raid-raid-dps",
+        "opt-frost-raid-raid-dps-extwc"
+       ]
+      },
+      {
+       "line": "priorityList[5]",
+       "action": "cast 1240047",
+       "spell": 400669,
+       "talent": "Fingers of Frost",
+       "builds_lacking": [
+        "frost-winters-chill-raid"
+       ]
+      },
+      {
+       "line": "priorityList[6]",
+       "action": "cast 13033",
+       "spell": 1326891,
+       "talent": "Ice Barrier",
+       "builds_lacking": [
+        "frost-fingers-of-frost-raid",
+        "frost-winters-chill-raid",
+        "opt-frost-raid-raid-dps",
+        "opt-frost-raid-raid-dps-extwc"
+       ]
+      },
+      {
+       "line": "group \"AOE\"[0]",
+       "action": "cast 10161",
+       "spell": 400669,
+       "talent": "Fingers of Frost",
+       "builds_lacking": [
+        "frost-winters-chill-raid"
+       ]
+      },
+      {
+       "line": "group \"AOE\"[1]",
+       "action": "cast 1240047",
+       "spell": 400669,
+       "talent": "Fingers of Frost",
+       "builds_lacking": [
+        "frost-winters-chill-raid"
+       ]
+      },
+      {
+       "line": "group \"AOE\"[3]",
+       "action": "cast 13033",
+       "spell": 13033,
+       "talent": "Ice Barrier",
+       "builds_lacking": [
+        "frost-fingers-of-frost-raid",
+        "frost-winters-chill-raid",
+        "opt-frost-raid-raid-dps",
+        "opt-frost-raid-raid-dps-extwc"
+       ]
+      }
+     ],
+     "unresolved": []
+    }
+   },
+   "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both",
+   "gain": 0.0,
+   "best_any_rule": "ours|frost-ml-raid",
+   "gain_any_rule": 0.0
   },
   "frostfire-raid": {
    "fights": 10000,
@@ -208,41 +532,98 @@
    },
    "dps": {
     "ours|frostfire-raid": {
-     "1": 702.27,
-     "2": 701.23
+     "1": 721.36,
+     "2": 721.73
     },
     "ours|frostfire-ml-raid": {
-     "1": 774.75,
-     "2": 775.0
+     "1": 795.23,
+     "2": 795.39
     },
     "ours|frostfire-fingers-of-frost-raid": {
-     "1": 764.48,
-     "2": 764.88
+     "1": 783.74,
+     "2": 784.45
     },
     "ours|frostfire-ffb-raid": {
-     "1": 779.32,
-     "2": 779.68
+     "1": 803.98,
+     "2": 803.21
     },
     "ffb|frostfire-raid": {
-     "1": 702.27,
-     "2": 701.23
+     "1": 721.36,
+     "2": 721.73
     },
     "ffb|frostfire-ml-raid": {
-     "1": 774.75,
-     "2": 775.0
+     "1": 795.23,
+     "2": 795.39
     },
     "ffb|frostfire-fingers-of-frost-raid": {
-     "1": 764.48,
-     "2": 764.88
+     "1": 783.74,
+     "2": 784.45
     },
     "ffb|frostfire-ffb-raid": {
-     "1": 779.32,
-     "2": 779.68
+     "1": 803.98,
+     "2": 803.21
+    },
+    "ffb|frostfire-raid|upstream rule": {
+     "1": 721.36,
+     "2": 721.73
+    },
+    "ffb|frostfire-ml-raid|upstream rule": {
+     "1": 795.23,
+     "2": 795.39
+    },
+    "ffb|frostfire-fingers-of-frost-raid|upstream rule": {
+     "1": 783.74,
+     "2": 784.45
+    },
+    "ffb|frostfire-ffb-raid|upstream rule": {
+     "1": 803.98,
+     "2": 803.21
     }
    },
    "our_best": "ours|frostfire-ffb-raid",
    "best": "ours|frostfire-ffb-raid",
-   "gain": 0.0
+   "lint": {
+    "ffb": {
+     "hidden": [],
+     "absent": [
+      {
+       "line": "priorityList[4]",
+       "action": "cast 10199",
+       "spell": 400669,
+       "talent": "Fingers of Frost",
+       "builds_lacking": [
+        "frostfire-raid"
+       ]
+      }
+     ],
+     "unresolved": [
+      {
+       "line": "group \"Evocation\"[0]",
+       "action": "strictSequence",
+       "spell": 1259705
+      },
+      {
+       "line": "group \"Evocation\"[0]",
+       "action": "strictSequence",
+       "spell": 1270842
+      },
+      {
+       "line": "group \"Evocation\"[1]",
+       "action": "channelSpell",
+       "spell": 1259705
+      },
+      {
+       "line": "group \"Evocation\"[1]",
+       "action": "channelSpell",
+       "spell": 1270842
+      }
+     ]
+    }
+   },
+   "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both",
+   "gain": 0.0,
+   "best_any_rule": "ours|frostfire-ffb-raid",
+   "gain_any_rule": 0.0
   }
  },
  "druid": {
@@ -262,57 +643,366 @@
    },
    "dps": {
     "ours|feral-cat-dps": {
-     "1": 756.88,
-     "2": 756.03
+     "1": 769.61,
+     "2": 770.0
     },
     "ours|opt-feral-cat-dps-raid-dps": {
-     "1": 770.22,
-     "2": 770.45
+     "1": 785.27,
+     "2": 784.96
     },
     "ours|feral-combat-shifting-power-raid": {
-     "1": 915.29,
-     "2": 914.89
+     "1": 940.01,
+     "2": 939.83
     },
     "ours|feral-combat-open-raid": {
-     "1": 931.81,
-     "2": 931.4
+     "1": 957.15,
+     "2": 956.97
     },
     "ours|up:Cat": {
-     "1": 921.14,
-     "2": 920.8
+     "1": 946.06,
+     "2": 945.82
     },
     "ours|up:Hybrid": {
-     "1": 862.12,
-     "2": 861.73
+     "1": 885.23,
+     "2": 885.34
     },
     "adaptive|feral-cat-dps": {
-     "1": 756.88,
-     "2": 756.03
+     "1": 769.61,
+     "2": 770.0
     },
     "adaptive|opt-feral-cat-dps-raid-dps": {
-     "1": 770.22,
-     "2": 770.45
+     "1": 785.27,
+     "2": 784.96
     },
     "adaptive|feral-combat-shifting-power-raid": {
-     "1": 915.29,
-     "2": 914.89
+     "1": 940.01,
+     "2": 939.83
     },
     "adaptive|feral-combat-open-raid": {
-     "1": 931.81,
-     "2": 931.4
+     "1": 957.15,
+     "2": 956.97
     },
     "adaptive|up:Cat": {
-     "1": 921.14,
-     "2": 920.8
+     "1": 946.06,
+     "2": 945.82
     },
     "adaptive|up:Hybrid": {
-     "1": 862.12,
-     "2": 861.73
+     "1": 885.23,
+     "2": 885.34
+    },
+    "adaptive|feral-cat-dps|upstream rule": {
+     "1": 769.61,
+     "2": 770.0
+    },
+    "adaptive|opt-feral-cat-dps-raid-dps|upstream rule": {
+     "1": 785.27,
+     "2": 784.96
+    },
+    "adaptive|feral-combat-shifting-power-raid|upstream rule": {
+     "1": 940.01,
+     "2": 939.83
+    },
+    "adaptive|feral-combat-open-raid|upstream rule": {
+     "1": 957.15,
+     "2": 956.97
+    },
+    "adaptive|up:Cat|upstream rule": {
+     "1": 946.06,
+     "2": 945.82
+    },
+    "adaptive|up:Hybrid|upstream rule": {
+     "1": 885.23,
+     "2": 885.34
     }
    },
    "our_best": "ours|feral-combat-open-raid",
    "best": "ours|feral-combat-open-raid",
-   "gain": 0.0
+   "lint": {
+    "adaptive": {
+     "hidden": [],
+     "absent": [
+      {
+       "line": "priorityList[23]",
+       "action": "cast 9830",
+       "spell": 16966,
+       "talent": "Shredding Attacks",
+       "builds_lacking": [
+        "up:Hybrid"
+       ]
+      },
+      {
+       "line": "priorityList[24]",
+       "action": "cast 9850",
+       "spell": 16966,
+       "talent": "Shredding Attacks",
+       "builds_lacking": [
+        "up:Hybrid"
+       ]
+      },
+      {
+       "line": "variable \"Shifting Power ready\"",
+       "action": "its value",
+       "spell": 1322605,
+       "talent": "Shifting Power",
+       "builds_lacking": [
+        "feral-cat-dps",
+        "opt-feral-cat-dps-raid-dps"
+       ]
+      },
+      {
+       "line": "variable \"Rip due\"",
+       "action": "its value",
+       "spell": 16958,
+       "talent": "Blood Frenzy",
+       "builds_lacking": [
+        "up:Hybrid"
+       ]
+      },
+      {
+       "line": "variable \"Rip due\"",
+       "action": "its value",
+       "spell": 1322605,
+       "talent": "Shifting Power",
+       "builds_lacking": [
+        "feral-cat-dps",
+        "opt-feral-cat-dps-raid-dps"
+       ]
+      },
+      {
+       "line": "variable \"Fight-end Bite is worthwhile\"",
+       "action": "its value",
+       "spell": 1328613,
+       "talent": "Predatory Discipline",
+       "builds_lacking": [
+        "feral-cat-dps",
+        "opt-feral-cat-dps-raid-dps"
+       ]
+      },
+      {
+       "line": "variable \"One more builder funds next-global Rip\"",
+       "action": "its value",
+       "spell": 16966,
+       "talent": "Shredding Attacks",
+       "builds_lacking": [
+        "up:Hybrid"
+       ]
+      },
+      {
+       "line": "variable \"Bite combo points and Rip window\"",
+       "action": "its value",
+       "spell": 16958,
+       "talent": "Blood Frenzy",
+       "builds_lacking": [
+        "up:Hybrid"
+       ]
+      },
+      {
+       "line": "variable \"Bite combo points and Rip window\"",
+       "action": "its value",
+       "spell": 1328613,
+       "talent": "Predatory Discipline",
+       "builds_lacking": [
+        "feral-cat-dps",
+        "opt-feral-cat-dps-raid-dps"
+       ]
+      },
+      {
+       "line": "variable \"Use Ferocity Hybrid tuning\"",
+       "action": "its value",
+       "spell": 16958,
+       "talent": "Blood Frenzy",
+       "builds_lacking": [
+        "up:Hybrid"
+       ]
+      },
+      {
+       "line": "variable \"Use Ferocity Hybrid tuning\"",
+       "action": "its value",
+       "spell": 16966,
+       "talent": "Shredding Attacks",
+       "builds_lacking": [
+        "up:Hybrid"
+       ]
+      },
+      {
+       "line": "variable \"Use Ferocity Hybrid tuning\"",
+       "action": "its value",
+       "spell": 1322605,
+       "talent": "Shifting Power",
+       "builds_lacking": [
+        "feral-cat-dps",
+        "opt-feral-cat-dps-raid-dps"
+       ]
+      },
+      {
+       "line": "variable \"Use Ferocity Hybrid tuning\"",
+       "action": "its value",
+       "spell": 1328613,
+       "talent": "Predatory Discipline",
+       "builds_lacking": [
+        "feral-cat-dps",
+        "opt-feral-cat-dps-raid-dps"
+       ]
+      },
+      {
+       "line": "variable \"Howling Hybrid in a longer fight\"",
+       "action": "its value",
+       "spell": 16958,
+       "talent": "Blood Frenzy",
+       "builds_lacking": [
+        "up:Hybrid"
+       ]
+      },
+      {
+       "line": "variable \"Howling Hybrid in a longer fight\"",
+       "action": "its value",
+       "spell": 16966,
+       "talent": "Shredding Attacks",
+       "builds_lacking": [
+        "up:Hybrid"
+       ]
+      },
+      {
+       "line": "variable \"Howling Hybrid in a longer fight\"",
+       "action": "its value",
+       "spell": 1322605,
+       "talent": "Shifting Power",
+       "builds_lacking": [
+        "feral-cat-dps",
+        "opt-feral-cat-dps-raid-dps"
+       ]
+      },
+      {
+       "line": "variable \"Use the short Claw Bite window\"",
+       "action": "its value",
+       "spell": 16966,
+       "talent": "Shredding Attacks",
+       "builds_lacking": [
+        "up:Hybrid"
+       ]
+      },
+      {
+       "line": "variable \"Bite energy is funded\"",
+       "action": "its value",
+       "spell": 16958,
+       "talent": "Blood Frenzy",
+       "builds_lacking": [
+        "up:Hybrid"
+       ]
+      },
+      {
+       "line": "variable \"Bite energy is funded\"",
+       "action": "its value",
+       "spell": 16966,
+       "talent": "Shredding Attacks",
+       "builds_lacking": [
+        "up:Hybrid"
+       ]
+      }
+     ],
+     "unresolved": [
+      {
+       "line": "priorityList[7]",
+       "action": "cast 768",
+       "spell": 768
+      },
+      {
+       "line": "priorityList[11]",
+       "action": "cast 1259799",
+       "spell": 1259799
+      },
+      {
+       "line": "priorityList[18]",
+       "action": "cast None",
+       "spell": 768
+      },
+      {
+       "line": "priorityList[20]",
+       "action": "cast 9830",
+       "spell": 768
+      },
+      {
+       "line": "priorityList[21]",
+       "action": "cast 9896",
+       "spell": 768
+      },
+      {
+       "line": "priorityList[22]",
+       "action": "cast 9904",
+       "spell": 768
+      },
+      {
+       "line": "priorityList[23]",
+       "action": "cast 9830",
+       "spell": 768
+      },
+      {
+       "line": "priorityList[24]",
+       "action": "cast 9850",
+       "spell": 768
+      },
+      {
+       "line": "variable \"Shifting Power ready\"",
+       "action": "its value",
+       "spell": 768
+      },
+      {
+       "line": "variable \"Final-global Bite\"",
+       "action": "its value",
+       "spell": 768
+      },
+      {
+       "line": "variable \"Ready to return to the main weapon\"",
+       "action": "its value",
+       "spell": 13494
+      },
+      {
+       "line": "variable \"Tea is selected and energy is low\"",
+       "action": "its value",
+       "spell": 768
+      },
+      {
+       "line": "variable \"Fight-end Bite is worthwhile\"",
+       "action": "its value",
+       "spell": 768
+      },
+      {
+       "line": "variable \"Claw can replace Shred\"",
+       "action": "its value",
+       "spell": 768
+      },
+      {
+       "line": "variable \"Innervate can restore needed mana\"",
+       "action": "its value",
+       "spell": 768
+      },
+      {
+       "line": "variable \"Innervate can restore needed mana\"",
+       "action": "its value",
+       "spell": 1270842
+      },
+      {
+       "line": "variable \"Bite combo points and Rip window\"",
+       "action": "its value",
+       "spell": 768
+      },
+      {
+       "line": "variable \"Use Ferocity Hybrid tuning\"",
+       "action": "its value",
+       "spell": 27851
+      },
+      {
+       "line": "variable \"Bleed-immune Bite is ready\"",
+       "action": "its value",
+       "spell": 768
+      }
+     ]
+    }
+   },
+   "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both",
+   "gain": 0.0,
+   "best_any_rule": "ours|feral-combat-open-raid",
+   "gain_any_rule": 0.0
   }
  }
 }

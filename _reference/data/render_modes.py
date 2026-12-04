@@ -713,7 +713,9 @@ def raid_sims(R, ids=None):
         if ids is not None and bid not in ids:
             continue
         d = r.get("d") or {}
-        s = d.get("sim_env") if not r.get("tank") and d.get("sim_env") else d.get("sim")
+        # a tank row's numbers are the race's, unless the page setting holds them (render_rotations: `tank_page`, the env block is then
+        # the <entry>-page.json record; 2026-12-04, the narrow re-pin: the tank footers named the old dummy race's simulator)
+        s = d.get("sim_env") if (not r.get("tank") or d.get("tank_page")) and d.get("sim_env") else d.get("sim")
         if s:
             out.append(s)
     return out

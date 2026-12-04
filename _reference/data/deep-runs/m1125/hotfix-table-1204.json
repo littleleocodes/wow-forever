@@ -1,0 +1,745 @@
+{
+ "made": "2026-12-04",
+ "pin": "496baf7f1",
+ "source": "deep-runs/m1125/hotfix-table-1201.json re-read at the new pin: upstream's commits 03b1a2c1e...496baf7f1 (GitHub compare, 1,025 commits) and the pin's code",
+ "method": "each row that was behind at 03b1a2c1e: its fix found among the commits (sha given) and, where named, read in the pin's code; rows that held or had no effect carried",
+ "rows": [
+  {
+   "id": "balance",
+   "date": "Nov 25",
+   "who": "Druid, Balance",
+   "what": "Balance rework (Starlight Wrath, Moon and Stars, Improved Starfire 2 points, Eclipse Wrath crit, Dreamstate, Moonkin Form +10% Arcane and Nature)",
+   "pages": "Balance",
+   "status_at_pin": "holds",
+   "why": "upstream's Balance rework merged 2026-11-25 (e39c8ba39), after the pin",
+   "evidence_before_pin": [],
+   "evidence_after_pin": [
+    "e39c8ba39 2026-11-25 Merge pull request #1235 from wowsims/druid/balance-rework-114344",
+    "5f0f8192d 2026-11-25 [Core] Review fixes for pushback and the Balance rework",
+    "3694418ed 2026-11-25 Merge remote-tracking branch 'origin/master' into druid/balance-rework-114344",
+    "71fe3573d 2026-11-25 [Druid] Balance EP weights for the reworked talents",
+    "0300ff90a 2026-11-25 [Druid] Balance default talents for the rework",
+    "b57a61d65 2026-11-25 [Druid] Balance rework from push 114344"
+   ],
+   "evidence_1204": "b57a61d65 and the Balance commits of 2026-11-25/26 (rework from push 114344, rotation and gear in defaults.siml)"
+  },
+  {
+   "id": "pet-crit",
+   "date": "Nov 25",
+   "who": "Hunter; Warlock",
+   "what": "pets' melee basic attacks could not crit: fixed; Succubus/Incubus crit",
+   "pages": "pet hunter, demon warlock pages",
+   "status_at_pin": "holds",
+   "why": "the pets' white-swing crit fix merged 2026-11-24 after the pin (680ed6f99); the pin's 11-16 commit took the inherited crit off the pet's white swing",
+   "evidence_before_pin": [
+    "b5a667fd3 2026-11-16 Merge pull request #1060 from wowsims/hunter/live-log-fixes",
+    "7e0e0c2e4 2026-11-16 Take the inherited crit off the hunter pet's white swing"
+   ],
+   "evidence_after_pin": [
+    "e2ac76a12 2026-11-26 [Hunter] Hawks take the owner's whole crit",
+    "680ed6f99 2026-11-24 Merge pull request #1201 from wowsims/hunter/pet-white-crit-autocast",
+    "a543a666d 2026-11-24 Merge branch 'master' of https://github.com/wowsims/forever into hunter/pet-white-crit-autocast",
+    "9c0939c61 2026-11-24 Merge branch 'master' of https://github.com/wowsims/forever into hunter/pet-white-crit-autocast",
+    "a67b8e36d 2026-11-24 hunter: pet white swings take inherited crit, 0.8 s pet autocast, Improved Tracking on None",
+    "9e707a321 2026-11-28 [Docs] Evidence: Lacerate's hit crit, hawk crit and Seal of Fury's dungeons as the game reads now"
+   ],
+   "evidence_1204": "a67b8e36d (2026-11-24): pet white swings take inherited crit; the warlock demons' crit is our demon_scaling patch"
+  },
+  {
+   "id": "hawk-crit",
+   "date": "Nov 25",
+   "who": "Hunter, Beast Mastery",
+   "what": "Summoned Hawks had about 5% less crit than intended: fixed",
+   "pages": "hawk builds",
+   "status_at_pin": "holds",
+   "why": "Hawks take the owner's whole crit: 2026-11-26 (4269136e8), after the pin",
+   "evidence_before_pin": [
+    "b5a667fd3 2026-11-16 Merge pull request #1060 from wowsims/hunter/live-log-fixes",
+    "ebab8a405 2026-11-16 [Items] Fiery Weapon procs at 6 procs per minute (#1056)",
+    "d71ea89f6 2026-11-16 [Docs] Highborne Research Tablet's evidence is EV-0131",
+    "9a852bc34 2026-11-16 Merge pull request #1055 from wowsims/hunter/hawk-fly-in",
+    "8376c5e1a 2026-11-16 [Hunter] Add an Active Hawks APL value",
+    "eba904f26 2026-11-16 [Hunter] Summon Hawk: the hawk lands with the dive and swings at once"
+   ],
+   "evidence_after_pin": [
+    "9e707a321 2026-11-28 [Docs] Evidence: Lacerate's hit crit, hawk crit and Seal of Fury's dungeons as the game reads now",
+    "4269136e8 2026-11-26 Merge pull request #1252 from wowsims/hunter/hawk-crit-hotfix",
+    "e2ac76a12 2026-11-26 [Hunter] Hawks take the owner's whole crit"
+   ],
+   "evidence_1204": "e2ac76a12 (2026-11-26): Hawks take the owner's whole crit"
+  },
+  {
+   "id": "judgement-refresh",
+   "date": "Nov 25",
+   "who": "Paladin",
+   "what": "judgements under 20 s left failed to refresh from attacks: fixed; Exorcism crit fix",
+   "pages": "paladin raid pages",
+   "status_at_pin": "holds",
+   "why": "the Exorcism crit change of 2026-11-25 (77800d6ec) is after the pin; no commit names the judgement refresh bug (the refresh part not established)",
+   "evidence_before_pin": [],
+   "evidence_after_pin": [
+    "207a7d392 2026-11-25 Merge pull request #1223 from wowsims/core/multi-school-lowest-resistance",
+    "77800d6ec 2026-11-25 [Paladin] Exorcism crits again after the 2026-11-25 server change (EV-0188)",
+    "465127feb 2026-11-25 [Paladin] Exorcism never crits (EV-0188) (#1211)"
+   ],
+   "evidence_1204": "read 2026-12-01 at the old pin (sim/paladin/judgement.go refreshes on every landed swing); Exorcism crit: 77800d6ec (2026-11-25)"
+  },
+  {
+   "id": "libram-law",
+   "date": "Nov 25",
+   "who": "Items",
+   "what": "Libram of Law now affects Judgement of Command",
+   "pages": "paladin lists holding Libram of Law",
+   "status_at_pin": "behind",
+   "why": "Judgement of Command's proc and the Libram changes of 2026-11-25 (f4dd0df82, 456c2a825), after the pin; the Shockadin, the only page whose lists hold Libram of Law, casts Judgement of Righteousness (22.7 a fight), not of Command: no page line",
+   "evidence_before_pin": [],
+   "evidence_after_pin": [
+    "0c90712de 2026-11-25 [Items] Review and simplify pass on Revelation and Judgement of Command (EV-0149)",
+    "f4dd0df82 2026-11-25 [Paladin] Judgement of Command rolls a weapon proc once (EV-0155)",
+    "456c2a825 2026-11-25 [DB] Classes, racials and shared to hotfix push 114405"
+   ],
+   "lists": {
+    "paladin-hybrid-holy-retribution-bis-nopvp.gear.json": [
+     "Libram of Law"
+    ],
+    "paladin-hybrid-holy-retribution-bis-rank.gear.json": [
+     "Libram of Law"
+    ],
+    "paladin-hybrid-holy-retribution-bis.gear.json": [
+     "Libram of Law"
+    ],
+    "paladin-hybrid-holy-retribution-prebis-nopvp.gear.json": [
+     "Libram of Law"
+    ],
+    "paladin-hybrid-holy-retribution-prebis-rank.gear.json": [
+     "Libram of Law"
+    ],
+    "paladin-hybrid-holy-retribution-prebis.gear.json": [
+     "Libram of Law"
+    ]
+   },
+   "evidence_1204": "no upstream commit between the pins names Libram of Law"
+  },
+  {
+   "id": "blackblade",
+   "date": "Nov 25",
+   "who": "Items",
+   "what": "Blackblade of Shahram's haste buff applies only to the wielder",
+   "pages": "Arms True BiS's \"or\"",
+   "status_at_pin": "behind",
+   "why": "the pin's 2026-11-24 commit gives the haste to every player (\"blesses players only\", f0b0eff03); the 2026-11-25 hotfix limits it to the wielder, and no commit before the pin does that. The wielder keeps the haste either way, so the wielder's own number and the gap to Destiny do not move; only the other players lose it",
+   "evidence_before_pin": [
+    "23dd5378a 2026-11-24 Merge pull request #1195 from wowsims/items/blackblade-shahram-1124",
+    "f0b0eff03 2026-11-24 [Items] Blackblade of Shahram picks by the new log count, blesses players only and its Flames can crit",
+    "81ba55dcd 2026-11-23 [Items] Proc rates of 43 items from the second 2026-11-22 sweep, and five levelling weapons added",
+    "1c07968f7 2026-11-17 [DB] List the proc rates of gear written by hand",
+    "4dcc19225 2026-11-16 [Items] Proc rates for 102 items from the Warcraft Logs sweep (EV-0136)",
+    "107f998e6 2026-11-16 Merge pull request #1051 from wowsims/items/blackblade-shahram"
+   ],
+   "evidence_after_pin": [
+    "90c41ce02 2026-11-29 [Core] Move current mana and health both ways before the pull, cap health at its maximum",
+    "344b483ee 2026-11-25 [Items] Fist of Shahram lands on the wearer: 30% melee speed for 8 s (EV-0125)"
+   ],
+   "lists": {},
+   "evidence_1204": "no upstream commit between the pins names Blackblade of Shahram (344b483ee is the Fist of Shahram)"
+  },
+  {
+   "id": "totem-storm",
+   "date": "Nov 25",
+   "who": "Items",
+   "what": "Totem of the Storm renamed Totem of the Maelstrom",
+   "pages": "shaman lists holding it",
+   "status_at_pin": "holds",
+   "why": "renamed Totem of the Maelstrom in the simulator on 2026-11-24 (000d5b500), before the pin: the lists print the database's name",
+   "evidence_before_pin": [
+    "000d5b500 2026-11-24 [Shaman] Totem of the Maelstrom takes its new name in the results and the SIML table",
+    "1c07968f7 2026-11-17 [DB] List the proc rates of gear written by hand",
+    "37c0413a3 2026-11-16 [Items] No estimated rates: every hand-kept rate is measured, observed or carried over"
+   ],
+   "evidence_after_pin": [],
+   "lists": {
+    "shaman-elemental-bis-alliance.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-elemental-bis-horde.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-elemental-bis-nopvp.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-elemental-bis-rank.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-elemental-bis.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-elemental-prebis-alliance.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-elemental-prebis-horde.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-elemental-prebis-nopvp.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-elemental-prebis-rank.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-elemental-prebis.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-enhancement-bis-nopvp.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-enhancement-bis-rank.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-enhancement-bis.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-hybrid-elemental-enhancement-bis-nopvp.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-hybrid-elemental-enhancement-bis-raid.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-hybrid-elemental-enhancement-bis-rank.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-hybrid-elemental-enhancement-bis.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-hybrid-elemental-enhancement-prebis-nopvp.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-hybrid-elemental-enhancement-prebis-rank.gear.json": [
+     "Totem of the Storm"
+    ],
+    "shaman-hybrid-elemental-enhancement-prebis.gear.json": [
+     "Totem of the Storm"
+    ]
+   }
+  },
+  {
+   "id": "poisons-bop",
+   "date": "Nov 25",
+   "who": "Rogue",
+   "what": "Poisons and Blinding Powder temporarily bind when picked up",
+   "pages": "rogue consumable lines",
+   "status_at_pin": "behind",
+   "why": "the class data of push 114405 (456c2a825, 2026-11-25), after the pin; no number moves (a binding)",
+   "evidence_before_pin": [],
+   "evidence_after_pin": [
+    "456c2a825 2026-11-25 [DB] Classes, racials and shared to hotfix push 114405"
+   ],
+   "evidence_1204": "binding when looted: nothing the simulator models"
+  },
+  {
+   "id": "revelation",
+   "date": "Nov 25",
+   "who": "Enchanting",
+   "what": "Revelation: one roll per area spell, not the whole channelled spell",
+   "pages": "lists and \"or\" lines with Revelation",
+   "status_at_pin": "holds",
+   "why": "Revelation rolls each spell's chance once: 2026-11-29 (a92cdd819), after the pin",
+   "evidence_before_pin": [
+    "7dc423588 2026-11-20 [Items] Revelation rolls on an item's magic proc and on Shieldsworn's strike (EV-0161) (#1135)",
+    "8d30b7cae 2026-11-20 [Items] Weakness Analyzer's charge goes with a crit inside a channel",
+    "9ec781fbc 2026-11-20 [Items] Vampiric Embrace's heal rolls nothing for Revelation",
+    "36331627b 2026-11-18 Merge pull request #1100 from wowsims/items/revelation-every-class",
+    "d4f83b18e 2026-11-18 [Items] The item rows master added move in the eight suites that wear Revelation",
+    "cf7f619f1 2026-11-18 Merge remote-tracking branch 'origin/master' into items/revelation-every-class"
+   ],
+   "evidence_after_pin": [
+    "933a71264 2026-11-29 Merge pull request #1304 from wowsims/paladin/revelation-post-hotfix",
+    "37d30828f 2026-11-29 [Core] Revelation keeps the enchant's one chance on every class",
+    "a92cdd819 2026-11-29 [Core] Revelation rolls each spell's chance once; one setup for the paladin tests",
+    "8cc5c9f8f 2026-11-29 [Core] Revelation: item spells roll the enchant's chance, Light's Vigil's heals take no crit",
+    "06d9d98e0 2026-11-29 [Docs] EV-0149: the paladin's Revelation after the 2026-11-24 change",
+    "ac4e77605 2026-11-29 [Core] Revelation rolls each class's own chance at level 60"
+   ],
+   "evidence_1204": "1cc36f7d3 to 37d30828f (2026-11-24 to 11-29, EV-0149)"
+  },
+  {
+   "id": "av-rep",
+   "date": "Nov 25",
+   "who": "PvP",
+   "what": "Alterac Valley reputation and Honor changed",
+   "pages": "the Alterac Valley bag lines",
+   "status_at_pin": "no effect",
+   "why": "reputation and Honor rates: no simulated number",
+   "evidence_before_pin": [
+    "66a68b3dc 2026-11-21 [Warrior] Fury Pre-BiS: Furbolg Berserker's Boots and Bloodseeker",
+    "411dd93ce 2026-11-20 [Review] Prot Threat gloves take Greater Strength, the Lodestone note counts its Mechanical bonus",
+    "1921c575e 2026-11-20 [Warrior] Prot Pre-BiS: new Defense Cap and Threat sets, Ironfoe with a Dense Weightstone",
+    "97b8a28d3 2026-11-19 [Warrior] Arms Pre-BiS takes the batch-sim set",
+    "03b13932a 2026-11-19 [Warrior] Show the Fury Pre-BiS set, with the Devilsaur pair and new Fury talents"
+   ],
+   "evidence_after_pin": [
+    "db62027f5 2026-11-26 [Hunter] The hunter guide's 2026-11-26 gear sets, and Survivalist on SV Melee",
+    "9c0decc15 2026-11-25 [DB] List the stats consumables grant through a triggered spell (#1212)",
+    "cecb84a07 2026-11-24 [Ret] Pre-raid gear sets, Seal of Command for Holy Shock, an MCP opener for Unsealed Wrath, new consumables and EP weights (#1203)",
+    "35ea30eb9 2026-11-24 [DB] Regenerated items with instance placement and quest zones at 71037, push 114366",
+    "08775fafe 2026-11-24 [DB] Drops sit in their dungeon when the game files place the NPC there, and quest sources carry their zone"
+   ]
+  },
+  {
+   "id": "feralheart",
+   "date": "Nov 23",
+   "who": "Druid",
+   "what": "Feralheart 4-piece: 4 Energy a second for 5 s",
+   "pages": "Feral lists",
+   "status_at_pin": "holds",
+   "why": "the Feralheart Raiment energy procs of 2026-11-22/23 (6690f9c17, ac1c1d4ed), before the pin",
+   "evidence_before_pin": [
+    "ac1c1d4ed 2026-11-23 Merge pull request #1171 from wowsims/items/feralheart-raiment-procs",
+    "3f1f23b02 2026-11-22 [Items] Feralheart Raiment's four groups count toward the same bonuses",
+    "35af2bf79 2026-11-22 [Items] Regenerated items for the Wildheart and Feralheart procs",
+    "6690f9c17 2026-11-22 [Items] Wildheart and Feralheart Raiment restore energy on swings and rage when struck, and Wild Heart speeds the wearer",
+    "b9128968a 2026-11-17 [Items] Dungeon set procs roll procs per minute; Beastmaster Armor is set 1669 (#1086)"
+   ],
+   "evidence_after_pin": [
+    "b56bf00b4 2026-11-30 [Items] Nature's Bounty measured: rage at 3.33% per swing taken (EV-0144)",
+    "a6b8a65f6 2026-11-26 [Druid] Balance default gear back to the Pre-BiS set",
+    "2bba2e23b 2026-11-25 [Items] Nature's Bounty: shapeshifts, Frenzied Regeneration and Shifting Power roll nothing (EV-0144)",
+    "3ab1580d4 2026-11-25 [Balance] Make the owner's loadout the default and move the presets to SIML"
+   ],
+   "lists": {
+    "druid-balance-bis-alliance.gear.json": [
+     "Feralheart Cowl",
+     "Feralheart Spaulders",
+     "Feralheart Vest",
+     "Feralheart Hands",
+     "Feralheart Sash",
+     "Feralheart Galoshes"
+    ],
+    "druid-balance-bis-horde.gear.json": [
+     "Feralheart Cowl",
+     "Feralheart Spaulders",
+     "Feralheart Vest",
+     "Feralheart Hands",
+     "Feralheart Sash",
+     "Feralheart Galoshes"
+    ],
+    "druid-balance-bis-nopvp.gear.json": [
+     "Feralheart Cowl",
+     "Feralheart Spaulders",
+     "Feralheart Vest",
+     "Feralheart Wraps",
+     "Feralheart Hands",
+     "Feralheart Galoshes"
+    ],
+    "druid-balance-bis-rank.gear.json": [
+     "Feralheart Cowl",
+     "Feralheart Spaulders",
+     "Feralheart Vest",
+     "Feralheart Hands",
+     "Feralheart Sash",
+     "Feralheart Galoshes"
+    ],
+    "druid-balance-bis.gear.json": [
+     "Feralheart Cowl",
+     "Feralheart Spaulders",
+     "Feralheart Vest",
+     "Feralheart Hands",
+     "Feralheart Sash",
+     "Feralheart Galoshes"
+    ],
+    "druid-balance-prebis-alliance.gear.json": [
+     "Feralheart Cowl",
+     "Feralheart Spaulders",
+     "Feralheart Vest",
+     "Feralheart Hands",
+     "Feralheart Sash",
+     "Feralheart Galoshes"
+    ],
+    "druid-balance-prebis-horde.gear.json": [
+     "Feralheart Cowl",
+     "Feralheart Spaulders",
+     "Feralheart Vest",
+     "Feralheart Hands",
+     "Feralheart Sash",
+     "Feralheart Galoshes"
+    ],
+    "druid-balance-prebis-nopvp.gear.json": [
+     "Feralheart Cowl",
+     "Feralheart Spaulders",
+     "Feralheart Vest",
+     "Feralheart Wraps",
+     "Feralheart Hands",
+     "Feralheart Galoshes"
+    ],
+    "druid-balance-prebis-rank.gear.json": [
+     "Feralheart Cowl",
+     "Feralheart Spaulders",
+     "Feralheart Vest",
+     "Feralheart Hands",
+     "Feralheart Sash",
+     "Feralheart Galoshes"
+    ],
+    "druid-balance-prebis.gear.json": [
+     "Feralheart Cowl",
+     "Feralheart Spaulders",
+     "Feralheart Vest",
+     "Feralheart Hands",
+     "Feralheart Sash",
+     "Feralheart Galoshes"
+    ],
+    "druid-feral-combat-bis-alliance.gear.json": [
+     "Feralheart Cap",
+     "Feralheart Epaulets",
+     "Feralheart Bands",
+     "Feralheart Walkers"
+    ],
+    "druid-feral-combat-bis-horde.gear.json": [
+     "Feralheart Cap",
+     "Feralheart Epaulets",
+     "Feralheart Bands",
+     "Feralheart Walkers"
+    ],
+    "druid-feral-combat-bis-nopvp.gear.json": [
+     "Feralheart Cap",
+     "Feralheart Epaulets",
+     "Feralheart Bands",
+     "Feralheart Walkers"
+    ],
+    "druid-feral-combat-bis-rank.gear.json": [
+     "Feralheart Cap",
+     "Feralheart Epaulets",
+     "Feralheart Bands",
+     "Feralheart Walkers"
+    ],
+    "druid-feral-combat-bis.gear.json": [
+     "Feralheart Cap",
+     "Feralheart Epaulets",
+     "Feralheart Bands",
+     "Feralheart Walkers"
+    ],
+    "druid-feral-combat-prebis-alliance.gear.json": [
+     "Feralheart Cap",
+     "Feralheart Epaulets",
+     "Feralheart Bands",
+     "Feralheart Walkers"
+    ],
+    "druid-feral-combat-prebis-horde.gear.json": [
+     "Feralheart Cap",
+     "Feralheart Epaulets",
+     "Feralheart Bands",
+     "Feralheart Walkers"
+    ],
+    "druid-feral-combat-prebis-nopvp.gear.json": [
+     "Feralheart Cap",
+     "Feralheart Epaulets",
+     "Feralheart Bands",
+     "Feralheart Walkers"
+    ],
+    "druid-feral-combat-prebis-rank.gear.json": [
+     "Feralheart Cap",
+     "Feralheart Epaulets",
+     "Feralheart Bands",
+     "Feralheart Walkers"
+    ],
+    "druid-feral-combat-prebis.gear.json": [
+     "Feralheart Cap",
+     "Feralheart Epaulets",
+     "Feralheart Bands",
+     "Feralheart Walkers"
+    ],
+    "druid-feral-combat-tank-bis.gear.json": [
+     "Feralheart Cap"
+    ],
+    "druid-feral-combat-tank-prebis.gear.json": [
+     "Feralheart Cap"
+    ],
+    "druid-restoration-bis.gear.json": [
+     "Feralheart Gauntlets",
+     "Feralheart Sandals"
+    ],
+    "druid-restoration-prebis.gear.json": [
+     "Feralheart Mantle",
+     "Feralheart Gauntlets",
+     "Feralheart Sandals"
+    ]
+   }
+  },
+  {
+   "id": "intensity",
+   "date": "Nov 23",
+   "who": "Warlock, Destruction",
+   "what": "Intensity now works on Incinerate",
+   "pages": "Incinerate builds",
+   "status_at_pin": "behind",
+   "why": "the class data to 1.60.1.71091 with push 114378 (be0def37c, 2026-11-24), after the pin; matches the client 71091 class-mask row",
+   "evidence_before_pin": [],
+   "evidence_after_pin": [
+    "4ea5b829a 2026-11-25 [Core] Pushback for every caster, protection per spell",
+    "be0def37c 2026-11-24 [DB] Classes, racials and shared to 1.60.1.71091 with hotfixes to push 114378"
+   ],
+   "evidence_1204": "no upstream commit between the pins names Intensity or Incinerate's crit"
+  },
+  {
+   "id": "dark-inspiration",
+   "date": "Nov 23",
+   "who": "Priest",
+   "what": "Dark Inspiration Spirit fix; Mind Vision no longer procs effects",
+   "pages": "Shadow builds with Dark Inspiration",
+   "status_at_pin": "not established",
+   "why": "no priest commit names it (the matches are a mage setting); no page pick takes the talent",
+   "evidence_before_pin": [
+    "7ace9b41f 2026-11-21 Merge pull request #1148 from wowsims/mage/darkInsp-setting",
+    "630b5b601 2026-11-20 update dark inspiration default to use 5/5 talent point"
+   ],
+   "evidence_after_pin": []
+  },
+  {
+   "id": "world-buffs",
+   "date": "Nov 23",
+   "who": "Spells",
+   "what": "world buffs fall off on entering a raid",
+   "pages": "footer",
+   "status_at_pin": "no effect",
+   "why": "the page numbers carry no world buffs",
+   "evidence_before_pin": [],
+   "evidence_after_pin": []
+  },
+  {
+   "id": "blade-flurry-shank",
+   "date": "Nov 20",
+   "who": "Rogue, Combat",
+   "what": "Blade Flurry makes Shank hit a second target",
+   "pages": "Combat pages",
+   "status_at_pin": "no effect",
+   "why": "no effect on these numbers (trash only): a boss is one target",
+   "evidence_before_pin": [],
+   "evidence_after_pin": []
+  },
+  {
+   "id": "stormshroud",
+   "date": "Nov 20",
+   "who": "Items",
+   "what": "Stormshroud Armor 3-piece: 3% chance (was 4%) to restore 18 energy (was 30)",
+   "pages": "lists wearing three Stormshroud pieces",
+   "status_at_pin": "holds",
+   "why": "the pin's own set: 3-piece spell 23863 ProcChance 3, 23864 restores 18 energy (item_sets_auto_gen.go)",
+   "evidence_before_pin": [
+    "12920e139 2026-11-21 Merge remote-tracking branch 'origin/master' into items/update-items-sets"
+   ],
+   "evidence_after_pin": [],
+   "lists": {
+    "rogue-assassination-bis-nopvp.gear.json": [
+     "Stormshroud Shoulders",
+     "Stormshroud Gloves",
+     "Stormshroud Pants"
+    ],
+    "rogue-assassination-bis-rank.gear.json": [
+     "Stormshroud Shoulders",
+     "Stormshroud Gloves",
+     "Stormshroud Pants"
+    ],
+    "rogue-assassination-bis.gear.json": [
+     "Stormshroud Shoulders",
+     "Stormshroud Gloves",
+     "Stormshroud Pants"
+    ],
+    "rogue-assassination-prebis-nopvp.gear.json": [
+     "Stormshroud Shoulders",
+     "Stormshroud Gloves",
+     "Stormshroud Pants"
+    ],
+    "rogue-assassination-prebis-rank.gear.json": [
+     "Stormshroud Shoulders",
+     "Stormshroud Gloves",
+     "Stormshroud Pants"
+    ],
+    "rogue-assassination-prebis.gear.json": [
+     "Stormshroud Shoulders",
+     "Stormshroud Gloves",
+     "Stormshroud Pants"
+    ],
+    "shaman-hybrid-elemental-enhancement-bis-raid.gear.json": [
+     "Stormshroud Gloves"
+    ]
+   }
+  },
+  {
+   "id": "thws-holy",
+   "date": "Nov 19",
+   "who": "Paladin, Retribution",
+   "what": "Two-Handed Weapon Specialization increases all Holy damage with a two-hander",
+   "pages": "Retribution, Prot/Ret, Shockadin if taken",
+   "status_at_pin": "holds",
+   "why": "Two-Handed Weapon Specialization raises all Holy damage: 2026-11-20 (3c82b227b), before the pin",
+   "evidence_before_pin": [
+    "1cbe25b41 2026-11-22 [Warrior] Sweeping Strikes' copy leaves out Two-Handed Weapon Specialization; EV-0182 adds the armor and 2H Spec counts",
+    "923a6c127 2026-11-20 [Paladin] Expected results for Two-Handed Weapon Specialization on all Holy damage",
+    "3c82b227b 2026-11-20 [Paladin] Two-Handed Weapon Specialization raises all Holy damage",
+    "dfb443683 2026-11-20 [DB] Every group to 1.60.1.70959 with push 114281"
+   ],
+   "evidence_after_pin": [
+    "64005bb5b 2026-11-28 [Docs] Evidence: Two-Handed Weapon Specialization raises all Holy damage"
+   ]
+  },
+  {
+   "id": "soulforge",
+   "date": "Nov 17",
+   "who": "Paladin",
+   "what": "Soulforge Armor has Spell Power (was Strength)",
+   "pages": "paladin lists",
+   "status_at_pin": "holds",
+   "why": "the item data of 2026-11-17/18 before the pin (b9128968a); the 11-30 table: holds",
+   "evidence_before_pin": [
+    "4dd81874d 2026-11-18 Merge master into update_items",
+    "a092de3ba 2026-11-18 Merge #1093 (items 1.60.1.70959) into items/ppm-sweep-1117",
+    "b9128968a 2026-11-17 [Items] Dungeon set procs roll procs per minute; Beastmaster Armor is set 1669 (#1086)"
+   ],
+   "evidence_after_pin": [
+    "138a5a464 2026-11-30 [Items] Crusader's Wrath procs at 1 PPM, measured (EV-0144)",
+    "cecb84a07 2026-11-24 [Ret] Pre-raid gear sets, Seal of Command for Holy Shock, an MCP opener for Unsealed Wrath, new consumables and EP weights (#1203)"
+   ],
+   "lists": {
+    "paladin-holy-prebis.gear.json": [
+     "Soulforge Treads"
+    ],
+    "paladin-hybrid-holy-retribution-bis-nopvp.gear.json": [
+     "Soulforge Breastplate"
+    ],
+    "paladin-hybrid-holy-retribution-bis-rank.gear.json": [
+     "Soulforge Breastplate"
+    ],
+    "paladin-hybrid-holy-retribution-bis.gear.json": [
+     "Soulforge Breastplate"
+    ],
+    "paladin-hybrid-holy-retribution-prebis-nopvp.gear.json": [
+     "Soulforge Spaulders",
+     "Soulforge Breastplate",
+     "Soulforge Bracers",
+     "Soulforge Gauntlets",
+     "Soulforge Belt",
+     "Soulforge Warboots"
+    ],
+    "paladin-hybrid-holy-retribution-prebis-rank.gear.json": [
+     "Soulforge Spaulders",
+     "Soulforge Breastplate",
+     "Soulforge Bracers",
+     "Soulforge Gauntlets",
+     "Soulforge Belt",
+     "Soulforge Warboots"
+    ],
+    "paladin-hybrid-holy-retribution-prebis.gear.json": [
+     "Soulforge Spaulders",
+     "Soulforge Breastplate",
+     "Soulforge Bracers",
+     "Soulforge Gauntlets",
+     "Soulforge Belt",
+     "Soulforge Warboots"
+    ],
+    "paladin-hybrid-protection-retribution-bis-nopvp.gear.json": [
+     "Soulforge Spaulders"
+    ],
+    "paladin-hybrid-protection-retribution-bis-rank.gear.json": [
+     "Soulforge Spaulders"
+    ],
+    "paladin-hybrid-protection-retribution-bis.gear.json": [
+     "Soulforge Spaulders"
+    ],
+    "paladin-hybrid-protection-retribution-prebis-nopvp.gear.json": [
+     "Soulforge Spaulders",
+     "Soulforge Bracers"
+    ],
+    "paladin-hybrid-protection-retribution-prebis-rank.gear.json": [
+     "Soulforge Spaulders"
+    ],
+    "paladin-hybrid-protection-retribution-prebis.gear.json": [
+     "Soulforge Spaulders"
+    ],
+    "paladin-protection-prebis.gear.json": [
+     "Soulforge Handguards"
+    ],
+    "paladin-retribution-bis-nopvp.gear.json": [
+     "Soulforge Spaulders"
+    ],
+    "paladin-retribution-bis-rank.gear.json": [
+     "Soulforge Spaulders",
+     "Soulforge Bracers",
+     "Soulforge Gauntlets",
+     "Soulforge Belt"
+    ],
+    "paladin-retribution-bis.gear.json": [
+     "Soulforge Spaulders",
+     "Soulforge Bracers",
+     "Soulforge Gauntlets",
+     "Soulforge Belt"
+    ],
+    "paladin-retribution-prebis-nopvp.gear.json": [
+     "Soulforge Spaulders"
+    ],
+    "paladin-retribution-prebis-rank.gear.json": [
+     "Soulforge Spaulders",
+     "Soulforge Bracers",
+     "Soulforge Gauntlets",
+     "Soulforge Belt"
+    ],
+    "paladin-retribution-prebis.gear.json": [
+     "Soulforge Spaulders",
+     "Soulforge Bracers",
+     "Soulforge Gauntlets",
+     "Soulforge Belt"
+    ]
+   }
+  },
+  {
+   "id": "flurry-wf",
+   "date": "Nov 17",
+   "who": "Shaman / Warrior",
+   "what": "Flurry no longer loses stacks to Windfury Totem attacks",
+   "pages": "Fury, Enhancement",
+   "status_at_pin": "holds",
+   "why": "Flurry and Windfury Totem swings: 2026-11-17 and 11-22 (e846f2ed1, bc17504ea), before the pin",
+   "evidence_before_pin": [
+    "bc17504ea 2026-11-22 [Shaman] Flurry spends on Windfury Weapon hits in a crit's instant, not on Windfury Totem hits; Clearcasting stays on Maelstrom casts",
+    "193332c1a 2026-11-17 Merge pull request #1079 from wowsims/warrior/flurry-swing-evidence",
+    "e846f2ed1 2026-11-17 [Warrior] EV-0140: Flurry on white, extra-attack and Windfury Totem swings",
+    "20093d47d 2026-11-17 [Warrior] Flurry and Reckless Swings charges from the 114115 group log (EV-0138)"
+   ],
+   "evidence_after_pin": []
+  },
+  {
+   "id": "wf-icd",
+   "date": "Nov 16",
+   "who": "Shaman",
+   "what": "Windfury Totem attacks ignored armor and had no internal cooldown: fixed; extra attacks give Rage; Mutilate and Execute had an extra proc attempt: fixed",
+   "pages": "every melee page in a full raid",
+   "status_at_pin": "holds",
+   "why": "at the pin Windfury Totem carries the client's 100 ms cooldown (spell 10610); upstream changed which hits it rolls on after the pin (b52db4014, 2026-11-28); the hotfix's own cooldown is not in a commit",
+   "evidence_before_pin": [
+    "f9d1c3a91 2026-11-21 [Evidence] EV-0155 dates Execute's two rolls to hotfix push 114313"
+   ],
+   "evidence_after_pin": [],
+   "evidence_1204": "sim/core/buffs/drivers.go at 496baf7: the totem's proc has the 100 ms cooldown, skips Windfury Weapon and shield hits (36c70c7a3, 2026-11-28), and its strike takes armor (no ignore-armor flag)"
+  },
+  {
+   "id": "fury-cleave",
+   "date": "Nov 16",
+   "who": "Warrior, Fury",
+   "what": "Cleave and Heroic Strike fixes for Unbridled Wrath, Flurry, Reckless Swings",
+   "pages": "Fury",
+   "status_at_pin": "holds",
+   "why": "the Unbridled Wrath and Flurry readings of 2026-11-17 to 11-21, before the pin",
+   "evidence_before_pin": [
+    "d71bce5bf 2026-11-21 Merge pull request #1157 from wowsims/warrior/threat-levels-38-47",
+    "96eee3adb 2026-11-21 [Warrior] Address review and simplify findings on the threat readings",
+    "e5b48077a 2026-11-21 [Warrior] Scope the threat readings to the stances and ranks measured",
+    "4d7a18d47 2026-11-21 [Warrior] Unbridled Wrath's rage threat takes no stance or Defiance",
+    "ecb50fdc5 2026-11-18 Merge pull request #1099 from wowsims/warrior/unbridled-wrath-swings",
+    "cc908e110 2026-11-18 [Warrior] EV-0148 holds the Avenger and Resolve confirmations; Unbridled Wrath's comment states the rule"
+   ],
+   "evidence_after_pin": []
+  },
+  {
+   "id": "stamina-15",
+   "what": "Stamina gives players 15 health per point above 20 (pets keep 10)",
+   "status_at_pin": "holds",
+   "evidence_1204": "f56d0f214 (2026-12-02); the fight lab: tables.HEALTH_PER_STAMINA 15"
+  }
+ ]
+}

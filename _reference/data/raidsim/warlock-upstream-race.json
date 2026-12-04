@@ -1,189 +1,45 @@
 {
  "affliction-raid": {
-  "tree": "Affliction",
+  "tree": "Hybrid Affliction/Destruction",
   "fights": 10000,
+  "shards": 0,
   "rotations": {
-   "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\warlock\\affliction-raid-raid.apl.json",
-   "aff_wrack": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\warlock\\upstream\\aff_wrack.apl.json",
-   "sm_ruin": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\warlock\\upstream\\sm_ruin.apl.json"
+   "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\warlock\\affliction-raid-raid.apl.json"
   },
   "options": {
    "ours": {
     "armor": "DemonArmor",
     "curseOptions": "Elements",
     "summon": "Succubus",
-    "sacrificedDemon": "Imp"
-   },
-   "up:aff_wrack": {
-    "armor": "DemonArmor",
-    "sacrificedDemon": "Imp",
-    "curseOptions": "Elements"
-   },
-   "up:sm_ruin": {
-    "summon": "Succubus",
-    "armor": "DemonArmor",
-    "curseOptions": "Elements"
+    "soulShards": 32
    }
   },
   "builds": {
    "affliction-dot-raid": "2550002013520005--0550035003",
-   "opt-affliction-raid-raid-dps": "2550002013520005--0550305003",
-   "affliction-wrack-raid": "25500020135201351-0050203001-05",
-   "up:sm_ruin": "2550002013520105--0550205003"
+   "opt-affliction-raid-raid-dps": "2550002013520005--0550305003"
   },
   "dps": {
    "ours|ours|affliction-dot-raid": {
-    "1": 804.29,
-    "2": 804.48
+    "1": 834.47,
+    "2": 835.19
    },
    "ours|ours|opt-affliction-raid-raid-dps": {
-    "1": 810.13,
-    "2": 809.4
-   },
-   "ours|ours|affliction-wrack-raid": {
-    "1": 674.87,
-    "2": 675.39
-   },
-   "ours|ours|up:sm_ruin": {
-    "1": 804.74,
-    "2": 805.24
-   },
-   "aff_wrack|ours|affliction-dot-raid": {
-    "1": 316.18,
-    "2": 316.77
-   },
-   "aff_wrack|ours|opt-affliction-raid-raid-dps": {
-    "1": 316.18,
-    "2": 316.77
-   },
-   "aff_wrack|ours|affliction-wrack-raid": {
-    "1": 940.24,
-    "2": 940.09
-   },
-   "aff_wrack|ours|up:sm_ruin": {
-    "1": 349.66,
-    "2": 349.59
-   },
-   "sm_ruin|ours|affliction-dot-raid": {
-    "1": 815.73,
-    "2": 815.27
-   },
-   "sm_ruin|ours|opt-affliction-raid-raid-dps": {
-    "1": 821.44,
-    "2": 822.39
-   },
-   "sm_ruin|ours|affliction-wrack-raid": {
-    "1": 702.54,
-    "2": 703.54
-   },
-   "sm_ruin|ours|up:sm_ruin": {
-    "1": 818.23,
-    "2": 819.51
-   },
-   "ours|up:aff_wrack|affliction-dot-raid": {
-    "1": 745.19,
-    "2": 745.47
-   },
-   "ours|up:aff_wrack|opt-affliction-raid-raid-dps": {
-    "1": 750.97,
-    "2": 751.89
-   },
-   "ours|up:aff_wrack|affliction-wrack-raid": {
-    "1": 674.87,
-    "2": 675.39
-   },
-   "ours|up:aff_wrack|up:sm_ruin": {
-    "1": 745.62,
-    "2": 746.51
-   },
-   "aff_wrack|up:aff_wrack|affliction-dot-raid": {
-    "1": 257.08,
-    "2": 257.16
-   },
-   "aff_wrack|up:aff_wrack|opt-affliction-raid-raid-dps": {
-    "1": 257.08,
-    "2": 257.16
-   },
-   "aff_wrack|up:aff_wrack|affliction-wrack-raid": {
-    "1": 940.24,
-    "2": 940.09
-   },
-   "aff_wrack|up:aff_wrack|up:sm_ruin": {
-    "1": 290.31,
-    "2": 290.62
-   },
-   "sm_ruin|up:aff_wrack|affliction-dot-raid": {
-    "1": 757.17,
-    "2": 756.56
-   },
-   "sm_ruin|up:aff_wrack|opt-affliction-raid-raid-dps": {
-    "1": 763.68,
-    "2": 763.34
-   },
-   "sm_ruin|up:aff_wrack|affliction-wrack-raid": {
-    "1": 702.54,
-    "2": 703.54
-   },
-   "sm_ruin|up:aff_wrack|up:sm_ruin": {
-    "1": 759.87,
-    "2": 759.32
-   },
-   "ours|up:sm_ruin|affliction-dot-raid": {
-    "1": 804.29,
-    "2": 804.48
-   },
-   "ours|up:sm_ruin|opt-affliction-raid-raid-dps": {
-    "1": 810.13,
-    "2": 809.4
-   },
-   "ours|up:sm_ruin|affliction-wrack-raid": {
-    "1": 654.06,
-    "2": 654.66
-   },
-   "ours|up:sm_ruin|up:sm_ruin": {
-    "1": 804.74,
-    "2": 805.24
-   },
-   "aff_wrack|up:sm_ruin|affliction-dot-raid": {
-    "1": 316.18,
-    "2": 316.77
-   },
-   "aff_wrack|up:sm_ruin|opt-affliction-raid-raid-dps": {
-    "1": 316.18,
-    "2": 316.77
-   },
-   "aff_wrack|up:sm_ruin|affliction-wrack-raid": {
-    "1": 876.61,
-    "2": 877.2
-   },
-   "aff_wrack|up:sm_ruin|up:sm_ruin": {
-    "1": 349.66,
-    "2": 349.59
-   },
-   "sm_ruin|up:sm_ruin|affliction-dot-raid": {
-    "1": 815.73,
-    "2": 815.27
-   },
-   "sm_ruin|up:sm_ruin|opt-affliction-raid-raid-dps": {
-    "1": 821.44,
-    "2": 822.39
-   },
-   "sm_ruin|up:sm_ruin|affliction-wrack-raid": {
-    "1": 677.3,
-    "2": 677.55
-   },
-   "sm_ruin|up:sm_ruin|up:sm_ruin": {
-    "1": 818.23,
-    "2": 819.51
+    "1": 840.83,
+    "2": 841.35
    }
   },
   "our_best": "ours|ours|opt-affliction-raid-raid-dps",
-  "best": "aff_wrack|ours|affliction-wrack-raid",
-  "gain": 0.161
+  "best": "ours|ours|opt-affliction-raid-raid-dps",
+  "gain": 0.0,
+  "lint": {},
+  "best_any_rule": "ours|ours|opt-affliction-raid-raid-dps",
+  "gain_any_rule": 0.0,
+  "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both"
  },
  "demonology-raid": {
   "tree": "Demonology",
   "fights": 10000,
+  "shards": 0,
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\warlock\\demonology-raid-raid.apl.json",
    "demo_fire_brand": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\warlock\\upstream\\demo_fire_brand.apl.json",
@@ -194,7 +50,8 @@
     "armor": "DemonArmor",
     "curseOptions": "Elements",
     "summon": "Succubus",
-    "pactSacrifice": "Imp"
+    "pactSacrifice": "Imp",
+    "soulShards": 32
    },
    "up:demo_fire_brand": {
     "summon": "Imp",
@@ -217,157 +74,450 @@
   },
   "dps": {
    "ours|ours|demonology-pact-raid": {
-    "1": 835.36,
-    "2": 834.97
+    "1": 951.46,
+    "2": 951.86
    },
    "ours|ours|demonology-ml-raid": {
-    "1": 840.39,
-    "2": 840.32
+    "1": 958.97,
+    "2": 959.67
    },
    "ours|ours|up:demo_fire_brand": {
-    "1": 802.16,
-    "2": 802.33
+    "1": 926.06,
+    "2": 926.71
    },
    "ours|ours|up:demo_shadow_brand": {
-    "1": 840.39,
-    "2": 840.32
+    "1": 958.97,
+    "2": 959.67
    },
    "demo_fire_brand|ours|demonology-pact-raid": {
-    "1": 779.41,
-    "2": 779.26
+    "1": 824.91,
+    "2": 825.57
    },
    "demo_fire_brand|ours|demonology-ml-raid": {
-    "1": 786.73,
-    "2": 786.47
+    "1": 831.62,
+    "2": 831.69
    },
    "demo_fire_brand|ours|up:demo_fire_brand": {
-    "1": 794.72,
-    "2": 794.43
+    "1": 839.54,
+    "2": 839.63
    },
    "demo_fire_brand|ours|up:demo_shadow_brand": {
-    "1": 786.73,
-    "2": 786.47
+    "1": 831.62,
+    "2": 831.69
    },
    "demo_shadow_brand|ours|demonology-pact-raid": {
-    "1": 900.77,
-    "2": 900.23
+    "1": 942.19,
+    "2": 941.36
    },
    "demo_shadow_brand|ours|demonology-ml-raid": {
-    "1": 908.21,
-    "2": 907.64
+    "1": 947.98,
+    "2": 948.67
    },
    "demo_shadow_brand|ours|up:demo_fire_brand": {
-    "1": 878.52,
-    "2": 878.06
+    "1": 893.96,
+    "2": 894.24
    },
    "demo_shadow_brand|ours|up:demo_shadow_brand": {
-    "1": 908.21,
-    "2": 907.64
+    "1": 947.98,
+    "2": 948.67
+   },
+   "demo_fire_brand|ours|demonology-pact-raid|upstream rule": {
+    "1": 824.91,
+    "2": 825.57
+   },
+   "demo_fire_brand|ours|demonology-ml-raid|upstream rule": {
+    "1": 831.62,
+    "2": 831.69
+   },
+   "demo_fire_brand|ours|up:demo_fire_brand|upstream rule": {
+    "1": 839.54,
+    "2": 839.63
+   },
+   "demo_fire_brand|ours|up:demo_shadow_brand|upstream rule": {
+    "1": 831.62,
+    "2": 831.69
+   },
+   "demo_shadow_brand|ours|demonology-pact-raid|upstream rule": {
+    "1": 942.19,
+    "2": 941.36
+   },
+   "demo_shadow_brand|ours|demonology-ml-raid|upstream rule": {
+    "1": 947.98,
+    "2": 948.67
+   },
+   "demo_shadow_brand|ours|up:demo_fire_brand|upstream rule": {
+    "1": 893.96,
+    "2": 894.24
+   },
+   "demo_shadow_brand|ours|up:demo_shadow_brand|upstream rule": {
+    "1": 947.98,
+    "2": 948.67
    },
    "ours|up:demo_fire_brand|demonology-pact-raid": {
-    "1": 722.38,
-    "2": 722.76
+    "1": 844.77,
+    "2": 844.11
    },
    "ours|up:demo_fire_brand|demonology-ml-raid": {
-    "1": 726.47,
-    "2": 726.18
+    "1": 850.08,
+    "2": 850.75
    },
    "ours|up:demo_fire_brand|up:demo_fire_brand": {
-    "1": 731.94,
-    "2": 731.59
+    "1": 863.93,
+    "2": 864.16
    },
    "ours|up:demo_fire_brand|up:demo_shadow_brand": {
-    "1": 729.15,
-    "2": 729.02
+    "1": 857.01,
+    "2": 857.34
    },
    "demo_fire_brand|up:demo_fire_brand|demonology-pact-raid": {
-    "1": 835.4,
-    "2": 835.57
+    "1": 870.27,
+    "2": 870.08
    },
    "demo_fire_brand|up:demo_fire_brand|demonology-ml-raid": {
-    "1": 843.72,
-    "2": 843.8
+    "1": 877.81,
+    "2": 877.76
    },
    "demo_fire_brand|up:demo_fire_brand|up:demo_fire_brand": {
-    "1": 882.95,
-    "2": 883.0
+    "1": 925.06,
+    "2": 924.62
    },
    "demo_fire_brand|up:demo_fire_brand|up:demo_shadow_brand": {
-    "1": 843.72,
-    "2": 843.8
+    "1": 885.4,
+    "2": 885.0
    },
    "demo_shadow_brand|up:demo_fire_brand|demonology-pact-raid": {
-    "1": 805.5,
-    "2": 805.84
+    "1": 799.55,
+    "2": 799.67
    },
    "demo_shadow_brand|up:demo_fire_brand|demonology-ml-raid": {
-    "1": 811.97,
-    "2": 812.29
+    "1": 805.75,
+    "2": 805.73
    },
    "demo_shadow_brand|up:demo_fire_brand|up:demo_fire_brand": {
-    "1": 821.14,
-    "2": 821.35
+    "1": 797.24,
+    "2": 797.61
    },
    "demo_shadow_brand|up:demo_fire_brand|up:demo_shadow_brand": {
-    "1": 811.97,
-    "2": 812.29
+    "1": 812.38,
+    "2": 812.83
+   },
+   "demo_fire_brand|up:demo_fire_brand|demonology-pact-raid|upstream rule": {
+    "1": 870.27,
+    "2": 870.08
+   },
+   "demo_fire_brand|up:demo_fire_brand|demonology-ml-raid|upstream rule": {
+    "1": 877.81,
+    "2": 877.76
+   },
+   "demo_fire_brand|up:demo_fire_brand|up:demo_fire_brand|upstream rule": {
+    "1": 925.06,
+    "2": 924.62
+   },
+   "demo_fire_brand|up:demo_fire_brand|up:demo_shadow_brand|upstream rule": {
+    "1": 885.4,
+    "2": 885.0
+   },
+   "demo_shadow_brand|up:demo_fire_brand|demonology-pact-raid|upstream rule": {
+    "1": 799.55,
+    "2": 799.67
+   },
+   "demo_shadow_brand|up:demo_fire_brand|demonology-ml-raid|upstream rule": {
+    "1": 805.75,
+    "2": 805.73
+   },
+   "demo_shadow_brand|up:demo_fire_brand|up:demo_fire_brand|upstream rule": {
+    "1": 797.24,
+    "2": 797.61
+   },
+   "demo_shadow_brand|up:demo_fire_brand|up:demo_shadow_brand|upstream rule": {
+    "1": 812.38,
+    "2": 812.83
    },
    "ours|up:demo_shadow_brand|demonology-pact-raid": {
-    "1": 835.36,
-    "2": 834.97
+    "1": 951.46,
+    "2": 951.86
    },
    "ours|up:demo_shadow_brand|demonology-ml-raid": {
-    "1": 840.39,
-    "2": 840.32
+    "1": 958.97,
+    "2": 959.67
    },
    "ours|up:demo_shadow_brand|up:demo_fire_brand": {
-    "1": 802.16,
-    "2": 802.33
+    "1": 926.06,
+    "2": 926.71
    },
    "ours|up:demo_shadow_brand|up:demo_shadow_brand": {
-    "1": 840.39,
-    "2": 840.32
+    "1": 958.97,
+    "2": 959.67
    },
    "demo_fire_brand|up:demo_shadow_brand|demonology-pact-raid": {
-    "1": 779.41,
-    "2": 779.26
+    "1": 817.73,
+    "2": 818.35
    },
    "demo_fire_brand|up:demo_shadow_brand|demonology-ml-raid": {
-    "1": 786.73,
-    "2": 786.47
+    "1": 824.67,
+    "2": 824.94
    },
    "demo_fire_brand|up:demo_shadow_brand|up:demo_fire_brand": {
-    "1": 794.72,
-    "2": 794.43
+    "1": 832.62,
+    "2": 832.87
    },
    "demo_fire_brand|up:demo_shadow_brand|up:demo_shadow_brand": {
-    "1": 786.73,
-    "2": 786.47
+    "1": 824.67,
+    "2": 824.94
    },
    "demo_shadow_brand|up:demo_shadow_brand|demonology-pact-raid": {
-    "1": 900.77,
-    "2": 900.23
+    "1": 942.19,
+    "2": 941.36
    },
    "demo_shadow_brand|up:demo_shadow_brand|demonology-ml-raid": {
-    "1": 908.21,
-    "2": 907.64
+    "1": 947.98,
+    "2": 948.67
    },
    "demo_shadow_brand|up:demo_shadow_brand|up:demo_fire_brand": {
-    "1": 878.52,
-    "2": 878.06
+    "1": 893.96,
+    "2": 894.24
    },
    "demo_shadow_brand|up:demo_shadow_brand|up:demo_shadow_brand": {
-    "1": 908.21,
-    "2": 907.64
+    "1": 947.98,
+    "2": 948.67
+   },
+   "demo_fire_brand|up:demo_shadow_brand|demonology-pact-raid|upstream rule": {
+    "1": 817.73,
+    "2": 818.35
+   },
+   "demo_fire_brand|up:demo_shadow_brand|demonology-ml-raid|upstream rule": {
+    "1": 824.67,
+    "2": 824.94
+   },
+   "demo_fire_brand|up:demo_shadow_brand|up:demo_fire_brand|upstream rule": {
+    "1": 832.62,
+    "2": 832.87
+   },
+   "demo_fire_brand|up:demo_shadow_brand|up:demo_shadow_brand|upstream rule": {
+    "1": 824.67,
+    "2": 824.94
+   },
+   "demo_shadow_brand|up:demo_shadow_brand|demonology-pact-raid|upstream rule": {
+    "1": 942.19,
+    "2": 941.36
+   },
+   "demo_shadow_brand|up:demo_shadow_brand|demonology-ml-raid|upstream rule": {
+    "1": 947.98,
+    "2": 948.67
+   },
+   "demo_shadow_brand|up:demo_shadow_brand|up:demo_fire_brand|upstream rule": {
+    "1": 893.96,
+    "2": 894.24
+   },
+   "demo_shadow_brand|up:demo_shadow_brand|up:demo_shadow_brand|upstream rule": {
+    "1": 947.98,
+    "2": 948.67
    }
   },
   "our_best": "ours|ours|demonology-ml-raid",
-  "best": "demo_shadow_brand|ours|demonology-ml-raid",
-  "gain": 0.0804
+  "best": "ours|ours|demonology-ml-raid",
+  "gain": 0.0,
+  "lint": {
+   "demo_fire_brand": {
+    "hidden": [],
+    "absent": [],
+    "unresolved": [
+     {
+      "line": "priorityList[7]",
+      "action": "groupReference",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[0]",
+      "action": "cast 11713",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[1]",
+      "action": "changeTarget",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[3]",
+      "action": "changeTarget",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[5]",
+      "action": "changeTarget",
+      "spell": 603
+     },
+     {
+      "line": "group \"Single Target DoT Logic\"[0]",
+      "action": "cast 11713",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[0]",
+      "action": "cast None",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[1]",
+      "action": "cast None",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[2]",
+      "action": "cast 1259821",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[3]",
+      "action": "cast 20572",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[4]",
+      "action": "cast 20554",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[5]",
+      "action": "cast 17923",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[6]",
+      "action": "cast 11689",
+      "spell": 603
+     },
+     {
+      "line": "variable \"Doom tick\"",
+      "action": "its value",
+      "spell": 603
+     },
+     {
+      "line": "variable \"Amount of Dooms left\"",
+      "action": "its value",
+      "spell": 603
+     }
+    ]
+   },
+   "demo_shadow_brand": {
+    "hidden": [
+     {
+      "line": "group \"Single Target DoT Logic\"[2]",
+      "action": "cast 11668"
+     }
+    ],
+    "absent": [
+     {
+      "line": "priorityList[8]",
+      "action": "cast 11661",
+      "spell": 17794,
+      "talent": "Improved Shadow Bolt",
+      "builds_lacking": [
+       "up:demo_fire_brand"
+      ]
+     },
+     {
+      "line": "variable \"Improved Shadow Bolt Known\"",
+      "action": "its value",
+      "spell": 17794,
+      "talent": "Improved Shadow Bolt",
+      "builds_lacking": [
+       "up:demo_fire_brand"
+      ]
+     }
+    ],
+    "unresolved": [
+     {
+      "line": "priorityList[7]",
+      "action": "groupReference",
+      "spell": 603
+     },
+     {
+      "line": "priorityList[8]",
+      "action": "cast 11661",
+      "spell": 1323392
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[0]",
+      "action": "cast 11713",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[1]",
+      "action": "changeTarget",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[3]",
+      "action": "changeTarget",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[5]",
+      "action": "changeTarget",
+      "spell": 603
+     },
+     {
+      "line": "group \"Single Target DoT Logic\"[0]",
+      "action": "cast 11713",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[0]",
+      "action": "cast None",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[1]",
+      "action": "cast None",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[2]",
+      "action": "cast 1259821",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[3]",
+      "action": "cast 20572",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[4]",
+      "action": "cast 20554",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[5]",
+      "action": "cast 11661",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[6]",
+      "action": "cast 11689",
+      "spell": 603
+     },
+     {
+      "line": "variable \"Doom tick\"",
+      "action": "its value",
+      "spell": 603
+     },
+     {
+      "line": "variable \"Amount of Dooms left\"",
+      "action": "its value",
+      "spell": 603
+     }
+    ]
+   }
+  },
+  "best_any_rule": "ours|ours|demonology-ml-raid",
+  "gain_any_rule": 0.0,
+  "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both"
  },
  "fire-destro-raid": {
   "tree": "Destruction",
   "fights": 10000,
+  "shards": 0,
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\warlock\\fire-destro-raid-raid.apl.json",
    "destro": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\warlock\\upstream\\destro.apl.json"
@@ -377,7 +527,8 @@
     "armor": "DemonArmor",
     "curseOptions": "Elements",
     "sacrificeSummon": true,
-    "summon": "Imp"
+    "summon": "Imp",
+    "soulShards": 32
    },
    "up:destro": {
     "summon": "Succubus",
@@ -393,77 +544,310 @@
   },
   "dps": {
    "ours|ours|destruction-fire-raid": {
-    "1": 719.84,
-    "2": 720.41
+    "1": 770.66,
+    "2": 770.52
    },
    "ours|ours|opt-fire-destro-raid-raid-dps": {
-    "1": 725.74,
-    "2": 726.8
+    "1": 787.11,
+    "2": 787.95
    },
    "ours|ours|shadow-bolt-hybrid-fire-open-raid": {
-    "1": 771.17,
-    "2": 770.93
+    "1": 835.03,
+    "2": 835.35
    },
    "ours|ours|up:destro": {
-    "1": 692.24,
-    "2": 692.6
+    "1": 771.81,
+    "2": 772.34
    },
    "destro|ours|destruction-fire-raid": {
-    "1": 563.64,
-    "2": 563.59
+    "1": 599.88,
+    "2": 600.45
    },
    "destro|ours|opt-fire-destro-raid-raid-dps": {
-    "1": 562.53,
-    "2": 562.11
+    "1": 584.0,
+    "2": 583.78
    },
    "destro|ours|shadow-bolt-hybrid-fire-open-raid": {
-    "1": 606.45,
-    "2": 606.61
+    "1": 630.23,
+    "2": 630.42
    },
    "destro|ours|up:destro": {
-    "1": 737.23,
-    "2": 736.95
+    "1": 841.86,
+    "2": 842.86
+   },
+   "destro|ours|destruction-fire-raid|upstream rule": {
+    "1": 599.88,
+    "2": 600.45
+   },
+   "destro|ours|opt-fire-destro-raid-raid-dps|upstream rule": {
+    "1": 584.0,
+    "2": 583.78
+   },
+   "destro|ours|shadow-bolt-hybrid-fire-open-raid|upstream rule": {
+    "1": 630.23,
+    "2": 630.42
+   },
+   "destro|ours|up:destro|upstream rule": {
+    "1": 841.86,
+    "2": 842.86
    },
    "ours|up:destro|destruction-fire-raid": {
-    "1": 695.06,
-    "2": 695.58
+    "1": 745.97,
+    "2": 746.07
    },
    "ours|up:destro|opt-fire-destro-raid-raid-dps": {
-    "1": 700.66,
-    "2": 700.05
+    "1": 754.8,
+    "2": 754.76
    },
    "ours|up:destro|shadow-bolt-hybrid-fire-open-raid": {
-    "1": 749.35,
-    "2": 749.32
+    "1": 807.26,
+    "2": 807.79
    },
    "ours|up:destro|up:destro": {
-    "1": 750.38,
-    "2": 751.04
+    "1": 799.18,
+    "2": 798.84
    },
    "destro|up:destro|destruction-fire-raid": {
-    "1": 593.39,
-    "2": 592.98
+    "1": 606.45,
+    "2": 606.6
    },
    "destro|up:destro|opt-fire-destro-raid-raid-dps": {
-    "1": 593.03,
-    "2": 592.85
+    "1": 606.52,
+    "2": 606.34
    },
    "destro|up:destro|shadow-bolt-hybrid-fire-open-raid": {
-    "1": 636.92,
-    "2": 637.04
+    "1": 652.8,
+    "2": 653.4
    },
    "destro|up:destro|up:destro": {
-    "1": 795.81,
-    "2": 795.79
+    "1": 817.01,
+    "2": 817.2
+   },
+   "destro|up:destro|destruction-fire-raid|upstream rule": {
+    "1": 606.45,
+    "2": 606.6
+   },
+   "destro|up:destro|opt-fire-destro-raid-raid-dps|upstream rule": {
+    "1": 606.52,
+    "2": 606.34
+   },
+   "destro|up:destro|shadow-bolt-hybrid-fire-open-raid|upstream rule": {
+    "1": 652.8,
+    "2": 653.4
+   },
+   "destro|up:destro|up:destro|upstream rule": {
+    "1": 817.01,
+    "2": 817.2
    }
   },
   "our_best": "ours|ours|shadow-bolt-hybrid-fire-open-raid",
-  "best": "destro|up:destro|up:destro",
-  "gain": 0.0321
+  "best": "destro|ours|up:destro",
+  "gain": 0.0086,
+  "lint": {
+   "destro": {
+    "hidden": [],
+    "absent": [
+     {
+      "line": "priorityList[4]",
+      "action": "cast 1225228",
+      "spell": 1225228,
+      "talent": "Bane of Havoc",
+      "builds_lacking": [
+       "destruction-fire-raid",
+       "opt-fire-destro-raid-raid-dps",
+       "shadow-bolt-hybrid-fire-open-raid"
+      ]
+     },
+     {
+      "line": "priorityList[5]",
+      "action": "changeTarget",
+      "spell": 1225228,
+      "talent": "Bane of Havoc",
+      "builds_lacking": [
+       "destruction-fire-raid",
+       "opt-fire-destro-raid-raid-dps",
+       "shadow-bolt-hybrid-fire-open-raid"
+      ]
+     },
+     {
+      "line": "priorityList[8]",
+      "action": "cast 18932",
+      "spell": 1293816,
+      "talent": "Shadow and Flame",
+      "builds_lacking": [
+       "destruction-fire-raid",
+       "opt-fire-destro-raid-raid-dps"
+      ]
+     },
+     {
+      "line": "priorityList[12]",
+      "action": "cast 17923",
+      "spell": 1293813,
+      "talent": "Incinerate",
+      "builds_lacking": [
+       "destruction-fire-raid",
+       "opt-fire-destro-raid-raid-dps",
+       "shadow-bolt-hybrid-fire-open-raid"
+      ]
+     },
+     {
+      "line": "priorityList[15]",
+      "action": "cast 11668",
+      "spell": 1293813,
+      "talent": "Incinerate",
+      "builds_lacking": [
+       "destruction-fire-raid",
+       "opt-fire-destro-raid-raid-dps",
+       "shadow-bolt-hybrid-fire-open-raid"
+      ]
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[0]",
+      "action": "cast 18288",
+      "spell": 1225228,
+      "talent": "Bane of Havoc",
+      "builds_lacking": [
+       "destruction-fire-raid",
+       "opt-fire-destro-raid-raid-dps",
+       "shadow-bolt-hybrid-fire-open-raid"
+      ]
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[1]",
+      "action": "cast 11713",
+      "spell": 1225228,
+      "talent": "Bane of Havoc",
+      "builds_lacking": [
+       "destruction-fire-raid",
+       "opt-fire-destro-raid-raid-dps",
+       "shadow-bolt-hybrid-fire-open-raid"
+      ]
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[2]",
+      "action": "changeTarget",
+      "spell": 1225228,
+      "talent": "Bane of Havoc",
+      "builds_lacking": [
+       "destruction-fire-raid",
+       "opt-fire-destro-raid-raid-dps",
+       "shadow-bolt-hybrid-fire-open-raid"
+      ]
+     },
+     {
+      "line": "group \"Cooldowns\"[5]",
+      "action": "cast 11668",
+      "spell": 1293813,
+      "talent": "Incinerate",
+      "builds_lacking": [
+       "destruction-fire-raid",
+       "opt-fire-destro-raid-raid-dps",
+       "shadow-bolt-hybrid-fire-open-raid"
+      ]
+     }
+    ],
+    "unresolved": [
+     {
+      "line": "priorityList[10]",
+      "action": "groupReference",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[0]",
+      "action": "cast 18288",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[1]",
+      "action": "cast 11713",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[2]",
+      "action": "changeTarget",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[4]",
+      "action": "changeTarget",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[6]",
+      "action": "changeTarget",
+      "spell": 603
+     },
+     {
+      "line": "group \"Single Target DoT Logic\"[0]",
+      "action": "cast 18288",
+      "spell": 603
+     },
+     {
+      "line": "group \"Single Target DoT Logic\"[1]",
+      "action": "cast 11713",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[0]",
+      "action": "cast None",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[1]",
+      "action": "cast None",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[2]",
+      "action": "cast 1259821",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[3]",
+      "action": "cast 20572",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[4]",
+      "action": "cast 20554",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[5]",
+      "action": "cast 11668",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[6]",
+      "action": "cast 1293813",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[7]",
+      "action": "cast 11689",
+      "spell": 603
+     },
+     {
+      "line": "variable \"Doom tick\"",
+      "action": "its value",
+      "spell": 603
+     },
+     {
+      "line": "variable \"Amount of Dooms left\"",
+      "action": "its value",
+      "spell": 603
+     }
+    ]
+   }
+  },
+  "best_any_rule": "destro|ours|up:destro",
+  "gain_any_rule": 0.0086,
+  "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both"
  },
  "incinerate-raid": {
   "tree": "Destruction",
   "fights": 10000,
+  "shards": 0,
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\warlock\\incinerate-raid-raid.apl.json",
    "destro": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\warlock\\upstream\\destro.apl.json"
@@ -473,7 +857,8 @@
     "armor": "DemonArmor",
     "curseOptions": "Elements",
     "sacrificeSummon": true,
-    "summon": "Imp"
+    "summon": "Imp",
+    "soulShards": 32
    },
    "up:destro": {
     "summon": "Succubus",
@@ -488,61 +873,260 @@
   },
   "dps": {
    "ours|ours|destruction-incinerate-raid": {
-    "1": 733.88,
-    "2": 734.49
+    "1": 800.0,
+    "2": 800.02
    },
    "ours|ours|destruction-incinerate-open-raid": {
-    "1": 772.34,
-    "2": 772.91
+    "1": 805.4,
+    "2": 806.18
    },
    "ours|ours|up:destro": {
-    "1": 692.51,
-    "2": 692.66
+    "1": 799.55,
+    "2": 800.37
    },
    "destro|ours|destruction-incinerate-raid": {
-    "1": 727.23,
-    "2": 726.99
+    "1": 845.55,
+    "2": 845.56
    },
    "destro|ours|destruction-incinerate-open-raid": {
-    "1": 609.64,
-    "2": 609.65
+    "1": 633.3,
+    "2": 633.71
    },
    "destro|ours|up:destro": {
-    "1": 737.23,
-    "2": 736.95
+    "1": 841.86,
+    "2": 842.86
+   },
+   "destro|ours|destruction-incinerate-raid|upstream rule": {
+    "1": 845.55,
+    "2": 845.56
+   },
+   "destro|ours|destruction-incinerate-open-raid|upstream rule": {
+    "1": 633.3,
+    "2": 633.71
+   },
+   "destro|ours|up:destro|upstream rule": {
+    "1": 841.86,
+    "2": 842.86
    },
    "ours|up:destro|destruction-incinerate-raid": {
-    "1": 716.95,
-    "2": 717.21
+    "1": 751.31,
+    "2": 750.56
    },
    "ours|up:destro|destruction-incinerate-open-raid": {
-    "1": 749.27,
-    "2": 750.12
+    "1": 780.29,
+    "2": 780.08
    },
    "ours|up:destro|up:destro": {
-    "1": 750.84,
-    "2": 751.22
+    "1": 788.81,
+    "2": 788.38
    },
    "destro|up:destro|destruction-incinerate-raid": {
-    "1": 757.3,
-    "2": 757.01
+    "1": 781.92,
+    "2": 781.21
    },
    "destro|up:destro|destruction-incinerate-open-raid": {
-    "1": 638.75,
-    "2": 638.92
+    "1": 654.68,
+    "2": 654.82
    },
    "destro|up:destro|up:destro": {
-    "1": 795.81,
-    "2": 795.79
+    "1": 817.01,
+    "2": 817.2
+   },
+   "destro|up:destro|destruction-incinerate-raid|upstream rule": {
+    "1": 781.92,
+    "2": 781.21
+   },
+   "destro|up:destro|destruction-incinerate-open-raid|upstream rule": {
+    "1": 654.68,
+    "2": 654.82
+   },
+   "destro|up:destro|up:destro|upstream rule": {
+    "1": 817.01,
+    "2": 817.2
    }
   },
   "our_best": "ours|ours|destruction-incinerate-open-raid",
-  "best": "destro|up:destro|up:destro",
-  "gain": 0.03
+  "best": "destro|ours|destruction-incinerate-raid",
+  "gain": 0.0493,
+  "lint": {
+   "destro": {
+    "hidden": [],
+    "absent": [
+     {
+      "line": "priorityList[4]",
+      "action": "cast 1225228",
+      "spell": 1225228,
+      "talent": "Bane of Havoc",
+      "builds_lacking": [
+       "destruction-incinerate-open-raid"
+      ]
+     },
+     {
+      "line": "priorityList[5]",
+      "action": "changeTarget",
+      "spell": 1225228,
+      "talent": "Bane of Havoc",
+      "builds_lacking": [
+       "destruction-incinerate-open-raid"
+      ]
+     },
+     {
+      "line": "priorityList[12]",
+      "action": "cast 17923",
+      "spell": 1293813,
+      "talent": "Incinerate",
+      "builds_lacking": [
+       "destruction-incinerate-open-raid"
+      ]
+     },
+     {
+      "line": "priorityList[15]",
+      "action": "cast 11668",
+      "spell": 1293813,
+      "talent": "Incinerate",
+      "builds_lacking": [
+       "destruction-incinerate-open-raid"
+      ]
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[0]",
+      "action": "cast 18288",
+      "spell": 1225228,
+      "talent": "Bane of Havoc",
+      "builds_lacking": [
+       "destruction-incinerate-open-raid"
+      ]
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[1]",
+      "action": "cast 11713",
+      "spell": 1225228,
+      "talent": "Bane of Havoc",
+      "builds_lacking": [
+       "destruction-incinerate-open-raid"
+      ]
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[2]",
+      "action": "changeTarget",
+      "spell": 1225228,
+      "talent": "Bane of Havoc",
+      "builds_lacking": [
+       "destruction-incinerate-open-raid"
+      ]
+     },
+     {
+      "line": "group \"Cooldowns\"[5]",
+      "action": "cast 11668",
+      "spell": 1293813,
+      "talent": "Incinerate",
+      "builds_lacking": [
+       "destruction-incinerate-open-raid"
+      ]
+     }
+    ],
+    "unresolved": [
+     {
+      "line": "priorityList[10]",
+      "action": "groupReference",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[0]",
+      "action": "cast 18288",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[1]",
+      "action": "cast 11713",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[2]",
+      "action": "changeTarget",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[4]",
+      "action": "changeTarget",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[6]",
+      "action": "changeTarget",
+      "spell": 603
+     },
+     {
+      "line": "group \"Single Target DoT Logic\"[0]",
+      "action": "cast 18288",
+      "spell": 603
+     },
+     {
+      "line": "group \"Single Target DoT Logic\"[1]",
+      "action": "cast 11713",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[0]",
+      "action": "cast None",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[1]",
+      "action": "cast None",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[2]",
+      "action": "cast 1259821",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[3]",
+      "action": "cast 20572",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[4]",
+      "action": "cast 20554",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[5]",
+      "action": "cast 11668",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[6]",
+      "action": "cast 1293813",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[7]",
+      "action": "cast 11689",
+      "spell": 603
+     },
+     {
+      "line": "variable \"Doom tick\"",
+      "action": "its value",
+      "spell": 603
+     },
+     {
+      "line": "variable \"Amount of Dooms left\"",
+      "action": "its value",
+      "spell": 603
+     }
+    ]
+   }
+  },
+  "best_any_rule": "destro|ours|destruction-incinerate-raid",
+  "gain_any_rule": 0.0493,
+  "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both"
  },
  "sb-raid": {
   "tree": "Destruction",
   "fights": 10000,
+  "shards": 0,
   "rotations": {
    "ours": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\warlock\\sb-raid-raid.apl.json",
    "destro": "F:\\wow-forever\\_reference\\data\\raidsim\\apls\\warlock\\upstream\\destro.apl.json"
@@ -552,7 +1136,8 @@
     "armor": "DemonArmor",
     "curseOptions": "Elements",
     "sacrificeSummon": true,
-    "summon": "Imp"
+    "summon": "Imp",
+    "soulShards": 32
    },
    "up:destro": {
     "summon": "Succubus",
@@ -568,72 +1153,304 @@
   },
   "dps": {
    "ours|ours|ds-ruin-raid": {
-    "1": 761.31,
-    "2": 763.02
+    "1": 783.73,
+    "2": 783.85
    },
    "ours|ours|opt-sb-raid-raid-dps": {
-    "1": 759.26,
-    "2": 760.71
+    "1": 787.23,
+    "2": 787.02
    },
    "ours|ours|destruction-ml-raid": {
-    "1": 794.56,
-    "2": 795.52
+    "1": 833.76,
+    "2": 834.07
    },
    "ours|ours|up:destro": {
-    "1": 717.09,
-    "2": 716.71
+    "1": 743.79,
+    "2": 743.89
    },
    "destro|ours|ds-ruin-raid": {
-    "1": 574.93,
-    "2": 574.98
+    "1": 586.84,
+    "2": 586.78
    },
    "destro|ours|opt-sb-raid-raid-dps": {
-    "1": 574.84,
-    "2": 574.77
+    "1": 587.44,
+    "2": 587.95
    },
    "destro|ours|destruction-ml-raid": {
-    "1": 610.63,
-    "2": 610.79
+    "1": 626.72,
+    "2": 626.91
    },
    "destro|ours|up:destro": {
-    "1": 740.73,
-    "2": 740.46
+    "1": 837.06,
+    "2": 838.06
+   },
+   "destro|ours|ds-ruin-raid|upstream rule": {
+    "1": 586.84,
+    "2": 586.78
+   },
+   "destro|ours|opt-sb-raid-raid-dps|upstream rule": {
+    "1": 587.44,
+    "2": 587.95
+   },
+   "destro|ours|destruction-ml-raid|upstream rule": {
+    "1": 626.72,
+    "2": 626.91
+   },
+   "destro|ours|up:destro|upstream rule": {
+    "1": 837.06,
+    "2": 838.06
    },
    "ours|up:destro|ds-ruin-raid": {
-    "1": 731.91,
-    "2": 731.99
+    "1": 752.26,
+    "2": 751.8
    },
    "ours|up:destro|opt-sb-raid-raid-dps": {
-    "1": 730.03,
-    "2": 730.71
+    "1": 754.48,
+    "2": 754.57
    },
    "ours|up:destro|destruction-ml-raid": {
-    "1": 769.14,
-    "2": 769.17
+    "1": 805.99,
+    "2": 806.51
    },
    "ours|up:destro|up:destro": {
-    "1": 775.04,
-    "2": 775.56
+    "1": 799.07,
+    "2": 798.72
    },
    "destro|up:destro|ds-ruin-raid": {
-    "1": 604.02,
-    "2": 603.89
+    "1": 609.42,
+    "2": 609.58
    },
    "destro|up:destro|opt-sb-raid-raid-dps": {
-    "1": 604.05,
-    "2": 603.64
+    "1": 609.97,
+    "2": 610.16
    },
    "destro|up:destro|destruction-ml-raid": {
-    "1": 640.61,
-    "2": 640.75
+    "1": 649.35,
+    "2": 649.95
    },
    "destro|up:destro|up:destro": {
-    "1": 799.83,
-    "2": 799.79
+    "1": 812.37,
+    "2": 812.57
+   },
+   "destro|up:destro|ds-ruin-raid|upstream rule": {
+    "1": 609.42,
+    "2": 609.58
+   },
+   "destro|up:destro|opt-sb-raid-raid-dps|upstream rule": {
+    "1": 609.97,
+    "2": 610.16
+   },
+   "destro|up:destro|destruction-ml-raid|upstream rule": {
+    "1": 649.35,
+    "2": 649.95
+   },
+   "destro|up:destro|up:destro|upstream rule": {
+    "1": 812.37,
+    "2": 812.57
    }
   },
   "our_best": "ours|ours|destruction-ml-raid",
-  "best": "destro|up:destro|up:destro",
-  "gain": 0.006
+  "best": "destro|ours|up:destro",
+  "gain": 0.0044,
+  "lint": {
+   "destro": {
+    "hidden": [],
+    "absent": [
+     {
+      "line": "priorityList[4]",
+      "action": "cast 1225228",
+      "spell": 1225228,
+      "talent": "Bane of Havoc",
+      "builds_lacking": [
+       "destruction-ml-raid",
+       "ds-ruin-raid",
+       "opt-sb-raid-raid-dps"
+      ]
+     },
+     {
+      "line": "priorityList[5]",
+      "action": "changeTarget",
+      "spell": 1225228,
+      "talent": "Bane of Havoc",
+      "builds_lacking": [
+       "destruction-ml-raid",
+       "ds-ruin-raid",
+       "opt-sb-raid-raid-dps"
+      ]
+     },
+     {
+      "line": "priorityList[8]",
+      "action": "cast 18932",
+      "spell": 1293816,
+      "talent": "Shadow and Flame",
+      "builds_lacking": [
+       "ds-ruin-raid",
+       "opt-sb-raid-raid-dps"
+      ]
+     },
+     {
+      "line": "priorityList[12]",
+      "action": "cast 17923",
+      "spell": 1293813,
+      "talent": "Incinerate",
+      "builds_lacking": [
+       "destruction-ml-raid",
+       "ds-ruin-raid",
+       "opt-sb-raid-raid-dps"
+      ]
+     },
+     {
+      "line": "priorityList[15]",
+      "action": "cast 11668",
+      "spell": 1293813,
+      "talent": "Incinerate",
+      "builds_lacking": [
+       "destruction-ml-raid",
+       "ds-ruin-raid",
+       "opt-sb-raid-raid-dps"
+      ]
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[0]",
+      "action": "cast 18288",
+      "spell": 1225228,
+      "talent": "Bane of Havoc",
+      "builds_lacking": [
+       "destruction-ml-raid",
+       "ds-ruin-raid",
+       "opt-sb-raid-raid-dps"
+      ]
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[1]",
+      "action": "cast 11713",
+      "spell": 1225228,
+      "talent": "Bane of Havoc",
+      "builds_lacking": [
+       "destruction-ml-raid",
+       "ds-ruin-raid",
+       "opt-sb-raid-raid-dps"
+      ]
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[2]",
+      "action": "changeTarget",
+      "spell": 1225228,
+      "talent": "Bane of Havoc",
+      "builds_lacking": [
+       "destruction-ml-raid",
+       "ds-ruin-raid",
+       "opt-sb-raid-raid-dps"
+      ]
+     },
+     {
+      "line": "group \"Cooldowns\"[5]",
+      "action": "cast 11668",
+      "spell": 1293813,
+      "talent": "Incinerate",
+      "builds_lacking": [
+       "destruction-ml-raid",
+       "ds-ruin-raid",
+       "opt-sb-raid-raid-dps"
+      ]
+     }
+    ],
+    "unresolved": [
+     {
+      "line": "priorityList[10]",
+      "action": "groupReference",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[0]",
+      "action": "cast 18288",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[1]",
+      "action": "cast 11713",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[2]",
+      "action": "changeTarget",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[4]",
+      "action": "changeTarget",
+      "spell": 603
+     },
+     {
+      "line": "group \"Multi Target DoT Logic\"[6]",
+      "action": "changeTarget",
+      "spell": 603
+     },
+     {
+      "line": "group \"Single Target DoT Logic\"[0]",
+      "action": "cast 18288",
+      "spell": 603
+     },
+     {
+      "line": "group \"Single Target DoT Logic\"[1]",
+      "action": "cast 11713",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[0]",
+      "action": "cast None",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[1]",
+      "action": "cast None",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[2]",
+      "action": "cast 1259821",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[3]",
+      "action": "cast 20572",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[4]",
+      "action": "cast 20554",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[5]",
+      "action": "cast 11668",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[6]",
+      "action": "cast 1293813",
+      "spell": 603
+     },
+     {
+      "line": "group \"Cooldowns\"[7]",
+      "action": "cast 11689",
+      "spell": 603
+     },
+     {
+      "line": "variable \"Doom tick\"",
+      "action": "its value",
+      "spell": 603
+     },
+     {
+      "line": "variable \"Amount of Dooms left\"",
+      "action": "its value",
+      "spell": 603
+     }
+    ]
+   }
+  },
+  "best_any_rule": "destro|ours|up:destro",
+  "gain_any_rule": 0.0044,
+  "rules": "official rows under our condition rule and, tagged '|upstream rule', upstream's; best and gain use our rule's rows only (what an adoption ships), best_any_rule and gain_any_rule both"
  }
 }

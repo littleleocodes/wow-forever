@@ -144,3 +144,39 @@ database row wins over our read of the live game.
 Hunters -4.8% to +7.9% (Track; pet focus, hawk crit, pet white crit), rogues +1% to +5%, Demonology +3%, Enhancement -1.4% to -2.5%,
 the tanks -1.6% to -3%; upstream changed its own builds or rotations for Balance, Retribution, Shadow, SV Melee, Combat, Elemental, the
 warlock's Wrack and Demonology, and the Protection warrior: the "simulator build first" re-checks (step 4).
+
+## Faction fallback: the class-quest items (read 2026-12-04 for the re-make; the Delegator's doubt on a879156e)
+
+Forever opens both classes to both factions (client CharBaseInfo, 1.60.1.71037: Paladin = Dwarf, Human, Undead; Shaman = Dwarf, Orc,
+Tauren, Troll, Windshaper Skyborne), so a side read from a paladin or shaman class quest is Classic's class split unless a Forever record
+says otherwise. Wowhead Forever's quest pages (Quick Facts):
+- 18471 Royal Seal of Eldre'Thalas (shaman; the head database's classAllowlist [7]): quest 7505 "Frost Shock and You", Side: Horde, no
+  class line, added 1.13.2 "Classic" (a Classic record), turned in inside Dire Maul. item-sources.json: side 2. Not established for Forever.
+- 18472 Royal Seal of Eldre'Thalas (paladin; classAllowlist [2]): quest 7501 "The Light and How To Swing It", Side: Alliance, no class
+  line, added 1.13.2 "Classic", turned in inside Dire Maul. item-sources.json: side 1. Not established for Forever.
+- 18807 Helm of Latent Power: quest 7668 "The Darkreaver Menace", Side: Horde, Class: Shaman, added 1.13.2 "Classic"; giver Sagorne
+  Creststrider in Orgrimmar (a Horde city: an Alliance shaman's route to it is not known). item-sources.json: side 2. Kind: a shaman class
+  quest (Scholomance). Not established for Forever.
+- 227935 Hammer of the Fallen Thane: quest 84332 "A Thane's Gratitude", **Side: Both**, Class: Paladin, added in patch 1.60.1 (a Forever
+  record; the last of five parts, started and ended at a Mysterious Chest in the Eastern Plaguelands). item-sources.json: **side 1, wrong**
+  by Wowhead's own Forever record. Kind: a paladin class quest chain made for Forever.
+The Delegator's proposed rule (no side from a quest class-restricted to a class Forever opens to both factions, unless a Forever fact
+confirms it) would leave all four neutral; the Hammer's own Forever record already says Both. For the re-make: where item-sources.json's
+side 1 for 84332 comes from, and whether other Forever-made quests carry a side their Wowhead record contradicts.
+
+## No-PvP answers owed at the re-make (2026-12-04; the GearCheck window's "Without PvP gear" switch, user-approved version 1)
+
+Lists that hold a PvP item with no no-PvP answer (the window's status "not_made"), read from gear_tables' records on 2026-12-04. Each
+needs at the re-make a no-PvP block (True Pre-BiS, True BiS) or a per-slot alternative with its gap (Easy Pre-BiS). The PvP items are
+battleground rewards: Arathi Basin reputation (League of Arathor, The Defilers), Warsong Gulch vendors (Illiyana Moonblaze, Kelm
+Hargunth), Alterac Valley vendors (Gaelden Hammersmith, Grunnda Wolfheart).
+- True Pre-BiS / True BiS (7): the bear tank, both lists (shoulders, wrists, waist, feet, a ring, the main hand); Protection paladin,
+  both (The Immovable Object); Protection warrior, both (shoulders, wrists, hands, legs, The Immovable Object); Combat daggers True
+  Pre-BiS (Don Julio's Band). The tank lists were never made without PvP; the daggers variant's was not.
+- Easy Pre-BiS (16, each with its Alliance and Horde blocks): Balance, Arms, Fury, Affliction, Affliction/Destruction,
+  Elemental/Enhancement, the five rogue specs (Assassination, Combat, Subtlety, Assassination/Combat, Assassination/Subtlety: all the
+  waist), Shadow (waist and Rune of Perfection), Discipline/Holy (waist), Feral Combat and the bear (Legionnaire's Band or Protector's
+  Band), Protection warrior (Legionnaire's Band). The Easy waist lines the pages print (Frost and others) are the per-slot answers the
+  rest lack.
+- Only looks unanswered, to check: Theramore Gauntlets (Protection warrior True Pre-BiS) is marked PvP, but its source is Theramore
+  Expeditionary Force reputation. If that faction is no battleground faction, the mark is wrong and the slot needs no answer.

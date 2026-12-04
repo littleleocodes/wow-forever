@@ -1,0 +1,1550 @@
+{
+ "hunter-survival-bis": {
+  "cls": "hunter",
+  "spec": "Survival",
+  "tier": "bis",
+  "slot": 13,
+  "other_trinket": 22321,
+  "build": "survival-raptor-raid",
+  "entry": "survival-pet-raid",
+  "target": "Beast",
+  "candidates": 79,
+  "excluded": {},
+  "screen_fights": 2000,
+  "tablet": {
+   "seed1": 1048.8741408096982,
+   "seed2": 1048.9283494100289,
+   "dps": 1048.9
+  },
+  "best_horde": {
+   "id": 272437,
+   "name": "Adaptive Combat Assistant",
+   "screen": 1043.5877349726927,
+   "seed1": 1044.1259016183424,
+   "seed2": 1044.1130824216355,
+   "dps": 1044.12,
+   "vs_tablet": [
+    -0.00453,
+    -0.00459
+   ]
+  },
+  "raced": [
+   {
+    "id": 272437,
+    "name": "Adaptive Combat Assistant",
+    "screen": 1043.5877349726927,
+    "seed1": 1044.1259016183424,
+    "seed2": 1044.1130824216355,
+    "dps": 1044.12,
+    "vs_tablet": [
+     -0.00453,
+     -0.00459
+    ]
+   },
+   {
+    "id": 11815,
+    "name": "Hand of Justice",
+    "screen": 1043.5558917390044,
+    "seed1": 1042.6858946929362,
+    "seed2": 1043.170486715818,
+    "dps": 1042.93,
+    "vs_tablet": [
+     -0.0059,
+     -0.00549
+    ]
+   },
+   {
+    "id": 280065,
+    "name": "Behemoth Bones",
+    "screen": 1042.163144835423,
+    "seed1": 1042.283152780771,
+    "seed2": 1042.3794943020002,
+    "dps": 1042.33,
+    "vs_tablet": [
+     -0.00628,
+     -0.00624
+    ]
+   },
+   {
+    "id": 18537,
+    "name": "Counterattack Lodestone",
+    "screen": 1041.0013068929543,
+    "seed1": 1041.1211315603964,
+    "seed2": 1041.2170472528812,
+    "dps": 1041.17,
+    "vs_tablet": [
+     -0.00739,
+     -0.00735
+    ]
+   },
+   {
+    "id": 18473,
+    "name": "Royal Seal of Eldre'Thalas",
+    "screen": 1039.4842962406751,
+    "seed1": 1039.6227017592453,
+    "seed2": 1039.7322576266306,
+    "dps": 1039.68,
+    "vs_tablet": [
+     -0.00882,
+     -0.00877
+    ]
+   },
+   {
+    "id": 19120,
+    "name": "Rune of the Guard Captain",
+    "screen": 1037.7157297189326,
+    "seed1": 1039.3523953834967,
+    "seed2": 1039.9572724965035,
+    "dps": 1039.65,
+    "vs_tablet": [
+     -0.00908,
+     -0.00855
+    ]
+   },
+   {
+    "id": 249470,
+    "name": "Molten Heart of the Mountain",
+    "screen": 1037.978139925824,
+    "seed1": 1038.0945363049025,
+    "seed2": 1038.1915739232036,
+    "dps": 1038.14,
+    "vs_tablet": [
+     -0.01028,
+     -0.01024
+    ]
+   },
+   {
+    "id": 270225,
+    "name": "Jewel of the Guard Captain",
+    "screen": 1037.5701785333872,
+    "seed1": 1037.66808578991,
+    "seed2": 1037.7049269763834,
+    "dps": 1037.69,
+    "vs_tablet": [
+     -0.01068,
+     -0.0107
+    ]
+   }
+  ],
+  "pin": "496baf7f1"
+ },
+ "hunter-survival-prebis": {
+  "cls": "hunter",
+  "spec": "Survival",
+  "tier": "prebis",
+  "slot": 13,
+  "other_trinket": 22321,
+  "build": "survival-raptor-raid",
+  "entry": "survival-pet-raid",
+  "target": "Beast",
+  "candidates": 78,
+  "excluded": {},
+  "screen_fights": 2000,
+  "tablet": {
+   "seed1": 1048.8741408096982,
+   "seed2": 1048.9283494100289,
+   "dps": 1048.9
+  },
+  "best_horde": {
+   "id": 272437,
+   "name": "Adaptive Combat Assistant",
+   "screen": 1043.5877349726927,
+   "seed1": 1044.1259016183424,
+   "seed2": 1044.1130824216355,
+   "dps": 1044.12,
+   "vs_tablet": [
+    -0.00453,
+    -0.00459
+   ]
+  },
+  "raced": [
+   {
+    "id": 272437,
+    "name": "Adaptive Combat Assistant",
+    "screen": 1043.5877349726927,
+    "seed1": 1044.1259016183424,
+    "seed2": 1044.1130824216355,
+    "dps": 1044.12,
+    "vs_tablet": [
+     -0.00453,
+     -0.00459
+    ]
+   },
+   {
+    "id": 11815,
+    "name": "Hand of Justice",
+    "screen": 1043.5558917390044,
+    "seed1": 1042.6858946929362,
+    "seed2": 1043.170486715818,
+    "dps": 1042.93,
+    "vs_tablet": [
+     -0.0059,
+     -0.00549
+    ]
+   },
+   {
+    "id": 280065,
+    "name": "Behemoth Bones",
+    "screen": 1042.163144835423,
+    "seed1": 1042.283152780771,
+    "seed2": 1042.3794943020002,
+    "dps": 1042.33,
+    "vs_tablet": [
+     -0.00628,
+     -0.00624
+    ]
+   },
+   {
+    "id": 18537,
+    "name": "Counterattack Lodestone",
+    "screen": 1041.0013068929543,
+    "seed1": 1041.1211315603964,
+    "seed2": 1041.2170472528812,
+    "dps": 1041.17,
+    "vs_tablet": [
+     -0.00739,
+     -0.00735
+    ]
+   },
+   {
+    "id": 18473,
+    "name": "Royal Seal of Eldre'Thalas",
+    "screen": 1039.4842962406751,
+    "seed1": 1039.6227017592453,
+    "seed2": 1039.7322576266306,
+    "dps": 1039.68,
+    "vs_tablet": [
+     -0.00882,
+     -0.00877
+    ]
+   },
+   {
+    "id": 19120,
+    "name": "Rune of the Guard Captain",
+    "screen": 1037.7157297189326,
+    "seed1": 1039.3523953834967,
+    "seed2": 1039.9572724965035,
+    "dps": 1039.65,
+    "vs_tablet": [
+     -0.00908,
+     -0.00855
+    ]
+   },
+   {
+    "id": 249470,
+    "name": "Molten Heart of the Mountain",
+    "screen": 1037.978139925824,
+    "seed1": 1038.0945363049025,
+    "seed2": 1038.1915739232036,
+    "dps": 1038.14,
+    "vs_tablet": [
+     -0.01028,
+     -0.01024
+    ]
+   },
+   {
+    "id": 270225,
+    "name": "Jewel of the Guard Captain",
+    "screen": 1037.5701785333872,
+    "seed1": 1037.66808578991,
+    "seed2": 1037.7049269763834,
+    "dps": 1037.69,
+    "vs_tablet": [
+     -0.01068,
+     -0.0107
+    ]
+   }
+  ],
+  "pin": "496baf7f1"
+ },
+ "rogue-assassination-dungeon": {
+  "cls": "rogue",
+  "spec": "Assassination",
+  "tier": "dungeon",
+  "slot": 13,
+  "other_trinket": 22321,
+  "build": "assassination-open-raid",
+  "entry": "assassination-raid",
+  "target": "Beast",
+  "candidates": 38,
+  "excluded": {},
+  "screen_fights": 2000,
+  "tablet": {
+   "seed1": 806.4205562347488,
+   "seed2": 806.3583443001611,
+   "dps": 806.39
+  },
+  "best_horde": {
+   "id": 11815,
+   "name": "Hand of Justice",
+   "screen": 803.013895029137,
+   "seed1": 802.6241448492781,
+   "seed2": 802.1340893054908,
+   "dps": 802.38,
+   "vs_tablet": [
+    -0.00471,
+    -0.00524
+   ]
+  },
+  "raced": [
+   {
+    "id": 11815,
+    "name": "Hand of Justice",
+    "screen": 803.013895029137,
+    "seed1": 802.6241448492781,
+    "seed2": 802.1340893054908,
+    "dps": 802.38,
+    "vs_tablet": [
+     -0.00471,
+     -0.00524
+    ]
+   },
+   {
+    "id": 19120,
+    "name": "Rune of the Guard Captain",
+    "screen": 799.9384034839449,
+    "seed1": 800.2888665065815,
+    "seed2": 800.8231280727199,
+    "dps": 800.56,
+    "vs_tablet": [
+     -0.0076,
+     -0.00686
+    ]
+   },
+   {
+    "id": 18537,
+    "name": "Counterattack Lodestone",
+    "screen": 799.6412851249412,
+    "seed1": 800.3848856232673,
+    "seed2": 800.1415951042587,
+    "dps": 800.26,
+    "vs_tablet": [
+     -0.00748,
+     -0.00771
+    ]
+   },
+   {
+    "id": 13213,
+    "name": "Smolderweb's Eye",
+    "screen": 798.1924277064882,
+    "seed1": 798.3666375585527,
+    "seed2": 798.8864861916495,
+    "dps": 798.63,
+    "vs_tablet": [
+     -0.00999,
+     -0.00927
+    ]
+   },
+   {
+    "id": 18465,
+    "name": "Royal Seal of Eldre'Thalas",
+    "screen": 798.1924277064882,
+    "seed1": 798.3666375585527,
+    "seed2": 798.8864861916495,
+    "dps": 798.63,
+    "vs_tablet": [
+     -0.00999,
+     -0.00927
+    ]
+   },
+   {
+    "id": 276337,
+    "name": "Thaelemaches' Talisman",
+    "screen": 796.6428194408658,
+    "seed1": 797.3859684895968,
+    "seed2": 797.1440459918208,
+    "dps": 797.27,
+    "vs_tablet": [
+     -0.0112,
+     -0.01143
+    ]
+   },
+   {
+    "id": 270225,
+    "name": "Jewel of the Guard Captain",
+    "screen": 796.5459960434962,
+    "seed1": 797.2063611538181,
+    "seed2": 796.838936805305,
+    "dps": 797.02,
+    "vs_tablet": [
+     -0.01143,
+     -0.01181
+    ]
+   },
+   {
+    "id": 274759,
+    "name": "Everlook Pathcarver",
+    "screen": 795.8535371481365,
+    "seed1": 795.3722507589614,
+    "seed2": 795.7095075129815,
+    "dps": 795.54,
+    "vs_tablet": [
+     -0.0137,
+     -0.01321
+    ]
+   }
+  ],
+  "pin": "496baf7f1"
+ },
+ "rogue-combat-dungeon": {
+  "cls": "rogue",
+  "spec": "Combat",
+  "tier": "dungeon",
+  "slot": 13,
+  "other_trinket": 22321,
+  "build": "combat-venom-preset-raid",
+  "entry": "combat-swords-raid",
+  "target": "Beast",
+  "candidates": 38,
+  "excluded": {},
+  "screen_fights": 2000,
+  "tablet": {
+   "seed1": 818.996449188025,
+   "seed2": 818.9119114066795,
+   "dps": 818.95
+  },
+  "best_horde": {
+   "id": 11815,
+   "name": "Hand of Justice",
+   "screen": 814.4763273673015,
+   "seed1": 814.2841791187401,
+   "seed2": 813.9882929195746,
+   "dps": 814.14,
+   "vs_tablet": [
+    -0.00575,
+    -0.00601
+   ]
+  },
+  "raced": [
+   {
+    "id": 11815,
+    "name": "Hand of Justice",
+    "screen": 814.4763273673015,
+    "seed1": 814.2841791187401,
+    "seed2": 813.9882929195746,
+    "dps": 814.14,
+    "vs_tablet": [
+     -0.00575,
+     -0.00601
+    ]
+   },
+   {
+    "id": 18537,
+    "name": "Counterattack Lodestone",
+    "screen": 813.2480489246934,
+    "seed1": 812.3621726414548,
+    "seed2": 812.4538703712201,
+    "dps": 812.41,
+    "vs_tablet": [
+     -0.0081,
+     -0.00789
+    ]
+   },
+   {
+    "id": 19120,
+    "name": "Rune of the Guard Captain",
+    "screen": 812.4198445876488,
+    "seed1": 811.7811739385096,
+    "seed2": 811.789678385087,
+    "dps": 811.79,
+    "vs_tablet": [
+     -0.00881,
+     -0.0087
+    ]
+   },
+   {
+    "id": 13213,
+    "name": "Smolderweb's Eye",
+    "screen": 809.4070105271961,
+    "seed1": 809.1728246784502,
+    "seed2": 809.1320461704463,
+    "dps": 809.15,
+    "vs_tablet": [
+     -0.01199,
+     -0.01194
+    ]
+   },
+   {
+    "id": 18465,
+    "name": "Royal Seal of Eldre'Thalas",
+    "screen": 809.4070105271961,
+    "seed1": 809.1728246784502,
+    "seed2": 809.1320461704463,
+    "dps": 809.15,
+    "vs_tablet": [
+     -0.01199,
+     -0.01194
+    ]
+   },
+   {
+    "id": 276337,
+    "name": "Thaelemaches' Talisman",
+    "screen": 809.7476915332143,
+    "seed1": 808.8643189298435,
+    "seed2": 808.9542203585,
+    "dps": 808.91,
+    "vs_tablet": [
+     -0.01237,
+     -0.01216
+    ]
+   },
+   {
+    "id": 270225,
+    "name": "Jewel of the Guard Captain",
+    "screen": 808.2915105016845,
+    "seed1": 807.4019183602724,
+    "seed2": 807.5481305168665,
+    "dps": 807.48,
+    "vs_tablet": [
+     -0.01416,
+     -0.01388
+    ]
+   },
+   {
+    "id": 18370,
+    "name": "Vigilance Charm",
+    "screen": 807.7058163881865,
+    "seed1": 806.8239042647355,
+    "seed2": 806.9127578510743,
+    "dps": 806.87,
+    "vs_tablet": [
+     -0.01486,
+     -0.01465
+    ]
+   }
+  ],
+  "pin": "496baf7f1"
+ },
+ "rogue-hybrid-assassination-combat-dungeon": {
+  "cls": "rogue",
+  "spec": "Hybrid Assassination/Combat",
+  "tier": "dungeon",
+  "slot": 13,
+  "other_trinket": 22321,
+  "build": "daggers-split-open-raid",
+  "entry": "combat-daggers-raid",
+  "target": "Beast",
+  "candidates": 38,
+  "excluded": {},
+  "screen_fights": 2000,
+  "tablet": {
+   "seed1": 795.9954278983748,
+   "seed2": 796.9749083088257,
+   "dps": 796.49
+  },
+  "best_horde": {
+   "id": 11815,
+   "name": "Hand of Justice",
+   "screen": 794.4056306955724,
+   "seed1": 793.6163181666042,
+   "seed2": 793.0706165298681,
+   "dps": 793.34,
+   "vs_tablet": [
+    -0.00299,
+    -0.0049
+   ]
+  },
+  "raced": [
+   {
+    "id": 11815,
+    "name": "Hand of Justice",
+    "screen": 794.4056306955724,
+    "seed1": 793.6163181666042,
+    "seed2": 793.0706165298681,
+    "dps": 793.34,
+    "vs_tablet": [
+     -0.00299,
+     -0.0049
+    ]
+   },
+   {
+    "id": 18537,
+    "name": "Counterattack Lodestone",
+    "screen": 791.2497760955395,
+    "seed1": 792.0461829368792,
+    "seed2": 792.4320568897454,
+    "dps": 792.24,
+    "vs_tablet": [
+     -0.00496,
+     -0.0057
+    ]
+   },
+   {
+    "id": 19120,
+    "name": "Rune of the Guard Captain",
+    "screen": 790.6685058369767,
+    "seed1": 791.3599604247213,
+    "seed2": 791.2499516965297,
+    "dps": 791.3,
+    "vs_tablet": [
+     -0.00582,
+     -0.00718
+    ]
+   },
+   {
+    "id": 276337,
+    "name": "Thaelemaches' Talisman",
+    "screen": 788.1446940888478,
+    "seed1": 788.939669628981,
+    "seed2": 789.3243914056995,
+    "dps": 789.13,
+    "vs_tablet": [
+     -0.00886,
+     -0.0096
+    ]
+   },
+   {
+    "id": 13213,
+    "name": "Smolderweb's Eye",
+    "screen": 787.8040500709279,
+    "seed1": 788.7040312822485,
+    "seed2": 789.3928265505856,
+    "dps": 789.05,
+    "vs_tablet": [
+     -0.00916,
+     -0.00951
+    ]
+   },
+   {
+    "id": 18465,
+    "name": "Royal Seal of Eldre'Thalas",
+    "screen": 787.8040500709279,
+    "seed1": 788.7040312822485,
+    "seed2": 789.3928265505856,
+    "dps": 789.05,
+    "vs_tablet": [
+     -0.00916,
+     -0.00951
+    ]
+   },
+   {
+    "id": 270225,
+    "name": "Jewel of the Guard Captain",
+    "screen": 787.3005729163228,
+    "seed1": 788.0695738102304,
+    "seed2": 788.5068966156829,
+    "dps": 788.29,
+    "vs_tablet": [
+     -0.00996,
+     -0.01063
+    ]
+   },
+   {
+    "id": 274759,
+    "name": "Everlook Pathcarver",
+    "screen": 786.5400665281745,
+    "seed1": 786.556998166418,
+    "seed2": 786.9665501387674,
+    "dps": 786.76,
+    "vs_tablet": [
+     -0.01186,
+     -0.01256
+    ]
+   }
+  ],
+  "pin": "496baf7f1"
+ },
+ "rogue-hybrid-assassination-subtlety-dungeon": {
+  "cls": "rogue",
+  "spec": "Hybrid Assassination/Subtlety",
+  "tier": "dungeon",
+  "slot": 13,
+  "other_trinket": 22321,
+  "build": "hybrid-assassination-subtlety-open-raid",
+  "entry": "subtlety-raid",
+  "target": "Beast",
+  "candidates": 38,
+  "excluded": {},
+  "screen_fights": 2000,
+  "tablet": {
+   "seed1": 814.2298503745174,
+   "seed2": 814.3363330656025,
+   "dps": 814.28
+  },
+  "best_horde": {
+   "id": 11815,
+   "name": "Hand of Justice",
+   "screen": 809.3754806948682,
+   "seed1": 809.9984816145237,
+   "seed2": 810.1625968752842,
+   "dps": 810.08,
+   "vs_tablet": [
+    -0.0052,
+    -0.00513
+   ]
+  },
+  "raced": [
+   {
+    "id": 11815,
+    "name": "Hand of Justice",
+    "screen": 809.3754806948682,
+    "seed1": 809.9984816145237,
+    "seed2": 810.1625968752842,
+    "dps": 810.08,
+    "vs_tablet": [
+     -0.0052,
+     -0.00513
+    ]
+   },
+   {
+    "id": 19120,
+    "name": "Rune of the Guard Captain",
+    "screen": 809.5013825639693,
+    "seed1": 809.5767683745303,
+    "seed2": 809.7965705271852,
+    "dps": 809.69,
+    "vs_tablet": [
+     -0.00571,
+     -0.00557
+    ]
+   },
+   {
+    "id": 18537,
+    "name": "Counterattack Lodestone",
+    "screen": 809.3466991818595,
+    "seed1": 809.3102883703385,
+    "seed2": 808.9179797121033,
+    "dps": 809.11,
+    "vs_tablet": [
+     -0.00604,
+     -0.00665
+    ]
+   },
+   {
+    "id": 13213,
+    "name": "Smolderweb's Eye",
+    "screen": 807.7177285060568,
+    "seed1": 807.9024649152128,
+    "seed2": 807.3490948593263,
+    "dps": 807.63,
+    "vs_tablet": [
+     -0.00777,
+     -0.00858
+    ]
+   },
+   {
+    "id": 18465,
+    "name": "Royal Seal of Eldre'Thalas",
+    "screen": 807.7177285060568,
+    "seed1": 807.9024649152128,
+    "seed2": 807.3490948593263,
+    "dps": 807.63,
+    "vs_tablet": [
+     -0.00777,
+     -0.00858
+    ]
+   },
+   {
+    "id": 276337,
+    "name": "Thaelemaches' Talisman",
+    "screen": 805.8776979572367,
+    "seed1": 805.8417551567921,
+    "seed2": 805.4509634993238,
+    "dps": 805.65,
+    "vs_tablet": [
+     -0.0103,
+     -0.01091
+    ]
+   },
+   {
+    "id": 270225,
+    "name": "Jewel of the Guard Captain",
+    "screen": 804.1770957423295,
+    "seed1": 804.1473978293537,
+    "seed2": 804.2804381923402,
+    "dps": 804.21,
+    "vs_tablet": [
+     -0.01238,
+     -0.01235
+    ]
+   },
+   {
+    "id": 18370,
+    "name": "Vigilance Charm",
+    "screen": 803.8541139095415,
+    "seed1": 803.8184441155538,
+    "seed2": 803.4285373751997,
+    "dps": 803.62,
+    "vs_tablet": [
+     -0.01279,
+     -0.01339
+    ]
+   }
+  ],
+  "pin": "496baf7f1"
+ },
+ "rogue-subtlety-dungeon": {
+  "cls": "rogue",
+  "spec": "Subtlety",
+  "tier": "dungeon",
+  "slot": 13,
+  "other_trinket": 22321,
+  "build": "subtlety-ml-raid",
+  "entry": "subtlety-raid",
+  "target": "Beast",
+  "candidates": 38,
+  "excluded": {},
+  "screen_fights": 2000,
+  "tablet": {
+   "seed1": 814.1482989416385,
+   "seed2": 813.8231578335314,
+   "dps": 813.99
+  },
+  "best_horde": {
+   "id": 11815,
+   "name": "Hand of Justice",
+   "screen": 811.3426168489037,
+   "seed1": 810.6376687110604,
+   "seed2": 810.7538020543088,
+   "dps": 810.7,
+   "vs_tablet": [
+    -0.00431,
+    -0.00377
+   ]
+  },
+  "raced": [
+   {
+    "id": 11815,
+    "name": "Hand of Justice",
+    "screen": 811.3426168489037,
+    "seed1": 810.6376687110604,
+    "seed2": 810.7538020543088,
+    "dps": 810.7,
+    "vs_tablet": [
+     -0.00431,
+     -0.00377
+    ]
+   },
+   {
+    "id": 18537,
+    "name": "Counterattack Lodestone",
+    "screen": 809.3739347105711,
+    "seed1": 809.5780070162941,
+    "seed2": 809.3635587230875,
+    "dps": 809.47,
+    "vs_tablet": [
+     -0.00561,
+     -0.00548
+    ]
+   },
+   {
+    "id": 19120,
+    "name": "Rune of the Guard Captain",
+    "screen": 808.9385639605921,
+    "seed1": 808.285994882598,
+    "seed2": 809.2258594202646,
+    "dps": 808.76,
+    "vs_tablet": [
+     -0.0072,
+     -0.00565
+    ]
+   },
+   {
+    "id": 13213,
+    "name": "Smolderweb's Eye",
+    "screen": 805.9229134949018,
+    "seed1": 806.055466323696,
+    "seed2": 806.3579068758032,
+    "dps": 806.21,
+    "vs_tablet": [
+     -0.00994,
+     -0.00917
+    ]
+   },
+   {
+    "id": 18465,
+    "name": "Royal Seal of Eldre'Thalas",
+    "screen": 805.9229134949018,
+    "seed1": 806.055466323696,
+    "seed2": 806.3579068758032,
+    "dps": 806.21,
+    "vs_tablet": [
+     -0.00994,
+     -0.00917
+    ]
+   },
+   {
+    "id": 276337,
+    "name": "Thaelemaches' Talisman",
+    "screen": 806.034850632429,
+    "seed1": 806.2379728317154,
+    "seed2": 806.0234948984094,
+    "dps": 806.13,
+    "vs_tablet": [
+     -0.00972,
+     -0.00958
+    ]
+   },
+   {
+    "id": 270225,
+    "name": "Jewel of the Guard Captain",
+    "screen": 804.8188748186559,
+    "seed1": 805.0070822821507,
+    "seed2": 804.7829925145721,
+    "dps": 804.9,
+    "vs_tablet": [
+     -0.01123,
+     -0.01111
+    ]
+   },
+   {
+    "id": 274760,
+    "name": "Everlook Delivery Bot",
+    "screen": 804.8133717264435,
+    "seed1": 804.7201737339421,
+    "seed2": 803.9704768038441,
+    "dps": 804.35,
+    "vs_tablet": [
+     -0.01158,
+     -0.01211
+    ]
+   }
+  ],
+  "pin": "496baf7f1"
+ },
+ "shaman-enhancement-dungeon": {
+  "cls": "shaman",
+  "spec": "Enhancement",
+  "tier": "dungeon",
+  "slot": 13,
+  "other_trinket": 22321,
+  "build": "enhancement-open-raid",
+  "entry": "enhancement-dps",
+  "target": "Beast",
+  "candidates": 39,
+  "excluded": {},
+  "screen_fights": 2000,
+  "tablet": {
+   "seed1": 856.3016871390961,
+   "seed2": 855.2351610026408,
+   "dps": 855.77
+  },
+  "best_horde": {
+   "id": 11815,
+   "name": "Hand of Justice",
+   "screen": 854.064531515658,
+   "seed1": 852.9550281958885,
+   "seed2": 852.2298994170893,
+   "dps": 852.59,
+   "vs_tablet": [
+    -0.00391,
+    -0.00351
+   ]
+  },
+  "raced": [
+   {
+    "id": 11815,
+    "name": "Hand of Justice",
+    "screen": 854.064531515658,
+    "seed1": 852.9550281958885,
+    "seed2": 852.2298994170893,
+    "dps": 852.59,
+    "vs_tablet": [
+     -0.00391,
+     -0.00351
+    ]
+   },
+   {
+    "id": 18537,
+    "name": "Counterattack Lodestone",
+    "screen": 849.0302206683868,
+    "seed1": 849.5889435272499,
+    "seed2": 849.3481987780854,
+    "dps": 849.47,
+    "vs_tablet": [
+     -0.00784,
+     -0.00688
+    ]
+   },
+   {
+    "id": 270225,
+    "name": "Jewel of the Guard Captain",
+    "screen": 848.7620417820888,
+    "seed1": 849.1690059759692,
+    "seed2": 849.3116883284699,
+    "dps": 849.24,
+    "vs_tablet": [
+     -0.00833,
+     -0.00693
+    ]
+   },
+   {
+    "id": 18471,
+    "name": "Royal Seal of Eldre'Thalas",
+    "screen": 848.4745300185361,
+    "seed1": 849.0297991630109,
+    "seed2": 848.7970299706675,
+    "dps": 848.91,
+    "vs_tablet": [
+     -0.00849,
+     -0.00753
+    ]
+   },
+   {
+    "id": 19120,
+    "name": "Rune of the Guard Captain",
+    "screen": 848.6887913660194,
+    "seed1": 848.6752616837495,
+    "seed2": 849.1076314305028,
+    "dps": 848.89,
+    "vs_tablet": [
+     -0.00891,
+     -0.00716
+    ]
+   },
+   {
+    "id": 18370,
+    "name": "Vigilance Charm",
+    "screen": 847.4217775920986,
+    "seed1": 847.9782886057868,
+    "seed2": 847.7387798453722,
+    "dps": 847.86,
+    "vs_tablet": [
+     -0.00972,
+     -0.00877
+    ]
+   },
+   {
+    "id": 13213,
+    "name": "Smolderweb's Eye",
+    "screen": 848.4281585218549,
+    "seed1": 847.2645298414992,
+    "seed2": 847.8164569353976,
+    "dps": 847.54,
+    "vs_tablet": [
+     -0.01055,
+     -0.00867
+    ]
+   },
+   {
+    "id": 276337,
+    "name": "Thaelemaches' Talisman",
+    "screen": 846.6175560539506,
+    "seed1": 847.1729611450523,
+    "seed2": 846.9340703790175,
+    "dps": 847.05,
+    "vs_tablet": [
+     -0.01066,
+     -0.00971
+    ]
+   }
+  ],
+  "pin": "496baf7f1"
+ },
+ "shaman-hybrid-elemental-enhancement-dungeon": {
+  "cls": "shaman",
+  "spec": "Hybrid Elemental/Enhancement",
+  "tier": "dungeon",
+  "slot": 12,
+  "other_trinket": 22321,
+  "build": "elemental-enhancement-ml-raid",
+  "entry": "enhancement-dps",
+  "target": "Beast",
+  "candidates": 39,
+  "excluded": {},
+  "screen_fights": 2000,
+  "tablet": {
+   "seed1": 836.5504960725224,
+   "seed2": 837.4153576737921,
+   "dps": 836.98
+  },
+  "best_horde": {
+   "id": 11815,
+   "name": "Hand of Justice",
+   "screen": 831.3845334037225,
+   "seed1": 832.887735087807,
+   "seed2": 833.7092820450009,
+   "dps": 833.3,
+   "vs_tablet": [
+    -0.00438,
+    -0.00443
+   ]
+  },
+  "raced": [
+   {
+    "id": 11815,
+    "name": "Hand of Justice",
+    "screen": 831.3845334037225,
+    "seed1": 832.887735087807,
+    "seed2": 833.7092820450009,
+    "dps": 833.3,
+    "vs_tablet": [
+     -0.00438,
+     -0.00443
+    ]
+   },
+   {
+    "id": 270225,
+    "name": "Jewel of the Guard Captain",
+    "screen": 830.963208580658,
+    "seed1": 830.7108878508119,
+    "seed2": 830.5987750380932,
+    "dps": 830.65,
+    "vs_tablet": [
+     -0.00698,
+     -0.00814
+    ]
+   },
+   {
+    "id": 18537,
+    "name": "Counterattack Lodestone",
+    "screen": 829.9306023917468,
+    "seed1": 830.4164419409913,
+    "seed2": 830.465186657711,
+    "dps": 830.44,
+    "vs_tablet": [
+     -0.00733,
+     -0.0083
+    ]
+   },
+   {
+    "id": 19120,
+    "name": "Rune of the Guard Captain",
+    "screen": 830.0636162638745,
+    "seed1": 830.513120022729,
+    "seed2": 830.1470401223942,
+    "dps": 830.33,
+    "vs_tablet": [
+     -0.00722,
+     -0.00868
+    ]
+   },
+   {
+    "id": 18471,
+    "name": "Royal Seal of Eldre'Thalas",
+    "screen": 829.7668900555516,
+    "seed1": 830.2508109524022,
+    "seed2": 830.2955039598543,
+    "dps": 830.27,
+    "vs_tablet": [
+     -0.00753,
+     -0.0085
+    ]
+   },
+   {
+    "id": 13213,
+    "name": "Smolderweb's Eye",
+    "screen": 829.3657690078827,
+    "seed1": 829.5787910427796,
+    "seed2": 829.2770076390029,
+    "dps": 829.43,
+    "vs_tablet": [
+     -0.00833,
+     -0.00972
+    ]
+   },
+   {
+    "id": 18370,
+    "name": "Vigilance Charm",
+    "screen": 828.4876453660947,
+    "seed1": 828.9723209778542,
+    "seed2": 829.0206359023933,
+    "dps": 829.0,
+    "vs_tablet": [
+     -0.00906,
+     -0.01002
+    ]
+   },
+   {
+    "id": 274759,
+    "name": "Everlook Pathcarver",
+    "screen": 828.5336277442966,
+    "seed1": 827.0621555513621,
+    "seed2": 828.2529469656138,
+    "dps": 827.66,
+    "vs_tablet": [
+     -0.01134,
+     -0.01094
+    ]
+   }
+  ],
+  "pin": "496baf7f1"
+ },
+ "warrior-arms-dungeon": {
+  "cls": "warrior",
+  "spec": "Arms",
+  "tier": "dungeon",
+  "slot": 13,
+  "other_trinket": 22321,
+  "build": "arms-battle-raid",
+  "entry": "arms-battle-raid",
+  "target": "Beast",
+  "candidates": 38,
+  "excluded": {},
+  "screen_fights": 2000,
+  "tablet": {
+   "seed1": 794.0852767304523,
+   "seed2": 793.2256320481474,
+   "dps": 793.66
+  },
+  "best_horde": {
+   "id": 11815,
+   "name": "Hand of Justice",
+   "screen": 792.9926384014306,
+   "seed1": 792.8235291758423,
+   "seed2": 793.0126795393254,
+   "dps": 792.92,
+   "vs_tablet": [
+    -0.00159,
+    -0.00027
+   ]
+  },
+  "raced": [
+   {
+    "id": 11815,
+    "name": "Hand of Justice",
+    "screen": 792.9926384014306,
+    "seed1": 792.8235291758423,
+    "seed2": 793.0126795393254,
+    "dps": 792.92,
+    "vs_tablet": [
+     -0.00159,
+     -0.00027
+    ]
+   },
+   {
+    "id": 18537,
+    "name": "Counterattack Lodestone",
+    "screen": 786.3023971692755,
+    "seed1": 786.1530477978115,
+    "seed2": 786.9200785705086,
+    "dps": 786.54,
+    "vs_tablet": [
+     -0.00999,
+     -0.00795
+    ]
+   },
+   {
+    "id": 18370,
+    "name": "Vigilance Charm",
+    "screen": 784.2418759292008,
+    "seed1": 784.0926872364241,
+    "seed2": 784.8575745758596,
+    "dps": 784.48,
+    "vs_tablet": [
+     -0.01258,
+     -0.01055
+    ]
+   },
+   {
+    "id": 276337,
+    "name": "Thaelemaches' Talisman",
+    "screen": 783.2116153091633,
+    "seed1": 783.0625069557312,
+    "seed2": 783.8263225785439,
+    "dps": 783.44,
+    "vs_tablet": [
+     -0.01388,
+     -0.01185
+    ]
+   },
+   {
+    "id": 270225,
+    "name": "Jewel of the Guard Captain",
+    "screen": 783.2898669574032,
+    "seed1": 782.9049228093238,
+    "seed2": 783.5424478233845,
+    "dps": 783.22,
+    "vs_tablet": [
+     -0.01408,
+     -0.01221
+    ]
+   },
+   {
+    "id": 19120,
+    "name": "Rune of the Guard Captain",
+    "screen": 782.7994474280883,
+    "seed1": 782.7389226879645,
+    "seed2": 782.7678927989865,
+    "dps": 782.75,
+    "vs_tablet": [
+     -0.01429,
+     -0.01318
+    ]
+   },
+   {
+    "id": 274759,
+    "name": "Everlook Pathcarver",
+    "screen": 780.2582489913566,
+    "seed1": 781.9622783853347,
+    "seed2": 781.6170773259357,
+    "dps": 781.79,
+    "vs_tablet": [
+     -0.01527,
+     -0.01463
+    ]
+   },
+   {
+    "id": 13213,
+    "name": "Smolderweb's Eye",
+    "screen": 779.6478933643532,
+    "seed1": 779.2689406448573,
+    "seed2": 779.0877946778489,
+    "dps": 779.18,
+    "vs_tablet": [
+     -0.01866,
+     -0.01782
+    ]
+   }
+  ],
+  "pin": "496baf7f1"
+ },
+ "warrior-fury-dungeon": {
+  "cls": "warrior",
+  "spec": "Fury",
+  "tier": "dungeon",
+  "slot": 13,
+  "other_trinket": 22321,
+  "build": "fury-dual-wield-open-raid",
+  "entry": "fury-dw-raid",
+  "target": "Beast",
+  "candidates": 38,
+  "excluded": {},
+  "screen_fights": 2000,
+  "tablet": {
+   "seed1": 824.2700848534889,
+   "seed2": 824.2009870922674,
+   "dps": 824.24
+  },
+  "best_horde": {
+   "id": 11815,
+   "name": "Hand of Justice",
+   "screen": 819.973051384251,
+   "seed1": 819.965604056927,
+   "seed2": 820.5325148433418,
+   "dps": 820.25,
+   "vs_tablet": [
+    -0.00522,
+    -0.00445
+   ]
+  },
+  "raced": [
+   {
+    "id": 11815,
+    "name": "Hand of Justice",
+    "screen": 819.973051384251,
+    "seed1": 819.965604056927,
+    "seed2": 820.5325148433418,
+    "dps": 820.25,
+    "vs_tablet": [
+     -0.00522,
+     -0.00445
+    ]
+   },
+   {
+    "id": 18537,
+    "name": "Counterattack Lodestone",
+    "screen": 814.4431834281546,
+    "seed1": 815.1747860414889,
+    "seed2": 815.867927213495,
+    "dps": 815.52,
+    "vs_tablet": [
+     -0.01103,
+     -0.01011
+    ]
+   },
+   {
+    "id": 19120,
+    "name": "Rune of the Guard Captain",
+    "screen": 814.0189596779454,
+    "seed1": 815.3344173355769,
+    "seed2": 814.2761002016094,
+    "dps": 814.81,
+    "vs_tablet": [
+     -0.01084,
+     -0.01204
+    ]
+   },
+   {
+    "id": 18370,
+    "name": "Vigilance Charm",
+    "screen": 812.1248058811352,
+    "seed1": 812.8544769224691,
+    "seed2": 813.5449898306505,
+    "dps": 813.2,
+    "vs_tablet": [
+     -0.01385,
+     -0.01293
+    ]
+   },
+   {
+    "id": 13213,
+    "name": "Smolderweb's Eye",
+    "screen": 812.7233111793994,
+    "seed1": 813.0107384957377,
+    "seed2": 812.0639977352047,
+    "dps": 812.54,
+    "vs_tablet": [
+     -0.01366,
+     -0.01473
+    ]
+   },
+   {
+    "id": 270225,
+    "name": "Jewel of the Guard Captain",
+    "screen": 810.9338758880644,
+    "seed1": 811.7820219755233,
+    "seed2": 812.3931994407694,
+    "dps": 812.09,
+    "vs_tablet": [
+     -0.01515,
+     -0.01433
+    ]
+   },
+   {
+    "id": 276337,
+    "name": "Thaelemaches' Talisman",
+    "screen": 810.965617107625,
+    "seed1": 811.6943223629621,
+    "seed2": 812.3835211392308,
+    "dps": 812.04,
+    "vs_tablet": [
+     -0.01526,
+     -0.01434
+    ]
+   },
+   {
+    "id": 274759,
+    "name": "Everlook Pathcarver",
+    "screen": 810.0189994632807,
+    "seed1": 809.7933585418049,
+    "seed2": 810.4210736022166,
+    "dps": 810.11,
+    "vs_tablet": [
+     -0.01756,
+     -0.01672
+    ]
+   }
+  ],
+  "pin": "496baf7f1"
+ },
+ "paladin-hybrid-protection-retribution-dungeon": {
+  "cls": "paladin",
+  "spec": "Hybrid Protection/Retribution",
+  "tier": "dungeon",
+  "slot": 13,
+  "other_trinket": 22321,
+  "build": "prot-ret-ml-raid",
+  "entry": "ret-dps",
+  "target": "Beast",
+  "candidates": 38,
+  "excluded": {},
+  "screen_fights": 2000,
+  "tablet": {
+   "seed1": 709.9641715704026,
+   "seed2": 710.4092252875894,
+   "dps": 710.19
+  },
+  "best_horde": {
+   "id": 11815,
+   "name": "Hand of Justice",
+   "screen": 709.161342453673,
+   "seed1": 707.5906032781321,
+   "seed2": 708.0838585258682,
+   "dps": 707.84,
+   "vs_tablet": [
+    -0.00334,
+    -0.00327
+   ]
+  },
+  "raced": [
+   {
+    "id": 11815,
+    "name": "Hand of Justice",
+    "screen": 709.161342453673,
+    "seed1": 707.5906032781321,
+    "seed2": 708.0838585258682,
+    "dps": 707.84,
+    "vs_tablet": [
+     -0.00334,
+     -0.00327
+    ]
+   },
+   {
+    "id": 18537,
+    "name": "Counterattack Lodestone",
+    "screen": 704.161893431119,
+    "seed1": 704.2182099300284,
+    "seed2": 703.8399151702413,
+    "dps": 704.03,
+    "vs_tablet": [
+     -0.00809,
+     -0.00925
+    ]
+   },
+   {
+    "id": 270225,
+    "name": "Jewel of the Guard Captain",
+    "screen": 704.1378900230756,
+    "seed1": 704.1813439718286,
+    "seed2": 703.776515480577,
+    "dps": 703.98,
+    "vs_tablet": [
+     -0.00815,
+     -0.00934
+    ]
+   },
+   {
+    "id": 18370,
+    "name": "Vigilance Charm",
+    "screen": 703.0811596554272,
+    "seed1": 703.137898384312,
+    "seed2": 702.7609558745655,
+    "dps": 702.95,
+    "vs_tablet": [
+     -0.00961,
+     -0.01077
+    ]
+   },
+   {
+    "id": 274759,
+    "name": "Everlook Pathcarver",
+    "screen": 702.65791787458,
+    "seed1": 702.1797273965904,
+    "seed2": 702.4210039809522,
+    "dps": 702.3,
+    "vs_tablet": [
+     -0.01096,
+     -0.01124
+    ]
+   },
+   {
+    "id": 276337,
+    "name": "Thaelemaches' Talisman",
+    "screen": 702.000425879733,
+    "seed1": 702.0575868385898,
+    "seed2": 701.6819965788887,
+    "dps": 701.87,
+    "vs_tablet": [
+     -0.01114,
+     -0.01228
+    ]
+   },
+   {
+    "id": 274760,
+    "name": "Everlook Delivery Bot",
+    "screen": 702.3498038505862,
+    "seed1": 701.1342241557069,
+    "seed2": 701.1326245490033,
+    "dps": 701.13,
+    "vs_tablet": [
+     -0.01244,
+     -0.01306
+    ]
+   },
+   {
+    "id": 18472,
+    "name": "Royal Seal of Eldre'Thalas",
+    "screen": 701.0439339245936,
+    "seed1": 701.102236799847,
+    "seed2": 700.7310562297167,
+    "dps": 700.92,
+    "vs_tablet": [
+     -0.01248,
+     -0.01362
+    ]
+   }
+  ],
+  "pin": "496baf7f1"
+ }
+}
