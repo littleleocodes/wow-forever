@@ -3,7 +3,7 @@
  "made": "2026-12-04",
  "client_build": "1.60.1.71139",
  "sample": false,
- "note": "Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, craft or world-drop source. Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 1688 items), else the wowsims/forever simulator's item database (1271), else Classic's item table and its equip spells read as stats (426 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses are left out, as are random-suffix items, grey items, white items no vendor sells, PvP and raid rewards. A Forever quest (id 90000+) has no level or giver position: its name and zone come from Blizzard's quest API cache. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
+ "note": "Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, craft or world-drop source. Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 1684 items), else the wowsims/forever simulator's item database (1271), else Classic's item table and its equip spells read as stats (427 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses are left out, as are random-suffix items, grey items, white items no vendor sells, PvP and raid rewards. A Forever quest (id 90000+) has no level or giver position: its name and zone come from Blizzard's quest API cache. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
  "credits": "GearCheck Leveling data (forever-gear-leveling.json), made by the wow-forever knowledge base.\nQuests, quest givers and positions, vendors, dungeon loot and drop chances, crafts and recipes, and the stats of items the WoW: Forever client tables lack come from the CMaNGOS classic-db world database (https://github.com/cmangos/classic-db, commit c33f90b8e), Copyright (C) the CMaNGOS project, licensed under the GNU General Public License version 3. This data file is a work derived from it and is distributed under the same licence: GNU GPL v3 (https://www.gnu.org/licenses/gpl-3.0.html). You may copy, change and share it under that licence's terms; it comes with no warranty.\nItem stats: the WoW: Forever client's item tables (via wago.tools) read by the wowsims/forever simulator's rules, and the simulator's item database (https://github.com/wowsims/forever, MIT licence). Map positions use World of Warcraft Classic's map bounds.\nQuest levels, chains and drop chances are Classic's; WoW: Forever may differ. A reward marked checked is named as that item's source by the simulator's Forever item database.",
  "classes": [
   "paladin"
@@ -21697,6 +21697,9 @@
     "attack_power": 16,
     "stamina": 3
    },
+   "uncounted": [
+    "conditional"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -26414,6 +26417,9 @@
    "stats": {
     "dodge_rating": 12
    },
+   "uncounted": [
+    "use"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -38573,6 +38579,34 @@
     }
    ]
   },
+  "6953": {
+   "name": "Verigan's Fist",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 5,
+   "level": 0,
+   "bind": "pickup",
+   "classes": [
+    "paladin"
+   ],
+   "stats": {
+    "intellect": 6,
+    "spirit": 10,
+    "stamina": 5
+   },
+   "dps": 25.6,
+   "speed": 3.2,
+   "uncounted": [
+    "proc"
+   ],
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 1806
+    }
+   ]
+  },
   "6998": {
    "name": "Nimbus Boots",
    "quality": 2,
@@ -40062,6 +40096,9 @@
    "stats": {
     "armor": 55
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "craft",
@@ -51731,6 +51768,9 @@
     "armor": 49,
     "stamina": 4
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "craft",
@@ -51829,6 +51869,9 @@
     "armor": 190,
     "stamina": 15
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "craft",
@@ -52228,6 +52271,7 @@
    "dps": 35.8,
    "speed": 2.0,
    "uncounted": [
+    "conditional",
     "use"
    ],
    "sources": [
@@ -53137,6 +53181,9 @@
     "defense_rating": 4,
     "health_regen": 11
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -55746,6 +55793,9 @@
    },
    "dps": 32.9,
    "speed": 2.1,
+   "uncounted": [
+    "conditional"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -55767,6 +55817,9 @@
    },
    "dps": 42.6,
    "speed": 3.3,
+   "uncounted": [
+    "conditional"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -60323,6 +60376,9 @@
    "stats": {},
    "dps": 51.2,
    "speed": 3.2,
+   "uncounted": [
+    "proc"
+   ],
    "sources": [
     {
      "kind": "craft",
@@ -64758,6 +64814,28 @@
      "npc": 10508,
      "chance": 0.02,
      "basis": "classic"
+    }
+   ]
+  },
+  "13315": {
+   "name": "Testament of Hope",
+   "quality": 2,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 0,
+   "bind": "pickup",
+   "stats": {
+    "spirit": 10
+   },
+   "uncounted": [
+    "use"
+   ],
+   "classic_stats": true,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 5282
     }
    ]
   },
@@ -80010,6 +80088,9 @@
    },
    "dps": 35.9,
    "speed": 2.2,
+   "uncounted": [
+    "conditional"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -81719,6 +81800,9 @@
     "attack_power": 10,
     "stamina": 2
    },
+   "uncounted": [
+    "conditional"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -90490,7 +90574,8 @@
     "spirit": 10
    },
    "uncounted": [
-    "equip"
+    "equip",
+    "use"
    ],
    "sources": [
     {
@@ -95200,6 +95285,9 @@
     "armor": 36,
     "stamina": 12
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -95219,6 +95307,9 @@
     "armor": 43,
     "stamina": 15
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -97788,6 +97879,9 @@
     "stamina": 8,
     "weapon_skill": 4
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -98399,7 +98493,8 @@
    "unique": true,
    "stats": {},
    "uncounted": [
-    "set"
+    "set",
+    "use"
    ],
    "sources": [
     {
@@ -98516,72 +98611,6 @@
      "kind": "vendor",
      "npc": 14754,
      "price": 20000
-    }
-   ]
-  },
-  "21709": {
-   "name": "Ring of the Fallen God",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "hit_rating": 10,
-    "intellect": 6,
-    "spell_power": 37,
-    "stamina": 5
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8802,
-     "choice": true
-    }
-   ]
-  },
-  "21710": {
-   "name": "Cloak of the Fallen God",
-   "quality": 4,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "agility": 26,
-    "armor": 66,
-    "stamina": 15,
-    "strength": 11
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8802,
-     "choice": true
-    }
-   ]
-  },
-  "21712": {
-   "name": "Amulet of the Fallen God",
-   "quality": 4,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "mp5": 6,
-    "spell_healing": 57,
-    "stamina": 11
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8802,
-     "choice": true
     }
    ]
   },
@@ -99004,6 +99033,9 @@
     "attack_power": 32,
     "crit_rating": 14
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "craft",
@@ -99093,6 +99125,9 @@
     "armor": 397,
     "strength": 25
    },
+   "uncounted": [
+    "equip"
+   ],
    "sources": [
     {
      "kind": "craft",
@@ -101696,6 +101731,7 @@
     "stamina": 15
    },
    "uncounted": [
+    "conditional",
     "set"
    ],
    "sources": [
@@ -101736,6 +101772,7 @@
     "stamina": 15
    },
    "uncounted": [
+    "conditional",
     "set"
    ],
    "sources": [
@@ -101765,6 +101802,7 @@
     "stamina": 15
    },
    "uncounted": [
+    "conditional",
     "set"
    ],
    "sources": [
@@ -101795,6 +101833,7 @@
     "stamina": 10
    },
    "uncounted": [
+    "conditional",
     "set"
    ],
    "sources": [
@@ -107615,6 +107654,41 @@
     9607
    ]
   },
+  "1806": {
+   "name": "The Test of Righteousness",
+   "level": 22,
+   "min_level": 20,
+   "side": "alliance",
+   "races": [
+    "Human",
+    "Dwarf"
+   ],
+   "classes": [
+    "paladin"
+   ],
+   "kind": "normal",
+   "giver": {
+    "type": "npc",
+    "id": 6181,
+    "name": "Jordan Stilwell",
+    "zone": "Dun Morogh",
+    "map": 1426,
+    "x": 52.5,
+    "y": 36.9
+   },
+   "chain": [
+    1649,
+    1650,
+    1651,
+    1652,
+    1653,
+    1654
+   ],
+   "rewards": [
+    6953
+   ],
+   "checked": "forever"
+  },
   "2038": {
    "name": "Bingles' Missing Supplies",
    "level": 15,
@@ -110868,6 +110942,27 @@
    ],
    "checked": "forever"
   },
+  "5282": {
+   "name": "The Restless Souls",
+   "level": 60,
+   "min_level": 55,
+   "kind": "dungeon",
+   "giver": {
+    "type": "npc",
+    "id": 11140,
+    "name": "Egan",
+    "zone": "Western Plaguelands",
+    "map": 1422,
+    "x": 73.5,
+    "y": 15.3
+   },
+   "chain": [
+    5281
+   ],
+   "rewards": [
+    13315
+   ]
+  },
   "5321": {
    "name": "The Sleeper Has Awakened",
    "level": 20,
@@ -113944,27 +114039,6 @@
    "choices": [
     21200,
     21210
-   ],
-   "checked": "forever"
-  },
-  "8802": {
-   "name": "The Savior of Kalimdor",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15379,
-    "name": "Caelestrasz",
-    "zone": "Ahn'Qiraj"
-   },
-   "chain": [
-    8801
-   ],
-   "choices": [
-    21712,
-    21710,
-    21709
    ],
    "checked": "forever"
   },

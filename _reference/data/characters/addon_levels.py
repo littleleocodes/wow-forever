@@ -65,8 +65,11 @@ RACES = {1: "Human", 2: "Orc", 4: "Dwarf", 8: "Night Elf", 16: "Undead", 32: "Ta
 SKILL = {164: "Blacksmithing", 165: "Leatherworking", 171: "Alchemy", 182: "Herbalism", 186: "Mining", 197: "Tailoring", 202: "Engineering",
          333: "Enchanting", 393: "Skinning", 129: "First Aid", 185: "Cooking", 356: "Fishing"}
 STANDING = ["Hated", "Hostile", "Unfriendly", "Neutral", "Friendly", "Honored", "Revered", "Exalted"]
-UNUSED = re.compile(r"UNUSED|DEPRECATED|\bNYI\b|\(TEST\)|\bTEST\b|^zz|<.*>|\[.*\]|PH\b", re.I)
-NOT_ITEM = re.compile(r"^(?:Test|QA|Monster -|Deprecated|OLD|\[PH\])|\bDEPRECATED\b|\(old\)|\bTEST\b", re.I)
+# unused markers, case-sensitive (2026-12-04, the Delegator's check: with re.I, r"\bTEST\b" had dropped The Test of Righteousness, the
+# paladin's Verigan's Fist quest, and 21 other real quests; no quest title in the dump carries a marker)
+UNUSED = re.compile(r"UNUSED|DEPRECATED|\bNYI\b|\bTEST\b|^zz|<[^>]*>|\[[^\]]*\]")
+NOT_ITEM = re.compile(r"^(?:QA|Monster -|Deprecated\b|OLD|\(OLD\)|\[PH\]|Test(?=[A-Z ]))|\bTest\b|\bTEST\b|\btest\b|\bDEPRECATED\b|"
+                      r"\((?:old|OLD|UNUSED|Deprecated|test|Test|TEST)\)")   # (not "Old Greatsword", "Testament of Hope")
 
 # item mod -> the values file's keys (wish list "Stat keys and units"); flat mana and health and resistances have no key and are left out
 MOD_KEY = {3: "agility", 4: "strength", 5: "intellect", 6: "spirit", 7: "stamina", 12: "defense_rating", 13: "dodge_rating",
@@ -251,10 +254,16 @@ def client_stats(iid):
 
 
 def client_effects():
-    """{item: [(trigger, spell)]} from ItemXItemEffect and ItemEffect at ITEM_BUILD."""
-    eff = {int(r["ID"]): (int(r["TriggerType"]), int(r["SpellID"])) for r in wago("ItemEffect", ITEM_BUILD) if r.get("ID")}
+    """{item: [(trigger, spell)]} from ItemXItemEffect and ItemEffect at the newest build whose link table is whole: the 71091 download
+    holds 10,416 links against 12,684 at 71037 (Verigan's Fist's Holyfire proc among the missing; 2026-12-04), so a build with under 95%
+    of the largest table's rows is passed over."""
+    files = sorted(FI.WAGO.glob("ItemXItemEffect-1.60.1.*.csv"), key=lambda p: int(p.stem.rsplit(".", 1)[1]))
+    sizes = {p: sum(1 for _ in open(p, encoding="utf-8")) for p in files}
+    build = next(p for p in reversed(files) if sizes[p] >= 0.95 * max(sizes.values())).stem.split("-", 1)[1]
+    USED_BUILDS["ItemXItemEffect"] = build
+    eff = {int(r["ID"]): (int(r["TriggerType"]), int(r["SpellID"])) for r in wago("ItemEffect", build) if r.get("ID")}
     out = {}
-    for r in wago("ItemXItemEffect", ITEM_BUILD):
+    for r in wago("ItemXItemEffect", build):
         if r.get("ItemID") and int(r["ItemEffectID"]) in eff:
             out.setdefault(int(r["ItemID"]), []).append(eff[int(r["ItemEffectID"])])
     return out
@@ -436,7 +445,8 @@ def build(classes):
                 db_quest.setdefault(it["id"], set()).add(s["quest"]["id"])
     keep_q = {}
     for q, r in qt.items():
-        if UNUSED.search(r["Title"] or "") or int(r["Type"] or 0) in (41, 62) or q not in starters:
+        if (UNUSED.search(r["Title"] or "") or int(r["Type"] or 0) in (41, 62) or q not in starters
+                or int(r["ZoneOrSort"] or 0) in IP.RAIDS):   # a raid zone's quest (The Fall of Kel'Thuzad) is a raid reward
             continue
         rc = int(r["RequiredClasses"] or 0)
         if rc and not any(rc & CLASS_BIT[c] for c in classes):
@@ -577,7 +587,11 @@ def build(classes):
         if cs:
             st, dps, speed = cs
             stat_from["client"] += 1
-            for trig, sid in fx.get(iid, []):
+            # the client's effect tables list about 7,500 items (Verigan's Fist's chance on hit is not among them, while Wowhead's
+            # Forever tooltip shows it): Classic's spells of the item join them; a Classic equip spell that is a plain stat is a stat
+            # line in Forever's tables already
+            classic_fx = [(int(r[f"spelltrigger_{k}"] or 0), int(r[f"spellid_{k}"] or 0)) for k in range(1, 6) if int(r[f"spellid_{k}"] or 0)]
+            for trig, sid in fx.get(iid, []) + classic_fx:
                 if trig == 1 and spells.as_stats(sid) is not None and sid < 1000000:
                     continue   # a Classic stat spell the client still lists: its stat is already a stat line
                 if trig == 1 and sid >= 1000000:
