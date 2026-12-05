@@ -39,6 +39,13 @@ This folder is a knowledge base for optimizing every class in **World of Warcraf
   PvP = the scorer's PvP optimum (Protection PvP on a damage model; trees without a model borrow the nearest and say so). A hand draft
   for a slot replaces the generated build on the next run. Recommendations: the best spec of a mode or within 3% of it (`TIE`); none
   for PvP (no simulator plays PvP).
+  **Leveling stability rule** (2026-12-04, the user: "Go with your recommendations", relayed by the Delegator, then first-hand
+  "Approved anything"): a leveling pick stays unless another build is 0.5% faster per kill, level-weighted at 20-60
+  (`render_modes.LEVELING_STABLE`, the raid pick table's stability rule for leveling). The incumbents are the pushed pages' picks
+  (`leveling_incumbents.py --write` after every push of leveling pages; record `leveling-incumbents.json`). It replaced DERIVED_BAR
+  alone for leveling: on client 1.60.1.71139 that would have moved the Feral Combat page from the pushed feral-combat-open-leveling
+  (22.20 s a kill) to opt-feral-cat-dps-solo-60 (22.26 s, 0.27% slower, no Feral Charge). A healer or tank page's raid-path build
+  still leads its leveling page.
   A build's research folder comes from its `content`: leveling and solo -> `research/leveling/`, raid and dungeon -> `research/raid/`,
   pvp -> `research/pvp/`.
   Research READMEs are assembled from generated sections (`readme_sections.py`: each renderer replaces only its own `## ` section).
