@@ -4,7 +4,7 @@ comes from"; the Addons session's wish list F:/wow-addons/docs/gearcheck-levelin
 
     python _reference/data/characters/addon_levels.py [classes] [--write]      # paladin first (the default)
 
-Writes characters/addon/forever-gear-leveling.json (version 1): items (stats in forever-gear-values.json's keys, weapon dps and speed,
+Writes characters/addon/forever-gear-leveling-<class>.json (version 1, one class per file): items (stats in forever-gear-values.json's keys, weapon dps and speed,
 what the stats leave out), quests, npcs, dungeons, and check vectors scored by addon_values' own reference math. Sources:
 - the CMaNGOS classic-db world database (github.com/cmangos/classic-db, GPL-3.0; the dump ~/.wow-forever-tools/cmangos/ClassicDB.sql.gz,
   the commit cmangos_extract.py read, c33f90b8e): quests (levels, givers, chains, exclusive groups, rewards), vendors and their stock,
@@ -134,7 +134,7 @@ RAID_WHY = {}   # what made a quest or craft a raid reward (printed with --why) 
 RAID_MAPS = {249, 309, 409, 469, 509, 531, 533}   # Onyxia's Lair, Zul'Gurub, Molten Core, Blackwing Lair, Ahn'Qiraj 20 and 40, Naxxramas   # Zandalar Tribe (Zul'Gurub), Brood of Nozdormu (Ahn'Qiraj)
 
 CREDITS = (
-    "GearCheck Leveling data (forever-gear-leveling.json), made by the wow-forever knowledge base.\n"
+    "GearCheck Leveling data (forever-gear-leveling-<class>.json), made by the wow-forever knowledge base.\n"
     "Quests, quest givers and positions, vendors, dungeon loot and drop chances, crafts and recipes, and the stats of items the WoW: Forever "
     "client tables lack come from the CMaNGOS classic-db world database (https://github.com/cmangos/classic-db, commit " + DUMP_COMMIT + "), "
     "Copyright (C) the CMaNGOS project, licensed under the GNU General Public License version 3. This data file is a work derived from it "
@@ -1698,7 +1698,7 @@ def main():
     for v in vec:
         print(f"  {v['name']}: {v['expected']['pct_faster']:.3f}%")
     if a.write or a.out:
-        out = pathlib.Path(a.out) if a.out else OUT if cls == "paladin" else OUT.with_name(f"forever-gear-leveling-{cls}.json")
+        out = pathlib.Path(a.out) if a.out else OUT.with_name(f"forever-gear-leveling-{cls}.json")
         out.write_text(txt, encoding="utf-8", newline="\n")
         print("wrote", out)
 
