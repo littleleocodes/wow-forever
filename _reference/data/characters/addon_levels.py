@@ -259,6 +259,67 @@ def client_stats(iid):
     return out, dps, speed
 
 
+_FX_AURAS = {}
+# a Forever spell's plain stat aura and the stat key it matches on the item's own lines (2026-12-04, the Delegator's check: Forever's
+# own equip spells had all been read as rating lines, and Jewel of the Guard Captain's spell power, the Seals' mana and resistances, Rune
+# of the Guard Captain's attack power and their "tripled in Forest and Grassland areas" twins were neither counted nor marked)
+STAT_AURA = {99: "attack_power", 124: "attack_power", 13: "spell_power", 135: "spell_power", 85: "mp5", 189: None}
+
+
+def forever_fx_kind(trig, sid, st, spells):
+    """None when the effect is already a stat line, else the uncounted kind. A Forever spell (id 1,000,000 and up) is read from the
+    client's SpellEffect: rating auras are the item's rating lines; attack power, spell power and mana regeneration count only when the
+    item's lines hold that much; anything else is an effect the stats leave out (aura 42, a proc trigger, is "proc")."""
+    if sid < 1000000:
+        if trig == 1 and spells.as_stats(sid) is not None:
+            return None
+        return spells.kind(trig, sid)
+    if not _FX_AURAS:
+        for r in wago("SpellEffect"):
+            s = int(r["SpellID"] or 0)
+            if s >= 1000000:
+                _FX_AURAS.setdefault(s, []).append((int(r["Effect"] or 0), int(r["EffectAura"] or 0), float(r["EffectBasePointsF"] or 0)))
+    if trig != 1:
+        return spells.kind(trig, sid)
+    auras = [(a, b) for e, a, b in _FX_AURAS.get(sid, []) if e == 6]
+    if not auras:
+        return "equip"
+    if any(a == 42 for a, _ in auras):
+        return "proc"
+    for a, b in auras:
+        if a not in STAT_AURA:
+            return "equip"
+        key = STAT_AURA[a]
+        if key and st.get(key, 0) + 0.5 < b:
+            return "equip"
+    return None
+
+
+def effect_marks(effects, st, spells):
+    """The uncounted kinds of an item's effects. Two equip spells of one name are a base effect and its area twin ("tripled in Forest
+    and Grassland areas": Jewel of the Guard Captain, the Seals), so the pair adds "conditional"."""
+    out = set()
+    names = {}
+    for trig, sid in effects:
+        k = forever_fx_kind(trig, sid, st, spells)
+        if k:
+            out.add(k)
+        if trig == 1 and sid >= 1000000:
+            names.setdefault(spell_name(sid), []).append(sid)
+    if any(len(v) > 1 for n, v in names.items() if n):
+        out.add("conditional")
+    return out
+
+
+_SPELL_NAMES = {}
+
+
+def spell_name(sid):
+    if not _SPELL_NAMES:
+        _SPELL_NAMES.update({int(r["ID"]): r["Name_lang"] for r in wago("SpellName") if r.get("ID")})
+    return _SPELL_NAMES.get(sid, "")
+
+
 def client_effects():
     """{item: [(trigger, spell)]} from ItemXItemEffect and ItemEffect at the newest build whose link table is whole: the 71091 download
     holds 10,416 links against 12,684 at 71037 (Verigan's Fist's Holyfire proc among the missing; 2026-12-04), so a build with under 95%
@@ -651,12 +712,7 @@ def build(classes):
             # Forever tooltip shows it): Classic's spells of the item join them; a Classic equip spell that is a plain stat is a stat
             # line in Forever's tables already
             classic_fx = [(int(r[f"spelltrigger_{k}"] or 0), int(r[f"spellid_{k}"] or 0)) for k in range(1, 6) if int(r[f"spellid_{k}"] or 0)]
-            for trig, sid in fx.get(iid, []) + classic_fx:
-                if trig == 1 and spells.as_stats(sid) is not None and sid < 1000000:
-                    continue   # a Classic stat spell the client still lists: its stat is already a stat line
-                if trig == 1 and sid >= 1000000:
-                    continue   # Forever's own passive behind a rating line (Rune of the Guard Captain: hit rating + 1318000)
-                unc.add(spells.kind(trig, sid))
+            unc |= effect_marks(fx.get(iid, []) + classic_fx, st, spells)
             if int(sparse[iid].get("ItemSet") or 0):
                 unc.add("set")
         elif iid in db_items:
@@ -1110,15 +1166,16 @@ def forever_items(classes, items, db, db_items, sparse, fx, spells, factions, cn
         if cs:
             st, dps, speed = cs
             stat_from["client"] += 1
-            for trig, sid in fx.get(iid, []):
-                if trig == 1 and (sid >= 1000000 or spells.as_stats(sid) is not None):
-                    continue
-                unc.add(spells.kind(trig, sid))
+            unc |= effect_marks(fx.get(iid, []), st, spells)
         else:
             st, dps, speed = db_stats(it)
             stat_from["simulator"] += 1
+            # the client's effect links hold items its ItemSparse download lacks (Lookie's Spyglass: Longsight on use)
+            unc |= effect_marks(fx.get(iid, []), st, spells)
             for e in it.get("itemEffects") or []:
                 unc.add("proc" if "proc" in e else "use" if "onUse" in e else "equip")
+        if it.get("areaStats") or it.get("mobTypeStats"):
+            unc.add("conditional")   # stats that hold only in an area or against a creature type
         if (sp and int(sp.get("ItemSet") or 0)) or it.get("setId"):
             unc.add("set")
         if q >= 2 and not st and dps is None and not unc:
@@ -1343,6 +1400,7 @@ def main():
             f"from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.")
     o = {"version": VERSION, "made": datetime.date.today().isoformat(), "client_build": data_build.BUILD, "sample": False, "note": note,
          "credits": CREDITS, "classes": a.classes, "forever_items": FOREVER and any(v.get("forever") for v in items.values()),
+         "forever_items_missing": stat_from.get("forever_absent", 0) if FOREVER else 0,
          "forever_quests": FOREVER and any(q.get("checked") == "forever" and q.get("level_unknown") for q in quests.values()), "items": items, "quests": quests, "npcs": npcs, "dungeons": dungeons, "vectors": vec}
     import collections
     print(f"items {len(items)}, quests {len(quests)}, npcs {len(npcs)}, dungeons {len(dungeons)}, vectors {len(vec)}; stats {stat_from}")

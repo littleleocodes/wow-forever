@@ -9,6 +9,7 @@
   "paladin"
  ],
  "forever_items": true,
+ "forever_items_missing": 421,
  "forever_quests": true,
  "items": {
   "85": {
@@ -85088,6 +85089,7 @@
    "unique": true,
    "stats": {},
    "uncounted": [
+    "equip",
     "use"
    ],
    "sources": [
@@ -94710,6 +94712,10 @@
    "stats": {
     "hit_rating": 7
    },
+   "uncounted": [
+    "conditional",
+    "equip"
+   ],
    "sources": [
     {
      "kind": "quest",
@@ -98387,6 +98393,7 @@
    "unique": true,
    "stats": {},
    "uncounted": [
+    "equip",
     "set",
     "use"
    ],
@@ -101601,6 +101608,46 @@
       [
        7076,
        "Essence of Earth",
+       1
+      ],
+      [
+       14343,
+       "Small Brilliant Shard",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  "249473": {
+   "name": "Dormant Heart of the Mountain",
+   "quality": 3,
+   "equip": "INVTYPE_TRINKET",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 50,
+   "forever": true,
+   "bind": "pickup",
+   "unique": true,
+   "stats": {},
+   "uncounted": [
+    "proc"
+   ],
+   "ilvl": 55,
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Enchanting",
+     "basis": "forever",
+     "reagents": [
+      [
+       11382,
+       "Blood of the Mountain",
+       1
+      ],
+      [
+       7080,
+       "Essence of Water",
        1
       ],
       [
@@ -121914,6 +121961,29 @@
     }
    ]
   },
+  "260205": {
+   "name": "Highborne Research Tablet",
+   "quality": 2,
+   "equip": "INVTYPE_TRINKET",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 0,
+   "forever": true,
+   "bind": "pickup",
+   "unique": true,
+   "stats": {},
+   "uncounted": [
+    "proc"
+   ],
+   "ilvl": 55,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 89053,
+     "basis": "forever"
+    }
+   ]
+  },
   "260209": {
    "name": "Truesong's Hammer",
    "quality": 2,
@@ -122461,6 +122531,7 @@
    "unique": true,
    "stats": {},
    "uncounted": [
+    "equip",
     "set",
     "use"
    ],
@@ -122485,6 +122556,7 @@
    "bind": "pickup",
    "stats": {},
    "uncounted": [
+    "proc",
     "use"
    ],
    "ilvl": 58,
@@ -123906,6 +123978,10 @@
    "stats": {
     "crit_rating": 7
    },
+   "uncounted": [
+    "conditional",
+    "equip"
+   ],
    "ilvl": 51,
    "sources": [
     {
@@ -124101,6 +124177,10 @@
    "stats": {
     "hit_rating": 7
    },
+   "uncounted": [
+    "conditional",
+    "equip"
+   ],
    "ilvl": 51,
    "sources": [
     {
@@ -124123,6 +124203,10 @@
    "stats": {
     "crit_rating": 7
    },
+   "uncounted": [
+    "conditional",
+    "equip"
+   ],
    "ilvl": 51,
    "sources": [
     {
@@ -124500,6 +124584,9 @@
    "stats": {},
    "dps": 18.2,
    "speed": 3.6,
+   "uncounted": [
+    "use"
+   ],
    "ilvl": 21,
    "sources": [
     {
@@ -124819,6 +124906,10 @@
    "stats": {
     "stamina": 10
    },
+   "uncounted": [
+    "conditional",
+    "equip"
+   ],
    "ilvl": 53,
    "sources": [
     {
@@ -124844,6 +124935,10 @@
    "stats": {
     "stamina": 7
    },
+   "uncounted": [
+    "conditional",
+    "equip"
+   ],
    "ilvl": 38,
    "sources": [
     {
@@ -124869,6 +124964,10 @@
    "stats": {
     "stamina": 7
    },
+   "uncounted": [
+    "conditional",
+    "equip"
+   ],
    "ilvl": 38,
    "sources": [
     {
@@ -124894,6 +124993,10 @@
    "stats": {
     "stamina": 10
    },
+   "uncounted": [
+    "conditional",
+    "equip"
+   ],
    "ilvl": 53,
    "sources": [
     {
@@ -125868,6 +125971,10 @@
    "stats": {
     "stamina": 7
    },
+   "uncounted": [
+    "conditional",
+    "equip"
+   ],
    "ilvl": 38,
    "sources": [
     {
@@ -125895,6 +126002,10 @@
    "stats": {
     "stamina": 10
    },
+   "uncounted": [
+    "conditional",
+    "equip"
+   ],
    "ilvl": 53,
    "sources": [
     {
@@ -125922,6 +126033,10 @@
    "stats": {
     "stamina": 10
    },
+   "uncounted": [
+    "conditional",
+    "equip"
+   ],
    "ilvl": 53,
    "sources": [
     {
@@ -125949,6 +126064,10 @@
    "stats": {
     "stamina": 7
    },
+   "uncounted": [
+    "conditional",
+    "equip"
+   ],
    "ilvl": 38,
    "sources": [
     {
@@ -128096,6 +128215,9 @@
     "attack_power": 12,
     "intellect": 6
    },
+   "uncounted": [
+    "use"
+   ],
    "ilvl": 35,
    "sources": [
     {
@@ -128283,6 +128405,7 @@
     "stamina": 5
    },
    "uncounted": [
+    "equip",
     "proc"
    ],
    "ilvl": 21,
@@ -128329,6 +128452,9 @@
    "stats": {
     "spirit": 1
    },
+   "uncounted": [
+    "use"
+   ],
    "ilvl": 23,
    "sources": [
     {
@@ -128691,6 +128817,7 @@
    "dps": 23.0,
    "speed": 3.7,
    "uncounted": [
+    "equip",
     "use"
    ],
    "ilvl": 28,
@@ -130088,7 +130215,8 @@
    "dps": 37.2,
    "speed": 3,
    "uncounted": [
-    "proc"
+    "proc",
+    "use"
    ],
    "ilvl": 42,
    "sources": [
@@ -130481,6 +130609,28 @@
      "kind": "drop",
      "basis": "forever",
      "npc": 258924
+    }
+   ]
+  },
+  "274615": {
+   "name": "Heart of the Primeval",
+   "quality": 3,
+   "equip": "INVTYPE_TRINKET",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 35,
+   "forever": true,
+   "unique": true,
+   "stats": {},
+   "uncounted": [
+    "use"
+   ],
+   "ilvl": 40,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 263886
     }
    ]
   },
@@ -131268,6 +131418,7 @@
    "bind": "pickup",
    "stats": {},
    "uncounted": [
+    "equip",
     "use"
    ],
    "ilvl": 55,
@@ -133338,6 +133489,9 @@
     "stamina": 7,
     "strength": 6
    },
+   "uncounted": [
+    "equip"
+   ],
    "ilvl": 59,
    "sources": [
     {
@@ -133855,6 +134009,9 @@
     "armor": 37,
     "stamina": 10
    },
+   "uncounted": [
+    "equip"
+   ],
    "ilvl": 57,
    "sources": [
     {
@@ -135264,6 +135421,7 @@
     "strength": 12
    },
    "uncounted": [
+    "equip",
     "proc"
    ],
    "ilvl": 53,
@@ -137563,6 +137721,9 @@
     "spell_damage": 5,
     "spell_healing": 14
    },
+   "uncounted": [
+    "equip"
+   ],
    "ilvl": 57,
    "sources": [
     {
@@ -137978,6 +138139,9 @@
     "stamina": 24,
     "strength": 18
    },
+   "uncounted": [
+    "equip"
+   ],
    "ilvl": 63,
    "sources": [
     {
@@ -140090,6 +140254,9 @@
     "spell_power": 6,
     "stamina": 8
    },
+   "uncounted": [
+    "equip"
+   ],
    "ilvl": 57,
    "sources": [
     {
@@ -142120,6 +142287,9 @@
     "agility": 11,
     "armor": 94
    },
+   "uncounted": [
+    "equip"
+   ],
    "ilvl": 52,
    "sources": [
     {
@@ -155225,6 +155395,23 @@
   },
   "89037": {
    "name": "Murloc Thieves",
+   "level_unknown": true,
+   "kind": "normal",
+   "checked": "forever",
+   "giver": {
+    "type": "unknown",
+    "zone": "Azshara",
+    "map": 1447
+   },
+   "side": "alliance",
+   "level_estimate": {
+    "from": "zone",
+    "min": 45,
+    "max": 55
+   }
+  },
+  "89053": {
+   "name": "Your Final Reward",
    "level_unknown": true,
    "kind": "normal",
    "checked": "forever",
