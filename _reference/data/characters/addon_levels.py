@@ -43,6 +43,7 @@ DUMP = TOOLS / "cmangos" / "ClassicDB.sql.gz"
 DUMP_COMMIT = "c33f90b8e"
 CACHE = TOOLS / "cmangos" / "classicdb-tables.pickle"
 OUT = HERE / "addon" / "forever-gear-leveling.json"
+FOREVER = True   # version 1.1 (2026-12-04): WoW: Forever's own items (ids 100000 and up) from the simulator's database; --no-forever leaves them out
 ITEM_BUILD = "1.60.1.71091"   # the newest ItemSparse on disk (the client of the pages is data_build.BUILD)
 VERSION = 1
 
@@ -117,7 +118,9 @@ CREDITS = (
     "and is distributed under the same licence: GNU GPL v3 (https://www.gnu.org/licenses/gpl-3.0.html). You may copy, change and share it "
     "under that licence's terms; it comes with no warranty.\n"
     "Item stats: the WoW: Forever client's item tables (via wago.tools) read by the wowsims/forever simulator's rules, and the simulator's "
-    "item database (https://github.com/wowsims/forever, MIT licence). Map positions use World of Warcraft Classic's map bounds.\n"
+    "item database (https://github.com/wowsims/forever, MIT licence), which also names the sources of WoW: Forever's own items; their "
+    "crafts' reagents and their zones' dungeons come from the client's spell and map tables. Map positions use World of Warcraft Classic's "
+    "map bounds.\n"
     "Quest levels, chains and drop chances are Classic's; WoW: Forever may differ. A reward marked checked is named as that item's source "
     "by the simulator's Forever item database."
 )
@@ -628,7 +631,10 @@ def build(classes):
         q = int(sp_row["OverallQualityID"]) if sp_row else int(db_row["quality"]) if db_row and db_row.get("quality") else int(r["Quality"])
         req = (int(sp_row["RequiredLevel"] or 0) if sp_row else int(db_row["reqLvl"]) if db_row and db_row.get("reqLvl") is not None
                else int(r["RequiredLevel"] or 0))
-        bond = int(sp_row["Bonding"] or 0) if sp_row else int(r["bonding"] or 0)
+        # a binding we can back (2026-12-04, the Delegator's ruling): the client's; Classic's only for an item Forever did not re-make
+        # (marked bind_basis classic); none for a re-made item with no client row (absent = unknown)
+        remade = bool(sp_row or db_row) and (q != int(r["Quality"]) or req != int(r["RequiredLevel"] or 0))
+        bond = int(sp_row["Bonding"] or 0) if sp_row else None if remade else int(r["bonding"] or 0)
         if req > 60 or q > 5 or q < 1:
             continue
         if q == 1 and not any(s["kind"] in ("vendor", "drop") for s in srcs):
@@ -671,7 +677,13 @@ def build(classes):
             continue
         x = {"name": (sparse.get(iid) or {}).get("Display_lang") or r["name"], "quality": q, "equip": INVTYPE[inv],
              "class_id": int(r["class"]), "subclass_id": int(r["subclass"]),
-             "level": req, "bind": BIND.get(bond, "none")}
+             "level": req}
+        if bond is not None:
+            x["bind"] = BIND.get(bond, "none")
+            if not sp_row:
+                x["bind_basis"] = "classic"
+        if remade:
+            x["remade"] = True   # Forever changed its quality or required level: a Classic drop chance is Classic's, not Forever's
         m = int(r["AllowableClass"])
         if m not in (-1, 0) and (m & 0x7FF) != 0x7FF:
             x["classes"] = [c for c, b in CLASS_BIT.items() if m & b]
@@ -694,6 +706,8 @@ def build(classes):
         x["sources"] = srcs
         items[str(iid)] = x
 
+    fstats = forever_items(classes, items, db, db_items, sparse, fx, spells, factions, cname, places, forever_q, stat_from) if FOREVER else {}
+
     used_q = {s["quest"] for it in items.values() for s in it["sources"] if s["kind"] == "quest"}
     excl = {}
     for q, r in qt.items():
@@ -715,15 +729,24 @@ def build(classes):
 
     dq = {int(r["quest"]): int(r["map"]) for r in csv.DictReader(open(RAW / "dungeon_quests.csv", encoding="utf-8"))}
     for q in sorted(used_q):
-        if q >= IP.FOREVER_QUEST:
+        if q >= IP.FOREVER_QUEST or q not in qt:
             f = fq.get(str(q)) or {}
             rec = {"name": forever_q.get(q) or f.get("title") or str(q), "level_unknown": True, "kind": "normal", "checked": "forever"}
             if f.get("area"):
                 rec["giver"] = {"type": "unknown", "zone": f["area"]}
                 if f["area"] in places.map_id:
                     rec["giver"]["map"] = places.map_id[f["area"]]
+            elif (fstats.get("quest_zone") or {}).get(q):
+                rec["giver"] = {"type": "unknown", "zone": fstats["quest_zone"][q]}
+                if fstats["quest_zone"][q] in places.map_id:
+                    rec["giver"]["map"] = places.map_id[fstats["quest_zone"][q]]
             if (f.get("faction") or "").lower() in ("alliance", "horde"):
                 rec["side"] = f["faction"].lower()
+            elif (fstats.get("quest_side") or {}).get(q):
+                rec["side"] = fstats["quest_side"][q]
+            est = level_estimate(q, items, fstats)
+            if est:
+                rec["level_estimate"] = est
             quests[str(q)] = rec
             continue
         r = qt[q]
@@ -797,7 +820,7 @@ def build(classes):
         g = int(r["ExclusiveGroup"] or 0)
         if g > 0 and len(excl.get(g, [])) > 1:
             rec["either"] = sorted(excl[g])
-        rew, cho = keep_q[q]
+        rew, cho = keep_q.get(q, ([], []))
         if rew:
             rec["rewards"] = rew
         if cho:
@@ -806,8 +829,11 @@ def build(classes):
             rec["checked"] = "forever"
         quests[str(q)] = rec
 
-    used_npc = {s["npc"] for it in items.values() for s in it["sources"] if s["kind"] in ("drop", "vendor")}
+    used_npc = {s["npc"] for it in items.values() for s in it["sources"] if s["kind"] in ("drop", "vendor") and s.get("npc")}
     for e in sorted(used_npc):
+        if e in (fstats.get("npcs") or {}) and e not in bosses:
+            npcs[str(e)] = fstats["npcs"][e]
+            continue
         cr = cname.get(e, {})
         if e in bosses:
             name, m, rank = bosses[e]
@@ -838,7 +864,326 @@ def build(classes):
             if ent in places.map_id:
                 rec["map"] = places.map_id[ent]
         dungeons[slug(name)] = rec
+    for k, rec in (fstats.get("dungeons") or {}).items():
+        dungeons.setdefault(k, rec)
+    stat_from["forever_absent"] = fstats.get("absent", 0)
     return items, quests, npcs, dungeons, stat_from
+
+
+# ------------------------------------------------------------------ WoW: Forever's own items (version 1.1)
+# the simulator's database (wowsims/forever, MIT) names each one's source: a drop's npc and zone, a quest's id, name and zone, a vendor,
+# a reputation, a craft spell. It gives no drop chance, quest level or position, and none is guessed or copied from Classic: a drop has
+# no "chance", a quest a level_estimate, an npc a position only when it is one of Classic's with a CMaNGOS spawn.
+DB_TYPE = {1: 1, 2: 2, 3: 3, 4: 16, 5: 5, 6: 9, 7: 10, 8: 6, 9: 7, 10: 8, 11: 11, 12: 12}   # proto ItemType -> InventoryType
+DB_ARMOR = {1: 1, 2: 2, 3: 3, 4: 4}   # proto ArmorType -> Classic armor subclass
+DB_WEAPON = {1: (0, 1), 2: (15, 15), 3: (13, 13), 4: (4, 5), 6: (6, 6), 8: (10, 10), 9: (7, 8)}   # proto WeaponType -> (1H, 2H) subclass
+DB_SIDE = {1: "alliance", 2: "horde"}
+CLASS_OF = {v: k for k, v in IP.CLASS_ID.items()}
+
+
+def db_slot(it):
+    """(InventoryType, class id, subclass id) of a database item with no client row, else None."""
+    t = it.get("type")
+    if t in DB_TYPE:
+        inv = DB_TYPE[t]
+        if inv in (2, 11, 12):
+            return inv, 4, 0
+        if inv == 16:
+            return inv, 4, 1
+        return inv, 4, DB_ARMOR.get(it.get("armorType") or 0, 0)
+    if t == 13:
+        w, h = it.get("weaponType"), it.get("handType")
+        if w == 7:
+            return 14, 4, 6
+        if w == 5:
+            return 23, 4, 0
+        if w not in DB_WEAPON:
+            return None
+        one, two = DB_WEAPON[w]
+        if h == 4:
+            return 17, 2, two
+        return {1: 21, 2: 13, 3: 22}.get(h, 13), 2, one
+    return None
+
+
+def forever_items(classes, items, db, db_items, sparse, fx, spells, factions, cname, places, forever_q, stat_from):
+    item_t = FI.tables()["item"]
+    zname = {z["id"]: z["name"] for z in db["zones"]}
+    dbnpc = {n["id"]: n for n in db["npcs"]}
+    area = {int(r["ID"]): r for r in wago("AreaTable")}
+    maps = {int(r["ID"]): r for r in wago("Map")}
+    sla = {}
+    for r in wago("SkillLineAbility"):
+        if r.get("Spell"):
+            sla.setdefault(int(r["Spell"]), r)
+    reag = {}
+    for r in wago("SpellReagents"):
+        if r.get("SpellID"):
+            reag[int(r["SpellID"])] = [(int(r[f"Reagent_{k}"]), int(r[f"ReagentCount_{k}"] or 0)) for k in range(8) if int(r[f"Reagent_{k}"] or 0) > 0]
+    dz = {z: v for z, v in IP.DUNGEONS.items()}
+
+    def instance(zone):
+        """1 a dungeon, 2 a raid, 0 the open world, None not in the client's area table."""
+        a = area.get(zone or 0)
+        if not a:
+            return None
+        mp = maps.get(int(a["ContinentID"]))
+        return int(mp["InstanceType"]) if mp else None
+
+    def raid(zone):
+        return (zone in IP.RAIDS) or instance(zone) == 2
+
+    def ilvl(iid, it):
+        sp = sparse.get(iid)
+        return int(sp["ItemLevel"]) if sp else int(((it.get("scalingOptions") or {}).get("0") or {}).get("ilvl") or 0)
+
+    def req_of(iid, it):
+        sp = sparse.get(iid)
+        return int(sp["RequiredLevel"] or 0) if sp else int(it.get("reqLvl") or 0)
+
+    # a zone's spread of required levels: every database item with a source there (Forever's own zones and dungeons)
+    zone_req = {}
+    # drops only, required level above 1: Forever's own quest rewards carry 1 in the client too (Survivor's Amulet, item level 43)
+    for it in db["items"]:
+        rl = int(it.get("reqLvl") or 0)
+        if rl <= 1 or rl > 60:
+            continue
+        for sv in it.get("sources") or []:
+            if "drop" in sv and sv["drop"].get("zoneId"):
+                zone_req.setdefault(sv["drop"]["zoneId"], []).append(rl)
+
+    def spread(z):
+        v = sorted(zone_req.get(z, []))
+        if not v:
+            return None
+        return v[int(0.1 * (len(v) - 1))], v[int(0.9 * (len(v) - 1))]
+
+    fdungeons, fnpcs, quest_zone, quest_side, quest_zone_id = {}, {}, {}, {}, {}
+
+    def dungeon_key(z):
+        """The dungeon record a zone's drops belong to: Classic's leveling dungeons by their name, Forever's own instances made here."""
+        if z in dz:
+            return slug(dz[z][0])
+        if instance(z) != 1:
+            return None
+        k = slug(zname.get(z) or area[z]["AreaName_lang"])
+        if k not in fdungeons:
+            sp = spread(z)
+            if not sp:
+                return None
+            fdungeons[k] = {"name": zname.get(z) or area[z]["AreaName_lang"], "min": sp[0], "max": sp[1], "levels_estimated": True,
+                            "forever": True}
+        return k
+
+    def npc_rec(e, rank, z, name):
+        cr = cname.get(e)
+        w = places.where(places.spawn.get(e)) if cr else None
+        if w and "dungeon" in w:
+            return {"name": cr["Name"], "level": int(cr.get("MaxLevel") or 0), "rank": "boss", "dungeon": w["dungeon"]}
+        rec = {"name": name or (cr or {}).get("Name", ""), "rank": rank}
+        if cr and cr.get("SubName") and rank == "vendor":
+            rec["title"] = cr["SubName"]
+        if w:
+            rec.update({k: w[k] for k in ("zone", "map", "x", "y") if k in w})
+            return rec
+        dk = dungeon_key(z) if z else None
+        if dk:
+            rec["dungeon"] = dk
+        elif z and zname.get(z):
+            rec["zone"] = zname[z]
+            if zname[z] in places.map_id:
+                rec["map"] = places.map_id[zname[z]]
+        return rec
+
+    stat = {"items": 0, "no_source": 0, "absent": 0, "dropped_pvp": 0, "dropped_raid": 0}
+    for it in db["items"]:
+        iid = it["id"]
+        if iid < 100000 or it.get("randomSuffixOptions") or NOT_ITEM.search(it.get("name") or ""):
+            continue
+        sp, ir = sparse.get(iid), item_t.get(iid)
+        q = int(sp["OverallQualityID"]) if sp else int(it.get("quality") or 0)
+        req = req_of(iid, it)
+        if q < 1 or q > 5 or req > 60 or not any(IP.usable(it, c, f) for c in classes for f in ("alliance", "horde")):
+            continue
+        if ir:
+            inv, cid, scid = int(ir["InventoryType"]), int(ir["ClassID"]), int(ir["SubclassID"])
+        else:
+            slot = db_slot(it)
+            if not slot:
+                continue
+            inv, cid, scid = slot
+        if inv not in INVTYPE or inv in (15, 25, 26, 28):
+            continue
+        srcs, reps, vend = [], [], []
+        had = False
+        for sv in it.get("sources") or []:
+            had = True
+            if "pvp" in sv:
+                stat["dropped_pvp"] += 1
+                continue
+            if "drop" in sv:
+                dr = sv["drop"]
+                z = dr.get("zoneId")
+                if raid(z) or dr.get("npcId") in IP.EVENT_NPCS:
+                    stat["dropped_raid"] += 1
+                    continue
+                s = {"kind": "drop", "basis": "forever"}
+                if dr.get("npcId"):
+                    s["npc"] = dr["npcId"]
+                    n = dbnpc.get(dr["npcId"]) or {}
+                    fnpcs.setdefault(dr["npcId"], npc_rec(dr["npcId"], "boss", z or n.get("zoneId"), n.get("name")))
+                else:
+                    dk = dungeon_key(z) if z else None
+                    if dk:
+                        s["dungeon"] = dk
+                    elif z and zname.get(z):
+                        s["zone"] = zname[z]
+                    else:
+                        continue
+                srcs.append(s)
+            elif "quest" in sv:
+                qq = sv["quest"]
+                z = qq.get("zoneId")
+                if z and raid(z):
+                    stat["dropped_raid"] += 1
+                    continue
+                srcs.append({"kind": "quest", "quest": qq["id"], "basis": "forever"})
+                forever_q.setdefault(qq["id"], qq.get("name"))
+                if z and zname.get(z):
+                    quest_zone.setdefault(qq["id"], zname[z])
+                    quest_zone_id.setdefault(qq["id"], z)
+                if qq.get("faction") in DB_SIDE:
+                    quest_side.setdefault(qq["id"], DB_SIDE[qq["faction"]])
+            elif "soldBy" in sv:
+                v = sv["soldBy"]
+                if not v.get("npcId"):
+                    continue
+                s = {"kind": "vendor", "npc": v["npcId"], "basis": "forever"}
+                if sp and int(sp.get("BuyPrice") or 0):
+                    s["price"] = int(sp["BuyPrice"])
+                vend.append(s)
+                fnpcs.setdefault(v["npcId"], npc_rec(v["npcId"], "vendor", v.get("zoneId"), v.get("npcName")))
+            elif "rep" in sv:
+                rf = sv["rep"].get("repFactionId")
+                if rf in PVP_FACTIONS | RAID_FACTIONS:
+                    stat["dropped_pvp"] += 1
+                    continue
+                lvl = int(sv["rep"].get("repLevel") or 0)
+                reps.append({"faction": factions.get(rf, str(rf)), "standing": STANDING[min(7, max(0, lvl - 1))]})
+            elif "crafted" in sv:
+                c = sv["crafted"]
+                ab = sla.get(c.get("spellId") or 0)
+                prof = SKILL.get(int(ab["SkillLine"])) if ab else IP.PROFESSION.get(c.get("profession"))
+                if not prof:
+                    continue
+                # no "skill": the client's SkillLineAbility holds none (MinSkillLineRank is 1 for Classic's Mithril crafts too; the
+                # trivial ranks are the recipe's colors), and the trainer data with it is Classic's
+                s = {"kind": "craft", "profession": prof, "basis": "forever"}
+                rg = reag.get(c.get("spellId") or 0)
+                if rg:
+                    s["reagents"] = [[rid, (sparse.get(rid) or {}).get("Display_lang") or (db_items.get(rid) or {}).get("name") or "", n]
+                                     for rid, n in rg]
+                srcs.append(s)
+        # a standing goes on the item's vendor sources (Timbermaw's shape); with no vendor named, on a vendor source of its own
+        for s in vend:
+            if reps:
+                s["rep"] = reps[0]
+            srcs.append(s)
+        if reps and not vend:
+            srcs.append({"kind": "vendor", "basis": "forever", "rep": reps[0]})
+        # a required level neither the client nor the database holds: unknown, so only a source that gates itself stays (a quest by
+        # its estimate, a dungeon boss by the dungeon); a vendor's or a craft's item would read as open from level 1
+        lvl_unknown = not sp and "reqLvl" not in it
+        if lvl_unknown:
+            srcs = [s for s in srcs if s["kind"] == "quest" or (s["kind"] == "drop" and (fnpcs.get(s.get("npc")) or {}).get("dungeon"))]
+            if not srcs:
+                stat["level_unknown_out"] = stat.get("level_unknown_out", 0) + 1
+                continue
+        if not srcs:
+            if not had:
+                stat["no_source"] += 1
+            continue
+        if q == 1 and not any(s["kind"] in ("vendor", "drop") for s in srcs):
+            continue
+        cs = client_stats(iid)
+        unc = set()
+        if cs:
+            st, dps, speed = cs
+            stat_from["client"] += 1
+            for trig, sid in fx.get(iid, []):
+                if trig == 1 and (sid >= 1000000 or spells.as_stats(sid) is not None):
+                    continue
+                unc.add(spells.kind(trig, sid))
+        else:
+            st, dps, speed = db_stats(it)
+            stat_from["simulator"] += 1
+            for e in it.get("itemEffects") or []:
+                unc.add("proc" if "proc" in e else "use" if "onUse" in e else "equip")
+        if (sp and int(sp.get("ItemSet") or 0)) or it.get("setId"):
+            unc.add("set")
+        if q >= 2 and not st and dps is None and not unc:
+            continue
+        x = {"name": (sp or {}).get("Display_lang") or it["name"], "quality": q, "equip": INVTYPE[inv], "class_id": cid,
+             "subclass_id": scid, "level": req, "forever": True}
+        if lvl_unknown:
+            x["level_unknown"] = True
+        if sp:
+            x["bind"] = BIND.get(int(sp["Bonding"] or 0), "none")
+        if it.get("classAllowlist"):
+            x["classes"] = sorted(CLASS_OF[c] for c in it["classAllowlist"] if c in CLASS_OF)
+        if it.get("factionRestriction") in DB_SIDE:
+            x["side"] = DB_SIDE[it["factionRestriction"]]
+        if it.get("unique"):
+            x["unique"] = True
+        x["stats"] = {k: v for k, v in sorted(st.items()) if v}
+        if dps is not None:
+            x["dps"] = round(dps, 1)
+            x["speed"] = round(speed, 2)
+        if unc:
+            x["uncounted"] = sorted(unc)
+        x["ilvl"] = ilvl(iid, it)
+        x["sources"] = srcs
+        items[str(iid)] = x
+        stat["items"] += 1
+    # Forever items the client lists that the simulator's database does not hold (Slain Baron's Signet, Catacomb Cloak): no source known
+    for iid, sp in sparse.items():
+        ir = item_t.get(iid)
+        if iid < 100000 or iid in db_items or not ir or int(ir["ClassID"]) not in (2, 4):
+            continue
+        if int(sp["RequiredLevel"] or 0) > 60 or not (1 <= int(sp["OverallQualityID"] or 0) <= 5) or NOT_ITEM.search(sp["Display_lang"] or ""):
+            continue
+        inv = int(ir["InventoryType"])
+        if inv not in INVTYPE or inv in (0, 15, 25, 26, 28):
+            continue
+        r = {"class": ir["ClassID"], "subclass": ir["SubclassID"], "InventoryType": str(inv), "AllowableClass": sp["AllowableClass"]}
+        if any(usable(r, c) for c in classes):
+            stat["absent"] += 1
+    print("Forever items:", stat)
+    return {"npcs": fnpcs, "dungeons": fdungeons, "quest_zone": quest_zone, "quest_side": quest_side, "quest_zone_id": quest_zone_id,
+            "spread": spread, "absent": stat["absent"], "stat": stat}
+
+
+def level_estimate(q, items, fstats):
+    """The gate of a quest with no level (accepted 2026-12-04): its items' lowest required level above 0; else its zone's range (a
+    Classic zone's usual range, a Classic dungeon's, or the spread of the required levels of Forever's items from the zone); else its
+    items' lowest item level minus 5, plus or minus 2."""
+    its = [v for v in items.values() if any(s["kind"] == "quest" and s["quest"] == q for s in v["sources"])]
+    req = [v["level"] for v in its if (v.get("level") or 0) > 1]   # 1 gates nothing (Forever's own quest rewards carry it)
+    if req:
+        return {"from": "item", "min": min(req), "max": min(req)}
+    zn, zid = (fstats.get("quest_zone") or {}).get(q), (fstats.get("quest_zone_id") or {}).get(q)
+    if zn in IP.ZONE_LEVELS:
+        lo, hi = IP.ZONE_LEVELS[zn]
+        return {"from": "zone", "min": lo, "max": hi}
+    if zid in IP.DUNGEONS:
+        return {"from": "zone", "min": IP.DUNGEONS[zid][1], "max": IP.DUNGEONS[zid][2]}
+    sp = fstats["spread"](zid) if zid and fstats.get("spread") else None
+    if sp:
+        return {"from": "zone", "min": sp[0], "max": sp[1]}
+    il = [v["ilvl"] for v in its if v.get("ilvl")]
+    if il:
+        return {"from": "item_level", "min": max(1, min(il) - 7), "max": min(60, min(il) - 3)}
+    return None
 
 
 # ------------------------------------------------------------------ check vectors
@@ -863,13 +1208,15 @@ def vectors(items, quest_levels, cls="paladin", entry_id="leveling-retribution")
         for s in v["sources"]:
             if s["kind"] == "quest" and (quest_levels.get(str(s["quest"])) or {}).get("level"):
                 lv.append(quest_levels[str(s["quest"])]["level"])
+            elif s["kind"] == "quest" and (quest_levels.get(str(s["quest"])) or {}).get("level_estimate"):
+                lv.append(quest_levels[str(s["quest"])]["level_estimate"]["min"])
             elif s["kind"] == "world":
                 lv.append(s["mob_levels"][0])
         return min(lv) if lv else 0
 
-    def by(pred, level, unc=False):
+    def by(pred, level, unc=False, forever=False):
         c = [(k, v) for k, v in items.items() if level - 8 <= avail(v) <= level and pred(v) and bool(v.get("uncounted")) == unc
-             and v["quality"] >= 2 and not v.get("classes")]
+             and v["quality"] >= 2 and not v.get("classes") and bool(v.get("forever")) == forever]
         return sorted(c, key=lambda kv: (-avail(kv[1]), int(kv[0])))
 
     def one(name, level, equipped, new, hit_cur=0.0, slot_note=None):
@@ -924,6 +1271,31 @@ def vectors(items, quest_levels, cls="paladin", entry_id="leveling-retribution")
     trink = by(lambda v: v["equip"] == "INVTYPE_TRINKET" and v["stats"], 40)
     if trink:
         one(f"paladin retribution, level 40: {trink[0][1]['name']} into an empty trinket slot", 40, [], trink[0][0])
+    # version 1.1: WoW: Forever's own items (an armor piece, a weapon, one with an uncounted effect)
+    fa = by(lambda v: v["class_id"] == 4 and v["equip"] in ("INVTYPE_CHEST", "INVTYPE_ROBE", "INVTYPE_LEGS") and v["stats"], 30, forever=True)
+    if fa:
+        k, f = fa[0]
+        old = by(lambda v: v["equip"] == f["equip"] and v["subclass_id"] == f["subclass_id"] and not v.get("forever"), 30)
+        if old:
+            one(f"paladin retribution, level 30: {f['name']} (a WoW: Forever item) over {old[0][1]['name']}", 30,
+                [(AV_SLOT[f["equip"]], old[0][0])], k)
+    fw = by(lambda v: v["equip"] == "INVTYPE_2HWEAPON" and "dps" in v, 40, forever=True)
+    if fw:
+        k, f = fw[0]
+        old = by(lambda v: v["equip"] == "INVTYPE_2HWEAPON" and "dps" in v and not v.get("forever"), 40)
+        if old:
+            one(f"paladin retribution, level 40: {f['name']} (a WoW: Forever weapon) over {old[0][1]['name']}", 40, [(16, old[0][0])], k)
+    fu = [kv for lv in (50, 40, 30, 20) for kv in by(lambda v: v["equip"] in AV_SLOT and v["equip"] not in ("INVTYPE_TRINKET",) and v["stats"],
+                                                       lv, unc=True, forever=True)]
+    fu = sorted(fu, key=lambda kv: kv[1]["uncounted"] == ["set"])   # an effect of the item itself first, a set bonus last
+    if fu:
+        k, f = fu[0]
+        lv = max(avail(f), 10)
+        old = by(lambda v: v["equip"] == f["equip"] and not v.get("forever"), lv)
+        eq = [(AV_SLOT[f["equip"]], old[0][0])] if old else []
+        one(f"paladin retribution, level {lv}: {f['name']} (a WoW: Forever item; its {', '.join(f['uncounted'])} effect is not counted)"
+            + (f" over {old[0][1]['name']}" if old else " into an empty slot"), lv, eq, k,
+            slot_note="uncounted: " + ", ".join(f["uncounted"]) + " left out of the score")
     return out
 
 
@@ -936,10 +1308,14 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("classes", nargs="*", default=["paladin"])
     ap.add_argument("--write", action="store_true")
+    ap.add_argument("--no-forever", action="store_true", help="leave WoW: Forever's own items out (version 1)")
+    ap.add_argument("--out", help="write here instead of the add-on's path")
     a = ap.parse_args()
     for c in a.classes:
         if c not in EQUIP:
             sys.exit(f"{c}: no equip rule yet (EQUIP)")
+    global FOREVER
+    FOREVER = not a.no_forever
     items, quests, npcs, dungeons, stat_from = build(a.classes)
     vec = vectors(items, quests) if "paladin" in a.classes else []
     note = (f"Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, "
@@ -951,11 +1327,23 @@ def main():
             f"'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses "
             f"are left out, as are random-suffix items, grey items, white items no vendor or boss gives, PvP and raid rewards, the battleground "
             f"quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and "
-            f"raid factions' wares; a standing on the item itself is kept as the vendor source's rep. Version 1 holds Classic's items and "
-            f"quests only: WoW: Forever's own items (ids 100000 and up) and quests (90000 and up) are not in it yet. Nothing "
+            f"raid factions' wares; a standing on the item itself is kept as the vendor source's rep. A binding is the client's, else Classic's "
+            f"(bind_basis classic) for an item Forever did not re-make; an item Forever re-made (its quality or required level moved, "
+            f"marked remade) with no client row has none. " + (
+            f"WoW: Forever's own items (ids 100000 and up, marked forever) come from the simulator's item database, which names their "
+            f"source (a boss and zone, a quest, a vendor, a reputation, a craft) but no drop chance, quest level or position: their drops "
+            f"have no chance, their quests a level_estimate (from the item's required level, the zone's range, or the item level), their "
+            f"npcs no position unless the npc is one of Classic's with a CMaNGOS spawn, and a dungeon of Forever's own its levels from its "
+            f"items (levels_estimated). A drop the database names no npc for gives its dungeon or zone; a reputation reward with no vendor named "
+            f"is a vendor source with its rep and no npc; a craft has no skill (the client holds none). An item whose required level "
+            f"neither the client nor the database holds is marked level_unknown and keeps only its quest and dungeon sources. PvP, battleground, raid and raid-faction rewards and items the database names no source for are "
+            f"left out; {stat_from.get('forever_absent', 0)} Forever items the client lists are not in the simulator's database at all. "
+            if FOREVER else f"Version 1 holds Classic's items and quests only: WoW: Forever's own items (ids 100000 and up) and quests "
+            f"(90000 and up) are not in it yet. ") + f"Nothing "
             f"from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.")
     o = {"version": VERSION, "made": datetime.date.today().isoformat(), "client_build": data_build.BUILD, "sample": False, "note": note,
-         "credits": CREDITS, "classes": a.classes, "items": items, "quests": quests, "npcs": npcs, "dungeons": dungeons, "vectors": vec}
+         "credits": CREDITS, "classes": a.classes, "forever_items": FOREVER and any(v.get("forever") for v in items.values()),
+         "forever_quests": FOREVER and any(q.get("checked") == "forever" and q.get("level_unknown") for q in quests.values()), "items": items, "quests": quests, "npcs": npcs, "dungeons": dungeons, "vectors": vec}
     import collections
     print(f"items {len(items)}, quests {len(quests)}, npcs {len(npcs)}, dungeons {len(dungeons)}, vectors {len(vec)}; stats {stat_from}")
     print("sources", collections.Counter(s["kind"] for it in items.values() for s in it["sources"]))
@@ -963,9 +1351,10 @@ def main():
     print(f"{len(txt.encode('utf-8')) / 1e6:.2f} MB as indented JSON, {len(json.dumps(o, separators=(',', ':'), ensure_ascii=False)) / 1e6:.2f} MB compact")
     for v in vec:
         print(f"  {v['name']}: {v['expected']['pct_faster']:.3f}%")
-    if a.write:
-        OUT.write_text(txt, encoding="utf-8", newline="\n")
-        print("wrote", OUT)
+    if a.write or a.out:
+        out = pathlib.Path(a.out) if a.out else OUT
+        out.write_text(txt, encoding="utf-8", newline="\n")
+        print("wrote", out)
 
 
 if __name__ == "__main__":
