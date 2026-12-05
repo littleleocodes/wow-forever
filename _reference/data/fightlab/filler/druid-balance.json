@@ -3,44 +3,26 @@
  "spec": "Balance",
  "build": "balance-open-leveling",
  "rotation": "balance-dps",
- "date": "2026-11-23",
+ "date": "2026-12-04",
  "fights": 1500,
  "start_order": [
   {
    "levels": "10-14",
    "tree": "Balance",
-   "talent": "Improved Wrath",
+   "talent": "Starlight Wrath",
    "points": 5
   },
   {
-   "levels": "15",
+   "levels": "15-16",
+   "tree": "Balance",
+   "talent": "Moon and Stars",
+   "points": 2
+  },
+  {
+   "levels": "17-19",
    "tree": "Balance",
    "talent": "Moonglow",
-   "points": 1
-  },
-  {
-   "levels": "16",
-   "tree": "Balance",
-   "talent": "Improved Moonfire",
-   "points": 1
-  },
-  {
-   "levels": "17",
-   "tree": "Balance",
-   "talent": "Moonglow",
-   "points": 1
-  },
-  {
-   "levels": "18",
-   "tree": "Balance",
-   "talent": "Improved Moonfire",
-   "points": 1
-  },
-  {
-   "levels": "19",
-   "tree": "Balance",
-   "talent": "Moonglow",
-   "points": 1
+   "points": 3
   },
   {
    "levels": "20-21",
@@ -57,44 +39,44 @@
   {
    "levels": "23-24",
    "tree": "Balance",
-   "talent": "Genesis",
+   "talent": "Improved Entangling Roots",
    "points": 2
   },
   {
    "levels": "25-29",
    "tree": "Balance",
-   "talent": "Improved Starfire",
+   "talent": "Vengeance",
    "points": 5
   },
   {
-   "levels": "30",
-   "tree": "Balance",
-   "talent": "Nature's Grace",
-   "points": 1
-  },
-  {
-   "levels": "31-33",
+   "levels": "30-32",
    "tree": "Balance",
    "talent": "Eclipse",
    "points": 3
   },
   {
-   "levels": "34",
+   "levels": "33",
    "tree": "Balance",
-   "talent": "Vengeance",
+   "talent": "Nature's Grace",
    "points": 1
   },
   {
-   "levels": "35-38",
+   "levels": "34-35",
    "tree": "Balance",
-   "talent": "Moonfury",
-   "points": 4
+   "talent": "Improved Starfire",
+   "points": 2
   },
   {
-   "levels": "39",
+   "levels": "36",
    "tree": "Balance",
-   "talent": "Vengeance",
+   "talent": "Improved Entangling Roots",
    "points": 1
+  },
+  {
+   "levels": "37-39",
+   "tree": "Balance",
+   "talent": "Genesis",
+   "points": 3
   },
   {
    "levels": "40",
@@ -104,220 +86,114 @@
   },
   {
    "levels": "41",
-   "tree": "Balance",
-   "talent": "Moonfury",
+   "tree": "Restoration",
+   "talent": "Heart of the Wild",
    "points": 1
   },
   {
-   "levels": "42-46",
+   "levels": "42-45",
    "tree": "Restoration",
    "talent": "Nature's Focus",
-   "points": 5
+   "points": 4
   },
   {
-   "levels": "47-49",
+   "levels": "46",
    "tree": "Restoration",
    "talent": "Reflection",
-   "points": 3
+   "points": 1
   },
   {
-   "levels": "50-54",
+   "levels": "47-51",
    "tree": "Restoration",
    "talent": "Naturalist",
    "points": 5
   },
   {
-   "levels": "55",
-   "tree": "Balance",
-   "talent": "Vengeance",
-   "points": 1
+   "levels": "52-53",
+   "tree": "Restoration",
+   "talent": "Reflection",
+   "points": 2
   },
   {
-   "levels": "56",
+   "levels": "54-55",
    "tree": "Balance",
    "talent": "Genesis",
-   "points": 1
+   "points": 2
   },
   {
-   "levels": "57-58",
+   "levels": "56-57",
    "tree": "Balance",
-   "talent": "Vengeance",
+   "talent": "Nature's Reach",
    "points": 2
+  },
+  {
+   "levels": "58",
+   "tree": "Balance",
+   "talent": "Overgrowth",
+   "points": 1
   },
   {
    "levels": "59",
    "tree": "Restoration",
-   "talent": "Natural Shapeshifter",
+   "talent": "Nature's Focus",
    "points": 1
   },
   {
    "levels": "60",
    "tree": "Restoration",
-   "talent": "Heart of the Wild",
+   "talent": "Natural Shapeshifter",
    "points": 1
   }
  ],
  "steps": [
   {
-   "weighted": 31.605,
+   "weighted": 29.026,
    "values_at_60": {
-    "Genesis": -0.073,
-    "Heart of the Wild": -0.083,
-    "Moonfury": -0.435,
-    "Moonkin Form": -1.378,
+    "Genesis": -0.031,
+    "Moonkin Form": -3.055,
     "Natural Shapeshifter": 0.0,
-    "Naturalist": -0.435,
-    "Reflection": -0.483,
-    "Vengeance": -0.245
+    "Naturalist": -0.309,
+    "Nature's Focus": -0.045,
+    "Nature's Reach": 0.0,
+    "Overgrowth": 0.0,
+    "Reflection": -0.409
    },
-   "zero": [
-    "Genesis",
-    "Heart of the Wild",
-    "Natural Shapeshifter"
-   ],
+   "zero": [],
    "dead_held": []
   }
  ],
  "moves": [],
  "kept_signature": [],
- "model": "042fc88c60d9d9f81503c48fe4cc7420eb7326e6",
- "chain": "kept: the same model",
+ "model": "377506f034f0a24499888198e6be9477ec7ff63c",
+ "chain": "new: the model changed since the last pass",
  "gates_checked": {
-  "Eclipse": {
-   "level": 33,
+  "Improved Entangling Roots": {
+   "level": 36,
    "kind": "order point (the finished build is legal without it; a later point of the order comes a level too soon)",
-   "does_nothing": null,
+   "does_nothing": "worth nothing: its last rank's removal leaves the time per kill the same to 0.01 s at 40, 50, 60",
    "homes": [
     {
-     "to": "Genesis",
-     "seed3": 0.0151
-    },
-    {
-     "to": "Nature's Reach",
-     "seed3": 0.0164
-    },
-    {
-     "to": "Improved Entangling Roots",
-     "seed3": 0.0164
-    },
-    {
      "to": "Overgrowth",
-     "seed3": 0.0164
+     "seed3": 0.0,
+     "same_times": true
+    },
+    {
+     "to": "Dreamstate",
+     "seed3": 0.0,
+     "same_times": true
     },
     {
      "to": "Insect Swarm",
-     "seed3": 0.017
+     "seed3": 0.0084
     }
    ],
-   "verdict": "kept: no home faster on both seeds"
-  },
-  "Improved Moonfire": {
-   "level": 18,
-   "kind": "prerequisite of Vengeance",
-   "does_nothing": null,
-   "homes": [],
-   "verdict": "kept: no home faster on both seeds"
+   "verdict": "no better home"
   },
   "Improved Starfire": {
    "kind": "not a gate",
    "does_nothing": null,
    "homes": [],
    "verdict": "kept: utility (stun), a value the fight lab cannot see"
-  },
-  "Improved Wrath": {
-   "level": 14,
-   "kind": "order point (the finished build is legal without it; a later point of the order comes a level too soon)",
-   "does_nothing": null,
-   "homes": [
-    {
-     "to": "Genesis",
-     "seed3": 0.0086
-    }
-   ],
-   "verdict": "kept: no home faster on both seeds"
-  },
-  "Moonglow": {
-   "level": 19,
-   "kind": "order point (the finished build is legal without it; a later point of the order comes a level too soon)",
-   "does_nothing": null,
-   "homes": [
-    {
-     "to": "Genesis",
-     "seed3": 0.0291
-    },
-    {
-     "to": "Nature's Reach",
-     "seed3": 0.0308
-    }
-   ],
-   "verdict": "kept: no home faster on both seeds"
-  },
-  "Nature's Focus": {
-   "level": 46,
-   "kind": "order point (the finished build is legal without it; a later point of the order comes a level too soon)",
-   "does_nothing": null,
-   "homes": [
-    {
-     "to": "Heart of the Wild",
-     "seed3": 0.0035
-    }
-   ],
-   "verdict": "kept: no home faster on both seeds"
-  },
-  "Nature's Grace": {
-   "level": 30,
-   "kind": "order point (the finished build is legal without it; a later point of the order comes a level too soon)",
-   "does_nothing": null,
-   "homes": [
-    {
-     "to": "Genesis",
-     "seed3": 0.0029
-    },
-    {
-     "to": "Nature's Reach",
-     "seed3": 0.0048
-    },
-    {
-     "to": "Improved Entangling Roots",
-     "seed3": 0.0048
-    },
-    {
-     "to": "Overgrowth",
-     "seed3": 0.0048
-    },
-    {
-     "to": "Insect Swarm",
-     "seed3": 0.0059
-    }
-   ],
-   "verdict": "kept: no home faster on both seeds"
-  },
-  "Nature's Majesty": {
-   "level": 21,
-   "kind": "prerequisite of Nature's Splendor",
-   "does_nothing": null,
-   "homes": [],
-   "verdict": "kept: no home faster on both seeds"
-  },
-  "Nature's Splendor": {
-   "level": 22,
-   "kind": "order point (the finished build is legal without it; a later point of the order comes a level too soon)",
-   "does_nothing": null,
-   "homes": [
-    {
-     "to": "Genesis",
-     "seed3": 0.0116
-    },
-    {
-     "to": "Nature's Reach",
-     "seed3": 0.0134
-    },
-    {
-     "to": "Improved Entangling Roots",
-     "seed3": 0.0134
-    }
-   ],
-   "verdict": "kept: no home faster on both seeds"
   },
   "Natural Shapeshifter": {
    "kind": "not a gate",
@@ -327,55 +203,31 @@
   }
  },
  "no_better_home": {
-  "Genesis": {
-   "kind": "zero point",
-   "exact": false,
-   "why": "time per kill at 60 without its last rank: +0.07 s (seed 3)",
-   "homes": 11
-  },
-  "Heart of the Wild": {
-   "kind": "zero point",
-   "exact": false,
-   "why": "time per kill at 60 without its last rank: +0.08 s (seed 3)",
-   "homes": 11
+  "Improved Entangling Roots": {
+   "kind": "order point (the finished build is legal without it; a later point of the order comes a level too soon)",
+   "exact": true,
+   "why": "worth nothing: its last rank's removal leaves the time per kill the same to 0.01 s at 40, 50, 60",
+   "homes": 3
   }
  },
  "final_order": [
   {
    "levels": "10-14",
    "tree": "Balance",
-   "talent": "Improved Wrath",
+   "talent": "Starlight Wrath",
    "points": 5
   },
   {
-   "levels": "15",
+   "levels": "15-16",
+   "tree": "Balance",
+   "talent": "Moon and Stars",
+   "points": 2
+  },
+  {
+   "levels": "17-19",
    "tree": "Balance",
    "talent": "Moonglow",
-   "points": 1
-  },
-  {
-   "levels": "16",
-   "tree": "Balance",
-   "talent": "Improved Moonfire",
-   "points": 1
-  },
-  {
-   "levels": "17",
-   "tree": "Balance",
-   "talent": "Moonglow",
-   "points": 1
-  },
-  {
-   "levels": "18",
-   "tree": "Balance",
-   "talent": "Improved Moonfire",
-   "points": 1
-  },
-  {
-   "levels": "19",
-   "tree": "Balance",
-   "talent": "Moonglow",
-   "points": 1
+   "points": 3
   },
   {
    "levels": "20-21",
@@ -392,44 +244,44 @@
   {
    "levels": "23-24",
    "tree": "Balance",
-   "talent": "Genesis",
+   "talent": "Improved Entangling Roots",
    "points": 2
   },
   {
    "levels": "25-29",
    "tree": "Balance",
-   "talent": "Improved Starfire",
+   "talent": "Vengeance",
    "points": 5
   },
   {
-   "levels": "30",
-   "tree": "Balance",
-   "talent": "Nature's Grace",
-   "points": 1
-  },
-  {
-   "levels": "31-33",
+   "levels": "30-32",
    "tree": "Balance",
    "talent": "Eclipse",
    "points": 3
   },
   {
-   "levels": "34",
+   "levels": "33",
    "tree": "Balance",
-   "talent": "Vengeance",
+   "talent": "Nature's Grace",
    "points": 1
   },
   {
-   "levels": "35-38",
+   "levels": "34-35",
    "tree": "Balance",
-   "talent": "Moonfury",
-   "points": 4
+   "talent": "Improved Starfire",
+   "points": 2
   },
   {
-   "levels": "39",
+   "levels": "36",
    "tree": "Balance",
-   "talent": "Vengeance",
+   "talent": "Improved Entangling Roots",
    "points": 1
+  },
+  {
+   "levels": "37-39",
+   "tree": "Balance",
+   "talent": "Genesis",
+   "points": 3
   },
   {
    "levels": "40",
@@ -439,56 +291,62 @@
   },
   {
    "levels": "41",
-   "tree": "Balance",
-   "talent": "Moonfury",
+   "tree": "Restoration",
+   "talent": "Heart of the Wild",
    "points": 1
   },
   {
-   "levels": "42-46",
+   "levels": "42-45",
    "tree": "Restoration",
    "talent": "Nature's Focus",
-   "points": 5
+   "points": 4
   },
   {
-   "levels": "47-49",
+   "levels": "46",
    "tree": "Restoration",
    "talent": "Reflection",
-   "points": 3
+   "points": 1
   },
   {
-   "levels": "50-54",
+   "levels": "47-51",
    "tree": "Restoration",
    "talent": "Naturalist",
    "points": 5
   },
   {
-   "levels": "55",
-   "tree": "Balance",
-   "talent": "Vengeance",
-   "points": 1
+   "levels": "52-53",
+   "tree": "Restoration",
+   "talent": "Reflection",
+   "points": 2
   },
   {
-   "levels": "56",
+   "levels": "54-55",
    "tree": "Balance",
    "talent": "Genesis",
-   "points": 1
+   "points": 2
   },
   {
-   "levels": "57-58",
+   "levels": "56-57",
    "tree": "Balance",
-   "talent": "Vengeance",
+   "talent": "Nature's Reach",
    "points": 2
+  },
+  {
+   "levels": "58",
+   "tree": "Balance",
+   "talent": "Overgrowth",
+   "points": 1
   },
   {
    "levels": "59",
    "tree": "Restoration",
-   "talent": "Natural Shapeshifter",
+   "talent": "Nature's Focus",
    "points": 1
   },
   {
    "levels": "60",
    "tree": "Restoration",
-   "talent": "Heart of the Wild",
+   "talent": "Natural Shapeshifter",
    "points": 1
   }
  ],

@@ -3,26 +3,21 @@
   "date": "2026-12-04",
   "specs": {
    "Feral Combat": {
-    "build": "opt-feral-cat-dps-solo-60",
+    "build": "feral-combat-open-leveling",
     "rotation": "feral-cat-dps",
     "provisional_order": false,
     "fingerprint": "a85c1763f3838f99",
-    "inputs_fingerprint": "871599235717ae54",
-    "guide_fingerprint": "53bd8d10af21",
-    "fail": [
-     "Lb/Lf: Feral Combat: the guide places **Rend and Tear** at 55-58; the order takes it at 56, 57, 58, 59, 60",
-     "Lb/Lf: Feral Combat: the rotation guide places **Rend and Tear** at 55-58; the order takes it at 56, 57, 58, 59, 60",
-     "Lb/Lf: Feral Combat key E (cat): **Feral Charge** is a talent the build (opt-feral-cat-dps-solo-60) does not take",
-     "Lc: Furor worth nothing at 20, 30, 40, 50, 60: only a tier point for Savage Fury (tier 3), and no filler record on this build shows a more useful legal home was tried (fightlab/fl_filler_pass.py)"
-    ],
+    "inputs_fingerprint": "e4aaca9299b83851",
+    "guide_fingerprint": "78a6ce9b0fe8",
+    "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Shred off; the guide names it only to say it is not cast",
      "Lh: 24.8 s a kill at 10, 28.7 at 14 (+16%): ordinary scaling: the mob's health grows +61%, your damage per second +45%; fight time 24.8 -> 27.5 s (+11%), downtime 0.1 -> 1.5 s (idle 0% -> 5%); mob health +61% against damage per second +45%; pressed now: Enrage; points Ferocity 1->5; ranks Bash rank 0->1, Enrage rank 0->1 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Ferocity 1->5; ranks: Bash rank 0->1, Enrage rank 0->1; gear main stats 30->34; mob health 187->300 (+60%), swing 13->22, armor 450->632]",
-     "Lh: 28.7 s a kill at 14, 32.4 at 19 (+13%): ordinary scaling: the mob's health grows +49%, your damage per second +33%; fight time 27.5 -> 31.0 s (+13%), downtime 1.5 -> 1.9 s (idle 5% -> 6%); mob health +49% against damage per second +33%; points Feral Swiftness 0->2, Thick Hide 0->3; ranks Maul rank 1->2 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Feral Swiftness 0->2, Furor 0->2, Thick Hide 0->1; ranks: Maul rank 1->2; gear main stats 34->60; mob health 300->438 (+46%), swing 22->30, armor 632->789]",
-     "Lh: 32.4 s a kill at 19, 19.1 at 20 (-41%): a new tool: Claw, Rip, Claw rank 0->1, Rip rank 0->1, Sharpened Claws 0->1; fight time 31.0 -> 18.0 s (-42%), downtime 1.9 -> 1.4 s (idle 6% -> 7%); mob health +4% against damage per second +78%; pressed now: Claw, Rip; no longer pressed: Demoralizing Roar, Enrage, Maul; points Sharpened Claws 0->1; ranks Claw rank 0->1, Rip rank 0->1 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Sharpened Claws 0->1; ranks: Claw rank 0->1, Rip rank 0->1; gear main stats 60->66; mob health 438->466 (+6%), swing 30->32, armor 789->817]",
+     "Lh: 28.7 s a kill at 14, 32.6 at 19 (+14%): ordinary scaling: the mob's health grows +49%, your damage per second +33%; fight time 27.5 -> 31.0 s (+13%), downtime 1.5 -> 1.9 s (idle 5% -> 6%); mob health +49% against damage per second +33%; points Feral Swiftness 0->2, Thick Hide 0->3; ranks Maul rank 1->2 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Feral Swiftness 0->2, Thick Hide 0->3; ranks: Maul rank 1->2; gear main stats 34->60; mob health 300->438 (+46%), swing 22->30, armor 632->789]",
+     "Lh: 32.6 s a kill at 19, 19.1 at 20 (-41%): a new tool: Claw, Rip, Claw rank 0->1, Rip rank 0->1, Sharpened Claws 0->1; fight time 31.0 -> 18.0 s (-42%), downtime 1.9 -> 1.4 s (idle 6% -> 7%); mob health +4% against damage per second +78%; pressed now: Claw, Rip; no longer pressed: Demoralizing Roar, Enrage, Maul; points Sharpened Claws 0->1; ranks Claw rank 0->1, Rip rank 0->1 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Sharpened Claws 0->1; ranks: Claw rank 0->1, Rip rank 0->1; gear main stats 60->66; mob health 438->466 (+6%), swing 30->32, armor 789->817]",
      "Lh: 19.2 s a kill at 24, 21.0 at 30 (+9%): ordinary scaling over four or more levels [points: Blood Frenzy 0->2, Leader of the Pack 0->1, Predatory Strikes 0->3; ranks: Claw rank 1->2, Rip rank 1->2; gear main stats 90->118; mob health 644->1002 (+56%), swing 39->48, armor 984->1200]",
-     "Lh: 19.1 s a kill at 32, 23.0 at 39 (+20%): ordinary scaling: the mob's health grows +48%, your damage per second +28%; fight time 18.4 -> 21.2 s (+15%), downtime 1.3 -> 2.5 s (idle 7% -> 11%); mob health +48% against damage per second +28%; points Genesis 2->5, Nature's Majesty 0->2, Nature's Reach 0->2; ranks Claw rank 2->3, Rake rank 1->2, Rip rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Genesis 0->5, Nature's Reach 0->2; ranks: Claw rank 2->3, Rake rank 1->2, Rip rank 2->3; gear main stats 131->168; mob health 1125->1737 (+54%), swing 51->65, armor 1280->1961]",
-     "Lh: 21.9 s a kill at 50, 23.7 at 60 (+8%): ordinary scaling over four or more levels [points: Furor 3->5, Natural Shapeshifter 0->2, Naturalist 4->5, Rend and Tear 0->5; ranks: Claw rank 4->5, Ferocious Bite rank 4->6, Rake rank 3->4, Ravage rank 3->4, Rip rank 4->6; gear main stats 255->286; mob health 2672->3878 (+45%), swing 95->117, armor 2999->3489]",
+     "Lh: 19.3 s a kill at 32, 22.6 at 39 (+17%): ordinary scaling: the mob's health grows +48%, your damage per second +28%; fight time 18.4 -> 21.2 s (+15%), downtime 1.3 -> 2.5 s (idle 7% -> 11%); mob health +48% against damage per second +28%; points Genesis 2->5, Nature's Majesty 0->2, Nature's Reach 0->2; ranks Claw rank 2->3, Rake rank 1->2, Rip rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Genesis 2->5, Nature's Majesty 0->2, Nature's Reach 0->2; ranks: Claw rank 2->3, Rake rank 1->2, Rip rank 2->3; gear main stats 131->168; mob health 1125->1737 (+54%), swing 51->65, armor 1280->1961]",
+     "Lh: 21.8 s a kill at 50, 23.6 at 60 (+8%): ordinary scaling over four or more levels [points: Brutal Impact 0->1, Feral Charge 0->1, Natural Shapeshifter 0->1, Naturalist 4->5, Nature's Splendor 0->1, Rend and Tear 0->4, Starlight Wrath 0->1; ranks: Claw rank 4->5, Ferocious Bite rank 4->6, Rake rank 3->4, Ravage rank 3->4, Rip rank 4->6; gear main stats 255->286; mob health 2672->3878 (+45%), swing 95->117, armor 2999->3489]",
      "Lg: Entangling Roots never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
      "Lg: Moonfire never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
      "Lg: Pounce never pressed: forced into the priority on 2026-12-04: the game never allows it in this playstyle (from behind the target only (the mob is on you))",
@@ -41,7 +36,11 @@
      "Ll: **Lacerate** rank 2: the tooltip names a weapon-damage percentage the parsed strike lacks: \"Lacerates the enemy target, making them bleed for 30 damage over 15 sec plus 10% weapon damage per existing ap\" (no leveling module casts it: the druid plays Maul and Swipe in Bear Form at 10-19 and Cat Form from 20)",
      "Ll: **Lacerate** rank 3: the tooltip names a weapon-damage percentage the parsed strike lacks: \"Lacerates the enemy target, making them bleed for 50 damage over 15 sec plus 10% weapon damage per existing ap\" (no leveling module casts it: the druid plays Maul and Swipe in Bear Form at 10-19 and Cat Form from 20)",
      "Ll: **Lacerate** rank 4: the tooltip names a weapon-damage percentage the parsed strike lacks: \"Lacerates the enemy target, making them bleed for 60 damage over 15 sec plus 10% weapon damage per existing ap\" (no leveling module casts it: the druid plays Maul and Swipe in Bear Form at 10-19 and Cat Form from 20)",
-     "Ll: **Lacerate** rank 5: the tooltip names a weapon-damage percentage the parsed strike lacks: \"Lacerates the enemy target, making them bleed for 75 damage over 15 sec plus 10% weapon damage per existing ap\" (no leveling module casts it: the druid plays Maul and Swipe in Bear Form at 10-19 and Cat Form from 20)"
+     "Ll: **Lacerate** rank 5: the tooltip names a weapon-damage percentage the parsed strike lacks: \"Lacerates the enemy target, making them bleed for 75 damage over 15 sec plus 10% weapon damage per existing ap\" (no leveling module casts it: the druid plays Maul and Swipe in Bear Form at 10-19 and Cat Form from 20)",
+     "Lc: Brutal Impact worth nothing at 60 (tier point for Rend and Tear (tier 6); the filler pass: no better home, improves only Bash, Pounce, which the build never casts from level 53 on (its removal changes nothing at 60); 5 legal homes tried (2026-12-04))",
+     "Lc: Feral Charge worth nothing at 60 (tier point for Rend and Tear (tier 6); the filler pass: kept: utility (move), a value the fight lab cannot see)",
+     "Lc: Furor worth nothing at 30, 40, 50, 60 (tier point for Rend and Tear (tier 6); the filler pass: no better home, worth nothing: its last rank's removal leaves the time per kill the same to 0.01 s at 30, 40, 50, 60; 3 legal homes tried (2026-12-04))",
+     "Lc: Starlight Wrath worth nothing at 60 (tier point for Nature's Splendor (tier 3); the filler pass: no better home, improves only Starfire, Wrath, which the build never casts from level 59 on (its removal changes nothing at 60); 2 legal homes tried (2026-12-04))"
     ],
     "levels": {
      "1": {
@@ -116,55 +115,55 @@
       }
      },
      "19": {
-      "seconds": 32.4,
+      "seconds": 32.6,
       "deaths_per_100": 0.0,
-      "idle_share": 0.05,
+      "idle_share": 0.049,
       "casts": {
-       "Melee": 4.67,
+       "Melee": 4.77,
        "Enrage": 0.5,
        "Demoralizing Roar": 1.0,
-       "Maul": 4.7,
+       "Maul": 4.71,
        "Bash": 0.15
       },
       "pet_casts": null,
       "shares": {
-       "Maul": 0.543,
-       "Melee": 0.344,
-       "Thorns": 0.113
+       "Maul": 0.538,
+       "Melee": 0.348,
+       "Thorns": 0.114
       }
      },
      "20": {
       "seconds": 19.1,
       "deaths_per_100": 0.0,
-      "idle_share": 0.055,
+      "idle_share": 0.054,
       "casts": {
        "Claw": 4.55,
-       "Melee": 9.73,
+       "Melee": 9.74,
        "Rip": 0.99
       },
       "pet_casts": null,
       "shares": {
-       "Claw": 0.481,
+       "Claw": 0.48,
        "Melee": 0.344,
-       "Rip": 0.13,
+       "Rip": 0.131,
        "Thorns": 0.045
       }
      },
      "24": {
       "seconds": 19.2,
       "deaths_per_100": 0.0,
-      "idle_share": 0.056,
+      "idle_share": 0.055,
       "casts": {
        "Rake": 1.2,
-       "Melee": 9.76,
+       "Melee": 9.78,
        "Claw": 3.82,
        "Ferocious Bite": 0.62
       },
       "pet_casts": null,
       "shares": {
        "Claw": 0.341,
-       "Melee": 0.296,
-       "Rake": 0.194,
+       "Melee": 0.297,
+       "Rake": 0.195,
        "Ferocious Bite": 0.121,
        "Thorns": 0.047
       }
@@ -175,9 +174,9 @@
       "idle_share": 0.061,
       "casts": {
        "Rake": 1.31,
-       "Melee": 11.35,
-       "Claw": 3.95,
-       "Ferocious Bite": 0.87,
+       "Melee": 11.34,
+       "Claw": 3.94,
+       "Ferocious Bite": 0.88,
        "Rip": 0.02
       },
       "pet_casts": null,
@@ -195,104 +194,104 @@
       "idle_share": 0.062,
       "casts": {
        "Rake": 1.36,
-       "Melee": 11.76,
-       "Claw": 4.03,
+       "Melee": 11.83,
+       "Claw": 4.04,
        "Ferocious Bite": 0.89,
        "Rip": 0.03
       },
       "pet_casts": null,
       "shares": {
-       "Claw": 0.337,
-       "Melee": 0.319,
-       "Rake": 0.16,
-       "Ferocious Bite": 0.141,
-       "Thorns": 0.039
+       "Claw": 0.333,
+       "Melee": 0.321,
+       "Rake": 0.162,
+       "Ferocious Bite": 0.139,
+       "Thorns": 0.039,
+       "Rip": 0.006
       }
      },
      "32": {
-      "seconds": 19.1,
+      "seconds": 19.3,
       "deaths_per_100": 0.0,
       "idle_share": 0.052,
       "casts": {
        "Ravage": 1.0,
-       "Melee": 9.75,
-       "Rake": 1.22,
-       "Claw": 2.42,
-       "Ferocious Bite": 0.81,
-       "Rip": 0.01
+       "Melee": 9.94,
+       "Rake": 1.23,
+       "Claw": 2.45,
+       "Ferocious Bite": 0.83
       },
       "pet_casts": null,
       "shares": {
-       "Melee": 0.252,
-       "Ravage": 0.25,
-       "Claw": 0.196,
+       "Melee": 0.257,
+       "Ravage": 0.242,
+       "Claw": 0.191,
        "Ferocious Bite": 0.152,
-       "Rake": 0.119,
-       "Thorns": 0.029
+       "Rake": 0.125,
+       "Thorns": 0.03
       }
      },
      "39": {
-      "seconds": 23.0,
+      "seconds": 22.6,
       "deaths_per_100": 0.0,
-      "idle_share": 0.069,
+      "idle_share": 0.066,
       "casts": {
        "Ravage": 1.0,
-       "Melee": 13.07,
-       "Rake": 1.29,
-       "Claw": 3.08,
-       "Ferocious Bite": 0.97,
-       "Rip": 0.03
-      },
-      "pet_casts": null,
-      "shares": {
-       "Melee": 0.283,
-       "Claw": 0.219,
-       "Ravage": 0.182,
-       "Rake": 0.143,
-       "Ferocious Bite": 0.13,
-       "Thorns": 0.037,
-       "Rip": 0.005
-      }
-     },
-     "40": {
-      "seconds": 22.5,
-      "deaths_per_100": 0.0,
-      "idle_share": 0.067,
-      "casts": {
-       "Ravage": 1.0,
-       "Melee": 12.62,
-       "Rake": 1.31,
-       "Claw": 2.88,
-       "Ferocious Bite": 1.0,
+       "Melee": 12.78,
+       "Rake": 1.27,
+       "Claw": 2.97,
+       "Ferocious Bite": 0.95,
        "Rip": 0.06
       },
       "pet_casts": null,
       "shares": {
-       "Melee": 0.266,
-       "Claw": 0.195,
-       "Ferocious Bite": 0.187,
-       "Ravage": 0.174,
+       "Melee": 0.289,
+       "Claw": 0.213,
+       "Ravage": 0.183,
+       "Rake": 0.139,
+       "Ferocious Bite": 0.129,
+       "Thorns": 0.036,
+       "Rip": 0.011
+      }
+     },
+     "40": {
+      "seconds": 22.4,
+      "deaths_per_100": 0.0,
+      "idle_share": 0.065,
+      "casts": {
+       "Ravage": 1.0,
+       "Melee": 12.51,
+       "Rake": 1.29,
+       "Claw": 2.84,
+       "Ferocious Bite": 0.99,
+       "Rip": 0.07
+      },
+      "pet_casts": null,
+      "shares": {
+       "Melee": 0.269,
+       "Claw": 0.194,
+       "Ferocious Bite": 0.182,
+       "Ravage": 0.175,
        "Rake": 0.133,
-       "Thorns": 0.034,
-       "Rip": 0.012
+       "Thorns": 0.033,
+       "Rip": 0.014
       }
      },
      "50": {
-      "seconds": 21.9,
+      "seconds": 21.8,
       "deaths_per_100": 0.0,
       "idle_share": 0.081,
       "casts": {
        "Ravage": 1.0,
-       "Melee": 11.73,
+       "Melee": 11.7,
        "Rake": 1.26,
-       "Claw": 2.71,
+       "Claw": 2.7,
        "Ferocious Bite": 1.01,
        "Rip": 0.04
       },
       "pet_casts": null,
       "shares": {
        "Melee": 0.244,
-       "Ferocious Bite": 0.202,
+       "Ferocious Bite": 0.201,
        "Ravage": 0.196,
        "Claw": 0.194,
        "Rake": 0.127,
@@ -301,26 +300,26 @@
       }
      },
      "60": {
-      "seconds": 23.7,
+      "seconds": 23.6,
       "deaths_per_100": 0.0,
-      "idle_share": 0.07,
+      "idle_share": 0.062,
       "casts": {
        "Ravage": 1.0,
-       "Melee": 13.63,
+       "Melee": 13.77,
        "Rake": 1.4,
-       "Claw": 3.01,
-       "Ferocious Bite": 1.0,
-       "Rip": 0.11
+       "Claw": 3.05,
+       "Ferocious Bite": 0.99,
+       "Rip": 0.12
       },
       "pet_casts": null,
       "shares": {
-       "Melee": 0.229,
-       "Claw": 0.211,
-       "Ferocious Bite": 0.207,
+       "Melee": 0.231,
+       "Claw": 0.209,
+       "Ferocious Bite": 0.204,
        "Ravage": 0.169,
-       "Rake": 0.122,
-       "Rip": 0.032,
-       "Thorns": 0.029
+       "Rake": 0.123,
+       "Rip": 0.035,
+       "Thorns": 0.03
       }
      }
     },
@@ -347,37 +346,16 @@
     "rotation": "balance-dps",
     "provisional_order": false,
     "fingerprint": "1453d215d93b3db3",
-    "inputs_fingerprint": "89cb2326a43ff194",
+    "inputs_fingerprint": "7a439a78e4c4c9b1",
     "guide_fingerprint": "1a7d659e3ac2",
-    "fail": [
-     "Lb/Lf: Balance: the guide places **Moonglow** at 15, 17, 19; the order takes it at 17, 18, 19",
-     "Lb/Lf: Balance: the guide places **Improved Starfire** at 25-29; the order takes it at 34, 35",
-     "Lb/Lf: Balance: the guide places **Nature's Grace** at 30; the order takes it at 33",
-     "Lb/Lf: Balance: the guide places **Genesis** at 23-24; the order takes it at 37, 38, 39, 54, 55",
-     "Lb/Lf: Balance: the guide places **Eclipse** at 31-33; the order takes it at 30, 31, 32",
-     "Lb/Lf: Balance: the guide places **Vengeance** at 34 and 39; the order takes it at 25, 26, 27, 28, 29",
-     "Lb/Lf: Balance: the guide places **Nature's Focus** at 42-46; the order takes it at 42, 43, 44, 45, 59",
-     "Lb/Lf: Balance: the guide places **Reflection** at 47-49; the order takes it at 46, 52, 53",
-     "Lb/Lf: Balance: the guide places **Naturalist** at 50-54; the order takes it at 47, 48, 49, 50, 51",
-     "Lb/Lf: Balance: the guide places **Natural Shapeshifter** at 59; the order takes it at 60",
-     "Lb/Lf: Balance: the guide places **Heart of the Wild** at 60; the order takes it at 41",
-     "Lb/Lf: Balance: the rotation guide places **Genesis** at 23-24 and 56; the order takes it at 37, 38, 39, 54, 55",
-     "Lb/Lf: Balance: the rotation guide places **Eclipse** at 31-33; the order takes it at 30, 31, 32",
-     "Lb/Lf: Balance: the rotation guide places **Nature's Focus** at 42-46; the order takes it at 42, 43, 44, 45, 59",
-     "Lb/Lf: Balance: the rotation guide places **Moonglow** at 15, 17 and 19; the order takes it at 17, 18, 19",
-     "Lb/Lf: Balance: the rotation guide places **Reflection** at 47-49; the order takes it at 46, 52, 53",
-     "Lb/Lf: Balance levels 4-11: **Improved Wrath** is no spell or talent of the class",
-     "Lb/Lf: Balance levels 12-19: **Improved Moonfire** is no spell or talent of the class",
-     "Lb/Lf: Balance levels 33-39: **Moonfury** is no spell or talent of the class",
-     "Lc: Overgrowth worth nothing at 60"
-    ],
+    "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Regrowth off; the guide names it only to say it is not cast",
      "Lh: 27.5 s a kill at 11, 30.1 at 12 (+9%): ordinary scaling: the mob's health grows +25%, your damage per second +16%; fight time 23.9 -> 25.9 s (+8%), downtime 8.6 -> 8.8 s (idle 26% -> 26%); mob health +25% against damage per second +16%; points Improved Wrath 2->3; ranks none new (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Starlight Wrath 2->3; ranks: none new; gear main stats 30->32; mob health 215->243 (+13%), swing 15->17, armor 495->541]",
      "Lh: 30.1 s a kill at 12, 35.2 at 19 (+17%): ordinary scaling over seven levels, the first talents' levels; points: Improved Moonfire 0->2, Improved Wrath 3->5, Moonglow 0->3; ranks: Entangling Roots rank 1->2, Moonfire rank 2->3, Wrath rank 2->3; gear main stats 32->60; mob health 243->438 (+80%), swing 17->30, armor 541->789 (the printed cause, 2026-11-22; cleared by the audit session) [points: Moon and Stars 0->2, Moonglow 0->3, Starlight Wrath 3->5; ranks: Entangling Roots rank 1->2, Moonfire rank 2->3, Wrath rank 2->3; gear main stats 32->60; mob health 243->438 (+80%), swing 17->30, armor 541->789]",
      "Lh: 35.2 s a kill at 19, 24.6 at 20 (-30%): Too good, explained: Starfire arrives at 20 and becomes the nuke (druid.STARFIRE_NO_ECLIPSE, 2026-11-21: until Eclipse is 3/3 the list casts it whenever it is affordable): 3.2 Starfire a kill at 20, 75% of the damage, where 19 had Wrath alone (9.6 a kill); eating falls from 7.2 to 5.0 s a kill with the shorter fights. Nature's Majesty 0->1, gear main stats 60->66, mob health +6% (drafted from the printed cause; cleared by the audit session, 2026-11-23) [points: Nature's Majesty 0->1; ranks: Starfire rank 0->1; gear main stats 60->66; mob health 438->466 (+6%), swing 30->32, armor 789->817]",
-     "Lh: 24.6 s a kill at 20, 30.8 at 30 (+25%): ordinary scaling over ten levels: the mob's health grows +115%, your damage per second +97%; fight time 24.5 -> 26.7 s (+9%), idle 18% -> 22%; points Genesis 0->2, Improved Starfire 0->5, Nature's Grace 0->1, Nature's Majesty 1->2, Nature's Splendor 0->1; ranks Moonfire 3->5, Starfire 1->2, Wrath 3->5; gear main stats 66->118. The stage now spans Nature's Grace at 30 (Eclipse moved to 31-33); 20->29 had read +11% (drafted from the printed cause; cleared by the audit session, 2026-11-23) [points: Eclipse 0->1, Improved Entangling Roots 0->2, Nature's Majesty 1->2, Nature's Splendor 0->1, Vengeance 0->5; ranks: Moonfire rank 3->5, Starfire rank 1->2, Wrath rank 3->5; gear main stats 66->118; mob health 466->1002 (+115%), swing 32->48, armor 817->1200]",
-     "Lh: 32.9 s a kill at 33, 36.5 at 39 (+11%): ordinary scaling over four or more levels [points: Genesis 0->3, Improved Entangling Roots 2->3, Improved Starfire 0->2; ranks: Entangling Roots rank 3->4, Moonfire rank 5->6, Starfire rank 2->3, Wrath rank 5->6; gear main stats 137->168; mob health 1187->1737 (+46%), swing 53->65, armor 1321->1961]",
+     "Lh: 24.6 s a kill at 20, 30.0 at 29 (+22%): ordinary scaling: the mob's health grows +104%, your damage per second +65%; fight time 28.5 -> 35.2 s (+24%), downtime 9.7 -> 13.6 s (idle 25% -> 28%); mob health +104% against damage per second +65%; points Genesis 0->2, Improved Starfire 0->5, Nature's Majesty 1->2, Nature's Splendor 0->1; ranks Moonfire rank 3->5, Wrath rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Improved Entangling Roots 0->2, Nature's Majesty 1->2, Nature's Splendor 0->1, Vengeance 0->5; ranks: Moonfire rank 3->5, Starfire rank 1->2, Wrath rank 3->4; gear main stats 66->114; mob health 466->939 (+102%), swing 32->46, armor 817->1165]",
+     "Lh: 31.9 s a kill at 32, 36.5 at 39 (+14%): ordinary scaling over seven levels, measured side by side since the guide's stage moved to 32 (Eclipse 3/3 in the repaired order of client 1.60.1.71139); points: Genesis 0->3, Improved Entangling Roots 2->3, Improved Starfire 0->2, Nature's Grace 0->1; ranks: Entangling Roots rank 3->4, Moonfire rank 5->6, Starfire rank 2->3, Wrath rank 5->6; gear main stats 131->168; mob health 1125->1737 (+54%), swing 51->65, armor 1280->1961; the same span on the Restoration page reads +23% (the printed cause, 2026-12-04; not yet read by the audit session) [points: Genesis 0->3, Improved Entangling Roots 2->3, Improved Starfire 0->2, Nature's Grace 0->1; ranks: Entangling Roots rank 3->4, Moonfire rank 5->6, Starfire rank 2->3, Wrath rank 5->6; gear main stats 131->168; mob health 1125->1737 (+54%), swing 51->65, armor 1280->1961]",
      "Lg: Ferocious Bite never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
      "Lg: Maul never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
      "Lg: Pounce never pressed: not castable in the form the rotation plays (the audit session, 2026-11-21)",
@@ -399,7 +377,8 @@
      "Ll: **Lacerate** rank 5: the tooltip names a weapon-damage percentage the parsed strike lacks: \"Lacerates the enemy target, making them bleed for 75 damage over 15 sec plus 10% weapon damage per existing ap\" (no leveling module casts it: the druid plays Maul and Swipe in Bear Form at 10-19 and Cat Form from 20)",
      "Lc: Improved Entangling Roots worth nothing at 30, 40, 50, 60 (utility: threat)",
      "Lc: Natural Shapeshifter worth nothing at 60 (utility: range)",
-     "Lc: Nature's Reach worth nothing at 60 (utility: survival)"
+     "Lc: Nature's Reach worth nothing at 60 (utility: survival)",
+     "Lc: Overgrowth worth nothing at 60 (utility: control (Entangling Roots holds up to 2 more targets, by its tooltip: a pack or a bad pull, which the lab's single pulls never show))"
     ],
     "levels": {
      "1": {
@@ -506,6 +485,23 @@
        "Wrath": 0.024
       }
      },
+     "29": {
+      "seconds": 30.0,
+      "deaths_per_100": 0.0,
+      "idle_share": 0.233,
+      "casts": {
+       "Moonfire": 1.03,
+       "Starfire": 4.21,
+       "Wrath": 0.33
+      },
+      "pet_casts": null,
+      "shares": {
+       "Starfire": 0.754,
+       "Moonfire": 0.186,
+       "Thorns": 0.044,
+       "Wrath": 0.015
+      }
+     },
      "30": {
       "seconds": 30.8,
       "deaths_per_100": 0.0,
@@ -523,39 +519,22 @@
        "Wrath": 0.018
       }
      },
-     "31": {
-      "seconds": 31.7,
+     "32": {
+      "seconds": 31.9,
       "deaths_per_100": 0.0,
-      "idle_share": 0.229,
+      "idle_share": 0.224,
       "casts": {
        "Moonfire": 1.04,
-       "Starfire": 4.67,
-       "Wrath": 0.43
-      },
-      "pet_casts": null,
-      "shares": {
-       "Starfire": 0.761,
-       "Moonfire": 0.173,
-       "Thorns": 0.044,
-       "Wrath": 0.022
-      }
-     },
-     "33": {
-      "seconds": 32.9,
-      "deaths_per_100": 0.0,
-      "idle_share": 0.226,
-      "casts": {
-       "Moonfire": 1.05,
-       "Wrath": 2.6,
-       "Starfire": 4.57,
+       "Wrath": 2.43,
+       "Starfire": 4.25,
        "Entangling Roots": 0.01
       },
       "pet_casts": null,
       "shares": {
-       "Starfire": 0.667,
-       "Moonfire": 0.162,
-       "Wrath": 0.129,
-       "Thorns": 0.042
+       "Starfire": 0.663,
+       "Moonfire": 0.167,
+       "Wrath": 0.126,
+       "Thorns": 0.043
       }
      },
      "39": {
@@ -671,9 +650,9 @@
      "12": "caster",
      "19": "caster",
      "20": "caster",
+     "29": "caster",
      "30": "caster",
-     "31": "caster",
-     "33": "caster",
+     "32": "caster",
      "39": "caster",
      "40": "caster",
      "45": "caster",
@@ -687,11 +666,9 @@
     "rotation": "feral-cat-dps",
     "provisional_order": false,
     "fingerprint": "a85c1763f3838f99",
-    "inputs_fingerprint": "15d76596f5c35cfb",
+    "inputs_fingerprint": "35b90583b72db40d",
     "guide_fingerprint": "a124798aa748",
-    "fail": [
-     "Lb/Lf: Restoration levels 10-13: **Improved Wrath** is no spell or talent of the class"
-    ],
+    "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Shred off; the guide names it only to say it is not cast",
      "Lh: 25.0 s a kill at 10, 28.9 at 14 (+16%): ordinary scaling: the mob's health grows +61%, your damage per second +44%; fight time 24.9 -> 27.8 s (+11%), downtime 0.2 -> 1.5 s (idle 1% -> 5%); mob health +61% against damage per second +44%; pressed now: Enrage; points Genesis 0->3, Improved Wrath 1->2; ranks Bash rank 0->1, Enrage rank 0->1 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Genesis 0->3, Starlight Wrath 1->2; ranks: Bash rank 0->1, Enrage rank 0->1; gear main stats 30->34; mob health 187->300 (+60%), swing 13->22, armor 450->632]",
@@ -1033,14 +1010,9 @@
     "rotation": "melee-dps",
     "provisional_order": false,
     "fingerprint": "6fcd3193588b33c6",
-    "inputs_fingerprint": "505c04e015c374e8",
+    "inputs_fingerprint": "7f0d5e2143578f4b",
     "guide_fingerprint": "a2cacced0fd0",
-    "fail": [
-     "Lb/Lf: Hybrid Beast Mastery/Survival key 1: **Lacerate** is no spell or talent of the class",
-     "Lb/Lf: Hybrid Beast Mastery/Survival levels 30-39: **Lacerate** is no spell or talent of the class",
-     "Lb/Lf: Hybrid Beast Mastery/Survival levels 40-60: **Lacerate** is no spell or talent of the class",
-     "Ll: `BLEED` (`bleed for (\\d[\\d,]*) damage over (\\d+) sec`) matches no spell or talent tooltip of the current hunter data"
-    ],
+    "fail": [],
     "notes": [
      "Lh: 13.8 s a kill at 10, 16.7 at 15 (+21%): ordinary scaling: the mob's health grows +75%, your damage per second +45%; fight time 13.8 -> 16.7 s (+21%), downtime 0.0 -> 0.0 s (idle 0% -> 0%); mob health +75% against damage per second +45%; points Improved Tracking 1->5, Savage Strikes 0->1; ranks none new (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Improved Tracking 1->5, Savage Strikes 0->1; ranks: none new; gear main stats 25->30; mob health 187->328 (+75%), swing 13->24, armor 450->677]",
      "Lh: 16.1 s a kill at 20, 19.0 at 29 (+18%): ordinary scaling: the mob's health grows +104%, your damage per second +75%; fight time 16.1 -> 18.7 s (+16%), downtime 0.0 -> 0.4 s (idle 0% -> 2%); mob health +104% against damage per second +75%; points Clever Traps 0->2, Predator's Edge 0->4, Surefooted 1->3, Survival Tactics 0->1; ranks Bite rank 3->4, Claw rank 3->4, Immolation Trap rank 1->2, Raptor Strike rank 3->4, Serpent Sting rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Clever Traps 0->2, Predator's Edge 0->4, Surefooted 1->3, Survival Tactics 0->1; ranks: Bite rank 3->4, Claw rank 3->4, Immolation Trap rank 1->2, Raptor Strike rank 3->4, Serpent Sting rank 3->4; gear main stats 64->119; mob health 466->939 (+102%), swing 32->46, armor 817->1165]",
@@ -1051,6 +1023,7 @@
      "Ll: parses to 0: **Savage Rend** (rank 5) parses to no damage: \"Slash an enemy with razor talons, causing the target to Bleed for 156 damage over 18 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Scorpid Poison** (rank 4) parses to no damage: \"Inflicts 25 Nature damage over 10 sec. Effect can stack up to 5 times on a single target.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Tendon Rip** (rank 5) parses to no damage: \"Tears at an enemy's legs for 60 damage over 9 sec and reduces movement speed by 50% for 9 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
+     "Ll: `BLEED` (`bleed for (\\d[\\d,]*) damage over (\\d+) sec`) matches no spell or talent tooltip of the current hunter data (Lacerate's wording: Lacerate is gone from the hunter's spells since client 1.60.1.71139 (not learnable), so the module never casts it (2026-12-04))",
      "Ll: `DMG` matches **Swipe** ranks [2, 3, 4, 5] but not ranks [1] (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: `NUM` matches **Disengage** ranks [2, 3] but not ranks [1] (no leveling module casts it: a threat drop with no damage)",
      "Ll: `NUM` matches **Distracting Shot** ranks [2, 3, 4, 5, 6] but not ranks [1] (no leveling module casts it: a taunt with no damage)"
@@ -1448,11 +1421,9 @@
     "rotation": "bm-leveling",
     "provisional_order": false,
     "fingerprint": "b229d303947c8417",
-    "inputs_fingerprint": "3fa2d40499330046",
+    "inputs_fingerprint": "7deaa2e0c517a4e7",
     "guide_fingerprint": "32f8c65370b2",
-    "fail": [
-     "Ll: `BLEED` (`bleed for (\\d[\\d,]*) damage over (\\d+) sec`) matches no spell or talent tooltip of the current hunter data"
-    ],
+    "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Arcane Shot off; the guide names it only to say it is not cast",
      "Ld: the rules file's veto takes Multi-Shot off; the guide names it only to say it is not cast",
@@ -1466,6 +1437,7 @@
      "Ll: parses to 0: **Savage Rend** (rank 5) parses to no damage: \"Slash an enemy with razor talons, causing the target to Bleed for 156 damage over 18 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Scorpid Poison** (rank 4) parses to no damage: \"Inflicts 25 Nature damage over 10 sec. Effect can stack up to 5 times on a single target.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Tendon Rip** (rank 5) parses to no damage: \"Tears at an enemy's legs for 60 damage over 9 sec and reduces movement speed by 50% for 9 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
+     "Ll: `BLEED` (`bleed for (\\d[\\d,]*) damage over (\\d+) sec`) matches no spell or talent tooltip of the current hunter data (Lacerate's wording: Lacerate is gone from the hunter's spells since client 1.60.1.71139 (not learnable), so the module never casts it (2026-12-04))",
      "Ll: `DMG` matches **Swipe** ranks [2, 3, 4, 5] but not ranks [1] (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: `NUM` matches **Disengage** ranks [2, 3] but not ranks [1] (no leveling module casts it: a threat drop with no damage)",
      "Ll: `NUM` matches **Distracting Shot** ranks [2, 3, 4, 5, 6] but not ranks [1] (no leveling module casts it: a taunt with no damage)",
@@ -1858,11 +1830,9 @@
     "rotation": "mm-raid",
     "provisional_order": false,
     "fingerprint": "d6cbe20e66df74ad",
-    "inputs_fingerprint": "fa75fad8a7a303d9",
+    "inputs_fingerprint": "2277fb18d0aa6822",
     "guide_fingerprint": "b97d77857877",
-    "fail": [
-     "Ll: `BLEED` (`bleed for (\\d[\\d,]*) damage over (\\d+) sec`) matches no spell or talent tooltip of the current hunter data"
-    ],
+    "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Multi-Shot off; the guide names it only to say it is not cast",
      "Lh: 12.4 s a kill at 10, 13.1 at 12 (+6%): ordinary scaling: the mob's health grows +39%, your damage per second +32%; fight time 12.4 -> 13.1 s (+6%), downtime 0.0 -> 0.0 s (idle 0% -> 0%); mob health +39% against damage per second +32%; points Lethal Attacks 1->3; ranks Arcane Shot rank 1->2 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Lethal Attacks 1->3; ranks: Arcane Shot rank 1->2; gear main stats 25->27; mob health 187->243 (+30%), swing 13->17, armor 450->541]",
@@ -1876,6 +1846,7 @@
      "Ll: parses to 0: **Savage Rend** (rank 5) parses to no damage: \"Slash an enemy with razor talons, causing the target to Bleed for 156 damage over 18 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Scorpid Poison** (rank 4) parses to no damage: \"Inflicts 25 Nature damage over 10 sec. Effect can stack up to 5 times on a single target.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Tendon Rip** (rank 5) parses to no damage: \"Tears at an enemy's legs for 60 damage over 9 sec and reduces movement speed by 50% for 9 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
+     "Ll: `BLEED` (`bleed for (\\d[\\d,]*) damage over (\\d+) sec`) matches no spell or talent tooltip of the current hunter data (Lacerate's wording: Lacerate is gone from the hunter's spells since client 1.60.1.71139 (not learnable), so the module never casts it (2026-12-04))",
      "Ll: `DMG` matches **Swipe** ranks [2, 3, 4, 5] but not ranks [1] (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: `NUM` matches **Disengage** ranks [2, 3] but not ranks [1] (no leveling module casts it: a threat drop with no damage)",
      "Ll: `NUM` matches **Distracting Shot** ranks [2, 3, 4, 5, 6] but not ranks [1] (no leveling module casts it: a taunt with no damage)",
@@ -2283,15 +2254,9 @@
     "rotation": "melee-dps",
     "provisional_order": false,
     "fingerprint": "6fcd3193588b33c6",
-    "inputs_fingerprint": "7f38ed3c6b9d8400",
+    "inputs_fingerprint": "f025760492f07538",
     "guide_fingerprint": "2db0cb6a1449",
-    "fail": [
-     "Lb/Lf: Survival key 1: **Lacerate** is no spell or talent of the class",
-     "Lb/Lf: Survival levels 30-39: **Lacerate** is no spell or talent of the class",
-     "Lb/Lf: Survival levels 40-53: **Lacerate** is no spell or talent of the class",
-     "Lb/Lf: Survival levels 54-60: **Lacerate** is no spell or talent of the class",
-     "Ll: `BLEED` (`bleed for (\\d[\\d,]*) damage over (\\d+) sec`) matches no spell or talent tooltip of the current hunter data"
-    ],
+    "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Hunter's Mark off; the guide names it only to say it is not cast",
      "Lh: 13.8 s a kill at 10, 16.7 at 15 (+21%): ordinary scaling: the mob's health grows +75%, your damage per second +45%; fight time 13.8 -> 16.7 s (+21%), downtime 0.0 -> 0.0 s (idle 0% -> 0%); mob health +75% against damage per second +45%; points Improved Tracking 1->5, Savage Strikes 0->1; ranks none new (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Improved Tracking 1->5, Savage Strikes 0->1; ranks: none new; gear main stats 25->30; mob health 187->328 (+75%), swing 13->24, armor 450->677]",
@@ -2303,6 +2268,7 @@
      "Ll: parses to 0: **Savage Rend** (rank 5) parses to no damage: \"Slash an enemy with razor talons, causing the target to Bleed for 156 damage over 18 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Scorpid Poison** (rank 4) parses to no damage: \"Inflicts 25 Nature damage over 10 sec. Effect can stack up to 5 times on a single target.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Tendon Rip** (rank 5) parses to no damage: \"Tears at an enemy's legs for 60 damage over 9 sec and reduces movement speed by 50% for 9 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
+     "Ll: `BLEED` (`bleed for (\\d[\\d,]*) damage over (\\d+) sec`) matches no spell or talent tooltip of the current hunter data (Lacerate's wording: Lacerate is gone from the hunter's spells since client 1.60.1.71139 (not learnable), so the module never casts it (2026-12-04))",
      "Ll: `DMG` matches **Swipe** ranks [2, 3, 4, 5] but not ranks [1] (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: `NUM` matches **Disengage** ranks [2, 3] but not ranks [1] (no leveling module casts it: a threat drop with no damage)",
      "Ll: `NUM` matches **Distracting Shot** ranks [2, 3, 4, 5, 6] but not ranks [1] (no leveling module casts it: a taunt with no damage)"
@@ -2799,11 +2765,9 @@
     "rotation": "bm-leveling",
     "provisional_order": false,
     "fingerprint": "b229d303947c8417",
-    "inputs_fingerprint": "85d73453b0051703",
+    "inputs_fingerprint": "c558c99dadeefb41",
     "guide_fingerprint": "e7d021095035",
-    "fail": [
-     "Ll: `BLEED` (`bleed for (\\d[\\d,]*) damage over (\\d+) sec`) matches no spell or talent tooltip of the current hunter data"
-    ],
+    "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Arcane Shot off; the guide names it only to say it is not cast",
      "Ld: the rules file's veto takes Multi-Shot off; the guide names it only to say it is not cast",
@@ -2818,6 +2782,7 @@
      "Ll: parses to 0: **Savage Rend** (rank 5) parses to no damage: \"Slash an enemy with razor talons, causing the target to Bleed for 156 damage over 18 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Scorpid Poison** (rank 4) parses to no damage: \"Inflicts 25 Nature damage over 10 sec. Effect can stack up to 5 times on a single target.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: parses to 0: **Tendon Rip** (rank 5) parses to no damage: \"Tears at an enemy's legs for 60 damage over 9 sec and reduces movement speed by 50% for 9 sec.\" (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
+     "Ll: `BLEED` (`bleed for (\\d[\\d,]*) damage over (\\d+) sec`) matches no spell or talent tooltip of the current hunter data (Lacerate's wording: Lacerate is gone from the hunter's spells since client 1.60.1.71139 (not learnable), so the module never casts it (2026-12-04))",
      "Ll: `DMG` matches **Swipe** ranks [2, 3, 4, 5] but not ranks [1] (a pet ability the lab's pet never uses (the cat presses Claw, Bite and Growl))",
      "Ll: `NUM` matches **Disengage** ranks [2, 3] but not ranks [1] (no leveling module casts it: a threat drop with no damage)",
      "Ll: `NUM` matches **Distracting Shot** ranks [2, 3, 4, 5, 6] but not ranks [1] (no leveling module casts it: a taunt with no damage)",
@@ -3237,7 +3202,7 @@
     "rotation": "frost-leveling",
     "provisional_order": false,
     "fingerprint": "6707f4ae247307c5",
-    "inputs_fingerprint": "0b6c9a81cac675bb",
+    "inputs_fingerprint": "a50377e1b24427e9",
     "guide_fingerprint": "525d5c82a914",
     "fail": [],
     "notes": [
@@ -3533,7 +3498,7 @@
     "rotation": "barrage-frost-leveling",
     "provisional_order": false,
     "fingerprint": "c322a676f1b62571",
-    "inputs_fingerprint": "831d887e7a907ddc",
+    "inputs_fingerprint": "a73ab5dedc7a0126",
     "guide_fingerprint": "c3c33c658e96",
     "fail": [],
     "notes": [
@@ -3902,7 +3867,7 @@
     "rotation": "arcane-leveling",
     "provisional_order": false,
     "fingerprint": "5485232470c2ab74",
-    "inputs_fingerprint": "b40f80c35abd591e",
+    "inputs_fingerprint": "cc80a91accc1079a",
     "guide_fingerprint": "acd5f6a39f88",
     "fail": [],
     "notes": [
@@ -4293,7 +4258,7 @@
     "rotation": "fire-leveling",
     "provisional_order": false,
     "fingerprint": "3e1abb3e5d59f431",
-    "inputs_fingerprint": "7257f74b5ede0579",
+    "inputs_fingerprint": "75847a4c3dbca367",
     "guide_fingerprint": "49f0244f546b",
     "fail": [],
     "notes": [
@@ -10163,7 +10128,7 @@
     "rotation": "demonology-leveling",
     "provisional_order": false,
     "fingerprint": "46c8f2af29eb3b07",
-    "inputs_fingerprint": "204688e794343f7a",
+    "inputs_fingerprint": "48edb38e95ad3774",
     "guide_fingerprint": "acb45ce3cbe7",
     "fail": [],
     "notes": [
@@ -10545,11 +10510,9 @@
     "rotation": "affliction-leveling",
     "provisional_order": false,
     "fingerprint": "f8df308ffbf65e50",
-    "inputs_fingerprint": "f1a54494ed217572",
+    "inputs_fingerprint": "5d62e0d8b19258da",
     "guide_fingerprint": "ca4288b7062c",
-    "fail": [
-     "Lj: the pet deals 5% of the damage at 60"
-    ],
+    "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Curse of the Elements off; the guide names it only to say it is not cast",
      "Ld: the rules file's veto takes Fear off; the guide names it only to say it is not cast",
@@ -10558,6 +10521,7 @@
      "Lh: 25.6 s a kill at 20, 31.2 at 30 (+22%): ordinary scaling: the mob's health grows +131%, your damage per second +92%; fight time 24.2 -> 29.3 s (+21%), downtime 1.4 -> 1.9 s (idle 5% -> 6%); mob health +131% against damage per second +92%; points Improved Bane of Agony 0->2, Improved Corruption 4->5, Malevolence 0->4, Pandemic 0->3; ranks Bane of Agony rank 2->3, Corruption rank 2->3, Immolate rank 3->4, Torment rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Improved Bane of Agony 0->2, Improved Corruption 4->5, Malevolence 0->4, Pandemic 0->3; ranks: Bane of Agony rank 2->3, Corruption rank 2->3, Immolate rank 3->4, Torment rank 2->3; gear main stats 71->133; mob health 466->1002 (+115%), swing 32->48, armor 817->1200]",
      "Lh: 31.2 s a kill at 30, 33.9 at 33 (+9%): ordinary scaling: the mob's health grows +13%, your damage per second +5%; fight time 29.3 -> 31.5 s (+8%), downtime 1.9 -> 2.4 s (idle 6% -> 7%); mob health +13% against damage per second +5%; points Soul Siphon 0->2, Suppression 4->5; ranks none new (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Soul Siphon 0->2, Suppression 4->5; ranks: none new; gear main stats 133->147; mob health 1002->1187 (+18%), swing 48->53, armor 1200->1321]",
      "Lh: 33.7 s a kill at 34, 35.4 at 39 (+5%): ordinary scaling over four or more levels [points: Shadow Mastery 0->5; ranks: Bane of Agony rank 3->4, Siphon Life rank 1->2; gear main stats 152->150; mob health 1248->1737 (+39%), swing 54->65, armor 1361->1961]",
+     "Lj: the pet deals 5% of the damage at 60 (the Voidwalker is there to hold the mob, not for its damage: 6.0% of the damage at 60 before the re-pin of 2026-12-04, 4.6% on client 1.60.1.71139, where the build's own damage rose (31.18 -> 30.20 s a kill) and its pet talents moved; a recorded note by the Delegator's ruling of 2026-12-04)",
      "Lg: Bane of Doom never pressed: situational: its hit lands a minute after the cast, after every leveling fight has ended (the lane session, 2026-11-21)",
      "Lg: Death Coil never pressed: forced into the priority on 2026-12-04 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.1% at least",
      "Lg: Drain Soul never pressed: forced into the priority on 2026-12-04 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 4.3% at least",
@@ -10905,7 +10869,7 @@
     "rotation": "destruction-leveling",
     "provisional_order": false,
     "fingerprint": "ae5411c9f292fd29",
-    "inputs_fingerprint": "47f00f8f1d90c11d",
+    "inputs_fingerprint": "1a4335e403e94d92",
     "guide_fingerprint": "5c53b2f820f3",
     "fail": [],
     "notes": [
@@ -11324,63 +11288,13 @@
     "rotation": "demonology-leveling",
     "provisional_order": false,
     "fingerprint": "46c8f2af29eb3b07",
-    "inputs_fingerprint": "f60496dad5b06dbd",
-    "guide_fingerprint": "396940c26dfb",
-    "fail": [
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Soul Link** at 57; the order takes it at 30",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Demonic Knowledge** at 58-60; the order takes it at 31, 32, 33",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Improved Life Tap** at 10-11; the order takes it at 34, 35",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Suppression** at 12-15, 33; the order takes it at 36, 41, 42, 43, 57",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Improved Corruption** at 16-19, 23; the order takes it at 37, 38, 39, 40, 47",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Amplify Curse** at 20; the order takes it at 44",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Improved Bane of Agony** at 21-22; the order takes it at 45, 46",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Pandemic** at 24, 28; the order takes it at 48, 52, 55",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Malevolence** at 25-27, 29; the order takes it at 49, 50, 51, 53, 56",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Pandemic** at 31; the order takes it at 48, 52, 55",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Malevolence** at 32; the order takes it at 49, 50, 51, 53, 56",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Suppression** at 33; the order takes it at 36, 41, 42, 43, 57",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Soul Siphon** at 34; the build (affliction-demonology-open-leveling) does not take it",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Shadow Mastery** at 35-36; the order takes it at 59, 60",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Unholy Power** at 37-41; the order takes it at 10, 11, 12, 13, 14",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Demonic Energies** at 42, 46; the order takes it at 15, 19",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Fel Vitality** at 43-45; the order takes it at 20, 23, 24",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Demonic Sacrifice** at 47; the order takes it at 25",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Improved Voidwalker** at 48-49; the order takes it at 16, 17, 18",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Demonic Aegis** at 50, 52; the build (affliction-demonology-open-leveling) does not take it",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Demonic Embrace** at 51, 53-56; the order takes it at 21, 22",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Soul Link** at 57; the order takes it at 30",
-     "Lb/Lf: Hybrid Affliction/Demonology: the guide places **Demonic Knowledge** at 58-60; the order takes it at 31, 32, 33",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Suppression** at 12-15 and 33; the order takes it at 36, 41, 42, 43, 57",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Amplify Curse** at 20; the order takes it at 44",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Improved Corruption** at 16-19 and 23; the order takes it at 37, 38, 39, 40, 47",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Improved Bane of Agony** at 21-22; the order takes it at 45, 46",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Pandemic** at 24, 28 and 31; the order takes it at 48, 52, 55",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Malevolence** at 25-27, 29 and 32; the order takes it at 49, 50, 51, 53, 56",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Shadow Mastery** at 35-36; the order takes it at 59, 60",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Improved Life Tap** at 10-11; the order takes it at 34, 35",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Unholy Power** at 37-41; the order takes it at 10, 11, 12, 13, 14",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Demonic Energies** at 42 and 46; the order takes it at 15, 19",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Fel Vitality** at 43-45; the order takes it at 20, 23, 24",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Improved Voidwalker** at 48-49; the order takes it at 16, 17, 18",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Soul Link** at 57; the order takes it at 30",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Demonic Knowledge** at 58-60; the order takes it at 31, 32, 33",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Demonic Aegis** at 50, 52; the build (affliction-demonology-open-leveling) does not take it",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Improved Voidwalker** at 48-49; the order takes it at 16, 17, 18",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Demonic Sacrifice** at 47; the order takes it at 25",
-     "Lb/Lf: Hybrid Affliction/Demonology: the rotation guide places **Soul Siphon** at 34; the build (affliction-demonology-open-leveling) does not take it",
-     "Lb/Lf: Hybrid Affliction/Demonology key 3: **Siphon Life** arrives at level 54, its bind starts at 30",
-     "Le: Hybrid Affliction/Demonology levels 20-29: the fight lab presses Searing Pain 1.7 times a kill and the stage never names it",
-     "Lb/Lf: Hybrid Affliction/Demonology levels 30-41: **Siphon Life** arrives at level 54, after the stage begins",
-     "Le: Hybrid Affliction/Demonology levels 30-41: the fight lab presses Searing Pain 1.8 times a kill and the stage never names it",
-     "La: Hybrid Affliction/Demonology levels 30-41: the stage presses **Siphon Life** and the fight lab never casts it there",
-     "Lb/Lf: Hybrid Affliction/Demonology levels 42-60: **Siphon Life** arrives at level 54, after the stage begins",
-     "Le: Hybrid Affliction/Demonology levels 42-60: the fight lab presses Searing Pain 1.8 times a kill and the stage never names it",
-     "Lc: Master Summoner worth nothing at 30, 40, 50, 60: only a tier point for Soul Link (tier 5), and no filler record on this build shows a more useful legal home was tried (fightlab/fl_filler_pass.py)"
-    ],
+    "inputs_fingerprint": "9704f81b20053cd3",
+    "guide_fingerprint": "8841b855c5eb",
+    "fail": [],
     "notes": [
      "Lh: 21.2 s a kill at 10, 26.7 at 19 (+26%): ordinary scaling: the mob's health grows +140%, your damage per second +99%; fight time 20.7 -> 25.1 s (+21%), downtime 0.5 -> 1.3 s (idle 2% -> 5%); mob health +140% against damage per second +99%; pressed now: Shadow Bolt; points Improved Corruption 0->4, Improved Life Tap 1->2, Suppression 0->4; ranks Bane of Agony rank 1->2, Corruption rank 1->2, Shadow Bolt rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Demonic Energies 0->2, Improved Voidwalker 0->3, Unholy Power 1->5; ranks: Bane of Agony rank 1->2, Corruption rank 1->2, Shadow Bolt rank 2->3; gear main stats 27->65; mob health 187->438 (+134%), swing 13->30, armor 450->789]",
-     "Lh: 26.0 s a kill at 20, 30.7 at 29 (+18%): ordinary scaling: the mob's health grows +104%, your damage per second +69%; fight time 24.3 -> 29.4 s (+21%), downtime 1.5 -> 2.0 s (idle 6% -> 6%); mob health +104% against damage per second +69%; pressed now: Shadow Bolt; points Improved Bane of Agony 0->2, Improved Corruption 4->5, Malevolence 0->4, Pandemic 0->2; ranks Bane of Agony rank 2->3, Corruption rank 2->3, Shadow Bolt rank 4->5 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Demonic Brand 0->3, Demonic Embrace 0->2, Demonic Sacrifice 0->1, Fel Vitality 1->3, Master Summoner 0->1; ranks: Bane of Agony rank 2->3, Corruption rank 2->3, Searing Pain rank 1->2; gear main stats 71->127; mob health 466->939 (+102%), swing 32->46, armor 817->1165]",
-     "Lh: 31.1 s a kill at 30, 34.5 at 40 (+11%): ordinary scaling: the mob's health grows +73%, your damage per second +51%; fight time 28.9 -> 33.2 s (+15%), downtime 2.8 -> 3.7 s (idle 9% -> 10%); mob health +73% against damage per second +51%; points Malevolence 4->5, Pandemic 2->3, Shadow Mastery 0->2, Soul Siphon 0->1, Suppression 4->5, Unholy Power 0->4; ranks Bane of Agony rank 3->4, Corruption rank 3->4, Immolate rank 4->5, Siphon Life rank 1->2, Torment rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Demonic Knowledge 0->3, Improved Corruption 0->4, Improved Life Tap 0->2, Suppression 0->1; ranks: Bane of Agony rank 3->4, Corruption rank 3->4, Immolate rank 4->5, Searing Pain rank 2->3, Torment rank 3->4; gear main stats 133->148; mob health 1002->1844 (+84%), swing 48->68, armor 1200->2101]",
+     "Lh: 26.0 s a kill at 20, 28.8 at 26 (+11%): ordinary scaling over four or more levels [points: Demonic Embrace 0->3, Demonic Sacrifice 0->1, Fel Vitality 1->3; ranks: Corruption rank 2->3; gear main stats 71->109; mob health 466->751 (+61%), swing 32->42, armor 817->1061]",
+     "Lh: 31.0 s a kill at 30, 34.6 at 40 (+12%): ordinary scaling: the mob's health grows +73%, your damage per second +51%; fight time 28.9 -> 33.2 s (+15%), downtime 2.8 -> 3.7 s (idle 9% -> 10%); mob health +73% against damage per second +51%; points Malevolence 4->5, Pandemic 2->3, Shadow Mastery 0->2, Soul Siphon 0->1, Suppression 4->5, Unholy Power 0->4; ranks Bane of Agony rank 3->4, Corruption rank 3->4, Immolate rank 4->5, Siphon Life rank 1->2, Torment rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Demonic Knowledge 0->3, Improved Corruption 0->4, Improved Life Tap 0->2, Suppression 0->1; ranks: Bane of Agony rank 3->4, Corruption rank 3->4, Immolate rank 4->5, Searing Pain rank 2->3, Torment rank 3->4; gear main stats 133->148; mob health 1002->1844 (+84%), swing 48->68, armor 1200->2101]",
      "Lg: Bane of Doom never pressed: situational: its hit lands a minute after the cast, after every leveling fight has ended (the lane session, 2026-11-21)",
      "Lg: Death Coil never pressed; forced: LEAD: top at 50: -0.92%; top at 60: -0.54%; filler at 50: -1.23%; filler at 60: -0.75%: a lead under 1% the audit session put on the optimality pass's list (2026-11-22)",
      "Lg: Demonic Sacrifice never pressed: forced into the priority on 2026-12-04 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 79.8% at least",
@@ -11521,75 +11435,98 @@
        "Shadow Bolt": 0.01
       }
      },
-     "29": {
-      "seconds": 30.7,
+     "26": {
+      "seconds": 28.8,
       "deaths_per_100": 0.0,
-      "idle_share": 0.045,
+      "idle_share": 0.031,
       "casts": {
        "Corruption": 1.03,
-       "Searing Pain": 1.67,
-       "Bane of Agony": 1.03,
-       "Immolate": 0.48,
-       "Wand": 9.61
+       "Bane of Agony": 1.05,
+       "Immolate": 1.04,
+       "Shadow Bolt": 0.2,
+       "Wand": 9.19
       },
       "pet_casts": {
-       "Torment": 4.4
+       "Torment": 4.14
       },
       "shares": {
-       "Wand": 0.367,
-       "Voidwalker melee": 0.142,
-       "Corruption": 0.14,
-       "Bane of Agony": 0.135,
-       "Demonic Brand": 0.11,
-       "Searing Pain": 0.064,
-       "Immolate": 0.043
+       "Wand": 0.405,
+       "Corruption": 0.174,
+       "Voidwalker melee": 0.149,
+       "Bane of Agony": 0.127,
+       "Immolate": 0.127,
+       "Shadow Bolt": 0.017
+      }
+     },
+     "27": {
+      "seconds": 30.1,
+      "deaths_per_100": 0.0,
+      "idle_share": 0.051,
+      "casts": {
+       "Corruption": 1.03,
+       "Searing Pain": 2.19,
+       "Bane of Agony": 1.03,
+       "Immolate": 0.05,
+       "Wand": 9.39
+      },
+      "pet_casts": {
+       "Torment": 4.21
+      },
+      "shares": {
+       "Wand": 0.395,
+       "Corruption": 0.161,
+       "Voidwalker melee": 0.148,
+       "Bane of Agony": 0.112,
+       "Searing Pain": 0.094,
+       "Demonic Brand": 0.084,
+       "Immolate": 0.006
       }
      },
      "30": {
-      "seconds": 31.1,
+      "seconds": 31.0,
       "deaths_per_100": 0.0,
       "idle_share": 0.045,
       "casts": {
        "Corruption": 1.03,
-       "Searing Pain": 1.75,
+       "Searing Pain": 1.7,
        "Bane of Agony": 1.03,
-       "Immolate": 0.38,
-       "Wand": 9.94
+       "Immolate": 0.4,
+       "Wand": 9.92
       },
       "pet_casts": {
-       "Torment": 4.49
+       "Torment": 4.48
       },
       "shares": {
-       "Wand": 0.363,
-       "Voidwalker melee": 0.146,
+       "Wand": 0.364,
+       "Voidwalker melee": 0.145,
        "Corruption": 0.135,
-       "Bane of Agony": 0.132,
-       "Demonic Brand": 0.114,
-       "Searing Pain": 0.063,
-       "Immolate": 0.048
+       "Bane of Agony": 0.131,
+       "Demonic Brand": 0.112,
+       "Searing Pain": 0.061,
+       "Immolate": 0.051
       }
      },
      "40": {
-      "seconds": 34.5,
+      "seconds": 34.6,
       "deaths_per_100": 0.0,
-      "idle_share": 0.044,
+      "idle_share": 0.043,
       "casts": {
-       "Corruption": 1.21,
-       "Searing Pain": 1.81,
+       "Corruption": 1.22,
+       "Searing Pain": 1.79,
        "Bane of Agony": 1.03,
-       "Immolate": 0.04,
-       "Wand": 12.83
+       "Immolate": 0.05,
+       "Wand": 12.86
       },
       "pet_casts": {
        "Torment": 5.15
       },
       "shares": {
-       "Wand": 0.343,
+       "Wand": 0.344,
        "Bane of Agony": 0.186,
-       "Corruption": 0.176,
+       "Corruption": 0.177,
        "Voidwalker melee": 0.114,
-       "Demonic Brand": 0.094,
-       "Searing Pain": 0.081,
+       "Demonic Brand": 0.093,
+       "Searing Pain": 0.08,
        "Immolate": 0.006
       }
      },
@@ -11598,11 +11535,11 @@
       "deaths_per_100": 0.0,
       "idle_share": 0.047,
       "casts": {
-       "Corruption": 1.23,
-       "Searing Pain": 1.83,
+       "Corruption": 1.24,
+       "Searing Pain": 1.81,
        "Bane of Agony": 1.02,
        "Immolate": 0.1,
-       "Wand": 12.83
+       "Wand": 12.82
       },
       "pet_casts": {
        "Torment": 5.15
@@ -11612,81 +11549,153 @@
        "Bane of Agony": 0.182,
        "Corruption": 0.174,
        "Voidwalker melee": 0.112,
-       "Demonic Brand": 0.095,
-       "Searing Pain": 0.08,
-       "Immolate": 0.012
+       "Demonic Brand": 0.094,
+       "Searing Pain": 0.079,
+       "Immolate": 0.013
       }
      },
      "42": {
       "seconds": 35.2,
       "deaths_per_100": 0.0,
-      "idle_share": 0.05,
+      "idle_share": 0.049,
       "casts": {
        "Corruption": 1.23,
-       "Searing Pain": 1.76,
+       "Searing Pain": 1.77,
        "Bane of Agony": 1.01,
-       "Immolate": 0.04,
-       "Wand": 13.15
+       "Immolate": 0.03,
+       "Wand": 13.14
       },
       "pet_casts": {
-       "Torment": 5.19
+       "Torment": 5.18
       },
       "shares": {
-       "Wand": 0.353,
+       "Wand": 0.355,
        "Bane of Agony": 0.179,
-       "Corruption": 0.172,
-       "Voidwalker melee": 0.111,
+       "Corruption": 0.171,
+       "Voidwalker melee": 0.11,
        "Demonic Brand": 0.092,
        "Searing Pain": 0.089
       }
      },
-     "50": {
-      "seconds": 36.2,
+     "44": {
+      "seconds": 34.8,
       "deaths_per_100": 0.0,
-      "idle_share": 0.04,
+      "idle_share": 0.05,
       "casts": {
-       "Corruption": 1.27,
-       "Searing Pain": 1.41,
+       "Corruption": 1.17,
+       "Searing Pain": 1.5,
        "Bane of Agony": 1.0,
-       "Immolate": 0.01,
-       "Wand": 14.31
+       "Immolate": 0.02,
+       "Wand": 13.2
       },
       "pet_casts": {
-       "Torment": 5.46
+       "Torment": 5.1
       },
       "shares": {
-       "Wand": 0.327,
-       "Bane of Agony": 0.248,
-       "Corruption": 0.192,
+       "Wand": 0.358,
+       "Corruption": 0.204,
+       "Bane of Agony": 0.182,
+       "Voidwalker melee": 0.103,
+       "Demonic Brand": 0.077,
+       "Searing Pain": 0.074
+      }
+     },
+     "50": {
+      "seconds": 36.1,
+      "deaths_per_100": 0.0,
+      "idle_share": 0.041,
+      "casts": {
+       "Corruption": 1.25,
+       "Searing Pain": 1.44,
+       "Bane of Agony": 1.0,
+       "Immolate": 0.01,
+       "Wand": 14.22
+      },
+      "pet_casts": {
+       "Torment": 5.43
+      },
+      "shares": {
+       "Wand": 0.326,
+       "Bane of Agony": 0.249,
+       "Corruption": 0.189,
        "Voidwalker melee": 0.096,
-       "Searing Pain": 0.071,
-       "Demonic Brand": 0.063
+       "Searing Pain": 0.074,
+       "Demonic Brand": 0.064
+      }
+     },
+     "53": {
+      "seconds": 36.6,
+      "deaths_per_100": 0.0,
+      "idle_share": 0.046,
+      "casts": {
+       "Corruption": 1.3,
+       "Searing Pain": 1.6,
+       "Bane of Agony": 1.0,
+       "Immolate": 0.02,
+       "Wand": 14.28
+      },
+      "pet_casts": {
+       "Torment": 5.5
+      },
+      "shares": {
+       "Wand": 0.335,
+       "Bane of Agony": 0.238,
+       "Corruption": 0.185,
+       "Voidwalker melee": 0.093,
+       "Searing Pain": 0.077,
+       "Demonic Brand": 0.07
+      }
+     },
+     "54": {
+      "seconds": 35.1,
+      "deaths_per_100": 0.0,
+      "idle_share": 0.058,
+      "casts": {
+       "Corruption": 1.19,
+       "Searing Pain": 1.16,
+       "Bane of Agony": 1.0,
+       "Siphon Life": 1.0,
+       "Immolate": 0.01,
+       "Wand": 12.46,
+       "Life Tap": 0.05
+      },
+      "pet_casts": {
+       "Torment": 5.14
+      },
+      "shares": {
+       "Wand": 0.297,
+       "Bane of Agony": 0.219,
+       "Corruption": 0.213,
+       "Siphon Life": 0.084,
+       "Voidwalker melee": 0.084,
+       "Searing Pain": 0.055,
+       "Demonic Brand": 0.047
       }
      },
      "60": {
       "seconds": 34.5,
       "deaths_per_100": 0.0,
-      "idle_share": 0.037,
+      "idle_share": 0.036,
       "casts": {
-       "Corruption": 1.18,
-       "Searing Pain": 1.38,
+       "Corruption": 1.19,
+       "Searing Pain": 1.39,
        "Bane of Agony": 1.0,
        "Siphon Life": 1.0,
        "Immolate": 0.01,
-       "Wand": 12.36,
-       "Life Tap": 0.04
+       "Wand": 12.41,
+       "Life Tap": 0.06
       },
       "pet_casts": {
-       "Torment": 5.17
+       "Torment": 5.2
       },
       "shares": {
-       "Wand": 0.262,
-       "Bane of Agony": 0.253,
-       "Corruption": 0.191,
-       "Siphon Life": 0.097,
+       "Wand": 0.26,
+       "Bane of Agony": 0.251,
+       "Corruption": 0.192,
+       "Siphon Life": 0.098,
        "Voidwalker melee": 0.074,
-       "Searing Pain": 0.067,
-       "Demonic Brand": 0.054
+       "Searing Pain": 0.068,
+       "Demonic Brand": 0.055
       }
      }
     },
@@ -11697,12 +11706,16 @@
      "10": "Demon Skin",
      "19": "Demon Skin",
      "20": "Demon Armor",
-     "29": "Demon Armor",
+     "26": "Demon Armor",
+     "27": "Demon Armor",
      "30": "Demon Armor",
      "40": "Demon Armor",
      "41": "Demon Armor",
      "42": "Demon Armor",
+     "44": "Demon Armor",
      "50": "Demon Armor",
+     "53": "Demon Armor",
+     "54": "Demon Armor",
      "60": "Demon Armor"
     }
    }

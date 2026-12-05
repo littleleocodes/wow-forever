@@ -77,8 +77,9 @@ Each spec's level-by-level guide has its own keybinds table. They keep the keys 
   a bolt while the Voidwalker takes the mob, then Immolate). R holds Conflagrate from 31 (it waits until Shadow and Flame is
   5/5, at 39) and Mouse 5 Shadowburn (29): the tuned rules of 2026-11-07 never cast Drain Life, Searing Pain or Fear. 1 and 3 stay
   free (no Affliction dots). E keeps Fear for a pull that brings a second mob, though those rules never cast it.
-- [Affliction-Demonology](affliction-demonology-by-level.md) (27/24/0): this layout without the brand. Mouse 5 stays free (no Demonic
-  Brand, so the list casts no Searing Pain), the Amplify Curse macro takes 1 at 20 and Siphon Life takes 3 at 30; Health Funnel on Shift+R heals the Voidwalker between fights (no Improved Health Funnel).
+- [Affliction-Demonology](affliction-demonology-by-level.md) (27/24/0): this layout, with the Demonology points first (2026-12-04).
+  Mouse 5 holds Searing Pain from 27 (Demonic Brand), the Amplify Curse macro takes 1 at 44 and Siphon Life takes 3 at 54; Health
+  Funnel on Shift+R heals the Voidwalker between fights (no Improved Health Funnel).
 
 ## No key: click these between fights
 

@@ -1,0 +1,60 @@
+{
+ "ref": "origin/main",
+ "commit": "e1c35f3b7",
+ "picks": {
+  "druid": {
+   "balance": "balance-open-leveling",
+   "feral-combat": "feral-combat-open-leveling",
+   "restoration": "restoration-leveling"
+  },
+  "hunter": {
+   "beast-marks": "beast-marks-open-leveling",
+   "beast-mastery": "beast-mastery-open-leveling",
+   "beast-survival": "beast-survival-open-leveling",
+   "marksmanship": "marksmanship-open-leveling",
+   "survival": "survival-open-leveling"
+  },
+  "mage": {
+   "arcane-frost": "arcane-frost-open-leveling",
+   "arcane": "arcane-open-leveling",
+   "fire": "fire-open-leveling",
+   "frost": "frost-open-leveling",
+   "frostfire": "frostfire-open-leveling"
+  },
+  "paladin": {
+   "holy": "holy-leveling",
+   "prot-ret": "prot-ret-open-leveling",
+   "protection": "protection-leveling",
+   "retribution": "leveling-retribution",
+   "shockadin": "shockadin-open-leveling"
+  },
+  "priest": {
+   "discipline": "discipline-leveling",
+   "holy": "holy-leveling",
+   "shadow": "shadow-open-leveling",
+   "smite": "smite-open-leveling"
+  },
+  "rogue": {
+   "assassination": "assassination-open-leveling",
+   "combat-subtlety": "combat-subtlety-open-leveling",
+   "combat": "combat-open-leveling",
+   "subtlety": "subtlety-open-leveling"
+  },
+  "shaman": {
+   "elemental": "elemental-open-leveling",
+   "enhancement": "enhancement-open-leveling",
+   "restoration": "restoration-leveling"
+  },
+  "warlock": {
+   "affliction-demonology": "opt-affliction-leveling-leveling-st",
+   "affliction": "affliction-open-leveling",
+   "demonology": "demonology-open-leveling",
+   "destruction": "destruction-open-leveling"
+  },
+  "warrior": {
+   "arms": "arms-open-leveling",
+   "fury": "fury-open-leveling",
+   "protection": "protection-leveling"
+  }
+ }
+}

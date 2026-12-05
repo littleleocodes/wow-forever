@@ -30,6 +30,7 @@ import paths  # noqa: E402
 import readme_sections  # noqa: E402
 import rest_rule as RR  # noqa: E402  (the rest rule in the footers, 2026-11-21)
 import client_gap as CG  # noqa: E402  (the live client against the data, 2026-11-21)
+import leveling_incumbents as LI  # noqa: E402  (the leveling stability rule, 2026-12-04)
 import gear_tables  # noqa: E402
 import simple_rotation  # noqa: E402
 import guides  # noqa: E402
@@ -627,6 +628,7 @@ BADGE = "✅ Recommended"
 DERIVED_BAR = 0.005   # a derived build leads its slot only while this much better than the best other build (2% from 2026-09-30, a rule
                       # Claude set and the notes misattributed to the user; 0.5% since 2026-10-07: the user's principle is the highest DPS
                       # in a raid, and 0.5% is above the noise between separate page races)
+LEVELING_STABLE = 0.005   # the leveling stability rule (2026-12-04, the user's): a pushed leveling pick stays unless another build is this much faster
 TIE = 0.03   # specs within 3% of the best share the recommendation: the simulations cannot separate them
 # the spell numbers' client: the newest live tooltip pull applied (live_spells.py; 2026-11-21: the footer had named the talent snapshot's
 # 70753 for both while the spell numbers stood on the 70938 pull)
@@ -1397,6 +1399,19 @@ def rank_builds(cls, mode, builds, nums, signature=True, use_table=True):
         if pre and grp(main[0]) and grp(main[0]) < grp(pre[0]) * (1 + DERIVED_BAR):
             main.remove(pre[0])
             main.insert(0, pre[0])
+    # the leveling stability rule (2026-12-04, the user: "Go with your recommendations", relayed by the Delegator): a leveling pick stays
+    # unless another build is 0.5% faster (LEVELING_STABLE), as the raid pick table's stability rule. The incumbents are the pushed pages'
+    # picks (leveling_incumbents.py, leveling-incumbents.json). It replaced DERIVED_BAR alone, which on client 71139 would have moved the
+    # Feral Combat page from the pushed feral-combat-open-leveling (22.20 s a kill) to opt-feral-cat-dps-solo-60 (22.26 s, 0.27% slower)
+    if mode == "leveling" and signature and main:
+        inc_ids = LI.ids(cls)
+        inc = [b for b in main if b["id"] in inc_ids and weighted(L.get(b["id"]) or {}) and not sig_fail(b)]
+        w0 = weighted(L.get(main[0]["id"]) or {})
+        if inc and inc[0] is not main[0] and w0 and not sig_fail(main[0]):
+            wi = weighted(L.get(inc[0]["id"]) or {})
+            if (1 / w0) < (1 / wi) * (1 + LEVELING_STABLE):
+                main.remove(inc[0])
+                main.insert(0, inc[0])
     # the user's rule (2026-09-30: "the healer and tank leveling order should really just be what the raid specs are"): a healer or tank
     # spec's leveling pick is its raid-path build even when a search build levels faster (2026-11-09 audit W22: the Protection warrior and
     # Discipline priest pages showed their open-leveling winners; those stay under "Other builds" with their times)

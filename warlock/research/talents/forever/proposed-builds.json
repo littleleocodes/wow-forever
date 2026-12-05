@@ -1764,13 +1764,12 @@
           ["Shadow Mastery", 2]
         ],
         "Demonology": [
-          ["Demonic Embrace", 2],
+          ["Demonic Embrace", 3],
           ["Unholy Power", 5],
           ["Improved Voidwalker", 3],
           ["Fel Vitality", 3],
           ["Demonic Energies", 2],
           ["Demonic Sacrifice", 1],
-          ["Master Summoner", 1],
           ["Demonic Brand", 3],
           ["Soul Link", 1],
           ["Demonic Knowledge", 3]
@@ -1786,7 +1785,7 @@
         {"levels": "21-22", "tree": "Demonology", "talent": "Demonic Embrace", "points": 2},
         {"levels": "23-24", "tree": "Demonology", "talent": "Fel Vitality", "points": 2},
         {"levels": "25", "tree": "Demonology", "talent": "Demonic Sacrifice", "points": 1},
-        {"levels": "26", "tree": "Demonology", "talent": "Master Summoner", "points": 1},
+        {"levels": "26", "tree": "Demonology", "talent": "Demonic Embrace", "points": 1},
         {"levels": "27-29", "tree": "Demonology", "talent": "Demonic Brand", "points": 3},
         {"levels": "30", "tree": "Demonology", "talent": "Soul Link", "points": 1},
         {"levels": "31-33", "tree": "Demonology", "talent": "Demonic Knowledge", "points": 3},
@@ -1819,7 +1818,7 @@
         {"talent": "Improved Bane of Agony", "why": "+0.6 s per kill at level 60 without it (removal, 3,000 fights)."}
       ],
       "flex": [],
-      "notes": ["+3.0% faster than the hand draft leveling-affliction, over the replacement bar: this build is the spec's leveling pick, the hand draft stays as the alternative.", "Race at levels 20-60 (seed 3, 3,000 fights per level; level-weighted seconds per kill, lower is faster): this build 33.86; opt-affliction-leveling-leveling-st 34.52, opt-affliction-leveling-solo-60 34.68, demonology-leveling 34.70, leveling-affliction 34.88, opt-affliction-leveling-leveling-aoe 35.41. The search simulated 36,200 builds.", "Fight-lab numbers are a model of the beta (the assumptions in fightlab/tables.py), not in-game measurements."],
+      "notes": ["2026-12-04: leveling filler pass (fightlab/fl_filler_pass.py, 1500 fights a level): points that measured nothing, or held a tier open, moved: Master Summoner to Demonic Embrace at 26 (gate that did nothing, no loss: -0.0% seed 3, -0.0% seed 4, level-weighted time per kill).", "+3.0% faster than the hand draft leveling-affliction, over the replacement bar: this build is the spec's leveling pick, the hand draft stays as the alternative.", "Race at levels 20-60 (seed 3, 3,000 fights per level; level-weighted seconds per kill, lower is faster): this build 33.86; opt-affliction-leveling-leveling-st 34.52, opt-affliction-leveling-solo-60 34.68, demonology-leveling 34.70, leveling-affliction 34.88, opt-affliction-leveling-leveling-aoe 35.41. The search simulated 36,200 builds.", "Fight-lab numbers are a model of the beta (the assumptions in fightlab/tables.py), not in-game measurements."],
       "open_questions": ["An open-search Affliction-Demonology leveling build: check it while leveling at launch."],
       "sources": ["https://talentsforever.com/warlock", "https://talentsforever.com/warlock/60/2551002013500102-00250332011003013--12"],
       "replaces": "leveling-affliction"

@@ -1,0 +1,398 @@
+{
+ "class": "druid",
+ "spec": "Feral Combat",
+ "build": "feral-combat-open-leveling",
+ "rotation": "feral-cat-dps",
+ "date": "2026-12-04",
+ "fights": 1500,
+ "start_order": [
+  {
+   "levels": "10-14",
+   "tree": "Feral Combat",
+   "talent": "Ferocity",
+   "points": 5
+  },
+  {
+   "levels": "15-16",
+   "tree": "Feral Combat",
+   "talent": "Feral Swiftness",
+   "points": 2
+  },
+  {
+   "levels": "17-19",
+   "tree": "Feral Combat",
+   "talent": "Thick Hide",
+   "points": 3
+  },
+  {
+   "levels": "20-21",
+   "tree": "Feral Combat",
+   "talent": "Sharpened Claws",
+   "points": 2
+  },
+  {
+   "levels": "22-23",
+   "tree": "Feral Combat",
+   "talent": "Savage Fury",
+   "points": 2
+  },
+  {
+   "levels": "24",
+   "tree": "Feral Combat",
+   "talent": "Furor",
+   "points": 1
+  },
+  {
+   "levels": "25-27",
+   "tree": "Feral Combat",
+   "talent": "Predatory Strikes",
+   "points": 3
+  },
+  {
+   "levels": "28-29",
+   "tree": "Feral Combat",
+   "talent": "Blood Frenzy",
+   "points": 2
+  },
+  {
+   "levels": "30",
+   "tree": "Feral Combat",
+   "talent": "Leader of the Pack",
+   "points": 1
+  },
+  {
+   "levels": "31-35",
+   "tree": "Balance",
+   "talent": "Genesis",
+   "points": 5
+  },
+  {
+   "levels": "36-37",
+   "tree": "Balance",
+   "talent": "Nature's Reach",
+   "points": 2
+  },
+  {
+   "levels": "38-39",
+   "tree": "Balance",
+   "talent": "Nature's Majesty",
+   "points": 2
+  },
+  {
+   "levels": "40-41",
+   "tree": "Feral Combat",
+   "talent": "Natural Instinct",
+   "points": 2
+  },
+  {
+   "levels": "42-46",
+   "tree": "Restoration",
+   "talent": "Heart of the Wild",
+   "points": 5
+  },
+  {
+   "levels": "47-51",
+   "tree": "Restoration",
+   "talent": "Naturalist",
+   "points": 5
+  },
+  {
+   "levels": "52",
+   "tree": "Restoration",
+   "talent": "Natural Shapeshifter",
+   "points": 1
+  },
+  {
+   "levels": "53",
+   "tree": "Feral Combat",
+   "talent": "Brutal Impact",
+   "points": 1
+  },
+  {
+   "levels": "54",
+   "tree": "Feral Combat",
+   "talent": "Feral Charge",
+   "points": 1
+  },
+  {
+   "levels": "55-58",
+   "tree": "Feral Combat",
+   "talent": "Rend and Tear",
+   "points": 4
+  },
+  {
+   "levels": "59",
+   "tree": "Balance",
+   "talent": "Starlight Wrath",
+   "points": 1
+  },
+  {
+   "levels": "60",
+   "tree": "Balance",
+   "talent": "Nature's Splendor",
+   "points": 1
+  }
+ ],
+ "steps": [
+  {
+   "weighted": 22.575,
+   "values_at_60": {
+    "Natural Shapeshifter": -0.156,
+    "Naturalist": -0.357,
+    "Nature's Splendor": -0.688,
+    "Rend and Tear": -0.143
+   },
+   "zero": [],
+   "dead_held": [
+    "Brutal Impact",
+    "Improved Wrath"
+   ]
+  }
+ ],
+ "moves": [],
+ "kept_signature": [],
+ "model": "3120a368367a6acadc9b6805cde6f9fb1f51dae9",
+ "chain": "new: no model recorded and the order changed",
+ "gates_checked": {
+  "Brutal Impact": {
+   "level": 53,
+   "kind": "tier point for Rend and Tear (tier 6)",
+   "does_nothing": "improves only Bash, Pounce, which the build never casts from level 53 on (its removal changes nothing at 60)",
+   "homes": [
+    {
+     "to": "Furor",
+     "seed3": 0.0,
+     "same_times": true
+    },
+    {
+     "to": "Feral Instinct",
+     "seed3": 0.0,
+     "same_times": true
+    },
+    {
+     "to": "Shredding Attacks",
+     "seed3": 0.0,
+     "same_times": true
+    },
+    {
+     "to": "Lacerate",
+     "seed3": 0.0,
+     "same_times": true
+    },
+    {
+     "to": "Predatory Discipline",
+     "seed3": 0.0,
+     "same_times": true
+    }
+   ],
+   "verdict": "no better home"
+  },
+  "Feral Charge": {
+   "kind": "tier point for Rend and Tear (tier 6)",
+   "does_nothing": null,
+   "homes": [],
+   "verdict": "kept: utility (move), a value the fight lab cannot see"
+  },
+  "Furor": {
+   "level": 24,
+   "kind": "tier point for Rend and Tear (tier 6)",
+   "does_nothing": "worth nothing: its last rank's removal leaves the time per kill the same to 0.01 s at 30, 40, 50, 60",
+   "homes": [
+    {
+     "to": "Feral Instinct",
+     "seed3": 0.0,
+     "same_times": true
+    },
+    {
+     "to": "Brutal Impact",
+     "seed3": 0.0,
+     "same_times": true
+    },
+    {
+     "to": "Shredding Attacks",
+     "seed3": 0.0,
+     "same_times": true
+    }
+   ],
+   "verdict": "no better home"
+  },
+  "Starlight Wrath": {
+   "level": 59,
+   "kind": "tier point for Nature's Splendor (tier 3)",
+   "does_nothing": "improves only Starfire, Wrath, which the build never casts from level 59 on (its removal changes nothing at 60)",
+   "homes": [
+    {
+     "to": "Moonglow",
+     "seed3": 0.0,
+     "same_times": true
+    },
+    {
+     "to": "Moon and Stars",
+     "seed3": 0.0,
+     "same_times": true
+    }
+   ],
+   "verdict": "no better home"
+  },
+  "Feral Swiftness": {
+   "kind": "tier point for Rend and Tear (tier 6)",
+   "does_nothing": null,
+   "homes": [],
+   "verdict": "kept: utility (move), a value the fight lab cannot see"
+  },
+  "Natural Shapeshifter": {
+   "kind": "not a gate",
+   "does_nothing": null,
+   "homes": [],
+   "verdict": "kept: utility (escape), a value the fight lab cannot see"
+  }
+ },
+ "no_better_home": {
+  "Brutal Impact": {
+   "kind": "tier point for Rend and Tear (tier 6)",
+   "exact": true,
+   "why": "improves only Bash, Pounce, which the build never casts from level 53 on (its removal changes nothing at 60)",
+   "homes": 5
+  },
+  "Furor": {
+   "kind": "tier point for Rend and Tear (tier 6)",
+   "exact": true,
+   "why": "worth nothing: its last rank's removal leaves the time per kill the same to 0.01 s at 30, 40, 50, 60",
+   "homes": 3
+  },
+  "Starlight Wrath": {
+   "kind": "tier point for Nature's Splendor (tier 3)",
+   "exact": true,
+   "why": "improves only Starfire, Wrath, which the build never casts from level 59 on (its removal changes nothing at 60)",
+   "homes": 2
+  }
+ },
+ "final_order": [
+  {
+   "levels": "10-14",
+   "tree": "Feral Combat",
+   "talent": "Ferocity",
+   "points": 5
+  },
+  {
+   "levels": "15-16",
+   "tree": "Feral Combat",
+   "talent": "Feral Swiftness",
+   "points": 2
+  },
+  {
+   "levels": "17-19",
+   "tree": "Feral Combat",
+   "talent": "Thick Hide",
+   "points": 3
+  },
+  {
+   "levels": "20-21",
+   "tree": "Feral Combat",
+   "talent": "Sharpened Claws",
+   "points": 2
+  },
+  {
+   "levels": "22-23",
+   "tree": "Feral Combat",
+   "talent": "Savage Fury",
+   "points": 2
+  },
+  {
+   "levels": "24",
+   "tree": "Feral Combat",
+   "talent": "Furor",
+   "points": 1
+  },
+  {
+   "levels": "25-27",
+   "tree": "Feral Combat",
+   "talent": "Predatory Strikes",
+   "points": 3
+  },
+  {
+   "levels": "28-29",
+   "tree": "Feral Combat",
+   "talent": "Blood Frenzy",
+   "points": 2
+  },
+  {
+   "levels": "30",
+   "tree": "Feral Combat",
+   "talent": "Leader of the Pack",
+   "points": 1
+  },
+  {
+   "levels": "31-35",
+   "tree": "Balance",
+   "talent": "Genesis",
+   "points": 5
+  },
+  {
+   "levels": "36-37",
+   "tree": "Balance",
+   "talent": "Nature's Reach",
+   "points": 2
+  },
+  {
+   "levels": "38-39",
+   "tree": "Balance",
+   "talent": "Nature's Majesty",
+   "points": 2
+  },
+  {
+   "levels": "40-41",
+   "tree": "Feral Combat",
+   "talent": "Natural Instinct",
+   "points": 2
+  },
+  {
+   "levels": "42-46",
+   "tree": "Restoration",
+   "talent": "Heart of the Wild",
+   "points": 5
+  },
+  {
+   "levels": "47-51",
+   "tree": "Restoration",
+   "talent": "Naturalist",
+   "points": 5
+  },
+  {
+   "levels": "52",
+   "tree": "Restoration",
+   "talent": "Natural Shapeshifter",
+   "points": 1
+  },
+  {
+   "levels": "53",
+   "tree": "Feral Combat",
+   "talent": "Brutal Impact",
+   "points": 1
+  },
+  {
+   "levels": "54",
+   "tree": "Feral Combat",
+   "talent": "Feral Charge",
+   "points": 1
+  },
+  {
+   "levels": "55-58",
+   "tree": "Feral Combat",
+   "talent": "Rend and Tear",
+   "points": 4
+  },
+  {
+   "levels": "59",
+   "tree": "Balance",
+   "talent": "Starlight Wrath",
+   "points": 1
+  },
+  {
+   "levels": "60",
+   "tree": "Balance",
+   "talent": "Nature's Splendor",
+   "points": 1
+  }
+ ]
+}

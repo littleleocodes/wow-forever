@@ -5,10 +5,10 @@
  "seed": 3,
  "guides": {
   "Feral Combat": {
-   "build": "opt-feral-cat-dps-solo-60",
+   "build": "feral-combat-open-leveling",
    "rotation": "feral-cat-dps",
    "provisional_order": false,
-   "fingerprint": "53bd8d10af21",
+   "fingerprint": "78a6ce9b0fe8",
    "levels": {
     "1": {
      "seconds": 14.3,
@@ -102,22 +102,22 @@
      "standing": "Bear Form"
     },
     "19": {
-     "seconds": 32.4,
+     "seconds": 32.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Melee": 4.67,
+      "Melee": 4.77,
       "Enrage": 0.5,
       "Demoralizing Roar": 1.0,
-      "Maul": 4.7,
+      "Maul": 4.71,
       "Bash": 0.15
      },
-     "idle_share": 0.05,
+     "idle_share": 0.049,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Maul": 0.543,
-      "Melee": 0.344,
-      "Thorns": 0.113
+      "Maul": 0.538,
+      "Melee": 0.348,
+      "Thorns": 0.114
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -128,16 +128,16 @@
      "deaths_per_100": 0.0,
      "casts": {
       "Claw": 4.55,
-      "Melee": 9.73,
+      "Melee": 9.74,
       "Rip": 0.99
      },
-     "idle_share": 0.055,
+     "idle_share": 0.054,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Claw": 0.481,
+      "Claw": 0.48,
       "Melee": 0.344,
-      "Rip": 0.13,
+      "Rip": 0.131,
       "Thorns": 0.045
      },
      "pet_sources": [],
@@ -149,17 +149,17 @@
      "deaths_per_100": 0.0,
      "casts": {
       "Rake": 1.2,
-      "Melee": 9.76,
+      "Melee": 9.78,
       "Claw": 3.82,
       "Ferocious Bite": 0.62
      },
-     "idle_share": 0.056,
+     "idle_share": 0.055,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
       "Claw": 0.341,
-      "Melee": 0.296,
-      "Rake": 0.194,
+      "Melee": 0.297,
+      "Rake": 0.195,
       "Ferocious Bite": 0.121,
       "Thorns": 0.047
      },
@@ -172,9 +172,9 @@
      "deaths_per_100": 0.0,
      "casts": {
       "Rake": 1.31,
-      "Melee": 11.35,
-      "Claw": 3.95,
-      "Ferocious Bite": 0.87,
+      "Melee": 11.34,
+      "Claw": 3.94,
+      "Ferocious Bite": 0.88,
       "Rip": 0.02
      },
      "idle_share": 0.061,
@@ -196,8 +196,8 @@
      "deaths_per_100": 0.0,
      "casts": {
       "Rake": 1.36,
-      "Melee": 11.76,
-      "Claw": 4.03,
+      "Melee": 11.83,
+      "Claw": 4.04,
       "Ferocious Bite": 0.89,
       "Rip": 0.03
      },
@@ -205,104 +205,104 @@
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Claw": 0.337,
-      "Melee": 0.319,
-      "Rake": 0.16,
-      "Ferocious Bite": 0.141,
-      "Thorns": 0.039
+      "Claw": 0.333,
+      "Melee": 0.321,
+      "Rake": 0.162,
+      "Ferocious Bite": 0.139,
+      "Thorns": 0.039,
+      "Rip": 0.006
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Cat Form"
     },
     "32": {
-     "seconds": 19.1,
+     "seconds": 19.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Ravage": 1.0,
-      "Melee": 9.75,
-      "Rake": 1.22,
-      "Claw": 2.42,
-      "Ferocious Bite": 0.81,
-      "Rip": 0.01
+      "Melee": 9.94,
+      "Rake": 1.23,
+      "Claw": 2.45,
+      "Ferocious Bite": 0.83
      },
      "idle_share": 0.052,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.252,
-      "Ravage": 0.25,
-      "Claw": 0.196,
+      "Melee": 0.257,
+      "Ravage": 0.242,
+      "Claw": 0.191,
       "Ferocious Bite": 0.152,
-      "Rake": 0.119,
-      "Thorns": 0.029
+      "Rake": 0.125,
+      "Thorns": 0.03
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Cat Form"
     },
     "39": {
-     "seconds": 23.0,
+     "seconds": 22.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Ravage": 1.0,
-      "Melee": 13.07,
-      "Rake": 1.29,
-      "Claw": 3.08,
-      "Ferocious Bite": 0.97,
-      "Rip": 0.03
+      "Melee": 12.78,
+      "Rake": 1.27,
+      "Claw": 2.97,
+      "Ferocious Bite": 0.95,
+      "Rip": 0.06
      },
-     "idle_share": 0.069,
+     "idle_share": 0.066,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.283,
-      "Claw": 0.219,
-      "Ravage": 0.182,
-      "Rake": 0.143,
-      "Ferocious Bite": 0.13,
-      "Thorns": 0.037,
-      "Rip": 0.005
+      "Melee": 0.289,
+      "Claw": 0.213,
+      "Ravage": 0.183,
+      "Rake": 0.139,
+      "Ferocious Bite": 0.129,
+      "Thorns": 0.036,
+      "Rip": 0.011
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Cat Form"
     },
     "40": {
-     "seconds": 22.5,
+     "seconds": 22.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Ravage": 1.0,
-      "Melee": 12.62,
-      "Rake": 1.31,
-      "Claw": 2.88,
-      "Ferocious Bite": 1.0,
-      "Rip": 0.06
+      "Melee": 12.51,
+      "Rake": 1.29,
+      "Claw": 2.84,
+      "Ferocious Bite": 0.99,
+      "Rip": 0.07
      },
-     "idle_share": 0.067,
+     "idle_share": 0.065,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.266,
-      "Claw": 0.195,
-      "Ferocious Bite": 0.187,
-      "Ravage": 0.174,
+      "Melee": 0.269,
+      "Claw": 0.194,
+      "Ferocious Bite": 0.182,
+      "Ravage": 0.175,
       "Rake": 0.133,
-      "Thorns": 0.034,
-      "Rip": 0.012
+      "Thorns": 0.033,
+      "Rip": 0.014
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Cat Form"
     },
     "50": {
-     "seconds": 21.9,
+     "seconds": 21.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Ravage": 1.0,
-      "Melee": 11.73,
+      "Melee": 11.7,
       "Rake": 1.26,
-      "Claw": 2.71,
+      "Claw": 2.7,
       "Ferocious Bite": 1.01,
       "Rip": 0.04
      },
@@ -311,7 +311,7 @@
      "eat_per_kill": 0,
      "shares": {
       "Melee": 0.244,
-      "Ferocious Bite": 0.202,
+      "Ferocious Bite": 0.201,
       "Ravage": 0.196,
       "Claw": 0.194,
       "Rake": 0.127,
@@ -323,27 +323,27 @@
      "standing": "Cat Form"
     },
     "60": {
-     "seconds": 23.7,
+     "seconds": 23.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Ravage": 1.0,
-      "Melee": 13.63,
+      "Melee": 13.77,
       "Rake": 1.4,
-      "Claw": 3.01,
-      "Ferocious Bite": 1.0,
-      "Rip": 0.11
+      "Claw": 3.05,
+      "Ferocious Bite": 0.99,
+      "Rip": 0.12
      },
-     "idle_share": 0.07,
-     "drink_per_kill": 0.14,
+     "idle_share": 0.062,
+     "drink_per_kill": 0.09,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.229,
-      "Claw": 0.211,
-      "Ferocious Bite": 0.207,
+      "Melee": 0.231,
+      "Claw": 0.209,
+      "Ferocious Bite": 0.204,
       "Ravage": 0.169,
-      "Rake": 0.122,
-      "Rip": 0.032,
-      "Thorns": 0.029
+      "Rake": 0.123,
+      "Rip": 0.035,
+      "Thorns": 0.03
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -489,6 +489,27 @@
      "pet_deaths_per_100": 0.0,
      "standing": "caster"
     },
+    "29": {
+     "seconds": 30.0,
+     "deaths_per_100": 0.0,
+     "casts": {
+      "Moonfire": 1.03,
+      "Starfire": 4.21,
+      "Wrath": 0.33
+     },
+     "idle_share": 0.233,
+     "drink_per_kill": 6.39,
+     "eat_per_kill": 2.92,
+     "shares": {
+      "Starfire": 0.754,
+      "Moonfire": 0.186,
+      "Thorns": 0.044,
+      "Wrath": 0.015
+     },
+     "pet_sources": [],
+     "pet_deaths_per_100": 0.0,
+     "standing": "caster"
+    },
     "30": {
      "seconds": 30.8,
      "deaths_per_100": 0.0,
@@ -510,44 +531,23 @@
      "pet_deaths_per_100": 0.0,
      "standing": "caster"
     },
-    "31": {
-     "seconds": 31.7,
+    "32": {
+     "seconds": 31.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Moonfire": 1.04,
-      "Starfire": 4.67,
-      "Wrath": 0.43
-     },
-     "idle_share": 0.229,
-     "drink_per_kill": 6.86,
-     "eat_per_kill": 3.22,
-     "shares": {
-      "Starfire": 0.761,
-      "Moonfire": 0.173,
-      "Thorns": 0.044,
-      "Wrath": 0.022
-     },
-     "pet_sources": [],
-     "pet_deaths_per_100": 0.0,
-     "standing": "caster"
-    },
-    "33": {
-     "seconds": 32.9,
-     "deaths_per_100": 0.0,
-     "casts": {
-      "Moonfire": 1.05,
-      "Wrath": 2.6,
-      "Starfire": 4.57,
+      "Wrath": 2.43,
+      "Starfire": 4.25,
       "Entangling Roots": 0.01
      },
-     "idle_share": 0.226,
-     "drink_per_kill": 5.93,
-     "eat_per_kill": 5.11,
+     "idle_share": 0.224,
+     "drink_per_kill": 5.77,
+     "eat_per_kill": 4.44,
      "shares": {
-      "Starfire": 0.667,
-      "Moonfire": 0.162,
-      "Wrath": 0.129,
-      "Thorns": 0.042
+      "Starfire": 0.663,
+      "Moonfire": 0.167,
+      "Wrath": 0.126,
+      "Thorns": 0.043
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,

@@ -162,6 +162,27 @@ def inputs_fingerprint(cls, spec):
     return h.hexdigest()[:16]
 
 
+# a talent that adds targets to a control spell (2026-12-04, the Delegator's ruling on Balance's Overgrowth): its last rank's tooltip
+# names the spell and the count ("the maximum number of targets you may have affected by Entangling Roots by 2"), and the spell's own
+# tooltip holds the target in place or out of the fight. Read from the tooltips, never a hand list.
+EXTRA_TARGETS = re.compile(r"(?:maximum )?number of targets (?:you may have )?affected by (?P<spell>[A-Z][\w':]*(?: [A-Z][\w':]*)*) by "
+                           r"(?P<n>\d+)|(?P<spell2>[A-Z][\w':]*(?: [A-Z][\w':]*)*) (?:also )?(?:affects|hits|strikes) (?:up to )?(?P<n2>\d+) "
+                           r"(?:additional|more|extra) (?:targets|enemies)")
+CONTROL_SPELL = re.compile(r"\b(?:roots?|rooted|immobiliz\w*|stuns?|stunned|fears?|feared|incapacitat\w*|sleeps?|polymorph\w*|"
+                           r"disorient\w*|horrif\w*|charms?)\b", re.I)
+
+
+def extra_target_control(talent_tip, book, cast):
+    """(spell, count) when the talent's tooltip adds targets to a control spell the build casts, else None."""
+    m = EXTRA_TARGETS.search(talent_tip or "")
+    if not m:
+        return None
+    spell, n = (m.group("spell"), m.group("n")) if m.group("spell") else (m.group("spell2"), m.group("n2"))
+    if spell not in cast or not CONTROL_SPELL.search((book.get(spell) or (0, ""))[1]):
+        return None
+    return spell, int(n)
+
+
 def book_levels(cls):
     """{spell: (trainer level of its first rank, the top rank's tooltip)} of the class's spellbook, the pet tab left out."""
     out = {}
@@ -573,6 +594,13 @@ def check_class(cls, pool, fights, removal):
                     else:
                         v0 = homes.get(t, ("", ""))[0]
                         why = tag or ("recorded filler" if t in rec or v0 == "no better home" else None) or (v0 if v0.startswith("kept: utility") else None)
+                        if not why:   # extra targets for a control spell the build casts (2026-12-04): control utility, the pack value
+                            tip = next((tr["talents"][t]["ranks"][-1] for tr in trees.values() if t in tr.get("talents", {})), "")
+                            cast = {sp for r in f["levels"].values() for sp, n in (r.get("casts") or {}).items() if n}
+                            xt = extra_target_control(tip, book, cast)
+                            if xt:
+                                why = (f"utility: control ({xt[0]} holds up to {xt[1]} more target{'s' if xt[1] > 1 else ''}, by its "
+                                       f"tooltip: a pack or a bad pull, which the lab's single pulls never show)")
                         (f["notes"] if why else f["fail"]).append(at + (f" ({why})" if why else ""))
     return out
 
