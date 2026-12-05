@@ -3,13 +3,14 @@
  "made": "2026-12-04",
  "client_build": "1.60.1.71139",
  "sample": false,
- "note": "Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, craft or world-drop source. Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 1125 items), else the wowsims/forever simulator's item database (877), else Classic's item table and its equip spells read as stats (210 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses are left out, as are random-suffix items, grey items, white items no vendor or boss gives, relics with no stat, off-hand weapons for a class that does not dual wield, PvP and raid rewards (a quest or craft is a raid reward when it needs what only a raid gives: Head of Onyxia, Fiery Core, Primal Bat Leather, the chains after them), the battleground quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and raid factions' wares; a standing on the item itself is kept as the vendor source's rep. A binding is the client's, else Classic's (bind_basis classic) for an item Forever did not re-make; an item Forever re-made (its quality or required level moved, marked remade) with no client row has none. WoW: Forever's own items (ids 100000 and up, marked forever) come from the simulator's item database, which names their source (a boss and zone, a quest, a vendor, a reputation, a craft) but no drop chance, quest level or position: their drops have no chance, their quests a level_estimate (from the item's required level, the zone's range, or the item level), their npcs no position unless the npc is one of Classic's with a CMaNGOS spawn, and a dungeon of Forever's own its levels from its items (levels_estimated). A drop the database names no npc for gives its dungeon or zone; a reputation reward with no vendor named is a vendor source with its rep and no npc; a craft has no skill (the client holds none). An item whose required level neither the client nor the database holds is marked level_unknown and keeps only its quest and dungeon sources. PvP, battleground, raid and raid-faction rewards and items the database names no source for are left out; 194 Forever items the client lists are not in the simulator's database at all. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
+ "note": "Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, craft or world-drop source; 'learned_at' gives the armor the class learns later (Mail or Plate Mail at 40: such an item is worn from then, whatever its own level). Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 1114 items), else the wowsims/forever simulator's item database (877), else Classic's item table and its equip spells read as stats (210 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses are left out, as are random-suffix items, grey items, white items no vendor or boss gives, relics with no stat, off-hand weapons for a class that does not dual wield, PvP and raid rewards (a quest or craft is a raid reward when it needs what only a raid gives: Head of Onyxia, Fiery Core, Primal Bat Leather, the chains after them), the battleground quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and raid factions' wares; a standing on the item itself is kept as the vendor source's rep. A binding is the client's, else Classic's (bind_basis classic) for an item Forever did not re-make; an item Forever re-made (its quality or required level moved, marked remade) with no client row has none. WoW: Forever's own items (ids 100000 and up, marked forever) come from the simulator's item database, which names their source (a boss and zone, a quest, a vendor, a reputation, a craft) but no drop chance, quest level or position: their drops have no chance, their quests a level_estimate (from the item's required level, the zone's range, or the item level), their npcs no position unless the npc is one of Classic's with a CMaNGOS spawn, and a dungeon of Forever's own its levels from its items (levels_estimated). A drop the database names no npc for gives its dungeon or zone; a reputation reward with no vendor named is a vendor source with its rep and no npc; a craft has no skill (the client holds none). An item whose required level neither the client nor the database holds is marked level_unknown and keeps only its quest and dungeon sources. PvP, battleground, raid and raid-faction rewards and items the database names no source for are left out; 194 Forever items the client lists are not in the simulator's database at all. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
  "credits": "GearCheck Leveling data (forever-gear-leveling.json), made by the wow-forever knowledge base.\nQuests, quest givers and positions, vendors, dungeon loot and drop chances, crafts and recipes, and the stats of items the WoW: Forever client tables lack come from the CMaNGOS classic-db world database (https://github.com/cmangos/classic-db, commit c33f90b8e), Copyright (C) the CMaNGOS project, licensed under the GNU General Public License version 3. This data file is a work derived from it and is distributed under the same licence: GNU GPL v3 (https://www.gnu.org/licenses/gpl-3.0.html). You may copy, change and share it under that licence's terms; it comes with no warranty.\nItem stats: the WoW: Forever client's item tables (via wago.tools) read by the wowsims/forever simulator's rules, and the simulator's item database (https://github.com/wowsims/forever, MIT licence), which also names the sources of WoW: Forever's own items; their crafts' reagents and their zones' dungeons come from the client's spell and map tables. Map positions use World of Warcraft Classic's map bounds.\nQuest levels, chains and drop chances are Classic's; WoW: Forever may differ. A reward marked checked is named as that item's source by the simulator's Forever item database.",
  "classes": [
   "mage"
  ],
  "forever_items": true,
  "forever_items_missing": 194,
+ "learned_at": [],
  "forever_quests": true,
  "items": {
   "193": {
@@ -36715,49 +36716,6 @@
     }
    ]
   },
-  "15138": {
-   "name": "Onyxia Scale Cloak",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 55,
-   "bind": "equip",
-   "stats": {
-    "armor": 43,
-    "stamina": 7
-   },
-   "uncounted": [
-    "equip"
-   ],
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Leatherworking",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 15769,
-     "pattern_from": "Pattern: Onyxia Scale Cloak: a quest or other source",
-     "reagents": [
-      [
-       15410,
-       "Scale of Onyxia",
-       1
-      ],
-      [
-       14044,
-       "Cindercloth Cloak",
-       1
-      ],
-      [
-       14341,
-       "Rune Thread",
-       1
-      ]
-     ]
-    }
-   ]
-  },
   "15204": {
    "name": "Moonstone Wand",
    "quality": 2,
@@ -43012,171 +42970,6 @@
     }
    ]
   },
-  "19682": {
-   "name": "Bloodvine Vest",
-   "quality": 3,
-   "equip": "INVTYPE_CHEST",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 92,
-    "hit_rating": 20,
-    "intellect": 13,
-    "spell_power": 27
-   },
-   "uncounted": [
-    "set"
-   ],
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Tailoring",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19764,
-     "pattern_from": "Pattern: Bloodvine Vest: a vendor",
-     "reagents": [
-      [
-       14342,
-       "Mooncloth",
-       3
-      ],
-      [
-       19726,
-       "Bloodvine",
-       5
-      ],
-      [
-       12804,
-       "Powerful Mojo",
-       4
-      ],
-      [
-       14048,
-       "Bolt of Runecloth",
-       4
-      ],
-      [
-       14227,
-       "Ironweb Spider Silk",
-       2
-      ]
-     ]
-    }
-   ]
-  },
-  "19683": {
-   "name": "Bloodvine Leggings",
-   "quality": 3,
-   "equip": "INVTYPE_LEGS",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 80,
-    "hit_rating": 10,
-    "intellect": 6,
-    "spell_power": 37
-   },
-   "uncounted": [
-    "set"
-   ],
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Tailoring",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19765,
-     "pattern_from": "Pattern: Bloodvine Leggings: a vendor",
-     "reagents": [
-      [
-       14342,
-       "Mooncloth",
-       4
-      ],
-      [
-       19726,
-       "Bloodvine",
-       4
-      ],
-      [
-       12804,
-       "Powerful Mojo",
-       4
-      ],
-      [
-       14048,
-       "Bolt of Runecloth",
-       4
-      ],
-      [
-       14227,
-       "Ironweb Spider Silk",
-       2
-      ]
-     ]
-    }
-   ]
-  },
-  "19684": {
-   "name": "Bloodvine Boots",
-   "quality": 3,
-   "equip": "INVTYPE_FEET",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 63,
-    "hit_rating": 10,
-    "intellect": 16,
-    "spell_power": 19
-   },
-   "uncounted": [
-    "set"
-   ],
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Tailoring",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19766,
-     "pattern_from": "Pattern: Bloodvine Boots: a vendor",
-     "reagents": [
-      [
-       14342,
-       "Mooncloth",
-       3
-      ],
-      [
-       19726,
-       "Bloodvine",
-       3
-      ],
-      [
-       12810,
-       "Enchanted Leather",
-       4
-      ],
-      [
-       14048,
-       "Bolt of Runecloth",
-       4
-      ],
-      [
-       14227,
-       "Ironweb Spider Silk",
-       4
-      ]
-     ]
-    }
-   ]
-  },
   "19812": {
    "name": "Rune of the Dawn",
    "quality": 3,
@@ -43260,58 +43053,6 @@
      "kind": "quest",
      "quest": 8193,
      "choice": true
-    }
-   ]
-  },
-  "19999": {
-   "name": "Bloodvine Goggles",
-   "quality": 3,
-   "equip": "INVTYPE_HEAD",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 75,
-    "crit_rating": 14,
-    "hit_rating": 20,
-    "mp5": 9
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Engineering",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 20000,
-     "pattern_from": "Schematic: Bloodvine Goggles: a vendor",
-     "reagents": [
-      [
-       19726,
-       "Bloodvine",
-       4
-      ],
-      [
-       19774,
-       "Souldarite",
-       5
-      ],
-      [
-       16006,
-       "Delicate Arcanite Converter",
-       2
-      ],
-      [
-       12804,
-       "Powerful Mojo",
-       8
-      ],
-      [
-       12810,
-       "Enchanted Leather",
-       4
-      ]
-     ]
     }
    ]
   },
@@ -44990,144 +44731,6 @@
     }
    ]
   },
-  "22652": {
-   "name": "Glacial Vest",
-   "quality": 4,
-   "equip": "INVTYPE_CHEST",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 121,
-    "spell_power": 21,
-    "stamina": 26
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Tailoring",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 22686,
-     "pattern_from": "Pattern: Glacial Vest: a quest or other source",
-     "reagents": [
-      [
-       22682,
-       "Frozen Rune",
-       7
-      ],
-      [
-       14048,
-       "Bolt of Runecloth",
-       8
-      ],
-      [
-       7080,
-       "Essence of Water",
-       6
-      ],
-      [
-       14227,
-       "Ironweb Spider Silk",
-       8
-      ]
-     ]
-    }
-   ]
-  },
-  "22654": {
-   "name": "Glacial Gloves",
-   "quality": 4,
-   "equip": "INVTYPE_HAND",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 76,
-    "spell_power": 15,
-    "stamina": 22
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Tailoring",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 22684,
-     "pattern_from": "Pattern: Glacial Gloves: a quest or other source",
-     "reagents": [
-      [
-       22682,
-       "Frozen Rune",
-       5
-      ],
-      [
-       14048,
-       "Bolt of Runecloth",
-       4
-      ],
-      [
-       7080,
-       "Essence of Water",
-       4
-      ],
-      [
-       14227,
-       "Ironweb Spider Silk",
-       4
-      ]
-     ]
-    }
-   ]
-  },
-  "22655": {
-   "name": "Glacial Wrists",
-   "quality": 4,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 53,
-    "spell_power": 12,
-    "stamina": 20
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Tailoring",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 22687,
-     "pattern_from": "Pattern: Glacial Wrists: a quest or other source",
-     "reagents": [
-      [
-       22682,
-       "Frozen Rune",
-       4
-      ],
-      [
-       14048,
-       "Bolt of Runecloth",
-       2
-      ],
-      [
-       7080,
-       "Essence of Water",
-       2
-      ],
-      [
-       14227,
-       "Ironweb Spider Silk",
-       4
-      ]
-     ]
-    }
-   ]
-  },
   "22657": {
    "name": "Amulet of the Dawn",
    "quality": 4,
@@ -45164,51 +44767,6 @@
     }
    ]
   },
-  "22658": {
-   "name": "Glacial Cloak",
-   "quality": 4,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 61,
-    "stamina": 18
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Tailoring",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 22685,
-     "pattern_from": "Pattern: Glacial Cloak: a quest or other source",
-     "reagents": [
-      [
-       22682,
-       "Frozen Rune",
-       5
-      ],
-      [
-       14048,
-       "Bolt of Runecloth",
-       4
-      ],
-      [
-       7080,
-       "Essence of Water",
-       2
-      ],
-      [
-       14227,
-       "Ironweb Spider Silk",
-       4
-      ]
-     ]
-    }
-   ]
-  },
   "22659": {
    "name": "Medallion of the Dawn",
    "quality": 4,
@@ -45242,51 +44800,6 @@
      "kind": "quest",
      "quest": 9228,
      "choice": true
-    }
-   ]
-  },
-  "22660": {
-   "name": "Gaea's Embrace",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 49,
-    "stamina": 6
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Tailoring",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 22683,
-     "pattern_from": "Pattern: Gaea's Embrace: a vendor",
-     "reagents": [
-      [
-       19726,
-       "Bloodvine",
-       1
-      ],
-      [
-       14342,
-       "Mooncloth",
-       2
-      ],
-      [
-       12803,
-       "Living Essence",
-       4
-      ],
-      [
-       14227,
-       "Ironweb Spider Silk",
-       4
-      ]
-     ]
     }
    ]
   },
@@ -45506,52 +45019,6 @@
     {
      "kind": "quest",
      "quest": 9248
-    }
-   ]
-  },
-  "22756": {
-   "name": "Sylvan Vest",
-   "quality": 3,
-   "equip": "INVTYPE_CHEST",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 98,
-    "spell_power": 12,
-    "stamina": 15
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Tailoring",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 22774,
-     "pattern_from": "Pattern: Sylvan Vest: a vendor",
-     "reagents": [
-      [
-       14048,
-       "Bolt of Runecloth",
-       4
-      ],
-      [
-       19726,
-       "Bloodvine",
-       2
-      ],
-      [
-       12803,
-       "Living Essence",
-       2
-      ],
-      [
-       14227,
-       "Ironweb Spider Silk",
-       2
-      ]
-     ]
     }
    ]
   },

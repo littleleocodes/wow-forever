@@ -49,15 +49,32 @@ VERSION = 1
 
 TABLES = {"item_template", "quest_template", "creature_template", "creature", "gameobject", "gameobject_template", "creature_questrelation",
           "gameobject_questrelation", "npc_vendor", "npc_vendor_template", "spell_template", "npc_trainer", "npc_trainer_template",
-          "creature_loot_template", "reference_loot_template", "gameobject_loot_template", "item_loot_template", "conditions"}
+          "creature_loot_template", "reference_loot_template", "gameobject_loot_template", "item_loot_template", "conditions", "skinning_loot_template"}
 
 CLASS_BIT = {"warrior": 1, "paladin": 2, "hunter": 4, "rogue": 8, "priest": 16, "shaman": 64, "mage": 128, "warlock": 256, "druid": 1024}
 # what a class may equip (Classic's proficiencies): armor subclasses (0 misc: necks, rings, trinkets, held items; 6 shield; 7 libram, 8 idol,
 # 9 totem), weapon subclasses, and whether it uses the ranged slot's bows, guns, crossbows, thrown or wands
 # "ranged": the ranged-slot weapon subclasses (2 bow, 3 gun, 16 thrown, 18 crossbow, 19 wand); armor 7 libram, 8 idol, 9 totem are relics
 EQUIP = {"paladin": {"armor": {0, 1, 2, 3, 4, 6, 7}, "weapon": {0, 1, 4, 5, 6, 7, 8}, "ranged": set()},
-         "mage": {"armor": {0, 1}, "weapon": {7, 10, 15}, "ranged": {19}}}
+         "mage": {"armor": {0, 1}, "weapon": {7, 10, 15}, "ranged": {19}},
+         "priest": {"armor": {0, 1}, "weapon": {4, 10, 15}, "ranged": {19}},       # one-hand maces, staves, daggers, wands
+         "warlock": {"armor": {0, 1}, "weapon": {7, 10, 15}, "ranged": {19}},      # one-hand swords, staves, daggers, wands
+         # Classic's weapon skills; Forever gives the shaman no Dual Wield (no talent or spell of that name), the hunter, rogue and
+         # warrior dual wield; idols, totems and shields as Classic
+         "druid": {"armor": {0, 1, 2, 8}, "weapon": {4, 5, 10, 13, 15}, "ranged": set()},
+         "shaman": {"armor": {0, 1, 2, 3, 6, 9}, "weapon": {0, 1, 4, 5, 10, 13, 15}, "ranged": set()},
+         "hunter": {"armor": {0, 1, 2, 3}, "weapon": {0, 1, 6, 7, 8, 10, 13, 15}, "ranged": {2, 3, 16, 18}, "dual": True},
+         "rogue": {"armor": {0, 1, 2}, "weapon": {4, 7, 13, 15}, "ranged": {2, 3, 16, 18}, "dual": True},
+         "warrior": {"armor": {0, 1, 2, 3, 4, 6}, "weapon": {0, 1, 4, 5, 6, 7, 8, 10, 13, 15}, "ranged": {2, 3, 16, 18}, "dual": True}}
 RANGED_INV = (15, 25, 26)
+# armor a class learns from its trainer, not at level 1: the client's SkillLineAbility gives Mail (8737) to warriors, paladins,
+# hunters and shamans and Plate Mail (750) to warriors and paladins with no level; Classic's trainers teach the hunter's and the
+# shaman's Mail and the Plate Mail at 40 (basis classic). An item of that armor class is worn from that level, whatever its own.
+LEARNED_AT = {c: [dict(x, basis="classic") for x in v] for c, v in {
+    "hunter": [{"class_id": 4, "subclass_id": 3, "name": "Mail", "level": 40}],
+    "shaman": [{"class_id": 4, "subclass_id": 3, "name": "Mail", "level": 40}],
+    "paladin": [{"class_id": 4, "subclass_id": 4, "name": "Plate Mail", "level": 40}],
+    "warrior": [{"class_id": 4, "subclass_id": 4, "name": "Plate Mail", "level": 40}]}.items()}
 INVTYPE = {1: "INVTYPE_HEAD", 2: "INVTYPE_NECK", 3: "INVTYPE_SHOULDER", 5: "INVTYPE_CHEST", 6: "INVTYPE_WAIST", 7: "INVTYPE_LEGS",
            8: "INVTYPE_FEET", 9: "INVTYPE_WRIST", 10: "INVTYPE_HAND", 11: "INVTYPE_FINGER", 12: "INVTYPE_TRINKET", 13: "INVTYPE_WEAPON",
            14: "INVTYPE_SHIELD", 15: "INVTYPE_RANGED", 16: "INVTYPE_CLOAK", 17: "INVTYPE_2HWEAPON", 20: "INVTYPE_ROBE",
@@ -518,6 +535,29 @@ def build(classes):
     for r in d["reference_loot_template"]:
         rl.setdefault(int(r["entry"]), []).append(r)
     in_raid, elsewhere, seen_lid = set(), set(), {}
+    sl = {}
+    for r in d["skinning_loot_template"]:
+        sl.setdefault(int(r["entry"]), []).append(r)
+    for e, ms in spawn_maps.items():   # skinning: Onyxia's scales, the Zul'Gurub tigers' and bats' leather
+        sid = int((cname.get(e) or {}).get("SkinningLootId") or 0)
+        if sid and sid in sl:
+            got = set(CE.loot_chances_cmangos(sl, rl, sid))
+            (in_raid if e in raid_npc else elsewhere).update(got)
+    gl = {}
+    for r in d["gameobject_loot_template"]:
+        gl.setdefault(int(r["entry"]), []).append(r)
+    go_maps = {}
+    for r in d["gameobject"]:
+        go_maps.setdefault(int(r["id"]), set()).add(int(r["map"]))
+    gathered_elsewhere = set()
+    for r in d["gameobject_template"]:   # chests and nodes (type 3, loot id in data1); a node spawned only in raids is a raid's
+        if r["type"] != "3" or int(r["data1"] or 0) not in gl or int(r["entry"]) not in go_maps:
+            continue
+        got = set(CE.loot_chances_cmangos(gl, rl, int(r["data1"])))
+        if go_maps[int(r["entry"])] <= RAID_MAPS:
+            in_raid.update(got)
+        else:
+            gathered_elsewhere.update(got)
     for e, ms in spawn_maps.items():
         lid = int((cname.get(e) or {}).get("LootId") or 0)
         if not lid:
@@ -530,9 +570,9 @@ def build(classes):
             elsewhere |= seen_lid[lid]
     # nor what a craft makes, a vendor sells or a node or chest gives (Delicate Arcanite Converter drops in raids and is an Engineering craft)
     made = {int(r["creates"]) for r in csv.DictReader(open(RAW / "craft_spells.csv", encoding="utf-8")) if r["creates"]}
-    sold_any = {int(r["item"]) for r in d["npc_vendor"]} | {int(r["item"]) for r in d["npc_vendor_template"]}
-    gathered = {int(r["item"]) for r in d["gameobject_loot_template"]}
-    raid_items = in_raid - elsewhere - made - sold_any - gathered
+    raid_rep = {i for i, r in items_t.items() if int(r["RequiredReputationFaction"] or 0) in RAID_FACTIONS}
+    sold_any = ({int(r["item"]) for r in d["npc_vendor"]} | {int(r["item"]) for r in d["npc_vendor_template"]}) - raid_rep
+    raid_items = (in_raid - elsewhere - made - sold_any - gathered_elsewhere) | raid_rep   # a raid faction's wares: its patterns
     raid_out = {"quests": 0, "crafts": 0}
     RAID_ITEMS.clear()
     RAID_ITEMS.update(raid_items)
@@ -1459,7 +1499,18 @@ def vectors(items, quest_levels, cls="paladin", entry_id="leveling-retribution")
 # each class's check vectors on its default leveling page pick (forever-gear-values.json "default"): its main armor, a ring, its leveling
 # weapon, a wand or ranged weapon, hit near the cap, gloves, an uncounted proc, a neck, a trinket, and three WoW: Forever items
 CLASS_VEC = {"mage": {"armor": 1, "weapon": ("INVTYPE_2HWEAPON",), "stat": ("intellect", "spell_power", "spell_damage", "frost_damage"),
-                      "ranged": 19}}
+                      "ranged": {19}},
+             "priest": {"armor": 1, "weapon": ("INVTYPE_2HWEAPON",), "stat": ("intellect", "spell_power", "spell_damage", "shadow_damage"),
+                        "ranged": {19}},
+             "warlock": {"armor": 1, "weapon": ("INVTYPE_2HWEAPON",), "stat": ("intellect", "spell_power", "spell_damage", "shadow_damage",
+                                                                               "fire_damage"), "ranged": {19}},
+             "druid": {"armor": 2, "weapon": ("INVTYPE_2HWEAPON",), "stat": ("strength", "agility", "attack_power", "feral_attack_power")},
+             "shaman": {"armor": 2, "armor_late": 3, "weapon": ("INVTYPE_2HWEAPON",), "stat": ("strength", "agility", "attack_power")},
+             "hunter": {"armor": 2, "armor_late": 3, "weapon": ("INVTYPE_WEAPON", "INVTYPE_WEAPONMAINHAND"),
+                        "stat": ("agility", "strength", "attack_power"), "ranged": {2, 3, 18}, "dual": True},
+             "rogue": {"armor": 2, "weapon": ("INVTYPE_WEAPON", "INVTYPE_WEAPONMAINHAND"), "stat": ("agility", "strength", "attack_power"),
+                       "dual": True},
+             "warrior": {"armor": 3, "armor_late": 4, "weapon": ("INVTYPE_2HWEAPON",), "stat": ("strength", "agility", "attack_power")}}
 
 
 def class_vectors(items, quest_levels, cls):
@@ -1492,16 +1543,22 @@ def class_vectors(items, quest_levels, cls):
     def has_stat(v):
         return any(k in v["stats"] for k in cfg["stat"])
 
-    def one(name, level, equipped, new, hit_cur=0.0, slot_note=None):
+    def one(name, level, equipped, new, hit_cur=0.0, slot_note=None, oh=False):
         e20 = entry["levels"]["20"]
         ut = e20["gear"][0][e20["unit"] + "_total"] + 15
         spk, vals = AV.lev_at(entry, level, ut)
         caps = AV.caps_for("leveling", vals, e20.get("caster", False), hit_cur=hit_cur)
+
+        def iv(i):   # an off-hand swap: the weapon's dps as oh_weapon_dps
+            x = item_vals(items[str(i)])
+            if oh and "mh_weapon_dps" in x:
+                x["oh_weapon_dps"] = x.pop("mh_weapon_dps")
+            return x
         old = {}
         for _, iid in equipped:
-            for k, v in item_vals(items[str(iid)]).items():
+            for k, v in iv(iid).items():
                 old[k] = old.get(k, 0.0) + v
-        dlt = AV.delta(vals, old, item_vals(items[str(new)]), caps)
+        dlt = AV.delta(vals, old, iv(new), caps)
         v = {"name": f"{tag}, level {level}: {name}", "class": cls, "entry": entry["build"], "mode": "leveling", "level": level,
              "unit": e20["unit"], "unit_total": ut, "current_hit_pct": hit_cur, "equipped": [{"slot": s, "item": int(i)} for s, i in equipped],
              "new": {"item": int(new)},
@@ -1528,8 +1585,13 @@ def class_vectors(items, quest_levels, cls):
         one(f"{ring[0][1]['name']} into an empty ring slot", 25, [], ring[0][0])
     weapon = lambda v: v["equip"] in cfg["weapon"] and "dps" in v and has_stat(v)
     swap("", 24, weapon, 16)
+    if cfg.get("dual"):   # one off-hand swap (the tab scores single swaps, never a pair)
+        offh = by(lambda v: v["equip"] in ("INVTYPE_WEAPON", "INVTYPE_WEAPONOFFHAND") and "dps" in v and has_stat(v), 26)
+        if len(offh) >= 2:
+            one(f"{offh[0][1]['name']} over {offh[1][1]['name']} in the off hand", 26, [(17, offh[1][0])], offh[0][0], oh=True,
+                slot_note="off hand: its dps as oh_weapon_dps; a single swap, never a pair")
     if cfg.get("ranged"):
-        swap("", 30, lambda v: v["equip"] in ("INVTYPE_RANGED", "INVTYPE_RANGEDRIGHT", "INVTYPE_THROWN") and v["subclass_id"] == cfg["ranged"]
+        swap("", 30, lambda v: v["equip"] in ("INVTYPE_RANGED", "INVTYPE_RANGEDRIGHT", "INVTYPE_THROWN") and v["subclass_id"] in cfg["ranged"]
              and "dps" in v, 18)
     hit = by(lambda v: v["stats"].get("hit_rating") and has_stat(v) and v["equip"] in AV_SLOT
              and v["equip"] not in ("INVTYPE_2HWEAPON", "INVTYPE_WEAPON"), 60)
@@ -1537,7 +1599,8 @@ def class_vectors(items, quest_levels, cls):
         k, h = hit[0]
         same = by(lambda v: v["equip"] == h["equip"] and not v["stats"].get("hit_rating"), 60)
         one(f"{h['name']} with hit, 4% hit worn", 60, [(AV_SLOT[h["equip"]], i) for i, _ in same[:1]], k, hit_cur=4.0)
-    gloves = lambda v: v["equip"] == "INVTYPE_HAND" and v["class_id"] == 4 and v["subclass_id"] == cfg["armor"] and has_stat(v)
+    gloves = lambda v: (v["equip"] == "INVTYPE_HAND" and v["class_id"] == 4 and v["subclass_id"] == cfg.get("armor_late", cfg["armor"])
+                        and has_stat(v))
     swap("", 45, gloves, 10)
     unc = [kv for lv in (30, 40, 50) for kv in by(lambda v: v["equip"] in AV_SLOT and set(v.get("uncounted", [])) & {"proc", "equip", "use"}
                                                    and v["stats"], lv, unc=True)]
@@ -1597,7 +1660,8 @@ def main():
     cls = a.classes[0]
     vec = vectors(items, quests) if cls == "paladin" else class_vectors(items, quests, cls)
     note = (f"Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, "
-            f"craft or world-drop source. Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the "
+            f"craft or world-drop source; 'learned_at' gives the armor the class learns later (Mail or Plate Mail at 40: such an item is "
+            f"worn from then, whatever its own level). Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the "
             f"tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables "
             f"(ItemSparse {USED_BUILDS.get('ItemSparse', ITEM_BUILD)}: {stat_from['client']} items), else the wowsims/forever simulator's "
             f"item database ({stat_from['simulator']}), else Classic's item table and its equip spells read as stats "
@@ -1624,6 +1688,7 @@ def main():
     o = {"version": VERSION, "made": datetime.date.today().isoformat(), "client_build": data_build.BUILD, "sample": False, "note": note,
          "credits": CREDITS, "classes": a.classes, "forever_items": FOREVER and any(v.get("forever") for v in items.values()),
          "forever_items_missing": stat_from.get("forever_absent", 0) if FOREVER else 0,
+         "learned_at": LEARNED_AT.get(cls, []),
          "forever_quests": FOREVER and any(q.get("checked") == "forever" and q.get("level_unknown") for q in quests.values()), "items": items, "quests": quests, "npcs": npcs, "dungeons": dungeons, "vectors": vec}
     import collections
     print(f"items {len(items)}, quests {len(quests)}, npcs {len(npcs)}, dungeons {len(dungeons)}, vectors {len(vec)}; stats {stat_from}")
