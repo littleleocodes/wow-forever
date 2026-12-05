@@ -48,7 +48,7 @@ VERSION = 1
 
 TABLES = {"item_template", "quest_template", "creature_template", "creature", "gameobject", "gameobject_template", "creature_questrelation",
           "gameobject_questrelation", "npc_vendor", "npc_vendor_template", "spell_template", "npc_trainer", "npc_trainer_template",
-          "creature_loot_template", "reference_loot_template", "gameobject_loot_template", "item_loot_template"}
+          "creature_loot_template", "reference_loot_template", "gameobject_loot_template", "item_loot_template", "conditions"}
 
 CLASS_BIT = {"warrior": 1, "paladin": 2, "hunter": 4, "rogue": 8, "priest": 16, "shaman": 64, "mage": 128, "warlock": 256, "druid": 1024}
 # what a class may equip (Classic's proficiencies): armor subclasses (0 misc: necks, rings, trinkets, held items; 6 shield; 7 libram, 8 idol,
@@ -105,6 +105,9 @@ ENTRANCE = {"Ragefire Chasm": "Orgrimmar", "Wailing Caverns": "The Barrens", "Th
             "Blackrock Spire": "Burning Steppes", "Dire Maul": "Feralas", "Scholomance": "Western Plaguelands",
             "Stratholme": "Eastern Plaguelands"}
 DROP_FLOOR = 0.01   # trash drops under 1% are left out (wish list)
+PVP_FACTIONS = {729, 730, 889, 890, 509, 510}   # Frostwolf Clan, Stormpike Guard, Warsong Outriders, Silverwing Sentinels, League of Arathor, The Defilers
+BG_ZONES = {2597, 3277, 3358}   # Alterac Valley, Warsong Gulch, Arathi Basin: their quests reward battleground standing (Stormpike Insignia)
+RAID_FACTIONS = {270, 910}   # Zandalar Tribe (Zul'Gurub), Brood of Nozdormu (Ahn'Qiraj)
 
 CREDITS = (
     "GearCheck Leveling data (forever-gear-leveling.json), made by the wow-forever knowledge base.\n"
@@ -422,6 +425,8 @@ def build(classes):
             continue
         if NOT_ITEM.search(r["name"]) or not any(usable(r, c) for c in classes):
             continue
+        if int(r["RequiredReputationFaction"] or 0) in PVP_FACTIONS | RAID_FACTIONS:
+            continue   # a battleground's or a raid faction's reward, whatever gives it
         cand[iid] = r
 
     sources = {}
@@ -446,7 +451,7 @@ def build(classes):
     keep_q = {}
     for q, r in qt.items():
         if (UNUSED.search(r["Title"] or "") or int(r["Type"] or 0) in (41, 62) or q not in starters
-                or int(r["ZoneOrSort"] or 0) in IP.RAIDS):   # a raid zone's quest (The Fall of Kel'Thuzad) is a raid reward
+                or int(r["ZoneOrSort"] or 0) in IP.RAIDS | BG_ZONES):   # a raid's quest (The Fall of Kel'Thuzad), a battleground's
             continue
         rc = int(r["RequiredClasses"] or 0)
         if rc and not any(rc & CLASS_BIT[c] for c in classes):
@@ -464,32 +469,55 @@ def build(classes):
             if i in cand:
                 src(i, {"kind": "quest", "quest": q, "choice": True})
 
-    # vendors
+    # vendors. Left out (2026-12-04, the Addons session's run through the Delegator: the Silverwing and Warsong supply officers' stock
+    # read as plain vendor buys at 18-20): a vendor row with a condition (a reputation through the condition table, an event, a quest
+    # done: npc_vendor.condition_id), every vendor that sells a battleground faction's reward (PVP_FACTIONS, by the item's own standing or
+    # a row condition), and items whose standing is with a raid's faction (RAID_FACTIONS). A standing on the item itself is kept as "rep".
+    cond_txt = {int(r["condition_entry"]): r.get("comments", "") for r in d.get("conditions", [])}
+    vrep = {int(r["item"]): {int(x) for x in r["factions"].split("|")} for r in csv.DictReader(open(RAW / "vendor_rep.csv", encoding="utf-8"))}
     vtpl = {}
     for r in d["npc_vendor_template"]:
         vtpl.setdefault(int(r["entry"]), []).append(r)
-    sold = {}
-    for r in d["npc_vendor"]:
-        sold.setdefault(int(r["item"]), []).append((int(r["entry"]), int(r["maxcount"] or 0)))
+    sold, stock = {}, {}
+    rows = [(int(r["entry"]), r) for r in d["npc_vendor"]]
     for e, cr in cname.items():
-        for r in vtpl.get(int(cr.get("VendorTemplateId") or 0), []):
-            sold.setdefault(int(r["item"]), []).append((e, int(r["maxcount"] or 0)))
-    vendors = {}
+        rows += [(e, r) for r in vtpl.get(int(cr.get("VendorTemplateId") or 0), [])]
+    for e, r in rows:
+        sold.setdefault(int(r["item"]), []).append((e, int(r["maxcount"] or 0), int(r.get("condition_id") or 0)))
+        stock.setdefault(e, []).append(int(r["item"]))
+
+    def item_rep(iid):
+        x = items_t.get(iid) or {}
+        return {int(x.get("RequiredReputationFaction") or 0)} - {0} | vrep.get(iid, set())
+    pvp_vendor = {e for e, its in stock.items() if any(item_rep(i) & PVP_FACTIONS for i in its)}
+    vendors, skipped = {}, {"condition": 0, "pvp vendor": 0, "raid faction": 0}
     for iid, lst in sold.items():
         if iid not in cand:
             continue
         r = cand[iid]
-        for npc, maxc in sorted(set(lst)):
-            if not places.where(places.spawn.get(npc)) or "dungeon" in (places.where(places.spawn.get(npc)) or {}):
+        for npc, maxc, cond in sorted(set(lst)):
+            w = places.where(places.spawn.get(npc))
+            if not w or "dungeon" in w:
+                continue
+            if npc in pvp_vendor:
+                skipped["pvp vendor"] += 1
+                continue
+            if cond:
+                skipped["condition"] += 1
+                continue
+            rf = int(r["RequiredReputationFaction"] or 0)
+            if rf in RAID_FACTIONS:
+                skipped["raid faction"] += 1
                 continue
             s = {"kind": "vendor", "npc": npc, "price": int(r["BuyPrice"] or 0)}
             if maxc:
                 s["limited"] = True
-            rf = int(r["RequiredReputationFaction"] or 0)
             if rf:
                 s["rep"] = {"faction": factions.get(rf, str(rf)), "standing": STANDING[min(7, int(r["RequiredReputationRank"] or 0))]}
             src(iid, s)
             vendors[npc] = True
+    print("vendor rows left out:", skipped, "vendors left out as battleground quartermasters:", len(pvp_vendor),
+          sorted({cname[e]["Name"] for e in pvp_vendor if e in cname}))
 
     # dungeon drops (CMaNGOS's loot rules, dungeon_loot.csv): bosses and rare spawns, chance >= 1%
     dmap = places.dungeon_map
@@ -498,19 +526,37 @@ def build(classes):
         if int(r["map"]) in dmap:
             counts[(int(r["id"]), int(r["map"]))] = counts.get((int(r["id"]), int(r["map"])), 0) + 1
     bosses = {}
+    # every creature with loot spawned in a leveling dungeon, by CMaNGOS's loot rules; all qualities (2026-12-04: dungeon_loot.csv keeps
+    # green and better only, so Rhahk'Zor's Hammer, a white boss drop Tara wears, was missing); its spawn kind from that file
+    spawn_kind = {}
     for r in csv.DictReader(open(RAW / "dungeon_loot.csv", encoding="utf-8")):
-        if r["source"] != "creature" or int(r["map"]) not in dmap:
+        if r["source"] == "creature":
+            spawn_kind[int(r["id"])] = r["spawn"]
+    cl, rl = {}, {}
+    for r in d["creature_loot_template"]:
+        cl.setdefault(int(r["entry"]), []).append(r)
+    for r in d["reference_loot_template"]:
+        rl.setdefault(int(r["entry"]), []).append(r)
+    where_map = {}
+    for r in d["creature"]:
+        if int(r["map"]) in dmap:
+            where_map.setdefault(int(r["id"]), int(r["map"]))
+    for e, m in sorted(where_map.items()):
+        cr = cname.get(e) or {}
+        lid = int(cr.get("LootId") or 0)
+        if not lid or e in IP.EVENT_NPCS:
             continue
-        iid, ch, e, m = int(r["item"]), float(r["chance"]), int(r["id"]), int(r["map"])
-        if iid not in cand or ch < DROP_FLOOR or e in IP.EVENT_NPCS:
-            continue
+        rank = cr.get("Rank", "0")
         # a rare: a rare rank (2 rare elite, 4 rare) that a pool or a spawn point can leave out (Miner Johnson); a boss: rank 3, or one
         # spawn of it in the dungeon (Edwin VanCleef is rank 2 but always there); anything else is trash, left out
-        rare = r["rank"] in ("2", "4") and r["spawn"] in ("pool", "spawn point")
-        if not rare and r["rank"] != "3" and counts.get((e, m), 0) != 1:
+        rare = rank in ("2", "4") and spawn_kind.get(e) in ("pool", "spawn point")
+        if not rare and rank != "3" and counts.get((e, m), 0) != 1:
             continue
-        src(iid, {"kind": "drop", "npc": e, "chance": round(ch, 4), "basis": "classic"})
-        bosses[e] = (r["name"], m, "rare" if rare else "boss")
+        for iid, ch in CE.loot_chances_cmangos(cl, rl, lid).items():
+            if iid not in cand or ch < DROP_FLOOR:
+                continue
+            src(iid, {"kind": "drop", "npc": e, "chance": round(ch, 4), "basis": "classic"})
+            bosses[e] = (cr.get("Name", ""), m, "rare" if rare else "boss")
 
     # crafts
     learn = {int(r["spell"]): int(r["learns"]) for r in csv.DictReader(open(RAW / "learn_spells.csv", encoding="utf-8"))}
@@ -576,11 +622,19 @@ def build(classes):
     stat_from = {"client": 0, "simulator": 0, "classic": 0}
     for iid, srcs in sorted(sources.items()):
         r = cand[iid]
-        q = int(r["Quality"])
-        if q == 1 and not any(s["kind"] == "vendor" for s in srcs):
+        # quality, required level and binding: Forever's own (the client's tables, else the simulator's database), else Classic's
+        # (2026-12-04: Forever made Rhahk'Zor's Hammer a level-16 blue; Classic's white had kept it out)
+        sp_row, db_row = sparse.get(iid), db_items.get(iid)
+        q = int(sp_row["OverallQualityID"]) if sp_row else int(db_row["quality"]) if db_row and db_row.get("quality") else int(r["Quality"])
+        req = (int(sp_row["RequiredLevel"] or 0) if sp_row else int(db_row["reqLvl"]) if db_row and db_row.get("reqLvl") is not None
+               else int(r["RequiredLevel"] or 0))
+        bond = int(sp_row["Bonding"] or 0) if sp_row else int(r["bonding"] or 0)
+        if req > 60 or q > 5 or q < 1:
             continue
-        if q == 1:
-            srcs = [s for s in srcs if s["kind"] == "vendor"]
+        if q == 1 and not any(s["kind"] in ("vendor", "drop") for s in srcs):
+            continue
+        if q == 1:   # a white item: from a vendor or a boss (Rhahk'Zor's Hammer) only
+            srcs = [s for s in srcs if s["kind"] in ("vendor", "drop")]
         cs = client_stats(iid)
         unc = set()
         classic_flag = False
@@ -617,8 +671,7 @@ def build(classes):
             continue
         x = {"name": (sparse.get(iid) or {}).get("Display_lang") or r["name"], "quality": q, "equip": INVTYPE[inv],
              "class_id": int(r["class"]), "subclass_id": int(r["subclass"]),
-             "level": int((sparse.get(iid) or {}).get("RequiredLevel") or r["RequiredLevel"] or 0),
-             "bind": BIND.get(int(r["bonding"] or 0), "none")}
+             "level": req, "bind": BIND.get(bond, "none")}
         m = int(r["AllowableClass"])
         if m not in (-1, 0) and (m & 0x7FF) != 0x7FF:
             x["classes"] = [c for c, b in CLASS_BIT.items() if m & b]
@@ -896,8 +949,10 @@ def main():
             f"item database ({stat_from['simulator']}), else Classic's item table and its equip spells read as stats "
             f"({stat_from['classic']} items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; "
             f"'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses "
-            f"are left out, as are random-suffix items, grey items, white items no vendor sells, PvP and raid rewards. A Forever quest "
-            f"(id {IP.FOREVER_QUEST}+) has no level or giver position: its name and zone come from Blizzard's quest API cache. Nothing "
+            f"are left out, as are random-suffix items, grey items, white items no vendor or boss gives, PvP and raid rewards, the battleground "
+            f"quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and "
+            f"raid factions' wares; a standing on the item itself is kept as the vendor source's rep. Version 1 holds Classic's items and "
+            f"quests only: WoW: Forever's own items (ids 100000 and up) and quests (90000 and up) are not in it yet. Nothing "
             f"from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.")
     o = {"version": VERSION, "made": datetime.date.today().isoformat(), "client_build": data_build.BUILD, "sample": False, "note": note,
          "credits": CREDITS, "classes": a.classes, "items": items, "quests": quests, "npcs": npcs, "dungeons": dungeons, "vectors": vec}

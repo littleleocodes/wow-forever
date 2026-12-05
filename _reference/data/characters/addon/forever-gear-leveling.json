@@ -3,7 +3,7 @@
  "made": "2026-12-04",
  "client_build": "1.60.1.71139",
  "sample": false,
- "note": "Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, craft or world-drop source. Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 1684 items), else the wowsims/forever simulator's item database (1271), else Classic's item table and its equip spells read as stats (427 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses are left out, as are random-suffix items, grey items, white items no vendor sells, PvP and raid rewards. A Forever quest (id 90000+) has no level or giver position: its name and zone come from Blizzard's quest API cache. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
+ "note": "Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, craft or world-drop source. Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 1581 items), else the wowsims/forever simulator's item database (1275), else Classic's item table and its equip spells read as stats (427 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses are left out, as are random-suffix items, grey items, white items no vendor or boss gives, PvP and raid rewards, the battleground quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and raid factions' wares; a standing on the item itself is kept as the vendor source's rep. Version 1 holds Classic's items and quests only: WoW: Forever's own items (ids 100000 and up) and quests (90000 and up) are not in it yet. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
  "credits": "GearCheck Leveling data (forever-gear-leveling.json), made by the wow-forever knowledge base.\nQuests, quest givers and positions, vendors, dungeon loot and drop chances, crafts and recipes, and the stats of items the WoW: Forever client tables lack come from the CMaNGOS classic-db world database (https://github.com/cmangos/classic-db, commit c33f90b8e), Copyright (C) the CMaNGOS project, licensed under the GNU General Public License version 3. This data file is a work derived from it and is distributed under the same licence: GNU GPL v3 (https://www.gnu.org/licenses/gpl-3.0.html). You may copy, change and share it under that licence's terms; it comes with no warranty.\nItem stats: the WoW: Forever client's item tables (via wago.tools) read by the wowsims/forever simulator's rules, and the simulator's item database (https://github.com/wowsims/forever, MIT licence). Map positions use World of Warcraft Classic's map bounds.\nQuest levels, chains and drop chances are Classic's; WoW: Forever may differ. A reward marked checked is named as that item's source by the simulator's Forever item database.",
  "classes": [
   "paladin"
@@ -3608,11 +3608,11 @@
   },
   "872": {
    "name": "Rockslicer",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_2HWEAPON",
    "class_id": 2,
    "subclass_id": 1,
-   "level": 16,
+   "level": 18,
    "bind": "pickup",
    "stats": {
     "strength": 7
@@ -5352,7 +5352,7 @@
   },
   "1264": {
    "name": "Headbasher",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_2HWEAPON",
    "class_id": 2,
    "subclass_id": 5,
@@ -7580,7 +7580,7 @@
   },
   "1929": {
    "name": "Silk-threaded Trousers",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_LEGS",
    "class_id": 4,
    "subclass_id": 1,
@@ -7625,11 +7625,11 @@
   },
   "1937": {
    "name": "Buzz Saw",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPON",
    "class_id": 2,
    "subclass_id": 7,
-   "level": 16,
+   "level": 18,
    "bind": "pickup",
    "stats": {
     "agility": 3,
@@ -7648,7 +7648,7 @@
   },
   "1951": {
    "name": "Blackwater Cutlass",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPON",
    "class_id": 2,
    "subclass_id": 7,
@@ -11123,6 +11123,75 @@
     }
    ]
   },
+  "2303": {
+   "name": "Handstitched Leather Pants",
+   "quality": 2,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 5,
+   "bind": "equip",
+   "stats": {
+    "agility": 1,
+    "armor": 48
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Leatherworking",
+     "skill": 15,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2318,
+       "Light Leather",
+       4
+      ],
+      [
+       2320,
+       "Coarse Thread",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  "2307": {
+   "name": "Fine Leather Boots",
+   "quality": 2,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 13,
+   "bind": "equip",
+   "stats": {
+    "agility": 3,
+    "armor": 51,
+    "stamina": 2
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Leatherworking",
+     "skill": 90,
+     "recipe": "pattern",
+     "pattern_item": 2406,
+     "pattern_from": "Pattern: Fine Leather Boots: a drop",
+     "reagents": [
+      [
+       2318,
+       "Light Leather",
+       7
+      ],
+      [
+       2320,
+       "Coarse Thread",
+       2
+      ]
+     ]
+    }
+   ]
+  },
   "2308": {
    "name": "Fine Leather Cloak",
    "quality": 2,
@@ -11190,6 +11259,80 @@
     }
    ]
   },
+  "2310": {
+   "name": "Embossed Leather Cloak",
+   "quality": 2,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 8,
+   "bind": "equip",
+   "stats": {
+    "agility": 1,
+    "armor": 12
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Leatherworking",
+     "skill": 60,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2318,
+       "Light Leather",
+       5
+      ],
+      [
+       2320,
+       "Coarse Thread",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  "2311": {
+   "name": "White Leather Jerkin",
+   "quality": 2,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 8,
+   "bind": "equip",
+   "stats": {
+    "armor": 65,
+    "spell_power": 2,
+    "strength": 2
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Leatherworking",
+     "skill": 60,
+     "recipe": "pattern",
+     "pattern_item": 2407,
+     "pattern_from": "Pattern: White Leather Jerkin: a drop",
+     "reagents": [
+      [
+       2318,
+       "Light Leather",
+       8
+      ],
+      [
+       2320,
+       "Coarse Thread",
+       2
+      ],
+      [
+       2324,
+       "Bleach",
+       1
+      ]
+     ]
+    }
+   ]
+  },
   "2312": {
    "name": "Fine Leather Gloves",
    "quality": 2,
@@ -11226,6 +11369,122 @@
        2320,
        "Coarse Thread",
        2
+      ]
+     ]
+    }
+   ]
+  },
+  "2314": {
+   "name": "Toughened Leather Armor",
+   "quality": 2,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 19,
+   "bind": "equip",
+   "stats": {
+    "armor": 84,
+    "spirit": 7,
+    "stamina": 2
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Leatherworking",
+     "skill": 120,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2319,
+       "Medium Leather",
+       10
+      ],
+      [
+       4231,
+       "Cured Light Hide",
+       2
+      ],
+      [
+       2321,
+       "Fine Thread",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  "2315": {
+   "name": "Gray Leather Boots",
+   "quality": 2,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 15,
+   "bind": "equip",
+   "stats": {
+    "agility": 5,
+    "armor": 53
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Leatherworking",
+     "skill": 100,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2319,
+       "Medium Leather",
+       4
+      ],
+      [
+       2321,
+       "Fine Thread",
+       2
+      ],
+      [
+       4340,
+       "Gray Dye",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  "2316": {
+   "name": "Dark Leather Cloak",
+   "quality": 2,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 17,
+   "bind": "equip",
+   "stats": {
+    "agility": 3,
+    "armor": 18,
+    "strength": 2
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Leatherworking",
+     "skill": 110,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2319,
+       "Medium Leather",
+       8
+      ],
+      [
+       2321,
+       "Fine Thread",
+       1
+      ],
+      [
+       4340,
+       "Gray Dye",
+       1
       ]
      ]
     }
@@ -17230,6 +17489,44 @@
     }
    ]
   },
+  "2569": {
+   "name": "Linen Boots",
+   "quality": 2,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 8,
+   "bind": "equip",
+   "stats": {
+    "armor": 17,
+    "stamina": 2
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "skill": 65,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2996,
+       "Bolt of Linen Cloth",
+       3
+      ],
+      [
+       2320,
+       "Coarse Thread",
+       1
+      ],
+      [
+       2318,
+       "Light Leather",
+       1
+      ]
+     ]
+    }
+   ]
+  },
   "2572": {
    "name": "Red Linen Robe",
    "quality": 2,
@@ -17309,6 +17606,78 @@
     }
    ]
   },
+  "2580": {
+   "name": "Reinforced Linen Cape",
+   "quality": 2,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 7,
+   "bind": "equip",
+   "stats": {
+    "armor": 11,
+    "spell_power": 1
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "skill": 60,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2996,
+       "Bolt of Linen Cloth",
+       2
+      ],
+      [
+       2320,
+       "Coarse Thread",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  "2582": {
+   "name": "Green Woolen Vest",
+   "quality": 2,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 12,
+   "bind": "equip",
+   "stats": {
+    "armor": 30,
+    "spell_power": 4,
+    "spirit": 4
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "skill": 85,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2997,
+       "Bolt of Woolen Cloth",
+       2
+      ],
+      [
+       2321,
+       "Fine Thread",
+       2
+      ],
+      [
+       2605,
+       "Green Dye",
+       1
+      ]
+     ]
+    }
+   ]
+  },
   "2583": {
    "name": "Woolen Boots",
    "quality": 2,
@@ -17344,6 +17713,40 @@
        2318,
        "Light Leather",
        2
+      ]
+     ]
+    }
+   ]
+  },
+  "2584": {
+   "name": "Woolen Cape",
+   "quality": 2,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 11,
+   "bind": "equip",
+   "stats": {
+    "armor": 15,
+    "spell_power": 1,
+    "spirit": 1
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "skill": 75,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2997,
+       "Bolt of Woolen Cloth",
+       1
+      ],
+      [
+       2321,
+       "Fine Thread",
+       1
       ]
      ]
     }
@@ -18042,6 +18445,281 @@
     }
    ]
   },
+  "2847": {
+   "name": "Copper Shortsword",
+   "quality": 2,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 7,
+   "level": 4,
+   "bind": "equip",
+   "stats": {
+    "strength": 1
+   },
+   "dps": 5.4,
+   "speed": 2.5,
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 25,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2840,
+       "Copper Bar",
+       6
+      ],
+      [
+       2880,
+       "Weak Flux",
+       1
+      ],
+      [
+       2589,
+       "Linen Cloth",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  "2848": {
+   "name": "Bronze Mace",
+   "quality": 2,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 4,
+   "level": 17,
+   "bind": "equip",
+   "stats": {
+    "stamina": 3
+   },
+   "dps": 11.2,
+   "speed": 2.6,
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 110,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2841,
+       "Bronze Bar",
+       6
+      ],
+      [
+       2880,
+       "Weak Flux",
+       4
+      ],
+      [
+       2319,
+       "Medium Leather",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  "2849": {
+   "name": "Bronze Axe",
+   "quality": 2,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 0,
+   "level": 18,
+   "bind": "equip",
+   "stats": {
+    "strength": 3
+   },
+   "dps": 11.6,
+   "speed": 2.5,
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 115,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2841,
+       "Bronze Bar",
+       7
+      ],
+      [
+       2880,
+       "Weak Flux",
+       4
+      ],
+      [
+       2319,
+       "Medium Leather",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  "2850": {
+   "name": "Bronze Shortsword",
+   "quality": 2,
+   "equip": "INVTYPE_WEAPONMAINHAND",
+   "class_id": 2,
+   "subclass_id": 7,
+   "level": 19,
+   "bind": "equip",
+   "stats": {
+    "agility": 3
+   },
+   "dps": 12.2,
+   "speed": 2.5,
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 120,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2841,
+       "Bronze Bar",
+       5
+      ],
+      [
+       2880,
+       "Weak Flux",
+       4
+      ],
+      [
+       2319,
+       "Medium Leather",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  "2851": {
+   "name": "Copper Chain Belt",
+   "quality": 2,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 6,
+   "bind": "equip",
+   "stats": {
+    "armor": 65,
+    "stamina": 1
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 35,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2840,
+       "Copper Bar",
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  "2852": {
+   "name": "Copper Chain Pants",
+   "quality": 2,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 4,
+   "bind": "equip",
+   "stats": {
+    "armor": 94,
+    "stamina": 1
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 1,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2840,
+       "Copper Bar",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  "2854": {
+   "name": "Runed Copper Bracers",
+   "quality": 2,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 14,
+   "bind": "equip",
+   "stats": {
+    "armor": 72,
+    "stamina": 2,
+    "strength": 2
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 90,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2840,
+       "Copper Bar",
+       10
+      ],
+      [
+       3470,
+       "Rough Grinding Stone",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  "2857": {
+   "name": "Runed Copper Belt",
+   "quality": 2,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 13,
+   "bind": "equip",
+   "stats": {
+    "armor": 91,
+    "stamina": 2,
+    "strength": 3
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 70,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2840,
+       "Copper Bar",
+       10
+      ]
+     ]
+    }
+   ]
+  },
   "2864": {
    "name": "Runed Copper Breastplate",
    "quality": 2,
@@ -18107,6 +18785,34 @@
        2841,
        "Bronze Bar",
        6
+      ]
+     ]
+    }
+   ]
+  },
+  "2866": {
+   "name": "Rough Bronze Cuirass",
+   "quality": 2,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 18,
+   "bind": "equip",
+   "stats": {
+    "armor": 177,
+    "stamina": 8
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 105,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2841,
+       "Bronze Bar",
+       7
       ]
      ]
     }
@@ -19839,7 +20545,7 @@
   },
   "3191": {
    "name": "Arced War Axe",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_2HWEAPON",
    "class_id": 2,
    "subclass_id": 1,
@@ -20051,7 +20757,7 @@
    "equip": "INVTYPE_WRIST",
    "class_id": 4,
    "subclass_id": 3,
-   "level": 21,
+   "level": 23,
    "bind": "pickup",
    "stats": {
     "armor": 92,
@@ -20069,11 +20775,11 @@
   },
   "3230": {
    "name": "Black Wolf Bracers",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WRIST",
    "class_id": 4,
    "subclass_id": 2,
-   "level": 21,
+   "level": 22,
    "bind": "pickup",
    "stats": {
     "armor": 63,
@@ -20416,6 +21122,32 @@
       14,
       19
      ]
+    }
+   ]
+  },
+  "3311": {
+   "name": "Ceremonial Leather Ankleguards",
+   "quality": 1,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 10,
+   "bind": "none",
+   "stats": {
+    "armor": 45
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 11517,
+     "chance": 0.025,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 11519,
+     "chance": 0.025,
+     "basis": "classic"
     }
    ]
   },
@@ -20976,6 +21708,34 @@
     }
    ]
   },
+  "3469": {
+   "name": "Copper Chain Boots",
+   "quality": 2,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 4,
+   "bind": "equip",
+   "stats": {
+    "armor": 74,
+    "stamina": 1
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 20,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2840,
+       "Copper Bar",
+       8
+      ]
+     ]
+    }
+   ]
+  },
   "3471": {
    "name": "Copper Chain Vest",
    "quality": 2,
@@ -21006,6 +21766,40 @@
        774,
        "Malachite",
        1
+      ],
+      [
+       3470,
+       "Rough Grinding Stone",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  "3472": {
+   "name": "Runed Copper Gauntlets",
+   "quality": 2,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 7,
+   "bind": "equip",
+   "stats": {
+    "armor": 77,
+    "stamina": 1,
+    "strength": 1
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 40,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2840,
+       "Copper Bar",
+       8
       ],
       [
        3470,
@@ -21050,6 +21844,45 @@
        3470,
        "Rough Grinding Stone",
        3
+      ]
+     ]
+    }
+   ]
+  },
+  "3480": {
+   "name": "Rough Bronze Shoulders",
+   "quality": 2,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 17,
+   "bind": "equip",
+   "stats": {
+    "armor": 130,
+    "stamina": 4,
+    "strength": 3
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 110,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2841,
+       "Bronze Bar",
+       5
+      ],
+      [
+       1210,
+       "Shadowgem",
+       1
+      ],
+      [
+       3478,
+       "Coarse Grinding Stone",
+       1
       ]
      ]
     }
@@ -21645,7 +22478,7 @@
   },
   "3562": {
    "name": "Belt of Vindication",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WAIST",
    "class_id": 4,
    "subclass_id": 2,
@@ -23120,6 +23953,40 @@
     }
    ]
   },
+  "3719": {
+   "name": "Hillman's Cloak",
+   "quality": 2,
+   "equip": "INVTYPE_CLOAK",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 25,
+   "bind": "equip",
+   "stats": {
+    "armor": 21,
+    "spell_power": 5,
+    "stamina": 4
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Leatherworking",
+     "skill": 150,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       4234,
+       "Heavy Leather",
+       5
+      ],
+      [
+       2321,
+       "Fine Thread",
+       2
+      ]
+     ]
+    }
+   ]
+  },
   "3733": {
    "name": "Orcish War Chain",
    "quality": 2,
@@ -23561,6 +24428,40 @@
      "kind": "quest",
      "quest": 550,
      "choice": true
+    }
+   ]
+  },
+  "3835": {
+   "name": "Green Iron Bracers",
+   "quality": 2,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 28,
+   "bind": "equip",
+   "stats": {
+    "armor": 91,
+    "stamina": 5,
+    "strength": 4
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 165,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       3575,
+       "Iron Bar",
+       6
+      ],
+      [
+       2605,
+       "Green Dye",
+       1
+      ]
+     ]
     }
    ]
   },
@@ -26641,6 +27542,73 @@
     }
    ]
   },
+  "4237": {
+   "name": "Handstitched Leather Belt",
+   "quality": 2,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 5,
+   "bind": "equip",
+   "stats": {
+    "armor": 31,
+    "strength": 1
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Leatherworking",
+     "skill": 25,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2318,
+       "Light Leather",
+       6
+      ],
+      [
+       2320,
+       "Coarse Thread",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  "4239": {
+   "name": "Embossed Leather Gloves",
+   "quality": 2,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 8,
+   "bind": "equip",
+   "stats": {
+    "agility": 1,
+    "armor": 41,
+    "stamina": 1
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Leatherworking",
+     "skill": 55,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2318,
+       "Light Leather",
+       3
+      ],
+      [
+       2320,
+       "Coarse Thread",
+       2
+      ]
+     ]
+    }
+   ]
+  },
   "4242": {
    "name": "Embossed Leather Pants",
    "quality": 2,
@@ -26750,6 +27718,40 @@
        4231,
        "Cured Light Hide",
        2
+      ],
+      [
+       2320,
+       "Coarse Thread",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  "4246": {
+   "name": "Fine Leather Belt",
+   "quality": 2,
+   "equip": "INVTYPE_WAIST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 11,
+   "bind": "equip",
+   "stats": {
+    "agility": 2,
+    "armor": 40,
+    "stamina": 2
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Leatherworking",
+     "skill": 80,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2318,
+       "Light Leather",
+       6
       ],
       [
        2320,
@@ -27506,6 +28508,77 @@
     }
    ]
   },
+  "4307": {
+   "name": "Heavy Linen Gloves",
+   "quality": 2,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 5,
+   "bind": "equip",
+   "stats": {
+    "armor": 12,
+    "spell_power": 1
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "skill": 35,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2996,
+       "Bolt of Linen Cloth",
+       2
+      ],
+      [
+       2320,
+       "Coarse Thread",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  "4308": {
+   "name": "Green Linen Bracers",
+   "quality": 2,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 7,
+   "bind": "equip",
+   "stats": {
+    "armor": 10,
+    "spirit": 1
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "skill": 60,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2996,
+       "Bolt of Linen Cloth",
+       3
+      ],
+      [
+       2320,
+       "Coarse Thread",
+       2
+      ],
+      [
+       2605,
+       "Green Dye",
+       1
+      ]
+     ]
+    }
+   ]
+  },
   "4309": {
    "name": "Handstitched Linen Britches",
    "quality": 2,
@@ -27694,6 +28767,81 @@
       [
        2604,
        "Red Dye",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  "4314": {
+   "name": "Double-Stitched Woolen Shoulders",
+   "quality": 2,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 17,
+   "bind": "equip",
+   "stats": {
+    "armor": 27,
+    "spell_power": 4,
+    "stamina": 4
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "skill": 110,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2997,
+       "Bolt of Woolen Cloth",
+       3
+      ],
+      [
+       2321,
+       "Fine Thread",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  "4315": {
+   "name": "Reinforced Woolen Shoulders",
+   "quality": 2,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 19,
+   "bind": "equip",
+   "stats": {
+    "armor": 28,
+    "intellect": 4,
+    "spell_power": 5
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "skill": 120,
+     "recipe": "pattern",
+     "pattern_item": 4347,
+     "pattern_from": "Pattern: Reinforced Woolen Shoulders: a drop",
+     "reagents": [
+      [
+       2997,
+       "Bolt of Woolen Cloth",
+       6
+      ],
+      [
+       2319,
+       "Medium Leather",
+       2
+      ],
+      [
+       2321,
+       "Fine Thread",
        2
       ]
      ]
@@ -28322,6 +29470,39 @@
        2324,
        "Bleach",
        2
+      ]
+     ]
+    }
+   ]
+  },
+  "4343": {
+   "name": "Brown Linen Pants",
+   "quality": 2,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 5,
+   "bind": "equip",
+   "stats": {
+    "armor": 17,
+    "spell_power": 1
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "skill": 30,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2996,
+       "Bolt of Linen Cloth",
+       2
+      ],
+      [
+       2320,
+       "Coarse Thread",
+       1
       ]
      ]
     }
@@ -32008,6 +33189,55 @@
     }
    ]
   },
+  "5110": {
+   "name": "Dalaran Wizard's Robe",
+   "quality": 1,
+   "equip": "INVTYPE_ROBE",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 13,
+   "bind": "none",
+   "stats": {
+    "armor": 30
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 11517,
+     "chance": 0.025,
+     "basis": "classic"
+    },
+    {
+     "kind": "drop",
+     "npc": 11519,
+     "chance": 0.025,
+     "basis": "classic"
+    }
+   ]
+  },
+  "5187": {
+   "name": "Rhahk'Zor's Hammer",
+   "quality": 3,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 5,
+   "level": 16,
+   "bind": "none",
+   "stats": {
+    "spell_power": 8,
+    "stamina": 8
+   },
+   "dps": 18.4,
+   "speed": 3.2,
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 644,
+     "chance": 0.95,
+     "basis": "classic"
+    }
+   ]
+  },
   "5191": {
    "name": "Cruel Barb",
    "quality": 3,
@@ -32032,7 +33262,7 @@
   },
   "5192": {
    "name": "Thief's Blade",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPON",
    "class_id": 2,
    "subclass_id": 7,
@@ -32059,7 +33289,7 @@
    "equip": "INVTYPE_CLOAK",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 20,
+   "level": 19,
    "bind": "pickup",
    "stats": {
     "agility": 5,
@@ -32077,7 +33307,7 @@
   },
   "5196": {
    "name": "Smite's Reaver",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPON",
    "class_id": 2,
    "subclass_id": 0,
@@ -32100,7 +33330,7 @@
   },
   "5197": {
    "name": "Cookie's Tenderizer",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPON",
    "class_id": 2,
    "subclass_id": 4,
@@ -32122,7 +33352,7 @@
   },
   "5199": {
    "name": "Smelting Pants",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_LEGS",
    "class_id": 4,
    "subclass_id": 2,
@@ -32144,11 +33374,11 @@
   },
   "5200": {
    "name": "Impaling Harpoon",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_2HWEAPON",
    "class_id": 2,
    "subclass_id": 6,
-   "level": 20,
+   "level": 17,
    "bind": "pickup",
    "stats": {
     "agility": 9,
@@ -32171,7 +33401,7 @@
    "equip": "INVTYPE_CHEST",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 19,
+   "level": 17,
    "bind": "pickup",
    "stats": {
     "armor": 40,
@@ -32185,6 +33415,26 @@
      "kind": "drop",
      "npc": 639,
      "chance": 0.3,
+     "basis": "classic"
+    }
+   ]
+  },
+  "5254": {
+   "name": "Rugged Spaulders",
+   "quality": 3,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 17,
+   "bind": "none",
+   "stats": {
+    "armor": 87
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 3914,
+     "chance": 1.0,
      "basis": "classic"
     }
    ]
@@ -32842,7 +34092,7 @@
    "equip": "INVTYPE_SHIELD",
    "class_id": 4,
    "subclass_id": 6,
-   "level": 15,
+   "level": 17,
    "bind": "pickup",
    "stats": {
     "agility": 2,
@@ -32861,11 +34111,11 @@
   },
   "5444": {
    "name": "Miner's Cape",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_CLOAK",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 14,
+   "level": 17,
    "bind": "pickup",
    "stats": {
     "armor": 20,
@@ -33021,7 +34271,7 @@
    "equip": "INVTYPE_HEAD",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 35,
+   "level": 39,
    "bind": "equip",
    "stats": {
     "armor": 47,
@@ -33242,6 +34492,46 @@
      "kind": "quest",
      "quest": 741,
      "choice": true
+    }
+   ]
+  },
+  "5739": {
+   "name": "Barbaric Harness",
+   "quality": 2,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 33,
+   "bind": "equip",
+   "stats": {
+    "agility": 8,
+    "armor": 106,
+    "stamina": 8,
+    "strength": 7
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Leatherworking",
+     "skill": 190,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       4234,
+       "Heavy Leather",
+       14
+      ],
+      [
+       2321,
+       "Fine Thread",
+       2
+      ],
+      [
+       7071,
+       "Iron Buckle",
+       1
+      ]
+     ]
     }
    ]
   },
@@ -33916,9 +35206,48 @@
     }
    ]
   },
+  "5966": {
+   "name": "Guardian Gloves",
+   "quality": 2,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 33,
+   "bind": "equip",
+   "stats": {
+    "armor": 66,
+    "intellect": 8,
+    "spell_power": 8
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Leatherworking",
+     "skill": 190,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       4234,
+       "Heavy Leather",
+       4
+      ],
+      [
+       4236,
+       "Cured Heavy Hide",
+       1
+      ],
+      [
+       4291,
+       "Silken Thread",
+       1
+      ]
+     ]
+    }
+   ]
+  },
   "5970": {
    "name": "Serpent Gloves",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HAND",
    "class_id": 4,
    "subclass_id": 1,
@@ -33935,6 +35264,40 @@
      "npc": 3673,
      "chance": 0.25,
      "basis": "classic"
+    }
+   ]
+  },
+  "6040": {
+   "name": "Golden Scale Bracers",
+   "quality": 2,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 32,
+   "bind": "equip",
+   "stats": {
+    "armor": 96,
+    "stamina": 5,
+    "strength": 6
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 185,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       3859,
+       "Steel Bar",
+       5
+      ],
+      [
+       3486,
+       "Heavy Grinding Stone",
+       2
+      ]
+     ]
     }
    ]
   },
@@ -34146,6 +35509,26 @@
     }
    ]
   },
+  "6189": {
+   "name": "Durable Chain Shoulders",
+   "quality": 2,
+   "equip": "INVTYPE_SHOULDER",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 0,
+   "bind": "pickup",
+   "stats": {
+    "armor": 135,
+    "stamina": 6
+   },
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 256,
+     "choice": true
+    }
+   ]
+  },
   "6191": {
    "name": "Kimbra Boots",
    "quality": 2,
@@ -34188,6 +35571,45 @@
     }
    ]
   },
+  "6214": {
+   "name": "Heavy Copper Maul",
+   "quality": 2,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 5,
+   "level": 11,
+   "bind": "equip",
+   "stats": {
+    "strength": 4
+   },
+   "dps": 10.8,
+   "speed": 3.3,
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 65,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2840,
+       "Copper Bar",
+       12
+      ],
+      [
+       2880,
+       "Weak Flux",
+       2
+      ],
+      [
+       2318,
+       "Light Leather",
+       2
+      ]
+     ]
+    }
+   ]
+  },
   "6223": {
    "name": "Crest of Darkshire",
    "quality": 2,
@@ -34211,11 +35633,11 @@
   },
   "6226": {
    "name": "Bloody Apron",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_ROBE",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 18,
+   "level": 19,
    "bind": "pickup",
    "stats": {
     "armor": 42,
@@ -34574,7 +35996,7 @@
   },
   "6314": {
    "name": "Wolfmaster Cape",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_CLOAK",
    "class_id": 4,
    "subclass_id": 1,
@@ -34596,7 +36018,7 @@
   },
   "6319": {
    "name": "Girdle of the Blindwatcher",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WAIST",
    "class_id": 4,
    "subclass_id": 2,
@@ -34622,7 +36044,7 @@
    "equip": "INVTYPE_SHIELD",
    "class_id": 4,
    "subclass_id": 6,
-   "level": 23,
+   "level": 21,
    "bind": "pickup",
    "stats": {
     "armor": 585,
@@ -34663,11 +36085,11 @@
   },
   "6323": {
    "name": "Baron's Scepter",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPONMAINHAND",
    "class_id": 2,
    "subclass_id": 4,
-   "level": 20,
+   "level": 21,
    "bind": "pickup",
    "stats": {
     "stamina": 3,
@@ -34690,7 +36112,7 @@
    "equip": "INVTYPE_ROBE",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 24,
+   "level": 23,
    "bind": "pickup",
    "stats": {
     "armor": 46,
@@ -34732,11 +36154,11 @@
   },
   "6340": {
    "name": "Fenrus' Hide",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_CLOAK",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 21,
+   "level": 22,
    "bind": "pickup",
    "stats": {
     "agility": 4,
@@ -34749,6 +36171,40 @@
      "npc": 4274,
      "chance": 0.7,
      "basis": "classic"
+    }
+   ]
+  },
+  "6350": {
+   "name": "Rough Bronze Boots",
+   "quality": 2,
+   "equip": "INVTYPE_FEET",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 13,
+   "bind": "equip",
+   "stats": {
+    "armor": 111,
+    "stamina": 3,
+    "strength": 2
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 95,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2841,
+       "Bronze Bar",
+       6
+      ],
+      [
+       3470,
+       "Rough Grinding Stone",
+       6
+      ]
+     ]
     }
    ]
   },
@@ -35001,7 +36457,7 @@
    "equip": "INVTYPE_WAIST",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 24,
+   "level": 23,
    "bind": "pickup",
    "stats": {
     "agility": 2,
@@ -35968,13 +37424,35 @@
     }
    ]
   },
+  "6447": {
+   "name": "Worn Turtle Shell Shield",
+   "quality": 3,
+   "equip": "INVTYPE_SHIELD",
+   "class_id": 4,
+   "subclass_id": 6,
+   "level": 16,
+   "bind": "none",
+   "stats": {
+    "armor": 530,
+    "block_value": 9,
+    "mp5": 2
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 3653,
+     "chance": 0.9,
+     "basis": "classic"
+    }
+   ]
+  },
   "6449": {
    "name": "Glowing Lizardscale Cloak",
    "quality": 3,
    "equip": "INVTYPE_CLOAK",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 17,
+   "level": 18,
    "bind": "pickup",
    "stats": {
     "agility": 6,
@@ -35991,7 +37469,7 @@
   },
   "6459": {
    "name": "Savage Trodders",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_FEET",
    "class_id": 4,
    "subclass_id": 3,
@@ -36016,7 +37494,7 @@
    "equip": "INVTYPE_WAIST",
    "class_id": 4,
    "subclass_id": 3,
-   "level": 19,
+   "level": 17,
    "bind": "pickup",
    "stats": {
     "agility": 3,
@@ -36034,7 +37512,7 @@
   },
   "6465": {
    "name": "Robe of the Moccasin",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_ROBE",
    "class_id": 4,
    "subclass_id": 1,
@@ -36205,7 +37683,7 @@
   },
   "6473": {
    "name": "Armor of the Fang",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_CHEST",
    "class_id": 4,
    "subclass_id": 2,
@@ -36645,11 +38123,11 @@
   },
   "6629": {
    "name": "Sporid Cape",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_CLOAK",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 18,
+   "level": 17,
    "bind": "pickup",
    "stats": {
     "armor": 20,
@@ -36670,7 +38148,7 @@
    "equip": "INVTYPE_SHIELD",
    "class_id": 4,
    "subclass_id": 6,
-   "level": 20,
+   "level": 19,
    "bind": "pickup",
    "stats": {
     "armor": 547,
@@ -36689,11 +38167,11 @@
   },
   "6632": {
    "name": "Feyscale Cloak",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_CLOAK",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 15,
+   "level": 16,
    "bind": "pickup",
    "stats": {
     "armor": 19,
@@ -36711,7 +38189,7 @@
   },
   "6633": {
    "name": "Butcher's Slicer",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPON",
    "class_id": 2,
    "subclass_id": 7,
@@ -36734,11 +38212,11 @@
   },
   "6641": {
    "name": "Haunting Blade",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_2HWEAPON",
    "class_id": 2,
    "subclass_id": 8,
-   "level": 21,
+   "level": 22,
    "bind": "pickup",
    "stats": {
     "spell_damage": 11,
@@ -36761,7 +38239,7 @@
    "equip": "INVTYPE_CHEST",
    "class_id": 4,
    "subclass_id": 3,
-   "level": 20,
+   "level": 22,
    "bind": "pickup",
    "stats": {
     "armor": 208,
@@ -37024,7 +38502,7 @@
   },
   "6682": {
    "name": "Death Speaker Robes",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_ROBE",
    "class_id": 4,
    "subclass_id": 1,
@@ -37048,11 +38526,11 @@
   },
   "6685": {
    "name": "Death Speaker Mantle",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_SHOULDER",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 25,
+   "level": 27,
    "bind": "pickup",
    "stats": {
     "armor": 37,
@@ -37070,11 +38548,11 @@
   },
   "6686": {
    "name": "Tusken Helm",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HEAD",
    "class_id": 4,
    "subclass_id": 3,
-   "level": 28,
+   "level": 29,
    "bind": "pickup",
    "stats": {
     "armor": 308,
@@ -37114,11 +38592,11 @@
   },
   "6688": {
    "name": "Whisperwind Headdress",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HEAD",
    "class_id": 4,
    "subclass_id": 2,
-   "level": 27,
+   "level": 29,
    "bind": "pickup",
    "stats": {
     "armor": 89,
@@ -37137,7 +38615,7 @@
   },
   "6690": {
    "name": "Ferine Leggings",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_LEGS",
    "class_id": 4,
    "subclass_id": 2,
@@ -37163,7 +38641,7 @@
    "equip": "INVTYPE_WEAPON",
    "class_id": 2,
    "subclass_id": 0,
-   "level": 31,
+   "level": 30,
    "bind": "pickup",
    "unique": true,
    "stats": {
@@ -37187,7 +38665,7 @@
    "equip": "INVTYPE_FINGER",
    "class_id": 4,
    "subclass_id": 0,
-   "level": 31,
+   "level": 30,
    "bind": "pickup",
    "unique": true,
    "stats": {
@@ -37209,7 +38687,7 @@
    "equip": "INVTYPE_SHIELD",
    "class_id": 4,
    "subclass_id": 6,
-   "level": 31,
+   "level": 30,
    "bind": "pickup",
    "stats": {
     "armor": 757,
@@ -37233,7 +38711,7 @@
    "equip": "INVTYPE_NECK",
    "class_id": 4,
    "subclass_id": 0,
-   "level": 27,
+   "level": 29,
    "bind": "pickup",
    "stats": {
     "spell_power": 5,
@@ -37254,7 +38732,7 @@
    "equip": "INVTYPE_SHOULDER",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 27,
+   "level": 29,
    "bind": "pickup",
    "stats": {
     "agility": 3,
@@ -38037,6 +39515,45 @@
     }
    ]
   },
+  "6787": {
+   "name": "White Woolen Dress",
+   "quality": 2,
+   "equip": "INVTYPE_ROBE",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 17,
+   "bind": "equip",
+   "stats": {
+    "armor": 36,
+    "spirit": 4,
+    "stamina": 5
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "skill": 110,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2997,
+       "Bolt of Woolen Cloth",
+       3
+      ],
+      [
+       2324,
+       "Bleach",
+       4
+      ],
+      [
+       2321,
+       "Fine Thread",
+       1
+      ]
+     ]
+    }
+   ]
+  },
   "6788": {
    "name": "Kolkar Hunter's Belt",
    "quality": 2,
@@ -38338,7 +39855,7 @@
   },
   "6832": {
    "name": "Cloak of Blight",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_CLOAK",
    "class_id": 4,
    "subclass_id": 1,
@@ -38381,7 +39898,7 @@
   },
   "6902": {
    "name": "Bands of Serra'kis",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WRIST",
    "class_id": 4,
    "subclass_id": 2,
@@ -38403,7 +39920,7 @@
   },
   "6903": {
    "name": "Gaze Dreamer Pants",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_LEGS",
    "class_id": 4,
    "subclass_id": 1,
@@ -38425,7 +39942,7 @@
   },
   "6905": {
    "name": "Reef Axe",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_2HWEAPON",
    "class_id": 2,
    "subclass_id": 1,
@@ -38475,7 +39992,7 @@
    "equip": "INVTYPE_CHEST",
    "class_id": 4,
    "subclass_id": 3,
-   "level": 20,
+   "level": 22,
    "bind": "pickup",
    "stats": {
     "armor": 248
@@ -38491,11 +40008,11 @@
   },
   "6908": {
    "name": "Ghamoo-ra's Bind",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WAIST",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 20,
+   "level": 22,
    "bind": "pickup",
    "stats": {
     "armor": 25,
@@ -38540,7 +40057,7 @@
    "equip": "INVTYPE_LEGS",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 26,
+   "level": 24,
    "bind": "pickup",
    "stats": {
     "armor": 41,
@@ -38563,7 +40080,7 @@
    "equip": "INVTYPE_WAIST",
    "class_id": 4,
    "subclass_id": 2,
-   "level": 26,
+   "level": 25,
    "bind": "pickup",
    "stats": {
     "armor": 58,
@@ -38804,6 +40321,45 @@
     }
    ]
   },
+  "7048": {
+   "name": "Azure Silk Hood",
+   "quality": 2,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 24,
+   "bind": "equip",
+   "stats": {
+    "armor": 34,
+    "frost_damage": 10,
+    "stamina": 8
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "skill": 145,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       4305,
+       "Bolt of Silk Cloth",
+       2
+      ],
+      [
+       6260,
+       "Blue Dye",
+       2
+      ],
+      [
+       2321,
+       "Fine Thread",
+       1
+      ]
+     ]
+    }
+   ]
+  },
   "7049": {
    "name": "Truefaith Gloves",
    "quality": 2,
@@ -38846,6 +40402,40 @@
        2321,
        "Fine Thread",
        1
+      ]
+     ]
+    }
+   ]
+  },
+  "7050": {
+   "name": "Silk Headband",
+   "quality": 2,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 27,
+   "bind": "equip",
+   "stats": {
+    "armor": 36,
+    "spell_power": 9,
+    "stamina": 8
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "skill": 160,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       4305,
+       "Bolt of Silk Cloth",
+       3
+      ],
+      [
+       2321,
+       "Fine Thread",
+       2
       ]
      ]
     }
@@ -39162,6 +40752,45 @@
     }
    ]
   },
+  "7058": {
+   "name": "Crimson Silk Vest",
+   "quality": 2,
+   "equip": "INVTYPE_CHEST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 32,
+   "bind": "equip",
+   "stats": {
+    "armor": 49,
+    "intellect": 10,
+    "spell_power": 12
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "skill": 185,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       4305,
+       "Bolt of Silk Cloth",
+       4
+      ],
+      [
+       2604,
+       "Red Dye",
+       2
+      ],
+      [
+       2321,
+       "Fine Thread",
+       2
+      ]
+     ]
+    }
+   ]
+  },
   "7059": {
    "name": "Crimson Silk Shoulders",
    "quality": 2,
@@ -39296,6 +40925,45 @@
        7071,
        "Iron Buckle",
        1
+      ],
+      [
+       4291,
+       "Silken Thread",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  "7062": {
+   "name": "Crimson Silk Pantaloons",
+   "quality": 2,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 34,
+   "bind": "equip",
+   "stats": {
+    "armor": 45,
+    "intellect": 13,
+    "spell_power": 8
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "skill": 195,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       4305,
+       "Bolt of Silk Cloth",
+       4
+      ],
+      [
+       2604,
+       "Red Dye",
+       2
       ],
       [
        4291,
@@ -39713,6 +41381,40 @@
        2320,
        "Coarse Thread",
        5
+      ]
+     ]
+    }
+   ]
+  },
+  "7281": {
+   "name": "Light Leather Bracers",
+   "quality": 2,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 2,
+   "level": 9,
+   "bind": "equip",
+   "stats": {
+    "agility": 1,
+    "armor": 30,
+    "strength": 1
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Leatherworking",
+     "skill": 70,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2318,
+       "Light Leather",
+       6
+      ],
+      [
+       2320,
+       "Coarse Thread",
+       4
       ]
      ]
     }
@@ -40835,7 +42537,7 @@
   },
   "7684": {
    "name": "Bloodmage Mantle",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_SHOULDER",
    "class_id": 4,
    "subclass_id": 1,
@@ -40861,7 +42563,7 @@
    "equip": "INVTYPE_HOLDABLE",
    "class_id": 4,
    "subclass_id": 0,
-   "level": 33,
+   "level": 32,
    "bind": "pickup",
    "stats": {
     "spell_power": 14
@@ -41196,7 +42898,7 @@
   },
   "7746": {
    "name": "Explorers' League Commendation",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_NECK",
    "class_id": 4,
    "subclass_id": 0,
@@ -41215,7 +42917,7 @@
   },
   "7747": {
    "name": "Vile Protector",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_SHIELD",
    "class_id": 4,
    "subclass_id": 6,
@@ -41239,7 +42941,7 @@
   },
   "7749": {
    "name": "Omega Orb",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HOLDABLE",
    "class_id": 4,
    "subclass_id": 0,
@@ -41302,11 +43004,11 @@
   },
   "7756": {
    "name": "Dog Training Gloves",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HAND",
    "class_id": 4,
    "subclass_id": 2,
-   "level": 29,
+   "level": 31,
    "bind": "pickup",
    "stats": {
     "armor": 71,
@@ -41397,7 +43099,7 @@
    "class_id": 4,
    "subclass_id": 3,
    "level": 27,
-   "bind": "none",
+   "bind": "equip",
    "stats": {
     "armor": 204,
     "strength": 12
@@ -41677,6 +43379,40 @@
        1705,
        "Lesser Moonstone",
        2
+      ]
+     ]
+    }
+   ]
+  },
+  "7922": {
+   "name": "Steel Plate Helm",
+   "quality": 2,
+   "equip": "INVTYPE_HEAD",
+   "class_id": 4,
+   "subclass_id": 4,
+   "level": 40,
+   "bind": "equip",
+   "stats": {
+    "armor": 310,
+    "stamina": 12,
+    "strength": 12
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 215,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       3859,
+       "Steel Bar",
+       14
+      ],
+      [
+       7966,
+       "Solid Grinding Stone",
+       1
       ]
      ]
     }
@@ -42691,6 +44427,170 @@
        4304,
        "Thick Leather",
        4
+      ]
+     ]
+    }
+   ]
+  },
+  "7955": {
+   "name": "Copper Claymore",
+   "quality": 2,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 8,
+   "level": 6,
+   "bind": "equip",
+   "stats": {
+    "stamina": 1,
+    "strength": 1
+   },
+   "dps": 7.7,
+   "speed": 3.3,
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 30,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2840,
+       "Copper Bar",
+       10
+      ],
+      [
+       2880,
+       "Weak Flux",
+       2
+      ],
+      [
+       3470,
+       "Rough Grinding Stone",
+       1
+      ],
+      [
+       2318,
+       "Light Leather",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  "7956": {
+   "name": "Bronze Warhammer",
+   "quality": 2,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 5,
+   "level": 20,
+   "bind": "equip",
+   "stats": {
+    "stamina": 6,
+    "strength": 6
+   },
+   "dps": 16.9,
+   "speed": 3.5,
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 125,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2841,
+       "Bronze Bar",
+       8
+      ],
+      [
+       3466,
+       "Strong Flux",
+       1
+      ],
+      [
+       2319,
+       "Medium Leather",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  "7957": {
+   "name": "Bronze Greatsword",
+   "quality": 2,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 8,
+   "level": 21,
+   "bind": "equip",
+   "stats": {
+    "spell_power": 7,
+    "stamina": 6
+   },
+   "dps": 17.5,
+   "speed": 3.4,
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 130,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2841,
+       "Bronze Bar",
+       12
+      ],
+      [
+       3466,
+       "Strong Flux",
+       2
+      ],
+      [
+       2319,
+       "Medium Leather",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  "7958": {
+   "name": "Bronze Battle Axe",
+   "quality": 2,
+   "equip": "INVTYPE_2HWEAPON",
+   "class_id": 2,
+   "subclass_id": 1,
+   "level": 22,
+   "bind": "equip",
+   "stats": {
+    "strength": 10
+   },
+   "dps": 18.3,
+   "speed": 3.3,
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Blacksmithing",
+     "skill": 135,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2841,
+       "Bronze Bar",
+       14
+      ],
+      [
+       3466,
+       "Strong Flux",
+       1
+      ],
+      [
+       2319,
+       "Medium Leather",
+       2
       ]
      ]
     }
@@ -47505,7 +49405,7 @@
    "equip": "INVTYPE_WEAPON",
    "class_id": 2,
    "subclass_id": 7,
-   "level": 44,
+   "level": 45,
    "bind": "pickup",
    "unique": true,
    "stats": {},
@@ -47594,11 +49494,11 @@
   },
   "9398": {
    "name": "Worn Running Boots",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_FEET",
    "class_id": 4,
    "subclass_id": 2,
-   "level": 35,
+   "level": 37,
    "bind": "none",
    "stats": {
     "agility": 13,
@@ -47660,6 +49560,30 @@
     }
    ]
   },
+  "9403": {
+   "name": "Battered Viking Shield",
+   "quality": 3,
+   "equip": "INVTYPE_SHIELD",
+   "class_id": 4,
+   "subclass_id": 6,
+   "level": 37,
+   "bind": "none",
+   "stats": {
+    "armor": 1287,
+    "block_value": 22,
+    "spell_damage": 5,
+    "spell_healing": 13,
+    "spirit": 10
+   },
+   "sources": [
+    {
+     "kind": "drop",
+     "npc": 6908,
+     "chance": 0.5,
+     "basis": "classic"
+    }
+   ]
+  },
   "9404": {
    "name": "Olaf's All Purpose Shield",
    "quality": 3,
@@ -47710,11 +49634,11 @@
   },
   "9411": {
    "name": "Rockshard Pauldrons",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_SHOULDER",
    "class_id": 4,
    "subclass_id": 3,
-   "level": 40,
+   "level": 41,
    "bind": "pickup",
    "stats": {
     "armor": 209,
@@ -47757,11 +49681,11 @@
   },
   "9414": {
    "name": "Oilskin Leggings",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_LEGS",
    "class_id": 4,
    "subclass_id": 2,
-   "level": 41,
+   "level": 42,
    "bind": "pickup",
    "stats": {
     "agility": 18,
@@ -47862,11 +49786,11 @@
   },
   "9419": {
    "name": "Galgann's Firehammer",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPON",
    "class_id": 2,
    "subclass_id": 4,
-   "level": 41,
+   "level": 42,
    "bind": "pickup",
    "stats": {
     "spell_power": 54
@@ -48003,11 +49927,11 @@
   },
   "9448": {
    "name": "Spidertank Oilrag",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WRIST",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 28,
+   "level": 29,
    "bind": "pickup",
    "stats": {
     "armor": 22,
@@ -48051,11 +49975,11 @@
   },
   "9450": {
    "name": "Gnomebot Operating Boots",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_FEET",
    "class_id": 4,
    "subclass_id": 2,
-   "level": 28,
+   "level": 29,
    "bind": "pickup",
    "stats": {
     "armor": 76,
@@ -48126,7 +50050,7 @@
    "equip": "INVTYPE_SHIELD",
    "class_id": 4,
    "subclass_id": 6,
-   "level": 32,
+   "level": 31,
    "bind": "pickup",
    "stats": {
     "armor": 776,
@@ -48151,7 +50075,7 @@
    "equip": "INVTYPE_2HWEAPON",
    "class_id": 2,
    "subclass_id": 1,
-   "level": 32,
+   "level": 31,
    "bind": "pickup",
    "stats": {
     "intellect": 4,
@@ -48222,7 +50146,7 @@
    "equip": "INVTYPE_HEAD",
    "class_id": 4,
    "subclass_id": 2,
-   "level": 45,
+   "level": 44,
    "bind": "pickup",
    "stats": {
     "armor": 117,
@@ -48246,7 +50170,7 @@
    "equip": "INVTYPE_HEAD",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 32,
+   "level": 31,
    "bind": "pickup",
    "stats": {
     "armor": 43,
@@ -48989,7 +50913,7 @@
    "equip": "INVTYPE_WEAPONMAINHAND",
    "class_id": 2,
    "subclass_id": 4,
-   "level": 43,
+   "level": 45,
    "bind": "pickup",
    "stats": {},
    "dps": 33.3,
@@ -49012,7 +50936,7 @@
    "equip": "INVTYPE_NECK",
    "class_id": 4,
    "subclass_id": 0,
-   "level": 43,
+   "level": 45,
    "bind": "pickup",
    "stats": {
     "stamina": 14
@@ -51036,6 +52960,40 @@
     }
    ]
   },
+  "10047": {
+   "name": "Simple Kilt",
+   "quality": 2,
+   "equip": "INVTYPE_LEGS",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 10,
+   "bind": "equip",
+   "stats": {
+    "armor": 24,
+    "spell_power": 2,
+    "stamina": 3
+   },
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "skill": 75,
+     "recipe": "trainer",
+     "reagents": [
+      [
+       2996,
+       "Bolt of Linen Cloth",
+       4
+      ],
+      [
+       2321,
+       "Fine Thread",
+       1
+      ]
+     ]
+    }
+   ]
+  },
   "10048": {
    "name": "Colorful Kilt",
    "quality": 2,
@@ -51083,7 +53041,7 @@
    "equip": "INVTYPE_LEGS",
    "class_id": 4,
    "subclass_id": 3,
-   "level": 38,
+   "level": 39,
    "bind": "pickup",
    "stats": {
     "armor": 236,
@@ -51343,7 +53301,7 @@
    "equip": "INVTYPE_CHEST",
    "class_id": 4,
    "subclass_id": 2,
-   "level": 19,
+   "level": 17,
    "bind": "pickup",
    "stats": {
     "agility": 3,
@@ -51365,11 +53323,11 @@
   },
   "10402": {
    "name": "Blackened Defias Boots",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_FEET",
    "class_id": 4,
    "subclass_id": 2,
-   "level": 13,
+   "level": 15,
    "bind": "equip",
    "stats": {
     "agility": 6,
@@ -51391,7 +53349,7 @@
   },
   "10403": {
    "name": "Blackened Defias Belt",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WAIST",
    "class_id": 4,
    "subclass_id": 2,
@@ -51419,7 +53377,7 @@
    "equip": "INVTYPE_LEGS",
    "class_id": 4,
    "subclass_id": 2,
-   "level": 18,
+   "level": 17,
    "bind": "pickup",
    "stats": {
     "agility": 9,
@@ -51441,11 +53399,11 @@
   },
   "10411": {
    "name": "Footpads of the Fang",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_FEET",
    "class_id": 4,
    "subclass_id": 2,
-   "level": 18,
+   "level": 17,
    "bind": "pickup",
    "stats": {
     "agility": 6,
@@ -52902,7 +54860,7 @@
    "equip": "INVTYPE_2HWEAPON",
    "class_id": 2,
    "subclass_id": 8,
-   "level": 35,
+   "level": 37,
    "bind": "pickup",
    "stats": {
     "stamina": 7,
@@ -52925,7 +54883,7 @@
    "equip": "INVTYPE_ROBE",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 39,
+   "level": 38,
    "bind": "pickup",
    "stats": {
     "armor": 62,
@@ -52992,7 +54950,7 @@
   },
   "10765": {
    "name": "Bonefingers",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HAND",
    "class_id": 4,
    "subclass_id": 2,
@@ -53125,11 +55083,11 @@
   },
   "10772": {
    "name": "Glutton's Cleaver",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPON",
    "class_id": 2,
    "subclass_id": 0,
-   "level": 36,
+   "level": 37,
    "bind": "pickup",
    "stats": {},
    "dps": 28.8,
@@ -53269,7 +55227,7 @@
   },
   "10803": {
    "name": "Blade of the Wretched",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPONMAINHAND",
    "class_id": 2,
    "subclass_id": 7,
@@ -53292,7 +55250,7 @@
   },
   "10804": {
    "name": "Fist of the Damned",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPON",
    "class_id": 2,
    "subclass_id": 4,
@@ -53317,7 +55275,7 @@
   },
   "10805": {
    "name": "Eater of the Dead",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPONMAINHAND",
    "class_id": 2,
    "subclass_id": 0,
@@ -53689,11 +55647,11 @@
   },
   "11121": {
    "name": "Darkwater Talwar",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPONMAINHAND",
    "class_id": 2,
    "subclass_id": 7,
-   "level": 21,
+   "level": 22,
    "bind": "pickup",
    "stats": {},
    "dps": 17.0,
@@ -53924,7 +55882,7 @@
   },
   "11265": {
    "name": "Cragwood Maul",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_2HWEAPON",
    "class_id": 2,
    "subclass_id": 5,
@@ -53993,11 +55951,11 @@
   },
   "11311": {
    "name": "Emberscale Cape",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_CLOAK",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 41,
+   "level": 42,
    "bind": "pickup",
    "stats": {
     "armor": 34,
@@ -55722,7 +57680,7 @@
   },
   "11902": {
    "name": "Linken's Sword of Mastery",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPONMAINHAND",
    "class_id": 2,
    "subclass_id": 7,
@@ -55744,7 +57702,7 @@
   },
   "11904": {
    "name": "Spirit of Aquementas",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HOLDABLE",
    "class_id": 4,
    "subclass_id": 0,
@@ -56304,7 +58262,7 @@
   },
   "12018": {
    "name": "Conservator Helm",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HEAD",
    "class_id": 4,
    "subclass_id": 3,
@@ -56325,7 +58283,7 @@
   },
   "12021": {
    "name": "Shieldplate Sabatons",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_FEET",
    "class_id": 4,
    "subclass_id": 4,
@@ -56367,7 +58325,7 @@
   },
   "12041": {
    "name": "Windshear Leggings",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_LEGS",
    "class_id": 4,
    "subclass_id": 2,
@@ -56935,7 +58893,7 @@
   },
   "12185": {
    "name": "Bloodsail Admiral's Hat",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HEAD",
    "class_id": 4,
    "subclass_id": 1,
@@ -64526,7 +66484,7 @@
    "equip": "INVTYPE_SHIELD",
    "class_id": 4,
    "subclass_id": 6,
-   "level": 15,
+   "level": 18,
    "bind": "pickup",
    "stats": {
     "armor": 528,
@@ -65074,7 +67032,7 @@
    "equip": "INVTYPE_CHEST",
    "class_id": 4,
    "subclass_id": 4,
-   "level": 54,
+   "level": 55,
    "bind": "pickup",
    "stats": {
     "armor": 627,
@@ -65097,7 +67055,7 @@
    "equip": "INVTYPE_HAND",
    "class_id": 4,
    "subclass_id": 2,
-   "level": 54,
+   "level": 55,
    "bind": "pickup",
    "stats": {
     "armor": 106,
@@ -65120,7 +67078,7 @@
    "equip": "INVTYPE_CLOAK",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 56,
+   "level": 57,
    "bind": "pickup",
    "stats": {
     "agility": 8,
@@ -65316,7 +67274,7 @@
   },
   "13525": {
    "name": "Darkbind Fingers",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HAND",
    "class_id": 4,
    "subclass_id": 1,
@@ -65339,7 +67297,7 @@
   },
   "13526": {
    "name": "Flamescarred Girdle",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WAIST",
    "class_id": 4,
    "subclass_id": 2,
@@ -65361,7 +67319,7 @@
   },
   "13527": {
    "name": "Lavawalker Greaves",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_FEET",
    "class_id": 4,
    "subclass_id": 4,
@@ -65383,7 +67341,7 @@
   },
   "13528": {
    "name": "Twilight Void Bracers",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WRIST",
    "class_id": 4,
    "subclass_id": 3,
@@ -65428,7 +67386,7 @@
   },
   "13530": {
    "name": "Fangdrip Runners",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_FEET",
    "class_id": 4,
    "subclass_id": 1,
@@ -65450,7 +67408,7 @@
   },
   "13531": {
    "name": "Crypt Stalker Leggings",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_LEGS",
    "class_id": 4,
    "subclass_id": 2,
@@ -65472,7 +67430,7 @@
   },
   "13532": {
    "name": "Darkspinner Claws",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HAND",
    "class_id": 4,
    "subclass_id": 3,
@@ -65494,7 +67452,7 @@
   },
   "13533": {
    "name": "Acid-etched Pauldrons",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_SHOULDER",
    "class_id": 4,
    "subclass_id": 4,
@@ -65516,7 +67474,7 @@
   },
   "13535": {
    "name": "Coldtouch Phantom Wraps",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_ROBE",
    "class_id": 4,
    "subclass_id": 1,
@@ -65538,7 +67496,7 @@
   },
   "13537": {
    "name": "Chillhide Bracers",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WRIST",
    "class_id": 4,
    "subclass_id": 2,
@@ -65560,7 +67518,7 @@
   },
   "13538": {
    "name": "Windshrieker Pauldrons",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_SHOULDER",
    "class_id": 4,
    "subclass_id": 3,
@@ -65582,7 +67540,7 @@
   },
   "13539": {
    "name": "Banshee's Touch",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HAND",
    "class_id": 4,
    "subclass_id": 4,
@@ -66320,7 +68278,7 @@
    "equip": "INVTYPE_FEET",
    "class_id": 4,
    "subclass_id": 2,
-   "level": 56,
+   "level": 57,
    "bind": "pickup",
    "stats": {
     "armor": 120,
@@ -67746,7 +69704,7 @@
   },
   "14145": {
    "name": "Cursed Felblade",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPONMAINHAND",
    "class_id": 2,
    "subclass_id": 7,
@@ -67769,7 +69727,7 @@
   },
   "14147": {
    "name": "Cavedweller Bracers",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WRIST",
    "class_id": 4,
    "subclass_id": 3,
@@ -67791,7 +69749,7 @@
   },
   "14148": {
    "name": "Crystalline Cuffs",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WRIST",
    "class_id": 4,
    "subclass_id": 1,
@@ -67813,7 +69771,7 @@
   },
   "14149": {
    "name": "Subterranean Cape",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_CLOAK",
    "class_id": 4,
    "subclass_id": 1,
@@ -67834,7 +69792,7 @@
   },
   "14150": {
    "name": "Robe of Evocation",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_ROBE",
    "class_id": 4,
    "subclass_id": 1,
@@ -79117,6 +81075,46 @@
     }
    ]
   },
+  "15401": {
+   "name": "Welldrip Gloves",
+   "quality": 2,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 0,
+   "bind": "pickup",
+   "stats": {
+    "armor": 16,
+    "intellect": 2
+   },
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 982,
+     "choice": true
+    }
+   ]
+  },
+  "15402": {
+   "name": "Noosegrip Gauntlets",
+   "quality": 2,
+   "equip": "INVTYPE_HAND",
+   "class_id": 4,
+   "subclass_id": 3,
+   "level": 0,
+   "bind": "pickup",
+   "stats": {
+    "armor": 85,
+    "strength": 2
+   },
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 982,
+     "choice": true
+    }
+   ]
+  },
   "15403": {
    "name": "Ridgeback Bracers",
    "quality": 2,
@@ -79289,7 +81287,7 @@
   },
   "15424": {
    "name": "Axe of Orgrimmar",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_2HWEAPON",
    "class_id": 2,
    "subclass_id": 1,
@@ -79311,7 +81309,7 @@
   },
   "15445": {
    "name": "Hammer of Orgrimmar",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPONMAINHAND",
    "class_id": 2,
    "subclass_id": 4,
@@ -84773,7 +86771,7 @@
   },
   "17508": {
    "name": "Forcestone Buckler",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_SHIELD",
    "class_id": 4,
    "subclass_id": 6,
@@ -84831,46 +86829,6 @@
     {
      "kind": "quest",
      "quest": 338
-    }
-   ]
-  },
-  "17690": {
-   "name": "Frostwolf Insignia Rank 1",
-   "quality": 2,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {},
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7161
-    }
-   ]
-  },
-  "17691": {
-   "name": "Stormpike Insignia Rank 1",
-   "quality": 2,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {},
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7162
     }
    ]
   },
@@ -85536,7 +87494,7 @@
   },
   "17750": {
    "name": "Chloromesh Girdle",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WAIST",
    "class_id": 4,
    "subclass_id": 1,
@@ -85557,7 +87515,7 @@
   },
   "17751": {
    "name": "Brusslehide Leggings",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_LEGS",
    "class_id": 4,
    "subclass_id": 2,
@@ -85923,234 +87881,6 @@
     }
    ]
   },
-  "17900": {
-   "name": "Stormpike Insignia Rank 2",
-   "quality": 2,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "health_regen": 9
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7168
-    }
-   ]
-  },
-  "17901": {
-   "name": "Stormpike Insignia Rank 3",
-   "quality": 2,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "dodge_rating": 12,
-    "health_regen": 9
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7169
-    }
-   ]
-  },
-  "17902": {
-   "name": "Stormpike Insignia Rank 4",
-   "quality": 3,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "dodge_rating": 12,
-    "health_regen": 18
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7170
-    }
-   ]
-  },
-  "17903": {
-   "name": "Stormpike Insignia Rank 5",
-   "quality": 3,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "dodge_rating": 12,
-    "health_regen": 25
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7171
-    }
-   ]
-  },
-  "17904": {
-   "name": "Stormpike Insignia Rank 6",
-   "quality": 4,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "dodge_rating": 24,
-    "health_regen": 30
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7172
-    }
-   ]
-  },
-  "17905": {
-   "name": "Frostwolf Insignia Rank 2",
-   "quality": 2,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "health_regen": 9
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7163
-    }
-   ]
-  },
-  "17906": {
-   "name": "Frostwolf Insignia Rank 3",
-   "quality": 2,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "dodge_rating": 12,
-    "health_regen": 9
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7164
-    }
-   ]
-  },
-  "17907": {
-   "name": "Frostwolf Insignia Rank 4",
-   "quality": 3,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "dodge_rating": 12,
-    "health_regen": 18
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7165
-    }
-   ]
-  },
-  "17908": {
-   "name": "Frostwolf Insignia Rank 5",
-   "quality": 3,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "dodge_rating": 12,
-    "health_regen": 25
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7166
-    }
-   ]
-  },
-  "17909": {
-   "name": "Frostwolf Insignia Rank 6",
-   "quality": 4,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "dodge_rating": 24,
-    "health_regen": 30
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7167
-    }
-   ]
-  },
   "17943": {
    "name": "Fist of Stone",
    "quality": 3,
@@ -86250,7 +87980,7 @@
    "equip": "INVTYPE_HAND",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 42,
+   "level": 43,
    "bind": "pickup",
    "unique": true,
    "stats": {
@@ -86444,7 +88174,7 @@
   },
   "18302": {
    "name": "Band of Vigor",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_FINGER",
    "class_id": 4,
    "subclass_id": 0,
@@ -86467,7 +88197,7 @@
   },
   "18305": {
    "name": "Breakwater Legguards",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_LEGS",
    "class_id": 4,
    "subclass_id": 4,
@@ -86489,7 +88219,7 @@
   },
   "18306": {
    "name": "Gloves of Shadowy Mist",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HAND",
    "class_id": 4,
    "subclass_id": 1,
@@ -86512,7 +88242,7 @@
   },
   "18307": {
    "name": "Riptide Shoes",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_FEET",
    "class_id": 4,
    "subclass_id": 1,
@@ -86534,7 +88264,7 @@
   },
   "18308": {
    "name": "Clever Hat",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HEAD",
    "class_id": 4,
    "subclass_id": 2,
@@ -86905,7 +88635,7 @@
   },
   "18345": {
    "name": "Murmuring Ring",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_FINGER",
    "class_id": 4,
    "subclass_id": 0,
@@ -86928,7 +88658,7 @@
   },
   "18346": {
    "name": "Threadbare Trousers",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_LEGS",
    "class_id": 4,
    "subclass_id": 1,
@@ -86953,7 +88683,7 @@
   },
   "18347": {
    "name": "Well Balanced Axe",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WEAPON",
    "class_id": 2,
    "subclass_id": 0,
@@ -86976,7 +88706,7 @@
   },
   "18349": {
    "name": "Gauntlets of Accuracy",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HAND",
    "class_id": 4,
    "subclass_id": 3,
@@ -86999,7 +88729,7 @@
   },
   "18350": {
    "name": "Amplifying Cloak",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_CLOAK",
    "class_id": 4,
    "subclass_id": 1,
@@ -87021,7 +88751,7 @@
   },
   "18351": {
    "name": "Magically Sealed Bracers",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WRIST",
    "class_id": 4,
    "subclass_id": 4,
@@ -87042,7 +88772,7 @@
   },
   "18352": {
    "name": "Petrified Bark Shield",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_SHIELD",
    "class_id": 4,
    "subclass_id": 6,
@@ -88267,7 +89997,7 @@
   },
   "18425": {
    "name": "Kreeg's Mug",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_HOLDABLE",
    "class_id": 4,
    "subclass_id": 0,
@@ -91311,464 +93041,6 @@
     }
    ]
   },
-  "19083": {
-   "name": "Frostwolf Legionnaire's Cloak",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "armor": 43,
-    "attack_power": 24,
-    "stamina": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 75224,
-     "rep": {
-      "faction": "Frostwolf Clan",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19084": {
-   "name": "Stormpike Soldier's Cloak",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "armor": 43,
-    "attack_power": 24,
-    "stamina": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 75500,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19085": {
-   "name": "Frostwolf Advisor's Cloak",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "armor": 43,
-    "spell_power": 14,
-    "stamina": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 75776,
-     "rep": {
-      "faction": "Frostwolf Clan",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19086": {
-   "name": "Stormpike Sage's Cloak",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "armor": 43,
-    "spell_power": 14,
-    "stamina": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 76045,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19087": {
-   "name": "Frostwolf Plate Belt",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "agility": 7,
-    "armor": 353,
-    "stamina": 8,
-    "strength": 18
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 50881,
-     "rep": {
-      "faction": "Frostwolf Clan",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19088": {
-   "name": "Frostwolf Mail Belt",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "agility": 12,
-    "armor": 199,
-    "intellect": 12,
-    "stamina": 12
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 76597,
-     "rep": {
-      "faction": "Frostwolf Clan",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19089": {
-   "name": "Frostwolf Leather Belt",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "agility": 10,
-    "armor": 95,
-    "stamina": 15,
-    "strength": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 59304,
-     "rep": {
-      "faction": "Frostwolf Clan",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19090": {
-   "name": "Frostwolf Cloth Belt",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "armor": 48,
-    "intellect": 10,
-    "spell_power": 18,
-    "stamina": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 51428,
-     "rep": {
-      "faction": "Frostwolf Clan",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19091": {
-   "name": "Stormpike Plate Girdle",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "agility": 7,
-    "armor": 353,
-    "stamina": 8,
-    "strength": 18
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 47443,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19092": {
-   "name": "Stormpike Mail Girdle",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "agility": 12,
-    "armor": 199,
-    "intellect": 12,
-    "stamina": 12
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 71165,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19093": {
-   "name": "Stormpike Leather Girdle",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "agility": 10,
-    "armor": 95,
-    "stamina": 15,
-    "strength": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 59304,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19094": {
-   "name": "Stormpike Cloth Girdle",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "armor": 48,
-    "intellect": 10,
-    "spell_power": 18,
-    "stamina": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 47443,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19095": {
-   "name": "Frostwolf Legionnaire's Pendant",
-   "quality": 3,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "attack_power": 18,
-    "stamina": 15
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 71648,
-     "rep": {
-      "faction": "Frostwolf Clan",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19096": {
-   "name": "Frostwolf Advisor's Pendant",
-   "quality": 3,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "intellect": 10,
-    "mp5": 4,
-    "stamina": 10
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 71648,
-     "rep": {
-      "faction": "Frostwolf Clan",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19097": {
-   "name": "Stormpike Soldier's Pendant",
-   "quality": 3,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "attack_power": 18,
-    "stamina": 15
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 71648,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19098": {
-   "name": "Stormpike Sage's Pendant",
-   "quality": 3,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 55,
-   "bind": "pickup",
-   "stats": {
-    "intellect": 10,
-    "mp5": 4,
-    "stamina": 10
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 71648,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "19103": {
-   "name": "Frostbite",
-   "quality": 3,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "strength": 15
-   },
-   "dps": 42.6,
-   "speed": 2.7,
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 319995,
-     "rep": {
-      "faction": "Frostwolf Clan",
-      "standing": "Revered"
-     }
-    }
-   ]
-  },
-  "19104": {
-   "name": "Stormstrike Hammer",
-   "quality": 3,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 4,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "strength": 15
-   },
-   "dps": 42.6,
-   "speed": 2.7,
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 321137,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Revered"
-     }
-    }
-   ]
-  },
   "19115": {
    "name": "Flask of Forest Mojo",
    "quality": 2,
@@ -92758,321 +94030,6 @@
     }
    ]
   },
-  "19308": {
-   "name": "Tome of Arcane Domination",
-   "quality": 4,
-   "equip": "INVTYPE_HOLDABLE",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 55,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "arcane_damage": 31,
-    "mp5": 3
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 500000,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    },
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 500000,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    }
-   ]
-  },
-  "19309": {
-   "name": "Tome of Shadow Force",
-   "quality": 4,
-   "equip": "INVTYPE_HOLDABLE",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 55,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "shadow_damage": 31,
-    "stamina": 7
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 500000,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    },
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 500000,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    }
-   ]
-  },
-  "19310": {
-   "name": "Tome of the Ice Lord",
-   "quality": 4,
-   "equip": "INVTYPE_HOLDABLE",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 55,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "frost_damage": 31,
-    "intellect": 8
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 500000,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    },
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 500000,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    }
-   ]
-  },
-  "19311": {
-   "name": "Tome of Fiery Arcana",
-   "quality": 4,
-   "equip": "INVTYPE_HOLDABLE",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 55,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "fire_damage": 37
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 500000,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    },
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 500000,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    }
-   ]
-  },
-  "19312": {
-   "name": "Lei of the Lifegiver",
-   "quality": 4,
-   "equip": "INVTYPE_HOLDABLE",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 55,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "mp5": 5,
-    "spell_damage": 12,
-    "spell_healing": 37,
-    "stamina": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 500000,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    },
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 500000,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    }
-   ]
-  },
-  "19315": {
-   "name": "Therazane's Touch",
-   "quality": 4,
-   "equip": "INVTYPE_HOLDABLE",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 55,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "spell_power": 29
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 500000,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    },
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 500000,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    }
-   ]
-  },
-  "19321": {
-   "name": "The Immovable Object",
-   "quality": 4,
-   "equip": "INVTYPE_SHIELD",
-   "class_id": 4,
-   "subclass_id": 6,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "armor": 2291,
-    "block_value": 25,
-    "stamina": 14
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 795297,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    },
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 795297,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    }
-   ]
-  },
-  "19323": {
-   "name": "The Unstoppable Force",
-   "quality": 4,
-   "equip": "INVTYPE_2HWEAPON",
-   "class_id": 2,
-   "subclass_id": 5,
-   "level": 55,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "crit_rating": 28,
-    "stamina": 17,
-    "strength": 18
-   },
-   "dps": 56.5,
-   "speed": 3.6,
-   "uncounted": [
-    "proc"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 1564900,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    },
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 1564900,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    }
-   ]
-  },
-  "19325": {
-   "name": "Don Julio's Band",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 55,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "attack_power": 14,
-    "crit_rating": 14,
-    "hit_rating": 10,
-    "stamina": 10
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 13217,
-     "price": 755555,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    },
-    {
-     "kind": "vendor",
-     "npc": 13219,
-     "price": 755555,
-     "rep": {
-      "faction": "Stormpike Guard",
-      "standing": "Exalted"
-     }
-    }
-   ]
-  },
   "19366": {
    "name": "Master Dragonslayer's Orb",
    "quality": 4,
@@ -93195,11 +94152,11 @@
   },
   "19507": {
    "name": "Inquisitor's Shawl",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_SHOULDER",
    "class_id": 4,
    "subclass_id": 1,
-   "level": 36,
+   "level": 37,
    "bind": "pickup",
    "unique": true,
    "stats": {
@@ -93219,11 +94176,11 @@
   },
   "19508": {
    "name": "Branded Leather Bracers",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_WRIST",
    "class_id": 4,
    "subclass_id": 2,
-   "level": 36,
+   "level": 37,
    "bind": "pickup",
    "unique": true,
    "stats": {
@@ -93242,11 +94199,11 @@
   },
   "19509": {
    "name": "Dusty Mail Boots",
-   "quality": 2,
+   "quality": 3,
    "equip": "INVTYPE_FEET",
    "class_id": 4,
    "subclass_id": 3,
-   "level": 36,
+   "level": 37,
    "bind": "pickup",
    "unique": true,
    "stats": {
@@ -93259,1235 +94216,6 @@
      "npc": 4542,
      "chance": 0.3333,
      "basis": "classic"
-    }
-   ]
-  },
-  "19510": {
-   "name": "Legionnaire's Band",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 58,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 11,
-    "stamina": 8,
-    "strength": 12
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 75000
-    }
-   ]
-  },
-  "19511": {
-   "name": "Legionnaire's Band",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 48,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 9,
-    "stamina": 6,
-    "strength": 10
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 60000
-    }
-   ]
-  },
-  "19512": {
-   "name": "Legionnaire's Band",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 38,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 8,
-    "stamina": 5,
-    "strength": 8
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 45000
-    }
-   ]
-  },
-  "19513": {
-   "name": "Legionnaire's Band",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 28,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 6,
-    "stamina": 4,
-    "strength": 6
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 20000
-    }
-   ]
-  },
-  "19514": {
-   "name": "Protector's Band",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 58,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 11,
-    "stamina": 8,
-    "strength": 12
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 75000
-    }
-   ]
-  },
-  "19515": {
-   "name": "Protector's Band",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 38,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 8,
-    "stamina": 5,
-    "strength": 8
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 45000
-    }
-   ]
-  },
-  "19516": {
-   "name": "Protector's Band",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 48,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 9,
-    "stamina": 6,
-    "strength": 10
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 60000
-    }
-   ]
-  },
-  "19517": {
-   "name": "Protector's Band",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 28,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 6,
-    "stamina": 4,
-    "strength": 6
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 20000
-    }
-   ]
-  },
-  "19518": {
-   "name": "Advisor's Ring",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 58,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "mp5": 4,
-    "spell_power": 14,
-    "stamina": 8
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 75000
-    }
-   ]
-  },
-  "19519": {
-   "name": "Advisor's Ring",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 48,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "mp5": 4,
-    "spell_power": 12,
-    "stamina": 6
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 60000
-    }
-   ]
-  },
-  "19520": {
-   "name": "Advisor's Ring",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 38,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "mp5": 3,
-    "spell_power": 9,
-    "stamina": 5
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 45000
-    }
-   ]
-  },
-  "19521": {
-   "name": "Advisor's Ring",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 28,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "mp5": 2,
-    "spell_power": 7,
-    "stamina": 4
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 20000
-    }
-   ]
-  },
-  "19522": {
-   "name": "Lorekeeper's Ring",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 58,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "mp5": 4,
-    "spell_power": 14,
-    "stamina": 8
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 75000
-    }
-   ]
-  },
-  "19523": {
-   "name": "Lorekeeper's Ring",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 48,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "mp5": 4,
-    "spell_power": 12,
-    "stamina": 6
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 60000
-    }
-   ]
-  },
-  "19524": {
-   "name": "Lorekeeper's Ring",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 38,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "mp5": 3,
-    "spell_power": 9,
-    "stamina": 5
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 45000
-    }
-   ]
-  },
-  "19525": {
-   "name": "Lorekeeper's Ring",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 28,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "mp5": 2,
-    "spell_power": 7,
-    "stamina": 4
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 20000
-    }
-   ]
-  },
-  "19526": {
-   "name": "Battle Healer's Cloak",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 58,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "armor": 45,
-    "spell_damage": 9,
-    "spell_healing": 26,
-    "spirit": 8,
-    "stamina": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 90580
-    }
-   ]
-  },
-  "19527": {
-   "name": "Battle Healer's Cloak",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 48,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "armor": 38,
-    "spell_damage": 7,
-    "spell_healing": 22,
-    "spirit": 6,
-    "stamina": 9
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 48159
-    }
-   ]
-  },
-  "19528": {
-   "name": "Battle Healer's Cloak",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 38,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "armor": 31,
-    "spell_damage": 6,
-    "spell_healing": 18,
-    "spirit": 5,
-    "stamina": 8
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 23904
-    }
-   ]
-  },
-  "19529": {
-   "name": "Battle Healer's Cloak",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 28,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "armor": 25,
-    "spell_damage": 4,
-    "spell_healing": 13,
-    "spirit": 4,
-    "stamina": 6
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 10613
-    }
-   ]
-  },
-  "19530": {
-   "name": "Caretaker's Cape",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 58,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "armor": 45,
-    "spell_damage": 9,
-    "spell_healing": 26,
-    "spirit": 8,
-    "stamina": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 85492
-    }
-   ]
-  },
-  "19531": {
-   "name": "Caretaker's Cape",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 48,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "armor": 38,
-    "spell_damage": 7,
-    "spell_healing": 22,
-    "spirit": 6,
-    "stamina": 9
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 50242
-    }
-   ]
-  },
-  "19532": {
-   "name": "Caretaker's Cape",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 38,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "armor": 31,
-    "spell_damage": 6,
-    "spell_healing": 18,
-    "spirit": 5,
-    "stamina": 8
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 24934
-    }
-   ]
-  },
-  "19533": {
-   "name": "Caretaker's Cape",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 28,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "armor": 25,
-    "spell_damage": 4,
-    "spell_healing": 13,
-    "spirit": 4,
-    "stamina": 6
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 10772
-    }
-   ]
-  },
-  "19534": {
-   "name": "Scout's Medallion",
-   "quality": 3,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 58,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 15,
-    "stamina": 10
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 75000
-    }
-   ]
-  },
-  "19535": {
-   "name": "Scout's Medallion",
-   "quality": 3,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 48,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 12,
-    "stamina": 8
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 60000
-    }
-   ]
-  },
-  "19536": {
-   "name": "Scout's Medallion",
-   "quality": 3,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 38,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 11,
-    "stamina": 7
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 45000
-    }
-   ]
-  },
-  "19537": {
-   "name": "Scout's Medallion",
-   "quality": 3,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 28,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 8,
-    "stamina": 5
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 20000
-    }
-   ]
-  },
-  "19538": {
-   "name": "Sentinel's Medallion",
-   "quality": 3,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 58,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 15,
-    "stamina": 10
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 75000
-    }
-   ]
-  },
-  "19539": {
-   "name": "Sentinel's Medallion",
-   "quality": 3,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 48,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 12,
-    "stamina": 8
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 60000
-    }
-   ]
-  },
-  "19540": {
-   "name": "Sentinel's Medallion",
-   "quality": 3,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 38,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 11,
-    "stamina": 7
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 45000
-    }
-   ]
-  },
-  "19541": {
-   "name": "Sentinel's Medallion",
-   "quality": 3,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 28,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 8,
-    "stamina": 5
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 20000
-    }
-   ]
-  },
-  "19550": {
-   "name": "Legionnaire's Sword",
-   "quality": 3,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 7,
-   "level": 58,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 5,
-    "strength": 13
-   },
-   "dps": 41.5,
-   "speed": 2.7,
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 274611
-    }
-   ]
-  },
-  "19551": {
-   "name": "Legionnaire's Sword",
-   "quality": 3,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 7,
-   "level": 48,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 5,
-    "strength": 11
-   },
-   "dps": 35.2,
-   "speed": 2.7,
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 160783
-    }
-   ]
-  },
-  "19552": {
-   "name": "Legionnaire's Sword",
-   "quality": 3,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 7,
-   "level": 38,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 3,
-    "strength": 8
-   },
-   "dps": 29.3,
-   "speed": 2.7,
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 79498
-    }
-   ]
-  },
-  "19553": {
-   "name": "Legionnaire's Sword",
-   "quality": 3,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 7,
-   "level": 28,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 3,
-    "strength": 7
-   },
-   "dps": 21.3,
-   "speed": 2.7,
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 34217
-    }
-   ]
-  },
-  "19554": {
-   "name": "Protector's Sword",
-   "quality": 3,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 7,
-   "level": 58,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 5,
-    "strength": 13
-   },
-   "dps": 41.5,
-   "speed": 2.7,
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 274611
-    }
-   ]
-  },
-  "19555": {
-   "name": "Protector's Sword",
-   "quality": 3,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 7,
-   "level": 48,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 5,
-    "strength": 11
-   },
-   "dps": 35.2,
-   "speed": 2.7,
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 160783
-    }
-   ]
-  },
-  "19556": {
-   "name": "Protector's Sword",
-   "quality": 3,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 7,
-   "level": 38,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 3,
-    "strength": 8
-   },
-   "dps": 29.3,
-   "speed": 2.7,
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 79498
-    }
-   ]
-  },
-  "19557": {
-   "name": "Protector's Sword",
-   "quality": 3,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 7,
-   "level": 28,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 3,
-    "strength": 7
-   },
-   "dps": 21.3,
-   "speed": 2.7,
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 36427
-    }
-   ]
-  },
-  "19578": {
-   "name": "Berserker Bracers",
-   "quality": 4,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 8,
-    "armor": 323,
-    "stamina": 11,
-    "strength": 19
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 88497
-    },
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 88497
-    }
-   ]
-  },
-  "19580": {
-   "name": "Berserker Bracers",
-   "quality": 4,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 50,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 7,
-    "armor": 275,
-    "stamina": 9,
-    "strength": 17
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 48175
-    },
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 48175
-    }
-   ]
-  },
-  "19581": {
-   "name": "Berserker Bracers",
-   "quality": 4,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 40,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 6,
-    "armor": 229,
-    "stamina": 8,
-    "strength": 14
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 24727
-    },
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 24727
-    }
-   ]
-  },
-  "19582": {
-   "name": "Windtalker's Wristguards",
-   "quality": 4,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "armor": 182,
-    "attack_power": 38,
-    "intellect": 8,
-    "spirit": 7,
-    "stamina": 8
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 121103
-    },
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 121103
-    }
-   ]
-  },
-  "19583": {
-   "name": "Windtalker's Wristguards",
-   "quality": 4,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 50,
-   "bind": "pickup",
-   "stats": {
-    "armor": 156,
-    "attack_power": 34,
-    "intellect": 6,
-    "spirit": 6,
-    "stamina": 7
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 72262
-    },
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 72262
-    }
-   ]
-  },
-  "19584": {
-   "name": "Windtalker's Wristguards",
-   "quality": 4,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 40,
-   "bind": "pickup",
-   "stats": {
-    "armor": 130,
-    "attack_power": 28,
-    "intellect": 6,
-    "spirit": 5,
-    "stamina": 6
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 37090
-    },
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 37090
-    }
-   ]
-  },
-  "19587": {
-   "name": "Forest Stalker's Bracers",
-   "quality": 4,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "agility": 19,
-    "armor": 86,
-    "stamina": 8,
-    "strength": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 100919
-    },
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 100919
-    }
-   ]
-  },
-  "19589": {
-   "name": "Forest Stalker's Bracers",
-   "quality": 4,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 50,
-   "bind": "pickup",
-   "stats": {
-    "agility": 17,
-    "armor": 75,
-    "stamina": 7,
-    "strength": 9
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 60218
-    },
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 60218
-    }
-   ]
-  },
-  "19590": {
-   "name": "Forest Stalker's Bracers",
-   "quality": 4,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 40,
-   "bind": "pickup",
-   "stats": {
-    "agility": 14,
-    "armor": 64,
-    "stamina": 6,
-    "strength": 8
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 30909
-    },
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 30909
-    }
-   ]
-  },
-  "19595": {
-   "name": "Dryad's Wrist Bindings",
-   "quality": 4,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "armor": 44,
-    "intellect": 8,
-    "spell_power": 22,
-    "spirit": 7,
-    "stamina": 8
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 87549
-    },
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 87549
-    }
-   ]
-  },
-  "19596": {
-   "name": "Dryad's Wrist Bindings",
-   "quality": 4,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 50,
-   "bind": "pickup",
-   "stats": {
-    "armor": 37,
-    "intellect": 6,
-    "spell_power": 20,
-    "spirit": 6,
-    "stamina": 7
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 52427
-    },
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 52427
-    }
-   ]
-  },
-  "19597": {
-   "name": "Dryad's Wrist Bindings",
-   "quality": 4,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 40,
-   "bind": "pickup",
-   "stats": {
-    "armor": 31,
-    "intellect": 6,
-    "spell_power": 16,
-    "spirit": 5,
-    "stamina": 6
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 27006
-    },
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 27006
     }
    ]
   },
@@ -95443,704 +95171,6 @@
     }
    ]
   },
-  "20041": {
-   "name": "Highlander's Plate Girdle",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 58,
-   "bind": "pickup",
-   "classes": [
-    "warrior",
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "armor": 369,
-    "crit_rating": 14,
-    "stamina": 10,
-    "strength": 17
-   },
-   "uncounted": [
-    "set"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 56764,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "20042": {
-   "name": "Highlander's Lamellar Girdle",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 58,
-   "bind": "pickup",
-   "classes": [
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "armor": 369,
-    "crit_rating": 14,
-    "intellect": 10,
-    "stamina": 6,
-    "strength": 15
-   },
-   "uncounted": [
-    "set"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 56972,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "20048": {
-   "name": "Highlander's Plate Greaves",
-   "quality": 3,
-   "equip": "INVTYPE_FEET",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 58,
-   "bind": "pickup",
-   "classes": [
-    "warrior",
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "agility": 12,
-    "armor": 452,
-    "stamina": 12,
-    "strength": 14
-   },
-   "uncounted": [
-    "equip",
-    "set"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 89656,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Revered"
-     }
-    }
-   ]
-  },
-  "20049": {
-   "name": "Highlander's Lamellar Greaves",
-   "quality": 3,
-   "equip": "INVTYPE_FEET",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 58,
-   "bind": "pickup",
-   "classes": [
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "agility": 12,
-    "armor": 452,
-    "intellect": 8,
-    "stamina": 8,
-    "strength": 14
-   },
-   "uncounted": [
-    "equip",
-    "set"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 89975,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Revered"
-     }
-    }
-   ]
-  },
-  "20057": {
-   "name": "Highlander's Plate Spaulders",
-   "quality": 4,
-   "equip": "INVTYPE_SHOULDER",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 60,
-   "bind": "pickup",
-   "classes": [
-    "warrior",
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "agility": 17,
-    "armor": 553,
-    "stamina": 20,
-    "strength": 18
-   },
-   "uncounted": [
-    "set"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 123274,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Exalted"
-     }
-    }
-   ]
-  },
-  "20058": {
-   "name": "Highlander's Lamellar Spaulders",
-   "quality": 4,
-   "equip": "INVTYPE_SHOULDER",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 60,
-   "bind": "pickup",
-   "classes": [
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "agility": 17,
-    "armor": 553,
-    "intellect": 10,
-    "stamina": 15,
-    "strength": 18
-   },
-   "uncounted": [
-    "set"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 123744,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Exalted"
-     }
-    }
-   ]
-  },
-  "20068": {
-   "name": "Deathguard's Cloak",
-   "quality": 4,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "agility": 5,
-    "armor": 50,
-    "attack_power": 34,
-    "stamina": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15126,
-     "price": 131769,
-     "rep": {
-      "faction": "The Defilers",
-      "standing": "Exalted"
-     }
-    }
-   ]
-  },
-  "20071": {
-   "name": "Talisman of Arathor",
-   "quality": 3,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 58,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 12
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 41230,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Friendly"
-     }
-    }
-   ]
-  },
-  "20072": {
-   "name": "Defiler's Talisman",
-   "quality": 3,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 58,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 12
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15126,
-     "price": 41230,
-     "rep": {
-      "faction": "The Defilers",
-      "standing": "Friendly"
-     }
-    }
-   ]
-  },
-  "20073": {
-   "name": "Cloak of the Honor Guard",
-   "quality": 4,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "agility": 5,
-    "armor": 50,
-    "attack_power": 34,
-    "stamina": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 121395,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Exalted"
-     }
-    }
-   ]
-  },
-  "20106": {
-   "name": "Highlander's Lamellar Girdle",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 48,
-   "bind": "pickup",
-   "classes": [
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "armor": 313,
-    "crit_rating": 14,
-    "intellect": 8,
-    "stamina": 4,
-    "strength": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 34732,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "20107": {
-   "name": "Highlander's Lamellar Girdle",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 40,
-   "bind": "pickup",
-   "classes": [
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "armor": 236,
-    "intellect": 6,
-    "stamina": 6,
-    "strength": 12
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 16008,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "20108": {
-   "name": "Highlander's Lamellar Girdle",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 28,
-   "bind": "pickup",
-   "classes": [
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "armor": 128,
-    "intellect": 5,
-    "stamina": 4,
-    "strength": 11
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 10375,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "20109": {
-   "name": "Highlander's Lamellar Greaves",
-   "quality": 3,
-   "equip": "INVTYPE_FEET",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 48,
-   "bind": "pickup",
-   "classes": [
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "agility": 10,
-    "armor": 383,
-    "intellect": 6,
-    "stamina": 7,
-    "strength": 11
-   },
-   "uncounted": [
-    "equip"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 48938,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Revered"
-     }
-    }
-   ]
-  },
-  "20110": {
-   "name": "Highlander's Lamellar Greaves",
-   "quality": 3,
-   "equip": "INVTYPE_FEET",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 40,
-   "bind": "pickup",
-   "classes": [
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "agility": 8,
-    "armor": 289,
-    "intellect": 5,
-    "stamina": 6,
-    "strength": 8
-   },
-   "uncounted": [
-    "equip"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 24287,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Revered"
-     }
-    }
-   ]
-  },
-  "20111": {
-   "name": "Highlander's Lamellar Greaves",
-   "quality": 3,
-   "equip": "INVTYPE_FEET",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 28,
-   "bind": "pickup",
-   "classes": [
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "agility": 6,
-    "armor": 157,
-    "intellect": 4,
-    "stamina": 4,
-    "strength": 6
-   },
-   "uncounted": [
-    "equip"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 15810,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Revered"
-     }
-    }
-   ]
-  },
-  "20124": {
-   "name": "Highlander's Plate Girdle",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 48,
-   "bind": "pickup",
-   "classes": [
-    "warrior",
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "armor": 313,
-    "crit_rating": 14,
-    "stamina": 8,
-    "strength": 10
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 35376,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "20125": {
-   "name": "Highlander's Plate Girdle",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 40,
-   "bind": "pickup",
-   "classes": [
-    "warrior",
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "armor": 236,
-    "stamina": 6,
-    "strength": 15
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 15883,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "20126": {
-   "name": "Highlander's Plate Girdle",
-   "quality": 3,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 28,
-   "bind": "pickup",
-   "classes": [
-    "warrior",
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "armor": 128,
-    "stamina": 5,
-    "strength": 12
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 10294,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Honored"
-     }
-    }
-   ]
-  },
-  "20127": {
-   "name": "Highlander's Plate Greaves",
-   "quality": 3,
-   "equip": "INVTYPE_FEET",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 48,
-   "bind": "pickup",
-   "classes": [
-    "warrior",
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "agility": 10,
-    "armor": 383,
-    "stamina": 10,
-    "strength": 11
-   },
-   "uncounted": [
-    "equip"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 48558,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Revered"
-     }
-    }
-   ]
-  },
-  "20128": {
-   "name": "Highlander's Plate Greaves",
-   "quality": 3,
-   "equip": "INVTYPE_FEET",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 40,
-   "bind": "pickup",
-   "classes": [
-    "warrior",
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "agility": 8,
-    "armor": 289,
-    "stamina": 8,
-    "strength": 8
-   },
-   "uncounted": [
-    "equip"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 24102,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Revered"
-     }
-    }
-   ]
-  },
-  "20129": {
-   "name": "Highlander's Plate Greaves",
-   "quality": 3,
-   "equip": "INVTYPE_FEET",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 28,
-   "bind": "pickup",
-   "classes": [
-    "warrior",
-    "paladin"
-   ],
-   "unique": true,
-   "stats": {
-    "agility": 6,
-    "armor": 157,
-    "stamina": 6,
-    "strength": 6
-   },
-   "uncounted": [
-    "equip"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 15688,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Revered"
-     }
-    }
-   ]
-  },
   "20295": {
    "name": "Blue Dragonscale Leggings",
    "quality": 3,
@@ -96358,230 +95388,6 @@
       58,
       60
      ]
-    }
-   ]
-  },
-  "20426": {
-   "name": "Advisor's Ring",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 18,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "mp5": 2,
-    "spell_power": 5,
-    "stamina": 2
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 20000
-    }
-   ]
-  },
-  "20427": {
-   "name": "Battle Healer's Cloak",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 18,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "armor": 20,
-    "spell_damage": 3,
-    "spell_healing": 9,
-    "spirit": 2,
-    "stamina": 4
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 3650
-    }
-   ]
-  },
-  "20428": {
-   "name": "Caretaker's Cape",
-   "quality": 3,
-   "equip": "INVTYPE_CLOAK",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 18,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "armor": 20,
-    "spell_damage": 3,
-    "spell_healing": 9,
-    "spirit": 2,
-    "stamina": 4
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 3650
-    }
-   ]
-  },
-  "20429": {
-   "name": "Legionnaire's Band",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 18,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 4,
-    "stamina": 2,
-    "strength": 4
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 20000
-    }
-   ]
-  },
-  "20430": {
-   "name": "Legionnaire's Sword",
-   "quality": 3,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 7,
-   "level": 18,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 2,
-    "strength": 4
-   },
-   "dps": 15.0,
-   "speed": 2.7,
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 12169
-    }
-   ]
-  },
-  "20431": {
-   "name": "Lorekeeper's Ring",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 18,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "mp5": 2,
-    "spell_power": 5,
-    "stamina": 2
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 20000
-    }
-   ]
-  },
-  "20439": {
-   "name": "Protector's Band",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 18,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 4,
-    "stamina": 2,
-    "strength": 4
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 20000
-    }
-   ]
-  },
-  "20440": {
-   "name": "Protector's Sword",
-   "quality": 3,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 7,
-   "level": 18,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 2,
-    "strength": 4
-   },
-   "dps": 15.0,
-   "speed": 2.7,
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 12910
-    }
-   ]
-  },
-  "20442": {
-   "name": "Scout's Medallion",
-   "quality": 3,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 18,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 6,
-    "stamina": 2
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 20000
-    }
-   ]
-  },
-  "20444": {
-   "name": "Sentinel's Medallion",
-   "quality": 3,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 18,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 6,
-    "stamina": 2
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 20000
     }
    ]
   },
@@ -97454,168 +96260,6 @@
     }
    ]
   },
-  "21115": {
-   "name": "Defiler's Talisman",
-   "quality": 3,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 48,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 10
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15126,
-     "price": 28230,
-     "rep": {
-      "faction": "The Defilers",
-      "standing": "Friendly"
-     }
-    }
-   ]
-  },
-  "21116": {
-   "name": "Defiler's Talisman",
-   "quality": 3,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 38,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 8
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15126,
-     "price": 15230,
-     "rep": {
-      "faction": "The Defilers",
-      "standing": "Friendly"
-     }
-    }
-   ]
-  },
-  "21117": {
-   "name": "Talisman of Arathor",
-   "quality": 3,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 48,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 10
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 28230,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Friendly"
-     }
-    }
-   ]
-  },
-  "21118": {
-   "name": "Talisman of Arathor",
-   "quality": 3,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 38,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 8
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 15230,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Friendly"
-     }
-    }
-   ]
-  },
-  "21119": {
-   "name": "Talisman of Arathor",
-   "quality": 3,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 28,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 6
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15127,
-     "price": 7230,
-     "rep": {
-      "faction": "The League of Arathor",
-      "standing": "Friendly"
-     }
-    }
-   ]
-  },
-  "21120": {
-   "name": "Defiler's Talisman",
-   "quality": 3,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 28,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "stamina": 6
-   },
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 15126,
-     "price": 7230,
-     "rep": {
-      "faction": "The Defilers",
-      "standing": "Friendly"
-     }
-    }
-   ]
-  },
   "21178": {
    "name": "Gloves of Earthen Power",
    "quality": 3,
@@ -97911,356 +96555,6 @@
     }
    ]
   },
-  "21196": {
-   "name": "Signet Ring of the Bronze Dragonflight",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "defense_rating": 5,
-    "stamina": 18,
-    "strength": 10
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8747
-    }
-   ]
-  },
-  "21197": {
-   "name": "Signet Ring of the Bronze Dragonflight",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "defense_rating": 5,
-    "stamina": 19,
-    "strength": 11
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8748
-    }
-   ]
-  },
-  "21198": {
-   "name": "Signet Ring of the Bronze Dragonflight",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "defense_rating": 6,
-    "stamina": 21,
-    "strength": 12
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8749
-    }
-   ]
-  },
-  "21199": {
-   "name": "Signet Ring of the Bronze Dragonflight",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "defense_rating": 6,
-    "stamina": 22,
-    "strength": 12
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8750
-    }
-   ]
-  },
-  "21200": {
-   "name": "Signet Ring of the Bronze Dragonflight",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "defense_rating": 7,
-    "stamina": 24,
-    "strength": 13
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8751
-    },
-    {
-     "kind": "quest",
-     "quest": 8765,
-     "choice": true
-    },
-    {
-     "kind": "quest",
-     "quest": 8766,
-     "choice": true
-    }
-   ]
-  },
-  "21201": {
-   "name": "Signet Ring of the Bronze Dragonflight",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 18,
-    "hit_rating": 10,
-    "stamina": 8
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8752
-    }
-   ]
-  },
-  "21202": {
-   "name": "Signet Ring of the Bronze Dragonflight",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 19,
-    "hit_rating": 10,
-    "stamina": 9
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8753
-    }
-   ]
-  },
-  "21203": {
-   "name": "Signet Ring of the Bronze Dragonflight",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 21,
-    "hit_rating": 10,
-    "stamina": 11
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8754
-    }
-   ]
-  },
-  "21204": {
-   "name": "Signet Ring of the Bronze Dragonflight",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 22,
-    "hit_rating": 10,
-    "stamina": 11
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8755
-    }
-   ]
-  },
-  "21205": {
-   "name": "Signet Ring of the Bronze Dragonflight",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 24,
-    "hit_rating": 10,
-    "stamina": 13
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8756
-    },
-    {
-     "kind": "quest",
-     "quest": 8764,
-     "choice": true
-    },
-    {
-     "kind": "quest",
-     "quest": 8765,
-     "choice": true
-    }
-   ]
-  },
-  "21206": {
-   "name": "Signet Ring of the Bronze Dragonflight",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "intellect": 7,
-    "mp5": 3,
-    "spell_power": 21,
-    "stamina": 6
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8757
-    }
-   ]
-  },
-  "21207": {
-   "name": "Signet Ring of the Bronze Dragonflight",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "intellect": 8,
-    "mp5": 3,
-    "spell_power": 22,
-    "stamina": 7
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8758
-    }
-   ]
-  },
-  "21208": {
-   "name": "Signet Ring of the Bronze Dragonflight",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "intellect": 8,
-    "mp5": 4,
-    "spell_power": 25,
-    "stamina": 8
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8759
-    }
-   ]
-  },
-  "21209": {
-   "name": "Signet Ring of the Bronze Dragonflight",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "intellect": 8,
-    "mp5": 4,
-    "spell_power": 26,
-    "stamina": 8
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8760
-    }
-   ]
-  },
-  "21210": {
-   "name": "Signet Ring of the Bronze Dragonflight",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "intellect": 9,
-    "mp5": 5,
-    "spell_power": 28,
-    "stamina": 8
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8761
-    },
-    {
-     "kind": "quest",
-     "quest": 8764,
-     "choice": true
-    },
-    {
-     "kind": "quest",
-     "quest": 8766,
-     "choice": true
-    }
-   ]
-  },
   "21278": {
    "name": "Stormshroud Gloves",
    "quality": 3,
@@ -98549,68 +96843,6 @@
      "kind": "quest",
      "quest": 8745,
      "choice": true
-    }
-   ]
-  },
-  "21567": {
-   "name": "Rune of Duty",
-   "quality": 3,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 40,
-   "bind": "pickup",
-   "classes": [
-    "warrior",
-    "paladin",
-    "hunter",
-    "rogue"
-   ],
-   "unique": true,
-   "stats": {
-    "stamina": 8
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 40000
-    },
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 40000
-    }
-   ]
-  },
-  "21568": {
-   "name": "Rune of Duty",
-   "quality": 3,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 20,
-   "bind": "pickup",
-   "classes": [
-    "warrior",
-    "paladin",
-    "hunter",
-    "rogue"
-   ],
-   "unique": true,
-   "stats": {
-    "stamina": 4
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 20000
-    },
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 20000
     }
    ]
   },
@@ -99961,29 +98193,6 @@
     }
    ]
   },
-  "22651": {
-   "name": "Outrider's Plate Legguards",
-   "quality": 4,
-   "equip": "INVTYPE_LEGS",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "armor": 646,
-    "crit_rating": 14,
-    "hit_rating": 10,
-    "stamina": 27,
-    "strength": 28
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 165737
-    }
-   ]
-  },
   "22652": {
    "name": "Glacial Vest",
    "quality": 4,
@@ -100851,76 +99060,6 @@
     }
    ]
   },
-  "22672": {
-   "name": "Sentinel's Plate Legguards",
-   "quality": 4,
-   "equip": "INVTYPE_LEGS",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "armor": 646,
-    "crit_rating": 14,
-    "hit_rating": 10,
-    "stamina": 27,
-    "strength": 28
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 166347
-    }
-   ]
-  },
-  "22673": {
-   "name": "Outrider's Chain Leggings",
-   "quality": 4,
-   "equip": "INVTYPE_LEGS",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "agility": 35,
-    "armor": 364,
-    "crit_rating": 14,
-    "hit_rating": 10,
-    "stamina": 15
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 250460
-    }
-   ]
-  },
-  "22676": {
-   "name": "Outrider's Mail Leggings",
-   "quality": 4,
-   "equip": "INVTYPE_LEGS",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "armor": 364,
-    "crit_rating": 14,
-    "intellect": 22,
-    "mp5": 6,
-    "stamina": 22,
-    "strength": 14
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 253253
-    }
-   ]
-  },
   "22678": {
    "name": "Talisman of Ascendance",
    "quality": 4,
@@ -101125,195 +99264,6 @@
     {
      "kind": "quest",
      "quest": 9248
-    }
-   ]
-  },
-  "22740": {
-   "name": "Outrider's Leather Pants",
-   "quality": 4,
-   "equip": "INVTYPE_LEGS",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "agility": 28,
-    "armor": 233,
-    "crit_rating": 14,
-    "stamina": 27
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 219678
-    }
-   ]
-  },
-  "22741": {
-   "name": "Outrider's Lizardhide Pants",
-   "quality": 4,
-   "equip": "INVTYPE_LEGS",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "agility": 10,
-    "armor": 263,
-    "intellect": 22,
-    "spell_power": 11,
-    "spirit": 9,
-    "stamina": 22,
-    "strength": 22
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 220461
-    }
-   ]
-  },
-  "22747": {
-   "name": "Outrider's Silk Leggings",
-   "quality": 4,
-   "equip": "INVTYPE_LEGS",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "armor": 188,
-    "intellect": 19,
-    "spell_power": 28,
-    "spirit": 10,
-    "stamina": 23
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14754,
-     "price": 167633
-    }
-   ]
-  },
-  "22748": {
-   "name": "Sentinel's Chain Leggings",
-   "quality": 4,
-   "equip": "INVTYPE_LEGS",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "agility": 35,
-    "armor": 364,
-    "crit_rating": 14,
-    "hit_rating": 10,
-    "stamina": 15
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 242207
-    }
-   ]
-  },
-  "22749": {
-   "name": "Sentinel's Leather Pants",
-   "quality": 4,
-   "equip": "INVTYPE_LEGS",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "agility": 28,
-    "armor": 233,
-    "crit_rating": 14,
-    "stamina": 27
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 211086
-    }
-   ]
-  },
-  "22750": {
-   "name": "Sentinel's Lizardhide Pants",
-   "quality": 4,
-   "equip": "INVTYPE_LEGS",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "agility": 10,
-    "armor": 263,
-    "intellect": 22,
-    "spell_power": 11,
-    "spirit": 9,
-    "stamina": 22,
-    "strength": 22
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 211869
-    }
-   ]
-  },
-  "22752": {
-   "name": "Sentinel's Silk Leggings",
-   "quality": 4,
-   "equip": "INVTYPE_LEGS",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "armor": 188,
-    "intellect": 19,
-    "spell_power": 28,
-    "spirit": 10,
-    "stamina": 23
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 170748
-    }
-   ]
-  },
-  "22753": {
-   "name": "Sentinel's Lamellar Legguards",
-   "quality": 4,
-   "equip": "INVTYPE_LEGS",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 60,
-   "bind": "pickup",
-   "stats": {
-    "armor": 646,
-    "crit_rating": 14,
-    "hit_rating": 10,
-    "spell_power": 25,
-    "stamina": 21,
-    "strength": 21
-   },
-   "sources": [
-    {
-     "kind": "vendor",
-     "npc": 14753,
-     "price": 171358
     }
    ]
   },
@@ -106017,6 +103967,26 @@
    "choices": [
     10043,
     5614
+   ]
+  },
+  "982": {
+   "name": "Deep Ocean, Vast Sea",
+   "level": 17,
+   "min_level": 13,
+   "side": "alliance",
+   "kind": "normal",
+   "giver": {
+    "type": "npc",
+    "id": 6301,
+    "name": "Gorbold Steelhand",
+    "zone": "Darkshore",
+    "map": 1439,
+    "x": 38.1,
+    "y": 41.2
+   },
+   "choices": [
+    15401,
+    15402
    ]
   },
   "994": {
@@ -112136,288 +110106,6 @@
    ],
    "checked": "forever"
   },
-  "7161": {
-   "name": "Proving Grounds",
-   "level": 60,
-   "min_level": 51,
-   "side": "horde",
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 13840,
-    "name": "Warmaster Laggrond",
-    "zone": "Alterac Mountains",
-    "map": 1416,
-    "x": 62.3,
-    "y": 58.9
-   },
-   "rewards": [
-    17690,
-    19483
-   ],
-   "checked": "forever"
-  },
-  "7162": {
-   "name": "Proving Grounds",
-   "level": 60,
-   "min_level": 51,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 13841,
-    "name": "Lieutenant Haggerdin",
-    "zone": "Hillsbrad Foothills",
-    "map": 1424,
-    "x": 43.4,
-    "y": 19.5
-   },
-   "rewards": [
-    17691,
-    19484
-   ],
-   "checked": "forever"
-  },
-  "7163": {
-   "name": "Rise and Be Recognized",
-   "level": 60,
-   "min_level": 51,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 13840,
-    "name": "Warmaster Laggrond",
-    "zone": "Alterac Mountains",
-    "map": 1416,
-    "x": 62.3,
-    "y": 58.9
-   },
-   "chain": [
-    7161
-   ],
-   "rewards": [
-    17905
-   ],
-   "checked": "forever"
-  },
-  "7164": {
-   "name": "Honored Amongst the Clan",
-   "level": 60,
-   "min_level": 51,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 13840,
-    "name": "Warmaster Laggrond",
-    "zone": "Alterac Mountains",
-    "map": 1416,
-    "x": 62.3,
-    "y": 58.9
-   },
-   "chain": [
-    7161,
-    7163
-   ],
-   "rewards": [
-    17906
-   ],
-   "checked": "forever"
-  },
-  "7165": {
-   "name": "Earned Reverence",
-   "level": 60,
-   "min_level": 51,
-   "side": "horde",
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 13840,
-    "name": "Warmaster Laggrond",
-    "zone": "Alterac Mountains",
-    "map": 1416,
-    "x": 62.3,
-    "y": 58.9
-   },
-   "chain": [
-    7161,
-    7163,
-    7164
-   ],
-   "rewards": [
-    17907
-   ],
-   "checked": "forever"
-  },
-  "7166": {
-   "name": "Legendary Heroes",
-   "level": 60,
-   "min_level": 51,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 13840,
-    "name": "Warmaster Laggrond",
-    "zone": "Alterac Mountains",
-    "map": 1416,
-    "x": 62.3,
-    "y": 58.9
-   },
-   "chain": [
-    7161,
-    7163,
-    7164,
-    7165
-   ],
-   "rewards": [
-    17908
-   ],
-   "checked": "forever"
-  },
-  "7167": {
-   "name": "The Eye of Command",
-   "level": 60,
-   "min_level": 51,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 13840,
-    "name": "Warmaster Laggrond",
-    "zone": "Alterac Mountains",
-    "map": 1416,
-    "x": 62.3,
-    "y": 58.9
-   },
-   "chain": [
-    7161,
-    7163,
-    7164,
-    7165,
-    7166
-   ],
-   "rewards": [
-    17909
-   ],
-   "checked": "forever"
-  },
-  "7168": {
-   "name": "Rise and Be Recognized",
-   "level": 60,
-   "min_level": 51,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 13841,
-    "name": "Lieutenant Haggerdin",
-    "zone": "Hillsbrad Foothills",
-    "map": 1424,
-    "x": 43.4,
-    "y": 19.5
-   },
-   "chain": [
-    7162
-   ],
-   "rewards": [
-    17900
-   ],
-   "checked": "forever"
-  },
-  "7169": {
-   "name": "Honored Amongst the Guard",
-   "level": 60,
-   "min_level": 51,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 13841,
-    "name": "Lieutenant Haggerdin",
-    "zone": "Hillsbrad Foothills",
-    "map": 1424,
-    "x": 43.4,
-    "y": 19.5
-   },
-   "chain": [
-    7162,
-    7168
-   ],
-   "rewards": [
-    17901
-   ],
-   "checked": "forever"
-  },
-  "7170": {
-   "name": "Earned Reverence",
-   "level": 60,
-   "min_level": 51,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 13841,
-    "name": "Lieutenant Haggerdin",
-    "zone": "Hillsbrad Foothills",
-    "map": 1424,
-    "x": 43.4,
-    "y": 19.5
-   },
-   "chain": [
-    7162,
-    7168,
-    7169
-   ],
-   "rewards": [
-    17902
-   ],
-   "checked": "forever"
-  },
-  "7171": {
-   "name": "Legendary Heroes",
-   "level": 60,
-   "min_level": 51,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 13841,
-    "name": "Lieutenant Haggerdin",
-    "zone": "Hillsbrad Foothills",
-    "map": 1424,
-    "x": 43.4,
-    "y": 19.5
-   },
-   "chain": [
-    7162,
-    7168,
-    7169,
-    7170
-   ],
-   "rewards": [
-    17903
-   ],
-   "checked": "forever"
-  },
-  "7172": {
-   "name": "The Eye of Command",
-   "level": 60,
-   "min_level": 51,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 13841,
-    "name": "Lieutenant Haggerdin",
-    "zone": "Hillsbrad Foothills",
-    "map": 1424,
-    "x": 43.4,
-    "y": 19.5
-   },
-   "chain": [
-    7162,
-    7168,
-    7169,
-    7170,
-    7171
-   ],
-   "rewards": [
-    17904
-   ],
-   "checked": "forever"
-  },
   "7201": {
    "name": "The Last Element",
    "level": 54,
@@ -113565,480 +111253,6 @@
     21522,
     21521,
     21520
-   ],
-   "checked": "forever"
-  },
-  "8747": {
-   "name": "The Path of the Protector",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "either": [
-    8747,
-    8752,
-    8757
-   ],
-   "rewards": [
-    21196
-   ],
-   "checked": "forever"
-  },
-  "8748": {
-   "name": "The Path of the Protector",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "chain": [
-    8747
-   ],
-   "either": [
-    8748,
-    8753,
-    8758
-   ],
-   "rewards": [
-    21197
-   ],
-   "checked": "forever"
-  },
-  "8749": {
-   "name": "The Path of the Protector",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "chain": [
-    8747,
-    8748
-   ],
-   "either": [
-    8749,
-    8754,
-    8759
-   ],
-   "rewards": [
-    21198
-   ],
-   "checked": "forever"
-  },
-  "8750": {
-   "name": "The Path of the Protector",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "chain": [
-    8747,
-    8748,
-    8749
-   ],
-   "either": [
-    8750,
-    8755,
-    8760
-   ],
-   "rewards": [
-    21199
-   ],
-   "checked": "forever"
-  },
-  "8751": {
-   "name": "The Protector of Kalimdor",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "chain": [
-    8747,
-    8748,
-    8749,
-    8750
-   ],
-   "either": [
-    8751,
-    8756,
-    8761
-   ],
-   "rewards": [
-    21200
-   ],
-   "checked": "forever"
-  },
-  "8752": {
-   "name": "The Path of the Conqueror",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "either": [
-    8747,
-    8752,
-    8757
-   ],
-   "rewards": [
-    21201
-   ],
-   "checked": "forever"
-  },
-  "8753": {
-   "name": "The Path of the Conqueror",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "chain": [
-    8752
-   ],
-   "either": [
-    8748,
-    8753,
-    8758
-   ],
-   "rewards": [
-    21202
-   ],
-   "checked": "forever"
-  },
-  "8754": {
-   "name": "The Path of the Conqueror",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "chain": [
-    8752,
-    8753
-   ],
-   "either": [
-    8749,
-    8754,
-    8759
-   ],
-   "rewards": [
-    21203
-   ],
-   "checked": "forever"
-  },
-  "8755": {
-   "name": "The Path of the Conqueror",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "chain": [
-    8752,
-    8753,
-    8754
-   ],
-   "either": [
-    8750,
-    8755,
-    8760
-   ],
-   "rewards": [
-    21204
-   ],
-   "checked": "forever"
-  },
-  "8756": {
-   "name": "The Qiraji Conqueror",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "chain": [
-    8752,
-    8753,
-    8754,
-    8755
-   ],
-   "either": [
-    8751,
-    8756,
-    8761
-   ],
-   "rewards": [
-    21205
-   ],
-   "checked": "forever"
-  },
-  "8757": {
-   "name": "The Path of the Invoker",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "either": [
-    8747,
-    8752,
-    8757
-   ],
-   "rewards": [
-    21206
-   ],
-   "checked": "forever"
-  },
-  "8758": {
-   "name": "The Path of the Invoker",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "chain": [
-    8757
-   ],
-   "either": [
-    8748,
-    8753,
-    8758
-   ],
-   "rewards": [
-    21207
-   ],
-   "checked": "forever"
-  },
-  "8759": {
-   "name": "The Path of the Invoker",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "chain": [
-    8757,
-    8758
-   ],
-   "either": [
-    8749,
-    8754,
-    8759
-   ],
-   "rewards": [
-    21208
-   ],
-   "checked": "forever"
-  },
-  "8760": {
-   "name": "The Path of the Invoker",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "chain": [
-    8757,
-    8758,
-    8759
-   ],
-   "either": [
-    8750,
-    8755,
-    8760
-   ],
-   "rewards": [
-    21209
-   ],
-   "checked": "forever"
-  },
-  "8761": {
-   "name": "The Grand Invoker",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "chain": [
-    8757,
-    8758,
-    8759,
-    8760
-   ],
-   "either": [
-    8751,
-    8756,
-    8761
-   ],
-   "rewards": [
-    21210
-   ],
-   "checked": "forever"
-  },
-  "8764": {
-   "name": "The Changing of Paths - Protector No More",
-   "level": 60,
-   "min_level": 60,
-   "kind": "repeatable",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "choices": [
-    21210,
-    21205
-   ],
-   "checked": "forever"
-  },
-  "8765": {
-   "name": "The Changing of Paths - Invoker No More",
-   "level": 60,
-   "min_level": 60,
-   "kind": "repeatable",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "choices": [
-    21200,
-    21205
-   ],
-   "checked": "forever"
-  },
-  "8766": {
-   "name": "The Changing of Paths - Conqueror No More",
-   "level": 60,
-   "min_level": 60,
-   "kind": "repeatable",
-   "giver": {
-    "type": "npc",
-    "id": 15192,
-    "name": "Anachronos",
-    "zone": "Tanaris",
-    "map": 1446,
-    "x": 65.3,
-    "y": 50.0
-   },
-   "choices": [
-    21200,
-    21210
    ],
    "checked": "forever"
   },
@@ -116078,6 +113292,12 @@
    "rank": "boss",
    "dungeon": "shadowfang-keep"
   },
+  "3914": {
+   "name": "Rethilgore",
+   "level": 20,
+   "rank": "boss",
+   "dungeon": "shadowfang-keep"
+  },
   "3927": {
    "name": "Wolf Master Nandos",
    "level": 25,
@@ -117568,8 +114788,20 @@
    "rank": "boss",
    "dungeon": "dire-maul"
   },
+  "11517": {
+   "name": "Oggleflint",
+   "level": 16,
+   "rank": "boss",
+   "dungeon": "ragefire-chasm"
+  },
   "11518": {
    "name": "Jergosh the Invoker",
+   "level": 16,
+   "rank": "boss",
+   "dungeon": "ragefire-chasm"
+  },
+  "11519": {
+   "name": "Bazzalan",
    "level": 16,
    "rank": "boss",
    "dungeon": "ragefire-chasm"
@@ -117678,26 +114910,6 @@
    "rank": "boss",
    "dungeon": "maraudon"
   },
-  "13217": {
-   "name": "Thanthaldis Snowgleam",
-   "rank": "vendor",
-   "title": "Stormpike Supply Officer",
-   "zone": "Hillsbrad Foothills",
-   "map": 1424,
-   "x": 43.4,
-   "y": 19.9,
-   "side": "alliance"
-  },
-  "13219": {
-   "name": "Jekyll Flandring",
-   "rank": "vendor",
-   "title": "Frostwolf Supply Officer",
-   "zone": "Alterac Mountains",
-   "map": 1416,
-   "x": 62.8,
-   "y": 59.3,
-   "side": "horde"
-  },
   "13280": {
    "name": "Hydrospawn",
    "level": 57,
@@ -117764,26 +114976,6 @@
    "rank": "boss",
    "dungeon": "dire-maul"
   },
-  "14753": {
-   "name": "Illiyana Moonblaze",
-   "rank": "vendor",
-   "title": "Silverwing Supply Officer",
-   "zone": "Ashenvale",
-   "map": 1440,
-   "x": 61.5,
-   "y": 83.9,
-   "side": "alliance"
-  },
-  "14754": {
-   "name": "Kelm Hargunth",
-   "rank": "vendor",
-   "title": "Warsong Supply Officer",
-   "zone": "The Barrens",
-   "map": 1413,
-   "x": 46.7,
-   "y": 8.4,
-   "side": "horde"
-  },
   "14846": {
    "name": "Lhara",
    "rank": "vendor",
@@ -117792,26 +114984,6 @@
    "map": 1412,
    "x": 36.4,
    "y": 38.0
-  },
-  "15126": {
-   "name": "Rutherford Twing",
-   "rank": "vendor",
-   "title": "Defilers Supply Officer",
-   "zone": "Arathi Highlands",
-   "map": 1417,
-   "x": 73.4,
-   "y": 29.7,
-   "side": "horde"
-  },
-  "15127": {
-   "name": "Samuel Hawke",
-   "rank": "vendor",
-   "title": "League of Arathor Supply Officer",
-   "zone": "Arathi Highlands",
-   "map": 1417,
-   "x": 46.0,
-   "y": 45.2,
-   "side": "alliance"
   },
   "15315": {
    "name": "Mylini Frostmoon",
