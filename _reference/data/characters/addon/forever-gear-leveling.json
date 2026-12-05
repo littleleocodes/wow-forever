@@ -3,7 +3,7 @@
  "made": "2026-12-04",
  "client_build": "1.60.1.71139",
  "sample": false,
- "note": "Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, craft or world-drop source. Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 2338 items), else the wowsims/forever simulator's item database (1783), else Classic's item table and its equip spells read as stats (427 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses are left out, as are random-suffix items, grey items, white items no vendor or boss gives, PvP and raid rewards, the battleground quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and raid factions' wares; a standing on the item itself is kept as the vendor source's rep. A binding is the client's, else Classic's (bind_basis classic) for an item Forever did not re-make; an item Forever re-made (its quality or required level moved, marked remade) with no client row has none. WoW: Forever's own items (ids 100000 and up, marked forever) come from the simulator's item database, which names their source (a boss and zone, a quest, a vendor, a reputation, a craft) but no drop chance, quest level or position: their drops have no chance, their quests a level_estimate (from the item's required level, the zone's range, or the item level), their npcs no position unless the npc is one of Classic's with a CMaNGOS spawn, and a dungeon of Forever's own its levels from its items (levels_estimated). A drop the database names no npc for gives its dungeon or zone; a reputation reward with no vendor named is a vendor source with its rep and no npc; a craft has no skill (the client holds none). An item whose required level neither the client nor the database holds is marked level_unknown and keeps only its quest and dungeon sources. PvP, battleground, raid and raid-faction rewards and items the database names no source for are left out; 421 Forever items the client lists are not in the simulator's database at all. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
+ "note": "Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, craft or world-drop source. Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 2318 items), else the wowsims/forever simulator's item database (1799), else Classic's item table and its equip spells read as stats (426 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses are left out, as are random-suffix items, grey items, white items no vendor or boss gives, relics with no stat, off-hand weapons for a class that does not dual wield, PvP and raid rewards (a quest or craft is a raid reward when it needs what only a raid gives: Head of Onyxia, Fiery Core, Primal Bat Leather, the chains after them), the battleground quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and raid factions' wares; a standing on the item itself is kept as the vendor source's rep. A binding is the client's, else Classic's (bind_basis classic) for an item Forever did not re-make; an item Forever re-made (its quality or required level moved, marked remade) with no client row has none. WoW: Forever's own items (ids 100000 and up, marked forever) come from the simulator's item database, which names their source (a boss and zone, a quest, a vendor, a reputation, a craft) but no drop chance, quest level or position: their drops have no chance, their quests a level_estimate (from the item's required level, the zone's range, or the item level), their npcs no position unless the npc is one of Classic's with a CMaNGOS spawn, and a dungeon of Forever's own its levels from its items (levels_estimated). A drop the database names no npc for gives its dungeon or zone; a reputation reward with no vendor named is a vendor source with its rep and no npc; a craft has no skill (the client holds none). An item whose required level neither the client nor the database holds is marked level_unknown and keeps only its quest and dungeon sources. PvP, battleground, raid and raid-faction rewards and items the database names no source for are left out; 421 Forever items the client lists are not in the simulator's database at all. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
  "credits": "GearCheck Leveling data (forever-gear-leveling.json), made by the wow-forever knowledge base.\nQuests, quest givers and positions, vendors, dungeon loot and drop chances, crafts and recipes, and the stats of items the WoW: Forever client tables lack come from the CMaNGOS classic-db world database (https://github.com/cmangos/classic-db, commit c33f90b8e), Copyright (C) the CMaNGOS project, licensed under the GNU General Public License version 3. This data file is a work derived from it and is distributed under the same licence: GNU GPL v3 (https://www.gnu.org/licenses/gpl-3.0.html). You may copy, change and share it under that licence's terms; it comes with no warranty.\nItem stats: the WoW: Forever client's item tables (via wago.tools) read by the wowsims/forever simulator's rules, and the simulator's item database (https://github.com/wowsims/forever, MIT licence), which also names the sources of WoW: Forever's own items; their crafts' reagents and their zones' dungeons come from the client's spell and map tables. Map positions use World of Warcraft Classic's map bounds.\nQuest levels, chains and drop chances are Classic's; WoW: Forever may differ. A reward marked checked is named as that item's source by the simulator's Forever item database.",
  "classes": [
   "paladin"
@@ -51178,30 +51178,6 @@
     }
    ]
   },
-  "9608": {
-   "name": "Shoni's Disarming Tool",
-   "quality": 2,
-   "equip": "INVTYPE_WEAPONOFFHAND",
-   "class_id": 2,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "bind_basis": "classic",
-   "stats": {},
-   "dps": 16.1,
-   "speed": 1.9,
-   "uncounted": [
-    "proc"
-   ],
-   "classic_stats": true,
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 2928,
-     "choice": true
-    }
-   ]
-  },
   "9609": {
    "name": "Shilly Mitts",
    "quality": 2,
@@ -86762,58 +86738,6 @@
     }
    ]
   },
-  "16980": {
-   "name": "Flarecore Mantle",
-   "quality": 4,
-   "equip": "INVTYPE_SHOULDER",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 56,
-   "bind": "equip",
-   "stats": {
-    "armor": 71,
-    "intellect": 10,
-    "spirit": 10,
-    "stamina": 9
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Tailoring",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 17017,
-     "pattern_from": "Pattern: Flarecore Mantle: a vendor",
-     "reagents": [
-      [
-       14048,
-       "Bolt of Runecloth",
-       12
-      ],
-      [
-       17010,
-       "Fiery Core",
-       4
-      ],
-      [
-       17011,
-       "Lava Core",
-       4
-      ],
-      [
-       12810,
-       "Enchanted Leather",
-       6
-      ],
-      [
-       14341,
-       "Rune Thread",
-       2
-      ]
-     ]
-    }
-   ]
-  },
   "16981": {
    "name": "Owlbeard Bracers",
    "quality": 2,
@@ -86833,149 +86757,6 @@
      "kind": "quest",
      "quest": 6481,
      "choice": true
-    }
-   ]
-  },
-  "16982": {
-   "name": "Corehound Boots",
-   "quality": 4,
-   "equip": "INVTYPE_FEET",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 54,
-   "bind": "equip",
-   "stats": {
-    "agility": 13,
-    "armor": 126,
-    "stamina": 10
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Leatherworking",
-     "skill": 295,
-     "recipe": "pattern",
-     "pattern_item": 17022,
-     "pattern_from": "Pattern: Corehound Boots: a vendor",
-     "reagents": [
-      [
-       17012,
-       "Core Leather",
-       20
-      ],
-      [
-       17010,
-       "Fiery Core",
-       6
-      ],
-      [
-       17011,
-       "Lava Core",
-       2
-      ],
-      [
-       14341,
-       "Rune Thread",
-       2
-      ]
-     ]
-    }
-   ]
-  },
-  "16983": {
-   "name": "Molten Helm",
-   "quality": 4,
-   "equip": "INVTYPE_HEAD",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 55,
-   "bind": "equip",
-   "stats": {
-    "armor": 150,
-    "dodge_rating": 12,
-    "stamina": 16
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Leatherworking",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 17023,
-     "pattern_from": "Pattern: Molten Helm: a vendor",
-     "reagents": [
-      [
-       17012,
-       "Core Leather",
-       15
-      ],
-      [
-       17010,
-       "Fiery Core",
-       3
-      ],
-      [
-       17011,
-       "Lava Core",
-       6
-      ],
-      [
-       14341,
-       "Rune Thread",
-       2
-      ]
-     ]
-    }
-   ]
-  },
-  "16984": {
-   "name": "Black Dragonscale Boots",
-   "quality": 4,
-   "equip": "INVTYPE_FEET",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 56,
-   "bind": "equip",
-   "stats": {
-    "armor": 270,
-    "attack_power": 28,
-    "stamina": 10
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Leatherworking",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 17025,
-     "pattern_from": "Pattern: Black Dragonscale Boots: a vendor",
-     "reagents": [
-      [
-       12810,
-       "Enchanted Leather",
-       6
-      ],
-      [
-       15416,
-       "Black Dragonscale",
-       30
-      ],
-      [
-       17010,
-       "Fiery Core",
-       4
-      ],
-      [
-       17011,
-       "Lava Core",
-       3
-      ],
-      [
-       14341,
-       "Rune Thread",
-       2
-      ]
-     ]
     }
    ]
   },
@@ -87040,89 +86821,6 @@
      "kind": "quest",
      "quest": 6283,
      "choice": true
-    }
-   ]
-  },
-  "16988": {
-   "name": "Fiery Chain Shoulders",
-   "quality": 4,
-   "equip": "INVTYPE_SHOULDER",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 57,
-   "bind": "equip",
-   "stats": {
-    "armor": 299,
-    "intellect": 14,
-    "stamina": 10
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Blacksmithing",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 17053,
-     "pattern_from": "Plans: Fiery Chain Shoulders: a vendor",
-     "reagents": [
-      [
-       11371,
-       "Dark Iron Bar",
-       16
-      ],
-      [
-       17010,
-       "Fiery Core",
-       4
-      ],
-      [
-       17011,
-       "Lava Core",
-       5
-      ]
-     ]
-    }
-   ]
-  },
-  "16989": {
-   "name": "Fiery Chain Girdle",
-   "quality": 4,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 54,
-   "bind": "equip",
-   "stats": {
-    "armor": 214,
-    "intellect": 9,
-    "spirit": 8,
-    "stamina": 10
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Blacksmithing",
-     "skill": 295,
-     "recipe": "pattern",
-     "pattern_item": 17049,
-     "pattern_from": "Plans: Fiery Chain Girdle: a vendor",
-     "reagents": [
-      [
-       11371,
-       "Dark Iron Bar",
-       6
-      ],
-      [
-       17010,
-       "Fiery Core",
-       3
-      ],
-      [
-       17011,
-       "Lava Core",
-       3
-      ]
-     ]
     }
    ]
   },
@@ -87322,178 +87020,6 @@
      "mob_levels": [
       47,
       53
-     ]
-    }
-   ]
-  },
-  "17013": {
-   "name": "Dark Iron Leggings",
-   "quality": 4,
-   "equip": "INVTYPE_LEGS",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 55,
-   "bind": "equip",
-   "stats": {
-    "armor": 778,
-    "stamina": 14
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Blacksmithing",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 17052,
-     "pattern_from": "Plans: Dark Iron Leggings: a vendor",
-     "reagents": [
-      [
-       11371,
-       "Dark Iron Bar",
-       16
-      ],
-      [
-       17010,
-       "Fiery Core",
-       4
-      ],
-      [
-       17011,
-       "Lava Core",
-       6
-      ]
-     ]
-    }
-   ]
-  },
-  "17014": {
-   "name": "Dark Iron Bracers",
-   "quality": 4,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 54,
-   "bind": "equip",
-   "stats": {
-    "armor": 394,
-    "stamina": 7
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Blacksmithing",
-     "skill": 295,
-     "recipe": "pattern",
-     "pattern_item": 17051,
-     "pattern_from": "Plans: Dark Iron Bracers: a vendor",
-     "reagents": [
-      [
-       11371,
-       "Dark Iron Bar",
-       4
-      ],
-      [
-       17010,
-       "Fiery Core",
-       2
-      ],
-      [
-       17011,
-       "Lava Core",
-       2
-      ]
-     ]
-    }
-   ]
-  },
-  "17015": {
-   "name": "Dark Iron Reaver",
-   "quality": 3,
-   "equip": "INVTYPE_WEAPONMAINHAND",
-   "class_id": 2,
-   "subclass_id": 7,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "stamina": 10
-   },
-   "dps": 42.7,
-   "speed": 2.4,
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Blacksmithing",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 17059,
-     "pattern_from": "Plans: Dark Iron Reaver: a vendor",
-     "reagents": [
-      [
-       11371,
-       "Dark Iron Bar",
-       16
-      ],
-      [
-       17010,
-       "Fiery Core",
-       12
-      ],
-      [
-       11382,
-       "Blood of the Mountain",
-       2
-      ],
-      [
-       12810,
-       "Enchanted Leather",
-       2
-      ]
-     ]
-    }
-   ]
-  },
-  "17016": {
-   "name": "Dark Iron Destroyer",
-   "quality": 3,
-   "equip": "INVTYPE_WEAPONMAINHAND",
-   "class_id": 2,
-   "subclass_id": 0,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "strength": 10
-   },
-   "dps": 42.7,
-   "speed": 2.4,
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Blacksmithing",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 17060,
-     "pattern_from": "Plans: Dark Iron Destroyer: a vendor",
-     "reagents": [
-      [
-       11371,
-       "Dark Iron Bar",
-       18
-      ],
-      [
-       17011,
-       "Lava Core",
-       12
-      ],
-      [
-       11382,
-       "Blood of the Mountain",
-       2
-      ],
-      [
-       12810,
-       "Enchanted Leather",
-       2
-      ]
      ]
     }
    ]
@@ -88144,68 +87670,6 @@
      "kind": "vendor",
      "npc": 6028,
      "price": 4399
-    }
-   ]
-  },
-  "17193": {
-   "name": "Sulfuron Hammer",
-   "quality": 4,
-   "equip": "INVTYPE_2HWEAPON",
-   "class_id": 2,
-   "subclass_id": 5,
-   "level": 60,
-   "bind": "equip",
-   "stats": {},
-   "dps": 63.6,
-   "speed": 3.7,
-   "uncounted": [
-    "proc"
-   ],
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Blacksmithing",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 18592,
-     "pattern_from": "Plans: Sulfuron Hammer: a quest or other source",
-     "reagents": [
-      [
-       17203,
-       "Sulfuron Ingot",
-       8
-      ],
-      [
-       11371,
-       "Dark Iron Bar",
-       20
-      ],
-      [
-       12360,
-       "Arcanite Bar",
-       50
-      ],
-      [
-       7078,
-       "Essence of Fire",
-       25
-      ],
-      [
-       11382,
-       "Blood of the Mountain",
-       10
-      ],
-      [
-       17011,
-       "Lava Core",
-       10
-      ],
-      [
-       17010,
-       "Fiery Core",
-       10
-      ]
-     ]
     }
    ]
   },
@@ -89482,60 +88946,6 @@
     }
    ]
   },
-  "18168": {
-   "name": "Force Reactive Disk",
-   "quality": 4,
-   "equip": "INVTYPE_SHIELD",
-   "class_id": 4,
-   "subclass_id": 6,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 2548,
-    "block_value": 44,
-    "stamina": 11
-   },
-   "uncounted": [
-    "equip"
-   ],
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Engineering",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 18291,
-     "pattern_from": "Schematic: Force Reactive Disk: a drop",
-     "reagents": [
-      [
-       12360,
-       "Arcanite Bar",
-       6
-      ],
-      [
-       16006,
-       "Delicate Arcanite Converter",
-       2
-      ],
-      [
-       7082,
-       "Essence of Air",
-       8
-      ],
-      [
-       12803,
-       "Living Essence",
-       12
-      ],
-      [
-       7076,
-       "Essence of Earth",
-       8
-      ]
-     ]
-    }
-   ]
-  },
   "18238": {
    "name": "Shadowskin Gloves",
    "quality": 3,
@@ -89587,68 +88997,6 @@
        8343,
        "Heavy Silken Thread",
        1
-      ]
-     ]
-    }
-   ]
-  },
-  "18263": {
-   "name": "Flarecore Wraps",
-   "quality": 4,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "equip",
-   "classes": [
-    "warrior",
-    "paladin",
-    "hunter",
-    "rogue",
-    "priest",
-    "shaman",
-    "mage",
-    "warlock",
-    "druid"
-   ],
-   "stats": {
-    "armor": 43,
-    "intellect": 8,
-    "mp5": 9
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Tailoring",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 18265,
-     "pattern_from": "Pattern: Flarecore Wraps: a drop",
-     "reagents": [
-      [
-       14342,
-       "Mooncloth",
-       6
-      ],
-      [
-       17010,
-       "Fiery Core",
-       8
-      ],
-      [
-       7078,
-       "Essence of Fire",
-       2
-      ],
-      [
-       12810,
-       "Enchanted Leather",
-       6
-      ],
-      [
-       14341,
-       "Rune Thread",
-       4
       ]
      ]
     }
@@ -90967,48 +90315,6 @@
     }
    ]
   },
-  "18398": {
-   "name": "Tidal Loop",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "stats": {
-    "intellect": 7,
-    "spirit": 4,
-    "stamina": 4
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7486,
-     "choice": true
-    }
-   ]
-  },
-  "18399": {
-   "name": "Ocean's Breeze",
-   "quality": 3,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "stats": {
-    "agility": 7,
-    "stamina": 4,
-    "strength": 4
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7486,
-     "choice": true
-    }
-   ]
-  },
   "18400": {
    "name": "Ring of Living Stone",
    "quality": 2,
@@ -91045,60 +90351,6 @@
     {
      "kind": "quest",
      "quest": 6845,
-     "choice": true
-    }
-   ]
-  },
-  "18403": {
-   "name": "Dragonslayer's Signet",
-   "quality": 4,
-   "equip": "INVTYPE_FINGER",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "stats": {
-    "crit_rating": 14,
-    "intellect": 11,
-    "spell_power": 7,
-    "stamina": 11
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7491,
-     "choice": true
-    },
-    {
-     "kind": "quest",
-     "quest": 7496,
-     "choice": true
-    }
-   ]
-  },
-  "18404": {
-   "name": "Onyxia Tooth Pendant",
-   "quality": 4,
-   "equip": "INVTYPE_NECK",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "stats": {
-    "agility": 7,
-    "crit_rating": 14,
-    "hit_rating": 10,
-    "stamina": 8
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7491,
-     "choice": true
-    },
-    {
-     "kind": "quest",
-     "quest": 7496,
      "choice": true
     }
    ]
@@ -91174,32 +90426,6 @@
        6
       ]
      ]
-    }
-   ]
-  },
-  "18406": {
-   "name": "Onyxia Blood Talisman",
-   "quality": 4,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "stats": {
-    "defense_rating": 8,
-    "health_regen": 12,
-    "parry_rating": 15
-   },
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7491,
-     "choice": true
-    },
-    {
-     "kind": "quest",
-     "quest": 7496,
-     "choice": true
     }
    ]
   },
@@ -93926,28 +93152,6 @@
     }
    ]
   },
-  "19019": {
-   "name": "Thunderfury, Blessed Blade of the Windseeker",
-   "quality": 5,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 7,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {},
-   "dps": 41.8,
-   "speed": 1.9,
-   "uncounted": [
-    "proc"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 7787
-    }
-   ]
-  },
   "19037": {
    "name": "Emerald Peak Spaulders",
    "quality": 2,
@@ -94890,193 +94094,6 @@
     }
    ]
   },
-  "19148": {
-   "name": "Dark Iron Helm",
-   "quality": 4,
-   "equip": "INVTYPE_HEAD",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 758,
-    "stamina": 20
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Blacksmithing",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19206,
-     "pattern_from": "Plans: Dark Iron Helm: a vendor",
-     "reagents": [
-      [
-       17011,
-       "Lava Core",
-       4
-      ],
-      [
-       17010,
-       "Fiery Core",
-       2
-      ],
-      [
-       11371,
-       "Dark Iron Bar",
-       4
-      ]
-     ]
-    }
-   ]
-  },
-  "19149": {
-   "name": "Lava Belt",
-   "quality": 4,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 223,
-    "stamina": 15
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Leatherworking",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19330,
-     "pattern_from": "Pattern: Lava Belt: a vendor",
-     "reagents": [
-      [
-       17011,
-       "Lava Core",
-       5
-      ],
-      [
-       15407,
-       "Cured Rugged Hide",
-       4
-      ],
-      [
-       14227,
-       "Ironweb Spider Silk",
-       4
-      ]
-     ]
-    }
-   ]
-  },
-  "19156": {
-   "name": "Flarecore Robe",
-   "quality": 4,
-   "equip": "INVTYPE_ROBE",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 102,
-    "spell_power": 23,
-    "stamina": 35
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Tailoring",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19219,
-     "pattern_from": "Pattern: Flarecore Robe: a vendor",
-     "reagents": [
-      [
-       14342,
-       "Mooncloth",
-       10
-      ],
-      [
-       17010,
-       "Fiery Core",
-       2
-      ],
-      [
-       17011,
-       "Lava Core",
-       3
-      ],
-      [
-       7078,
-       "Essence of Fire",
-       6
-      ],
-      [
-       14227,
-       "Ironweb Spider Silk",
-       4
-      ]
-     ]
-    }
-   ]
-  },
-  "19157": {
-   "name": "Chromatic Gauntlets",
-   "quality": 4,
-   "equip": "INVTYPE_HAND",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 279,
-    "attack_power": 44,
-    "crit_rating": 14
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Leatherworking",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19331,
-     "pattern_from": "Pattern: Chromatic Gauntlets: a vendor",
-     "reagents": [
-      [
-       17010,
-       "Fiery Core",
-       5
-      ],
-      [
-       17011,
-       "Lava Core",
-       2
-      ],
-      [
-       17012,
-       "Core Leather",
-       4
-      ],
-      [
-       12607,
-       "Brilliant Chromatic Scale",
-       4
-      ],
-      [
-       15407,
-       "Cured Rugged Hide",
-       4
-      ],
-      [
-       14227,
-       "Ironweb Spider Silk",
-       4
-      ]
-     ]
-    }
-   ]
-  },
   "19159": {
    "name": "Woven Ivy Necklace",
    "quality": 3,
@@ -95095,417 +94112,6 @@
      "kind": "quest",
      "quest": 7861,
      "choice": true
-    }
-   ]
-  },
-  "19162": {
-   "name": "Corehound Belt",
-   "quality": 4,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 118,
-    "intellect": 16,
-    "spell_damage": 21,
-    "spell_healing": 62
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Leatherworking",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19332,
-     "pattern_from": "Pattern: Corehound Belt: a vendor",
-     "reagents": [
-      [
-       17010,
-       "Fiery Core",
-       8
-      ],
-      [
-       17012,
-       "Core Leather",
-       12
-      ],
-      [
-       12810,
-       "Enchanted Leather",
-       10
-      ],
-      [
-       15407,
-       "Cured Rugged Hide",
-       4
-      ],
-      [
-       14227,
-       "Ironweb Spider Silk",
-       4
-      ]
-     ]
-    }
-   ]
-  },
-  "19163": {
-   "name": "Molten Belt",
-   "quality": 4,
-   "equip": "INVTYPE_WAIST",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "agility": 28,
-    "armor": 118,
-    "stamina": 16
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Leatherworking",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19333,
-     "pattern_from": "Pattern: Molten Belt: a vendor",
-     "reagents": [
-      [
-       17010,
-       "Fiery Core",
-       2
-      ],
-      [
-       17011,
-       "Lava Core",
-       7
-      ],
-      [
-       7076,
-       "Essence of Earth",
-       6
-      ],
-      [
-       15407,
-       "Cured Rugged Hide",
-       4
-      ],
-      [
-       14227,
-       "Ironweb Spider Silk",
-       4
-      ]
-     ]
-    }
-   ]
-  },
-  "19164": {
-   "name": "Dark Iron Gauntlets",
-   "quality": 4,
-   "equip": "INVTYPE_HAND",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "agility": 12,
-    "armor": 495,
-    "stamina": 16
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Blacksmithing",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19207,
-     "pattern_from": "Plans: Dark Iron Gauntlets: a vendor",
-     "reagents": [
-      [
-       17011,
-       "Lava Core",
-       3
-      ],
-      [
-       17010,
-       "Fiery Core",
-       5
-      ],
-      [
-       17012,
-       "Core Leather",
-       4
-      ],
-      [
-       11371,
-       "Dark Iron Bar",
-       4
-      ],
-      [
-       11382,
-       "Blood of the Mountain",
-       2
-      ]
-     ]
-    }
-   ]
-  },
-  "19165": {
-   "name": "Flarecore Leggings",
-   "quality": 4,
-   "equip": "INVTYPE_LEGS",
-   "class_id": 4,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 94,
-    "spell_power": 43,
-    "stamina": 21
-   },
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Tailoring",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19220,
-     "pattern_from": "Pattern: Flarecore Leggings: a vendor",
-     "reagents": [
-      [
-       14342,
-       "Mooncloth",
-       8
-      ],
-      [
-       17010,
-       "Fiery Core",
-       5
-      ],
-      [
-       17011,
-       "Lava Core",
-       3
-      ],
-      [
-       7078,
-       "Essence of Fire",
-       10
-      ],
-      [
-       14227,
-       "Ironweb Spider Silk",
-       4
-      ]
-     ]
-    }
-   ]
-  },
-  "19167": {
-   "name": "Blackfury",
-   "quality": 4,
-   "equip": "INVTYPE_2HWEAPON",
-   "class_id": 2,
-   "subclass_id": 6,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "crit_rating": 14,
-    "stamina": 15,
-    "strength": 35
-   },
-   "dps": 62.6,
-   "speed": 2.1,
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Blacksmithing",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19209,
-     "pattern_from": "Plans: Blackfury: a vendor",
-     "reagents": [
-      [
-       17011,
-       "Lava Core",
-       5
-      ],
-      [
-       17010,
-       "Fiery Core",
-       2
-      ],
-      [
-       12360,
-       "Arcanite Bar",
-       16
-      ],
-      [
-       11371,
-       "Dark Iron Bar",
-       6
-      ]
-     ]
-    }
-   ]
-  },
-  "19168": {
-   "name": "Blackguard",
-   "quality": 4,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 7,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "parry_rating": 15,
-    "stamina": 12
-   },
-   "dps": 51.7,
-   "speed": 1.8,
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Blacksmithing",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19211,
-     "pattern_from": "Plans: Blackguard: a vendor",
-     "reagents": [
-      [
-       17011,
-       "Lava Core",
-       6
-      ],
-      [
-       17010,
-       "Fiery Core",
-       6
-      ],
-      [
-       12360,
-       "Arcanite Bar",
-       10
-      ],
-      [
-       11371,
-       "Dark Iron Bar",
-       6
-      ],
-      [
-       12809,
-       "Guardian Stone",
-       12
-      ]
-     ]
-    }
-   ]
-  },
-  "19169": {
-   "name": "Nightfall",
-   "quality": 4,
-   "equip": "INVTYPE_2HWEAPON",
-   "class_id": 2,
-   "subclass_id": 1,
-   "level": 60,
-   "bind": "equip",
-   "stats": {},
-   "dps": 67.0,
-   "speed": 3.5,
-   "uncounted": [
-    "proc"
-   ],
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Blacksmithing",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19212,
-     "pattern_from": "Plans: Nightfall: a vendor",
-     "reagents": [
-      [
-       17011,
-       "Lava Core",
-       8
-      ],
-      [
-       17010,
-       "Fiery Core",
-       5
-      ],
-      [
-       12360,
-       "Arcanite Bar",
-       10
-      ],
-      [
-       11371,
-       "Dark Iron Bar",
-       12
-      ],
-      [
-       12364,
-       "Huge Emerald",
-       4
-      ]
-     ]
-    }
-   ]
-  },
-  "19170": {
-   "name": "Ebon Hand",
-   "quality": 4,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 4,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "stamina": 9
-   },
-   "dps": 51.6,
-   "speed": 2.5,
-   "uncounted": [
-    "proc"
-   ],
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Blacksmithing",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19210,
-     "pattern_from": "Plans: Ebon Hand: a vendor",
-     "reagents": [
-      [
-       17011,
-       "Lava Core",
-       4
-      ],
-      [
-       17010,
-       "Fiery Core",
-       7
-      ],
-      [
-       12360,
-       "Arcanite Bar",
-       12
-      ],
-      [
-       11371,
-       "Dark Iron Bar",
-       8
-      ],
-      [
-       12800,
-       "Azerothian Diamond",
-       4
-      ]
-     ]
     }
    ]
   },
@@ -95985,258 +94591,6 @@
     }
    ]
   },
-  "19685": {
-   "name": "Primal Batskin Jerkin",
-   "quality": 3,
-   "equip": "INVTYPE_CHEST",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "agility": 32,
-    "armor": 181,
-    "hit_rating": 10,
-    "stamina": 6
-   },
-   "uncounted": [
-    "set"
-   ],
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Leatherworking",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19769,
-     "pattern_from": "Pattern: Primal Batskin Jerkin: a vendor",
-     "reagents": [
-      [
-       19767,
-       "Primal Bat Leather",
-       14
-      ],
-      [
-       15407,
-       "Cured Rugged Hide",
-       5
-      ],
-      [
-       12803,
-       "Living Essence",
-       4
-      ],
-      [
-       14341,
-       "Rune Thread",
-       4
-      ]
-     ]
-    }
-   ]
-  },
-  "19686": {
-   "name": "Primal Batskin Gloves",
-   "quality": 3,
-   "equip": "INVTYPE_HAND",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "agility": 10,
-    "armor": 113,
-    "hit_rating": 20,
-    "stamina": 9
-   },
-   "uncounted": [
-    "set"
-   ],
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Leatherworking",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19770,
-     "pattern_from": "Pattern: Primal Batskin Gloves: a vendor",
-     "reagents": [
-      [
-       19767,
-       "Primal Bat Leather",
-       10
-      ],
-      [
-       15407,
-       "Cured Rugged Hide",
-       4
-      ],
-      [
-       12803,
-       "Living Essence",
-       4
-      ],
-      [
-       14341,
-       "Rune Thread",
-       3
-      ]
-     ]
-    }
-   ]
-  },
-  "19687": {
-   "name": "Primal Batskin Bracers",
-   "quality": 3,
-   "equip": "INVTYPE_WRIST",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "agility": 14,
-    "armor": 79,
-    "hit_rating": 10,
-    "stamina": 7
-   },
-   "uncounted": [
-    "set"
-   ],
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Leatherworking",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19771,
-     "pattern_from": "Pattern: Primal Batskin Bracers: a vendor",
-     "reagents": [
-      [
-       19767,
-       "Primal Bat Leather",
-       8
-      ],
-      [
-       15407,
-       "Cured Rugged Hide",
-       3
-      ],
-      [
-       12803,
-       "Living Essence",
-       4
-      ],
-      [
-       14341,
-       "Rune Thread",
-       3
-      ]
-     ]
-    }
-   ]
-  },
-  "19688": {
-   "name": "Blood Tiger Breastplate",
-   "quality": 3,
-   "equip": "INVTYPE_CHEST",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 181,
-    "intellect": 16,
-    "spirit": 13,
-    "stamina": 17,
-    "strength": 17
-   },
-   "uncounted": [
-    "set"
-   ],
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Leatherworking",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19772,
-     "pattern_from": "Pattern: Blood Tiger Breastplate: a vendor",
-     "reagents": [
-      [
-       19768,
-       "Primal Tiger Leather",
-       35
-      ],
-      [
-       19726,
-       "Bloodvine",
-       2
-      ],
-      [
-       15407,
-       "Cured Rugged Hide",
-       3
-      ],
-      [
-       14341,
-       "Rune Thread",
-       3
-      ]
-     ]
-    }
-   ]
-  },
-  "19689": {
-   "name": "Blood Tiger Shoulders",
-   "quality": 3,
-   "equip": "INVTYPE_SHOULDER",
-   "class_id": 4,
-   "subclass_id": 2,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 136,
-    "intellect": 12,
-    "spirit": 10,
-    "stamina": 13,
-    "strength": 13
-   },
-   "uncounted": [
-    "set"
-   ],
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Leatherworking",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 19773,
-     "pattern_from": "Pattern: Blood Tiger Shoulders: a vendor",
-     "reagents": [
-      [
-       19768,
-       "Primal Tiger Leather",
-       25
-      ],
-      [
-       19726,
-       "Bloodvine",
-       2
-      ],
-      [
-       15407,
-       "Cured Rugged Hide",
-       3
-      ],
-      [
-       14341,
-       "Rune Thread",
-       3
-      ]
-     ]
-    }
-   ]
-  },
   "19690": {
    "name": "Bloodsoul Breastplate",
    "quality": 3,
@@ -96536,69 +94890,6 @@
     {
      "kind": "quest",
      "quest": 5213,
-     "choice": true
-    }
-   ]
-  },
-  "19948": {
-   "name": "Zandalarian Hero Badge",
-   "quality": 4,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {},
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8183,
-     "choice": true
-    }
-   ]
-  },
-  "19949": {
-   "name": "Zandalarian Hero Medallion",
-   "quality": 4,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {},
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8183,
-     "choice": true
-    }
-   ]
-  },
-  "19950": {
-   "name": "Zandalarian Hero Charm",
-   "quality": 4,
-   "equip": "INVTYPE_TRINKET",
-   "class_id": 4,
-   "subclass_id": 0,
-   "level": 0,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {},
-   "uncounted": [
-    "use"
-   ],
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8183,
      "choice": true
     }
    ]
@@ -98812,55 +97103,6 @@
     }
    ]
   },
-  "22194": {
-   "name": "Black Grasp of the Destroyer",
-   "quality": 4,
-   "equip": "INVTYPE_HAND",
-   "class_id": 4,
-   "subclass_id": 3,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 279,
-    "attack_power": 28,
-    "crit_rating": 14
-   },
-   "uncounted": [
-    "equip"
-   ],
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Blacksmithing",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 22220,
-     "pattern_from": "Plans: Black Grasp of the Destroyer: a drop",
-     "reagents": [
-      [
-       22203,
-       "Large Obsidian Shard",
-       8
-      ],
-      [
-       22202,
-       "Small Obsidian Shard",
-       24
-      ],
-      [
-       12810,
-       "Enchanted Leather",
-       8
-      ],
-      [
-       13512,
-       "Flask of Supreme Power",
-       1
-      ]
-     ]
-    }
-   ]
-  },
   "22195": {
    "name": "Light Obsidian Belt",
    "quality": 3,
@@ -98894,60 +97136,6 @@
       [
        12810,
        "Enchanted Leather",
-       4
-      ]
-     ]
-    }
-   ]
-  },
-  "22196": {
-   "name": "Thick Obsidian Breastplate",
-   "quality": 4,
-   "equip": "INVTYPE_CHEST",
-   "class_id": 4,
-   "subclass_id": 4,
-   "level": 60,
-   "bind": "equip",
-   "stats": {
-    "armor": 814,
-    "stamina": 16,
-    "strength": 38
-   },
-   "uncounted": [
-    "equip"
-   ],
-   "sources": [
-    {
-     "kind": "craft",
-     "profession": "Blacksmithing",
-     "skill": 300,
-     "recipe": "pattern",
-     "pattern_item": 22222,
-     "pattern_from": "Plans: Thick Obsidian Breastplate: a drop",
-     "reagents": [
-      [
-       22203,
-       "Large Obsidian Shard",
-       18
-      ],
-      [
-       22202,
-       "Small Obsidian Shard",
-       40
-      ],
-      [
-       12655,
-       "Enchanted Thorium Bar",
-       12
-      ],
-      [
-       7076,
-       "Essence of Earth",
-       10
-      ],
-      [
-       12364,
-       "Huge Emerald",
        4
       ]
      ]
@@ -99627,29 +97815,6 @@
        2
       ]
      ]
-    }
-   ]
-  },
-  "22400": {
-   "name": "Libram of Truth",
-   "quality": 3,
-   "equip": "INVTYPE_RELIC",
-   "class_id": 4,
-   "subclass_id": 7,
-   "level": 52,
-   "bind": "pickup",
-   "bind_basis": "classic",
-   "unique": true,
-   "stats": {},
-   "uncounted": [
-    "equip"
-   ],
-   "sources": [
-    {
-     "kind": "drop",
-     "npc": 9938,
-     "chance": 0.2,
-     "basis": "classic"
     }
    ]
   },
@@ -101435,82 +99600,6 @@
     }
    ]
   },
-  "23201": {
-   "name": "Libram of Divinity",
-   "quality": 3,
-   "equip": "INVTYPE_RELIC",
-   "class_id": 4,
-   "subclass_id": 7,
-   "level": 60,
-   "bind": "pickup",
-   "bind_basis": "classic",
-   "unique": true,
-   "stats": {},
-   "uncounted": [
-    "equip"
-   ],
-   "sources": [
-    {
-     "kind": "drop",
-     "npc": 10502,
-     "chance": 0.0111,
-     "basis": "classic"
-    },
-    {
-     "kind": "drop",
-     "npc": 10504,
-     "chance": 0.037,
-     "basis": "classic"
-    },
-    {
-     "kind": "drop",
-     "npc": 10505,
-     "chance": 0.0111,
-     "basis": "classic"
-    },
-    {
-     "kind": "drop",
-     "npc": 10507,
-     "chance": 0.0111,
-     "basis": "classic"
-    },
-    {
-     "kind": "drop",
-     "npc": 10901,
-     "chance": 0.0111,
-     "basis": "classic"
-    },
-    {
-     "kind": "drop",
-     "npc": 11261,
-     "chance": 0.0111,
-     "basis": "classic"
-    }
-   ]
-  },
-  "23203": {
-   "name": "Libram of Fervor",
-   "quality": 3,
-   "equip": "INVTYPE_RELIC",
-   "class_id": 4,
-   "subclass_id": 7,
-   "level": 60,
-   "bind": "equip",
-   "unique": true,
-   "stats": {},
-   "uncounted": [
-    "equip"
-   ],
-   "sources": [
-    {
-     "kind": "world",
-     "mob_levels": [
-      56,
-      61
-     ]
-    }
-   ]
-  },
   "213105": {
    "name": "Shawarmageddon",
    "quality": 2,
@@ -101532,6 +99621,196 @@
      "kind": "quest",
      "quest": 79678,
      "basis": "forever"
+    }
+   ]
+  },
+  "249394": {
+   "name": "Orb of Mystic Insight",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 25,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "intellect": 6,
+    "spell_power": 7
+   },
+   "ilvl": 30,
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Enchanting",
+     "basis": "forever",
+     "reagents": [
+      [
+       10978,
+       "Small Glimmering Shard",
+       2
+      ],
+      [
+       11082,
+       "Greater Astral Essence",
+       2
+      ],
+      [
+       10940,
+       "Strange Dust",
+       5
+      ]
+     ]
+    }
+   ]
+  },
+  "249395": {
+   "name": "Orb of Souls",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 25,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "spell_damage": 4,
+    "spell_healing": 13,
+    "spirit": 6
+   },
+   "ilvl": 30,
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Enchanting",
+     "basis": "forever",
+     "reagents": [
+      [
+       10978,
+       "Small Glimmering Shard",
+       2
+      ],
+      [
+       11082,
+       "Greater Astral Essence",
+       2
+      ],
+      [
+       11083,
+       "Soul Dust",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  "249455": {
+   "name": "Truesilver Conduit",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 45,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "intellect": 8,
+    "spell_power": 10,
+    "stamina": 8
+   },
+   "ilvl": 50,
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Enchanting",
+     "basis": "forever",
+     "reagents": [
+      [
+       11178,
+       "Large Radiant Shard",
+       3
+      ],
+      [
+       11177,
+       "Small Radiant Shard",
+       1
+      ],
+      [
+       11291,
+       "Star Wood",
+       2
+      ],
+      [
+       11175,
+       "Greater Nether Essence",
+       2
+      ],
+      [
+       11176,
+       "Dream Dust",
+       3
+      ],
+      [
+       249409,
+       "Cerulean Dye",
+       1
+      ],
+      [
+       249430,
+       "Magenta Dye",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  "249456": {
+   "name": "Twisting Essence Jar",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 45,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "spell_damage": 6,
+    "spell_healing": 19,
+    "spirit": 8,
+    "stamina": 8
+   },
+   "ilvl": 50,
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Enchanting",
+     "basis": "forever",
+     "reagents": [
+      [
+       6037,
+       "Truesilver Bar",
+       4
+      ],
+      [
+       11175,
+       "Greater Nether Essence",
+       12
+      ],
+      [
+       11135,
+       "Greater Mystic Essence",
+       12
+      ],
+      [
+       249409,
+       "Cerulean Dye",
+       1
+      ],
+      [
+       249430,
+       "Magenta Dye",
+       2
+      ]
+     ]
     }
    ]
   },
@@ -121961,6 +120240,29 @@
     }
    ]
   },
+  "260201": {
+   "name": "Highborne Memory Crystal",
+   "quality": 2,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 0,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "spell_damage": 6,
+    "spell_healing": 19,
+    "spirit": 9
+   },
+   "ilvl": 55,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 89053,
+     "basis": "forever"
+    }
+   ]
+  },
   "260205": {
    "name": "Highborne Research Tablet",
    "quality": 2,
@@ -121980,6 +120282,27 @@
     {
      "kind": "quest",
      "quest": 89053,
+     "basis": "forever"
+    }
+   ]
+  },
+  "260208": {
+   "name": "Prelate's Orb",
+   "quality": 2,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 0,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "spirit": 13
+   },
+   "ilvl": 55,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 88813,
      "basis": "forever"
     }
    ]
@@ -123618,6 +121941,28 @@
     }
    ]
   },
+  "270112": {
+   "name": "Gryphon Rider's Crop",
+   "quality": 2,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 0,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "intellect": 7,
+    "spell_power": 12
+   },
+   "ilvl": 53,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 2994,
+     "basis": "forever"
+    }
+   ]
+  },
   "270113": {
    "name": "Singed Cloth Robe",
    "quality": 2,
@@ -124821,6 +123166,29 @@
     }
    ]
   },
+  "271805": {
+   "name": "Thrice-Damned Effigy",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 35,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "intellect": 4,
+    "spirit": 7,
+    "stamina": 2
+   },
+   "ilvl": 42,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 93128,
+     "basis": "forever"
+    }
+   ]
+  },
   "271810": {
    "name": "Corpsefeeder's Shedding",
    "quality": 3,
@@ -125479,6 +123847,84 @@
    },
    "dps": 38.1,
    "speed": 3.1,
+   "ilvl": 43,
+   "sources": [
+    {
+     "kind": "vendor",
+     "basis": "forever",
+     "rep": {
+      "faction": "Theramore Expeditionary Force",
+      "standing": "Revered"
+     }
+    }
+   ]
+  },
+  "271932": {
+   "name": "Insurgent's Manifesto",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 58,
+   "forever": true,
+   "side": "alliance",
+   "stats": {
+    "intellect": 7,
+    "spell_power": 8,
+    "stamina": 17
+   },
+   "ilvl": 63,
+   "sources": [
+    {
+     "kind": "vendor",
+     "basis": "forever",
+     "rep": {
+      "faction": "Theramore Expeditionary Force",
+      "standing": "Revered"
+     }
+    }
+   ]
+  },
+  "271933": {
+   "name": "Insurgent's Manifesto",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 48,
+   "forever": true,
+   "side": "alliance",
+   "stats": {
+    "intellect": 6,
+    "spell_power": 5,
+    "stamina": 14
+   },
+   "ilvl": 53,
+   "sources": [
+    {
+     "kind": "vendor",
+     "basis": "forever",
+     "rep": {
+      "faction": "Theramore Expeditionary Force",
+      "standing": "Revered"
+     }
+    }
+   ]
+  },
+  "271934": {
+   "name": "Insurgent's Manifesto",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 38,
+   "forever": true,
+   "side": "alliance",
+   "stats": {
+    "intellect": 5,
+    "spell_power": 4,
+    "stamina": 12
+   },
    "ilvl": 43,
    "sources": [
     {
@@ -126581,6 +125027,87 @@
    },
    "dps": 38.1,
    "speed": 3.1,
+   "ilvl": 43,
+   "sources": [
+    {
+     "kind": "vendor",
+     "npc": 263570,
+     "basis": "forever",
+     "rep": {
+      "faction": "Darkspear Raiders",
+      "standing": "Revered"
+     }
+    }
+   ]
+  },
+  "272087": {
+   "name": "Tome of the Darkspear Prophecy",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 58,
+   "forever": true,
+   "side": "horde",
+   "stats": {
+    "intellect": 7,
+    "spell_power": 8,
+    "stamina": 17
+   },
+   "ilvl": 63,
+   "sources": [
+    {
+     "kind": "vendor",
+     "npc": 263570,
+     "basis": "forever",
+     "rep": {
+      "faction": "Darkspear Raiders",
+      "standing": "Revered"
+     }
+    }
+   ]
+  },
+  "272088": {
+   "name": "Tome of the Darkspear Prophecy",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 48,
+   "forever": true,
+   "side": "horde",
+   "stats": {
+    "intellect": 6,
+    "spell_power": 5,
+    "stamina": 14
+   },
+   "ilvl": 53,
+   "sources": [
+    {
+     "kind": "vendor",
+     "npc": 263570,
+     "basis": "forever",
+     "rep": {
+      "faction": "Darkspear Raiders",
+      "standing": "Revered"
+     }
+    }
+   ]
+  },
+  "272089": {
+   "name": "Tome of the Darkspear Prophecy",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 38,
+   "forever": true,
+   "side": "horde",
+   "stats": {
+    "intellect": 5,
+    "spell_power": 4,
+    "stamina": 12
+   },
    "ilvl": 43,
    "sources": [
     {
@@ -127811,6 +126338,28 @@
     }
    ]
   },
+  "273027": {
+   "name": "Raptor's Gaze",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 26,
+   "forever": true,
+   "stats": {
+    "intellect": 4,
+    "spell_power": 8,
+    "stamina": 4
+   },
+   "ilvl": 31,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 260325
+    }
+   ]
+  },
   "273028": {
    "name": "Reliquary Mantle",
    "quality": 3,
@@ -128252,6 +126801,29 @@
     }
    ]
   },
+  "273052": {
+   "name": "Ponderous Orb",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 30,
+   "forever": true,
+   "stats": {
+    "intellect": 2,
+    "spell_damage": 4,
+    "spell_healing": 11,
+    "spirit": 8
+   },
+   "ilvl": 35,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 246020
+    }
+   ]
+  },
   "273054": {
    "name": "Cartilage Shapers",
    "quality": 3,
@@ -128365,6 +126937,31 @@
      "kind": "drop",
      "basis": "forever",
      "npc": 3670
+    }
+   ]
+  },
+  "273137": {
+   "name": "Skum's Bucket",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 17,
+   "forever": true,
+   "stats": {
+    "spell_damage": 3,
+    "spell_healing": 10,
+    "stamina": 3
+   },
+   "uncounted": [
+    "use"
+   ],
+   "ilvl": 22,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 3674
     }
    ]
   },
@@ -131073,6 +129670,33 @@
     }
    ]
   },
+  "274743": {
+   "name": "Defective Samophlange",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 20,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "intellect": 5,
+    "spirit": 5
+   },
+   "ilvl": 25,
+   "sources": [
+    {
+     "kind": "vendor",
+     "npc": 265574,
+     "basis": "forever",
+     "price": 6581,
+     "rep": {
+      "faction": "Ratchet",
+      "standing": "Honored"
+     }
+    }
+   ]
+  },
   "274744": {
    "name": "Barrens Basher",
    "quality": 3,
@@ -133447,6 +132071,30 @@
     }
    ]
   },
+  "275630": {
+   "name": "Depleted Eye of Influence",
+   "quality": 2,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 0,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "spell_power": 12
+   },
+   "uncounted": [
+    "proc"
+   ],
+   "ilvl": 58,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 96003,
+     "basis": "forever"
+    }
+   ]
+  },
   "275645": {
    "name": "Reforged Spear",
    "quality": 2,
@@ -133560,6 +132208,31 @@
     "armor": 95,
     "strength": 13
    },
+   "ilvl": 59,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 96676,
+     "basis": "forever"
+    }
+   ]
+  },
+  "275671": {
+   "name": "Field Agent Beverage",
+   "quality": 2,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 0,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "spirit": 4
+   },
+   "uncounted": [
+    "equip",
+    "use"
+   ],
    "ilvl": 59,
    "sources": [
     {
@@ -134869,6 +133542,29 @@
     }
    ]
   },
+  "276336": {
+   "name": "Yashiro's Spirit Bead",
+   "quality": 2,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 0,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "spell_damage": 5,
+    "spell_healing": 15,
+    "spirit": 12
+   },
+   "ilvl": 60,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 96983,
+     "basis": "forever"
+    }
+   ]
+  },
   "276337": {
    "name": "Thaelemaches' Talisman",
    "quality": 2,
@@ -135630,6 +134326,30 @@
     }
    ]
   },
+  "276898": {
+   "name": "Salve and Salvation",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 1,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "armor": 50,
+    "spell_damage": 3,
+    "spell_healing": 9,
+    "spirit": 9
+   },
+   "ilvl": 38,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 96800,
+     "basis": "forever"
+    }
+   ]
+  },
   "276899": {
    "name": "Knucklebound Thimble",
    "quality": 3,
@@ -135694,6 +134414,28 @@
     {
      "kind": "quest",
      "quest": 96812,
+     "basis": "forever"
+    }
+   ]
+  },
+  "276904": {
+   "name": "Shimmerwine Spirits",
+   "quality": 2,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 1,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "intellect": 6,
+    "spirit": 9
+   },
+   "ilvl": 52,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 96609,
      "basis": "forever"
     }
    ]
@@ -136124,6 +134866,28 @@
     }
    ]
   },
+  "277260": {
+   "name": "Researcher's Night Light",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 40,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "fire_damage": 7,
+    "stamina": 12
+   },
+   "ilvl": 45,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 82208,
+     "basis": "forever"
+    }
+   ]
+  },
   "277559": {
    "name": "Shen'dralar Relic",
    "quality": 3,
@@ -136186,6 +134950,33 @@
    },
    "dps": 25.8,
    "speed": 2.4,
+   "ilvl": 44,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 97386,
+     "basis": "forever"
+    },
+    {
+     "kind": "quest",
+     "quest": 97405,
+     "basis": "forever"
+    }
+   ]
+  },
+  "277980": {
+   "name": "Ogre Bone",
+   "quality": 2,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 1,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "intellect": 4,
+    "stamina": 8
+   },
    "ilvl": 44,
    "sources": [
     {
@@ -137473,6 +136264,27 @@
     }
    ]
   },
+  "279880": {
+   "name": "Ancient Voodoo Pouch",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 1,
+   "forever": true,
+   "stats": {
+    "intellect": 9,
+    "spell_damage": 5
+   },
+   "ilvl": 42,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 95799,
+     "basis": "forever"
+    }
+   ]
+  },
   "279881": {
    "name": "Intrepid Explorer's Chainmail",
    "quality": 3,
@@ -137955,6 +136767,28 @@
    },
    "dps": 53.0,
    "speed": 3.3,
+   "ilvl": 62,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 95925,
+     "basis": "forever"
+    }
+   ]
+  },
+  "279912": {
+   "name": "Faintly Glowing Orb",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 1,
+   "forever": true,
+   "stats": {
+    "spell_power": 11,
+    "spirit": 8,
+    "stamina": 13
+   },
    "ilvl": 62,
    "sources": [
     {
@@ -139260,6 +138094,50 @@
     }
    ]
   },
+  "281291": {
+   "name": "Mathystra Channeling Orb",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 0,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "intellect": 5,
+    "stamina": 3
+   },
+   "ilvl": 21,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 98028,
+     "basis": "forever"
+    }
+   ]
+  },
+  "281292": {
+   "name": "Onu's Patience",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 0,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "spirit": 5,
+    "stamina": 3
+   },
+   "ilvl": 21,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 98028,
+     "basis": "forever"
+    }
+   ]
+  },
   "281298": {
    "name": "Ti'ik's Tattered Trousers",
    "quality": 2,
@@ -140289,6 +139167,28 @@
     }
    ]
   },
+  "282088": {
+   "name": "Heart of Smoldar",
+   "quality": 2,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 47,
+   "forever": true,
+   "stats": {
+    "spell_damage": 5,
+    "spell_healing": 16,
+    "stamina": 8
+   },
+   "ilvl": 52,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 8278
+    }
+   ]
+  },
   "282094": {
    "name": "Blackheart's Vest",
    "quality": 2,
@@ -140602,6 +139502,27 @@
      "kind": "drop",
      "basis": "forever",
      "npc": 2602
+    }
+   ]
+  },
+  "282706": {
+   "name": "Rotting Meat",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 39,
+   "forever": true,
+   "stats": {
+    "spell_damage": 8,
+    "stamina": 12
+   },
+   "ilvl": 44,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 2601
     }
    ]
   },
@@ -141114,6 +140035,27 @@
      "kind": "drop",
      "basis": "forever",
      "npc": 14345
+    }
+   ]
+  },
+  "284228": {
+   "name": "Vial of Vile Liquid",
+   "quality": 2,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 51,
+   "forever": true,
+   "stats": {
+    "crit_rating": 7,
+    "intellect": 13
+   },
+   "ilvl": 56,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 14340
     }
    ]
   },
@@ -142021,6 +140963,27 @@
      "kind": "drop",
      "basis": "forever",
      "npc": 5798
+    }
+   ]
+  },
+  "285348": {
+   "name": "Alliance Outrunner Healing Rod",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 21,
+   "forever": true,
+   "stats": {
+    "spell_damage": 4,
+    "spell_healing": 12
+   },
+   "ilvl": 26,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "npc": 5799
     }
    ]
   },
@@ -143068,6 +142031,27 @@
    "dps": 41.2,
    "speed": 3.8,
    "ilvl": 47,
+   "sources": [
+    {
+     "kind": "drop",
+     "basis": "forever",
+     "dungeon": "kroldok-stronghold"
+    }
+   ]
+  },
+  "287016": {
+   "name": "Shadow-Seer Orb",
+   "quality": 3,
+   "equip": "INVTYPE_HOLDABLE",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 40,
+   "forever": true,
+   "stats": {
+    "shadow_damage": 13,
+    "stamina": 9
+   },
+   "ilvl": 45,
    "sources": [
     {
      "kind": "drop",
@@ -153592,32 +152576,6 @@
    ],
    "checked": "forever"
   },
-  "7486": {
-   "name": "A Hero's Reward",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 13278,
-    "name": "Duke Hydraxis",
-    "zone": "Azshara",
-    "map": 1447,
-    "x": 79.3,
-    "y": 73.7
-   },
-   "chain": [
-    6821,
-    6822,
-    6823,
-    6824
-   ],
-   "choices": [
-    18399,
-    18398
-   ],
-   "checked": "forever"
-  },
   "7488": {
    "name": "Lethtendris's Web",
    "level": 57,
@@ -153657,56 +152615,6 @@
    "chain": [
     7492
    ]
-  },
-  "7491": {
-   "name": "For All To See",
-   "level": 60,
-   "min_level": 60,
-   "side": "horde",
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 4949,
-    "name": "Thrall",
-    "zone": "Orgrimmar",
-    "map": 1454,
-    "x": 31.7,
-    "y": 37.8
-   },
-   "chain": [
-    7490
-   ],
-   "choices": [
-    18406,
-    18403,
-    18404
-   ],
-   "checked": "forever"
-  },
-  "7496": {
-   "name": "Celebrating Good Times",
-   "level": 60,
-   "min_level": 60,
-   "side": "alliance",
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 1748,
-    "name": "Highlord Bolvar Fordragon",
-    "zone": "Stormwind City",
-    "map": 1453,
-    "x": 78.2,
-    "y": 18.0
-   },
-   "chain": [
-    7495
-   ],
-   "choices": [
-    18406,
-    18403,
-    18404
-   ],
-   "checked": "forever"
   },
   "7501": {
    "name": "The Light and How To Swing It",
@@ -154024,25 +152932,6 @@
    ],
    "checked": "forever"
   },
-  "7787": {
-   "name": "Rise, Thunderfury!",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "item",
-    "id": 19018,
-    "name": "Dormant Wind Kissed Blade"
-   },
-   "chain": [
-    7785,
-    7786
-   ],
-   "rewards": [
-    19019
-   ],
-   "checked": "forever"
-  },
   "7847": {
    "name": "Return to Primal Torntusk",
    "level": 51,
@@ -154265,23 +153154,6 @@
    },
    "rewards": [
     19491
-   ],
-   "checked": "forever"
-  },
-  "8183": {
-   "name": "The Heart of Hakkar",
-   "level": 60,
-   "min_level": 58,
-   "kind": "normal",
-   "giver": {
-    "type": "item",
-    "id": 19802,
-    "name": "Heart of Hakkar"
-   },
-   "choices": [
-    19948,
-    19950,
-    19949
    ],
    "checked": "forever"
   },
@@ -156597,6 +155469,21 @@
     "max": 41
    }
   },
+  "96003": {
+   "name": "Drawing Down the Malevolent",
+   "level_unknown": true,
+   "kind": "normal",
+   "checked": "forever",
+   "giver": {
+    "type": "unknown",
+    "zone": "Mount Hyjal"
+   },
+   "level_estimate": {
+    "from": "zone",
+    "min": 52,
+    "max": 56
+   }
+  },
   "96015": {
    "name": "A Miner Problem",
    "level_unknown": true,
@@ -156764,6 +155651,22 @@
     "from": "item_level",
     "min": 51,
     "max": 55
+   }
+  },
+  "96609": {
+   "name": "A Taste of Home",
+   "level_unknown": true,
+   "kind": "normal",
+   "checked": "forever",
+   "giver": {
+    "type": "unknown",
+    "zone": "City of Dalaran"
+   },
+   "side": "alliance",
+   "level_estimate": {
+    "from": "item_level",
+    "min": 45,
+    "max": 49
    }
   },
   "96674": {
@@ -157061,6 +155964,23 @@
     "from": "zone",
     "min": 53,
     "max": 60
+   }
+  },
+  "98028": {
+   "name": "Baron Marinous",
+   "level_unknown": true,
+   "kind": "normal",
+   "checked": "forever",
+   "giver": {
+    "type": "unknown",
+    "zone": "Darkshore",
+    "map": 1439
+   },
+   "side": "alliance",
+   "level_estimate": {
+    "from": "zone",
+    "min": 10,
+    "max": 20
    }
   },
   "98203": {
@@ -158103,6 +157023,14 @@
    "map": 1417,
    "x": 26.5,
    "y": 60.7
+  },
+  "2601": {
+   "name": "Foulbelly",
+   "rank": "boss",
+   "zone": "Arathi Highlands",
+   "map": 1417,
+   "x": 20.4,
+   "y": 66.9
   },
   "2602": {
    "name": "Ruul Onestone",
@@ -159774,6 +158702,14 @@
    "x": 25.1,
    "y": 49.6
   },
+  "5799": {
+   "name": "Hannah Bladeleaf",
+   "rank": "boss",
+   "zone": "Dustwallow Marsh",
+   "map": 1445,
+   "x": 25.0,
+   "y": 49.7
+  },
   "5812": {
    "name": "Tumi",
    "rank": "vendor",
@@ -160341,6 +159277,14 @@
    "map": 1427,
    "x": 61.9,
    "y": 73.2
+  },
+  "8278": {
+   "name": "Smoldar",
+   "rank": "boss",
+   "zone": "Searing Gorge",
+   "map": 1427,
+   "x": 29.5,
+   "y": 62.4
   },
   "8279": {
    "name": "Faulty War Golem",
@@ -161406,6 +160350,14 @@
    "map": 1448,
    "x": 50.0,
    "y": 77.1
+  },
+  "14340": {
+   "name": "Alshirr Banebreath",
+   "rank": "boss",
+   "zone": "Ashenvale",
+   "map": 1440,
+   "x": 41.1,
+   "y": 21.0
   },
   "14344": {
    "name": "Mongress",

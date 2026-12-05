@@ -54,7 +54,10 @@ TABLES = {"item_template", "quest_template", "creature_template", "creature", "g
 CLASS_BIT = {"warrior": 1, "paladin": 2, "hunter": 4, "rogue": 8, "priest": 16, "shaman": 64, "mage": 128, "warlock": 256, "druid": 1024}
 # what a class may equip (Classic's proficiencies): armor subclasses (0 misc: necks, rings, trinkets, held items; 6 shield; 7 libram, 8 idol,
 # 9 totem), weapon subclasses, and whether it uses the ranged slot's bows, guns, crossbows, thrown or wands
-EQUIP = {"paladin": {"armor": {0, 1, 2, 3, 4, 6, 7}, "weapon": {0, 1, 4, 5, 6, 7, 8}}}
+# "ranged": the ranged-slot weapon subclasses (2 bow, 3 gun, 16 thrown, 18 crossbow, 19 wand); armor 7 libram, 8 idol, 9 totem are relics
+EQUIP = {"paladin": {"armor": {0, 1, 2, 3, 4, 6, 7}, "weapon": {0, 1, 4, 5, 6, 7, 8}, "ranged": set()},
+         "mage": {"armor": {0, 1}, "weapon": {7, 10, 15}, "ranged": {19}}}
+RANGED_INV = (15, 25, 26)
 INVTYPE = {1: "INVTYPE_HEAD", 2: "INVTYPE_NECK", 3: "INVTYPE_SHOULDER", 5: "INVTYPE_CHEST", 6: "INVTYPE_WAIST", 7: "INVTYPE_LEGS",
            8: "INVTYPE_FEET", 9: "INVTYPE_WRIST", 10: "INVTYPE_HAND", 11: "INVTYPE_FINGER", 12: "INVTYPE_TRINKET", 13: "INVTYPE_WEAPON",
            14: "INVTYPE_SHIELD", 15: "INVTYPE_RANGED", 16: "INVTYPE_CLOAK", 17: "INVTYPE_2HWEAPON", 20: "INVTYPE_ROBE",
@@ -108,7 +111,10 @@ ENTRANCE = {"Ragefire Chasm": "Orgrimmar", "Wailing Caverns": "The Barrens", "Th
 DROP_FLOOR = 0.01   # trash drops under 1% are left out (wish list)
 PVP_FACTIONS = {729, 730, 889, 890, 509, 510}   # Frostwolf Clan, Stormpike Guard, Warsong Outriders, Silverwing Sentinels, League of Arathor, The Defilers
 BG_ZONES = {2597, 3277, 3358}   # Alterac Valley, Warsong Gulch, Arathi Basin: their quests reward battleground standing (Stormpike Insignia)
-RAID_FACTIONS = {270, 910}   # Zandalar Tribe (Zul'Gurub), Brood of Nozdormu (Ahn'Qiraj)
+RAID_FACTIONS = {270, 910}
+RAID_ITEMS = set()
+RAID_WHY = {}   # what made a quest or craft a raid reward (printed with --why)   # filled by build(): the loot of every raid creature
+RAID_MAPS = {249, 309, 409, 469, 509, 531, 533}   # Onyxia's Lair, Zul'Gurub, Molten Core, Blackwing Lair, Ahn'Qiraj 20 and 40, Naxxramas   # Zandalar Tribe (Zul'Gurub), Brood of Nozdormu (Ahn'Qiraj)
 
 CREDITS = (
     "GearCheck Leveling data (forever-gear-leveling.json), made by the wow-forever knowledge base.\n"
@@ -453,11 +459,16 @@ def classic_stats(r, spells):
 def usable(r, cls):
     c, sc, inv = int(r["class"]), int(r["subclass"]), int(r["InventoryType"])
     eq = EQUIP[cls]
-    if inv not in INVTYPE or inv in (15, 25, 26):   # no ranged slot for a paladin
+    if inv not in INVTYPE:
         return False
+    if inv in RANGED_INV:   # the ranged slot: only the class's own ranged weapons (a paladin has none, a mage wands)
+        return int(r["class"]) == 2 and int(r["subclass"]) in eq.get("ranged", set()) and (
+            int(r["AllowableClass"]) in (-1, 0) or (int(r["AllowableClass"]) & 0x7FF) == 0x7FF or bool(int(r["AllowableClass"]) & CLASS_BIT[cls]))
     if c == 4 and sc not in eq["armor"]:
         return False
     if c == 2 and sc not in eq["weapon"]:
+        return False
+    if inv == 22 and not eq.get("dual"):   # an off-hand weapon: only a class that dual wields
         return False
     if c not in (2, 4):
         return False
@@ -493,6 +504,39 @@ def build(classes):
             continue   # a battleground's or a raid faction's reward, whatever gives it
         cand[iid] = r
 
+    # what only a raid gives (2026-12-04, the mage build: Onyxia Tooth Pendant, a reward for Onyxia's head, and the Onyxia Scale crafts
+    # had come in): the loot of every creature spawned in a raid, and those creatures. A quest that asks for that loot or that kill, and a
+    # craft that needs it as a reagent or as its pattern, is a raid reward
+    # only what no creature outside a raid drops (cloth, trade goods and potions drop in raids and everywhere else)
+    spawn_maps = {}
+    for r in d["creature"]:
+        spawn_maps.setdefault(int(r["id"]), set()).add(int(r["map"]))
+    raid_npc = {e for e, ms in spawn_maps.items() if ms <= RAID_MAPS}
+    cl, rl = {}, {}
+    for r in d["creature_loot_template"]:
+        cl.setdefault(int(r["entry"]), []).append(r)
+    for r in d["reference_loot_template"]:
+        rl.setdefault(int(r["entry"]), []).append(r)
+    in_raid, elsewhere, seen_lid = set(), set(), {}
+    for e, ms in spawn_maps.items():
+        lid = int((cname.get(e) or {}).get("LootId") or 0)
+        if not lid:
+            continue
+        if lid not in seen_lid:
+            seen_lid[lid] = set(CE.loot_chances_cmangos(cl, rl, lid))
+        if e in raid_npc:
+            in_raid |= seen_lid[lid]
+        else:
+            elsewhere |= seen_lid[lid]
+    # nor what a craft makes, a vendor sells or a node or chest gives (Delicate Arcanite Converter drops in raids and is an Engineering craft)
+    made = {int(r["creates"]) for r in csv.DictReader(open(RAW / "craft_spells.csv", encoding="utf-8")) if r["creates"]}
+    sold_any = {int(r["item"]) for r in d["npc_vendor"]} | {int(r["item"]) for r in d["npc_vendor_template"]}
+    gathered = {int(r["item"]) for r in d["gameobject_loot_template"]}
+    raid_items = in_raid - elsewhere - made - sold_any - gathered
+    raid_out = {"quests": 0, "crafts": 0}
+    RAID_ITEMS.clear()
+    RAID_ITEMS.update(raid_items)
+
     sources = {}
 
     def src(iid, s):
@@ -512,6 +556,27 @@ def build(classes):
         for s in it.get("sources") or []:
             if "quest" in s:
                 db_quest.setdefault(it["id"], set()).add(s["quest"]["id"])
+    # raid-gated quests through their chains (Atiesh: its Frame is the reward of a quest that asks for 40 Splinters from Naxxramas): a
+    # quest whose earlier part is raid-gated, or that asks for an item only raid-gated quests give, is raid-gated too
+    def req_items(r):
+        return {int(r[f"ReqItemId{k}"] or 0) for k in range(1, 5)} - {0}
+
+    def rewards(r):
+        return ({int(r[f"RewItemId{k}"] or 0) for k in range(1, 5)} | {int(r[f"RewChoiceItemId{k}"] or 0) for k in range(1, 7)}) - {0}
+    given_by = {}
+    for q, r in qt.items():
+        for i in rewards(r):
+            given_by.setdefault(i, set()).add(q)
+    gated = {q for q, r in qt.items() if req_items(r) & raid_items
+             or ({int(r[f"ReqCreatureOrGOId{k}"] or 0) for k in range(1, 5)} - {0}) & raid_npc}
+    while True:
+        g_items = {i for i, qs in given_by.items() if qs <= gated and i not in made and i not in sold_any and i not in elsewhere}
+        more = {q for q, r in qt.items() if q not in gated and (int(r["PrevQuestId"] or 0) in gated or req_items(r) & g_items)}
+        if not more:
+            break
+        gated |= more
+    raid_items |= g_items
+    RAID_ITEMS.update(g_items)
     keep_q = {}
     for q, r in qt.items():
         if (UNUSED.search(r["Title"] or "") or int(r["Type"] or 0) in (41, 62) or q not in starters
@@ -519,6 +584,11 @@ def build(classes):
             continue
         rc = int(r["RequiredClasses"] or 0)
         if rc and not any(rc & CLASS_BIT[c] for c in classes):
+            continue
+        if q in gated:
+            raid_out["quests"] += 1
+            RAID_WHY[("quest", q, r["Title"])] = sorted(({int(r[f"ReqItemId{k}"] or 0) for k in range(1, 5)} & raid_items)
+                                                         | ({int(r[f"ReqCreatureOrGOId{k}"] or 0) for k in range(1, 5)} & raid_npc))
             continue
         rew = [int(r[f"RewItemId{k}"]) for k in range(1, 5) if int(r[f"RewItemId{k}"] or 0)]
         cho = [int(r[f"RewChoiceItemId{k}"]) for k in range(1, 7) if int(r[f"RewChoiceItemId{k}"] or 0)]
@@ -646,6 +716,11 @@ def build(classes):
         for part in filter(None, (r["reagents"] or "").split(";")):
             a, n = part.split(":")
             reag.append([int(a), (items_t.get(int(a)) or {}).get("name", ""), int(n)])
+        if any(a in raid_items for a, _, _ in reag) or (sp in pattern and pattern[sp][0] in raid_items):
+            raid_out["crafts"] += 1
+            RAID_WHY[("craft", sp, r["name"])] = sorted({a for a, _, _ in reag if a in raid_items} | (
+                {pattern[sp][0]} & raid_items if sp in pattern else set()))
+            continue
         if sp in trainer and trainer[sp][0] in SKILL:
             s = {"kind": "craft", "profession": SKILL[trainer[sp][0]], "skill": trainer[sp][1], "recipe": "trainer", "reagents": reag}
         elif sp in pattern and pattern[sp][2] in SKILL:
@@ -657,6 +732,11 @@ def build(classes):
         if int(cand[iid]["bonding"] or 0) == 1:
             s["maker_only"] = True
         src(iid, s)
+
+    print("raid-gated, left out:", raid_out)
+    if "--why" in sys.argv:
+        for k, v in sorted(RAID_WHY.items(), key=str):
+            print("  ", k, [(i, (items_t.get(i) or cname.get(i) or {}).get("name") or (cname.get(i) or {}).get("Name")) for i in v])
 
     # world drops: fixed-stat items the leveling mobs drop (mob_loot.csv: normal-rank mobs by level)
     world = {}
@@ -730,6 +810,8 @@ def build(classes):
                 unc.add("set")
         inv = int(r["InventoryType"])
         if q >= 2 and not st and dps is None and not unc:
+            continue
+        if inv == 28 and not st:   # a relic whose whole value is an effect scores nothing (the Addons session, 2026-12-04)
             continue
         x = {"name": (sparse.get(iid) or {}).get("Display_lang") or r["name"], "quality": q, "equip": INVTYPE[inv],
              "class_id": int(r["class"]), "subclass_id": int(r["subclass"]),
@@ -933,6 +1015,7 @@ def build(classes):
 DB_TYPE = {1: 1, 2: 2, 3: 3, 4: 16, 5: 5, 6: 9, 7: 10, 8: 6, 9: 7, 10: 8, 11: 11, 12: 12}   # proto ItemType -> InventoryType
 DB_ARMOR = {1: 1, 2: 2, 3: 3, 4: 4}   # proto ArmorType -> Classic armor subclass
 DB_WEAPON = {1: (0, 1), 2: (15, 15), 3: (13, 13), 4: (4, 5), 6: (6, 6), 8: (10, 10), 9: (7, 8)}   # proto WeaponType -> (1H, 2H) subclass
+DB_RANGED = {1: (15, 2), 2: (26, 18), 3: (26, 3), 4: (25, 16), 5: (26, 19)}   # proto RangedWeaponType -> (InventoryType, subclass)
 DB_SIDE = {1: "alliance", 2: "horde"}
 CLASS_OF = {v: k for k, v in IP.CLASS_ID.items()}
 
@@ -959,6 +1042,9 @@ def db_slot(it):
         if h == 4:
             return 17, 2, two
         return {1: 21, 2: 13, 3: 22}.get(h, 13), 2, one
+    if t == 14 and it.get("rangedWeaponType") in DB_RANGED:
+        inv, sc = DB_RANGED[it["rangedWeaponType"]]
+        return inv, 2, sc
     return None
 
 
@@ -1059,7 +1145,7 @@ def forever_items(classes, items, db, db_items, sparse, fx, spells, factions, cn
         sp, ir = sparse.get(iid), item_t.get(iid)
         q = int(sp["OverallQualityID"]) if sp else int(it.get("quality") or 0)
         req = req_of(iid, it)
-        if q < 1 or q > 5 or req > 60 or not any(IP.usable(it, c, f) for c in classes for f in ("alliance", "horde")):
+        if q < 1 or q > 5 or req > 60:
             continue
         if ir:
             inv, cid, scid = int(ir["InventoryType"]), int(ir["ClassID"]), int(ir["SubclassID"])
@@ -1068,7 +1154,10 @@ def forever_items(classes, items, db, db_items, sparse, fx, spells, factions, cn
             if not slot:
                 continue
             inv, cid, scid = slot
-        if inv not in INVTYPE or inv in (15, 25, 26, 28):
+        # who may wear it: Classic's proficiencies (EQUIP) on the item's own class and subclass, and the database's class list
+        mask = sum(CLASS_BIT[CLASS_OF[c]] for c in it.get("classAllowlist") or [] if c in CLASS_OF) or -1
+        rr = {"class": cid, "subclass": scid, "InventoryType": inv, "AllowableClass": mask}
+        if not any(usable(rr, c) for c in classes):
             continue
         srcs, reps, vend = [], [], []
         had = False
@@ -1136,6 +1225,9 @@ def forever_items(classes, items, db, db_items, sparse, fx, spells, factions, cn
                 # trivial ranks are the recipe's colors), and the trainer data with it is Classic's
                 s = {"kind": "craft", "profession": prof, "basis": "forever"}
                 rg = reag.get(c.get("spellId") or 0)
+                if rg and any(rid in RAID_ITEMS for rid, _ in rg):
+                    stat["dropped_raid"] += 1
+                    continue
                 if rg:
                     s["reagents"] = [[rid, (sparse.get(rid) or {}).get("Display_lang") or (db_items.get(rid) or {}).get("name") or "", n]
                                      for rid, n in rg]
@@ -1179,6 +1271,8 @@ def forever_items(classes, items, db, db_items, sparse, fx, spells, factions, cn
         if (sp and int(sp.get("ItemSet") or 0)) or it.get("setId"):
             unc.add("set")
         if q >= 2 and not st and dps is None and not unc:
+            continue
+        if inv == 28 and not st:   # a relic whose whole value is an effect scores nothing (the Addons session, 2026-12-04)
             continue
         x = {"name": (sp or {}).get("Display_lang") or it["name"], "quality": q, "equip": INVTYPE[inv], "class_id": cid,
              "subclass_id": scid, "level": req, "forever": True}
@@ -1245,10 +1339,16 @@ def level_estimate(q, items, fstats):
 
 # ------------------------------------------------------------------ check vectors
 def item_vals(x):
-    """An item record's stats in the values' keys, with weapon damage routed to the main hand (a paladin has no off-hand weapon)."""
+    """An item record's stats in the values' keys: a wand's damage as wand_dps, another ranged weapon's as ranged_weapon_dps, an
+    off-hand weapon's as oh_weapon_dps, any other weapon's as the main hand's."""
     st = dict(x["stats"])
     if "dps" in x:
-        st["mh_weapon_dps"] = x["dps"]
+        if x["equip"] in ("INVTYPE_RANGED", "INVTYPE_RANGEDRIGHT", "INVTYPE_THROWN"):
+            st["wand_dps" if x["subclass_id"] == 19 else "ranged_weapon_dps"] = x["dps"]
+        elif x["equip"] == "INVTYPE_WEAPONOFFHAND":
+            st["oh_weapon_dps"] = x["dps"]
+        else:
+            st["mh_weapon_dps"] = x["dps"]
     return st
 
 
@@ -1356,9 +1456,126 @@ def vectors(items, quest_levels, cls="paladin", entry_id="leveling-retribution")
     return out
 
 
+# each class's check vectors on its default leveling page pick (forever-gear-values.json "default"): its main armor, a ring, its leveling
+# weapon, a wand or ranged weapon, hit near the cap, gloves, an uncounted proc, a neck, a trinket, and three WoW: Forever items
+CLASS_VEC = {"mage": {"armor": 1, "weapon": ("INVTYPE_2HWEAPON",), "stat": ("intellect", "spell_power", "spell_damage", "frost_damage"),
+                      "ranged": 19}}
+
+
+def class_vectors(items, quest_levels, cls):
+    vals_file = json.loads((HERE / "addon" / "forever-gear-values.json").read_text(encoding="utf-8"))
+    entries = vals_file["classes"][cls]["leveling"]
+    entry = next((e for e in entries if e.get("default")), entries[0])
+    cfg = CLASS_VEC[cls]
+    tag = f"{cls} {entry['spec'].lower()}"
+    out = []
+
+    def avail(v):
+        if v["level"]:
+            return v["level"]
+        lv = []
+        for s in v["sources"]:
+            q = quest_levels.get(str(s.get("quest"))) or {}
+            if s["kind"] == "quest" and q.get("level"):
+                lv.append(q["level"])
+            elif s["kind"] == "quest" and q.get("level_estimate"):
+                lv.append(q["level_estimate"]["min"])
+            elif s["kind"] == "world":
+                lv.append(s["mob_levels"][0])
+        return min(lv) if lv else 0
+
+    def by(pred, level, unc=False, forever=False):
+        c = [(k, v) for k, v in items.items() if level - 8 <= avail(v) <= level and pred(v) and bool(v.get("uncounted")) == unc
+             and v["quality"] >= 2 and not v.get("classes") and bool(v.get("forever")) == forever]
+        return sorted(c, key=lambda kv: (-avail(kv[1]), int(kv[0])))
+
+    def has_stat(v):
+        return any(k in v["stats"] for k in cfg["stat"])
+
+    def one(name, level, equipped, new, hit_cur=0.0, slot_note=None):
+        e20 = entry["levels"]["20"]
+        ut = e20["gear"][0][e20["unit"] + "_total"] + 15
+        spk, vals = AV.lev_at(entry, level, ut)
+        caps = AV.caps_for("leveling", vals, e20.get("caster", False), hit_cur=hit_cur)
+        old = {}
+        for _, iid in equipped:
+            for k, v in item_vals(items[str(iid)]).items():
+                old[k] = old.get(k, 0.0) + v
+        dlt = AV.delta(vals, old, item_vals(items[str(new)]), caps)
+        v = {"name": f"{tag}, level {level}: {name}", "class": cls, "entry": entry["build"], "mode": "leveling", "level": level,
+             "unit": e20["unit"], "unit_total": ut, "current_hit_pct": hit_cur, "equipped": [{"slot": s, "item": int(i)} for s, i in equipped],
+             "new": {"item": int(new)},
+             "expected": {"seconds_per_kill": round(spk, 6), "gain_seconds": round(dlt, 6), "pct_faster": round(100 * dlt / spk, 6)},
+             "tolerance": AV.TOLERANCE}
+        if slot_note:
+            v["note"] = slot_note
+        out.append(v)
+
+    def swap(label, level, pred, slot, forever=False, against=None):
+        new = by(pred, level, forever=forever)
+        if not new:
+            return
+        k, f = new[0]
+        old = by(against or pred, level)
+        old = [kv for kv in old if kv[0] != k]
+        if old:
+            one(f"{f['name']}{label} over {old[0][1]['name']}", level, [(slot, old[0][0])], k)
+
+    chest = lambda v: v["equip"] in ("INVTYPE_CHEST", "INVTYPE_ROBE") and v["class_id"] == 4 and v["subclass_id"] == cfg["armor"] and has_stat(v)
+    swap("", 23, chest, 5)
+    ring = by(lambda v: v["equip"] == "INVTYPE_FINGER" and has_stat(v), 25)
+    if ring:
+        one(f"{ring[0][1]['name']} into an empty ring slot", 25, [], ring[0][0])
+    weapon = lambda v: v["equip"] in cfg["weapon"] and "dps" in v and has_stat(v)
+    swap("", 24, weapon, 16)
+    if cfg.get("ranged"):
+        swap("", 30, lambda v: v["equip"] in ("INVTYPE_RANGED", "INVTYPE_RANGEDRIGHT", "INVTYPE_THROWN") and v["subclass_id"] == cfg["ranged"]
+             and "dps" in v, 18)
+    hit = by(lambda v: v["stats"].get("hit_rating") and has_stat(v) and v["equip"] in AV_SLOT
+             and v["equip"] not in ("INVTYPE_2HWEAPON", "INVTYPE_WEAPON"), 60)
+    if hit:
+        k, h = hit[0]
+        same = by(lambda v: v["equip"] == h["equip"] and not v["stats"].get("hit_rating"), 60)
+        one(f"{h['name']} with hit, 4% hit worn", 60, [(AV_SLOT[h["equip"]], i) for i, _ in same[:1]], k, hit_cur=4.0)
+    gloves = lambda v: v["equip"] == "INVTYPE_HAND" and v["class_id"] == 4 and v["subclass_id"] == cfg["armor"] and has_stat(v)
+    swap("", 45, gloves, 10)
+    unc = [kv for lv in (30, 40, 50) for kv in by(lambda v: v["equip"] in AV_SLOT and set(v.get("uncounted", [])) & {"proc", "equip", "use"}
+                                                   and v["stats"], lv, unc=True)]
+    if unc:
+        k, u = unc[0]
+        lv = max(avail(u), 10)
+        old = [kv for kv in by(lambda v: v["equip"] == u["equip"], lv) if kv[0] != k]
+        if old:
+            one(f"{u['name']} (its {', '.join(x for x in u['uncounted'] if x != 'set')} effect is not counted) over {old[0][1]['name']}", lv,
+                [(AV_SLOT[u["equip"]], old[0][0])], k, slot_note="uncounted: left out of the score")
+    swap("", 40, lambda v: v["equip"] == "INVTYPE_NECK" and has_stat(v), 2)
+    trink = by(lambda v: v["equip"] == "INVTYPE_TRINKET" and has_stat(v), 40)
+    if trink:
+        one(f"{trink[0][1]['name']} into an empty trinket slot", 40, [], trink[0][0])
+    # WoW: Forever's own items: an armor piece, the leveling weapon, one with an uncounted effect
+    armor = lambda v: v["class_id"] == 4 and v["equip"] in ("INVTYPE_CHEST", "INVTYPE_ROBE", "INVTYPE_LEGS") and v["subclass_id"] == cfg["armor"] and has_stat(v)
+    fa = by(armor, 30, forever=True)
+    if fa:
+        k, f = fa[0]
+        swap(" (a WoW: Forever item)", 30, lambda v: armor(v) and v["equip"] == f["equip"], AV_SLOT[f["equip"]], forever=True)
+    swap(" (a WoW: Forever weapon)", 40, weapon, 16, forever=True)
+    fu = [kv for lv in (50, 40, 30, 20) for kv in by(lambda v: v["equip"] in AV_SLOT and v["stats"], lv, unc=True, forever=True)]
+    fu = sorted(fu, key=lambda kv: kv[1]["uncounted"] == ["set"])
+    if fu:
+        k, f = fu[0]
+        lv = max(avail(f), 10)
+        old = [kv for kv in by(lambda v: v["equip"] == f["equip"], lv) if kv[0] != k]
+        eq = [(AV_SLOT[f["equip"]], old[0][0])] if old else []
+        one(f"{f['name']} (a WoW: Forever item; its {', '.join(f['uncounted'])} effect is not counted)"
+            + (f" over {old[0][1]['name']}" if old else " into an empty slot"), lv, eq, k,
+            slot_note="uncounted: " + ", ".join(f["uncounted"]) + " left out of the score")
+    return out
+
+
 AV_SLOT = {"INVTYPE_HEAD": 1, "INVTYPE_NECK": 2, "INVTYPE_SHOULDER": 3, "INVTYPE_CHEST": 5, "INVTYPE_ROBE": 5, "INVTYPE_WAIST": 6,
            "INVTYPE_LEGS": 7, "INVTYPE_FEET": 8, "INVTYPE_WRIST": 9, "INVTYPE_HAND": 10, "INVTYPE_FINGER": 11, "INVTYPE_TRINKET": 13,
-           "INVTYPE_CLOAK": 15, "INVTYPE_2HWEAPON": 16, "INVTYPE_WEAPON": 16, "INVTYPE_SHIELD": 17}
+           "INVTYPE_CLOAK": 15, "INVTYPE_2HWEAPON": 16, "INVTYPE_WEAPON": 16, "INVTYPE_SHIELD": 17, "INVTYPE_WEAPONMAINHAND": 16,
+           "INVTYPE_WEAPONOFFHAND": 17, "INVTYPE_HOLDABLE": 17, "INVTYPE_RANGED": 18, "INVTYPE_RANGEDRIGHT": 18, "INVTYPE_THROWN": 18}
 
 
 def main():
@@ -1367,6 +1584,7 @@ def main():
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--no-forever", action="store_true", help="leave WoW: Forever's own items out (version 1)")
     ap.add_argument("--out", help="write here instead of the add-on's path")
+    ap.add_argument("--why", action="store_true", help="print why each raid-gated quest or craft was left out")
     a = ap.parse_args()
     for c in a.classes:
         if c not in EQUIP:
@@ -1374,7 +1592,10 @@ def main():
     global FOREVER
     FOREVER = not a.no_forever
     items, quests, npcs, dungeons, stat_from = build(a.classes)
-    vec = vectors(items, quests) if "paladin" in a.classes else []
+    if len(a.classes) != 1:
+        sys.exit("one class per file (forever-gear-leveling-<class>.json)")
+    cls = a.classes[0]
+    vec = vectors(items, quests) if cls == "paladin" else class_vectors(items, quests, cls)
     note = (f"Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, "
             f"craft or world-drop source. Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the "
             f"tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables "
@@ -1382,7 +1603,9 @@ def main():
             f"item database ({stat_from['simulator']}), else Classic's item table and its equip spells read as stats "
             f"({stat_from['classic']} items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; "
             f"'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses "
-            f"are left out, as are random-suffix items, grey items, white items no vendor or boss gives, PvP and raid rewards, the battleground "
+            f"are left out, as are random-suffix items, grey items, white items no vendor or boss gives, relics with no stat, off-hand "
+            f"weapons for a class that does not dual wield, PvP and raid rewards (a quest or craft is a raid reward when it needs what only "
+            f"a raid gives: Head of Onyxia, Fiery Core, Primal Bat Leather, the chains after them), the battleground "
             f"quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and "
             f"raid factions' wares; a standing on the item itself is kept as the vendor source's rep. A binding is the client's, else Classic's "
             f"(bind_basis classic) for an item Forever did not re-make; an item Forever re-made (its quality or required level moved, "
@@ -1410,7 +1633,7 @@ def main():
     for v in vec:
         print(f"  {v['name']}: {v['expected']['pct_faster']:.3f}%")
     if a.write or a.out:
-        out = pathlib.Path(a.out) if a.out else OUT
+        out = pathlib.Path(a.out) if a.out else OUT if cls == "paladin" else OUT.with_name(f"forever-gear-leveling-{cls}.json")
         out.write_text(txt, encoding="utf-8", newline="\n")
         print("wrote", out)
 
