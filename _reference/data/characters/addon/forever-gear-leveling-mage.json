@@ -1,9 +1,9 @@
 {
  "version": 1,
- "made": "2026-12-04",
+ "made": "2026-12-05",
  "client_build": "1.60.1.71139",
  "sample": false,
- "note": "Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, craft or world-drop source; 'learned_at' gives the armor the class learns later (Mail or Plate Mail at 40: such an item is worn from then, whatever its own level). Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 1114 items), else the wowsims/forever simulator's item database (877), else Classic's item table and its equip spells read as stats (210 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses are left out, as are random-suffix items, grey items, white items no vendor or boss gives, relics with no stat, off-hand weapons for a class that does not dual wield, PvP and raid rewards (a quest or craft is a raid reward when it needs what only a raid gives: Head of Onyxia, Fiery Core, Primal Bat Leather, the chains after them), the battleground quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and raid factions' wares; a standing on the item itself is kept as the vendor source's rep. A binding is the client's, else Classic's (bind_basis classic) for an item Forever did not re-make; an item Forever re-made (its quality or required level moved, marked remade) with no client row has none. WoW: Forever's own items (ids 100000 and up, marked forever) come from the simulator's item database, which names their source (a boss and zone, a quest, a vendor, a reputation, a craft) but no drop chance, quest level or position: their drops have no chance, their quests a level_estimate (from the item's required level, the zone's range, or the item level), their npcs no position unless the npc is one of Classic's with a CMaNGOS spawn, and a dungeon of Forever's own its levels from its items (levels_estimated). A drop the database names no npc for gives its dungeon or zone; a reputation reward with no vendor named is a vendor source with its rep and no npc; a craft has no skill (the client holds none). An item whose required level neither the client nor the database holds is marked level_unknown and keeps only its quest and dungeon sources. PvP, battleground, raid and raid-faction rewards and items the database names no source for are left out; 194 Forever items the client lists are not in the simulator's database at all. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
+ "note": "Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, craft or world-drop source; 'learned_at' gives the armor the class learns later (Mail or Plate Mail at 40: such an item is worn from then, whatever its own level). Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 1110 items), else the wowsims/forever simulator's item database (877), else Classic's item table and its equip spells read as stats (210 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses are left out, as are random-suffix items, grey items, white items no vendor or boss gives, relics with no stat, off-hand weapons for a class that does not dual wield, PvP and raid rewards (a quest or craft is a raid reward when it needs what only a raid gives: Head of Onyxia, Fiery Core, Primal Bat Leather, the chains after them), the battleground quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and raid factions' wares and quests that need a raid faction's standing; a standing on the item itself is kept as the vendor source's rep. A quest that exists only during a world event (Classic's game_event tables: the event names the quest, or every npc or object that gives it or takes it spawns only then, or its earlier part is an event's) carries 'event', worded to follow 'only during'; whether and when WoW: Forever runs Classic's events is unknown. An npc that spawns only during an event carries 'event' too. 'needs' lists what a quest's hand-in asks that a character cannot simply go and do: a minimum standing, a rare catch (an item only fishing gives), and every item a repeatable or an event's quest asks for. A quest with no level of its own gets a level_estimate as Forever's own quests do. An outdoor npc of Classic's carries Classic's rank (rank_basis classic: normal, elite, rare for a rare or rare elite, boss). A binding is the client's, else Classic's (bind_basis classic) for an item Forever did not re-make; an item Forever re-made (its quality or required level moved, marked remade) with no client row has none. WoW: Forever's own items (ids 100000 and up, marked forever) come from the simulator's item database, which names their source (a boss and zone, a quest, a vendor, a reputation, a craft) but no drop chance, quest level or position: their drops have no chance, their quests a level_estimate (from the item's required level, the zone's range, or the item level), their npcs no position unless the npc is one of Classic's with a CMaNGOS spawn, and a dungeon of Forever's own its levels from its items (levels_estimated). A drop the database names no npc for gives its dungeon or zone; a reputation reward with no vendor named is a vendor source with its rep and no npc; a craft has no skill (the client holds none). An item whose required level neither the client nor the database holds is marked level_unknown and keeps only its quest and dungeon sources. PvP, battleground, raid and raid-faction rewards and items the database names no source for are left out; 194 Forever items the client lists are not in the simulator's database at all. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
  "credits": "GearCheck Leveling data (forever-gear-leveling-<class>.json), made by the wow-forever knowledge base.\nQuests, quest givers and positions, vendors, dungeon loot and drop chances, crafts and recipes, and the stats of items the WoW: Forever client tables lack come from the CMaNGOS classic-db world database (https://github.com/cmangos/classic-db, commit c33f90b8e), Copyright (C) the CMaNGOS project, licensed under the GNU General Public License version 3. This data file is a work derived from it and is distributed under the same licence: GNU GPL v3 (https://www.gnu.org/licenses/gpl-3.0.html). You may copy, change and share it under that licence's terms; it comes with no warranty.\nItem stats: the WoW: Forever client's item tables (via wago.tools) read by the wowsims/forever simulator's rules, and the simulator's item database (https://github.com/wowsims/forever, MIT licence), which also names the sources of WoW: Forever's own items; their crafts' reagents and their zones' dungeons come from the client's spell and map tables. Map positions use World of Warcraft Classic's map bounds.\nQuest levels, chains and drop chances are Classic's; WoW: Forever may differ. A reward marked checked is named as that item's source by the simulator's Forever item database.",
  "classes": [
   "mage"
@@ -43806,105 +43806,6 @@
     }
    ]
   },
-  "21520": {
-   "name": "Ravencrest's Legacy",
-   "quality": 4,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 7,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 9,
-    "stamina": 14,
-    "strength": 13
-   },
-   "dps": 57.4,
-   "speed": 2.1,
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8745,
-     "choice": true
-    }
-   ]
-  },
-  "21521": {
-   "name": "Runesword of the Red",
-   "quality": 4,
-   "equip": "INVTYPE_WEAPONMAINHAND",
-   "class_id": 2,
-   "subclass_id": 7,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "intellect": 9,
-    "spell_power": 104,
-    "spirit": 7,
-    "stamina": 17
-   },
-   "dps": 38.4,
-   "speed": 2.2,
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8745,
-     "choice": true
-    }
-   ]
-  },
-  "21522": {
-   "name": "Shadowsong's Sorrow",
-   "quality": 4,
-   "equip": "INVTYPE_WEAPON",
-   "class_id": 2,
-   "subclass_id": 15,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "agility": 13,
-    "stamina": 14,
-    "strength": 9
-   },
-   "dps": 57.4,
-   "speed": 1.7,
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8745,
-     "choice": true
-    }
-   ]
-  },
-  "21523": {
-   "name": "Fang of Korialstrasz",
-   "quality": 4,
-   "equip": "INVTYPE_WEAPONMAINHAND",
-   "class_id": 2,
-   "subclass_id": 15,
-   "level": 60,
-   "bind": "pickup",
-   "unique": true,
-   "stats": {
-    "intellect": 14,
-    "spell_damage": 65,
-    "spell_healing": 195,
-    "spirit": 13,
-    "stamina": 9
-   },
-   "dps": 38.3,
-   "speed": 1.8,
-   "sources": [
-    {
-     "kind": "quest",
-     "quest": 8745,
-     "choice": true
-    }
-   ]
-  },
   "21801": {
    "name": "Antenna of Invigoration",
    "quality": 3,
@@ -73680,6 +73581,10 @@
    "name": "Darkmoon Beast Deck",
    "level": 55,
    "min_level": 1,
+   "event": "the Darkmoon Faire",
+   "needs": [
+    "Beasts Deck"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "item",
@@ -73695,6 +73600,10 @@
    "name": "Darkmoon Portals Deck",
    "level": 55,
    "min_level": 1,
+   "event": "the Darkmoon Faire",
+   "needs": [
+    "Portals Deck"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "item",
@@ -73710,6 +73619,10 @@
    "name": "Darkmoon Warlords Deck",
    "level": 55,
    "min_level": 1,
+   "event": "the Darkmoon Faire",
+   "needs": [
+    "Warlords Deck"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "item",
@@ -73725,6 +73638,10 @@
    "name": "Darkmoon Elementals Deck",
    "level": 55,
    "min_level": 1,
+   "event": "the Darkmoon Faire",
+   "needs": [
+    "Elementals Deck"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "item",
@@ -73740,6 +73657,10 @@
    "name": "1200 Tickets - Orb of the Darkmoon",
    "level": 60,
    "min_level": 55,
+   "event": "the Darkmoon Faire",
+   "needs": [
+    "1200 Darkmoon Faire Prize Ticket"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -73759,6 +73680,10 @@
    "name": "1200 Tickets - Amulet of the Darkmoon",
    "level": 60,
    "min_level": 55,
+   "event": "the Darkmoon Faire",
+   "needs": [
+    "1200 Darkmoon Faire Prize Ticket"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -73782,6 +73707,10 @@
     "name": "Fishing",
     "skill": 0
    },
+   "event": "the Stranglethorn Fishing Extravaganza",
+   "needs": [
+    "a catch of 40 Speckled Tastyfish"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -73796,7 +73725,12 @@
     19970,
     19979
    ],
-   "checked": "forever"
+   "checked": "forever",
+   "level_estimate": {
+    "from": "zone",
+    "min": 30,
+    "max": 45
+   }
   },
   "8221": {
    "name": "Rare Fish - Keefer's Angelfish",
@@ -73806,6 +73740,10 @@
     "name": "Fishing",
     "skill": 0
    },
+   "event": "the Stranglethorn Fishing Extravaganza",
+   "needs": [
+    "a rare catch: Keefer's Angelfish"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -73819,7 +73757,12 @@
    "rewards": [
     19972
    ],
-   "checked": "forever"
+   "checked": "forever",
+   "level_estimate": {
+    "from": "zone",
+    "min": 30,
+    "max": 45
+   }
   },
   "8225": {
    "name": "Rare Fish - Brownell's Blue Striped Racer",
@@ -73829,6 +73772,10 @@
     "name": "Fishing",
     "skill": 0
    },
+   "event": "the Stranglethorn Fishing Extravaganza",
+   "needs": [
+    "a rare catch: Brownell's Blue Striped Racer"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -73842,7 +73789,12 @@
    "rewards": [
     19969
    ],
-   "checked": "forever"
+   "checked": "forever",
+   "level_estimate": {
+    "from": "zone",
+    "min": 30,
+    "max": 45
+   }
   },
   "8253": {
    "name": "Destroy Morphaz",
@@ -74052,6 +74004,9 @@
    "name": "The Root of All Evil",
    "level": 60,
    "min_level": 45,
+   "needs": [
+    "Exalted with Timbermaw Hold"
+   ],
    "kind": "group",
    "giver": {
     "type": "npc",
@@ -74071,6 +74026,11 @@
    "name": "Volunteer's Battlegear",
    "level": 60,
    "min_level": 60,
+   "needs": [
+    "5 Cenarion Combat Badge",
+    "3 Cenarion Logistics Badge",
+    "7 Cenarion Tactical Badge"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -74134,6 +74094,11 @@
    "name": "Veteran's Battlegear",
    "level": 60,
    "min_level": 60,
+   "needs": [
+    "7 Cenarion Combat Badge",
+    "4 Cenarion Logistics Badge",
+    "4 Cenarion Tactical Badge"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -74155,6 +74120,12 @@
    "name": "Champion's Battlegear",
    "level": 60,
    "min_level": 60,
+   "needs": [
+    "15 Cenarion Combat Badge",
+    "20 Cenarion Logistics Badge",
+    "20 Cenarion Tactical Badge",
+    "Mark of Cenarius"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -74176,6 +74147,12 @@
    "name": "Stalwart's Battlegear",
    "level": 60,
    "min_level": 60,
+   "needs": [
+    "15 Cenarion Combat Badge",
+    "20 Cenarion Logistics Badge",
+    "17 Cenarion Tactical Badge",
+    "Mark of Remulos"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -74194,31 +74171,6 @@
     21185,
     21186,
     21189
-   ],
-   "checked": "forever"
-  },
-  "8745": {
-   "name": "Treasure of the Timeless One",
-   "level": 60,
-   "min_level": 60,
-   "kind": "normal",
-   "giver": {
-    "type": "npc",
-    "id": 15693,
-    "name": "Jonathan the Revelator",
-    "zone": "Silithus",
-    "map": 1451,
-    "x": 25.9,
-    "y": 91.0
-   },
-   "chain": [
-    8742
-   ],
-   "choices": [
-    21523,
-    21522,
-    21521,
-    21520
    ],
    "checked": "forever"
   },
@@ -74556,6 +74508,10 @@
    "level": 60,
    "min_level": 55,
    "side": "alliance",
+   "event": "the Scourge Invasion",
+   "needs": [
+    "30 Necrotic Rune"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -74581,6 +74537,11 @@
    "name": "Superior Armaments of Battle - Friend of the Dawn",
    "level": 60,
    "min_level": 55,
+   "needs": [
+    "Friendly with Argent Dawn",
+    "30 Insignia of the Dawn",
+    "30 Insignia of the Crusade"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -74605,6 +74566,11 @@
    "name": "Epic Armaments of Battle - Friend of the Dawn",
    "level": 60,
    "min_level": 55,
+   "needs": [
+    "Friendly with Argent Dawn",
+    "110 Insignia of the Dawn",
+    "110 Insignia of the Crusade"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -74629,6 +74595,11 @@
    "name": "Superior Armaments of Battle - Honored Amongst the Dawn",
    "level": 60,
    "min_level": 55,
+   "needs": [
+    "Honored with Argent Dawn",
+    "20 Insignia of the Dawn",
+    "20 Insignia of the Crusade"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -74653,6 +74624,11 @@
    "name": "Epic Armaments of Battle - Honored Amongst the Dawn",
    "level": 60,
    "min_level": 55,
+   "needs": [
+    "Honored with Argent Dawn",
+    "75 Insignia of the Dawn",
+    "75 Insignia of the Crusade"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -74677,6 +74653,11 @@
    "name": "Epic Armaments of Battle - Revered Amongst the Dawn",
    "level": 60,
    "min_level": 55,
+   "needs": [
+    "Revered with Argent Dawn",
+    "45 Insignia of the Dawn",
+    "45 Insignia of the Crusade"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -74701,6 +74682,11 @@
    "name": "Superior Armaments of Battle - Revered Amongst the Dawn",
    "level": 60,
    "min_level": 55,
+   "needs": [
+    "Revered with Argent Dawn",
+    "7 Insignia of the Dawn",
+    "7 Insignia of the Crusade"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -74725,6 +74711,11 @@
    "name": "Superior Armaments of Battle - Exalted Amongst the Dawn",
    "level": 60,
    "min_level": 55,
+   "needs": [
+    "Exalted with Argent Dawn",
+    "6 Insignia of the Dawn",
+    "6 Insignia of the Crusade"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -74749,6 +74740,11 @@
    "name": "Epic Armaments of Battle - Exalted Amongst the Dawn",
    "level": 60,
    "min_level": 55,
+   "needs": [
+    "Exalted with Argent Dawn",
+    "27 Insignia of the Dawn",
+    "27 Insignia of the Crusade"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -74773,6 +74769,9 @@
    "name": "A Humble Offering",
    "level": 60,
    "min_level": 58,
+   "needs": [
+    "Honored with Cenarion Circle"
+   ],
    "kind": "normal",
    "giver": {
     "type": "npc",
@@ -74793,6 +74792,10 @@
    "level": 60,
    "min_level": 55,
    "side": "horde",
+   "event": "the Scourge Invasion",
+   "needs": [
+    "30 Necrotic Rune"
+   ],
    "kind": "repeatable",
    "giver": {
     "type": "npc",
@@ -77004,7 +77007,8 @@
   },
   "1839": {
    "name": "Scarlet High Clerist",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Western Plaguelands",
    "map": 1422,
    "x": 55.0,
@@ -77012,7 +77016,8 @@
   },
   "1847": {
    "name": "Foulmane",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Western Plaguelands",
    "map": 1422,
    "x": 46.3,
@@ -77020,7 +77025,8 @@
   },
   "1848": {
    "name": "Lord Maldazzar",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Western Plaguelands",
    "map": 1422,
    "x": 54.2,
@@ -77028,7 +77034,8 @@
   },
   "1850": {
    "name": "Putridius",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Western Plaguelands",
    "map": 1422,
    "x": 48.1,
@@ -77086,7 +77093,8 @@
   },
   "2447": {
    "name": "Narillasanz",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Alterac Mountains",
    "map": 1416,
    "x": 73.7,
@@ -77103,7 +77111,8 @@
   },
   "2598": {
    "name": "Darbel Montrose",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Arathi Highlands",
    "map": 1417,
    "x": 26.5,
@@ -77111,7 +77120,8 @@
   },
   "2601": {
    "name": "Foulbelly",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Arathi Highlands",
    "map": 1417,
    "x": 20.4,
@@ -77119,7 +77129,8 @@
   },
   "2602": {
    "name": "Ruul Onestone",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Arathi Highlands",
    "map": 1417,
    "x": 18.1,
@@ -77161,7 +77172,8 @@
   },
   "2931": {
    "name": "Zaricotl",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Badlands",
    "map": 1418,
    "x": 56.1,
@@ -77650,7 +77662,8 @@
   },
   "3773": {
    "name": "Akkrilus",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Ashenvale",
    "map": 1440,
    "x": 25.6,
@@ -77716,7 +77729,8 @@
   },
   "4066": {
    "name": "Nal'taszar",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Stonetalon Mountains",
    "map": 1442,
    "x": 25.6,
@@ -77895,7 +77909,8 @@
   },
   "4380": {
    "name": "Darkmist Widow",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "The Barrens",
    "map": 1413,
    "x": 51.6,
@@ -78213,7 +78228,8 @@
   },
   "5343": {
    "name": "Lady Szallah",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Feralas",
    "map": 1444,
    "x": 28.2,
@@ -78221,7 +78237,8 @@
   },
   "5347": {
    "name": "Antilus the Soarer",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Feralas",
    "map": 1444,
    "x": 55.6,
@@ -78229,7 +78246,8 @@
   },
   "5349": {
    "name": "Arash-ethis",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Feralas",
    "map": 1444,
    "x": 44.8,
@@ -78237,7 +78255,8 @@
   },
   "5356": {
    "name": "Snarler",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Feralas",
    "map": 1444,
    "x": 80.2,
@@ -78297,7 +78316,8 @@
   },
   "5798": {
    "name": "Thora Feathermoon",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Dustwallow Marsh",
    "map": 1445,
    "x": 25.1,
@@ -78305,7 +78325,8 @@
   },
   "5799": {
    "name": "Hannah Bladeleaf",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Dustwallow Marsh",
    "map": 1445,
    "x": 25.0,
@@ -78313,7 +78334,8 @@
   },
   "5800": {
    "name": "Marcus Bel",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Dustwallow Marsh",
    "map": 1445,
    "x": 25.1,
@@ -78341,7 +78363,8 @@
   },
   "5828": {
    "name": "Humar the Pridelord",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "The Barrens",
    "map": 1413,
    "x": 62.0,
@@ -78349,7 +78372,8 @@
   },
   "5830": {
    "name": "Sister Rathtalon",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "The Barrens",
    "map": 1413,
    "x": 40.1,
@@ -78357,7 +78381,8 @@
   },
   "5831": {
    "name": "Swiftmane",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "The Barrens",
    "map": 1413,
    "x": 61.2,
@@ -78365,7 +78390,8 @@
   },
   "5842": {
    "name": "Takk the Leaper",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Durotar",
    "map": 1411,
    "x": 27.5,
@@ -78379,7 +78405,8 @@
   },
   "5928": {
    "name": "Sorrow Wing",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Stonetalon Mountains",
    "map": 1442,
    "x": 49.3,
@@ -78387,7 +78414,8 @@
   },
   "5930": {
    "name": "Sister Riven",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Stonetalon Mountains",
    "map": 1442,
    "x": 29.6,
@@ -78395,7 +78423,8 @@
   },
   "5932": {
    "name": "Taskmaster Whipfang",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Stonetalon Mountains",
    "map": 1442,
    "x": 64.5,
@@ -78403,7 +78432,8 @@
   },
   "5934": {
    "name": "Heartrazor",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Thousand Needles",
    "map": 1441,
    "x": 16.7,
@@ -78411,7 +78441,8 @@
   },
   "6118": {
    "name": "Varo'then's Ghost",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Azshara",
    "map": 1447,
    "x": 13.2,
@@ -78449,7 +78480,8 @@
   },
   "6583": {
    "name": "Gruff",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Un'Goro Crater",
    "map": 1449,
    "x": 38.1,
@@ -78457,7 +78489,8 @@
   },
   "6584": {
    "name": "King Mosh",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Un'Goro Crater",
    "map": 1449,
    "x": 35.3,
@@ -78465,7 +78498,8 @@
   },
   "6648": {
    "name": "Antilos",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Azshara",
    "map": 1447,
    "x": 16.6,
@@ -78571,7 +78605,8 @@
   },
   "7895": {
    "name": "Ambassador Bloodrage",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Dustwallow Marsh",
    "map": 1445,
    "x": 23.6,
@@ -78595,7 +78630,8 @@
   },
   "8199": {
    "name": "Warleader Krazzilak",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Tanaris",
    "map": 1446,
    "x": 38.8,
@@ -78603,7 +78639,8 @@
   },
   "8200": {
    "name": "Jin'Zallah the Sandbringer",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Tanaris",
    "map": 1446,
    "x": 36.6,
@@ -78611,7 +78648,8 @@
   },
   "8202": {
    "name": "Cyclok the Mad",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Tanaris",
    "map": 1446,
    "x": 41.3,
@@ -78619,7 +78657,8 @@
   },
   "8207": {
    "name": "Greater Firebird",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Tanaris",
    "map": 1446,
    "x": 49.4,
@@ -78627,7 +78666,8 @@
   },
   "8213": {
    "name": "Ironback",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "The Hinterlands",
    "map": 1425,
    "x": 81.5,
@@ -78635,7 +78675,8 @@
   },
   "8218": {
    "name": "Witherheart the Stalker",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "The Hinterlands",
    "map": 1425,
    "x": 33.1,
@@ -78643,7 +78684,8 @@
   },
   "8277": {
    "name": "Rekk'tilac",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Searing Gorge",
    "map": 1427,
    "x": 61.9,
@@ -78651,7 +78693,8 @@
   },
   "8278": {
    "name": "Smoldar",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Searing Gorge",
    "map": 1427,
    "x": 29.5,
@@ -78659,7 +78702,8 @@
   },
   "8280": {
    "name": "Shleipnarr",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Searing Gorge",
    "map": 1427,
    "x": 58.6,
@@ -78667,7 +78711,8 @@
   },
   "8281": {
    "name": "Scald",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Searing Gorge",
    "map": 1427,
    "x": 51.2,
@@ -78675,7 +78720,8 @@
   },
   "8282": {
    "name": "Highlord Mastrogonde",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Dun Morogh",
    "map": 1426,
    "x": 49.7,
@@ -78683,7 +78729,8 @@
   },
   "8296": {
    "name": "Mojo the Twisted",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Deadwind Pass",
    "map": 1430,
    "x": 76.9,
@@ -78691,7 +78738,8 @@
   },
   "8297": {
    "name": "Magronos the Unyielding",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Blasted Lands",
    "map": 1419,
    "x": 47.2,
@@ -78699,7 +78747,8 @@
   },
   "8298": {
    "name": "Akubar the Seer",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Blasted Lands",
    "map": 1419,
    "x": 51.3,
@@ -78713,7 +78762,8 @@
   },
   "8302": {
    "name": "Deatheye",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Blasted Lands",
    "map": 1419,
    "x": 50.2,
@@ -78721,7 +78771,8 @@
   },
   "8303": {
    "name": "Grunter",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Blasted Lands",
    "map": 1419,
    "x": 56.1,
@@ -78881,7 +78932,8 @@
   },
   "9604": {
    "name": "Gorgon'och",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Burning Steppes",
    "map": 1428,
    "x": 80.5,
@@ -78913,7 +78965,8 @@
   },
   "10078": {
    "name": "Terrorspark",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Burning Steppes",
    "map": 1428,
    "x": 41.9,
@@ -78933,7 +78986,8 @@
   },
   "10197": {
    "name": "Mezzir the Howler",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Winterspring",
    "map": 1452,
    "x": 45.0,
@@ -78941,7 +78995,8 @@
   },
   "10198": {
    "name": "Kashoch the Reaver",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Winterspring",
    "map": 1452,
    "x": 63.4,
@@ -78949,7 +79004,8 @@
   },
   "10200": {
    "name": "Rak'shiri",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Winterspring",
    "map": 1452,
    "x": 51.1,
@@ -78957,7 +79013,8 @@
   },
   "10201": {
    "name": "Lady Hederine",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Winterspring",
    "map": 1452,
    "x": 65.0,
@@ -79137,7 +79194,8 @@
   },
   "10823": {
    "name": "Zul'Brin Warpbranch",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Eastern Plaguelands",
    "map": 1423,
    "x": 72.2,
@@ -79145,7 +79203,8 @@
   },
   "10824": {
    "name": "Ranger Lord Hawkspear",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Eastern Plaguelands",
    "map": 1423,
    "x": 52.2,
@@ -79153,7 +79212,8 @@
   },
   "10827": {
    "name": "Deathspeaker Selendre",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Eastern Plaguelands",
    "map": 1423,
    "x": 85.7,
@@ -79212,7 +79272,8 @@
   },
   "11383": {
    "name": "High Priestess Hai'watna",
-   "rank": "boss",
+   "rank": "elite",
+   "rank_basis": "classic",
    "zone": "Stranglethorn Vale",
    "map": 1434,
    "x": 50.7,
@@ -79400,7 +79461,8 @@
   },
   "14226": {
    "name": "Kaskk",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Desolace",
    "map": 1443,
    "x": 51.2,
@@ -79408,7 +79470,8 @@
   },
   "14230": {
    "name": "Burgle Eye",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "The Barrens",
    "map": 1413,
    "x": 66.1,
@@ -79416,7 +79479,8 @@
   },
   "14237": {
    "name": "Oozeworm",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Dustwallow Marsh",
    "map": 1445,
    "x": 36.9,
@@ -79466,7 +79530,8 @@
   },
   "14340": {
    "name": "Alshirr Banebreath",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Ashenvale",
    "map": 1440,
    "x": 41.1,
@@ -79474,7 +79539,8 @@
   },
   "14344": {
    "name": "Mongress",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Felwood",
    "map": 1448,
    "x": 42.1,
@@ -79482,7 +79548,8 @@
   },
   "14345": {
    "name": "The Ongar",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Felwood",
    "map": 1448,
    "x": 42.2,
@@ -79490,7 +79557,8 @@
   },
   "14446": {
    "name": "Fingat",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Swamp of Sorrows",
    "map": 1435,
    "x": 61.4,
@@ -79498,7 +79566,8 @@
   },
   "14475": {
    "name": "Rex Ashil",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Silithus",
    "map": 1451,
    "x": 45.8,
@@ -79506,7 +79575,8 @@
   },
   "14478": {
    "name": "Huricanian",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Silithus",
    "map": 1451,
    "x": 21.6,
@@ -79514,7 +79584,8 @@
   },
   "14491": {
    "name": "Kurmokk",
-   "rank": "boss",
+   "rank": "rare",
+   "rank_basis": "classic",
    "zone": "Stranglethorn Vale",
    "map": 1434,
    "x": 38.1,
@@ -79527,11 +79598,13 @@
    "zone": "Mulgore",
    "map": 1412,
    "x": 36.4,
-   "y": 38.0
+   "y": 38.0,
+   "event": "the Darkmoon Faire"
   },
   "15078": {
    "name": "Jang",
    "rank": "vendor",
+   "event": "the Stranglethorn Fishing Extravaganza",
    "title": "Fishmaster Apprentice",
    "zone": "Stranglethorn Vale",
    "map": 1434,

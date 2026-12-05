@@ -17,6 +17,10 @@ what the stats leave out), quests, npcs, dungeons, and check vectors scored by a
 Nothing comes from the RestedXP guides, the user's auction history, the user's characters or Wowhead's live counts (wish list point 5).
 Left out (version 1): random-suffix items, grey items, white items no vendor sells, PvP and raid rewards, raid drops, trash drops under
 1% and dungeon chests, quests whose title marks them unused, items with no source.
+Data 1.2 (2026-12-05, the Delegator after Tara's first in-game screenshot; fields settled with the Addons session, "version" stays 1):
+a world event's quests and npcs carry "event" (CMaNGOS's game_event tables), a quest "needs" (a standing, a rare catch, a repeatable's
+or an event's hand-in items), a quest with no level a level_estimate, an outdoor npc of Classic's its Classic rank (rank_basis), and a
+quest that needs a raid faction's standing is a raid reward.
 """
 import argparse
 import csv
@@ -49,7 +53,9 @@ VERSION = 1
 
 TABLES = {"item_template", "quest_template", "creature_template", "creature", "gameobject", "gameobject_template", "creature_questrelation",
           "gameobject_questrelation", "npc_vendor", "npc_vendor_template", "spell_template", "npc_trainer", "npc_trainer_template",
-          "creature_loot_template", "reference_loot_template", "gameobject_loot_template", "item_loot_template", "conditions", "skinning_loot_template"}
+          "creature_loot_template", "reference_loot_template", "gameobject_loot_template", "item_loot_template", "conditions", "skinning_loot_template",
+          "game_event", "game_event_creature", "game_event_gameobject", "game_event_quest", "creature_involvedrelation",
+          "gameobject_involvedrelation", "fishing_loot_template"}
 
 CLASS_BIT = {"warrior": 1, "paladin": 2, "hunter": 4, "rogue": 8, "priest": 16, "shaman": 64, "mage": 128, "warlock": 256, "druid": 1024}
 # what a class may equip (Classic's proficiencies): armor subclasses (0 misc: necks, rings, trinkets, held items; 6 shield; 7 libram, 8 idol,
@@ -131,6 +137,33 @@ BG_ZONES = {2597, 3277, 3358}   # Alterac Valley, Warsong Gulch, Arathi Basin: t
 RAID_FACTIONS = {270, 910}
 RAID_ITEMS = set()
 RAID_WHY = {}   # what made a quest or craft a raid reward (printed with --why)   # filled by build(): the loot of every raid creature
+# world events (data 1.2, 2026-12-05; Tara's first in-game screenshot: the fishing contest's Lucky Fishing Hat read "Sure thing"):
+# CMaNGOS's game_event tables link quests, creature and object spawns to events. A quest is an event's when game_event_quest names it,
+# when every giver, or every npc or object it is handed in to, spawns only during events, or when its earlier part is an event's. An
+# npc is an event's when every spawn of it is. Day and night, the hourly bells and the daytime windows are no events (cosmetic). Names
+# read after "only during" (the Addons session's field, GearCheck 0.6.0).
+EVENT_COSMETIC = {27, 400, 401, 1024}
+EVENT_WORDS = [({1}, "the Midsummer Fire Festival"), ({2, 21}, "the Feast of Winter Veil"), ({4, 5, 23, 26, 28, 37}, "the Darkmoon Faire"),
+               ({6}, "New Year's Eve"), ({7}, "the Lunar Festival"), ({8}, "Love is in the Air"), ({9}, "Noblegarden"),
+               ({10}, "Children's Week"), ({11, 13, 38, 39}, "an Elemental Invasion"), ({12, 24, 25}, "Hallow's End"),
+               ({14, 15, 34}, "the Stranglethorn Fishing Extravaganza"), ({16}, "the Gurubashi Arena Booty Run"),
+               ({17} | set(range(89, 100)), "the Scourge Invasion"), ({18, 19, 20}, "a battleground's Call to Arms weekend"),
+               ({22} | set(range(120, 136)), "the Ahn'Qiraj War Effort"), ({29, 30, 31, 32}, "the Edge of Madness"),
+               ({33}, "the Harvest Festival"), ({35}, "the winter fishing season"), ({36}, "the summer fishing season"),
+               ({85}, "the Spirit of Competition"), ({100}, "the Before the Storm event")]
+EVENT_NPC = {}   # npc id -> event words, filled by build()
+EVENT_QUEST = {}   # quest id -> event words
+EVENT_WHY = {}   # quest id -> why (game_event_quest, giver, hand-in, earlier part)
+RANK_WORD = {"0": "normal", "1": "elite", "2": "rare", "3": "boss", "4": "rare"}   # Classic's creature_template.Rank; 2 is a rare elite
+REP_STANDING = [(42000, "Exalted"), (21000, "Revered"), (9000, "Honored"), (3000, "Friendly"), (0, "Neutral")]
+
+
+def event_words(ids):
+    ws = [w for ids_, w in EVENT_WORDS if ids & ids_]
+    ws += [f"event {i}" for i in sorted(ids) if not any(i in ids_ for ids_, _ in EVENT_WORDS)]
+    return " or ".join(dict.fromkeys(ws))
+
+
 RAID_MAPS = {249, 309, 409, 469, 509, 531, 533}   # Onyxia's Lair, Zul'Gurub, Molten Core, Blackwing Lair, Ahn'Qiraj 20 and 40, Naxxramas   # Zandalar Tribe (Zul'Gurub), Brood of Nozdormu (Ahn'Qiraj)
 
 CREDITS = (
@@ -591,6 +624,79 @@ def build(classes):
         if int(r.get("startquest") or 0):
             starters.setdefault(int(r["startquest"]), []).append(("item", iid))
     qt = {int(r["entry"]): r for r in d["quest_template"]}
+    ev_spawn = {}
+    for t, k in (("game_event_creature", "c"), ("game_event_gameobject", "g")):
+        for r in d[t]:
+            if int(r["event"]) > 0 and int(r["event"]) not in EVENT_COSMETIC:
+                ev_spawn.setdefault((k, int(r["guid"])), set()).add(int(r["event"]))
+    guids = {}
+    for t, k in (("creature", "c"), ("gameobject", "g")):
+        for r in d[t]:
+            guids.setdefault((k, int(r["id"])), []).append(int(r["guid"]))
+
+    def only_events(k, e):   # the events every spawn of it belongs to; None when one spawn is always there (or none exists)
+        gs = guids.get((k, e))
+        if not gs or not all((k, g) in ev_spawn for g in gs):
+            return None
+        return set().union(*(ev_spawn[(k, g)] for g in gs))
+    EVENT_NPC.clear()
+    for (k, e) in guids:
+        if k == "c":
+            x = only_events(k, e)
+            if x:
+                EVENT_NPC[e] = event_words(x)
+    enders = {}
+    for t, kind in (("creature_involvedrelation", "npc"), ("gameobject_involvedrelation", "object")):
+        for r in d[t]:
+            enders.setdefault(int(r["quest"]), []).append((kind, int(r["id"])))
+    geq = {}
+    for r in d["game_event_quest"]:
+        if int(r["event"]) not in EVENT_COSMETIC:
+            geq.setdefault(int(r["quest"]), set()).add(int(r["event"]))
+
+    def by_people(lst):   # every npc or object of the list is an event's: their events
+        if not lst or any(kind == "item" for kind, _ in lst):
+            return None
+        xs = [only_events("c" if kind == "npc" else "g", e) for kind, e in lst]
+        return set().union(*xs) if all(xs) else None
+    EVENT_QUEST.clear()
+    EVENT_WHY.clear()
+    evq = {}
+    for q in qt:
+        for why, x in (("game_event_quest", geq.get(q)), ("giver", by_people(starters.get(q))), ("hand-in", by_people(enders.get(q)))):
+            if x:
+                evq.setdefault(q, set()).update(x)
+                EVENT_WHY.setdefault(q, why)
+    while True:
+        more = {q: evq[int(r["PrevQuestId"])] for q, r in qt.items() if q not in evq and int(r["PrevQuestId"] or 0) in evq}
+        if not more:
+            break
+        for q, x in more.items():
+            evq[q] = set(x)
+            EVENT_WHY[q] = "earlier part"
+    EVENT_QUEST.update({q: event_words(x) for q, x in evq.items()})
+    # a rare catch: an item fishing gives (any zone's pool, its references followed) that no creature drops and no vendor sells
+    fl = {}
+    for r in d["fishing_loot_template"]:
+        fl.setdefault(int(r["entry"]), []).append(r)
+    rl0 = {}
+    for r in d["reference_loot_template"]:
+        rl0.setdefault(int(r["entry"]), []).append(r)
+    fished = set()
+    for z in fl:
+        fished |= set(CE.loot_chances_cmangos(fl, rl0, z))
+    gl0 = {}
+    for r in d["gameobject_loot_template"]:
+        gl0.setdefault(int(r["entry"]), []).append(r)
+    for r in d["gameobject_template"]:   # the pools you fish from (type 25: School of Tastyfish holds the contest's three rare fish)
+        if r["type"] == "25" and int(r["data1"] or 0) in gl0:
+            fished |= set(CE.loot_chances_cmangos(gl0, rl0, int(r["data1"])))
+    dropped = set()
+    for r in d["creature_loot_template"]:
+        if int(r.get("mincountOrRef") or 0) > 0:
+            dropped.add(int(r["item"]))
+    sold_v = {int(r["item"]) for r in d["npc_vendor"]} | {int(r["item"]) for r in d["npc_vendor_template"]}
+    rare_catch = fished - dropped - sold_v
     db_quest = {}
     for it in db["items"]:
         for s in it.get("sources") or []:
@@ -608,6 +714,7 @@ def build(classes):
         for i in rewards(r):
             given_by.setdefault(i, set()).add(q)
     gated = {q for q, r in qt.items() if req_items(r) & raid_items
+             or int(r["RequiredMinRepFaction"] or 0) in RAID_FACTIONS   # a standing only a raid gives (Treasure of the Timeless One)
              or ({int(r[f"ReqCreatureOrGOId{k}"] or 0) for k in range(1, 5)} - {0}) & raid_npc}
     while True:
         g_items = {i for i, qs in given_by.items() if qs <= gated and i not in made and i not in sold_any and i not in elsewhere}
@@ -949,7 +1056,26 @@ def build(classes):
         sk = int(r["RequiredSkill"] or 0)
         if sk in SKILL:
             rec["profession"] = {"name": SKILL[sk], "skill": int(r["RequiredSkillValue"] or 0)}
+        if q in EVENT_QUEST:
+            rec["event"] = EVENT_QUEST[q]
         t, sf = int(r["Type"] or 0), int(r["SpecialFlags"] or 0)
+        # what the hand-in asks that a character cannot simply go and do (data 1.2, the Addons session's "needs"): a standing, a rare
+        # catch; and for a repeatable or an event's quest, every item it asks for (Darkmoon decks, valor tokens, the contest's fish)
+        needs = []
+        rf, rv = int(r["RequiredMinRepFaction"] or 0), int(r["RequiredMinRepValue"] or 0)
+        if rf:
+            needs.append(f"{next(n for v, n in REP_STANDING if rv >= v)} with {factions.get(rf, str(rf))}")
+        for k in range(1, 5):
+            i, n = int(r[f"ReqItemId{k}"] or 0), int(r[f"ReqItemCount{k}"] or 0)
+            if not i or i not in items_t:
+                continue
+            nm = items_t[i]["name"]
+            if i in rare_catch:
+                needs.append(f"a rare catch: {nm}" if n <= 1 else f"a catch of {n} {nm}")
+            elif sf & 1 or q in EVENT_QUEST:
+                needs.append(nm if n <= 1 else f"{n} {nm}")
+        if needs:
+            rec["needs"] = needs
         rec["kind"] = ("repeatable" if sf & 1 else "dungeon" if t == 81 else "group" if t == 1 or int(r["SuggestedPlayers"] or 0) > 1 else "normal")
         if t == 84:
             rec["escort"] = True
@@ -1005,6 +1131,11 @@ def build(classes):
             rec["choices"] = cho
         if any(q in db_quest.get(i, ()) for i in rew + cho):
             rec["checked"] = "forever"
+        if rec.get("level_unknown"):   # the contest's hand-ins carry no level: the same estimate as Forever's own quests
+            z = (giver or {}).get("zone") or zone
+            est = level_estimate(q, items, {"quest_zone": {q: z}} if z else {})
+            if est:
+                rec["level_estimate"] = est
         quests[str(q)] = rec
 
     used_npc = {s["npc"] for it in items.values() for s in it["sources"] if s["kind"] in ("drop", "vendor") and s.get("npc")}
@@ -1016,6 +1147,8 @@ def build(classes):
         if e in bosses:
             name, m, rank = bosses[e]
             npcs[str(e)] = {"name": name, "level": int(cr.get("MaxLevel") or 0), "rank": rank, "dungeon": slug(dmap[m])}
+            if e in EVENT_NPC:
+                npcs[str(e)]["event"] = EVENT_NPC[e]
         else:
             w = places.where(places.spawn.get(e)) or {}
             rec = {"name": cr.get("Name", ""), "rank": "vendor"}
@@ -1029,6 +1162,8 @@ def build(classes):
                     rec["side"] = "alliance"
                 elif (en & 2 or fr & 4) and not (en & 4 or fr & 2):
                     rec["side"] = "horde"
+            if e in EVENT_NPC:
+                rec["event"] = EVENT_NPC[e]
             npcs[str(e)] = rec
     for m, name in sorted(dmap.items(), key=lambda kv: kv[1]):
         z = next(zz for zz, v in IP.DUNGEONS.items() if v[0] == name)
@@ -1161,8 +1296,18 @@ def forever_items(classes, items, db, db_items, sparse, fx, spells, factions, cn
         cr = cname.get(e)
         w = places.where(places.spawn.get(e)) if cr else None
         if w and "dungeon" in w:
-            return {"name": cr["Name"], "level": int(cr.get("MaxLevel") or 0), "rank": "boss", "dungeon": w["dungeon"]}
+            rec = {"name": cr["Name"], "level": int(cr.get("MaxLevel") or 0), "rank": "boss", "dungeon": w["dungeon"]}
+            if e in EVENT_NPC:
+                rec["event"] = EVENT_NPC[e]
+            return rec
+        # an outdoor creature of Classic's: its own rank (data 1.2: Humar the Pridelord, a rare, had read "boss")
+        if cr and rank == "boss" and w:
+            rank = RANK_WORD.get(str(cr.get("Rank") or "0"), "normal")
         rec = {"name": name or (cr or {}).get("Name", ""), "rank": rank}
+        if cr and w and rank != "vendor":
+            rec["rank_basis"] = "classic"
+        if e in EVENT_NPC:
+            rec["event"] = EVENT_NPC[e]
         if cr and cr.get("SubName") and rank == "vendor":
             rec["title"] = cr["SubName"]
         if w:
@@ -1671,7 +1816,14 @@ def main():
             f"weapons for a class that does not dual wield, PvP and raid rewards (a quest or craft is a raid reward when it needs what only "
             f"a raid gives: Head of Onyxia, Fiery Core, Primal Bat Leather, the chains after them), the battleground "
             f"quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and "
-            f"raid factions' wares; a standing on the item itself is kept as the vendor source's rep. A binding is the client's, else Classic's "
+            f"raid factions' wares and quests that need a raid faction's standing; a standing on the item itself is kept as the vendor source's rep. "
+            f"A quest that exists only during a world event (Classic's game_event tables: the event names the quest, or every npc or object "
+            f"that gives it or takes it spawns only then, or its earlier part is an event's) carries 'event', worded to follow 'only during'; "
+            f"whether and when WoW: Forever runs Classic's events is unknown. An npc that spawns only during an event carries 'event' too. "
+            f"'needs' lists what a quest's hand-in asks that a character cannot simply go and do: a minimum standing, a rare catch (an item "
+            f"only fishing gives), and every item a repeatable or an event's quest asks for. A quest with no level of its own gets a "
+            f"level_estimate as Forever's own quests do. An outdoor npc of Classic's carries Classic's rank (rank_basis classic: normal, "
+            f"elite, rare for a rare or rare elite, boss). A binding is the client's, else Classic's "
             f"(bind_basis classic) for an item Forever did not re-make; an item Forever re-made (its quality or required level moved, "
             f"marked remade) with no client row has none. " + (
             f"WoW: Forever's own items (ids 100000 and up, marked forever) come from the simulator's item database, which names their "
