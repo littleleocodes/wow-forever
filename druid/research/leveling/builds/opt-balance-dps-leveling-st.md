@@ -94,10 +94,10 @@ What this build casts per kill ([report](../fightlab/balance-dps.md), all leveli
 
 | Ability | L15 casts/kill | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|---|
-| Starfire | 0.0 | 3.2 | 4.0 | 4.8 | 4.1 | 3.9 | 69% |
-| Wrath | 8.6 | 0.5 | 2.2 | 2.5 | 2.2 | 2.0 | 9% |
-| Moonfire | 1.2 | 1.1 | 1.1 | 1.1 | 1.1 | 1.0 | 19% |
-| Entangling Roots | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
+| Starfire | 0.0 | 3.3 | 4.5 | 4.6 | 3.8 | 3.9 | 68% |
+| Wrath | 8.5 | 0.4 | 0.4 | 2.3 | 2.0 | 2.0 | 10% |
+| Moonfire | 1.2 | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 19% |
+| Entangling Roots | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
 
 ## Notes
 

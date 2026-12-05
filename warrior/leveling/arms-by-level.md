@@ -78,7 +78,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 - Stay in **Battle Stance**. Use a two-handed weapon from the first one you find.
 
-*Fight lab, seconds per kill: 12 at level 1. Presses per kill at level 1: Melee 1.1, Heroic Strike 0.5.*
+*Fight lab, seconds per kill: 12 at level 1. Presses per kill at level 1: Melee 1.1, Heroic Strike 0.5, Battle Shout 0.1.*
 
 ## Levels 4-9: Charge and Rend
 
@@ -148,7 +148,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Improved Overpower** (15-16) and **Improved Charge** (17-18) make both buttons better. Nothing new to press.
 - **Shield Bash** (12) and **Revenge** (14) need a shield or Defensive Stance. Skip them.
 
-*Fight lab, seconds per kill: 20 at level 12, 24 at level 19. Presses per kill at level 12: Melee 2.2, Heroic Strike 2.0, Rend 1.2, Charge 1.0, Overpower 0.3, Bloodrage 0.3, Battle Shout 0.1.*
+*Fight lab, seconds per kill: 20 at level 12, 23 at level 19. Presses per kill at level 12: Melee 2.2, Heroic Strike 2.0, Rend 1.2, Charge 1.0, Overpower 0.3, Bloodrage 0.3, Battle Shout 0.1.*
 
 ## Levels 20-23: Victory Rush
 
@@ -174,7 +174,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Deep Wounds** (20-22) adds a bleed to every critical hit. Nothing to press.
 - **Retaliation** (20, key 4) and **Intimidating Shout** (22, F) are for a pull that goes wrong: **Retaliation** counterattacks everything that hits you in melee for 15 seconds, once per 15 minutes, in **Battle Stance** only.
 
-*Fight lab, seconds per kill: 22 at level 20. Presses per kill at level 20: Heroic Strike 2.6, Melee 2.3, Rend 1.2, Charge 1.0, Victory Rush 0.6, Overpower 0.4, Bloodrage 0.3, Battle Shout 0.1.*
+*Fight lab, seconds per kill: 22 at level 20. Presses per kill at level 20: Heroic Strike 2.7, Melee 2.3, Rend 1.2, Charge 1.0, Victory Rush 0.5, Overpower 0.3, Bloodrage 0.3, Battle Shout 0.1.*
 
 ## Level 24: Execute
 
@@ -197,7 +197,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 5. **Rend** once, while the mob has more than a third of its health.
 6. **Heroic Strike** with spare rage. Keep 15 back for **Overpower**.
 
-*Fight lab, seconds per kill: 21 at level 24. Presses per kill at level 24: Melee 2.9, Heroic Strike 1.7, Rend 1.2, Execute 1.0, Charge 1.0, Victory Rush 0.5, Overpower 0.3, Bloodrage 0.3, Battle Shout 0.1.*
+*Fight lab, seconds per kill: 21 at level 24. Presses per kill at level 24: Melee 2.9, Heroic Strike 1.7, Rend 1.2, Execute 1.1, Charge 1.0, Victory Rush 0.5, Overpower 0.3, Bloodrage 0.3, Battle Shout 0.1.*
 
 ## Levels 25-34: Spearing Strike
 
@@ -224,7 +224,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Bloodthrill** (30-31) also lights **Overpower** up while your **Rend** ticks. From 30 you press **Overpower** more often.
 - **Berserker Stance** (30) and **Intercept** (30) are not part of this rotation. Stay in **Battle Stance**.
 
-*Fight lab, seconds per kill: 20 at level 25, 23 at level 30, 22 at level 34. Presses per kill at level 25: Melee 3.2, Rend 1.2, Heroic Strike 1.1, Charge 1.0, Execute 1.0, Spearing Strike 0.9, Victory Rush 0.5, Overpower 0.3, Bloodrage 0.3, Battle Shout 0.1.*
+*Fight lab, seconds per kill: 20 at level 25, 22 at level 30, 22 at level 34. Presses per kill at level 25: Melee 3.2, Rend 1.2, Heroic Strike 1.2, Charge 1.0, Spearing Strike 0.9, Execute 0.9, Victory Rush 0.5, Overpower 0.4, Bloodrage 0.3, Battle Shout 0.1.*
 
 ## Levels 35-39: Slam
 
@@ -250,7 +250,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Whirlwind** (36) needs **Berserker Stance**. This rotation never leaves **Battle Stance**.
 - **Sweeping Strikes** (39) is for a second mob: press it, then **Thunder Clap** and **Cleave**.
 
-*Fight lab, seconds per kill: 20 at level 35. Presses per kill at level 35: Melee 3.4, Rend 1.2, Slam 1.1, Charge 1.0, Overpower 1.0, Execute 0.9, Spearing Strike 0.8, Heroic Strike 0.8, Victory Rush 0.5, Bloodrage 0.3, Battle Shout 0.1.*
+*Fight lab, seconds per kill: 20 at level 35. Presses per kill at level 35: Melee 3.4, Rend 1.2, Slam 1.0, Overpower 1.0, Charge 1.0, Execute 0.9, Spearing Strike 0.9, Heroic Strike 0.8, Victory Rush 0.5, Bloodrage 0.3, Battle Shout 0.1.*
 
 ## Levels 40-60: Mortal Strike, the finished rotation
 
@@ -278,7 +278,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - The remaining points go to Fury: **Cruelty** (41-45) for critical hits, **Unbridled Wrath** (47-50) and **Enrage** (52-56) for rage and damage.
 - Two or more mobs: **Sweeping Strikes**, then **Thunder Clap** and **Cleave**.
 
-*Fight lab, seconds per kill: 23 at level 40, 24 at level 50, 25 at level 60. Presses per kill at level 40: Melee 5.0, Mortal Strike 2.1, Rend 1.1, Charge 1.0, Execute 1.0, Overpower 0.9, Victory Rush 0.6, Slam 0.5, Bloodrage 0.3, Battle Shout 0.1, Spearing Strike 0.1.*
+*Fight lab, seconds per kill: 23 at level 40, 24 at level 50, 25 at level 60. Presses per kill at level 40: Melee 5.0, Mortal Strike 2.1, Rend 1.1, Charge 1.0, Overpower 1.0, Execute 0.9, Victory Rush 0.6, Slam 0.5, Bloodrage 0.3, Spearing Strike 0.2, Battle Shout 0.1.*
 
 ## Between fights
 
@@ -292,4 +292,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - Pulling two mobs at a time works from 39 with **Sweeping Strikes**. Before that, one at a time is faster and safer.
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-01: the stages are hand-kept in `_reference/data/level-guides/warrior.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.70753) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-04: the stages are hand-kept in `_reference/data/level-guides/warrior.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71139) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

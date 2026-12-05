@@ -135,11 +135,11 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Mind Blast** goes out at any mana: until 2026-11-17 the tuned rules held it below 30% of your mana, and once you eat while you drink that hold only cost time (about 2.5% per kill for this build). **Smite** and, from 20, **Holy Fire** still do 47-54% of your damage from 10 to 30 in the fight lab; the spec's rule asks half at level 60.
 - Racial spells in the list above: Divine Grace (Human), Desperate Prayer (Dwarf), Starshards (Night Elf), Confounding Flash (Gnome), Touch of Weakness (Undead), Hex of Weakness (Troll). Only that race can learn its own.
 
-*Fight lab, seconds per kill: 26 at level 10, 36 at level 19. Presses per kill at level 10: Smite 3.4, Mind Blast 1.1, Wand 1.1, Shadow Word: Pain 1.0, Power Word: Shield 0.9.*
+*Fight lab, seconds per kill: 26 at level 10, 36 at level 19. Presses per kill at level 10: Smite 3.4, Mind Blast 1.1, Wand 1.0, Shadow Word: Pain 1.0, Power Word: Shield 0.9.*
 
 ## Levels 20-29: Holy Fire
 
-**The trainer teaches:** Chastise (20, Dwarf only), Contingency Plan (20, Gnome only), Dark Sacrifice (20, Undead only), Devouring Plague (20), Elune's Grace (20, Night Elf only), Fear Ward (20), Feedback (20, Human only), Flash Heal (20), **Holy Fire** (20), Mind Soothe (20), Shackle Undead (20), Shadowguard (20, Troll only), Mind Vision (22), Mana Burn (24), Binding Heal (25).
+**The trainer teaches:** Chastise (20, Dwarf only), Contingency Plan (20, Gnome only), Dark Sacrifice (20, Undead only), Devouring Plague (20), Elune's Grace (20, Night Elf only), Fear Ward (20), Feedback (20, Human only), Flash Heal (20), **Holy Fire** (20), Mind Soothe (20), Shackle Undead (20), Shadowguard (20, Troll only), Mind Vision (22), Mana Burn (24).
 
 **New ranks to buy:** Desperate Prayer at 26; Flash Heal at 26; Holy Fire at 24; Mind Blast at 22, 28; Power Word: Shield at 24; Psychic Scream at 28; Renew at 20, 26; Shadow Word: Pain at 26; Smite at 22.
 
@@ -166,7 +166,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Devouring Plague** (20): leave it off your bar. The tuned rotation never casts it for this build.
 - Racial spells in the list above: Feedback (Human), Chastise (Dwarf), Elune's Grace (Night Elf), Contingency Plan (Gnome), Dark Sacrifice (Undead), Shadowguard (Troll). Only that race can learn its own.
 
-*Fight lab, seconds per kill: 38 at level 20, 41 at level 29. Presses per kill at level 20: Smite 3.3, Wand 1.6, Mind Blast 1.3, Shadow Word: Pain 1.0, Power Word: Shield 1.0, Holy Fire 1.0.*
+*Fight lab, seconds per kill: 38 at level 20, 40 at level 29. Presses per kill at level 20: Smite 3.3, Wand 1.6, Mind Blast 1.3, Shadow Word: Pain 1.0, Power Word: Shield 1.0, Holy Fire 1.0.*
 
 ## Levels 30-31: Inner Focus, then the damage talents
 
@@ -194,7 +194,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - This build takes no Holy Nova: pull one mob at a time, and with two on you, **Psychic Scream** sends them running.
 - This build has no **Penance**, and the [Holy guide](holy-by-level.md)'s rotation never casts it either: Mouse 5 holds **Shadow Word: Death** from 32, as in the Shadow guide.
 
-*Fight lab, seconds per kill: 40 at level 30. Presses per kill at level 30: Smite 4.1, Mind Blast 1.8, Holy Fire 1.3, Wand 1.2, Shadow Word: Pain 1.0, Power Word: Shield 1.0.*
+*Fight lab, seconds per kill: 39 at level 30. Presses per kill at level 30: Smite 4.1, Mind Blast 1.8, Holy Fire 1.3, Wand 1.3, Shadow Word: Pain 1.0, Power Word: Shield 1.0.*
 
 ## Levels 32-49: Shadow Word: Death to finish
 
@@ -224,7 +224,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Holy Specialization** (35-39) adds crit to your Holy spells, **Divine Fury** (40-43, 49) takes half a second off the cast of **Smite** and **Holy Fire**, and **Searing Light** (56-57) adds Holy damage.
 - **Shadow Word: Death** is about one press a kill: the mob has to be below 20% of its health and the spell ready.
 
-*Fight lab, seconds per kill: 38 at level 32, 44 at level 40, 44 at level 49. Presses per kill at level 32: Smite 3.6, Mind Blast 1.9, Holy Fire 1.4, Shadow Word: Pain 1.0, Power Word: Shield 1.0, Wand 0.9, Shadow Word: Death 0.8.*
+*Fight lab, seconds per kill: 38 at level 32, 44 at level 40, 44 at level 49. Presses per kill at level 32: Smite 3.6, Mind Blast 1.9, Holy Fire 1.4, Shadow Word: Pain 1.0, Power Word: Shield 1.0, Wand 0.8, Shadow Word: Death 0.8.*
 
 ## Levels 50-60: Shadow Word: Death off again
 
@@ -249,7 +249,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 - **Improved Shadow Word: Pain** (59-60) makes it last 3 seconds longer, and **Spiritual Guidance** (58) adds 3% of your Spirit to your spell damage.
 
-*Fight lab, seconds per kill: 44 at level 50, 42 at level 60. Presses per kill at level 50: Smite 5.6, Mind Blast 1.9, Wand 1.6, Holy Fire 1.4, Shadow Word: Pain 1.0, Power Word: Shield 1.0.*
+*Fight lab, seconds per kill: 44 at level 50, 42 at level 60. Presses per kill at level 50: Smite 5.6, Mind Blast 2.0, Wand 1.5, Holy Fire 1.4, Shadow Word: Pain 1.0, Power Word: Shield 1.0.*
 
 ## Between fights
 
@@ -265,4 +265,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - The [Holy guide](holy-by-level.md) plays this same list on the Holy raid healer's talents. The [Discipline guide](discipline-by-level.md) plays the Discipline list, with **Penance**, **Devouring Plague** and no **Holy Fire**.
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-01: the stages are hand-kept in `_reference/data/level-guides/priest.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.70753) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-04: the stages are hand-kept in `_reference/data/level-guides/priest.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71139) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

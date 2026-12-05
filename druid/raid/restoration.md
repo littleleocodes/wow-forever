@@ -18,7 +18,7 @@ Keep **Rejuvenation** on the tank and heal it with **Healing Touch** at the rank
 - **Bloom** (the build's newest point, in the healer lab since 2026-11-08): when a **Rejuvenation** or **Regrowth** of yours runs out by its duration, the target is healed for 100% of your Spirit (50% if it was dispelled). So let them run out where you can, and **Living Spirit** (+15% Spirit) feeds it.
 - **Swiftmend** consumes the **Rejuvenation** or **Regrowth** on the target and heals at once for that spell's whole periodic amount, every 15 seconds (Forever's tooltip says "the consumed spell"). The lab presses it when anyone falls under 35% health. It only works on a target with your heal over time, one more reason to keep **Rejuvenation** on the tank.
 - This build has **Wild Growth** and no Nature's Swiftness. When two or more raid members are under 60% of their health, the lab channels **Tranquility** if it is ready (**Improved Tranquility** cuts its cooldown by 60%) and casts **Wild Growth** (a heal over time on the target's party, 6-second cooldown) otherwise.
-- Mana shapes this build: **Reflection** (up to half your mana regeneration keeps going while you cast), **Living Spirit** and **Tranquil Spirit**, **Nature's Focus** (56% at 4 points) keeps your heals from being pushed back, and **Subtlety** (3 points) cuts the threat your heals make by 30%. **Improved Wrath** (2 points) and **Nature's Reach** heal nothing: with **Genesis** 5 and **Nature's Majesty** 2 they are the 10 Balance points **Nature's Splendor** needs.
+- Mana shapes this build: **Reflection** (up to half your mana regeneration keeps going while you cast), **Living Spirit** and **Tranquil Spirit**, **Nature's Focus** (56% at 4 points) keeps your heals from being pushed back, and **Subtlety** (3 points) cuts the threat your heals make by 30%. **Starlight Wrath** (2 points) and **Nature's Reach** heal nothing: with **Genesis** 5 and **Nature's Majesty** 2 they are the 10 Balance points **Nature's Splendor** needs.
 
 **Caveats**
 
@@ -32,14 +32,14 @@ Keep **Rejuvenation** on the tank and heal it with **Healing Touch** at the rank
 - A whole party hurt at once and standing together: **Tranquility** (a 10-second channel on your party within 20 yards).
 - A tank or healer dies: **Rebirth** (30-minute cooldown) brings them back during the fight.
 - Curses and poisons: **Remove Curse** and **Abolish Poison** are yours to cast. The lab does not model them, so dispel when the debuff would cost more health than your next heal restores.
-- This build takes no **Nature's Swiftness**, **Naturalist** or **Moonglow**: the hand-made build under Other builds takes them, and a fifth point each in **Heart of the Wild** and **Nature's Focus**, in place of **Subtlety**, **Improved Tranquility**, **Bloom**, two of the five **Improved Regrowth** points and the Balance tier points (**Improved Wrath**, **Nature's Reach**). In the lab's damage this build heals about 2.5% more.
+- This build takes no **Nature's Swiftness**, **Naturalist** or **Moonglow**: the hand-made build under Other builds takes them, and a fifth point each in **Heart of the Wild** and **Nature's Focus**, in place of **Subtlety**, **Improved Tranquility**, **Bloom**, two of the five **Improved Regrowth** points and the Balance tier points (**Starlight Wrath**, **Nature's Reach**). In the lab's damage this build heals about 2.5% more.
 
 ## Talents
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
-| Balance | 11 | Improved Wrath 2, Genesis 5, Nature's Majesty 2, Nature's Reach 1, Nature's Splendor 1 |
-| Restoration | 40 | Nature's Focus 4, Heart of the Wild 4, Reflection 3, Subtlety 3, Gift of Nature 5, Bloom 1, Tranquil Spirit 5, Improved Rejuvenation 3, Swiftmend 1, Living Spirit 3, Improved Tranquility 2, Improved Regrowth 5, Wild Growth 1 |
+| Balance | 11 | Genesis 5, Starlight Wrath 2, Nature's Majesty 2, Nature's Reach 1, Nature's Splendor 1 |
+| Restoration | 40 | Heart of the Wild 4, Nature's Focus 4, Reflection 3, Bloom 1, Gift of Nature 5, Subtlety 3, Improved Rejuvenation 3, Swiftmend 1, Tranquil Spirit 5, Improved Tranquility 2, Living Spirit 3, Improved Regrowth 5, Wild Growth 1 |
 
 ## The numbers
 
@@ -53,7 +53,7 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 
 | Slot | Item | From | Enchant |
 |---|---|---|---|
-| Head | [Bad Hat](https://www.wowhead.com/forever/item=260212) | quest: Deadliest Catch, Azshara | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Head | [Bad Hat](https://www.wowhead.com/forever/item=260212) | quest: Deadliest Catch (Alliance) or quest: Deadliest Catch (Horde) | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
 | Neck | [Dragon's Eye](https://www.wowhead.com/forever/item=10829) | Shade of Eranikus, The Temple of Atal'Hakkar, about 26% a run | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) (needs Pyrite x4, Rosecap x4) |
 | Shoulders | [Wildheart Spaulders](https://www.wowhead.com/forever/item=16718) | Gizrul the Slavener, Blackrock Spire, about 19% a run | - |
 | Back | [Amplifying Cloak](https://www.wowhead.com/forever/item=18350) | Magister Kalendris, Dire Maul, about 15% a run | - |
@@ -64,7 +64,7 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 | Legs | [Devout Skirt](https://www.wowhead.com/forever/item=16694) | Baron Rivendare, Stratholme, about 9.0% a run | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
 | Feet | [Faith Healer's Boots](https://www.wowhead.com/forever/item=22247) | Warchief Rend Blackhand, Blackrock Spire, about 16% a run | - |
 | Finger | [Emerald Flame Ring](https://www.wowhead.com/forever/item=18395) | Prince Tortheldrin, Dire Maul, about 17% a run | - |
-| Finger | [Ring of Nature's Cycles](https://www.wowhead.com/forever/item=275740) | quest: Work Well Done, Mount Hyjal | - |
+| Finger | [Ring of Nature's Cycles](https://www.wowhead.com/forever/item=275740) | quest: Work Well Done | - |
 | Trinket | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) | Ambassador Flamelash, Blackrock Depths, about 23% a run | - |
 | Trinket | [Lucky Shovelnose Tuft](https://www.wowhead.com/forever/item=280060) | Bonesnout the Unbroken, Blackmaw Hold, about 33% a run | - |
 | Main hand | [Gift of the Elven Magi](https://www.wowhead.com/forever/item=13360) | Grand Crusader Dathrohan, Stratholme, about 17% a run | [Enchant Weapon - Mighty Spirit](https://www.wowhead.com/forever/spell=23797) (Thorium Brotherhood, Honored) |
@@ -127,7 +127,5 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 - [Restoration — Regrowth / Nature's Grace, with a Balance dip](../research/raid/builds/resto-regrowth-natures-grace.md) (21/0/30) — [open the talent tree](https://talentsforever.com/druid/60/1532223110001--505300500311205-12)
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-01 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.70753; spell numbers: client 1.60.1.70938). Simulations, not in-game measurements. Do not hand-edit.*
-
-*The live client is 1.60.1.71139 (2026-11-25); the spell and talent text these pages quote is on 1.60.1.70938; an update follows.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-04 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71139). Simulations, not in-game measurements. Do not hand-edit.*
 

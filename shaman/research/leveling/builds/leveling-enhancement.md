@@ -102,11 +102,11 @@ What this build casts per kill ([report](../fightlab/enhancement-dps.md), all le
 
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
-| Melee | 3.2 | 3.3 | 3.5 | 3.8 | 4.1 | 30% |
+| Melee | 3.2 | 3.3 | 3.5 | 3.8 | 4.0 | 30% |
 | Stormstrike | 0.0 | 1.6 | 1.8 | 1.9 | 2.1 | 15% |
 | Earth Shock | 2.0 | 0.9 | 0.9 | 1.8 | 2.0 | 35% |
+| Searing Totem | 1.0 | 0.8 | 0.7 | 0.8 | 0.7 | 4% |
 | Lightning Shield | 0.6 | 0.6 | 0.6 | 0.7 | 0.7 | 10% |
-| Searing Totem | 0.9 | 0.8 | 0.7 | 0.8 | 0.7 | 4% |
 | Lightning Bolt | 0.0 | 0.0 | 0.2 | 0.4 | 0.4 | 5% |
 | Flame Shock | 0.0 | 1.2 | 1.2 | 0.0 | 0.0 | 0% |
 | Windfury | 0.0 | 1.6 | 0.0 | 0.0 | 0.0 | 0% |

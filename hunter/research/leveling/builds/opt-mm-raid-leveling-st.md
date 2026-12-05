@@ -106,7 +106,7 @@ What this build casts per kill ([report](../fightlab/mm-raid.md), all leveling b
 | Serpent Sting | 1.0 | 1.1 | 1.1 | 1.0 | 1.0 | 19% |
 | Hunter's Mark | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 0% |
 | Arcane Shot | 0.8 | 1.0 | 1.0 | 0.9 | 0.8 | 10% |
-| Melee | 0.0 | 0.1 | 0.2 | 0.3 | 0.6 | 3% |
+| Melee | 0.0 | 0.1 | 0.2 | 0.4 | 0.6 | 3% |
 | Feign Death | 0.0 | 0.0 | 0.2 | 0.3 | 0.4 | 0% |
 | Raptor Strike | 0.0 | 0.0 | 0.0 | 0.1 | 0.3 | 1% |
 | Wing Clip | 0.0 | 0.0 | 0.0 | 0.1 | 0.2 | 0% |

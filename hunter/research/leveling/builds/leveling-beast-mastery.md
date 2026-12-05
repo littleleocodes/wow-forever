@@ -115,7 +115,7 @@ What this build casts per kill ([report](../fightlab/bm-leveling.md), all leveli
 | Auto Shot | 3.0 | 4.7 | 5.8 | 6.3 | 6.6 | 34% |
 | Claw | 3.8 | 4.7 | 5.3 | 5.5 | 6.0 | 7% |
 | Growl | 1.3 | 1.8 | 2.3 | 2.5 | 2.7 | 0% |
-| Bite | 1.0 | 1.1 | 1.6 | 1.6 | 1.8 | 4% |
+| Bite | 1.0 | 1.1 | 1.6 | 1.7 | 1.8 | 4% |
 | Aimed Shot | 1.0 | 1.0 | 1.0 | 1.0 | 1.1 | 13% |
 | Serpent Sting | 1.0 | 1.0 | 1.0 | 1.1 | 1.1 | 21% |
 | Hunter's Mark | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 0% |

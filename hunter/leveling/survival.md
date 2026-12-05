@@ -10,7 +10,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 
-**Signature spells:** 58% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Raptor Strike, Mongoose Bite, Lacerate, your pet, Strider Kick, Lacerating Strikes; this build never casts Wing Clip) (the spec's rule: at least 50%).
+**Signature spells:** 58% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Raptor Strike, Mongoose Bite, your pet, Strider Kick, Lacerating Strikes; this build never casts Wing Clip) (the spec's rule: at least 50%).
 
 ## How to play
 
@@ -20,24 +20,22 @@
 
 1. **Raptor Strike** once the mob is below 20% of its health: it replaces your next swing. The tuned rules keep it for the finish; its mana buys more in the sting and the trap.
 2. **Strider Kick** (a talent; Survival takes it at 54) once the mob is below 20% of its health, on its 8-second cooldown, next to **Raptor Strike**.
-3. **Lacerate** (from level 30) while the mob has more than half its health and you have 80% of your mana or more.
-4. **Immolation Trap** at your feet while the mob has more than 40% of its health.
-5. **Mend Pet** when the pet drops below a third of its health.
+3. **Immolation Trap** at your feet while the mob has more than 40% of its health.
+4. **Mend Pet** when the pet drops below a third of its health.
 
 **Between fights:** Mend the pet below half its health, drink below 35% of your mana, eat below 65% of your health. Whenever you sit down to drink, also eat if your health is not full, and whenever you sit down to eat, also drink if your mana is not full: no extra time (the tuned rules do it). Stand up once the bar you sat down for is full.
 
 ## Why this rotation
 
-Melee Survival levels with the pet as the tank: you walk in behind it and fight beside it with two one-handers. **Raptor Strike** finishes the mob (with **Strider Kick** from level 54), **Mongoose Bite** comes when it lights up, **Immolation Trap** burns the longer fights, **Lacerate** adds a bleed from level 30, and white swings do the rest. The build puts 32 points into Survival and 19 into Marksmanship (**Lethal Attacks**, **Careful Aim**, **Improved Stings**, **Efficiency**, **Trueshot Aura**).
+Melee Survival levels with the pet as the tank: you walk in behind it and fight beside it with two one-handers. **Raptor Strike** finishes the mob (with **Strider Kick** from level 54), **Mongoose Bite** comes when it lights up, **Immolation Trap** burns the longer fights, and white swings do the rest. The build puts 32 points into Survival and 19 into Marksmanship (**Lethal Attacks**, **Careful Aim**, **Improved Stings**, **Efficiency**, **Trueshot Aura**).
 
 **Why it works**
 
 - **Serpent Sting** as the mob comes in: the lab casts it from range, while the mob is still 8 yards or more away and has more than 40% of its health, then you walk in behind the pet. The tuned rules (2026-11-03) never cast **Hunter's Mark** for a melee hunter: it measured slower even with **Expose Prey**, the mark's only use for one, and this build does not take **Expose Prey**.
-- **Raptor Strike** is kept for the finish: the tuned rules cast it only once the mob is below 20% of its health. It replaces your next main-hand swing and costs no global cooldown, so queue it first when it is up. Held back, its mana buys more in the sting, the trap and **Lacerate**.
+- **Raptor Strike** is kept for the finish: the tuned rules cast it only once the mob is below 20% of its health. It replaces your next main-hand swing and costs no global cooldown, so queue it first when it is up. Held back, its mana buys more in the sting and the trap.
 - **Immolation Trap** goes at your feet beside the mob (traps work in combat in Forever but land where you stand), while the mob has more than 40% of its health (the burn lasts 15 seconds). **Resourcefulness** (levels 30 and 32) cuts the cost of traps and melee abilities by 60%.
-- **Lacerate** (trained at 30) only while the mob has more than half its health and you have 80% of your mana or more: cast freely, its mana cost more time than its bleed saved.
 - **Mongoose Bite** lights up after you dodge, so **Aspect of the Monkey** (its dodges) until level 30; then **Aspect of the Beast**: melee attack power. **Deflection** raises your parry.
-- In the fight lab's removal runs at 60 (seconds a kill costs without the talent), **Resourcefulness** is worth about 2.5 seconds, **Survivalist's Discipline** (33-34, the trap every 18 seconds) 0.6, **Lethal Attacks** and **Surefooted** 0.5 each, **Efficiency** and **Clever Traps** 0.3 each: the build's most valuable talents. Melee, Strider Kick, Raptor Strike, Mongoose Bite, Lacerate and the pet are 58% of the damage at 60.
+- In the fight lab's removal runs at 60 (seconds a kill costs without the talent), **Resourcefulness** is worth about 2.5 seconds, **Survivalist's Discipline** (33-34, the trap every 18 seconds) 0.6, **Lethal Attacks** and **Surefooted** 0.5 each, **Efficiency** and **Clever Traps** 0.3 each: the build's most valuable talents. Melee, Strider Kick, Raptor Strike, Mongoose Bite and the pet are 57% of the damage at 60 (client 1.60.1.71139: Lacerate is no longer learnable).
 - Between fights the lab drinks below 35% of your mana and eats below 65% of your health: the tuned rules change neither. Whenever you sit down to drink or eat, do both while the other bar is not full: it costs no extra time (the tuned rules of 2026-11-17).
 
 **Caveats**
@@ -96,10 +94,8 @@ One point per level from 10, in this order:
 
 ## Other builds of this spec
 
-- [Survival (optimized, AoE pulls)](../research/leveling/builds/opt-bm-leveling-leveling-aoe.md) (8/12/31, 25 s per kill, level-weighted) — [open the talent tree](https://talentsforever.com/hunter/60/512-3150102-504103031201022151-12)
+- [Survival (optimized, AoE pulls)](../research/leveling/builds/opt-bm-leveling-leveling-aoe.md) (8/12/31, 24 s per kill, level-weighted) — [open the talent tree](https://talentsforever.com/hunter/60/512-3150102-504103031201022151-12)
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-01 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.70753; spell numbers: client 1.60.1.70938). Simulations, not in-game measurements. Between fights, your own health and mana regeneration keeps running while you eat and drink, as on Classic's servers; not yet checked against a Forever combat log. Do not hand-edit.*
-
-*The live client is 1.60.1.71139 (2026-11-25); the spell and talent text these pages quote is on 1.60.1.70938; an update follows.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-04 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71139). Simulations, not in-game measurements. Between fights, your own health and mana regeneration keeps running while you eat and drink, as on Classic's servers; not yet checked against a Forever combat log. Do not hand-edit.*
 

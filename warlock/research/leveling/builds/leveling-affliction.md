@@ -110,18 +110,18 @@ Allocation and order adopted on 2026-09-28 from `cand-affliction-r4`, the fastes
 
 Single-target leveling fights against normal mobs of your level with a Voidwalker: the pet runs in and meets the mob halfway, Torments it every 5 s, and holds it until your threat passes 130% of its own (it takes the mob back once its threat passes yours by 10%). You cast Corruption, Bane of Agony, Siphon Life and Immolate, channel Wrack once the DoTs are up, fill with Shadow Bolt while mana is plentiful and the wand otherwise, Drain Life when hurt, Life Tap when low on mana, Fear or Death Coil a mob that reaches you. Between fights: 2 s loot, 6 s travel, Life Tap back to 70% mana, Consume Shadows or Health Funnel for the pet, food only below 55% health, a 10-12 s re-summon after a pet death; a death costs 90 s.
 
-**Tuned rules** (`fightlab/rotation_opt.py`, 2026-11-16, on top of the priority below): never cast Shadow Bolt; Wrack only above 30% mana; never cast Fear. Together +10.2% time per kill saved for `affliction-open-leveling` (level-weighted, a third seed of 3000 fights per level).
+**Tuned rules** (`fightlab/rotation_opt.py`, 2026-12-04, on top of the priority below): drop the rules on Wrack. Together +2.8% time per kill saved for `affliction-open-leveling` (level-weighted, a third seed of 3000 fights per level).
 
 What this build casts per kill ([report](../fightlab/affliction-leveling.md), all leveling builds: [leveling rotations](../rotation.md)):
 
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
-| Wand | 7.7 | 11.3 | 14.1 | 15.0 | 13.3 | 28% |
-| Torment | 3.6 | 4.7 | 5.5 | 5.7 | 5.5 | 0% |
-| Corruption | 1.0 | 1.0 | 1.4 | 1.3 | 1.3 | 20% |
-| Bane of Agony | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 26% |
-| Siphon Life | 0.0 | 0.0 | 0.0 | 0.0 | 1.0 | 11% |
-| Immolate | 1.0 | 1.0 | 0.9 | 0.8 | 0.7 | 9% |
+| Wand | 7.7 | 11.3 | 14.1 | 14.9 | 13.1 | 27% |
+| Torment | 3.6 | 4.7 | 5.5 | 5.7 | 5.4 | 0% |
+| Corruption | 1.0 | 1.0 | 1.3 | 1.3 | 1.3 | 20% |
+| Bane of Agony | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 25% |
+| Siphon Life | 0.0 | 0.0 | 0.0 | 0.0 | 1.0 | 10% |
+| Immolate | 1.0 | 1.0 | 0.9 | 0.8 | 0.7 | 10% |
 
 ## Notes
 

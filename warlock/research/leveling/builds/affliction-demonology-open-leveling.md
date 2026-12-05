@@ -34,13 +34,12 @@ The Affliction-Demonology (an Affliction/Demonology hybrid) leveling build the o
 
 | Talent | Pts | vs Classic | Effect at this rank |
 |---|---|---|---|
-| **Demonic Embrace** | 2/5 | changed | Increases your total Stamina by 6%. |
+| **Demonic Embrace** | 3/5 | changed | Increases your total Stamina by 9%. |
 | **Unholy Power** | 5/5 | changed | Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by 10%. |
 | **Improved Voidwalker** | 3/3 | unchanged | Increases the effectiveness of your Voidwalker's Torment, Consume Shadows, Sacrifice, and Suffering spells by 30%. |
 | **Fel Vitality** | 3/3 | **NEW** | Increases the maximum health and Mana of your Imp, Voidwalker, Succubus, Incubus, and Felhunter by 15%, and increases your maximum Mana by 15%. |
 | **Demonic Energies** | 2/2 | **NEW** | You heal your pet for 15% of all spell damage you deal. When you gain Mana from Life Tap, your summoned demon gains 100% of the Mana you gain. |
 | **Demonic Sacrifice** | 1/1 | changed | When activated, sacrifices your summoned Demon to enhance the opposing aspect of your power, granting you an effect that lasts 2 hrs. The effect is canceled if any Demon is summoned.  Imp: Increases your Shadow damage by 15%.  Voidwalker: Restores 2% of your total Mana every 4 sec.  Succubus/Incubus: Increases your Fire damage by 15%.  Felhunter: Restores 3% of your total Health every 4 sec. |
-| **Master Summoner** | 1/2 | moved | Reduces the casting time of your Imp, Voidwalker, Succubus, Incubus, and Felhunter Summoning spells by 2 sec and the Mana cost by 20%. |
 | **Demonic Brand** | 3/3 | **NEW** | Your Searing Pain generates 50% less threat and brands the target for 10 sec. Your pet's next 6 attacks against the target deal 65 to 68 Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat. |
 | **Soul Link** | 1/1 | changed | When active, 30% of all damage taken by the caster is taken by your Imp, Voidwalker, Succubus, Incubus, or Felhunter Demon instead. In addition, both the Demon and the master will inflict 3% more damage. Lasts as long as the Demon is active. |
 | **Demonic Knowledge** | 3/3 | **NEW** | Increases your spell damage and your Demon pet's spell damage by up to 100% of your level while you have a summoned Demon pet active. |
@@ -61,7 +60,7 @@ The Affliction-Demonology (an Affliction/Demonology hybrid) leveling build the o
 | 21-22 | Demonology | Demonic Embrace | 2 | 0/13/0 |
 | 23-24 | Demonology | Fel Vitality | 2 | 0/15/0 |
 | 25 | Demonology | Demonic Sacrifice | 1 | 0/16/0 |
-| 26 | Demonology | Master Summoner | 1 | 0/17/0 |
+| 26 | Demonology | Demonic Embrace | 1 | 0/17/0 |
 | 27-29 | Demonology | Demonic Brand | 3 | 0/20/0 |
 | 30 | Demonology | Soul Link | 1 | 0/21/0 |
 | 31-33 | Demonology | Demonic Knowledge | 3 | 0/24/0 |
@@ -100,6 +99,7 @@ Not simulated in the fight lab; the class's leveling priority is on the [levelin
 
 ## Notes
 
+- 2026-12-04: leveling filler pass (fightlab/fl_filler_pass.py, 1500 fights a level): points that measured nothing, or held a tier open, moved: Master Summoner to Demonic Embrace at 26 (gate that did nothing, no loss: -0.0% seed 3, -0.0% seed 4, level-weighted time per kill).
 - +3.0% faster than the hand draft leveling-affliction, over the replacement bar: this build is the spec's leveling pick, the hand draft stays as the alternative.
 - Race at levels 20-60 (seed 3, 3,000 fights per level; level-weighted seconds per kill, lower is faster): this build 33.86; opt-affliction-leveling-leveling-st 34.52, opt-affliction-leveling-solo-60 34.68, demonology-leveling 34.70, leveling-affliction 34.88, opt-affliction-leveling-leveling-aoe 35.41. The search simulated 36,200 builds.
 - Fight-lab numbers are a model of the beta (the assumptions in fightlab/tables.py), not in-game measurements.

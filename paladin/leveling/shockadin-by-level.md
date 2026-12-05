@@ -169,11 +169,11 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Blessing of Protection** (10) and **Blessing of Freedom** (18) are tools for a bad pull, not rotation.
 - Buy the next rank of the defensive spells on your bars too: **Divine Protection** at 18 (8 seconds instead of 6), **Blessing of Protection** at 24 and 38 (8, then 10 seconds), **Lay on Hands** at 30 and 50 and **Divine Shield** at 50.
 
-*Fight lab, seconds per kill: 18 at level 10, 23 at level 19. Presses per kill at level 10: Melee 3.5, Judgement 1.5, Holy Strike 1.3, Seal of Righteousness 1.0, Hammer of Justice 0.1.*
+*Fight lab, seconds per kill: 18 at level 10, 22 at level 19. Presses per kill at level 10: Melee 3.5, Judgement 1.4, Holy Strike 1.3, Seal of Righteousness 1.0, Hammer of Justice 0.1.*
 
 ## Levels 20-26: Flash of Light, the same fight
 
-**The trainer teaches:** Blessing of Kings (20), Consecration (20), Exorcism (20), Flash of Light (20), Voice of Truth (20), Concentration Aura (22), Seal of Justice (22), Turn Undead (24).
+**The trainer teaches:** Blessing of Kings (20), Consecration (20), Exorcism (20), Flash of Light (20), Concentration Aura (22), Seal of Justice (22), Turn Undead (24).
 
 **New ranks to buy:** Blessing of Protection at 24; Flash of Light at 26; Hammer of Justice at 24; Holy Light at 22; Holy Strike at 20; Seal of Righteousness at 26.
 
@@ -196,7 +196,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Exorcism** (20) only works on Undead and Demons. Use it on cooldown against those; the fight lab does not model it.
 - The Holy talents go on: **Holy Conduit** (20-21) makes **Exorcism**, **Consecration** and **Hammer of Wrath** 40% cheaper, **Illumination** (22) can give back half a heal's base mana cost when it crits, **Divine Precision** (25-26) adds 8% hit to Holy spells such as **Holy Shock**.
 
-*Fight lab, seconds per kill: 23 at level 20, 25 at level 26. Presses per kill at level 20: Melee 4.4, Judgement 1.9, Holy Strike 1.8, Seal of Righteousness 1.0, Hammer of Justice 0.1.*
+*Fight lab, seconds per kill: 22 at level 20, 25 at level 26. Presses per kill at level 20: Melee 4.4, Judgement 1.9, Holy Strike 1.8, Seal of Righteousness 1.0, Hammer of Justice 0.1.*
 
 ## Levels 27-29: Divine Favor
 
@@ -252,7 +252,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - From 31 the points go into Retribution: **Benediction** (31-35) makes instant spells such as **Holy Shock**, your seal and **Judgement** 10% cheaper, **Sanctified Judgement** (36-38) returns 60% of the judged seal's mana cost, **Conviction** (39-40) adds critical chance to spells and attacks. Nothing new to press until 41.
 - From 34, **Divine Shield** replaces **Divine Protection** as your bubble: longer, and it takes the same key.
 
-*Fight lab, seconds per kill: 28 at level 30, 32 at level 40. Presses per kill at level 30: Melee 4.4, Judgement 1.9, Holy Strike 1.9, Holy Shock 1.4, Seal of Righteousness 1.0, Divine Favor 0.2, Hammer of Justice 0.1.*
+*Fight lab, seconds per kill: 28 at level 30, 31 at level 40. Presses per kill at level 30: Melee 4.4, Judgement 1.9, Holy Strike 1.8, Holy Shock 1.4, Seal of Righteousness 1.0, Divine Favor 0.2, Hammer of Justice 0.1.*
 
 ## Levels 41-43: Seal of Command
 
@@ -281,7 +281,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - In melee gear **Seal of Command** is the faster seal at 41-55 and ties at 60, and the tuned rules of 2026-11-16 keep it. In spell-power gear **Seal of Righteousness** catches up by 55 and is about 3% faster at 60, because its damage grows with spell power.
 - **Conviction** takes its third point at 42 (6% critical chance), and **Improved Judgement** (43-44) takes 2 seconds off **Judgement**'s cooldown.
 
-*Fight lab, seconds per kill: 31 at level 41. Presses per kill at level 41: Melee 5.6, Judgement 2.2, Holy Strike 2.1, Holy Shock 1.7, Seal of Command 1.0, Hammer of Justice 0.4, Divine Favor 0.2.*
+*Fight lab, seconds per kill: 31 at level 41. Presses per kill at level 41: Melee 5.5, Judgement 2.2, Holy Strike 2.1, Holy Shock 1.7, Seal of Command 1.0, Hammer of Justice 0.4, Divine Favor 0.2.*
 
 ## Levels 44-60: Hammer of Wrath
 
@@ -312,7 +312,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Champion of the Light** (56-60) adds spell damage equal to 12% of your Intellect a point.
 - **Holy Wrath** (50) only works on Undead and Demons, like **Exorcism**.
 
-*Fight lab, seconds per kill: 30 at level 44, 29 at level 50, 28 at level 60. Presses per kill at level 44: Melee 4.5, Judgement 2.1, Holy Strike 1.8, Holy Shock 1.6, Seal of Command 1.0, Hammer of Wrath 0.9, Hammer of Justice 0.4, Divine Favor 0.2.*
+*Fight lab, seconds per kill: 29 at level 44, 29 at level 50, 28 at level 60. Presses per kill at level 44: Melee 4.4, Judgement 2.1, Holy Strike 1.8, Holy Shock 1.7, Seal of Command 1.0, Hammer of Wrath 0.9, Hammer of Justice 0.4, Divine Favor 0.2.*
 
 ## Between fights
 
@@ -329,4 +329,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - Packs of mobs: **Consecration** on Shift+Q hits them all. The single-target list never casts it.
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-01: the stages are hand-kept in `_reference/data/level-guides/paladin.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.70753) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-04: the stages are hand-kept in `_reference/data/level-guides/paladin.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71139) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

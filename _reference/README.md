@@ -75,7 +75,7 @@ Planned per-class addition: `professions/`.
 
 | Class | Classic baseline builds | Forever tree (beta client 1.60.1.71139) | Forever builds | Scenario folders |
 |---|---|---|---|---|
-| [Druid](../druid/README.md) | 7 | 52 talents | 7 hand drafts + 12 derived + 9 optimizer builds | [leveling](../druid/research/leveling/README.md) · [raid](../druid/research/raid/README.md) · [pvp](../druid/research/pvp/README.md) |
+| [Druid](../druid/README.md) | 7 | 52 talents | 7 hand drafts + 13 derived + 9 optimizer builds | [leveling](../druid/research/leveling/README.md) · [raid](../druid/research/raid/README.md) · [pvp](../druid/research/pvp/README.md) |
 | [Hunter](../hunter/README.md) | 5 | 50 talents | 12 hand drafts + 16 derived + 11 optimizer builds | [leveling](../hunter/research/leveling/README.md) · [raid](../hunter/research/raid/README.md) · [pvp](../hunter/research/pvp/README.md) |
 | [Mage](../mage/README.md) | 7 | 53 talents | 12 hand drafts + 15 derived + 8 optimizer builds | [leveling](../mage/research/leveling/README.md) · [raid](../mage/research/raid/README.md) · [pvp](../mage/research/pvp/README.md) |
 | [Paladin](../paladin/README.md) | 5 | 51 talents | 8 hand drafts + 14 derived + 7 optimizer builds | [leveling](../paladin/research/leveling/README.md) · [raid](../paladin/research/raid/README.md) · [pvp](../paladin/research/pvp/README.md) |

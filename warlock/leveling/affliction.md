@@ -12,7 +12,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 
-**Signature spells:** 86% of the damage at level 60 in the fight lab comes from the spec's core spells (Corruption, Bane of Agony, Siphon Life, Wrack; this build never casts Drain Life, Drain Soul) (the spec's rule: at least 50%; **Corruption**, **Bane of Agony** cast at level 60).
+*Signature spells (**Corruption**, **Bane of Agony**): not checked for this build in its rotation yet (fightlab/signature_audit.py).*
 
 ## How to play
 
@@ -22,7 +22,7 @@
 
 1. **Corruption**, **Bane of Agony** and **Siphon Life** once each, none of them on a mob below about a third of its health; **Corruption** only while you have more than 15% mana.
 2. **Immolate** only on a mob above about half its health and while you have more than half your mana (from **Wrack** on, that mana goes to **Wrack**).
-3. With **Wrack**: channel it once **Corruption** is up, on a mob above a quarter of its health, while you have more than 30% mana.
+3. With **Wrack**: channel it once **Corruption** is up, on a mob above a quarter of its health.
 4. Your wand while the dots finish the mob, never **Shadow Bolt**: the fight lab levels faster without it, since its mana costs more time than it saves.
 5. **Drain Life** whenever you drop below 60% health, and in place of the wand while you are below 85%.
 6. **Life Tap** in a fight only when your mana is down to about 15%, you stay above 60% health after it and the mob is not nearly dead.
@@ -32,14 +32,14 @@
 
 ## Why this rotation
 
-Affliction levels on its damage-over-time spells and the wand while the Voidwalker holds the mob: **Corruption**, **Bane of Agony** and **Immolate** on a healthy mob (**Siphon Life** from level 34), the wand while they finish it, **Drain Life** when you are hurt, and from level 40 **Wrack**, channelled while you have the mana. No **Shadow Bolt** and no **Fear**.
+Affliction levels on its damage-over-time spells and the wand while the Voidwalker holds the mob: **Corruption**, **Bane of Agony** and **Immolate** on a healthy mob (**Siphon Life** from level 34), the wand while they finish it, **Drain Life** when you are hurt, and from level 40 **Wrack**, channelled once **Corruption** is up. No **Shadow Bolt** and no **Fear**.
 
 **Why it works**
 
 - Send the Voidwalker in first: its **Torment** holds the mob while you stand at range. **Suppression** (levels 12-15 and 31) gives 5% hit and cuts your threat by 20%, so the Voidwalker keeps the mob. **Amplify Curse** (level 20) goes on whenever it is ready (3-minute cooldown): it makes that fight's **Bane of Agony** 50% stronger.
 - No **Shadow Bolt** once you own a wand. The re-tune of 2026-11-16 measured kills about a quarter faster without it at levels 20 and 30 (23.5 against 30.6 seconds at 20), and a check at level 10 found 15%. While the Voidwalker holds the mob, a bolt hardly shortens the fight: the dots and the wand kill it in about the same time. But it triples the mana a kill costs, and drinking that back took 3 seconds a kill at level 10 and 7 to 10 seconds at 20 and 30 in the fight lab.
 - **Corruption**, **Bane of Agony** and **Siphon Life** (level 34) go on once each, none of them on a mob below about a third of its health: it dies before the spell pays for its mana. **Corruption** goes on only while you have more than 15% mana. **Immolate** only on a mob above about half its health, while you have more than half your mana: without bolts that is nearly every mob until 40, and from 40 **Wrack** spends that mana and the fight lab no longer casts it.
-- **Wrack** (level 40, changed by the hotfix of 2026-11-10) is a 6-second channel of Shadow damage, 60 a second at level 60, that makes your **Corruption**, **Bane of Agony** and **Siphon Life** tick twice as fast while you channel it. Channel it once **Corruption** is on a mob with more than a quarter of its health, and only while you have more than 30% of your mana: the re-tune measured that mana rule about 3% faster per kill. **Soul Siphon** (levels 32-33 and 41) adds 12% to it for each of your other Affliction effects on the mob, up to 36%. **Wrack** and **Siphon Life** are the build's two most valuable talents at 60: about 6.5 and 4.8 seconds a kill in the open search, three to four times **Suppression**'s five points.
+- **Wrack** (level 40, changed by the hotfix of 2026-11-10) is a 6-second channel of Shadow damage, 60 a second at level 60, that makes your **Corruption**, **Bane of Agony** and **Siphon Life** tick twice as fast while you channel it. Channel it once **Corruption** is on a mob with more than a quarter of its health, at any mana: the re-tune of 2026-12-04 dropped the old rule (only above 30% of your mana), about 2.8% faster per kill on two seeds. **Soul Siphon** (levels 32-33 and 41) adds 12% to it for each of your other Affliction effects on the mob, up to 36%. **Wrack** is the build's most valuable talent at 60: about 8.2 seconds a kill in the open search of 2026-12-04 (client 1.60.1.71139), then **Siphon Life** (1.5) and **Suppression**'s five points (1.4).
 - **Drain Life** below 60% health, and in place of the wand below 85%. **Life Tap** in a fight only when your mana is down to about 15% and you stay above 60% health; between fights tap back to about 70% mana, and eat only below 55% health. Whenever you sit down to drink or eat, do both while the other bar is not full: it costs no extra time (the tuned rules of 2026-11-17).
 
 **Caveats**
@@ -101,8 +101,8 @@ One point per level from 10, in this order:
 | 20 | 26 | 18 |
 | 30 | 31 | 19 |
 | 40 | 34 | 24 |
-| 50 | 32 | 25 |
-| 60 | 31 | 25 |
+| 50 | 30 | 24 |
+| 60 | 29 | 23 |
 
 **In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
@@ -111,7 +111,5 @@ One point per level from 10, in this order:
 - [Affliction — Leveling (33/6/12)](../research/leveling/builds/affliction-leveling.md) (33/6/12, 36 s per kill, level-weighted) — [open the talent tree](https://talentsforever.com/warlock/60/0550032013500135-00050001-0055002-12)
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-01 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.70753; spell numbers: client 1.60.1.70938). Simulations, not in-game measurements. Between fights, your own health and mana regeneration keeps running while you eat and drink, as on Classic's servers; not yet checked against a Forever combat log. Do not hand-edit.*
-
-*The live client is 1.60.1.71139 (2026-11-25); the spell and talent text these pages quote is on 1.60.1.70938; an update follows.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-04 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71139). Simulations, not in-game measurements. Between fights, your own health and mana regeneration keeps running while you eat and drink, as on Classic's servers; not yet checked against a Forever combat log. Do not hand-edit.*
 

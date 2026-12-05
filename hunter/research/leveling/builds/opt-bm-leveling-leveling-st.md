@@ -93,14 +93,14 @@ What this build casts per kill ([report](../fightlab/mm-raid.md), all leveling b
 | Claw | 3.9 | 4.7 | 5.3 | 5.4 | 5.8 | 8% |
 | Growl | 1.4 | 1.8 | 2.4 | 2.5 | 2.8 | 0% |
 | Bite | 1.0 | 1.0 | 1.5 | 1.6 | 1.7 | 4% |
-| Aimed Shot | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 13% |
 | Serpent Sting | 1.0 | 1.1 | 1.1 | 1.0 | 1.0 | 20% |
+| Aimed Shot | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 13% |
 | Hunter's Mark | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 0% |
 | Feign Death | 0.0 | 0.2 | 0.3 | 0.4 | 0.4 | 0% |
 | Melee | 0.0 | 0.0 | 0.1 | 0.2 | 0.2 | 1% |
 | Wing Clip | 0.0 | 0.0 | 0.1 | 0.2 | 0.1 | 0% |
 | Raptor Strike | 0.0 | 0.0 | 0.1 | 0.1 | 0.1 | 1% |
-| Mongoose Bite | 0.0 | 0.0 | 0.0 | 0.1 | 0.1 | 0% |
+| Mongoose Bite | 0.0 | 0.0 | 0.0 | 0.1 | 0.0 | 0% |
 
 ## Notes
 

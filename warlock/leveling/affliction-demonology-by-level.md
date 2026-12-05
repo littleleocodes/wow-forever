@@ -2,9 +2,9 @@
 
 [Warlock](../README.md) > [Leveling (solo)](README.md) > [Affliction-Demonology](affliction-demonology.md) > Level by level
 
-What the Affliction/Demonology hybrid (27 Affliction and 24 Demonology points) presses from level 1 to 60. It plays the Demonology list without the brand: the Voidwalker (from 10) holds the mob, **Corruption**, **Bane of Agony**, **Immolate** and from 30 **Siphon Life** tick, and the wand does the rest. The Affliction points come first (levels 10-36) and make your dots stronger; the Demonology points (37-60) make the Voidwalker stronger and end in **Soul Link** (57) and **Demonic Knowledge** (58-60). Each stage lists the full priority, so you can jump in at your level.
+What the Affliction/Demonology hybrid (27 Affliction and 24 Demonology points) presses from level 1 to 60. It plays the Demonology list: the Voidwalker (from 10) holds the mob, **Corruption**, **Bane of Agony** and **Immolate** tick, **Searing Pain** brands the mob for the Voidwalker from 27, and the wand does the rest. The Demonology points come first (levels 10-33: a stronger Voidwalker, **Demonic Brand**, **Soul Link** at 30 and **Demonic Knowledge**); the Affliction points (34-60) make your dots stronger and end in **Siphon Life** (54) and **Shadow Mastery** (59-60). Each stage lists the full priority, so you can jump in at your level.
 
-**The build:** 27/24/0 ([open the talent tree](https://talentsforever.com/warlock/60/2550002013500112-00552232010000013--12)), the one on the [Affliction-Demonology leveling page](affliction-demonology.md), which has the full talent table and the reasons behind the level-60 rotation.
+**The build:** 27/24/0 ([open the talent tree](https://talentsforever.com/warlock/60/2551002013500102-00350332010003013--12)), the one on the [Affliction-Demonology leveling page](affliction-demonology.md), which has the full talent table and the reasons behind the level-60 rotation.
 
 ## The short version
 
@@ -13,10 +13,13 @@ What the Affliction/Demonology hybrid (27 Affliction and 24 Demonology points) p
 | 1-3 | **Immolate**, a **Shadow Bolt** while your mana is nearly full, then the wand, while the Imp throws **Firebolt**. |
 | 4-7 | **Corruption** is your pull. From here the dots and the wand do the work, and **Shadow Bolt** waits for a nearly full mana bar. |
 | 8-9 | **Bane of Agony** joins **Corruption**. **Fear** what reaches you: the Imp cannot hold a mob. |
-| 10-19 | **Summon Voidwalker**: it holds the mob while you dot and wand. Talent points start: Affliction until 36, for your dots. |
-| 20-29 | **Amplify Curse** (talent) makes the next **Bane of Agony** 50% stronger, every 3 minutes. One macro casts both. |
-| 30-41 | **Siphon Life** (talent): a third dot that heals you. |
-| 42-60 | **Death Coil** for a mob that reaches you while you are hurt. The rest stays. |
+| 10-19 | **Summon Voidwalker**: it holds the mob while you dot and wand. Talent points start: Demonology until 33, for the Voidwalker. |
+| 20-26 | Nothing new to press: your points make the Voidwalker and you tougher. **Demon Armor** replaces **Demon Skin**. |
+| 27-29 | **Demonic Brand** (talent): **Searing Pain** brands the mob, and the Voidwalker's next 2 attacks (4 from 28, 6 from 29) deal extra damage each, 65 to 68 at level 60. |
+| 30-41 | **Soul Link** (talent): click it once after every summon. 30% of the damage you take goes to the Voidwalker, and you both deal 3% more. |
+| 42-43 | **Death Coil** for a mob that reaches you while you are hurt. The rest stays. |
+| 44-53 | **Amplify Curse** (talent) makes the next **Bane of Agony** 50% stronger, every 3 minutes. One macro casts both. |
+| 54-60 | **Siphon Life** (talent): a third dot that heals you. |
 
 ## Keybinds by level
 
@@ -24,39 +27,39 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **Action bar 1: the fight**
 
-| Key | Its job | 1-3 | 4-7 | 8-9 | 10-19 | 20-29 | 30-41 | 42-60 |
-|---|---|---|---|---|---|---|---|---|
-| Q | Your bolt | **Shadow Bolt** | Shadow Bolt | Shadow Bolt | Shadow Bolt | Shadow Bolt | Shadow Bolt | Shadow Bolt |
-| E | Control: send the mob running | — | — | **Fear** | Fear | Fear | Fear | Fear |
-| R | The payoff after Fear: drain the mob while it runs; your heal | — | — | — | **Drain Life** from 14 | Drain Life | Drain Life | Drain Life |
-| F | The save: a horror and a heal in one press | — | — | — | — | — | — | **Death Coil** |
-| Mouse 5 | Free (Demonology's brand key: this build has no Demonic Brand) | — | — | — | — | — | — | — |
-| Mouse 4 | Thumb: the pull, with your demon | — | **Corruption (pull macro)** | Corruption (pull macro) | Corruption (pull macro) | Corruption (pull macro) | Corruption (pull macro) | Corruption (pull macro) |
-| 1 | The second dot | — | — | **Bane of Agony** | Bane of Agony | **Bane of Agony (Amplify Curse macro)** | Bane of Agony (Amplify Curse macro) | Bane of Agony (Amplify Curse macro) |
-| 2 | The fire dot | **Immolate** | Immolate | Immolate | Immolate | Immolate | Immolate | Immolate |
-| 3 | The third dot | — | — | — | — | — | **Siphon Life** | Siphon Life |
-| 4 | Mana: in a fight when short, and between fights | — | **Life Tap** from 6 | Life Tap | Life Tap | Life Tap | Life Tap | Life Tap |
-| C | The Healthstone, your potion | — | — | — | **Healthstone macro** | Healthstone macro | Healthstone macro | Healthstone macro |
-| Middle mouse | The wand: your filler | **Wand** | Wand | Wand | Wand | Wand | Wand | Wand |
+| Key | Its job | 1-3 | 4-7 | 8-9 | 10-19 | 20-26 | 27-29 | 30-41 | 42-43 | 44-53 | 54-60 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Q | Your bolt | **Shadow Bolt** | Shadow Bolt | Shadow Bolt | Shadow Bolt | Shadow Bolt | Shadow Bolt | Shadow Bolt | Shadow Bolt | Shadow Bolt | Shadow Bolt |
+| E | Control: send the mob running | — | — | **Fear** | Fear | Fear | Fear | Fear | Fear | Fear | Fear |
+| R | The payoff after Fear: drain the mob while it runs; your heal | — | — | — | **Drain Life** from 14 | Drain Life | Drain Life | Drain Life | Drain Life | Drain Life | Drain Life |
+| F | The save: a horror and a heal in one press | — | — | — | — | — | — | — | **Death Coil** | Death Coil | Death Coil |
+| Mouse 5 | The brand: Searing Pain for the Voidwalker's next attacks | — | — | — | — | — | **Searing Pain** | Searing Pain | Searing Pain | Searing Pain | Searing Pain |
+| Mouse 4 | Thumb: the pull, with your demon | — | **Corruption (pull macro)** | Corruption (pull macro) | Corruption (pull macro) | Corruption (pull macro) | Corruption (pull macro) | Corruption (pull macro) | Corruption (pull macro) | Corruption (pull macro) | Corruption (pull macro) |
+| 1 | The second dot | — | — | **Bane of Agony** | Bane of Agony | Bane of Agony | Bane of Agony | Bane of Agony | Bane of Agony | **Bane of Agony (Amplify Curse macro)** | Bane of Agony (Amplify Curse macro) |
+| 2 | The fire dot | **Immolate** | Immolate | Immolate | Immolate | Immolate | Immolate | Immolate | Immolate | Immolate | Immolate |
+| 3 | The third dot | — | — | — | — | — | — | — | — | — | **Siphon Life** |
+| 4 | Mana: in a fight when short, and between fights | — | **Life Tap** from 6 | Life Tap | Life Tap | Life Tap | Life Tap | Life Tap | Life Tap | Life Tap | Life Tap |
+| C | The Healthstone, your potion | — | — | — | **Healthstone macro** | Healthstone macro | Healthstone macro | Healthstone macro | Healthstone macro | Healthstone macro | Healthstone macro |
+| Middle mouse | The wand: your filler | **Wand** | Wand | Wand | Wand | Wand | Wand | Wand | Wand | Wand | Wand |
 
 **Action bar 2: the same keys with Shift (a second mob, the pet, packs)**
 
-| Key | Its job | 1-3 | 4-7 | 8-9 | 10-19 | 20-29 | 30-41 | 42-60 |
-|---|---|---|---|---|---|---|---|---|
-| Shift+Q | Free | — | — | — | — | — | — | — |
-| Shift+E | Control a second mob, a demon or an elemental | — | — | — | — | **Banish** from 28 | Banish | Banish |
-| Shift+R | Heal the Voidwalker | — | — | — | **Health Funnel** from 12 | Health Funnel | Health Funnel | Health Funnel |
-| Shift+F | Escape from a pack: fear every mob near you | — | — | — | — | — | **Howl of Terror** from 40 | Howl of Terror |
-| Shift+Mouse 5 | Absorb a shadow caster's spells | — | — | — | — | — | **Shadow Ward** from 32 | Shadow Ward |
-| Shift+Mouse 4 | Finish a mob for a Soul Shard | — | — | — | **Drain Soul** | Drain Soul | Drain Soul | Drain Soul |
-| Shift+1 | Packs: the rain | — | — | — | — | **Rain of Fire** | Rain of Fire | Rain of Fire |
-| Shift+2 | Free | — | — | — | — | — | — | — |
-| Shift+3 | Free | — | — | — | — | — | — | — |
-| Shift+4 | Free | — | — | — | — | — | — | — |
-| Shift+C | Free (a healing potion: the macro page) | — | — | — | — | — | — | — |
-| Shift+X | Free (a mana potion: the macro page) | — | — | — | — | — | — | — |
+| Key | Its job | 1-3 | 4-7 | 8-9 | 10-19 | 20-26 | 27-29 | 30-41 | 42-43 | 44-53 | 54-60 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Shift+Q | Free | — | — | — | — | — | — | — | — | — | — |
+| Shift+E | Control a second mob, a demon or an elemental | — | — | — | — | — | **Banish** from 28 | Banish | Banish | Banish | Banish |
+| Shift+R | Heal the Voidwalker | — | — | — | **Health Funnel** from 12 | Health Funnel | Health Funnel | Health Funnel | Health Funnel | Health Funnel | Health Funnel |
+| Shift+F | Escape from a pack: fear every mob near you | — | — | — | — | — | — | **Howl of Terror** from 40 | Howl of Terror | Howl of Terror | Howl of Terror |
+| Shift+Mouse 5 | Absorb a shadow caster's spells | — | — | — | — | — | — | **Shadow Ward** from 32 | Shadow Ward | Shadow Ward | Shadow Ward |
+| Shift+Mouse 4 | Finish a mob for a Soul Shard | — | — | — | **Drain Soul** | Drain Soul | Drain Soul | Drain Soul | Drain Soul | Drain Soul | Drain Soul |
+| Shift+1 | Packs: the rain | — | — | — | — | **Rain of Fire** | Rain of Fire | Rain of Fire | Rain of Fire | Rain of Fire | Rain of Fire |
+| Shift+2 | Free | — | — | — | — | — | — | — | — | — | — |
+| Shift+3 | Free | — | — | — | — | — | — | — | — | — | — |
+| Shift+4 | Free | — | — | — | — | — | — | — | — | — | — |
+| Shift+C | Free (a healing potion: the macro page) | — | — | — | — | — | — | — | — | — | — |
+| Shift+X | Free (a mana potion: the macro page) | — | — | — | — | — | — | — | — | — | — |
 
-- The Demonology layout of the [keybinds page](keybinds.md), with one change: this build takes no Demonic Brand, so Mouse 5 stays free where Demonology keeps **Searing Pain**. The Amplify Curse macro takes key 1 at 20 and **Siphon Life** key 3 at 30, when this build takes them.
+- The Demonology layout of the [keybinds page](keybinds.md): **Searing Pain** on Mouse 5 from 27, when this build takes **Demonic Brand**. The Amplify Curse macro takes key 1 at 44 and **Siphon Life** key 3 at 54, when this build takes them.
 - Q keeps **Shadow Bolt**, cast only above 80% of your mana: the wand on the middle mouse button is your most-pressed key from level 4.
 - E then R answers a mob that reaches you: **Fear** it, then **Drain Life** while it runs. From 42 **Death Coil** on F comes first when you are below 60% health.
 - **Health Funnel** on Shift+R heals the Voidwalker between fights, as in Demonology: this build has no Improved Health Funnel, and the fight lab never channels it in a fight.
@@ -127,7 +130,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **New ranks to buy:** Bane of Agony at 18; Corruption at 14; Immolate at 10; Life Tap at 16; Shadow Bolt at 12.
 
-**Talents:** 10-11 Improved Life Tap, 12-15 Suppression, 16-19 Improved Corruption.
+**Talents:** 10-14 Unholy Power, 15 Demonic Energies, 16-18 Improved Voidwalker, 19 Demonic Energies.
 
 **Keys to set:** C = Healthstone macro; Shift+Mouse 4 = Drain Soul; Shift+R = Health Funnel (at 12); R = Drain Life (at 14).
 
@@ -146,94 +149,171 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - Heal the Voidwalker between fights with **Consume Shadows** (18, its own spell, not usable in a fight) or **Health Funnel** (12). Check that its **Torment** is on autocast on the pet bar.
 - **Shadow Bolt** waits for 80% of your mana from here on. With the dots and the wand you rarely have that much past the first pull after a rest, so the fight lab casts almost none.
 - **Drain Life** (14) goes on R: from 20 it is the answer after **Fear**.
-- **Improved Life Tap** (10-11) adds 20% to every **Life Tap**. **Suppression** (12-15, 33) gives up to 5% hit and cuts your threat by up to 20%, so the Voidwalker keeps the mob. **Improved Corruption** (16-19, 23) shortens **Corruption**'s cast; it is instant from 23.
-- **Searing Pain** (18) stays off your bars: the Demonology list casts it for Demonic Brand, a talent this build does not take, and the fight lab casts almost none.
+- **Unholy Power** (10-14) adds 10% to the Voidwalker's damage. **Demonic Energies** (15, 19) heals it for 15% of your spell damage and gives it the mana of each **Life Tap**. **Improved Voidwalker** (16-18) makes **Torment** and **Consume Shadows** 30% stronger.
+- **Searing Pain** (18) waits for **Demonic Brand** at 27.
 
-*Fight lab, seconds per kill: 21 at level 10, 26 at level 19. Presses per kill at level 10: Wand 4.8, Torment 2.7, Bane of Agony 1.1, Immolate 1.0, Corruption 1.0.*
+*Fight lab, seconds per kill: 21 at level 10, 27 at level 19. Presses per kill at level 10: Wand 4.8, Torment 2.7, Bane of Agony 1.1, Immolate 1.0, Corruption 1.0.*
 
-## Levels 20-29: Amplify Curse
+## Levels 20-26: A tougher Voidwalker
 
-**The trainer teaches:** Curse of the Elements (20), Demon Armor (20), Lash of Pain (20), Rain of Fire (20), Ritual of Summoning (20), Summon Incubus (20), Summon Succubus (20), Eye of Kilrogg (22), Soothing Kiss (22), Drain Mana (24), Sense Demons (24), Suffering (24), Curse of Tongues (26), Detect Invisibility (26), Seduction (26), Banish (28), Create Firestone (28).
+**The trainer teaches:** Curse of the Elements (20), Demon Armor (20), Lash of Pain (20), Rain of Fire (20), Ritual of Summoning (20), Summon Incubus (20), Summon Succubus (20), Eye of Kilrogg (22), Soothing Kiss (22), Drain Mana (24), Sense Demons (24), Suffering (24), Curse of Tongues (26), Detect Invisibility (26), Seduction (26).
 
-**New ranks to buy:** Bane of Agony at 28; Corruption at 24; Drain Life at 22; Drain Soul at 24; Health Funnel at 20, 28; Immolate at 20; Life Tap at 26; Shadow Bolt at 20, 28; Torment at 20.
+**New ranks to buy:** Corruption at 24; Drain Life at 22; Drain Soul at 24; Health Funnel at 20; Immolate at 20; Life Tap at 26; Shadow Bolt at 20; Torment at 20.
 
-**Talents:** 20 Amplify Curse, 21-22 Improved Bane of Agony, 23 Improved Corruption, 24 Pandemic, 25-27 Malevolence, 28 Pandemic, 29 Malevolence.
+**Talents:** 20 Fel Vitality, 21-22 Demonic Embrace, 23-24 Fel Vitality, 25 Demonic Sacrifice, 26 Demonic Embrace.
 
-**Keys to set:** 1 = Bane of Agony, Amplify Curse macro; Shift+1 = Rain of Fire; Shift+E = Banish (at 28).
+**Keys to set:** Shift+1 = Rain of Fire.
 
 **Your keys in this stage:** Q Shadow Bolt, E Fear, R Drain Life, Mouse 4 Corruption, 1 Bane of Agony, 2 Immolate.
 
 **What to press**, top to bottom:
 
 1. Send the Voidwalker in with **Corruption** (Mouse 4), on a mob above about a third of its health; its **Torment** holds the mob.
-2. **Bane of Agony** with key 1's macro (it adds Amplify Curse when that is ready), on a mob above about a third of its health.
+2. **Bane of Agony** on a mob above about a third of its health.
 3. **Immolate** while you have more than half your mana.
 4. Your wand until the mob dies. **Shadow Bolt** only above 80% of your mana.
 
 **If the fight goes wrong:** A mob on you: **Fear** it, then **Drain Life** while it runs, until the Voidwalker takes it back. Your Healthstone below 35% health.
 
-- **Amplify Curse** (20): the next **Bane of Agony** is 50% stronger, every 3 minutes. It is off the global cooldown, so the macro on key 1 casts it and the bane in one press when it is ready, and the plain bane otherwise.
-- **Demon Armor** (20) replaces **Demon Skin**. **Rain of Fire** (20) is for packs: one mob at a time never needs it. **Banish** (28) holds a second mob if it is a demon or an elemental.
-- **Improved Bane of Agony** (21-22) adds 10% to the bane. **Pandemic** (24, 28) and **Malevolence** (25-27, 29) make your dots crit more often and harder.
+- **Fel Vitality** (20, 23-24) gives your demon 15% more health and mana, and you 15% more mana. **Demonic Embrace** (21-22, 26) adds 9% to your Stamina.
+- **Demonic Sacrifice** (25) is only the step to **Soul Link**: never sacrifice your tank.
+- **Demon Armor** (20) replaces **Demon Skin**. **Rain of Fire** (20) is for packs: one mob at a time never needs it.
 
-*Fight lab, seconds per kill: 26 at level 20, 31 at level 29. Presses per kill at level 20: Wand 7.3, Torment 3.4, Corruption 1.0, Bane of Agony 1.0, Immolate 1.0, Shadow Bolt 0.1.*
+*Fight lab, seconds per kill: 26 at level 20, 29 at level 26. Presses per kill at level 20: Wand 7.6, Torment 3.5, Bane of Agony 1.1, Corruption 1.0, Immolate 1.0, Shadow Bolt 0.1.*
 
-## Levels 30-41: Siphon Life
+## Levels 27-29: Demonic Brand
 
-**The trainer teaches:** Devour Magic (30), Hellfire (30), Subjugate Demon (30), Summon Felhunter (30), Lesser Invisibility (32), Shadow Ward (32), Tainted Blood (32), Create Spellstone (36), Spell Lock (36), Howl of Terror (40).
+**The trainer teaches:** Banish (28), Create Firestone (28).
 
-**New ranks to buy:** Bane of Agony at 38; Corruption at 34; Drain Life at 30, 38; Drain Soul at 38; Fear at 32; Health Funnel at 36; Immolate at 30, 40; Life Tap at 36; Rain of Fire at 34; Shadow Bolt at 36; Siphon Life at 38; Torment at 30, 40.
+**New ranks to buy:** Bane of Agony at 28; Health Funnel at 28; Shadow Bolt at 28.
 
-**Talents:** 30 Siphon Life, 31 Pandemic, 32 Malevolence, 33 Suppression, 34 Soul Siphon, 35-36 Shadow Mastery, 37-41 Unholy Power.
+**Talents:** 27-29 Demonic Brand.
 
-**Keys to set:** 3 = Siphon Life; Shift+Mouse 5 = Shadow Ward (at 32); Shift+F = Howl of Terror (at 40).
+**Keys to set:** Mouse 5 = Searing Pain; Shift+E = Banish (at 28).
 
-**Your keys in this stage:** E Fear, R Drain Life, Mouse 4 Corruption, 1 Bane of Agony, 2 Immolate, 3 Siphon Life.
+**Your keys in this stage:** E Fear, R Drain Life, Mouse 5 Searing Pain, Mouse 4 Corruption, 1 Bane of Agony, 2 Immolate.
 
 **What to press**, top to bottom:
 
 1. Send the Voidwalker in with **Corruption** (Mouse 4), on a mob above about a third of its health; its **Torment** holds the mob.
-2. **Bane of Agony** (key 1's macro) and **Siphon Life** on a mob above about a third of its health.
-3. **Immolate** while you have more than half your mana.
-4. Your wand until the mob dies.
+2. **Bane of Agony** on a mob above about a third of its health.
+3. **Searing Pain** (Mouse 5) whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 30% of your mana.
+4. **Immolate** while you have more than half your mana.
+5. Your wand until the mob dies.
 
 **If the fight goes wrong:** A mob on you: **Fear** it, then **Drain Life** while it runs, until the Voidwalker takes it back. Your Healthstone below 35% health.
 
-- The third dot costs mana: **Life Tap** between fights, and in a fight only when you are short of mana and above 60% health. **Shadow Bolt** waits for 80% of your mana, which the three dots no longer leave you: the fight lab casts almost none from here.
-- **Pandemic** (31) and **Malevolence** (32) take their last points: your dots' critical strikes hit harder, and your Shadow spells crit 5% more often. **Suppression** (33) completes 5% hit and 20% less threat.
-- **Soul Siphon** (34) is the 25th Affliction point, which opens **Shadow Mastery** (35-36: 4% more Shadow damage); it only strengthens **Drain Life** and **Drain Soul** here, which this list rarely casts.
-- The Demonology points start at 37: **Unholy Power** (37-41) adds 10% to the Voidwalker's damage.
-- **Howl of Terror** (40) fears every mob near you: the escape from a pull that brings friends (Shift+F).
+- **Searing Pain** is no finisher here: the tuned rules cast it only on a mob above a third of its health. **Banish** (28) holds a second mob if it is a demon or an elemental.
 
-*Fight lab, seconds per kill: 32 at level 30, 37 at level 40, 37 at level 41. Presses per kill at level 30: Wand 9.8, Torment 4.3, Corruption 1.0, Bane of Agony 1.0, Siphon Life 1.0, Immolate 0.9.*
+*Fight lab, seconds per kill: 30 at level 27. Presses per kill at level 27: Wand 9.4, Torment 4.2, Searing Pain 2.2, Corruption 1.0, Bane of Agony 1.0, Immolate 0.1.*
 
-## Levels 42-60: Death Coil
+## Levels 30-41: Soul Link
 
-**The trainer teaches:** Death Coil (42), Paranoia (42), Soul Fire (48), Inferno (50), Bane of Doom (60), Ritual of Doom (60).
+**The trainer teaches:** Devour Magic (30), Hellfire (30), Subjugate Demon (30), Summon Felhunter (30), Lesser Invisibility (32), Shadow Ward (32), Tainted Blood (32), Create Spellstone (36), Spell Lock (36), Howl of Terror (40).
 
-**New ranks to buy:** Bane of Agony at 48, 58; Banish at 48; Corruption at 44, 54, 60; Death Coil at 50, 58; Drain Life at 46, 54; Drain Soul at 52; Fear at 56; Health Funnel at 44, 52, 60; Howl of Terror at 54; Immolate at 50, 60; Life Tap at 46, 56; Rain of Fire at 46, 58; Shadow Bolt at 44, 52, 60; Shadow Ward at 42, 52, 60; Siphon Life at 48, 58; Torment at 50, 60.
+**New ranks to buy:** Bane of Agony at 38; Corruption at 34; Drain Life at 30, 38; Drain Soul at 38; Fear at 32; Health Funnel at 36; Immolate at 30, 40; Life Tap at 36; Rain of Fire at 34; Searing Pain at 34; Shadow Bolt at 36; Torment at 30, 40.
 
-**Talents:** 42 Demonic Energies, 43-45 Fel Vitality, 46 Demonic Energies, 47 Demonic Sacrifice, 48-49 Improved Voidwalker, 50 Demonic Aegis, 51 Demonic Embrace, 52 Demonic Aegis, 53-56 Demonic Embrace, 57 Soul Link, 58-60 Demonic Knowledge.
+**Talents:** 30 Soul Link, 31-33 Demonic Knowledge, 34-35 Improved Life Tap, 36 Suppression, 37-40 Improved Corruption, 41 Suppression.
 
-**Keys to set:** F = Death Coil.
+**Keys to set:** Shift+Mouse 5 = Shadow Ward (at 32); Shift+F = Howl of Terror (at 40).
 
-**Your keys in this stage:** E Fear, R Drain Life, F Death Coil, Mouse 4 Corruption, 1 Bane of Agony, 2 Immolate, 3 Siphon Life.
+**Your keys in this stage:** E Fear, R Drain Life, Mouse 5 Searing Pain, Mouse 4 Corruption, 1 Bane of Agony, 2 Immolate.
 
 **What to press**, top to bottom:
 
 1. Send the Voidwalker in with **Corruption** (Mouse 4), on a mob above about a third of its health; its **Torment** holds the mob.
-2. **Bane of Agony** (key 1's macro) and **Siphon Life** on a mob above about a third of its health.
-3. **Immolate** while you have more than half your mana.
-4. Your wand until the mob dies.
+2. **Bane of Agony** on a mob above about a third of its health.
+3. **Searing Pain** (Mouse 5) whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 30% of your mana.
+4. **Immolate** while you have more than half your mana.
+5. Your wand until the mob dies.
+
+**If the fight goes wrong:** A mob on you: **Fear** it, then **Drain Life** while it runs, until the Voidwalker takes it back. Your Healthstone below 35% health.
+
+- **Demonic Knowledge** (31-33) adds a third of your level a point to your spell damage while the Voidwalker is out: never fight without it.
+- The Affliction points start at 34: **Improved Life Tap** (34-35) adds 20% to every **Life Tap**. **Suppression** (36, then 41-43 and 57) gives up to 5% hit and cuts your threat by up to 20%, so the Voidwalker keeps the mob. **Improved Corruption** (37-40, 47) shortens **Corruption**'s cast; it is instant from 47.
+- **Howl of Terror** (40) fears every mob near you: the escape from a pull that brings friends (Shift+F).
+
+*Fight lab, seconds per kill: 31 at level 30, 35 at level 40, 35 at level 41. Presses per kill at level 30: Wand 9.9, Torment 4.5, Searing Pain 1.7, Corruption 1.0, Bane of Agony 1.0, Immolate 0.4.*
+
+## Levels 42-43: Death Coil
+
+**The trainer teaches:** Death Coil (42), Paranoia (42).
+
+**New ranks to buy:** Searing Pain at 42; Shadow Ward at 42.
+
+**Talents:** 42-43 Suppression.
+
+**Keys to set:** F = Death Coil.
+
+**Your keys in this stage:** E Fear, R Drain Life, F Death Coil, Mouse 5 Searing Pain, Mouse 4 Corruption, 1 Bane of Agony, 2 Immolate.
+
+**What to press**, top to bottom:
+
+1. Send the Voidwalker in with **Corruption** (Mouse 4), on a mob above about a third of its health; its **Torment** holds the mob.
+2. **Bane of Agony** on a mob above about a third of its health.
+3. **Searing Pain** (Mouse 5) whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 30% of your mana.
+4. **Immolate** while you have more than half your mana.
+5. Your wand until the mob dies.
 
 **If the fight goes wrong:** A mob on you: **Death Coil** below 60% health, otherwise **Fear** it, then **Drain Life** while it runs. Your Healthstone below 35% health.
 
-- **Immolate** only while you have more than half your mana: with no brand to pay for, the fight lab casts it on about three mobs in four from here.
-- **Demonic Energies** (42, 46) heals the Voidwalker for 15% of your spell damage and gives it the mana of each **Life Tap**; **Fel Vitality** (43-45) gives your demon 15% more health and mana, and you 15% more mana.
-- **Demonic Sacrifice** (47) is only the step to **Soul Link**: never sacrifice your tank. **Improved Voidwalker** (48-49) makes **Torment** and **Consume Shadows** 20% stronger (the filler pass of 2026-11-23 moved Improved Imp's two points there, no slower). **Demonic Aegis** (50, 52) only fills a tier: its stronger **Demon Armor** measured nothing in the fight lab, where the Voidwalker takes the hits. **Demonic Embrace** (51, 53-56) adds 15% to your Stamina.
-- **Soul Link** (57): click it once after every summon. 30% of the damage you take goes to the Voidwalker, and you both deal 3% more. **Demonic Knowledge** (58-60) adds a third of your level a point to your spell damage while the Voidwalker is out: never fight without it.
+- **Immolate** only while you have more than half your mana: **Searing Pain** and the dots share it.
 
-*Fight lab, seconds per kill: 37 at level 42, 37 at level 50, 35 at level 60. Presses per kill at level 42: Wand 12.9, Torment 5.3, Corruption 1.3, Bane of Agony 1.0, Siphon Life 1.0, Immolate 0.9.*
+*Fight lab, seconds per kill: 35 at level 42. Presses per kill at level 42: Wand 13.1, Torment 5.2, Searing Pain 1.8, Corruption 1.2, Bane of Agony 1.0.*
+
+## Levels 44-53: Amplify Curse
+
+**The trainer teaches:** Soul Fire (48), Inferno (50).
+
+**New ranks to buy:** Bane of Agony at 48; Banish at 48; Corruption at 44; Death Coil at 50; Drain Life at 46; Drain Soul at 52; Health Funnel at 44, 52; Immolate at 50; Life Tap at 46; Rain of Fire at 46; Searing Pain at 50; Shadow Bolt at 44, 52; Shadow Ward at 52; Torment at 50.
+
+**Talents:** 44 Amplify Curse, 45-46 Improved Bane of Agony, 47 Improved Corruption, 48 Pandemic, 49-51 Malevolence, 52 Pandemic, 53 Malevolence.
+
+**Keys to set:** 1 = Bane of Agony, Amplify Curse macro.
+
+**Your keys in this stage:** E Fear, R Drain Life, F Death Coil, Mouse 5 Searing Pain, Mouse 4 Corruption, 1 Bane of Agony, 2 Immolate.
+
+**What to press**, top to bottom:
+
+1. Send the Voidwalker in with **Corruption** (Mouse 4), on a mob above about a third of its health; its **Torment** holds the mob.
+2. **Bane of Agony** with key 1's macro (it adds Amplify Curse when that is ready), on a mob above about a third of its health.
+3. **Searing Pain** (Mouse 5) whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 30% of your mana.
+4. **Immolate** while you have more than half your mana.
+5. Your wand until the mob dies.
+
+**If the fight goes wrong:** A mob on you: **Death Coil** below 60% health, otherwise **Fear** it, then **Drain Life** while it runs. Your Healthstone below 35% health.
+
+- **Amplify Curse** (44): it is off the global cooldown, so the macro on key 1 casts it and the bane in one press when it is ready, and the plain bane otherwise.
+- **Improved Bane of Agony** (45-46) adds 10% to the bane. **Pandemic** (48, 52) and **Malevolence** (49-51, 53) make your dots crit more often and harder.
+
+*Fight lab, seconds per kill: 35 at level 44, 36 at level 50, 37 at level 53. Presses per kill at level 44: Wand 13.2, Torment 5.1, Searing Pain 1.5, Corruption 1.2, Bane of Agony 1.0.*
+
+## Levels 54-60: Siphon Life
+
+**The trainer teaches:** Bane of Doom (60), Ritual of Doom (60).
+
+**New ranks to buy:** Bane of Agony at 58; Corruption at 54, 60; Death Coil at 58; Drain Life at 54; Fear at 56; Health Funnel at 60; Howl of Terror at 54; Immolate at 60; Life Tap at 56; Rain of Fire at 58; Searing Pain at 58; Shadow Bolt at 60; Shadow Ward at 60; Siphon Life at 58; Torment at 60.
+
+**Talents:** 54 Siphon Life, 55 Pandemic, 56 Malevolence, 57 Suppression, 58 Grim Reach, 59-60 Shadow Mastery.
+
+**Keys to set:** 3 = Siphon Life.
+
+**Your keys in this stage:** E Fear, R Drain Life, F Death Coil, Mouse 5 Searing Pain, Mouse 4 Corruption, 1 Bane of Agony, 2 Immolate, 3 Siphon Life.
+
+**What to press**, top to bottom:
+
+1. Send the Voidwalker in with **Corruption** (Mouse 4), on a mob above about a third of its health; its **Torment** holds the mob.
+2. **Bane of Agony** with key 1's macro (it adds Amplify Curse when that is ready), on a mob above about a third of its health. **Siphon Life** (key 3) on the same mobs.
+3. **Searing Pain** (Mouse 5) whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 30% of your mana.
+4. **Immolate** while you have more than half your mana.
+5. Your wand until the mob dies.
+
+**If the fight goes wrong:** A mob on you: **Death Coil** below 60% health, otherwise **Fear** it, then **Drain Life** while it runs. Your Healthstone below 35% health.
+
+- The third dot costs mana: **Life Tap** between fights, and in a fight only when you are short of mana and above 60% health.
+- **Pandemic** (55) and **Malevolence** (56) take their last points: your dots' critical strikes hit harder, and your Shadow spells crit 5% more often. **Suppression** (57) completes 5% hit and 20% less threat. **Grim Reach** (58) adds 10% to your Affliction spells' range. **Shadow Mastery** (59-60) adds 4% to your Shadow damage.
+
+*Fight lab, seconds per kill: 35 at level 54, 34 at level 60. Presses per kill at level 54: Wand 12.5, Torment 5.1, Corruption 1.2, Searing Pain 1.2, Bane of Agony 1.0, Siphon Life 1.0, Life Tap 0.1.*
 
 ## Between fights
 
@@ -246,7 +326,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 ## Other ways to level this class
 
-- This hybrid plays the Demonology list with Affliction's dot talents first and the Voidwalker's talents after. The Demonology and Affliction guides in this folder show the two specs it is made of; the leveling index ranks the specs by time per kill.
+- This hybrid plays the Demonology list with the Voidwalker's talents first and Affliction's dot talents after. The Demonology and Affliction guides in this folder show the two specs it is made of; the leveling index ranks the specs by time per kill. Its build changed on 2026-12-04 (client 1.60.1.71139): the same 27/24 split in the Demonology-first order levels 1.7% faster than the Affliction-first build this guide followed before.
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-01: the stages are hand-kept in `_reference/data/level-guides/warlock.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.70753) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-04: the stages are hand-kept in `_reference/data/level-guides/warlock.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71139) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

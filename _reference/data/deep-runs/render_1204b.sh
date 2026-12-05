@@ -16,7 +16,7 @@ MC=$D/characters/cache/market-110.json
 SAVE=$D/deep-runs/p2b1204/market-110.working.json
 cp "$MC" "$SAVE" && git show HEAD:$MC > "$MC"
 echo "=== $(date +%F_%H:%M) market cache: committed copy in, working copy saved" >> $LOG
-for s in "raidsim/ml_builds.py --rank" "render_modes.py" "render_tier_list.py" "guides.py --check --write" "page_lint.py --write"; do
+for s in "render_builds.py" "raidsim/ml_builds.py --rank" "render_modes.py" "render_tier_list.py" "guides.py --check --write" "page_lint.py --write"; do
   echo "##### $(date +%F_%H:%M) $s" >> $LOG
   python -u $D/$s < /dev/null >> $LOG 2>&1
   echo "=== $(date +%F_%H:%M) $s rc=$?" >> $LOG

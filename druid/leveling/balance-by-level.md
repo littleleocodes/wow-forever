@@ -2,9 +2,9 @@
 
 [Druid](../README.md) > [Leveling (solo)](README.md) > [Balance](balance.md) > Level by level
 
-What a Balance druid presses from level 1 to 60, stage by stage, as the trainer and the talent tree hand you new buttons. Balance stays a caster the whole way: **Wrath** from level 1, **Moonfire** at the pull from 4, **Starfire** as your nuke from 20, woven with **Eclipse** charges from 33 and **Moonkin Form** from 40; you eat between fights, and **Regrowth** (12) is for a pull that goes wrong. The page build (36/0/15) puts 36 points in Balance and 15 in Restoration for Intellect, pushback, mana and damage; it skips **Insect Swarm**. Each stage lists the full priority, so you can jump in at your level.
+What a Balance druid presses from level 1 to 60, stage by stage, as the trainer and the talent tree hand you new buttons. Balance stays a caster the whole way: **Wrath** from level 1, **Moonfire** at the pull from 4, **Starfire** as your nuke from 20, woven with **Eclipse** charges from 32 and **Moonkin Form** from 40; you eat between fights, and **Regrowth** (12) is for a pull that goes wrong. The page build (31/0/20) puts 31 points in Balance and 20 in Restoration for Intellect, pushback, mana and damage; it skips **Insect Swarm**. Each stage lists the full priority, so you can jump in at your level.
 
-**The build:** 36/0/15 ([open the talent tree](https://talentsforever.com/druid/60/5332200105501351--51531-12)), the one on the [Balance leveling page](balance.md), which has the full talent table and the reasons behind the level-60 rotation.
+**The build:** 36/0/15 ([open the talent tree](https://talentsforever.com/druid/60/5532223105211301--51531-12)), the one on the [Balance leveling page](balance.md), which has the full talent table and the reasons behind the level-60 rotation.
 
 ## The short version
 
@@ -13,11 +13,11 @@ What a Balance druid presses from level 1 to 60, stage by stage, as the trainer 
 | 1-3 | **Wrath** is your only attack. |
 | 4-11 | **Moonfire** at the pull, **Wrath** after it. |
 | 12-19 | **Regrowth** is your emergency heal: the tuned rules eat between fights and heal in no fight. Hurt in a fight: root the mob and step out of its reach. |
-| 20-30 | **Starfire** (20) becomes your nuke: the fight lab casts it on every mob, and **Wrath** finishes a mob a **Starfire** would overkill. |
-| 31-32 | **Eclipse** (31-32, talent): its first two points change nothing you press. The list keeps **Starfire** as your nuke until all three are in (33): one or two take too little off a charged **Starfire** to pay for the **Wrath** casts (the fight lab, 2026-11-23: 2.7-2.9% faster per kill at 31 without the weave). |
-| 33-39 | **Eclipse** 3/3: each **Wrath** speeds up your next two **Starfire** casts by half a second. About two **Starfire** to each **Wrath**. |
+| 20-29 | **Starfire** (20) becomes your nuke: the fight lab casts it on every mob, and **Wrath** finishes a mob a **Starfire** would overkill. |
+| 30-31 | **Eclipse** (30-31, talent): its first two points change nothing you press. The list keeps **Starfire** as your nuke until all three are in (32): one or two take too little off a charged **Starfire** to pay for the **Wrath** casts (the fight lab, 2026-11-23: 2.7-2.9% faster per kill with two points and no weave). |
+| 32-39 | **Eclipse** 3/3: each **Wrath** speeds up your next two **Starfire** casts by half a second. About two **Starfire** to each **Wrath**: from here **Wrath** is 10-13% of your damage. |
 | 40-45 | **Moonkin Form**: fight in it, and eat instead of healing between fights. |
-| 46-60 | Nothing new to press: your last points go to Restoration for mana and damage, and to **Vengeance**. |
+| 46-60 | Nothing new to press: your last points go to Restoration for mana and damage, and to Balance's periodic damage and hit chance. |
 
 ## Keybinds by level
 
@@ -25,7 +25,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **Action bar 1: caster form and Moonkin Form**
 
-| Key | Its job | 1-3 | 4-11 | 12-19 | 20-30 | 31-32 | 33-39 | 40-45 | 46-60 |
+| Key | Its job | 1-3 | 4-11 | 12-19 | 20-29 | 30-31 | 32-39 | 40-45 | 46-60 |
 |---|---|---|---|---|---|---|---|---|---|
 | Q | Your nuke: the key you press most until 30, every other cast after | **Wrath** | Wrath | Wrath | Wrath | Wrath | Wrath | Wrath | Wrath |
 | E | Control: root it and step back | — | **Entangling Roots** from 8 | Entangling Roots | Entangling Roots | Entangling Roots | Entangling Roots | Entangling Roots | Entangling Roots |
@@ -42,11 +42,11 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **Action bar 2: the same keys with Shift**
 
-| Key | Its job | 1-3 | 4-11 | 12-19 | 20-30 | 31-32 | 33-39 | 40-45 | 46-60 |
+| Key | Its job | 1-3 | 4-11 | 12-19 | 20-29 | 30-31 | 32-39 | 40-45 | 46-60 |
 |---|---|---|---|---|---|---|---|---|---|
 | Shift+Q | Moonkin Form; press it again to leave | — | — | — | — | — | — | **Moonkin Form** | Moonkin Form |
 | Shift+E | Free (Bear Form in the Feral layout) | — | — | — | — | — | — | — | — |
-| Shift+R | The road | — | — | — | **Travel Form** from 30 | Travel Form | Travel Form | Travel Form | Travel Form |
+| Shift+R | The road | — | — | — | — | **Travel Form** | Travel Form | Travel Form | Travel Form |
 | Shift+F | The escape: the next mob that hits you is rooted | — | **Nature's Grasp** from 10 | Nature's Grasp | Nature's Grasp | Nature's Grasp | Nature's Grasp | Nature's Grasp | Nature's Grasp |
 | Shift+Mouse 5 | Free | — | — | — | — | — | — | — | — |
 | Shift+Mouse 4 | Free | — | — | — | — | — | — | — | — |
@@ -92,7 +92,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **New ranks to buy:** Healing Touch at 8; Moonfire at 10; Rejuvenation at 10; Wrath at 6.
 
-**Talents:** 10-11 Improved Wrath.
+**Talents:** 10-11 Starlight Wrath.
 
 **Keys to set:** Mouse 4 = Rejuvenation; Middle mouse = Moonfire; E = Entangling Roots (at 8); Shift+F = Nature's Grasp (at 10).
 
@@ -109,7 +109,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Rejuvenation** (4) is for a pull that goes wrong: the tuned rules cast no heal between fights (eating while you drink measured 2.1-2.3% faster per kill).
 - **Thorns** (6) is a buff: keep it on, no key. Every mob that hits you takes its damage.
 - **Entangling Roots** (8) is for the emergency of the next stage: root the mob, step out of its reach, heal. A direct hit can break it.
-- From 10, **Improved Wrath**, one point a level: by 14 **Wrath** is a 1.5-second cast for half the mana.
+- From 10, **Starlight Wrath**, one point a level: by 14 **Wrath** is a 1.5-second cast for half the mana (and from 20 **Starfire** is half a second faster too).
 - **Nature's Grasp** (10) roots the next mob that hits you: your way out. **Bear Form** (10) is for the Feral build; this one stays a caster.
 
 *Fight lab, seconds per kill: 20 at level 4, 26 at level 10, 28 at level 11. Presses per kill at level 4: Wrath 5.5, Moonfire 1.1.*
@@ -120,7 +120,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **New ranks to buy:** Entangling Roots at 18; Healing Touch at 14; Moonfire at 16; Nature's Grasp at 18; Regrowth at 18; Rejuvenation at 16; Wrath at 14.
 
-**Talents:** 12-14 Improved Wrath, 15 Moonglow, 16 Improved Moonfire, 17 Moonglow, 18 Improved Moonfire, 19 Moonglow.
+**Talents:** 12-14 Starlight Wrath, 15-16 Moon and Stars, 17-19 Moonglow.
 
 **Keys to set:** Mouse 5 = Regrowth; 3 = Cure Poison (at 14); 2 = Hibernate (at 18).
 
@@ -135,21 +135,21 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 **If the fight goes wrong:** Below 35% of your health while the mob has more than 30% of its own: **Entangling Roots** on it and step out of its reach: a rooted mob still hits you if you stand next to it. A mob with less left: finish it instead. The tuned rules (2026-11-20) cast no **Regrowth** in a fight: against a mob of your level it never paid in the fight lab, which lost no fights at any level; heal if a pull goes wrong.
 
 - **Regrowth** (12) is for a pull that goes wrong: between fights you eat below 40% of your health.
-- **Moonglow** (15, 17, 19): your damage spells cost up to 25% less. **Improved Moonfire** (16, 18): **Moonfire** gets 10% more damage and critical strike chance.
+- **Moon and Stars** (15-16): **Moonfire** gets 10% more damage and critical strike chance, and from 20 the mob's hits no longer push back your **Starfire**. **Moonglow** (17-19): your damage spells cost up to 25% less.
 - **Hibernate** (18) sleeps a second beast or dragonkin for up to 20 s: cast it before the pull.
 - **Faerie Fire** (18) lowers armor, which your spells ignore: no key.
 
-*Fight lab, seconds per kill: 30 at level 12, 36 at level 19. Presses per kill at level 12: Wrath 8.6, Moonfire 1.2.*
+*Fight lab, seconds per kill: 30 at level 12, 35 at level 19. Presses per kill at level 12: Wrath 8.6, Moonfire 1.2.*
 
-## Levels 20-30: Starfire, your nuke
+## Levels 20-29: Starfire, your nuke
 
-**The trainer teaches:** Cat Form (20), Claw (20), Omen of Clarity (20), Prowl (20), Rebirth (20), Rip (20), Shred (20), **Starfire** (20), Soothe Animal (22), Ferocious Bite (24), Rake (24), Remove Curse (24), Abolish Poison (26), Dash (26), Challenging Roar (28), Cower (28), Tranquility (30), Travel Form (30).
+**The trainer teaches:** Cat Form (20), Claw (20), Omen of Clarity (20), Prowl (20), Rebirth (20), Rip (20), Shred (20), **Starfire** (20), Soothe Animal (22), Ferocious Bite (24), Rake (24), Remove Curse (24), Abolish Poison (26), Dash (26), Challenging Roar (28), Cower (28).
 
-**New ranks to buy:** Entangling Roots at 28; Healing Touch at 20, 26; Moonfire at 22, 28; Nature's Grasp at 28; Regrowth at 24, 30; Rejuvenation at 22, 28; Starfire at 26; Wrath at 22, 30.
+**New ranks to buy:** Entangling Roots at 28; Healing Touch at 20, 26; Moonfire at 22, 28; Nature's Grasp at 28; Regrowth at 24; Rejuvenation at 22, 28; Starfire at 26; Wrath at 22.
 
-**Talents:** 20-21 Nature's Majesty, 22 Nature's Splendor, 23-24 Genesis, 25-29 Improved Starfire, 30 Nature's Grace.
+**Talents:** 20-21 Nature's Majesty, 22 Nature's Splendor, 23-24 Improved Entangling Roots, 25-29 Vengeance.
 
-**Keys to set:** R = Starfire; 4 = Remove Curse (at 24); 3 = Abolish Poison (at 26); Shift+R = Travel Form (at 30).
+**Keys to set:** R = Starfire; 4 = Remove Curse (at 24); 3 = Abolish Poison (at 26).
 
 **Your keys in this stage:** Q Wrath, E Entangling Roots, R Starfire, Middle mouse Moonfire.
 
@@ -161,24 +161,25 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **If the fight goes wrong:** Below 35% of your health while the mob has more than 30% of its own: **Entangling Roots** on it and step out of its reach: a rooted mob still hits you if you stand next to it. While the roots hold, a **Starfire**. A mob with less left: finish it instead.
 
-- **Starfire** (20) is your biggest hit, a 3.5-second cast (3 seconds with all five points of **Improved Starfire**, 29) that the mob's hits push back. From 20 it does three quarters of your damage in the fight lab, **Wrath** almost none (2026-11-23).
-- **Improved Starfire** (25-29): **Starfire** casts 0.5 s faster and stuns the mob for 3 s 15% of the time.
+- **Starfire** (20) is your biggest hit, a 3-second cast with **Starlight Wrath** that the mob's hits do not push back (**Moon and Stars**). From 20 it does three quarters of your damage in the fight lab, **Wrath** almost none (2026-12-04).
+- **Vengeance** (25-29): your Arcane and Nature critical hits do double the bonus at 5 points.
 - **Nature's Majesty** (20-21): 4% more critical strike chance. **Nature's Splendor** (22): **Moonfire** burns 3 s longer.
-- **Nature's Grace** (30): a spell critical hit makes your casts and your global cooldown 10% faster for 3 s.
-- **Genesis** (23-24): **Moonfire**'s burn and your heals over time do 2% more a point. Small; its two points open the rows above.
+- **Improved Entangling Roots** (23-24, and its third point at 36): the roots hold through more of your damage, so you can cast while the mob is held.
 - **Omen of Clarity** (20) is a buff: keep it on, no key. **Cat Form** (20) is for the Feral build.
 - **Travel Form** (30) is the road between mobs.
 - **Insect Swarm** is a talent this build skips.
 
-*Fight lab, seconds per kill: 30 at level 20, 34 at level 30. Presses per kill at level 20: Starfire 3.2, Moonfire 1.1, Wrath 0.5.*
+*Fight lab, seconds per kill: 25 at level 20, 30 at level 29. Presses per kill at level 20: Starfire 3.3, Moonfire 1.0, Wrath 0.3.*
 
-## Levels 31-32: Eclipse's first points
+## Levels 30-31: Eclipse's first points
 
-**The trainer teaches:** Poised (32), Ravage (32), Track Humanoids (32).
+**The trainer teaches:** Tranquility (30), Travel Form (30).
 
-**New ranks to buy:** Healing Touch at 32.
+**New ranks to buy:** Regrowth at 30; Wrath at 30.
 
-**Talents:** 31-32 Eclipse.
+**Talents:** 30-31 Eclipse.
+
+**Keys to set:** Shift+R = Travel Form.
 
 **Your keys in this stage:** Q Wrath, E Entangling Roots, R Starfire, Middle mouse Moonfire.
 
@@ -190,17 +191,17 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **If the fight goes wrong:** Below 35% of your health while the mob has more than 30% of its own: **Entangling Roots** on it and step out of its reach: a rooted mob still hits you if you stand next to it. While the roots hold, a **Starfire**. A mob with less left: finish it instead.
 
-- **Eclipse** (31-33) takes 0.17 s off each charged **Starfire** at 1 point, 0.33 s at 2 and 0.5 s at 3.
+- **Eclipse** (30-32) takes 0.17 s off each charged **Starfire** at 1 point, 0.33 s at 2 and 0.5 s at 3.
 
-*Fight lab, seconds per kill: 36 at level 31. Presses per kill at level 31: Starfire 4.8, Moonfire 1.1, Wrath 0.5.*
+*Fight lab, seconds per kill: 31 at level 30. Presses per kill at level 30: Starfire 4.4, Moonfire 1.0, Wrath 0.3.*
 
-## Levels 33-39: Eclipse 3/3: Wrath, then Starfire
+## Levels 32-39: Eclipse 3/3: Wrath, then Starfire
 
-**The trainer teaches:** Frenzied Regeneration (36), Pounce (36).
+**The trainer teaches:** Poised (32), Ravage (32), Track Humanoids (32), Frenzied Regeneration (36), Pounce (36).
 
-**New ranks to buy:** Entangling Roots at 38; Healing Touch at 38; Hibernate at 38; Moonfire at 34; Nature's Grasp at 38; Regrowth at 36; Rejuvenation at 34; Starfire at 34; Wrath at 38.
+**New ranks to buy:** Entangling Roots at 38; Healing Touch at 32, 38; Hibernate at 38; Moonfire at 34; Nature's Grasp at 38; Regrowth at 36; Rejuvenation at 34; Starfire at 34; Wrath at 38.
 
-**Talents:** 33 Eclipse, 34 Vengeance, 35-38 Moonfury, 39 Vengeance.
+**Talents:** 32 Eclipse, 33 Nature's Grace, 34-35 Improved Starfire, 36 Improved Entangling Roots, 37-39 Genesis.
 
 **Your keys in this stage:** Q Wrath, E Entangling Roots, R Starfire, Middle mouse Moonfire.
 
@@ -213,9 +214,9 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **If the fight goes wrong:** Below 35% of your health while the mob has more than 30% of its own: **Entangling Roots** on it and step out of its reach: a rooted mob still hits you if you stand next to it. While the roots hold, a **Starfire**. A mob with less left: finish it instead.
 
-- **Vengeance** (34 and 39, then 55 and 57-58): your Arcane and Nature critical hits do more damage. **Moonfury** (35-38, then 41): 10% more Arcane and Nature damage at 5 points.
+- **Nature's Grace** (33): a spell critical hit makes your casts and your global cooldown 10% faster for 3 s. **Improved Starfire** (34-35): **Starfire** stuns the mob for 3 s 15% of the time. **Genesis** (37-39): **Moonfire**'s burn and your heals over time do 2% more a point.
 
-*Fight lab, seconds per kill: 38 at level 33, 39 at level 39. Presses per kill at level 33: Starfire 4.7, Wrath 2.5, Moonfire 1.2, Entangling Roots 0.1.*
+*Fight lab, seconds per kill: 32 at level 32, 36 at level 39. Presses per kill at level 32: Starfire 4.2, Wrath 2.4, Moonfire 1.0.*
 
 ## Levels 40-45: Moonkin Form
 
@@ -223,7 +224,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **New ranks to buy:** Healing Touch at 44; Moonfire at 40; Regrowth at 42; Rejuvenation at 40; Starfire at 42.
 
-**Talents:** 40 Moonkin Form, 41 Moonfury, 42-45 Nature's Focus.
+**Talents:** 40 Moonkin Form, 41 Heart of the Wild, 42-45 Nature's Focus.
 
 **Keys to set:** C = Innervate; Shift+Q = Moonkin Form; Shift+1 = Hurricane; F = Barkskin (at 44).
 
@@ -240,12 +241,12 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 **If the fight goes wrong:** Below 35% of your health while the mob has more than 30% of its own: **Entangling Roots** and step out of its reach. The tuned rules heal in no fight: a **Regrowth** means leaving **Moonkin Form** (no heal works in it) and 35% of your base mana to go back. If a pull goes wrong, heal anyway and go back in once you have half your health.
 
 - **Moonkin Form** (40): 360% more armor from your items, 3% more critical strike chance for your party or raid within 45 yards and **Omen of Clarity** twice as often. Going in costs 35% of your base mana each time, so you stay in it.
-- **Nature's Focus** (42-46): **Wrath** and **Starfire** ignore the mob's pushback 70% of the time at 5 points.
+- **Heart of the Wild** (41): 2% more Intellect. **Nature's Focus** (42-45, its fifth point at 59): **Wrath** ignores the mob's pushback up to 70% of the time (**Starfire** already does, with **Moon and Stars**).
 - **Hurricane** (40) is a channelled storm for packs. The fight lab fights one mob at a time and never casts it.
 - **Innervate** (40): mana for you after a run of hard pulls, or for a group's healer.
 - **Barkskin** (44): 20% less physical damage for 15 s, and the mob's hits no longer push your casts back. The form blocks only heals, so it works in **Moonkin Form**; the fight lab does not cast it.
 
-*Fight lab, seconds per kill: 37 at level 40, 32 at level 45. Presses per kill at level 40: Starfire 4.7, Wrath 2.5, Moonfire 1.1, Entangling Roots 0.1.*
+*Fight lab, seconds per kill: 32 at level 40, 30 at level 45. Presses per kill at level 40: Starfire 4.4, Wrath 2.2, Moonfire 1.1.*
 
 ## Levels 46-60: The same play to 60
 
@@ -253,7 +254,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **New ranks to buy:** Entangling Roots at 48, 58; Healing Touch at 50, 56, 60; Hibernate at 58; Hurricane at 50, 60; Moonfire at 46, 52, 58; Nature's Grasp at 48, 58; Regrowth at 48, 54, 60; Rejuvenation at 46, 52, 58, 60; Starfire at 50, 58, 60; Wrath at 46, 54.
 
-**Talents:** 46 Nature's Focus, 47-49 Reflection, 50-54 Naturalist, 55 Vengeance, 56 Genesis, 57-58 Vengeance, 59 Natural Shapeshifter, 60 Heart of the Wild.
+**Talents:** 46 Reflection, 47-51 Naturalist, 52-53 Reflection, 54-55 Genesis, 56-57 Nature's Reach, 58 Overgrowth, 59 Nature's Focus, 60 Natural Shapeshifter.
 
 **Your keys in this stage:** Q Wrath, E Entangling Roots, R Starfire, Mouse 5 Regrowth, Middle mouse Moonfire, Shift+Q Moonkin Form.
 
@@ -267,12 +268,13 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **If the fight goes wrong:** Below 35% of your health while the mob has more than 30% of its own: **Entangling Roots** and step out of its reach. The tuned rules heal in no fight: a **Regrowth** means leaving **Moonkin Form** (no heal works in it) and 35% of your base mana to go back. If a pull goes wrong, heal anyway and go back in once you have half your health.
 
-- **Reflection** (47-49): half your mana regeneration keeps going while you cast.
-- **Naturalist** (50-54): 10% more damage at 5 points.
-- **Vengeance** fills to 5 points at 55 and 57-58: your Arcane and Nature critical hits do double the bonus.
-- **Genesis**'s third point (56: **Moonfire**'s burn 6% stronger) and **Vengeance**'s last three (55, 57-58) end the damage talents. **Natural Shapeshifter** (59: shapeshifting costs 10% less mana) does something the fight lab cannot measure, and **Heart of the Wild** (60: 2% more Intellect) is the last point. The point at 56 was Ferocity until 2026-11-18, which only cheapens cat and bear attacks this build never uses; the point at 60 was **Gift of Nature** (your heals 2% stronger) until 2026-11-22, when the build stopped healing between fights.
+- **Reflection** (46, then 52-53): half your mana regeneration keeps going while you cast.
+- **Naturalist** (47-51): 10% more damage at 5 points.
+- **Genesis** (54-55): **Moonfire**'s burn 10% stronger at 5 points. **Nature's Reach** (56-57): 4% more chance to hit and 20% more range for your Balance spells.
+- **Overgrowth** (58): **Entangling Roots** holds up to two more mobs, worth something on trash and a pack, nothing in the fight lab's single pulls. **Nature's Focus**'s fifth point (59) and **Natural Shapeshifter** (60: shapeshifting costs 10% less mana) end the build.
+- The order moved on 2026-12-04 with client 1.60.1.71139's Balance rework: Improved Wrath became **Starlight Wrath**, Improved Moonfire became **Moon and Stars**, Moonfury left the tree and **Improved Starfire** is a stun of two points.
 
-*Fight lab, seconds per kill: 32 at level 46, 30 at level 50, 28 at level 60. Presses per kill at level 46: Starfire 4.3, Wrath 2.2, Moonfire 1.0.*
+*Fight lab, seconds per kill: 30 at level 46, 28 at level 50, 27 at level 60. Presses per kill at level 46: Starfire 4.0, Wrath 2.1, Moonfire 1.0.*
 
 ## Between fights
 
@@ -287,4 +289,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - Restoration levels as a cat with its raid healer's talents: [its level-by-level guide](restoration-by-level.md).
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-01: the stages are hand-kept in `_reference/data/level-guides/druid.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.70753) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-04: the stages are hand-kept in `_reference/data/level-guides/druid.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71139) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

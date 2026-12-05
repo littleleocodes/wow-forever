@@ -104,11 +104,11 @@ What this build casts per kill ([report](../fightlab/combat-daggers-raid.md), al
 
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
-| Melee | 6.4 | 7.4 | 8.0 | 7.9 | 7.4 | 12% |
-| Melee (off-hand) | 5.8 | 6.8 | 7.4 | 7.5 | 6.9 | 6% |
-| Mutilate | 0.0 | 0.0 | 2.7 | 2.9 | 2.8 | 21% |
-| Eviscerate | 0.5 | 0.7 | 1.5 | 1.7 | 1.8 | 28% |
-| Shank | 0.0 | 1.7 | 1.8 | 1.8 | 1.8 | 1% |
+| Melee | 6.4 | 7.4 | 8.0 | 8.2 | 7.6 | 12% |
+| Melee (off-hand) | 5.8 | 6.8 | 7.5 | 7.7 | 7.1 | 6% |
+| Mutilate | 0.0 | 0.0 | 2.7 | 3.0 | 2.9 | 18% |
+| Eviscerate | 0.5 | 0.7 | 1.5 | 1.8 | 1.9 | 29% |
+| Shank | 0.0 | 1.7 | 1.8 | 1.9 | 1.8 | 1% |
 | Garrote | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 12% |
 | Riposte | 0.0 | 0.0 | 0.0 | 0.0 | 0.9 | 3% |
 | Cold Blood | 0.0 | 0.1 | 0.1 | 0.1 | 0.1 | 0% |

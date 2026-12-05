@@ -96,19 +96,18 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `afflicti
 
 Single-target leveling fights against normal mobs of your level with a Voidwalker: the pet runs in and meets the mob halfway, Torments it every 5 s, and holds it until your threat passes 130% of its own (it takes the mob back once its threat passes yours by 10%). You cast Corruption, Bane of Agony, Siphon Life and Immolate, channel Wrack once the DoTs are up, fill with Shadow Bolt while mana is plentiful and the wand otherwise, Drain Life when hurt, Life Tap when low on mana, Fear or Death Coil a mob that reaches you. Between fights: 2 s loot, 6 s travel, Life Tap back to 70% mana, Consume Shadows or Health Funnel for the pet, food only below 55% health, a 10-12 s re-summon after a pet death; a death costs 90 s.
 
-**Tuned rules** (`fightlab/rotation_opt.py`, 2026-11-16, on top of the priority below): never cast Shadow Bolt; Wrack only above 30% mana; never cast Fear. Together +10.2% time per kill saved for `affliction-open-leveling` (level-weighted, a third seed of 3000 fights per level).
+**Tuned rules** (`fightlab/rotation_opt.py`, 2026-12-04, on top of the priority below): drop the rules on Wrack. Together +2.8% time per kill saved for `affliction-open-leveling` (level-weighted, a third seed of 3000 fights per level).
 
 What this build casts per kill ([report](../fightlab/affliction-leveling.md), all leveling builds: [leveling rotations](../rotation.md)):
 
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
-| Wand | 7.6 | 9.8 | 12.8 | 13.8 | 12.8 | 26% |
+| Wand | 7.6 | 9.8 | 12.5 | 13.6 | 12.6 | 26% |
 | Torment | 3.4 | 4.4 | 5.3 | 5.6 | 5.3 | 0% |
-| Corruption | 1.0 | 1.0 | 1.3 | 1.4 | 1.2 | 20% |
+| Corruption | 1.0 | 1.0 | 1.3 | 1.4 | 1.2 | 19% |
 | Bane of Agony | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 26% |
 | Siphon Life | 0.0 | 1.0 | 1.0 | 1.0 | 1.0 | 11% |
-| Immolate | 1.0 | 0.9 | 0.8 | 0.7 | 0.7 | 10% |
-| Death Coil | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
+| Immolate | 1.0 | 0.9 | 0.9 | 0.7 | 0.8 | 10% |
 
 ## Notes
 

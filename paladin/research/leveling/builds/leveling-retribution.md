@@ -105,10 +105,10 @@ What this build casts per kill ([report](../fightlab/ret-dps.md), all leveling b
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
 | Melee | 4.0 | 4.5 | 5.4 | 5.7 | 6.4 | 38% |
-| Judgement | 1.7 | 2.1 | 2.5 | 2.6 | 2.9 | 23% |
+| Judgement | 1.7 | 2.2 | 2.5 | 2.7 | 2.9 | 23% |
 | Holy Strike | 1.6 | 1.8 | 2.1 | 2.2 | 2.5 | 18% |
 | Seal of Command | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 20% |
-| Hammer of Justice | 0.3 | 0.4 | 0.4 | 0.4 | 0.5 | 0% |
+| Hammer of Justice | 0.3 | 0.3 | 0.4 | 0.4 | 0.4 | 0% |
 
 ## Notes
 

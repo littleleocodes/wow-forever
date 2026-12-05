@@ -99,7 +99,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 - **Blessing of Might** (4) on yourself, always.
 
-*Fight lab, seconds per kill: 18 at level 4. Presses per kill at level 4: Melee 4.1, Judgement 1.3, Seal of Righteousness 1.0, Shield block 0.2.*
+*Fight lab, seconds per kill: 17 at level 4. Presses per kill at level 4: Melee 4.1, Judgement 1.3, Seal of Righteousness 1.0, Shield block 0.2.*
 
 ## Levels 6-9: Holy Strike
 
@@ -148,11 +148,11 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Lay on Hands** (10) is a full heal for emergencies. **Blessing of Protection** (10) and **Blessing of Freedom** (18) are tools for a bad pull, not rotation.
 - Buy the next rank of the defensive spells on your bars too: **Divine Protection** at 18 (8 seconds instead of 6), **Blessing of Protection** at 24 and 38 (8, then 10 seconds), **Lay on Hands** at 30 and 50 and **Divine Shield** at 50.
 
-*Fight lab, seconds per kill: 20 at level 10, 25 at level 19. Presses per kill at level 10: Melee 4.8, Judgement 1.7, Holy Strike 1.5, Seal of Fury 1.0, Shield block 0.3.*
+*Fight lab, seconds per kill: 20 at level 10, 24 at level 19. Presses per kill at level 10: Melee 4.8, Judgement 1.7, Holy Strike 1.5, Seal of Fury 1.0, Shield block 0.3.*
 
 ## Levels 20-24: Templar's Bulwark
 
-**The trainer teaches:** Blessing of Kings (20), Consecration (20), Exorcism (20), Flash of Light (20), Voice of Truth (20), Concentration Aura (22), Seal of Justice (22), Turn Undead (24).
+**The trainer teaches:** Blessing of Kings (20), Consecration (20), Exorcism (20), Flash of Light (20), Concentration Aura (22), Seal of Justice (22), Turn Undead (24).
 
 **New ranks to buy:** Blessing of Protection at 24; Hammer of Justice at 24; Holy Light at 22; Holy Strike at 20.
 
@@ -228,7 +228,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - From 34, **Divine Shield** replaces **Divine Protection** as your bubble: longer, and it takes the same key.
 - This build takes no **Seal of Command**: with a shield the Protection list stays on **Seal of Fury**.
 
-*Fight lab, seconds per kill: 29 at level 30, 33 at level 40, 32 at level 43. Presses per kill at level 30: Melee 6.8, Shield block 2.7, Judgement 2.4, Holy Strike 1.9, Holy Shield 1.9, Seal of Fury 1.0, Swift Judgement 0.4.*
+*Fight lab, seconds per kill: 28 at level 30, 32 at level 40, 32 at level 43. Presses per kill at level 30: Melee 6.7, Shield block 2.8, Judgement 2.4, Holy Strike 1.9, Holy Shield 1.9, Seal of Fury 1.0, Swift Judgement 0.4.*
 
 ## Levels 44-48: Hammer of Wrath, left out
 
@@ -255,7 +255,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Hammer of Wrath** (44): the tuned rules of 2026-11-06 never cast it (about 2% faster kills without it). Use it on a mob that runs.
 - **Sacred Arbiter** (46) makes **Holy Strike** hit 20% harder and refresh your judgements on the mob.
 
-*Fight lab, seconds per kill: 32 at level 44. Presses per kill at level 44: Melee 8.6, Judgement 3.5, Shield block 3.3, Holy Strike 2.4, Holy Shield 2.1, Seal of Fury 1.0, Swift Judgement 0.5.*
+*Fight lab, seconds per kill: 31 at level 44. Presses per kill at level 44: Melee 8.5, Judgement 3.5, Shield block 3.4, Holy Strike 2.4, Holy Shield 2.1, Seal of Fury 1.0, Swift Judgement 0.5.*
 
 ## Levels 49-55: Righteous Fury pays
 
@@ -283,7 +283,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Reckoning** (52-55 and 57): a block or a critical hit taken can store an extra attack, up to 4, released with your next swing. Nothing to press.
 - **Holy Wrath** (50) only works on Undead and Demons, like **Exorcism**.
 
-*Fight lab, seconds per kill: 34 at level 49, 32 at level 50, 34 at level 55. Presses per kill at level 49: Melee 9.4, Judgement 3.8, Shield block 3.6, Holy Strike 2.6, Holy Shield 2.3, Seal of Fury 1.0, Swift Judgement 0.5.*
+*Fight lab, seconds per kill: 33 at level 49, 32 at level 50, 33 at level 55. Presses per kill at level 49: Melee 9.3, Judgement 3.8, Shield block 3.6, Holy Strike 2.6, Holy Shield 2.2, Seal of Fury 1.0, Swift Judgement 0.5.*
 
 ## Levels 56-60: Shieldsworn and Iron Creed
 
@@ -308,7 +308,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Iron Creed** (58-60): each **Holy Strike** cuts your damage taken for 6 seconds, only while **Righteous Fury** is on.
 - Q comes up more often from 56: keep pressing it whenever it is ready.
 
-*Fight lab, seconds per kill: 33 at level 56, 32 at level 60. Presses per kill at level 56: Melee 8.7, Holy Strike 3.8, Judgement 3.6, Shield block 3.3, Holy Shield 2.1, Reckoning 1.2, Seal of Fury 1.0, Swift Judgement 0.5.*
+*Fight lab, seconds per kill: 33 at level 56, 32 at level 60. Presses per kill at level 56: Melee 8.8, Holy Strike 3.8, Judgement 3.6, Shield block 3.3, Holy Shield 2.0, Reckoning 1.2, Seal of Fury 1.0, Swift Judgement 0.5.*
 
 ## Between fights
 
@@ -324,4 +324,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - Dungeons on the way: you can tank them. **Seal of Fury**'s judgement taunts, and **Righteous Fury** adds threat.
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-01: the stages are hand-kept in `_reference/data/level-guides/paladin.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.70753) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-04: the stages are hand-kept in `_reference/data/level-guides/paladin.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71139) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

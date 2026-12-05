@@ -16,7 +16,7 @@ What a Survival hunter presses from level 1 to 60, stage by stage, as the traine
 | 16-19 | **Immolation Trap** under your feet burns the mob. **Mongoose Bite** lights up after a dodge. |
 | 20-25 | **Freezing Trap** holds a second mob. Nothing new in a one-mob fight. |
 | 26-29 | **Rapid Fire** at the pull: your swings are 40% faster for 15 seconds. |
-| 30-39 | **Lacerate** is a bleed for when your mana is full. **Feign Death** is the exit. **Aspect of the Beast** replaces the Monkey. |
+| 30-39 | **Feign Death** is the exit. **Aspect of the Beast** replaces the Monkey. |
 | 40-53 | The points go to Marksmanship, **Lightning Reflexes** and the aspect until **Strider Kick** at 54. Buy every new rank. |
 | 54-60 | **Strider Kick**: a weapon hit on an 8-second cooldown. Like **Raptor Strike**, it waits for the finish. |
 
@@ -34,7 +34,6 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 | F | Escape | — | — | — | — | — | — | **Feign Death** | Feign Death | Feign Death |
 | Mouse 5 | Thumb reaction: lights up after a dodge | — | — | — | **Mongoose Bite** | Mongoose Bite | Mongoose Bite | Mongoose Bite | Mongoose Bite | Mongoose Bite |
 | Mouse 4 | Thumb: the pull; the macro also starts your swings | — | **Serpent Sting** | Serpent Sting | Serpent Sting | Serpent Sting | Serpent Sting | Serpent Sting | Serpent Sting | Serpent Sting |
-| 1 | The bleed when your mana is full | — | — | — | — | — | — | **Lacerate** | Lacerate | Lacerate |
 | 2 | A second mob, before the pull | — | — | — | — | **Freezing Trap** | Freezing Trap | Freezing Trap | Freezing Trap | Freezing Trap |
 | 3 | The pet's heal | — | — | **Mend Pet** from 12 | Mend Pet | Mend Pet | Mend Pet | Mend Pet | Mend Pet | Mend Pet |
 | 4 | One shot as the mob comes | **Auto Shot** | Auto Shot | Auto Shot | Auto Shot | Auto Shot | Auto Shot | Auto Shot | Auto Shot | Auto Shot |
@@ -211,17 +210,17 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 *Fight lab, seconds per kill: 18 at level 26. Presses per kill at level 26: Claw 5.0, Melee (off-hand) 3.4, Melee 2.7, Growl 2.0, Auto Shot 1.2, Bite 1.1, Serpent Sting 1.0, Raptor Strike 0.7, Immolation Trap 0.5.*
 
-## Levels 30-39: Lacerate, Feign Death, Aspect of the Beast
+## Levels 30-39: Feign Death, Aspect of the Beast
 
-**The trainer teaches:** Aspect of the Beast (30), Dash (30), Dive (30), Feign Death (30), **Lacerate** (30), Prowl (30), Thunderstomp (30), Enchanted Flare (32), Flare (32), Track Demons (32), Explosive Trap (34), Viper Sting (36).
+**The trainer teaches:** Aspect of the Beast (30), Dash (30), Dive (30), Feign Death (30), Prowl (30), Thunderstomp (30), Flare (32), Track Demons (32), Explosive Trap (34), Viper Sting (36).
 
 **New ranks to buy:** Arcane Shot at 36; Immolation Trap at 36; Mend Pet at 36; Mongoose Bite at 30; Raptor Strike at 32; Scare Beast at 30; Serpent Sting at 34; Wing Clip at 38.
 
 **Talents:** 30 Resourcefulness, 31 Survival Tactics, 32 Resourcefulness, 33-34 Survivalist's Discipline, 35-39 Lethal Attacks.
 
-**Keys to set:** F = Feign Death; 1 = Lacerate; Shift+R = Explosive Trap (at 34).
+**Keys to set:** F = Feign Death; Shift+R = Explosive Trap (at 34).
 
-**Your keys in this stage:** Q Raptor Strike, R Immolation Trap, F Feign Death, Mouse 5 Mongoose Bite, Mouse 4 Serpent Sting, 1 Lacerate, 3 Mend Pet, C Rapid Fire.
+**Your keys in this stage:** Q Raptor Strike, R Immolation Trap, F Feign Death, Mouse 5 Mongoose Bite, Mouse 4 Serpent Sting, 3 Mend Pet, C Rapid Fire.
 
 **What to press**, top to bottom:
 
@@ -229,9 +228,8 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 2. **Rapid Fire** at the pull when it is ready.
 3. **Raptor Strike** once the mob is below 20% of its health. It replaces your next swing and costs no global cooldown.
 4. **Mongoose Bite** when it lights up, after you dodge.
-5. **Lacerate** while the mob has more than half its health and you have 80% of your mana or more.
-6. **Immolation Trap** at your feet while the mob has more than 40% of its health.
-7. Melee in between.
+5. **Immolation Trap** at your feet while the mob has more than 40% of its health.
+6. Melee in between.
 
 **If the fight goes wrong:** **Mend Pet** when the pet drops below a third of its health. A pull gone wrong: **Feign Death**, and the mobs go for the pet or home.
 
@@ -240,17 +238,17 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Survivalist's Discipline** (33-34) cuts the trap's cooldown by 40%. **Lethal Attacks** (35-39): 5% more crit.
 - **Counterattack** and **Deterrence** belong to other builds. This one does not take them. **Strider Kick** comes at 54.
 
-*Fight lab, seconds per kill: 19 at level 30, 21 at level 39. Presses per kill at level 30: Claw 5.3, Melee (off-hand) 4.0, Melee 3.2, Growl 2.3, Bite 1.2, Auto Shot 1.2, Serpent Sting 1.0, Raptor Strike 0.8, Immolation Trap 0.5, Lacerate 0.4.*
+*Fight lab, seconds per kill: 19 at level 30, 21 at level 39. Presses per kill at level 30: Claw 5.4, Melee (off-hand) 4.0, Melee 3.3, Growl 2.3, Bite 1.3, Auto Shot 1.2, Serpent Sting 1.0, Raptor Strike 0.8, Immolation Trap 0.5.*
 
 ## Levels 40-53: Nothing new to press
 
 **The trainer teaches:** Aspect of the Pack (40), Track Giants (40), Volley (40), Aspect of the Wild (46), Track Dragonkin (50).
 
-**New ranks to buy:** Arcane Shot at 44, 52; Explosive Trap at 44; Freezing Trap at 40; Immolation Trap at 46; Lacerate at 40, 50; Mend Pet at 44, 52; Mongoose Bite at 44; Raptor Strike at 40, 48; Scare Beast at 46; Serpent Sting at 42, 50.
+**New ranks to buy:** Arcane Shot at 44, 52; Explosive Trap at 44; Freezing Trap at 40; Immolation Trap at 46; Mend Pet at 44, 52; Mongoose Bite at 44; Raptor Strike at 40, 48; Scare Beast at 46; Serpent Sting at 42, 50.
 
 **Talents:** 40-42 Careful Aim, 43-47 Lightning Reflexes, 48-49 Improved Stings, 50-51 Efficiency, 52 Improved Stings, 53 Survival Tactics.
 
-**Your keys in this stage:** Q Raptor Strike, R Immolation Trap, F Feign Death, Mouse 5 Mongoose Bite, Mouse 4 Serpent Sting, 1 Lacerate, 3 Mend Pet, C Rapid Fire.
+**Your keys in this stage:** Q Raptor Strike, R Immolation Trap, F Feign Death, Mouse 5 Mongoose Bite, Mouse 4 Serpent Sting, 3 Mend Pet, C Rapid Fire.
 
 **What to press**, top to bottom:
 
@@ -258,9 +256,8 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 2. **Rapid Fire** at the pull when it is ready.
 3. **Raptor Strike** once the mob is below 20% of its health. It replaces your next swing and costs no global cooldown.
 4. **Mongoose Bite** when it lights up, after you dodge.
-5. **Lacerate** while the mob has more than half its health and you have 80% of your mana or more.
-6. **Immolation Trap** at your feet while the mob has more than 40% of its health.
-7. Melee in between.
+5. **Immolation Trap** at your feet while the mob has more than 40% of its health.
+6. Melee in between.
 
 **If the fight goes wrong:** **Mend Pet** when the pet drops below a third of its health. A pull gone wrong: **Feign Death**.
 
@@ -268,19 +265,19 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Efficiency** (50-51): your shots, stings and strikes 6% cheaper. **Improved Stings** (52): its third point, **Serpent Sting** 20% stronger. **Survival Tactics** (53): its second point, +10% chance to hit with your traps and **Feign Death**.
 - **Explosive Trap** (34) replaces **Immolation Trap** when two or more mobs stand at your feet: they share the cooldown.
 
-*Fight lab, seconds per kill: 21 at level 40, 22 at level 50, 22 at level 53. Presses per kill at level 40: Claw 5.8, Melee (off-hand) 4.8, Melee 4.0, Growl 2.7, Bite 1.6, Auto Shot 1.2, Serpent Sting 1.0, Immolation Trap 1.0, Raptor Strike 0.8, Lacerate 0.1.*
+*Fight lab, seconds per kill: 21 at level 40, 22 at level 50, 22 at level 53. Presses per kill at level 40: Claw 5.8, Melee (off-hand) 4.8, Melee 4.0, Growl 2.7, Bite 1.6, Auto Shot 1.2, Serpent Sting 1.0, Immolation Trap 1.0, Raptor Strike 0.8.*
 
 ## Levels 54-60: Strider Kick
 
 **The trainer teaches:** Tranquilizing Shot (60).
 
-**New ranks to buy:** Arcane Shot at 60; Explosive Trap at 54; Freezing Trap at 60; Immolation Trap at 56; Lacerate at 60; Mend Pet at 60; Mongoose Bite at 58; Raptor Strike at 56; Serpent Sting at 58, 60; Wing Clip at 60.
+**New ranks to buy:** Arcane Shot at 60; Explosive Trap at 54; Freezing Trap at 60; Immolation Trap at 56; Mend Pet at 60; Mongoose Bite at 58; Raptor Strike at 56; Serpent Sting at 58, 60; Wing Clip at 60.
 
 **Talents:** 54 Strider Kick, 55-57 Efficiency, 58-59 Careful Aim, 60 Trueshot Aura.
 
 **Keys to set:** Middle mouse = Strider Kick.
 
-**Your keys in this stage:** Q Raptor Strike, R Immolation Trap, F Feign Death, Mouse 5 Mongoose Bite, Mouse 4 Serpent Sting, 1 Lacerate, 3 Mend Pet, C Rapid Fire, Middle mouse Strider Kick.
+**Your keys in this stage:** Q Raptor Strike, R Immolation Trap, F Feign Death, Mouse 5 Mongoose Bite, Mouse 4 Serpent Sting, 3 Mend Pet, C Rapid Fire, Middle mouse Strider Kick.
 
 **What to press**, top to bottom:
 
@@ -289,9 +286,8 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 3. **Raptor Strike** once the mob is below 20% of its health. It replaces your next swing and costs no global cooldown.
 4. **Mongoose Bite** when it lights up, after you dodge.
 5. **Strider Kick** once the mob is below 20% of its health, when it is ready.
-6. **Lacerate** while the mob has more than half its health and you have 80% of your mana or more.
-7. **Immolation Trap** at your feet while the mob has more than 40% of its health.
-8. Melee in between.
+6. **Immolation Trap** at your feet while the mob has more than 40% of its health.
+7. Melee in between.
 
 **If the fight goes wrong:** **Mend Pet** when the pet drops below a third of its health. A pull gone wrong: **Feign Death**.
 
@@ -299,7 +295,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Efficiency** (55-57) makes your strikes and stings cheaper, 12% at four points. **Careful Aim** (58-59): its fourth and fifth points, attack power from all of your Intellect. **Trueshot Aura** (60): 20 ranged attack power for you and your party.
 - **Explosive Trap** (34) replaces **Immolation Trap** when two or more mobs stand at your feet: they share the cooldown.
 
-*Fight lab, seconds per kill: 23 at level 54, 23 at level 60. Presses per kill at level 54: Claw 5.9, Melee (off-hand) 4.9, Melee 4.3, Growl 2.9, Bite 1.6, Auto Shot 1.2, Serpent Sting 1.0, Immolation Trap 1.0, Strider Kick 1.0, Raptor Strike 0.7, Lacerate 0.2, Mongoose Bite 0.1.*
+*Fight lab, seconds per kill: 23 at level 54, 23 at level 60. Presses per kill at level 54: Claw 5.9, Melee (off-hand) 4.9, Melee 4.3, Growl 2.9, Bite 1.6, Auto Shot 1.2, Serpent Sting 1.0, Immolation Trap 1.0, Strider Kick 1.0, Raptor Strike 0.7, Mongoose Bite 0.1.*
 
 ## Between fights
 
@@ -314,4 +310,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - Marksmanship, Beast Mastery and Beast-Marks are the ranged hunters: [Marksmanship](marksmanship-by-level.md), [Beast Mastery](beast-mastery-by-level.md), [Beast-Marks](beast-marks-by-level.md).
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-01: the stages are hand-kept in `_reference/data/level-guides/hunter.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.70753) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-04: the stages are hand-kept in `_reference/data/level-guides/hunter.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71139) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

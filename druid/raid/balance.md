@@ -2,62 +2,61 @@
 
 [Druid](../README.md) > [Raid (group)](README.md) > Balance
 
-> **Balance was reworked in the game on 2026-11-25: this page shows the game before it and is redone at the next update.**
+**[Balance — Raid (34/0/17)](../research/raid/builds/balance-moonkin-sim-raid.md)** (34/0/17) — [open the talent tree](https://talentsforever.com/druid/60/5532221115001321--055313-12)
 
-**[Balance — Raid](../research/raid/builds/balance-eclipse-preset-raid.md)** (38/0/13) — [open the talent tree](https://talentsforever.com/druid/60/5232220115501351--5053-12)
+**Points with no effect on a boss:** **Dreamstate** (2; in a raid your Innervate goes to a healer, and this gives you its effect as well; the simulator casts Innervate only on yourself): no more useful legal talent was found for its points.
 
-**Points with no effect on a boss:** **Nature's Focus** (5) is a tier point for **Naturalist**.
+**Taken for raid utility:** **Improved Entangling Roots** (1) changes nothing the raid simulator measures: it is there for interrupt; **Natural Shapeshifter** (1) changes nothing the raid simulator measures: it is there for mana; **Subtlety** (3) changes nothing the raid simulator measures: it is there for threat.
 
-> 🔬 Derived build: the community simulator's own preset talents (Moonkin), raced against this project's builds in a full raid, where they came out ahead; it beat the hand-made build (Balance — Moonkin / Nature's Grace). A model of the beta, to check at launch.
+> 🔬 Derived build: the community simulator's own preset talents (Moonkin), raced against this project's builds in a full raid, where they came out ahead. A model of the beta, to check at launch.
 
 ## How to play
 
 **Press the first one that is ready**, top to bottom:
 
 1. **Moonfire** and **Insect Swarm**: keep them on the target
-2. **Starfire** when Eclipse is active and either you have 2 or more stacks of Eclipse or you are not already casting Starfire
-3. **Wrath**
-
-**Wrath** is your filler: cast it whenever nothing above is ready.
+2. **Wrath**
+3. **Starfire** when Eclipse is active and either you have 2 or more stacks of Eclipse or you are not already casting Starfire
 
 **Advanced: your cooldowns and extras.** Once the list above feels easy, add these:
 
-- **Innervate**: when you run out of mana (needed in about 3 of 10 fights)
+- **Moonfire**: in the last 2.5 seconds of the fight, when there is no time left for another **Starfire**
+- **Innervate**: when you run out of mana (needed in about 2 of 10 fights)
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
 ## Why this rotation
 
-Balance was reworked in a later patch; this page reflects game build 71037. The rotation weaves **Wrath** to trigger **Eclipse** for **Starfire**, keeping **Moonfire** and **Insect Swarm** up: about two **Starfire** to one **Wrath**. A full guide follows the next data update.
+The simulator's own Balance rotation on the simulator's Moonkin build: start two **Wrath** casts before the pull, keep **Moonfire** and **Insect Swarm** on the boss, cast **Starfire** while **Eclipse** has a charge and **Wrath** otherwise, about three **Starfire** to two **Wrath**. In the last 2.5 seconds, an instant **Moonfire**.
 
 **Why it works**
 
-- **Moonkin Form** for the whole fight: it gives all party or raid members within 45 yards 3% spell critical strike chance and doubles how often **Omen of Clarity** makes your next spell free. You cannot heal while in the form.
-- **Moonfire** whenever it is off the boss, then **Insect Swarm** whenever it is off: 13 and 12 casts a fight, 16% and 15% of your damage. Recast each one when it runs out, not before: recasting a running one throws away the ticks it had left.
-- **Starfire** while **Eclipse** is up: your **Wrath** casts build it, and the list casts **Starfire** for as long as it lasts. 44 casts a fight, 55% of your damage.
-- **Wrath** fills every other gap and is the cast you start before the pull: 25 casts a fight, 14% of your damage.
-- **Innervate** when your mana runs low: in a full raid, with Blessing of Wisdom and Mana Spring, about one fight in three.
+- **Moonkin Form** for the whole fight: it gives all party or raid members within 45 yards 3% spell critical strike chance. You cannot heal while in the form.
+- **Wrath** first: the rotation starts two before the pull, timed so the first lands as the fight begins, because each landed **Wrath** gives **Eclipse** 2 charges (up to 4, for 15 seconds) and each charge makes one **Starfire** faster.
+- **Moonfire** whenever it has fallen off the boss, then **Insect Swarm** whenever it has fallen off, while more than 8 seconds of the fight are left: 14 and 11.5 casts a fight, 16% and 15% of your damage. Recast each one when it runs out, not before: recasting a running one throws away the ticks it had left.
+- **Starfire** while **Eclipse** has a charge left after the cast you are in: 44 casts a fight, 52% of your damage.
+- **Wrath** fills every other gap, and it goes first when **Moonfire** or **Insect Swarm** would run out during the cast, so the landing **Wrath** renews **Eclipse** before you recast the damage over time: 28 casts a fight, 17% of your damage.
 
 **Caveats**
 
 - Moving: **Starfire** needs 3 seconds standing still. Refresh **Insect Swarm** or **Moonfire** while you move, then go back to **Starfire**.
-- Damage taken pushes your casts back. **Nature's Focus** gives you a 14% chance a point (70% at 5 points) to ignore each push, and **Barkskin** (1-minute cooldown) stops pushback for 15 seconds without slowing your casts as it did in Classic: press it when the raid is taking damage.
+- Damage taken pushes your casts back, and this build has no **Nature's Focus**: press **Barkskin** (1-minute cooldown, no pushback for 15 seconds) when the raid is taking damage. The alternative below keeps all five points of that talent for 0.6% less damage.
+- Five of the build's points do nothing on a boss: **Improved Entangling Roots** (Roots resists pushback), **Subtlety** 3 (less threat from your spells) and **Natural Shapeshifter** (cheaper shapeshifts). On trash they keep a Roots cast going under hits, your threat lower and your mana for a form change.
+- **Dreamstate** 2 does nothing in the simulator, which casts **Innervate** only on yourself (0.2 times a fight). In a raid your **Innervate** goes to a healer, and **Dreamstate** gives you its effect as well.
 
 **When to change it**
 
-- When the boss will die before a 3-second **Starfire** can land, cast an instant **Moonfire** instead: its first hit lands at once.
-- In the last 10 seconds of a fight, skip a new **Insect Swarm**: most of its ticks would land on nothing.
-- On four or more enemies the list casts **Hurricane**: it hits every enemy in the area each second for 10 seconds.
-- If you end fights with mana to spare, your raid may want **Innervate** on a healer instead: it works on any target.
+- In the last 2.5 seconds of a fight, cast **Moonfire**: its first hit lands at once, where a **Starfire** would not finish.
+- In the last 8 seconds, recast neither **Moonfire** nor **Insect Swarm** for their ticks: most would land on nothing.
+- On several enemies the list casts **Hurricane**: on 5 or more, on 3 or more with under 14 seconds left, and on 4 once **Moonfire** and **Insect Swarm** tick on every one; below that it keeps up to four **Moonfire** and **Insect Swarm** at once.
+- If you end fights with mana to spare, give your **Innervate** to a healer: with **Dreamstate** you get its effect as well.
 
 ## Talents
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
-| Balance | 38 | Improved Wrath 5, Genesis 2, Moonglow 3, Improved Moonfire 2, Nature's Majesty 2, Nature's Reach 2, Nature's Splendor 1, Insect Swarm 1, Vengeance 5, Improved Starfire 5, Nature's Grace 1, Eclipse 3, Moonfury 5, Moonkin Form 1 |
-| Restoration | 13 | Nature's Focus 5 (tier point: needed to reach Naturalist), Naturalist 5, Reflection 3 |
-
-A talent marked as a tier point measures nothing in the simulator's raid fight; the build holds it for the tier it opens (or the talent it is needed for).
+| Balance | 34 | Starlight Wrath 5, Genesis 5, Moonglow 3, Moon and Stars 2, Nature's Majesty 2, Nature's Reach 2, Improved Entangling Roots 1, Nature's Splendor 1, Insect Swarm 1, Vengeance 5, Nature's Grace 1, Eclipse 3, Dreamstate 2, Moonkin Form 1 |
+| Restoration | 17 | Heart of the Wild 5, Naturalist 5, Reflection 3, Natural Shapeshifter 1, Subtlety 3 |
 
 ## The numbers
 
@@ -65,11 +64,11 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 
 | Setting | DPS |
 |---|---|
-| Full raid, 3-minute fight (every raid buff and debuff: what this page ranks on) | 828 |
+| Full raid, 3-minute fight (every raid buff and debuff: what this page ranks on) | 879 |
 
 **Gear: the three lists** (each list's own set for this build, chosen in a full raid in the community simulator; each item opens its Wowhead page):
 
-**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 693; True Pre-BiS 828 (+19.5% over Easy Pre-BiS); True BiS 828 (+19.4% over Easy Pre-BiS).
+**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 737; True Pre-BiS 879 (+19.3% over Easy Pre-BiS); True BiS 880 (+19.4% over Easy Pre-BiS).
 
 #### Easy Pre-BiS
 
@@ -295,20 +294,16 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 
 *3 of them are close calls: when made, the chosen set led the next one by less than 0.2%, inside the simulations' noise, so either is as good.*
 
-**Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Easy Pre-BiS: [full raid](https://wowsims.com/forever/druid/balance/#eJzEU0FIVF0Uft+9b+adOco/4/1lel5c2JDTNKC8eeNDy8U8XUUoSBBFK7UwhQRhWrhUWmglauEirUVUCwksiBbaJioCW9WqtdjCQAwTCiqiuE+HqL30Le659/vO4TvnwuE6QgouGpBDLwYxgjFgErgDqOpIEkZqg563yUlV6TI79H0J7vb/7NDlR3BvhSzpyjBL2jjLDn29VuN+ATv0fBbup3aW9OoC2/TmNjhOOwOmzqYbM2BJP/tY0ng/S5odZpsmd1Icp6lh92bIDk3NwN1qZ5t+PETmUGp1KLd1sWf6Lq5CriwmFyA2Oh7A2biXnBqaHtrGymKyk6J+EeKpSHtB0fd9r1AIAq/gBYWmpiAIiqsCb0XVungiOMt1nMr/R1LJdVg6xpLRYgItd2cS7HCsqdAclJWtxTFLndN9fFqf4iPqMKt8imJKnLA0cZztYptX5pp8kqQS/ZZ2OMay1WvknMr+Tbd4jRG1Wx1lFr2yjrNNH99DpXUtVxlv37Sx2RV1s9mlXJ3m6gwz+Sbz+kvovajqtY6GiP8xhFG/TUB16pBbVcCJxzDUs88u53SW0/laiqnEiwppbBiFXYsdGNO5bkPSXLdKaGfvU1z5QaxiW5wfl1aE5rA/rm0WbGUmZMIw1thAWFMR6xbmDV6XDg5EeFfy14RrN5Tyy8L6J7gUVm77iuzSvvkcjc6T98OOPSLsNcs6j+hhrZXykpYPdNb/3mkPbQhxHD04g0GMYBSj4tcAkLCDBA==); True Pre-BiS: [full raid](https://wowsims.com/forever/druid/balance/#eJzEU0FIVF0Ufue+O3PPHJ1/nveX6XlxYUNO0wPlvTc+tFzMc1YRChJELc1CFAoEW9jOVkaFFEihBUW1kCgXIaFtgoSw3SxKqk1ihMEjmYI2reK+mSFqL32Le+79vnP4zrlwqA3BAhs6oAAjMA6TMANwGeAegGyOJaalPlB3OQqrSV0kgW+jtF39nwRu3wJ7MSSOH6I0cbxdsUjguyhtPy6TwKsLYH/rJ4Hvo7T9sZ84vonSJPDVSqZWvlnL5HizYhHH9WUgjs8qFpl4/TwJ/HwH7N1+MojjcsXKHbA2Jgpfzw3P3YcrYK4tZRaB7Qw8ArHzIHNtYm6iCmtLmTLGXUMIz1nWDYq+77ueFwSu5wZeV1cQBMUNBhXWtM1WGOWpjSznPzSluQ2GSpBJ0KMDrg7lUiQo0eV1B1OSK3bEkGfUaTqpTtAheZCkY2FCsmOGQkoSL/a5U9TiZNCUbNRQghJk9rqdVJD5v+ketzOmatVxZtGdUkniuPsJZFa1UpP29nUb0WDcTTQobZWl5hwR+jrzxjqoepTtSsVDJP8YQqs/Z0GWVUi9MqDUU9DUix82FVSesk4rJmTqZYPUNgRezeI7aNP5IU3i/JBMKVH/FNv8wjagys5eMo0Y3eFoUnFiZORmzZRmjJmxsKUhti0uaLwu7R+LsVnyt5jNO0rOKjP+CS6EjdueIv9kz3wOx+fxh+FAnQhH9MouQPwwtkqOiav7yu2/N9uFPgjhKAzDKRiHSZiGafZrAAYEh74=); True BiS: [full raid](https://wowsims.com/forever/druid/balance/#eJzEU09IFGEUn/fNt/u9fbrt+CXb+OHBlty2AWVm1kHLw457ilCQIOpoFqJQINjBbnYyKqRACC3o70GiPISEdgkSwjrtoaS6JEYYDIkFXTrFN7tL1F36Hd6b+f3e4/feB49aECywoQ0KMASjMA5TAJcB7gLIxlhiWuoBdYejsBrURRL4LkrbO3tJ4OZNsOdD4vgxShPHWxWLBL6P0vbjMgm8Ogf2914S+CFK2596iePbKE0CXy1lqu3r1UqOb+4BcVxd1PFZxSITr58ngV9ug73dSwZxXKxYuQPW2ljh27nBmftwBcyVhcw8sK2+RyC2HmSujc2M7cDKQqaM8dQQwnOWdYOi7/uu5wWB67mB19ERBEFxjUGFNWyyJUZ5aiHL2YOmNDfBUAkyCbp0wuWBXIoEJTq8zmBCcsWOGPKMOk0n1Qk6JA+SdCxMSHbMUEhJ4sUed4KanAyakg0bSlCCzG63nQoy/y/d5bbHVLU7riy6EypJHLc/g8yqZmrQ3r4eI+qPp4n6pa2y1JgjQl9X3lgFVcuyVal4ieRfS2j11zTIsgqpWwaUegqaevHTpoLKU9ZpxoRMvayT2obAq1r8AG06O6BJnB2QKSVqj2KbX9ka7LCzl0wjRmc4nFScGBm5aTOlGWNqJGyqiy3zcxqvS/tHYqyX/A1m87aSs8yM/4ILYf1rV5F/sms+h+N4/GHYVyPCIX2ycxD/GBslx8TlfeXWP5ftQg+EcBQG4RSMwjhMwiT7PQDjuoe0).
-
-**Consumables:** Flask: Flask of Supreme Power (made by alchemists (recipe from Scholomance or Pix Xizzix); about 21 gold); Food: Lobster Stew (made by cooks; about 12 silver); Potion: Major Spellblasting Potion (made by alchemists; the recipe needs Honored with the Azeroth Commerce Authority (Alliance) or Durotar Supply and Logistics (Horde); about 1 gold); Elixirs: Elixir of Nature Power (made by alchemists; the recipe needs Honored with the Azeroth Commerce Authority (Alliance) or Durotar Supply and Logistics (Horde); about 1 gold), Elixir of the Mongoose (made by alchemists; about 90 silver), Greater Arcane Elixir (made by alchemists; about 1 gold); Also: Cerebral Cortex Compound (a Blasted Lands turn-in (the quests The Basilisk's Bite and Infallible Mind)); Main hand: Wizard Oil (made by enchanters; about 57 silver). (Prices: on one realm's Alliance auction house, November 2026.) The potion in a raid with mana support; solo or short of mana keep a mana potion; Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts).
-
-**Changed in the game since this page's data:**
-
-- Balance was reworked in the game on 2026-11-25 (Starlight Wrath, Moon and Stars, Dreamstate, Eclipse's Wrath crit): this page shows the game before it and is redone at the next update.
-
 **Notes on the lists:**
 
-- These lists were made for the earlier Balance build, which casts no Wrath; this page's build is measured in them as shown.
+- These lists were made before Balance's rework of 2026-11-25, for the earlier Balance build; this page's build is measured in them as shown.
+
+## Other builds of this spec
+
+- [Balance — Raid (38/0/13)](../research/raid/builds/balance-eclipse-preset-raid.md) (38/0/13, 873 DPS in a full raid) — [open the talent tree](https://talentsforever.com/druid/60/5532223115221301--5053-12)
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-01 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.70753; spell numbers: client 1.60.1.70938; raid numbers: the official wowsims/forever simulator at 03b1a2c (client 1.60.1.71037)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-04 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71139; raid numbers: the official wowsims/forever simulator at 496baf7 (client 1.60.1.71139)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
 
-*Raid numbers: the official wowsims/forever simulator at 03b1a2c1e with game client data 1.60.1.71037 (2026-11-24); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a neutral target type (bonuses against a creature type are not counted); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. The live game is newer (client 1.60.1.71139, 2026-11-25): server hotfixes through 2026-11-25 are listed under "Changed in the game since this page's data".*
+*Raid numbers: the official wowsims/forever simulator at 496baf7f1 with game client data 1.60.1.71139 (2026-12-04); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a neutral target type (bonuses against a creature type are not counted); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (496baf7). The lists are made again after the raids open on 2026-12-09.*
 

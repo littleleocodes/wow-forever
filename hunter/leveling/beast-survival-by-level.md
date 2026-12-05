@@ -15,7 +15,7 @@ What a melee hunter presses from level 1 to 60, stage by stage, as the trainer a
 | 10-15 | **Tame Beast**: your pet does a third of the damage and holds the mob. Talent points start with **Improved Tracking**. |
 | 16-19 | **Immolation Trap** under your feet is a fifth of your damage. **Mongoose Bite** lights up after a dodge. |
 | 20-29 | **Freezing Trap** holds a second mob. Nothing new in a one-mob fight. |
-| 30-39 | **Lacerate** is a bleed for when your mana is full. **Feign Death** is the exit. **Aspect of the Beast** replaces the Monkey. |
+| 30-39 | **Feign Death** is the exit. **Aspect of the Beast** replaces the Monkey. |
 | 40-60 | The rotation is complete. The remaining points go to the pet. Buy every new rank. |
 
 ## Keybinds by level
@@ -32,7 +32,6 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 | F | Escape | — | — | — | — | — | **Feign Death** | Feign Death |
 | Mouse 5 | Thumb reaction: lights up after a dodge | — | — | — | **Mongoose Bite** | Mongoose Bite | Mongoose Bite | Mongoose Bite |
 | Mouse 4 | Thumb: the pull; the macro also starts your swings | — | **Serpent Sting** | Serpent Sting | Serpent Sting | Serpent Sting | Serpent Sting | Serpent Sting |
-| 1 | The bleed when your mana is full | — | — | — | — | — | **Lacerate** | Lacerate |
 | 2 | A second mob, before the pull | — | — | — | — | **Freezing Trap** | Freezing Trap | Freezing Trap |
 | 3 | The pet's heal | — | — | **Mend Pet** from 12 | Mend Pet | Mend Pet | Mend Pet | Mend Pet |
 | 4 | One shot as the mob comes | **Auto Shot** | Auto Shot | Auto Shot | Auto Shot | Auto Shot | Auto Shot | Auto Shot |
@@ -176,26 +175,25 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 *Fight lab, seconds per kill: 16 at level 20, 19 at level 29. Presses per kill at level 20: Claw 4.7, Melee (off-hand) 3.0, Melee 2.3, Growl 1.8, Auto Shot 1.2, Bite 1.0, Serpent Sting 1.0, Raptor Strike 0.7, Immolation Trap 0.5.*
 
-## Levels 30-39: Lacerate, Feign Death, Aspect of the Beast
+## Levels 30-39: Feign Death, Aspect of the Beast
 
-**The trainer teaches:** Aspect of the Beast (30), Dash (30), Dive (30), Feign Death (30), **Lacerate** (30), Prowl (30), Thunderstomp (30), Enchanted Flare (32), Flare (32), Track Demons (32), Explosive Trap (34), Viper Sting (36).
+**The trainer teaches:** Aspect of the Beast (30), Dash (30), Dive (30), Feign Death (30), Prowl (30), Thunderstomp (30), Flare (32), Track Demons (32), Explosive Trap (34), Viper Sting (36).
 
 **New ranks to buy:** Arcane Shot at 36; Immolation Trap at 36; Mend Pet at 36; Mongoose Bite at 30; Raptor Strike at 32; Scare Beast at 30; Serpent Sting at 34; Wing Clip at 38.
 
 **Talents:** 30 Resourcefulness, 31 Lethal Attacks, 32 Resourcefulness, 33-34 Survivalist's Discipline, 35-37 Lethal Attacks, 38-39 Deadly Aspects.
 
-**Keys to set:** F = Feign Death; 1 = Lacerate; Shift+R = Explosive Trap (at 34).
+**Keys to set:** F = Feign Death; Shift+R = Explosive Trap (at 34).
 
-**Your keys in this stage:** Q Raptor Strike, R Immolation Trap, F Feign Death, Mouse 5 Mongoose Bite, Mouse 4 Serpent Sting, 1 Lacerate, 3 Mend Pet.
+**Your keys in this stage:** Q Raptor Strike, R Immolation Trap, F Feign Death, Mouse 5 Mongoose Bite, Mouse 4 Serpent Sting, 3 Mend Pet.
 
 **What to press**, top to bottom:
 
 1. Send the pet in, then **Serpent Sting** as you walk in behind it.
-2. **Lacerate** while the mob has more than half its health and you have 80% of your mana or more.
-3. **Immolation Trap** at your feet while the mob has more than 40% of its health.
-4. **Mongoose Bite** when it lights up, after you dodge.
-5. Melee until the mob is dead.
-6. **Raptor Strike** once the mob is below 20% of its health.
+2. **Immolation Trap** at your feet while the mob has more than 40% of its health.
+3. **Mongoose Bite** when it lights up, after you dodge.
+4. Melee until the mob is dead.
+5. **Raptor Strike** once the mob is below 20% of its health.
 
 **If the fight goes wrong:** **Mend Pet** when the pet drops below a third of its health. A pull gone wrong: **Feign Death**, and the mobs go for the pet or home.
 
@@ -203,25 +201,24 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Resourcefulness** (30 and 32) makes the trap and your strikes 60% cheaper; **Survivalist's Discipline** (33-34) brings the trap back every 18 seconds. **Lethal Attacks** (31, then 35-37): 1% more critical strike chance a point.
 - **Lethal Attacks** (35-37) and **Deadly Aspects** (38-42) are the melee talents of this build. Nothing to press.
 
-*Fight lab, seconds per kill: 19 at level 30, 21 at level 39. Presses per kill at level 30: Claw 5.3, Melee (off-hand) 4.0, Melee 3.2, Growl 2.3, Bite 1.2, Auto Shot 1.2, Serpent Sting 1.0, Raptor Strike 0.8, Immolation Trap 0.5, Lacerate 0.5.*
+*Fight lab, seconds per kill: 19 at level 30, 21 at level 39. Presses per kill at level 30: Claw 5.4, Melee (off-hand) 4.0, Melee 3.3, Growl 2.3, Bite 1.3, Auto Shot 1.2, Serpent Sting 1.0, Raptor Strike 0.8, Immolation Trap 0.5.*
 
 ## Levels 40-60: Nothing new to press
 
 **The trainer teaches:** Aspect of the Pack (40), Track Giants (40), Volley (40), Aspect of the Wild (46), Track Dragonkin (50), Tranquilizing Shot (60).
 
-**New ranks to buy:** Arcane Shot at 44, 52, 60; Explosive Trap at 44, 54; Freezing Trap at 40, 60; Immolation Trap at 46, 56; Lacerate at 40, 50, 60; Mend Pet at 44, 52, 60; Mongoose Bite at 44, 58; Raptor Strike at 40, 48, 56; Scare Beast at 46; Serpent Sting at 42, 50, 58, 60; Wing Clip at 60.
+**New ranks to buy:** Arcane Shot at 44, 52, 60; Explosive Trap at 44, 54; Freezing Trap at 40, 60; Immolation Trap at 46, 56; Mend Pet at 44, 52, 60; Mongoose Bite at 44, 58; Raptor Strike at 40, 48, 56; Scare Beast at 46; Serpent Sting at 42, 50, 58, 60; Wing Clip at 60.
 
 **Talents:** 40-42 Deadly Aspects, 43-44 Focused Fire, 45-47 Endurance Training, 48-52 Unleashed Fury, 53-57 Ferocity, 58-59 Bestial Discipline, 60 Predator's Edge.
 
-**Your keys in this stage:** Q Raptor Strike, R Immolation Trap, F Feign Death, Mouse 4 Serpent Sting, 1 Lacerate, 3 Mend Pet.
+**Your keys in this stage:** Q Raptor Strike, R Immolation Trap, F Feign Death, Mouse 4 Serpent Sting, 3 Mend Pet.
 
 **What to press**, top to bottom:
 
 1. Send the pet in, then **Serpent Sting** as you walk in behind it.
-2. **Lacerate** while the mob has more than half its health and you have 80% of your mana or more.
-3. **Immolation Trap** at your feet while the mob has more than 40% of its health.
-4. Melee until the mob is dead.
-5. **Raptor Strike** once the mob is below 20% of its health.
+2. **Immolation Trap** at your feet while the mob has more than 40% of its health.
+3. Melee until the mob is dead.
+4. **Raptor Strike** once the mob is below 20% of its health.
 
 **If the fight goes wrong:** **Mend Pet** when the pet drops below a third of its health. A pull gone wrong: **Feign Death**.
 
@@ -229,7 +226,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Bestial Wrath**, **Intimidation**, **Counterattack** and **Deterrence** belong to other builds. This one does not take them.
 - **Mongoose Bite** lights up only after you dodge, which is rare while the pet holds the mob: from 40 the fight lab hardly ever presses it. Press it when it does light up.
 
-*Fight lab, seconds per kill: 21 at level 40, 22 at level 50, 23 at level 60. Presses per kill at level 40: Claw 5.8, Melee (off-hand) 5.0, Melee 4.2, Growl 2.7, Bite 1.6, Auto Shot 1.2, Serpent Sting 1.0, Immolation Trap 1.0, Raptor Strike 0.9, Lacerate 0.2.*
+*Fight lab, seconds per kill: 21 at level 40, 22 at level 50, 23 at level 60. Presses per kill at level 40: Claw 5.9, Melee (off-hand) 5.1, Melee 4.2, Growl 2.8, Bite 1.6, Auto Shot 1.2, Serpent Sting 1.0, Immolation Trap 1.0, Raptor Strike 0.9.*
 
 ## Between fights
 
@@ -244,4 +241,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - Beast Mastery, the pet-first ranged build, is the slowest of the five in the fight lab.
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-01: the stages are hand-kept in `_reference/data/level-guides/hunter.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.70753) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-04: the stages are hand-kept in `_reference/data/level-guides/hunter.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71139) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

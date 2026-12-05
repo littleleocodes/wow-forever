@@ -106,8 +106,8 @@ What this build casts per kill ([report](../fightlab/frost-leveling.md), all lev
 
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
-| Frostbolt | 4.3 | 4.7 | 4.8 | 4.0 | 4.1 | 56% |
-| Wand | 0.7 | 1.6 | 2.1 | 1.7 | 1.8 | 5% |
+| Frostbolt | 4.3 | 4.6 | 4.8 | 4.0 | 4.0 | 56% |
+| Wand | 0.7 | 1.6 | 2.1 | 1.7 | 1.9 | 5% |
 | Ice Lance | 1.2 | 1.7 | 1.7 | 1.5 | 1.6 | 36% |
 | Frost Nova | 0.6 | 0.9 | 0.9 | 0.8 | 0.8 | 2% |
 | Fire Blast | 0.1 | 0.3 | 0.3 | 0.1 | 0.1 | 2% |

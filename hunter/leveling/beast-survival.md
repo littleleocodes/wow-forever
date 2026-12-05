@@ -12,7 +12,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60); it beat the hand-made build (Melee Survival leveling), which stays below as the alternative. A model of the beta, to check at launch.
 
-**Signature spells:** 62% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Raptor Strike, Lacerate, your pet, Lacerating Strikes; this build never casts Mongoose Bite, Strider Kick, Wing Clip) (the spec's rule: at least 50%).
+**Signature spells:** 62% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Raptor Strike, your pet, Lacerating Strikes; this build never casts Mongoose Bite, Strider Kick, Wing Clip) (the spec's rule: at least 50%).
 
 ## How to play
 
@@ -21,9 +21,8 @@
 **In the fight**, top to bottom:
 
 1. **Raptor Strike** once the mob is below 20% of its health: it replaces your next swing. The tuned rules keep it for the finish; its mana buys more in the sting and the trap.
-2. **Lacerate** (from level 30) while the mob has more than half its health and you have 80% of your mana or more.
-3. **Immolation Trap** at your feet while the mob has more than 40% of its health.
-4. **Mend Pet** when the pet drops below a third of its health.
+2. **Immolation Trap** at your feet while the mob has more than 40% of its health.
+3. **Mend Pet** when the pet drops below a third of its health.
 
 **Between fights:** Mend the pet below half its health, drink below 35% of your mana, eat below 65% of your health. Whenever you sit down to drink, also eat if your health is not full, and whenever you sit down to eat, also drink if your mana is not full: no extra time (the tuned rules do it). Stand up once the bar you sat down for is full.
 
@@ -35,7 +34,7 @@ Beast-Survival levels on **Immolation Trap** and a strong pet: the cat tanks and
 
 - **Immolation Trap** is the heart of the build: **Clever Traps** (levels 23-24) adds to it, **Survival Tactics** (29) helps it hit, and **Survivalist's Discipline** (33-34) brings it back every 18 seconds. In the fight lab's removal runs at 60 (seconds a kill costs without the talent), **Resourcefulness** (levels 30 and 32: cheaper traps and strikes) is worth about 2.0 seconds and **Survivalist's Discipline** 1.1, the build's most valuable talents; **Bestial Discipline** and **Unleashed Fury**, about 0.6 each, and **Clever Traps**, 0.55, come next.
 - Set the trap at your feet beside the mob (traps work in combat in Forever but land where you stand), only while the mob has more than 40% of its health (the burn lasts 15 seconds).
-- **Serpent Sting** as the mob runs in, from range (more than 8 yards away, mob above 40% of its health), then walk in behind the pet. **Raptor Strike** only once the mob is below 20% of its health: the tuned rules (2026-11-03) hold it for the finish (it replaces your next main-hand swing and costs no global cooldown). **Mongoose Bite** lights up only after you dodge, which is rare while the pet holds the mob: the fight lab casts it almost never (none at 60). **Lacerate** (from level 30) only while the mob has more than half its health and you have 80% of your mana or more.
+- **Serpent Sting** as the mob runs in, from range (more than 8 yards away, mob above 40% of its health), then walk in behind the pet. **Raptor Strike** only once the mob is below 20% of its health: the tuned rules (2026-11-03) hold it for the finish (it replaces your next main-hand swing and costs no global cooldown). **Mongoose Bite** lights up only after you dodge, which is rare while the pet holds the mob: the fight lab casts it almost never (none at 60).
 - From level 35 the points go to **Lethal Attacks** (35-37, after a first point at 31) and then Beast Mastery: **Deadly Aspects** (38-42) for your swings, then the pet: **Focused Fire** (43-44), **Endurance Training** (45-47), **Unleashed Fury** (48-52), **Ferocity** (53-57) and **Bestial Discipline** (58-59); the fifth **Predator's Edge** point comes at 60. The cat's swings and Claw are a large part of the damage at 60: send it first and let it hold the mob.
 - The tuned rules never cast **Hunter's Mark**, so the build takes no **Expose Prey**, which lights up **Mongoose Bite** only from hits on a marked mob: the leveling filler pass of 2026-11-15 moved that point to **Lethal Attacks** (31), 0.4% faster per kill. **Aspect of the Monkey** until level 30, then **Aspect of the Beast**. Between fights the lab drinks below 35% of your mana and eats below 65% of your health. Whenever you sit down to drink or eat, do both while the other bar is not full: it costs no extra time (the tuned rules of 2026-11-17).
 
@@ -96,7 +95,5 @@ One point per level from 10, in this order:
 - [Melee Survival leveling](../research/leveling/builds/leveling-melee.md) (12/10/29, 22 s per kill, level-weighted) — [open the talent tree](https://talentsforever.com/hunter/60/512022-005005-54020003105022014-12)
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-01 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.70753; spell numbers: client 1.60.1.70938). Simulations, not in-game measurements. Between fights, your own health and mana regeneration keeps running while you eat and drink, as on Classic's servers; not yet checked against a Forever combat log. Do not hand-edit.*
-
-*The live client is 1.60.1.71139 (2026-11-25); the spell and talent text these pages quote is on 1.60.1.70938; an update follows.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-04 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71139). Simulations, not in-game measurements. Between fights, your own health and mana regeneration keeps running while you eat and drink, as on Classic's servers; not yet checked against a Forever combat log. Do not hand-edit.*
 
