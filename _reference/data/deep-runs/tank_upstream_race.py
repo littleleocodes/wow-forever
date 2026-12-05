@@ -54,6 +54,8 @@ def main():
     repo = R.repo_path(argparse.Namespace(repo=None))
     cfg = CONFIG[a.cls]
     src = repo / cfg["rot"]
+    if not src.exists() and src.suffix == ".json" and src.with_suffix(".siml").exists():
+        src = src.with_suffix(".siml")   # (2026-12-05) upstream ships the bear's adaptive rotation as SIML only at 496baf7f1, as the cat's
     rot = siml2json(repo, src) if src.suffix == ".siml" else json.loads(src.read_text(encoding="utf-8"))
     mp = TR.load_map()
     fwd = {b: (v["trainer"], v["trainer_rank"]) for b, v in mp.items()}
