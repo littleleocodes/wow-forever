@@ -3446,6 +3446,8 @@ def main():
             cfg, snap, lv0, RG, pace=lambda L: XP[L] / max(0.1, minutes_per_level(L, at)), tpk=lambda L: at(L)["time"],
             completed=COMPLETED, inlog=INLOG, maps=RXG.bounds(), group=cfg.get("group", cfg.get("metric") == "tank"), gear_of=gear_of)
     write_page(cfg, d, snap, fetched, at, eq, events, ench, profs, wfile)
+    import todo   # the To-do tab (2026-12-06, the user's yes through the Delegator; todo.ENABLED): built from the data at every refresh
+    CTX["todo"] = todo.build(d.name, CTX)
     import checklist   # the town checklist page (2026-11-09, user: "an easy to look at almost to-do list of every time I'm in a city")
     checklist.write(cfg, d, CTX)
     if not a.no_refresh:   # the plan this refresh made, for the next refresh's change list (the one before kept for reruns)
@@ -3453,6 +3455,11 @@ def main():
             (d / "state.prev.json").write_text((d / "state.json").read_text(encoding="utf-8"), encoding="utf-8")
         (d / "state.json").write_text(json.dumps(plan_state(events, lv0, fetched), indent=1) + "\n", encoding="utf-8")
     print(f"wrote {d / 'README.md'}: {len(events)} upgrades to 60")
+    if CTX.get("todo"):   # the To-do tab's check (todo.check_page): a failure is printed and fails the run, after everything is written
+        probs = CTX["todo"]["problems"]
+        print("To-do check:", "; ".join(probs) or "clean")
+        if probs:
+            sys.exit(1)
 
 
 if __name__ == "__main__":

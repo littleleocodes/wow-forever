@@ -1,0 +1,839 @@
+"""The To-do tab, a DRAFT (2026-12-06; not wired into plan.py or the checklist until the user approves it).
+
+The user, through the Delegator's interview of 2026-12-06 (their picks): a new "To-do" tab, the tab the page opens on at 60; "Next up" on
+top (the best things to do this session), long goals below with a progress bar each; one short line a row, details on click; auto ticks
+from the logout data and the bag snapshot, a checkbox or a number box for what the data cannot see; a "this week" strip, raid prep, the
+skipped things folded with their reason, the checks we need from the player. Raid spec for the gear list: Fire. Gold: the mount first,
+the cheap gear steps alongside. Tracks: reputations, battleground gear, the Tier 0.5 chain, gold-making crafts. Two or three dungeon runs
+a day. The facts are the research of 2026-12-06 (_reference/data/deep-runs/arcea-endgame-research-1206.md), each with its source.
+
+Writes, for the Delegator to read as a player:
+  deep-runs/<name>-todo-draft-1206.html  a stand-alone page in the checklist's look (To-do, Gear at 60, Fight at 60)
+  deep-runs/<name>-todo-draft-1206.txt   the item list as plain text, with each item's tick source and today's state
+  deep-runs/<name>-todo-draft-1206.json  the same items as data
+
+Usage: python _reference/data/characters/todo.py arcea
+"""
+import argparse
+import datetime
+import html
+import json
+import math
+import pathlib
+import re
+import sys
+
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT = HERE.parent.parent.parent
+sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(HERE.parent / "raidsim"))
+import ah_prices as AH   # noqa: E402
+import bags   # noqa: E402
+
+TODAY = datetime.date.today()   # past dates leave the strip and the Dated list
+STAND = {"Hated": -42000, "Hostile": -6000, "Unfriendly": -3000, "Neutral": 0, "Friendly": 3000, "Honored": 9000, "Revered": 21000,
+         "Exalted": 42000}   # raw reputation at the start of each standing (Blizzard's API: raw counts from Neutral's start)
+G = 10000   # copper in a gold
+
+# ----------------------------------------------------------------------------------------------------------------------------------
+# Data the character's files give
+
+
+def load(name, ctx=None):
+    d = ROOT / "_characters" / name
+    cfg = json.loads((d / "character.json").read_text(encoding="utf-8"))
+    arm = {p: json.loads((d / "armory" / f"{p}.json").read_text(encoding="utf-8"))
+           for p in ("profile", "equipment", "professions", "reputations", "quests-completed")}
+    char = arm["profile"]["name"]
+    own, when = {}, None
+    for f in bags.saved_files(cfg):
+        snap = bags.snapshot(pathlib.Path(f).read_text(encoding="utf-8", errors="replace"), char)
+        if snap:
+            when = datetime.datetime.fromtimestamp(snap[0]).strftime("%Y-%m-%d %H:%M")
+            for it in snap[1]:
+                k = it["id"] or it["name"]
+                own[k] = own.get(k, 0) + (it["count"] or 1)
+                if it["name"]:
+                    own[it["name"]] = own.get(it["name"], 0) + (it["count"] or 1) if it["id"] else own[it["name"]]
+    rec = bags.record(cfg, char)
+    worn = {it["item"]["id"]: it["name"] for it in arm["equipment"]["equipped_items"]}
+    worn_slot = {it["slot"]["type"]: (it["item"]["id"], it["name"]) for it in arm["equipment"]["equipped_items"]}
+    reps = {r["faction"]["name"]: r["standing"] for r in arm["reputations"]["reputations"]}
+    done = {q["id"] for q in arm["quests-completed"]["quests"]}
+    skills, recipes = {}, set()
+    for p in arm["professions"].get("primaries", []) + arm["professions"].get("secondaries", []):
+        for t in p.get("tiers", []):
+            skills[p["profession"]["name"]] = max(skills.get(p["profession"]["name"], 0), t.get("skill_points", 0))
+            recipes |= {r["name"] for r in t.get("known_recipes", [])}
+    fetched = (d / "armory" / "fetched.txt").read_text(encoding="utf-8").strip()
+    head = (ctx or {}).get("head") or {}   # the planner's level and gold (plan.fresher: the add-ons' newer record, or your word)
+    gold = head.get("gold") if head.get("gold") is not None else (rec or {}).get("money")
+    gold_from = (f"the planner's figure, as of {head.get('seen') or head.get('fetched')}" if head.get("gold") is not None
+                 else f"ForeverTape, {(rec or {}).get('when')}")
+    return {"cfg": cfg, "dir": name, "name": char, "level": head.get("level") or arm["profile"]["level"], "own": own, "bags_when": when,
+            "gold": gold, "gold_from": gold_from, "worn": worn, "worn_slot": worn_slot, "reps": reps,
+            "done": done, "skills": skills, "recipes": recipes, "fetched": fetched,
+            "logout": datetime.datetime.fromtimestamp(arm["profile"]["last_login_timestamp"] / 1000).strftime("%Y-%m-%d %H:%M")}
+
+
+def raw_rep(st):
+    return STAND.get(st["name"], 0) + st["value"]
+
+
+# ----------------------------------------------------------------------------------------------------------------------------------
+# Ticks: each item says what ticks it; check() returns (state, source text). state: True, False, or a (have, need) pair
+
+
+def check(t, C):
+    k = t["kind"]
+    if k == "quest":
+        ids = t["ids"]
+        got = [i for i in ids if i in C["done"]]
+        if t.get("any"):
+            return bool(got), f"quest done (armory, logout {C['logout']})"
+        return ((len(got), len(ids)) if len(ids) > 1 else bool(got)), f"quests done (armory, logout {C['logout']})"
+    if k == "item":
+        for i in t["ids"]:
+            if i in C["worn"]:
+                return True, f"worn (armory, logout {C['logout']})"
+            if C["own"].get(i) or C["own"].get(t.get("name")):
+                return True, f"in your bags or bank (ForeverTape, {C['bags_when']})"
+        return False, f"not worn (armory) nor in your bags or bank (ForeverTape, {C['bags_when']})"
+    if k == "count":
+        n = sum(C["own"].get(i, 0) for i in t["ids"])
+        return (n, t["need"]), f"in your bags and bank (ForeverTape, {C['bags_when']})"
+    if k == "recipe":
+        return t["name"] in C["recipes"], f"recipes you know (armory, logout {C['logout']})"
+    if k == "skill":
+        return (C["skills"].get(t["prof"], 0), t["need"]), f"{t['prof']} skill (armory, logout {C['logout']})"
+    if k == "rep":
+        st = C["reps"].get(t["faction"])
+        have = raw_rep(st) if st else 0
+        return (max(0, have), STAND[t["standing"]]), (f"{t['faction']}: {st['name']} {st['value']}/{st['max']} (armory, logout "
+                                                    f"{C['logout']})" if st else f"{t['faction']}: not met yet (armory)")
+    if k == "gold":
+        return (int(C["gold"] or 0) // G, int(t["need"]) // G), f"gold ({C['gold_from']})"
+    if k == "level":
+        return C["level"] >= t["need"], f"level {C['level']} (armory)"
+    if k == "training":
+        return (not t["need"]), (f"your spellbook (ForeverTape, {t['book']})" if t.get("book") else "the trainer's list for your level")
+    if k == "manual":
+        return None, "you tick it on the page (it lives in this browser)"
+    if k == "number":
+        return None, "you type the number on the page (it lives in this browser)"
+    return None, "?"
+
+
+def done_of(state):
+    if state is True:
+        return True
+    if isinstance(state, tuple):
+        return state[0] >= state[1]
+    return False
+
+
+# ----------------------------------------------------------------------------------------------------------------------------------
+# Fire's gear (the raid page's lists, Alliance) and his worn items, valued with Fire's True Pre-BiS weights (a linear stat estimate:
+# set bonuses and on-use effects not counted; it ranks items in a slot, it is not DPS)
+
+SLOTS = ["Head", "Neck", "Shoulders", "Back", "Chest", "Wrist", "Hands", "Waist", "Legs", "Feet", "Finger", "Finger", "Trinket", "Trinket",
+         "Main hand", "Off hand", "Ranged/relic"]
+ARMORY_SLOT = {"Head": ["HEAD"], "Neck": ["NECK"], "Shoulders": ["SHOULDER"], "Back": ["BACK"], "Chest": ["CHEST"], "Wrist": ["WRIST"],
+               "Hands": ["HANDS"], "Waist": ["WAIST"], "Legs": ["LEGS"], "Feet": ["FEET"], "Finger": ["FINGER_1", "FINGER_2"],
+               "Trinket": ["TRINKET_1", "TRINKET_2"], "Main hand": ["MAIN_HAND"], "Off hand": ["OFF_HAND"], "Ranged/relic": ["RANGED"]}
+SIM_SLOT = {"Head": 0, "Neck": 1, "Shoulders": 2, "Back": 3, "Chest": 4, "Wrist": 5, "Hands": 6, "Waist": 7, "Legs": 8, "Feet": 9,
+            "Finger": 10, "Trinket": 12, "Main hand": 13, "Off hand": 14, "Ranged/relic": 15}
+# A second choice per slot where the two lists agree or the user's gold order puts the list's piece late (hand-picked from the
+# research's per-slot ranking, Fire's weights; each source as the lists give it)
+SECOND = {"Head": (22267, "Spellweaver's Turban", "General Drakkisath, Upper Blackrock Spire, about 22% a run",
+                   "as good as the Crown for Fire on the weights, and it skips the Crown's 88.89g"),
+          "Shoulders": (19595, "Mantle of the Timbermaw", "crafted, Tailoring (Timbermaw Hold Revered for the pattern)",
+                        "above Sorcerer's Mantle on the weights (no set bonus counted); its materials cost about 338g"),
+          "Chest": (280057, "Robes of Dark Summons", "Impaan the Imprisoner, Blackmaw Hold, about 33% a run",
+                    "0.6% less DPS than Robe of the Archmage (the raid page's own comparison)"),
+          "Waist": (272410, "Magician's Cord", "Pix Xizzix, 100 Tarnished Undermine Reals",
+                    "the belt to wear until Belt of the Archmage (pattern about 200g, materials about 590g) is in the gold plan"),
+          "Hands": (13253, "Hands of Power", "Quartermaster Zigris, Lower Blackrock Spire, about 10% a run", "the Easy list's gloves"),
+          "Main hand": (13964, "Witchblade", "Darkmaster Gandling, Scholomance, about 13% a run",
+                        "until Sageblade (about 700g on the auction house) is in the gold plan"),
+          "Off hand": (18316, "Obsidian Bauble", "Pusillin, Dire Maul East, about 21% a run",
+                       "until Tome of Fiery Arcana (Stormpike Guard Exalted)"),
+          "Wrist": (18497, "Sublime Wristguards", "the guards in Dire Maul North, about 6% a run", "the Easy list's bracers"),
+          "Legs": (13170, "Skyshroud Leggings", "Highlord Omokk, Lower Blackrock Spire, about 15% a run",
+                   "above the Postmaster's Trousers on the weights (the Postmaster set bonus is not counted)"),
+          "Feet": (22231, "Kayser's Boots of Precision", "War Master Voone, Lower Blackrock Spire, about 15% a run",
+                   "nearly the Sorcerer's Sandals on the weights"),
+          "Back": (11623, "Spritecaster Cape", "Houndmaster Grebmar, Blackrock Depths, about 26% a run", "the Easy list's cloak"),
+          "Neck": (22403, "Nacreous Shell Necklace", "Cannon Master Willey, Stratholme, about 20% a run", "both lists' necklace")}
+
+
+def fire_lists():
+    """{list: [(slot, id, name, from)]} from the Fire raid page's tables (Alliance rows), and the set files' item ids."""
+    page = (ROOT / "mage" / "raid" / "fire.md").read_text(encoding="utf-8")
+    sets = {"Easy Pre-BiS": "mage-fire-dungeon-alliance", "True Pre-BiS": "mage-fire-prebis"}
+    rows = {}
+    for m in re.finditer(r"^\| (Head|Neck|Shoulders|Back|Chest|Wrist|Hands|Waist|Legs|Feet|Finger|Trinket|Main hand|Off hand|Ranged/relic) "
+                         r"\| \[([^\]]+)\]\(https://www\.wowhead\.com/forever/item=(\d+)\)([^|]*)\| ([^|]+) \|", page, re.M):
+        rows.setdefault(int(m.group(3)), (m.group(1), m.group(2), m.group(5).strip()))
+    out = {}
+    for lst, f in sets.items():
+        d = json.loads((HERE.parent / "raidsim" / "gear_sets" / "forever" / "tiers" / f"{f}.gear.json").read_text(encoding="utf-8"))
+        out[lst] = []
+        for i, x in enumerate(d["items"][:17]):
+            slot, nm, frm = rows.get(x["id"], (SLOTS[i], f"item {x['id']}", "?"))
+            out[lst].append((SLOTS[i], x["id"], nm, frm))
+    return out
+
+
+SIMPLE = {"INTELLECT": "StatIntellect", "SPIRIT": "StatSpirit", "SPELL_POWER": "StatSpellDamage",
+          "BONUS_STAT_FIRE_DAMAGE_DONE": "StatFireDamage", "BONUS_STAT_ARCANE_DAMAGE_DONE": "StatArcaneDamage"}
+
+
+def fix_suffixes(C, val):
+    """A worn item with a random suffix ("Durable Pants of Frozen Wrath") is valued from the armory's own stats: the database's base item
+    lacks the suffix. Only unambiguous stats are counted (Intellect, Spirit, spell power, Fire and Arcane damage); Frost damage counts
+    nothing for Fire."""
+    w = json.loads((HERE.parent / "raidsim" / "ml" / "mage-fire.json").read_text(encoding="utf-8"))["gear"]["prebis"]["weights"]
+    eq = json.loads((ROOT / "_characters" / C["dir"] / "armory" / "equipment.json").read_text(encoding="utf-8"))
+    for it in eq["equipped_items"]:
+        if re.search(r" of (the )?[A-Z][a-z]+( [A-Z][a-z]+)?$", it["name"]) and it["item"]["id"] in val:
+            v = sum(w.get(SIMPLE.get(x["type"]["type"]), 0) * x["value"] for x in it.get("stats", []))
+            val[it["item"]["id"]] = round(max(v, val[it["item"]["id"]]), 1)
+
+
+def values(ids):
+    """{item id: Fire value} with the gear tools' linear estimate (gear_tiers' own gear_opt copy loads the database: the rule of
+    2026-11-20)."""
+    import argparse as _a
+    import gear_tiers as GT
+    repo = GT.R.repo_path(_a.Namespace(repo=None))
+    db = GT.load_db(repo)[0]
+    w = json.loads((HERE.parent / "raidsim" / "ml" / "mage-fire.json").read_text(encoding="utf-8"))["gear"]["prebis"]["weights"]
+    out = {}
+    for i, slot in ids:
+        it = db.get(i) or db.get(str(i))
+        if it:
+            out[i] = round(GT.G.value(it, w, SIM_SLOT[slot]), 1)
+    return out
+
+
+# ----------------------------------------------------------------------------------------------------------------------------------
+# Dungeon runs: what one run gives him at once (Fire's wanted drops not owned, with their chances; Reals; key and attunement steps;
+# Argent Dawn reputation). Drop chances from the raid page's lists (Wowhead's live counts or Classic's table); Reals a clear from
+# Method's table (a player report); Argent Dawn about 450-500 a Stratholme or Scholomance clear (a boost-seller guide).
+
+RUNS = [
+    {"name": "Stratholme, main gate (live side)", "short": "Stratholme live", "reals": 8, "ad": True, "group": 5,
+     "drops": [(22403, "Nacreous Shell Necklace", "Neck", 0.20), (18720, "Shroud of the Nathrezim", "Shoulders", 0.17),
+               (13389, "The Postmaster's Trousers", "Legs", 0.17), (13391, "The Postmaster's Treads", "Feet", 0.14),
+               (13392, "The Postmaster's Seal", "Finger", 0.18)],
+     "steps": [], "note": "the Postmaster needs his postbox keys (Classic); Balnazzar's Star of Mystaria is the second neck"},
+    {"name": "Scholomance", "short": "Scholomance", "reals": 13, "ad": True, "group": 5, "needs": "skeleton key",
+     "drops": [(13964, "Witchblade", "Main hand", 0.13), (13938, "Bonecreeper Stylus", "Ranged/relic", 0.13)],
+     "steps": [], "note": "Darkmaster Gandling: Witchblade and Bonecreeper share his roll"},
+    {"name": "Lower Blackrock Spire", "short": "LBRS", "reals": 10, "ad": False, "group": 5,
+     "drops": [(13213, "Smolderweb's Eye", "Trinket", 0.24), (13253, "Hands of Power", "Hands", 0.10),
+               (13170, "Skyshroud Leggings", "Legs", 0.15), (22231, "Kayser's Boots of Precision", "Feet", 0.15)],
+     "steps": ["Seal of Ascension: the three gems (Omokk, Voone, Wyrmthalak) and the unadorned seal",
+               "General Drakkisath's Command (Wyrmthalak) for Eye of the Beast"], "note": ""},
+    {"name": "Upper Blackrock Spire (10 players)", "short": "UBRS", "reals": 6, "ad": False, "group": 10, "needs": "Seal of Ascension",
+     "drops": [(22267, "Spellweaver's Turban", "Head", 0.22), (12589, "Dustfeather Sash", "Waist", 0.17)],
+     "steps": ["Blood of the Black Dragon Champion (Drakkisath): The Dragon's Eye, Onyxia", "General Drakkisath's Demise: Eye of the Beast",
+               "Lord Valthalak (the Tier 0.5 chain)"], "note": "a 10-player group"},
+    {"name": "Blackrock Depths", "short": "BRD", "reals": 2, "ad": False, "group": 5,
+     "drops": [(11623, "Spritecaster Cape", "Back", 0.26)], "steps": [], "note": "you have finished its Onyxia steps"},
+    {"name": "Dire Maul East", "short": "DM East", "reals": 5, "ad": False, "group": 5,
+     "drops": [(18316, "Obsidian Bauble", "Off hand", 0.21)], "steps": [], "note": "Pusillin; the Crescent Key for West and North (Classic)"},
+    {"name": "Dire Maul North (Tribute)", "short": "DM North", "reals": 3, "ad": False, "group": 5, "needs": "Crescent Key (Classic)",
+     "drops": [(18497, "Sublime Wristguards", "Wrist", 0.059)], "steps": [], "note": "the Tribute buff works in dungeons, not raids"},
+    {"name": "Blackmaw Hold (new, Azshara)", "short": "Blackmaw Hold", "reals": 7, "ad": False, "group": 5,
+     "drops": [(280057, "Robes of Dark Summons", "Chest", 0.33)], "steps": [], "note": "the best chest until your Robe of the Archmage"},
+    {"name": "Stratholme, service gate (undead side)", "short": "Stratholme undead", "reals": 7, "ad": True, "group": 5,
+     "drops": [(13345, "Seal of Rivendare", "Finger", 0.14)], "steps": [], "note": "Magister's pieces (Dungeon Set 1) drop here and in "
+                                                                                     "Scholomance: the Tier 0.5 chain's input"},
+]
+
+
+def rank_runs(C, val, worn_val):
+    """Each run's expected Fire upgrade a run (sum over its wanted drops he lacks of chance x the gain over what he wears in that slot),
+    its Reals and its steps; ranked by upgrade, then Reals. A run he cannot enter yet (a key he lacks) ranks behind."""
+    out = []
+    for r in RUNS:
+        gain, lacking = 0.0, []
+        for i, nm, slot, p in r["drops"]:
+            if i in C["worn"] or C["own"].get(i) or C["own"].get(nm):
+                continue
+            g = max(0.0, (val.get(i) or 0) - worn_val.get(slot, 0))
+            if g > 0:
+                gain += p * g
+                lacking.append(f"{nm} {p:.0%}")
+        locked = r.get("needs") and not have_key(C, r["needs"])
+        score = gain + 0.4 * r["reals"] + (3 if r["ad"] else 0) + 4 * len(r["steps"])
+        out.append({**r, "gain": round(gain, 1), "lacking": lacking, "locked": bool(locked), "score": round(score, 1)})
+    out.sort(key=lambda r: (r["locked"], -r["score"]))
+    return out
+
+
+def have_key(C, what):
+    if what == "skeleton key":
+        return 5505 in C["done"] or bool(C["own"].get(13704))
+    if what == "Seal of Ascension":
+        return 4743 in C["done"] or bool(C["own"].get(12344))
+    return True   # Classic's keys we cannot see (Crescent Key): treated as open
+
+
+# ----------------------------------------------------------------------------------------------------------------------------------
+# The items (hand-kept for this draft from the research; the build into plan.py makes the data side generic)
+
+
+def plain_coins(c):
+    g, sv = int(c) // G, int(c) // 100 % 100
+    return f"{g:,}g" + (f" {sv}s" if sv else "")
+
+
+def items(C, lists, val, ctx=None):
+    ctx = ctx or {}
+    gp = ctx.get("gold") or {}
+    mount = gp.get("mount") or 1080 * G   # the planner's own figure (plan.MOUNTS, the Honored discount applied), else the draft's
+    msrc = gp.get("mount_source") or "a beta-era guide's prices (Method, 2026-10-21); check the riding trainer"
+    E = []
+
+    def add(track, title, tick, detail, tier="clear", at60=False, when=None, src=None, progress_label=None, id_=None):
+        state, how = check(tick, C)
+        E.append({"id": id_ or re.sub(r"[^a-z0-9]+", "-", (track + " " + title).lower())[:60], "track": track, "title": title,
+                  "tick": tick, "state": state, "done": done_of(state), "how": how, "detail": detail, "tier": tier, "at60": at60,
+                  "when": when, "src": src, "label": progress_label})
+
+    # -- Gold: the mount first (the user's order)
+    add("Gold", "Epic mount: Journeyman Riding and a swift mechanostrider", {"kind": "gold", "need": mount},
+        [f"About {plain_coins(mount)}: 1,000g riding and 200g for the mount, 10% off both at Honored with your city's faction "
+         "(the planner's figure, the same as the Gear & gold tab's).",
+         f"Source: {msrc}; no Blizzard figure found.",
+         "The order you chose: the mount first; the robe, your own enchants and the Reals items still happen alongside; the belt, "
+         "Tier 0.5 from the vendor and the weapon wait until after the mount."], at60=True)
+    # -- Keys and attunements
+    add("Keys and attunements", "Onyxia: the Drakefire Amulet", {"kind": "quest", "ids": [4182, 4183, 4184, 4185, 4186, 4223, 4224, 4241, 4242,
+                                                                                    4264, 4282, 4322, 6402, 6403, 6501, 6502]},
+        ["Next: Stormwind Rendezvous (Squire Rowe, outside Stormwind), then The Great Masquerade, then The Dragon's Eye: the Blood of "
+         "the Black Dragon Champion from General Drakkisath in Upper Blackrock Spire (needs the Seal of Ascension), then the amulet.",
+         "The amulet only has to be in your bags (Blizzard's raid overview). Onyxia's Lair opens 2026-12-09, 40 players."],
+        progress_label="steps done")
+    add("Keys and attunements", "Seal of Ascension (Upper Blackrock Spire)", {"kind": "quest", "ids": [4742, 4743]},
+        ["Vaelan in Lower Blackrock Spire: the three gems from Highlord Omokk, War Master Voone and Overlord Wyrmthalak, and the "
+         "unadorned seal from the spire's trash; then Emberstrife forges it (Classic's chain; Method's Forever guide, 2026-11-30).",
+         "Upper Blackrock Spire is a 10-player instance in Forever (Warcraft Tavern)."], progress_label="steps done")
+    add("Keys and attunements", "Scholomance: the Skeleton Key", {"kind": "quest", "ids": [5092, 5097, 5533, 5537, 5538, 5801, 5803, 5505]},
+        ["Next: All Along the Watchtowers (Western Plaguelands), then Scholomance, Skeletal Fragments, Mold Rhymes With..., Fire Plume "
+         "Forged, Araj's Scarab, The Key to Scholomance (Classic's Alliance chain; Warcraft Tavern says Forever's Scholomance is "
+         "\"based on Classic\": not checked in game).",
+         "Scholomance holds Fire's Witchblade and Bonecreeper Stylus, and 13 Reals a clear."], progress_label="steps done")
+    add("Keys and attunements", "Eye of the Beast (trinket, 7% spell hit for 20 s)", {"kind": "quest", "ids": [5001, 5002, 5081, 5089, 5102]},
+        ["Bijou's Belongings (Lower Blackrock Spire), Message to Maxwell, Maxwell's Mission; General Drakkisath's Command drops from "
+         "Overlord Wyrmthalak and starts General Drakkisath's Demise (Upper Blackrock Spire): Eye of the Beast. In both Fire lists."],
+        progress_label="steps done")
+    # -- Reals
+    add("Reals (Pix Xizzix, Booty Bay)", "Tarnished Undermine Reals for Arcanoweave Cloak, Channeler's Ring and Weakness Analyzer",
+        {"kind": "number", "need": 275},
+        ["75 + 75 + 125 = 275 Reals; the cloak first (the most value a Real), then the ring, then the trinket.",
+         "About one Real from each level-55+ boss, once a day per boss (a player report on Method, 2026-12-01); some bosses give 3. "
+         "The items need level 60, the Reals do not: every boss you kill now counts.",
+         "You can carry 250 (the live tooltip on Wowhead; beta guides say 165): spend before you reach it.",
+         "Channeler's Ring: Pix sells it as an exchange of a Blessed Band of Light (75 Reals), and Blizzard's note of 2026-11-13 says that "
+         "exchange stands first on his list \"until raids open\". You hold no Blessed Band. Check his window at 60."],
+        at60=True, id_="reals-count")
+    for iid, nm, cost in ((272411, "Arcanoweave Cloak", 75), (272406, "Channeler's Ring", 75), (272438, "Weakness Analyzer", 125)):
+        add("Reals (Pix Xizzix, Booty Bay)", f"{nm} ({cost} Reals)", {"kind": "item", "ids": [iid], "name": nm},
+            [f"True Pre-BiS for Fire. {cost} Reals."], at60=True)
+    # -- Professions
+    add("Professions", "Enchanting to 300", {"kind": "skill", "prof": "Enchanting", "need": 300},
+        ["About 55g to 285 with the recipes you know (your page's Enchanting table), then Enchant Cloak - Superior Defense from the "
+         "trainer, orange to 305 at about 1g a cast, or your three Formula: Enchant Boots - Greater Stamina (in the bank).",
+         "Opens your own Fire enchants: Bracer - Greater Spellpower, Off-Hand - Wisdom, Necklace - Spell Power."])
+    add("Professions", "Tailoring to 300", {"kind": "skill", "prof": "Tailoring", "need": 300},
+        ["About 80-150g to 300 once you have learned the trainer's Runecloth patterns (Runecloth Cuffs, Runecloth Shoulders and the like): "
+         "an estimate, about 90 crafts at about 1g lost each after resale (none sells for its materials). The recipes you know today stop "
+         "at 260 and would cost about 350g to get there (your page's Tailoring table), so learn the patterns first. The trainer check "
+         "below (which Runecloth patterns from 250 up you can learn) settles the figure.",
+         "Robe of the Archmage needs about 290-300 (the client's yellow is 310).",
+         "Mooncloth is not a way up: one craft every 4 days (its 95-hour cooldown in the client's data)."])
+    add("Professions", "Pattern: Robe of the Archmage (then make it)", {"kind": "recipe", "name": "Robe of the Archmage"},
+        ["About 30g on the auction house (29-32g today, your auction data). Materials about 115g: 12 Bolt of Runecloth, 8 each of Essence "
+         "of Fire, Air, Earth and Water, 2 Rune Thread, 10 Viridian Dye.",
+         "Binds when picked up: only a tailor mage wears it. True Pre-BiS chest for Fire, 0.6% ahead of Robes of Dark Summons."])
+    add("Professions", "Robe of the Archmage", {"kind": "item", "ids": [14152], "name": "Robe of the Archmage"},
+        ["Made with your Tailoring; enchant it with your own Chest enchant."], at60=False)
+    add("Professions", "Cooking to 225 (stat food)", {"kind": "skill", "prof": "Cooking", "need": 225},
+        ["About 5g with the recipes you know (your page). Raid food (Lobster Stew, Runn Tum Tuber Surprise) costs pennies at the "
+         "auction house, so this is for questing food and the journey."], tier="worth")
+    add("Professions", "First Aid to 300", {"kind": "skill", "prof": "First Aid", "need": 300},
+        ["Runecloth Bandage x65 from your own Runecloth, about 3g; Heavy Runecloth Bandage at the trainer (Classic)."], tier="worth")
+    # -- Your own enchants (recipes)
+    for nm, fav, st, mats in (("Enchant Bracer - Greater Spellpower", 240, "Honored", "about 17g of materials"),
+                              ("Enchant Off-Hand - Wisdom", 240, "Honored", "about 27g of materials"),
+                              ("Enchant Necklace - Spell Power", 120, "Friendly", "about 25g; you hold the shards and essences")):
+        add("Your own enchants", nm, {"kind": "recipe", "name": nm},
+            [f"Azeroth Commerce Authority at {st}, {fav} Merchant's Favor (Alynsia, Three Corners, Redridge; boost-seller and guide sites, "
+             f"not checked). {mats}.", "Skill 300 for the bracer and off-hand; 210 for the necklace."])
+    # -- Reputations (three tiers)
+    add("Reputations", "Azeroth Commerce Authority: Honored", {"kind": "rep", "faction": "Azeroth Commerce Authority", "standing": "Honored"},
+        ["Clear win: your bank holds six Craftsman's Writs, four Sealed Expert's Writs and five Waylaid Crates (ForeverTape).",
+         "A writ gives 75, 125 or 200 reputation, each order once a day; filled crates give Merchant's Favor, which buys the formulas.",
+         "Merchant's Favor is a currency our data cannot see: the number box is yours."], tier="clear")
+    add("Reputations", "Merchant's Favor for the three formulas", {"kind": "number", "need": 600},
+        ["240 + 240 + 120 = 600 Favor (guide sites' prices). Type what your currency tab shows."], tier="clear", id_="favor-count")
+    add("Reputations", "Argent Dawn: Honored (the Tier 0.5 chain)", {"kind": "rep", "faction": "Argent Dawn", "standing": "Honored"},
+        ["Stratholme and Scholomance clears give about 450-500 a run (a boost-seller guide), so your Reals runs raise it too.",
+         "Scourgestones: 20 Minion's, 10 Invader's or 1 Corruptor's for 25 and a Valor Token, with the Argent Dawn Commission worn "
+         "(you hold 9 Minion's, 1 Invader's and the Commission, in the bank).",
+         "A seller page says the Tier 0.5 chain's brazier needs Honored."], tier="clear")
+    add("Reputations", "Timbermaw Hold: Revered (Mantle of the Timbermaw)", {"kind": "rep", "faction": "Timbermaw Hold", "standing": "Revered"},
+        ["Worth it if you like it: Fire's best shoulders on the weights (no set bonus counted), and it sells (about 382g, materials 338g).",
+         "Quests (Classic and new), feathers and beads 5 for 50, new Legashi Horns or Blackmaw Pouches 5 for 100 (a boost-seller guide)."],
+        tier="worth")
+    add("Reputations", "Barkskin Burrow: Honored (satchel, reagent bag pattern)", {"kind": "rep", "faction": "Barkskin Burrow", "standing": "Honored"},
+        ["Worth it if you like it: Mount Hyjal (55-60), 19 quests give 5,600 from Hostile, then Beads for Brerufa (8 beads for 150).",
+         "Honored: Barkskin Satchel (18 slots), Pattern: Mooncloth Reagent Bag, Formula: Enchant Gloves - Lotus Claw. Revered: Wisepaw "
+         "Totem, a 66 spell power staff (a boost-seller guide; the standings are read from tooltips, unconfirmed)."], tier="worth")
+    add("Reputations", "Thorium Brotherhood: Revered (Mighty Intellect)", {"kind": "rep", "faction": "Thorium Brotherhood", "standing": "Revered"},
+        ["Not now: Fire's weapon enchant on the lists is Revelation, not Mighty Intellect. Dark Iron Residue (you hold 49), then Dark "
+         "Iron Ore 10 for 50."], tier="not")
+    # -- Battleground gear (the user's yes for this list)
+    add("Battleground gear", "League of Arathor: Honored (Highlander's Cloth Girdle)", {"kind": "rep", "faction": "The League of Arathor",
+                                                                                     "standing": "Honored"},
+        ["Fire's Easy Pre-BiS belt. About 190 wins to Exalted (a boost-seller guide); Arathi Basin's week is 2026-12-15 to 12-22.",
+         "League Exalted also sells the Ironbark Staff (88 spell power, 2% crit): the best value on the weights for a two-hander."],
+        tier="worth")
+    add("Battleground gear", "Stormpike Guard: Exalted (Tome of Fiery Arcana)", {"kind": "rep", "faction": "Stormpike Guard",
+                                                                                "standing": "Exalted"},
+        ["Fire's True Pre-BiS off hand. Since the rework of 2026-11-25 a match gives 900-1,200 (a boost-seller guide): about 35-50 "
+         "matches. Alterac Valley's quests need level 58 (Blizzard)."], tier="worth", at60=True)
+    add("Battleground gear", "Theramore Expeditionary Force (Darkspear Islands)", {"kind": "rep", "faction": "Theramore Expeditionary Force",
+                                                                                 "standing": "Honored"},
+        ["The Darkspear Islands week is 2026-12-08 to 12-15. Honored: a +16 Int cloak; Revered: Clever Expeditionary's Spellblade "
+         "(72 spell power); Exalted: epic shoulders and gloves (a boost-seller guide). Not on our lists (not checked by the simulator)."],
+        tier="worth", at60=True)
+    # -- Tier 0.5
+    add("Tier 0.5 (Sorcerer's Regalia)", "Six Sorcerer's pieces in Fire's True Pre-BiS list", {"kind": "count",
+                                                                                         "ids": [226935, 226936, 226929, 226930, 226933, 226931],
+                                                                                         "need": 6},
+        ["Two ways: the quest chain from level 58 (it consumes your Magister's pieces, Dungeon Set 1, and has many steps: Valthalak, the "
+         "Three Kings of Flame, ectoplasm, the Ysida rescue) or Deliana in Ironforge for gold: head 88.89g, legs, boots and gloves 50g, "
+         "shoulders 25g, bracers about 25g, about 290g for the six. Whether Deliana sells them before the quests is not confirmed.",
+         "Players report the set bonuses do not work (Blizzard's forums, 2026-11-14 to 11-18); the simulator plays them.",
+         "After the mount (your order)."], tier="worth", at60=True, progress_label="pieces")
+    # -- Gold-making crafts
+    add("Gold-making crafts", "Mooncloth on its cooldown (one every 4 days)", {"kind": "manual"},
+        ["Felcloth x2 (about 1.60g) makes one Mooncloth, about 57g after the auction house's cut (409 sold a day on Insights, which "
+         "runs high). 95 hours between crafts (the client's data). A timer box on the page keeps the last craft's date."],
+        tier="clear", id_="mooncloth-cooldown")
+    add("Gold-making crafts", "The two Mooncloth in your bank: keep until the raids open, then sell", {"kind": "manual"},
+        ["Keep for now: the mount needs about 870g more and 120g does not buy it before 2026-12-09 either way, while the raids' crafted "
+         "tier needs Mooncloth (9 for a tailor's four pieces, a guide's figure), so the price may rise from 12-09. Sell if it has not "
+         "by 12-12. Belt of the Archmage takes 8 and waits until after the mount (your order)."], tier="clear",
+        when="sell from 2026-12-09", id_="mooncloth-bank")
+    add("Gold-making crafts", "Sell your spare formulas and materials", {"kind": "manual"},
+        ["Formula: Enchant Bracer - Greater Agility (bank), the three Boots - Greater Stamina once learned, Formula: Smoking Heart of "
+         "the Mountain if you will not make it; Large Radiant Shards, Greater Astral Essence and the dusts you will not use."],
+        tier="worth", id_="sell-spares")
+    add("Gold-making crafts", "Felcloth Bag and Mooncloth Reagent Bag (later)", {"kind": "manual"},
+        ["Small margins (about 5g and 7g over materials at today's prices); the reagent bag's pattern is Barkskin Burrow's. Belt of the "
+         "Archmage (+143g) and Gloves of Spell Mastery (+133g) earn more but each takes 8 Mooncloth."], tier="worth", id_="bags-later")
+    # -- Raid prep (from 2026-12-09)
+    add("Raid prep", "Respec to Fire for raids (and the dual-spec price)", {"kind": "manual"},
+        ["Your choice: Fire for raids. Your questing and PvP build can stay as a second spec if dual spec is affordable.",
+         "Respec from 1g, rising each time (guide sites); dual spec (\"Secondary Talents\") from level 40 at the class trainer, 50g or "
+         "unannounced. Nothing changes in your leveling build before 60."], at60=True, id_="respec-fire")
+    add("Raid prep", "Consumables to stock for a raid night", {"kind": "manual"},
+        ["Flask of Supreme Power (about 30g), Greater Arcane Elixir (1.5g), Elixir of Fire Power, Major Mana Potion (1.5g) x2, Wizard Oil "
+         "(your own Enchanting: Illusion Dust x3, Firebloom x2), Lobster Stew or Runn Tum Tuber Surprise; Fire Protection Potion "
+         "(1.2g) for Onyxia. (The Fire raid page's list; prices from your auction data.)"], at60=True, id_="consumables")
+    add("Raid prep", "Fire resistance for Onyxia", {"kind": "manual"},
+        ["Blizzard advises fire resistance for Onyxia's Lair. No amount is given; potions first, gear only if the raid asks for it."],
+        at60=True, tier="worth", id_="fire-resistance")
+    add("Raid prep", "Weekly lockouts", {"kind": "manual"},
+        ["Barrow Deeps (10), Hyjal Summit (20), Onyxia's Lair (40): one week each; North America resets Tuesday 07:00 PST "
+         "(Warcraft Tavern, quoting the podcast). Barrow Deeps' last three bosses need the Watchers' brooch."], at60=True, id_="lockouts")
+    # -- Small things now
+    tr = (ctx.get("training") or [None])[0]
+    if tr is not None:   # the Town tab's Train step (plan.owed_training): what your spellbook lacks at your level
+        need = tr.get("need") or []
+        add("Now", ("Train " + ", ".join(need) + f" ({plain_coins(tr.get('cost') or 0)})") if need else "Training: nothing owed at your level",
+            {"kind": "training", "need": need, "book": tr.get("book")},
+            ["The Town tab's Train step: the trainer's ranks at your level or below that your spellbook lacks."], tier="clear",
+            id_="train-now")
+
+    E.sort(key=lambda e: next((i for i, t in enumerate(ORDER) if e["track"] == t or e["track"].startswith(t + " ")), len(ORDER)))   # stable: rows keep their order
+    return E
+
+
+# The goal blocks' order on the page (the Delegator's review of 2026-12-06)
+ORDER = ["Now", "Gold", "Keys and attunements", "Reals", "Professions", "Your own enchants", "Reputations", "Tier 0.5",
+         "Battleground gear", "Gold-making crafts", "Raid prep"]
+
+
+SKIPPED = [
+    ("The Watchers (Barrow Deeps door, Brilliance rings)", "no reputation source before the raids; the only known one is a rare statuette"),
+    ("Guardians of Hyjal (crafted tier patterns)", "650 from quests, no repeatable known; the recipes need raid essence from 2026-12-09"),
+    ("Cenarion Circle", "its repeatable text hand-in is \"intentionally unavailable\" (a Blizzard hotfix excerpt, 2026-11-25); nothing "
+                        "on Fire's lists"),
+    ("Powderfuse, Kirin Tor, Brotherhood of the Horse, Steamwheedle, Nightclaw, High Order", "leveling items or cosmetics only"),
+    ("Wintersaber Trainers", "a 1,125g mount after 200-250 hours of turn-ins (a boost-seller guide)"),
+    ("Brilliant Wizard Oil", "Zandalar Tribe Honored, which nobody can reach without Zul'Gurub; Wizard Oil is yours to make"),
+    ("Enchant Weapon - Spell Power, Gloves - Fire Power", "Molten Core and Ahn'Qiraj formulas, not in Forever"),
+    ("Formula: Enchant Weapon - Crusader (about 300g)", "a melee enchant to sell as a service, not yours to wear"),
+    ("Gloves of Spell Mastery", "Fire's True gloves are the Sorcerer's; the pattern is cheap (about 40g) but each pair takes 8 Mooncloth"),
+    ("Shaper's Terrace", "nothing on Fire's lists (6 Reals a clear)"),
+    ("World bosses", "no source says any is live"),
+]
+
+CHECKS = [
+    "Riding trainer at 60: the price of Journeyman Riding and the swift mechanostrider, with your Honored discount.",
+    "Currency tab: how many Tarnished Undermine Reals and how much Merchant's Favor you have.",
+    "Deliana (Ironforge): are the Sorcerer's pieces buyable now, or greyed behind the quests?",
+    "Class trainer: the talent reset price and the Secondary Talents price.",
+    "Alynsia (Three Corners, Redridge): what the Honored formulas cost in Merchant's Favor.",
+    "Pix Xizzix at 60: is Channeler's Ring sold for Reals, or only as an exchange of a Blessed Band of Light?",
+    "Tailoring trainer: which Runecloth patterns from 250 up you can learn.",
+    "Dual spec: do your action bars change with the spec (then the Fire keys below need no rebinding)?",
+]
+
+WEEK = [("2026-12-07", "2026-12-14", "Darkmoon Faire in Mulgore (card decks cannot be made yet: Blizzard, 2026-12-04)"),
+        ("2026-12-08", "2026-12-15", "Darkspear Islands battleground week (Theramore Expeditionary Force)"),
+        ("2026-12-09", None, "Raids open: Barrow Deeps, Hyjal Summit, Onyxia's Lair; the Blessed Band exchange's \"until raids open\""),
+        ("2026-12-15", "2026-12-22", "Arathi Basin week (League of Arathor)"),
+        ("2026-12-15", "2027-01-02", "Winter Veil")]
+
+
+# ----------------------------------------------------------------------------------------------------------------------------------
+# Next up: the top three things for a session of two or three runs (re-ranked on each refresh as items tick)
+
+
+def dated(C):
+    """The time-critical items for Next up, with their dates (the Delegator's point 4)."""
+    band = bool(C["own"].get(272407) or C["own"].get("Blessed Band of Light"))
+    out = [{"title": "Blessed Band of Light to Channeler's Ring: until the raids open (2026-12-09)", "until": "2026-12-08",
+            "why": ("you hold a Blessed Band: trade it at Pix Xizzix before 12-09" if band else
+                    "you hold no Blessed Band (ForeverTape): nothing to exchange; the ring stays 75 Reals' worth after 12-09 if Pix "
+                    "sells it outright (a check below)")},
+           {"title": "Darkmoon Faire in Mulgore, 12-07 to 12-14", "until": "2026-12-14", "why": "the buffs and tickets; card decks cannot be made yet (Blizzard, 12-04)"},
+           {"title": "Darkspear Islands week, 12-08 to 12-15", "until": "2026-12-15", "why": "Theramore Expeditionary Force reputation; you reach 60 for it"},
+           {"title": "Raids open 2026-12-09", "until": "2026-12-09", "why": "Onyxia needs the Drakefire Amulet (12 of 16 steps done); Mooncloth may rise then"},
+           {"title": "Mooncloth: craft when its 95-hour cooldown is up; keep the 2 in the bank until 12-09", "until": "2026-12-12",
+            "why": "120g does not buy the mount before the raids either way; the raids' crafted tier needs Mooncloth (a guide's figure); "
+                   "sell from 12-09, or by 12-12 if the price has not moved (our judgment)"}]
+    return [x for x in out if x["until"] >= TODAY.isoformat()]
+
+
+def week():
+    """The this-week strip: an entry stays while its last day (or its one day) is today or later."""
+    return [(a, b, t) for a, b, t in WEEK if (b or a) >= TODAY.isoformat()]
+
+
+def next_up(C, E, runs):
+    out = []
+    usable = [r for r in runs if not r["locked"]][:3]
+    for r in usable[:3]:
+        why = []
+        if r["lacking"]:
+            why.append("Fire drops you lack: " + ", ".join(r["lacking"]))
+        why.append(f"about {r['reals']} Reals a clear")
+        if r["ad"]:
+            why.append("Argent Dawn reputation")
+        why += r["steps"]
+        out.append({"title": f"Run {r['name']}", "why": "; ".join(why)})
+    if any(e["track"] == "Reputations" and "Commerce" in e["title"] and not e["done"] for e in E):
+        out.append({"title": "Turn in the writs and crates in your bank at Three Corners (Redridge)",
+                    "why": "six Craftsman's Writs, four Sealed Expert's Writs, five Waylaid Crates: about 1,000 short of Friendly"})
+    if not done_of(check({"kind": "quest", "ids": [6402]}, C)[0]):
+        out.append({"title": "Stormwind Rendezvous (Onyxia), on your next Stormwind visit",
+                    "why": "Jail Break! is done: the next step is outside Stormwind's gates"})
+    return out[:5]
+
+
+# ----------------------------------------------------------------------------------------------------------------------------------
+# Rendering
+
+
+def esc(t):
+    return html.escape(str(t), quote=True)
+
+
+def bar(have, need):
+    pct = 0 if not need else min(100, round(100 * have / need))
+    return (f'<div class="meter" role="img" aria-label="{pct}% done"><span style="width:{pct}%"></span></div>', pct)
+
+
+def state_text(e):
+    s = e["state"]
+    if s is True:
+        return "done"
+    if s is False:
+        return "not yet"
+    if isinstance(s, tuple):
+        return f"{s[0]:,}/{s[1]:,}"
+    return "you tick it"
+
+
+# The To-do tab's own styles, scoped to its panel and the two level-60 parts (the checklist's .num and .tag are taken)
+CSS = """
+#todo .todo-row { border-top: 1px solid var(--line); padding: 6px 0; }
+#todo .todo-row:first-of-type { border-top: 0; }
+#todo .todo-row summary { list-style: none; cursor: pointer; display: flex; gap: 10px; align-items: baseline; }
+#todo .todo-row summary::-webkit-details-marker { display: none; }
+#todo .todo-row .t { flex: 1; min-width: 0; }
+#todo .todo-row .st { font-size: .85rem; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+#todo .todo-row.done .t { text-decoration: line-through; color: var(--muted); }
+#todo .todo-row .d { margin: 6px 0 4px 26px; font-size: .92rem; }
+#todo .todo-row .d p { margin: 4px 0; }
+#todo .todo-row .tick { font-size: .8rem; color: var(--why); }
+#todo .todo-row .st.conflict { color: var(--accent); white-space: normal; text-align: right; max-width: 22em; }
+#todo .tg { font: 600 .72rem var(--display); text-transform: uppercase; letter-spacing: .08em; padding: 0 5px; border-radius: 4px;
+  border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+#todo .tg.clear { color: var(--tick); border-color: var(--tick); }
+#todo .tg.at60 { color: var(--accent); border-color: var(--accent); }
+#todo .week { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 16px; }
+#todo .week .w { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: .88rem; }
+#todo .week .w b { font-family: var(--display); font-size: 1rem; }
+#todo .next ol { margin: 6px 0 0 18px; padding: 0; }
+#todo .next li { margin: 6px 0; }
+#todo .next .nwhy { display: block; color: var(--muted); font-size: .88rem; }
+#todo .goals { display: grid; gap: 14px; }
+#todo input.qty { width: 5.5em; font: inherit; padding: 1px 4px; }
+#todo .manual { display: inline-flex; gap: 6px; align-items: center; }
+#todo .lvnote { margin: 4px 0 10px; }
+.at60part { margin-top: 18px; }
+.at60part table.gear td, .at60part table.gear th, #todo table.gear td, #todo table.gear th { padding: 3px 8px; vertical-align: top; }
+"""
+
+ENABLED = {"arcea": "fire"}   # characters with a To-do tab (2026-12-06, the user's yes through the Delegator: Arcea, Fire for raids)
+STORE = "todo:"               # localStorage key prefix: one key per character, never per refresh, so a refresh keeps your boxes
+
+
+def row_html(e, C):
+    cls = "todo-row" + (" done" if e["done"] else "")
+    k = e["tick"]["kind"]
+    if k == "manual":
+        ctl = f'<input type="checkbox" class="man" data-k="{esc(e["id"])}" aria-label="done">'
+    elif k == "number":
+        ctl = (f'<span class="manual"><input type="number" class="qty" min="0" data-k="{esc(e["id"])}" aria-label="how many you have">'
+               f'<span class="small muted">/ {e["tick"]["need"]}</span></span>')
+    else:   # ticked from the data; a box you tick before the data show it stays ticked, and the row says so (never flipped silently)
+        ctl = (f'<input type="checkbox" class="man auto" data-k="{esc(e["id"])}" data-auto="{1 if e["done"] else 0}" '
+               f'data-src="{esc(e["how"])}" aria-label="done"' + (" checked disabled" if e["done"] else "") + ">")
+    tags = ""
+    if e["tier"] == "clear":
+        tags += '<span class="tg clear">clear win</span> '
+    elif e["tier"] == "worth":
+        tags += '<span class="tg">worth it if you like it</span> '
+    if e["at60"] and C["level"] < 60:
+        tags += '<span class="tg at60">at 60</span> '
+    if e.get("when"):
+        tags += f'<span class="tg">{esc(e["when"])}</span> '
+    meter = bar(*e["state"])[0] if isinstance(e["state"], tuple) and not e["done"] else ""
+    det = "".join(f"<p>{esc(p)}</p>" for p in e["detail"])
+    return (f'<details class="{cls}"><summary>{ctl}<span class="t">{esc(e["title"])} {tags}</span>'
+            f'<span class="st">{esc(state_text(e))}</span></summary><div class="d">{meter}{det}'
+            f'<p class="tick">Ticks from: {esc(e["how"])}</p></div></details>')
+
+
+def track_rank(tr):
+    return next((i for i, t in enumerate(ORDER) if tr == t or tr.startswith(t + " ")), len(ORDER))
+
+
+def panel_html(C, E, runs):
+    tracks = sorted(dict.fromkeys(e["track"] for e in E), key=track_rank)
+    wk = "".join(f'<div class="w"><b>{esc(a[5:])}{" to " + esc(b[5:]) if b else ""}</b> {esc(t)}</div>' for a, b, t in week())
+    li = lambda x: f'<li><strong>{esc(x["title"])}</strong><span class="nwhy">{esc(x["why"])}</span></li>'
+    nu, dt = next_up(C, E, runs), dated(C)
+    goals = []
+    for tr in tracks:
+        es = [e for e in E if e["track"] == tr and e["tier"] != "not"]
+        if es:
+            nd = sum(1 for e in es if e["done"])
+            goals.append(f'<section class="card" data-block="{esc(tr)}"><h3><span class="where">{nd} of {len(es)} done</span>{esc(tr)}</h3>'
+                         + "".join(row_html(e, C) for e in es) + "</section>")
+    runs_rows = "".join(
+        f"<tr><td>{esc(r['name'])}{' <span class=tg>' + esc('needs ' + r['needs']) + '</span>' if r['locked'] else ''}</td>"
+        f"<td class='n'>{r['score']}</td><td class='n'>{r['gain']}</td><td>{esc(', '.join(r['lacking']) or '-')}</td><td class='n'>{r['reals']}</td>"
+        f"<td>{'yes' if r['ad'] else '-'}</td><td>{esc('; '.join(r['steps']) or '-')}</td></tr>" for r in runs)
+    skipped = "".join(f"<li><strong>{esc(a)}</strong>: {esc(b)}</li>" for a, b in SKIPPED) + \
+        "".join(f"<li><strong>{esc(e['title'])}</strong>: {esc(e['detail'][0].removeprefix('Not now: '))}</li>" for e in E if e["tier"] == "not")
+    checks = "".join(f"<li>{esc(c)}</li>" for c in CHECKS)
+    lv = (f"Level {C['level']}: rows marked “at 60” wait for 60; from 60 the page opens on this tab." if C["level"] < 60 else "")
+    return f"""<h2>To-do</h2>
+  <p class="small muted lvnote">{esc(lv)} Ticks come from your last logout ({esc(C['logout'])}) and your bags ({esc(C['bags_when'])}).
+  A box you tick before the data show it stays ticked, and the row says the data do not show it yet. Boxes and numbers you type stay in
+  this browser across refreshes.</p>
+  <div class="week">{wk}</div>
+  <section class="card next"><h3><span class="where">This session</span>Next up</h3><ol>{''.join(li(x) for x in nu)}</ol>
+  {'<h4>Dated</h4><ul>' + ''.join(li(x) for x in dt) + '</ul>' if dt else ''}
+  <p class="small muted">Re-ranked at every refresh: a run ranks by the Fire drops you still lack (their chance times the gain over what
+  you wear), its Reals, Argent Dawn reputation and the key or attunement steps in it. Two or three runs a day (your answer).</p></section>
+  <h2>Goals</h2>
+  <div class="goals">{''.join(goals)}</div>
+  <section class="card"><h3><span class="where">Ranked</span>Dungeon runs for Fire</h3>
+  <div class="tablewrap"><table class="gear small"><thead><tr><th>Run</th><th class="n">Score</th><th class="n">Upgrade a run</th><th>Fire drops you lack</th>
+  <th class="n">Reals</th><th>Argent Dawn</th><th>Steps in it</th></tr></thead><tbody>{runs_rows}</tbody></table></div>
+  <p class="small muted">Score: the upgrade a run, plus 0.4 a Real, 3 for Argent Dawn reputation and 4 for each key or attunement step
+  (our weighting, fixed; each part is in its column); a run you cannot enter yet ranks last. "Upgrade a run": each wanted drop's chance
+  times its gain over what you wear, in Fire's stat-weight units (a linear estimate, set bonuses and on-use effects not counted).
+  Chances: the raid page's (Wowhead's live counts or Classic's table). Reals a clear: a player report on Method (2026-12-01). Argent
+  Dawn: about 450-500 a clear (a boost-seller guide).</p></section>
+  <details class="card"><summary><strong>Not now</strong> (folded, with the reason)</summary><ul class="small">{skipped}</ul></details>
+  <section class="card"><h3><span class="where">From you</span>Checks we need</h3><ol class="small">{checks}</ol></section>"""
+
+
+def gear_part(C, lists, val, ctx):
+    grows, seen_slot = [], {}
+    for (slot, ei, en, ef), (_, ti, tn, tf) in zip(lists["Easy Pre-BiS"], lists["True Pre-BiS"]):
+        n = seen_slot.get(slot, 0)
+        seen_slot[slot] = n + 1
+        aslot = ARMORY_SLOT[slot][min(n, len(ARMORY_SLOT[slot]) - 1)]
+        wid, wname = C["worn_slot"].get(aslot, (None, "-"))
+        sec = SECOND.get(slot) if n == 0 else None
+        have = lambda i, nm: " &#10003;" if (i in C["worn"] or C["own"].get(i) or C["own"].get(nm)) else ""
+        sec_html = (f'{esc(sec[1])} <span class="small muted">{val.get(sec[0], "")}</span><br><span class="small muted">{esc(sec[2])}; '
+                    f'{esc(sec[3])}</span>' if sec and sec[0] not in (ei, ti) else "-")
+        grows.append(f"<tr><td>{esc(slot)}</td><td>{esc(wname)} <span class='small muted'>{val.get(wid, '')}</span></td>"
+                     f"<td>{esc(en)}{have(ei, en)} <span class='small muted'>{val.get(ei, '')}</span><br><span class='small muted'>{esc(ef)}</span></td>"
+                     f"<td>{esc(tn)}{have(ti, tn)} <span class='small muted'>{val.get(ti, '')}</span><br><span class='small muted'>{esc(tf)}</span></td>"
+                     f"<td>{sec_html}</td></tr>")
+    gp = (ctx or {}).get("gold") or {}
+    mount = plain_coins(gp.get("mount") or 1080 * G)
+    return f"""<section class="card at60part"><h3><span class="where">At 60: Fire, Alliance</span>Pre-BiS by slot</h3>
+  <div class="tablewrap"><table class="gear small"><thead><tr><th>Slot</th><th>You wear</th><th>Easy Pre-BiS</th><th>True Pre-BiS</th>
+  <th>Second choice</th></tr></thead><tbody>{''.join(grows)}</tbody></table></div>
+  <p class="small muted">The small numbers: Fire's True Pre-BiS stat weights times the item's stats (a linear estimate that ranks items in a
+  slot; not DPS: trinket on-use effects and set bonuses read as 0, so both trinkets you wear show 0). Lists: the Fire raid page (full
+  raid, the community simulator). &#10003; = you own it. Gold: the epic mount first (about {esc(mount)}, {esc(gp.get('mount_source') or 'an estimate')}),
+  then Belt of the Archmage, Tier 0.5 from the vendor, Sageblade.</p></section>"""
+
+
+FIRE_KEYS = [("Q", "Frostbolt", "Fireball", "the cast you press most, as Frostbolt is now"),
+             ("R", "Ice Lance", "Scorch", "keeps Fire Vulnerability at 5 stacks and fills short gaps (23 casts a fight)"),
+             ("C", "Cone of Cold", "Pyroblast", "a fast key for the 3-stack Heating Up proc (14 casts a fight)"),
+             ("Mouse 5", "Fire Blast", "Fire Blast", "unchanged: on cooldown every 6 seconds"),
+             ("Sniper (F7)", "Arcane Missiles", "Arcane Missiles", "unchanged: on Missile Barrage"),
+             ("1", "free", "Arcane Blast", "once about every 20 seconds to keep its buff: a slow key is fine"),
+             ("2", "free", "Combustion", "once a fight, at 5 stacks of Fire Vulnerability"),
+             ("X", "Ice Barrier", "free", "the Fire build has no Ice Barrier"),
+             ("Shift+V", "Cold Snap", "free", "the Fire build has no Cold Snap"),
+             ("E, F, Mouse 4, V, 3, 4, F8", "Frost Nova, Blink, Counterspell, Polymorph, trinket, Evocation, mana gem", "unchanged", "")]
+
+
+def fight_part():
+    keys = "".join(f"<tr><td>{esc(a)}</td><td>{esc(b)}</td><td><strong>{esc(c)}</strong></td><td>{esc(d)}</td></tr>" for a, b, c, d in FIRE_KEYS)
+    return f"""<section class="card at60part"><h3><span class="where">At 60: raids</span>Fire's rotation</h3>
+  <p class="small">Before the pull: Pyroblast. Then the first one ready: Pyroblast at 3 stacks of Heating Up; Fire Blast; Scorch while Fire
+  Vulnerability is under 5 stacks or under 5 seconds; Arcane Blast to keep its buff; Arcane Missiles on Missile Barrage; Fireball; Scorch.
+  Combustion once a fight. (The Fire raid page's list.)</p>
+  <h4>A proposal only: which of your keys would carry Fire's spells</h4>
+  <div class="tablewrap"><table class="gear small"><thead><tr><th>Key</th><th>Now</th><th>Proposed for Fire raids</th><th>Why</th></tr></thead>
+  <tbody>{keys}</tbody></table></div>
+  <p class="small muted">A proposal only: nothing in your key layout changes until you say so. It waits for the dual-spec check (does dual
+  spec swap your action bars? Then Fire's bars can hold this without touching your questing and PvP bars).</p></section>"""
+
+
+SCRIPT = """(function () {
+  var main = document.querySelector("main"), key = "%s" + (main && main.dataset.char || ""), state = {};
+  try { state = JSON.parse(localStorage.getItem(key) || "{}"); } catch (e) { state = {}; }
+  document.querySelectorAll("#todo input.man, #todo input.qty").forEach(function (b) {
+    var k = b.getAttribute("data-k");
+    if (b.getAttribute("data-auto") === "1") { return; }   // the data show it done: nothing to tick
+    if (b.type === "checkbox") { b.checked = !!state[k]; } else if (state[k] != null) { b.value = state[k]; }
+    b.addEventListener("click", function (e) { e.stopPropagation(); });
+    function mark() {
+      if (!b.classList.contains("auto")) return;
+      var row = b.closest("details"), st = row.querySelector(".st");
+      if (!st.getAttribute("data-was")) st.setAttribute("data-was", st.textContent);
+      if (b.checked) {
+        st.textContent = "you ticked it; the data (" + b.getAttribute("data-src") + ") do not show it yet";
+        st.classList.add("conflict");
+      } else { st.textContent = st.getAttribute("data-was"); st.classList.remove("conflict"); }
+    }
+    mark();
+    b.addEventListener("change", function () {
+      state[k] = b.type === "checkbox" ? b.checked : b.value;
+      try { localStorage.setItem(key, JSON.stringify(state)); } catch (e) {}
+      mark();
+    });
+  });
+})();""" % STORE
+
+
+KINDS = {"quest", "item", "count", "recipe", "skill", "rep", "gold", "level", "manual", "number", "training"}
+
+
+def check_page(C, E, runs):
+    """The page check (the Delegator's build notes, 2026-12-06): no empty block, every row says what ticks it, no past date in the strip
+    or the Dated list, ids unique (your boxes are stored under them)."""
+    out = []
+    ids = [e["id"] for e in E]
+    out += [f"duplicate row id {i}" for i in sorted({i for i in ids if ids.count(i) > 1})]
+    for e in E:
+        if e["tick"]["kind"] not in KINDS:
+            out.append(f"{e['title']}: unknown tick kind {e['tick']['kind']}")
+        if not e["how"] or e["how"] == "?":
+            out.append(f"{e['title']}: nothing says what ticks it")
+        if e["tick"]["kind"] not in ("manual", "number") and e["state"] is None:
+            out.append(f"{e['title']}: an auto row the data cannot tick")
+    for tr in dict.fromkeys(e["track"] for e in E):
+        if not [e for e in E if e["track"] == tr and e["tier"] != "not"]:
+            if any(e["track"] == tr for e in E if e["tier"] != "not"):
+                out.append(f"empty block {tr}")
+    for tr in ORDER:
+        if not any(track_rank(e["track"]) == ORDER.index(tr) and e["tier"] != "not" for e in E):
+            out.append(f"no rows in the {tr} block")
+    t = TODAY.isoformat()
+    out += [f"past date in the strip: {a} {x}" for a, b, x in week() if (b or a) < t]
+    out += [f"past date in Dated: {x['title']}" for x in dated(C) if x["until"] < t]
+    if not next_up(C, E, runs):
+        out.append("Next up is empty")
+    if not week():
+        out.append("the this-week strip is empty (add the coming weeks to WEEK)")
+    return out
+
+
+def build(name, ctx=None):
+    """The To-do tab and the two level-60 parts for the checklist (checklist.render), or None for a character without one."""
+    if name not in ENABLED:
+        return None
+    C = load(name, ctx)
+    lists = fire_lists()
+    ids = {(i, slot) for lst in lists.values() for slot, i, _, _ in lst}
+    ids |= {(s_[0], slot) for slot, s_ in SECOND.items()}
+    ids |= {(i, slot) for r in RUNS for i, _, slot, _ in r["drops"]}
+    for slot, aslots in ARMORY_SLOT.items():
+        for asl in aslots:
+            if asl in C["worn_slot"]:
+                ids.add((C["worn_slot"][asl][0], slot))
+    val = values(sorted(ids))
+    fix_suffixes(C, val)
+    worn_val = {}
+    for slot, aslots in ARMORY_SLOT.items():
+        vs = [val.get(C["worn_slot"][x][0], 0) for x in aslots if x in C["worn_slot"]]
+        worn_val[slot] = min(vs) if vs else 0   # two rings or trinkets: a new one replaces the weaker
+    E = items(C, lists, val, ctx)
+    runs = rank_runs(C, val, worn_val)
+    return {"panel": panel_html(C, E, runs), "gear": gear_part(C, lists, val, ctx), "fight": fight_part(), "css": CSS,
+            "script": SCRIPT, "char": name, "default": "todo" if C["level"] >= 60 else "town",
+            "problems": check_page(C, E, runs), "keys": [e["id"] for e in E], "next_up": next_up(C, E, runs),
+            "items": E, "runs": runs, "level": C["level"]}
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Print the To-do tab's check and its Next up (the page is written by plan.py)")
+    ap.add_argument("name")
+    a = ap.parse_args()
+    T = build(a.name)
+    if T is None:
+        sys.exit(f"{a.name} has no To-do tab (todo.ENABLED)")
+    print("NEXT UP")
+    for i, x in enumerate(T["next_up"]):
+        print(f"{i + 1}. {x['title']} ({x['why']})")
+    print("\nCHECK:", "; ".join(T["problems"]) or "clean")
+    sys.exit(1 if T["problems"] else 0)
+
+
+if __name__ == "__main__":
+    main()
