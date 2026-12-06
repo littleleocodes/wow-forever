@@ -44,6 +44,20 @@ Cloud notes:
   say "Being checked". Do not regenerate pages or re-write those files in a cloud session to "fix" it. The fix, agreed with the audit
   session for the next re-pin when every play check runs again: hash files with CRLF read as LF, write rotation and gear files with LF.
 
+## Re-make after 2026-12-09 (waits for the user's word)
+
+Items queued for the re-make once the raids are open; none of them starts before the user says so.
+- **Enchant Weapon - Spell Power in five standard gear sets** (found 2026-12-06 in Arcea's end-game research; queued by the
+  Delegator's ruling the same day). Its only source is Molten Core, which Forever lacks, yet it sits on the weapon of
+  `raidsim/gear_sets/forever/druid-balance-p1.p1opt`, `mage-dps-p1.p1opt`, `priest-dps-p0.p1opt`, `shaman-elemental-phase_1.p1opt`
+  and `warlock-dps-mc.p1opt` (`.gear.json`). No list or tier set (`tiers/`) carries it, so the pages' gear tables and True Pre-BiS
+  numbers are clean; the standard sets drive the rotation searches and races. Give each a reachable enchant (the spec's True Pre-BiS
+  list's own: Revelation for the warlock), then re-race the entries, re-run their play checks, and rewrite the warlock guide's line
+  (`_reference/data/guides/warlock.json`: "The simulated weapon carries Enchant Weapon - Spell Power, so that line never fires"),
+  re-checking the Revelation Shadow Bolt line it describes.
+- Lesson of the same day (the Delegator's): a research file must not cite a source a refresh overwrites. Keep a dated copy of the
+  armory snapshot a finding cites beside the report (Arcea's 12-05 quest list was overwritten before the Onyxia finding was checked).
+
 ## Where things stand (2026-10-17)
 
 - **The 70425 re-run** (started 2026-10-16; plan, scope and checklist in `_reference/rerun-70425.md`). Talent and spellbook data are client
