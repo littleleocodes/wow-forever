@@ -23,11 +23,11 @@
     "id": 47
    },
    "standing": {
-    "raw": 15593,
-    "value": 6593,
-    "max": 12000,
-    "tier": 5,
-    "name": "Honored"
+    "raw": 22683,
+    "value": 1683,
+    "max": 21000,
+    "tier": 6,
+    "name": "Revered"
    }
   },
   {
@@ -39,11 +39,11 @@
     "id": 577
    },
    "standing": {
-    "raw": 1307,
-    "value": 1307,
-    "max": 3000,
-    "tier": 3,
-    "name": "Neutral"
+    "raw": 6143,
+    "value": 3143,
+    "max": 6000,
+    "tier": 4,
+    "name": "Friendly"
    }
   },
   {
@@ -55,8 +55,8 @@
     "id": 92
    },
    "standing": {
-    "raw": 4290,
-    "value": 1290,
+    "raw": 6290,
+    "value": 3290,
     "max": 6000,
     "tier": 4,
     "name": "Friendly"
@@ -71,11 +71,27 @@
     "id": 87
    },
    "standing": {
-    "raw": -11000,
-    "value": 31000,
+    "raw": -32800,
+    "value": 9200,
     "max": 36000,
     "tier": 0,
     "name": "Hated"
+   }
+  },
+  {
+   "faction": {
+    "key": {
+     "href": "https://us.api.blizzard.com/data/wow/reputation-faction/609?namespace=static-1.60.1_70399-forever-us"
+    },
+    "name": "Cenarion Circle",
+    "id": 609
+   },
+   "standing": {
+    "raw": 325,
+    "value": 325,
+    "max": 3000,
+    "tier": 3,
+    "name": "Neutral"
    }
   },
   {
@@ -87,11 +103,11 @@
     "id": 470
    },
    "standing": {
-    "raw": 1545,
-    "value": 1545,
-    "max": 3000,
-    "tier": 3,
-    "name": "Neutral"
+    "raw": 6243,
+    "value": 3243,
+    "max": 6000,
+    "tier": 4,
+    "name": "Friendly"
    }
   },
   {
@@ -103,8 +119,8 @@
     "id": 69
    },
    "standing": {
-    "raw": 11983,
-    "value": 2983,
+    "raw": 17903,
+    "value": 8903,
     "max": 12000,
     "tier": 5,
     "name": "Honored"
@@ -119,11 +135,11 @@
     "id": 72
    },
    "standing": {
-    "raw": 16371,
-    "value": 7371,
-    "max": 12000,
-    "tier": 5,
-    "name": "Honored"
+    "raw": 23330,
+    "value": 2330,
+    "max": 21000,
+    "tier": 6,
+    "name": "Revered"
    }
   },
   {
@@ -135,11 +151,11 @@
     "id": 21
    },
    "standing": {
-    "raw": 1877,
-    "value": 1877,
-    "max": 3000,
-    "tier": 3,
-    "name": "Neutral"
+    "raw": 8703,
+    "value": 5703,
+    "max": 6000,
+    "tier": 4,
+    "name": "Friendly"
    }
   },
   {
@@ -151,11 +167,27 @@
     "id": 54
    },
    "standing": {
-    "raw": 14507,
-    "value": 5507,
+    "raw": 18638,
+    "value": 9638,
     "max": 12000,
     "tier": 5,
     "name": "Honored"
+   }
+  },
+  {
+   "faction": {
+    "key": {
+     "href": "https://us.api.blizzard.com/data/wow/reputation-faction/59?namespace=static-1.60.1_70399-forever-us"
+    },
+    "name": "Thorium Brotherhood",
+    "id": 59
+   },
+   "standing": {
+    "raw": 700,
+    "value": 700,
+    "max": 3000,
+    "tier": 3,
+    "name": "Neutral"
    }
   },
   {
@@ -183,8 +215,8 @@
     "id": 529
    },
    "standing": {
-    "raw": 800,
-    "value": 800,
+    "raw": 1170,
+    "value": 1170,
     "max": 3000,
     "tier": 3,
     "name": "Neutral"
@@ -199,11 +231,11 @@
     "id": 369
    },
    "standing": {
-    "raw": 1407,
-    "value": 1407,
-    "max": 3000,
-    "tier": 3,
-    "name": "Neutral"
+    "raw": 7325,
+    "value": 4325,
+    "max": 6000,
+    "tier": 4,
+    "name": "Friendly"
    }
   },
   {
@@ -215,11 +247,27 @@
     "id": 93
    },
    "standing": {
-    "raw": -9450,
-    "value": 32550,
+    "raw": -19450,
+    "value": 22550,
     "max": 36000,
     "tier": 0,
     "name": "Hated"
+   }
+  },
+  {
+   "faction": {
+    "key": {
+     "href": "https://us.api.blizzard.com/data/wow/reputation-faction/576?namespace=static-1.60.1_70399-forever-us"
+    },
+    "name": "Timbermaw Hold",
+    "id": 576
+   },
+   "standing": {
+    "raw": 505,
+    "value": 505,
+    "max": 3000,
+    "tier": 3,
+    "name": "Neutral"
    }
   },
   {
@@ -231,11 +279,11 @@
     "id": 2826
    },
    "standing": {
-    "raw": 2916,
-    "value": 2916,
-    "max": 3000,
-    "tier": 3,
-    "name": "Neutral"
+    "raw": 3666,
+    "value": 666,
+    "max": 6000,
+    "tier": 4,
+    "name": "Friendly"
    }
   },
   {
@@ -247,8 +295,8 @@
     "id": 2740
    },
    "standing": {
-    "raw": 640,
-    "value": 640,
+    "raw": 650,
+    "value": 650,
     "max": 3000,
     "tier": 3,
     "name": "Neutral"
@@ -263,11 +311,11 @@
     "id": 2827
    },
    "standing": {
-    "raw": 1307,
-    "value": 1307,
-    "max": 3000,
-    "tier": 3,
-    "name": "Neutral"
+    "raw": 5843,
+    "value": 2843,
+    "max": 6000,
+    "tier": 4,
+    "name": "Friendly"
    }
   }
  ]

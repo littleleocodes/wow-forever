@@ -83,11 +83,43 @@
          "name": "Arcane Subtlety",
          "id": 11210
         },
-        "description": "Reduces your target's resistance to all your spells by 8 and reduces the threat caused by your Arcane spells by 15%.",
+        "description": "Reduces your target's resistance to all your spells by 15 and reduces the threat caused by your Arcane spells by 30%.",
+        "cast_time": "Passive",
+        "power_cost": null
+       },
+       "talent_rank": 2
+      },
+      {
+       "talent": {
+        "name": "Magic Absorption",
+        "id": 135341
+       },
+       "spell_tooltip": {
+        "spell": {
+         "name": "Magic Absorption",
+         "id": 29441
+        },
+        "description": "Increases all your resistances by 5 and causes all spells you fully resist to restore 1% of your total mana. Cannot trigger more often than 1 time per sec.",
         "cast_time": "Passive",
         "power_cost": null
        },
        "talent_rank": 1
+      },
+      {
+       "talent": {
+        "name": "Arcane Concentration",
+        "id": 135340
+       },
+       "spell_tooltip": {
+        "spell": {
+         "name": "Arcane Concentration",
+         "id": 11213
+        },
+        "description": "Gives you a 10% chance of entering a Clearcasting state after any damage spell hits a target.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
+        "cast_time": "Passive",
+        "power_cost": null
+       },
+       "talent_rank": 5
       },
       {
        "talent": {
@@ -103,10 +135,25 @@
         "cast_time": "Passive"
        },
        "talent_rank": 2
+      },
+      {
+       "talent": {
+        "name": "Improved Counterspell",
+        "id": 135334
+       },
+       "spell_tooltip": {
+        "spell": {
+         "name": "Improved Counterspell",
+         "id": 11255
+        },
+        "description": "Your Counterspell also Silences the target for 2 sec.",
+        "cast_time": "Passive"
+       },
+       "talent_rank": 1
       }
      ],
      "specialization_name": "Arcane",
-     "spent_points": 8
+     "spent_points": 16
     },
     {
      "specialization": {
@@ -183,6 +230,37 @@
       },
       {
        "talent": {
+        "name": "Improved Frost Nova",
+        "id": 135305
+       },
+       "spell_tooltip": {
+        "spell": {
+         "name": "Improved Frost Nova",
+         "id": 11165
+        },
+        "description": "Reduces the cooldown of your Frost Nova spell by 4 sec.",
+        "cast_time": "Passive",
+        "power_cost": null
+       },
+       "talent_rank": 2
+      },
+      {
+       "talent": {
+        "name": "Permafrost",
+        "id": 135306
+       },
+       "spell_tooltip": {
+        "spell": {
+         "name": "Permafrost",
+         "id": 11175
+        },
+        "description": "Increases the duration of your Chill effects by 33% and reduces the target's speed by an additional 10%.",
+        "cast_time": "Passive"
+       },
+       "talent_rank": 3
+      },
+      {
+       "talent": {
         "name": "Frost Channeling",
         "id": 135302
        },
@@ -207,7 +285,7 @@
          "name": "Ice Lance",
          "id": 1312002
         },
-        "description": "Deals 28 to 33 Frost damage to an enemy target. Deals 300% increased damage to Frozen targets.",
+        "description": "Deals 7 to 9 Frost damage to an enemy target. Deals 300% increased damage to Frozen targets.",
         "cast_time": "Instant",
         "power_cost": "33 Mana",
         "range": "30 yd range",
@@ -225,8 +303,25 @@
          "name": "Arctic Reach",
          "id": 16757
         },
-        "description": "Increases the range of your Frostbolt, Ice Lance, and Blizzard spells and the radius of your Frost Nova and Cone of Cold spells by 10%.",
+        "description": "Increases the range of your Frostbolt, Ice Lance, and Blizzard spells and the radius of your Frost Nova and Cone of Cold spells by 20%.",
         "cast_time": "Passive"
+       },
+       "talent_rank": 2
+      },
+      {
+       "talent": {
+        "name": "Ice Block",
+        "id": 135299
+       },
+       "spell_tooltip": {
+        "spell": {
+         "name": "Ice Block",
+         "id": 11958
+        },
+        "description": "You become encased in a block of ice, protecting you from all physical attacks and spells for 10 sec, but during that time you cannot attack, move, or cast spells.",
+        "cast_time": "Instant",
+        "power_cost": "13 Mana",
+        "cooldown": "5 min cooldown"
        },
        "talent_rank": 1
       },
@@ -248,6 +343,22 @@
       },
       {
        "talent": {
+        "name": "Cold Snap",
+        "id": 135296
+       },
+       "spell_tooltip": {
+        "spell": {
+         "name": "Cold Snap",
+         "id": 12472
+        },
+        "description": "Finishes the remaining cooldown on all your other Frost spells.",
+        "cast_time": "Instant",
+        "cooldown": "10 min cooldown"
+       },
+       "talent_rank": 1
+      },
+      {
+       "talent": {
         "name": "Fingers of Frost",
         "id": 135294
        },
@@ -260,10 +371,27 @@
         "cast_time": "Passive"
        },
        "talent_rank": 2
+      },
+      {
+       "talent": {
+        "name": "Ice Barrier",
+        "id": 135292
+       },
+       "spell_tooltip": {
+        "spell": {
+         "name": "Ice Barrier",
+         "id": 11426
+        },
+        "description": "Shield yourself, absorbing 473 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+        "cast_time": "Instant",
+        "power_cost": "259 Mana",
+        "cooldown": "30 sec cooldown"
+       },
+       "talent_rank": 1
       }
      ],
      "specialization_name": "Frost",
-     "spent_points": 25
+     "spent_points": 34
     }
    ]
   }
