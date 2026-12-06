@@ -1,0 +1,91 @@
+{
+ "note": "Craft spells with a cooldown of an hour or more: Forever's client tables (SpellCooldowns 1.60.1.70888, RecoveryTime or CategoryRecoveryTime, whichever is longer; SkillLineAbility 70862 for the profession). Written 2026-12-06 for professions.skill_plan: a recipe on a cooldown is no skill-up path (Mooncloth, 95 hours, had read 'Craft Mooncloth x8').",
+ "build": "1.60.1.70888",
+ "spells": {
+  "11479": {
+   "name": "Transmute: Iron to Gold",
+   "profession": "Alchemy",
+   "hours": 1.0
+  },
+  "11480": {
+   "name": "Transmute: Mithril to Truesilver",
+   "profession": "Alchemy",
+   "hours": 1.0
+  },
+  "17187": {
+   "name": "Transmute: Arcanite",
+   "profession": "Alchemy",
+   "hours": 47.0
+  },
+  "17559": {
+   "name": "Transmute: Air to Fire",
+   "profession": "Alchemy",
+   "hours": 23.0
+  },
+  "17561": {
+   "name": "Transmute: Earth to Water",
+   "profession": "Alchemy",
+   "hours": 23.0
+  },
+  "17566": {
+   "name": "Transmute: Earth to Life",
+   "profession": "Alchemy",
+   "hours": 23.0
+  },
+  "17560": {
+   "name": "Transmute: Fire to Earth",
+   "profession": "Alchemy",
+   "hours": 23.0
+  },
+  "17563": {
+   "name": "Transmute: Undeath to Water",
+   "profession": "Alchemy",
+   "hours": 23.0
+  },
+  "17562": {
+   "name": "Transmute: Water to Air",
+   "profession": "Alchemy",
+   "hours": 23.0
+  },
+  "17564": {
+   "name": "Transmute: Water to Undeath",
+   "profession": "Alchemy",
+   "hours": 23.0
+  },
+  "17565": {
+   "name": "Transmute: Life to Earth",
+   "profession": "Alchemy",
+   "hours": 23.0
+  },
+  "18560": {
+   "name": "Mooncloth",
+   "profession": "Tailoring",
+   "hours": 95.0
+  },
+  "22430": {
+   "name": "Refined Scale of Onyxia",
+   "profession": "Alchemy",
+   "hours": 2.0
+  },
+  "4073": {
+   "name": "Mechanical Dragonling",
+   "profession": "Engineering",
+   "hours": 1.0
+  },
+  "12749": {
+   "name": "Mithril Mechanical Dragonling",
+   "profession": "Engineering",
+   "hours": 1.0
+  },
+  "19804": {
+   "name": "Arcanite Dragonling",
+   "profession": "Engineering",
+   "hours": 1.0
+  },
+  "1317279": {
+   "name": "Transmute: Legionite",
+   "profession": "Alchemy",
+   "hours": 47.0
+  }
+ }
+}

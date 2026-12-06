@@ -2181,8 +2181,16 @@ ESSENTIALS = {"mage": {"Arcane Intellect", "Frost Armor", "Ice Armor", "Conjure 
               "paladin": {"Devotion Aura", "Righteous Fury", "Seal of Righteousness", "Judgement", "Blessing of Might", "Blessing of Wisdom",
                           "Holy Light", "Flash of Light", "Lay on Hands", "Hammer of Justice", "Redemption", "Divine Protection",
                           "Divine Shield", "Blessing of Protection", "Purify", "Cleanse", "Consecration"}}
-MOUNT = {"level": 40, "riding": 200000, "mount": 800000, "discount_rep": "Honored"}   # Classic: riding 20g + mount 80g, 10% off the
-                                                                                        # mount at Honored with the race's faction
+# Mounts (2026-12-06, the end-game research: Classic's 92g had stayed on a level-59 page). Forever's prices as a beta-era guide reports
+# them (Method, 2026-10-21; no Blizzard figure found): Apprentice Riding with the first mount 100g at 40; Journeyman Riding 1,000g and the
+# epic mount 200g at 60; 10% off the riding and the racial mount at Honored with the race's faction. Paladins and warlocks get Journeyman
+# Riding and the mount from their class quests (Blizzard's hotfix of 2026-11-25). The page names the source and asks for the trainer's price.
+MOUNTS = [{"level": 40, "riding": 1000000, "mount": 0, "discount_rep": "Honored", "name": "Mount at 40",
+           "what": "Apprentice Riding with the first mount"},
+          {"level": 60, "riding": 10000000, "mount": 2000000, "discount_rep": "Honored", "name": "Epic mount at 60",
+           "what": "Journeyman Riding and the epic mount", "class_quest": ("Paladin", "Warlock")}]
+MOUNT_SOURCE = "a beta-era guide's prices (Method, 2026-10-21); check the riding trainer"
+MOUNT = MOUNTS[0]
 
 
 def training_by_level(cls):
@@ -2452,8 +2460,10 @@ def gold_plan(cfg, snap, at, lv):
     race = snap["profile"]["race"]["name"]
     reps = {r["faction"]["name"]: r["standing"]["name"] for r in (snap.get("reputations") or {}).get("reputations") or []}
     rep = reps.get(RACE_FACTION.get(race, ""), "Neutral")
+    MOUNT = next((m for m in MOUNTS if m["level"] > lv), MOUNTS[-1])   # the next mount: at 40, past 40 the epic one at 60
     discount = STANDING.index(rep) >= STANDING.index(MOUNT["discount_rep"]) if rep in STANDING else False
-    mount = MOUNT["riding"] + MOUNT["mount"] * (0.9 if discount else 1.0)
+    by_quest = cfg["class"].title() in MOUNT.get("class_quest", ())
+    mount = 0 if by_quest else (MOUNT["riding"] + MOUNT["mount"]) * (0.9 if discount else 1.0)
     owe = owed_training(cfg, lv)   # ranks your spellbook lacks now (2026-11-14): paid before anything else
     owe_cost = sum(x[3] for x in owe[0]) if owe else 0
     rows, saved, mount_at = [], (GOLD or 0) - owe_cost, None
@@ -2485,6 +2495,7 @@ def gold_plan(cfg, snap, at, lv):
     by40 = (GOLD or 0) - owe_cost + sum(r[1] - r[2] - gear.get(r[0], 0) for r in rows if r[0] < MOUNT["level"])
     at60 = saved - (mount if mount_at else 0)
     CTX["gold"] = {"gold": GOLD, "reserve": reserve, "spend": spend, "mount": mount, "mount_level": MOUNT["level"], "by40": by40,
+                   "mount_source": "your class quest" if by_quest else MOUNT_SOURCE,
                    "mount_at": mount_at, "at60": at60, "gear_share": GEAR_SHARE,
                    "gear_before40": sum(c for L, c in PLANNED if L < MOUNT["level"]),
                    "income": [(r[0], r[1]) for r in rows[:6]]}
@@ -2511,10 +2522,12 @@ def gold_plan(cfg, snap, at, lv):
     for L, inc, nt, ot, names in rows[:LAST - lv + 1][:14]:
         o += [f"| {L} | {AH.money(inc)} | {AH.money(nt) if nt else '-'}{' (' + ', '.join(names) + ')' if names else ''} | "
               f"{AH.money(ot) if ot else '-'} |"]
-    o += ["", f"Mount at {MOUNT['level']}: about **{AH.money(mount)}** (Classic prices: riding {AH.money(MOUNT['riding'])} and the mount "
-          f"{AH.money(MOUNT['mount'])}{', 10% off at ' + rep + ' with ' + RACE_FACTION.get(race, '') if discount else ''}; Forever's not "
-          f"confirmed). At this income you would have about {AH.money(by40)} by {MOUNT['level']} after training and the plan's gear"
-          + (f", enough for the mount at {mount_at}." if mount_at else ", not enough by 60 on income alone: auction sales have to make up the rest."),
+    o += ["", (f"{MOUNT['name']}: your class quest gives {MOUNT['what']} (Blizzard's hotfix of 2026-11-25)." if by_quest else
+          f"{MOUNT['name']}: about **{AH.money(mount)}** ({MOUNT['what']}: {AH.money(MOUNT['riding'] + MOUNT['mount'])}"
+          f"{', 10% off at ' + rep + ' with ' + RACE_FACTION.get(race, '') if discount else ''}; {MOUNT_SOURCE}). At this income you would "
+          f"have about {AH.money(by40)} by {MOUNT['level']} after training and the plan's gear"
+          + (f", enough for the mount at {mount_at}." if mount_at else ", not enough on leveling income alone: auction sales and the "
+             "gold you make at 60 have to make up the rest.")),
           "", f"Gear budget: the gold above the next two levels' training now, then {GEAR_SHARE:.0%} of each level's income after training "
           "(character.json \"gear_share\"); the rest saves for the mount and for 60. "
           + ("Every bought or crafted upgrade below fits it. " if GOLD is not None else
@@ -2783,6 +2796,16 @@ def profession_section(profs):
               + ("." if stop >= cap else f"; from {stop} no recipe you know gives points: learn new ones at the trainer.")]
         top = sorted(mats.items(), key=lambda kv: -(unit_price(kv[0]) or 0) * kv[1])[:6]
         o += ["Materials: " + ", ".join(f"{item_name(i)} x{n:.0f}" for i, n in top) + ".", ""]
+    cd = PF.cooldowns()   # 2026-12-06: a craft on a long cooldown is no skill path (professions.skill_plan): say what it is instead
+    for r in [r for r in RECIPES if cd.get(r["spell"], 0) >= PF.LONG_COOLDOWN]:
+        sold = resale(r["out_item"]) if r.get("out_item") else None
+        cost = sum((unit_price(i) or 0) * n for i, n in r["reagents"])
+        CTX.setdefault("cooldown_crafts", []).append({"name": r["name"], "hours": cd[r["spell"]], "sell": sold[0] if sold else None,
+                                                      "cost": cost})
+        o += [f"**{r['name']}** has a {cd[r['spell']]:.0f}-hour cooldown (the client's data): one craft every "
+              f"{cd[r['spell']] / 24:.0f} days, not a way to raise your skill."
+              + (f" One sells for about {AH.money(sold[0])} after the auction house's cut; its materials cost about {AH.money(cost)}."
+                 if sold and sold[0] else ""), ""]
     return o
 
 

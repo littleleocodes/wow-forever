@@ -547,6 +547,7 @@ def render(cfg, C):
                             for k, v in rates.items() if k != "armor")),
         unit=esc(C.get("unit", "spell power")),
         by40=coins(by40), mount=coins(mount), mlevel=gold.get("mount_level", 40), mbar=f"{mbar:.0f}",
+        msrc=esc(gold.get("mount_source") or "an estimate"),
         mount_at=(f"enough at level {gold['mount_at']}" if gold.get("mount_at") else "not enough on income alone"),
         share=f"{100 * (gold.get('gear_share') or 0):.0f}%", gear40=coins(gold.get("gear_before40")), at60=coins(max(0, gold.get("at60") or 0)),
         ahead="".join(ahead) or '<p class="muted">Nothing planned past the next few levels yet.</p>')
@@ -718,7 +719,7 @@ footer {{ color: var(--muted); font-size: .8rem; margin-top: 28px; }}
       </section>
       <section class="card"><h3><span class="where">Gold</span>Mount at {mlevel}</h3>
         <div class="meter" role="img" aria-label="{mbar}% of the mount by level {mlevel}"><span style="width:{mbar}%"></span></div>
-        <p class="small">About {by40} by level {mlevel} of the {mount} the mount costs: {mount_at}. Gear gets {share} of each level's income after training; the plan spends {gear40} on gear before {mlevel} and reaches 60 with about {at60}.</p>
+        <p class="small">About {by40} by level {mlevel} of the {mount} the mount costs ({msrc}): {mount_at}. Gear gets {share} of each level's income after training; the plan spends {gear40} on gear before {mlevel} and reaches 60 with about {at60}.</p>
       </section>
   </div>
   <h2>Coming up</h2>

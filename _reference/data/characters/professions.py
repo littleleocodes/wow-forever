@@ -130,13 +130,26 @@ def color(yellow, grey, skill):
     return "yellow" if skill < (yellow + grey) / 2 else "green"
 
 
+def cooldowns():
+    """{craft spell: hours} of the recipes with a cooldown of an hour or more (craft_cooldowns.json, from the client tables)."""
+    path = HERE / "craft_cooldowns.json"
+    if not path.exists():
+        return {}
+    return {int(k): v["hours"] for k, v in json.loads(path.read_text(encoding="utf-8"))["spells"].items()}
+
+
+LONG_COOLDOWN = 20   # hours: a recipe on a cooldown this long is no skill-up path (one craft every few days)
+
+
 def skill_plan(prof, skill, target, known, tri, price, sell=None):
     """Cheapest expected path from `skill` to `target` with the known recipes: per skill point the recipe with the lowest expected
     material cost per point (cost / chance). [(from, to, recipe, crafts, cost)] grouped by recipe, the skill where it stops (no known
-    recipe gives points), and the material count {item: n} of the whole path. With `sell` (item -> what one sells for after the auction
+    recipe gives points), and the material count {item: n} of the whole path. A recipe on a cooldown of LONG_COOLDOWN hours or more
+    (craft_cooldowns.json) is left out: one craft every few days is no path. With `sell` (item -> what one sells for after the auction
     cut, None when unknown) the cost is net of selling what the craft makes: the path then favors recipes whose product sells."""
     line = LINE.get(prof)
-    rec = [r for r in known if tri.get(r["spell"], (None,))[0] == line]
+    cd = cooldowns()   # 2026-12-06: Mooncloth's 95-hour cooldown had made "Craft Mooncloth x8" the Tailoring path to 300
+    rec = [r for r in known if tri.get(r["spell"], (None,))[0] == line and cd.get(r["spell"], 0) < LONG_COOLDOWN]
     cost, back = {}, {}
     for r in rec:
         c = 0.0
