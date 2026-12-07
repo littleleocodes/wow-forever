@@ -1,0 +1,269 @@
+##### Holy lab
+
+=== paladin vs warrior: 120 duels, paladin wins 88%, loses 12%, draws 0%; 32.8 s a duel
+  paladin: 4735 damage a duel (145 a second), 3787 healing, 48% health left, 37% mana left
+    damage: Holy Shock 1212, Melee 907, Judgement 697, Hammer of Wrath 584, Seal of Righteousness 581, Holy Strike 387, Eye for an Eye 368
+    healing: Holy Light 3456, Holy Shock (heal) 139, Lay on Hands 115, Flash of Light 77
+    casts: Melee 6.4, Judgement 2.9, Holy Shock 2.7, Holy Light 2.5, Holy Strike 2.1, Seal of Righteousness 1.3, Hammer of Wrath 1.0, Divine Favor 1.0, Hammer of Justice 1.0, Divine Shield 0.9, Holy Shock (heal) 0.4, Repentance 0.4, Flash of Light 0.3, Lay on Hands 0.1
+    seconds: controlled 1.0, casting 7.5, gcd 11.3, idle_swinging 12.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Disarm 8.3, Charge 1.0, Improved Hamstring 0.1, Intimidating Shout 0.1; trinket 0.01, interrupted 0.31
+    WASTE own control broken (a duel): Repentance by Holy Shock 0.07, Repentance by Melee 0.03, Repentance by Hammer of Wrath 0.03, Repentance by Judgement 0.03
+  warrior: 5958 damage a duel (182 a second), 105 healing, 3% health left
+    damage: Melee 1821, Mortal Strike 1776, Retaliation 620, Heroic Strike 502, Overpower 464, Slam 394, Deep Wounds 242, Execute 80, Rend 23, Pummel 19
+    healing: Blood Craze 105
+    casts: Melee 8.8, Retaliation 4.4, Mortal Strike 3.6, Battle Stance 2.4, Overpower 1.7, Berserker Stance 1.6, Slam 1.0, Bloodrage 1.0, Charge 1.0, Reckless Swings 1.0, Defensive Stance 1.0, Disarm 1.0, Berserker Rage 1.0, Heroic Strike 0.9, Recklessness 0.7, Hamstring 0.5
+    seconds: controlled 3.0, casting 0.0, gcd 13.0, idle_swinging 16.2, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Hammer of Justice 5.8, Repentance 2.2; trinket 0.96, interrupted 0.00
+    WASTE damage into immunity (a duel): Melee 2.39, Retaliation 1.45, Deep Wounds 1.31, Heroic Strike 0.01
+
+=== paladin vs shaman: 120 duels, paladin wins 65%, loses 34%, draws 1%; 50.0 s a duel
+  paladin: 6846 damage a duel (137 a second), 8900 healing, 36% health left, 21% mana left
+    damage: Melee 2241, Seal of Righteousness 1136, Holy Shock 1095, Judgement 1093, Holy Strike 864, Hammer of Wrath 223, Eye for an Eye 194
+    healing: Holy Light 6650, Lay on Hands 1459, Flash of Light 664, Holy Shock (heal) 127
+    casts: Melee 12.7, Holy Strike 4.6, Judgement 4.2, Holy Light 3.8, Holy Shock 3.7, Seal of Righteousness 1.8, Flash of Light 1.3, Divine Favor 1.0, Hammer of Justice 0.9, Repentance 0.9, Hammer of Wrath 0.7, Divine Shield 0.6, Lay on Hands 0.4, Holy Shock (heal) 0.3, Divine Protection 0.0
+    seconds: controlled 0.0, casting 12.8, gcd 17.4, idle_swinging 18.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.2, idle_other 0.4, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.09
+    WASTE own control broken (a duel): Repentance by Holy Shock 0.30, Repentance by Melee 0.29, Repentance by Judgement 0.12, Repentance by Holy Strike 0.02, Repentance by Hammer of Wrath 0.01
+  shaman: 11602 damage a duel (232 a second), 2952 healing, 11% health left, 24% mana left
+    damage: Melee 3197, Earth Shock 2382, Windfury 2094, Stormstrike 1290, Lightning Shield 1111, Lightning Bolt 1009, Searing Totem 518
+    healing: Lesser Healing Wave 2952
+    casts: Melee 16.5, Windfury 7.0, Stormstrike 5.7, Earth Shock 3.4, Lesser Healing Wave 3.3, Lightning Shield 2.4, Lightning Bolt 2.0, Grounding Totem 1.3, Searing Totem 1.0
+    seconds: controlled 4.1, casting 7.4, gcd 19.2, idle_swinging 18.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Hammer of Justice 5.4, Repentance 5.0; trinket 0.72, interrupted 0.00
+    WASTE damage into immunity (a duel): Melee 2.37, Lightning Shield 0.79, Windfury 0.72
+
+=== paladin vs druid: 120 duels, paladin wins 38%, loses 62%, draws 0%; 84.2 s a duel
+  paladin: 11229 damage a duel (133 a second), 9665 healing, 20% health left, 8% mana left
+    damage: Melee 3559, Holy Shock 2582, Judgement 1553, Seal of Righteousness 1515, Holy Strike 1510, Eye for an Eye 373, Hammer of Wrath 137
+    healing: Holy Light 6674, Lay on Hands 1769, Flash of Light 1190, Holy Shock (heal) 32
+    casts: Melee 18.6, Holy Strike 7.2, Judgement 5.8, Holy Shock 5.5, Holy Light 4.4, Flash of Light 2.6, Seal of Righteousness 2.5, Hammer of Justice 1.5, Repentance 1.2, Divine Favor 1.0, Lay on Hands 0.5, Divine Protection 0.4, Hammer of Wrath 0.2, Divine Shield 0.2, Holy Shock (heal) 0.1, Blessing of Protection 0.1
+    seconds: controlled 3.5, casting 17.3, gcd 25.8, idle_swinging 25.7, idle_wanding 0.0, idle_far 0.0, idle_oom 3.0, idle_other 3.1, inactive 0.0
+    control taken (s): Entangling Roots 24.1, Bash 5.8; trinket 0.46, interrupted 0.00
+    WASTE own control broken (a duel): Repentance by Holy Shock 0.47, Repentance by Melee 0.47, Repentance by Judgement 0.03
+  druid: 13142 damage a duel (156 a second), 8239 healing, 30% health left, 22% mana left
+    damage: Melee 3285, Rip 2853, Claw 2524, Rake 1933, Ferocious Bite 998, Ravage 715, Thorns 429, Entangling Roots 406
+    healing: Swiftmend 3393, Regrowth 2627, Rejuvenation 2007, Healing Touch 211
+    casts: Melee 45.2, Claw 9.3, Rake 6.1, Rejuvenation 3.7, Cat Form 3.5, Swiftmend 2.7, Entangling Roots 2.4, Rip 2.1, Barkskin 1.4, Bear Form 1.4, Bash 1.4, Regrowth 1.1, Ferocious Bite 1.1, Ravage 1.0, Innervate 0.8, Feral Charge 0.8
+    seconds: controlled 7.4, casting 7.5, gcd 40.3, idle_swinging 19.5, idle_wanding 0.0, idle_far 0.0, idle_oom 0.2, idle_other 7.4, inactive 0.0
+    control taken (s): Hammer of Justice 8.8, Repentance 6.6; trinket 0.88, interrupted 0.00
+    WASTE control into immunity (a duel): Entangling Roots 0.47
+    WASTE damage into immunity (a duel): Thorns 0.55, Entangling Roots 0.13
+    WASTE own control broken (a duel): Entangling Roots by Melee 0.94, Entangling Roots by Thorns 0.85, Entangling Roots by Rake 0.33, Entangling Roots by Claw 0.15, Entangling Roots by Ferocious Bite 0.01
+##### Holy source (fbg-holy)
+
+=== paladin vs warrior: 120 duels, paladin wins 5%, loses 95%, draws 0%; 25.0 s a duel
+  paladin: 3031 damage a duel (121 a second), 1894 healing, 1% health left, 30% mana left
+    damage: Melee 864, Holy Shock 720, Judgement 569, Seal of Righteousness 510, Holy Strike 326, Hammer of Wrath 42
+    healing: Lay on Hands 1401, Holy Shock (heal) 300, Holy Light 174, Flash of Light 19
+    casts: Melee 5.5, Judgement 2.4, Holy Strike 1.7, Holy Shock 1.3, Holy Shock (heal) 1.1, Seal of Righteousness 1.0, Divine Favor 1.0, Hammer of Justice 1.0, Templar's Bulwark 1.0, Lay on Hands 0.6, Holy Light 0.2, Hammer of Wrath 0.1, Flash of Light 0.1
+    seconds: controlled 1.0, casting 0.7, gcd 8.5, idle_swinging 14.3, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Disarm 8.3, Charge 1.0, Intimidating Shout 0.7, Improved Hamstring 0.2; trinket 0.08, interrupted 0.40
+  warrior: 6554 damage a duel (262 a second), 48 healing, 31% health left
+    damage: Melee 1940, Mortal Strike 1493, Retaliation 994, Execute 886, Overpower 407, Slam 346, Heroic Strike 233, Deep Wounds 184, Hamstring 44, Pummel 18
+    healing: Blood Craze 48
+    casts: Melee 7.4, Retaliation 4.8, Mortal Strike 3.5, Battle Stance 2.3, Overpower 1.7, Hamstring 1.6, Berserker Stance 1.4, Execute 1.1, Bloodrage 1.0, Charge 1.0, Reckless Swings 1.0, Defensive Stance 1.0, Disarm 1.0, Slam 1.0, Recklessness 0.9, Pummel 0.5
+    seconds: controlled 1.2, casting 0.0, gcd 12.7, idle_swinging 10.5, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Hammer of Justice 5.6; trinket 0.93, interrupted 0.00
+
+=== paladin vs shaman: 120 duels, paladin wins 4%, loses 96%, draws 0%; 35.6 s a duel
+  paladin: 4080 damage a duel (115 a second), 7498 healing, 3% health left, 20% mana left
+    damage: Melee 1519, Seal of Righteousness 698, Judgement 668, Holy Shock 631, Holy Strike 536, Hammer of Wrath 28
+    healing: Holy Light 4625, Lay on Hands 2316, Flash of Light 424, Holy Shock (heal) 133
+    casts: Melee 9.2, Holy Strike 3.4, Judgement 2.9, Holy Shock 2.5, Holy Light 2.5, Seal of Righteousness 1.3, Divine Favor 1.0, Hammer of Justice 1.0, Templar's Bulwark 0.9, Flash of Light 0.8, Lay on Hands 0.6, Holy Shock (heal) 0.3, Hammer of Wrath 0.1, Divine Protection 0.0, Divine Shield 0.0
+    seconds: controlled 0.0, casting 8.4, gcd 11.6, idle_swinging 14.3, idle_wanding 0.0, idle_far 0.0, idle_oom 0.1, idle_other 0.3, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.15
+  shaman: 11733 damage a duel (330 a second), 1436 healing, 38% health left, 32% mana left
+    damage: Melee 3171, Earth Shock 2583, Windfury 2011, Stormstrike 1321, Lightning Shield 1065, Lightning Bolt 905, Searing Totem 677
+    healing: Lesser Healing Wave 1436
+    casts: Melee 12.9, Windfury 6.1, Stormstrike 5.3, Earth Shock 3.6, Lightning Shield 2.4, Lightning Bolt 1.8, Lesser Healing Wave 1.6, Grounding Totem 1.1, Searing Totem 1.0, Purge 0.9
+    seconds: controlled 2.4, casting 3.1, gcd 19.0, idle_swinging 10.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Hammer of Justice 5.5; trinket 0.54, interrupted 0.00
+    WASTE damage into immunity (a duel): Melee 0.07, Windfury 0.05
+
+=== paladin vs druid: 120 duels, paladin wins 3%, loses 97%, draws 0%; 85.0 s a duel
+  paladin: 9229 damage a duel (109 a second), 9946 healing, 1% health left, 8% mana left
+    damage: Melee 3505, Holy Shock 2093, Seal of Righteousness 1258, Holy Strike 1179, Judgement 1168, Hammer of Wrath 25
+    healing: Holy Light 6412, Lay on Hands 2540, Flash of Light 938, Holy Shock (heal) 57
+    casts: Melee 19.8, Holy Strike 7.3, Judgement 5.2, Holy Shock 4.6, Holy Light 4.1, Seal of Righteousness 2.3, Flash of Light 2.3, Hammer of Justice 1.7, Divine Favor 1.0, Lay on Hands 0.7, Templar's Bulwark 0.7, Divine Protection 0.3, Holy Shock (heal) 0.1, Hammer of Wrath 0.0, Divine Shield 0.0, Blessing of Protection 0.0
+    seconds: controlled 4.2, casting 16.1, gcd 23.2, idle_swinging 30.3, idle_wanding 0.0, idle_far 0.0, idle_oom 1.9, idle_other 3.1, inactive 0.0
+    control taken (s): Entangling Roots 26.1, Bash 6.9; trinket 0.55, interrupted 0.00
+  druid: 14263 damage a duel (168 a second), 7717 healing, 64% health left, 25% mana left
+    damage: Melee 3894, Rip 2878, Claw 2834, Rake 1928, Ferocious Bite 1185, Ravage 722, Thorns 438, Entangling Roots 386
+    healing: Swiftmend 2931, Regrowth 2912, Rejuvenation 1823, Healing Touch 52
+    casts: Melee 51.8, Claw 10.6, Rake 6.1, Rejuvenation 3.6, Cat Form 3.2, Entangling Roots 2.4, Swiftmend 2.4, Rip 2.2, Bear Form 1.5, Bash 1.5, Ferocious Bite 1.5, Barkskin 1.4, Regrowth 1.2, Ravage 1.0, Innervate 0.8, Feral Charge 0.7
+    seconds: controlled 5.0, casting 6.7, gcd 41.7, idle_swinging 24.5, idle_wanding 0.0, idle_far 0.0, idle_oom 0.1, idle_other 5.2, inactive 0.0
+    control taken (s): Hammer of Justice 9.9; trinket 0.84, interrupted 0.00
+    WASTE control into immunity (a duel): Entangling Roots 0.39
+    WASTE damage into immunity (a duel): Thorns 0.08, Entangling Roots 0.07
+    WASTE own control broken (a duel): Entangling Roots by Melee 1.38, Entangling Roots by Thorns 1.12, Entangling Roots by Rake 0.29, Entangling Roots by Claw 0.12, Entangling Roots by Ferocious Bite 0.02
+##### Protection lab
+
+=== paladin vs warlock: 120 duels, paladin wins 52%, loses 48%, draws 0%; 178.6 s a duel
+  paladin: 13665 damage a duel (77 a second), 4294 healing, 9% health left, 3% mana left
+    damage: Melee (pet) 5883, Melee 4124, Holy Strike 1420, Judgement 1016, Seal of Fury (pet) 650, Seal of Fury 456, Consecration 117
+    healing: Lay on Hands 4071, Flash of Light 164, Holy Light 59
+    casts: Melee 54.4, Holy Strike 13.6, Judgement 10.0, Cleanse 7.0, Seal of Fury 4.5, Holy Shield 4.2, Hammer of Justice 3.7, Swift Judgement 2.5, Templar's Bulwark 1.0, Lay on Hands 1.0, Consecration 0.9, Divine Protection 0.6, Flash of Light 0.4, Divine Shield 0.3, Holy Light 0.0
+    seconds: controlled 37.7, casting 1.1, gcd 50.8, idle_swinging 38.0, idle_wanding 0.0, idle_far 0.0, idle_oom 2.0, idle_other 0.2, inactive 0.0
+    control taken (s): Fear 69.1, Spell Lock 3.2, Death Coil 3.0, Howl of Terror 2.0; trinket 1.00, interrupted 1.07
+  warlock: 8554 damage a duel (48 a second), 3381 healing, 12% health left, 3% mana left
+    damage: Felhunter melee 2299, Bane of Agony 2221, Wand 1437, Drain Life 1350, Corruption 538, Death Coil 444, Immolate 265
+    healing: Drain Life 1741, Create Healthstone 1416, Death Coil 225
+    casts: Wand 17.8, Fear 9.2, Corruption 7.7, Drain Life 7.2, Bane of Agony 3.0, Death Coil 1.0, Create Healthstone 1.0, Immolate 0.6, Fel Domination 0.4, Howl of Terror 0.3, Life Tap 0.2, Summon Felhunter 0.1
+    seconds: controlled 20.8, casting 65.7, gcd 6.1, idle_swinging 0.0, idle_wanding 0.4, idle_far 2.6, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Hammer of Justice 21.4; trinket 0.00, interrupted 0.00
+    WASTE control into immunity (a duel): Fear 0.08, Spell Lock 0.07, Howl of Terror 0.01
+    WASTE damage into immunity (a duel): Felhunter melee 2.59, Drain Life 1.12, Wand 0.49, Corruption 0.05, Bane of Agony 0.01
+    WASTE own control broken (a duel): fear by Wand 2.38, fear by Drain Life 1.15, fear by Bane of Agony 0.95, fear by Corruption 0.25
+
+=== paladin vs mage: 120 duels, paladin wins 82%, loses 18%, draws 0%; 51.1 s a duel
+  paladin: 3231 damage a duel (63 a second), 2698 healing, 51% health left, 13% mana left
+    damage: Melee 1591, Holy Strike 715, Judgement 496, Seal of Fury 317, Hammer of Wrath 111
+    healing: Lay on Hands 2146, Holy Light 524, Flash of Light 28
+    casts: Melee 12.9, Holy Strike 5.5, Judgement 4.8, Holy Shield 2.9, Blessing of Freedom 2.0, Seal of Fury 1.7, Cleanse 1.5, Hammer of Justice 1.2, Swift Judgement 1.0, Templar's Bulwark 1.0, Lay on Hands 0.5, Holy Light 0.4, Hammer of Wrath 0.2, Flash of Light 0.1, Divine Protection 0.0
+    seconds: controlled 0.0, casting 1.5, gcd 20.8, idle_swinging 15.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.3, idle_other 0.0, inactive 0.0
+    control taken (s): Frost Nova 13.0, Frostbite 2.2, Polymorph 0.2; trinket 0.03, interrupted 0.31
+    WASTE damage into immunity (a duel): Melee 1.38, Seal of Fury 0.67, Hammer of Wrath 0.03
+  mage: 5050 damage a duel (99 a second), 0 healing, 7% health left, 2% mana left
+    damage: Fire Blast 1009, Cone of Cold 859, Frostbolt 787, Ice Lance 705, Wand 680, Arcane Explosion 551, Frost Nova 231, Scorch 228
+    casts: Wand 10.5, Frost Nova 2.5, Arcane Explosion 2.3, Fire Blast 2.0, Blink 1.9, Frostbolt 1.7, Cone of Cold 1.4, Ice Block 1.3, Mana Shield 1.0, Scorch 1.0, Ice Lance 0.9, Cold Snap 0.6, Counterspell 0.3, Polymorph 0.0
+    seconds: controlled 1.0, casting 8.2, gcd 15.0, idle_swinging 0.0, idle_wanding 4.0, idle_far 0.6, idle_oom 1.2, idle_other 0.0, inactive 5.4
+    control taken (s): Hammer of Justice 7.1; trinket 0.00, interrupted 0.00
+    WASTE control into immunity (a duel): Frost Nova (Blessing of Freedom) 1.02, Frostbite (Blessing of Freedom) 0.99, Frost Nova (DR) 0.04
+    WASTE damage into immunity (a duel): Frostbolt 0.01
+    WASTE own control broken (a duel): Frost Nova by Wand 0.17, Frostbite by Wand 0.06, Frostbite by Frostbolt 0.02, Frostbite by Ice Lance 0.02, Frost Nova by Ice Lance 0.02
+##### Protection source (fbg-prot)
+
+=== paladin vs warlock: 120 duels, paladin wins 20%, loses 80%, draws 0%; 182.6 s a duel
+  paladin: 12189 damage a duel (67 a second), 4135 healing, 2% health left, 3% mana left
+    damage: Melee (pet) 5272, Melee 4090, Holy Strike 1365, Seal of Fury (pet) 497, Judgement 450, Seal of Fury 399, Consecration 114
+    healing: Lay on Hands 4000, Flash of Light 136
+    casts: Melee 54.3, Holy Strike 13.9, Cleanse 6.3, Judgement 4.7, Seal of Fury 3.9, Holy Shield 3.5, Hammer of Justice 3.4, Templar's Bulwark 1.0, Lay on Hands 1.0, Consecration 0.9, Divine Protection 0.8, Flash of Light 0.4, Divine Shield 0.3
+    seconds: controlled 38.3, casting 0.8, gcd 47.9, idle_swinging 44.5, idle_wanding 0.0, idle_far 0.0, idle_oom 2.9, idle_other 0.2, inactive 0.0
+    control taken (s): Fear 71.2, Death Coil 3.0, Howl of Terror 2.2, Spell Lock 1.5; trinket 1.00, interrupted 0.50
+  warlock: 8747 damage a duel (48 a second), 3461 healing, 28% health left, 3% mana left
+    damage: Bane of Agony 2272, Felhunter melee 2239, Wand 1418, Drain Life 1340, Corruption 778, Death Coil 443, Immolate 257
+    healing: Drain Life 1819, Create Healthstone 1404, Death Coil 238
+    casts: Wand 18.1, Fear 9.4, Corruption 7.6, Drain Life 7.2, Bane of Agony 3.2, Death Coil 1.0, Create Healthstone 1.0, Immolate 0.6, Fel Domination 0.4, Howl of Terror 0.3, Life Tap 0.2, Summon Felhunter 0.1
+    seconds: controlled 19.1, casting 65.3, gcd 6.5, idle_swinging 0.0, idle_wanding 0.5, idle_far 2.7, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Hammer of Justice 19.3; trinket 0.00, interrupted 0.00
+    WASTE control into immunity (a duel): Fear 0.12, Spell Lock 0.01, Death Coil 0.01
+    WASTE damage into immunity (a duel): Felhunter melee 3.27, Drain Life 1.46, Wand 0.48, Corruption 0.04, Death Coil 0.01
+    WASTE own control broken (a duel): fear by Wand 2.67, fear by Drain Life 0.97, fear by Bane of Agony 0.94, fear by Corruption 0.23
+
+=== paladin vs mage: 120 duels, paladin wins 79%, loses 21%, draws 0%; 60.0 s a duel
+  paladin: 3202 damage a duel (53 a second), 3041 healing, 48% health left, 8% mana left
+    damage: Melee 1697, Holy Strike 763, Judgement 360, Seal of Fury 322, Hammer of Wrath 59
+    healing: Lay on Hands 2810, Holy Light 175, Flash of Light 55
+    casts: Melee 14.7, Holy Strike 6.3, Judgement 3.1, Holy Shield 2.9, Blessing of Freedom 2.0, Seal of Fury 1.7, Hammer of Justice 1.3, Cleanse 1.3, Templar's Bulwark 1.0, Lay on Hands 0.7, Hammer of Wrath 0.1, Flash of Light 0.1, Holy Light 0.1, Divine Protection 0.1, Divine Shield 0.0
+    seconds: controlled 0.0, casting 0.9, gcd 22.0, idle_swinging 19.3, idle_wanding 0.0, idle_far 0.0, idle_oom 0.8, idle_other 0.0, inactive 0.0
+    control taken (s): Frost Nova 15.3, Frostbite 2.2, Polymorph 0.3; trinket 0.03, interrupted 0.25
+    WASTE damage into immunity (a duel): Melee 1.68, Seal of Fury 1.10, Hammer of Wrath 0.03
+  mage: 5509 damage a duel (92 a second), 0 healing, 7% health left, 2% mana left
+    damage: Fire Blast 995, Ice Lance 981, Cone of Cold 848, Wand 784, Frostbolt 753, Arcane Explosion 675, Frost Nova 245, Scorch 228
+    casts: Wand 13.6, Arcane Explosion 2.9, Frost Nova 2.8, Fire Blast 2.1, Frostbolt 1.7, Cone of Cold 1.6, Blink 1.5, Ice Block 1.3, Mana Shield 1.0, Scorch 1.0, Ice Lance 1.0, Cold Snap 0.6, Counterspell 0.2, Polymorph 0.0
+    seconds: controlled 1.5, casting 7.5, gcd 16.1, idle_swinging 0.0, idle_wanding 5.1, idle_far 1.5, idle_oom 2.0, idle_other 0.0, inactive 6.3
+    control taken (s): Hammer of Justice 7.4; trinket 0.00, interrupted 0.00
+    WASTE control into immunity (a duel): Frostbite (Blessing of Freedom) 1.12, Frost Nova (Blessing of Freedom) 0.78, Frost Nova (DR) 0.08
+    WASTE damage into immunity (a duel): Frostbolt 0.02
+    WASTE own control broken (a duel): Frost Nova by Wand 0.20, Frost Nova by Ice Lance 0.07, Frostbite by Wand 0.07, Frostbite by Ice Lance 0.05, Frost Nova by Frostbolt 0.03, Frostbite by Frost Nova 0.03
+##### Retribution lab
+
+=== paladin vs priest: 120 duels, paladin wins 42%, loses 57%, draws 0%; 35.8 s a duel
+  paladin: 4291 damage a duel (120 a second), 1996 healing, 16% health left, 29% mana left
+    damage: Melee 1483, Holy Strike 882, Judgement 661, Seal of Command 633, Consecration 340, Hammer of Wrath 292
+    healing: Lay on Hands 1985, Flash of Light 11
+    casts: Melee 9.1, Judgement 4.4, Holy Strike 3.3, Cleanse 1.4, Hammer of Justice 1.1, Seal of Command 1.1, Repentance 1.0, Swift Judgement 1.0, Consecration 0.9, Templar's Bulwark 0.9, Hammer of Wrath 0.5, Lay on Hands 0.5, Blessing of Freedom 0.1, Flash of Light 0.0
+    seconds: controlled 3.5, casting 0.1, gcd 12.2, idle_swinging 17.3, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Psychic Scream 11.8, Blackout 0.9; trinket 1.00, interrupted 0.00
+    WASTE own control broken (a duel): Repentance by Melee 0.95, Repentance by Judgement 0.02
+  priest: 6105 damage a duel (171 a second), 893 healing, 28% health left, 44% mana left
+    damage: Mind Flay 3152, Mind Blast 1607, Shadow Word: Death 451, Shadow Word: Pain 426, Devouring Plague 281, Smite 141, Wand 25, Mana Burn 22
+    healing: Vampiric Embrace 612, Devouring Plague heal 281
+    casts: Mind Flay 4.4, Power Word: Shield 2.6, Mind Blast 2.4, Psychic Scream 1.5, Vampiric Embrace 1.5, Devouring Plague 1.2, Shadow Word: Pain 1.1, Dispel Magic 0.8, Smite 0.5, Shadow Word: Death 0.5, Wand 0.3, Mana Burn 0.1
+    seconds: controlled 6.2, casting 17.8, gcd 10.3, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.3, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Repentance 5.8, Hammer of Justice 5.4; trinket 0.12, interrupted 0.00
+    WASTE own control broken (a duel): fear by Shadow Word: Pain 0.11, fear by Mind Blast 0.09, fear by Devouring Plague 0.04, fear by Smite 0.03, fear by Mind Flay 0.03, fear by Shadow Word: Death 0.01
+
+=== paladin vs druid: 120 duels, paladin wins 72%, loses 28%, draws 0%; 64.0 s a duel
+  paladin: 10780 damage a duel (169 a second), 3752 healing, 40% health left, 12% mana left
+    damage: Melee 4506, Judgement 1972, Holy Strike 1705, Seal of Command 1387, Consecration 868, Hammer of Wrath 250, Eye for an Eye 92
+    healing: Lay on Hands 1918, Holy Light 1416, Flash of Light 419
+    casts: Melee 15.5, Judgement 5.9, Holy Strike 5.8, Consecration 2.7, Seal of Command 1.9, Hammer of Justice 1.6, Flash of Light 1.3, Holy Light 1.1, Swift Judgement 1.0, Repentance 1.0, Templar's Bulwark 0.8, Lay on Hands 0.5, Hammer of Wrath 0.4, Divine Protection 0.1, Divine Shield 0.0, Blessing of Protection 0.0
+    seconds: controlled 4.2, casting 5.2, gcd 18.0, idle_swinging 26.1, idle_wanding 0.0, idle_far 0.0, idle_oom 1.0, idle_other 3.1, inactive 0.0
+    control taken (s): Entangling Roots 21.2, Bash 4.9; trinket 0.13, interrupted 0.00
+    WASTE own control broken (a duel): Repentance by Judgement 0.42, Repentance by Melee 0.29, Repentance by Consecration 0.21, Repentance by Hammer of Wrath 0.01, Repentance by Holy Strike 0.01
+  druid: 6547 damage a duel (102 a second), 6910 healing, 11% health left, 24% mana left
+    damage: Melee 1426, Rake 1175, Rip 1130, Claw 1120, Ferocious Bite 585, Ravage 481, Thorns 345, Entangling Roots 284
+    healing: Swiftmend 3103, Regrowth 2168, Rejuvenation 1587, Healing Touch 52
+    casts: Melee 33.7, Claw 7.0, Rake 4.6, Cat Form 3.4, Rejuvenation 3.1, Swiftmend 2.4, Entangling Roots 1.8, Bear Form 1.2, Bash 1.2, Rip 1.2, Barkskin 1.1, Ravage 1.0, Regrowth 1.0, Ferocious Bite 0.9, Innervate 0.7, Feral Charge 0.5
+    seconds: controlled 7.4, casting 5.3, gcd 31.9, idle_swinging 13.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.1, idle_other 4.9, inactive 0.0
+    control taken (s): Hammer of Justice 9.2, Repentance 6.2; trinket 0.72, interrupted 0.00
+    WASTE control into immunity (a duel): Entangling Roots 0.09
+    WASTE damage into immunity (a duel): Thorns 0.15, Entangling Roots 0.02
+    WASTE own control broken (a duel): Entangling Roots by Thorns 1.14, Entangling Roots by Melee 0.67, Entangling Roots by Rake 0.16, Entangling Roots by Claw 0.08, Entangling Roots by Ferocious Bite 0.01
+
+=== paladin vs shaman: 120 duels, paladin wins 47%, loses 53%, draws 0%; 31.1 s a duel
+  paladin: 5598 damage a duel (180 a second), 3382 healing, 21% health left, 19% mana left
+    damage: Melee 2237, Judgement 999, Holy Strike 816, Seal of Command 692, Consecration 604, Hammer of Wrath 200, Eye for an Eye 49
+    healing: Lay on Hands 2148, Holy Light 1159, Flash of Light 75
+    casts: Melee 8.5, Judgement 3.9, Holy Strike 3.0, Consecration 1.7, Seal of Command 1.1, Hammer of Justice 1.0, Swift Judgement 1.0, Repentance 0.9, Holy Light 0.9, Templar's Bulwark 0.8, Hammer of Wrath 0.7, Lay on Hands 0.5, Flash of Light 0.2, Divine Shield 0.0
+    seconds: controlled 0.0, casting 2.8, gcd 10.9, idle_swinging 15.2, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.1, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.02
+    WASTE own control broken (a duel): Repentance by Consecration 0.57, Repentance by Melee 0.05, Repentance by Judgement 0.04, Repentance by Hammer of Wrath 0.01
+  shaman: 7108 damage a duel (229 a second), 1899 healing, 15% health left, 40% mana left
+    damage: Earth Shock 1852, Melee 1624, Windfury 1000, Lightning Shield 845, Stormstrike 641, Searing Totem 588, Lightning Bolt 558
+    healing: Lesser Healing Wave 1899
+    casts: Melee 10.3, Windfury 4.3, Stormstrike 4.1, Earth Shock 2.6, Lesser Healing Wave 2.1, Lightning Shield 1.8, Lightning Bolt 1.1, Searing Totem 1.0, Grounding Totem 1.0, Purge 0.8
+    seconds: controlled 2.7, casting 5.6, gcd 13.9, idle_swinging 7.7, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Repentance 5.0, Hammer of Justice 0.2; trinket 0.03, interrupted 0.00
+    WASTE damage into immunity (a duel): Melee 0.03, Windfury 0.02
+##### Retribution source (skillcapped-ret)
+
+=== paladin vs priest: 120 duels, paladin wins 36%, loses 64%, draws 0%; 36.9 s a duel
+  paladin: 4462 damage a duel (121 a second), 2222 healing, 15% health left, 26% mana left
+    damage: Melee 1646, Seal of Command 904, Holy Strike 849, Judgement 470, Consecration 349, Hammer of Wrath 245
+    healing: Lay on Hands 2220, Flash of Light 3
+    casts: Melee 9.4, Holy Strike 3.5, Judgement 3.5, Cleanse 1.4, Seal of Command 1.2, Repentance 1.0, Hammer of Justice 1.0, Consecration 0.9, Templar's Bulwark 0.9, Lay on Hands 0.6, Hammer of Wrath 0.4, Blessing of Freedom 0.1, Flash of Light 0.0
+    seconds: controlled 3.6, casting 0.0, gcd 12.3, idle_swinging 17.9, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Psychic Scream 10.5, Blackout 1.0; trinket 1.00, interrupted 0.00
+    WASTE own control broken (a duel): Repentance by Melee 0.95, Repentance by Judgement 0.02
+  priest: 6444 damage a duel (175 a second), 1343 healing, 34% health left, 41% mana left
+    damage: Mind Flay 3050, Mind Blast 1731, Shadow Word: Death 519, Shadow Word: Pain 468, Devouring Plague 362, Smite 202, Mana Burn 74, Wand 37
+    healing: Vampiric Embrace 979, Devouring Plague heal 364
+    casts: Mind Flay 4.2, Power Word: Shield 2.6, Mind Blast 2.5, Psychic Scream 1.5, Vampiric Embrace 1.5, Shadow Word: Pain 1.5, Dispel Magic 0.9, Devouring Plague 0.9, Smite 0.8, Shadow Word: Death 0.5, Wand 0.4, Mana Burn 0.2
+    seconds: controlled 6.3, casting 18.4, gcd 10.7, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.2, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Repentance 5.8, Hammer of Justice 4.8; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Shadow Word: Pain 0.09, fear by Mind Blast 0.06, fear by Devouring Plague 0.06, fear by Mind Flay 0.04, fear by Smite 0.01
+
+=== paladin vs druid: 120 duels, paladin wins 41%, loses 59%, draws 0%; 73.0 s a duel
+  paladin: 10104 damage a duel (138 a second), 4342 healing, 22% health left, 11% mana left
+    damage: Melee 4565, Holy Strike 1613, Judgement 1538, Seal of Command 1248, Consecration 954, Hammer of Wrath 186
+    healing: Lay on Hands 2498, Flash of Light 1791, Holy Light 53
+    casts: Melee 15.5, Holy Strike 5.5, Flash of Light 5.4, Judgement 4.5, Consecration 2.8, Seal of Command 1.9, Hammer of Justice 1.5, Repentance 1.1, Templar's Bulwark 0.9, Lay on Hands 0.6, Hammer of Wrath 0.3, Divine Protection 0.1, Divine Shield 0.1, Holy Light 0.0, Blessing of Protection 0.0
+    seconds: controlled 4.5, casting 13.6, gcd 18.2, idle_swinging 26.3, idle_wanding 0.0, idle_far 0.0, idle_oom 1.0, idle_other 3.1, inactive 0.0
+    control taken (s): Entangling Roots 22.8, Bash 5.2; trinket 0.14, interrupted 0.00
+    WASTE own control broken (a duel): Repentance by Judgement 0.43, Repentance by Melee 0.33, Repentance by Consecration 0.17
+  druid: 8011 damage a duel (110 a second), 7196 healing, 33% health left, 25% mana left
+    damage: Melee 2104, Claw 1551, Rake 1262, Ferocious Bite 1058, Rip 916, Ravage 519, Thorns 325, Entangling Roots 277
+    healing: Swiftmend 3017, Regrowth 2404, Rejuvenation 1650, Healing Touch 126
+    casts: Melee 41.6, Claw 8.3, Rake 4.6, Cat Form 3.6, Rejuvenation 3.2, Swiftmend 2.4, Entangling Roots 1.8, Ferocious Bite 1.7, Barkskin 1.2, Bear Form 1.2, Bash 1.2, Rip 1.1, Regrowth 1.0, Ravage 1.0, Innervate 0.8, Feral Charge 0.5
+    seconds: controlled 8.1, casting 5.5, gcd 34.6, idle_swinging 18.2, idle_wanding 0.0, idle_far 0.0, idle_oom 0.1, idle_other 5.1, inactive 0.0
+    control taken (s): Hammer of Justice 8.9, Repentance 6.2; trinket 0.45, interrupted 0.00
+    WASTE control into immunity (a duel): Entangling Roots 0.12
+    WASTE damage into immunity (a duel): Thorns 0.33, Entangling Roots 0.06
+    WASTE own control broken (a duel): Entangling Roots by Thorns 1.23, Entangling Roots by Melee 0.94, Entangling Roots by Rake 0.17, Entangling Roots by Claw 0.07, Entangling Roots by Ferocious Bite 0.02
+
+=== paladin vs shaman: 120 duels, paladin wins 35%, loses 65%, draws 0%; 28.1 s a duel
+  paladin: 5105 damage a duel (182 a second), 3238 healing, 16% health left, 21% mana left
+    damage: Melee 2145, Seal of Command 763, Judgement 758, Holy Strike 730, Consecration 563, Hammer of Wrath 145
+    healing: Lay on Hands 2455, Holy Light 563, Flash of Light 220
+    casts: Melee 7.7, Holy Strike 2.7, Judgement 2.6, Consecration 1.6, Seal of Command 1.0, Hammer of Justice 1.0, Templar's Bulwark 0.9, Repentance 0.8, Flash of Light 0.7, Lay on Hands 0.6, Hammer of Wrath 0.6, Holy Light 0.4
+    seconds: controlled 0.0, casting 2.8, gcd 9.9, idle_swinging 13.3, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.1, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.08
+    WASTE own control broken (a duel): Repentance by Consecration 0.60, Repentance by Melee 0.06, Repentance by Judgement 0.03
+  shaman: 7206 damage a duel (257 a second), 1661 healing, 21% health left, 43% mana left
+    damage: Earth Shock 1779, Melee 1744, Windfury 1097, Lightning Shield 794, Stormstrike 719, Lightning Bolt 546, Searing Totem 528
+    healing: Lesser Healing Wave 1661
+    casts: Melee 9.5, Windfury 4.6, Stormstrike 3.9, Earth Shock 2.5, Lesser Healing Wave 1.9, Lightning Shield 1.7, Lightning Bolt 1.1, Searing Totem 1.0, Grounding Totem 1.0, Purge 0.8
+    seconds: controlled 2.5, casting 4.6, gcd 13.3, idle_swinging 6.6, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Repentance 4.5; trinket 0.00, interrupted 0.00

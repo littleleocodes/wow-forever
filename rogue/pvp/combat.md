@@ -10,9 +10,9 @@
 
 | Source | Kind | Date | Build | What it is for | Counted |
 |---|---|---|---|---|---|
-| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/rogue) | fan site or theorycraft | 2026-09-17 | [13/38/0](https://talentsforever.com/rogue/60/305200102-3200332210212321551--12) | Adrenaline Rush with swords, for battlegrounds and world PvP; written before the 2026-12-04 changes | yes |
-| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/rogue/combat/) | guide site, named author | 2026-12-04 | [16/35/0](https://talentsforever.com/rogue/60/30530020201-3200332210210321541--12) | battlegrounds: Adrenaline Rush, Endurance | yes |
-| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/rogue/combat/) | guide site, named author | 2026-12-04 | [13/38/0](https://talentsforever.com/rogue/60/305300002-3250332210210021551--12) | flag runner (dodge and escape) | no: shown only |
+| [WoWForeverBuilds](https://wowforeverbuilds.com/guide/combat-rogue-pvp-guide) | fan site or theorycraft | 2026-11-22 | [13/38/0](https://talentsforever.com/rogue/60/305200102-3200332210212321551--12) | Adrenaline Rush with swords, for battlegrounds and world PvP; written before the 2026-12-04 changes | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/rogue/combat/) | guide site, named author | 2026-12-04 | [16/35/0](https://talentsforever.com/rogue/60/30530020201-3200332210210321541--12) | battlegrounds: Adrenaline Rush, Endurance; written before the 2026-12-04 changes | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/rogue/combat/) | guide site, named author | 2026-12-04 | [13/38/0](https://talentsforever.com/rogue/60/305300002-3250332210210021551--12) | flag runner (dodge and escape); written before the 2026-12-04 changes | no: shown only |
 
 Not read: RankedBoost: no Assassination or Combat PvP page (404); its Assassination build is a card on the class's builds page. Elitist Gaming: a seller, not read. Reddit and aotc.gg: closed to our tools.
 
@@ -21,7 +21,7 @@ Not read: RankedBoost: no Assassination or Combat PvP page (404); its Assassinat
 - 2026-12-01 and 2026-12-03 (rogue): Shadow Focus and Relentless Strikes fixes.
 - 2026-12-04 (rogue tuning): Mutilate (100% weapon damage and 44 a weapon, +50% on poisoned targets); Hemorrhage (145% weapon damage, 210% with a dagger, bleed bonus 40%); Aggression 10/20/30%; Dual Wield Specialization 50/100%; Boot Knife's Shank also takes 10 Energy off the next finisher; Eviscerate, Garrote (+17%), Rupture, Instant Poison (+20%) and Deadly Poison (+33%) up.
 
-Every source but Forever Battlegrounds and Wowhead's Standard PvP page was written before the 2026-12-04 tuning, which changed talents these builds choose between (Mutilate, Hemorrhage, Aggression, Dual Wield Specialization, Boot Knife): their builds are marked, and kept until sources written after the change exist.
+Every source but Wowhead's Standard PvP page was written before the 2026-12-04 tuning or may have been: Forever Battlegrounds' pages carry that date, but its Assassination and Combat text gives the old Mutilate, Aggression and Dual Wield Specialization numbers, and its Subtlety text says nothing either way. The tuning changed talents these builds choose between (Mutilate, Hemorrhage, Aggression, Dual Wield Specialization, Boot Knife): their builds are marked, and kept until sources written after the change exist.
 
 ## The duel lab's note
 

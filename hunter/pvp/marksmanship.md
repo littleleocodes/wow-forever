@@ -2,7 +2,7 @@
 
 [Hunter](../README.md) > [PvP](README.md) > Marksmanship
 
-**The community's build: Forever Battlegrounds (Rag)'s 0/37/14** — [open the talent tree](https://talentsforever.com/hunter/60/-3053550301500151-500050031-12).
+**The community's build: Forever Battlegrounds (Rag)'s 0/37/14** — [open the talent tree](https://talentsforever.com/hunter/60/-3053550301500151-500050031-12). Page modified after the 2026-12-04 changes: not known whether the build was revised.
 
 3 counted Forever sources, no two with the same split: they agree on the core below, not on one build. With no shared split, the most PvP-focused source leads (Forever Battlegrounds (Rag), guide site, named author, 2026-12-05).
 
@@ -43,10 +43,10 @@ Why people take each talent, in our words, with who says so. A rank range means 
 
 | Source | Kind | Date | Build | What it is for | Counted |
 |---|---|---|---|---|---|
-| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/hunter) | fan site or theorycraft | 2026-09-17 | [0/31/20](https://talentsforever.com/hunter/60/-3502052001503131-055013131001-12) | Scatter Shot, Hawk Eye and Entrapment kiting; written before the 2026-12-04 changes | yes |
-| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/marksmanship/) | guide site, named author | 2026-12-05 | [0/37/14](https://talentsforever.com/hunter/60/-3053550301500151-500050031-12) | battlegrounds: long-range burst with a pet | yes |
-| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/marksmanship/) | guide site, named author | 2026-12-05 | [0/46/5](https://talentsforever.com/hunter/60/-3053552411523151-5-12) | Lone Wolf, no pet, for Alterac Valley | no: shown only |
-| [Wowhead (Docoda)](https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps) | guide site, named author | 2026-12-04 | [0/40/11](https://talentsforever.com/hunter/60/-0553050511503151-500050001-12) | its PvP section, "Best Marksmanship Hunter PvP Build" | yes |
+| [WoWForeverBuilds](https://wowforeverbuilds.com/guide/marksmanship-hunter-pvp-guide) | fan site or theorycraft | 2026-11-11 | [0/31/20](https://talentsforever.com/hunter/60/-3502052001503131-055013131001-12) | Scatter Shot, Hawk Eye and Entrapment kiting; written before the 2026-12-04 changes | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/marksmanship/) | guide site, named author | 2026-12-05 | [0/37/14](https://talentsforever.com/hunter/60/-3053550301500151-500050031-12) | battlegrounds: long-range burst with a pet; page modified after the 2026-12-04 changes: not known whether the build was revised | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/marksmanship/) | guide site, named author | 2026-12-05 | [0/46/5](https://talentsforever.com/hunter/60/-3053552411523151-5-12) | Lone Wolf, no pet, for Alterac Valley; page modified after the 2026-12-04 changes: not known whether the build was revised | no: shown only |
+| [Wowhead (Docoda)](https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps) | guide site, named author | 2026-12-04 | [0/40/11](https://talentsforever.com/hunter/60/-0553050511503151-500050001-12) | its PvP section, "Best Marksmanship Hunter PvP Build"; page modified after the 2026-12-04 changes (the page was modified late on 2026-12-04, after the tuning notes): not known whether the build was revised | yes |
 | [DamageMeters](https://damagemeters.com/forever/builds/hunter/60-pvp) | optimizer (a model) | 2026-12-04 | - | "Scatter Sniper": Marksmanship and Survival, Scatter Shot setups; dated 2026-12-04, the day of the changes: not known whether written before or after | no: an optimizer (a model, like our duel lab) |
 | [LFCarry](https://lfcarry.com/guides/wow-forever-hunter-pvp) | boost or gold seller | 2026-12-05 | - | - | no: a seller |
 

@@ -30,6 +30,11 @@ for the lead build "PvP specialist's build"). The worked example is `_reference/
   under carries the row and a sentence pointing to where it is counted (the hunter's Survival page). A hybrid page with fewer than
   three counted sources is thin like any other. A split that shares its trees with a named hybrid of another purpose gets a name of
   its own (the priest's Discipline-Holy (healer), not Smite).
+  "As a build of its own" in (b) means the same split and the same purpose in the sources' own terms: two sources posting the same
+  trees for different purposes do not add up (the Delegator, 2026-12-07). The paladin's RankedBoost 24/27/0, a healer filed as Holy,
+  and Wowhead (Riyani)'s 23/28/0, a Holy Shock burst off-healer filed as Protection, are two "not counted here" rows, each naming the
+  other so that a reader looking for the split finds both and sees what separates them. Re-checked when a third source posts a
+  Holy/Protection split.
 - **Shapes tied on the count** (2026-12-07): when no shape is taken by more counted builds than another, the lead rule's second step
   decides among all the tied shapes (the most PvP-focused named source, then the newer).
   - A build given as a split only (no talents) is shown and not counted.
@@ -112,8 +117,23 @@ for the lead build "PvP specialist's build"). The worked example is `_reference/
   marked only when it holds one of them (the priest's 12-04 tuning: Shadow Weaving and Improved Mind Flay; a Discipline build with
   Shadow points that holds neither is not marked). Without the list, or for a source with no build, the class's date applies, and a
   spec its tuning left alone may set its own (`changed_on`, null: nothing to mark).
-- A source dated on the day of the changes is marked "not known whether written before or after". A page that shows the change
-  (a modified time after the notes, or game data naming the hotfixes) is taken as written after, whatever date it carries.
+- Four states, by the author's own text first (the Delegator, 2026-12-07):
+  - **written after** only when the author's text gives the new numbers or names the change (`after_text`);
+  - **written before** when the text gives the old numbers (`before_change`), whatever date the page carries, or the page is dated
+    earlier;
+  - **page modified after the changes; not known whether the build was revised** when the page is dated or modified after the
+    change (`after_change`: its modified time) and the text shows neither. A modified time shows the page was touched, not that the
+    build was revised (Wowhead's Marksmanship page of 2026-12-04 23:10, its pages of 12-05 and 12-06, Forever Battlegrounds' hunter
+    pages of 12-05);
+  - **dated the day of the changes: not known whether written before or after** otherwise.
+  A source with no build carries no mark of the last two kinds.
+  - A site-wide line or embedded tooltips are no evidence (corrected 2026-12-07). Forever Battlegrounds' "Game data: live client
+    1.60.1.71309 with the 4 December hotfixes" sits on its warrior pages dated 27 November too, and its talent tooltips come from
+    that data and update by themselves. Fifteen sources had been marked "written after" on that line alone (rogue, priest, shaman).
+    By the authors' text: the rogue's Assassination and Combat pages (Mutilate +20%, Aggression 15%, Dual Wield Specialization 50%)
+    and the paladin's Holy and Protection pages (Oath of Light 400/115/230, Improved Righteous Fury 9%) were written before; the
+    rogue's Subtlety page says nothing either way (same day: not known); the priest's and shaman's pages of 2026-12-02 take their
+    date.
 - Classes whose PvP moved on 12-04 (rogue, hunter, Shadow priest, shaman, paladin) start with that mark on every source older than the
   change.
 - The pages say when the sources were last checked. A re-check happens at every class-tuning hotfix and at least once a month.

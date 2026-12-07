@@ -1,0 +1,375 @@
+##### Elemental lab
+
+=== shaman vs druid: 120 duels, shaman wins 91%, loses 9%, draws 0%; 27.8 s a duel
+  shaman: 7821 damage a duel (281 a second), 83 healing, 64% health left, 27% mana left
+    damage: Lightning Bolt 3139, Frost Shock 1665, Chain Lightning 677, Searing Totem 532, Lightning Shield 497, Melee 483, Fire Nova 321, Windfury 213, Earth Shock 207, Flame Shock 89
+    healing: Healing Wave 54, Lesser Healing Wave 29
+    casts: Lightning Bolt 5.3, Frost Shock 2.8, Melee 2.7, Searing Totem 2.2, Earthbind Totem 1.5, Lightning Shield 1.3, Fire Nova 1.1, Tremor Totem 1.0, Grounding Totem 1.0, Windfury 0.9, Nature's Swiftness 0.9, Chain Lightning 0.8, Mana Tide Totem 0.5, Earth Shock 0.3, Water Shield 0.2, Flame Shock 0.1
+    seconds: controlled 0.0, casting 11.1, gcd 11.2, idle_swinging 0.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.8, idle_other 2.3, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE control into immunity (a duel): Earthbound (DR) 0.03
+  druid: 1553 damage a duel (56 a second), 3436 healing, 3% health left, 33% mana left
+    damage: Melee 498, Rake 495, Claw 285, Ferocious Bite 170, Thorns 61, Rip 45
+    healing: Swiftmend 1413, Regrowth 1102, Rejuvenation 705, Healing Touch 217
+    casts: Melee 5.3, Cat Form 3.8, Rejuvenation 2.2, Rake 1.4, Swiftmend 1.2, Feral Charge 1.2, Claw 0.8, Innervate 0.7, Dash 0.5, Regrowth 0.5, Ferocious Bite 0.1, Healing Touch 0.1, Rip 0.0
+    seconds: controlled 0.0, casting 3.2, gcd 13.6, idle_swinging 0.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.2, idle_other 10.3, inactive 0.0
+    control taken (s): Earthbound 6.4; trinket 0.00, interrupted 0.33
+
+=== shaman vs shaman: 120 duels, shaman wins 51%, loses 45%, draws 4%; 64.0 s a duel
+  shaman: 5832 damage a duel (91 a second), 2469 healing, 20% health left, 24% mana left
+    damage: Lightning Bolt 2403, Earth Shock 1590, Flame Shock 899, Searing Totem 772, Chain Lightning 169
+    healing: Lesser Healing Wave 1574, Healing Wave 895
+    casts: Lightning Bolt 6.9, Grounding Totem 3.5, Earth Shock 3.0, Searing Totem 2.0, Lesser Healing Wave 1.7, Flame Shock 1.7, Nature's Swiftness 1.0, Lightning Shield 1.0, Mana Tide Totem 0.6, Healing Wave 0.6, Chain Lightning 0.2
+    seconds: controlled 0.0, casting 20.4, gcd 14.6, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 19.9, idle_other 7.9, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 2.48
+  shaman: 5761 damage a duel (90 a second), 2378 healing, 16% health left, 27% mana left
+    damage: Lightning Bolt 2449, Earth Shock 1500, Flame Shock 891, Searing Totem 776, Chain Lightning 144
+    healing: Lesser Healing Wave 1385, Healing Wave 993
+    casts: Lightning Bolt 7.1, Grounding Totem 3.4, Earth Shock 2.9, Searing Totem 2.1, Flame Shock 1.7, Lesser Healing Wave 1.5, Nature's Swiftness 1.0, Lightning Shield 1.0, Mana Tide Totem 0.7, Healing Wave 0.6, Chain Lightning 0.2
+    seconds: controlled 0.0, casting 20.5, gcd 14.6, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 20.1, idle_other 7.7, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 2.65
+
+=== shaman vs paladin: 120 duels, shaman wins 63%, loses 37%, draws 0%; 46.4 s a duel
+  shaman: 8364 damage a duel (180 a second), 3887 healing, 24% health left, 17% mana left
+    damage: Frost Shock 2670, Lightning Bolt 2538, Melee 996, Searing Totem 669, Lightning Shield 639, Windfury 451, Flame Shock 219, Earth Shock 90, Chain Lightning 69, Fire Nova 24
+    healing: Lesser Healing Wave 2358, Healing Wave 1529
+    casts: Melee 8.2, Lightning Bolt 4.6, Frost Shock 4.6, Earthbind Totem 3.1, Windfury 2.7, Lesser Healing Wave 2.6, Searing Totem 1.6, Water Shield 1.4, Lightning Shield 1.2, Grounding Totem 1.0, Healing Wave 1.0, Purge 0.9, Nature's Swiftness 0.9, Mana Tide Totem 0.8, Flame Shock 0.3, Earth Shock 0.1
+    seconds: controlled 4.7, casting 14.8, gcd 17.2, idle_swinging 3.3, idle_wanding 0.0, idle_far 0.0, idle_oom 3.5, idle_other 0.6, inactive 0.0
+    control taken (s): Hammer of Justice 6.6, Repentance 0.8; trinket 0.58, interrupted 0.00
+    WASTE control into immunity (a duel): Earthbound (Blessing of Freedom) 1.67, Earthbound (DR) 0.03
+    WASTE damage into immunity (a duel): Melee 0.24, Windfury 0.07
+  paladin: 6990 damage a duel (151 a second), 4330 healing, 15% health left, 17% mana left
+    damage: Melee 3402, Judgement 1351, Holy Strike 1158, Seal of Command 782, Consecration 160, Hammer of Wrath 137
+    healing: Lay on Hands 2661, Holy Light 1541, Flash of Light 128
+    casts: Melee 9.3, Judgement 3.7, Holy Strike 3.6, Cleanse 1.6, Blessing of Freedom 1.6, Holy Light 1.2, Seal of Command 1.2, Hammer of Justice 1.1, Repentance 1.1, Swift Judgement 1.0, Templar's Bulwark 0.9, Lay on Hands 0.6, Consecration 0.5, Hammer of Wrath 0.4, Flash of Light 0.4, Divine Protection 0.1
+    seconds: controlled 0.0, casting 4.9, gcd 15.2, idle_swinging 13.1, idle_wanding 0.0, idle_far 0.0, idle_oom 1.1, idle_other 0.0, inactive 0.0
+    control taken (s): Earthbound 6.0; trinket 0.00, interrupted 0.03
+
+=== shaman vs rogue: 120 duels, shaman wins 85%, loses 15%, draws 0%; 23.5 s a duel
+  shaman: 4268 damage a duel (182 a second), 588 healing, 32% health left, 44% mana left
+    damage: Frost Shock 1352, Lightning Shield 839, Melee 444, Searing Totem 413, Flame Shock 326, Fire Nova 292, Chain Lightning 182, Lightning Bolt 166, Earth Shock 131, Windfury 123
+    healing: Healing Wave 512, Lesser Healing Wave 77
+    casts: Melee 2.9, Frost Shock 2.4, Lightning Shield 1.9, Searing Totem 1.8, Earthbind Totem 1.1, Fire Nova 0.9, Nature's Swiftness 0.8, Windfury 0.6, Flame Shock 0.5, Healing Wave 0.4, Lightning Bolt 0.3, Chain Lightning 0.2, Earth Shock 0.2, Lesser Healing Wave 0.1, Mana Tide Totem 0.0, Water Shield 0.0
+    seconds: controlled 6.8, casting 1.4, gcd 9.7, idle_swinging 0.3, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 1.9, inactive 0.0
+    control taken (s): Kidney Shot 6.5, Cheap Shot 1.9, Gouge 0.1, Blind 0.1; trinket 0.49, interrupted 0.42
+  rogue: 3367 damage a duel (143 a second), 0 healing, 3% health left
+    damage: Melee 837, Hemorrhage 632, Garrote 559, Melee (off-hand) 417, Ghostly Strike 375, Eviscerate 260, Instant Poison 197, Shank 54, Kick 35, Gouge 1
+    casts: Melee 7.6, Melee (off-hand) 7.6, Hemorrhage 3.2, Sprint 1.5, Shank 1.5, Vanish 1.5, Kidney Shot 1.5, Ghostly Strike 1.4, Premeditation 1.0, Garrote 0.9, Cheap Shot 0.5, Preparation 0.5, Kick 0.5, Cold Blood 0.2, Eviscerate 0.2, Gouge 0.0
+    seconds: controlled 0.0, casting 0.0, gcd 9.6, idle_swinging 1.6, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 11.7, inactive 0.0
+    control taken (s): Earthbound 5.4; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.02
+##### Elemental src
+
+=== shaman vs druid: 120 duels, shaman wins 26%, loses 74%, draws 0%; 44.4 s a duel
+  shaman: 4102 damage a duel (92 a second), 1529 healing, 13% health left, 56% mana left
+    damage: Lightning Bolt 1190, Frost Shock 1100, Lightning Shield 770, Melee 336, Earth Shock 220, Searing Totem 218, Windfury 133, Flame Shock 100, Fire Nova 34
+    healing: Lesser Healing Wave 1505, Healing Wave 24
+    casts: Lightning Bolt 2.1, Melee 2.0, Earthbind Totem 2.0, Frost Shock 1.8, Lesser Healing Wave 1.6, Lightning Shield 1.5, Searing Totem 1.5, Tremor Totem 1.1, Ghost Wolf 1.1, Grounding Totem 1.0, Windfury 0.7, Earth Shock 0.4, Lightning Mastery 0.3, Flame Shock 0.2, Fire Nova 0.1, Healing Wave 0.0
+    seconds: controlled 0.0, casting 8.7, gcd 9.6, idle_swinging 0.4, idle_wanding 0.0, idle_far 0.0, idle_oom 1.5, idle_other 22.9, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE control into immunity (a duel): Earthbound (DR) 0.03
+  druid: 5206 damage a duel (117 a second), 1850 healing, 48% health left, 53% mana left
+    damage: Melee 1415, Claw 1339, Ferocious Bite 990, Rake 914, Rip 509, Thorns 39
+    healing: Swiftmend 725, Regrowth 604, Rejuvenation 409, Healing Touch 112
+    casts: Melee 15.4, Cat Form 4.3, Claw 4.1, Rake 2.6, Feral Charge 1.8, Rejuvenation 1.1, Dash 1.0, Ferocious Bite 0.9, Swiftmend 0.6, Innervate 0.4, Rip 0.4, Regrowth 0.3, Healing Touch 0.1
+    seconds: controlled 0.0, casting 1.5, gcd 16.5, idle_swinging 5.8, idle_wanding 0.0, idle_far 0.0, idle_oom 0.1, idle_other 19.9, inactive 0.0
+    control taken (s): Earthbound 8.2; trinket 0.00, interrupted 0.33
+
+=== shaman vs shaman: 120 duels, shaman wins 49%, loses 46%, draws 5%; 45.8 s a duel
+  shaman: 4509 damage a duel (98 a second), 1222 healing, 14% health left, 36% mana left
+    damage: Lightning Bolt 2010, Earth Shock 1300, Flame Shock 603, Searing Totem 597
+    healing: Lesser Healing Wave 1222
+    casts: Lightning Bolt 5.5, Earth Shock 2.8, Grounding Totem 2.6, Searing Totem 2.0, Flame Shock 1.4, Lesser Healing Wave 1.3, Lightning Shield 1.0, Lightning Mastery 1.0
+    seconds: controlled 0.0, casting 14.6, gcd 12.8, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 13.1, idle_other 4.3, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 2.16
+  shaman: 4698 damage a duel (103 a second), 1022 healing, 13% health left, 36% mana left
+    damage: Lightning Bolt 2209, Earth Shock 1315, Searing Totem 601, Flame Shock 573
+    healing: Lesser Healing Wave 1022
+    casts: Lightning Bolt 5.8, Earth Shock 2.8, Grounding Totem 2.6, Searing Totem 2.0, Flame Shock 1.5, Lesser Healing Wave 1.1, Lightning Shield 1.0, Lightning Mastery 1.0
+    seconds: controlled 0.0, casting 14.9, gcd 12.7, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 12.9, idle_other 4.4, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 2.09
+
+=== shaman vs paladin: 120 duels, shaman wins 16%, loses 84%, draws 0%; 43.7 s a duel
+  shaman: 5365 damage a duel (123 a second), 1988 healing, 5% health left, 34% mana left
+    damage: Frost Shock 2186, Lightning Bolt 936, Lightning Shield 803, Melee 636, Windfury 309, Searing Totem 298, Flame Shock 171, Earth Shock 20, Fire Nova 7
+    healing: Lesser Healing Wave 1953, Healing Wave 36
+    casts: Melee 5.5, Frost Shock 3.7, Earthbind Totem 2.6, Ghost Wolf 2.3, Searing Totem 2.2, Lesser Healing Wave 2.1, Windfury 1.8, Lightning Shield 1.6, Lightning Bolt 1.6, Grounding Totem 1.0, Lightning Mastery 0.9, Purge 0.8, Flame Shock 0.3, Earth Shock 0.0, Fire Nova 0.0, Healing Wave 0.0
+    seconds: controlled 4.9, casting 7.2, gcd 15.9, idle_swinging 1.6, idle_wanding 0.0, idle_far 0.0, idle_oom 3.8, idle_other 8.5, inactive 0.0
+    control taken (s): Hammer of Justice 7.0, Repentance 1.1; trinket 0.74, interrupted 0.00
+    WASTE control into immunity (a duel): Earthbound (Blessing of Freedom) 1.27, Earthbound (DR) 0.01
+    WASTE damage into immunity (a duel): Melee 0.08, Windfury 0.05
+  paladin: 5912 damage a duel (135 a second), 2467 healing, 37% health left, 34% mana left
+    damage: Melee 2242, Judgement 1487, Holy Strike 990, Seal of Command 660, Hammer of Wrath 474, Consecration 59
+    healing: Holy Light 1231, Lay on Hands 1191, Flash of Light 44
+    casts: Melee 6.4, Judgement 4.3, Holy Strike 3.2, Blessing of Freedom 1.9, Seal of Command 1.4, Cleanse 1.3, Hammer of Justice 1.2, Repentance 1.2, Swift Judgement 1.0, Holy Light 0.9, Templar's Bulwark 0.8, Hammer of Wrath 0.8, Consecration 0.3, Lay on Hands 0.3, Flash of Light 0.1, Divine Protection 0.1
+    seconds: controlled 0.0, casting 2.9, gcd 14.3, idle_swinging 5.3, idle_wanding 0.0, idle_far 0.0, idle_oom 1.0, idle_other 0.0, inactive 0.0
+    control taken (s): Earthbound 5.8; trinket 0.00, interrupted 0.02
+    WASTE own control broken (a duel): Repentance by Melee 0.02
+
+=== shaman vs rogue: 120 duels, shaman wins 46%, loses 54%, draws 0%; 26.7 s a duel
+  shaman: 3661 damage a duel (137 a second), 332 healing, 9% health left, 63% mana left
+    damage: Frost Shock 1526, Lightning Shield 869, Melee 430, Searing Totem 305, Fire Nova 141, Windfury 121, Earth Shock 121, Lightning Bolt 105, Flame Shock 45
+    healing: Lesser Healing Wave 332
+    casts: Frost Shock 2.7, Melee 2.7, Lightning Shield 1.8, Searing Totem 1.8, Earthbind Totem 1.4, Ghost Wolf 0.9, Windfury 0.6, Lesser Healing Wave 0.6, Fire Nova 0.5, Lightning Bolt 0.2, Earth Shock 0.2, Flame Shock 0.1, Lightning Mastery 0.0
+    seconds: controlled 7.5, casting 2.5, gcd 9.9, idle_swinging 0.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 4.8, inactive 0.0
+    control taken (s): Kidney Shot 6.5, Cheap Shot 1.7, Blind 1.2, Gouge 0.8; trinket 0.48, interrupted 0.62
+  rogue: 4131 damage a duel (155 a second), 0 healing, 15% health left
+    damage: Melee 966, Hemorrhage 836, Eviscerate 609, Garrote 553, Melee (off-hand) 456, Ghostly Strike 358, Instant Poison 235, Shank 54, Kick 51, Gouge 13
+    casts: Melee 9.1, Melee (off-hand) 9.1, Hemorrhage 4.3, Sprint 1.7, Shank 1.7, Kidney Shot 1.6, Ghostly Strike 1.6, Vanish 1.5, Premeditation 1.0, Garrote 0.9, Kick 0.7, Preparation 0.7, Cheap Shot 0.5, Eviscerate 0.5, Cold Blood 0.4, Gouge 0.2
+    seconds: controlled 0.0, casting 0.0, gcd 11.7, idle_swinging 2.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 12.3, inactive 0.0
+    control taken (s): Earthbound 6.3; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.12
+##### Enhancement lab
+
+=== shaman vs warrior: 120 duels, shaman wins 38%, loses 60%, draws 2%; 14.1 s a duel
+  shaman: 4345 damage a duel (307 a second), 68 healing, 7% health left, 51% mana left
+    damage: Earth Shock 1410, Lightning Shield 828, Melee 635, Windfury 416, Stormstrike 399, Fire Nova 360, Searing Totem 296
+    healing: Lesser Healing Wave 68
+    casts: Melee 3.2, Stormstrike 2.2, Earth Shock 2.1, Lightning Shield 1.8, Windfury 1.7, Fire Nova 1.2, Searing Totem 1.0, Tremor Totem 1.0, Lesser Healing Wave 0.1
+    seconds: controlled 1.0, casting 0.4, gcd 8.4, idle_swinging 3.9, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Disarm 7.9, Charge 1.0, Intimidating Shout 0.4, Improved Hamstring 0.0; trinket 0.00, interrupted 0.13
+  warrior: 4597 damage a duel (325 a second), 75 healing, 9% health left
+    damage: Melee 1327, Mortal Strike 1052, Retaliation 947, Execute 354, Overpower 335, Slam 313, Heroic Strike 161, Deep Wounds 74, Hamstring 22, Pummel 10
+    healing: Blood Craze 75
+    casts: Melee 4.3, Retaliation 3.9, Mortal Strike 2.3, Battle Stance 1.2, Overpower 1.1, Bloodrage 1.0, Charge 1.0, Reckless Swings 1.0, Defensive Stance 1.0, Disarm 1.0, Hamstring 1.0, Slam 0.8, Execute 0.4, Berserker Stance 0.4, Heroic Strike 0.3, Recklessness 0.3
+    seconds: controlled 0.0, casting 0.0, gcd 8.6, idle_swinging 5.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Execute 0.01, fear by Overpower 0.01, fear by Melee 0.01
+
+=== shaman vs rogue: 120 duels, shaman wins 66%, loses 33%, draws 1%; 16.6 s a duel
+  shaman: 4053 damage a duel (245 a second), 48 healing, 21% health left, 57% mana left
+    damage: Earth Shock 1269, Lightning Shield 974, Melee 590, Searing Totem 350, Stormstrike 345, Windfury 278, Fire Nova 247
+    healing: Lesser Healing Wave 48
+    casts: Melee 4.3, Stormstrike 2.5, Lightning Shield 2.0, Earth Shock 1.9, Windfury 1.1, Searing Totem 1.0, Fire Nova 0.8, Lesser Healing Wave 0.1
+    seconds: controlled 5.0, casting 0.3, gcd 8.5, idle_swinging 0.5, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 1.5, inactive 0.0
+    control taken (s): Kidney Shot 4.9, Blind 0.2; trinket 0.01, interrupted 0.03
+  rogue: 3733 damage a duel (225 a second), 0 healing, 5% health left
+    damage: Hemorrhage 957, Eviscerate 883, Melee 735, Garrote 357, Melee (off-hand) 349, Instant Poison 217, Ghostly Strike 187, Shank 46, Kick 3
+    casts: Melee 8.0, Melee (off-hand) 8.0, Hemorrhage 5.7, Shank 1.6, Ghostly Strike 1.0, Premeditation 1.0, Evasion 1.0, Kidney Shot 1.0, Garrote 0.8, Eviscerate 0.7, Cold Blood 0.5, Kick 0.1, Blind 0.0
+    seconds: controlled 0.0, casting 0.0, gcd 9.8, idle_swinging 3.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+
+=== shaman vs paladin: 120 duels, shaman wins 70%, loses 30%, draws 0%; 32.3 s a duel
+  shaman: 7536 damage a duel (234 a second), 2289 healing, 20% health left, 27% mana left
+    damage: Earth Shock 2164, Melee 1851, Windfury 1146, Lightning Shield 990, Stormstrike 716, Searing Totem 669
+    healing: Lesser Healing Wave 2289
+    casts: Melee 10.6, Windfury 5.0, Stormstrike 3.9, Earth Shock 3.0, Lesser Healing Wave 2.6, Lightning Shield 1.8, Searing Totem 1.0, Grounding Totem 1.0, Purge 1.0
+    seconds: controlled 2.0, casting 6.0, gcd 13.0, idle_swinging 10.3, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Repentance 3.9, Hammer of Justice 0.2; trinket 0.03, interrupted 0.00
+    WASTE damage into immunity (a duel): Melee 0.02, Windfury 0.02
+  paladin: 5995 damage a duel (186 a second), 3449 healing, 13% health left, 18% mana left
+    damage: Melee 2635, Judgement 948, Holy Strike 898, Seal of Command 817, Consecration 623, Hammer of Wrath 75
+    healing: Lay on Hands 2686, Holy Light 473, Flash of Light 290
+    casts: Melee 8.9, Judgement 3.7, Holy Strike 3.0, Consecration 1.7, Seal of Command 1.1, Swift Judgement 1.0, Hammer of Justice 1.0, Templar's Bulwark 1.0, Repentance 0.9, Flash of Light 0.9, Lay on Hands 0.6, Hammer of Wrath 0.5, Holy Light 0.4, Divine Protection 0.0
+    seconds: controlled 0.0, casting 3.0, gcd 10.9, idle_swinging 16.2, idle_wanding 0.0, idle_far 0.0, idle_oom 0.1, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.14
+    WASTE own control broken (a duel): Repentance by Consecration 0.44, Repentance by Melee 0.13, Repentance by Judgement 0.03
+##### Enhancement src
+
+=== shaman vs warrior: 120 duels, shaman wins 22%, loses 76%, draws 2%; 14.0 s a duel
+  shaman: 3971 damage a duel (283 a second), 147 healing, 4% health left, 56% mana left
+    damage: Earth Shock 1175, Lightning Shield 751, Melee 620, Windfury 419, Stormstrike 382, Fire Nova 316, Searing Totem 265, Lightning Bolt 43
+    healing: Lesser Healing Wave 147
+    casts: Melee 3.1, Stormstrike 2.2, Earth Shock 1.8, Lightning Shield 1.7, Windfury 1.6, Fire Nova 1.1, Searing Totem 1.0, Tremor Totem 1.0, Lesser Healing Wave 0.2, Lightning Bolt 0.1
+    seconds: controlled 1.0, casting 0.7, gcd 7.9, idle_swinging 4.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Disarm 8.2, Charge 1.0, Intimidating Shout 0.3, Improved Hamstring 0.2; trinket 0.00, interrupted 0.24
+  warrior: 4578 damage a duel (327 a second), 72 healing, 15% health left
+    damage: Melee 1355, Mortal Strike 1041, Retaliation 958, Execute 399, Overpower 334, Slam 246, Heroic Strike 122, Deep Wounds 77, Hamstring 24, Pummel 19
+    healing: Blood Craze 72
+    casts: Melee 4.3, Retaliation 3.7, Mortal Strike 2.2, Battle Stance 1.4, Overpower 1.1, Hamstring 1.1, Bloodrage 1.0, Charge 1.0, Reckless Swings 1.0, Defensive Stance 1.0, Disarm 1.0, Slam 0.7, Berserker Stance 0.6, Execute 0.5, Recklessness 0.4, Pummel 0.3
+    seconds: controlled 0.0, casting 0.0, gcd 8.7, idle_swinging 4.9, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Mortal Strike 0.01, fear by Deep Wounds 0.01
+
+=== shaman vs rogue: 120 duels, shaman wins 52%, loses 46%, draws 2%; 16.7 s a duel
+  shaman: 3957 damage a duel (237 a second), 27 healing, 17% health left, 60% mana left
+    damage: Earth Shock 1207, Lightning Shield 871, Melee 622, Stormstrike 439, Searing Totem 320, Windfury 274, Fire Nova 214, Lightning Bolt 11
+    healing: Lesser Healing Wave 27
+    casts: Melee 4.5, Stormstrike 3.0, Lightning Shield 2.0, Earth Shock 1.8, Searing Totem 1.0, Windfury 1.0, Fire Nova 0.8, Lesser Healing Wave 0.0, Lightning Bolt 0.0
+    seconds: controlled 4.8, casting 0.2, gcd 9.0, idle_swinging 0.4, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 1.5, inactive 0.0
+    control taken (s): Kidney Shot 4.6, Blind 0.2, Gouge 0.0; trinket 0.00, interrupted 0.12
+  rogue: 3780 damage a duel (227 a second), 0 healing, 8% health left
+    damage: Eviscerate 998, Hemorrhage 905, Melee 686, Garrote 355, Melee (off-hand) 350, Instant Poison 233, Ghostly Strike 197, Shank 46, Kick 10, Gouge 0
+    casts: Melee 8.0, Melee (off-hand) 8.0, Hemorrhage 5.5, Shank 1.6, Ghostly Strike 1.0, Premeditation 1.0, Evasion 1.0, Kidney Shot 1.0, Garrote 0.8, Eviscerate 0.8, Cold Blood 0.6, Kick 0.1, Blind 0.0, Gouge 0.0
+    seconds: controlled 0.0, casting 0.0, gcd 9.8, idle_swinging 3.2, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.01
+
+=== shaman vs paladin: 120 duels, shaman wins 62%, loses 38%, draws 0%; 27.1 s a duel
+  shaman: 6758 damage a duel (250 a second), 1866 healing, 19% health left, 41% mana left
+    damage: Earth Shock 1797, Melee 1648, Windfury 969, Lightning Shield 792, Stormstrike 582, Searing Totem 519, Lightning Bolt 451
+    healing: Lesser Healing Wave 1866
+    casts: Melee 9.1, Windfury 4.0, Stormstrike 3.3, Earth Shock 2.5, Lesser Healing Wave 2.1, Lightning Shield 1.7, Searing Totem 1.0, Grounding Totem 1.0, Lightning Bolt 0.9, Purge 0.9
+    seconds: controlled 1.7, casting 5.3, gcd 12.4, idle_swinging 6.6, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Repentance 3.6, Hammer of Justice 0.1; trinket 0.01, interrupted 0.00
+  paladin: 5400 damage a duel (200 a second), 2789 healing, 15% health left, 25% mana left
+    damage: Melee 2234, Judgement 898, Holy Strike 789, Seal of Command 745, Consecration 570, Hammer of Wrath 163
+    healing: Lay on Hands 2234, Holy Light 380, Flash of Light 175
+    casts: Melee 7.5, Judgement 3.5, Holy Strike 2.6, Consecration 1.6, Seal of Command 1.0, Swift Judgement 1.0, Hammer of Justice 1.0, Templar's Bulwark 0.9, Repentance 0.8, Hammer of Wrath 0.6, Lay on Hands 0.5, Flash of Light 0.5, Holy Light 0.3
+    seconds: controlled 0.0, casting 2.1, gcd 9.7, idle_swinging 13.2, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.07
+    WASTE own control broken (a duel): Repentance by Consecration 0.44, Repentance by Melee 0.10, Repentance by Hammer of Wrath 0.01, Repentance by Judgement 0.01
+##### Restoration lab
+
+=== shaman vs rogue: 120 duels, shaman wins 68%, loses 31%, draws 2%; 20.3 s a duel
+  shaman: 4085 damage a duel (201 a second), 1285 healing, 22% health left, 43% mana left
+    damage: Earth Shock 1204, Lightning Shield 1051, Melee 610, Searing Totem 388, Stormstrike 320, Fire Nova 287, Windfury 224
+    healing: Healing Wave 994, Lesser Healing Wave 149, Riptide 142
+    casts: Melee 4.5, Stormstrike 2.2, Lightning Shield 2.1, Earth Shock 2.0, Fire Nova 1.1, Riptide 1.1, Searing Totem 1.0, Windfury 1.0, Healing Wave 0.6, Nature's Swiftness 0.6, Mana Tide Totem 0.3, Lesser Healing Wave 0.3
+    seconds: controlled 4.4, casting 0.7, gcd 11.9, idle_swinging 0.9, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 1.5, inactive 0.0
+    control taken (s): Kidney Shot 4.4; trinket 0.00, interrupted 0.17
+  rogue: 4929 damage a duel (243 a second), 0 healing, 4% health left
+    damage: Eviscerate 1488, Hemorrhage 1064, Melee 882, Garrote 526, Melee (off-hand) 427, Instant Poison 275, Ghostly Strike 200, Shank 56, Kick 13
+    casts: Melee 10.3, Melee (off-hand) 10.3, Hemorrhage 6.7, Shank 2.0, Eviscerate 1.2, Ghostly Strike 1.1, Kidney Shot 1.0, Premeditation 1.0, Evasion 1.0, Cold Blood 0.9, Garrote 0.8, Kick 0.2
+    seconds: controlled 0.0, casting 0.0, gcd 12.0, idle_swinging 4.7, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 2.9, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+
+=== shaman vs priest: 120 duels, shaman wins 52%, loses 48%, draws 0%; 43.7 s a duel
+  shaman: 7182 damage a duel (164 a second), 5942 healing, 30% health left, 17% mana left
+    damage: Earth Shock 2749, Melee 2203, Windfury 1385, Stormstrike 845
+    healing: Healing Wave 4009, Riptide 1877, Lesser Healing Wave 57
+    casts: Melee 11.1, Windfury 5.7, Stormstrike 4.5, Earth Shock 4.5, Purge 2.5, Riptide 2.4, Tremor Totem 2.0, Healing Wave 2.0, Grounding Totem 1.5, Ghost Wolf 1.1, Lightning Shield 1.0, Searing Totem 1.0, Mana Tide Totem 0.9, Nature's Swiftness 0.8, Lesser Healing Wave 0.1
+    seconds: controlled 3.8, casting 4.8, gcd 25.2, idle_swinging 8.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Psychic Scream 15.9, Silence 3.8, Blackout 0.8; trinket 0.16, interrupted 0.76
+  priest: 9337 damage a duel (214 a second), 3419 healing, 21% health left, 22% mana left
+    damage: Shadow Word: Pain 2667, Mind Blast 1948, Devouring Plague 1860, Mind Flay 1511, Smite 638, Shadow Word: Death 347, Wand 343, Mana Burn 22
+    healing: Devouring Plague heal 1858, Vampiric Embrace 1560
+    casts: Wand 3.7, Smite 3.4, Power Word: Shield 3.1, Mind Flay 3.1, Mind Blast 2.9, Shadow Word: Pain 2.0, Psychic Scream 2.0, Devouring Plague 1.7, Vampiric Embrace 1.7, Silence 0.8, Shadow Word: Death 0.4, Mana Burn 0.1
+    seconds: controlled 0.0, casting 20.6, gcd 17.1, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 3.58
+    WASTE own control broken (a duel): fear by Shadow Word: Pain 0.28, fear by Devouring Plague 0.06, fear by Mind Flay 0.02, fear by Wand 0.01
+
+=== shaman vs warrior: 120 duels, shaman wins 27%, loses 73%, draws 0%; 17.7 s a duel
+  shaman: 3970 damage a duel (225 a second), 1571 healing, 7% health left, 39% mana left
+    damage: Earth Shock 1015, Lightning Shield 899, Melee 681, Windfury 423, Searing Totem 344, Fire Nova 307, Stormstrike 301
+    healing: Healing Wave 971, Riptide 426, Lesser Healing Wave 175
+    casts: Melee 3.6, Lightning Shield 1.8, Windfury 1.8, Stormstrike 1.7, Earth Shock 1.6, Riptide 1.4, Fire Nova 1.1, Searing Totem 1.0, Tremor Totem 1.0, Nature's Swiftness 0.9, Healing Wave 0.9, Lesser Healing Wave 0.3, Mana Tide Totem 0.2
+    seconds: controlled 1.1, casting 0.9, gcd 10.9, idle_swinging 4.3, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Disarm 7.7, Charge 1.0, Intimidating Shout 0.7, Improved Hamstring 0.1; trinket 0.00, interrupted 0.37
+  warrior: 6242 damage a duel (353 a second), 74 healing, 15% health left
+    damage: Melee 1668, Mortal Strike 1429, Retaliation 1182, Overpower 713, Execute 601, Slam 310, Heroic Strike 165, Deep Wounds 115, Hamstring 29, Pummel 29
+    healing: Blood Craze 74
+    casts: Melee 5.3, Retaliation 4.2, Mortal Strike 2.8, Overpower 2.4, Battle Stance 1.6, Hamstring 1.1, Bloodrage 1.0, Charge 1.0, Reckless Swings 1.0, Defensive Stance 1.0, Disarm 1.0, Berserker Stance 1.0, Slam 0.8, Execute 0.6, Recklessness 0.5, Pummel 0.5
+    seconds: controlled 0.0, casting 0.0, gcd 11.0, idle_swinging 6.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Melee 0.01, fear by Deep Wounds 0.01
+
+=== shaman vs shaman: 120 duels, shaman wins 53%, loses 47%, draws 0%; 62.7 s a duel
+  shaman: 13222 damage a duel (211 a second), 9163 healing, 18% health left, 3% mana left
+    damage: Melee 4025, Earth Shock 2795, Windfury 2243, Stormstrike 1668, Lightning Shield 1446, Searing Totem 1045
+    healing: Healing Wave 4953, Riptide 2931, Lesser Healing Wave 1279
+    casts: Melee 17.8, Windfury 7.6, Stormstrike 7.2, Earth Shock 5.2, Riptide 3.2, Healing Wave 2.5, Lightning Shield 2.5, Lesser Healing Wave 1.3, Grounding Totem 1.1, Searing Totem 1.0, Mana Tide Totem 1.0, Nature's Swiftness 0.8
+    seconds: controlled 0.0, casting 8.7, gcd 28.6, idle_swinging 23.8, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.83
+  shaman: 13037 damage a duel (208 a second), 9297 healing, 17% health left, 4% mana left
+    damage: Melee 4070, Earth Shock 2623, Windfury 2306, Stormstrike 1581, Lightning Shield 1407, Searing Totem 1051
+    healing: Healing Wave 5004, Riptide 2921, Lesser Healing Wave 1372
+    casts: Melee 17.7, Windfury 8.2, Stormstrike 7.0, Earth Shock 5.1, Riptide 3.2, Healing Wave 2.6, Lightning Shield 2.5, Lesser Healing Wave 1.5, Searing Totem 1.0, Mana Tide Totem 1.0, Grounding Totem 1.0, Nature's Swiftness 0.8
+    seconds: controlled 0.0, casting 9.1, gcd 28.0, idle_swinging 24.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.88
+##### Restoration src
+
+=== shaman vs rogue: 120 duels, shaman wins 35%, loses 64%, draws 1%; 20.7 s a duel
+  shaman: 3799 damage a duel (183 a second), 1199 healing, 10% health left, 42% mana left
+    damage: Earth Shock 1267, Lightning Shield 902, Melee 575, Fire Nova 498, Searing Totem 398, Windfury 159
+    healing: Healing Wave 945, Lesser Healing Wave 162, Riptide 92
+    casts: Melee 4.3, Earth Shock 2.2, Lightning Shield 2.0, Fire Nova 1.9, Riptide 1.1, Searing Totem 1.0, Windfury 0.7, Nature's Swiftness 0.6, Healing Wave 0.6, Lesser Healing Wave 0.3, Mana Tide Totem 0.2, Water Shield 0.1
+    seconds: controlled 5.8, casting 1.0, gcd 10.4, idle_swinging 1.2, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 1.5, inactive 0.0
+    control taken (s): Kidney Shot 5.3, Blind 0.5, Gouge 0.1; trinket 0.00, interrupted 0.28
+  rogue: 5182 damage a duel (250 a second), 0 healing, 10% health left
+    damage: Eviscerate 1620, Hemorrhage 1088, Melee 910, Garrote 537, Melee (off-hand) 445, Instant Poison 286, Ghostly Strike 213, Shank 59, Kick 21, Gouge 2
+    casts: Melee 10.2, Melee (off-hand) 10.2, Hemorrhage 6.4, Shank 2.1, Ghostly Strike 1.1, Eviscerate 1.1, Kidney Shot 1.0, Premeditation 1.0, Evasion 1.0, Cold Blood 0.9, Garrote 0.8, Kick 0.4, Blind 0.1, Gouge 0.0
+    seconds: controlled 0.0, casting 0.0, gcd 11.8, idle_swinging 4.9, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.3, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.02
+
+=== shaman vs priest: 120 duels, shaman wins 15%, loses 85%, draws 0%; 52.8 s a duel
+  shaman: 6755 damage a duel (128 a second), 7432 healing, 7% health left, 16% mana left
+    damage: Earth Shock 3030, Melee 2444, Windfury 1281
+    healing: Healing Wave 4889, Riptide 2472, Lesser Healing Wave 71
+    casts: Melee 13.2, Earth Shock 5.6, Windfury 5.4, Purge 3.3, Riptide 2.8, Healing Wave 2.4, Grounding Totem 2.1, Tremor Totem 2.0, Ghost Wolf 1.3, Lightning Shield 1.0, Searing Totem 1.0, Nature's Swiftness 0.8, Mana Tide Totem 0.8, Lesser Healing Wave 0.1
+    seconds: controlled 4.5, casting 6.4, gcd 23.0, idle_swinging 16.5, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.1, inactive 0.0
+    control taken (s): Psychic Scream 18.5, Silence 2.0, Blackout 1.0; trinket 0.17, interrupted 0.41
+  priest: 11752 damage a duel (223 a second), 4124 healing, 43% health left, 13% mana left
+    damage: Shadow Word: Pain 3317, Mind Blast 2452, Devouring Plague 2240, Mind Flay 1861, Wand 704, Smite 613, Shadow Word: Death 561, Mana Burn 3
+    healing: Devouring Plague heal 2236, Vampiric Embrace 1888
+    casts: Wand 7.6, Mind Flay 4.2, Mind Blast 3.9, Power Word: Shield 3.5, Smite 3.2, Shadow Word: Pain 2.3, Psychic Scream 2.3, Devouring Plague 1.9, Vampiric Embrace 1.8, Silence 1.0, Shadow Word: Death 0.6, Mana Burn 0.0
+    seconds: controlled 0.0, casting 22.8, gcd 18.7, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 3.14
+    WASTE own control broken (a duel): fear by Shadow Word: Pain 0.36, fear by Wand 0.04, fear by Devouring Plague 0.03, fear by Shadow Word: Death 0.02
+
+=== shaman vs warrior: 120 duels, shaman wins 21%, loses 78%, draws 1%; 19.2 s a duel
+  shaman: 4019 damage a duel (209 a second), 1858 healing, 5% health left, 31% mana left
+    damage: Earth Shock 1378, Lightning Shield 924, Melee 637, Fire Nova 400, Searing Totem 391, Windfury 289
+    healing: Healing Wave 1027, Riptide 514, Lesser Healing Wave 317
+    casts: Melee 3.9, Earth Shock 2.5, Lightning Shield 1.9, Riptide 1.6, Fire Nova 1.5, Windfury 1.2, Searing Totem 1.0, Tremor Totem 1.0, Nature's Swiftness 1.0, Healing Wave 1.0, Lesser Healing Wave 0.6, Mana Tide Totem 0.4, Water Shield 0.0
+    seconds: controlled 1.0, casting 1.3, gcd 11.2, idle_swinging 5.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Disarm 9.0, Charge 1.0, Intimidating Shout 0.6, Improved Hamstring 0.2; trinket 0.00, interrupted 0.52
+  warrior: 6395 damage a duel (333 a second), 59 healing, 13% health left
+    damage: Melee 1981, Mortal Strike 1616, Retaliation 982, Execute 601, Overpower 429, Slam 403, Heroic Strike 187, Deep Wounds 115, Hamstring 40, Pummel 40
+    healing: Blood Craze 59
+    casts: Melee 5.8, Retaliation 3.3, Mortal Strike 3.0, Battle Stance 1.9, Overpower 1.5, Berserker Stance 1.2, Hamstring 1.2, Bloodrage 1.0, Charge 1.0, Reckless Swings 1.0, Defensive Stance 1.0, Disarm 1.0, Slam 0.9, Recklessness 0.7, Pummel 0.6, Execute 0.5
+    seconds: controlled 0.0, casting 0.0, gcd 11.2, idle_swinging 7.5, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Melee 0.01
+
+=== shaman vs shaman: 120 duels, shaman wins 48%, loses 52%, draws 0%; 88.5 s a duel
+  shaman: 15695 damage a duel (177 a second), 11981 healing, 19% health left, 4% mana left
+    damage: Melee 5468, Earth Shock 4987, Windfury 2509, Searing Totem 1594, Lightning Shield 1138
+    healing: Healing Wave 5850, Riptide 4783, Lesser Healing Wave 1348
+    casts: Melee 25.2, Earth Shock 9.6, Windfury 8.6, Riptide 5.5, Water Shield 3.2, Healing Wave 3.0, Lightning Shield 2.1, Searing Totem 1.7, Lesser Healing Wave 1.4, Mana Tide Totem 1.0, Nature's Swiftness 0.7, Grounding Totem 0.7
+    seconds: controlled 0.0, casting 10.3, gcd 31.8, idle_swinging 44.7, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.62
+  shaman: 15571 damage a duel (176 a second), 12101 healing, 18% health left, 4% mana left
+    damage: Melee 5413, Earth Shock 4932, Windfury 2449, Searing Totem 1592, Lightning Shield 1184
+    healing: Healing Wave 6191, Riptide 4830, Lesser Healing Wave 1080
+    casts: Melee 25.1, Earth Shock 9.5, Windfury 8.8, Riptide 5.5, Water Shield 3.2, Healing Wave 3.2, Lightning Shield 2.2, Searing Totem 1.7, Lesser Healing Wave 1.1, Mana Tide Totem 1.0, Grounding Totem 0.7, Nature's Swiftness 0.7
+    seconds: controlled 0.0, casting 10.4, gcd 31.7, idle_swinging 44.7, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.48
+##### Elemental-Enhancement src
+
+=== shaman vs warrior: 120 duels, shaman wins 25%, loses 72%, draws 2%; 14.5 s a duel
+  shaman: 4142 damage a duel (286 a second), 166 healing, 3% health left, 54% mana left
+    damage: Earth Shock 1138, Lightning Shield 766, Melee 587, Stormstrike 514, Windfury 453, Fire Nova 364, Searing Totem 321
+    healing: Lesser Healing Wave 166
+    casts: Melee 3.0, Stormstrike 2.7, Windfury 1.9, Lightning Shield 1.8, Earth Shock 1.7, Fire Nova 1.1, Searing Totem 1.0, Tremor Totem 1.0, Lesser Healing Wave 0.2
+    seconds: controlled 1.1, casting 0.8, gcd 8.5, idle_swinging 3.8, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Disarm 7.2, Charge 1.0, Intimidating Shout 0.8, Improved Hamstring 0.1; trinket 0.00, interrupted 0.26
+  warrior: 4768 damage a duel (329 a second), 81 healing, 11% health left
+    damage: Melee 1384, Mortal Strike 1030, Retaliation 993, Overpower 512, Execute 328, Slam 228, Heroic Strike 156, Deep Wounds 91, Hamstring 28, Pummel 18
+    healing: Blood Craze 81
+    casts: Melee 4.4, Retaliation 4.4, Mortal Strike 2.2, Overpower 1.7, Battle Stance 1.3, Hamstring 1.3, Bloodrage 1.0, Charge 1.0, Reckless Swings 1.0, Defensive Stance 1.0, Disarm 1.0, Slam 0.7, Berserker Stance 0.6, Execute 0.4, Pummel 0.3, Recklessness 0.3
+    seconds: controlled 0.0, casting 0.0, gcd 9.4, idle_swinging 4.6, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Melee 0.02, fear by Execute 0.01
+
+=== shaman vs mage: 120 duels, shaman wins 42%, loses 58%, draws 0%; 40.7 s a duel
+  shaman: 2515 damage a duel (62 a second), 1195 healing, 18% health left, 32% mana left
+    damage: Earth Shock 932, Frost Shock 654, Windfury 385, Melee 327, Stormstrike 168, Lightning Bolt 39, Searing Totem 5, Fire Nova 5
+    healing: Lesser Healing Wave 887, Healing Wave 308
+    casts: Ghost Wolf 4.2, Melee 2.8, Earth Shock 2.5, Grounding Totem 1.5, Windfury 1.5, Frost Shock 1.2, Searing Totem 1.2, Earthbind Totem 1.1, Purge 1.1, Lightning Shield 1.0, Stormstrike 1.0, Lesser Healing Wave 1.0, Healing Wave 0.2, Lightning Bolt 0.1, Fire Nova 0.0
+    seconds: controlled 0.0, casting 3.2, gcd 18.2, idle_swinging 2.1, idle_wanding 0.0, idle_far 0.8, idle_oom 0.2, idle_other 11.4, inactive 0.0
+    control taken (s): Frost Nova 13.8, Frostbite 3.5; trinket 1.00, interrupted 0.71
+    WASTE damage into immunity (a duel): Melee 0.52, Windfury 0.27
+  mage: 5017 damage a duel (123 a second), 0 healing, 28% health left, 10% mana left
+    damage: Cone of Cold 1377, Fire Blast 1096, Frostbolt 691, Ice Lance 656, Fireball 631, Frost Nova 213, Wand 203, Arcane Explosion 79, Fireball burn 56, Scorch 15
+    casts: Cone of Cold 2.2, Wand 2.2, Frost Nova 2.1, Fire Blast 2.0, Blink 1.2, Ice Lance 1.1, Mana Shield 1.0, Fireball 1.0, Frostbolt 1.0, Counterspell 0.7, Scorch 0.7, Ice Block 0.5, Arcane Explosion 0.3, Ice Barrier 0.3, Cold Snap 0.2
+    seconds: controlled 0.0, casting 11.5, gcd 13.4, idle_swinging 0.0, idle_wanding 1.4, idle_far 0.9, idle_oom 0.6, idle_other 6.1, inactive 2.6
+    control taken (s): Earthbound 5.1; trinket 0.56, interrupted 2.44
+    WASTE control into immunity (a duel): Frost Nova (DR) 0.02
+    WASTE own control broken (a duel): Frost Nova by Fireball burn 0.49, Frostbite by Wand 0.32, Frost Nova by Wand 0.12, Frost Nova by Ice Lance 0.12, Frostbite by Ice Lance 0.10, Frost Nova by Frostbolt 0.09
+
+=== shaman vs priest: 120 duels, shaman wins 12%, loses 88%, draws 0%; 24.3 s a duel
+  shaman: 3765 damage a duel (155 a second), 282 healing, 3% health left, 41% mana left
+    damage: Earth Shock 1547, Melee 1123, Windfury 658, Stormstrike 330, Searing Totem 107
+    healing: Lesser Healing Wave 282
+    casts: Melee 5.3, Earth Shock 2.4, Windfury 2.4, Purge 1.8, Earthbind Totem 1.7, Stormstrike 1.5, Searing Totem 1.4, Grounding Totem 1.3, Lightning Shield 1.0, Tremor Totem 1.0, Ghost Wolf 0.8, Lesser Healing Wave 0.3
+    seconds: controlled 5.5, casting 1.2, gcd 13.0, idle_swinging 3.5, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.1, inactive 0.0
+    control taken (s): Psychic Scream 8.6, Silence 2.8, Blackout 0.7; trinket 0.08, interrupted 0.55
+  priest: 4948 damage a duel (204 a second), 1587 healing, 53% health left, 46% mana left
+    damage: Shadow Word: Pain 1448, Mind Blast 1190, Devouring Plague 1000, Mind Flay 438, Shadow Word: Death 408, Smite 297, Mana Burn 163, Wand 4
+    healing: Devouring Plague heal 842, Vampiric Embrace 745
+    casts: Power Word: Shield 2.1, Mind Flay 1.9, Smite 1.8, Mind Blast 1.7, Mana Burn 1.2, Psychic Scream 1.1, Shadow Word: Pain 1.0, Vampiric Embrace 1.0, Devouring Plague 1.0, Silence 0.6, Shadow Word: Death 0.5, Wand 0.0
+    seconds: controlled 0.0, casting 13.8, gcd 9.7, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Earthbound 6.8; trinket 0.00, interrupted 2.27
+    WASTE own control broken (a duel): fear by Shadow Word: Pain 0.47, fear by Devouring Plague 0.23, fear by Mind Blast 0.09, fear by Mana Burn 0.03, fear by Shadow Word: Death 0.03

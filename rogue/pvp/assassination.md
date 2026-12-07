@@ -2,7 +2,7 @@
 
 [Rogue](../README.md) > [PvP](README.md) > Assassination
 
-**The community's build: Forever Battlegrounds (Rag)'s 33/18/0** — [open the talent tree](https://talentsforever.com/rogue/60/30530020251051231-3020332212--12).
+**The community's build: Forever Battlegrounds (Rag)'s 33/18/0** — [open the talent tree](https://talentsforever.com/rogue/60/30530020251051231-3020332212--12). Written before the 2026-12-04 changes.
 
 33/18/0 is the shape 2 of the 4 counted Forever sources take; within it the most PvP-focused source leads (Forever Battlegrounds (Rag), guide site, named author, 2026-12-04). Of the 4 counted builds, WoWForeverBuilds's and Forever Battlegrounds (Rag)'s are near copies of each other (2 points apart): the agreement rests on 3 distinct builds, not 4.
 
@@ -54,11 +54,11 @@ Why people take each talent, in our words, with who says so. A rank range means 
 
 | Source | Kind | Date | Build | What it is for | Counted |
 |---|---|---|---|---|---|
-| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/rogue) | fan site or theorycraft | 2026-09-17 | [33/18/0](https://talentsforever.com/rogue/60/30530020251051231-30203322102--12) | Cold Blood and Mutilate burst for battlegrounds; also posted by RankedBoost; near copy of Forever Battlegrounds (Rag)'s (2 points moved); written before the 2026-12-04 changes | yes |
+| [WoWForeverBuilds](https://wowforeverbuilds.com/guide/assassination-rogue-pvp-guide) | fan site or theorycraft | 2026-11-22 | [33/18/0](https://talentsforever.com/rogue/60/30530020251051231-30203322102--12) | Cold Blood and Mutilate burst for battlegrounds; also posted by RankedBoost; near copy of Forever Battlegrounds (Rag)'s (2 points moved); written before the 2026-12-04 changes | yes |
 | [RankedBoost](https://rankedboost.com/world-of-warcraft/forever/build/rogue/) | aggregator, no author | undated | [33/18/0](https://talentsforever.com/rogue/60/30530020251051231-30203322102--12) | a card on the class's builds page (its Assassination PvP page is missing); the card shows ranks, not names, and they match WoWForeverBuilds' build rank for rank | no: the same build as WoWForeverBuilds's, counted there |
 | [Wowhead (Warstry)](https://www.wowhead.com/forever/guide/classes/rogue/assassination/talent-builds-pve-dps) | guide site, named author | 2026-11-24 | [31/8/12](https://talentsforever.com/rogue/60/30520021251301231-3203-0250300011-12) | its PvP section, "Mutilate PVP"; written before the 2026-12-04 changes | yes |
-| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/rogue/assassination/) | guide site, named author | 2026-12-04 | [33/18/0](https://talentsforever.com/rogue/60/30530020251051231-3020332212--12) | battleground burst: Cold Blood and Mutilate; near copy of WoWForeverBuilds's (2 points moved) | yes |
-| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/rogue/assassination/) | guide site, named author | 2026-12-04 | [38/13/0](https://talentsforever.com/rogue/60/30530020251551231-30203302--12) | long fights (Venom) | no: shown only |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/rogue/assassination/) | guide site, named author | 2026-12-04 | [33/18/0](https://talentsforever.com/rogue/60/30530020251051231-3020332212--12) | battleground burst: Cold Blood and Mutilate; near copy of WoWForeverBuilds's (2 points moved); written before the 2026-12-04 changes | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/rogue/assassination/) | guide site, named author | 2026-12-04 | [38/13/0](https://talentsforever.com/rogue/60/30530020251551231-30203302--12) | long fights (Venom); written before the 2026-12-04 changes | no: shown only |
 | [Mobalytics (Perplexity)](https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide) | guide site, named author | 2026-11-23 | [32/10/9](https://talentsforever.com/rogue/60/30530020201451231-3203002-0152001-12) | its PvP section, "Mutilate Standard"; written before the 2026-12-04 changes | yes |
 
 Not read: RankedBoost: no Assassination or Combat PvP page (404); its Assassination build is a card on the class's builds page. Elitist Gaming: a seller, not read. Reddit and aotc.gg: closed to our tools.
@@ -68,7 +68,7 @@ Not read: RankedBoost: no Assassination or Combat PvP page (404); its Assassinat
 - 2026-12-01 and 2026-12-03 (rogue): Shadow Focus and Relentless Strikes fixes.
 - 2026-12-04 (rogue tuning): Mutilate (100% weapon damage and 44 a weapon, +50% on poisoned targets); Hemorrhage (145% weapon damage, 210% with a dagger, bleed bonus 40%); Aggression 10/20/30%; Dual Wield Specialization 50/100%; Boot Knife's Shank also takes 10 Energy off the next finisher; Eviscerate, Garrote (+17%), Rupture, Instant Poison (+20%) and Deadly Poison (+33%) up.
 
-Every source but Forever Battlegrounds and Wowhead's Standard PvP page was written before the 2026-12-04 tuning, which changed talents these builds choose between (Mutilate, Hemorrhage, Aggression, Dual Wield Specialization, Boot Knife): their builds are marked, and kept until sources written after the change exist.
+Every source but Wowhead's Standard PvP page was written before the 2026-12-04 tuning or may have been: Forever Battlegrounds' pages carry that date, but its Assassination and Combat text gives the old Mutilate, Aggression and Dual Wield Specialization numbers, and its Subtlety text says nothing either way. The tuning changed talents these builds choose between (Mutilate, Hemorrhage, Aggression, Dual Wield Specialization, Boot Knife): their builds are marked, and kept until sources written after the change exist.
 
 ## The duel lab's note
 

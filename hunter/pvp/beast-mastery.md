@@ -2,7 +2,7 @@
 
 [Hunter](../README.md) > [PvP](README.md) > Beast Mastery
 
-**The community's build: Wowhead (Docoda)'s 31/16/4** — [open the talent tree](https://talentsforever.com/hunter/60/5023001505121231-0550050001-4-12).
+**The community's build: Wowhead (Docoda)'s 31/16/4** — [open the talent tree](https://talentsforever.com/hunter/60/5023001505121231-0550050001-4-12). Page modified after the 2026-12-04 changes: not known whether the build was revised.
 
 3 counted Forever sources, no two with the same split: they agree on the core below, not on one build. With no shared split, the most PvP-focused source leads (Wowhead (Docoda), guide site, named author, 2026-12-06).
 
@@ -48,11 +48,11 @@ Why people take each talent, in our words, with who says so. A rank range means 
 
 | Source | Kind | Date | Build | What it is for | Counted |
 |---|---|---|---|---|---|
-| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/hunter) | fan site or theorycraft | 2026-09-17 | [32/19/0](https://talentsforever.com/hunter/60/0523001525021051-35020500004--12) | Intimidation, Bestial Wrath and a pet that will not die; written before the 2026-12-04 changes | yes |
-| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/beast-mastery/) | guide site, named author | 2026-12-05 | [31/0/20](https://talentsforever.com/hunter/60/4523021520121201--505050131-12) | battlegrounds: pet control with Deterrence | yes |
-| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/beast-mastery/) | guide site, named author | 2026-12-05 | [31/20/0](https://talentsforever.com/hunter/60/4523001522121201-305345--12) | defender: a pet with Marksmanship reach | no: shown only |
-| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/beast-mastery/) | guide site, named author | 2026-12-05 | [31/20/0](https://talentsforever.com/hunter/60/3520001505101251-0053552--12) | pet damage: Ferocity, Frenzy and Careful Aim | no: shown only |
-| [Wowhead (Docoda)](https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/talent-builds-pve-dps) | guide site, named author | 2026-12-06 | [31/16/4](https://talentsforever.com/hunter/60/5023001505121231-0550050001-4-12) | its PvP section, "Best Beast Mastery Hunter PvP Build" | yes |
+| [WoWForeverBuilds](https://wowforeverbuilds.com/guide/beast-mastery-hunter-pvp-guide) | fan site or theorycraft | 2026-11-11 | [32/19/0](https://talentsforever.com/hunter/60/0523001525021051-35020500004--12) | Intimidation, Bestial Wrath and a pet that will not die; written before the 2026-12-04 changes | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/beast-mastery/) | guide site, named author | 2026-12-05 | [31/0/20](https://talentsforever.com/hunter/60/4523021520121201--505050131-12) | battlegrounds: pet control with Deterrence; page modified after the 2026-12-04 changes: not known whether the build was revised | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/beast-mastery/) | guide site, named author | 2026-12-05 | [31/20/0](https://talentsforever.com/hunter/60/4523001522121201-305345--12) | defender: a pet with Marksmanship reach; page modified after the 2026-12-04 changes: not known whether the build was revised | no: shown only |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/beast-mastery/) | guide site, named author | 2026-12-05 | [31/20/0](https://talentsforever.com/hunter/60/3520001505101251-0053552--12) | pet damage: Ferocity, Frenzy and Careful Aim; page modified after the 2026-12-04 changes: not known whether the build was revised | no: shown only |
+| [Wowhead (Docoda)](https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/talent-builds-pve-dps) | guide site, named author | 2026-12-06 | [31/16/4](https://talentsforever.com/hunter/60/5023001505121231-0550050001-4-12) | its PvP section, "Best Beast Mastery Hunter PvP Build"; page modified after the 2026-12-04 changes: not known whether the build was revised | yes |
 
 Not read: Skill-Capped: its Beast Mastery talents page says the builds are coming; no Marksmanship guide. Mobalytics: one hunter PvP guide (Survival). RankedBoost: one hunter PvP page (Survival). Elitist Gaming: a seller, not read. Reddit and aotc.gg: closed to our tools.
 

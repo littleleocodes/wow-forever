@@ -29,7 +29,7 @@
     {"id": "skillcapped-frost", "spec": "Frost", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/frost-mage-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-29", "counted": true, "note": "no author named; tagged for battlegrounds and duels", "link": "https://talentsforever.com/mage/60/050204220002--050531300121331231-12"},
     {"id": "wowhead-frost", "spec": "Frost", "name": "Wowhead (Porom)", "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-30", "counted": true, "section": "Best Frost Mage PvP Build", "note": "the author calls it a starting spec, not an expert's", "link": "https://talentsforever.com/mage/60/203204220002--050530300121331241-12"},
     {"id": "rankedboost-frost", "spec": "Frost", "name": "RankedBoost", "url": "https://rankedboost.com/world-of-warcraft/forever/build/mage/frost-pvp/", "kind": "aggregator", "date": "2026-11-28", "counted": true, "note": "talents listed, no calculator link (the link here is ours, from its list); says its content is projected", "link": "https://talentsforever.com/mage/60/212224020002--253532300121301201-12"},
-    {"id": "wfb-frost", "spec": "Frost", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/mage", "kind": "fan", "date": "2026-11-16", "counted": true, "note": "theorycraft on older talent data; its ranks match the live trees", "link": "https://talentsforever.com/mage/60/0232250010023--250532200111321201-12"},
+    {"id": "wfb-frost", "spec": "Frost", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/frost-mage-pvp-guide", "kind": "fan", "date": "2026-11-16", "counted": true, "note": "theorycraft on older talent data; its ranks match the live trees", "link": "https://talentsforever.com/mage/60/0232250010023--250532200111321201-12"},
     {"id": "fbg-frost", "spec": "Frost", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/mage/frost/", "kind": "guide", "date": "2026-12-02", "counted": true, "note": "named author, sim-based; the control build", "link": "https://talentsforever.com/mage/60/0530052000023--033532300101301231-12"},
     {"id": "fbg-frost-carrier", "spec": "Frost", "name": "Forever Battlegrounds (Rag), flag carrier", "url": "https://foreverbattlegrounds.com/classes/mage/frost/", "kind": "guide", "date": "2026-12-02", "counted": false, "variant": "Battlegrounds: carrying the flag", "why_not": "a mode variant of the same source", "link": "https://talentsforever.com/mage/60/0530052000023--203032330121031241-12"},
     {"id": "dm-frost", "spec": "Frost", "name": "DamageMeters", "url": "https://damagemeters.com/forever/builds/mage/60-pvp", "kind": "optimizer", "date": "2026-12-04", "counted": false, "split": "20/0/31", "why_not": "a model's score, like our duel lab"},
@@ -37,9 +37,9 @@
     {"id": "elitist-frost", "spec": "Frost", "name": "Elitist Gaming", "url": "https://elitistgaming.com/guides/wow-forever-talents/mage/frost", "kind": "seller", "date": "2026-11-26", "counted": false, "split": "20/0/31", "why_not": "a seller; talents only in part"},
     {"id": "tf-tags", "spec": null, "name": "talentsforever.com PvP tags", "url": "https://talentsforever.com/", "kind": "tags", "date": "2026-11-04", "counted": false, "split": "3/5/43 (3 tags)", "why_not": "background: players' tags; the duel lab's field build"},
     {"id": "wowhead-fire", "spec": "Fire", "name": "Wowhead (Foolipe)", "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-04", "counted": true, "section": "Best Fire Mage PvP Build", "for": "Presence of Mind and Pyroblast burst; long-range Improved Fire Blast builds Heating Up; Improved Scorch for long fights; Impact stuns; keeps Improved Counterspell", "link": "https://talentsforever.com/mage/60/050205220002201-35523001230103-002-12"},
-    {"id": "wfb-fire", "spec": "Fire", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/mage", "kind": "fan", "date": "2026-11-16", "counted": true, "for": "Fire burst with Frost control (Frostbite, Improved Frost Nova, Permafrost, Shatter, Ice Block); Impact and Blast Wave for area control", "link": "https://talentsforever.com/mage/60/-53503301200133101-2031323101013-12"},
+    {"id": "wfb-fire", "spec": "Fire", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/fire-mage-pvp-guide", "kind": "fan", "date": "2026-11-16", "counted": true, "for": "Fire burst with Frost control (Frostbite, Improved Frost Nova, Permafrost, Shatter, Ice Block); Impact and Blast Wave for area control", "link": "https://talentsforever.com/mage/60/-53503301200133101-2031323101013-12"},
     {"id": "wowhead-arcane", "spec": "Arcane", "name": "Wowhead (Foolipe)", "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-18", "counted": true, "section": "Best Arcane Mage PvP Build", "for": "\"Pyro PoM Pyro\": control a target, hard-cast Pyroblast, then Presence of Mind into an instant Pyroblast or Arcane Wrath; Heating Up from long-range Fire Blasts; Impact; tied to the 3-minute cooldowns", "link": "https://talentsforever.com/mage/60/050205220102211531-505230012001--12"},
-    {"id": "wfb-arcane", "spec": "Arcane", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/mage", "kind": "fan", "date": "2026-11-16", "counted": true, "for": "Presence of Mind and Arcane Power burst for duels, with Frost control and Ice Block", "link": "https://talentsforever.com/mage/60/023025102102311531--2030323101013-12"}
+    {"id": "wfb-arcane", "spec": "Arcane", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/arcane-mage-pvp-guide", "kind": "fan", "date": "2026-11-16", "counted": true, "for": "Presence of Mind and Arcane Power burst for duels, with Frost control and Ice Block", "link": "https://talentsforever.com/mage/60/023025102102311531--2030323101013-12"}
    ],
    "specs": {
     "Frost": {
@@ -91,7 +91,7 @@
     "2026-12-01 and 2026-12-03 (rogue): Shadow Focus and Relentless Strikes fixes.",
     "2026-12-04 (rogue tuning): Mutilate (100% weapon damage and 44 a weapon, +50% on poisoned targets); Hemorrhage (145% weapon damage, 210% with a dagger, bleed bonus 40%); Aggression 10/20/30%; Dual Wield Specialization 50/100%; Boot Knife's Shank also takes 10 Energy off the next finisher; Eviscerate, Garrote (+17%), Rupture, Instant Poison (+20%) and Deadly Poison (+33%) up."
    ],
-   "hotfix_verdict": "Every source but Forever Battlegrounds and Wowhead's Standard PvP page was written before the 2026-12-04 tuning, which changed talents these builds choose between (Mutilate, Hemorrhage, Aggression, Dual Wield Specialization, Boot Knife): their builds are marked, and kept until sources written after the change exist.",
+   "hotfix_verdict": "Every source but Wowhead's Standard PvP page was written before the 2026-12-04 tuning or may have been: Forever Battlegrounds' pages carry that date, but its Assassination and Combat text gives the old Mutilate, Aggression and Dual Wield Specialization numbers, and its Subtlety text says nothing either way. The tuning changed talents these builds choose between (Mutilate, Hemorrhage, Aggression, Dual Wield Specialization, Boot Knife): their builds are marked, and kept until sources written after the change exist.",
    "lab_caveat": "The duel lab still plays the rogue's numbers from before the 2026-12-04 tuning; they come in with the December re-pin.",
    "common_reasons": [
     {"talents": ["Heightened Senses"], "why": "Sees stealthed rogues and druids sooner, and 4% fewer spell and ranged hits land.", "sources": ["ours, from its tooltip"]},
@@ -142,21 +142,21 @@
     "Reddit and aotc.gg: closed to our tools."
    ],
    "sources": [
-    {"id": "wfb-assassination", "spec": "Assassination", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/rogue", "kind": "fan", "date": "2026-09-17", "counted": true, "for": "Cold Blood and Mutilate burst for battlegrounds", "link": "https://talentsforever.com/rogue/60/30530020251051231-30203322102--12"},
+    {"id": "wfb-assassination", "spec": "Assassination", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/assassination-rogue-pvp-guide", "kind": "fan", "date": "2026-11-22", "counted": true, "for": "Cold Blood and Mutilate burst for battlegrounds", "link": "https://talentsforever.com/rogue/60/30530020251051231-30203322102--12"},
     {"id": "rankedboost-assassination", "spec": "Assassination", "name": "RankedBoost", "url": "https://rankedboost.com/world-of-warcraft/forever/build/rogue/", "kind": "aggregator", "date": "undated", "counted": true, "copy_of": "wfb-assassination", "note": "a card on the class's builds page (its Assassination PvP page is missing); the card shows ranks, not names, and they match WoWForeverBuilds' build rank for rank", "link": "https://talentsforever.com/rogue/60/30530020251051231-30203322102--12"},
     {"id": "wowhead-mutilate", "spec": "Assassination", "name": "Wowhead (Warstry)", "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-24", "counted": true, "section": "Mutilate PVP", "link": "https://talentsforever.com/rogue/60/30520021251301231-3203-0250300011-12"},
-    {"id": "fbg-assassination", "spec": "Assassination", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/assassination/", "kind": "guide", "date": "2026-12-04", "after_change": "the page names the 4 December hotfixes in its game data", "counted": true, "for": "battleground burst: Cold Blood and Mutilate", "link": "https://talentsforever.com/rogue/60/30530020251051231-3020332212--12"},
-    {"id": "fbg-assassination-venom", "spec": "Assassination", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/assassination/", "kind": "guide", "date": "2026-12-04", "after_change": "the page names the 4 December hotfixes in its game data", "counted": false, "variant": "long fights (Venom)", "link": "https://talentsforever.com/rogue/60/30530020251551231-30203302--12"},
+    {"id": "fbg-assassination", "before_change": "its text gives Mutilate 20% more damage on poisoned targets, the number from before the 4 December changes (50% since)", "spec": "Assassination", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/assassination/", "kind": "guide", "date": "2026-12-04", "counted": true, "for": "battleground burst: Cold Blood and Mutilate", "link": "https://talentsforever.com/rogue/60/30530020251051231-3020332212--12"},
+    {"id": "fbg-assassination-venom", "before_change": "its text gives Mutilate 20% more damage on poisoned targets, the number from before the 4 December changes (50% since)", "spec": "Assassination", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/assassination/", "kind": "guide", "date": "2026-12-04", "counted": false, "variant": "long fights (Venom)", "link": "https://talentsforever.com/rogue/60/30530020251551231-30203302--12"},
     {"id": "mobalytics-mutilate", "spec": "Assassination", "name": "Mobalytics (Perplexity)", "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide", "kind": "guide", "date": "2026-11-23", "counted": true, "section": "Mutilate Standard", "link": "https://talentsforever.com/rogue/60/30530020201451231-3203002-0152001-12"},
-    {"id": "wfb-combat", "spec": "Combat", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/rogue", "kind": "fan", "date": "2026-09-17", "counted": true, "for": "Adrenaline Rush with swords, for battlegrounds and world PvP", "link": "https://talentsforever.com/rogue/60/305200102-3200332210212321551--12"},
-    {"id": "fbg-combat", "spec": "Combat", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/combat/", "kind": "guide", "date": "2026-12-04", "after_change": "the page names the 4 December hotfixes in its game data", "counted": true, "for": "battlegrounds: Adrenaline Rush, Endurance", "link": "https://talentsforever.com/rogue/60/30530020201-3200332210210321541--12"},
-    {"id": "fbg-combat-flag", "spec": "Combat", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/combat/", "kind": "guide", "date": "2026-12-04", "after_change": "the page names the 4 December hotfixes in its game data", "counted": false, "variant": "flag runner (dodge and escape)", "link": "https://talentsforever.com/rogue/60/305300002-3250332210210021551--12"},
+    {"id": "wfb-combat", "spec": "Combat", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/combat-rogue-pvp-guide", "kind": "fan", "date": "2026-11-22", "counted": true, "for": "Adrenaline Rush with swords, for battlegrounds and world PvP", "link": "https://talentsforever.com/rogue/60/305200102-3200332210212321551--12"},
+    {"id": "fbg-combat", "before_change": "its text gives Aggression 15% and Dual Wield Specialization 50%, the numbers from before the 4 December changes (30% and 100% since)", "spec": "Combat", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/combat/", "kind": "guide", "date": "2026-12-04", "counted": true, "for": "battlegrounds: Adrenaline Rush, Endurance", "link": "https://talentsforever.com/rogue/60/30530020201-3200332210210321541--12"},
+    {"id": "fbg-combat-flag", "before_change": "its text gives Aggression 15% and Dual Wield Specialization 50%, the numbers from before the 4 December changes (30% and 100% since)", "spec": "Combat", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/combat/", "kind": "guide", "date": "2026-12-04", "counted": false, "variant": "flag runner (dodge and escape)", "link": "https://talentsforever.com/rogue/60/305300002-3250332210210021551--12"},
     {"id": "skillcapped-subtlety", "spec": "Subtlety", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/subtlety-rogue-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": true, "note": "no author named; tagged for battlegrounds and duels", "link": "https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12"},
     {"id": "mobalytics-hemorrhage", "spec": "Subtlety", "name": "Mobalytics (Perplexity)", "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide", "kind": "guide", "date": "2026-11-23", "counted": true, "copy_of": "skillcapped-subtlety", "section": "Hemorrhage Standard", "link": "https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12"},
-    {"id": "wfb-subtlety", "spec": "Subtlety", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/rogue", "kind": "fan", "date": "2026-09-17", "counted": true, "for": "Hemorrhage, Preparation and Cold Blood with control", "link": "https://talentsforever.com/rogue/60/30530020201-31-302230231321021141-12"},
+    {"id": "wfb-subtlety", "spec": "Subtlety", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/subtlety-rogue-pvp-guide", "kind": "fan", "date": "2026-11-22", "counted": true, "for": "Hemorrhage, Preparation and Cold Blood with control", "link": "https://talentsforever.com/rogue/60/30530020201-31-302230231321021141-12"},
     {"id": "rankedboost-subtlety", "spec": "Subtlety", "name": "RankedBoost", "url": "https://rankedboost.com/world-of-warcraft/forever/build/rogue/subtlety-pvp/", "kind": "aggregator", "date": "2026-11-28", "counted": true, "note": "talents listed, no calculator link (the link here is ours, from its list)", "link": "https://talentsforever.com/rogue/60/005-30500322002-3322032313210211-12"},
-    {"id": "fbg-subtlety", "spec": "Subtlety", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/subtlety/", "kind": "guide", "date": "2026-12-04", "after_change": "the page names the 4 December hotfixes in its game data", "counted": true, "for": "stealth hunter: Premeditation, Preparation", "link": "https://talentsforever.com/rogue/60/30530020201--035233231321221101-12"},
-    {"id": "fbg-subtlety-bleed", "spec": "Subtlety", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/subtlety/", "kind": "guide", "date": "2026-12-04", "after_change": "the page names the 4 December hotfixes in its game data", "counted": false, "variant": "bleed pressure (Hemorrhage, Death Mark)", "link": "https://talentsforever.com/rogue/60/30530021201--035203231321011151-12"},
+    {"id": "fbg-subtlety", "spec": "Subtlety", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/subtlety/", "kind": "guide", "date": "2026-12-04", "counted": true, "for": "stealth hunter: Premeditation, Preparation", "link": "https://talentsforever.com/rogue/60/30530020201--035233231321221101-12"},
+    {"id": "fbg-subtlety-bleed", "spec": "Subtlety", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/subtlety/", "kind": "guide", "date": "2026-12-04", "counted": false, "variant": "bleed pressure (Hemorrhage, Death Mark)", "link": "https://talentsforever.com/rogue/60/30530021201--035203231321011151-12"},
     {"id": "damagemeters-subtlety", "spec": "Subtlety", "name": "DamageMeters", "url": "https://damagemeters.com/forever/builds/rogue/60-pvp", "kind": "optimizer", "date": "2026-12-04", "counted": false, "split": "-", "for": "\"Death Mark Prep\": Cold Blood, Preparation, Death Mark", "why_not": "an optimizer (a model, like our duel lab)"},
     {"id": "lfcarry-subtlety", "spec": "Subtlety", "name": "LFCarry", "url": "https://lfcarry.com/guides/wow-forever-rogue-pvp", "kind": "seller", "date": "2026-11-21", "counted": false, "split": "-", "why_not": "a seller"},
     {"id": "wowhead-standard", "spec": "Hybrid Assassination/Subtlety", "name": "Wowhead (Warstry)", "url": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/talent-builds-pve-dps", "kind": "guide", "date": "2026-12-05", "counted": true, "section": "Standard PvP", "note": "one build posted on all three rogue spec pages, counted once; the Subtlety page was updated 2026-12-05, the other two 2026-11-24, and the page does not say whether the build changed", "link": "https://talentsforever.com/rogue/60/32501020201-3203002202-023213231020101-12"},
@@ -280,12 +280,12 @@
     {"talents": ["Mortal Shots"], "why": "Harder ranged crits.", "sources": ["ours, from its tooltip"]}
    ],
    "sources": [
-    {"id": "wfb-bm", "spec": "Beast Mastery", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/hunter", "kind": "fan", "date": "2026-09-17", "counted": true, "for": "Intimidation, Bestial Wrath and a pet that will not die", "link": "https://talentsforever.com/hunter/60/0523001525021051-35020500004--12"},
+    {"id": "wfb-bm", "spec": "Beast Mastery", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/beast-mastery-hunter-pvp-guide", "kind": "fan", "date": "2026-11-11", "counted": true, "for": "Intimidation, Bestial Wrath and a pet that will not die", "link": "https://talentsforever.com/hunter/60/0523001525021051-35020500004--12"},
     {"id": "fbg-bm", "spec": "Beast Mastery", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/hunter/beast-mastery/", "kind": "guide", "date": "2026-12-05", "counted": true, "for": "battlegrounds: pet control with Deterrence", "link": "https://talentsforever.com/hunter/60/4523021520121201--505050131-12"},
     {"id": "fbg-bm-defender", "spec": "Beast Mastery", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/hunter/beast-mastery/", "kind": "guide", "date": "2026-12-05", "counted": false, "variant": "defender: a pet with Marksmanship reach", "link": "https://talentsforever.com/hunter/60/4523001522121201-305345--12"},
     {"id": "fbg-bm-pet", "spec": "Beast Mastery", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/hunter/beast-mastery/", "kind": "guide", "date": "2026-12-05", "counted": false, "variant": "pet damage: Ferocity, Frenzy and Careful Aim", "link": "https://talentsforever.com/hunter/60/3520001505101251-0053552--12"},
     {"id": "wowhead-bm", "spec": "Beast Mastery", "name": "Wowhead (Docoda)", "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/talent-builds-pve-dps", "kind": "guide", "date": "2026-12-06", "counted": true, "section": "Best Beast Mastery Hunter PvP Build", "link": "https://talentsforever.com/hunter/60/5023001505121231-0550050001-4-12"},
-    {"id": "wfb-mm", "spec": "Marksmanship", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/hunter", "kind": "fan", "date": "2026-09-17", "counted": true, "for": "Scatter Shot, Hawk Eye and Entrapment kiting", "link": "https://talentsforever.com/hunter/60/-3502052001503131-055013131001-12"},
+    {"id": "wfb-mm", "spec": "Marksmanship", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/marksmanship-hunter-pvp-guide", "kind": "fan", "date": "2026-11-11", "counted": true, "for": "Scatter Shot, Hawk Eye and Entrapment kiting", "link": "https://talentsforever.com/hunter/60/-3502052001503131-055013131001-12"},
     {"id": "fbg-mm", "spec": "Marksmanship", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/hunter/marksmanship/", "kind": "guide", "date": "2026-12-05", "counted": true, "for": "battlegrounds: long-range burst with a pet", "link": "https://talentsforever.com/hunter/60/-3053550301500151-500050031-12"},
     {"id": "fbg-mm-lone-wolf", "spec": "Marksmanship", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/hunter/marksmanship/", "kind": "guide", "date": "2026-12-05", "counted": false, "variant": "Lone Wolf, no pet, for Alterac Valley", "link": "https://talentsforever.com/hunter/60/-3053552411523151-5-12"},
     {"id": "wowhead-mm", "spec": "Marksmanship", "name": "Wowhead (Docoda)", "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps", "kind": "guide", "date": "2026-12-04", "after_change": "the page was modified late on 2026-12-04, after the tuning notes", "counted": true, "section": "Best Marksmanship Hunter PvP Build", "note": "Lone Wolf, no pet", "link": "https://talentsforever.com/hunter/60/-0553050511503151-500050001-12"},
@@ -293,7 +293,7 @@
     {"id": "lfcarry-mm", "spec": "Marksmanship", "name": "LFCarry", "url": "https://lfcarry.com/guides/wow-forever-hunter-pvp", "kind": "seller", "date": "2026-12-05", "counted": false, "split": "-", "why_not": "a seller"},
     {"id": "skillcapped-sv-mm", "spec": "Survival", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/survival-hunter-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": true, "section": "Survival Marksmanship Build", "note": "no author named; tagged for battlegrounds and duels", "link": "https://talentsforever.com/hunter/60/-05500500014001-50302013104120215-12"},
     {"id": "skillcapped-sv-bm", "spec": "Survival", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/survival-hunter-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": false, "variant": "the Beast Mastery side instead: Intimidation, Summon Hawk", "link": "https://talentsforever.com/hunter/60/5023201501101--50302013104120215-12"},
-    {"id": "wfb-sv", "spec": "Survival", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/hunter", "kind": "fan", "date": "2026-09-17", "counted": true, "for": "Improved Wing Clip, Counterattack and Frost Trap roots", "link": "https://talentsforever.com/hunter/60/-35020500005001-05501323120100205-12"},
+    {"id": "wfb-sv", "spec": "Survival", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/survival-hunter-pvp-guide", "kind": "fan", "date": "2026-11-11", "counted": true, "for": "Improved Wing Clip, Counterattack and Frost Trap roots", "link": "https://talentsforever.com/hunter/60/-35020500005001-05501323120100205-12"},
     {"id": "mobalytics-sv", "spec": "Survival", "name": "Mobalytics (Feor)", "url": "https://mobalytics.gg/wow-forever/classes/survival-hunter-pvp-guide", "kind": "guide", "date": "2026-12-04", "counted": true, "note": "a verified creator's guide", "link": "https://talentsforever.com/hunter/60/-30430500014001-50005323100121214-12"},
     {"id": "rankedboost-sv", "spec": "Survival", "name": "RankedBoost", "url": "https://rankedboost.com/world-of-warcraft/forever/build/hunter/survival-pvp/", "kind": "aggregator", "date": "2026-11-28", "counted": true, "note": "talents listed, no calculator link (the link here is ours, from its list); takes Lone Wolf, no pet", "link": "https://talentsforever.com/hunter/60/-35500510100001-05500323120110205-12"},
     {"id": "fbg-sv", "spec": "Survival", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/hunter/survival/", "kind": "guide", "date": "2026-12-05", "counted": true, "for": "battlegrounds: trap, root and punish", "link": "https://talentsforever.com/hunter/60/-005-555253231201222141-12"},
@@ -363,7 +363,7 @@
    "hotfixes": [
     "2026-12-04 (priest tuning, Shadow only): Shadow Weaving 3% a stack (from 2%); Improved Mind Flay makes each tick 18% or 35% stronger than the last by rank (from 20%). Read from the hotfix data; the notes' own reading of Improved Mind Flay differed."
    ],
-   "hotfix_verdict": "The 2026-12-04 tuning raised two Shadow talents, Shadow Weaving and Improved Mind Flay, and touched nothing in Discipline or Holy. A build is marked \"written before\" only when it holds one of them: Skill-Capped's Shadow and Discipline-Shadow builds and Wowhead (Jereico)'s Shadow build. Forever Battlegrounds names the change in its game data, and Mobalytics' guide is dated the day itself. The change makes talents these builds already take stronger, not different.",
+   "hotfix_verdict": "The 2026-12-04 tuning raised two Shadow talents, Shadow Weaving and Improved Mind Flay, and touched nothing in Discipline or Holy. A build is marked \"written before\" only when it holds one of them: Skill-Capped's, Forever Battlegrounds' (dated 2026-12-02) and Wowhead (Jereico)'s Shadow builds and the two Discipline-Shadow builds. Forever Battlegrounds' talent tooltips show the new numbers, but they come from the site's game data and update by themselves; its own text gives none. Mobalytics' guide is dated the day itself. The change makes talents these builds already take stronger, not different.",
    "lab_caveat": "The duel lab still plays the priest's numbers from before the 2026-12-04 tuning (Shadow Weaving, Improved Mind Flay); they come in with the December re-pin.",
    "index_note": "Wowhead's Holy PvP build has 34 Discipline points: it is counted on the Discipline page. The two healer builds short of 30 points in a tree are on Discipline-Holy (healer), which is not the Smite build.",
    "not_read": [
@@ -405,24 +405,24 @@
    ],
    "sources": [
     {"id": "skillcapped-disc", "spec": "Discipline", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/discipline-priest-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": true, "section": "Discipline PvP Build", "note": "no author named; tagged for battlegrounds and duels", "link": "https://talentsforever.com/priest/60/005003231311111531-320510320301--12"},
-    {"id": "wfb-disc", "spec": "Discipline", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/priest", "kind": "fan", "date": "2026-09-17", "counted": true, "copy_of": "skillcapped-disc", "for": "shields, Penance and Spell Warding for battlegrounds", "link": "https://talentsforever.com/priest/60/005003231311111531-320510320301--12"},
-    {"id": "fbg-disc", "spec": "Discipline", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/priest/discipline/", "kind": "guide", "date": "2026-12-02", "after_change": "the page names the 4 December hotfixes in its game data", "counted": true, "for": "battlegrounds: shield the carrier, Penance in an emergency", "link": "https://talentsforever.com/priest/60/005305001330011531-3053510003--12"},
+    {"id": "wfb-disc", "spec": "Discipline", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/discipline-priest-pvp-guide", "kind": "fan", "date": "2026-11-11", "counted": true, "copy_of": "skillcapped-disc", "for": "shields, Penance and Spell Warding for battlegrounds", "link": "https://talentsforever.com/priest/60/005003231311111531-320510320301--12"},
+    {"id": "fbg-disc", "spec": "Discipline", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/priest/discipline/", "kind": "guide", "date": "2026-12-02", "counted": true, "for": "battlegrounds: shield the carrier, Penance in an emergency", "link": "https://talentsforever.com/priest/60/005305001330011531-3053510003--12"},
     {"id": "rankedboost-disc", "spec": "Discipline", "name": "RankedBoost", "url": "https://rankedboost.com/world-of-warcraft/forever/build/priest/discipline-pvp/", "kind": "aggregator", "date": "2026-11-25", "counted": true, "note": "talents listed, no calculator link (the link here is ours, from its list); Shadow points for pressure instead of Holy", "link": "https://talentsforever.com/priest/60/005300231303211531--15052221-12"},
     {"id": "wowhead-holy", "spec": "Discipline", "name": "Wowhead (Spanklord)", "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/talent-builds-pve-healer", "kind": "guide", "date": "2026-12-05", "counted": true, "section": "Best Holy Priest PvP Build", "note": "posted as Holy; 34 Discipline points make it Discipline by this project's rule (30 in a tree)", "link": "https://talentsforever.com/priest/60/005305201333011331-3020511302--12"},
     {"id": "wowhead-disc-shown", "spec": "Discipline", "name": "Wowhead (Voulk)", "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/talent-builds-pve-healer", "kind": "guide", "date": "2026-11-23", "counted": false, "section": "Best Discipline Priest PvP Build", "why_not": "not counted here: 29 Discipline points, a Discipline/Holy split by this project's rule; counted on [Discipline-Holy (healer)](discipline-holy-healer.md)", "link": "https://talentsforever.com/priest/60/0053002013332115-320500330001-05-12"},
     {"id": "wowhead-disc", "spec": "Hybrid Discipline/Holy (healer)", "name": "Wowhead (Voulk)", "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/talent-builds-pve-healer", "kind": "guide", "date": "2026-11-23", "counted": true, "section": "Best Discipline Priest PvP Build", "link": "https://talentsforever.com/priest/60/0053002013332115-320500330001-05-12", "for": "survivability first: Silent Resolve, Martyrdom and Blessed Recovery, Blackout optional"},
     {"id": "skillcapped-disc-holy-shown", "spec": "Discipline", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/discipline-priest-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": false, "section": "Disc/Holy Hybrid Build", "why_not": "not counted here: 26 Discipline points, a Discipline/Holy split by this project's rule; counted on [Discipline-Holy (healer)](discipline-holy-healer.md)", "link": "https://talentsforever.com/priest/60/0053101313330111-330051310301014--12"},
     {"id": "skillcapped-disc-holy", "spec": "Hybrid Discipline/Holy (healer)", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/discipline-priest-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": true, "section": "Disc/Holy Hybrid Build", "link": "https://talentsforever.com/priest/60/0053101313330111-330051310301014--12", "for": "healing a team in battlegrounds; its author calls it poor in a duel (it gives up Spell Warding and Divine Aegis)"},
-    {"id": "wfb-holy", "spec": "Holy", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/priest", "kind": "fan", "date": "2026-09-17", "counted": true, "for": "battleground healer with Spell Warding and Prayer of Mending", "link": "https://talentsforever.com/priest/60/00500322130101-30255131030111331--12"},
-    {"id": "fbg-holy", "spec": "Holy", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/priest/holy/", "kind": "guide", "date": "2026-12-02", "after_change": "the page names the 4 December hotfixes in its game data", "counted": true, "for": "battlegrounds: Prayer of Mending on the front line", "link": "https://talentsforever.com/priest/60/00530400133001-30535100030121331--12"},
+    {"id": "wfb-holy", "spec": "Holy", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/holy-priest-pvp-guide", "kind": "fan", "date": "2026-11-11", "counted": true, "for": "battleground healer with Spell Warding and Prayer of Mending", "link": "https://talentsforever.com/priest/60/00500322130101-30255131030111331--12"},
+    {"id": "fbg-holy", "spec": "Holy", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/priest/holy/", "kind": "guide", "date": "2026-12-02", "counted": true, "for": "battlegrounds: Prayer of Mending on the front line", "link": "https://talentsforever.com/priest/60/00530400133001-30535100030121331--12"},
     {"id": "wowhead-holy-shown", "spec": "Holy", "name": "Wowhead (Spanklord)", "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/talent-builds-pve-healer", "kind": "guide", "date": "2026-12-05", "counted": false, "section": "Best Holy Priest PvP Build", "why_not": "not counted here: 34 Discipline points, Discipline by this project's rule; its author files it under Holy ([Discipline](discipline.md))", "link": "https://talentsforever.com/priest/60/005305201333011331-3020511302--12"},
     {"id": "skillcapped-shadow", "spec": "Shadow", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/shadow-priest-pvp-guide/talents/", "kind": "specialist", "date": "2026-12-01", "counted": true, "section": "Shadow PvP Build", "note": "no author named; tagged for battlegrounds and duels", "link": "https://talentsforever.com/priest/60/00530323101--35032221011311251-12"},
-    {"id": "wfb-shadow", "spec": "Shadow", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/priest", "kind": "fan", "date": "2026-09-17", "counted": true, "copy_of": "skillcapped-shadow", "for": "Blackout, Silence and Shadowform", "link": "https://talentsforever.com/priest/60/00530323101--35032221011311251-12"},
-    {"id": "fbg-shadow", "spec": "Shadow", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/priest/shadow/", "kind": "guide", "date": "2026-12-02", "after_change": "the page names the 4 December hotfixes in its game data", "counted": true, "for": "battlegrounds: Silence, Scream and Shadowform", "link": "https://talentsforever.com/priest/60/005304--55052221201312251-12"},
+    {"id": "wfb-shadow", "spec": "Shadow", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/shadow-priest-pvp-guide", "kind": "fan", "date": "2026-11-11", "counted": true, "copy_of": "skillcapped-shadow", "for": "Blackout, Silence and Shadowform", "link": "https://talentsforever.com/priest/60/00530323101--35032221011311251-12"},
+    {"id": "fbg-shadow", "spec": "Shadow", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/priest/shadow/", "kind": "guide", "date": "2026-12-02", "counted": true, "for": "battlegrounds: Silence, Scream and Shadowform", "link": "https://talentsforever.com/priest/60/005304--55052221201312251-12"},
     {"id": "wowhead-shadow", "spec": "Shadow", "name": "Wowhead (Jereico)", "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-04", "counted": true, "section": "Best Shadow Priest PvP Build", "note": "offered as a starting point", "link": "https://talentsforever.com/priest/60/00530020033-3-55002221201312051-12"},
     {"id": "mobalytics-shadow", "spec": "Shadow", "name": "Mobalytics (Hydramist)", "url": "https://mobalytics.gg/wow-forever/classes/hydra-s-shadow-pvp-guide", "kind": "guide", "date": "2026-12-04", "counted": true, "note": "a verified creator's guide; talents listed (the link here is ours, from its list)", "link": "https://talentsforever.com/priest/60/00531010103-3-45202221211312051-12"},
     {"id": "damagemeters-shadow", "spec": "Shadow", "name": "DamageMeters", "url": "https://damagemeters.com/forever/builds/priest/60-pvp", "kind": "optimizer", "date": "2026-12-04", "counted": false, "split": "-", "for": "\"Shadow Bulwark\": Stamina, Shadow hit from talents, Shadowform, Discipline shields", "why_not": "an optimizer (a model, like our duel lab)"},
-    {"id": "fbg-disc-shadow", "spec": "Hybrid Discipline/Shadow", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/priest/discipline/", "kind": "guide", "date": "2026-12-02", "after_change": "the page names the 4 December hotfixes in its game data", "counted": true, "for": "control: hold a base or roam alone, not a team healer", "link": "https://talentsforever.com/priest/60/005305221333011--5500202120131-12"},
+    {"id": "fbg-disc-shadow", "spec": "Hybrid Discipline/Shadow", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/priest/discipline/", "kind": "guide", "date": "2026-12-02", "counted": true, "for": "control: hold a base or roam alone, not a team healer", "link": "https://talentsforever.com/priest/60/005305221333011--5500202120131-12"},
     {"id": "skillcapped-disc-shadow", "spec": "Hybrid Discipline/Shadow", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/shadow-priest-pvp-guide/talents/", "kind": "specialist", "date": "2026-12-01", "counted": true, "section": "Disc/Shadow Hybrid Build", "note": "no author named; tagged for battlegrounds and duels; Penance in place of Shadowform (also on its Discipline guide)", "link": "https://talentsforever.com/priest/60/005310131332201-3-45002221011311-12"}
    ],
    "specs": {
@@ -487,6 +487,600 @@
       {"talents": ["Silence", "Blackout", "Improved Psychic Scream", "Mind Flay"], "why": "Shadow's control: a silence, stuns, a fear more often, a slow.", "sources": ["Forever Battlegrounds (Rag)", "Skill-Capped"]},
       {"talents": ["Vampiric Embrace"], "why": "Shadow damage heals you.", "sources": ["Forever Battlegrounds (Rag)", "Skill-Capped"]},
       {"talents": ["Inner Focus", "Improved Mana Burn", "Silent Resolve"], "why": "A free burst spell, a faster Mana Burn on a healer, shorter control on you.", "sources": ["Skill-Capped"]}
+     ]
+    }
+   }
+  },
+  "shaman": {
+   "checked": "2026-12-07",
+   "client": "1.60.1.71309",
+   "changed_on": "2026-12-04",
+   "changed_talents": ["Call of Thunder", "Lightning Mastery", "Maelstrom Weapon"],
+   "hotfixes": [
+    "2026-12-04 (shaman tuning): Call of Thunder also halves the mana cost of Lightning Bolt and Chain Lightning; Lightning Mastery a 2-minute cooldown; Maelstrom Weapon also gives 1-9% spell hit and 3-15% more Lightning Bolt damage a stack, by rank."
+   ],
+   "hotfix_verdict": "The 2026-12-04 tuning raised three talents: Call of Thunder and Lightning Mastery (Elemental) and Maelstrom Weapon (Enhancement). Builds holding one are marked when they were written before it: WoWForeverBuilds', RankedBoost's and Forever Battlegrounds' Elemental (dated 2026-12-02), WoWForeverBuilds', Skill-Capped's and Forever Battlegrounds' Enhancement. The change makes talents they already take stronger, not different. Restoration and the Elemental-Enhancement build hold none of them.",
+   "lab_caveat": "The duel lab still plays the shaman's numbers from before the 2026-12-04 tuning (Call of Thunder, Maelstrom Weapon); they come in with the December re-pin.",
+   "index_note": "Wowhead's Enhancement guide posts two PvP builds that land elsewhere by this project's rule: its Control build (18/26/7) on Elemental-Enhancement, its Sustain build (0/19/32) on Restoration.",
+   "not_read": [
+    "Skill-Capped: one shaman PvP guide (Enhancement). Mobalytics: no shaman PvP guide. RankedBoost: one shaman PvP page (Elemental).",
+    "LFCarry: no shaman PvP page.",
+    "Reddit and aotc.gg: closed to our tools."
+   ],
+   "common_reasons": [
+    {"talents": ["Convection"], "why": "Cheaper shocks, Lightning Bolt and Chain Lightning.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Stormstrike"], "why": "A weapon strike on a short cooldown that makes your next Nature spell hit harder.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Mental Dexterity"], "why": "Attack power from Intellect.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Concussion"], "why": "5% more damage from Lightning Bolt, Chain Lightning and Earth Shock.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Elemental Devastation"], "why": "Spell crits raise melee crit for 10 seconds.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Reverberation"], "why": "Shocks a second sooner.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Call of Flame"], "why": "Harder Flame Shock, Fire Nova and fire totems.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Elemental Focus"], "why": "A chance at a free next damage spell.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Elemental Warding"], "why": "10% less Fire, Frost and Nature damage taken.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Trial by Fire"], "why": "A harder Fire Nova, sooner.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Elemental Reach"], "why": "6 more yards for Lightning Bolt, Chain Lightning and Fire Nova.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Earth's Grasp"], "why": "A wider Earthbind Totem and a sturdier Stoneclaw Totem.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Thundering Strikes"], "why": "5% more crit with spells and attacks.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Ancestral Knowledge"], "why": "10% more Intellect.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Guardian Totems"], "why": "Grounding Totem back sooner; stronger Stoneskin and Windwall Totems.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Elemental Weapons"], "why": "Stronger weapon imbues.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Anticipation"], "why": "6% more dodge.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Toughness"], "why": "10% more Stamina.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Spirit Weapons"], "why": "A chance to parry.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Mental Quickness"], "why": "Spell damage and healing from Intellect.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Healing Wave"], "why": "Healing Wave half a second faster.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Tidal Focus"], "why": "Cheaper heals and 5% more hit.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Mindfulness"], "why": "Half your mana regeneration continues while casting.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Totemic Focus"], "why": "Cheaper totems.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Reincarnation"], "why": "4% more health, and Reincarnation sooner.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Ancestral Healing"], "why": "Crit heals raise the target's armor.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Tidal Mastery"], "why": "More crit on heals.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Purification"], "why": "10% more healing.", "sources": ["ours, from its tooltip"]}
+   ],
+   "sources": [
+    {"id": "wfb-ele", "spec": "Elemental", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/elemental-shaman-pvp-guide", "kind": "fan", "date": "2026-11-18", "counted": true, "for": "shocks, Lightning Mastery and Earthbound for battlegrounds", "link": "https://talentsforever.com/shaman/60/5505301003101351-0552000130002--12"},
+    {"id": "fbg-ele", "spec": "Elemental", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/shaman/elemental/", "kind": "guide", "date": "2026-12-02", "counted": true, "for": "battlegrounds: burst and control", "link": "https://talentsforever.com/shaman/60/4505331303121351-05500001--12"},
+    {"id": "fbg-ele-defender", "spec": "Elemental", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/shaman/elemental/", "kind": "guide", "date": "2026-12-02", "counted": false, "variant": "defender: totem control, Fire Nova and wider Earthbind roots", "link": "https://talentsforever.com/shaman/60/4503331323121351-25120001--12"},
+    {"id": "wowhead-ele", "spec": "Elemental", "name": "Wowhead (Lucenia)", "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/talent-builds-pve-dps", "kind": "guide", "date": "2026-12-05", "counted": true, "section": "Best Elemental Shaman PvP Build (Traditional Elemental)", "link": "https://talentsforever.com/shaman/60/0505301303121351-2522000130012--12"},
+    {"id": "wowhead-ele-resto", "spec": "Elemental", "name": "Wowhead (Lucenia)", "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/talent-builds-pve-dps", "kind": "guide", "date": "2026-12-05", "counted": false, "variant": "its \"Ele/Resto hybrid\": damage and healing with Nature's Swiftness (30 Elemental points: Elemental by this project's rule)", "link": "https://talentsforever.com/shaman/60/050530120312134--05300213140101-12"},
+    {"id": "rankedboost-ele", "spec": "Elemental", "name": "RankedBoost", "url": "https://rankedboost.com/world-of-warcraft/forever/build/shaman/elemental-pvp/", "kind": "aggregator", "date": "2026-11-28", "counted": true, "note": "talents listed, no calculator link (the link here is ours, from its list)", "link": "https://talentsforever.com/shaman/60/1500331303121341-2552000103002--12"},
+    {"id": "skillcapped-enh", "spec": "Enhancement", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/enhancement-shaman-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": true, "section": "Enhancement PvP Build", "note": "no author named; tagged for battlegrounds and duels", "link": "https://talentsforever.com/shaman/60/05050001-054030310051212251-05-12"},
+    {"id": "wfb-enh", "spec": "Enhancement", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/enhancement-shaman-pvp-guide", "kind": "fan", "date": "2026-11-18", "counted": true, "for": "Stormstrike burst and Windfury for world PvP", "link": "https://talentsforever.com/shaman/60/5502-055230310251202251--12"},
+    {"id": "fbg-enh", "spec": "Enhancement", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/shaman/enhancement/", "kind": "guide", "date": "2026-12-02", "counted": true, "for": "battlegrounds: melee burst", "link": "https://talentsforever.com/shaman/60/052-055030313551212251--12"},
+    {"id": "fbg-enh-flag", "spec": "Enhancement", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/shaman/enhancement/", "kind": "guide", "date": "2026-12-02", "counted": false, "variant": "flag carrier and runner: Earthbound roots, Toughness, no Flurry or Maelstrom Weapon", "link": "https://talentsforever.com/shaman/60/55020003001-2532303135012122--12"},
+    {"id": "wowhead-enh-control-shown", "spec": "Enhancement", "name": "Wowhead (Yebb)", "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/talent-builds-pve-dps", "kind": "guide", "date": "2026-12-07", "counted": false, "section": "Best Enhancement Shaman PvP Build (Control)", "why_not": "not counted here: 26 Enhancement points, an Elemental/Enhancement split by this project's rule; counted on [Elemental-Enhancement](elemental-enhancement.md)", "link": "https://talentsforever.com/shaman/60/05350310001-2502300130212122-050002-12"},
+    {"id": "wowhead-enh-sustain-shown", "spec": "Enhancement", "name": "Wowhead (Yebb)", "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/talent-builds-pve-dps", "kind": "guide", "date": "2026-12-07", "counted": false, "section": "Best Enhancement Shaman PvP Build (Sustain)", "why_not": "not counted here: 32 Restoration points, Restoration by this project's rule; counted on [Restoration](restoration.md)", "link": "https://talentsforever.com/shaman/60/-0512300131012-0530523315003101-12"},
+    {"id": "damagemeters-enh", "spec": "Enhancement", "name": "DamageMeters", "url": "https://damagemeters.com/forever/builds/shaman/60-pvp", "kind": "optimizer", "date": "2026-12-04", "counted": false, "split": "-", "for": "\"Stormstrike Swiftness\": a two-handed Enhancement/Restoration build with Nature's Swiftness and Water Shield", "why_not": "an optimizer (a model, like our duel lab)"},
+    {"id": "wowhead-resto", "spec": "Restoration", "name": "Wowhead (Woah)", "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/talent-builds-pve-healer", "kind": "guide", "date": "2026-11-24", "counted": true, "section": "Best Restoration Shaman PvP Build (Deep Restoration)", "link": "https://talentsforever.com/shaman/60/-2552000100002-5330003315013151-12"},
+    {"id": "wfb-resto", "spec": "Restoration", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/restoration-shaman-pvp-guide", "kind": "fan", "date": "2026-11-18", "counted": true, "for": "Nature's Swiftness, Riptide and totem control", "link": "https://talentsforever.com/shaman/60/-2252000130002-3530300315013151-12"},
+    {"id": "fbg-resto", "spec": "Restoration", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/shaman/restoration/", "kind": "guide", "date": "2026-12-02", "counted": true, "for": "battleground healer", "link": "https://talentsforever.com/shaman/60/-0532-5530503315013151-12"},
+    {"id": "wowhead-enh-sustain", "spec": "Restoration", "name": "Wowhead (Yebb)", "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/talent-builds-pve-dps", "kind": "guide", "date": "2026-12-07", "counted": true, "section": "Best Enhancement Shaman PvP Build (Sustain)", "note": "posted on the Enhancement guide; 32 Restoration points make it Restoration by this project's rule (30 in a tree)", "link": "https://talentsforever.com/shaman/60/-0512300131012-0530523315003101-12"},
+    {"id": "wowhead-enh-control", "spec": "Hybrid Elemental/Enhancement", "name": "Wowhead (Yebb)", "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/talent-builds-pve-dps", "kind": "guide", "date": "2026-12-07", "counted": true, "section": "Best Enhancement Shaman PvP Build (Control)", "note": "posted as Enhancement; 26 Enhancement and 18 Elemental points make it an Elemental/Enhancement split by this project's rule", "link": "https://talentsforever.com/shaman/60/05350310001-2502300130212122-050002-12"}
+   ],
+   "specs": {
+    "Elemental": {
+     "lab_cause": "its Restoration points more than one talent. The lab's build heals about twice as much (Nature's Swiftness, Water Shield and Mana Tide Totem: 3,887 healing a duel against the paladin, against 1,988) and lands more Lightning Bolts (5.3 a duel against the druid, against 2.1; 4.6 against the paladin, against 1.6). The Wowhead build spends global cooldowns on Ghost Wolf, instant with Improved Ghost Wolf (2.3 a duel against the paladin), which the lab's AI uses to run rather than to fight.",
+     "reasons": [
+      {"talents": ["Lightning Mastery", "Elemental Alacrity"], "why": "15 seconds of fast Lightning Bolts and Chain Lightning with no cooldown: the burst window.", "sources": ["Forever Battlegrounds (Rag)", "Wowhead (Lucenia)", "WoWForeverBuilds"], "changed": "Lightning Mastery has a 2-minute cooldown since 2026-12-04."},
+      {"talents": ["Earthbound"], "why": "Earthbind Totem roots everyone near it for 5 seconds: peel, or pin a flag carrier.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Call of Thunder", "Elemental Fury", "Lightning Overload"], "why": "Lightning crits, harder crits, and free extra bolts.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"], "changed": "Call of Thunder also halves the mana cost of Lightning Bolt and Chain Lightning since 2026-12-04."},
+      {"talents": ["Eye of the Storm"], "why": "Lightning Bolt keeps its cast time when you are hit.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Shamanistic Focus"], "why": "Cheap shocks, so you can Earth Shock every heal you need to stop.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Thundering Strikes"], "why": "5% more crit, on the way to Shamanistic Focus.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Ancestral Knowledge"], "why": "More Intellect: mana for a caster.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Improved Ghost Wolf"], "why": "From Enhancement: instant Ghost Wolf, indoors too, to get away from melee.", "sources": ["Wowhead (Lucenia)", "WoWForeverBuilds"]},
+      {"talents": ["Guardian Totems"], "why": "Grounding Totem sooner, to eat a crowd-control spell.", "sources": ["Wowhead (Lucenia)", "WoWForeverBuilds"]},
+      {"talents": ["Anticipation"], "why": "More dodge against melee.", "sources": ["Wowhead (Lucenia)", "WoWForeverBuilds"]},
+      {"talents": ["Reverberation"], "why": "Shocks a second sooner.", "sources": ["WoWForeverBuilds"]}
+     ]
+    },
+    "Enhancement": {
+     "lab_cause": "not clear from the records. Against the warrior and the rogue the two builds cast and deal about the same (Earth Shock 1,410 against 1,175 damage a duel against the warrior; 4,053 against 3,957 in all against the rogue); the lab's build ends the warrior duels with a little more health left (7% against 4%), which turns many close losses into wins.",
+     "table_note": "Two more builds from Wowhead (Yebb)'s Enhancement guide are in the table but not counted here: its Control build (18/26/7) is an Elemental/Enhancement split by this project's rule, counted on [Elemental-Enhancement](elemental-enhancement.md), and its Sustain build (0/19/32) is Restoration, counted on [Restoration](restoration.md).",
+     "reasons": [
+      {"talents": ["Stormstrike", "Improved Stormstrike"], "why": "Weapon damage on a short cooldown that makes the next shock or bolt hit harder; a dodge or parry resets it, and it gives mana regeneration while casting.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Rage of the Farseer", "Flurry"], "why": "Attack speed: 30% for 25 seconds, and faster swings after a crit.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Maelstrom Weapon"], "why": "Melee hits make Lightning Bolt faster and cheaper: an instant bolt on someone who kites you.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"], "changed": "Maelstrom Weapon also gives 1-9% spell hit and 3-15% more Lightning Bolt damage a stack since 2026-12-04."},
+      {"talents": ["Mental Dexterity", "Ancestral Knowledge"], "why": "Intellect as attack power.", "sources": ["Forever Battlegrounds (Rag)", "Skill-Capped"]},
+      {"talents": ["Improved Ghost Wolf"], "why": "Instant Ghost Wolf, indoors too: close on a carrier, or get away.", "sources": ["Forever Battlegrounds (Rag)", "Skill-Capped"]},
+      {"talents": ["Shamanistic Focus"], "why": "Shocks at under half the mana: Earth Shock for every heal you need to stop.", "sources": ["Skill-Capped"]},
+      {"talents": ["Reverberation"], "why": "Shocks a second sooner.", "sources": ["Skill-Capped"]},
+      {"talents": ["Anticipation"], "why": "More dodge.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Spirit Weapons"], "why": "A chance to parry.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Toughness"], "why": "More Stamina.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Tidal Focus"], "why": "Spell hit for the shocks.", "sources": ["Skill-Capped"]}
+     ]
+    },
+    "Restoration": {
+     "lab_cause": "Stormstrike, in the melee rotation the lab plays Restoration with: its build takes it (20 Enhancement points): 4.5 Stormstrikes a duel against the priest and 2.2 against the rogue. Wowhead (Woah)'s build has no Stormstrike.",
+     "lab_rotation": "The lab plays Restoration with the class's leveling rotation, Enhancement's: melee, shocks and heals in between. The community's builds are battleground healers; a duel between two AIs measures little of what they are for.",
+     "reasons": [
+      {"talents": ["Riptide", "Healing Way"], "why": "An instant heal over time on a short cooldown, and bigger Healing Waves.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Nature's Swiftness"], "why": "An instant emergency heal.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Healing Focus"], "why": "Heals keep their cast time when you are hit.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Water Shield", "Mindfulness", "Mana Tide Totem"], "why": "Mana: back from hits and crits, regeneration while casting, a party refill.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Shamanistic Focus", "Tidal Focus"], "why": "Cheap Earth Shocks that land: Tidal Focus brings the shock close to the hit cap.", "sources": ["Wowhead (Woah)"]},
+      {"talents": ["Guardian Totems"], "why": "Grounding Totem back sooner.", "sources": ["Wowhead (Woah)", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Improved Ghost Wolf"], "why": "Instant Ghost Wolf, indoors too.", "sources": ["Wowhead (Woah)", "WoWForeverBuilds"]},
+      {"talents": ["Thundering Strikes"], "why": "5% crit on every spell.", "sources": ["Forever Battlegrounds (Rag)"]}
+     ]
+    },
+    "Hybrid Elemental/Enhancement": {
+     "lab_rotation": "The lab plays this build with its lead tree's leveling rotation, Enhancement's, and it casts what the build is built on: Stormstrike 1.5 to 2.7 times and the shocks 1.7 to 3.7 times a duel in the matchups profiled.",
+     "intro": "Points split between Elemental and Enhancement: Stormstrike in melee with Elemental's shock talents, the split of the Elemental-Enhancement raid page. Wowhead (Yebb) posts it as its Enhancement PvP build for control: more spell damage and control from Elemental. One source, so the page is thin.",
+     "reasons": [
+      {"talents": ["Reverberation", "Concussion", "Call of Flame", "Elemental Focus"], "why": "Stronger, more frequent shocks: the spell damage and control the Elemental side buys.", "sources": ["Wowhead (Yebb)"]},
+      {"talents": ["Stormstrike", "Improved Stormstrike", "Mental Dexterity"], "why": "Enhancement's melee: Stormstrike, and Intellect as attack power.", "sources": ["Wowhead (Yebb)"]},
+      {"talents": ["Earthbound", "Earth's Grasp", "Guardian Totems", "Improved Ghost Wolf"], "why": "Totem control and mobility: a wide Earthbind Totem that roots, Grounding Totem sooner, instant Ghost Wolf.", "sources": ["Wowhead (Yebb)"]}
+     ]
+    }
+   }
+  },
+  "paladin": {
+   "checked": "2026-12-07",
+   "client": "1.60.1.71309",
+   "changed_on": "2026-12-04",
+   "changed_talents": ["Oath of Light", "Holy Shock", "Improved Righteous Fury", "Holy Shield"],
+   "hotfixes": [
+    "2026-12-04 (paladin tuning): Oath of Light 400/115/229 -> 600/175/345 more healing (Holy Light, Flash of Light, Holy Shock); Holy Shock's heal 110-118 -> 132-142; Improved Righteous Fury 9% -> 12% less damage taken; Holy Shield 75 -> 62 damage a block."
+   ],
+   "hotfix_verdict": "The 2026-12-04 tuning made Holy Shock and Oath of Light heal more, Improved Righteous Fury take more off, and Holy Shield hit less. Builds holding one of them are marked when they were written before it. Forever Battlegrounds' Holy and Protection pages are dated that day and still quote the old numbers. The change makes talents the builds already take stronger or weaker, not different.",
+   "lab_caveat": "The duel lab still plays the paladin's numbers from before the 2026-12-04 tuning (Holy Shock, Oath of Light, Improved Righteous Fury, Holy Shield); they come in with the December re-pin.",
+   "index_note": "Two Holy/Protection splits land on no page of their own: RankedBoost's healer (24/27/0) is shown on Holy, Wowhead (Riyani)'s Holy Shock burst off-healer (23/28/0) on Protection. Different purposes, so neither has a second source.",
+   "not_read": [
+    "Skill-Capped: one paladin PvP guide with a build (Retribution); its Holy guide is \"coming soon\", no Protection guide.",
+    "Mobalytics: no paladin PvP guide. RankedBoost: one paladin PvP page (Holy).",
+    "Reddit and aotc.gg: closed to our tools."
+   ],
+   "common_reasons": [
+    {"talents": ["Divine Strength"], "why": "10% more Strength.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Healing Light"], "why": "12% more from Holy Light, Flash of Light and Holy Shock.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Seals"], "why": "15% more damage from Seals and Judgements.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Purifying Power"], "why": "Cheaper Cleanse; Exorcism and Holy Wrath sooner.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Holy Conduit"], "why": "Cheaper Consecration, Exorcism, Holy Wrath and Hammer of Wrath.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Consecrated Ground"], "why": "More Holy damage to enemies that enter your Consecration.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Precision"], "why": "3% more hit.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Toughness"], "why": "10% more armor from items.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Swift Judgement"], "why": "A second Judgement on its own cooldown.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Anticipation"], "why": "More Defense.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Stoicism"], "why": "Shorter stuns and charms.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Deflection"], "why": "5% more parry.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Benediction"], "why": "Cheaper instant spells and abilities.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Judgement"], "why": "Judgement 2 seconds sooner.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Conviction"], "why": "6% more crit with spells and attacks.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Sanctified Judgement"], "why": "Judgement gives back mana.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Vindication"], "why": "Melee hits can lower the target's attack power.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Eye for an Eye"], "why": "Crits against you hurt the attacker.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Redoubt"], "why": "Blocks when meleed.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Pursuit of Justice"], "why": "15% more speed, on foot and mounted.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Divine Intellect"], "why": "10% more Intellect: more mana, and more spell damage with Champion of the Light.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Righteous Fury"], "why": "Less damage taken while Righteous Fury is on (12% since 2026-12-04, from 9%).", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Iron Creed"], "why": "Less damage taken for a few seconds after Holy Strike, with Righteous Fury on.", "sources": ["ours, from its tooltip"]}
+   ],
+   "sources": [
+    {"id": "fbg-holy", "before_change": "its text quotes the numbers from before the 4 December changes", "spec": "Holy", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/paladin/holy/", "kind": "guide", "date": "2026-12-04", "counted": true, "for": "battleground healer", "note": "its text quotes Oath of Light's numbers from before the 4 December changes (400, 115 and 230)", "link": "https://talentsforever.com/paladin/60/50320215022101251-501221305--12"},
+    {"id": "fbg-holy-mobile", "before_change": "its text quotes the numbers from before the 4 December changes", "spec": "Holy", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/paladin/holy/", "kind": "guide", "date": "2026-12-04", "counted": false, "variant": "mobile healer for flag carrying: Pursuit of Justice through Deflection and Benediction, in place of Templar's Bulwark, Sacred Duty and Improved Hammer of Justice", "link": "https://talentsforever.com/paladin/60/50320215022101251-5002-550000002-12"},
+    {"id": "wowhead-holy", "spec": "Holy", "name": "Wowhead (Harreks)", "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/talent-builds-pve-healer", "kind": "guide", "date": "2026-11-04", "counted": true, "section": "Best Holy Paladin PvP Build", "note": "a build with no text of its own", "link": "https://talentsforever.com/paladin/60/50320215022101251-5002-052300002-12"},
+    {"id": "wfb-holy", "spec": "Holy", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/holy-paladin-pvp-guide", "kind": "fan", "date": "2026-11-22", "counted": true, "for": "a hard-to-kill battleground healer with Hammer of Justice control", "link": "https://talentsforever.com/paladin/60/50320215222001251-53022030003--12"},
+    {"id": "rankedboost-holy-shown", "spec": "Holy", "name": "RankedBoost", "url": "https://rankedboost.com/world-of-warcraft/forever/build/paladin/holy-pvp/", "kind": "aggregator", "date": "2026-11-28", "counted": false, "why_not": "not counted here: 24 Holy and 27 Protection points, a Holy/Protection split by this project's rule. It is built as a healer, and no second source posts that split as a healer. A neighbouring Holy/Protection split, Wowhead (Riyani)'s 23/28/0, built as a Holy Shock burst off-healer, is on the [Protection](protection.md) page", "note": "talents listed, no calculator link (the link here is ours, from its list)", "link": "https://talentsforever.com/paladin/60/50320215022101-5202213050052--12"},
+    {"id": "fbg-prot", "before_change": "its text quotes the numbers from before the 4 December changes", "spec": "Protection", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/paladin/protection/", "kind": "guide", "date": "2026-12-04", "counted": true, "for": "battleground defender: hold a base", "note": "its text quotes Improved Righteous Fury's number from before the 4 December changes (9%)", "link": "https://talentsforever.com/paladin/60/503-55022132503321531--12"},
+    {"id": "fbg-prot-flag", "before_change": "its text quotes the numbers from before the 4 December changes", "spec": "Protection", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/paladin/protection/", "kind": "guide", "date": "2026-12-04", "counted": false, "variant": "flag carrier: Pursuit of Justice in place of the Holy self-heal points and Reckoning", "link": "https://talentsforever.com/paladin/60/-55022132503421031-550000002-12"},
+    {"id": "wfb-prot", "spec": "Protection", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/protection-paladin-pvp-guide", "kind": "fan", "date": "2026-11-22", "counted": true, "for": "flag defense with Templar's Bulwark and Hammer of Justice", "link": "https://talentsforever.com/paladin/60/4532-05122132513021531--12"},
+    {"id": "wowhead-prot-shown", "spec": "Protection", "name": "Wowhead (Riyani)", "url": "https://www.wowhead.com/forever/guide/classes/paladin/protection/talent-builds-pve-tank", "kind": "guide", "date": "2026-11-04", "counted": false, "section": "Best Protection Paladin PvP Build", "why_not": "not counted here: 23 Holy and 28 Protection points, a Holy/Protection split by this project's rule. It is built as a Holy Shock burst off-healer (Hammer of Justice, then Consecration, Divine Favor, Holy Shock and the Judgements), and no second source posts that split for that purpose. A neighbouring Holy/Protection split, RankedBoost's 24/27/0, built as a healer, is on the [Holy](holy.md) page", "link": "https://talentsforever.com/paladin/60/50325210020021-503221300130215--12"},
+    {"id": "skillcapped-ret", "spec": "Retribution", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/retribution-paladin-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": true, "section": "Retribution PvP Build", "note": "no author named; tagged for battlegrounds and duels", "link": "https://talentsforever.com/paladin/60/05004-503201-05233011201301351-12"},
+    {"id": "fbg-ret", "spec": "Retribution", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/paladin/retribution/", "kind": "guide", "date": "2026-12-04", "counted": true, "for": "battleground burst", "link": "https://talentsforever.com/paladin/60/-503221302-05033321201301351-12"},
+    {"id": "wowhead-ret", "spec": "Retribution", "name": "Wowhead (Surveillant)", "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-24", "counted": true, "section": "Retribution PvP Build", "link": "https://talentsforever.com/paladin/60/050050002-503-50233011201301351-12"},
+    {"id": "wfb-ret", "spec": "Retribution", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/retribution-paladin-pvp-guide", "kind": "fan", "date": "2026-11-22", "counted": true, "for": "Repentance, Pursuit of Justice and Hammer of Wrath burst", "link": "https://talentsforever.com/paladin/60/-50322-25233321221301351-12"},
+    {"id": "damagemeters-ret", "spec": "Retribution", "name": "DamageMeters", "url": "https://damagemeters.com/forever/builds/paladin/60-pvp", "kind": "optimizer", "date": "2026-12-04", "counted": false, "split": "-", "for": "a two-handed Retribution bruiser with Repentance, Pursuit of Justice and Templar's Bulwark", "why_not": "an optimizer (a model, like our duel lab)"},
+    {"id": "wowhead-shockadin", "spec": "Hybrid Holy/Retribution", "name": "Wowhead (Surveillant)", "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-24", "counted": true, "section": "Holy \"Shockadin\" Build (PvP)", "note": "on the Retribution guide's PvP tabs; a Holy Shock build, filed on the Shockadin page by this project's rule", "link": "https://talentsforever.com/paladin/60/50025010222101--5023310120130135-12"}
+   ],
+   "specs": {
+    "Holy": {
+     "lab_cause": "damage from Retribution. The lab's 30/0/21 is a melee Holy build: it takes Improved Seals, Conviction, Vindication, Two-Handed Weapon Specialization and Eye for an Eye where Forever Battlegrounds' healer takes Protection's survival points (Templar's Bulwark, Sacred Duty, Guardian's Favor, Toughness, Improved Hammer of Justice). Its Seals, Judgements, Holy Strikes and offensive Holy Shocks do 1.2 to 1.7 times the damage in the matchups profiled: against the shaman 6,846 damage a duel against 4,080, and it wins 65% of those duels against 4%. Against the warrior it also heals with Holy Light far more (3,456 a duel against 174). The community's build is a battleground healer for a group; a duel between two AIs measures little of that. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/paladin-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)",
+     "table_note": "RankedBoost's Holy PvP build (24/27/0) is in the table but not counted here: a Holy/Protection split by this project's rule, built as a healer. Wowhead (Riyani)'s 23/28/0, the same trees built as a Holy Shock burst off-healer, is on the [Protection](protection.md) page. The two have different purposes, so neither has a second source.",
+     "reasons": [
+      {"talents": ["Holy Shock", "Light's Vigil"], "why": "An instant heal, and with Light's Vigil a second Holy Shock with no cooldown that heals the target's party.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"], "changed": "Holy Shock's heal is 132-142 since 2026-12-04 (from 110-118)."},
+      {"talents": ["Oath of Light"], "why": "One ally (your focus target or the flag carrier) gets much bigger heals from you.", "sources": ["Forever Battlegrounds (Rag)"], "changed": "Oath of Light heals more since 2026-12-04: Holy Light up to 600 (from 400), Flash of Light 175 (115), Holy Shock 345 (229)."},
+      {"talents": ["Boundless Light"], "why": "Holy Shock crits much more often on allies without your Oath.", "sources": ["Forever Battlegrounds (Rag)"]},
+      {"talents": ["Spiritual Focus"], "why": "Heals keep their cast time when you are hit: the healer is the target.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Reverence", "Illumination", "Divine Intellect"], "why": "Mana: regeneration while casting, mana back from crit heals, more Intellect.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Templar's Bulwark", "Sacred Duty"], "why": "Survive focus: an absorb as big as your health, and it and your bubbles come back sooner.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Guardian's Favor"], "why": "Blessing of Protection sooner and a longer Blessing of Freedom: for you or the ally being chased.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Improved Hammer of Justice"], "why": "Hammer of Justice 15 seconds sooner: stun the attacker, or interrupt.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Holy Power", "Divine Favor", "Infusion of Light"], "why": "Bigger crit heals, a sure crit when it counts, and faster Holy Lights after a crit.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Divine Precision"], "why": "Holy spells land, and silences end sooner.", "sources": ["WoWForeverBuilds"]},
+      {"talents": ["Redoubt"], "why": "Blocks when meleed.", "sources": ["WoWForeverBuilds"]}
+     ]
+    },
+    "Protection": {
+     "lab_cause": "more Judgements. The lab's 10/31/10 takes Swift Judgement and Improved Judgement from Retribution, with Benediction and Conviction, where Forever Battlegrounds' build takes Iron Creed, Anticipation, Stoicism, Sacred Duty and more Toughness. Against the warlock it judges 10 times a duel against 4.7 and wins 52% against 20%; against the mage the two are close (82% and 79%). (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/paladin-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)",
+     "table_note": "Wowhead (Riyani)'s Protection PvP build (23/28/0) is in the table but not counted here: a Holy/Protection split by this project's rule, built as a Holy Shock burst off-healer. RankedBoost's 24/27/0, the same trees built as a healer, is on the [Holy](holy.md) page. The two have different purposes, so neither has a second source.",
+     "reasons": [
+      {"talents": ["Templar's Bulwark", "Sacred Duty"], "why": "An absorb as big as your health, and it and your bubbles come back sooner.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Shieldsworn", "Holy Shield"], "why": "Holy Strike sooner, with the shield: it triggers Holy Shield and Shield Specialization without using them up and blocks spells too.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"], "changed": "Holy Shield deals 62 a block since 2026-12-04 (from 75)."},
+      {"talents": ["Improved Righteous Fury", "Iron Creed"], "why": "Less damage taken with Righteous Fury on, and more after Holy Strike.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"], "changed": "Improved Righteous Fury: 12% since 2026-12-04 (from 9%)."},
+      {"talents": ["Redoubt", "Shield Specialization", "Reckoning"], "why": "Blocks that give mana back and extra attacks.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Improved Hammer of Justice"], "why": "Hammer of Justice 15 seconds sooner for whoever caps your base.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Guardian's Favor"], "why": "A longer Blessing of Freedom for the flag run, and Blessing of Protection sooner.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Spiritual Focus", "Healing Light"], "why": "Your Holy Lights on yourself land between hits.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Stoicism", "Toughness"], "why": "Shorter stuns, more armor.", "sources": ["WoWForeverBuilds"]}
+     ]
+    },
+    "Retribution": {
+     "lab_cause": "a second Judgement and heals that land. The lab's 5/16/30 takes Swift Judgement, Spiritual Focus, Vindication, Deflection and Improved Hammer of Justice where Skill-Capped's takes Divine Strength, Improved Seals, Benediction, Pursuit of Justice and Unsealed Wrath. Against the druid it ends its duels with 40% of its health against 22% and wins 72% against 41%; against the priest the two are close (42% and 36%). The lab does not twist Seals (its default), so Unsealed Wrath, which the Skill-Capped build takes for Seal swapping, does little in these duels. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/paladin-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)",
+     "reasons": [
+      {"talents": ["Unsealed Wrath", "Seal of Command"], "why": "Stored Seals fire when you swing with another Seal: burst from swapping Seals, with Seal of Command's Judgement hitting a stunned target hard.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Repentance"], "why": "A second control: incapacitate one target, or interrupt.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Champion of the Light"], "why": "Intellect as spell damage, and a faster Hammer of Wrath for the kill.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Sacred Arbiter"], "why": "A harder Holy Strike that keeps your Judgements on the target.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Pursuit of Justice", "Unyielding Faith"], "why": "Speed to stay on target, and shorter fears.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Templar's Bulwark", "Sacred Duty"], "why": "From Protection: an absorb as big as your health, and it and your bubbles come back sooner.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Guardian's Favor"], "why": "From Protection: a longer Blessing of Freedom to stay on target, and Blessing of Protection sooner.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Improved Hammer of Justice"], "why": "Hammer of Justice 15 seconds sooner: a stun for the burst.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Two-Handed Weapon Specialization", "Vengeance"], "why": "More damage with a two-hander, and more after each crit.", "sources": ["Forever Battlegrounds (Rag)", "Skill-Capped"]},
+      {"talents": ["Deflection"], "why": "Parry against melee, in place of Benediction's mana.", "sources": ["Wowhead (Surveillant)"]},
+      {"talents": ["Eye for an Eye"], "why": "Crits against you hurt the attacker.", "sources": ["Wowhead (Surveillant)", "WoWForeverBuilds"]},
+      {"talents": ["Improved Seals", "Divine Strength"], "why": "Damage from the Holy tree.", "sources": ["Skill-Capped", "Wowhead (Surveillant)"]}
+     ]
+    },
+    "Hybrid Holy/Retribution": {
+     "lab_rotation": "The lab plays it with the Retribution rotation (its 30 Retribution points), which casts what the build is built on: Holy Shock about once a duel (1.1) next to Repentance (1.2), the Judgements and its own Holy Light and Flash of Light.",
+     "intro": "Holy Shock and Divine Favor with Retribution's melee talents: Wowhead (Surveillant) posts it on its Retribution guide as a niche PvP build that off-heals while dealing damage, limited by mana. One source does not make a lead: the page is thin.",
+     "reasons": [
+      {"talents": ["Holy Shock", "Divine Favor", "Infusion of Light", "Oath of Light"], "why": "Off-healing: instant Holy Shocks, a sure crit, faster heals after a crit, and Oath of Light to heal yourself.", "sources": ["Wowhead (Surveillant)"], "changed": "Holy Shock's heal is 132-142 since 2026-12-04 (from 110-118). Oath of Light heals more since 2026-12-04: Holy Light up to 600 (from 400), Flash of Light 175 (115), Holy Shock 345 (229)."},
+      {"talents": ["Repentance", "Pursuit of Justice"], "why": "Control and some speed.", "sources": ["Wowhead (Surveillant)"]},
+      {"talents": ["Divine Precision"], "why": "Holy spells land, and silences end sooner.", "sources": ["Wowhead (Surveillant)"]}
+     ]
+    }
+   }
+  },
+  "warrior": {
+   "checked": "2026-12-07",
+   "client": "1.60.1.71309",
+   "hotfixes": [],
+   "hotfix_verdict": "No hotfix since the sources were written changes a warrior talent (the 2026-12-04 tuning touched none; talentsforever.com's export of 2026-12-05 matches our trees), so no build is marked.",
+   "not_read": [
+    "Skill-Capped: one warrior PvP guide (Arms). Mobalytics: one (Arms). RankedBoost: one warrior PvP page (Arms).",
+    "Reddit and aotc.gg: closed to our tools."
+   ],
+   "common_reasons": [
+    {"talents": ["Cruelty"], "why": "5% more melee crit.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Booming Voice"], "why": "Cheaper, wider shouts and Piercing Howl.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Unbridled Wrath"], "why": "More rage from your swings.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Lingering Rage"], "why": "Rage lasts longer after combat.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Furious Precision"], "why": "More off-hand hit.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Blood Craze"], "why": "Health back after a crit or a big hit.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Reckless Swings"], "why": "Extra rage on the next swings.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Whirlwind"], "why": "Whirlwind sooner and harder.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Charge"], "why": "More rage from Charge.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Bloodrage"], "why": "More rage from Bloodrage.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Shield Specialization"], "why": "More block, and rage when you block.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Anticipation"], "why": "More Defense.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Master of Defense"], "why": "Rage when you dodge or parry with a shield.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Shield Wall"], "why": "Shield Wall far sooner.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Focused Rage"], "why": "Cheaper attacks.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Thunder Clap"], "why": "Cheaper Thunder Clap.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Iron Will"], "why": "Shorter stuns and fears.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Last Stand"], "why": "A burst of extra health.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Enrage"], "why": "More damage after you are hit.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Deflection"], "why": "5% more parry.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Rend"], "why": "A harder Rend, on the way to Deep Wounds.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Tactical Mastery"], "why": "More rage kept when you change stances.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Overpower"], "why": "Overpower crits more often.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Anger Management"], "why": "Rage over time in combat.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Deep Wounds"], "why": "Crits make the target bleed.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Impale"], "why": "Harder crits from your abilities.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Piercing Howl"], "why": "Slows everyone around you by half for 6 seconds.", "sources": ["ours, from its tooltip"]}
+   ],
+   "sources": [
+    {"id": "skillcapped-arms", "spec": "Arms", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/arms-warrior-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-25", "counted": true, "section": "Arms PvP Build", "note": "no author named; tagged for battlegrounds and duels", "link": "https://talentsforever.com/warrior/60/02313213132215231-05500105--12"},
+    {"id": "mobalytics-arms", "spec": "Arms", "name": "Mobalytics (Omnivore)", "url": "https://mobalytics.gg/wow-forever/classes/warrior-pvp-guide", "kind": "guide", "date": "2026-12-04", "counted": true, "section": "Default Battleground Build", "link": "https://talentsforever.com/warrior/60/05303213132215031-55000105--12"},
+    {"id": "mobalytics-arms-iw", "spec": "Arms", "name": "Mobalytics (Omnivore)", "url": "https://mobalytics.gg/wow-forever/classes/warrior-pvp-guide", "kind": "guide", "date": "2026-12-04", "counted": false, "variant": "Iron Will and Last Stand from Protection, for shorter stuns and fears and a second life bar", "link": "https://talentsforever.com/warrior/60/05303213132215031-05-2050301-12"},
+    {"id": "wowhead-arms", "spec": "Arms", "name": "Wowhead (shoop)", "url": "https://www.wowhead.com/forever/guide/classes/warrior/arms/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-04", "counted": true, "section": "Best Arms Warrior PvP Build", "link": "https://talentsforever.com/warrior/60/03303213132215231-55000105--12"},
+    {"id": "fbg-arms", "spec": "Arms", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/warrior/arms/", "kind": "guide", "date": "2026-11-27", "counted": true, "for": "battlegrounds: hunt healers and carriers", "link": "https://talentsforever.com/warrior/60/05323213032215231-0505012--12"},
+    {"id": "wfb-arms", "spec": "Arms", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/arms-warrior-pvp-guide", "kind": "fan", "date": "2026-11-17", "counted": true, "for": "Mortal Strike, Improved Hamstring and team-fight burst", "link": "https://talentsforever.com/warrior/60/03323013132015031-0505013501--12"},
+    {"id": "rankedboost-arms", "spec": "Arms", "name": "RankedBoost", "url": "https://rankedboost.com/world-of-warcraft/forever/build/warrior/arms-pvp/", "kind": "aggregator", "date": "2026-11-28", "counted": true, "note": "talents listed, no calculator link (the link here is ours, from its list)", "link": "https://talentsforever.com/warrior/60/02323213132215031-05501105--12"},
+    {"id": "damagemeters-arms", "spec": "Arms", "name": "DamageMeters", "url": "https://damagemeters.com/forever/builds/warrior/60-pvp", "kind": "optimizer", "date": "2026-12-04", "counted": false, "split": "-", "for": "\"Mortal Warlord\": a two-handed Mortal Strike build with Hamstring control", "why_not": "an optimizer (a model, like our duel lab)"},
+    {"id": "wowhead-fury", "spec": "Fury", "name": "Wowhead (Babyhoof)", "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/talent-builds-pve-dps", "kind": "guide", "date": "2026-12-01", "counted": true, "section": "Best Fury Warrior PvP Build", "link": "https://talentsforever.com/warrior/60/03303213002-550011350102122231--12"},
+    {"id": "fbg-fury", "spec": "Fury", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/warrior/fury/", "kind": "guide", "date": "2026-11-27", "counted": true, "for": "battleground skirmisher", "link": "https://talentsforever.com/warrior/60/-050531355002122231-0055001-12"},
+    {"id": "wfb-fury", "spec": "Fury", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/fury-warrior-pvp-guide", "kind": "fan", "date": "2026-11-17", "counted": true, "for": "Death Wish, Improved Intercept and dual-wield chasing", "link": "https://talentsforever.com/warrior/60/02323-050531355102122231--12"},
+    {"id": "fbg-prot", "spec": "Protection", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/warrior/protection/", "kind": "guide", "date": "2026-11-27", "counted": true, "for": "objective defender", "link": "https://talentsforever.com/warrior/60/0502--255533123001221351-12"},
+    {"id": "fbg-prot-flag", "spec": "Protection", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/warrior/protection/", "kind": "guide", "date": "2026-11-27", "counted": false, "variant": "flag carrier: Iron Will, Blood Craze and Piercing Howl in place of the deep Protection damage talents", "link": "https://talentsforever.com/warrior/60/1502-0505013-255500123001221-12"},
+    {"id": "wowhead-prot", "spec": "Protection", "name": "Wowhead (Riyani)", "url": "https://www.wowhead.com/forever/guide/classes/warrior/protection/talent-builds-pve-tank", "kind": "guide", "date": "2026-11-04", "counted": true, "section": "Best Protection Warrior PvP Build", "link": "https://talentsforever.com/warrior/60/-05050135-055030123001201351-12"},
+    {"id": "wfb-prot", "spec": "Protection", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/protection-warrior-pvp-guide", "kind": "fan", "date": "2026-11-17", "counted": true, "for": "node defender with Vanguard, Improved Revenge and Shield Slam", "link": "https://talentsforever.com/warrior/60/-050501-255530122001221351-12"}
+   ],
+   "specs": {
+    "Arms": {
+     "reasons": [
+      {"talents": ["Mortal Strike"], "why": "Halves the healing the target receives: the warrior's answer to healers.", "sources": ["Skill-Capped", "Mobalytics (Omnivore)", "WoWForeverBuilds"]},
+      {"talents": ["Sweeping Strikes"], "why": "The next 5 swings also hit a second enemy; on the way to Mortal Strike.", "sources": ["Skill-Capped"]},
+      {"talents": ["Bloodthrill", "Improved Overpower"], "why": "With Rend up, main-hand swings can open Overpower, which crits far more often: take both together.", "sources": ["Skill-Capped", "Mobalytics (Omnivore)"]},
+      {"talents": ["Spearing Strike"], "why": "A strike on a short cooldown that hits mounted targets for double: dismount a rider in the open world.", "sources": ["Skill-Capped", "Mobalytics (Omnivore)", "Wowhead (shoop)"]},
+      {"talents": ["Improved Rend", "Deep Wounds", "Impale"], "why": "The path to Deep Wounds' bleed and Impale's harder crits; Rend also enables Bloodthrill.", "sources": ["Mobalytics (Omnivore)", "Skill-Capped"]},
+      {"talents": ["Deflection"], "why": "Parry instead of Improved Heroic Strike: rage is short in PvP, and a parry speeds your next swing.", "sources": ["Wowhead (shoop)", "Mobalytics (Omnivore)"]},
+      {"talents": ["Weaponmaster", "Two-Handed Weapon Specialization"], "why": "Crit or armor penetration by weapon type, and more two-handed damage.", "sources": ["Skill-Capped", "Mobalytics (Omnivore)"]},
+      {"talents": ["Improved Hamstring"], "why": "Hamstring can root for 5 seconds; a matter of taste, the sources say.", "sources": ["Skill-Capped", "WoWForeverBuilds"]},
+      {"talents": ["Piercing Howl"], "why": "Slows everyone around you by half: keep melee and runners close.", "sources": ["Skill-Capped", "WoWForeverBuilds", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Enrage"], "why": "More damage after you are hit: strong against melee, worthless against casters. Iron Will is the tankier swap.", "sources": ["Skill-Capped", "Wowhead (shoop)"]},
+      {"talents": ["Improved Slam"], "why": "A faster Slam that no longer resets your swing; hard to land against roots and kiting.", "sources": ["Wowhead (shoop)"]},
+      {"talents": ["Anger Management", "Improved Tactical Mastery"], "why": "Rage over time, and rage kept when changing stances.", "sources": ["Skill-Capped", "Mobalytics (Omnivore)"]}
+     ]
+    },
+    "Fury": {
+     "reasons": [
+      {"talents": ["Improved Berserker Rage"], "why": "Berserker Rage also breaks roots and slows, at the cost of your fear break.", "sources": ["Wowhead (Babyhoof)", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Improved Intercept"], "why": "Intercept 10 seconds sooner: reach your target faster.", "sources": ["Wowhead (Babyhoof)", "WoWForeverBuilds"]},
+      {"talents": ["Gore Drinker"], "why": "Self-healing on the next swings after your rage cooldowns: sustain Fury otherwise lacks.", "sources": ["Wowhead (Babyhoof)", "WoWForeverBuilds"]},
+      {"talents": ["Death Wish"], "why": "20% more damage and immune to fear, at the cost of taking more.", "sources": ["WoWForeverBuilds"]},
+      {"talents": ["Bloodthirst"], "why": "Hits off attack power and gives movement speed: chase with it.", "sources": ["WoWForeverBuilds"]},
+      {"talents": ["Piercing Howl"], "why": "Slows everyone around you by half.", "sources": ["WoWForeverBuilds", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Flurry", "Dual Wield Specialization"], "why": "Faster swings after a crit, and a stronger off hand.", "sources": ["WoWForeverBuilds", "Forever Battlegrounds (Rag)"]}
+     ]
+    },
+    "Protection": {
+     "reasons": [
+      {"talents": ["Concussion Blow"], "why": "A 5-second stun.", "sources": ["Wowhead (Riyani)", "WoWForeverBuilds", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Improved Shield Bash"], "why": "Shield Bash silences for 3 seconds: lock down a healer.", "sources": ["Wowhead (Riyani)", "WoWForeverBuilds", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Improved Disarm"], "why": "Disarm every 40 seconds against melee.", "sources": ["Wowhead (Riyani)", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Shield Slam"], "why": "Hits hard and can dispel a magic effect from the target.", "sources": ["Wowhead (Riyani)", "WoWForeverBuilds"]},
+      {"talents": ["Vanguard"], "why": "Charge from Defensive Stance: reach the node without changing stance.", "sources": ["WoWForeverBuilds", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Improved Revenge", "Bastion"], "why": "Damage with a shield on.", "sources": ["WoWForeverBuilds", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Blood Craze"], "why": "Health back after a crit or a big hit.", "sources": ["Wowhead (Riyani)"]},
+      {"talents": ["Last Stand", "Iron Will"], "why": "A second life bar, and shorter stuns and fears.", "sources": ["WoWForeverBuilds", "Forever Battlegrounds (Rag)"]}
+     ]
+    }
+   }
+  },
+  "warlock": {
+   "checked": "2026-12-07",
+   "client": "1.60.1.71309",
+   "hotfixes": [],
+   "hotfix_verdict": "No hotfix since the sources were written changes a warlock talent (the 2026-12-04 tuning touched none; talentsforever.com's export of 2026-12-05 matches our trees), so no build is marked.",
+   "index_note": "Wowhead (Zephan)'s Tri-spec (16/24/11) lands on no page of its own: it is shown on Demonology. Its trees are Affliction-Demonology's, but it is built for Shadow Bolts and Shadowburn, not for the drains.",
+   "not_read": [
+    "WoWForeverBuilds' \"The Tank 21/21/9 Soul Link\" hybrid (2026-10-10): its own calculator holds 37 of 51 points (7/21/9, made with older talent data), so there is no full build to count.",
+    "Skill-Capped: one warlock PvP guide (Demonology). Mobalytics: one (Destruction). RankedBoost: one warlock PvP page (Destruction).",
+    "Reddit and aotc.gg: closed to our tools."
+   ],
+   "common_reasons": [
+    {"talents": ["Bane"], "why": "Faster Shadow Bolt, Immolate and Incinerate casts.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Cataclysm"], "why": "Cheaper Destruction spells.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Decimation"], "why": "Soul Fire far sooner, and harder Shadow Bolts on a target in kill range.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Demonic Brand"], "why": "Searing Pain brands the target for extra hits from your demon.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Demonic Energies"], "why": "Your spells heal your demon; Life Tap fills its mana.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Demonic Sacrifice"], "why": "Sacrifice the demon for a buff that depends on which it was.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Destructive Reach"], "why": "20% more range on Destruction spells.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Grim Reach"], "why": "20% more range on Affliction spells.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Fel Domination"], "why": "Summon a new demon fast.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Bane of Agony"], "why": "A stronger Bane of Agony.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Corruption"], "why": "An instant, harder Corruption.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Health Funnel"], "why": "A stronger, cheaper Health Funnel to keep the demon alive.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Life Tap"], "why": "More mana from Life Tap.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Sayaad"], "why": "A longer Seduction from the Succubus or Incubus.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Voidwalker"], "why": "A stronger Voidwalker: Sacrifice shields you for more.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Master Summoner"], "why": "Summon demons faster and cheaper.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Nightfall"], "why": "Corruption and the drains can make the next Shadow Bolt instant.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Pandemic"], "why": "Harder crits from the dots and the drains.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Soul Siphon"], "why": "Harder drains and Wrack for each of your dots on the target.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Unholy Power"], "why": "10% more damage from your demon.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Demonic Aegis"], "why": "A stronger Demon Armor.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Malevolence"], "why": "More crit with Shadow spells.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Molten Skin"], "why": "10% less damage taken.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Intensity"], "why": "Destruction spells keep their cast time when you are hit.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Shadow Bolt"], "why": "Shadow Bolt crits make the target take more Shadow damage.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Fel Concentration"], "why": "Drains and Wrack keep their cast time when you are hit.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Drains"], "why": "Harder Drain Life, Drain Soul and Drain Mana.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Suppression"], "why": "More hit.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Shadow Mastery"], "why": "10% more Shadow damage.", "sources": ["ours, from its tooltip"]}
+   ],
+   "sources": [
+    {"id": "wowhead-aff", "spec": "Affliction", "name": "Wowhead (Zephan)", "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-11", "counted": true, "section": "Best Affliction Warlock PvP Build (SM/SL)", "for": "solo battlegrounds: survive focus without micromanaging the pet", "note": "assumes you are near the 4% PvP hit cap, so few points in Suppression", "link": "https://talentsforever.com/warlock/60/2252002013421105-0050233201201101--12"},
+    {"id": "wowhead-aff-wrack", "spec": "Affliction", "name": "Wowhead (Zephan)", "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-11", "counted": false, "variant": "Wrack and the drains, with Molten Skin and Demonic Aegis: the weakest of the three, the author says, and it needs strong gear", "link": "https://talentsforever.com/warlock/60/00520303131211351-00502-25050001-12"},
+    {"id": "fbg-aff", "spec": "Affliction", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/warlock/affliction/", "kind": "guide", "date": "2026-12-04", "counted": true, "for": "Wrack and an Imp sacrifice", "link": "https://talentsforever.com/warlock/60/05500322133011351-2050203001201--12"},
+    {"id": "fbg-aff-kite", "spec": "Affliction", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/warlock/affliction/", "kind": "guide", "date": "2026-12-04", "counted": false, "variant": "kiter: Molten Skin, Aftermath and Conflagrate from Destruction in place of the Demonology points", "link": "https://talentsforever.com/warlock/60/05500020134011351--20350501031-12"},
+    {"id": "wfb-aff", "spec": "Affliction", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/affliction-warlock-pvp-guide", "kind": "fan", "date": "2026-11-16", "counted": true, "for": "Curse of Exhaustion, Nightfall, Siphon Life and Soul Link drain play", "note": "its calculator says the build was made with an older version of the talent data", "link": "https://talentsforever.com/warlock/60/0252011310421125-2050203221201001--12"},
+    {"id": "damagemeters-aff", "spec": "Affliction", "name": "DamageMeters", "url": "https://damagemeters.com/forever/builds/warlock/60-pvp", "kind": "optimizer", "date": "2026-12-04", "counted": false, "split": "-", "for": "\"Soul Link Drainer\": Soul Link, control and drains", "why_not": "an optimizer (a model, like our duel lab)"},
+    {"id": "skillcapped-demo", "spec": "Demonology", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/demonology-warlock-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": true, "section": "Demonology PvP Build", "note": "no author named; tagged for battlegrounds and duels", "link": "https://talentsforever.com/warlock/60/0052-0052203201201231351-20350001-12"},
+    {"id": "skillcapped-demo-aff", "spec": "Demonology", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/demonology-warlock-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": false, "variant": "Deep Demonology/Affliction: Curse of Exhaustion, Nightfall and the drains in place of Shadowburn and Molten Skin", "link": "https://talentsforever.com/warlock/60/0052031310021-0053203201201221351--12"},
+    {"id": "wowhead-demo", "spec": "Demonology", "name": "Wowhead (Zephan)", "url": "https://www.wowhead.com/forever/guide/classes/warlock/demonology/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-04", "counted": true, "section": "Best Demonology Warlock PvP Build (Demonic Pact/Affliction)", "for": "duels and world PvP: pick the demon that counters each class", "note": "assumes you are near the 4% PvP hit cap, so few points in Suppression", "link": "https://talentsforever.com/warlock/60/0052030313021-0050233201201131151--12"},
+    {"id": "wowhead-demo-sb", "spec": "Demonology", "name": "Wowhead (Zephan)", "url": "https://www.wowhead.com/forever/guide/classes/warlock/demonology/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-04", "counted": false, "variant": "Demonic Pact/Shadowburn: Bane, Molten Skin and Shadowburn from Destruction for burst and a finisher", "link": "https://talentsforever.com/warlock/60/0052-0050233201201131351-00550001-12"},
+    {"id": "wowhead-tri-shown", "spec": "Demonology", "name": "Wowhead (Zephan)", "url": "https://www.wowhead.com/forever/guide/classes/warlock/demonology/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-04", "counted": false, "section": "Best Demonology Warlock PvP Build (Tri-spec)", "why_not": "not counted here: 16 Affliction, 24 Demonology and 11 Destruction points, an Affliction/Demonology split by this project's rule. It is built for battlegrounds as a Soul Link survivor with Bane-boosted Shadow Bolts, Shadowburn and Curse of Exhaustion, and no second source posts it. The [Affliction-Demonology](affliction-demonology.md) page holds the same trees built around Siphon Life and the drains, a different purpose", "link": "https://talentsforever.com/warlock/60/2252000013001-0050203201221231-20530001-12"},
+    {"id": "fbg-demo", "spec": "Demonology", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/warlock/demonology/", "kind": "guide", "date": "2026-12-04", "counted": true, "for": "Soul Link, Demonic Pact and Shadow Bolt", "link": "https://talentsforever.com/warlock/60/-2050203201221011351-0555005-12"},
+    {"id": "fbg-demo-carrier", "spec": "Demonology", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/warlock/demonology/", "kind": "guide", "date": "2026-12-04", "counted": false, "variant": "carrier and anchor: Molten Skin, Aftermath, Intensity and Conflagrate in place of Improved Shadow Bolt and Ruin", "link": "https://talentsforever.com/warlock/60/-2050203201221011351-20350501301-12"},
+    {"id": "wfb-demo", "spec": "Demonology", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/demonology-warlock-pvp-guide", "kind": "fan", "date": "2026-11-16", "counted": true, "note": "its calculator says the build was made with an older version of the talent data", "for": "Improved Felhunter, Soul Link, Master Demonologist and Curse of Exhaustion", "link": "https://talentsforever.com/warlock/60/0052031310001-2054203201201031351--12"},
+    {"id": "wowhead-destro", "spec": "Destruction", "name": "Wowhead (Zephan)", "url": "https://www.wowhead.com/forever/guide/classes/warlock/destruction/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-04", "counted": true, "section": "Best Destruction Warlock PvP Build (SL/Conflagrate)", "for": "survivability with burst, in a group or solo", "note": "assumes you are near the 4% PvP hit cap, so few points in Suppression", "link": "https://talentsforever.com/warlock/60/-1050203201221101-20550551031003-12"},
+    {"id": "wowhead-destro-feldom", "spec": "Destruction", "name": "Wowhead (Zephan)", "url": "https://www.wowhead.com/forever/guide/classes/warlock/destruction/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-04", "counted": false, "variant": "Fel Domination/Destruction: the full Destruction tree to Shadow and Flame and Incinerate, the most burst", "link": "https://talentsforever.com/warlock/60/-0050203201201-2050055133101351-12"},
+    {"id": "wowhead-destro-coex", "spec": "Destruction", "name": "Wowhead (Zephan)", "url": "https://www.wowhead.com/forever/guide/classes/warlock/destruction/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-04", "counted": false, "variant": "Curse of Exhaustion/Destruction: Curse of Exhaustion, Nightfall and an instant Corruption from Affliction", "link": "https://talentsforever.com/warlock/60/2252000013021--2051055103101351-12"},
+    {"id": "fbg-destro", "spec": "Destruction", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/warlock/destruction/", "kind": "guide", "date": "2026-12-04", "counted": true, "for": "Conflagrate burst", "link": "https://talentsforever.com/warlock/60/-2050203201201-0055050133101351-12"},
+    {"id": "fbg-destro-def", "spec": "Destruction", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/warlock/destruction/", "kind": "guide", "date": "2026-12-04", "counted": false, "variant": "defender: Curse of Exhaustion and an instant Corruption from Affliction in place of the Demonology points", "link": "https://talentsforever.com/warlock/60/2550002012001--0055050133101351-12"},
+    {"id": "wfb-destro", "spec": "Destruction", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/destruction-warlock-pvp-guide", "kind": "fan", "date": "2026-11-16", "counted": true, "note": "its calculator says the build was made with an older version of the talent data", "for": "Molten Skin, Aftermath's Conflagrate daze, Pyroclasm stuns and Shadowburn", "link": "https://talentsforever.com/warlock/60/-2050203010201-0055055131121051-12"},
+    {"id": "mobalytics-destro", "spec": "Destruction", "name": "Mobalytics (Saucy722)", "url": "https://mobalytics.gg/wow-forever/classes/destruction-warlock-pvp-guide", "kind": "guide", "date": "2026-12-04", "counted": true, "for": "a Seduction or Soul Fire opener into Shadowburn and Conflagrate", "link": "https://talentsforever.com/warlock/60/0052-00502-2053055133121051-12"},
+    {"id": "rankedboost-destro", "spec": "Destruction", "name": "RankedBoost", "url": "https://rankedboost.com/world-of-warcraft/forever/build/warlock/destruction-pvp/", "kind": "aggregator", "date": "2026-11-28", "counted": true, "note": "talents listed, no calculator link (the link here is ours, from its list)", "link": "https://talentsforever.com/warlock/60/-0050203-0055155133121351-12"},
+    {"id": "skillcapped-slsl", "spec": "Hybrid Affliction/Demonology", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/demonology-warlock-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": true, "section": "SL/SL Build (alternative)", "note": "on the Demonology guide; Siphon Life and Soul Link, filed on the Affliction-Demonology page by this project's rule", "link": "https://talentsforever.com/warlock/60/015203231002113-00522032012012313--12"},
+    {"id": "wowhead-smruin", "spec": "Hybrid Affliction/Destruction", "name": "Wowhead (Zephan)", "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-11", "counted": true, "section": "Best Affliction Warlock PvP Build (SM Ruin)", "for": "burst, with a group that keeps pressure off you", "note": "on the Affliction guide's PvP tabs; Shadow Bolts with Malevolence and Ruin, filed on the Shadow Bolt hybrid page by this project's rule", "link": "https://talentsforever.com/warlock/60/2152002013521104--20500551031-12"}
+   ],
+   "specs": {
+    "Affliction": {
+     "reasons": [
+      {"talents": ["Shadow Mastery"], "why": "The damage core: more Shadow damage from the dots and the drains.", "sources": ["Wowhead (Zephan)", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Soul Link", "Demonic Embrace", "Fel Vitality"], "why": "Survive focus: the demon takes part of the damage, and more Stamina.", "sources": ["Wowhead (Zephan)", "WoWForeverBuilds"]},
+      {"talents": ["Curse of Exhaustion", "Amplify Curse"], "why": "A 30% slow: keep melee away while the dots work.", "sources": ["Wowhead (Zephan)", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Nightfall"], "why": "Corruption's ticks can make the next Shadow Bolt instant.", "sources": ["Wowhead (Zephan)", "WoWForeverBuilds"]},
+      {"talents": ["Improved Corruption"], "why": "An instant Corruption: dot while moving.", "sources": ["Wowhead (Zephan)", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Siphon Life"], "why": "A dot that heals you.", "sources": ["Wowhead (Zephan)", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Wrack"], "why": "While you channel it, Corruption, Siphon Life and Bane of Agony tick twice as fast: have all three up first.", "sources": ["Forever Battlegrounds (Rag)"]},
+      {"talents": ["Demonic Sacrifice"], "why": "Sacrifice the Imp for more damage when you play without a demon.", "sources": ["Forever Battlegrounds (Rag)"]},
+      {"talents": ["Suppression"], "why": "Few points: the sources assume you are near the 4% PvP hit cap.", "sources": ["Wowhead (Zephan)"]},
+      {"talents": ["Fel Concentration", "Improved Drains"], "why": "Drains that are not pushed back, and harder Drain Life and Drain Mana.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]}
+     ]
+    },
+    "Demonology": {
+     "table_note": "Wowhead (Zephan)'s Tri-spec (16/24/11) is in the table but not counted here: an Affliction/Demonology split by this project's rule, built for battlegrounds as a Soul Link survivor with Shadow Bolts and Shadowburn. The [Affliction-Demonology](affliction-demonology.md) page holds the same trees built around Siphon Life and the drains.",
+     "reasons": [
+      {"talents": ["Demonic Pact", "Demonic Sacrifice"], "why": "Keep Demonic Sacrifice's buff with a demon out: 15% more Shadow damage and the demon's control.", "sources": ["Skill-Capped", "Wowhead (Zephan)", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Master Demonologist", "Demonic Knowledge"], "why": "A bonus for you and the demon that depends on the demon: pick the one that counters the class you fight.", "sources": ["Wowhead (Zephan)", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Soul Link", "Demonic Embrace", "Fel Vitality"], "why": "The demon takes part of the damage, and more Stamina.", "sources": ["Skill-Capped", "Wowhead (Zephan)", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Fel Domination"], "why": "Summon a new demon fast when yours dies.", "sources": ["Skill-Capped", "Wowhead (Zephan)"]},
+      {"talents": ["Improved Felhunter"], "why": "Spell Lock sooner: interrupt casters.", "sources": ["Skill-Capped", "Wowhead (Zephan)", "WoWForeverBuilds"]},
+      {"talents": ["Molten Skin", "Shadowburn"], "why": "From Destruction: less damage taken, and an instant finisher.", "sources": ["Skill-Capped"]},
+      {"talents": ["Improved Corruption"], "why": "An instant Corruption.", "sources": ["Skill-Capped", "Wowhead (Zephan)", "WoWForeverBuilds"]},
+      {"talents": ["Curse of Exhaustion", "Amplify Curse"], "why": "A 30% slow.", "sources": ["Wowhead (Zephan)", "WoWForeverBuilds"]},
+      {"talents": ["Fel Concentration", "Improved Drains"], "why": "Drains that are not pushed back; Drain Mana empties casters.", "sources": ["Wowhead (Zephan)"]},
+      {"talents": ["Improved Shadow Bolt", "Ruin"], "why": "Shadow Bolt damage from Destruction.", "sources": ["Forever Battlegrounds (Rag)"]}
+     ]
+    },
+    "Destruction": {
+     "reasons": [
+      {"talents": ["Conflagrate", "Aftermath"], "why": "Burst, and Conflagrate dazes the target.", "sources": ["Wowhead (Zephan)", "Forever Battlegrounds (Rag)", "WoWForeverBuilds", "Mobalytics (Saucy722)"]},
+      {"talents": ["Shadowburn"], "why": "An instant finisher.", "sources": ["Wowhead (Zephan)", "Forever Battlegrounds (Rag)", "WoWForeverBuilds", "Mobalytics (Saucy722)"]},
+      {"talents": ["Ruin", "Agonizing Flames"], "why": "Harder crits from your Destruction spells.", "sources": ["Wowhead (Zephan)", "Forever Battlegrounds (Rag)", "Mobalytics (Saucy722)"]},
+      {"talents": ["Molten Skin"], "why": "Less damage taken.", "sources": ["Wowhead (Zephan)", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Soul Link", "Demonic Embrace", "Fel Vitality", "Demonic Aegis"], "why": "From Demonology: the demon takes part of the damage, and more Stamina.", "sources": ["Wowhead (Zephan)", "WoWForeverBuilds"]},
+      {"talents": ["Shadow and Flame", "Incinerate"], "why": "Shadowburn sets up Shadow and Flame; Incinerate for a target in kill range.", "sources": ["Forever Battlegrounds (Rag)", "Mobalytics (Saucy722)"]},
+      {"talents": ["Pyroclasm"], "why": "Soul Fire, Rain of Fire and Hellfire can stun for 3 seconds.", "sources": ["WoWForeverBuilds", "Mobalytics (Saucy722)"]},
+      {"talents": ["Intensity"], "why": "Finish casts while under attack.", "sources": ["Forever Battlegrounds (Rag)", "Mobalytics (Saucy722)"]},
+      {"talents": ["Fire and Brimstone", "Bane of Havoc"], "why": "Conflagrate crits more often; Bane of Havoc copies part of your damage to a second target.", "sources": ["Wowhead (Zephan)", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Bane"], "why": "Faster Shadow Bolts and Immolates.", "sources": ["Wowhead (Zephan)", "Forever Battlegrounds (Rag)", "WoWForeverBuilds", "Mobalytics (Saucy722)"]}
+     ]
+    },
+    "Hybrid Affliction/Demonology": {
+     "intro": "Siphon Life and Soul Link (\"SL/SL\") with Curse of Exhaustion: Skill-Capped posts it on its Demonology guide as a very good alternative. One source does not make a lead: the page is thin.",
+     "reasons": [
+      {"talents": ["Siphon Life", "Soul Link"], "why": "A dot that heals you, and a demon that takes part of the damage.", "sources": ["Skill-Capped"]},
+      {"talents": ["Curse of Exhaustion", "Amplify Curse"], "why": "A 30% slow, stronger with Amplify Curse.", "sources": ["Skill-Capped"]},
+      {"talents": ["Nightfall"], "why": "Corruption and the drains can make the next Shadow Bolt faster.", "sources": ["Skill-Capped"]},
+      {"talents": ["Demonic Sacrifice"], "why": "Sacrifice the demon for a buff that depends on which it was.", "sources": ["Skill-Capped"]}
+     ]
+    },
+    "Hybrid Affliction/Destruction": {
+     "intro": "Shadow Mastery and Ruin (\"SM/Ruin\"): Wowhead (Zephan) posts it on the Affliction guide for burst with a group that keeps pressure off you. One source does not make a lead: the page is thin.",
+     "reasons": [
+      {"talents": ["Ruin", "Malevolence"], "why": "Burst: harder crits on Shadow Bolt and the Destruction spells.", "sources": ["Wowhead (Zephan)"]},
+      {"talents": ["Conflagrate", "Aftermath"], "why": "Extra burst; every Conflagrate dazes the target and Immolate hits harder.", "sources": ["Wowhead (Zephan)"]},
+      {"talents": ["Shadow Mastery"], "why": "More Shadow damage.", "sources": ["Wowhead (Zephan)"]},
+      {"talents": ["Suppression"], "why": "One point: the author assumes you are near the 4% PvP hit cap.", "sources": ["Wowhead (Zephan)"]}
+     ]
+    }
+   }
+  },
+  "druid": {
+   "checked": "2026-12-07",
+   "client": "1.60.1.71309",
+   "changed_on": "2026-12-04",
+   "changed_talents": ["Thick Hide", "Lacerate", "Natural Reaction"],
+   "hotfixes": [
+    "2026-12-04 (druid tuning): Thick Hide: 3 armor (from 2) for each defense point past five times your level at rank 3, since 2026-12-04. Lacerate: 20% weapon damage a stack (from 10%) since 2026-12-04. Natural Reaction: 10% dodge (from 5%) at rank 5 since 2026-12-04."
+   ],
+   "hotfix_verdict": "The 2026-12-04 tuning strengthened three bear talents: Thick Hide, Lacerate and Natural Reaction. Builds holding one of them are marked when they were written before it. None of them is a talent the cat or caster builds choose between, so the change mostly matters to the bear and flag-carrier builds.",
+   "lab_caveat": "The duel lab still plays the druid's numbers from before the 2026-12-04 tuning (Thick Hide, Lacerate, Natural Reaction); they come in with the December re-pin.",
+   "index_note": "Skill-Capped's Resto Feral Build (11/23/17) lands on no page of its own: it is shown on Restoration.",
+   "not_read": [
+    "WoWForeverBuilds' Balance build (2026-11-15): its calculator was made with older talent data and holds Improved Starfire at 5 of 2 ranks, so there is no legal build to count.",
+    "Mobalytics: no druid PvP guide. RankedBoost: one druid PvP page (Restoration).",
+    "Reddit and aotc.gg: closed to our tools."
+   ],
+   "common_reasons": [
+    {"talents": ["Starlight Wrath"], "why": "Faster Wrath and Starfire, and a cheaper Wrath.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Genesis"], "why": "Dots and HoTs tick 10% harder.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Moonglow"], "why": "Cheaper damage spells.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Moon and Stars"], "why": "A harder Moonfire, and Starfire keeps its cast time when you are hit.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Nature's Majesty"], "why": "More crit with spells and attacks.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Nature's Reach"], "why": "More range on Balance spells, and more hit.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Nature's Splendor"], "why": "Longer Moonfire, Rejuvenation, Regrowth and Insect Swarm.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Starfire"], "why": "Starfire can stun for 3 seconds.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Dreamstate"], "why": "Innervate on someone else gives you its mana too.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Ferocity"], "why": "Cheaper Claw, Rake and bear attacks.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Feral Instinct"], "why": "Harder to see while prowling.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Thick Hide"], "why": "More armor in your forms.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Shredding Attacks"], "why": "A cheaper Shred.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Savage Fury"], "why": "Harder Claw, Rake and Shred.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Sharpened Claws"], "why": "6% more crit in Cat Form and Bear Form.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Predatory Strikes"], "why": "More attack power in your forms.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Lacerate"], "why": "A stacking bleed in Bear Form.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Blood Frenzy"], "why": "Rage from crits in Bear Form, and extra combo points from crits in Cat Form.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Natural Instinct"], "why": "Harder melee crits, and more healing from Intellect.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Natural Reaction"], "why": "More dodge, and Rage when you dodge.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Primal Bite"], "why": "A bear attack.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Nature's Focus"], "why": "Heals and Balance spells keep their cast time when you are hit.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Heart of the Wild"], "why": "More Intellect, and more Stamina in Bear Form or Strength in Cat Form.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Naturalist"], "why": "Faster Healing Touch, and 10% more damage.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Reflection"], "why": "Mana regeneration while casting.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Subtlety"], "why": "Less threat from Nature and Arcane spells.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Gift of Nature"], "why": "10% more healing.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Tranquil Spirit"], "why": "Cheaper Healing Touch.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Rejuvenation"], "why": "A stronger Rejuvenation.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Living Spirit"], "why": "15% more Spirit.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Feral Swiftness"], "why": "Faster in Cat Form, and more dodge in your forms.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Brutal Impact"], "why": "Longer Bash and Pounce stuns, and Bash sooner.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Furor"], "why": "Energy or Rage when you enter a form.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Natural Shapeshifter"], "why": "Cheaper shapeshifts.", "sources": ["ours, from its tooltip"]}
+   ],
+   "sources": [
+    {"id": "fbg-bal", "spec": "Balance", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/druid/balance/", "kind": "guide", "date": "2026-12-02", "counted": true, "for": "Moonkin in battlegrounds", "link": "https://talentsforever.com/druid/60/5532223013221301--50533-12"},
+    {"id": "fbg-bal-solo", "spec": "Balance", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/druid/balance/", "kind": "guide", "date": "2026-12-02", "counted": false, "variant": "solo root-and-nuke: Nature's Swiftness, Swiftmend and Gift of Nature in place of Moonkin Form and Vengeance", "link": "https://talentsforever.com/druid/60/35322231102213--505300300311-12"},
+    {"id": "wowhead-bal", "spec": "Balance", "name": "Wowhead (DrWonder)", "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-26", "counted": true, "section": "Best Balance Druid PvP Build", "for": "keep your distance and control the enemy", "link": "https://talentsforever.com/druid/60/5532220115021301--50533001001-12"},
+    {"id": "skillcapped-restokin", "spec": "Balance", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/restoration-druid-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-29", "counted": true, "section": "Restokin Build", "for": "duels and 1v1s", "note": "on its Restoration guide; 34 Balance points, so on the Balance page by this project's rule", "link": "https://talentsforever.com/druid/60/5532220115011051--50532001001-12"},
+    {"id": "skillcapped-feral", "spec": "Feral Combat", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/feral-druid-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-29", "counted": true, "section": "Feral PvP Build", "note": "no author named; tagged for battlegrounds and duels", "link": "https://talentsforever.com/druid/60/050002-25202002123012125001-05503-12"},
+    {"id": "skillcapped-feral-duel", "spec": "Feral Combat", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/feral-druid-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-29", "counted": false, "variant": "Feral Dueling Build: Shredding Attacks, Lacerate and Swiftmend in place of Shifting Power and the Balance points", "link": "https://talentsforever.com/druid/60/-53202032123112125-55500000001-12"},
+    {"id": "skillcapped-flag", "spec": "Feral Combat", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/feral-druid-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-29", "counted": false, "variant": "Flag Carrier Build (also on its Restoration guide): Thick Hide, Natural Reaction, Nature's Swiftness and Swiftmend", "link": "https://talentsforever.com/druid/60/-052023021220121205-055330010211-12"},
+    {"id": "fbg-feral", "spec": "Feral Combat", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/druid/feral/", "kind": "guide", "date": "2026-12-02", "counted": true, "for": "cat and bear in battlegrounds", "link": "https://talentsforever.com/druid/60/-05202332123012125011-05523-12"},
+    {"id": "fbg-bear", "spec": "Feral Combat", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/druid/feral-tank/", "kind": "guide", "date": "2026-12-02", "counted": false, "variant": "bear in battlegrounds (its Feral tank page): Feral Instinct, Thick Hide, Lacerate and Natural Reaction", "link": "https://talentsforever.com/druid/60/-5523230212310210051-05503-12"},
+    {"id": "fbg-bear-flag", "spec": "Feral Combat", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/druid/feral-tank/", "kind": "guide", "date": "2026-12-02", "counted": false, "variant": "bear flag carrier with Nature's Swiftness and Gift of Nature", "link": "https://talentsforever.com/druid/60/-052023021230021205-355030400001-12"},
+    {"id": "wowhead-feral", "spec": "Feral Combat", "name": "Wowhead (Lexolas)", "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/talent-builds-pve-dps", "kind": "guide", "date": "2026-12-02", "counted": true, "section": "Best Feral Druid PvP Build", "for": "burst, with Swiftmend and mana from Restoration", "link": "https://talentsforever.com/druid/60/-55202002123112124011-05433000001-12"},
+    {"id": "wfb-feral", "spec": "Feral Combat", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/feral-combat-druid-pvp-guide", "kind": "fan", "date": "2026-11-15", "counted": true, "for": "cat with Feral Charge, Predatory Discipline and Rend and Tear, for flag carrying", "note": "its calculator says the build was made with an older version of the talent data", "link": "https://talentsforever.com/druid/60/-50202202123012125-0552300050001-12"},
+    {"id": "damagemeters-feral", "spec": "Feral Combat", "name": "DamageMeters", "url": "https://damagemeters.com/forever/builds/druid/60-pvp", "kind": "optimizer", "date": "2026-12-04", "counted": false, "split": "-", "for": "\"Feral Charge survivalist\": a Feral-Restoration hybrid with stealth openers, interrupts and roots", "why_not": "an optimizer (a model, like our duel lab)"},
+    {"id": "skillcapped-resto", "spec": "Restoration", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/restoration-druid-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-29", "counted": true, "section": "General Purpose Build", "note": "recommended for new players", "link": "https://talentsforever.com/druid/60/4532220110001--505330010311305-12"},
+    {"id": "skillcapped-restoferal-shown", "spec": "Restoration", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/restoration-druid-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-29", "counted": false, "section": "Resto Feral Build", "why_not": "not counted here: 11 Balance, 23 Feral Combat and 17 Restoration points, a Feral Combat/Restoration split by this project's rule, and no second source posts it", "link": "https://talentsforever.com/druid/60/05012201-0520210212201212-05433001001-12"},
+    {"id": "fbg-resto", "spec": "Restoration", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/druid/restoration/", "kind": "guide", "date": "2026-12-02", "counted": true, "for": "battleground healer with Feral Charge", "link": "https://talentsforever.com/druid/60/-052021001-5453305103113051-12"},
+    {"id": "fbg-resto-flag", "spec": "Restoration", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/druid/restoration/", "kind": "guide", "date": "2026-12-02", "counted": false, "variant": "self-healing flag carrier: Thick Hide 3 and Heart of the Wild 5", "link": "https://talentsforever.com/druid/60/-052023001-3552305103113051-12"},
+    {"id": "wfb-resto", "spec": "Restoration", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/guide/restoration-druid-pvp-guide", "kind": "fan", "date": "2026-11-15", "counted": true, "for": "flag carrier and battleground healer with Feral Swiftness and Brutal Impact", "note": "its calculator says the build was made with an older version of the talent data", "link": "https://talentsforever.com/druid/60/-05202302123-5053002113113051-12"},
+    {"id": "rankedboost-resto", "spec": "Restoration", "name": "RankedBoost", "url": "https://rankedboost.com/world-of-warcraft/forever/build/druid/restoration-pvp/", "kind": "aggregator", "date": "2026-11-28", "counted": true, "note": "talents listed, no calculator link (the link here is ours, from its list)", "link": "https://talentsforever.com/druid/60/-052021001-5550325103113051-12"},
+    {"id": "skillcapped-tri", "spec": "Hybrid Balance/Restoration", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/restoration-druid-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-29", "counted": true, "section": "Tri-Spec Build", "for": "the generalist Restoration build, for duels and world PvP", "link": "https://talentsforever.com/druid/60/053222011-052021001-0553300102113-12"},
+    {"id": "wowhead-resto", "spec": "Hybrid Balance/Restoration", "name": "Wowhead (Frankensteak)", "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/talent-builds-pve-healer", "kind": "guide", "date": "2026-11-25", "counted": true, "section": "Best Restoration Druid PvP Build", "for": "survive, kill and control: roots and Insect Swarm, Feral Charge, Nature's Swiftness", "note": "Wowhead's Restoration PvP build; under 30 points in every tree, so on this hybrid's page by this project's rule", "link": "https://talentsforever.com/druid/60/500222311-052021001-555330010011-12"},
+    {"id": "wowhead-tri", "spec": "Hybrid Balance/Restoration", "name": "Wowhead (L0uki)", "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/talent-builds-pve-tank", "kind": "guide", "date": "2026-12-06", "counted": true, "section": "Best Feral Druid PvP Builds (Tri-Spec)", "for": "a versatile all-rounder that outlasts rather than out-bursts", "note": "on Wowhead's Feral tank guide", "link": "https://talentsforever.com/druid/60/053222011-052120001-555330010011-12"}
+   ],
+   "specs": {
+    "Balance": {
+     "reasons": [
+      {"talents": ["Moonkin Form"], "why": "More Arcane and Nature damage and far more armor: the caster can take hits.", "sources": ["Skill-Capped", "Wowhead (DrWonder)", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Overgrowth", "Improved Entangling Roots"], "why": "Entangling Roots holds up to three enemies and is harder to interrupt: keep your distance.", "sources": ["Wowhead (DrWonder)", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Swiftmend", "Bloom"], "why": "Healing to stay alive between casts.", "sources": ["Wowhead (DrWonder)", "Skill-Capped"]},
+      {"talents": ["Natural Shapeshifter"], "why": "Leave Moonkin Form to heal or break a snare, and shift back, for less mana.", "sources": ["Wowhead (DrWonder)", "Skill-Capped", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Insect Swarm"], "why": "An instant dot that also lowers the target's chance to hit.", "sources": ["Skill-Capped", "Wowhead (DrWonder)", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Eclipse", "Nature's Grace", "Vengeance"], "why": "The damage core, the same as for raids.", "sources": ["Wowhead (DrWonder)", "Forever Battlegrounds (Rag)", "Skill-Capped"]},
+      {"talents": ["Nature's Reach"], "why": "More range on Balance spells, and more hit.", "sources": ["Skill-Capped", "Wowhead (DrWonder)", "Forever Battlegrounds (Rag)"]}
+     ]
+    },
+    "Feral Combat": {
+     "reasons": [
+      {"talents": ["Feral Charge"], "why": "Charge in Bear Form to immobilize and interrupt for 4 seconds, or leap behind the target.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds", "Wowhead (Lexolas)"]},
+      {"talents": ["Shifting Power"], "why": "Turn mana into 40 Energy at once: burst, or Energy back after a shift.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "Wowhead (Lexolas)"]},
+      {"talents": ["Furor", "Natural Shapeshifter", "Heart of the Wild", "Naturalist"], "why": "Cheaper shifts with Energy or Rage on entry: shift out to heal or break a root, and back.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "Wowhead (Lexolas)"]},
+      {"talents": ["Leader of the Pack"], "why": "Crit in Cat Form or Bear Form.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Rend and Tear", "Predatory Discipline"], "why": "Bleeds and finishers that hit harder.", "sources": ["WoWForeverBuilds", "Forever Battlegrounds (Rag)", "Wowhead (Lexolas)"]},
+      {"talents": ["Genesis"], "why": "Your bleeds and HoTs tick harder.", "sources": ["Skill-Capped"]},
+      {"talents": ["Swiftmend"], "why": "An instant heal on yourself after a Rejuvenation.", "sources": ["Wowhead (Lexolas)"]}
+     ]
+    },
+    "Restoration": {
+     "table_note": "Skill-Capped's Resto Feral Build (11/23/17) is in the table but not counted here: a Feral Combat/Restoration split by this project's rule, with no second source. Three sources post a 16/11/24 Balance/Restoration build as the all-round Restoration druid: it is on the [Balance/Restoration hybrid](hybrid-balance-restoration.md) page.",
+     "reasons": [
+      {"talents": ["Nature's Swiftness"], "why": "An instant big heal, or an instant Entangling Roots, when it counts.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Swiftmend", "Bloom"], "why": "Instant heals on a target with your HoTs.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Improved Regrowth", "Wild Growth"], "why": "Stronger group and crit heals for battlegrounds.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Feral Charge", "Feral Swiftness", "Brutal Impact"], "why": "From Feral: get away and interrupt in Bear Form, move faster, stun longer.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Insect Swarm", "Nature's Grace"], "why": "From Balance: an instant dot that lowers hit, and faster casts after a crit.", "sources": ["Skill-Capped"]}
+     ]
+    },
+    "Hybrid Balance/Restoration": {
+     "intro": "The all-round druid: Insect Swarm from Balance, Feral Charge from Feral, Nature's Swiftness and Swiftmend from Restoration. Three sources post this 16/11/24 split as a PvP build of its own: Skill-Capped (its generalist Restoration build), Wowhead (Frankensteak)'s Restoration PvP build and Wowhead (L0uki)'s Tri-Spec.",
+     "reasons": [
+      {"talents": ["Insect Swarm"], "why": "An instant dot that also lowers the target's chance to hit.", "sources": ["Skill-Capped", "Wowhead (Frankensteak)", "Wowhead (L0uki)"]},
+      {"talents": ["Feral Charge", "Brutal Impact", "Feral Swiftness"], "why": "Charge in Bear Form to immobilize and interrupt; a longer Bash; faster on foot.", "sources": ["Skill-Capped", "Wowhead (Frankensteak)", "Wowhead (L0uki)"]},
+      {"talents": ["Nature's Swiftness"], "why": "An instant big heal, or an instant Entangling Roots.", "sources": ["Skill-Capped", "Wowhead (Frankensteak)", "Wowhead (L0uki)"]},
+      {"talents": ["Swiftmend", "Bloom"], "why": "Instant healing on yourself.", "sources": ["Skill-Capped", "Wowhead (Frankensteak)", "Wowhead (L0uki)"]},
+      {"talents": ["Improved Entangling Roots"], "why": "Roots that are harder to interrupt.", "sources": ["Wowhead (Frankensteak)"]},
+      {"talents": ["Natural Shapeshifter", "Heart of the Wild", "Furor"], "why": "Cheaper shifts, and Energy or Rage on entering a form.", "sources": ["Skill-Capped", "Wowhead (Frankensteak)", "Wowhead (L0uki)"]}
      ]
     }
    }

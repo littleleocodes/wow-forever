@@ -2169,6 +2169,935 @@
    "gear": null,
    "date": "2026-12-07"
   },
+  "https://talentsforever.com/paladin/60/-50322-25233321221301351-12": {
+   "class": "paladin",
+   "source": "wfb-ret",
+   "split": "0/12/39",
+   "win": 0.628,
+   "win3": 0.6315,
+   "win4": 0.6245,
+   "margin": 0.1715,
+   "by": {
+    "warrior": [
+     0.9667,
+     0.0,
+     0.6074
+    ],
+    "rogue": [
+     0.9833,
+     0.0,
+     0.5924
+    ],
+    "priest": [
+     0.0667,
+     0.0,
+     -0.5953
+    ],
+    "hunter": [
+     0.3208,
+     0.0,
+     -0.0993
+    ],
+    "warlock": [
+     1.0,
+     0.0,
+     0.4417
+    ],
+    "paladin": [
+     0.3042,
+     0.0,
+     -0.2046
+    ],
+    "shaman": [
+     0.6208,
+     0.0,
+     0.1369
+    ],
+    "druid": [
+     0.45,
+     0.0,
+     -0.0195
+    ],
+    "mage": [
+     0.9708,
+     0.0,
+     0.7139
+    ]
+   },
+   "casts": {
+    "Melee": 12.55,
+    "Holy Strike": 4.56,
+    "Judgement": 4.16,
+    "Seal of Command": 1.96,
+    "Holy Light": 1.93,
+    "Flash of Light": 1.55,
+    "Hammer of Justice": 1.43,
+    "Consecration": 1.15,
+    "Repentance": 1.15,
+    "Divine Shield": 0.81,
+    "Cleanse": 0.73,
+    "Blessing of Freedom": 0.53,
+    "Lay on Hands": 0.41,
+    "Hammer of Wrath": 0.37,
+    "Divine Protection": 0.21,
+    "Blessing of Protection": 0.03
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/paladin/60/-503221302-05033321201301351-12": {
+   "class": "paladin",
+   "source": "fbg-ret",
+   "split": "0/18/33",
+   "win": 0.5775,
+   "win3": 0.5847,
+   "win4": 0.5704,
+   "margin": 0.0678,
+   "by": {
+    "warrior": [
+     0.8583,
+     0.0,
+     0.2773
+    ],
+    "rogue": [
+     0.9458,
+     0.0,
+     0.3922
+    ],
+    "priest": [
+     0.2,
+     0.0,
+     -0.3847
+    ],
+    "hunter": [
+     0.3708,
+     0.0,
+     -0.054
+    ],
+    "warlock": [
+     0.9542,
+     0.0,
+     0.3526
+    ],
+    "paladin": [
+     0.4458,
+     0.0,
+     -0.0752
+    ],
+    "shaman": [
+     0.1708,
+     0.0083,
+     -0.1782
+    ],
+    "druid": [
+     0.4167,
+     0.0,
+     -0.1073
+    ],
+    "mage": [
+     0.9,
+     0.0,
+     0.429
+    ]
+   },
+   "casts": {
+    "Melee": 11.79,
+    "Holy Strike": 4.08,
+    "Judgement": 3.2,
+    "Seal of Command": 1.72,
+    "Flash of Light": 1.55,
+    "Hammer of Justice": 1.55,
+    "Consecration": 1.33,
+    "Repentance": 1.17,
+    "Templar's Bulwark": 0.96,
+    "Cleanse": 0.83,
+    "Lay on Hands": 0.6,
+    "Blessing of Freedom": 0.42,
+    "Hammer of Wrath": 0.36,
+    "Holy Light": 0.36,
+    "Divine Protection": 0.15,
+    "Divine Shield": 0.07,
+    "Blessing of Protection": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/paladin/60/-55022132503421031-550000002-12": {
+   "class": "paladin",
+   "source": "fbg-prot-flag",
+   "split": "0/39/12",
+   "win": 0.5199,
+   "win3": 0.5218,
+   "win4": 0.5181,
+   "margin": 0.0157,
+   "by": {
+    "warrior": [
+     1.0,
+     0.0,
+     0.3712
+    ],
+    "rogue": [
+     0.9917,
+     0.0,
+     0.4598
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.8264
+    ],
+    "hunter": [
+     0.4292,
+     0.3125,
+     0.1055
+    ],
+    "warlock": [
+     0.2625,
+     0.0,
+     -0.2124
+    ],
+    "paladin": [
+     0.2458,
+     0.0,
+     -0.2331
+    ],
+    "shaman": [
+     0.2208,
+     0.0,
+     -0.1467
+    ],
+    "druid": [
+     0.7708,
+     0.0,
+     0.2353
+    ],
+    "mage": [
+     0.775,
+     0.0,
+     0.3986
+    ]
+   },
+   "casts": {
+    "Melee": 20.84,
+    "Holy Strike": 7.26,
+    "Shield block": 7.17,
+    "Judgement": 4.03,
+    "Holy Shield": 2.87,
+    "Seal of Fury": 2.28,
+    "Flash of Light": 2.11,
+    "Hammer of Justice": 1.9,
+    "Consecration": 1.12,
+    "Cleanse": 1.11,
+    "Templar's Bulwark": 0.81,
+    "Blessing of Freedom": 0.63,
+    "Lay on Hands": 0.56,
+    "Divine Protection": 0.28,
+    "Hammer of Wrath": 0.28,
+    "Holy Light": 0.19,
+    "Divine Shield": 0.13,
+    "Blessing of Protection": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/paladin/60/05004-503201-05233011201301351-12": {
+   "class": "paladin",
+   "source": "skillcapped-ret",
+   "split": "9/11/31",
+   "win": 0.6398,
+   "win3": 0.6477,
+   "win4": 0.6319,
+   "margin": 0.1223,
+   "by": {
+    "warrior": [
+     0.8458,
+     0.0,
+     0.2645
+    ],
+    "rogue": [
+     0.9583,
+     0.0,
+     0.3812
+    ],
+    "priest": [
+     0.3792,
+     0.0,
+     -0.1753
+    ],
+    "hunter": [
+     0.475,
+     0.0,
+     0.0172
+    ],
+    "warlock": [
+     0.9708,
+     0.0,
+     0.3606
+    ],
+    "paladin": [
+     0.5208,
+     0.0,
+     0.022
+    ],
+    "shaman": [
+     0.3083,
+     0.0,
+     -0.0794
+    ],
+    "druid": [
+     0.4542,
+     0.0,
+     -0.0519
+    ],
+    "mage": [
+     0.9167,
+     0.0,
+     0.4165
+    ]
+   },
+   "casts": {
+    "Melee": 10.59,
+    "Judgement": 3.87,
+    "Holy Strike": 3.73,
+    "Seal of Command": 1.67,
+    "Flash of Light": 1.44,
+    "Hammer of Justice": 1.31,
+    "Consecration": 1.3,
+    "Repentance": 1.16,
+    "Templar's Bulwark": 0.94,
+    "Cleanse": 0.78,
+    "Lay on Hands": 0.52,
+    "Hammer of Wrath": 0.46,
+    "Blessing of Freedom": 0.43,
+    "Holy Light": 0.36,
+    "Divine Protection": 0.08,
+    "Divine Shield": 0.05,
+    "Blessing of Protection": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/paladin/60/050050002-503-50233011201301351-12": {
+   "class": "paladin",
+   "source": "wowhead-ret",
+   "split": "12/8/31",
+   "win": 0.6826,
+   "win3": 0.6843,
+   "win4": 0.681,
+   "margin": 0.2393,
+   "by": {
+    "warrior": [
+     0.9583,
+     0.0,
+     0.5945
+    ],
+    "rogue": [
+     0.9958,
+     0.0,
+     0.6356
+    ],
+    "priest": [
+     0.225,
+     0.0,
+     -0.3453
+    ],
+    "hunter": [
+     0.3542,
+     0.0,
+     -0.1276
+    ],
+    "warlock": [
+     1.0,
+     0.0,
+     0.4766
+    ],
+    "paladin": [
+     0.4042,
+     0.0,
+     -0.105
+    ],
+    "shaman": [
+     0.6583,
+     0.0042,
+     0.1942
+    ],
+    "druid": [
+     0.6125,
+     0.0042,
+     0.1724
+    ],
+    "mage": [
+     0.95,
+     0.0,
+     0.6941
+    ]
+   },
+   "casts": {
+    "Melee": 11.71,
+    "Holy Strike": 4.2,
+    "Judgement": 3.93,
+    "Holy Light": 2.05,
+    "Seal of Command": 1.9,
+    "Flash of Light": 1.37,
+    "Hammer of Justice": 1.37,
+    "Consecration": 1.2,
+    "Repentance": 1.14,
+    "Cleanse": 0.81,
+    "Divine Shield": 0.78,
+    "Hammer of Wrath": 0.51,
+    "Blessing of Freedom": 0.44,
+    "Lay on Hands": 0.36,
+    "Divine Protection": 0.16,
+    "Blessing of Protection": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/paladin/60/4532-05122132513021531--12": {
+   "class": "paladin",
+   "source": "wfb-prot",
+   "split": "14/37/0",
+   "win": 0.7014,
+   "win3": 0.7083,
+   "win4": 0.6944,
+   "margin": 0.1762,
+   "by": {
+    "warrior": [
+     1.0,
+     0.0,
+     0.3475
+    ],
+    "rogue": [
+     1.0,
+     0.0,
+     0.5561
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.7502
+    ],
+    "hunter": [
+     0.8333,
+     0.0833,
+     0.2922
+    ],
+    "warlock": [
+     0.4292,
+     0.0,
+     -0.093
+    ],
+    "paladin": [
+     0.8,
+     0.0,
+     0.2654
+    ],
+    "shaman": [
+     0.5708,
+     0.0,
+     0.1222
+    ],
+    "druid": [
+     0.9583,
+     0.0,
+     0.4704
+    ],
+    "mage": [
+     0.7833,
+     0.0,
+     0.4117
+    ]
+   },
+   "casts": {
+    "Melee": 19.98,
+    "Holy Strike": 7.26,
+    "Shield block": 5.93,
+    "Judgement": 5.19,
+    "Reckoning": 4.2,
+    "Holy Shield": 2.77,
+    "Seal of Fury": 2.14,
+    "Hammer of Justice": 1.84,
+    "Swift Judgement": 1.21,
+    "Cleanse": 1.08,
+    "Flash of Light": 1.0,
+    "Consecration": 0.94,
+    "Templar's Bulwark": 0.85,
+    "Blessing of Freedom": 0.59,
+    "Lay on Hands": 0.54,
+    "Holy Light": 0.5,
+    "Hammer of Wrath": 0.29,
+    "Divine Protection": 0.19,
+    "Divine Shield": 0.11,
+    "Blessing of Protection": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/paladin/60/50025010222101--5023310120130135-12": {
+   "class": "paladin",
+   "source": "wowhead-shockadin",
+   "split": "21/0/30",
+   "win": 0.7053,
+   "win3": 0.7051,
+   "win4": 0.7056,
+   "margin": 0.2417,
+   "by": {
+    "warrior": [
+     0.9708,
+     0.0,
+     0.6002
+    ],
+    "rogue": [
+     0.9958,
+     0.0,
+     0.6089
+    ],
+    "priest": [
+     0.1583,
+     0.0042,
+     -0.481
+    ],
+    "hunter": [
+     0.325,
+     0.0,
+     -0.137
+    ],
+    "warlock": [
+     1.0,
+     0.0,
+     0.4615
+    ],
+    "paladin": [
+     0.525,
+     0.0,
+     0.0217
+    ],
+    "shaman": [
+     0.7958,
+     0.0,
+     0.3056
+    ],
+    "druid": [
+     0.6083,
+     0.0,
+     0.1685
+    ],
+    "mage": [
+     0.9667,
+     0.0,
+     0.6033
+    ]
+   },
+   "casts": {
+    "Melee": 11.98,
+    "Holy Strike": 4.33,
+    "Judgement": 3.89,
+    "Seal of Command": 1.84,
+    "Holy Light": 1.77,
+    "Hammer of Justice": 1.41,
+    "Flash of Light": 1.29,
+    "Repentance": 1.19,
+    "Consecration": 1.14,
+    "Holy Shock": 1.1,
+    "Cleanse": 0.73,
+    "Divine Shield": 0.67,
+    "Hammer of Wrath": 0.47,
+    "Blessing of Freedom": 0.46,
+    "Lay on Hands": 0.37,
+    "Divine Protection": 0.19,
+    "Blessing of Protection": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/paladin/60/503-55022132503321531--12": {
+   "class": "paladin",
+   "source": "fbg-prot",
+   "split": "8/43/0",
+   "win": 0.6296,
+   "win3": 0.6356,
+   "win4": 0.6236,
+   "margin": 0.1146,
+   "by": {
+    "warrior": [
+     0.9917,
+     0.0,
+     0.3411
+    ],
+    "rogue": [
+     1.0,
+     0.0,
+     0.5331
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.788
+    ],
+    "hunter": [
+     0.625,
+     0.1542,
+     0.1683
+    ],
+    "warlock": [
+     0.2333,
+     0.0,
+     -0.2453
+    ],
+    "paladin": [
+     0.5917,
+     0.0,
+     0.0977
+    ],
+    "shaman": [
+     0.5458,
+     0.0042,
+     0.1178
+    ],
+    "druid": [
+     0.9625,
+     0.0,
+     0.448
+    ],
+    "mage": [
+     0.7708,
+     0.0,
+     0.3805
+    ]
+   },
+   "casts": {
+    "Melee": 20.37,
+    "Holy Strike": 7.24,
+    "Shield block": 6.21,
+    "Reckoning": 4.37,
+    "Judgement": 3.74,
+    "Holy Shield": 2.79,
+    "Seal of Fury": 2.05,
+    "Hammer of Justice": 1.8,
+    "Cleanse": 1.09,
+    "Flash of Light": 0.96,
+    "Consecration": 0.95,
+    "Templar's Bulwark": 0.86,
+    "Blessing of Freedom": 0.58,
+    "Lay on Hands": 0.56,
+    "Holy Light": 0.51,
+    "Hammer of Wrath": 0.28,
+    "Divine Protection": 0.24,
+    "Divine Shield": 0.11,
+    "Blessing of Protection": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/paladin/60/50320215022101251-5002-052300002-12": {
+   "class": "paladin",
+   "source": "wowhead-holy",
+   "split": "32/7/12",
+   "win": 0.6178,
+   "win3": 0.6171,
+   "win4": 0.6185,
+   "margin": 0.1052,
+   "by": {
+    "warrior": [
+     0.9292,
+     0.0,
+     0.3926
+    ],
+    "rogue": [
+     0.8958,
+     0.0,
+     0.4686
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.7951
+    ],
+    "hunter": [
+     0.5292,
+     0.1292,
+     0.1083
+    ],
+    "warlock": [
+     1.0,
+     0.0,
+     0.4316
+    ],
+    "paladin": [
+     0.5542,
+     0.0,
+     0.0859
+    ],
+    "shaman": [
+     0.5542,
+     0.0,
+     0.1015
+    ],
+    "druid": [
+     0.1917,
+     0.0,
+     -0.3258
+    ],
+    "mage": [
+     0.9,
+     0.0,
+     0.4783
+    ]
+   },
+   "casts": {
+    "Melee": 15.37,
+    "Holy Strike": 5.49,
+    "Judgement": 5.2,
+    "Holy Shock": 3.12,
+    "Flash of Light": 2.82,
+    "Seal of Righteousness": 2.32,
+    "Holy Light": 2.19,
+    "Hammer of Justice": 1.63,
+    "Divine Favor": 1.13,
+    "Cleanse": 0.92,
+    "Divine Shield": 0.76,
+    "Blessing of Freedom": 0.56,
+    "Lay on Hands": 0.52,
+    "Holy Shock (heal)": 0.4,
+    "Divine Protection": 0.31,
+    "Hammer of Wrath": 0.13,
+    "Blessing of Protection": 0.04
+   },
+   "gear": "melee",
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/paladin/60/50320215022101251-5002-550000002-12": {
+   "class": "paladin",
+   "source": "fbg-holy-mobile",
+   "split": "32/7/12",
+   "win": 0.5755,
+   "win3": 0.5745,
+   "win4": 0.5764,
+   "margin": 0.0574,
+   "by": {
+    "warrior": [
+     0.8958,
+     0.0,
+     0.3803
+    ],
+    "rogue": [
+     0.9083,
+     0.0,
+     0.4774
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.8387
+    ],
+    "hunter": [
+     0.4417,
+     0.1125,
+     0.023
+    ],
+    "warlock": [
+     1.0,
+     0.0,
+     0.4815
+    ],
+    "paladin": [
+     0.4083,
+     0.0,
+     -0.051
+    ],
+    "shaman": [
+     0.4708,
+     0.0,
+     0.0387
+    ],
+    "druid": [
+     0.075,
+     0.0,
+     -0.4769
+    ],
+    "mage": [
+     0.9708,
+     0.0,
+     0.5287
+    ]
+   },
+   "casts": {
+    "Melee": 16.02,
+    "Holy Strike": 5.79,
+    "Judgement": 4.6,
+    "Holy Shock": 3.13,
+    "Flash of Light": 3.0,
+    "Seal of Righteousness": 2.38,
+    "Holy Light": 2.29,
+    "Hammer of Justice": 1.67,
+    "Divine Favor": 1.14,
+    "Cleanse": 0.97,
+    "Divine Shield": 0.78,
+    "Lay on Hands": 0.56,
+    "Blessing of Freedom": 0.54,
+    "Holy Shock (heal)": 0.43,
+    "Divine Protection": 0.34,
+    "Hammer of Wrath": 0.08,
+    "Blessing of Protection": 0.05
+   },
+   "gear": "melee",
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/paladin/60/50320215022101251-501221305--12": {
+   "class": "paladin",
+   "source": "fbg-holy",
+   "split": "32/19/0",
+   "win": 0.4882,
+   "win3": 0.4981,
+   "win4": 0.4782,
+   "margin": 0.0047,
+   "by": {
+    "warrior": [
+     0.2875,
+     0.0,
+     -0.0329
+    ],
+    "rogue": [
+     0.9292,
+     0.0,
+     0.39
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.6324
+    ],
+    "hunter": [
+     0.5625,
+     0.0917,
+     0.094
+    ],
+    "warlock": [
+     0.975,
+     0.0,
+     0.4081
+    ],
+    "paladin": [
+     0.4333,
+     0.0,
+     -0.1008
+    ],
+    "shaman": [
+     0.2333,
+     0.0,
+     -0.1584
+    ],
+    "druid": [
+     0.0833,
+     0.0042,
+     -0.4983
+    ],
+    "mage": [
+     0.9792,
+     0.0,
+     0.6484
+    ]
+   },
+   "casts": {
+    "Melee": 14.8,
+    "Holy Strike": 5.26,
+    "Judgement": 4.15,
+    "Holy Shock": 2.74,
+    "Flash of Light": 2.11,
+    "Seal of Righteousness": 2.07,
+    "Hammer of Justice": 1.84,
+    "Holy Light": 1.18,
+    "Divine Favor": 1.12,
+    "Cleanse": 1.01,
+    "Templar's Bulwark": 0.9,
+    "Holy Shock (heal)": 0.76,
+    "Lay on Hands": 0.67,
+    "Blessing of Freedom": 0.46,
+    "Divine Protection": 0.25,
+    "Hammer of Wrath": 0.13,
+    "Divine Shield": 0.09,
+    "Blessing of Protection": 0.02
+   },
+   "gear": "melee",
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/paladin/60/50320215222001251-53022030003--12": {
+   "class": "paladin",
+   "source": "wfb-holy",
+   "split": "33/18/0",
+   "win": 0.5354,
+   "win3": 0.5417,
+   "win4": 0.5292,
+   "margin": 0.0096,
+   "by": {
+    "warrior": [
+     0.8708,
+     0.0,
+     0.3061
+    ],
+    "rogue": [
+     0.8958,
+     0.0,
+     0.4276
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.8445
+    ],
+    "hunter": [
+     0.4792,
+     0.0208,
+     0.0184
+    ],
+    "warlock": [
+     0.9875,
+     0.0,
+     0.5175
+    ],
+    "paladin": [
+     0.2917,
+     0.0,
+     -0.1911
+    ],
+    "shaman": [
+     0.3833,
+     0.0,
+     -0.0358
+    ],
+    "druid": [
+     0.025,
+     0.0,
+     -0.5711
+    ],
+    "mage": [
+     0.9417,
+     0.0,
+     0.5164
+    ]
+   },
+   "casts": {
+    "Melee": 16.13,
+    "Holy Strike": 5.85,
+    "Judgement": 4.18,
+    "Holy Shock": 2.88,
+    "Flash of Light": 2.84,
+    "Holy Light": 2.18,
+    "Seal of Righteousness": 2.17,
+    "Hammer of Justice": 1.99,
+    "Divine Favor": 1.14,
+    "Cleanse": 1.06,
+    "Divine Shield": 0.78,
+    "Lay on Hands": 0.63,
+    "Blessing of Freedom": 0.45,
+    "Divine Protection": 0.4,
+    "Holy Shock (heal)": 0.36,
+    "Hammer of Wrath": 0.13,
+    "Blessing of Protection": 0.05
+   },
+   "gear": "melee",
+   "date": "2026-12-07"
+  },
   "https://talentsforever.com/priest/60/00500322130101-30255131030111331--12": {
    "class": "priest",
    "source": "wfb-holy",
@@ -4498,6 +5427,1158 @@
     "Gouge": 0.28,
     "Preparation": 0.25,
     "Ambush": 0.05
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/shaman/60/-0512300131012-0530523315003101-12": {
+   "class": "shaman",
+   "source": "wowhead-enh-sustain",
+   "split": "0/19/32",
+   "win": 0.5875,
+   "win3": 0.5861,
+   "win4": 0.5889,
+   "margin": 0.1666,
+   "by": {
+    "warrior": [
+     0.2625,
+     0.0,
+     -0.1055
+    ],
+    "rogue": [
+     0.6125,
+     0.0125,
+     0.1258
+    ],
+    "priest": [
+     0.1875,
+     0.0,
+     -0.2864
+    ],
+    "hunter": [
+     0.0625,
+     0.0083,
+     -0.5352
+    ],
+    "warlock": [
+     1.0,
+     0.0,
+     0.6646
+    ],
+    "paladin": [
+     0.9167,
+     0.0,
+     0.4786
+    ],
+    "shaman": [
+     0.5333,
+     0.0,
+     0.1146
+    ],
+    "druid": [
+     0.775,
+     0.0,
+     0.3994
+    ],
+    "mage": [
+     0.925,
+     0.0,
+     0.6408
+    ]
+   },
+   "casts": {
+    "Melee": 7.44,
+    "Windfury": 3.48,
+    "Earth Shock": 3.06,
+    "Stormstrike": 3.05,
+    "Riptide": 2.23,
+    "Lightning Shield": 1.48,
+    "Searing Totem": 1.05,
+    "Healing Wave": 1.03,
+    "Grounding Totem": 1.03,
+    "Tremor Totem": 0.93,
+    "Ghost Wolf": 0.91,
+    "Water Shield": 0.58,
+    "Nature's Swiftness": 0.56,
+    "Purge": 0.47,
+    "Fire Nova": 0.43,
+    "Frost Shock": 0.36,
+    "Lesser Healing Wave": 0.32,
+    "Lightning Bolt": 0.15
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/shaman/60/-0532-5530503315013151-12": {
+   "class": "shaman",
+   "source": "fbg-resto",
+   "split": "0/10/41",
+   "win": 0.4877,
+   "win3": 0.4801,
+   "win4": 0.4954,
+   "margin": 0.0831,
+   "by": {
+    "warrior": [
+     0.1,
+     0.0042,
+     -0.1423
+    ],
+    "rogue": [
+     0.3792,
+     0.0042,
+     0.0183
+    ],
+    "priest": [
+     0.0333,
+     0.0,
+     -0.6038
+    ],
+    "hunter": [
+     0.3167,
+     0.0042,
+     -0.139
+    ],
+    "warlock": [
+     0.9917,
+     0.0,
+     0.5624
+    ],
+    "paladin": [
+     0.6958,
+     0.0,
+     0.2606
+    ],
+    "shaman": [
+     0.2875,
+     0.0,
+     -0.0661
+    ],
+    "druid": [
+     0.5833,
+     0.0,
+     0.1669
+    ],
+    "mage": [
+     0.9333,
+     0.0,
+     0.7027
+    ]
+   },
+   "casts": {
+    "Melee": 9.94,
+    "Windfury": 3.41,
+    "Earth Shock": 3.39,
+    "Riptide": 3.09,
+    "Healing Wave": 1.42,
+    "Grounding Totem": 1.41,
+    "Lightning Shield": 1.38,
+    "Water Shield": 1.2,
+    "Searing Totem": 1.04,
+    "Tremor Totem": 0.92,
+    "Mana Tide Totem": 0.9,
+    "Nature's Swiftness": 0.69,
+    "Lightning Bolt": 0.67,
+    "Lesser Healing Wave": 0.63,
+    "Frost Shock": 0.62,
+    "Purge": 0.61,
+    "Fire Nova": 0.48
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/shaman/60/-2252000130002-3530300315013151-12": {
+   "class": "shaman",
+   "source": "wfb-resto",
+   "split": "0/17/34",
+   "win": 0.612,
+   "win3": 0.6097,
+   "win4": 0.6144,
+   "margin": 0.2471,
+   "by": {
+    "warrior": [
+     0.1833,
+     0.0083,
+     -0.0962
+    ],
+    "rogue": [
+     0.5208,
+     0.0208,
+     0.097
+    ],
+    "priest": [
+     0.1542,
+     0.0,
+     -0.3774
+    ],
+    "hunter": [
+     0.2333,
+     0.0042,
+     -0.2604
+    ],
+    "warlock": [
+     1.0,
+     0.0,
+     0.7239
+    ],
+    "paladin": [
+     0.975,
+     0.0,
+     0.6654
+    ],
+    "shaman": [
+     0.6,
+     0.0042,
+     0.1853
+    ],
+    "druid": [
+     0.8917,
+     0.0,
+     0.53
+    ],
+    "mage": [
+     0.9292,
+     0.0,
+     0.778
+    ]
+   },
+   "casts": {
+    "Melee": 9.66,
+    "Earth Shock": 4.46,
+    "Windfury": 3.37,
+    "Riptide": 2.77,
+    "Lightning Shield": 1.6,
+    "Healing Wave": 1.54,
+    "Tremor Totem": 1.29,
+    "Grounding Totem": 1.28,
+    "Searing Totem": 1.07,
+    "Ghost Wolf": 0.99,
+    "Water Shield": 0.78,
+    "Mana Tide Totem": 0.74,
+    "Fire Nova": 0.65,
+    "Purge": 0.62,
+    "Nature's Swiftness": 0.59,
+    "Frost Shock": 0.58,
+    "Lesser Healing Wave": 0.47,
+    "Lightning Bolt": 0.16
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/shaman/60/-2552000100002-5330003315013151-12": {
+   "class": "shaman",
+   "source": "wowhead-resto",
+   "split": "0/17/34",
+   "win": 0.5903,
+   "win3": 0.5866,
+   "win4": 0.594,
+   "margin": 0.2278,
+   "by": {
+    "warrior": [
+     0.1792,
+     0.0167,
+     -0.0933
+    ],
+    "rogue": [
+     0.4083,
+     0.0083,
+     0.0296
+    ],
+    "priest": [
+     0.1417,
+     0.0,
+     -0.3536
+    ],
+    "hunter": [
+     0.2,
+     0.0042,
+     -0.293
+    ],
+    "warlock": [
+     1.0,
+     0.0,
+     0.7233
+    ],
+    "paladin": [
+     0.9792,
+     0.0,
+     0.6417
+    ],
+    "shaman": [
+     0.5625,
+     0.0042,
+     0.1401
+    ],
+    "druid": [
+     0.8833,
+     0.0,
+     0.5157
+    ],
+    "mage": [
+     0.925,
+     0.0,
+     0.7709
+    ]
+   },
+   "casts": {
+    "Melee": 9.63,
+    "Earth Shock": 4.46,
+    "Windfury": 3.28,
+    "Riptide": 2.73,
+    "Lightning Shield": 1.59,
+    "Healing Wave": 1.54,
+    "Grounding Totem": 1.29,
+    "Tremor Totem": 1.26,
+    "Searing Totem": 1.06,
+    "Ghost Wolf": 0.96,
+    "Water Shield": 0.8,
+    "Mana Tide Totem": 0.75,
+    "Purge": 0.63,
+    "Fire Nova": 0.63,
+    "Nature's Swiftness": 0.6,
+    "Frost Shock": 0.57,
+    "Lesser Healing Wave": 0.45,
+    "Lightning Bolt": 0.18
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/shaman/60/05050001-054030310051212251-05-12": {
+   "class": "shaman",
+   "source": "skillcapped-enh",
+   "split": "11/35/5",
+   "win": 0.5493,
+   "win3": 0.5412,
+   "win4": 0.5574,
+   "margin": 0.0759,
+   "by": {
+    "warrior": [
+     0.225,
+     0.0292,
+     -0.1058
+    ],
+    "rogue": [
+     0.5083,
+     0.0083,
+     0.0821
+    ],
+    "priest": [
+     0.6375,
+     0.0,
+     0.0941
+    ],
+    "hunter": [
+     0.0125,
+     0.0,
+     -0.564
+    ],
+    "warlock": [
+     0.9875,
+     0.0,
+     0.5047
+    ],
+    "paladin": [
+     0.6,
+     0.0,
+     0.0279
+    ],
+    "shaman": [
+     0.4958,
+     0.0042,
+     -0.0146
+    ],
+    "druid": [
+     0.9708,
+     0.0,
+     0.6113
+    ],
+    "mage": [
+     0.4333,
+     0.0,
+     -0.0525
+    ]
+   },
+   "casts": {
+    "Melee": 5.66,
+    "Windfury": 2.49,
+    "Earth Shock": 2.42,
+    "Stormstrike": 2.28,
+    "Lightning Shield": 1.34,
+    "Searing Totem": 1.07,
+    "Tremor Totem": 0.87,
+    "Ghost Wolf": 0.82,
+    "Grounding Totem": 0.78,
+    "Lesser Healing Wave": 0.6,
+    "Lightning Bolt": 0.57,
+    "Purge": 0.42,
+    "Fire Nova": 0.38,
+    "Frost Shock": 0.37,
+    "Healing Wave": 0.03
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/shaman/60/050530120312134--05300213140101-12": {
+   "class": "shaman",
+   "source": "wowhead-ele-resto",
+   "split": "30/0/21",
+   "win": 0.4505,
+   "win3": 0.45,
+   "win4": 0.4509,
+   "margin": -0.0344,
+   "by": {
+    "warrior": [
+     0.2292,
+     0.0083,
+     -0.1695
+    ],
+    "rogue": [
+     0.8833,
+     0.0,
+     0.3142
+    ],
+    "priest": [
+     0.0292,
+     0.0,
+     -0.535
+    ],
+    "hunter": [
+     0.0083,
+     0.0042,
+     -0.4519
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.5776
+    ],
+    "paladin": [
+     0.5417,
+     0.0042,
+     -0.0021
+    ],
+    "shaman": [
+     0.4708,
+     0.0125,
+     0.0378
+    ],
+    "druid": [
+     0.8875,
+     0.0,
+     0.569
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.5221
+    ]
+   },
+   "casts": {
+    "Lightning Bolt": 2.8,
+    "Melee": 2.39,
+    "Searing Totem": 1.95,
+    "Frost Shock": 1.54,
+    "Earth Shock": 1.28,
+    "Lightning Shield": 1.27,
+    "Grounding Totem": 1.12,
+    "Earthbind Totem": 1.04,
+    "Lesser Healing Wave": 0.88,
+    "Nature's Swiftness": 0.88,
+    "Flame Shock": 0.76,
+    "Windfury": 0.72,
+    "Healing Wave": 0.69,
+    "Fire Nova": 0.57,
+    "Mana Tide Totem": 0.5,
+    "Purge": 0.46,
+    "Tremor Totem": 0.44,
+    "Water Shield": 0.29,
+    "Chain Lightning": 0.23
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/shaman/60/0505301303121351-2522000130012--12": {
+   "class": "shaman",
+   "source": "wowhead-ele",
+   "split": "33/18/0",
+   "win": 0.2113,
+   "win3": 0.2042,
+   "win4": 0.2185,
+   "margin": -0.2817,
+   "by": {
+    "warrior": [
+     0.0792,
+     0.0042,
+     -0.2912
+    ],
+    "rogue": [
+     0.4833,
+     0.0042,
+     -0.0493
+    ],
+    "priest": [
+     0.0125,
+     0.0,
+     -0.58
+    ],
+    "hunter": [
+     0.0,
+     0.0,
+     -0.6376
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.6409
+    ],
+    "paladin": [
+     0.1292,
+     0.0,
+     -0.3517
+    ],
+    "shaman": [
+     0.0167,
+     0.8583,
+     -0.0651
+    ],
+    "druid": [
+     0.275,
+     0.0,
+     -0.3242
+    ],
+    "mage": [
+     0.8417,
+     0.0,
+     0.3572
+    ]
+   },
+   "casts": {
+    "Searing Totem": 1.75,
+    "Melee": 1.52,
+    "Lightning Shield": 1.27,
+    "Lightning Bolt": 1.2,
+    "Earth Shock": 1.16,
+    "Frost Shock": 1.15,
+    "Earthbind Totem": 0.91,
+    "Lesser Healing Wave": 0.86,
+    "Grounding Totem": 0.83,
+    "Lightning Mastery": 0.67,
+    "Ghost Wolf": 0.6,
+    "Tremor Totem": 0.46,
+    "Purge": 0.45,
+    "Windfury": 0.45,
+    "Fire Nova": 0.37,
+    "Flame Shock": 0.36,
+    "Healing Wave": 0.06
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/shaman/60/052-055030313551212251--12": {
+   "class": "shaman",
+   "source": "fbg-enh",
+   "split": "7/44/0",
+   "win": 0.5157,
+   "win3": 0.5102,
+   "win4": 0.5213,
+   "margin": 0.0246,
+   "by": {
+    "warrior": [
+     0.2167,
+     0.0125,
+     -0.094
+    ],
+    "rogue": [
+     0.5375,
+     0.025,
+     0.095
+    ],
+    "priest": [
+     0.3125,
+     0.0,
+     -0.1845
+    ],
+    "hunter": [
+     0.0292,
+     0.0,
+     -0.5186
+    ],
+    "warlock": [
+     0.7375,
+     0.0,
+     0.1568
+    ],
+    "paladin": [
+     0.7292,
+     0.0,
+     0.0965
+    ],
+    "shaman": [
+     0.4958,
+     0.0083,
+     -0.0133
+    ],
+    "druid": [
+     0.9625,
+     0.0,
+     0.5716
+    ],
+    "mage": [
+     0.5708,
+     0.0042,
+     0.0623
+    ]
+   },
+   "casts": {
+    "Melee": 6.49,
+    "Stormstrike": 2.81,
+    "Windfury": 2.74,
+    "Earth Shock": 2.36,
+    "Lightning Shield": 1.42,
+    "Searing Totem": 1.06,
+    "Ghost Wolf": 0.87,
+    "Tremor Totem": 0.86,
+    "Grounding Totem": 0.82,
+    "Lesser Healing Wave": 0.72,
+    "Lightning Bolt": 0.65,
+    "Purge": 0.45,
+    "Frost Shock": 0.37,
+    "Fire Nova": 0.37,
+    "Healing Wave": 0.04
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/shaman/60/05350310001-2502300130212122-050002-12": {
+   "class": "shaman",
+   "source": "wowhead-enh-control",
+   "split": "18/26/7",
+   "win": 0.4495,
+   "win3": 0.4463,
+   "win4": 0.4528,
+   "margin": -0.0647,
+   "by": {
+    "warrior": [
+     0.2958,
+     0.025,
+     -0.0639
+    ],
+    "rogue": [
+     0.5333,
+     0.0042,
+     0.0788
+    ],
+    "priest": [
+     0.0875,
+     0.0,
+     -0.5401
+    ],
+    "hunter": [
+     0.0375,
+     0.0,
+     -0.5267
+    ],
+    "warlock": [
+     0.7167,
+     0.0042,
+     0.0783
+    ],
+    "paladin": [
+     0.65,
+     0.0042,
+     0.0317
+    ],
+    "shaman": [
+     0.3542,
+     0.0083,
+     -0.1177
+    ],
+    "druid": [
+     0.8958,
+     0.0,
+     0.4836
+    ],
+    "mage": [
+     0.4458,
+     0.0,
+     -0.0768
+    ]
+   },
+   "casts": {
+    "Melee": 5.29,
+    "Stormstrike": 2.58,
+    "Windfury": 2.48,
+    "Earth Shock": 2.46,
+    "Lightning Shield": 1.39,
+    "Searing Totem": 1.28,
+    "Grounding Totem": 0.94,
+    "Ghost Wolf": 0.93,
+    "Lesser Healing Wave": 0.75,
+    "Earthbind Totem": 0.68,
+    "Tremor Totem": 0.56,
+    "Fire Nova": 0.45,
+    "Purge": 0.43,
+    "Frost Shock": 0.35,
+    "Stoneclaw Totem": 0.13,
+    "Lightning Bolt": 0.13,
+    "Healing Wave": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/shaman/60/1500331303121341-2552000103002--12": {
+   "class": "shaman",
+   "source": "rankedboost-ele",
+   "split": "31/20/0",
+   "win": 0.2213,
+   "win3": 0.2231,
+   "win4": 0.2194,
+   "margin": -0.2732,
+   "by": {
+    "warrior": [
+     0.0792,
+     0.0042,
+     -0.3057
+    ],
+    "rogue": [
+     0.5542,
+     0.0167,
+     -0.0157
+    ],
+    "priest": [
+     0.0083,
+     0.0,
+     -0.6636
+    ],
+    "hunter": [
+     0.0,
+     0.0,
+     -0.6062
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.6223
+    ],
+    "paladin": [
+     0.1458,
+     0.0,
+     -0.3464
+    ],
+    "shaman": [
+     0.0125,
+     0.8625,
+     -0.0609
+    ],
+    "druid": [
+     0.3125,
+     0.0,
+     -0.2831
+    ],
+    "mage": [
+     0.8958,
+     0.0,
+     0.4658
+    ]
+   },
+   "casts": {
+    "Searing Totem": 1.86,
+    "Melee": 1.52,
+    "Lightning Bolt": 1.3,
+    "Lightning Shield": 1.28,
+    "Frost Shock": 1.13,
+    "Earth Shock": 1.08,
+    "Earthbind Totem": 0.91,
+    "Lesser Healing Wave": 0.88,
+    "Grounding Totem": 0.85,
+    "Lightning Mastery": 0.67,
+    "Ghost Wolf": 0.63,
+    "Tremor Totem": 0.46,
+    "Windfury": 0.44,
+    "Purge": 0.42,
+    "Fire Nova": 0.39,
+    "Flame Shock": 0.32,
+    "Healing Wave": 0.06
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/shaman/60/4503331323121351-25120001--12": {
+   "class": "shaman",
+   "source": "fbg-ele-defender",
+   "split": "40/11/0",
+   "win": 0.412,
+   "win3": 0.4056,
+   "win4": 0.4185,
+   "margin": -0.1049,
+   "by": {
+    "warrior": [
+     0.0833,
+     0.0,
+     -0.293
+    ],
+    "rogue": [
+     0.6792,
+     0.0125,
+     0.1049
+    ],
+    "priest": [
+     0.0375,
+     0.0,
+     -0.5709
+    ],
+    "hunter": [
+     0.0,
+     0.0,
+     -0.6357
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.604
+    ],
+    "paladin": [
+     0.4458,
+     0.0,
+     -0.086
+    ],
+    "shaman": [
+     0.5458,
+     0.025,
+     0.0657
+    ],
+    "druid": [
+     0.9667,
+     0.0,
+     0.6952
+    ],
+    "mage": [
+     0.8917,
+     0.0,
+     0.3568
+    ]
+   },
+   "casts": {
+    "Lightning Bolt": 2.12,
+    "Melee": 1.79,
+    "Searing Totem": 1.78,
+    "Earth Shock": 1.3,
+    "Lightning Shield": 1.26,
+    "Frost Shock": 1.17,
+    "Grounding Totem": 1.02,
+    "Lightning Mastery": 0.93,
+    "Earthbind Totem": 0.85,
+    "Lesser Healing Wave": 0.68,
+    "Fire Nova": 0.67,
+    "Windfury": 0.51,
+    "Flame Shock": 0.45,
+    "Tremor Totem": 0.44,
+    "Purge": 0.43,
+    "Healing Wave": 0.06
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/shaman/60/4505331303121351-05500001--12": {
+   "class": "shaman",
+   "source": "fbg-ele",
+   "split": "40/11/0",
+   "win": 0.4058,
+   "win3": 0.4088,
+   "win4": 0.4028,
+   "margin": -0.1028,
+   "by": {
+    "warrior": [
+     0.0875,
+     0.0083,
+     -0.2725
+    ],
+    "rogue": [
+     0.7375,
+     0.0042,
+     0.1391
+    ],
+    "priest": [
+     0.0083,
+     0.0042,
+     -0.5634
+    ],
+    "hunter": [
+     0.0,
+     0.0,
+     -0.6346
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.6115
+    ],
+    "paladin": [
+     0.4667,
+     0.0042,
+     -0.0829
+    ],
+    "shaman": [
+     0.55,
+     0.0167,
+     0.0866
+    ],
+    "druid": [
+     0.9583,
+     0.0,
+     0.6737
+    ],
+    "mage": [
+     0.8708,
+     0.0,
+     0.375
+    ]
+   },
+   "casts": {
+    "Lightning Bolt": 1.87,
+    "Melee": 1.7,
+    "Searing Totem": 1.62,
+    "Earth Shock": 1.28,
+    "Frost Shock": 1.25,
+    "Lightning Shield": 1.24,
+    "Lightning Mastery": 0.93,
+    "Grounding Totem": 0.81,
+    "Earthbind Totem": 0.69,
+    "Lesser Healing Wave": 0.66,
+    "Fire Nova": 0.64,
+    "Windfury": 0.5,
+    "Tremor Totem": 0.44,
+    "Purge": 0.43,
+    "Flame Shock": 0.38,
+    "Healing Wave": 0.06
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/shaman/60/5502-055230310251202251--12": {
+   "class": "shaman",
+   "source": "wfb-enh",
+   "split": "12/39/0",
+   "win": 0.4613,
+   "win3": 0.4551,
+   "win4": 0.4676,
+   "margin": -0.0085,
+   "by": {
+    "warrior": [
+     0.2417,
+     0.0083,
+     -0.1184
+    ],
+    "rogue": [
+     0.3208,
+     0.0208,
+     -0.0087
+    ],
+    "priest": [
+     0.4208,
+     0.0,
+     -0.0615
+    ],
+    "hunter": [
+     0.0167,
+     0.0042,
+     -0.5334
+    ],
+    "warlock": [
+     0.875,
+     0.0,
+     0.341
+    ],
+    "paladin": [
+     0.6,
+     0.0,
+     0.0076
+    ],
+    "shaman": [
+     0.3292,
+     0.0125,
+     -0.1471
+    ],
+    "druid": [
+     0.9083,
+     0.0,
+     0.5279
+    ],
+    "mage": [
+     0.3833,
+     0.0,
+     -0.1399
+    ]
+   },
+   "casts": {
+    "Melee": 6.03,
+    "Windfury": 2.51,
+    "Earth Shock": 2.44,
+    "Stormstrike": 2.31,
+    "Lightning Shield": 1.39,
+    "Searing Totem": 1.07,
+    "Grounding Totem": 0.89,
+    "Tremor Totem": 0.88,
+    "Ghost Wolf": 0.79,
+    "Lesser Healing Wave": 0.72,
+    "Lightning Bolt": 0.59,
+    "Purge": 0.44,
+    "Fire Nova": 0.42,
+    "Frost Shock": 0.4,
+    "Healing Wave": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/shaman/60/55020003001-2532303135012122--12": {
+   "class": "shaman",
+   "source": "fbg-enh-flag",
+   "split": "16/35/0",
+   "win": 0.4199,
+   "win3": 0.406,
+   "win4": 0.4338,
+   "margin": -0.0827,
+   "by": {
+    "warrior": [
+     0.2,
+     0.0167,
+     -0.1094
+    ],
+    "rogue": [
+     0.425,
+     0.0333,
+     0.0395
+    ],
+    "priest": [
+     0.025,
+     0.0,
+     -0.6441
+    ],
+    "hunter": [
+     0.0375,
+     0.0042,
+     -0.4983
+    ],
+    "warlock": [
+     0.5667,
+     0.0042,
+     0.0159
+    ],
+    "paladin": [
+     0.6,
+     0.0042,
+     -0.0023
+    ],
+    "shaman": [
+     0.3542,
+     0.0042,
+     -0.1161
+    ],
+    "druid": [
+     0.8208,
+     0.0,
+     0.3926
+    ],
+    "mage": [
+     0.625,
+     0.0042,
+     0.1177
+    ]
+   },
+   "casts": {
+    "Melee": 5.65,
+    "Stormstrike": 2.87,
+    "Windfury": 2.58,
+    "Earth Shock": 2.57,
+    "Lightning Shield": 1.45,
+    "Searing Totem": 1.35,
+    "Ghost Wolf": 1.0,
+    "Grounding Totem": 0.96,
+    "Lesser Healing Wave": 0.78,
+    "Earthbind Totem": 0.77,
+    "Tremor Totem": 0.56,
+    "Fire Nova": 0.5,
+    "Purge": 0.44,
+    "Frost Shock": 0.35,
+    "Stoneclaw Totem": 0.15,
+    "Lightning Bolt": 0.1,
+    "Healing Wave": 0.03
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/shaman/60/5505301003101351-0552000130002--12": {
+   "class": "shaman",
+   "source": "wfb-ele",
+   "split": "33/18/0",
+   "win": 0.2072,
+   "win3": 0.2019,
+   "win4": 0.2125,
+   "margin": -0.3182,
+   "by": {
+    "warrior": [
+     0.0792,
+     0.0042,
+     -0.2901
+    ],
+    "rogue": [
+     0.5042,
+     0.0042,
+     -0.0367
+    ],
+    "priest": [
+     0.0125,
+     0.0,
+     -0.5761
+    ],
+    "hunter": [
+     0.0,
+     0.0,
+     -0.6426
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.6408
+    ],
+    "paladin": [
+     0.15,
+     0.0,
+     -0.4021
+    ],
+    "shaman": [
+     0.0458,
+     0.7292,
+     -0.2819
+    ],
+    "druid": [
+     0.3125,
+     0.0,
+     -0.2761
+    ],
+    "mage": [
+     0.7125,
+     0.0,
+     0.2481
+    ]
+   },
+   "casts": {
+    "Searing Totem": 1.73,
+    "Melee": 1.55,
+    "Lightning Shield": 1.26,
+    "Lightning Bolt": 1.23,
+    "Frost Shock": 1.19,
+    "Earth Shock": 1.17,
+    "Lesser Healing Wave": 0.86,
+    "Earthbind Totem": 0.85,
+    "Grounding Totem": 0.82,
+    "Lightning Mastery": 0.79,
+    "Ghost Wolf": 0.55,
+    "Windfury": 0.46,
+    "Tremor Totem": 0.46,
+    "Purge": 0.46,
+    "Fire Nova": 0.38,
+    "Flame Shock": 0.36,
+    "Healing Wave": 0.09
    },
    "gear": null,
    "date": "2026-12-07"

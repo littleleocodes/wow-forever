@@ -115,9 +115,19 @@ def sources(cls, spec=None):
         # one of them; the spec's date is the fallback for a source with no build
         if c.get("changed_talents") and s.get("flat"):
             ch = c.get("changed_on") if any(s["flat"].get(t) for t in c["changed_talents"]) else None
-        if ch and len(s.get("date") or "") == 10 and s["date"] < ch and not s.get("after_change"):   # a page that shows the change wins its date
+        # three states (the Delegator, 2026-12-07): only the author's own text shows a build written after the change ("after_text");
+        # text with the old numbers ("before_change") or an earlier date shows it written before; a page dated or modified after the
+        # change ("after_change": its modified time) shows the page touched, not the build revised; the day itself is not known
+        d = s.get("date") or ""
+        if not ch:
+            pass
+        elif s.get("after_text"):
+            s["after"] = ch
+        elif s.get("before_change") or (len(d) == 10 and d < ch):
             s["before"] = ch
-        elif ch and s.get("date") == ch and not s.get("after_change"):   # dated the day itself: not known which side (the Delegator, 2026-12-07)
+        elif s.get("flat") and (s.get("after_change") or (len(d) == 10 and d > ch)):   # a source with no build has nothing to revise
+            s["modified_after"] = ch
+        elif d == ch:
             s["sameday"] = ch
         if s.get("copy_of"):   # an identical build counts once, under its origin (the Delegator, 2026-12-07)
             s["counted"] = False

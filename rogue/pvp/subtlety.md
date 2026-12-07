@@ -6,8 +6,6 @@
 
 4 counted Forever sources, no two with the same split: they agree on the core below, not on one build. With no shared split, the most PvP-focused source leads (Skill-Capped, PvP specialist, 2026-11-19). Against what most sources take, it has Master of Deception at 2 (most take 3), Camouflage at 1 (most take 3).
 
-The only counted build written after the 2026-12-04 changes: Forever Battlegrounds (Rag)'s [16/0/35](https://talentsforever.com/rogue/60/30530020201--035233231321221101-12).
-
 The Backstab builds, which take no Hemorrhage, are on [Assassination-Subtlety (Backstab)](hybrid-assassination-subtlety.md).
 
 ## What the sources agree on
@@ -59,10 +57,10 @@ Why people take each talent, in our words, with who says so. A rank range means 
 |---|---|---|---|---|---|
 | [Skill-Capped](https://www.skill-capped.com/wowarticles/forever/guides/subtlety-rogue-pvp-guide/talents/) | PvP specialist | 2026-11-19 | [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | no author named; tagged for battlegrounds and duels; also posted by Mobalytics (Perplexity); written before the 2026-12-04 changes | yes |
 | [Mobalytics (Perplexity)](https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide) | guide site, named author | 2026-11-23 | [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | its PvP section, "Hemorrhage Standard"; written before the 2026-12-04 changes | no: the same build as Skill-Capped's, counted there |
-| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/rogue) | fan site or theorycraft | 2026-09-17 | [16/4/31](https://talentsforever.com/rogue/60/30530020201-31-302230231321021141-12) | Hemorrhage, Preparation and Cold Blood with control; written before the 2026-12-04 changes | yes |
+| [WoWForeverBuilds](https://wowforeverbuilds.com/guide/subtlety-rogue-pvp-guide) | fan site or theorycraft | 2026-11-22 | [16/4/31](https://talentsforever.com/rogue/60/30530020201-31-302230231321021141-12) | Hemorrhage, Preparation and Cold Blood with control; written before the 2026-12-04 changes | yes |
 | [RankedBoost](https://rankedboost.com/world-of-warcraft/forever/build/rogue/subtlety-pvp/) | aggregator, no author | 2026-11-28 | [5/17/29](https://talentsforever.com/rogue/60/005-30500322002-3322032313210211-12) | talents listed, no calculator link (the link here is ours, from its list); written before the 2026-12-04 changes | yes |
-| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/rogue/subtlety/) | guide site, named author | 2026-12-04 | [16/0/35](https://talentsforever.com/rogue/60/30530020201--035233231321221101-12) | stealth hunter: Premeditation, Preparation | yes |
-| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/rogue/subtlety/) | guide site, named author | 2026-12-04 | [17/0/34](https://talentsforever.com/rogue/60/30530021201--035203231321011151-12) | bleed pressure (Hemorrhage, Death Mark) | no: shown only |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/rogue/subtlety/) | guide site, named author | 2026-12-04 | [16/0/35](https://talentsforever.com/rogue/60/30530020201--035233231321221101-12) | stealth hunter: Premeditation, Preparation; dated 2026-12-04, the day of the changes: not known whether written before or after | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/rogue/subtlety/) | guide site, named author | 2026-12-04 | [17/0/34](https://talentsforever.com/rogue/60/30530021201--035203231321011151-12) | bleed pressure (Hemorrhage, Death Mark); dated 2026-12-04, the day of the changes: not known whether written before or after | no: shown only |
 | [DamageMeters](https://damagemeters.com/forever/builds/rogue/60-pvp) | optimizer (a model) | 2026-12-04 | - | "Death Mark Prep": Cold Blood, Preparation, Death Mark; dated 2026-12-04, the day of the changes: not known whether written before or after | no: an optimizer (a model, like our duel lab) |
 | [LFCarry](https://lfcarry.com/guides/wow-forever-rogue-pvp) | boost or gold seller | 2026-11-21 | - | -; written before the 2026-12-04 changes | no: a seller |
 
@@ -73,7 +71,7 @@ Not read: RankedBoost: no Assassination or Combat PvP page (404); its Assassinat
 - 2026-12-01 and 2026-12-03 (rogue): Shadow Focus and Relentless Strikes fixes.
 - 2026-12-04 (rogue tuning): Mutilate (100% weapon damage and 44 a weapon, +50% on poisoned targets); Hemorrhage (145% weapon damage, 210% with a dagger, bleed bonus 40%); Aggression 10/20/30%; Dual Wield Specialization 50/100%; Boot Knife's Shank also takes 10 Energy off the next finisher; Eviscerate, Garrote (+17%), Rupture, Instant Poison (+20%) and Deadly Poison (+33%) up.
 
-Every source but Forever Battlegrounds and Wowhead's Standard PvP page was written before the 2026-12-04 tuning, which changed talents these builds choose between (Mutilate, Hemorrhage, Aggression, Dual Wield Specialization, Boot Knife): their builds are marked, and kept until sources written after the change exist.
+Every source but Wowhead's Standard PvP page was written before the 2026-12-04 tuning or may have been: Forever Battlegrounds' pages carry that date, but its Assassination and Combat text gives the old Mutilate, Aggression and Dual Wield Specialization numbers, and its Subtlety text says nothing either way. The tuning changed talents these builds choose between (Mutilate, Hemorrhage, Aggression, Dual Wield Specialization, Boot Knife): their builds are marked, and kept until sources written after the change exist.
 
 ## The duel lab's note
 

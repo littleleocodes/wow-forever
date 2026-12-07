@@ -418,7 +418,8 @@ def community_page(cls, spec):
         top, ntop = a["shapes"].most_common(1)[0]
         o += [f"**The community's build: {L['name']}'s {L['split']}** — [open the talent tree]({L['link']})."
               + (f" Written before the {L['before']} changes." if L.get("before") else "")
-              + (f" Dated {L['sameday']}, the day of the changes: not known whether written before or after." if L.get("sameday") else ""), ""]
+              + (f" Dated {L['sameday']}, the day of the changes: not known whether written before or after." if L.get("sameday") else "")
+              + (f" Page modified after the {L['modified_after']} changes: not known whether the build was revised." if L.get("modified_after") else ""), ""]
         if a["split_shape"]:
             o += [f"{m} counted Forever sources, no two with the same split: they agree on the core below, not on one build. With no "
                   f"shared split, the most PvP-focused source leads ({L['name']}, {kind_label(L['kind'])}, {L['date']})."
@@ -432,7 +433,7 @@ def community_page(cls, spec):
             o[-2] += (" Of the " + str(m) + " counted builds, " + "; ".join(f"{x}'s and {y}'s are near copies of each other ({k} point{'s' if k > 1 else ''} apart)"
                                                     for x, y, k in nps)
                       + f": the agreement rests on {m - len(nps)} distinct builds, not {m}.")
-        after = [s for s in a["counted"] if L.get("before") and not s.get("before") and not s.get("sameday")]
+        after = [s for s in a["counted"] if L.get("before") and s.get("after")]   # only the author's text shows "written after"
         if after:
             o += [("The only counted build written after the " if len(after) == 1 else "The counted builds written after the ")
                   + f"{L['before']} changes: " + ", ".join(f"{s['name']}'s [{s['split']}]({s['link']})" for s in after) + ".", ""]
@@ -474,9 +475,11 @@ def community_page(cls, spec):
             what += f"; written before the {s['before']} changes"
         if s.get("sameday"):
             what += f"; dated {s['sameday']}, the day of the changes: not known whether written before or after"
-        ch = PC.load()["classes"][cls].get("changed_on")
-        if s.get("after_change") and ch and (s.get("date") or "9") < ch:   # dated earlier, but the page shows the change
-            what += f"; dated {s['date']}, but {s['after_change']}"
+        if s.get("modified_after"):
+            what += (f"; page modified after the {s['modified_after']} changes" + (f" ({s['after_change']})" if s.get("after_change") else "")
+                     + ": not known whether the build was revised")
+        if s.get("after"):
+            what += f"; written after the {s['after']} changes ({s['after_text']})"
         cnt = ("yes" if s.get("counted") and not s.get("errors") else
                f"no: {'; '.join(s['errors'])}" if s.get("errors") else f"no: {s.get('why_not', 'shown only')}")
         o.append(f"| [{s['name']}]({s['url']}) | {kind_label(s['kind'])} | {s['date']} | {bld} | {what} | {cnt} |")

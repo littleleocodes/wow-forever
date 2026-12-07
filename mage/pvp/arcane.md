@@ -13,7 +13,7 @@ They split on the second tree: Fire (Pyroblast, Impact) against Frost (Ice Block
 | Source | Kind | Date | Build | What it is for | Counted |
 |---|---|---|---|---|---|
 | [Wowhead (Foolipe)](https://www.wowhead.com/forever/guide/classes/mage/arcane/talent-builds-pve-dps) | guide site, named author | 2026-11-18 | [32/19/0](https://talentsforever.com/mage/60/050205220102211531-505230012001--12) | "Pyro PoM Pyro": control a target, hard-cast Pyroblast, then Presence of Mind into an instant Pyroblast or Arcane Wrath; Heating Up from long-range Fire Blasts; Impact; tied to the 3-minute cooldowns | yes |
-| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/mage) | fan site or theorycraft | 2026-11-16 | [32/0/19](https://talentsforever.com/mage/60/023025102102311531--2030323101013-12) | Presence of Mind and Arcane Power burst for duels, with Frost control and Ice Block | yes |
+| [WoWForeverBuilds](https://wowforeverbuilds.com/guide/arcane-mage-pvp-guide) | fan site or theorycraft | 2026-11-16 | [32/0/19](https://talentsforever.com/mage/60/023025102102311531--2030323101013-12) | Presence of Mind and Arcane Power burst for duels, with Frost control and Ice Block | yes |
 | [LFCarry](https://lfcarry.com/guides/wow-forever-mage-pvp) | boost or gold seller | 2026-12-03 | 17/0/34, 0/21/30, 21/0/30 | - | no: a seller, splits only |
 | [talentsforever.com PvP tags](https://talentsforever.com/) | players' tags on talentsforever.com | 2026-11-04 | 3/5/43 (3 tags) | - | no: background: players' tags; the duel lab's field build |
 

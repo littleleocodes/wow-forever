@@ -10,8 +10,8 @@
 
 | Source | Kind | Date | Build | What it is for | Counted |
 |---|---|---|---|---|---|
-| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/priest) | fan site or theorycraft | 2026-09-17 | [18/33/0](https://talentsforever.com/priest/60/00500322130101-30255131030111331--12) | battleground healer with Spell Warding and Prayer of Mending | yes |
-| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/priest/holy/) | guide site, named author | 2026-12-02 | [20/31/0](https://talentsforever.com/priest/60/00530400133001-30535100030121331--12) | battlegrounds: Prayer of Mending on the front line; dated 2026-12-02, but the page names the 4 December hotfixes in its game data | yes |
+| [WoWForeverBuilds](https://wowforeverbuilds.com/guide/holy-priest-pvp-guide) | fan site or theorycraft | 2026-11-11 | [18/33/0](https://talentsforever.com/priest/60/00500322130101-30255131030111331--12) | battleground healer with Spell Warding and Prayer of Mending | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/priest/holy/) | guide site, named author | 2026-12-02 | [20/31/0](https://talentsforever.com/priest/60/00530400133001-30535100030121331--12) | battlegrounds: Prayer of Mending on the front line | yes |
 | [Wowhead (Spanklord)](https://www.wowhead.com/forever/guide/classes/priest/holy/talent-builds-pve-healer) | guide site, named author | 2026-12-05 | [34/17/0](https://talentsforever.com/priest/60/005305201333011331-3020511302--12) | its PvP section, "Best Holy Priest PvP Build" | no: not counted here: 34 Discipline points, Discipline by this project's rule; its author files it under Holy ([Discipline](discipline.md)) |
 
 Wowhead (Spanklord)'s Holy PvP build is in the table but not counted: with 34 Discipline points it is Discipline by this project's rule, and it is counted on [Discipline](discipline.md). The healer builds split between Discipline and Holy, short of 30 points in either, are on [Discipline-Holy (healer)](discipline-holy-healer.md).
@@ -22,7 +22,7 @@ Not read: Skill-Capped: no Holy priest guide. Mobalytics: one priest PvP guide (
 
 - 2026-12-04 (priest tuning, Shadow only): Shadow Weaving 3% a stack (from 2%); Improved Mind Flay makes each tick 18% or 35% stronger than the last by rank (from 20%). Read from the hotfix data; the notes' own reading of Improved Mind Flay differed.
 
-The 2026-12-04 tuning raised two Shadow talents, Shadow Weaving and Improved Mind Flay, and touched nothing in Discipline or Holy. A build is marked "written before" only when it holds one of them: Skill-Capped's Shadow and Discipline-Shadow builds and Wowhead (Jereico)'s Shadow build. Forever Battlegrounds names the change in its game data, and Mobalytics' guide is dated the day itself. The change makes talents these builds already take stronger, not different.
+The 2026-12-04 tuning raised two Shadow talents, Shadow Weaving and Improved Mind Flay, and touched nothing in Discipline or Holy. A build is marked "written before" only when it holds one of them: Skill-Capped's, Forever Battlegrounds' (dated 2026-12-02) and Wowhead (Jereico)'s Shadow builds and the two Discipline-Shadow builds. Forever Battlegrounds' talent tooltips show the new numbers, but they come from the site's game data and update by themselves; its own text gives none. Mobalytics' guide is dated the day itself. The change makes talents these builds already take stronger, not different.
 
 ## The duel lab's note
 

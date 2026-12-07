@@ -10,7 +10,7 @@ Points split between Beast Mastery and Survival: the pet's control and Summon Ha
 
 | Source | Kind | Date | Build | What it is for | Counted |
 |---|---|---|---|---|---|
-| [Wowhead (Docoda)](https://www.wowhead.com/forever/guide/classes/hunter/survival/talent-builds-pve-dps) | guide site, named author | 2026-12-06 | [22/0/29](https://talentsforever.com/hunter/60/5023001504101--5022030310512221-12) | its PvP section, "Best Survival Hunter PvP Build" | yes |
+| [Wowhead (Docoda)](https://www.wowhead.com/forever/guide/classes/hunter/survival/talent-builds-pve-dps) | guide site, named author | 2026-12-06 | [22/0/29](https://talentsforever.com/hunter/60/5023001504101--5022030310512221-12) | its PvP section, "Best Survival Hunter PvP Build"; page modified after the 2026-12-04 changes: not known whether the build was revised | yes |
 
 Not read: Skill-Capped: its Beast Mastery talents page says the builds are coming; no Marksmanship guide. Mobalytics: one hunter PvP guide (Survival). RankedBoost: one hunter PvP page (Survival). Elitist Gaming: a seller, not read. Reddit and aotc.gg: closed to our tools.
 

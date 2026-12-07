@@ -1,56 +1,61 @@
-# Protection Paladin — PvP (duels)
+# Protection Paladin — PvP
 
-[Paladin](../README.md) > [PvP (duels)](README.md) > Protection
+[Paladin](../README.md) > [PvP](README.md) > Protection
 
-**Duel build** 🔬 (10/31/10) — [open the talent tree](https://talentsforever.com/paladin/60/5032-55020132213001501-0523-12). It wins 77% of its duels against the field, number 3 of the 3 paladin specs.
+**Thin: 2 counted Forever sources, no agreed build.** Both are shown; neither leads. This page is checked again as guides appear.
 
-**Battleground version:** the same build (no talent duels undervalue fits within a point of its win rate).
+**What they share:** Spiritual Focus 4-5, Healing Light 3, Redoubt 5, Guardian's Favor 2, Sacred Duty 2, Templar's Bulwark 1, Improved Hammer of Justice 3, Shield Specialization 2, Toughness 5, Improved Righteous Fury 3, Stoicism 2, Holy Shield 1, Reckoning 5, Iron Creed 3, Shieldsworn 1.
 
-## How it plays
+## The builds
 
-In the lab's duels (averages a duel, against the whole field):
+| Source | Kind | Date | Build | What it is for | Counted |
+|---|---|---|---|---|---|
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/paladin/protection/) | guide site, named author | 2026-12-04 | [8/43/0](https://talentsforever.com/paladin/60/503-55022132503321531--12) | battleground defender: hold a base; written before the 2026-12-04 changes | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/paladin/protection/) | guide site, named author | 2026-12-04 | [0/39/12](https://talentsforever.com/paladin/60/-55022132503421031-550000002-12) | flag carrier: Pursuit of Justice in place of the Holy self-heal points and Reckoning; written before the 2026-12-04 changes | no: shown only |
+| [WoWForeverBuilds](https://wowforeverbuilds.com/guide/protection-paladin-pvp-guide) | fan site or theorycraft | 2026-11-22 | [14/37/0](https://talentsforever.com/paladin/60/4532-05122132513021531--12) | flag defense with Templar's Bulwark and Hammer of Justice; written before the 2026-12-04 changes | yes |
+| [Wowhead (Riyani)](https://www.wowhead.com/forever/guide/classes/paladin/protection/talent-builds-pve-tank) | guide site, named author | 2026-11-04 | [23/28/0](https://talentsforever.com/paladin/60/50325210020021-503221300130215--12) | its PvP section, "Best Protection Paladin PvP Build"; written before the 2026-12-04 changes | no: not counted here: 23 Holy and 28 Protection points, a Holy/Protection split by this project's rule. It is built as a Holy Shock burst off-healer (Hammer of Justice, then Consecration, Divine Favor, Holy Shock and the Judgements), and no second source posts that split for that purpose. A neighbouring Holy/Protection split, RankedBoost's 24/27/0, built as a healer, is on the [Holy](holy.md) page |
 
-- **Presses:** Holy Strike 5.4, Judgement 5.4, Reckoning 3.1, Holy Shield 2.7, Seal of Fury 2.0, Hammer of Justice 1.6, Swift Judgement 1.1, Cleanse 1.1, Holy Light 1.0, Consecration 0.9; between them, white swings.
-- **Damage:** Melee 28%, Holy Strike 15%, Holy Shield 14%, Judgement 13%, Melee on the foe's pet 10%.
-- **Control on the foe:** Hammer of Justice 8.2 s.
-- **Signature:** **Holy Shield**, cast 2.7 times a duel: every PvP build here keeps its spec's signature talents and casts their spells.
+Wowhead (Riyani)'s Protection PvP build (23/28/0) is in the table but not counted here: a Holy/Protection split by this project's rule, built as a Holy Shock burst off-healer. RankedBoost's 24/27/0, the same trees built as a healer, is on the [Holy](holy.md) page. The two have different purposes, so neither has a second source.
 
-## Matchups
+Not read: Skill-Capped: one paladin PvP guide with a build (Retribution); its Holy guide is "coming soon", no Protection guide. Mobalytics: no paladin PvP guide. RankedBoost: one paladin PvP page (Holy). Reddit and aotc.gg: closed to our tools.
 
-| Against | Their build | Wins | Health margin |
-|---|---|---|---|
-| Warrior | [31/20/0](https://talentsforever.com/warrior/60/03303213032215111-5500013501--12) | 100% | +38 |
-| Rogue | [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | 100% | +70 |
-| Priest | [14/3/34](https://talentsforever.com/priest/60/00531010103-3-45002221211312251-12) | 0% | -69 |
-| Hunter | [5/46/0](https://talentsforever.com/hunter/60/5-3453552011523151--12) | 78% | +24 |
-| Warlock | [5/36/10](https://talentsforever.com/warlock/60/14-0055203201221301351-0055-12) | 68% | +8 |
-| Paladin | [0/20/31](https://talentsforever.com/paladin/60/-50322130013-05233011201301351-12) | 84% | +39 |
-| Shaman | [8/39/4](https://talentsforever.com/shaman/60/053-055030313051212251-04-12) | 74% | +32 |
-| Druid | [11/24/16](https://talentsforever.com/druid/60/05102201-0523200212011212-05033031001-12) | 99% | +60 |
-| Mage | [3/5/43](https://talentsforever.com/mage/60/003-5-053532330121331251-12) | 92% | +64 |
+## Since the sources were written
 
-**Their build:** the class's most-tagged PvP build on talentsforever.com (the field). **Health margin:** your share of health left at the end minus theirs, in points, averaged over the duels (above 0: you end healthier).
+- 2026-12-04 (paladin tuning): Oath of Light 400/115/229 -> 600/175/345 more healing (Holy Light, Flash of Light, Holy Shock); Holy Shock's heal 110-118 -> 132-142; Improved Righteous Fury 9% -> 12% less damage taken; Holy Shield 75 -> 62 damage a block.
 
-## Talents real PvP rates that it leaves out
+The 2026-12-04 tuning made Holy Shock and Oath of Light heal more, Improved Righteous Fury take more off, and Holy Shield hit less. Builds holding one of them are marked when they were written before it. Forever Battlegrounds' Holy and Protection pages are dated that day and still quote the old numbers. The change makes talents the builds already take stronger or weaker, not different.
 
-What taking each would change in the duels (points of win rate, its points taken from the build's cheapest talents), and who rates it:
+## The duel lab's note
 
-- **Toughness** 2 -> 5: -0.6 (2 of 2 TBC/WotLK builds); [that build](https://talentsforever.com/paladin/60/5022-35020132513001501-0523-12)
-- **Stoicism** 0 -> 2: -1.2 (2 of 2 TBC/WotLK builds); [that build](https://talentsforever.com/paladin/60/5022-55020132113021501-0523-12)
-- **Vindication** 0 -> 3: -1.2 (class audit: avoid); [that build](https://talentsforever.com/paladin/60/5002-55020132213001501-052303-12)
-- **Sacred Duty** 0 -> 2: -1.5 (2 of 2 TBC/WotLK builds; class audit: medium, defensive); [that build](https://talentsforever.com/paladin/60/5022-55022132113001501-0523-12)
-- **Purifying Power** 0 -> 2: -2.5 (class audit: low, dispel); [that build](https://talentsforever.com/paladin/60/501202-55020132213001501-0523-12)
-- **Pursuit of Justice** 0 -> 2: -2.5 (1 of 2 TBC/WotLK builds; class audit: high, move); [that build](https://talentsforever.com/paladin/60/5012-55020132213001501-052300002-12)
+This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
+
+The duel lab still plays the paladin's numbers from before the 2026-12-04 tuning (Holy Shock, Oath of Light, Improved Righteous Fury, Holy Shield); they come in with the December re-pin.
+
+| Build | Source | Duels won against the field | Easiest | Hardest |
+|---|---|---|---|---|
+| [14/37/0](https://talentsforever.com/paladin/60/4532-05122132513021531--12) | WoWForeverBuilds | 70% | Warrior 100% | Priest 0% |
+| [8/43/0](https://talentsforever.com/paladin/60/503-55022132503321531--12) | Forever Battlegrounds (Rag) | 63% | Rogue 100% | Priest 0% |
+| [0/39/12](https://talentsforever.com/paladin/60/-55022132503421031-550000002-12) | Forever Battlegrounds (Rag) (flag carrier: Pursuit of Justice in place of the Holy self-heal points and Reckoning) | 52% | Warrior 100% | Priest 0% |
+
+240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
+
+- **The lab's own duel build:** 10/31/10, 77% of duels ([open the talent tree](https://talentsforever.com/paladin/60/5032-55020132213001501-0523-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Forever Battlegrounds (Rag) build): the warlock 68% and 23%, the paladin 84% and 59%, the shaman 74% and 55%, the hunter 78% and 62%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **What wins those duels for the lab's build:** more Judgements. The lab's 10/31/10 takes Swift Judgement and Improved Judgement from Retribution, with Benediction and Conviction, where Forever Battlegrounds' build takes Iron Creed, Anticipation, Stoicism, Sacred Duty and more Toughness. Against the warlock it judges 10 times a duel against 4.7 and wins 52% against 20%; against the mage the two are close (82% and 79%). (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/paladin-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)
+- **It agrees on:** Spiritual Focus, Healing Light, Redoubt, Guardian's Favor, Templar's Bulwark, Improved Hammer of Justice, Shield Specialization, Improved Righteous Fury, Holy Shield, Reckoning, Shieldsworn.
+- **It leaves out:** Sacred Duty (2 of 2 sources take 2; it takes 0), Toughness (2 of 2 sources take 5; it takes 2), Stoicism (2 of 2 sources take 2; it takes 0), Iron Creed (2 of 2 sources take 3; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown; the others carry their measured cost below.
+- **Measured in duels, as options only:** Toughness 2 -> 5: -0.6 points of wins; Stoicism 0 -> 2: -1.2 points of wins.
+- **It takes what no source takes:** Benediction, Improved Judgement, Conviction.
 
 ## Limits
 
-- The duel lab: level-60 one-against-one duels in an open field (no line of sight, no terrain), dungeon-blue gear, no consumables, racials or trinkets, 240 duels a matchup with both start orders; the lab's AI against the lab's AI. A model of stated assumptions, not a measurement.
-- Holy: since round 2 (2026-11-17) a Holy build with Holy Shock duels in the better of melee and caster gear, and every Holy build keeps Holy Shock (the PvP signature rule); the Holy duel build plays in melee gear.
+- The sources were read on 2026-12-07 and decoded against the live talent trees (client 1.60.1.71309); each counted build is legal there. A community build is what players recommend, not a measurement; no simulator plays battlegrounds.
+- Talentsforever.com's popular list carries no mode, so it is no PvP source on its own.
 
-More: [the research page](../research/pvp/README.md) (every tree's search, the blind-spot check, the never-cast talents) and [every matchup of the field](../../_reference/pvp-matchups.md).
+More: [the research page](../research/pvp/README.md) (the duel lab's searches and checks) and [every matchup of the field](../../_reference/pvp-matchups.md).
 
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-04 from the duel lab's records (the newest: 2026-12-04). Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-07 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

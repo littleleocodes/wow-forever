@@ -6,8 +6,6 @@
 
 4 counted Forever sources, no two with the same split: they agree on the core below, not on one build. With no shared split, the most PvP-focused source leads (Skill-Capped, PvP specialist, 2026-12-01). Against what most sources take, it has Shadow Focus at 3 (most take 5), Devouring Contagion at 1 (most take 2), Meditation at 1 (most take 3), no Improved Mind Flay.
 
-The only counted build written after the 2026-12-04 changes: Forever Battlegrounds (Rag)'s [12/0/39](https://talentsforever.com/priest/60/005304--55052221201312251-12).
-
 ## What the sources agree on
 
 Why people take each talent, in our words, with who says so. A rank range means the sources differ on the rank.
@@ -52,9 +50,9 @@ Why people take each talent, in our words, with who says so. A rank range means 
 
 | Source | Kind | Date | Build | What it is for | Counted |
 |---|---|---|---|---|---|
-| [Skill-Capped](https://www.skill-capped.com/wowarticles/forever/guides/shadow-priest-pvp-guide/talents/) | PvP specialist | 2026-12-01 | [18/0/33](https://talentsforever.com/priest/60/00530323101--35032221011311251-12) | its PvP section, "Shadow PvP Build"; also posted by WoWForeverBuilds (the same build was first posted there on 2026-09-17, during the beta, before the 2026-11-04 launch); written before the 2026-12-04 changes | yes |
-| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/priest) | fan site or theorycraft | 2026-09-17 | [18/0/33](https://talentsforever.com/priest/60/00530323101--35032221011311251-12) | Blackout, Silence and Shadowform; written before the 2026-12-04 changes | no: the same build as Skill-Capped's, counted there |
-| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/priest/shadow/) | guide site, named author | 2026-12-02 | [12/0/39](https://talentsforever.com/priest/60/005304--55052221201312251-12) | battlegrounds: Silence, Scream and Shadowform; dated 2026-12-02, but the page names the 4 December hotfixes in its game data | yes |
+| [Skill-Capped](https://www.skill-capped.com/wowarticles/forever/guides/shadow-priest-pvp-guide/talents/) | PvP specialist | 2026-12-01 | [18/0/33](https://talentsforever.com/priest/60/00530323101--35032221011311251-12) | its PvP section, "Shadow PvP Build"; also posted by WoWForeverBuilds (the same build was first posted there on 2026-11-11); written before the 2026-12-04 changes | yes |
+| [WoWForeverBuilds](https://wowforeverbuilds.com/guide/shadow-priest-pvp-guide) | fan site or theorycraft | 2026-11-11 | [18/0/33](https://talentsforever.com/priest/60/00530323101--35032221011311251-12) | Blackout, Silence and Shadowform; written before the 2026-12-04 changes | no: the same build as Skill-Capped's, counted there |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/priest/shadow/) | guide site, named author | 2026-12-02 | [12/0/39](https://talentsforever.com/priest/60/005304--55052221201312251-12) | battlegrounds: Silence, Scream and Shadowform; written before the 2026-12-04 changes | yes |
 | [Wowhead (Jereico)](https://www.wowhead.com/forever/guide/classes/priest/shadow/talent-builds-pve-dps) | guide site, named author | 2026-11-04 | [16/3/32](https://talentsforever.com/priest/60/00530020033-3-55002221201312051-12) | its PvP section, "Best Shadow Priest PvP Build"; written before the 2026-12-04 changes | yes |
 | [Mobalytics (Hydramist)](https://mobalytics.gg/wow-forever/classes/hydra-s-shadow-pvp-guide) | guide site, named author | 2026-12-04 | [14/3/34](https://talentsforever.com/priest/60/00531010103-3-45202221211312051-12) | a verified creator's guide; talents listed (the link here is ours, from its list); dated 2026-12-04, the day of the changes: not known whether written before or after | yes |
 | [DamageMeters](https://damagemeters.com/forever/builds/priest/60-pvp) | optimizer (a model) | 2026-12-04 | - | "Shadow Bulwark": Stamina, Shadow hit from talents, Shadowform, Discipline shields; dated 2026-12-04, the day of the changes: not known whether written before or after | no: an optimizer (a model, like our duel lab) |
@@ -65,7 +63,7 @@ Not read: Skill-Capped: no Holy priest guide. Mobalytics: one priest PvP guide (
 
 - 2026-12-04 (priest tuning, Shadow only): Shadow Weaving 3% a stack (from 2%); Improved Mind Flay makes each tick 18% or 35% stronger than the last by rank (from 20%). Read from the hotfix data; the notes' own reading of Improved Mind Flay differed.
 
-The 2026-12-04 tuning raised two Shadow talents, Shadow Weaving and Improved Mind Flay, and touched nothing in Discipline or Holy. A build is marked "written before" only when it holds one of them: Skill-Capped's Shadow and Discipline-Shadow builds and Wowhead (Jereico)'s Shadow build. Forever Battlegrounds names the change in its game data, and Mobalytics' guide is dated the day itself. The change makes talents these builds already take stronger, not different.
+The 2026-12-04 tuning raised two Shadow talents, Shadow Weaving and Improved Mind Flay, and touched nothing in Discipline or Holy. A build is marked "written before" only when it holds one of them: Skill-Capped's, Forever Battlegrounds' (dated 2026-12-02) and Wowhead (Jereico)'s Shadow builds and the two Discipline-Shadow builds. Forever Battlegrounds' talent tooltips show the new numbers, but they come from the site's game data and update by themselves; its own text gives none. Mobalytics' guide is dated the day itself. The change makes talents these builds already take stronger, not different.
 
 ## The duel lab's note
 

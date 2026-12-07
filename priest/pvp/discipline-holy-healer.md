@@ -21,7 +21,7 @@ Not read: Skill-Capped: no Holy priest guide. Mobalytics: one priest PvP guide (
 
 - 2026-12-04 (priest tuning, Shadow only): Shadow Weaving 3% a stack (from 2%); Improved Mind Flay makes each tick 18% or 35% stronger than the last by rank (from 20%). Read from the hotfix data; the notes' own reading of Improved Mind Flay differed.
 
-The 2026-12-04 tuning raised two Shadow talents, Shadow Weaving and Improved Mind Flay, and touched nothing in Discipline or Holy. A build is marked "written before" only when it holds one of them: Skill-Capped's Shadow and Discipline-Shadow builds and Wowhead (Jereico)'s Shadow build. Forever Battlegrounds names the change in its game data, and Mobalytics' guide is dated the day itself. The change makes talents these builds already take stronger, not different.
+The 2026-12-04 tuning raised two Shadow talents, Shadow Weaving and Improved Mind Flay, and touched nothing in Discipline or Holy. A build is marked "written before" only when it holds one of them: Skill-Capped's, Forever Battlegrounds' (dated 2026-12-02) and Wowhead (Jereico)'s Shadow builds and the two Discipline-Shadow builds. Forever Battlegrounds' talent tooltips show the new numbers, but they come from the site's game data and update by themselves; its own text gives none. Mobalytics' guide is dated the day itself. The change makes talents these builds already take stronger, not different.
 
 ## The duel lab's note
 

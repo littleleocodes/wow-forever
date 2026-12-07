@@ -4,7 +4,7 @@
 
 The Backstab build: daggers, Backstab and Ambush, points split between Assassination and Subtlety. It is the build the rogue sources post most (Wowhead puts one on all three of its rogue spec pages). It takes no Hemorrhage, Subtlety's signature spell, so it has a page of its own here, under the name this project gives the split, Assassination-Subtlety.
 
-**The community's build: Wowhead (Warstry)'s 16/14/21** — [open the talent tree](https://talentsforever.com/rogue/60/32501020201-3203002202-023213231020101-12).
+**The community's build: Wowhead (Warstry)'s 16/14/21** — [open the talent tree](https://talentsforever.com/rogue/60/32501020201-3203002202-023213231020101-12). Page modified after the 2026-12-04 changes: not known whether the build was revised.
 
 16/14/21 is the shape 2 of the 3 counted Forever sources take; within it the most PvP-focused source leads (Wowhead (Warstry), guide site, named author, 2026-12-05). Against what most sources take, it has Improved Expose Armor at 1 (most take 2). Of the 3 counted builds, Wowhead (Warstry)'s and Mobalytics (Perplexity)'s are near copies of each other (1 point apart): the agreement rests on 2 distinct builds, not 3.
 
@@ -42,7 +42,7 @@ Why people take each talent, in our words, with who says so. A rank range means 
 
 | Source | Kind | Date | Build | What it is for | Counted |
 |---|---|---|---|---|---|
-| [Wowhead (Warstry)](https://www.wowhead.com/forever/guide/classes/rogue/subtlety/talent-builds-pve-dps) | guide site, named author | 2026-12-05 | [16/14/21](https://talentsforever.com/rogue/60/32501020201-3203002202-023213231020101-12) | its PvP section, "Standard PvP"; near copy of Mobalytics (Perplexity)'s (1 point moved) | yes |
+| [Wowhead (Warstry)](https://www.wowhead.com/forever/guide/classes/rogue/subtlety/talent-builds-pve-dps) | guide site, named author | 2026-12-05 | [16/14/21](https://talentsforever.com/rogue/60/32501020201-3203002202-023213231020101-12) | its PvP section, "Standard PvP"; near copy of Mobalytics (Perplexity)'s (1 point moved); page modified after the 2026-12-04 changes: not known whether the build was revised | yes |
 | [Mobalytics (Perplexity)](https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide) | guide site, named author | 2026-11-23 | [16/14/21](https://talentsforever.com/rogue/60/31502020201-3203002202-023213231020101-12) | its PvP section, "Backstab Standard"; near copy of Wowhead (Warstry)'s (1 point moved); written before the 2026-12-04 changes | yes |
 | [Skill-Capped](https://www.skill-capped.com/wowarticles/forever/guides/subtlety-rogue-pvp-guide/talents/) | PvP specialist | 2026-11-19 | [14/12/25](https://talentsforever.com/rogue/60/305020202-32030022-033213231020221-12) | battlegrounds: more utility and more Combat; weaker in duels and damage, by its own account; also posted by Mobalytics (Perplexity); written before the 2026-12-04 changes | yes |
 | [Mobalytics (Perplexity)](https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide) | guide site, named author | 2026-11-23 | [14/12/25](https://talentsforever.com/rogue/60/305020202-32030022-033213231020221-12) | its PvP section, "Backstab BG"; written before the 2026-12-04 changes | no: the same build as Skill-Capped's, counted there |
@@ -54,7 +54,7 @@ Not read: RankedBoost: no Assassination or Combat PvP page (404); its Assassinat
 - 2026-12-01 and 2026-12-03 (rogue): Shadow Focus and Relentless Strikes fixes.
 - 2026-12-04 (rogue tuning): Mutilate (100% weapon damage and 44 a weapon, +50% on poisoned targets); Hemorrhage (145% weapon damage, 210% with a dagger, bleed bonus 40%); Aggression 10/20/30%; Dual Wield Specialization 50/100%; Boot Knife's Shank also takes 10 Energy off the next finisher; Eviscerate, Garrote (+17%), Rupture, Instant Poison (+20%) and Deadly Poison (+33%) up.
 
-Every source but Forever Battlegrounds and Wowhead's Standard PvP page was written before the 2026-12-04 tuning, which changed talents these builds choose between (Mutilate, Hemorrhage, Aggression, Dual Wield Specialization, Boot Knife): their builds are marked, and kept until sources written after the change exist.
+Every source but Wowhead's Standard PvP page was written before the 2026-12-04 tuning or may have been: Forever Battlegrounds' pages carry that date, but its Assassination and Combat text gives the old Mutilate, Aggression and Dual Wield Specialization numbers, and its Subtlety text says nothing either way. The tuning changed talents these builds choose between (Mutilate, Hemorrhage, Aggression, Dual Wield Specialization, Boot Knife): their builds are marked, and kept until sources written after the change exist.
 
 ## The duel lab's note
 

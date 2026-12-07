@@ -12,7 +12,7 @@ Points split between Discipline and Shadow: Shadow's control (Silence, Blackout,
 
 | Source | Kind | Date | Build | What it is for | Counted |
 |---|---|---|---|---|---|
-| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/priest/discipline/) | guide site, named author | 2026-12-02 | [29/0/22](https://talentsforever.com/priest/60/005305221333011--5500202120131-12) | control: hold a base or roam alone, not a team healer; dated 2026-12-02, but the page names the 4 December hotfixes in its game data | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/priest/discipline/) | guide site, named author | 2026-12-02 | [29/0/22](https://talentsforever.com/priest/60/005305221333011--5500202120131-12) | control: hold a base or roam alone, not a team healer; written before the 2026-12-04 changes | yes |
 | [Skill-Capped](https://www.skill-capped.com/wowarticles/forever/guides/shadow-priest-pvp-guide/talents/) | PvP specialist | 2026-12-01 | [25/3/23](https://talentsforever.com/priest/60/005310131332201-3-45002221011311-12) | its PvP section, "Disc/Shadow Hybrid Build"; written before the 2026-12-04 changes | yes |
 
 Not read: Skill-Capped: no Holy priest guide. Mobalytics: one priest PvP guide (Shadow). RankedBoost: one priest PvP page (Discipline). LFCarry: no priest PvP page. Reddit and aotc.gg: closed to our tools.
@@ -21,7 +21,7 @@ Not read: Skill-Capped: no Holy priest guide. Mobalytics: one priest PvP guide (
 
 - 2026-12-04 (priest tuning, Shadow only): Shadow Weaving 3% a stack (from 2%); Improved Mind Flay makes each tick 18% or 35% stronger than the last by rank (from 20%). Read from the hotfix data; the notes' own reading of Improved Mind Flay differed.
 
-The 2026-12-04 tuning raised two Shadow talents, Shadow Weaving and Improved Mind Flay, and touched nothing in Discipline or Holy. A build is marked "written before" only when it holds one of them: Skill-Capped's Shadow and Discipline-Shadow builds and Wowhead (Jereico)'s Shadow build. Forever Battlegrounds names the change in its game data, and Mobalytics' guide is dated the day itself. The change makes talents these builds already take stronger, not different.
+The 2026-12-04 tuning raised two Shadow talents, Shadow Weaving and Improved Mind Flay, and touched nothing in Discipline or Holy. A build is marked "written before" only when it holds one of them: Skill-Capped's, Forever Battlegrounds' (dated 2026-12-02) and Wowhead (Jereico)'s Shadow builds and the two Discipline-Shadow builds. Forever Battlegrounds' talent tooltips show the new numbers, but they come from the site's game data and update by themselves; its own text gives none. Mobalytics' guide is dated the day itself. The change makes talents these builds already take stronger, not different.
 
 ## The duel lab's note
 

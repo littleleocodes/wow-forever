@@ -1,54 +1,99 @@
-# Elemental Shaman — PvP (duels)
+# Elemental Shaman — PvP
 
-[Shaman](../README.md) > [PvP (duels)](README.md) > Elemental
+[Shaman](../README.md) > [PvP](README.md) > Elemental
 
-**Duel build** 🔬 (30/0/21) — [open the talent tree](https://talentsforever.com/shaman/60/050432120310135--05304103120101-12). It wins 48% of its duels against the field, number 3 of the 3 shaman specs.
+**The community's build: Wowhead (Lucenia)'s 33/18/0** — [open the talent tree](https://talentsforever.com/shaman/60/0505301303121351-2522000130012--12). Page modified after the 2026-12-04 changes: not known whether the build was revised.
 
-**Battleground version** (30/0/21) — [open the talent tree](https://talentsforever.com/shaman/60/050532030310134--05304103120101-12): the duel build with **Elemental Warding 3**, **Reverberation 5** put back, talents for escapes, defense and control that duels undervalue. It wins 0.1 points fewer of its duels. Judged by duels only: no battleground is simulated yet.
+33/18/0 is the shape 2 of the 4 counted Forever sources take; within it the most PvP-focused source leads (Wowhead (Lucenia), guide site, named author, 2026-12-05). Against what most sources take, it has Ancestral Knowledge at 2 (most take 5), no Convection.
 
-## How it plays
+## What the sources agree on
 
-In the lab's duels (averages a duel, against the whole field):
+Why people take each talent, in our words, with who says so. A rank range means the sources differ on the rank.
 
-- **Presses:** Lightning Bolt 2.1, Searing Totem 1.8, Frost Shock 1.3, Earth Shock 1.3, Lightning Shield 1.2, Grounding Totem 1.0, Nature's Swiftness 0.8, Earthbind Totem 0.8, Healing Wave 0.7, Flame Shock 0.5; between them, white swings.
-- **Damage:** Lightning Bolt 26%, Frost Shock 18%, Earth Shock 16%, Lightning Shield 10%, Searing Totem 9%.
-- **Control on the foe:** Earthbound 2.9 s.
+**Core: all 4.**
 
-## Matchups
+| Talents | Why people take them | Who says so |
+|---|---|---|
+| **Concussion** 5 | 5% more damage from Lightning Bolt, Chain Lightning and Earth Shock. | ours, from its tooltip |
+| **Elemental Focus** 1 | A chance at a free next damage spell. | ours, from its tooltip |
+| **Thundering Strikes** 5 | 5% more crit, on the way to Shamanistic Focus. | Forever Battlegrounds (Rag); WoWForeverBuilds |
+| **Ancestral Knowledge** 2-5 | More Intellect: mana for a caster. | Forever Battlegrounds (Rag); WoWForeverBuilds |
+| **Elemental Alacrity** 3, **Lightning Mastery** 1 | 15 seconds of fast Lightning Bolts and Chain Lightning with no cooldown: the burst window. *Changed since:* Lightning Mastery has a 2-minute cooldown since 2026-12-04. | Forever Battlegrounds (Rag); Wowhead (Lucenia); WoWForeverBuilds |
+| **Earthbound** 1 | Earthbind Totem roots everyone near it for 5 seconds: peel, or pin a flag carrier. | Forever Battlegrounds (Rag); WoWForeverBuilds |
+| **Call of Thunder** 1, **Lightning Overload** 3, **Elemental Fury** 4-5 | Lightning crits, harder crits, and free extra bolts. *Changed since:* Call of Thunder also halves the mana cost of Lightning Bolt and Chain Lightning since 2026-12-04. | Forever Battlegrounds (Rag); WoWForeverBuilds |
+| **Eye of the Storm** 3 | Lightning Bolt keeps its cast time when you are hit. | Forever Battlegrounds (Rag); WoWForeverBuilds |
+| **Shamanistic Focus** 1 | Cheap shocks, so you can Earth Shock every heal you need to stop. | Forever Battlegrounds (Rag); WoWForeverBuilds |
 
-| Against | Their build | Wins | Health margin |
-|---|---|---|---|
-| Warrior | [31/20/0](https://talentsforever.com/warrior/60/03303213032215111-5500013501--12) | 28% (2% draws) | -10 |
-| Rogue | [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | 84% | +35 |
-| Priest | [14/3/34](https://talentsforever.com/priest/60/00531010103-3-45002221211312251-12) | 8% | -46 |
-| Hunter | [5/46/0](https://talentsforever.com/hunter/60/5-3453552011523151--12) | 0% (1% draws) | -41 |
-| Warlock | [5/36/10](https://talentsforever.com/warlock/60/14-0055203201221301351-0055-12) | 0% | -56 |
-| Paladin | [0/20/31](https://talentsforever.com/paladin/60/-50322130013-05233011201301351-12) | 61% | +7 |
-| Shaman | [8/39/4](https://talentsforever.com/shaman/60/053-055030313051212251-04-12) | 65% | +20 |
-| Druid | [11/24/16](https://talentsforever.com/druid/60/05102201-0523200212011212-05033031001-12) | 94% | +68 |
-| Mage | [3/5/43](https://talentsforever.com/mage/60/003-5-053532330121331251-12) | 90% | +60 |
+**Near-core: 3 of 4.**
 
-**Their build:** the class's most-tagged PvP build on talentsforever.com (the field). **Health margin:** your share of health left at the end minus theirs, in points, averaged over the duels (above 0: you end healthier).
+- **Convection** 1-5: Cheaper shocks, Lightning Bolt and Chain Lightning. (ours, from its tooltip)
+- **Reverberation** 5: Shocks a second sooner. (WoWForeverBuilds)
+- **Elemental Warding** 3: 10% less Fire, Frost and Nature damage taken. (ours, from its tooltip)
+- **Elemental Reach** 2: 6 more yards for Lightning Bolt, Chain Lightning and Fire Nova. (ours, from its tooltip)
+- **Guardian Totems** 2: Grounding Totem sooner, to eat a crowd-control spell. (Wowhead (Lucenia); WoWForeverBuilds)
+- **Improved Ghost Wolf** 2: From Enhancement: instant Ghost Wolf, indoors too, to get away from melee. (Wowhead (Lucenia); WoWForeverBuilds)
 
-## Talents real PvP rates that it leaves out
+**Flex, with the count:**
 
-What taking each would change in the duels (points of win rate, its points taken from the build's cheapest talents), and who rates it:
+- **Call of Flame** 3 (2 of 4): Harder Flame Shock, Fire Nova and fire totems. (ours, from its tooltip)
+- **Earth's Grasp** 2 (2 of 4): A wider Earthbind Totem and a sturdier Stoneclaw Totem. (ours, from its tooltip)
+- **Anticipation** 3 (2 of 4): More dodge against melee. (Wowhead (Lucenia); WoWForeverBuilds)
+- **Stormstrike** 1 (1 of 4): A weapon strike on a short cooldown that makes your next Nature spell hit harder. (ours, from its tooltip)
+- **Toughness** 3 (1 of 4): 10% more Stamina. (ours, from its tooltip)
 
-- **Call of Flame** 2 -> 3: +1.7 (3 of 3 TBC/WotLK builds); [that build](https://talentsforever.com/shaman/60/050433020310135--05304103120101-12)
-- **Elemental Warding** 2 -> 3: +1.5 (3 of 3 TBC/WotLK builds; class audit: low, defensive); [that build](https://talentsforever.com/shaman/60/050432030310135--05304103120101-12)
-- **Elemental Reach** 0 -> 2: +1.0 (2 of 3 TBC/WotLK builds); [that build](https://talentsforever.com/shaman/60/050432020312134--05304103120101-12)
-- **Reverberation** 4 -> 5: +0.1 (class audit: stun); [that build](https://talentsforever.com/shaman/60/050532020310135--05304103120101-12)
-- **Ancestral Healing** 0 -> 3: -0.9 (class audit: avoid); [that build](https://talentsforever.com/shaman/60/050432120310135--05304032110101-12)
-- **Guardian Totems** 0 -> 2: -11.5 (class audit: low, resist); [that build](https://talentsforever.com/shaman/60/050432120310135-0502-053040011-12)
+## The builds
+
+| Source | Kind | Date | Build | What it is for | Counted |
+|---|---|---|---|---|---|
+| [WoWForeverBuilds](https://wowforeverbuilds.com/guide/elemental-shaman-pvp-guide) | fan site or theorycraft | 2026-11-18 | [33/18/0](https://talentsforever.com/shaman/60/5505301003101351-0552000130002--12) | shocks, Lightning Mastery and Earthbound for battlegrounds; written before the 2026-12-04 changes | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/shaman/elemental/) | guide site, named author | 2026-12-02 | [40/11/0](https://talentsforever.com/shaman/60/4505331303121351-05500001--12) | battlegrounds: burst and control; written before the 2026-12-04 changes | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/shaman/elemental/) | guide site, named author | 2026-12-02 | [40/11/0](https://talentsforever.com/shaman/60/4503331323121351-25120001--12) | defender: totem control, Fire Nova and wider Earthbind roots; written before the 2026-12-04 changes | no: shown only |
+| [Wowhead (Lucenia)](https://www.wowhead.com/forever/guide/classes/shaman/elemental/talent-builds-pve-dps) | guide site, named author | 2026-12-05 | [33/18/0](https://talentsforever.com/shaman/60/0505301303121351-2522000130012--12) | its PvP section, "Best Elemental Shaman PvP Build (Traditional Elemental)"; page modified after the 2026-12-04 changes: not known whether the build was revised | yes |
+| [Wowhead (Lucenia)](https://www.wowhead.com/forever/guide/classes/shaman/elemental/talent-builds-pve-dps) | guide site, named author | 2026-12-05 | [30/0/21](https://talentsforever.com/shaman/60/050530120312134--05300213140101-12) | its "Ele/Resto hybrid": damage and healing with Nature's Swiftness (30 Elemental points: Elemental by this project's rule); page modified after the 2026-12-04 changes: not known whether the build was revised | no: shown only |
+| [RankedBoost](https://rankedboost.com/world-of-warcraft/forever/build/shaman/elemental-pvp/) | aggregator, no author | 2026-11-28 | [31/20/0](https://talentsforever.com/shaman/60/1500331303121341-2552000103002--12) | talents listed, no calculator link (the link here is ours, from its list); written before the 2026-12-04 changes | yes |
+
+Not read: Skill-Capped: one shaman PvP guide (Enhancement). Mobalytics: no shaman PvP guide. RankedBoost: one shaman PvP page (Elemental). LFCarry: no shaman PvP page. Reddit and aotc.gg: closed to our tools.
+
+## Since the sources were written
+
+- 2026-12-04 (shaman tuning): Call of Thunder also halves the mana cost of Lightning Bolt and Chain Lightning; Lightning Mastery a 2-minute cooldown; Maelstrom Weapon also gives 1-9% spell hit and 3-15% more Lightning Bolt damage a stack, by rank.
+
+The 2026-12-04 tuning raised three talents: Call of Thunder and Lightning Mastery (Elemental) and Maelstrom Weapon (Enhancement). Builds holding one are marked when they were written before it: WoWForeverBuilds', RankedBoost's and Forever Battlegrounds' Elemental (dated 2026-12-02), WoWForeverBuilds', Skill-Capped's and Forever Battlegrounds' Enhancement. The change makes talents they already take stronger, not different. Restoration and the Elemental-Enhancement build hold none of them.
+
+## The duel lab's note
+
+This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
+
+The duel lab still plays the shaman's numbers from before the 2026-12-04 tuning (Call of Thunder, Maelstrom Weapon); they come in with the December re-pin.
+
+| Build | Source | Duels won against the field | Easiest | Hardest |
+|---|---|---|---|---|
+| [30/0/21](https://talentsforever.com/shaman/60/050530120312134--05300213140101-12) | Wowhead (Lucenia) (its "Ele/Resto hybrid": damage and healing with Nature's Swiftness (30 Elemental points: Elemental by this project's rule)) | 45% | Mage 100% | Warlock 0% |
+| [40/11/0](https://talentsforever.com/shaman/60/4503331323121351-25120001--12) | Forever Battlegrounds (Rag) (defender: totem control, Fire Nova and wider Earthbind roots) | 41% | Druid 97% | Warlock 0% |
+| [40/11/0](https://talentsforever.com/shaman/60/4505331303121351-05500001--12) | Forever Battlegrounds (Rag) | 41% | Druid 96% | Warlock 0% |
+| [31/20/0](https://talentsforever.com/shaman/60/1500331303121341-2552000103002--12) | RankedBoost | 22% | Mage 90% | Warlock 0% |
+| [33/18/0](https://talentsforever.com/shaman/60/0505301303121351-2522000130012--12) | Wowhead (Lucenia) | 21% | Mage 84% | Warlock 0% |
+| [33/18/0](https://talentsforever.com/shaman/60/5505301003101351-0552000130002--12) | WoWForeverBuilds | 21% | Mage 71% | Warlock 0% |
+
+240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
+
+- **The lab's own duel build:** 30/0/21, 48% of duels ([open the talent tree](https://talentsforever.com/shaman/60/050432120310135--05304103120101-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Wowhead (Lucenia) build): the druid 94% and 28%, the shaman 65% and 2%, the paladin 61% and 13%, the rogue 84% and 48%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **What wins those duels for the lab's build:** its Restoration points more than one talent. The lab's build heals about twice as much (Nature's Swiftness, Water Shield and Mana Tide Totem: 3,887 healing a duel against the paladin, against 1,988) and lands more Lightning Bolts (5.3 a duel against the druid, against 2.1; 4.6 against the paladin, against 1.6). The Wowhead build spends global cooldowns on Ghost Wolf, instant with Improved Ghost Wolf (2.3 a duel against the paladin), which the lab's AI uses to run rather than to fight.
+- **It agrees on:** Concussion, Elemental Alacrity, Elemental Focus, Eye of the Storm, Earthbound, Call of Thunder, Lightning Overload, Elemental Fury.
+- **It leaves out:** Lightning Mastery (4 of 4 sources take 1; it takes 0), Thundering Strikes (4 of 4 sources take 5; it takes 0), Ancestral Knowledge (4 of 4 sources take 2-5; it takes 0), Shamanistic Focus (4 of 4 sources take 1; it takes 0), Convection (3 of 4 sources take 1-5; it takes 0), Reverberation (3 of 4 sources take 5; it takes 4), Elemental Warding (3 of 4 sources take 3; it takes 2), Elemental Reach (3 of 4 sources take 2; it takes 0), Guardian Totems (3 of 4 sources take 2; it takes 0), Improved Ghost Wolf (3 of 4 sources take 2; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown; the others carry their measured cost below.
+- **Measured in duels, as options only:** Elemental Reach 0 -> 2: +1.0 points of wins; Thundering Strikes 0 -> 3: -15.5 points of wins; Ancestral Knowledge 0 -> 3: -17.6 points of wins.
+- **It takes what no source takes:** Tidal Focus, Mindfulness, Totemic Focus, Improved Reincarnation, Healing Focus, Water Shield, Tidal Mastery, Mana Tide Totem, Nature's Swiftness.
 
 ## Limits
 
-- The duel lab: level-60 one-against-one duels in an open field (no line of sight, no terrain), dungeon-blue gear, no consumables, racials or trinkets, 240 duels a matchup with both start orders; the lab's AI against the lab's AI. A model of stated assumptions, not a measurement.
+- The sources were read on 2026-12-07 and decoded against the live talent trees (client 1.60.1.71309); each counted build is legal there. A community build is what players recommend, not a measurement; no simulator plays battlegrounds.
+- Talentsforever.com's popular list carries no mode, so it is no PvP source on its own.
 
-More: [the research page](../research/pvp/README.md) (every tree's search, the blind-spot check, the never-cast talents) and [every matchup of the field](../../_reference/pvp-matchups.md).
+More: [the research page](../research/pvp/README.md) (the duel lab's searches and checks) and [every matchup of the field](../../_reference/pvp-matchups.md).
 
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-04 from the duel lab's records (the newest: 2026-12-04). Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-07 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

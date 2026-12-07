@@ -15,7 +15,7 @@ No Forever PvP specialist covers Fire; LFCarry's tier list grades it C.
 | Source | Kind | Date | Build | What it is for | Counted |
 |---|---|---|---|---|---|
 | [Wowhead (Foolipe)](https://www.wowhead.com/forever/guide/classes/mage/fire/talent-builds-pve-dps) | guide site, named author | 2026-11-04 | [21/28/2](https://talentsforever.com/mage/60/050205220002201-35523001230103-002-12) | Presence of Mind and Pyroblast burst; long-range Improved Fire Blast builds Heating Up; Improved Scorch for long fights; Impact stuns; keeps Improved Counterspell | yes |
-| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/mage) | fan site or theorycraft | 2026-11-16 | [0/31/20](https://talentsforever.com/mage/60/-53503301200133101-2031323101013-12) | Fire burst with Frost control (Frostbite, Improved Frost Nova, Permafrost, Shatter, Ice Block); Impact and Blast Wave for area control | yes |
+| [WoWForeverBuilds](https://wowforeverbuilds.com/guide/fire-mage-pvp-guide) | fan site or theorycraft | 2026-11-16 | [0/31/20](https://talentsforever.com/mage/60/-53503301200133101-2031323101013-12) | Fire burst with Frost control (Frostbite, Improved Frost Nova, Permafrost, Shatter, Ice Block); Impact and Blast Wave for area control | yes |
 | [LFCarry](https://lfcarry.com/guides/wow-forever-mage-pvp) | boost or gold seller | 2026-12-03 | 17/0/34, 0/21/30, 21/0/30 | - | no: a seller, splits only |
 | [talentsforever.com PvP tags](https://talentsforever.com/) | players' tags on talentsforever.com | 2026-11-04 | 3/5/43 (3 tags) | - | no: background: players' tags; the duel lab's field build |
 
