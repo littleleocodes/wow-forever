@@ -1,55 +1,104 @@
-# Destruction Warlock — PvP (duels)
+# Destruction Warlock — PvP
 
-[Warlock](../README.md) > [PvP (duels)](README.md) > Destruction
+[Warlock](../README.md) > [PvP](README.md) > Destruction
 
-**Duel build** 🔬 (17/3/31) — [open the talent tree](https://talentsforever.com/warlock/60/0550030110011-003-0055055133111001-12). It wins 26% of its duels against the field, number 3 of the 3 warlock specs.
+**The community's build: Forever Battlegrounds (Rag)'s 0/18/33** — [open the talent tree](https://talentsforever.com/warlock/60/-2050203201201-0055050133101351-12).
 
-**Battleground version** (17/3/31) — [open the talent tree](https://talentsforever.com/warlock/60/0530030310011-003-0055055133111001-12): the duel build with **Fel Concentration 3** put back, talents for escapes, defense and control that duels undervalue. It wins 0.1 points more of its duels. Judged by duels only: no battleground is simulated yet.
+5 counted Forever sources, no two with the same split: they agree on the core below, not on one build. With no shared split, the most PvP-focused source leads (Forever Battlegrounds (Rag), guide site, named author, 2026-12-04). Against what most sources take, it has no Ruin.
 
-## How it plays
+## What the sources agree on
 
-In the lab's duels (averages a duel, against the whole field):
+Why people take each talent, in our words, with who says so. A rank range means the sources differ on the rank.
 
-- **Presses:** Drain Life 3.0, Fear 1.9, Incinerate 1.9, Curse of Exhaustion 1.7, Immolate 1.1, Curse of Tongues 1.1, Death Coil 0.9, Create Healthstone 0.8, Banish 0.8, Shadow Ward 0.4; between them, the wand.
-- **Damage:** Incinerate 21%, Felhunter melee 18%, Immolate 16%, Drain Life 16%, Death Coil 11%.
-- **Control on the foe:** Fear 14.6 s, Spell Lock 2.9 s, Death Coil 2.5 s, Seduction 2.2 s.
+**Core: all 5.**
 
-## Matchups
+| Talents | Why people take them | Who says so |
+|---|---|---|
+| **Bane** 5 | Faster Shadow Bolts and Immolates. | Wowhead (Zephan); Forever Battlegrounds (Rag); WoWForeverBuilds; Mobalytics (Saucy722) |
+| **Demonic Embrace** 5, **Demonic Aegis** 2 | From Demonology: the demon takes part of the damage, and more Stamina. | Wowhead (Zephan); WoWForeverBuilds |
+| **Molten Skin** 3-5 | Less damage taken. | Wowhead (Zephan); Forever Battlegrounds (Rag); WoWForeverBuilds |
+| **Aftermath** 5, **Conflagrate** 1 | Burst, and Conflagrate dazes the target. | Wowhead (Zephan); Forever Battlegrounds (Rag); WoWForeverBuilds; Mobalytics (Saucy722) |
+| **Shadowburn** 1 | An instant finisher. | Wowhead (Zephan); Forever Battlegrounds (Rag); WoWForeverBuilds; Mobalytics (Saucy722) |
+| **Agonizing Flames** 1-3 | Harder crits from your Destruction spells. | Wowhead (Zephan); Forever Battlegrounds (Rag); Mobalytics (Saucy722) |
 
-| Against | Their build | Wins | Health margin |
-|---|---|---|---|
-| Warrior | [31/20/0](https://talentsforever.com/warrior/60/03303213032215111-5500013501--12) | 6% | -30 |
-| Rogue | [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | 7% | -58 |
-| Priest | [14/3/34](https://talentsforever.com/priest/60/00531010103-3-45002221211312251-12) | 8% | -35 |
-| Hunter | [5/46/0](https://talentsforever.com/hunter/60/5-3453552011523151--12) | 44% (1% draws) | -5 |
-| Warlock | [5/36/10](https://talentsforever.com/warlock/60/14-0055203201221301351-0055-12) | 2% | -37 |
-| Paladin | [0/20/31](https://talentsforever.com/paladin/60/-50322130013-05233011201301351-12) | 5% | -53 |
-| Shaman | [8/39/4](https://talentsforever.com/shaman/60/053-055030313051212251-04-12) | 78% | +31 |
-| Druid | [11/24/16](https://talentsforever.com/druid/60/05102201-0523200212011212-05033031001-12) | 1% | -54 |
-| Mage | [3/5/43](https://talentsforever.com/mage/60/003-5-053532330121331251-12) | 86% | +45 |
+**Near-core: 4 of 5.**
 
-**Their build:** the class's most-tagged PvP build on talentsforever.com (the field). **Health margin:** your share of health left at the end minus theirs, in points, averaged over the duels (above 0: you end healthier).
+- **Fel Vitality** 3: From Demonology: the demon takes part of the damage, and more Stamina. (Wowhead (Zephan); WoWForeverBuilds)
+- **Intensity** 3: Finish casts while under attack. (Forever Battlegrounds (Rag); Mobalytics (Saucy722))
+- **Ruin** 5: Harder crits from your Destruction spells. (Wowhead (Zephan); Forever Battlegrounds (Rag); Mobalytics (Saucy722))
+- **Shadow and Flame** 5, **Incinerate** 1: Shadowburn sets up Shadow and Flame; Incinerate for a target in kill range. (Forever Battlegrounds (Rag); Mobalytics (Saucy722))
+- **Bane of Havoc** 1: Conflagrate crits more often; Bane of Havoc copies part of your damage to a second target. (Wowhead (Zephan); Forever Battlegrounds (Rag))
 
-## Talents real PvP rates that it leaves out
+**Flex, with the count:**
 
-What taking each would change in the duels (points of win rate, its points taken from the build's cheapest talents), and who rates it:
+- **Fel Domination** 1 (3 of 5): Summon a new demon fast. (ours, from its tooltip)
+- **Improved Health Funnel** 1-2 (3 of 5): A stronger, cheaper Health Funnel to keep the demon alive. (ours, from its tooltip)
+- **Master Summoner** 2 (3 of 5): Summon demons faster and cheaper. (ours, from its tooltip)
+- **Pyroclasm** 2 (3 of 5): Soul Fire, Rain of Fire and Hellfire can stun for 3 seconds. (WoWForeverBuilds; Mobalytics (Saucy722))
+- **Fire and Brimstone** 3 (3 of 5): Conflagrate crits more often; Bane of Havoc copies part of your damage to a second target. (Wowhead (Zephan); Forever Battlegrounds (Rag))
+- **Demonic Energies** 2 (2 of 5): Your spells heal your demon; Life Tap fills its mana. (ours, from its tooltip)
+- **Demonic Sacrifice** 1 (2 of 5): Sacrifice the demon for a buff that depends on which it was. (ours, from its tooltip)
+- **Destructive Reach** 2 (2 of 5): 20% more range on Destruction spells. (ours, from its tooltip)
+- **Cataclysm** 1 (1 of 5): Cheaper Destruction spells. (ours, from its tooltip)
+- **Decimation** 2 (1 of 5): Soul Fire far sooner, and harder Shadow Bolts on a target in kill range. (ours, from its tooltip)
+- **Demonic Brand** 1 (1 of 5): Searing Pain brands the target for extra hits from your demon. (ours, from its tooltip)
+- **Grim Reach** 2 (1 of 5): 20% more range on Affliction spells. (ours, from its tooltip)
+- **Improved Corruption** 5 (1 of 5): An instant, harder Corruption. (ours, from its tooltip)
+- **Improved Sayaad** 1 (1 of 5): A longer Seduction from the Succubus or Incubus. (ours, from its tooltip)
+- **Soul Link** 1 (1 of 5): From Demonology: the demon takes part of the damage, and more Stamina. (Wowhead (Zephan); WoWForeverBuilds)
 
-- **Fel Concentration** 1 -> 3: +0.1 (class audit: resist); [that build](https://talentsforever.com/warlock/60/0530030310011-003-0055055133111001-12)
-- **Destructive Reach** 0 -> 2: -1.2 (2 of 2 TBC/WotLK builds); [that build](https://talentsforever.com/warlock/60/0550030110001-003-2055055133101001-12)
-- **Pyroclasm** 1 -> 2: -1.2 (class audit: low, stun); [that build](https://talentsforever.com/warlock/60/0550030110001-003-0055055133121001-12)
-- **Fire and Brimstone** 0 -> 3: -1.3 (2 of 2 TBC/WotLK builds); [that build](https://talentsforever.com/warlock/60/0550030110001-002-0055055133101301-12)
-- **Improved Health Funnel** 0 -> 2: -1.4 (2 of 2 TBC/WotLK builds); [that build](https://talentsforever.com/warlock/60/0550030110001-202-0055055133111001-12)
-- **Improved Shadow Bolt** 0 -> 4: -2.0 (1 of 2 TBC/WotLK builds); [that build](https://talentsforever.com/warlock/60/0550030110001-002-0455055133001001-12)
+## The builds
+
+| Source | Kind | Date | Build | What it is for | Counted |
+|---|---|---|---|---|---|
+| [Wowhead (Zephan)](https://www.wowhead.com/forever/guide/classes/warlock/destruction/talent-builds-pve-dps) | guide site, named author | 2026-11-04 | [0/21/30](https://talentsforever.com/warlock/60/-1050203201221101-20550551031003-12) | survivability with burst, in a group or solo | yes |
+| [Wowhead (Zephan)](https://www.wowhead.com/forever/guide/classes/warlock/destruction/talent-builds-pve-dps) | guide site, named author | 2026-11-04 | [0/16/35](https://talentsforever.com/warlock/60/-0050203201201-2050055133101351-12) | Fel Domination/Destruction: the full Destruction tree to Shadow and Flame and Incinerate, the most burst | no: shown only |
+| [Wowhead (Zephan)](https://www.wowhead.com/forever/guide/classes/warlock/destruction/talent-builds-pve-dps) | guide site, named author | 2026-11-04 | [18/0/33](https://talentsforever.com/warlock/60/2252000013021--2051055103101351-12) | Curse of Exhaustion/Destruction: Curse of Exhaustion, Nightfall and an instant Corruption from Affliction | no: shown only |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/warlock/destruction/) | guide site, named author | 2026-12-04 | [0/18/33](https://talentsforever.com/warlock/60/-2050203201201-0055050133101351-12) | Conflagrate burst | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/warlock/destruction/) | guide site, named author | 2026-12-04 | [18/0/33](https://talentsforever.com/warlock/60/2550002012001--0055050133101351-12) | defender: Curse of Exhaustion and an instant Corruption from Affliction in place of the Demonology points | no: shown only |
+| [WoWForeverBuilds](https://wowforeverbuilds.com/guide/destruction-warlock-pvp-guide) | fan site or theorycraft | 2026-11-16 | [0/16/35](https://talentsforever.com/warlock/60/-2050203010201-0055055131121051-12) | Molten Skin, Aftermath's Conflagrate daze, Pyroclasm stuns and Shadowburn | yes |
+| [Mobalytics (Saucy722)](https://mobalytics.gg/wow-forever/classes/destruction-warlock-pvp-guide) | guide site, named author | 2026-12-04 | [7/7/37](https://talentsforever.com/warlock/60/0052-00502-2053055133121051-12) | a Seduction or Soul Fire opener into Shadowburn and Conflagrate | yes |
+| [RankedBoost](https://rankedboost.com/world-of-warcraft/forever/build/warlock/destruction-pvp/) | aggregator, no author | 2026-11-28 | [0/10/41](https://talentsforever.com/warlock/60/-0050203-0055155133121351-12) | talents listed, no calculator link (the link here is ours, from its list) | yes |
+
+Not read: WoWForeverBuilds' "The Tank 21/21/9 Soul Link" hybrid (2026-10-10): its own calculator holds 37 of 51 points (7/21/9, made with older talent data), so there is no full build to count. Skill-Capped: one warlock PvP guide (Demonology). Mobalytics: one (Destruction). RankedBoost: one warlock PvP page (Destruction). Reddit and aotc.gg: closed to our tools.
+
+## Since the sources were written
+
+
+No hotfix since the sources were written changes a warlock talent (the 2026-12-04 tuning touched none; talentsforever.com's export of 2026-12-05 matches our trees), so no build is marked.
+
+## The duel lab's note
+
+This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
+
+| Build | Source | Duels won against the field | Easiest | Hardest |
+|---|---|---|---|---|
+| [0/21/30](https://talentsforever.com/warlock/60/-1050203201221101-20550551031003-12) | Wowhead (Zephan) | 28% | Mage 100% | Druid 1% |
+| [18/0/33](https://talentsforever.com/warlock/60/2550002012001--0055050133101351-12) | Forever Battlegrounds (Rag) (defender: Curse of Exhaustion and an instant Corruption from Affliction in place of the Demonology points) | 20% | Mage 100% | Paladin 0% |
+| [0/10/41](https://talentsforever.com/warlock/60/-0050203-0055155133121351-12) | RankedBoost | 19% | Mage 100% | Warlock 2% |
+| [0/18/33](https://talentsforever.com/warlock/60/-2050203201201-0055050133101351-12) | Forever Battlegrounds (Rag) | 18% | Mage 100% | Shaman 1% |
+| [18/0/33](https://talentsforever.com/warlock/60/2252000013021--2051055103101351-12) | Wowhead (Zephan) (Curse of Exhaustion/Destruction: Curse of Exhaustion, Nightfall and an instant Corruption from Affliction) | 18% | Mage 100% | Priest 0% |
+| [0/16/35](https://talentsforever.com/warlock/60/-2050203010201-0055055131121051-12) | WoWForeverBuilds | 16% | Mage 100% | Shaman 1% |
+| [0/16/35](https://talentsforever.com/warlock/60/-0050203201201-2050055133101351-12) | Wowhead (Zephan) (Fel Domination/Destruction: the full Destruction tree to Shadow and Flame and Incinerate, the most burst) | 16% | Mage 100% | Warlock 0% |
+| [7/7/37](https://talentsforever.com/warlock/60/0052-00502-2053055133121051-12) | Mobalytics (Saucy722) | 15% | Mage 100% | Warlock 0% |
+
+240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
+
+- **The lab's own duel build:** 17/3/31, 16% of duels (duelled on 2026-12-07 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/warlock/60/0550030110011-003-0055055133111001-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **It agrees on:** Bane, Molten Skin, Aftermath, Shadowburn, Agonizing Flames, Conflagrate, Ruin, Intensity, Bane of Havoc, Incinerate.
+- **It leaves out:** Demonic Embrace (5 of 5 sources take 5; it takes 3), Demonic Aegis (5 of 5 sources take 2; it takes 0), Fel Vitality (4 of 5 sources take 3; it takes 0), Shadow and Flame (4 of 5 sources take 5; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown; the others carry their measured cost below.
+- **Measured in duels, as options only:** Fel Vitality 0 -> 3: -5.5 points of wins; Demonic Aegis 0 -> 2: -7.0 points of wins.
+- **It takes what no source takes:** Suppression, Improved Drains, Fel Concentration, Amplify Curse, Nightfall, Curse of Exhaustion.
 
 ## Limits
 
-- The duel lab: level-60 one-against-one duels in an open field (no line of sight, no terrain), dungeon-blue gear, no consumables, racials or trinkets, 240 duels a matchup with both start orders; the lab's AI against the lab's AI. A model of stated assumptions, not a measurement.
-- Demons since round 2 (2026-11-17): each class answers a demon the way players do (control on it; a melee side kept out of reach swings at it), and the warlock summons a dead demon again through Fel Domination, but no class turns its attacks on the demon beyond white swings. The warlock's numbers lean high where the demon keeps the foe busy.
+- The sources were read on 2026-12-07 and decoded against the live talent trees (client 1.60.1.71309); each counted build is legal there. A community build is what players recommend, not a measurement; no simulator plays battlegrounds.
+- Talentsforever.com's popular list carries no mode, so it is no PvP source on its own.
 
-More: [the research page](../research/pvp/README.md) (every tree's search, the blind-spot check, the never-cast talents) and [every matchup of the field](../../_reference/pvp-matchups.md).
+More: [the research page](../research/pvp/README.md) (the duel lab's searches and checks) and [every matchup of the field](../../_reference/pvp-matchups.md).
 
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-04 from the duel lab's records (the newest: 2026-12-04). Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-07 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

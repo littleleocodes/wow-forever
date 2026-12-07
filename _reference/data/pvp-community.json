@@ -78,7 +78,7 @@
      "split_note": "They split on the second tree: Arcane (Presence of Mind, Improved Counterspell) against Frost (Ice Block, Frostbite, Shatter)."
     },
     "Arcane": {
-     "lab_cause": "not clear from the records. Against the warrior and the shaman the two deal damage at about the same rate, and the lab's build ends its duels with more health left (48% against 21% against the warrior); the hunter and rogue gaps do not show in the profile (19% and 17%, 12% and 3%). Cause not examined beyond that. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/mage-2026-12-07.log.)",
+     "lab_cause": "not clear from the records. Against the warrior the two deal damage at about the same rate, and the lab's build ends its duels with more health left (48% against 21%). Cause not examined beyond that. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/mage-2026-12-07.log.)",
      "split_note": "They split on the second tree: Fire (Pyroblast, Impact) against Frost (Ice Block, Shatter)."
     }
    }
@@ -179,7 +179,7 @@
      ]
     },
     "Combat": {
-     "lab_cause": "partly examined. Against the shaman the lab's build finishes with Eviscerate 1.3 times a duel against 0.5 (Premeditation, Initiative and Setup give it combo points), for 1,191 Eviscerate damage against 324; the priest gap reverses in the profile (43% against 58% of duels), so that part is not explained. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/rogue-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)",
+     "lab_cause": "partly examined. Against the shaman the lab's build finishes with Eviscerate 1.3 times a duel against 0.5 (Premeditation, Initiative and Setup give it combo points), for 1,191 Eviscerate damage against 324; against the priest and the warlock the WoWForeverBuilds build wins more (the profile shows it for the priest too: 58% of duels against 43%), which is not explained. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/rogue-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)",
      "reasons": [
       {"talents": ["Adrenaline Rush", "Blade Flurry"], "why": "The burst window: double Energy, then faster swings on two targets.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
       {"talents": ["Aggression", "Coup de Grace", "Efficient Strikes"], "why": "Cheaper, harder Sinister Strikes and Eviscerates.", "sources": ["Forever Battlegrounds (Rag)"], "changed": "Aggression doubled on 2026-12-04 (10/20/30%, from 5/10/15%)."},
@@ -330,7 +330,7 @@
      ]
     },
     "Survival": {
-     "lab_cause": "more health and harder traps. The lab's build takes Survivalist 5 against 2 and Clever Traps 2 against 1; its Immolation Trap does 1.5 to 2.9 times the damage (552 against 192 against the warrior, 757 against 511 against the druid), and it ends its duels with more health left (11% and 34%, against 7% and 28%). The Skill-Capped build spends those points on Strider Kick, Entrapment and Survivalist's Discipline: control and cooldowns, which an open duel values least. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/hunter-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)",
+     "lab_cause": "more health and harder traps. The lab's build takes Survivalist 5 against 2 and Clever Traps 2 against 1; its Immolation Trap does 1.5 to 2.9 times the damage (552 against 192 against the warrior, 757 against 511 against the druid), and it ends its duels with more health left (11% and 34%, against 7% and 28%). The Skill-Capped build spends those points on Strider Kick, Entrapment and Survivalist's Discipline: control and cooldowns, which an open duel values least. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/hunter-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.) The hunter and mage gaps of the same-day duels were not profiled; the warrior and druid ones above were.",
      "see_also": "Wowhead's Survival PvP build has 29 Survival points and 22 in Beast Mastery: it is on [Beast-Survival](beast-survival.md).",
      "table_note": "Wowhead's Survival PvP build is in the table but not counted: with 29 Survival points it is a Beast-Survival split by this project's rule (30 points in a tree), so it is counted on [Beast-Survival](beast-survival.md), though its author files it under Survival.",
      "reasons": [
@@ -575,7 +575,7 @@
      ]
     },
     "Enhancement": {
-     "lab_cause": "not clear from the records. Against the warrior and the rogue the two builds cast and deal about the same (Earth Shock 1,410 against 1,175 damage a duel against the warrior; 4,053 against 3,957 in all against the rogue); the lab's build ends the warrior duels with a little more health left (7% against 4%), which turns many close losses into wins.",
+     "lab_cause": "not clear from the records. Against the warrior and the rogue the two builds cast and deal about the same (Earth Shock 1,410 against 1,175 damage a duel against the warrior; 4,053 against 3,957 in all against the rogue); the lab's build ends the warrior duels with a little more health left (7% against 4%), which turns many close losses into wins. The mage and paladin gaps of the same-day duels were not profiled.",
      "table_note": "Two more builds from Wowhead (Yebb)'s Enhancement guide are in the table but not counted here: its Control build (18/26/7) is an Elemental/Enhancement split by this project's rule, counted on [Elemental-Enhancement](elemental-enhancement.md), and its Sustain build (0/19/32) is Restoration, counted on [Restoration](restoration.md).",
      "reasons": [
       {"talents": ["Stormstrike", "Improved Stormstrike"], "why": "Weapon damage on a short cooldown that makes the next shock or bolt hit harder; a dodge or parry resets it, and it gives mana regeneration while casting.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
@@ -818,6 +818,7 @@
      ]
     },
     "Protection": {
+     "lab_cause": "more Shield Slams and rage to spend. The lab's 8/12/31 takes Cruelty 5, Unbridled Wrath 5, Improved Tactical Mastery 3, Piercing Howl and Enrage where Forever Battlegrounds' 7/0/44 takes Improved Charge, Iron Will, Anticipation, Improved Revenge, Improved Thunder Clap, Improved Disarm, Vanguard and Improved Shield Wall. Against the paladin its Shield Slam does 3,315 damage a duel against 2,748 and it presses Heroic Strike 4.9 times against 1.8 (44% of duels won against 24%); against the mage it slams 3.1 times against 2.1 and slows with Piercing Howl 2.8 times, which the other build does not take (41% against 26%). The druid gap was not profiled. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/warrior-2026-12-07.log.)",
      "reasons": [
       {"talents": ["Concussion Blow"], "why": "A 5-second stun.", "sources": ["Wowhead (Riyani)", "WoWForeverBuilds", "Forever Battlegrounds (Rag)"]},
       {"talents": ["Improved Shield Bash"], "why": "Shield Bash silences for 3 seconds: lock down a healer.", "sources": ["Wowhead (Riyani)", "WoWForeverBuilds", "Forever Battlegrounds (Rag)"]},
@@ -901,6 +902,7 @@
    ],
    "specs": {
     "Affliction": {
+     "lab_cause": "harder drains and no snare to keep up. Both builds are 30/21/0. The lab's takes Improved Drains, Soul Siphon, Suppression, Unholy Power and Improved Sayaad where Wowhead (Zephan)'s takes Curse of Exhaustion, Malevolence, Grim Reach, Improved Life Tap and Improved Voidwalker. Against the druid the Wowhead build spends 5.5 global cooldowns a duel on Curse of Exhaustion (the druid shifts it off) and 3 on the wand; the lab's kills in 37 seconds against 79 and wins 97% of those duels against 20%. Against the warrior the two are close (57% and 52%). A snare that a druid's shift removes is worth less in this lab's open-field duel than with a team. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/warlock-2026-12-07.log.)",
      "reasons": [
       {"talents": ["Shadow Mastery"], "why": "The damage core: more Shadow damage from the dots and the drains.", "sources": ["Wowhead (Zephan)", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
       {"talents": ["Soul Link", "Demonic Embrace", "Fel Vitality"], "why": "Survive focus: the demon takes part of the damage, and more Stamina.", "sources": ["Wowhead (Zephan)", "WoWForeverBuilds"]},
@@ -915,6 +917,7 @@
      ]
     },
     "Demonology": {
+     "lab_cause": "hit and drains. The lab's 11/30/10 takes Suppression, Improved Drains, Unholy Power, Amplify Curse and Bane where Skill-Capped's 7/33/11 takes Demonic Pact, Demonic Brand, Improved Felhunter, Destructive Reach, Grim Reach and Shadowburn. Against the druid the lab's kills in 51 seconds against 79 and wins 78% of those duels against 23%; against the warrior 38% against 20%, ending with 9% of its health against 4%. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/warlock-2026-12-07.log.)",
      "table_note": "Wowhead (Zephan)'s Tri-spec (16/24/11) is in the table but not counted here: an Affliction/Demonology split by this project's rule, built for battlegrounds as a Soul Link survivor with Shadow Bolts and Shadowburn. The [Affliction-Demonology](affliction-demonology.md) page holds the same trees built around Siphon Life and the drains.",
      "reasons": [
       {"talents": ["Demonic Pact", "Demonic Sacrifice"], "why": "Keep Demonic Sacrifice's buff with a demon out: 15% more Shadow damage and the demon's control.", "sources": ["Skill-Capped", "Wowhead (Zephan)", "Forever Battlegrounds (Rag)"]},
@@ -944,6 +947,7 @@
      ]
     },
     "Hybrid Affliction/Demonology": {
+     "lab_rotation": "The lab plays it with Affliction's rotation (its bigger tree), which casts what the build is built on: Drain Life 4.0 and Siphon Life 0.8 times a duel, Corruption and Bane of Agony, with the Felhunter out for Soul Link.",
      "intro": "Siphon Life and Soul Link (\"SL/SL\") with Curse of Exhaustion: Skill-Capped posts it on its Demonology guide as a very good alternative. One source does not make a lead: the page is thin.",
      "reasons": [
       {"talents": ["Siphon Life", "Soul Link"], "why": "A dot that heals you, and a demon that takes part of the damage.", "sources": ["Skill-Capped"]},
@@ -953,6 +957,7 @@
      ]
     },
     "Hybrid Affliction/Destruction": {
+     "lab_skip": "Not played as built by the duel lab. The lab plays it with Affliction's rotation (its bigger tree): the wand (5.2 shots a duel), Drain Life and Fear. Shadow Bolt, which Shadow Mastery and Ruin are taken for, comes 0.3 times a duel and Shadowburn 0.1, so its 23% of duels won against the field would measure the drains, not this build.",
      "intro": "Shadow Mastery and Ruin (\"SM/Ruin\"): Wowhead (Zephan) posts it on the Affliction guide for burst with a group that keeps pressure off you. One source does not make a lead: the page is thin.",
      "reasons": [
       {"talents": ["Ruin", "Malevolence"], "why": "Burst: harder crits on Shadow Bolt and the Destruction spells.", "sources": ["Wowhead (Zephan)"]},
@@ -1041,6 +1046,8 @@
    ],
    "specs": {
     "Balance": {
+     "lab_cause": "partly examined. The lab's 31/8/12 takes Improved Starfire 2 (a stun), Eclipse 3, Furor and Feral Swiftness where Skill-Capped's Restokin 34/0/17 takes Dreamstate, Reflection, Swiftmend and Bloom. Against the mage the lab's Starfire does 2,429 damage a duel against 2,047 and it wins 78% of those duels against 68%; the druid gap does not show in the profile (48% against 54%), and the warrior's was not profiled. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/druid-2026-12-07.log.)",
+     "see_also": "Three sources post a 16/11/24 all-round build with 16 Balance points, the Tri-Spec: it is on the [Balance/Restoration hybrid](hybrid-balance-restoration.md) page.",
      "reasons": [
       {"talents": ["Moonkin Form"], "why": "More Arcane and Nature damage and far more armor: the caster can take hits.", "sources": ["Skill-Capped", "Wowhead (DrWonder)", "Forever Battlegrounds (Rag)"]},
       {"talents": ["Overgrowth", "Improved Entangling Roots"], "why": "Entangling Roots holds up to three enemies and is harder to interrupt: keep your distance.", "sources": ["Wowhead (DrWonder)", "Forever Battlegrounds (Rag)"]},
@@ -1052,6 +1059,7 @@
      ]
     },
     "Feral Combat": {
+     "lab_cause": "heals. The lab's 0/30/21 takes Nature's Swiftness, Swiftmend, Gift of Nature 3 and Improved Rejuvenation 3 where Skill-Capped's 7/31/13 takes Genesis 5, Nature's Reach, Feral Charge, Shifting Power, Predatory Discipline and Natural Instinct. Against the warlock it heals 4,278 a duel against 1,601 (Nature's Swiftness into Healing Touch: 2,146), deals 9,014 damage against 6,141 and ends with 46% of its health against 11% (98% of duels won against 20%); against the mage 84% against 48%. The rogue and shaman gaps were not profiled. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/druid-2026-12-07.log.)",
      "reasons": [
       {"talents": ["Feral Charge"], "why": "Charge in Bear Form to immobilize and interrupt for 4 seconds, or leap behind the target.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds", "Wowhead (Lexolas)"]},
       {"talents": ["Shifting Power"], "why": "Turn mana into 40 Energy at once: burst, or Energy back after a shift.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "Wowhead (Lexolas)"]},
@@ -1063,7 +1071,9 @@
      ]
     },
     "Restoration": {
-     "table_note": "Skill-Capped's Resto Feral Build (11/23/17) is in the table but not counted here: a Feral Combat/Restoration split by this project's rule, with no second source. Three sources post a 16/11/24 Balance/Restoration build as the all-round Restoration druid: it is on the [Balance/Restoration hybrid](hybrid-balance-restoration.md) page.",
+     "lab_cause": "not shown by the profile: against the druid the two won 48% and 46% of 120 duels in the lab's default gear (the same-day duels give each build its best gear row), and the paladin gap was not profiled. The lab's 11/9/31 takes Genesis, Nature's Majesty, Nature's Reach and Ferocity where Forever Battlegrounds' 0/11/40 takes Feral Charge, Brutal Impact, Improved Regrowth and Wild Growth. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/druid-2026-12-07.log.)",
+     "lab_rotation": "The lab plays Restoration with the class's leveling rotation, Feral's: Cat Form melee with Rejuvenation, Swiftmend and Nature's Swiftness in between (Forever Battlegrounds' build: about 21 swings and 5 Claws a duel against 2.8 Rejuvenations). The community's builds are battleground healers; a duel between two AIs measures little of what they are for.",
+     "table_note": "Skill-Capped's Resto Feral Build (11/23/17) is in the table but not counted here: a Feral Combat/Restoration split by this project's rule, with no second source. Three sources post a 16/11/24 Balance/Restoration build as the all-round Restoration druid, the Tri-Spec: it is on the [Balance/Restoration hybrid](hybrid-balance-restoration.md) page.",
      "reasons": [
       {"talents": ["Nature's Swiftness"], "why": "An instant big heal, or an instant Entangling Roots, when it counts.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
       {"talents": ["Swiftmend", "Bloom"], "why": "Instant heals on a target with your HoTs.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
@@ -1073,7 +1083,9 @@
      ]
     },
     "Hybrid Balance/Restoration": {
-     "intro": "The all-round druid: Insect Swarm from Balance, Feral Charge from Feral, Nature's Swiftness and Swiftmend from Restoration. Three sources post this 16/11/24 split as a PvP build of its own: Skill-Capped (its generalist Restoration build), Wowhead (Frankensteak)'s Restoration PvP build and Wowhead (L0uki)'s Tri-Spec.",
+     "lab_skip": "Not played as built by the duel lab. The lab plays it with Feral's rotation (the class's leveling rotation for its lead tree, Restoration): Cat Form melee (about 21 swings and 5 Claws a duel), with Feral Charge once, Swiftmend 1.5 and Nature's Swiftness 0.8 times a duel. Insect Swarm, the Balance half the sources name, is never cast, and the build's roots-and-heals play is not what the lab's cat does, so its 32-38% of duels won against the field would measure the cat, not this build.",
+     "title": "Tri-Spec (Balance/Restoration hybrid)",
+     "intro": "The all-round druid that survives, controls and outlasts, with points in all three trees: Insect Swarm from Balance, Feral Charge and a longer Bash from the 11 Feral points, Nature's Swiftness and Swiftmend from Restoration. Three sources post this 16/11/24 split as a PvP build of its own: Skill-Capped (its generalist Restoration build, \"Tri-Spec\"), Wowhead (Frankensteak)'s Restoration PvP build and Wowhead (L0uki)'s Tri-Spec. Two of the three are Wowhead guides, by different authors: two sites, not three. No two of the three builds are the same; they are 6 to 13 points apart.",
      "reasons": [
       {"talents": ["Insect Swarm"], "why": "An instant dot that also lowers the target's chance to hit.", "sources": ["Skill-Capped", "Wowhead (Frankensteak)", "Wowhead (L0uki)"]},
       {"talents": ["Feral Charge", "Brutal Impact", "Feral Swiftness"], "why": "Charge in Bear Form to immobilize and interrupt; a longer Bash; faster on foot.", "sources": ["Skill-Capped", "Wowhead (Frankensteak)", "Wowhead (L0uki)"]},

@@ -1,0 +1,188 @@
+##### Balance lab
+
+=== druid vs druid: 120 duels, druid wins 48%, loses 52%, draws 0%; 37.9 s a duel
+  druid: 7302 damage a duel (193 a second), 3758 healing, 18% health left, 48% mana left
+    damage: Starfire 3864, Moonfire 1697, Wrath 930, Insect Swarm 811
+    healing: Regrowth 3758
+    casts: Starfire 5.2, Wrath 3.9, Moonfire 2.3, Regrowth 2.1, Insect Swarm 1.9, Faerie Fire 1.4, Moonkin Form 0.5, Innervate 0.4
+    seconds: controlled 0.8, casting 24.7, gcd 9.2, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 2.2, idle_other 0.0, inactive 0.0
+    control taken (s): Starfire Stun 2.2; trinket 0.46, interrupted 0.00
+    WASTE control into immunity (a duel): Starfire Stun (DR) 0.01
+  druid: 7113 damage a duel (188 a second), 3941 healing, 17% health left, 46% mana left
+    damage: Starfire 3803, Moonfire 1665, Wrath 868, Insect Swarm 778
+    healing: Regrowth 3941
+    casts: Starfire 5.3, Wrath 3.8, Moonfire 2.3, Regrowth 2.2, Insect Swarm 1.9, Faerie Fire 1.4, Moonkin Form 0.6, Innervate 0.4
+    seconds: controlled 0.6, casting 25.1, gcd 9.0, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 2.2, idle_other 0.0, inactive 0.0
+    control taken (s): Starfire Stun 1.7; trinket 0.38, interrupted 0.00
+
+=== druid vs mage: 120 duels, druid wins 78%, loses 21%, draws 1%; 26.1 s a duel
+  druid: 3313 damage a duel (127 a second), 604 healing, 33% health left, 70% mana left
+    damage: Starfire 2429, Moonfire 437, Insect Swarm 253, Wrath 194
+    healing: Regrowth 604
+    casts: Starfire 4.0, Moonfire 1.5, Insect Swarm 1.0, Wrath 1.0, Regrowth 0.3, Moonkin Form 0.0
+    seconds: controlled 0.0, casting 14.4, gcd 4.5, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.1, idle_oom 0.0, idle_other 6.6, inactive 0.0
+    control taken (s): Frostbite 2.4, Polymorph 0.1; trinket 0.00, interrupted 1.27
+    WASTE control into immunity (a duel): Starfire Stun 0.05
+    WASTE damage into immunity (a duel): Starfire 0.51, Wrath 0.12
+  mage: 3274 damage a duel (125 a second), 0 healing, 6% health left, 67% mana left
+    damage: Frostbolt 2422, Ice Lance 435, Fire Blast 416, Wand 1
+    casts: Frostbolt 3.8, Counterspell 1.3, Ice Block 0.8, Fire Blast 0.7, Blink 0.4, Ice Lance 0.3, Ice Barrier 0.3, Cold Snap 0.3, Wand 0.0, Polymorph 0.0
+    seconds: controlled 0.2, casting 14.9, gcd 3.0, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 7.6
+    control taken (s): Starfire Stun 1.3; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Frostbite by Ice Lance 0.29, Frostbite by Fire Blast 0.02, Frostbite by Frostbolt 0.01
+##### Balance source
+
+=== druid vs druid: 120 duels, druid wins 54%, loses 45%, draws 1%; 34.8 s a duel
+  druid: 7072 damage a duel (203 a second), 3746 healing, 14% health left, 52% mana left
+    damage: Starfire 4672, Moonfire 1506, Insect Swarm 741, Wrath 152
+    healing: Regrowth 3746
+    casts: Starfire 6.4, Regrowth 2.2, Moonfire 2.1, Insect Swarm 1.8, Faerie Fire 1.3, Wrath 0.8, Moonkin Form 0.4, Innervate 0.4
+    seconds: controlled 0.0, casting 25.1, gcd 8.2, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.6, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+  druid: 7230 damage a duel (208 a second), 3527 healing, 12% health left, 53% mana left
+    damage: Starfire 4849, Moonfire 1555, Insect Swarm 705, Wrath 122
+    healing: Regrowth 3527
+    casts: Starfire 6.7, Moonfire 2.0, Regrowth 2.0, Insect Swarm 1.7, Faerie Fire 1.3, Wrath 0.7, Innervate 0.4, Moonkin Form 0.3
+    seconds: controlled 0.0, casting 25.4, gcd 7.9, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.6, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+
+=== druid vs mage: 120 duels, druid wins 68%, loses 32%, draws 0%; 29.2 s a duel
+  druid: 3231 damage a duel (111 a second), 899 healing, 21% health left, 78% mana left
+    damage: Starfire 2047, Moonfire 476, Wrath 391, Insect Swarm 316
+    healing: Regrowth 899
+    casts: Starfire 3.3, Wrath 3.3, Moonfire 1.4, Insect Swarm 1.0, Regrowth 0.4
+    seconds: controlled 0.0, casting 17.0, gcd 3.5, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 8.1, inactive 0.0
+    control taken (s): Frostbite 3.2; trinket 0.00, interrupted 1.13
+    WASTE damage into immunity (a duel): Wrath 0.46, Starfire 0.14
+  mage: 4114 damage a duel (141 a second), 0 healing, 7% health left, 65% mana left
+    damage: Frostbolt 3163, Ice Lance 586, Fire Blast 364, Wand 2
+    casts: Frostbolt 4.9, Counterspell 1.1, Ice Block 0.9, Fire Blast 0.6, Ice Lance 0.5, Ice Barrier 0.4, Cold Snap 0.3, Wand 0.0
+    seconds: controlled 0.0, casting 17.5, gcd 2.2, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 9.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Frostbite by Ice Lance 0.42, Frostbite by Frostbolt 0.04, Frostbite by Fire Blast 0.03, Frostbite by Wand 0.01
+##### FeralCombat lab
+
+=== druid vs warlock: 120 duels, druid wins 98%, loses 2%, draws 0%; 57.9 s a duel
+  druid: 9014 damage a duel (156 a second), 4278 healing, 46% health left, 47% mana left
+    damage: Claw 2158, Melee 1914, Rip 1768, Rake 1151, Ferocious Bite 997, Melee (pet) 909, Pounce 118
+    healing: Healing Touch 2146, Rejuvenation 1226, Swiftmend 604, Regrowth 302
+    casts: Melee 37.1, Claw 8.7, Rake 4.1, Rejuvenation 1.9, Rip 1.7, Cat Form 1.5, Ferocious Bite 1.3, Pounce 1.0, Dash 1.0, Nature's Swiftness 1.0, Healing Touch 1.0, Swiftmend 0.6, Regrowth 0.2, Innervate 0.2
+    seconds: controlled 11.7, casting 1.0, gcd 22.3, idle_swinging 12.0, idle_wanding 0.0, idle_far 0.5, idle_oom 0.0, idle_other 9.3, inactive 0.0
+    control taken (s): Fear 26.8, Death Coil 3.0, Spell Lock 1.3; trinket 1.00, interrupted 0.42
+  warlock: 6560 damage a duel (113 a second), 3481 healing, 0% health left, 10% mana left
+    damage: Felhunter melee 1731, Drain Life 1704, Bane of Agony 1062, Corruption 973, Death Coil 488, Immolate 338, Wand 265
+    healing: Drain Life 1704, Create Healthstone 1380, Death Coil 397
+    casts: Drain Life 8.9, Fear 3.4, Wand 2.8, Corruption 1.8, Bane of Agony 1.4, Death Coil 1.0, Create Healthstone 1.0, Fel Domination 0.8, Immolate 0.6, Summon Felhunter 0.5
+    seconds: controlled 2.2, casting 39.4, gcd 4.0, idle_swinging 0.0, idle_wanding 0.2, idle_far 0.9, idle_oom 0.0, idle_other 3.1, inactive 0.0
+    control taken (s): Pounce 2.2; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Drain Life 1.03, fear by Bane of Agony 0.33, fear by Corruption 0.22, fear by Wand 0.06, fear by Immolate 0.02
+
+=== druid vs mage: 120 duels, druid wins 84%, loses 16%, draws 0%; 34.9 s a duel
+  druid: 3486 damage a duel (100 a second), 2541 healing, 59% health left, 30% mana left
+    damage: Claw 935, Rip 811, Melee 727, Rake 467, Ferocious Bite 455, Pounce 92
+    healing: Healing Touch 1190, Rejuvenation 654, Swiftmend 452, Regrowth 245
+    casts: Melee 14.0, Claw 4.3, Cat Form 4.2, Rake 1.9, Rejuvenation 1.5, Pounce 1.0, Dash 1.0, Rip 0.9, Nature's Swiftness 0.8, Ferocious Bite 0.6, Healing Touch 0.5, Swiftmend 0.5, Innervate 0.5, Regrowth 0.2
+    seconds: controlled 0.0, casting 0.2, gcd 18.2, idle_swinging 2.9, idle_wanding 0.0, idle_far 0.7, idle_oom 0.1, idle_other 12.1, inactive 0.0
+    control taken (s): Frost Nova 12.4, Frostbite 6.1; trinket 0.00, interrupted 0.16
+  mage: 4302 damage a duel (123 a second), 0 healing, 6% health left, 10% mana left
+    damage: Frostbolt 1042, Cone of Cold 930, Fire Blast 755, Ice Lance 650, Arcane Explosion 608, Frost Nova 210, Wand 107
+    casts: Arcane Explosion 2.1, Frost Nova 1.9, Blink 1.5, Fire Blast 1.4, Cone of Cold 1.4, Frostbolt 1.4, Wand 1.2, Mana Shield 1.0, Ice Block 0.7, Cold Snap 0.6, Ice Barrier 0.6, Ice Lance 0.5, Counterspell 0.2
+    seconds: controlled 0.4, casting 7.1, gcd 13.3, idle_swinging 0.0, idle_wanding 1.7, idle_far 0.7, idle_oom 0.9, idle_other 3.4, inactive 5.0
+    control taken (s): Pounce 2.2; trinket 0.00, interrupted 0.00
+    WASTE control into immunity (a duel): Frostbite (DR) 0.02, Frost Nova (DR) 0.02
+    WASTE own control broken (a duel): Frostbite by Frostbolt 0.35, Frostbite by Ice Lance 0.10, Frost Nova by Ice Lance 0.07, Frost Nova by Wand 0.03, Frostbite by Wand 0.03, Frost Nova by Fire Blast 0.02
+##### FeralCombat source
+
+=== druid vs warlock: 120 duels, druid wins 20%, loses 80%, draws 0%; 46.2 s a duel
+  druid: 6141 damage a duel (133 a second), 1601 healing, 11% health left, 84% mana left
+    damage: Rip 1632, Claw 1364, Melee 1336, Rake 931, Melee (pet) 476, Ferocious Bite 262, Pounce 140
+    healing: Rejuvenation 866, Regrowth 466, Healing Touch 269
+    casts: Melee 23.7, Claw 5.1, Rake 2.8, Rejuvenation 1.3, Rip 1.2, Feral Charge 1.2, Pounce 1.0, Dash 0.9, Ferocious Bite 0.3, Cat Form 0.3, Regrowth 0.2, Healing Touch 0.1, Innervate 0.0
+    seconds: controlled 9.1, casting 3.3, gcd 12.1, idle_swinging 15.3, idle_wanding 0.0, idle_far 0.1, idle_oom 0.0, idle_other 5.6, inactive 0.0
+    control taken (s): Fear 20.6, Spell Lock 3.1, Death Coil 3.0; trinket 1.00, interrupted 1.02
+  warlock: 5363 damage a duel (116 a second), 3289 healing, 46% health left, 26% mana left
+    damage: Drain Life 1650, Felhunter melee 1424, Bane of Agony 766, Corruption 683, Death Coil 484, Immolate 268, Wand 88
+    healing: Drain Life 1650, Create Healthstone 1188, Death Coil 451
+    casts: Drain Life 7.7, Fear 2.7, Corruption 1.2, Bane of Agony 1.1, Death Coil 1.0, Wand 1.0, Create Healthstone 0.8, Immolate 0.5, Fel Domination 0.2, Summon Felhunter 0.1, Life Tap 0.0
+    seconds: controlled 2.9, casting 33.8, gcd 3.1, idle_swinging 0.0, idle_wanding 0.1, idle_far 0.0, idle_oom 0.0, idle_other 3.1, inactive 0.0
+    control taken (s): Pounce 2.9; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Drain Life 0.53, fear by Bane of Agony 0.16, fear by Corruption 0.11, fear by Wand 0.05
+
+=== druid vs mage: 120 duels, druid wins 48%, loses 52%, draws 0%; 31.0 s a duel
+  druid: 2947 damage a duel (95 a second), 950 healing, 22% health left, 35% mana left
+    damage: Claw 723, Rip 634, Melee 628, Rake 586, Ferocious Bite 238, Pounce 138
+    healing: Rejuvenation 604, Regrowth 346
+    casts: Melee 13.6, Cat Form 5.2, Claw 2.9, Rake 1.9, Feral Charge 1.3, Rejuvenation 1.2, Pounce 1.0, Rip 0.9, Dash 0.8, Innervate 0.6, Ferocious Bite 0.3, Regrowth 0.2
+    seconds: controlled 0.0, casting 0.8, gcd 16.9, idle_swinging 1.2, idle_wanding 0.0, idle_far 0.2, idle_oom 0.0, idle_other 11.4, inactive 0.0
+    control taken (s): Frost Nova 11.5, Frostbite 5.9, Polymorph 0.2; trinket 0.00, interrupted 0.64
+  mage: 4366 damage a duel (141 a second), 0 healing, 18% health left, 9% mana left
+    damage: Cone of Cold 1002, Frostbolt 953, Ice Lance 838, Fire Blast 694, Arcane Explosion 588, Frost Nova 176, Wand 89, Scorch 26
+    casts: Arcane Explosion 2.1, Frost Nova 1.6, Blink 1.6, Cone of Cold 1.4, Fire Blast 1.3, Frostbolt 1.2, Mana Shield 1.0, Wand 1.0, Ice Block 0.9, Ice Lance 0.7, Counterspell 0.6, Cold Snap 0.5, Ice Barrier 0.4, Scorch 0.1, Polymorph 0.0
+    seconds: controlled 0.4, casting 6.2, gcd 12.5, idle_swinging 0.0, idle_wanding 0.9, idle_far 0.1, idle_oom 0.3, idle_other 4.2, inactive 4.3
+    control taken (s): Pounce 2.9; trinket 0.00, interrupted 0.00
+    WASTE control into immunity (a duel): Frostbite (DR) 0.02, Frost Nova (DR) 0.01
+    WASTE own control broken (a duel): Frostbite by Frostbolt 0.49, Frostbite by Ice Lance 0.16, Frost Nova by Ice Lance 0.04, Frost Nova by Wand 0.03, Frost Nova by Frostbolt 0.01, Frostbite by Wand 0.01
+##### Restoration lab
+
+=== druid vs warrior: 120 duels, druid wins 13%, loses 87%, draws 0%; 34.1 s a duel
+  druid: 2906 damage a duel (85 a second), 3209 healing, 4% health left, 23% mana left
+    damage: Melee 710, Claw 567, Rake 562, Thorns 408, Ferocious Bite 270, Pounce 190, Rip 122, Entangling Roots 78
+    healing: Swiftmend 1050, Healing Touch 978, Rejuvenation 683, Regrowth 498
+    casts: Melee 10.8, Claw 2.8, Rejuvenation 2.1, Cat Form 2.1, Rake 1.9, Swiftmend 1.3, Pounce 1.0, Bear Form 1.0, Bash 1.0, Barkskin 1.0, Nature's Swiftness 0.8, Healing Touch 0.7, Entangling Roots 0.5, Ferocious Bite 0.4, Regrowth 0.4, Innervate 0.3
+    seconds: controlled 1.0, casting 1.9, gcd 20.2, idle_swinging 5.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 5.3, inactive 0.0
+    control taken (s): Intimidating Shout 2.6, Intercept 1.0, Improved Hamstring 0.5; trinket 0.33, interrupted 0.58
+    WASTE own control broken (a duel): Entangling Roots by Thorns 0.41, Entangling Roots by Melee 0.17, Entangling Roots by Claw 0.11, Entangling Roots by Rake 0.02
+  warrior: 7695 damage a duel (226 a second), 196 healing, 35% health left
+    damage: Melee 2824, Mortal Strike 1763, Overpower 1235, Execute 783, Slam 406, Deep Wounds 345, Heroic Strike 163, Hamstring 100, Pummel 38, Intercept 28
+    healing: Blood Craze 196
+    casts: Melee 8.4, Overpower 4.1, Hamstring 4.1, Mortal Strike 3.3, Berserker Stance 1.9, Battle Stance 1.8, Reckless Swings 1.1, Piercing Howl 1.1, Bloodrage 1.0, Retaliation 1.0, Intercept 0.9, Recklessness 0.9, Slam 0.8, Execute 0.8, Pummel 0.8, Intimidating Shout 0.3
+    seconds: controlled 3.5, casting 0.0, gcd 16.5, idle_swinging 8.3, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 5.1, inactive 0.0
+    control taken (s): Entangling Roots 12.7, Bash 2.0, Pounce 1.6; trinket 0.58, interrupted 0.00
+
+=== druid vs druid: 120 duels, druid wins 48%, loses 52%, draws 0%; 66.0 s a duel
+  druid: 10956 damage a duel (166 a second), 7887 healing, 25% health left, 20% mana left
+    damage: Melee 2850, Claw 2480, Rip 2096, Rake 1651, Thorns 1008, Ferocious Bite 452, Entangling Roots 335, Pounce 84
+    healing: Swiftmend 3013, Regrowth 2198, Rejuvenation 1966, Healing Touch 710
+    casts: Melee 34.8, Claw 9.6, Rake 5.3, Rejuvenation 3.2, Cat Form 3.2, Swiftmend 2.2, Rip 1.8, Entangling Roots 1.7, Faerie Fire 1.3, Barkskin 1.1, Bear Form 1.1, Bash 1.0, Regrowth 0.9, Innervate 0.7, Nature's Swiftness 0.5, Ferocious Bite 0.5
+    seconds: controlled 2.6, casting 5.6, gcd 36.9, idle_swinging 11.9, idle_wanding 0.0, idle_far 0.0, idle_oom 0.1, idle_other 7.4, inactive 0.0
+    control taken (s): Entangling Roots 23.0, Bash 2.7, Pounce 0.8; trinket 0.24, interrupted 0.00
+    WASTE own control broken (a duel): Entangling Roots by Thorns 1.23, Entangling Roots by Melee 0.39, Entangling Roots by Rake 0.07, Entangling Roots by Claw 0.06, Entangling Roots by Ferocious Bite 0.01
+  druid: 11156 damage a duel (169 a second), 7776 healing, 27% health left, 22% mana left
+    damage: Melee 2919, Claw 2512, Rip 2180, Rake 1626, Thorns 996, Ferocious Bite 504, Entangling Roots 331, Pounce 89
+    healing: Swiftmend 3043, Regrowth 2242, Rejuvenation 1871, Healing Touch 620
+    casts: Melee 35.4, Claw 9.7, Rake 5.2, Rejuvenation 3.1, Cat Form 3.1, Swiftmend 2.2, Rip 1.7, Entangling Roots 1.7, Faerie Fire 1.3, Bear Form 1.1, Barkskin 1.1, Bash 1.0, Regrowth 1.0, Innervate 0.7, Ferocious Bite 0.6, Pounce 0.5
+    seconds: controlled 2.6, casting 5.4, gcd 36.6, idle_swinging 12.3, idle_wanding 0.0, idle_far 0.0, idle_oom 0.1, idle_other 7.4, inactive 0.0
+    control taken (s): Entangling Roots 22.8, Bash 2.8, Pounce 0.8; trinket 0.24, interrupted 0.00
+    WASTE own control broken (a duel): Entangling Roots by Thorns 1.19, Entangling Roots by Melee 0.45, Entangling Roots by Claw 0.14, Entangling Roots by Rake 0.06, Entangling Roots by Ferocious Bite 0.01
+##### Restoration source
+
+=== druid vs warrior: 120 duels, druid wins 8%, loses 91%, draws 1%; 33.6 s a duel
+  druid: 2616 damage a duel (78 a second), 2541 healing, 2% health left, 23% mana left
+    damage: Melee 658, Rake 506, Claw 471, Thorns 415, Ferocious Bite 212, Pounce 171, Rip 124, Entangling Roots 60
+    healing: Healing Touch 958, Swiftmend 715, Rejuvenation 548, Regrowth 319
+    casts: Melee 10.7, Claw 2.3, Rake 2.1, Rejuvenation 2.1, Cat Form 2.1, Swiftmend 1.2, Pounce 1.0, Bear Form 1.0, Bash 1.0, Barkskin 1.0, Feral Charge 0.8, Nature's Swiftness 0.8, Healing Touch 0.7, Entangling Roots 0.4, Innervate 0.4, Regrowth 0.3
+    seconds: controlled 2.1, casting 1.6, gcd 19.5, idle_swinging 4.7, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 5.0, inactive 0.0
+    control taken (s): Intimidating Shout 2.3, Intercept 2.1, Improved Hamstring 0.5; trinket 0.28, interrupted 0.61
+    WASTE own control broken (a duel): Entangling Roots by Thorns 0.47, Entangling Roots by Melee 0.12, Entangling Roots by Rake 0.03
+  warrior: 7163 damage a duel (213 a second), 154 healing, 40% health left
+    damage: Melee 2686, Mortal Strike 1586, Overpower 1244, Execute 735, Deep Wounds 317, Slam 269, Hamstring 121, Heroic Strike 108, Intercept 56, Pummel 39
+    healing: Blood Craze 154
+    casts: Melee 8.2, Hamstring 5.1, Overpower 4.3, Mortal Strike 2.9, Berserker Stance 2.4, Battle Stance 2.2, Intercept 1.6, Reckless Swings 1.0, Bloodrage 1.0, Retaliation 1.0, Recklessness 0.9, Execute 0.8, Pummel 0.8, Slam 0.7, Piercing Howl 0.4, Intimidating Shout 0.3
+    seconds: controlled 4.2, casting 0.0, gcd 16.0, idle_swinging 7.7, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 5.1, inactive 0.0
+    control taken (s): Entangling Roots 12.3, Bash 2.5, Pounce 2.3; trinket 0.76, interrupted 0.00
+
+=== druid vs druid: 120 duels, druid wins 46%, loses 54%, draws 0%; 68.1 s a duel
+  druid: 9802 damage a duel (144 a second), 6530 healing, 20% health left, 17% mana left
+    damage: Melee 2639, Claw 2146, Rip 1681, Rake 1527, Thorns 998, Ferocious Bite 421, Entangling Roots 317, Pounce 72
+    healing: Swiftmend 2206, Regrowth 2064, Rejuvenation 1737, Healing Touch 523
+    casts: Melee 36.4, Claw 9.4, Rake 5.9, Rejuvenation 3.8, Cat Form 3.3, Swiftmend 2.2, Entangling Roots 1.9, Rip 1.5, Bear Form 1.3, Faerie Fire 1.3, Bash 1.2, Feral Charge 1.2, Regrowth 1.1, Barkskin 1.0, Innervate 0.9, Ferocious Bite 0.6
+    seconds: controlled 3.5, casting 5.1, gcd 38.6, idle_swinging 12.6, idle_wanding 0.0, idle_far 0.0, idle_oom 0.1, idle_other 6.5, inactive 0.0
+    control taken (s): Entangling Roots 22.3, Bash 4.1, Pounce 1.2, Feral Charge 0.1; trinket 0.35, interrupted 0.00
+    WASTE own control broken (a duel): Entangling Roots by Thorns 1.17, Entangling Roots by Melee 0.56, Entangling Roots by Rake 0.12, Entangling Roots by Claw 0.08, Entangling Roots by Ferocious Bite 0.01
+  druid: 10038 damage a duel (147 a second), 6389 healing, 22% health left, 19% mana left
+    damage: Melee 2808, Claw 2188, Rip 1631, Rake 1541, Thorns 949, Ferocious Bite 557, Entangling Roots 285, Pounce 78
+    healing: Swiftmend 2221, Regrowth 2047, Rejuvenation 1656, Healing Touch 465
+    casts: Melee 37.1, Claw 9.4, Rake 6.0, Rejuvenation 3.6, Cat Form 3.2, Swiftmend 2.2, Rip 1.6, Entangling Roots 1.5, Bear Form 1.4, Bash 1.3, Faerie Fire 1.3, Feral Charge 1.2, Regrowth 1.0, Barkskin 1.0, Innervate 0.8, Ferocious Bite 0.7
+    seconds: controlled 3.5, casting 4.6, gcd 38.6, idle_swinging 13.2, idle_wanding 0.0, idle_far 0.0, idle_oom 0.1, idle_other 6.6, inactive 0.0
+    control taken (s): Entangling Roots 23.7, Bash 4.2, Pounce 1.1, Feral Charge 0.1; trinket 0.37, interrupted 0.00
+    WASTE own control broken (a duel): Entangling Roots by Thorns 1.05, Entangling Roots by Melee 0.66, Entangling Roots by Claw 0.09, Entangling Roots by Rake 0.07

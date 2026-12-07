@@ -352,6 +352,9 @@ def community_lab(cls, spec, a):
     """The duel lab's note under a community page."""
     ev = PC.evals()
     x = lab_row(cls, spec)
+    same = ev.get(f"lab:{cls}:{spec}")
+    if x and same and same.get("link") == x["link"]:   # the lab build duelled with the community's: same code, fights and seeds
+        x = {**x, "win": same["win"], "by": same["by"], "same_day": same["date"]}
     o = ["## The duel lab's note", "",
          "This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it "
          "says about the community's:", ""]
@@ -376,8 +379,9 @@ def community_lab(cls, spec, a):
         o += ["- The community's builds have not been duelled in the lab yet.", ""]
     if x:
         n = PC.lab_note(cls, spec, x["duel"], RP.rows_of(x["blind"], ((records()[2].get("repay") or {}).get(f"{cls}:{spec}"))) if x["blind"] else [])
-        o.append(f"- **The lab's own duel build:** {x['split']}, {pct(x['win'])} of duels "
-                 f"([open the talent tree]({x['link']}); every tree's search is on [the research page](../research/pvp/README.md)).")
+        o.append(f"- **The lab's own duel build:** {x['split']}, {pct(x['win'])} of duels"
+                 + (f" (duelled on {x['same_day']} with the builds above, on the same fights and seeds) " if x.get("same_day") else " ")
+                 + f"([open the talent tree]({x['link']}); every tree's search is on [the research page](../research/pvp/README.md)).")
         L = a.get("lead") or (a["counted"][0] if a["counted"] else None)
         le = ev.get(L["link"]) if L else None
         if le:
@@ -389,7 +393,8 @@ def community_lab(cls, spec, a):
                          + ". Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether "
                          "the gap holds in real play is open.")
                 cause = ((PC.load()["classes"][cls].get("specs") or {}).get(spec) or {}).get("lab_cause")
-                o.append(f"- **What wins those duels for the lab's build:** {cause or 'cause not examined.'}")
+                ahead = "the lab's build" if float(x["win"]) >= le["win"] else f"the {L['name']} build"   # the side that wins more duels overall
+                o.append(f"- **What wins those duels for {ahead}:** {cause or 'cause not examined.'}")
         if n["agrees"]:
             o.append("- **It agrees on:** " + ", ".join(t for t, *_ in n["agrees"]) + ".")
         if n["leaves_out"]:

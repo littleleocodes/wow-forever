@@ -45,6 +45,1578 @@
   4
  ],
  "builds": {
+  "https://talentsforever.com/druid/60/-052021001-5453305103113051-12": {
+   "class": "druid",
+   "source": "fbg-resto",
+   "split": "0/11/40",
+   "win": 0.2877,
+   "win3": 0.2884,
+   "win4": 0.287,
+   "margin": -0.2806,
+   "by": {
+    "warrior": [
+     0.0792,
+     0.0042,
+     -0.3809
+    ],
+    "rogue": [
+     0.2083,
+     0.0042,
+     -0.3513
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.948
+    ],
+    "hunter": [
+     0.0083,
+     0.0,
+     -0.7735
+    ],
+    "warlock": [
+     0.9208,
+     0.0,
+     0.5236
+    ],
+    "paladin": [
+     0.35,
+     0.0,
+     -0.1429
+    ],
+    "shaman": [
+     0.0542,
+     0.0,
+     -0.4822
+    ],
+    "druid": [
+     0.2417,
+     0.0,
+     -0.3329
+    ],
+    "mage": [
+     0.7333,
+     0.0,
+     0.3281
+    ]
+   },
+   "casts": {
+    "Melee": 21.46,
+    "Claw": 5.1,
+    "Rake": 3.42,
+    "Rejuvenation": 2.82,
+    "Cat Form": 2.61,
+    "Swiftmend": 1.51,
+    "Feral Charge": 1.05,
+    "Nature's Swiftness": 0.78,
+    "Rip": 0.75,
+    "Pounce": 0.67,
+    "Bear Form": 0.63,
+    "Bash": 0.62,
+    "Innervate": 0.61,
+    "Barkskin": 0.57,
+    "Healing Touch": 0.57,
+    "Entangling Roots": 0.57,
+    "Regrowth": 0.55,
+    "Ferocious Bite": 0.47,
+    "Dash": 0.33,
+    "Faerie Fire": 0.15,
+    "Nature's Grasp": 0.05
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/-052021001-5550325103113051-12": {
+   "class": "druid",
+   "source": "rankedboost-resto",
+   "split": "0/11/40",
+   "win": 0.2671,
+   "win3": 0.2602,
+   "win4": 0.2741,
+   "margin": -0.3116,
+   "by": {
+    "warrior": [
+     0.0708,
+     0.0,
+     -0.3831
+    ],
+    "rogue": [
+     0.1875,
+     0.0042,
+     -0.3726
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.9513
+    ],
+    "hunter": [
+     0.0042,
+     0.0,
+     -0.7806
+    ],
+    "warlock": [
+     0.875,
+     0.0,
+     0.4545
+    ],
+    "paladin": [
+     0.2667,
+     0.0,
+     -0.2546
+    ],
+    "shaman": [
+     0.0458,
+     0.0,
+     -0.4748
+    ],
+    "druid": [
+     0.2167,
+     0.0042,
+     -0.3839
+    ],
+    "mage": [
+     0.675,
+     0.0,
+     0.2388
+    ]
+   },
+   "casts": {
+    "Melee": 20.99,
+    "Claw": 4.98,
+    "Rake": 3.32,
+    "Rejuvenation": 2.75,
+    "Cat Form": 2.55,
+    "Swiftmend": 1.47,
+    "Feral Charge": 1.05,
+    "Nature's Swiftness": 0.78,
+    "Rip": 0.74,
+    "Pounce": 0.67,
+    "Innervate": 0.65,
+    "Bear Form": 0.62,
+    "Bash": 0.62,
+    "Healing Touch": 0.56,
+    "Barkskin": 0.56,
+    "Entangling Roots": 0.52,
+    "Regrowth": 0.5,
+    "Ferocious Bite": 0.43,
+    "Dash": 0.33,
+    "Faerie Fire": 0.15,
+    "Nature's Grasp": 0.04
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/-052023001-3552305103113051-12": {
+   "class": "druid",
+   "source": "fbg-resto-flag",
+   "split": "0/13/38",
+   "win": 0.2944,
+   "win3": 0.2972,
+   "win4": 0.2917,
+   "margin": -0.2759,
+   "by": {
+    "warrior": [
+     0.1042,
+     0.0042,
+     -0.3638
+    ],
+    "rogue": [
+     0.2625,
+     0.0,
+     -0.3038
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.9493
+    ],
+    "hunter": [
+     0.0042,
+     0.0,
+     -0.7824
+    ],
+    "warlock": [
+     0.9042,
+     0.0,
+     0.4995
+    ],
+    "paladin": [
+     0.3917,
+     0.0,
+     -0.0984
+    ],
+    "shaman": [
+     0.0583,
+     0.0042,
+     -0.4611
+    ],
+    "druid": [
+     0.2,
+     0.0,
+     -0.3656
+    ],
+    "mage": [
+     0.75,
+     0.0,
+     0.335
+    ]
+   },
+   "casts": {
+    "Melee": 21.36,
+    "Claw": 5.13,
+    "Rake": 3.39,
+    "Rejuvenation": 2.84,
+    "Cat Form": 2.59,
+    "Swiftmend": 1.53,
+    "Feral Charge": 1.06,
+    "Nature's Swiftness": 0.79,
+    "Rip": 0.75,
+    "Pounce": 0.67,
+    "Bear Form": 0.62,
+    "Innervate": 0.62,
+    "Bash": 0.62,
+    "Barkskin": 0.58,
+    "Healing Touch": 0.57,
+    "Entangling Roots": 0.57,
+    "Regrowth": 0.53,
+    "Ferocious Bite": 0.48,
+    "Dash": 0.32,
+    "Faerie Fire": 0.15,
+    "Nature's Grasp": 0.05
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/-052023021220121205-055330010211-12": {
+   "class": "druid",
+   "source": "skillcapped-flag",
+   "split": "0/30/21",
+   "win": 0.3736,
+   "win3": 0.3731,
+   "win4": 0.3741,
+   "margin": -0.1929,
+   "by": {
+    "warrior": [
+     0.1667,
+     0.0,
+     -0.3153
+    ],
+    "rogue": [
+     0.3625,
+     0.0083,
+     -0.2002
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.9011
+    ],
+    "hunter": [
+     0.0083,
+     0.0,
+     -0.7318
+    ],
+    "warlock": [
+     0.9542,
+     0.0,
+     0.4419
+    ],
+    "paladin": [
+     0.525,
+     0.0,
+     0.0249
+    ],
+    "shaman": [
+     0.1583,
+     0.0083,
+     -0.3409
+    ],
+    "druid": [
+     0.475,
+     0.0,
+     -0.0663
+    ],
+    "mage": [
+     0.7083,
+     0.0,
+     0.3133
+    ]
+   },
+   "casts": {
+    "Melee": 19.04,
+    "Claw": 4.41,
+    "Rake": 2.94,
+    "Rejuvenation": 2.35,
+    "Cat Form": 2.27,
+    "Swiftmend": 1.21,
+    "Feral Charge": 0.9,
+    "Nature's Swiftness": 0.81,
+    "Rip": 0.68,
+    "Ferocious Bite": 0.6,
+    "Bear Form": 0.59,
+    "Healing Touch": 0.59,
+    "Bash": 0.58,
+    "Entangling Roots": 0.58,
+    "Barkskin": 0.56,
+    "Innervate": 0.53,
+    "Regrowth": 0.4,
+    "Ravage": 0.33,
+    "Pounce": 0.33,
+    "Dash": 0.32,
+    "Faerie Fire": 0.14,
+    "Nature's Grasp": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/-05202302123-5053002113113051-12": {
+   "class": "druid",
+   "source": "wfb-resto",
+   "split": "0/20/31",
+   "win": 0.2667,
+   "win3": 0.2722,
+   "win4": 0.2611,
+   "margin": -0.3077,
+   "by": {
+    "warrior": [
+     0.1,
+     0.0,
+     -0.3606
+    ],
+    "rogue": [
+     0.2292,
+     0.0,
+     -0.3165
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.9238
+    ],
+    "hunter": [
+     0.0,
+     0.0,
+     -0.7942
+    ],
+    "warlock": [
+     0.8542,
+     0.0,
+     0.366
+    ],
+    "paladin": [
+     0.2167,
+     0.0,
+     -0.3031
+    ],
+    "shaman": [
+     0.0875,
+     0.0042,
+     -0.3866
+    ],
+    "druid": [
+     0.2583,
+     0.0042,
+     -0.2969
+    ],
+    "mage": [
+     0.7042,
+     0.0,
+     0.2601
+    ]
+   },
+   "casts": {
+    "Melee": 18.26,
+    "Claw": 4.45,
+    "Rake": 3.0,
+    "Rejuvenation": 2.3,
+    "Cat Form": 1.78,
+    "Swiftmend": 1.19,
+    "Feral Charge": 0.93,
+    "Nature's Swiftness": 0.76,
+    "Pounce": 0.67,
+    "Rip": 0.6,
+    "Innervate": 0.58,
+    "Bear Form": 0.56,
+    "Bash": 0.56,
+    "Healing Touch": 0.51,
+    "Barkskin": 0.49,
+    "Ferocious Bite": 0.42,
+    "Regrowth": 0.36,
+    "Entangling Roots": 0.36,
+    "Dash": 0.33,
+    "Faerie Fire": 0.13,
+    "Nature's Grasp": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/-052023021230021205-355030400001-12": {
+   "class": "druid",
+   "source": "fbg-bear-flag",
+   "split": "0/30/21",
+   "win": 0.3977,
+   "win3": 0.4,
+   "win4": 0.3954,
+   "margin": -0.1424,
+   "by": {
+    "warrior": [
+     0.2625,
+     0.0,
+     -0.1749
+    ],
+    "rogue": [
+     0.4125,
+     0.0042,
+     -0.1358
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.8745
+    ],
+    "hunter": [
+     0.0125,
+     0.0,
+     -0.7022
+    ],
+    "warlock": [
+     0.9042,
+     0.0,
+     0.4668
+    ],
+    "paladin": [
+     0.5917,
+     0.0042,
+     0.1272
+    ],
+    "shaman": [
+     0.2375,
+     0.0,
+     -0.2561
+    ],
+    "druid": [
+     0.5333,
+     0.0,
+     0.0131
+    ],
+    "mage": [
+     0.6458,
+     0.0,
+     0.261
+    ]
+   },
+   "casts": {
+    "Melee": 19.61,
+    "Claw": 4.48,
+    "Rake": 3.0,
+    "Cat Form": 2.36,
+    "Rejuvenation": 1.56,
+    "Feral Charge": 0.95,
+    "Nature's Swiftness": 0.8,
+    "Healing Touch": 0.68,
+    "Rip": 0.68,
+    "Ferocious Bite": 0.63,
+    "Bear Form": 0.59,
+    "Bash": 0.59,
+    "Entangling Roots": 0.57,
+    "Regrowth": 0.57,
+    "Barkskin": 0.54,
+    "Innervate": 0.44,
+    "Ravage": 0.33,
+    "Pounce": 0.33,
+    "Dash": 0.32,
+    "Faerie Fire": 0.16,
+    "Nature's Grasp": 0.03
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/-05202332123012125011-05523-12": {
+   "class": "druid",
+   "source": "fbg-feral",
+   "split": "0/36/15",
+   "win": 0.1815,
+   "win3": 0.1778,
+   "win4": 0.1852,
+   "margin": -0.4054,
+   "by": {
+    "warrior": [
+     0.1542,
+     0.0042,
+     -0.3526
+    ],
+    "rogue": [
+     0.0917,
+     0.0,
+     -0.4238
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.7331
+    ],
+    "hunter": [
+     0.0042,
+     0.0,
+     -0.7446
+    ],
+    "warlock": [
+     0.1292,
+     0.0,
+     -0.4518
+    ],
+    "paladin": [
+     0.3167,
+     0.0042,
+     -0.2151
+    ],
+    "shaman": [
+     0.0292,
+     0.0,
+     -0.5792
+    ],
+    "druid": [
+     0.4458,
+     0.0,
+     -0.1177
+    ],
+    "mage": [
+     0.4292,
+     0.0,
+     -0.0215
+    ]
+   },
+   "casts": {
+    "Melee": 14.63,
+    "Claw": 3.21,
+    "Rake": 2.33,
+    "Cat Form": 1.91,
+    "Rejuvenation": 1.35,
+    "Feral Charge": 0.79,
+    "Bear Form": 0.57,
+    "Bash": 0.56,
+    "Rip": 0.54,
+    "Barkskin": 0.53,
+    "Entangling Roots": 0.48,
+    "Regrowth": 0.46,
+    "Ravage": 0.33,
+    "Pounce": 0.33,
+    "Dash": 0.3,
+    "Ferocious Bite": 0.3,
+    "Innervate": 0.25,
+    "Healing Touch": 0.13,
+    "Faerie Fire": 0.13,
+    "Nature's Grasp": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/-50202202123012125-0552300050001-12": {
+   "class": "druid",
+   "source": "wfb-feral",
+   "split": "0/30/21",
+   "win": 0.0769,
+   "win3": 0.0801,
+   "win4": 0.0736,
+   "margin": -0.5369,
+   "by": {
+    "warrior": [
+     0.0167,
+     0.0,
+     -0.5465
+    ],
+    "rogue": [
+     0.05,
+     0.0,
+     -0.4647
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.7063
+    ],
+    "hunter": [
+     0.0,
+     0.0,
+     -0.7549
+    ],
+    "warlock": [
+     0.1292,
+     0.0,
+     -0.442
+    ],
+    "paladin": [
+     0.1042,
+     0.0,
+     -0.5146
+    ],
+    "shaman": [
+     0.0042,
+     0.0,
+     -0.6155
+    ],
+    "druid": [
+     0.2375,
+     0.0,
+     -0.3631
+    ],
+    "mage": [
+     0.1792,
+     0.0,
+     -0.3987
+    ]
+   },
+   "casts": {
+    "Melee": 13.05,
+    "Claw": 2.39,
+    "Rake": 1.97,
+    "Cat Form": 1.62,
+    "Rejuvenation": 1.32,
+    "Bear Form": 0.83,
+    "Feral Charge": 0.72,
+    "Barkskin": 0.55,
+    "Entangling Roots": 0.42,
+    "Rip": 0.37,
+    "Regrowth": 0.35,
+    "Ravage": 0.33,
+    "Pounce": 0.33,
+    "Dash": 0.27,
+    "Innervate": 0.24,
+    "Ferocious Bite": 0.15,
+    "Faerie Fire": 0.11,
+    "Healing Touch": 0.08,
+    "Bash": 0.01,
+    "Nature's Grasp": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/-53202032123112125-55500000001-12": {
+   "class": "druid",
+   "source": "skillcapped-feral-duel",
+   "split": "0/35/16",
+   "win": 0.2051,
+   "win3": 0.2042,
+   "win4": 0.206,
+   "margin": -0.4003,
+   "by": {
+    "warrior": [
+     0.0625,
+     0.0,
+     -0.4993
+    ],
+    "rogue": [
+     0.0958,
+     0.0,
+     -0.4438
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.7212
+    ],
+    "hunter": [
+     0.0042,
+     0.0,
+     -0.7645
+    ],
+    "warlock": [
+     0.6,
+     0.0,
+     0.0338
+    ],
+    "paladin": [
+     0.25,
+     0.0,
+     -0.3273
+    ],
+    "shaman": [
+     0.0125,
+     0.0,
+     -0.596
+    ],
+    "druid": [
+     0.3625,
+     0.0042,
+     -0.1998
+    ],
+    "mage": [
+     0.45,
+     0.0,
+     -0.0955
+    ]
+   },
+   "casts": {
+    "Melee": 14.0,
+    "Claw": 3.32,
+    "Rake": 2.23,
+    "Rejuvenation": 2.11,
+    "Cat Form": 1.27,
+    "Swiftmend": 1.15,
+    "Feral Charge": 0.79,
+    "Bear Form": 0.55,
+    "Rip": 0.52,
+    "Barkskin": 0.52,
+    "Innervate": 0.35,
+    "Entangling Roots": 0.34,
+    "Ravage": 0.33,
+    "Pounce": 0.33,
+    "Bash": 0.33,
+    "Ferocious Bite": 0.32,
+    "Dash": 0.32,
+    "Regrowth": 0.32,
+    "Faerie Fire": 0.1,
+    "Healing Touch": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/-55202002123112124011-05433000001-12": {
+   "class": "druid",
+   "source": "wowhead-feral",
+   "split": "0/35/16",
+   "win": 0.2356,
+   "win3": 0.2366,
+   "win4": 0.2347,
+   "margin": -0.367,
+   "by": {
+    "warrior": [
+     0.0875,
+     0.0,
+     -0.4761
+    ],
+    "rogue": [
+     0.075,
+     0.0,
+     -0.4695
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.7556
+    ],
+    "hunter": [
+     0.0,
+     0.0,
+     -0.7545
+    ],
+    "warlock": [
+     0.5375,
+     0.0,
+     -0.0186
+    ],
+    "paladin": [
+     0.325,
+     0.0,
+     -0.2077
+    ],
+    "shaman": [
+     0.0208,
+     0.0,
+     -0.5986
+    ],
+    "druid": [
+     0.5167,
+     0.0042,
+     -0.0458
+    ],
+    "mage": [
+     0.5667,
+     0.0,
+     0.0613
+    ]
+   },
+   "casts": {
+    "Melee": 14.35,
+    "Claw": 3.69,
+    "Rejuvenation": 2.29,
+    "Rake": 2.27,
+    "Cat Form": 1.76,
+    "Swiftmend": 1.22,
+    "Feral Charge": 0.78,
+    "Rip": 0.58,
+    "Bear Form": 0.57,
+    "Bash": 0.57,
+    "Barkskin": 0.51,
+    "Entangling Roots": 0.42,
+    "Ferocious Bite": 0.37,
+    "Innervate": 0.36,
+    "Regrowth": 0.36,
+    "Ravage": 0.33,
+    "Pounce": 0.33,
+    "Dash": 0.31,
+    "Faerie Fire": 0.1,
+    "Healing Touch": 0.06,
+    "Nature's Grasp": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/-5523230212310210051-05503-12": {
+   "class": "druid",
+   "source": "fbg-bear",
+   "split": "0/38/13",
+   "win": 0.1771,
+   "win3": 0.1796,
+   "win4": 0.1745,
+   "margin": -0.4072,
+   "by": {
+    "warrior": [
+     0.1792,
+     0.0,
+     -0.3003
+    ],
+    "rogue": [
+     0.1167,
+     0.0,
+     -0.4063
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.7869
+    ],
+    "hunter": [
+     0.0083,
+     0.0,
+     -0.7324
+    ],
+    "warlock": [
+     0.1208,
+     0.0,
+     -0.4646
+    ],
+    "paladin": [
+     0.4292,
+     0.0,
+     -0.1135
+    ],
+    "shaman": [
+     0.0333,
+     0.0042,
+     -0.5764
+    ],
+    "druid": [
+     0.4083,
+     0.0,
+     -0.1396
+    ],
+    "mage": [
+     0.3208,
+     0.0,
+     -0.1049
+    ]
+   },
+   "casts": {
+    "Melee": 15.08,
+    "Claw": 3.89,
+    "Rake": 2.35,
+    "Cat Form": 1.92,
+    "Rejuvenation": 1.37,
+    "Feral Charge": 0.78,
+    "Rip": 0.6,
+    "Bear Form": 0.57,
+    "Bash": 0.57,
+    "Barkskin": 0.53,
+    "Entangling Roots": 0.49,
+    "Regrowth": 0.46,
+    "Ferocious Bite": 0.36,
+    "Ravage": 0.33,
+    "Pounce": 0.33,
+    "Innervate": 0.31,
+    "Dash": 0.3,
+    "Healing Touch": 0.14,
+    "Faerie Fire": 0.13,
+    "Nature's Grasp": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/050002-25202002123012125001-05503-12": {
+   "class": "druid",
+   "source": "skillcapped-feral",
+   "split": "7/31/13",
+   "win": 0.2394,
+   "win3": 0.2315,
+   "win4": 0.2472,
+   "margin": -0.3174,
+   "by": {
+    "warrior": [
+     0.2208,
+     0.0,
+     -0.2668
+    ],
+    "rogue": [
+     0.1542,
+     0.0,
+     -0.364
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.6418
+    ],
+    "hunter": [
+     0.0042,
+     0.0,
+     -0.7224
+    ],
+    "warlock": [
+     0.1917,
+     0.0,
+     -0.3549
+    ],
+    "paladin": [
+     0.4667,
+     0.0,
+     -0.0616
+    ],
+    "shaman": [
+     0.0417,
+     0.0,
+     -0.561
+    ],
+    "druid": [
+     0.5292,
+     0.0042,
+     0.0115
+    ],
+    "mage": [
+     0.475,
+     0.0,
+     0.0489
+    ]
+   },
+   "casts": {
+    "Melee": 14.47,
+    "Claw": 3.33,
+    "Rake": 2.2,
+    "Cat Form": 1.9,
+    "Rejuvenation": 1.31,
+    "Feral Charge": 0.8,
+    "Bear Form": 0.56,
+    "Bash": 0.56,
+    "Rip": 0.53,
+    "Barkskin": 0.51,
+    "Regrowth": 0.46,
+    "Entangling Roots": 0.44,
+    "Ferocious Bite": 0.37,
+    "Ravage": 0.33,
+    "Pounce": 0.33,
+    "Dash": 0.3,
+    "Innervate": 0.3,
+    "Faerie Fire": 0.11,
+    "Healing Touch": 0.11,
+    "Nature's Grasp": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/053222011-052021001-0553300102113-12": {
+   "class": "druid",
+   "source": "skillcapped-tri",
+   "split": "16/11/24",
+   "win": 0.375,
+   "win3": 0.3708,
+   "win4": 0.3792,
+   "margin": -0.161,
+   "by": {
+    "warrior": [
+     0.1542,
+     0.0042,
+     -0.3052
+    ],
+    "rogue": [
+     0.2583,
+     0.0042,
+     -0.2942
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.9319
+    ],
+    "hunter": [
+     0.0333,
+     0.0,
+     -0.7331
+    ],
+    "warlock": [
+     0.9875,
+     0.0,
+     0.6689
+    ],
+    "paladin": [
+     0.6583,
+     0.0,
+     0.2158
+    ],
+    "shaman": [
+     0.0833,
+     0.0,
+     -0.4369
+    ],
+    "druid": [
+     0.3875,
+     0.0042,
+     -0.1332
+    ],
+    "mage": [
+     0.775,
+     0.0,
+     0.4329
+    ]
+   },
+   "casts": {
+    "Melee": 21.58,
+    "Claw": 5.03,
+    "Rake": 3.16,
+    "Rejuvenation": 2.63,
+    "Cat Form": 2.5,
+    "Swiftmend": 1.56,
+    "Feral Charge": 1.06,
+    "Nature's Swiftness": 0.75,
+    "Rip": 0.73,
+    "Pounce": 0.67,
+    "Entangling Roots": 0.65,
+    "Bear Form": 0.64,
+    "Bash": 0.63,
+    "Barkskin": 0.59,
+    "Innervate": 0.58,
+    "Healing Touch": 0.56,
+    "Ferocious Bite": 0.56,
+    "Regrowth": 0.53,
+    "Dash": 0.33,
+    "Faerie Fire": 0.16,
+    "Nature's Grasp": 0.06
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/053222011-052120001-555330010011-12": {
+   "class": "druid",
+   "source": "wowhead-tri",
+   "split": "16/11/24",
+   "win": 0.3532,
+   "win3": 0.3528,
+   "win4": 0.3537,
+   "margin": -0.1942,
+   "by": {
+    "warrior": [
+     0.125,
+     0.0,
+     -0.3289
+    ],
+    "rogue": [
+     0.2125,
+     0.0,
+     -0.3357
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.9256
+    ],
+    "hunter": [
+     0.0125,
+     0.0,
+     -0.7596
+    ],
+    "warlock": [
+     0.9917,
+     0.0,
+     0.6648
+    ],
+    "paladin": [
+     0.6125,
+     0.0,
+     0.128
+    ],
+    "shaman": [
+     0.0542,
+     0.0,
+     -0.4505
+    ],
+    "druid": [
+     0.3917,
+     0.0,
+     -0.1291
+    ],
+    "mage": [
+     0.775,
+     0.0,
+     0.3992
+    ]
+   },
+   "casts": {
+    "Melee": 21.26,
+    "Claw": 4.94,
+    "Rake": 3.15,
+    "Rejuvenation": 2.51,
+    "Cat Form": 2.4,
+    "Swiftmend": 1.49,
+    "Feral Charge": 1.04,
+    "Nature's Swiftness": 0.76,
+    "Rip": 0.74,
+    "Pounce": 0.67,
+    "Bear Form": 0.62,
+    "Entangling Roots": 0.62,
+    "Bash": 0.61,
+    "Barkskin": 0.58,
+    "Innervate": 0.57,
+    "Healing Touch": 0.56,
+    "Regrowth": 0.54,
+    "Ferocious Bite": 0.52,
+    "Dash": 0.33,
+    "Faerie Fire": 0.16,
+    "Nature's Grasp": 0.05
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/35322231102213--505300300311-12": {
+   "class": "druid",
+   "source": "fbg-bal-solo",
+   "split": "30/0/21",
+   "win": 0.1847,
+   "win3": 0.1792,
+   "win4": 0.1903,
+   "margin": -0.3968,
+   "by": {
+    "warrior": [
+     0.2583,
+     0.0,
+     -0.119
+    ],
+    "rogue": [
+     0.0708,
+     0.0,
+     -0.6159
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.874
+    ],
+    "hunter": [
+     0.05,
+     0.0,
+     -0.3963
+    ],
+    "warlock": [
+     0.0167,
+     0.0,
+     -0.7212
+    ],
+    "paladin": [
+     0.2667,
+     0.0,
+     -0.3031
+    ],
+    "shaman": [
+     0.0333,
+     0.0042,
+     -0.4539
+    ],
+    "druid": [
+     0.1958,
+     0.0,
+     -0.3728
+    ],
+    "mage": [
+     0.7208,
+     0.0,
+     0.2385
+    ]
+   },
+   "casts": {
+    "Moonfire": 3.48,
+    "Starfire": 2.79,
+    "Wrath": 1.66,
+    "Insect Swarm": 1.53,
+    "Entangling Roots": 1.34,
+    "Nature's Swiftness": 0.87,
+    "Healing Touch": 0.81,
+    "Barkskin": 0.57,
+    "Regrowth": 0.36,
+    "Faerie Fire": 0.28,
+    "Innervate": 0.27
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/4532220110001--505330010311305-12": {
+   "class": "druid",
+   "source": "skillcapped-resto",
+   "split": "21/0/30",
+   "win": 0.2271,
+   "win3": 0.2352,
+   "win4": 0.219,
+   "margin": -0.3768,
+   "by": {
+    "warrior": [
+     0.0125,
+     0.0,
+     -0.5043
+    ],
+    "rogue": [
+     0.1208,
+     0.0042,
+     -0.3667
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.9654
+    ],
+    "hunter": [
+     0.0,
+     0.0,
+     -0.9914
+    ],
+    "warlock": [
+     0.9125,
+     0.0,
+     0.5708
+    ],
+    "paladin": [
+     0.2167,
+     0.0042,
+     -0.2917
+    ],
+    "shaman": [
+     0.0,
+     0.0,
+     -0.5921
+    ],
+    "druid": [
+     0.1,
+     0.0,
+     -0.5289
+    ],
+    "mage": [
+     0.7542,
+     0.0,
+     0.3756
+    ]
+   },
+   "casts": {
+    "Melee": 20.99,
+    "Claw": 2.94,
+    "Rake": 2.88,
+    "Cat Form": 2.81,
+    "Rejuvenation": 2.76,
+    "Swiftmend": 1.7,
+    "Nature's Swiftness": 0.79,
+    "Bear Form": 0.68,
+    "Healing Touch": 0.68,
+    "Pounce": 0.67,
+    "Innervate": 0.65,
+    "Entangling Roots": 0.64,
+    "Barkskin": 0.61,
+    "Regrowth": 0.52,
+    "Rip": 0.46,
+    "Ferocious Bite": 0.38,
+    "Dash": 0.35,
+    "Faerie Fire": 0.16,
+    "Nature's Grasp": 0.03,
+    "Bash": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/500222311-052021001-555330010011-12": {
+   "class": "druid",
+   "source": "wowhead-resto",
+   "split": "16/11/24",
+   "win": 0.3192,
+   "win3": 0.3134,
+   "win4": 0.325,
+   "margin": -0.2386,
+   "by": {
+    "warrior": [
+     0.0917,
+     0.0,
+     -0.3648
+    ],
+    "rogue": [
+     0.2042,
+     0.0,
+     -0.3484
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.9076
+    ],
+    "hunter": [
+     0.0083,
+     0.0,
+     -0.7848
+    ],
+    "warlock": [
+     0.9708,
+     0.0,
+     0.619
+    ],
+    "paladin": [
+     0.4417,
+     0.0,
+     -0.0537
+    ],
+    "shaman": [
+     0.05,
+     0.0083,
+     -0.4689
+    ],
+    "druid": [
+     0.2875,
+     0.0042,
+     -0.2569
+    ],
+    "mage": [
+     0.7667,
+     0.0,
+     0.3964
+    ]
+   },
+   "casts": {
+    "Melee": 20.96,
+    "Claw": 4.86,
+    "Rake": 3.13,
+    "Rejuvenation": 2.5,
+    "Cat Form": 2.4,
+    "Swiftmend": 1.5,
+    "Feral Charge": 1.0,
+    "Nature's Swiftness": 0.77,
+    "Rip": 0.74,
+    "Pounce": 0.67,
+    "Bear Form": 0.61,
+    "Bash": 0.6,
+    "Healing Touch": 0.57,
+    "Entangling Roots": 0.57,
+    "Barkskin": 0.57,
+    "Innervate": 0.57,
+    "Regrowth": 0.55,
+    "Ferocious Bite": 0.48,
+    "Dash": 0.32,
+    "Faerie Fire": 0.15,
+    "Nature's Grasp": 0.04
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/5532220115011051--50532001001-12": {
+   "class": "druid",
+   "source": "skillcapped-restokin",
+   "split": "34/0/17",
+   "win": 0.2398,
+   "win3": 0.2384,
+   "win4": 0.2412,
+   "margin": -0.3248,
+   "by": {
+    "warrior": [
+     0.5417,
+     0.0042,
+     0.0533
+    ],
+    "rogue": [
+     0.0708,
+     0.0,
+     -0.5015
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.6595
+    ],
+    "hunter": [
+     0.025,
+     0.0,
+     -0.4215
+    ],
+    "warlock": [
+     0.0083,
+     0.0,
+     -0.7324
+    ],
+    "paladin": [
+     0.4958,
+     0.0,
+     -0.087
+    ],
+    "shaman": [
+     0.0333,
+     0.0,
+     -0.4506
+    ],
+    "druid": [
+     0.3458,
+     0.0,
+     -0.2547
+    ],
+    "mage": [
+     0.625,
+     0.0042,
+     0.139
+    ]
+   },
+   "casts": {
+    "Moonfire": 2.93,
+    "Starfire": 2.48,
+    "Entangling Roots": 1.38,
+    "Insect Swarm": 1.31,
+    "Wrath": 0.84,
+    "Barkskin": 0.57,
+    "Regrowth": 0.5,
+    "Faerie Fire": 0.25,
+    "Moonkin Form": 0.16,
+    "Innervate": 0.11
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/5532220115021301--50533001001-12": {
+   "class": "druid",
+   "source": "wowhead-bal",
+   "split": "33/0/18",
+   "win": 0.2905,
+   "win3": 0.2889,
+   "win4": 0.2921,
+   "margin": -0.28,
+   "by": {
+    "warrior": [
+     0.6458,
+     0.0042,
+     0.1111
+    ],
+    "rogue": [
+     0.0667,
+     0.0,
+     -0.4939
+    ],
+    "priest": [
+     0.0042,
+     0.0,
+     -0.5842
+    ],
+    "hunter": [
+     0.0333,
+     0.0,
+     -0.4081
+    ],
+    "warlock": [
+     0.0083,
+     0.0,
+     -0.7801
+    ],
+    "paladin": [
+     0.5167,
+     0.0042,
+     -0.0615
+    ],
+    "shaman": [
+     0.025,
+     0.0,
+     -0.4306
+    ],
+    "druid": [
+     0.575,
+     0.0,
+     -0.08
+    ],
+    "mage": [
+     0.725,
+     0.0042,
+     0.2118
+    ]
+   },
+   "casts": {
+    "Moonfire": 2.9,
+    "Starfire": 2.36,
+    "Wrath": 1.4,
+    "Entangling Roots": 1.28,
+    "Insect Swarm": 1.27,
+    "Barkskin": 0.57,
+    "Regrowth": 0.46,
+    "Faerie Fire": 0.25,
+    "Moonkin Form": 0.15,
+    "Innervate": 0.12
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/druid/60/5532223013221301--50533-12": {
+   "class": "druid",
+   "source": "fbg-bal",
+   "split": "35/0/16",
+   "win": 0.2528,
+   "win3": 0.2481,
+   "win4": 0.2574,
+   "margin": -0.3304,
+   "by": {
+    "warrior": [
+     0.6292,
+     0.0,
+     0.0936
+    ],
+    "rogue": [
+     0.0792,
+     0.0,
+     -0.4939
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.6545
+    ],
+    "hunter": [
+     0.0458,
+     0.0,
+     -0.4096
+    ],
+    "warlock": [
+     0.0042,
+     0.0,
+     -0.7876
+    ],
+    "paladin": [
+     0.2958,
+     0.0,
+     -0.3278
+    ],
+    "shaman": [
+     0.0125,
+     0.0,
+     -0.4519
+    ],
+    "druid": [
+     0.3958,
+     0.0,
+     -0.2352
+    ],
+    "mage": [
+     0.7708,
+     0.0,
+     0.2454
+    ]
+   },
+   "casts": {
+    "Moonfire": 2.42,
+    "Starfire": 2.29,
+    "Insect Swarm": 1.6,
+    "Entangling Roots": 1.41,
+    "Wrath": 1.29,
+    "Barkskin": 0.59,
+    "Regrowth": 0.52,
+    "Faerie Fire": 0.25,
+    "Moonkin Form": 0.16,
+    "Innervate": 0.09
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
   "https://talentsforever.com/hunter/60/-005-555253231201222141-12": {
    "class": "hunter",
    "source": "fbg-sv",
@@ -6582,6 +8154,5044 @@
    },
    "gear": null,
    "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/-0050203-0055155133121351-12": {
+   "class": "warlock",
+   "source": "rankedboost-destro",
+   "split": "0/10/41",
+   "win": 0.1912,
+   "win3": 0.1921,
+   "win4": 0.1903,
+   "margin": -0.2646,
+   "by": {
+    "warrior": [
+     0.0875,
+     0.0,
+     -0.3118
+    ],
+    "rogue": [
+     0.0833,
+     0.0,
+     -0.4895
+    ],
+    "priest": [
+     0.0375,
+     0.0,
+     -0.5101
+    ],
+    "hunter": [
+     0.2667,
+     0.0,
+     -0.1091
+    ],
+    "warlock": [
+     0.0208,
+     0.0,
+     -0.3259
+    ],
+    "paladin": [
+     0.1083,
+     0.0,
+     -0.3668
+    ],
+    "shaman": [
+     0.0333,
+     0.0,
+     -0.3913
+    ],
+    "druid": [
+     0.0917,
+     0.0,
+     -0.3856
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.5384
+    ]
+   },
+   "casts": {
+    "Wand": 5.21,
+    "Drain Life": 4.61,
+    "Fear": 2.52,
+    "Immolate": 1.26,
+    "Conflagrate": 1.2,
+    "Curse of Tongues": 1.15,
+    "Incinerate": 1.09,
+    "Death Coil": 0.9,
+    "Banish": 0.88,
+    "Create Healthstone": 0.85,
+    "Shadow Ward": 0.45,
+    "Shadow Bolt": 0.16,
+    "Shadowburn": 0.12,
+    "Searing Pain": 0.08,
+    "Life Tap": 0.05
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/-0050203201201-2050055133101351-12": {
+   "class": "warlock",
+   "source": "wowhead-destro-feldom",
+   "split": "0/16/35",
+   "win": 0.1553,
+   "win3": 0.1523,
+   "win4": 0.1583,
+   "margin": -0.3189,
+   "by": {
+    "warrior": [
+     0.0458,
+     0.0,
+     -0.3671
+    ],
+    "rogue": [
+     0.0458,
+     0.0,
+     -0.5876
+    ],
+    "priest": [
+     0.0083,
+     0.0,
+     -0.5469
+    ],
+    "hunter": [
+     0.15,
+     0.0,
+     -0.2005
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.4098
+    ],
+    "paladin": [
+     0.0542,
+     0.0,
+     -0.426
+    ],
+    "shaman": [
+     0.025,
+     0.0,
+     -0.426
+    ],
+    "druid": [
+     0.0417,
+     0.0,
+     -0.446
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.5375
+    ]
+   },
+   "casts": {
+    "Wand": 4.67,
+    "Drain Life": 4.07,
+    "Fear": 2.33,
+    "Immolate": 1.19,
+    "Curse of Tongues": 1.13,
+    "Conflagrate": 1.1,
+    "Incinerate": 0.95,
+    "Death Coil": 0.92,
+    "Create Healthstone": 0.86,
+    "Banish": 0.83,
+    "Shadow Ward": 0.44,
+    "Shadow Bolt": 0.13,
+    "Shadowburn": 0.1,
+    "Searing Pain": 0.05,
+    "Life Tap": 0.04,
+    "Fel Domination": 0.02,
+    "Summon Felhunter": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/-1050203201221101-20550551031003-12": {
+   "class": "warlock",
+   "source": "wowhead-destro",
+   "split": "0/21/30",
+   "win": 0.2808,
+   "win3": 0.2736,
+   "win4": 0.288,
+   "margin": -0.1821,
+   "by": {
+    "warrior": [
+     0.1083,
+     0.0,
+     -0.2218
+    ],
+    "rogue": [
+     0.5417,
+     0.0,
+     0.0294
+    ],
+    "priest": [
+     0.0208,
+     0.0,
+     -0.5039
+    ],
+    "hunter": [
+     0.4583,
+     0.0,
+     -0.0718
+    ],
+    "warlock": [
+     0.1958,
+     0.0,
+     -0.1366
+    ],
+    "paladin": [
+     0.1042,
+     0.0,
+     -0.3744
+    ],
+    "shaman": [
+     0.025,
+     0.0,
+     -0.3288
+    ],
+    "druid": [
+     0.0083,
+     0.0,
+     -0.6359
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.6312
+    ]
+   },
+   "casts": {
+    "Wand": 8.42,
+    "Drain Life": 5.31,
+    "Fear": 2.94,
+    "Shadow Bolt": 1.72,
+    "Immolate": 1.71,
+    "Curse of Tongues": 1.33,
+    "Banish": 1.16,
+    "Death Coil": 0.88,
+    "Create Healthstone": 0.87,
+    "Shadow Ward": 0.53,
+    "Fel Domination": 0.33,
+    "Summon Felhunter": 0.2,
+    "Shadowburn": 0.16,
+    "Soul Fire": 0.15,
+    "Searing Pain": 0.12,
+    "Life Tap": 0.04,
+    "Summon Succubus": 0.01,
+    "Howl of Terror": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/-2050203010201-0055055131121051-12": {
+   "class": "warlock",
+   "source": "wfb-destro",
+   "split": "0/16/35",
+   "win": 0.1618,
+   "win3": 0.1653,
+   "win4": 0.1583,
+   "margin": -0.3033,
+   "by": {
+    "warrior": [
+     0.0625,
+     0.0,
+     -0.356
+    ],
+    "rogue": [
+     0.0708,
+     0.0,
+     -0.5005
+    ],
+    "priest": [
+     0.0333,
+     0.0,
+     -0.5809
+    ],
+    "hunter": [
+     0.1625,
+     0.0,
+     -0.1796
+    ],
+    "warlock": [
+     0.0208,
+     0.0,
+     -0.3737
+    ],
+    "paladin": [
+     0.0958,
+     0.0,
+     -0.3965
+    ],
+    "shaman": [
+     0.0125,
+     0.0,
+     -0.3995
+    ],
+    "druid": [
+     0.0292,
+     0.0,
+     -0.4717
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.5442
+    ]
+   },
+   "casts": {
+    "Wand": 5.26,
+    "Drain Life": 4.67,
+    "Fear": 2.53,
+    "Immolate": 1.29,
+    "Conflagrate": 1.21,
+    "Curse of Tongues": 1.17,
+    "Incinerate": 1.12,
+    "Death Coil": 0.91,
+    "Banish": 0.88,
+    "Create Healthstone": 0.86,
+    "Shadow Ward": 0.45,
+    "Shadow Bolt": 0.12,
+    "Shadowburn": 0.09,
+    "Searing Pain": 0.07,
+    "Life Tap": 0.05,
+    "Fel Domination": 0.04,
+    "Summon Felhunter": 0.03
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/-2050203201201-0055050133101351-12": {
+   "class": "warlock",
+   "source": "fbg-destro",
+   "split": "0/18/33",
+   "win": 0.1766,
+   "win3": 0.1759,
+   "win4": 0.1773,
+   "margin": -0.2836,
+   "by": {
+    "warrior": [
+     0.0667,
+     0.0,
+     -0.3421
+    ],
+    "rogue": [
+     0.0667,
+     0.0,
+     -0.4996
+    ],
+    "priest": [
+     0.0208,
+     0.0,
+     -0.5498
+    ],
+    "hunter": [
+     0.2292,
+     0.0,
+     -0.1392
+    ],
+    "warlock": [
+     0.025,
+     0.0,
+     -0.3469
+    ],
+    "paladin": [
+     0.1083,
+     0.0,
+     -0.3796
+    ],
+    "shaman": [
+     0.0083,
+     0.0,
+     -0.3823
+    ],
+    "druid": [
+     0.0583,
+     0.0,
+     -0.4369
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.5326
+    ]
+   },
+   "casts": {
+    "Wand": 5.3,
+    "Drain Life": 4.65,
+    "Fear": 2.53,
+    "Immolate": 1.27,
+    "Conflagrate": 1.2,
+    "Curse of Tongues": 1.16,
+    "Incinerate": 1.09,
+    "Death Coil": 0.9,
+    "Banish": 0.88,
+    "Create Healthstone": 0.86,
+    "Shadow Ward": 0.45,
+    "Shadow Bolt": 0.16,
+    "Shadowburn": 0.11,
+    "Searing Pain": 0.09,
+    "Life Tap": 0.05,
+    "Fel Domination": 0.03,
+    "Summon Felhunter": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/-2050203201221011351-0555005-12": {
+   "class": "warlock",
+   "source": "fbg-demo",
+   "split": "0/31/20",
+   "win": 0.4056,
+   "win3": 0.413,
+   "win4": 0.3981,
+   "margin": -0.0715,
+   "by": {
+    "warrior": [
+     0.6417,
+     0.0,
+     0.1474
+    ],
+    "rogue": [
+     0.6167,
+     0.0,
+     0.1215
+    ],
+    "priest": [
+     0.0792,
+     0.0083,
+     -0.3925
+    ],
+    "hunter": [
+     0.825,
+     0.0,
+     0.1517
+    ],
+    "warlock": [
+     0.2875,
+     0.0,
+     -0.121
+    ],
+    "paladin": [
+     0.0,
+     0.0,
+     -0.4132
+    ],
+    "shaman": [
+     0.2583,
+     0.0,
+     -0.2054
+    ],
+    "druid": [
+     0.0083,
+     0.0,
+     -0.5606
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.7068
+    ]
+   },
+   "casts": {
+    "Wand": 10.4,
+    "Drain Life": 5.65,
+    "Fear": 3.25,
+    "Corruption": 1.76,
+    "Curse of Tongues": 1.45,
+    "Bane of Agony": 1.32,
+    "Banish": 1.21,
+    "Death Coil": 0.87,
+    "Create Healthstone": 0.85,
+    "Immolate": 0.7,
+    "Shadow Ward": 0.6,
+    "Fel Domination": 0.31,
+    "Summon Felhunter": 0.19,
+    "Shadow Bolt": 0.05,
+    "Life Tap": 0.04,
+    "Howl of Terror": 0.02,
+    "Summon Succubus": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/-2050203201221011351-20350501301-12": {
+   "class": "warlock",
+   "source": "fbg-demo-carrier",
+   "split": "0/31/20",
+   "win": 0.4493,
+   "win3": 0.4616,
+   "win4": 0.437,
+   "margin": -0.0386,
+   "by": {
+    "warrior": [
+     0.7333,
+     0.0,
+     0.1948
+    ],
+    "rogue": [
+     0.725,
+     0.0,
+     0.1565
+    ],
+    "priest": [
+     0.1,
+     0.0042,
+     -0.3996
+    ],
+    "hunter": [
+     0.8458,
+     0.0,
+     0.215
+    ],
+    "warlock": [
+     0.3167,
+     0.0042,
+     -0.1155
+    ],
+    "paladin": [
+     0.0542,
+     0.0,
+     -0.3452
+    ],
+    "shaman": [
+     0.3167,
+     0.0,
+     -0.1528
+    ],
+    "druid": [
+     0.0625,
+     0.0,
+     -0.5135
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.6938
+    ]
+   },
+   "casts": {
+    "Wand": 10.2,
+    "Drain Life": 5.62,
+    "Fear": 3.2,
+    "Corruption": 1.73,
+    "Curse of Tongues": 1.43,
+    "Bane of Agony": 1.32,
+    "Banish": 1.2,
+    "Death Coil": 0.86,
+    "Create Healthstone": 0.84,
+    "Immolate": 0.71,
+    "Shadow Ward": 0.59,
+    "Fel Domination": 0.29,
+    "Shadowburn": 0.26,
+    "Summon Felhunter": 0.18,
+    "Shadow Bolt": 0.05,
+    "Life Tap": 0.04,
+    "Howl of Terror": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/0052-00502-2053055133121051-12": {
+   "class": "warlock",
+   "source": "mobalytics-destro",
+   "split": "7/7/37",
+   "win": 0.1542,
+   "win3": 0.1546,
+   "win4": 0.1537,
+   "margin": -0.336,
+   "by": {
+    "warrior": [
+     0.0458,
+     0.0,
+     -0.3705
+    ],
+    "rogue": [
+     0.0375,
+     0.0,
+     -0.614
+    ],
+    "priest": [
+     0.0083,
+     0.0,
+     -0.6185
+    ],
+    "hunter": [
+     0.2292,
+     0.0,
+     -0.1704
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.3885
+    ],
+    "paladin": [
+     0.05,
+     0.0,
+     -0.4653
+    ],
+    "shaman": [
+     0.0083,
+     0.0,
+     -0.4454
+    ],
+    "druid": [
+     0.0125,
+     0.0,
+     -0.496
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.5424
+    ]
+   },
+   "casts": {
+    "Wand": 5.52,
+    "Drain Life": 4.07,
+    "Fear": 2.33,
+    "Immolate": 1.15,
+    "Curse of Tongues": 1.13,
+    "Conflagrate": 1.09,
+    "Incinerate": 1.03,
+    "Death Coil": 0.9,
+    "Create Healthstone": 0.84,
+    "Banish": 0.83,
+    "Shadow Ward": 0.41,
+    "Shadow Bolt": 0.11,
+    "Life Tap": 0.1,
+    "Shadowburn": 0.08,
+    "Searing Pain": 0.06
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/0052-0050233201201131351-00550001-12": {
+   "class": "warlock",
+   "source": "wowhead-demo-sb",
+   "split": "7/33/11",
+   "win": 0.5273,
+   "win3": 0.5153,
+   "win4": 0.5394,
+   "margin": 0.0349,
+   "by": {
+    "warrior": [
+     0.2042,
+     0.0,
+     -0.1129
+    ],
+    "rogue": [
+     0.825,
+     0.0,
+     0.2148
+    ],
+    "priest": [
+     0.1167,
+     0.0042,
+     -0.4216
+    ],
+    "hunter": [
+     0.8458,
+     0.0,
+     0.2346
+    ],
+    "warlock": [
+     0.625,
+     0.0,
+     0.0743
+    ],
+    "paladin": [
+     0.0125,
+     0.0,
+     -0.4983
+    ],
+    "shaman": [
+     0.825,
+     0.0,
+     0.3774
+    ],
+    "druid": [
+     0.1833,
+     0.0,
+     -0.3289
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.7021
+    ]
+   },
+   "casts": {
+    "Wand": 10.88,
+    "Drain Life": 5.54,
+    "Fear": 3.17,
+    "Corruption": 2.56,
+    "Curse of Tongues": 1.39,
+    "Bane of Agony": 1.32,
+    "Banish": 1.16,
+    "Death Coil": 0.83,
+    "Create Healthstone": 0.8,
+    "Immolate": 0.62,
+    "Shadow Ward": 0.57,
+    "Shadowburn": 0.25,
+    "Fel Domination": 0.24,
+    "Summon Felhunter": 0.15,
+    "Life Tap": 0.11,
+    "Shadow Bolt": 0.01,
+    "Howl of Terror": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/0052-0052203201201231351-20350001-12": {
+   "class": "warlock",
+   "source": "skillcapped-demo",
+   "split": "7/33/11",
+   "win": 0.5343,
+   "win3": 0.5241,
+   "win4": 0.5444,
+   "margin": 0.0486,
+   "by": {
+    "warrior": [
+     0.2125,
+     0.0,
+     -0.1041
+    ],
+    "rogue": [
+     0.85,
+     0.0,
+     0.222
+    ],
+    "priest": [
+     0.1,
+     0.0,
+     -0.3887
+    ],
+    "hunter": [
+     0.8667,
+     0.0,
+     0.2396
+    ],
+    "warlock": [
+     0.6292,
+     0.0042,
+     0.0849
+    ],
+    "paladin": [
+     0.0208,
+     0.0,
+     -0.4902
+    ],
+    "shaman": [
+     0.8167,
+     0.0,
+     0.4082
+    ],
+    "druid": [
+     0.2208,
+     0.0,
+     -0.2588
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.7063
+    ]
+   },
+   "casts": {
+    "Wand": 10.8,
+    "Drain Life": 5.49,
+    "Fear": 3.13,
+    "Corruption": 2.56,
+    "Curse of Tongues": 1.38,
+    "Bane of Agony": 1.31,
+    "Banish": 1.15,
+    "Death Coil": 0.83,
+    "Create Healthstone": 0.79,
+    "Immolate": 0.61,
+    "Shadow Ward": 0.57,
+    "Shadowburn": 0.26,
+    "Fel Domination": 0.24,
+    "Summon Felhunter": 0.16,
+    "Life Tap": 0.1,
+    "Shadow Bolt": 0.01,
+    "Howl of Terror": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/0052030313021-0050233201201131151--12": {
+   "class": "warlock",
+   "source": "wowhead-demo",
+   "split": "20/31/0",
+   "win": 0.428,
+   "win3": 0.4231,
+   "win4": 0.4329,
+   "margin": -0.0384,
+   "by": {
+    "warrior": [
+     0.4458,
+     0.0,
+     0.1047
+    ],
+    "rogue": [
+     0.3,
+     0.0,
+     -0.1529
+    ],
+    "priest": [
+     0.1083,
+     0.0,
+     -0.3751
+    ],
+    "hunter": [
+     0.7542,
+     0.0,
+     0.1573
+    ],
+    "warlock": [
+     0.4167,
+     0.0,
+     -0.0553
+    ],
+    "paladin": [
+     0.0125,
+     0.0,
+     -0.4808
+    ],
+    "shaman": [
+     0.7,
+     0.0,
+     0.2521
+    ],
+    "druid": [
+     0.0708,
+     0.0,
+     -0.5054
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.6584
+    ]
+   },
+   "casts": {
+    "Wand": 9.57,
+    "Drain Life": 4.63,
+    "Fear": 3.28,
+    "Curse of Exhaustion": 2.8,
+    "Corruption": 1.92,
+    "Curse of Tongues": 1.36,
+    "Bane of Agony": 1.23,
+    "Banish": 1.1,
+    "Death Coil": 0.86,
+    "Create Healthstone": 0.8,
+    "Immolate": 0.59,
+    "Shadow Ward": 0.57,
+    "Fel Domination": 0.29,
+    "Summon Felhunter": 0.21,
+    "Shadow Bolt": 0.17,
+    "Life Tap": 0.14,
+    "Howl of Terror": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/00520303131211351-00502-25050001-12": {
+   "class": "warlock",
+   "source": "wowhead-aff-wrack",
+   "split": "31/7/13",
+   "win": 0.3514,
+   "win3": 0.3569,
+   "win4": 0.3458,
+   "margin": -0.0962,
+   "by": {
+    "warrior": [
+     0.4167,
+     0.0,
+     0.0831
+    ],
+    "rogue": [
+     0.0375,
+     0.0,
+     -0.6085
+    ],
+    "priest": [
+     0.1333,
+     0.0,
+     -0.2725
+    ],
+    "hunter": [
+     0.275,
+     0.0,
+     -0.2124
+    ],
+    "warlock": [
+     0.1667,
+     0.0,
+     -0.2724
+    ],
+    "paladin": [
+     0.0375,
+     0.0,
+     -0.4556
+    ],
+    "shaman": [
+     0.7625,
+     0.0,
+     0.3223
+    ],
+    "druid": [
+     0.3833,
+     0.0,
+     -0.0517
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.6411
+    ]
+   },
+   "casts": {
+    "Wand": 5.78,
+    "Drain Life": 2.99,
+    "Fear": 2.54,
+    "Curse of Exhaustion": 1.81,
+    "Corruption": 1.25,
+    "Curse of Tongues": 1.1,
+    "Bane of Agony": 0.92,
+    "Banish": 0.89,
+    "Death Coil": 0.86,
+    "Create Healthstone": 0.7,
+    "Siphon Life": 0.63,
+    "Wrack": 0.51,
+    "Shadow Ward": 0.48,
+    "Immolate": 0.26,
+    "Life Tap": 0.18,
+    "Shadow Bolt": 0.16,
+    "Shadowburn": 0.12,
+    "Curse of the Elements": 0.11
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/0052031310001-2054203201201031351--12": {
+   "class": "warlock",
+   "source": "wfb-demo",
+   "split": "16/35/0",
+   "win": 0.4762,
+   "win3": 0.4699,
+   "win4": 0.4824,
+   "margin": 0.0088,
+   "by": {
+    "warrior": [
+     0.4833,
+     0.0,
+     0.1393
+    ],
+    "rogue": [
+     0.4,
+     0.0042,
+     -0.0885
+    ],
+    "priest": [
+     0.125,
+     0.0042,
+     -0.3218
+    ],
+    "hunter": [
+     0.8167,
+     0.0083,
+     0.2107
+    ],
+    "warlock": [
+     0.5583,
+     0.0,
+     0.0495
+    ],
+    "paladin": [
+     0.0125,
+     0.0,
+     -0.4632
+    ],
+    "shaman": [
+     0.775,
+     0.0,
+     0.321
+    ],
+    "druid": [
+     0.0583,
+     0.0,
+     -0.4917
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.6369
+    ]
+   },
+   "casts": {
+    "Wand": 9.78,
+    "Drain Life": 4.46,
+    "Fear": 3.28,
+    "Curse of Exhaustion": 2.83,
+    "Corruption": 2.06,
+    "Curse of Tongues": 1.34,
+    "Bane of Agony": 1.23,
+    "Banish": 1.1,
+    "Death Coil": 0.85,
+    "Create Healthstone": 0.78,
+    "Immolate": 0.6,
+    "Shadow Ward": 0.58,
+    "Fel Domination": 0.29,
+    "Summon Felhunter": 0.21,
+    "Life Tap": 0.13,
+    "Howl of Terror": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/0052031310021-0053203201201221351--12": {
+   "class": "warlock",
+   "source": "skillcapped-demo-aff",
+   "split": "18/33/0",
+   "win": 0.4815,
+   "win3": 0.4769,
+   "win4": 0.4861,
+   "margin": 0.0161,
+   "by": {
+    "warrior": [
+     0.5125,
+     0.0,
+     0.1655
+    ],
+    "rogue": [
+     0.3792,
+     0.0,
+     -0.1078
+    ],
+    "priest": [
+     0.0875,
+     0.0,
+     -0.3522
+    ],
+    "hunter": [
+     0.8542,
+     0.0,
+     0.2025
+    ],
+    "warlock": [
+     0.5083,
+     0.0,
+     0.0172
+    ],
+    "paladin": [
+     0.0208,
+     0.0,
+     -0.4277
+    ],
+    "shaman": [
+     0.7917,
+     0.0,
+     0.3236
+    ],
+    "druid": [
+     0.1375,
+     0.0,
+     -0.3697
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.6628
+    ]
+   },
+   "casts": {
+    "Wand": 9.36,
+    "Drain Life": 4.34,
+    "Fear": 3.22,
+    "Curse of Exhaustion": 2.76,
+    "Corruption": 2.0,
+    "Curse of Tongues": 1.3,
+    "Bane of Agony": 1.22,
+    "Banish": 1.09,
+    "Death Coil": 0.85,
+    "Create Healthstone": 0.77,
+    "Immolate": 0.61,
+    "Shadow Ward": 0.57,
+    "Fel Domination": 0.27,
+    "Summon Felhunter": 0.19,
+    "Shadow Bolt": 0.17,
+    "Life Tap": 0.13,
+    "Howl of Terror": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/015203231002113-00522032012012313--12": {
+   "class": "warlock",
+   "source": "skillcapped-slsl",
+   "split": "24/27/0",
+   "win": 0.5704,
+   "win3": 0.5597,
+   "win4": 0.581,
+   "margin": 0.1245,
+   "by": {
+    "warrior": [
+     0.5833,
+     0.0,
+     0.239
+    ],
+    "rogue": [
+     0.425,
+     0.0,
+     -0.0901
+    ],
+    "priest": [
+     0.1,
+     0.0,
+     -0.341
+    ],
+    "hunter": [
+     0.875,
+     0.0,
+     0.2327
+    ],
+    "warlock": [
+     0.6125,
+     0.0042,
+     0.1149
+    ],
+    "paladin": [
+     0.0417,
+     0.0,
+     -0.3629
+    ],
+    "shaman": [
+     0.9292,
+     0.0,
+     0.5336
+    ],
+    "druid": [
+     0.4708,
+     0.0,
+     0.0472
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.6563
+    ]
+   },
+   "casts": {
+    "Wand": 8.49,
+    "Drain Life": 4.04,
+    "Fear": 3.12,
+    "Curse of Exhaustion": 2.48,
+    "Corruption": 1.82,
+    "Curse of Tongues": 1.26,
+    "Bane of Agony": 1.15,
+    "Banish": 1.05,
+    "Death Coil": 0.85,
+    "Siphon Life": 0.77,
+    "Create Healthstone": 0.69,
+    "Shadow Ward": 0.56,
+    "Immolate": 0.37,
+    "Life Tap": 0.2,
+    "Fel Domination": 0.19,
+    "Summon Felhunter": 0.15,
+    "Shadow Bolt": 0.14,
+    "Howl of Terror": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/0252011310421125-2050203221201001--12": {
+   "class": "warlock",
+   "source": "wfb-aff",
+   "split": "30/21/0",
+   "win": 0.506,
+   "win3": 0.5032,
+   "win4": 0.5088,
+   "margin": 0.0538,
+   "by": {
+    "warrior": [
+     0.5542,
+     0.0,
+     0.2136
+    ],
+    "rogue": [
+     0.4292,
+     0.0,
+     -0.0802
+    ],
+    "priest": [
+     0.0542,
+     0.0,
+     -0.3872
+    ],
+    "hunter": [
+     0.6917,
+     0.0042,
+     0.1149
+    ],
+    "warlock": [
+     0.5833,
+     0.0042,
+     0.0917
+    ],
+    "paladin": [
+     0.0375,
+     0.0,
+     -0.4298
+    ],
+    "shaman": [
+     0.9125,
+     0.0,
+     0.4761
+    ],
+    "druid": [
+     0.2667,
+     0.0,
+     -0.2093
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.6363
+    ]
+   },
+   "casts": {
+    "Wand": 7.69,
+    "Drain Life": 3.58,
+    "Fear": 3.04,
+    "Curse of Exhaustion": 2.46,
+    "Corruption": 1.71,
+    "Curse of Tongues": 1.26,
+    "Bane of Agony": 1.15,
+    "Banish": 1.02,
+    "Siphon Life": 0.89,
+    "Death Coil": 0.86,
+    "Create Healthstone": 0.72,
+    "Shadow Bolt": 0.67,
+    "Shadow Ward": 0.56,
+    "Immolate": 0.38,
+    "Fel Domination": 0.22,
+    "Life Tap": 0.19,
+    "Summon Felhunter": 0.16,
+    "Curse of the Elements": 0.11,
+    "Howl of Terror": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/05500020134011351--20350501031-12": {
+   "class": "warlock",
+   "source": "fbg-aff-kite",
+   "split": "31/0/20",
+   "win": 0.3444,
+   "win3": 0.3514,
+   "win4": 0.3375,
+   "margin": -0.1215,
+   "by": {
+    "warrior": [
+     0.4542,
+     0.0,
+     0.1299
+    ],
+    "rogue": [
+     0.0333,
+     0.0,
+     -0.6498
+    ],
+    "priest": [
+     0.0625,
+     0.0,
+     -0.3542
+    ],
+    "hunter": [
+     0.2042,
+     0.0,
+     -0.2669
+    ],
+    "warlock": [
+     0.3125,
+     0.0,
+     -0.1585
+    ],
+    "paladin": [
+     0.0167,
+     0.0,
+     -0.4876
+    ],
+    "shaman": [
+     0.7792,
+     0.0,
+     0.3367
+    ],
+    "druid": [
+     0.3,
+     0.0,
+     -0.1805
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.5919
+    ]
+   },
+   "casts": {
+    "Wand": 5.72,
+    "Drain Life": 3.01,
+    "Fear": 2.42,
+    "Curse of Exhaustion": 1.63,
+    "Corruption": 1.38,
+    "Curse of Tongues": 1.06,
+    "Bane of Agony": 0.92,
+    "Death Coil": 0.88,
+    "Banish": 0.83,
+    "Create Healthstone": 0.71,
+    "Siphon Life": 0.68,
+    "Wrack": 0.53,
+    "Shadow Ward": 0.51,
+    "Immolate": 0.25,
+    "Life Tap": 0.16,
+    "Shadowburn": 0.14,
+    "Curse of the Elements": 0.11,
+    "Shadow Bolt": 0.08
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/05500322133011351-2050203001201--12": {
+   "class": "warlock",
+   "source": "fbg-aff",
+   "split": "35/16/0",
+   "win": 0.3708,
+   "win3": 0.3727,
+   "win4": 0.369,
+   "margin": -0.0858,
+   "by": {
+    "warrior": [
+     0.4667,
+     0.0,
+     0.1218
+    ],
+    "rogue": [
+     0.0833,
+     0.0,
+     -0.5995
+    ],
+    "priest": [
+     0.1292,
+     0.0,
+     -0.2278
+    ],
+    "hunter": [
+     0.1417,
+     0.0042,
+     -0.2981
+    ],
+    "warlock": [
+     0.3542,
+     0.0,
+     -0.1738
+    ],
+    "paladin": [
+     0.0542,
+     0.0,
+     -0.3762
+    ],
+    "shaman": [
+     0.7958,
+     0.0,
+     0.3213
+    ],
+    "druid": [
+     0.3292,
+     0.0,
+     -0.1102
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.595
+    ]
+   },
+   "casts": {
+    "Wand": 5.31,
+    "Drain Life": 3.09,
+    "Fear": 2.47,
+    "Curse of Exhaustion": 1.74,
+    "Corruption": 1.27,
+    "Curse of Tongues": 1.06,
+    "Bane of Agony": 0.88,
+    "Death Coil": 0.88,
+    "Banish": 0.83,
+    "Create Healthstone": 0.7,
+    "Siphon Life": 0.64,
+    "Wrack": 0.52,
+    "Shadow Ward": 0.49,
+    "Immolate": 0.31,
+    "Shadow Bolt": 0.14,
+    "Curse of the Elements": 0.11,
+    "Life Tap": 0.09,
+    "Fel Domination": 0.05,
+    "Summon Felhunter": 0.03,
+    "Howl of Terror": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/2152002013521104--20500551031-12": {
+   "class": "warlock",
+   "source": "wowhead-smruin",
+   "split": "29/0/22",
+   "win": 0.2278,
+   "win3": 0.2296,
+   "win4": 0.2259,
+   "margin": -0.2756,
+   "by": {
+    "warrior": [
+     0.4042,
+     0.0,
+     0.0057
+    ],
+    "rogue": [
+     0.025,
+     0.0,
+     -0.6929
+    ],
+    "priest": [
+     0.0042,
+     0.0,
+     -0.4708
+    ],
+    "hunter": [
+     0.0167,
+     0.0,
+     -0.4855
+    ],
+    "warlock": [
+     0.0875,
+     0.0,
+     -0.404
+    ],
+    "paladin": [
+     0.0042,
+     0.0,
+     -0.5507
+    ],
+    "shaman": [
+     0.5167,
+     0.0,
+     0.071
+    ],
+    "druid": [
+     0.0083,
+     0.0,
+     -0.5089
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.5633
+    ]
+   },
+   "casts": {
+    "Wand": 5.19,
+    "Drain Life": 2.97,
+    "Fear": 2.24,
+    "Curse of Exhaustion": 1.52,
+    "Corruption": 1.27,
+    "Curse of Tongues": 1.02,
+    "Death Coil": 0.89,
+    "Bane of Agony": 0.87,
+    "Banish": 0.76,
+    "Create Healthstone": 0.74,
+    "Siphon Life": 0.61,
+    "Shadow Ward": 0.45,
+    "Shadow Bolt": 0.29,
+    "Immolate": 0.25,
+    "Curse of the Elements": 0.11,
+    "Shadowburn": 0.11,
+    "Life Tap": 0.11
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/2252000013021--2051055103101351-12": {
+   "class": "warlock",
+   "source": "wowhead-destro-coex",
+   "split": "18/0/33",
+   "win": 0.1755,
+   "win3": 0.1731,
+   "win4": 0.1778,
+   "margin": -0.3002,
+   "by": {
+    "warrior": [
+     0.325,
+     0.0,
+     -0.0115
+    ],
+    "rogue": [
+     0.025,
+     0.0,
+     -0.6775
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.5972
+    ],
+    "hunter": [
+     0.0458,
+     0.0,
+     -0.2897
+    ],
+    "warlock": [
+     0.0042,
+     0.0,
+     -0.4472
+    ],
+    "paladin": [
+     0.0042,
+     0.0,
+     -0.5116
+    ],
+    "shaman": [
+     0.15,
+     0.0,
+     -0.246
+    ],
+    "druid": [
+     0.0042,
+     0.0,
+     -0.4879
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.5697
+    ]
+   },
+   "casts": {
+    "Wand": 4.69,
+    "Drain Life": 3.12,
+    "Fear": 2.08,
+    "Curse of Exhaustion": 1.59,
+    "Immolate": 1.11,
+    "Curse of Tongues": 1.11,
+    "Conflagrate": 1.1,
+    "Incinerate": 0.93,
+    "Death Coil": 0.87,
+    "Create Healthstone": 0.83,
+    "Banish": 0.78,
+    "Shadow Ward": 0.4,
+    "Shadow Bolt": 0.13,
+    "Shadowburn": 0.12,
+    "Life Tap": 0.09,
+    "Searing Pain": 0.05
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/2252002013421105-0050233201201101--12": {
+   "class": "warlock",
+   "source": "wowhead-aff",
+   "split": "30/21/0",
+   "win": 0.4912,
+   "win3": 0.4745,
+   "win4": 0.5079,
+   "margin": 0.0339,
+   "by": {
+    "warrior": [
+     0.5125,
+     0.0042,
+     0.1941
+    ],
+    "rogue": [
+     0.3625,
+     0.0,
+     -0.0945
+    ],
+    "priest": [
+     0.0542,
+     0.0,
+     -0.3912
+    ],
+    "hunter": [
+     0.6083,
+     0.0083,
+     0.1108
+    ],
+    "warlock": [
+     0.6167,
+     0.0,
+     0.116
+    ],
+    "paladin": [
+     0.0083,
+     0.0,
+     -0.4879
+    ],
+    "shaman": [
+     0.875,
+     0.0,
+     0.443
+    ],
+    "druid": [
+     0.2333,
+     0.0,
+     -0.3081
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.6327
+    ]
+   },
+   "casts": {
+    "Wand": 7.46,
+    "Drain Life": 3.93,
+    "Fear": 3.02,
+    "Curse of Exhaustion": 2.49,
+    "Corruption": 1.76,
+    "Curse of Tongues": 1.21,
+    "Bane of Agony": 1.18,
+    "Banish": 0.99,
+    "Siphon Life": 0.91,
+    "Death Coil": 0.85,
+    "Create Healthstone": 0.72,
+    "Shadow Bolt": 0.67,
+    "Shadow Ward": 0.55,
+    "Immolate": 0.39,
+    "Fel Domination": 0.23,
+    "Life Tap": 0.19,
+    "Summon Felhunter": 0.15,
+    "Curse of the Elements": 0.11,
+    "Howl of Terror": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warlock/60/2550002012001--0055050133101351-12": {
+   "class": "warlock",
+   "source": "fbg-destro-def",
+   "split": "18/0/33",
+   "win": 0.2039,
+   "win3": 0.2009,
+   "win4": 0.2069,
+   "margin": -0.2539,
+   "by": {
+    "warrior": [
+     0.4167,
+     0.0,
+     0.0519
+    ],
+    "rogue": [
+     0.0458,
+     0.0,
+     -0.6454
+    ],
+    "priest": [
+     0.0083,
+     0.0,
+     -0.5576
+    ],
+    "hunter": [
+     0.1875,
+     0.0,
+     -0.1698
+    ],
+    "warlock": [
+     0.0042,
+     0.0,
+     -0.3246
+    ],
+    "paladin": [
+     0.0042,
+     0.0,
+     -0.4795
+    ],
+    "shaman": [
+     0.1333,
+     0.0,
+     -0.2436
+    ],
+    "druid": [
+     0.0083,
+     0.0,
+     -0.4929
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.5797
+    ]
+   },
+   "casts": {
+    "Wand": 5.73,
+    "Drain Life": 3.46,
+    "Fear": 2.23,
+    "Curse of Exhaustion": 1.79,
+    "Incinerate": 1.25,
+    "Conflagrate": 1.21,
+    "Immolate": 1.13,
+    "Curse of Tongues": 1.11,
+    "Death Coil": 0.91,
+    "Banish": 0.83,
+    "Create Healthstone": 0.8,
+    "Shadow Ward": 0.43,
+    "Shadowburn": 0.13,
+    "Shadow Bolt": 0.12,
+    "Life Tap": 0.09,
+    "Searing Pain": 0.05
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warrior/60/-050501-255530122001221351-12": {
+   "class": "warrior",
+   "source": "wfb-prot",
+   "split": "0/11/40",
+   "win": 0.5595,
+   "win3": 0.5602,
+   "win4": 0.5588,
+   "margin": -0.0491,
+   "by": {
+    "warrior": [
+     0.9875,
+     0.0,
+     0.3412
+    ],
+    "rogue": [
+     0.9917,
+     0.0,
+     0.3517
+    ],
+    "priest": [
+     0.0042,
+     0.0,
+     -0.5979
+    ],
+    "hunter": [
+     0.0333,
+     0.0,
+     -0.4765
+    ],
+    "warlock": [
+     0.8667,
+     0.0,
+     0.2068
+    ],
+    "paladin": [
+     0.3,
+     0.0,
+     -0.2076
+    ],
+    "shaman": [
+     0.9875,
+     0.0,
+     0.3151
+    ],
+    "druid": [
+     0.6875,
+     0.0083,
+     0.0873
+    ],
+    "mage": [
+     0.1833,
+     0.0,
+     -0.4323
+    ]
+   },
+   "casts": {
+    "Melee": 13.22,
+    "Defensive Stance": 6.03,
+    "Battle Stance": 4.38,
+    "Hamstring": 4.3,
+    "Shield Slam": 4.07,
+    "Berserker Stance": 3.16,
+    "Shield Block": 2.98,
+    "Revenge": 2.5,
+    "Retaliation": 2.15,
+    "Intercept": 1.96,
+    "Shield Bash": 1.76,
+    "Bloodrage": 1.06,
+    "Shield Wall": 0.87,
+    "Last Stand": 0.84,
+    "Piercing Howl": 0.71,
+    "Charge": 0.67,
+    "Berserker Rage": 0.65,
+    "Heroic Strike": 0.6,
+    "Pummel": 0.55,
+    "Concussion Blow": 0.5,
+    "Recklessness": 0.46,
+    "Disarm": 0.43,
+    "Intimidating Shout": 0.11,
+    "Cleave": 0.08
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warrior/60/-05050135-055030123001201351-12": {
+   "class": "warrior",
+   "source": "wowhead-prot",
+   "split": "0/19/32",
+   "win": 0.588,
+   "win3": 0.5898,
+   "win4": 0.5861,
+   "margin": -0.0224,
+   "by": {
+    "warrior": [
+     1.0,
+     0.0,
+     0.3627
+    ],
+    "rogue": [
+     0.9958,
+     0.0,
+     0.3817
+    ],
+    "priest": [
+     0.0042,
+     0.0,
+     -0.594
+    ],
+    "hunter": [
+     0.0417,
+     0.0,
+     -0.4771
+    ],
+    "warlock": [
+     0.85,
+     0.0,
+     0.2002
+    ],
+    "paladin": [
+     0.425,
+     0.0,
+     -0.1272
+    ],
+    "shaman": [
+     0.975,
+     0.0042,
+     0.3203
+    ],
+    "druid": [
+     0.8667,
+     0.0,
+     0.2082
+    ],
+    "mage": [
+     0.15,
+     0.0,
+     -0.4596
+    ]
+   },
+   "casts": {
+    "Melee": 12.96,
+    "Defensive Stance": 5.84,
+    "Battle Stance": 4.24,
+    "Hamstring": 4.2,
+    "Shield Slam": 3.93,
+    "Berserker Stance": 3.15,
+    "Shield Block": 2.83,
+    "Revenge": 2.36,
+    "Retaliation": 2.16,
+    "Intercept": 1.99,
+    "Shield Bash": 1.79,
+    "Bloodrage": 1.07,
+    "Shield Wall": 0.83,
+    "Last Stand": 0.8,
+    "Piercing Howl": 0.71,
+    "Charge": 0.67,
+    "Berserker Rage": 0.66,
+    "Pummel": 0.56,
+    "Concussion Blow": 0.5,
+    "Heroic Strike": 0.49,
+    "Recklessness": 0.46,
+    "Disarm": 0.42,
+    "Intimidating Shout": 0.11,
+    "Cleave": 0.08
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warrior/60/-050531355002122231-0055001-12": {
+   "class": "warrior",
+   "source": "fbg-fury",
+   "split": "0/40/11",
+   "win": 0.5155,
+   "win3": 0.5157,
+   "win4": 0.5153,
+   "margin": -0.0807,
+   "by": {
+    "warrior": [
+     0.2125,
+     0.0,
+     -0.3147
+    ],
+    "rogue": [
+     0.9417,
+     0.0,
+     0.3587
+    ],
+    "priest": [
+     0.0417,
+     0.0,
+     -0.7038
+    ],
+    "hunter": [
+     0.0917,
+     0.0042,
+     -0.4143
+    ],
+    "warlock": [
+     0.7792,
+     0.0,
+     0.1156
+    ],
+    "paladin": [
+     0.2625,
+     0.0042,
+     -0.2573
+    ],
+    "shaman": [
+     0.9708,
+     0.0,
+     0.2768
+    ],
+    "druid": [
+     0.8625,
+     0.0,
+     0.3531
+    ],
+    "mage": [
+     0.4792,
+     0.0,
+     -0.1273
+    ]
+   },
+   "casts": {
+    "Melee (off-hand)": 10.61,
+    "Melee": 9.46,
+    "Hamstring": 3.44,
+    "Overpower": 3.13,
+    "Bloodthirst": 2.53,
+    "Retaliation": 2.19,
+    "Berserker Stance": 1.91,
+    "Intercept": 1.62,
+    "Battle Stance": 1.51,
+    "Heroic Strike": 1.12,
+    "Berserker Rage": 1.05,
+    "Bloodrage": 1.0,
+    "Death Wish": 1.0,
+    "Last Stand": 0.83,
+    "Pummel": 0.79,
+    "Charge": 0.67,
+    "Piercing Howl": 0.63,
+    "Recklessness": 0.52,
+    "Execute": 0.43,
+    "Whirlwind": 0.3,
+    "Whirlwind (off-hand)": 0.3,
+    "Battle Shout": 0.26,
+    "Cleave": 0.26,
+    "Intimidating Shout": 0.14,
+    "Rend": 0.11
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warrior/60/02313213132215231-05500105--12": {
+   "class": "warrior",
+   "source": "skillcapped-arms",
+   "split": "35/16/0",
+   "win": 0.3741,
+   "win3": 0.3588,
+   "win4": 0.3894,
+   "margin": -0.1728,
+   "by": {
+    "warrior": [
+     0.4958,
+     0.0,
+     -0.0119
+    ],
+    "rogue": [
+     0.7292,
+     0.0,
+     0.1731
+    ],
+    "priest": [
+     0.0042,
+     0.0,
+     -0.486
+    ],
+    "hunter": [
+     0.025,
+     0.0,
+     -0.5658
+    ],
+    "warlock": [
+     0.2958,
+     0.0,
+     -0.1738
+    ],
+    "paladin": [
+     0.1333,
+     0.0,
+     -0.2699
+    ],
+    "shaman": [
+     0.7875,
+     0.0083,
+     0.1522
+    ],
+    "druid": [
+     0.7375,
+     0.0,
+     0.2684
+    ],
+    "mage": [
+     0.0208,
+     0.0,
+     -0.7299
+    ]
+   },
+   "casts": {
+    "Melee": 5.59,
+    "Hamstring": 2.41,
+    "Mortal Strike": 2.15,
+    "Battle Stance": 1.82,
+    "Berserker Stance": 1.73,
+    "Overpower": 1.56,
+    "Retaliation": 1.46,
+    "Intercept": 1.14,
+    "Bloodrage": 1.0,
+    "Charge": 0.67,
+    "Recklessness": 0.64,
+    "Piercing Howl": 0.56,
+    "Pummel": 0.55,
+    "Berserker Rage": 0.47,
+    "Slam": 0.47,
+    "Defensive Stance": 0.41,
+    "Disarm": 0.41,
+    "Execute": 0.34,
+    "Spearing Strike": 0.2,
+    "Intimidating Shout": 0.17,
+    "Heroic Strike": 0.1,
+    "Battle Shout": 0.09,
+    "Cleave": 0.09,
+    "Whirlwind": 0.06,
+    "Rend": 0.04,
+    "Sweeping Strikes": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warrior/60/02323-050531355102122231--12": {
+   "class": "warrior",
+   "source": "wfb-fury",
+   "split": "10/41/0",
+   "win": 0.3222,
+   "win3": 0.3181,
+   "win4": 0.3264,
+   "margin": -0.2139,
+   "by": {
+    "warrior": [
+     0.1708,
+     0.0,
+     -0.4082
+    ],
+    "rogue": [
+     0.7667,
+     0.0,
+     0.2347
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.6893
+    ],
+    "hunter": [
+     0.0375,
+     0.0,
+     -0.5051
+    ],
+    "warlock": [
+     0.1708,
+     0.0,
+     -0.3058
+    ],
+    "paladin": [
+     0.0417,
+     0.0,
+     -0.3922
+    ],
+    "shaman": [
+     0.6417,
+     0.0042,
+     0.0253
+    ],
+    "druid": [
+     0.9125,
+     0.0,
+     0.5579
+    ],
+    "mage": [
+     0.1208,
+     0.0,
+     -0.441
+    ]
+   },
+   "casts": {
+    "Melee (off-hand)": 8.87,
+    "Melee": 7.96,
+    "Hamstring": 3.1,
+    "Overpower": 2.41,
+    "Bloodthirst": 2.33,
+    "Battle Stance": 1.81,
+    "Berserker Stance": 1.81,
+    "Retaliation": 1.6,
+    "Intercept": 1.37,
+    "Bloodrage": 1.0,
+    "Death Wish": 1.0,
+    "Berserker Rage": 0.97,
+    "Heroic Strike": 0.83,
+    "Reckless Swings": 0.79,
+    "Charge": 0.67,
+    "Pummel": 0.59,
+    "Piercing Howl": 0.44,
+    "Defensive Stance": 0.42,
+    "Disarm": 0.42,
+    "Recklessness": 0.39,
+    "Whirlwind": 0.33,
+    "Whirlwind (off-hand)": 0.33,
+    "Execute": 0.29,
+    "Cleave": 0.28,
+    "Battle Shout": 0.22,
+    "Intimidating Shout": 0.14,
+    "Rend": 0.04
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warrior/60/02323213132215031-05501105--12": {
+   "class": "warrior",
+   "source": "rankedboost-arms",
+   "split": "34/17/0",
+   "win": 0.3502,
+   "win3": 0.3389,
+   "win4": 0.3616,
+   "margin": -0.2032,
+   "by": {
+    "warrior": [
+     0.5042,
+     0.0,
+     -0.0223
+    ],
+    "rogue": [
+     0.725,
+     0.0,
+     0.1718
+    ],
+    "priest": [
+     0.0042,
+     0.0,
+     -0.5415
+    ],
+    "hunter": [
+     0.0167,
+     0.0,
+     -0.5799
+    ],
+    "warlock": [
+     0.1375,
+     0.0,
+     -0.2655
+    ],
+    "paladin": [
+     0.1292,
+     0.0,
+     -0.2634
+    ],
+    "shaman": [
+     0.8333,
+     0.0042,
+     0.1417
+    ],
+    "druid": [
+     0.6792,
+     0.0,
+     0.2256
+    ],
+    "mage": [
+     0.0208,
+     0.0,
+     -0.7559
+    ]
+   },
+   "casts": {
+    "Melee": 5.58,
+    "Hamstring": 2.4,
+    "Mortal Strike": 2.2,
+    "Battle Stance": 1.84,
+    "Berserker Stance": 1.75,
+    "Overpower": 1.6,
+    "Retaliation": 1.54,
+    "Intercept": 1.15,
+    "Bloodrage": 1.0,
+    "Charge": 0.67,
+    "Recklessness": 0.64,
+    "Piercing Howl": 0.58,
+    "Pummel": 0.54,
+    "Berserker Rage": 0.49,
+    "Defensive Stance": 0.41,
+    "Disarm": 0.41,
+    "Spearing Strike": 0.37,
+    "Execute": 0.31,
+    "Heroic Strike": 0.18,
+    "Intimidating Shout": 0.17,
+    "Cleave": 0.12,
+    "Battle Shout": 0.12,
+    "Rend": 0.06,
+    "Whirlwind": 0.04,
+    "Sweeping Strikes": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warrior/60/03303213002-550011350102122231--12": {
+   "class": "warrior",
+   "source": "wowhead-fury",
+   "split": "17/34/0",
+   "win": 0.341,
+   "win3": 0.3375,
+   "win4": 0.3444,
+   "margin": -0.1955,
+   "by": {
+    "warrior": [
+     0.1125,
+     0.0,
+     -0.4584
+    ],
+    "rogue": [
+     0.8125,
+     0.0,
+     0.2774
+    ],
+    "priest": [
+     0.0125,
+     0.0,
+     -0.7272
+    ],
+    "hunter": [
+     0.0292,
+     0.0,
+     -0.5097
+    ],
+    "warlock": [
+     0.2167,
+     0.0,
+     -0.2656
+    ],
+    "paladin": [
+     0.0708,
+     0.0,
+     -0.3772
+    ],
+    "shaman": [
+     0.6958,
+     0.0083,
+     0.0788
+    ],
+    "druid": [
+     0.9042,
+     0.0,
+     0.5655
+    ],
+    "mage": [
+     0.1833,
+     0.0,
+     -0.3722
+    ]
+   },
+   "casts": {
+    "Melee (off-hand)": 9.12,
+    "Melee": 8.46,
+    "Hamstring": 2.97,
+    "Overpower": 2.48,
+    "Bloodthirst": 2.29,
+    "Battle Stance": 1.88,
+    "Berserker Stance": 1.87,
+    "Retaliation": 1.58,
+    "Intercept": 1.38,
+    "Bloodrage": 1.0,
+    "Death Wish": 1.0,
+    "Berserker Rage": 0.98,
+    "Reckless Swings": 0.79,
+    "Charge": 0.67,
+    "Heroic Strike": 0.67,
+    "Pummel": 0.63,
+    "Piercing Howl": 0.44,
+    "Defensive Stance": 0.42,
+    "Disarm": 0.42,
+    "Recklessness": 0.37,
+    "Execute": 0.33,
+    "Whirlwind": 0.25,
+    "Whirlwind (off-hand)": 0.25,
+    "Cleave": 0.22,
+    "Intimidating Shout": 0.15,
+    "Battle Shout": 0.15,
+    "Rend": 0.03
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warrior/60/03303213132215231-55000105--12": {
+   "class": "warrior",
+   "source": "wowhead-arms",
+   "split": "35/16/0",
+   "win": 0.3789,
+   "win3": 0.369,
+   "win4": 0.3889,
+   "margin": -0.1631,
+   "by": {
+    "warrior": [
+     0.5,
+     0.0,
+     -0.0001
+    ],
+    "rogue": [
+     0.7375,
+     0.0,
+     0.1777
+    ],
+    "priest": [
+     0.0042,
+     0.0,
+     -0.4851
+    ],
+    "hunter": [
+     0.0292,
+     0.0,
+     -0.5653
+    ],
+    "warlock": [
+     0.3042,
+     0.0,
+     -0.1743
+    ],
+    "paladin": [
+     0.125,
+     0.0,
+     -0.2792
+    ],
+    "shaman": [
+     0.8125,
+     0.0167,
+     0.159
+    ],
+    "druid": [
+     0.7625,
+     0.0,
+     0.2968
+    ],
+    "mage": [
+     0.0458,
+     0.0,
+     -0.6648
+    ]
+   },
+   "casts": {
+    "Melee": 5.62,
+    "Hamstring": 2.41,
+    "Mortal Strike": 2.15,
+    "Battle Stance": 1.83,
+    "Berserker Stance": 1.74,
+    "Overpower": 1.58,
+    "Retaliation": 1.41,
+    "Intercept": 1.13,
+    "Bloodrage": 1.0,
+    "Charge": 0.67,
+    "Recklessness": 0.64,
+    "Pummel": 0.55,
+    "Piercing Howl": 0.53,
+    "Berserker Rage": 0.47,
+    "Slam": 0.46,
+    "Defensive Stance": 0.41,
+    "Disarm": 0.41,
+    "Execute": 0.35,
+    "Spearing Strike": 0.2,
+    "Intimidating Shout": 0.17,
+    "Cleave": 0.1,
+    "Battle Shout": 0.09,
+    "Heroic Strike": 0.09,
+    "Whirlwind": 0.06,
+    "Rend": 0.04,
+    "Sweeping Strikes": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warrior/60/03323013132015031-0505013501--12": {
+   "class": "warrior",
+   "source": "wfb-arms",
+   "split": "31/20/0",
+   "win": 0.3356,
+   "win3": 0.338,
+   "win4": 0.3333,
+   "margin": -0.23,
+   "by": {
+    "warrior": [
+     0.4917,
+     0.0,
+     -0.0165
+    ],
+    "rogue": [
+     0.6958,
+     0.0,
+     0.1675
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.6067
+    ],
+    "hunter": [
+     0.0083,
+     0.0,
+     -0.6049
+    ],
+    "warlock": [
+     0.1583,
+     0.0,
+     -0.2661
+    ],
+    "paladin": [
+     0.15,
+     0.0,
+     -0.2694
+    ],
+    "shaman": [
+     0.7542,
+     0.0125,
+     0.0943
+    ],
+    "druid": [
+     0.7542,
+     0.0,
+     0.2745
+    ],
+    "mage": [
+     0.0292,
+     0.0,
+     -0.8479
+    ]
+   },
+   "casts": {
+    "Melee": 5.31,
+    "Hamstring": 2.53,
+    "Mortal Strike": 2.18,
+    "Battle Stance": 1.7,
+    "Berserker Stance": 1.66,
+    "Retaliation": 1.54,
+    "Overpower": 1.51,
+    "Intercept": 1.08,
+    "Bloodrage": 1.0,
+    "Reckless Swings": 0.87,
+    "Charge": 0.67,
+    "Recklessness": 0.63,
+    "Piercing Howl": 0.53,
+    "Pummel": 0.52,
+    "Berserker Rage": 0.47,
+    "Spearing Strike": 0.46,
+    "Defensive Stance": 0.42,
+    "Disarm": 0.42,
+    "Execute": 0.31,
+    "Heroic Strike": 0.25,
+    "Intimidating Shout": 0.17,
+    "Battle Shout": 0.16,
+    "Cleave": 0.14,
+    "Rend": 0.07,
+    "Whirlwind": 0.04,
+    "Sweeping Strikes": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warrior/60/0502--255533123001221351-12": {
+   "class": "warrior",
+   "source": "fbg-prot",
+   "split": "7/0/44",
+   "win": 0.553,
+   "win3": 0.5593,
+   "win4": 0.5468,
+   "margin": -0.0596,
+   "by": {
+    "warrior": [
+     0.9917,
+     0.0,
+     0.3433
+    ],
+    "rogue": [
+     0.9833,
+     0.0,
+     0.3336
+    ],
+    "priest": [
+     0.0042,
+     0.0,
+     -0.6155
+    ],
+    "hunter": [
+     0.0083,
+     0.0,
+     -0.5623
+    ],
+    "warlock": [
+     0.8417,
+     0.0,
+     0.1962
+    ],
+    "paladin": [
+     0.2417,
+     0.0,
+     -0.2568
+    ],
+    "shaman": [
+     1.0,
+     0.0,
+     0.31
+    ],
+    "druid": [
+     0.6625,
+     0.0,
+     0.0567
+    ],
+    "mage": [
+     0.3,
+     0.0,
+     -0.3172
+    ]
+   },
+   "casts": {
+    "Melee": 13.54,
+    "Defensive Stance": 6.14,
+    "Hamstring": 4.51,
+    "Battle Stance": 4.47,
+    "Shield Slam": 4.17,
+    "Berserker Stance": 3.2,
+    "Shield Block": 3.03,
+    "Revenge": 2.6,
+    "Retaliation": 2.15,
+    "Intercept": 2.03,
+    "Shield Bash": 1.83,
+    "Bloodrage": 1.07,
+    "Shield Wall": 0.87,
+    "Last Stand": 0.84,
+    "Charge": 0.67,
+    "Berserker Rage": 0.66,
+    "Heroic Strike": 0.62,
+    "Pummel": 0.54,
+    "Concussion Blow": 0.5,
+    "Recklessness": 0.45,
+    "Disarm": 0.44,
+    "Intimidating Shout": 0.11,
+    "Cleave": 0.08,
+    "Battle Shout": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warrior/60/05303213132215031-05-2050301-12": {
+   "class": "warrior",
+   "source": "mobalytics-arms-iw",
+   "split": "35/5/11",
+   "win": 0.5641,
+   "win3": 0.5648,
+   "win4": 0.5634,
+   "margin": -0.0327,
+   "by": {
+    "warrior": [
+     0.6125,
+     0.0,
+     0.1139
+    ],
+    "rogue": [
+     0.9417,
+     0.0,
+     0.3393
+    ],
+    "priest": [
+     0.0833,
+     0.0,
+     -0.4125
+    ],
+    "hunter": [
+     0.0208,
+     0.0,
+     -0.5405
+    ],
+    "warlock": [
+     0.8875,
+     0.0,
+     0.1008
+    ],
+    "paladin": [
+     0.4375,
+     0.0,
+     -0.1031
+    ],
+    "shaman": [
+     0.9875,
+     0.0,
+     0.2866
+    ],
+    "druid": [
+     0.8083,
+     0.0,
+     0.2949
+    ],
+    "mage": [
+     0.3042,
+     0.0,
+     -0.3922
+    ]
+   },
+   "casts": {
+    "Melee": 6.43,
+    "Hamstring": 3.19,
+    "Mortal Strike": 2.62,
+    "Battle Stance": 2.19,
+    "Berserker Stance": 2.11,
+    "Overpower": 1.81,
+    "Retaliation": 1.57,
+    "Intercept": 1.45,
+    "Bloodrage": 1.0,
+    "Last Stand": 0.8,
+    "Pummel": 0.75,
+    "Recklessness": 0.71,
+    "Charge": 0.67,
+    "Execute": 0.56,
+    "Berserker Rage": 0.54,
+    "Spearing Strike": 0.48,
+    "Defensive Stance": 0.42,
+    "Disarm": 0.42,
+    "Heroic Strike": 0.29,
+    "Intimidating Shout": 0.17,
+    "Battle Shout": 0.17,
+    "Cleave": 0.12,
+    "Rend": 0.08,
+    "Whirlwind": 0.06,
+    "Sweeping Strikes": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warrior/60/05303213132215031-55000105--12": {
+   "class": "warrior",
+   "source": "mobalytics-arms",
+   "split": "35/16/0",
+   "win": 0.3572,
+   "win3": 0.3486,
+   "win4": 0.3657,
+   "margin": -0.1855,
+   "by": {
+    "warrior": [
+     0.525,
+     0.0,
+     0.0158
+    ],
+    "rogue": [
+     0.75,
+     0.0,
+     0.2115
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.5444
+    ],
+    "hunter": [
+     0.0208,
+     0.0,
+     -0.5698
+    ],
+    "warlock": [
+     0.1667,
+     0.0,
+     -0.2546
+    ],
+    "paladin": [
+     0.0833,
+     0.0,
+     -0.3042
+    ],
+    "shaman": [
+     0.8042,
+     0.0292,
+     0.1563
+    ],
+    "druid": [
+     0.7458,
+     0.0042,
+     0.2695
+    ],
+    "mage": [
+     0.0417,
+     0.0,
+     -0.6795
+    ]
+   },
+   "casts": {
+    "Melee": 5.64,
+    "Hamstring": 2.46,
+    "Mortal Strike": 2.19,
+    "Battle Stance": 1.85,
+    "Berserker Stance": 1.77,
+    "Overpower": 1.62,
+    "Retaliation": 1.42,
+    "Intercept": 1.13,
+    "Bloodrage": 1.0,
+    "Charge": 0.67,
+    "Recklessness": 0.65,
+    "Piercing Howl": 0.55,
+    "Pummel": 0.54,
+    "Berserker Rage": 0.49,
+    "Defensive Stance": 0.41,
+    "Disarm": 0.41,
+    "Spearing Strike": 0.36,
+    "Execute": 0.33,
+    "Intimidating Shout": 0.18,
+    "Heroic Strike": 0.15,
+    "Cleave": 0.14,
+    "Battle Shout": 0.11,
+    "Rend": 0.06,
+    "Whirlwind": 0.04,
+    "Sweeping Strikes": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warrior/60/05323213032215231-0505012--12": {
+   "class": "warrior",
+   "source": "fbg-arms",
+   "split": "38/13/0",
+   "win": 0.3769,
+   "win3": 0.3912,
+   "win4": 0.3625,
+   "margin": -0.1706,
+   "by": {
+    "warrior": [
+     0.5208,
+     0.0,
+     0.0087
+    ],
+    "rogue": [
+     0.775,
+     0.0,
+     0.2198
+    ],
+    "priest": [
+     0.0042,
+     0.0,
+     -0.5265
+    ],
+    "hunter": [
+     0.0208,
+     0.0,
+     -0.5766
+    ],
+    "warlock": [
+     0.3417,
+     0.0,
+     -0.1506
+    ],
+    "paladin": [
+     0.1917,
+     0.0,
+     -0.2422
+    ],
+    "shaman": [
+     0.8125,
+     0.0167,
+     0.1461
+    ],
+    "druid": [
+     0.8042,
+     0.0,
+     0.3494
+    ],
+    "mage": [
+     0.05,
+     0.0,
+     -0.7284
+    ]
+   },
+   "casts": {
+    "Melee": 5.64,
+    "Hamstring": 2.54,
+    "Mortal Strike": 2.22,
+    "Battle Stance": 1.87,
+    "Berserker Stance": 1.78,
+    "Overpower": 1.62,
+    "Retaliation": 1.55,
+    "Intercept": 1.15,
+    "Bloodrage": 1.0,
+    "Charge": 0.67,
+    "Recklessness": 0.65,
+    "Piercing Howl": 0.58,
+    "Pummel": 0.56,
+    "Slam": 0.53,
+    "Berserker Rage": 0.47,
+    "Defensive Stance": 0.42,
+    "Disarm": 0.42,
+    "Execute": 0.38,
+    "Heroic Strike": 0.17,
+    "Intimidating Shout": 0.16,
+    "Battle Shout": 0.13,
+    "Cleave": 0.11,
+    "Whirlwind": 0.06,
+    "Rend": 0.04,
+    "Sweeping Strikes": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/warrior/60/1502-0505013-255500123001221-12": {
+   "class": "warrior",
+   "source": "fbg-prot-flag",
+   "split": "8/14/29",
+   "win": 0.2662,
+   "win3": 0.2611,
+   "win4": 0.2713,
+   "margin": -0.3369,
+   "by": {
+    "warrior": [
+     0.7458,
+     0.0,
+     0.1681
+    ],
+    "rogue": [
+     0.9375,
+     0.0,
+     0.2567
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.8315
+    ],
+    "hunter": [
+     0.0,
+     0.0,
+     -0.7085
+    ],
+    "warlock": [
+     0.0042,
+     0.0,
+     -0.4095
+    ],
+    "paladin": [
+     0.0,
+     0.0,
+     -0.4035
+    ],
+    "shaman": [
+     0.5833,
+     0.0208,
+     0.0602
+    ],
+    "druid": [
+     0.0792,
+     0.0,
+     -0.4185
+    ],
+    "mage": [
+     0.0,
+     0.0,
+     -0.7524
+    ]
+   },
+   "casts": {
+    "Melee": 15.4,
+    "Defensive Stance": 8.7,
+    "Battle Stance": 6.42,
+    "Hamstring": 5.87,
+    "Shield Block": 4.98,
+    "Revenge": 4.46,
+    "Berserker Stance": 3.41,
+    "Heroic Strike": 3.09,
+    "Retaliation": 2.48,
+    "Intercept": 2.05,
+    "Shield Bash": 1.82,
+    "Bloodrage": 1.15,
+    "Shield Wall": 0.97,
+    "Last Stand": 0.96,
+    "Piercing Howl": 0.77,
+    "Berserker Rage": 0.73,
+    "Charge": 0.67,
+    "Disarm": 0.64,
+    "Pummel": 0.54,
+    "Concussion Blow": 0.47,
+    "Recklessness": 0.33,
+    "Cleave": 0.19,
+    "Intimidating Shout": 0.11,
+    "Rend": 0.01,
+    "Battle Shout": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "lab:druid:Balance": {
+   "class": "druid",
+   "source": "lab",
+   "split": "31/8/12",
+   "win": 0.3097,
+   "win3": 0.3051,
+   "win4": 0.3144,
+   "margin": -0.2569,
+   "by": {
+    "warrior": [
+     0.6708,
+     0.0083,
+     0.1254
+    ],
+    "rogue": [
+     0.1292,
+     0.0,
+     -0.4306
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.6103
+    ],
+    "hunter": [
+     0.0458,
+     0.0042,
+     -0.4
+    ],
+    "warlock": [
+     0.0167,
+     0.0,
+     -0.7544
+    ],
+    "paladin": [
+     0.4583,
+     0.0,
+     -0.114
+    ],
+    "shaman": [
+     0.0458,
+     0.0,
+     -0.4151
+    ],
+    "druid": [
+     0.6,
+     0.0,
+     -0.0338
+    ],
+    "mage": [
+     0.7792,
+     0.0042,
+     0.2787
+    ]
+   },
+   "casts": {
+    "Moonfire": 2.91,
+    "Starfire": 2.43,
+    "Wrath": 1.43,
+    "Entangling Roots": 1.3,
+    "Insect Swarm": 1.27,
+    "Barkskin": 0.57,
+    "Regrowth": 0.47,
+    "Faerie Fire": 0.25,
+    "Moonkin Form": 0.14,
+    "Innervate": 0.14
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/druid/60/5432200115211301-0521-5050101-12"
+  },
+  "lab:druid:Feral Combat": {
+   "class": "druid",
+   "source": "lab",
+   "split": "0/30/21",
+   "win": 0.4097,
+   "win3": 0.4037,
+   "win4": 0.4157,
+   "margin": -0.1577,
+   "by": {
+    "warrior": [
+     0.1792,
+     0.0042,
+     -0.311
+    ],
+    "rogue": [
+     0.3083,
+     0.0,
+     -0.2421
+    ],
+    "priest": [
+     0.0042,
+     0.0,
+     -0.762
+    ],
+    "hunter": [
+     0.0125,
+     0.0,
+     -0.8782
+    ],
+    "warlock": [
+     0.9792,
+     0.0,
+     0.4415
+    ],
+    "paladin": [
+     0.5875,
+     0.0,
+     0.0685
+    ],
+    "shaman": [
+     0.1875,
+     0.0,
+     -0.2994
+    ],
+    "druid": [
+     0.55,
+     0.0,
+     0.0596
+    ],
+    "mage": [
+     0.825,
+     0.0,
+     0.5035
+    ]
+   },
+   "casts": {
+    "Melee": 17.27,
+    "Claw": 4.57,
+    "Rake": 2.66,
+    "Rejuvenation": 2.05,
+    "Cat Form": 2.0,
+    "Swiftmend": 1.03,
+    "Nature's Swiftness": 0.79,
+    "Rip": 0.68,
+    "Healing Touch": 0.65,
+    "Ferocious Bite": 0.59,
+    "Bear Form": 0.56,
+    "Bash": 0.56,
+    "Barkskin": 0.53,
+    "Entangling Roots": 0.52,
+    "Innervate": 0.48,
+    "Dash": 0.34,
+    "Ravage": 0.33,
+    "Pounce": 0.33,
+    "Regrowth": 0.31,
+    "Faerie Fire": 0.13,
+    "Nature's Grasp": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/druid/60/-55201102023002115-055030300311-12"
+  },
+  "lab:druid:Restoration": {
+   "class": "druid",
+   "source": "lab",
+   "split": "11/9/31",
+   "win": 0.4171,
+   "win3": 0.4259,
+   "win4": 0.4083,
+   "margin": -0.1143,
+   "by": {
+    "warrior": [
+     0.1208,
+     0.0,
+     -0.313
+    ],
+    "rogue": [
+     0.3625,
+     0.0,
+     -0.237
+    ],
+    "priest": [
+     0.0083,
+     0.0,
+     -0.873
+    ],
+    "hunter": [
+     0.0083,
+     0.0,
+     -0.8609
+    ],
+    "warlock": [
+     1.0,
+     0.0,
+     0.7358
+    ],
+    "paladin": [
+     0.7625,
+     0.0,
+     0.3472
+    ],
+    "shaman": [
+     0.1917,
+     0.0,
+     -0.3094
+    ],
+    "druid": [
+     0.5792,
+     0.0,
+     0.0944
+    ],
+    "mage": [
+     0.8,
+     0.0,
+     0.4991
+    ]
+   },
+   "casts": {
+    "Melee": 21.06,
+    "Claw": 5.33,
+    "Rake": 3.13,
+    "Rejuvenation": 2.54,
+    "Cat Form": 2.47,
+    "Swiftmend": 1.49,
+    "Rip": 0.74,
+    "Nature's Swiftness": 0.72,
+    "Pounce": 0.67,
+    "Healing Touch": 0.62,
+    "Entangling Roots": 0.61,
+    "Ferocious Bite": 0.61,
+    "Bear Form": 0.58,
+    "Barkskin": 0.57,
+    "Bash": 0.57,
+    "Regrowth": 0.53,
+    "Innervate": 0.52,
+    "Dash": 0.38,
+    "Faerie Fire": 0.17,
+    "Nature's Grasp": 0.09
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/druid/60/05102201-351-2553305003113-12"
+  },
+  "lab:hunter:Beast Mastery": {
+   "class": "hunter",
+   "source": "lab",
+   "split": "31/19/1",
+   "win": 0.9692,
+   "win3": 0.969,
+   "win4": 0.9694,
+   "margin": 0.5975,
+   "by": {
+    "warrior": [
+     0.9708,
+     0.0,
+     0.5516
+    ],
+    "rogue": [
+     0.9583,
+     0.0,
+     0.515
+    ],
+    "priest": [
+     0.8333,
+     0.0,
+     0.2297
+    ],
+    "hunter": [
+     0.9917,
+     0.0,
+     0.4869
+    ],
+    "warlock": [
+     1.0,
+     0.0,
+     0.4476
+    ],
+    "paladin": [
+     0.9667,
+     0.0,
+     0.4962
+    ],
+    "shaman": [
+     1.0,
+     0.0,
+     0.863
+    ],
+    "druid": [
+     1.0,
+     0.0,
+     0.8515
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.938
+    ]
+   },
+   "casts": {
+    "Claw": 7.85,
+    "Auto Shot": 5.73,
+    "Bite": 2.29,
+    "Arcane Shot": 2.22,
+    "Concussive Shot": 1.95,
+    "Wing Clip": 1.76,
+    "Multi-Shot": 1.35,
+    "Hunter's Mark": 1.01,
+    "Bestial Wrath": 1.0,
+    "Melee": 0.79,
+    "Freezing Trap": 0.73,
+    "Serpent Sting": 0.73,
+    "Viper Sting": 0.64,
+    "Growl": 0.55,
+    "Aimed Shot": 0.37,
+    "Flare": 0.28,
+    "Feign Death": 0.19,
+    "Intimidation": 0.1,
+    "Frost Trap": 0.02,
+    "Mongoose Bite": 0.01,
+    "Raptor Strike": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/hunter/60/5320001505021241-0552030301-1-12"
+  },
+  "lab:hunter:Marksmanship": {
+   "class": "hunter",
+   "source": "lab",
+   "split": "5/30/16",
+   "win": 0.8951,
+   "win3": 0.8926,
+   "win4": 0.8977,
+   "margin": 0.4794,
+   "by": {
+    "warrior": [
+     0.9833,
+     0.0,
+     0.4874
+    ],
+    "rogue": [
+     0.9917,
+     0.0,
+     0.6746
+    ],
+    "priest": [
+     0.2375,
+     0.0042,
+     -0.0985
+    ],
+    "hunter": [
+     0.9917,
+     0.0,
+     0.3974
+    ],
+    "warlock": [
+     0.9333,
+     0.0042,
+     0.1518
+    ],
+    "paladin": [
+     0.8958,
+     0.0,
+     0.3497
+    ],
+    "shaman": [
+     1.0,
+     0.0,
+     0.7339
+    ],
+    "druid": [
+     1.0,
+     0.0,
+     0.8188
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.7978
+    ]
+   },
+   "casts": {
+    "Claw": 7.28,
+    "Auto Shot": 6.47,
+    "Arcane Shot": 2.62,
+    "Bite": 2.33,
+    "Concussive Shot": 2.25,
+    "Wing Clip": 1.89,
+    "Multi-Shot": 1.41,
+    "Melee": 1.09,
+    "Hunter's Mark": 1.02,
+    "Scatter Shot": 0.97,
+    "Serpent Sting": 0.92,
+    "Viper Sting": 0.79,
+    "Freezing Trap": 0.64,
+    "Aimed Shot": 0.59,
+    "Growl": 0.5,
+    "Feign Death": 0.33,
+    "Flare": 0.3,
+    "Frost Trap": 0.22,
+    "Deterrence": 0.15,
+    "Mongoose Bite": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/hunter/60/5-035305050100215-5010500311-12"
+  },
+  "lab:hunter:Survival": {
+   "class": "hunter",
+   "source": "lab",
+   "split": "0/21/30",
+   "win": 0.4914,
+   "win3": 0.488,
+   "win4": 0.4949,
+   "margin": -0.0524,
+   "by": {
+    "warrior": [
+     0.3875,
+     0.0042,
+     -0.0278
+    ],
+    "rogue": [
+     0.8333,
+     0.0042,
+     0.2227
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.8251
+    ],
+    "hunter": [
+     0.7917,
+     0.0,
+     0.316
+    ],
+    "warlock": [
+     0.05,
+     0.0,
+     -0.2951
+    ],
+    "paladin": [
+     0.025,
+     0.0,
+     -0.505
+    ],
+    "shaman": [
+     0.7542,
+     0.0,
+     0.1793
+    ],
+    "druid": [
+     0.7542,
+     0.0,
+     0.2273
+    ],
+    "mage": [
+     0.7958,
+     0.0,
+     0.2199
+    ]
+   },
+   "casts": {
+    "Claw": 8.18,
+    "Wing Clip": 7.14,
+    "Melee (off-hand)": 7.05,
+    "Melee": 5.19,
+    "Growl": 3.01,
+    "Concussive Shot": 2.3,
+    "Bite": 2.24,
+    "Raptor Strike": 1.86,
+    "Mongoose Bite": 1.32,
+    "Scatter Shot": 1.15,
+    "Counterattack": 1.11,
+    "Immolation Trap": 0.93,
+    "Serpent Sting": 0.88,
+    "Hunter's Mark": 0.82,
+    "Deterrence": 0.75,
+    "Feign Death": 0.4,
+    "Auto Shot": 0.34,
+    "Flare": 0.22
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/hunter/60/-35530300010001-50005023115102005-12"
+  },
+  "lab:mage:Arcane": {
+   "class": "mage",
+   "source": "lab",
+   "split": "33/7/11",
+   "win": 0.363,
+   "win3": 0.3495,
+   "win4": 0.3764,
+   "margin": -0.0479,
+   "by": {
+    "warrior": [
+     0.6958,
+     0.0,
+     0.4219
+    ],
+    "rogue": [
+     0.1208,
+     0.0,
+     -0.4174
+    ],
+    "priest": [
+     0.1333,
+     0.0,
+     -0.2998
+    ],
+    "hunter": [
+     0.2042,
+     0.0042,
+     -0.1296
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.4267
+    ],
+    "paladin": [
+     0.0042,
+     0.0,
+     -0.4091
+    ],
+    "shaman": [
+     0.5917,
+     0.0,
+     0.1329
+    ],
+    "druid": [
+     0.45,
+     0.0,
+     0.0171
+    ],
+    "mage": [
+     0.9458,
+     0.0,
+     0.5873
+    ]
+   },
+   "casts": {
+    "Fire Blast": 2.35,
+    "Wand": 1.78,
+    "Arcane Blast": 1.36,
+    "Mana Shield": 1.28,
+    "Arcane Wrath": 0.86,
+    "Blink": 0.76,
+    "Cone of Cold": 0.74,
+    "Frost Nova": 0.71,
+    "Arcane Missiles": 0.56,
+    "Counterspell": 0.56,
+    "Frostbolt": 0.53,
+    "Arcane Explosion": 0.52,
+    "Remove Lesser Curse": 0.43,
+    "Polymorph": 0.21,
+    "Scorch": 0.15,
+    "Frost Ward": 0.11,
+    "Ice Lance": 0.02,
+    "Fireball": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/mage/60/250005222110311431-5002-2320102001-12"
+  },
+  "lab:mage:Fire": {
+   "class": "mage",
+   "source": "lab",
+   "split": "0/33/18",
+   "win": 0.3407,
+   "win3": 0.3287,
+   "win4": 0.3528,
+   "margin": -0.0995,
+   "by": {
+    "warrior": [
+     0.8833,
+     0.0,
+     0.6332
+    ],
+    "rogue": [
+     0.2833,
+     0.0,
+     -0.1821
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.6063
+    ],
+    "hunter": [
+     0.0167,
+     0.0042,
+     -0.4278
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.4553
+    ],
+    "paladin": [
+     0.0167,
+     0.0,
+     -0.3159
+    ],
+    "shaman": [
+     0.4875,
+     0.0,
+     0.0271
+    ],
+    "druid": [
+     0.3542,
+     0.0,
+     -0.0958
+    ],
+    "mage": [
+     0.9167,
+     0.0,
+     0.4521
+    ]
+   },
+   "casts": {
+    "Fire Blast": 2.75,
+    "Wand": 1.76,
+    "Mana Shield": 1.24,
+    "Fireball": 1.0,
+    "Blink": 0.74,
+    "Frost Nova": 0.68,
+    "Arcane Explosion": 0.68,
+    "Pyroblast": 0.67,
+    "Scorch": 0.63,
+    "Cone of Cold": 0.63,
+    "Counterspell": 0.4,
+    "Remove Lesser Curse": 0.38,
+    "Blast Wave": 0.23,
+    "Frostbolt": 0.2,
+    "Frost Ward": 0.11,
+    "Ice Lance": 0.04,
+    "Polymorph": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/mage/60/-45513301200103131-2131313001201-12"
+  },
+  "lab:mage:Frost": {
+   "class": "mage",
+   "source": "lab",
+   "split": "20/0/31",
+   "win": 0.3887,
+   "win3": 0.3907,
+   "win4": 0.3866,
+   "margin": -0.1085,
+   "by": {
+    "warrior": [
+     1.0,
+     0.0,
+     0.8842
+    ],
+    "rogue": [
+     0.5583,
+     0.0,
+     0.145
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.9785
+    ],
+    "hunter": [
+     0.0,
+     0.0,
+     -0.5529
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.6466
+    ],
+    "paladin": [
+     0.0542,
+     0.0,
+     -0.3435
+    ],
+    "shaman": [
+     0.7875,
+     0.0,
+     0.3946
+    ],
+    "druid": [
+     0.5542,
+     0.0,
+     0.0263
+    ],
+    "mage": [
+     0.5625,
+     0.0,
+     0.0544
+    ]
+   },
+   "casts": {
+    "Frostbolt": 2.1,
+    "Fire Blast": 1.72,
+    "Arcane Explosion": 1.33,
+    "Wand": 1.25,
+    "Mana Shield": 1.09,
+    "Cone of Cold": 0.97,
+    "Blink": 0.81,
+    "Frost Nova": 0.77,
+    "Counterspell": 0.53,
+    "Ice Lance": 0.52,
+    "Remove Lesser Curse": 0.28,
+    "Ice Barrier": 0.17,
+    "Frost Ward": 0.11,
+    "Scorch": 0.1,
+    "Fireball": 0.09,
+    "Arcane Missiles": 0.07,
+    "Cold Snap": 0.04
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/mage/60/2122152000122--052510230120331201-12"
+  },
+  "lab:paladin:Holy": {
+   "class": "paladin",
+   "source": "lab",
+   "split": "30/0/21",
+   "win": 0.7704,
+   "win3": 0.7796,
+   "win4": 0.7611,
+   "margin": 0.2928,
+   "by": {
+    "warrior": [
+     0.9958,
+     0.0,
+     0.6104
+    ],
+    "rogue": [
+     0.9667,
+     0.0,
+     0.4948
+    ],
+    "priest": [
+     0.0125,
+     0.0,
+     -0.7262
+    ],
+    "hunter": [
+     0.7917,
+     0.0333,
+     0.3445
+    ],
+    "warlock": [
+     1.0,
+     0.0,
+     0.4562
+    ],
+    "paladin": [
+     0.925,
+     0.0,
+     0.4393
+    ],
+    "shaman": [
+     0.8583,
+     0.0,
+     0.4611
+    ],
+    "druid": [
+     0.5167,
+     0.0,
+     0.0334
+    ],
+    "mage": [
+     0.95,
+     0.0,
+     0.524
+    ]
+   },
+   "casts": {
+    "Melee": 14.14,
+    "Holy Strike": 5.11,
+    "Judgement": 4.2,
+    "Holy Shock": 3.1,
+    "Flash of Light": 2.49,
+    "Holy Light": 2.24,
+    "Seal of Righteousness": 2.2,
+    "Hammer of Justice": 1.54,
+    "Repentance": 1.33,
+    "Divine Favor": 1.11,
+    "Cleanse": 0.98,
+    "Divine Shield": 0.62,
+    "Blessing of Freedom": 0.56,
+    "Holy Shock (heal)": 0.47,
+    "Lay on Hands": 0.39,
+    "Hammer of Wrath": 0.31,
+    "Divine Protection": 0.24,
+    "Blessing of Protection": 0.03
+   },
+   "gear": "melee",
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/paladin/60/5132301511200105--23033310021201-12"
+  },
+  "lab:paladin:Protection": {
+   "class": "paladin",
+   "source": "lab",
+   "split": "10/31/10",
+   "win": 0.7366,
+   "win3": 0.7324,
+   "win4": 0.7407,
+   "margin": 0.2072,
+   "by": {
+    "warrior": [
+     1.0,
+     0.0,
+     0.337
+    ],
+    "rogue": [
+     0.9958,
+     0.0,
+     0.5359
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.7928
+    ],
+    "hunter": [
+     0.8792,
+     0.0333,
+     0.3632
+    ],
+    "warlock": [
+     0.5125,
+     0.0042,
+     -0.0173
+    ],
+    "paladin": [
+     0.8583,
+     0.0,
+     0.3445
+    ],
+    "shaman": [
+     0.5417,
+     0.0083,
+     0.1213
+    ],
+    "druid": [
+     0.9792,
+     0.0,
+     0.5133
+    ],
+    "mage": [
+     0.825,
+     0.0,
+     0.4261
+    ]
+   },
+   "casts": {
+    "Melee": 18.64,
+    "Holy Strike": 6.6,
+    "Judgement": 5.87,
+    "Shield block": 5.45,
+    "Reckoning": 3.85,
+    "Holy Shield": 2.76,
+    "Seal of Fury": 2.2,
+    "Hammer of Justice": 1.81,
+    "Swift Judgement": 1.21,
+    "Cleanse": 1.16,
+    "Consecration": 1.01,
+    "Flash of Light": 0.92,
+    "Templar's Bulwark": 0.82,
+    "Blessing of Freedom": 0.59,
+    "Holy Light": 0.54,
+    "Lay on Hands": 0.49,
+    "Hammer of Wrath": 0.39,
+    "Divine Protection": 0.15,
+    "Divine Shield": 0.07,
+    "Blessing of Protection": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/paladin/60/5032-55020132213001501-0523-12"
+  },
+  "lab:paladin:Retribution": {
+   "class": "paladin",
+   "source": "lab",
+   "split": "5/16/30",
+   "win": 0.7458,
+   "win3": 0.7463,
+   "win4": 0.7454,
+   "margin": 0.2305,
+   "by": {
+    "warrior": [
+     0.925,
+     0.0042,
+     0.3193
+    ],
+    "rogue": [
+     0.9875,
+     0.0042,
+     0.4397
+    ],
+    "priest": [
+     0.4542,
+     0.0,
+     -0.0912
+    ],
+    "hunter": [
+     0.5958,
+     0.0042,
+     0.1322
+    ],
+    "warlock": [
+     0.9458,
+     0.0,
+     0.2874
+    ],
+    "paladin": [
+     0.7542,
+     0.0,
+     0.301
+    ],
+    "shaman": [
+     0.45,
+     0.0042,
+     0.0428
+    ],
+    "druid": [
+     0.7083,
+     0.0,
+     0.2652
+    ],
+    "mage": [
+     0.8958,
+     0.0,
+     0.3927
+    ]
+   },
+   "casts": {
+    "Melee": 11.67,
+    "Judgement": 4.96,
+    "Holy Strike": 4.08,
+    "Seal of Command": 1.66,
+    "Hammer of Justice": 1.54,
+    "Consecration": 1.25,
+    "Repentance": 1.18,
+    "Swift Judgement": 1.07,
+    "Templar's Bulwark": 0.92,
+    "Cleanse": 0.77,
+    "Flash of Light": 0.75,
+    "Holy Light": 0.67,
+    "Hammer of Wrath": 0.54,
+    "Lay on Hands": 0.51,
+    "Blessing of Freedom": 0.41,
+    "Divine Protection": 0.11,
+    "Divine Shield": 0.06
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/paladin/60/5-5032113001-4123330101130125-12"
+  },
+  "lab:priest:Discipline": {
+   "class": "priest",
+   "source": "lab",
+   "split": "33/15/3",
+   "win": 0.4884,
+   "win3": 0.4944,
+   "win4": 0.4824,
+   "margin": 0.0798,
+   "by": {
+    "warrior": [
+     0.9583,
+     0.0,
+     0.4862
+    ],
+    "rogue": [
+     0.7208,
+     0.0,
+     0.2756
+    ],
+    "priest": [
+     0.0042,
+     0.0,
+     -0.5476
+    ],
+    "hunter": [
+     1.0,
+     0.0,
+     0.8186
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.4862
+    ],
+    "paladin": [
+     0.4125,
+     0.0,
+     -0.0566
+    ],
+    "shaman": [
+     0.0833,
+     0.0,
+     -0.2583
+    ],
+    "druid": [
+     0.2708,
+     0.0,
+     -0.2772
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.8746
+    ]
+   },
+   "casts": {
+    "Wand": 19.22,
+    "Power Word: Shield": 3.86,
+    "Renew": 2.89,
+    "Penance": 2.0,
+    "Mana Burn": 1.43,
+    "Psychic Scream": 1.34,
+    "Dispel Magic": 1.21,
+    "Shadow Word: Pain": 1.17,
+    "Mind Blast": 0.99,
+    "Devouring Plague": 0.83,
+    "Holy Fire": 0.76,
+    "Power Infusion": 0.51,
+    "Greater Heal": 0.36,
+    "Inner Focus": 0.29,
+    "Flash Heal": 0.26,
+    "Smite": 0.24,
+    "Abolish Disease": 0.13,
+    "Heal": 0.12,
+    "Inner Fire": 0.04
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/priest/60/023305231333211001-32055-03-12"
+  },
+  "lab:priest:Holy": {
+   "class": "priest",
+   "source": "lab",
+   "split": "21/30/0",
+   "win": 0.4586,
+   "win3": 0.4597,
+   "win4": 0.4574,
+   "margin": 0.0289,
+   "by": {
+    "warrior": [
+     0.9083,
+     0.0,
+     0.3568
+    ],
+    "rogue": [
+     0.7708,
+     0.0,
+     0.2637
+    ],
+    "priest": [
+     0.0042,
+     0.0,
+     -0.5829
+    ],
+    "hunter": [
+     1.0,
+     0.0,
+     0.81
+    ],
+    "warlock": [
+     0.05,
+     0.0,
+     -0.3762
+    ],
+    "paladin": [
+     0.2792,
+     0.0,
+     -0.248
+    ],
+    "shaman": [
+     0.025,
+     0.0,
+     -0.3378
+    ],
+    "druid": [
+     0.1,
+     0.0,
+     -0.5412
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.9066
+    ]
+   },
+   "casts": {
+    "Wand": 19.98,
+    "Power Word: Shield": 3.74,
+    "Renew": 2.81,
+    "Psychic Scream": 1.29,
+    "Dispel Magic": 1.27,
+    "Shadow Word: Pain": 1.19,
+    "Smite": 1.11,
+    "Mind Blast": 1.0,
+    "Mana Burn": 0.9,
+    "Devouring Plague": 0.82,
+    "Holy Fire": 0.76,
+    "Flash Heal": 0.63,
+    "Greater Heal": 0.38,
+    "Heal": 0.15,
+    "Abolish Disease": 0.14,
+    "Inner Fire": 0.03
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/priest/60/02410210033311-3345502000000053--12"
+  },
+  "lab:priest:Shadow": {
+   "class": "priest",
+   "source": "lab",
+   "split": "16/3/32",
+   "win": 0.8356,
+   "win3": 0.8347,
+   "win4": 0.8366,
+   "margin": 0.4169,
+   "by": {
+    "warrior": [
+     1.0,
+     0.0,
+     0.6102
+    ],
+    "rogue": [
+     0.9958,
+     0.0,
+     0.3536
+    ],
+    "priest": [
+     0.325,
+     0.0,
+     -0.0486
+    ],
+    "hunter": [
+     0.9833,
+     0.0,
+     0.4264
+    ],
+    "warlock": [
+     0.775,
+     0.0042,
+     0.3024
+    ],
+    "paladin": [
+     0.6917,
+     0.0,
+     0.1756
+    ],
+    "shaman": [
+     0.7417,
+     0.0,
+     0.203
+    ],
+    "druid": [
+     1.0,
+     0.0,
+     0.9249
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.8525
+    ]
+   },
+   "casts": {
+    "Power Word: Shield": 2.4,
+    "Mind Blast": 2.03,
+    "Mind Flay": 2.02,
+    "Wand": 1.49,
+    "Shadow Word: Pain": 1.43,
+    "Smite": 1.32,
+    "Vampiric Embrace": 1.29,
+    "Devouring Plague": 1.25,
+    "Dispel Magic": 0.93,
+    "Shadow Word: Death": 0.59,
+    "Psychic Scream": 0.54,
+    "Abolish Disease": 0.11,
+    "Mana Burn": 0.1
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/priest/60/005300200321-3-45012021221302151-12"
+  },
+  "lab:rogue:Assassination": {
+   "class": "rogue",
+   "source": "lab",
+   "split": "31/8/12",
+   "win": 0.3796,
+   "win3": 0.3847,
+   "win4": 0.3745,
+   "margin": -0.1367,
+   "by": {
+    "warrior": [
+     0.225,
+     0.0042,
+     -0.2313
+    ],
+    "rogue": [
+     0.5417,
+     0.0,
+     0.0886
+    ],
+    "priest": [
+     0.2375,
+     0.0,
+     -0.0846
+    ],
+    "hunter": [
+     0.0292,
+     0.0,
+     -0.8816
+    ],
+    "warlock": [
+     0.6792,
+     0.0,
+     0.0984
+    ],
+    "paladin": [
+     0.0417,
+     0.0,
+     -0.4137
+    ],
+    "shaman": [
+     0.5417,
+     0.0,
+     0.0155
+    ],
+    "druid": [
+     0.9208,
+     0.0,
+     0.5062
+    ],
+    "mage": [
+     0.2458,
+     0.0,
+     -0.2755
+    ]
+   },
+   "casts": {
+    "Melee": 10.61,
+    "Melee (off-hand)": 10.6,
+    "Mutilate": 3.89,
+    "Shank": 2.18,
+    "Eviscerate": 1.64,
+    "Kidney Shot": 1.3,
+    "Premeditation": 0.86,
+    "Cheap Shot": 0.84,
+    "Cold Blood": 0.83,
+    "Kick": 0.69,
+    "Sap": 0.61,
+    "Sprint": 0.44,
+    "Evasion": 0.39,
+    "Gouge": 0.38,
+    "Vanish": 0.25,
+    "Blind": 0.16
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/rogue/60/30530020231151131-3023-302201211-12"
+  },
+  "lab:rogue:Combat": {
+   "class": "rogue",
+   "source": "lab",
+   "split": "2/32/17",
+   "win": 0.4164,
+   "win3": 0.4134,
+   "win4": 0.4194,
+   "margin": -0.124,
+   "by": {
+    "warrior": [
+     0.4,
+     0.0,
+     -0.0776
+    ],
+    "rogue": [
+     0.7125,
+     0.0,
+     0.2349
+    ],
+    "priest": [
+     0.4292,
+     0.0,
+     0.0309
+    ],
+    "hunter": [
+     0.0083,
+     0.0,
+     -0.9444
+    ],
+    "warlock": [
+     0.2583,
+     0.0,
+     -0.2177
+    ],
+    "paladin": [
+     0.025,
+     0.0,
+     -0.4371
+    ],
+    "shaman": [
+     0.8292,
+     0.0167,
+     0.195
+    ],
+    "druid": [
+     0.9667,
+     0.0,
+     0.5828
+    ],
+    "mage": [
+     0.0917,
+     0.0,
+     -0.4607
+    ]
+   },
+   "casts": {
+    "Melee": 8.01,
+    "Melee (off-hand)": 8.0,
+    "Sinister Strike": 5.68,
+    "Shank": 1.78,
+    "Eviscerate": 1.36,
+    "Kidney Shot": 1.18,
+    "Adrenaline Rush": 0.91,
+    "Blade Flurry": 0.89,
+    "Premeditation": 0.87,
+    "Cheap Shot": 0.86,
+    "Ghostly Strike": 0.74,
+    "Kick": 0.64,
+    "Sap": 0.61,
+    "Sprint": 0.45,
+    "Riposte": 0.4,
+    "Evasion": 0.39,
+    "Gouge": 0.35,
+    "Blind": 0.31,
+    "Vanish": 0.28
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/rogue/60/002-3250330010112321041-330111121211-12"
+  },
+  "lab:rogue:Subtlety": {
+   "class": "rogue",
+   "source": "lab",
+   "split": "21/0/30",
+   "win": 0.4498,
+   "win3": 0.4444,
+   "win4": 0.4551,
+   "margin": -0.0538,
+   "by": {
+    "warrior": [
+     0.2417,
+     0.0,
+     -0.2031
+    ],
+    "rogue": [
+     0.5667,
+     0.0,
+     0.1313
+    ],
+    "priest": [
+     0.4917,
+     0.0,
+     0.0974
+    ],
+    "hunter": [
+     0.0333,
+     0.0,
+     -0.7792
+    ],
+    "warlock": [
+     0.5,
+     0.0,
+     -0.0081
+    ],
+    "paladin": [
+     0.0708,
+     0.0,
+     -0.382
+    ],
+    "shaman": [
+     0.6542,
+     0.0208,
+     0.0864
+    ],
+    "druid": [
+     0.925,
+     0.0,
+     0.5568
+    ],
+    "mage": [
+     0.5167,
+     0.0,
+     -0.0047
+    ]
+   },
+   "casts": {
+    "Melee": 10.95,
+    "Melee (off-hand)": 10.95,
+    "Hemorrhage": 3.06,
+    "Shank": 2.31,
+    "Eviscerate": 2.08,
+    "Kidney Shot": 1.38,
+    "Ghostly Strike": 1.28,
+    "Cold Blood": 0.97,
+    "Cheap Shot": 0.96,
+    "Premeditation": 0.89,
+    "Garrote": 0.84,
+    "Kick": 0.62,
+    "Sap": 0.61,
+    "Sprint": 0.53,
+    "Vanish": 0.45,
+    "Evasion": 0.43,
+    "Blind": 0.33,
+    "Gouge": 0.23,
+    "Preparation": 0.18,
+    "Ambush": 0.07
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/rogue/60/01530310211301--31221223130102115-12"
+  },
+  "lab:shaman:Elemental": {
+   "class": "shaman",
+   "source": "lab",
+   "split": "30/0/21",
+   "win": 0.4426,
+   "win3": 0.4421,
+   "win4": 0.4431,
+   "margin": -0.0118,
+   "by": {
+    "warrior": [
+     0.2333,
+     0.0292,
+     -0.1714
+    ],
+    "rogue": [
+     0.85,
+     0.0,
+     0.2909
+    ],
+    "priest": [
+     0.025,
+     0.0,
+     -0.5268
+    ],
+    "hunter": [
+     0.0,
+     0.0125,
+     -0.453
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.5386
+    ],
+    "paladin": [
+     0.625,
+     0.0,
+     0.0739
+    ],
+    "shaman": [
+     0.5417,
+     0.0167,
+     0.0812
+    ],
+    "druid": [
+     0.9083,
+     0.0,
+     0.5971
+    ],
+    "mage": [
+     0.7958,
+     0.0,
+     0.5438
+    ]
+   },
+   "casts": {
+    "Lightning Bolt": 2.57,
+    "Melee": 2.31,
+    "Searing Totem": 1.98,
+    "Frost Shock": 1.49,
+    "Earth Shock": 1.39,
+    "Lightning Shield": 1.27,
+    "Grounding Totem": 1.08,
+    "Earthbind Totem": 0.97,
+    "Lesser Healing Wave": 0.92,
+    "Nature's Swiftness": 0.89,
+    "Healing Wave": 0.77,
+    "Flame Shock": 0.73,
+    "Windfury": 0.72,
+    "Fire Nova": 0.58,
+    "Mana Tide Totem": 0.5,
+    "Purge": 0.48,
+    "Tremor Totem": 0.45,
+    "Water Shield": 0.25,
+    "Chain Lightning": 0.19
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/shaman/60/050432120310135--05304103120101-12"
+  },
+  "lab:shaman:Enhancement": {
+   "class": "shaman",
+   "source": "lab",
+   "split": "15/31/5",
+   "win": 0.5993,
+   "win3": 0.6028,
+   "win4": 0.5958,
+   "margin": 0.1178,
+   "by": {
+    "warrior": [
+     0.3917,
+     0.0292,
+     -0.0233
+    ],
+    "rogue": [
+     0.6333,
+     0.0125,
+     0.1563
+    ],
+    "priest": [
+     0.6417,
+     0.0,
+     0.0975
+    ],
+    "hunter": [
+     0.0042,
+     0.0,
+     -0.5116
+    ],
+    "warlock": [
+     1.0,
+     0.0,
+     0.5902
+    ],
+    "paladin": [
+     0.7042,
+     0.0042,
+     0.0907
+    ],
+    "shaman": [
+     0.4708,
+     0.0083,
+     -0.0149
+    ],
+    "druid": [
+     0.8917,
+     0.0,
+     0.518
+    ],
+    "mage": [
+     0.6875,
+     0.0,
+     0.1681
+    ]
+   },
+   "casts": {
+    "Melee": 6.1,
+    "Windfury": 2.77,
+    "Earth Shock": 2.75,
+    "Stormstrike": 2.4,
+    "Lightning Shield": 1.38,
+    "Searing Totem": 1.07,
+    "Tremor Totem": 0.88,
+    "Grounding Totem": 0.86,
+    "Ghost Wolf": 0.81,
+    "Lesser Healing Wave": 0.64,
+    "Purge": 0.46,
+    "Fire Nova": 0.42,
+    "Frost Shock": 0.35,
+    "Lightning Bolt": 0.13,
+    "Healing Wave": 0.05
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/shaman/60/05050203-051232110441212101-05-12"
+  },
+  "lab:shaman:Restoration": {
+   "class": "shaman",
+   "source": "lab",
+   "split": "0/20/31",
+   "win": 0.6826,
+   "win3": 0.688,
+   "win4": 0.6773,
+   "margin": 0.3007,
+   "by": {
+    "warrior": [
+     0.3083,
+     0.0,
+     -0.067
+    ],
+    "rogue": [
+     0.675,
+     0.0083,
+     0.1594
+    ],
+    "priest": [
+     0.4708,
+     0.0,
+     0.0323
+    ],
+    "hunter": [
+     0.1167,
+     0.0042,
+     -0.3803
+    ],
+    "warlock": [
+     1.0,
+     0.0,
+     0.6337
+    ],
+    "paladin": [
+     0.975,
+     0.0,
+     0.6827
+    ],
+    "shaman": [
+     0.7667,
+     0.0083,
+     0.3485
+    ],
+    "druid": [
+     0.9167,
+     0.0,
+     0.5764
+    ],
+    "mage": [
+     0.9625,
+     0.0,
+     0.728
+    ]
+   },
+   "casts": {
+    "Melee": 7.66,
+    "Windfury": 3.46,
+    "Earth Shock": 3.41,
+    "Stormstrike": 3.18,
+    "Riptide": 2.27,
+    "Lightning Shield": 1.74,
+    "Healing Wave": 1.2,
+    "Searing Totem": 1.06,
+    "Tremor Totem": 1.0,
+    "Grounding Totem": 0.99,
+    "Ghost Wolf": 0.9,
+    "Mana Tide Totem": 0.74,
+    "Purge": 0.53,
+    "Nature's Swiftness": 0.52,
+    "Fire Nova": 0.46,
+    "Frost Shock": 0.42,
+    "Lesser Healing Wave": 0.31,
+    "Lightning Bolt": 0.14
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/shaman/60/-0240320132012-5430020302113151-12"
+  },
+  "lab:warlock:Affliction": {
+   "class": "warlock",
+   "source": "lab",
+   "split": "30/21/0",
+   "win": 0.6731,
+   "win3": 0.669,
+   "win4": 0.6773,
+   "margin": 0.2203,
+   "by": {
+    "warrior": [
+     0.5875,
+     0.0042,
+     0.1201
+    ],
+    "rogue": [
+     0.8333,
+     0.0,
+     0.2241
+    ],
+    "priest": [
+     0.0833,
+     0.0,
+     -0.3254
+    ],
+    "hunter": [
+     0.8458,
+     0.0,
+     0.2388
+    ],
+    "warlock": [
+     0.7125,
+     0.0042,
+     0.2256
+    ],
+    "paladin": [
+     0.0667,
+     0.0,
+     -0.3833
+    ],
+    "shaman": [
+     0.9458,
+     0.0,
+     0.5562
+    ],
+    "druid": [
+     0.9458,
+     0.0,
+     0.6559
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.6576
+    ]
+   },
+   "casts": {
+    "Wand": 7.13,
+    "Drain Life": 3.78,
+    "Fear": 2.6,
+    "Corruption": 2.04,
+    "Curse of Tongues": 1.2,
+    "Bane of Agony": 1.06,
+    "Banish": 0.94,
+    "Siphon Life": 0.93,
+    "Death Coil": 0.83,
+    "Shadow Bolt": 0.69,
+    "Create Healthstone": 0.64,
+    "Shadow Ward": 0.55,
+    "Immolate": 0.33,
+    "Fel Domination": 0.19,
+    "Summon Felhunter": 0.17,
+    "Life Tap": 0.15,
+    "Curse of the Elements": 0.11,
+    "Howl of Terror": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/warlock/60/0450032113020135-0053203031201001--12"
+  },
+  "lab:warlock:Demonology": {
+   "class": "warlock",
+   "source": "lab",
+   "split": "11/30/10",
+   "win": 0.6921,
+   "win3": 0.6912,
+   "win4": 0.6931,
+   "margin": 0.2197,
+   "by": {
+    "warrior": [
+     0.3917,
+     0.0,
+     0.0317
+    ],
+    "rogue": [
+     0.95,
+     0.0,
+     0.3314
+    ],
+    "priest": [
+     0.2917,
+     0.0,
+     -0.2134
+    ],
+    "hunter": [
+     0.975,
+     0.0,
+     0.3524
+    ],
+    "warlock": [
+     0.8583,
+     0.0,
+     0.2214
+    ],
+    "paladin": [
+     0.0542,
+     0.0,
+     -0.3728
+    ],
+    "shaman": [
+     0.9583,
+     0.0,
+     0.5201
+    ],
+    "druid": [
+     0.7417,
+     0.0,
+     0.4033
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.7218
+    ]
+   },
+   "casts": {
+    "Wand": 10.88,
+    "Drain Life": 4.64,
+    "Fear": 2.93,
+    "Corruption": 2.69,
+    "Curse of Tongues": 1.32,
+    "Bane of Agony": 1.24,
+    "Banish": 1.1,
+    "Death Coil": 0.81,
+    "Create Healthstone": 0.69,
+    "Immolate": 0.65,
+    "Shadow Ward": 0.58,
+    "Fel Domination": 0.19,
+    "Summon Felhunter": 0.15,
+    "Life Tap": 0.09,
+    "Shadow Bolt": 0.01,
+    "Howl of Terror": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/warlock/60/034003001-005520310120101135-0055-12"
+  },
+  "lab:warlock:Destruction": {
+   "class": "warlock",
+   "source": "lab",
+   "split": "17/3/31",
+   "win": 0.1597,
+   "win3": 0.1583,
+   "win4": 0.1611,
+   "margin": -0.3089,
+   "by": {
+    "warrior": [
+     0.025,
+     0.0,
+     -0.3835
+    ],
+    "rogue": [
+     0.0333,
+     0.0,
+     -0.6272
+    ],
+    "priest": [
+     0.0083,
+     0.0,
+     -0.5207
+    ],
+    "hunter": [
+     0.2583,
+     0.0042,
+     -0.0897
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.3907
+    ],
+    "paladin": [
+     0.0333,
+     0.0,
+     -0.5131
+    ],
+    "shaman": [
+     0.0708,
+     0.0,
+     -0.3208
+    ],
+    "druid": [
+     0.0,
+     0.0,
+     -0.4913
+    ],
+    "mage": [
+     0.9958,
+     0.0,
+     0.5587
+    ]
+   },
+   "casts": {
+    "Wand": 5.93,
+    "Drain Life": 3.43,
+    "Fear": 2.2,
+    "Incinerate": 2.16,
+    "Curse of Exhaustion": 1.96,
+    "Curse of Tongues": 1.12,
+    "Immolate": 1.11,
+    "Death Coil": 0.9,
+    "Banish": 0.87,
+    "Create Healthstone": 0.83,
+    "Shadow Ward": 0.45,
+    "Shadow Bolt": 0.16,
+    "Life Tap": 0.11,
+    "Shadowburn": 0.09,
+    "Searing Pain": 0.06
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/warlock/60/0550030110011-003-0055055133111001-12"
+  },
+  "lab:warrior:Arms": {
+   "class": "warrior",
+   "source": "lab",
+   "split": "33/18/0",
+   "win": 0.3891,
+   "win3": 0.3801,
+   "win4": 0.3981,
+   "margin": -0.154,
+   "by": {
+    "warrior": [
+     0.5,
+     0.0,
+     0.0272
+    ],
+    "rogue": [
+     0.7792,
+     0.0,
+     0.2427
+    ],
+    "priest": [
+     0.0083,
+     0.0,
+     -0.4865
+    ],
+    "hunter": [
+     0.0083,
+     0.0,
+     -0.5657
+    ],
+    "warlock": [
+     0.3208,
+     0.0,
+     -0.1393
+    ],
+    "paladin": [
+     0.1542,
+     0.0,
+     -0.2537
+    ],
+    "shaman": [
+     0.7833,
+     0.0208,
+     0.1552
+    ],
+    "druid": [
+     0.8,
+     0.0,
+     0.3079
+    ],
+    "mage": [
+     0.0667,
+     0.0,
+     -0.7138
+    ]
+   },
+   "casts": {
+    "Melee": 5.72,
+    "Hamstring": 2.5,
+    "Mortal Strike": 2.21,
+    "Battle Stance": 1.85,
+    "Berserker Stance": 1.79,
+    "Overpower": 1.57,
+    "Retaliation": 1.46,
+    "Intercept": 1.17,
+    "Bloodrage": 1.0,
+    "Charge": 0.67,
+    "Recklessness": 0.66,
+    "Pummel": 0.57,
+    "Piercing Howl": 0.56,
+    "Slam": 0.49,
+    "Berserker Rage": 0.48,
+    "Defensive Stance": 0.41,
+    "Disarm": 0.41,
+    "Execute": 0.35,
+    "Spearing Strike": 0.22,
+    "Intimidating Shout": 0.18,
+    "Heroic Strike": 0.11,
+    "Battle Shout": 0.11,
+    "Cleave": 0.09,
+    "Whirlwind": 0.06,
+    "Rend": 0.03,
+    "Sweeping Strikes": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/warrior/60/03313213132015131-45010134--12"
+  },
+  "lab:warrior:Fury": {
+   "class": "warrior",
+   "source": "lab",
+   "split": "14/37/0",
+   "win": 0.3669,
+   "win3": 0.3731,
+   "win4": 0.3606,
+   "margin": -0.1712,
+   "by": {
+    "warrior": [
+     0.2458,
+     0.0,
+     -0.3274
+    ],
+    "rogue": [
+     0.8292,
+     0.0,
+     0.3036
+    ],
+    "priest": [
+     0.0125,
+     0.0042,
+     -0.7399
+    ],
+    "hunter": [
+     0.0375,
+     0.0,
+     -0.4748
+    ],
+    "warlock": [
+     0.25,
+     0.0,
+     -0.2721
+    ],
+    "paladin": [
+     0.1125,
+     0.0,
+     -0.3676
+    ],
+    "shaman": [
+     0.7083,
+     0.0292,
+     0.0916
+    ],
+    "druid": [
+     0.9208,
+     0.0,
+     0.612
+    ],
+    "mage": [
+     0.2417,
+     0.0,
+     -0.3398
+    ]
+   },
+   "casts": {
+    "Melee (off-hand)": 9.57,
+    "Melee": 8.61,
+    "Hamstring": 3.19,
+    "Overpower": 2.6,
+    "Bloodthirst": 2.48,
+    "Berserker Stance": 1.96,
+    "Battle Stance": 1.95,
+    "Retaliation": 1.6,
+    "Intercept": 1.43,
+    "Bloodrage": 1.0,
+    "Death Wish": 1.0,
+    "Berserker Rage": 1.0,
+    "Heroic Strike": 0.89,
+    "Charge": 0.67,
+    "Pummel": 0.66,
+    "Piercing Howl": 0.5,
+    "Recklessness": 0.43,
+    "Defensive Stance": 0.43,
+    "Disarm": 0.43,
+    "Execute": 0.37,
+    "Cleave": 0.3,
+    "Whirlwind": 0.29,
+    "Whirlwind (off-hand)": 0.29,
+    "Battle Shout": 0.18,
+    "Intimidating Shout": 0.14,
+    "Rend": 0.04
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/warrior/60/0512321-050511344022122131--12"
+  },
+  "lab:warrior:Protection": {
+   "class": "warrior",
+   "source": "lab",
+   "split": "8/12/31",
+   "win": 0.6491,
+   "win3": 0.6444,
+   "win4": 0.6537,
+   "margin": 0.0674,
+   "by": {
+    "warrior": [
+     1.0,
+     0.0,
+     0.3933
+    ],
+    "rogue": [
+     0.9875,
+     0.0,
+     0.4161
+    ],
+    "priest": [
+     0.0083,
+     0.0,
+     -0.4564
+    ],
+    "hunter": [
+     0.075,
+     0.0,
+     -0.3775
+    ],
+    "warlock": [
+     0.9375,
+     0.0,
+     0.2647
+    ],
+    "paladin": [
+     0.4375,
+     0.0,
+     -0.0976
+    ],
+    "shaman": [
+     0.9917,
+     0.0,
+     0.34
+    ],
+    "druid": [
+     0.9375,
+     0.0,
+     0.326
+    ],
+    "mage": [
+     0.425,
+     0.0,
+     -0.2014
+    ]
+   },
+   "casts": {
+    "Melee": 11.04,
+    "Defensive Stance": 5.56,
+    "Battle Stance": 4.81,
+    "Shield Slam": 4.71,
+    "Hamstring": 4.67,
+    "Berserker Stance": 2.83,
+    "Shield Block": 2.62,
+    "Revenge": 1.97,
+    "Retaliation": 1.95,
+    "Intercept": 1.95,
+    "Heroic Strike": 1.8,
+    "Shield Bash": 1.67,
+    "Bloodrage": 1.03,
+    "Piercing Howl": 0.83,
+    "Shield Wall": 0.79,
+    "Last Stand": 0.75,
+    "Charge": 0.67,
+    "Berserker Rage": 0.64,
+    "Recklessness": 0.55,
+    "Pummel": 0.51,
+    "Concussion Blow": 0.49,
+    "Disarm": 0.48,
+    "Cleave": 0.26,
+    "Intimidating Shout": 0.12,
+    "Battle Shout": 0.03,
+    "Rend": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07",
+   "link": "https://talentsforever.com/warrior/60/05003-05050101-253420120000201351-12"
   }
  }
 }

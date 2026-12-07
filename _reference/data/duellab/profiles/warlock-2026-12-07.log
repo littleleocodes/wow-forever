@@ -1,0 +1,186 @@
+##### Affliction lab
+
+=== warlock vs druid: 120 duels, warlock wins 97%, loses 3%, draws 0%; 37.0 s a duel
+  warlock: 5946 damage a duel (161 a second), 2566 healing, 71% health left, 35% mana left
+    damage: Drain Life 1682, Bane of Agony 1170, Felhunter melee 1066, Corruption 697, Death Coil 536, Shadow Bolt 276, Siphon Life 266, Immolate 227, Wand 26
+    healing: Drain Life 1682, Death Coil 461, Siphon Life 266, Create Healthstone 156
+    casts: Drain Life 4.6, Fear 2.1, Corruption 1.1, Bane of Agony 1.0, Death Coil 1.0, Siphon Life 0.8, Shadow Bolt 0.7, Immolate 0.5, Wand 0.3, Create Healthstone 0.1, Fel Domination 0.0, Life Tap 0.0, Summon Felhunter 0.0
+    seconds: controlled 2.9, casting 23.3, gcd 6.2, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.1, idle_oom 0.0, idle_other 3.1, inactive 0.0
+    control taken (s): Pounce 2.9; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Corruption 0.33, fear by Drain Life 0.16, fear by Bane of Agony 0.14, fear by Siphon Life 0.02, fear by Shadow Bolt 0.01
+  druid: 4212 damage a duel (114 a second), 1757 healing, 2% health left, 76% mana left
+    damage: Rip 1173, Melee 925, Claw 841, Rake 656, Melee (pet) 374, Pounce 142, Ferocious Bite 102
+    healing: Swiftmend 1166, Rejuvenation 495, Regrowth 77, Healing Touch 19
+    casts: Melee 17.6, Claw 3.7, Rake 2.3, Rejuvenation 2.1, Swiftmend 1.1, Feral Charge 1.0, Rip 1.0, Pounce 1.0, Dash 1.0, Ferocious Bite 0.1, Cat Form 0.1, Regrowth 0.0, Healing Touch 0.0, Innervate 0.0
+    seconds: controlled 7.2, casting 0.8, gcd 12.4, idle_swinging 9.7, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 6.2, inactive 0.0
+    control taken (s): Fear 16.3, Spell Lock 3.0, Death Coil 3.0; trinket 1.00, interrupted 1.02
+
+=== warlock vs warrior: 120 duels, warlock wins 57%, loses 42%, draws 1%; 22.6 s a duel
+  warlock: 4909 damage a duel (217 a second), 1352 healing, 16% health left, 53% mana left
+    damage: Bane of Agony 1401, Corruption 825, Drain Life 814, Death Coil 644, Succubus melee 574, Siphon Life 385, Lash of Pain 200, Shadow Bolt 61, Wand 5
+    healing: Create Healthstone 588, Drain Life 344, Death Coil 258, Siphon Life 163
+    casts: Drain Life 3.8, Corruption 1.0, Death Coil 1.0, Bane of Agony 1.0, Siphon Life 1.0, Create Healthstone 0.8, Shadow Bolt 0.1, Wand 0.1, Fel Domination 0.0, Summon Succubus 0.0, Life Tap 0.0
+    seconds: controlled 2.4, casting 6.4, gcd 6.0, idle_swinging 0.0, idle_wanding 0.6, idle_far 0.0, idle_oom 0.0, idle_other 1.7, inactive 0.0
+    control taken (s): Intimidating Shout 7.7, Intercept 1.4, Charge 1.0, Improved Hamstring 0.5; trinket 0.95, interrupted 1.53
+    WASTE own control broken (a duel): Seduction by Bane of Agony 0.95, Seduction by Siphon Life 0.33, Seduction by Corruption 0.24, Seduction by Drain Life 0.22, fear by Corruption 0.07
+  warrior: 6134 damage a duel (272 a second), 0 healing, 4% health left
+    damage: Melee 1989, Mortal Strike 1389, Execute 450, Melee (pet) 364, Slam 360, Cleave (pet) 287, Cleave 248, Whirlwind (pet) 231, Whirlwind 205, Deep Wounds 175
+    casts: Melee 7.3, Hamstring 4.0, Mortal Strike 2.6, Intercept 2.0, Berserker Stance 1.9, Pummel 1.7, Battle Stance 1.4, Bloodrage 1.0, Charge 1.0, Berserker Rage 1.0, Recklessness 1.0, Intimidating Shout 1.0, Slam 0.8, Overpower 0.7, Whirlwind 0.6, Cleave 0.6
+    seconds: controlled 3.9, casting 0.0, gcd 15.0, idle_swinging 2.8, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.3, inactive 0.0
+    control taken (s): Seduction 13.2, Death Coil 3.0; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Melee 0.01
+##### Affliction source (wowhead-aff)
+
+=== warlock vs druid: 120 duels, warlock wins 20%, loses 80%, draws 0%; 79.2 s a duel
+  warlock: 7915 damage a duel (100 a second), 3975 healing, 16% health left, 6% mana left
+    damage: Felhunter melee 1793, Drain Life 1736, Bane of Agony 1425, Corruption 1117, Death Coil 526, Siphon Life 472, Shadow Bolt 330, Wand 279, Immolate 239
+    healing: Drain Life 1736, Create Healthstone 1320, Siphon Life 472, Death Coil 447
+    casts: Drain Life 7.1, Curse of Exhaustion 5.5, Fear 4.0, Wand 3.1, Corruption 1.7, Bane of Agony 1.5, Death Coil 1.0, Create Healthstone 0.9, Siphon Life 0.9, Fel Domination 0.8, Shadow Bolt 0.8, Immolate 0.5, Life Tap 0.3, Summon Felhunter 0.1, Howl of Terror 0.0
+    seconds: controlled 2.9, casting 35.0, gcd 16.5, idle_swinging 0.0, idle_wanding 0.2, idle_far 0.3, idle_oom 0.0, idle_other 3.1, inactive 0.0
+    control taken (s): Pounce 2.9; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Drain Life 0.68, fear by Bane of Agony 0.36, fear by Corruption 0.22, fear by Siphon Life 0.21, fear by Wand 0.17, fear by Shadow Bolt 0.08
+  druid: 9008 damage a duel (114 a second), 5803 healing, 50% health left, 53% mana left
+    damage: Rip 1953, Claw 1823, Melee 1662, Melee (pet) 1219, Rake 1219, Ferocious Bite 991, Pounce 141
+    healing: Swiftmend 2297, Regrowth 1815, Rejuvenation 1580, Healing Touch 111
+    casts: Melee 36.0, Claw 7.3, Rake 4.2, Rejuvenation 3.1, Feral Charge 2.3, Swiftmend 1.9, Cat Form 1.8, Rip 1.6, Ferocious Bite 1.1, Pounce 1.0, Dash 1.0, Regrowth 0.8, Innervate 0.2, Healing Touch 0.1
+    seconds: controlled 15.5, casting 4.2, gcd 23.8, idle_swinging 11.5, idle_wanding 0.0, idle_far 0.2, idle_oom 0.0, idle_other 22.9, inactive 0.0
+    control taken (s): Fear 30.8, Spell Lock 3.4, Death Coil 2.9, Howl of Terror 0.3; trinket 1.00, interrupted 1.12
+
+=== warlock vs warrior: 120 duels, warlock wins 52%, loses 48%, draws 1%; 29.0 s a duel
+  warlock: 4507 damage a duel (155 a second), 1064 healing, 28% health left, 47% mana left
+    damage: Bane of Agony 1016, Corruption 844, Death Coil 631, Succubus melee 624, Siphon Life 414, Drain Life 314, Shadow Bolt 264, Immolate 243, Lash of Pain 148, Wand 11
+    healing: Create Healthstone 444, Death Coil 244, Siphon Life 228, Drain Life 147
+    casts: Drain Life 2.8, Curse of Exhaustion 2.8, Siphon Life 1.0, Corruption 1.0, Bane of Agony 1.0, Death Coil 1.0, Create Healthstone 0.6, Shadow Bolt 0.5, Immolate 0.5, Fear 0.4, Wand 0.1, Life Tap 0.0, Fel Domination 0.0, Summon Succubus 0.0
+    seconds: controlled 2.4, casting 7.3, gcd 10.1, idle_swinging 0.0, idle_wanding 0.4, idle_far 0.0, idle_oom 0.0, idle_other 3.7, inactive 0.0
+    control taken (s): Intimidating Shout 5.5, Intercept 1.4, Charge 1.0, Improved Hamstring 0.4; trinket 0.68, interrupted 1.42
+    WASTE control into immunity (a duel): Fear 0.01
+    WASTE own control broken (a duel): Seduction by Bane of Agony 0.87, Seduction by Corruption 0.50, fear by Bane of Agony 0.12, Seduction by Siphon Life 0.10, fear by Corruption 0.07, Seduction by Drain Life 0.07
+  warrior: 5741 damage a duel (198 a second), 0 healing, 8% health left
+    damage: Melee 1555, Mortal Strike 1180, Melee (pet) 761, Execute 432, Cleave (pet) 375, Cleave 280, Slam 225, Deep Wounds 184, Whirlwind (pet) 171, Whirlwind 142
+    casts: Melee 7.6, Hamstring 4.2, Mortal Strike 2.4, Intercept 2.0, Berserker Stance 1.9, Pummel 1.5, Battle Stance 1.3, Berserker Rage 1.2, Bloodrage 1.0, Charge 1.0, Cleave 0.9, Recklessness 0.7, Intimidating Shout 0.7, Overpower 0.6, Piercing Howl 0.6, Slam 0.5
+    seconds: controlled 9.3, casting 0.0, gcd 13.6, idle_swinging 2.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.3, inactive 0.0
+    control taken (s): Seduction 13.0, Death Coil 2.9, Fear 2.0; trinket 0.57, interrupted 0.00
+##### Demonology lab
+
+=== warlock vs druid: 120 duels, warlock wins 78%, loses 22%, draws 0%; 50.8 s a duel
+  warlock: 7038 damage a duel (139 a second), 2825 healing, 58% health left, 25% mana left
+    damage: Drain Life 1981, Felhunter melee 1548, Bane of Agony 1475, Corruption 912, Death Coil 480, Immolate 467, Wand 175
+    healing: Drain Life 1981, Create Healthstone 432, Death Coil 411
+    casts: Drain Life 7.2, Fear 2.9, Wand 1.8, Corruption 1.5, Bane of Agony 1.3, Death Coil 1.0, Immolate 0.8, Create Healthstone 0.3, Fel Domination 0.2, Life Tap 0.1
+    seconds: controlled 2.9, casting 31.7, gcd 5.7, idle_swinging 0.0, idle_wanding 0.1, idle_far 0.0, idle_oom 0.0, idle_other 3.1, inactive 0.0
+    control taken (s): Pounce 2.9; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Drain Life 0.40, fear by Corruption 0.32, fear by Bane of Agony 0.28, fear by Wand 0.15, fear by Immolate 0.03
+  druid: 5075 damage a duel (100 a second), 3281 healing, 11% health left, 71% mana left
+    damage: Rip 1397, Melee 1177, Claw 1026, Rake 722, Melee (pet) 422, Ferocious Bite 204, Pounce 127
+    healing: Swiftmend 1505, Rejuvenation 1033, Regrowth 632, Healing Touch 111
+    casts: Melee 23.6, Claw 4.9, Rake 2.8, Rejuvenation 2.4, Rip 1.3, Swiftmend 1.3, Feral Charge 1.3, Pounce 1.0, Dash 1.0, Cat Form 0.4, Ferocious Bite 0.3, Regrowth 0.2, Innervate 0.1, Healing Touch 0.1
+    seconds: controlled 9.7, casting 3.1, gcd 15.8, idle_swinging 14.5, idle_wanding 0.0, idle_far 0.1, idle_oom 0.0, idle_other 6.8, inactive 0.0
+    control taken (s): Fear 22.0, Spell Lock 3.2, Death Coil 3.0; trinket 1.00, interrupted 1.08
+
+=== warlock vs warrior: 120 duels, warlock wins 38%, loses 62%, draws 0%; 24.8 s a duel
+  warlock: 4720 damage a duel (191 a second), 1193 healing, 9% health left, 56% mana left
+    damage: Bane of Agony 1564, Corruption 918, Drain Life 794, Succubus melee 633, Death Coil 633, Lash of Pain 169, Wand 9
+    healing: Create Healthstone 624, Drain Life 342, Death Coil 227
+    casts: Drain Life 4.6, Corruption 1.0, Death Coil 1.0, Bane of Agony 1.0, Create Healthstone 0.8, Wand 0.1, Fear 0.1, Fel Domination 0.0, Summon Succubus 0.0, Life Tap 0.0
+    seconds: controlled 2.4, casting 8.0, gcd 5.3, idle_swinging 0.0, idle_wanding 0.4, idle_far 0.0, idle_oom 0.0, idle_other 2.2, inactive 0.0
+    control taken (s): Intimidating Shout 8.0, Intercept 1.4, Charge 1.0, Improved Hamstring 0.5; trinket 0.99, interrupted 1.70
+    WASTE control into immunity (a duel): Fear 0.03
+    WASTE own control broken (a duel): Seduction by Bane of Agony 1.29, Seduction by Drain Life 0.39, Seduction by Corruption 0.17, fear by Corruption 0.07
+  warrior: 6139 damage a duel (248 a second), 0 healing, 7% health left
+    damage: Melee 2033, Mortal Strike 1490, Execute 629, Melee (pet) 330, Slam 305, Cleave (pet) 213, Whirlwind (pet) 192, Overpower 190, Deep Wounds 187, Whirlwind 163
+    casts: Melee 8.1, Hamstring 4.2, Mortal Strike 3.0, Berserker Stance 2.1, Intercept 2.0, Pummel 1.9, Battle Stance 1.8, Berserker Rage 1.0, Bloodrage 1.0, Charge 1.0, Intimidating Shout 1.0, Recklessness 1.0, Overpower 0.9, Execute 0.8, Slam 0.7, Whirlwind 0.6
+    seconds: controlled 4.4, casting 0.0, gcd 16.1, idle_swinging 3.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.4, inactive 0.0
+    control taken (s): Seduction 14.1, Death Coil 3.0, Fear 0.1; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Melee 0.01
+##### Demonology source (skillcapped-demo)
+
+=== warlock vs druid: 120 duels, warlock wins 23%, loses 77%, draws 0%; 79.2 s a duel
+  warlock: 9078 damage a duel (115 a second), 3845 healing, 17% health left, 5% mana left
+    damage: Felhunter melee 2313, Drain Life 2179, Bane of Agony 1592, Corruption 1496, Wand 521, Death Coil 460, Immolate 446, Shadowburn 71
+    healing: Drain Life 2179, Create Healthstone 1272, Death Coil 394
+    casts: Drain Life 9.7, Wand 5.7, Fear 4.5, Corruption 2.4, Bane of Agony 2.1, Death Coil 1.0, Create Healthstone 0.9, Immolate 0.8, Fel Domination 0.6, Life Tap 0.3, Shadowburn 0.2, Howl of Terror 0.0
+    seconds: controlled 2.9, casting 42.0, gcd 9.1, idle_swinging 0.0, idle_wanding 0.4, idle_far 0.2, idle_oom 0.0, idle_other 3.1, inactive 0.0
+    control taken (s): Pounce 2.9; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Drain Life 0.95, fear by Corruption 0.55, fear by Bane of Agony 0.47, fear by Wand 0.28, fear by Immolate 0.03
+  druid: 8099 damage a duel (102 a second), 6569 healing, 41% health left, 54% mana left
+    damage: Melee 1996, Rip 1822, Claw 1668, Rake 1045, Ferocious Bite 784, Melee (pet) 657, Pounce 128
+    healing: Swiftmend 2846, Rejuvenation 1939, Regrowth 1767, Healing Touch 17
+    casts: Melee 39.5, Claw 7.9, Rake 4.2, Rejuvenation 3.6, Swiftmend 2.4, Feral Charge 2.0, Rip 1.8, Cat Form 1.6, Ferocious Bite 1.1, Pounce 1.0, Dash 1.0, Regrowth 0.8, Innervate 0.3, Healing Touch 0.0
+    seconds: controlled 15.3, casting 5.6, gcd 26.2, idle_swinging 20.1, idle_wanding 0.0, idle_far 0.2, idle_oom 0.0, idle_other 10.6, inactive 0.0
+    control taken (s): Fear 34.1, Spell Lock 4.7, Death Coil 2.8, Howl of Terror 0.1; trinket 1.00, interrupted 1.57
+
+=== warlock vs warrior: 120 duels, warlock wins 20%, loses 80%, draws 0%; 26.2 s a duel
+  warlock: 4226 damage a duel (161 a second), 1195 healing, 4% health left, 52% mana left
+    damage: Bane of Agony 1065, Corruption 937, Drain Life 728, Succubus melee 632, Death Coil 607, Lash of Pain 164, Shadowburn 77, Wand 10, Immolate 5
+    healing: Create Healthstone 648, Drain Life 331, Death Coil 216
+    casts: Drain Life 5.2, Corruption 1.0, Bane of Agony 1.0, Death Coil 1.0, Create Healthstone 0.9, Shadowburn 0.2, Wand 0.1, Fear 0.1, Life Tap 0.0, Fel Domination 0.0, Immolate 0.0
+    seconds: controlled 2.4, casting 8.9, gcd 5.6, idle_swinging 0.0, idle_wanding 0.4, idle_far 0.0, idle_oom 0.0, idle_other 2.5, inactive 0.0
+    control taken (s): Intimidating Shout 8.0, Intercept 1.4, Charge 1.0, Improved Hamstring 0.6; trinket 0.99, interrupted 1.77
+    WASTE control into immunity (a duel): Fear 0.03
+    WASTE own control broken (a duel): Seduction by Bane of Agony 1.32, Seduction by Drain Life 0.38, Seduction by Corruption 0.21, fear by Corruption 0.07, fear by Drain Life 0.01
+  warrior: 6430 damage a duel (245 a second), 0 healing, 16% health left
+    damage: Melee 2081, Mortal Strike 1495, Execute 735, Melee (pet) 372, Slam 344, Deep Wounds 240, Whirlwind (pet) 199, Cleave (pet) 195, Overpower 181, Whirlwind 178
+    casts: Melee 8.5, Hamstring 4.5, Mortal Strike 3.1, Berserker Stance 2.3, Intercept 2.0, Pummel 2.0, Battle Stance 1.9, Berserker Rage 1.2, Execute 1.0, Bloodrage 1.0, Charge 1.0, Intimidating Shout 1.0, Recklessness 1.0, Overpower 0.9, Slam 0.8, Whirlwind 0.6
+    seconds: controlled 4.5, casting 0.0, gcd 16.9, idle_swinging 3.6, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.4, inactive 0.0
+    control taken (s): Seduction 14.5, Death Coil 2.8, Fear 0.1; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Melee 0.01
+##### Destruction lab
+
+=== warlock vs shaman: 120 duels, warlock wins 8%, loses 92%, draws 0%; 42.3 s a duel
+  warlock: 3810 damage a duel (90 a second), 2267 healing, 3% health left, 11% mana left
+    damage: Felhunter melee 1092, Drain Life 899, Immolate 708, Incinerate 552, Death Coil 475, Wand 39, Shadow Bolt 23, Shadowburn 21
+    healing: Create Healthstone 1368, Drain Life 899, Death Coil 0
+    casts: Drain Life 4.5, Curse of Exhaustion 4.5, Fear 3.0, Immolate 2.0, Incinerate 1.7, Death Coil 1.0, Create Healthstone 0.9, Wand 0.4, Shadow Bolt 0.1, Shadowburn 0.1
+    seconds: controlled 0.0, casting 26.0, gcd 9.9, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 3.84
+    WASTE own control broken (a duel): fear by Immolate 0.23, fear by Drain Life 0.07, fear by Wand 0.03
+  shaman: 8877 damage a duel (210 a second), 1008 healing, 35% health left, 34% mana left
+    damage: Earth Shock 2290, Melee 1596, Melee (pet) 1574, Windfury 1029, Windfury (pet) 727, Stormstrike 591, Frost Shock 575, Lightning Bolt 494
+    healing: Lesser Healing Wave 1008
+    casts: Melee 10.3, Windfury 4.6, Earth Shock 3.9, Tremor Totem 3.0, Grounding Totem 2.5, Stormstrike 2.2, Ghost Wolf 2.0, Lightning Bolt 1.1, Frost Shock 1.1, Lesser Healing Wave 1.1, Lightning Shield 1.0, Searing Totem 1.0
+    seconds: controlled 8.1, casting 3.4, gcd 18.1, idle_swinging 6.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 4.4, inactive 0.0
+    control taken (s): Fear 19.8, Death Coil 3.0, Spell Lock 2.4; trinket 0.00, interrupted 0.79
+
+=== warlock vs hunter: 120 duels, warlock wins 26%, loses 73%, draws 1%; 15.4 s a duel
+  warlock: 3929 damage a duel (254 a second), 1892 healing, 5% health left, 47% mana left
+    damage: Incinerate 2089, Immolate 643, Succubus melee 516, Death Coil 464, Lash of Pain 109, Shadowburn 94, Drain Life 12, Searing Pain 3
+    healing: Create Healthstone 1416, Death Coil 464, Drain Life 12
+    casts: Incinerate 4.7, Immolate 1.0, Create Healthstone 1.0, Death Coil 1.0, Shadowburn 0.2, Drain Life 0.1, Searing Pain 0.0, Fear 0.0
+    seconds: controlled 0.0, casting 13.6, gcd 1.4, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Immolate 0.23, fear by Drain Life 0.01
+  hunter: 6027 damage a duel (390 a second), 0 healing, 14% health left, 65% mana left
+    damage: Auto Shot 2656, Arcane Shot 1500, Serpent Sting 1008, Multi-Shot 863
+    casts: Auto Shot 7.5, Arcane Shot 2.8, Multi-Shot 2.1, Serpent Sting 1.0, Hunter's Mark 1.0, Feign Death 0.0
+    seconds: controlled 2.6, casting 0.0, gcd 8.7, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.8, inactive 0.0
+    control taken (s): Death Coil 2.9, Fear 0.2; trinket 0.00, interrupted 0.00
+##### Destruction source (fbg-destro)
+
+=== warlock vs shaman: 120 duels, warlock wins 1%, loses 99%, draws 0%; 30.1 s a duel
+  warlock: 2775 damage a duel (92 a second), 2333 healing, 0% health left, 36% mana left
+    damage: Felhunter melee 850, Immolate 557, Drain Life 494, Death Coil 472, Conflagrate 375, Incinerate 18, Wand 6, Shadowburn 3
+    healing: Create Healthstone 1368, Drain Life 494, Death Coil 472
+    casts: Drain Life 4.1, Fear 4.0, Immolate 1.7, Death Coil 1.0, Create Healthstone 0.9, Conflagrate 0.9, Fel Domination 0.2, Summon Felhunter 0.2, Wand 0.1, Incinerate 0.1, Shadowburn 0.0
+    seconds: controlled 0.0, casting 20.2, gcd 6.0, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 3.84
+    WASTE own control broken (a duel): fear by Drain Life 0.13, fear by Immolate 0.07
+  shaman: 9231 damage a duel (307 a second), 134 healing, 38% health left, 47% mana left
+    damage: Earth Shock 2541, Melee 1622, Melee (pet) 1488, Windfury 1218, Stormstrike 838, Windfury (pet) 801, Lightning Bolt 587, Frost Shock 136
+    healing: Lesser Healing Wave 134
+    casts: Melee 10.4, Windfury 5.1, Earth Shock 4.2, Stormstrike 3.2, Grounding Totem 2.5, Tremor Totem 2.2, Lightning Bolt 1.3, Lightning Shield 1.0, Searing Totem 1.0, Ghost Wolf 1.0, Frost Shock 0.2, Lesser Healing Wave 0.1
+    seconds: controlled 6.0, casting 0.5, gcd 16.4, idle_swinging 4.9, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.7, inactive 0.0
+    control taken (s): Fear 13.9, Death Coil 3.0, Spell Lock 0.7; trinket 0.00, interrupted 0.22
+
+=== warlock vs hunter: 120 duels, warlock wins 22%, loses 78%, draws 0%; 20.8 s a duel
+  warlock: 3657 damage a duel (176 a second), 2347 healing, 4% health left, 51% mana left
+    damage: Conflagrate 747, Immolate 717, Succubus melee 576, Death Coil 523, Drain Life 444, Incinerate 405, Lash of Pain 109, Shadow Bolt 77, Shadowburn 59
+    healing: Create Healthstone 1380, Death Coil 523, Drain Life 444
+    casts: Conflagrate 1.9, Drain Life 1.8, Fear 1.4, Immolate 1.2, Incinerate 1.0, Create Healthstone 1.0, Death Coil 1.0, Shadow Bolt 0.2, Shadowburn 0.1
+    seconds: controlled 0.0, casting 14.3, gcd 5.3, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.6, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Drain Life 0.70, fear by Immolate 0.45, fear by Conflagrate 0.09, fear by Death Coil 0.06, fear by Incinerate 0.03, fear by Shadowburn 0.01
+  hunter: 6663 damage a duel (321 a second), 0 healing, 19% health left, 56% mana left
+    damage: Auto Shot 2660, Arcane Shot 1677, Serpent Sting 1260, Multi-Shot 1066
+    casts: Auto Shot 7.7, Arcane Shot 3.1, Multi-Shot 2.7, Serpent Sting 1.3, Hunter's Mark 1.0, Feign Death 1.0
+    seconds: controlled 6.7, casting 0.0, gcd 10.7, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 2.9, inactive 0.0
+    control taken (s): Fear 11.5, Death Coil 2.8; trinket 0.00, interrupted 0.00

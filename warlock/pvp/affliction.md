@@ -1,56 +1,98 @@
-# Affliction Warlock — PvP (duels)
+# Affliction Warlock — PvP
 
-[Warlock](../README.md) > [PvP (duels)](README.md) > Affliction
+[Warlock](../README.md) > [PvP](README.md) > Affliction
 
-**Duel build** 🔬 (30/21/0) — [open the talent tree](https://talentsforever.com/warlock/60/0450032113020135-0053203031201001--12). It wins 67% of its duels against the field, number 2 of the 3 warlock specs.
+**The community's build: Wowhead (Zephan)'s 30/21/0** — [open the talent tree](https://talentsforever.com/warlock/60/2252002013421105-0050233201201101--12).
 
-**Battleground version** (30/21/0) — [open the talent tree](https://talentsforever.com/warlock/60/0550032113020125-0053203031201001--12): the duel build with **Suppression 5** put back, talents for escapes, defense and control that duels undervalue. It wins 0.9 points fewer of its duels. Judged by duels only: no battleground is simulated yet.
+30/21/0 is the shape 2 of the 3 counted Forever sources take; within it the most PvP-focused source leads (Wowhead (Zephan), guide site, named author, 2026-11-11).
 
-## How it plays
+## What the sources agree on
 
-In the lab's duels (averages a duel, against the whole field):
+Why people take each talent, in our words, with who says so. A rank range means the sources differ on the rank.
 
-- **Presses:** Drain Life 3.2, Fear 2.4, Corruption 2.1, Curse of Tongues 1.1, Bane of Agony 1.0, Banish 0.9, Death Coil 0.8, Siphon Life 0.8, Create Healthstone 0.6, Shadow Bolt 0.6; between them, the wand.
-- **Damage:** Drain Life 18%, Bane of Agony 17%, Felhunter melee 16%, Corruption 15%, Death Coil 9%.
-- **Control on the foe:** Fear 18.1 s, Spell Lock 3.2 s, Death Coil 2.4 s, Seduction 1.9 s.
-- Measured on the search's winner; the duel build adds Improved Sayaad 3 to it.
+**Core: all 3.**
 
-## Matchups
+| Talents | Why people take them | Who says so |
+|---|---|---|
+| **Demonic Sacrifice** 1 | Sacrifice the Imp for more damage when you play without a demon. | Forever Battlegrounds (Rag) |
+| **Fel Domination** 1 | Summon a new demon fast. | ours, from its tooltip |
+| **Improved Bane of Agony** 1-2 | A stronger Bane of Agony. | ours, from its tooltip |
+| **Improved Corruption** 5 | An instant Corruption: dot while moving. | Wowhead (Zephan); Forever Battlegrounds (Rag); WoWForeverBuilds |
+| **Master Summoner** 2 | Summon demons faster and cheaper. | ours, from its tooltip |
+| **Demonic Aegis** 2 | A stronger Demon Armor. | ours, from its tooltip |
+| **Malevolence** 3-4 | More crit with Shadow spells. | ours, from its tooltip |
+| **Suppression** 2-5 | Few points: the sources assume you are near the 4% PvP hit cap. | Wowhead (Zephan) |
+| **Shadow Mastery** 5 | The damage core: more Shadow damage from the dots and the drains. | Wowhead (Zephan); Forever Battlegrounds (Rag); WoWForeverBuilds |
+| **Demonic Embrace** 5, **Fel Vitality** 3 | Survive focus: the demon takes part of the damage, and more Stamina. | Wowhead (Zephan); WoWForeverBuilds |
+| **Amplify Curse** 1, **Curse of Exhaustion** 1 | A 30% slow: keep melee away while the dots work. | Wowhead (Zephan); Forever Battlegrounds (Rag); WoWForeverBuilds |
+| **Siphon Life** 1 | A dot that heals you. | Wowhead (Zephan); Forever Battlegrounds (Rag); WoWForeverBuilds |
 
-| Against | Their build | Wins | Health margin |
-|---|---|---|---|
-| Warrior | [31/20/0](https://talentsforever.com/warrior/60/03303213032215111-5500013501--12) | 78% | +22 |
-| Rogue | [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | 52% | +6 |
-| Priest | [14/3/34](https://talentsforever.com/priest/60/00531010103-3-45002221211312251-12) | 18% | -25 |
-| Hunter | [5/46/0](https://talentsforever.com/hunter/60/5-3453552011523151--12) | 83% | +21 |
-| Warlock | [5/36/10](https://talentsforever.com/warlock/60/14-0055203201221301351-0055-12) | 74% | +25 |
-| Paladin | [0/20/31](https://talentsforever.com/paladin/60/-50322130013-05233011201301351-12) | 12% | -39 |
-| Shaman | [8/39/4](https://talentsforever.com/shaman/60/053-055030313051212251-04-12) | 98% | +63 |
-| Druid | [11/24/16](https://talentsforever.com/druid/60/05102201-0523200212011212-05033031001-12) | 90% | +60 |
-| Mage | [3/5/43](https://talentsforever.com/mage/60/003-5-053532330121331251-12) | 100% | +61 |
+**Flex, with the count:**
 
-**Their build:** the class's most-tagged PvP build on talentsforever.com (the field). **Health margin:** your share of health left at the end minus theirs, in points, averaged over the duels (above 0: you end healthier).
+- **Demonic Energies** 2 (2 of 3): Your spells heal your demon; Life Tap fills its mana. (ours, from its tooltip)
+- **Grim Reach** 2 (2 of 3): 20% more range on Affliction spells. (ours, from its tooltip)
+- **Improved Health Funnel** 2 (2 of 3): A stronger, cheaper Health Funnel to keep the demon alive. (ours, from its tooltip)
+- **Nightfall** 2 (2 of 3): Corruption's ticks can make the next Shadow Bolt instant. (Wowhead (Zephan); WoWForeverBuilds)
+- **Pandemic** 3 (2 of 3): Harder crits from the dots and the drains. (ours, from its tooltip)
+- **Soul Siphon** 2-3 (2 of 3): Harder drains and Wrack for each of your dots on the target. (ours, from its tooltip)
+- **Improved Drains** 1-3 (2 of 3): Harder Drain Life, Drain Soul and Drain Mana. (ours, from its tooltip)
+- **Fel Concentration** 2-3 (2 of 3): Drains and Wrack keep their cast time when you are hit. (ours, from its tooltip)
+- **Soul Link** 1 (2 of 3): Survive focus: the demon takes part of the damage, and more Stamina. (Wowhead (Zephan); WoWForeverBuilds)
+- **Demonic Brand** 1 (1 of 3): Searing Pain brands the target for extra hits from your demon. (ours, from its tooltip)
+- **Improved Life Tap** 2 (1 of 3): More mana from Life Tap. (ours, from its tooltip)
+- **Improved Sayaad** 2 (1 of 3): A longer Seduction from the Succubus or Incubus. (ours, from its tooltip)
+- **Improved Voidwalker** 3 (1 of 3): A stronger Voidwalker: Sacrifice shields you for more. (ours, from its tooltip)
+- **Wrack** 1 (1 of 3): While you channel it, Corruption, Siphon Life and Bane of Agony tick twice as fast: have all three up first. (Forever Battlegrounds (Rag))
 
-## Talents real PvP rates that it leaves out
+## The builds
 
-What taking each would change in the duels (points of win rate, its points taken from the build's cheapest talents), and who rates it:
+| Source | Kind | Date | Build | What it is for | Counted |
+|---|---|---|---|---|---|
+| [Wowhead (Zephan)](https://www.wowhead.com/forever/guide/classes/warlock/affliction/talent-builds-pve-dps) | guide site, named author | 2026-11-11 | [30/21/0](https://talentsforever.com/warlock/60/2252002013421105-0050233201201101--12) | solo battlegrounds: survive focus without micromanaging the pet | yes |
+| [Wowhead (Zephan)](https://www.wowhead.com/forever/guide/classes/warlock/affliction/talent-builds-pve-dps) | guide site, named author | 2026-11-11 | [31/7/13](https://talentsforever.com/warlock/60/00520303131211351-00502-25050001-12) | Wrack and the drains, with Molten Skin and Demonic Aegis: the weakest of the three, the author says, and it needs strong gear | no: shown only |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/warlock/affliction/) | guide site, named author | 2026-12-04 | [35/16/0](https://talentsforever.com/warlock/60/05500322133011351-2050203001201--12) | Wrack and an Imp sacrifice | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/warlock/affliction/) | guide site, named author | 2026-12-04 | [31/0/20](https://talentsforever.com/warlock/60/05500020134011351--20350501031-12) | kiter: Molten Skin, Aftermath and Conflagrate from Destruction in place of the Demonology points | no: shown only |
+| [WoWForeverBuilds](https://wowforeverbuilds.com/guide/affliction-warlock-pvp-guide) | fan site or theorycraft | 2026-11-16 | [30/21/0](https://talentsforever.com/warlock/60/0252011310421125-2050203221201001--12) | Curse of Exhaustion, Nightfall, Siphon Life and Soul Link drain play | yes |
+| [DamageMeters](https://damagemeters.com/forever/builds/warlock/60-pvp) | optimizer (a model) | 2026-12-04 | - | "Soul Link Drainer": Soul Link, control and drains | no: an optimizer (a model, like our duel lab) |
 
-- **Malevolence** 0 -> 5: +1.5 (the community's build); [that build](https://talentsforever.com/warlock/60/0450030113500125-0053213201201001--12)
-- **Improved Sayaad** 0 -> 3: +0.6 (class audit: high, stun); [that build](https://talentsforever.com/warlock/60/0450032113020135-0053203031201001--12)
-- **Improved Health Funnel** 0 -> 2: +0.1 (4 of 7 TBC/WotLK builds); [that build](https://talentsforever.com/warlock/60/0450032113020135-2053213001201001--12)
-- **Suppression** 4 -> 5: -0.6 (class audit: stun); [that build](https://talentsforever.com/warlock/60/0550032113020125-0053213201201001--12)
-- **Grim Reach** 0 -> 2: -1.1 (the community's build; 7 of 7 TBC/WotLK builds); [that build](https://talentsforever.com/warlock/60/0452030113020135-0053213201201001--12)
-- **Improved Life Tap** 0 -> 2: -1.2 (6 of 7 TBC/WotLK builds); [that build](https://talentsforever.com/warlock/60/2450030113020135-0053213201201001--12)
+Not read: WoWForeverBuilds' "The Tank 21/21/9 Soul Link" hybrid (2026-10-10): its own calculator holds 37 of 51 points (7/21/9, made with older talent data), so there is no full build to count. Skill-Capped: one warlock PvP guide (Demonology). Mobalytics: one (Destruction). RankedBoost: one warlock PvP page (Destruction). Reddit and aotc.gg: closed to our tools.
+
+## Since the sources were written
+
+
+No hotfix since the sources were written changes a warlock talent (the 2026-12-04 tuning touched none; talentsforever.com's export of 2026-12-05 matches our trees), so no build is marked.
+
+## The duel lab's note
+
+This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
+
+| Build | Source | Duels won against the field | Easiest | Hardest |
+|---|---|---|---|---|
+| [30/21/0](https://talentsforever.com/warlock/60/0252011310421125-2050203221201001--12) | WoWForeverBuilds | 51% | Mage 100% | Paladin 4% |
+| [30/21/0](https://talentsforever.com/warlock/60/2252002013421105-0050233201201101--12) | Wowhead (Zephan) | 49% | Mage 100% | Paladin 1% |
+| [35/16/0](https://talentsforever.com/warlock/60/05500322133011351-2050203001201--12) | Forever Battlegrounds (Rag) | 37% | Mage 100% | Paladin 5% |
+| [31/7/13](https://talentsforever.com/warlock/60/00520303131211351-00502-25050001-12) | Wowhead (Zephan) (Wrack and the drains, with Molten Skin and Demonic Aegis: the weakest of the three, the author says, and it needs strong gear) | 35% | Mage 100% | Paladin 4% |
+| [31/0/20](https://talentsforever.com/warlock/60/05500020134011351--20350501031-12) | Forever Battlegrounds (Rag) (kiter: Molten Skin, Aftermath and Conflagrate from Destruction in place of the Demonology points) | 34% | Mage 100% | Paladin 2% |
+
+240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
+
+- **The lab's own duel build:** 30/21/0, 67% of duels (duelled on 2026-12-07 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/warlock/60/0450032113020135-0053203031201001--12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Wowhead (Zephan) build): the druid 95% and 23%, the rogue 83% and 36%, the hunter 85% and 61%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **What wins those duels for the lab's build:** harder drains and no snare to keep up. Both builds are 30/21/0. The lab's takes Improved Drains, Soul Siphon, Suppression, Unholy Power and Improved Sayaad where Wowhead (Zephan)'s takes Curse of Exhaustion, Malevolence, Grim Reach, Improved Life Tap and Improved Voidwalker. Against the druid the Wowhead build spends 5.5 global cooldowns a duel on Curse of Exhaustion (the druid shifts it off) and 3 on the wand; the lab's kills in 37 seconds against 79 and wins 97% of those duels against 20%. Against the warrior the two are close (57% and 52%). A snare that a druid's shift removes is worth less in this lab's open-field duel than with a team. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/warlock-2026-12-07.log.)
+- **It agrees on:** Suppression, Improved Corruption, Improved Bane of Agony, Amplify Curse, Siphon Life, Shadow Mastery, Demonic Embrace, Demonic Aegis, Fel Vitality, Demonic Sacrifice, Master Summoner, Fel Domination.
+- **It leaves out:** Malevolence (3 of 3 sources take 3-4; it takes 0), Curse of Exhaustion (3 of 3 sources take 1; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown; the others carry their measured cost below.
+- **Measured in duels, as options only:** Malevolence 0 -> 5: +1.5 points of wins.
+- **It takes what no source takes:** Unholy Power.
 
 ## Limits
 
-- The duel lab: level-60 one-against-one duels in an open field (no line of sight, no terrain), dungeon-blue gear, no consumables, racials or trinkets, 240 duels a matchup with both start orders; the lab's AI against the lab's AI. A model of stated assumptions, not a measurement.
-- Demons since round 2 (2026-11-17): each class answers a demon the way players do (control on it; a melee side kept out of reach swings at it), and the warlock summons a dead demon again through Fel Domination, but no class turns its attacks on the demon beyond white swings. The warlock's numbers lean high where the demon keeps the foe busy.
+- The sources were read on 2026-12-07 and decoded against the live talent trees (client 1.60.1.71309); each counted build is legal there. A community build is what players recommend, not a measurement; no simulator plays battlegrounds.
+- Talentsforever.com's popular list carries no mode, so it is no PvP source on its own.
 
-More: [the research page](../research/pvp/README.md) (every tree's search, the blind-spot check, the never-cast talents) and [every matchup of the field](../../_reference/pvp-matchups.md).
+More: [the research page](../research/pvp/README.md) (the duel lab's searches and checks) and [every matchup of the field](../../_reference/pvp-matchups.md).
 
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-04 from the duel lab's records (the newest: 2026-12-04). Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-07 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

@@ -1,0 +1,185 @@
+##### Arms lab
+
+=== warrior vs warlock: 120 duels, warrior wins 37%, loses 63%, draws 0%; 35.0 s a duel
+  warrior: 6245 damage a duel (179 a second), 0 healing, 4% health left
+    damage: Melee 1780, Mortal Strike 1241, Melee (pet) 698, Slam 390, Cleave (pet) 376, Execute 336, Cleave 241, Whirlwind (pet) 237, Deep Wounds 185, Whirlwind 176
+    casts: Melee 8.4, Hamstring 5.2, Mortal Strike 2.5, Intercept 2.0, Pummel 2.0, Berserker Stance 1.9, Berserker Rage 1.4, Battle Stance 1.3, Bloodrage 1.0, Charge 1.0, Intimidating Shout 1.0, Recklessness 1.0, Cleave 0.9, Slam 0.9, Overpower 0.6, Whirlwind 0.5
+    seconds: controlled 13.8, casting 0.0, gcd 15.5, idle_swinging 2.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 2.8, inactive 0.0
+    control taken (s): Seduction 14.6, Death Coil 3.0, Fear 0.6; trinket 0.00, interrupted 0.00
+  warlock: 4888 damage a duel (140 a second), 1141 healing, 17% health left, 63% mana left
+    damage: Bane of Agony 1073, Corruption 847, Succubus melee 697, Drain Life 688, Immolate 681, Death Coil 646, Lash of Pain 216, Wand 40
+    healing: Create Healthstone 600, Drain Life 306, Death Coil 235
+    casts: Drain Life 3.0, Death Coil 1.0, Corruption 1.0, Bane of Agony 1.0, Immolate 0.9, Create Healthstone 0.8, Wand 0.3, Fear 0.2, Fel Domination 0.1, Summon Succubus 0.1, Life Tap 0.0
+    seconds: controlled 2.2, casting 14.0, gcd 4.4, idle_swinging 0.0, idle_wanding 0.1, idle_far 0.1, idle_oom 0.0, idle_other 7.7, inactive 0.0
+    control taken (s): Intimidating Shout 8.0, Improved Hamstring 1.5, Intercept 1.2, Charge 1.0; trinket 1.00, interrupted 1.81
+    WASTE control into immunity (a duel): Fear 0.09
+    WASTE own control broken (a duel): Seduction by Bane of Agony 0.44, Seduction by Corruption 0.40, fear by Drain Life 0.06, Seduction by Drain Life 0.06, fear by Corruption 0.03, fear by Wand 0.02
+
+=== warrior vs shaman: 120 duels, warrior wins 73%, loses 24%, draws 2%; 15.5 s a duel
+  warrior: 4628 damage a duel (299 a second), 87 healing, 17% health left
+    damage: Melee 1412, Retaliation 1010, Mortal Strike 1007, Overpower 501, Execute 385, Slam 152, Deep Wounds 83, Spearing Strike 31, Hamstring 18, Pummel 16
+    healing: Blood Craze 87
+    casts: Melee 5.0, Retaliation 4.1, Mortal Strike 2.1, Overpower 1.8, Battle Stance 1.5, Bloodrage 1.0, Charge 1.0, Defensive Stance 1.0, Disarm 1.0, Hamstring 0.8, Berserker Stance 0.8, Recklessness 0.5, Execute 0.5, Slam 0.4, Pummel 0.3, Spearing Strike 0.1
+    seconds: controlled 0.0, casting 0.0, gcd 9.3, idle_swinging 5.8, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+  shaman: 4282 damage a duel (277 a second), 163 healing, 4% health left, 57% mana left
+    damage: Earth Shock 1108, Lightning Shield 776, Melee 694, Windfury 527, Stormstrike 474, Fire Nova 321, Searing Totem 302, Lightning Bolt 79
+    healing: Lesser Healing Wave 163
+    casts: Melee 3.4, Stormstrike 2.4, Windfury 1.9, Lightning Shield 1.8, Earth Shock 1.6, Fire Nova 1.2, Searing Totem 1.0, Tremor Totem 1.0, Lesser Healing Wave 0.3, Lightning Bolt 0.1
+    seconds: controlled 1.1, casting 0.8, gcd 8.2, idle_swinging 4.9, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Disarm 8.3, Charge 1.0, Intimidating Shout 0.9, Improved Hamstring 0.4; trinket 0.00, interrupted 0.22
+##### Arms source
+
+=== warrior vs warlock: 120 duels, warrior wins 26%, loses 74%, draws 0%; 35.6 s a duel
+  warrior: 6110 damage a duel (172 a second), 0 healing, 3% health left
+    damage: Melee 1709, Mortal Strike 1215, Melee (pet) 687, Cleave (pet) 421, Slam 370, Whirlwind (pet) 291, Cleave 267, Whirlwind 244, Execute 227, Deep Wounds 183
+    casts: Melee 8.4, Hamstring 5.6, Mortal Strike 2.6, Intercept 2.0, Pummel 1.9, Berserker Stance 1.7, Berserker Rage 1.3, Battle Stance 1.2, Bloodrage 1.0, Charge 1.0, Intimidating Shout 1.0, Recklessness 0.9, Cleave 0.9, Slam 0.8, Whirlwind 0.6, Overpower 0.6
+    seconds: controlled 14.1, casting 0.0, gcd 15.6, idle_swinging 2.3, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 2.9, inactive 0.0
+    control taken (s): Seduction 14.7, Death Coil 3.0, Fear 0.7; trinket 0.00, interrupted 0.00
+  warlock: 4981 damage a duel (140 a second), 1145 healing, 21% health left, 63% mana left
+    damage: Bane of Agony 1095, Corruption 855, Drain Life 733, Succubus melee 724, Immolate 666, Death Coil 641, Lash of Pain 214, Wand 53
+    healing: Create Healthstone 558, Drain Life 352, Death Coil 235
+    casts: Drain Life 3.1, Death Coil 1.0, Corruption 1.0, Bane of Agony 1.0, Immolate 0.9, Create Healthstone 0.7, Wand 0.4, Fear 0.2, Life Tap 0.0, Fel Domination 0.0, Summon Succubus 0.0
+    seconds: controlled 2.4, casting 14.2, gcd 4.4, idle_swinging 0.0, idle_wanding 0.3, idle_far 0.1, idle_oom 0.0, idle_other 7.6, inactive 0.0
+    control taken (s): Intimidating Shout 8.0, Improved Hamstring 1.8, Intercept 1.4, Charge 1.0; trinket 1.00, interrupted 1.75
+    WASTE control into immunity (a duel): Fear 0.07
+    WASTE own control broken (a duel): Seduction by Bane of Agony 0.47, Seduction by Corruption 0.33, Seduction by Drain Life 0.06, fear by Drain Life 0.05, fear by Bane of Agony 0.03, fear by Immolate 0.01
+
+=== warrior vs shaman: 120 duels, warrior wins 80%, loses 19%, draws 1%; 14.5 s a duel
+  warrior: 4711 damage a duel (326 a second), 0 healing, 18% health left
+    damage: Melee 1387, Retaliation 1096, Mortal Strike 968, Execute 542, Overpower 407, Slam 177, Deep Wounds 80, Pummel 21, Hamstring 16, Spearing Strike 15
+    casts: Melee 4.7, Retaliation 4.2, Mortal Strike 2.1, Overpower 1.5, Battle Stance 1.4, Bloodrage 1.0, Charge 1.0, Defensive Stance 1.0, Disarm 1.0, Berserker Stance 0.9, Hamstring 0.8, Execute 0.6, Recklessness 0.6, Slam 0.5, Pummel 0.4, Spearing Strike 0.1
+    seconds: controlled 0.0, casting 0.0, gcd 9.0, idle_swinging 5.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+  shaman: 4106 damage a duel (284 a second), 128 healing, 4% health left, 58% mana left
+    damage: Earth Shock 1028, Lightning Shield 758, Melee 659, Windfury 540, Stormstrike 421, Fire Nova 314, Searing Totem 286, Lightning Bolt 100
+    healing: Lesser Healing Wave 128
+    casts: Melee 3.3, Stormstrike 2.3, Windfury 1.9, Lightning Shield 1.7, Earth Shock 1.5, Fire Nova 1.2, Searing Totem 1.0, Tremor Totem 1.0, Lesser Healing Wave 0.2, Lightning Bolt 0.2
+    seconds: controlled 1.1, casting 0.8, gcd 7.9, idle_swinging 4.3, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Disarm 7.5, Charge 1.0, Intimidating Shout 0.6, Improved Hamstring 0.2; trinket 0.00, interrupted 0.32
+##### Fury lab
+
+=== warrior vs warlock: 120 duels, warrior wins 23%, loses 77%, draws 0%; 54.9 s a duel
+  warrior: 6818 damage a duel (124 a second), 994 healing, 1% health left
+    damage: Melee 1603, Melee (off-hand) 1060, Bloodthirst 920, Melee (pet) 639, Cleave (pet) 591, Cleave 443, Melee (off-hand) (pet) 413, Overpower 322, Execute 228, Whirlwind (pet) 126
+    healing: Gore Drinker 994
+    casts: Melee (off-hand) 17.8, Melee 16.7, Hamstring 8.1, Bloodthirst 4.0, Intercept 3.4, Berserker Stance 3.4, Battle Stance 3.1, Pummel 2.6, Cleave 2.6, Overpower 2.6, Berserker Rage 2.0, Piercing Howl 1.1, Bloodrage 1.0, Death Wish 1.0, Charge 1.0, Intimidating Shout 1.0
+    seconds: controlled 20.4, casting 0.0, gcd 23.7, idle_swinging 6.2, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.5, inactive 0.0
+    control taken (s): Seduction 23.0, Death Coil 3.0, Fear 0.1; trinket 0.00, interrupted 0.00
+  warlock: 6010 damage a duel (109 a second), 2257 healing, 30% health left, 55% mana left
+    damage: Bane of Agony 1201, Succubus melee 1170, Drain Life 1012, Corruption 807, Immolate 732, Death Coil 649, Lash of Pain 308, Wand 127, Searing Pain 5
+    healing: Create Healthstone 1164, Drain Life 897, Death Coil 196
+    casts: Drain Life 6.3, Wand 1.1, Corruption 1.0, Death Coil 1.0, Bane of Agony 1.0, Immolate 1.0, Create Healthstone 0.8, Life Tap 0.5, Fel Domination 0.1, Summon Succubus 0.1, Fear 0.0, Searing Pain 0.0
+    seconds: controlled 4.4, casting 17.6, gcd 5.2, idle_swinging 0.0, idle_wanding 2.1, idle_far 0.3, idle_oom 0.0, idle_other 10.9, inactive 0.0
+    control taken (s): Intimidating Shout 7.9, Intercept 3.5, Charge 1.0; trinket 0.98, interrupted 2.34
+    WASTE own control broken (a duel): Seduction by Drain Life 0.61, Seduction by Bane of Agony 0.48, Seduction by Corruption 0.08, fear by Drain Life 0.02, Seduction by Searing Pain 0.02, fear by Immolate 0.01
+
+=== warrior vs mage: 120 duels, warrior wins 25%, loses 75%, draws 0%; 28.9 s a duel
+  warrior: 2242 damage a duel (78 a second), 628 healing, 4% health left
+    damage: Melee 568, Melee (off-hand) 439, Bloodthirst 418, Heroic Strike 232, Execute 157, Overpower 122, Whirlwind 120, Whirlwind (off-hand) 80, Hamstring 48, Pummel 32
+    healing: Gore Drinker 628
+    casts: Melee (off-hand) 7.2, Melee 6.8, Hamstring 4.3, Intercept 3.1, Berserker Stance 2.2, Bloodthirst 2.2, Battle Stance 1.8, Piercing Howl 1.8, Berserker Rage 1.2, Bloodrage 1.0, Death Wish 1.0, Charge 1.0, Overpower 0.7, Heroic Strike 0.6, Pummel 0.5, Whirlwind 0.5
+    seconds: controlled 0.0, casting 0.0, gcd 14.2, idle_swinging 4.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 10.2, inactive 0.0
+    control taken (s): Frost Nova 11.3, Frostbite 6.1; trinket 1.00, interrupted 0.00
+    WASTE damage into immunity (a duel): Melee (off-hand) 0.52, Melee 0.43, Heroic Strike 0.03
+  mage: 5869 damage a duel (203 a second), 0 healing, 36% health left, 8% mana left
+    damage: Cone of Cold 1414, Ice Lance 1292, Frostbolt 1250, Fire Blast 951, Arcane Explosion 595, Frost Nova 190, Wand 151, Scorch 26
+    casts: Arcane Explosion 1.8, Frost Nova 1.8, Cone of Cold 1.7, Fire Blast 1.5, Wand 1.5, Frostbolt 1.4, Blink 1.4, Mana Shield 1.0, Ice Lance 1.0, Cold Snap 0.4, Ice Block 0.3, Ice Barrier 0.3, Scorch 0.1
+    seconds: controlled 3.3, casting 4.5, gcd 12.2, idle_swinging 0.0, idle_wanding 0.6, idle_far 0.0, idle_oom 0.7, idle_other 3.3, inactive 1.8
+    control taken (s): Intercept 2.7, Charge 1.0; trinket 0.80, interrupted 0.47
+    WASTE control into immunity (a duel): Frost Nova (DR) 0.03, Frostbite (DR) 0.02
+    WASTE own control broken (a duel): Frostbite by Frostbolt 0.53, Frostbite by Ice Lance 0.34, Frost Nova by Ice Lance 0.17, Frost Nova by Fire Blast 0.13, Frost Nova by Wand 0.07, Frostbite by Wand 0.06
+##### Fury source
+
+=== warrior vs warlock: 120 duels, warrior wins 24%, loses 76%, draws 0%; 54.2 s a duel
+  warrior: 6840 damage a duel (126 a second), 930 healing, 2% health left
+    damage: Melee 1617, Melee (off-hand) 894, Bloodthirst 885, Melee (pet) 658, Cleave (pet) 499, Cleave 394, Overpower 373, Melee (off-hand) (pet) 364, Execute 244, Deep Wounds 242
+    healing: Gore Drinker 930
+    casts: Melee (off-hand) 17.6, Melee 17.2, Hamstring 7.9, Bloodthirst 3.7, Berserker Stance 3.5, Intercept 3.3, Battle Stance 3.2, Pummel 2.7, Overpower 2.6, Cleave 2.0, Berserker Rage 2.0, Piercing Howl 1.0, Bloodrage 1.0, Death Wish 1.0, Charge 1.0, Intimidating Shout 1.0
+    seconds: controlled 19.7, casting 0.0, gcd 23.1, idle_swinging 6.9, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.4, inactive 0.0
+    control taken (s): Seduction 22.9, Death Coil 3.0; trinket 0.00, interrupted 0.00
+  warlock: 5935 damage a duel (110 a second), 2250 healing, 25% health left, 56% mana left
+    damage: Succubus melee 1195, Bane of Agony 1180, Drain Life 942, Corruption 811, Immolate 737, Death Coil 646, Lash of Pain 305, Wand 113, Shadow Bolt 4, Searing Pain 2
+    healing: Create Healthstone 1236, Drain Life 836, Death Coil 178
+    casts: Drain Life 6.4, Corruption 1.0, Death Coil 1.0, Bane of Agony 1.0, Immolate 1.0, Wand 1.0, Create Healthstone 0.9, Life Tap 0.7, Fel Domination 0.1, Summon Succubus 0.1, Searing Pain 0.0, Shadow Bolt 0.0
+    seconds: controlled 4.0, casting 17.4, gcd 5.6, idle_swinging 0.0, idle_wanding 2.1, idle_far 0.3, idle_oom 0.0, idle_other 10.3, inactive 0.0
+    control taken (s): Intimidating Shout 8.0, Intercept 3.1, Charge 1.0; trinket 1.00, interrupted 2.48
+    WASTE own control broken (a duel): Seduction by Bane of Agony 0.58, Seduction by Drain Life 0.52, Seduction by Corruption 0.12, Seduction by Immolate 0.01, Seduction by Searing Pain 0.01
+
+=== warrior vs mage: 120 duels, warrior wins 18%, loses 82%, draws 0%; 24.4 s a duel
+  warrior: 2160 damage a duel (88 a second), 595 healing, 3% health left
+    damage: Melee 537, Bloodthirst 392, Melee (off-hand) 296, Heroic Strike 199, Execute 178, Whirlwind 177, Whirlwind (off-hand) 102, Overpower 96, Deep Wounds 96, Hamstring 39
+    healing: Gore Drinker 595
+    casts: Melee (off-hand) 6.4, Melee 6.2, Hamstring 3.8, Intercept 2.8, Bloodthirst 2.0, Berserker Stance 1.8, Battle Stance 1.4, Berserker Rage 1.2, Piercing Howl 1.2, Bloodrage 1.0, Death Wish 1.0, Charge 1.0, Reckless Swings 1.0, Overpower 0.7, Whirlwind 0.6, Whirlwind (off-hand) 0.6
+    seconds: controlled 0.0, casting 0.0, gcd 12.6, idle_swinging 3.2, idle_wanding 0.0, idle_far 0.1, idle_oom 0.0, idle_other 8.0, inactive 0.0
+    control taken (s): Frost Nova 10.6, Frostbite 5.4; trinket 1.00, interrupted 0.00
+    WASTE damage into immunity (a duel): Melee (off-hand) 0.39, Melee 0.35, Deep Wounds 0.04, Heroic Strike 0.03
+  mage: 5446 damage a duel (223 a second), 0 healing, 40% health left, 10% mana left
+    damage: Ice Lance 1472, Cone of Cold 1354, Frostbolt 849, Fire Blast 831, Arcane Explosion 614, Frost Nova 176, Wand 114, Scorch 35
+    casts: Arcane Explosion 1.8, Cone of Cold 1.6, Frost Nova 1.6, Blink 1.4, Fire Blast 1.2, Mana Shield 1.1, Ice Lance 1.1, Wand 1.1, Frostbolt 1.0, Cold Snap 0.4, Ice Barrier 0.3, Ice Block 0.2, Scorch 0.1
+    seconds: controlled 3.0, casting 3.8, gcd 11.3, idle_swinging 0.0, idle_wanding 0.7, idle_far 0.1, idle_oom 0.3, idle_other 1.9, inactive 1.4
+    control taken (s): Intercept 2.5, Charge 1.0; trinket 0.76, interrupted 0.30
+    WASTE control into immunity (a duel): Frostbite (DR) 0.07, Frost Nova (DR) 0.02
+    WASTE own control broken (a duel): Frost Nova by Ice Lance 0.25, Frostbite by Ice Lance 0.18, Frostbite by Frostbolt 0.17, Frostbite by Wand 0.14, Frost Nova by Fire Blast 0.09, Frost Nova by Wand 0.07
+##### Protection lab
+
+=== warrior vs mage: 120 duels, warrior wins 41%, loses 59%, draws 0%; 63.4 s a duel
+  warrior: 2535 damage a duel (40 a second), 0 healing, 7% health left
+    damage: Shield Slam 1327, Melee 854, Heroic Strike 198, Hamstring 99, Intercept 46, Shield Bash 8, Pummel 3, Concussion Blow 0
+    casts: Melee 7.1, Hamstring 6.5, Intercept 4.5, Shield Slam 3.1, Defensive Stance 2.9, Piercing Howl 2.8, Berserker Stance 2.8, Battle Stance 2.1, Bloodrage 1.0, Charge 1.0, Last Stand 1.0, Shield Wall 1.0, Heroic Strike 0.6, Concussion Blow 0.5, Shield Bash 0.4, Pummel 0.1
+    seconds: controlled 0.0, casting 0.0, gcd 14.7, idle_swinging 8.8, idle_wanding 0.0, idle_far 2.8, idle_oom 0.0, idle_other 36.5, inactive 0.0
+    control taken (s): Frost Nova 18.7, Frostbite 6.0; trinket 1.00, interrupted 0.00
+    WASTE damage into immunity (a duel): Melee 1.07, Heroic Strike 0.01
+  mage: 6464 damage a duel (102 a second), 0 healing, 29% health left, 2% mana left
+    damage: Ice Lance 1592, Frostbolt 1189, Fire Blast 1170, Cone of Cold 1010, Arcane Explosion 680, Wand 516, Frost Nova 250, Scorch 49, Fireball 9
+    casts: Wand 6.2, Frost Nova 2.8, Arcane Explosion 2.8, Fire Blast 2.4, Frostbolt 2.2, Cone of Cold 1.8, Ice Lance 1.6, Blink 1.3, Mana Shield 1.0, Ice Block 0.8, Cold Snap 0.4, Scorch 0.2, Ice Barrier 0.2, Fireball 0.0
+    seconds: controlled 6.1, casting 7.0, gcd 17.1, idle_swinging 0.0, idle_wanding 5.6, idle_far 1.7, idle_oom 5.3, idle_other 5.7, inactive 4.1
+    control taken (s): Intercept 4.5, Concussion Blow 1.5, Charge 1.0, Improved Shield Bash 0.6; trinket 0.70, interrupted 0.28
+    WASTE control into immunity (a duel): Frost Nova (DR) 0.15, Frostbite (DR) 0.03
+    WASTE own control broken (a duel): Frost Nova by Wand 0.95, Frostbite by Ice Lance 0.60, Frostbite by Wand 0.19, Frost Nova by Ice Lance 0.17, Frost Nova by Frostbolt 0.16, Frostbite by Frostbolt 0.11
+
+=== warrior vs paladin: 120 duels, warrior wins 44%, loses 56%, draws 0%; 63.7 s a duel
+  warrior: 8083 damage a duel (127 a second), 0 healing, 9% health left
+    damage: Shield Slam 3315, Melee 2105, Revenge 1301, Heroic Strike 866, Retaliation 455, Hamstring 42
+    casts: Melee 18.0, Defensive Stance 8.5, Shield Slam 8.5, Shield Block 7.9, Battle Stance 7.5, Revenge 6.5, Retaliation 5.8, Heroic Strike 4.9, Hamstring 3.2, Berserker Stance 2.7, Disarm 1.3, Berserker Rage 1.3, Bloodrage 1.0, Charge 1.0, Shield Wall 1.0, Last Stand 1.0
+    seconds: controlled 8.2, casting 0.0, gcd 30.0, idle_swinging 24.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Hammer of Justice 9.5, Repentance 4.4; trinket 0.99, interrupted 0.00
+    WASTE damage into immunity (a duel): Melee 0.80, Heroic Strike 0.01
+  paladin: 6186 damage a duel (97 a second), 4288 healing, 18% health left, 5% mana left
+    damage: Melee 1818, Judgement 1434, Seal of Command 1082, Holy Strike 1010, Consecration 720, Hammer of Wrath 123
+    healing: Lay on Hands 3171, Holy Light 1005, Flash of Light 113
+    casts: Melee 15.9, Judgement 6.4, Holy Strike 5.5, Consecration 2.2, Hammer of Justice 1.9, Seal of Command 1.7, Swift Judgement 1.0, Templar's Bulwark 1.0, Repentance 0.8, Holy Light 0.8, Lay on Hands 0.8, Flash of Light 0.3, Hammer of Wrath 0.2, Divine Shield 0.2, Divine Protection 0.1, Blessing of Protection 0.0
+    seconds: controlled 1.0, casting 2.4, gcd 17.4, idle_swinging 40.6, idle_wanding 0.0, idle_far 0.0, idle_oom 1.1, idle_other 0.1, inactive 0.0
+    control taken (s): Disarm 10.5, Charge 1.0; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Repentance by Judgement 0.29, Repentance by Consecration 0.03, Repentance by Melee 0.01
+##### Protection source
+
+=== warrior vs mage: 120 duels, warrior wins 26%, loses 74%, draws 0%; 64.3 s a duel
+  warrior: 2101 damage a duel (33 a second), 0 healing, 5% health left
+    damage: Shield Slam 1052, Melee 889, Hamstring 94, Intercept 39, Heroic Strike 15, Shield Bash 10, Pummel 3, Concussion Blow 0
+    casts: Melee 8.8, Hamstring 7.4, Intercept 4.3, Defensive Stance 4.1, Battle Stance 3.1, Berserker Stance 2.5, Shield Slam 2.1, Shield Bash 1.1, Bloodrage 1.0, Charge 1.0, Shield Wall 1.0, Last Stand 1.0, Concussion Blow 0.5, Pummel 0.1, Heroic Strike 0.1, Recklessness 0.0
+    seconds: controlled 0.0, casting 0.0, gcd 10.5, idle_swinging 10.9, idle_wanding 0.0, idle_far 4.0, idle_oom 0.0, idle_other 38.4, inactive 0.0
+    control taken (s): Frost Nova 18.4, Frostbite 5.9; trinket 1.00, interrupted 0.00
+    WASTE damage into immunity (a duel): Melee 0.79
+  mage: 6593 damage a duel (103 a second), 0 healing, 39% health left, 2% mana left
+    damage: Ice Lance 1572, Fire Blast 1326, Frostbolt 1091, Cone of Cold 863, Arcane Explosion 812, Wand 650, Frost Nova 232, Scorch 36, Fireball 12
+    casts: Wand 8.3, Arcane Explosion 3.3, Fire Blast 2.8, Frost Nova 2.7, Frostbolt 2.5, Blink 1.6, Ice Lance 1.5, Cone of Cold 1.4, Mana Shield 1.0, Ice Block 0.6, Cold Snap 0.3, Scorch 0.2, Ice Barrier 0.0, Fireball 0.0
+    seconds: controlled 6.2, casting 8.6, gcd 17.7, idle_swinging 0.0, idle_wanding 5.2, idle_far 2.6, idle_oom 4.0, idle_other 3.9, inactive 3.0
+    control taken (s): Intercept 4.2, Improved Shield Bash 1.6, Concussion Blow 1.5, Charge 1.0; trinket 0.62, interrupted 0.65
+    WASTE control into immunity (a duel): Frost Nova (DR) 0.12, Frostbite (DR) 0.03
+    WASTE own control broken (a duel): Frost Nova by Wand 0.80, Frostbite by Ice Lance 0.49, Frostbite by Wand 0.36, Frost Nova by Frostbolt 0.15, Frostbite by Frostbolt 0.14, Frost Nova by Ice Lance 0.12
+
+=== warrior vs paladin: 120 duels, warrior wins 24%, loses 76%, draws 0%; 64.5 s a duel
+  warrior: 7443 damage a duel (115 a second), 0 healing, 4% health left
+    damage: Shield Slam 2748, Melee 2365, Revenge 1504, Retaliation 455, Heroic Strike 341, Hamstring 29
+    casts: Melee 21.3, Shield Block 8.1, Shield Slam 7.7, Defensive Stance 7.5, Revenge 7.0, Battle Stance 6.2, Retaliation 6.1, Berserker Stance 2.5, Hamstring 2.1, Heroic Strike 1.8, Disarm 1.6, Berserker Rage 1.2, Bloodrage 1.0, Charge 1.0, Last Stand 1.0, Shield Wall 1.0
+    seconds: controlled 8.9, casting 0.0, gcd 28.9, idle_swinging 25.6, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Hammer of Justice 9.0, Repentance 5.2; trinket 1.00, interrupted 0.00
+    WASTE damage into immunity (a duel): Melee 0.54
+  paladin: 6514 damage a duel (101 a second), 4224 healing, 30% health left, 6% mana left
+    damage: Melee 1767, Judgement 1647, Seal of Command 1119, Holy Strike 1036, Consecration 688, Hammer of Wrath 257
+    healing: Lay on Hands 2704, Holy Light 1408, Flash of Light 112
+    casts: Melee 15.5, Judgement 7.3, Holy Strike 5.4, Consecration 2.2, Seal of Command 1.9, Hammer of Justice 1.8, Swift Judgement 1.0, Holy Light 1.0, Templar's Bulwark 1.0, Repentance 0.9, Lay on Hands 0.7, Hammer of Wrath 0.4, Flash of Light 0.3, Divine Shield 0.1, Divine Protection 0.1, Blessing of Protection 0.1
+    seconds: controlled 1.0, casting 3.0, gcd 17.5, idle_swinging 40.8, idle_wanding 0.0, idle_far 0.0, idle_oom 1.1, idle_other 0.1, inactive 0.0
+    control taken (s): Disarm 12.8, Charge 1.0; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Repentance by Judgement 0.54, Repentance by Consecration 0.01
