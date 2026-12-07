@@ -1,0 +1,316 @@
+##### Frost lab
+
+=== mage vs druid: 120 duels, mage wins 51%, loses 49%, draws 0%; 33.0 s a duel
+  mage: 5403 damage a duel (164 a second), 0 healing, 20% health left, 9% mana left
+    damage: Frostbolt 1645, Arcane Explosion 991, Cone of Cold 931, Ice Lance 916, Fire Blast 660, Frost Nova 140, Wand 117, Scorch 2
+    casts: Arcane Explosion 3.5, Frostbolt 2.3, Blink 1.7, Cone of Cold 1.4, Frost Nova 1.4, Fire Blast 1.3, Wand 1.1, Mana Shield 1.0, Ice Lance 0.9, Counterspell 0.7, Ice Barrier 0.2, Cold Snap 0.2, Scorch 0.0
+    seconds: controlled 0.4, casting 9.4, gcd 14.5, idle_swinging 0.0, idle_wanding 1.3, idle_far 1.2, idle_oom 0.5, idle_other 3.6, inactive 0.0
+    control taken (s): Pounce 2.9; trinket 0.00, interrupted 0.00
+    WASTE control into immunity (a duel): Frostbite (DR) 0.02
+    WASTE own control broken (a duel): Frostbite by Frostbolt 0.45, Frostbite by Ice Lance 0.16, Frost Nova by Frostbolt 0.06, Frost Nova by Ice Lance 0.04, Frostbite by Wand 0.03, Frostbite by Fire Blast 0.02
+  druid: 2815 damage a duel (85 a second), 2002 healing, 22% health left, 44% mana left
+    damage: Rip 1123, Claw 526, Rake 487, Melee 424, Ferocious Bite 129, Pounce 125
+    healing: Swiftmend 1053, Rejuvenation 556, Regrowth 375, Healing Touch 18
+    casts: Melee 12.3, Cat Form 3.3, Claw 2.8, Rake 2.0, Rejuvenation 1.9, Feral Charge 1.3, Pounce 1.0, Dash 1.0, Swiftmend 0.9, Rip 0.9, Innervate 0.2, Regrowth 0.2, Ferocious Bite 0.2, Healing Touch 0.0
+    seconds: controlled 0.0, casting 0.8, gcd 15.9, idle_swinging 2.0, idle_wanding 0.0, idle_far 1.3, idle_oom 0.0, idle_other 12.5, inactive 0.0
+    control taken (s): Frost Nova 10.3, Frostbite 6.0, Improved Counterspell 2.6; trinket 0.00, interrupted 0.65
+
+=== mage vs shaman: 120 duels, mage wins 78%, loses 22%, draws 0%; 40.2 s a duel
+  mage: 5426 damage a duel (135 a second), 0 healing, 45% health left, 19% mana left
+    damage: Frostbolt 1293, Cone of Cold 1236, Fire Blast 1148, Ice Lance 620, Wand 377, Arcane Explosion 308, Frost Nova 178, Fireball 145, Scorch 110, Fireball burn 10
+    casts: Wand 3.3, Fire Blast 2.8, Cone of Cold 2.1, Frostbolt 1.9, Frost Nova 1.8, Arcane Explosion 1.1, Mana Shield 1.1, Counterspell 0.9, Ice Lance 0.9, Scorch 0.9, Blink 0.8, Ice Barrier 0.7, Fireball 0.2, Cold Snap 0.0, Polymorph 0.0
+    seconds: controlled 0.0, casting 10.9, gcd 14.9, idle_swinging 0.0, idle_wanding 1.3, idle_far 1.3, idle_oom 0.5, idle_other 6.4, inactive 0.0
+    control taken (s): none; trinket 0.38, interrupted 2.38
+    WASTE control into immunity (a duel): Frostbite (DR) 0.01
+    WASTE own control broken (a duel): Frost Nova by Frostbolt 0.42, Frostbite by Wand 0.27, Frostbite by Frostbolt 0.15, Frostbite by Ice Lance 0.09, Frost Nova by Ice Lance 0.07, Frost Nova by Wand 0.05
+  shaman: 1888 damage a duel (47 a second), 1198 healing, 7% health left, 43% mana left
+    damage: Earth Shock 907, Frost Shock 417, Windfury 242, Melee 179, Stormstrike 101, Lightning Bolt 43
+    healing: Lesser Healing Wave 1198
+    casts: Ghost Wolf 3.1, Earth Shock 2.4, Grounding Totem 1.5, Lesser Healing Wave 1.3, Melee 1.3, Purge 1.3, Lightning Shield 1.0, Searing Totem 1.0, Frost Shock 0.8, Stormstrike 0.8, Windfury 0.7, Lightning Bolt 0.1
+    seconds: controlled 0.1, casting 2.9, gcd 15.1, idle_swinging 0.7, idle_wanding 0.0, idle_far 0.8, idle_oom 0.2, idle_other 13.2, inactive 0.0
+    control taken (s): Frost Nova 13.9, Frostbite 3.7, Improved Counterspell 3.6, Polymorph 0.1; trinket 1.00, interrupted 0.89
+
+=== mage vs rogue: 120 duels, mage wins 54%, loses 46%, draws 0%; 33.5 s a duel
+  mage: 3673 damage a duel (110 a second), 0 healing, 26% health left, 17% mana left
+    damage: Cone of Cold 1152, Ice Lance 806, Frostbolt 625, Fire Blast 583, Arcane Explosion 302, Frost Nova 157, Wand 26, Fireball 16, Scorch 5, Fireball burn 1
+    casts: Blink 1.9, Cone of Cold 1.6, Mana Shield 1.6, Frost Nova 1.5, Fire Blast 1.1, Arcane Explosion 1.0, Frostbolt 0.9, Ice Lance 0.7, Ice Barrier 0.5, Wand 0.2, Cold Snap 0.1, Fireball 0.0, Scorch 0.0
+    seconds: controlled 10.3, casting 3.2, gcd 11.9, idle_swinging 0.0, idle_wanding 0.2, idle_far 0.2, idle_oom 0.1, idle_other 6.6, inactive 0.0
+    control taken (s): Sap 10.0, Kidney Shot 7.2, Cheap Shot 6.6, Blind 1.0, Gouge 0.1; trinket 0.42, interrupted 0.28
+    WASTE control into immunity (a duel): Frostbite (DR) 0.12
+    WASTE own control broken (a duel): Frost Nova by Ice Lance 0.12, Frost Nova by Cone of Cold 0.11, Frost Nova by Frostbolt 0.11, Frostbite by Cone of Cold 0.10, Frostbite by Wand 0.06, Frostbite by Ice Lance 0.05
+  rogue: 2589 damage a duel (77 a second), 0 healing, 16% health left
+    damage: Eviscerate 879, Garrote 465, Melee 339, Hemorrhage 282, Melee (off-hand) 177, Ambush 168, Instant Poison 161, Ghostly Strike 73, Kick 22, Shank 21
+    casts: Melee 8.8, Melee (off-hand) 8.7, Hemorrhage 2.6, Cheap Shot 2.2, Shank 1.8, Sprint 1.8, Vanish 1.6, Kidney Shot 1.5, Ghostly Strike 1.4, Premeditation 1.1, Sap 1.0, Garrote 0.9, Preparation 0.8, Cold Blood 0.7, Eviscerate 0.6, Ambush 0.4
+    seconds: controlled 0.0, casting 0.0, gcd 12.6, idle_swinging 3.9, idle_wanding 0.0, idle_far 0.6, idle_oom 0.0, idle_other 15.7, inactive 0.0
+    control taken (s): Frost Nova 11.5, Frostbite 4.9; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.02
+##### Frost src
+
+=== mage vs druid: 120 duels, mage wins 23%, loses 77%, draws 0%; 40.6 s a duel
+  mage: 5089 damage a duel (125 a second), 0 healing, 10% health left, 6% mana left
+    damage: Frostbolt 1386, Ice Lance 1231, Cone of Cold 809, Arcane Explosion 634, Fire Blast 625, Wand 218, Frost Nova 176, Scorch 10
+    casts: Wand 2.4, Arcane Explosion 2.3, Frostbolt 2.0, Frost Nova 1.7, Blink 1.7, Cone of Cold 1.3, Fire Blast 1.2, Ice Lance 1.1, Ice Block 1.0, Mana Shield 1.0, Counterspell 0.7, Cold Snap 0.6, Ice Barrier 0.2, Scorch 0.0, Polymorph 0.0, Evocation 0.0
+    seconds: controlled 0.4, casting 8.9, gcd 13.5, idle_swinging 0.0, idle_wanding 2.3, idle_far 1.3, idle_oom 1.0, idle_other 4.3, inactive 5.1
+    control taken (s): Pounce 2.9; trinket 0.00, interrupted 0.00
+    WASTE control into immunity (a duel): Frostbite (DR) 0.05
+    WASTE own control broken (a duel): Frostbite by Frostbolt 0.47, Frostbite by Ice Lance 0.22, Frost Nova by Ice Lance 0.08, Frost Nova by Wand 0.07, Frostbite by Wand 0.07, Frost Nova by Frostbolt 0.02
+  druid: 3282 damage a duel (81 a second), 2654 healing, 45% health left, 33% mana left
+    damage: Rip 1007, Melee 678, Claw 629, Rake 558, Ferocious Bite 274, Pounce 137
+    healing: Swiftmend 1302, Rejuvenation 867, Regrowth 484
+    casts: Melee 14.6, Cat Form 5.4, Claw 3.2, Rejuvenation 2.1, Rake 2.1, Feral Charge 1.7, Swiftmend 1.1, Pounce 1.0, Rip 0.9, Dash 0.9, Innervate 0.7, Ferocious Bite 0.3, Regrowth 0.2
+    seconds: controlled 0.0, casting 1.0, gcd 20.6, idle_swinging 1.8, idle_wanding 0.0, idle_far 1.3, idle_oom 0.1, idle_other 15.1, inactive 0.0
+    control taken (s): Frost Nova 12.8, Frostbite 6.7, Improved Counterspell 2.5, Polymorph 0.2; trinket 0.00, interrupted 0.63
+
+=== mage vs shaman: 120 duels, mage wins 48%, loses 52%, draws 0%; 39.5 s a duel
+  mage: 4522 damage a duel (114 a second), 0 healing, 23% health left, 8% mana left
+    damage: Cone of Cold 1074, Fire Blast 997, Frostbolt 843, Fireball 566, Ice Lance 549, Wand 195, Frost Nova 192, Fireball burn 48, Scorch 31, Arcane Explosion 27
+    casts: Wand 2.1, Fire Blast 2.0, Frost Nova 1.9, Cone of Cold 1.8, Frostbolt 1.3, Blink 1.1, Mana Shield 1.1, Fireball 0.9, Ice Lance 0.9, Counterspell 0.9, Scorch 0.7, Ice Block 0.6, Ice Barrier 0.3, Cold Snap 0.2, Arcane Explosion 0.1, Polymorph 0.0
+    seconds: controlled 0.0, casting 12.2, gcd 12.2, idle_swinging 0.0, idle_wanding 1.4, idle_far 1.0, idle_oom 0.3, idle_other 5.7, inactive 3.0
+    control taken (s): none; trinket 0.17, interrupted 2.39
+    WASTE own control broken (a duel): Frostbite by Wand 0.34, Frost Nova by Fire Blast 0.23, Frostbite by Fireball 0.14, Frost Nova by Frostbolt 0.12, Frost Nova by Ice Lance 0.10, Frost Nova by Wand 0.08
+  shaman: 2765 damage a duel (70 a second), 1366 healing, 30% health left, 40% mana left
+    damage: Earth Shock 933, Windfury 524, Frost Shock 462, Melee 360, Stormstrike 343, Lightning Bolt 142
+    healing: Lesser Healing Wave 791, Healing Wave 575
+    casts: Ghost Wolf 4.0, Melee 3.0, Earth Shock 2.4, Stormstrike 1.7, Windfury 1.7, Purge 1.2, Grounding Totem 1.1, Lightning Shield 1.0, Searing Totem 1.0, Lesser Healing Wave 0.9, Frost Shock 0.9, Healing Wave 0.4, Lightning Bolt 0.3
+    seconds: controlled 0.1, casting 3.4, gcd 17.2, idle_swinging 1.5, idle_wanding 0.0, idle_far 1.0, idle_oom 0.0, idle_other 11.2, inactive 0.0
+    control taken (s): Frost Nova 12.7, Frostbite 4.1, Improved Counterspell 3.4, Polymorph 0.1; trinket 1.00, interrupted 0.85
+    WASTE damage into immunity (a duel): Melee 0.49, Windfury 0.11
+
+=== mage vs rogue: 120 duels, mage wins 32%, loses 68%, draws 0%; 37.6 s a duel
+  mage: 3133 damage a duel (83 a second), 0 healing, 18% health left, 14% mana left
+    damage: Cone of Cold 1056, Ice Lance 745, Fire Blast 501, Frostbolt 373, Arcane Explosion 217, Frost Nova 156, Wand 65, Fireball 10, Scorch 9, Fireball burn 1
+    casts: Blink 1.8, Frost Nova 1.6, Cone of Cold 1.5, Mana Shield 1.4, Fire Blast 1.0, Arcane Explosion 0.8, Wand 0.8, Ice Lance 0.7, Ice Block 0.7, Frostbolt 0.6, Cold Snap 0.3, Ice Barrier 0.2, Scorch 0.0, Fireball 0.0
+    seconds: controlled 10.4, casting 2.2, gcd 10.5, idle_swinging 0.0, idle_wanding 0.7, idle_far 0.2, idle_oom 0.5, idle_other 6.3, inactive 5.1
+    control taken (s): Sap 10.0, Kidney Shot 7.3, Cheap Shot 6.6, Blind 1.2, Gouge 0.1; trinket 0.45, interrupted 0.17
+    WASTE control into immunity (a duel): Frostbite (DR) 0.08
+    WASTE own control broken (a duel): Frost Nova by Cone of Cold 0.15, Frost Nova by Wand 0.07, Frostbite by Wand 0.07, Frost Nova by Ice Lance 0.06, Frost Nova by Frostbolt 0.05, Frostbite by Cone of Cold 0.05
+  rogue: 2941 damage a duel (78 a second), 0 healing, 27% health left
+    damage: Eviscerate 979, Garrote 470, Melee 425, Hemorrhage 334, Melee (off-hand) 214, Ambush 206, Instant Poison 171, Ghostly Strike 103, Shank 21, Kick 14
+    casts: Melee 9.2, Melee (off-hand) 9.2, Hemorrhage 2.7, Cheap Shot 2.3, Sprint 1.7, Vanish 1.7, Shank 1.7, Kidney Shot 1.6, Ghostly Strike 1.5, Premeditation 1.1, Sap 1.0, Garrote 0.9, Eviscerate 0.8, Preparation 0.8, Cold Blood 0.7, Ambush 0.4
+    seconds: controlled 0.0, casting 0.0, gcd 12.7, idle_swinging 3.7, idle_wanding 0.0, idle_far 0.3, idle_oom 0.0, idle_other 20.1, inactive 0.0
+    control taken (s): Frost Nova 11.0, Frostbite 5.3; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.03
+##### Fire lab
+
+=== mage vs warrior: 120 duels, mage wins 89%, loses 11%, draws 0%; 25.1 s a duel
+  mage: 4810 damage a duel (192 a second), 0 healing, 64% health left, 6% mana left
+    damage: Fire Blast 1786, Pyroblast 634, Cone of Cold 593, Arcane Explosion 495, Fireball 393, Ignite 374, Scorch 206, Frost Nova 98, Wand 91, Blast Wave 43
+    casts: Fire Blast 2.9, Arcane Explosion 1.8, Cone of Cold 1.5, Blink 1.3, Frost Nova 1.2, Mana Shield 1.1, Wand 1.0, Pyroblast 0.7, Scorch 0.7, Fireball 0.6, Blast Wave 0.1, Frostbolt 0.0, Ice Lance 0.0
+    seconds: controlled 1.7, casting 4.4, gcd 11.0, idle_swinging 0.0, idle_wanding 0.6, idle_far 0.1, idle_oom 1.6, idle_other 3.6, inactive 0.0
+    control taken (s): Intercept 2.5, Charge 0.5, Improved Hamstring 0.2; trinket 0.33, interrupted 0.15
+    WASTE own control broken (a duel): Frost Nova by Wand 0.10, Frostbite by Fireball 0.07, Frostbite by Wand 0.07, Frost Nova by Ignite 0.04, Frost Nova by Fireball burn 0.04, Frostbite by Scorch 0.04
+  warrior: 1230 damage a duel (49 a second), 0 healing, 1% health left
+    damage: Mortal Strike 525, Melee 495, Deep Wounds 88, Execute 37, Slam 33, Overpower 16, Intercept 15, Pummel 10, Hamstring 9
+    casts: Piercing Howl 2.9, Melee 2.6, Intercept 2.3, Hamstring 1.4, Berserker Stance 1.4, Battle Stance 1.3, Bloodrage 1.0, Mortal Strike 1.0, Reckless Swings 0.9, Charge 0.5, Pummel 0.2, Slam 0.1, Overpower 0.1, Execute 0.1, Recklessness 0.0
+    seconds: controlled 0.7, casting 0.0, gcd 6.7, idle_swinging 1.0, idle_wanding 0.0, idle_far 0.1, idle_oom 0.0, idle_other 16.3, inactive 0.0
+    control taken (s): Frost Nova 9.6, Frostbite 2.4, Impact 0.9; trinket 1.00, interrupted 0.00
+
+=== mage vs shaman: 120 duels, mage wins 47%, loses 53%, draws 0%; 25.6 s a duel
+  mage: 4007 damage a duel (157 a second), 0 healing, 19% health left, 7% mana left
+    damage: Fire Blast 1734, Cone of Cold 501, Pyroblast 421, Ignite 367, Scorch 249, Fireball 163, Frostbolt 127, Wand 105, Frost Nova 100, Blast Wave 92
+    casts: Fire Blast 3.1, Mana Shield 1.5, Cone of Cold 1.3, Frost Nova 1.2, Wand 1.2, Scorch 1.1, Blink 1.1, Pyroblast 0.7, Counterspell 0.5, Frostbolt 0.5, Ice Lance 0.3, Arcane Explosion 0.3, Fireball 0.3, Blast Wave 0.1, Polymorph 0.1
+    seconds: controlled 0.0, casting 6.9, gcd 11.9, idle_swinging 0.0, idle_wanding 0.8, idle_far 0.5, idle_oom 0.3, idle_other 3.0, inactive 0.0
+    control taken (s): none; trinket 0.16, interrupted 1.55
+    WASTE own control broken (a duel): Frost Nova by Ignite 0.21, Frost Nova by Wand 0.11, Frostbite by Wand 0.11, Frostbite by Scorch 0.07, Frost Nova by Fireball burn 0.05, Polymorph by Fireball 0.05
+  shaman: 2925 damage a duel (114 a second), 238 healing, 16% health left, 61% mana left
+    damage: Earth Shock 1161, Windfury 564, Frost Shock 434, Melee 359, Stormstrike 252, Lightning Bolt 155
+    healing: Lesser Healing Wave 238
+    casts: Ghost Wolf 3.2, Melee 2.7, Earth Shock 1.7, Windfury 1.6, Stormstrike 1.6, Grounding Totem 1.2, Lightning Shield 1.0, Searing Totem 1.0, Frost Shock 0.8, Lightning Bolt 0.3, Lesser Healing Wave 0.3
+    seconds: controlled 1.2, casting 1.0, gcd 12.7, idle_swinging 0.6, idle_wanding 0.0, idle_far 0.5, idle_oom 0.0, idle_other 5.3, inactive 0.0
+    control taken (s): Frost Nova 9.8, Frostbite 2.4, Impact 0.7, Polymorph 0.7; trinket 0.98, interrupted 0.47
+
+=== mage vs rogue: 120 duels, mage wins 30%, loses 70%, draws 0%; 31.4 s a duel
+  mage: 2856 damage a duel (91 a second), 0 healing, 18% health left, 13% mana left
+    damage: Fire Blast 914, Cone of Cold 551, Fireball 291, Blast Wave 259, Pyroblast 200, Ignite 187, Scorch 108, Frost Nova 100, Wand 85, Frostbolt 66
+    casts: Mana Shield 1.7, Blink 1.7, Fire Blast 1.5, Cone of Cold 1.4, Frost Nova 1.2, Wand 0.9, Blast Wave 0.5, Fireball 0.4, Scorch 0.4, Pyroblast 0.2, Arcane Explosion 0.2, Frostbolt 0.1, Ice Lance 0.0
+    seconds: controlled 9.0, casting 3.4, gcd 9.9, idle_swinging 0.0, idle_wanding 0.6, idle_far 0.2, idle_oom 0.6, idle_other 5.9, inactive 0.0
+    control taken (s): Sap 10.0, Kidney Shot 6.4, Cheap Shot 6.0, Blind 0.2, Gouge 0.1; trinket 0.52, interrupted 0.37
+    WASTE control into immunity (a duel): Frostbite (DR) 0.04
+    WASTE own control broken (a duel): Frost Nova by Cone of Cold 0.20, Frostbite by Cone of Cold 0.07, Frostbite by Frost Nova 0.03, Frostbite by Wand 0.03, Frost Nova by Ignite 0.01, Frost Nova by Pyroblast 0.01
+  rogue: 3041 damage a duel (97 a second), 0 healing, 33% health left
+    damage: Eviscerate 769, Garrote 548, Melee 443, Hemorrhage 395, Melee (off-hand) 241, Ghostly Strike 232, Instant Poison 199, Ambush 160, Shank 25, Kick 25
+    casts: Melee 7.8, Melee (off-hand) 7.7, Hemorrhage 2.2, Cheap Shot 2.1, Shank 1.5, Sprint 1.5, Vanish 1.4, Kidney Shot 1.3, Ghostly Strike 1.2, Premeditation 1.0, Sap 1.0, Garrote 0.8, Cold Blood 0.7, Eviscerate 0.6, Preparation 0.5, Kick 0.4
+    seconds: controlled 0.5, casting 0.0, gcd 11.0, idle_swinging 3.4, idle_wanding 0.0, idle_far 0.3, idle_oom 0.0, idle_other 15.6, inactive 0.0
+    control taken (s): Frost Nova 10.9, Frostbite 3.5, Impact 0.5; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.03
+
+=== mage vs druid: 120 duels, mage wins 34%, loses 66%, draws 0%; 37.8 s a duel
+  mage: 5447 damage a duel (144 a second), 0 healing, 24% health left, 3% mana left
+    damage: Fire Blast 1279, Arcane Explosion 636, Cone of Cold 558, Scorch 537, Pyroblast 522, Wand 511, Fireball 457, Ignite 440, Blast Wave 227, Frost Nova 124
+    casts: Wand 5.6, Arcane Explosion 2.3, Fire Blast 2.2, Scorch 1.8, Frost Nova 1.5, Cone of Cold 1.5, Blink 1.2, Mana Shield 1.0, Fireball 0.7, Pyroblast 0.6, Blast Wave 0.4, Counterspell 0.3, Ice Lance 0.1
+    seconds: controlled 0.4, casting 6.4, gcd 13.1, idle_swinging 0.0, idle_wanding 3.2, idle_far 0.8, idle_oom 1.6, idle_other 3.8, inactive 0.0
+    control taken (s): Pounce 2.9; trinket 0.00, interrupted 0.00
+    WASTE control into immunity (a duel): Frostbite (DR) 0.03, Frost Nova (DR) 0.01
+    WASTE own control broken (a duel): Frostbite by Fireball 0.20, Frostbite by Scorch 0.19, Frost Nova by Wand 0.13, Frostbite by Wand 0.10, Frost Nova by Scorch 0.07, Frostbite by Pyroblast 0.06
+  druid: 2730 damage a duel (72 a second), 2587 healing, 33% health left, 29% mana left
+    damage: Rake 671, Melee 616, Ferocious Bite 608, Claw 401, Rip 269, Pounce 165
+    healing: Swiftmend 1320, Rejuvenation 814, Regrowth 452
+    casts: Melee 11.0, Cat Form 5.3, Rejuvenation 2.3, Rake 2.1, Feral Charge 1.6, Claw 1.2, Swiftmend 1.2, Pounce 1.0, Dash 0.9, Innervate 0.8, Ferocious Bite 0.5, Regrowth 0.2, Rip 0.2
+    seconds: controlled 1.0, casting 1.1, gcd 18.3, idle_swinging 0.4, idle_wanding 0.0, idle_far 0.8, idle_oom 0.1, idle_other 15.5, inactive 0.0
+    control taken (s): Frost Nova 11.9, Frostbite 5.4, Impact 1.0; trinket 0.00, interrupted 0.33
+##### Fire src
+
+=== mage vs warrior: 120 duels, mage wins 33%, loses 67%, draws 0%; 30.1 s a duel
+  mage: 4468 damage a duel (148 a second), 0 healing, 15% health left, 9% mana left
+    damage: Fire Blast 1259, Fireball 935, Cone of Cold 614, Frostbolt 419, Scorch 346, Pyroblast 204, Arcane Explosion 199, Ignite 174, Frost Nova 130, Fireball burn 86
+    casts: Fire Blast 2.2, Blink 2.0, Cone of Cold 1.5, Fireball 1.5, Frost Nova 1.5, Scorch 1.2, Mana Shield 1.2, Frostbolt 0.8, Wand 0.7, Arcane Explosion 0.7, Polymorph 0.5, Pyroblast 0.3
+    seconds: controlled 1.7, casting 10.5, gcd 12.0, idle_swinging 0.0, idle_wanding 0.0, idle_far 1.0, idle_oom 0.2, idle_other 3.1, inactive 0.0
+    control taken (s): Intercept 2.9, Charge 0.5, Improved Hamstring 0.2; trinket 0.54, interrupted 0.90
+    WASTE own control broken (a duel): Frost Nova by Fireball burn 0.17, Frost Nova by Fireball 0.09, Polymorph by Fireball 0.06, Frost Nova by Ignite 0.06, Frost Nova by Pyroblast burn 0.03, Frost Nova by Scorch 0.03
+  warrior: 3216 damage a duel (107 a second), 0 healing, 16% health left
+    damage: Melee 1307, Mortal Strike 933, Execute 462, Deep Wounds 147, Overpower 141, Slam 70, Hamstring 63, Pummel 55, Intercept 27, Heroic Strike 12
+    casts: Melee 4.9, Hamstring 3.5, Berserker Stance 2.6, Intercept 2.6, Battle Stance 2.3, Piercing Howl 2.0, Mortal Strike 1.7, Pummel 1.0, Bloodrage 1.0, Reckless Swings 1.0, Charge 0.5, Overpower 0.5, Recklessness 0.4, Execute 0.4, Slam 0.2, Battle Shout 0.0
+    seconds: controlled 5.9, casting 0.0, gcd 10.1, idle_swinging 3.1, idle_wanding 0.0, idle_far 0.5, idle_oom 0.0, idle_other 10.1, inactive 0.0
+    control taken (s): Frost Nova 11.2, Polymorph 5.0, Impact 1.0; trinket 0.92, interrupted 0.00
+
+=== mage vs shaman: 120 duels, mage wins 30%, loses 70%, draws 0%; 22.5 s a duel
+  mage: 3824 damage a duel (170 a second), 0 healing, 10% health left, 8% mana left
+    damage: Fire Blast 1658, Frostbolt 572, Cone of Cold 473, Arcane Explosion 332, Pyroblast 313, Ignite 153, Wand 134, Frost Nova 84, Scorch 67, Fireball 22
+    casts: Fire Blast 3.3, Mana Shield 1.7, Wand 1.5, Cone of Cold 1.3, Arcane Explosion 1.2, Frostbolt 1.1, Blink 1.1, Frost Nova 1.0, Scorch 0.6, Pyroblast 0.5, Counterspell 0.4, Polymorph 0.1, Fireball 0.0
+    seconds: controlled 0.0, casting 3.2, gcd 14.6, idle_swinging 0.0, idle_wanding 0.1, idle_far 0.1, idle_oom 0.4, idle_other 1.8, inactive 0.0
+    control taken (s): none; trinket 0.12, interrupted 1.20
+    WASTE own control broken (a duel): Polymorph by Pyroblast burn 0.04, Polymorph by Scorch 0.01
+  shaman: 3281 damage a duel (146 a second), 406 healing, 23% health left, 58% mana left
+    damage: Earth Shock 967, Frost Shock 760, Windfury 624, Melee 492, Stormstrike 318, Lightning Bolt 119
+    healing: Lesser Healing Wave 406
+    casts: Melee 3.8, Ghost Wolf 2.8, Windfury 1.7, Earth Shock 1.4, Frost Shock 1.4, Stormstrike 1.4, Lightning Shield 1.0, Searing Totem 1.0, Grounding Totem 1.0, Lesser Healing Wave 0.5, Lightning Bolt 0.2
+    seconds: controlled 0.9, casting 1.2, gcd 11.5, idle_swinging 1.9, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 4.2, inactive 0.0
+    control taken (s): Frost Nova 8.2, Improved Counterspell 1.8, Impact 0.7, Polymorph 0.5; trinket 1.00, interrupted 0.44
+
+=== mage vs rogue: 120 duels, mage wins 8%, loses 92%, draws 0%; 27.9 s a duel
+  mage: 1883 damage a duel (68 a second), 0 healing, 3% health left, 26% mana left
+    damage: Fire Blast 783, Cone of Cold 510, Arcane Explosion 141, Fireball 100, Frost Nova 99, Scorch 67, Frostbolt 62, Pyroblast 46, Ignite 41, Wand 25
+    casts: Mana Shield 1.6, Blink 1.6, Fire Blast 1.4, Cone of Cold 1.4, Frost Nova 1.2, Polymorph 1.0, Arcane Explosion 0.5, Wand 0.3, Scorch 0.3, Fireball 0.2, Frostbolt 0.1, Pyroblast 0.1
+    seconds: controlled 9.2, casting 2.6, gcd 10.4, idle_swinging 0.0, idle_wanding 0.1, idle_far 0.0, idle_oom 0.1, idle_other 4.7, inactive 0.0
+    control taken (s): Sap 10.0, Kidney Shot 6.3, Cheap Shot 6.0, Blind 0.4, Gouge 0.4; trinket 0.10, interrupted 0.36
+    WASTE own control broken (a duel): Frost Nova by Fireball burn 0.03, Frost Nova by Scorch 0.02, Frost Nova by Fireball 0.01
+  rogue: 3541 damage a duel (127 a second), 0 healing, 55% health left
+    damage: Eviscerate 1456, Hemorrhage 483, Melee 471, Garrote 420, Melee (off-hand) 245, Ghostly Strike 213, Instant Poison 202, Shank 22, Kick 22, Gouge 7
+    casts: Melee 7.9, Melee (off-hand) 7.9, Hemorrhage 2.7, Cheap Shot 2.1, Shank 1.6, Sprint 1.2, Kidney Shot 1.2, Ghostly Strike 1.1, Vanish 1.1, Eviscerate 1.1, Premeditation 1.0, Sap 1.0, Cold Blood 0.9, Garrote 0.9, Kick 0.4, Preparation 0.2
+    seconds: controlled 0.4, casting 0.0, gcd 10.9, idle_swinging 4.3, idle_wanding 0.0, idle_far 0.1, idle_oom 0.0, idle_other 11.5, inactive 0.0
+    control taken (s): Polymorph 10.0, Frost Nova 9.6, Impact 0.4; trinket 1.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.04
+
+=== mage vs druid: 120 duels, mage wins 37%, loses 63%, draws 0%; 29.3 s a duel
+  mage: 4821 damage a duel (165 a second), 0 healing, 23% health left, 8% mana left
+    damage: Fire Blast 1373, Fireball 852, Scorch 630, Arcane Explosion 490, Cone of Cold 446, Pyroblast 393, Ignite 198, Wand 193, Frost Nova 95, Pyroblast burn 86
+    casts: Fire Blast 2.5, Scorch 2.3, Wand 2.1, Arcane Explosion 1.8, Fireball 1.4, Mana Shield 1.2, Cone of Cold 1.2, Blink 1.2, Frost Nova 1.2, Counterspell 0.6, Pyroblast 0.5, Polymorph 0.0
+    seconds: controlled 0.4, casting 7.4, gcd 12.9, idle_swinging 0.0, idle_wanding 0.5, idle_far 0.5, idle_oom 0.6, idle_other 3.5, inactive 0.0
+    control taken (s): Pounce 2.9; trinket 0.00, interrupted 0.00
+    WASTE control into immunity (a duel): Impact (DR) 0.01
+    WASTE own control broken (a duel): Frost Nova by Scorch 0.04, Frost Nova by Pyroblast burn 0.01, Frost Nova by Wand 0.01, Frost Nova by Fireball burn 0.01
+  druid: 2702 damage a duel (92 a second), 1800 healing, 29% health left, 54% mana left
+    damage: Claw 775, Melee 562, Rip 520, Rake 476, Ferocious Bite 209, Pounce 160
+    healing: Swiftmend 1070, Rejuvenation 448, Regrowth 282
+    casts: Melee 10.7, Cat Form 2.4, Claw 2.4, Rake 1.6, Rejuvenation 1.5, Feral Charge 1.2, Pounce 1.0, Swiftmend 0.9, Dash 0.5, Rip 0.5, Ferocious Bite 0.2, Regrowth 0.2, Innervate 0.1
+    seconds: controlled 1.1, casting 1.1, gcd 12.5, idle_swinging 2.3, idle_wanding 0.0, idle_far 0.6, idle_oom 0.0, idle_other 11.3, inactive 0.0
+    control taken (s): Frost Nova 9.4, Improved Counterspell 2.4, Impact 1.2, Polymorph 0.2; trinket 0.00, interrupted 0.59
+##### Arcane lab
+
+=== mage vs shaman: 120 duels, mage wins 61%, loses 39%, draws 0%; 22.5 s a duel
+  mage: 4579 damage a duel (204 a second), 0 healing, 32% health left, 18% mana left
+    damage: Fire Blast 1763, Frostbolt 1361, Cone of Cold 509, Arcane Explosion 266, Arcane Wrath 249, Arcane Blast 164, Frost Nova 113, Arcane Missiles 90, Scorch 35, Wand 28
+    casts: Fire Blast 2.6, Frostbolt 2.0, Mana Shield 1.4, Cone of Cold 1.1, Frost Nova 1.0, Blink 1.0, Counterspell 0.9, Arcane Explosion 0.7, Arcane Blast 0.5, Scorch 0.3, Wand 0.3, Polymorph 0.2, Arcane Wrath 0.2, Arcane Missiles 0.1, Ice Lance 0.0
+    seconds: controlled 0.0, casting 7.0, gcd 11.0, idle_swinging 0.0, idle_wanding 1.3, idle_far 0.2, idle_oom 0.1, idle_other 1.5, inactive 0.0
+    control taken (s): none; trinket 0.13, interrupted 1.48
+    WASTE own control broken (a duel): Polymorph by Arcane Wrath 0.22, Frost Nova by Arcane Blast 0.10, Frostbite by Arcane Blast 0.04, Frost Nova by Fire Blast 0.03, Frostbite by Arcane Missiles 0.03, Polymorph by Scorch 0.02
+  shaman: 2384 damage a duel (106 a second), 119 healing, 16% health left, 63% mana left
+    damage: Earth Shock 992, Frost Shock 520, Windfury 367, Melee 206, Stormstrike 187, Lightning Bolt 112
+    healing: Lesser Healing Wave 119
+    casts: Ghost Wolf 3.2, Melee 2.1, Earth Shock 1.5, Stormstrike 1.3, Windfury 1.2, Lightning Shield 1.0, Searing Totem 1.0, Frost Shock 0.9, Grounding Totem 0.7, Lightning Bolt 0.2, Lesser Healing Wave 0.1
+    seconds: controlled 1.8, casting 0.8, gcd 12.2, idle_swinging 0.2, idle_wanding 0.0, idle_far 0.1, idle_oom 0.0, idle_other 5.8, inactive 0.0
+    control taken (s): Frost Nova 8.2, Polymorph 2.4, Frostbite 1.2; trinket 1.00, interrupted 0.87
+
+=== mage vs warrior: 120 duels, mage wins 70%, loses 30%, draws 0%; 35.2 s a duel
+  mage: 5130 damage a duel (146 a second), 0 healing, 48% health left, 16% mana left
+    damage: Fire Blast 1749, Arcane Blast 958, Cone of Cold 716, Frostbolt 486, Arcane Wrath 280, Arcane Explosion 235, Scorch 197, Wand 182, Frost Nova 157, Arcane Missiles 87
+    casts: Fire Blast 2.5, Arcane Blast 2.3, Blink 1.7, Wand 1.6, Cone of Cold 1.5, Frost Nova 1.5, Mana Shield 1.1, Frostbolt 0.7, Arcane Explosion 0.7, Scorch 0.6, Polymorph 0.4, Arcane Wrath 0.2, Arcane Missiles 0.1, Ice Lance 0.1, Fireball 0.0
+    seconds: controlled 2.2, casting 6.2, gcd 11.3, idle_swinging 0.0, idle_wanding 1.3, idle_far 1.4, idle_oom 0.6, idle_other 8.6, inactive 0.0
+    control taken (s): Intercept 3.4, Charge 0.5, Improved Hamstring 0.2; trinket 0.55, interrupted 0.17
+    WASTE own control broken (a duel): Frost Nova by Arcane Blast 0.62, Polymorph by Arcane Blast 0.37, Frostbite by Ice Lance 0.07, Frost Nova by Arcane Wrath 0.06, Frostbite by Arcane Missiles 0.05, Frost Nova by Scorch 0.04
+  warrior: 1855 damage a duel (53 a second), 0 healing, 7% health left
+    damage: Melee 715, Mortal Strike 654, Execute 159, Deep Wounds 151, Slam 45, Intercept 39, Overpower 37, Hamstring 25, Heroic Strike 15, Pummel 9
+    casts: Melee 3.6, Intercept 3.0, Piercing Howl 2.9, Hamstring 2.2, Berserker Stance 1.8, Battle Stance 1.6, Mortal Strike 1.2, Bloodrage 1.0, Reckless Swings 0.9, Charge 0.5, Recklessness 0.2, Pummel 0.2, Execute 0.1, Overpower 0.1, Slam 0.1, Heroic Strike 0.0
+    seconds: controlled 4.3, casting 0.0, gcd 8.1, idle_swinging 1.5, idle_wanding 0.0, idle_far 1.8, idle_oom 0.0, idle_other 19.2, inactive 0.0
+    control taken (s): Frost Nova 11.5, Polymorph 4.3, Frostbite 1.6; trinket 1.00, interrupted 0.00
+
+=== mage vs hunter: 120 duels, mage wins 19%, loses 81%, draws 0%; 10.5 s a duel
+  mage: 3684 damage a duel (351 a second), 0 healing, 5% health left, 20% mana left
+    damage: Fire Blast 1289, Arcane Wrath 1270, Arcane Blast 850, Arcane Missiles 267, Frostbolt 6, Wand 1
+    casts: Mana Shield 2.6, Arcane Blast 1.8, Fire Blast 1.7, Arcane Wrath 1.0, Arcane Missiles 0.2, Wand 0.0, Frostbolt 0.0
+    seconds: controlled 0.0, casting 4.1, gcd 6.0, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Frostbite by Arcane Blast 0.21, Frostbite by Fire Blast 0.04, Frostbite by Arcane Missiles 0.02
+  hunter: 3406 damage a duel (325 a second), 0 healing, 19% health left, 71% mana left
+    damage: Auto Shot 1286, Arcane Shot 968, Multi-Shot 616, Serpent Sting 536
+    casts: Auto Shot 6.0, Arcane Shot 1.9, Multi-Shot 1.5, Serpent Sting 1.1, Hunter's Mark 1.0
+    seconds: controlled 0.0, casting 0.0, gcd 7.2, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.0, inactive 0.0
+    control taken (s): Frostbite 1.7; trinket 0.00, interrupted 0.00
+
+=== mage vs rogue: 120 duels, mage wins 12%, loses 88%, draws 0%; 29.0 s a duel
+  mage: 2192 damage a duel (76 a second), 0 healing, 6% health left, 29% mana left
+    damage: Fire Blast 899, Cone of Cold 595, Arcane Blast 156, Arcane Explosion 148, Arcane Wrath 147, Frost Nova 131, Ice Lance 33, Wand 31, Arcane Missiles 29, Scorch 10
+    casts: Mana Shield 1.8, Blink 1.6, Fire Blast 1.5, Cone of Cold 1.5, Frost Nova 1.2, Polymorph 1.0, Arcane Explosion 0.5, Arcane Blast 0.4, Wand 0.3, Arcane Wrath 0.2, Arcane Missiles 0.1, Ice Lance 0.0, Scorch 0.0, Frostbolt 0.0, Fireball 0.0
+    seconds: controlled 9.8, casting 1.7, gcd 10.7, idle_swinging 0.0, idle_wanding 0.5, idle_far 0.1, idle_oom 0.0, idle_other 4.9, inactive 0.0
+    control taken (s): Sap 10.0, Kidney Shot 6.8, Cheap Shot 6.4, Blind 1.5, Gouge 0.1; trinket 0.19, interrupted 0.17
+    WASTE own control broken (a duel): Frost Nova by Cone of Cold 0.06, Frost Nova by Ice Lance 0.03, Frost Nova by Arcane Blast 0.03, Frost Nova by Arcane Wrath 0.03, Frostbite by Fire Blast 0.01, Frostbite by Wand 0.01
+  rogue: 3416 damage a duel (118 a second), 0 healing, 48% health left
+    damage: Eviscerate 1360, Hemorrhage 472, Melee 452, Garrote 413, Melee (off-hand) 223, Ghostly Strike 206, Instant Poison 204, Ambush 56, Shank 19, Kick 10
+    casts: Melee 7.9, Melee (off-hand) 7.8, Hemorrhage 2.6, Cheap Shot 2.2, Shank 1.6, Sprint 1.4, Kidney Shot 1.3, Vanish 1.3, Ghostly Strike 1.2, Premeditation 1.1, Sap 1.0, Eviscerate 0.9, Cold Blood 0.9, Garrote 0.9, Preparation 0.4, Kick 0.2
+    seconds: controlled 0.0, casting 0.0, gcd 11.2, idle_swinging 4.4, idle_wanding 0.0, idle_far 0.2, idle_oom 0.0, idle_other 12.5, inactive 0.0
+    control taken (s): Frost Nova 10.3, Polymorph 9.7, Frostbite 1.7; trinket 0.97, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.01
+##### Arcane src
+
+=== mage vs shaman: 120 duels, mage wins 47%, loses 53%, draws 0%; 19.3 s a duel
+  mage: 4072 damage a duel (211 a second), 0 healing, 22% health left, 16% mana left
+    damage: Fire Blast 1534, Frostbolt 1195, Cone of Cold 507, Arcane Missiles 387, Ignite 127, Arcane Explosion 126, Frost Nova 104, Arcane Blast 45, Arcane Wrath 29, Wand 18
+    casts: Fire Blast 2.3, Frostbolt 1.8, Mana Shield 1.3, Cone of Cold 1.1, Frost Nova 1.0, Blink 1.0, Arcane Missiles 0.8, Counterspell 0.7, Arcane Explosion 0.4, Wand 0.2, Arcane Blast 0.2, Polymorph 0.1, Scorch 0.1, Arcane Wrath 0.0
+    seconds: controlled 0.0, casting 6.7, gcd 10.5, idle_swinging 0.0, idle_wanding 0.2, idle_far 0.1, idle_oom 0.0, idle_other 0.9, inactive 0.0
+    control taken (s): none; trinket 0.04, interrupted 1.63
+    WASTE own control broken (a duel): Polymorph by Fire Blast 0.09, Polymorph by Arcane Blast 0.02, Frost Nova by Ignite 0.01
+  shaman: 2792 damage a duel (145 a second), 170 healing, 15% health left, 66% mana left
+    damage: Earth Shock 1123, Melee 546, Windfury 542, Frost Shock 338, Stormstrike 218, Lightning Bolt 25
+    healing: Lesser Healing Wave 170
+    casts: Melee 3.1, Ghost Wolf 2.2, Earth Shock 1.7, Windfury 1.5, Stormstrike 1.3, Lightning Shield 1.0, Searing Totem 1.0, Grounding Totem 0.7, Frost Shock 0.6, Lesser Healing Wave 0.2, Lightning Bolt 0.1
+    seconds: controlled 0.9, casting 0.7, gcd 10.0, idle_swinging 1.6, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 2.9, inactive 0.0
+    control taken (s): Frost Nova 7.6, Improved Counterspell 2.6, Polymorph 1.1, Impact 0.4; trinket 0.94, interrupted 0.65
+
+=== mage vs warrior: 120 duels, mage wins 47%, loses 53%, draws 0%; 25.2 s a duel
+  mage: 4545 damage a duel (180 a second), 0 healing, 21% health left, 12% mana left
+    damage: Fire Blast 1516, Cone of Cold 755, Arcane Blast 741, Arcane Missiles 507, Frostbolt 383, Arcane Explosion 185, Frost Nova 149, Wand 132, Ignite 112, Arcane Wrath 43
+    casts: Fire Blast 2.3, Arcane Blast 1.9, Blink 1.6, Cone of Cold 1.5, Frost Nova 1.4, Wand 1.3, Mana Shield 1.1, Arcane Missiles 0.6, Frostbolt 0.6, Arcane Explosion 0.5, Polymorph 0.5, Scorch 0.1, Arcane Wrath 0.0
+    seconds: controlled 1.6, casting 5.1, gcd 11.3, idle_swinging 0.0, idle_wanding 0.2, idle_far 1.6, idle_oom 0.1, idle_other 2.9, inactive 0.0
+    control taken (s): Intercept 2.8, Charge 0.5, Improved Hamstring 0.2; trinket 0.53, interrupted 0.72
+    WASTE own control broken (a duel): Polymorph by Arcane Blast 0.37, Frost Nova by Fire Blast 0.17, Frost Nova by Arcane Missiles 0.06, Frost Nova by Ignite 0.06, Frost Nova by Arcane Wrath 0.03, Frost Nova by Wand 0.03
+  warrior: 3033 damage a duel (120 a second), 0 healing, 16% health left
+    damage: Melee 1073, Mortal Strike 1019, Execute 419, Slam 156, Deep Wounds 129, Overpower 108, Pummel 49, Hamstring 43, Intercept 31, Heroic Strike 6
+    casts: Melee 4.3, Hamstring 2.8, Intercept 2.6, Berserker Stance 2.3, Battle Stance 1.9, Mortal Strike 1.8, Piercing Howl 1.8, Bloodrage 1.0, Reckless Swings 1.0, Pummel 0.8, Charge 0.5, Overpower 0.4, Slam 0.4, Recklessness 0.3, Execute 0.3, Battle Shout 0.0
+    seconds: controlled 5.2, casting 0.0, gcd 9.0, idle_swinging 2.6, idle_wanding 0.0, idle_far 0.7, idle_oom 0.0, idle_other 7.3, inactive 0.0
+    control taken (s): Frost Nova 10.4, Polymorph 4.8, Impact 0.5; trinket 0.94, interrupted 0.00
+
+=== mage vs hunter: 120 duels, mage wins 17%, loses 82%, draws 1%; 10.2 s a duel
+  mage: 3547 damage a duel (346 a second), 0 healing, 4% health left, 22% mana left
+    damage: Fire Blast 1474, Arcane Wrath 1223, Arcane Blast 609, Arcane Missiles 126, Ignite 114, Wand 1
+    casts: Mana Shield 2.3, Fire Blast 2.0, Arcane Blast 1.4, Arcane Wrath 1.0, Arcane Missiles 0.2, Wand 0.0
+    seconds: controlled 0.0, casting 3.8, gcd 6.1, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+  hunter: 3428 damage a duel (335 a second), 0 healing, 22% health left, 73% mana left
+    damage: Auto Shot 1357, Arcane Shot 1032, Multi-Shot 528, Serpent Sting 511
+    casts: Auto Shot 5.8, Arcane Shot 1.9, Multi-Shot 1.3, Serpent Sting 1.0, Hunter's Mark 1.0
+    seconds: controlled 0.3, casting 0.0, gcd 6.9, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 2.8, inactive 0.0
+    control taken (s): Impact 0.3; trinket 0.00, interrupted 0.00
+
+=== mage vs rogue: 120 duels, mage wins 3%, loses 97%, draws 0%; 26.0 s a duel
+  mage: 1918 damage a duel (74 a second), 0 healing, 1% health left, 28% mana left
+    damage: Fire Blast 815, Cone of Cold 528, Arcane Explosion 190, Arcane Blast 161, Frost Nova 118, Ignite 42, Arcane Missiles 35, Wand 23, Scorch 6
+    casts: Mana Shield 1.6, Fire Blast 1.5, Blink 1.4, Cone of Cold 1.3, Frost Nova 1.1, Polymorph 1.0, Arcane Explosion 0.6, Arcane Blast 0.5, Wand 0.2, Arcane Missiles 0.1, Scorch 0.0
+    seconds: controlled 8.9, casting 1.3, gcd 10.2, idle_swinging 0.0, idle_wanding 0.2, idle_far 0.1, idle_oom 0.1, idle_other 4.3, inactive 0.0
+    control taken (s): Sap 10.0, Cheap Shot 5.9, Kidney Shot 5.9, Blind 0.5, Gouge 0.2; trinket 0.07, interrupted 0.23
+    WASTE own control broken (a duel): Frost Nova by Arcane Blast 0.01
+  rogue: 3582 damage a duel (138 a second), 0 healing, 54% health left
+    damage: Eviscerate 1606, Hemorrhage 480, Melee 440, Garrote 392, Melee (off-hand) 231, Instant Poison 198, Ghostly Strike 198, Shank 20, Kick 13, Gouge 3
+    casts: Melee 7.6, Melee (off-hand) 7.6, Hemorrhage 2.6, Cheap Shot 2.0, Shank 1.5, Sprint 1.1, Eviscerate 1.1, Ghostly Strike 1.1, Kidney Shot 1.1, Vanish 1.1, Premeditation 1.0, Sap 1.0, Cold Blood 1.0, Garrote 0.9, Kick 0.2, Preparation 0.1
+    seconds: controlled 0.3, casting 0.0, gcd 10.5, idle_swinging 4.3, idle_wanding 0.0, idle_far 0.1, idle_oom 0.0, idle_other 10.1, inactive 0.0
+    control taken (s): Polymorph 9.8, Frost Nova 8.8, Impact 0.3; trinket 0.98, interrupted 0.00
+done

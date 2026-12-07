@@ -1,55 +1,106 @@
-# Frost Mage — PvP (duels)
+# Frost Mage — PvP
 
-[Mage](../README.md) > [PvP (duels)](README.md) > Frost
+[Mage](../README.md) > [PvP](README.md) > Frost
 
-**Duel build** 🔬 (20/0/31) — [open the talent tree](https://talentsforever.com/mage/60/2122152000122--052510230120331201-12). It wins 45% of its duels against the field, number 2 of the 3 mage specs.
+**The community's build: Skill-Capped's 17/0/34** — [open the talent tree](https://talentsforever.com/mage/60/050204220002--050531300121331231-12).
 
-**Battleground version** (19/0/32) — [open the talent tree](https://talentsforever.com/mage/60/212125200022--252332200120331201-12): the duel build with **Arcane Shielding 2**, **Magic Absorption 2**, **Frost Warding 2**, **Frostbite 3**, **Improved Frost Nova 2** put back, talents for escapes, defense and control that duels undervalue. It wins 0.6 points fewer of its duels. Judged by duels only: no battleground is simulated yet.
+17/0/34 is the shape 3 of the 5 counted Forever sources take; within it the most PvP-focused source leads (Skill-Capped, PvP specialist, 2026-11-29). Against what most sources take, it has no Arcane Resilience, Improved Frost Nova at 1 (most take 2).
 
-## How it plays
+## What the sources agree on
 
-In the lab's duels (averages a duel, against the whole field):
+Why people take each talent, in our words, with who says so. A rank range means the sources differ on the rank.
 
-- **Presses:** Fire Blast 1.7, Frostbolt 1.6, Arcane Explosion 1.3, Mana Shield 1.1, Cone of Cold 0.9, Blink 0.7, Frost Nova 0.6, Ice Lance 0.6, Counterspell 0.5, Remove Lesser Curse 0.2.
-- **Damage:** Frostbolt 28%, Fire Blast 25%, Cone of Cold 18%, Ice Lance 15%, Arcane Explosion 11%.
-- **Control on the foe:** Frost Nova 4.8 s, Improved Counterspell 2.0 s, Frostbite 1.0 s.
+**Core: all 5.**
 
-## Matchups
+| Talents | Why people take them | Who says so |
+|---|---|---|
+| **Ice Block** 1, **Cold Snap** 1, **Ice Barrier** 1 | The defensive chain. Ice Block is the emergency button; Cold Snap resets it and Frost Nova; Ice Barrier absorbs damage and keeps a cast from being pushed back. | every source; Skill-Capped; WoWForeverBuilds |
+| **Improved Frostbolt** 3-5, **Ice Shards** 5, **Ice Lance** 1, **Shatter** 3, **Fingers of Frost** 2 | The burst. Freeze, then crit on the frozen target; Ice Lance hits hard on frozen targets and while moving; Fingers of Frost gives the frozen state without a freeze. | Skill-Capped; Elitist Gaming (not counted); Forever Battlegrounds |
+| **Frostbite** 3, **Permafrost** 2-3 | Control. Chills can freeze and slows last longer: the kiting kit. | Wowhead; RankedBoost |
+| **Improved Counterspell** 2 | A 4-second silence instead of 2: it stops a healer or a caster. | every source; Skill-Capped |
+| **Arcane Concentration** 4-5 | Free casts; the main reason for the Arcane points. | Forever Battlegrounds; DamageMeters (not counted) |
 
-| Against | Their build | Wins | Health margin |
-|---|---|---|---|
-| Warrior | [31/20/0](https://talentsforever.com/warrior/60/03303213032215111-5500013501--12) | 100% | +85 |
-| Rogue | [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | 57% | +21 |
-| Priest | [14/3/34](https://talentsforever.com/priest/60/00531010103-3-45002221211312251-12) | 0% | -86 |
-| Hunter | [5/46/0](https://talentsforever.com/hunter/60/5-3453552011523151--12) | 10% | -35 |
-| Warlock | [5/36/10](https://talentsforever.com/warlock/60/14-0055203201221301351-0055-12) | 0% | -63 |
-| Paladin | [0/20/31](https://talentsforever.com/paladin/60/-50322130013-05233011201301351-12) | 3% | -58 |
-| Shaman | [8/39/4](https://talentsforever.com/shaman/60/053-055030313051212251-04-12) | 98% | +62 |
-| Druid | [11/24/16](https://talentsforever.com/druid/60/05102201-0523200212011212-05033031001-12) | 83% | +54 |
-| Mage | [3/5/43](https://talentsforever.com/mage/60/003-5-053532330121331251-12) | 55% | +3 |
+**Near-core: 4 of 5.**
 
-**Their build:** the class's most-tagged PvP build on talentsforever.com (the field). **Health margin:** your share of health left at the end minus theirs, in points, averaged over the duels (above 0: you end healthier).
+- **Improved Frost Nova** 1-2: More freezes for Shatter. (Skill-Capped; Wowhead's text, though its build leaves it out)
+- **Arctic Reach** 1-2: Range on the freezes and the slows. (Forever Battlegrounds)
+- **Arcane Resilience** 2-3: Armor from Intellect, against rogues and warriors. (WoWForeverBuilds)
+- **Arcane Subtlety** 2: Harder to dispel, less threat. (RankedBoost)
+- **Improved Channeling** 1-5: The cheap row-1 points on the way to Arcane Concentration. (ours)
 
-## Talents real PvP rates that it leaves out
+**Flex, with the count:**
 
-What taking each would change in the duels (points of win rate, its points taken from the build's cheapest talents), and who rates it:
+- **Improved Cone of Cold** 2-3 (3 of 5): Damage at melee range when they reach you. (Skill-Capped; Wowhead)
+- **Winter's Chill** 3-4 (3 of 5): A crit debuff on the target (reworked in Forever). (Wowhead)
+- **Arcane Geometry** 2 (3 of 5): Range. (RankedBoost)
+- **Precision** 3 (2 of 5): Hit, so the control lands. (WoWForeverBuilds)
+- **Arcane Meditation** 3 (2 of 5): Mana in long fights. (WoWForeverBuilds; Forever Battlegrounds)
+- **Magic Absorption** 2 (2 of 5): Resistances against casters. (ours)
+- **Missile Barrage** 2 (3 of 5): Frostbolt can make the next Arcane Missiles fast and free: a burst of free damage between freezes. (ours, from its tooltip)
+- **Wand Specialization** 2 (2 of 5): Wand damage while out of mana or kiting at range. (ours)
+- **Frost Warding** 2 (2 of 5): Ice Barrier and Frost Ward absorb 20% more, more armor from Ice Armor, and Frost Ward can negate a Frost spell: survival against Frost mages and casters. (ours, from its tooltip)
+- **Arcane Impact** 1 (1 of 5): Crit for Arcane spells: Arcane Missiles on Missile Barrage and Arcane Explosion. (ours, from its tooltip)
 
-- **Frostbite** 1 -> 3: +0.2 (the community's build; 4 of 4 TBC/WotLK builds; class audit: kite); [that build](https://talentsforever.com/mage/60/2122152000022--052530220120331201-12)
-- **Arcane Resilience** 2 -> 3: +0.1 (the community's build); [that build](https://talentsforever.com/mage/60/2032152000122--052510230120331201-12)
-- **Arcane Shielding** 1 -> 2: +0.1 (class audit: low, defensive); [that build](https://talentsforever.com/mage/60/2122152000221--052510230120331201-12)
-- **Magic Absorption** 1 -> 2: +0.0 (4 of 4 TBC/WotLK builds; class audit: low, resist); [that build](https://talentsforever.com/mage/60/2121252000122--052510230120331201-12)
-- **Frost Warding** 0 -> 2: -0.9 (2 of 4 TBC/WotLK builds; class audit: low, defensive); [that build](https://talentsforever.com/mage/60/2122152000022--252510220120331201-12)
-- **Precision** 2 -> 3: -1.2 (the community's build); [that build](https://talentsforever.com/mage/60/2122152000022--053510230120331201-12)
+## The builds
+
+| Source | Kind | Date | Build | What it is for | Counted |
+|---|---|---|---|---|---|
+| [Skill-Capped](https://www.skill-capped.com/wowarticles/forever/guides/frost-mage-pvp-guide/talents/) | PvP specialist | 2026-11-29 | [17/0/34](https://talentsforever.com/mage/60/050204220002--050531300121331231-12) | no author named; tagged for battlegrounds and duels | yes |
+| [Wowhead (Porom)](https://www.wowhead.com/forever/guide/classes/mage/frost/talent-builds-pve-dps) | guide site, named author | 2026-11-30 | [17/0/34](https://talentsforever.com/mage/60/203204220002--050530300121331241-12) | its PvP section, "Best Frost Mage PvP Build" | yes |
+| [RankedBoost](https://rankedboost.com/world-of-warcraft/forever/build/mage/frost-pvp/) | aggregator, no author | 2026-11-28 | [17/0/34](https://talentsforever.com/mage/60/212224020002--253532300121301201-12) | talents listed, no calculator link (the link here is ours, from its list); says its content is projected | yes |
+| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/mage) | fan site or theorycraft | 2026-11-16 | [20/0/31](https://talentsforever.com/mage/60/0232250010023--250532200111321201-12) | theorycraft on older talent data; its ranks match the live trees | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/mage/frost/) | fan site or theorycraft | 2026-12-02 | [20/0/31](https://talentsforever.com/mage/60/0530052000023--033532300101301231-12) | fan site, named author, sim-based; the control build | yes |
+| [Forever Battlegrounds (Rag), flag carrier](https://foreverbattlegrounds.com/classes/mage/frost/) | fan site or theorycraft | 2026-12-02 | [20/0/31](https://talentsforever.com/mage/60/0530052000023--203032330121031241-12) | Battlegrounds: carrying the flag | no: a mode variant of the same source |
+| [DamageMeters](https://damagemeters.com/forever/builds/mage/60-pvp) | optimizer (a model) | 2026-12-04 | 20/0/31 | - | no: a model's score, like our duel lab |
+| [Elitist Gaming](https://elitistgaming.com/guides/wow-forever-talents/mage/frost) | boost or gold seller | 2026-11-26 | 20/0/31 | - | no: a seller; talents only in part |
+| [LFCarry](https://lfcarry.com/guides/wow-forever-mage-pvp) | boost or gold seller | 2026-12-03 | 17/0/34, 0/21/30, 21/0/30 | - | no: a seller, splits only |
+| [talentsforever.com PvP tags](https://talentsforever.com/) | players' tags on talentsforever.com | 2026-11-04 | 3/5/43 (3 tags) | - | no: background: players' tags; the duel lab's field build |
+
+Not read: Mobalytics: no mage PvP guide (its Frost guide is PvE). aotc.gg: refused automated reads (HTTP 429). Reddit: closed to our tools. Blizzard forums: no Forever mage PvP thread on 2026-12-07. Timesaver: a leveling build only.
+
+## By mode
+
+- **Battlegrounds:** Skill-Capped tags its build for battlegrounds and duels alike; Wowhead adds Improved Blizzard for large fights. Forever Battlegrounds rates the mage a strong Warsong Gulch defender and a weak flag carrier; its carrier build (below) trades the burst (Ice Shards, Shatter, Improved Frostbolt) for Frost Channeling, Improved Cone of Cold, Frost Warding and Arctic Reach, and it suggests carrying only when no druid, rogue or hunter is free.
+- **Duels and world PvP:** the same build. No source drops Ice Block for duels.
+
+## Since the sources were written
+
+- 2026-12-01 (mage): Fingers of Frost rolls once per Blizzard wave; Frigid Power (Ice Barrier's Frost damage buff) can be dispelled; Clearcasting and Arcane Blast fixes; Stamina gives 15 health a point above 20.
+- 2026-12-04: no mage change.
+
+No change since the sources touches a talent the builds choose between, so no build is marked as written before a change. Frigid Power being dispellable makes Ice Barrier a little weaker against priests, shamans and warlocks (the duel lab: half a point of Frost's wins against Enhancement, none against Shadow).
+
+## The duel lab's note
+
+This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
+
+| Build | Source | Duels won against the field | Easiest | Hardest |
+|---|---|---|---|---|
+| [17/0/34](https://talentsforever.com/mage/60/203204220002--050530300121331241-12) | Wowhead (Porom) | 29% | Warrior 96% | Warlock 0% |
+| [17/0/34](https://talentsforever.com/mage/60/212224020002--253532300121301201-12) | RankedBoost | 28% | Warrior 97% | Warlock 0% |
+| [17/0/34](https://talentsforever.com/mage/60/050204220002--050531300121331231-12) | Skill-Capped | 28% | Warrior 95% | Warlock 0% |
+| [20/0/31](https://talentsforever.com/mage/60/0232250010023--250532200111321201-12) | WoWForeverBuilds | 28% | Warrior 97% | Warlock 0% |
+| [20/0/31](https://talentsforever.com/mage/60/0530052000023--033532300101301231-12) | Forever Battlegrounds (Rag) | 27% | Warrior 98% | Warlock 0% |
+| [20/0/31](https://talentsforever.com/mage/60/0530052000023--203032330121031241-12) | Forever Battlegrounds (Rag), flag carrier (Battlegrounds: carrying the flag) | 25% | Warrior 99% | Warlock 0% |
+
+240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
+
+- **The lab's own duel build:** 20/0/31, 45% of duels ([open the talent tree](https://talentsforever.com/mage/60/2122152000122--052510230120331201-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Skill-Capped build): the druid 83% and 25%, the shaman 98% and 45%, the rogue 57% and 37%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **What wins those duels for the lab's build:** mostly Ice Block. Against these three the community's build casts it 0.6 to 1.0 times a duel and spends 3 to 5 seconds of each duel inside it, unable to act, while the druid and the shaman heal. The lab's build has no Ice Block and deals 164 damage a second to the druid against 125. In an open duel nobody comes to help during the block, so this is the blind spot above, not a case against the community's build. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/mage-2026-12-07.log.)
+- **It agrees on:** Arcane Concentration, Improved Counterspell, Improved Frostbolt, Ice Shards, Permafrost, Ice Lance, Shatter, Cold Snap, Fingers of Frost, Ice Barrier, Improved Channeling, Arcane Resilience, Arcane Subtlety, Arctic Reach.
+- **It leaves out:** Frostbite (5 of 5 sources take 3; it takes 1), Ice Block (5 of 5 sources take 1; it takes 0), Improved Frost Nova (4 of 5 sources take 1-2; it takes 0). Escapes, defensives and control outside one duel are what the lab values least: the community's choice stands.
+- **It takes what no source takes:** Arcane Shielding, Frost Channeling.
 
 ## Limits
 
-- The duel lab: level-60 one-against-one duels in an open field (no line of sight, no terrain), dungeon-blue gear, no consumables, racials or trinkets, 240 duels a matchup with both start orders; the lab's AI against the lab's AI. A model of stated assumptions, not a measurement.
-- Ice Block: the Arcane, Fire and Frost duel builds leave it out (Fire's battleground version takes it back). Keep it whatever the duels say: its value outside a duel is what one-against-one scoring cannot see.
+- The sources were read on 2026-12-07 and decoded against the live talent trees (client 1.60.1.71309); each counted build is legal there. A community build is what players recommend, not a measurement; no simulator plays battlegrounds.
+- Talentsforever.com's popular list carries no mode, so it is no PvP source on its own.
 
-More: [the research page](../research/pvp/README.md) (every tree's search, the blind-spot check, the never-cast talents) and [every matchup of the field](../../_reference/pvp-matchups.md).
+More: [the research page](../research/pvp/README.md) (the duel lab's searches and checks) and [every matchup of the field](../../_reference/pvp-matchups.md).
 
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-04 from the duel lab's records (the newest: 2026-12-04). Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-07 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

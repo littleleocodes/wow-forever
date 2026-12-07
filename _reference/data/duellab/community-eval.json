@@ -1,0 +1,832 @@
+{
+ "about": "The community's PvP builds in the duel lab (2026-12-07, the method approved that day: each community build gets one duel-lab note,",
+ "client": "1.60.1.71139",
+ "field": [
+  [
+   "warrior",
+   "community:tf-arms"
+  ],
+  [
+   "rogue",
+   "community:tf-hemo"
+  ],
+  [
+   "priest",
+   "community:tf-shadow"
+  ],
+  [
+   "hunter",
+   "community:tf-mm"
+  ],
+  [
+   "warlock",
+   "community:tf-soul-link"
+  ],
+  [
+   "paladin",
+   "community:tf-ret-prot"
+  ],
+  [
+   "shaman",
+   "community:tf-enhancement"
+  ],
+  [
+   "druid",
+   "community:tf-feral-resto"
+  ],
+  [
+   "mage",
+   "community:tf-frost"
+  ]
+ ],
+ "duels": 240,
+ "seeds": [
+  3,
+  4
+ ],
+ "builds": {
+  "https://talentsforever.com/mage/60/-53503301200133101-2031323101013-12": {
+   "class": "mage",
+   "source": "wfb-fire",
+   "split": "0/31/20",
+   "win": 0.3618,
+   "win3": 0.3569,
+   "win4": 0.3667,
+   "margin": -0.1141,
+   "by": {
+    "warrior": [
+     0.9292,
+     0.0,
+     0.5634
+    ],
+    "rogue": [
+     0.3083,
+     0.0042,
+     -0.1822
+    ],
+    "priest": [
+     0.0083,
+     0.0,
+     -0.6038
+    ],
+    "hunter": [
+     0.1333,
+     0.0,
+     -0.3324
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.513
+    ],
+    "paladin": [
+     0.0,
+     0.0,
+     -0.3779
+    ],
+    "shaman": [
+     0.3792,
+     0.0,
+     -0.1763
+    ],
+    "druid": [
+     0.5833,
+     0.0,
+     0.1044
+    ],
+    "mage": [
+     0.8708,
+     0.0,
+     0.3855
+    ]
+   },
+   "casts": {
+    "Fire Blast": 2.95,
+    "Wand": 1.5,
+    "Mana Shield": 1.26,
+    "Fireball": 0.93,
+    "Arcane Explosion": 0.86,
+    "Blink": 0.77,
+    "Frost Nova": 0.69,
+    "Pyroblast": 0.66,
+    "Scorch": 0.55,
+    "Cone of Cold": 0.55,
+    "Counterspell": 0.49,
+    "Ice Block": 0.44,
+    "Remove Lesser Curse": 0.42,
+    "Blast Wave": 0.22,
+    "Frostbolt": 0.18,
+    "Frost Ward": 0.11,
+    "Ice Lance": 0.03,
+    "Polymorph": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/mage/60/023025102102311531--2030323101013-12": {
+   "class": "mage",
+   "source": "wfb-arcane",
+   "split": "32/0/19",
+   "win": 0.2188,
+   "win3": 0.2176,
+   "win4": 0.2199,
+   "margin": -0.2921,
+   "by": {
+    "warrior": [
+     0.7625,
+     0.0,
+     0.4155
+    ],
+    "rogue": [
+     0.2292,
+     0.0,
+     -0.3366
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.6941
+    ],
+    "hunter": [
+     0.0917,
+     0.0125,
+     -0.2598
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.6265
+    ],
+    "paladin": [
+     0.0208,
+     0.0,
+     -0.4342
+    ],
+    "shaman": [
+     0.3,
+     0.0,
+     -0.3614
+    ],
+    "druid": [
+     0.1417,
+     0.0,
+     -0.4445
+    ],
+    "mage": [
+     0.4125,
+     0.0,
+     0.0836
+    ]
+   },
+   "casts": {
+    "Fire Blast": 2.22,
+    "Wand": 2.13,
+    "Mana Shield": 1.29,
+    "Arcane Blast": 1.07,
+    "Frost Nova": 0.89,
+    "Blink": 0.8,
+    "Arcane Wrath": 0.77,
+    "Cone of Cold": 0.73,
+    "Counterspell": 0.58,
+    "Arcane Explosion": 0.53,
+    "Ice Block": 0.45,
+    "Frostbolt": 0.45,
+    "Remove Lesser Curse": 0.43,
+    "Arcane Missiles": 0.35,
+    "Fireball": 0.32,
+    "Polymorph": 0.18,
+    "Scorch": 0.18,
+    "Frost Ward": 0.11,
+    "Ice Lance": 0.07,
+    "Evocation": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/mage/60/0232250010023--250532200111321201-12": {
+   "class": "mage",
+   "source": "wfb-frost",
+   "split": "20/0/31",
+   "win": 0.278,
+   "win3": 0.2773,
+   "win4": 0.2787,
+   "margin": -0.2788,
+   "by": {
+    "warrior": [
+     0.9667,
+     0.0,
+     0.7998
+    ],
+    "rogue": [
+     0.4375,
+     0.0,
+     0.0216
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.96
+    ],
+    "hunter": [
+     0.0083,
+     0.0,
+     -0.536
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.7072
+    ],
+    "paladin": [
+     0.0375,
+     0.0,
+     -0.4583
+    ],
+    "shaman": [
+     0.1875,
+     0.0,
+     -0.4057
+    ],
+    "druid": [
+     0.3167,
+     0.0,
+     -0.2818
+    ],
+    "mage": [
+     0.5417,
+     0.0,
+     0.0017
+    ]
+   },
+   "casts": {
+    "Frostbolt": 2.1,
+    "Fire Blast": 1.74,
+    "Wand": 1.55,
+    "Arcane Explosion": 1.17,
+    "Mana Shield": 1.1,
+    "Frost Nova": 0.97,
+    "Blink": 0.89,
+    "Cone of Cold": 0.84,
+    "Ice Block": 0.64,
+    "Counterspell": 0.6,
+    "Ice Lance": 0.51,
+    "Remove Lesser Curse": 0.3,
+    "Cold Snap": 0.25,
+    "Ice Barrier": 0.19,
+    "Fireball": 0.13,
+    "Frost Ward": 0.11,
+    "Arcane Missiles": 0.1,
+    "Scorch": 0.08,
+    "Polymorph": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/mage/60/050204220002--050531300121331231-12": {
+   "class": "mage",
+   "source": "skillcapped-frost",
+   "split": "17/0/34",
+   "win": 0.2792,
+   "win3": 0.2852,
+   "win4": 0.2731,
+   "margin": -0.274,
+   "by": {
+    "warrior": [
+     0.9458,
+     0.0,
+     0.717
+    ],
+    "rogue": [
+     0.3667,
+     0.0,
+     -0.0443
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.9663
+    ],
+    "hunter": [
+     0.0083,
+     0.0,
+     -0.5177
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.701
+    ],
+    "paladin": [
+     0.0417,
+     0.0,
+     -0.4512
+    ],
+    "shaman": [
+     0.4458,
+     0.0,
+     -0.0839
+    ],
+    "druid": [
+     0.2458,
+     0.0,
+     -0.3144
+    ],
+    "mage": [
+     0.5125,
+     0.0,
+     -0.0256
+    ]
+   },
+   "casts": {
+    "Frostbolt": 2.12,
+    "Fire Blast": 1.64,
+    "Wand": 1.61,
+    "Mana Shield": 1.04,
+    "Frost Nova": 0.9,
+    "Arcane Explosion": 0.84,
+    "Cone of Cold": 0.84,
+    "Blink": 0.82,
+    "Counterspell": 0.6,
+    "Ice Block": 0.58,
+    "Ice Lance": 0.56,
+    "Remove Lesser Curse": 0.3,
+    "Cold Snap": 0.22,
+    "Fireball": 0.17,
+    "Ice Barrier": 0.16,
+    "Frost Ward": 0.11,
+    "Scorch": 0.1,
+    "Arcane Missiles": 0.09,
+    "Polymorph": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/mage/60/050205220002201-35523001230103-002-12": {
+   "class": "mage",
+   "source": "wowhead-fire",
+   "split": "21/28/2",
+   "win": 0.2229,
+   "win3": 0.2171,
+   "win4": 0.2287,
+   "margin": -0.2958,
+   "by": {
+    "warrior": [
+     0.3292,
+     0.0,
+     -0.0351
+    ],
+    "rogue": [
+     0.0708,
+     0.0,
+     -0.5252
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.8707
+    ],
+    "hunter": [
+     0.0,
+     0.0,
+     -0.5606
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.5147
+    ],
+    "paladin": [
+     0.0,
+     0.0,
+     -0.3752
+    ],
+    "shaman": [
+     0.2875,
+     0.0,
+     -0.1333
+    ],
+    "druid": [
+     0.4042,
+     0.0,
+     -0.0599
+    ],
+    "mage": [
+     0.8625,
+     0.0,
+     0.3429
+    ]
+   },
+   "casts": {
+    "Fire Blast": 2.72,
+    "Wand": 1.35,
+    "Fireball": 1.3,
+    "Mana Shield": 1.26,
+    "Arcane Explosion": 0.79,
+    "Blink": 0.76,
+    "Cone of Cold": 0.67,
+    "Frost Nova": 0.66,
+    "Scorch": 0.58,
+    "Counterspell": 0.5,
+    "Frostbolt": 0.48,
+    "Pyroblast": 0.44,
+    "Remove Lesser Curse": 0.43,
+    "Polymorph": 0.17,
+    "Frost Ward": 0.11
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/mage/60/050205220102211531-505230012001--12": {
+   "class": "mage",
+   "source": "wowhead-arcane",
+   "split": "32/19/0",
+   "win": 0.3273,
+   "win3": 0.3218,
+   "win4": 0.3329,
+   "margin": -0.1051,
+   "by": {
+    "warrior": [
+     0.4625,
+     0.0,
+     0.0296
+    ],
+    "rogue": [
+     0.0542,
+     0.0,
+     -0.52
+    ],
+    "priest": [
+     0.2292,
+     0.0,
+     -0.2501
+    ],
+    "hunter": [
+     0.1708,
+     0.0125,
+     -0.1603
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.4448
+    ],
+    "paladin": [
+     0.0042,
+     0.0,
+     -0.4151
+    ],
+    "shaman": [
+     0.4917,
+     0.0,
+     0.0934
+    ],
+    "druid": [
+     0.5125,
+     0.0,
+     0.0334
+    ],
+    "mage": [
+     0.9708,
+     0.0,
+     0.618
+    ]
+   },
+   "casts": {
+    "Fire Blast": 2.68,
+    "Wand": 1.58,
+    "Arcane Blast": 1.22,
+    "Mana Shield": 1.12,
+    "Arcane Wrath": 0.77,
+    "Cone of Cold": 0.69,
+    "Blink": 0.68,
+    "Frost Nova": 0.66,
+    "Arcane Missiles": 0.6,
+    "Counterspell": 0.53,
+    "Frostbolt": 0.45,
+    "Arcane Explosion": 0.45,
+    "Remove Lesser Curse": 0.43,
+    "Polymorph": 0.19,
+    "Frost Ward": 0.11,
+    "Scorch": 0.04
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/mage/60/0530052000023--033532300101301231-12": {
+   "class": "mage",
+   "source": "fbg-frost",
+   "split": "20/0/31",
+   "win": 0.2734,
+   "win3": 0.2708,
+   "win4": 0.2759,
+   "margin": -0.2724,
+   "by": {
+    "warrior": [
+     0.9792,
+     0.0,
+     0.7797
+    ],
+    "rogue": [
+     0.4,
+     0.0,
+     -0.0365
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.9767
+    ],
+    "hunter": [
+     0.0083,
+     0.0,
+     -0.5139
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.7066
+    ],
+    "paladin": [
+     0.0583,
+     0.0,
+     -0.4266
+    ],
+    "shaman": [
+     0.2458,
+     0.0,
+     -0.3101
+    ],
+    "druid": [
+     0.3167,
+     0.0,
+     -0.2335
+    ],
+    "mage": [
+     0.4292,
+     0.0,
+     -0.0792
+    ]
+   },
+   "casts": {
+    "Frostbolt": 2.01,
+    "Fire Blast": 1.72,
+    "Wand": 1.69,
+    "Arcane Explosion": 1.19,
+    "Mana Shield": 1.1,
+    "Frost Nova": 0.96,
+    "Blink": 0.85,
+    "Cone of Cold": 0.82,
+    "Ice Block": 0.61,
+    "Counterspell": 0.58,
+    "Ice Lance": 0.53,
+    "Remove Lesser Curse": 0.29,
+    "Cold Snap": 0.23,
+    "Ice Barrier": 0.19,
+    "Fireball": 0.12,
+    "Arcane Missiles": 0.11,
+    "Frost Ward": 0.11,
+    "Scorch": 0.06,
+    "Polymorph": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/mage/60/0530052000023--203032330121031241-12": {
+   "class": "mage",
+   "source": "fbg-frost-carrier",
+   "split": "20/0/31",
+   "win": 0.2502,
+   "win3": 0.2556,
+   "win4": 0.2449,
+   "margin": -0.2841,
+   "by": {
+    "warrior": [
+     0.9875,
+     0.0,
+     0.8563
+    ],
+    "rogue": [
+     0.4875,
+     0.0,
+     -0.0167
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.9795
+    ],
+    "hunter": [
+     0.0,
+     0.0,
+     -0.6211
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.7105
+    ],
+    "paladin": [
+     0.0083,
+     0.0,
+     -0.4147
+    ],
+    "shaman": [
+     0.4417,
+     0.0,
+     -0.0402
+    ],
+    "druid": [
+     0.1458,
+     0.0,
+     -0.3539
+    ],
+    "mage": [
+     0.2292,
+     0.0,
+     -0.243
+    ]
+   },
+   "casts": {
+    "Frostbolt": 2.08,
+    "Fire Blast": 1.91,
+    "Wand": 1.36,
+    "Arcane Explosion": 1.22,
+    "Mana Shield": 1.14,
+    "Frost Nova": 1.01,
+    "Cone of Cold": 0.95,
+    "Blink": 0.87,
+    "Counterspell": 0.61,
+    "Ice Block": 0.59,
+    "Ice Lance": 0.57,
+    "Remove Lesser Curse": 0.3,
+    "Ice Barrier": 0.27,
+    "Cold Snap": 0.2,
+    "Scorch": 0.14,
+    "Frost Ward": 0.11,
+    "Arcane Missiles": 0.08,
+    "Fireball": 0.06,
+    "Polymorph": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/mage/60/203204220002--050530300121331241-12": {
+   "class": "mage",
+   "source": "wowhead-frost",
+   "split": "17/0/34",
+   "win": 0.2926,
+   "win3": 0.2991,
+   "win4": 0.2861,
+   "margin": -0.2569,
+   "by": {
+    "warrior": [
+     0.9583,
+     0.0,
+     0.7538
+    ],
+    "rogue": [
+     0.3917,
+     0.0,
+     -0.0077
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.9645
+    ],
+    "hunter": [
+     0.0125,
+     0.0,
+     -0.5091
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.7037
+    ],
+    "paladin": [
+     0.0417,
+     0.0,
+     -0.4577
+    ],
+    "shaman": [
+     0.5083,
+     0.0,
+     -0.0329
+    ],
+    "druid": [
+     0.2583,
+     0.0,
+     -0.3249
+    ],
+    "mage": [
+     0.5208,
+     0.0,
+     -0.0242
+    ]
+   },
+   "casts": {
+    "Frostbolt": 2.13,
+    "Fire Blast": 1.67,
+    "Wand": 1.66,
+    "Mana Shield": 1.04,
+    "Frost Nova": 0.88,
+    "Arcane Explosion": 0.86,
+    "Cone of Cold": 0.83,
+    "Blink": 0.82,
+    "Ice Block": 0.61,
+    "Counterspell": 0.61,
+    "Ice Lance": 0.56,
+    "Remove Lesser Curse": 0.31,
+    "Cold Snap": 0.23,
+    "Fireball": 0.17,
+    "Ice Barrier": 0.17,
+    "Frost Ward": 0.11,
+    "Scorch": 0.1,
+    "Arcane Missiles": 0.1,
+    "Polymorph": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/mage/60/212224020002--253532300121301201-12": {
+   "class": "mage",
+   "source": "rankedboost-frost",
+   "split": "17/0/34",
+   "win": 0.2847,
+   "win3": 0.2852,
+   "win4": 0.2843,
+   "margin": -0.2574,
+   "by": {
+    "warrior": [
+     0.9667,
+     0.0,
+     0.7723
+    ],
+    "rogue": [
+     0.325,
+     0.0,
+     -0.0861
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.9663
+    ],
+    "hunter": [
+     0.0125,
+     0.0,
+     -0.5189
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.6831
+    ],
+    "paladin": [
+     0.0375,
+     0.0,
+     -0.4633
+    ],
+    "shaman": [
+     0.375,
+     0.0,
+     -0.1617
+    ],
+    "druid": [
+     0.2,
+     0.0,
+     -0.3505
+    ],
+    "mage": [
+     0.65,
+     0.0,
+     0.0838
+    ]
+   },
+   "casts": {
+    "Frostbolt": 2.11,
+    "Wand": 1.71,
+    "Fire Blast": 1.68,
+    "Mana Shield": 1.06,
+    "Frost Nova": 0.95,
+    "Arcane Explosion": 0.87,
+    "Blink": 0.83,
+    "Cone of Cold": 0.82,
+    "Ice Block": 0.63,
+    "Counterspell": 0.59,
+    "Ice Lance": 0.55,
+    "Remove Lesser Curse": 0.31,
+    "Cold Snap": 0.23,
+    "Fireball": 0.19,
+    "Ice Barrier": 0.12,
+    "Frost Ward": 0.11,
+    "Arcane Missiles": 0.1,
+    "Scorch": 0.07,
+    "Polymorph": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  }
+ }
+}

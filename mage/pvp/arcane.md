@@ -1,56 +1,58 @@
-# Arcane Mage — PvP (duels)
+# Arcane Mage — PvP
 
-[Mage](../README.md) > [PvP (duels)](README.md) > Arcane
+[Mage](../README.md) > [PvP](README.md) > Arcane
 
-**Duel build** 🔬 (33/7/11) — [open the talent tree](https://talentsforever.com/mage/60/250005222110311431-5002-2320102001-12). It wins 52% of its duels against the field, number 1 of the 3 mage specs.
+**Thin: 2 counted Forever sources, no agreed build.** Both are shown; neither leads. This page is checked again as guides appear.
 
-**Battleground version** (34/10/7) — [open the talent tree](https://talentsforever.com/mage/60/050025222120311431-50023-2120002-12): the duel build with **Impact 3**, **Arcane Shielding 2**, **Magic Absorption 2** put back, talents for escapes, defense and control that duels undervalue. It wins 0.1 points fewer of its duels. Judged by duels only: no battleground is simulated yet.
+**What they share:** Improved Channeling 2-5, Arcane Concentration 5, Missile Barrage 1-2, Arcane Blast 1, Improved Counterspell 2, Arcane Meditation 2-3, Arcane Wrath 1, Presence of Mind 1, Arcane Mind 5, Arcane Instability 3, Arcane Power 1.
 
-## How it plays
+They split on the second tree: Fire (Pyroblast, Impact) against Frost (Ice Block, Shatter).
 
-In the lab's duels (averages a duel, against the whole field):
+## The builds
 
-- **Presses:** Fire Blast 2.1, Mana Shield 1.3, Arcane Blast 1.1, Arcane Wrath 0.8, Cone of Cold 0.7, Blink 0.7, Frost Nova 0.7, Counterspell 0.5, Arcane Explosion 0.5, Arcane Missiles 0.5; between them, the wand.
-- **Damage:** Fire Blast 29%, Arcane Wrath 21%, Arcane Blast 12%, Arcane Missiles 10%, Cone of Cold 8%.
-- **Control on the foe:** Frost Nova 4.3 s, Polymorph 1.8 s, Frostbite 0.8 s.
-- **Signature:** **Arcane Blast**, cast 1.1 times a duel: every PvP build here keeps its spec's signature talents and casts their spells.
+| Source | Kind | Date | Build | What it is for | Counted |
+|---|---|---|---|---|---|
+| [Wowhead (Foolipe)](https://www.wowhead.com/forever/guide/classes/mage/arcane/talent-builds-pve-dps) | guide site, named author | 2026-11-18 | [32/19/0](https://talentsforever.com/mage/60/050205220102211531-505230012001--12) | "Pyro PoM Pyro": control a target, hard-cast Pyroblast, then Presence of Mind into an instant Pyroblast or Arcane Wrath; Heating Up from long-range Fire Blasts; Impact; tied to the 3-minute cooldowns | yes |
+| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/mage) | fan site or theorycraft | 2026-11-16 | [32/0/19](https://talentsforever.com/mage/60/023025102102311531--2030323101013-12) | Presence of Mind and Arcane Power burst for duels, with Frost control and Ice Block | yes |
+| [LFCarry](https://lfcarry.com/guides/wow-forever-mage-pvp) | boost or gold seller | 2026-12-03 | 17/0/34, 0/21/30, 21/0/30 | - | no: a seller, splits only |
+| [talentsforever.com PvP tags](https://talentsforever.com/) | players' tags on talentsforever.com | 2026-11-04 | 3/5/43 (3 tags) | - | no: background: players' tags; the duel lab's field build |
 
-## Matchups
+Not read: Mobalytics: no mage PvP guide (its Frost guide is PvE). aotc.gg: refused automated reads (HTTP 429). Reddit: closed to our tools. Blizzard forums: no Forever mage PvP thread on 2026-12-07. Timesaver: a leveling build only.
 
-| Against | Their build | Wins | Health margin |
-|---|---|---|---|
-| Warrior | [31/20/0](https://talentsforever.com/warrior/60/03303213032215111-5500013501--12) | 79% | +54 |
-| Rogue | [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | 32% | -25 |
-| Priest | [14/3/34](https://talentsforever.com/priest/60/00531010103-3-45002221211312251-12) | 41% | -8 |
-| Hunter | [5/46/0](https://talentsforever.com/hunter/60/5-3453552011523151--12) | 45% (2% draws) | +3 |
-| Warlock | [5/36/10](https://talentsforever.com/warlock/60/14-0055203201221301351-0055-12) | 5% | -41 |
-| Paladin | [0/20/31](https://talentsforever.com/paladin/60/-50322130013-05233011201301351-12) | 0% | -63 |
-| Shaman | [8/39/4](https://talentsforever.com/shaman/60/053-055030313051212251-04-12) | 95% | +46 |
-| Druid | [11/24/16](https://talentsforever.com/druid/60/05102201-0523200212011212-05033031001-12) | 75% | +39 |
-| Mage | [3/5/43](https://talentsforever.com/mage/60/003-5-053532330121331251-12) | 96% | +67 |
+## Since the sources were written
 
-**Their build:** the class's most-tagged PvP build on talentsforever.com (the field). **Health margin:** your share of health left at the end minus theirs, in points, averaged over the duels (above 0: you end healthier).
+- 2026-12-01 (mage): Fingers of Frost rolls once per Blizzard wave; Frigid Power (Ice Barrier's Frost damage buff) can be dispelled; Clearcasting and Arcane Blast fixes; Stamina gives 15 health a point above 20.
+- 2026-12-04: no mage change.
 
-## Talents real PvP rates that it leaves out
+No change since the sources touches a talent the builds choose between, so no build is marked as written before a change.
 
-What taking each would change in the duels (points of win rate, its points taken from the build's cheapest talents), and who rates it:
+## The duel lab's note
 
-- **Impact** 0 -> 3: +1.1 (2 of 3 TBC/WotLK builds; class audit: medium, stun); [that build](https://talentsforever.com/mage/60/250005222110311431-50023-2120102-12)
-- **Arcane Shielding** 1 -> 2: +1.0 (class audit: low, defensive); [that build](https://talentsforever.com/mage/60/150005222120311431-5002-2320102001-12)
-- **Frostbite** 1 -> 3: +0.7 (class audit: kite); [that build](https://talentsforever.com/mage/60/250005222110311431-5002-2120302001-12)
-- **Pyroblast** 0 -> 1: +0.3 (2 of 3 TBC/WotLK builds); [that build](https://talentsforever.com/mage/60/150005222110311431-50023001-2120102-12)
-- **Ignite** 0 -> 5: +0.1 (2 of 3 TBC/WotLK builds); [that build](https://talentsforever.com/mage/60/150005222110311431-5052-2120002-12)
-- **Improved Frost Nova** 0 -> 2: +0.1 (class audit: kite); [that build](https://talentsforever.com/mage/60/250005222110311431-5002-2120122001-12)
+This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
+
+| Build | Source | Duels won against the field | Easiest | Hardest |
+|---|---|---|---|---|
+| [32/19/0](https://talentsforever.com/mage/60/050205220102211531-505230012001--12) | Wowhead (Foolipe) | 33% | Mage 97% | Warlock 0% |
+| [32/0/19](https://talentsforever.com/mage/60/023025102102311531--2030323101013-12) | WoWForeverBuilds | 22% | Warrior 76% | Warlock 0% |
+
+240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
+
+- **The lab's own duel build:** 33/7/11, 52% of duels ([open the talent tree](https://talentsforever.com/mage/60/250005222110311431-5002-2320102001-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Wowhead (Foolipe) build): the shaman 95% and 49%, the warrior 79% and 46%, the hunter 45% and 17%, the rogue 32% and 5%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **What wins those duels for the lab's build:** not clear from the records. Against the warrior and the shaman the two deal damage at about the same rate, and the lab's build ends its duels with more health left (48% against 21% against the warrior); the hunter and rogue gaps do not show in the profile (19% and 17%, 12% and 3%). Cause not examined beyond that. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/mage-2026-12-07.log.)
+- **It agrees on:** Improved Channeling, Arcane Concentration, Missile Barrage, Arcane Blast, Arcane Meditation, Arcane Wrath, Presence of Mind, Arcane Instability, Arcane Power.
+- **It leaves out:** Improved Counterspell (2 of 2 sources take 2; it takes 0), Arcane Mind (2 of 2 sources take 5; it takes 4). Escapes, defensives and control outside one duel are what the lab values least: the community's choice stands.
+- **It takes what no source takes:** Wand Specialization, Arcane Shielding, Improved Frostbolt.
 
 ## Limits
 
-- The duel lab: level-60 one-against-one duels in an open field (no line of sight, no terrain), dungeon-blue gear, no consumables, racials or trinkets, 240 duels a matchup with both start orders; the lab's AI against the lab's AI. A model of stated assumptions, not a measurement.
-- Ice Block: the Arcane, Fire and Frost duel builds leave it out (Fire's battleground version takes it back). Keep it whatever the duels say: its value outside a duel is what one-against-one scoring cannot see.
+- The sources were read on 2026-12-07 and decoded against the live talent trees (client 1.60.1.71309); each counted build is legal there. A community build is what players recommend, not a measurement; no simulator plays battlegrounds.
+- Talentsforever.com's popular list carries no mode, so it is no PvP source on its own.
 
-More: [the research page](../research/pvp/README.md) (every tree's search, the blind-spot check, the never-cast talents) and [every matchup of the field](../../_reference/pvp-matchups.md).
+More: [the research page](../research/pvp/README.md) (the duel lab's searches and checks) and [every matchup of the field](../../_reference/pvp-matchups.md).
 
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-04 from the duel lab's records (the newest: 2026-12-04). Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-07 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

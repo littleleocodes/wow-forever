@@ -1,0 +1,87 @@
+{
+ "about": "Hand-kept (2026-12-07; the user's words: \"lean more heavily on community agreed builds and what people like and then why they like them\"; method approved 2026-12-07, _reference/pvp-community-method-draft.md). Per class: the sources read (kind, date, the build's talentsforever.com version-12 link, counted or not and why), the hotfixes since, and per spec the reasons people give, in our own words with the source named. render_pvp_pages.py decodes every link onto forever-talents/ (strict: a build that does not fit the live trees is refused), counts the shape, the core (every counted build), the near-core (all but one, from 4 counted builds) and the flex, and picks the lead: the most PvP-focused named source within the shape most counted builds take; aggregators are counted and never lead. No guide text is copied. Kinds: specialist, guide (named author), fan (fan theorycraft or a fan site), aggregator, seller, optimizer, tags (talentsforever's players' tags).",
+ "kinds": {
+  "specialist": {"label": "PvP specialist", "lead": 0},
+  "guide": {"label": "guide site, named author", "lead": 1},
+  "fan": {"label": "fan site or theorycraft", "lead": 2},
+  "aggregator": {"label": "aggregator, no author", "lead": null},
+  "seller": {"label": "boost or gold seller", "lead": null},
+  "optimizer": {"label": "optimizer (a model)", "lead": null},
+  "tags": {"label": "players' tags on talentsforever.com", "lead": null}
+ },
+ "classes": {
+  "mage": {
+   "checked": "2026-12-07",
+   "client": "1.60.1.71309",
+   "hotfixes": [
+    "2026-12-01 (mage): Fingers of Frost rolls once per Blizzard wave; Frigid Power (Ice Barrier's Frost damage buff) can be dispelled; Clearcasting and Arcane Blast fixes; Stamina gives 15 health a point above 20.",
+    "2026-12-04: no mage change."
+   ],
+   "hotfix_verdict": "No change since the sources touches a talent the builds choose between, so no build is marked as written before a change.",
+   "not_read": [
+    "Mobalytics: no mage PvP guide (its Frost guide is PvE).",
+    "aotc.gg: refused automated reads (HTTP 429).",
+    "Reddit: closed to our tools.",
+    "Blizzard forums: no Forever mage PvP thread on 2026-12-07.",
+    "Timesaver: a leveling build only."
+   ],
+   "sources": [
+    {"id": "skillcapped-frost", "spec": "Frost", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/frost-mage-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-29", "counted": true, "note": "no author named; tagged for battlegrounds and duels", "link": "https://talentsforever.com/mage/60/050204220002--050531300121331231-12"},
+    {"id": "wowhead-frost", "spec": "Frost", "name": "Wowhead (Porom)", "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-30", "counted": true, "section": "Best Frost Mage PvP Build", "note": "the author calls it a starting spec, not an expert's", "link": "https://talentsforever.com/mage/60/203204220002--050530300121331241-12"},
+    {"id": "rankedboost-frost", "spec": "Frost", "name": "RankedBoost", "url": "https://rankedboost.com/world-of-warcraft/forever/build/mage/frost-pvp/", "kind": "aggregator", "date": "2026-11-28", "counted": true, "note": "talents listed, no calculator link (the link here is ours, from its list); says its content is projected", "link": "https://talentsforever.com/mage/60/212224020002--253532300121301201-12"},
+    {"id": "wfb-frost", "spec": "Frost", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/mage", "kind": "fan", "date": "2026-11-16", "counted": true, "note": "theorycraft on older talent data; its ranks match the live trees", "link": "https://talentsforever.com/mage/60/0232250010023--250532200111321201-12"},
+    {"id": "fbg-frost", "spec": "Frost", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/mage/frost/", "kind": "fan", "date": "2026-12-02", "counted": true, "note": "fan site, named author, sim-based; the control build", "link": "https://talentsforever.com/mage/60/0530052000023--033532300101301231-12"},
+    {"id": "fbg-frost-carrier", "spec": "Frost", "name": "Forever Battlegrounds (Rag), flag carrier", "url": "https://foreverbattlegrounds.com/classes/mage/frost/", "kind": "fan", "date": "2026-12-02", "counted": false, "variant": "Battlegrounds: carrying the flag", "why_not": "a mode variant of the same source", "link": "https://talentsforever.com/mage/60/0530052000023--203032330121031241-12"},
+    {"id": "dm-frost", "spec": "Frost", "name": "DamageMeters", "url": "https://damagemeters.com/forever/builds/mage/60-pvp", "kind": "optimizer", "date": "2026-12-04", "counted": false, "split": "20/0/31", "why_not": "a model's score, like our duel lab"},
+    {"id": "lfcarry", "spec": null, "name": "LFCarry", "url": "https://lfcarry.com/guides/wow-forever-mage-pvp", "kind": "seller", "date": "2026-12-03", "counted": false, "split": "17/0/34, 0/21/30, 21/0/30", "why_not": "a seller, splits only"},
+    {"id": "elitist-frost", "spec": "Frost", "name": "Elitist Gaming", "url": "https://elitistgaming.com/guides/wow-forever-talents/mage/frost", "kind": "seller", "date": "2026-11-26", "counted": false, "split": "20/0/31", "why_not": "a seller; talents only in part"},
+    {"id": "tf-tags", "spec": null, "name": "talentsforever.com PvP tags", "url": "https://talentsforever.com/", "kind": "tags", "date": "2026-11-04", "counted": false, "split": "3/5/43 (3 tags)", "why_not": "background: players' tags; the duel lab's field build"},
+    {"id": "wowhead-fire", "spec": "Fire", "name": "Wowhead (Foolipe)", "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-04", "counted": true, "section": "Best Fire Mage PvP Build", "for": "Presence of Mind and Pyroblast burst; long-range Improved Fire Blast builds Heating Up; Improved Scorch for long fights; Impact stuns; keeps Improved Counterspell", "link": "https://talentsforever.com/mage/60/050205220002201-35523001230103-002-12"},
+    {"id": "wfb-fire", "spec": "Fire", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/mage", "kind": "fan", "date": "2026-11-16", "counted": true, "for": "Fire burst with Frost control (Frostbite, Improved Frost Nova, Permafrost, Shatter, Ice Block); Impact and Blast Wave for area control", "link": "https://talentsforever.com/mage/60/-53503301200133101-2031323101013-12"},
+    {"id": "wowhead-arcane", "spec": "Arcane", "name": "Wowhead (Foolipe)", "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-18", "counted": true, "section": "Best Arcane Mage PvP Build", "for": "\"Pyro PoM Pyro\": control a target, hard-cast Pyroblast, then Presence of Mind into an instant Pyroblast or Arcane Wrath; Heating Up from long-range Fire Blasts; Impact; tied to the 3-minute cooldowns", "link": "https://talentsforever.com/mage/60/050205220102211531-505230012001--12"},
+    {"id": "wfb-arcane", "spec": "Arcane", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/mage", "kind": "fan", "date": "2026-11-16", "counted": true, "for": "Presence of Mind and Arcane Power burst for duels, with Frost control and Ice Block", "link": "https://talentsforever.com/mage/60/023025102102311531--2030323101013-12"}
+   ],
+   "specs": {
+    "Frost": {
+     "lab_cause": "mostly Ice Block. Against these three the community's build casts it 0.6 to 1.0 times a duel and spends 3 to 5 seconds of each duel inside it, unable to act, while the druid and the shaman heal. The lab's build has no Ice Block and deals 164 damage a second to the druid against 125. In an open duel nobody comes to help during the block, so this is the blind spot above, not a case against the community's build. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/mage-2026-12-07.log.)",
+     "hotfix_note": "Frigid Power being dispellable makes Ice Barrier a little weaker against priests, shamans and warlocks (the duel lab: half a point of Frost's wins against Enhancement, none against Shadow).",
+     "reasons": [
+      {"talents": ["Ice Block", "Cold Snap", "Ice Barrier"], "why": "The defensive chain. Ice Block is the emergency button; Cold Snap resets it and Frost Nova; Ice Barrier absorbs damage and keeps a cast from being pushed back.", "sources": ["every source", "Skill-Capped", "WoWForeverBuilds"]},
+      {"talents": ["Shatter", "Ice Lance", "Fingers of Frost", "Ice Shards", "Improved Frostbolt"], "why": "The burst. Freeze, then crit on the frozen target; Ice Lance hits hard on frozen targets and while moving; Fingers of Frost gives the frozen state without a freeze.", "sources": ["Skill-Capped", "Elitist Gaming", "Forever Battlegrounds"]},
+      {"talents": ["Frostbite", "Permafrost"], "why": "Control. Chills can freeze and slows last longer: the kiting kit.", "sources": ["Wowhead", "RankedBoost"]},
+      {"talents": ["Improved Counterspell"], "why": "A 4-second silence instead of 2: it stops a healer or a caster.", "sources": ["every source", "Skill-Capped"]},
+      {"talents": ["Arcane Concentration"], "why": "Free casts; the main reason for the Arcane points.", "sources": ["Forever Battlegrounds", "DamageMeters"]},
+      {"talents": ["Improved Frost Nova"], "why": "More freezes for Shatter.", "sources": ["Skill-Capped", "Wowhead's text, though its build leaves it out"]},
+      {"talents": ["Arctic Reach"], "why": "Range on the freezes and the slows.", "sources": ["Forever Battlegrounds"]},
+      {"talents": ["Arcane Resilience"], "why": "Armor from Intellect, against rogues and warriors.", "sources": ["WoWForeverBuilds"]},
+      {"talents": ["Arcane Subtlety"], "why": "Harder to dispel, less threat.", "sources": ["RankedBoost"]},
+      {"talents": ["Improved Channeling"], "why": "The cheap row-1 points on the way to Arcane Concentration.", "sources": ["ours"]},
+      {"talents": ["Improved Cone of Cold"], "why": "Damage at melee range when they reach you.", "sources": ["Skill-Capped", "Wowhead"]},
+      {"talents": ["Winter's Chill"], "why": "A crit debuff on the target (reworked in Forever).", "sources": ["Wowhead"]},
+      {"talents": ["Arcane Geometry"], "why": "Range.", "sources": ["RankedBoost"]},
+      {"talents": ["Precision"], "why": "Hit, so the control lands.", "sources": ["WoWForeverBuilds"]},
+      {"talents": ["Arcane Meditation"], "why": "Mana in long fights.", "sources": ["WoWForeverBuilds", "Forever Battlegrounds"]},
+      {"talents": ["Magic Absorption"], "why": "Resistances against casters.", "sources": ["ours"]},
+      {"talents": ["Missile Barrage"], "why": "Frostbolt can make the next Arcane Missiles fast and free: a burst of free damage between freezes.", "sources": ["ours, from its tooltip"]},
+      {"talents": ["Wand Specialization"], "why": "Wand damage while out of mana or kiting at range.", "sources": ["ours"]},
+      {"talents": ["Frost Warding"], "why": "Ice Barrier and Frost Ward absorb 20% more, more armor from Ice Armor, and Frost Ward can negate a Frost spell: survival against Frost mages and casters.", "sources": ["ours, from its tooltip"]},
+      {"talents": ["Arcane Impact"], "why": "Crit for Arcane spells: Arcane Missiles on Missile Barrage and Arcane Explosion.", "sources": ["ours, from its tooltip"]}
+     ],
+     "modes": [
+      "**Battlegrounds:** Skill-Capped tags its build for battlegrounds and duels alike; Wowhead adds Improved Blizzard for large fights. Forever Battlegrounds rates the mage a strong Warsong Gulch defender and a weak flag carrier; its carrier build (below) trades the burst (Ice Shards, Shatter, Improved Frostbolt) for Frost Channeling, Improved Cone of Cold, Frost Warding and Arctic Reach, and it suggests carrying only when no druid, rogue or hunter is free.",
+      "**Duels and world PvP:** the same build. No source drops Ice Block for duels."
+     ]
+    },
+    "Fire": {
+     "lab_cause": "its play rather than one talent. Against the warrior the lab's build spends 4 seconds a duel casting against the Wowhead build's 11 (more Fireballs and Frostbolts, half a Polymorph a duel) and deals 192 damage a second against 148; against the rogue the Wowhead build spends one global cooldown a duel on Polymorph and deals 68 a second against 91. Which talents make the two play that way is not examined, and the druid gap does not show in the profile. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/mage-2026-12-07.log.)",
+     "shared_note": "No Forever PvP specialist covers Fire; LFCarry's tier list grades it C.",
+     "split_note": "They split on the second tree: Arcane (Presence of Mind, Improved Counterspell) against Frost (Ice Block, Frostbite, Shatter)."
+    },
+    "Arcane": {
+     "lab_cause": "not clear from the records. Against the warrior and the shaman the two deal damage at about the same rate, and the lab's build ends its duels with more health left (48% against 21% against the warrior); the hunter and rogue gaps do not show in the profile (19% and 17%, 12% and 3%). Cause not examined beyond that. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/mage-2026-12-07.log.)",
+     "split_note": "They split on the second tree: Fire (Pyroblast, Impact) against Frost (Ice Block, Shatter)."
+    }
+   }
+  }
+ }
+}

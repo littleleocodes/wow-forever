@@ -2578,7 +2578,7 @@ def root_page(infos):
          "**How to use it:** pick your class below. Its page has a grid of every spec against leveling, raid and PvP, the "
          "recommended picks marked, and a ranking of the specs for each. Every link in the grid opens a build page: the talents (with a "
          "talent calculator link), the order to take them while leveling, and what to press.", "",
-         "| Class | Roles | Fastest leveling (solo) | Most raid damage (DPS in a full raid) | Raid healing | Raid tanking | Most duels won (PvP) |",
+         "| Class | Roles | Fastest leveling (solo) | Most raid damage (DPS in a full raid) | Raid healing | Raid tanking | PvP (the community's build; classes not read yet: most duels won) |",
          "|---|---|---|---|---|---|---|"]
     for i in infos:
         cls = i["cls"]
