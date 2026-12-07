@@ -95,8 +95,14 @@ BOOT_KNIFE_BUFF = 10.0
 # Death Mark's payout cap x 1.5 (the tuning of 2026-12-04, "+50%"): seen on 2026-12-07 in the live tooltip of client 71309 (Wowhead's
 # Forever tooltip of every rank: "((63 + 102 + 0.04 * Attack Power) * ($mcrit / 100 + 1)) * 1.5 ] damage cap"; archived in
 # deep-runs/repin-1207/pull/). 1.0 = the lab before; the December re-pin's adopting run sets 1.5. (The cap's constants are rank 4's at
-# every level, a gap of before: rank 1 is 63 + 102 a point.)
+# every level, a gap of before: rank 1 is 63 + 102 a point; DEATH_MARK_CAP_BY_RANK below.)
 DEATH_MARK_CAP_MULT = 1.0
+# The cap's constants by the rank trained (an old lab gap, found 2026-12-07; not a December change): our text prints each rank's cap at 1 to
+# 5 points, before attack power and crit (rank 1 at 40: 165/267/...: 63 + 102 a point; rank 2 at 48: 98 + 158; rank 3 at 56: 138 + 217;
+# rank 4 at 60: 156 + 245, the constants used at every level so far). On: base and per point read from the rank's own text (1 and 2 points),
+# rank 4's when the text has none. False = the lab before.
+DEATH_MARK_CAP_BY_RANK = False
+DM_CAPS = re.compile(r"(\d+) damage cap")
 DAGGER_PCT = re.compile(r"(\d+)% (?:weapon damage )?\((\d+)% if a Dagger is equipped")            # Hemorrhage, Ghostly Strike: "100% weapon damage (145% if a Dagger is equipped)"
 SHANK_ENERGY = re.compile(r"generating (\d+) Energy")                           # Shank: "... dealing 50% weapon damage and generating 15 Energy"
 POISED = re.compile(r"Energy cost of your next (?:Energy )?ability by (\d+)")   # Poised: "... reduces the Energy cost of your next Energy ability by 10"
@@ -692,7 +698,13 @@ class RogueModule(BaseModule):
             # the official simulator's death_mark.go (2026-11-20, the audit's H13 follow-up): 12% a point with Coup de Grace once, and the
             # payout capped at (156 + 245 a point + 0.04 x attack power a point) x (1 + melee crit) x Coup de Grace, the tooltip's rank 4
             rate = 0.12 * cp * cdg
-            cap = (156.0 + 245.0 * cp + 0.04 * cp * fight.p.attack_power) * (1.0 + fight.p.melee_crit) * cdg * DEATH_MARK_CAP_MULT
+            base, per = 156.0, 245.0
+            if DEATH_MARK_CAP_BY_RANK:
+                caps = [float(x) for x in DM_CAPS.findall(getattr(self.spells.get("Death Mark"), "text", "") or "")]
+                if len(caps) >= 2:
+                    per = caps[1] - caps[0]
+                    base = caps[0] - per
+            cap = (base + per * cp + 0.04 * cp * fight.p.attack_power) * (1.0 + fight.p.melee_crit) * cdg * DEATH_MARK_CAP_MULT
         else:   # the lab before: 10% a point (an assumption) with Coup de Grace twice, no cap
             rate, cap = 0.10 * cp * cdg * cdg, None
         fight.refresh_dot("Death Mark", 1e-6, 1, self.DEATH_MARK_SECONDS, 0.0, 1.0)   # "cannot crit" (Wowhead)

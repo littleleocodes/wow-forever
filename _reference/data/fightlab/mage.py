@@ -42,10 +42,16 @@ SPELLBOOK = _tables.trainer_ranks_only(SPELLBOOK)   # no class-book ranks (2026-
 # chill only (Frostbite still rolls on each). False = the lab before (single target is the same either way); the December re-pin's
 # adopting run turns it on (the Delegator's design of 2026-12-07).
 FOF_PER_WAVE = False
-# Improved Blizzard ("Adds a Chill effect to your Blizzard spell ... 15/25/40% for 1.5 sec") was never modelled: Blizzard's ticks chilled
-# nothing, so the talent measured 0 and Frostbite and Fingers of Frost never rolled on a Blizzard (found 2026-12-07 testing FOF_PER_WAVE).
-# On: each tick chills the target and every other mob in its area, and each chill is a Chill effect for on_chill. False = the lab before;
-# the December re-pin's adopting run turns it on with FOF_PER_WAVE (the knob is a mechanics fix, the off default keeps the records valid).
+# Improved Blizzard was never modelled (an old lab gap, found 2026-12-07 testing FOF_PER_WAVE; not a December change): Blizzard's ticks
+# chilled nothing, so the talent measured 0 and Frostbite and Fingers of Frost never rolled on a Blizzard. Sources, as the text supports:
+# - Improved Blizzard (client 71309, talentsforever's export of 2026-12-05): "Adds a Chill effect to your Blizzard spell. This effect
+#   lowers the target's movement speed by 15/25/40% for 1.5 sec."
+# - Frostbite and Fingers of Frost (the same export): "Gives your Chill effects a ... chance", so a chilling Blizzard tick rolls both.
+# - Blizzard itself (the live 71309 tooltip, every rank: "Ice shards pelt the target area doing ... Frost damage over 8 sec") names no
+#   slow, so without the talent it is no Chill effect and rolls neither: modelled so (the knob needs the talent).
+# - FOF_PER_WAVE above: Blizzard's notes of 2026-12-01, one roll per wave; their developer note says a full channel still very likely procs.
+# On: each tick chills the target and every other mob in its area, and each chill goes through on_chill. False = the lab before; the
+# December re-pin's adopting run turns it on with FOF_PER_WAVE (the Delegator, 2026-12-07: reported apart from the December changes).
 IMP_BLIZZARD_CHILL = False
 FOF_ONE_ROLL = True   # Frostbite and Fingers of Frost share one roll (H21); False = two independent rolls, the lab before
 IB_MULTIPLY = True       # Frigid Power's +15% and the shield's +5% multiply (H21); False = they add, the lab before

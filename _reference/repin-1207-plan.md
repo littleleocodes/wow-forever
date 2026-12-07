@@ -147,6 +147,21 @@ Three sources, all read 2026-12-07 between 08:30 and 09:40:
   area, 15/25/40% for 1.5 s. It is off by default; C turns it on with `FOF_PER_WAVE`. The AoE pick (which takes the talent) is 10-19%
   faster per kill with it.
   No Clearcasting knob (the Delegator: no evidence of what "lower ranks" means).
+  **The Delegator's answers (2026-12-07, design, not the user's word):**
+  - Improved Blizzard's chill and FoF per wave both go on in C, on three conditions:
+    - The sources stand next to the knob (done in `mage.py`): Improved Blizzard's text (client 71309, the 12-05 export) adds a Chill
+      effect to Blizzard. Frostbite and Fingers of Frost act on "your Chill effects". Blizzard's own live 71309 tooltip names no slow,
+      so without the talent it is no Chill effect, and the lab models it that way.
+    - The pick-change list shows the Frost AoE rows three ways (knobs off; chill only; chill and per wave), as an old gap apart from
+      the December changes.
+    - Arcea's Frost AoE lines move only through the dry refresh.
+  - Death Mark's cap by rank: small, so it goes into C (`rogue.DEATH_MARK_CAP_BY_RANK`; off is bit-identical: the Subtlety pick's
+    runs and the mage regression). The base and per-point numbers come from each rank's own text: rank 1 at 40, 63 + 102 a point;
+    rank 2, 98 + 158; rank 3, 138 + 217; rank 4, 156 + 245.
+    - On (100 fights), the cap binds on 75 of 1,062 stores at 40 and 48 of 1,216 at 60.
+    - Time per kill is unchanged to 0.1 s at 40, 48, 56 and 60, with and without x 1.5: most of a large store dies with its mob
+      before the 6 s run out.
+    - The cap path is live: at x 0.01 the pick goes 22.1 -> 26.6 s at 40.
 - **Dry checks at upstream 97ea16a79** (the side worktree; records not written, logs in `deep-runs/repin-1207/`):
   - `flags_bench`: built and run. Its one unknown (Read Leyline, 1259705) is in the committed record already.
   - `apl_validate --all-talents`: no new warning against `apl-validate-all-talents.json`. The only differences are spacing in one
