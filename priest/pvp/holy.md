@@ -1,55 +1,59 @@
-# Holy Priest — PvP (duels)
+# Holy Priest — PvP
 
-[Priest](../README.md) > [PvP (duels)](README.md) > Holy
+[Priest](../README.md) > [PvP](README.md) > Holy
 
-**Duel build** 🔬 (21/30/0) — [open the talent tree](https://talentsforever.com/priest/60/02410210033311-3345502000000053--12). It wins 46% of its duels against the field, number 3 of the 3 priest specs.
+**Thin: 2 counted Forever sources, no agreed build.** Both are shown; neither leads. This page is checked again as guides appear.
 
-**Battleground version** (21/30/0) — [open the talent tree](https://talentsforever.com/priest/60/02430010033311-3335502000010053--12): the duel build with **Silent Resolve 3**, **Holy Binding 1** put back, talents for escapes, defense and control that duels undervalue. It wins 1.0 points fewer of its duels. Judged by duels only: no battleground is simulated yet.
+**What they share:** Twin Disciplines 5, Mental Strength 3-4, Inner Focus 1, Improved Power Word: Shield 3, Soul Warding 1, Twilight Focus 3, Holy Specialization 2-5, Spell Warding 3-5, Divine Fury 5, Holy Nova 1, Improved Healing 3, Holy Binding 1, Litany of Light 1-2, Spirit of Redemption 1, Spiritual Guidance 3, Spiritual Healing 3, Prayer of Mending 1.
 
-## How it plays
+## The builds
 
-In the lab's duels (averages a duel, against the whole field):
+| Source | Kind | Date | Build | What it is for | Counted |
+|---|---|---|---|---|---|
+| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/priest) | fan site or theorycraft | 2026-09-17 | [18/33/0](https://talentsforever.com/priest/60/00500322130101-30255131030111331--12) | battleground healer with Spell Warding and Prayer of Mending | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/priest/holy/) | guide site, named author | 2026-12-02 | [20/31/0](https://talentsforever.com/priest/60/00530400133001-30535100030121331--12) | battlegrounds: Prayer of Mending on the front line; dated 2026-12-02, but the page names the 4 December hotfixes in its game data | yes |
+| [Wowhead (Spanklord)](https://www.wowhead.com/forever/guide/classes/priest/holy/talent-builds-pve-healer) | guide site, named author | 2026-12-05 | [34/17/0](https://talentsforever.com/priest/60/005305201333011331-3020511302--12) | its PvP section, "Best Holy Priest PvP Build" | no: not counted here: 34 Discipline points, Discipline by this project's rule; its author files it under Holy ([Discipline](discipline.md)) |
 
-- **Presses:** Power Word: Shield 3.2, Renew 2.1, Dispel Magic 1.3, Shadow Word: Pain 1.1, Mana Burn 1.0, Psychic Scream 0.9, Mind Blast 0.9, Smite 0.8, Devouring Plague 0.8, Holy Fire 0.7; between them, the wand.
-- **Damage:** Wand 36%, Shadow Word: Pain 16%, Mind Blast 13%, Devouring Plague 11%, Mana Burn 9%.
-- **Control on the foe:** Psychic Scream 6.7 s.
-- Measured on the search's winner; the duel build adds Improved Renew 3, Meditation 3 to it.
+Wowhead (Spanklord)'s Holy PvP build is in the table but not counted: with 34 Discipline points it is Discipline by this project's rule, and it is counted on [Discipline](discipline.md). The healer builds split between Discipline and Holy, short of 30 points in either, are on [Discipline-Holy (healer)](discipline-holy-healer.md).
 
-## Matchups
+Not read: Skill-Capped: no Holy priest guide. Mobalytics: one priest PvP guide (Shadow). RankedBoost: one priest PvP page (Discipline). LFCarry: no priest PvP page. Reddit and aotc.gg: closed to our tools.
 
-| Against | Their build | Wins | Health margin |
-|---|---|---|---|
-| Warrior | [31/20/0](https://talentsforever.com/warrior/60/03303213032215111-5500013501--12) | 92% | +38 |
-| Rogue | [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | 77% | +29 |
-| Priest | [14/3/34](https://talentsforever.com/priest/60/00531010103-3-45002221211312251-12) | 0% | -54 |
-| Hunter | [5/46/0](https://talentsforever.com/hunter/60/5-3453552011523151--12) | 89% | +65 |
-| Warlock | [5/36/10](https://talentsforever.com/warlock/60/14-0055203201221301351-0055-12) | 6% | -38 |
-| Paladin | [0/20/31](https://talentsforever.com/paladin/60/-50322130013-05233011201301351-12) | 20% | -34 |
-| Shaman | [8/39/4](https://talentsforever.com/shaman/60/053-055030313051212251-04-12) | 5% | -37 |
-| Druid | [11/24/16](https://talentsforever.com/druid/60/05102201-0523200212011212-05033031001-12) | 29% | -22 |
-| Mage | [3/5/43](https://talentsforever.com/mage/60/003-5-053532330121331251-12) | 100% | +85 |
+## Since the sources were written
 
-**Their build:** the class's most-tagged PvP build on talentsforever.com (the field). **Health margin:** your share of health left at the end minus theirs, in points, averaged over the duels (above 0: you end healthier).
+- 2026-12-04 (priest tuning, Shadow only): Shadow Weaving 3% a stack (from 2%); Improved Mind Flay makes each tick 18% or 35% stronger than the last by rank (from 20%). Read from the hotfix data; the notes' own reading of Improved Mind Flay differed.
 
-## Talents real PvP rates that it leaves out
+The 2026-12-04 tuning raised two Shadow talents, Shadow Weaving and Improved Mind Flay, and touched nothing in Discipline or Holy. A build is marked "written before" only when it holds one of them: Skill-Capped's Shadow and Discipline-Shadow builds and Wowhead (Jereico)'s Shadow build. Forever Battlegrounds names the change in its game data, and Mobalytics' guide is dated the day itself. The change makes talents these builds already take stronger, not different.
 
-What taking each would change in the duels (points of win rate, its points taken from the build's cheapest talents), and who rates it:
+## The duel lab's note
 
-- **Improved Renew** 0 -> 3: +0.7 (1 of 1 TBC/WotLK builds); [that build](https://talentsforever.com/priest/60/02420210131311-3344503000000053--12)
-- **Meditation** 1 -> 3: +0.2 (1 of 1 TBC/WotLK builds); [that build](https://talentsforever.com/priest/60/02410210033311-3055513000000053--12)
-- **Holy Reach** 0 -> 1: +0.1 (1 of 1 TBC/WotLK builds); [that build](https://talentsforever.com/priest/60/02420210131311-3055503010000053--12)
-- **Holy Binding** 0 -> 1: +0.0 (class audit: low, defensive); [that build](https://talentsforever.com/priest/60/02420210131311-3055503000010053--12)
-- **Spirit of Redemption** 0 -> 1: +0.0 (1 of 1 TBC/WotLK builds); [that build](https://talentsforever.com/priest/60/02420210131311-3055503000000153--12)
-- **Inspiration** 0 -> 3: -0.1 (1 of 1 TBC/WotLK builds); [that build](https://talentsforever.com/priest/60/02420210131311-3044503300000053--12)
+This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
+
+The duel lab still plays the priest's numbers from before the 2026-12-04 tuning (Shadow Weaving, Improved Mind Flay); they come in with the December re-pin.
+
+| Build | Source | Duels won against the field | Easiest | Hardest |
+|---|---|---|---|---|
+| [18/33/0](https://talentsforever.com/priest/60/00500322130101-30255131030111331--12) | WoWForeverBuilds | 35% | Mage 100% | Shaman 0% |
+| [20/31/0](https://talentsforever.com/priest/60/00530400133001-30535100030121331--12) | Forever Battlegrounds (Rag) | 33% | Mage 100% | Warlock 0% |
+
+240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
+
+- **The lab's own duel build:** 21/30/0, 46% of duels ([open the talent tree](https://talentsforever.com/priest/60/02410210033311-3345502000000053--12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the WoWForeverBuilds build): the rogue 77% and 49%, the druid 29% and 2%, the paladin 20% and 0%, the warrior 92% and 82%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **What wins those duels for the lab's build:** cause not examined.
+- **It agrees on:** Improved Power Word: Shield, Soul Warding, Twilight Focus, Holy Specialization, Spell Warding, Divine Fury, Spiritual Guidance, Spiritual Healing.
+- **It leaves out:** Twin Disciplines (2 of 2 sources take 5; it takes 4), Mental Strength (2 of 2 sources take 3-4; it takes 2), Inner Focus (2 of 2 sources take 1; it takes 0), Holy Nova (2 of 2 sources take 1; it takes 0), Improved Healing (2 of 2 sources take 3; it takes 0), Holy Binding (2 of 2 sources take 1; it takes 0), Litany of Light (2 of 2 sources take 1-2; it takes 0), Spirit of Redemption (2 of 2 sources take 1; it takes 0), Prayer of Mending (2 of 2 sources take 1; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown; the others carry their measured cost below.
+- **Measured in duels, as options only:** Spirit of Redemption 0 -> 1: +0.0 points of wins.
+- **It takes what no source takes:** Wand Specialization, Improved Mana Burn, Improved Renew.
 
 ## Limits
 
-- The duel lab: level-60 one-against-one duels in an open field (no line of sight, no terrain), dungeon-blue gear, no consumables, racials or trinkets, 240 duels a matchup with both start orders; the lab's AI against the lab's AI. A model of stated assumptions, not a measurement.
+- The sources were read on 2026-12-07 and decoded against the live talent trees (client 1.60.1.71309); each counted build is legal there. A community build is what players recommend, not a measurement; no simulator plays battlegrounds.
+- Talentsforever.com's popular list carries no mode, so it is no PvP source on its own.
 
-More: [the research page](../research/pvp/README.md) (every tree's search, the blind-spot check, the never-cast talents) and [every matchup of the field](../../_reference/pvp-matchups.md).
+More: [the research page](../research/pvp/README.md) (the duel lab's searches and checks) and [every matchup of the field](../../_reference/pvp-matchups.md).
 
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-04 from the duel lab's records (the newest: 2026-12-04). Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-07 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

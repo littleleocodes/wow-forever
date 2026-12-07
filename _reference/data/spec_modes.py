@@ -64,6 +64,9 @@ HYBRID_NAMES = {
     ("paladin", "Hybrid Holy/Protection"): ("Holy-Prot", "hybrid-holy-protection", "Holy Shock and Divine Favor with Protection's Precision, Toughness and Swift Judgement and Retribution's judgement talents: Holy's leveling rotation short of 30 Holy points (2026-11-15, the open leveling search)."),
     ("priest", "Hybrid Discipline/Holy"): ("Smite", "smite", "Damage from Smite and Holy Fire, carried by Discipline talents."),
     ("priest", "Hybrid Discipline/Shadow"): ("Discipline-Shadow", "hybrid-discipline-shadow", "Shadow's dots and Shadow Weaving, Vampiric Embrace and Darkness with Discipline's Mental Strength and Soul Warding."),
+    # PvP pages only (2026-12-07, the Delegator's hybrid rule for the community PvP pages): healer splits short of 30 points, named apart
+    # from Smite so the two cannot be mistaken; no build of ours carries this spec.
+    ("priest", "Hybrid Discipline/Holy (healer)"): ("Discipline-Holy (healer)", "discipline-holy-healer", "A healer split between Discipline and Holy, short of 30 points in either: the community's PvP healer builds."),
     ("priest", "Hybrid Holy/Shadow"): ("Holy-Shadow", "hybrid-holy-shadow", "Points in all three trees: Discipline's Soul Warding, Holy's Searing Light and Shadow's Shadow Weaving."),
     ("rogue", "Hybrid Assassination/Combat"): ("Daggers (split)", "daggers-split", "Daggers with points split between Assassination and Combat."),
     ("rogue", "Hybrid Combat/Subtlety"): ("Combat-Subtlety", "combat-subtlety", "Subtlety's openers, Ghostly Strike and Hemorrhage with Combat's weapon talents (2026-10-08, the open leveling search)."),

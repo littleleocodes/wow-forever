@@ -108,8 +108,14 @@ def sources(cls, spec=None):
                 s["flat"], s["errors"] = None, [str(e)]
             if s["flat"]:
                 s["split"] = split(cls, s["flat"])
-        ch = c.get("changed_on")   # the class's last tuning: a source dated before it is "written before the <date> changes"
-        if ch and len(s.get("date") or "") == 10 and s["date"] < ch:
+        # the class's last tuning: a source dated before it is "written before the <date> changes"; a spec its tuning left alone
+        # sets its own "changed_on" (null: nothing to mark)
+        ch = ((c.get("specs") or {}).get(s.get("spec")) or {}).get("changed_on", c.get("changed_on"))
+        # by build first (the Delegator, 2026-12-07): with the class's "changed_talents" listed, a build is marked only when it holds
+        # one of them; the spec's date is the fallback for a source with no build
+        if c.get("changed_talents") and s.get("flat"):
+            ch = c.get("changed_on") if any(s["flat"].get(t) for t in c["changed_talents"]) else None
+        if ch and len(s.get("date") or "") == 10 and s["date"] < ch and not s.get("after_change"):   # a page that shows the change wins its date
             s["before"] = ch
         elif ch and s.get("date") == ch and not s.get("after_change"):   # dated the day itself: not known which side (the Delegator, 2026-12-07)
             s["sameday"] = ch

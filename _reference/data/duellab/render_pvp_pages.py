@@ -465,12 +465,18 @@ def community_page(cls, spec):
         what = s.get("variant") or s.get("for") or s.get("section") and f"its PvP section, \"{s['section']}\"" or s.get("note") or "-"
         if PC.copies(cls, s["id"]):
             what += f"; also posted by {', '.join(PC.copies(cls, s['id']))}"
+            first = min((x for x in PC.sources(cls) if x.get("copy_of") == s["id"] and len(x.get("date") or "") == 10), key=lambda x: x["date"], default=None)
+            if first and first["date"] < (s.get("date") or "9"):
+                what += f" (the same build was first posted there on {first['date']}" + (", during the beta, before the 2026-11-04 launch)" if first["date"] < "2026-11-04" else ")")
         if a["near_copies"].get(s["id"]):
             what += "; near copy of " + ", ".join(f"{n}'s ({k} point{'s' if k > 1 else ''} moved)" for n, k in a["near_copies"][s["id"]])
         if s.get("before"):
             what += f"; written before the {s['before']} changes"
         if s.get("sameday"):
             what += f"; dated {s['sameday']}, the day of the changes: not known whether written before or after"
+        ch = PC.load()["classes"][cls].get("changed_on")
+        if s.get("after_change") and ch and (s.get("date") or "9") < ch:   # dated earlier, but the page shows the change
+            what += f"; dated {s['date']}, but {s['after_change']}"
         cnt = ("yes" if s.get("counted") and not s.get("errors") else
                f"no: {'; '.join(s['errors'])}" if s.get("errors") else f"no: {s.get('why_not', 'shown only')}")
         o.append(f"| [{s['name']}]({s['url']}) | {kind_label(s['kind'])} | {s['date']} | {bld} | {what} | {cnt} |")

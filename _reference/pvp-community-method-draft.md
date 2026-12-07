@@ -22,6 +22,14 @@ for the lead build "PvP specialist's build"). The worked example is `_reference/
   - An identical build counts once, under the PvP specialist's source, else the earliest one; the copies are named beside it.
   - A build that differs from another by one or two moved points counts separately, and the page says "near copy of" the other.
   - A build counts only if it was read at its own page, never through a search summary or another site's listing.
+  - When the identical build was first posted earlier than the counted page (WoWForeverBuilds' of 2026-09-17, during the beta), the
+    row says so, so the reader knows the build predates launch although the page carrying it is newer.
+- **Split builds** (the Delegator, 2026-12-07): a build with fewer than 30 points in every tree gets a hybrid PvP page of its own when
+  (a) a named hybrid page already exists for that split and purpose, or (b) two or more countable sources post it as a build of its
+  own. Otherwise it is a "not counted here" row on the page its author files it under. In every case the page its author files it
+  under carries the row and a sentence pointing to where it is counted (the hunter's Survival page). A hybrid page with fewer than
+  three counted sources is thin like any other. A split that shares its trees with a named hybrid of another purpose gets a name of
+  its own (the priest's Discipline-Holy (healer), not Smite).
 - **Shapes tied on the count** (2026-12-07): when no shape is taken by more counted builds than another, the lead rule's second step
   decides among all the tied shapes (the most PvP-focused named source, then the newer).
   - A build given as a split only (no talents) is shown and not counted.
@@ -100,6 +108,12 @@ for the lead build "PvP specialist's build"). The worked example is `_reference/
 - A hotfix that changes a talent or a spell a community build relies on marks that build **"written before the <date> changes"**,
   naming the change. The lab, or our own reading of the change, can say whether it matters. The build is not replaced until sources
   written after the change exist.
+- The mark is by build first (the Delegator, 2026-12-07): with the class's changed talents listed (`changed_talents`), a build is
+  marked only when it holds one of them (the priest's 12-04 tuning: Shadow Weaving and Improved Mind Flay; a Discipline build with
+  Shadow points that holds neither is not marked). Without the list, or for a source with no build, the class's date applies, and a
+  spec its tuning left alone may set its own (`changed_on`, null: nothing to mark).
+- A source dated on the day of the changes is marked "not known whether written before or after". A page that shows the change
+  (a modified time after the notes, or game data naming the hotfixes) is taken as written after, whatever date it carries.
 - Classes whose PvP moved on 12-04 (rogue, hunter, Shadow priest, shaman, paladin) start with that mark on every source older than the
   change.
 - The pages say when the sources were last checked. A re-check happens at every class-tuning hotfix and at least once a month.

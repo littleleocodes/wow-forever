@@ -2169,6 +2169,1091 @@
    "gear": null,
    "date": "2026-12-07"
   },
+  "https://talentsforever.com/priest/60/00500322130101-30255131030111331--12": {
+   "class": "priest",
+   "source": "wfb-holy",
+   "split": "18/33/0",
+   "win": 0.3516,
+   "win3": 0.3565,
+   "win4": 0.3468,
+   "margin": -0.1479,
+   "by": {
+    "warrior": [
+     0.8208,
+     0.0,
+     0.3001
+    ],
+    "rogue": [
+     0.4917,
+     0.0042,
+     0.0496
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.6887
+    ],
+    "hunter": [
+     0.875,
+     0.0,
+     0.5442
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.6183
+    ],
+    "paladin": [
+     0.0,
+     0.0,
+     -0.5262
+    ],
+    "shaman": [
+     0.0,
+     0.0,
+     -0.3958
+    ],
+    "druid": [
+     0.0208,
+     0.0,
+     -0.8426
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.8864
+    ]
+   },
+   "casts": {
+    "Wand": 16.2,
+    "Power Word: Shield": 3.36,
+    "Renew": 2.46,
+    "Psychic Scream": 1.11,
+    "Shadow Word: Pain": 1.09,
+    "Dispel Magic": 1.08,
+    "Smite": 0.92,
+    "Mana Burn": 0.82,
+    "Mind Blast": 0.8,
+    "Prayer of Mending": 0.73,
+    "Devouring Plague": 0.69,
+    "Holy Fire": 0.62,
+    "Flash Heal": 0.57,
+    "Greater Heal": 0.48,
+    "Inner Focus": 0.39,
+    "Heal": 0.18,
+    "Abolish Disease": 0.14,
+    "Inner Fire": 0.07
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/priest/60/005003231311111531-320510320301--12": {
+   "class": "priest",
+   "source": "skillcapped-disc",
+   "split": "31/20/0",
+   "win": 0.3542,
+   "win3": 0.3574,
+   "win4": 0.3509,
+   "margin": -0.0993,
+   "by": {
+    "warrior": [
+     0.8542,
+     0.0,
+     0.3845
+    ],
+    "rogue": [
+     0.325,
+     0.0,
+     -0.0246
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.653
+    ],
+    "hunter": [
+     0.9542,
+     0.0,
+     0.7058
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.5306
+    ],
+    "paladin": [
+     0.0417,
+     0.0042,
+     -0.4841
+    ],
+    "shaman": [
+     0.0083,
+     0.0,
+     -0.386
+    ],
+    "druid": [
+     0.0333,
+     0.0,
+     -0.7823
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.8831
+    ]
+   },
+   "casts": {
+    "Wand": 18.22,
+    "Power Word: Shield": 3.6,
+    "Renew": 2.47,
+    "Penance": 2.27,
+    "Psychic Scream": 1.24,
+    "Mana Burn": 1.22,
+    "Dispel Magic": 1.14,
+    "Shadow Word: Pain": 1.12,
+    "Devouring Plague": 0.75,
+    "Mind Blast": 0.75,
+    "Holy Fire": 0.66,
+    "Power Infusion": 0.43,
+    "Greater Heal": 0.35,
+    "Inner Focus": 0.29,
+    "Flash Heal": 0.26,
+    "Smite": 0.16,
+    "Abolish Disease": 0.14,
+    "Heal": 0.11,
+    "Inner Fire": 0.09
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/priest/60/00530020033-3-55002221201312051-12": {
+   "class": "priest",
+   "source": "wowhead-shadow",
+   "split": "16/3/32",
+   "win": 0.8315,
+   "win3": 0.838,
+   "win4": 0.825,
+   "margin": 0.4146,
+   "by": {
+    "warrior": [
+     1.0,
+     0.0,
+     0.5714
+    ],
+    "rogue": [
+     0.9542,
+     0.0,
+     0.2724
+    ],
+    "priest": [
+     0.4417,
+     0.0,
+     -0.0304
+    ],
+    "hunter": [
+     0.9792,
+     0.0,
+     0.3892
+    ],
+    "warlock": [
+     0.85,
+     0.0,
+     0.3338
+    ],
+    "paladin": [
+     0.7167,
+     0.0,
+     0.2941
+    ],
+    "shaman": [
+     0.6,
+     0.0,
+     0.1148
+    ],
+    "druid": [
+     1.0,
+     0.0,
+     0.9283
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.9106
+    ]
+   },
+   "casts": {
+    "Mind Flay": 2.57,
+    "Power Word: Shield": 2.3,
+    "Mind Blast": 1.93,
+    "Shadow Word: Pain": 1.3,
+    "Vampiric Embrace": 1.25,
+    "Devouring Plague": 1.23,
+    "Smite": 1.21,
+    "Wand": 0.88,
+    "Dispel Magic": 0.71,
+    "Psychic Scream": 0.52,
+    "Shadow Word: Death": 0.44,
+    "Silence": 0.32,
+    "Abolish Disease": 0.11,
+    "Mana Burn": 0.1
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/priest/60/0053002013332115-320500330001-05-12": {
+   "class": "priest",
+   "source": "wowhead-disc",
+   "split": "29/17/5",
+   "win": 0.362,
+   "win3": 0.362,
+   "win4": 0.362,
+   "margin": -0.1021,
+   "by": {
+    "warrior": [
+     0.8375,
+     0.0,
+     0.3482
+    ],
+    "rogue": [
+     0.3542,
+     0.0,
+     0.0028
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.6367
+    ],
+    "hunter": [
+     0.9875,
+     0.0,
+     0.6905
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.544
+    ],
+    "paladin": [
+     0.05,
+     0.0,
+     -0.4665
+    ],
+    "shaman": [
+     0.0083,
+     0.0,
+     -0.3661
+    ],
+    "druid": [
+     0.0208,
+     0.0,
+     -0.8076
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.8356
+    ]
+   },
+   "casts": {
+    "Wand": 19.09,
+    "Power Word: Shield": 3.4,
+    "Renew": 2.52,
+    "Penance": 2.06,
+    "Psychic Scream": 1.29,
+    "Shadow Word: Pain": 1.13,
+    "Mana Burn": 1.12,
+    "Dispel Magic": 1.05,
+    "Devouring Plague": 0.76,
+    "Mind Blast": 0.73,
+    "Holy Fire": 0.65,
+    "Greater Heal": 0.31,
+    "Inner Focus": 0.29,
+    "Flash Heal": 0.28,
+    "Heal": 0.15,
+    "Smite": 0.15,
+    "Abolish Disease": 0.12,
+    "Inner Fire": 0.04
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/priest/60/005300231303211531--15052221-12": {
+   "class": "priest",
+   "source": "rankedboost-disc",
+   "split": "33/0/18",
+   "win": 0.3752,
+   "win3": 0.3782,
+   "win4": 0.3722,
+   "margin": -0.1505,
+   "by": {
+    "warrior": [
+     0.8208,
+     0.0,
+     0.3118
+    ],
+    "rogue": [
+     0.625,
+     0.0,
+     0.1429
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.7083
+    ],
+    "hunter": [
+     0.8667,
+     0.0,
+     0.4718
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.7079
+    ],
+    "paladin": [
+     0.0042,
+     0.0,
+     -0.5443
+    ],
+    "shaman": [
+     0.0042,
+     0.0,
+     -0.4086
+    ],
+    "druid": [
+     0.0833,
+     0.0,
+     -0.7095
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.8206
+    ]
+   },
+   "casts": {
+    "Wand": 15.1,
+    "Power Word: Shield": 3.22,
+    "Renew": 2.22,
+    "Penance": 1.55,
+    "Psychic Scream": 1.23,
+    "Mana Burn": 1.12,
+    "Shadow Word: Pain": 1.01,
+    "Dispel Magic": 0.83,
+    "Devouring Plague": 0.69,
+    "Holy Fire": 0.6,
+    "Mind Blast": 0.59,
+    "Power Infusion": 0.36,
+    "Flash Heal": 0.28,
+    "Inner Focus": 0.27,
+    "Greater Heal": 0.26,
+    "Mind Flay": 0.19,
+    "Heal": 0.15,
+    "Abolish Disease": 0.12,
+    "Smite": 0.07,
+    "Inner Fire": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/priest/60/00530323101--35032221011311251-12": {
+   "class": "priest",
+   "source": "skillcapped-shadow",
+   "split": "18/0/33",
+   "win": 0.6882,
+   "win3": 0.7023,
+   "win4": 0.6741,
+   "margin": 0.2611,
+   "by": {
+    "warrior": [
+     1.0,
+     0.0,
+     0.5186
+    ],
+    "rogue": [
+     0.8917,
+     0.0,
+     0.1744
+    ],
+    "priest": [
+     0.2083,
+     0.0,
+     -0.1712
+    ],
+    "hunter": [
+     0.875,
+     0.0042,
+     0.2511
+    ],
+    "warlock": [
+     0.5083,
+     0.0042,
+     0.0247
+    ],
+    "paladin": [
+     0.4042,
+     0.0,
+     -0.054
+    ],
+    "shaman": [
+     0.4333,
+     0.0,
+     -0.0592
+    ],
+    "druid": [
+     1.0,
+     0.0,
+     0.8312
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.9084
+    ]
+   },
+   "casts": {
+    "Power Word: Shield": 2.36,
+    "Mind Flay": 2.29,
+    "Mind Blast": 2.02,
+    "Shadow Word: Pain": 1.34,
+    "Vampiric Embrace": 1.27,
+    "Devouring Plague": 1.27,
+    "Wand": 1.2,
+    "Smite": 1.12,
+    "Dispel Magic": 0.71,
+    "Shadow Word: Death": 0.5,
+    "Psychic Scream": 0.49,
+    "Silence": 0.33,
+    "Abolish Disease": 0.11,
+    "Mana Burn": 0.09
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/priest/60/005304--55052221201312251-12": {
+   "class": "priest",
+   "source": "fbg-shadow",
+   "split": "12/0/39",
+   "win": 0.672,
+   "win3": 0.6838,
+   "win4": 0.6602,
+   "margin": 0.2452,
+   "by": {
+    "warrior": [
+     0.925,
+     0.0,
+     0.4626
+    ],
+    "rogue": [
+     0.6625,
+     0.0,
+     0.0287
+    ],
+    "priest": [
+     0.5333,
+     0.0,
+     -0.0284
+    ],
+    "hunter": [
+     0.9167,
+     0.0,
+     0.3248
+    ],
+    "warlock": [
+     0.4333,
+     0.0,
+     0.0124
+    ],
+    "paladin": [
+     0.4583,
+     0.0,
+     0.0099
+    ],
+    "shaman": [
+     0.225,
+     0.0,
+     -0.2448
+    ],
+    "druid": [
+     1.0,
+     0.0,
+     0.8225
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.9118
+    ]
+   },
+   "casts": {
+    "Power Word: Shield": 2.28,
+    "Mind Flay": 2.0,
+    "Mind Blast": 1.98,
+    "Wand": 1.36,
+    "Vampiric Embrace": 1.27,
+    "Shadow Word: Pain": 1.26,
+    "Devouring Plague": 1.26,
+    "Smite": 1.09,
+    "Dispel Magic": 0.69,
+    "Psychic Scream": 0.51,
+    "Shadow Word: Death": 0.5,
+    "Silence": 0.33,
+    "Abolish Disease": 0.11,
+    "Mana Burn": 0.08
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/priest/60/00530400133001-30535100030121331--12": {
+   "class": "priest",
+   "source": "fbg-holy",
+   "split": "20/31/0",
+   "win": 0.3294,
+   "win3": 0.3338,
+   "win4": 0.325,
+   "margin": -0.1566,
+   "by": {
+    "warrior": [
+     0.6417,
+     0.0,
+     0.149
+    ],
+    "rogue": [
+     0.4292,
+     0.0,
+     0.0411
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.6624
+    ],
+    "hunter": [
+     0.9,
+     0.0,
+     0.5916
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.6042
+    ],
+    "paladin": [
+     0.0083,
+     0.0,
+     -0.5362
+    ],
+    "shaman": [
+     0.0042,
+     0.0,
+     -0.4365
+    ],
+    "druid": [
+     0.0208,
+     0.0,
+     -0.7965
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.8968
+    ]
+   },
+   "casts": {
+    "Wand": 15.7,
+    "Power Word: Shield": 3.44,
+    "Renew": 2.54,
+    "Psychic Scream": 1.19,
+    "Shadow Word: Pain": 1.16,
+    "Dispel Magic": 1.12,
+    "Mind Blast": 0.96,
+    "Smite": 0.85,
+    "Mana Burn": 0.82,
+    "Devouring Plague": 0.74,
+    "Prayer of Mending": 0.73,
+    "Flash Heal": 0.66,
+    "Holy Fire": 0.64,
+    "Greater Heal": 0.56,
+    "Inner Focus": 0.49,
+    "Heal": 0.24,
+    "Inner Fire": 0.15,
+    "Abolish Disease": 0.13
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/priest/60/005305001330011531-3053510003--12": {
+   "class": "priest",
+   "source": "fbg-disc",
+   "split": "31/20/0",
+   "win": 0.331,
+   "win3": 0.3287,
+   "win4": 0.3333,
+   "margin": -0.1447,
+   "by": {
+    "warrior": [
+     0.7375,
+     0.0,
+     0.259
+    ],
+    "rogue": [
+     0.2667,
+     0.0,
+     -0.0937
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.7035
+    ],
+    "hunter": [
+     0.9167,
+     0.0042,
+     0.6319
+    ],
+    "warlock": [
+     0.0125,
+     0.0,
+     -0.4997
+    ],
+    "paladin": [
+     0.0208,
+     0.0,
+     -0.4644
+    ],
+    "shaman": [
+     0.0,
+     0.0,
+     -0.4467
+    ],
+    "druid": [
+     0.0042,
+     0.0,
+     -0.8521
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.8547
+    ]
+   },
+   "casts": {
+    "Wand": 17.92,
+    "Power Word: Shield": 3.46,
+    "Penance": 2.62,
+    "Renew": 2.37,
+    "Psychic Scream": 1.23,
+    "Dispel Magic": 1.15,
+    "Shadow Word: Pain": 1.13,
+    "Mana Burn": 1.12,
+    "Devouring Plague": 0.77,
+    "Mind Blast": 0.75,
+    "Holy Fire": 0.66,
+    "Power Infusion": 0.52,
+    "Inner Focus": 0.42,
+    "Greater Heal": 0.42,
+    "Flash Heal": 0.29,
+    "Heal": 0.24,
+    "Smite": 0.19,
+    "Inner Fire": 0.15,
+    "Abolish Disease": 0.14
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/priest/60/005305201333011331-3020511302--12": {
+   "class": "priest",
+   "source": "wowhead-holy",
+   "split": "34/17/0",
+   "win": 0.3961,
+   "win3": 0.3949,
+   "win4": 0.3972,
+   "margin": -0.0723,
+   "by": {
+    "warrior": [
+     0.9208,
+     0.0,
+     0.4336
+    ],
+    "rogue": [
+     0.575,
+     0.0,
+     0.1802
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.6924
+    ],
+    "hunter": [
+     0.9833,
+     0.0,
+     0.7622
+    ],
+    "warlock": [
+     0.0167,
+     0.0,
+     -0.5163
+    ],
+    "paladin": [
+     0.05,
+     0.0042,
+     -0.4846
+    ],
+    "shaman": [
+     0.0042,
+     0.0,
+     -0.3778
+    ],
+    "druid": [
+     0.0042,
+     0.0,
+     -0.8059
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.8363
+    ]
+   },
+   "casts": {
+    "Wand": 18.44,
+    "Power Word: Shield": 3.46,
+    "Penance": 2.56,
+    "Renew": 2.42,
+    "Psychic Scream": 1.31,
+    "Shadow Word: Pain": 1.17,
+    "Mana Burn": 1.14,
+    "Dispel Magic": 1.12,
+    "Devouring Plague": 0.8,
+    "Mind Blast": 0.79,
+    "Holy Fire": 0.7,
+    "Power Infusion": 0.48,
+    "Greater Heal": 0.36,
+    "Inner Focus": 0.33,
+    "Flash Heal": 0.29,
+    "Heal": 0.18,
+    "Smite": 0.18,
+    "Abolish Disease": 0.13,
+    "Inner Fire": 0.04
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/priest/60/005305221333011--5500202120131-12": {
+   "class": "priest",
+   "source": "fbg-disc-shadow",
+   "split": "29/0/22",
+   "win": 0.3882,
+   "win3": 0.387,
+   "win4": 0.3894,
+   "margin": -0.0965,
+   "by": {
+    "warrior": [
+     0.8583,
+     0.0,
+     0.3321
+    ],
+    "rogue": [
+     0.7167,
+     0.0,
+     0.2147
+    ],
+    "priest": [
+     0.0333,
+     0.0,
+     -0.4473
+    ],
+    "hunter": [
+     0.8,
+     0.0,
+     0.4538
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.6773
+    ],
+    "paladin": [
+     0.0333,
+     0.0,
+     -0.4672
+    ],
+    "shaman": [
+     0.0208,
+     0.0,
+     -0.4101
+    ],
+    "druid": [
+     0.025,
+     0.0,
+     -0.7268
+    ],
+    "mage": [
+     0.9958,
+     0.0,
+     0.8817
+    ]
+   },
+   "casts": {
+    "Wand": 15.4,
+    "Power Word: Shield": 3.42,
+    "Renew": 2.59,
+    "Penance": 2.09,
+    "Psychic Scream": 1.3,
+    "Mana Burn": 1.13,
+    "Dispel Magic": 1.08,
+    "Shadow Word: Pain": 1.05,
+    "Mind Blast": 0.94,
+    "Devouring Plague": 0.73,
+    "Holy Fire": 0.61,
+    "Greater Heal": 0.59,
+    "Mind Flay": 0.52,
+    "Inner Focus": 0.39,
+    "Flash Heal": 0.25,
+    "Abolish Disease": 0.21,
+    "Heal": 0.21,
+    "Smite": 0.19,
+    "Silence": 0.19,
+    "Inner Fire": 0.03
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/priest/60/00531010103-3-45202221211312051-12": {
+   "class": "priest",
+   "source": "mobalytics-shadow",
+   "split": "14/3/34",
+   "win": 0.7937,
+   "win3": 0.8,
+   "win4": 0.7875,
+   "margin": 0.3594,
+   "by": {
+    "warrior": [
+     1.0,
+     0.0,
+     0.5341
+    ],
+    "rogue": [
+     0.8625,
+     0.0,
+     0.1739
+    ],
+    "priest": [
+     0.4417,
+     0.0,
+     -0.0313
+    ],
+    "hunter": [
+     0.9583,
+     0.0,
+     0.3476
+    ],
+    "warlock": [
+     0.8333,
+     0.0042,
+     0.3357
+    ],
+    "paladin": [
+     0.4792,
+     0.0,
+     0.0368
+    ],
+    "shaman": [
+     0.625,
+     0.0,
+     0.1315
+    ],
+    "druid": [
+     1.0,
+     0.0,
+     0.8748
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.9011
+    ]
+   },
+   "casts": {
+    "Mind Flay": 2.55,
+    "Power Word: Shield": 2.27,
+    "Mind Blast": 1.87,
+    "Shadow Word: Pain": 1.25,
+    "Devouring Plague": 1.24,
+    "Vampiric Embrace": 1.23,
+    "Smite": 1.18,
+    "Wand": 0.83,
+    "Dispel Magic": 0.7,
+    "Psychic Scream": 0.5,
+    "Shadow Word: Death": 0.44,
+    "Silence": 0.33,
+    "Abolish Disease": 0.11,
+    "Mana Burn": 0.08
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/priest/60/005310131332201-3-45002221011311-12": {
+   "class": "priest",
+   "source": "skillcapped-disc-shadow",
+   "split": "25/3/23",
+   "win": 0.4118,
+   "win3": 0.4134,
+   "win4": 0.4102,
+   "margin": -0.0644,
+   "by": {
+    "warrior": [
+     0.8333,
+     0.0,
+     0.3065
+    ],
+    "rogue": [
+     0.6708,
+     0.0,
+     0.1761
+    ],
+    "priest": [
+     0.025,
+     0.0,
+     -0.6715
+    ],
+    "hunter": [
+     0.9875,
+     0.0,
+     0.7705
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.5826
+    ],
+    "paladin": [
+     0.0208,
+     0.0,
+     -0.4837
+    ],
+    "shaman": [
+     0.05,
+     0.0,
+     -0.3852
+    ],
+    "druid": [
+     0.1333,
+     0.0,
+     -0.5537
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.8393
+    ]
+   },
+   "casts": {
+    "Wand": 14.84,
+    "Power Word: Shield": 2.88,
+    "Renew": 2.49,
+    "Penance": 2.11,
+    "Mana Burn": 1.42,
+    "Psychic Scream": 1.21,
+    "Dispel Magic": 1.21,
+    "Shadow Word: Pain": 0.99,
+    "Mind Blast": 0.89,
+    "Devouring Plague": 0.68,
+    "Holy Fire": 0.64,
+    "Mind Flay": 0.46,
+    "Greater Heal": 0.4,
+    "Flash Heal": 0.33,
+    "Inner Focus": 0.32,
+    "Heal": 0.24,
+    "Silence": 0.21,
+    "Abolish Disease": 0.18,
+    "Smite": 0.14,
+    "Inner Fire": 0.04
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/priest/60/0053101313330111-330051310301014--12": {
+   "class": "priest",
+   "source": "skillcapped-disc-holy",
+   "split": "26/25/0",
+   "win": 0.4125,
+   "win3": 0.4125,
+   "win4": 0.4125,
+   "margin": -0.0232,
+   "by": {
+    "warrior": [
+     0.9542,
+     0.0,
+     0.4741
+    ],
+    "rogue": [
+     0.525,
+     0.0,
+     0.1582
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.6774
+    ],
+    "hunter": [
+     0.9958,
+     0.0,
+     0.8222
+    ],
+    "warlock": [
+     0.0167,
+     0.0042,
+     -0.4723
+    ],
+    "paladin": [
+     0.2042,
+     0.0167,
+     -0.2999
+    ],
+    "shaman": [
+     0.0167,
+     0.0,
+     -0.3361
+    ],
+    "druid": [
+     0.0042,
+     0.0,
+     -0.7165
+    ],
+    "mage": [
+     0.9958,
+     0.0,
+     0.853
+    ]
+   },
+   "casts": {
+    "Wand": 20.55,
+    "Power Word: Shield": 3.85,
+    "Renew": 2.78,
+    "Penance": 2.56,
+    "Psychic Scream": 1.41,
+    "Shadow Word: Pain": 1.19,
+    "Dispel Magic": 1.19,
+    "Mana Burn": 1.07,
+    "Mind Blast": 0.95,
+    "Devouring Plague": 0.82,
+    "Holy Fire": 0.69,
+    "Greater Heal": 0.41,
+    "Inner Focus": 0.35,
+    "Smite": 0.27,
+    "Heal": 0.25,
+    "Flash Heal": 0.24,
+    "Abolish Disease": 0.14,
+    "Inner Fire": 0.07
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
   "https://talentsforever.com/rogue/60/005-30500322002-3322032313210211-12": {
    "class": "rogue",
    "source": "rankedboost-subtlety",

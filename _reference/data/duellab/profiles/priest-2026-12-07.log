@@ -1,0 +1,186 @@
+##### Shadow lab
+
+=== priest vs priest: 120 duels, priest wins 49%, loses 50%, draws 1%; 37.5 s a duel
+  priest: 4543 damage a duel (121 a second), 241 healing, 11% health left, 2% mana left
+    damage: Mind Blast 2146, Wand 605, Shadow Word: Pain 557, Mana Burn 547, Shadow Word: Death 333, Smite 329, Mind Flay 17, Devouring Plague 10
+    healing: Vampiric Embrace 231, Devouring Plague heal 10
+    casts: Wand 6.7, Dispel Magic 3.2, Mind Blast 2.9, Power Word: Shield 2.0, Mana Burn 1.9, Shadow Word: Pain 1.4, Smite 1.3, Vampiric Embrace 1.2, Abolish Disease 1.0, Devouring Plague 1.0, Shadow Word: Death 0.4, Mind Flay 0.0
+    seconds: controlled 1.1, casting 14.0, gcd 12.8, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Blackout 1.2; trinket 0.00, interrupted 0.00
+  priest: 4539 damage a duel (121 a second), 261 healing, 12% health left, 2% mana left
+    damage: Mind Blast 2092, Wand 621, Shadow Word: Pain 606, Mana Burn 559, Shadow Word: Death 314, Smite 299, Mind Flay 31, Devouring Plague 15
+    healing: Vampiric Embrace 246, Devouring Plague heal 15
+    casts: Wand 6.8, Dispel Magic 3.3, Mind Blast 2.8, Power Word: Shield 2.0, Mana Burn 1.8, Shadow Word: Pain 1.4, Vampiric Embrace 1.3, Smite 1.1, Devouring Plague 1.1, Abolish Disease 1.0, Shadow Word: Death 0.4, Mind Flay 0.1
+    seconds: controlled 1.0, casting 13.6, gcd 13.0, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Blackout 1.1; trinket 0.00, interrupted 0.00
+
+=== priest vs shaman: 120 duels, priest wins 72%, loses 28%, draws 0%; 21.2 s a duel
+  priest: 4852 damage a duel (229 a second), 1706 healing, 27% health left, 45% mana left
+    damage: Mind Flay 1340, Mind Blast 1289, Shadow Word: Pain 985, Devouring Plague 756, Shadow Word: Death 382, Smite 99
+    healing: Vampiric Embrace 950, Devouring Plague heal 756
+    casts: Mind Flay 2.7, Shadow Word: Pain 2.0, Power Word: Shield 1.9, Mind Blast 1.8, Smite 1.1, Vampiric Embrace 1.0, Psychic Scream 1.0, Devouring Plague 1.0, Shadow Word: Death 0.5
+    seconds: controlled 0.0, casting 11.5, gcd 9.0, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 1.34
+  shaman: 5146 damage a duel (243 a second), 644 healing, 8% health left, 49% mana left
+    damage: Earth Shock 1741, Melee 1477, Windfury 958, Stormstrike 560, Lightning Bolt 409
+    healing: Lesser Healing Wave 644
+    casts: Melee 6.8, Windfury 3.3, Stormstrike 2.5, Earth Shock 2.5, Purge 1.9, Grounding Totem 1.9, Lightning Shield 1.0, Searing Totem 1.0, Tremor Totem 1.0, Ghost Wolf 1.0, Lightning Bolt 0.8, Lesser Healing Wave 0.7
+    seconds: controlled 2.5, casting 2.4, gcd 12.9, idle_swinging 2.4, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Psychic Scream 8.0, Blackout 0.7; trinket 0.03, interrupted 0.00
+
+=== priest vs warlock: 120 duels, priest wins 78%, loses 22%, draws 0%; 94.4 s a duel
+  priest: 6979 damage a duel (74 a second), 5911 healing, 32% health left, 3% mana left
+    damage: Shadow Word: Pain 2200, Mind Blast 1726, Devouring Plague 1712, Wand 500, Shadow Word: Death 427, Smite 314, Mind Flay 101
+    healing: Devouring Plague heal 3678, Vampiric Embrace 2233
+    casts: Wand 8.6, Power Word: Shield 5.1, Mind Blast 4.6, Dispel Magic 3.4, Devouring Plague 3.1, Shadow Word: Pain 3.0, Vampiric Embrace 2.9, Smite 2.2, Mind Flay 1.5, Shadow Word: Death 0.9
+    seconds: controlled 24.2, casting 30.0, gcd 26.6, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.2, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Fear 41.2, Spell Lock 5.6, Death Coil 0.1; trinket 1.00, interrupted 2.21
+  warlock: 8477 damage a duel (90 a second), 2828 healing, 2% health left, 2% mana left
+    damage: Felhunter melee 2342, Bane of Agony 1930, Wand 1546, Drain Life 1388, Corruption 738, Immolate 521, Death Coil 12
+    healing: Create Healthstone 1428, Drain Life 1388, Death Coil 12
+    casts: Wand 16.8, Fear 6.4, Drain Life 5.8, Corruption 4.2, Curse of Tongues 3.5, Bane of Agony 2.3, Shadow Ward 2.2, Immolate 2.0, Create Healthstone 1.0, Life Tap 0.4, Death Coil 0.0
+    seconds: controlled 1.4, casting 44.6, gcd 12.1, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.6, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Blackout 1.8; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Bane of Agony 0.68, fear by Drain Life 0.62, fear by Corruption 0.20, fear by Immolate 0.02
+##### Shadow src
+
+=== priest vs priest: 120 duels, priest wins 51%, loses 49%, draws 0%; 28.5 s a duel
+  priest: 4661 damage a duel (164 a second), 213 healing, 10% health left, 38% mana left
+    damage: Mind Flay 2129, Mind Blast 1617, Shadow Word: Death 483, Shadow Word: Pain 430, Smite 1
+    healing: Vampiric Embrace 213
+    casts: Mind Flay 4.3, Dispel Magic 3.3, Mind Blast 2.2, Power Word: Shield 2.1, Shadow Word: Pain 1.2, Vampiric Embrace 1.0, Devouring Plague 1.0, Abolish Disease 1.0, Shadow Word: Death 0.5, Smite 0.0
+    seconds: controlled 0.6, casting 14.5, gcd 12.5, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Blackout 0.7; trinket 0.00, interrupted 0.00
+  priest: 4617 damage a duel (162 a second), 211 healing, 10% health left, 38% mana left
+    damage: Mind Flay 2200, Mind Blast 1563, Shadow Word: Death 428, Shadow Word: Pain 426
+    healing: Vampiric Embrace 211
+    casts: Mind Flay 4.4, Dispel Magic 3.2, Mind Blast 2.2, Power Word: Shield 2.1, Shadow Word: Pain 1.3, Vampiric Embrace 1.0, Devouring Plague 1.0, Abolish Disease 1.0, Shadow Word: Death 0.4, Smite 0.0
+    seconds: controlled 0.6, casting 14.6, gcd 12.5, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Blackout 0.7; trinket 0.00, interrupted 0.00
+
+=== priest vs shaman: 120 duels, priest wins 39%, loses 61%, draws 0%; 21.8 s a duel
+  priest: 3827 damage a duel (175 a second), 1518 healing, 11% health left, 53% mana left
+    damage: Shadow Word: Pain 1267, Devouring Plague 833, Mind Blast 715, Smite 379, Mind Flay 353, Shadow Word: Death 277, Wand 3
+    healing: Devouring Plague heal 833, Vampiric Embrace 685
+    casts: Smite 2.0, Power Word: Shield 1.9, Mind Flay 1.4, Mind Blast 1.1, Shadow Word: Pain 1.0, Psychic Scream 1.0, Vampiric Embrace 1.0, Devouring Plague 1.0, Silence 0.3, Shadow Word: Death 0.3, Wand 0.0
+    seconds: controlled 0.0, casting 12.0, gcd 9.2, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 2.46
+    WASTE own control broken (a duel): fear by Shadow Word: Pain 0.22
+  shaman: 5795 damage a duel (265 a second), 214 healing, 20% health left, 52% mana left
+    damage: Earth Shock 1923, Melee 1694, Windfury 1146, Stormstrike 588, Lightning Bolt 444
+    healing: Lesser Healing Wave 214
+    casts: Melee 7.8, Windfury 3.9, Stormstrike 2.7, Earth Shock 2.7, Tremor Totem 2.0, Purge 1.9, Lightning Shield 1.0, Searing Totem 1.0, Ghost Wolf 1.0, Lightning Bolt 0.9, Grounding Totem 0.9, Lesser Healing Wave 0.2
+    seconds: controlled 2.0, casting 0.7, gcd 14.2, idle_swinging 4.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Psychic Scream 8.2, Silence 0.9, Blackout 0.2; trinket 0.02, interrupted 0.17
+
+=== priest vs warlock: 120 duels, priest wins 61%, loses 38%, draws 1%; 102.4 s a duel
+  priest: 7413 damage a duel (72 a second), 7019 healing, 14% health left, 3% mana left
+    damage: Shadow Word: Pain 2431, Devouring Plague 1953, Mind Blast 1631, Wand 606, Smite 349, Shadow Word: Death 347, Mind Flay 96
+    healing: Devouring Plague heal 4421, Vampiric Embrace 2598
+    casts: Wand 10.6, Mind Blast 5.3, Power Word: Shield 5.0, Shadow Word: Pain 3.6, Devouring Plague 3.5, Vampiric Embrace 3.2, Mind Flay 2.4, Smite 2.3, Dispel Magic 1.5, Silence 1.3, Shadow Word: Death 0.6
+    seconds: controlled 12.5, casting 46.9, gcd 27.1, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Fear 27.8, Spell Lock 7.1, Death Coil 0.3; trinket 1.00, interrupted 2.80
+  warlock: 10803 damage a duel (105 a second), 3301 healing, 7% health left, 2% mana left
+    damage: Felhunter melee 2993, Wand 2458, Bane of Agony 2100, Drain Life 1819, Corruption 757, Immolate 603, Death Coil 65, Shadow Bolt 7
+    healing: Drain Life 1820, Create Healthstone 1416, Death Coil 65
+    casts: Wand 26.7, Drain Life 8.2, Fear 4.5, Curse of Tongues 3.8, Shadow Ward 3.0, Corruption 2.6, Bane of Agony 2.4, Immolate 1.2, Create Healthstone 1.0, Death Coil 0.1, Life Tap 0.0, Shadow Bolt 0.0
+    seconds: controlled 1.4, casting 43.1, gcd 14.0, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.1, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Silence 6.5, Blackout 1.6; trinket 0.00, interrupted 1.29
+    WASTE own control broken (a duel): fear by Drain Life 0.51, fear by Bane of Agony 0.45, fear by Corruption 0.07, fear by Death Coil 0.01
+##### Discipline lab
+
+=== priest vs rogue: 120 duels, priest wins 75%, loses 25%, draws 0%; 63.4 s a duel
+  priest: 4048 damage a duel (64 a second), 2346 healing, 30% health left, 8% mana left
+    damage: Shadow Word: Pain 989, Wand 970, Mind Blast 925, Devouring Plague 880, Smite 152, Penance 90, Holy Fire 42
+    healing: Penance 796, Greater Heal 648, Renew 398, Flash Heal 313, Devouring Plague heal 101, Heal 90
+    casts: Wand 8.4, Power Word: Shield 3.8, Penance 2.8, Renew 2.5, Psychic Scream 1.9, Mind Blast 1.6, Shadow Word: Pain 1.1, Devouring Plague 1.0, Power Infusion 0.9, Inner Focus 0.7, Flash Heal 0.7, Smite 0.5, Greater Heal 0.4, Heal 0.2, Holy Fire 0.1, Inner Fire 0.1
+    seconds: controlled 19.2, casting 13.0, gcd 14.5, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.8, inactive 0.0
+    control taken (s): Kidney Shot 10.4, Sap 10.0, Blind 7.8, Cheap Shot 4.0, Gouge 1.7; trinket 0.60, interrupted 1.74
+    WASTE own control broken (a duel): fear by Devouring Plague 0.04, fear by Wand 0.01, fear by Shadow Word: Pain 0.01
+  rogue: 5676 damage a duel (90 a second), 0 healing, 4% health left
+    damage: Eviscerate 1564, Melee 1068, Hemorrhage 916, Garrote 867, Melee (off-hand) 586, Instant Poison 334, Ghostly Strike 198, Shank 68, Kick 51, Gouge 23
+    casts: Melee 25.8, Melee (off-hand) 25.8, Hemorrhage 11.1, Shank 4.9, Ghostly Strike 2.6, Kidney Shot 2.6, Kick 2.2, Eviscerate 1.9, Garrote 1.5, Cheap Shot 1.3, Cold Blood 1.1, Premeditation 1.1, Sap 1.0, Blind 0.8, Sprint 0.7, Gouge 0.5
+    seconds: controlled 5.8, casting 0.0, gcd 28.2, idle_swinging 16.5, idle_wanding 0.0, idle_far 0.3, idle_oom 0.0, idle_other 11.0, inactive 0.0
+    control taken (s): Psychic Scream 13.9, Blackout 0.3; trinket 0.97, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.28
+
+=== priest vs druid: 120 duels, priest wins 34%, loses 66%, draws 0%; 66.4 s a duel
+  priest: 6128 damage a duel (92 a second), 4641 healing, 26% health left, 6% mana left
+    damage: Wand 2321, Mana Burn 1071, Shadow Word: Pain 958, Devouring Plague 884, Penance 312, Mind Blast 282, Holy Fire 266, Smite 34
+    healing: Renew 2172, Penance 1079, Devouring Plague heal 813, Greater Heal 385, Heal 161, Flash Heal 30
+    casts: Wand 19.8, Power Word: Shield 3.8, Mana Burn 2.9, Renew 2.8, Psychic Scream 2.4, Penance 1.6, Shadow Word: Pain 1.0, Devouring Plague 1.0, Power Infusion 0.8, Holy Fire 0.7, Mind Blast 0.5, Greater Heal 0.3, Inner Fire 0.3, Heal 0.2, Smite 0.1, Inner Focus 0.1
+    seconds: controlled 2.4, casting 13.7, gcd 14.9, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.1, idle_oom 0.0, idle_other 3.1, inactive 0.0
+    control taken (s): Pounce 2.4; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Wand 0.16, fear by Devouring Plague 0.12, fear by Mana Burn 0.03, fear by Penance 0.03, fear by Shadow Word: Pain 0.01
+  druid: 8298 damage a duel (125 a second), 3736 healing, 44% health left, 40% mana left
+    damage: Rip 2757, Melee 2287, Claw 1352, Rake 1169, Ferocious Bite 640, Pounce 95
+    healing: Regrowth 1876, Swiftmend 1011, Rejuvenation 850
+    casts: Melee 47.9, Claw 8.6, Rake 5.4, Rip 2.5, Rejuvenation 1.7, Feral Charge 1.1, Cat Form 1.0, Pounce 1.0, Swiftmend 0.9, Ferocious Bite 0.8, Regrowth 0.6, Dash 0.6, Innervate 0.5
+    seconds: controlled 8.5, casting 2.0, gcd 22.2, idle_swinging 28.3, idle_wanding 0.0, idle_far 0.3, idle_oom 0.1, idle_other 4.0, inactive 0.0
+    control taken (s): Psychic Scream 17.9, Blackout 0.5; trinket 1.00, interrupted 0.00
+
+=== priest vs paladin: 120 duels, priest wins 42%, loses 57%, draws 0%; 158.4 s a duel
+  priest: 8569 damage a duel (54 a second), 8052 healing, 20% health left, 3% mana left
+    damage: Wand 6190, Mind Blast 873, Mana Burn 638, Penance 406, Holy Fire 258, Smite 167, Shadow Word: Pain 37
+    healing: Renew 4745, Greater Heal 1626, Penance 1151, Heal 461, Flash Heal 69
+    casts: Wand 56.7, Power Word: Shield 7.1, Renew 5.7, Psychic Scream 5.2, Penance 2.1, Mana Burn 1.7, Mind Blast 1.6, Shadow Word: Pain 1.2, Greater Heal 1.1, Dispel Magic 0.9, Power Infusion 0.6, Smite 0.6, Holy Fire 0.6, Heal 0.6, Inner Focus 0.4, Flash Heal 0.1
+    seconds: controlled 21.5, casting 17.9, gcd 27.5, idle_swinging 0.0, idle_wanding 3.4, idle_far 0.0, idle_oom 3.4, idle_other 0.3, inactive 0.0
+    control taken (s): Hammer of Justice 16.2, Repentance 14.8; trinket 0.71, interrupted 0.00
+    WASTE damage into immunity (a duel): Wand 1.96, Mind Blast 0.03
+    WASTE own control broken (a duel): fear by Wand 1.27, fear by Penance 0.01
+  paladin: 11885 damage a duel (75 a second), 5169 healing, 26% health left, 4% mana left
+    damage: Melee 5939, Holy Strike 2569, Seal of Command 1653, Judgement 1329, Consecration 319, Hammer of Wrath 76
+    healing: Lay on Hands 3022, Holy Light 1503, Flash of Light 644
+    casts: Melee 34.2, Holy Strike 12.6, Judgement 10.0, Hammer of Justice 3.4, Seal of Command 3.1, Repentance 2.5, Swift Judgement 2.0, Flash of Light 1.9, Cleanse 1.1, Holy Light 1.1, Consecration 1.0, Templar's Bulwark 0.9, Lay on Hands 0.8, Divine Protection 0.6, Divine Shield 0.4, Hammer of Wrath 0.1
+    seconds: controlled 22.6, casting 6.4, gcd 34.7, idle_swinging 74.5, idle_wanding 0.0, idle_far 0.0, idle_oom 7.2, idle_other 0.1, inactive 0.0
+    control taken (s): Psychic Scream 34.2, Blackout 0.5; trinket 1.00, interrupted 0.00
+    WASTE own control broken (a duel): Repentance by Melee 1.07, Repentance by Judgement 0.41
+##### Discipline src
+
+=== priest vs rogue: 120 duels, priest wins 36%, loses 64%, draws 0%; 64.9 s a duel
+  priest: 3647 damage a duel (56 a second), 2142 healing, 12% health left, 6% mana left
+    damage: Shadow Word: Pain 951, Devouring Plague 905, Wand 859, Mind Blast 737, Smite 86, Holy Fire 66, Penance 43
+    healing: Penance 716, Greater Heal 447, Renew 380, Flash Heal 308, Devouring Plague heal 145, Heal 95
+    casts: Wand 9.4, Power Word: Shield 3.9, Penance 2.9, Renew 2.2, Psychic Scream 2.0, Mind Blast 1.3, Shadow Word: Pain 1.0, Devouring Plague 0.9, Power Infusion 0.8, Inner Focus 0.8, Flash Heal 0.7, Smite 0.3, Greater Heal 0.3, Heal 0.2, Holy Fire 0.1, Inner Fire 0.1
+    seconds: controlled 20.4, casting 11.4, gcd 14.4, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.8, inactive 0.0
+    control taken (s): Kidney Shot 12.2, Sap 10.0, Blind 7.9, Cheap Shot 4.8, Gouge 0.8; trinket 0.65, interrupted 1.82
+    WASTE own control broken (a duel): fear by Devouring Plague 0.16, fear by Wand 0.07, fear by Shadow Word: Pain 0.03
+  rogue: 6405 damage a duel (99 a second), 0 healing, 13% health left
+    damage: Eviscerate 1671, Melee 1284, Hemorrhage 1208, Garrote 868, Melee (off-hand) 666, Instant Poison 352, Ghostly Strike 208, Kick 70, Shank 67, Gouge 11
+    casts: Melee 27.2, Melee (off-hand) 27.2, Hemorrhage 11.5, Shank 5.0, Ghostly Strike 2.7, Kidney Shot 2.6, Kick 2.3, Eviscerate 2.1, Garrote 1.3, Cheap Shot 1.3, Cold Blood 1.1, Premeditation 1.0, Sap 1.0, Blind 0.8, Sprint 0.7, Vanish 0.3
+    seconds: controlled 5.2, casting 0.0, gcd 28.6, idle_swinging 18.7, idle_wanding 0.0, idle_far 0.2, idle_oom 0.0, idle_other 10.7, inactive 0.0
+    control taken (s): Psychic Scream 14.9; trinket 1.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.12
+
+=== priest vs druid: 120 duels, priest wins 3%, loses 97%, draws 0%; 77.4 s a duel
+  priest: 5613 damage a duel (73 a second), 5964 healing, 2% health left, 4% mana left
+    damage: Wand 2354, Shadow Word: Pain 984, Devouring Plague 965, Mana Burn 674, Penance 284, Holy Fire 244, Mind Blast 109
+    healing: Renew 2330, Penance 1522, Devouring Plague heal 864, Greater Heal 511, Blessed Recovery 482, Heal 154
+    casts: Wand 25.6, Power Word: Shield 4.0, Psychic Scream 2.8, Renew 2.7, Penance 1.9, Mana Burn 1.8, Shadow Word: Pain 1.0, Devouring Plague 1.0, Power Infusion 0.8, Holy Fire 0.6, Inner Fire 0.6, Greater Heal 0.4, Inner Focus 0.2, Mind Blast 0.2, Heal 0.2, Flash Heal 0.1
+    seconds: controlled 2.9, casting 12.8, gcd 16.0, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.1, inactive 0.0
+    control taken (s): Pounce 2.9; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): fear by Wand 0.32, fear by Devouring Plague 0.09, fear by Mana Burn 0.01, fear by Shadow Word: Pain 0.01
+  druid: 10794 damage a duel (139 a second), 4756 healing, 80% health left, 52% mana left
+    damage: Rip 3227, Melee 3083, Claw 1834, Rake 1475, Ferocious Bite 1075, Pounce 100
+    healing: Regrowth 2547, Swiftmend 1182, Rejuvenation 1027
+    casts: Melee 55.6, Claw 10.2, Rake 6.1, Rip 2.8, Rejuvenation 2.0, Feral Charge 1.4, Ferocious Bite 1.1, Cat Form 1.1, Swiftmend 1.1, Pounce 1.0, Regrowth 0.9, Dash 0.8, Innervate 0.3
+    seconds: controlled 10.6, casting 3.0, gcd 25.2, idle_swinging 33.1, idle_wanding 0.0, idle_far 0.3, idle_oom 0.0, idle_other 4.0, inactive 0.0
+    control taken (s): Psychic Scream 21.1; trinket 1.00, interrupted 0.00
+
+=== priest vs paladin: 120 duels, priest wins 2%, loses 98%, draws 0%; 120.0 s a duel
+  priest: 5466 damage a duel (46 a second), 7381 healing, 1% health left, 3% mana left
+    damage: Wand 3580, Mind Blast 621, Mana Burn 585, Penance 335, Holy Fire 189, Smite 156
+    healing: Renew 3276, Penance 2146, Greater Heal 1405, Blessed Recovery 415, Heal 108, Flash Heal 31
+    casts: Wand 40.7, Power Word: Shield 5.2, Psychic Scream 3.9, Renew 3.9, Penance 3.0, Mana Burn 1.6, Mind Blast 1.2, Shadow Word: Pain 1.1, Greater Heal 1.0, Smite 0.6, Dispel Magic 0.6, Holy Fire 0.5, Power Infusion 0.3, Inner Focus 0.2, Heal 0.1, Flash Heal 0.0
+    seconds: controlled 18.4, casting 17.8, gcd 20.0, idle_swinging 0.0, idle_wanding 1.3, idle_far 0.0, idle_oom 0.5, idle_other 0.1, inactive 0.0
+    control taken (s): Hammer of Justice 15.9, Repentance 12.3; trinket 0.62, interrupted 0.00
+    WASTE damage into immunity (a duel): Wand 0.78
+    WASTE own control broken (a duel): fear by Wand 0.64, fear by Holy Fire 0.01, fear by Penance 0.01
+  paladin: 12174 damage a duel (101 a second), 3236 healing, 51% health left, 7% mana left
+    damage: Melee 5864, Holy Strike 2409, Seal of Command 1731, Judgement 1599, Consecration 358, Hammer of Wrath 213
+    healing: Lay on Hands 1571, Holy Light 1390, Flash of Light 275
+    casts: Melee 27.7, Judgement 10.8, Holy Strike 10.1, Seal of Command 3.3, Hammer of Justice 2.8, Repentance 2.1, Swift Judgement 2.1, Consecration 1.1, Cleanse 1.1, Holy Light 1.0, Flash of Light 0.8, Templar's Bulwark 0.7, Lay on Hands 0.4, Hammer of Wrath 0.4, Divine Protection 0.2, Divine Shield 0.1
+    seconds: controlled 15.7, casting 4.1, gcd 28.7, idle_swinging 59.1, idle_wanding 0.0, idle_far 0.0, idle_oom 2.6, idle_other 0.4, inactive 0.0
+    control taken (s): Psychic Scream 25.3; trinket 1.00, interrupted 0.00
+    WASTE own control broken (a duel): Repentance by Melee 1.05, Repentance by Judgement 0.60, Repentance by Holy Strike 0.02
+done

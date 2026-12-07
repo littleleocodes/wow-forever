@@ -354,6 +354,142 @@
      ]
     }
    }
+  },
+  "priest": {
+   "checked": "2026-12-07",
+   "client": "1.60.1.71309",
+   "changed_on": "2026-12-04",
+   "changed_talents": ["Shadow Weaving", "Improved Mind Flay"],
+   "hotfixes": [
+    "2026-12-04 (priest tuning, Shadow only): Shadow Weaving 3% a stack (from 2%); Improved Mind Flay makes each tick 18% or 35% stronger than the last by rank (from 20%). Read from the hotfix data; the notes' own reading of Improved Mind Flay differed."
+   ],
+   "hotfix_verdict": "The 2026-12-04 tuning raised two Shadow talents, Shadow Weaving and Improved Mind Flay, and touched nothing in Discipline or Holy. A build is marked \"written before\" only when it holds one of them: Skill-Capped's Shadow and Discipline-Shadow builds and Wowhead (Jereico)'s Shadow build. Forever Battlegrounds names the change in its game data, and Mobalytics' guide is dated the day itself. The change makes talents these builds already take stronger, not different.",
+   "lab_caveat": "The duel lab still plays the priest's numbers from before the 2026-12-04 tuning (Shadow Weaving, Improved Mind Flay); they come in with the December re-pin.",
+   "index_note": "Wowhead's Holy PvP build has 34 Discipline points: it is counted on the Discipline page. The two healer builds short of 30 points in a tree are on Discipline-Holy (healer), which is not the Smite build.",
+   "not_read": [
+    "Skill-Capped: no Holy priest guide. Mobalytics: one priest PvP guide (Shadow). RankedBoost: one priest PvP page (Discipline).",
+    "LFCarry: no priest PvP page.",
+    "Reddit and aotc.gg: closed to our tools."
+   ],
+   "common_reasons": [
+    {"talents": ["Twin Disciplines"], "why": "5% more damage and healing from instant spells.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Silent Resolve"], "why": "Stuns, fears and silences on you 15% shorter.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Holy Precision"], "why": "Hit for Holy spells.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Mental Strength"], "why": "10% more Intellect: a bigger mana pool.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Martyrdom"], "why": "No pushback and harder to interrupt for 6 seconds after a crit lands on you.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Mental Agility"], "why": "Cheaper instant spells, Smite and Holy Fire.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Power Word: Shield"], "why": "20% bigger shields.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Meditation"], "why": "Half your mana regeneration continues while casting.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Inner Fire"], "why": "More armor and charges from Inner Fire.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Mana Burn"], "why": "Mana Burn casts a second faster.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Twilight Focus"], "why": "A 70% chance to keep casting through damage.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Renew"], "why": "A bigger Renew.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Holy Specialization"], "why": "More crit on Holy spells.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Spell Warding"], "why": "10% less spell damage taken.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Divine Fury"], "why": "Heal, Greater Heal, Smite and Holy Fire half a second faster.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Holy Nova"], "why": "An instant heal for the party around you that also hits nearby enemies.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Blessed Recovery"], "why": "Health back after a crit or a big hit.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Inspiration"], "why": "Crit heals raise the target's armor.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Healing"], "why": "Cheaper heals.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Spirit of Redemption"], "why": "15 seconds of free healing after you die.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Shadow Focus"], "why": "Hit for Shadow spells.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Spirit Tap"], "why": "More Spirit after a kill.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Mind Blast"], "why": "Mind Blast 2.5 seconds sooner.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Shadow Word: Pain"], "why": "Shadow Word: Pain lasts 6 seconds longer.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Shadow Reach"], "why": "20% more range for Shadow spells.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Dark Inspiration"], "why": "More Spirit for you and the party after Mind Blast or a full Mind Flay.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Devouring Contagion"], "why": "Half-price Devouring Plague.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Darkness"], "why": "10% more Shadow damage.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Shadow Weaving"], "why": "Each Shadow spell raises your Shadow damage on the target.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Mind Flay"], "why": "Each Mind Flay tick hits harder than the last.", "sources": ["ours, from its tooltip"]}
+   ],
+   "sources": [
+    {"id": "skillcapped-disc", "spec": "Discipline", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/discipline-priest-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": true, "section": "Discipline PvP Build", "note": "no author named; tagged for battlegrounds and duels", "link": "https://talentsforever.com/priest/60/005003231311111531-320510320301--12"},
+    {"id": "wfb-disc", "spec": "Discipline", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/priest", "kind": "fan", "date": "2026-09-17", "counted": true, "copy_of": "skillcapped-disc", "for": "shields, Penance and Spell Warding for battlegrounds", "link": "https://talentsforever.com/priest/60/005003231311111531-320510320301--12"},
+    {"id": "fbg-disc", "spec": "Discipline", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/priest/discipline/", "kind": "guide", "date": "2026-12-02", "after_change": "the page names the 4 December hotfixes in its game data", "counted": true, "for": "battlegrounds: shield the carrier, Penance in an emergency", "link": "https://talentsforever.com/priest/60/005305001330011531-3053510003--12"},
+    {"id": "rankedboost-disc", "spec": "Discipline", "name": "RankedBoost", "url": "https://rankedboost.com/world-of-warcraft/forever/build/priest/discipline-pvp/", "kind": "aggregator", "date": "2026-11-25", "counted": true, "note": "talents listed, no calculator link (the link here is ours, from its list); Shadow points for pressure instead of Holy", "link": "https://talentsforever.com/priest/60/005300231303211531--15052221-12"},
+    {"id": "wowhead-holy", "spec": "Discipline", "name": "Wowhead (Spanklord)", "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/talent-builds-pve-healer", "kind": "guide", "date": "2026-12-05", "counted": true, "section": "Best Holy Priest PvP Build", "note": "posted as Holy; 34 Discipline points make it Discipline by this project's rule (30 in a tree)", "link": "https://talentsforever.com/priest/60/005305201333011331-3020511302--12"},
+    {"id": "wowhead-disc-shown", "spec": "Discipline", "name": "Wowhead (Voulk)", "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/talent-builds-pve-healer", "kind": "guide", "date": "2026-11-23", "counted": false, "section": "Best Discipline Priest PvP Build", "why_not": "not counted here: 29 Discipline points, a Discipline/Holy split by this project's rule; counted on [Discipline-Holy (healer)](discipline-holy-healer.md)", "link": "https://talentsforever.com/priest/60/0053002013332115-320500330001-05-12"},
+    {"id": "wowhead-disc", "spec": "Hybrid Discipline/Holy (healer)", "name": "Wowhead (Voulk)", "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/talent-builds-pve-healer", "kind": "guide", "date": "2026-11-23", "counted": true, "section": "Best Discipline Priest PvP Build", "link": "https://talentsforever.com/priest/60/0053002013332115-320500330001-05-12", "for": "survivability first: Silent Resolve, Martyrdom and Blessed Recovery, Blackout optional"},
+    {"id": "skillcapped-disc-holy-shown", "spec": "Discipline", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/discipline-priest-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": false, "section": "Disc/Holy Hybrid Build", "why_not": "not counted here: 26 Discipline points, a Discipline/Holy split by this project's rule; counted on [Discipline-Holy (healer)](discipline-holy-healer.md)", "link": "https://talentsforever.com/priest/60/0053101313330111-330051310301014--12"},
+    {"id": "skillcapped-disc-holy", "spec": "Hybrid Discipline/Holy (healer)", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/discipline-priest-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": true, "section": "Disc/Holy Hybrid Build", "link": "https://talentsforever.com/priest/60/0053101313330111-330051310301014--12", "for": "healing a team in battlegrounds; its author calls it poor in a duel (it gives up Spell Warding and Divine Aegis)"},
+    {"id": "wfb-holy", "spec": "Holy", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/priest", "kind": "fan", "date": "2026-09-17", "counted": true, "for": "battleground healer with Spell Warding and Prayer of Mending", "link": "https://talentsforever.com/priest/60/00500322130101-30255131030111331--12"},
+    {"id": "fbg-holy", "spec": "Holy", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/priest/holy/", "kind": "guide", "date": "2026-12-02", "after_change": "the page names the 4 December hotfixes in its game data", "counted": true, "for": "battlegrounds: Prayer of Mending on the front line", "link": "https://talentsforever.com/priest/60/00530400133001-30535100030121331--12"},
+    {"id": "wowhead-holy-shown", "spec": "Holy", "name": "Wowhead (Spanklord)", "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/talent-builds-pve-healer", "kind": "guide", "date": "2026-12-05", "counted": false, "section": "Best Holy Priest PvP Build", "why_not": "not counted here: 34 Discipline points, Discipline by this project's rule; its author files it under Holy ([Discipline](discipline.md))", "link": "https://talentsforever.com/priest/60/005305201333011331-3020511302--12"},
+    {"id": "skillcapped-shadow", "spec": "Shadow", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/shadow-priest-pvp-guide/talents/", "kind": "specialist", "date": "2026-12-01", "counted": true, "section": "Shadow PvP Build", "note": "no author named; tagged for battlegrounds and duels", "link": "https://talentsforever.com/priest/60/00530323101--35032221011311251-12"},
+    {"id": "wfb-shadow", "spec": "Shadow", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/priest", "kind": "fan", "date": "2026-09-17", "counted": true, "copy_of": "skillcapped-shadow", "for": "Blackout, Silence and Shadowform", "link": "https://talentsforever.com/priest/60/00530323101--35032221011311251-12"},
+    {"id": "fbg-shadow", "spec": "Shadow", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/priest/shadow/", "kind": "guide", "date": "2026-12-02", "after_change": "the page names the 4 December hotfixes in its game data", "counted": true, "for": "battlegrounds: Silence, Scream and Shadowform", "link": "https://talentsforever.com/priest/60/005304--55052221201312251-12"},
+    {"id": "wowhead-shadow", "spec": "Shadow", "name": "Wowhead (Jereico)", "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-04", "counted": true, "section": "Best Shadow Priest PvP Build", "note": "offered as a starting point", "link": "https://talentsforever.com/priest/60/00530020033-3-55002221201312051-12"},
+    {"id": "mobalytics-shadow", "spec": "Shadow", "name": "Mobalytics (Hydramist)", "url": "https://mobalytics.gg/wow-forever/classes/hydra-s-shadow-pvp-guide", "kind": "guide", "date": "2026-12-04", "counted": true, "note": "a verified creator's guide; talents listed (the link here is ours, from its list)", "link": "https://talentsforever.com/priest/60/00531010103-3-45202221211312051-12"},
+    {"id": "damagemeters-shadow", "spec": "Shadow", "name": "DamageMeters", "url": "https://damagemeters.com/forever/builds/priest/60-pvp", "kind": "optimizer", "date": "2026-12-04", "counted": false, "split": "-", "for": "\"Shadow Bulwark\": Stamina, Shadow hit from talents, Shadowform, Discipline shields", "why_not": "an optimizer (a model, like our duel lab)"},
+    {"id": "fbg-disc-shadow", "spec": "Hybrid Discipline/Shadow", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/priest/discipline/", "kind": "guide", "date": "2026-12-02", "after_change": "the page names the 4 December hotfixes in its game data", "counted": true, "for": "control: hold a base or roam alone, not a team healer", "link": "https://talentsforever.com/priest/60/005305221333011--5500202120131-12"},
+    {"id": "skillcapped-disc-shadow", "spec": "Hybrid Discipline/Shadow", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/shadow-priest-pvp-guide/talents/", "kind": "specialist", "date": "2026-12-01", "counted": true, "section": "Disc/Shadow Hybrid Build", "note": "no author named; tagged for battlegrounds and duels; Penance in place of Shadowform (also on its Discipline guide)", "link": "https://talentsforever.com/priest/60/005310131332201-3-45002221011311-12"}
+   ],
+   "specs": {
+    "Discipline": {
+     "lab_cause": "the wand, in long duels. In the lab a Discipline priest wins one against one by outlasting: against the paladin the duel runs two to three minutes and the wand does 3,600 to 6,200 of its damage. The lab's build takes Wand Specialization 2 (25% more wand damage), Divine Fury 5 and Silent Resolve 3; the Skill-Capped build spends those points on Renewed Hope 5, Divine Aegis 3, Blessed Recovery 3 and Improved Healing 3, healing that pays most when you heal a team, which a duel does not measure. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/priest-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)",
+     "changed_on": null,
+     "table_note": "Two Discipline healer builds are in the table but not counted here: Wowhead (Voulk)'s 29/17/5 and Skill-Capped's 26/25/0 fall short of 30 points in a tree, so by this project's rule they are Discipline/Holy splits, counted on [Discipline-Holy (healer)](discipline-holy-healer.md). That split is not the Smite build.",
+     "reasons": [
+      {"talents": ["Penance"], "why": "An instant heal or hit over 2 seconds: the emergency button when someone jumps the healer.", "sources": ["Forever Battlegrounds (Rag)", "Skill-Capped", "Wowhead (Spanklord)"]},
+      {"talents": ["Improved Power Word: Shield", "Soul Warding"], "why": "Bigger, cheaper shields with no cooldown of their own: shield one teammate after another.", "sources": ["Forever Battlegrounds (Rag)", "Skill-Capped"]},
+      {"talents": ["Renewed Hope", "Divine Aegis"], "why": "Heals on a shielded target crit more and shorten the wait to shield it again; crits leave an absorb.", "sources": ["Forever Battlegrounds (Rag)", "Skill-Capped"]},
+      {"talents": ["Power Infusion"], "why": "20% more damage and healing for 15 seconds, on yourself or a caster going for a kill.", "sources": ["Forever Battlegrounds (Rag)", "Skill-Capped", "Wowhead (Spanklord)"]},
+      {"talents": ["Inner Focus"], "why": "A free spell with extra crit: a burst heal or burst damage.", "sources": ["Skill-Capped", "Wowhead (Spanklord)"]},
+      {"talents": ["Martyrdom", "Silent Resolve", "Spell Warding", "Blessed Recovery"], "why": "Staying alive under focus: no pushback after a crit, shorter control on you, less spell damage, health back after big hits.", "sources": ["Skill-Capped", "Wowhead (Voulk)", "Wowhead (Spanklord)"]},
+      {"talents": ["Twilight Focus", "Divine Fury"], "why": "Casts that finish while you are hit, and faster big heals.", "sources": ["Forever Battlegrounds (Rag)"]},
+      {"talents": ["Blackout", "Improved Psychic Scream", "Mind Flay"], "why": "Shadow points for pressure instead of Holy: stuns, a fear more often, a slow.", "sources": ["RankedBoost"]}
+     ]
+    },
+    "Holy": {
+     "changed_on": null,
+     "table_note": "Wowhead (Spanklord)'s Holy PvP build is in the table but not counted: with 34 Discipline points it is Discipline by this project's rule, and it is counted on [Discipline](discipline.md). The healer builds split between Discipline and Holy, short of 30 points in either, are on [Discipline-Holy (healer)](discipline-holy-healer.md).",
+     "reasons": [
+      {"talents": ["Prayer of Mending"], "why": "A heal that jumps between teammates as they take damage: put it on the carrier or the front line.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Spiritual Healing", "Spiritual Guidance"], "why": "More healing from the same gear.", "sources": ["Forever Battlegrounds (Rag)"]},
+      {"talents": ["Litany of Light"], "why": "Mana back when you alternate heals.", "sources": ["Forever Battlegrounds (Rag)"]},
+      {"talents": ["Holy Binding"], "why": "Flash Heal on a teammate heals you too.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Twilight Focus", "Divine Fury", "Spirit of Redemption"], "why": "Casts that finish while you are hit, faster big heals, and 15 seconds of free healing after you die.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Spell Warding", "Blessed Recovery", "Martyrdom", "Soul Warding"], "why": "Staying alive: less spell damage, health back after big hits, no pushback after a crit, cheap shields.", "sources": ["WoWForeverBuilds"]}
+     ]
+    },
+    "Shadow": {
+     "lab_cause": "Mind Flay that ramps, and a stronger shield. The lab's build takes Improved Mind Flay 2 and Improved Power Word: Shield 3, which the Skill-Capped build skips; against the shaman its Mind Flay does 1,340 damage a duel against 353, and it ends its duels against the warlock with 32% of its health against 14%. The Skill-Capped build spends those points on Silence, Shadow Reach, Inner Focus and Mental Agility: control, range and mana, which an open duel values least. Improved Mind Flay was raised on 2026-12-04, after these numbers, so this gap is the one most likely to grow at the re-pin. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/priest-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)",
+     "reasons": [
+      {"talents": ["Shadowform"], "why": "More Shadow damage at half the mana and less physical damage taken; no healing spells while in it.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Silence"], "why": "5 seconds of silence for the healer or caster keeping their target alive.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Blackout", "Improved Psychic Scream", "Mind Flay"], "why": "Control: stuns from Shadow damage, a fear more often, and a 50% slow.", "sources": ["Forever Battlegrounds (Rag)", "Wowhead (Jereico)", "WoWForeverBuilds"]},
+      {"talents": ["Vampiric Embrace"], "why": "Your Shadow damage heals you and your party.", "sources": ["Skill-Capped"]},
+      {"talents": ["Inner Focus"], "why": "A free spell with extra crit: burst.", "sources": ["Skill-Capped"]},
+      {"talents": ["Silent Resolve", "Martyrdom", "Twilight Focus"], "why": "Shorter control on you, no pushback after a crit, casts that finish while you are hit.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "Wowhead (Jereico)"]},
+      {"talents": ["Early Demise", "Darkness"], "why": "Shadow Word: Death as a finisher: more crit on targets at 20% health or below.", "sources": ["Forever Battlegrounds (Rag)", "Wowhead (Jereico)"]},
+      {"talents": ["Shadow Weaving", "Improved Mind Flay"], "why": "Shadow damage on the target over the fight.", "sources": ["Mobalytics (Hydramist)"], "changed": "Shadow Weaving rose on 2026-12-04 (3% a stack, from 2%). Improved Mind Flay changed on 2026-12-04 (each tick 18% or 35% more than the last by rank, from 20%)."}
+     ]
+    },
+    "Hybrid Discipline/Holy (healer)": {
+     "title": "Discipline-Holy (healer)",
+     "lab_rotation": "The lab duels one against one with Discipline's rotation: shields, Penance, Renew and the wand, healing only itself. Both builds cast what they share (Penance 2.1 and 2.6 times a duel, a shield 3.4 and 3.9 times); team healing, Skill-Capped's purpose (Holy Nova, Divine Fury), is not measured: the lab casts no Holy Nova.",
+     "intro": "Healer builds split between Discipline and Holy, short of 30 points in either. Not the Smite build, which shares the split for damage. The two sources here are 19 points apart: they share a purpose, healing in PvP, more than a build.",
+     "reasons": [
+      {"talents": ["Penance", "Soul Warding", "Improved Power Word: Shield"], "why": "Discipline's healing kit without Power Infusion: Penance and cheap, frequent shields.", "sources": ["Wowhead (Voulk)", "Skill-Capped"]},
+      {"talents": ["Silent Resolve", "Martyrdom", "Blessed Recovery"], "why": "Staying alive under focus: shorter control on you, no pushback after a crit, health back after big hits.", "sources": ["Wowhead (Voulk)"]},
+      {"talents": ["Spell Warding"], "why": "Less spell damage taken.", "sources": ["Wowhead (Voulk)"]},
+      {"talents": ["Blackout"], "why": "Optional: a long stun from Shadow damage that can swing a close fight.", "sources": ["Wowhead (Voulk)"]},
+      {"talents": ["Divine Fury", "Holy Nova", "Holy Binding", "Meditation"], "why": "Team healing: faster big heals, an instant heal for the party around you, Flash Heal that heals you too, and mana through long fights.", "sources": ["Skill-Capped"]}
+     ]
+    },
+    "Hybrid Discipline/Shadow": {
+     "title": "Discipline-Shadow",
+     "lab_skip": "Not played as built by the duel lab. The lab plays it with Discipline's rotation (its bigger tree): shields, Renew, Penance and the wand, about 15 wand shots a duel. Silence comes once in five duels, Mind Flay once in two, and Vampiric Embrace never: the Shadow control the build is built on. Its 39% and 41% of duels would describe another build, so no number is shown.",
+     "intro": "Points split between Discipline and Shadow: Shadow's control (Silence, Blackout, Mind Flay) with Penance and cheap shields in place of Shadowform, so the heals stay. Both sources make it a build of its own: one for holding a base or roaming alone, the other as the alternative to Shadowform.",
+     "reasons": [
+      {"talents": ["Penance", "Soul Warding"], "why": "Penance heals or hits, and the shield comes back every 15 seconds: no Shadowform, so you can heal.", "sources": ["Forever Battlegrounds (Rag)", "Skill-Capped"]},
+      {"talents": ["Silence", "Blackout", "Improved Psychic Scream", "Mind Flay"], "why": "Shadow's control: a silence, stuns, a fear more often, a slow.", "sources": ["Forever Battlegrounds (Rag)", "Skill-Capped"]},
+      {"talents": ["Vampiric Embrace"], "why": "Shadow damage heals you.", "sources": ["Forever Battlegrounds (Rag)", "Skill-Capped"]},
+      {"talents": ["Inner Focus", "Improved Mana Burn", "Silent Resolve"], "why": "A free burst spell, a faster Mana Burn on a healer, shorter control on you.", "sources": ["Skill-Capped"]}
+     ]
+    }
+   }
   }
  }
 }
