@@ -110,6 +110,11 @@ ICE_BLOCK_SECS = 10.0
 EVO_TICKS, EVO_EVERY, EVO_MULT = 4, 2.0, 16.0   # Evocation: 8 s, regeneration +1,500% (the fight lab's evocation(): 4 x 16 x a tick)
 ICE_BARRIER_DAMAGE = True   # the talent's +15% Frost damage for 1 min and +5% while shielded (its tooltip); False: the fight lab's model
 IB_BUFF, IB_SHIELDED, IB_SP_COEF = 0.15, 0.05, 0.10
+# Blizzard's hotfix notes of 2026-12-01: Frigid Power (Ice Barrier's Frost damage buff) is a Magic effect now, so dispels take it. On: an
+# offensive dispel that reaches the mage (Purge, Dispel Magic, Devour Magic: the engine's purge_shields) takes the buff with the shield
+# (each of them removes up to two effects). The duel lab before kept the buff (False); the December re-pin's adopting run turns it on
+# (the Delegator's design of 2026-12-07). Server side: not in the client data.
+FRIGID_DISPELLABLE = False
 WARD_SECS = 30.0
 
 # ---- decisions (judgment, not measured)
@@ -388,6 +393,11 @@ class MagePvP(PvPAI):
         self.mshield_until = d.t + 60.0
         me.fight.note(f"Mana Shield ({self.mshield:.0f})")
         return 0.0
+
+    def on_purged(self, me):
+        if FRIGID_DISPELLABLE and me.t < self.ib_until:
+            self.ib_until = me.t
+            me.fight.note("Frigid Power purged")
 
     def e_ice_barrier(self, d, me, foe, spell):
         p, t = me.p, d.t

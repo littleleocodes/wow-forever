@@ -95,6 +95,13 @@ PE_WHOLE_HIT = True
 # Every trap shares one 30 s cooldown since client 70753 (Blizzard's 2 Nov notes: "All types of Hunter traps now have the same shared 30 second
 # cooldown"; the fire traps had shared theirs before). Only Immolation Trap is cast (the melee hunter), so the frost traps change nothing here.
 ALL_TRAPS = ("Immolation Trap", "Explosive Trap", "Freezing Trap", "Frost Trap")
+# Blizzard's hunter hotfix of 2026-12-04 (pushes 114529/114553/114597; the official simulator's d847055): Volley gets a 30 s cooldown
+# (category 2521), and Strider Kick shares category 2 with Aimed Shot and Multi-Shot: a Strider Kick holds both for 8 s, either of them
+# holds Strider Kick for 6 s. 0 / False = the lab before (no Volley cooldown, Strider Kick on its own); the December re-pin's adopting run
+# sets 30 / True (the Delegator's design of 2026-12-07). Our text (talentsforever 2026-11-27 + live pull 71139) predates both.
+VOLLEY_CD = 0.0
+STRIDER_SHARED = False
+STRIDER_HOLDS, STRIDER_HELD = 8.0, 6.0
 SHARED_CD = {"Multi-Shot": ("Aimed Shot",), "Aimed Shot": ("Multi-Shot",), "Arcane Shot": ("Summon Hawk",), "Summon Hawk": ("Arcane Shot",),
              **{tr: tuple(o for o in ALL_TRAPS if o != tr) for tr in ALL_TRAPS}}
 # Attack power scaling the tooltips do not print (Blizzard's 2 Nov notes, client 70753): Arcane Shot 0.15 of ranged attack power (was 0.1),
@@ -859,6 +866,14 @@ class HunterModule(BaseModule):
             cd = max(GCD, cd - 0.3 * self.rank("Improved Arcane Shot"))
         if spell.name == "Deterrence" or spell.name in ALL_TRAPS:
             cd *= 1 - self.tv("Survivalist's Discipline", 0) / 100
+        if spell.name == "Volley" and VOLLEY_CD:
+            cd = max(cd, VOLLEY_CD)
+        if STRIDER_SHARED:
+            if spell.name == "Strider Kick":
+                for other in ("Aimed Shot", "Multi-Shot"):
+                    p.cooldowns[other] = max(p.cooldowns.get(other, 0.0), t + STRIDER_HOLDS)
+            elif spell.name in ("Aimed Shot", "Multi-Shot"):
+                p.cooldowns["Strider Kick"] = max(p.cooldowns.get("Strider Kick", 0.0), t + STRIDER_HELD)
         if cd > 0:
             p.cooldowns[spell.name] = t + cd
             for other in SHARED_CD.get(spell.name, ()):

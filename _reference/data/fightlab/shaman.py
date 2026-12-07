@@ -309,6 +309,13 @@ MW_PPM_PER_POINT = 4.0
 # is the model before (MW_PPM_PER_POINT). The cut per stack is the tooltip's (20% at every rank since the same hotfix).
 MW_HOTFIX_1110 = True
 MW_PPM_BY_RANK = (0.0, 6.0, 7.0, 8.0, 9.0, 10.0)
+# The class tuning of 2026-12-04 (in hotfix data: the official simulator's a04bfc5 reads the talent's effects 4 and 5): Maelstrom Weapon
+# also gives spell hit, and each stack adds Lightning Bolt damage for the bolt that spends them. Rank 5's 9% and 15% are the client's
+# (spell 408498); the lower ranks are Blizzard's tuning post's 1/3/5/7 and 3/6/9/12. MW_1204 = False is the lab before; the December
+# re-pin's adopting run turns it on (the Delegator's design of 2026-12-07).
+MW_1204 = False
+MW_HIT_BY_RANK = (0.0, 1.0, 3.0, 5.0, 7.0, 9.0)
+MW_BOLT_PER_STACK_BY_RANK = (0.0, 3.0, 6.0, 9.0, 12.0, 15.0)
 
 
 class ShamanModule(BaseModule):
@@ -533,7 +540,10 @@ class ShamanModule(BaseModule):
         # the spells did not)
         if spell.kind in ("melee", "ranged"):
             return 0.0
-        return self.tv("Tidal Focus", 1) / 100
+        h = self.tv("Tidal Focus", 1) / 100
+        if MW_1204 and self.rank("Maelstrom Weapon"):
+            h += MW_HIT_BY_RANK[min(5, self.rank("Maelstrom Weapon"))] / 100
+        return h
 
     def crit_bonus(self, spell, frozen):
         c = 0.0
@@ -564,6 +574,10 @@ class ShamanModule(BaseModule):
             m *= 1 + self.tv("Trial by Fire", 0) / 100
         if spell.name == "Lightning Shield":
             m *= 1 + self.tv("Improved Lightning Shield", 0) / 100
+        if MW_1204 and spell.name == "Lightning Bolt" and f and self.rank("Maelstrom Weapon"):
+            mw = f.p.buff("Maelstrom Weapon", f.t)   # the stacks this bolt spends (on_hit takes them off after the damage)
+            if mw:
+                m *= 1 + MW_BOLT_PER_STACK_BY_RANK[min(5, self.rank("Maelstrom Weapon"))] * mw.get("stacks", 1) / 100
         return m
 
     def heal_multiplier(self, spell):

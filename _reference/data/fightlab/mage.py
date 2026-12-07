@@ -37,6 +37,16 @@ ROOT = pathlib.Path(__file__).resolve().parents[3]
 SPELLBOOK = json.load(open(ROOT / "_reference/data/forever-spells/mage.json", encoding="utf-8"))
 import tables as _tables  # noqa: E402
 SPELLBOOK = _tables.trainer_ranks_only(SPELLBOOK)   # no class-book ranks (2026-11-19, the audit's H18)
+# Blizzard's hotfix of 2026-12-01: "Fingers of Frost now rolls once per Blizzard wave, not per target" (server side, not in data). In a
+# pull of several mobs every Blizzard tick chilled each mob in its area and each chill rolled the talent; on: a tick rolls it on its first
+# chill only (Frostbite still rolls on each). False = the lab before (single target is the same either way); the December re-pin's
+# adopting run turns it on (the Delegator's design of 2026-12-07).
+FOF_PER_WAVE = False
+# Improved Blizzard ("Adds a Chill effect to your Blizzard spell ... 15/25/40% for 1.5 sec") was never modelled: Blizzard's ticks chilled
+# nothing, so the talent measured 0 and Frostbite and Fingers of Frost never rolled on a Blizzard (found 2026-12-07 testing FOF_PER_WAVE).
+# On: each tick chills the target and every other mob in its area, and each chill is a Chill effect for on_chill. False = the lab before;
+# the December re-pin's adopting run turns it on with FOF_PER_WAVE (the knob is a mechanics fix, the off default keeps the records valid).
+IMP_BLIZZARD_CHILL = False
 FOF_ONE_ROLL = True   # Frostbite and Fingers of Frost share one roll (H21); False = two independent rolls, the lab before
 IB_MULTIPLY = True       # Frigid Power's +15% and the shield's +5% multiply (H21); False = they add, the lab before
 IB_REFRESH = True        # Ice Barrier again mid-pull when Frigid Power has under 2 s left (H21); False = at a pull's start only
@@ -787,6 +797,11 @@ class MageModule(BaseModule):
             return
         fb = self.tv("Frostbite", 0)
         fof = self.tv("Fingers of Frost", 0) if self.rank("Fingers of Frost") else 0.0
+        if FOF_PER_WAVE and spell.name == "Blizzard" and fof:
+            if getattr(self, "_fof_wave_t", None) == t:
+                fof = 0.0   # this wave already rolled Fingers of Frost
+            else:
+                self._fof_wave_t = t
         if FOF_ONE_ROLL and fb and fof:
             # with both talents one roll: Frostbite's grants the Fingers of Frost charges too (the official simulator's
             # talents_frost.go, "split between Frostbite's roll and the talent's own"; 2026-11-19, the audit's H21: two independent
@@ -871,6 +886,17 @@ class MageModule(BaseModule):
                         del p.buffs["Combustion"]
 
     def on_tick(self, fight, spell, amount, crit):
+        if IMP_BLIZZARD_CHILL and spell.name == "Blizzard" and self.rank("Improved Blizzard"):
+            slow = self.tv("Improved Blizzard", 0) / 100
+            fight.apply_chill(spell, slow, 1.5)
+            target = fight.m
+            for om in fight.others():
+                if fight.in_area(om, spell):
+                    fight.m = om
+                    try:
+                        fight.apply_chill(spell, slow, 1.5)
+                    finally:
+                        fight.m = target
         # Arcane Concentration: one roll per Arcane Missiles cast (on its first missile), like one damage spell hitting
         if spell.name == "Arcane Missiles" and fight.channel and fight.channel[2] == spell.dot_ticks:
             self._am_first_tick = fight.t   # the channel's first missile: a Missile Barrage proc from before it is spent (after_cast)

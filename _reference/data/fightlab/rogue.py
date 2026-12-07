@@ -87,6 +87,16 @@ INCAP = re.compile(r"incapacitates the target for (\d+) sec")
 PER_POINT_SECONDS = re.compile(r"(\d) points?\s*:\s*(\d+) seconds?")   # Kidney Shot: "1 point : 2 seconds  2 points: 3 seconds ..."
 RUPTURE_POINTS = re.compile(r"(\d) points?\s*:\s*(\d[\d,]*) damage over (\d+) secs?")       # Rupture: "1 point : 159 damage over 8 secs ..."
 MUT_POISONED = re.compile(r"[Dd]amage increased by (\d+)% against Poisoned")    # Mutilate: "Damage increased by 20% against Poisoned targets"
+# The class tuning of 2026-12-04 (in hotfix data; the official simulator's a04bfc5): a Boot Knife proc also puts up a 10 s buff whose
+# cost modifier makes the next finisher cost 10 less Energy; that finisher spends it. 0 = the lab before; the December re-pin's adopting
+# run sets 10 (the Delegator's design of 2026-12-07).
+BOOT_KNIFE_DISCOUNT = 0.0
+BOOT_KNIFE_BUFF = 10.0
+# Death Mark's payout cap x 1.5 (the tuning of 2026-12-04, "+50%"): seen on 2026-12-07 in the live tooltip of client 71309 (Wowhead's
+# Forever tooltip of every rank: "((63 + 102 + 0.04 * Attack Power) * ($mcrit / 100 + 1)) * 1.5 ] damage cap"; archived in
+# deep-runs/repin-1207/pull/). 1.0 = the lab before; the December re-pin's adopting run sets 1.5. (The cap's constants are rank 4's at
+# every level, a gap of before: rank 1 is 63 + 102 a point.)
+DEATH_MARK_CAP_MULT = 1.0
 DAGGER_PCT = re.compile(r"(\d+)% (?:weapon damage )?\((\d+)% if a Dagger is equipped")            # Hemorrhage, Ghostly Strike: "100% weapon damage (145% if a Dagger is equipped)"
 SHANK_ENERGY = re.compile(r"generating (\d+) Energy")                           # Shank: "... dealing 50% weapon damage and generating 15 Energy"
 POISED = re.compile(r"Energy cost of your next (?:Energy )?ability by (\d+)")   # Poised: "... reduces the Energy cost of your next Energy ability by 10"
@@ -519,6 +529,9 @@ class RogueModule(BaseModule):
         """Poised: "When you are not in combat and have your maximum Energy, you will gain Poised. Poised reduces the Energy cost of your next
         Energy ability by 10" (Composure: 5/10 more). Every pull starts at full energy (engine.Session), so the opener (or Blade Flurry
         on the pull) gets it; set in on_fight_start, spent by the first energy ability."""
+        if BOOT_KNIFE_DISCOUNT and spell.combo < 0 and spell.resource == "energy" and cost > 0 and fight.p.buff("Boot Knife", fight.t):
+            del fight.p.buffs["Boot Knife"]
+            cost = max(0.0, cost - BOOT_KNIFE_DISCOUNT)
         if spell.resource == "energy" and cost > 0 and fight.p.buffs.pop("Poised", None) is not None:
             return max(0.0, cost - self.poised)
         return cost
@@ -679,7 +692,7 @@ class RogueModule(BaseModule):
             # the official simulator's death_mark.go (2026-11-20, the audit's H13 follow-up): 12% a point with Coup de Grace once, and the
             # payout capped at (156 + 245 a point + 0.04 x attack power a point) x (1 + melee crit) x Coup de Grace, the tooltip's rank 4
             rate = 0.12 * cp * cdg
-            cap = (156.0 + 245.0 * cp + 0.04 * cp * fight.p.attack_power) * (1.0 + fight.p.melee_crit) * cdg
+            cap = (156.0 + 245.0 * cp + 0.04 * cp * fight.p.attack_power) * (1.0 + fight.p.melee_crit) * cdg * DEATH_MARK_CAP_MULT
         else:   # the lab before: 10% a point (an assumption) with Coup de Grace twice, no cap
             rate, cap = 0.10 * cp * cdg * cdg, None
         fight.refresh_dot("Death Mark", 1e-6, 1, self.DEATH_MARK_SECONDS, 0.0, 1.0)   # "cannot crit" (Wowhead)
@@ -778,6 +791,8 @@ class RogueModule(BaseModule):
                 p.buffs["Venom"] = {"until": t + self.tv("Venom", 2), "dmg": self.tv("Venom", 0) / 100, "chance": self.tv("Venom", 1) / 100}
             if self.rank("Boot Knife") and fight.rng.random() < self.tv("Boot Knife", 0) / 100:   # "a 20% chance to add 2 Combo Points"
                 p.combo = min(5, p.combo + 2)
+                if BOOT_KNIFE_DISCOUNT:
+                    p.buffs["Boot Knife"] = {"until": t + BOOT_KNIFE_BUFF}
             return
         if spell.name == "Death Mark":
             self.death_mark(fight)

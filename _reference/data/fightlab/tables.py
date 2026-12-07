@@ -24,6 +24,11 @@ def interp(points, x):
 
 MOB_HP_MULT = 1.0        # sensitivity knob: scales mob health (the beta NPC scans record level and zone but not health)
 MOB_DMG_MULT = 1.0       # sensitivity knob: scales mob melee damage
+# Blizzard's hotfix notes of 2026-12-01: "Outdoor enemy damage increased by 20%" (level-50+ dungeons +10%; the lab plays outdoor mobs
+# only). A server multiplier: in no client table (the ExpectedStat rows of push 114504 equal the 71309 file) and measured nowhere (none of
+# the official simulator's evidence files; no combat log here). 1.0 = the lab before; the December re-pin's adopting run sets 1.2, "from
+# the notes, not measured" (the Delegator's design of 2026-12-07). Separate from MOB_DMG_MULT, which sensitivity.py varies on top.
+OUTDOOR_DMG_MULT = 1.0
 # Mob health by level (audit of 2026-10-18, row 71): "classic" = the Classic 1.12 creature database's median (the default); "expected" =
 # the client's ExpectedStat creature health (EXPECTED_CREATURE_HEALTH below, build 70291: 1.35x the Classic median at 20, 1.24x at 30,
 # 1.13x at 60). Whether the Forever server uses it is unknown: a sensitivity row, not the default.
@@ -53,7 +58,7 @@ def mob_health(level):
 def mob_melee_damage(level):
     """Median melee swing of a normal mob before armor, from the Classic 1.12 creature database (13 at 10, 32 at 20, 48 at 30, 68 at 40,
     95 at 50, 117 at 60 per 2.0 s swing; the earlier rule of thumb was 2-2.5x higher). Unverified for WoW: Forever."""
-    return interp(_DMG, level) * MOB_DMG_MULT
+    return interp(_DMG, level) * MOB_DMG_MULT * OUTDOOR_DMG_MULT
 
 
 def mob_armor(level):
@@ -741,23 +746,29 @@ def class_health_regen_tick(cls, spirit):
 
 # ------------------------------------------------------------------ downtime: conjured water/food by level (mana or health per second)
 
+# The hotfix of 2026-12-01 (Blizzard's notes: health from bandages, food and healing potions +25%, mana from drinks +25%), in the 71309
+# client files: the Drink spells' mana a tick 42/104/174/249/332/489/800 -> 53/130/218/311/415/611/1000, First Aid rank 1 11 -> 14,
+# the Food rows alike (wago.tools 71139 against 71309, 2026-12-07). The rates below are the tooltips of before, so the knob scales them:
+# 1.0 = the lab before (the default until the December re-pin's adopting run, the Delegator's design of 2026-12-07), 1.25 = live.
+REST_ITEMS_MULT = 1.0
+
 def drink_rate(level):
     """Conjured water (mana per second while drinking; unverified against the 70425 items, audit of 2026-10-18 row 73), Forever beta tooltips (Wowhead Forever items 5350/2288/2136/3772/8077/8078/8079, read 2026-09-26) at the
     Conjure Water rank levels 4/10/20/30/40/50/60: 145/18s, 420/21s, 803/24s, 1293/27s, 1915/30s, 2821/30s, 4038/30s mana."""
-    return interp([(4, 145 / 18), (10, 420 / 21), (20, 803 / 24), (30, 1293 / 27), (40, 1915 / 30), (50, 2821 / 30), (60, 4038 / 30)], level)
+    return REST_ITEMS_MULT * interp([(4, 145 / 18), (10, 420 / 21), (20, 803 / 24), (30, 1293 / 27), (40, 1915 / 30), (50, 2821 / 30), (60, 4038 / 30)], level)
 
 
 def food_rate(level):
     """Conjured food, Forever beta tooltips (Wowhead Forever items 5349/1113/1114/1487/8075/8076/22895) at the Conjure Food rank
     levels 6/12/22/32/42/52/60: 59/18s, 234/21s, 531/24s, 841/27s, 1338/30s, 2065/30s, 3058/30s health."""
-    return interp([(6, 59 / 18), (12, 234 / 21), (22, 531 / 24), (32, 841 / 27), (42, 1338 / 30), (52, 2065 / 30), (60, 3058 / 30)], level)
+    return REST_ITEMS_MULT * interp([(6, 59 / 18), (12, 234 / 21), (22, 531 / 24), (32, 841 / 27), (42, 1338 / 30), (52, 2065 / 30), (60, 3058 / 30)], level)
 
 
 def bandage_heal(level):
     """First Aid bandage by level (Classic: Linen 66 at 1, Heavy Linen 114 at 10, Wool 161, Heavy Wool 301 at 20, Silk 400 at 30,
     Heavy Silk 640 at 35, Mageweave 800 at 40, Heavy Mageweave 1,104 at 45, Runecloth 1,360 at 50, Heavy Runecloth 2,000 at 55),
     healed over 8 s; 60 s Recently Bandaged cooldown. Used by classes without heals between fights."""
-    return interp([(1, 66), (10, 114), (15, 161), (20, 301), (30, 400), (35, 640), (40, 800), (45, 1104), (50, 1360), (55, 2000), (60, 2000)], level)
+    return REST_ITEMS_MULT * interp([(1, 66), (10, 114), (15, 161), (20, 301), (30, 400), (35, 640), (40, 800), (45, 1104), (50, 1360), (55, 2000), (60, 2000)], level)
 
 
 DRINK_BELOW = 0.35      # start drinking after a fight when mana is below this fraction

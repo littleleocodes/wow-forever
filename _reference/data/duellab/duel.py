@@ -513,6 +513,9 @@ class Side:
         self.p.absorb = 0.0
         if a:
             self.fight.note(f"shield purged ({a:.0f})")
+        hook = getattr(self.ai, "on_purged", None)   # a layer's dispellable buffs (the mage's Frigid Power, pvp_mage.FRIGID_DISPELLABLE)
+        if hook:
+            hook(self)
         return a
 
     def heal_reduction(self):

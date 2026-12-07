@@ -8,7 +8,9 @@ local clone), and compares them with the data (the talent snapshot's build, data
 <build>) and the simulator pin (raidsim/setup.py). Prints the gap. --write keeps it in client-gap.json; render_modes then puts a line in
 every page's footer while the live client is newer than the data, and each known difference of client-gap-known.json (hand-kept: what is
 already known to differ until the update) on its class's pages; page_lint lists the gap as a finding. Run it at the start of every lane and
-at every regen (rebuild.py's regen step runs it). --offline skips the network and keeps the last record's live side. A failed request keeps
+at every regen (rebuild.py's regen step runs it). Since 2026-12-07 it also compares the live game's newest hotfix push (the client's
+cache, hotfix_cache.py; as fresh as the user's last login) with the spell store's push stamp at the pin and at upstream's head: Blizzard's
+tuning arrives as pushes, not builds, and a push above the head's stamp is live tuning no simulator carries. --offline skips the network and keeps the last record's live side. A failed request keeps
 the last record's answer for that side and says so."""
 import argparse
 import datetime
@@ -62,8 +64,29 @@ def upstream(pin, clone):
                 if subprocess.run(git + ["rev-parse", "-q", "--verify", r], capture_output=True).returncode == 0), None)
     head = subprocess.run(git + ["rev-parse", ref], check=True, capture_output=True, text=True).stdout.strip()
     date = subprocess.run(git + ["log", "-1", "--format=%cd", "--date=short", ref], check=True, capture_output=True, text=True).stdout.strip()
-    behind = int(subprocess.run(git + ["rev-list", "--count", f"{pin}..{ref}"], check=True, capture_output=True, text=True).stdout.strip())
+    # the first-parent line (master's merges and direct commits): on the shallow clone a plain count reached past the shallow boundary
+    # and read 30553 for 54 (2026-12-07)
+    behind = int(subprocess.run(git + ["rev-list", "--count", "--first-parent", f"{pin}..{ref}"], check=True, capture_output=True,
+                                text=True).stdout.strip())
     return {"head": head, "date": date, "behind": behind}
+
+
+def hotfix_side(pin, clone, up_head):
+    """The live game's newest hotfix push (the client's cache, as fresh as the last login) against the spell store's stamp at the pin and
+    at upstream's head (2026-12-07: the December tuning came as pushes on 71309, not as a client build). A cache push above the head's
+    stamp is live tuning no simulator carries yet; above the pin's, tuning the re-pin brings."""
+    import hotfix_cache
+    out = {"cache": hotfix_cache.summary()}
+    for k, ref in (("pin", pin), ("upstream", up_head)):
+        if not ref:
+            continue
+        try:
+            st = hotfix_cache.store_stamp(clone, ref)
+            out[k] = max(st.values()) if st else None
+        except Exception as e:   # noqa: BLE001 - an older store without the stamp
+            out[k] = None
+            out.setdefault("errors", []).append(f"{k}: {type(e).__name__}: {e}")
+    return out
 
 
 def load():
@@ -128,6 +151,21 @@ def main(argv=None):
     print(f"  talent data on {rec['data']['talents']}{'  << BEHIND (the older of the two; talent_client_diff.py compares the trees)' if rec['talents_behind'] else ''}")
     print(f"simulator pin {pin[:9]}; upstream {up.get('head', '?')[:9]} ({up.get('date', '?')}), {up.get('behind', '?')} commits ahead of the pin"
           + ("  << BEHIND" if up.get("behind") else ""))
+    try:
+        hf = rec["hotfix"] = hotfix_side(pin, clone, up.get("head"))
+    except Exception as e:   # noqa: BLE001
+        hf = rec["hotfix"] = {}
+        rec["errors"].append(f"hotfix cache: {type(e).__name__}: {e}")
+    c = hf.get("cache") or {}
+    if c:
+        newest, store = c.get("newest_push"), hf.get("upstream") or hf.get("pin")
+        print(f"hotfix push: game cache {newest} (build {c.get('build')}, written {c.get('written')}); spell store at the pin "
+              f"{hf.get('pin', '?')}, at upstream's head {hf.get('upstream', '?')}"
+              + ("  << LIVE TUNING NO SIMULATOR CARRIES (hotfix_cache.py --since " + str(store) + ")" if newest and store and newest > store
+                 else "  << the re-pin brings pushes" if newest and hf.get("pin") and newest > hf["pin"] else ""))
+        rec["hotfix_ahead"] = bool(newest and store and newest > store)
+    else:
+        print("hotfix push: no game cache found")
     for e in rec["errors"]:
         print("  note:", e)
     if a.write:
