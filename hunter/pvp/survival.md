@@ -1,56 +1,112 @@
-# Survival Hunter — PvP (duels)
+# Survival Hunter — PvP
 
-[Hunter](../README.md) > [PvP (duels)](README.md) > Survival
+[Hunter](../README.md) > [PvP](README.md) > Survival
 
-**Duel build** 🔬 (0/21/30) — [open the talent tree](https://talentsforever.com/hunter/60/-35530300010001-50005023115102005-12). It wins 50% of its duels against the field, number 3 of the 3 hunter specs.
+**The community's build: Skill-Capped's 0/21/30** — [open the talent tree](https://talentsforever.com/hunter/60/-05500500014001-50302013104120215-12). Written before the 2026-12-04 changes.
 
-**Battleground version** (0/17/34) — [open the talent tree](https://talentsforever.com/hunter/60/-0553030001-55005323105100004-12): the duel build with **Improved Wing Clip 3**, **Deflection 5** put back, talents for escapes, defense and control that duels undervalue. It wins 0.9 points fewer of its duels. Judged by duels only: no battleground is simulated yet.
+0/21/30 is the shape 4 of the 5 counted Forever sources take; within it the most PvP-focused source leads (Skill-Capped, PvP specialist, 2026-11-19). Against what most sources take, it has Clever Traps at 1 (most take 2), Entrapment at 3 (most take 5), Survivalist at 2 (most take 5), no Improved Wing Clip.
 
-## How it plays
+The only counted build written after the 2026-12-04 changes: Forever Battlegrounds (Rag)'s [0/5/46](https://talentsforever.com/hunter/60/-005-555253231201222141-12).
 
-In the lab's duels (averages a duel, against the whole field):
+Wowhead's Survival PvP build has 29 Survival points and 22 in Beast Mastery: it is on [Beast-Survival](beast-survival.md).
 
-- **Presses:** Wing Clip 6.1, Concussive Shot 2.1, Raptor Strike 1.5, Counterattack 1.0, Mongoose Bite 1.0, Scatter Shot 1.0, Serpent Sting 0.9, Immolation Trap 0.7, Deterrence 0.7, Hunter's Mark 0.6; between them, white swings with both weapons.
-- **Your pet:** Claw 6.6, Growl 2.5, Bite 1.9.
-- **Damage:** Cat melee 20%, Serpent Sting 16%, Melee (off-hand) 12%, Melee 12%, Immolation Trap 8%.
-- **Control on the foe:** Scatter Shot 1.9 s, Counterattack 1.5 s, Improved Concussive Shot 0.5 s.
+## What the sources agree on
 
-## Matchups
+Why people take each talent, in our words, with who says so. A rank range means the sources differ on the rank.
 
-| Against | Their build | Wins | Health margin |
-|---|---|---|---|
-| Warrior | [31/20/0](https://talentsforever.com/warrior/60/03303213032215111-5500013501--12) | 46% | -1 |
-| Rogue | [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | 87% | +27 |
-| Priest | [14/3/34](https://talentsforever.com/priest/60/00531010103-3-45002221211312251-12) | 0% | -80 |
-| Hunter | [5/46/0](https://talentsforever.com/hunter/60/5-3453552011523151--12) | 95% | +58 |
-| Warlock | [5/36/10](https://talentsforever.com/warlock/60/14-0055203201221301351-0055-12) | 12% | -25 |
-| Paladin | [0/20/31](https://talentsforever.com/paladin/60/-50322130013-05233011201301351-12) | 5% | -55 |
-| Shaman | [8/39/4](https://talentsforever.com/shaman/60/053-055030313051212251-04-12) | 75% | +13 |
-| Druid | [11/24/16](https://talentsforever.com/druid/60/05102201-0523200212011212-05033031001-12) | 82% | +32 |
-| Mage | [3/5/43](https://talentsforever.com/mage/60/003-5-053532330121331251-12) | 47% | +1 |
+**Core: all 5.**
 
-**Their build:** the class's most-tagged PvP build on talentsforever.com (the field). **Health margin:** your share of health left at the end minus theirs, in points, averaged over the duels (above 0: you end healthier).
+| Talents | Why people take them | Who says so |
+|---|---|---|
+| **Lightning Reflexes** 4-5 | More health and Agility. | Forever Battlegrounds (Rag); Mobalytics (Feor) |
+| **Clever Traps** 1-2, **Survivalist's Discipline** 2 | Traps that root, last longer, land, and come back sooner (a trap every 18 seconds). | Forever Battlegrounds (Rag); Mobalytics (Feor); WoWForeverBuilds |
+| **Surefooted** 3 | Movement: shorter slows on you, a root chance on Wing Clip, speed to escape or chase. *Changed since:* Strider Kick shares its cooldown with Aimed Shot and Multi-Shot since 2026-12-04. | Forever Battlegrounds (Rag); Mobalytics (Feor) |
+| **Deterrence** 1, **Counterattack** 1 | Punish melee: dodge and parry, and a root after a parry. | Forever Battlegrounds (Rag); Mobalytics (Feor); WoWForeverBuilds |
 
-## Talents real PvP rates that it leaves out
+**Near-core: 4 of 5.**
 
-What taking each would change in the duels (points of win rate, its points taken from the build's cheapest talents), and who rates it:
+- **Resourcefulness** 1-2: Melee damage, or mana for traps and melee. (Mobalytics (Feor); Forever Battlegrounds (Rag))
+- **Lethal Attacks** 4-5: Damage and range: 5% more against players, 6 more yards, crit. (Forever Battlegrounds (Rag); Mobalytics (Feor))
+- **Survivalist** 1-5: More health and Agility. (Forever Battlegrounds (Rag); Mobalytics (Feor))
+- **Entrapment** 3-5: Traps that root, last longer, land, and come back sooner (a trap every 18 seconds). (Forever Battlegrounds (Rag); Mobalytics (Feor); WoWForeverBuilds)
+- **Improved Wing Clip** 3: Movement: shorter slows on you, a root chance on Wing Clip, speed to escape or chase. *Changed since:* Strider Kick shares its cooldown with Aimed Shot and Multi-Shot since 2026-12-04. (Forever Battlegrounds (Rag); Mobalytics (Feor))
+- **Careful Aim** 5, **Scatter Shot** 1: What the Marksmanship side buys: a disorient against melee, Intellect as attack power, harder crits. *Changed since:* Trueshot Aura fell on 2026-12-04 (90 ranged attack power at the top rank, from 100). (Skill-Capped; Mobalytics (Feor))
 
-- **Mortal Shots** 0 -> 5: -0.4 (2 of 3 TBC/WotLK builds); [that build](https://talentsforever.com/hunter/60/-03430500005001-50005023115102005-12)
-- **Improved Wing Clip** 0 -> 3: -0.5 (2 of 3 TBC/WotLK builds; class audit: high, kite); [that build](https://talentsforever.com/hunter/60/-35530300010001-50005323105101004-12)
-- **Survival Tactics** 1 -> 2: -0.7 (class audit: medium, escape); [that build](https://talentsforever.com/hunter/60/-35530300010001-50005023125101005-12)
-- **Survivalist's Discipline** 0 -> 2: -0.7 (class audit: medium, kite); [that build](https://talentsforever.com/hunter/60/-35530300010001-50005023105101205-12)
-- **Deflection** 0 -> 5: -1.2 (class audit: avoid); [that build](https://talentsforever.com/hunter/60/-0553030001-55005023105102005-12)
-- **Strider Kick** 0 -> 1: -1.8 (class audit: medium, move); [that build](https://talentsforever.com/hunter/60/-35530300010001-50005023105102015-12)
+**Flex, with the count:**
+
+- **Hawk Eye** 3 (3 of 5): 6 more yards of range. (ours, from its tooltip)
+- **Improved Tracking** 5 (3 of 5): 5% more damage against the tracked type: keep Track Humanoids on. (ours, from its tooltip)
+- **Survival Tactics** 2 (3 of 5): Traps and Feign Death land more often. (ours, from its tooltip)
+- **Strider Kick** 1 (3 of 5): Movement: shorter slows on you, a root chance on Wing Clip, speed to escape or chase. *Changed since:* Strider Kick shares its cooldown with Aimed Shot and Multi-Shot since 2026-12-04. (Forever Battlegrounds (Rag); Mobalytics (Feor))
+- **Deflection** 5 (3 of 5): 5% more parry. (ours, from its tooltip)
+- **Mortal Shots** 4-5 (3 of 5): Harder ranged crits. (ours, from its tooltip)
+- **Improved Concussive Shot** 5 (3 of 5): A 20% chance that Concussive Shot stuns for 3 seconds. (ours, from its tooltip)
+- **Improved Stings** 2-3 (2 of 5): Harder Serpent Sting, and Viper Sting back sooner. (ours, from its tooltip)
+- **Expose Prey** 1-2 (2 of 5): Attacks on a Hunter's Mark target can open Mongoose Bite. (ours, from its tooltip)
+- **Trueshot Aura** 1 (2 of 5): Ranged attack power for the group. (ours, from its tooltip)
+- **Lone Wolf** 1 (1 of 5): 15% more damage with no pet out (20% before 2026-12-04); you lose the pet's slows and roots. (ours, from its tooltip)
+- **Rapid Killing** 1 (1 of 5): Rapid Fire 2 minutes sooner. (ours, from its tooltip)
+- **Savage Strikes** 2 (1 of 5): More crit on melee abilities. (ours, from its tooltip)
+- **Predator's Edge** 4 (1 of 5): Harder melee crits and a stronger off hand. (ours, from its tooltip)
+- **Lacerating Strikes** 1 (1 of 5): Mongoose Bite also bleeds. (ours, from its tooltip)
+
+## The builds
+
+| Source | Kind | Date | Build | What it is for | Counted |
+|---|---|---|---|---|---|
+| [Skill-Capped](https://www.skill-capped.com/wowarticles/forever/guides/survival-hunter-pvp-guide/talents/) | PvP specialist | 2026-11-19 | [0/21/30](https://talentsforever.com/hunter/60/-05500500014001-50302013104120215-12) | its PvP section, "Survival Marksmanship Build"; written before the 2026-12-04 changes | yes |
+| [Skill-Capped](https://www.skill-capped.com/wowarticles/forever/guides/survival-hunter-pvp-guide/talents/) | PvP specialist | 2026-11-19 | [21/0/30](https://talentsforever.com/hunter/60/5023201501101--50302013104120215-12) | the Beast Mastery side instead: Intimidation, Summon Hawk; written before the 2026-12-04 changes | no: shown only |
+| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/hunter) | fan site or theorycraft | 2026-09-17 | [0/21/30](https://talentsforever.com/hunter/60/-35020500005001-05501323120100205-12) | Improved Wing Clip, Counterattack and Frost Trap roots; written before the 2026-12-04 changes | yes |
+| [Mobalytics (Feor)](https://mobalytics.gg/wow-forever/classes/survival-hunter-pvp-guide) | guide site, named author | 2026-12-04 | [0/21/30](https://talentsforever.com/hunter/60/-30430500014001-50005323100121214-12) | a verified creator's guide; dated 2026-12-04, the day of the changes: not known whether written before or after | yes |
+| [RankedBoost](https://rankedboost.com/world-of-warcraft/forever/build/hunter/survival-pvp/) | aggregator, no author | 2026-11-28 | [0/21/30](https://talentsforever.com/hunter/60/-35500510100001-05500323120110205-12) | talents listed, no calculator link (the link here is ours, from its list); takes Lone Wolf, no pet; written before the 2026-12-04 changes | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/survival/) | guide site, named author | 2026-12-05 | [0/5/46](https://talentsforever.com/hunter/60/-005-555253231201222141-12) | battlegrounds: trap, root and punish | yes |
+| [Wowhead (Docoda)](https://www.wowhead.com/forever/guide/classes/hunter/survival/talent-builds-pve-dps) | guide site, named author | 2026-12-06 | [22/0/29](https://talentsforever.com/hunter/60/5023001504101--5022030310512221-12) | its PvP section, "Best Survival Hunter PvP Build" | no: not counted here: 29 Survival points, a Beast-Survival split by this project's rule; its author files it under Survival ([Beast-Survival](beast-survival.md)) |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/survival/) | guide site, named author | 2026-12-05 | [9/0/42](https://talentsforever.com/hunter/60/0513--55505323120120215-12) | flag carrier: snare resistance and traps | no: shown only |
+
+Wowhead's Survival PvP build is in the table but not counted: with 29 Survival points it is a Beast-Survival split by this project's rule (30 points in a tree), so it is counted on [Beast-Survival](beast-survival.md), though its author files it under Survival.
+
+Not read: Skill-Capped: its Beast Mastery talents page says the builds are coming; no Marksmanship guide. Mobalytics: one hunter PvP guide (Survival). RankedBoost: one hunter PvP page (Survival). Elitist Gaming: a seller, not read. Reddit and aotc.gg: closed to our tools.
+
+## Since the sources were written
+
+- 2026-12-04 (hunter tuning): Arcane Shot about 30% less damage; Hunter's Mark 90 ranged attack power at the top rank (from 143); Trueshot Aura 90 (from 100); Lone Wolf 15% (from 20%); Summon Hawk 24 plus 4% of ranged attack power (from 32 plus 5%); Strider Kick shares its cooldown with Aimed Shot and Multi-Shot; Volley a 30-second cooldown.
+
+WoWForeverBuilds, Skill-Capped and RankedBoost wrote their builds before the 2026-12-04 tuning; Forever Battlegrounds (2026-12-05) and Wowhead's pages (2026-12-04 to 06) are later, and Mobalytics' guide is dated the day itself. The tuning cut Lone Wolf, Summon Hawk, Arcane Shot and Trueshot Aura, talents these builds choose between: the earlier builds are marked, and kept until sources written after the change exist.
+
+## The duel lab's note
+
+This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
+
+The duel lab still plays the hunter's numbers from before the 2026-12-04 tuning; they come in with the December re-pin.
+
+| Build | Source | Duels won against the field | Easiest | Hardest |
+|---|---|---|---|---|
+| [21/0/30](https://talentsforever.com/hunter/60/5023201501101--50302013104120215-12) | Skill-Capped (the Beast Mastery side instead: Intimidation, Summon Hawk) | 48% | Rogue 92% | Warlock 0% |
+| [0/21/30](https://talentsforever.com/hunter/60/-30430500014001-50005323100121214-12) | Mobalytics (Feor) | 45% | Hunter 73% | Priest 0% |
+| [0/21/30](https://talentsforever.com/hunter/60/-05500500014001-50302013104120215-12) | Skill-Capped | 43% | Rogue 75% | Priest 0% |
+| [0/5/46](https://talentsforever.com/hunter/60/-005-555253231201222141-12) | Forever Battlegrounds (Rag) | 41% | Rogue 85% | Warlock 0% |
+| [9/0/42](https://talentsforever.com/hunter/60/0513--55505323120120215-12) | Forever Battlegrounds (Rag) (flag carrier: snare resistance and traps) | 38% | Rogue 79% | Warlock 0% |
+| [0/21/30](https://talentsforever.com/hunter/60/-35020500005001-05501323120100205-12) | WoWForeverBuilds | 37% | Rogue 68% | Warlock 0% |
+| [0/21/30](https://talentsforever.com/hunter/60/-35500510100001-05500323120110205-12) | RankedBoost | 11% | Druid 29% | Warlock 0% |
+
+240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
+
+- **The lab's own duel build:** 0/21/30, 50% of duels ([open the talent tree](https://talentsforever.com/hunter/60/-35530300010001-50005023115102005-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Skill-Capped build): the hunter 95% and 63%, the mage 47% and 65%, the warrior 46% and 29%, the druid 82% and 70%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **What wins those duels for the lab's build:** more health and harder traps. The lab's build takes Survivalist 5 against 2 and Clever Traps 2 against 1; its Immolation Trap does 1.5 to 2.9 times the damage (552 against 192 against the warrior, 757 against 511 against the druid), and it ends its duels with more health left (11% and 34%, against 7% and 28%). The Skill-Capped build spends those points on Strider Kick, Entrapment and Survivalist's Discipline: control and cooldowns, which an open duel values least. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/hunter-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)
+- **It agrees on:** Clever Traps, Surefooted, Deterrence, Counterattack, Lightning Reflexes, Lethal Attacks, Scatter Shot, Survivalist.
+- **It leaves out:** Survivalist's Discipline (5 of 5 sources take 2; it takes 0), Careful Aim (4 of 5 sources take 5; it takes 3), Entrapment (4 of 5 sources take 3-5; it takes 0), Improved Wing Clip (4 of 5 sources take 3; it takes 0), Resourcefulness (4 of 5 sources take 1-2; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown; the others carry their measured cost below.
+- **Measured in duels, as options only:** Resourcefulness 0 -> 2: -1.8 points of wins.
 
 ## Limits
 
-- The duel lab: level-60 one-against-one duels in an open field (no line of sight, no terrain), dungeon-blue gear, no consumables, racials or trinkets, 240 duels a matchup with both start orders; the lab's AI against the lab's AI. A model of stated assumptions, not a measurement.
-- Pets since round 2 (2026-11-17): each class answers a pet the way players do (Polymorph, Scare Beast, Hibernate or Banish on it; a melee side the hunter keeps out of reach swings at the pet), but no class turns its attacks on the pet beyond white swings, so a pet that keeps the foe busy still counts for a lot (Bestial Wrath's 18 s of immunity covers most of the Beast Mastery hunter's duels). The hunter's numbers lean high.
+- The sources were read on 2026-12-07 and decoded against the live talent trees (client 1.60.1.71309); each counted build is legal there. A community build is what players recommend, not a measurement; no simulator plays battlegrounds.
+- Talentsforever.com's popular list carries no mode, so it is no PvP source on its own.
 
-More: [the research page](../research/pvp/README.md) (every tree's search, the blind-spot check, the never-cast talents) and [every matchup of the field](../../_reference/pvp-matchups.md).
+More: [the research page](../research/pvp/README.md) (the duel lab's searches and checks) and [every matchup of the field](../../_reference/pvp-matchups.md).
 
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-04 from the duel lab's records (the newest: 2026-12-04). Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-07 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

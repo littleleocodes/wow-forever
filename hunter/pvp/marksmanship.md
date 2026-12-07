@@ -1,56 +1,95 @@
-# Marksmanship Hunter — PvP (duels)
+# Marksmanship Hunter — PvP
 
-[Hunter](../README.md) > [PvP (duels)](README.md) > Marksmanship
+[Hunter](../README.md) > [PvP](README.md) > Marksmanship
 
-**Duel build** 🔬 (5/30/16) — [open the talent tree](https://talentsforever.com/hunter/60/5-035305050100215-5010500311-12). It wins 89% of its duels against the field, number 2 of the 3 hunter specs.
+**The community's build: Forever Battlegrounds (Rag)'s 0/37/14** — [open the talent tree](https://talentsforever.com/hunter/60/-3053550301500151-500050031-12).
 
-**Battleground version** (3/30/18) — [open the talent tree](https://talentsforever.com/hunter/60/3-035305050100215-500053031001-12): the duel build with **Improved Wing Clip 3**, **Counterattack 1** put back, talents for escapes, defense and control that duels undervalue. It wins 0.6 points fewer of its duels. Judged by duels only: no battleground is simulated yet.
+3 counted Forever sources, no two with the same split: they agree on the core below, not on one build. With no shared split, the most PvP-focused source leads (Forever Battlegrounds (Rag), guide site, named author, 2026-12-05).
 
-## How it plays
+## What the sources agree on
 
-In the lab's duels (averages a duel, against the whole field):
+Why people take each talent, in our words, with who says so. A rank range means the sources differ on the rank.
 
-- **Presses:** Arcane Shot 2.3, Concussive Shot 2.2, Wing Clip 1.7, Multi-Shot 1.2, Hunter's Mark 1.0, Serpent Sting 0.8, Viper Sting 0.8, Scatter Shot 0.7, Freezing Trap 0.6, Aimed Shot 0.6; between them, Auto Shot.
-- **Your pet:** Claw 6.4, Bite 2.1, Growl 0.4.
-- **Damage:** Auto Shot 27%, Arcane Shot 20%, Cat melee 14%, Serpent Sting 10%, Aimed Shot 8%.
-- **Control on the foe:** Freezing Trap 5.8 s, Scatter Shot 0.7 s, Entrapment 0.5 s, Improved Concussive Shot 0.3 s.
+**Core: all 3.**
 
-## Matchups
+| Talents | Why people take them | Who says so |
+|---|---|---|
+| **Improved Stings** 2-3 | Disruption: a stun chance on the slow, Viper Sting back sooner. | Wowhead (Docoda); Forever Battlegrounds (Rag) |
+| **Survivalist** 1-5, **Deterrence** 1 | From Survival: an answer to melee, more health, shorter slows, 5% more against players. | Wowhead (Docoda); Forever Battlegrounds (Rag) |
+| **Trueshot Aura** 1, **Ranged Weapon Specialization** 3-5 | Ranged damage. *Changed since:* Arcane Shot does about 30% less damage since 2026-12-04. Trueshot Aura fell on 2026-12-04 (90 ranged attack power at the top rank, from 100). | Forever Battlegrounds (Rag); Wowhead (Docoda) |
+| **Sniper Shot** 1 | Shoot from 41 yards, open from 45: farther than any other class reaches. | Forever Battlegrounds (Rag); WoWForeverBuilds; Wowhead (Docoda) |
+| **Careful Aim** 5, **Mortal Shots** 5 | Crits, harder crits, and Intellect as attack power. | Forever Battlegrounds (Rag); Wowhead (Docoda) |
+| **Scatter Shot** 1 | 4 seconds of disorient on the melee who reached you, then walk back to range. | Forever Battlegrounds (Rag); Wowhead (Docoda); WoWForeverBuilds |
 
-| Against | Their build | Wins | Health margin |
-|---|---|---|---|
-| Warrior | [31/20/0](https://talentsforever.com/warrior/60/03303213032215111-5500013501--12) | 97% | +50 |
-| Rogue | [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | 96% | +52 |
-| Priest | [14/3/34](https://talentsforever.com/priest/60/00531010103-3-45002221211312251-12) | 55% | +1 |
-| Hunter | [5/46/0](https://talentsforever.com/hunter/60/5-3453552011523151--12) | 100% | +47 |
-| Warlock | [5/36/10](https://talentsforever.com/warlock/60/14-0055203201221301351-0055-12) | 69% (2% draws) | +10 |
-| Paladin | [0/20/31](https://talentsforever.com/paladin/60/-50322130013-05233011201301351-12) | 86% | +25 |
-| Shaman | [8/39/4](https://talentsforever.com/shaman/60/053-055030313051212251-04-12) | 100% | +70 |
-| Druid | [11/24/16](https://talentsforever.com/druid/60/05102201-0523200212011212-05033031001-12) | 100% | +81 |
-| Mage | [3/5/43](https://talentsforever.com/mage/60/003-5-053532330121331251-12) | 100% | +65 |
+**Flex, with the count:**
 
-**Their build:** the class's most-tagged PvP build on talentsforever.com (the field). **Health margin:** your share of health left at the end minus theirs, in points, averaged over the duels (above 0: you end healthier).
+- **Improved Concussive Shot** 5 (2 of 3): A 20% chance that Concussive Shot stuns for 3 seconds. (ours, from its tooltip)
+- **Improved Tracking** 5 (2 of 3): 5% more damage against the tracked type: keep Track Humanoids on. (ours, from its tooltip)
+- **Surefooted** 3 (2 of 3): 3% hit, and slows on you 30% shorter. (ours, from its tooltip)
+- **Improved Arcane Shot** 3-5 (2 of 3): Arcane Shot 1.5 seconds sooner. (ours, from its tooltip)
+- **Barrage** 3 (2 of 3): Harder Multi-Shot, Aimed Shot and Volley. (ours, from its tooltip)
+- **Hawk Eye** 3 (2 of 3): 6 more yards of range. (ours, from its tooltip)
+- **Lethal Attacks** 5 (2 of 3): 5% more crit. (ours, from its tooltip)
+- **Lone Wolf** 1 (1 of 3): More damage with no pet out, for base fights and Alterac Valley; you lose the pet's slows and roots. *Changed since:* Lone Wolf fell on 2026-12-04 (15%, from 20%). (Wowhead (Docoda); Forever Battlegrounds (Rag))
+- **Rapid Killing** 2 (1 of 3): Rapid Fire 2 minutes sooner. (ours, from its tooltip)
+- **Clever Traps** 1 (1 of 3): Longer Freezing and Frost Traps, harder fire traps. (ours, from its tooltip)
+- **Deflection** 5 (1 of 3): 5% more parry. (ours, from its tooltip)
+- **Entrapment** 5 (1 of 3): Every trap roots for 5 seconds. (ours, from its tooltip)
+- **Counterattack** 1 (1 of 3): After a parry, a strike that roots for 5 seconds. (ours, from its tooltip)
+- **Improved Wing Clip** 3 (1 of 3): Wing Clip can root for 5 seconds. (ours, from its tooltip)
+- **Efficiency** 5 (1 of 3): Cheaper Shots and Stings: you run dry later. (Forever Battlegrounds (Rag))
 
-## Talents real PvP rates that it leaves out
+## The builds
 
-What taking each would change in the duels (points of win rate, its points taken from the build's cheapest talents), and who rates it:
+| Source | Kind | Date | Build | What it is for | Counted |
+|---|---|---|---|---|---|
+| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/hunter) | fan site or theorycraft | 2026-09-17 | [0/31/20](https://talentsforever.com/hunter/60/-3502052001503131-055013131001-12) | Scatter Shot, Hawk Eye and Entrapment kiting; written before the 2026-12-04 changes | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/marksmanship/) | guide site, named author | 2026-12-05 | [0/37/14](https://talentsforever.com/hunter/60/-3053550301500151-500050031-12) | battlegrounds: long-range burst with a pet | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/marksmanship/) | guide site, named author | 2026-12-05 | [0/46/5](https://talentsforever.com/hunter/60/-3053552411523151-5-12) | Lone Wolf, no pet, for Alterac Valley | no: shown only |
+| [Wowhead (Docoda)](https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps) | guide site, named author | 2026-12-04 | [0/40/11](https://talentsforever.com/hunter/60/-0553050511503151-500050001-12) | its PvP section, "Best Marksmanship Hunter PvP Build" | yes |
+| [DamageMeters](https://damagemeters.com/forever/builds/hunter/60-pvp) | optimizer (a model) | 2026-12-04 | - | "Scatter Sniper": Marksmanship and Survival, Scatter Shot setups; dated 2026-12-04, the day of the changes: not known whether written before or after | no: an optimizer (a model, like our duel lab) |
+| [LFCarry](https://lfcarry.com/guides/wow-forever-hunter-pvp) | boost or gold seller | 2026-12-05 | - | - | no: a seller |
 
-- **Barrage** 2 -> 3: +0.4 (the community's build; 4 of 4 TBC/WotLK builds); [that build](https://talentsforever.com/hunter/60/5-025305050100315-5010500311-12)
-- **Efficiency** 0 -> 5: +0.3 (the community's build; 2 of 4 TBC/WotLK builds); [that build](https://talentsforever.com/hunter/60/5-015355050100115-500050031-12)
-- **Counterattack** 0 -> 1: +0.1 (class audit: medium, kite); [that build](https://talentsforever.com/hunter/60/5-035305050100215-501050031001-12)
-- **Rapid Recuperation** 0 -> 2: +0.1 (the community's build); [that build](https://talentsforever.com/hunter/60/5-025305250102115-500050031-12)
-- **Endurance Training** 0 -> 5: +0.0 (2 of 4 TBC/WotLK builds); [that build](https://talentsforever.com/hunter/60/05-035305050100215-5010500311-12)
-- **Mortal Shots** 0 -> 5: -0.1 (the community's build; 4 of 4 TBC/WotLK builds); [that build](https://talentsforever.com/hunter/60/5-015305050150115-500050031-12)
+Not read: Skill-Capped: its Beast Mastery talents page says the builds are coming; no Marksmanship guide. Mobalytics: one hunter PvP guide (Survival). RankedBoost: one hunter PvP page (Survival). Elitist Gaming: a seller, not read. Reddit and aotc.gg: closed to our tools.
+
+## Since the sources were written
+
+- 2026-12-04 (hunter tuning): Arcane Shot about 30% less damage; Hunter's Mark 90 ranged attack power at the top rank (from 143); Trueshot Aura 90 (from 100); Lone Wolf 15% (from 20%); Summon Hawk 24 plus 4% of ranged attack power (from 32 plus 5%); Strider Kick shares its cooldown with Aimed Shot and Multi-Shot; Volley a 30-second cooldown.
+
+WoWForeverBuilds, Skill-Capped and RankedBoost wrote their builds before the 2026-12-04 tuning; Forever Battlegrounds (2026-12-05) and Wowhead's pages (2026-12-04 to 06) are later, and Mobalytics' guide is dated the day itself. The tuning cut Lone Wolf, Summon Hawk, Arcane Shot and Trueshot Aura, talents these builds choose between: the earlier builds are marked, and kept until sources written after the change exist.
+
+## The duel lab's note
+
+This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
+
+The duel lab still plays the hunter's numbers from before the 2026-12-04 tuning; they come in with the December re-pin.
+
+| Build | Source | Duels won against the field | Easiest | Hardest |
+|---|---|---|---|---|
+| [0/37/14](https://talentsforever.com/hunter/60/-3053550301500151-500050031-12) | Forever Battlegrounds (Rag) | 88% | Shaman 100% | Priest 18% |
+| [0/40/11](https://talentsforever.com/hunter/60/-0553050511503151-500050001-12) | Wowhead (Docoda) | 75% | Warrior 100% | Priest 18% |
+| [0/31/20](https://talentsforever.com/hunter/60/-3502052001503131-055013131001-12) | WoWForeverBuilds | 72% | Shaman 100% | Priest 0% |
+| [0/46/5](https://talentsforever.com/hunter/60/-3053552411523151-5-12) | Forever Battlegrounds (Rag) (Lone Wolf, no pet, for Alterac Valley) | 70% | Warrior 99% | Priest 11% |
+
+240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
+
+- **The lab's own duel build:** 5/30/16, 89% of duels ([open the talent tree](https://talentsforever.com/hunter/60/5-035305050100215-5010500311-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Forever Battlegrounds (Rag) build): the priest 55% and 18%, the warlock 69% and 92%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **What wins those duels for the lab's build:** not clear from the records: against the priest the two builds deal damage at the same rate in the profile (349 and 340 a second) and win 21% and 17% of duels there, so the gap does not show. Cause not examined beyond that. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/hunter-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)
+- **It agrees on:** Improved Stings, Careful Aim, Trueshot Aura, Scatter Shot, Ranged Weapon Specialization, Survivalist, Deterrence.
+- **It leaves out:** Mortal Shots (3 of 3 sources take 5; it takes 0), Sniper Shot (3 of 3 sources take 1; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown; the others carry their measured cost below.
+- **Measured in duels, as options only:** Mortal Shots 0 -> 5: -0.1 points of wins; Sniper Shot 0 -> 1: -0.1 points of wins.
+- **It takes what no source takes:** Deadly Aspects, Survival Tactics.
 
 ## Limits
 
-- The duel lab: level-60 one-against-one duels in an open field (no line of sight, no terrain), dungeon-blue gear, no consumables, racials or trinkets, 240 duels a matchup with both start orders; the lab's AI against the lab's AI. A model of stated assumptions, not a measurement.
-- Pets since round 2 (2026-11-17): each class answers a pet the way players do (Polymorph, Scare Beast, Hibernate or Banish on it; a melee side the hunter keeps out of reach swings at the pet), but no class turns its attacks on the pet beyond white swings, so a pet that keeps the foe busy still counts for a lot (Bestial Wrath's 18 s of immunity covers most of the Beast Mastery hunter's duels). The hunter's numbers lean high.
+- The sources were read on 2026-12-07 and decoded against the live talent trees (client 1.60.1.71309); each counted build is legal there. A community build is what players recommend, not a measurement; no simulator plays battlegrounds.
+- Talentsforever.com's popular list carries no mode, so it is no PvP source on its own.
 
-More: [the research page](../research/pvp/README.md) (every tree's search, the blind-spot check, the never-cast talents) and [every matchup of the field](../../_reference/pvp-matchups.md).
+More: [the research page](../research/pvp/README.md) (the duel lab's searches and checks) and [every matchup of the field](../../_reference/pvp-matchups.md).
 
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-04 from the duel lab's records (the newest: 2026-12-04). Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-07 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

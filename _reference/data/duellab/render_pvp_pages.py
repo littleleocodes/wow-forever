@@ -417,7 +417,8 @@ def community_page(cls, spec):
         L = a["lead"]
         top, ntop = a["shapes"].most_common(1)[0]
         o += [f"**The community's build: {L['name']}'s {L['split']}** — [open the talent tree]({L['link']})."
-              + (f" Written before the {L['before']} changes." if L.get("before") else ""), ""]
+              + (f" Written before the {L['before']} changes." if L.get("before") else "")
+              + (f" Dated {L['sameday']}, the day of the changes: not known whether written before or after." if L.get("sameday") else ""), ""]
         if a["split_shape"]:
             o += [f"{m} counted Forever sources, no two with the same split: they agree on the core below, not on one build. With no "
                   f"shared split, the most PvP-focused source leads ({L['name']}, {kind_label(L['kind'])}, {L['date']})."
@@ -431,7 +432,7 @@ def community_page(cls, spec):
             o[-2] += (" Of the " + str(m) + " counted builds, " + "; ".join(f"{x}'s and {y}'s are near copies of each other ({k} point{'s' if k > 1 else ''} apart)"
                                                     for x, y, k in nps)
                       + f": the agreement rests on {m - len(nps)} distinct builds, not {m}.")
-        after = [s for s in a["counted"] if L.get("before") and not s.get("before")]
+        after = [s for s in a["counted"] if L.get("before") and not s.get("before") and not s.get("sameday")]
         if after:
             o += [("The only counted build written after the " if len(after) == 1 else "The counted builds written after the ")
                   + f"{L['before']} changes: " + ", ".join(f"{s['name']}'s [{s['split']}]({s['link']})" for s in after) + ".", ""]
@@ -447,7 +448,8 @@ def community_page(cls, spec):
             o += ["**Flex, with the count:**", ""]
             o += [f"- {t} ({cnt}): {w} ({s})" for t, cnt, w, s in talent_rows(cls, spec, a["flex"], m, single=True)] + [""]
     else:
-        o += [f"**Thin: {m} counted Forever source{'s' if m != 1 else ''}, no agreed build.** Both are shown; neither leads. "
+        o += [f"**Thin: {m} counted Forever source{'s' if m != 1 else ''}, no agreed build.** "
+              + ("Both are shown; neither leads. " if m == 2 else "It is shown; one source does not make a lead. " if m == 1 else "They are shown; none leads. ") +
               "This page is checked again as guides appear.", ""]
         if a["core"] and m >= 2:
             o += ["**What they share:** " + ", ".join(f"{n} {rr}" for n, _, rr in a["core"]) + ".", ""]
@@ -467,10 +469,14 @@ def community_page(cls, spec):
             what += "; near copy of " + ", ".join(f"{n}'s ({k} point{'s' if k > 1 else ''} moved)" for n, k in a["near_copies"][s["id"]])
         if s.get("before"):
             what += f"; written before the {s['before']} changes"
+        if s.get("sameday"):
+            what += f"; dated {s['sameday']}, the day of the changes: not known whether written before or after"
         cnt = ("yes" if s.get("counted") and not s.get("errors") else
                f"no: {'; '.join(s['errors'])}" if s.get("errors") else f"no: {s.get('why_not', 'shown only')}")
         o.append(f"| [{s['name']}]({s['url']}) | {kind_label(s['kind'])} | {s['date']} | {bld} | {what} | {cnt} |")
     o += [""]
+    if sp.get("table_note"):
+        o += [sp["table_note"], ""]
     if c.get("not_read"):
         o += ["Not read: " + " ".join(c["not_read"]), ""]
     if sp.get("modes"):
@@ -513,7 +519,7 @@ def community_index(cls, prefix=""):
                      + ("not played as built" if (sps.get(spec) or {}).get("lab_skip") else "note on the page" if e else "not duelled yet") + " |")
         else:
             o.append(f"| [{(sps.get(spec) or {}).get('title') or SM.spec_name(cls, spec)}]({prefix}{slug}.md) | thin: " + ", ".join(f"[{s['split']}]({s['link']})" for s in a["counted"])
-                     + f" | {a['m']} counted | note on the page |")
+                     + f" | {a['m']} counted | " + ("not played as built" if (sps.get(spec) or {}).get("lab_skip") else "note on the page") + " |")
     return o + [""]
 
 

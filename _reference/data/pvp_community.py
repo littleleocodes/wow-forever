@@ -111,6 +111,8 @@ def sources(cls, spec=None):
         ch = c.get("changed_on")   # the class's last tuning: a source dated before it is "written before the <date> changes"
         if ch and len(s.get("date") or "") == 10 and s["date"] < ch:
             s["before"] = ch
+        elif ch and s.get("date") == ch and not s.get("after_change"):   # dated the day itself: not known which side (the Delegator, 2026-12-07)
+            s["sameday"] = ch
         if s.get("copy_of"):   # an identical build counts once, under its origin (the Delegator, 2026-12-07)
             s["counted"] = False
             s["why_not"] = f"the same build as {source_name(cls, s['copy_of'])}'s, counted there"

@@ -1,0 +1,179 @@
+##### BeastMastery lab
+
+=== hunter vs priest: 120 duels, hunter wins 86%, loses 14%, draws 0%; 14.2 s a duel
+  hunter: 5776 damage a duel (406 a second), 0 healing, 26% health left, 47% mana left
+    damage: Cat melee 1443, Auto Shot 1340, Arcane Shot 1271, Serpent Sting 689, Claw 463, Multi-Shot 454, Bite 117
+    casts: Auto Shot 7.8, Claw 6.1, Arcane Shot 2.9, Multi-Shot 2.0, Bite 1.9, Serpent Sting 1.0, Bestial Wrath 1.0, Hunter's Mark 1.0
+    seconds: controlled 0.4, casting 0.0, gcd 9.3, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 4.2, inactive 0.0
+    control taken (s): Blackout 0.5; trinket 0.00, interrupted 0.00
+  priest: 3487 damage a duel (245 a second), 1129 healing, 2% health left, 70% mana left
+    damage: Mind Flay 1523, Shadow Word: Pain 754, Mind Blast 707, Devouring Plague 432, Shadow Word: Death 71
+    healing: Vampiric Embrace 697, Devouring Plague heal 432
+    casts: Mind Flay 2.6, Power Word: Shield 1.1, Vampiric Embrace 1.0, Shadow Word: Pain 1.0, Devouring Plague 1.0, Mind Blast 1.0, Shadow Word: Death 0.1
+    seconds: controlled 2.5, casting 8.0, gcd 3.3, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Intimidation 2.6; trinket 0.00, interrupted 0.00
+
+=== hunter vs paladin: 120 duels, hunter wins 95%, loses 5%, draws 0%; 93.8 s a duel
+  hunter: 10003 damage a duel (107 a second), 0 healing, 50% health left, 5% mana left
+    damage: Cat melee 3527, Auto Shot 1779, Arcane Shot 1291, Claw 995, Serpent Sting 731, Aimed Shot 651, Bite 482, Melee 330, Multi-Shot 164, Wing Clip 45
+    casts: Claw 25.4, Auto Shot 10.7, Concussive Shot 8.3, Bite 6.1, Wing Clip 4.8, Arcane Shot 3.5, Freezing Trap 3.0, Melee 2.5, Viper Sting 2.0, Growl 1.9, Serpent Sting 1.8, Aimed Shot 1.6, Multi-Shot 1.5, Hunter's Mark 1.1, Bestial Wrath 1.0, Intimidation 0.9
+    seconds: controlled 12.5, casting 3.1, gcd 27.5, idle_swinging 0.6, idle_wanding 0.0, idle_far 12.1, idle_oom 16.4, idle_other 20.5, inactive 0.0
+    control taken (s): Repentance 10.1, Hammer of Justice 10.0; trinket 0.62, interrupted 0.00
+    WASTE control into immunity (a duel): Freezing Trap 0.11, Improved Concussive Shot 0.01, Intimidation 0.01
+    WASTE damage into immunity (a duel): Cat melee 4.72, Claw 2.35, Auto Shot 0.46, Bite 0.38, Melee 0.23, Wing Clip 0.16
+    WASTE own control broken (a duel): Freezing Trap by Aimed Shot 1.38, Freezing Trap by Serpent Sting 0.34
+  paladin: 7756 damage a duel (83 a second), 5389 healing, 1% health left, 5% mana left
+    damage: Melee (pet) 3686, Judgement 1245, Seal of Command (pet) 1092, Melee 913, Holy Strike 520, Seal of Command 284, Consecration 17
+    healing: Lay on Hands 3425, Holy Light 1453, Flash of Light 511
+    casts: Melee 17.5, Judgement 3.3, Seal of Command 2.0, Hammer of Justice 1.8, Repentance 1.7, Holy Strike 1.7, Blessing of Freedom 1.6, Flash of Light 1.5, Swift Judgement 1.1, Holy Light 1.1, Templar's Bulwark 0.9, Lay on Hands 0.9, Cleanse 0.8, Divine Protection 0.5, Divine Shield 0.2, Consecration 0.1
+    seconds: controlled 28.3, casting 7.3, gcd 14.5, idle_swinging 3.8, idle_wanding 0.0, idle_far 0.0, idle_oom 2.2, idle_other 0.0, inactive 0.0
+    control taken (s): Freezing Trap 26.6, Intimidation 5.3, Improved Concussive Shot 2.2; trinket 0.67, interrupted 0.00
+    WASTE own control broken (a duel): Repentance by Melee 0.78, Repentance by Judgement 0.27
+##### BeastMastery src
+
+=== hunter vs priest: 120 duels, hunter wins 67%, loses 33%, draws 0%; 15.5 s a duel
+  hunter: 5830 damage a duel (377 a second), 0 healing, 12% health left, 48% mana left
+    damage: Auto Shot 1597, Cat melee 1536, Serpent Sting 720, Claw 528, Summon Hawk 522, Multi-Shot 486, Arcane Shot 320, Bite 121
+    casts: Auto Shot 8.5, Claw 7.0, Multi-Shot 2.2, Summon Hawk 2.0, Bite 1.9, Serpent Sting 1.0, Bestial Wrath 1.0, Hunter's Mark 1.0, Arcane Shot 0.7
+    seconds: controlled 0.3, casting 0.0, gcd 9.3, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 5.6, inactive 0.0
+    control taken (s): Blackout 0.3; trinket 0.00, interrupted 0.00
+  priest: 4168 damage a duel (269 a second), 1376 healing, 6% health left, 68% mana left
+    damage: Mind Flay 1854, Shadow Word: Pain 851, Mind Blast 718, Devouring Plague 543, Shadow Word: Death 203
+    healing: Vampiric Embrace 833, Devouring Plague heal 543
+    casts: Mind Flay 3.0, Power Word: Shield 1.2, Vampiric Embrace 1.0, Shadow Word: Pain 1.0, Devouring Plague 1.0, Mind Blast 1.0, Shadow Word: Death 0.2
+    seconds: controlled 2.5, casting 9.1, gcd 3.5, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Intimidation 2.6; trinket 0.00, interrupted 0.00
+
+=== hunter vs paladin: 120 duels, hunter wins 77%, loses 23%, draws 0%; 121.1 s a duel
+  hunter: 10422 damage a duel (86 a second), 0 healing, 35% health left, 5% mana left
+    damage: Cat melee 3703, Auto Shot 2256, Claw 1076, Summon Hawk 651, Serpent Sting 564, Aimed Shot 504, Melee 476, Bite 429, Arcane Shot 417, Multi-Shot 270
+    casts: Claw 26.2, Auto Shot 12.1, Concussive Shot 10.6, Wing Clip 5.9, Bite 5.3, Freezing Trap 3.8, Melee 3.0, Serpent Sting 2.9, Summon Hawk 2.6, Growl 1.7, Viper Sting 1.7, Multi-Shot 1.6, Hunter's Mark 1.3, Intimidation 1.2, Aimed Shot 1.1, Bestial Wrath 1.0
+    seconds: controlled 15.9, casting 2.2, gcd 32.9, idle_swinging 0.8, idle_wanding 0.0, idle_far 12.0, idle_oom 27.2, idle_other 28.7, inactive 0.0
+    control taken (s): Hammer of Justice 13.6, Repentance 11.4; trinket 0.72, interrupted 0.00
+    WASTE control into immunity (a duel): Freezing Trap 0.29, Improved Concussive Shot 0.03, Intimidation 0.03
+    WASTE damage into immunity (a duel): Cat melee 2.92, Claw 1.35, Auto Shot 0.54, Bite 0.23, Wing Clip 0.16, Concussive Shot 0.12
+    WASTE own control broken (a duel): Freezing Trap by Aimed Shot 1.01, Freezing Trap by Summon Hawk 0.94, Freezing Trap by Serpent Sting 0.22
+  paladin: 8943 damage a duel (74 a second), 6134 healing, 8% health left, 4% mana left
+    damage: Melee (pet) 4115, Judgement 1427, Seal of Command (pet) 1194, Melee 1183, Holy Strike 690, Seal of Command 301, Consecration 33
+    healing: Lay on Hands 3356, Holy Light 1864, Flash of Light 915
+    casts: Melee 19.0, Judgement 3.9, Flash of Light 2.7, Hammer of Justice 2.3, Holy Strike 2.2, Seal of Command 2.1, Repentance 2.0, Cleanse 2.0, Blessing of Freedom 2.0, Holy Light 1.4, Swift Judgement 1.1, Templar's Bulwark 1.0, Lay on Hands 0.8, Divine Protection 0.5, Divine Shield 0.4, Consecration 0.1
+    seconds: controlled 28.0, casting 10.8, gcd 19.1, idle_swinging 4.5, idle_wanding 0.0, idle_far 0.0, idle_oom 3.5, idle_other 0.0, inactive 0.0
+    control taken (s): Freezing Trap 32.3, Intimidation 5.0, Improved Concussive Shot 2.9; trinket 0.46, interrupted 0.00
+    WASTE own control broken (a duel): Repentance by Melee 0.82, Repentance by Judgement 0.20
+##### Marksmanship lab
+
+=== hunter vs priest: 120 duels, hunter wins 21%, loses 78%, draws 1%; 15.9 s a duel
+  hunter: 5553 damage a duel (349 a second), 0 healing, 5% health left, 53% mana left
+    damage: Auto Shot 1698, Arcane Shot 1354, Serpent Sting 901, Cat melee 690, Multi-Shot 580, Claw 256, Bite 74
+    casts: Auto Shot 8.8, Claw 6.6, Arcane Shot 3.2, Multi-Shot 2.0, Bite 2.0, Serpent Sting 1.0, Hunter's Mark 1.0
+    seconds: controlled 0.3, casting 0.0, gcd 10.3, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 4.9, inactive 0.0
+    control taken (s): Blackout 0.4; trinket 0.00, interrupted 0.00
+  priest: 4983 damage a duel (313 a second), 1614 healing, 15% health left, 64% mana left
+    damage: Mind Flay 2189, Shadow Word: Pain 936, Mind Blast 908, Devouring Plague 618, Shadow Word: Death 332
+    healing: Vampiric Embrace 996, Devouring Plague heal 618
+    casts: Mind Flay 3.1, Power Word: Shield 1.5, Mind Blast 1.2, Vampiric Embrace 1.0, Shadow Word: Pain 1.0, Devouring Plague 1.0, Shadow Word: Death 0.4
+    seconds: controlled 0.0, casting 10.4, gcd 5.0, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+##### Marksmanship src
+
+=== hunter vs priest: 120 duels, hunter wins 17%, loses 82%, draws 2%; 16.0 s a duel
+  hunter: 5452 damage a duel (340 a second), 0 healing, 4% health left, 59% mana left
+    damage: Auto Shot 1618, Arcane Shot 1294, Serpent Sting 974, Cat melee 688, Multi-Shot 546, Claw 256, Bite 76
+    casts: Auto Shot 8.4, Claw 6.7, Arcane Shot 3.0, Multi-Shot 2.3, Bite 2.0, Serpent Sting 1.0, Hunter's Mark 1.0
+    seconds: controlled 0.3, casting 0.0, gcd 10.1, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 5.3, inactive 0.0
+    control taken (s): Blackout 0.5; trinket 0.03, interrupted 0.00
+  priest: 5122 damage a duel (319 a second), 1644 healing, 18% health left, 63% mana left
+    damage: Mind Flay 2246, Shadow Word: Pain 939, Mind Blast 888, Devouring Plague 621, Shadow Word: Death 428
+    healing: Vampiric Embrace 1023, Devouring Plague heal 621
+    casts: Mind Flay 3.1, Power Word: Shield 1.6, Mind Blast 1.2, Vampiric Embrace 1.0, Shadow Word: Pain 1.0, Devouring Plague 1.0, Shadow Word: Death 0.4
+    seconds: controlled 0.0, casting 10.5, gcd 5.1, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+##### Survival lab
+
+=== hunter vs hunter: 120 duels, hunter wins 55%, loses 42%, draws 3%; 21.8 s a duel
+  hunter: 4680 damage a duel (214 a second), 0 healing, 7% health left, 48% mana left
+    damage: Serpent Sting 904, Cat melee 733, Immolation Trap 670, Melee 579, Melee (off-hand) 547, Raptor Strike 328, Mongoose Bite 256, Claw 247, Bite 178, Counterattack 121
+    casts: Wing Clip 10.2, Melee (off-hand) 8.8, Melee 6.8, Claw 5.1, Counterattack 3.0, Growl 2.3, Bite 2.0, Mongoose Bite 1.9, Raptor Strike 1.9, Concussive Shot 1.8, Scare Beast 1.0, Deterrence 1.0, Immolation Trap 1.0, Serpent Sting 0.9, Hunter's Mark 0.8, Scatter Shot 0.0
+    seconds: controlled 0.6, casting 3.0, gcd 16.9, idle_swinging 0.5, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Counterattack 2.9, Improved Concussive Shot 0.6, Scatter Shot 0.0; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Scatter Shot by Serpent Sting 0.01
+  hunter: 4666 damage a duel (214 a second), 0 healing, 6% health left, 48% mana left
+    damage: Serpent Sting 873, Cat melee 751, Immolation Trap 656, Melee 604, Melee (off-hand) 557, Raptor Strike 311, Mongoose Bite 277, Claw 251, Bite 165, Wing Clip 118
+    casts: Wing Clip 10.7, Melee (off-hand) 8.8, Melee 6.9, Claw 5.1, Counterattack 3.0, Growl 2.3, Bite 2.0, Raptor Strike 1.9, Concussive Shot 1.8, Mongoose Bite 1.8, Scare Beast 1.0, Deterrence 1.0, Immolation Trap 1.0, Serpent Sting 0.9, Hunter's Mark 0.8, Scatter Shot 0.0
+    seconds: controlled 0.5, casting 3.0, gcd 17.0, idle_swinging 0.5, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.1, inactive 0.0
+    control taken (s): Counterattack 2.9, Improved Concussive Shot 0.5, Scatter Shot 0.0; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Scatter Shot by Serpent Sting 0.01
+
+=== hunter vs warrior: 120 duels, hunter wins 38%, loses 61%, draws 1%; 30.6 s a duel
+  hunter: 4059 damage a duel (133 a second), 0 healing, 11% health left, 66% mana left
+    damage: Cat melee 1142, Serpent Sting 614, Immolation Trap 552, Melee 361, Melee (off-hand) 352, Claw 326, Raptor Strike 201, Mongoose Bite 172, Bite 160, Wing Clip 127
+    casts: Wing Clip 8.6, Claw 7.8, Melee (off-hand) 4.4, Growl 3.2, Melee 3.2, Bite 2.1, Concussive Shot 2.1, Raptor Strike 1.1, Counterattack 1.1, Deterrence 1.0, Mongoose Bite 0.9, Serpent Sting 0.7, Immolation Trap 0.6, Hunter's Mark 0.6
+    seconds: controlled 7.5, casting 0.0, gcd 11.1, idle_swinging 4.5, idle_wanding 0.0, idle_far 0.9, idle_oom 0.0, idle_other 6.1, inactive 0.0
+    control taken (s): Intimidating Shout 8.0, Disarm 4.8, Intercept 1.7, Charge 0.5, Improved Hamstring 0.4; trinket 0.08, interrupted 0.00
+  warrior: 8644 damage a duel (282 a second), 203 healing, 15% health left
+    damage: Retaliation (pet) 2572, Melee 1646, Melee (pet) 1056, Mortal Strike 771, Retaliation 713, Overpower 640, Execute 436, Deep Wounds 272, Slam 119, Deep Wounds (pet) 110
+    healing: Blood Craze 203
+    casts: Retaliation 12.0, Melee 9.1, Hamstring 5.1, Piercing Howl 2.8, Overpower 2.2, Intercept 2.0, Battle Stance 1.9, Mortal Strike 1.9, Berserker Stance 1.4, Bloodrage 1.0, Reckless Swings 1.0, Intimidating Shout 1.0, Defensive Stance 0.8, Disarm 0.8, Execute 0.6, Recklessness 0.5
+    seconds: controlled 0.6, casting 0.0, gcd 16.9, idle_swinging 6.0, idle_wanding 0.0, idle_far 1.1, idle_oom 0.0, idle_other 5.4, inactive 0.0
+    control taken (s): Counterattack 1.9, Improved Concussive Shot 0.6; trinket 0.96, interrupted 0.00
+    WASTE own control broken (a duel): fear by Deep Wounds 0.15, fear by Melee 0.12, fear by Mortal Strike 0.12, fear by Slam 0.03, fear by Hamstring 0.03, fear by Retaliation 0.03
+
+=== hunter vs druid: 120 duels, hunter wins 77%, loses 23%, draws 0%; 24.3 s a duel
+  hunter: 6125 damage a duel (252 a second), 0 healing, 34% health left, 52% mana left
+    damage: Cat melee 1110, Melee 1057, Melee (off-hand) 1014, Immolation Trap 757, Raptor Strike 620, Mongoose Bite 510, Claw 362, Bite 186, Wing Clip 168, Counterattack 146
+    casts: Melee (off-hand) 10.3, Wing Clip 8.9, Melee 7.6, Claw 7.0, Growl 3.4, Raptor Strike 2.7, Mongoose Bite 2.4, Counterattack 2.0, Bite 2.0, Immolation Trap 1.1, Scatter Shot 1.1, Flare 1.0, Hunter's Mark 0.9, Deterrence 0.6, Feign Death 0.6, Concussive Shot 0.2
+    seconds: controlled 1.7, casting 0.0, gcd 16.2, idle_swinging 4.5, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 1.1, inactive 0.0
+    control taken (s): Entangling Roots 12.2, Bash 3.3; trinket 0.35, interrupted 0.00
+    WASTE control into immunity (a duel): Counterattack (DR) 0.01
+    WASTE own control broken (a duel): Scatter Shot by Immolation Trap 0.31, Scatter Shot by Serpent Sting 0.07, Scatter Shot by Mongoose Bite 0.07
+  druid: 3307 damage a duel (136 a second), 2310 healing, 11% health left, 59% mana left
+    damage: Claw 932, Melee 726, Thorns 593, Rake 517, Rip 304, Ferocious Bite 168, Entangling Roots 67
+    healing: Swiftmend 990, Regrowth 674, Rejuvenation 466, Healing Touch 180
+    casts: Melee 11.0, Claw 3.9, Rake 1.8, Rejuvenation 1.5, Bear Form 1.0, Bash 1.0, Feral Charge 1.0, Barkskin 0.9, Swiftmend 0.8, Hibernate 0.6, Cat Form 0.6, Entangling Roots 0.4, Regrowth 0.3, Rip 0.3, Ferocious Bite 0.3, Innervate 0.2
+    seconds: controlled 0.9, casting 3.6, gcd 15.0, idle_swinging 3.8, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.4, inactive 0.0
+    control taken (s): Counterattack 3.7, Scatter Shot 2.0; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Entangling Roots by Thorns 0.66, Entangling Roots by Melee 0.23, Entangling Roots by Claw 0.14, Entangling Roots by Rake 0.03
+##### Survival src
+
+=== hunter vs hunter: 120 duels, hunter wins 52%, loses 45%, draws 2%; 22.2 s a duel
+  hunter: 4440 damage a duel (200 a second), 0 healing, 7% health left, 72% mana left
+    damage: Cat melee 767, Serpent Sting 765, Melee 588, Melee (off-hand) 576, Raptor Strike 327, Immolation Trap 301, Mongoose Bite 262, Claw 257, Strider Kick 200, Bite 181
+    casts: Wing Clip 10.7, Melee (off-hand) 8.9, Melee 7.1, Claw 5.2, Counterattack 3.0, Strider Kick 3.0, Growl 2.4, Bite 2.0, Raptor Strike 1.9, Mongoose Bite 1.8, Concussive Shot 1.8, Scare Beast 1.0, Deterrence 1.0, Serpent Sting 0.9, Immolation Trap 0.6
+    seconds: controlled 0.6, casting 3.1, gcd 17.4, idle_swinging 0.2, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Counterattack 3.3, Entrapment 1.8, Improved Concussive Shot 0.6, Scatter Shot 0.1; trinket 0.00, interrupted 0.00
+  hunter: 4383 damage a duel (198 a second), 0 healing, 6% health left, 72% mana left
+    damage: Cat melee 762, Serpent Sting 761, Melee 588, Melee (off-hand) 497, Mongoose Bite 319, Immolation Trap 286, Raptor Strike 282, Claw 257, Strider Kick 217, Bite 168
+    casts: Wing Clip 10.6, Melee (off-hand) 8.9, Melee 7.1, Claw 5.2, Counterattack 3.2, Strider Kick 3.1, Growl 2.4, Bite 2.0, Raptor Strike 1.9, Mongoose Bite 1.9, Concussive Shot 1.8, Scare Beast 1.0, Deterrence 1.0, Serpent Sting 0.9, Immolation Trap 0.6, Scatter Shot 0.1
+    seconds: controlled 0.5, casting 2.9, gcd 17.6, idle_swinging 0.2, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.0, inactive 0.0
+    control taken (s): Counterattack 2.9, Entrapment 1.9, Improved Concussive Shot 0.5; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Scatter Shot by Serpent Sting 0.03
+
+=== hunter vs warrior: 120 duels, hunter wins 31%, loses 69%, draws 0%; 30.8 s a duel
+  hunter: 3864 damage a duel (125 a second), 0 healing, 7% health left, 82% mana left
+    damage: Cat melee 1134, Serpent Sting 635, Melee 354, Melee (off-hand) 350, Claw 322, Raptor Strike 218, Immolation Trap 192, Strider Kick 160, Bite 158, Mongoose Bite 151
+    casts: Wing Clip 8.8, Claw 7.7, Melee (off-hand) 4.3, Melee 3.1, Growl 3.1, Concussive Shot 2.1, Bite 2.1, Strider Kick 2.0, Raptor Strike 1.1, Deterrence 1.0, Counterattack 1.0, Serpent Sting 1.0, Mongoose Bite 0.8, Immolation Trap 0.3
+    seconds: controlled 7.2, casting 0.0, gcd 11.2, idle_swinging 4.7, idle_wanding 0.0, idle_far 0.9, idle_oom 0.0, idle_other 6.3, inactive 0.0
+    control taken (s): Intimidating Shout 8.0, Disarm 5.2, Intercept 1.7, Charge 0.5, Improved Hamstring 0.3; trinket 0.11, interrupted 0.00
+  warrior: 8711 damage a duel (283 a second), 223 healing, 19% health left
+    damage: Retaliation (pet) 2648, Melee 1581, Melee (pet) 1102, Mortal Strike 745, Retaliation 657, Overpower 644, Execute 483, Deep Wounds 263, Slam 133, Deep Wounds (pet) 114
+    healing: Blood Craze 223
+    casts: Retaliation 11.8, Melee 9.2, Hamstring 4.9, Piercing Howl 3.0, Overpower 2.2, Intercept 2.1, Battle Stance 1.9, Mortal Strike 1.7, Berserker Stance 1.5, Bloodrage 1.0, Reckless Swings 1.0, Intimidating Shout 1.0, Defensive Stance 0.8, Disarm 0.8, Execute 0.7, Recklessness 0.5
+    seconds: controlled 0.5, casting 0.0, gcd 16.9, idle_swinging 6.2, idle_wanding 0.0, idle_far 1.1, idle_oom 0.0, idle_other 5.4, inactive 0.0
+    control taken (s): Counterattack 1.9, Entrapment 0.7, Improved Concussive Shot 0.5; trinket 0.95, interrupted 0.00
+    WASTE own control broken (a duel): fear by Deep Wounds 0.20, fear by Melee 0.13, fear by Mortal Strike 0.11, fear by Slam 0.06, fear by Hamstring 0.03, fear by Retaliation 0.02
+
+=== hunter vs druid: 120 duels, hunter wins 68%, loses 32%, draws 1%; 25.7 s a duel
+  hunter: 6431 damage a duel (250 a second), 0 healing, 28% health left, 75% mana left
+    damage: Melee 1109, Cat melee 1099, Melee (off-hand) 992, Raptor Strike 695, Immolation Trap 511, Strider Kick 467, Mongoose Bite 426, Claw 355, Bite 185, Serpent Sting 178
+    casts: Melee (off-hand) 10.7, Wing Clip 9.7, Melee 7.7, Claw 6.9, Strider Kick 5.2, Growl 3.2, Raptor Strike 2.9, Counterattack 2.1, Bite 2.0, Mongoose Bite 1.8, Scatter Shot 1.1, Immolation Trap 1.1, Flare 1.0, Deterrence 0.8, Feign Death 0.6, Concussive Shot 0.3
+    seconds: controlled 1.7, casting 0.0, gcd 18.4, idle_swinging 3.6, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 1.2, inactive 0.0
+    control taken (s): Entangling Roots 12.7, Bash 3.2; trinket 0.32, interrupted 0.00
+    WASTE own control broken (a duel): Scatter Shot by Immolation Trap 0.20, Scatter Shot by Serpent Sting 0.14, Scatter Shot by Strider Kick 0.12
+  druid: 3442 damage a duel (134 a second), 2706 healing, 13% health left, 55% mana left
+    damage: Claw 938, Melee 765, Thorns 637, Rake 530, Rip 285, Ferocious Bite 209, Entangling Roots 80
+    healing: Swiftmend 999, Regrowth 860, Rejuvenation 559, Healing Touch 288
+    casts: Melee 11.5, Claw 4.1, Rake 1.9, Rejuvenation 1.4, Bear Form 1.0, Bash 1.0, Feral Charge 1.0, Barkskin 0.9, Swiftmend 0.8, Hibernate 0.8, Cat Form 0.7, Entangling Roots 0.5, Regrowth 0.4, Ferocious Bite 0.4, Rip 0.3, Innervate 0.2
+    seconds: controlled 1.1, casting 4.4, gcd 15.3, idle_swinging 3.8, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 0.4, inactive 0.0
+    control taken (s): Counterattack 3.9, Entrapment 2.9, Scatter Shot 2.1, Improved Concussive Shot 0.2; trinket 0.03, interrupted 0.00
+    WASTE own control broken (a duel): Entangling Roots by Thorns 0.68, Entangling Roots by Melee 0.20, Entangling Roots by Claw 0.17, Entangling Roots by Rake 0.03
+done

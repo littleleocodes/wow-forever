@@ -1,58 +1,99 @@
-# Beast Mastery Hunter — PvP (duels)
+# Beast Mastery Hunter — PvP
 
-[Hunter](../README.md) > [PvP (duels)](README.md) > Beast Mastery
+[Hunter](../README.md) > [PvP](README.md) > Beast Mastery
 
-**Duel build** 🔬 (31/19/1) — [open the talent tree](https://talentsforever.com/hunter/60/5320001505021241-0552030301-1-12). It wins 96% of its duels against the field, number 1 of the 3 hunter specs.
+**The community's build: Wowhead (Docoda)'s 31/16/4** — [open the talent tree](https://talentsforever.com/hunter/60/5023001505121231-0550050001-4-12).
 
-**Battleground version** (35/16/0) — [open the talent tree](https://talentsforever.com/hunter/60/5320021525021241-0551010301--12): the duel build with **Improved Mend Pet 2**, **Pathfinding 2** put back, talents for escapes, defense and control that duels undervalue. It wins 0.7 points fewer of its duels. Judged by duels only: no battleground is simulated yet.
+3 counted Forever sources, no two with the same split: they agree on the core below, not on one build. With no shared split, the most PvP-focused source leads (Wowhead (Docoda), guide site, named author, 2026-12-06).
 
-## How it plays
+## What the sources agree on
 
-In the lab's duels (averages a duel, against the whole field):
+Why people take each talent, in our words, with who says so. A rank range means the sources differ on the rank.
 
-- **Presses:** Arcane Shot 1.9, Concussive Shot 1.8, Wing Clip 1.7, Multi-Shot 1.2, Hunter's Mark 1.0, Bestial Wrath 1.0, Serpent Sting 0.7, Viper Sting 0.6, Freezing Trap 0.6, Aimed Shot 0.4; between them, Auto Shot.
-- **Your pet:** Claw 6.3, Bite 2.0, Growl 0.5.
-- **Damage:** Cat melee 27%, Auto Shot 23%, Arcane Shot 16%, Claw 9%, Serpent Sting 8%.
-- **Control on the foe:** Freezing Trap 5.0 s, Intimidation 3.2 s.
-- **Signature:** **Bestial Wrath**, cast 1.0 times a duel: every PvP build here keeps its spec's signature talents and casts their spells.
-- Measured on the search's winner; the duel build adds Improved Concussive Shot 5 to it.
+**Core: all 3.**
 
-## Matchups
+| Talents | Why people take them | Who says so |
+|---|---|---|
+| **Focused Fire** 2 | 2% more damage for you and the pet while it is out. | ours, from its tooltip |
+| **Improved Aspect of the Monkey** 3, **Spirit Bond** 2 | Players kill the pet first: more pet health, armor and dodge, a cleansing Mend Pet and health back over time. | Forever Battlegrounds (Rag); WoWForeverBuilds; Wowhead (Docoda) |
+| **Unleashed Fury** 5 | Pet and hawk damage. | Forever Battlegrounds (Rag) |
+| **Bestial Swiftness** 1, **Intimidation** 1 | The pet reaches the target 30% faster and stuns it for 3 seconds: the catch. | Forever Battlegrounds (Rag); WoWForeverBuilds |
+| **Bestial Wrath** 1 | 18 seconds of a pet that hits harder and cannot be stopped. | Forever Battlegrounds (Rag); WoWForeverBuilds |
 
-| Against | Their build | Wins | Health margin |
-|---|---|---|---|
-| Warrior | [31/20/0](https://talentsforever.com/warrior/60/03303213032215111-5500013501--12) | 96% | +55 |
-| Rogue | [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | 85% | +46 |
-| Priest | [14/3/34](https://talentsforever.com/priest/60/00531010103-3-45002221211312251-12) | 91% | +26 |
-| Hunter | [5/46/0](https://talentsforever.com/hunter/60/5-3453552011523151--12) | 100% | +44 |
-| Warlock | [5/36/10](https://talentsforever.com/warlock/60/14-0055203201221301351-0055-12) | 100% | +46 |
-| Paladin | [0/20/31](https://talentsforever.com/paladin/60/-50322130013-05233011201301351-12) | 96% | +43 |
-| Shaman | [8/39/4](https://talentsforever.com/shaman/60/053-055030313051212251-04-12) | 100% | +85 |
-| Druid | [11/24/16](https://talentsforever.com/druid/60/05102201-0523200212011212-05033031001-12) | 100% | +83 |
-| Mage | [3/5/43](https://talentsforever.com/mage/60/003-5-053532330121331251-12) | 100% | +93 |
+**Flex, with the count:**
 
-**Their build:** the class's most-tagged PvP build on talentsforever.com (the field). **Health margin:** your share of health left at the end minus theirs, in points, averaged over the duels (above 0: you end healthier).
+- **Deadly Aspects** 4-5 (2 of 3): Aspect of the Hawk can speed up Auto Shot, and Aspect of the Beast adds melee damage. (ours, from its tooltip)
+- **Bestial Discipline** 2 (2 of 3): The pet gets Focus back faster, and half your mana regeneration continues while casting. (ours, from its tooltip)
+- **Endurance Training** 5 (2 of 3): More pet health and armor. (ours, from its tooltip)
+- **Improved Mend Pet** 2 (2 of 3): Mend Pet can cleanse the pet, and costs less. (ours, from its tooltip)
+- **Ferocity** 5 (2 of 3): More pet and hawk crit. (ours, from its tooltip)
+- **Frenzy** 3-5 (2 of 3): Pet crits speed up its attacks. (ours, from its tooltip)
+- **Careful Aim** 5 (2 of 3): Intellect as attack power. (ours, from its tooltip)
+- **Improved Tracking** 4-5 (2 of 3): 5% more damage against the tracked type: keep Track Humanoids on. (ours, from its tooltip)
+- **Improved Concussive Shot** 5 (2 of 3): A 20% chance that Concussive Shot stuns for 3 seconds. (ours, from its tooltip)
+- **Summon Hawk** 1 (2 of 3): Burst on a cooldown with no minimum range, so it works against melee and with the pet dead. *Changed since:* Summon Hawk's damage fell on 2026-12-04 (24 plus 4% of ranged attack power, from 32 plus 5%). (Wowhead (Docoda); Forever Battlegrounds (Rag))
+- **Pathfinding** 2 (1 of 3): A faster Aspect of the Cheetah. (ours, from its tooltip)
+- **Improved Stings** 2 (1 of 3): Harder Serpent Sting, and Viper Sting back sooner. (ours, from its tooltip)
+- **Lethal Attacks** 5 (1 of 3): 5% more crit. (ours, from its tooltip)
+- **Entrapment** 5 (1 of 3): Every trap roots for 5 seconds. (ours, from its tooltip)
+- **Survivalist** 5 (1 of 3): 10% more health. (ours, from its tooltip)
+- **Surefooted** 3 (1 of 3): 3% hit, and slows on you 30% shorter. (ours, from its tooltip)
+- **Deterrence** 1 (1 of 3): From Survival: dodge and parry against melee, traps that root, more health, shorter slows. (Forever Battlegrounds (Rag))
+- **Clever Traps** 1 (1 of 3): Longer Freezing and Frost Traps, harder fire traps. (ours, from its tooltip)
+- **Trueshot Aura** 1 (1 of 3): Ranged attack power for the group. (ours, from its tooltip)
+- **Hawk Eye** 3 (1 of 3): 6 more yards of range. (ours, from its tooltip)
+- **Mortal Shots** 4 (1 of 3): Harder ranged crits. (ours, from its tooltip)
 
-## Talents real PvP rates that it leaves out
+## The builds
 
-What taking each would change in the duels (points of win rate, its points taken from the build's cheapest talents), and who rates it:
+| Source | Kind | Date | Build | What it is for | Counted |
+|---|---|---|---|---|---|
+| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/hunter) | fan site or theorycraft | 2026-09-17 | [32/19/0](https://talentsforever.com/hunter/60/0523001525021051-35020500004--12) | Intimidation, Bestial Wrath and a pet that will not die; written before the 2026-12-04 changes | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/beast-mastery/) | guide site, named author | 2026-12-05 | [31/0/20](https://talentsforever.com/hunter/60/4523021520121201--505050131-12) | battlegrounds: pet control with Deterrence | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/beast-mastery/) | guide site, named author | 2026-12-05 | [31/20/0](https://talentsforever.com/hunter/60/4523001522121201-305345--12) | defender: a pet with Marksmanship reach | no: shown only |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/hunter/beast-mastery/) | guide site, named author | 2026-12-05 | [31/20/0](https://talentsforever.com/hunter/60/3520001505101251-0053552--12) | pet damage: Ferocity, Frenzy and Careful Aim | no: shown only |
+| [Wowhead (Docoda)](https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/talent-builds-pve-dps) | guide site, named author | 2026-12-06 | [31/16/4](https://talentsforever.com/hunter/60/5023001505121231-0550050001-4-12) | its PvP section, "Best Beast Mastery Hunter PvP Build" | yes |
 
-- **Improved Concussive Shot** 0 -> 5: +0.6 (class audit: stun); [that build](https://talentsforever.com/hunter/60/5320001505021241-0552030301-1-12)
-- **Efficiency** 2 -> 5: +0.1 (1 of 2 TBC/WotLK builds); [that build](https://talentsforever.com/hunter/60/5320001505021241-0052520301-2-12)
-- **Improved Mend Pet** 0 -> 2: +0.0 (1 of 2 TBC/WotLK builds; class audit: low, dispel); [that build](https://talentsforever.com/hunter/60/5320001525021241-0052230301-2-12)
-- **Improved Revive Pet** 0 -> 2: +0.0 (2 of 2 TBC/WotLK builds); [that build](https://talentsforever.com/hunter/60/5320201505021241-0052230301-2-12)
-- **Pathfinding** 0 -> 2: +0.0 (class audit: low, move); [that build](https://talentsforever.com/hunter/60/5320021505021241-0052230301-2-12)
-- **Rapid Killing** 1 -> 2: +0.0 (1 of 2 TBC/WotLK builds); [that build](https://talentsforever.com/hunter/60/5320001505021241-0052232301-2-12)
+Not read: Skill-Capped: its Beast Mastery talents page says the builds are coming; no Marksmanship guide. Mobalytics: one hunter PvP guide (Survival). RankedBoost: one hunter PvP page (Survival). Elitist Gaming: a seller, not read. Reddit and aotc.gg: closed to our tools.
+
+## Since the sources were written
+
+- 2026-12-04 (hunter tuning): Arcane Shot about 30% less damage; Hunter's Mark 90 ranged attack power at the top rank (from 143); Trueshot Aura 90 (from 100); Lone Wolf 15% (from 20%); Summon Hawk 24 plus 4% of ranged attack power (from 32 plus 5%); Strider Kick shares its cooldown with Aimed Shot and Multi-Shot; Volley a 30-second cooldown.
+
+WoWForeverBuilds, Skill-Capped and RankedBoost wrote their builds before the 2026-12-04 tuning; Forever Battlegrounds (2026-12-05) and Wowhead's pages (2026-12-04 to 06) are later, and Mobalytics' guide is dated the day itself. The tuning cut Lone Wolf, Summon Hawk, Arcane Shot and Trueshot Aura, talents these builds choose between: the earlier builds are marked, and kept until sources written after the change exist.
+
+## The duel lab's note
+
+This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
+
+The duel lab still plays the hunter's numbers from before the 2026-12-04 tuning; they come in with the December re-pin.
+
+| Build | Source | Duels won against the field | Easiest | Hardest |
+|---|---|---|---|---|
+| [31/16/4](https://talentsforever.com/hunter/60/5023001505121231-0550050001-4-12) | Wowhead (Docoda) | 93% | Shaman 100% | Priest 70% |
+| [31/20/0](https://talentsforever.com/hunter/60/3520001505101251-0053552--12) | Forever Battlegrounds (Rag) (pet damage: Ferocity, Frenzy and Careful Aim) | 92% | Shaman 100% | Priest 58% |
+| [32/19/0](https://talentsforever.com/hunter/60/0523001525021051-35020500004--12) | WoWForeverBuilds | 92% | Shaman 100% | Priest 49% |
+| [31/20/0](https://talentsforever.com/hunter/60/4523001522121201-305345--12) | Forever Battlegrounds (Rag) (defender: a pet with Marksmanship reach) | 91% | Shaman 100% | Priest 39% |
+| [31/0/20](https://talentsforever.com/hunter/60/4523021520121201--505050131-12) | Forever Battlegrounds (Rag) | 87% | Warlock 100% | Priest 18% |
+
+240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
+
+- **The lab's own duel build:** 31/19/1, 96% of duels ([open the talent tree](https://talentsforever.com/hunter/60/5320001505021241-0552030301-1-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Wowhead (Docoda) build): the priest 91% and 70%, the paladin 96% and 82%, the rogue 85% and 95%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **What wins those duels for the lab's build:** Arcane Shot instead of Summon Hawk, which share a cooldown. The lab's build takes Improved Arcane Shot and no Summon Hawk; it casts Arcane Shot 2.9 to 3.5 times a duel for about 1,300 damage, where the Wowhead build casts Summon Hawk 2.0 to 2.6 times for 520 to 650 and Arcane Shot less than once. Both spells were cut on 2026-12-04, Arcane Shot by about 30%, so this gap is the one most likely to move with the re-pin. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/hunter-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)
+- **It agrees on:** Focused Fire, Bestial Swiftness, Unleashed Fury, Spirit Bond, Intimidation, Bestial Wrath.
+- **It leaves out:** Improved Aspect of the Monkey (3 of 3 sources take 3; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown.
+- **It takes what no source takes:** Improved Arcane Shot.
 
 ## Limits
 
-- The duel lab: level-60 one-against-one duels in an open field (no line of sight, no terrain), dungeon-blue gear, no consumables, racials or trinkets, 240 duels a matchup with both start orders; the lab's AI against the lab's AI. A model of stated assumptions, not a measurement.
-- Pets since round 2 (2026-11-17): each class answers a pet the way players do (Polymorph, Scare Beast, Hibernate or Banish on it; a melee side the hunter keeps out of reach swings at the pet), but no class turns its attacks on the pet beyond white swings, so a pet that keeps the foe busy still counts for a lot (Bestial Wrath's 18 s of immunity covers most of the Beast Mastery hunter's duels). The hunter's numbers lean high.
+- The sources were read on 2026-12-07 and decoded against the live talent trees (client 1.60.1.71309); each counted build is legal there. A community build is what players recommend, not a measurement; no simulator plays battlegrounds.
+- Talentsforever.com's popular list carries no mode, so it is no PvP source on its own.
 
-More: [the research page](../research/pvp/README.md) (every tree's search, the blind-spot check, the never-cast talents) and [every matchup of the field](../../_reference/pvp-matchups.md).
+More: [the research page](../research/pvp/README.md) (the duel lab's searches and checks) and [every matchup of the field](../../_reference/pvp-matchups.md).
 
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-04 from the duel lab's records (the newest: 2026-12-04). Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-07 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

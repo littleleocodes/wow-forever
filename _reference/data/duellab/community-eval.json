@@ -45,6 +45,1347 @@
   4
  ],
  "builds": {
+  "https://talentsforever.com/hunter/60/-005-555253231201222141-12": {
+   "class": "hunter",
+   "source": "fbg-sv",
+   "split": "0/5/46",
+   "win": 0.4081,
+   "win3": 0.4185,
+   "win4": 0.3977,
+   "margin": -0.1455,
+   "by": {
+    "warrior": [
+     0.3542,
+     0.0,
+     -0.0497
+    ],
+    "rogue": [
+     0.85,
+     0.0042,
+     0.2461
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.8548
+    ],
+    "hunter": [
+     0.7,
+     0.0083,
+     0.0937
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.4729
+    ],
+    "paladin": [
+     0.0333,
+     0.0042,
+     -0.5144
+    ],
+    "shaman": [
+     0.4917,
+     0.0083,
+     0.0333
+    ],
+    "druid": [
+     0.6708,
+     0.0,
+     0.1482
+    ],
+    "mage": [
+     0.6667,
+     0.0,
+     0.102
+    ]
+   },
+   "casts": {
+    "Claw": 8.66,
+    "Melee (off-hand)": 7.82,
+    "Wing Clip": 7.42,
+    "Melee": 5.85,
+    "Strider Kick": 3.87,
+    "Growl": 3.0,
+    "Concussive Shot": 2.55,
+    "Bite": 2.35,
+    "Raptor Strike": 1.97,
+    "Counterattack": 1.73,
+    "Mongoose Bite": 1.31,
+    "Serpent Sting": 0.98,
+    "Immolation Trap": 0.84,
+    "Deterrence": 0.77,
+    "Hunter's Mark": 0.64,
+    "Feign Death": 0.41,
+    "Auto Shot": 0.41,
+    "Flare": 0.22
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/-05500500014001-50302013104120215-12": {
+   "class": "hunter",
+   "source": "skillcapped-sv-mm",
+   "split": "0/21/30",
+   "win": 0.4259,
+   "win3": 0.4167,
+   "win4": 0.4352,
+   "margin": -0.1174,
+   "by": {
+    "warrior": [
+     0.2917,
+     0.0,
+     -0.1251
+    ],
+    "rogue": [
+     0.7542,
+     0.0042,
+     0.1698
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.8321
+    ],
+    "hunter": [
+     0.6292,
+     0.0,
+     0.1077
+    ],
+    "warlock": [
+     0.025,
+     0.0042,
+     -0.3353
+    ],
+    "paladin": [
+     0.025,
+     0.0,
+     -0.509
+    ],
+    "shaman": [
+     0.6667,
+     0.0083,
+     0.1218
+    ],
+    "druid": [
+     0.7042,
+     0.0042,
+     0.1795
+    ],
+    "mage": [
+     0.6542,
+     0.0,
+     0.1044
+    ]
+   },
+   "casts": {
+    "Claw": 8.14,
+    "Wing Clip": 7.03,
+    "Melee (off-hand)": 6.92,
+    "Melee": 5.09,
+    "Strider Kick": 3.6,
+    "Growl": 2.9,
+    "Concussive Shot": 2.32,
+    "Bite": 2.22,
+    "Raptor Strike": 1.82,
+    "Counterattack": 1.15,
+    "Scatter Shot": 1.06,
+    "Serpent Sting": 0.92,
+    "Mongoose Bite": 0.85,
+    "Immolation Trap": 0.79,
+    "Deterrence": 0.77,
+    "Feign Death": 0.41,
+    "Auto Shot": 0.33,
+    "Flare": 0.22
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/-0553050511503151-500050001-12": {
+   "class": "hunter",
+   "source": "wowhead-mm",
+   "split": "0/40/11",
+   "win": 0.7537,
+   "win3": 0.7509,
+   "win4": 0.7565,
+   "margin": 0.3423,
+   "by": {
+    "warrior": [
+     1.0,
+     0.0,
+     0.6278
+    ],
+    "rogue": [
+     1.0,
+     0.0,
+     0.862
+    ],
+    "priest": [
+     0.175,
+     0.0,
+     -0.1886
+    ],
+    "hunter": [
+     0.7792,
+     0.0167,
+     0.1079
+    ],
+    "warlock": [
+     0.6125,
+     0.0,
+     0.0183
+    ],
+    "paladin": [
+     0.2042,
+     0.0,
+     -0.3188
+    ],
+    "shaman": [
+     0.9875,
+     0.0,
+     0.5996
+    ],
+    "druid": [
+     1.0,
+     0.0,
+     0.7877
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.5589
+    ]
+   },
+   "casts": {
+    "Auto Shot": 6.58,
+    "Arcane Shot": 2.8,
+    "Concussive Shot": 2.49,
+    "Wing Clip": 1.95,
+    "Multi-Shot": 1.53,
+    "Scatter Shot": 1.19,
+    "Melee": 1.06,
+    "Serpent Sting": 1.04,
+    "Hunter's Mark": 1.03,
+    "Viper Sting": 0.79,
+    "Freezing Trap": 0.67,
+    "Aimed Shot": 0.57,
+    "Frost Trap": 0.31,
+    "Flare": 0.29,
+    "Deterrence": 0.15,
+    "Feign Death": 0.11,
+    "Mongoose Bite": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/-30430500014001-50005323100121214-12": {
+   "class": "hunter",
+   "source": "mobalytics-sv",
+   "split": "0/21/30",
+   "win": 0.4477,
+   "win3": 0.4458,
+   "win4": 0.4495,
+   "margin": -0.1019,
+   "by": {
+    "warrior": [
+     0.3833,
+     0.0,
+     -0.0471
+    ],
+    "rogue": [
+     0.7042,
+     0.0042,
+     0.1592
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.8066
+    ],
+    "hunter": [
+     0.7333,
+     0.0083,
+     0.1472
+    ],
+    "warlock": [
+     0.0708,
+     0.0167,
+     -0.2874
+    ],
+    "paladin": [
+     0.0208,
+     0.0,
+     -0.5097
+    ],
+    "shaman": [
+     0.7083,
+     0.0125,
+     0.1465
+    ],
+    "druid": [
+     0.6917,
+     0.0,
+     0.1804
+    ],
+    "mage": [
+     0.7,
+     0.0083,
+     0.1243
+    ]
+   },
+   "casts": {
+    "Claw": 8.52,
+    "Melee (off-hand)": 7.42,
+    "Wing Clip": 7.29,
+    "Melee": 5.5,
+    "Strider Kick": 3.8,
+    "Growl": 3.1,
+    "Concussive Shot": 2.34,
+    "Bite": 2.29,
+    "Raptor Strike": 1.92,
+    "Counterattack": 1.17,
+    "Mongoose Bite": 1.1,
+    "Scatter Shot": 1.03,
+    "Serpent Sting": 0.91,
+    "Immolation Trap": 0.83,
+    "Deterrence": 0.76,
+    "Hunter's Mark": 0.64,
+    "Feign Death": 0.4,
+    "Auto Shot": 0.35,
+    "Flare": 0.22
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/-3053550301500151-500050031-12": {
+   "class": "hunter",
+   "source": "fbg-mm",
+   "split": "0/37/14",
+   "win": 0.8808,
+   "win3": 0.8819,
+   "win4": 0.8796,
+   "margin": 0.4629,
+   "by": {
+    "warrior": [
+     0.95,
+     0.0,
+     0.4792
+    ],
+    "rogue": [
+     0.9917,
+     0.0,
+     0.6431
+    ],
+    "priest": [
+     0.1792,
+     0.0083,
+     -0.1383
+    ],
+    "hunter": [
+     0.9458,
+     0.0,
+     0.3166
+    ],
+    "warlock": [
+     0.9208,
+     0.0083,
+     0.1402
+    ],
+    "paladin": [
+     0.95,
+     0.0,
+     0.4116
+    ],
+    "shaman": [
+     1.0,
+     0.0,
+     0.7353
+    ],
+    "druid": [
+     1.0,
+     0.0,
+     0.8174
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.7788
+    ]
+   },
+   "casts": {
+    "Claw": 7.33,
+    "Auto Shot": 6.1,
+    "Arcane Shot": 2.48,
+    "Bite": 2.32,
+    "Concussive Shot": 2.31,
+    "Wing Clip": 1.95,
+    "Multi-Shot": 1.58,
+    "Melee": 1.08,
+    "Hunter's Mark": 1.01,
+    "Scatter Shot": 0.99,
+    "Serpent Sting": 0.97,
+    "Viper Sting": 0.73,
+    "Freezing Trap": 0.61,
+    "Aimed Shot": 0.59,
+    "Growl": 0.51,
+    "Feign Death": 0.33,
+    "Flare": 0.31,
+    "Frost Trap": 0.22,
+    "Deterrence": 0.15,
+    "Mongoose Bite": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/-3053552411523151-5-12": {
+   "class": "hunter",
+   "source": "fbg-mm-lone-wolf",
+   "split": "0/46/5",
+   "win": 0.6998,
+   "win3": 0.6977,
+   "win4": 0.7019,
+   "margin": 0.3113,
+   "by": {
+    "warrior": [
+     0.9875,
+     0.0,
+     0.575
+    ],
+    "rogue": [
+     0.9625,
+     0.0,
+     0.8008
+    ],
+    "priest": [
+     0.1083,
+     0.0,
+     -0.2378
+    ],
+    "hunter": [
+     0.4875,
+     0.025,
+     0.0079
+    ],
+    "warlock": [
+     0.2792,
+     0.0042,
+     -0.1122
+    ],
+    "paladin": [
+     0.4958,
+     0.0,
+     -0.0767
+    ],
+    "shaman": [
+     0.9833,
+     0.0,
+     0.5449
+    ],
+    "druid": [
+     0.9875,
+     0.0,
+     0.7565
+    ],
+    "mage": [
+     0.9875,
+     0.0,
+     0.5026
+    ]
+   },
+   "casts": {
+    "Auto Shot": 6.32,
+    "Arcane Shot": 2.69,
+    "Concussive Shot": 2.59,
+    "Wing Clip": 1.99,
+    "Multi-Shot": 1.59,
+    "Scatter Shot": 1.28,
+    "Serpent Sting": 1.12,
+    "Melee": 1.03,
+    "Hunter's Mark": 1.01,
+    "Viper Sting": 0.78,
+    "Freezing Trap": 0.65,
+    "Aimed Shot": 0.6,
+    "Frost Trap": 0.32,
+    "Flare": 0.32,
+    "Feign Death": 0.11
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/-35020500005001-05501323120100205-12": {
+   "class": "hunter",
+   "source": "wfb-sv",
+   "split": "0/21/30",
+   "win": 0.3699,
+   "win3": 0.3579,
+   "win4": 0.3819,
+   "margin": -0.1803,
+   "by": {
+    "warrior": [
+     0.3458,
+     0.0083,
+     -0.066
+    ],
+    "rogue": [
+     0.675,
+     0.0,
+     0.1604
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.8734
+    ],
+    "hunter": [
+     0.6458,
+     0.0083,
+     0.129
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.4964
+    ],
+    "paladin": [
+     0.0042,
+     0.0125,
+     -0.5375
+    ],
+    "shaman": [
+     0.4417,
+     0.0125,
+     -0.004
+    ],
+    "druid": [
+     0.55,
+     0.0,
+     -0.0164
+    ],
+    "mage": [
+     0.5583,
+     0.0,
+     0.0204
+    ]
+   },
+   "casts": {
+    "Claw": 8.21,
+    "Wing Clip": 7.27,
+    "Melee (off-hand)": 7.24,
+    "Melee": 5.35,
+    "Growl": 3.02,
+    "Bite": 2.28,
+    "Concussive Shot": 2.27,
+    "Raptor Strike": 1.89,
+    "Counterattack": 1.73,
+    "Immolation Trap": 1.09,
+    "Scatter Shot": 1.09,
+    "Mongoose Bite": 0.97,
+    "Serpent Sting": 0.91,
+    "Deterrence": 0.81,
+    "Feign Death": 0.38,
+    "Auto Shot": 0.28,
+    "Flare": 0.22
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/-3502052001503131-055013131001-12": {
+   "class": "hunter",
+   "source": "wfb-mm",
+   "split": "0/31/20",
+   "win": 0.7185,
+   "win3": 0.7144,
+   "win4": 0.7227,
+   "margin": 0.3363,
+   "by": {
+    "warrior": [
+     0.9625,
+     0.0,
+     0.5056
+    ],
+    "rogue": [
+     0.9875,
+     0.0,
+     0.7186
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.3666
+    ],
+    "hunter": [
+     0.7458,
+     0.0,
+     0.1029
+    ],
+    "warlock": [
+     0.225,
+     0.0125,
+     -0.1054
+    ],
+    "paladin": [
+     0.5125,
+     0.0,
+     0.0277
+    ],
+    "shaman": [
+     1.0,
+     0.0,
+     0.6653
+    ],
+    "druid": [
+     1.0,
+     0.0,
+     0.8018
+    ],
+    "mage": [
+     0.9958,
+     0.0,
+     0.6594
+    ]
+   },
+   "casts": {
+    "Claw": 7.77,
+    "Auto Shot": 7.33,
+    "Concussive Shot": 2.44,
+    "Arcane Shot": 2.42,
+    "Bite": 2.4,
+    "Wing Clip": 1.81,
+    "Multi-Shot": 1.65,
+    "Scatter Shot": 1.22,
+    "Melee": 1.18,
+    "Serpent Sting": 1.15,
+    "Hunter's Mark": 1.04,
+    "Viper Sting": 0.68,
+    "Freezing Trap": 0.67,
+    "Aimed Shot": 0.57,
+    "Growl": 0.46,
+    "Feign Death": 0.34,
+    "Flare": 0.29,
+    "Frost Trap": 0.29,
+    "Counterattack": 0.25,
+    "Deterrence": 0.17,
+    "Mongoose Bite": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/-35500510100001-05500323120110205-12": {
+   "class": "hunter",
+   "source": "rankedboost-sv",
+   "split": "0/21/30",
+   "win": 0.1139,
+   "win3": 0.1153,
+   "win4": 0.1125,
+   "margin": -0.4264,
+   "by": {
+    "warrior": [
+     0.2333,
+     0.0,
+     -0.1851
+    ],
+    "rogue": [
+     0.1375,
+     0.0,
+     -0.2019
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.9273
+    ],
+    "hunter": [
+     0.0042,
+     0.0,
+     -0.5745
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.622
+    ],
+    "paladin": [
+     0.0042,
+     0.0,
+     -0.5232
+    ],
+    "shaman": [
+     0.2833,
+     0.0167,
+     -0.1284
+    ],
+    "druid": [
+     0.2875,
+     0.0042,
+     -0.2568
+    ],
+    "mage": [
+     0.0875,
+     0.0,
+     -0.3732
+    ]
+   },
+   "casts": {
+    "Wing Clip": 6.69,
+    "Melee (off-hand)": 6.68,
+    "Melee": 4.91,
+    "Concussive Shot": 2.29,
+    "Counterattack": 1.95,
+    "Raptor Strike": 1.78,
+    "Mongoose Bite": 1.11,
+    "Serpent Sting": 1.06,
+    "Immolation Trap": 1.02,
+    "Deterrence": 0.85,
+    "Scatter Shot": 0.57,
+    "Flare": 0.22,
+    "Auto Shot": 0.2,
+    "Feign Death": 0.18
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/0513--55505323120120215-12": {
+   "class": "hunter",
+   "source": "fbg-sv-carrier",
+   "split": "9/0/42",
+   "win": 0.375,
+   "win3": 0.3889,
+   "win4": 0.3611,
+   "margin": -0.183,
+   "by": {
+    "warrior": [
+     0.4417,
+     0.0,
+     -0.0257
+    ],
+    "rogue": [
+     0.7875,
+     0.0,
+     0.1978
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.8744
+    ],
+    "hunter": [
+     0.6292,
+     0.0125,
+     0.0517
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.5074
+    ],
+    "paladin": [
+     0.0083,
+     0.0,
+     -0.5126
+    ],
+    "shaman": [
+     0.425,
+     0.0125,
+     -0.0252
+    ],
+    "druid": [
+     0.5417,
+     0.0,
+     0.008
+    ],
+    "mage": [
+     0.6667,
+     0.0,
+     0.0855
+    ]
+   },
+   "casts": {
+    "Claw": 8.84,
+    "Melee (off-hand)": 7.93,
+    "Wing Clip": 7.56,
+    "Melee": 5.88,
+    "Strider Kick": 4.01,
+    "Growl": 3.09,
+    "Concussive Shot": 2.55,
+    "Bite": 2.4,
+    "Raptor Strike": 2.05,
+    "Counterattack": 1.79,
+    "Mongoose Bite": 1.0,
+    "Serpent Sting": 1.0,
+    "Immolation Trap": 0.88,
+    "Deterrence": 0.79,
+    "Feign Death": 0.42,
+    "Auto Shot": 0.4,
+    "Flare": 0.22
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/0523001525021051-35020500004--12": {
+   "class": "hunter",
+   "source": "wfb-bm",
+   "split": "32/19/0",
+   "win": 0.9211,
+   "win3": 0.9185,
+   "win4": 0.9236,
+   "margin": 0.5325,
+   "by": {
+    "warrior": [
+     0.9708,
+     0.0,
+     0.5476
+    ],
+    "rogue": [
+     0.9333,
+     0.0,
+     0.5106
+    ],
+    "priest": [
+     0.4875,
+     0.0,
+     0.0014
+    ],
+    "hunter": [
+     0.9917,
+     0.0,
+     0.4343
+    ],
+    "warlock": [
+     0.9833,
+     0.0,
+     0.3053
+    ],
+    "paladin": [
+     0.9,
+     0.0042,
+     0.4067
+    ],
+    "shaman": [
+     1.0,
+     0.0,
+     0.8358
+    ],
+    "druid": [
+     1.0,
+     0.0,
+     0.8514
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.9457
+    ]
+   },
+   "casts": {
+    "Claw": 8.28,
+    "Auto Shot": 6.09,
+    "Bite": 2.48,
+    "Arcane Shot": 2.15,
+    "Concussive Shot": 2.05,
+    "Wing Clip": 1.86,
+    "Multi-Shot": 1.46,
+    "Hunter's Mark": 1.01,
+    "Bestial Wrath": 1.0,
+    "Melee": 0.88,
+    "Freezing Trap": 0.79,
+    "Serpent Sting": 0.76,
+    "Viper Sting": 0.67,
+    "Growl": 0.59,
+    "Aimed Shot": 0.38,
+    "Flare": 0.29,
+    "Feign Death": 0.21,
+    "Intimidation": 0.11,
+    "Frost Trap": 0.03,
+    "Mongoose Bite": 0.02,
+    "Raptor Strike": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/3520001505101251-0053552--12": {
+   "class": "hunter",
+   "source": "fbg-bm-pet",
+   "split": "31/20/0",
+   "win": 0.9227,
+   "win3": 0.9231,
+   "win4": 0.9222,
+   "margin": 0.4973,
+   "by": {
+    "warrior": [
+     0.9583,
+     0.0,
+     0.5015
+    ],
+    "rogue": [
+     0.875,
+     0.0,
+     0.3223
+    ],
+    "priest": [
+     0.5833,
+     0.0042,
+     0.0234
+    ],
+    "hunter": [
+     0.9792,
+     0.0,
+     0.3773
+    ],
+    "warlock": [
+     0.9917,
+     0.0,
+     0.3428
+    ],
+    "paladin": [
+     0.9208,
+     0.0,
+     0.3727
+    ],
+    "shaman": [
+     1.0,
+     0.0,
+     0.7917
+    ],
+    "druid": [
+     1.0,
+     0.0,
+     0.8192
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.9202
+    ]
+   },
+   "casts": {
+    "Claw": 8.11,
+    "Auto Shot": 5.71,
+    "Bite": 2.3,
+    "Concussive Shot": 2.1,
+    "Wing Clip": 1.91,
+    "Multi-Shot": 1.55,
+    "Summon Hawk": 1.42,
+    "Hunter's Mark": 1.01,
+    "Bestial Wrath": 1.0,
+    "Arcane Shot": 0.83,
+    "Viper Sting": 0.83,
+    "Melee": 0.83,
+    "Freezing Trap": 0.8,
+    "Serpent Sting": 0.77,
+    "Growl": 0.55,
+    "Aimed Shot": 0.3,
+    "Flare": 0.3,
+    "Feign Death": 0.21,
+    "Intimidation": 0.1,
+    "Frost Trap": 0.02,
+    "Raptor Strike": 0.01,
+    "Mongoose Bite": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/4523001522121201-305345--12": {
+   "class": "hunter",
+   "source": "fbg-bm-defender",
+   "split": "31/20/0",
+   "win": 0.9118,
+   "win3": 0.906,
+   "win4": 0.9176,
+   "margin": 0.5039,
+   "by": {
+    "warrior": [
+     0.9667,
+     0.0,
+     0.5388
+    ],
+    "rogue": [
+     0.9042,
+     0.0,
+     0.3541
+    ],
+    "priest": [
+     0.3875,
+     0.0042,
+     -0.0818
+    ],
+    "hunter": [
+     0.975,
+     0.0,
+     0.3477
+    ],
+    "warlock": [
+     0.9917,
+     0.0,
+     0.3155
+    ],
+    "paladin": [
+     0.9292,
+     0.0,
+     0.4791
+    ],
+    "shaman": [
+     1.0,
+     0.0,
+     0.7628
+    ],
+    "druid": [
+     1.0,
+     0.0,
+     0.8533
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.9395
+    ]
+   },
+   "casts": {
+    "Claw": 10.7,
+    "Auto Shot": 6.09,
+    "Concussive Shot": 2.24,
+    "Bite": 2.06,
+    "Wing Clip": 2.03,
+    "Multi-Shot": 1.69,
+    "Summon Hawk": 1.58,
+    "Hunter's Mark": 1.02,
+    "Bestial Wrath": 1.0,
+    "Melee": 0.89,
+    "Arcane Shot": 0.85,
+    "Freezing Trap": 0.84,
+    "Viper Sting": 0.84,
+    "Serpent Sting": 0.82,
+    "Growl": 0.58,
+    "Aimed Shot": 0.31,
+    "Flare": 0.3,
+    "Feign Death": 0.21,
+    "Intimidation": 0.11,
+    "Frost Trap": 0.02,
+    "Mongoose Bite": 0.02,
+    "Raptor Strike": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/4523021520121201--505050131-12": {
+   "class": "hunter",
+   "source": "fbg-bm",
+   "split": "31/0/20",
+   "win": 0.8745,
+   "win3": 0.8704,
+   "win4": 0.8787,
+   "margin": 0.4952,
+   "by": {
+    "warrior": [
+     0.9875,
+     0.0,
+     0.6279
+    ],
+    "rogue": [
+     0.9917,
+     0.0,
+     0.4384
+    ],
+    "priest": [
+     0.1792,
+     0.0,
+     -0.1713
+    ],
+    "hunter": [
+     0.9833,
+     0.0,
+     0.4151
+    ],
+    "warlock": [
+     1.0,
+     0.0,
+     0.3229
+    ],
+    "paladin": [
+     0.6917,
+     0.0167,
+     0.1897
+    ],
+    "shaman": [
+     1.0,
+     0.0,
+     0.7782
+    ],
+    "druid": [
+     1.0,
+     0.0,
+     0.8762
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.959
+    ]
+   },
+   "casts": {
+    "Claw": 11.87,
+    "Auto Shot": 6.83,
+    "Concussive Shot": 2.68,
+    "Wing Clip": 2.16,
+    "Bite": 2.15,
+    "Multi-Shot": 1.82,
+    "Summon Hawk": 1.72,
+    "Hunter's Mark": 1.06,
+    "Freezing Trap": 1.02,
+    "Serpent Sting": 1.02,
+    "Melee": 1.01,
+    "Bestial Wrath": 1.01,
+    "Arcane Shot": 0.78,
+    "Growl": 0.59,
+    "Viper Sting": 0.57,
+    "Aimed Shot": 0.38,
+    "Flare": 0.3,
+    "Feign Death": 0.21,
+    "Intimidation": 0.18,
+    "Deterrence": 0.16,
+    "Mongoose Bite": 0.03,
+    "Frost Trap": 0.02,
+    "Raptor Strike": 0.02
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/5023001504101--5022030310512221-12": {
+   "class": "hunter",
+   "source": "wowhead-sv",
+   "split": "22/0/29",
+   "win": 0.4488,
+   "win3": 0.4509,
+   "win4": 0.4468,
+   "margin": -0.0928,
+   "by": {
+    "warrior": [
+     0.4958,
+     0.0,
+     0.0564
+    ],
+    "rogue": [
+     0.8875,
+     0.0,
+     0.2561
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.7495
+    ],
+    "hunter": [
+     0.6917,
+     0.0042,
+     0.2006
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.4969
+    ],
+    "paladin": [
+     0.075,
+     0.0,
+     -0.4716
+    ],
+    "shaman": [
+     0.6458,
+     0.0,
+     0.1125
+    ],
+    "druid": [
+     0.6458,
+     0.0,
+     0.1416
+    ],
+    "mage": [
+     0.6167,
+     0.0,
+     0.1001
+    ]
+   },
+   "casts": {
+    "Melee (off-hand)": 7.86,
+    "Claw": 7.83,
+    "Wing Clip": 6.47,
+    "Melee": 5.76,
+    "Strider Kick": 4.09,
+    "Growl": 2.96,
+    "Concussive Shot": 2.41,
+    "Bite": 2.24,
+    "Raptor Strike": 2.01,
+    "Mongoose Bite": 1.11,
+    "Counterattack": 0.97,
+    "Immolation Trap": 0.91,
+    "Serpent Sting": 0.88,
+    "Deterrence": 0.76,
+    "Hunter's Mark": 0.71,
+    "Feign Death": 0.4,
+    "Auto Shot": 0.25,
+    "Flare": 0.22
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/5023001505121231-0550050001-4-12": {
+   "class": "hunter",
+   "source": "wowhead-bm",
+   "split": "31/16/4",
+   "win": 0.9345,
+   "win3": 0.9343,
+   "win4": 0.9347,
+   "margin": 0.5499,
+   "by": {
+    "warrior": [
+     0.9417,
+     0.0,
+     0.519
+    ],
+    "rogue": [
+     0.9542,
+     0.0,
+     0.5139
+    ],
+    "priest": [
+     0.7,
+     0.0042,
+     0.0773
+    ],
+    "hunter": [
+     0.9958,
+     0.0,
+     0.4582
+    ],
+    "warlock": [
+     0.9958,
+     0.0042,
+     0.423
+    ],
+    "paladin": [
+     0.8208,
+     0.0,
+     0.3225
+    ],
+    "shaman": [
+     1.0,
+     0.0,
+     0.8417
+    ],
+    "druid": [
+     1.0,
+     0.0,
+     0.8512
+    ],
+    "mage": [
+     1.0,
+     0.0,
+     0.9394
+    ]
+   },
+   "casts": {
+    "Claw": 8.52,
+    "Auto Shot": 6.09,
+    "Bite": 2.21,
+    "Concussive Shot": 2.2,
+    "Wing Clip": 1.93,
+    "Multi-Shot": 1.43,
+    "Summon Hawk": 1.36,
+    "Hunter's Mark": 1.03,
+    "Bestial Wrath": 1.0,
+    "Serpent Sting": 0.86,
+    "Melee": 0.85,
+    "Freezing Trap": 0.84,
+    "Arcane Shot": 0.81,
+    "Viper Sting": 0.56,
+    "Growl": 0.53,
+    "Aimed Shot": 0.29,
+    "Flare": 0.28,
+    "Feign Death": 0.2,
+    "Intimidation": 0.12,
+    "Frost Trap": 0.02,
+    "Mongoose Bite": 0.02,
+    "Raptor Strike": 0.01
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
+  "https://talentsforever.com/hunter/60/5023201501101--50302013104120215-12": {
+   "class": "hunter",
+   "source": "skillcapped-sv-bm",
+   "split": "21/0/30",
+   "win": 0.4771,
+   "win3": 0.4769,
+   "win4": 0.4773,
+   "margin": -0.075,
+   "by": {
+    "warrior": [
+     0.6417,
+     0.0,
+     0.1537
+    ],
+    "rogue": [
+     0.9167,
+     0.0042,
+     0.2954
+    ],
+    "priest": [
+     0.0,
+     0.0,
+     -0.7704
+    ],
+    "hunter": [
+     0.7542,
+     0.0,
+     0.2263
+    ],
+    "warlock": [
+     0.0,
+     0.0,
+     -0.4998
+    ],
+    "paladin": [
+     0.0292,
+     0.0,
+     -0.4848
+    ],
+    "shaman": [
+     0.6417,
+     0.0042,
+     0.1231
+    ],
+    "druid": [
+     0.65,
+     0.0,
+     0.166
+    ],
+    "mage": [
+     0.6583,
+     0.0,
+     0.1207
+    ]
+   },
+   "casts": {
+    "Melee (off-hand)": 8.14,
+    "Claw": 8.05,
+    "Wing Clip": 6.57,
+    "Melee": 5.93,
+    "Strider Kick": 4.36,
+    "Growl": 3.09,
+    "Concussive Shot": 2.39,
+    "Bite": 2.29,
+    "Raptor Strike": 2.12,
+    "Counterattack": 1.0,
+    "Immolation Trap": 0.94,
+    "Serpent Sting": 0.9,
+    "Mongoose Bite": 0.85,
+    "Deterrence": 0.75,
+    "Feign Death": 0.4,
+    "Auto Shot": 0.23,
+    "Flare": 0.22
+   },
+   "gear": null,
+   "date": "2026-12-07"
+  },
   "https://talentsforever.com/mage/60/-53503301200133101-2031323101013-12": {
    "class": "mage",
    "source": "wfb-fire",
