@@ -49,13 +49,14 @@
  },
  "talent_order": {
   "kind": "chosen",
-  "name": "Deep Frost with the defensive tools",
+  "name": "Deep Frost with the defensive tools (spec 1: PvP and solo)",
   "decided": "2026-11-22",
   "why": "one build for questing and open-world PvP. At your next city visit, respec to 31 Frost points with Ice Block, Cold Snap and Ice Barrier, then take Arcane from 41 for Missile Barrage. In the fight lab it kills about as fast as the Frost page's order from 40 to 60 (the audit session's measurement: 3,000 fights, seeds 1 and 2).",
   "notes": [
    "No simulator plays open-world PvP: Ice Block, Cold Snap, Ice Barrier and the full Improved Frost Nova and Permafrost are your choice for it, not a measurement.",
    "You play the Frost page's rotation until 46, then the Arcane-Frost one from 47 (Arcane Missiles on Missile Barrage).",
-   "Item values stay the Arcane-Frost page build's (the stats a frost mage wants are the same)."
+   "Item values stay the Arcane-Frost page build's (the stats a frost mage wants are the same).",
+   "2026-12-07, the user (the Delegator's dialog, on the PvP community check): Improved Cone of Cold 3 in place of Frost Channeling 3, which no community Frost PvP build takes (3 of 5 take Improved Cone of Cold 3). The fight lab, your rotation, 3,000 fights, seeds 1 and 2: questing kills take about 5% longer at 59 and 60 (24.0 -> 25.3 s), all from mana: 960 a kill against 792, so more drinking. Its lab rotation never casts Cone of Cold, so the gain (Cone of Cold +35%, on C) is in PvP and packs, not measured."
   ],
   "respec_to": [
    [
@@ -83,7 +84,7 @@
     1
    ],
    [
-    "Frost Channeling",
+    "Improved Cone of Cold",
     3
    ],
    [
@@ -150,10 +151,24 @@
    ]
   ],
   "note": "Hand-kept (2026-11-22). plan.py: chosen_order builds the order (the respec's points row by row from 10, then one a level from 41; every level checked legal); a respec is shown until Blizzard's talents match the path at your level; no race of the next points.",
-  "source": "the user, 2026-11-22, relayed by the audit session: \"I participate in a lot of open world PvP, and want to be able to fight back but also want to be able to quest somewhat fast\"; the audit session's recommendation, which the user took"
+  "source": "the user, 2026-11-22, relayed by the audit session: \"I participate in a lot of open world PvP, and want to be able to fight back but also want to be able to quest somewhat fast\"; the audit session's recommendation, which the user took",
+  "changed": [
+   {
+    "date": "2026-12-07",
+    "from": [
+     "Frost Channeling",
+     3
+    ],
+    "to": [
+     "Improved Cone of Cold",
+     3
+    ],
+    "source": "the user's pick in the Delegator's dialog of 2026-12-07 (\"Swap to Improved Cone of Cold\"), against the Delegator's recommendation to keep Frost Channeling for solo mana"
+   }
+  ]
  },
  "keys": {
-  "name": "Questing and PvP",
+  "name": "PvP and solo (Deep Frost)",
   "decided": "2026-11-22",
   "intro": "One layout for questing and for fighting players: your two bars, three keys of a third (V, X and Shift+V) and five buttons of your G502 X mouse (since 2026-12-05). Where the two want the same key, PvP's reactions take the fast keys: a late quest press costs a second, a late Ice Block costs the fight. Questing presses with no time limit (Evocation, the wand) sit on slow keys. Questing numbers are the fight lab's presses per kill for the page builds that play your two rotations (Frost to 46, Arcane-Frost from 47); PvP numbers are the duel lab's Frost build's presses per duel. A model, not a measurement.",
   "bars": [
@@ -891,5 +906,241 @@
   "macros_status": "reported working in game by the user, 2026-11-22, except the bottom-trinket macro on Shift+F (nothing worn there yet), Arcane Missiles on 1 (from 47), the options below and the Discolored potions' take-back",
   "macros_status_short": "reported working in game, 2026-11-22",
   "updated": "2026-12-05"
+ },
+ "spec2": {
+  "name": "Raid and dungeons (Fire)",
+  "decided": "2026-12-07",
+  "source": "The user, 2026-12-06, to the Delegator: \"Arcea learned Dual Spec so I want to now make a pVp SPEC FOR ONE AND A Raid spec for the other\"; picks: the PvP spec his current Deep Frost, Fire for raids, \"Fire in dungeons, PvP spec solo\", \"Yes, each spec has its own bars\". Drafted 2026-12-06 (deep-runs/arcea-dualspec-draft-1206.md); approved 2026-12-07 in the Delegator's dialog (\"Yes, as drafted\").",
+  "build": "fire-open-raid",
+  "split": "17/31/3",
+  "allocation": {
+   "Arcane": [
+    [
+     "Improved Channeling",
+     5
+    ],
+    [
+     "Arcane Subtlety",
+     2
+    ],
+    [
+     "Arcane Concentration",
+     5
+    ],
+    [
+     "Missile Barrage",
+     2
+    ],
+    [
+     "Arcane Blast",
+     1
+    ],
+    [
+     "Arcane Meditation",
+     2
+    ]
+   ],
+   "Fire": [
+    [
+     "Incineration",
+     5
+    ],
+    [
+     "Accelerant",
+     5
+    ],
+    [
+     "Ignite",
+     5
+    ],
+    [
+     "Pyroblast",
+     1
+    ],
+    [
+     "Improved Fire Blast",
+     2
+    ],
+    [
+     "Improved Scorch",
+     3
+    ],
+    [
+     "Heating Up",
+     1
+    ],
+    [
+     "Master of Elements",
+     2
+    ],
+    [
+     "Critical Mass",
+     3
+    ],
+    [
+     "Fire Power",
+     3
+    ],
+    [
+     "Combustion",
+     1
+    ]
+   ],
+   "Frost": [
+    [
+     "Precision",
+     3
+    ]
+   ]
+  },
+  "order_59": [
+   "Fire, row 1: Incineration 5, Accelerant 5 (10)",
+   "Fire, row 2: Ignite 5 (15)",
+   "Fire, row 3: Pyroblast 1, Improved Fire Blast 2 (18)",
+   "Fire, row 4: Improved Scorch 3, Heating Up 1, Master of Elements 2 (24)",
+   "Fire, row 5: Critical Mass 3 (27)",
+   "Fire, row 6: Fire Power 3 (30)",
+   "Fire, row 7: Combustion 1 (31)",
+   "Arcane, row 1: Improved Channeling 5; row 2: Arcane Subtlety 2, Arcane Concentration 5, Missile Barrage 2 (14)",
+   "Arcane, row 3: Arcane Blast 1 (15); row 4: Arcane Meditation 1 (16)",
+   "Frost, row 1: Precision 3 (50 points)"
+  ],
+  "point_60": "Arcane Meditation's second rank",
+  "point_60_why": "The build has no spare point below its capstones; of the three points that could wait (Combustion, Arcane Meditation 2, Precision 3), Arcane Meditation's second rank is worth the least by the raid search's removal values (about 14 DPS a rank against Combustion's 18.5), and Combustion is Fire's burst for dungeon bosses at 59.",
+  "rotation": [
+   "Before the pull: Pyroblast.",
+   "Then the first one ready: Pyroblast at 3 stacks of Heating Up; Fire Blast; Scorch while Fire Vulnerability is under 5 stacks or under 5 seconds; Arcane Blast to keep its buff; Arcane Missiles on Missile Barrage; Fireball; Scorch.",
+   "Combustion once a fight, at 5 stacks of Fire Vulnerability. (The Fire raid page's list.)"
+  ],
+  "dungeons": [
+   "Packs: Flamestrike (Shift+R) on the pack the tank holds; Arcane Explosion (Shift+E) only when the pack stands within 10 yards of you. Cone of Cold (C) and Frost Nova (E) when they reach you. Polymorph (V) a caster before the pull.",
+   "Trash that dies in 10-15 s: skip building Scorch's 5 stacks. Fire Blast on cooldown, Fireball, and Pyroblast whenever Heating Up reaches 3. Scorch is for moving.",
+   "Bosses: the raid list, Combustion (X) included, once the stacks are up.",
+   "Threat: no Burning Soul and a five-player tank. Let the tank hit first; save a crit-heavy opener (Combustion, the pre-pull Pyroblast) for when the tank holds the boss.",
+   "Mana: no raid mana buffs. Drink between pulls, Evocation (4) below about 10% with time left, then the gem, a mana potion and the wand to finish.",
+   "No simulator plays a dungeon: these lines are our judgment."
+  ],
+  "keys": [
+   [
+    "Q",
+    "Frostbolt (Eureka! macro)",
+    "Fireball (Eureka! macro)",
+    "keeps its job: your bolt, the set-up cast (18 a fight)"
+   ],
+   [
+    "R",
+    "Ice Lance",
+    "Scorch",
+    "the second key: keeps Fire Vulnerability at 5 stacks and fills short gaps (23 a fight)"
+   ],
+   [
+    "Shift+Q",
+    "Frostbolt Rank 1",
+    "Arcane Blast",
+    "keeps its job, fish for procs: 40% for Missile Barrage; one about every 20 s keeps its buff"
+   ],
+   [
+    "Shift+R",
+    "Blizzard",
+    "Flamestrike",
+    "the area cast for packs"
+   ],
+   [
+    "X",
+    "Ice Barrier",
+    "Combustion",
+    "once a fight"
+   ],
+   [
+    "Shift+Sniper",
+    "free",
+    "Pyroblast",
+    "the second proc reaction (3 stacks of Heating Up, 14 a fight), next to Arcane Missiles; also the pre-pull cast"
+   ],
+   [
+    "Shift+Index front",
+    "free",
+    "Mana potion (macro)",
+    "the raid list's top line, twice a fight; next to the gem"
+   ],
+   [
+    "Shift+Index back",
+    "free",
+    "Demonic Rune (optional)",
+    "once a fight; shares the gem's cooldown"
+   ],
+   [
+    "Shift+Mouse 4",
+    "Ice Block (macro)",
+    "free",
+    "Fire has no Ice Block: empty, so a panicked press does nothing"
+   ],
+   [
+    "Shift+V",
+    "Cold Snap",
+    "free",
+    "Fire has no Cold Snap"
+   ]
+  ],
+  "keys_same": "E Frost Nova, F Blink, Mouse 5 Fire Blast, Mouse 4 Counterspell (no silence: Fire has no Improved Counterspell), C Cone of Cold, middle mouse wand, 3 top trinket, 4 Evocation, Shift+E Arcane Explosion, Shift+F bottom trinket, Shift+Mouse 5 Escape Artist, Shift+C healing potion, Shift+X Mana Shield, V Polymorph, Sniper Arcane Missiles, index front mana gem, index back Remove Lesser Curse, the tilts Fire Ward and Frost Ward.",
+  "macros": [
+   {
+    "key": "Q",
+    "name": "Fireball with Eureka!",
+    "lines": [
+     "#showtooltip Fireball",
+     "/cast Eureka!",
+     "/cast Fireball"
+    ],
+    "note": "Your Frostbolt macro with the bolt swapped. Untested in Forever: whether Eureka! is better spent on Pyroblast or under Combustion."
+   },
+   {
+    "key": "Shift+Index front",
+    "name": "Mana potion",
+    "lines": [
+     "#showtooltip",
+     "/use Major Mana Potion",
+     "/use Superior Mana Potion"
+    ],
+    "note": "Shares the potion cooldown with Shift+C's healing potion."
+   },
+   {
+    "key": "Shift+Index back",
+    "name": "Demonic Rune",
+    "lines": [
+     "#showtooltip",
+     "/use Demonic Rune"
+    ],
+    "note": "Costs health and shares the gem's cooldown. Untested in Forever: whether the rune drops in Forever's dungeons as in Classic."
+   },
+   {
+    "key": "X (option)",
+    "name": "Combustion with the top trinket",
+    "lines": [
+     "#showtooltip Combustion",
+     "/cast Combustion",
+     "/use 13"
+    ],
+    "note": "The page says to use trinkets with the big cooldowns. Untested in Forever: that both fire from one press (off the global cooldown in Classic)."
+   }
+  ],
+  "keys_note": "Macros are not part of a spec (Kami-Labs' test: macros stayed when the second spec was activated). Each spec has its own bars (your answer, 2026-12-06). Warning: Kami-Labs reports a Forever bug since 2026-11-08, keybinds lost the first time the second spec is activated (macros stay); Blizzard staff said on 2026-11-10 that it was being investigated. Before the first switch, a screenshot of each bar and of the Keybindings screen costs nothing.",
+  "setup_checks": [
+   "What did Dual Spec cost you (guides say 50g)?",
+   "Does the second spec open empty with 50 points, free to spend?",
+   "After the first switch: do your keys still show their binds, and do the G HUB buttons (F7, F8, F9, F11, F12) still fire their slots?",
+   "Do the third bar (V, X, Shift+V) and the side bar switch with the spec too?",
+   "Do your macros stay the same in both specs?",
+   "After logging out in the Fire spec and back in: are both specs' bars still there?"
+  ],
+  "fire_spells": [
+   "Fireball",
+   "Scorch",
+   "Flamestrike",
+   "Pyroblast",
+   "Arcane Blast",
+   "Fire Blast"
+  ],
+  "gear_note": "The PvP spec in Fire's gear: every piece of the True and Easy Pre-BiS lists but one gives general spell power, which Frost uses fully; only Tome of Fiery Arcana (+37 Fire damage, an Alterac Valley reward) is fire-only, and if you ever wear it, carry Obsidian Bauble for the Frost spec. The raid sets' 13% spell hit is mostly wasted in PvP (our judgment; Forever's PvP hit is unverified)."
  }
 }

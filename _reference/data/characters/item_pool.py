@@ -33,9 +33,11 @@ SKILL_LINE = {"Tailoring": 197, "Enchanting": 333, "Leatherworking": 165, "Black
 USE = {"mage": {"armor": {1}, "weapon": {(2, None), (9, 1), (9, 2), (8, 4), (5, 3)}, "ranged": {5}},
        "priest": {"armor": {1}, "weapon": {(2, None), (4, 1), (4, 2), (8, 4), (5, 3)}, "ranged": {5}},
        "warlock": {"armor": {1}, "weapon": {(2, None), (9, 1), (9, 2), (8, 4), (5, 3)}, "ranged": {5}},
-       # a paladin tank (2026-11-09, Tara): cloth to plate, one-handed axes, maces and swords with a shield (no two-handers: a tank's
-       # weapon slot is a one-hander and a shield)
-       "paladin": {"armor": {1, 2, 3, 4}, "weapon": {(1, 1), (1, 2), (4, 1), (4, 2), (9, 1), (9, 2), (7, 3)}, "ranged": set()}}
+       # a paladin: cloth to plate; one- and two-handed axes, maces and swords, polearms, shields (Classic's proficiencies). Until
+       # 2026-11-30 one-handers and shields only (Tara the group tank, 2026-11-09); the weapon LAYOUT a character's build plays is
+       # plan.weapon_layout's job (two-handers only for Retribution: Two-Handed Weapon Specialization; a one-hander and shield for a tank)
+       "paladin": {"armor": {1, 2, 3, 4}, "weapon": {(1, 1), (1, 2), (4, 1), (4, 2), (9, 1), (9, 2), (7, 3), (1, 4), (4, 4), (9, 4), (6, 4)},
+                   "ranged": set()}}
 # stat ids of the database -> fight-lab gear keys; school damage counts by the spec's share of that school (SCHOOL_SHARE)
 STAT = {0: "strength", 1: "agility", 2: "stamina", 3: "intellect", 5: "spell_power", 13: "spirit", 27: "armor", 28: "armor", 31: "mp5",
         # tank and melee stats (2026-11-09, Tara the group tank): a caster's stat values carry none of them, so they read zero there
@@ -72,7 +74,7 @@ CLASSIC_SLOT = {1: "head", 2: "neck", 3: "shoulder", 5: "chest", 20: "chest", 6:
                 11: "finger", 12: "trinket", 16: "back", 13: "main-hand", 21: "main-hand", 17: "two-hand", 22: "off-hand", 23: "off-hand",
                 15: "ranged", 26: "ranged"}
 # Classic weapon subclasses a class may use (mage: daggers 15, one-hand swords 7, staves 10, wands 19)
-CLASSIC_WEAPONS = {"mage": {15, 7, 10, 19}, "priest": {15, 4, 10, 19}, "warlock": {15, 7, 10, 19}, "paladin": {0, 4, 7}}
+CLASSIC_WEAPONS = {"mage": {15, 7, 10, 19}, "priest": {15, 4, 10, 19}, "warlock": {15, 7, 10, 19}, "paladin": {0, 1, 4, 5, 6, 7, 8}}   # paladin: axes, maces, swords (one- and two-hand), polearms
 CLASSIC_ARMOR = {"paladin": {0, 1, 2, 3, 4, 6}}   # armor subclasses a class wears besides cloth and misc (6: shields)
 SCHOOL_BITS = {2: "holy", 4: "fire", 8: "nature", 16: "frost", 32: "shadow", 64: "arcane"}
 

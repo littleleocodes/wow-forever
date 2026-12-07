@@ -4,9 +4,31 @@
    "href": "https://us.api.blizzard.com/profile/wow/character/arcea-fizzlegan/achievements?namespace=profile-forever-us"
   }
  },
- "total_quantity": 13,
+ "total_quantity": 14,
  "total_points": 0,
  "achievements": [
+  {
+   "id": 62046,
+   "achievement": {
+    "key": {
+     "href": "https://us.api.blizzard.com/data/wow/achievement/62046?namespace=static-1.60.1_70399-forever-us"
+    },
+    "name": "Master of Alterac Valley",
+    "id": 62046
+   },
+   "criteria": {
+    "id": 221565,
+    "amount": 0,
+    "is_completed": false,
+    "child_criteria": [
+     {
+      "id": 221567,
+      "amount": 100,
+      "is_completed": false
+     }
+    ]
+   }
+  },
   {
    "id": 61994,
    "achievement": {
@@ -36,6 +58,21 @@
     "is_completed": true
    },
    "completed_timestamp": 1795570860000
+  },
+  {
+   "id": 61996,
+   "achievement": {
+    "key": {
+     "href": "https://us.api.blizzard.com/data/wow/achievement/61996?namespace=static-1.60.1_70399-forever-us"
+    },
+    "name": "Master Mage",
+    "id": 61996
+   },
+   "criteria": {
+    "id": 221471,
+    "is_completed": true
+   },
+   "completed_timestamp": 1796645040000
   },
   {
    "id": 62015,
@@ -1642,8 +1679,8 @@
      },
      {
       "id": 127598,
-      "amount": 0,
-      "is_completed": false
+      "amount": 1,
+      "is_completed": true
      },
      {
       "id": 127599,
@@ -1652,13 +1689,13 @@
      },
      {
       "id": 127600,
-      "amount": 0,
-      "is_completed": false
+      "amount": 1,
+      "is_completed": true
      },
      {
       "id": 127601,
-      "amount": 0,
-      "is_completed": false
+      "amount": 1,
+      "is_completed": true
      },
      {
       "id": 127602,
@@ -1677,8 +1714,8 @@
      },
      {
       "id": 127605,
-      "amount": 0,
-      "is_completed": false
+      "amount": 1,
+      "is_completed": true
      },
      {
       "id": 127606,
@@ -1687,8 +1724,8 @@
      },
      {
       "id": 127607,
-      "amount": 0,
-      "is_completed": false
+      "amount": 1,
+      "is_completed": true
      },
      {
       "id": 127608,
@@ -1699,6 +1736,132 @@
       "id": 127609,
       "amount": 0,
       "is_completed": false
+     }
+    ]
+   }
+  },
+  {
+   "id": 771,
+   "achievement": {
+    "key": {
+     "href": "https://us.api.blizzard.com/data/wow/achievement/771?namespace=static-1.60.1_70399-forever-us"
+    },
+    "name": "Explore Eastern Plaguelands",
+    "id": 771
+   },
+   "criteria": {
+    "id": 124270,
+    "is_completed": false,
+    "child_criteria": [
+     {
+      "id": 124279,
+      "amount": 1,
+      "is_completed": true
+     },
+     {
+      "id": 124280,
+      "amount": 0,
+      "is_completed": false
+     },
+     {
+      "id": 124278,
+      "amount": 0,
+      "is_completed": false
+     },
+     {
+      "id": 124285,
+      "amount": 1,
+      "is_completed": true
+     },
+     {
+      "id": 124293,
+      "amount": 0,
+      "is_completed": false
+     },
+     {
+      "id": 124273,
+      "amount": 0,
+      "is_completed": false
+     },
+     {
+      "id": 124274,
+      "amount": 1,
+      "is_completed": true
+     },
+     {
+      "id": 124282,
+      "amount": 1,
+      "is_completed": true
+     },
+     {
+      "id": 124283,
+      "amount": 0,
+      "is_completed": false
+     },
+     {
+      "id": 124290,
+      "amount": 1,
+      "is_completed": true
+     },
+     {
+      "id": 124287,
+      "amount": 0,
+      "is_completed": false
+     },
+     {
+      "id": 124291,
+      "amount": 1,
+      "is_completed": true
+     },
+     {
+      "id": 124271,
+      "amount": 1,
+      "is_completed": true
+     },
+     {
+      "id": 124275,
+      "amount": 1,
+      "is_completed": true
+     },
+     {
+      "id": 124284,
+      "amount": 1,
+      "is_completed": true
+     },
+     {
+      "id": 124292,
+      "amount": 1,
+      "is_completed": true
+     },
+     {
+      "id": 124288,
+      "amount": 1,
+      "is_completed": true
+     },
+     {
+      "id": 124272,
+      "amount": 1,
+      "is_completed": true
+     },
+     {
+      "id": 124276,
+      "amount": 0,
+      "is_completed": false
+     },
+     {
+      "id": 124277,
+      "amount": 0,
+      "is_completed": false
+     },
+     {
+      "id": 124281,
+      "amount": 0,
+      "is_completed": false
+     },
+     {
+      "id": 124286,
+      "amount": 1,
+      "is_completed": true
      }
     ]
    }
@@ -1876,42 +2039,42 @@
    },
    "criteria": {
     "id": 125547,
-    "is_completed": false,
+    "is_completed": true,
     "child_criteria": [
      {
       "id": 125548,
-      "amount": 0,
-      "is_completed": false
+      "amount": 1,
+      "is_completed": true
      },
      {
       "id": 125549,
-      "amount": 0,
-      "is_completed": false
+      "amount": 1,
+      "is_completed": true
      },
      {
       "id": 125550,
-      "amount": 0,
-      "is_completed": false
+      "amount": 1,
+      "is_completed": true
      },
      {
       "id": 125551,
-      "amount": 0,
-      "is_completed": false
+      "amount": 1,
+      "is_completed": true
      },
      {
       "id": 125552,
-      "amount": 0,
-      "is_completed": false
+      "amount": 1,
+      "is_completed": true
      },
      {
       "id": 125553,
-      "amount": 0,
-      "is_completed": false
+      "amount": 1,
+      "is_completed": true
      },
      {
       "id": 125554,
-      "amount": 0,
-      "is_completed": false
+      "amount": 1,
+      "is_completed": true
      }
     ]
    },
@@ -3720,7 +3883,7 @@
     "name": "Mage",
     "id": 15579
    },
-   "quantity": 2,
+   "quantity": 3,
    "points": 0
   },
   {
@@ -3742,7 +3905,7 @@
     "name": "Classes",
     "id": 15568
    },
-   "quantity": 2,
+   "quantity": 3,
    "points": 0
   },
   {
@@ -3780,6 +3943,16 @@
   }
  ],
  "recent_events": [
+  {
+   "achievement": {
+    "key": {
+     "href": "https://us.api.blizzard.com/data/wow/achievement/61996?namespace=static-1.60.1_70399-forever-us"
+    },
+    "name": "Master Mage",
+    "id": 61996
+   },
+   "timestamp": 1796645040000
+  },
   {
    "achievement": {
     "key": {
@@ -3869,16 +4042,6 @@
     "id": 62028
    },
    "timestamp": 1794624300000
-  },
-  {
-   "achievement": {
-    "key": {
-     "href": "https://us.api.blizzard.com/data/wow/achievement/780?namespace=static-1.60.1_70399-forever-us"
-    },
-    "name": "Explore Redridge Mountains",
-    "id": 780
-   },
-   "timestamp": 1794368280000
   }
  ],
  "character": {

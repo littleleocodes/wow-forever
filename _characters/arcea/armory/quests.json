@@ -23,10 +23,17 @@
   },
   {
    "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/5245?namespace=static-1.60.1_70399-forever-us"
+    "href": "https://us.api.blizzard.com/data/wow/quest/5781?namespace=static-1.60.1_70399-forever-us"
    },
-   "name": "Troubled Spirits of Kel'Theril",
-   "id": 5245
+   "name": "Of Forgotten Memories",
+   "id": 5781
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/6021?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Zaeldarr the Outcast",
+   "id": 6021
   },
   {
    "key": {
@@ -37,20 +44,6 @@
   },
   {
    "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/5142?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Little Pamela",
-   "id": 5142
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/6028?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "The Everlook Report",
-   "id": 6028
-  },
-  {
-   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/1124?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Wasteland",
@@ -58,31 +51,10 @@
   },
   {
    "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/96772?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "The Dragon's Journal",
-   "id": 96772
-  },
-  {
-   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/4513?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "A Little Slime Goes a Long Way",
    "id": 4513
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/6184?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Flint Shadowmore",
-   "id": 6184
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/5050?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Good Luck Charm",
-   "id": 5050
   },
   {
    "key": {
@@ -114,6 +86,13 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5211?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Defenders of Darrowshire",
+   "id": 5211
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/95991?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "WANTED: Ghostmaw",
@@ -125,6 +104,20 @@
    },
    "name": "In Need of Relief",
    "id": 96125
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5223?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Return to Chillwind Camp",
+   "id": 5223
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/6185?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "The Eastern Plagues",
+   "id": 6185
   },
   {
    "key": {
@@ -156,17 +149,31 @@
   },
   {
    "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/1475?namespace=static-1.60.1_70399-forever-us"
+    "href": "https://us.api.blizzard.com/data/wow/quest/4985?namespace=static-1.60.1_70399-forever-us"
    },
-   "name": "Into The Temple of Atal'Hakkar",
-   "id": 1475
+   "name": "The Wildlife Suffers Too",
+   "id": 4985
   },
   {
    "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/96773?namespace=static-1.60.1_70399-forever-us"
+    "href": "https://us.api.blizzard.com/data/wow/quest/5152?namespace=static-1.60.1_70399-forever-us"
    },
-   "name": "The Coldbringer's Eye",
-   "id": 96773
+   "name": "Auntie Marlene",
+   "id": 5152
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/6501?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "The Dragon's Eye",
+   "id": 6501
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5903?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "A Plague Upon Thee",
+   "id": 5903
   },
   {
    "key": {
@@ -174,13 +181,6 @@
    },
    "name": "High Chief Winterfall",
    "id": 5121
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/6402?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Stormwind Rendezvous",
-   "id": 6402
   }
  ],
  "completed": {

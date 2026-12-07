@@ -4,8 +4,8 @@
    "href": "https://us.api.blizzard.com/profile/wow/character/arcea-fizzlegan/statistics?namespace=profile-forever-us"
   }
  },
- "health": 1498,
- "power": 2265,
+ "health": 1990,
+ "power": 3610,
  "power_type": {
   "key": {
    "href": "https://us.api.blizzard.com/data/wow/power-type/0?namespace=static-1.60.1_70399-forever-us"
@@ -20,19 +20,19 @@
  },
  "strength": {
   "base": 25,
-  "effective": 11
+  "effective": 30
  },
  "agility": {
   "base": 38,
-  "effective": 9
+  "effective": 38
  },
  "intellect": {
-  "base": 126,
-  "effective": 83
+  "base": 128,
+  "effective": 167
  },
  "stamina": {
-  "base": 43,
-  "effective": 30
+  "base": 44,
+  "effective": 60
  },
  "melee_crit": {
   "rating_bonus": 0.0,
@@ -49,7 +49,7 @@
   "value": 0.0,
   "rating_normalized": 0
  },
- "bonus_armor": 124,
+ "bonus_armor": 100,
  "lifesteal": {
   "rating_bonus": 0.0,
   "value": 0.0,
@@ -64,31 +64,31 @@
   "value": 0.0,
   "rating_normalized": 0
  },
- "attack_power": 1,
- "main_hand_damage_min": 15.8,
- "main_hand_damage_max": 23.8,
+ "attack_power": 20,
+ "main_hand_damage_min": 67.0,
+ "main_hand_damage_max": 99.0,
  "main_hand_speed": 2.8,
- "main_hand_dps": 7.0714283,
- "off_hand_damage_min": 0.14285715,
- "off_hand_damage_max": 0.14285715,
+ "main_hand_dps": 29.642859,
+ "off_hand_damage_min": 1.9285716,
+ "off_hand_damage_max": 1.9285716,
  "off_hand_speed": 2.0,
- "off_hand_dps": 0.071428575,
- "spell_power": 139,
+ "off_hand_dps": 0.9642858,
+ "spell_power": 110,
  "spell_penetration": 17,
  "spell_crit": {
   "rating_bonus": 0.0,
-  "value": 1.6193,
+  "value": 3.0056,
   "rating_normalized": 0
  },
- "mana_regen": 91.0,
- "mana_regen_combat": 3.0,
+ "mana_regen": 139.0,
+ "mana_regen_combat": 48.0,
  "armor": {
-  "base": 130,
-  "effective": 135
+  "base": 100,
+  "effective": 462
  },
  "dodge": {
   "rating_bonus": 0.0,
-  "value": 2.2226,
+  "value": 3.7932,
   "rating_normalized": 0
  },
  "parry": {
@@ -103,7 +103,7 @@
  },
  "ranged_crit": {
   "rating_bonus": 0.0,
-  "value": 3.3026,
+  "value": 4.7132,
   "rating_normalized": 0
  },
  "ranged_haste": {
@@ -126,41 +126,41 @@
   "slug": "arcea-fizzlegan"
  },
  "spirit": {
-  "base": 118,
-  "effective": 92
+  "base": 120,
+  "effective": 169
  },
  "defense": {
-  "base": 259,
-  "effective": 259
+  "base": 266,
+  "effective": 266
  },
  "fire_resistance": {
-  "base": 3,
-  "effective": 3
+  "base": 6,
+  "effective": 6
  },
  "shadow_resistance": {
-  "base": 1,
-  "effective": 1
+  "base": 0,
+  "effective": 0
  },
  "nature_resistance": {
-  "base": 1,
-  "effective": 1
+  "base": 0,
+  "effective": 0
  },
  "arcane_resistance": {
-  "base": 1,
-  "effective": 1
+  "base": 0,
+  "effective": 0
  },
  "frost_resistance": {
-  "base": 1,
-  "effective": 1
+  "base": 0,
+  "effective": 0
  },
  "movement_speed": 100.0,
  "ranged_attack_power": 0,
- "ranged_damage_min": 15.3125,
- "ranged_damage_max": 28.75,
+ "ranged_damage_min": 49.0,
+ "ranged_damage_max": 92.0,
  "expertise": 0.0,
  "off_hand_expertise": 0.0,
  "armor_penetration": 0.0,
- "spell_healing": 139,
+ "spell_healing": 110,
  "melee_hit": {
   "rating_bonus": 1.0,
   "value": 1.0,
@@ -178,7 +178,7 @@
  },
  "spell_hit": {
   "rating_bonus": 1.0,
-  "value": 5.0,
+  "value": 7.0,
   "rating_normalized": 10
  }
 }

@@ -1,0 +1,233 @@
+{
+ "_readme": "Derived from the client's trait tables by legacy_trees_build.py (wago.tools, product wowf); the tables' builds in `builds`. `needs`: nodes that must be at full rank first (TraitEdge); `spent`: points spent the node needs (TraitCond SpentAmountRequired of currency 4225; whether the game counts the tree's points or all three trees' is not in the tables: legacy.GATE_SCOPE).",
+ "builds": {
+  "TraitNode": "1.60.1.71091",
+  "TraitNodeEntry": "1.60.1.71091",
+  "TraitDefinition": "1.60.1.71091",
+  "TraitNodeXTraitNodeEntry": "1.60.1.71091",
+  "TraitEdge": "1.60.1.71091",
+  "TraitCond": "1.60.1.71037",
+  "TraitNodeGroupXTraitCond": "1.60.1.70888",
+  "TraitNodeGroupXTraitNode": "1.60.1.70888",
+  "SpellName": "1.60.1.71037"
+ },
+ "currency": 4225,
+ "trees": [
+  {
+   "tree": 1188,
+   "nodes": [
+    {
+     "node": 110305,
+     "name": "High Alert",
+     "ranks": 2,
+     "needs": [],
+     "spent": 5,
+     "row": 850,
+     "col": 3300
+    },
+    {
+     "node": 110301,
+     "name": "Well Rested",
+     "ranks": 5,
+     "needs": [],
+     "spent": 0,
+     "row": 1750,
+     "col": 2400
+    },
+    {
+     "node": 110298,
+     "name": "Talented",
+     "ranks": 5,
+     "needs": [
+      "Well Rested"
+     ],
+     "spent": 5,
+     "row": 1750,
+     "col": 3300
+    },
+    {
+     "node": 110296,
+     "name": "Thrill of Adventure",
+     "ranks": 5,
+     "needs": [],
+     "spent": 0,
+     "row": 2650,
+     "col": 2400
+    },
+    {
+     "node": 110304,
+     "name": "Field Guide",
+     "ranks": 3,
+     "needs": [],
+     "spent": 5,
+     "row": 2650,
+     "col": 3300
+    },
+    {
+     "node": 110300,
+     "name": "Frequent Flier",
+     "ranks": 1,
+     "needs": [
+      "Field Guide"
+     ],
+     "spent": 10,
+     "row": 2650,
+     "col": 4200
+    },
+    {
+     "node": 110303,
+     "name": "Field Medicine",
+     "ranks": 2,
+     "needs": [],
+     "spent": 5,
+     "row": 3550,
+     "col": 3300
+    }
+   ]
+  },
+  {
+   "tree": 1187,
+   "nodes": [
+    {
+     "node": 110289,
+     "name": "Master Chef",
+     "ranks": 5,
+     "needs": [],
+     "spent": 5,
+     "row": 850,
+     "col": 3300
+    },
+    {
+     "node": 110290,
+     "name": "Working Overtime",
+     "ranks": 5,
+     "needs": [],
+     "spent": 0,
+     "row": 1750,
+     "col": 2400
+    },
+    {
+     "node": 110286,
+     "name": "Bartering",
+     "ranks": 2,
+     "needs": [],
+     "spent": 5,
+     "row": 1750,
+     "col": 3300
+    },
+    {
+     "node": 110284,
+     "name": "Dedicated Study",
+     "ranks": 1,
+     "needs": [
+      "Bartering"
+     ],
+     "spent": 10,
+     "row": 1750,
+     "col": 4200
+    },
+    {
+     "node": 110291,
+     "name": "Bountiful Harvest",
+     "ranks": 5,
+     "needs": [],
+     "spent": 0,
+     "row": 2650,
+     "col": 2400
+    },
+    {
+     "node": 110292,
+     "name": "Performance Bonus",
+     "ranks": 3,
+     "needs": [
+      "Bountiful Harvest"
+     ],
+     "spent": 5,
+     "row": 2650,
+     "col": 3300
+    },
+    {
+     "node": 110293,
+     "name": "Luremaster",
+     "ranks": 2,
+     "needs": [],
+     "spent": 5,
+     "row": 3550,
+     "col": 3300
+    }
+   ]
+  },
+  {
+   "tree": 1189,
+   "nodes": [
+    {
+     "node": 110319,
+     "name": "For Great Honor",
+     "ranks": 5,
+     "needs": [],
+     "spent": 5,
+     "row": 850,
+     "col": 3300
+    },
+    {
+     "node": 110313,
+     "name": "Gourmand",
+     "ranks": 3,
+     "needs": [],
+     "spent": 0,
+     "row": 1750,
+     "col": 2400
+    },
+    {
+     "node": 110316,
+     "name": "Permanence",
+     "ranks": 2,
+     "needs": [
+      "Gourmand"
+     ],
+     "spent": 5,
+     "row": 1750,
+     "col": 3300
+    },
+    {
+     "node": 110315,
+     "name": "The Quick and the Dead",
+     "ranks": 2,
+     "needs": [],
+     "spent": 0,
+     "row": 2650,
+     "col": 2400
+    },
+    {
+     "node": 110309,
+     "name": "Reagent Economy",
+     "ranks": 1,
+     "needs": [
+      "The Quick and the Dead"
+     ],
+     "spent": 10,
+     "row": 2650,
+     "col": 4200
+    },
+    {
+     "node": 110318,
+     "name": "Reinforce",
+     "ranks": 5,
+     "needs": [],
+     "spent": 0,
+     "row": 3550,
+     "col": 2400
+    },
+    {
+     "node": 110314,
+     "name": "Diplomat",
+     "ranks": 5,
+     "needs": [],
+     "spent": 5,
+     "row": 3550,
+     "col": 3300
+    }
+   ]
+  }
+ ]
+}

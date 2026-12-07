@@ -103,6 +103,11 @@ def fresher(cfg, snap, d, said=None):
     api_lv, src = p["level"], None
     if rec and (rec.get("level") or 0) > p["level"]:
         p["level"], p["experience"], src = rec["level"], 0, f"your bag add-on's record of {rec['when']}"
+    # The spellbook record is written after each loading screen and each spell learned, so it can hold a level the bag record (written when
+    # the bags change) has not seen yet (2026-12-03: bags 53 at 06:39, spellbook 54 at 06:41).
+    book = BG.spellbook(cfg, p["name"])
+    if book and book["t"] > seen and (book.get("level") or 0) > p["level"]:
+        p["level"], p["experience"], src = book["level"], 0, f"your spellbook add-on's record of {book['when']}"
     if word and word["level"] > p["level"]:
         p["level"], p["experience"], src = word["level"], 0, "your word"
     when = datetime.datetime.fromtimestamp(seen).strftime("%Y-%m-%d %H:%M") if seen else "an unknown time"
@@ -183,7 +188,7 @@ def addon_weights(cfg, b, order, rot, d):
         import pawn_compare as PC
         import run as FR
         for L in lv:
-            setup = PC.setup_of(cfg["class"], FR.allocation_at({"allocation": b["allocation"], "order": order}, L), L, rot)
+            setup = PC.setup_of(cfg["class"], FR.allocation_at({"allocation": b["allocation"], "order": order}, min(60, L + LEG.talented(cfg))), L, rot)
             rooms[L] = (setup["spell_room"] if setup["caster"] else setup["melee_room"], setup["exp_room"])
     except Exception as e:   # noqa: BLE001 - without the lab's player the caps are not applied
         print(f"note: hit and expertise rooms not read ({type(e).__name__}: {e})")
@@ -776,8 +781,9 @@ def plan(cfg, snap, at, pool, profs):
             else:
                 cands = [(value(p["stats"], wl), p, None) for p in by_slot.get(slot, []) if p["req"] <= L + LOOKAHEAD]
             best, alts = None, []
+            off_layout = slot == "weapon" and not layout_fits(c.get("item"), c.get("off"))   # (2026-11-30) e.g. a tank's one-hander on Retribution
             for v, p, o in sorted(cands, key=lambda x: -x[0]):
-                if v - cv < UPGRADE * wl["time"] or len(alts) >= 2:
+                if (v - cv < UPGRADE * wl["time"] and not (off_layout and best is None)) or len(alts) >= 2:
                     break
                 if p["id"] in taken or (o and o["id"] in taken):
                     continue
@@ -842,6 +848,37 @@ def craft_cost(spell):
             tot += p * c
         CRAFT_COST[spell] = tot
     return CRAFT_COST[spell]
+
+
+LAYOUT = {}   # the weapon layout the character's build plays (weapon_layout), set in main
+
+
+def weapon_layout(cfg, b):
+    """The weapon layout a character's build plays (2026-11-30, the user on Tara: "Why is tara checklist recommending a one hand and
+    shield? She's a Retribution paladin now"): "two-hand" when the build takes a two-hand talent (Two-Handed Weapon Specialization: the
+    paladin's and the warrior's; the fight lab plays Retribution with a two-hander only), "shield" for a group tank (metric tank), else
+    None (any layout the class can use). character.json "weapon_layout" overrides. The stat values cannot see a weapon talent, a seal's
+    damage per swing or a strike's weapon percent on a slow weapon, so the layout is the build's, not the values'."""
+    if cfg.get("weapon_layout"):
+        return cfg["weapon_layout"]
+    if cfg.get("metric") == "tank":
+        return "shield"
+    held = {n for items in (b.get("allocation") or {}).values() for n, _ in items}
+    if "Two-Handed Weapon Specialization" in held:
+        return "two-hand"
+    return None
+
+
+def layout_fits(item, off=None):
+    """Whether a worn or planned weapon (and off hand) fits LAYOUT."""
+    k = LAYOUT.get("kind")
+    if not k or not item:
+        return True
+    if k == "two-hand":
+        return is_2h(item)
+    if k == "shield":
+        return not is_2h(item)
+    return True
 
 
 def is_2h(x):
@@ -1811,16 +1848,13 @@ LAST_RESPEC = {}           # the last talents_check's respec check ({"r": respec
 def talents_check(cfg, snap, level):
     FR = fightlab_run()
     b, order, prov, rot = pick(cfg, level)
-    want = FR.allocation_at({"allocation": b["allocation"], "order": order}, level)
-    have = {}
-    for g in snap["specializations"].get("specialization_groups") or []:
-        if not g.get("is_active", True):
-            continue
-        for s in g.get("specializations") or []:
-            for t in s.get("talents") or []:
-                n = (t.get("talent") or {}).get("name") or ((t.get("spell_tooltip") or {}).get("spell") or {}).get("name")
-                if n:
-                    have[n] = have.get(n, 0) + (t.get("talent_rank") or 0)
+    # Talented (a Legacy talent, character.json legacy_have; 2026-11-30, Tara): the class talent points come N levels early, so the page's
+    # order is N levels ahead of the character's level (the level a point is taken at is the character's, its place in the order N later)
+    early = LEG.talented(cfg)
+    want = FR.allocation_at({"allocation": b["allocation"], "order": order}, min(60, level + early))
+    # the active talent group; with a second spec (character.json spec2, 2026-12-07, Arcea's dual spec) the group that is not spec 2's
+    g1 = OWNK.split_groups(cfg, snap)[0]
+    have = dict(g1[2]) if g1 else {}
     # Blizzard's talents are as of the last logout it has seen; a spellbook written since that holds a talent's ability they lack (Ice
     # Lance, 2026-11-14: none spent at the 09:33 logout, Ice Lance in the 17:15 book) means points were spent since: the page's order
     # through the book's level is assumed when it covers both
@@ -1828,7 +1862,7 @@ def talents_check(cfg, snap, level):
     seen = (snap["profile"].get("last_login_timestamp") or 0) / 1000
     ahead = sorted(n for n in talent_names(cfg["class"]) if n in (BOOK.get("ranks") or {}) and not have.get(n)) if BOOK.get("t", 0) > seen else []
     if ahead and BOOK.get("level"):
-        at_book = {n: k for n, k in FR.allocation_at({"allocation": b["allocation"], "order": order}, min(BOOK["level"], level)).items() if k}
+        at_book = {n: k for n, k in FR.allocation_at({"allocation": b["allocation"], "order": order}, min(60, min(BOOK["level"], level) + early)).items() if k}
         if all(at_book.get(n) for n in ahead) and all(k <= at_book.get(n, 0) for n, k in have.items()):
             stale = {"api": sum(have.values()), "ahead": ahead, "book": BOOK["when"], "level": min(BOOK["level"], level),
                      "seen": datetime.datetime.fromtimestamp(seen).strftime("%Y-%m-%d %H:%M") if seen else None}
@@ -1844,8 +1878,8 @@ def talents_check(cfg, snap, level):
             got[n] -= 1
         else:
             queue.append(n)
-    free = 60 - level
-    owed = max(0, level - 9 - sum(have.values()))   # points you have and have not spent: due now, at your level (they had been labelled
+    free = 51 - LEG.talent_points(level, early)   # points still to come with the levels (60 - level without Talented)
+    owed = max(0, LEG.talent_points(level, early) - sum(have.values()))   # points you have and have not spent: due now, at your level (they had been labelled
     path = [(level + max(0, i + 1 - owed), n) for i, n in enumerate(queue[:free + owed])]   # from the next level, the last ones "dropped")
     # off the page's order: the next points raced in the fight lab from the character's own talents (2026-11-17, user: "Yes, test the
     # options"; next_talents.py). The same remaining points, so the destination stays the page's build; the rest keeps the page's order.
@@ -1871,12 +1905,12 @@ def talents_check(cfg, snap, level):
     # a chosen path: a respec while you hold a point it does not have at your level (until Blizzard's data show the respec)
     if want and (match < 0.5 * sum(want.values()) or (chosen(cfg) and any(k > want.get(n, 0) for n, k in have.items()))):
         pts = [n for _, n in FL.expand(order)]
-        for n in pts[:max(0, level - 9)]:
+        for n in pts[:LEG.talent_points(level, early)]:
             if respec and respec[-1][0] == n:
                 respec[-1][1] += 1
             else:
                 respec.append([n, 1])
-        path = [(10 + i, n) for i, n in enumerate(pts) if 10 + i > level]
+        path = [(10 - early + i, n) for i, n in enumerate(pts) if 10 - early + i > level]
     # off the page's order with points of its own: whether a respec to the page's order pays (2026-11-20; the user, on Arcea: "Even if I
     # have to respec"; characters/respec_value.py): her path against the page's order, measured at her level and every 5 levels to 60
     LAST_RESPEC.clear()
@@ -1884,7 +1918,7 @@ def talents_check(cfg, snap, level):
         import respec_value as RV
         try:
             LAST_RESPEC["r"] = RV.check(cfg["class"], rot, have, path,
-                                        lambda L: FR.allocation_at({"allocation": b["allocation"], "order": order}, L), level,
+                                        lambda L: FR.allocation_at({"allocation": b["allocation"], "order": order}, min(60, L + early)), level,
                                         kills_per_level, min_minutes=cfg.get("min_minutes", MIN_MINUTES), workers=NEXT_TALENTS_WORKERS)
         except Exception as e:   # noqa: BLE001  (no respec line)
             print(f"respec check: failed ({type(e).__name__}: {e})", flush=True)
@@ -1945,6 +1979,10 @@ def write_page(cfg, d, snap, fetched, at, eq, events, ench, profs, wfile):
           (f" Gold: **{AH.money(GOLD)}**." if GOLD is not None else " Gold: unknown (log in with bnet_login.py; the login lasts a day)."), ""]
     # talents
     o += ["## Talents", ""]
+    if LEG.talented(cfg):   # (2026-11-30) Talented: every talent number on this page counts the early points
+        n_e = LEG.talented(cfg)
+        o += [f"Talented {n_e}/5: your talent points come {n_e} level{'s' if n_e != 1 else ''} early; you have "
+              f"{LEG.talent_points(lv, n_e)} points at level {lv}" + (f" ({LEG.talented_why(cfg)})" if LEG.talented_why(cfg) else "") + ".", ""]
     if chosen(cfg):   # (2026-11-22: the user's own path; the page names its reason and what no simulator measures)
         t = chosen(cfg)
         o += [f"Your own talent path, **{t.get('name')}** (chosen {t.get('decided')}): {t.get('why')}", ""]
@@ -1958,13 +1996,15 @@ def write_page(cfg, d, snap, fetched, at, eq, events, ench, profs, wfile):
         trees, link = build_at(cfg["class"], twant)
         first = (f"You have no talent points spent. Spend these {sum(n for _, n in respec)} points in this order (it keeps every tier "
                  "legal): " if have_n == 0 else
-                 (f"Your {have_n} points are not your chosen path yet. Respec at a trainer on your next city visit, then take these "
+                 (f"Your {have_n} points are not your chosen path yet. " + ("Switch to spec 1 (the Frost spec), respec it" if OWNK.spec2(cfg) else "Respec")
+                  + " at a trainer on your next city visit, then take these "
                   f"{sum(n for _, n in respec)} points in this order: ") if chosen(cfg) else
                  f"Your {have_n} points follow another build. Respec at a trainer, then take these {sum(n for _, n in respec)} points in this order: ")
         o += [first + ", ".join(f"**{t}** {n}" for t, n in respec) + ".", "",
               f"The build at level {lv}: " + "; ".join(f"**{tn}** {pts} ({', '.join(f'{t} {n}' for t, n in got)})" for tn, pts, got in trees)
               + f". [Open it in the talent calculator]({link}).", "",
-              ("After your respec, your next talents: " if chosen(cfg) else "Your next talents: ") + ", ".join(f"{L} {n}" for L, n in tpath[:6]) + ".", ""]
+              *([("After your respec, your next talents: " if chosen(cfg) else "Your next talents: ") + ", ".join(f"{L} {n}" for L, n in tpath[:6]) + ".", ""]
+                if tpath else [])]
     elif not tdiff:
         o += [f"Your {have_n} talent points match the page's order at level {lv}.", ""]
     else:
@@ -1991,6 +2031,9 @@ def write_page(cfg, d, snap, fetched, at, eq, events, ench, profs, wfile):
     o += [f"- {x}" for x in cfg.get("talent_notes", [])] + ([""] if cfg.get("talent_notes") else [])
     worn_names = {s: (eq.get(s) or {}).get("name") for s in ("trinket1", "trinket2")}   # (the trinket keys are slot macros)
     o += OWNK.readme(cfg, lv, worn_names)   # the character's own key layout (2026-11-22, Arcea: questing and PvP in one), else nothing
+    if OWNK.spec2(cfg):   # a second talent spec (2026-12-07, Arcea's dual spec: Fire for raids and dungeons)
+        import render_start_here as RSH
+        o += OWNK.spec2_readme(cfg, lv, snap, RSH.tf_link(cfg["class"], {n: k for v in OWNK.spec2(cfg)["allocation"].values() for n, k in v}))
     docs = [snap["achievements"]] if snap.get("achievements") else []
     docs += [json.loads(f.read_text(encoding="utf-8")) for f in sorted((ROOT / "_characters").glob("*/armory/achievements.json"))
              if f.parent.parent != d]   # the account's other characters (achievements come per character)
@@ -2483,6 +2526,7 @@ def gold_plan(cfg, snap, at, lv):
     opt = {L + 1: [n for n, c in train.get(L + 1, []) if n not in need(L + 1)] for L in range(lv - 1, 60)}
     CTX["training"] = ([{"level": lv, "need": [rank_label(n, r) for L, n, r, c in owe[0]], "cost": owe_cost,
                          "optional": [rank_label(n, r) for L, n, r, c in owe[1]], "optional_cost": sum(x[3] for x in owe[1]),
+                         "optional_rows": [(L, n, r, c) for L, n, r, c in owe[1]],   # (2026-12-07: a second spec's ranks, todo.py)
                          "book": BOOK["when"]}] if owe is not None else
                        [{"level": lv, "need": [n for n, c in train.get(lv, []) if n in need(lv)],
                         "cost": sum(c for n, c in train.get(lv, []) if n in need(lv)), "optional": opt.get(lv, []),
@@ -3018,6 +3062,10 @@ def judge_lines(worn, events, wl, lv, cfg):
     item you will wear adds in spell power equivalents (each stat at this level's value over spell power's) and what a find must add on
     top to save MIN_MINUTES before the plan's next upgrade of the slot (and 0.5% faster kills)."""
     unit = "stamina" if cfg.get("metric") == "tank" else "spell_power"   # a tank counts in stamina (2026-11-09, Tara)
+    # (2026-11-28, the audit session's ruling on Tara's switch to Retribution) a melee damage dealer counts in attack power: the unit is
+    # the role's own (attack power when the level's values weigh it above spell power; casters keep spell power, tanks stamina)
+    if unit == "spell_power" and DATAVER.get("unit") in ("attack_power", "ranged_attack_power") and (wl["w"].get("attack_power") or 0) > 0:
+        unit = "attack_power"   # the stat values' own unit (the add-on's entry for the page build: attack power for a melee pick)
     sp = wl["w"].get(unit) or 0
     if sp <= 0:
         return []
@@ -3036,10 +3084,10 @@ def judge_lines(worn, events, wl, lv, cfg):
         rate = sorted(((k, v / sp * (100 if k == "armor" else 1)) for k, v in wl["w"].items() if k != unit and abs(v / sp) >= 0.005),
                       key=lambda kv: -abs(kv[1]))[:9]
         nm = lambda k: names.get(k, k.replace("_", " "))   # (a raw key had shown: "1 spell_power = 0.48", 2026-11-14)
-        how = "Count a piece's stats in stamina: " + ", ".join(f"1 {nm(k)} = {v:.2f}".replace("1 100 armor", "100 armor")
+        how = f"Count a piece's stats in {unit.replace('_', ' ')}: " + ", ".join(f"1 {nm(k)} = {v:.2f}".replace("1 100 armor", "100 armor")
                                                              for k, v in rate) + "."
         CTX["rates"] = {nm(k): round(v, 2) for k, v in rate}
-    label = "spell power" if unit == "spell_power" else "stamina"
+    label = unit.replace("_", " ")
     CTX["unit"] = label
     o = ["### Judging a drop or an auction find", "",
          how + " A find is worth wearing when it reaches the number below: enough to save "
@@ -3055,8 +3103,9 @@ def judge_lines(worn, events, wl, lv, cfg):
         name = (it or {}).get("name") or "empty"
         if (it or {}).get("planned"):
             name += f" (planned, level {it['planned']})"
-        o += [f"| {slot} | {name} | {have:.0f} | {have + need:.0f} | {nxt if nxt < 60 else '-'} |"]
-        CTX.setdefault("judge", []).append({"slot": slot, "item": name, "have": round(have), "need": round(have + need),
+        sl = slot + ({"two-hand": " (a two-hander)", "shield": " (one-hander and shield)"}.get(LAYOUT.get("kind"), "") if slot == "weapon" else "")
+        o += [f"| {sl} | {name} | {have:.0f} | {have + need:.0f} | {nxt if nxt < 60 else '-'} |"]
+        CTX.setdefault("judge", []).append({"slot": sl, "item": name, "have": round(have), "need": round(have + need),
                                             "next": nxt if nxt < 60 else None})
     return o + [""]
 
@@ -3125,8 +3174,8 @@ def main():
     # who learns which trainer spells (train_level): the race, and the level the build takes each talent (a talent's ability ranks)
     TRAIN["race"] = (snap["profile"].get("race") or {}).get("id")
     FR = fightlab_run()
-    for L in range(10, 61):
-        for n, k in FR.allocation_at({"allocation": b["allocation"], "order": order}, L).items():
+    for L in range(10 - LEG.talented(cfg), 61):   # Talented: the build takes each talent N levels earlier
+        for n, k in FR.allocation_at({"allocation": b["allocation"], "order": order}, min(60, L + LEG.talented(cfg))).items():
             if k:
                 TRAIN.setdefault("talent_from", {}).setdefault(n, L)
     wfile = cfg.get("weights") or f"{cfg['class']}-{rot}.json"
@@ -3142,7 +3191,7 @@ def main():
     if cfg.get("metric") == "tank":
         FASTER, SHORT, KILLING, MINUTES_OF = "better tanking", "better", "min of group play", "minutes of group play"
     commit, n_items = IP.sim_version()
-    DATAVER.update({"sim": commit, "items": n_items, "weights": wrec.get("date"), "weights_build": wrec.get("build")})
+    DATAVER.update({"sim": commit, "items": n_items, "weights": wrec.get("date"), "weights_build": wrec.get("build"), "unit": wrec.get("unit")})
     if wrec.get("build") != b["id"]:
         print(f"WARNING: stat values were measured for {wrec.get('build')}; the page now shows {b['id']}: re-run stat_weights.py")
     pool = IP.pool(cfg["class"], cfg["faction"], cfg["school_share"], cfg.get("region", "us"))
@@ -3285,6 +3334,13 @@ def main():
     needs = {int(r["item"]): (int(r["required_skill"] or 0), int(r["required_rank"] or 0))
              for r in csv.DictReader(open(IP.RAW / "item_names.csv", encoding="utf-8")) if r["required_skill"] not in ("", "0")}
     pool = [p for p in pool if not (lambda n: n and have.get(n[0], 0) < n[1])(needs.get(int(str(p["id"]).split(":")[0])))]
+    LAYOUT["kind"] = weapon_layout(cfg, pick(cfg, snap["profile"].get("level"))[0])   # (2026-11-30) the build's weapon layout: the pool holds only weapons of it
+    if LAYOUT["kind"] == "two-hand":
+        pool = [p for p in pool if p["slot"] not in ("main-hand", "off-hand")]
+    elif LAYOUT["kind"] == "shield":
+        pool = [p for p in pool if p["slot"] != "two-hand"]
+    if LAYOUT["kind"]:
+        print(f"weapon layout: {LAYOUT['kind']} (the build's; character.json weapon_layout overrides)", flush=True)
     FULL_BY_ID.update({p["id"]: p for p in pool})
     if wrec.get("place"):   # the add-on's values: place the character by its worn items (2026-11-13)
         if wrec["place"](equipped(snap, FULL_BY_ID)) is not None:

@@ -427,7 +427,7 @@ def legacy_html(leg):
     if not leg:
         return '<p class="muted">No Legacy order for this character yet.</p>', 0
     pts = leg["points"]
-    bought = {p: n for p, n, _ in leg["buy"]}
+    bought = {**(leg.get("held") or {}), **{p: n for p, n, _ in leg["buy"]}}   # held ranks (character.json legacy_have) count as bought
     spend = "".join(todo(f"legacy{pts}-{p}", f"<strong>{esc(p)}</strong> {n}/{r}") for p, n, r in leg["buy"])
     rows = []
     for p, r in leg["order"]:
@@ -446,7 +446,13 @@ def legacy_html(leg):
             + (f'<h4>Spend now</h4><ul class="list">{spend}</ul>' if spend else "")
             + f'<h4>Your order</h4><ol class="perks">{"".join(rows)}</ol>'
             + (f'<p class="why small">{esc(leg["why"])}</p>' if leg.get("why") else "")
+            + (f'<p class="why small"><strong>Proposed, waiting for your answer:</strong> '
+               f'{esc(" → ".join(f"{p} {r}" for p, r in leg["proposed"]))}. The order above stays until you answer.</p>' if leg.get("proposed") else "")
+            + (f'<p class="small muted">{esc(leg["reset_note"])}</p>' if leg.get("reset_note") else "")
             + (f'<p class="small muted">{esc(leg["measured"])}</p>' if leg.get("measured") else "")
+            + (f'<p class="why small"><strong>{esc(leg["blocked"]["perk"])} cannot be bought as written:</strong> {esc(leg["blocked"]["why"])}.</p>'
+               if leg.get("blocked") else "")
+            + (f'<p class="small muted">{esc(leg["gate_note"])}</p>' if leg.get("gate_note") else "")
             + '</section></div><div class="col"><section class="card"><h3><span class="where">Next points</span>Closest challenges</h3>'
             + (f'<ul class="next">{"".join(nxt)}</ul>' if nxt else '<p class="muted">No challenge in progress.</p>')
             + '<p class="small muted">Progress is the account\'s: any character can finish a challenge.</p></section></div></div>')

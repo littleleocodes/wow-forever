@@ -191,6 +191,20 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5149?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Pamela's Doll",
+   "id": 5149
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5097?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "All Along the Watchtowers",
+   "id": 5097
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/79950?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Demons and You",
@@ -209,6 +223,13 @@
    },
    "name": "Shimmer Stout",
    "id": 413
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5245?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Troubled Spirits of Kel'Theril",
+   "id": 5245
   },
   {
    "key": {
@@ -335,6 +356,13 @@
    },
    "name": "Blood of My Blood",
    "id": 93429
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5060?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Locked Away",
+   "id": 5060
   },
   {
    "key": {
@@ -534,6 +562,13 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5142?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Little Pamela",
+   "id": 5142
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/1100?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Lonebrow's Journal",
@@ -611,10 +646,24 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/6028?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "The Everlook Report",
+   "id": 6028
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/1707?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Water Pouch Bounty",
    "id": 1707
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/99435?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "The Great Masquerade",
+   "id": 99435
   },
   {
    "key": {
@@ -709,6 +758,13 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/4984?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "The Wildlife Suffers Too",
+   "id": 4984
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/96652?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "The Adventurer",
@@ -762,6 +818,13 @@
    },
    "name": "A Feast for Buzzards",
    "id": 95983
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/7790?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "River Ends",
+   "id": 7790
   },
   {
    "key": {
@@ -1045,6 +1108,13 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/8152?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Rapid Escape",
+   "id": 8152
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/97284?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Vahlarriel's Vengeance",
@@ -1252,6 +1322,13 @@
    },
    "name": "The Adventurer",
    "id": 96638
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5601?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Sister Pamela",
+   "id": 5601
   },
   {
    "key": {
@@ -1497,6 +1574,13 @@
    },
    "name": "The Coastal Menace",
    "id": 104
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/96772?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "The Dragon's Journal",
+   "id": 96772
   },
   {
    "key": {
@@ -1829,6 +1913,13 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/6184?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Flint Shadowmore",
+   "id": 6184
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/1106?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Martek the Exiled",
@@ -1861,6 +1952,13 @@
    },
    "name": "\"Pretty Boy\" Duncan",
    "id": 610
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5533?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Scholomance",
+   "id": 5533
   },
   {
    "key": {
@@ -2001,6 +2099,20 @@
    },
    "name": "Gnome Improvement",
    "id": 2948
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/7261?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "The Sovereign Imperative",
+   "id": 7261
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5050?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Good Luck Charm",
+   "id": 5050
   },
   {
    "key": {
@@ -2431,6 +2543,13 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5219?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Target: Dalson's Tears",
+   "id": 5219
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/1105?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Hardened Shells",
@@ -2463,6 +2582,13 @@
    },
    "name": "Winterfall Firewater",
    "id": 5083
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5220?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Return to Chillwind Camp",
+   "id": 5220
   },
   {
    "key": {
@@ -2617,6 +2743,13 @@
    },
    "name": "Ogre Head On A Stick = Party",
    "id": 3825
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5058?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Mrs. Dalson's Diary",
+   "id": 5058
   },
   {
    "key": {
@@ -3467,6 +3600,13 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5543?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Blood Tinged Skies",
+   "id": 5543
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/94617?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Coyote Huntin'",
@@ -3936,6 +4076,13 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5241?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Uncle Carlin",
+   "id": 5241
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/19?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Tharil'zun",
@@ -4251,6 +4398,13 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5051?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Two Halves Become One",
+   "id": 5051
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/432?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Those Blasted Troggs!",
@@ -4283,6 +4437,13 @@
    },
    "name": "Inquire at the Inn",
    "id": 266
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5542?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Demon Dogs",
+   "id": 5542
   },
   {
    "key": {
@@ -4570,6 +4731,13 @@
    },
    "name": "Carnage",
    "id": 98283
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5281?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "The Restless Souls",
+   "id": 5281
   },
   {
    "key": {
@@ -5067,6 +5235,13 @@
    },
    "name": "The Missing Diplomat",
    "id": 1241
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5544?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Carrion Grubbage",
+   "id": 5544
   },
   {
    "key": {
@@ -6197,6 +6372,13 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/1475?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Into The Temple of Atal'Hakkar",
+   "id": 1475
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/2766?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Find OOX-22/FE!",
@@ -6271,6 +6453,13 @@
    },
    "name": "Ancient Spirit",
    "id": 4261
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5222?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Target: Writhing Haunt",
+   "id": 5222
   },
   {
    "key": {
@@ -7093,6 +7282,13 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/6403?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "The Great Masquerade",
+   "id": 6403
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/574?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Special Forces",
@@ -7212,6 +7408,13 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5742?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Redemption",
+   "id": 5742
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/637?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Sully Balloo's Letter",
@@ -7324,6 +7527,13 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/96773?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "The Coldbringer's Eye",
+   "id": 96773
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/1453?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Reclaimers' Business in Desolace",
@@ -7356,6 +7566,13 @@
    },
    "name": "Bungle in the Jungle",
    "id": 4496
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/6402?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Stormwind Rendezvous",
+   "id": 6402
   },
   {
    "key": {

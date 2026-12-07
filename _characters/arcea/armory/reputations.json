@@ -23,8 +23,8 @@
     "id": 47
    },
    "standing": {
-    "raw": 22683,
-    "value": 1683,
+    "raw": 23221,
+    "value": 2221,
     "max": 21000,
     "tier": 6,
     "name": "Revered"
@@ -39,8 +39,8 @@
     "id": 577
    },
    "standing": {
-    "raw": 6143,
-    "value": 3143,
+    "raw": 6193,
+    "value": 3193,
     "max": 6000,
     "tier": 4,
     "name": "Friendly"
@@ -87,8 +87,8 @@
     "id": 609
    },
    "standing": {
-    "raw": 325,
-    "value": 325,
+    "raw": 400,
+    "value": 400,
     "max": 3000,
     "tier": 3,
     "name": "Neutral"
@@ -103,8 +103,8 @@
     "id": 470
    },
    "standing": {
-    "raw": 6243,
-    "value": 3243,
+    "raw": 6268,
+    "value": 3268,
     "max": 6000,
     "tier": 4,
     "name": "Friendly"
@@ -119,8 +119,8 @@
     "id": 69
    },
    "standing": {
-    "raw": 17903,
-    "value": 8903,
+    "raw": 18216,
+    "value": 9216,
     "max": 12000,
     "tier": 5,
     "name": "Honored"
@@ -135,8 +135,8 @@
     "id": 72
    },
    "standing": {
-    "raw": 23330,
-    "value": 2330,
+    "raw": 24280,
+    "value": 3280,
     "max": 21000,
     "tier": 6,
     "name": "Revered"
@@ -151,8 +151,8 @@
     "id": 21
    },
    "standing": {
-    "raw": 8703,
-    "value": 5703,
+    "raw": 8728,
+    "value": 5728,
     "max": 6000,
     "tier": 4,
     "name": "Friendly"
@@ -167,8 +167,8 @@
     "id": 54
    },
    "standing": {
-    "raw": 18638,
-    "value": 9638,
+    "raw": 18951,
+    "value": 9951,
     "max": 12000,
     "tier": 5,
     "name": "Honored"
@@ -215,8 +215,8 @@
     "id": 529
    },
    "standing": {
-    "raw": 1170,
-    "value": 1170,
+    "raw": 1701,
+    "value": 1701,
     "max": 3000,
     "tier": 3,
     "name": "Neutral"
@@ -231,11 +231,27 @@
     "id": 369
    },
    "standing": {
-    "raw": 7325,
-    "value": 4325,
+    "raw": 7350,
+    "value": 4350,
     "max": 6000,
     "tier": 4,
     "name": "Friendly"
+   }
+  },
+  {
+   "faction": {
+    "key": {
+     "href": "https://us.api.blizzard.com/data/wow/reputation-faction/730?namespace=static-1.60.1_70399-forever-us"
+    },
+    "name": "Stormpike Guard",
+    "id": 730
+   },
+   "standing": {
+    "raw": 100,
+    "value": 100,
+    "max": 3000,
+    "tier": 3,
+    "name": "Neutral"
    }
   },
   {
@@ -295,8 +311,8 @@
     "id": 2740
    },
    "standing": {
-    "raw": 650,
-    "value": 650,
+    "raw": 1250,
+    "value": 1250,
     "max": 3000,
     "tier": 3,
     "name": "Neutral"
@@ -311,8 +327,8 @@
     "id": 2827
    },
    "standing": {
-    "raw": 5843,
-    "value": 2843,
+    "raw": 5868,
+    "value": 2868,
     "max": 6000,
     "tier": 4,
     "name": "Friendly"

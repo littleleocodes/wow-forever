@@ -73,6 +73,7 @@ def load(name, ctx=None):
     return {"cfg": cfg, "dir": name, "name": char, "level": head.get("level") or arm["profile"]["level"], "own": own, "bags_when": when,
             "gold": gold, "gold_from": gold_from, "worn": worn, "worn_slot": worn_slot, "reps": reps,
             "done": done, "skills": skills, "recipes": recipes, "fetched": fetched, "exp": exports(cfg, char),
+            "snap": {"specializations": json.loads((d / "armory" / "specializations.json").read_text(encoding="utf-8"))},
             "logout": datetime.datetime.fromtimestamp(arm["profile"]["last_login_timestamp"] / 1000).strftime("%Y-%m-%d %H:%M")}
 
 
@@ -545,10 +546,46 @@ def items(C, lists, val, ctx=None):
         ["Small margins (about 5g and 7g over materials at today's prices); the reagent bag's pattern is Barkskin Burrow's. Belt of the "
          "Archmage (+143g) and Gloves of Spell Mastery (+133g) earn more but each takes 8 Mooncloth."], tier="worth", id_="bags-later")
     # -- Raid prep (from 2026-12-09)
-    add("Raid prep", "Respec to Fire for raids (and the dual-spec price)", {"kind": "manual"},
-        ["Your choice: Fire for raids. Your questing and PvP build can stay as a second spec if dual spec is affordable.",
-         "Respec from 1g, rising each time (guide sites); dual spec (\"Secondary Talents\") from level 40 at the class trainer, 50g or "
-         "unannounced. Nothing changes in your leveling build before 60."], at60=True, id_="respec-fire")
+    sp2 = C["cfg"].get("spec2") or {}
+    if sp2:   # (2026-12-07: dual spec approved; the Fire spec is set up now, at 59, in the README's order)
+        import own_keys as OWNK
+        g2 = OWNK.split_groups(C["cfg"], C.get("snap"))[1]
+        want2 = OWNK.spec2_want(C["cfg"])
+        fire_ok = bool(g2) and g2[1] == sum(want2.values()) and all(g2[2].get(n, 0) == k for n, k in want2.items())
+        add("Raid prep", "Fire spec: bars and macros (the talents match)" if fire_ok else "Set up the Fire spec: talents, bars, macros",
+            {"kind": "manual"},
+            ([f"Blizzard's data show the Fire spec's {g2[1]} points exactly as the build ({sp2['split']}); the bars and macros are left."]
+             if fire_ok else
+             [f"Spec 2, {sp2['name']}: {sp2['split']} (the Fire raid page's pick). At {C['level']}: the 50 points in the order on the Fight "
+              f"tab and in the README (each row opens in time); at 60 the 51st point, {sp2['point_60']}."]) + [
+             "Before the first switch: a screenshot of each bar and of the Keybindings screen. Kami-Labs reports keybinds lost the first "
+             "time the second spec is activated (a Forever bug since 2026-11-08; macros stay).",
+             "Then bind the Fire bars as the Fight tab's table says (ten keys change, each keeping its job) and make the Fire macros.",
+             "Checks, one line each: " + " ".join(f"({i}) {c}" for i, c in enumerate(sp2.get("setup_checks") or [], 1))],
+            id_="setup-fire")
+        ch = (C["cfg"].get("talent_order") or {}).get("changed") or []
+        if ch:
+            c = ch[-1]
+            add("Now", f"Respec spec 1 at the trainer: {c['from'][0]} {c['from'][1]} out, {c['to'][0]} {c['to'][1]} in",
+                {"kind": "manual"},
+                [f"Your pick ({c['date']}): the community's Frost PvP builds take {c['to'][0]}, none takes {c['from'][0]}. The reset "
+                 "clears the Frost spec; spend the 50 points again as the README's Talents section lists them. The price: a check "
+                 "(from 1g, rising each time, guide sites).",
+                 "The fight lab: questing kills take about 5% longer at 59 and 60, all from mana (more drinking); the gain is Cone of "
+                 "Cold (C) in PvP and packs, which it does not measure."], id_="respec-frost-icoc")
+        tr0 = (ctx.get("training") or [{}])[0]
+        fire = [(L, n, r, c) for L, n, r, c in tr0.get("optional_rows") or [] if n in set(sp2.get("fire_spells") or [])]
+        add("Raid prep", "Train Fire's ranks" + (f" ({plain_coins(sum(x[3] for x in fire))})" if fire else ""), {"kind": "manual"},
+            ([("Your spellbook lacks: " + ", ".join(f"{n} (rank {r})" if r else n for L, n, r, c in fire) + ".") if fire else
+              "Your spellbook holds every Fire rank up to your level."] if tr0.get("optional_rows") is not None else
+             ["No spellbook export: buy the Fire ranks you lack (Fireball, Scorch, Flamestrike, Pyroblast, Arcane Blast)."]) +
+            ["At 60: Fireball 11, Pyroblast 8 and Arcane Blast 5. Pyroblast and Arcane Blast come at rank 1 with the talents; their "
+             "higher ranks are trainer buys."], id_="train-fire")
+    else:
+        add("Raid prep", "Respec to Fire for raids (and the dual-spec price)", {"kind": "manual"},
+            ["Your choice: Fire for raids. Your questing and PvP build can stay as a second spec if dual spec is affordable.",
+             "Respec from 1g, rising each time (guide sites); dual spec (\"Secondary Talents\") from level 40 at the class trainer, 50g or "
+             "unannounced. Nothing changes in your leveling build before 60."], at60=True, id_="respec-fire")
     add("Raid prep", "Consumables to stock for a raid night", {"kind": "manual"},
         ["Flask of Supreme Power (about 30g), Greater Arcane Elixir (1.5g), Elixir of Fire Power, Major Mana Potion (1.5g) x2, Wizard Oil "
          "(your own Enchanting: Illusion Dust x3, Firebloom x2), Lobster Stew or Runn Tum Tuber Surprise; Fire Protection Potion "
@@ -596,11 +633,10 @@ CHECKS = [
     "Riding trainer at 60: the price of Journeyman Riding and the swift mechanostrider, with your Honored discount.",
     "Currency tab: how many Tarnished Undermine Reals and how much Merchant's Favor you have.",
     "Deliana (Ironforge): are the Sorcerer's pieces buyable now, or greyed behind the quests?",
-    "Class trainer: the talent reset price and the Secondary Talents price.",
+    "Class trainer: the talent reset price (spec 1's Improved Cone of Cold swap).",
     "Alynsia (Three Corners, Redridge): what the Honored formulas cost in Merchant's Favor.",
     "Pix Xizzix at 60: is Channeler's Ring sold for Reals, or only as an exchange of a Blessed Band of Light?",
     "Tailoring trainer: which Runecloth patterns from 250 up you can learn.",
-    "Dual spec: do your action bars change with the spec (then the Fire keys below need no rebinding)?",
 ]
 
 WEEK = [("2026-12-07", "2026-12-14", "Darkmoon Faire in Mulgore (card decks cannot be made yet: Blizzard, 2026-12-04)"),
@@ -646,7 +682,7 @@ def next_up(C, E, runs):
         if r["ad"]:
             why.append("Argent Dawn reputation")
         why += r["steps"]
-        out.append({"title": f"Run {r['name']}", "why": "; ".join(why)})
+        out.append({"title": f"Run {r['name']}" + (" as Fire" if C["cfg"].get("spec2") else ""), "why": "; ".join(why)})
     if any(e["track"] == "Reputations" and "Commerce" in e["title"] and not e["done"] for e in E):
         out.append({"title": "Turn in the writs and crates in your bank at Three Corners (Redridge)",
                     "why": "six Craftsman's Writs, four Sealed Expert's Writs, five Waylaid Crates: about 1,000 short of Friendly"})
@@ -840,32 +876,29 @@ def gear_part(C, lists, val, ctx):
   <p class="small muted">The small numbers: Fire's True Pre-BiS stat weights times the item's stats (a linear estimate that ranks items in a
   slot; not DPS: trinket on-use effects and set bonuses read as 0, so both trinkets you wear show 0). Lists: the Fire raid page (full
   raid, the community simulator). &#10003; = you own it. Gold: the epic mount first (about {esc(mount)}, {esc(gp.get('mount_source') or 'an estimate')}),
-  then Belt of the Archmage, Tier 0.5 from the vendor, Sageblade.</p></section>"""
+  then Belt of the Archmage, Tier 0.5 from the vendor, Sageblade.</p>{('<p class="small muted">' + esc(C["cfg"]["spec2"]["gear_note"]) + '</p>') if (C["cfg"].get("spec2") or {}).get("gear_note") else ""}</section>"""
 
 
-FIRE_KEYS = [("Q", "Frostbolt", "Fireball", "the cast you press most, as Frostbolt is now"),
-             ("R", "Ice Lance", "Scorch", "keeps Fire Vulnerability at 5 stacks and fills short gaps (23 casts a fight)"),
-             ("C", "Cone of Cold", "Pyroblast", "a fast key for the 3-stack Heating Up proc (14 casts a fight)"),
-             ("Mouse 5", "Fire Blast", "Fire Blast", "unchanged: on cooldown every 6 seconds"),
-             ("Sniper (F7)", "Arcane Missiles", "Arcane Missiles", "unchanged: on Missile Barrage"),
-             ("1", "free", "Arcane Blast", "once about every 20 seconds to keep its buff: a slow key is fine"),
-             ("2", "free", "Combustion", "once a fight, at 5 stacks of Fire Vulnerability"),
-             ("X", "Ice Barrier", "free", "the Fire build has no Ice Barrier"),
-             ("Shift+V", "Cold Snap", "free", "the Fire build has no Cold Snap"),
-             ("E, F, Mouse 4, V, 3, 4, F8", "Frost Nova, Blink, Counterspell, Polymorph, trinket, Evocation, mana gem", "unchanged", "")]
-
-
-def fight_part():
-    keys = "".join(f"<tr><td>{esc(a)}</td><td>{esc(b)}</td><td><strong>{esc(c)}</strong></td><td>{esc(d)}</td></tr>" for a, b, c, d in FIRE_KEYS)
-    return f"""<section class="card at60part"><h3><span class="where">At 60: raids</span>Fire's rotation</h3>
-  <p class="small">Before the pull: Pyroblast. Then the first one ready: Pyroblast at 3 stacks of Heating Up; Fire Blast; Scorch while Fire
-  Vulnerability is under 5 stacks or under 5 seconds; Arcane Blast to keep its buff; Arcane Missiles on Missile Barrage; Fireball; Scorch.
-  Combustion once a fight. (The Fire raid page's list.)</p>
-  <h4>A proposal only: which of your keys would carry Fire's spells</h4>
-  <div class="tablewrap"><table class="gear small"><thead><tr><th>Key</th><th>Now</th><th>Proposed for Fire raids</th><th>Why</th></tr></thead>
+def fight_part(C):
+    """The Fight tab's second spec (character.json spec2, 2026-12-07: Fire for raids and dungeons): rotation, keys, macros, dungeons."""
+    x = C["cfg"].get("spec2")
+    if not x:
+        return ""
+    keys = "".join(f"<tr><td>{esc(a)}</td><td>{esc(b)}</td><td><strong>{esc(c)}</strong></td><td>{esc(d)}</td></tr>" for a, b, c, d in x.get("keys") or [])
+    mac = "".join(f'<div class="macro"><h4><span class="kbd">{esc(m["key"])}</span> {esc(m["name"])}</h4><pre>{esc(chr(10).join(m["lines"]))}</pre>'
+                  f'<p class="small muted">{esc(m.get("note", ""))}</p></div>' for m in x.get("macros") or [])
+    order = "".join(f"<li>{esc(o)}</li>" for o in x.get("order_59") or []) if C["level"] < 60 else ""
+    return f"""<section class="card at60part"><h3><span class="where">Spec 2</span>{esc(x['name'])}: {esc(x['split'])}</h3>
+  {('<h4>Talents at ' + str(C['level']) + ': 50 points in this order</h4><ol class="small">' + order + '</ol><p class="small">At 60, the 51st point: '
+    + esc(x['point_60']) + '.</p>') if order else ''}
+  <h4>In a raid</h4><ul class="small">{"".join(f"<li>{esc(r)}</li>" for r in x.get("rotation") or [])}</ul>
+  <h4>In a five-player dungeon</h4><ul class="small">{"".join(f"<li>{esc(r)}</li>" for r in x.get("dungeons") or [])}</ul>
+  <h4>Your Fire bars: the same keys, ten change</h4>
+  <div class="tablewrap"><table class="gear small"><thead><tr><th>Key</th><th>PvP and solo (Frost)</th><th>Fire</th><th>Why</th></tr></thead>
   <tbody>{keys}</tbody></table></div>
-  <p class="small muted">A proposal only: nothing in your key layout changes until you say so. It waits for the dual-spec check (does dual
-  spec swap your action bars? Then Fire's bars can hold this without touching your questing and PvP bars).</p></section>"""
+  <p class="small"><strong>The same in both:</strong> {esc(x.get('keys_same', ''))}</p>
+  <p class="small muted">{esc(x.get('keys_note', ''))}</p>
+  <details class="keynotes"><summary>Fire macros (new; untested in game)</summary>{mac}</details></section>"""
 
 
 SCRIPT = """(function () {
@@ -958,7 +991,7 @@ def build(name, ctx=None):
         worn_val[slot] = min(vs) if vs else 0   # two rings or trinkets: a new one replaces the weaker
     E = items(C, lists, val, ctx)
     runs = rank_runs(C, val, worn_val)
-    return {"panel": panel_html(C, E, runs), "gear": gear_part(C, lists, val, ctx), "fight": fight_part(), "css": CSS,
+    return {"panel": panel_html(C, E, runs), "gear": gear_part(C, lists, val, ctx), "fight": fight_part(C), "css": CSS,
             "script": SCRIPT, "char": name, "default": "todo" if C["level"] >= 60 else "town",
             "problems": check_page(C, E, runs), "keys": [e["id"] for e in E], "next_up": next_up(C, E, runs),
             "items": E, "runs": runs, "level": C["level"]}

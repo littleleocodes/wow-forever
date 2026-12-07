@@ -139,8 +139,8 @@
     }
    },
    "durability": {
-    "value": 32,
-    "display_string": "Durability 32 / 50"
+    "value": 6,
+    "display_string": "Durability 6 / 50"
    }
   },
   {
@@ -394,8 +394,8 @@
     }
    },
    "durability": {
-    "value": 32,
-    "display_string": "Durability 32 / 50"
+    "value": 2,
+    "display_string": "Durability 2 / 50"
    }
   },
   {
@@ -593,8 +593,8 @@
     }
    },
    "durability": {
-    "value": 48,
-    "display_string": "Durability 48 / 80"
+    "value": 0,
+    "display_string": "Durability 0 / 80"
    }
   },
   {
@@ -716,8 +716,8 @@
     }
    },
    "durability": {
-    "value": 16,
-    "display_string": "Durability 16 / 25"
+    "value": 5,
+    "display_string": "Durability 5 / 25"
    }
   },
   {
@@ -816,8 +816,8 @@
     }
    },
    "durability": {
-    "value": 34,
-    "display_string": "Durability 34 / 55"
+    "value": 3,
+    "display_string": "Durability 3 / 55"
    }
   },
   {
@@ -944,8 +944,8 @@
     }
    },
    "durability": {
-    "value": 24,
-    "display_string": "Durability 24 / 40"
+    "value": 0,
+    "display_string": "Durability 0 / 40"
    }
   },
   {
@@ -1075,8 +1075,8 @@
     }
    },
    "durability": {
-    "value": 19,
-    "display_string": "Durability 19 / 30"
+    "value": 5,
+    "display_string": "Durability 5 / 30"
    }
   },
   {
@@ -1221,8 +1221,8 @@
     }
    },
    "durability": {
-    "value": 20,
-    "display_string": "Durability 20 / 30"
+    "value": 2,
+    "display_string": "Durability 2 / 30"
    }
   },
   {
@@ -1418,9 +1418,9 @@
   {
    "item": {
     "key": {
-     "href": "https://us.api.blizzard.com/data/wow/item/17774?namespace=static-1.60.1_70399-forever-us"
+     "href": "https://us.api.blizzard.com/data/wow/item/12846?namespace=static-1.60.1_70399-forever-us"
     },
-    "id": 17774
+    "id": 12846
    },
    "slot": {
     "type": "TRINKET_1",
@@ -1429,15 +1429,15 @@
    "quantity": 1,
    "context": 11,
    "quality": {
-    "type": "UNCOMMON",
-    "name": "Uncommon"
+    "type": "COMMON",
+    "name": "Common"
    },
-   "name": "Mark of the Chosen",
+   "name": "Argent Dawn Commission",
    "media": {
     "key": {
-     "href": "https://us.api.blizzard.com/data/wow/media/item/17774?namespace=static-1.60.1_70399-forever-us"
+     "href": "https://us.api.blizzard.com/data/wow/media/item/12846?namespace=static-1.60.1_70399-forever-us"
     },
-    "id": 17774
+    "id": 12846
    },
    "item_class": {
     "key": {
@@ -1461,28 +1461,8 @@
     "type": "ON_ACQUIRE",
     "name": "Binds when picked up"
    },
-   "unique_equipped": "Unique-Equipped",
-   "spells": [
-    {
-     "spell": {
-      "key": {
-       "href": "https://us.api.blizzard.com/data/wow/spell/21969?namespace=static-1.60.1_70399-forever-us"
-      },
-      "name": "Mark of the Chosen",
-      "id": 21969
-     },
-     "description": "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
-    }
-   ],
-   "sell_price": {
-    "value": 8164,
-    "display_strings": {
-     "header": "Sell Price:",
-     "gold": "0",
-     "silver": "81",
-     "copper": "64"
-    }
-   },
+   "unique_equipped": "Unique",
+   "description": "Equipping this badge is an indication of service to the Argent Dawn.",
    "is_subclass_hidden": true
   },
   {
@@ -1816,8 +1796,8 @@
     }
    },
    "durability": {
-    "value": 65,
-    "display_string": "Durability 65 / 100"
+    "value": 20,
+    "display_string": "Durability 20 / 100"
    }
   },
   {
@@ -1932,8 +1912,8 @@
     }
    },
    "durability": {
-    "value": 43,
-    "display_string": "Durability 43 / 65"
+    "value": 15,
+    "display_string": "Durability 15 / 65"
    }
   }
  ]
