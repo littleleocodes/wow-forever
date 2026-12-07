@@ -72,8 +72,72 @@ def load(name, ctx=None):
                  else f"ForeverTape, {(rec or {}).get('when')}")
     return {"cfg": cfg, "dir": name, "name": char, "level": head.get("level") or arm["profile"]["level"], "own": own, "bags_when": when,
             "gold": gold, "gold_from": gold_from, "worn": worn, "worn_slot": worn_slot, "reps": reps,
-            "done": done, "skills": skills, "recipes": recipes, "fetched": fetched,
+            "done": done, "skills": skills, "recipes": recipes, "fetched": fetched, "exp": exports(cfg, char),
             "logout": datetime.datetime.fromtimestamp(arm["profile"]["last_login_timestamp"] / 1000).strftime("%Y-%m-%d %H:%M")}
+
+
+def export_dir(cfg):
+    p = (cfg.get("ah") or {}).get("prices_csv")
+    return pathlib.Path(p).parent if p else pathlib.Path("F:/wow-addons/data/exports")
+
+
+def read_at(ts):
+    """'2026-12-06 18:35', with the age when the reading is more than a day old (a stale number shows as stale)."""
+    t = datetime.datetime.fromtimestamp(int(ts))
+    age = (datetime.datetime.now() - t).total_seconds() / 86400
+    return t.strftime("%Y-%m-%d %H:%M") + (f", {int(age)} day{'s' if int(age) != 1 else ''} old" if age >= 1 else "")
+
+
+def exports(cfg, char):
+    """ForeverTape 0.12.0's exports (2026-12-06; the user's "auto where possible"): currencies.csv (a row per currency, even at 0, and a
+    rank_points row) and cooldowns.csv (profession cooldowns: matched by spell id; the profession column read "?" in 0.12.0). A missing
+    file or row gives nothing, and the rows fall back to the number box: never a failed run."""
+    import csv
+    out = {"cur": {}, "cur_name": {}, "rank": None, "cd": {}}
+    d = export_dir(cfg)
+    try:
+        with open(d / "currencies.csv", encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                if r.get("character") != char:
+                    continue
+                if r.get("kind") == "rank_points":
+                    out["rank"] = r
+                elif r.get("currency_id"):
+                    out["cur"][int(r["currency_id"])] = r
+                    out["cur_name"][(r.get("name") or "").lower()] = r
+    except (OSError, ValueError, KeyError):
+        pass
+    try:
+        with open(d / "cooldowns.csv", encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                if r.get("character") == char and r.get("spell_id"):
+                    out["cd"][int(r["spell_id"])] = r
+    except (OSError, ValueError, KeyError):
+        pass
+    return out
+
+
+def currency(C, cid, name):
+    """The export's row for a currency: by id, the name as fallback."""
+    e = C.get("exp") or {}
+    return (e.get("cur") or {}).get(cid) or (e.get("cur_name") or {}).get(name.lower())
+
+
+def num(x):
+    try:
+        return int(float(x))
+    except (TypeError, ValueError):
+        return None
+
+
+def cooldown(C, spell):
+    """(ready_at as a datetime or None for ready, read time text) from the cooldowns export, or None."""
+    r = ((C.get("exp") or {}).get("cd") or {}).get(spell)
+    if not r or num(r.get("ready_at")) is None or num(r.get("read_at")) is None:
+        return None
+    ra = num(r["ready_at"])
+    when = None if ra == 0 or ra <= datetime.datetime.now().timestamp() else datetime.datetime.fromtimestamp(ra)
+    return when, read_at(r["read_at"])
 
 
 def raw_rep(st):
@@ -120,7 +184,21 @@ def check(t, C):
     if k == "manual":
         return None, "you tick it on the page (it lives in this browser)"
     if k == "number":
+        ex = t.get("export")
+        r = currency(C, ex["id"], ex["name"]) if ex else None
+        if r and num(r.get("quantity")) is not None and num(r.get("read_at")) is not None:
+            q, rd = num(r["quantity"]), read_at(r["read_at"])
+            t["_exp"] = (q, rd)
+            return (q, t["need"]), (f"ForeverTape's currency export: {q:,}, read {rd} (a number you type in the box overrides it, and "
+                                    "the row shows both)")
         return None, "you type the number on the page (it lives in this browser)"
+    if k == "cooldown":
+        cd = cooldown(C, t["spell"])
+        if not cd:
+            return None, "?"
+        when, rd = cd
+        return ("ready now" if when is None else f"ready {when.strftime('%a %Y-%m-%d %H:%M')}"), \
+            f"ForeverTape's cooldown export (spell {t['spell']}), read {rd}"
     return None, "?"
 
 
@@ -291,6 +369,9 @@ def plain_coins(c):
     return f"{g:,}g" + (f" {sv}s" if sv else "")
 
 
+MOONCLOTH = 18560   # the Mooncloth craft's spell (the cooldowns export's spell_id)
+
+
 def items(C, lists, val, ctx=None):
     ctx = ctx or {}
     gp = ctx.get("gold") or {}
@@ -332,12 +413,27 @@ def items(C, lists, val, ctx=None):
          "Overlord Wyrmthalak and starts General Drakkisath's Demise (Upper Blackrock Spire): Eye of the Beast. In both Fire lists."],
         progress_label="steps done")
     # -- Reals
+    rr = currency(C, 3469, "Tarnished Undermine Real")   # the client's name is singular
+    rq, rcap = (num(rr.get("quantity")), num(rr.get("cap"))) if rr else (None, None)
+    if rq is not None:
+        left = max(0, 275 - rq)
+        pace = (f"You have {rq} of 275 (read {read_at(rr['read_at'])}): {left} to go. At about 30 a day (two or three runs at 8-13 Reals a "
+                f"clear) that is about {math.ceil(left / 30)} days: about {math.ceil(left / 13)} Scholomance clears (13 a clear) or "
+                f"{math.ceil(left / 8)} on Stratholme's live side (8)." if left else f"You have {rq} (read {read_at(rr['read_at'])}): enough for all three.")
+    else:
+        pace = "Type what your currency tab shows: the add-on's export has no Reals row yet."
+    cap = rcap or 165
+    capline = (f"You can carry {cap} (the client's own currency record, ForeverTape's export; the beta guides said 165 too, a Wowhead "
+               f"tooltip 250): Reals past {cap} are lost, so spend before you reach it. At 60, buy the cloak (75) first."
+               + (f" You are {cap - rq} short of the cap now." if rq is not None and rq < cap else "")
+               if rcap else "You can carry 165 (the beta guides; the client's record will say once the export has the row): spend before 165.")
     add("Reals (Pix Xizzix, Booty Bay)", "Tarnished Undermine Reals for Arcanoweave Cloak, Channeler's Ring and Weakness Analyzer",
-        {"kind": "number", "need": 275},
+        {"kind": "number", "need": 275, "export": {"id": 3469, "name": "Tarnished Undermine Real"}},
         ["75 + 75 + 125 = 275 Reals; the cloak first (the most value a Real), then the ring, then the trinket.",
+         pace,
          "About one Real from each level-55+ boss, once a day per boss (a player report on Method, 2026-12-01); some bosses give 3. "
          "The items need level 60, the Reals do not: every boss you kill now counts.",
-         "You can carry 250 (the live tooltip on Wowhead; beta guides say 165): spend before you reach it.",
+         capline,
          "Channeler's Ring: Pix sells it as an exchange of a Blessed Band of Light (75 Reals), and Blizzard's note of 2026-11-13 says that "
          "exchange stands first on his list \"until raids open\". You hold no Blessed Band. Check his window at 60."],
         at60=True, id_="reals-count")
@@ -378,9 +474,14 @@ def items(C, lists, val, ctx=None):
     add("Reputations", "Azeroth Commerce Authority: Honored", {"kind": "rep", "faction": "Azeroth Commerce Authority", "standing": "Honored"},
         ["Clear win: your bank holds six Craftsman's Writs, four Sealed Expert's Writs and five Waylaid Crates (ForeverTape).",
          "A writ gives 75, 125 or 200 reputation, each order once a day; filled crates give Merchant's Favor, which buys the formulas.",
-         "Merchant's Favor is a currency our data cannot see: the number box is yours."], tier="clear")
-    add("Reputations", "Merchant's Favor for the three formulas", {"kind": "number", "need": 600},
-        ["240 + 240 + 120 = 600 Favor (guide sites' prices). Type what your currency tab shows."], tier="clear", id_="favor-count")
+         "Merchant's Favor comes from ForeverTape's currency export (the Favor row below); the box there overrides it."], tier="clear")
+    fr = currency(C, 3402, "Merchant's Favor")
+    add("Reputations", "Merchant's Favor for the three formulas", {"kind": "number", "need": 600,
+                                                                   "export": {"id": 3402, "name": "Merchant's Favor"}},
+        ["240 + 240 + 120 = 600 Favor (guide sites' prices). " + (
+            f"The export shows {num(fr['quantity'])}, read {read_at(fr['read_at'])}; type in the box only to correct it."
+            if fr and num(fr.get("quantity")) is not None else "Type what your currency tab shows: the add-on's export has no Favor row yet.")],
+        tier="clear", id_="favor-count")
     add("Reputations", "Argent Dawn: Honored (the Tier 0.5 chain)", {"kind": "rep", "faction": "Argent Dawn", "standing": "Honored"},
         ["Stratholme and Scholomance clears give about 450-500 a run (a boost-seller guide), so your Reals runs raise it too.",
          "Scourgestones: 20 Minion's, 10 Invader's or 1 Corruptor's for 25 and a Valor Token, with the Argent Dawn Commission worn "
@@ -422,9 +523,14 @@ def items(C, lists, val, ctx=None):
          "Players report the set bonuses do not work (Blizzard's forums, 2026-11-14 to 11-18); the simulator plays them.",
          "After the mount (your order)."], tier="worth", at60=True, progress_label="pieces")
     # -- Gold-making crafts
-    add("Gold-making crafts", "Mooncloth on its cooldown (one every 4 days)", {"kind": "manual"},
+    mc = cooldown(C, MOONCLOTH)
+    add("Gold-making crafts", "Mooncloth on its cooldown (one every 4 days)",
+        {"kind": "cooldown", "spell": MOONCLOTH} if mc else {"kind": "manual"},
         ["Felcloth x2 (about 1.60g) makes one Mooncloth, about 57g after the auction house's cut (409 sold a day on Insights, which "
-         "runs high). 95 hours between crafts (the client's data). A timer box on the page keeps the last craft's date."],
+         "runs high). 95 hours between crafts (the client's data).",
+         (("Ready now" if mc[0] is None else f"Ready {mc[0].strftime('%a %Y-%m-%d %H:%M')}") + f" (ForeverTape's cooldown export, read "
+          f"{mc[1]}; a craft since then is not in it until the next export)." if mc else
+          "Tick it when you have made it: the add-on's cooldown export has no Mooncloth row yet.")],
         tier="clear", id_="mooncloth-cooldown")
     add("Gold-making crafts", "The two Mooncloth in your bank: keep until the raids open, then sell", {"kind": "manual"},
         ["Keep for now: the mount needs about 870g more and 120g does not buy it before 2026-12-09 either way, while the raids' crafted "
@@ -547,6 +653,12 @@ def next_up(C, E, runs):
     if not done_of(check({"kind": "quest", "ids": [6402]}, C)[0]):
         out.append({"title": "Stormwind Rendezvous (Onyxia), on your next Stormwind visit",
                     "why": "Jail Break! is done: the next step is outside Stormwind's gates"})
+    mc = cooldown(C, MOONCLOTH)   # the craft when it is ready, or due before the end of the next play day (tomorrow)
+    due = datetime.datetime.combine(TODAY + datetime.timedelta(days=2), datetime.time())
+    if mc and (mc[0] is None or mc[0] < due):
+        out.insert(0 if mc[0] is None else min(len(out), 3),
+                   {"title": "Make Mooncloth" + (" (ready now)" if mc[0] is None else f" ({mc[0].strftime('%a %H:%M')})"),
+                    "why": f"2 Felcloth, about 57g after the cut; ForeverTape's cooldown export, read {mc[1]}"})
     return out[:5]
 
 
@@ -571,6 +683,8 @@ def state_text(e):
         return "not yet"
     if isinstance(s, tuple):
         return f"{s[0]:,}/{s[1]:,}"
+    if isinstance(s, str):
+        return s
     return "you tick it"
 
 
@@ -599,6 +713,7 @@ CSS = """
 #todo .next .nwhy { display: block; color: var(--muted); font-size: .88rem; }
 #todo .goals { display: grid; gap: 14px; }
 #todo input.qty { width: 5.5em; font: inherit; padding: 1px 4px; }
+#todo .cdmark { display: inline-block; width: 1.2em; text-align: center; color: var(--muted); }
 #todo .manual { display: inline-flex; gap: 6px; align-items: center; }
 #todo .lvnote { margin: 4px 0 10px; }
 .at60part { margin-top: 18px; }
@@ -615,8 +730,14 @@ def row_html(e, C):
     if k == "manual":
         ctl = f'<input type="checkbox" class="man" data-k="{esc(e["id"])}" aria-label="done">'
     elif k == "number":
-        ctl = (f'<span class="manual"><input type="number" class="qty" min="0" data-k="{esc(e["id"])}" aria-label="how many you have">'
+        ex = e["tick"].get("_exp")
+        xa = f' data-export="{ex[0]}" data-read="{esc(ex[1])}"' if ex else ""
+        ctl = (f'<span class="manual"><input type="number" class="qty" min="0" data-k="{esc(e["id"])}"{xa} '
+               f'aria-label="how many you have{" (the export shows " + str(ex[0]) + ")" if ex else ""}"'
+               f'{" placeholder=" + chr(34) + str(ex[0]) + chr(34) if ex else ""}>'
                f'<span class="small muted">/ {e["tick"]["need"]}</span></span>')
+    elif k == "cooldown":   # read from the add-on's export: nothing to tick, the row says when it is ready
+        ctl = '<span class="cdmark" aria-hidden="true">&#9201;</span>'
     else:   # ticked from the data; a box you tick before the data show it stays ticked, and the row says so (never flipped silently)
         ctl = (f'<input type="checkbox" class="man auto" data-k="{esc(e["id"])}" data-auto="{1 if e["done"] else 0}" '
                f'data-src="{esc(e["how"])}" aria-label="done"' + (" checked disabled" if e["done"] else "") + ">")
@@ -640,6 +761,18 @@ def track_rank(tr):
     return next((i for i, t in enumerate(ORDER) if tr == t or tr.startswith(t + " ")), len(ORDER))
 
 
+def exp_note(C):
+    e = C.get("exp") or {}
+    parts = []
+    r = next(iter((e.get("cur") or {}).values()), None)
+    if r and num(r.get("read_at")):
+        parts.append(f"currencies read {read_at(r['read_at'])}")
+    r = next(iter((e.get("cd") or {}).values()), None)
+    if r and num(r.get("read_at")):
+        parts.append(f"cooldowns read {read_at(r['read_at'])}")
+    return f", and ForeverTape's exports ({'; '.join(parts)})" if parts else ""
+
+
 def panel_html(C, E, runs):
     tracks = sorted(dict.fromkeys(e["track"] for e in E), key=track_rank)
     wk = "".join(f'<div class="w"><b>{esc(a[5:])}{" to " + esc(b[5:]) if b else ""}</b> {esc(t)}</div>' for a, b, t in week())
@@ -658,10 +791,11 @@ def panel_html(C, E, runs):
         f"<td>{'yes' if r['ad'] else '-'}</td><td>{esc('; '.join(r['steps']) or '-')}</td></tr>" for r in runs)
     skipped = "".join(f"<li><strong>{esc(a)}</strong>: {esc(b)}</li>" for a, b in SKIPPED) + \
         "".join(f"<li><strong>{esc(e['title'])}</strong>: {esc(e['detail'][0].removeprefix('Not now: '))}</li>" for e in E if e["tier"] == "not")
-    checks = "".join(f"<li>{esc(c)}</li>" for c in CHECKS)
+    have_cur = currency(C, 3469, "Tarnished Undermine Real") and currency(C, 3402, "Merchant's Favor")
+    checks = "".join(f"<li>{esc(c)}</li>" for c in CHECKS if not (have_cur and c.startswith("Currency tab:")))   # the export answers it
     lv = (f"Level {C['level']}: rows marked “at 60” wait for 60; from 60 the page opens on this tab." if C["level"] < 60 else "")
     return f"""<h2>To-do</h2>
-  <p class="small muted lvnote">{esc(lv)} Ticks come from your last logout ({esc(C['logout'])}) and your bags ({esc(C['bags_when'])}).
+  <p class="small muted lvnote">{esc(lv)} Ticks come from your last logout ({esc(C['logout'])}) and your bags ({esc(C['bags_when'])}){esc(exp_note(C))}.
   A box you tick before the data show it stays ticked, and the row says the data do not show it yet. Boxes and numbers you type stay in
   this browser across refreshes.</p>
   <div class="week">{wk}</div>
@@ -743,6 +877,15 @@ SCRIPT = """(function () {
     if (b.type === "checkbox") { b.checked = !!state[k]; } else if (state[k] != null) { b.value = state[k]; }
     b.addEventListener("click", function (e) { e.stopPropagation(); });
     function mark() {
+      if (b.classList.contains("qty") && b.hasAttribute("data-export")) {   // your number against the add-on's export: both shown
+        var r = b.closest("details"), s = r.querySelector(".st"), x = b.getAttribute("data-export");
+        if (!s.getAttribute("data-was")) s.setAttribute("data-was", s.textContent);
+        if (b.value !== "" && Number(b.value) !== Number(x)) {
+          s.textContent = "you typed " + b.value + "; the export (read " + b.getAttribute("data-read") + ") shows " + x;
+          s.classList.add("conflict");
+        } else { s.textContent = s.getAttribute("data-was"); s.classList.remove("conflict"); }
+        return;
+      }
       if (!b.classList.contains("auto")) return;
       var row = b.closest("details"), st = row.querySelector(".st");
       if (!st.getAttribute("data-was")) st.setAttribute("data-was", st.textContent);
@@ -761,7 +904,7 @@ SCRIPT = """(function () {
 })();""" % STORE
 
 
-KINDS = {"quest", "item", "count", "recipe", "skill", "rep", "gold", "level", "manual", "number", "training"}
+KINDS = {"quest", "item", "count", "recipe", "skill", "rep", "gold", "level", "manual", "number", "training", "cooldown"}
 
 
 def check_page(C, E, runs):
