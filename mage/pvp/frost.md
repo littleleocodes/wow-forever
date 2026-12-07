@@ -33,10 +33,10 @@ Why people take each talent, in our words, with who says so. A rank range means 
 - **Improved Cone of Cold** 2-3 (3 of 5): Damage at melee range when they reach you. (Skill-Capped; Wowhead)
 - **Winter's Chill** 3-4 (3 of 5): A crit debuff on the target (reworked in Forever). (Wowhead)
 - **Arcane Geometry** 2 (3 of 5): Range. (RankedBoost)
+- **Missile Barrage** 2 (3 of 5): Frostbolt can make the next Arcane Missiles fast and free: a burst of free damage between freezes. (ours, from its tooltip)
 - **Precision** 3 (2 of 5): Hit, so the control lands. (WoWForeverBuilds)
 - **Arcane Meditation** 3 (2 of 5): Mana in long fights. (WoWForeverBuilds; Forever Battlegrounds)
 - **Magic Absorption** 2 (2 of 5): Resistances against casters. (ours)
-- **Missile Barrage** 2 (3 of 5): Frostbolt can make the next Arcane Missiles fast and free: a burst of free damage between freezes. (ours, from its tooltip)
 - **Wand Specialization** 2 (2 of 5): Wand damage while out of mana or kiting at range. (ours)
 - **Frost Warding** 2 (2 of 5): Ice Barrier and Frost Ward absorb 20% more, more armor from Ice Armor, and Frost Ward can negate a Frost spell: survival against Frost mages and casters. (ours, from its tooltip)
 - **Arcane Impact** 1 (1 of 5): Crit for Arcane spells: Arcane Missiles on Missile Barrage and Arcane Explosion. (ours, from its tooltip)
@@ -89,7 +89,7 @@ This project's duel lab (level-60 duels between its own AI, an open field; a mod
 - **Where the two differ** (the lab's build first, then the Skill-Capped build): the druid 83% and 25%, the shaman 98% and 45%, the rogue 57% and 37%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
 - **What wins those duels for the lab's build:** mostly Ice Block. Against these three the community's build casts it 0.6 to 1.0 times a duel and spends 3 to 5 seconds of each duel inside it, unable to act, while the druid and the shaman heal. The lab's build has no Ice Block and deals 164 damage a second to the druid against 125. In an open duel nobody comes to help during the block, so this is the blind spot above, not a case against the community's build. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/mage-2026-12-07.log.)
 - **It agrees on:** Arcane Concentration, Improved Counterspell, Improved Frostbolt, Ice Shards, Permafrost, Ice Lance, Shatter, Cold Snap, Fingers of Frost, Ice Barrier, Improved Channeling, Arcane Resilience, Arcane Subtlety, Arctic Reach.
-- **It leaves out:** Frostbite (5 of 5 sources take 3; it takes 1), Ice Block (5 of 5 sources take 1; it takes 0), Improved Frost Nova (4 of 5 sources take 1-2; it takes 0). Escapes, defensives and control outside one duel are what the lab values least: the community's choice stands.
+- **It leaves out:** Frostbite (5 of 5 sources take 3; it takes 1), Ice Block (5 of 5 sources take 1; it takes 0), Improved Frost Nova (4 of 5 sources take 1-2; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown.
 - **It takes what no source takes:** Arcane Shielding, Frost Channeling.
 
 ## Limits

@@ -1,0 +1,347 @@
+##### Assassination lab
+
+=== rogue vs priest: 120 duels, rogue wins 26%, loses 74%, draws 0%; 35.4 s a duel
+  rogue: 3855 damage a duel (109 a second), 0 healing, 10% health left
+    damage: Eviscerate 1178, Mutilate 870, Melee 795, Deadly Poison 463, Melee (off-hand) 396, Kick 68, Gouge 43, Shank 43, Cheap Shot 0
+    casts: Melee 16.8, Melee (off-hand) 16.8, Mutilate 4.8, Shank 3.3, Kick 1.8, Kidney Shot 1.6, Eviscerate 1.5, Gouge 1.0, Premeditation 1.0, Sap 1.0, Cheap Shot 1.0, Cold Blood 1.0, Sprint 0.0
+    seconds: controlled 0.4, casting 0.0, gcd 14.9, idle_swinging 14.8, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 4.6, inactive 0.0
+    control taken (s): Psychic Scream 9.2, Blackout 0.2; trinket 1.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Deadly Poison 0.49
+  priest: 3983 damage a duel (113 a second), 19 healing, 18% health left, 61% mana left
+    damage: Shadow Word: Pain 1103, Devouring Plague 892, Mind Flay 691, Mind Blast 587, Shadow Word: Death 374, Smite 335
+    healing: Devouring Plague heal 10, Vampiric Embrace 9
+    casts: Power Word: Shield 2.7, Smite 1.2, Mind Flay 1.2, Psychic Scream 1.1, Vampiric Embrace 1.0, Shadow Word: Pain 1.0, Devouring Plague 1.0, Mind Blast 0.8, Shadow Word: Death 0.4, Inner Fire 0.0
+    seconds: controlled 11.5, casting 10.0, gcd 9.3, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 4.0, inactive 0.0
+    control taken (s): Sap 10.0, Kidney Shot 6.2, Cheap Shot 3.3, Gouge 2.6; trinket 0.05, interrupted 1.37
+    WASTE own control broken (a duel): fear by Shadow Word: Pain 0.03, fear by Shadow Word: Death 0.03
+
+=== rogue vs warlock: 120 duels, rogue wins 68%, loses 32%, draws 0%; 59.3 s a duel
+  rogue: 6978 damage a duel (118 a second), 0 healing, 19% health left
+    damage: Eviscerate 1801, Mutilate 1746, Melee 1211, Deadly Poison 726, Melee (off-hand) 593, Melee (pet) 342, Melee (off-hand) (pet) 173, Kick 143, Deadly Poison (pet) 94, Shank 86
+    casts: Melee 22.4, Melee (off-hand) 22.4, Mutilate 6.9, Shank 4.1, Kick 3.3, Kidney Shot 2.5, Eviscerate 2.3, Gouge 1.5, Cheap Shot 1.0, Premeditation 1.0, Sap 1.0, Sprint 1.0, Cold Blood 1.0, Blind 0.5, Vanish 0.0
+    seconds: controlled 15.9, casting 0.0, gcd 20.3, idle_swinging 12.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 9.9, inactive 0.0
+    control taken (s): Seduction 16.9, Fear 11.5, Death Coil 3.0; trinket 1.00, interrupted 0.00
+    WASTE control into immunity (a duel): Gouge (DR) 0.01
+    WASTE own control broken (a duel): Gouge by Deadly Poison 0.79
+  warlock: 3394 damage a duel (57 a second), 2410 healing, 8% health left, 59% mana left
+    damage: Succubus melee 1209, Drain Life 550, Death Coil 532, Bane of Agony 399, Corruption 374, Lash of Pain 277, Immolate 49, Wand 4
+    healing: Create Healthstone 1344, Drain Life 550, Death Coil 517
+    casts: Drain Life 5.2, Fear 1.3, Death Coil 1.0, Create Healthstone 0.9, Corruption 0.9, Bane of Agony 0.8, Life Tap 0.2, Immolate 0.1, Wand 0.1
+    seconds: controlled 19.3, casting 15.1, gcd 4.8, idle_swinging 0.0, idle_wanding 2.6, idle_far 0.1, idle_oom 0.0, idle_other 11.6, inactive 0.0
+    control taken (s): Kidney Shot 11.3, Sap 10.0, Blind 4.8, Gouge 4.1, Cheap Shot 3.9; trinket 0.00, interrupted 2.97
+    WASTE own control broken (a duel): Seduction by Drain Life 0.72, Seduction by Bane of Agony 0.41, Seduction by Corruption 0.28, fear by Drain Life 0.08, fear by Bane of Agony 0.07, fear by Corruption 0.06
+
+=== rogue vs mage: 120 duels, rogue wins 26%, loses 74%, draws 0%; 34.0 s a duel
+  rogue: 2140 damage a duel (63 a second), 0 healing, 11% health left
+    damage: Eviscerate 1207, Mutilate 293, Deadly Poison 271, Melee 230, Melee (off-hand) 131, Shank 6, Kick 2, Cheap Shot 0, Gouge 0
+    casts: Melee 6.5, Melee (off-hand) 6.5, Mutilate 2.4, Cheap Shot 2.0, Shank 1.1, Premeditation 1.0, Sap 1.0, Sprint 1.0, Vanish 1.0, Kidney Shot 1.0, Eviscerate 0.9, Cold Blood 0.9, Kick 0.1, Gouge 0.0
+    seconds: controlled 0.0, casting 0.0, gcd 7.9, idle_swinging 3.6, idle_wanding 0.0, idle_far 0.5, idle_oom 0.0, idle_other 21.6, inactive 0.0
+    control taken (s): Frost Nova 11.4, Frostbite 4.1; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Deadly Poison 0.01
+  mage: 3919 damage a duel (115 a second), 0 healing, 38% health left, 22% mana left
+    damage: Frostbolt 1437, Ice Lance 856, Cone of Cold 673, Fire Blast 610, Arcane Explosion 160, Frost Nova 152, Wand 25, Fireball 7
+    casts: Frostbolt 2.0, Frost Nova 1.5, Blink 1.4, Mana Shield 1.3, Fire Blast 1.1, Cone of Cold 1.0, Ice Lance 0.8, Arcane Explosion 0.6, Ice Block 0.5, Ice Barrier 0.5, Cold Snap 0.4, Wand 0.3, Fireball 0.0
+    seconds: controlled 7.9, casting 5.3, gcd 9.3, idle_swinging 0.0, idle_wanding 0.2, idle_far 0.2, idle_oom 0.1, idle_other 6.4, inactive 3.7
+    control taken (s): Sap 10.0, Cheap Shot 5.7, Kidney Shot 5.4, Gouge 0.0; trinket 0.50, interrupted 0.05
+    WASTE own control broken (a duel): Frostbite by Ice Lance 0.35, Frost Nova by Cone of Cold 0.23, Frost Nova by Fire Blast 0.18, Frostbite by Frostbolt 0.11, Frost Nova by Frostbolt 0.08, Frost Nova by Ice Lance 0.04
+
+=== rogue vs shaman: 120 duels, rogue wins 53%, loses 47%, draws 0%; 16.8 s a duel
+  rogue: 3881 damage a duel (231 a second), 0 healing, 13% health left
+    damage: Eviscerate 1549, Mutilate 1059, Melee 638, Melee (off-hand) 341, Deadly Poison 224, Shank 43, Kick 22, Gouge 5
+    casts: Melee 8.2, Melee (off-hand) 8.2, Mutilate 3.5, Shank 1.7, Eviscerate 1.6, Premeditation 1.0, Kidney Shot 1.0, Evasion 1.0, Cold Blood 0.9, Kick 0.4, Gouge 0.1, Blind 0.0
+    seconds: controlled 0.0, casting 0.0, gcd 7.5, idle_swinging 5.6, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.2, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Deadly Poison 0.07
+  shaman: 3696 damage a duel (220 a second), 62 healing, 14% health left, 64% mana left
+    damage: Lightning Shield 854, Earth Shock 838, Melee 703, Stormstrike 461, Windfury 341, Searing Totem 323, Fire Nova 172, Lightning Bolt 4
+    healing: Lesser Healing Wave 62
+    casts: Melee 4.8, Stormstrike 3.1, Lightning Shield 2.0, Windfury 1.3, Earth Shock 1.2, Searing Totem 1.0, Fire Nova 0.6, Lesser Healing Wave 0.2, Lightning Bolt 0.0
+    seconds: controlled 4.5, casting 0.9, gcd 8.7, idle_swinging 0.3, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 1.5, inactive 0.0
+    control taken (s): Kidney Shot 4.4, Gouge 0.4, Blind 0.2; trinket 0.06, interrupted 0.31
+##### Assassination src
+
+=== rogue vs priest: 120 duels, rogue wins 0%, loses 100%, draws 0%; 36.6 s a duel
+  rogue: 3061 damage a duel (84 a second), 0 healing, 0% health left
+    damage: Eviscerate 998, Melee 666, Deadly Poison 478, Mutilate 454, Melee (off-hand) 354, Kick 51, Gouge 34, Shank 26, Cheap Shot 0
+    casts: Melee 16.8, Melee (off-hand) 16.8, Mutilate 4.6, Shank 3.4, Kidney Shot 1.7, Kick 1.6, Gouge 1.0, Sap 1.0, Cheap Shot 1.0, Eviscerate 0.9, Cold Blood 0.9, Sprint 0.0
+    seconds: controlled 0.6, casting 0.0, gcd 14.4, idle_swinging 15.4, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 5.5, inactive 0.0
+    control taken (s): Psychic Scream 9.6, Blackout 0.6; trinket 1.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Deadly Poison 0.46
+  priest: 4542 damage a duel (124 a second), 7 healing, 34% health left, 58% mana left
+    damage: Shadow Word: Pain 1156, Mind Flay 916, Devouring Plague 866, Mind Blast 756, Shadow Word: Death 514, Smite 335
+    healing: Vampiric Embrace 6, Devouring Plague heal 1
+    casts: Power Word: Shield 2.8, Mind Flay 1.8, Smite 1.2, Psychic Scream 1.2, Mind Blast 1.1, Vampiric Embrace 1.0, Shadow Word: Pain 1.0, Devouring Plague 1.0, Shadow Word: Death 0.6, Inner Fire 0.0
+    seconds: controlled 11.9, casting 10.4, gcd 9.7, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 4.0, inactive 0.0
+    control taken (s): Sap 10.0, Kidney Shot 6.5, Cheap Shot 3.3, Gouge 2.3; trinket 0.25, interrupted 1.23
+    WASTE own control broken (a duel): fear by Shadow Word: Death 0.04, fear by Devouring Plague 0.03, fear by Shadow Word: Pain 0.03
+
+=== rogue vs warlock: 120 duels, rogue wins 38%, loses 62%, draws 0%; 63.1 s a duel
+  rogue: 6701 damage a duel (106 a second), 0 healing, 8% health left
+    damage: Mutilate 1440, Melee 1359, Eviscerate 1296, Deadly Poison 912, Melee (off-hand) 672, Melee (pet) 367, Melee (off-hand) (pet) 193, Kick 160, Deadly Poison (pet) 126, Shank 103
+    casts: Melee 23.9, Melee (off-hand) 23.9, Mutilate 6.8, Shank 4.9, Kick 3.6, Kidney Shot 2.6, Gouge 1.6, Eviscerate 1.5, Cheap Shot 1.0, Sap 1.0, Sprint 1.0, Cold Blood 1.0, Blind 0.2, Vanish 0.0
+    seconds: controlled 16.5, casting 0.0, gcd 21.0, idle_swinging 14.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 10.5, inactive 0.0
+    control taken (s): Seduction 17.0, Fear 12.0, Death Coil 3.0; trinket 1.00, interrupted 0.00
+    WASTE control into immunity (a duel): Gouge (DR) 0.01
+    WASTE own control broken (a duel): Gouge by Deadly Poison 0.64
+  warlock: 3886 damage a duel (62 a second), 2409 healing, 16% health left, 61% mana left
+    damage: Succubus melee 1358, Bane of Agony 582, Death Coil 539, Drain Life 535, Corruption 498, Lash of Pain 290, Immolate 73, Wand 12
+    healing: Create Healthstone 1344, Drain Life 535, Death Coil 530
+    casts: Drain Life 4.7, Fear 1.3, Death Coil 1.0, Corruption 1.0, Create Healthstone 0.9, Bane of Agony 0.9, Immolate 0.2, Life Tap 0.1, Wand 0.1
+    seconds: controlled 20.0, casting 16.4, gcd 4.9, idle_swinging 0.0, idle_wanding 3.4, idle_far 0.1, idle_oom 0.0, idle_other 11.8, inactive 0.0
+    control taken (s): Kidney Shot 11.5, Sap 10.0, Gouge 4.5, Cheap Shot 4.0, Blind 1.9; trinket 0.00, interrupted 3.39
+    WASTE own control broken (a duel): Seduction by Bane of Agony 0.44, Seduction by Corruption 0.33, Seduction by Drain Life 0.15, fear by Drain Life 0.12, fear by Bane of Agony 0.07, fear by Immolate 0.02
+
+=== rogue vs mage: 120 duels, rogue wins 15%, loses 85%, draws 0%; 34.5 s a duel
+  rogue: 1450 damage a duel (42 a second), 0 healing, 5% health left
+    damage: Eviscerate 470, Deadly Poison 397, Mutilate 287, Melee 172, Melee (off-hand) 93, Shank 18, Kick 8, Gouge 5, Cheap Shot 0
+    casts: Melee 7.3, Melee (off-hand) 7.2, Cheap Shot 2.0, Mutilate 2.0, Shank 1.6, Kidney Shot 1.0, Sap 1.0, Sprint 1.0, Vanish 1.0, Cold Blood 0.6, Eviscerate 0.4, Kick 0.2, Gouge 0.1
+    seconds: controlled 0.0, casting 0.0, gcd 7.7, idle_swinging 5.4, idle_wanding 0.0, idle_far 0.3, idle_oom 0.0, idle_other 20.7, inactive 0.0
+    control taken (s): Frost Nova 10.3, Frostbite 4.6; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Deadly Poison 0.03
+  mage: 4216 damage a duel (122 a second), 0 healing, 58% health left, 17% mana left
+    damage: Frostbolt 1111, Ice Lance 838, Fire Blast 813, Cone of Cold 791, Arcane Explosion 441, Frost Nova 152, Wand 59, Scorch 11
+    casts: Arcane Explosion 1.6, Blink 1.5, Frostbolt 1.5, Frost Nova 1.5, Fire Blast 1.5, Cone of Cold 1.2, Mana Shield 1.0, Ice Lance 0.7, Wand 0.7, Ice Barrier 0.5, Ice Block 0.2, Cold Snap 0.1, Scorch 0.0
+    seconds: controlled 9.1, casting 4.5, gcd 10.8, idle_swinging 0.0, idle_wanding 0.7, idle_far 0.1, idle_oom 0.2, idle_other 6.4, inactive 1.1
+    control taken (s): Sap 10.0, Cheap Shot 5.8, Kidney Shot 5.1, Gouge 0.2; trinket 0.34, interrupted 0.15
+    WASTE control into immunity (a duel): Frostbite (DR) 0.01
+    WASTE own control broken (a duel): Frostbite by Wand 0.29, Frostbite by Ice Lance 0.28, Frost Nova by Fire Blast 0.11, Frost Nova by Wand 0.08, Frost Nova by Frostbolt 0.07, Frost Nova by Cone of Cold 0.03
+
+=== rogue vs shaman: 120 duels, rogue wins 32%, loses 64%, draws 3%; 18.3 s a duel
+  rogue: 3435 damage a duel (188 a second), 0 healing, 5% health left
+    damage: Mutilate 1045, Eviscerate 774, Melee 765, Melee (off-hand) 381, Deadly Poison 269, Riposte 145, Shank 48, Kick 7, Gouge 1
+    casts: Melee 9.1, Melee (off-hand) 9.1, Mutilate 4.2, Shank 1.9, Evasion 1.0, Riposte 1.0, Kidney Shot 0.9, Eviscerate 0.7, Cold Blood 0.5, Kick 0.1, Gouge 0.0
+    seconds: controlled 0.0, casting 0.0, gcd 7.1, idle_swinging 7.7, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.0, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Deadly Poison 0.03
+  shaman: 4033 damage a duel (220 a second), 25 healing, 23% health left, 55% mana left
+    damage: Earth Shock 1053, Lightning Shield 987, Melee 619, Stormstrike 427, Searing Totem 359, Fire Nova 333, Windfury 244, Lightning Bolt 10
+    healing: Lesser Healing Wave 25
+    casts: Melee 4.9, Stormstrike 3.5, Lightning Shield 2.1, Earth Shock 1.6, Fire Nova 1.2, Windfury 1.1, Searing Totem 1.0, Lesser Healing Wave 0.1, Lightning Bolt 0.0
+    seconds: controlled 3.3, casting 0.2, gcd 10.6, idle_swinging 1.7, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 1.5, inactive 0.0
+    control taken (s): Riposte 4.7, Kidney Shot 4.0, Gouge 0.1; trinket 0.17, interrupted 0.10
+##### Subtlety lab
+
+=== rogue vs priest: 120 duels, rogue wins 49%, loses 51%, draws 0%; 31.5 s a duel
+  rogue: 4391 damage a duel (139 a second), 0 healing, 19% health left
+    damage: Eviscerate 1698, Melee 703, Instant Poison 618, Garrote 485, Hemorrhage 415, Melee (off-hand) 360, Ghostly Strike 43, Kick 41, Shank 19, Gouge 9
+    casts: Melee 15.2, Melee (off-hand) 15.2, Hemorrhage 4.1, Shank 2.8, Eviscerate 2.5, Kidney Shot 1.3, Ghostly Strike 1.2, Kick 1.2, Premeditation 1.0, Sap 1.0, Cheap Shot 1.0, Cold Blood 1.0, Garrote 1.0, Gouge 0.2, Sprint 0.0
+    seconds: controlled 0.4, casting 0.0, gcd 15.1, idle_swinging 11.4, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.8, inactive 0.0
+    control taken (s): Psychic Scream 8.1, Blackout 0.3; trinket 1.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.01
+  priest: 3605 damage a duel (114 a second), 42 healing, 9% health left, 62% mana left
+    damage: Shadow Word: Pain 815, Mind Flay 759, Devouring Plague 699, Mind Blast 686, Smite 372, Shadow Word: Death 274
+    healing: Vampiric Embrace 22, Devouring Plague heal 20
+    casts: Power Word: Shield 2.3, Mind Flay 1.5, Smite 1.4, Psychic Scream 1.0, Vampiric Embrace 1.0, Devouring Plague 1.0, Shadow Word: Pain 1.0, Mind Blast 0.9, Shadow Word: Death 0.3
+    seconds: controlled 9.5, casting 9.2, gcd 8.4, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.8, inactive 0.0
+    control taken (s): Sap 10.0, Kidney Shot 5.6, Cheap Shot 3.3, Gouge 0.3; trinket 0.07, interrupted 0.92
+    WASTE own control broken (a duel): fear by Mind Flay 0.01
+
+=== rogue vs warlock: 120 duels, rogue wins 52%, loses 48%, draws 0%; 64.8 s a duel
+  rogue: 7003 damage a duel (108 a second), 0 healing, 12% health left
+    damage: Eviscerate 1920, Melee 1204, Instant Poison 787, Hemorrhage 603, Melee (off-hand) 584, Garrote 549, Melee (pet) 378, Ghostly Strike 377, Melee (off-hand) (pet) 202, Kick 137
+    casts: Melee 22.7, Melee (off-hand) 22.7, Hemorrhage 5.0, Shank 4.7, Kick 3.1, Eviscerate 2.9, Kidney Shot 2.6, Ghostly Strike 2.5, Gouge 1.2, Garrote 1.1, Premeditation 1.0, Sap 1.0, Cheap Shot 1.0, Cold Blood 1.0, Sprint 1.0, Blind 0.8
+    seconds: controlled 18.6, casting 0.0, gcd 22.6, idle_swinging 8.5, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 13.9, inactive 0.0
+    control taken (s): Seduction 17.2, Fear 12.6, Death Coil 3.0; trinket 1.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.68
+  warlock: 3692 damage a duel (57 a second), 2542 healing, 12% health left, 53% mana left
+    damage: Succubus melee 1208, Drain Life 624, Death Coil 539, Corruption 443, Bane of Agony 416, Lash of Pain 307, Immolate 141, Wand 14
+    healing: Create Healthstone 1416, Drain Life 624, Death Coil 502
+    casts: Drain Life 6.0, Fear 1.5, Death Coil 1.0, Create Healthstone 1.0, Corruption 0.9, Bane of Agony 0.8, Immolate 0.3, Life Tap 0.2, Wand 0.2
+    seconds: controlled 24.6, casting 16.1, gcd 4.5, idle_swinging 0.0, idle_wanding 0.8, idle_far 0.3, idle_oom 0.0, idle_other 12.9, inactive 0.0
+    control taken (s): Kidney Shot 11.9, Sap 10.0, Blind 8.5, Cheap Shot 3.8, Gouge 2.4; trinket 0.00, interrupted 2.80
+    WASTE own control broken (a duel): Seduction by Drain Life 1.07, Seduction by Corruption 0.28, fear by Drain Life 0.18, fear by Corruption 0.14, Seduction by Bane of Agony 0.12, fear by Bane of Agony 0.07
+
+=== rogue vs shaman: 120 duels, rogue wins 65%, loses 33%, draws 2%; 17.1 s a duel
+  rogue: 4314 damage a duel (252 a second), 0 healing, 16% health left
+    damage: Eviscerate 1683, Melee 695, Instant Poison 504, Hemorrhage 464, Garrote 340, Melee (off-hand) 339, Ghostly Strike 204, Shank 49, Kick 33, Gouge 2
+    casts: Melee 8.4, Melee (off-hand) 8.4, Hemorrhage 2.9, Shank 2.0, Eviscerate 1.7, Kidney Shot 1.0, Ghostly Strike 1.0, Premeditation 1.0, Evasion 1.0, Cold Blood 1.0, Garrote 0.9, Kick 0.6, Gouge 0.1, Blind 0.0
+    seconds: controlled 0.0, casting 0.0, gcd 9.3, idle_swinging 4.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.2, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.03
+  shaman: 3564 damage a duel (208 a second), 170 healing, 7% health left, 63% mana left
+    damage: Lightning Shield 907, Earth Shock 724, Melee 663, Stormstrike 414, Searing Totem 336, Windfury 316, Fire Nova 200, Lightning Bolt 4
+    healing: Lesser Healing Wave 170
+    casts: Melee 4.9, Stormstrike 3.1, Lightning Shield 2.0, Windfury 1.1, Earth Shock 1.0, Searing Totem 1.0, Fire Nova 0.7, Lesser Healing Wave 0.3, Lightning Bolt 0.0
+    seconds: controlled 4.2, casting 1.3, gcd 8.7, idle_swinging 0.5, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 1.5, inactive 0.0
+    control taken (s): Kidney Shot 4.0, Blind 0.2, Gouge 0.1; trinket 0.04, interrupted 0.43
+
+=== rogue vs warrior: 120 duels, rogue wins 21%, loses 79%, draws 0%; 39.1 s a duel
+  rogue: 3612 damage a duel (92 a second), 0 healing, 6% health left
+    damage: Eviscerate 1259, Melee 598, Instant Poison 461, Garrote 448, Melee (off-hand) 302, Hemorrhage 236, Ghostly Strike 236, Shank 53, Gouge 19, Cheap Shot 0
+    casts: Melee 7.5, Melee (off-hand) 7.5, Shank 2.1, Hemorrhage 1.8, Kidney Shot 1.5, Ghostly Strike 1.4, Eviscerate 1.3, Cheap Shot 1.0, Premeditation 1.0, Sap 1.0, Cold Blood 0.9, Sprint 0.8, Garrote 0.8, Gouge 0.5, Blind 0.5, Vanish 0.0
+    seconds: controlled 0.7, casting 0.0, gcd 10.9, idle_swinging 6.7, idle_wanding 0.0, idle_far 1.8, idle_oom 0.0, idle_other 18.4, inactive 0.0
+    control taken (s): Disarm 5.2, Intercept 0.8, Improved Hamstring 0.3; trinket 0.00, interrupted 0.00
+  warrior: 4471 damage a duel (114 a second), 254 healing, 27% health left
+    damage: Melee 1748, Overpower 979, Execute 704, Mortal Strike 703, Deep Wounds 185, Hamstring 82, Intercept 24, Slam 23, Heroic Strike 22
+    healing: Blood Craze 254
+    casts: Melee 5.7, Hamstring 3.4, Overpower 3.0, Battle Stance 2.1, Berserker Stance 1.9, Mortal Strike 1.4, Bloodrage 1.0, Berserker Rage 1.0, Intercept 0.9, Retaliation 0.8, Defensive Stance 0.8, Disarm 0.8, Execute 0.8, Reckless Swings 0.7, Recklessness 0.5, Piercing Howl 0.5
+    seconds: controlled 9.0, casting 0.0, gcd 11.2, idle_swinging 4.7, idle_wanding 0.0, idle_far 1.8, idle_oom 0.0, idle_other 12.0, inactive 0.0
+    control taken (s): Sap 10.0, Kidney Shot 6.6, Blind 4.6, Cheap Shot 4.0, Gouge 0.8; trinket 1.00, interrupted 0.00
+##### Subtlety src
+
+=== rogue vs priest: 120 duels, rogue wins 19%, loses 81%, draws 0%; 32.7 s a duel
+  rogue: 3993 damage a duel (122 a second), 0 healing, 4% health left
+    damage: Eviscerate 975, Melee 782, Garrote 694, Hemorrhage 617, Melee (off-hand) 403, Instant Poison 278, Ghostly Strike 143, Kick 52, Shank 37, Gouge 13
+    casts: Melee 15.7, Melee (off-hand) 15.7, Hemorrhage 6.2, Shank 2.9, Kidney Shot 1.7, Ghostly Strike 1.7, Eviscerate 1.2, Kick 1.1, Premeditation 1.0, Sap 1.0, Cheap Shot 1.0, Cold Blood 1.0, Garrote 0.9, Gouge 0.3, Sprint 0.0
+    seconds: controlled 0.4, casting 0.0, gcd 16.8, idle_swinging 10.7, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.9, inactive 0.0
+    control taken (s): Psychic Scream 8.2, Blackout 0.5; trinket 1.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.09
+  priest: 4261 damage a duel (130 a second), 168 healing, 18% health left, 62% mana left
+    damage: Mind Flay 1247, Shadow Word: Pain 928, Mind Blast 813, Devouring Plague 732, Shadow Word: Death 290, Smite 250
+    healing: Vampiric Embrace 87, Devouring Plague heal 81
+    casts: Power Word: Shield 2.4, Mind Flay 1.9, Mind Blast 1.1, Psychic Scream 1.0, Vampiric Embrace 1.0, Shadow Word: Pain 1.0, Devouring Plague 1.0, Smite 0.9, Shadow Word: Death 0.3, Inner Fire 0.0
+    seconds: controlled 10.3, casting 9.9, gcd 8.2, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.8, inactive 0.0
+    control taken (s): Sap 10.0, Kidney Shot 6.3, Cheap Shot 3.3, Gouge 0.6; trinket 0.10, interrupted 0.87
+    WASTE own control broken (a duel): fear by Shadow Word: Death 0.01
+
+=== rogue vs warlock: 120 duels, rogue wins 28%, loses 72%, draws 0%; 61.9 s a duel
+  rogue: 6546 damage a duel (106 a second), 0 healing, 4% health left
+    damage: Eviscerate 1349, Melee 1231, Hemorrhage 1044, Garrote 744, Melee (off-hand) 630, Ghostly Strike 385, Instant Poison 357, Melee (pet) 325, Melee (off-hand) (pet) 165, Kick 114
+    casts: Melee 23.0, Melee (off-hand) 23.0, Hemorrhage 8.7, Shank 4.7, Kick 2.7, Ghostly Strike 2.7, Kidney Shot 2.5, Eviscerate 1.5, Cheap Shot 1.1, Gouge 1.1, Sprint 1.0, Cold Blood 1.0, Garrote 1.0, Premeditation 1.0, Sap 1.0, Blind 0.9
+    seconds: controlled 15.0, casting 0.0, gcd 25.1, idle_swinging 8.7, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 11.8, inactive 0.0
+    control taken (s): Seduction 16.5, Fear 12.5, Death Coil 3.0; trinket 1.00, interrupted 0.00
+    WASTE own control broken (a duel): Gouge by Garrote 0.76
+  warlock: 4052 damage a duel (65 a second), 2542 healing, 20% health left, 55% mana left
+    damage: Succubus melee 1265, Bane of Agony 727, Drain Life 620, Corruption 552, Death Coil 534, Lash of Pain 289, Immolate 45, Wand 20
+    healing: Create Healthstone 1416, Drain Life 620, Death Coil 506
+    casts: Drain Life 5.7, Fear 1.4, Death Coil 1.0, Create Healthstone 1.0, Corruption 0.9, Bane of Agony 0.9, Wand 0.2, Immolate 0.1, Life Tap 0.1
+    seconds: controlled 23.7, casting 15.9, gcd 4.3, idle_swinging 0.0, idle_wanding 1.8, idle_far 0.3, idle_oom 0.0, idle_other 10.4, inactive 0.0
+    control taken (s): Kidney Shot 11.4, Sap 10.0, Blind 8.7, Cheap Shot 4.3, Gouge 2.8; trinket 0.00, interrupted 2.45
+    WASTE own control broken (a duel): Seduction by Bane of Agony 0.57, Seduction by Drain Life 0.37, fear by Drain Life 0.23, Seduction by Corruption 0.17, fear by Wand 0.03, fear by Bane of Agony 0.03
+
+=== rogue vs shaman: 120 duels, rogue wins 45%, loses 54%, draws 1%; 17.3 s a duel
+  rogue: 3693 damage a duel (214 a second), 0 healing, 7% health left
+    damage: Eviscerate 1054, Hemorrhage 935, Melee 658, Melee (off-hand) 332, Garrote 250, Instant Poison 226, Ghostly Strike 181, Shank 46, Kick 10, Gouge 1
+    casts: Melee 8.1, Melee (off-hand) 8.1, Hemorrhage 6.1, Shank 1.7, Ghostly Strike 1.0, Premeditation 1.0, Kidney Shot 1.0, Evasion 1.0, Eviscerate 0.9, Garrote 0.7, Cold Blood 0.7, Kick 0.1, Blind 0.1, Gouge 0.0
+    seconds: controlled 0.0, casting 0.0, gcd 10.6, idle_swinging 2.7, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.4, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+  shaman: 3961 damage a duel (229 a second), 24 healing, 18% health left, 61% mana left
+    damage: Earth Shock 1028, Lightning Shield 880, Melee 696, Stormstrike 532, Searing Totem 330, Windfury 310, Fire Nova 167, Lightning Bolt 18
+    healing: Lesser Healing Wave 24
+    casts: Melee 5.0, Stormstrike 4.0, Lightning Shield 2.0, Earth Shock 1.5, Windfury 1.3, Searing Totem 1.0, Fire Nova 0.6, Lesser Healing Wave 0.0, Lightning Bolt 0.0
+    seconds: controlled 4.5, casting 0.3, gcd 9.8, idle_swinging 0.3, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 1.5, inactive 0.0
+    control taken (s): Kidney Shot 4.1, Blind 0.5, Gouge 0.1; trinket 0.01, interrupted 0.13
+
+=== rogue vs warrior: 120 duels, rogue wins 24%, loses 76%, draws 0%; 42.6 s a duel
+  rogue: 3554 damage a duel (83 a second), 0 healing, 7% health left
+    damage: Melee 691, Garrote 672, Eviscerate 660, Hemorrhage 567, Melee (off-hand) 345, Ghostly Strike 287, Instant Poison 267, Shank 52, Gouge 12, Cheap Shot 0
+    casts: Melee 8.6, Melee (off-hand) 8.6, Hemorrhage 4.1, Shank 2.0, Kidney Shot 1.6, Ghostly Strike 1.5, Cheap Shot 1.0, Premeditation 1.0, Sap 1.0, Sprint 0.8, Garrote 0.8, Eviscerate 0.6, Cold Blood 0.5, Blind 0.4, Gouge 0.3, Vanish 0.0
+    seconds: controlled 1.0, casting 0.0, gcd 12.4, idle_swinging 7.0, idle_wanding 0.0, idle_far 4.8, idle_oom 0.0, idle_other 16.7, inactive 0.0
+    control taken (s): Disarm 5.1, Intercept 1.2, Improved Hamstring 0.5; trinket 0.00, interrupted 0.00
+  warrior: 4470 damage a duel (105 a second), 266 healing, 30% health left
+    damage: Melee 1810, Overpower 982, Execute 742, Mortal Strike 548, Deep Wounds 202, Hamstring 88, Intercept 43, Slam 39, Heroic Strike 16
+    healing: Blood Craze 266
+    casts: Melee 5.8, Hamstring 4.1, Overpower 2.9, Battle Stance 2.4, Berserker Stance 2.2, Intercept 1.4, Mortal Strike 1.1, Bloodrage 1.0, Berserker Rage 1.0, Retaliation 0.9, Defensive Stance 0.8, Disarm 0.8, Execute 0.8, Reckless Swings 0.7, Recklessness 0.5, Piercing Howl 0.5
+    seconds: controlled 9.5, casting 0.0, gcd 11.6, idle_swinging 4.7, idle_wanding 0.0, idle_far 4.8, idle_oom 0.0, idle_other 11.5, inactive 0.0
+    control taken (s): Sap 10.0, Kidney Shot 7.6, Cheap Shot 4.0, Blind 3.6, Gouge 0.6; trinket 0.97, interrupted 0.00
+##### Combat lab
+
+=== rogue vs rogue: 120 duels, rogue wins 52%, loses 48%, draws 0%; 32.5 s a duel
+  rogue: 3822 damage a duel (117 a second), 0 healing, 19% health left
+    damage: Eviscerate 1176, Sinister Strike 885, Melee 722, Melee (off-hand) 529, Ghostly Strike 226, Instant Poison 155, Shank 70, Riposte 60, Cheap Shot 0
+    casts: Melee 7.0, Melee (off-hand) 7.0, Sinister Strike 4.2, Eviscerate 2.4, Kidney Shot 1.2, Ghostly Strike 1.2, Cheap Shot 1.1, Shank 1.1, Adrenaline Rush 1.0, Blade Flurry 1.0, Evasion 0.9, Premeditation 0.8, Riposte 0.6, Blind 0.6, Vanish 0.6, Sap 0.5
+    seconds: controlled 12.0, casting 0.0, gcd 12.2, idle_swinging 1.9, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 5.6, inactive 0.0
+    control taken (s): Blind 5.5, Sap 5.0, Kidney Shot 4.3, Cheap Shot 4.2, Riposte 1.4; trinket 0.00, interrupted 0.00
+  rogue: 3669 damage a duel (113 a second), 0 healing, 17% health left
+    damage: Eviscerate 1170, Sinister Strike 831, Melee 671, Melee (off-hand) 501, Ghostly Strike 216, Instant Poison 134, Riposte 83, Shank 63, Cheap Shot 0
+    casts: Melee 7.0, Melee (off-hand) 7.0, Sinister Strike 4.0, Eviscerate 2.5, Kidney Shot 1.2, Ghostly Strike 1.2, Cheap Shot 1.1, Shank 1.0, Adrenaline Rush 1.0, Blade Flurry 0.9, Evasion 0.9, Premeditation 0.8, Riposte 0.6, Blind 0.6, Vanish 0.6, Sap 0.5
+    seconds: controlled 12.4, casting 0.0, gcd 12.0, idle_swinging 1.9, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 5.4, inactive 0.0
+    control taken (s): Blind 5.9, Sap 5.0, Kidney Shot 4.7, Cheap Shot 4.2, Riposte 1.1; trinket 0.00, interrupted 0.00
+
+=== rogue vs priest: 120 duels, rogue wins 43%, loses 57%, draws 0%; 36.1 s a duel
+  rogue: 4417 damage a duel (123 a second), 0 healing, 17% health left
+    damage: Sinister Strike 1333, Eviscerate 997, Melee 870, Melee (off-hand) 700, Instant Poison 271, Shank 137, Kick 60, Gouge 48, Cheap Shot 0
+    casts: Melee 12.5, Melee (off-hand) 12.5, Sinister Strike 9.3, Shank 3.1, Eviscerate 1.6, Kick 1.6, Kidney Shot 1.5, Gouge 1.0, Premeditation 1.0, Sap 1.0, Adrenaline Rush 1.0, Cheap Shot 1.0, Blade Flurry 1.0, Sprint 0.1
+    seconds: controlled 0.7, casting 0.0, gcd 20.5, idle_swinging 8.4, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 5.4, inactive 0.0
+    control taken (s): Psychic Scream 10.2, Blackout 0.3; trinket 1.00, interrupted 0.00
+  priest: 3620 damage a duel (100 a second), 149 healing, 11% health left, 62% mana left
+    damage: Shadow Word: Pain 1052, Devouring Plague 864, Mind Blast 580, Mind Flay 491, Smite 352, Shadow Word: Death 218, Wand 62
+    healing: Devouring Plague heal 83, Vampiric Embrace 66
+    casts: Power Word: Shield 2.6, Smite 1.3, Psychic Scream 1.3, Mind Flay 1.1, Vampiric Embrace 1.0, Devouring Plague 1.0, Shadow Word: Pain 1.0, Mind Blast 0.8, Wand 0.7, Shadow Word: Death 0.2, Inner Fire 0.0
+    seconds: controlled 13.5, casting 9.6, gcd 7.8, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.8, inactive 0.0
+    control taken (s): Sap 10.0, Kidney Shot 5.9, Cheap Shot 3.3, Gouge 1.8, Improved Kick 1.2; trinket 0.07, interrupted 1.32
+    WASTE own control broken (a duel): fear by Devouring Plague 0.04, fear by Shadow Word: Pain 0.03, fear by Mind Flay 0.02, fear by Shadow Word: Death 0.01
+
+=== rogue vs shaman: 120 duels, rogue wins 76%, loses 22%, draws 2%; 16.6 s a duel
+  rogue: 4521 damage a duel (272 a second), 0 healing, 20% health left
+    damage: Sinister Strike 1346, Eviscerate 1191, Melee 782, Melee (off-hand) 550, Instant Poison 204, Ghostly Strike 185, Riposte 154, Shank 82, Kick 24, Gouge 3
+    casts: Melee 6.4, Melee (off-hand) 6.4, Sinister Strike 5.6, Shank 1.4, Eviscerate 1.3, Premeditation 1.0, Adrenaline Rush 1.0, Blade Flurry 1.0, Ghostly Strike 1.0, Evasion 1.0, Kidney Shot 1.0, Riposte 0.7, Kick 0.4, Blind 0.1, Gouge 0.1
+    seconds: controlled 0.0, casting 0.0, gcd 11.5, idle_swinging 1.1, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.4, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+  shaman: 3332 damage a duel (200 a second), 72 healing, 3% health left, 61% mana left
+    damage: Earth Shock 1011, Lightning Shield 816, Melee 421, Searing Totem 318, Stormstrike 305, Fire Nova 260, Windfury 202
+    healing: Lesser Healing Wave 72
+    casts: Melee 4.4, Stormstrike 2.6, Lightning Shield 1.9, Earth Shock 1.5, Searing Totem 1.0, Fire Nova 1.0, Windfury 0.8, Lesser Healing Wave 0.1
+    seconds: controlled 3.8, casting 0.6, gcd 8.9, idle_swinging 1.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 1.5, inactive 0.0
+    control taken (s): Kidney Shot 4.3, Riposte 3.6, Blind 0.8, Improved Kick 0.2, Gouge 0.2; trinket 0.30, interrupted 0.33
+
+=== rogue vs warrior: 120 duels, rogue wins 39%, loses 61%, draws 0%; 45.3 s a duel
+  rogue: 4100 damage a duel (91 a second), 0 healing, 12% health left
+    damage: Sinister Strike 1004, Eviscerate 818, Melee 802, Melee (off-hand) 611, Ghostly Strike 286, Instant Poison 277, Riposte 162, Shank 99, Gouge 41, Cheap Shot 0
+    casts: Melee 7.0, Melee (off-hand) 7.0, Sinister Strike 4.8, Shank 2.0, Ghostly Strike 1.6, Kidney Shot 1.6, Eviscerate 1.1, Premeditation 1.0, Sap 1.0, Adrenaline Rush 1.0, Cheap Shot 1.0, Blade Flurry 1.0, Sprint 1.0, Blind 0.9, Gouge 0.9, Riposte 0.8
+    seconds: controlled 0.6, casting 0.0, gcd 15.6, idle_swinging 4.5, idle_wanding 0.0, idle_far 1.5, idle_oom 0.0, idle_other 22.0, inactive 0.0
+    control taken (s): Disarm 2.9, Intercept 0.7, Improved Hamstring 0.4; trinket 0.00, interrupted 0.00
+  warrior: 4055 damage a duel (90 a second), 272 healing, 21% health left
+    damage: Melee 1561, Overpower 1149, Mortal Strike 540, Execute 476, Deep Wounds 224, Hamstring 75, Intercept 22, Heroic Strike 8
+    healing: Blood Craze 272
+    casts: Melee 5.9, Hamstring 4.3, Overpower 3.3, Battle Stance 2.1, Berserker Stance 1.8, Mortal Strike 1.2, Bloodrage 1.0, Berserker Rage 1.0, Retaliation 1.0, Intercept 0.8, Piercing Howl 0.8, Defensive Stance 0.7, Disarm 0.7, Execute 0.6, Reckless Swings 0.6, Recklessness 0.5
+    seconds: controlled 14.5, casting 0.0, gcd 11.5, idle_swinging 5.8, idle_wanding 0.0, idle_far 1.5, idle_oom 0.0, idle_other 11.5, inactive 0.0
+    control taken (s): Sap 10.0, Blind 9.2, Kidney Shot 7.0, Riposte 4.1, Cheap Shot 3.9, Gouge 1.5; trinket 0.98, interrupted 0.00
+##### Combat src
+
+=== rogue vs rogue: 120 duels, rogue wins 49%, loses 51%, draws 0%; 34.1 s a duel
+  rogue: 3567 damage a duel (105 a second), 0 healing, 22% health left
+    damage: Sinister Strike 1440, Eviscerate 664, Melee 578, Melee (off-hand) 407, Riposte 180, Instant Poison 145, Shank 77, Hack and Slash 76, Cheap Shot 0
+    casts: Sinister Strike 7.3, Melee 6.8, Melee (off-hand) 6.8, Eviscerate 1.7, Shank 1.4, Riposte 1.2, Adrenaline Rush 1.0, Cheap Shot 1.0, Blade Flurry 0.9, Evasion 0.9, Kidney Shot 0.9, Hack and Slash 0.6, Sap 0.5, Blind 0.5, Vanish 0.5
+    seconds: controlled 11.3, casting 0.0, gcd 13.5, idle_swinging 1.8, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 6.7, inactive 0.0
+    control taken (s): Blind 5.2, Sap 5.0, Cheap Shot 4.0, Riposte 2.6, Kidney Shot 2.6; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Blind by Hack and Slash 0.03, Sap by Hack and Slash 0.02
+  rogue: 3536 damage a duel (104 a second), 0 healing, 21% health left
+    damage: Sinister Strike 1371, Eviscerate 713, Melee 576, Melee (off-hand) 436, Riposte 144, Instant Poison 142, Hack and Slash 80, Shank 73, Cheap Shot 0
+    casts: Sinister Strike 7.2, Melee 6.7, Melee (off-hand) 6.7, Eviscerate 1.5, Shank 1.3, Riposte 1.0, Cheap Shot 1.0, Adrenaline Rush 1.0, Blade Flurry 1.0, Kidney Shot 0.9, Evasion 0.9, Hack and Slash 0.7, Blind 0.5, Vanish 0.5, Sap 0.5
+    seconds: controlled 10.8, casting 0.0, gcd 13.2, idle_swinging 2.2, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 7.1, inactive 0.0
+    control taken (s): Sap 5.0, Blind 4.8, Cheap Shot 3.8, Riposte 3.1, Kidney Shot 2.6; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Blind by Hack and Slash 0.02, Sap by Hack and Slash 0.01
+
+=== rogue vs priest: 120 duels, rogue wins 58%, loses 42%, draws 0%; 35.0 s a duel
+  rogue: 4599 damage a duel (132 a second), 0 healing, 23% health left
+    damage: Sinister Strike 1362, Eviscerate 1205, Melee 788, Melee (off-hand) 643, Instant Poison 292, Hack and Slash 137, Kick 69, Shank 59, Gouge 45, Cheap Shot 0
+    casts: Melee 11.1, Melee (off-hand) 11.1, Sinister Strike 9.3, Shank 3.3, Hack and Slash 1.7, Eviscerate 1.7, Kick 1.3, Kidney Shot 1.2, Sap 1.0, Adrenaline Rush 1.0, Cheap Shot 1.0, Blade Flurry 1.0, Gouge 1.0, Sprint 0.0
+    seconds: controlled 0.5, casting 0.0, gcd 20.0, idle_swinging 5.3, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 8.1, inactive 0.0
+    control taken (s): Psychic Scream 8.7, Blackout 0.4; trinket 1.00, interrupted 0.00
+    WASTE own control broken (a duel): Sap by Hack and Slash 0.03
+  priest: 3349 damage a duel (96 a second), 155 healing, 9% health left, 69% mana left
+    damage: Shadow Word: Pain 894, Devouring Plague 720, Mind Flay 709, Mind Blast 655, Shadow Word: Death 183, Wand 115, Smite 73
+    healing: Devouring Plague heal 87, Vampiric Embrace 68
+    casts: Power Word: Shield 2.4, Mind Flay 1.5, Wand 1.2, Psychic Scream 1.1, Vampiric Embrace 1.0, Devouring Plague 1.0, Shadow Word: Pain 1.0, Mind Blast 0.9, Smite 0.3, Shadow Word: Death 0.2, Inner Fire 0.0
+    seconds: controlled 14.7, casting 7.0, gcd 7.6, idle_swinging 0.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 4.0, inactive 0.0
+    control taken (s): Sap 10.0, Kidney Shot 4.5, Cheap Shot 3.3, Gouge 2.5, Improved Kick 2.1; trinket 0.05, interrupted 1.14
+    WASTE own control broken (a duel): fear by Shadow Word: Pain 0.03, fear by Shadow Word: Death 0.01, fear by Devouring Plague 0.01
+
+=== rogue vs shaman: 120 duels, rogue wins 52%, loses 47%, draws 2%; 16.7 s a duel
+  rogue: 3928 damage a duel (236 a second), 0 healing, 10% health left
+    damage: Sinister Strike 1670, Melee 757, Melee (off-hand) 565, Eviscerate 324, Instant Poison 217, Riposte 190, Hack and Slash 92, Shank 90, Kick 20, Gouge 2
+    casts: Sinister Strike 7.4, Melee 6.4, Melee (off-hand) 6.4, Shank 1.6, Adrenaline Rush 1.0, Blade Flurry 1.0, Evasion 1.0, Kidney Shot 0.9, Riposte 0.9, Hack and Slash 0.9, Eviscerate 0.5, Kick 0.4, Gouge 0.1, Blind 0.0
+    seconds: controlled 0.0, casting 0.0, gcd 11.7, idle_swinging 1.0, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 3.3, inactive 0.0
+    control taken (s): none; trinket 0.00, interrupted 0.00
+  shaman: 3819 damage a duel (229 a second), 42 healing, 14% health left, 57% mana left
+    damage: Earth Shock 1161, Lightning Shield 803, Melee 557, Stormstrike 436, Fire Nova 329, Searing Totem 319, Windfury 214
+    healing: Lesser Healing Wave 42
+    casts: Melee 4.9, Stormstrike 3.2, Lightning Shield 1.8, Earth Shock 1.7, Fire Nova 1.2, Searing Totem 1.0, Windfury 0.9, Lesser Healing Wave 0.1
+    seconds: controlled 0.5, casting 0.5, gcd 10.5, idle_swinging 2.7, idle_wanding 0.0, idle_far 0.0, idle_oom 0.0, idle_other 1.5, inactive 0.0
+    control taken (s): Riposte 4.4, Kidney Shot 4.1, Improved Kick 0.6, Blind 0.3, Gouge 0.2; trinket 0.82, interrupted 0.28
+
+=== rogue vs warrior: 120 duels, rogue wins 35%, loses 65%, draws 0%; 47.0 s a duel
+  rogue: 4004 damage a duel (85 a second), 0 healing, 12% health left
+    damage: Sinister Strike 1456, Melee 743, Melee (off-hand) 585, Eviscerate 516, Instant Poison 250, Riposte 168, Shank 129, Hack and Slash 117, Gouge 39, Cheap Shot 0
+    casts: Melee 6.6, Melee (off-hand) 6.6, Sinister Strike 6.5, Shank 2.3, Kidney Shot 1.4, Sap 1.0, Adrenaline Rush 1.0, Cheap Shot 1.0, Blade Flurry 1.0, Sprint 0.9, Hack and Slash 0.9, Blind 0.9, Riposte 0.8, Gouge 0.8, Eviscerate 0.6
+    seconds: controlled 0.7, casting 0.0, gcd 15.2, idle_swinging 4.6, idle_wanding 0.0, idle_far 1.9, idle_oom 0.0, idle_other 23.7, inactive 0.0
+    control taken (s): Disarm 4.2, Intercept 0.9, Improved Hamstring 0.3; trinket 0.00, interrupted 0.00
+    WASTE own control broken (a duel): Sap by Hack and Slash 0.03
+  warrior: 4107 damage a duel (87 a second), 278 healing, 24% health left
+    damage: Melee 1798, Overpower 753, Mortal Strike 742, Execute 464, Deep Wounds 208, Hamstring 93, Intercept 32, Heroic Strike 8, Slam 8, Rend 1
+    healing: Blood Craze 278
+    casts: Melee 5.7, Hamstring 4.5, Overpower 2.2, Battle Stance 2.2, Berserker Stance 2.0, Mortal Strike 1.5, Bloodrage 1.0, Berserker Rage 1.0, Retaliation 1.0, Piercing Howl 0.9, Intercept 0.9, Recklessness 0.7, Defensive Stance 0.7, Disarm 0.7, Execute 0.5, Reckless Swings 0.4
+    seconds: controlled 15.4, casting 0.0, gcd 11.6, idle_swinging 6.0, idle_wanding 0.0, idle_far 1.9, idle_oom 0.0, idle_other 11.7, inactive 0.0
+    control taken (s): Sap 10.0, Blind 8.8, Kidney Shot 5.2, Riposte 4.2, Cheap Shot 3.9, Gouge 1.9; trinket 0.96, interrupted 0.00
+done

@@ -82,6 +82,142 @@
      "split_note": "They split on the second tree: Fire (Pyroblast, Impact) against Frost (Ice Block, Shatter)."
     }
    }
+  },
+  "rogue": {
+   "checked": "2026-12-07",
+   "client": "1.60.1.71309",
+   "changed_on": "2026-12-04",
+   "hotfixes": [
+    "2026-12-01 and 2026-12-03 (rogue): Shadow Focus and Relentless Strikes fixes.",
+    "2026-12-04 (rogue tuning): Mutilate (100% weapon damage and 44 a weapon, +50% on poisoned targets); Hemorrhage (145% weapon damage, 210% with a dagger, bleed bonus 40%); Aggression 10/20/30%; Dual Wield Specialization 50/100%; Boot Knife's Shank also takes 10 Energy off the next finisher; Eviscerate, Garrote (+17%), Rupture, Instant Poison (+20%) and Deadly Poison (+33%) up."
+   ],
+   "hotfix_verdict": "Every source but Forever Battlegrounds and Wowhead's Standard PvP page was written before the 2026-12-04 tuning, which changed talents these builds choose between (Mutilate, Hemorrhage, Aggression, Dual Wield Specialization, Boot Knife): their builds are marked, and kept until sources written after the change exist.",
+   "lab_caveat": "The duel lab still plays the rogue's numbers from before the 2026-12-04 tuning; they come in with the December re-pin.",
+   "common_reasons": [
+    {"talents": ["Heightened Senses"], "why": "Sees stealthed rogues and druids sooner, and 4% fewer spell and ranged hits land.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Vigor"], "why": "10 more maximum Energy: a bigger opener.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Lethality"], "why": "Harder crits from the builders.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Coup de Grace"], "why": "A harder Eviscerate (and Death Mark).", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Expose Armor"], "why": "On the way to the deeper Assassination talents; Expose Armor with 5 Combo Points refunds 2.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Efficient Strikes"], "why": "Cheaper Sinister Strike and Hemorrhage.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Camouflage"], "why": "Faster in Stealth, and Stealth back sooner.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Dirty Tricks", "Quick Getaway"], "why": "Half-price Sap and Blind; two Saps at once and a burst of speed after a Sap.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Elusiveness"], "why": "Vanish and Blind 90 seconds sooner.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Ruthlessness", "Relentless Strikes"], "why": "Finishers give back a Combo Point or Energy: the next finisher comes sooner.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Setup"], "why": "A Combo Point when you dodge or resist.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Precision"], "why": "Hit, so openers and control land.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Kick"], "why": "Kick also silences for 2 seconds.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Lightning Reflexes"], "why": "5% more dodge.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Boot Knife"], "why": "Shank adds 2 Combo Points (since 2026-12-04 at 20% a rank, and the next finisher costs 10 less Energy).", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Composure"], "why": "Opening from full Energy makes Cheap Shot cheaper.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Slice and Dice"], "why": "A longer Slice and Dice.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Hack and Slash", "Weapon Expertise"], "why": "A bonus for the weapon type, and fewer dodged and parried strikes.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Flash of Steel"], "why": "Shank gives more Energy, more often.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Serrated Blades", "Blood Splatter"], "why": "Armor penetration, and longer, harder Rupture and Garrote.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Poisons"], "why": "Poisons land more often and last longer.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Puncturing Wounds"], "why": "More crit on Backstab and Mutilate, and Backstab can add a Combo Point.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Remorseless Attacks"], "why": "A crit bonus after a kill.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Vile Poisons"], "why": "Harder poisons that resist dispels.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Riposte", "Deflection"], "why": "More parries, and after one a strike that disarms a melee attacker.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Master of Deception"], "why": "Harder to spot in Stealth.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Opportunity"], "why": "More damage on Backstab, Garrote, Ambush and Mutilate.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Dirty Deeds"], "why": "Cheaper Cheap Shot and Garrote, and Garrote from the front.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Premeditation"], "why": "2 Combo Points before the first strike.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Deflection"], "why": "6% more parry.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Riposte"], "why": "After a parry, a strike that disarms the attacker for 6 seconds.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Endurance"], "why": "Sprint and Evasion come back 60% sooner.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Improved Sprint"], "why": "Sprint removes slows and roots.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Blood Splatter"], "why": "Longer Rupture and Garrote.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Serrated Blades"], "why": "Ignores 9% of the target's armor, and a harder Rupture.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Dirty Tricks"], "why": "Half-price Sap and Blind.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Quick Getaway"], "why": "Sap takes a second target, and a burst of speed after it.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Cold Blood"], "why": "A sure crit on the next Sinister Strike, Backstab, Ambush, Eviscerate or Mutilate.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Weapon Expertise"], "why": "2% fewer dodged and parried attacks.", "sources": ["ours, from its tooltip"]},
+    {"talents": ["Ruthlessness"], "why": "A 60% chance that a finisher adds a Combo Point.", "sources": ["ours, from its tooltip"]}
+   ],
+   "index_note": "The Backstab builds have their own page: they take no Hemorrhage, Subtlety's signature spell, and split their points between Assassination and Subtlety.",
+   "not_read": [
+    "RankedBoost: no Assassination or Combat PvP page (404); its Assassination build is a card on the class's builds page.",
+    "Elitist Gaming: a seller, not read.",
+    "Reddit and aotc.gg: closed to our tools."
+   ],
+   "sources": [
+    {"id": "wfb-assassination", "spec": "Assassination", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/rogue", "kind": "fan", "date": "2026-09-17", "counted": true, "for": "Cold Blood and Mutilate burst for battlegrounds", "link": "https://talentsforever.com/rogue/60/30530020251051231-30203322102--12"},
+    {"id": "rankedboost-assassination", "spec": "Assassination", "name": "RankedBoost", "url": "https://rankedboost.com/world-of-warcraft/forever/build/rogue/", "kind": "aggregator", "date": "undated", "counted": true, "copy_of": "wfb-assassination", "note": "a card on the class's builds page (its Assassination PvP page is missing); the card shows ranks, not names, and they match WoWForeverBuilds' build rank for rank", "link": "https://talentsforever.com/rogue/60/30530020251051231-30203322102--12"},
+    {"id": "wowhead-mutilate", "spec": "Assassination", "name": "Wowhead (Warstry)", "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/talent-builds-pve-dps", "kind": "guide", "date": "2026-11-24", "counted": true, "section": "Mutilate PVP", "link": "https://talentsforever.com/rogue/60/30520021251301231-3203-0250300011-12"},
+    {"id": "fbg-assassination", "spec": "Assassination", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/assassination/", "kind": "guide", "date": "2026-12-04", "counted": true, "for": "battleground burst: Cold Blood and Mutilate", "link": "https://talentsforever.com/rogue/60/30530020251051231-3020332212--12"},
+    {"id": "fbg-assassination-venom", "spec": "Assassination", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/assassination/", "kind": "guide", "date": "2026-12-04", "counted": false, "variant": "long fights (Venom)", "link": "https://talentsforever.com/rogue/60/30530020251551231-30203302--12"},
+    {"id": "mobalytics-mutilate", "spec": "Assassination", "name": "Mobalytics (Perplexity)", "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide", "kind": "guide", "date": "2026-11-23", "counted": true, "section": "Mutilate Standard", "link": "https://talentsforever.com/rogue/60/30530020201451231-3203002-0152001-12"},
+    {"id": "wfb-combat", "spec": "Combat", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/rogue", "kind": "fan", "date": "2026-09-17", "counted": true, "for": "Adrenaline Rush with swords, for battlegrounds and world PvP", "link": "https://talentsforever.com/rogue/60/305200102-3200332210212321551--12"},
+    {"id": "fbg-combat", "spec": "Combat", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/combat/", "kind": "guide", "date": "2026-12-04", "counted": true, "for": "battlegrounds: Adrenaline Rush, Endurance", "link": "https://talentsforever.com/rogue/60/30530020201-3200332210210321541--12"},
+    {"id": "fbg-combat-flag", "spec": "Combat", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/combat/", "kind": "guide", "date": "2026-12-04", "counted": false, "variant": "flag runner (dodge and escape)", "link": "https://talentsforever.com/rogue/60/305300002-3250332210210021551--12"},
+    {"id": "skillcapped-subtlety", "spec": "Subtlety", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/subtlety-rogue-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": true, "note": "no author named; tagged for battlegrounds and duels", "link": "https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12"},
+    {"id": "mobalytics-hemorrhage", "spec": "Subtlety", "name": "Mobalytics (Perplexity)", "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide", "kind": "guide", "date": "2026-11-23", "counted": true, "copy_of": "skillcapped-subtlety", "section": "Hemorrhage Standard", "link": "https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12"},
+    {"id": "wfb-subtlety", "spec": "Subtlety", "name": "WoWForeverBuilds", "url": "https://wowforeverbuilds.com/pvp/rogue", "kind": "fan", "date": "2026-09-17", "counted": true, "for": "Hemorrhage, Preparation and Cold Blood with control", "link": "https://talentsforever.com/rogue/60/30530020201-31-302230231321021141-12"},
+    {"id": "rankedboost-subtlety", "spec": "Subtlety", "name": "RankedBoost", "url": "https://rankedboost.com/world-of-warcraft/forever/build/rogue/subtlety-pvp/", "kind": "aggregator", "date": "2026-11-28", "counted": true, "note": "talents listed, no calculator link (the link here is ours, from its list)", "link": "https://talentsforever.com/rogue/60/005-30500322002-3322032313210211-12"},
+    {"id": "fbg-subtlety", "spec": "Subtlety", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/subtlety/", "kind": "guide", "date": "2026-12-04", "counted": true, "for": "stealth hunter: Premeditation, Preparation", "link": "https://talentsforever.com/rogue/60/30530020201--035233231321221101-12"},
+    {"id": "fbg-subtlety-bleed", "spec": "Subtlety", "name": "Forever Battlegrounds (Rag)", "url": "https://foreverbattlegrounds.com/classes/rogue/subtlety/", "kind": "guide", "date": "2026-12-04", "counted": false, "variant": "bleed pressure (Hemorrhage, Death Mark)", "link": "https://talentsforever.com/rogue/60/30530021201--035203231321011151-12"},
+    {"id": "damagemeters-subtlety", "spec": "Subtlety", "name": "DamageMeters", "url": "https://damagemeters.com/forever/builds/rogue/60-pvp", "kind": "optimizer", "date": "2026-12-04", "counted": false, "split": "-", "for": "\"Death Mark Prep\": Cold Blood, Preparation, Death Mark", "why_not": "an optimizer (a model, like our duel lab)"},
+    {"id": "lfcarry-subtlety", "spec": "Subtlety", "name": "LFCarry", "url": "https://lfcarry.com/guides/wow-forever-rogue-pvp", "kind": "seller", "date": "2026-11-21", "counted": false, "split": "-", "why_not": "a seller"},
+    {"id": "wowhead-standard", "spec": "Hybrid Assassination/Subtlety", "name": "Wowhead (Warstry)", "url": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/talent-builds-pve-dps", "kind": "guide", "date": "2026-12-05", "counted": true, "section": "Standard PvP", "note": "one build posted on all three rogue spec pages, counted once; the Subtlety page was updated 2026-12-05, the other two 2026-11-24, and the page does not say whether the build changed", "link": "https://talentsforever.com/rogue/60/32501020201-3203002202-023213231020101-12"},
+    {"id": "mobalytics-backstab", "spec": "Hybrid Assassination/Subtlety", "name": "Mobalytics (Perplexity)", "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide", "kind": "guide", "date": "2026-11-23", "counted": true, "section": "Backstab Standard", "link": "https://talentsforever.com/rogue/60/31502020201-3203002202-023213231020101-12"},
+    {"id": "skillcapped-backstab", "spec": "Hybrid Assassination/Subtlety", "name": "Skill-Capped", "url": "https://www.skill-capped.com/wowarticles/forever/guides/subtlety-rogue-pvp-guide/talents/", "kind": "specialist", "date": "2026-11-19", "counted": true, "for": "battlegrounds: more utility and more Combat; weaker in duels and damage, by its own account", "link": "https://talentsforever.com/rogue/60/305020202-32030022-033213231020221-12"},
+    {"id": "mobalytics-backstab-bg", "spec": "Hybrid Assassination/Subtlety", "name": "Mobalytics (Perplexity)", "url": "https://mobalytics.gg/wow-forever/classes/rogue-pvp-guide", "kind": "guide", "date": "2026-11-23", "counted": true, "copy_of": "skillcapped-backstab", "section": "Backstab BG", "link": "https://talentsforever.com/rogue/60/305020202-32030022-033213231020221-12"}
+   ],
+   "specs": {
+    "Assassination": {
+     "lab_cause": "more combo points. The lab's build takes Puncturing Wounds (Mutilate crits more, so Seal Fate adds more), Setup, Premeditation and Initiative; it finishes with Eviscerate 1.5 to 2.3 times a duel against 0.4 to 1.5, for 1.2 to 2.6 times the Eviscerate damage. The Forever Battlegrounds build puts those points into Endurance and Improved Sprint, Riposte and Deflection, Precision and Composure: escapes and defense, which an open duel values least. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/rogue-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)",
+     "reasons": [
+      {"talents": ["Mutilate", "Venom"], "why": "The burst: both daggers strike for 2 Combo Points, harder on a poisoned target; Venom is its prerequisite and adds a poison window after Shank.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds", "Wowhead (Warstry)"], "changed": "Mutilate's numbers rose on 2026-12-04 (100% weapon damage and 44 a weapon, from 90% and 36; +50% on a poisoned target, from +20%)."},
+      {"talents": ["Cold Blood"], "why": "A sure crit on the next Mutilate, Ambush or Eviscerate: the kill window.", "sources": ["Forever Battlegrounds (Rag)", "Wowhead (Warstry)"]},
+      {"talents": ["Seal Fate", "Malice", "Lethality"], "why": "Crit, harder crits and an extra Combo Point on a crit: kills come in short windows, not over time.", "sources": ["Forever Battlegrounds (Rag)", "Mobalytics (Perplexity)", "Wowhead (Warstry)"]},
+      {"talents": ["Improved Kidney Shot"], "why": "More damage while the target is stunned.", "sources": ["Forever Battlegrounds (Rag)"]},
+      {"talents": ["Relentless Strikes", "Improved Poisons"], "why": "Energy back on finishers, and poisons that land more often.", "sources": ["Forever Battlegrounds (Rag)"]},
+      {"talents": ["Endurance", "Improved Sprint"], "why": "Sprint and Evasion come back sooner, and Sprint removes slows: the way out.", "sources": ["Forever Battlegrounds (Rag)", "Mobalytics (Perplexity)"]},
+      {"talents": ["Composure"], "why": "Opening from full Energy makes Cheap Shot cheaper.", "sources": ["Forever Battlegrounds (Rag)"]},
+      {"talents": ["Improved Gouge"], "why": "A longer Gouge: time to reset or open again.", "sources": ["Wowhead (Warstry)"]}
+     ]
+    },
+    "Combat": {
+     "lab_cause": "partly examined. Against the shaman the lab's build finishes with Eviscerate 1.3 times a duel against 0.5 (Premeditation, Initiative and Setup give it combo points), for 1,191 Eviscerate damage against 324; the priest gap reverses in the profile (43% against 58% of duels), so that part is not explained. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/rogue-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)",
+     "reasons": [
+      {"talents": ["Adrenaline Rush", "Blade Flurry"], "why": "The burst window: double Energy, then faster swings on two targets.", "sources": ["Forever Battlegrounds (Rag)", "WoWForeverBuilds"]},
+      {"talents": ["Aggression", "Coup de Grace", "Efficient Strikes"], "why": "Cheaper, harder Sinister Strikes and Eviscerates.", "sources": ["Forever Battlegrounds (Rag)"], "changed": "Aggression doubled on 2026-12-04 (10/20/30%, from 5/10/15%)."},
+      {"talents": ["Endurance", "Improved Sprint"], "why": "Sprint and Evasion come back sooner, and Sprint removes slows.", "sources": ["Forever Battlegrounds (Rag)"]},
+      {"talents": ["Riposte", "Deflection"], "why": "Parry, then strike and disarm a melee attacker.", "sources": ["Forever Battlegrounds (Rag)"]}
+     ]
+    },
+    "Subtlety": {
+     "lab_cause": "more combo points. The lab's build takes Boot Knife 5 (Shank adds 2), Ruthlessness 3 and Setup 3, which the Skill-Capped build skips, and Improved and Vile Poisons; it finishes with Eviscerate 1.7 to 2.9 times a duel against 0.6 to 1.5, for 1.3 to 1.9 times the Eviscerate damage, while the Skill-Capped build presses more Hemorrhage. Skill-Capped spends the points on Elusiveness, Improved Gouge, Improved Sprint and Coup de Grace. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/rogue-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)",
+     "see_also": "The Backstab builds, which take no Hemorrhage, are on [Assassination-Subtlety (Backstab)](hybrid-assassination-subtlety.md).",
+     "reasons": [
+      {"talents": ["Preparation", "Elusiveness", "Camouflage"], "why": "A second Vanish, Evasion and Sprint in one fight, Vanish and Blind back sooner, faster in Stealth: the resets.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Premeditation", "Initiative"], "why": "Combo Points before the first strike: a Kidney Shot straight from the opener.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Hemorrhage", "Serrated Blades", "Blood Splatter"], "why": "The builder, and longer, harder Rupture and Garrote; Serrated Blades is its prerequisite.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)", "WoWForeverBuilds"], "changed": "Hemorrhage's numbers rose on 2026-12-04 (145% weapon damage, 210% with a dagger, from 100% and 145%; the bleed bonus 40%, from 15%)."},
+      {"talents": ["Cold Blood", "Improved Ambush", "Opportunity"], "why": "The opener burst: Ambush crits more and hits harder, and Cold Blood makes one strike a sure crit.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Ghostly Strike"], "why": "15% more dodge for 7 seconds.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Dirty Deeds", "Dirty Tricks", "Master of Deception", "Quick Getaway"], "why": "Cheaper Cheap Shot, Garrote, Sap and Blind, Garrote from the front, two Saps, harder to spot: the stealth game.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Improved Sprint", "Endurance"], "why": "Sprint removes slows and comes back sooner.", "sources": ["Skill-Capped", "Forever Battlegrounds (Rag)"]},
+      {"talents": ["Improved Gouge"], "why": "A longer Gouge.", "sources": ["Skill-Capped"]},
+      {"talents": ["Death Mark"], "why": "The 31-point finisher: it stores part of the damage you deal and releases it after 6 seconds.", "sources": ["ours, from its tooltip"]},
+      {"talents": ["Malice"], "why": "Crit: kills come in short windows.", "sources": ["Mobalytics (Perplexity)"]}
+     ]
+    },
+    "Hybrid Assassination/Subtlety": {
+     "title": "Assassination-Subtlety (Backstab)",
+     "intro": "The Backstab build: daggers, Backstab and Ambush, points split between Assassination and Subtlety. It is the build the rogue sources post most (Wowhead puts one on all three of its rogue spec pages). It takes no Hemorrhage, Subtlety's signature spell, so it has a page of its own here, under the name this project gives the split, Assassination-Subtlety.",
+     "lab_skip": "Not played as built by the duel lab. The lab's only rotation for either of the hybrid's trees is Subtlety's, built around Hemorrhage; without it the lab presses Sinister Strike, and in a lab duel the opponent always faces you, so Backstab and Ambush never come up (0 casts a duel). Its 8-12% of duels would describe another build, so no number is shown.",
+     "reasons": [
+      {"talents": ["Cold Blood", "Lethality", "Opportunity", "Improved Ambush", "Puncturing Wounds"], "why": "The dagger burst: Cold Blood's sure crit, more crit on Backstab and Ambush (Backstab can add a Combo Point), harder crits, more Backstab and Ambush damage.", "sources": ["Wowhead (Warstry)", "Skill-Capped"]},
+      {"talents": ["Preparation", "Premeditation", "Initiative"], "why": "A second set of cooldowns, and Combo Points before the first strike.", "sources": ["Wowhead (Warstry)", "Skill-Capped"]},
+      {"talents": ["Improved Sprint", "Endurance"], "why": "Sprint removes slows and comes back sooner; plan the fight around its cooldown.", "sources": ["Mobalytics (Perplexity)", "Wowhead (Warstry)"]},
+      {"talents": ["Remorseless Attacks"], "why": "A crit bonus after a kill, best in world PvP.", "sources": ["Mobalytics (Perplexity)"]},
+      {"talents": ["Master of Deception", "Heightened Senses", "Dirty Deeds"], "why": "The stealth game: harder to spot, sees other rogues, cheaper openers.", "sources": ["Wowhead (Warstry)"]},
+      {"talents": ["Improved Gouge"], "why": "A longer Gouge.", "sources": ["Wowhead (Warstry)"]},
+      {"talents": ["Malice"], "why": "Crit.", "sources": ["Mobalytics (Perplexity)"]}
+     ]
+    }
+   }
   }
  }
 }

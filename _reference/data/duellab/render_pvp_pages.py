@@ -314,9 +314,19 @@ def who(srcs, cls=None):
     return "; ".join(mark(n) for n in srcs)
 
 
-def talent_rows(cls, spec, rows, m):
-    """Talent rows grouped by the hand-kept reasons: [(talents text, count text, why, who)]."""
+def talent_rows(cls, spec, rows, m, single=False):
+    """Talent rows grouped by the hand-kept reasons: [(talents text, count text, why, who)]. single (the flex): one row a talent with
+    its own reason, highest count first (the Delegator, 2026-12-07)."""
     rs = PC.reasons(cls, spec)
+    if single:
+        own = PC.own_reasons(cls, spec)
+        order = list(dict.fromkeys(v[2] for v in rs.values()))
+        out = []
+        for n, k, rr in rows:
+            r = own.get(n) or rs.get(n)
+            out.append((-k, order.index(rs[n][2]) if n in rs else len(order),
+                        (f"**{n}** {rr}", f"{k} of {m}", r[0] if r else "No source says why.", who(r[1], cls) if r else "-")))
+        return [t[2] for t in sorted(out, key=lambda t: (t[0], t[1]))]
     out, seen = [], set()
     for n, k, rr in rows:
         if n in seen:
@@ -345,6 +355,13 @@ def community_lab(cls, spec, a):
     o = ["## The duel lab's note", "",
          "This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it "
          "says about the community's:", ""]
+    c = PC.load()["classes"][cls]
+    if c.get("lab_caveat"):
+        o += [c["lab_caveat"], ""]
+    if ((c.get("specs") or {}).get(spec) or {}).get("lab_rotation"):
+        o += [c["specs"][spec]["lab_rotation"], ""]
+    if ((c.get("specs") or {}).get(spec) or {}).get("lab_skip"):   # the lab cannot play these builds as built: no number (own-rotation rule)
+        return ["## The duel lab's note", "", c["specs"][spec]["lab_skip"], ""]
     builds = [s for s in a["counted"] + [s for s in PC.sources(cls, spec) if s.get("variant") and s.get("flat")]]
     measured = [(s, ev[s["link"]]) for s in builds if s["link"] in ev]
     if measured:
@@ -377,7 +394,8 @@ def community_lab(cls, spec, a):
             o.append("- **It agrees on:** " + ", ".join(t for t, *_ in n["agrees"]) + ".")
         if n["leaves_out"]:
             o.append("- **It leaves out:** " + ", ".join(f"{t} ({k} of {n['m']} sources take {rr}; it takes {got})" for t, k, rr, got in n["leaves_out"])
-                     + ". Escapes, defensives and control outside one duel are what the lab values least: the community's choice stands.")
+                     + ". Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice "
+                     "stands with no cost shown" + ("; the others carry their measured cost below." if n["measured"] else "."))
         if n["measured"]:
             o.append("- **Measured in duels, as options only:** " + "; ".join(f"{r['talent']} {r['held']} -> {r['rank']}: {RP.pts(r['dwin'])} points of wins"
                                                                          for r in n["measured"]) + ".")
@@ -390,16 +408,35 @@ def community_page(cls, spec):
     a = PC.agreement(cls, spec)
     c = PC.load()["classes"][cls]
     sp = (c.get("specs") or {}).get(spec) or {}
-    name = SM.spec_name(cls, spec)
+    name = sp.get("title") or SM.spec_name(cls, spec)
     o = [f"# {name} {cls.capitalize()} — {CTITLE}", "", f"[{cls.capitalize()}](../README.md) > [{CTITLE}](README.md) > {name}", ""]
+    if sp.get("intro"):
+        o += [sp["intro"], ""]
     m = a["m"]
     if a["status"] == "agreed":
         L = a["lead"]
         top, ntop = a["shapes"].most_common(1)[0]
-        o += [f"**The community's build: {L['name']}'s {L['split']}** — [open the talent tree]({L['link']}).", "",
-              f"{top} is the shape {ntop} of the {m} counted Forever sources take; within it the most PvP-focused source leads "
-              f"({L['name']}, {kind_label(L['kind'])}, {L['date']})."
-              + (f" Against what most sources take, it has {', '.join(a['lead_misses'])}." if a["lead_misses"] else ""), ""]
+        o += [f"**The community's build: {L['name']}'s {L['split']}** — [open the talent tree]({L['link']})."
+              + (f" Written before the {L['before']} changes." if L.get("before") else ""), ""]
+        if a["split_shape"]:
+            o += [f"{m} counted Forever sources, no two with the same split: they agree on the core below, not on one build. With no "
+                  f"shared split, the most PvP-focused source leads ({L['name']}, {kind_label(L['kind'])}, {L['date']})."
+                  + (f" Against what most sources take, it has {', '.join(a['lead_misses'])}." if a["lead_misses"] else ""), ""]
+        else:
+            o += [f"{top} is the shape {ntop} of the {m} counted Forever sources take; within it the most PvP-focused source leads "
+                  f"({L['name']}, {kind_label(L['kind'])}, {L['date']})."
+                  + (f" Against what most sources take, it has {', '.join(a['lead_misses'])}." if a["lead_misses"] else ""), ""]
+        nps = PC.near_pairs(a)
+        if nps:   # an agreement that rests on near copies says so (the Delegator, 2026-12-07)
+            o[-2] += (" Of the " + str(m) + " counted builds, " + "; ".join(f"{x}'s and {y}'s are near copies of each other ({k} point{'s' if k > 1 else ''} apart)"
+                                                    for x, y, k in nps)
+                      + f": the agreement rests on {m - len(nps)} distinct builds, not {m}.")
+        after = [s for s in a["counted"] if L.get("before") and not s.get("before")]
+        if after:
+            o += [("The only counted build written after the " if len(after) == 1 else "The counted builds written after the ")
+                  + f"{L['before']} changes: " + ", ".join(f"{s['name']}'s [{s['split']}]({s['link']})" for s in after) + ".", ""]
+        if sp.get("see_also"):
+            o += [sp["see_also"], ""]
         o += ["## What the sources agree on", "", "Why people take each talent, in our words, with who says so. A rank range means the "
               "sources differ on the rank.", "", f"**Core: all {m}.**", "", "| Talents | Why people take them | Who says so |", "|---|---|---|"]
         o += [f"| {t} | {w} | {s} |" for t, _, w, s in talent_rows(cls, spec, a["core"], m)] + [""]
@@ -408,7 +445,7 @@ def community_page(cls, spec):
             o += [f"- {t}: {w} ({s})" for t, _, w, s in talent_rows(cls, spec, a["near"], m)] + [""]
         if a["flex"]:
             o += ["**Flex, with the count:**", ""]
-            o += [f"- {t} ({cnt}): {w} ({s})" for t, cnt, w, s in talent_rows(cls, spec, a["flex"], m)] + [""]
+            o += [f"- {t} ({cnt}): {w} ({s})" for t, cnt, w, s in talent_rows(cls, spec, a["flex"], m, single=True)] + [""]
     else:
         o += [f"**Thin: {m} counted Forever source{'s' if m != 1 else ''}, no agreed build.** Both are shown; neither leads. "
               "This page is checked again as guides appear.", ""]
@@ -418,6 +455,8 @@ def community_page(cls, spec):
             o += [sp["split_note"], ""]
         if sp.get("shared_note"):
             o += [sp["shared_note"], ""]
+        if sp.get("see_also"):
+            o += [sp["see_also"], ""]
     o += ["## The builds", "", "| Source | Kind | Date | Build | What it is for | Counted |", "|---|---|---|---|---|---|"]
     for s in PC.sources(cls, spec) + [s for s in PC.sources(cls) if not s.get("spec")]:
         bld = f"[{s['split']}]({s['link']})" if s.get("flat") and not s.get("errors") else (s.get("split") or "-")
@@ -460,6 +499,7 @@ def community_index(cls, prefix=""):
     """The class's specs, the agreed ones first; the duel lab's note is on each page, never a number here (the Delegator, 2026-12-07:
     a bare win rate on the index reads as a verdict from the method the user demoted)."""
     o = ["| Spec | The community's build | Sources | The duel lab |", "|---|---|---|---|"]
+    sps = PC.load()["classes"][cls].get("specs") or {}
     ev = PC.evals()
     specs = sorted(PC.specs(cls), key=lambda sp: PC.agreement(cls, sp)["status"] != "agreed")
     for spec in specs:
@@ -468,10 +508,11 @@ def community_index(cls, prefix=""):
         if a["status"] == "agreed":
             L = a["lead"]
             e = ev.get(L["link"])
-            o.append(f"| [{SM.spec_name(cls, spec)}]({prefix}{slug}.md) | [{L['name']}'s {L['split']}]({L['link']}) | agreed, {a['m']} counted | "
-                     + ("note on the page" if e else "not duelled yet") + " |")
+            o.append(f"| [{(sps.get(spec) or {}).get('title') or SM.spec_name(cls, spec)}]({prefix}{slug}.md) | [{L['name']}'s {L['split']}]({L['link']}) | "
+                     + ("core agreed, no shared split" if a["split_shape"] else "agreed") + f", {a['m']} counted | "
+                     + ("not played as built" if (sps.get(spec) or {}).get("lab_skip") else "note on the page" if e else "not duelled yet") + " |")
         else:
-            o.append(f"| [{SM.spec_name(cls, spec)}]({prefix}{slug}.md) | thin: " + ", ".join(f"[{s['split']}]({s['link']})" for s in a["counted"])
+            o.append(f"| [{(sps.get(spec) or {}).get('title') or SM.spec_name(cls, spec)}]({prefix}{slug}.md) | thin: " + ", ".join(f"[{s['split']}]({s['link']})" for s in a["counted"])
                      + f" | {a['m']} counted | note on the page |")
     return o + [""]
 
@@ -487,6 +528,8 @@ def write_community(cls, d):
            "The builds the community agrees on, and why people take them. A spec with fewer than three Forever sources is marked thin: "
            f"its builds are shown and none leads. Sources read {c['checked']}.", ""]
     idx += community_index(cls)
+    if c.get("index_note"):
+        idx += [c["index_note"], ""]
     idx += ["The duel lab's own builds and every tree's search are on [the research page](../research/pvp/README.md). No spec is "
             "marked recommended.", ""]
     if (ROOT / cls / "macros.md").exists():

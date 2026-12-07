@@ -41,7 +41,7 @@ This project's duel lab (level-60 duels between its own AI, an open field; a mod
 - **Where the two differ** (the lab's build first, then the Wowhead (Foolipe) build): the shaman 95% and 49%, the warrior 79% and 46%, the hunter 45% and 17%, the rogue 32% and 5%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
 - **What wins those duels for the lab's build:** not clear from the records. Against the warrior and the shaman the two deal damage at about the same rate, and the lab's build ends its duels with more health left (48% against 21% against the warrior); the hunter and rogue gaps do not show in the profile (19% and 17%, 12% and 3%). Cause not examined beyond that. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/mage-2026-12-07.log.)
 - **It agrees on:** Improved Channeling, Arcane Concentration, Missile Barrage, Arcane Blast, Arcane Meditation, Arcane Wrath, Presence of Mind, Arcane Instability, Arcane Power.
-- **It leaves out:** Improved Counterspell (2 of 2 sources take 2; it takes 0), Arcane Mind (2 of 2 sources take 5; it takes 4). Escapes, defensives and control outside one duel are what the lab values least: the community's choice stands.
+- **It leaves out:** Improved Counterspell (2 of 2 sources take 2; it takes 0), Arcane Mind (2 of 2 sources take 5; it takes 4). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown.
 - **It takes what no source takes:** Wand Specialization, Arcane Shielding, Improved Frostbolt.
 
 ## Limits

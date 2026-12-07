@@ -108,6 +108,9 @@ def sources(cls, spec=None):
                 s["flat"], s["errors"] = None, [str(e)]
             if s["flat"]:
                 s["split"] = split(cls, s["flat"])
+        ch = c.get("changed_on")   # the class's last tuning: a source dated before it is "written before the <date> changes"
+        if ch and len(s.get("date") or "") == 10 and s["date"] < ch:
+            s["before"] = ch
         if s.get("copy_of"):   # an identical build counts once, under its origin (the Delegator, 2026-12-07)
             s["counted"] = False
             s["why_not"] = f"the same build as {source_name(cls, s['copy_of'])}'s, counted there"
@@ -134,9 +137,10 @@ def blind(row):
 
 
 def specs(cls):
-    """The specs the class's sources cover, in the class's tree order."""
+    """The specs the class's sources cover, in the class's tree order, then the named hybrids ("Hybrid A/B", spec_modes.HYBRID_NAMES;
+    the Delegator, 2026-12-07: a hybrid the community agrees on gets its own page when its builds leave out a tree's signature spell)."""
     have = {s.get("spec") for s in load()["classes"][cls]["sources"] if s.get("spec")}
-    return [tr["name"] for tr in trees(cls) if tr["name"] in have]
+    return [tr["name"] for tr in trees(cls) if tr["name"] in have] + sorted(h for h in have if h.startswith("Hybrid "))
 
 
 def kind_rank(k):
@@ -167,6 +171,7 @@ def agreement(cls, spec):
     near = [r for r in rows if m >= NEAR_FROM and r[1] == m - 1]
     flex = [r for r in rows if r[1] < (m - 1 if m >= NEAR_FROM else m)]
     status = "agreed" if m >= THIN_BELOW else "thin"
+    split_shape = status == "agreed" and max(shapes.values()) == 1   # an agreed core, but no two builds with the same split
     lead, misses = None, []
     if status == "agreed":
         # the most common shape; shapes tied on the count are one pool (no shape is "most common" then), so the rule's second step,
@@ -194,16 +199,45 @@ def agreement(cls, spec):
             if o is not s and 0 < moved(s["flat"], o["flat"]) <= NEAR_COPY:
                 near_copies.setdefault(s["id"], []).append((o["name"], moved(s["flat"], o["flat"])))
     return {"counted": counted, "m": m, "status": status, "shapes": shapes, "core": core, "near": near, "flex": flex,
-            "takers": dict(takers), "lead": lead, "lead_misses": misses, "refused": refused, "near_copies": near_copies}
+            "takers": dict(takers), "lead": lead, "lead_misses": misses, "refused": refused, "near_copies": near_copies,
+            "split_shape": split_shape}
 
 
 def reasons(cls, spec):
     """{talent: (why, [sources])} from the hand-kept reasons (a cluster's reason serves each of its talents)."""
-    sp = (load()["classes"][cls].get("specs") or {}).get(spec) or {}
+    c = load()["classes"][cls]
+    sp = (c.get("specs") or {}).get(spec) or {}
     out = {}
-    for r in sp.get("reasons") or []:
+    # the class's common reasons first (ours, from the tooltips, for talents no source explains); the spec's own win
+    for r in (c.get("common_reasons") or []) + (sp.get("reasons") or []):
         for t in r["talents"]:
-            out[t] = (r["why"], r.get("sources") or [], tuple(r["talents"]))
+            out[t] = (r["why"] + (f" *Changed since:* {r['changed']}" if r.get("changed") else ""), r.get("sources") or [],
+                      tuple(r["talents"]))
+    return out
+
+
+def own_reasons(cls, spec):
+    """{talent: (why, [sources])} from the reasons that name one talent alone (the spec's first, then the class's common ones): a flex
+    line gives its talent's own reason, not its cluster's (the Delegator, 2026-12-07)."""
+    c = load()["classes"][cls]
+    sp = (c.get("specs") or {}).get(spec) or {}
+    out = {}
+    for r in (sp.get("reasons") or []) + (c.get("common_reasons") or []):
+        if len(r["talents"]) == 1 and r["talents"][0] not in out:
+            out[r["talents"][0]] = (r["why"] + (f" *Changed since:* {r['changed']}" if r.get("changed") else ""), r.get("sources") or [])
+    return out
+
+
+def near_pairs(a):
+    """The counted builds that are near copies of each other: [(name, name, points moved)], each pair once."""
+    ids = {s["id"]: s["name"] for s in a["counted"]}
+    out, seen = [], set()
+    for sid, lst in a["near_copies"].items():
+        for n, k in lst:
+            key = frozenset((ids[sid], n))
+            if key not in seen:
+                seen.add(key)
+                out.append((ids[sid], n, k))
     return out
 
 

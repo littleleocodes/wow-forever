@@ -1,54 +1,58 @@
-# Combat Rogue — PvP (duels)
+# Combat Rogue — PvP
 
-[Rogue](../README.md) > [PvP (duels)](README.md) > Combat
+[Rogue](../README.md) > [PvP](README.md) > Combat
 
-**Duel build** 🔬 (2/32/17) — [open the talent tree](https://talentsforever.com/rogue/60/002-3250330010112321041-330111121211-12). It wins 48% of its duels against the field, number 3 of the 3 rogue specs.
+**Thin: 2 counted Forever sources, no agreed build.** Both are shown; neither leads. This page is checked again as guides appear.
 
-**Battleground version** (2/31/18) — [open the talent tree](https://talentsforever.com/rogue/60/002-3250330010111321041-320130121221-12): the duel build with **Elusiveness 2**, **Camouflage 3** put back, talents for escapes, defense and control that duels undervalue. It wins 0.4 points fewer of its duels. Judged by duels only: no battleground is simulated yet.
+**What they share:** Improved Gouge 3, Malice 5, Ruthlessness 2-3, Vigor 1-2, Lethality 2, Coup de Grace 3, Efficient Strikes 2, Deflection 3, Precision 3, Improved Sprint 2, Endurance 2, Riposte 1, Improved Kick 2, Flawless Execution 1, Aggression 3, Dual Wield Specialization 2, Blade Flurry 1, Hack and Slash 5, Flash of Steel 4-5, Adrenaline Rush 1.
 
-## How it plays
+## The builds
 
-In the lab's duels (averages a duel, against the whole field):
+| Source | Kind | Date | Build | What it is for | Counted |
+|---|---|---|---|---|---|
+| [WoWForeverBuilds](https://wowforeverbuilds.com/pvp/rogue) | fan site or theorycraft | 2026-09-17 | [13/38/0](https://talentsforever.com/rogue/60/305200102-3200332210212321551--12) | Adrenaline Rush with swords, for battlegrounds and world PvP; written before the 2026-12-04 changes | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/rogue/combat/) | guide site, named author | 2026-12-04 | [16/35/0](https://talentsforever.com/rogue/60/30530020201-3200332210210321541--12) | battlegrounds: Adrenaline Rush, Endurance | yes |
+| [Forever Battlegrounds (Rag)](https://foreverbattlegrounds.com/classes/rogue/combat/) | guide site, named author | 2026-12-04 | [13/38/0](https://talentsforever.com/rogue/60/305300002-3250332210210021551--12) | flag runner (dodge and escape) | no: shown only |
 
-- **Presses:** Sinister Strike 4.5, Shank 1.6, Eviscerate 1.2, Kidney Shot 1.0, Adrenaline Rush 0.9, Blade Flurry 0.9, Cheap Shot 0.9, Premeditation 0.8, Ghostly Strike 0.7, Sap 0.6; between them, white swings with both weapons.
-- **Damage:** Sinister Strike 24%, Eviscerate 24%, Melee 18%, Melee (off-hand) 14%, Instant Poison 5%.
-- **Control on the foe:** Sap 6.1 s, Kidney Shot 4.8 s, Cheap Shot 3.1 s, Blind 2.6 s.
+Not read: RankedBoost: no Assassination or Combat PvP page (404); its Assassination build is a card on the class's builds page. Elitist Gaming: a seller, not read. Reddit and aotc.gg: closed to our tools.
 
-## Matchups
+## Since the sources were written
 
-| Against | Their build | Wins | Health margin |
-|---|---|---|---|
-| Warrior | [31/20/0](https://talentsforever.com/warrior/60/03303213032215111-5500013501--12) | 50% | +0 |
-| Rogue | [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | 78% | +31 |
-| Priest | [14/3/34](https://talentsforever.com/priest/60/00531010103-3-45002221211312251-12) | 82% | +44 |
-| Hunter | [5/46/0](https://talentsforever.com/hunter/60/5-3453552011523151--12) | 0% | -92 |
-| Warlock | [5/36/10](https://talentsforever.com/warlock/60/14-0055203201221301351-0055-12) | 30% | -25 |
-| Paladin | [0/20/31](https://talentsforever.com/paladin/60/-50322130013-05233011201301351-12) | 4% | -55 |
-| Shaman | [8/39/4](https://talentsforever.com/shaman/60/053-055030313051212251-04-12) | 70% (2% draws) | +9 |
-| Druid | [11/24/16](https://talentsforever.com/druid/60/05102201-0523200212011212-05033031001-12) | 94% | +57 |
-| Mage | [3/5/43](https://talentsforever.com/mage/60/003-5-053532330121331251-12) | 22% | -35 |
+- 2026-12-01 and 2026-12-03 (rogue): Shadow Focus and Relentless Strikes fixes.
+- 2026-12-04 (rogue tuning): Mutilate (100% weapon damage and 44 a weapon, +50% on poisoned targets); Hemorrhage (145% weapon damage, 210% with a dagger, bleed bonus 40%); Aggression 10/20/30%; Dual Wield Specialization 50/100%; Boot Knife's Shank also takes 10 Energy off the next finisher; Eviscerate, Garrote (+17%), Rupture, Instant Poison (+20%) and Deadly Poison (+33%) up.
 
-**Their build:** the class's most-tagged PvP build on talentsforever.com (the field). **Health margin:** your share of health left at the end minus theirs, in points, averaged over the duels (above 0: you end healthier).
+Every source but Forever Battlegrounds and Wowhead's Standard PvP page was written before the 2026-12-04 tuning, which changed talents these builds choose between (Mutilate, Hemorrhage, Aggression, Dual Wield Specialization, Boot Knife): their builds are marked, and kept until sources written after the change exist.
 
-## Talents real PvP rates that it leaves out
+## The duel lab's note
 
-What taking each would change in the duels (points of win rate, its points taken from the build's cheapest talents), and who rates it:
+This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
 
-- **Serrated Blades** 2 -> 3: +0.6 (2 of 3 TBC/WotLK builds); [that build](https://talentsforever.com/rogue/60/002-3250330010112321041-330111121301-12)
-- **Camouflage** 1 -> 3: +0.5 (2 of 3 TBC/WotLK builds; class audit: stealth); [that build](https://talentsforever.com/rogue/60/002-3250330010112321041-320130121211-12)
-- **Initiative** 2 -> 3: +0.1 (2 of 3 TBC/WotLK builds; class audit: medium, stealth); [that build](https://talentsforever.com/rogue/60/002-3250330010112321041-330111131201-12)
-- **Improved Kick** 1 -> 2: +0.0 (2 of 3 TBC/WotLK builds; class audit: medium, stun); [that build](https://talentsforever.com/rogue/60/002-3250330010212321041-330111121201-12)
-- **Improved Sprint** 0 -> 2: -0.7 (3 of 3 TBC/WotLK builds; class audit: medium, escape); [that build](https://talentsforever.com/rogue/60/002-3250332010111321041-330111121201-12)
-- **Dirty Deeds** 1 -> 2: -0.9 (2 of 3 TBC/WotLK builds; class audit: medium, stealth); [that build](https://talentsforever.com/rogue/60/002-3250330010112321041-320211121211-12)
+The duel lab still plays the rogue's numbers from before the 2026-12-04 tuning; they come in with the December re-pin.
+
+| Build | Source | Duels won against the field | Easiest | Hardest |
+|---|---|---|---|---|
+| [16/35/0](https://talentsforever.com/rogue/60/30530020201-3200332210210321541--12) | Forever Battlegrounds (Rag) | 45% | Druid 95% | Hunter 1% |
+| [13/38/0](https://talentsforever.com/rogue/60/305200102-3200332210212321551--12) | WoWForeverBuilds | 38% | Druid 95% | Hunter 1% |
+| [13/38/0](https://talentsforever.com/rogue/60/305300002-3250332210210021551--12) | Forever Battlegrounds (Rag) (flag runner (dodge and escape)) | 31% | Druid 92% | Hunter 1% |
+
+240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
+
+- **The lab's own duel build:** 2/32/17, 48% of duels ([open the talent tree](https://talentsforever.com/rogue/60/002-3250330010112321041-330111121211-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the WoWForeverBuilds build): the rogue 78% and 51%, the priest 82% and 55%, the shaman 70% and 54%, the warrior 50% and 36%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **What wins those duels for the lab's build:** partly examined. Against the shaman the lab's build finishes with Eviscerate 1.3 times a duel against 0.5 (Premeditation, Initiative and Setup give it combo points), for 1,191 Eviscerate damage against 324; the priest gap reverses in the profile (43% against 58% of duels), so that part is not explained. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/rogue-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)
+- **It agrees on:** Coup de Grace, Efficient Strikes, Deflection, Precision, Riposte, Flawless Execution, Aggression, Dual Wield Specialization, Blade Flurry, Flash of Steel, Adrenaline Rush.
+- **It leaves out:** Improved Gouge (2 of 2 sources take 3; it takes 0), Malice (2 of 2 sources take 5; it takes 2), Ruthlessness (2 of 2 sources take 2-3; it takes 0), Vigor (2 of 2 sources take 1-2; it takes 0), Lethality (2 of 2 sources take 2; it takes 0), Improved Sprint (2 of 2 sources take 2; it takes 0), Endurance (2 of 2 sources take 2; it takes 0), Improved Kick (2 of 2 sources take 2; it takes 1), Hack and Slash (2 of 2 sources take 5; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown.
+- **It takes what no source takes:** Lightning Reflexes, Setup, Master of Deception, Dirty Deeds, Camouflage, Improved Ambush, Dirty Tricks, Initiative, Premeditation, Serrated Blades, Elusiveness, Ghostly Strike.
 
 ## Limits
 
-- The duel lab: level-60 one-against-one duels in an open field (no line of sight, no terrain), dungeon-blue gear, no consumables, racials or trinkets, 240 duels a matchup with both start orders; the lab's AI against the lab's AI. A model of stated assumptions, not a measurement.
+- The sources were read on 2026-12-07 and decoded against the live talent trees (client 1.60.1.71309); each counted build is legal there. A community build is what players recommend, not a measurement; no simulator plays battlegrounds.
+- Talentsforever.com's popular list carries no mode, so it is no PvP source on its own.
 
-More: [the research page](../research/pvp/README.md) (every tree's search, the blind-spot check, the never-cast talents) and [every matchup of the field](../../_reference/pvp-matchups.md).
+More: [the research page](../research/pvp/README.md) (the duel lab's searches and checks) and [every matchup of the field](../../_reference/pvp-matchups.md).
 
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-04 from the duel lab's records (the newest: 2026-12-04). Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-07 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 
