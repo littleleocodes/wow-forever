@@ -37,10 +37,31 @@
   },
   {
    "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/7441?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Pusillin and the Elder Azj'Tordin",
+   "id": 7441
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/7482?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Elven Legends",
+   "id": 7482
+  },
+  {
+   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/3378?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Prayer to Elune",
    "id": 3378
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/7488?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Lethtendris's Web",
+   "id": 7488
   },
   {
    "key": {
@@ -153,6 +174,13 @@
    },
    "name": "The Wildlife Suffers Too",
    "id": 4985
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5518?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "The Gordok Ogre Suit",
+   "id": 5518
   },
   {
    "key": {

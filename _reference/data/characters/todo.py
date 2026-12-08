@@ -45,7 +45,7 @@ def load(name, ctx=None):
     arm = {p: json.loads((d / "armory" / f"{p}.json").read_text(encoding="utf-8"))
            for p in ("profile", "equipment", "professions", "reputations", "quests-completed")}
     char = arm["profile"]["name"]
-    own, when = {}, None
+    own, where, when = {}, {}, None
     for f in bags.saved_files(cfg):
         snap = bags.snapshot(pathlib.Path(f).read_text(encoding="utf-8", errors="replace"), char)
         if snap:
@@ -53,6 +53,7 @@ def load(name, ctx=None):
             for it in snap[1]:
                 k = it["id"] or it["name"]
                 own[k] = own.get(k, 0) + (it["count"] or 1)
+                where.setdefault(k, set()).add(it.get("where") or "bags")
                 if it["name"]:
                     own[it["name"]] = own.get(it["name"], 0) + (it["count"] or 1) if it["id"] else own[it["name"]]
     rec = bags.record(cfg, char)
@@ -70,7 +71,7 @@ def load(name, ctx=None):
     gold = head.get("gold") if head.get("gold") is not None else (rec or {}).get("money")
     gold_from = (f"the planner's figure, as of {head.get('seen') or head.get('fetched')}" if head.get("gold") is not None
                  else f"ForeverTape, {(rec or {}).get('when')}")
-    return {"cfg": cfg, "dir": name, "name": char, "level": head.get("level") or arm["profile"]["level"], "own": own, "bags_when": when,
+    return {"cfg": cfg, "dir": name, "name": char, "level": head.get("level") or arm["profile"]["level"], "own": own, "where": where, "bags_when": when,
             "gold": gold, "gold_from": gold_from, "worn": worn, "worn_slot": worn_slot, "reps": reps,
             "done": done, "skills": skills, "recipes": recipes, "fetched": fetched, "exp": exports(cfg, char),
             "snap": {"specializations": json.loads((d / "armory" / "specializations.json").read_text(encoding="utf-8"))},
@@ -147,6 +148,17 @@ def raw_rep(st):
 
 # ----------------------------------------------------------------------------------------------------------------------------------
 # Ticks: each item says what ticks it; check() returns (state, source text). state: True, False, or a (have, need) pair
+
+
+ONYXIA_KEY = [4182, 4183, 4184, 4185, 4186, 4223, 4224, 4241, 4242, 4264, 4282, 4322, 6402, 6403, 6501, 6502]
+
+
+def held(C, item, name):
+    """'The 3 Mooncloth in your bank' from the bags-and-bank export, not fixed text (the Delegator, 2026-12-08: a craft made a third)."""
+    n = C["own"].get(item, 0)
+    places = C.get("where", {}).get(item) or set()
+    at = "your bank" if places == {"bank"} else "your bags" if places == {"bags"} else "your bags and bank"
+    return n, f"{n} {name} in {at}"
 
 
 def check(t, C):
@@ -394,8 +406,7 @@ def items(C, lists, val, ctx=None):
          "The order you chose: the mount first; the robe, your own enchants and the Reals items still happen alongside; the belt, "
          "Tier 0.5 from the vendor and the weapon wait until after the mount."], at60=True)
     # -- Keys and attunements
-    add("Keys and attunements", "Onyxia: the Drakefire Amulet", {"kind": "quest", "ids": [4182, 4183, 4184, 4185, 4186, 4223, 4224, 4241, 4242,
-                                                                                    4264, 4282, 4322, 6402, 6403, 6501, 6502]},
+    add("Keys and attunements", "Onyxia: the Drakefire Amulet", {"kind": "quest", "ids": ONYXIA_KEY},
         ["Next: Stormwind Rendezvous (Squire Rowe, outside Stormwind), then The Great Masquerade, then The Dragon's Eye: the Blood of "
          "the Black Dragon Champion from General Drakkisath in Upper Blackrock Spire (needs the Seal of Ascension), then the amulet.",
          "The amulet only has to be in your bags (Blizzard's raid overview). Onyxia's Lair opens 2026-12-09, 40 players."],
@@ -533,7 +544,7 @@ def items(C, lists, val, ctx=None):
           f"{mc[1]}; a craft since then is not in it until the next export)." if mc else
           "Tick it when you have made it: the add-on's cooldown export has no Mooncloth row yet.")],
         tier="clear", id_="mooncloth-cooldown")
-    add("Gold-making crafts", "The two Mooncloth in your bank: keep until the raids open, then sell", {"kind": "manual"},
+    add("Gold-making crafts", f"The {held(C, 14342, 'Mooncloth')[1]}: keep until the raids open, then sell", {"kind": "manual"},
         ["Keep for now: the mount needs about 870g more and 120g does not buy it before 2026-12-09 either way, while the raids' crafted "
          "tier needs Mooncloth (9 for a tailor's four pieces, a guide's figure), so the price may rise from 12-09. Sell if it has not "
          "by 12-12. Belt of the Archmage takes 8 and waits until after the mount (your order)."], tier="clear",
@@ -653,14 +664,17 @@ WEEK = [("2026-12-07", "2026-12-14", "Darkmoon Faire in Mulgore (card decks cann
 def dated(C):
     """The time-critical items for Next up, with their dates (the Delegator's point 4)."""
     band = bool(C["own"].get(272407) or C["own"].get("Blessed Band of Light"))
+    ony, _ = check({"kind": "quest", "ids": ONYXIA_KEY}, C)
+    mc_n, mc_text = held(C, 14342, "Mooncloth")
     out = [{"title": "Blessed Band of Light to Channeler's Ring: until the raids open (2026-12-09)", "until": "2026-12-08",
             "why": ("you hold a Blessed Band: trade it at Pix Xizzix before 12-09" if band else
                     "you hold no Blessed Band (ForeverTape): nothing to exchange; the ring stays 75 Reals' worth after 12-09 if Pix "
                     "sells it outright (a check below)")},
            {"title": "Darkmoon Faire in Mulgore, 12-07 to 12-14", "until": "2026-12-14", "why": "the buffs and tickets; card decks cannot be made yet (Blizzard, 12-04)"},
            {"title": "Darkspear Islands week, 12-08 to 12-15", "until": "2026-12-15", "why": "Theramore Expeditionary Force reputation; you reach 60 for it"},
-           {"title": "Raids open 2026-12-09", "until": "2026-12-09", "why": "Onyxia needs the Drakefire Amulet (12 of 16 steps done); Mooncloth may rise then"},
-           {"title": "Mooncloth: craft when its 95-hour cooldown is up; keep the 2 in the bank until 12-09", "until": "2026-12-12",
+           {"title": "Raids open 2026-12-09", "until": "2026-12-09", "why": f"Onyxia needs the Drakefire Amulet ({ony[0]} of {ony[1]} steps done); Mooncloth may rise then"},
+           {"title": "Mooncloth: craft when its 95-hour cooldown is up" + (f"; keep the {mc_text} until 12-09" if mc_n else ""),
+            "until": "2026-12-12",
             "why": "120g does not buy the mount before the raids either way; the raids' crafted tier needs Mooncloth (a guide's figure); "
                    "sell from 12-09, or by 12-12 if the price has not moved (our judgment)"}]
     return [x for x in out if x["until"] >= TODAY.isoformat()]

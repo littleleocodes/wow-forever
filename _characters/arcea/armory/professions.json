@@ -24,7 +24,7 @@
    },
    "tiers": [
     {
-     "skill_points": 232,
+     "skill_points": 240,
      "max_skill_points": 300,
      "tier": {
       "name": "Tailoring",
@@ -474,6 +474,13 @@
       },
       {
        "key": {
+        "href": "https://us.api.blizzard.com/data/wow/recipe/13812?namespace=static-1.60.1_70399-forever-us"
+       },
+       "name": "Enchanted Runecloth Bag",
+       "id": 13812
+      },
+      {
+       "key": {
         "href": "https://us.api.blizzard.com/data/wow/recipe/10396?namespace=static-1.60.1_70399-forever-us"
        },
        "name": "Bolt of Runecloth",
@@ -488,10 +495,31 @@
       },
       {
        "key": {
+        "href": "https://us.api.blizzard.com/data/wow/recipe/10401?namespace=static-1.60.1_70399-forever-us"
+       },
+       "name": "Runecloth Bag",
+       "id": 10401
+      },
+      {
+       "key": {
+        "href": "https://us.api.blizzard.com/data/wow/recipe/10402?namespace=static-1.60.1_70399-forever-us"
+       },
+       "name": "Runecloth Tunic",
+       "id": 10402
+      },
+      {
+       "key": {
         "href": "https://us.api.blizzard.com/data/wow/recipe/10403?namespace=static-1.60.1_70399-forever-us"
        },
        "name": "Cindercloth Vest",
        "id": 10403
+      },
+      {
+       "key": {
+        "href": "https://us.api.blizzard.com/data/wow/recipe/10425?namespace=static-1.60.1_70399-forever-us"
+       },
+       "name": "Runecloth Pants",
+       "id": 10425
       },
       {
        "key": {

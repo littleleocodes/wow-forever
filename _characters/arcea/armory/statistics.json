@@ -4,8 +4,8 @@
    "href": "https://us.api.blizzard.com/profile/wow/character/arcea-fizzlegan/statistics?namespace=profile-forever-us"
   }
  },
- "health": 1990,
- "power": 3610,
+ "health": 2050,
+ "power": 3815,
  "power_type": {
   "key": {
    "href": "https://us.api.blizzard.com/data/wow/power-type/0?namespace=static-1.60.1_70399-forever-us"
@@ -28,11 +28,11 @@
  },
  "intellect": {
   "base": 128,
-  "effective": 167
+  "effective": 180
  },
  "stamina": {
   "base": 44,
-  "effective": 60
+  "effective": 64
  },
  "melee_crit": {
   "rating_bonus": 0.0,
@@ -49,7 +49,7 @@
   "value": 0.0,
   "rating_normalized": 0
  },
- "bonus_armor": 100,
+ "bonus_armor": 124,
  "lifesteal": {
   "rating_bonus": 0.0,
   "value": 0.0,
@@ -73,22 +73,22 @@
  "off_hand_damage_max": 1.9285716,
  "off_hand_speed": 2.0,
  "off_hand_dps": 0.9642858,
- "spell_power": 110,
+ "spell_power": 139,
  "spell_penetration": 17,
  "spell_crit": {
   "rating_bonus": 0.0,
-  "value": 3.0056,
+  "value": 3.224,
   "rating_normalized": 0
  },
- "mana_regen": 139.0,
- "mana_regen_combat": 48.0,
+ "mana_regen": 148.0,
+ "mana_regen_combat": 3.0,
  "armor": {
-  "base": 100,
-  "effective": 462
+  "base": 169,
+  "effective": 625
  },
  "dodge": {
   "rating_bonus": 0.0,
-  "value": 3.7932,
+  "value": 3.8332,
   "rating_normalized": 0
  },
  "parry": {
@@ -103,7 +103,7 @@
  },
  "ranged_crit": {
   "rating_bonus": 0.0,
-  "value": 4.7132,
+  "value": 4.9132,
   "rating_normalized": 0
  },
  "ranged_haste": {
@@ -127,40 +127,40 @@
  },
  "spirit": {
   "base": 120,
-  "effective": 169
+  "effective": 183
  },
  "defense": {
-  "base": 266,
-  "effective": 266
+  "base": 267,
+  "effective": 267
  },
  "fire_resistance": {
-  "base": 6,
-  "effective": 6
+  "base": 11,
+  "effective": 11
  },
  "shadow_resistance": {
-  "base": 0,
-  "effective": 0
+  "base": 5,
+  "effective": 5
  },
  "nature_resistance": {
-  "base": 0,
-  "effective": 0
+  "base": 5,
+  "effective": 5
  },
  "arcane_resistance": {
-  "base": 0,
-  "effective": 0
+  "base": 5,
+  "effective": 5
  },
  "frost_resistance": {
-  "base": 0,
-  "effective": 0
+  "base": 5,
+  "effective": 5
  },
  "movement_speed": 100.0,
  "ranged_attack_power": 0,
- "ranged_damage_min": 49.0,
- "ranged_damage_max": 92.0,
+ "ranged_damage_min": 61.25,
+ "ranged_damage_max": 115.0,
  "expertise": 0.0,
  "off_hand_expertise": 0.0,
  "armor_penetration": 0.0,
- "spell_healing": 110,
+ "spell_healing": 139,
  "melee_hit": {
   "rating_bonus": 1.0,
   "value": 1.0,
@@ -178,7 +178,7 @@
  },
  "spell_hit": {
   "rating_bonus": 1.0,
-  "value": 7.0,
+  "value": 5.0,
   "rating_normalized": 10
  }
 }
