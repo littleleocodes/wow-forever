@@ -168,7 +168,8 @@ CHAINS = {
     "seal": [(4742, "Seal of Ascension (Vaelan, Lower Blackrock Spire: the three gems and the unadorned seal)"),
              (4743, "Seal of Ascension (Emberstrife forges it)")],
     "scholo": [(5092, "Clear the Way"), (5097, "All Along the Watchtowers (Western Plaguelands)"), (5533, "Scholomance"),
-               (5537, "Skeletal Fragments (15 from Scholomance, to Alchemist Arbington at Chillwind Camp)"),
+               (5537, "Skeletal Fragments (15, from the open-world skeletons of Western Plaguelands, most around Andorhal; 80% a kill in "
+                       "Classic's data; to Alchemist Arbington at Chillwind Camp)"),
                (5538, "Mold Rhymes With... (Krinkle Goodsteel, Tanaris)"), (5801, "Fire Plume Forged"), (5803, "Araj's Scarab"),
                (5505, "The Key to Scholomance")],
     "eye": [(5001, "Bijou's Belongings (Lower Blackrock Spire)"), (5002, "Message to Maxwell"), (5081, "Maxwell's Mission"),
