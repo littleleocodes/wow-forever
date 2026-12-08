@@ -61,6 +61,10 @@ def load(name, ctx=None):
     worn_slot = {it["slot"]["type"]: (it["item"]["id"], it["name"]) for it in arm["equipment"]["equipped_items"]}
     reps = {r["faction"]["name"]: r["standing"] for r in arm["reputations"]["reputations"]}
     done = {q["id"] for q in arm["quests-completed"]["quests"]}
+    try:
+        log = {q["id"] for q in json.loads((d / "armory" / "quests.json").read_text(encoding="utf-8")).get("in_progress", [])}
+    except (OSError, ValueError, KeyError):
+        log = set()
     skills, recipes = {}, set()
     for p in arm["professions"].get("primaries", []) + arm["professions"].get("secondaries", []):
         for t in p.get("tiers", []):
@@ -73,7 +77,7 @@ def load(name, ctx=None):
                  else f"ForeverTape, {(rec or {}).get('when')}")
     return {"cfg": cfg, "dir": name, "name": char, "level": head.get("level") or arm["profile"]["level"], "own": own, "where": where, "bags_when": when,
             "gold": gold, "gold_from": gold_from, "worn": worn, "worn_slot": worn_slot, "reps": reps,
-            "done": done, "skills": skills, "recipes": recipes, "fetched": fetched, "exp": exports(cfg, char),
+            "done": done, "log": log, "skills": skills, "recipes": recipes, "fetched": fetched, "exp": exports(cfg, char),
             "snap": {"specializations": json.loads((d / "armory" / "specializations.json").read_text(encoding="utf-8"))},
             "logout": datetime.datetime.fromtimestamp(arm["profile"]["last_login_timestamp"] / 1000).strftime("%Y-%m-%d %H:%M")}
 
@@ -150,7 +154,39 @@ def raw_rep(st):
 # Ticks: each item says what ticks it; check() returns (state, source text). state: True, False, or a (have, need) pair
 
 
-ONYXIA_KEY = [4182, 4183, 4184, 4185, 4186, 4223, 4224, 4241, 4242, 4264, 4282, 4322, 6402, 6403, 6501, 6502]
+# The Keys rows' chains, in order: (quest id, the step as the row names it). The "Next:" line is the first step the armory has not seen done,
+# from the same check that makes the count (the Delegator, 2026-12-08: the text had stayed on steps done since). Names and NPCs are
+# Classic's quest data (raw/2026-11-09-cmangos-classic-db-c33f90b8e: quests, quest_geo, spawns), not checked in Forever.
+CHAINS = {
+    "onyxia": [(4182, "Dragonkin Menace"), (4183, "The True Masters"), (4184, "The True Masters"), (4185, "The True Masters"),
+               (4186, "The True Masters"), (4223, "The True Masters"), (4224, "The True Masters"), (4241, "Marshal Windsor"),
+               (4242, "Abandoned Hope"), (4264, "A Crumpled Up Note"), (4282, "A Shred of Hope"), (4322, "Jail Break!"),
+               (6402, "Stormwind Rendezvous (Squire Rowe, outside Stormwind)"), (6403, "The Great Masquerade"),
+               (6501, "The Dragon's Eye: Highlord Bolvar's Fragment of the Dragon's Eye to Haleh, in Mazthoril, Winterspring (54.5, 51.2)"),
+               (6502, "Drakefire Amulet: the Blood of the Black Dragon Champion from General Drakkisath in Upper Blackrock Spire, back "
+                      "to Haleh, who gives the amulet")],
+    "seal": [(4742, "Seal of Ascension (Vaelan, Lower Blackrock Spire: the three gems and the unadorned seal)"),
+             (4743, "Seal of Ascension (Emberstrife forges it)")],
+    "scholo": [(5092, "Clear the Way"), (5097, "All Along the Watchtowers (Western Plaguelands)"), (5533, "Scholomance"),
+               (5537, "Skeletal Fragments (15 from Scholomance, to Alchemist Arbington at Chillwind Camp)"),
+               (5538, "Mold Rhymes With... (Krinkle Goodsteel, Tanaris)"), (5801, "Fire Plume Forged"), (5803, "Araj's Scarab"),
+               (5505, "The Key to Scholomance")],
+    "eye": [(5001, "Bijou's Belongings (Lower Blackrock Spire)"), (5002, "Message to Maxwell"), (5081, "Maxwell's Mission"),
+            (5089, "General Drakkisath's Command (drops from Overlord Wyrmthalak)"),
+            (5102, "General Drakkisath's Demise (Upper Blackrock Spire): Eye of the Beast")],
+}
+
+
+ONYXIA_KEY = [i for i, _ in CHAINS["onyxia"]]
+
+
+def chain_next(C, key, after=2):
+    """'Next: X (in your log), then Y, then Z.' from the armory's done quests and quest log; '' when the chain is done."""
+    left = [(i, t) for i, t in CHAINS[key] if i not in C["done"]]
+    if not left:
+        return ""
+    names = [t + (" (in your quest log)" if i in C.get("log", set()) else "") for i, t in left[:1 + after]]
+    return "Next: " + ", then ".join(names) + (f", then {len(left) - 1 - after} more." if len(left) > 1 + after else ".")
 
 
 def held(C, item, name):
@@ -329,7 +365,7 @@ RUNS = [
                "General Drakkisath's Command (Wyrmthalak) for Eye of the Beast"], "note": ""},
     {"name": "Upper Blackrock Spire (10 players)", "short": "UBRS", "reals": 6, "ad": False, "group": 10, "needs": "Seal of Ascension",
      "drops": [(22267, "Spellweaver's Turban", "Head", 0.22), (12589, "Dustfeather Sash", "Waist", 0.17)],
-     "steps": ["Blood of the Black Dragon Champion (Drakkisath): The Dragon's Eye, Onyxia", "General Drakkisath's Demise: Eye of the Beast",
+     "steps": ["Blood of the Black Dragon Champion (Drakkisath): Drakefire Amulet, Onyxia", "General Drakkisath's Demise: Eye of the Beast",
                "Lord Valthalak (the Tier 0.5 chain)"], "note": "a 10-player group"},
     {"name": "Blackrock Depths", "short": "BRD", "reals": 2, "ad": False, "group": 5,
      "drops": [(11623, "Spritecaster Cape", "Back", 0.26)], "steps": [], "note": "you have finished its Onyxia steps"},
@@ -395,7 +431,7 @@ def items(C, lists, val, ctx=None):
     def add(track, title, tick, detail, tier="clear", at60=False, when=None, src=None, progress_label=None, id_=None):
         state, how = check(tick, C)
         E.append({"id": id_ or re.sub(r"[^a-z0-9]+", "-", (track + " " + title).lower())[:60], "track": track, "title": title,
-                  "tick": tick, "state": state, "done": done_of(state), "how": how, "detail": detail, "tier": tier, "at60": at60,
+                  "tick": tick, "state": state, "done": done_of(state), "how": how, "detail": [x for x in detail if x], "tier": tier, "at60": at60,
                   "when": when, "src": src, "label": progress_label})
 
     # -- Gold: the mount first (the user's order)
@@ -407,22 +443,21 @@ def items(C, lists, val, ctx=None):
          "Tier 0.5 from the vendor and the weapon wait until after the mount."], at60=True)
     # -- Keys and attunements
     add("Keys and attunements", "Onyxia: the Drakefire Amulet", {"kind": "quest", "ids": ONYXIA_KEY},
-        ["Next: Stormwind Rendezvous (Squire Rowe, outside Stormwind), then The Great Masquerade, then The Dragon's Eye: the Blood of "
-         "the Black Dragon Champion from General Drakkisath in Upper Blackrock Spire (needs the Seal of Ascension), then the amulet.",
+        [chain_next(C, "onyxia"),
+         "Haleh's place and the chain are Classic's (not checked in Forever). Upper Blackrock Spire's door: in Classic one group "
+         "member's Seal of Ascension opens it for the group; no Forever source found, so get your own if you can.",
          "The amulet only has to be in your bags (Blizzard's raid overview). Onyxia's Lair opens 2026-12-09, 40 players."],
         progress_label="steps done")
-    add("Keys and attunements", "Seal of Ascension (Upper Blackrock Spire)", {"kind": "quest", "ids": [4742, 4743]},
-        ["Vaelan in Lower Blackrock Spire: the three gems from Highlord Omokk, War Master Voone and Overlord Wyrmthalak, and the "
+    add("Keys and attunements", "Seal of Ascension (Upper Blackrock Spire)", {"kind": "quest", "ids": [i for i, _ in CHAINS["seal"]]},
+        [chain_next(C, "seal"), "Vaelan in Lower Blackrock Spire: the three gems from Highlord Omokk, War Master Voone and Overlord Wyrmthalak, and the "
          "unadorned seal from the spire's trash; then Emberstrife forges it (Classic's chain; Method's Forever guide, 2026-11-30).",
          "Upper Blackrock Spire is a 10-player instance in Forever (Warcraft Tavern)."], progress_label="steps done")
-    add("Keys and attunements", "Scholomance: the Skeleton Key", {"kind": "quest", "ids": [5092, 5097, 5533, 5537, 5538, 5801, 5803, 5505]},
-        ["Next: All Along the Watchtowers (Western Plaguelands), then Scholomance, Skeletal Fragments, Mold Rhymes With..., Fire Plume "
-         "Forged, Araj's Scarab, The Key to Scholomance (Classic's Alliance chain; Warcraft Tavern says Forever's Scholomance is "
-         "\"based on Classic\": not checked in game).",
+    add("Keys and attunements", "Scholomance: the Skeleton Key", {"kind": "quest", "ids": [i for i, _ in CHAINS["scholo"]]},
+        [chain_next(C, "scholo", after=4),
+         "Classic's Alliance chain; Warcraft Tavern says Forever's Scholomance is \"based on Classic\": not checked in game.",
          "Scholomance holds Fire's Witchblade and Bonecreeper Stylus, and 13 Reals a clear."], progress_label="steps done")
-    add("Keys and attunements", "Eye of the Beast (trinket, 7% spell hit for 20 s)", {"kind": "quest", "ids": [5001, 5002, 5081, 5089, 5102]},
-        ["Bijou's Belongings (Lower Blackrock Spire), Message to Maxwell, Maxwell's Mission; General Drakkisath's Command drops from "
-         "Overlord Wyrmthalak and starts General Drakkisath's Demise (Upper Blackrock Spire): Eye of the Beast. In both Fire lists."],
+    add("Keys and attunements", "Eye of the Beast (trinket, 7% spell hit for 20 s)", {"kind": "quest", "ids": [i for i, _ in CHAINS["eye"]]},
+        [chain_next(C, "eye", after=4), "In both Fire lists."],
         progress_label="steps done")
     # -- Reals
     rr = currency(C, 3469, "Tarnished Undermine Real")   # the client's name is singular
