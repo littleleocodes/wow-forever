@@ -255,6 +255,8 @@ def sim_presets(repo, entry):
             return siml_talents(imports[m.group(1)])
         m = re.fullmatch(r"(\w+)(?:\.player\.talentsString)?", expr)
         if m and m.group(1) in imports and imports[m.group(1)].exists():
+            if imports[m.group(1)].suffix == ".siml":   # (2026-12-08, 9d41fb0) Enhancement's presets read DefaultsJson.player.talentsString of
+                return siml_talents(imports[m.group(1)])   # an import of defaults.siml: SIML, not JSON
             return (json.load(open(imports[m.group(1)], encoding="utf-8")).get("player") or {}).get("talentsString")
         return None
     out = []

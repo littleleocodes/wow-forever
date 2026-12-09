@@ -1,4 +1,4 @@
-"""Upstream parity report after the push of ec64070d (2026-12-04 night; the Delegator's design, read-only). Reads the parity records the
+"""Upstream parity report at the December re-pin, stage C (2026-12-08, pin 9d41fb062; the Delegator's design, read-only). Reads the parity records the
 lane wrote in its own worktree (upstream_race.py: mage and druid; siml_upstream_race.py: the hunter and the paladin; warlock_upstream_race.py
 --shards 32; tank_upstream_race.py: the three tanks) and writes deep-runs/parity-1208.md and .json. Nothing in the main tree is written.
 
@@ -95,10 +95,10 @@ def main():
     js = {"line": LINE, "fights": 10000, "seeds": [1, 2], "rows": out, "siml_note": si.get("_open")}
     (HERE / "parity-1208.json").write_text(json.dumps(js, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     nb = sum(len(r.get("breaks") or []) for r in out)
-    md = ["# Upstream parity after the push of ec64070d (2026-12-04 night)", "",
+    md = ["# Upstream parity at the December re-pin (2026-12-08, pin 9d41fb062)", "",
           "What it compares: for each raid entry, our raid rotation against the official simulator's own rotations of that tree, each",
           "crossed with our builds and the simulator's preset builds (and its option sets where it ships them), full raid, the entry's gear,",
-          "the same fights, 10,000 fights on seeds 1 and 2, on the pin 496baf7f1. An arm is rotation|build or rotation|options|build. A",
+          "the same fights, 10,000 fights on seeds 1 and 2, on the pin 9d41fb062. An arm is rotation|build or rotation|options|build. A",
           "break is an arm with any upstream part more than 0.5% above our best all-ours arm on both seeds (tanks: tank value). Read-only:",
           "the races ran in a separate worktree; nothing in the main tree was written.", "",
           f"Result: {len(out)} entries, {nb} breaks"
@@ -107,7 +107,7 @@ def main():
           "Not raced here, level with upstream by construction: Destruction (destro-raid) and Affliction (affliction-wrack-raid) run",
           "the simulator's own build files (rotation, talents, options), and Balance (balance-dps) runs the simulator's Moonkin preset",
           "under the simulator's own rotation (apls/druid/upstream/balance-default.apl.json); the preset gate shows the pick and the preset",
-          "at the same numbers on both seeds (878.7 / 878.9). No parity config: the priest, rogue, shaman and warrior damage entries",
+          "at the same numbers on both seeds (872.8 / 873.5). No parity config: the priest, rogue, shaman and warrior damage entries",
           "(the parity tools hold no config for them; upstream ships no rotation for the priest and the shaman), as after the 2026-11-24 push.", "",
           "A break matters for the pushed pages only in an entry that holds a page's pick (the last column); the other entries are",
           "research entries (alternatives, older families).", "",

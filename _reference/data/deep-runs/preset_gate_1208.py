@@ -1,4 +1,4 @@
-"""The preset gate after the push of ec64070d (2026-12-04 night; the Delegator's design, read-only): every raid pick of the pushed pages
+"""The preset gate at the December re-pin, stage C (2026-12-08, pin 9d41fb062; the Delegator's design, read-only): every raid pick of the pushed pages
 against every simulator preset of its spec, raced fresh on the pin, in the pages' own setting (page_setting.page_entry: each build in its
 spec's True Pre-BiS main set, full raid, the entry's raid rotation and options, 10,000 fights, seeds 1 and 2; tanks by tank value in the
 tank list set). Nothing the pages read is written: the fresh records go to deep-runs/pg1208/, the report to deep-runs/preset-gate-1208.md
@@ -137,9 +137,9 @@ def report(classes):
     unit = lambda k: "tank value" if k.endswith("(tank)") else "DPS"
     ahead = [(r, x) for r in out for x in r["presets"] if x["verdict"] != "within"]
     drift = [r for r in out if abs(r.get("drift") or 0) > 0.001] + [r for r in out if any(abs(x.get("drift") or 0) > 0.001 for x in r["presets"])]
-    md += ["# Preset gate after the push of ec64070d (2026-12-04 night)", "",
+    md += ["# Preset gate at the December re-pin (2026-12-08, pin 9d41fb062)", "",
            "What it compares: each raid pick on the pushed pages against every simulator preset of the same spec, raced fresh on the pin",
-           "(496baf7f1) in the pages' own setting: each build in its spec's True Pre-BiS set, full raid, the entry's raid rotation, 10,000",
+           "(9d41fb062) in the pages' own setting: each build in its spec's True Pre-BiS set, full raid, the entry's raid rotation, 10,000",
            "fights on seeds 1 and 2 (tanks: tank value). A preset is AHEAD when it is more than 0.5% above the pick on both seeds and passes",
            "the rules (an entry rotation built for its spec, its signature spells); AHEAD-FAILS is ahead but breaks a rule. Read-only: no",
            "build, rotation, set or page was written. The simulator ships no leveling presets, so the leveling picks have nothing to gate.", "",

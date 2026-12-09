@@ -1,0 +1,1948 @@
+{
+ "made": "2026-12-08T21:59",
+ "line": 0.005,
+ "fights": 10000,
+ "seeds": [
+  1,
+  2
+ ],
+ "setting": "page_setting.page_entry (True Pre-BiS main set, full raid, entry raid rotation)",
+ "rows": [
+  {
+   "spec": "druid|Balance",
+   "pick": "balance-moonkin-sim-raid",
+   "entry": "balance-dps",
+   "stored": 878.8,
+   "presets": [
+    {
+     "label": "sim preset: Moonkin",
+     "entry": "balance-dps",
+     "seeds": [
+      872.8223801728453,
+      873.5298966654407
+     ],
+     "gaps": [
+      0.0,
+      0.0
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Default",
+     "entry": "balance-dps",
+     "seeds": [
+      872.8223801728453,
+      873.5298966654407
+     ],
+     "gaps": [
+      0.0,
+      0.0
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    872.8223801728453,
+    873.5298966654407
+   ],
+   "fresh_mean": 873.176138419143,
+   "drift": -0.0063994783578255054
+  },
+  {
+   "spec": "druid|Feral Combat",
+   "pick": "feral-combat-open-raid",
+   "entry": "feral-cat-dps",
+   "stored": 1030.6,
+   "presets": [
+    {
+     "label": "sim preset: Cat",
+     "entry": "feral-cat-dps",
+     "seeds": [
+      1018.5580906361099,
+      1018.5561462136897
+     ],
+     "gaps": [
+      -0.011999233811857302,
+      -0.01176259224678966
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Hybrid",
+     "entry": "feral-cat-dps",
+     "seeds": [
+      957.4594834548755,
+      957.4073219502419
+     ],
+     "gaps": [
+      -0.07126484788241905,
+      -0.07109123682068275
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    1030.9284420556291,
+    1030.6796102056185
+   ],
+   "fresh_mean": 1030.8040261306237,
+   "drift": 0.0001979683006245736
+  },
+  {
+   "spec": "druid|Feral Combat (tank)",
+   "pick": "feral-combat-bear-preset-tank",
+   "entry": "feral-bear-tank",
+   "stored": 1.93436,
+   "presets": [
+    {
+     "label": "sim preset: Bear",
+     "entry": "feral-bear-tank",
+     "seeds": [
+      1.9851713158341975,
+      1.9861812697036334
+     ],
+     "gaps": [
+      0.0,
+      0.0
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": null,
+     "drift": 2.220446049250313e-16
+    },
+    {
+     "label": "sim preset: Hybrid",
+     "entry": "feral-bear-tank",
+     "seeds": [
+      1.9418024359450063,
+      1.9409198879918261
+     ],
+     "gaps": [
+      -0.02184641675167809,
+      -0.022788142453161297
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": null,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    1.9851713158341975,
+    1.9861812697036334
+   ],
+   "fresh_mean": 1.9856762927689156,
+   "drift": 0.026528822333441227
+  },
+  {
+   "spec": "hunter|Beast Mastery",
+   "pick": "beast-mastery-ml-raid",
+   "entry": "bm-raid",
+   "stored": 1053.35,
+   "presets": [
+    {
+     "label": "sim preset: BM",
+     "entry": "bm-raid",
+     "seeds": [
+      957.265003870819,
+      957.3756624562928
+     ],
+     "gaps": [
+      -0.006883455883296641,
+      -0.006886128535012137
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: BM",
+     "entry": "mm-raid",
+     "seeds": [
+      952.5566745639115,
+      952.4466798076413
+     ],
+     "gaps": [
+      -0.011768121791829511,
+      -0.011999106890893008
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Marksmanship, not Beast Mastery's"
+     ],
+     "own_rotation": false,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: BM",
+     "entry": "mm-lonewolf-raid",
+     "seeds": [
+      658.8619917892163,
+      658.9500897605511
+     ],
+     "gaps": [
+      -0.316462273571369,
+      -0.3164517332043856
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Marksmanship, not Beast Mastery's",
+      "signature: never casts Bestial Wrath; core share 0% under 30% (pet)"
+     ],
+     "own_rotation": false,
+     "signature": false,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    963.8999667679775,
+    964.0139866781078
+   ],
+   "fresh_mean": 963.9569767230427,
+   "drift": -0.0848654514424999
+  },
+  {
+   "spec": "hunter|Hybrid Beast Mastery/Marksmanship",
+   "pick": "beast-marks-ml-raid",
+   "entry": "bm-raid",
+   "stored": 1052.22,
+   "presets": [],
+   "fresh": [
+    964.2257477313323,
+    964.1898471307485
+   ],
+   "fresh_mean": 964.2077974310404,
+   "drift": -0.08364429736077972
+  },
+  {
+   "spec": "hunter|Hybrid Beast Mastery/Survival",
+   "pick": "beast-survival-sv-melee-preset-raid",
+   "entry": "survival-pet-raid",
+   "stored": 1034.83,
+   "presets": [
+    {
+     "label": "sim preset: SV Melee",
+     "entry": "survival-pet-raid",
+     "seeds": [
+      984.3669150077777,
+      983.8025612094499
+     ],
+     "gaps": [
+      0.0,
+      0.0
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: SV Melee",
+     "entry": "melee-dps",
+     "seeds": [
+      798.0536528488814,
+      797.9472178223763
+     ],
+     "gaps": [
+      -0.18927217008042596,
+      -0.18891528718789885
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    984.3669150077777,
+    983.8025612094499
+   ],
+   "fresh_mean": 984.0847381086138,
+   "drift": -0.049037292976997326
+  },
+  {
+   "spec": "hunter|Marksmanship",
+   "pick": "mm-lone-wolf-raid",
+   "entry": "mm-lonewolf-raid",
+   "stored": 1093.06,
+   "presets": [
+    {
+     "label": "sim preset: MM",
+     "entry": "mm-raid",
+     "seeds": [
+      975.7678175233899,
+      975.964660009933
+     ],
+     "gaps": [
+      0.01052235594226536,
+      0.010773006025299292
+     ],
+     "verdict": "AHEAD",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: MM",
+     "entry": "mm-lonewolf-raid",
+     "seeds": [
+      822.8088137532069,
+      823.0074882114344
+     ],
+     "gaps": [
+      -0.14788468523761256,
+      -0.14763947207644168
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    965.6073532520036,
+    965.5626477875142
+   ],
+   "fresh_mean": 965.5850005197589,
+   "drift": -0.11662214286520511
+  },
+  {
+   "spec": "hunter|Survival",
+   "pick": "survival-raptor-raid",
+   "entry": "survival-pet-raid",
+   "stored": 1048.9,
+   "presets": [],
+   "fresh": [
+    994.9115427536444,
+    995.0969798233758
+   ],
+   "fresh_mean": 995.0042612885102,
+   "drift": -0.051383104882724684
+  },
+  {
+   "spec": "mage|Arcane",
+   "pick": "arcane-fire-raid",
+   "entry": "arcane-dps",
+   "stored": 920.51,
+   "presets": [
+    {
+     "label": "sim preset: Arcane Fire",
+     "entry": "arcane-dps",
+     "seeds": [
+      920.2854928566888,
+      920.7425025932387
+     ],
+     "gaps": [
+      0.0,
+      0.0
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Arcane Fire",
+     "entry": "fire-raid",
+     "seeds": [
+      666.8669105955655,
+      667.6385989632015
+     ],
+     "gaps": [
+      -0.2753695285084613,
+      -0.27489108292185815
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Fire, not Arcane's",
+      "signature: never casts Arcane Blast; core share 0% under 50% (Arcane Blast, Arcane Missiles, Arcane Wrath)"
+     ],
+     "own_rotation": false,
+     "signature": false,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Arcane",
+     "entry": "fire-raid",
+     "seeds": [
+      449.29978334507047,
+      449.26067699340564
+     ],
+     "gaps": [
+      -0.5117821732141141,
+      -0.5120669723314837
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Fire, not Arcane's",
+      "signature: never casts Arcane Blast; core share 0% under 50% (Arcane Blast, Arcane Missiles, Arcane Wrath)"
+     ],
+     "own_rotation": false,
+     "signature": false,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Arcane",
+     "entry": "frost-raid",
+     "seeds": [
+      396.1375967853421,
+      396.24604659630603
+     ],
+     "gaps": [
+      -0.5695492324282129,
+      -0.5696451011218738
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Frost, not Arcane's",
+      "signature: never casts Arcane Blast; core share 0% under 50% (Arcane Blast, Arcane Missiles, Arcane Wrath)"
+     ],
+     "own_rotation": false,
+     "signature": false,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Arcane Fire",
+     "entry": "frost-raid",
+     "seeds": [
+      396.1375967853421,
+      396.24604659630603
+     ],
+     "gaps": [
+      -0.5695492324282129,
+      -0.5696451011218738
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Frost, not Arcane's",
+      "signature: never casts Arcane Blast; core share 0% under 50% (Arcane Blast, Arcane Missiles, Arcane Wrath)"
+     ],
+     "own_rotation": false,
+     "signature": false,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    920.2854928566888,
+    920.7425025932387
+   ],
+   "fresh_mean": 920.5139977249637,
+   "drift": 4.342945718827096e-06
+  },
+  {
+   "spec": "mage|Fire",
+   "pick": "fire-open-raid",
+   "entry": "fire-raid",
+   "stored": 945.13,
+   "presets": [
+    {
+     "label": "sim preset: Fire",
+     "entry": "fire-raid",
+     "seeds": [
+      944.8509130022079,
+      944.5782351269553
+     ],
+     "gaps": [
+      -0.00024320287958801146,
+      -0.0006435698960910452
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Fire Skyborne GT 180",
+     "entry": "fire-raid",
+     "seeds": [
+      936.6584306672746,
+      935.5267044417167
+     ],
+     "gaps": [
+      -0.008911755544276256,
+      -0.010220018999177016
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Fire Skyborne LT 180",
+     "entry": "fire-raid",
+     "seeds": [
+      936.6094171780499,
+      935.250266645644
+     ],
+     "gaps": [
+      -0.008963617238358146,
+      -0.010512488038537993
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Fire",
+     "entry": "frost-raid",
+     "seeds": [
+      373.7479373966196,
+      374.1184536240709
+     ],
+     "gaps": [
+      -0.604533333587273,
+      -0.6041855842682045
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Frost, not Fire's",
+      "signature: never casts Fireball, Pyroblast; core share 0% under 60% (Fireball, Pyroblast, Fire Blast, Scorch, Ignite, Flamestrike)"
+     ],
+     "own_rotation": false,
+     "signature": false,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Fire Skyborne LT 180",
+     "entry": "frost-raid",
+     "seeds": [
+      373.7479373966196,
+      374.1184536240709
+     ],
+     "gaps": [
+      -0.604533333587273,
+      -0.6041855842682045
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Frost, not Fire's",
+      "signature: never casts Fireball, Pyroblast; core share 0% under 60% (Fireball, Pyroblast, Fire Blast, Scorch, Ignite, Flamestrike)"
+     ],
+     "own_rotation": false,
+     "signature": false,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Fire Skyborne GT 180",
+     "entry": "frost-raid",
+     "seeds": [
+      373.7479373966196,
+      374.1184536240709
+     ],
+     "gaps": [
+      -0.604533333587273,
+      -0.6041855842682045
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Frost, not Fire's",
+      "signature: never casts Fireball, Pyroblast; core share 0% under 60% (Fireball, Pyroblast, Fire Blast, Scorch, Ignite, Flamestrike)"
+     ],
+     "own_rotation": false,
+     "signature": false,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    945.0807593643285,
+    945.1865287230322
+   ],
+   "fresh_mean": 945.1336440436803,
+   "drift": 3.855600478663845e-06
+  },
+  {
+   "spec": "mage|Frost",
+   "pick": "frost-ml-raid",
+   "entry": "frost-raid",
+   "stored": 853.61,
+   "presets": [
+    {
+     "label": "sim preset: Frost Med",
+     "entry": "frost-raid",
+     "seeds": [
+      846.712363406376,
+      847.3205550922318
+     ],
+     "gaps": [
+      -0.008033760179968041,
+      -0.007418923834113689
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Frost Incin",
+     "entry": "frost-raid",
+     "seeds": [
+      828.8328215132724,
+      828.2340758385625
+     ],
+     "gaps": [
+      -0.028980545307864536,
+      -0.029777496400269277
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Frost Med",
+     "entry": "fire-raid",
+     "seeds": [
+      415.47803875819716,
+      415.1423075763423
+     ],
+     "gaps": [
+      -0.5132465219041978,
+      -0.5136877112921427
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Fire, not Frost's",
+      "signature: never casts Frostbolt; core share 0% under 60% (Frostbolt, Ice Lance, Cone of Cold, Blizzard)"
+     ],
+     "own_rotation": false,
+     "signature": false,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Frost Incin",
+     "entry": "fire-raid",
+     "seeds": [
+      412.4449598296306,
+      412.20675709661754
+     ],
+     "gaps": [
+      -0.516799926850056,
+      -0.5171265182900296
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Fire, not Frost's",
+      "signature: never casts Frostbolt; core share 0% under 60% (Frostbolt, Ice Lance, Cone of Cold, Blizzard)"
+     ],
+     "own_rotation": false,
+     "signature": false,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    853.5697379781708,
+    853.6537472235893
+   ],
+   "fresh_mean": 853.61174260088,
+   "drift": 2.0414485304431906e-06
+  },
+  {
+   "spec": "mage|Hybrid Arcane/Frost",
+   "pick": "arcane-frost-open-raid",
+   "entry": "arcane-frost-raid",
+   "stored": 761.82,
+   "presets": [],
+   "fresh": [
+    761.9060282814452,
+    761.7346085356635
+   ],
+   "fresh_mean": 761.8203184085544,
+   "drift": 4.1795772531827424e-07
+  },
+  {
+   "spec": "mage|Hybrid Fire/Frost",
+   "pick": "frostfire-ffb-raid",
+   "entry": "frostfire-raid",
+   "stored": 870.64,
+   "presets": [
+    {
+     "label": "sim preset: FFB",
+     "entry": "frostfire-raid",
+     "seeds": [
+      870.676685436756,
+      870.6126423377315
+     ],
+     "gaps": [
+      0.0,
+      0.0
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: FFB",
+     "entry": "fire-raid",
+     "seeds": [
+      656.6424789449957,
+      657.216715550295
+     ],
+     "gaps": [
+      -0.2458251266764938,
+      -0.24511007124182682
+     ],
+     "verdict": "within",
+     "fails": [
+      "signature: never casts Frostfire Bolt; core share 0% under 30% (Frostfire Bolt)"
+     ],
+     "own_rotation": true,
+     "signature": false,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: FFB",
+     "entry": "frost-raid",
+     "seeds": [
+      461.07008674158453,
+      461.12335086953425
+     ],
+     "gaps": [
+      -0.470446269604315,
+      -0.47034613507179757
+     ],
+     "verdict": "within",
+     "fails": [
+      "signature: never casts Frostfire Bolt; core share 0% under 30% (Frostfire Bolt)"
+     ],
+     "own_rotation": true,
+     "signature": false,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    870.676685436756,
+    870.6126423377315
+   ],
+   "fresh_mean": 870.6446638872437,
+   "drift": 5.3568492646149934e-06
+  },
+  {
+   "spec": "paladin|Hybrid Holy/Retribution",
+   "pick": "shockadin-holy-shock-raid",
+   "entry": "shockadin-raid",
+   "stored": 914.42,
+   "presets": [],
+   "fresh": [
+    915.80102360096,
+    916.3581995118061
+   ],
+   "fresh_mean": 916.079611556383,
+   "drift": 0.001814933571425703
+  },
+  {
+   "spec": "paladin|Hybrid Protection/Retribution",
+   "pick": "prot-ret-ml-raid",
+   "entry": "ret-dps",
+   "stored": 803.37,
+   "presets": [],
+   "fresh": [
+    800.784754315921,
+    800.8674931084292
+   ],
+   "fresh_mean": 800.8261237121751,
+   "drift": -0.0031665064513547447
+  },
+  {
+   "spec": "paladin|Protection (tank)",
+   "pick": "prot-tank",
+   "entry": "prot-tank",
+   "stored": 1.00013,
+   "presets": [
+    {
+     "label": "sim preset: Default",
+     "entry": "prot-tank",
+     "seeds": [
+      1.0038588371634405,
+      1.0047410487814756
+     ],
+     "gaps": [
+      0.0035572024755350373,
+      0.00442510419624087
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": null,
+     "drift": 4.440892098500626e-16
+    }
+   ],
+   "fresh": [
+    1.0003005655155097,
+    1.0003145526569526
+   ],
+   "fresh_mean": 1.0003075590862311,
+   "drift": 0.0001775360065503495
+  },
+  {
+   "spec": "paladin|Retribution",
+   "pick": "retribution-unsealed-wrath-raid",
+   "entry": "ret-dps",
+   "stored": 937.61,
+   "presets": [
+    {
+     "label": "sim preset: Unsealed Wrath",
+     "entry": "ret-dps",
+     "seeds": [
+      940.3872914895015,
+      941.5533129191825
+     ],
+     "gaps": [
+      0.0038732297009078653,
+      0.003990076744997628
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Holy Shock",
+     "entry": "ret-dps",
+     "seeds": [
+      819.7477855069709,
+      819.7772814836811
+     ],
+     "gaps": [
+      -0.12491069963992907,
+      -0.12586122903775265
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    936.7590086745104,
+    937.8113735663213
+   ],
+   "fresh_mean": 937.2851911204159,
+   "drift": -0.000346422158023163
+  },
+  {
+   "spec": "priest|Hybrid Discipline/Holy",
+   "pick": "smite-open-raid",
+   "entry": "smite-dps",
+   "stored": 668.33,
+   "presets": [],
+   "fresh": [
+    677.4189936725421,
+    677.7757616948929
+   ],
+   "fresh_mean": 677.5973776837175,
+   "drift": 0.013866469683715188
+  },
+  {
+   "spec": "priest|Shadow",
+   "pick": "shadow-ml-raid",
+   "entry": "shadow-dps",
+   "stored": 832.35,
+   "presets": [
+    {
+     "label": "sim preset: Standard",
+     "entry": "shadow-dps",
+     "seeds": [
+      913.3976974423232,
+      913.6629595846016
+     ],
+     "gaps": [
+      -0.007370457285684862,
+      -0.007616814236752423
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Shadow",
+     "entry": "shadow-dps",
+     "seeds": [
+      913.3976974423232,
+      913.6629595846016
+     ],
+     "gaps": [
+      -0.007370457285684862,
+      -0.007616814236752423
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    920.17984367528,
+    920.6755744071764
+   ],
+   "fresh_mean": 920.4277090412282,
+   "drift": 0.10581811622662118
+  },
+  {
+   "spec": "rogue|Assassination",
+   "pick": "assassination-open-raid",
+   "entry": "assassination-raid",
+   "stored": 917.07,
+   "presets": [
+    {
+     "label": "sim preset: Asn Muti",
+     "entry": "assassination-raid",
+     "seeds": [
+      1065.7120078569076,
+      1065.3010681628336
+     ],
+     "gaps": [
+      -0.0018136409952771437,
+      -0.0028881903207944593
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Asn Muti",
+     "entry": "combat-daggers-raid",
+     "seeds": [
+      1057.2013901631926,
+      1058.1694475074694
+     ],
+     "gaps": [
+      -0.009785008893865244,
+      -0.00956332037569918
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Combat, not Assassination's"
+     ],
+     "own_rotation": false,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    1067.6483386524271,
+    1068.3867724980273
+   ],
+   "fresh_mean": 1068.017555575227,
+   "drift": 0.1645976376669469
+  },
+  {
+   "spec": "rogue|Combat",
+   "pick": "combat-venom-preset-raid",
+   "entry": "combat-swords-raid",
+   "stored": 907.89,
+   "presets": [
+    {
+     "label": "sim preset: Combat Venom",
+     "entry": "combat-swords-raid",
+     "seeds": [
+      1036.8616322665014,
+      1037.7101847901451
+     ],
+     "gaps": [
+      0.0,
+      0.0
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Combat SS",
+     "entry": "combat-swords-raid",
+     "seeds": [
+      1003.9510316512965,
+      1003.6766443834931
+     ],
+     "gaps": [
+      -0.03174059063528545,
+      -0.03279676821668143
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Combat BS",
+     "entry": "combat-swords-raid",
+     "seeds": [
+      981.8699269089796,
+      981.7150842370025
+     ],
+     "gaps": [
+      -0.05303668652230298,
+      -0.05396024957051604
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Combat BS",
+     "entry": "combat-daggers-raid",
+     "seeds": [
+      959.7396064828163,
+      960.3569694045507
+     ],
+     "gaps": [
+      -0.07438024841858804,
+      -0.07454221469478739
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Combat Venom",
+     "entry": "combat-daggers-raid",
+     "seeds": [
+      910.766180035959,
+      910.9465864735754
+     ],
+     "gaps": [
+      -0.12161261281788127,
+      -0.12215703399134026
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Combat SS",
+     "entry": "combat-daggers-raid",
+     "seeds": [
+      862.0252742992477,
+      862.0071751066997
+     ],
+     "gaps": [
+      -0.16862072288765717,
+      -0.1693179967381525
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    1036.8616322665014,
+    1037.7101847901451
+   ],
+   "fresh_mean": 1037.2859085283233,
+   "drift": 0.1425237732856659
+  },
+  {
+   "spec": "rogue|Hybrid Assassination/Combat",
+   "pick": "daggers-split-open-raid",
+   "entry": "combat-daggers-raid",
+   "stored": 887.07,
+   "presets": [],
+   "fresh": [
+    995.534204738371,
+    995.8524047985876
+   ],
+   "fresh_mean": 995.6933047684793,
+   "drift": 0.1224517848292459
+  },
+  {
+   "spec": "rogue|Hybrid Assassination/Subtlety",
+   "pick": "hybrid-assassination-subtlety-open-raid",
+   "entry": "subtlety-raid",
+   "stored": 893.61,
+   "presets": [
+    {
+     "label": "sim preset: Hemo Seal Fate",
+     "entry": "combat-swords-raid",
+     "seeds": [
+      1062.6361673846063,
+      1062.7346283743766
+     ],
+     "gaps": [
+      -0.0037687448108482124,
+      -0.0038149942910368217
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Combat, not Hybrid Assassination/Subtlety's"
+     ],
+     "own_rotation": false,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    1066.656122109767,
+    1066.8044813804956
+   ],
+   "fresh_mean": 1066.7303017451313,
+   "drift": 0.19373138365185172
+  },
+  {
+   "spec": "rogue|Subtlety",
+   "pick": "subtlety-ml-raid",
+   "entry": "subtlety-raid",
+   "stored": 898.67,
+   "presets": [
+    {
+     "label": "sim preset: Death Mark with Slice",
+     "entry": "combat-daggers-raid",
+     "seeds": [
+      1090.1036630789172,
+      1089.3566094244707
+     ],
+     "gaps": [
+      -0.032781260857554395,
+      -0.03402811508880976
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Combat, not Subtlety's"
+     ],
+     "own_rotation": false,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Death Mark no Slice",
+     "entry": "combat-daggers-raid",
+     "seeds": [
+      1057.5534322625551,
+      1057.5198202464073
+     ],
+     "gaps": [
+      -0.06166217766878246,
+      -0.06225894692642231
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Combat, not Subtlety's"
+     ],
+     "own_rotation": false,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    1127.0497757781488,
+    1127.731175659035
+   ],
+   "fresh_mean": 1127.390475718592,
+   "drift": 0.25450997108904483
+  },
+  {
+   "spec": "shaman|Elemental",
+   "pick": "opt-elemental-dps-raid-dps",
+   "entry": "elemental-dps",
+   "stored": 857.58,
+   "presets": [
+    {
+     "label": "sim preset: Standard",
+     "entry": "elemental-dps",
+     "seeds": [
+      865.2871824142962,
+      865.6288621598836
+     ],
+     "gaps": [
+      -0.0002922929195608992,
+      0.0005329432430791758
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Default",
+     "entry": "elemental-dps",
+     "seeds": [
+      865.2871824142962,
+      865.6288621598836
+     ],
+     "gaps": [
+      -0.0002922929195608992,
+      0.0005329432430791758
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Mana Tide",
+     "entry": "elemental-dps",
+     "seeds": [
+      845.2354708869369,
+      846.2044972387226
+     ],
+     "gaps": [
+      -0.02345899521384831,
+      -0.02191861521894345
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    865.540173678658,
+    865.1677768390873
+   ],
+   "fresh_mean": 865.3539752588727,
+   "drift": 0.00906501464454923
+  },
+  {
+   "spec": "shaman|Enhancement",
+   "pick": "enhancement-open-raid",
+   "entry": "enhancement-dps",
+   "stored": 945.46,
+   "presets": [
+    {
+     "label": "sim preset: Standard",
+     "entry": "enhancement-dps",
+     "seeds": [
+      1018.7022883029883,
+      1018.205290905655
+     ],
+     "gaps": [
+      -0.019659090128306467,
+      -0.020330345688794438
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Default",
+     "entry": "enhancement-dps",
+     "seeds": [
+      1018.7022883029883,
+      1018.205290905655
+     ],
+     "gaps": [
+      -0.019659090128306467,
+      -0.020330345688794438
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    1039.1306514346275,
+    1039.33533760576
+   ],
+   "fresh_mean": 1039.2329945201936,
+   "drift": 0.09918240276711199
+  },
+  {
+   "spec": "shaman|Hybrid Elemental/Enhancement",
+   "pick": "elemental-enhancement-ml-raid",
+   "entry": "enhancement-dps",
+   "stored": 926.77,
+   "presets": [],
+   "fresh": [
+    998.084291281688,
+    998.8281411503251
+   ],
+   "fresh_mean": 998.4562162160066,
+   "drift": 0.07735060070568389
+  },
+  {
+   "spec": "warlock|Affliction",
+   "pick": "affliction-wrack-raid",
+   "entry": "affliction-wrack-raid",
+   "stored": 987.12,
+   "presets": [
+    {
+     "label": "sim preset: Aff (Wrack)",
+     "entry": "affliction-wrack-raid",
+     "seeds": [
+      986.7032835306777,
+      987.5311997416675
+     ],
+     "gaps": [
+      0.0,
+      0.0
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: SM/Ruin",
+     "entry": "affliction-raid",
+     "seeds": [
+      856.3393381999956,
+      856.3127085873236
+     ],
+     "gaps": [
+      -0.13212071704495243,
+      -0.13287528656175096
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Hybrid Affliction/Destruction, not Affliction's",
+      "signature: core share 25% under 30% (Corruption, Bane of Agony, Siphon Life, Drain Life, Wrack, Drain Soul)"
+     ],
+     "own_rotation": false,
+     "signature": false,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: SM/Ruin",
+     "entry": "sb-raid",
+     "seeds": [
+      779.142380461627,
+      780.2382333817789
+     ],
+     "gaps": [
+      -0.21035797339839035,
+      -0.20991029591178012
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Destruction, not Affliction's",
+      "signature: core share 20% under 30% (Corruption, Bane of Agony, Siphon Life, Drain Life, Wrack, Drain Soul)"
+     ],
+     "own_rotation": false,
+     "signature": false,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: SM/Ruin",
+     "entry": "fire-destro-raid",
+     "seeds": [
+      778.5299688930751,
+      779.7240843550177
+     ],
+     "gaps": [
+      -0.21097863776504833,
+      -0.21043093670459323
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Destruction, not Affliction's",
+      "signature: core share 19% under 30% (Corruption, Bane of Agony, Siphon Life, Drain Life, Wrack, Drain Soul)"
+     ],
+     "own_rotation": false,
+     "signature": false,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Aff (Wrack)",
+     "entry": "affliction-raid",
+     "seeds": [
+      708.1667595408222,
+      708.7864579118681
+     ],
+     "gaps": [
+      -0.28229005481078395,
+      -0.28226423823644
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Hybrid Affliction/Destruction, not Affliction's"
+     ],
+     "own_rotation": false,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Aff (Wrack)",
+     "entry": "sb-raid",
+     "seeds": [
+      702.7985614137289,
+      703.9417937345237
+     ],
+     "gaps": [
+      -0.287730594248217,
+      -0.28717007227855607
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Destruction, not Affliction's",
+      "signature: core share 25% under 30% (Corruption, Bane of Agony, Siphon Life, Drain Life, Wrack, Drain Soul)"
+     ],
+     "own_rotation": false,
+     "signature": false,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Aff (Wrack)",
+     "entry": "fire-destro-raid",
+     "seeds": [
+      701.9275166577415,
+      703.0732849753288
+     ],
+     "gaps": [
+      -0.28861337711772417,
+      -0.28804954703279373
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Destruction, not Affliction's",
+      "signature: core share 25% under 30% (Corruption, Bane of Agony, Siphon Life, Drain Life, Wrack, Drain Soul)"
+     ],
+     "own_rotation": false,
+     "signature": false,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    986.7032835306777,
+    987.5311997416675
+   ],
+   "fresh_mean": 987.1172416361726,
+   "drift": -2.7943551214049123e-06
+  },
+  {
+   "spec": "warlock|Demonology",
+   "pick": "demonology-ml-raid",
+   "entry": "demonology-raid",
+   "stored": 986.53,
+   "presets": [
+    {
+     "label": "sim preset: Demo (Shadow Brand)",
+     "entry": "demonology-raid",
+     "seeds": [
+      993.0080381403949,
+      994.8191458255928
+     ],
+     "gaps": [
+      0.0,
+      0.0
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Demo (Fire Brand)",
+     "entry": "demonology-raid",
+     "seeds": [
+      952.2947319367591,
+      953.6785489724243
+     ],
+     "gaps": [
+      -0.04099997647539644,
+      -0.0413548503019876
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Demo (Shadow Brand)",
+     "entry": "affliction-raid",
+     "seeds": [
+      840.3878770524045,
+      839.9899612142505
+     ],
+     "gaps": [
+      -0.15369478919204116,
+      -0.15563550949037153
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Hybrid Affliction/Destruction, not Demonology's"
+     ],
+     "own_rotation": false,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Demo (Fire Brand)",
+     "entry": "affliction-raid",
+     "seeds": [
+      793.7317015582819,
+      793.4748937618082
+     ],
+     "gaps": [
+      -0.20067947985123824,
+      -0.20239281974885048
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Hybrid Affliction/Destruction, not Demonology's"
+     ],
+     "own_rotation": false,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Demo (Shadow Brand)",
+     "entry": "fire-destro-raid",
+     "seeds": [
+      719.6954846279276,
+      719.9610440375398
+     ],
+     "gaps": [
+      -0.275237000119656,
+      -0.2762895174880762
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Destruction, not Demonology's"
+     ],
+     "own_rotation": false,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Demo (Shadow Brand)",
+     "entry": "sb-raid",
+     "seeds": [
+      718.9609412597382,
+      719.2254935886641
+     ],
+     "gaps": [
+      -0.27597671554992087,
+      -0.2770288985624776
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Destruction, not Demonology's"
+     ],
+     "own_rotation": false,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Demo (Fire Brand)",
+     "entry": "fire-destro-raid",
+     "seeds": [
+      679.4920036251233,
+      679.9173445442035
+     ],
+     "gaps": [
+      -0.31572356161627124,
+      -0.31654175796954
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Destruction, not Demonology's"
+     ],
+     "own_rotation": false,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Demo (Fire Brand)",
+     "entry": "sb-raid",
+     "seeds": [
+      678.6737346488273,
+      679.0979551455215
+     ],
+     "gaps": [
+      -0.3165475921828599,
+      -0.31736541461318246
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Destruction, not Demonology's"
+     ],
+     "own_rotation": false,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    993.0080381403949,
+    994.8191458255928
+   ],
+   "fresh_mean": 993.9135919829939,
+   "drift": 0.007484406944536781
+  },
+  {
+   "spec": "warlock|Destruction",
+   "pick": "destruction-succubus-raid",
+   "entry": "destro-raid",
+   "stored": 941.16,
+   "presets": [
+    {
+     "label": "sim preset: Destro",
+     "entry": "destro-raid",
+     "seeds": [
+      949.3005273238138,
+      949.9514912661915
+     ],
+     "gaps": [
+      0.0,
+      0.0
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Destro",
+     "entry": "incinerate-raid",
+     "seeds": [
+      826.026120069071,
+      826.3558979309594
+     ],
+     "gaps": [
+      -0.12985814682128882,
+      -0.13010726807796413
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Destro",
+     "entry": "fire-destro-raid",
+     "seeds": [
+      789.0542318459934,
+      789.1927394192725
+     ],
+     "gaps": [
+      -0.16880459966621197,
+      -0.16922837989616024
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Destro",
+     "entry": "sb-raid",
+     "seeds": [
+      759.549431669868,
+      759.8264003147514
+     ],
+     "gaps": [
+      -0.1998851682816144,
+      -0.2001418942961205
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Destro",
+     "entry": "affliction-raid",
+     "seeds": [
+      720.7195925726676,
+      721.7984141450328
+     ],
+     "gaps": [
+      -0.2407887999341387,
+      -0.24017339750375377
+     ],
+     "verdict": "within",
+     "fails": [
+      "rotation of Hybrid Affliction/Destruction, not Destruction's"
+     ],
+     "own_rotation": false,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    949.3005273238138,
+    949.9514912661915
+   ],
+   "fresh_mean": 949.6260092950026,
+   "drift": 0.008995292293555446
+  },
+  {
+   "spec": "warlock|Hybrid Affliction/Destruction",
+   "pick": "opt-affliction-raid-raid-dps",
+   "entry": "affliction-raid",
+   "stored": 864.06,
+   "presets": [],
+   "fresh": [
+    870.0758536884189,
+    870.9729006655411
+   ],
+   "fresh_mean": 870.52437717698,
+   "drift": 0.007481398487350521
+  },
+  {
+   "spec": "warrior|Arms",
+   "pick": "arms-battle-raid",
+   "entry": "arms-battle-raid",
+   "stored": 941.87,
+   "presets": [
+    {
+     "label": "sim preset: Arms",
+     "entry": "arms-battle-raid",
+     "seeds": [
+      952.1117665208626,
+      952.0767395050891
+     ],
+     "gaps": [
+      0.0031228114777179794,
+      0.0032971414379576736
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Arms",
+     "entry": "arms-2h-raid",
+     "seeds": [
+      843.1025067974424,
+      841.696395411183
+     ],
+     "gaps": [
+      -0.11172680905626586,
+      -0.11302151136089289
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    949.1477570112178,
+    948.9479239824626
+   ],
+   "fresh_mean": 949.0478404968402,
+   "drift": 0.007620839921475664
+  },
+  {
+   "spec": "warrior|Fury",
+   "pick": "fury-dual-wield-open-raid",
+   "entry": "fury-dw-raid",
+   "stored": 993.27,
+   "presets": [
+    {
+     "label": "sim preset: Fury",
+     "entry": "fury-dw-raid",
+     "seeds": [
+      989.5706351256782,
+      989.4940461424503
+     ],
+     "gaps": [
+      -0.002875902305174538,
+      -0.003488217819813788
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Fury Dragonkin/Giant",
+     "entry": "fury-dw-raid",
+     "seeds": [
+      989.5706351256782,
+      989.4940461424503
+     ],
+     "gaps": [
+      -0.002875902305174538,
+      -0.003488217819813788
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Fury 2H",
+     "entry": "arms-2h-raid",
+     "seeds": [
+      969.4355299658239,
+      970.7830991231667
+     ],
+     "gaps": [
+      -0.023164700145219874,
+      -0.022331867494266744
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Fury",
+     "entry": "arms-2h-raid",
+     "seeds": [
+      920.2118437441163,
+      921.5279109624125
+     ],
+     "gaps": [
+      -0.07276411424141505,
+      -0.07193638560839333
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Fury Dragonkin/Giant",
+     "entry": "arms-2h-raid",
+     "seeds": [
+      920.2118437441163,
+      921.5279109624125
+     ],
+     "gaps": [
+      -0.07276411424141505,
+      -0.07193638560839333
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    },
+    {
+     "label": "sim preset: Fury 2H",
+     "entry": "fury-dw-raid",
+     "seeds": [
+      905.908244311418,
+      906.323627408205
+     ],
+     "gaps": [
+      -0.08717689405910456,
+      -0.08724850169483522
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": true,
+     "drift": 0.0
+    }
+   ],
+   "fresh": [
+    992.4247517569684,
+    992.9576988820119
+   ],
+   "fresh_mean": 992.6912253194901,
+   "drift": -0.0005826962261116231
+  },
+  {
+   "spec": "warrior|Protection (tank)",
+   "pick": "protection-ml-tank",
+   "entry": "prot-tank",
+   "stored": 1.02284,
+   "presets": [
+    {
+     "label": "sim preset: Balanced",
+     "entry": "prot-tank",
+     "seeds": [
+      1.0148682165748968,
+      1.0130773920784462
+     ],
+     "gaps": [
+      -0.008193141722991903,
+      -0.010531447399308114
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": null,
+     "drift": -4.440892098500626e-16
+    },
+    {
+     "label": "sim preset: Offensive",
+     "entry": "prot-tank",
+     "seeds": [
+      0.96532670127955,
+      0.9654996356506504
+     ],
+     "gaps": [
+      -0.05660890037704569,
+      -0.0570004478495264
+     ],
+     "verdict": "within",
+     "fails": [],
+     "own_rotation": true,
+     "signature": null,
+     "drift": -4.440892098500626e-16
+    }
+   ],
+   "fresh": [
+    1.023251864115914,
+    1.023860121087933
+   ],
+   "fresh_mean": 1.0235559926019235,
+   "drift": 0.000700004499162743
+  }
+ ]
+}
