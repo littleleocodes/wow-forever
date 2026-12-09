@@ -431,7 +431,7 @@ _AH = {}
 
 
 def ah(C):
-    """{item name: (cheapest copper, as_of)} from the add-on's prices.csv (the auction house's cheapest unit now)."""
+    """{item name: (cheapest copper, as_of, typical copper)} from the add-on's prices.csv (the auction house's cheapest unit now)."""
     if "p" not in _AH:
         import csv
         _AH["p"] = {}
@@ -440,7 +440,7 @@ def ah(C):
             for r in csv.DictReader(open(f, encoding="utf-8")):
                 c = num(r.get("cheapest"))
                 if c:
-                    _AH["p"][r["name"]] = (c, num(r.get("as_of")))
+                    _AH["p"][r["name"]] = (c, num(r.get("as_of")), num(r.get("typical")))
         except (OSError, TypeError, ValueError):
             pass
     return _AH["p"]
@@ -490,10 +490,12 @@ def aca_row(C, add):
     own, when = C["own"], C["bags_when"]
     crates = {k[len("Waylaid Crate: "):]: v for k, v in own.items() if isinstance(k, str) and k.startswith("Waylaid Crate: ")}
     writs = {}
+    wname = {}
     for k, v in own.items():
         m = WRIT_RE.match(k) if isinstance(k, str) else None
         if m:
             writs[m.group(1).strip()] = v
+            wname[m.group(1).strip()] = k
     sealed = sum(v for k, v in own.items() if isinstance(k, str) and k.startswith("Sealed ") and "Writ" in k)
     st = C["reps"].get("Azeroth Commerce Authority")
     fr = currency(C, 3402, "Merchant's Favor")
@@ -503,8 +505,9 @@ def aca_row(C, add):
         f" and {fav} Merchant's Favor (ForeverTape, {read_at(fr['read_at'])})." if fav is not None else ".")
     if nc or nw or sealed:
         tiers = ", ".join(f"{t} {n}" for t in CRATE_TIERS for n in [sum(v for k, v in crates.items() if t in k)] if n)
-        state += (f" In your bags and bank ({when}): {nc} Waylaid Crates" + (f" ({tiers})" if tiers else "") + f", {nw} Craftsman's Writs"
-                  + (f" and {sealed} sealed writs" if sealed else "") + ".")
+        held_ = ([f"{nc} Waylaid Crates" + (f" ({tiers})" if tiers else "")] if nc else []) + ([f"{nw} Craftsman's Writs"] if nw else []) + (
+            [f"{sealed} sealed writs"] if sealed else [])
+        state += f" In your bags and bank ({when}): " + ", ".join(held_[:-1]) + (" and " if len(held_) > 1 else "") + held_[-1] + "."
     else:
         state += f" No crates or writs in Arcea's bags or bank at {when} (ForeverTape)."
     need = None
@@ -521,9 +524,12 @@ def aca_row(C, add):
             f"{w}" + (f" x{n}" if n > 1 else "") + f" {coins(c) if c else 'no price'}" for c, w, n in priced)
             + ". The cheapest three for step 2: " + ", ".join(w for _, w, _ in priced[:3]) + " (buy the items on the auction house).")
         for c, w, n in priced:
-            if n > 1:
+            if n > 1:   # (the Delegator, 2026-12-09: a spare is sold as the writ, so the writ item's own row prices it)
+                wr = ah(C).get(wname[w])
                 lines.append(f"You hold the {w} writ {n} times; whether a one-time writ can be done twice is not known (likely not): a "
-                             f"spare {w} is worth about {coins(c) if c else 'an unknown price'} on the auction house now.")
+                             + (f"spare {wname[w]} lists at about {coins(wr[0])} on the auction house now"
+                                + (f" (typical {coins(wr[2])})" if wr[2] else "") + "." if wr else
+                                f"spare {wname[w]} has no auction listing in prices.csv now."))
     lines.append("Each of the two quests gives one sealed writ.")
     if need is not None:
         lines.append("Together about 7,500 reputation with three writs' own (175-300 each): " + (
