@@ -1,15 +1,15 @@
 {
   "slug": "warrior",
   "name": "Warrior",
-  "build": "1.60.1.71139",
-  "captured": "2026-12-04",
+  "build": "1.60.1.71309",
+  "captured": "2026-12-08",
   "tooltip_level": 60,
-  "source": "World of Warcraft: Forever beta client, build 1.60.1.71139: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-11-27, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71139 with its hotfix caches); talents the export lacks take Wowhead's tooltip.",
+  "source": "World of Warcraft: Forever beta client, build 1.60.1.71309: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-12-05, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71309 with its hotfix caches); talents the export lacks take Wowhead's tooltip.",
   "sources": {
     "talentsforever": {
       "url": "https://talentsforever.com/data.json",
-      "generated": "2026-11-27",
-      "build": "1.60.1.71139",
+      "generated": "2026-12-05",
+      "build": "1.60.1.71309",
       "license": "CC-BY-4.0",
       "attribution": "Data from talentsforever.com (https://talentsforever.com)"
     },
@@ -27,7 +27,7 @@
     },
     "simulator_trees": {
       "path": "wowsims/forever ui/sim/talents/trees",
-      "build": "1.60.1.71139",
+      "build": "1.60.1.71309",
       "note": "tree structure (positions, rank caps, prerequisites) from the simulator's live-client trees"
     }
   },
@@ -35,7 +35,7 @@
     {
       "tree": "Fury",
       "name": "Boundless Rage",
-      "build": "1.60.1.71139",
+      "build": "1.60.1.71309",
       "row": 3,
       "col": 4,
       "maxRank": 3,
@@ -44,7 +44,7 @@
     {
       "tree": "Fury",
       "name": "Precision",
-      "build": "1.60.1.71139",
+      "build": "1.60.1.71309",
       "row": 5,
       "col": 1,
       "maxRank": 3,
@@ -53,7 +53,7 @@
     {
       "tree": "Protection",
       "name": "Toughness",
-      "build": "1.60.1.71139",
+      "build": "1.60.1.71309",
       "row": 2,
       "col": 3,
       "maxRank": 5,
@@ -65,19 +65,19 @@
       "tree": "Fury",
       "from": "Iron Will",
       "to": "Lingering Rage",
-      "build": "1.60.1.71139"
+      "build": "1.60.1.71309"
     },
     {
       "tree": "Fury",
       "from": "Improved Cleave",
       "to": "Furious Precision",
-      "build": "1.60.1.71139"
+      "build": "1.60.1.71309"
     },
     {
       "tree": "Fury",
       "from": "Raging Blows",
       "to": "Reckless Swings",
-      "build": "1.60.1.71139"
+      "build": "1.60.1.71309"
     }
   ],
   "merge_notes": [],
@@ -196,8 +196,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "max rank 5 -> 3 in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
+            "max rank 5 -> 3 in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -284,7 +284,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.71139 (ranks 1)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
           ]
         },
         {
@@ -316,7 +316,7 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "max rank 5 → 3",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -366,8 +366,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "max rank 5 -> 2 in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)"
+            "max rank 5 -> 2 in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2)"
           ]
         },
         {
@@ -431,7 +431,7 @@
             "max rank 5 → 2",
             "tooltip changed",
             "was Fury row 5, col 1",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2)"
           ]
         },
         {
@@ -516,7 +516,7 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -580,8 +580,8 @@
           "diff": [
             "tooltip changed",
             "was Protection row 2, col 4",
-            "renamed from Iron Will in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
+            "renamed from Iron Will in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -617,7 +617,7 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -647,8 +647,8 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "renamed from Improved Cleave in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
+            "renamed from Improved Cleave in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -672,7 +672,7 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "tooltip changed in build 1.60.1.71139 (ranks 1)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
           ]
         },
         {
@@ -702,7 +702,7 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -730,7 +730,7 @@
           "evidence": "warrior/28-warrior-fury-enrage.png",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.71139: was row 4, col 3"
+            "moved in build 1.60.1.71309: was row 4, col 3"
           ]
         },
         {
@@ -766,7 +766,7 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -786,8 +786,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "renamed from Raging Blows in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1)"
+            "renamed from Raging Blows in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
           ]
         },
         {
@@ -831,7 +831,7 @@
           "evidence": "warrior/33-warrior-fury-improved-berserker-rage.png",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.71139: was row 6, col 1"
+            "moved in build 1.60.1.71309: was row 6, col 1"
           ]
         },
         {
@@ -866,7 +866,7 @@
           ],
           "status": "new",
           "diff": [
-            "added in build 1.60.1.71139"
+            "added in build 1.60.1.71309"
           ],
           "prereq": {
             "id": "fury/blood-craze",
@@ -901,7 +901,7 @@
           ],
           "status": "new",
           "diff": [
-            "added in build 1.60.1.71139"
+            "added in build 1.60.1.71309"
           ]
         },
         {
@@ -935,9 +935,9 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "max rank 5 -> 3 in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)",
-            "prerequisite changed in build 1.60.1.71139: was enrage"
+            "max rank 5 -> 3 in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3)",
+            "prerequisite changed in build 1.60.1.71309: was enrage"
           ]
         },
         {
@@ -961,7 +961,7 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "tooltip changed in build 1.60.1.71139 (ranks 1)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
           ],
           "prereq": {
             "id": "fury/death-wish",
@@ -999,7 +999,7 @@
           "evidence": "warrior/38-warrior-protection-improved-bloodrage.png",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.71139: was row 2, col 1"
+            "moved in build 1.60.1.71309: was row 2, col 1"
           ]
         },
         {
@@ -1055,7 +1055,7 @@
           "diff": [
             "tooltip changed",
             "was Protection row 2, col 4",
-            "moved in build 1.60.1.71139: was row 2, col 2"
+            "moved in build 1.60.1.71309: was row 2, col 2"
           ]
         },
         {
@@ -1083,7 +1083,7 @@
           "evidence": "warrior/37-warrior-protection-anticipation.png",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.71139: was row 1, col 3"
+            "moved in build 1.60.1.71309: was row 1, col 3"
           ]
         },
         {
@@ -1107,7 +1107,7 @@
           "evidence": "warrior/43-warrior-protection-improved-revenge.png",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.71139: was row 3, col 3"
+            "moved in build 1.60.1.71309: was row 3, col 3"
           ]
         },
         {
@@ -1151,7 +1151,7 @@
           "evidence": "warrior/41-warrior-protection-last-stand.png",
           "diff": [
             "tooltip changed",
-            "prerequisite changed in build 1.60.1.71139: was improved bloodrage"
+            "prerequisite changed in build 1.60.1.71309: was improved bloodrage"
           ]
         },
         {
@@ -1194,7 +1194,7 @@
           "evidence": "warrior/46-warrior-protection-improved-disarm.png",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.71139: was row 4, col 2"
+            "moved in build 1.60.1.71309: was row 4, col 2"
           ]
         },
         {
@@ -1227,7 +1227,7 @@
           "diff": [
             "max rank 5 → 3",
             "tooltip changed",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -1266,7 +1266,7 @@
           "status": "new",
           "evidence": "warrior/47-warrior-protection-vanguard.png",
           "diff": [
-            "moved in build 1.60.1.71139: was row 4, col 3"
+            "moved in build 1.60.1.71309: was row 4, col 3"
           ]
         },
         {
@@ -1283,7 +1283,7 @@
           "status": "same",
           "evidence": "warrior/50-warrior-protection-improved-shield-bash.png",
           "diff": [
-            "moved in build 1.60.1.71139: was row 5, col 3"
+            "moved in build 1.60.1.71309: was row 5, col 3"
           ]
         },
         {
@@ -1341,7 +1341,7 @@
           "status": "new",
           "evidence": "warrior/52-warrior-protection-focused-rage.png",
           "diff": [
-            "moved in build 1.60.1.71139: was row 6, col 3"
+            "moved in build 1.60.1.71309: was row 6, col 3"
           ]
         },
         {
@@ -1361,7 +1361,7 @@
           "status": "new",
           "evidence": "warrior/53-warrior-protection-bastion.png",
           "diff": [
-            "moved in build 1.60.1.71139: was row 5, col 4"
+            "moved in build 1.60.1.71309: was row 5, col 4"
           ]
         },
         {

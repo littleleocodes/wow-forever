@@ -193,7 +193,7 @@
  "Holy Shock": {
   "tree": "Holy",
   "max": 1,
-  "text": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 110 to 118 healing to an ally.",
+  "text": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally.",
   "effects": []
  },
  "Boundless Light": {
@@ -371,7 +371,7 @@
  "Improved Righteous Fury": {
   "tree": "Protection",
   "max": 3,
-  "text": "While Righteous Fury is active, all damage taken is reduced by 3%.",
+  "text": "While Righteous Fury is active, all damage taken is reduced by 4%.",
   "effects": []
  },
  "Anticipation": {
@@ -404,7 +404,7 @@
  "Holy Shield": {
   "tree": "Protection",
   "max": 1,
-  "text": "Increases chance to block by 30% for 10 sec, and deals 75 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
+  "text": "Increases chance to block by 30% for 10 sec, and deals 62 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
   "effects": []
  },
  "Reckoning": {

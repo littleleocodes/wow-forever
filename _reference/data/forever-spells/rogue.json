@@ -2,18 +2,18 @@
  "class": "Rogue",
  "slug": "rogue",
  "build": "1.60.1.70755",
- "captured": "2026-12-04",
- "export_generated": "2026-11-27",
+ "captured": "2026-12-08",
+ "export_generated": "2026-12-05",
  "tooltip_level": 60,
- "source": "talentsforever.com data export (generated 2026-11-27, CC-BY-4.0, Data from talentsforever.com (https://talentsforever.com)): trainer spellbook and level-60 tooltips read from the WoW: Forever beta client build 1.60.1.70755; 'classic' blocks quote Classic Era where the tooltip differs.",
+ "source": "talentsforever.com data export (generated 2026-12-05, CC-BY-4.0, Data from talentsforever.com (https://talentsforever.com)): trainer spellbook and level-60 tooltips read from the WoW: Forever beta client build 1.60.1.70755; 'classic' blocks quote Classic Era where the tooltip differs.",
  "tooltip_sources": {
   "beta": 129,
   "demo": 0,
   "classic": 0
  },
  "classic_status_counts": {
-  "same": 68,
-  "changed": 48,
+  "same": 53,
+  "changed": 63,
   "new": 13
  },
  "tabs": [
@@ -188,11 +188,11 @@
       {
        "rank": "Rank 1",
        "id": 2098,
-       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 6-10 damage\n 2 points: 11-15 damage\n 3 points: 16-20 damage\n 4 points: 21-25 damage\n 5 points: 26-30 damage",
+       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 7-11 damage\n 2 points: 13-17 damage\n 3 points: 19-23 damage\n 4 points: 25-29 damage\n 5 points: 31-35 damage",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "35 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -200,17 +200,19 @@
        "requires": "1 to 5 Combo Points",
        "level": 1,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 6-10 damage 2 points: 11-15 damage 3 points: 16-20 damage 4 points: 21-25 damage 5 points: 26-30 damage",
+        "change_kind": "numbers"
        }
       },
       {
        "rank": "Rank 2",
        "id": 6760,
-       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 14-22 damage\n 2 points: 25-33 damage\n 3 points: 36-44 damage\n 4 points: 47-55 damage\n 5 points: 58-66 damage",
+       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 15-25 damage\n 2 points: 27-37 damage\n 3 points: 39-49 damage\n 4 points: 51-61 damage\n 5 points: 63-73 damage",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "35 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -218,17 +220,19 @@
        "requires": "1 to 5 Combo Points",
        "level": 8,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 14-22 damage 2 points: 25-33 damage 3 points: 36-44 damage 4 points: 47-55 damage 5 points: 58-66 damage",
+        "change_kind": "numbers"
        }
       },
       {
        "rank": "Rank 3",
        "id": 6761,
-       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 25-39 damage\n 2 points: 44-58 damage\n 3 points: 63-77 damage\n 4 points: 82-96 damage\n 5 points: 101-115 damage",
+       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 27-43 damage\n 2 points: 48-64 damage\n 3 points: 69-85 damage\n 4 points: 90-106 damage\n 5 points: 111-127 damage",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "35 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -236,17 +240,19 @@
        "requires": "1 to 5 Combo Points",
        "level": 16,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 25-39 damage 2 points: 44-58 damage 3 points: 63-77 damage 4 points: 82-96 damage 5 points: 101-115 damage",
+        "change_kind": "numbers"
        }
       },
       {
        "rank": "Rank 4",
        "id": 6762,
-       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 41-61 damage\n 2 points: 72-92 damage\n 3 points: 103-123 damage\n 4 points: 134-154 damage\n 5 points: 165-185 damage",
+       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 45-67 damage\n 2 points: 79-101 damage\n 3 points: 113-135 damage\n 4 points: 147-169 damage\n 5 points: 181-203 damage",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "35 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -254,17 +260,19 @@
        "requires": "1 to 5 Combo Points",
        "level": 24,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 41-61 damage 2 points: 72-92 damage 3 points: 103-123 damage 4 points: 134-154 damage 5 points: 165-185 damage",
+        "change_kind": "numbers"
        }
       },
       {
        "rank": "Rank 5",
        "id": 8623,
-       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 60-90 damage\n 2 points: 105-135 damage\n 3 points: 150-180 damage\n 4 points: 195-225 damage\n 5 points: 240-270 damage",
+       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 67-99 damage\n 2 points: 117-149 damage\n 3 points: 167-199 damage\n 4 points: 217-249 damage\n 5 points: 267-299 damage",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "35 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -272,17 +280,19 @@
        "requires": "1 to 5 Combo Points",
        "level": 32,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 60-90 damage 2 points: 105-135 damage 3 points: 150-180 damage 4 points: 195-225 damage 5 points: 240-270 damage",
+        "change_kind": "numbers"
        }
       },
       {
        "rank": "Rank 6",
        "id": 8624,
-       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 93-137 damage\n 2 points: 164-208 damage\n 3 points: 235-279 damage\n 4 points: 306-350 damage\n 5 points: 377-421 damage",
+       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 104-152 damage\n 2 points: 183-231 damage\n 3 points: 262-310 damage\n 4 points: 341-389 damage\n 5 points: 420-468 damage",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "35 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -290,17 +300,19 @@
        "requires": "1 to 5 Combo Points",
        "level": 40,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 93-137 damage 2 points: 164-208 damage 3 points: 235-279 damage 4 points: 306-350 damage 5 points: 377-421 damage",
+        "change_kind": "numbers"
        }
       },
       {
        "rank": "Rank 7",
        "id": 11299,
-       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 144-212 damage\n 2 points: 254-322 damage\n 3 points: 364-432 damage\n 4 points: 474-542 damage\n 5 points: 584-652 damage",
+       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 160-234 damage\n 2 points: 282-356 damage\n 3 points: 404-478 damage\n 4 points: 526-600 damage\n 5 points: 648-722 damage",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "35 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -308,17 +320,19 @@
        "requires": "1 to 5 Combo Points",
        "level": 48,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 144-212 damage 2 points: 254-322 damage 3 points: 364-432 damage 4 points: 474-542 damage 5 points: 584-652 damage",
+        "change_kind": "numbers"
        }
       },
       {
        "rank": "Rank 8",
        "id": 11300,
-       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 199-295 damage\n 2 points: 350-446 damage\n 3 points: 501-597 damage\n 4 points: 652-748 damage\n 5 points: 803-899 damage",
+       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 222-328 damage\n 2 points: 390-496 damage\n 3 points: 558-664 damage\n 4 points: 726-832 damage\n 5 points: 894-1,000 damage",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "35 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -326,17 +340,19 @@
        "requires": "1 to 5 Combo Points",
        "level": 56,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 199-295 damage 2 points: 350-446 damage 3 points: 501-597 damage 4 points: 652-748 damage 5 points: 803-899 damage",
+        "change_kind": "numbers"
        }
       },
       {
        "rank": "Rank 9",
        "id": 31016,
-       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 224-332 damage\n 2 points: 394-502 damage\n 3 points: 564-672 damage\n 4 points: 734-842 damage\n 5 points: 904-1,012 damage",
+       "text": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 249-369 damage\n 2 points: 438-558 damage\n 3 points: 627-747 damage\n 4 points: 816-936 damage\n 5 points: 1,005-1,125 damage",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "35 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -344,7 +360,9 @@
        "requires": "1 to 5 Combo Points",
        "level": 60,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Finishing move that causes damage per combo point, increased by Attack Power: 1 point : 224-332 damage 2 points: 394-502 damage 3 points: 564-672 damage 4 points: 734-842 damage 5 points: 904-1012 damage",
+        "change_kind": "numbers"
        }
       }
      ]
@@ -460,11 +478,11 @@
       {
        "rank": "Rank 1",
        "id": 703,
-       "text": "Garrote the enemy, causing 144 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+       "text": "Garrote the enemy, causing 168 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "50 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -472,17 +490,19 @@
        "requires": "Requires Stealth",
        "level": 14,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Garrote the enemy, causing 144 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+        "change_kind": "numbers"
        }
       },
       {
        "rank": "Rank 2",
        "id": 8631,
-       "text": "Garrote the enemy, causing 204 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+       "text": "Garrote the enemy, causing 240 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "50 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -490,17 +510,19 @@
        "requires": "Requires Stealth",
        "level": 22,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Garrote the enemy, causing 204 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+        "change_kind": "numbers"
        }
       },
       {
        "rank": "Rank 3",
        "id": 8632,
-       "text": "Garrote the enemy, causing 282 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+       "text": "Garrote the enemy, causing 330 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "50 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -508,17 +530,19 @@
        "requires": "Requires Stealth",
        "level": 30,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Garrote the enemy, causing 282 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+        "change_kind": "numbers"
        }
       },
       {
        "rank": "Rank 4",
        "id": 8633,
-       "text": "Garrote the enemy, causing 354 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+       "text": "Garrote the enemy, causing 420 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "50 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -526,17 +550,19 @@
        "requires": "Requires Stealth",
        "level": 38,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Garrote the enemy, causing 354 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+        "change_kind": "numbers"
        }
       },
       {
        "rank": "Rank 5",
        "id": 11289,
-       "text": "Garrote the enemy, causing 444 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+       "text": "Garrote the enemy, causing 522 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "50 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -544,17 +570,19 @@
        "requires": "Requires Stealth",
        "level": 46,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Garrote the enemy, causing 444 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+        "change_kind": "numbers"
        }
       },
       {
        "rank": "Rank 6",
        "id": 11290,
-       "text": "Garrote the enemy, causing 552 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+       "text": "Garrote the enemy, causing 654 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "50 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -562,7 +590,9 @@
        "requires": "Requires Stealth",
        "level": 54,
        "classic": {
-        "status": "same"
+        "status": "changed",
+        "text": "Garrote the enemy, causing 552 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+        "change_kind": "numbers"
        }
       }
      ]
@@ -614,11 +644,11 @@
       {
        "rank": "Rank 1",
        "id": 399956,
-       "text": "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+       "text": "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "60 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -651,11 +681,11 @@
       {
        "rank": "Rank 2",
        "id": 1241582,
-       "text": "Instantly attacks with both weapons for 90% weapon damage plus an additional 51 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+       "text": "Instantly attacks with both weapons for 100% weapon damage plus an additional 63 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "60 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -669,11 +699,11 @@
       {
        "rank": "Rank 3",
        "id": 1241584,
-       "text": "Instantly attacks with both weapons for 90% weapon damage plus an additional 71 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+       "text": "Instantly attacks with both weapons for 100% weapon damage plus an additional 88 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "60 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -692,11 +722,11 @@
       {
        "rank": "Rank 1",
        "id": 1943,
-       "text": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 25 damage over 8 secs\n 2 points: 37 damage over 10 secs\n 3 points: 51 damage over 12 secs\n 4 points: 68 damage over 14 secs\n 5 points: 87 damage over 16 secs",
+       "text": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 30 damage over 8 secs\n 2 points: 44 damage over 10 secs\n 3 points: 61 damage over 12 secs\n 4 points: 81 damage over 14 secs\n 5 points: 104 damage over 16 secs",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "25 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -712,11 +742,11 @@
       {
        "rank": "Rank 2",
        "id": 8639,
-       "text": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 35 damage over 8 secs\n 2 points: 55 damage over 10 secs\n 3 points: 72 damage over 12 secs\n 4 points: 98 damage over 14 secs\n 5 points: 128 damage over 16 secs",
+       "text": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 40 damage over 8 secs\n 2 points: 61 damage over 10 secs\n 3 points: 86 damage over 12 secs\n 4 points: 115 damage over 14 secs\n 5 points: 148 damage over 16 secs",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "25 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -727,21 +757,16 @@
         "status": "changed",
         "text": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point: 1 point : 60 damage over 8 secs 2 points: 90 damage over 10 secs 3 points: 126 damage over 12 secs 4 points: 168 damage over 14 secs 5 points: 216 damage over 16 secs",
         "change_kind": "numbers"
-       },
-       "live": {
-        "build": "1.60.1.70888",
-        "before": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 35 damage over 8 secs\n 2 points: 53 damage over 10 secs\n 3 points: 74 damage over 12 secs\n 4 points: 99 damage over 14 secs\n 5 points: 127 damage over 16 secs",
-        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3d67a0a1a's spell data (https://www.wowhead.com/forever/spell=8639)"
        }
       },
       {
        "rank": "Rank 3",
        "id": 8640,
-       "text": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 52 damage over 8 secs\n 2 points: 80 damage over 10 secs\n 3 points: 108 damage over 12 secs\n 4 points: 140 damage over 14 secs\n 5 points: 184 damage over 16 secs",
+       "text": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 63 damage over 8 secs\n 2 points: 93 damage over 10 secs\n 3 points: 128 damage over 12 secs\n 4 points: 169 damage over 14 secs\n 5 points: 216 damage over 16 secs",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "25 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -752,21 +777,16 @@
         "status": "changed",
         "text": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point: 1 point : 88 damage over 8 secs 2 points: 130 damage over 10 secs 3 points: 180 damage over 12 secs 4 points: 238 damage over 14 secs 5 points: 304 damage over 16 secs",
         "change_kind": "numbers"
-       },
-       "live": {
-        "build": "1.60.1.70888",
-        "before": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 53 damage over 8 secs\n 2 points: 79 damage over 10 secs\n 3 points: 109 damage over 12 secs\n 4 points: 143 damage over 14 secs\n 5 points: 183 damage over 16 secs",
-        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3d67a0a1a's spell data (https://www.wowhead.com/forever/spell=8640)"
        }
       },
       {
        "rank": "Rank 4",
        "id": 11273,
-       "text": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 76 damage over 8 secs\n 2 points: 110 damage over 10 secs\n 3 points: 149 damage over 12 secs\n 4 points: 195 damage over 14 secs\n 5 points: 246 damage over 16 secs",
+       "text": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 90 damage over 8 secs\n 2 points: 130 damage over 10 secs\n 3 points: 177 damage over 12 secs\n 4 points: 231 damage over 14 secs\n 5 points: 292 damage over 16 secs",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "25 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -782,11 +802,11 @@
       {
        "rank": "Rank 5",
        "id": 11274,
-       "text": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 105 damage over 8 secs\n 2 points: 151 damage over 10 secs\n 3 points: 207 damage over 12 secs\n 4 points: 270 damage over 14 secs\n 5 points: 342 damage over 16 secs",
+       "text": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 124 damage over 8 secs\n 2 points: 179 damage over 10 secs\n 3 points: 244 damage over 12 secs\n 4 points: 319 damage over 14 secs\n 5 points: 404 damage over 16 secs",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "25 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -802,11 +822,11 @@
       {
        "rank": "Rank 6",
        "id": 11275,
-       "text": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 159 damage over 8 secs\n 2 points: 222 damage over 10 secs\n 3 points: 295 damage over 12 secs\n 4 points: 377 damage over 14 secs\n 5 points: 469 damage over 16 secs",
+       "text": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 186 damage over 8 secs\n 2 points: 261 damage over 10 secs\n 3 points: 346 damage over 12 secs\n 4 points: 443 damage over 14 secs\n 5 points: 551 damage over 16 secs",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "25 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -1907,11 +1927,11 @@
       {
        "rank": "",
        "id": 16511,
-       "text": "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
+       "text": "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "35 Energy",
        "range": "Melee Range",
        "cast": "Instant",
@@ -2281,7 +2301,7 @@
       {
        "rank": "Rank 1",
        "id": 8681,
-       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 13 to 17 Nature damage. 60 charges.",
+       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage. 60 charges.",
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2296,12 +2316,17 @@
         "status": "changed",
         "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 19 to 25 Nature damage. 40 charges.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 13 to 17 Nature damage. 60 charges.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=8681)"
        }
       },
       {
        "rank": "Rank 2",
        "id": 8687,
-       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 20 to 26 Nature damage. 85 charges.",
+       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 25 to 31 Nature damage. 85 charges.",
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2316,12 +2341,17 @@
         "status": "changed",
         "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 30 to 38 Nature damage. 55 charges.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 20 to 26 Nature damage. 85 charges.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=8687)"
        }
       },
       {
        "rank": "Rank 3",
        "id": 8691,
-       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 29 to 37 Nature damage. 105 charges.",
+       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 35 to 45 Nature damage. 105 charges.",
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2336,12 +2366,17 @@
         "status": "changed",
         "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 44 to 56 Nature damage. 70 charges.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 29 to 37 Nature damage. 105 charges.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=8691)"
        }
       },
       {
        "rank": "Rank 4",
        "id": 11341,
-       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 45 to 57 Nature damage. 1800 charges.",
+       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 54 to 68 Nature damage. 1800 charges.",
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2358,15 +2393,15 @@
         "change_kind": "numbers"
        },
        "live": {
-        "build": "1.60.1.70888",
-        "before": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 45 to 57 Nature damage. 130 charges.",
-        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 3d67a0a1a's spell data (https://www.wowhead.com/forever/spell=11341)"
+        "build": "1.60.1.71309",
+        "before": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 45 to 57 Nature damage. 1800 charges.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=11341)"
        }
       },
       {
        "rank": "Rank 5",
        "id": 11342,
-       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 62 to 80 Nature damage. 150 charges.",
+       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 74 to 96 Nature damage. 150 charges.",
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2381,12 +2416,17 @@
         "status": "changed",
         "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 92 to 118 Nature damage. 100 charges.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 62 to 80 Nature damage. 150 charges.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=11342)"
        }
       },
       {
        "rank": "Rank 6",
        "id": 11343,
-       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 76 to 100 Nature damage. 250 charges.",
+       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 91 to 121 Nature damage. 250 charges.",
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2401,6 +2441,11 @@
         "status": "changed",
         "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 112 to 148 Nature damage. 115 charges.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 20% chance of poisoning the enemy which instantly inflicts 76 to 100 Nature damage. 250 charges.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=11343)"
        }
       }
      ]
@@ -2476,7 +2521,7 @@
       {
        "rank": "Rank 1",
        "id": 2835,
-       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 24 Nature damage over 12 sec. Stacks up to 5 times on a single target. 90 charges.",
+       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 32 Nature damage over 12 sec. Stacks up to 5 times on a single target. 90 charges.",
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2491,12 +2536,17 @@
         "status": "changed",
         "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 36 Nature damage over 12 sec. Stacks up to 5 times on a single target. 60 charges.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 24 Nature damage over 12 sec. Stacks up to 5 times on a single target. 90 charges.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=2835)"
        }
       },
       {
        "rank": "Rank 2",
        "id": 2837,
-       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 36 Nature damage over 12 sec. Stacks up to 5 times on a single target. 115 charges.",
+       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 48 Nature damage over 12 sec. Stacks up to 5 times on a single target. 115 charges.",
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2511,12 +2561,17 @@
         "status": "changed",
         "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 52 Nature damage over 12 sec. Stacks up to 5 times on a single target. 75 charges.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 36 Nature damage over 12 sec. Stacks up to 5 times on a single target. 115 charges.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=2837)"
        }
       },
       {
        "rank": "Rank 3",
        "id": 11357,
-       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 56 Nature damage over 12 sec. Stacks up to 5 times on a single target. 135 charges.",
+       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 76 Nature damage over 12 sec. Stacks up to 5 times on a single target. 135 charges.",
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2531,12 +2586,17 @@
         "status": "changed",
         "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 80 Nature damage over 12 sec. Stacks up to 5 times on a single target. 90 charges.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 56 Nature damage over 12 sec. Stacks up to 5 times on a single target. 135 charges.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=11357)"
        }
       },
       {
        "rank": "Rank 4",
        "id": 11358,
-       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 72 Nature damage over 12 sec. Stacks up to 5 times on a single target. 240 charges.",
+       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 96 Nature damage over 12 sec. Stacks up to 5 times on a single target. 240 charges.",
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2551,12 +2611,17 @@
         "status": "changed",
         "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 108 Nature damage over 12 sec. Stacks up to 5 times on a single target. 105 charges.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 72 Nature damage over 12 sec. Stacks up to 5 times on a single target. 240 charges.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=11358)"
        }
       },
       {
        "rank": "Rank 5",
        "id": 25347,
-       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 92 Nature damage over 12 sec. Stacks up to 5 times on a single target. 240 charges.",
+       "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 124 Nature damage over 12 sec. Stacks up to 5 times on a single target. 240 charges.",
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2571,6 +2636,11 @@
         "status": "changed",
         "text": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 136 Nature damage over 12 sec. Stacks up to 5 times on a single target. 120 charges.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "Coats a weapon with poison that lasts for 30 minutes. Each strike has a 30% chance of poisoning the enemy for 92 Nature damage over 12 sec. Stacks up to 5 times on a single target. 240 charges.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=25347)"
        }
       }
      ]

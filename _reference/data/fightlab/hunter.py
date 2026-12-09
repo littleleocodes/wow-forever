@@ -99,8 +99,8 @@ ALL_TRAPS = ("Immolation Trap", "Explosive Trap", "Freezing Trap", "Frost Trap")
 # (category 2521), and Strider Kick shares category 2 with Aimed Shot and Multi-Shot: a Strider Kick holds both for 8 s, either of them
 # holds Strider Kick for 6 s. 0 / False = the lab before (no Volley cooldown, Strider Kick on its own); the December re-pin's adopting run
 # sets 30 / True (the Delegator's design of 2026-12-07). Our text (talentsforever 2026-11-27 + live pull 71139) predates both.
-VOLLEY_CD = 0.0
-STRIDER_SHARED = False
+VOLLEY_CD = 30.0   # on since 2026-12-08 (the December re-pin, stage C)
+STRIDER_SHARED = True
 STRIDER_HOLDS, STRIDER_HELD = 8.0, 6.0
 SHARED_CD = {"Multi-Shot": ("Aimed Shot",), "Aimed Shot": ("Multi-Shot",), "Arcane Shot": ("Summon Hawk",), "Summon Hawk": ("Arcane Shot",),
              **{tr: tuple(o for o in ALL_TRAPS if o != tr) for tr in ALL_TRAPS}}

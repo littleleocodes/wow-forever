@@ -313,7 +313,7 @@ MW_PPM_BY_RANK = (0.0, 6.0, 7.0, 8.0, 9.0, 10.0)
 # also gives spell hit, and each stack adds Lightning Bolt damage for the bolt that spends them. Rank 5's 9% and 15% are the client's
 # (spell 408498); the lower ranks are Blizzard's tuning post's 1/3/5/7 and 3/6/9/12. MW_1204 = False is the lab before; the December
 # re-pin's adopting run turns it on (the Delegator's design of 2026-12-07).
-MW_1204 = False
+MW_1204 = True   # on since 2026-12-08 (the December re-pin, stage C)
 MW_HIT_BY_RANK = (0.0, 1.0, 3.0, 5.0, 7.0, 9.0)
 MW_BOLT_PER_STACK_BY_RANK = (0.0, 3.0, 6.0, 9.0, 12.0, 15.0)
 

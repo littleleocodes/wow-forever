@@ -1,15 +1,15 @@
 {
   "slug": "rogue",
   "name": "Rogue",
-  "build": "1.60.1.71139",
-  "captured": "2026-12-04",
+  "build": "1.60.1.71309",
+  "captured": "2026-12-08",
   "tooltip_level": 60,
-  "source": "World of Warcraft: Forever beta client, build 1.60.1.71139: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-11-27, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71139 with its hotfix caches); talents the export lacks take Wowhead's tooltip.",
+  "source": "World of Warcraft: Forever beta client, build 1.60.1.71309: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-12-05, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71309 with its hotfix caches); talents the export lacks take Wowhead's tooltip.",
   "sources": {
     "talentsforever": {
       "url": "https://talentsforever.com/data.json",
-      "generated": "2026-11-27",
-      "build": "1.60.1.71139",
+      "generated": "2026-12-05",
+      "build": "1.60.1.71309",
       "license": "CC-BY-4.0",
       "attribution": "Data from talentsforever.com (https://talentsforever.com)"
     },
@@ -27,7 +27,7 @@
     },
     "simulator_trees": {
       "path": "wowsims/forever ui/sim/talents/trees",
-      "build": "1.60.1.71139",
+      "build": "1.60.1.71309",
       "note": "tree structure (positions, rank caps, prerequisites) from the simulator's live-client trees"
     }
   },
@@ -35,7 +35,7 @@
     {
       "tree": "Assassination",
       "name": "Murder",
-      "build": "1.60.1.71139",
+      "build": "1.60.1.71309",
       "row": 2,
       "col": 2,
       "maxRank": 2,
@@ -44,7 +44,7 @@
     {
       "tree": "Subtlety",
       "name": "Improved Distract",
-      "build": "1.60.1.71139",
+      "build": "1.60.1.71309",
       "row": 3,
       "col": 3,
       "maxRank": 2,
@@ -53,7 +53,7 @@
     {
       "tree": "Subtlety",
       "name": "Quietus",
-      "build": "1.60.1.71139",
+      "build": "1.60.1.71309",
       "row": 6,
       "col": 1,
       "maxRank": 5,
@@ -65,25 +65,25 @@
       "tree": "Combat",
       "from": "Improved Eviscerate",
       "to": "Coup de Grace",
-      "build": "1.60.1.71139"
+      "build": "1.60.1.71309"
     },
     {
       "tree": "Combat",
       "from": "Improved Sinister Strike",
       "to": "Efficient Strikes",
-      "build": "1.60.1.71139"
+      "build": "1.60.1.71309"
     },
     {
       "tree": "Subtlety",
       "from": "Cutthroat",
       "to": "Boot Knife",
-      "build": "1.60.1.71139"
+      "build": "1.60.1.71309"
     },
     {
       "tree": "Subtlety",
       "from": "Thousand Cuts",
       "to": "Death Mark",
-      "build": "1.60.1.71139"
+      "build": "1.60.1.71309"
     }
   ],
   "merge_notes": [],
@@ -201,7 +201,7 @@
           "evidence": "rogue/08-rogue-assassination-improved-expose-armor.jpg",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.71139: was row 3, col 2"
+            "moved in build 1.60.1.71309: was row 3, col 2"
           ]
         },
         {
@@ -240,7 +240,7 @@
             "max rank 1 → 2",
             "tooltip changed",
             "was Assassination row 7, col 2",
-            "moved in build 1.60.1.71139: was row 5, col 1"
+            "moved in build 1.60.1.71309: was row 5, col 1"
           ]
         },
         {
@@ -255,7 +255,7 @@
           ],
           "status": "new",
           "diff": [
-            "added in build 1.60.1.71139"
+            "added in build 1.60.1.71309"
           ]
         },
         {
@@ -288,8 +288,8 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "max rank 5 -> 2 in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)"
+            "max rank 5 -> 2 in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2)"
           ],
           "prereq": {
             "id": "assassination/malice",
@@ -384,9 +384,9 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "moved in build 1.60.1.71139: was row 3, col 1",
-            "max rank 1 -> 5 in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
+            "moved in build 1.60.1.71309: was row 3, col 1",
+            "max rank 1 -> 5 in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -406,9 +406,9 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "moved in build 1.60.1.71139: was row 7, col 2",
-            "tooltip changed in build 1.60.1.71139 (ranks 1)",
-            "prerequisite changed in build 1.60.1.71139: was mutilate"
+            "moved in build 1.60.1.71309: was row 7, col 2",
+            "tooltip changed in build 1.60.1.71309 (ranks 1)",
+            "prerequisite changed in build 1.60.1.71309: was mutilate"
           ]
         },
         {
@@ -458,8 +458,8 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "was Assassination row 6, col 2",
-            "max rank 5 -> 3 in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
+            "max rank 5 -> 3 in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -470,7 +470,7 @@
           "icon": "ability_rogue_deadlybrew",
           "maxRank": 1,
           "ranks": [
-            "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points."
+            "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points."
           ],
           "status": "new",
           "evidence": "rogue/14-rogue-assassination-mutilate.jpg",
@@ -479,8 +479,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "moved in build 1.60.1.71139: was row 5, col 2",
-            "tooltip changed in build 1.60.1.71139 (ranks 1)"
+            "moved in build 1.60.1.71309: was row 5, col 2",
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
           ],
           "prereq": {
             "id": "assassination/venom",
@@ -524,8 +524,8 @@
           "diff": [
             "tooltip changed",
             "was Assassination row 1, col 1",
-            "renamed from Improved Eviscerate in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
+            "renamed from Improved Eviscerate in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -547,8 +547,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "renamed from Improved Sinister Strike in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)"
+            "renamed from Improved Sinister Strike in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2)"
           ]
         },
         {
@@ -651,7 +651,7 @@
           "status": "same",
           "evidence": "rogue/26-rogue-combat-improved-sprint.jpg",
           "diff": [
-            "moved in build 1.60.1.71139: was row 3, col 4"
+            "moved in build 1.60.1.71309: was row 3, col 4"
           ]
         },
         {
@@ -692,7 +692,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.71139 (ranks 1)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
           ],
           "prereq": {
             "id": "combat/deflection",
@@ -712,7 +712,7 @@
           ],
           "status": "new",
           "diff": [
-            "added in build 1.60.1.71139"
+            "added in build 1.60.1.71309"
           ]
         },
         {
@@ -746,7 +746,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.71139 (ranks 1)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
           ]
         },
         {
@@ -768,8 +768,8 @@
           "evidence": "rogue/32-rogue-combat-weapon-expertise.jpg",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.71139: was row 6, col 2",
-            "prerequisite changed in build 1.60.1.71139: was blade flurry"
+            "moved in build 1.60.1.71309: was row 6, col 2",
+            "prerequisite changed in build 1.60.1.71309: was blade flurry"
           ],
           "prereq": {
             "id": "combat/precision",
@@ -784,9 +784,9 @@
           "icon": "ability_racial_avatar",
           "maxRank": 3,
           "ranks": [
-            "Increases the damage of your Sinister Strike and Eviscerate abilities by 5%.",
             "Increases the damage of your Sinister Strike and Eviscerate abilities by 10%.",
-            "Increases the damage of your Sinister Strike and Eviscerate abilities by 15%."
+            "Increases the damage of your Sinister Strike and Eviscerate abilities by 20%.",
+            "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%."
           ],
           "status": "changed",
           "classic": [
@@ -803,8 +803,8 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.71139: was row 6, col 3",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
+            "moved in build 1.60.1.71309: was row 6, col 3",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -815,8 +815,8 @@
           "icon": "ability_dualwield",
           "maxRank": 2,
           "ranks": [
-            "Increases the damage done by your off-hand weapon by 25%.",
-            "Increases the damage done by your off-hand weapon by 50%."
+            "Increases the damage done by your off-hand weapon by 50%.",
+            "Increases the damage done by your off-hand weapon by 100%."
           ],
           "status": "changed",
           "classic": [
@@ -837,10 +837,10 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.71139: was row 4, col 3",
-            "max rank 5 -> 2 in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)",
-            "prerequisite changed in build 1.60.1.71139: was precision"
+            "moved in build 1.60.1.71309: was row 4, col 3",
+            "max rank 5 -> 2 in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2)",
+            "prerequisite changed in build 1.60.1.71309: was precision"
           ]
         },
         {
@@ -896,7 +896,7 @@
           ],
           "status": "new",
           "diff": [
-            "added in build 1.60.1.71139"
+            "added in build 1.60.1.71309"
           ]
         },
         {
@@ -960,8 +960,8 @@
           "diff": [
             "tooltip changed",
             "was Subtlety row 4, col 1",
-            "moved in build 1.60.1.71139: was row 2, col 1",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
+            "moved in build 1.60.1.71309: was row 2, col 1",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -1021,8 +1021,8 @@
           "diff": [
             "max rank 5 → 2",
             "tooltip changed",
-            "max rank 2 -> 5 in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
+            "max rank 2 -> 5 in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -1045,7 +1045,7 @@
           "diff": [
             "tooltip changed",
             "was Subtlety row 5, col 3",
-            "moved in build 1.60.1.71139: was row 5, col 1"
+            "moved in build 1.60.1.71309: was row 5, col 1"
           ]
         },
         {
@@ -1080,9 +1080,9 @@
           "diff": [
             "tooltip changed",
             "was Subtlety row 2, col 3",
-            "moved in build 1.60.1.71139: was row 1, col 1",
-            "max rank 5 -> 3 in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
+            "moved in build 1.60.1.71309: was row 1, col 1",
+            "max rank 5 -> 3 in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -1101,7 +1101,7 @@
           "evidence": "rogue/41-rogue-subtlety-improved-ambush.jpg",
           "diff": [
             "was Subtlety row 3, col 3",
-            "moved in build 1.60.1.71139: was row 2, col 4"
+            "moved in build 1.60.1.71309: was row 2, col 4"
           ]
         },
         {
@@ -1118,7 +1118,7 @@
           "status": "new",
           "evidence": "rogue/40-rogue-subtlety-dirty-tricks.jpg",
           "diff": [
-            "moved in build 1.60.1.71139: was row 2, col 3"
+            "moved in build 1.60.1.71309: was row 2, col 3"
           ]
         },
         {
@@ -1162,7 +1162,7 @@
           "diff": [
             "tooltip changed",
             "was Subtlety row 7, col 2",
-            "moved in build 1.60.1.71139: was row 4, col 2"
+            "moved in build 1.60.1.71309: was row 4, col 2"
           ]
         },
         {
@@ -1186,7 +1186,7 @@
           "evidence": "rogue/47-rogue-subtlety-serrated-blades.jpg",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.71139: was row 4, col 3"
+            "moved in build 1.60.1.71309: was row 4, col 3"
           ]
         },
         {
@@ -1203,7 +1203,7 @@
           "status": "same",
           "evidence": "rogue/39-rogue-subtlety-elusiveness.jpg",
           "diff": [
-            "moved in build 1.60.1.71139: was row 2, col 2"
+            "moved in build 1.60.1.71309: was row 2, col 2"
           ]
         },
         {
@@ -1227,8 +1227,8 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "moved in build 1.60.1.71139: was row 3, col 2",
-            "tooltip changed in build 1.60.1.71139 (ranks 1)"
+            "moved in build 1.60.1.71309: was row 3, col 2",
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
           ]
         },
         {
@@ -1244,7 +1244,7 @@
           ],
           "status": "new",
           "diff": [
-            "added in build 1.60.1.71139"
+            "added in build 1.60.1.71309"
           ],
           "prereq": {
             "id": "subtlety/dirty-tricks",
@@ -1271,7 +1271,7 @@
           "diff": [
             "tooltip changed",
             "was Subtlety row 5, col 1",
-            "moved in build 1.60.1.71139: was row 4, col 1"
+            "moved in build 1.60.1.71309: was row 4, col 1"
           ]
         },
         {
@@ -1296,7 +1296,7 @@
           "icon": "spell_shadow_lifedrain",
           "maxRank": 1,
           "ranks": [
-            "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
+            "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
           ],
           "status": "changed",
           "classic": [
@@ -1310,7 +1310,7 @@
           "diff": [
             "tooltip changed",
             "was Subtlety row 5, col 4",
-            "tooltip changed in build 1.60.1.71139 (ranks 1)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
           ],
           "prereq": {
             "id": "subtlety/serrated-blades",
@@ -1325,11 +1325,11 @@
           "icon": "classicon_rogue",
           "maxRank": 5,
           "ranks": [
-            "Grants your Shank ability a 20% chance to add 2 Combo Points to the target.",
-            "Grants your Shank ability a 40% chance to add 2 Combo Points to the target.",
-            "Grants your Shank ability a 60% chance to add 2 Combo Points to the target.",
-            "Grants your Shank ability a 80% chance to add 2 Combo Points to the target.",
-            "Grants your Shank ability a 100% chance to add 2 Combo Points to the target."
+            "Grants your Shank ability a 20% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+            "Grants your Shank ability a 40% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+            "Grants your Shank ability a 60% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+            "Grants your Shank ability a 80% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+            "Grants your Shank ability a 100% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy."
           ],
           "status": "new",
           "evidence": "rogue/52-rogue-subtlety-cutthroat.jpg",
@@ -1342,8 +1342,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "renamed from Cutthroat in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
+            "renamed from Cutthroat in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -1363,8 +1363,8 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "renamed from Thousand Cuts in build 1.60.1.71139",
-            "tooltip changed in build 1.60.1.71139 (ranks 1)"
+            "renamed from Thousand Cuts in build 1.60.1.71309",
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
           ],
           "prereq": {
             "id": "subtlety/preparation",

@@ -41,7 +41,7 @@ SPELLBOOK = _tables.trainer_ranks_only(SPELLBOOK)   # no class-book ranks (2026-
 # pull of several mobs every Blizzard tick chilled each mob in its area and each chill rolled the talent; on: a tick rolls it on its first
 # chill only (Frostbite still rolls on each). False = the lab before (single target is the same either way); the December re-pin's
 # adopting run turns it on (the Delegator's design of 2026-12-07).
-FOF_PER_WAVE = False
+FOF_PER_WAVE = True   # on since 2026-12-08 (the December re-pin, stage C)
 # Improved Blizzard was never modelled (an old lab gap, found 2026-12-07 testing FOF_PER_WAVE; not a December change): Blizzard's ticks
 # chilled nothing, so the talent measured 0 and Frostbite and Fingers of Frost never rolled on a Blizzard. Sources, as the text supports:
 # - Improved Blizzard (client 71309, talentsforever's export of 2026-12-05): "Adds a Chill effect to your Blizzard spell. This effect
@@ -52,7 +52,7 @@ FOF_PER_WAVE = False
 # - FOF_PER_WAVE above: Blizzard's notes of 2026-12-01, one roll per wave; their developer note says a full channel still very likely procs.
 # On: each tick chills the target and every other mob in its area, and each chill goes through on_chill. False = the lab before; the
 # December re-pin's adopting run turns it on with FOF_PER_WAVE (the Delegator, 2026-12-07: reported apart from the December changes).
-IMP_BLIZZARD_CHILL = False
+IMP_BLIZZARD_CHILL = True   # on since 2026-12-08 (the December re-pin, stage C)
 FOF_ONE_ROLL = True   # Frostbite and Fingers of Frost share one roll (H21); False = two independent rolls, the lab before
 IB_MULTIPLY = True       # Frigid Power's +15% and the shield's +5% multiply (H21); False = they add, the lab before
 IB_REFRESH = True        # Ice Barrier again mid-pull when Frigid Power has under 2 s left (H21); False = at a pull's start only

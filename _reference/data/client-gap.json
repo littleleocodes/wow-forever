@@ -1,23 +1,34 @@
 {
- "checked": "2026-12-04T06:52",
+ "checked": "2026-12-08T20:14",
  "data": {
-  "talents": "1.60.1.71139",
-  "spells": "1.60.1.71139",
-  "client": "1.60.1.71139"
+  "talents": "1.60.1.71309",
+  "spells": "1.60.1.71309",
+  "client": "1.60.1.71309"
  },
  "errors": [],
  "sim": {
-  "pin": "496baf7f10b43bb00f7bdbb536e97c97369b1820",
+  "pin": "9d41fb062cec6ed1998a20ab24d83f02e7c7772e",
   "upstream": {
-   "head": "496baf7f10b43bb00f7bdbb536e97c97369b1820",
-   "date": "2026-12-04",
+   "head": "9d41fb062cec6ed1998a20ab24d83f02e7c7772e",
+   "date": "2026-12-08",
    "behind": 0
   }
  },
  "live": {
-  "build": "1.60.1.71139",
-  "date": "2026-11-25"
+  "build": "1.60.1.71346",
+  "date": "2026-12-09"
  },
- "client_behind": false,
- "talents_behind": false
+ "client_behind": true,
+ "talents_behind": true,
+ "hotfix": {
+  "cache": {
+   "build": "1.60.1.71309",
+   "written": "2026-12-08T18:49",
+   "newest_push": 114867,
+   "pushes": 1078
+  },
+  "pin": 114836,
+  "upstream": 114836
+ },
+ "hotfix_ahead": true
 }

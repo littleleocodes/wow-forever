@@ -1,6 +1,6 @@
-# Shaman — WoW: Forever talent trees (beta client 1.60.1.71139)
+# Shaman — WoW: Forever talent trees (beta client 1.60.1.71309)
 
-> **Data status:** WoW: Forever beta client build 1.60.1.71139, captured 2026-12-04. World of Warcraft: Forever beta client, build 1.60.1.71139: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-11-27, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71139 with its hotfix caches); talents the export lacks take Wowhead's tooltip. Every rank's tooltip is the client's (level-60 values, no gear); talents whose text changed between beta builds keep the older text in the JSON (`ranks_prev`). **Everything here can change before the November 4, 2026 launch** — re-verify against the live game or the [Wowhead Forever calculator](https://www.wowhead.com/forever/talent-calc) before locking a build.
+> **Data status:** WoW: Forever beta client build 1.60.1.71309, captured 2026-12-08. World of Warcraft: Forever beta client, build 1.60.1.71309: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-12-05, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71309 with its hotfix caches); talents the export lacks take Wowhead's tooltip. Every rank's tooltip is the client's (level-60 values, no gear); talents whose text changed between beta builds keep the older text in the JSON (`ranks_prev`). **Everything here can change before the November 4, 2026 launch** — re-verify against the live game or the [Wowhead Forever calculator](https://www.wowhead.com/forever/talent-calc) before locking a build.
 
 > Tier rule (same as Classic): tier *n* unlocks after 5 × (*n* − 1) points in that tree. 51 points total at level 60. Prerequisites are listed where the calculator shows an arrow.
 
@@ -50,7 +50,7 @@
 | Talent | Pts | Requires | vs Classic | Rank 1 | Max rank |
 |---|---|---|---|---|---|
 | **Elemental Reach** | 2 | — | **NEW** | Increases the range of your Lightning Bolt, Chain Lightning, and Fire Nova spells by 3 yards. | Increases the range of your Lightning Bolt, Chain Lightning, and Fire Nova spells by 6 yards. |
-| **Call of Thunder** | 1 | — | changed | Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%. | — |
+| **Call of Thunder** | 1 | — | changed | Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5% and reduces their Mana cost by 50%. | — |
 | **Lightning Overload** | 3 | Elemental Alacrity (3) | **NEW** | Gives your Lightning Bolt and Chain Lightning spells a 10% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat. | Gives your Lightning Bolt and Chain Lightning spells a 30% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat. |
 
 ### Tier 6 — requires 25 points in Elemental
@@ -114,7 +114,7 @@
 
 | Talent | Pts | Requires | vs Classic | Rank 1 | Max rank |
 |---|---|---|---|---|---|
-| **Maelstrom Weapon** | 5 | — | **NEW** | When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 6 times per minute. | When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 10 times per minute. |
+| **Maelstrom Weapon** | 5 | — | **NEW** | Increases your chance to hit with spells by 1% and when you deal damage with a melee attack, you have a chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 3%. Stacks up to 5 times. Lasts 30 sec. Activates about 6 times per minute. | Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec. Activates about 10 times per minute. |
 
 ### Tier 7 — requires 30 points in Enhancement
 
@@ -185,31 +185,31 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 
 ### Elemental
 
-- **Convection** (tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5))
+- **Convection** (tooltip changed, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5))
   - Classic: Reduces the mana cost of your Shock, Lightning Bolt and Chain Lightning spells by 2%.
   - Forever: Reduces the mana cost of your Shock, Lightning Bolt, and Chain Lightning spells by 2%.
 - **Concussion** (tooltip changed)
   - Classic: Increases the damage done by your Lightning Bolt, Chain Lightning and Shock spells by 1%.
   - Forever: Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 1%.
-- **Elemental Devastation** (tooltip changed, was Elemental row 4, col 4, moved in build 1.60.1.71139: was row 2, col 4, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3))
+- **Elemental Devastation** (tooltip changed, was Elemental row 4, col 4, moved in build 1.60.1.71309: was row 2, col 4, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3))
   - Classic: Your offensive spell crits will increase your chance to get a critical strike with melee attacks by 3% for 10 sec.
   - Forever: Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 3% for 10 sec.
 - **Reverberation** (tooltip changed, was Elemental row 3, col 2)
   - Classic: Reduces the cooldown of your Shock spells by 0 sec.
   - Forever: Reduces the cooldown of your Shock spells by 0.2 sec.
-- **Call of Flame** (tooltip changed, moved in build 1.60.1.71139: was row 2, col 3, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3))
+- **Call of Flame** (tooltip changed, moved in build 1.60.1.71309: was row 2, col 3, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3))
   - Classic: Increases the damage done by your Fire Totems by 5%.
   - Forever: Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 5%, as well as increases the duration of your Flame Shock spell by 3 sec.
-- **Elemental Warding** (tooltip changed, was Elemental row 2, col 2, moved in build 1.60.1.71139: was row 2, col 1)
+- **Elemental Warding** (tooltip changed, was Elemental row 2, col 2, moved in build 1.60.1.71309: was row 2, col 1)
   - Classic: Reduces damage taken from Fire, Frost and Nature effects by 4%.
   - Forever: Reduces damage taken from Fire, Frost, and Nature effects by 3%.
-- **Eye of the Storm** (tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3))
+- **Eye of the Storm** (tooltip changed, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3))
   - Classic: Gives you a 33% chance to gain the Focused Casting effect that lasts for 6 sec after being the victim of a melee or ranged critical strike. The Focused Casting effect prevents you from losing casting time when taking damage.
   - Forever: Gives your Lightning Bolt and Chain Lightning spells a 23% chance to not lose casting time when you take damage.
-- **Call of Thunder** (max rank 5 → 1, tooltip changed, was Elemental row 3, col 3, moved in build 1.60.1.71139: was row 4, col 3, tooltip changed in build 1.60.1.71139 (ranks 1), prerequisite changed in build 1.60.1.71139: was elemental alacrity)
+- **Call of Thunder** (max rank 5 → 1, tooltip changed, was Elemental row 3, col 3, moved in build 1.60.1.71309: was row 4, col 3, tooltip changed in build 1.60.1.71309 (ranks 1), prerequisite changed in build 1.60.1.71309: was elemental alacrity)
   - Classic: Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by an additional 1%.
-  - Forever: Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%.
-- **Elemental Fury** (max rank 1 → 5, tooltip changed, was Elemental row 5, col 2, prerequisite changed in build 1.60.1.71139: was call of thunder)
+  - Forever: Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5% and reduces their Mana cost by 50%.
+- **Elemental Fury** (max rank 1 → 5, tooltip changed, was Elemental row 5, col 2, prerequisite changed in build 1.60.1.71309: was call of thunder)
   - Classic: Increases the critical strike damage bonus of your Searing, Magma, and Fire Nova Totems and your Fire, Frost, and Nature spells by 100%.
   - Forever: Increases the critical strike damage bonus of your Searing and Magma Totems and your Fire, Frost, and Nature spells by 20%.
 
@@ -227,13 +227,13 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Toughness** (tooltip changed, was Enhancement row 4, col 3)
   - Classic: Increases your armor value from items by 2%.
   - Forever: Increases your Stamina by 2%.
-- **Flurry** (tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5))
+- **Flurry** (tooltip changed, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5))
   - Classic: Increases your attack speed by 10% for your next 3 swings after dealing a critical strike.
   - Forever: Increases your attack speed by 6% for your next 3 swings after dealing a melee critical strike.
-- **Stormstrike** (tooltip changed, was Enhancement row 7, col 2, tooltip changed in build 1.60.1.71139 (ranks 1))
+- **Stormstrike** (tooltip changed, was Enhancement row 7, col 2, tooltip changed in build 1.60.1.71309 (ranks 1))
   - Classic: Gives you an extra attack. In addition, the next 2 sources of Nature damage dealt to the target are increased by 20%. Lasts 12 sec.
   - Forever: Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.
-- **Improved Ghost Wolf** (tooltip changed, moved in build 1.60.1.71139: was row 2, col 3)
+- **Improved Ghost Wolf** (tooltip changed, moved in build 1.60.1.71309: was row 2, col 3)
   - Classic: Reduces the cast time of your Ghost Wolf spell by 1 sec.
   - Forever: Reduces the cast time of your Ghost Wolf spell by 1.0 sec, and Ghost Wolf may be used indoors.
 
@@ -242,16 +242,16 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Improved Healing Wave** (tooltip changed)
   - Classic: Reduces the casting time of your Healing Wave spell by 0 sec.
   - Forever: Reduces the casting time of your Healing Wave spell by 0.1 sec.
-- **Tidal Focus** (tooltip changed, was Restoration row 1, col 3, moved in build 1.60.1.71139: was row 2, col 3)
+- **Tidal Focus** (tooltip changed, was Restoration row 1, col 3, moved in build 1.60.1.71309: was row 2, col 3)
   - Classic: Reduces the Mana cost of your healing spells by 1%.
   - Forever: Reduces the Mana cost of your healing spells by 1% and improves your chance to hit by 1%.
-- **Totemic Focus** (tooltip changed, was Restoration row 2, col 3, moved in build 1.60.1.71139: was row 1, col 3)
+- **Totemic Focus** (tooltip changed, was Restoration row 2, col 3, moved in build 1.60.1.71309: was row 1, col 3)
   - Classic: Reduces the Mana cost of your totems by 5%.
   - Forever: Reduces the Mana cost of your totems and any spells that summon or move them by 5%.
 - **Improved Reincarnation** (tooltip changed, was Restoration row 2, col 1)
   - Classic: Reduces the cooldown of your Reincarnation spell by 10 min and increases the amount of health and mana you reincarnate with by an additional 10%.
   - Forever: Reduces the cooldown of your Reincarnation spell by 10 min, increases your maximum health by 2%, and increases the amount of health and Mana you reincarnate with by an additional 10%.
-- **Healing Focus** (max rank 5 → 3, tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3))
+- **Healing Focus** (max rank 5 → 3, tooltip changed, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3))
   - Classic: Gives you a 14% chance to avoid interruption caused by damage while casting any healing spell.
   - Forever: Gives your healing spells a 23% chance to not lose casting time when you take damage.
 - **Tidal Mastery** (tooltip changed, was Restoration row 4, col 3)
@@ -260,7 +260,7 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Restorative Totems** (tooltip changed)
   - Classic: Increases the effect of your Mana Spring and Healing Stream Totems by 5%.
   - Forever: Increases the effect of your Mana Spring Totem by 5% and increases the effect of your Healing Stream Totem by 10%.
-- **Mana Tide Totem** (tooltip changed, was Restoration row 7, col 2, tooltip changed in build 1.60.1.71139 (ranks 1))
+- **Mana Tide Totem** (tooltip changed, was Restoration row 7, col 2, tooltip changed in build 1.60.1.71309 (ranks 1))
   - Classic: Summons a Mana Tide Totem with 5 health at the feet of the caster for 13 sec-1 sec that restores 170 mana every 3 seconds to group members within 0 yards.
   - Forever: Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.
 - **Healing Way** (tooltip changed, was Restoration row 5, col 1)

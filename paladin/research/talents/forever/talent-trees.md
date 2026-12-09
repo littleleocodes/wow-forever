@@ -1,6 +1,6 @@
-# Paladin — WoW: Forever talent trees (beta client 1.60.1.71139)
+# Paladin — WoW: Forever talent trees (beta client 1.60.1.71309)
 
-> **Data status:** WoW: Forever beta client build 1.60.1.71139, captured 2026-12-04. World of Warcraft: Forever beta client, build 1.60.1.71139: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-11-27, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71139 with its hotfix caches); talents the export lacks take Wowhead's tooltip. Every rank's tooltip is the client's (level-60 values, no gear); talents whose text changed between beta builds keep the older text in the JSON (`ranks_prev`). **Everything here can change before the November 4, 2026 launch** — re-verify against the live game or the [Wowhead Forever calculator](https://www.wowhead.com/forever/talent-calc) before locking a build.
+> **Data status:** WoW: Forever beta client build 1.60.1.71309, captured 2026-12-08. World of Warcraft: Forever beta client, build 1.60.1.71309: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-12-05, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71309 with its hotfix caches); talents the export lacks take Wowhead's tooltip. Every rank's tooltip is the client's (level-60 values, no gear); talents whose text changed between beta builds keep the older text in the JSON (`ranks_prev`). **Everything here can change before the November 4, 2026 launch** — re-verify against the live game or the [Wowhead Forever calculator](https://www.wowhead.com/forever/talent-calc) before locking a build.
 
 > Tier rule (same as Classic): tier *n* unlocks after 5 × (*n* − 1) points in that tree. 51 points total at level 60. Prerequisites are listed where the calculator shows an arrow.
 
@@ -51,7 +51,7 @@
 | Talent | Pts | Requires | vs Classic | Rank 1 | Max rank |
 |---|---|---|---|---|---|
 | **Consecrated Ground** | 2 | — | **NEW** | Gives your Holy spells 5% increased damage against the first 4 enemies that enter your Consecration. | Gives your Holy spells 10% increased damage against the first 4 enemies that enter your Consecration. |
-| **Holy Shock** | 1 | — | changed | Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 110 to 118 healing to an ally. | — |
+| **Holy Shock** | 1 | — | changed | Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally. | — |
 | **Boundless Light** | 2 | Holy Shock (1) | **NEW** | Increases the critical strike chance of your Holy Shock spell by 15% when cast on allies not affected by your Oath of Light. | Increases the critical strike chance of your Holy Shock spell by 30% when cast on allies not affected by your Oath of Light. |
 
 ### Tier 6 — requires 25 points in Holy
@@ -99,7 +99,7 @@
 | Talent | Pts | Requires | vs Classic | Rank 1 | Max rank |
 |---|---|---|---|---|---|
 | **Swift Judgement** | 1 | Templar's Bulwark (1) | **NEW** | Unleash the energy of a Seal spell upon an enemy. Does not consume the Seal. Refer to individual Seals for Judgement effect. Does not share a cooldown with your Judgement ability. | — |
-| **Improved Righteous Fury** | 3 | — | changed | While Righteous Fury is active, all damage taken is reduced by 3%. | While Righteous Fury is active, all damage taken is reduced by 9%. |
+| **Improved Righteous Fury** | 3 | — | changed | While Righteous Fury is active, all damage taken is reduced by 4%. | While Righteous Fury is active, all damage taken is reduced by 12%. |
 | **Anticipation** | 5 | — | changed | Increases your Defense Skill by 4. | Increases your Defense Skill by 20. |
 
 ### Tier 5 — requires 20 points in Protection
@@ -107,7 +107,7 @@
 | Talent | Pts | Requires | vs Classic | Rank 1 | Max rank |
 |---|---|---|---|---|---|
 | **Stoicism** | 2 | — | **NEW** | Reduces the duration of Stun and Charm effects on you by 10%. | Reduces the duration of Stun and Charm effects on you by 20%. |
-| **Holy Shield** | 1 | — | changed | Increases chance to block by 30% for 10 sec, and deals 75 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges. | — |
+| **Holy Shield** | 1 | — | changed | Increases chance to block by 30% for 10 sec, and deals 62 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges. | — |
 | **Reckoning** | 5 | — | changed | Gives you a 8% chance after Blocking and a 20% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every 1.5 sec. | Gives you a 40% chance after Blocking and a 100% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every 1.5 sec. |
 
 ### Tier 6 — requires 25 points in Protection
@@ -186,25 +186,25 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 
 ### Holy
 
-- **Spiritual Focus** (max rank 5 → 2, tooltip changed, moved in build 1.60.1.71139: was row 2, col 2, max rank 2 -> 5 in build 1.60.1.71139, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5))
+- **Spiritual Focus** (max rank 5 → 2, tooltip changed, moved in build 1.60.1.71309: was row 2, col 2, max rank 2 -> 5 in build 1.60.1.71309, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5))
   - Classic: Gives your Flash of Light and Holy Light spells a 14% chance to not lose casting time when you take damage.
   - Forever: Gives your Flash of Light, Holy Light, and Light's Vigil spells a 14% chance to not lose casting time when you take damage.
 - **Healing Light** (tooltip changed, was Holy row 3, col 1)
   - Classic: Increases the amount healed by your Holy Light and Flash of Light spells by 4%.
   - Forever: Increases the amount healed by your Holy Light, Flash of Light, and Holy Shock spells by 4%.
-- **Illumination** (tooltip changed, moved in build 1.60.1.71139: was row 4, col 2)
+- **Illumination** (tooltip changed, moved in build 1.60.1.71309: was row 4, col 2)
   - Classic: After getting a critical effect from your Flash of Light, Holy Light, or Holy Shock heal spell, gives you a 20% chance to gain Mana equal to the base cost of the spell.
   - Forever: After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 20% chance to gain Mana equal to 50% of the base cost of the spell.
-- **Holy Shock** (tooltip changed, was Holy row 7, col 2)
+- **Holy Shock** (tooltip changed, was Holy row 7, col 2, tooltip changed in build 1.60.1.71309 (ranks 1))
   - Classic: Blasts the target with Holy energy, causing 220 Holy damage to an enemy, or 220 healing to an ally.
-  - Forever: Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 110 to 118 healing to an ally.
-- **Holy Power** (tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5))
+  - Forever: Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally.
+- **Holy Power** (tooltip changed, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5))
   - Classic: Increases the critical effect chance of your Holy spells by 1%.
   - Forever: Increases the critical strike healing bonus of your Holy spells by 10%.
 
 ### Protection
 
-- **Redoubt** (tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5))
+- **Redoubt** (tooltip changed, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5))
   - Classic: Increases your chance to block attacks with your shield by 6% after being the victim of a critical strike. Lasts 10 sec or 5 blocks.
   - Forever: Damaging melee attacks against you have a 10% chance to increase your chance to block by 6%. Lasts 10 sec or 5 blocks.
 - **Precision** (tooltip changed)
@@ -213,19 +213,19 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Guardian's Favor** (tooltip changed)
   - Classic: Reduces the cooldown of your Blessing of Protection by 60 sec and increases the duration of your Blessing of Freedom by 3 sec.
   - Forever: Reduces the cooldown of your Blessing of Protection by 1 min and increases the duration of your Blessing of Freedom by 3 sec.
-- **Shield Specialization** (tooltip changed, max rank 3 -> 2 in build 1.60.1.71139, tooltip changed in build 1.60.1.71139 (ranks 1, 2))
+- **Shield Specialization** (tooltip changed, max rank 3 -> 2 in build 1.60.1.71309, tooltip changed in build 1.60.1.71309 (ranks 1, 2))
   - Classic: Increases the amount of damage absorbed by your shield by 10%.
   - Forever: Increases the amount of damage absorbed by your shield by 15%, and gives your blocks a 50% chance to restore 4% of your maximum Mana. May only occur once every 3 sec.
-- **Improved Righteous Fury** (tooltip changed, moved in build 1.60.1.71139: was row 3, col 2, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3))
+- **Improved Righteous Fury** (tooltip changed, moved in build 1.60.1.71309: was row 3, col 2, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3))
   - Classic: Increases the amount of threat generated by your Righteous Fury spell by 16%.
-  - Forever: While Righteous Fury is active, all damage taken is reduced by 3%.
-- **Anticipation** (tooltip changed, was Protection row 3, col 4, moved in build 1.60.1.71139: was row 2, col 4)
+  - Forever: While Righteous Fury is active, all damage taken is reduced by 4%.
+- **Anticipation** (tooltip changed, was Protection row 3, col 4, moved in build 1.60.1.71309: was row 2, col 4)
   - Classic: Increases your Defense skill by 2.
   - Forever: Increases your Defense Skill by 4.
-- **Holy Shield** (tooltip changed, moved in build 1.60.1.71139: was row 7, col 2, tooltip changed in build 1.60.1.71139 (ranks 1), prerequisite changed in build 1.60.1.71139: was templar s bulwark)
+- **Holy Shield** (tooltip changed, moved in build 1.60.1.71309: was row 7, col 2, tooltip changed in build 1.60.1.71309 (ranks 1), prerequisite changed in build 1.60.1.71309: was templar s bulwark)
   - Classic: Increases chance to block by 30% for 10 sec, and deals 65 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.
-  - Forever: Increases chance to block by 30% for 10 sec, and deals 75 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.
-- **Reckoning** (tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5))
+  - Forever: Increases chance to block by 30% for 10 sec, and deals 62 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.
+- **Reckoning** (tooltip changed, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5))
   - Classic: Gives you a 20% chance to gain an extra attack after being the victim of a critical strike.
   - Forever: Gives you a 8% chance after Blocking and a 20% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every 1.5 sec.
 
@@ -237,16 +237,16 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Improved Judgement** (tooltip changed)
   - Classic: Decreases the cooldown of your Judgement spell by 1 sec.
   - Forever: Decreases the cooldown of your Judgement ability by 1 sec.
-- **Conviction** (tooltip changed, was Retribution row 3, col 2, moved in build 1.60.1.71139: was row 2, col 3, max rank 5 -> 3 in build 1.60.1.71139, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3))
+- **Conviction** (tooltip changed, was Retribution row 3, col 2, moved in build 1.60.1.71309: was row 2, col 3, max rank 5 -> 3 in build 1.60.1.71309, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3))
   - Classic: Increases your chance to get a critical strike with melee weapons by 1%.
   - Forever: Improves your chance to get a critical strike with all spells and attacks by 2%.
-- **Vindication** (tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3))
+- **Vindication** (tooltip changed, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3))
   - Classic: Gives the Paladin's damaging melee attacks a chance to reduce the target's Strength and Agility by 5%10 sec.
   - Forever: Gives your damaging melee attacks a chance to reduce the target's Attack Power by 68 for 30 sec.
-- **Unyielding Faith** (tooltip changed, was Holy row 3, col 4, moved in build 1.60.1.71139: was row 2, col 4)
+- **Unyielding Faith** (tooltip changed, was Holy row 3, col 4, moved in build 1.60.1.71309: was row 2, col 4)
   - Classic: Increases your chance to resist Fear and Disorient effects by an additional 5%.
   - Forever: Reduces the duration of Fear and Disorient effects on you by 15%.
-- **Seal of Command** (tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1))
+- **Seal of Command** (tooltip changed, tooltip changed in build 1.60.1.71309 (ranks 1))
   - Classic: Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage. Only one Seal can be active on the Paladin at any one time. Lasts 30 sec.  Unleashing this Seal's energy will judge an enemy, instantly causing 51 Holy damage, 101 if the target is stunned or incapacitated.
   - Forever: Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage. Only one Seal can be active on the Paladin at any one time. Lasts 30 sec.  Unleashing this Seal's energy will judge an enemy, instantly causing 68 to 73 Holy damage, 137 to 145 if the target is stunned or incapacitated.
 - **Pursuit of Justice** (tooltip changed)
@@ -255,7 +255,7 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Eye for an Eye** (tooltip changed)
   - Classic: All spell criticals against you cause 15% of the damage taken to the caster as well. The damage caused by Eye for an Eye will not exceed 50% of the Paladin's total health.
   - Forever: All critical strikes against you cause 5% of the damage taken to the attacker as well. The damage caused by Eye for an Eye will not exceed 50% of the Paladin's total health.
-- **Vengeance** (max rank 5 → 3, tooltip changed, was Retribution row 6, col 2, moved in build 1.60.1.71139: was row 5, col 2, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3), prerequisite changed in build 1.60.1.71139: was sanctified judgement)
+- **Vengeance** (max rank 5 → 3, tooltip changed, was Retribution row 6, col 2, moved in build 1.60.1.71309: was row 5, col 2, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3), prerequisite changed in build 1.60.1.71309: was sanctified judgement)
   - Classic: Gives you a 3% bonus to Physical and Holy damage you deal for 8 sec after dealing a critical strike from a weapon swing, spell, or ability.
   - Forever: Increases your Physical and Holy damage dealt by 1% for 30 sec after landing a non-periodic critical strike. Stacks up to 5 times.
 

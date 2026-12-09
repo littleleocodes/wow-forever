@@ -2,10 +2,10 @@
  "class": "Hunter",
  "slug": "hunter",
  "build": "1.60.1.70755",
- "captured": "2026-12-04",
- "export_generated": "2026-11-27",
+ "captured": "2026-12-08",
+ "export_generated": "2026-12-05",
  "tooltip_level": 60,
- "source": "talentsforever.com data export (generated 2026-11-27, CC-BY-4.0, Data from talentsforever.com (https://talentsforever.com)): trainer spellbook and level-60 tooltips read from the WoW: Forever beta client build 1.60.1.70755; 'classic' blocks quote Classic Era where the tooltip differs.",
+ "source": "talentsforever.com data export (generated 2026-12-05, CC-BY-4.0, Data from talentsforever.com (https://talentsforever.com)): trainer spellbook and level-60 tooltips read from the WoW: Forever beta client build 1.60.1.70755; 'classic' blocks quote Classic Era where the tooltip differs.",
  "tooltip_sources": {
   "beta": 293,
   "demo": 0,
@@ -756,11 +756,11 @@
       {
        "rank": "Rank 1",
        "id": 1293241,
-       "text": "Command a hawk to dive-bomb your targeted enemy, dealing 32 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+       "text": "Command a hawk to dive-bomb your targeted enemy, dealing 24 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "11% of base mana",
        "range": "35 yd range",
        "cast": "Instant",
@@ -775,11 +775,11 @@
       {
        "rank": "Rank 2",
        "id": 1293525,
-       "text": "Command a hawk to dive-bomb your targeted enemy, dealing 47 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+       "text": "Command a hawk to dive-bomb your targeted enemy, dealing 35 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "11% of base mana",
        "range": "35 yd range",
        "cast": "Instant",
@@ -793,11 +793,11 @@
       {
        "rank": "Rank 3",
        "id": 1293526,
-       "text": "Command a hawk to dive-bomb your targeted enemy, dealing 85 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+       "text": "Command a hawk to dive-bomb your targeted enemy, dealing 64 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "11% of base mana",
        "range": "35 yd range",
        "cast": "Instant",
@@ -811,11 +811,11 @@
       {
        "rank": "Rank 4",
        "id": 1293527,
-       "text": "Command a hawk to dive-bomb your targeted enemy, dealing 108 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+       "text": "Command a hawk to dive-bomb your targeted enemy, dealing 81 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "11% of base mana",
        "range": "35 yd range",
        "cast": "Instant",
@@ -1034,11 +1034,11 @@
       {
        "rank": "Rank 1",
        "id": 3044,
-       "text": "An instant shot that causes 25 Arcane damage.",
+       "text": "An instant shot that causes 18 Arcane damage.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1053,16 +1053,36 @@
         "classic_cast": "Instant",
         "classic_cooldown": "6 sec cooldown",
         "change_kind": "reworded"
+       },
+       "hotfix": {
+        "date": "2026-11-03",
+        "sources": [
+         "https://foreverchanges.pro/patch-notes",
+         "https://github.com/wowsims/forever/pull/824"
+        ],
+        "ranks": [
+         1
+        ],
+        "before": {
+         "1": {
+          "text": "An instant shot that causes 18 Arcane damage."
+         }
+        }
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "An instant shot that causes 25 Arcane damage.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=3044)"
        }
       },
       {
        "rank": "Rank 2",
        "id": 14281,
-       "text": "An instant shot that causes 35 Arcane damage.",
+       "text": "An instant shot that causes 25 Arcane damage.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1077,16 +1097,36 @@
         "classic_cast": "Instant",
         "classic_cooldown": "6 sec cooldown",
         "change_kind": "reworded"
+       },
+       "hotfix": {
+        "date": "2026-11-03",
+        "sources": [
+         "https://foreverchanges.pro/patch-notes",
+         "https://github.com/wowsims/forever/pull/824"
+        ],
+        "ranks": [
+         1
+        ],
+        "before": {
+         "1": {
+          "text": "An instant shot that causes 25 Arcane damage."
+         }
+        }
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "An instant shot that causes 35 Arcane damage.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=14281)"
        }
       },
       {
        "rank": "Rank 3",
        "id": 14282,
-       "text": "An instant shot that causes 50 Arcane damage.",
+       "text": "An instant shot that causes 35 Arcane damage.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1101,16 +1141,36 @@
         "classic_cast": "Instant",
         "classic_cooldown": "6 sec cooldown",
         "change_kind": "reworded"
+       },
+       "hotfix": {
+        "date": "2026-11-03",
+        "sources": [
+         "https://foreverchanges.pro/patch-notes",
+         "https://github.com/wowsims/forever/pull/824"
+        ],
+        "ranks": [
+         1
+        ],
+        "before": {
+         "1": {
+          "text": "An instant shot that causes 35 Arcane damage."
+         }
+        }
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "An instant shot that causes 50 Arcane damage.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=14282)"
        }
       },
       {
        "rank": "Rank 4",
        "id": 14283,
-       "text": "An instant shot that causes 85 Arcane damage.",
+       "text": "An instant shot that causes 60 Arcane damage.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1125,16 +1185,36 @@
         "classic_cast": "Instant",
         "classic_cooldown": "6 sec cooldown",
         "change_kind": "reworded"
+       },
+       "hotfix": {
+        "date": "2026-11-03",
+        "sources": [
+         "https://foreverchanges.pro/patch-notes",
+         "https://github.com/wowsims/forever/pull/824"
+        ],
+        "ranks": [
+         1
+        ],
+        "before": {
+         "1": {
+          "text": "An instant shot that causes 60 Arcane damage."
+         }
+        }
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "An instant shot that causes 85 Arcane damage.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=14283)"
        }
       },
       {
        "rank": "Rank 5",
        "id": 14284,
-       "text": "An instant shot that causes 120 Arcane damage.",
+       "text": "An instant shot that causes 84 Arcane damage.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1149,16 +1229,36 @@
         "classic_cast": "Instant",
         "classic_cooldown": "6 sec cooldown",
         "change_kind": "reworded"
+       },
+       "hotfix": {
+        "date": "2026-11-03",
+        "sources": [
+         "https://foreverchanges.pro/patch-notes",
+         "https://github.com/wowsims/forever/pull/824"
+        ],
+        "ranks": [
+         1
+        ],
+        "before": {
+         "1": {
+          "text": "An instant shot that causes 84 Arcane damage."
+         }
+        }
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "An instant shot that causes 120 Arcane damage.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=14284)"
        }
       },
       {
        "rank": "Rank 6",
        "id": 14285,
-       "text": "An instant shot that causes 175 Arcane damage.",
+       "text": "An instant shot that causes 122 Arcane damage.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1173,16 +1273,36 @@
         "classic_cast": "Instant",
         "classic_cooldown": "6 sec cooldown",
         "change_kind": "reworded"
+       },
+       "hotfix": {
+        "date": "2026-11-03",
+        "sources": [
+         "https://foreverchanges.pro/patch-notes",
+         "https://github.com/wowsims/forever/pull/824"
+        ],
+        "ranks": [
+         1
+        ],
+        "before": {
+         "1": {
+          "text": "An instant shot that causes 122 Arcane damage."
+         }
+        }
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "An instant shot that causes 175 Arcane damage.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=14285)"
        }
       },
       {
        "rank": "Rank 7",
        "id": 14286,
-       "text": "An instant shot that causes 220 Arcane damage.",
+       "text": "An instant shot that causes 154 Arcane damage.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1197,16 +1317,36 @@
         "classic_cast": "Instant",
         "classic_cooldown": "6 sec cooldown",
         "change_kind": "reworded"
+       },
+       "hotfix": {
+        "date": "2026-11-03",
+        "sources": [
+         "https://foreverchanges.pro/patch-notes",
+         "https://github.com/wowsims/forever/pull/824"
+        ],
+        "ranks": [
+         1
+        ],
+        "before": {
+         "1": {
+          "text": "An instant shot that causes 154 Arcane damage."
+         }
+        }
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "An instant shot that causes 220 Arcane damage.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=14286)"
        }
       },
       {
        "rank": "Rank 8",
        "id": 14287,
-       "text": "An instant shot that causes 280 Arcane damage.",
+       "text": "An instant shot that causes 196 Arcane damage.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-10",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "11% of base mana",
        "range": "8-35 yd range",
        "cast": "Instant",
@@ -1221,6 +1361,26 @@
         "classic_cast": "Instant",
         "classic_cooldown": "6 sec cooldown",
         "change_kind": "reworded"
+       },
+       "hotfix": {
+        "date": "2026-11-03",
+        "sources": [
+         "https://foreverchanges.pro/patch-notes",
+         "https://github.com/wowsims/forever/pull/824"
+        ],
+        "ranks": [
+         1
+        ],
+        "before": {
+         "1": {
+          "text": "An instant shot that causes 196 Arcane damage."
+         }
+        }
+       },
+       "live": {
+        "build": "1.60.1.71309",
+        "before": "An instant shot that causes 280 Arcane damage.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 9d41fb062's spell data (https://www.wowhead.com/forever/spell=14287)"
        }
       }
      ]
@@ -1413,11 +1573,11 @@
       {
        "rank": "Rank 1",
        "id": 1130,
-       "text": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 26. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
+       "text": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 15. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "15 Mana",
        "range": "100 yd range",
        "cast": "Instant",
@@ -1433,11 +1593,11 @@
       {
        "rank": "Rank 2",
        "id": 14323,
-       "text": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 59. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
+       "text": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 35. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "30 Mana",
        "range": "100 yd range",
        "cast": "Instant",
@@ -1453,11 +1613,11 @@
       {
        "rank": "Rank 3",
        "id": 14324,
-       "text": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 98. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
+       "text": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 60. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "45 Mana",
        "range": "100 yd range",
        "cast": "Instant",
@@ -1473,11 +1633,11 @@
       {
        "rank": "Rank 4",
        "id": 14325,
-       "text": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 143. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
+       "text": "Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by 90. In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible. The target also appears on the mini-map. Lasts for 2 min.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "60 Mana",
        "range": "100 yd range",
        "cast": "Instant",
@@ -1847,11 +2007,11 @@
       {
        "rank": "Rank 1",
        "id": 1299346,
-       "text": "Increases the Ranged Attack Power of party or raid members within 45 yds by 20.",
+       "text": "Increases the Ranged Attack Power of party or raid members within 45 yds by 15.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "180 Mana",
        "range": "",
        "cast": "Instant",
@@ -1866,11 +2026,11 @@
       {
        "rank": "Rank 2",
        "id": 1299348,
-       "text": "Increases the Ranged Attack Power of party or raid members within 45 yds by 35.",
+       "text": "Increases the Ranged Attack Power of party or raid members within 45 yds by 30.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "245 Mana",
        "range": "",
        "cast": "Instant",
@@ -1884,11 +2044,11 @@
       {
        "rank": "Rank 3",
        "id": 19506,
-       "text": "Increases the Ranged Attack Power of party or raid members within 45 yards by 50. Lasts 30 min.",
+       "text": "Increases the Ranged Attack Power of party or raid members within 45 yards by 45. Lasts 30 min.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "325 Mana",
        "range": "",
        "cast": "Instant",
@@ -1904,11 +2064,11 @@
       {
        "rank": "Rank 4",
        "id": 20905,
-       "text": "Increases the Ranged Attack Power of party or raid members within 45 yards by 75. Lasts 30 min.",
+       "text": "Increases the Ranged Attack Power of party or raid members within 45 yards by 65. Lasts 30 min.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "425 Mana",
        "range": "",
        "cast": "Instant",
@@ -1924,11 +2084,11 @@
       {
        "rank": "Rank 5",
        "id": 20906,
-       "text": "Increases the Ranged Attack Power of party or raid members within 45 yards by 100. Lasts 30 min.",
+       "text": "Increases the Ranged Attack Power of party or raid members within 45 yards by 90. Lasts 30 min.",
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "525 Mana",
        "range": "",
        "cast": "Instant",
@@ -2024,11 +2184,11 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "350 Mana",
        "range": "35 yd range",
        "cast": "Channeled",
-       "cooldown": "",
+       "cooldown": "30 sec cooldown",
        "requires": "",
        "level": 40,
        "classic": {
@@ -2048,11 +2208,11 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "420 Mana",
        "range": "35 yd range",
        "cast": "Channeled",
-       "cooldown": "",
+       "cooldown": "30 sec cooldown",
        "requires": "",
        "level": 50,
        "classic": {
@@ -2072,11 +2232,11 @@
        "school": "Arcane",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "490 Mana",
        "range": "35 yd range",
        "cast": "Channeled",
-       "cooldown": "",
+       "cooldown": "30 sec cooldown",
        "requires": "",
        "level": 58,
        "classic": {
@@ -2853,11 +3013,11 @@
       {
        "rank": "",
        "id": 1317257,
-       "text": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec.",
+       "text": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot.",
        "school": "Physical",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "5.81% of base mana",
        "range": "Melee Range",
        "cast": "Instant",

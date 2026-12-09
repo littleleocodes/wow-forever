@@ -2,10 +2,10 @@
  "class": "Shaman",
  "slug": "shaman",
  "build": "1.60.1.70755",
- "captured": "2026-12-04",
- "export_generated": "2026-11-27",
+ "captured": "2026-12-08",
+ "export_generated": "2026-12-05",
  "tooltip_level": 60,
- "source": "talentsforever.com data export (generated 2026-11-27, CC-BY-4.0, Data from talentsforever.com (https://talentsforever.com)): trainer spellbook and level-60 tooltips read from the WoW: Forever beta client build 1.60.1.70755; 'classic' blocks quote Classic Era where the tooltip differs.",
+ "source": "talentsforever.com data export (generated 2026-12-05, CC-BY-4.0, Data from talentsforever.com (https://talentsforever.com)): trainer spellbook and level-60 tooltips read from the WoW: Forever beta client build 1.60.1.70755; 'classic' blocks quote Classic Era where the tooltip differs.",
  "tooltip_sources": {
   "beta": 180,
   "demo": 0,
@@ -909,17 +909,19 @@
        "school": "Nature",
        "coefficient": null,
        "tooltip_source": "beta",
-       "source": "game client 1.60.1.70755, server hotfix 2026-11-03",
+       "source": "game client 1.60.1.70755, server hotfix 2026-12-04",
        "cost": "",
        "range": "",
        "cast": "Instant",
-       "cooldown": "3 min cooldown",
+       "cooldown": "2 min cooldown",
        "requires": "",
        "level": 40,
        "not_from_class_trainer": "talent-taught",
        "classic": {
         "status": "changed",
         "text": "When activated, this spell gives your next Fire, Frost, or Nature damage spell a 100% critical strike chance and reduces the mana cost by 100%.",
+        "classic_cast": "Instant",
+        "classic_cooldown": "3 min cooldown",
         "change_kind": "reworded"
        }
       }

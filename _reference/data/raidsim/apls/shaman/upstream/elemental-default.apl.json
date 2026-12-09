@@ -176,16 +176,29 @@
   {
    "action": {
     "condition": {
-     "cmp": {
-      "op": "OpLt",
-      "lhs": {
-       "currentManaPercent": {}
-      },
-      "rhs": {
-       "const": {
-        "val": "70%"
+     "and": {
+      "vals": [
+       {
+        "selectedConjured": {
+         "conjuredId": {
+          "itemId": 12662
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpLt",
+         "lhs": {
+          "currentManaPercent": {}
+         },
+         "rhs": {
+          "const": {
+           "val": "70%"
+          }
+         }
+        }
        }
-      }
+      ]
      }
     },
     "castSpell": {
@@ -305,29 +318,15 @@
         }
        },
        {
-        "and": {
-         "vals": [
-          {
-           "auraIsActive": {
-            "auraId": {
-             "spellId": 16246
-            },
-            "includeReactionTime": true
-           }
-          },
-          {
-           "not": {
-            "val": {
-             "auraIsActive": {
-              "auraId": {
-               "spellId": 16166
-              },
-              "includeReactionTime": true
-             }
-            }
-           }
+        "not": {
+         "val": {
+          "auraIsActive": {
+           "auraId": {
+            "spellId": 16166
+           },
+           "includeReactionTime": true
           }
-         ]
+         }
         }
        }
       ]
@@ -368,42 +367,6 @@
       "const": {
        "val": "0ms"
       }
-     }
-    }
-   }
-  },
-  {
-   "action": {
-    "condition": {
-     "and": {
-      "vals": [
-       {
-        "variableRef": {
-         "name": "Single Target"
-        }
-       },
-       {
-        "auraIsKnown": {
-         "auraId": {
-          "spellId": 1323418
-         }
-        }
-       },
-       {
-        "auraIsActive": {
-         "auraId": {
-          "spellId": 1323418
-         },
-         "includeReactionTime": true
-        }
-       }
-      ]
-     }
-    },
-    "castSpell": {
-     "spellId": {
-      "spellId": 10414,
-      "rank": 7
      }
     }
    }

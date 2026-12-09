@@ -1,15 +1,15 @@
 {
   "slug": "hunter",
   "name": "Hunter",
-  "build": "1.60.1.71139",
-  "captured": "2026-12-04",
+  "build": "1.60.1.71309",
+  "captured": "2026-12-08",
   "tooltip_level": 60,
-  "source": "World of Warcraft: Forever beta client, build 1.60.1.71139: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-11-27, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71139 with its hotfix caches); talents the export lacks take Wowhead's tooltip.",
+  "source": "World of Warcraft: Forever beta client, build 1.60.1.71309: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-12-05, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71309 with its hotfix caches); talents the export lacks take Wowhead's tooltip.",
   "sources": {
     "talentsforever": {
       "url": "https://talentsforever.com/data.json",
-      "generated": "2026-11-27",
-      "build": "1.60.1.71139",
+      "generated": "2026-12-05",
+      "build": "1.60.1.71309",
       "license": "CC-BY-4.0",
       "attribution": "Data from talentsforever.com (https://talentsforever.com)"
     },
@@ -27,7 +27,7 @@
     },
     "simulator_trees": {
       "path": "wowsims/forever ui/sim/talents/trees",
-      "build": "1.60.1.71139",
+      "build": "1.60.1.71309",
       "note": "tree structure (positions, rank caps, prerequisites) from the simulator's live-client trees"
     }
   },
@@ -141,7 +141,7 @@
           "status": "same",
           "evidence": "hunter/06-hunter-beast-mastery-improved-revive-pet.jpg",
           "diff": [
-            "moved in build 1.60.1.71139: was row 2, col 4"
+            "moved in build 1.60.1.71309: was row 2, col 4"
           ]
         },
         {
@@ -159,7 +159,7 @@
           "evidence": "hunter/05-hunter-beast-mastery-pathfinding.jpg",
           "diff": [
             "was Beast Mastery row 3, col 1",
-            "moved in build 1.60.1.71139: was row 2, col 3"
+            "moved in build 1.60.1.71309: was row 2, col 3"
           ]
         },
         {
@@ -265,7 +265,7 @@
           "icon": "ability_hunter_animalhandler",
           "maxRank": 1,
           "ranks": [
-            "Command a hawk to dive-bomb your targeted enemy, dealing 32 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot."
+            "Command a hawk to dive-bomb your targeted enemy, dealing 24 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot."
           ],
           "status": "new",
           "evidence": "hunter/11-hunter-beast-mastery-summon-hawk.jpg",
@@ -274,7 +274,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.71139 (ranks 1)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
           ]
         },
         {
@@ -555,11 +555,17 @@
           "icon": "ability_mount_whitedirewolf",
           "maxRank": 1,
           "ranks": [
-            "You deal 20% increased damage with all attacks while you do not have an active pet."
+            "You deal 15% increased damage with all attacks while you do not have an active pet."
           ],
           "status": "new",
           "evidence": "hunter/25-hunter-marksmanship-lone-wolf.jpg",
-          "diff": []
+          "ranks_prev": [
+            "You deal 20% increased damage with all attacks while you do not have an active pet."
+          ],
+          "ranks_prev_build": "1.60.1.70205",
+          "diff": [
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
+          ]
         },
         {
           "id": "marksmanship/trueshot-aura",
@@ -569,7 +575,7 @@
           "icon": "ability_trueshot",
           "maxRank": 1,
           "ranks": [
-            "Increases the Ranged Attack Power of party or raid members within 45 yds by 20."
+            "Increases the Ranged Attack Power of party or raid members within 45 yds by 15."
           ],
           "status": "changed",
           "classic": [
@@ -583,7 +589,7 @@
           "diff": [
             "tooltip changed",
             "was Marksmanship row 7, col 2",
-            "tooltip changed in build 1.60.1.71139 (ranks 1)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
           ]
         },
         {
@@ -636,7 +642,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2)"
           ],
           "prereq": {
             "id": "marksmanship/rapid-killing",
@@ -671,7 +677,7 @@
           "diff": [
             "tooltip changed",
             "was Marksmanship row 5, col 2",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3)"
           ]
         },
         {
@@ -725,7 +731,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.71139 (ranks 1)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
           ],
           "prereq": {
             "id": "marksmanship/trueshot-aura",
@@ -979,7 +985,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {
@@ -1004,7 +1010,7 @@
           "diff": [
             "tooltip changed",
             "was Survival row 5, col 3",
-            "tooltip changed in build 1.60.1.71139 (ranks 1)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
           ],
           "prereq": {
             "id": "survival/deterrence",
@@ -1030,7 +1036,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2)"
           ]
         },
         {
@@ -1052,7 +1058,7 @@
           ],
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2)"
           ]
         },
         {
@@ -1078,11 +1084,17 @@
           "icon": "ability_hunter_pet_tallstrider",
           "maxRank": 1,
           "ranks": [
-            "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec."
+            "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot."
           ],
           "status": "new",
           "evidence": "hunter/48-hunter-survival-strider-kick.jpg",
-          "diff": []
+          "ranks_prev": [
+            "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec."
+          ],
+          "ranks_prev_build": "1.60.1.70205",
+          "diff": [
+            "tooltip changed in build 1.60.1.71309 (ranks 1)"
+          ]
         },
         {
           "id": "survival/lightning-reflexes",
@@ -1117,7 +1129,7 @@
           "ranks_prev_build": "1.60.1.70205",
           "diff": [
             "tooltip changed",
-            "tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5)"
+            "tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5)"
           ]
         },
         {

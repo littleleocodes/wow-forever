@@ -171,7 +171,7 @@
  "Mutilate": {
   "tree": "Assassination",
   "max": 1,
-  "text": "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+  "text": "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
   "effects": []
  },
  "Coup de Grace": {
@@ -346,7 +346,7 @@
  "Aggression": {
   "tree": "Combat",
   "max": 3,
-  "text": "Increases the damage of your Sinister Strike and Eviscerate abilities by 5%.",
+  "text": "Increases the damage of your Sinister Strike and Eviscerate abilities by 10%.",
   "effects": [
    {
     "channel": "dmg",
@@ -355,9 +355,9 @@
      "ability:Eviscerate"
     ],
     "values": [
-     0.05,
      0.1,
-     0.15
+     0.2,
+     0.3
     ],
     "source": "parsed"
    }
@@ -366,7 +366,7 @@
  "Dual Wield Specialization": {
   "tree": "Combat",
   "max": 2,
-  "text": "Increases the damage done by your off-hand weapon by 25%.",
+  "text": "Increases the damage done by your off-hand weapon by 50%.",
   "effects": [
    {
     "channel": "dmg",
@@ -374,8 +374,8 @@
      "offhand"
     ],
     "values": [
-     0.25,
-     0.5
+     0.5,
+     1.0
     ],
     "source": "parsed"
    }
@@ -594,13 +594,13 @@
  "Hemorrhage": {
   "tree": "Subtlety",
   "max": 1,
-  "text": "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
+  "text": "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
   "effects": []
  },
  "Boot Knife": {
   "tree": "Subtlety",
   "max": 5,
-  "text": "Grants your Shank ability a 20% chance to add 2 Combo Points to the target.",
+  "text": "Grants your Shank ability a 20% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
   "effects": []
  },
  "Death Mark": {

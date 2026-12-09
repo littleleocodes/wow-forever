@@ -137,6 +137,53 @@
    }
   },
   {
+   "notes": "Four or more targets: Volley.",
+   "action": {
+    "condition": {
+     "cmp": {
+      "op": "OpGe",
+      "lhs": {
+       "numberTargets": {}
+      },
+      "rhs": {
+       "const": {
+        "val": "4"
+       }
+      }
+     }
+    },
+    "channelSpell": {
+     "spellId": {
+      "spellId": 14295,
+      "rank": 3
+     }
+    }
+   }
+  },
+  {
+   "notes": "Two or more targets: Multi-Shot first.",
+   "action": {
+    "condition": {
+     "cmp": {
+      "op": "OpGe",
+      "lhs": {
+       "numberTargets": {}
+      },
+      "rhs": {
+       "const": {
+        "val": "2"
+       }
+      }
+     }
+    },
+    "castSpell": {
+     "spellId": {
+      "spellId": 2643
+     }
+    }
+   }
+  },
+  {
    "action": {
     "condition": {
      "not": {
@@ -154,6 +201,23 @@
      "spellId": {
       "spellId": 13555,
       "rank": 8
+     }
+    }
+   }
+  },
+  {
+   "notes": "Serpent Sting on up to three targets.",
+   "action": {
+    "multidot": {
+     "spellId": {
+      "spellId": 13555,
+      "rank": 8
+     },
+     "maxDots": 3,
+     "maxOverlap": {
+      "const": {
+       "val": "0ms"
+      }
      }
     }
    }

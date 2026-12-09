@@ -1,6 +1,6 @@
-# Priest — WoW: Forever talent trees (beta client 1.60.1.71139)
+# Priest — WoW: Forever talent trees (beta client 1.60.1.71309)
 
-> **Data status:** WoW: Forever beta client build 1.60.1.71139, captured 2026-12-04. World of Warcraft: Forever beta client, build 1.60.1.71139: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-11-27, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71139 with its hotfix caches); talents the export lacks take Wowhead's tooltip. Every rank's tooltip is the client's (level-60 values, no gear); talents whose text changed between beta builds keep the older text in the JSON (`ranks_prev`). **Everything here can change before the November 4, 2026 launch** — re-verify against the live game or the [Wowhead Forever calculator](https://www.wowhead.com/forever/talent-calc) before locking a build.
+> **Data status:** WoW: Forever beta client build 1.60.1.71309, captured 2026-12-08. World of Warcraft: Forever beta client, build 1.60.1.71309: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-12-05, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71309 with its hotfix caches); talents the export lacks take Wowhead's tooltip. Every rank's tooltip is the client's (level-60 values, no gear); talents whose text changed between beta builds keep the older text in the JSON (`ranks_prev`). **Everything here can change before the November 4, 2026 launch** — re-verify against the live game or the [Wowhead Forever calculator](https://www.wowhead.com/forever/talent-calc) before locking a build.
 
 > Tier rule (same as Classic): tier *n* unlocks after 5 × (*n* − 1) points in that tree. 51 points total at level 60. Prerequisites are listed where the calculator shows an arrow.
 
@@ -149,7 +149,7 @@
 |---|---|---|---|---|---|
 | **Improved Psychic Scream** | 2 | Blackout (5) | moved | Reduces the cooldown of your Psychic Scream spell by 2 sec. | Reduces the cooldown of your Psychic Scream spell by 4 sec. |
 | **Mind Flay** | 1 | — | changed | Assault the target's mind with Shadow energy, causing 63 Shadow damage over 3 sec and slowing their movement speed by 50%. | — |
-| **Improved Mind Flay** | 2 | Mind Flay (1) | **NEW** | Each instance of damage of Mind Flay deals 10% more damage than its previous instance of damage. | Each instance of damage of Mind Flay deals 20% more damage than its previous instance of damage. |
+| **Improved Mind Flay** | 2 | Mind Flay (1) | **NEW** | Each instance of damage of Mind Flay deals 18% more damage than its previous instance of damage. | Each instance of damage of Mind Flay deals 35% more damage than its previous instance of damage. |
 
 ### Tier 4 — requires 15 points in Shadow
 
@@ -157,7 +157,7 @@
 |---|---|---|---|---|---|
 | **Dark Inspiration** | 5 | — | moved | Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by 3% for 10 sec. | Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by 15% for 10 sec. |
 | **Vampiric Embrace** | 1 | — | changed | Afflicts your target with Shadow energy that causes all party members to be healed for 10% of any Shadow spell damage you deal for 30 sec. You receive 100% increased healing on yourself from this effect. | — |
-| **Shadow Weaving** | 3 | — | changed | Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times. | Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times. |
+| **Shadow Weaving** | 3 | — | changed | Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times. | Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times. |
 
 ### Tier 5 — requires 20 points in Shadow
 
@@ -190,10 +190,10 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Wand Specialization** (max rank 5 → 2, tooltip changed, was Discipline row 1, col 3)
   - Classic: Increases your damage with Wands by 5%.
   - Forever: Increases your damage with Wands by 13%.
-- **Silent Resolve** (max rank 5 → 3, tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3))
+- **Silent Resolve** (max rank 5 → 3, tooltip changed, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3))
   - Classic: Reduces the threat generated by your spells by 4%.
   - Forever: Reduces the threat generated by your spells by 10% and reduces the duration of Stun, Fear, and Silence effects inflicted on you by 5%.
-- **Mental Strength** (tooltip changed, was Discipline row 5, col 2, moved in build 1.60.1.71139: was row 4, col 2, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5))
+- **Mental Strength** (tooltip changed, was Discipline row 5, col 2, moved in build 1.60.1.71309: was row 4, col 2, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5))
   - Classic: Increases your maximum Mana by 2%.
   - Forever: Increases your total Intellect by 2%.
 - **Martyrdom** (tooltip changed)
@@ -205,7 +205,7 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Inner Focus** (tooltip changed)
   - Classic: When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is capable of a critical effect.
   - Forever: When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.
-- **Improved Power Word: Shield** (tooltip changed, moved in build 1.60.1.71139: was row 2, col 3)
+- **Improved Power Word: Shield** (tooltip changed, moved in build 1.60.1.71309: was row 2, col 3)
   - Classic: Increases the damage absorbed by your Power Word: Shield by 5%.
   - Forever: Increases the damage absorbed by your Power Word: Shield by 7%.
 - **Meditation** (tooltip changed, was Discipline row 3, col 3)
@@ -214,7 +214,7 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Improved Inner Fire** (tooltip changed)
   - Classic: Increases the Armor bonus of your Inner Fire spell by 10%.
   - Forever: Increases the Armor bonus of your Inner Fire spell by 15% and increases its total charges by 4.
-- **Improved Mana Burn** (tooltip changed, moved in build 1.60.1.71139: was row 4, col 4)
+- **Improved Mana Burn** (tooltip changed, moved in build 1.60.1.71309: was row 4, col 4)
   - Classic: Reduces the casting time of your Mana Burn spell by 0.25 secs.
   - Forever: Reduces the casting time of your Mana Burn spell by 0.5 sec.
 - **Power Infusion** (tooltip changed)
@@ -226,7 +226,7 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Divine Fury** (tooltip changed)
   - Classic: Reduces the casting time of your Smite, Holy Fire, Heal and Greater Heal spells by 0 sec.
   - Forever: Reduces the casting time of your Smite, Holy Fire, Heal, and Greater Heal spells by 0.1 sec.
-- **Holy Nova** (tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1))
+- **Holy Nova** (tooltip changed, tooltip changed in build 1.60.1.71309 (ranks 1))
   - Classic: Causes an explosion of holy light around the caster, causing 32 Holy damage to all enemy targets within 0 yards and healing all party members within 0 yards for 60. These effects cause no threat.
   - Forever: Causes an explosion of holy light around the caster, causing 26 to 30 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 49 to 57. These effects cause no threat.
 - **Blessed Recovery** (tooltip changed)
@@ -259,7 +259,7 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Spirit Tap** (tooltip changed, was Shadow row 1, col 2)
   - Classic: Gives you a 20% chance to gain a 100% bonus to your Spirit after killing a target that yields experience. For the duration, your Mana will regenerate at a 50% rate while casting. Lasts 15 sec.
   - Forever: Gives you a 20% chance to increase your Spirit by 100% for 15 sec after killing a non-trivial target or when an enemy afflicted by your Vampiric Embrace dies. For the duration, 50% of your Mana regeneration will continue while casting.
-- **Improved Mind Blast** (tooltip changed, was Shadow row 3, col 2, moved in build 1.60.1.71139: was row 3, col 1)
+- **Improved Mind Blast** (tooltip changed, was Shadow row 3, col 2, moved in build 1.60.1.71309: was row 3, col 1)
   - Classic: Reduces the cooldown of your Mind Blast spell by 1 sec.
   - Forever: Reduces the cooldown of your Mind Blast spell by 0.5 sec.
 - **Shadow Reach** (max rank 3 → 2, tooltip changed, was Shadow row 4, col 3)
@@ -268,12 +268,12 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Mind Flay** (tooltip changed)
   - Classic: Assault the target's mind with Shadow energy, causing 75 Shadow damage over 3 sec and slowing their movement speed by 50%.
   - Forever: Assault the target's mind with Shadow energy, causing 63 Shadow damage over 3 sec and slowing their movement speed by 50%.
-- **Vampiric Embrace** (tooltip changed, was Shadow row 5, col 2, tooltip changed in build 1.60.1.71139 (ranks 1))
+- **Vampiric Embrace** (tooltip changed, was Shadow row 5, col 2, tooltip changed in build 1.60.1.71309 (ranks 1))
   - Classic: Afflicts your target with Shadow energy that causes all party members to be healed for 20% of any Shadow spell damage you deal for 1 min.
   - Forever: Afflicts your target with Shadow energy that causes all party members to be healed for 10% of any Shadow spell damage you deal for 30 sec. You receive 100% increased healing on yourself from this effect.
-- **Shadow Weaving** (max rank 5 → 3, tooltip changed, was Shadow row 4, col 4, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3))
+- **Shadow Weaving** (max rank 5 → 3, tooltip changed, was Shadow row 4, col 4, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3))
   - Classic: Your Shadow damage spells have a 20% chance to cause your target to be vulnerable to Shadow damage. This vulnerability increases the Shadow damage dealt to your target by 3% and lasts 15 sec. Stacks up to 5 times.
-  - Forever: Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.
+  - Forever: Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.
 - **Silence** (tooltip changed)
   - Classic: Silences the target, preventing them from casting spells for 5 sec.
   - Forever: Silences the target, preventing them from casting spells for 5 sec and interrupting their spellcasts for 3 sec.

@@ -326,7 +326,7 @@
  "Thick Hide": {
   "tree": "Feral Combat",
   "max": 3,
-  "text": "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 1 additional base Armor per level and another 0.67 base Armor for each point of defense skill beyond five times your level. This amount can be furth",
+  "text": "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 1 additional base Armor per level and another 1.00 base Armor for each point of defense skill beyond five times your level. This amount can be furth",
   "effects": []
  },
  "Shredding Attacks": {
@@ -387,7 +387,7 @@
  "Lacerate": {
   "tree": "Feral Combat",
   "max": 1,
-  "text": "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the s",
+  "text": "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the s",
   "effects": []
  },
  "Predatory Discipline": {
@@ -461,7 +461,7 @@
  "Natural Reaction": {
   "tree": "Feral Combat",
   "max": 5,
-  "text": "Increases your dodge chance by 1%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
+  "text": "Increases your dodge chance by 2%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
   "effects": [
    {
     "channel": "surv",
@@ -469,11 +469,11 @@
      "surv:dodge"
     ],
     "values": [
-     0.012,
      0.024,
-     0.036,
      0.048,
-     0.06
+     0.072,
+     0.096,
+     0.12
     ],
     "source": "parsed"
    }

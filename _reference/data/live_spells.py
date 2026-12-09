@@ -186,7 +186,11 @@ def percent_artifact(old, new):
     ps = [int(p) / 100 for p in PCT.findall(old)]
     if not ps:
         return None
-    for x, y in zip(NUM.findall(old), NUM.findall(new)):
+    # The percent numbers themselves are not the strike's flat number: a changed percent (Mutilate 90% -> 100% at push 114597's
+    # tuning, 2026-12-04) had read as "100 is 90 over 90%" and was refused (2026-12-08, stage C of the December re-pin).
+    pct_at = {m.start(1) for m in PCT.finditer(old)}
+    pairs = [(mx, my) for mx, my in zip(NUM.finditer(old), NUM.finditer(new)) if mx.start() not in pct_at]
+    for x, y in ((mx.group(0), my.group(0)) for mx, my in pairs):
         x, y = float(x.replace(",", "")), float(y.replace(",", ""))
         if x == y:
             continue

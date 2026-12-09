@@ -3,6 +3,23 @@
  "prepullActions": [
   {
    "action": {
+    "condition": {
+     "variableRef": {
+      "name": "Using MCP"
+     }
+    },
+    "itemSwap": {
+     "swapSet": "Swap1"
+    }
+   },
+   "doAtValue": {
+    "const": {
+     "val": "-30s"
+    }
+   }
+  },
+  {
+   "action": {
     "castSpell": {
      "spellId": {
       "spellId": 408510
@@ -19,7 +36,8 @@
    "action": {
     "castSpell": {
      "spellId": {
-      "spellId": 10614
+      "spellId": 10614,
+      "rank": 3
      }
     }
    },
@@ -33,7 +51,8 @@
    "action": {
     "castSpell": {
      "spellId": {
-      "spellId": 10497
+      "spellId": 10497,
+      "rank": 4
      }
     }
    },
@@ -62,7 +81,8 @@
    "action": {
     "castSpell": {
      "spellId": {
-      "spellId": 10587
+      "spellId": 10587,
+      "rank": 4
      }
     }
    },
@@ -71,6 +91,22 @@
      "val": "-1s"
     }
    }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 16362,
+      "rank": 4
+     }
+    }
+   },
+   "doAtValue": {
+    "const": {
+     "val": "-10s"
+    }
+   },
+   "hide": true
   }
  ],
  "priorityList": [
@@ -84,7 +120,7 @@
       },
       "rhs": {
        "const": {
-        "val": "60%"
+        "val": "75%"
        }
       }
      }
@@ -92,41 +128,6 @@
     "castSpell": {
      "spellId": {
       "otherId": "OtherActionResourcePotion"
-     }
-    }
-   }
-  },
-  {
-   "action": {
-    "condition": {
-     "and": {
-      "vals": [
-       {
-        "selectedConjured": {
-         "conjuredId": {
-          "itemId": 20520
-         }
-        }
-       },
-       {
-        "cmp": {
-         "op": "OpLt",
-         "lhs": {
-          "currentManaPercent": {}
-         },
-         "rhs": {
-          "const": {
-           "val": "70%"
-          }
-         }
-        }
-       }
-      ]
-     }
-    },
-    "castSpell": {
-     "spellId": {
-      "itemId": 20520
      }
     }
    }
@@ -193,7 +194,8 @@
     },
     "castSpell": {
      "spellId": {
-      "spellId": 10614
+      "spellId": 10614,
+      "rank": 3
      }
     }
    }
@@ -242,7 +244,8 @@
     },
     "castSpell": {
      "spellId": {
-      "spellId": 10497
+      "spellId": 10497,
+      "rank": 4
      }
     }
    }
@@ -266,7 +269,8 @@
     },
     "castSpell": {
      "spellId": {
-      "spellId": 10587
+      "spellId": 10587,
+      "rank": 4
      }
     }
    }
@@ -282,10 +286,8 @@
      "and": {
       "vals": [
        {
-        "spellIsKnown": {
-         "spellId": {
-          "itemId": 9449
-         }
+        "variableRef": {
+         "name": "Using MCP"
         }
        },
        {
@@ -314,7 +316,7 @@
      }
     },
     "itemSwap": {
-     "swapSet": "Swap1"
+     "swapSet": "Main"
     }
    }
   },
@@ -390,16 +392,6 @@
     },
     {
      "action": {
-      "castSpell": {
-       "spellId": {
-        "spellId": 10414,
-        "rank": 7
-       }
-      }
-     }
-    },
-    {
-     "action": {
       "condition": {
        "and": {
         "vals": [
@@ -443,7 +435,18 @@
      "action": {
       "castSpell": {
        "spellId": {
-        "spellId": 408345
+        "spellId": 10414,
+        "rank": 7
+       }
+      }
+     }
+    },
+    {
+     "action": {
+      "castSpell": {
+       "spellId": {
+        "spellId": 408345,
+        "rank": 5
        }
       }
      }
@@ -459,10 +462,19 @@
        "and": {
         "vals": [
          {
-          "talentIsKnown": {
-           "talentId": {
-            "spellId": 16578,
-            "rank": 3
+          "cmp": {
+           "op": "OpGe",
+           "lhs": {
+            "talentRank": {
+             "talentId": {
+              "spellId": 16578
+             }
+            }
+           },
+           "rhs": {
+            "const": {
+             "val": "3"
+            }
            }
           }
          },
@@ -510,7 +522,8 @@
      "action": {
       "castSpell": {
        "spellId": {
-        "spellId": 408345
+        "spellId": 408345,
+        "rank": 5
        }
       }
      }
@@ -536,6 +549,16 @@
       "castSpell": {
        "spellId": {
         "spellId": 17364
+       }
+      }
+     }
+    },
+    {
+     "action": {
+      "castSpell": {
+       "spellId": {
+        "spellId": 10414,
+        "rank": 7
        }
       }
      }
@@ -577,16 +600,6 @@
        "spellId": {
         "spellId": 15208,
         "rank": 10
-       }
-      }
-     }
-    },
-    {
-     "action": {
-      "castSpell": {
-       "spellId": {
-        "spellId": 10414,
-        "rank": 7
        }
       }
      }

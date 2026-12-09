@@ -90,18 +90,18 @@ MUT_POISONED = re.compile(r"[Dd]amage increased by (\d+)% against Poisoned")    
 # The class tuning of 2026-12-04 (in hotfix data; the official simulator's a04bfc5): a Boot Knife proc also puts up a 10 s buff whose
 # cost modifier makes the next finisher cost 10 less Energy; that finisher spends it. 0 = the lab before; the December re-pin's adopting
 # run sets 10 (the Delegator's design of 2026-12-07).
-BOOT_KNIFE_DISCOUNT = 0.0
+BOOT_KNIFE_DISCOUNT = 10.0   # on since 2026-12-08 (the December re-pin, stage C)
 BOOT_KNIFE_BUFF = 10.0
 # Death Mark's payout cap x 1.5 (the tuning of 2026-12-04, "+50%"): seen on 2026-12-07 in the live tooltip of client 71309 (Wowhead's
 # Forever tooltip of every rank: "((63 + 102 + 0.04 * Attack Power) * ($mcrit / 100 + 1)) * 1.5 ] damage cap"; archived in
 # deep-runs/repin-1207/pull/). 1.0 = the lab before; the December re-pin's adopting run sets 1.5. (The cap's constants are rank 4's at
 # every level, a gap of before: rank 1 is 63 + 102 a point; DEATH_MARK_CAP_BY_RANK below.)
-DEATH_MARK_CAP_MULT = 1.0
+DEATH_MARK_CAP_MULT = 1.5   # on since 2026-12-08 (the December re-pin, stage C)
 # The cap's constants by the rank trained (an old lab gap, found 2026-12-07; not a December change): our text prints each rank's cap at 1 to
 # 5 points, before attack power and crit (rank 1 at 40: 165/267/...: 63 + 102 a point; rank 2 at 48: 98 + 158; rank 3 at 56: 138 + 217;
 # rank 4 at 60: 156 + 245, the constants used at every level so far). On: base and per point read from the rank's own text (1 and 2 points),
 # rank 4's when the text has none. False = the lab before.
-DEATH_MARK_CAP_BY_RANK = False
+DEATH_MARK_CAP_BY_RANK = True   # on since 2026-12-08 (the December re-pin, stage C)
 DM_CAPS = re.compile(r"(\d+) damage cap")
 DAGGER_PCT = re.compile(r"(\d+)% (?:weapon damage )?\((\d+)% if a Dagger is equipped")            # Hemorrhage, Ghostly Strike: "100% weapon damage (145% if a Dagger is equipped)"
 SHANK_ENERGY = re.compile(r"generating (\d+) Energy")                           # Shank: "... dealing 50% weapon damage and generating 15 Energy"

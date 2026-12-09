@@ -40,8 +40,10 @@ GAMES = {"forever": {"url": "https://github.com/wowsims/forever", "dir": "wowsim
                      # but paladin and priest; trees from the live files) since 2026-10-30; 30f67f5 (10-22, 70450) and 09e7398 (10-18) before.
                      # Before 2026-10-18 the ElliotWood/Forever fork: b7083fa (70425) from 2026-10-16, 2ce8265 (70291) from 2026-10-09, b0f0df3, 40be98e
                      # 496baf7 (master 2026-12-04 10:04 +0100: client 1.60.1.71139 with the hotfixes as of 2026-12-04, the Balance rework of push
-                     # 114344, Stamina 15 health above 20) since 2026-12-04 (the narrow re-pin; the user's "Go with your recommendation"); 03b1a2c before.
-                     "commit": "496baf7f10b43bb00f7bdbb536e97c97369b1820"},
+                     # 114344, Stamina 15 health above 20) from 2026-12-04 (the narrow re-pin; the user's "Go with your recommendation"); 03b1a2c before.
+                     # 9d41fb0 (master 2026-12-08 16:18 -0600: client 1.60.1.71309 with the hotfixes to push 114836, the class tuning of
+                     # 2026-12-04, pets' -20% auto attack damage (EV-0280), creature values regenerated) since 2026-12-08 (the December re-pin, stage C).
+                     "commit": "9d41fb062cec6ed1998a20ab24d83f02e7c7772e"},
          "classic": {"url": "https://github.com/wowsims/classic", "dir": "classic-repo", "module": "github.com/wowsims/classic", "bench": "classicbench",
                      "commit": "7779ebbf79dc7f1341e6ab939b28a3402c9a730a"}}
 

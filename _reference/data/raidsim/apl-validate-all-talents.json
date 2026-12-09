@@ -17,15 +17,6 @@
   "fire-raid:fire-raid-raid.apl.json": {},
   "fire-raid:fire.apl.json": {},
   "arcane-dps:arcane-dps.apl.json": {},
-  "arcane-dps:arcane-dps-raid.apl.json": {
-   "prepull[1]": {
-    "messages": [
-     "Warning:  (#1) does not know spell {SpellID: 1259705}",
-     "Warning: 'Do At' needs a time, ignoring this Prepull Action"
-    ],
-    "line": ""
-   }
-  },
   "arcane-dps:arcaneFireFill.apl.json": {
    "prepull[0]": {
     "messages": [

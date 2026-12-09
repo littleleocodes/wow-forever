@@ -114,7 +114,7 @@ IB_BUFF, IB_SHIELDED, IB_SP_COEF = 0.15, 0.05, 0.10
 # offensive dispel that reaches the mage (Purge, Dispel Magic, Devour Magic: the engine's purge_shields) takes the buff with the shield
 # (each of them removes up to two effects). The duel lab before kept the buff (False); the December re-pin's adopting run turns it on
 # (the Delegator's design of 2026-12-07). Server side: not in the client data.
-FRIGID_DISPELLABLE = False
+FRIGID_DISPELLABLE = True   # on since 2026-12-08 (the December re-pin, stage C)
 WARD_SECS = 30.0
 
 # ---- decisions (judgment, not measured)

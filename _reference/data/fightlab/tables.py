@@ -28,7 +28,7 @@ MOB_DMG_MULT = 1.0       # sensitivity knob: scales mob melee damage
 # only). A server multiplier: in no client table (the ExpectedStat rows of push 114504 equal the 71309 file) and measured nowhere (none of
 # the official simulator's evidence files; no combat log here). 1.0 = the lab before; the December re-pin's adopting run sets 1.2, "from
 # the notes, not measured" (the Delegator's design of 2026-12-07). Separate from MOB_DMG_MULT, which sensitivity.py varies on top.
-OUTDOOR_DMG_MULT = 1.0
+OUTDOOR_DMG_MULT = 1.2   # on since 2026-12-08 (the December re-pin, stage C): from the notes, not measured
 # Mob health by level (audit of 2026-10-18, row 71): "classic" = the Classic 1.12 creature database's median (the default); "expected" =
 # the client's ExpectedStat creature health (EXPECTED_CREATURE_HEALTH below, build 70291: 1.35x the Classic median at 20, 1.24x at 30,
 # 1.13x at 60). Whether the Forever server uses it is unknown: a sensitivity row, not the default.
@@ -750,7 +750,7 @@ def class_health_regen_tick(cls, spirit):
 # client files: the Drink spells' mana a tick 42/104/174/249/332/489/800 -> 53/130/218/311/415/611/1000, First Aid rank 1 11 -> 14,
 # the Food rows alike (wago.tools 71139 against 71309, 2026-12-07). The rates below are the tooltips of before, so the knob scales them:
 # 1.0 = the lab before (the default until the December re-pin's adopting run, the Delegator's design of 2026-12-07), 1.25 = live.
-REST_ITEMS_MULT = 1.0
+REST_ITEMS_MULT = 1.25   # live since the hotfix of 2026-12-01; on since 2026-12-08 (the December re-pin, stage C)
 
 def drink_rate(level):
     """Conjured water (mana per second while drinking; unverified against the 70425 items, audit of 2026-10-18 row 73), Forever beta tooltips (Wowhead Forever items 5350/2288/2136/3772/8077/8078/8079, read 2026-09-26) at the

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-08",
  "classes": {
   "mage": {
    "frost-raid": {
@@ -42,7 +42,7 @@
     "raidsim/apls/mage/fire-raid.apl.json": []
    },
    "arcane-dps": {
-    "raidsim/apls/mage/arcane-dps-raid.apl.json": [
+    "raidsim/apls/mage/upstream/arcaneFireFill.apl.json": [
      {
       "part": "prepullActions",
       "index": 1,

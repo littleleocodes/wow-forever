@@ -1,6 +1,6 @@
-# Hunter — WoW: Forever talent trees (beta client 1.60.1.71139)
+# Hunter — WoW: Forever talent trees (beta client 1.60.1.71309)
 
-> **Data status:** WoW: Forever beta client build 1.60.1.71139, captured 2026-12-04. World of Warcraft: Forever beta client, build 1.60.1.71139: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-11-27, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71139 with its hotfix caches); talents the export lacks take Wowhead's tooltip. Every rank's tooltip is the client's (level-60 values, no gear); talents whose text changed between beta builds keep the older text in the JSON (`ranks_prev`). **Everything here can change before the November 4, 2026 launch** — re-verify against the live game or the [Wowhead Forever calculator](https://www.wowhead.com/forever/talent-calc) before locking a build.
+> **Data status:** WoW: Forever beta client build 1.60.1.71309, captured 2026-12-08. World of Warcraft: Forever beta client, build 1.60.1.71309: per-rank tooltips (level 60, no gear), rank caps and positions from talentsforever.com's data export (generated 2026-12-05, CC BY 4.0); positions and prerequisite arrows cross-checked against thewowdb.com's Trait-table snapshot of build 1.60.1.70532; talent ids, Classic status/diff/tooltips and removed-Classic-talent lists from warcraftforever.games (beta client 1.60.1.70205, captured 2026-10-04). Earlier snapshot: BlizzCon 2026 demo transcription captured 2026-09-13 (archived under raw/2026-09-13-demo). Tree structure (positions, rank caps, prerequisites) from the official wowsims/forever simulator's trees (extracted from the live client 1.60.1.71309 with its hotfix caches); talents the export lacks take Wowhead's tooltip. Every rank's tooltip is the client's (level-60 values, no gear); talents whose text changed between beta builds keep the older text in the JSON (`ranks_prev`). **Everything here can change before the November 4, 2026 launch** — re-verify against the live game or the [Wowhead Forever calculator](https://www.wowhead.com/forever/talent-calc) before locking a build.
 
 > Tier rule (same as Classic): tier *n* unlocks after 5 × (*n* − 1) points in that tree. 51 points total at level 60. Prerequisites are listed where the calculator shows an arrow.
 
@@ -43,7 +43,7 @@
 |---|---|---|---|---|---|
 | **Improved Mend Pet** | 2 | — | changed | Gives your Mend Pet spell a 15% chance of cleansing 1 Curse, Disease, Magic, or Poison effect from your pet each time it heals and reduces the Mana cost by 10%. | Gives your Mend Pet spell a 50% chance of cleansing 1 Curse, Disease, Magic, or Poison effect from your pet each time it heals and reduces the Mana cost by 20%. |
 | **Ferocity** | 5 | — | changed | Increases the critical strike chance of your pets and hawks by 2%. | Increases the critical strike chance of your pets and hawks by 10%. |
-| **Summon Hawk** | 1 | — | **NEW** | Command a hawk to dive-bomb your targeted enemy, dealing 32 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot. | — |
+| **Summon Hawk** | 1 | — | **NEW** | Command a hawk to dive-bomb your targeted enemy, dealing 24 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot. | — |
 
 ### Tier 5 — requires 20 points in Beast Mastery
 
@@ -91,13 +91,13 @@
 |---|---|---|---|---|---|
 | **Rapid Killing** | 2 | — | **NEW** | Reduces the cooldown on your Rapid Fire ability by 1 min. In addition, when you kill a non-trivial enemy or it dies while afflicted by your Serpent Sting, you gain Rapid Killing, increasing the damage of your next Shot ability within 20 sec by 10%. | Reduces the cooldown on your Rapid Fire ability by 2 min. In addition, when you kill a non-trivial enemy or it dies while afflicted by your Serpent Sting, you gain Rapid Killing, increasing the damage of your next Shot ability within 20 sec by 20%. |
 | **Improved Arcane Shot** | 5 | — | changed | Reduces the cooldown of your Arcane Shot by 0.3 sec. Does not affect the cooldown of abilities which share a cooldown with Arcane Shot. | Reduces the cooldown of your Arcane Shot by 1.5 sec. Does not affect the cooldown of abilities which share a cooldown with Arcane Shot. |
-| **Lone Wolf** | 1 | — | **NEW** | You deal 20% increased damage with all attacks while you do not have an active pet. | — |
+| **Lone Wolf** | 1 | — | **NEW** | You deal 15% increased damage with all attacks while you do not have an active pet. | — |
 
 ### Tier 4 — requires 15 points in Marksmanship
 
 | Talent | Pts | Requires | vs Classic | Rank 1 | Max rank |
 |---|---|---|---|---|---|
-| **Trueshot Aura** | 1 | — | changed | Increases the Ranged Attack Power of party or raid members within 45 yds by 20. | — |
+| **Trueshot Aura** | 1 | — | changed | Increases the Ranged Attack Power of party or raid members within 45 yds by 15. | — |
 | **Mortal Shots** | 5 | Careful Aim (5) | changed | Increases the critical strike damage bonus on all ranged abilities by 6%. | Increases the critical strike damage bonus on all ranged abilities by 30%. |
 
 ### Tier 5 — requires 20 points in Marksmanship
@@ -163,7 +163,7 @@
 | **Resourcefulness** | 2 | — | **NEW** | Reduces the Mana cost of your Trap and melee abilities by 30%, and grants your melee and ranged ability Critical Strikes a 50% chance to allow 50% of your Mana Regeneration to continue while casting for 30 sec. | Reduces the Mana cost of your Trap and melee abilities by 60%, and grants your melee and ranged ability Critical Strikes a 100% chance to allow 50% of your Mana Regeneration to continue while casting for 30 sec. |
 | **Expose Prey** | 2 | — | **NEW** | Grants your melee and ranged attacks against enemies afflicted by Hunter's Mark a 5% chance to allow an activation of Mongoose Bite. Lasts 10 sec. | Grants your melee and ranged attacks against enemies afflicted by Hunter's Mark a 10% chance to allow an activation of Mongoose Bite. Lasts 10 sec. |
 | **Survivalist's Discipline** | 2 | — | **NEW** | Reduces the cooldown of your Trap and Deterrence abilities by 20%. | Reduces the cooldown of your Trap and Deterrence abilities by 40%. |
-| **Strider Kick** | 1 | — | **NEW** | A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. | — |
+| **Strider Kick** | 1 | — | **NEW** | A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot. | — |
 
 ### Tier 6 — requires 25 points in Survival
 
@@ -218,13 +218,13 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Improved Arcane Shot** (tooltip changed)
   - Classic: Reduces the cooldown of your Arcane Shot by 0 sec.
   - Forever: Reduces the cooldown of your Arcane Shot by 0.3 sec. Does not affect the cooldown of abilities which share a cooldown with Arcane Shot.
-- **Trueshot Aura** (tooltip changed, was Marksmanship row 7, col 2, tooltip changed in build 1.60.1.71139 (ranks 1))
+- **Trueshot Aura** (tooltip changed, was Marksmanship row 7, col 2, tooltip changed in build 1.60.1.71309 (ranks 1))
   - Classic: Increases the attack power of party members within 0 yards by 50. Lasts 30 min.
-  - Forever: Increases the Ranged Attack Power of party or raid members within 45 yds by 20.
+  - Forever: Increases the Ranged Attack Power of party or raid members within 45 yds by 15.
 - **Mortal Shots** (tooltip changed)
   - Classic: Increases your ranged weapon critical strike damage bonus by 6%.
   - Forever: Increases the critical strike damage bonus on all ranged abilities by 6%.
-- **Barrage** (tooltip changed, was Marksmanship row 5, col 2, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3))
+- **Barrage** (tooltip changed, was Marksmanship row 5, col 2, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3))
   - Classic: Increases the damage done by your Multi-Shot and Volley spells by 5%.
   - Forever: Increases the damage done by your Multi-Shot, Aimed Shot, and Volley abilities by 5%.
 
@@ -245,10 +245,10 @@ Only talents whose tooltip differs from Classic are listed. Text is rank 1 unles
 - **Surefooted** (tooltip changed, was Survival row 4, col 2)
   - Classic: Increases hit chance by 1% and increases the chance movement impairing effects will be resisted by an additional 5%.
   - Forever: Increases your hit chance by 1% and reduces the duration of movement impairing effects on you by 10%.
-- **Counterattack** (tooltip changed, was Survival row 5, col 3, tooltip changed in build 1.60.1.71139 (ranks 1))
+- **Counterattack** (tooltip changed, was Survival row 5, col 3, tooltip changed in build 1.60.1.71309 (ranks 1))
   - Classic: A strike that becomes active after parrying an opponent's attack. This attack deals 40 damage and immobilizes the target for 5 sec. Counterattack cannot be blocked, dodged, or parried.
   - Forever: A strike that becomes active after parrying an opponent's attack. This attack deals 50% weapon damage plus 13 and immobilizes the target for 5 sec. Counterattack cannot be blocked, dodged, or parried.
-- **Lightning Reflexes** (tooltip changed, tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5))
+- **Lightning Reflexes** (tooltip changed, tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5))
   - Classic: Increases your Agility by 3%.
   - Forever: Increases your Agility by 3%.
 
