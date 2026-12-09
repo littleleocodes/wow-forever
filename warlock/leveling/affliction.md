@@ -8,7 +8,7 @@
 
 **[Affliction — Leveling (35/14/2)](../research/leveling/builds/affliction-open-leveling.md)** (35/14/2) — [open the talent tree](https://talentsforever.com/warlock/60/25510020135011351-00450302-101-12)
 
-**Points that do nothing for this spec:** **Bane** (1), **Curse of Exhaustion** (1) and **Destructive Reach** (1) do nothing here, and no more useful legal talent was found for their points.
+**Points the fight lab measures at nothing:** **Bane** (1), **Curse of Exhaustion** (1) and **Destructive Reach** (1) do nothing here, and no more useful legal talent was found for their points.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 

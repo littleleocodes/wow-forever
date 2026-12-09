@@ -8,7 +8,7 @@
 
 **[Frost — Leveling](../research/leveling/builds/frost-open-leveling.md)** (18/1/32) — [open the talent tree](https://talentsforever.com/mage/60/2132151000003-1-052522130120301221-12)
 
-**Points that do nothing for this spec:** **Arcane Resilience** (3) only counts toward the points the tree needs before **Arcane Subtlety**; **Improved Channeling** (1), **Magic Absorption** (1) and **Missile Barrage** (1) only count toward the points the tree needs before **Arcane Meditation**; **Frostbite** (2) and **Winter's Chill** (2) do nothing here, and no more useful legal talent was found for their points.
+**Points the fight lab measures at nothing:** **Arcane Resilience** (3) only counts toward the points the tree needs before **Arcane Subtlety**; **Improved Channeling** (1), **Magic Absorption** (1) and **Missile Barrage** (1) only count toward the points the tree needs before **Arcane Meditation**; **Frostbite** (2) and **Winter's Chill** (2) do nothing here, and no more useful legal talent was found for their points.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60); it beat the hand-made build (Leveling — Frost), which stays below as the alternative. A model of the beta, to check at launch.
 

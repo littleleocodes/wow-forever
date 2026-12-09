@@ -100,7 +100,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Shoulders | [Thuzadin Mantle](https://www.wowhead.com/forever/item=22412) | Baron Rivendare, Stratholme, about 20% a run | - |
 | Back | [Amplifying Cloak](https://www.wowhead.com/forever/item=18350) | Magister Kalendris, Dire Maul, about 15% a run | - |
 | Chest | [The Postmaster's Tunic](https://www.wowhead.com/forever/item=13388) | Postmaster Malown, Stratholme, about 23% a run | [Enchant Chest - Lesser Intellect](https://www.wowhead.com/forever/item=6346) |
-| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
 | Hands | [Hands of Power](https://www.wowhead.com/forever/item=13253) | Quartermaster Zigris, Blackrock Spire, about 10% a run | - |
 | Waist | [Stormpike Cloth Girdle](https://www.wowhead.com/forever/item=19094) **PvP** | battleground (Stormpike Guard, Honored), sold by Gaelden Hammersmith | - |
 | Legs | [Skyshroud Leggings](https://www.wowhead.com/forever/item=13170) | Highlord Omokk, Blackrock Spire, about 15% a run | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
@@ -126,7 +126,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Shoulders | [Thuzadin Mantle](https://www.wowhead.com/forever/item=22412) | Baron Rivendare, Stratholme, about 20% a run | - |
 | Back | [Amplifying Cloak](https://www.wowhead.com/forever/item=18350) | Magister Kalendris, Dire Maul, about 15% a run | - |
 | Chest | [The Postmaster's Tunic](https://www.wowhead.com/forever/item=13388) | Postmaster Malown, Stratholme, about 23% a run | [Enchant Chest - Lesser Intellect](https://www.wowhead.com/forever/item=6346) |
-| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
 | Hands | [Hands of Power](https://www.wowhead.com/forever/item=13253) | Quartermaster Zigris, Blackrock Spire, about 10% a run | - |
 | Waist | [Frostwolf Cloth Belt](https://www.wowhead.com/forever/item=19090) **PvP** | battleground (Frostwolf Clan, Honored), sold by Grunnda Wolfheart | - |
 | Legs | [Skyshroud Leggings](https://www.wowhead.com/forever/item=13170) | Highlord Omokk, Blackrock Spire, about 15% a run | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
@@ -212,7 +212,7 @@ If you have the rank: honor-rank gear adds nothing to this list in the simulator
 | Shoulders | [Virtuous Epaulets](https://www.wowhead.com/forever/item=226955) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | - |
 | Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Chest | [Virtuous Gown](https://www.wowhead.com/forever/item=226960) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
 | Hands | [Virtuous Hands](https://www.wowhead.com/forever/item=226958) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Gloves - Holy Power](https://www.wowhead.com/forever/spell=1213622) (needs Stratholme Holy Water x5, Frayed Abomination Stitching x2) |
 | Waist | [Belt of the Archmage](https://www.wowhead.com/forever/item=18405) | crafted, Tailoring | - |
 | Legs | [Virtuous Leggings](https://www.wowhead.com/forever/item=226956) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
@@ -304,7 +304,7 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 | Shoulders | [Virtuous Epaulets](https://www.wowhead.com/forever/item=226955) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | - |
 | Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Chest | [Virtuous Gown](https://www.wowhead.com/forever/item=226960) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
 | Hands | [Virtuous Hands](https://www.wowhead.com/forever/item=226958) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Gloves - Holy Power](https://www.wowhead.com/forever/spell=1213622) (needs Stratholme Holy Water x5, Frayed Abomination Stitching x2) |
 | Waist | [Belt of the Archmage](https://www.wowhead.com/forever/item=18405) | crafted, Tailoring | - |
 | Legs | [Virtuous Leggings](https://www.wowhead.com/forever/item=226956) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |

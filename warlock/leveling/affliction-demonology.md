@@ -8,7 +8,7 @@
 
 **[Affliction-Demonology — Leveling](../research/leveling/builds/affliction-demonology-open-leveling.md)** (27/24/0) — [open the talent tree](https://talentsforever.com/warlock/60/2551002013500102-00350332010003013--12)
 
-**Points that do nothing for this spec:** **Suppression** (5) only counts toward the points the tree needs before **Improved Bane of Agony**; **Demonic Sacrifice** (1) is needed for **Soul Link**.
+**Points the fight lab measures at nothing:** **Suppression** (5) only counts toward the points the tree needs before **Improved Bane of Agony**; **Demonic Sacrifice** (1) is needed for **Soul Link**.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60); it beat the hand-made build (Leveling — Affliction DoTs with a Voidwalker), which stays below as the alternative. A model of the beta, to check at launch.
 

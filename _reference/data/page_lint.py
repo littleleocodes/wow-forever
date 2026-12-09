@@ -406,7 +406,7 @@ def rank_text(t):
 
 # a tooltip naming a family of spells by its last word (Shock, Sting, Totem ...) is about every member: never read it as dead
 FAMILY = re.compile(r"\b(?:Shocks?|Stings?|Totems?|Seals?|Blessings?|Curses?|Banes?|Aspects?|Shouts?|Traps?|Wards?|Poisons?|Shots?|Strikes?|Judgements?)\b")
-IDLE_LINE = "**Points that do nothing for this spec:**"   # the note render_modes writes (2026-11-08); the check reads around it
+IDLE_LINE = "**Points the fight lab measures at nothing:**"   # the note render_modes writes (2026-11-08); the check reads around it
 BOSS_LINE = "**Points with no effect on a boss:**"   # (2026-11-23) the raid pages' note, with each point's trash use
 
 

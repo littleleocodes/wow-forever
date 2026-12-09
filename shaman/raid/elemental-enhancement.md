@@ -85,9 +85,9 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Head | [Eye of Rend](https://www.wowhead.com/forever/item=12587) | Warchief Rend Blackhand, Blackrock Spire, about 15% a run | [Lesser Arcane Amalgamation (+8 Strength)](https://www.wowhead.com/forever/item=11645) |
 | Neck | [Mark of Fordring](https://www.wowhead.com/forever/item=15411) | quest: In Dreams | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) (needs Pyrite x4, Rosecap x4) |
 | Shoulders | [Magister's Mantle](https://www.wowhead.com/forever/item=16689) | Ras Frostwhisper, Scholomance, about 18% a run | - |
-| Back | [Heliotrope Cloak](https://www.wowhead.com/forever/item=18496) | Guard Slip'kik, Dire Maul, about 7.8% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
+| Back | [Heliotrope Cloak](https://www.wowhead.com/forever/item=18496) | Guard Slip'kik, Dire Maul, about 7.8% a run; Guard Mol'dar (5.4%) drops it too | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
 | Chest | [Magister's Robes](https://www.wowhead.com/forever/item=16688) | General Drakkisath, Blackrock Spire, about 10% a run | [Enchant Chest - Lesser Intellect](https://www.wowhead.com/forever/item=6346) |
-| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
 | Hands | [Skyfury Gauntlets](https://www.wowhead.com/forever/item=20133) | quest: The Darkreaver Menace | - |
 | Waist | [Highlander's Lizardhide Girdle](https://www.wowhead.com/forever/item=20046) **PvP** | battleground (The League of Arathor, Honored), The League of Arathor reputation | - |
 | Legs | [Magister's Leggings](https://www.wowhead.com/forever/item=16687) | Baron Rivendare, Stratholme, about 11% a run | [Lesser Arcane Amalgamation (+8 Strength)](https://www.wowhead.com/forever/item=11645) |
@@ -110,9 +110,9 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Head | [Skyfury Helm](https://www.wowhead.com/forever/item=20134) | quest: The Darkreaver Menace | [Lesser Arcane Amalgamation (+8 Strength)](https://www.wowhead.com/forever/item=11645) |
 | Neck | [Mark of Fordring](https://www.wowhead.com/forever/item=15411) | quest: In Dreams | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) (needs Pyrite x4, Rosecap x4) |
 | Shoulders | [Magister's Mantle](https://www.wowhead.com/forever/item=16689) | Ras Frostwhisper, Scholomance, about 18% a run | - |
-| Back | [Heliotrope Cloak](https://www.wowhead.com/forever/item=18496) | Guard Slip'kik, Dire Maul, about 7.8% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
+| Back | [Heliotrope Cloak](https://www.wowhead.com/forever/item=18496) | Guard Slip'kik, Dire Maul, about 7.8% a run; Guard Mol'dar (5.4%) drops it too | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
 | Chest | [Magister's Robes](https://www.wowhead.com/forever/item=16688) | General Drakkisath, Blackrock Spire, about 10% a run | [Enchant Chest - Lesser Intellect](https://www.wowhead.com/forever/item=6346) |
-| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Wrist | [Sublime Wristguards](https://www.wowhead.com/forever/item=18497) | Guard Slip'kik, Dire Maul, about 5.9% a run; Guard Mol'dar (3.5%) drops it too | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
 | Hands | [Skyfury Gauntlets](https://www.wowhead.com/forever/item=20133) | quest: The Darkreaver Menace | - |
 | Waist | [Defiler's Lizardhide Girdle](https://www.wowhead.com/forever/item=20171) **PvP** | battleground (The Defilers, Honored), The Defilers reputation | - |
 | Legs | [Magister's Leggings](https://www.wowhead.com/forever/item=16687) | Baron Rivendare, Stratholme, about 11% a run | [Lesser Arcane Amalgamation (+8 Strength)](https://www.wowhead.com/forever/item=11645) |
@@ -171,7 +171,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Hands | [Fists of The Five Thunders](https://www.wowhead.com/forever/item=227022) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Gloves - Superior Strength](https://www.wowhead.com/forever/item=273623) (needs Essence of Earth x4) |
 | Waist | [Belt of the Archmage](https://www.wowhead.com/forever/item=18405) | crafted, Tailoring | - |
 | Legs | [Pristine Scorpid Leggings](https://www.wowhead.com/forever/item=252606) | crafted, Leatherworking | [Arcanum of Rapidity](https://www.wowhead.com/forever/item=18329) |
-| Feet | [Bloodmail Boots](https://www.wowhead.com/forever/item=14616) | Lord Alexei Barov, Scholomance, about 2.6% a run | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
+| Feet | [Bloodmail Boots](https://www.wowhead.com/forever/item=14616) | Lord Alexei Barov, Scholomance, about 2.6% a run; Doctor Theolen Krastinov (2.1%) drops it too | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
 | Finger | [Channeler's Ring](https://www.wowhead.com/forever/item=272406) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Finger | [Don Mauricio's Band of Domination](https://www.wowhead.com/forever/item=22433) | Darkmaster Gandling, Scholomance, about 11% a run | - |
 | Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |

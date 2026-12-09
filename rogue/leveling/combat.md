@@ -8,7 +8,7 @@
 
 **[Combat — Leveling (21/30/0, open talent search)](../research/leveling/builds/combat-open-leveling.md)** (21/30/0) — [open the talent tree](https://talentsforever.com/rogue/60/02531020221201-321033001201232025--12)
 
-**Points that do nothing for this spec:** **Improved Expose Armor** (1) only counts toward the points the tree needs before **Vile Poisons**.
+**Points the fight lab measures at nothing:** **Improved Expose Armor** (1) only counts toward the points the tree needs before **Vile Poisons**.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 

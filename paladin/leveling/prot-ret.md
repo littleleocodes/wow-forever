@@ -10,7 +10,7 @@
 
 **[Prot-Ret — Leveling](../research/leveling/builds/prot-ret-open-leveling.md)** (12/16/23) — [open the talent tree](https://talentsforever.com/paladin/60/05025-1430211031-502332010013003-12)
 
-**Points that do nothing for this spec:** **Redoubt** (4) only counts toward the points the tree needs before **Precision**; **Sacred Duty** (2) only counts toward the points the tree needs before **Templar's Bulwark**; **Templar's Bulwark** (1) is needed for **Swift Judgement**.
+**Points the fight lab measures at nothing:** **Redoubt** (4) only counts toward the points the tree needs before **Precision**; **Sacred Duty** (2) only counts toward the points the tree needs before **Templar's Bulwark**; **Templar's Bulwark** (1) is needed for **Swift Judgement**.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 

@@ -8,7 +8,7 @@
 
 **[Beast-Marks — Leveling](../research/leveling/builds/beast-marks-open-leveling.md)** (23/23/5) — [open the talent tree](https://talentsforever.com/hunter/60/52201005050102-005355200111-5-12)
 
-**Points that do nothing for this spec:** **Endurance Training** (2) and **Improved Revive Pet** (1) only count toward the points the tree needs before **Unleashed Fury**; **Rapid Recuperation** (1) does nothing here, and no more useful legal talent was found for its point.
+**Points the fight lab measures at nothing:** **Endurance Training** (2) and **Improved Revive Pet** (1) only count toward the points the tree needs before **Unleashed Fury**; **Rapid Recuperation** (1) does nothing here, and no more useful legal talent was found for its point.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 

@@ -8,7 +8,7 @@
 
 **[Fury — Leveling](../research/leveling/builds/fury-open-leveling.md)** (16/35/0) — [open the talent tree](https://talentsforever.com/warrior/60/20323213-050530355110120031--12)
 
-**Points that do nothing for this spec:** **Improved Tactical Mastery** (3) is needed for **Anger Management**.
+**Points the fight lab measures at nothing:** **Improved Tactical Mastery** (3) is needed for **Anger Management**.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 

@@ -8,7 +8,7 @@
 
 **[Shadow — Leveling](../research/leveling/builds/shadow-open-leveling.md)** (12/3/36) — [open the talent tree](https://talentsforever.com/priest/60/02510210001-3-40550201251300251-12)
 
-**Points that do nothing for this spec:** **Dark Inspiration** (5) does nothing here, and no more useful legal talent was found for its points.
+**Points the fight lab measures at nothing:** **Dark Inspiration** (5) does nothing here, and no more useful legal talent was found for its points.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60); it beat the hand-made build (Leveling — Shadow), which stays below as the alternative. A model of the beta, to check at launch.
 

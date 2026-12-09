@@ -6,7 +6,7 @@
 
 **[Marksmanship — Leveling](../research/leveling/builds/marksmanship-open-leveling.md)** (20/29/2) — [open the talent tree](https://talentsforever.com/hunter/60/5122000505-005355200101304-2-12)
 
-**Points that do nothing for this spec:** **Endurance Training** (1) and **Improved Aspect of the Monkey** (2) only count toward the points the tree needs before **Unleashed Fury**.
+**Points the fight lab measures at nothing:** **Endurance Training** (1) and **Improved Aspect of the Monkey** (2) only count toward the points the tree needs before **Unleashed Fury**.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60); it beat the hand-made build (Leveling — Marksmanship with a pet), which stays below as the alternative. A model of the beta, to check at launch.
 

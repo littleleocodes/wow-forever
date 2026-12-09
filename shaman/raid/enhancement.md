@@ -91,7 +91,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Head | [Eye of Rend](https://www.wowhead.com/forever/item=12587) | Warchief Rend Blackhand, Blackrock Spire, about 15% a run | [Arcanum of Rapidity](https://www.wowhead.com/forever/item=18329) |
 | Neck | [Mark of Fordring](https://www.wowhead.com/forever/item=15411) | quest: In Dreams | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) (needs Pyrite x4, Rosecap x4) |
 | Shoulders | [Shroud of the Nathrezim](https://www.wowhead.com/forever/item=18720) | Grand Crusader Dathrohan, Stratholme, about 17% a run | - |
-| Back | [Heliotrope Cloak](https://www.wowhead.com/forever/item=18496) | Guard Slip'kik, Dire Maul, about 7.8% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
+| Back | [Heliotrope Cloak](https://www.wowhead.com/forever/item=18496) | Guard Slip'kik, Dire Maul, about 7.8% a run; Guard Mol'dar (5.4%) drops it too | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
 | Chest | [Tombstone Breastplate](https://www.wowhead.com/forever/item=13944) | Darkmaster Gandling, Scholomance, about 12% a run | [Enchant Chest - Lesser Intellect](https://www.wowhead.com/forever/item=6346) |
 | Wrist | [Blackmist Armguards](https://www.wowhead.com/forever/item=12966) | The Beast, Blackrock Spire, about 21% a run | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
 | Hands | [Skyfury Gauntlets](https://www.wowhead.com/forever/item=20133) | quest: The Darkreaver Menace | - |
@@ -114,7 +114,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Head | [Skyfury Helm](https://www.wowhead.com/forever/item=20134) | quest: The Darkreaver Menace | [Arcanum of Rapidity](https://www.wowhead.com/forever/item=18329) |
 | Neck | [Mark of Fordring](https://www.wowhead.com/forever/item=15411) | quest: In Dreams | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) (needs Pyrite x4, Rosecap x4) |
 | Shoulders | [Shroud of the Nathrezim](https://www.wowhead.com/forever/item=18720) | Grand Crusader Dathrohan, Stratholme, about 17% a run | - |
-| Back | [Heliotrope Cloak](https://www.wowhead.com/forever/item=18496) | Guard Slip'kik, Dire Maul, about 7.8% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
+| Back | [Heliotrope Cloak](https://www.wowhead.com/forever/item=18496) | Guard Slip'kik, Dire Maul, about 7.8% a run; Guard Mol'dar (5.4%) drops it too | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
 | Chest | [Tombstone Breastplate](https://www.wowhead.com/forever/item=13944) | Darkmaster Gandling, Scholomance, about 12% a run | [Enchant Chest - Lesser Intellect](https://www.wowhead.com/forever/item=6346) |
 | Wrist | [Blackmist Armguards](https://www.wowhead.com/forever/item=12966) | The Beast, Blackrock Spire, about 21% a run | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
 | Hands | [Skyfury Gauntlets](https://www.wowhead.com/forever/item=20133) | quest: The Darkreaver Menace | - |
@@ -145,7 +145,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Hands | [Fists of The Five Thunders](https://www.wowhead.com/forever/item=227022) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Gloves - Superior Strength](https://www.wowhead.com/forever/item=273623) (needs Essence of Earth x4) |
 | Waist | [Girdle of The Five Thunders](https://www.wowhead.com/forever/item=227018) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | - |
 | Legs | [Pristine Scorpid Leggings](https://www.wowhead.com/forever/item=252606) | crafted, Leatherworking | [Arcanum of Rapidity](https://www.wowhead.com/forever/item=18329) |
-| Feet | [Bloodmail Boots](https://www.wowhead.com/forever/item=14616) | Lord Alexei Barov, Scholomance, about 2.6% a run | [Forceful Rugged Armor Kit](https://www.wowhead.com/forever/item=252488) |
+| Feet | [Bloodmail Boots](https://www.wowhead.com/forever/item=14616) | Lord Alexei Barov, Scholomance, about 2.6% a run; Doctor Theolen Krastinov (2.1%) drops it too | [Forceful Rugged Armor Kit](https://www.wowhead.com/forever/item=252488) |
 | Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde) | - |
 | Finger | [Channeler's Ring](https://www.wowhead.com/forever/item=272406) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Trinket | [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289) | quest (its turn-in comes from the auction house), quest: Darkmoon Elementals Deck | - |
@@ -173,7 +173,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Hands | [Fists of The Five Thunders](https://www.wowhead.com/forever/item=227022) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Gloves - Superior Strength](https://www.wowhead.com/forever/item=273623) (needs Essence of Earth x4) |
 | Waist | [Girdle of The Five Thunders](https://www.wowhead.com/forever/item=227018) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | - |
 | Legs | [Pristine Scorpid Leggings](https://www.wowhead.com/forever/item=252606) | crafted, Leatherworking | [Arcanum of Rapidity](https://www.wowhead.com/forever/item=18329) |
-| Feet | [Bloodmail Boots](https://www.wowhead.com/forever/item=14616) | Lord Alexei Barov, Scholomance, about 2.6% a run | [Forceful Rugged Armor Kit](https://www.wowhead.com/forever/item=252488) |
+| Feet | [Bloodmail Boots](https://www.wowhead.com/forever/item=14616) | Lord Alexei Barov, Scholomance, about 2.6% a run; Doctor Theolen Krastinov (2.1%) drops it too | [Forceful Rugged Armor Kit](https://www.wowhead.com/forever/item=252488) |
 | Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Finger | [Channeler's Ring](https://www.wowhead.com/forever/item=272406) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Trinket | [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289) | quest (its turn-in comes from the auction house), quest: Darkmoon Elementals Deck | - |
@@ -201,7 +201,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Hands | [Fists of The Five Thunders](https://www.wowhead.com/forever/item=227022) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Gloves - Superior Strength](https://www.wowhead.com/forever/item=273623) (needs Essence of Earth x4) |
 | Waist | [Girdle of The Five Thunders](https://www.wowhead.com/forever/item=227018) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | - |
 | Legs | [Spiritcaller Leggings](https://www.wowhead.com/forever/item=273932) *(a raid reward, from 2026-12-09; otherwise [Pristine Scorpid Leggings](https://www.wowhead.com/forever/item=252606), about 0.4% less)* | a raid of 2026-12-09, Leatherworking | [Arcanum of Rapidity](https://www.wowhead.com/forever/item=18329) |
-| Feet | [Bloodmail Boots](https://www.wowhead.com/forever/item=14616) | Lord Alexei Barov, Scholomance, about 2.6% a run | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
+| Feet | [Bloodmail Boots](https://www.wowhead.com/forever/item=14616) | Lord Alexei Barov, Scholomance, about 2.6% a run; Doctor Theolen Krastinov (2.1%) drops it too | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
 | Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde) | - |
 | Finger | [Channeler's Ring](https://www.wowhead.com/forever/item=272406) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |
@@ -231,7 +231,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Sp
 | Hands | [Fists of The Five Thunders](https://www.wowhead.com/forever/item=227022) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Gloves - Superior Strength](https://www.wowhead.com/forever/item=273623) (needs Essence of Earth x4) |
 | Waist | [Girdle of The Five Thunders](https://www.wowhead.com/forever/item=227018) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | - |
 | Legs | [Spiritcaller Leggings](https://www.wowhead.com/forever/item=273932) *(a raid reward, from 2026-12-09; otherwise [Pristine Scorpid Leggings](https://www.wowhead.com/forever/item=252606), about 0.4% less)* | a raid of 2026-12-09, Leatherworking | [Arcanum of Rapidity](https://www.wowhead.com/forever/item=18329) |
-| Feet | [Bloodmail Boots](https://www.wowhead.com/forever/item=14616) | Lord Alexei Barov, Scholomance, about 2.6% a run | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
+| Feet | [Bloodmail Boots](https://www.wowhead.com/forever/item=14616) | Lord Alexei Barov, Scholomance, about 2.6% a run; Doctor Theolen Krastinov (2.1%) drops it too | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
 | Finger | [Ring of Demonic Guile](https://www.wowhead.com/forever/item=18314) | Alzzin the Wildshaper, Dire Maul, about 18% a run | - |
 | Finger | [Channeler's Ring](https://www.wowhead.com/forever/item=272406) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |

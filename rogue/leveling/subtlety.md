@@ -6,7 +6,7 @@
 
 **[Subtlety — Leveling (0/20/31)](../research/leveling/builds/subtlety-open-leveling.md)** (0/20/31) — [open the talent tree](https://talentsforever.com/rogue/60/-32302300020122-315203131301001151-12)
 
-**Points that do nothing for this spec:** **Dirty Tricks** (1) only counts toward the points the tree needs before **Boot Knife**.
+**Points the fight lab measures at nothing:** **Dirty Tricks** (1) only counts toward the points the tree needs before **Boot Knife**.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 

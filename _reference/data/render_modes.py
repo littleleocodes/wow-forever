@@ -423,7 +423,7 @@ def idle_note(cls, b, text, entry=None, spec=None):
     return out
 
 
-PL_IDLE_LINE = "**Points that do nothing for this spec:**"   # page_lint.IDLE_LINE (the check reads around it)
+PL_IDLE_LINE = "**Points the fight lab measures at nothing:**"   # page_lint.IDLE_LINE (the check reads around it)
 PL_BOSS_LINE = "**Points with no effect on a boss:**"   # (2026-11-23) the raid pages' header: page_lint.BOSS_LINE
 
 

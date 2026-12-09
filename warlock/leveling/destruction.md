@@ -6,7 +6,7 @@
 
 **[Destruction — Leveling (6/9/36)](../research/leveling/builds/destruction-open-leveling.md)** (6/9/36) — [open the talent tree](https://talentsforever.com/warlock/60/24-00050112-2150355103101351-12)
 
-**Points that do nothing for this spec:** **Bane of Havoc** (1) is needed for **Incinerate**.
+**Points the fight lab measures at nothing:** **Bane of Havoc** (1) is needed for **Incinerate**.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 

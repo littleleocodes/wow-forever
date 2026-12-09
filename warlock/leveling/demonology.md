@@ -6,7 +6,7 @@
 
 **[Demonology — Leveling (22/29/0)](../research/leveling/builds/demonology-open-leveling.md)** (22/29/0) — [open the talent tree](https://talentsforever.com/warlock/60/24500020134001-002523320100030134--12)
 
-**Points that do nothing for this spec:** **Demonic Sacrifice** (1) is needed for **Soul Link**.
+**Points the fight lab measures at nothing:** **Demonic Sacrifice** (1) is needed for **Soul Link**.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 

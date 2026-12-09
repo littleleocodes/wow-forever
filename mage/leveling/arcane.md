@@ -8,7 +8,7 @@
 
 **[Arcane — Leveling (33/0/18)](../research/leveling/builds/arcane-open-leveling.md)** (33/0/18) — [open the talent tree](https://talentsforever.com/mage/60/051205203100311531--1324120101003-12)
 
-**Points that do nothing for this spec:** **Frost Warding** (1) only counts toward the points the tree needs before **Shatter**.
+**Points the fight lab measures at nothing:** **Frost Warding** (1) only counts toward the points the tree needs before **Shatter**.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 

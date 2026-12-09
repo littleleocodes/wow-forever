@@ -297,7 +297,22 @@ def live_words(row):
     # a named creature at 1% or more on 50 kills or more (a 1-in-4 sample is no chance: Teebu's from Colossus of Regal)
     named = [f for f in drops if f.get("name") and (f.get("chance") or 0) >= 0.01 and ((f.get("outof") or 0) >= 50 or f.get("outof") is None)]
     if named:   # a named creature at 1% or more, whatever its kind (the Abyssal lords had read "rare drop from Silithus's creatures")
-        return _creature_words(max(named, key=lambda x: x.get("chance") or 0))
+        top = max(named, key=lambda x: x.get("chance") or 0)
+        # (2026-12-09, the second read, item 41) several creatures of one dungeon drop it (Sublime Wristguards: Guard Slip'kik 5.9% and
+        # Guard Mol'dar 3.5% a kill in Dire Maul): the page had named the best one alone, so 5.9% read as under the list's "about one run
+        # in twelve" line, which counts every creature of the dungeon that drops it. The others are named with their own chance; no
+        # chance is combined here (trash creatures die several times a run: the Wildspawn satyrs' five kinds)
+        same = [f for f in named if f is not top and f.get("kind") == "dungeon_drop" and f.get("zones") == top.get("zones")
+                and f.get("npc") not in LORDS and f.get("npc") not in DUKES]
+        if top.get("kind") == "dungeon_drop" and same:
+            same.sort(key=lambda x: -(x.get("chance") or 0))
+            pc = lambda f: f"{100 * f['chance']:.0f}%" if f["chance"] >= 0.1 else f"{100 * f['chance']:.1f}%"   # noqa: E731
+            if len(same) <= 2:
+                tail = "; " + " and ".join(f"{f['name']} ({pc(f)})" for f in same) + " drop" + ("s" if len(same) == 1 else "") + " it too"
+            else:
+                tail = f"; {len(same)} other creatures there drop it too ({pc(same[-1])}-{pc(same[0])} a kill)"
+            return _creature_words(top) + tail
+        return _creature_words(top)
     ch = _chests().get(row.get("id"))
     if ch and any(f.get("chance") is None for f in drops):   # a fact with no chance: a chest, a tribute, an event
         name, place, c = max(ch, key=lambda x: x[2])

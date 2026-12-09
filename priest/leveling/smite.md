@@ -8,7 +8,7 @@
 
 **[Smite — Leveling](../research/leveling/builds/smite-open-leveling.md)** (21/21/9) — [open the talent tree](https://talentsforever.com/priest/60/52201003133001-305250030020001-10512-12)
 
-**Points that do nothing for this spec:** **Inspiration** (3) and **Spell Warding** (2) only count toward the points the tree needs before **Spiritual Guidance**.
+**Points the fight lab measures at nothing:** **Inspiration** (3) and **Spell Warding** (2) only count toward the points the tree needs before **Spiritual Guidance**.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 

@@ -8,7 +8,7 @@
 
 **[Shockadin — Leveling](../research/leveling/builds/shockadin-open-leveling.md)** (21/0/30) — [open the talent tree](https://talentsforever.com/paladin/60/05025013220001--1523330100130035-12)
 
-**Points that do nothing for this spec:** **Vindication** (3) only counts toward the points the tree needs before **Vengeance**.
+**Points the fight lab measures at nothing:** **Vindication** (3) only counts toward the points the tree needs before **Vengeance**.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 

@@ -125,7 +125,7 @@ Tank value 1.02: this build's threat and damage taken against the hand-written P
 | Trinket | [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18466) | quest: Codex of Defense | - |
 | Main hand | [Persuader](https://www.wowhead.com/forever/item=22384) | crafted, Blacksmithing | [Enchant Weapon - Crusader](https://www.wowhead.com/forever/spell=20007) (needs Righteous Orb x2) |
 | Off hand | [The Immovable Object](https://www.wowhead.com/forever/item=19321) **PvP** | battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde) | [Enchant Shield - Lesser Protection](https://www.wowhead.com/forever/spell=13464) |
-| Ranged/relic | [Ancient Bone Bow](https://www.wowhead.com/forever/item=18680) | Lord Alexei Barov, Scholomance, about 2.4% a run | - |
+| Ranged/relic | [Ancient Bone Bow](https://www.wowhead.com/forever/item=18680) | Lord Alexei Barov, Scholomance, about 2.4% a run; Doctor Theolen Krastinov (2.1%) drops it too | - |
 
 *Currency: 300 Tarnished Undermine Reals.*
 

@@ -8,7 +8,7 @@
 
 **[Arms — Leveling](../research/leveling/builds/arms-open-leveling.md)** (33/16/2) — [open the talent tree](https://talentsforever.com/warrior/60/02323213132215201-05050005001-2-12)
 
-**Points that do nothing for this spec:** **Improved Tactical Mastery** (3) is needed for **Anger Management**; **Sweeping Strikes** (1) is needed for **Mortal Strike**.
+**Points the fight lab measures at nothing:** **Improved Tactical Mastery** (3) is needed for **Anger Management**; **Sweeping Strikes** (1) is needed for **Mortal Strike**.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60); it beat the hand-made build (Leveling — Arms two-hander), which stays below as the alternative. A model of the beta, to check at launch.
 

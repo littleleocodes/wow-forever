@@ -6,7 +6,7 @@
 
 **[Balance — Leveling](../research/leveling/builds/balance-open-leveling.md)** (36/0/15) — [open the talent tree](https://talentsforever.com/druid/60/5532223105211301--51531-12)
 
-**Points that do nothing for this spec:** **Improved Entangling Roots** (3) does nothing here, and no more useful legal talent was found for its points.
+**Points the fight lab measures at nothing:** **Improved Entangling Roots** (3) does nothing here, and no more useful legal talent was found for its points.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 

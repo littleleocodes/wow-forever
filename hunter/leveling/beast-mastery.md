@@ -6,7 +6,7 @@
 
 **[Beast Mastery — Leveling (32/17/2)](../research/leveling/builds/beast-mastery-open-leveling.md)** (32/17/2) — [open the talent tree](https://talentsforever.com/hunter/60/5320001505021251-0053521001-2-12)
 
-**Points that do nothing for this spec:** **Endurance Training** (3) only counts toward the points the tree needs before **Bestial Swiftness**; **Bestial Swiftness** (1) is needed for **Intimidation**.
+**Points the fight lab measures at nothing:** **Endurance Training** (3) only counts toward the points the tree needs before **Bestial Swiftness**; **Bestial Swiftness** (1) is needed for **Intimidation**.
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60); it beat the hand-made build (Beast Mastery), which stays below as the alternative. A model of the beta, to check at launch.
 
