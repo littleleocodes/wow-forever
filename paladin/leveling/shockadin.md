@@ -12,7 +12,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 
-**Signature spells:** 19% of the damage at level 60 in the fight lab comes from the spec's core spells (Holy Shock) (the spec's rule: at least 12%; **Holy Shock** cast at level 60).
+**Signature spells:** 19% of the damage at level 60 in the fight lab comes from the spec's core spells (Holy Shock). The spec's rule: at least 12%; **Holy Shock** cast at level 60.
 
 ## How to play
 
@@ -79,7 +79,7 @@ One point per level from 10, in this order:
 | 47-49 | Two-Handed Weapon Specialization (Retribution) | 3 |
 | 50 | Vindication (Retribution) (tier point: needed to reach Vengeance) | 1 |
 | 51-53 | Vengeance (Retribution) | 3 |
-| 54 | Vindication (Retribution) (no effect in the fight lab; taken after the talent it opened, because no legal talent that helps was left) | 1 |
+| 54 | Vindication (Retribution) (tier point: needed to reach Champion of the Light) | 1 |
 | 55 | Deflection (Retribution) | 1 |
 | 56-60 | Champion of the Light (Retribution) | 5 |
 

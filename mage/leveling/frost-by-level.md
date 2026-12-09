@@ -33,7 +33,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 | F | Escape, like Flash | — | — | — | — | **Blink** | Blink | Blink | Blink |
 | Mouse 5 | Thumb reaction: the instant | — | — | **Fire Blast** | Fire Blast | Fire Blast | Fire Blast | Fire Blast | Fire Blast |
 | Mouse 4 | Thumb reaction: the interrupt | — | — | — | — | — | **Counterspell** | Counterspell | Counterspell |
-| 1 | Proc button (Arcane-Frost build only) | — | — | — | — | — | — | **Arcane Missiles** from 34 | Arcane Missiles |
+| 1 | Proc button (Arcane-Frost build only) | — | — | — | — | — | — | — | — |
 | 2 | A second mob | — | — | **Polymorph** from 8 | Polymorph | Polymorph | Polymorph | Polymorph | Polymorph |
 | 3 | Emergency | — | — | — | — | **Mana Shield** | Mana Shield | Mana Shield | Mana Shield |
 | 4 | Mana back between fights | — | — | — | — | **Evocation** | Evocation | Evocation | Evocation |
@@ -44,7 +44,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 | Key | Its job | 1-3 | 4-5 | 6-9 | 10-19 | 20-23 | 24-29 | 30-39 | 40-60 |
 |---|---|---|---|---|---|---|---|---|---|
-| Shift+Q | An empowered bolt (Arcane-Frost build only) | — | — | — | — | — | — | — | **Presence of Mind macro** from 53 |
+| Shift+Q | An empowered bolt (Arcane-Frost build only) | — | — | — | — | — | — | — | — |
 | Shift+E | Packs: the blast around you | — | — | — | **Arcane Explosion** from 14 | Arcane Explosion | Arcane Explosion | Arcane Explosion | Arcane Explosion |
 | Shift+R | Packs: the big channel | — | — | — | — | **Blizzard** | Blizzard | Blizzard | Blizzard |
 | Shift+F | Free | — | — | — | — | — | — | — | — |
@@ -61,7 +61,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - Levels 1-9 fight with three keys: Q, Mouse 5 and the middle mouse button. Add a key when its spell arrives.
 - No key: your armor (**Frost Armor**, **Ice Armor**, **Mage Armor**), **Arcane Intellect**, **Conjure Water** and **Conjure Food**, food, drink, the mount and the Hearthstone. Put them on a side bar and click them between fights. The eat-and-drink macro on the keybinds page is a click too.
 - **Evocation** on 4 is the one between-fights spell with a key: it has a cooldown and a mana rule, so it is a decision, not a chore. Click it instead if you want 4 free.
-- Key 1 and Shift+Q are for the Arcane-Frost build: **Arcane Missiles** once it has **Missile Barrage** (34 on its page) and the **Presence of Mind** macro at 53. With the Frost build of this page they stay free.
+- Key 1 and Shift+Q stay free with this page's build: it never casts **Arcane Missiles** and takes no **Presence of Mind**. The [Arcane-Frost guide](arcane-frost-by-level.md) puts **Arcane Missiles** on 1 once it has **Missile Barrage** and the **Presence of Mind** macro on Shift+Q at 53.
 - The single-target rotation never casts **Cone of Cold**, **Arcane Explosion** or **Blizzard**. They are there for a pull that brings friends, and **Cone of Cold** on C is the slow for it.
 
 ## Levels 1-3: Fireball
@@ -199,11 +199,11 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **The trainer teaches:** Ice Armor (30), Mage Armor (34), Conjure Mana Jade (38).
 
-**New ranks to buy:** Arcane Explosion at 30, 38; Arcane Missiles at 32; Blizzard at 36; Cone of Cold at 34; Fire Blast at 30, 38; Fire Ward at 30; Frost Ward at 32; Frostbolt at 32, 38; Ice Lance at 34; Mana Shield at 36.
+**New ranks to buy:** Arcane Explosion at 30, 38; Blizzard at 36; Cone of Cold at 34; Fire Blast at 30, 38; Fire Ward at 30; Frost Ward at 32; Frostbolt at 32, 38; Ice Lance at 34; Mana Shield at 36.
 
 **Talents:** 30-31 Fingers of Frost, 32 Arctic Reach, 33 Frostbite, 34 Permafrost, 35 Arctic Reach, 36 Frostbite, 37 Cold Snap, 38-39 Winter's Chill.
 
-**Keys to set:** 1 = Arcane Missiles (at 34); Shift+2 = Cold Snap (at 37).
+**Keys to set:** Shift+2 = Cold Snap (at 37).
 
 **Your keys in this stage:** Q Frostbolt, E Frost Nova, R Ice Lance, Mouse 5 Fire Blast, Mouse 4 Counterspell.
 
@@ -227,11 +227,11 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **The trainer teaches:** Frostfire Bolt (40), Conjure Mana Citrine (48), Arcane Brilliance (56), Conjure Mana Ruby (58).
 
-**New ranks to buy:** Arcane Explosion at 46, 54; Arcane Missiles at 40, 48, 56; Blizzard at 44, 52, 60; Cone of Cold at 42, 50, 58; Fire Blast at 46, 54; Fire Ward at 40, 50, 60; Frost Nova at 40, 54; Frost Ward at 42, 52, 60; Frostbolt at 44, 50, 56, 60; Ice Barrier at 46, 52, 58; Ice Lance at 42, 48, 56; Mana Shield at 44, 52, 60; Polymorph at 40, 60.
+**New ranks to buy:** Arcane Explosion at 46, 54; Blizzard at 44, 52, 60; Cone of Cold at 42, 50, 58; Fire Blast at 46, 54; Fire Ward at 40, 50, 60; Frost Nova at 40, 54; Frost Ward at 42, 52, 60; Frostbolt at 44, 50, 56, 60; Ice Barrier at 46, 52, 58; Ice Lance at 42, 48, 56; Mana Shield at 44, 52, 60; Polymorph at 40, 60.
 
 **Talents:** 40 Ice Barrier, 41 Improved Frost Nova, 42-43 Wand Specialization, 44-45 Arcane Resilience, 46 Improved Channeling, 47-49 Arcane Concentration, 50 Arcane Subtlety, 51 Missile Barrage, 52 Arcane Resilience, 53-54 Arcane Concentration, 55 Arcane Subtlety, 56 Magic Absorption, 57 Incineration, 58-60 Arcane Meditation.
 
-**Keys to set:** Shift+1 = Ice Barrier; Shift+Q = Presence of Mind macro (at 53).
+**Keys to set:** Shift+1 = Ice Barrier.
 
 **Your keys in this stage:** Q Frostbolt, E Frost Nova, R Ice Lance, Mouse 5 Fire Blast, Mouse 4 Counterspell, Shift+1 Ice Barrier.
 
@@ -261,7 +261,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 ## Other ways to level this class
 
-- [Arcane-Frost](arcane-frost-by-level.md) plays this same loop and adds **Arcane Missiles** whenever **Missile Barrage** lights up. It and [Arcane](arcane-by-level.md) are a little faster in the fight lab; all three are the recommended mage leveling specs (within 3% of each other).
+- [Arcane-Frost](arcane-frost-by-level.md) plays this same loop and adds **Arcane Missiles** whenever **Missile Barrage** lights up. In the fight lab [Arcane](arcane-by-level.md) is a little faster than this page's build and Arcane-Frost a little slower; the [leveling index](README.md) ranks them.
 - Pulling packs is a different game: the AoE Frost build on the Frost page gathers about four mobs, freezes them with **Frost Nova** and channels **Blizzard**. It wears **Ice Armor**: in pulls of four, Mage Armor measured 9-20% slower per kill, with more deaths.
 
 ---

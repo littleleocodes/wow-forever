@@ -33,10 +33,22 @@ def _tips(cls):
             for t in tr["talents"]}
 
 
-def trash_use(cls, name):
+def _rank_tip(cls, name, rank):
+    """The tooltip of `rank` points (1-based), else the top rank's (2026-12-09, the second read, item 33: a 2-point Booming Voice had
+    quoted the 5-point numbers)."""
+    for tr in json.load(open(HERE / "forever-talents" / f"{cls}.json", encoding="utf-8"))["trees"]:
+        for t in tr["talents"]:
+            if t["name"] == name and t.get("ranks"):
+                return str(t["ranks"][min(max(int(rank), 1), len(t["ranks"])) - 1])
+    return ""
+
+
+def trash_use(cls, name, rank=None):
     """What a talent does on raid trash, as the tooltip's sentence that says it (2026-11-23), or None: a tooltip with area damage, control
-    put on enemies or more damage to a controlled enemy; a resistance for you alone is none."""
-    txt = _tips(cls).get(name) or ""
+    put on enemies or more damage to a controlled enemy; a resistance for you alone is none. With `rank`, that rank's numbers."""
+    txt = (_rank_tip(cls, name, rank) if rank else _tips(cls).get(name)) or ""
+    # (the second read, item 55) the client's own typo, "reduces the Rage cost by of your Shouts" (Booming Voice)
+    txt = txt.replace("the Rage cost by of your", "the Rage cost of your")
     if not txt or (re.search(_SELF, txt, re.I) and not re.search(r"enem|target", txt, re.I)):
         return None
     for s in re.split(r"(?<=[.!?])\s", txt.strip()):   # the first sentence that names the trash use (Ice Lance: its frozen-target bonus)
@@ -48,8 +60,8 @@ def trash_use(cls, name):
 
 # (2026-12-04, the narrow re-pin; the Delegator's design answer on Balance) value to the raid the simulator does not play and no tag reads:
 # a talent named here is credited by the raid play check's (c) and the page says what it does in one line
-RAID_UTILITY = {("druid", "Dreamstate"): "in a raid your Innervate goes to a healer, and this gives you its effect as well; the simulator "
-                                         "casts Innervate only on yourself"}
+RAID_UTILITY = {("druid", "Dreamstate"): "in a raid your Innervate goes to a healer, and this gives you 20% of its effect a point as well; "
+                                         "the simulator casts Innervate only on yourself"}
 
 
 def raid_utility(cls, name):

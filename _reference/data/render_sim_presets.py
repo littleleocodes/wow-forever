@@ -36,6 +36,11 @@ CMP = {"OpEq": "=", "OpNe": "≠", "OpLt": "<", "OpLe": "≤", "OpGt": ">", "OpG
 MATH = {"OpAdd": "+", "OpSub": "−", "OpMul": "×", "OpDiv": "÷"}
 
 
+# (2026-12-09, the second read, item 17) triggered auras the simulator's spell data names after a word of their talent: 1293816 "Shadow"
+# is Shadow and Flame's +10% damage buff (sim/warlock/talents_destruction.go), and read "or Shadow is not active" on the Destruction page
+SPELL_NAME_FIX = {1293816: "Shadow and Flame's buff"}
+
+
 class Names:
     def __init__(self, repo):
         db = json.load(open(repo / "assets/database/db.json", encoding="utf-8"))
@@ -82,6 +87,8 @@ class Names:
         self.unknown = set()
 
     def spell(self, sid):
+        if sid in SPELL_NAME_FIX:   # a triggered aura whose own name says nothing on a page
+            return SPELL_NAME_FIX[sid]
         if sid in self.spells:
             return self.spells[sid]
         self.unknown.add(sid)
@@ -254,6 +261,8 @@ def action(a, N, depth=0):
         txt = f"cast {spell_ref(x.get('spellId'), N)}" + (f" (rank {low})" if low else "") + (f" on {x['target'].get('type', '').lower()}" if x.get("target") and x["target"].get("type") not in (None, "Target", "Unknown") else "")
     elif k == "channelSpell":   # a channel (Mind Flay, Drain Soul): named like a cast (it printed as "channelSpell" until 2026-09-29)
         txt = f"channel {spell_ref(x.get('spellId'), N)}" + (f" (stop it when {val(x['interruptIf'], N)})" if x.get("interruptIf") else "")
+    elif k == "groupReference":   # (2026-12-09, item 13) a reference not inlined reads as words, never the raw key
+        txt = f"the actions of the “{x.get('groupName', '?')}” group"
     elif k == "castFriendlySpell":
         txt = f"cast {spell_ref(x.get('spellId'), N)} on a friendly target"
     elif k in ("multidot", "strictMultidot"):   # strictMultidot (2026-11-20: the official SM/Ruin list keeps its dots with it): the same words

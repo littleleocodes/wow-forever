@@ -10,7 +10,7 @@
 
 > 🔬 These are your **raid talents** ([Protection — Raid tank](../raid/protection.md)), taken in the order that levels fastest: the fight lab raced three orders to them (stats model's order: 26 s per kill; own tree first: 26 s per kill; own tree last: 26 s per kill). A model of the beta, to check at launch.
 
-**Signature spells:** 91% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Shield Slam, Revenge, Heroic Strike; this build never casts Thunder Clap) (the spec's rule: at least 70%; **Shield Slam** cast at level 60).
+**Signature spells:** 91% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Shield Slam, Revenge, Heroic Strike; this build never casts Thunder Clap). The spec's rule: at least 70%; **Shield Slam** cast at level 60.
 
 **Leveling as Protection or as Arms?** This build takes 26 s per kill (level-weighted, 20-60), [Arms](../leveling/arms.md) 24 s: Protection is 9% slower. Your first Protection point comes at level 10. Level this way if you want to tank dungeons later on the way; otherwise level as Arms and switch at 60 (a respec at a class trainer).
 
@@ -96,7 +96,7 @@ One point per level from 10, in this order:
 | 50 | 26 | 23 |
 | 60 | 28 | 23 |
 
-**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
+**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. How much faster depends on the spec: compare the two columns. A "-" marks a build that race has not run (it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
 ## Other builds of this spec
 

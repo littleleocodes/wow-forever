@@ -10,7 +10,7 @@
 
 ## How to play
 
-**Before the pull, then keep up all fight:** **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem**, **Magma Totem**, **Windfury Weapon**.
+**Before the pull, then keep up all fight:** **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem**, **Magma Totem**.
 
 **Then press the first one that is ready**, top to bottom:
 
@@ -41,7 +41,7 @@ This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **M
 
 **Caveats**
 
-- No **Rage of the Farseer** in this build: use your trinkets and potion at the pull.
+- No **Rage of the Farseer** in this build: use your trinkets at the pull; your potion is a mana potion, for when your mana runs low.
 - Mana: **Improved Stormstrike** and **Shamanistic Focus** pay for the shocks; with only your own buffs the simulator's build still runs short for part of a 3-minute fight. Use a mana potion when low, and do not hold shocks back.
 - Several targets: **Magma Totem** and **Fire Nova** hit every enemy within 8 and 10 yards of your Fire totem. You can have only one Fire totem out; **Totemic Call** brings it to you, with your other totems.
 - For a **Lightning Bolt** caster, play Elemental: this split is a melee build.
@@ -62,7 +62,7 @@ This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **M
 
 ## The numbers
 
-**How this pick was checked:** a full search on 2026-11-17, under the simulator and rotation of that date; none yet in the current setup (since 2026-12-08): one follows in the optimality pass.
+**How this pick was checked:** a full search on 2026-11-17 (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-08): one follows in the optimality pass.
 
 | Setting | DPS |
 |---|---|
@@ -70,7 +70,7 @@ This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **M
 
 **Gear: the three lists** (each list's own set for this build, chosen in a full raid in the community simulator; each item opens its Wowhead page):
 
-**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 897; True Pre-BiS 998 (+11.3% over Easy Pre-BiS); True BiS 992 (+10.5% over Easy Pre-BiS).
+**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 897; True Pre-BiS 998 (+11.3% over Easy Pre-BiS); True BiS 992 (+10.5% over Easy Pre-BiS), 0.6% below True Pre-BiS (both sets were chosen on the earlier simulator version, 03b1a2c, and measured again on the current one, which moved them unevenly; they are made again with the raids' loot).
 
 #### Easy Pre-BiS
 
@@ -156,7 +156,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 *Set bonus not simulated: The Five Thunders (5 pieces): an effect the simulator does not play*
 *Currency: 150 Tarnished Undermine Reals.*
 
-**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.4% DPS on the same fights): Feet: [Premier Centurion's Mail Boots](https://www.wowhead.com/forever/item=273336) (Horde only; Alliance: [Premier Knight-Champion's Scalemail Boots](https://www.wowhead.com/forever/item=274198)) in place of [Treads of The Five Thunders](https://www.wowhead.com/forever/item=227023); Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde only; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Blackrock Slicer](https://www.wowhead.com/forever/item=13285).
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.4% DPS on the same fights, measured on 2026-11-30 with the simulator of that date): Feet: [Premier Centurion's Mail Boots](https://www.wowhead.com/forever/item=273336) (Horde only; Alliance: [Premier Knight-Champion's Scalemail Boots](https://www.wowhead.com/forever/item=274198)) in place of [Treads of The Five Thunders](https://www.wowhead.com/forever/item=227023); Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde only; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Blackrock Slicer](https://www.wowhead.com/forever/item=13285).
 
 **True Pre-BiS without PvP rewards** (the set most players can wear now):
 
@@ -211,7 +211,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 *Set bonus not simulated: The Five Thunders (5 pieces): an effect the simulator does not play*
 *Currency: 150 Tarnished Undermine Reals.*
 
-**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.9% DPS on the same fights): Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde only; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Blackrock Slicer](https://www.wowhead.com/forever/item=13285).
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.9% DPS on the same fights, measured on 2026-11-30 with the simulator of that date): Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde only; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Blackrock Slicer](https://www.wowhead.com/forever/item=13285).
 
 **True BiS without PvP rewards** (the set most players can wear now):
 
@@ -243,7 +243,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Waist (Cord o
 *Set bonus not simulated: The Five Thunders (5 pieces): an effect the simulator does not play*
 *Currency: 150 Tarnished Undermine Reals.*
 
-*2 of them are close calls: when made, the chosen set led the next one by less than 0.2%, inside the simulations' noise, so either is as good.*
+*2 of the 7 sets here are close calls: when made, the chosen set led the next one by less than 0.2%, inside the simulations' noise, so either is as good.*
 
 **Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Easy Pre-BiS: [full raid](https://wowsims.com/forever/shaman/enhancement/#eJzEVV9oW1UYv9+559775Uts0mPanh3nyCLVcDH1Jull0z30tirog6yNCr65Brf2gnbDFO2bay0oZerwrdWBs/MP4jqtINYHmX2qe5ApUsG9jMKwDgoVIYP5IucmrUnUF2Hse0ju+X2/78+P34FDexFSICEDOTgC43ACTgK8DvAewMcAIhFlmc4eBPVRDO2Uo14mBz88A3IjTjZ+MSXfCYjj5zNADl48DfKPQ+TgZzMgaxr59jTI3w8Rxw/OAHH8/l0NXpiJqh38+TzIU7r87AUgE2crutOSJm5tJ8nGH8blq2kyiOOfS5D1U2thbv1s0qtVhrfvngM2G74NrFZZAFx5dnH009FfBj+BxKnw2mLyWuHN8NfF5FWYDYcwEgEBfM32eX6p5JUKXjHv+SUv+vT8gucVi/15z19jcJmZG+ycQ/upizpu2nGKPV0NJ8YyTzw8PAcMWRbJJp4veVXqIlQ2cfzmhszGyCEr7/f5VUpTTDlk5UyslbMOWWTm+/9GOU7voKVm9NJIAy02o1d2uIUq9eyi11+R0Nij4FXFXWoPdbpJNAWrGJpC5gG/V3FiUoq9Sv0j6fUqi8xUrRKVJrN3UHwZsK5Ewo4mkVH76E63E7mw5kyGTCeIFau76toZ0MLQmtoZvI0xXW5nmG2MK2XBFXvIEAeUT33i/nZTKJElwvdBC/rt8fppWZ/wy1AbBuIBlaeU24EgzA0wtHKCwgZI6n4ynBh7/mjmqdEXx45OZsrHJ0cnw+MTolfdExVYrQUdlBg8/OguTZruG/CfPbpVekiQlbPw8kgKtBYyvReqglT9zvz0Goh+VaT7RC/FLnENrdyQJN1uBBFfjdxYidyIxvu6Q45w8yURV/Vr4ODSiEgoUkh2zsL5mnTXoXVFMaIO0yNiiLrdNNoidh31nNXpRtMSJZch0ViGpSwJ1ON2oSWsVabNpAWmB3HcKjfM2Cq3TmyVaf67zJaF/5fmYleT4QJ/5HWzN9kabLPnpk0jinRwE2x96xGyb5kxDRknjwWd+t8w+oI9C/M6vhvYfyyK9YHiJpM8M+BeZMZticlg5+uWxr3nb/mcB6Pf8rlgsAEER/QrMg/Rwbg64Jr4Vc9Q02PjwUEI4DEYhmdgHE7AFEzxvwYAo/H8TA==); True Pre-BiS: [full raid](https://wowsims.com/forever/shaman/enhancement/#eJzEVV1oHFUUnnPnzszZk/2Z3G6S22st25XoMrhxdjdDqz5kExX0QZqsCr7ZBNt0QNPiBgn4YIMFJfgDPgQSH/xJH8SfgpGKESwlT2kFXUSC2gdLJBiLixVhCwVB7uwmZld9EYrnYebe73z3nPPxXbi0D8EFCRnIwRE4DifhFMBLAG8BvAsg4lGW6ewhUO/H0HYd9Rw5+Pm5lPx1D9n48Yz81iaOX9QT5OAbNVf+fi85WKsn5I9JcvBiPSF/08iX9YR8IU0cL0TM880CDn5VT8gfksRxvuYSxz/mgTh+dFZ/v5sHsnFzUv6SJIM4vnkOsoG7FubW3075jYnRa7fOATsdvg6sMbEIuPLE0vgH498Pvwfxl8PNpdRm4dXwp6XUFTgdjmAkBMrwGdvvB6WSXyr4xbwflPxo6QcF3y8WB/N+sMagxswNdsahA9RDyRt2F8Ueq4ZTk5mH7xudA4Ysi2QTz5f8KvUQKi3//HWZjZFDVj4YCKqUpphyyMqZ2KhkHbLIzA/+hXKc3UZLu9FLYy20uBu9vM0tVKlvB736vITWHAW/Km5Re6nbS6Ep2IShKWQeDPoVJyal2KfU35J+v7LIdBsT0dFUNkFdy4BNJRK2NYmM2k97vG7kwpozGTKdIFas7qjrZEAbQ2vqZPAOxmylk2F2MC5XBFfsHkMcVAENiDs7TaF4lgjfAS3o54eau2W9w09CbRiIu1SeXC+JIMwNMLRygsIGSOp9JJyafOpo5tHxZyaPTmcqJ6bHp8MTU6Jf3RYdsNoPJCk+fPiBHZo0vVfgX2v0qvSIICtnYW3MBa2FTP/pqiDVvDPfvAhiUBXpDtFPsUtcQyvXJUmvF0F0rUZurERuRO0DXSFHuPWs6FLNa+Dg2TERV6SQ7JyFCw3prUP7iGJMHab7xQj1emm0Rewq6j6rs62iJUotQ7w1DHMtCdTn9aAlrFWmzaRFphtxrFdaZtQr7R3bZZr/LLNt4P+kudizy3CBX/Om2VtsDa6xJ2dNI4p0+QbY+tYjZF8zYxoyTh0rd+u/YQyU9y4u6Lg4dOBYFOtDxS0meWbIu8CM/yWmy9urmxq3f3jT+9wdfStnysMtoHxEvyQLEG2MK0OeiZ/2jex6cHw4BGV4EEbhcTgOJ2EGZvifAwAnjwE+); True BiS: [full raid](https://wowsims.com/forever/shaman/enhancement/#eJzEVV1oHFUUnnPnzs7Zk/2Z3G6S22st25XoMrhxdjdDqz5kEhX0QZqsCr7ZBNt0QNPiBumDYIMFJVQLPgQSH/xJH0RqwUDFCErJU1pBF5GgVrBEg7G4WBG2UBDkzm5idtUXoXgeZu79znfPOR/fhUt7EByQkIU8HIKjcBxOArwC8BbAuwAiEWWZzh4AdS6OMcdWL5CNn1xIy193kY0/ngH5dYw4flZPko1v1Bz5+/1kY62elD+kyMZL9aT8TSOf15PypQxxvBgxT3/nNCt8UU/K71PEca7mEMc/5oA4fnBef7+ZA4rhxqT8JUUGcXzzAuR8ZzXMr72d9hoTo9dvnwV2KnwdWGNiAXD5qcXxc+PfDr8HidPhxmJ6o/ha+NNi+iqcCkcwUgIBfMz2en657JWLXqng+WUvWnp+0fNKpcGC568yqDFznZ21aR/1UOpmrIviT1TDqcnsow+MzgJDlkOKES+UvSr1ECot/9MbMhcnm6yCP+BXKUNxZZOVN7FRydlkkVkY/AvlOLOFlneil8daaGknemWLW6xS3zZ67UUJrTmKXlXcpnZTt5tGU7AJQ1PI3O/3K05MSrFHqb8lvX5lkek0JqKj6VySupYAm0okbGkSWbWXdrndyIU1azJkOkGsVN1W18mANobW1MngHYyZSifD7GBcqQiu2H2G2K98GhB3d5pCiRwRvgNa0M+PNHdLeocfhtowEPeoAjluCkGY62Bo5QTFdZDU+1g4NfnM4ezj489NHp7OVo5Nj0+Hx6ZEv7ojOmC1H0hRYvjgQ9s0abqvwr/W6FWZEUFW3sLamANaC5nes1VBqnlnvnoZxKAq0V2in+KXuYaWb0iSbi+C6FqJ3FiO3Ija+7pCnnDzedGlmtfAxvNjIqFIIcXyFs43pLsG7SOKMXWQHhQj1OtmMCbi11D3WZlpFS1TegkSrWGYY0mgPrcHLWGtMG0mLTDdiGO90jKjXmnv2C7T/GeZbQP/J82lnh2GC/ySN83eZKtwnT09YxpRZIKbENO3HiF3xoxryDh5JOjWf8MYCHYvzOu4NLTvSBRrQ6VNJnl2yL3IjP8lpoOt1S2NO9+/5X3ujb6Vs8FwCwgO6adkHqKNcXXINfGjvpEdL44HByCAh2EUnoSjcBxOwAn+5wDVJgGA).
 
@@ -256,5 +256,5 @@ This set also differs from True Pre-BiS outside the raid slots, in Waist (Cord o
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*
 
-*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
+*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The raids opened on 2026-12-09, after these lists; the lists are made again with their loot.*
 

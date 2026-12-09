@@ -79,7 +79,7 @@ TIER_NAME = {"dungeon": "Quests and dungeons", "prebis": "Pre-BiS", "bis": "Raid
 TIER_TEXT = {"dungeon": "quest rewards, 5-player dungeon boss drops, trainer recipes and reputation up to Honored: no rare recipe, no "
                         "Upper Blackrock Spire, no Tier 0.5",
              "prebis": "everything Forever has now outside raids: dungeons, crafted, quests, world drops and reputation; no Tier 0.5",
-             "bis": "adds Molten Core and Onyxia (the raids open on 2026-12-09)"}
+             "bis": "adds Molten Core and Onyxia (the raids opened on 2026-12-09)"}
 TIERS_SHOWN = ("bis", "prebis", "dungeon")   # 2026-11-18: the quests-and-dungeons tier (raidsim/dungeon_tier.py); "Raid BiS" was "Phase 1 BiS"
 
 

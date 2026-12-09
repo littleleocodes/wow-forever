@@ -250,7 +250,7 @@ FOOTER = ("Raid numbers: the official wowsims/forever simulator at 9d41fb062 wit
             "simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage "
             "over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier "
             "simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current "
-            "one (9d41fb0). The lists are made again after the raids open on 2026-12-09.")
+            "one (9d41fb0). The raids opened on 2026-12-09, after these lists; the lists are made again with their loot.")
 
 
 def lists_holding(pred):
@@ -632,12 +632,14 @@ def extra_1208():
             + "Checked again at every new hotfix.")
     put("druid|Balance", "changed",
         "Blizzard's hotfixes of 2026-12-08 changed the Tier 1 5-piece bonus (Insect Swarm). No simulator has the change yet; Tier 1 drops "
-        "in the raids that open on 2026-12-09, after this page's lists.")
+        "in the raids that opened on 2026-12-09, after this page's lists.")
     for k in sorted(T):
         if k.startswith("hunter|") and (T[k].get("pick") or {}).get("build"):
             put(k, "changed",
                 "Blizzard's hotfixes of 2026-12-08 changed the Tier 1 5-piece bonus (Aimed Shot and Multi-Shot). No simulator has the "
-                "change yet; Tier 1 drops in the raids that open on 2026-12-09, after this page's lists.")
+                "change yet; Tier 1 drops in the raids that opened on 2026-12-09, after this page's lists.")
+    # (2026-12-09, the Delegator's second read, item 8) the Subtlety rank swords against Hemorrhage's dagger damage on 71309
+    put("rogue|Subtlety", "dated", ("Honor-rank weapons", "Honor-rank weapons: the swords the \"If you have the honor rank\" lines name were measured on 2026-11-27, before client 1.60.1.71309, on which **Hemorrhage** deals 210% weapon damage with a dagger and 145% with any other weapon; the gain is not measured again, and with this page's dagger (Felstriker) it may not hold. Measured again with the next list re-make."))
     for k, d in list(PAGE.items()):
         if isinstance(d.get("dated"), dict) and "Revelation" in d["dated"]:
             d["dated"]["Revelation"] += " It changed again in Blizzard's hotfixes of 2026-12-08, which no simulator has yet."

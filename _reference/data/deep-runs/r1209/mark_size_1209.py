@@ -2,6 +2,7 @@
 page record's True Pre-BiS set, as raced and with +30 ranged attack power (rank 4's +90 against the patched +60), same fights, seed 1,
 10,000 fights. Reads only; the bench config goes to the simulator checkout's bench/ folder; nothing in the repository is written."""
 import argparse
+import pathlib
 import json
 import sys
 
@@ -38,4 +39,4 @@ for key, row in sorted(table.items()):
     a, b = r["as"]["dps"], r["rank4"]["dps"]
     out[key] = {"build": pk["build"], "entry": pk["entry"], "page": pr["dps"]["page"], "seed1_as": a, "seed1_rank4": b, "gain": b / a - 1}
     print(f"{key}: {pk['build']} {a:.1f} -> {b:.1f} ({b / a - 1:+.2%}); page {pr['dps']['page']}", flush=True)
-json.dump(out, open("C:/Users/leohu/AppData/Local/Temp/claude/s/536260061035/scratchpad/mark_size.json", "w"), indent=1)
+json.dump(out, open(pathlib.Path(__file__).with_name("mark-size-1209.json"), "w"), indent=1)

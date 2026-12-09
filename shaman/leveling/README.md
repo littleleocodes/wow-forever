@@ -10,7 +10,7 @@ Ranked by time per kill in the fight lab (levels 20-60, higher levels count more
 | 2 | [Elemental](elemental.md) 🔬 | 26 | +5% | 20 |
 | 3 | [Restoration](restoration.md) — Leveling into the raid build 🔬 (being checked) | 34 | +35% | 27 |
 
-**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
+**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. How much faster depends on the spec: compare the two columns. A "-" marks a build that race has not run (it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
 **Level by level:** [Enhancement](enhancement-by-level.md), [Elemental](elemental-by-level.md), [Restoration](restoration-by-level.md) (what to press from level 1 as each spell and talent arrives).
 

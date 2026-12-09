@@ -40,7 +40,7 @@ Level-weighted time per kill (seconds, higher levels count more) of the build ea
 | [Balance](../../leveling/balance.md) | [`balance-open-leveling`](builds/balance-open-leveling.md) | balance-dps | 24.4 | 30.2 | 31.3 | 27.5 | 26.4 | 28.0 |
 | [Restoration](../../leveling/restoration.md) | [`restoration-leveling`](builds/restoration-leveling.md) | feral-cat-dps | 20.0 | 25.2 | 28.4 | 30.1 | 33.9 | 29.1 |
 
-The stats model's respec plan (its own optimizer builds, not the page build): **62.8 h** (30.2% faster than talentless), 1 respec ([respec plan](respec-plan.md)).
+The stats model's respec plan (its own optimizer builds, not the page build): **55.2 h** (38.6% faster than talentless), no respec ([respec plan](respec-plan.md)).
 
 ## What each bracket feels like
 

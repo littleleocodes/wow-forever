@@ -1,6 +1,6 @@
 # Mage
 
-> **2026-11-20:** the raid pages were updated after the play check (what each build presses, checked build by build). The rankings and picks on this page update with the leveling pages on Sunday 2026-11-22; until then the raid pages are newer.
+> **2026-12-09:** the raid and leveling pages were made again on client 1.60.1.71309 (the December re-pin, records of 2026-12-08); the rankings and picks on this page come from the same render.
 
 > Classic: Frost for Molten Core and Blackwing Lair, Fire once fire immunity stops mattering, one Winter's Chill mage per raid.
 > Forever adds Ice Lance, Fingers of Frost and a 3-rank Shatter to Frost, Heating Up to Fire, Arcane Blast, Missile Barrage and Arcane
@@ -43,7 +43,7 @@ Ranked by time per kill in the fight lab (levels 20-60, higher levels count more
 | 3 | [Arcane-Frost](leveling/arcane-frost.md) 🔬 | 27 | +4% | 18 |
 | 4 | [Fire](leveling/fire.md) — Leveling (1/32/18, open talent search) 🔬 | 32 | +24% | - |
 
-**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
+**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. How much faster depends on the spec: compare the two columns. A "-" marks a build that race has not run (it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
 [Frostfire](leveling/frostfire.md) levels as Frost and switches at 60: playing Frostfire Bolt while leveling is slower (its page says by how much).
 
@@ -77,7 +77,7 @@ Differences under 2-3% are within the simulations' noise and assumptions: treat 
 
 ## Roles and specs
 
-| Spec | Raid role | Classic standing | Forever outlook (beta client build 1.60.1.70753; how the specs rank is in "Which spec is best?" above) |
+| Spec | Raid role | Classic standing | Forever outlook (written on beta client build 1.60.1.70753, not yet re-read on 71309; how the specs rank is in "Which spec is best?" above) |
 |---|---|---|---|
 | Arcane | Raid DPS | A dip tree: Arcane Power and Presence of Mind for Frost builds | A spec of its own: Arcane Blast stacks (each cast gives you 12% of your Intellect as spell damage for 18 seconds, up to 4 stacks, and doubles its own next cost), free Arcane Missiles from Missile Barrage, the new Arcane Wrath, and Fire Blast and Heating Up Pyroblasts borrowed from the Fire tree in the raid build. The hungriest list for mana in long fights. Levels on its own spells with Frost points last. |
 | Fire | Raid DPS | Top damage from AQ40 on, once fire immunity stops mattering | Heating Up Pyroblasts (a 1.5-second cast at 3 stacks), a personal Improved Scorch debuff and Fire Blast on cooldown; mana runs short in long fights. Levels on Fireball plus Ice Lance into Frost Nova. |
@@ -85,7 +85,7 @@ Differences under 2-3% are within the simulations' noise and assumptions: treat 
 
 Hybrids with their own pages: Arcane-Frost (the Frost list with Arcane's Missile Barrage, Arcane Mind and Arcane Instability; leveling and raid) and Frostfire (Frostfire Bolt with Fire's Heating Up and Frost's Fingers of Frost; leveling and raid). Where each ranks is in "Which spec is best?" above.
 
-## Forever headline changes (beta client build 1.60.1.70753, captured 2026-11-03)
+## Forever headline changes (written on beta client build 1.60.1.70753, not yet re-read on 71309, captured 2026-11-03)
 
 Forever's mage has 53 talents (18 Arcane, 17 Fire, 18 Frost). Against Classic Era, 3 Classic talents are gone, 2 are renamed and about 10 are new. Spell numbers are in the [spell page](research/spells/README.md); talent trees in the [talent trees](research/talents/forever/talent-trees.md).
 

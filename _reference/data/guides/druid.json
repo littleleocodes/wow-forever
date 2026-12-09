@@ -15,14 +15,14 @@
     "caveats": [
      "Moving: **Starfire** needs 3 seconds standing still. Refresh **Insect Swarm** or **Moonfire** while you move, then go back to **Starfire**.",
      "Damage taken pushes your casts back, and this build has no **Nature's Focus**: press **Barkskin** (1-minute cooldown, no pushback for 15 seconds) when the raid is taking damage. The alternative below keeps all five points of that talent for 0.6% less damage.",
-     "Five of the build's points do nothing on a boss: **Improved Entangling Roots** (Roots resists pushback), **Subtlety** 3 (less threat from your spells) and **Natural Shapeshifter** (cheaper shapeshifts). On trash they keep a Roots cast going under hits, your threat lower and your mana for a form change.",
-     "**Dreamstate** 2 does nothing in the simulator, which casts **Innervate** only on yourself (0.7 times a fight). In a raid your **Innervate** goes to a healer, and **Dreamstate** gives you its effect as well."
+     "Five of the build's points do nothing on a boss: **Improved Entangling Roots** (Roots deals 25% more damage and its targets can take 25% more damage before it breaks), **Subtlety** 3 (less threat from your spells) and **Natural Shapeshifter** (cheaper shapeshifts). On trash they keep a rooted add in place longer, your threat lower and your mana for a form change.",
+     "**Dreamstate** 2 does nothing in the simulator, which casts **Innervate** only on yourself (0.7 times a fight). In a raid your **Innervate** goes to a healer, and **Dreamstate**'s 2 points give you 40% of its effect as well."
     ],
     "diverge": [
      "In the last 2.5 seconds of a fight, cast **Moonfire**: its first hit lands at once, where a **Starfire** would not finish.",
      "In the last 8 seconds, recast neither **Moonfire** nor **Insect Swarm** for their ticks: most would land on nothing.",
      "On several enemies the list casts **Hurricane**: on 5 or more, on 3 or more with under 14 seconds left, and on 4 once **Moonfire** and **Insect Swarm** tick on every one; below that it keeps up to four **Moonfire** and **Insect Swarm** at once.",
-     "If you end fights with mana to spare, give your **Innervate** to a healer: with **Dreamstate** you get its effect as well."
+     "If you end fights with mana to spare, give your **Innervate** to a healer: with **Dreamstate**'s 2 points you get 40% of its effect as well."
     ],
     "rotations": {
      "balance-dps": "8254204be036"
@@ -46,7 +46,7 @@
      "Before **Moonkin Form** (40) you could heal between fights with **Rejuvenation** and **Regrowth**, but eating while you drink measured faster: the re-tune of 2026-11-21 switched those heals off, 2.1-2.3% faster per kill over the levels."
     ],
     "diverge": [
-     "When the mob is nearly dead, finish it with an instant **Moonfire** or a quick **Wrath** rather than a **Starfire** it will not live through: the fight lab does exactly that."
+     "When the mob is nearly dead, finish it with a quick **Wrath** rather than a **Starfire** it will not live through: the fight lab does that, and puts no new **Moonfire** on a mob below about a third of its health."
     ],
     "rotations": {
      "leveling:feral-cat-dps": "a0616ca097da",
@@ -59,7 +59,7 @@
    "raid": {
     "plan": "A raid cat opens from **Prowl** with **Ravage**, keeps **Rip** and **Rake** bleeding on the boss, turns mana into energy with **Shifting Power**, fills with **Shred** from behind and spends high energy on **Ferocious Bite**. This is the official simulator's own Feral rotation (again since 2026-11-20, when it beat ours by 0.8% on this build; the version of 2026-11-23 is one flat list where the earlier one picked a group by the number of targets and the points in **Blood Frenzy**, and on one boss it presses the same); the conditions it names (the lines marked \"timing: see below\") are explained here. In a 3-minute raid fight: **Shred** 49 casts, **Shifting Power** 22, **Rake** 19, **Rip** 12, **Ferocious Bite** 7; **Shred** 25% of the damage, white swings 23%, **Rip** 22%, **Rake** 15%.",
     "why": [
-     "The opener: **Prowl** before the pull and **Dash** to close in, then **Ravage** while still prowling, from behind: 435% weapon damage plus 98 and a combo point. The rotation drops **Prowl** instead when the approach is too long for the opener to land.",
+     "The opener: **Prowl** before the pull and **Dash** to close in, then **Ravage** while still prowling, from behind: 435% weapon damage plus 426, as the tooltip says, and a combo point. The rotation drops **Prowl** instead when the approach is too long for the opener to land.",
      "**Rip** (\"Rip due\"): put it back up as soon as it falls off. With this build's 2 points in **Blood Frenzy** and **Shifting Power** that is at 5 combo points, or at 4 when one more **Shred** would not leave the energy for **Rip** on the next global cooldown, and not with under 8 seconds of the fight left. **Rend and Tear** adds 15% to your melee abilities on a bleeding target.",
      "**Rake** (\"Rake due\"): keep it on the boss unless it dies within 6 seconds: 76 damage plus 126 over 9 seconds and a combo point, and with **Rip** it keeps the boss bleeding for **Rend and Tear**.",
      "**Ferocious Bite**: **Predatory Discipline** makes it stop using up your extra energy while still hitting harder for it, so it is your high-energy dump. \"Midfight Bite is worthwhile\": 4 or more combo points, **Rip** with at least 3 seconds left, and the Bite's energy (\"Bite energy is funded\"): 75, or 60 at 5 points, or 45 with a Clearcasting proc. When the points and **Rip** are there but the energy is not, **Shred** holds and the energy builds (\"Paid builder fits the energy pool\"). \"Fight-end Bite is worthwhile\": at 5 points in the last 8 seconds, where a new **Rip** would not tick out; \"Final-global Bite\": in the very last second, with 2 or more points.",
@@ -69,7 +69,7 @@
     ],
     "caveats": [
      "**Shred** and **Ravage** only work from behind. When the boss faces you, the rotation builds with **Claw** instead (\"Claw can replace Shred\").",
-     "Mana: **Shifting Power** spends more than half your base mana, so the list leans on a raid's mana buffs, a mana potion and **Innervate** on yourself below 1,400 mana with the fight still going. Without Blessing of Wisdom or Mana Spring (a dungeon group, or alone) you run dry fast; solo, the fight lab found that drinking the mana back costs more time than the energy saves.",
+     "Mana: **Shifting Power** spends more than half your base mana, so the list leans on a raid's mana buffs and **Innervate** on yourself below 1,400 mana with the fight still going. Without Blessing of Wisdom or Mana Spring (a dungeon group, or alone) you run dry fast; solo, the fight lab found that drinking the mana back costs more time than the energy saves.",
      "The bear, under Tanking, plays the simulator's own tank list in **Dire Bear Form** on the simulator's own build: **Primal Bite** whenever it is ready; **Lacerate** on every other global cooldown, built to five stacks and refreshed before the five-stack bleed runs out; **Maul** queued with the rage left over, keeping enough for the next **Primal Bite**; **Faerie Fire** and **Demoralizing Roar** kept up when the raid does not supply them. **Lacerate** and **Primal Bite** carry most of the threat (39% and 20% of it in the simulator, **Maul** 30%): a bear without their talents can only queue **Maul**.",
      "The rotation casts **Ferocious Bite** at rank 5, the rank the simulator's spell data carries."
     ],
@@ -119,7 +119,7 @@
      "**Rejuvenation** is the next biggest share. Keep it on the tank whenever it is missing more than 5% of its health, always at the top rank: it is instant and costs 360 mana, **Improved Rejuvenation**, **Gift of Nature** and **Genesis** (10% more periodic healing) add to it, and **Nature's Splendor** stretches it by 3 seconds. Its ticks can crit since the 24 Sep build (so can Wild Growth and **Tranquility**), which the lab counts since 2026-10-17.",
      "**Regrowth** is the fast heal: a 2-second cast with a direct heal and a heal over time (6 seconds longer with **Nature's Splendor**), and **Improved Regrowth** (5 points) adds 50% to its critical chance. The lab gives a raid member under half health a **Rejuvenation** first and a **Regrowth** if they still need it, and casts **Regrowth** on the tank when it is missing about a full one.",
      "**Bloom** (the build's newest point, in the healer lab since 2026-11-08): when a **Rejuvenation** or **Regrowth** of yours runs out by its duration, the target is healed for 100% of your Spirit (50% if it was dispelled). So let them run out where you can, and **Living Spirit** (+15% Spirit) feeds it.",
-     "**Swiftmend** consumes the **Rejuvenation** or **Regrowth** on the target and heals at once for that spell's whole periodic amount, every 15 seconds (Forever's tooltip says \"the consumed spell\"). The lab presses it when anyone falls under 35% health. It only works on a target with your heal over time, one more reason to keep **Rejuvenation** on the tank.",
+     "**Swiftmend** heals a target with your **Rejuvenation** or **Regrowth** at once for that spell's whole periodic amount, every 15 seconds; on client 71309 its tooltip no longer says it consumes the heal over time, and the healer lab leaves it in place. The lab presses it when anyone falls under 35% health. It only works on a target with your heal over time, one more reason to keep **Rejuvenation** on the tank.",
      "This build has **Wild Growth** and no Nature's Swiftness. When two or more raid members are under 60% of their health, the lab channels **Tranquility** if it is ready (**Improved Tranquility** cuts its cooldown by 60%) and casts **Wild Growth** (a heal over time on the target's party, 6-second cooldown) otherwise.",
      "Mana shapes this build: **Reflection** (up to half your mana regeneration keeps going while you cast), **Living Spirit** and **Tranquil Spirit**, **Nature's Focus** (56% at 4 points) keeps your heals from being pushed back, and **Subtlety** (3 points) cuts the threat your heals make by 30%. **Starlight Wrath** (2 points) and **Nature's Reach** heal nothing: with **Genesis** 5 and **Nature's Majesty** 2 they are the 10 Balance points **Nature's Splendor** needs."
     ],
@@ -127,7 +127,7 @@
      "Mana runs out before cast time does. The lab drinks a mana potion as soon as you are 20% down, from the start of the fight, and casts **Innervate** on itself under 40% mana: for its 20 seconds all of your mana regeneration continues while you cast (its tooltip), which the lab models in full since 2026-10-17.",
      "Leave raid members above half health to their own regeneration and the other healers: the lab heals them only under 50%, the mana going to the tank.",
      "Forever gives low ranks less of your healing power (Blizzard's beta notes; the exact rule is not published). The lab assumes TBC's rule: **Healing Touch** ranks 9 to 11 keep their full bonus, rank 8 about 92% and rank 7 about 82%, so downrank only that far.",
-     "**Swiftmend** uses up the heal over time it heals from, so press it on a target whose **Rejuvenation** is worth losing, and put a new one back after. The healer lab reads this from the tooltip."
+     "If **Swiftmend** does use up the heal over time in game (Classic's did; the 71309 tooltip no longer says so), press it on a target whose **Rejuvenation** is worth losing and put a new one back after. The healer lab reads this from the tooltip."
     ],
     "diverge": [
      "A whole party hurt at once and standing together: **Tranquility** (a 10-second channel on your party within 20 yards).",

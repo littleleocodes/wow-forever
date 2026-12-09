@@ -12,7 +12,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60); it beat the hand-made build (Leveling — Affliction DoTs with a Voidwalker), which stays below as the alternative. A model of the beta, to check at launch.
 
-**Signature spells:** 66% of the damage at level 60 in the fight lab comes from the spec's core spells (Corruption, Bane of Agony, Siphon Life, your pet; this build never casts Drain Life, Wrack) (the spec's rule: at least 50%; **Corruption** cast at level 60).
+**Signature spells:** 66% of the damage at level 60 in the fight lab comes from the spec's core spells (Corruption, Bane of Agony, Siphon Life, your pet; this build never casts Drain Life, Wrack). The spec's rule: at least 50%; **Corruption** cast at level 60.
 
 ## How to play
 
@@ -34,7 +34,7 @@ The 27/24/0 split plays the Demonology list: the Voidwalker holds the mob, **Ban
 
 **Why it works**
 
-- Send the Voidwalker in first: its **Torment** holds the mob while you stand at range. **Suppression** (levels 36, 41-43 and 57: 5% hit, 20% less threat) is there for the tier points before **Improved Bane of Agony**: in this build the fight lab measures it at nothing, since the Voidwalker keeps the mob anyway. **Amplify Curse** (level 44) goes on whenever it is ready (3-minute cooldown): it makes that fight's **Bane of Agony** 50% stronger.
+- Send the Voidwalker in first: its **Torment** holds the mob while you stand at range. **Suppression** (5% hit, 20% less threat) is there for the tier points: the points at 36 and 41-43 open **Amplify Curse** (44) and **Improved Bane of Agony** (45-46), the one at 57 opens **Shadow Mastery** (59-60). In this build the fight lab measures it at nothing, since the Voidwalker keeps the mob anyway. **Amplify Curse** (level 44) goes on whenever it is ready (3-minute cooldown): it makes that fight's **Bane of Agony** 50% stronger.
 - **Bane of Agony** and **Corruption** on every mob above about a third of its health (**Corruption** only above 35%, the tuned rule of 2026-11-06, about 1% faster per kill), **Siphon Life** from level 54. **Searing Pain** from 27 whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 15% of your mana. **Immolate** only while you have more than half your mana.
 - The wand is your filler: **Shadow Bolt** waits for 80% mana, which the dots leave you on some pulls before level 30 and almost never after, and the fight lab needs almost no drinking.
 - The Demonology points come first because the Voidwalker does much of the damage early: **Unholy Power** (10-14) adds 10% to its damage, **Demonic Energies** (15 and 19) heals it for 15% of your spell damage, **Improved Voidwalker** (16-18) makes its **Torment** and **Consume Shadows** 30% stronger, **Fel Vitality** (20 and 23-24) gives it 15% more health and mana (and you 15% more mana), **Demonic Embrace** (21-22 and 26) adds 9% to your Stamina, **Demonic Brand** (27-29) adds 65 to 68 damage to its next 6 attacks after each **Searing Pain**, **Soul Link** (30) moves 30% of your damage taken to it and adds 3% damage for both, and **Demonic Knowledge** (31-33) adds spell damage while it is out. Taken in this order the same 27/24 split levels 1.7% faster per kill than with the Affliction points first (the fight lab, levels 20-60, client 1.60.1.71139, 2026-12-04; not repeated on client 1.60.1.71309).
@@ -84,7 +84,7 @@ One point per level from 10, in this order:
 | 54 | Siphon Life (Affliction) | 1 |
 | 55 | Pandemic (Affliction) | 1 |
 | 56 | Malevolence (Affliction) | 1 |
-| 57 | Suppression (Affliction) (no effect in the fight lab; taken after the talent it opened, because no legal talent that helps was left) | 1 |
+| 57 | Suppression (Affliction) (tier point: needed to reach Shadow Mastery) | 1 |
 | 58 | Grim Reach (Affliction) | 1 |
 | 59-60 | Shadow Mastery (Affliction) | 2 |
 
@@ -100,7 +100,7 @@ A talent marked as a tier point does nothing in the fight lab's leveling fights;
 | 50 | 36 | 29 |
 | 60 | 35 | 29 |
 
-**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
+**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. How much faster depends on the spec: compare the two columns. A "-" marks a build that race has not run (it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
 ## Other builds of this spec
 

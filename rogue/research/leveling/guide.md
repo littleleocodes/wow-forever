@@ -44,7 +44,7 @@ Level-weighted time per kill (seconds, higher levels count more) of the build ea
 | [Subtlety](../../leveling/subtlety.md) | [`subtlety-open-leveling`](builds/subtlety-open-leveling.md) | subtlety-leveling | 17.5 | 18.1 | 19.9 | 19.6 | 19.1 | 19.1 |
 | [Assassination](../../leveling/assassination.md) | [`assassination-open-leveling`](builds/assassination-open-leveling.md) | combat-daggers-raid | 19.2 | 20.4 | 21.7 | 21.2 | 18.3 | 20.1 |
 
-The stats model's respec plan (its own optimizer builds, not the page build): **67.9 h** (24.5% faster than talentless), no respec ([respec plan](respec-plan.md)).
+The stats model's respec plan (its own optimizer builds, not the page build): **67.1 h** (25.4% faster than talentless), no respec ([respec plan](respec-plan.md)).
 
 ## What each bracket feels like
 

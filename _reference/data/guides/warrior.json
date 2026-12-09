@@ -63,27 +63,28 @@
   },
   "Fury": {
    "raid": {
-    "plan": "Fury in a raid fights in **Berserker Stance** with a two-handed weapon: **Bloodthirst** and **Whirlwind** on cooldown, **Execute** in the gaps below 20%, **Hamstring** in every other gap and **Heroic Strike** only at 90 rage or more. **Death Wish** waits for the last 45 seconds and **Recklessness** for the target's last 20%.",
+    "plan": "Fury in a raid fights in **Berserker Stance** with a weapon in each hand: **Bloodthirst** on cooldown, **Whirlwind** whenever **Bloodthirst** is not ready, **Reckless Swings** on cooldown, **Execute** below 20%, **Hamstring** in the gaps and **Heroic Strike** at 68 rage or more. **Death Wish** and **Recklessness** wait for the last 45 seconds.",
     "why": [
-     "**Bloodthirst** (30 rage, 6-second cooldown) and **Whirlwind** (25 rage, 8-second cooldown with **Improved Whirlwind**) are your main attacks: press **Bloodthirst** the moment it is ready, and **Whirlwind** whenever **Bloodthirst** is more than 1.5 seconds away. **Whirlwind** needs **Berserker Stance**, the stance this list never leaves.",
-     "Below 20%, **Execute** still comes after **Bloodthirst** and **Whirlwind**. It spends all your rage (600 damage plus 15 per extra rage point; 10 rage to cast with **Improved Execute**), so it takes the global cooldowns between them. A full raid gives you the rage for this order; the simulator's rotation for a warrior alone on a training dummy, short of rage, puts **Execute** first.",
-     "**Death Wish** (+20% physical damage for 30 seconds, 3-minute cooldown) waits until 45 seconds are left and **Recklessness** (+100% crit chance for 15 seconds) until the target is below 20%, so both cover the execute phase; **Reckless Swings** (your next 4 melee attacks give 5 more rage) joins them in the last 34 seconds. Crits give double rage in Forever, so the **Recklessness** window also feeds bigger **Execute** hits. The simulator measured 0.7% more damage with **Death Wish** at 45 seconds than at 30, and in fights longer than about 3.5 minutes it presses it at the pull as well.",
-     "**Hamstring** (10 rage) is your filler: cast it whenever nothing else is ready, about 32 times a fight. It is a cheap extra main-hand hit that can trigger on-hit effects such as a shaman's Windfury Totem; the simulator measured 6.8% more damage casting it freely than only above 80 rage with **Bloodthirst** and **Whirlwind** more than 1.5 seconds away.",
-     "**Heroic Strike** is a rage dump, not a filler: queue it only at 90 rage or more, and not below 20%, where **Execute** wants every point. It replaces a white swing, and white swings are your steady rage (each gives rage in proportion to your weapon's speed, double on a crit), so an early one starves **Bloodthirst** and **Whirlwind**. The simulator measured 5.3% more damage after dropping its default line at 40 rage, and 0.2% more after adding this one at 90.",
-     "**Bloodrage** (1-minute cooldown) goes whenever you are under 90 rage, about twice a fight."
+     "**Bloodthirst** (30 rage, 6-second cooldown) comes first until the last 30 seconds; **Whirlwind** (25 rage, 8-second cooldown with **Improved Whirlwind**) whenever **Bloodthirst** is not ready, and it hits with both weapons. **Whirlwind** needs **Berserker Stance**, the stance this list never leaves. In a fight the simulator plays, that is about 25 **Bloodthirst** and 21 **Whirlwind** a fight.",
+     "**Reckless Swings** (15-second cooldown: your next 4 melee attacks give 5 more rage) goes on cooldown, about 12 times a fight. With two weapons you swing often enough to use all four charges inside its 8 seconds.",
+     "Below 20%, **Execute** (about 17 a fight) still comes after **Bloodthirst** and **Whirlwind**. It spends all your rage, so it takes the global cooldowns between them; **Improved Execute** makes it 5 rage cheaper.",
+     "**Hamstring** (10 rage) is the filler when **Bloodthirst** is more than a second from ready and **Whirlwind** more than 2 seconds, about 32 a fight: a cheap extra main-hand hit that can trigger on-hit effects.",
+     "**Heroic Strike** at 68 rage or more on a single target, about 32 a fight: it replaces a main-hand white swing, so below that line it would cost the rage **Bloodthirst** and **Whirlwind** need. Dual-wield swings give rage often enough for this lower line than a two-hander's.",
+     "**Bloodrage** below 23 rage, and below 68 rage once that line is passed (about 3 a fight); **Berserker Rage** when **Bloodthirst** and **Whirlwind** are both a global cooldown away, about 3 a fight: with **Improved Berserker Rage** it gives 10 rage at once.",
+     "**Death Wish** (+20% physical damage for 30 seconds) and **Recklessness** wait for the last 45 seconds, so both cover the execute phase; in a fight longer than about 3.5 minutes the list presses **Death Wish** at the pull as well."
     ],
     "caveats": [
-     "The page's numbers assume a **Recklessness** in every fight and two Mighty Rage Potions (one at the pull, one when its cooldown is back). **Recklessness** has a 30-minute cooldown, so you will not have it on every boss: the simulator measured 13% more damage with it than without.",
+     "The page's numbers assume a **Recklessness** in every fight and two potions (one at the pull, one in the last 30 seconds). **Recklessness** has a 30-minute cooldown, so you will not have it on every boss.",
      "With several targets, **Whirlwind** hits up to 4 of them, and above 40 rage the full list adds **Cleave**.",
      "The simulator ignores threat. **Heroic Strike** causes a high amount of threat, so it is the first thing to stop if you pull aggro. **Death Wish** and **Recklessness** also make you take 5% and 20% more damage.",
      "Stand behind the boss: from the front it can parry and block, and a swing that does not land gives you no rage.",
      "Don't press **Sunder Armor** in a raid: the tank keeps the stack up, and in Forever, Expose Armor removes **Sunder Armor** and stops it stacking (combat logs on client 71139), so with a rogue's Expose Armor up no stack lands at all."
     ],
     "diverge": [
-     "Alone or in a small group (fewer buffs, less rage), put **Execute** first below 20%, stack **Sunder Armor** to 5 yourself and use **Hamstring** only above 80 rage. That is the simulator's two-handed rotation for a warrior alone on a training dummy, where stacking **Sunder Armor** to 5 was worth 5.8%.",
+     "Alone or in a small group (fewer buffs, less rage), put **Execute** first below 20%, stack **Sunder Armor** to 5 yourself and raise **Heroic Strike**'s line: with less rage coming in, an early one starves **Bloodthirst** and **Whirlwind**.",
      "If nobody in your group has **Battle Shout** up, keep it up yourself (3 minutes), and put one **Sunder Armor** on a boss that has none: the list leaves both out because the simulator's raid already had them.",
-     "Before a boss's fear, press **Berserker Rage** (30-second cooldown, 10 seconds of fear immunity); **Death Wish** and **Recklessness** also make you immune. The simulator's boss never fears, so the list leaves it out.",
-     "With a weapon in each hand (the page's dual-wield option), the simulator's dual-wield raid rotation differs: **Reckless Swings** on cooldown, **Heroic Strike** from 67.5 rage on a single target, **Hamstring** only when **Bloodthirst** is more than a second away and **Whirlwind** more than 2 seconds, **Recklessness** with **Death Wish** in the last 45 seconds, and no **Bloodthirst** in the last 30 seconds. **Whirlwind** hits with both weapons there."
+     "Before a boss's fear, press **Berserker Rage** (30-second cooldown, 10 seconds of fear immunity) then rather than for its rage; **Death Wish** also makes you immune. The simulator's boss never fears.",
+     "With a two-handed weapon (Fury's two-handed setup at the top of this page, 970 against this build's 993), the simulator's two-handed rotation differs: **Heroic Strike** only at 90 rage or more and **Hamstring** in every gap; this page's list is the dual-wield one."
     ],
     "rotations": {
      "arms-2h-raid": "a92484f758e0",
@@ -139,7 +140,7 @@
     ],
     "diverge": [
      "The simulator's raid already keeps 5 **Sunder Armor** stacks on the boss, so its list casts it for threat. When the stacks are yours, build them to 5 on the pull and refresh them before their 30 seconds run out.",
-     "Keep **Thunder Clap** (bosses attack 20% slower in Forever, 30 seconds) and **Demoralizing Shout** (204 less attack power, 45 seconds) up unless another warrior or a druid's Demoralizing Roar covers them.",
+     "Keep **Thunder Clap** (bosses attack 20% slower in Forever, 30 seconds) and **Demoralizing Shout** (210 less attack power, 45 seconds) up unless another warrior or a druid's Demoralizing Roar covers them.",
      "Press **Shield Wall** for the worst moments: an enrage, a healer down, your health low.",
      "Adds: **Thunder Clap** hits up to 4 targets, **Challenging Shout** (10-minute cooldown) turns everything within 10 yards onto you for 6 seconds, and **Taunt** (8-second cooldown in Forever) takes back a single target."
     ],

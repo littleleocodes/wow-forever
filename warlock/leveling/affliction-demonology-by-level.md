@@ -230,7 +230,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 **If the fight goes wrong:** A mob on you: **Fear** it, then **Drain Life** while it runs, until the Voidwalker takes it back. Your Healthstone below 35% health.
 
 - **Demonic Knowledge** (31-33) adds a third of your level a point to your spell damage while the Voidwalker is out: never fight without it.
-- The Affliction points start at 34: **Improved Life Tap** (34-35) adds 20% to every **Life Tap**. **Suppression** (36, then 41-43 and 57) gives up to 5% hit and cuts your threat by up to 20%, so the Voidwalker keeps the mob. **Improved Corruption** (37-40, 47) shortens **Corruption**'s cast; it is instant from 47.
+- The Affliction points start at 34: **Improved Life Tap** (34-35) adds 20% to every **Life Tap**. **Suppression** (36, then 41-43 and 57) gives up to 5% hit and cuts your threat by up to 20%; in this build the fight lab measures it at nothing (the Voidwalker keeps the mob anyway): its points open **Amplify Curse**, **Improved Bane of Agony** and, at 57, **Shadow Mastery**. **Improved Corruption** (37-40, 47) shortens **Corruption**'s cast; it is instant from 47.
 - **Howl of Terror** (40) fears every mob near you: the escape from a pull that brings friends (Shift+F).
 
 *Fight lab, seconds per kill: 32 at level 30, 35 at level 40, 35 at level 41. Presses per kill at level 30: Wand 9.7, Torment 4.4, Searing Pain 1.7, Corruption 1.0, Bane of Agony 1.0, Immolate 0.5.*

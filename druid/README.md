@@ -1,6 +1,6 @@
 # Druid
 
-> **2026-11-20:** the raid pages were updated after the play check (what each build presses, checked build by build). The rankings and picks on this page update with the leveling pages on Sunday 2026-11-22; until then the raid pages are newer.
+> **2026-12-09:** the raid and leveling pages were made again on client 1.60.1.71309 (the December re-pin, records of 2026-12-08); the rankings and picks on this page come from the same render.
 
 > Classic's hybrid: Restoration raid healer, Feral off-tank and powershifting cat, one Moonkin per raid for the crit aura.
 > Forever makes Omen of Clarity and Faerie Fire in forms baseline, gives the cat Shifting Power, Rend and Tear and Berserk,
@@ -33,7 +33,7 @@ Ranked by time per kill in the fight lab (levels 20-60, higher levels count more
 | 2 | [Balance](leveling/balance.md) 🔬 | 28 | +24% | - |
 | 3 | [Restoration](leveling/restoration.md) — Leveling into the raid build 🔬 | 29 | +29% | 22 |
 
-**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
+**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. How much faster depends on the spec: compare the two columns. A "-" marks a build that race has not run (it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
 ### Raid (group)
 
@@ -67,13 +67,13 @@ Differences under 2-3% are within the simulations' noise and assumptions: treat 
 
 ## Roles and specs
 
-| Spec | Raid role | Classic standing | Forever outlook (beta client build 1.60.1.70753) |
+| Spec | Raid role | Classic standing | Forever outlook (written on beta client build 1.60.1.70753, not yet re-read on 71309) |
 |---|---|---|---|
 | Balance | Raid DPS (a Moonkin gives the raid 3% spell critical strike chance) | Mana-starved crit-aura bot | A real caster: Starfire as the raid filler with Insect Swarm and Moonfire kept up, Vengeance and Moonfury behind it. The raid pick takes no Eclipse and never weaves Wrath; the leveling pick weaves Wrath into Eclipse-shortened Starfires and skips Insect Swarm. |
 | Feral Combat | Melee DPS / tank | Off-tank and powershift cat with the right gear | Powershifting is gone: Furor carries your energy through a shift, and Shifting Power (mana into energy) is the cat's raid tool, with Rip and Rend and Tear. Bear: Lacerate, Primal Bite, a 50% threat bonus. |
 | Restoration | Raid healer | Swiftmend early, Regrowth/Nature's Grace late | Wild Growth capstone, Swiftmend at tier 4 (it consumes your Rejuvenation or Regrowth, as in Classic), Bloom (a heal for your Spirit when a Rejuvenation or Regrowth runs out), Living Spirit and Naturalist. The healer lab's pick is built around mana (Reflection, Living Spirit, Tranquil Spirit) and skips Wild Growth. Levels as a cat with the Feral Combat steps. |
 
-## Forever headline changes (beta client build 1.60.1.70753, 2026-11-03)
+## Forever headline changes (written on beta client build 1.60.1.70753, not yet re-read on 71309, 2026-11-03)
 
 Forever's druid has 52 talents (16 Balance, 20 Feral Combat, 16 Restoration): 18 are new, none is a Classic talent under a new name, and 13 Classic talents are gone.
 

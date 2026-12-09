@@ -5781,7 +5781,7 @@
   }
  },
  "last_run": {
-  "date": "2026-12-09T08:53:46",
+  "date": "2026-12-09T11:28:43",
   "classes": [
    "mage",
    "priest",
@@ -5802,18 +5802,18 @@
    "report": 2000,
    "sensitivity": 1000
   },
-  "seconds": 1178,
+  "seconds": 1174,
   "refresh": null,
   "regen_log": [
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\client_gap.py --write",
     "rc": 0,
-    "seconds": 7,
+    "seconds": 5,
     "tail": [
      "live client 1.60.1.71346 (2026-12-09)",
      "  spell numbers on 1.60.1.71309  << BEHIND",
      "  talent data on 1.60.1.71309  << BEHIND (the older of the two; talent_client_diff.py compares the trees)",
-     "simulator pin 9d41fb062; upstream 2ba0dc842 (2026-12-09), 4 commits ahead of the pin  << BEHIND",
+     "simulator pin 9d41fb062; upstream e68859b92 (2026-12-09), 5 commits ahead of the pin  << BEHIND",
      "hotfix push: game cache 114888 (build 1.60.1.71346, written 2026-12-09T07:01); spell store at the pin 114836, at upstream's head 114888  << the re-pin brings pushes",
      "wrote _reference\\data\\client-gap.json"
     ],
@@ -5909,7 +5909,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\render_sim_presets.py mage priest warlock hunter warrior rogue paladin shaman druid",
     "rc": 0,
-    "seconds": 1,
+    "seconds": 0,
     "tail": [
      "mage: raid gear and consumables written",
      "priest: raid gear and consumables written",
@@ -6031,7 +6031,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\render_modes.py",
     "rc": 0,
-    "seconds": 105,
+    "seconds": 106,
     "tail": [
      "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now 76602d6ee0f528b4: left out of the pages until it is raced again",
      "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now 76602d6ee0f528b4: left out of the pages until it is raced again",
@@ -6061,7 +6061,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py mage --write",
     "rc": 0,
-    "seconds": 163,
+    "seconds": 164,
     "tail": [
      "| fire-leveling -> level-20 build (0/0/11) | +2.0% | +4.2% | +43.2% | +47.7% | +55.4% | +58.9% | +62.6% | +63.6% | +65.2% | +68.3% | +69.5% |",
      "| fire-leveling -> level-30 build (0/10/11) | +1.8% | +13.1% | +25.5% | +25.9% | +55.4% | +58.9% | +62.6% | +63.6% | +65.2% | +68.3% | +69.5% |",
@@ -6101,7 +6101,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py warlock --write",
     "rc": 0,
-    "seconds": 69,
+    "seconds": 70,
     "tail": [
      "| affliction-leveling -> level-20 build (11/0/0) | +1.2% | +5.2% | +7.7% | +9.6% | +16.8% | +18.9% | +22.4% | +23.0% | +25.1% | +25.4% | +25.7% |",
      "| affliction-leveling -> level-30 build (21/0/0) | +1.2% | +5.2% | +7.7% | +9.3% | +16.9% | +18.9% | +22.4% | +23.0% | +25.1% | +25.4% | +25.7% |",
@@ -6141,7 +6141,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py warrior --write",
     "rc": 0,
-    "seconds": 98,
+    "seconds": 97,
     "tail": [
      "| fury-dw-raid -> level-20 build (0/11/0) | +0.6% | +4.1% | +8.9% | +13.6% | +19.7% | +22.2% | +34.2% | +35.6% | +36.4% | +37.2% | +38.3% |",
      "| fury-dw-raid -> level-30 build (0/21/0) | +0.6% | +4.1% | +8.9% | +13.9% | +19.7% | +22.2% | +34.2% | +35.6% | +36.4% | +37.2% | +38.3% |",
@@ -6201,7 +6201,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py shaman --write",
     "rc": 0,
-    "seconds": 120,
+    "seconds": 121,
     "tail": [
      "| elemental-dps -> level-20 build (11/0/0) | +1.5% | +7.5% | +15.0% | +16.4% | +17.3% | +21.4% | +24.4% | +30.2% | +34.4% | +35.9% | +37.1% |",
      "| elemental-dps -> level-30 build (12/1/8) | +1.5% | +7.5% | +15.0% | +18.2% | +23.4% | +24.7% | +27.4% | +28.6% | +33.1% | +35.9% | +37.1% |",
@@ -6258,7 +6258,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\compare_effects.py",
     "rc": 0,
-    "seconds": 1,
+    "seconds": 0,
     "tail": [
      "druid    buff=10 nerf=14 reworked=0 new=21 removed=16 same=7 unscored=0",
      "hunter   buff=3 nerf=21 reworked=0 new=18 removed=14 same=8 unscored=0",
@@ -6320,7 +6320,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\render_report_index.py",
     "rc": 0,
-    "seconds": 6,
+    "seconds": 5,
     "tail": [
      "druid: leveling 3, raid 16, classic 10",
      "hunter: leveling 6, raid 16, classic 5",
@@ -6339,16 +6339,16 @@
     "rc": 0,
     "seconds": 2,
     "tail": [
+     "- all: the official simulator's upstream is 5 commits ahead of the pin 9d41fb062 (head e68859b92, 2026-12-09): a re-pin is due",
      "",
-     "## client",
+     "## privacy",
      "",
-     "- all: The live client is 1.60.1.71346 (2026-12-09); the spell and talent text these pages quote is on 1.60.1.71309; an update follows. (talents 1.60.1.71309, spells 1.60.1.71309; the pages' footers say so)",
-     "- all: the official simulator's upstream is 4 commits ahead of the pin 9d41fb062 (head 2ba0dc842, 2026-12-09): a re-pin is due",
+     "- all: _reference/data/deep-runs/r1209/mark_size_1209.py: 1 line(s) hold the home folder in a path (write ~/... : sim_info.display_path)",
      "",
-     "## steps",
+     "## keys",
      "",
-     "- warrior: warrior/leveling/arms.md: `Spare rage: **Slam** (only with **Improved Slam**), then **Spearing Strike**, then **Heroi` is not in leveling-steps.json",
-     "- warrior: warrior/leveling/fury.md: `**Reckless Swings** whenever it is ready while you are above 80% health and the mob above ` is not in leveling-steps.json",
+     "- mage: 1: free in the guide, `Arcane Missiles (8, used from 34 in this build)` on the keybinds page",
+     "- mage: Shift+Q: free in the guide, `Presence of Mind macro (53, talent), Arcane-Frost ` on the keybinds page",
      "",
      ""
     ],

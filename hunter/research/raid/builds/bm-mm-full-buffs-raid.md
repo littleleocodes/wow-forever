@@ -108,7 +108,7 @@ The build for a raid that brings Blessing of Wisdom and Mana Spring: `bm-mm-raid
   21. drop '“Use Summon Hawk” and “Use Arcane Shot”' from the condition: if “Use Summon Hawk” and “Use Arcane Shot” and the sequence is complete: reset sequence 'HHA' (+1.0%, pass 18)
   22. insert at the end: cast Major Mana Potion (+0.4%, pass 18)
 
-Before the pull: at -24s: groupReference; at -22s: cast Hunter's Mark; at -20s: cast Aspect of the Hawk; at -19s: move to “Pull range” yd; if “Use Sniper Shot”: cast Sniper Shot.
+Before the pull: at -24s: cast Track Beasts; at -24s: cast Track Demons; at -24s: cast Track Dragonkin; at -24s: cast Track Elementals; at -24s: cast Track Giants; at -24s: cast Track Humanoids; at -24s: cast Track Undead; at -22s: cast Hunter's Mark; at -20s: cast Aspect of the Hawk; at -19s: move to “Pull range” yd; if “Use Sniper Shot”: cast Sniper Shot.
 
 | # | Priority (the first line whose condition holds is cast) | [`bm-mm-full-buffs-raid`](bm-mm-full-buffs-raid.md) casts/min |
 |---|---|---|

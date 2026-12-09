@@ -14,7 +14,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 
-**Signature spells:** 100% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Seal of Command, Judgement, Holy Strike; this build never casts Seal of Righteousness, Seal of Fury) (the spec's rule: at least 60%; **Judgement** cast at level 60).
+**Signature spells:** 100% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Seal of Command, Judgement, Holy Strike; this build never casts Seal of Righteousness, Seal of Fury). The spec's rule: at least 60%; **Judgement** cast at level 60.
 
 ## How to play
 
@@ -96,7 +96,7 @@ A talent marked as a tier point does nothing in the fight lab's leveling fights;
 | 50 | 28 | 24 |
 | 60 | 30 | 22 |
 
-**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
+**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. How much faster depends on the spec: compare the two columns. A "-" marks a build that race has not run (it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
 ## Other builds of this spec
 

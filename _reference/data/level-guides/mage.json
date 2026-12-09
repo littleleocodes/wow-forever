@@ -146,7 +146,7 @@
     "Visit the trainer every even level. **Frostbolt** alone has eleven ranks."
    ],
    "other": [
-    "[Arcane-Frost](arcane-frost-by-level.md) plays this same loop and adds **Arcane Missiles** whenever **Missile Barrage** lights up. It and [Arcane](arcane-by-level.md) are a little faster in the fight lab; all three are the recommended mage leveling specs (within 3% of each other).",
+    "[Arcane-Frost](arcane-frost-by-level.md) plays this same loop and adds **Arcane Missiles** whenever **Missile Barrage** lights up. In the fight lab [Arcane](arcane-by-level.md) is a little faster than this page's build and Arcane-Frost a little slower; the [leveling index](README.md) ranks them.",
     "Pulling packs is a different game: the AoE Frost build on the Frost page gathers about four mobs, freezes them with **Frost Nova** and channels **Blizzard**. It wears **Ice Armor**: in pulls of four, Mage Armor measured 9-20% slower per kill, with more deaths."
    ],
    "keys": {
@@ -222,12 +222,7 @@
        {
         "key": "1",
         "role": "Proc button (Arcane-Frost build only)",
-        "binds": [
-         {
-          "from": 34,
-          "spell": "Arcane Missiles"
-         }
-        ]
+        "binds": []
        },
        {
         "key": "2",
@@ -287,12 +282,7 @@
        {
         "key": "Shift+Q",
         "role": "An empowered bolt (Arcane-Frost build only)",
-        "binds": [
-         {
-          "from": 53,
-          "text": "Presence of Mind macro"
-         }
-        ]
+        "binds": []
        },
        {
         "key": "Shift+E",
@@ -398,7 +388,7 @@
      "Levels 1-9 fight with three keys: Q, Mouse 5 and the middle mouse button. Add a key when its spell arrives.",
      "No key: your armor (**Frost Armor**, **Ice Armor**, **Mage Armor**), **Arcane Intellect**, **Conjure Water** and **Conjure Food**, food, drink, the mount and the Hearthstone. Put them on a side bar and click them between fights. The eat-and-drink macro on the keybinds page is a click too.",
      "**Evocation** on 4 is the one between-fights spell with a key: it has a cooldown and a mana rule, so it is a decision, not a chore. Click it instead if you want 4 free.",
-     "Key 1 and Shift+Q are for the Arcane-Frost build: **Arcane Missiles** once it has **Missile Barrage** (34 on its page) and the **Presence of Mind** macro at 53. With the Frost build of this page they stay free.",
+     "Key 1 and Shift+Q stay free with this page's build: it never casts **Arcane Missiles** and takes no **Presence of Mind**. The [Arcane-Frost guide](arcane-frost-by-level.md) puts **Arcane Missiles** on 1 once it has **Missile Barrage** and the **Presence of Mind** macro on Shift+Q at 53.",
      "The single-target rotation never casts **Cone of Cold**, **Arcane Explosion** or **Blizzard**. They are there for a pull that brings friends, and **Cone of Cold** on C is the slow for it."
     ]
    }

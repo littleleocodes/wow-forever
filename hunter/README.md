@@ -44,7 +44,7 @@ Ranked by time per kill in the fight lab (levels 20-60, higher levels count more
 | 4 | [Beast-Marks](leveling/beast-marks.md) 🔬 | 22 | +4% | 19 |
 | 5 | [Beast Mastery](leveling/beast-mastery.md) — Leveling (32/17/2) 🔬 | 22 | +4% | 19 |
 
-**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
+**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. How much faster depends on the spec: compare the two columns. A "-" marks a build that race has not run (it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
 ### Raid (group)
 
@@ -79,7 +79,7 @@ Differences under 2-3% are within the simulations' noise and assumptions: treat 
 
 ## Roles and specs
 
-| Spec | Raid role | Classic standing | Forever outlook (beta client build 1.60.1.70753) |
+| Spec | Raid role | Classic standing | Forever outlook (client 1.60.1.71309, 2026-12-09) |
 |---|---|---|---|
 | Beast Mastery | Ranged DPS with a pet | 20-point dip for Improved Aspect of the Hawk and pet damage | Pets inherit from the hunter (10% of the higher attack power, all of the crit), so Unleashed Fury, Ferocity, Frenzy and Bestial Wrath make the pet a large part of the damage. Summon Hawk shares Arcane Shot's timer. Bestial Wrath needs Intimidation, which needs Bestial Swiftness. |
 | Marksmanship | Ranged DPS with a cat (since 2026-12-08) | The raid spec (Trueshot Aura) | Lone Wolf (+15% damage with no pet out since Blizzard's tuning of 2026-12-04, +20% before) is the pet-free setup, now behind the build with a cat in a full raid (966 against 993). Both play Aimed Shot, Arcane Shot (every 4.5 s with 5 points in Improved Arcane Shot) and Sniper Shot, the 4-second capstone shot, which needs Trueshot Aura. While leveling it keeps the pet. |
@@ -88,7 +88,7 @@ Differences under 2-3% are within the simulations' noise and assumptions: treat 
 Hybrids with their own pages: Beast-Marks (Beast Mastery's pet talents with Marksmanship's shots; leveling and raid) and Beast-Survival
 (melee with a pet and Summon Hawk: in a raid the official simulator's SV Melee build; leveling and raid).
 
-## Forever headline changes (beta client build 1.60.1.70753)
+## Forever headline changes (numbers on client 1.60.1.71309, 2026-12-09; the history by build below)
 
 Forever's hunter has 50 talents (16 Beast Mastery, 16 Marksmanship, 18 Survival): 18 are new, none is a Classic talent under a new
 name, and 14 Classic talents are gone (several replaced by a new talent with a related effect).

@@ -85,7 +85,7 @@ The Retribution raid build the open talent search found on 2026-11-10: every leg
 - **A fully buffed raid:** our tuned rotation (`raidsim/apl_opt.py`, 2026-10-31, 5 passes, the last 2026-11-10, 1 changes to the base rotation; third-seed check: retribution-open-raid 867 -> 876 DPS (+1.0%), sim preset: Unsealed Wrath 865 -> 875 DPS (+1.1%), ret-raid-dps 691 -> 702 DPS (+1.7%), ret-full-buffs-raid 690 -> 700 DPS (+1.6%), opt-ret-dps-raid-dps 691 -> 702 DPS (+1.7%), retribution-ml-raid 689 -> 701 DPS (+1.7%)):
   1. insert in the middle: cast Consecration (+1.2%, pass 1)
 
-Before the pull: at -20s: groupReference; at -20s: move to “Pull range” yd; at -3s: groupReference; at -1.5s: groupReference; at -1.5s: groupReference.
+Before the pull: at -20s: cast Retribution Aura; at -20s: move to “Pull range” yd; at -3s: if not “Has assigned judgement” and “Use Seal of Command”: cast Seal of Command; at -1.5s: if not “Has assigned judgement” and “Use Seal of Righteousness” and (not “Use Seal of Command” or not Seal of Command is taken): cast Seal of Righteousness; at -1.5s: if “Has assigned judgement”: cast Seal of the Crusader.
 
 | # | Priority (the first line whose condition holds is cast) | [`retribution-open-raid`](retribution-open-raid.md) casts/min |
 |---|---|---|

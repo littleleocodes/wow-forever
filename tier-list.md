@@ -4,7 +4,7 @@ Every spec of every class, by the build its raid page recommends. Tiers by how f
 
 ## Damage
 
-DPS in a full raid: a 3-minute fight against a raid boss with every raid buff and debuff up, phase-1 gear from one item pool for every spec, racials off. The community's combat simulator (the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)) with this project's patches and tuned rotations: a model of the beta, not a measurement in the game. Patches that move whole classes (from Forever's client and community numbers, `_reference/data/raidsim/patches/README.md`): hunter pets scale with the hunter's gear (a Beast Mastery build +8.5%), warlock demons with the warlock's (+3.6-4.2%), pets hit with a 2.0 s base (+3.0-3.9% for hunters with a pet); the boss is an Elemental, which hunters' Improved Tracking counts (+5%). Pet scaling is the largest difference from MythicSim's tier list (its engine gives pets nothing from the hunter; [our comparison](_reference/mythicsim-comparison.md)), which also ranks in dungeon gear without trinkets.
+DPS in a full raid: a 3-minute fight against a raid boss with every raid buff and debuff up, phase-1 gear from one item pool for every spec, racials off. The community's combat simulator (the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)) with this project's patches and tuned rotations: a model of the beta, not a measurement in the game. Patches that move whole classes (from Forever's client and community numbers, `_reference/data/raidsim/patches/README.md`): hunter pets scale with the hunter's gear and warlock demons with the warlock's (Forever's client numbers), and a pet's swing follows the official simulator's own rule since 2026-11-19. The boss is a Beast (a creature type no worn item names, so no item's bonus against a type counts; the page runs of 2026-12-08), which hunters' Track Beasts and Improved Tracking count. Pet scaling is the largest difference from MythicSim's tier list (its engine gives pets nothing from the hunter; [our comparison](_reference/mythicsim-comparison.md)), which also ranks in dungeon gear without trinkets.
 
 | Tier | Spec | Build | Full raid DPS | Behind the best |
 |---|---|---|---|---|
@@ -60,9 +60,9 @@ Not tiered: each tank's tank value is measured against its own class's hand-made
 
 | Spec | Build | Threat per second | Damage taken per second | Tank value (own class's hand draft = 1.00) |
 |---|---|---|---|---|
-| [Druid: Feral Combat](druid/raid/feral-combat.md) | 9/32/10 | 2797 | 434 | 1.99 |
-| [Paladin: Protection](paladin/raid/protection.md) | 0/33/18 | 1052 | 296 | 1.00 |
-| [Warrior: Protection](warrior/raid/protection.md) | 17/3/31 | 1621 | 316 | 1.02 |
+| [Druid: Feral Combat](druid/raid/feral-combat.md) | 9/32/10 | 2555 | 428 | 1.99 |
+| [Paladin: Protection](paladin/raid/protection.md) | 0/33/18 | 1461 | 184 | 1.00 |
+| [Warrior: Protection](warrior/raid/protection.md) | 17/3/31 | 1790 | 245 | 1.02 |
 
 ## Race
 

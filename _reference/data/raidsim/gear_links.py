@@ -423,7 +423,9 @@ def list_sets(r, db, skipped):
     for t in ("prebis", "bis"):
         v = rv.get(t) or {}
         if t in out and v.get("slots"):
-            out[t]["rank_variant"] = {"gain": v.get("gain"), "fights": v.get("fights"), "dps": v.get("dps"), "slots": [
+            # (2026-12-09, the Delegator's second read, item 8) the date its set was made: the gain is that day's simulator's
+            out[t]["rank_variant"] = {"gain": v.get("gain"), "fights": v.get("fights"), "dps": v.get("dps"),
+                                      "date": ((r.get("gear") or {}).get(f"{t}-rank") or {}).get("date"), "slots": [
                 {"slot": MB.SLOTS[x["slot"]] if x["slot"] < len(MB.SLOTS) else "?", "name": x.get("name"), "url": f"{WOWHEAD}/item={x['item']}",
                  **({"main_name": x.get("main_name"), "main_url": f"{WOWHEAD}/item={x['main_item']}"} if x.get("main_item") else {}),
                  **({"faction": x["faction"].get("faction"), "twin_for": x["faction"].get("for"), "twin_name": x["faction"].get("alternative_name"),

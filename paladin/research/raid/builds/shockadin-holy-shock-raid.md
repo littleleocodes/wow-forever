@@ -74,7 +74,7 @@ The official wowsims/forever simulator's own Holy Shock paladin build (23/0/28),
   1. threshold 0.2s -> 1.2s: if (cast time of Hammer of Wrath = 0s or autoTimeSinceLast < 0.2s): cast Hammer of Wrath (+1.0%, pass 1)
   2. move to the top: if variableRef: groupReference (+0.5%, pass 1)
 
-Before the pull: at -20s: groupReference; at -30s: if Manual Crowd Pummeler is known: swap to the Swap1 item set; at -20s: move to “Pull range” yd; at -1.5s: if not “Has assigned judgement”: groupReference; at -1.5s: if “Has assigned judgement”: groupReference.
+Before the pull: at -20s: cast Retribution Aura; at -30s: if Manual Crowd Pummeler is known: swap to the Swap1 item set; at -20s: move to “Pull range” yd; at -1.5s: if “Is using Seal of Righteousness”: cast Seal of Righteousness; at -1.5s: if “Is using Seal of Command”: cast Seal of Command; at -1.5s: cast Seal of the Crusader.
 
 | # | Priority (the first line whose condition holds is cast) | [`shockadin-holy-shock-raid`](shockadin-holy-shock-raid.md) casts/min |
 |---|---|---|

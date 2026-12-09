@@ -1,6 +1,6 @@
 # Warrior
 
-> **2026-11-20:** the raid pages were updated after the play check (what each build presses, checked build by build). The rankings and picks on this page update with the leveling pages on Sunday 2026-11-22; until then the raid pages are newer.
+> **2026-12-09:** the raid and leveling pages were made again on client 1.60.1.71309 (the December re-pin, records of 2026-12-08); the rankings and picks on this page come from the same render.
 
 > Classic's raid melee DPS (Fury) and default raid tank (Protection). Forever turns Arms into a raid spec around Bloodthrill,
 > Overpower and Slam, folds the weapon specializations into Weaponmaster, makes Tactical Mastery baseline, and gives Protection
@@ -32,7 +32,7 @@ Ranked by time per kill in the fight lab (levels 20-60, higher levels count more
 | 2 | [Fury](leveling/fury.md) 🔬 | 24 | +0.9% | 20 |
 | 3 | [Protection](leveling/protection.md) — Leveling into the raid build 🔬 | 26 | +9% | 22 |
 
-**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
+**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. How much faster depends on the spec: compare the two columns. A "-" marks a build that race has not run (it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
 ### Raid (group)
 
@@ -63,13 +63,13 @@ Differences under 2-3% are within the simulations' noise and assumptions: treat 
 
 ## Roles and specs
 
-| Spec | Raid role | Classic standing | Forever outlook (beta client build 1.60.1.70753) |
+| Spec | Raid role | Classic standing | Forever outlook (written on beta client build 1.60.1.70753, not yet re-read on 71309) |
 |---|---|---|---|
 | Arms | Raid DPS with a two-hander in Battle Stance | PvP spec; niche in raids | A raid spec now: Bloodthrill turns Rend into a steady supply of Overpowers, Improved Slam makes Slam a 1-second cast that keeps the swing, and Weaponmaster replaces the weapon specializations. The rankings above say where it stands. |
 | Fury | Raid DPS with two one-handers in Berserker Stance | Top-tier melee DPS once hit-capped | Same skeleton, reworked: Whirlwind always hits with both weapons, Bloodthirst takes 45% of attack power, Dual Wield Specialization adds off-hand damage and rage, Reckless Swings (your next 4 attacks give 5 more rage) and Gore Drinker are new. The rankings above say where it stands. |
 | Protection | Tank with a one-hander and a shield in Defensive Stance | The raid tank | Shield Slam hits about 87% harder and scales with block value, Revenge about 70% harder, Shield Block holds 2 blocks for 7 sec; Vanguard (Charge in Defensive Stance), Focused Rage and Bastion (+10% damage with a shield) are new. Levels slower than Arms or Fury, with almost no eating; the leveling page has the numbers. |
 
-## Forever headline changes (beta client build 1.60.1.70753)
+## Forever headline changes (written on beta client build 1.60.1.70753, not yet re-read on 71309)
 
 Forever's warrior has 53 talents (17 Arms, 18 Fury, 18 Protection), as refreshed on build 1.60.1.70755 (the live game removed Raging Blows, which the 70753 export still had). Classic talents are gone or renamed, and new ones take their places.
 

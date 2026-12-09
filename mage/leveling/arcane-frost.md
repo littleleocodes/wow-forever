@@ -10,11 +10,9 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 
-**Signature spells:** 95% of the damage at level 60 in the fight lab comes from the spec's core spells (Frostbolt, Arcane Missiles, Ice Lance; this build never casts Arcane Blast, Cone of Cold) (the spec's rule: at least 60%; **Frostbolt**, **Arcane Missiles** cast at level 60).
+**Signature spells:** 95% of the damage at level 60 in the fight lab comes from the spec's core spells (Frostbolt, Arcane Missiles, Ice Lance; this build never casts Arcane Blast, Cone of Cold). The spec's rule: at least 60%; **Frostbolt**, **Arcane Missiles** cast at level 60.
 
 ## How to play
-
-**Not in this build:** **Cold Snap** is a talent this build does not take: where a line below names it, that part does not apply. The fight lab played the build without it.
 
 **Before the fight:** **Frost Armor** (**Ice Armor** from level 30, **Mage Armor** from 34) and **Arcane Intellect** up. Pull from as far away as you can.
 
@@ -22,7 +20,7 @@
 
 1. **Frostbolt** while the mob walks in (it slows it) and whenever nothing below applies, while the mob has more than a tenth of its health; if the mob would reach you before the cast ends, wand it until it arrives (the tuned rules keep **Fire Blast** for the finish).
 2. **Arcane Missiles** whenever **Missile Barrage** lights up (your Frostbolts give it): free and twice as fast; not while the mob hits you in melee unless it is frozen.
-3. **Frost Nova** when it reaches you, then step back out of melee; if your build has **Cold Snap**, it resets **Frost Nova** when more than 8 seconds of cooldown are left and the mob still has 40% of its health. No Cone of Cold.
+3. **Frost Nova** when it reaches you, then step back out of melee.
 4. **Ice Lance** while the mob is frozen (**Frost Nova**, **Frostbite** or **Fingers of Frost**).
 5. To finish: a **Fire Blast** (not below a tenth of the mob's health) or **Ice Lance** that will kill, or your wand.
 6. **Counterspell** a mob that casts spells.
@@ -103,7 +101,7 @@ One point per level from 10, in this order:
 | 50 | 25 | 18 |
 | 60 | 24 | 19 |
 
-**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
+**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. How much faster depends on the spec: compare the two columns. A "-" marks a build that race has not run (it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
 ## Other builds of this spec
 

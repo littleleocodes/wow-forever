@@ -1,6 +1,6 @@
 # Warlock
 
-> **2026-11-20:** the raid pages were updated after the play check (what each build presses, checked build by build). The rankings and picks on this page update with the leveling pages on Sunday 2026-11-22; until then the raid pages are newer.
+> **2026-12-09:** the raid and leveling pages were made again on client 1.60.1.71309 (the December re-pin, records of 2026-12-08); the rankings and picks on this page come from the same render.
 
 > Classic's Shadow Bolt turret (DS/Ruin or SM/Ruin) with a pet for utility. Forever rebuilds all three trees (21 new talents,
 > 19 Classic talents gone) into a damage-over-time Affliction (Pandemic, Wrack), a demon Demonology (Demonic Pact, Demonic
@@ -43,7 +43,7 @@ Ranked by time per kill in the fight lab (levels 20-60, higher levels count more
 | 3 | [Demonology](leveling/demonology.md) — Leveling (22/29/0) 🔬 | 34 | +15% | 28 |
 | 4 | [Destruction](leveling/destruction.md) — Leveling (6/9/36) 🔬 | 35 | +16% | 26 |
 
-**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
+**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. How much faster depends on the spec: compare the two columns. A "-" marks a build that race has not run (it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
 ### Raid (group)
 
@@ -76,7 +76,7 @@ Differences under 2-3% are within the simulations' noise and assumptions: treat 
 
 ## Roles and specs
 
-| Spec | Raid role | Classic standing | Forever outlook (beta client build 1.60.1.70753; the generated tables above rank the specs) |
+| Spec | Raid role | Classic standing | Forever outlook (written on beta client build 1.60.1.70753, not yet re-read on 71309; the generated tables above rank the specs) |
 |---|---|---|---|
 | Affliction | DPS | A dip for Suppression and Improved Life Tap; SM/Ruin for warlocks who keep a pet | A damage-over-time tree: Pandemic, Malevolence, Shadow Mastery (+10% Shadow damage at 5 ranks) and Improved Bane of Agony (Grim Reach, range only, has taken Malediction's cell), with Siphon Life and the Wrack channel. In a raid it still fills with Shadow Bolt, with a Succubus out and no Demonology points; while leveling, its dots, Wrack from level 40, a Voidwalker, Shadow Bolt on healthy mobs and the wand. |
 | Demonology | DPS | A Demonic Sacrifice dip; Soul Link for PvP | Demonic Pact keeps the Imp's sacrifice (+15% Shadow damage) while the Succubus fights, and Master Demonologist, Soul Link and Demonic Knowledge add their bonuses on top. Demons now scale from your gear. While leveling, the Voidwalker is the tank and a large share of the damage, and Demonic Brand turns Searing Pain into extra Voidwalker hits. |
@@ -84,7 +84,7 @@ Differences under 2-3% are within the simulations' noise and assumptions: treat 
 
 Hybrids with their own pages: Shadow Bolt hybrid (Affliction and Destruction Shadow Bolt talents; raid only) and Affliction-Demonology (dots with a Demonology-strengthened Voidwalker, the classic leveling split; leveling only).
 
-## Forever headline changes (beta client build 1.60.1.70753, 2026-11-03)
+## Forever headline changes (written on beta client build 1.60.1.70753, not yet re-read on 71309, 2026-11-03)
 
 Forever's warlock has 52 talents (17 Affliction, 19 Demonology, 16 Destruction): the data marks 22 as new (one of them, Improved Bane of Agony, is Improved Curse of Agony renamed) and lists 19 Classic talents as gone (that one among them).
 

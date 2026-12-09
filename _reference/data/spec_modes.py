@@ -62,7 +62,11 @@ HYBRID_NAMES = {
         "raid": "Holy Shock burst and heals with Retribution's melee talents."}),
     ("paladin", "Hybrid Protection/Retribution"): ("Prot-Ret", "prot-ret", "Retribution's melee talents with Protection's Seal of Fury, Swift Judgement and Toughness: a melee split short of 30 Retribution points."),
     ("paladin", "Hybrid Holy/Protection"): ("Holy-Prot", "hybrid-holy-protection", "Holy Shock and Divine Favor with Protection's Precision, Toughness and Swift Judgement and Retribution's judgement talents: Holy's leveling rotation short of 30 Holy points (2026-11-15, the open leveling search)."),
-    ("priest", "Hybrid Discipline/Holy"): ("Smite", "smite", "Damage from Smite and Holy Fire, carried by Discipline talents."),
+    # (2026-12-09, the second read, item 31) the raid build is a 17/17/17 with about 45% of its damage from Shadow spells
+    ("priest", "Hybrid Discipline/Holy"): ("Smite", "smite", {
+        "raid": "Smite and Holy Fire beside the priest's Shadow spells (Shadow Word: Pain, Mind Blast, Shadow Word: Death), on talents "
+                "from all three trees.",
+        "leveling": "Damage from Smite and Holy Fire, carried by Discipline talents."}),
     ("priest", "Hybrid Discipline/Shadow"): ("Discipline-Shadow", "hybrid-discipline-shadow", "Shadow's dots and Shadow Weaving, Vampiric Embrace and Darkness with Discipline's Mental Strength and Soul Warding."),
     # PvP pages only (2026-12-07, the Delegator's hybrid rule for the community PvP pages): healer splits short of 30 points, named apart
     # from Smite so the two cannot be mistaken; no build of ours carries this spec.

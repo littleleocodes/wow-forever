@@ -10,7 +10,7 @@
 
 > 🔬 These are the talents of a **raid build** ([Protection — Raid tank](../raid/protection.md); the raid page now recommends Protection — Tank), taken in the order that levels fastest: the fight lab raced three orders to them (stats model's order: 31 s per kill; own tree last: 31 s per kill; own tree first: 32 s per kill). A model of the beta, to check at launch.
 
-**Signature spells:** 73% of the damage at level 60 in the fight lab comes from the spec's core spells (Holy Shield, Seal of Fury, Judgement, melee; this build never casts Consecration, Seal of Righteousness) (the spec's rule: at least 60%; **Holy Shield** cast at level 60).
+**Signature spells:** 73% of the damage at level 60 in the fight lab comes from the spec's core spells (Holy Shield, Seal of Fury, Judgement, melee; this build never casts Consecration, Seal of Righteousness). The spec's rule: at least 60%; **Holy Shield** cast at level 60.
 
 **Leveling as Protection or as Retribution?** This build takes 33 s per kill (level-weighted, 20-60), [Retribution](../leveling/retribution.md) 28 s: Protection is 21% slower. Your first Protection point comes at level 10. Level this way if you want to tank dungeons later on the way; otherwise level as Retribution and switch at 60 (a respec at a class trainer).
 
@@ -94,7 +94,7 @@ One point per level from 10, in this order:
 | 50 | 36 | 31 |
 | 60 | 35 | 31 |
 
-**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
+**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. How much faster depends on the spec: compare the two columns. A "-" marks a build that race has not run (it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
 ## Other builds of this spec
 

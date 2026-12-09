@@ -8,6 +8,7 @@ import functools
 import json
 import pathlib
 import re
+import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 LINKS = HERE / "raidsim" / "gear-links.json"
@@ -380,12 +381,26 @@ def _ah_copper(iid):
 def _pvp_item(iid):
     """An item the simulator's database sells only for PvP: an honor or rank source, or a battleground quartermaster."""
     srcs = (_items().get(iid) or {}).get("sources") or []
-    return any("pvp" in x or (x.get("soldBy") or {}).get("npcName") in BG_SIDE for x in srcs)
+    # (2026-12-09, the Delegator's second read: Theramore Gloves, a Darkspear Islands reputation reward, had been the no-PvP set's
+    # fallback) the list maker's own battleground vendors and reputations count too
+    sys.path.insert(0, str(HERE / "raidsim"))
+    import gear_lists as GLm
+    return any("pvp" in x or (x.get("soldBy") or {}).get("npcName") in set(BG_SIDE) | set(GLm.BG_VENDORS) | set(GLm.HONOR_VENDORS)
+               or (x.get("rep") or {}).get("repFactionId") in GLm.BG_FACTIONS for x in srcs)
 
 
 @functools.lru_cache(maxsize=None)
 def _pvp_ids():
     return frozenset(i for i in _items() if _pvp_item(i))
+
+
+@functools.lru_cache(maxsize=None)
+def _side_ids(side):
+    """Items only `side` ("Alliance" or "Horde") can have: the database's factionRestriction (1 Alliance, 2 Horde) or a reputation source
+    of that side (rep factionId 1 / 2), as gear_lists.faction_of reads them first."""
+    n = 1 if side == "Alliance" else 2
+    return frozenset(i for i, it in _items().items() if it.get("factionRestriction") == n
+                     or any((s.get("rep") or {}).get("factionId") == n for s in it.get("sources") or []))
 
 
 def raced_alt(ctx, row, non_ah=False, exclude=()):
@@ -397,6 +412,9 @@ def raced_alt(ctx, row, non_ah=False, exclude=()):
     cls, spec, key = ctx[:3]
     if str(key).endswith("nopvp"):   # (2026-12-09, the Delegator's read F33: the no-PvP set's runner-up had been a PvP reward)
         exclude = set(exclude) | _pvp_ids()
+    side = next((s for s in ("horde", "alliance") if s in str(key).split("-")), None)
+    if side:   # (2026-12-09, the Delegator's second read: a Horde table offered Theramore Gloves, an Alliance reward) one side's table
+        exclude = set(exclude) | _side_ids("Alliance" if side == "horde" else "Horde")
     # (2026-12-01) the forced passes' own records first: the slot's winner against its raced runner-up (damage: both seeds, the page
     # setting; healers: capacity on 1,000 seeds)
     fr = _forced().get(f"{cls}|{spec}|{key}|{row.get('index')}") or _forced_heal().get(f"{cls}|{spec}|{key}")
@@ -505,6 +523,15 @@ def _alt_text(alt):
     return (f"[{name}]({url})" if url else name) + (f", about {less:.1%} less" if less >= 0.0005 else ", about as good")
 
 
+# (2026-12-09, the second read, item 40) Easy Pre-BiS's one necklace enchant from an easy formula (a vendor's formula, ordinary materials)
+# is Healing Power: +11 healing and +4 spell damage. The casters, Retribution, Protection paladins and Enhancement gain by its spell
+# damage. On the Easy lists of the warrior, the rogue and the melee hunter it is worth 0.02% (Arms 800.59 / 800.44, Combat 938.42 / 938.22,
+# Beast-Survival 907.32 / 907.11 DPS with and without it, seed 1, the same on seed 2; 3,000 fights, a full raid): some spell-damage effect
+# of the simulated character, not traced.
+PHYSICAL_NECK = {"warrior", "rogue", "hunter"}
+PHYSICAL_NECK_NOTE = "worth 0.02% for this spec in the simulator: an optional purchase"
+
+
 def list_rows(rows, ctx=None):
     """A list set's table: Slot | Item | From | Enchant; PvP items and profession-bound crafts marked. `ctx` (class, spec, list key): the
     raced runner-ups (2026-12-01, the audit session's read, findings 10 and 11): a hard row's "otherwise" is the raced runner-up with its
@@ -536,9 +563,14 @@ def list_rows(rows, ctx=None):
             tags += f" *(otherwise {_alt_text(ra2)})*" if ra2 else " *(no raced alternative in the records)*"
         fa = row.get("faction_alt")
         if fa:   # a one-faction item in a set shown as one set: the other side's item (its twin when the stats are the same)
-            tags += f" ({fa['faction']}; {fa['for']}: [{fa['name']}]({fa['url']}){', the same stats' if fa.get('twin') else ''})"
+            if fa.get("twin") and fa.get("name") == row.get("name"):   # (2026-12-09, the second read, item 56: one name on both sides)
+                tags += f" ({fa['faction']}; {fa['for']}: [its own copy]({fa['url']}), the same name and stats)"
+            else:
+                tags += f" ({fa['faction']}; {fa['for']}: [{fa['name']}]({fa['url']}){', the same stats' if fa.get('twin') else ''})"
         e = row.get("enchant")
         ench = ench_text(e, needs=True) if e else "-"
+        if e and e.get("name") == "Enchant Necklace - Healing Power" and ctx and ctx[0] in PHYSICAL_NECK:
+            ench += " *(" + PHYSICAL_NECK_NOTE + ")*"
         o.append(f"| {row['slot']} | [{row['name']}]({row['url']}){tags} | {sw} | {ench} |")
     return o
 
@@ -675,12 +707,16 @@ def lists_section(cls, spec_name, role=None, lacks=None):
         for t in LIST_ORDER:
             if t in d:
                 gap = f" ({d[t] / d['dungeon'] - 1:+.1%} over Easy Pre-BiS)" if t != "dungeon" and "dungeon" in d else ""
-                # (2026-12-09, the Delegator's read D29) a later list that reads lower than the one before it by under 0.2% on both seeds
-                # is the same within the noise: say so, so a player does not read True BiS as losing to True Pre-BiS
+                # (2026-12-09, the Delegator's read D29) a later list that reads lower than the one before it on both seeds, by less than
+                # the 0.5% the pages count as a tie, says so, so a player does not read True BiS as losing to True Pre-BiS
                 prev = LIST_ORDER[LIST_ORDER.index(t) - 1] if LIST_ORDER.index(t) else None
-                if pt and not tank and prev in d and d[t] < d[prev] and all(
-                        abs((pt[t].get(k) or 0) / ((pt[prev].get(k) or 1)) - 1) < 0.002 for k in ("seed1", "seed2")):
-                    gap += f", the same as {LIST_NAME[prev]} within the noise (under 0.2% on both seeds)"
+                # (the second read, items 14 and 47) every such case says so, a tank's too, beyond the tie as well
+                if prev in d and d[t] < d[prev]:
+                    rel = [(pt[t].get(k) or 0) / (pt[prev].get(k) or 1) - 1 for k in ("seed1", "seed2")] if pt and not tank else []
+                    tie = bool(rel) and all(-0.005 < x <= 0 for x in rel)
+                    gap += (f", {1 - d[t] / d[prev]:.1%} below {LIST_NAME[prev]}" + (": inside the 0.5% the pages count as a tie" if tie else "")
+                            + " (both sets were chosen on the earlier simulator version, 03b1a2c, and measured again on the current one, "
+                            "which moved them unevenly; they are made again with the raids' loot)")
                 parts.append(f"{LIST_NAME[t]} {d[t]:.2f}{gap}" if tank else f"{LIST_NAME[t]} {d[t]:.0f}{gap}")
         o += ["**This build in each list's set** (" + ("tank value against the page's reference build, the page setting, 10,000 fights "
               "on two seeds; True Pre-BiS is the page's tank value" if tank else "the page setting, 10,000 fights on two seeds; "
@@ -722,6 +758,10 @@ def lists_section(cls, spec_name, role=None, lacks=None):
                 # rank twin; when that is the set's own item it read "Alliance: Felstriker ... in place of Felstriker")
                 if y.get("twin_name") and y.get("twin_name") == y.get("main_name"):
                     twin = f" ({y['faction']} only; {y['twin_for']}: keep [{y['twin_name']}]({y['twin_url']}))"
+                elif y.get("twin_name") and not _pvp_item(int(re.sub(r"\D", "", y["twin_url"].rsplit("=", 1)[-1]) or 0)):
+                    # (2026-12-09, the Delegator's second read of F32) the other side has no rank item for the slot (a daggers rogue's
+                    # Horde off hand: Heartseeker): say so, so it does not read as rank gear
+                    twin = f" ({y['faction']} only; {y['twin_for']}: no rank item for this slot, so [{y['twin_name']}]({y['twin_url']}))"
                 elif y.get("twin_name"):
                     twin = f" ({y['faction']} only; {y['twin_for']}: [{y['twin_name']}]({y['twin_url']}))"
                 else:
@@ -730,7 +770,8 @@ def lists_section(cls, spec_name, role=None, lacks=None):
                 parts.append(f"{y['slot']}: [{y['name']}]({y['url']}){twin}{was}")
             g = rv.get("gain")
             o += ["**If you have the honor rank** (rank gear is not in the set above; with it allowed"
-                  + (f", {g:+.1%} DPS on the same fights" if g is not None else "") + "): " + "; ".join(parts) + ".", ""]
+                  + (f", {g:+.1%} DPS on the same fights" if g is not None else "")
+                  + (f", measured on {rv['date']} with the simulator of that date" if rv.get("date") else "") + "): " + "; ".join(parts) + ".", ""]
         nk = f"{t}-nopvp"
         if nopvp_shown(L, t):
             d_ = beyond_raid(L, nk, "without PvP rewards") if t == "bis" else None
@@ -749,8 +790,9 @@ def lists_section(cls, spec_name, role=None, lacks=None):
     if cc:
         # (2026-12-01, the audit session's read, finding 4) the second pass at the full budgets ran (2026-11-24 to 11-27; every set is at
         # the full budgets now), so the sentence says what a close call is, not that a pass is to come
-        foot.append(f"{len(cc)} of them {'is a close call' if len(cc) == 1 else 'are close calls'}: when made, the chosen set led the next "
-                    "one by less than 0.2%, inside the simulations' noise, so either is as good.")
+        # (2026-12-09, the second read, item 54) "of them" with no set named before it when no first-pass line precedes
+        foot.append(f"{len(cc)} of the {len(L)} sets here {'is a close call' if len(cc) == 1 else 'are close calls'}: when made, the "
+                    "chosen set led the next one by less than 0.2%, inside the simulations' noise, so either is as good.")
     ns = sorted({r["name"] for k in L for r in L[k]["rows"] if r.get("effect_not_simulated")})
     if ns:
         foot.append("Effects not simulated (the item counts for its stats only): " + ", ".join(ns) + ".")

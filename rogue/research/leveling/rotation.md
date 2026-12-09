@@ -79,7 +79,7 @@ The priority in the player page's words:
 
 Before the fight: Daggers in both hands, **Instant Poison** on both. Stealth up behind the mob at full energy: **Poised** (level 18) makes your opener 10 energy cheaper. **Premeditation** for two free combo points.
 
-1. Open with **Ambush** in short fights; **Garrote** once its bleed outlasts the fight (the fight lab's openers, 2026-12-09: the Subtlety build opens with **Ambush** on about two pulls in three at 18, then mostly with **Garrote**, about four in five at 22-25 and 35 and every pull at 30 and from 40; the Combat-Subtlety build opens with **Ambush** on about three pulls in five at 18, with **Garrote** on about four in five at 24-25, with **Ambush** on almost every pull at 30-33, and with **Garrote** more often again from 39).
+1. Open with **Ambush** in short fights; **Garrote** once its bleed outlasts the fight (how often the fight lab opens with each, level by level, is under Why this rotation).
 2. **Ghostly Strike** whenever it is ready (it also makes you dodge more). With **Dirty Deeds**, follow it with a **Garrote** when none is bleeding and the mob has more than half its health.
 3. **Shank** whenever it is ready (level 24), unless the energy it gives would go over your maximum; with **Boot Knife** also to build combo points.
 4. **Sinister Strike** to build combo points; once you have **Hemorrhage**, it replaces **Sinister Strike**.

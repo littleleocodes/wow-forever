@@ -76,7 +76,7 @@ Positive = the hand draft is slower. The race winner is the fastest build over a
 
 ## Last rebuild
 
-`rebuild.py` ran on 2026-12-09 for warrior (steps race, report; 6 min). Per class:
+`rebuild.py` ran on 2026-12-09 for mage, priest, warlock, hunter, warrior, rogue, paladin, shaman, druid (steps regen; 19 min). Per class:
 
 - **mage**: 1 calibration round(s), converged; race leveling-frost 27.6s
 - **priest**: 1 calibration round(s), converged; race leveling-shadow 24.0s, cand-shadow-r4 24.0s, cand-shadow-r5 24.0s, cand-shadow-r6 24.1s, cand-shadow-r3 24.7s, cand-shadow-hand-2026-09-26 25.4s, cand-shadow-r1 25.5s, cand-shadow-r2 25.5s, cand-shadow-r7 26.0s, cand-shadow-r8 28.5s

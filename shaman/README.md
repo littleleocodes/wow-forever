@@ -1,6 +1,6 @@
 # Shaman
 
-> **2026-11-20:** the raid pages were updated after the play check (what each build presses, checked build by build). The rankings and picks on this page update with the leveling pages on Sunday 2026-11-22; until then the raid pages are newer.
+> **2026-12-09:** the raid and leveling pages were made again on client 1.60.1.71309 (the December re-pin, records of 2026-12-08); the rankings and picks on this page come from the same render.
 
 > Classic's Horde raid healer, with Elemental as a late-game caster and Enhancement as a Windfury support hybrid. Forever
 > gives Elemental Lava Burst and Lightning Overload (and, since client 70425, a reworked Elemental Mastery as its 31-point talent),
@@ -41,7 +41,7 @@ Ranked by time per kill in the fight lab (levels 20-60, higher levels count more
 | 2 | [Elemental](leveling/elemental.md) 🔬 | 26 | +5% | 20 |
 | 3 | [Restoration](leveling/restoration.md) — Leveling into the raid build 🔬 (being checked) | 34 | +35% | 27 |
 
-**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
+**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. How much faster depends on the spec: compare the two columns. A "-" marks a build that race has not run (it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
 ### Raid (group)
 
@@ -74,7 +74,7 @@ Differences under 2-3% are within the simulations' noise and assumptions: treat 
 
 ## Roles and specs
 
-| Spec | Raid role | Classic standing | Forever outlook (beta client build 1.60.1.70753) |
+| Spec | Raid role | Classic standing | Forever outlook (written on beta client build 1.60.1.70753, not yet re-read on 71309) |
 |---|---|---|---|
 | Elemental | Ranged caster DPS | Viable only with AQ40/Naxxramas gear | Lightning Bolt around Flame Shock, with Chain Lightning on groups and when mana is to spare. Lightning Mastery (client 70753: the 31-point talent, taught at level 40) gives 15 seconds of 0.5-second faster Lightning Bolts and Chain Lightning without a cooldown every 3 minutes; Lava Burst was removed on 2026-11-02. The raid pick takes Enhancement's crit and Intellect talents. Spells need 17% hit to never miss a raid boss (client tooltip). |
 | Enhancement | Melee DPS | Windfury/Strength of Earth support build | A real melee spec: a slow two-hander with Windfury Weapon, Stormstrike, instant free Lightning Bolts from 5 Maelstrom Weapon stacks, Fire Nova from your Fire totem and Rage of the Farseer. It runs short of mana. |
@@ -82,7 +82,7 @@ Differences under 2-3% are within the simulations' noise and assumptions: treat 
 
 Hybrids with their own pages: Elemental-Enhancement (raid: Enhancement's melee list with Elemental's Flame Shock, Fire Nova and Elemental Devastation talents; leveling: a Lightning Bolt caster that dips Enhancement for Mental Quickness and Mental Dexterity).
 
-## Forever headline changes (beta client build 1.60.1.70753, snapshot 2026-11-03)
+## Forever headline changes (written on beta client build 1.60.1.70753, not yet re-read on 71309, snapshot 2026-11-03)
 
 Forever's shaman has 50 talents (16 Elemental, 18 Enhancement, 16 Restoration): 12 are new, 5 are Classic talents under a new name, and 8 Classic talents are gone.
 

@@ -2,7 +2,7 @@
 
 The official simulator knows the class books' ranks (sim/core/spelldata/book_ranks.go: Grimoire of Shadow Bolt X, Tome of Frostbolt XI,
 Guide: Serpent Sting IX, Tablet of Flame Shock VI, Handbook of Backstab IX ...), and 45 of our rotation files cast them. In Classic most
-of these books drop in Ruins of Ahn'Qiraj; Forever's raids open on 2026-12-09 with Molten Core and Onyxia.
+of these books drop in Ruins of Ahn'Qiraj; Forever's raids opened on 2026-12-09 with Molten Core and Onyxia.
 
 ASSUMPTION (the audit session's reading, approved with its recommendations; not the user's own words): Forever has no class books yet,
 so every rotation casts the trainer's top rank: the same rule as the gear (what the game has now). The pages say so.

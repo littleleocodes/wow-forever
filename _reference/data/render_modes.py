@@ -365,7 +365,7 @@ def idle_note(cls, b, text, entry=None, spec=None):
     book_ = set(PLB.LG.book(cls))
 
     def pt(t, r):   # (2026-11-23) a raid page names what a boss-dead point does on trash, or that it is a defensive button
-        tu = UTG.trash_use(cls, t) if raid else None
+        tu = UTG.trash_use(cls, t, r) if raid else None   # the build's own rank (the second read, item 33)
         if tu:
             return f"**{t}** ({r}; on trash: {tu})"
         if raid and UTG.raid_utility(cls, t):   # (2026-12-04) raid value the simulator does not play: Dreamstate's Innervate on a healer
@@ -605,9 +605,21 @@ def tier_table(cls, specs, src):
         o = ["**By gear list**: each damage spec's page build in each list's set (DPS in a full raid, the page setting, 10,000 fights on two "
              f"seeds; True Pre-BiS is the number on its page; [every class]({paths.rel(src, RANKINGS)})):", "",
              "| Spec | " + " | ".join(n for _, n in names) + " |", "|---" * (len(names) + 1) + "|"]
+        low = 0
         for spec, t in pts:
-            o.append(f"| [{SM.spec_name(cls, spec)}]({SM.spec_slug(cls, spec)}.md) | "
-                     + " | ".join(f"{t[k]['dps']:.0f}" if (t.get(k) or {}).get("dps") else "-" for k, _ in names) + " |")
+            cells = []
+            for i, (k, _) in enumerate(names):
+                d = (t.get(k) or {}).get("dps")
+                prev = (t.get(names[i - 1][0]) or {}).get("dps") if i else None
+                # (2026-12-09, the Delegator's second read, item 47) a better list that measures lower is marked and explained
+                star = "*" if d and prev and d < prev else ""
+                low = max(low, (1 - d / prev) if star else 0)
+                cells.append(f"{d:.0f}{star}" if d else "-")
+            o.append(f"| [{SM.spec_name(cls, spec)}]({SM.spec_slug(cls, spec)}.md) | " + " | ".join(cells) + " |")
+        if low:
+            o += ["", r"\*" + " Lower than the list before it" + (f" (by {low:.1%} at most)" if low >= 0.0005 else "") + ": both sets were chosen "
+                  "on the earlier simulator version (03b1a2c, client 71037) and measured again on the current one, which moved them unevenly. "
+                  "The lists are made again with the raids' loot."]
         return o + [""]
     rows = [(spec, TIERS[(cls, spec)]) for spec in specs if (cls, spec) in TIERS]
     if not rows:
@@ -1144,8 +1156,10 @@ def pick_checked_lines(cls, b, entry):
         # Subtlety hybrid's Vile Poisons point went to Improved Gouge on 2026-12-08 and the line named only the search of 2026-11-10)
         hand = sorted(m.group(1) for nt in b.get("notes") or [] for m in [re.match(r"(20\d\d-\d\d-\d\d)\b", nt)]
                       if m and m.group(1) > pc[1] and re.search(r"\bmoved?\b", nt))
+        what += " (under that date's simulator and rotation)"
         what += f", then a point moved by hand on {hand[-1]} (the build's notes say why)" if hand else ""
-        return [f"**How this pick was checked:** {what}, under the simulator and rotation of that date; none yet in the current setup "
+        # (2026-12-09, the Delegator's second read, item 9: "under the simulator and rotation of that date" after two dates)
+        return [f"**How this pick was checked:** {what}; no talent search or short check yet in the current setup "
                 f"(since {sd}): one follows in the optimality pass.", ""]
     if not pc:
         return ["**How this pick was checked:** no talent search or short check of its own in this entry's current setup; one follows in "
@@ -1274,8 +1288,10 @@ def lev_sig_lines(cls, spec, top):
             alive = set(rl["core"])
         shown = ", ".join("your pet" if x == "pet" else x for x in rl["core"] if x not in never and x in alive)
         tail = f"; this build never casts {', '.join(never)}" if never else ""
+        # (2026-12-09, the Delegator's second read, item 11) one sentence, not two parentheses back to back
         return [f"**Signature spells:** {share} of the damage at level 60 in the fight lab comes from the spec's core spells ({shown}{tail})"
-                + (f" ({'; '.join(rule)})" if rule else "") + "." + (f" {SIG_COST[(cls, spec)]}" if (cls, spec) in SIG_COST else ""), ""]
+                + (f". {'; '.join(rule)[0].upper()}{'; '.join(rule)[1:]}" if rule else "") + "."
+                + (f" {SIG_COST[(cls, spec)]}" if (cls, spec) in SIG_COST else ""), ""]
     return [f"> **Signature spells: this build fails the check** in the fight lab ({c.get('verdict', '').replace('FAIL: ', '')}). "
             f"{SM.spec_name(cls, spec)} is defined by " + (f"{req} cast in every fight and " if req else "")
             + f"{core} carrying {rl['min_share']:.0%} of the damage at level 60. No leveling build of this spec passes yet; it stays on the "
@@ -1286,8 +1302,10 @@ _FOREVER = {}
 FOREVER_GEAR_NOTE = ("**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level "
                      "(its random-suffix greens such as \"of Frozen Wrath\" included, which the fight lab's standard Classic-style gear leaves "
                      "out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this "
-                     "page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, "
-                     "the same gear for every spec; real gear sits in between.")
+                     "page's numbers. How much faster depends on the spec: compare the two columns. A \"-\" marks a build that race has not run "
+                     "(it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, "
+                     "the same gear for every spec; real gear sits in between.")   # (2026-12-09, the second read, items 51-52: the ranges
+                     # had not matched the tables beside them)
 
 
 def forever_gear(cls, bid):
@@ -1623,17 +1641,26 @@ def variant_best(cls, top, builds, nums):
     return own_var, best, ids
 
 
+# (2026-12-09, the second read, item 36) setups that differ by pet, for the page's words only: the Destruction pick's entry (destro-raid,
+# no variant of its own) plays Incinerate with the Succubus out, and incinerate-raid plays it with the Imp sacrificed; the page had listed
+# "Incinerate" as another setup of an Incinerate build
+OWN_SETUP = {("warlock", "destro-raid"): "Incinerate, Succubus out"}
+SETUP_SHOWN = {("warlock", "Incinerate"): "Incinerate, Imp sacrificed"}
+
+
 def variant_lines(cls, top, builds, nums, src):
     """The "Other setups" lines of variant_best."""
     own_var, best, ids = variant_best(cls, top, builds, nums)
     if not best:
         return []
+    own_var = own_var or OWN_SETUP.get((cls, (nums[0].get(top["id"]) or {}).get("entry")))
     o = ["**Other setups of this spec.** " + (f"This build is the {own_var} setup. " if own_var else "")
          + "The spec's best build for each other setup, in a full raid:", ""]
     for v, (lab, g) in sorted(best.items(), key=lambda kv: -kv[1][1]):
         b = ids[lab]
         # the same form as "Other builds" (2026-10-15 page audit B9), where these builds are no longer listed a second time
-        o.append(f"- {v}: " + (f"this build too ({g:.0f} DPS in a full raid)" if lab == top["id"]
+        o.append(f"- {SETUP_SHOWN.get((cls, v), v) if own_var in OWN_SETUP.values() else v}: "
+                 + (f"this build too ({g:.0f} DPS in a full raid)" if lab == top["id"]
                                else f"{link(cls, b, src)} ({rs.split_of(cls, rs.flat(b))}, {g:.0f} DPS in a full raid)")
                  + f" — {tree_link(cls, b)}")
     return o + [""]
@@ -1890,11 +1917,31 @@ def mode_section(cls, spec, mode, builds, nums, src):
             for s in top["order"]:
                 first.setdefault(s["talent"], int(str(s["levels"]).split("-")[0]))
 
+            import validate_builds as VB
+            ftrees = VB.load_forever()[cls]
+            # tree points at each order row (before it), for which deeper talent a later gate point opens
+            before, run = [], {}
+            for s in top["order"]:
+                before.append(dict(run))
+                run[s["tree"]] = run.get(s["tree"], 0) + int(s["points"])
+
             def mark(s):   # a gate's later points, taken after the talent it opens (2026-12-09, the Delegator's read D26: Shadow's
                 t = idle.get(s["talent"])   # Dark Inspiration at 43-44 read "needed to reach Early Demise", taken at 35)
                 m = re.match(r"tier point: needed to reach (.+)", t or "")
-                if m and first.get(m.group(1), 99) < int(str(s["levels"]).split("-")[0]):
-                    return " (no effect in the fight lab; taken after the talent it opened, because no legal talent that helps was left)"
+                lv = int(str(s["levels"]).split("-")[0])
+                if m and first.get(m.group(1), 99) < lv:
+                    # (2026-12-09, the Delegator's second read) say what the point really opens: the next deeper talent of its tree
+                    # taken later, whose row needs these points; else that the search's order put a point here that does nothing
+                    i = top["order"].index(s)
+                    tal = ftrees.get(s["tree"], {}).get("talents", {})
+                    # a later talent of the tree whose row would be out of reach at its turn without this row's points
+                    opens = next((x["talent"] for j, x in enumerate(top["order"][i + 1:], i + 1) if x["tree"] == s["tree"]
+                                  and before[j].get(s["tree"], 0) - int(s["points"])
+                                  < 5 * tal.get(x["talent"], {}).get("row", 0) <= before[j].get(s["tree"], 0)), None)
+                    if opens:
+                        return f" (tier point: needed to reach {opens})"
+                    return (f" (no effect in the fight lab; it counts toward the tier points for {m.group(1)}, taken at "
+                            f"{first[m.group(1)]}, and the search's order puts it here)")
                 return f" ({t})" if t else ""
             talents += [f"| {s['levels']} | {s['talent']} ({s['tree']})" + mark(s) + f" | {s['points']} |" for s in top["order"]] + [""]
             if any(v.startswith("tier point") for v in idle.values()):   # (2026-11-22, N2: only when a row carries the mark)
@@ -1920,6 +1967,16 @@ def mode_section(cls, spec, mode, builds, nums, src):
             has_it = lambda x: re.sub(r"\*\*([^*]+)\*\* \(if your build has it\)",   # noqa: E731
                                       lambda m: f"**{m.group(1)}**" if m.group(1) in held else m.group(0), x)
             st = dict(st, before=[has_it(x) for x in st["before"]], steps=[has_it(x) for x in st["steps"]])
+            # (2026-12-09, the Delegator's second read of G34) a later clause of a step ("; with **Boot Knife** also ...", "; if it is on
+            # cooldown, **Preparation** resets it") that names a talent the build lacks goes, rather than standing under the banner
+            def drop_lacking(x):
+                parts = x.split("; ")
+                keep = [parts[0]] + [c for c in parts[1:] if not any(n in lacking for n in re.findall(r"\*\*(.+?)\*\*", c))]
+                if len(keep) == len(parts):
+                    return x
+                y = "; ".join(keep)
+                return y if y.endswith((".", ")", ":")) else y.rstrip(",;") + "."
+            st = dict(st, before=[drop_lacking(x) for x in st["before"]], steps=[drop_lacking(x) for x in st["steps"]])
             kept = {m for x in st["before"] + st["steps"] + (st.get("between") or []) for m in re.findall(r"\*\*(.+?)\*\*", x)}
             lacking = [n for n in lacking if n in kept]
             if lacking:
@@ -1984,6 +2041,8 @@ def mode_section(cls, spec, mode, builds, nums, src):
         elif r:
             numbers += ["## The numbers", ""] + pick_checked_lines(cls, top, r.get("entry")) + ["| Setting | DPS |", "|---|---|"]
             nn = (json.load(open(HERE / "raidsim" / "specs.json", encoding="utf-8")).get(cls, {}).get(r["entry"]) or {}).get("numbers_note")
+            if (paths.raidsim_dir(cls) / f"{r['entry']}-page.json").exists():
+                nn = None   # (2026-12-09, the second read, item 9) a note on the entry's standard set: the page's number is in its list set
             if r.get("raid"):
                 numbers.append(f"| Full raid, 3-minute fight (every raid buff and debuff: what this page ranks on) | {r['raid']:.0f} |")
             numbers.append("")
@@ -2083,11 +2142,13 @@ def mode_section(cls, spec, mode, builds, nums, src):
                 for x, n, f in dict.fromkeys(late):
                     t_ = (f"**{x}** at its other ranks: in the last {n:g} seconds of the fight they take over from the rank the list casts "
                           "until then" if x == f else
+                          f"**{x}**: at the very end of the fight, when another **{f}** would no longer land in time" if not n else
                           f"**{x}**: in the last {n:g} seconds of the fight, when there is no time left for another **{f}**")
                     if t_ not in extra:
                         extra.append(t_)
                 extra += twists
-                extra += simple_rotation.advanced(cls, casts, shown, simple_rotation.mcd_window(texts))
+                extra += simple_rotation.advanced(cls, casts, shown, simple_rotation.mcd_window(texts),
+                                                  simple_rotation.mcd_when(cls, texts))
                 if fill:
                     play += ["", f"**{fill}** is your filler: cast it whenever nothing above is ready.", ""]
                 else:
@@ -2099,7 +2160,13 @@ def mode_section(cls, spec, mode, builds, nums, src):
                         # a mana potion is drunk for mana, not with the cooldowns (2026-12-09 page read D24: Enhancement's Major Mana Potion
                         # goes below 80% mana, and the line had told players to save it for the cooldowns)
                         pot = (((r["d"].get("entry") or {}).get("consumables") or {}).get("potId"))
-                        play += ["- Use your trinkets together with your big cooldowns; your potion is a mana potion, for when your mana runs low."
+                        # (2026-12-09, the second read, item 22) when the list drinks it, from its own line: Fire's is the list's top
+                        # line with no condition, "whenever it is ready"
+                        pl = next((t.strip() for t in texts if re.search(r"cast [A-Z][\w ]*Mana Potion\s*$", t.strip())), None)
+                        pm_ = re.match(r"^if mana % (?:≤|<) ([\d.]+)%: cast", pl or "")
+                        when_pot = ("whenever it is ready" if pl and not pl.startswith("if ") else
+                                    f"when your mana is below {float(pm_.group(1)):g}%" if pm_ else "for when your mana runs low")
+                        play += [f"- Use your trinkets together with your big cooldowns; your potion is a mana potion: drink it {when_pot}."
                                  if pot in MANA_POTIONS else "- Use your trinkets and a potion together with your big cooldowns.", ""]
                     else:
                         play += [""]
@@ -2198,7 +2265,9 @@ def mode_section(cls, spec, mode, builds, nums, src):
               and spec in b2["spec"][len("Hybrid "):].split("/") and SM.tree_points(cls, b2).get(spec, 0) >= SM.SPEC_POINTS]
         if mv:
             o += ["## Builds that play as a hybrid", ""]
-            o += [f"- {bname(cls, b2)} ({rs.split_of(cls, rs.flat(b2))}): {SM.SPEC_POINTS}+ points in {spec}, but it plays as the "
+            # (2026-12-09, the second read, item 53) a name that already ends in its split does not print it twice
+            o += [f"- {bname(cls, b2)}" + ("" if bname(cls, b2).endswith(f"({rs.split_of(cls, rs.flat(b2))})") else
+                                            f" ({rs.split_of(cls, rs.flat(b2))})") + f": {SM.SPEC_POINTS}+ points in {spec}, but it plays as the "
                   f"[{SM.spec_name(cls, b2['spec'])}]({SM.spec_slug(cls, b2['spec'])}.md); it is ranked there" for b2 in mv]
             o.append("")
     return o

@@ -194,7 +194,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **If the fight goes wrong:** Below half your health, while the mob has more than 30% of its own: **Evasion**. **Gouge** for a breather.
 
-- **Ambush** needs a dagger in your main hand and you behind the mob. **Improved Ambush** (19) raises its crit chance. The fight lab opens with **Ambush** on most pulls at 18 and on almost every pull at 20; **Garrote** rank 2 (22) makes the bleed bigger, and at 23 it opens with **Garrote** on about four pulls in five.
+- **Ambush** needs a dagger in your main hand and you behind the mob. **Improved Ambush** (19) raises its crit chance. The fight lab opens with **Ambush** on about three pulls in five at 18 and on almost every pull at 20; **Garrote** rank 2 (22) makes the bleed bigger, and at 23-25 it opens with **Garrote** on about four pulls in five.
 - **Poised** (18) makes the opener 10 energy cheaper.
 - **Rupture** (20) is never cast: the points are worth more as **Eviscerate**.
 - **Serrated Blades** (20-22): your attacks ignore part of the mob's armor. **Initiative** (23): your opener may add a second combo point.

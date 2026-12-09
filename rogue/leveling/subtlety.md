@@ -10,7 +10,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 
-**Signature spells:** 80% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Hemorrhage, Ghostly Strike, Eviscerate, Death Mark; this build never casts Ambush) (the spec's rule: at least 60%; **Hemorrhage**, **Death Mark** cast at level 60).
+**Signature spells:** 80% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Hemorrhage, Ghostly Strike, Eviscerate, Death Mark; this build never casts Ambush). The spec's rule: at least 60%; **Hemorrhage**, **Death Mark** cast at level 60.
 
 ## How to play
 
@@ -18,7 +18,7 @@
 
 **In the fight**, top to bottom:
 
-1. Open with **Ambush** in short fights; **Garrote** once its bleed outlasts the fight (the fight lab's openers, 2026-12-09: the Subtlety build opens with **Ambush** on about two pulls in three at 18, then mostly with **Garrote**, about four in five at 22-25 and 35 and every pull at 30 and from 40; the Combat-Subtlety build opens with **Ambush** on about three pulls in five at 18, with **Garrote** on about four in five at 24-25, with **Ambush** on almost every pull at 30-33, and with **Garrote** more often again from 39).
+1. Open with **Ambush** in short fights; **Garrote** once its bleed outlasts the fight (how often the fight lab opens with each, level by level, is under Why this rotation).
 2. **Ghostly Strike** whenever it is ready (it also makes you dodge more). With **Dirty Deeds**, follow it with a **Garrote** when none is bleeding and the mob has more than half its health.
 3. **Shank** whenever it is ready (level 24), unless the energy it gives would go over your maximum; with **Boot Knife** also to build combo points.
 4. **Sinister Strike** to build combo points; once you have **Hemorrhage**, it replaces **Sinister Strike**.
@@ -104,7 +104,7 @@ A talent marked as a tier point does nothing in the fight lab's leveling fights;
 | 50 | 20 | 17 |
 | 60 | 19 | 16 |
 
-**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
+**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. How much faster depends on the spec: compare the two columns. A "-" marks a build that race has not run (it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
 ## Other builds of this spec
 

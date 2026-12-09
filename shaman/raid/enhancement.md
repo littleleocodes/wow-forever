@@ -10,7 +10,7 @@
 
 ## How to play
 
-**Before the pull, then keep up all fight:** **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem**, **Magma Totem**, **Windfury Weapon**.
+**Before the pull, then keep up all fight:** **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem**, **Magma Totem**.
 
 **Then press the first one that is ready**, top to bottom:
 
@@ -25,7 +25,7 @@ Between these, your white swings do the rest.
 **Advanced: your cooldowns and extras.** Once the list above feels easy, add these:
 
 - **Rage of the Farseer**: a cooldown, use it at the start of the fight and again whenever it is ready (about 1 time a fight)
-- Use your trinkets together with your big cooldowns; your potion is a mana potion, for when your mana runs low.
+- Use your trinkets together with your big cooldowns; your potion is a mana potion: drink it for when your mana runs low.
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
@@ -42,7 +42,7 @@ Enhancement is a melee spec that spends mana: your two-hander and **Windfury Wea
 - **Lightning Bolt** only at 5 stacks of **Maelstrom Weapon**: 5 stacks make the bolt instant and free. Waiting for the full stack measured better than casting at 3.
 - **Fire Nova** erupts around your Fire totem, not around you, so keep the totem within 10 yards of the boss. Adding Fire Nova measured about 7% more damage in the rotation search. With **Trial by Fire** it hits 20% harder and its cooldown is 6 seconds (10 without), about 25 casts a fight; when nothing is ready you keep swinging.
 - Your Elemental points: **Elemental Devastation** turns each spell crit into 9% more melee crit chance for 10 seconds, which feeds **Flurry**; **Call of Flame** adds 15% to your Fire spells and totems; **Elemental Focus** makes a damage spell free now and then. The two Restoration points are **Tidal Focus**: 2% more chance to hit.
-- Put **Windfury Weapon** on your two-hander with a sharpening stone or Shadow Oil on top: in Forever an imbue and a stone or oil stack. Its extra attacks are about 13% of your damage, and your point in **Elemental Weapons** makes them 13% stronger. Keep it on: the re-tune of 2026-11-17 measured **Rockbiter Weapon** about 10% worse in a full raid. Press **Rage of the Farseer** (30% attack speed for 25 seconds) at the pull with your trinkets and potion.
+- Put **Windfury Weapon** on your two-hander with a sharpening stone or Shadow Oil on top: in Forever an imbue and a stone or oil stack. Its extra attacks are about 13% of your damage, and your point in **Elemental Weapons** makes them 13% stronger. Keep it on: the re-tune of 2026-11-17 measured **Rockbiter Weapon** about 10% worse in a full raid. Press **Rage of the Farseer** (30% attack speed for 25 seconds) at the pull with your trinkets; your potion is a mana potion, for when your mana runs low.
 
 **Caveats**
 
@@ -68,7 +68,7 @@ Enhancement is a melee spec that spends mana: your two-hander and **Windfury Wea
 
 ## The numbers
 
-**How this pick was checked:** a full search on 2026-11-17, under the simulator and rotation of that date; none yet in the current setup (since 2026-12-08): one follows in the optimality pass.
+**How this pick was checked:** a full search on 2026-11-17 (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-08): one follows in the optimality pass.
 
 | Setting | DPS |
 |---|---|
@@ -76,7 +76,7 @@ Enhancement is a melee spec that spends mana: your two-hander and **Windfury Wea
 
 **Gear: the three lists** (each list's own set for this build, chosen in a full raid in the community simulator; each item opens its Wowhead page):
 
-**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 935; True Pre-BiS 1039 (+11.2% over Easy Pre-BiS); True BiS 1037 (+11.0% over Easy Pre-BiS).
+**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 935; True Pre-BiS 1039 (+11.2% over Easy Pre-BiS); True BiS 1037 (+11.0% over Easy Pre-BiS), 0.2% below True Pre-BiS: inside the 0.5% the pages count as a tie (both sets were chosen on the earlier simulator version, 03b1a2c, and measured again on the current one, which moved them unevenly; they are made again with the raids' loot).
 
 #### Easy Pre-BiS
 
@@ -158,7 +158,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 *Set bonus not simulated: The Five Thunders (5 pieces): an effect the simulator does not play*
 *Currency: 150 Tarnished Undermine Reals.*
 
-**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.8% DPS on the same fights): Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde only; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Unstoppable Force](https://www.wowhead.com/forever/item=19323).
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.8% DPS on the same fights, measured on 2026-11-30 with the simulator of that date): Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde only; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Unstoppable Force](https://www.wowhead.com/forever/item=19323).
 
 **True Pre-BiS without PvP rewards** (the set most players can wear now):
 
@@ -214,7 +214,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 *Set bonus not simulated: The Five Thunders (5 pieces): an effect the simulator does not play*
 *Currency: 150 Tarnished Undermine Reals.*
 
-**If you have the honor rank** (rank gear is not in the set above; with it allowed, +2.0% DPS on the same fights): Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde only; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Unstoppable Force](https://www.wowhead.com/forever/item=19323).
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +2.0% DPS on the same fights, measured on 2026-11-30 with the simulator of that date): Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde only; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Unstoppable Force](https://www.wowhead.com/forever/item=19323).
 
 **True BiS without PvP rewards** (the set most players can wear now):
 
@@ -261,5 +261,5 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Sp
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*
 
-*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
+*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The raids opened on 2026-12-09, after these lists; the lists are made again with their loot.*
 

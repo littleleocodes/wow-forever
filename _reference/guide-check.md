@@ -61,14 +61,14 @@ Leveling steps that name a spell the tuned rules never cast (0; `fightlab/rotati
 | priest | Hybrid Discipline/Shadow | leveling | 2026-11-15 | leveling:discipline-leveling 5fd49f4613a7, leveling:holy-leveling 4eaaffdacec0, leveling:shadow-dps c9b73fc5178c |
 | priest | Hybrid Holy/Shadow | leveling | 2026-11-15 | leveling:discipline-leveling 5fd49f4613a7, leveling:holy-leveling 4eaaffdacec0, leveling:shadow-dps c9b73fc5178c |
 | rogue | Combat | raid | 2026-12-09 | combat-daggers-raid fddaac01bc75, combat-swords-raid 2624060b6d0f |
-| rogue | Combat | leveling | 2026-11-15 | leveling:combat-daggers-raid 5d52a58e63af, leveling:combat-swords-raid 8fe993c1421f, leveling:subtlety-leveling e061c9508279 |
+| rogue | Combat | leveling | 2026-11-15 | leveling:combat-daggers-raid 5d52a58e63af, leveling:combat-swords-raid 8fe993c1421f, leveling:subtlety-leveling 7810e53248a7 |
 | rogue | Assassination | raid | 2026-12-09 | assassination-raid e1f459e750a1 |
-| rogue | Assassination | leveling | 2026-12-09 | leveling:combat-daggers-raid 5d52a58e63af, leveling:combat-swords-raid 8fe993c1421f, leveling:subtlety-leveling e061c9508279 |
+| rogue | Assassination | leveling | 2026-12-09 | leveling:combat-daggers-raid 5d52a58e63af, leveling:combat-swords-raid 8fe993c1421f, leveling:subtlety-leveling 7810e53248a7 |
 | rogue | Subtlety | raid | 2026-12-09 | subtlety-raid b3a52a0b7ae1 |
-| rogue | Subtlety | leveling | 2026-12-09 | leveling:combat-daggers-raid 5d52a58e63af, leveling:combat-swords-raid 8fe993c1421f, leveling:subtlety-leveling e061c9508279 |
-| rogue | Hybrid Assassination/Combat | leveling | 2026-12-09 | leveling:combat-daggers-raid 5d52a58e63af, leveling:combat-swords-raid 8fe993c1421f, leveling:subtlety-leveling e061c9508279 |
+| rogue | Subtlety | leveling | 2026-12-09 | leveling:combat-daggers-raid 5d52a58e63af, leveling:combat-swords-raid 8fe993c1421f, leveling:subtlety-leveling 7810e53248a7 |
+| rogue | Hybrid Assassination/Combat | leveling | 2026-12-09 | leveling:combat-daggers-raid 5d52a58e63af, leveling:combat-swords-raid 8fe993c1421f, leveling:subtlety-leveling 7810e53248a7 |
 | rogue | Hybrid Assassination/Combat | raid | 2026-12-09 | assassination-raid e1f459e750a1, combat-daggers-raid fddaac01bc75, combat-swords-raid 2624060b6d0f |
-| rogue | Hybrid Combat/Subtlety | leveling | 2026-12-09 | leveling:combat-daggers-raid 5d52a58e63af, leveling:combat-swords-raid 8fe993c1421f, leveling:subtlety-leveling e061c9508279 |
+| rogue | Hybrid Combat/Subtlety | leveling | 2026-12-09 | leveling:combat-daggers-raid 5d52a58e63af, leveling:combat-swords-raid 8fe993c1421f, leveling:subtlety-leveling 7810e53248a7 |
 | rogue | Hybrid Assassination/Subtlety | raid | 2026-12-09 | assassination-raid e1f459e750a1, subtlety-raid b3a52a0b7ae1 |
 | shaman | Elemental | raid | 2026-12-09 | elemental-dps 37a8d695994c, stormcaller-dps c1614c103cf9 |
 | shaman | Elemental | leveling | 2026-10-22 | leveling:elemental-dps 6b3c67b207c5, leveling:enhancement-dps e7c9e04e7e05 |

@@ -10,7 +10,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 
-**Signature spells:** 97% of the damage at level 60 in the fight lab comes from the spec's core spells (Wrath, Starfire, Moonfire; this build never casts Insect Swarm) (the spec's rule: at least 70%; **Starfire**, **Moonfire** cast at level 60).
+**Signature spells:** 97% of the damage at level 60 in the fight lab comes from the spec's core spells (Wrath, Starfire, Moonfire; this build never casts Insect Swarm). The spec's rule: at least 70%; **Starfire**, **Moonfire** cast at level 60.
 
 ## How to play
 
@@ -49,7 +49,7 @@ From 20 to 31 **Starfire** is your nuke whenever you can afford it, with **Moonf
 
 **When to change it**
 
-- When the mob is nearly dead, finish it with an instant **Moonfire** or a quick **Wrath** rather than a **Starfire** it will not live through: the fight lab does exactly that.
+- When the mob is nearly dead, finish it with a quick **Wrath** rather than a **Starfire** it will not live through: the fight lab does that, and puts no new **Moonfire** on a mob below about a third of its health.
 
 ## Talents while leveling
 

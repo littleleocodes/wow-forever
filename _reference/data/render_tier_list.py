@@ -20,6 +20,7 @@ import sys
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
+import paths  # noqa: E402
 import render_modes as RM  # noqa: E402
 import render_rotations as rr  # noqa: E402
 import render_start_here as rs  # noqa: E402
@@ -163,9 +164,10 @@ def main():
           f"DPS in a full raid: a 3-minute fight against a raid boss with every raid buff and debuff up, phase-1 gear from one item pool for "
           f"every spec, {racial_text(srows)}. The community's combat simulator ({simtext}) with this project's patches and "
           "tuned rotations: a model of the beta, not a measurement in the game. Patches that move whole classes (from Forever's client and "
-          "community numbers, `_reference/data/raidsim/patches/README.md`): hunter pets scale with the hunter's gear (a Beast Mastery build "
-          "+8.5%), warlock demons with the warlock's (+3.6-4.2%), pets hit with a 2.0 s base (+3.0-3.9% for hunters with a pet); the boss is "
-          "an Elemental, which hunters' Improved Tracking counts (+5%). Pet scaling is the largest difference from MythicSim's tier list "
+          "community numbers, `_reference/data/raidsim/patches/README.md`): hunter pets scale with the hunter's gear and warlock demons with "
+          "the warlock's (Forever's client numbers), and a pet's swing follows the official simulator's own rule since 2026-11-19. The boss "
+          "is a Beast (a creature type no worn item names, so no item's bonus against a type counts; the page runs of 2026-12-08), which "
+          "hunters' Track Beasts and Improved Tracking count. Pet scaling is the largest difference from MythicSim's tier list "
           "(its engine gives pets nothing from the hunter; [our comparison](_reference/mythicsim-comparison.md)), which also ranks in "
           "dungeon gear without trinkets.", ""]
     o += tiers(dps, "Full raid DPS", lambda v: f"{v:.0f}") + [""]
@@ -187,6 +189,12 @@ def main():
           "| Spec | Build | Threat per second | Damage taken per second | Tank value (own class's hand draft = 1.00) |", "|---|---|---|---|---|"]
     for cls, spec, b, r in sorted(tank):
         th, dt = r["row"].get("threat"), r["row"].get("dtps")
+        # (2026-12-09, the Delegator's second read, item 1) the page's own numbers: its page record (True Pre-BiS tank set, seed 1),
+        # as the tank pages print them; the environments row was the old standard set
+        pr = json.loads((paths.raidsim_dir(cls) / f"{r['entry']}-page.json").read_text(encoding="utf-8")) if (paths.raidsim_dir(cls) / f"{r['entry']}-page.json").exists() else {}
+        s1 = next(((x.get("value") or {}).get("seed1") or {} for x in pr.get("results") or [] if x.get("label") == b["id"]), {})
+        if s1.get("threat") and s1.get("dtps"):
+            th, dt = s1["threat"], s1["dtps"]
         o.append(f"| {name(cls, spec, b)} | {rs.split_of(cls, rs.flat(b))} | {th:.0f} | {dt:.0f} | {r.get('value') or 0:.2f} |"
                  if th and dt else f"| {name(cls, spec, b)} | {rs.split_of(cls, rs.flat(b))} | - | - | {r.get('value') or 0:.2f} |")
     o += [""] + race_lines([(v, cls, spec, b, r) for cls, spec, b, r, h in P for v in [r.get("group")]

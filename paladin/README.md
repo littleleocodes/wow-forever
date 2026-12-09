@@ -1,6 +1,6 @@
 # Paladin
 
-> **2026-11-20:** the raid pages were updated after the play check (what each build presses, checked build by build). The rankings and picks on this page update with the leveling pages on Sunday 2026-11-22; until then the raid pages are newer.
+> **2026-12-09:** the raid and leveling pages were made again on client 1.60.1.71309 (the December re-pin, records of 2026-12-08); the rankings and picks on this page come from the same render.
 
 > Classic: the Alliance raid healer (Holy, with Protection and Retribution dips for raid blessings); Retribution and Protection were
 > dungeon and PvP specs. Forever makes Kings and Consecration baseline, gives Retribution stored seals (Unsealed Wrath, called Twist of Light until build 70753), gives
@@ -43,7 +43,7 @@ Ranked by time per kill in the fight lab (levels 20-60, higher levels count more
 | 4 | [Holy](leveling/holy.md) — Leveling into the raid build 🔬 | 33 | +23% | 25 |
 | 5 | [Protection](leveling/protection.md) — Leveling into the raid build 🔬 | 33 | +24% | 28 |
 
-**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
+**In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. How much faster depends on the spec: compare the two columns. A "-" marks a build that race has not run (it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
 ### Raid (group)
 
@@ -78,7 +78,7 @@ Differences under 2-3% are within the simulations' noise and assumptions: treat 
 
 ## Roles and specs
 
-| Spec | Raid role | Classic standing | Forever outlook (beta client build 1.60.1.70753; speeds and rankings: see Which spec is best? above) |
+| Spec | Raid role | Classic standing | Forever outlook (written on beta client build 1.60.1.70753, not yet re-read on 71309; speeds and rankings: see Which spec is best? above) |
 |---|---|---|---|
 | Holy | Raid healer | The paladin raid role | Holy Light on the tank and Flash of Light on the raid, with Illumination, Reverence and Holy Power (a bigger critical healing bonus) for mana and crits. The current talents are on [the Holy raid page](raid/holy.md). Light's Vigil is a new Forever healing tool. The slowest paladin leveler in the fight lab. |
 | Protection | Tank | Dungeon AoE tank; no taunt | A full tank tree: Holy Shield (30% block, 4 charges), Templar's Bulwark (an absorb as large as your health), Iron Creed (Holy Strike threat and less damage taken), Swift Judgement (a second Judgement every minute) and Improved Righteous Fury as 4% less damage taken a rank (12% at 3, client 1.60.1.71309); Seal of Fury's judgement taunts for 4 seconds. |
@@ -86,7 +86,7 @@ Differences under 2-3% are within the simulations' noise and assumptions: treat 
 
 Hybrids with their own pages: Shockadin and Prot-Ret in raid (Prot-Ret also in leveling), and a Holy/Protection hybrid in leveling; the grids above show how each ranks.
 
-## Forever headline changes (beta client build 1.60.1.70753)
+## Forever headline changes (written on beta client build 1.60.1.70753, not yet re-read on 71309)
 
 Forever's paladin has 51 talents (17 Holy, 17 Protection, 17 Retribution): 21 are new, 30 carry over from Classic (22 with changed text, 5 moved, 3 unchanged), and 13 Classic talents are gone.
 

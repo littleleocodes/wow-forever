@@ -191,7 +191,7 @@ def check_keys(tree, cls, g, out):
     p = f"{cls}/leveling/keybinds.md"
     if not tree.exists(p) or not g.get("keys"):
         return
-    rows, suffix = {}, ""
+    rows, lines, suffix = {}, {}, ""
     bar = False
     for line in tree.text(p).splitlines():
         if line.startswith("## "):
@@ -202,6 +202,7 @@ def check_keys(tree, cls, g, out):
             for k in re.split(r", ", m.group(1)):
                 k = re.sub(r" \(.*side button\)", "", k).strip()
                 rows[k + suffix if not k.startswith("Shift") else k] = m.group(2)
+                lines[k + suffix if not k.startswith("Shift") else k] = line
     for k in LG.key_slots(g["keys"]):
         key = k["key"]
         if key not in rows:
@@ -209,7 +210,10 @@ def check_keys(tree, cls, g, out):
         have = rows[key]
         binds = sorted(k["binds"], key=lambda b: b["from"])
         if not binds:
-            if have.strip() and not have.strip().startswith("Free"):
+            # (2026-12-09) a page built on another build of the class says in the row that the guide's build leaves the key free
+            # (the mage page, built on Arcane-Frost: "Free with the Frost build")
+            free_here = re.search(r"Free with the " + re.escape(str(g.get("spec") or "")) + r" build", lines.get(key, ""))
+            if have.strip() and not have.strip().startswith("Free") and not free_here:
                 out.append(("keys", cls, f"{key}: free in the guide, `{have[:50]}` on the keybinds page"))
             continue
         last = binds[-1].get("spell") or binds[-1].get("text")
@@ -256,6 +260,13 @@ def check_steps(tree, cls, pages, out):
     allowed = {x for v in steps.values() for k in ("before", "steps", "between") for x in v.get(k) or []}
     # render_modes drops "(if your build has it)" after a talent the page's build takes (2026-12-09, the Delegator's read G34)
     allowed |= {re.sub(r"(\*\*[^*]+\*\*) \(if your build has it\)", r"\1", x) for x in allowed}
+    # and drops a step's later clauses that name a talent the build lacks (2026-12-09, the second read of G34)
+    import itertools
+    for x in list(allowed):
+        parts = x.split("; ")
+        for keep in itertools.product((True, False), repeat=min(len(parts) - 1, 6)):
+            y = "; ".join([parts[0]] + [c for c, k in zip(parts[1:], keep) if k])
+            allowed.add(y if y.endswith((".", ")", ":")) else y.rstrip(",;") + ".")
     for p in pages:
         if "/leveling/" not in p or p.endswith(("README.md", "keybinds.md", "-by-level.md")):
             continue

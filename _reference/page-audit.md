@@ -319,3 +319,31 @@ Tool: `page_lint.py` (report `_reference/page-lint.md`; CLAUDE.md "Page audit").
 | R33 | H43: the hybrid's "full search on 2026-11-10" after a hand move on 2026-12-08 | **fixed 2026-12-09** (render_modes names a later hand move from the build's notes) |
 | R34 | H44: the class READMEs' hand parts (hunter, rogue) | **fixed 2026-12-09** |
 | R35 | Found on the way: our Hunter's Mark patch makes every hunter's own mark +60 where 71309 gives rank 4 +90 | **noted 2026-12-09, fix open (stage D's first item)**: the Delegator's ruling, push with a note. Measured once (deep-runs/r1209/mark_size_1209.py: +30 ranged attack power, the page setting, 10,000 fights, seed 1): ranged picks 0.7% low, melee 0.2%; Marksmanship (about 1001) would pass Survival (about 997). The note is on the five hunter raid pages, hunter/README.md, hunter/raid/README.md and the tier list (page-texts.json class_notes, r1209/mark_note_1209.py); no pick re-decided from it |
+
+## S. The second reader's page read (2026-12-09, 57 items at a30612ad; deep-runs/r1209/page-read-2-1209.md)
+
+The Delegator's rule: every item fixed or logged here with a status before the push. Items 1-13, 17-33, 35-37, 47, 49-56 are fixed in the
+sources (the status table sent to the Delegator lists each); the rest:
+
+| # | Item | Status |
+|---|---|---|
+| S14 | 14: Feral True BiS 1.96 below True Pre-BiS 1.99 with no word | **fixed 2026-12-09** (gear_tables: a later list lower than the one before says by how much and why, tanks too; render_modes marks the cell with * and a note) |
+| S15 | 15: the bear lists mix Horde quest rewards with Alliance reputation items; Legionnaire's Band named with the Horde vendor only | open: the tank sets were made before the faction guard (2026-11-23) and are not one faction's; the gear re-make with the raids' loot makes them per faction (tank_gear.py), as the damage lists are |
+| S16 | 16: Protection warrior's sets mix Theramore (Alliance) and Kelm Hargunth (Horde) items; Legionnaire's Band | open: as S15 |
+| S34 | 34: the bear's Tanking section has no talent table and no rotation list | open: the tank section is render_modes' tank block for a second role on a damage page; a rotation list for it needs the bear entry's raid rotation through simple_rotation (the Protection pages have it); the next render after the push |
+| S38 | 38: the Frostfire leveling note gives an order and no rotation | open: Frostfire has no leveling rotation of its own (fightlab extra report `frostfire-leveling` only); the note says to play it as Fire's page; a sentence pointing there is the fix |
+| S39 | 39: True BiS summaries leave out the raid rewards their tables hold; "otherwise" names items outside True Pre-BiS | open: gear_tables' "It differs in" line compares the item lists as made, before the raid-reward slots were added on 2026-12-09; the next render computes it from the rows; the "otherwise" item is the slot's raced runner-up, which may be any list's item: its wording should say so |
+| S40 | 40: Healing Power necklace enchant on damage and tank Easy lists | **answered 2026-12-09, not a data slip**: Easy Pre-BiS's only necklace enchant from an easy formula (a vendor's formula, ordinary materials; Spell Power's is vendor-only) is Healing Power, +11 healing and +4 spell damage. Casters, Retribution, Protection paladins and Enhancement gain by the spell damage; the warrior, rogue and melee hunter gain 0.02% on both seeds (scratchpad neck_check: Arms 800.59/800.44, Combat 938.42/938.22, Beast-Survival 907.32/907.11, seed 1, 3,000 fights, a full raid), not traced; their tables mark it optional (gear_tables.PHYSICAL_NECK) |
+| S41 | 41: Sublime Wristguards (5.9% a run) in Easy Pre-BiS, whose rule says one run in twelve | open: the Easy rule counts named-mob drops at 5% or more (gear_tiers.DUNGEONS); the list description's "one run in twelve" (8.3%) is the wrong figure for it; fix the description to "one run in twenty", or the rule; the Delegator's call |
+| S42 | 42: "Tier 0.5 chain" on items that are not Tier 0.5 (Protection paladin, Protection warrior) | open: item-sources.json's From for those ids takes the chain's tag from a shared source row; a data fix in the sources table, next render |
+| S43 | 43: Maiden's Circle with no source (Smite) | open: the simulator's database lists none; item-sources.json lacks the Classic dump's quest reward link; data fix |
+| S44 | 44: tank values printed as a bare "1" (Protection paladin's simulator Default) | open: the tank value is relative to the page's own build (1 by definition); the line should print threat and damage taken; render_modes' preset line for tanks |
+| S45 | 45: Destiny about 280 gold against about 285 gold | open: two auction snapshots (the From column, the consumables' total); one source for both in the next render |
+| S46 | 46: Arcane's Easy waist note names Dustfeather Sash, the table Highlander's Cloth Girdle | open: the note is the faction alternative line (Highlander's is Alliance); it should say "Horde: Dustfeather Sash"; gear_tables faction wording |
+| S48 | 48: the tier list's Race table holds 26 of 31 damage specs | open: the race was run on 2026-11-13 (the fight lab's race of picks); specs picked since have no row; the table should say so as the class tables do (render_tier_list) |
+| S57 | 57: Discipline's Power in Light 1 and Holy Precision 1 with no line saying why | open: both are tier points for Discipline's deeper talents in the healer lab's build; zero_talents lists healer builds only from the healer filler pass, which has not run on 71309; the next healer filler pass |
+
+Pages no person has read yet (the Delegator's list): shockadin, prot-ret, elemental-enhancement, arcane-frost, the Frostfire raid page,
+shadow-bolt-hybrid, most by-level guides, the gear tables row by row.
+
+The gold-recipes list for Arcea (deep-runs/arcea-gold-recipes-1207.md): kept as a file, not on the page (user, 2026-12-09).

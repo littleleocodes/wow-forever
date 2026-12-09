@@ -221,6 +221,24 @@ def named_shares(shares):
     return out
 
 
+def prepull_items(apl):
+    """[(time, action)] of the pre-pull list, a group reference replaced by its group's actions at the reference's time (2026-12-09, the
+    Delegator's second read, item 13: the hunter's "at -24s: groupReference")."""
+    groups = {g.get("name"): g.get("actions") or [] for g in apl.get("groups") or []}
+    out = []
+    for p in apl.get("prepullActions") or []:
+        if p.get("hide"):
+            continue
+        at = p.get("doAtValue", {}).get("const", {}).get("val")
+        a = p.get("action", {})
+        ref = a.get("groupReference")
+        if ref and ref.get("groupName") in groups:
+            out += [(at, (x.get("action") or {})) for x in groups[ref["groupName"]] if not x.get("hide")]
+        else:
+            out.append((at, a))
+    return out
+
+
 def expand_groups(apl, depth=4):
     """The priority list with every group reference replaced by the group's actions, each under the reference's condition and its own
     (2026-11-20: the official simulator's rotations keep core spells in groups: Destruction's "Single Target DoT Logic" holds Corruption
@@ -345,7 +363,7 @@ def spec_data(cls, spec, setting="dummy"):
               "kind": next(iter(k for k in it.get("action", {}) if k != "condition"), ""),
               "never": pm.const_value(it.get("action", {}).get("condition"), defs) is False}
              for it in expand_groups(apl)]
-    pre = [(p.get("doAtValue", {}).get("const", {}).get("val"), pm.action(p.get("action", {}), N)) for p in apl.get("prepullActions") or []]
+    pre = [(at, pm.action(a, N)) for at, a in prepull_items(apl)]
     grant = talent_of_spell(cls, entry)
     dur = float(rep["sim"].get("duration") or 120.0)
     tank = any(x.get("value") is not None for x in rep["results"])
@@ -590,6 +608,14 @@ def raid_rotation_page(cls):
          "builds; builds that cast the same lines share a table. A line's condition reads left to right (spell names from the simulator's "
          "database). The leveling priority the fight lab plays is on the [leveling rotation page](../leveling/rotation.md). Models of the beta, "
          "not measurements. Do not hand-edit.", ""]
+    # (2026-12-09, the Delegator's second read, item 13) the runs behind the casts may predate the pin the rotation files are read under
+    runs = [_json(paths.raidsim_dir(cls) / f"{sp}.json") or {} for sp, _ in raid_specs(cls)]
+    old = sorted({((r.get("sim") or {}).get("commit") or "?")[:7] for r in runs if r.get("sim")} - {SI.pin()})
+    if old:
+        dates = sorted({r.get("date") for r in runs if r.get("sim") and (r["sim"].get("commit") or "?")[:7] in old and r.get("date")})
+        o += [f"> The priority lists are the rotation files as they are now (the simulator pinned at {SI.pin()}); the casts per minute and the "
+              f"rankings in the tables come from the training-dummy races named above ({', '.join(dates)}), which were not repeated after the "
+              "re-pin: the player pages' full-raid numbers are the current ones.", ""]
     n = 0
     for spec, entry in raid_specs(cls):
         d = spec_data(cls, spec)
@@ -615,7 +641,7 @@ def raid_rotation_page(cls):
             N = names()
             ra = json.load(open(raid_apl, encoding="utf-8"))
             o += ["The raid rotation (a fully buffed raid: Blessing of Wisdom and Mana Spring change what mana is worth), top priority first:", ""]
-            o += [f"{i}. {pm.action(it.get('action', {}), N)}" for i, it in enumerate([x for x in ra.get("priorityList", []) if not x.get("hide")], start=1)] + [""]
+            o += [f"{i}. {pm.action(it.get('action', {}), N)}" for i, it in enumerate(expand_groups(ra), start=1)] + [""]   # groups inlined (2026-12-09, item 13)
             o += ["The tables below are the training-dummy rotation, filtered per build:", ""]
         for k, rows in _groups(d):
             o += [f"### " + ", ".join(label_md(cls, r["label"], page) + f" ({r['by']}, {r['dps']:.0f} DPS)" for r in rows), ""]

@@ -513,7 +513,8 @@ def _parse(cls, t):
     # Pain, "(cast time of Incinerate + spellTravelTime) > time left in the fight", had read as a plain line above Incinerate)
     lf = re.fullmatch(r"\(?cast time of (.+?)(?: \+ spellTravelTime)?\)? (?:>|≥) time left in the fight", whole)
     if lf:   # named for the spell whose cast would not land (2026-11-21, B11: Death Coil said "another Wrack"; it is a Shadow Bolt)
-        return ([sp], f"LATE:3:{lf.group(1)}", swing)
+        # (2026-12-09, the second read, item 25) the window is that spell's cast time, which talents change: no fixed "3 seconds"
+        return ([sp], f"LATE:0:{lf.group(1)}", swing)
     lm = re.fullmatch(r"time left in the fight (?:≤|<) ([\d.]+)s?", whole)
     if lm:
         left = float(lm.group(1))
@@ -591,6 +592,9 @@ def moving_line():
     return f"**Out of melee:** {b(rest)} only while you are out of melee range (on the way back in)."
 
 
+CUT = {}   # spell -> its simple line, for lines the eight-line limit cut (simplify fills it, advanced reads it)
+
+
 def simplify(cls, texts, late=None, extras=None):
     """(keep up all fight, the priority list) for a build's used rotation lines (the translated APL texts, in priority order).
     A line after an always-ready spell cast only while some seconds of the fight are left (the Frost raid rotation's Frostbolt while 3+
@@ -598,9 +602,13 @@ def simplify(cls, texts, late=None, extras=None):
     it goes to `late` as (spell, seconds, the filler). Seal twisting goes to `extras` as plain lines. A line cast only out of melee range
     goes to MOVING (moving_line() words it)."""
     MOVING.clear()
+    CUT.clear()
     STEP_OUT[0] = None
     parsed = []
     for t in texts:
+        # (2026-12-09, the second read, item 27) "two or more targets, or <a single-target rule>": the one-boss part stays (Elemental's
+        # Chain Lightning had been dropped with the multi-target lines and shown only as "part of the rotation")
+        t = re.sub(r"^if \(number of targets (?:≥|>) ?[2-9] or (.+)\): (cast .+)$", r"if \1: \2", t.strip())
         # a line for two or more targets never fires in the pages' one-boss fight (2026-11-20: the official cat rotation's cleave lines
         # come first, so the cat's list had been read from its 2-target conditions and the single-target lines dropped as repeats)
         if re.search(r"number of targets (?:=|≥|>) ?[2-9]", t) and not re.search(r"not \(number of targets = [2-9]", t):
@@ -679,6 +687,11 @@ def simplify(cls, texts, late=None, extras=None):
         else:
             merged.append(txt)
     out = merged
+    # (2026-12-09, the Delegator's read A4) the melee hunter's sting goes on only on a step out: the kept-up line says so, so it does not
+    # read against "never step out only to shoot"
+    if "Serpent Sting" in MOVING:
+        out = [x + " (**Serpent Sting** only when you step out for it: see Out of melee, below)"
+               if "**Serpent Sting**" in x and re.search(r": keep (?:it|them) on the target$", x) else x for x in out]
     # the filler always ends the list: the last line of an always-ready damage spell with no condition (never a mana tool: a
     # warlock's closing Life Tap is the out-of-mana fallback), in place of the eighth line when the list is longer
     fill_ln = next((txt for sp, txt, sw, fl in reversed(parsed if closed_at is None else parsed[:closed_at + 1])
@@ -688,6 +701,10 @@ def simplify(cls, texts, late=None, extras=None):
         out.append(fill_ln)   # dropped above as a plain fallback after a conditioned copy (Demonology's Shadow Bolt): the filler stays
     if len(out) > LIMIT:
         head = [x for x in out if x != fill_ln][: LIMIT - (1 if fill_ln in out else 0)]
+        for x in out:   # (the second read, item 28) a line the limit cuts keeps its wording for the Advanced list
+            if x not in head and x != fill_ln:
+                for nm in re.findall(r"\*\*(.+?)\*\*", x)[:1]:
+                    CUT.setdefault(nm, x)
         out = head + ([fill_ln] if fill_ln in out else [])
     if extras is not None:
         for (a, b), w in twists.items():
@@ -735,6 +752,19 @@ def pre_pull(cls, pre, held=None):
     return [n for n in dict.fromkeys(names) if n in ok and n not in RACIAL and (held is None or n not in tal or n in held)]
 
 
+def mcd_when(cls, texts):
+    """The words for a condition on the rotation's "use every other cooldown" line that is no end-of-fight window ("when the target has
+    exactly 5 stacks of Fire Vulnerability", "when Missile Barrage is active or Arcane Wrath is ready"), else None (2026-12-09, the
+    second read, items 22-23: Combustion and Arcane Power had read "at the start of the fight")."""
+    for t in texts:
+        m = re.match(r"^if (.+): use every other cooldown", t.strip(), re.I)
+        if m and not re.match(r"time left in the fight", m.group(1)):
+            x = _parse(cls, f"if {m.group(1)}: cast Combustion")
+            if x and " when " in x[1]:
+                return "when " + x[1].split(" when ", 1)[1]
+    return None
+
+
 def mcd_window(texts):
     """Seconds before the end of the fight in which the rotation fires its other cooldowns ("if time left in the fight ≤ 45s: use every
     other cooldown when ready": Fury's Recklessness and trinkets wait for the last 45 seconds), else None."""
@@ -748,7 +778,12 @@ def mcd_window(texts):
 # what to say for a cooldown whose use the generic line gets wrong
 ADV_TEXT = {"Preparation": "once a fight, right after **Vanish**: it finishes the cooldown on your other rogue abilities, so you can Vanish again",
             "Swift Judgement": "whenever it is ready: it finishes the cooldown on **Judgement** and makes the next one free, so judge again at once",
-            "Readiness": "once a fight, right after your other cooldowns: it finishes their cooldowns"}
+            "Readiness": "once a fight, right after your other cooldowns: it finishes their cooldowns",
+            # (2026-12-09, the second read, item 26) a 5-minute curse the list puts up first, once a fight
+            "Curse of the Elements": "first thing in the fight, once: it lasts 5 minutes (the simulated raid leaves this curse to you)",
+            # (2026-12-09, the second read, item 7) no seal to keep up: one cast before the pull, for the first Judgement
+            "Seal of the Crusader": "once, just before the pull, when your raid assigns you its judgement (the simulated raid does): "
+                                    "your first **Judgement** puts it on the boss, then your seals go as the list says"}
 
 
 def _often(n):
@@ -756,7 +791,7 @@ def _often(n):
     return f"in about {round(n * 10)} of 10 fights" if n >= 0.095 else f"in about 1 of {max(11, round(1 / max(n, 1e-6)))} fights"
 
 
-def advanced(cls, casts, shown, window=None):
+def advanced(cls, casts, shown, window=None, cond=None):
     """The advanced extras: the class's own spells a build casts in the simulator that the simple list leaves out (cooldowns such as
     Presence of Mind, Bestial Wrath, Death Wish, mana tools such as Evocation), with how often per fight. `casts` is the report's casts
     per fight for the build; `shown` the spells already in the simple list; `window` the rotation's end-of-fight cooldown window
@@ -771,7 +806,11 @@ def advanced(cls, casts, shown, window=None):
         if sp in ADV_TEXT:
             out.append(f"**{sp}**: {ADV_TEXT[sp]}")
         elif sp.startswith("Track ") and n < 2:   # a tracking is turned on once, not a cooldown (2026-12-09, the Delegator's read G35)
-            out.append(f"**{sp}**: turn it on before the pull, for the boss's creature type; it stays on")
+            # (the second read, item 6) it adds damage only through Improved Tracking: left out for a build without the talent
+            if "Improved Tracking" not in LACKING:
+                kind = sp[len("Track "):].rstrip("s")
+                out.append(f"**{sp}**: turn it on before the pull when the target is a {kind} (the simulator's target is one); it "
+                           f"stays on, and **Improved Tracking** adds its damage bonus against that type")
         elif sp in EMERGENCY:
             out.append(f"**{sp}**: {EMERGENCY[sp]}")
         elif is_self(sp):   # an aura, a seal or a form is no cooldown (2026-11-08 full page read S1: "Retribution Aura: a cooldown")
@@ -781,12 +820,16 @@ def advanced(cls, casts, shown, window=None):
         elif sp in MANA_TOOLS:
             out.append(f"**{sp}**: when you run out of mana (needed " + _often(n) + ")" if n < 0.95 else
                        f"**{sp}**: when you run low on mana ({times})")
+        elif n >= 8 and sp in CUT:   # a line the eight-line limit cut: its own wording (the second read, item 28)
+            out.append(f"{CUT[sp]} (about {n:.0f} times a fight; a line below the eight the short list has room for)")
         elif n >= 8:   # a regular spell the short list had no room for
             out.append(f"**{sp}**: part of the rotation (about {n:.0f} times a fight)")
         elif n >= 0.95:
-            when = f"in the last {_n(window)} seconds of the fight" if window else "at the start of the fight"
+            when = f"in the last {_n(window)} seconds of the fight" if window else cond or "at the start of the fight"
             if cds.get(sp, 0) >= 600:   # Recklessness (30 min), Preparation (10 min): once a fight
                 out.append(f"**{sp}**: once a fight, {when}")
+            elif cond and not window:   # the rotation's own trigger for its cooldowns (mcd_when)
+                out.append(f"**{sp}**: a cooldown, use it {cond} ({times})")
             elif window and (round(n) - 1) * cds.get(sp, 0) <= window:
                 out.append(f"**{sp}**: a cooldown, use it {when} ({times})")
             elif window:   # (2026-12-01, the audit session's read, finding 8) uses that do not fit in the window: Berserker Rage 3 a

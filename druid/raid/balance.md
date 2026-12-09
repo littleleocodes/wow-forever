@@ -4,7 +4,7 @@
 
 **[Balance — Raid (34/0/17)](../research/raid/builds/balance-moonkin-sim-raid.md)** (34/0/17) — [open the talent tree](https://talentsforever.com/druid/60/5532221115001321--055313-12)
 
-**Points with no effect on a boss:** **Dreamstate** (2; in a raid your Innervate goes to a healer, and this gives you its effect as well; the simulator casts Innervate only on yourself): no more useful legal talent was found for its points.
+**Points with no effect on a boss:** **Dreamstate** (2; in a raid your Innervate goes to a healer, and this gives you 20% of its effect a point as well; the simulator casts Innervate only on yourself): no more useful legal talent was found for its points.
 
 **Taken for raid utility:** **Improved Entangling Roots** (1) changes nothing the raid simulator measures: it is there for interrupt; **Natural Shapeshifter** (1) changes nothing the raid simulator measures: it is there for mana; **Subtlety** (3) changes nothing the raid simulator measures: it is there for threat.
 
@@ -12,7 +12,9 @@
 
 ## How to play
 
-**Press the first one that is ready**, top to bottom:
+**Before the pull:** **Wrath**.
+
+**Then press the first one that is ready**, top to bottom:
 
 1. **Moonfire** and **Insect Swarm**: keep them on the target
 2. **Starfire** (timing: see below)
@@ -43,15 +45,15 @@ The simulator's own Balance rotation on the simulator's Moonkin build: start two
 
 - Moving: **Starfire** needs 3 seconds standing still. Refresh **Insect Swarm** or **Moonfire** while you move, then go back to **Starfire**.
 - Damage taken pushes your casts back, and this build has no **Nature's Focus**: press **Barkskin** (1-minute cooldown, no pushback for 15 seconds) when the raid is taking damage. The alternative below keeps all five points of that talent for 0.6% less damage.
-- Five of the build's points do nothing on a boss: **Improved Entangling Roots** (Roots resists pushback), **Subtlety** 3 (less threat from your spells) and **Natural Shapeshifter** (cheaper shapeshifts). On trash they keep a Roots cast going under hits, your threat lower and your mana for a form change.
-- **Dreamstate** 2 does nothing in the simulator, which casts **Innervate** only on yourself (0.7 times a fight). In a raid your **Innervate** goes to a healer, and **Dreamstate** gives you its effect as well.
+- Five of the build's points do nothing on a boss: **Improved Entangling Roots** (Roots deals 25% more damage and its targets can take 25% more damage before it breaks), **Subtlety** 3 (less threat from your spells) and **Natural Shapeshifter** (cheaper shapeshifts). On trash they keep a rooted add in place longer, your threat lower and your mana for a form change.
+- **Dreamstate** 2 does nothing in the simulator, which casts **Innervate** only on yourself (0.7 times a fight). In a raid your **Innervate** goes to a healer, and **Dreamstate**'s 2 points give you 40% of its effect as well.
 
 **When to change it**
 
 - In the last 2.5 seconds of a fight, cast **Moonfire**: its first hit lands at once, where a **Starfire** would not finish.
 - In the last 8 seconds, recast neither **Moonfire** nor **Insect Swarm** for their ticks: most would land on nothing.
 - On several enemies the list casts **Hurricane**: on 5 or more, on 3 or more with under 14 seconds left, and on 4 once **Moonfire** and **Insect Swarm** tick on every one; below that it keeps up to four **Moonfire** and **Insect Swarm** at once.
-- If you end fights with mana to spare, give your **Innervate** to a healer: with **Dreamstate** you get its effect as well.
+- If you end fights with mana to spare, give your **Innervate** to a healer: with **Dreamstate**'s 2 points you get 40% of its effect as well.
 
 ## Talents
 
@@ -70,7 +72,7 @@ The simulator's own Balance rotation on the simulator's Moonkin build: start two
 
 **Gear: the three lists** (each list's own set for this build, chosen in a full raid in the community simulator; each item opens its Wowhead page):
 
-**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 733; True Pre-BiS 873 (+19.1% over Easy Pre-BiS); True BiS 873 (+19.1% over Easy Pre-BiS), the same as True Pre-BiS within the noise (under 0.2% on both seeds).
+**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 733; True Pre-BiS 873 (+19.1% over Easy Pre-BiS); True BiS 873 (+19.1% over Easy Pre-BiS), 0.0% below True Pre-BiS (both sets were chosen on the earlier simulator version, 03b1a2c, and measured again on the current one, which moved them unevenly; they are made again with the raids' loot).
 
 #### Easy Pre-BiS
 
@@ -150,7 +152,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Finger | [Songstone of Ironforge](https://www.wowhead.com/forever/item=12543) (Alliance; Horde: [Eye of Orgrimmar](https://www.wowhead.com/forever/item=12545), the same stats) | quest: The Princess's Surprise | - |
 | Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Trinket | [Eye of the Beast](https://www.wowhead.com/forever/item=13968) | quest: General Drakkisath's Demise | - |
-| Main hand | [Ironbark Staff](https://www.wowhead.com/forever/item=20069) **PvP** (Alliance; Horde: [Ironbark Staff](https://www.wowhead.com/forever/item=20220), the same stats) | battleground (The League of Arathor, Exalted), The League of Arathor reputation | [Enchant 2H Weapon - Spellblasting](https://www.wowhead.com/forever/spell=1219580) (needs Blood of Heroes, Purple Lotus x6) |
+| Main hand | [Ironbark Staff](https://www.wowhead.com/forever/item=20069) **PvP** (Alliance; Horde: [its own copy](https://www.wowhead.com/forever/item=20220), the same name and stats) | battleground (The League of Arathor, Exalted), The League of Arathor reputation | [Enchant 2H Weapon - Spellblasting](https://www.wowhead.com/forever/spell=1219580) (needs Blood of Heroes, Purple Lotus x6) |
 | Ranged/relic | [Swarming Idol](https://www.wowhead.com/forever/item=272430) | Pix Xizzix, for Tarnished Undermine Reals | - |
 
 *Hit: spells 7% (cap 17%).*
@@ -175,7 +177,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Finger | [Eye of Orgrimmar](https://www.wowhead.com/forever/item=12545) (Horde; Alliance: [Songstone of Ironforge](https://www.wowhead.com/forever/item=12543), the same stats) | quest: The Princess Saved? | - |
 | Trinket | [Weakness Analyzer](https://www.wowhead.com/forever/item=272438) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Trinket | [Eye of the Beast](https://www.wowhead.com/forever/item=13968) | quest: For The Horde! | - |
-| Main hand | [Ironbark Staff](https://www.wowhead.com/forever/item=20220) **PvP** (Horde; Alliance: [Ironbark Staff](https://www.wowhead.com/forever/item=20069), the same stats) | battleground (The Defilers, Exalted), The Defilers reputation | [Enchant 2H Weapon - Spellblasting](https://www.wowhead.com/forever/spell=1219580) (needs Blood of Heroes, Purple Lotus x6) |
+| Main hand | [Ironbark Staff](https://www.wowhead.com/forever/item=20220) **PvP** (Horde; Alliance: [its own copy](https://www.wowhead.com/forever/item=20069), the same name and stats) | battleground (The Defilers, Exalted), The Defilers reputation | [Enchant 2H Weapon - Spellblasting](https://www.wowhead.com/forever/spell=1219580) (needs Blood of Heroes, Purple Lotus x6) |
 | Ranged/relic | [Swarming Idol](https://www.wowhead.com/forever/item=272430) | Pix Xizzix, for Tarnished Undermine Reals | - |
 
 *Hit: spells 7% (cap 17%).*
@@ -294,13 +296,13 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 *Set bonuses on: Feralheart Raiment (2pc), Feralheart Raiment (3pc), Feralheart Raiment (4pc), Feralheart Raiment (5pc), Feralheart Raiment (6pc).*
 *Currency: 250 Tarnished Undermine Reals.*
 
-*3 of them are close calls: when made, the chosen set led the next one by less than 0.2%, inside the simulations' noise, so either is as good.*
+*3 of the 11 sets here are close calls: when made, the chosen set led the next one by less than 0.2%, inside the simulations' noise, so either is as good.*
 
 **Consumables:** Flask: Flask of Supreme Power (made by alchemists (recipe from Scholomance or Pix Xizzix); about 21 gold); Food: Lobster Stew (made by cooks; about 12 silver); Potion: Major Spellblasting Potion (made by alchemists; the recipe needs Honored with the Azeroth Commerce Authority (Alliance) or Durotar Supply and Logistics (Horde); about 1 gold); Elixirs: Elixir of Nature Power (made by alchemists; the recipe needs Honored with the Azeroth Commerce Authority (Alliance) or Durotar Supply and Logistics (Horde); about 1 gold), Elixir of the Mongoose (made by alchemists; about 90 silver), Greater Arcane Elixir (made by alchemists; about 1 gold); Also: Cerebral Cortex Compound (a Blasted Lands turn-in (the quests The Basilisk's Bite and Infallible Mind)); Main hand: Wizard Oil (made by enchanters; about 57 silver). (Prices: on one realm's Alliance auction house, November 2026.) The potion in a raid with mana support; solo or short of mana keep a mana potion; Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts).
 
 **Changed in the game since this page's data:**
 
-- Blizzard's hotfixes of 2026-12-08 changed the Tier 1 5-piece bonus (Insect Swarm). No simulator has the change yet; Tier 1 drops in the raids that open on 2026-12-09, after this page's lists.
+- Blizzard's hotfixes of 2026-12-08 changed the Tier 1 5-piece bonus (Insect Swarm). No simulator has the change yet; Tier 1 drops in the raids that opened on 2026-12-09, after this page's lists.
 
 **Notes on the lists:**
 
@@ -313,5 +315,5 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*
 
-*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
+*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The raids opened on 2026-12-09, after these lists; the lists are made again with their loot.*
 

@@ -12,14 +12,14 @@
 
 **Setup, before the pull:** **Call Pet** (your raptor) and send it at the boss as the fight starts; it attacks on its own, and the numbers on this page count it out all fight.
 
-**Before the pull:** **Hunter's Mark**, **Aspect of the Beast**.
+**Before the pull:** **Track Beasts**, **Track Demons**, **Track Dragonkin**, **Track Elementals**, **Track Giants**, **Track Humanoids**, **Track Undead**, **Hunter's Mark**, **Aspect of the Beast**.
 
 **Keep up all fight:** **Aspect of the Beast**.
 
 **Then press the first one that is ready**, top to bottom:
 
 1. **Raptor Strike**; no global cooldown, so press it alongside the others
-2. **Hunter's Mark** and **Serpent Sting**: keep them on the target
+2. **Hunter's Mark** and **Serpent Sting**: keep them on the target (**Serpent Sting** only when you step out for it: see Out of melee, below)
 3. **Immolation Trap**
 4. **Mongoose Bite** when it lights up (Expose Prey on your marked target; a dodge of yours too)
 5. **Strider Kick**
@@ -32,7 +32,6 @@
 
 **Advanced: your cooldowns and extras.** Once the list above feels easy, add these:
 
-- **Track Beasts**: turn it on before the pull, for the boss's creature type; it stays on
 - **Rapid Fire**: a cooldown, use it at the start of the fight and again whenever it is ready (about 1 time a fight)
 - Use your trinkets and a potion together with your big cooldowns.
 
@@ -82,7 +81,7 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 
 ## The numbers
 
-**How this pick was checked:** a short check on 2026-11-20 (the simulator's build; every one-move and chain-move neighbour raced in a full raid, two rounds; nothing better), under the simulator and rotation of that date; none yet in the current setup (since 2026-12-08): one follows in the optimality pass.
+**How this pick was checked:** a short check on 2026-11-20 (the simulator's build; every one-move and chain-move neighbour raced in a full raid, two rounds; nothing better) (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-08): one follows in the optimality pass.
 
 | Setting | DPS |
 |---|---|
@@ -175,7 +174,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 *Hit: melee 8% (both hands; useful up to 27% for a dual wielder's swings); ranged 8% (cap 8%).*
 *Currency: 200 Tarnished Undermine Reals.*
 
-**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.5% DPS on the same fights): Main hand: [Premier High Warlord's Blade](https://www.wowhead.com/forever/item=272452) (Horde only; Alliance: [Premier Grand Marshal's Longsword](https://www.wowhead.com/forever/item=272693)) in place of [Teebu's Blazing Longsword](https://www.wowhead.com/forever/item=1728).
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.5% DPS on the same fights, measured on 2026-11-28 with the simulator of that date): Main hand: [Premier High Warlord's Blade](https://www.wowhead.com/forever/item=272452) (Horde only; Alliance: [Premier Grand Marshal's Longsword](https://www.wowhead.com/forever/item=272693)) in place of [Teebu's Blazing Longsword](https://www.wowhead.com/forever/item=1728).
 
 **True Pre-BiS without PvP rewards** (the set most players can wear now):
 
@@ -259,7 +258,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 *Hit: melee 8% (both hands; useful up to 27% for a dual wielder's swings); ranged 8% (cap 8%).*
 *Currency: 200 Tarnished Undermine Reals.*
 
-**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.5% DPS on the same fights): Main hand: [Premier High Warlord's Blade](https://www.wowhead.com/forever/item=272452) (Horde only; Alliance: [Premier Grand Marshal's Longsword](https://www.wowhead.com/forever/item=272693)) in place of [Teebu's Blazing Longsword](https://www.wowhead.com/forever/item=1728).
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.5% DPS on the same fights, measured on 2026-11-28 with the simulator of that date): Main hand: [Premier High Warlord's Blade](https://www.wowhead.com/forever/item=272452) (Horde only; Alliance: [Premier Grand Marshal's Longsword](https://www.wowhead.com/forever/item=272693)) in place of [Teebu's Blazing Longsword](https://www.wowhead.com/forever/item=1728).
 
 **True BiS without PvP rewards** (the set most players can wear now):
 
@@ -295,7 +294,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Sh
 
 **Changed in the game since this page's data:**
 
-- Blizzard's hotfixes of 2026-12-08 changed the Tier 1 5-piece bonus (Aimed Shot and Multi-Shot). No simulator has the change yet; Tier 1 drops in the raids that open on 2026-12-09, after this page's lists.
+- Blizzard's hotfixes of 2026-12-08 changed the Tier 1 5-piece bonus (Aimed Shot and Multi-Shot). No simulator has the change yet; Tier 1 drops in the raids that opened on 2026-12-09, after this page's lists.
 - Hunter's Mark is modelled at +60 ranged attack power; the game's rank 4 gives +90 since client 71309. This build reads about 0.2% low (measured once: the page setting with +30 ranged attack power on you, 10,000 fights, seed 1, 995 to 997); the hunter numbers are re-raced next. With it, Marksmanship (about 1001) would read above Survival (about 997): the two swap places; the order here stays until the re-race.
 
 **Notes on the lists:**
@@ -314,5 +313,5 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Sh
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*
 
-*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
+*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The raids opened on 2026-12-09, after these lists; the lists are made again with their loot.*
 
