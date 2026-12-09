@@ -62,13 +62,13 @@
      "press": [
       "**Shadow Word: Pain** to pull.",
       "**Mind Blast** whenever it is ready.",
-      "**Mind Flay** in between while you have more than 30% of your mana; below that, your wand. **Mind Flay** slows the mob while you channel.",
+      "**Mind Flay** in between, down to the last of your mana. **Mind Flay** slows the mob while you channel.",
       "Your wand finishes a mob with a hit or two left."
      ],
      "if_hurt": "Below a third of your health: **Flash Heal**. **Psychic Scream** if a mob is on you and you are below 40%. **Power Word: Shield** before a pull you start below half your health.",
      "notes": [
       "**Devouring Plague** (20): leave it off your bar. The tuned rotation never casts it: it costs too much mana for what it does before the mob dies.",
-      "The wand below 30% mana is a tuned rule (2026-11-15), slightly faster per kill than channelling to the last drop.",
+      "Channelling to the last of your mana is a tuned rule (2026-12-08): about 0.5% faster per kill than switching to the wand below 30% mana, the rule before it.",
       "**Improved Mind Blast** (24, 31-34) shortens the cooldown, so **Mind Blast** comes round more often as you level.",
       "Racial spells in the list above: Feedback (Human), Chastise (Dwarf), Elune's Grace (Night Elf), Contingency Plan (Gnome), Dark Sacrifice (Undead), Shadowguard (Troll). Only that race can learn its own."
      ]
@@ -81,7 +81,7 @@
       "**Shadow Word: Pain** to pull.",
       "**Mind Blast** whenever it is ready.",
       "**Shadow Word: Death** when one cast will kill the mob.",
-      "**Mind Flay** in between while you have more than 30% of your mana; below that, your wand.",
+      "**Mind Flay** in between, down to the last of your mana.",
       "Your wand finishes a mob with a hit or two left."
      ],
      "if_hurt": "Below a third of your health: **Flash Heal**. **Psychic Scream** if a mob is on you and you are below 40%. **Power Word: Shield** before a pull you start below half your health.",
@@ -98,7 +98,7 @@
       "Pull with the instants: **Vampiric Embrace** when it is ready, then **Shadow Word: Pain**.",
       "**Mind Blast** whenever it is ready.",
       "**Shadow Word: Death** when one cast will kill the mob, or on a mob at or below 20% of its health (**Early Demise** adds crit there; if the mob survives you take the backlash).",
-      "**Mind Flay** in between while you have more than 30% of your mana; below that, your wand.",
+      "**Mind Flay** in between, down to the last of your mana.",
       "Your wand finishes a mob with a hit or two left."
      ],
      "if_hurt": "**Psychic Scream** if a mob is on you and you are below 40% of your health. At 39, before Shadowform, a **Flash Heal** below a third.",

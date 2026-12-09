@@ -4,113 +4,120 @@
    "min_hp": 0.35
   },
   "Searing Pain": {
-   "min_mana": 0.3,
+   "min_mana": 0.15,
    "min_hp": 0.35
   }
  },
+ "knobs": {
+  "REST_TOGETHER": true
+ },
  "class": "warlock",
  "spec": "demonology-leveling",
- "build": "demonology-leveling",
+ "build": "demonology-open-leveling",
  "levels": [
   20,
+  25,
   30,
+  35,
   40,
+  45,
   50,
+  55,
   60
  ],
- "date": "2026-11-06",
+ "date": "2026-12-08",
  "signature": {
   "required": [
    "Corruption"
   ],
   "build_spec": "Demonology",
   "dropped_saved_rules": [],
-  "core_share_before": 0.24047490034235497,
-  "core_share_after": 0.20639574640424457,
+  "core_share_before": 0.13101710776590314,
+  "core_share_after": 0.14182052399940825,
   "min_share": 0.0,
-  "floor_reached": null
+  "floor_reached": null,
+  "played_before": true,
+  "played_after": true
  },
  "fights": 600,
  "confirm": 3000,
  "changes": [
   {
    "round": 1,
-   "change": "Corruption only while the mob has more than 35% health",
-   "rule": [
-    "min_hp",
-    "Corruption",
-    0.35
-   ],
-   "gain_seed1": 0.011163597935843983,
-   "gain_seed2": 0.0129003399857609
-  },
-  {
-   "round": 2,
-   "change": "Searing Pain only above 30% mana",
+   "change": "Searing Pain only above 15% mana",
    "rule": [
     "min_mana",
     "Searing Pain",
-    0.3
+    0.15
    ],
-   "gain_seed1": 0.011607264658911265,
-   "gain_seed2": 0.014149891353288258
-  },
-  {
-   "round": 3,
-   "change": "Searing Pain only while the mob has more than 35% health",
-   "rule": [
-    "min_hp",
-    "Searing Pain",
-    0.35
-   ],
-   "gain_seed1": 0.006824122462026017,
-   "gain_seed2": 0.0057539776179192925
+   "gain_seed1": 0.00905533102837508,
+   "gain_seed2": 0.008724949702218154
   }
  ],
- "weighted_before": 32.17426684654544,
- "weighted_after": 31.138076783364873,
+ "weighted_before": 34.61935092628639,
+ "weighted_after": 34.297310185525845,
  "per_level": {
   "20": {
-   "before": 24.590866666622144,
-   "after": 24.598133333288875,
+   "before": 26.376166666685535,
+   "after": 26.376166666685535,
+   "deaths_before": 0.0,
+   "deaths_after": 0.0
+  },
+  "25": {
+   "before": 27.934033333410127,
+   "after": 27.934033333410127,
    "deaths_before": 0.0,
    "deaths_after": 0.0
   },
   "30": {
-   "before": 27.88807810045101,
-   "after": 27.436900000058397,
+   "before": 32.090866666909854,
+   "after": 32.09223333357644,
+   "deaths_before": 0.0,
+   "deaths_after": 0.0
+  },
+  "35": {
+   "before": 31.963333333573097,
+   "after": 31.996333333573475,
    "deaths_before": 0.0,
    "deaths_after": 0.0
   },
   "40": {
-   "before": 32.81390736316318,
-   "after": 31.46489704299488,
+   "before": 35.656166667067474,
+   "after": 35.547333333731,
+   "deaths_before": 0.0,
+   "deaths_after": 0.0
+  },
+  "45": {
+   "before": 36.40033333376443,
+   "after": 36.096066667076194,
    "deaths_before": 0.0,
    "deaths_after": 0.0
   },
   "50": {
-   "before": 34.5250703606256,
-   "after": 33.42304996045297,
+   "before": 37.73216666716601,
+   "after": 37.032700000455115,
+   "deaths_before": 0.0,
+   "deaths_after": 0.0
+  },
+  "55": {
+   "before": 37.34410000047305,
+   "after": 36.584900000430515,
    "deaths_before": 0.0,
    "deaths_after": 0.0
   },
   "60": {
-   "before": 34.45973134008845,
-   "after": 33.04662183771669,
+   "before": 35.84756666708941,
+   "after": 35.47496666706455,
    "deaths_before": 0.0,
    "deaths_after": 0.0
   }
  },
  "retune": {
   "times": {
-   "saved": 31.312,
-   "from scratch": 31.138,
-   "continued": 31.138
+   "saved": 34.619,
+   "continued": 34.297
   },
-  "installed": "from scratch",
+  "installed": "continued",
   "reference_ok": true
- },
- "knobs": {
-  "REST_TOGETHER": true
  }
 }

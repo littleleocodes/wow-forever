@@ -1,6 +1,6 @@
 {
  "class": "shaman",
- "date": "2026-12-04",
+ "date": "2026-12-09",
  "fights": 400,
  "seed": 3,
  "guides": {
@@ -8,7 +8,7 @@
    "build": "enhancement-open-leveling",
    "rotation": "enhancement-dps",
    "provisional_order": false,
-   "fingerprint": "e2d42d133615",
+   "fingerprint": "f01ffcf84290",
    "levels": {
     "1": {
      "seconds": 12.4,
@@ -27,15 +27,15 @@
      "standing": "none"
     },
     "4": {
-     "seconds": 15.1,
+     "seconds": 15.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Melee": 2.39,
       "Earth Shock": 1.29
      },
-     "idle_share": 0.014,
+     "idle_share": 0.027,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.21,
+     "eat_per_kill": 0.4,
      "shares": {
       "Melee": 0.785,
       "Earth Shock": 0.215
@@ -45,41 +45,41 @@
      "standing": "none"
     },
     "8": {
-     "seconds": 17.3,
+     "seconds": 17.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.47,
-      "Melee": 2.57,
+      "Lightning Shield": 0.48,
+      "Melee": 2.56,
       "Earth Shock": 1.53
      },
-     "idle_share": 0.072,
-     "drink_per_kill": 0.57,
-     "eat_per_kill": 0.77,
+     "idle_share": 0.105,
+     "drink_per_kill": 0.15,
+     "eat_per_kill": 1.74,
      "shares": {
-      "Melee": 0.591,
+      "Melee": 0.59,
       "Earth Shock": 0.307,
-      "Lightning Shield": 0.102
+      "Lightning Shield": 0.103
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "10": {
-     "seconds": 17.4,
+     "seconds": 17.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.49,
-      "Searing Totem": 0.93,
-      "Melee": 2.45,
-      "Earth Shock": 1.5
+      "Lightning Shield": 0.48,
+      "Searing Totem": 0.99,
+      "Melee": 2.39,
+      "Earth Shock": 1.51
      },
-     "idle_share": 0.054,
-     "drink_per_kill": 0.06,
-     "eat_per_kill": 0.9,
+     "idle_share": 0.088,
+     "drink_per_kill": 0,
+     "eat_per_kill": 1.55,
      "shares": {
-      "Melee": 0.5,
-      "Earth Shock": 0.271,
-      "Searing Totem": 0.138,
+      "Melee": 0.489,
+      "Earth Shock": 0.272,
+      "Searing Totem": 0.148,
       "Lightning Shield": 0.091
      },
      "pet_sources": [],
@@ -87,96 +87,96 @@
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "19": {
-     "seconds": 23.9,
+     "seconds": 24.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Lightning Shield": 0.59,
-      "Searing Totem": 0.93,
-      "Melee": 3.19,
+      "Searing Totem": 0.88,
+      "Melee": 3.17,
       "Earth Shock": 1.99
      },
-     "idle_share": 0.209,
-     "drink_per_kill": 0.81,
-     "eat_per_kill": 4.15,
+     "idle_share": 0.217,
+     "drink_per_kill": 1.23,
+     "eat_per_kill": 3.78,
      "shares": {
-      "Melee": 0.511,
+      "Melee": 0.515,
       "Earth Shock": 0.309,
       "Lightning Shield": 0.098,
-      "Searing Totem": 0.082
+      "Searing Totem": 0.077
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "20": {
-     "seconds": 23.1,
+     "seconds": 22.7,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.58,
-      "Searing Totem": 1.0,
-      "Melee": 3.09,
+      "Lightning Shield": 0.59,
+      "Searing Totem": 0.96,
+      "Melee": 3.11,
       "Earth Shock": 1.98
      },
-     "idle_share": 0.187,
-     "drink_per_kill": 0,
-     "eat_per_kill": 4.21,
+     "idle_share": 0.174,
+     "drink_per_kill": 0.03,
+     "eat_per_kill": 3.54,
      "shares": {
-      "Melee": 0.491,
+      "Melee": 0.495,
       "Earth Shock": 0.292,
-      "Searing Totem": 0.126,
-      "Lightning Shield": 0.091
+      "Searing Totem": 0.121,
+      "Lightning Shield": 0.092
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "25": {
-     "seconds": 21.4,
+     "seconds": 21.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.51,
-      "Searing Totem": 0.94,
-      "Melee": 2.72,
+      "Lightning Shield": 0.52,
+      "Searing Totem": 0.93,
+      "Melee": 2.73,
       "Stormstrike": 1.27,
-      "Earth Shock": 1.43
+      "Earth Shock": 1.45
      },
-     "idle_share": 0.183,
-     "drink_per_kill": 0.41,
-     "eat_per_kill": 3.6,
+     "idle_share": 0.19,
+     "drink_per_kill": 0.4,
+     "eat_per_kill": 3.68,
      "shares": {
-      "Melee": 0.376,
-      "Earth Shock": 0.29,
-      "Stormstrike": 0.169,
-      "Lightning Shield": 0.094,
-      "Searing Totem": 0.071
+      "Melee": 0.375,
+      "Earth Shock": 0.293,
+      "Stormstrike": 0.168,
+      "Lightning Shield": 0.095,
+      "Searing Totem": 0.069
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "30": {
-     "seconds": 24.3,
+     "seconds": 24.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.58,
-      "Searing Totem": 0.89,
-      "Flame Shock": 1.14,
-      "Melee": 3.09,
-      "Stormstrike": 1.51,
-      "Earth Shock": 0.93,
-      "Windfury": 1.59
+      "Lightning Shield": 0.57,
+      "Searing Totem": 0.92,
+      "Flame Shock": 1.12,
+      "Melee": 3.06,
+      "Stormstrike": 1.46,
+      "Earth Shock": 0.92,
+      "Windfury": 1.67
      },
-     "idle_share": 0.228,
-     "drink_per_kill": 1.17,
-     "eat_per_kill": 4.72,
+     "idle_share": 0.224,
+     "drink_per_kill": 0.9,
+     "eat_per_kill": 4.63,
      "shares": {
-      "Melee": 0.26,
-      "Flame Shock": 0.17,
-      "Windfury": 0.151,
-      "Earth Shock": 0.145,
-      "Stormstrike": 0.125,
-      "Searing Totem": 0.076,
-      "Lightning Shield": 0.073
+      "Melee": 0.257,
+      "Flame Shock": 0.167,
+      "Windfury": 0.16,
+      "Earth Shock": 0.144,
+      "Stormstrike": 0.122,
+      "Searing Totem": 0.078,
+      "Lightning Shield": 0.072
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -186,133 +186,133 @@
      "seconds": 25.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.63,
-      "Searing Totem": 0.88,
+      "Lightning Shield": 0.64,
+      "Searing Totem": 0.82,
       "Flame Shock": 1.23,
-      "Melee": 3.41,
-      "Stormstrike": 1.7,
-      "Earth Shock": 0.95,
-      "Windfury": 1.81
+      "Melee": 3.46,
+      "Stormstrike": 1.72,
+      "Earth Shock": 0.96,
+      "Windfury": 1.77
      },
-     "idle_share": 0.243,
-     "drink_per_kill": 1.61,
-     "eat_per_kill": 4.86,
+     "idle_share": 0.241,
+     "drink_per_kill": 1.84,
+     "eat_per_kill": 4.3,
      "shares": {
-      "Melee": 0.263,
-      "Windfury": 0.169,
-      "Flame Shock": 0.154,
-      "Stormstrike": 0.13,
+      "Melee": 0.264,
+      "Windfury": 0.166,
+      "Flame Shock": 0.155,
+      "Stormstrike": 0.131,
       "Earth Shock": 0.118,
-      "Lightning Shield": 0.103,
-      "Searing Totem": 0.063
+      "Lightning Shield": 0.105,
+      "Searing Totem": 0.06
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Windfury Weapon, Lightning Shield"
     },
     "40": {
-     "seconds": 24.9,
+     "seconds": 25.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Lightning Shield": 0.61,
-      "Searing Totem": 0.69,
+      "Searing Totem": 0.8,
       "Flame Shock": 1.09,
-      "Melee": 3.2,
-      "Stormstrike": 1.85,
-      "Earth Shock": 0.96,
-      "Lightning Bolt": 0.19
+      "Melee": 3.13,
+      "Stormstrike": 1.83,
+      "Earth Shock": 0.95,
+      "Lightning Bolt": 0.18
      },
-     "idle_share": 0.243,
-     "drink_per_kill": 2.98,
-     "eat_per_kill": 4.19,
+     "idle_share": 0.237,
+     "drink_per_kill": 2.37,
+     "eat_per_kill": 4.38,
      "shares": {
-      "Melee": 0.314,
-      "Stormstrike": 0.176,
-      "Flame Shock": 0.167,
-      "Earth Shock": 0.161,
-      "Lightning Shield": 0.111,
-      "Searing Totem": 0.047,
-      "Lightning Bolt": 0.024
+      "Melee": 0.305,
+      "Stormstrike": 0.177,
+      "Flame Shock": 0.169,
+      "Earth Shock": 0.159,
+      "Lightning Shield": 0.11,
+      "Searing Totem": 0.055,
+      "Lightning Bolt": 0.027
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "45": {
-     "seconds": 25.7,
+     "seconds": 25.3,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.62,
-      "Searing Totem": 0.81,
-      "Flame Shock": 1.19,
-      "Melee": 3.47,
-      "Stormstrike": 1.96,
-      "Earth Shock": 0.95,
+      "Lightning Shield": 0.61,
+      "Searing Totem": 0.86,
+      "Flame Shock": 1.13,
+      "Melee": 3.33,
+      "Stormstrike": 1.88,
+      "Earth Shock": 0.93,
       "Lightning Bolt": 0.38
      },
-     "idle_share": 0.24,
-     "drink_per_kill": 2.05,
-     "eat_per_kill": 4.77,
+     "idle_share": 0.228,
+     "drink_per_kill": 1.47,
+     "eat_per_kill": 4.85,
      "shares": {
-      "Melee": 0.325,
-      "Stormstrike": 0.181,
-      "Flame Shock": 0.162,
-      "Earth Shock": 0.136,
-      "Lightning Shield": 0.097,
-      "Searing Totem": 0.05,
-      "Lightning Bolt": 0.049
+      "Melee": 0.305,
+      "Stormstrike": 0.173,
+      "Flame Shock": 0.156,
+      "Earth Shock": 0.133,
+      "Lightning Shield": 0.094,
+      "Lightning Bolt": 0.086,
+      "Searing Totem": 0.053
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "50": {
-     "seconds": 26.1,
+     "seconds": 25.8,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.62,
-      "Searing Totem": 0.8,
-      "Melee": 3.61,
-      "Stormstrike": 1.94,
-      "Earth Shock": 1.79,
+      "Lightning Shield": 0.65,
+      "Searing Totem": 0.83,
+      "Melee": 3.46,
+      "Stormstrike": 1.81,
+      "Earth Shock": 1.67,
       "Lightning Bolt": 0.41
      },
-     "idle_share": 0.245,
-     "drink_per_kill": 2.42,
-     "eat_per_kill": 4.65,
+     "idle_share": 0.236,
+     "drink_per_kill": 2.14,
+     "eat_per_kill": 4.45,
      "shares": {
-      "Earth Shock": 0.312,
-      "Melee": 0.308,
-      "Stormstrike": 0.168,
-      "Lightning Shield": 0.106,
-      "Lightning Bolt": 0.054,
-      "Searing Totem": 0.052
+      "Melee": 0.298,
+      "Earth Shock": 0.29,
+      "Stormstrike": 0.155,
+      "Lightning Shield": 0.109,
+      "Lightning Bolt": 0.095,
+      "Searing Totem": 0.053
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "60": {
-     "seconds": 26.6,
+     "seconds": 26.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.72,
-      "Searing Totem": 0.77,
-      "Melee": 3.96,
-      "Stormstrike": 2.09,
-      "Earth Shock": 1.96,
+      "Lightning Shield": 0.71,
+      "Searing Totem": 0.81,
+      "Melee": 3.75,
+      "Stormstrike": 1.98,
+      "Earth Shock": 1.89,
       "Lightning Bolt": 0.45
      },
-     "idle_share": 0.222,
-     "drink_per_kill": 2.23,
-     "eat_per_kill": 4.27,
+     "idle_share": 0.21,
+     "drink_per_kill": 1.71,
+     "eat_per_kill": 4.11,
      "shares": {
-      "Earth Shock": 0.336,
-      "Melee": 0.297,
-      "Stormstrike": 0.153,
-      "Lightning Shield": 0.116,
-      "Lightning Bolt": 0.053,
-      "Searing Totem": 0.045
+      "Earth Shock": 0.322,
+      "Melee": 0.279,
+      "Stormstrike": 0.145,
+      "Lightning Shield": 0.114,
+      "Lightning Bolt": 0.094,
+      "Searing Totem": 0.047
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -324,7 +324,7 @@
    "build": "elemental-open-leveling",
    "rotation": "elemental-dps",
    "provisional_order": false,
-   "fingerprint": "703b5b7a764e",
+   "fingerprint": "a23181bd3806",
    "levels": {
     "1": {
      "seconds": 12.6,
@@ -333,9 +333,9 @@
       "Lightning Bolt": 2.36,
       "Melee": 1.0
      },
-     "idle_share": 0.009,
+     "idle_share": 0.007,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.1,
+     "eat_per_kill": 0.07,
      "shares": {
       "Lightning Bolt": 0.505,
       "Melee": 0.495
@@ -352,9 +352,9 @@
       "Melee": 1.27,
       "Earth Shock": 1.0
      },
-     "idle_share": 0.014,
-     "drink_per_kill": 0.04,
-     "eat_per_kill": 0.13,
+     "idle_share": 0.017,
+     "drink_per_kill": 0,
+     "eat_per_kill": 0.2,
      "shares": {
       "Lightning Bolt": 0.416,
       "Melee": 0.405,
@@ -365,152 +365,152 @@
      "standing": "none"
     },
     "8": {
-     "seconds": 18.7,
+     "seconds": 18.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Lightning Shield": 0.43,
-      "Lightning Bolt": 2.69,
+      "Lightning Bolt": 2.68,
       "Earth Shock": 0.99,
-      "Melee": 1.18
+      "Melee": 1.2
      },
-     "idle_share": 0.159,
-     "drink_per_kill": 2.5,
-     "eat_per_kill": 0.56,
+     "idle_share": 0.146,
+     "drink_per_kill": 1.87,
+     "eat_per_kill": 1.05,
      "shares": {
-      "Lightning Bolt": 0.462,
-      "Melee": 0.242,
-      "Earth Shock": 0.201,
-      "Lightning Shield": 0.095
+      "Lightning Bolt": 0.458,
+      "Melee": 0.245,
+      "Earth Shock": 0.202,
+      "Lightning Shield": 0.094
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "10": {
-     "seconds": 20.0,
+     "seconds": 19.8,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.45,
-      "Searing Totem": 0.71,
-      "Lightning Bolt": 2.63,
-      "Flame Shock": 0.86,
-      "Melee": 1.27,
-      "Earth Shock": 0.14
+      "Lightning Shield": 0.43,
+      "Searing Totem": 0.77,
+      "Lightning Bolt": 2.65,
+      "Flame Shock": 0.87,
+      "Melee": 1.19,
+      "Earth Shock": 0.12
      },
-     "idle_share": 0.149,
-     "drink_per_kill": 2.19,
-     "eat_per_kill": 1.06,
+     "idle_share": 0.145,
+     "drink_per_kill": 1.48,
+     "eat_per_kill": 1.58,
      "shares": {
-      "Lightning Bolt": 0.392,
-      "Melee": 0.248,
-      "Flame Shock": 0.148,
-      "Searing Totem": 0.103,
-      "Lightning Shield": 0.083,
-      "Earth Shock": 0.026
+      "Lightning Bolt": 0.401,
+      "Melee": 0.234,
+      "Flame Shock": 0.149,
+      "Searing Totem": 0.113,
+      "Lightning Shield": 0.081,
+      "Earth Shock": 0.021
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "19": {
-     "seconds": 26.5,
+     "seconds": 27.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.6,
-      "Searing Totem": 0.74,
-      "Lightning Bolt": 3.37,
+      "Lightning Shield": 0.62,
+      "Searing Totem": 0.71,
+      "Lightning Bolt": 3.34,
       "Flame Shock": 0.81,
-      "Melee": 1.2,
-      "Earth Shock": 0.62
+      "Melee": 1.27,
+      "Earth Shock": 0.63
      },
-     "idle_share": 0.228,
-     "drink_per_kill": 1.91,
-     "eat_per_kill": 3.86,
+     "idle_share": 0.241,
+     "drink_per_kill": 3.36,
+     "eat_per_kill": 2.53,
      "shares": {
-      "Lightning Bolt": 0.41,
-      "Melee": 0.176,
-      "Flame Shock": 0.142,
-      "Earth Shock": 0.102,
-      "Lightning Shield": 0.092,
-      "Searing Totem": 0.078
+      "Lightning Bolt": 0.408,
+      "Melee": 0.179,
+      "Flame Shock": 0.141,
+      "Earth Shock": 0.103,
+      "Lightning Shield": 0.094,
+      "Searing Totem": 0.074
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "20": {
-     "seconds": 25.3,
+     "seconds": 25.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Lightning Shield": 0.58,
-      "Searing Totem": 0.78,
-      "Lightning Bolt": 3.04,
+      "Searing Totem": 0.71,
+      "Lightning Bolt": 2.98,
       "Flame Shock": 0.8,
-      "Melee": 1.12,
-      "Earth Shock": 0.38
+      "Melee": 1.21,
+      "Earth Shock": 0.43
      },
-     "idle_share": 0.231,
-     "drink_per_kill": 2.04,
-     "eat_per_kill": 3.84,
+     "idle_share": 0.228,
+     "drink_per_kill": 2.93,
+     "eat_per_kill": 2.61,
      "shares": {
-      "Lightning Bolt": 0.476,
-      "Melee": 0.155,
-      "Flame Shock": 0.127,
-      "Searing Totem": 0.103,
-      "Lightning Shield": 0.082,
-      "Earth Shock": 0.058
+      "Lightning Bolt": 0.467,
+      "Melee": 0.163,
+      "Flame Shock": 0.13,
+      "Searing Totem": 0.094,
+      "Lightning Shield": 0.081,
+      "Earth Shock": 0.065
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "27": {
-     "seconds": 29.0,
+     "seconds": 28.8,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.65,
-      "Searing Totem": 0.75,
-      "Lightning Bolt": 3.35,
+      "Lightning Shield": 0.64,
+      "Searing Totem": 0.66,
+      "Lightning Bolt": 3.34,
       "Flame Shock": 0.8,
-      "Melee": 1.26,
+      "Melee": 1.32,
       "Earth Shock": 0.68
      },
-     "idle_share": 0.291,
-     "drink_per_kill": 4.69,
-     "eat_per_kill": 3.84,
+     "idle_share": 0.288,
+     "drink_per_kill": 5.64,
+     "eat_per_kill": 2.24,
      "shares": {
-      "Lightning Bolt": 0.474,
-      "Melee": 0.164,
-      "Earth Shock": 0.115,
-      "Lightning Shield": 0.101,
-      "Flame Shock": 0.084,
-      "Searing Totem": 0.063
+      "Lightning Bolt": 0.472,
+      "Melee": 0.176,
+      "Earth Shock": 0.114,
+      "Lightning Shield": 0.099,
+      "Flame Shock": 0.083,
+      "Searing Totem": 0.056
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "28": {
-     "seconds": 27.2,
+     "seconds": 27.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.64,
-      "Searing Totem": 0.79,
-      "Lightning Bolt": 3.47,
+      "Lightning Shield": 0.63,
+      "Searing Totem": 0.71,
+      "Lightning Bolt": 3.48,
       "Flame Shock": 0.8,
-      "Melee": 1.18,
-      "Earth Shock": 0.62
+      "Melee": 1.19,
+      "Earth Shock": 0.63
      },
-     "idle_share": 0.241,
-     "drink_per_kill": 2.18,
-     "eat_per_kill": 4.26,
+     "idle_share": 0.237,
+     "drink_per_kill": 3.29,
+     "eat_per_kill": 2.75,
      "shares": {
-      "Lightning Bolt": 0.463,
-      "Melee": 0.151,
-      "Flame Shock": 0.132,
-      "Earth Shock": 0.099,
-      "Lightning Shield": 0.092,
-      "Searing Totem": 0.064
+      "Lightning Bolt": 0.465,
+      "Melee": 0.155,
+      "Flame Shock": 0.133,
+      "Earth Shock": 0.1,
+      "Lightning Shield": 0.091,
+      "Searing Totem": 0.057
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -520,217 +520,217 @@
      "seconds": 27.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.7,
-      "Searing Totem": 0.79,
-      "Lightning Bolt": 3.55,
+      "Lightning Shield": 0.71,
+      "Searing Totem": 0.77,
+      "Lightning Bolt": 3.56,
       "Flame Shock": 0.83,
-      "Melee": 1.43,
-      "Earth Shock": 0.72,
-      "Windfury": 0.54
+      "Melee": 1.45,
+      "Earth Shock": 0.74,
+      "Windfury": 0.49
      },
-     "idle_share": 0.235,
-     "drink_per_kill": 2.14,
-     "eat_per_kill": 4.2,
+     "idle_share": 0.23,
+     "drink_per_kill": 2.55,
+     "eat_per_kill": 3.43,
      "shares": {
-      "Lightning Bolt": 0.418,
-      "Flame Shock": 0.129,
-      "Melee": 0.128,
-      "Earth Shock": 0.098,
-      "Lightning Shield": 0.088,
-      "Searing Totem": 0.086,
-      "Windfury": 0.053
+      "Lightning Bolt": 0.419,
+      "Flame Shock": 0.131,
+      "Melee": 0.127,
+      "Earth Shock": 0.103,
+      "Lightning Shield": 0.089,
+      "Searing Totem": 0.084,
+      "Windfury": 0.048
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Windfury Weapon, Lightning Shield"
     },
     "33": {
-     "seconds": 28.0,
+     "seconds": 27.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.7,
-      "Searing Totem": 0.8,
-      "Lightning Bolt": 3.42,
+      "Lightning Shield": 0.69,
+      "Searing Totem": 0.72,
+      "Lightning Bolt": 3.49,
       "Flame Shock": 0.83,
-      "Melee": 1.41,
-      "Earth Shock": 0.69,
-      "Windfury": 0.47
+      "Melee": 1.43,
+      "Earth Shock": 0.71,
+      "Windfury": 0.51
      },
-     "idle_share": 0.248,
-     "drink_per_kill": 2.46,
-     "eat_per_kill": 4.4,
+     "idle_share": 0.245,
+     "drink_per_kill": 3.26,
+     "eat_per_kill": 3.17,
      "shares": {
-      "Lightning Bolt": 0.45,
-      "Lightning Shield": 0.119,
+      "Lightning Bolt": 0.455,
       "Melee": 0.117,
-      "Flame Shock": 0.116,
-      "Earth Shock": 0.082,
-      "Searing Totem": 0.072,
-      "Windfury": 0.045
+      "Flame Shock": 0.117,
+      "Lightning Shield": 0.114,
+      "Earth Shock": 0.084,
+      "Searing Totem": 0.066,
+      "Windfury": 0.048
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Windfury Weapon, Lightning Shield"
     },
     "34": {
-     "seconds": 28.1,
+     "seconds": 27.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Lightning Shield": 0.6,
-      "Searing Totem": 0.79,
-      "Lightning Bolt": 3.6,
+      "Searing Totem": 0.76,
+      "Lightning Bolt": 3.58,
       "Flame Shock": 0.83,
       "Melee": 1.57,
-      "Earth Shock": 0.76,
-      "Windfury": 0.57
+      "Earth Shock": 0.79,
+      "Windfury": 0.53
      },
-     "idle_share": 0.25,
-     "drink_per_kill": 2.66,
-     "eat_per_kill": 4.2,
+     "idle_share": 0.247,
+     "drink_per_kill": 2.83,
+     "eat_per_kill": 3.58,
      "shares": {
-      "Lightning Bolt": 0.449,
+      "Lightning Bolt": 0.451,
       "Melee": 0.13,
-      "Flame Shock": 0.114,
+      "Flame Shock": 0.113,
       "Lightning Shield": 0.099,
-      "Earth Shock": 0.085,
-      "Searing Totem": 0.069,
-      "Windfury": 0.054
+      "Earth Shock": 0.088,
+      "Searing Totem": 0.068,
+      "Windfury": 0.052
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Windfury Weapon, Lightning Shield"
     },
     "40": {
-     "seconds": 28.4,
+     "seconds": 28.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.56,
-      "Searing Totem": 0.66,
-      "Lightning Bolt": 3.82,
+      "Lightning Shield": 0.57,
+      "Searing Totem": 0.68,
+      "Lightning Bolt": 3.81,
       "Flame Shock": 0.84,
-      "Melee": 1.47,
+      "Melee": 1.49,
       "Earth Shock": 0.76,
-      "Windfury": 0.61
+      "Windfury": 0.54
      },
-     "idle_share": 0.306,
-     "drink_per_kill": 5.45,
-     "eat_per_kill": 3.04,
+     "idle_share": 0.294,
+     "drink_per_kill": 5.85,
+     "eat_per_kill": 1.83,
      "shares": {
-      "Lightning Bolt": 0.46,
-      "Flame Shock": 0.146,
-      "Earth Shock": 0.109,
-      "Lightning Shield": 0.096,
-      "Melee": 0.092,
-      "Searing Totem": 0.054,
-      "Windfury": 0.044
+      "Lightning Bolt": 0.459,
+      "Flame Shock": 0.147,
+      "Earth Shock": 0.108,
+      "Lightning Shield": 0.098,
+      "Melee": 0.094,
+      "Searing Totem": 0.055,
+      "Windfury": 0.038
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Windfury Weapon, Lightning Shield"
     },
     "43": {
-     "seconds": 28.7,
+     "seconds": 28.2,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.6,
-      "Searing Totem": 0.68,
-      "Lightning Bolt": 3.97,
+      "Lightning Shield": 0.61,
+      "Searing Totem": 0.66,
+      "Lightning Bolt": 3.96,
       "Flame Shock": 0.83,
-      "Melee": 1.59,
-      "Earth Shock": 0.79,
-      "Windfury": 0.62
+      "Melee": 1.57,
+      "Earth Shock": 0.8,
+      "Windfury": 0.56
      },
-     "idle_share": 0.295,
-     "drink_per_kill": 5.39,
-     "eat_per_kill": 2.77,
+     "idle_share": 0.282,
+     "drink_per_kill": 5.51,
+     "eat_per_kill": 1.78,
      "shares": {
-      "Lightning Bolt": 0.462,
-      "Flame Shock": 0.139,
-      "Earth Shock": 0.106,
-      "Melee": 0.099,
-      "Lightning Shield": 0.096,
-      "Searing Totem": 0.053,
-      "Windfury": 0.043
+      "Lightning Bolt": 0.461,
+      "Flame Shock": 0.14,
+      "Earth Shock": 0.109,
+      "Melee": 0.098,
+      "Lightning Shield": 0.098,
+      "Searing Totem": 0.052,
+      "Windfury": 0.042
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Windfury Weapon, Lightning Shield"
     },
     "44": {
-     "seconds": 28.2,
+     "seconds": 27.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.58,
-      "Searing Totem": 0.68,
-      "Lightning Bolt": 3.83,
+      "Lightning Shield": 0.59,
+      "Searing Totem": 0.69,
+      "Lightning Bolt": 3.75,
       "Flame Shock": 0.82,
       "Melee": 1.45,
-      "Earth Shock": 0.74,
-      "Windfury": 0.48
+      "Earth Shock": 0.73,
+      "Windfury": 0.52
      },
-     "idle_share": 0.31,
-     "drink_per_kill": 5.53,
-     "eat_per_kill": 3.11,
+     "idle_share": 0.291,
+     "drink_per_kill": 5.69,
+     "eat_per_kill": 2.11,
      "shares": {
-      "Lightning Bolt": 0.513,
-      "Flame Shock": 0.13,
-      "Earth Shock": 0.098,
-      "Lightning Shield": 0.09,
-      "Melee": 0.087,
-      "Searing Totem": 0.048,
-      "Windfury": 0.034
+      "Lightning Bolt": 0.506,
+      "Flame Shock": 0.132,
+      "Earth Shock": 0.096,
+      "Lightning Shield": 0.092,
+      "Melee": 0.088,
+      "Searing Totem": 0.049,
+      "Windfury": 0.037
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Windfury Weapon, Lightning Shield"
     },
     "50": {
-     "seconds": 26.9,
+     "seconds": 26.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.53,
-      "Searing Totem": 0.68,
-      "Lightning Bolt": 3.71,
+      "Lightning Shield": 0.55,
+      "Searing Totem": 0.69,
+      "Lightning Bolt": 3.67,
       "Flame Shock": 0.86,
-      "Melee": 1.49,
-      "Earth Shock": 0.79
+      "Melee": 1.48,
+      "Earth Shock": 0.78
      },
-     "idle_share": 0.301,
-     "drink_per_kill": 4.2,
-     "eat_per_kill": 4.39,
+     "idle_share": 0.281,
+     "drink_per_kill": 3.58,
+     "eat_per_kill": 3.97,
      "shares": {
-      "Lightning Bolt": 0.53,
-      "Earth Shock": 0.123,
-      "Melee": 0.111,
+      "Lightning Bolt": 0.526,
+      "Earth Shock": 0.12,
+      "Melee": 0.115,
       "Flame Shock": 0.102,
-      "Lightning Shield": 0.09,
-      "Searing Totem": 0.043
+      "Lightning Shield": 0.093,
+      "Searing Totem": 0.044
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "60": {
-     "seconds": 26.0,
+     "seconds": 25.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.52,
-      "Searing Totem": 0.68,
-      "Lightning Bolt": 3.63,
+      "Lightning Shield": 0.51,
+      "Searing Totem": 0.66,
+      "Lightning Bolt": 3.68,
       "Flame Shock": 0.91,
       "Melee": 1.65,
       "Earth Shock": 0.86
      },
-     "idle_share": 0.276,
-     "drink_per_kill": 4.22,
-     "eat_per_kill": 3.48,
+     "idle_share": 0.259,
+     "drink_per_kill": 3.82,
+     "eat_per_kill": 2.98,
      "shares": {
-      "Lightning Bolt": 0.517,
-      "Earth Shock": 0.136,
-      "Flame Shock": 0.119,
-      "Melee": 0.108,
-      "Lightning Shield": 0.08,
-      "Searing Totem": 0.04
+      "Lightning Bolt": 0.522,
+      "Earth Shock": 0.133,
+      "Flame Shock": 0.121,
+      "Melee": 0.106,
+      "Lightning Shield": 0.079,
+      "Searing Totem": 0.039
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -742,7 +742,7 @@
    "build": "restoration-leveling",
    "rotation": "enhancement-dps",
    "provisional_order": false,
-   "fingerprint": "64e8eb7f6c54",
+   "fingerprint": "501bc30ee54c",
    "levels": {
     "1": {
      "seconds": 12.4,
@@ -761,15 +761,15 @@
      "standing": "none"
     },
     "4": {
-     "seconds": 15.1,
+     "seconds": 15.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Melee": 2.39,
       "Earth Shock": 1.29
      },
-     "idle_share": 0.014,
+     "idle_share": 0.027,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.21,
+     "eat_per_kill": 0.4,
      "shares": {
       "Melee": 0.785,
       "Earth Shock": 0.215
@@ -779,41 +779,41 @@
      "standing": "none"
     },
     "8": {
-     "seconds": 17.3,
+     "seconds": 17.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.47,
-      "Melee": 2.57,
+      "Lightning Shield": 0.48,
+      "Melee": 2.56,
       "Earth Shock": 1.53
      },
-     "idle_share": 0.072,
-     "drink_per_kill": 0.57,
-     "eat_per_kill": 0.77,
+     "idle_share": 0.105,
+     "drink_per_kill": 0.15,
+     "eat_per_kill": 1.74,
      "shares": {
-      "Melee": 0.591,
+      "Melee": 0.59,
       "Earth Shock": 0.307,
-      "Lightning Shield": 0.102
+      "Lightning Shield": 0.103
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "10": {
-     "seconds": 17.4,
+     "seconds": 17.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Lightning Shield": 0.49,
-      "Searing Totem": 0.92,
-      "Melee": 2.44,
-      "Earth Shock": 1.53
+      "Searing Totem": 0.98,
+      "Melee": 2.39,
+      "Earth Shock": 1.5
      },
-     "idle_share": 0.056,
-     "drink_per_kill": 0.12,
-     "eat_per_kill": 0.86,
+     "idle_share": 0.088,
+     "drink_per_kill": 0,
+     "eat_per_kill": 1.56,
      "shares": {
-      "Melee": 0.493,
-      "Earth Shock": 0.28,
-      "Searing Totem": 0.136,
+      "Melee": 0.484,
+      "Earth Shock": 0.277,
+      "Searing Totem": 0.147,
       "Lightning Shield": 0.092
      },
      "pet_sources": [],
@@ -821,232 +821,232 @@
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "19": {
-     "seconds": 23.9,
+     "seconds": 24.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Lightning Shield": 0.61,
-      "Searing Totem": 0.94,
-      "Melee": 3.25,
-      "Earth Shock": 2.04
-     },
-     "idle_share": 0.198,
-     "drink_per_kill": 0.24,
-     "eat_per_kill": 4.25,
-     "shares": {
-      "Melee": 0.49,
-      "Earth Shock": 0.329,
-      "Lightning Shield": 0.094,
-      "Searing Totem": 0.087
-     },
-     "pet_sources": [],
-     "pet_deaths_per_100": 0.0,
-     "standing": "Rockbiter Weapon, Lightning Shield"
-    },
-    "20": {
-     "seconds": 23.8,
-     "deaths_per_100": 0.0,
-     "casts": {
-      "Lightning Shield": 0.61,
-      "Searing Totem": 0.95,
-      "Melee": 3.21,
-      "Earth Shock": 2.02
-     },
-     "idle_share": 0.198,
-     "drink_per_kill": 0.24,
-     "eat_per_kill": 4.45,
-     "shares": {
-      "Melee": 0.478,
-      "Earth Shock": 0.309,
-      "Searing Totem": 0.125,
-      "Lightning Shield": 0.088
-     },
-     "pet_sources": [],
-     "pet_deaths_per_100": 0.0,
-     "standing": "Rockbiter Weapon, Lightning Shield"
-    },
-    "27": {
-     "seconds": 28.1,
-     "deaths_per_100": 0.0,
-     "casts": {
-      "Lightning Shield": 0.75,
-      "Searing Totem": 0.87,
-      "Melee": 3.84,
-      "Earth Shock": 2.22
-     },
-     "idle_share": 0.249,
-     "drink_per_kill": 1.6,
-     "eat_per_kill": 5.62,
-     "shares": {
-      "Melee": 0.454,
-      "Earth Shock": 0.364,
-      "Lightning Shield": 0.103,
-      "Searing Totem": 0.079
-     },
-     "pet_sources": [],
-     "pet_deaths_per_100": 0.0,
-     "standing": "Rockbiter Weapon, Lightning Shield"
-    },
-    "28": {
-     "seconds": 28.8,
-     "deaths_per_100": 0.0,
-     "casts": {
-      "Lightning Shield": 0.69,
-      "Searing Totem": 0.93,
-      "Melee": 4.08,
-      "Earth Shock": 2.34
-     },
-     "idle_share": 0.241,
-     "drink_per_kill": 1.02,
-     "eat_per_kill": 5.84,
-     "shares": {
-      "Melee": 0.468,
-      "Earth Shock": 0.362,
-      "Lightning Shield": 0.088,
-      "Searing Totem": 0.082
-     },
-     "pet_sources": [],
-     "pet_deaths_per_100": 0.0,
-     "standing": "Rockbiter Weapon, Lightning Shield"
-    },
-    "30": {
-     "seconds": 29.3,
-     "deaths_per_100": 0.0,
-     "casts": {
-      "Lightning Shield": 0.66,
       "Searing Totem": 0.89,
-      "Flame Shock": 1.52,
-      "Melee": 4.04,
-      "Earth Shock": 1.04,
-      "Windfury": 1.5
+      "Melee": 3.28,
+      "Earth Shock": 2.03
      },
-     "idle_share": 0.253,
-     "drink_per_kill": 1.94,
-     "eat_per_kill": 5.82,
+     "idle_share": 0.202,
+     "drink_per_kill": 0.8,
+     "eat_per_kill": 3.5,
      "shares": {
-      "Melee": 0.311,
-      "Flame Shock": 0.234,
-      "Earth Shock": 0.144,
-      "Windfury": 0.136,
-      "Searing Totem": 0.101,
-      "Lightning Shield": 0.074
-     },
-     "pet_sources": [],
-     "pet_deaths_per_100": 0.0,
-     "standing": "Windfury Weapon, Lightning Shield"
-    },
-    "35": {
-     "seconds": 31.8,
-     "deaths_per_100": 0.0,
-     "casts": {
-      "Lightning Shield": 0.66,
-      "Searing Totem": 0.85,
-      "Flame Shock": 1.75,
-      "Melee": 4.57,
-      "Earth Shock": 1.2,
-      "Windfury": 1.75
-     },
-     "idle_share": 0.254,
-     "drink_per_kill": 2.25,
-     "eat_per_kill": 5.89,
-     "shares": {
-      "Melee": 0.328,
-      "Flame Shock": 0.22,
-      "Windfury": 0.149,
-      "Earth Shock": 0.127,
-      "Lightning Shield": 0.092,
-      "Searing Totem": 0.085
-     },
-     "pet_sources": [],
-     "pet_deaths_per_100": 0.0,
-     "standing": "Windfury Weapon, Lightning Shield"
-    },
-    "40": {
-     "seconds": 34.1,
-     "deaths_per_100": 0.0,
-     "casts": {
-      "Lightning Shield": 0.7,
-      "Searing Totem": 0.85,
-      "Flame Shock": 1.72,
-      "Melee": 4.51,
-      "Earth Shock": 1.1
-     },
-     "idle_share": 0.308,
-     "drink_per_kill": 5.7,
-     "eat_per_kill": 7.03,
-     "shares": {
-      "Melee": 0.402,
-      "Flame Shock": 0.256,
-      "Earth Shock": 0.153,
-      "Lightning Shield": 0.105,
+      "Melee": 0.492,
+      "Earth Shock": 0.33,
+      "Lightning Shield": 0.095,
       "Searing Totem": 0.083
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
-    "49": {
-     "seconds": 37.3,
+    "20": {
+     "seconds": 23.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.75,
-      "Searing Totem": 0.79,
-      "Flame Shock": 1.93,
-      "Melee": 5.17,
-      "Earth Shock": 1.28
+      "Lightning Shield": 0.62,
+      "Searing Totem": 0.91,
+      "Melee": 3.22,
+      "Earth Shock": 2.03
      },
-     "idle_share": 0.306,
-     "drink_per_kill": 6.71,
-     "eat_per_kill": 6.77,
+     "idle_share": 0.192,
+     "drink_per_kill": 0.56,
+     "eat_per_kill": 3.82,
      "shares": {
-      "Melee": 0.414,
-      "Flame Shock": 0.219,
-      "Earth Shock": 0.194,
+      "Melee": 0.477,
+      "Earth Shock": 0.313,
+      "Searing Totem": 0.121,
+      "Lightning Shield": 0.09
+     },
+     "pet_sources": [],
+     "pet_deaths_per_100": 0.0,
+     "standing": "Rockbiter Weapon, Lightning Shield"
+    },
+    "27": {
+     "seconds": 27.9,
+     "deaths_per_100": 0.0,
+     "casts": {
+      "Lightning Shield": 0.74,
+      "Searing Totem": 0.85,
+      "Melee": 3.81,
+      "Earth Shock": 2.21
+     },
+     "idle_share": 0.248,
+     "drink_per_kill": 2.21,
+     "eat_per_kill": 4.5,
+     "shares": {
+      "Melee": 0.459,
+      "Earth Shock": 0.362,
+      "Lightning Shield": 0.103,
+      "Searing Totem": 0.076
+     },
+     "pet_sources": [],
+     "pet_deaths_per_100": 0.0,
+     "standing": "Rockbiter Weapon, Lightning Shield"
+    },
+    "28": {
+     "seconds": 28.7,
+     "deaths_per_100": 0.0,
+     "casts": {
+      "Lightning Shield": 0.61,
+      "Searing Totem": 0.86,
+      "Melee": 4.15,
+      "Earth Shock": 2.4
+     },
+     "idle_share": 0.231,
+     "drink_per_kill": 2.04,
+     "eat_per_kill": 4.4,
+     "shares": {
+      "Melee": 0.472,
+      "Earth Shock": 0.372,
+      "Lightning Shield": 0.079,
+      "Searing Totem": 0.078
+     },
+     "pet_sources": [],
+     "pet_deaths_per_100": 0.0,
+     "standing": "Rockbiter Weapon, Lightning Shield"
+    },
+    "30": {
+     "seconds": 29.2,
+     "deaths_per_100": 0.0,
+     "casts": {
+      "Lightning Shield": 0.61,
+      "Searing Totem": 0.88,
+      "Flame Shock": 1.53,
+      "Melee": 4.03,
+      "Earth Shock": 1.05,
+      "Windfury": 1.56
+     },
+     "idle_share": 0.25,
+     "drink_per_kill": 2.28,
+     "eat_per_kill": 4.84,
+     "shares": {
+      "Melee": 0.31,
+      "Flame Shock": 0.235,
+      "Earth Shock": 0.145,
+      "Windfury": 0.141,
+      "Searing Totem": 0.1,
+      "Lightning Shield": 0.069
+     },
+     "pet_sources": [],
+     "pet_deaths_per_100": 0.0,
+     "standing": "Windfury Weapon, Lightning Shield"
+    },
+    "35": {
+     "seconds": 32.2,
+     "deaths_per_100": 0.0,
+     "casts": {
+      "Lightning Shield": 0.58,
+      "Searing Totem": 0.83,
+      "Flame Shock": 1.77,
+      "Melee": 4.68,
+      "Earth Shock": 1.23,
+      "Windfury": 1.72
+     },
+     "idle_share": 0.252,
+     "drink_per_kill": 3.58,
+     "eat_per_kill": 4.28,
+     "shares": {
+      "Melee": 0.331,
+      "Flame Shock": 0.225,
+      "Windfury": 0.148,
+      "Earth Shock": 0.131,
+      "Searing Totem": 0.083,
+      "Lightning Shield": 0.081
+     },
+     "pet_sources": [],
+     "pet_deaths_per_100": 0.0,
+     "standing": "Windfury Weapon, Lightning Shield"
+    },
+    "40": {
+     "seconds": 33.1,
+     "deaths_per_100": 0.0,
+     "casts": {
+      "Lightning Shield": 0.74,
+      "Searing Totem": 0.89,
+      "Flame Shock": 1.71,
+      "Melee": 4.5,
+      "Earth Shock": 1.08
+     },
+     "idle_share": 0.291,
+     "drink_per_kill": 4.53,
+     "eat_per_kill": 6.61,
+     "shares": {
+      "Melee": 0.399,
+      "Flame Shock": 0.253,
+      "Earth Shock": 0.151,
       "Lightning Shield": 0.112,
-      "Searing Totem": 0.061
+      "Searing Totem": 0.084
+     },
+     "pet_sources": [],
+     "pet_deaths_per_100": 0.0,
+     "standing": "Rockbiter Weapon, Lightning Shield"
+    },
+    "49": {
+     "seconds": 36.7,
+     "deaths_per_100": 0.0,
+     "casts": {
+      "Lightning Shield": 0.68,
+      "Searing Totem": 0.76,
+      "Flame Shock": 1.94,
+      "Melee": 5.36,
+      "Earth Shock": 1.26
+     },
+     "idle_share": 0.281,
+     "drink_per_kill": 6.45,
+     "eat_per_kill": 5.77,
+     "shares": {
+      "Melee": 0.428,
+      "Flame Shock": 0.221,
+      "Earth Shock": 0.191,
+      "Lightning Shield": 0.102,
+      "Searing Totem": 0.058
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "50": {
-     "seconds": 37.0,
+     "seconds": 36.2,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.79,
-      "Searing Totem": 0.79,
-      "Melee": 5.21,
-      "Earth Shock": 2.76
+      "Lightning Shield": 0.7,
+      "Searing Totem": 0.73,
+      "Melee": 5.4,
+      "Earth Shock": 2.77
      },
-     "idle_share": 0.309,
-     "drink_per_kill": 6.37,
-     "eat_per_kill": 7.25,
+     "idle_share": 0.279,
+     "drink_per_kill": 6.32,
+     "eat_per_kill": 6.14,
      "shares": {
-      "Melee": 0.411,
-      "Earth Shock": 0.403,
-      "Lightning Shield": 0.113,
-      "Searing Totem": 0.073
+      "Melee": 0.428,
+      "Earth Shock": 0.406,
+      "Lightning Shield": 0.1,
+      "Searing Totem": 0.067
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Rockbiter Weapon, Lightning Shield"
     },
     "60": {
-     "seconds": 39.3,
+     "seconds": 38.3,
      "deaths_per_100": 0.0,
      "casts": {
-      "Lightning Shield": 0.69,
-      "Searing Totem": 0.83,
-      "Melee": 5.92,
-      "Earth Shock": 3.11
+      "Lightning Shield": 0.68,
+      "Searing Totem": 0.75,
+      "Melee": 6.16,
+      "Earth Shock": 3.04
      },
-     "idle_share": 0.289,
-     "drink_per_kill": 7.35,
-     "eat_per_kill": 6.39,
+     "idle_share": 0.253,
+     "drink_per_kill": 6.78,
+     "eat_per_kill": 5.57,
      "shares": {
-      "Earth Shock": 0.447,
-      "Melee": 0.386,
-      "Lightning Shield": 0.094,
-      "Searing Totem": 0.073
+      "Earth Shock": 0.439,
+      "Melee": 0.404,
+      "Lightning Shield": 0.092,
+      "Searing Totem": 0.066
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,

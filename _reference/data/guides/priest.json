@@ -36,11 +36,11 @@
     "plan": "Shadow levels on a short loop: **Shadow Word: Pain** and **Mind Blast** land while the mob runs in, **Mind Flay** slows and kills it, and **Shadow Word: Death** or your wand finishes it. **Shadowform** at 40 is the big step. In the fight lab a kill takes about 24 seconds level-weighted (20 at level 60), the fastest priest leveling page by far.",
     "why": [
      "Open from as far away as you can: the fight lab casts the instants first (**Vampiric Embrace** from 39 when it is ready, then **Shadow Word: Pain**) and **Mind Blast**, your biggest hit, right after, so they land while the mob walks in. **Shadow Reach** (19 and 23) adds 20% range to your Shadow spells.",
-     "**Mind Flay** (level 20) is your filler while you have more than 30% of your mana (below that the tuned rules use your wand): it slows the mob by 50% while you channel, so a mob walking in reaches you later, and **Improved Mind Flay** (21-22) makes each tick 20% stronger than the last. **Mind Blast** goes out whenever it is ready; **Improved Mind Blast** (24, 31-34) takes 2.5 seconds off its 8-second cooldown.",
+     "**Mind Flay** (level 20) is your filler down to the last of your mana (the tuned rules of 2026-12-08; before, they wanded below 30% mana): it slows the mob by 50% while you channel, so a mob walking in reaches you later, and **Improved Mind Flay** (21-22) makes each tick 20% stronger than the last. **Mind Blast** goes out whenever it is ready; **Improved Mind Blast** (24, 31-34) takes 2.5 seconds off its 8-second cooldown.",
      "**Shadow Word: Death** (32) finishes: the fight lab casts it when one cast will kill the mob, so its backlash (30% of your maximum health when the target survives) never lands. **Early Demise** (35, its second point at 52) adds 15% crit chance to it, 30% with both points, on a mob at or below 20% of its health, and the lab casts it there too. The tooltip gives no other bonus, so that cast can leave the mob alive and cost you the backlash.",
      "Before 20 your wand fills the gaps between **Mind Blast** casts and finishes: when a mob has a hit or two of wand damage left, a new spell is wasted mana.",
      "**Vampiric Embrace** (39) is your heal once **Shadowform** stops real heals: for 30 seconds your party heals for 20% of the Shadow damage you deal to that mob, and the fight lab casts it whenever it is ready. **Shadowform** (40) adds 10% Shadow damage, halves your Shadow costs and takes 15% off physical damage: time per kill drops from 37 seconds at level 39 to 22 at level 40.",
-     "Mana: **Spirit Tap** (10-14) gives a chance after a kill to double your Spirit for 15 seconds and keeps half your regeneration going meanwhile, and **Shadowform** halves your Shadow costs, so the tuned rules drink only below 15% mana. They also skip the pre-pull **Power Word: Shield** unless you start a pull below half your health: the shield is not a Shadow spell and costs full mana. Below 30% mana they wand instead of channelling **Mind Flay** (a 2026-11-15 rule, under 1% faster per kill)."
+     "Mana: **Spirit Tap** (10-14) gives a chance after a kill to double your Spirit for 15 seconds and keeps half your regeneration going meanwhile, and **Shadowform** halves your Shadow costs, so the tuned rules drink only below 15% mana. They also skip the pre-pull **Power Word: Shield** unless you start a pull below half your health: the shield is not a Shadow spell and costs full mana. Since 2026-12-08 they channel **Mind Flay** to the last of your mana (the 2026-11-15 rule that wanded below 30% mana was about 0.5% slower per kill)."
     ],
     "caveats": [
      "The tuned rules never cast **Devouring Plague** (it costs a lot of mana and most mobs die before its 24 seconds end) nor **Smite**.",
@@ -55,7 +55,7 @@
     ],
     "written": "2026-11-15",
     "rotations": {
-     "leveling:shadow-dps": "cade49498bb2",
+     "leveling:shadow-dps": "c9b73fc5178c",
      "leveling:holy-leveling": "4eaaffdacec0",
      "leveling:discipline-leveling": "5fd49f4613a7"
     }
@@ -111,7 +111,7 @@
     ],
     "written": "2026-11-15",
     "rotations": {
-     "leveling:shadow-dps": "cade49498bb2",
+     "leveling:shadow-dps": "c9b73fc5178c",
      "leveling:holy-leveling": "4eaaffdacec0",
      "leveling:discipline-leveling": "5fd49f4613a7"
     }
@@ -167,7 +167,7 @@
     ],
     "written": "2026-11-15",
     "rotations": {
-     "leveling:shadow-dps": "cade49498bb2",
+     "leveling:shadow-dps": "c9b73fc5178c",
      "leveling:holy-leveling": "4eaaffdacec0",
      "leveling:discipline-leveling": "5fd49f4613a7"
     }
@@ -222,7 +222,7 @@
     ],
     "written": "2026-11-09",
     "rotations": {
-     "leveling:shadow-dps": "cade49498bb2",
+     "leveling:shadow-dps": "c9b73fc5178c",
      "leveling:holy-leveling": "4eaaffdacec0",
      "leveling:discipline-leveling": "5fd49f4613a7"
     }
@@ -235,7 +235,7 @@
      "**Shadow Word: Pain** (and **Vampiric Embrace** when the build has it) go out first, then **Mind Blast**, so they land while the mob walks in.",
      "**Mind Flay** is the filler: it slows the mob by 50% while you channel. The build needs the **Mind Flay** talent: without it the list has no filler and your wand does the work.",
      "**Shadow Word: Death** (level 32) when one cast will kill the mob, so its backlash (30% of your maximum health when the target survives) never lands; **Early Demise** adds crit chance to it at or below 20% health, and the lab casts it there too.",
-     "Mana: the tuned Shadow rules drink only below 15%, shield before a pull only below half your health and wand instead of channelling **Mind Flay** below 30% mana. **Spirit Tap** doubles your Spirit after a kill, **Meditation** keeps half your regeneration going while you cast and **Twin Disciplines** makes your instants and **Mind Flay** stronger. Whenever you sit down to drink or eat, do both while the other bar is not full: it costs no extra time (the tuned rules of 2026-11-17)."
+     "Mana: the tuned Shadow rules drink only below 15%, shield before a pull only below half your health and channel **Mind Flay** to the last of your mana. **Spirit Tap** doubles your Spirit after a kill, **Meditation** keeps half your regeneration going while you cast and **Twin Disciplines** makes your instants and **Mind Flay** stronger. Whenever you sit down to drink or eat, do both while the other bar is not full: it costs no extra time (the tuned rules of 2026-11-17)."
     ],
     "caveats": [
      "The tuned rules never cast **Devouring Plague** or **Smite**, and the Shadow list has no **Penance** line: Discipline's **Smite** and **Penance** talents do nothing on it.",
@@ -247,7 +247,7 @@
     ],
     "written": "2026-11-15",
     "rotations": {
-     "leveling:shadow-dps": "cade49498bb2",
+     "leveling:shadow-dps": "c9b73fc5178c",
      "leveling:holy-leveling": "4eaaffdacec0",
      "leveling:discipline-leveling": "5fd49f4613a7"
     }
@@ -271,7 +271,7 @@
     ],
     "written": "2026-11-15",
     "rotations": {
-     "leveling:shadow-dps": "cade49498bb2",
+     "leveling:shadow-dps": "c9b73fc5178c",
      "leveling:holy-leveling": "4eaaffdacec0",
      "leveling:discipline-leveling": "5fd49f4613a7"
     }

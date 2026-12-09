@@ -208,6 +208,12 @@ True BiS only when the raids open.
     Warblade of Caer Darrow, Dreadfrost Saber and Defias Juggernaut, Moonsilver Blade. Named on the affected pages.
   - Elemental Focus Band and Wavefront Necklace (the Abyssal lords): upstream dates them phase 2 at 9d41fb0, so 41 True BiS sets break
     the list rule: for the re-make.
+  - Added 2026-12-09 (the Delegator; read-only, nothing adopts from it): Blizzard's profession hotfixes of 2026-12-08 (reputation
+    recipes' crafting costs cut, reputation gains raised, required levels raised to the skill tier; Craftsman's Writs one-time quests;
+    two new one-time quests). When the client data hold the pushes: every recipe whose reagents or amounts changed since the
+    2026-12-01 store (old -> new, per profession), marked reputation or writ craft, and whether any touch Arcea's Tailoring and
+    Enchanting plans or the gold-recipes draft (arcea-gold-recipes-1207.md). If the client is still 71309 with no newer push cached,
+    say so (the Delegator asks the user to open the game once). No page or To-do change without the Delegator's answer.
 
 **Before 2026-12-09:** all of B, and C's raid half if the second batch is in data by the evening of 12-08. The leveling half can follow
 on the same pin.

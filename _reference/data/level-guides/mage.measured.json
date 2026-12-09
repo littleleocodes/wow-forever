@@ -1,6 +1,6 @@
 {
  "class": "mage",
- "date": "2026-12-04",
+ "date": "2026-12-09",
  "fights": 400,
  "seed": 3,
  "guides": {
@@ -8,7 +8,7 @@
    "build": "frost-open-leveling",
    "rotation": "frost-leveling",
    "provisional_order": false,
-   "fingerprint": "525d5c82a914",
+   "fingerprint": "c2ee753f8b82",
    "levels": {
     "1": {
      "seconds": 12.9,
@@ -18,7 +18,7 @@
      },
      "idle_share": 0.004,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.05,
+     "eat_per_kill": 0.06,
      "shares": {
       "Wand": 1.0
      },
@@ -27,14 +27,14 @@
      "standing": "Frost Armor"
     },
     "4": {
-     "seconds": 19.3,
+     "seconds": 19.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Frostbolt": 4.76,
       "Wand": 0.81
      },
-     "idle_share": 0.144,
-     "drink_per_kill": 2.78,
+     "idle_share": 0.132,
+     "drink_per_kill": 2.52,
      "eat_per_kill": 0,
      "shares": {
       "Frostbolt": 0.885,
@@ -45,15 +45,15 @@
      "standing": "Frost Armor"
     },
     "6": {
-     "seconds": 23.4,
+     "seconds": 22.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Frostbolt": 5.79,
       "Fire Blast": 0.65,
       "Wand": 0.41
      },
-     "idle_share": 0.216,
-     "drink_per_kill": 5.05,
+     "idle_share": 0.198,
+     "drink_per_kill": 4.51,
      "eat_per_kill": 0,
      "shares": {
       "Frostbolt": 0.822,
@@ -65,43 +65,43 @@
      "standing": "Frost Armor"
     },
     "10": {
-     "seconds": 25.6,
+     "seconds": 25.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Frostbolt": 4.92,
-      "Wand": 1.44,
+      "Wand": 1.43,
       "Frost Nova": 0.65,
       "Fire Blast": 0.37
      },
-     "idle_share": 0.206,
-     "drink_per_kill": 5.29,
+     "idle_share": 0.186,
+     "drink_per_kill": 4.63,
      "eat_per_kill": 0,
      "shares": {
       "Frostbolt": 0.76,
       "Wand": 0.109,
       "Frost Nova": 0.07,
-      "Fire Blast": 0.06
+      "Fire Blast": 0.061
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Frost Armor"
     },
     "19": {
-     "seconds": 31.8,
+     "seconds": 30.7,
      "deaths_per_100": 0.0,
      "casts": {
       "Frostbolt": 6.88,
-      "Wand": 1.73,
+      "Wand": 1.75,
       "Frost Nova": 0.8,
-      "Fire Blast": 0.48
+      "Fire Blast": 0.46
      },
-     "idle_share": 0.236,
-     "drink_per_kill": 7.36,
-     "eat_per_kill": 0.42,
+     "idle_share": 0.21,
+     "drink_per_kill": 6.26,
+     "eat_per_kill": 0.98,
      "shares": {
       "Frostbolt": 0.795,
-      "Wand": 0.09,
-      "Fire Blast": 0.072,
+      "Wand": 0.092,
+      "Fire Blast": 0.07,
       "Frost Nova": 0.043
      },
      "pet_sources": [],
@@ -109,72 +109,72 @@
      "standing": "Frost Armor"
     },
     "20": {
-     "seconds": 26.6,
+     "seconds": 26.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Frostbolt": 4.62,
+      "Frostbolt": 4.61,
       "Frost Nova": 0.69,
       "Ice Lance": 0.92,
       "Wand": 0.67,
-      "Fire Blast": 0.12
+      "Fire Blast": 0.14
      },
-     "idle_share": 0.187,
-     "drink_per_kill": 4.03,
-     "eat_per_kill": 0.82,
+     "idle_share": 0.171,
+     "drink_per_kill": 3.1,
+     "eat_per_kill": 1.31,
      "shares": {
-      "Frostbolt": 0.73,
-      "Ice Lance": 0.185,
+      "Frostbolt": 0.728,
+      "Ice Lance": 0.186,
       "Frost Nova": 0.034,
-      "Wand": 0.034,
-      "Fire Blast": 0.017
+      "Wand": 0.033,
+      "Fire Blast": 0.02
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Frost Armor"
     },
     "24": {
-     "seconds": 29.3,
+     "seconds": 28.8,
      "deaths_per_100": 0.0,
      "casts": {
-      "Frostbolt": 5.54,
-      "Frost Nova": 0.93,
-      "Ice Lance": 1.24,
-      "Wand": 0.81,
+      "Frostbolt": 5.57,
+      "Frost Nova": 0.94,
+      "Ice Lance": 1.23,
+      "Wand": 0.77,
       "Counterspell": 0.22,
-      "Fire Blast": 0.2
+      "Fire Blast": 0.16
      },
-     "idle_share": 0.152,
-     "drink_per_kill": 2.76,
-     "eat_per_kill": 1.59,
+     "idle_share": 0.137,
+     "drink_per_kill": 1.78,
+     "eat_per_kill": 2.11,
      "shares": {
-      "Frostbolt": 0.696,
-      "Ice Lance": 0.198,
-      "Wand": 0.038,
-      "Frost Nova": 0.035,
-      "Fire Blast": 0.033
+      "Frostbolt": 0.702,
+      "Ice Lance": 0.201,
+      "Wand": 0.036,
+      "Frost Nova": 0.034,
+      "Fire Blast": 0.027
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Frost Armor"
     },
     "29": {
-     "seconds": 31.8,
+     "seconds": 31.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Frostbolt": 4.52,
-      "Wand": 1.82,
-      "Frost Nova": 0.98,
-      "Ice Lance": 1.34,
+      "Frostbolt": 4.5,
+      "Wand": 1.79,
+      "Frost Nova": 0.99,
+      "Ice Lance": 1.33,
       "Fire Blast": 0.36,
       "Counterspell": 0.18
      },
-     "idle_share": 0.169,
-     "drink_per_kill": 3.43,
-     "eat_per_kill": 1.99,
+     "idle_share": 0.154,
+     "drink_per_kill": 2.43,
+     "eat_per_kill": 2.38,
      "shares": {
       "Frostbolt": 0.594,
-      "Ice Lance": 0.256,
-      "Wand": 0.068,
+      "Ice Lance": 0.257,
+      "Wand": 0.067,
       "Fire Blast": 0.043,
       "Frost Nova": 0.039
      },
@@ -183,23 +183,23 @@
      "standing": "Frost Armor"
     },
     "30": {
-     "seconds": 30.8,
+     "seconds": 30.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Frostbolt": 4.45,
-      "Wand": 1.28,
-      "Frost Nova": 0.98,
+      "Wand": 1.27,
+      "Frost Nova": 0.97,
       "Ice Lance": 1.48,
-      "Fire Blast": 0.34,
+      "Fire Blast": 0.35,
       "Counterspell": 0.17
      },
-     "idle_share": 0.17,
-     "drink_per_kill": 3.94,
-     "eat_per_kill": 1.2,
+     "idle_share": 0.157,
+     "drink_per_kill": 2.88,
+     "eat_per_kill": 1.68,
      "shares": {
       "Frostbolt": 0.573,
-      "Ice Lance": 0.285,
-      "Fire Blast": 0.057,
+      "Ice Lance": 0.283,
+      "Fire Blast": 0.058,
       "Wand": 0.045,
       "Frost Nova": 0.04
      },
@@ -208,23 +208,23 @@
      "standing": "Ice Armor"
     },
     "39": {
-     "seconds": 31.0,
+     "seconds": 30.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Frostbolt": 4.75,
-      "Ice Lance": 1.65,
-      "Wand": 1.83,
+      "Frostbolt": 4.73,
+      "Ice Lance": 1.63,
+      "Wand": 1.79,
       "Fire Blast": 0.21,
-      "Frost Nova": 0.88,
+      "Frost Nova": 0.87,
       "Counterspell": 0.15
      },
-     "idle_share": 0.14,
-     "drink_per_kill": 2.41,
-     "eat_per_kill": 1.66,
+     "idle_share": 0.13,
+     "drink_per_kill": 1.91,
+     "eat_per_kill": 2.0,
      "shares": {
-      "Frostbolt": 0.64,
-      "Ice Lance": 0.259,
-      "Wand": 0.05,
+      "Frostbolt": 0.638,
+      "Ice Lance": 0.261,
+      "Wand": 0.049,
       "Fire Blast": 0.031,
       "Frost Nova": 0.02
      },
@@ -233,77 +233,78 @@
      "standing": "Mage Armor"
     },
     "40": {
-     "seconds": 28.9,
+     "seconds": 28.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Frostbolt": 4.15,
-      "Ice Lance": 1.51,
-      "Wand": 1.43,
+      "Frostbolt": 4.2,
+      "Ice Lance": 1.53,
+      "Wand": 1.52,
       "Frost Nova": 0.8,
-      "Ice Barrier": 0.17,
+      "Ice Barrier": 0.18,
       "Counterspell": 0.14,
-      "Fire Blast": 0.12
+      "Fire Blast": 0.1
      },
-     "idle_share": 0.165,
-     "drink_per_kill": 4.35,
-     "eat_per_kill": 0,
+     "idle_share": 0.147,
+     "drink_per_kill": 3.71,
+     "eat_per_kill": 0.07,
      "shares": {
       "Frostbolt": 0.637,
       "Ice Lance": 0.278,
-      "Wand": 0.038,
-      "Frost Nova": 0.03,
-      "Fire Blast": 0.017
+      "Wand": 0.04,
+      "Frost Nova": 0.031,
+      "Fire Blast": 0.015
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Mage Armor"
     },
     "50": {
-     "seconds": 25.3,
+     "seconds": 24.7,
      "deaths_per_100": 0.0,
      "casts": {
-      "Frostbolt": 3.47,
-      "Wand": 1.28,
-      "Frost Nova": 0.71,
-      "Ice Lance": 1.28,
-      "Fire Blast": 0.06,
-      "Ice Barrier": 0.17,
+      "Frostbolt": 3.45,
+      "Wand": 1.22,
+      "Frost Nova": 0.72,
+      "Ice Lance": 1.33,
+      "Fire Blast": 0.05,
+      "Ice Barrier": 0.15,
       "Counterspell": 0.13
      },
-     "idle_share": 0.147,
-     "drink_per_kill": 3.33,
+     "idle_share": 0.132,
+     "drink_per_kill": 2.9,
      "eat_per_kill": 0,
      "shares": {
-      "Frostbolt": 0.608,
+      "Frostbolt": 0.612,
       "Ice Lance": 0.329,
-      "Wand": 0.035,
+      "Wand": 0.033,
       "Frost Nova": 0.019,
-      "Fire Blast": 0.008
+      "Fire Blast": 0.007
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Mage Armor"
     },
     "60": {
-     "seconds": 24.2,
+     "seconds": 23.8,
      "deaths_per_100": 0.0,
      "casts": {
-      "Frostbolt": 3.48,
-      "Wand": 1.32,
-      "Frost Nova": 0.72,
+      "Frostbolt": 3.49,
+      "Wand": 1.31,
+      "Frost Nova": 0.71,
       "Ice Lance": 1.36,
-      "Fire Blast": 0.04,
-      "Ice Barrier": 0.17,
+      "Fire Blast": 0.05,
+      "Ice Barrier": 0.15,
       "Counterspell": 0.08
      },
-     "idle_share": 0.107,
-     "drink_per_kill": 2.26,
+     "idle_share": 0.093,
+     "drink_per_kill": 1.9,
      "eat_per_kill": 0,
      "shares": {
-      "Frostbolt": 0.578,
-      "Ice Lance": 0.366,
+      "Frostbolt": 0.585,
+      "Ice Lance": 0.359,
       "Wand": 0.033,
-      "Frost Nova": 0.018
+      "Frost Nova": 0.018,
+      "Fire Blast": 0.006
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -315,7 +316,7 @@
    "build": "arcane-frost-open-leveling",
    "rotation": "barrage-frost-leveling",
    "provisional_order": false,
-   "fingerprint": "c3c33c658e96",
+   "fingerprint": "7d7dc9a5eae7",
    "levels": {
     "1": {
      "seconds": 12.9,
@@ -325,7 +326,7 @@
      },
      "idle_share": 0.004,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.05,
+     "eat_per_kill": 0.06,
      "shares": {
       "Wand": 1.0
      },
@@ -334,14 +335,14 @@
      "standing": "Frost Armor"
     },
     "4": {
-     "seconds": 19.3,
+     "seconds": 19.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Frostbolt": 4.76,
       "Wand": 0.81
      },
-     "idle_share": 0.144,
-     "drink_per_kill": 2.78,
+     "idle_share": 0.132,
+     "drink_per_kill": 2.52,
      "eat_per_kill": 0,
      "shares": {
       "Frostbolt": 0.885,
@@ -352,15 +353,15 @@
      "standing": "Frost Armor"
     },
     "6": {
-     "seconds": 23.4,
+     "seconds": 22.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Frostbolt": 5.79,
       "Fire Blast": 0.65,
       "Wand": 0.41
      },
-     "idle_share": 0.216,
-     "drink_per_kill": 5.05,
+     "idle_share": 0.198,
+     "drink_per_kill": 4.51,
      "eat_per_kill": 0,
      "shares": {
       "Frostbolt": 0.822,
@@ -372,43 +373,43 @@
      "standing": "Frost Armor"
     },
     "10": {
-     "seconds": 25.6,
+     "seconds": 25.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Frostbolt": 4.92,
-      "Wand": 1.44,
+      "Wand": 1.43,
       "Frost Nova": 0.65,
       "Fire Blast": 0.37
      },
-     "idle_share": 0.206,
-     "drink_per_kill": 5.29,
+     "idle_share": 0.186,
+     "drink_per_kill": 4.63,
      "eat_per_kill": 0,
      "shares": {
       "Frostbolt": 0.76,
       "Wand": 0.109,
       "Frost Nova": 0.07,
-      "Fire Blast": 0.06
+      "Fire Blast": 0.061
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Frost Armor"
     },
     "19": {
-     "seconds": 32.5,
-     "deaths_per_100": 0.0,
+     "seconds": 31.7,
+     "deaths_per_100": 0.25,
      "casts": {
-      "Frostbolt": 6.86,
-      "Wand": 1.79,
+      "Frostbolt": 6.88,
+      "Wand": 1.86,
       "Frost Nova": 0.8,
-      "Fire Blast": 0.52
+      "Fire Blast": 0.47
      },
-     "idle_share": 0.233,
-     "drink_per_kill": 7.43,
-     "eat_per_kill": 0.39,
+     "idle_share": 0.204,
+     "drink_per_kill": 5.96,
+     "eat_per_kill": 0.95,
      "shares": {
-      "Frostbolt": 0.789,
-      "Wand": 0.093,
-      "Fire Blast": 0.077,
+      "Frostbolt": 0.791,
+      "Wand": 0.097,
+      "Fire Blast": 0.071,
       "Frost Nova": 0.041
      },
      "pet_sources": [],
@@ -416,48 +417,48 @@
      "standing": "Frost Armor"
     },
     "20": {
-     "seconds": 26.7,
+     "seconds": 26.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Frostbolt": 4.09,
-      "Wand": 1.39,
-      "Frost Nova": 0.72,
-      "Ice Lance": 1.15,
+      "Wand": 1.36,
+      "Frost Nova": 0.71,
+      "Ice Lance": 1.16,
       "Fire Blast": 0.12
      },
-     "idle_share": 0.163,
-     "drink_per_kill": 3.48,
-     "eat_per_kill": 0.7,
+     "idle_share": 0.151,
+     "drink_per_kill": 2.77,
+     "eat_per_kill": 1.13,
      "shares": {
-      "Frostbolt": 0.637,
-      "Ice Lance": 0.245,
+      "Frostbolt": 0.639,
+      "Ice Lance": 0.244,
       "Wand": 0.066,
       "Frost Nova": 0.035,
-      "Fire Blast": 0.017
+      "Fire Blast": 0.016
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Frost Armor"
     },
     "24": {
-     "seconds": 29.4,
-     "deaths_per_100": 0.25,
+     "seconds": 28.8,
+     "deaths_per_100": 0.0,
      "casts": {
-      "Frostbolt": 5.32,
-      "Frost Nova": 0.93,
-      "Ice Lance": 1.43,
+      "Frostbolt": 5.31,
+      "Frost Nova": 0.94,
+      "Ice Lance": 1.44,
       "Counterspell": 0.22,
-      "Wand": 0.77,
+      "Wand": 0.75,
       "Fire Blast": 0.25
      },
-     "idle_share": 0.155,
-     "drink_per_kill": 3.58,
-     "eat_per_kill": 0.81,
+     "idle_share": 0.147,
+     "drink_per_kill": 2.72,
+     "eat_per_kill": 1.39,
      "shares": {
       "Frostbolt": 0.653,
-      "Ice Lance": 0.235,
+      "Ice Lance": 0.236,
       "Fire Blast": 0.042,
-      "Wand": 0.037,
+      "Wand": 0.036,
       "Frost Nova": 0.034
      },
      "pet_sources": [],
@@ -465,24 +466,24 @@
      "standing": "Frost Armor"
     },
     "29": {
-     "seconds": 32.0,
+     "seconds": 31.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Frostbolt": 4.47,
-      "Wand": 2.52,
-      "Frost Nova": 0.95,
-      "Ice Lance": 1.35,
+      "Wand": 2.44,
+      "Frost Nova": 0.96,
+      "Ice Lance": 1.36,
       "Counterspell": 0.18,
-      "Fire Blast": 0.32
+      "Fire Blast": 0.33
      },
-     "idle_share": 0.164,
-     "drink_per_kill": 3.84,
-     "eat_per_kill": 1.29,
+     "idle_share": 0.155,
+     "drink_per_kill": 3.22,
+     "eat_per_kill": 1.64,
      "shares": {
       "Frostbolt": 0.566,
-      "Ice Lance": 0.255,
-      "Wand": 0.105,
-      "Fire Blast": 0.037,
+      "Ice Lance": 0.257,
+      "Wand": 0.101,
+      "Fire Blast": 0.039,
       "Frost Nova": 0.037
      },
      "pet_sources": [],
@@ -490,24 +491,24 @@
      "standing": "Frost Armor"
     },
     "30": {
-     "seconds": 32.8,
+     "seconds": 32.2,
      "deaths_per_100": 0.0,
      "casts": {
-      "Frostbolt": 4.62,
-      "Wand": 2.34,
-      "Frost Nova": 0.96,
-      "Ice Lance": 1.35,
-      "Fire Blast": 0.41,
-      "Counterspell": 0.16
+      "Frostbolt": 4.6,
+      "Wand": 2.4,
+      "Frost Nova": 0.95,
+      "Ice Lance": 1.36,
+      "Fire Blast": 0.4,
+      "Counterspell": 0.17
      },
-     "idle_share": 0.179,
-     "drink_per_kill": 4.67,
-     "eat_per_kill": 0.92,
+     "idle_share": 0.162,
+     "drink_per_kill": 3.66,
+     "eat_per_kill": 1.58,
      "shares": {
-      "Frostbolt": 0.553,
+      "Frostbolt": 0.552,
       "Ice Lance": 0.24,
-      "Wand": 0.101,
-      "Fire Blast": 0.069,
+      "Wand": 0.105,
+      "Fire Blast": 0.068,
       "Frost Nova": 0.035
      },
      "pet_sources": [],
@@ -515,26 +516,26 @@
      "standing": "Ice Armor"
     },
     "36": {
-     "seconds": 29.8,
-     "deaths_per_100": 0.0,
+     "seconds": 30.0,
+     "deaths_per_100": 0.5,
      "casts": {
-      "Frostbolt": 4.25,
+      "Frostbolt": 4.28,
       "Frost Nova": 0.95,
-      "Ice Lance": 1.3,
-      "Wand": 1.53,
+      "Ice Lance": 1.31,
+      "Wand": 1.51,
       "Arcane Missiles": 0.76,
       "Counterspell": 0.16,
       "Fire Blast": 0.32
      },
-     "idle_share": 0.109,
-     "drink_per_kill": 0.66,
-     "eat_per_kill": 2.31,
+     "idle_share": 0.098,
+     "drink_per_kill": 0.15,
+     "eat_per_kill": 2.57,
      "shares": {
-      "Frostbolt": 0.477,
-      "Ice Lance": 0.213,
-      "Arcane Missiles": 0.182,
-      "Wand": 0.062,
-      "Fire Blast": 0.041,
+      "Frostbolt": 0.478,
+      "Ice Lance": 0.214,
+      "Arcane Missiles": 0.181,
+      "Wand": 0.061,
+      "Fire Blast": 0.04,
       "Frost Nova": 0.025
      },
      "pet_sources": [],
@@ -542,26 +543,26 @@
      "standing": "Mage Armor"
     },
     "37": {
-     "seconds": 29.8,
-     "deaths_per_100": 0.0,
+     "seconds": 29.9,
+     "deaths_per_100": 0.25,
      "casts": {
-      "Frostbolt": 4.24,
-      "Ice Lance": 1.55,
-      "Wand": 1.6,
+      "Frostbolt": 4.28,
+      "Ice Lance": 1.54,
+      "Wand": 1.57,
       "Frost Nova": 0.92,
       "Arcane Missiles": 0.76,
       "Counterspell": 0.15,
       "Fire Blast": 0.26
      },
-     "idle_share": 0.099,
-     "drink_per_kill": 0.87,
-     "eat_per_kill": 2.02,
+     "idle_share": 0.095,
+     "drink_per_kill": 0.25,
+     "eat_per_kill": 2.26,
      "shares": {
-      "Frostbolt": 0.462,
-      "Ice Lance": 0.249,
-      "Arcane Missiles": 0.175,
-      "Wand": 0.062,
-      "Fire Blast": 0.031,
+      "Frostbolt": 0.464,
+      "Ice Lance": 0.248,
+      "Arcane Missiles": 0.174,
+      "Wand": 0.061,
+      "Fire Blast": 0.03,
       "Frost Nova": 0.023
      },
      "pet_sources": [],
@@ -569,25 +570,25 @@
      "standing": "Mage Armor"
     },
     "40": {
-     "seconds": 28.6,
+     "seconds": 28.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Frostbolt": 3.82,
-      "Ice Lance": 1.5,
-      "Wand": 1.37,
+      "Frostbolt": 3.81,
+      "Ice Lance": 1.49,
+      "Wand": 1.35,
       "Frost Nova": 0.88,
-      "Arcane Missiles": 0.68,
+      "Arcane Missiles": 0.67,
       "Counterspell": 0.14,
       "Fire Blast": 0.16
      },
-     "idle_share": 0.125,
-     "drink_per_kill": 2.17,
-     "eat_per_kill": 1.45,
+     "idle_share": 0.115,
+     "drink_per_kill": 1.35,
+     "eat_per_kill": 1.67,
      "shares": {
-      "Frostbolt": 0.495,
+      "Frostbolt": 0.496,
       "Ice Lance": 0.219,
-      "Arcane Missiles": 0.187,
-      "Wand": 0.046,
+      "Arcane Missiles": 0.186,
+      "Wand": 0.045,
       "Frost Nova": 0.028,
       "Fire Blast": 0.025
      },
@@ -596,81 +597,81 @@
      "standing": "Mage Armor"
     },
     "50": {
-     "seconds": 24.3,
-     "deaths_per_100": 0.0,
+     "seconds": 24.7,
+     "deaths_per_100": 0.25,
      "casts": {
-      "Frostbolt": 3.3,
-      "Frost Nova": 0.81,
+      "Frostbolt": 3.31,
+      "Frost Nova": 0.82,
       "Ice Lance": 1.46,
-      "Arcane Missiles": 0.64,
+      "Arcane Missiles": 0.65,
       "Counterspell": 0.13,
-      "Wand": 1.06,
-      "Fire Blast": 0.08
+      "Wand": 1.09,
+      "Fire Blast": 0.09
      },
-     "idle_share": 0.053,
+     "idle_share": 0.059,
      "drink_per_kill": 0,
-     "eat_per_kill": 1.2,
+     "eat_per_kill": 1.43,
      "shares": {
-      "Frostbolt": 0.484,
-      "Ice Lance": 0.29,
-      "Arcane Missiles": 0.168,
-      "Wand": 0.029,
+      "Frostbolt": 0.483,
+      "Ice Lance": 0.286,
+      "Arcane Missiles": 0.17,
+      "Wand": 0.03,
       "Frost Nova": 0.018,
-      "Fire Blast": 0.012
+      "Fire Blast": 0.013
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Mage Armor"
     },
     "52": {
-     "seconds": 25.4,
-     "deaths_per_100": 0.0,
+     "seconds": 25.7,
+     "deaths_per_100": 0.25,
      "casts": {
       "Frostbolt": 3.48,
       "Frost Nova": 0.83,
-      "Ice Lance": 1.52,
-      "Arcane Missiles": 0.65,
-      "Wand": 1.34,
+      "Ice Lance": 1.51,
+      "Arcane Missiles": 0.66,
+      "Wand": 1.33,
       "Counterspell": 0.17,
-      "Fire Blast": 0.1
+      "Fire Blast": 0.12
      },
-     "idle_share": 0.064,
+     "idle_share": 0.066,
      "drink_per_kill": 0,
-     "eat_per_kill": 1.55,
+     "eat_per_kill": 1.65,
      "shares": {
       "Frostbolt": 0.486,
-      "Ice Lance": 0.276,
-      "Arcane Missiles": 0.167,
+      "Ice Lance": 0.273,
+      "Arcane Missiles": 0.169,
       "Wand": 0.038,
       "Frost Nova": 0.018,
-      "Fire Blast": 0.015
+      "Fire Blast": 0.016
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Mage Armor"
     },
     "53": {
-     "seconds": 25.5,
+     "seconds": 25.7,
      "deaths_per_100": 0.0,
      "casts": {
-      "Frostbolt": 3.54,
-      "Wand": 1.31,
+      "Frostbolt": 3.58,
+      "Wand": 1.34,
       "Frost Nova": 0.82,
-      "Ice Lance": 1.54,
-      "Arcane Missiles": 0.67,
+      "Ice Lance": 1.51,
+      "Arcane Missiles": 0.66,
       "Counterspell": 0.17,
-      "Fire Blast": 0.11
+      "Fire Blast": 0.1
      },
-     "idle_share": 0.063,
-     "drink_per_kill": 0.15,
-     "eat_per_kill": 1.44,
+     "idle_share": 0.069,
+     "drink_per_kill": 0,
+     "eat_per_kill": 1.72,
      "shares": {
-      "Frostbolt": 0.486,
-      "Ice Lance": 0.277,
-      "Arcane Missiles": 0.168,
-      "Wand": 0.037,
+      "Frostbolt": 0.491,
+      "Ice Lance": 0.274,
+      "Arcane Missiles": 0.167,
+      "Wand": 0.039,
       "Frost Nova": 0.017,
-      "Fire Blast": 0.015
+      "Fire Blast": 0.013
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -680,24 +681,24 @@
      "seconds": 24.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Frostbolt": 3.23,
+      "Frostbolt": 3.3,
       "Wand": 1.12,
       "Frost Nova": 0.79,
-      "Ice Lance": 1.44,
-      "Arcane Missiles": 0.66,
+      "Ice Lance": 1.42,
+      "Arcane Missiles": 0.63,
       "Counterspell": 0.09,
-      "Fire Blast": 0.06
+      "Fire Blast": 0.07
      },
-     "idle_share": 0.054,
-     "drink_per_kill": 0,
-     "eat_per_kill": 1.09,
+     "idle_share": 0.055,
+     "drink_per_kill": 0.06,
+     "eat_per_kill": 1.15,
      "shares": {
-      "Frostbolt": 0.457,
-      "Ice Lance": 0.311,
-      "Arcane Missiles": 0.178,
+      "Frostbolt": 0.47,
+      "Ice Lance": 0.302,
+      "Arcane Missiles": 0.172,
       "Wand": 0.029,
       "Frost Nova": 0.018,
-      "Fire Blast": 0.008
+      "Fire Blast": 0.01
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -709,7 +710,7 @@
    "build": "arcane-open-leveling",
    "rotation": "arcane-leveling",
    "provisional_order": false,
-   "fingerprint": "acd5f6a39f88",
+   "fingerprint": "c6190d40f960",
    "levels": {
     "1": {
      "seconds": 12.9,
@@ -719,7 +720,7 @@
      },
      "idle_share": 0.004,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.05,
+     "eat_per_kill": 0.06,
      "shares": {
       "Wand": 1.0
      },
@@ -728,14 +729,14 @@
      "standing": "Frost Armor"
     },
     "4": {
-     "seconds": 19.3,
+     "seconds": 19.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Frostbolt": 4.76,
       "Wand": 0.81
      },
-     "idle_share": 0.144,
-     "drink_per_kill": 2.78,
+     "idle_share": 0.132,
+     "drink_per_kill": 2.52,
      "eat_per_kill": 0,
      "shares": {
       "Frostbolt": 0.885,
@@ -746,15 +747,15 @@
      "standing": "Frost Armor"
     },
     "6": {
-     "seconds": 22.5,
+     "seconds": 22.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Frostbolt": 4.93,
       "Fire Blast": 1.01,
       "Wand": 0.74
      },
-     "idle_share": 0.205,
-     "drink_per_kill": 4.61,
+     "idle_share": 0.188,
+     "drink_per_kill": 4.12,
      "eat_per_kill": 0,
      "shares": {
       "Frostbolt": 0.705,
@@ -766,7 +767,7 @@
      "standing": "Frost Armor"
     },
     "8": {
-     "seconds": 20.1,
+     "seconds": 19.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Arcane Missiles": 2.2,
@@ -774,8 +775,8 @@
       "Wand": 0.09,
       "Frostbolt": 0.03
      },
-     "idle_share": 0.275,
-     "drink_per_kill": 5.52,
+     "idle_share": 0.251,
+     "drink_per_kill": 4.87,
      "eat_per_kill": 0,
      "shares": {
       "Arcane Missiles": 0.915,
@@ -788,23 +789,23 @@
      "standing": "Frost Armor"
     },
     "10": {
-     "seconds": 22.5,
+     "seconds": 21.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Arcane Missiles": 2.41,
-      "Frost Nova": 0.39,
+      "Frost Nova": 0.38,
       "Fire Blast": 0.49,
       "Frostbolt": 0.09,
-      "Wand": 0.28
+      "Wand": 0.29
      },
-     "idle_share": 0.278,
-     "drink_per_kill": 6.27,
+     "idle_share": 0.253,
+     "drink_per_kill": 5.49,
      "eat_per_kill": 0,
      "shares": {
-      "Arcane Missiles": 0.851,
+      "Arcane Missiles": 0.85,
       "Fire Blast": 0.075,
-      "Frost Nova": 0.041,
-      "Wand": 0.021,
+      "Frost Nova": 0.04,
+      "Wand": 0.022,
       "Frostbolt": 0.013
      },
      "pet_sources": [],
@@ -812,49 +813,49 @@
      "standing": "Frost Armor"
     },
     "19": {
-     "seconds": 29.9,
+     "seconds": 28.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Arcane Missiles": 3.0,
       "Frost Nova": 0.69,
-      "Fire Blast": 0.38,
-      "Frostbolt": 0.23,
-      "Wand": 0.51
+      "Fire Blast": 0.36,
+      "Frostbolt": 0.24,
+      "Wand": 0.47
      },
-     "idle_share": 0.271,
-     "drink_per_kill": 8.09,
-     "eat_per_kill": 0.39,
+     "idle_share": 0.245,
+     "drink_per_kill": 6.91,
+     "eat_per_kill": 1.2,
      "shares": {
-      "Arcane Missiles": 0.861,
-      "Fire Blast": 0.054,
+      "Arcane Missiles": 0.864,
+      "Fire Blast": 0.051,
       "Frost Nova": 0.034,
-      "Wand": 0.026,
-      "Frostbolt": 0.025
+      "Frostbolt": 0.026,
+      "Wand": 0.025
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Frost Armor"
     },
     "20": {
-     "seconds": 29.3,
+     "seconds": 28.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Arcane Blast": 1.89,
-      "Arcane Missiles": 2.39,
+      "Arcane Missiles": 2.4,
       "Frost Nova": 0.61,
-      "Wand": 0.32,
+      "Wand": 0.36,
       "Frostbolt": 0.07,
-      "Fire Blast": 0.44
+      "Fire Blast": 0.43
      },
-     "idle_share": 0.27,
-     "drink_per_kill": 7.01,
-     "eat_per_kill": 0.81,
+     "idle_share": 0.248,
+     "drink_per_kill": 6.04,
+     "eat_per_kill": 1.47,
      "shares": {
-      "Arcane Missiles": 0.746,
+      "Arcane Missiles": 0.745,
       "Arcane Blast": 0.134,
-      "Fire Blast": 0.065,
-      "Frost Nova": 0.028,
-      "Wand": 0.016,
+      "Fire Blast": 0.063,
+      "Frost Nova": 0.029,
+      "Wand": 0.018,
       "Frostbolt": 0.011
      },
      "pet_sources": [],
@@ -862,56 +863,56 @@
      "standing": "Frost Armor"
     },
     "25": {
-     "seconds": 25.8,
+     "seconds": 24.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Arcane Blast": 1.89,
-      "Arcane Missiles": 1.56,
+      "Arcane Blast": 1.9,
+      "Arcane Missiles": 1.57,
       "Frost Nova": 0.56,
-      "Arcane Wrath": 0.55,
+      "Arcane Wrath": 0.54,
       "Counterspell": 0.19,
-      "Fire Blast": 0.35,
-      "Frostbolt": 0.06,
-      "Wand": 0.18
+      "Fire Blast": 0.34,
+      "Wand": 0.16,
+      "Frostbolt": 0.04
      },
-     "idle_share": 0.231,
-     "drink_per_kill": 5.31,
-     "eat_per_kill": 0.39,
+     "idle_share": 0.205,
+     "drink_per_kill": 4.26,
+     "eat_per_kill": 1.07,
      "shares": {
-      "Arcane Missiles": 0.583,
-      "Arcane Wrath": 0.213,
+      "Arcane Missiles": 0.587,
+      "Arcane Wrath": 0.214,
       "Arcane Blast": 0.109,
-      "Fire Blast": 0.061,
+      "Fire Blast": 0.059,
       "Frost Nova": 0.019,
-      "Wand": 0.008,
-      "Frostbolt": 0.007
+      "Wand": 0.007,
+      "Frostbolt": 0.005
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Frost Armor"
     },
     "30": {
-     "seconds": 27.4,
-     "deaths_per_100": 0.0,
+     "seconds": 27.1,
+     "deaths_per_100": 0.25,
      "casts": {
-      "Arcane Wrath": 0.73,
-      "Arcane Blast": 1.82,
+      "Arcane Wrath": 0.74,
+      "Arcane Blast": 1.81,
       "Arcane Missiles": 1.85,
       "Frost Nova": 0.66,
-      "Fire Blast": 0.53,
+      "Fire Blast": 0.56,
       "Counterspell": 0.15,
+      "Wand": 0.04,
       "Frostbolt": 0.04,
-      "Cone of Cold": 0.02,
-      "Wand": 0.05
+      "Cone of Cold": 0.03
      },
-     "idle_share": 0.2,
-     "drink_per_kill": 4.45,
-     "eat_per_kill": 1.03,
+     "idle_share": 0.184,
+     "drink_per_kill": 3.62,
+     "eat_per_kill": 1.25,
      "shares": {
-      "Arcane Missiles": 0.513,
-      "Arcane Wrath": 0.215,
+      "Arcane Missiles": 0.51,
+      "Arcane Wrath": 0.213,
       "Arcane Blast": 0.145,
-      "Fire Blast": 0.094,
+      "Fire Blast": 0.099,
       "Frost Nova": 0.024
      },
      "pet_sources": [],
@@ -919,55 +920,51 @@
      "standing": "Ice Armor"
     },
     "40": {
-     "seconds": 26.2,
-     "deaths_per_100": 0.0,
+     "seconds": 26.1,
+     "deaths_per_100": 0.5,
      "casts": {
-      "Arcane Wrath": 0.71,
-      "Arcane Blast": 1.83,
-      "Arcane Missiles": 1.71,
-      "Fire Blast": 0.46,
+      "Arcane Wrath": 0.7,
+      "Arcane Blast": 1.89,
+      "Arcane Missiles": 1.72,
+      "Fire Blast": 0.43,
       "Frost Nova": 0.6,
-      "Counterspell": 0.13,
-      "Cone of Cold": 0.02,
-      "Wand": 0.01,
-      "Frostbolt": 0.01
+      "Counterspell": 0.14,
+      "Cone of Cold": 0.03
      },
-     "idle_share": 0.204,
-     "drink_per_kill": 2.54,
-     "eat_per_kill": 3.05,
+     "idle_share": 0.18,
+     "drink_per_kill": 1.27,
+     "eat_per_kill": 3.45,
      "shares": {
-      "Arcane Missiles": 0.572,
-      "Arcane Wrath": 0.202,
-      "Arcane Blast": 0.13,
-      "Fire Blast": 0.073,
-      "Frost Nova": 0.02
+      "Arcane Missiles": 0.574,
+      "Arcane Wrath": 0.2,
+      "Arcane Blast": 0.135,
+      "Fire Blast": 0.067,
+      "Frost Nova": 0.019
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Mage Armor"
     },
     "41": {
-     "seconds": 26.4,
-     "deaths_per_100": 0.0,
+     "seconds": 26.1,
+     "deaths_per_100": 0.5,
      "casts": {
       "Arcane Wrath": 0.72,
-      "Arcane Blast": 1.86,
-      "Arcane Missiles": 1.7,
-      "Fire Blast": 0.47,
+      "Arcane Blast": 1.9,
+      "Arcane Missiles": 1.72,
+      "Fire Blast": 0.43,
       "Frost Nova": 0.61,
       "Counterspell": 0.14,
-      "Cone of Cold": 0.05,
-      "Frostbolt": 0.01,
-      "Wand": 0.01
+      "Cone of Cold": 0.02
      },
-     "idle_share": 0.201,
-     "drink_per_kill": 2.29,
-     "eat_per_kill": 3.17,
+     "idle_share": 0.176,
+     "drink_per_kill": 0.93,
+     "eat_per_kill": 3.67,
      "shares": {
-      "Arcane Missiles": 0.566,
-      "Arcane Wrath": 0.202,
-      "Arcane Blast": 0.132,
-      "Fire Blast": 0.074,
+      "Arcane Missiles": 0.57,
+      "Arcane Wrath": 0.209,
+      "Arcane Blast": 0.134,
+      "Fire Blast": 0.065,
       "Frost Nova": 0.019
      },
      "pet_sources": [],
@@ -975,28 +972,27 @@
      "standing": "Mage Armor"
     },
     "42": {
-     "seconds": 26.3,
-     "deaths_per_100": 0.0,
+     "seconds": 25.9,
+     "deaths_per_100": 0.25,
      "casts": {
-      "Arcane Wrath": 0.69,
-      "Arcane Blast": 1.86,
+      "Arcane Wrath": 0.71,
+      "Arcane Blast": 1.85,
       "Arcane Missiles": 1.67,
-      "Frost Nova": 0.59,
+      "Frost Nova": 0.61,
       "Counterspell": 0.14,
-      "Fire Blast": 0.5,
+      "Fire Blast": 0.47,
       "Cone of Cold": 0.05,
-      "Wand": 0.03,
       "Frostbolt": 0.01
      },
-     "idle_share": 0.21,
-     "drink_per_kill": 2.51,
-     "eat_per_kill": 3.21,
+     "idle_share": 0.184,
+     "drink_per_kill": 1.12,
+     "eat_per_kill": 3.69,
      "shares": {
       "Arcane Missiles": 0.557,
-      "Arcane Wrath": 0.206,
-      "Arcane Blast": 0.132,
-      "Fire Blast": 0.077,
-      "Frost Nova": 0.019,
+      "Arcane Wrath": 0.21,
+      "Arcane Blast": 0.133,
+      "Fire Blast": 0.073,
+      "Frost Nova": 0.02,
       "Cone of Cold": 0.006
      },
      "pet_sources": [],
@@ -1004,56 +1000,54 @@
      "standing": "Mage Armor"
     },
     "50": {
-     "seconds": 25.5,
-     "deaths_per_100": 0.0,
+     "seconds": 25.4,
+     "deaths_per_100": 0.25,
      "casts": {
-      "Arcane Wrath": 0.8,
-      "Arcane Blast": 1.84,
-      "Fire Blast": 0.41,
-      "Arcane Missiles": 1.56,
-      "Frost Nova": 0.71,
+      "Arcane Wrath": 0.84,
+      "Arcane Blast": 1.87,
+      "Fire Blast": 0.4,
+      "Arcane Missiles": 1.53,
+      "Frost Nova": 0.74,
       "Counterspell": 0.13,
-      "Cone of Cold": 0.01,
-      "Frostbolt": 0.04,
-      "Wand": 0.03
+      "Wand": 0.04,
+      "Frostbolt": 0.03
      },
-     "idle_share": 0.185,
-     "drink_per_kill": 2.61,
-     "eat_per_kill": 2.35,
+     "idle_share": 0.165,
+     "drink_per_kill": 1.6,
+     "eat_per_kill": 2.79,
      "shares": {
-      "Arcane Missiles": 0.519,
-      "Arcane Wrath": 0.233,
-      "Arcane Blast": 0.158,
-      "Fire Blast": 0.064,
-      "Frost Nova": 0.017,
-      "Frostbolt": 0.006
+      "Arcane Missiles": 0.51,
+      "Arcane Wrath": 0.243,
+      "Arcane Blast": 0.16,
+      "Fire Blast": 0.063,
+      "Frost Nova": 0.018
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Mage Armor"
     },
     "52": {
-     "seconds": 26.4,
-     "deaths_per_100": 0.0,
+     "seconds": 26.2,
+     "deaths_per_100": 0.25,
      "casts": {
-      "Arcane Wrath": 0.9,
-      "Arcane Blast": 1.82,
-      "Arcane Missiles": 1.62,
-      "Frost Nova": 0.78,
-      "Fire Blast": 0.41,
-      "Counterspell": 0.16,
-      "Frostbolt": 0.02,
-      "Wand": 0.02,
+      "Arcane Wrath": 0.88,
+      "Arcane Blast": 1.86,
+      "Arcane Missiles": 1.59,
+      "Frost Nova": 0.77,
+      "Fire Blast": 0.48,
+      "Counterspell": 0.17,
+      "Frostbolt": 0.03,
+      "Wand": 0.03,
       "Cone of Cold": 0.01
      },
-     "idle_share": 0.189,
-     "drink_per_kill": 2.88,
-     "eat_per_kill": 2.3,
+     "idle_share": 0.179,
+     "drink_per_kill": 2.09,
+     "eat_per_kill": 2.77,
      "shares": {
-      "Arcane Missiles": 0.517,
-      "Arcane Wrath": 0.25,
+      "Arcane Missiles": 0.506,
+      "Arcane Wrath": 0.247,
       "Arcane Blast": 0.152,
-      "Fire Blast": 0.06,
+      "Fire Blast": 0.072,
       "Frost Nova": 0.017
      },
      "pet_sources": [],
@@ -1061,60 +1055,59 @@
      "standing": "Mage Armor"
     },
     "53": {
-     "seconds": 26.5,
+     "seconds": 26.2,
      "deaths_per_100": 0.0,
      "casts": {
-      "Arcane Wrath": 0.62,
+      "Arcane Wrath": 0.59,
       "Arcane Blast": 1.83,
-      "Arcane Missiles": 1.72,
+      "Arcane Missiles": 1.75,
       "Frost Nova": 0.78,
-      "Ice Lance": 0.76,
+      "Ice Lance": 0.75,
       "Counterspell": 0.17,
       "Wand": 0.06,
-      "Fire Blast": 0.18,
-      "Frostbolt": 0.04,
-      "Cone of Cold": 0.01
+      "Fire Blast": 0.16,
+      "Frostbolt": 0.03,
+      "Cone of Cold": 0.03
      },
-     "idle_share": 0.189,
-     "drink_per_kill": 2.78,
-     "eat_per_kill": 2.62,
+     "idle_share": 0.179,
+     "drink_per_kill": 1.72,
+     "eat_per_kill": 3.11,
      "shares": {
-      "Arcane Missiles": 0.501,
-      "Arcane Wrath": 0.164,
-      "Arcane Blast": 0.152,
-      "Ice Lance": 0.131,
-      "Fire Blast": 0.027,
-      "Frost Nova": 0.018,
-      "Frostbolt": 0.005
+      "Arcane Missiles": 0.511,
+      "Arcane Wrath": 0.159,
+      "Arcane Blast": 0.153,
+      "Ice Lance": 0.128,
+      "Fire Blast": 0.025,
+      "Frost Nova": 0.017
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Mage Armor"
     },
     "60": {
-     "seconds": 24.7,
+     "seconds": 24.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Arcane Wrath": 0.37,
-      "Arcane Blast": 1.82,
-      "Arcane Missiles": 1.62,
-      "Frost Nova": 0.71,
-      "Ice Lance": 0.69,
-      "Counterspell": 0.09,
-      "Wand": 0.06,
-      "Cone of Cold": 0.02,
-      "Fire Blast": 0.18,
-      "Frostbolt": 0.03
+      "Arcane Blast": 1.83,
+      "Arcane Missiles": 1.66,
+      "Frost Nova": 0.69,
+      "Ice Lance": 0.67,
+      "Counterspell": 0.08,
+      "Frostbolt": 0.01,
+      "Fire Blast": 0.21,
+      "Wand": 0.07,
+      "Cone of Cold": 0.02
      },
-     "idle_share": 0.186,
-     "drink_per_kill": 2.64,
-     "eat_per_kill": 2.29,
+     "idle_share": 0.169,
+     "drink_per_kill": 1.51,
+     "eat_per_kill": 2.52,
      "shares": {
-      "Arcane Missiles": 0.489,
-      "Ice Lance": 0.184,
+      "Arcane Missiles": 0.492,
+      "Ice Lance": 0.179,
       "Arcane Blast": 0.157,
       "Arcane Wrath": 0.121,
-      "Fire Blast": 0.027,
+      "Fire Blast": 0.031,
       "Frost Nova": 0.016
      },
      "pet_sources": [],
@@ -1127,7 +1120,7 @@
    "build": "fire-open-leveling",
    "rotation": "fire-leveling",
    "provisional_order": false,
-   "fingerprint": "49f0244f546b",
+   "fingerprint": "e463f232cdd6",
    "levels": {
     "1": {
      "seconds": 12.1,
@@ -1136,7 +1129,7 @@
       "Fireball": 2.16,
       "Wand": 0.81
      },
-     "idle_share": 0.004,
+     "idle_share": 0.003,
      "drink_per_kill": 0,
      "eat_per_kill": 0.04,
      "shares": {
@@ -1149,20 +1142,20 @@
      "standing": "Frost Armor"
     },
     "6": {
-     "seconds": 18.7,
+     "seconds": 18.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Fireball": 2.27,
       "Fire Blast": 1.03,
-      "Wand": 1.85
+      "Wand": 1.87
      },
-     "idle_share": 0.139,
-     "drink_per_kill": 2.5,
-     "eat_per_kill": 0.1,
+     "idle_share": 0.125,
+     "drink_per_kill": 1.96,
+     "eat_per_kill": 0.47,
      "shares": {
-      "Fireball": 0.547,
+      "Fireball": 0.545,
       "Fire Blast": 0.22,
-      "Wand": 0.203,
+      "Wand": 0.205,
       "Fireball burn": 0.03
      },
      "pet_sources": [],
@@ -1170,22 +1163,22 @@
      "standing": "Frost Armor"
     },
     "10": {
-     "seconds": 24.9,
+     "seconds": 24.3,
      "deaths_per_100": 0.0,
      "casts": {
-      "Fireball": 2.9,
-      "Fire Blast": 1.5,
+      "Fireball": 2.89,
+      "Fire Blast": 1.52,
       "Frost Nova": 0.6,
-      "Wand": 2.33
+      "Wand": 2.35
      },
-     "idle_share": 0.213,
-     "drink_per_kill": 5.03,
-     "eat_per_kill": 0.52,
+     "idle_share": 0.192,
+     "drink_per_kill": 4.06,
+     "eat_per_kill": 1.26,
      "shares": {
-      "Fireball": 0.496,
-      "Fire Blast": 0.232,
+      "Fireball": 0.493,
+      "Fire Blast": 0.237,
       "Wand": 0.175,
-      "Frost Nova": 0.062,
+      "Frost Nova": 0.061,
       "Fireball burn": 0.034
      },
      "pet_sources": [],
@@ -1193,23 +1186,23 @@
      "standing": "Frost Armor"
     },
     "19": {
-     "seconds": 30.5,
+     "seconds": 29.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Fireball": 2.91,
-      "Fire Blast": 1.93,
+      "Fireball": 2.93,
+      "Fire Blast": 1.9,
       "Frost Nova": 0.77,
-      "Wand": 1.96
+      "Wand": 1.95
      },
-     "idle_share": 0.262,
-     "drink_per_kill": 6.2,
-     "eat_per_kill": 2.98,
+     "idle_share": 0.238,
+     "drink_per_kill": 4.66,
+     "eat_per_kill": 3.37,
      "shares": {
-      "Fireball": 0.513,
-      "Fire Blast": 0.275,
+      "Fireball": 0.516,
+      "Fire Blast": 0.272,
       "Wand": 0.101,
-      "Fireball burn": 0.053,
-      "Frost Nova": 0.038,
+      "Fireball burn": 0.054,
+      "Frost Nova": 0.037,
       "Ignite": 0.02
      },
      "pet_sources": [],
@@ -1217,53 +1210,53 @@
      "standing": "Frost Armor"
     },
     "20": {
-     "seconds": 31.1,
+     "seconds": 30.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Pyroblast": 1.0,
       "Frost Nova": 0.8,
-      "Fireball": 2.01,
-      "Fire Blast": 1.33,
-      "Wand": 1.86
+      "Fireball": 2.0,
+      "Fire Blast": 1.34,
+      "Wand": 1.89
      },
-     "idle_share": 0.182,
-     "drink_per_kill": 2.37,
-     "eat_per_kill": 3.38,
+     "idle_share": 0.168,
+     "drink_per_kill": 1.46,
+     "eat_per_kill": 3.69,
      "shares": {
-      "Fireball": 0.339,
+      "Fireball": 0.337,
       "Pyroblast": 0.235,
       "Fire Blast": 0.178,
-      "Wand": 0.093,
+      "Wand": 0.094,
       "Pyroblast burn": 0.071,
       "Frost Nova": 0.038,
       "Fireball burn": 0.028,
-      "Ignite": 0.02
+      "Ignite": 0.019
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Frost Armor"
     },
     "24": {
-     "seconds": 32.0,
+     "seconds": 31.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Pyroblast": 1.0,
-      "Frost Nova": 0.9,
-      "Fireball": 1.64,
-      "Fire Blast": 1.59,
+      "Frost Nova": 0.91,
+      "Fireball": 1.62,
+      "Fire Blast": 1.61,
       "Counterspell": 0.21,
-      "Wand": 1.77
+      "Wand": 1.79
      },
-     "idle_share": 0.214,
-     "drink_per_kill": 4.17,
-     "eat_per_kill": 2.81,
+     "idle_share": 0.198,
+     "drink_per_kill": 3.18,
+     "eat_per_kill": 3.06,
      "shares": {
-      "Fireball": 0.315,
-      "Fire Blast": 0.252,
-      "Pyroblast": 0.213,
-      "Wand": 0.083,
-      "Pyroblast burn": 0.066,
-      "Frost Nova": 0.03,
+      "Fireball": 0.308,
+      "Fire Blast": 0.256,
+      "Pyroblast": 0.212,
+      "Wand": 0.086,
+      "Pyroblast burn": 0.067,
+      "Frost Nova": 0.031,
       "Fireball burn": 0.021,
       "Ignite": 0.02
      },
@@ -1272,82 +1265,82 @@
      "standing": "Frost Armor"
     },
     "25": {
-     "seconds": 31.0,
+     "seconds": 30.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Pyroblast": 1.0,
-      "Frost Nova": 0.82,
-      "Fireball": 1.58,
-      "Fire Blast": 1.93,
-      "Wand": 1.98,
+      "Frost Nova": 0.84,
+      "Fireball": 1.61,
+      "Fire Blast": 1.9,
+      "Wand": 1.92,
       "Counterspell": 0.2
      },
-     "idle_share": 0.253,
-     "drink_per_kill": 5.6,
-     "eat_per_kill": 2.51,
+     "idle_share": 0.233,
+     "drink_per_kill": 4.61,
+     "eat_per_kill": 2.71,
      "shares": {
-      "Fire Blast": 0.293,
-      "Fireball": 0.286,
+      "Fire Blast": 0.29,
+      "Fireball": 0.289,
       "Pyroblast": 0.201,
-      "Wand": 0.09,
-      "Pyroblast burn": 0.065,
-      "Frost Nova": 0.026,
-      "Ignite": 0.02,
-      "Fireball burn": 0.02
+      "Wand": 0.088,
+      "Pyroblast burn": 0.066,
+      "Frost Nova": 0.027,
+      "Fireball burn": 0.019,
+      "Ignite": 0.019
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Frost Armor"
     },
     "30": {
-     "seconds": 34.7,
+     "seconds": 33.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Pyroblast": 1.0,
       "Frost Nova": 0.89,
-      "Fireball": 1.61,
-      "Fire Blast": 2.14,
-      "Wand": 2.69,
+      "Fireball": 1.59,
+      "Fire Blast": 2.1,
+      "Wand": 2.64,
       "Counterspell": 0.15
      },
-     "idle_share": 0.292,
-     "drink_per_kill": 7.87,
-     "eat_per_kill": 2.74,
+     "idle_share": 0.266,
+     "drink_per_kill": 6.21,
+     "eat_per_kill": 3.11,
      "shares": {
-      "Fire Blast": 0.341,
-      "Fireball": 0.241,
-      "Pyroblast": 0.186,
-      "Wand": 0.093,
+      "Fire Blast": 0.339,
+      "Fireball": 0.24,
+      "Pyroblast": 0.188,
+      "Wand": 0.092,
       "Pyroblast burn": 0.061,
       "Frost Nova": 0.031,
-      "Ignite": 0.024,
-      "Fireball burn": 0.024
+      "Ignite": 0.026,
+      "Fireball burn": 0.023
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Ice Armor"
     },
     "39": {
-     "seconds": 35.5,
+     "seconds": 34.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Pyroblast": 1.02,
       "Frost Nova": 0.93,
-      "Fireball": 1.97,
-      "Fire Blast": 2.39,
-      "Wand": 2.92,
+      "Fireball": 1.96,
+      "Fire Blast": 2.4,
+      "Wand": 2.9,
       "Counterspell": 0.14
      },
-     "idle_share": 0.268,
-     "drink_per_kill": 4.46,
-     "eat_per_kill": 5.36,
+     "idle_share": 0.246,
+     "drink_per_kill": 3.04,
+     "eat_per_kill": 5.5,
      "shares": {
       "Fire Blast": 0.371,
-      "Fireball": 0.248,
-      "Pyroblast": 0.158,
-      "Wand": 0.081,
+      "Fireball": 0.246,
+      "Pyroblast": 0.16,
+      "Wand": 0.08,
       "Pyroblast burn": 0.055,
-      "Ignite": 0.048,
+      "Ignite": 0.049,
       "Fireball burn": 0.02,
       "Frost Nova": 0.019
      },
@@ -1356,111 +1349,111 @@
      "standing": "Mage Armor"
     },
     "40": {
-     "seconds": 34.9,
+     "seconds": 33.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Pyroblast": 1.05,
+      "Pyroblast": 1.03,
       "Frost Nova": 0.93,
-      "Fireball": 1.88,
+      "Fireball": 1.96,
       "Fire Blast": 2.36,
-      "Wand": 2.94,
+      "Wand": 2.7,
       "Counterspell": 0.14
      },
-     "idle_share": 0.264,
-     "drink_per_kill": 4.19,
-     "eat_per_kill": 5.4,
+     "idle_share": 0.248,
+     "drink_per_kill": 3.23,
+     "eat_per_kill": 5.52,
      "shares": {
-      "Fire Blast": 0.36,
-      "Fireball": 0.235,
-      "Pyroblast": 0.162,
-      "Wand": 0.076,
-      "Ignite": 0.071,
-      "Pyroblast burn": 0.052,
-      "Frost Nova": 0.026,
-      "Fireball burn": 0.018
+      "Fire Blast": 0.362,
+      "Fireball": 0.245,
+      "Pyroblast": 0.158,
+      "Wand": 0.07,
+      "Ignite": 0.068,
+      "Pyroblast burn": 0.051,
+      "Frost Nova": 0.027,
+      "Fireball burn": 0.019
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Mage Armor"
     },
     "50": {
-     "seconds": 33.4,
+     "seconds": 32.2,
      "deaths_per_100": 0.0,
      "casts": {
-      "Pyroblast": 1.01,
-      "Frost Nova": 0.96,
-      "Fireball": 1.65,
-      "Fire Blast": 2.36,
-      "Wand": 2.99,
+      "Pyroblast": 1.0,
+      "Frost Nova": 0.95,
+      "Fireball": 1.67,
+      "Fire Blast": 2.34,
+      "Wand": 2.9,
       "Counterspell": 0.13
      },
-     "idle_share": 0.257,
-     "drink_per_kill": 5.14,
-     "eat_per_kill": 3.99,
+     "idle_share": 0.238,
+     "drink_per_kill": 3.64,
+     "eat_per_kill": 4.35,
      "shares": {
       "Fire Blast": 0.366,
-      "Fireball": 0.231,
-      "Pyroblast": 0.177,
-      "Ignite": 0.066,
-      "Wand": 0.066,
-      "Pyroblast burn": 0.056,
+      "Fireball": 0.233,
+      "Pyroblast": 0.175,
+      "Ignite": 0.067,
+      "Wand": 0.064,
+      "Pyroblast burn": 0.057,
       "Frost Nova": 0.02,
-      "Fireball burn": 0.017
+      "Fireball burn": 0.018
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Mage Armor"
     },
     "51": {
-     "seconds": 33.6,
+     "seconds": 32.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Pyroblast": 1.02,
       "Frost Nova": 0.96,
-      "Fireball": 1.71,
-      "Fire Blast": 2.35,
-      "Wand": 3.12,
+      "Fireball": 1.75,
+      "Fire Blast": 2.38,
+      "Wand": 3.18,
       "Counterspell": 0.15
      },
-     "idle_share": 0.251,
-     "drink_per_kill": 4.6,
-     "eat_per_kill": 4.16,
+     "idle_share": 0.228,
+     "drink_per_kill": 3.4,
+     "eat_per_kill": 4.44,
      "shares": {
-      "Fire Blast": 0.358,
-      "Fireball": 0.237,
-      "Pyroblast": 0.173,
-      "Wand": 0.07,
-      "Ignite": 0.068,
+      "Fire Blast": 0.36,
+      "Fireball": 0.24,
+      "Pyroblast": 0.172,
+      "Wand": 0.071,
+      "Ignite": 0.064,
       "Pyroblast burn": 0.056,
       "Frost Nova": 0.02,
-      "Fireball burn": 0.017
+      "Fireball burn": 0.018
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Mage Armor"
     },
     "52": {
-     "seconds": 32.9,
+     "seconds": 32.3,
      "deaths_per_100": 0.0,
      "casts": {
-      "Pyroblast": 1.04,
+      "Pyroblast": 1.02,
       "Frost Nova": 0.96,
-      "Ice Lance": 0.81,
-      "Fireball": 1.47,
-      "Fire Blast": 1.91,
-      "Wand": 3.13,
+      "Ice Lance": 0.79,
+      "Fireball": 1.5,
+      "Fire Blast": 1.92,
+      "Wand": 3.17,
       "Counterspell": 0.17
      },
-     "idle_share": 0.23,
-     "drink_per_kill": 3.42,
-     "eat_per_kill": 4.37,
+     "idle_share": 0.212,
+     "drink_per_kill": 2.4,
+     "eat_per_kill": 4.64,
      "shares": {
-      "Fire Blast": 0.28,
-      "Fireball": 0.201,
-      "Pyroblast": 0.175,
-      "Ice Lance": 0.127,
-      "Wand": 0.07,
-      "Ignite": 0.058,
+      "Fire Blast": 0.284,
+      "Fireball": 0.202,
+      "Pyroblast": 0.17,
+      "Ice Lance": 0.122,
+      "Wand": 0.071,
+      "Ignite": 0.06,
       "Pyroblast burn": 0.055,
       "Frost Nova": 0.019,
       "Fireball burn": 0.015
@@ -1470,30 +1463,30 @@
      "standing": "Mage Armor"
     },
     "60": {
-     "seconds": 29.3,
-     "deaths_per_100": 0.0,
+     "seconds": 28.8,
+     "deaths_per_100": 0.25,
      "casts": {
       "Pyroblast": 1.03,
-      "Frost Nova": 0.96,
-      "Ice Lance": 0.79,
+      "Frost Nova": 0.97,
+      "Ice Lance": 0.8,
       "Wand": 2.4,
-      "Fire Blast": 1.54,
-      "Fireball": 1.14,
-      "Counterspell": 0.08
+      "Fire Blast": 1.55,
+      "Fireball": 1.15,
+      "Counterspell": 0.09
      },
-     "idle_share": 0.213,
-     "drink_per_kill": 3.62,
-     "eat_per_kill": 2.82,
+     "idle_share": 0.194,
+     "drink_per_kill": 2.8,
+     "eat_per_kill": 2.94,
      "shares": {
-      "Fire Blast": 0.228,
-      "Ice Lance": 0.199,
+      "Fire Blast": 0.226,
+      "Ice Lance": 0.207,
       "Fireball": 0.19,
-      "Pyroblast": 0.188,
-      "Ignite": 0.061,
+      "Pyroblast": 0.184,
+      "Ignite": 0.059,
       "Wand": 0.054,
       "Pyroblast burn": 0.052,
-      "Frost Nova": 0.019,
-      "Fireball burn": 0.008
+      "Frost Nova": 0.02,
+      "Fireball burn": 0.009
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,

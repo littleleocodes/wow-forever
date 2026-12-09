@@ -9,9 +9,6 @@
   },
   "Frostbolt": {
    "min_hp": 0.35
-  },
-  "Fire Blast": {
-   "min_hp": 0.1
   }
  },
  "drink_below": 0.15,
@@ -26,20 +23,24 @@
  "build": "frostfire-open-leveling",
  "levels": [
   20,
+  25,
   30,
+  35,
   40,
+  45,
   50,
+  55,
   60
  ],
- "date": "2026-11-20",
+ "date": "2026-12-08",
  "signature": {
   "required": [
    "Frostfire Bolt"
   ],
   "build_spec": "Hybrid Fire/Frost",
   "dropped_saved_rules": [],
-  "core_share_before": 0.37031513679295924,
-  "core_share_after": 0.37132427728331635,
+  "core_share_before": 0.3335898222406786,
+  "core_share_after": 0.3154166123308129,
   "min_share": 0.3,
   "floor_reached": null,
   "played_before": true,
@@ -50,55 +51,78 @@
  "changes": [
   {
    "round": 1,
-   "change": "eat below 50% health",
+   "change": "drop the rules on Fire Blast",
    "rule": [
-    "eat_below",
-    null,
-    0.5
+    "clear",
+    "Fire Blast",
+    null
    ],
-   "gain_seed1": 0.00546361916132565,
-   "gain_seed2": 0.006645984567456464
+   "gain_seed1": 0.007863584580602545,
+   "gain_seed2": 0.006773783090227026
   }
  ],
- "weighted_before": 35.30121523982153,
- "weighted_after": 34.99086003455257,
+ "weighted_before": 32.6061481483786,
+ "weighted_after": 32.402602315034805,
  "per_level": {
   "20": {
-   "before": 28.598031049550624,
-   "after": 28.642457402927928,
+   "before": 26.590033333360168,
+   "after": 26.61613333336149,
+   "deaths_before": 0.0,
+   "deaths_after": 0.0
+  },
+  "25": {
+   "before": 28.879300000108135,
+   "after": 28.994566666777494,
    "deaths_before": 0.0,
    "deaths_after": 0.0
   },
   "30": {
-   "before": 33.167857154672866,
-   "after": 33.182301839913634,
+   "before": 30.412066666824757,
+   "after": 30.76363333350097,
    "deaths_before": 0.0,
    "deaths_after": 0.0
   },
+  "35": {
+   "before": 30.338966666829045,
+   "after": 30.213233333491445,
+   "deaths_before": 0.03333333333333333,
+   "deaths_after": 0.0
+  },
   "40": {
-   "before": 44.5975639741325,
-   "after": 43.064184834344346,
-   "deaths_before": 3.466666666666667,
+   "before": 40.29980000049967,
+   "after": 40.155000000489906,
+   "deaths_before": 2.1333333333333333,
+   "deaths_after": 1.7
+  },
+  "45": {
+   "before": 37.49816666707499,
+   "after": 36.96446666704869,
+   "deaths_before": 1.9,
    "deaths_after": 1.5333333333333334
   },
   "50": {
-   "before": 35.87760858502206,
-   "after": 35.79631415156792,
-   "deaths_before": 0.43333333333333335,
-   "deaths_after": 0.26666666666666666
+   "before": 32.90743333356306,
+   "after": 32.46436666687567,
+   "deaths_before": 0.4,
+   "deaths_after": 0.3333333333333333
+  },
+  "55": {
+   "before": 32.54816666688771,
+   "after": 32.289900000205414,
+   "deaths_before": 0.3,
+   "deaths_after": 0.3
   },
   "60": {
-   "before": 31.924395401945077,
-   "after": 31.957845045039615,
-   "deaths_before": 0.06666666666666667,
-   "deaths_after": 0.06666666666666667
+   "before": 29.587900000121547,
+   "after": 29.310233333446085,
+   "deaths_before": 0.1,
+   "deaths_after": 0.0
   }
  },
  "retune": {
   "times": {
-   "saved": 35.301,
-   "from scratch": 36.979,
-   "continued": 34.991
+   "saved": 32.606,
+   "continued": 32.403
   },
   "installed": "continued",
   "reference_ok": true

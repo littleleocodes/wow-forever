@@ -60,7 +60,7 @@
     "written": "2026-11-16",
     "rotations": {
      "leveling:affliction-leveling": "4367d9e5a05d",
-     "leveling:demonology-leveling": "7b9fece8fe69",
+     "leveling:demonology-leveling": "46de8aa6e6ae",
      "leveling:destruction-leveling": "9e7a0708be0b"
     }
    }
@@ -102,7 +102,7 @@
     "plan": "Demonology levels on the Voidwalker: its talents make the demon both the tank and a share of the damage (about a quarter at level 30 and an eighth at 60 in the fight lab, the brand's hits included), **Demonic Brand** (levels 28-29, 34) turns **Searing Pain** into extra Voidwalker hits, and your dots from the Affliction points and the wand do the rest. The page judges Demonology by what the demon adds, not by your own spells.",
     "why": [
      "Send the Voidwalker in first: **Unholy Power** (levels 10-14), **Demonic Energies** (15 and 19), **Improved Voidwalker** (16-17, 24), **Demonic Knowledge** (31-33) and **Master Demonologist** (40-43) make it and you stronger, and **Soul Link** (30) moves 30% of the damage you take to it and adds 3% damage for both. **Demonic Sacrifice** (27) is only the step to **Soul Link**: never sacrifice your tank.",
-     "**Searing Pain** whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 30% mana (the 2026-11-06 re-tune, about 1% faster per kill for each of the two limits): **Demonic Brand** makes the Voidwalker's next 2 attacks (at 28), 4 (29) or 6 (from 34) each deal 65 to 68 extra damage at level 60, and the brand halves **Searing Pain**'s own threat. The open search of 2026-11-20 measured the three **Demonic Brand** points at about half a second a kill at 60.",
+     "**Searing Pain** whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 15% mana (the 2026-12-08 re-tune lowered the mana limit from 30%, about 0.9% faster per kill; the health limit is the 2026-11-06 re-tune's, about 1% faster per kill for each of the two limits): **Demonic Brand** makes the Voidwalker's next 2 attacks (at 28), 4 (29) or 6 (from 34) each deal 65 to 68 extra damage at level 60, and the brand halves **Searing Pain**'s own threat. The open search of 2026-11-20 measured the three **Demonic Brand** points at about half a second a kill at 60.",
      "**Bane of Agony**, **Corruption** and, from level 60, **Siphon Life** on every mob above about a third of its health (**Corruption** only above 35%, the re-tune's rule, about 1% faster per kill). **Immolate** only while you have more than half your mana: common at level 20, rare once the brand costs mana from level 28.",
      "The wand is your filler. **Shadow Bolt** and filler **Searing Pain** wait for 80% mana, and with the brands and dots you almost never get there: the fight lab casts almost no **Shadow Bolt** from level 30 and needs no drinking.",
      "**Drain Life** below 60% health and in place of the wand below 85% (with **Soul Link** and the Voidwalker holding the mob, the fight lab rarely needs it); **Life Tap** in a fight only when you are short of mana and above 60% health. Between fights, **Life Tap** back to 70% mana, heal the Voidwalker with **Consume Shadows**, eat below 55% health. Whenever you sit down to drink or eat, do both while the other bar is not full: it costs no extra time (the tuned rules of 2026-11-17).",
@@ -121,7 +121,7 @@
     "written": "2026-11-08",
     "rotations": {
      "leveling:affliction-leveling": "4367d9e5a05d",
-     "leveling:demonology-leveling": "7b9fece8fe69",
+     "leveling:demonology-leveling": "46de8aa6e6ae",
      "leveling:destruction-leveling": "9e7a0708be0b"
     }
    }
@@ -178,7 +178,7 @@
     "written": "2026-11-08",
     "rotations": {
      "leveling:affliction-leveling": "4367d9e5a05d",
-     "leveling:demonology-leveling": "7b9fece8fe69",
+     "leveling:demonology-leveling": "46de8aa6e6ae",
      "leveling:destruction-leveling": "9e7a0708be0b"
     }
    }
@@ -236,7 +236,7 @@
     "written": "2026-11-08",
     "rotations": {
      "leveling:affliction-leveling": "4367d9e5a05d",
-     "leveling:demonology-leveling": "7b9fece8fe69",
+     "leveling:demonology-leveling": "46de8aa6e6ae",
      "leveling:destruction-leveling": "9e7a0708be0b"
     }
    }
@@ -246,7 +246,7 @@
     "plan": "The 27/24/0 split plays the Demonology list: the Voidwalker holds the mob, **Bane of Agony**, **Corruption** and **Immolate** tick, **Searing Pain** brands the mob for the Voidwalker from level 27, **Siphon Life** joins from 54, and the wand fills. The Demonology points (levels 10-33) come first and make the Voidwalker stronger, with **Demonic Brand**, **Soul Link** and **Demonic Knowledge**; the Affliction points (34-60) make the dots stronger.",
     "why": [
      "Send the Voidwalker in first: its **Torment** holds the mob while you stand at range. **Suppression** (levels 36, 41-43 and 57) gives 5% hit and cuts your threat by 20%, so the Voidwalker keeps the mob. **Amplify Curse** (level 44) goes on whenever it is ready (3-minute cooldown): it makes that fight's **Bane of Agony** 50% stronger.",
-     "**Bane of Agony** and **Corruption** on every mob above about a third of its health (**Corruption** only above 35%, the tuned rule of 2026-11-06, about 1% faster per kill), **Siphon Life** from level 54. **Searing Pain** from 27 whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 30% of your mana. **Immolate** only while you have more than half your mana.",
+     "**Bane of Agony** and **Corruption** on every mob above about a third of its health (**Corruption** only above 35%, the tuned rule of 2026-11-06, about 1% faster per kill), **Siphon Life** from level 54. **Searing Pain** from 27 whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 15% of your mana. **Immolate** only while you have more than half your mana.",
      "The wand is your filler: **Shadow Bolt** waits for 80% mana, which the dots leave you on some pulls before level 30 and almost never after, and the fight lab needs almost no drinking.",
      "The Demonology points come first because the Voidwalker does much of the damage early: **Unholy Power** (10-14) adds 10% to its damage, **Demonic Energies** (15 and 19) heals it for 15% of your spell damage, **Improved Voidwalker** (16-18) makes its **Torment** and **Consume Shadows** 30% stronger, **Fel Vitality** (20 and 23-24) gives it 15% more health and mana (and you 15% more mana), **Demonic Embrace** (21-22 and 26) adds 9% to your Stamina, **Demonic Brand** (27-29) adds 65 to 68 damage to its next 6 attacks after each **Searing Pain**, **Soul Link** (30) moves 30% of your damage taken to it and adds 3% damage for both, and **Demonic Knowledge** (31-33) adds spell damage while it is out. Taken in this order the same 27/24 split levels 1.7% faster per kill than with the Affliction points first (the fight lab, levels 20-60, client 1.60.1.71139, 2026-12-04).",
      "The Affliction points then make the dots hit harder: **Improved Life Tap** (34-35) adds 20% to each **Life Tap**, **Improved Corruption** (37-40 and 47) makes **Corruption** instant from 47, **Improved Bane of Agony** (45-46) adds 10% to the bane, **Pandemic** (48, 52 and 55) and **Malevolence** (49-51, 53 and 56) make your dots crit more often and harder, and **Shadow Mastery** (59-60) adds 4% to your Shadow damage.",
@@ -264,7 +264,7 @@
     "written": "2026-11-21",
     "rotations": {
      "leveling:affliction-leveling": "4367d9e5a05d",
-     "leveling:demonology-leveling": "7b9fece8fe69",
+     "leveling:demonology-leveling": "46de8aa6e6ae",
      "leveling:destruction-leveling": "9e7a0708be0b"
     }
    }
@@ -290,7 +290,7 @@
     "written": "2026-11-08",
     "rotations": {
      "leveling:affliction-leveling": "4367d9e5a05d",
-     "leveling:demonology-leveling": "7b9fece8fe69",
+     "leveling:demonology-leveling": "46de8aa6e6ae",
      "leveling:destruction-leveling": "9e7a0708be0b"
     }
    }

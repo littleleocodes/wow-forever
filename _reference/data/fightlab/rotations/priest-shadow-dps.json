@@ -1,7 +1,7 @@
 {
  "knobs": {
   "SHIELD_BELOW": 0.5,
-  "WAND_BELOW": 0.3,
+  "WAND_BELOW": 0.0,
   "REST_TOGETHER": true
  },
  "veto": {
@@ -19,12 +19,16 @@
  "build": "shadow-open-leveling",
  "levels": [
   20,
+  25,
   30,
+  35,
   40,
+  45,
   50,
+  55,
   60
  ],
- "date": "2026-11-15",
+ "date": "2026-12-08",
  "signature": {
   "required": [
    "Mind Blast",
@@ -33,8 +37,8 @@
   ],
   "build_spec": "Shadow",
   "dropped_saved_rules": [],
-  "core_share_before": 0.8257227365304172,
-  "core_share_after": 0.8332462759404423,
+  "core_share_before": 0.988425931636898,
+  "core_share_after": 0.988425931636898,
   "min_share": 0.6,
   "floor_reached": null,
   "played_before": true,
@@ -45,112 +49,80 @@
  "changes": [
   {
    "round": 1,
-   "change": "SHIELD_BELOW = 0.5",
-   "rule": [
-    "knob",
-    "SHIELD_BELOW",
-    0.5
-   ],
-   "gain_seed1": 0.13971828648609397,
-   "gain_seed2": 0.14093907629317048
-  },
-  {
-   "round": 2,
-   "change": "never cast Devouring Plague",
-   "rule": [
-    "off",
-    "Devouring Plague",
-    true
-   ],
-   "gain_seed1": 0.09584044708291628,
-   "gain_seed2": 0.10613550821682949
-  },
-  {
-   "round": 3,
-   "change": "never cast Smite",
-   "rule": [
-    "off",
-    "Smite",
-    true
-   ],
-   "gain_seed1": 0.07292512074129054,
-   "gain_seed2": 0.06883949503146714
-  },
-  {
-   "round": 4,
-   "change": "eat below 40% health",
-   "rule": [
-    "eat_below",
-    null,
-    0.4
-   ],
-   "gain_seed1": 0.011171276895026283,
-   "gain_seed2": 0.008278686394344703
-  },
-  {
-   "round": 5,
-   "change": "drink below 15% mana",
-   "rule": [
-    "drink_below",
-    null,
-    0.15
-   ],
-   "gain_seed1": 0.007257420257819391,
-   "gain_seed2": 0.0069767829107815205
-  },
-  {
-   "round": 6,
-   "change": "WAND_BELOW = 0.3",
+   "change": "WAND_BELOW = 0.0",
    "rule": [
     "knob",
     "WAND_BELOW",
-    0.3
+    0.0
    ],
-   "gain_seed1": 0.006453076762593213,
-   "gain_seed2": 0.007879966199076271
+   "gain_seed1": 0.003565964898042062,
+   "gain_seed2": 0.005533163951349174
   }
  ],
- "weighted_before": 34.5988467275089,
- "weighted_after": 24.249458785857065,
+ "weighted_before": 23.569687036989972,
+ "weighted_after": 23.454649999948728,
  "per_level": {
   "20": {
-   "before": 42.076274731401526,
-   "after": 30.95103222606261,
+   "before": 29.831766666798114,
+   "after": 29.418333333448125,
+   "deaths_before": 0.0,
+   "deaths_after": 0.0
+  },
+  "25": {
+   "before": 30.21836666681192,
+   "after": 29.994233333468536,
    "deaths_before": 0.0,
    "deaths_after": 0.0
   },
   "30": {
-   "before": 46.67907546490619,
-   "after": 35.33782393339944,
+   "before": 30.80573333349612,
+   "after": 29.73510000011887,
+   "deaths_before": 0.0,
+   "deaths_after": 0.0
+  },
+  "35": {
+   "before": 29.6301000001049,
+   "after": 29.905700000111377,
    "deaths_before": 0.0,
    "deaths_after": 0.0
   },
   "40": {
-   "before": 33.3984498267868,
-   "after": 21.970233333195143,
+   "before": 21.623266666527307,
+   "after": 21.518099999864095,
+   "deaths_before": 0.0,
+   "deaths_after": 0.0
+  },
+  "45": {
+   "before": 20.567566666540966,
+   "after": 20.567566666540966,
    "deaths_before": 0.0,
    "deaths_after": 0.0
   },
   "50": {
-   "before": 31.683730957985414,
-   "after": 21.31019999986466,
+   "before": 20.917366666536314,
+   "after": 20.917366666536314,
+   "deaths_before": 0.0,
+   "deaths_after": 0.0
+  },
+  "55": {
+   "before": 20.862033333204664,
+   "after": 20.84636666653843,
    "deaths_before": 0.0,
    "deaths_after": 0.0
   },
   "60": {
-   "before": 29.295784099263663,
-   "after": 20.440284355452317,
+   "before": 19.800266666551106,
+   "after": 19.800266666551106,
    "deaths_before": 0.0,
    "deaths_after": 0.0
   }
  },
  "retune": {
   "times": {
-   "saved": 24.407,
-   "from scratch": 24.249,
-   "continued": 24.249
+   "saved": 23.57,
+   "continued": 23.455
   },
-  "installed": "from scratch",
+  "installed": "continued",
   "reference_ok": true
  }
 }

@@ -1,6 +1,6 @@
 {
  "class": "paladin",
- "date": "2026-12-04",
+ "date": "2026-12-09",
  "fights": 400,
  "seed": 3,
  "guides": {
@@ -8,7 +8,7 @@
    "build": "leveling-retribution",
    "rotation": "ret-dps",
    "provisional_order": false,
-   "fingerprint": "d9997321618a",
+   "fingerprint": "f820302e431b",
    "levels": {
     "1": {
      "seconds": 11.8,
@@ -29,14 +29,14 @@
      "standing": "Devotion Aura"
     },
     "4": {
-     "seconds": 15.5,
+     "seconds": 15.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
       "Melee": 2.82,
       "Judgement": 1.18
      },
-     "idle_share": 0.001,
+     "idle_share": 0.002,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -56,7 +56,7 @@
       "Judgement": 1.25,
       "Holy Strike": 1.25
      },
-     "idle_share": 0.0,
+     "idle_share": 0.001,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -78,7 +78,7 @@
       "Holy Strike": 1.44,
       "Hammer of Justice": 0.07
      },
-     "idle_share": 0.0,
+     "idle_share": 0.001,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -100,13 +100,13 @@
       "Holy Strike": 1.3,
       "Hammer of Justice": 0.1
      },
-     "idle_share": 0.0,
+     "idle_share": 0.002,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.596,
-      "Judgement": 0.18,
-      "Seal of Righteousness": 0.128,
+      "Melee": 0.595,
+      "Judgement": 0.181,
+      "Seal of Righteousness": 0.127,
       "Holy Strike": 0.096
      },
      "pet_sources": [],
@@ -114,30 +114,30 @@
      "standing": "Devotion Aura"
     },
     "19": {
-     "seconds": 22.0,
+     "seconds": 22.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
-      "Melee": 4.32,
-      "Judgement": 1.81,
-      "Holy Strike": 1.71,
+      "Melee": 4.33,
+      "Judgement": 1.82,
+      "Holy Strike": 1.73,
       "Hammer of Justice": 0.14
      },
-     "idle_share": 0.034,
+     "idle_share": 0.047,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.583,
-      "Judgement": 0.176,
-      "Seal of Righteousness": 0.134,
-      "Holy Strike": 0.107
+      "Melee": 0.58,
+      "Judgement": 0.178,
+      "Seal of Righteousness": 0.133,
+      "Holy Strike": 0.109
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "20": {
-     "seconds": 21.0,
+     "seconds": 21.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
@@ -146,82 +146,82 @@
       "Judgement": 1.7,
       "Holy Strike": 1.58
      },
-     "idle_share": 0.03,
+     "idle_share": 0.041,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.515,
-      "Judgement": 0.205,
-      "Seal of Command": 0.171,
-      "Holy Strike": 0.108
+      "Melee": 0.512,
+      "Judgement": 0.2,
+      "Seal of Command": 0.181,
+      "Holy Strike": 0.107
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "30": {
-     "seconds": 23.6,
+     "seconds": 23.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
-      "Melee": 4.48,
-      "Hammer of Justice": 0.34,
-      "Judgement": 2.14,
-      "Holy Strike": 1.78
+      "Melee": 4.4,
+      "Hammer of Justice": 0.35,
+      "Judgement": 2.1,
+      "Holy Strike": 1.77
      },
-     "idle_share": 0.07,
-     "drink_per_kill": 0.9,
+     "idle_share": 0.089,
+     "drink_per_kill": 1.18,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.481,
-      "Judgement": 0.211,
-      "Seal of Command": 0.18,
-      "Holy Strike": 0.129
+      "Melee": 0.474,
+      "Judgement": 0.21,
+      "Seal of Command": 0.182,
+      "Holy Strike": 0.134
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "40": {
-     "seconds": 27.4,
+     "seconds": 27.7,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
-      "Melee": 5.34,
+      "Melee": 5.33,
       "Hammer of Justice": 0.4,
-      "Judgement": 2.5,
-      "Holy Strike": 2.08
+      "Judgement": 2.49,
+      "Holy Strike": 2.09
      },
-     "idle_share": 0.09,
-     "drink_per_kill": 1.52,
+     "idle_share": 0.102,
+     "drink_per_kill": 1.67,
      "eat_per_kill": 0.1,
      "shares": {
-      "Melee": 0.44,
-      "Judgement": 0.226,
-      "Seal of Command": 0.194,
-      "Holy Strike": 0.14
+      "Melee": 0.441,
+      "Judgement": 0.228,
+      "Seal of Command": 0.189,
+      "Holy Strike": 0.143
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "43": {
-     "seconds": 28.0,
+     "seconds": 28.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
-      "Melee": 5.47,
+      "Melee": 5.43,
       "Hammer of Justice": 0.41,
-      "Judgement": 2.56,
+      "Judgement": 2.54,
       "Holy Strike": 2.12
      },
-     "idle_share": 0.096,
-     "drink_per_kill": 1.53,
-     "eat_per_kill": 0.26,
+     "idle_share": 0.105,
+     "drink_per_kill": 1.55,
+     "eat_per_kill": 0.27,
      "shares": {
-      "Melee": 0.436,
-      "Judgement": 0.222,
-      "Seal of Command": 0.199,
+      "Melee": 0.437,
+      "Judgement": 0.224,
+      "Seal of Command": 0.197,
       "Holy Strike": 0.143
      },
      "pet_sources": [],
@@ -229,69 +229,69 @@
      "standing": "Devotion Aura"
     },
     "44": {
-     "seconds": 28.0,
+     "seconds": 28.1,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
-      "Melee": 5.33,
+      "Melee": 5.35,
       "Hammer of Justice": 0.41,
-      "Judgement": 2.5,
-      "Holy Strike": 2.12
+      "Judgement": 2.48,
+      "Holy Strike": 2.1
      },
-     "idle_share": 0.107,
-     "drink_per_kill": 1.9,
-     "eat_per_kill": 0.05,
+     "idle_share": 0.112,
+     "drink_per_kill": 1.7,
+     "eat_per_kill": 0.23,
      "shares": {
-      "Melee": 0.417,
-      "Judgement": 0.219,
-      "Seal of Command": 0.195,
-      "Holy Strike": 0.169
+      "Melee": 0.421,
+      "Judgement": 0.215,
+      "Seal of Command": 0.196,
+      "Holy Strike": 0.168
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "50": {
-     "seconds": 28.4,
+     "seconds": 28.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
       "Melee": 5.68,
       "Hammer of Justice": 0.42,
-      "Judgement": 2.61,
+      "Judgement": 2.62,
       "Holy Strike": 2.21
      },
-     "idle_share": 0.087,
-     "drink_per_kill": 1.25,
-     "eat_per_kill": 0.34,
+     "idle_share": 0.095,
+     "drink_per_kill": 1.4,
+     "eat_per_kill": 0.25,
      "shares": {
-      "Melee": 0.417,
-      "Judgement": 0.215,
+      "Melee": 0.419,
+      "Judgement": 0.216,
       "Seal of Command": 0.202,
-      "Holy Strike": 0.166
+      "Holy Strike": 0.164
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "60": {
-     "seconds": 30.5,
+     "seconds": 30.8,
      "deaths_per_100": 0.0,
      "casts": {
-      "Seal of Command": 1.0,
-      "Melee": 6.38,
+      "Seal of Command": 1.01,
+      "Melee": 6.39,
       "Hammer of Justice": 0.45,
       "Judgement": 2.88,
       "Holy Strike": 2.48
      },
-     "idle_share": 0.066,
-     "drink_per_kill": 1.12,
+     "idle_share": 0.075,
+     "drink_per_kill": 1.19,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.379,
-      "Judgement": 0.238,
-      "Seal of Command": 0.201,
-      "Holy Strike": 0.18
+      "Melee": 0.383,
+      "Judgement": 0.235,
+      "Seal of Command": 0.199,
+      "Holy Strike": 0.183
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -303,7 +303,7 @@
    "build": "prot-ret-open-leveling",
    "rotation": "ret-dps",
    "provisional_order": false,
-   "fingerprint": "b5cbf78f063c",
+   "fingerprint": "7c5f9f96cd49",
    "levels": {
     "1": {
      "seconds": 11.8,
@@ -324,14 +324,14 @@
      "standing": "Devotion Aura"
     },
     "4": {
-     "seconds": 15.5,
+     "seconds": 15.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
       "Melee": 2.82,
       "Judgement": 1.18
      },
-     "idle_share": 0.001,
+     "idle_share": 0.002,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -351,7 +351,7 @@
       "Judgement": 1.25,
       "Holy Strike": 1.25
      },
-     "idle_share": 0.0,
+     "idle_share": 0.001,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -373,7 +373,7 @@
       "Holy Strike": 1.44,
       "Hammer of Justice": 0.07
      },
-     "idle_share": 0.0,
+     "idle_share": 0.001,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -390,16 +390,16 @@
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
-      "Melee": 3.35,
+      "Melee": 3.36,
       "Judgement": 1.4,
       "Holy Strike": 1.3,
       "Hammer of Justice": 0.1
      },
-     "idle_share": 0.0,
+     "idle_share": 0.002,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.597,
+      "Melee": 0.596,
       "Judgement": 0.18,
       "Seal of Righteousness": 0.128,
       "Holy Strike": 0.096
@@ -409,232 +409,232 @@
      "standing": "Devotion Aura"
     },
     "19": {
-     "seconds": 22.1,
+     "seconds": 22.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
-      "Melee": 4.34,
+      "Melee": 4.35,
       "Judgement": 1.82,
       "Holy Strike": 1.73,
       "Hammer of Justice": 0.14
      },
-     "idle_share": 0.031,
+     "idle_share": 0.043,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.581,
+      "Melee": 0.58,
       "Judgement": 0.177,
-      "Seal of Righteousness": 0.134,
-      "Holy Strike": 0.108
+      "Seal of Righteousness": 0.133,
+      "Holy Strike": 0.109
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "20": {
-     "seconds": 20.8,
+     "seconds": 21.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
-      "Melee": 3.97,
+      "Melee": 3.95,
       "Hammer of Justice": 0.31,
-      "Judgement": 1.68,
-      "Holy Strike": 1.58
+      "Judgement": 1.69,
+      "Holy Strike": 1.57
      },
-     "idle_share": 0.026,
+     "idle_share": 0.038,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.518,
-      "Judgement": 0.201,
-      "Seal of Command": 0.176,
-      "Holy Strike": 0.104
+      "Melee": 0.516,
+      "Judgement": 0.205,
+      "Seal of Command": 0.175,
+      "Holy Strike": 0.105
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "30": {
-     "seconds": 23.3,
+     "seconds": 23.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
-      "Melee": 4.44,
+      "Melee": 4.41,
       "Hammer of Justice": 0.34,
-      "Judgement": 2.15,
-      "Holy Strike": 1.78
+      "Judgement": 2.13,
+      "Holy Strike": 1.76
      },
-     "idle_share": 0.058,
-     "drink_per_kill": 0.71,
-     "eat_per_kill": 0.04,
+     "idle_share": 0.079,
+     "drink_per_kill": 1.04,
+     "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.476,
-      "Judgement": 0.214,
+      "Melee": 0.478,
+      "Judgement": 0.213,
       "Seal of Command": 0.174,
-      "Holy Strike": 0.136
+      "Holy Strike": 0.135
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "40": {
-     "seconds": 26.9,
+     "seconds": 26.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
-      "Melee": 5.37,
+      "Melee": 5.27,
       "Hammer of Justice": 0.39,
-      "Judgement": 2.5,
-      "Holy Strike": 2.1
+      "Judgement": 2.49,
+      "Holy Strike": 2.06
      },
-     "idle_share": 0.073,
-     "drink_per_kill": 0.81,
-     "eat_per_kill": 0.54,
+     "idle_share": 0.082,
+     "drink_per_kill": 1.09,
+     "eat_per_kill": 0.34,
      "shares": {
-      "Melee": 0.441,
-      "Judgement": 0.218,
-      "Seal of Command": 0.198,
-      "Holy Strike": 0.142
+      "Melee": 0.437,
+      "Judgement": 0.222,
+      "Seal of Command": 0.197,
+      "Holy Strike": 0.144
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "43": {
-     "seconds": 27.2,
-     "deaths_per_100": 0.0,
-     "casts": {
-      "Seal of Command": 1.0,
-      "Melee": 5.37,
-      "Hammer of Justice": 0.4,
-      "Judgement": 2.5,
-      "Holy Strike": 2.1
-     },
-     "idle_share": 0.082,
-     "drink_per_kill": 1.15,
-     "eat_per_kill": 0.46,
-     "shares": {
-      "Melee": 0.432,
-      "Judgement": 0.22,
-      "Seal of Command": 0.201,
-      "Holy Strike": 0.147
-     },
-     "pet_sources": [],
-     "pet_deaths_per_100": 0.0,
-     "standing": "Devotion Aura"
-    },
-    "44": {
-     "seconds": 27.0,
+     "seconds": 27.1,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
       "Melee": 5.29,
       "Hammer of Justice": 0.4,
       "Judgement": 2.48,
-      "Holy Strike": 2.06
+      "Holy Strike": 2.08
      },
-     "idle_share": 0.084,
-     "drink_per_kill": 1.08,
-     "eat_per_kill": 0.49,
+     "idle_share": 0.088,
+     "drink_per_kill": 0.82,
+     "eat_per_kill": 0.8,
      "shares": {
-      "Melee": 0.417,
+      "Melee": 0.429,
+      "Judgement": 0.218,
+      "Seal of Command": 0.203,
+      "Holy Strike": 0.15
+     },
+     "pet_sources": [],
+     "pet_deaths_per_100": 0.0,
+     "standing": "Devotion Aura"
+    },
+    "44": {
+     "seconds": 27.2,
+     "deaths_per_100": 0.0,
+     "casts": {
+      "Seal of Command": 1.0,
+      "Melee": 5.22,
+      "Hammer of Justice": 0.4,
+      "Judgement": 2.46,
+      "Holy Strike": 2.08
+     },
+     "idle_share": 0.096,
+     "drink_per_kill": 1.25,
+     "eat_per_kill": 0.43,
+     "shares": {
+      "Melee": 0.414,
       "Judgement": 0.215,
       "Seal of Command": 0.198,
-      "Holy Strike": 0.17
+      "Holy Strike": 0.172
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "50": {
-     "seconds": 27.9,
+     "seconds": 28.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
-      "Melee": 5.62,
-      "Hammer of Justice": 0.41,
-      "Judgement": 2.56,
-      "Holy Strike": 2.19
+      "Melee": 5.68,
+      "Hammer of Justice": 0.42,
+      "Judgement": 2.59,
+      "Holy Strike": 2.21
      },
-     "idle_share": 0.076,
-     "drink_per_kill": 0.91,
-     "eat_per_kill": 0.58,
+     "idle_share": 0.087,
+     "drink_per_kill": 1.04,
+     "eat_per_kill": 0.53,
      "shares": {
-      "Melee": 0.415,
+      "Melee": 0.418,
       "Judgement": 0.212,
-      "Seal of Command": 0.206,
-      "Holy Strike": 0.167
+      "Seal of Command": 0.202,
+      "Holy Strike": 0.168
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "55": {
-     "seconds": 30.6,
+     "seconds": 31.1,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
-      "Melee": 6.13,
+      "Melee": 6.17,
       "Hammer of Justice": 0.49,
-      "Judgement": 2.77,
-      "Holy Strike": 2.38
+      "Judgement": 2.81,
+      "Holy Strike": 2.39
      },
-     "idle_share": 0.095,
-     "drink_per_kill": 1.83,
-     "eat_per_kill": 0.29,
+     "idle_share": 0.106,
+     "drink_per_kill": 2.04,
+     "eat_per_kill": 0.19,
      "shares": {
       "Melee": 0.409,
       "Judgement": 0.213,
-      "Seal of Command": 0.197,
-      "Holy Strike": 0.181
+      "Seal of Command": 0.196,
+      "Holy Strike": 0.182
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "56": {
-     "seconds": 29.5,
+     "seconds": 29.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
-      "Melee": 6.02,
+      "Melee": 5.96,
       "Hammer of Justice": 0.47,
       "Swift Judgement": 0.45,
-      "Judgement": 3.2,
-      "Holy Strike": 2.33
+      "Judgement": 3.16,
+      "Holy Strike": 2.31
      },
-     "idle_share": 0.074,
-     "drink_per_kill": 0.96,
-     "eat_per_kill": 0.49,
+     "idle_share": 0.077,
+     "drink_per_kill": 0.54,
+     "eat_per_kill": 0.94,
      "shares": {
       "Melee": 0.396,
-      "Judgement": 0.245,
+      "Judgement": 0.246,
       "Seal of Command": 0.188,
-      "Holy Strike": 0.171
+      "Holy Strike": 0.17
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "60": {
-     "seconds": 29.7,
+     "seconds": 29.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Seal of Command": 1.01,
-      "Melee": 6.27,
+      "Seal of Command": 1.0,
+      "Melee": 6.18,
       "Hammer of Justice": 0.47,
       "Swift Judgement": 0.46,
-      "Judgement": 3.27,
-      "Holy Strike": 2.42
+      "Judgement": 3.24,
+      "Holy Strike": 2.38
      },
-     "idle_share": 0.057,
-     "drink_per_kill": 0.84,
+     "idle_share": 0.064,
+     "drink_per_kill": 0.91,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.371,
+      "Melee": 0.373,
       "Judgement": 0.258,
-      "Seal of Command": 0.196,
-      "Holy Strike": 0.175
+      "Seal of Command": 0.192,
+      "Holy Strike": 0.176
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -646,7 +646,7 @@
    "build": "shockadin-open-leveling",
    "rotation": "holy-leveling",
    "provisional_order": false,
-   "fingerprint": "0d153fc7339f",
+   "fingerprint": "915c93a8e08f",
    "levels": {
     "1": {
      "seconds": 11.8,
@@ -667,14 +667,14 @@
      "standing": "Devotion Aura"
     },
     "4": {
-     "seconds": 16.1,
+     "seconds": 16.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
       "Melee": 2.98,
       "Judgement": 1.23
      },
-     "idle_share": 0.002,
+     "idle_share": 0.003,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -694,7 +694,7 @@
       "Judgement": 1.29,
       "Holy Strike": 1.29
      },
-     "idle_share": 0.0,
+     "idle_share": 0.001,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -707,7 +707,7 @@
      "standing": "Devotion Aura"
     },
     "8": {
-     "seconds": 19.0,
+     "seconds": 19.1,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
@@ -716,7 +716,7 @@
       "Holy Strike": 1.5,
       "Hammer of Justice": 0.07
      },
-     "idle_share": 0.0,
+     "idle_share": 0.002,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -734,63 +734,63 @@
      "casts": {
       "Seal of Righteousness": 1.0,
       "Melee": 3.45,
-      "Judgement": 1.45,
+      "Judgement": 1.46,
       "Holy Strike": 1.34,
       "Hammer of Justice": 0.1
      },
-     "idle_share": 0.0,
+     "idle_share": 0.003,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
       "Melee": 0.584,
-      "Judgement": 0.187,
+      "Judgement": 0.188,
       "Seal of Righteousness": 0.132,
-      "Holy Strike": 0.096
+      "Holy Strike": 0.097
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "19": {
-     "seconds": 22.5,
+     "seconds": 22.7,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
-      "Melee": 4.42,
-      "Judgement": 1.86,
-      "Holy Strike": 1.75,
+      "Melee": 4.41,
+      "Judgement": 1.88,
+      "Holy Strike": 1.76,
       "Hammer of Justice": 0.13
      },
-     "idle_share": 0.035,
+     "idle_share": 0.048,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.555,
-      "Judgement": 0.195,
+      "Melee": 0.553,
+      "Judgement": 0.196,
       "Seal of Righteousness": 0.144,
-      "Holy Strike": 0.107
+      "Holy Strike": 0.108
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "20": {
-     "seconds": 22.5,
+     "seconds": 22.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
-      "Melee": 4.42,
+      "Melee": 4.43,
       "Judgement": 1.88,
       "Holy Strike": 1.77,
       "Hammer of Justice": 0.14
      },
-     "idle_share": 0.034,
+     "idle_share": 0.047,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.546,
+      "Melee": 0.545,
       "Judgement": 0.191,
-      "Seal of Righteousness": 0.145,
+      "Seal of Righteousness": 0.144,
       "Holy Strike": 0.119
      },
      "pet_sources": [],
@@ -798,45 +798,45 @@
      "standing": "Devotion Aura"
     },
     "26": {
-     "seconds": 24.7,
+     "seconds": 25.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
-      "Melee": 5.01,
-      "Judgement": 2.04,
-      "Holy Strike": 1.93,
+      "Melee": 5.02,
+      "Judgement": 2.06,
+      "Holy Strike": 1.94,
       "Hammer of Justice": 0.16
      },
-     "idle_share": 0.043,
-     "drink_per_kill": 0.04,
+     "idle_share": 0.065,
+     "drink_per_kill": 0.3,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.544,
+      "Melee": 0.545,
       "Judgement": 0.189,
       "Seal of Righteousness": 0.153,
-      "Holy Strike": 0.114
+      "Holy Strike": 0.113
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "27": {
-     "seconds": 25.6,
+     "seconds": 26.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
       "Melee": 5.21,
-      "Judgement": 2.13,
+      "Judgement": 2.14,
       "Holy Strike": 2.0,
       "Hammer of Justice": 0.15
      },
-     "idle_share": 0.048,
-     "drink_per_kill": 0.12,
+     "idle_share": 0.07,
+     "drink_per_kill": 0.41,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.541,
-      "Judgement": 0.191,
-      "Seal of Righteousness": 0.156,
+      "Melee": 0.542,
+      "Judgement": 0.189,
+      "Seal of Righteousness": 0.157,
       "Holy Strike": 0.112
      },
      "pet_sources": [],
@@ -844,162 +844,162 @@
      "standing": "Devotion Aura"
     },
     "30": {
-     "seconds": 27.6,
+     "seconds": 27.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
       "Divine Favor": 0.21,
-      "Holy Shock": 1.4,
-      "Melee": 4.4,
-      "Judgement": 1.94,
-      "Holy Strike": 1.84,
+      "Holy Shock": 1.38,
+      "Melee": 4.43,
+      "Judgement": 1.95,
+      "Holy Strike": 1.86,
       "Hammer of Justice": 0.13
      },
-     "idle_share": 0.186,
-     "drink_per_kill": 4.17,
-     "eat_per_kill": 0.98,
+     "idle_share": 0.174,
+     "drink_per_kill": 3.79,
+     "eat_per_kill": 1.34,
      "shares": {
-      "Melee": 0.41,
-      "Holy Shock": 0.202,
+      "Melee": 0.414,
+      "Holy Shock": 0.198,
       "Judgement": 0.157,
-      "Seal of Righteousness": 0.127,
-      "Holy Strike": 0.105
-     },
-     "pet_sources": [],
-     "pet_deaths_per_100": 0.0,
-     "standing": "Devotion Aura"
-    },
-    "40": {
-     "seconds": 31.4,
-     "deaths_per_100": 0.0,
-     "casts": {
-      "Seal of Righteousness": 1.0,
-      "Divine Favor": 0.24,
-      "Holy Shock": 1.85,
-      "Melee": 5.69,
-      "Judgement": 2.3,
-      "Holy Strike": 2.24,
-      "Hammer of Justice": 0.12
-     },
-     "idle_share": 0.142,
-     "drink_per_kill": 3.09,
-     "eat_per_kill": 1.52,
-     "shares": {
-      "Melee": 0.381,
-      "Holy Shock": 0.207,
-      "Judgement": 0.157,
-      "Seal of Righteousness": 0.143,
-      "Holy Strike": 0.112
-     },
-     "pet_sources": [],
-     "pet_deaths_per_100": 0.0,
-     "standing": "Devotion Aura"
-    },
-    "41": {
-     "seconds": 30.8,
-     "deaths_per_100": 0.0,
-     "casts": {
-      "Seal of Command": 1.0,
-      "Divine Favor": 0.24,
-      "Holy Shock": 1.69,
-      "Melee": 5.54,
-      "Hammer of Justice": 0.44,
-      "Judgement": 2.2,
-      "Holy Strike": 2.1
-     },
-     "idle_share": 0.141,
-     "drink_per_kill": 2.97,
-     "eat_per_kill": 1.18,
-     "shares": {
-      "Melee": 0.363,
-      "Judgement": 0.185,
-      "Holy Shock": 0.181,
-      "Seal of Command": 0.167,
+      "Seal of Righteousness": 0.128,
       "Holy Strike": 0.104
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
-    "44": {
-     "seconds": 29.2,
+    "40": {
+     "seconds": 31.5,
+     "deaths_per_100": 0.0,
+     "casts": {
+      "Seal of Righteousness": 1.0,
+      "Divine Favor": 0.24,
+      "Holy Shock": 1.86,
+      "Melee": 5.7,
+      "Judgement": 2.31,
+      "Holy Strike": 2.22,
+      "Hammer of Justice": 0.13
+     },
+     "idle_share": 0.145,
+     "drink_per_kill": 2.88,
+     "eat_per_kill": 1.25,
+     "shares": {
+      "Melee": 0.382,
+      "Holy Shock": 0.208,
+      "Judgement": 0.156,
+      "Seal of Righteousness": 0.144,
+      "Holy Strike": 0.111
+     },
+     "pet_sources": [],
+     "pet_deaths_per_100": 0.0,
+     "standing": "Devotion Aura"
+    },
+    "41": {
+     "seconds": 30.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
-      "Divine Favor": 0.22,
-      "Holy Shock": 1.66,
-      "Melee": 4.44,
-      "Hammer of Justice": 0.41,
-      "Judgement": 2.1,
-      "Holy Strike": 1.77,
-      "Hammer of Wrath": 0.9
+      "Divine Favor": 0.24,
+      "Holy Shock": 1.73,
+      "Melee": 5.51,
+      "Hammer of Justice": 0.44,
+      "Judgement": 2.2,
+      "Holy Strike": 2.07
      },
-     "idle_share": 0.19,
-     "drink_per_kill": 4.65,
-     "eat_per_kill": 1.49,
+     "idle_share": 0.14,
+     "drink_per_kill": 2.55,
+     "eat_per_kill": 1.41,
      "shares": {
-      "Melee": 0.285,
-      "Judgement": 0.174,
-      "Holy Shock": 0.164,
-      "Seal of Command": 0.145,
-      "Hammer of Wrath": 0.127,
-      "Holy Strike": 0.105
+      "Melee": 0.363,
+      "Holy Shock": 0.185,
+      "Judgement": 0.182,
+      "Seal of Command": 0.167,
+      "Holy Strike": 0.103
+     },
+     "pet_sources": [],
+     "pet_deaths_per_100": 0.0,
+     "standing": "Devotion Aura"
+    },
+    "44": {
+     "seconds": 29.1,
+     "deaths_per_100": 0.0,
+     "casts": {
+      "Seal of Command": 1.0,
+      "Divine Favor": 0.23,
+      "Holy Shock": 1.67,
+      "Melee": 4.49,
+      "Hammer of Justice": 0.41,
+      "Judgement": 2.12,
+      "Holy Strike": 1.77,
+      "Hammer of Wrath": 0.89
+     },
+     "idle_share": 0.182,
+     "drink_per_kill": 4.42,
+     "eat_per_kill": 1.4,
+     "shares": {
+      "Melee": 0.29,
+      "Judgement": 0.18,
+      "Holy Shock": 0.165,
+      "Seal of Command": 0.138,
+      "Hammer of Wrath": 0.125,
+      "Holy Strike": 0.102
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "50": {
-     "seconds": 28.6,
+     "seconds": 28.7,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
       "Divine Favor": 0.22,
-      "Holy Shock": 1.6,
-      "Melee": 4.44,
-      "Hammer of Justice": 0.39,
-      "Judgement": 2.13,
-      "Holy Strike": 1.8,
-      "Hammer of Wrath": 0.92
+      "Holy Shock": 1.62,
+      "Melee": 4.55,
+      "Hammer of Justice": 0.4,
+      "Judgement": 2.1,
+      "Holy Strike": 1.82,
+      "Hammer of Wrath": 0.89
      },
-     "idle_share": 0.177,
-     "drink_per_kill": 4.14,
-     "eat_per_kill": 1.45,
+     "idle_share": 0.173,
+     "drink_per_kill": 3.91,
+     "eat_per_kill": 1.0,
      "shares": {
-      "Melee": 0.277,
-      "Holy Shock": 0.181,
-      "Judgement": 0.169,
-      "Seal of Command": 0.139,
-      "Holy Strike": 0.123,
-      "Hammer of Wrath": 0.111
+      "Melee": 0.282,
+      "Holy Shock": 0.184,
+      "Judgement": 0.165,
+      "Seal of Command": 0.137,
+      "Holy Strike": 0.124,
+      "Hammer of Wrath": 0.108
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "60": {
-     "seconds": 27.7,
+     "seconds": 27.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Command": 1.0,
       "Divine Favor": 0.21,
-      "Holy Shock": 1.65,
-      "Melee": 4.57,
-      "Hammer of Justice": 0.39,
-      "Judgement": 2.11,
-      "Holy Strike": 1.82,
-      "Hammer of Wrath": 0.91
+      "Holy Shock": 1.67,
+      "Melee": 4.5,
+      "Hammer of Justice": 0.38,
+      "Judgement": 2.14,
+      "Holy Strike": 1.79,
+      "Hammer of Wrath": 0.92
      },
-     "idle_share": 0.163,
-     "drink_per_kill": 4.23,
-     "eat_per_kill": 1.41,
+     "idle_share": 0.153,
+     "drink_per_kill": 3.35,
+     "eat_per_kill": 1.8,
      "shares": {
-      "Melee": 0.245,
-      "Holy Shock": 0.196,
-      "Judgement": 0.17,
-      "Hammer of Wrath": 0.139,
-      "Holy Strike": 0.13,
-      "Seal of Command": 0.12
+      "Melee": 0.241,
+      "Holy Shock": 0.199,
+      "Judgement": 0.172,
+      "Hammer of Wrath": 0.142,
+      "Holy Strike": 0.128,
+      "Seal of Command": 0.119
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -1011,7 +1011,7 @@
    "build": "holy-leveling",
    "rotation": "holy-leveling",
    "provisional_order": false,
-   "fingerprint": "e7a24e5cd46a",
+   "fingerprint": "4de8a26d4aa3",
    "levels": {
     "1": {
      "seconds": 11.8,
@@ -1032,14 +1032,14 @@
      "standing": "Devotion Aura"
     },
     "4": {
-     "seconds": 16.1,
+     "seconds": 16.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
       "Melee": 2.98,
       "Judgement": 1.23
      },
-     "idle_share": 0.002,
+     "idle_share": 0.003,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -1059,7 +1059,7 @@
       "Judgement": 1.29,
       "Holy Strike": 1.29
      },
-     "idle_share": 0.0,
+     "idle_share": 0.001,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -1072,7 +1072,7 @@
      "standing": "Devotion Aura"
     },
     "8": {
-     "seconds": 19.0,
+     "seconds": 19.1,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
@@ -1081,7 +1081,7 @@
       "Holy Strike": 1.5,
       "Hammer of Justice": 0.07
      },
-     "idle_share": 0.0,
+     "idle_share": 0.002,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -1099,39 +1099,39 @@
      "casts": {
       "Seal of Righteousness": 1.0,
       "Melee": 3.45,
-      "Judgement": 1.45,
+      "Judgement": 1.46,
       "Holy Strike": 1.34,
       "Hammer of Justice": 0.1
      },
-     "idle_share": 0.0,
+     "idle_share": 0.003,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
       "Melee": 0.584,
-      "Judgement": 0.187,
+      "Judgement": 0.188,
       "Seal of Righteousness": 0.132,
-      "Holy Strike": 0.096
+      "Holy Strike": 0.097
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "19": {
-     "seconds": 23.0,
+     "seconds": 23.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
       "Melee": 4.58,
       "Judgement": 1.91,
-      "Holy Strike": 1.8,
+      "Holy Strike": 1.81,
       "Hammer of Justice": 0.14
      },
-     "idle_share": 0.037,
+     "idle_share": 0.05,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
       "Melee": 0.571,
-      "Judgement": 0.181,
+      "Judgement": 0.182,
       "Seal of Righteousness": 0.137,
       "Holy Strike": 0.11
      },
@@ -1140,22 +1140,22 @@
      "standing": "Devotion Aura"
     },
     "20": {
-     "seconds": 23.1,
+     "seconds": 23.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
-      "Melee": 4.61,
-      "Judgement": 1.92,
-      "Holy Strike": 1.81,
+      "Melee": 4.58,
+      "Judgement": 1.93,
+      "Holy Strike": 1.8,
       "Hammer of Justice": 0.14
      },
-     "idle_share": 0.036,
+     "idle_share": 0.05,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.562,
-      "Judgement": 0.179,
-      "Seal of Righteousness": 0.138,
+      "Melee": 0.56,
+      "Judgement": 0.181,
+      "Seal of Righteousness": 0.137,
       "Holy Strike": 0.122
      },
      "pet_sources": [],
@@ -1163,17 +1163,17 @@
      "standing": "Devotion Aura"
     },
     "29": {
-     "seconds": 27.8,
+     "seconds": 28.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
-      "Melee": 5.74,
+      "Melee": 5.75,
       "Judgement": 2.31,
       "Holy Strike": 2.2,
       "Hammer of Justice": 0.15
      },
-     "idle_share": 0.056,
-     "drink_per_kill": 0.24,
+     "idle_share": 0.074,
+     "drink_per_kill": 0.49,
      "eat_per_kill": 0,
      "shares": {
       "Melee": 0.554,
@@ -1186,23 +1186,23 @@
      "standing": "Devotion Aura"
     },
     "30": {
-     "seconds": 28.9,
+     "seconds": 28.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
-      "Holy Shock": 1.53,
-      "Melee": 4.76,
+      "Holy Shock": 1.52,
+      "Melee": 4.78,
       "Judgement": 2.01,
-      "Holy Strike": 1.92,
+      "Holy Strike": 1.93,
       "Hammer of Justice": 0.13
      },
-     "idle_share": 0.186,
-     "drink_per_kill": 4.29,
-     "eat_per_kill": 1.39,
+     "idle_share": 0.18,
+     "drink_per_kill": 3.92,
+     "eat_per_kill": 1.66,
      "shares": {
-      "Melee": 0.437,
-      "Holy Shock": 0.2,
-      "Judgement": 0.142,
+      "Melee": 0.436,
+      "Holy Shock": 0.199,
+      "Judgement": 0.144,
       "Seal of Righteousness": 0.118,
       "Holy Strike": 0.104
      },
@@ -1211,160 +1211,160 @@
      "standing": "Devotion Aura"
     },
     "40": {
-     "seconds": 34.2,
+     "seconds": 33.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
       "Holy Shock": 1.86,
-      "Melee": 5.96,
-      "Judgement": 2.4,
-      "Holy Strike": 2.29,
+      "Melee": 5.95,
+      "Judgement": 2.39,
+      "Holy Strike": 2.3,
       "Hammer of Justice": 0.13
      },
-     "idle_share": 0.186,
-     "drink_per_kill": 4.96,
-     "eat_per_kill": 1.36,
+     "idle_share": 0.175,
+     "drink_per_kill": 4.58,
+     "eat_per_kill": 1.77,
      "shares": {
       "Melee": 0.414,
-      "Holy Shock": 0.191,
-      "Judgement": 0.147,
-      "Seal of Righteousness": 0.136,
-      "Holy Strike": 0.112
+      "Holy Shock": 0.192,
+      "Judgement": 0.146,
+      "Seal of Righteousness": 0.137,
+      "Holy Strike": 0.111
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "43": {
-     "seconds": 35.1,
+     "seconds": 34.7,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
       "Holy Shock": 1.9,
-      "Melee": 6.16,
-      "Judgement": 2.46,
-      "Holy Strike": 2.4,
+      "Melee": 6.2,
+      "Judgement": 2.48,
+      "Holy Strike": 2.41,
       "Hammer of Justice": 0.14
      },
-     "idle_share": 0.185,
-     "drink_per_kill": 5.3,
-     "eat_per_kill": 1.58,
+     "idle_share": 0.173,
+     "drink_per_kill": 4.5,
+     "eat_per_kill": 2.49,
      "shares": {
-      "Melee": 0.414,
+      "Melee": 0.415,
       "Holy Shock": 0.178,
       "Judgement": 0.15,
-      "Seal of Righteousness": 0.144,
-      "Holy Strike": 0.114
+      "Seal of Righteousness": 0.145,
+      "Holy Strike": 0.113
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "44": {
-     "seconds": 34.5,
+     "seconds": 33.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
       "Holy Shock": 1.94,
-      "Melee": 5.19,
-      "Judgement": 2.16,
-      "Holy Strike": 2.04,
-      "Hammer of Wrath": 0.92,
-      "Hammer of Justice": 0.15
+      "Melee": 5.28,
+      "Judgement": 2.18,
+      "Holy Strike": 2.08,
+      "Hammer of Wrath": 0.86,
+      "Hammer of Justice": 0.14
      },
-     "idle_share": 0.239,
-     "drink_per_kill": 6.84,
-     "eat_per_kill": 3.73,
+     "idle_share": 0.218,
+     "drink_per_kill": 5.66,
+     "eat_per_kill": 4.09,
      "shares": {
-      "Melee": 0.333,
+      "Melee": 0.337,
       "Holy Shock": 0.175,
-      "Judgement": 0.13,
-      "Hammer of Wrath": 0.128,
-      "Seal of Righteousness": 0.12,
-      "Holy Strike": 0.114
+      "Judgement": 0.131,
+      "Seal of Righteousness": 0.121,
+      "Hammer of Wrath": 0.119,
+      "Holy Strike": 0.117
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "50": {
-     "seconds": 35.3,
+     "seconds": 34.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
-      "Holy Shock": 1.9,
-      "Melee": 5.7,
-      "Judgement": 2.35,
-      "Holy Strike": 2.25,
-      "Hammer of Wrath": 0.86,
+      "Holy Shock": 1.94,
+      "Melee": 5.57,
+      "Judgement": 2.32,
+      "Holy Strike": 2.21,
+      "Hammer of Wrath": 0.9,
       "Hammer of Justice": 0.12
      },
-     "idle_share": 0.212,
-     "drink_per_kill": 5.54,
-     "eat_per_kill": 4.76,
+     "idle_share": 0.206,
+     "drink_per_kill": 4.66,
+     "eat_per_kill": 4.2,
      "shares": {
-      "Melee": 0.337,
-      "Holy Shock": 0.188,
+      "Melee": 0.332,
+      "Holy Shock": 0.192,
       "Judgement": 0.134,
-      "Seal of Righteousness": 0.125,
-      "Holy Strike": 0.115,
-      "Hammer of Wrath": 0.101
+      "Seal of Righteousness": 0.123,
+      "Holy Strike": 0.114,
+      "Hammer of Wrath": 0.105
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "51": {
-     "seconds": 35.7,
+     "seconds": 35.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
-      "Divine Favor": 0.27,
-      "Holy Shock": 1.88,
-      "Melee": 5.83,
-      "Judgement": 2.39,
-      "Holy Strike": 2.3,
-      "Hammer of Wrath": 0.85,
-      "Hammer of Justice": 0.15
+      "Divine Favor": 0.26,
+      "Holy Shock": 1.97,
+      "Melee": 5.67,
+      "Judgement": 2.35,
+      "Holy Strike": 2.24,
+      "Hammer of Wrath": 0.94,
+      "Hammer of Justice": 0.14
      },
-     "idle_share": 0.21,
-     "drink_per_kill": 5.64,
-     "eat_per_kill": 4.64,
+     "idle_share": 0.207,
+     "drink_per_kill": 4.64,
+     "eat_per_kill": 4.2,
      "shares": {
-      "Melee": 0.338,
-      "Holy Shock": 0.192,
+      "Melee": 0.327,
+      "Holy Shock": 0.201,
       "Judgement": 0.134,
-      "Seal of Righteousness": 0.127,
-      "Holy Strike": 0.114,
-      "Hammer of Wrath": 0.095
+      "Seal of Righteousness": 0.123,
+      "Holy Strike": 0.11,
+      "Hammer of Wrath": 0.106
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "60": {
-     "seconds": 37.3,
+     "seconds": 36.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Righteousness": 1.0,
-      "Divine Favor": 0.28,
+      "Divine Favor": 0.27,
       "Holy Shock": 2.06,
-      "Melee": 6.17,
+      "Melee": 6.26,
       "Judgement": 2.52,
-      "Holy Strike": 2.4,
-      "Hammer of Wrath": 0.96,
+      "Holy Strike": 2.46,
+      "Hammer of Wrath": 0.91,
       "Hammer of Justice": 0.08
      },
-     "idle_share": 0.211,
-     "drink_per_kill": 7.52,
-     "eat_per_kill": 4.45,
+     "idle_share": 0.189,
+     "drink_per_kill": 6.35,
+     "eat_per_kill": 4.62,
      "shares": {
-      "Melee": 0.298,
-      "Holy Shock": 0.203,
-      "Hammer of Wrath": 0.128,
+      "Melee": 0.3,
+      "Holy Shock": 0.202,
       "Judgement": 0.128,
-      "Seal of Righteousness": 0.124,
-      "Holy Strike": 0.119
+      "Seal of Righteousness": 0.125,
+      "Holy Strike": 0.123,
+      "Hammer of Wrath": 0.121
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
@@ -1376,7 +1376,7 @@
    "build": "protection-leveling",
    "rotation": "prot-leveling",
    "provisional_order": false,
-   "fingerprint": "27f48b29edc2",
+   "fingerprint": "ba2198c746e5",
    "levels": {
     "1": {
      "seconds": 13.1,
@@ -1403,10 +1403,10 @@
      "casts": {
       "Seal of Righteousness": 1.0,
       "Melee": 4.07,
-      "Judgement": 1.28,
+      "Judgement": 1.29,
       "Shield block": 0.24
      },
-     "idle_share": 0.001,
+     "idle_share": 0.004,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -1440,333 +1440,333 @@
      "standing": "Devotion Aura"
     },
     "10": {
-     "seconds": 19.9,
+     "seconds": 20.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Fury": 1.0,
-      "Melee": 4.75,
-      "Judgement": 1.66,
-      "Holy Strike": 1.54,
+      "Melee": 5.0,
+      "Judgement": 1.74,
+      "Holy Strike": 1.64,
       "Shield block": 0.35
      },
-     "idle_share": 0.0,
+     "idle_share": 0.004,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.597,
-      "Judgement": 0.19,
-      "Seal of Fury": 0.127,
-      "Holy Strike": 0.085
+      "Melee": 0.632,
+      "Judgement": 0.166,
+      "Seal of Fury": 0.112,
+      "Holy Strike": 0.091
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "19": {
-     "seconds": 24.4,
+     "seconds": 26.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Fury": 1.0,
-      "Melee": 6.35,
-      "Judgement": 2.05,
-      "Holy Strike": 1.98,
-      "Shield block": 0.78
+      "Melee": 6.79,
+      "Judgement": 2.13,
+      "Holy Strike": 2.06,
+      "Shield block": 0.85
      },
-     "idle_share": 0.027,
-     "drink_per_kill": 0.18,
+     "idle_share": 0.059,
+     "drink_per_kill": 0.57,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.604,
-      "Judgement": 0.184,
-      "Seal of Fury": 0.117,
-      "Holy Strike": 0.095
+      "Melee": 0.647,
+      "Judgement": 0.157,
+      "Holy Strike": 0.098,
+      "Seal of Fury": 0.098
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "20": {
-     "seconds": 24.6,
+     "seconds": 26.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Fury": 1.0,
-      "Melee": 6.33,
-      "Judgement": 2.06,
-      "Holy Strike": 1.98,
-      "Shield block": 0.78
+      "Melee": 6.79,
+      "Judgement": 2.14,
+      "Holy Strike": 2.06,
+      "Shield block": 0.84
      },
-     "idle_share": 0.032,
-     "drink_per_kill": 0.34,
+     "idle_share": 0.063,
+     "drink_per_kill": 0.68,
      "eat_per_kill": 0,
      "shares": {
-      "Melee": 0.6,
-      "Judgement": 0.183,
-      "Seal of Fury": 0.11,
-      "Holy Strike": 0.107
+      "Melee": 0.643,
+      "Judgement": 0.155,
+      "Holy Strike": 0.11,
+      "Seal of Fury": 0.092
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "25": {
-     "seconds": 27.6,
+     "seconds": 29.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Fury": 1.0,
-      "Melee": 7.21,
-      "Swift Judgement": 0.43,
-      "Judgement": 2.69,
-      "Holy Strike": 2.15,
-      "Shield block": 0.86
+      "Melee": 7.68,
+      "Swift Judgement": 0.46,
+      "Judgement": 2.83,
+      "Holy Strike": 2.27,
+      "Shield block": 0.95
      },
-     "idle_share": 0.051,
-     "drink_per_kill": 0.65,
-     "eat_per_kill": 0,
+     "idle_share": 0.076,
+     "drink_per_kill": 1.05,
+     "eat_per_kill": 0.05,
      "shares": {
-      "Melee": 0.607,
-      "Judgement": 0.204,
-      "Holy Strike": 0.099,
-      "Seal of Fury": 0.089
+      "Melee": 0.646,
+      "Judgement": 0.174,
+      "Holy Strike": 0.106,
+      "Seal of Fury": 0.075
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "30": {
-     "seconds": 28.4,
+     "seconds": 30.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Fury": 1.0,
-      "Melee": 6.74,
-      "Holy Shield": 1.9,
-      "Swift Judgement": 0.42,
-      "Judgement": 2.44,
-      "Holy Strike": 1.91,
-      "Shield block": 2.78
+      "Melee": 7.39,
+      "Holy Shield": 1.97,
+      "Swift Judgement": 0.45,
+      "Judgement": 2.56,
+      "Holy Strike": 2.04,
+      "Shield block": 3.06
      },
-     "idle_share": 0.122,
-     "drink_per_kill": 3.19,
-     "eat_per_kill": 0.24,
+     "idle_share": 0.116,
+     "drink_per_kill": 3.03,
+     "eat_per_kill": 0.39,
      "shares": {
-      "Melee": 0.463,
-      "Holy Shield": 0.192,
-      "Judgement": 0.174,
-      "Seal of Fury": 0.09,
-      "Holy Strike": 0.082
+      "Melee": 0.512,
+      "Holy Shield": 0.174,
+      "Judgement": 0.147,
+      "Holy Strike": 0.088,
+      "Seal of Fury": 0.079
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "40": {
-     "seconds": 32.1,
+     "seconds": 34.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Fury": 1.0,
-      "Melee": 8.91,
-      "Holy Shield": 2.2,
-      "Swift Judgement": 0.49,
-      "Judgement": 3.02,
-      "Holy Strike": 2.42,
-      "Shield block": 3.43
+      "Melee": 9.71,
+      "Holy Shield": 2.37,
+      "Swift Judgement": 0.53,
+      "Judgement": 3.19,
+      "Holy Strike": 2.65,
+      "Shield block": 3.82
      },
-     "idle_share": 0.051,
-     "drink_per_kill": 1.24,
-     "eat_per_kill": 0.18,
+     "idle_share": 0.065,
+     "drink_per_kill": 1.54,
+     "eat_per_kill": 0.24,
      "shares": {
-      "Melee": 0.449,
-      "Holy Shield": 0.189,
-      "Judgement": 0.174,
-      "Seal of Fury": 0.096,
-      "Holy Strike": 0.092
+      "Melee": 0.493,
+      "Holy Shield": 0.174,
+      "Judgement": 0.143,
+      "Holy Strike": 0.102,
+      "Seal of Fury": 0.088
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "43": {
-     "seconds": 31.5,
+     "seconds": 34.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Seal of Fury": 1.0,
-      "Melee": 8.58,
-      "Holy Shield": 2.12,
-      "Swift Judgement": 0.49,
-      "Judgement": 3.52,
-      "Holy Strike": 2.41,
-      "Shield block": 3.39
+      "Seal of Fury": 1.01,
+      "Melee": 9.64,
+      "Holy Shield": 2.32,
+      "Swift Judgement": 0.52,
+      "Judgement": 3.87,
+      "Holy Strike": 2.67,
+      "Shield block": 3.89
      },
-     "idle_share": 0.051,
-     "drink_per_kill": 1.26,
-     "eat_per_kill": 0.05,
+     "idle_share": 0.065,
+     "drink_per_kill": 1.41,
+     "eat_per_kill": 0.46,
      "shares": {
-      "Melee": 0.421,
-      "Judgement": 0.205,
-      "Holy Shield": 0.171,
-      "Seal of Fury": 0.111,
-      "Holy Strike": 0.092
+      "Melee": 0.48,
+      "Holy Shield": 0.159,
+      "Judgement": 0.155,
+      "Seal of Fury": 0.105,
+      "Holy Strike": 0.101
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "44": {
-     "seconds": 31.3,
+     "seconds": 35.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Seal of Fury": 1.0,
-      "Melee": 8.5,
-      "Holy Shield": 2.08,
-      "Swift Judgement": 0.49,
-      "Judgement": 3.49,
-      "Holy Strike": 2.37,
-      "Shield block": 3.35
+      "Melee": 9.65,
+      "Holy Shield": 2.31,
+      "Swift Judgement": 0.52,
+      "Judgement": 3.85,
+      "Holy Strike": 2.7,
+      "Shield block": 3.83
      },
-     "idle_share": 0.051,
-     "drink_per_kill": 1.27,
-     "eat_per_kill": 0.1,
+     "idle_share": 0.069,
+     "drink_per_kill": 1.6,
+     "eat_per_kill": 0.23,
      "shares": {
-      "Melee": 0.418,
-      "Judgement": 0.202,
-      "Holy Shield": 0.162,
-      "Holy Strike": 0.11,
-      "Seal of Fury": 0.107
+      "Melee": 0.471,
+      "Judgement": 0.154,
+      "Holy Shield": 0.151,
+      "Holy Strike": 0.123,
+      "Seal of Fury": 0.101
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "49": {
-     "seconds": 33.4,
+     "seconds": 36.8,
      "deaths_per_100": 0.0,
      "casts": {
-      "Seal of Fury": 1.0,
-      "Melee": 9.34,
-      "Holy Shield": 2.25,
-      "Swift Judgement": 0.51,
-      "Judgement": 3.78,
-      "Holy Strike": 2.62,
-      "Shield block": 3.58
+      "Seal of Fury": 1.02,
+      "Melee": 10.41,
+      "Holy Shield": 2.5,
+      "Swift Judgement": 0.54,
+      "Judgement": 4.1,
+      "Holy Strike": 2.92,
+      "Shield block": 4.22
      },
-     "idle_share": 0.045,
-     "drink_per_kill": 1.07,
-     "eat_per_kill": 0.16,
+     "idle_share": 0.058,
+     "drink_per_kill": 1.23,
+     "eat_per_kill": 0.45,
      "shares": {
-      "Melee": 0.426,
-      "Judgement": 0.204,
-      "Holy Shield": 0.139,
-      "Holy Strike": 0.135,
-      "Seal of Fury": 0.096
+      "Melee": 0.473,
+      "Judgement": 0.152,
+      "Holy Strike": 0.15,
+      "Holy Shield": 0.137,
+      "Seal of Fury": 0.089
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "50": {
-     "seconds": 32.2,
+     "seconds": 35.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Seal of Fury": 1.0,
-      "Melee": 8.85,
-      "Holy Shield": 2.16,
-      "Swift Judgement": 0.5,
-      "Judgement": 3.55,
-      "Holy Strike": 2.52,
-      "Shield block": 3.44
+      "Seal of Fury": 1.02,
+      "Melee": 9.96,
+      "Holy Shield": 2.37,
+      "Swift Judgement": 0.52,
+      "Judgement": 3.95,
+      "Holy Strike": 2.77,
+      "Shield block": 3.9
      },
-     "idle_share": 0.051,
-     "drink_per_kill": 1.43,
-     "eat_per_kill": 0.11,
+     "idle_share": 0.059,
+     "drink_per_kill": 1.36,
+     "eat_per_kill": 0.48,
      "shares": {
-      "Melee": 0.395,
-      "Judgement": 0.192,
-      "Holy Shield": 0.179,
-      "Holy Strike": 0.124,
-      "Seal of Fury": 0.11
+      "Melee": 0.448,
+      "Holy Shield": 0.166,
+      "Judgement": 0.152,
+      "Holy Strike": 0.134,
+      "Seal of Fury": 0.1
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "55": {
-     "seconds": 33.3,
+     "seconds": 36.4,
      "deaths_per_100": 0.0,
      "casts": {
-      "Seal of Fury": 1.0,
-      "Melee": 9.07,
-      "Holy Shield": 2.21,
-      "Swift Judgement": 0.51,
-      "Judgement": 3.71,
-      "Holy Strike": 2.55,
-      "Shield block": 3.47,
-      "Reckoning": 1.23
+      "Seal of Fury": 1.02,
+      "Melee": 10.11,
+      "Holy Shield": 2.4,
+      "Swift Judgement": 0.54,
+      "Judgement": 3.98,
+      "Holy Strike": 2.85,
+      "Shield block": 3.89,
+      "Reckoning": 1.46
      },
-     "idle_share": 0.059,
-     "drink_per_kill": 1.24,
-     "eat_per_kill": 0.58,
+     "idle_share": 0.069,
+     "drink_per_kill": 1.6,
+     "eat_per_kill": 0.53,
      "shares": {
-      "Melee": 0.373,
-      "Judgement": 0.195,
-      "Holy Shield": 0.156,
-      "Holy Strike": 0.129,
-      "Seal of Fury": 0.097,
-      "Reckoning": 0.05
+      "Melee": 0.415,
+      "Holy Strike": 0.149,
+      "Judgement": 0.147,
+      "Holy Shield": 0.142,
+      "Seal of Fury": 0.087,
+      "Reckoning": 0.06
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "56": {
-     "seconds": 32.9,
+     "seconds": 35.3,
      "deaths_per_100": 0.0,
      "casts": {
-      "Seal of Fury": 1.0,
-      "Melee": 8.78,
-      "Holy Shield": 2.05,
-      "Swift Judgement": 0.5,
-      "Judgement": 3.64,
-      "Holy Strike": 3.84,
-      "Shield block": 3.26,
-      "Reckoning": 1.19
+      "Seal of Fury": 1.01,
+      "Melee": 9.66,
+      "Holy Shield": 2.15,
+      "Swift Judgement": 0.52,
+      "Judgement": 3.92,
+      "Holy Strike": 4.22,
+      "Shield block": 3.7,
+      "Reckoning": 1.39
      },
-     "idle_share": 0.067,
-     "drink_per_kill": 1.76,
-     "eat_per_kill": 0.3,
+     "idle_share": 0.071,
+     "drink_per_kill": 1.65,
+     "eat_per_kill": 0.6,
      "shares": {
-      "Melee": 0.347,
-      "Holy Strike": 0.191,
-      "Judgement": 0.188,
-      "Holy Shield": 0.138,
-      "Seal of Fury": 0.089,
-      "Reckoning": 0.046
+      "Melee": 0.386,
+      "Holy Strike": 0.213,
+      "Judgement": 0.143,
+      "Holy Shield": 0.124,
+      "Seal of Fury": 0.08,
+      "Reckoning": 0.054
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,
      "standing": "Devotion Aura"
     },
     "60": {
-     "seconds": 32.4,
+     "seconds": 34.7,
      "deaths_per_100": 0.0,
      "casts": {
-      "Seal of Fury": 1.0,
-      "Melee": 8.74,
-      "Holy Shield": 2.05,
-      "Swift Judgement": 0.5,
-      "Judgement": 3.63,
-      "Holy Strike": 3.82,
-      "Shield block": 3.51,
-      "Reckoning": 1.61
+      "Seal of Fury": 1.01,
+      "Melee": 9.6,
+      "Holy Shield": 2.15,
+      "Swift Judgement": 0.51,
+      "Judgement": 3.9,
+      "Holy Strike": 4.2,
+      "Shield block": 3.87,
+      "Reckoning": 1.8
      },
      "idle_share": 0.059,
-     "drink_per_kill": 1.81,
-     "eat_per_kill": 0,
+     "drink_per_kill": 1.72,
+     "eat_per_kill": 0.04,
      "shares": {
-      "Melee": 0.314,
-      "Holy Strike": 0.186,
-      "Holy Shield": 0.182,
-      "Judgement": 0.178,
-      "Seal of Fury": 0.083,
-      "Reckoning": 0.057
+      "Melee": 0.346,
+      "Holy Strike": 0.205,
+      "Holy Shield": 0.162,
+      "Judgement": 0.149,
+      "Seal of Fury": 0.075,
+      "Reckoning": 0.063
      },
      "pet_sources": [],
      "pet_deaths_per_100": 0.0,

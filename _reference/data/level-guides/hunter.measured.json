@@ -1,6 +1,6 @@
 {
  "class": "hunter",
- "date": "2026-12-04",
+ "date": "2026-12-09",
  "fights": 400,
  "seed": 3,
  "guides": {
@@ -8,7 +8,7 @@
    "build": "beast-survival-open-leveling",
    "rotation": "melee-dps",
    "provisional_order": false,
-   "fingerprint": "a2cacced0fd0",
+   "fingerprint": "18156a237140",
    "levels": {
     "1": {
      "seconds": 9.8,
@@ -145,7 +145,7 @@
      "standing": "Aspect of the Monkey"
     },
     "15": {
-     "seconds": 16.7,
+     "seconds": 16.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Auto Shot": 1.12,
@@ -157,7 +157,7 @@
       "Melee (off-hand)": 3.27,
       "Raptor Strike": 0.79
      },
-     "idle_share": 0.0,
+     "idle_share": 0.01,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -165,7 +165,7 @@
       "Melee": 0.149,
       "Auto Shot": 0.128,
       "Claw": 0.126,
-      "Serpent Sting": 0.106,
+      "Serpent Sting": 0.107,
       "Melee (off-hand)": 0.1,
       "Raptor Strike": 0.079,
       "Bite": 0.046
@@ -215,7 +215,7 @@
      "standing": "Aspect of the Monkey"
     },
     "20": {
-     "seconds": 16.1,
+     "seconds": 16.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Auto Shot": 1.2,
@@ -228,7 +228,7 @@
       "Melee (off-hand)": 2.96,
       "Raptor Strike": 0.7
      },
-     "idle_share": 0.0,
+     "idle_share": 0.002,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -251,32 +251,31 @@
      "standing": "Aspect of the Monkey"
     },
     "29": {
-     "seconds": 19.0,
+     "seconds": 19.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 1.2,
+      "Auto Shot": 1.19,
       "Serpent Sting": 1.0,
-      "Growl": 2.29,
-      "Bite": 1.25,
-      "Claw": 5.34,
-      "Immolation Trap": 0.51,
-      "Melee": 3.22,
-      "Melee (off-hand)": 4.0,
-      "Raptor Strike": 0.79,
-      "Mongoose Bite": 0.01
+      "Growl": 2.33,
+      "Bite": 1.27,
+      "Claw": 5.36,
+      "Immolation Trap": 0.52,
+      "Melee": 3.24,
+      "Melee (off-hand)": 4.04,
+      "Raptor Strike": 0.8
      },
-     "idle_share": 0.018,
-     "drink_per_kill": 0.3,
+     "idle_share": 0.035,
+     "drink_per_kill": 0.39,
      "eat_per_kill": 0,
      "shares": {
-      "Cat melee": 0.225,
+      "Cat melee": 0.229,
       "Serpent Sting": 0.147,
-      "Melee": 0.141,
-      "Melee (off-hand)": 0.123,
-      "Auto Shot": 0.1,
+      "Melee": 0.139,
+      "Melee (off-hand)": 0.121,
+      "Auto Shot": 0.099,
       "Claw": 0.093,
       "Immolation Trap": 0.067,
-      "Raptor Strike": 0.063,
+      "Raptor Strike": 0.064,
       "Bite": 0.041
      },
      "pet_sources": [
@@ -288,20 +287,20 @@
      "standing": "Aspect of the Monkey"
     },
     "30": {
-     "seconds": 18.8,
+     "seconds": 19.0,
      "deaths_per_100": 0.0,
      "casts": {
       "Auto Shot": 1.18,
       "Serpent Sting": 1.0,
-      "Growl": 2.31,
+      "Growl": 2.33,
       "Bite": 1.27,
-      "Claw": 5.37,
-      "Immolation Trap": 0.5,
-      "Melee": 3.28,
-      "Melee (off-hand)": 4.05,
+      "Claw": 5.38,
+      "Immolation Trap": 0.51,
+      "Melee": 3.29,
+      "Melee (off-hand)": 4.06,
       "Raptor Strike": 0.78
      },
-     "idle_share": 0.002,
+     "idle_share": 0.012,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -309,11 +308,11 @@
       "Melee": 0.152,
       "Serpent Sting": 0.139,
       "Melee (off-hand)": 0.135,
-      "Auto Shot": 0.095,
+      "Auto Shot": 0.094,
       "Claw": 0.089,
       "Raptor Strike": 0.066,
-      "Immolation Trap": 0.064,
-      "Bite": 0.039
+      "Immolation Trap": 0.063,
+      "Bite": 0.038
      },
      "pet_sources": [
       "Bite",
@@ -324,26 +323,26 @@
      "standing": "Aspect of the Beast"
     },
     "39": {
-     "seconds": 21.0,
+     "seconds": 21.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 1.18,
+      "Auto Shot": 1.17,
       "Serpent Sting": 1.0,
       "Growl": 2.71,
-      "Bite": 1.58,
+      "Bite": 1.57,
       "Claw": 5.8,
       "Immolation Trap": 1.0,
       "Melee": 4.07,
-      "Melee (off-hand)": 4.92,
+      "Melee (off-hand)": 4.9,
       "Raptor Strike": 0.84,
-      "Mongoose Bite": 0.03
+      "Mongoose Bite": 0.02
      },
-     "idle_share": 0.02,
-     "drink_per_kill": 0.3,
+     "idle_share": 0.038,
+     "drink_per_kill": 0.4,
      "eat_per_kill": 0,
      "shares": {
       "Cat melee": 0.191,
-      "Immolation Trap": 0.164,
+      "Immolation Trap": 0.165,
       "Serpent Sting": 0.147,
       "Melee": 0.144,
       "Melee (off-hand)": 0.123,
@@ -361,33 +360,33 @@
      "standing": "Aspect of the Beast"
     },
     "40": {
-     "seconds": 21.4,
+     "seconds": 21.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Auto Shot": 1.18,
       "Serpent Sting": 1.0,
       "Growl": 2.75,
       "Bite": 1.6,
-      "Claw": 5.87,
+      "Claw": 5.86,
       "Immolation Trap": 1.0,
-      "Melee": 4.21,
-      "Melee (off-hand)": 5.07,
+      "Melee": 4.19,
+      "Melee (off-hand)": 5.08,
       "Raptor Strike": 0.86,
       "Mongoose Bite": 0.02
      },
-     "idle_share": 0.026,
-     "drink_per_kill": 0.39,
+     "idle_share": 0.046,
+     "drink_per_kill": 0.51,
      "eat_per_kill": 0,
      "shares": {
-      "Cat melee": 0.186,
+      "Cat melee": 0.187,
       "Immolation Trap": 0.16,
       "Melee": 0.145,
       "Serpent Sting": 0.141,
-      "Melee (off-hand)": 0.122,
+      "Melee (off-hand)": 0.121,
       "Claw": 0.084,
       "Auto Shot": 0.068,
-      "Raptor Strike": 0.052,
-      "Bite": 0.04
+      "Raptor Strike": 0.053,
+      "Bite": 0.041
      },
      "pet_sources": [
       "Bite",
@@ -398,32 +397,32 @@
      "standing": "Aspect of the Beast"
     },
     "50": {
-     "seconds": 21.9,
+     "seconds": 22.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 1.17,
+      "Auto Shot": 1.18,
       "Serpent Sting": 1.0,
       "Growl": 2.77,
       "Bite": 1.57,
-      "Claw": 5.92,
+      "Claw": 5.91,
       "Immolation Trap": 1.0,
       "Melee": 4.29,
-      "Melee (off-hand)": 5.19,
-      "Raptor Strike": 0.88,
+      "Melee (off-hand)": 5.17,
+      "Raptor Strike": 0.86,
       "Mongoose Bite": 0.04
      },
-     "idle_share": 0.044,
-     "drink_per_kill": 0.92,
+     "idle_share": 0.052,
+     "drink_per_kill": 0.9,
      "eat_per_kill": 0,
      "shares": {
-      "Cat melee": 0.198,
+      "Cat melee": 0.197,
       "Immolation Trap": 0.171,
-      "Serpent Sting": 0.165,
-      "Melee": 0.129,
+      "Serpent Sting": 0.164,
+      "Melee": 0.13,
       "Melee (off-hand)": 0.109,
       "Claw": 0.082,
-      "Auto Shot": 0.057,
-      "Raptor Strike": 0.049,
+      "Auto Shot": 0.058,
+      "Raptor Strike": 0.048,
       "Bite": 0.039
      },
      "pet_sources": [
@@ -435,7 +434,7 @@
      "standing": "Aspect of the Beast"
     },
     "60": {
-     "seconds": 22.6,
+     "seconds": 22.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Auto Shot": 1.11,
@@ -444,20 +443,20 @@
       "Bite": 1.0,
       "Claw": 8.29,
       "Immolation Trap": 1.0,
-      "Melee": 4.74,
-      "Melee (off-hand)": 5.73,
+      "Melee": 4.75,
+      "Melee (off-hand)": 5.71,
       "Raptor Strike": 0.94,
       "Mongoose Bite": 0.02
      },
-     "idle_share": 0.028,
-     "drink_per_kill": 0.63,
+     "idle_share": 0.039,
+     "drink_per_kill": 0.66,
      "eat_per_kill": 0,
      "shares": {
-      "Cat melee": 0.217,
+      "Cat melee": 0.216,
       "Immolation Trap": 0.18,
       "Serpent Sting": 0.159,
-      "Melee": 0.115,
-      "Claw": 0.111,
+      "Melee": 0.114,
+      "Claw": 0.112,
       "Melee (off-hand)": 0.105,
       "Auto Shot": 0.046,
       "Raptor Strike": 0.042,
@@ -477,7 +476,7 @@
    "build": "beast-mastery-open-leveling",
    "rotation": "bm-leveling",
    "provisional_order": false,
-   "fingerprint": "32f8c65370b2",
+   "fingerprint": "54c4e4a8e8ec",
    "levels": {
     "1": {
      "seconds": 10.4,
@@ -536,25 +535,25 @@
      "standing": "none"
     },
     "6": {
-     "seconds": 13.4,
+     "seconds": 13.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 2.8,
+      "Auto Shot": 2.84,
       "Hunter's Mark": 1.0,
-      "Growl": 1.09,
+      "Growl": 1.12,
       "Bite": 0.98,
-      "Claw": 3.72,
+      "Claw": 3.83,
       "Serpent Sting": 0.99
      },
      "idle_share": 0.0,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.604,
-      "Cat melee": 0.143,
-      "Claw": 0.136,
-      "Serpent Sting": 0.061,
-      "Bite": 0.056
+      "Auto Shot": 0.596,
+      "Cat melee": 0.148,
+      "Claw": 0.141,
+      "Serpent Sting": 0.059,
+      "Bite": 0.057
      },
      "pet_sources": [
       "Bite",
@@ -565,25 +564,25 @@
      "standing": "none"
     },
     "10": {
-     "seconds": 13.8,
+     "seconds": 13.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 2.87,
+      "Auto Shot": 2.91,
       "Hunter's Mark": 1.0,
-      "Growl": 1.17,
+      "Growl": 1.2,
       "Bite": 0.99,
-      "Claw": 3.88,
+      "Claw": 3.93,
       "Serpent Sting": 1.01
      },
      "idle_share": 0.0,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.495,
-      "Cat melee": 0.175,
-      "Claw": 0.175,
-      "Serpent Sting": 0.079,
-      "Bite": 0.075
+      "Auto Shot": 0.488,
+      "Cat melee": 0.179,
+      "Claw": 0.178,
+      "Serpent Sting": 0.08,
+      "Bite": 0.076
      },
      "pet_sources": [
       "Bite",
@@ -594,24 +593,24 @@
      "standing": "Aspect of the Hawk"
     },
     "12": {
-     "seconds": 14.7,
+     "seconds": 14.8,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 3.37,
+      "Auto Shot": 3.44,
       "Hunter's Mark": 1.0,
-      "Growl": 1.45,
-      "Bite": 0.98,
-      "Claw": 4.3,
+      "Growl": 1.48,
+      "Bite": 0.99,
+      "Claw": 4.37,
       "Serpent Sting": 1.01
      },
      "idle_share": 0.0,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.503,
-      "Cat melee": 0.21,
-      "Claw": 0.149,
-      "Serpent Sting": 0.081,
+      "Auto Shot": 0.497,
+      "Cat melee": 0.215,
+      "Claw": 0.151,
+      "Serpent Sting": 0.08,
       "Bite": 0.057
      },
      "pet_sources": [
@@ -623,25 +622,25 @@
      "standing": "Aspect of the Hawk"
     },
     "19": {
-     "seconds": 15.8,
+     "seconds": 15.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 3.83,
+      "Auto Shot": 3.88,
       "Hunter's Mark": 1.0,
-      "Growl": 1.69,
+      "Growl": 1.7,
       "Bite": 1.0,
-      "Claw": 4.61,
+      "Claw": 4.65,
       "Serpent Sting": 1.01
      },
      "idle_share": 0.0,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.485,
-      "Cat melee": 0.234,
-      "Claw": 0.128,
-      "Serpent Sting": 0.103,
-      "Bite": 0.051
+      "Auto Shot": 0.481,
+      "Cat melee": 0.236,
+      "Claw": 0.129,
+      "Serpent Sting": 0.102,
+      "Bite": 0.052
      },
      "pet_sources": [
       "Bite",
@@ -652,26 +651,26 @@
      "standing": "Aspect of the Hawk"
     },
     "20": {
-     "seconds": 16.1,
+     "seconds": 16.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 3.27,
+      "Auto Shot": 3.31,
       "Hunter's Mark": 1.0,
-      "Growl": 1.32,
+      "Growl": 1.35,
       "Bite": 0.99,
-      "Claw": 3.82,
+      "Claw": 3.85,
       "Serpent Sting": 1.01,
-      "Aimed Shot": 0.98
+      "Aimed Shot": 0.99
      },
-     "idle_share": 0.097,
-     "drink_per_kill": 1.55,
+     "idle_share": 0.083,
+     "drink_per_kill": 1.33,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.407,
-      "Aimed Shot": 0.187,
-      "Cat melee": 0.175,
-      "Claw": 0.101,
-      "Serpent Sting": 0.079,
+      "Auto Shot": 0.405,
+      "Aimed Shot": 0.185,
+      "Cat melee": 0.178,
+      "Claw": 0.102,
+      "Serpent Sting": 0.08,
       "Bite": 0.049
      },
      "pet_sources": [
@@ -686,24 +685,24 @@
      "seconds": 17.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 3.79,
+      "Auto Shot": 3.91,
       "Hunter's Mark": 1.0,
-      "Growl": 1.52,
+      "Growl": 1.55,
       "Bite": 0.99,
-      "Claw": 4.07,
+      "Claw": 4.14,
       "Serpent Sting": 1.01,
-      "Aimed Shot": 0.99
+      "Aimed Shot": 1.0
      },
-     "idle_share": 0.079,
-     "drink_per_kill": 1.35,
+     "idle_share": 0.065,
+     "drink_per_kill": 1.12,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.42,
-      "Cat melee": 0.189,
-      "Aimed Shot": 0.153,
-      "Claw": 0.112,
-      "Serpent Sting": 0.076,
-      "Bite": 0.05
+      "Auto Shot": 0.418,
+      "Cat melee": 0.194,
+      "Aimed Shot": 0.15,
+      "Claw": 0.114,
+      "Serpent Sting": 0.075,
+      "Bite": 0.049
      },
      "pet_sources": [
       "Bite",
@@ -717,24 +716,24 @@
      "seconds": 17.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 3.9,
+      "Auto Shot": 3.99,
       "Hunter's Mark": 1.0,
-      "Growl": 1.56,
-      "Bite": 0.99,
-      "Claw": 4.11,
+      "Growl": 1.59,
+      "Bite": 1.0,
+      "Claw": 4.2,
       "Serpent Sting": 1.02,
       "Aimed Shot": 0.99,
       "Melee": 0.01
      },
-     "idle_share": 0.116,
-     "drink_per_kill": 2.08,
+     "idle_share": 0.099,
+     "drink_per_kill": 1.78,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.412,
-      "Cat melee": 0.185,
-      "Aimed Shot": 0.145,
-      "Claw": 0.106,
-      "Serpent Sting": 0.104,
+      "Auto Shot": 0.407,
+      "Cat melee": 0.192,
+      "Aimed Shot": 0.14,
+      "Claw": 0.109,
+      "Serpent Sting": 0.103,
       "Bite": 0.047
      },
      "pet_sources": [
@@ -746,26 +745,26 @@
      "standing": "Aspect of the Hawk"
     },
     "30": {
-     "seconds": 19.2,
+     "seconds": 19.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 4.58,
+      "Auto Shot": 4.66,
       "Hunter's Mark": 1.0,
-      "Growl": 1.82,
+      "Growl": 1.85,
       "Bite": 1.0,
-      "Claw": 5.12,
+      "Claw": 5.24,
       "Serpent Sting": 1.02,
       "Aimed Shot": 1.0,
-      "Feign Death": 0.05
+      "Feign Death": 0.03
      },
-     "idle_share": 0.098,
-     "drink_per_kill": 1.89,
+     "idle_share": 0.082,
+     "drink_per_kill": 1.55,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.413,
-      "Cat melee": 0.206,
-      "Aimed Shot": 0.139,
-      "Claw": 0.106,
+      "Auto Shot": 0.406,
+      "Cat melee": 0.212,
+      "Aimed Shot": 0.137,
+      "Claw": 0.108,
       "Serpent Sting": 0.1,
       "Bite": 0.037
      },
@@ -778,27 +777,27 @@
      "standing": "Aspect of the Hawk"
     },
     "34": {
-     "seconds": 19.9,
+     "seconds": 19.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 4.81,
+      "Auto Shot": 4.87,
       "Hunter's Mark": 1.0,
-      "Growl": 1.92,
+      "Growl": 1.93,
       "Bite": 0.99,
-      "Claw": 5.47,
+      "Claw": 5.55,
       "Serpent Sting": 1.02,
-      "Aimed Shot": 1.0,
-      "Feign Death": 0.04
+      "Aimed Shot": 0.99,
+      "Feign Death": 0.02
      },
-     "idle_share": 0.104,
-     "drink_per_kill": 2.08,
+     "idle_share": 0.086,
+     "drink_per_kill": 1.69,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.392,
-      "Cat melee": 0.208,
-      "Aimed Shot": 0.122,
-      "Claw": 0.119,
-      "Serpent Sting": 0.119,
+      "Auto Shot": 0.388,
+      "Cat melee": 0.211,
+      "Claw": 0.123,
+      "Serpent Sting": 0.12,
+      "Aimed Shot": 0.119,
       "Bite": 0.039
      },
      "pet_sources": [
@@ -810,26 +809,26 @@
      "standing": "Aspect of the Hawk"
     },
     "39": {
-     "seconds": 22.8,
+     "seconds": 22.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 6.06,
+      "Auto Shot": 6.09,
       "Hunter's Mark": 1.0,
-      "Growl": 2.41,
-      "Bite": 0.99,
-      "Claw": 6.76,
-      "Serpent Sting": 1.01,
+      "Growl": 2.45,
+      "Bite": 1.0,
+      "Claw": 6.87,
+      "Serpent Sting": 1.02,
       "Aimed Shot": 1.01,
-      "Feign Death": 0.06
+      "Feign Death": 0.04
      },
-     "idle_share": 0.096,
-     "drink_per_kill": 2.2,
+     "idle_share": 0.08,
+     "drink_per_kill": 1.81,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.391,
-      "Cat melee": 0.242,
-      "Serpent Sting": 0.129,
-      "Aimed Shot": 0.11,
+      "Auto Shot": 0.388,
+      "Cat melee": 0.246,
+      "Serpent Sting": 0.128,
+      "Aimed Shot": 0.109,
       "Claw": 0.101,
       "Bite": 0.027
      },
@@ -842,29 +841,29 @@
      "standing": "Aspect of the Hawk"
     },
     "40": {
-     "seconds": 22.9,
+     "seconds": 22.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Bestial Wrath": 0.17,
-      "Auto Shot": 5.89,
+      "Auto Shot": 5.96,
       "Hunter's Mark": 1.0,
-      "Growl": 2.37,
-      "Bite": 0.99,
-      "Claw": 6.71,
-      "Serpent Sting": 1.03,
+      "Growl": 2.42,
+      "Bite": 1.0,
+      "Claw": 6.79,
+      "Serpent Sting": 1.02,
       "Aimed Shot": 0.99,
-      "Feign Death": 0.03
+      "Feign Death": 0.01
      },
-     "idle_share": 0.118,
-     "drink_per_kill": 2.71,
+     "idle_share": 0.098,
+     "drink_per_kill": 2.22,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.376,
-      "Cat melee": 0.246,
-      "Claw": 0.123,
-      "Serpent Sting": 0.12,
+      "Auto Shot": 0.369,
+      "Cat melee": 0.252,
+      "Claw": 0.125,
+      "Serpent Sting": 0.119,
       "Aimed Shot": 0.102,
-      "Bite": 0.034
+      "Bite": 0.033
      },
      "pet_sources": [
       "Bite",
@@ -875,29 +874,29 @@
      "standing": "Aspect of the Hawk"
     },
     "50": {
-     "seconds": 23.3,
+     "seconds": 23.1,
      "deaths_per_100": 0.0,
      "casts": {
       "Bestial Wrath": 0.18,
-      "Auto Shot": 6.2,
+      "Auto Shot": 6.36,
       "Hunter's Mark": 1.0,
-      "Growl": 2.47,
-      "Bite": 1.0,
-      "Claw": 6.98,
-      "Serpent Sting": 1.03,
-      "Aimed Shot": 1.03,
-      "Feign Death": 0.04
+      "Growl": 2.53,
+      "Bite": 0.99,
+      "Claw": 7.08,
+      "Serpent Sting": 1.02,
+      "Aimed Shot": 1.02,
+      "Feign Death": 0.03
      },
-     "idle_share": 0.098,
-     "drink_per_kill": 2.3,
-     "eat_per_kill": 0,
+     "idle_share": 0.08,
+     "drink_per_kill": 1.82,
+     "eat_per_kill": 0.03,
      "shares": {
-      "Auto Shot": 0.337,
-      "Cat melee": 0.263,
-      "Serpent Sting": 0.15,
-      "Claw": 0.116,
-      "Aimed Shot": 0.104,
-      "Bite": 0.03
+      "Auto Shot": 0.335,
+      "Cat melee": 0.268,
+      "Serpent Sting": 0.148,
+      "Claw": 0.117,
+      "Aimed Shot": 0.103,
+      "Bite": 0.029
      },
      "pet_sources": [
       "Bite",
@@ -908,32 +907,32 @@
      "standing": "Aspect of the Hawk"
     },
     "60": {
-     "seconds": 24.4,
+     "seconds": 24.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Bestial Wrath": 0.18,
-      "Auto Shot": 6.41,
+      "Auto Shot": 6.51,
       "Hunter's Mark": 1.0,
-      "Growl": 2.71,
+      "Growl": 2.72,
       "Bite": 0.99,
-      "Claw": 7.58,
-      "Serpent Sting": 1.03,
-      "Aimed Shot": 1.01,
-      "Feign Death": 0.18,
-      "Melee": 0.06,
-      "Mongoose Bite": 0.02,
+      "Claw": 7.64,
+      "Serpent Sting": 1.05,
+      "Aimed Shot": 1.02,
+      "Feign Death": 0.15,
+      "Melee": 0.04,
       "Wing Clip": 0.03,
-      "Raptor Strike": 0.02
+      "Raptor Strike": 0.02,
+      "Mongoose Bite": 0.01
      },
-     "idle_share": 0.116,
-     "drink_per_kill": 2.84,
+     "idle_share": 0.098,
+     "drink_per_kill": 2.38,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.324,
-      "Cat melee": 0.245,
-      "Serpent Sting": 0.185,
-      "Aimed Shot": 0.11,
-      "Claw": 0.107,
+      "Auto Shot": 0.318,
+      "Cat melee": 0.248,
+      "Serpent Sting": 0.184,
+      "Aimed Shot": 0.111,
+      "Claw": 0.109,
       "Bite": 0.026
      },
      "pet_sources": [
@@ -950,7 +949,7 @@
    "build": "marksmanship-open-leveling",
    "rotation": "mm-raid",
    "provisional_order": false,
-   "fingerprint": "b97d77857877",
+   "fingerprint": "afbe56da240b",
    "levels": {
     "1": {
      "seconds": 10.4,
@@ -1009,14 +1008,14 @@
      "standing": "none"
     },
     "6": {
-     "seconds": 12.0,
+     "seconds": 12.3,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 2.22,
+      "Auto Shot": 2.29,
       "Hunter's Mark": 1.0,
-      "Growl": 1.0,
-      "Bite": 0.97,
-      "Claw": 2.43,
+      "Growl": 1.02,
+      "Bite": 0.98,
+      "Claw": 2.78,
       "Arcane Shot": 0.98,
       "Serpent Sting": 0.99
      },
@@ -1024,12 +1023,12 @@
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.467,
-      "Arcane Shot": 0.28,
-      "Cat melee": 0.088,
-      "Claw": 0.085,
-      "Bite": 0.055,
-      "Serpent Sting": 0.024
+      "Auto Shot": 0.482,
+      "Arcane Shot": 0.224,
+      "Cat melee": 0.104,
+      "Claw": 0.102,
+      "Bite": 0.058,
+      "Serpent Sting": 0.03
      },
      "pet_sources": [
       "Bite",
@@ -1040,14 +1039,14 @@
      "standing": "none"
     },
     "10": {
-     "seconds": 12.4,
+     "seconds": 12.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 2.28,
+      "Auto Shot": 2.37,
       "Hunter's Mark": 1.0,
       "Growl": 1.01,
       "Bite": 0.99,
-      "Claw": 2.88,
+      "Claw": 3.1,
       "Arcane Shot": 0.99,
       "Serpent Sting": 1.0
      },
@@ -1055,12 +1054,12 @@
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.397,
-      "Arcane Shot": 0.227,
-      "Claw": 0.134,
-      "Cat melee": 0.125,
+      "Auto Shot": 0.409,
+      "Arcane Shot": 0.185,
+      "Claw": 0.145,
+      "Cat melee": 0.137,
       "Bite": 0.079,
-      "Serpent Sting": 0.037
+      "Serpent Sting": 0.045
      },
      "pet_sources": [
       "Bite",
@@ -1071,14 +1070,14 @@
      "standing": "Aspect of the Hawk"
     },
     "12": {
-     "seconds": 13.1,
+     "seconds": 13.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 2.53,
+      "Auto Shot": 2.68,
       "Hunter's Mark": 1.0,
-      "Growl": 1.08,
+      "Growl": 1.14,
       "Bite": 0.99,
-      "Claw": 3.42,
+      "Claw": 3.66,
       "Serpent Sting": 1.03,
       "Arcane Shot": 1.0
      },
@@ -1086,12 +1085,12 @@
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.381,
-      "Arcane Shot": 0.227,
-      "Cat melee": 0.152,
-      "Claw": 0.126,
-      "Bite": 0.061,
-      "Serpent Sting": 0.052
+      "Auto Shot": 0.395,
+      "Arcane Shot": 0.183,
+      "Cat melee": 0.165,
+      "Claw": 0.135,
+      "Bite": 0.062,
+      "Serpent Sting": 0.061
      },
      "pet_sources": [
       "Bite",
@@ -1102,26 +1101,26 @@
      "standing": "Aspect of the Hawk"
     },
     "19": {
-     "seconds": 15.0,
+     "seconds": 15.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 2.98,
+      "Auto Shot": 3.12,
       "Hunter's Mark": 1.0,
-      "Growl": 1.27,
+      "Growl": 1.31,
       "Bite": 0.99,
-      "Claw": 3.75,
+      "Claw": 3.85,
       "Serpent Sting": 1.04,
       "Arcane Shot": 0.99
      },
-     "idle_share": 0.058,
-     "drink_per_kill": 0.87,
+     "idle_share": 0.05,
+     "drink_per_kill": 0.75,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.416,
-      "Arcane Shot": 0.17,
-      "Cat melee": 0.168,
-      "Claw": 0.108,
-      "Serpent Sting": 0.085,
+      "Auto Shot": 0.43,
+      "Cat melee": 0.176,
+      "Arcane Shot": 0.142,
+      "Claw": 0.111,
+      "Serpent Sting": 0.088,
       "Bite": 0.053
      },
      "pet_sources": [
@@ -1133,28 +1132,28 @@
      "standing": "Aspect of the Hawk"
     },
     "20": {
-     "seconds": 16.2,
+     "seconds": 16.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 2.39,
+      "Auto Shot": 2.5,
       "Hunter's Mark": 1.0,
-      "Growl": 1.05,
+      "Growl": 1.07,
       "Bite": 0.99,
-      "Claw": 3.44,
+      "Claw": 3.48,
       "Serpent Sting": 1.04,
       "Arcane Shot": 0.82,
       "Aimed Shot": 0.95
      },
-     "idle_share": 0.172,
-     "drink_per_kill": 2.78,
+     "idle_share": 0.15,
+     "drink_per_kill": 2.39,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.314,
+      "Auto Shot": 0.326,
       "Aimed Shot": 0.187,
-      "Arcane Shot": 0.156,
-      "Cat melee": 0.134,
-      "Claw": 0.091,
-      "Serpent Sting": 0.069,
+      "Cat melee": 0.141,
+      "Arcane Shot": 0.13,
+      "Claw": 0.093,
+      "Serpent Sting": 0.074,
       "Bite": 0.049
      },
      "pet_sources": [
@@ -1166,30 +1165,30 @@
      "standing": "Aspect of the Hawk"
     },
     "25": {
-     "seconds": 17.2,
+     "seconds": 17.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 2.9,
+      "Auto Shot": 3.06,
       "Hunter's Mark": 1.0,
-      "Growl": 1.13,
-      "Bite": 0.99,
-      "Claw": 3.47,
+      "Growl": 1.21,
+      "Bite": 1.0,
+      "Claw": 3.6,
       "Serpent Sting": 1.04,
-      "Arcane Shot": 0.93,
-      "Aimed Shot": 0.98,
+      "Aimed Shot": 0.99,
+      "Arcane Shot": 0.95,
       "Melee": 0.01
      },
-     "idle_share": 0.173,
-     "drink_per_kill": 2.98,
+     "idle_share": 0.151,
+     "drink_per_kill": 2.58,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.354,
-      "Aimed Shot": 0.169,
-      "Arcane Shot": 0.141,
-      "Cat melee": 0.123,
-      "Claw": 0.086,
-      "Serpent Sting": 0.083,
-      "Bite": 0.043
+      "Auto Shot": 0.364,
+      "Aimed Shot": 0.164,
+      "Cat melee": 0.133,
+      "Arcane Shot": 0.119,
+      "Claw": 0.089,
+      "Serpent Sting": 0.085,
+      "Bite": 0.044
      },
      "pet_sources": [
       "Bite",
@@ -1200,29 +1199,29 @@
      "standing": "Aspect of the Hawk"
     },
     "26": {
-     "seconds": 18.2,
+     "seconds": 18.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 3.12,
+      "Auto Shot": 3.29,
       "Hunter's Mark": 1.0,
-      "Growl": 1.15,
-      "Bite": 0.99,
-      "Claw": 3.51,
+      "Growl": 1.23,
+      "Bite": 1.0,
+      "Claw": 3.62,
       "Serpent Sting": 1.04,
       "Aimed Shot": 0.99,
-      "Arcane Shot": 0.92,
-      "Melee": 0.01
+      "Arcane Shot": 0.93,
+      "Melee": 0.04
      },
-     "idle_share": 0.202,
-     "drink_per_kill": 3.67,
+     "idle_share": 0.175,
+     "drink_per_kill": 3.14,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.36,
-      "Aimed Shot": 0.158,
-      "Arcane Shot": 0.13,
-      "Cat melee": 0.119,
-      "Serpent Sting": 0.111,
-      "Claw": 0.08,
+      "Auto Shot": 0.371,
+      "Aimed Shot": 0.153,
+      "Cat melee": 0.127,
+      "Serpent Sting": 0.113,
+      "Arcane Shot": 0.11,
+      "Claw": 0.083,
       "Bite": 0.04
      },
      "pet_sources": [
@@ -1234,32 +1233,32 @@
      "standing": "Aspect of the Hawk"
     },
     "30": {
-     "seconds": 18.4,
+     "seconds": 18.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 3.64,
+      "Auto Shot": 3.85,
       "Hunter's Mark": 1.0,
-      "Growl": 1.31,
+      "Growl": 1.4,
       "Bite": 1.0,
-      "Claw": 3.85,
+      "Claw": 3.93,
       "Serpent Sting": 1.04,
       "Aimed Shot": 1.0,
       "Arcane Shot": 0.99,
-      "Feign Death": 0.02,
-      "Melee": 0.11
+      "Melee": 0.15,
+      "Feign Death": 0.02
      },
-     "idle_share": 0.154,
-     "drink_per_kill": 2.83,
+     "idle_share": 0.128,
+     "drink_per_kill": 2.37,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.36,
-      "Aimed Shot": 0.154,
-      "Arcane Shot": 0.153,
-      "Cat melee": 0.122,
-      "Serpent Sting": 0.106,
-      "Claw": 0.065,
+      "Auto Shot": 0.372,
+      "Aimed Shot": 0.153,
+      "Cat melee": 0.129,
+      "Arcane Shot": 0.122,
+      "Serpent Sting": 0.113,
+      "Claw": 0.067,
       "Bite": 0.031,
-      "Melee": 0.009
+      "Melee": 0.013
      },
      "pet_sources": [
       "Bite",
@@ -1270,35 +1269,35 @@
      "standing": "Aspect of the Hawk"
     },
     "39": {
-     "seconds": 22.1,
+     "seconds": 22.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 4.75,
+      "Auto Shot": 4.96,
       "Hunter's Mark": 1.0,
-      "Growl": 1.91,
-      "Bite": 1.21,
-      "Claw": 4.68,
+      "Growl": 2.06,
+      "Bite": 1.28,
+      "Claw": 4.81,
       "Serpent Sting": 1.04,
       "Aimed Shot": 1.0,
       "Arcane Shot": 0.97,
-      "Feign Death": 0.22,
-      "Melee": 0.29,
-      "Wing Clip": 0.04,
-      "Mongoose Bite": 0.03,
-      "Raptor Strike": 0.04
+      "Feign Death": 0.21,
+      "Melee": 0.31,
+      "Mongoose Bite": 0.06,
+      "Raptor Strike": 0.06,
+      "Wing Clip": 0.04
      },
-     "idle_share": 0.161,
-     "drink_per_kill": 3.56,
+     "idle_share": 0.135,
+     "drink_per_kill": 2.98,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.357,
-      "Aimed Shot": 0.147,
-      "Serpent Sting": 0.141,
-      "Arcane Shot": 0.126,
-      "Cat melee": 0.123,
-      "Claw": 0.058,
-      "Bite": 0.026,
-      "Melee": 0.017
+      "Auto Shot": 0.364,
+      "Serpent Sting": 0.145,
+      "Aimed Shot": 0.144,
+      "Cat melee": 0.131,
+      "Arcane Shot": 0.103,
+      "Claw": 0.059,
+      "Bite": 0.028,
+      "Melee": 0.018
      },
      "pet_sources": [
       "Bite",
@@ -1309,35 +1308,35 @@
      "standing": "Aspect of the Hawk"
     },
     "40": {
-     "seconds": 22.3,
+     "seconds": 22.2,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 4.78,
+      "Auto Shot": 5.06,
       "Hunter's Mark": 1.0,
-      "Growl": 1.94,
-      "Bite": 1.23,
-      "Claw": 4.72,
+      "Growl": 2.07,
+      "Bite": 1.28,
+      "Claw": 4.87,
       "Serpent Sting": 1.02,
       "Aimed Shot": 1.01,
-      "Arcane Shot": 0.95,
-      "Melee": 0.28,
-      "Feign Death": 0.23,
+      "Arcane Shot": 0.96,
+      "Melee": 0.29,
+      "Feign Death": 0.22,
       "Wing Clip": 0.04,
-      "Mongoose Bite": 0.04,
-      "Raptor Strike": 0.04
+      "Mongoose Bite": 0.03,
+      "Raptor Strike": 0.05
      },
-     "idle_share": 0.167,
-     "drink_per_kill": 3.74,
+     "idle_share": 0.139,
+     "drink_per_kill": 3.08,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.359,
-      "Aimed Shot": 0.141,
-      "Serpent Sting": 0.14,
-      "Arcane Shot": 0.124,
-      "Cat melee": 0.118,
-      "Claw": 0.065,
-      "Bite": 0.029,
-      "Melee": 0.016
+      "Auto Shot": 0.368,
+      "Serpent Sting": 0.145,
+      "Aimed Shot": 0.14,
+      "Cat melee": 0.127,
+      "Arcane Shot": 0.099,
+      "Claw": 0.067,
+      "Bite": 0.03,
+      "Melee": 0.017
      },
      "pet_sources": [
       "Bite",
@@ -1351,33 +1350,32 @@
      "seconds": 23.2,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 5.24,
+      "Auto Shot": 5.52,
       "Hunter's Mark": 1.0,
-      "Growl": 2.09,
-      "Bite": 1.29,
-      "Claw": 4.95,
+      "Growl": 2.18,
+      "Bite": 1.35,
+      "Claw": 5.07,
       "Serpent Sting": 1.02,
-      "Aimed Shot": 1.03,
-      "Arcane Shot": 0.92,
-      "Feign Death": 0.25,
-      "Melee": 0.36,
-      "Mongoose Bite": 0.05,
-      "Wing Clip": 0.08,
-      "Raptor Strike": 0.09
+      "Aimed Shot": 1.04,
+      "Arcane Shot": 0.95,
+      "Feign Death": 0.24,
+      "Melee": 0.31,
+      "Raptor Strike": 0.08,
+      "Wing Clip": 0.07,
+      "Mongoose Bite": 0.04
      },
-     "idle_share": 0.158,
-     "drink_per_kill": 3.67,
-     "eat_per_kill": 0,
+     "idle_share": 0.133,
+     "drink_per_kill": 3.04,
+     "eat_per_kill": 0.03,
      "shares": {
-      "Auto Shot": 0.332,
-      "Serpent Sting": 0.175,
+      "Auto Shot": 0.339,
+      "Serpent Sting": 0.183,
+      "Cat melee": 0.136,
       "Aimed Shot": 0.131,
-      "Cat melee": 0.127,
-      "Arcane Shot": 0.116,
-      "Claw": 0.063,
-      "Bite": 0.028,
-      "Melee": 0.019,
-      "Raptor Strike": 0.006
+      "Arcane Shot": 0.094,
+      "Claw": 0.064,
+      "Bite": 0.03,
+      "Melee": 0.016
      },
      "pet_sources": [
       "Bite",
@@ -1391,33 +1389,33 @@
      "seconds": 24.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 5.47,
+      "Auto Shot": 5.66,
       "Hunter's Mark": 1.0,
-      "Growl": 2.28,
-      "Bite": 1.42,
-      "Claw": 5.4,
+      "Growl": 2.44,
+      "Bite": 1.49,
+      "Claw": 5.52,
       "Serpent Sting": 1.02,
-      "Aimed Shot": 1.03,
-      "Arcane Shot": 0.91,
-      "Feign Death": 0.32,
-      "Melee": 0.33,
-      "Wing Clip": 0.09,
-      "Raptor Strike": 0.1,
-      "Mongoose Bite": 0.07
+      "Aimed Shot": 1.06,
+      "Arcane Shot": 0.88,
+      "Melee": 0.38,
+      "Feign Death": 0.29,
+      "Mongoose Bite": 0.07,
+      "Wing Clip": 0.11,
+      "Raptor Strike": 0.13
      },
-     "idle_share": 0.162,
-     "drink_per_kill": 3.88,
+     "idle_share": 0.135,
+     "drink_per_kill": 3.24,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.302,
-      "Serpent Sting": 0.17,
-      "Cat melee": 0.154,
-      "Aimed Shot": 0.137,
-      "Arcane Shot": 0.11,
-      "Claw": 0.07,
-      "Bite": 0.032,
-      "Melee": 0.013,
-      "Raptor Strike": 0.006
+      "Auto Shot": 0.3,
+      "Serpent Sting": 0.18,
+      "Cat melee": 0.162,
+      "Aimed Shot": 0.141,
+      "Arcane Shot": 0.084,
+      "Claw": 0.071,
+      "Bite": 0.035,
+      "Melee": 0.016,
+      "Raptor Strike": 0.007
      },
      "pet_sources": [
       "Bite",
@@ -1433,7 +1431,7 @@
    "build": "survival-open-leveling",
    "rotation": "melee-dps",
    "provisional_order": false,
-   "fingerprint": "2db0cb6a1449",
+   "fingerprint": "144f0125b8fc",
    "levels": {
     "1": {
      "seconds": 9.8,
@@ -1570,7 +1568,7 @@
      "standing": "Aspect of the Monkey"
     },
     "15": {
-     "seconds": 16.7,
+     "seconds": 16.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Auto Shot": 1.12,
@@ -1582,7 +1580,7 @@
       "Melee (off-hand)": 3.27,
       "Raptor Strike": 0.79
      },
-     "idle_share": 0.0,
+     "idle_share": 0.01,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -1590,7 +1588,7 @@
       "Melee": 0.149,
       "Auto Shot": 0.128,
       "Claw": 0.126,
-      "Serpent Sting": 0.106,
+      "Serpent Sting": 0.107,
       "Melee (off-hand)": 0.1,
       "Raptor Strike": 0.079,
       "Bite": 0.046
@@ -1640,7 +1638,7 @@
      "standing": "Aspect of the Monkey"
     },
     "20": {
-     "seconds": 16.1,
+     "seconds": 16.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Auto Shot": 1.2,
@@ -1653,7 +1651,7 @@
       "Melee (off-hand)": 2.96,
       "Raptor Strike": 0.7
      },
-     "idle_share": 0.0,
+     "idle_share": 0.002,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
@@ -1676,7 +1674,7 @@
      "standing": "Aspect of the Monkey"
     },
     "25": {
-     "seconds": 17.8,
+     "seconds": 18.1,
      "deaths_per_100": 0.0,
      "casts": {
       "Auto Shot": 1.23,
@@ -1689,15 +1687,15 @@
       "Melee (off-hand)": 3.58,
       "Raptor Strike": 0.82
      },
-     "idle_share": 0.002,
+     "idle_share": 0.018,
      "drink_per_kill": 0,
-     "eat_per_kill": 0,
+     "eat_per_kill": 0.05,
      "shares": {
       "Cat melee": 0.239,
       "Melee": 0.136,
       "Auto Shot": 0.123,
       "Claw": 0.122,
-      "Serpent Sting": 0.116,
+      "Serpent Sting": 0.117,
       "Melee (off-hand)": 0.098,
       "Raptor Strike": 0.078,
       "Bite": 0.051,
@@ -1712,32 +1710,32 @@
      "standing": "Aspect of the Monkey"
     },
     "26": {
-     "seconds": 18.3,
+     "seconds": 18.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Auto Shot": 1.24,
       "Serpent Sting": 1.0,
-      "Growl": 2.05,
+      "Growl": 2.02,
       "Bite": 1.09,
-      "Claw": 4.99,
+      "Claw": 4.97,
       "Immolation Trap": 0.53,
-      "Melee": 2.73,
+      "Melee": 2.69,
       "Melee (off-hand)": 3.44,
-      "Raptor Strike": 0.72
+      "Raptor Strike": 0.75
      },
-     "idle_share": 0.05,
-     "drink_per_kill": 0.92,
+     "idle_share": 0.058,
+     "drink_per_kill": 0.89,
      "eat_per_kill": 0,
      "shares": {
-      "Cat melee": 0.22,
-      "Serpent Sting": 0.153,
-      "Melee": 0.127,
+      "Cat melee": 0.214,
+      "Serpent Sting": 0.151,
+      "Melee": 0.134,
       "Auto Shot": 0.118,
-      "Claw": 0.11,
-      "Melee (off-hand)": 0.099,
-      "Raptor Strike": 0.066,
+      "Claw": 0.109,
+      "Melee (off-hand)": 0.097,
+      "Raptor Strike": 0.07,
       "Immolation Trap": 0.063,
-      "Bite": 0.045
+      "Bite": 0.044
      },
      "pet_sources": [
       "Bite",
@@ -1748,7 +1746,7 @@
      "standing": "Aspect of the Monkey"
     },
     "30": {
-     "seconds": 18.8,
+     "seconds": 18.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Auto Shot": 1.18,
@@ -1757,23 +1755,23 @@
       "Bite": 1.27,
       "Claw": 5.37,
       "Immolation Trap": 0.5,
-      "Melee": 3.27,
-      "Melee (off-hand)": 4.04,
+      "Melee": 3.25,
+      "Melee (off-hand)": 4.02,
       "Raptor Strike": 0.78
      },
-     "idle_share": 0.002,
+     "idle_share": 0.013,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
       "Cat melee": 0.22,
       "Melee": 0.152,
-      "Melee (off-hand)": 0.142,
+      "Melee (off-hand)": 0.144,
       "Serpent Sting": 0.138,
       "Auto Shot": 0.094,
       "Claw": 0.089,
-      "Raptor Strike": 0.065,
+      "Raptor Strike": 0.064,
       "Immolation Trap": 0.061,
-      "Bite": 0.039
+      "Bite": 0.038
      },
      "pet_sources": [
       "Bite",
@@ -1784,30 +1782,30 @@
      "standing": "Aspect of the Beast"
     },
     "39": {
-     "seconds": 20.9,
+     "seconds": 21.3,
      "deaths_per_100": 0.0,
      "casts": {
       "Auto Shot": 1.17,
       "Serpent Sting": 1.0,
-      "Growl": 2.69,
-      "Bite": 1.57,
+      "Growl": 2.71,
+      "Bite": 1.58,
       "Claw": 5.76,
       "Immolation Trap": 1.0,
-      "Melee": 3.9,
-      "Melee (off-hand)": 4.69,
+      "Melee": 3.92,
+      "Melee (off-hand)": 4.72,
       "Raptor Strike": 0.82,
       "Mongoose Bite": 0.02
      },
-     "idle_share": 0.017,
-     "drink_per_kill": 0.28,
+     "idle_share": 0.035,
+     "drink_per_kill": 0.36,
      "eat_per_kill": 0,
      "shares": {
       "Cat melee": 0.191,
-      "Immolation Trap": 0.16,
-      "Serpent Sting": 0.149,
+      "Immolation Trap": 0.162,
+      "Serpent Sting": 0.148,
       "Melee": 0.144,
       "Melee (off-hand)": 0.126,
-      "Auto Shot": 0.072,
+      "Auto Shot": 0.071,
       "Claw": 0.071,
       "Raptor Strike": 0.051,
       "Bite": 0.035
@@ -1821,32 +1819,32 @@
      "standing": "Aspect of the Beast"
     },
     "40": {
-     "seconds": 21.1,
+     "seconds": 21.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 1.17,
+      "Auto Shot": 1.16,
       "Serpent Sting": 1.0,
-      "Growl": 2.74,
-      "Bite": 1.59,
-      "Claw": 5.79,
+      "Growl": 2.73,
+      "Bite": 1.6,
+      "Claw": 5.81,
       "Immolation Trap": 1.0,
-      "Melee": 3.97,
-      "Melee (off-hand)": 4.78,
-      "Raptor Strike": 0.83,
-      "Mongoose Bite": 0.01
+      "Melee": 3.98,
+      "Melee (off-hand)": 4.8,
+      "Raptor Strike": 0.84,
+      "Mongoose Bite": 0.03
      },
-     "idle_share": 0.02,
-     "drink_per_kill": 0.31,
+     "idle_share": 0.04,
+     "drink_per_kill": 0.44,
      "eat_per_kill": 0,
      "shares": {
       "Cat melee": 0.186,
-      "Immolation Trap": 0.154,
-      "Serpent Sting": 0.143,
+      "Immolation Trap": 0.155,
       "Melee": 0.143,
-      "Melee (off-hand)": 0.13,
+      "Serpent Sting": 0.143,
+      "Melee (off-hand)": 0.129,
       "Claw": 0.082,
-      "Auto Shot": 0.069,
-      "Raptor Strike": 0.053,
+      "Auto Shot": 0.068,
+      "Raptor Strike": 0.052,
       "Bite": 0.04
      },
      "pet_sources": [
@@ -1858,34 +1856,34 @@
      "standing": "Aspect of the Beast"
     },
     "50": {
-     "seconds": 21.5,
+     "seconds": 21.6,
      "deaths_per_100": 0.0,
      "casts": {
       "Auto Shot": 1.15,
       "Serpent Sting": 1.0,
-      "Growl": 2.72,
-      "Bite": 1.55,
+      "Growl": 2.73,
+      "Bite": 1.56,
       "Claw": 5.83,
       "Immolation Trap": 1.0,
-      "Melee": 3.96,
-      "Melee (off-hand)": 4.7,
-      "Raptor Strike": 0.83,
-      "Mongoose Bite": 0.12
+      "Melee": 3.97,
+      "Melee (off-hand)": 4.69,
+      "Raptor Strike": 0.81,
+      "Mongoose Bite": 0.11
      },
-     "idle_share": 0.042,
-     "drink_per_kill": 0.83,
-     "eat_per_kill": 0.04,
+     "idle_share": 0.047,
+     "drink_per_kill": 0.75,
+     "eat_per_kill": 0.07,
      "shares": {
-      "Serpent Sting": 0.195,
-      "Cat melee": 0.178,
+      "Serpent Sting": 0.197,
+      "Cat melee": 0.179,
       "Immolation Trap": 0.16,
-      "Melee": 0.13,
-      "Melee (off-hand)": 0.113,
+      "Melee": 0.129,
+      "Melee (off-hand)": 0.112,
       "Claw": 0.073,
-      "Auto Shot": 0.061,
+      "Auto Shot": 0.062,
       "Raptor Strike": 0.048,
       "Bite": 0.035,
-      "Mongoose Bite": 0.006
+      "Mongoose Bite": 0.005
      },
      "pet_sources": [
       "Bite",
@@ -1896,31 +1894,31 @@
      "standing": "Aspect of the Beast"
     },
     "53": {
-     "seconds": 22.5,
+     "seconds": 22.8,
      "deaths_per_100": 0.0,
      "casts": {
       "Auto Shot": 1.21,
       "Serpent Sting": 1.0,
       "Growl": 2.89,
-      "Bite": 1.67,
-      "Claw": 5.98,
+      "Bite": 1.66,
+      "Claw": 5.97,
       "Immolation Trap": 1.0,
       "Melee": 4.24,
       "Melee (off-hand)": 4.99,
       "Raptor Strike": 0.87,
-      "Mongoose Bite": 0.15
+      "Mongoose Bite": 0.14
      },
-     "idle_share": 0.037,
-     "drink_per_kill": 0.58,
-     "eat_per_kill": 0.19,
+     "idle_share": 0.051,
+     "drink_per_kill": 0.61,
+     "eat_per_kill": 0.24,
      "shares": {
       "Serpent Sting": 0.202,
       "Cat melee": 0.184,
       "Immolation Trap": 0.158,
       "Melee": 0.129,
-      "Melee (off-hand)": 0.111,
+      "Melee (off-hand)": 0.11,
       "Claw": 0.067,
-      "Auto Shot": 0.061,
+      "Auto Shot": 0.062,
       "Raptor Strike": 0.048,
       "Bite": 0.033,
       "Mongoose Bite": 0.007
@@ -1934,7 +1932,7 @@
      "standing": "Aspect of the Beast"
     },
     "54": {
-     "seconds": 22.7,
+     "seconds": 22.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Auto Shot": 1.22,
@@ -1943,24 +1941,24 @@
       "Bite": 1.62,
       "Claw": 5.92,
       "Immolation Trap": 1.0,
-      "Melee": 4.3,
-      "Melee (off-hand)": 4.93,
+      "Melee": 4.31,
+      "Melee (off-hand)": 4.92,
       "Strider Kick": 0.99,
-      "Raptor Strike": 0.73,
-      "Mongoose Bite": 0.15
+      "Raptor Strike": 0.72,
+      "Mongoose Bite": 0.13
      },
-     "idle_share": 0.055,
-     "drink_per_kill": 1.12,
-     "eat_per_kill": 0.09,
+     "idle_share": 0.062,
+     "drink_per_kill": 0.98,
+     "eat_per_kill": 0.13,
      "shares": {
       "Serpent Sting": 0.194,
       "Cat melee": 0.18,
       "Immolation Trap": 0.151,
-      "Melee": 0.127,
-      "Melee (off-hand)": 0.106,
+      "Melee": 0.129,
+      "Melee (off-hand)": 0.105,
       "Claw": 0.064,
-      "Auto Shot": 0.062,
-      "Raptor Strike": 0.04,
+      "Auto Shot": 0.061,
+      "Raptor Strike": 0.039,
       "Strider Kick": 0.038,
       "Bite": 0.031,
       "Mongoose Bite": 0.007
@@ -1974,36 +1972,36 @@
      "standing": "Aspect of the Beast"
     },
     "60": {
-     "seconds": 22.8,
+     "seconds": 22.7,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 1.09,
+      "Auto Shot": 1.1,
       "Serpent Sting": 1.0,
-      "Growl": 2.95,
-      "Bite": 1.69,
-      "Claw": 6.05,
+      "Growl": 2.94,
+      "Bite": 1.7,
+      "Claw": 6.04,
       "Immolation Trap": 1.0,
-      "Melee": 4.46,
-      "Melee (off-hand)": 5.05,
+      "Melee": 4.47,
+      "Melee (off-hand)": 5.08,
       "Mongoose Bite": 0.21,
       "Strider Kick": 0.99,
-      "Raptor Strike": 0.71
+      "Raptor Strike": 0.73
      },
-     "idle_share": 0.05,
-     "drink_per_kill": 1.06,
-     "eat_per_kill": 0.11,
+     "idle_share": 0.049,
+     "drink_per_kill": 0.83,
+     "eat_per_kill": 0.3,
      "shares": {
       "Serpent Sting": 0.205,
       "Immolation Trap": 0.172,
-      "Cat melee": 0.172,
-      "Melee": 0.121,
+      "Cat melee": 0.17,
+      "Melee": 0.122,
       "Melee (off-hand)": 0.102,
       "Claw": 0.064,
       "Auto Shot": 0.054,
       "Raptor Strike": 0.035,
-      "Strider Kick": 0.034,
+      "Strider Kick": 0.035,
       "Bite": 0.033,
-      "Mongoose Bite": 0.009
+      "Mongoose Bite": 0.01
      },
      "pet_sources": [
       "Bite",
@@ -2019,7 +2017,7 @@
    "build": "beast-marks-open-leveling",
    "rotation": "bm-leveling",
    "provisional_order": false,
-   "fingerprint": "e7d021095035",
+   "fingerprint": "279378af3754",
    "levels": {
     "1": {
      "seconds": 10.4,
@@ -2078,25 +2076,25 @@
      "standing": "none"
     },
     "6": {
-     "seconds": 13.4,
+     "seconds": 13.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 2.8,
+      "Auto Shot": 2.84,
       "Hunter's Mark": 1.0,
-      "Growl": 1.09,
+      "Growl": 1.12,
       "Bite": 0.98,
-      "Claw": 3.72,
+      "Claw": 3.83,
       "Serpent Sting": 0.99
      },
      "idle_share": 0.0,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.604,
-      "Cat melee": 0.143,
-      "Claw": 0.136,
-      "Serpent Sting": 0.061,
-      "Bite": 0.056
+      "Auto Shot": 0.596,
+      "Cat melee": 0.148,
+      "Claw": 0.141,
+      "Serpent Sting": 0.059,
+      "Bite": 0.057
      },
      "pet_sources": [
       "Bite",
@@ -2107,25 +2105,25 @@
      "standing": "none"
     },
     "10": {
-     "seconds": 13.6,
+     "seconds": 13.7,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 2.75,
+      "Auto Shot": 2.81,
       "Hunter's Mark": 1.0,
-      "Growl": 1.12,
-      "Bite": 0.99,
-      "Claw": 3.84,
+      "Growl": 1.16,
+      "Bite": 1.0,
+      "Claw": 3.91,
       "Serpent Sting": 1.0
      },
      "idle_share": 0.0,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.485,
-      "Claw": 0.183,
-      "Cat melee": 0.175,
+      "Auto Shot": 0.48,
+      "Claw": 0.185,
+      "Cat melee": 0.179,
       "Bite": 0.079,
-      "Serpent Sting": 0.078
+      "Serpent Sting": 0.076
      },
      "pet_sources": [
       "Bite",
@@ -2136,24 +2134,24 @@
      "standing": "Aspect of the Hawk"
     },
     "12": {
-     "seconds": 14.6,
+     "seconds": 14.7,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 3.16,
+      "Auto Shot": 3.22,
       "Hunter's Mark": 1.0,
-      "Growl": 1.41,
+      "Growl": 1.44,
       "Bite": 1.0,
-      "Claw": 4.27,
+      "Claw": 4.33,
       "Serpent Sting": 1.03
      },
      "idle_share": 0.0,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.481,
-      "Cat melee": 0.215,
-      "Claw": 0.158,
-      "Serpent Sting": 0.084,
+      "Auto Shot": 0.476,
+      "Cat melee": 0.219,
+      "Claw": 0.159,
+      "Serpent Sting": 0.083,
       "Bite": 0.062
      },
      "pet_sources": [
@@ -2165,24 +2163,24 @@
      "standing": "Aspect of the Hawk"
     },
     "19": {
-     "seconds": 15.8,
+     "seconds": 15.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 3.59,
+      "Auto Shot": 3.62,
       "Hunter's Mark": 1.0,
-      "Growl": 1.66,
+      "Growl": 1.69,
       "Bite": 1.0,
-      "Claw": 4.56,
+      "Claw": 4.62,
       "Serpent Sting": 1.04
      },
-     "idle_share": 0.0,
+     "idle_share": 0.002,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.468,
-      "Cat melee": 0.235,
-      "Claw": 0.135,
-      "Serpent Sting": 0.108,
+      "Auto Shot": 0.462,
+      "Cat melee": 0.241,
+      "Claw": 0.136,
+      "Serpent Sting": 0.106,
       "Bite": 0.055
      },
      "pet_sources": [
@@ -2197,22 +2195,22 @@
      "seconds": 15.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 3.11,
+      "Auto Shot": 3.12,
       "Hunter's Mark": 1.0,
-      "Growl": 1.31,
+      "Growl": 1.34,
       "Bite": 1.0,
-      "Claw": 3.84,
+      "Claw": 3.89,
       "Serpent Sting": 1.04,
       "Aimed Shot": 0.97
      },
-     "idle_share": 0.065,
-     "drink_per_kill": 1.01,
+     "idle_share": 0.056,
+     "drink_per_kill": 0.87,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.396,
-      "Aimed Shot": 0.185,
-      "Cat melee": 0.175,
-      "Claw": 0.105,
+      "Auto Shot": 0.393,
+      "Aimed Shot": 0.183,
+      "Cat melee": 0.179,
+      "Claw": 0.107,
       "Serpent Sting": 0.087,
       "Bite": 0.051
      },
@@ -2225,27 +2223,27 @@
      "standing": "Aspect of the Hawk"
     },
     "25": {
-     "seconds": 16.5,
+     "seconds": 16.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 3.6,
+      "Auto Shot": 3.7,
       "Hunter's Mark": 1.0,
-      "Growl": 1.48,
-      "Bite": 0.99,
-      "Claw": 3.95,
+      "Growl": 1.52,
+      "Bite": 1.0,
+      "Claw": 4.01,
       "Serpent Sting": 1.04,
       "Aimed Shot": 0.99,
       "Melee": 0.01
      },
-     "idle_share": 0.055,
-     "drink_per_kill": 0.91,
+     "idle_share": 0.047,
+     "drink_per_kill": 0.78,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.431,
-      "Aimed Shot": 0.165,
-      "Cat melee": 0.159,
+      "Auto Shot": 0.428,
+      "Cat melee": 0.164,
+      "Aimed Shot": 0.16,
       "Serpent Sting": 0.101,
-      "Claw": 0.099,
+      "Claw": 0.101,
       "Bite": 0.044
      },
      "pet_sources": [
@@ -2260,24 +2258,24 @@
      "seconds": 17.3,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 3.69,
+      "Auto Shot": 3.77,
       "Hunter's Mark": 1.0,
-      "Growl": 1.5,
+      "Growl": 1.54,
       "Bite": 0.99,
-      "Claw": 4.01,
+      "Claw": 4.05,
       "Serpent Sting": 1.04,
       "Aimed Shot": 0.99,
-      "Melee": 0.02
+      "Melee": 0.03
      },
-     "idle_share": 0.091,
-     "drink_per_kill": 1.57,
+     "idle_share": 0.077,
+     "drink_per_kill": 1.34,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.422,
-      "Aimed Shot": 0.156,
-      "Cat melee": 0.153,
-      "Serpent Sting": 0.135,
-      "Claw": 0.092,
+      "Auto Shot": 0.418,
+      "Cat melee": 0.159,
+      "Aimed Shot": 0.15,
+      "Serpent Sting": 0.136,
+      "Claw": 0.094,
       "Bite": 0.04
      },
      "pet_sources": [
@@ -2292,25 +2290,25 @@
      "seconds": 18.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 4.42,
+      "Auto Shot": 4.51,
       "Hunter's Mark": 1.0,
-      "Growl": 1.78,
-      "Bite": 1.03,
-      "Claw": 4.6,
+      "Growl": 1.83,
+      "Bite": 1.05,
+      "Claw": 4.65,
       "Serpent Sting": 1.04,
-      "Aimed Shot": 1.0,
-      "Feign Death": 0.2,
+      "Aimed Shot": 0.99,
+      "Feign Death": 0.18,
       "Melee": 0.03
      },
-     "idle_share": 0.065,
-     "drink_per_kill": 1.2,
+     "idle_share": 0.052,
+     "drink_per_kill": 0.95,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.435,
-      "Cat melee": 0.166,
-      "Aimed Shot": 0.154,
-      "Serpent Sting": 0.132,
-      "Claw": 0.078,
+      "Auto Shot": 0.433,
+      "Cat melee": 0.17,
+      "Aimed Shot": 0.15,
+      "Serpent Sting": 0.133,
+      "Claw": 0.079,
       "Bite": 0.031
      },
      "pet_sources": [
@@ -2322,34 +2320,33 @@
      "standing": "Aspect of the Hawk"
     },
     "37": {
-     "seconds": 21.2,
+     "seconds": 21.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 5.21,
+      "Auto Shot": 5.35,
       "Hunter's Mark": 1.0,
-      "Growl": 2.1,
-      "Bite": 1.27,
-      "Claw": 4.98,
+      "Growl": 2.13,
+      "Bite": 1.31,
+      "Claw": 4.99,
       "Serpent Sting": 1.02,
       "Aimed Shot": 1.0,
-      "Feign Death": 0.32,
-      "Melee": 0.11,
-      "Raptor Strike": 0.05,
-      "Mongoose Bite": 0.02,
-      "Wing Clip": 0.04
+      "Feign Death": 0.31,
+      "Melee": 0.08,
+      "Wing Clip": 0.04,
+      "Raptor Strike": 0.04,
+      "Mongoose Bite": 0.02
      },
-     "idle_share": 0.092,
-     "drink_per_kill": 1.96,
+     "idle_share": 0.078,
+     "drink_per_kill": 1.64,
      "eat_per_kill": 0,
      "shares": {
-      "Auto Shot": 0.427,
+      "Auto Shot": 0.426,
       "Serpent Sting": 0.167,
-      "Cat melee": 0.153,
-      "Aimed Shot": 0.138,
-      "Claw": 0.069,
+      "Cat melee": 0.155,
+      "Aimed Shot": 0.139,
+      "Claw": 0.07,
       "Bite": 0.032,
-      "Melee": 0.008,
-      "Raptor Strike": 0.005
+      "Melee": 0.005
      },
      "pet_sources": [
       "Bite",
@@ -2360,34 +2357,34 @@
      "standing": "Aspect of the Hawk"
     },
     "38": {
-     "seconds": 21.8,
+     "seconds": 21.7,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 5.42,
+      "Auto Shot": 5.55,
       "Hunter's Mark": 1.0,
-      "Growl": 2.19,
-      "Bite": 1.35,
-      "Claw": 5.03,
+      "Growl": 2.25,
+      "Bite": 1.39,
+      "Claw": 5.08,
       "Serpent Sting": 1.02,
       "Aimed Shot": 1.0,
-      "Feign Death": 0.34,
-      "Melee": 0.17,
-      "Wing Clip": 0.09,
-      "Raptor Strike": 0.1,
+      "Feign Death": 0.3,
+      "Melee": 0.14,
+      "Wing Clip": 0.08,
+      "Raptor Strike": 0.09,
       "Mongoose Bite": 0.03
      },
-     "idle_share": 0.091,
-     "drink_per_kill": 1.99,
-     "eat_per_kill": 0,
+     "idle_share": 0.074,
+     "drink_per_kill": 1.56,
+     "eat_per_kill": 0.08,
      "shares": {
-      "Auto Shot": 0.427,
-      "Serpent Sting": 0.17,
-      "Cat melee": 0.151,
-      "Aimed Shot": 0.133,
-      "Claw": 0.064,
+      "Auto Shot": 0.423,
+      "Serpent Sting": 0.174,
+      "Cat melee": 0.156,
+      "Aimed Shot": 0.13,
+      "Claw": 0.065,
       "Bite": 0.031,
-      "Melee": 0.011,
-      "Raptor Strike": 0.009
+      "Melee": 0.009,
+      "Raptor Strike": 0.008
      },
      "pet_sources": [
       "Bite",
@@ -2398,33 +2395,33 @@
      "standing": "Aspect of the Hawk"
     },
     "40": {
-     "seconds": 22.4,
+     "seconds": 22.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 5.83,
+      "Auto Shot": 5.95,
       "Hunter's Mark": 1.0,
-      "Growl": 2.31,
-      "Bite": 1.45,
-      "Claw": 5.17,
+      "Growl": 2.37,
+      "Bite": 1.49,
+      "Claw": 5.23,
       "Serpent Sting": 1.02,
-      "Aimed Shot": 1.0,
-      "Feign Death": 0.32,
-      "Melee": 0.13,
-      "Mongoose Bite": 0.03,
-      "Wing Clip": 0.09,
-      "Raptor Strike": 0.08
+      "Aimed Shot": 1.01,
+      "Feign Death": 0.29,
+      "Melee": 0.14,
+      "Mongoose Bite": 0.04,
+      "Raptor Strike": 0.08,
+      "Wing Clip": 0.09
      },
-     "idle_share": 0.088,
-     "drink_per_kill": 1.98,
-     "eat_per_kill": 0,
+     "idle_share": 0.08,
+     "drink_per_kill": 1.68,
+     "eat_per_kill": 0.05,
      "shares": {
-      "Auto Shot": 0.436,
-      "Serpent Sting": 0.17,
-      "Cat melee": 0.149,
-      "Aimed Shot": 0.123,
-      "Claw": 0.07,
-      "Bite": 0.034,
-      "Melee": 0.008,
+      "Auto Shot": 0.428,
+      "Serpent Sting": 0.173,
+      "Cat melee": 0.153,
+      "Aimed Shot": 0.121,
+      "Claw": 0.072,
+      "Bite": 0.035,
+      "Melee": 0.007,
       "Raptor Strike": 0.006
      },
      "pet_sources": [
@@ -2439,29 +2436,29 @@
      "seconds": 23.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 6.2,
+      "Auto Shot": 6.29,
       "Hunter's Mark": 1.0,
-      "Growl": 2.4,
-      "Bite": 1.49,
-      "Claw": 5.28,
+      "Growl": 2.47,
+      "Bite": 1.54,
+      "Claw": 5.32,
       "Serpent Sting": 1.02,
-      "Aimed Shot": 1.02,
-      "Feign Death": 0.26,
-      "Melee": 0.09,
-      "Mongoose Bite": 0.03,
-      "Raptor Strike": 0.05,
-      "Wing Clip": 0.06
+      "Aimed Shot": 1.03,
+      "Feign Death": 0.23,
+      "Melee": 0.07,
+      "Mongoose Bite": 0.02,
+      "Raptor Strike": 0.06,
+      "Wing Clip": 0.07
      },
-     "idle_share": 0.083,
-     "drink_per_kill": 1.83,
-     "eat_per_kill": 0.08,
+     "idle_share": 0.077,
+     "drink_per_kill": 1.55,
+     "eat_per_kill": 0.11,
      "shares": {
-      "Auto Shot": 0.387,
+      "Auto Shot": 0.38,
       "Serpent Sting": 0.203,
-      "Cat melee": 0.177,
-      "Aimed Shot": 0.113,
+      "Cat melee": 0.185,
+      "Aimed Shot": 0.111,
       "Claw": 0.074,
-      "Bite": 0.035
+      "Bite": 0.037
      },
      "pet_sources": [
       "Bite",
@@ -2472,34 +2469,34 @@
      "standing": "Aspect of the Hawk"
     },
     "60": {
-     "seconds": 24.4,
+     "seconds": 24.3,
      "deaths_per_100": 0.0,
      "casts": {
-      "Auto Shot": 6.38,
+      "Auto Shot": 6.54,
       "Hunter's Mark": 1.0,
-      "Growl": 2.71,
+      "Growl": 2.75,
       "Bite": 0.99,
-      "Claw": 7.69,
+      "Claw": 7.82,
       "Serpent Sting": 1.03,
-      "Aimed Shot": 1.04,
-      "Feign Death": 0.34,
-      "Melee": 0.2,
-      "Mongoose Bite": 0.04,
-      "Wing Clip": 0.13,
-      "Raptor Strike": 0.11
+      "Aimed Shot": 1.06,
+      "Feign Death": 0.3,
+      "Melee": 0.16,
+      "Mongoose Bite": 0.05,
+      "Wing Clip": 0.12,
+      "Raptor Strike": 0.1
      },
-     "idle_share": 0.103,
-     "drink_per_kill": 2.52,
-     "eat_per_kill": 0,
+     "idle_share": 0.086,
+     "drink_per_kill": 2.1,
+     "eat_per_kill": 0.03,
      "shares": {
-      "Auto Shot": 0.346,
-      "Serpent Sting": 0.204,
-      "Cat melee": 0.187,
-      "Aimed Shot": 0.123,
-      "Claw": 0.099,
+      "Auto Shot": 0.342,
+      "Serpent Sting": 0.203,
+      "Cat melee": 0.193,
+      "Aimed Shot": 0.122,
+      "Claw": 0.102,
       "Bite": 0.023,
-      "Melee": 0.008,
-      "Raptor Strike": 0.007
+      "Melee": 0.007,
+      "Raptor Strike": 0.006
      },
      "pet_sources": [
       "Bite",

@@ -140,7 +140,7 @@
     "Your bolt: **Frostbolt** until level 40, **Frostfire Bolt** from 40, each only while the mob has more than about a third (35%) of its health (**Frostfire Bolt** also only while you have more than 15% of your mana). Cast it while the mob walks in and whenever nothing below applies; if the mob would reach you before the cast ends, **Fire Blast** (with it on cooldown and **Frost Nova** ready, wand the mob until it arrives).",
     "**Frost Nova** when it reaches you, then step back; with **Frost Nova** on cooldown, **Fire Blast**, then keep casting the bolt.",
     "**Ice Lance** into the freeze whenever it is ready (an 8-second cooldown, shared with **Fire Blast**). From 48, **Pyroblast** at 3 stacks of **Heating Up**, while the mob has more health than about one **Frostfire Bolt** deals.",
-    "Below about a third of the mob's health (or, from 40, under 15% of your mana): no bolt; **Fire Blast** whenever it is ready until the mob is down to a tenth of its health, an **Ice Lance** into a freeze or one that will kill, else your wand. No Cone of Cold (the tuned rules switch it off).",
+    "Below about a third of the mob's health (or, from 40, under 15% of your mana): no bolt; **Fire Blast** whenever it is ready (since 2026-12-08 down to the last of the mob's health: about 0.6% faster per kill), an **Ice Lance** into a freeze or one that will kill, else your wand. No Cone of Cold (the tuned rules switch it off).",
     "**Counterspell** a mob that casts spells."
    ],
    "between": [
@@ -265,7 +265,7 @@
    ],
    "steps": [
     "Pull with the instants: **Vampiric Embrace** when it is ready, then **Shadow Word: Pain**.",
-    "**Mind Blast** whenever it is ready, **Mind Flay** in between while you have more than 30% of your mana (it slows the mob while you channel); below that, your wand.",
+    "**Mind Blast** whenever it is ready, **Mind Flay** in between, down to the last of your mana (it slows the mob while you channel).",
     "**Shadow Word: Death** when one cast will kill the mob, and on a mob at or below 20% health once you have **Early Demise** (it adds crit there; you take 30% of your maximum health if the mob survives).",
     "Finish a mob with a hit or two left with your wand; **Psychic Scream** if a mob is on you and you are below 40% health.",
     "Skip Devouring Plague and Smite: the tuned rules never cast them (the plague costs too much mana for what it does before the mob dies).",
@@ -443,7 +443,7 @@
     "With **Soul Link**: turn it on once the Voidwalker is out."
    ],
    "steps": [
-    "With **Demonic Brand**: **Searing Pain** whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 30% of your mana.",
+    "With **Demonic Brand**: **Searing Pain** whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 15% of your mana.",
     "**Bane of Agony** and **Siphon Life** on a mob above about a third of its health; **Corruption** only on a mob above 35% of its health; **Immolate** only above half your mana, and not on a mob below about a third of its health.",
     "Your wand is the filler: **Shadow Bolt** only above 80% mana, which the dots and brands rarely leave you.",
     "With **Decimation**: **Soul Fire** while its buff lasts (a **Shadow Bolt** or **Searing Pain** on a mob below 35% health starts it, so a build that casts neither from 30, as Affliction-Demonology, never gets it).",

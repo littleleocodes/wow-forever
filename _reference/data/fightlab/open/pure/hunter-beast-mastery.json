@@ -406,7 +406,7 @@
     }
    ],
    "order_signature_first": {
-    "date": "2026-12-04",
+    "date": "2026-12-09",
     "moved_in": [
      "own tree last"
     ]
@@ -517,64 +517,64 @@
    ],
    "race": {
     "finalist 31/20/0": {
-     "weighted": 22.3,
+     "weighted": 22.15,
      "levels": {
-      "20": 16.15,
-      "30": 19.24,
-      "40": 22.98,
-      "50": 23.36,
-      "60": 24.55
+      "20": 16.0,
+      "30": 19.11,
+      "40": 22.8,
+      "50": 23.26,
+      "60": 24.35
      },
      "signature": "OK"
     },
     "bm-solo-farm": {
-     "weighted": 23.15,
+     "weighted": 22.91,
      "levels": {
-      "20": 16.15,
-      "30": 19.79,
-      "40": 23.93,
-      "50": 24.19,
-      "60": 25.78
+      "20": 16.0,
+      "30": 19.6,
+      "40": 23.62,
+      "50": 23.99,
+      "60": 25.5
      }
     },
     "beast-mastery-leveling": {
-     "weighted": 22.18,
+     "weighted": 22.17,
      "levels": {
-      "20": 15.58,
-      "30": 18.71,
-      "40": 22.83,
+      "20": 15.51,
+      "30": 18.65,
+      "40": 22.81,
       "50": 23.27,
-      "60": 24.78
+      "60": 24.8
      }
     },
     "beast-marks-open-leveling": {
-     "weighted": 22.06,
+     "weighted": 22.0,
      "levels": {
-      "20": 15.58,
-      "30": 18.65,
-      "40": 22.59,
+      "20": 15.51,
+      "30": 18.62,
+      "40": 22.58,
       "50": 23.14,
-      "60": 24.69
+      "60": 24.5
      }
     },
     "beast-mastery-open-leveling": {
-     "weighted": 22.26,
+     "weighted": 22.03,
      "levels": {
-      "20": 16.15,
-      "30": 19.24,
-      "40": 22.98,
-      "50": 23.36,
-      "60": 24.42
+      "20": 16.0,
+      "30": 19.11,
+      "40": 22.72,
+      "50": 23.1,
+      "60": 24.15
      }
     },
     "open winner": {
-     "weighted": 22.25,
+     "weighted": 22.0,
      "levels": {
-      "20": 16.15,
-      "30": 19.24,
-      "40": 22.98,
-      "50": 23.36,
-      "60": 24.37
+      "20": 16.0,
+      "30": 19.11,
+      "40": 22.72,
+      "50": 23.1,
+      "60": 24.05
      }
     }
    },
@@ -684,7 +684,7 @@
    ],
    "order_stats_split": "31/16/4",
    "level_polish": {
-    "date": "2026-12-04",
+    "date": "2026-12-09",
     "levels": [
      40,
      50,
@@ -694,13 +694,13 @@
     "steps": [],
     "neighbours_tried": 40,
     "twins_skipped": 0,
-    "minutes": 1.4,
+    "minutes": 1.5,
     "changed": false
    },
    "order_label": "stats model",
    "orders_raced": "31/16/4",
    "order_polish": {
-    "date": "2026-12-04",
+    "date": "2026-12-09",
     "levels": [
      30,
      40,
@@ -718,71 +718,76 @@
    "family": "Beast Mastery",
    "link": "https://talentsforever.com/hunter/60/5320001505011251-0053520001-4-12",
    "ours_best": "beast-marks-open-leveling",
-   "gain_vs_ours": -0.0085,
+   "gain_vs_ours": 0.0,
    "values": {
     "Unleashed Fury": {
      "ranks": 5,
-     "seconds": 0.9,
+     "seconds": 0.92,
      "per_point": 0.18
     },
     "Ferocity": {
      "ranks": 5,
-     "seconds": 0.71,
-     "per_point": 0.14
+     "seconds": 0.67,
+     "per_point": 0.13
     },
     "Bestial Discipline": {
      "ranks": 2,
-     "seconds": 0.68,
-     "per_point": 0.34
-    },
-    "Frenzy": {
-     "ranks": 5,
-     "seconds": 0.6,
-     "per_point": 0.12
+     "seconds": 0.63,
+     "per_point": 0.31
     },
     "Lethal Attacks": {
      "ranks": 5,
-     "seconds": 0.6,
+     "seconds": 0.63,
+     "per_point": 0.13
+    },
+    "Frenzy": {
+     "ranks": 5,
+     "seconds": 0.62,
      "per_point": 0.12
     },
     "Efficiency": {
      "ranks": 5,
-     "seconds": 0.57,
-     "per_point": 0.11
+     "seconds": 0.52,
+     "per_point": 0.1
     },
     "Improved Stings": {
      "ranks": 3,
-     "seconds": 0.36,
-     "per_point": 0.12
+     "seconds": 0.4,
+     "per_point": 0.13
     },
     "Trueshot Aura": {
      "ranks": 1,
-     "seconds": 0.31,
-     "per_point": 0.31
+     "seconds": 0.36,
+     "per_point": 0.36
     },
     "Deadly Aspects": {
      "ranks": 5,
-     "seconds": 0.28,
-     "per_point": 0.06
-    },
-    "Improved Tracking": {
-     "ranks": 4,
-     "seconds": 0.22,
-     "per_point": 0.05
+     "seconds": 0.33,
+     "per_point": 0.07
     },
     "Focused Fire": {
      "ranks": 2,
-     "seconds": 0.21,
-     "per_point": 0.11
+     "seconds": 0.26,
+     "per_point": 0.13
+    },
+    "Improved Tracking": {
+     "ranks": 4,
+     "seconds": 0.26,
+     "per_point": 0.06
     },
     "Bestial Wrath": {
      "ranks": 1,
-     "seconds": 0.14,
-     "per_point": 0.14
+     "seconds": 0.24,
+     "per_point": 0.24
     },
     "Careful Aim": {
      "ranks": 2,
-     "seconds": 0.08,
+     "seconds": 0.13,
+     "per_point": 0.06
+    },
+    "Spirit Bond": {
+     "ranks": 1,
+     "seconds": 0.04,
      "per_point": 0.04
     },
     "Endurance Training": {
@@ -795,178 +800,172 @@
      "seconds": 0.0,
      "per_point": 0.0
     },
-    "Spirit Bond": {
-     "ranks": 1,
-     "seconds": 0.0,
-     "per_point": 0.0
-    },
     "Intimidation": {
      "ranks": 1,
-     "seconds": -0.13,
-     "per_point": -0.13
+     "seconds": -0.06,
+     "per_point": -0.06
     }
    },
-   "values_base": 24.34,
+   "values_base": 24.04,
    "synergy": {
-    "date": "2026-12-04",
+    "date": "2026-12-09",
     "winner": "31/16/4",
     "relevant": 36,
     "missing": 22,
     "pairs": 561,
     "screen_fights": 400,
     "singles": {
-     "Surefooted": 0.0155,
-     "Ranged Weapon Specialization": 0.0054,
-     "-Intimidation": 0.0019,
-     "Mortal Shots": 0.0009,
+     "Surefooted": 0.018,
+     "Ranged Weapon Specialization": 0.0115,
+     "Mortal Shots": 0.0071,
+     "Barrage": 0.0062,
+     "-Intimidation": 0.0049,
+     "Resourcefulness": 0.0027,
+     "Rapid Killing": 0.0008,
+     "Savage Strikes": 0.0001,
      "Summon Hawk": 0.0,
      "Improved Concussive Shot": 0.0,
      "Improved Arcane Shot": 0.0,
-     "Rapid Recuperation": 0.0,
-     "Scatter Shot": 0.0,
-     "Sniper Shot": 0.0,
-     "Savage Strikes": 0.0,
-     "Clever Traps": 0.0
+     "Rapid Recuperation": 0.0
     },
     "top_pairs": [
      {
       "pair": "Ranged Weapon Specialization + Surefooted",
-      "gain": 0.0231,
-      "interaction": 0.0022
-     },
-     {
-      "pair": "Mortal Shots + Surefooted",
-      "gain": 0.0177,
-      "interaction": 0.0013
+      "gain": 0.0323,
+      "interaction": 0.0028
      },
      {
       "pair": "Surefooted + Intimidation",
-      "gain": 0.0174,
-      "interaction": 0.0,
+      "gain": 0.0238,
+      "interaction": 0.0009,
       "kind": "swap"
      },
      {
+      "pair": "Barrage + Surefooted",
+      "gain": 0.0232,
+      "interaction": -0.001
+     },
+     {
+      "pair": "Barrage + Ranged Weapon Specialization",
+      "gain": 0.0225,
+      "interaction": 0.0048
+     },
+     {
+      "pair": "Mortal Shots + Surefooted",
+      "gain": 0.0219,
+      "interaction": -0.0032
+     },
+     {
+      "pair": "Rapid Killing + Surefooted",
+      "gain": 0.0213,
+      "interaction": 0.0025
+     },
+     {
+      "pair": "Mortal Shots + Ranged Weapon Specialization",
+      "gain": 0.0209,
+      "interaction": 0.0023
+     },
+     {
+      "pair": "Surefooted + Resourcefulness",
+      "gain": 0.0188,
+      "interaction": -0.0019
+     },
+     {
       "pair": "Summon Hawk + Surefooted",
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      {
       "pair": "Improved Concussive Shot + Surefooted",
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      {
       "pair": "Improved Arcane Shot + Surefooted",
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      {
       "pair": "Rapid Recuperation + Surefooted",
-      "gain": 0.0155,
-      "interaction": -0.0
-     },
-     {
-      "pair": "Scatter Shot + Surefooted",
-      "gain": 0.0155,
-      "interaction": -0.0
-     },
-     {
-      "pair": "Sniper Shot + Surefooted",
-      "gain": 0.0155,
-      "interaction": -0.0
-     },
-     {
-      "pair": "Savage Strikes + Surefooted",
-      "gain": 0.0155,
-      "interaction": -0.0
-     },
-     {
-      "pair": "Clever Traps + Surefooted",
-      "gain": 0.0155,
-      "interaction": -0.0
-     },
-     {
-      "pair": "Surefooted + Survival Tactics",
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      }
     ],
     "top_interactions": [
      {
       "pair": "Lone Wolf + Bestial Wrath",
-      "gain": -0.9698,
-      "interaction": 0.5542,
+      "gain": -0.9722,
+      "interaction": 0.5532,
       "kind": "swap"
      },
      {
       "pair": "Lone Wolf + Unleashed Fury",
-      "gain": -0.5632,
-      "interaction": 0.4498,
+      "gain": -0.6186,
+      "interaction": 0.3906,
       "kind": "swap"
      },
      {
       "pair": "Lone Wolf + Ferocity",
-      "gain": -0.5632,
-      "interaction": 0.4369,
-      "kind": "swap"
-     },
-     {
-      "pair": "Lone Wolf + Frenzy",
-      "gain": -0.5632,
-      "interaction": 0.4318,
+      "gain": -0.6186,
+      "interaction": 0.3809,
       "kind": "swap"
      },
      {
       "pair": "Lone Wolf + Bestial Discipline",
-      "gain": -0.5677,
-      "interaction": 0.4316,
+      "gain": -0.6187,
+      "interaction": 0.3789,
+      "kind": "swap"
+     },
+     {
+      "pair": "Lone Wolf + Frenzy",
+      "gain": -0.6186,
+      "interaction": 0.3751,
       "kind": "swap"
      },
      {
       "pair": "Lone Wolf + Focused Fire",
-      "gain": -0.5632,
-      "interaction": 0.4214,
+      "gain": -0.6186,
+      "interaction": 0.3628,
       "kind": "swap"
      },
      {
       "pair": "Lone Wolf + Deadly Aspects",
-      "gain": -0.5658,
-      "interaction": 0.4194,
+      "gain": -0.6169,
+      "interaction": 0.3626,
       "kind": "swap"
      },
      {
       "pair": "Rapid Recuperation + Bestial Discipline",
-      "gain": -0.0091,
-      "interaction": 0.0204,
+      "gain": -0.0049,
+      "interaction": 0.0205,
       "kind": "swap"
      },
      {
       "pair": "Lone Wolf + Improved Tracking",
-      "gain": -0.9716,
-      "interaction": 0.0139,
-      "kind": "swap"
-     },
-     {
-      "pair": "Ranged Weapon Specialization + Unleashed Fury",
-      "gain": -0.027,
+      "gain": -0.9741,
       "interaction": 0.0108,
       "kind": "swap"
      },
      {
-      "pair": "Mortal Shots + Unleashed Fury",
-      "gain": -0.0316,
-      "interaction": 0.0107,
+      "pair": "Resourcefulness + Bestial Discipline",
+      "gain": -0.0177,
+      "interaction": 0.005,
       "kind": "swap"
      },
      {
-      "pair": "Ranged Weapon Specialization + Improved Tracking",
-      "gain": -0.0008,
-      "interaction": 0.0095,
+      "pair": "Barrage + Ranged Weapon Specialization",
+      "gain": 0.0225,
+      "interaction": 0.0048
+     },
+     {
+      "pair": "Rapid Killing + Ferocity",
+      "gain": -0.022,
+      "interaction": 0.0045,
       "kind": "swap"
      }
     ],
     "leads": [],
-    "base_kills_per_hour": 150.06,
+    "base_kills_per_hour": 150.72,
     "winner_allocation": {
      "Beast Mastery": [
       [
@@ -1046,59 +1045,59 @@
     "singles_all": {
      "Summon Hawk": 0.0,
      "Improved Concussive Shot": 0.0,
-     "Rapid Killing": -0.0025,
+     "Rapid Killing": 0.0008,
      "Improved Arcane Shot": 0.0,
-     "Lone Wolf": -0.9698,
-     "Mortal Shots": 0.0009,
+     "Lone Wolf": -0.9722,
+     "Mortal Shots": 0.0071,
      "Rapid Recuperation": 0.0,
-     "Barrage": -0.0015,
+     "Barrage": 0.0062,
      "Scatter Shot": 0.0,
-     "Ranged Weapon Specialization": 0.0054,
+     "Ranged Weapon Specialization": 0.0115,
      "Sniper Shot": 0.0,
-     "Savage Strikes": 0.0,
+     "Savage Strikes": 0.0001,
      "Clever Traps": 0.0,
-     "Surefooted": 0.0155,
+     "Surefooted": 0.018,
      "Survival Tactics": 0.0,
      "Predator's Edge": 0.0,
      "Counterattack": 0.0,
-     "Resourcefulness": -0.0023,
+     "Resourcefulness": 0.0027,
      "Expose Prey": 0.0,
      "Survivalist's Discipline": 0.0,
      "Strider Kick": 0.0,
      "Lacerating Strikes": 0.0,
-     "-Deadly Aspects": -0.0154,
-     "Deadly Aspects -1": -0.0084,
-     "Deadly Aspects -2": -0.0097,
-     "-Focused Fire": -0.0148,
-     "Focused Fire -1": -0.0083,
-     "-Unleashed Fury": -0.0432,
-     "Unleashed Fury -1": -0.0115,
-     "Unleashed Fury -2": -0.0213,
-     "-Ferocity": -0.0303,
-     "Ferocity -1": -0.007,
-     "Ferocity -2": -0.0103,
-     "-Intimidation": 0.0019,
-     "-Bestial Discipline": -0.0295,
-     "Bestial Discipline -1": -0.0242,
-     "-Frenzy": -0.0252,
-     "Frenzy -1": -0.0075,
-     "Frenzy -2": -0.0099,
-     "-Bestial Wrath": -0.5542,
-     "-Lethal Attacks": -0.0279,
-     "Lethal Attacks -1": -0.0068,
-     "Lethal Attacks -2": -0.0128,
-     "-Improved Stings": -0.0183,
-     "Improved Stings -1": -0.0082,
-     "Improved Stings -2": -0.0163,
-     "-Efficiency": -0.0294,
-     "Efficiency -1": -0.0092,
-     "Efficiency -2": -0.016,
-     "-Careful Aim": -0.0091,
-     "Careful Aim -1": -0.0076,
-     "-Trueshot Aura": -0.0193,
-     "-Improved Tracking": -0.0157,
-     "Improved Tracking -1": -0.0081,
-     "Improved Tracking -2": -0.012
+     "-Deadly Aspects": -0.0073,
+     "Deadly Aspects -1": 0.0,
+     "Deadly Aspects -2": -0.0014,
+     "-Focused Fire": -0.0092,
+     "Focused Fire -1": -0.006,
+     "-Unleashed Fury": -0.037,
+     "Unleashed Fury -1": -0.0084,
+     "Unleashed Fury -2": -0.013,
+     "-Ferocity": -0.0273,
+     "Ferocity -1": -0.0017,
+     "Ferocity -2": -0.0067,
+     "-Intimidation": 0.0049,
+     "-Bestial Discipline": -0.0254,
+     "Bestial Discipline -1": -0.008,
+     "-Frenzy": -0.0215,
+     "Frenzy -1": -0.0016,
+     "Frenzy -2": -0.0044,
+     "-Bestial Wrath": -0.5532,
+     "-Lethal Attacks": -0.0183,
+     "Lethal Attacks -1": -0.0044,
+     "Lethal Attacks -2": -0.0117,
+     "-Improved Stings": -0.0135,
+     "Improved Stings -1": -0.004,
+     "Improved Stings -2": -0.0103,
+     "-Efficiency": -0.0217,
+     "Efficiency -1": -0.0048,
+     "Efficiency -2": -0.0041,
+     "-Careful Aim": -0.0075,
+     "Careful Aim -1": -0.004,
+     "-Trueshot Aura": -0.0126,
+     "-Improved Tracking": -0.0127,
+     "Improved Tracking -1": -0.0024,
+     "Improved Tracking -2": -0.0055
     },
     "pairs_all": {
      "Summon Hawk + Improved Concussive Shot": {
@@ -1106,27 +1105,27 @@
       "interaction": 0.0
      },
      "Summon Hawk + Rapid Killing": {
-      "gain": -0.0025,
-      "interaction": 0.0
+      "gain": 0.0008,
+      "interaction": -0.0
      },
      "Summon Hawk + Improved Arcane Shot": {
       "gain": 0.0,
       "interaction": 0.0
      },
      "Summon Hawk + Lone Wolf": {
-      "gain": -0.9698,
+      "gain": -0.9722,
       "interaction": -0.0
      },
      "Summon Hawk + Mortal Shots": {
-      "gain": 0.0009,
-      "interaction": 0.0
+      "gain": 0.0071,
+      "interaction": -0.0
      },
      "Summon Hawk + Rapid Recuperation": {
       "gain": 0.0,
       "interaction": 0.0
      },
      "Summon Hawk + Barrage": {
-      "gain": -0.0015,
+      "gain": 0.0062,
       "interaction": -0.0
      },
      "Summon Hawk + Scatter Shot": {
@@ -1134,7 +1133,7 @@
       "interaction": 0.0
      },
      "Summon Hawk + Ranged Weapon Specialization": {
-      "gain": 0.0054,
+      "gain": 0.0115,
       "interaction": 0.0
      },
      "Summon Hawk + Sniper Shot": {
@@ -1142,15 +1141,15 @@
       "interaction": 0.0
      },
      "Summon Hawk + Savage Strikes": {
-      "gain": 0.0,
-      "interaction": 0.0
+      "gain": 0.0001,
+      "interaction": -0.0
      },
      "Summon Hawk + Clever Traps": {
       "gain": 0.0,
       "interaction": 0.0
      },
      "Summon Hawk + Surefooted": {
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      "Summon Hawk + Survival Tactics": {
@@ -1166,8 +1165,8 @@
       "interaction": 0.0
      },
      "Summon Hawk + Resourcefulness": {
-      "gain": -0.0023,
-      "interaction": 0.0
+      "gain": 0.0027,
+      "interaction": -0.0
      },
      "Summon Hawk + Expose Prey": {
       "gain": 0.0,
@@ -1186,27 +1185,27 @@
       "interaction": 0.0
      },
      "Improved Concussive Shot + Rapid Killing": {
-      "gain": -0.0025,
-      "interaction": 0.0
+      "gain": 0.0008,
+      "interaction": -0.0
      },
      "Improved Concussive Shot + Improved Arcane Shot": {
       "gain": 0.0,
       "interaction": 0.0
      },
      "Improved Concussive Shot + Lone Wolf": {
-      "gain": -0.9698,
+      "gain": -0.9722,
       "interaction": -0.0
      },
      "Improved Concussive Shot + Mortal Shots": {
-      "gain": 0.0009,
-      "interaction": 0.0
+      "gain": 0.0071,
+      "interaction": -0.0
      },
      "Improved Concussive Shot + Rapid Recuperation": {
       "gain": 0.0,
       "interaction": 0.0
      },
      "Improved Concussive Shot + Barrage": {
-      "gain": -0.0015,
+      "gain": 0.0062,
       "interaction": -0.0
      },
      "Improved Concussive Shot + Scatter Shot": {
@@ -1214,7 +1213,7 @@
       "interaction": 0.0
      },
      "Improved Concussive Shot + Ranged Weapon Specialization": {
-      "gain": 0.0054,
+      "gain": 0.0115,
       "interaction": 0.0
      },
      "Improved Concussive Shot + Sniper Shot": {
@@ -1222,15 +1221,15 @@
       "interaction": 0.0
      },
      "Improved Concussive Shot + Savage Strikes": {
-      "gain": 0.0,
-      "interaction": 0.0
+      "gain": 0.0001,
+      "interaction": -0.0
      },
      "Improved Concussive Shot + Clever Traps": {
       "gain": 0.0,
       "interaction": 0.0
      },
      "Improved Concussive Shot + Surefooted": {
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      "Improved Concussive Shot + Survival Tactics": {
@@ -1246,8 +1245,8 @@
       "interaction": 0.0
      },
      "Improved Concussive Shot + Resourcefulness": {
-      "gain": -0.0023,
-      "interaction": 0.0
+      "gain": 0.0027,
+      "interaction": -0.0
      },
      "Improved Concussive Shot + Expose Prey": {
       "gain": 0.0,
@@ -1266,95 +1265,95 @@
       "interaction": 0.0
      },
      "Rapid Killing + Improved Arcane Shot": {
-      "gain": -0.0025,
-      "interaction": 0.0
+      "gain": 0.0008,
+      "interaction": -0.0
      },
      "Rapid Killing + Lone Wolf": {
-      "gain": -0.9694,
-      "interaction": 0.0029
+      "gain": -0.9722,
+      "interaction": -0.0008
      },
      "Rapid Killing + Mortal Shots": {
-      "gain": -0.0016,
-      "interaction": 0.0
+      "gain": 0.0098,
+      "interaction": 0.0019
      },
      "Rapid Killing + Rapid Recuperation": {
-      "gain": -0.0025,
-      "interaction": 0.0
+      "gain": 0.0008,
+      "interaction": -0.0
      },
      "Rapid Killing + Barrage": {
-      "gain": 0.0009,
-      "interaction": 0.0049
+      "gain": 0.0095,
+      "interaction": 0.0025
      },
      "Rapid Killing + Scatter Shot": {
-      "gain": -0.0025,
-      "interaction": 0.0
+      "gain": 0.0008,
+      "interaction": -0.0
      },
      "Rapid Killing + Ranged Weapon Specialization": {
-      "gain": 0.0031,
-      "interaction": 0.0002
+      "gain": 0.0137,
+      "interaction": 0.0014
      },
      "Rapid Killing + Sniper Shot": {
-      "gain": -0.0025,
-      "interaction": 0.0
+      "gain": 0.0008,
+      "interaction": -0.0
      },
      "Rapid Killing + Savage Strikes": {
-      "gain": -0.0025,
-      "interaction": 0.0
+      "gain": 0.0008,
+      "interaction": -0.0001
      },
      "Rapid Killing + Clever Traps": {
-      "gain": -0.0025,
-      "interaction": 0.0
+      "gain": 0.0008,
+      "interaction": -0.0
      },
      "Rapid Killing + Surefooted": {
-      "gain": 0.0109,
-      "interaction": -0.0021
+      "gain": 0.0213,
+      "interaction": 0.0025
      },
      "Rapid Killing + Survival Tactics": {
-      "gain": -0.0025,
-      "interaction": 0.0
+      "gain": 0.0008,
+      "interaction": -0.0
      },
      "Rapid Killing + Predator's Edge": {
-      "gain": -0.0025,
-      "interaction": 0.0
+      "gain": 0.0008,
+      "interaction": -0.0
      },
      "Rapid Killing + Counterattack": {
-      "gain": -0.0025,
-      "interaction": 0.0
+      "gain": 0.0008,
+      "interaction": -0.0
      },
      "Rapid Killing + Resourcefulness": {
-      "gain": -0.0045,
-      "interaction": 0.0003
+      "gain": 0.0008,
+      "interaction": -0.0027
      },
      "Rapid Killing + Expose Prey": {
-      "gain": -0.0025,
-      "interaction": 0.0
+      "gain": 0.0008,
+      "interaction": -0.0
      },
      "Rapid Killing + Survivalist's Discipline": {
-      "gain": -0.0025,
-      "interaction": 0.0
+      "gain": 0.0008,
+      "interaction": -0.0
      },
      "Rapid Killing + Strider Kick": {
-      "gain": -0.0025,
-      "interaction": 0.0
+      "gain": 0.0008,
+      "interaction": -0.0
      },
      "Rapid Killing + Lacerating Strikes": {
-      "gain": -0.0025,
-      "interaction": 0.0
+      "gain": 0.0008,
+      "interaction": -0.0
      },
      "Improved Arcane Shot + Lone Wolf": {
-      "gain": -0.9698,
+      "gain": -0.9722,
       "interaction": -0.0
      },
      "Improved Arcane Shot + Mortal Shots": {
-      "gain": 0.0009,
-      "interaction": 0.0
+      "gain": 0.0071,
+      "interaction": -0.0
      },
      "Improved Arcane Shot + Rapid Recuperation": {
       "gain": 0.0,
       "interaction": 0.0
      },
      "Improved Arcane Shot + Barrage": {
-      "gain": -0.0015,
+      "gain": 0.0062,
       "interaction": -0.0
      },
      "Improved Arcane Shot + Scatter Shot": {
@@ -1362,7 +1361,7 @@
       "interaction": 0.0
      },
      "Improved Arcane Shot + Ranged Weapon Specialization": {
-      "gain": 0.0054,
+      "gain": 0.0115,
       "interaction": 0.0
      },
      "Improved Arcane Shot + Sniper Shot": {
@@ -1370,15 +1369,15 @@
       "interaction": 0.0
      },
      "Improved Arcane Shot + Savage Strikes": {
-      "gain": 0.0,
-      "interaction": 0.0
+      "gain": 0.0001,
+      "interaction": -0.0
      },
      "Improved Arcane Shot + Clever Traps": {
       "gain": 0.0,
       "interaction": 0.0
      },
      "Improved Arcane Shot + Surefooted": {
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      "Improved Arcane Shot + Survival Tactics": {
@@ -1394,8 +1393,8 @@
       "interaction": 0.0
      },
      "Improved Arcane Shot + Resourcefulness": {
-      "gain": -0.0023,
-      "interaction": 0.0
+      "gain": 0.0027,
+      "interaction": -0.0
      },
      "Improved Arcane Shot + Expose Prey": {
       "gain": 0.0,
@@ -1414,139 +1413,139 @@
       "interaction": 0.0
      },
      "Lone Wolf + Mortal Shots": {
-      "gain": -0.9691,
-      "interaction": -0.0002
+      "gain": -0.972,
+      "interaction": -0.0069
      },
      "Lone Wolf + Rapid Recuperation": {
-      "gain": -0.9698,
+      "gain": -0.9722,
       "interaction": -0.0
      },
      "Lone Wolf + Barrage": {
-      "gain": -0.9689,
-      "interaction": 0.0024
+      "gain": -0.9715,
+      "interaction": -0.0055
      },
      "Lone Wolf + Scatter Shot": {
-      "gain": -0.9698,
+      "gain": -0.9722,
       "interaction": -0.0
      },
      "Lone Wolf + Ranged Weapon Specialization": {
-      "gain": -0.9685,
-      "interaction": -0.0041
+      "gain": -0.9711,
+      "interaction": -0.0104
      },
      "Lone Wolf + Sniper Shot": {
-      "gain": -0.9698,
+      "gain": -0.9722,
       "interaction": -0.0
      },
      "Lone Wolf + Savage Strikes": {
-      "gain": -0.9691,
-      "interaction": 0.0007
+      "gain": -0.9718,
+      "interaction": 0.0003
      },
      "Lone Wolf + Clever Traps": {
-      "gain": -0.9698,
+      "gain": -0.9722,
       "interaction": -0.0
      },
      "Lone Wolf + Surefooted": {
-      "gain": -0.9683,
-      "interaction": -0.014
+      "gain": -0.9707,
+      "interaction": -0.0165
      },
      "Lone Wolf + Survival Tactics": {
-      "gain": -0.9698,
+      "gain": -0.9722,
       "interaction": -0.0
      },
      "Lone Wolf + Predator's Edge": {
-      "gain": -0.9695,
-      "interaction": 0.0003
+      "gain": -0.972,
+      "interaction": 0.0002
      },
      "Lone Wolf + Counterattack": {
-      "gain": -0.9698,
+      "gain": -0.9722,
       "interaction": -0.0
      },
      "Lone Wolf + Resourcefulness": {
-      "gain": -0.9694,
-      "interaction": 0.0027
+      "gain": -0.9721,
+      "interaction": -0.0026
      },
      "Lone Wolf + Expose Prey": {
-      "gain": -0.9698,
+      "gain": -0.9722,
       "interaction": -0.0
      },
      "Lone Wolf + Survivalist's Discipline": {
-      "gain": -0.9698,
+      "gain": -0.9722,
       "interaction": -0.0
      },
      "Lone Wolf + Strider Kick": {
-      "gain": -0.9698,
+      "gain": -0.9722,
       "interaction": -0.0
      },
      "Lone Wolf + Lacerating Strikes": {
-      "gain": -0.9698,
+      "gain": -0.9722,
       "interaction": -0.0
      },
      "Mortal Shots + Rapid Recuperation": {
-      "gain": 0.0009,
-      "interaction": 0.0
+      "gain": 0.0071,
+      "interaction": -0.0
      },
      "Mortal Shots + Barrage": {
-      "gain": 0.0047,
-      "interaction": 0.0053
+      "gain": 0.0121,
+      "interaction": -0.0012
      },
      "Mortal Shots + Scatter Shot": {
-      "gain": 0.0009,
-      "interaction": 0.0
+      "gain": 0.0071,
+      "interaction": -0.0
      },
      "Mortal Shots + Ranged Weapon Specialization": {
-      "gain": 0.0098,
-      "interaction": 0.0035
+      "gain": 0.0209,
+      "interaction": 0.0023
      },
      "Mortal Shots + Sniper Shot": {
-      "gain": 0.0009,
-      "interaction": 0.0
+      "gain": 0.0071,
+      "interaction": -0.0
      },
      "Mortal Shots + Savage Strikes": {
-      "gain": 0.0009,
-      "interaction": 0.0
+      "gain": 0.0071,
+      "interaction": -0.0001
      },
      "Mortal Shots + Clever Traps": {
-      "gain": 0.0009,
-      "interaction": 0.0
+      "gain": 0.0071,
+      "interaction": -0.0
      },
      "Mortal Shots + Surefooted": {
-      "gain": 0.0177,
-      "interaction": 0.0013
+      "gain": 0.0219,
+      "interaction": -0.0032
      },
      "Mortal Shots + Survival Tactics": {
-      "gain": 0.0009,
-      "interaction": 0.0
+      "gain": 0.0071,
+      "interaction": -0.0
      },
      "Mortal Shots + Predator's Edge": {
-      "gain": 0.0009,
+      "gain": 0.0071,
       "interaction": 0.0
      },
      "Mortal Shots + Counterattack": {
-      "gain": 0.0009,
-      "interaction": 0.0
+      "gain": 0.0071,
+      "interaction": -0.0
      },
      "Mortal Shots + Resourcefulness": {
-      "gain": 0.0033,
-      "interaction": 0.0047
+      "gain": 0.0093,
+      "interaction": -0.0005
      },
      "Mortal Shots + Expose Prey": {
-      "gain": 0.0009,
-      "interaction": 0.0
+      "gain": 0.0071,
+      "interaction": -0.0
      },
      "Mortal Shots + Survivalist's Discipline": {
-      "gain": 0.0009,
-      "interaction": 0.0
+      "gain": 0.0071,
+      "interaction": -0.0
      },
      "Mortal Shots + Strider Kick": {
-      "gain": 0.0009,
-      "interaction": 0.0
+      "gain": 0.0071,
+      "interaction": -0.0
      },
      "Mortal Shots + Lacerating Strikes": {
-      "gain": 0.0009,
-      "interaction": 0.0
+      "gain": 0.0071,
+      "interaction": -0.0
      },
      "Rapid Recuperation + Barrage": {
-      "gain": -0.0015,
+      "gain": 0.0062,
       "interaction": -0.0
      },
      "Rapid Recuperation + Scatter Shot": {
@@ -1554,7 +1553,7 @@
       "interaction": 0.0
      },
      "Rapid Recuperation + Ranged Weapon Specialization": {
-      "gain": 0.0054,
+      "gain": 0.0115,
       "interaction": 0.0
      },
      "Rapid Recuperation + Sniper Shot": {
@@ -1562,15 +1561,15 @@
       "interaction": 0.0
      },
      "Rapid Recuperation + Savage Strikes": {
-      "gain": 0.0,
-      "interaction": 0.0
+      "gain": 0.0001,
+      "interaction": -0.0
      },
      "Rapid Recuperation + Clever Traps": {
       "gain": 0.0,
       "interaction": 0.0
      },
      "Rapid Recuperation + Surefooted": {
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      "Rapid Recuperation + Survival Tactics": {
@@ -1586,8 +1585,8 @@
       "interaction": 0.0
      },
      "Rapid Recuperation + Resourcefulness": {
-      "gain": -0.0023,
-      "interaction": 0.0
+      "gain": 0.0027,
+      "interaction": -0.0
      },
      "Rapid Recuperation + Expose Prey": {
       "gain": 0.0,
@@ -1606,63 +1605,63 @@
       "interaction": 0.0
      },
      "Barrage + Scatter Shot": {
-      "gain": -0.0015,
+      "gain": 0.0062,
       "interaction": -0.0
      },
      "Barrage + Ranged Weapon Specialization": {
-      "gain": 0.0121,
-      "interaction": 0.0082
+      "gain": 0.0225,
+      "interaction": 0.0048
      },
      "Barrage + Sniper Shot": {
-      "gain": -0.0015,
+      "gain": 0.0062,
       "interaction": -0.0
      },
      "Barrage + Savage Strikes": {
-      "gain": -0.0015,
-      "interaction": -0.0
+      "gain": 0.0075,
+      "interaction": 0.0012
      },
      "Barrage + Clever Traps": {
-      "gain": -0.0015,
+      "gain": 0.0062,
       "interaction": -0.0
      },
      "Barrage + Surefooted": {
-      "gain": 0.0144,
-      "interaction": 0.0004
+      "gain": 0.0232,
+      "interaction": -0.001
      },
      "Barrage + Survival Tactics": {
-      "gain": -0.0015,
+      "gain": 0.0062,
       "interaction": -0.0
      },
      "Barrage + Predator's Edge": {
-      "gain": -0.0017,
-      "interaction": -0.0002
+      "gain": 0.0072,
+      "interaction": 0.001
      },
      "Barrage + Counterattack": {
-      "gain": -0.0015,
+      "gain": 0.0062,
       "interaction": -0.0
      },
      "Barrage + Resourcefulness": {
-      "gain": -0.0011,
-      "interaction": 0.0027
+      "gain": 0.0071,
+      "interaction": -0.0018
      },
      "Barrage + Expose Prey": {
-      "gain": -0.0015,
+      "gain": 0.0062,
       "interaction": -0.0
      },
      "Barrage + Survivalist's Discipline": {
-      "gain": -0.0015,
+      "gain": 0.0062,
       "interaction": -0.0
      },
      "Barrage + Strider Kick": {
-      "gain": -0.0015,
+      "gain": 0.0062,
       "interaction": -0.0
      },
      "Barrage + Lacerating Strikes": {
-      "gain": -0.0015,
+      "gain": 0.0062,
       "interaction": -0.0
      },
      "Scatter Shot + Ranged Weapon Specialization": {
-      "gain": 0.0054,
+      "gain": 0.0115,
       "interaction": 0.0
      },
      "Scatter Shot + Sniper Shot": {
@@ -1670,15 +1669,15 @@
       "interaction": 0.0
      },
      "Scatter Shot + Savage Strikes": {
-      "gain": 0.0,
-      "interaction": 0.0
+      "gain": 0.0001,
+      "interaction": -0.0
      },
      "Scatter Shot + Clever Traps": {
       "gain": 0.0,
       "interaction": 0.0
      },
      "Scatter Shot + Surefooted": {
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      "Scatter Shot + Survival Tactics": {
@@ -1694,8 +1693,8 @@
       "interaction": 0.0
      },
      "Scatter Shot + Resourcefulness": {
-      "gain": -0.0023,
-      "interaction": 0.0
+      "gain": 0.0027,
+      "interaction": -0.0
      },
      "Scatter Shot + Expose Prey": {
       "gain": 0.0,
@@ -1714,63 +1713,63 @@
       "interaction": 0.0
      },
      "Ranged Weapon Specialization + Sniper Shot": {
-      "gain": 0.0054,
+      "gain": 0.0115,
       "interaction": 0.0
      },
      "Ranged Weapon Specialization + Savage Strikes": {
-      "gain": 0.0073,
-      "interaction": 0.0019
+      "gain": 0.0107,
+      "interaction": -0.0009
      },
      "Ranged Weapon Specialization + Clever Traps": {
-      "gain": 0.0054,
+      "gain": 0.0115,
       "interaction": 0.0
      },
      "Ranged Weapon Specialization + Surefooted": {
-      "gain": 0.0231,
-      "interaction": 0.0022
+      "gain": 0.0323,
+      "interaction": 0.0028
      },
      "Ranged Weapon Specialization + Survival Tactics": {
-      "gain": 0.0054,
+      "gain": 0.0115,
       "interaction": 0.0
      },
      "Ranged Weapon Specialization + Predator's Edge": {
-      "gain": 0.0057,
-      "interaction": 0.0003
+      "gain": 0.0115,
+      "interaction": 0.0
      },
      "Ranged Weapon Specialization + Counterattack": {
-      "gain": 0.0054,
+      "gain": 0.0115,
       "interaction": 0.0
      },
      "Ranged Weapon Specialization + Resourcefulness": {
-      "gain": 0.0038,
-      "interaction": 0.0007
+      "gain": 0.014,
+      "interaction": -0.0002
      },
      "Ranged Weapon Specialization + Expose Prey": {
-      "gain": 0.0054,
+      "gain": 0.0115,
       "interaction": 0.0
      },
      "Ranged Weapon Specialization + Survivalist's Discipline": {
-      "gain": 0.0054,
+      "gain": 0.0115,
       "interaction": 0.0
      },
      "Ranged Weapon Specialization + Strider Kick": {
-      "gain": 0.0054,
+      "gain": 0.0115,
       "interaction": 0.0
      },
      "Ranged Weapon Specialization + Lacerating Strikes": {
-      "gain": 0.0054,
+      "gain": 0.0115,
       "interaction": 0.0
      },
      "Sniper Shot + Savage Strikes": {
-      "gain": 0.0,
-      "interaction": 0.0
+      "gain": 0.0001,
+      "interaction": -0.0
      },
      "Sniper Shot + Clever Traps": {
       "gain": 0.0,
       "interaction": 0.0
      },
      "Sniper Shot + Surefooted": {
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      "Sniper Shot + Survival Tactics": {
@@ -1786,8 +1785,8 @@
       "interaction": 0.0
      },
      "Sniper Shot + Resourcefulness": {
-      "gain": -0.0023,
-      "interaction": 0.0
+      "gain": 0.0027,
+      "interaction": -0.0
      },
      "Sniper Shot + Expose Prey": {
       "gain": 0.0,
@@ -1806,47 +1805,47 @@
       "interaction": 0.0
      },
      "Savage Strikes + Clever Traps": {
-      "gain": 0.0,
-      "interaction": 0.0
-     },
-     "Savage Strikes + Surefooted": {
-      "gain": 0.0155,
+      "gain": 0.0001,
       "interaction": -0.0
      },
+     "Savage Strikes + Surefooted": {
+      "gain": 0.018,
+      "interaction": -0.0001
+     },
      "Savage Strikes + Survival Tactics": {
-      "gain": 0.0,
-      "interaction": 0.0
+      "gain": 0.0001,
+      "interaction": -0.0
      },
      "Savage Strikes + Predator's Edge": {
-      "gain": 0.0,
+      "gain": 0.0001,
       "interaction": 0.0
      },
      "Savage Strikes + Counterattack": {
-      "gain": 0.0,
-      "interaction": 0.0
+      "gain": 0.0001,
+      "interaction": -0.0
      },
      "Savage Strikes + Resourcefulness": {
-      "gain": -0.0023,
-      "interaction": 0.0
+      "gain": 0.0026,
+      "interaction": -0.0002
      },
      "Savage Strikes + Expose Prey": {
-      "gain": 0.0,
-      "interaction": 0.0
+      "gain": 0.0001,
+      "interaction": -0.0
      },
      "Savage Strikes + Survivalist's Discipline": {
-      "gain": 0.0,
-      "interaction": 0.0
+      "gain": 0.0001,
+      "interaction": -0.0
      },
      "Savage Strikes + Strider Kick": {
-      "gain": 0.0,
-      "interaction": 0.0
+      "gain": 0.0001,
+      "interaction": -0.0
      },
      "Savage Strikes + Lacerating Strikes": {
-      "gain": 0.0,
-      "interaction": 0.0
+      "gain": 0.0001,
+      "interaction": -0.0
      },
      "Clever Traps + Surefooted": {
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      "Clever Traps + Survival Tactics": {
@@ -1862,8 +1861,8 @@
       "interaction": 0.0
      },
      "Clever Traps + Resourcefulness": {
-      "gain": -0.0023,
-      "interaction": 0.0
+      "gain": 0.0027,
+      "interaction": -0.0
      },
      "Clever Traps + Expose Prey": {
       "gain": 0.0,
@@ -1882,35 +1881,35 @@
       "interaction": 0.0
      },
      "Surefooted + Survival Tactics": {
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      "Surefooted + Predator's Edge": {
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      "Surefooted + Counterattack": {
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      "Surefooted + Resourcefulness": {
-      "gain": 0.0133,
-      "interaction": 0.0001
+      "gain": 0.0188,
+      "interaction": -0.0019
      },
      "Surefooted + Expose Prey": {
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      "Surefooted + Survivalist's Discipline": {
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      "Surefooted + Strider Kick": {
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      "Surefooted + Lacerating Strikes": {
-      "gain": 0.0155,
+      "gain": 0.018,
       "interaction": -0.0
      },
      "Survival Tactics + Predator's Edge": {
@@ -1922,8 +1921,8 @@
       "interaction": 0.0
      },
      "Survival Tactics + Resourcefulness": {
-      "gain": -0.0023,
-      "interaction": 0.0
+      "gain": 0.0027,
+      "interaction": -0.0
      },
      "Survival Tactics + Expose Prey": {
       "gain": 0.0,
@@ -1946,8 +1945,8 @@
       "interaction": 0.0
      },
      "Predator's Edge + Resourcefulness": {
-      "gain": -0.0022,
-      "interaction": 0.0001
+      "gain": 0.0027,
+      "interaction": -0.0
      },
      "Predator's Edge + Expose Prey": {
       "gain": 0.0,
@@ -1966,8 +1965,8 @@
       "interaction": 0.0
      },
      "Counterattack + Resourcefulness": {
-      "gain": -0.0023,
-      "interaction": 0.0
+      "gain": 0.0027,
+      "interaction": -0.0
      },
      "Counterattack + Expose Prey": {
       "gain": 0.0,
@@ -1986,20 +1985,20 @@
       "interaction": 0.0
      },
      "Resourcefulness + Expose Prey": {
-      "gain": -0.0023,
-      "interaction": 0.0
+      "gain": 0.0027,
+      "interaction": -0.0
      },
      "Resourcefulness + Survivalist's Discipline": {
-      "gain": -0.0023,
-      "interaction": 0.0
+      "gain": 0.0027,
+      "interaction": -0.0
      },
      "Resourcefulness + Strider Kick": {
-      "gain": -0.0023,
-      "interaction": 0.0
+      "gain": 0.0027,
+      "interaction": -0.0
      },
      "Resourcefulness + Lacerating Strikes": {
-      "gain": -0.0023,
-      "interaction": 0.0
+      "gain": 0.0027,
+      "interaction": -0.0
      },
      "Expose Prey + Survivalist's Discipline": {
       "gain": 0.0,
@@ -2026,1565 +2025,1565 @@
       "interaction": 0.0
      },
      "Summon Hawk + Lethal Attacks": {
-      "gain": -0.0279,
-      "interaction": 0.0,
+      "gain": -0.0183,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Summon Hawk + Improved Stings": {
-      "gain": -0.0183,
-      "interaction": 0.0,
+      "gain": -0.0135,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Summon Hawk + Efficiency": {
-      "gain": -0.0294,
+      "gain": -0.0217,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Summon Hawk + Careful Aim": {
-      "gain": -0.0091,
+      "gain": -0.0075,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Summon Hawk + Trueshot Aura": {
-      "gain": -0.0193,
+      "gain": -0.0126,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Summon Hawk + Improved Tracking": {
-      "gain": -0.0157,
-      "interaction": 0.0,
+      "gain": -0.0127,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Improved Concussive Shot + Deadly Aspects": {
-      "gain": -0.0154,
+      "gain": -0.0073,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Improved Concussive Shot + Focused Fire": {
-      "gain": -0.0148,
+      "gain": -0.0092,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Improved Concussive Shot + Unleashed Fury": {
-      "gain": -0.0432,
+      "gain": -0.037,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Improved Concussive Shot + Ferocity": {
-      "gain": -0.0303,
+      "gain": -0.0273,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Improved Concussive Shot + Intimidation": {
-      "gain": 0.0019,
+      "gain": 0.0049,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Improved Concussive Shot + Bestial Discipline": {
-      "gain": -0.0295,
+      "gain": -0.0254,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Improved Concussive Shot + Frenzy": {
-      "gain": -0.0252,
-      "interaction": -0.0,
+      "gain": -0.0215,
+      "interaction": 0.0,
       "kind": "swap"
      },
      "Improved Concussive Shot + Bestial Wrath": {
-      "gain": -0.5542,
+      "gain": -0.5532,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Improved Concussive Shot + Improved Tracking": {
-      "gain": -0.0157,
-      "interaction": 0.0,
+      "gain": -0.0127,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Rapid Killing + Deadly Aspects": {
-      "gain": -0.0144,
-      "interaction": 0.0035,
+      "gain": -0.0091,
+      "interaction": -0.0026,
       "kind": "swap"
      },
      "Rapid Killing + Focused Fire": {
-      "gain": -0.0156,
-      "interaction": 0.0017,
+      "gain": -0.0073,
+      "interaction": 0.0011,
       "kind": "swap"
      },
      "Rapid Killing + Unleashed Fury": {
-      "gain": -0.0419,
-      "interaction": 0.0038,
+      "gain": -0.0357,
+      "interaction": 0.0005,
       "kind": "swap"
      },
      "Rapid Killing + Ferocity": {
-      "gain": -0.0309,
-      "interaction": 0.0019,
+      "gain": -0.022,
+      "interaction": 0.0045,
       "kind": "swap"
      },
      "Rapid Killing + Intimidation": {
-      "gain": 0.0007,
-      "interaction": 0.0013,
+      "gain": 0.0053,
+      "interaction": -0.0004,
       "kind": "swap"
      },
      "Rapid Killing + Bestial Discipline": {
-      "gain": -0.0319,
-      "interaction": 0.0001,
+      "gain": -0.0213,
+      "interaction": 0.0033,
       "kind": "swap"
      },
      "Rapid Killing + Frenzy": {
-      "gain": -0.0256,
-      "interaction": 0.0021,
+      "gain": -0.0172,
+      "interaction": 0.0035,
       "kind": "swap"
      },
      "Rapid Killing + Bestial Wrath": {
-      "gain": -0.5549,
-      "interaction": 0.0018,
+      "gain": -0.5539,
+      "interaction": -0.0015,
       "kind": "swap"
      },
      "Rapid Killing + Improved Tracking": {
-      "gain": -0.0159,
-      "interaction": 0.0023,
+      "gain": -0.0105,
+      "interaction": 0.0014,
       "kind": "swap"
      },
      "Improved Arcane Shot + Deadly Aspects": {
-      "gain": -0.0154,
+      "gain": -0.0073,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Improved Arcane Shot + Focused Fire": {
-      "gain": -0.0148,
+      "gain": -0.0092,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Improved Arcane Shot + Unleashed Fury": {
-      "gain": -0.0432,
+      "gain": -0.037,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Improved Arcane Shot + Ferocity": {
-      "gain": -0.0303,
+      "gain": -0.0273,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Improved Arcane Shot + Intimidation": {
-      "gain": 0.0019,
+      "gain": 0.0049,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Improved Arcane Shot + Bestial Discipline": {
-      "gain": -0.0295,
+      "gain": -0.0254,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Improved Arcane Shot + Frenzy": {
-      "gain": -0.0252,
-      "interaction": -0.0,
+      "gain": -0.0215,
+      "interaction": 0.0,
       "kind": "swap"
      },
      "Improved Arcane Shot + Bestial Wrath": {
-      "gain": -0.5542,
+      "gain": -0.5532,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Improved Arcane Shot + Improved Tracking": {
-      "gain": -0.0157,
-      "interaction": 0.0,
+      "gain": -0.0127,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Lone Wolf + Deadly Aspects": {
-      "gain": -0.5658,
-      "interaction": 0.4194,
+      "gain": -0.6169,
+      "interaction": 0.3626,
       "kind": "swap"
      },
      "Lone Wolf + Focused Fire": {
-      "gain": -0.5632,
-      "interaction": 0.4214,
+      "gain": -0.6186,
+      "interaction": 0.3628,
       "kind": "swap"
      },
      "Lone Wolf + Unleashed Fury": {
-      "gain": -0.5632,
-      "interaction": 0.4498,
+      "gain": -0.6186,
+      "interaction": 0.3906,
       "kind": "swap"
      },
      "Lone Wolf + Ferocity": {
-      "gain": -0.5632,
-      "interaction": 0.4369,
+      "gain": -0.6186,
+      "interaction": 0.3809,
       "kind": "swap"
      },
      "Lone Wolf + Intimidation": {
-      "gain": -0.9698,
-      "interaction": -0.0019,
+      "gain": -0.9722,
+      "interaction": -0.0049,
       "kind": "swap"
      },
      "Lone Wolf + Bestial Discipline": {
-      "gain": -0.5677,
-      "interaction": 0.4316,
+      "gain": -0.6187,
+      "interaction": 0.3789,
       "kind": "swap"
      },
      "Lone Wolf + Frenzy": {
-      "gain": -0.5632,
-      "interaction": 0.4318,
+      "gain": -0.6186,
+      "interaction": 0.3751,
       "kind": "swap"
      },
      "Lone Wolf + Bestial Wrath": {
-      "gain": -0.9698,
-      "interaction": 0.5542,
+      "gain": -0.9722,
+      "interaction": 0.5532,
       "kind": "swap"
      },
      "Lone Wolf + Improved Tracking": {
-      "gain": -0.9716,
-      "interaction": 0.0139,
+      "gain": -0.9741,
+      "interaction": 0.0108,
       "kind": "swap"
      },
      "Mortal Shots + Deadly Aspects": {
-      "gain": -0.0077,
-      "interaction": 0.0068,
+      "gain": -0.0036,
+      "interaction": -0.0034,
       "kind": "swap"
      },
      "Mortal Shots + Focused Fire": {
-      "gain": -0.0097,
-      "interaction": 0.0042,
+      "gain": -0.0017,
+      "interaction": 0.0004,
       "kind": "swap"
      },
      "Mortal Shots + Unleashed Fury": {
-      "gain": -0.0316,
-      "interaction": 0.0107,
+      "gain": -0.0345,
+      "interaction": -0.0046,
       "kind": "swap"
      },
      "Mortal Shots + Ferocity": {
-      "gain": -0.0259,
-      "interaction": 0.0035,
-      "kind": "swap"
-     },
-     "Mortal Shots + Intimidation": {
-      "gain": 0.0067,
-      "interaction": 0.0039,
-      "kind": "swap"
-     },
-     "Mortal Shots + Bestial Discipline": {
-      "gain": -0.0317,
-      "interaction": -0.0031,
-      "kind": "swap"
-     },
-     "Mortal Shots + Frenzy": {
-      "gain": -0.0218,
-      "interaction": 0.0025,
-      "kind": "swap"
-     },
-     "Mortal Shots + Bestial Wrath": {
-      "gain": -0.5516,
+      "gain": -0.0185,
       "interaction": 0.0017,
       "kind": "swap"
      },
+     "Mortal Shots + Intimidation": {
+      "gain": 0.0106,
+      "interaction": -0.0014,
+      "kind": "swap"
+     },
+     "Mortal Shots + Bestial Discipline": {
+      "gain": -0.0159,
+      "interaction": 0.0024,
+      "kind": "swap"
+     },
+     "Mortal Shots + Frenzy": {
+      "gain": -0.0125,
+      "interaction": 0.0019,
+      "kind": "swap"
+     },
+     "Mortal Shots + Bestial Wrath": {
+      "gain": -0.5543,
+      "interaction": -0.0082,
+      "kind": "swap"
+     },
      "Mortal Shots + Improved Tracking": {
-      "gain": -0.0084,
-      "interaction": 0.0064,
+      "gain": -0.0032,
+      "interaction": 0.0024,
       "kind": "swap"
      },
      "Rapid Recuperation + Deadly Aspects": {
-      "gain": -0.0154,
+      "gain": -0.0073,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Rapid Recuperation + Focused Fire": {
-      "gain": -0.0148,
+      "gain": -0.0092,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Rapid Recuperation + Unleashed Fury": {
-      "gain": -0.0432,
+      "gain": -0.037,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Rapid Recuperation + Ferocity": {
-      "gain": -0.0303,
+      "gain": -0.0273,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Rapid Recuperation + Intimidation": {
-      "gain": 0.0019,
+      "gain": 0.0049,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Rapid Recuperation + Bestial Discipline": {
-      "gain": -0.0091,
-      "interaction": 0.0204,
+      "gain": -0.0049,
+      "interaction": 0.0205,
       "kind": "swap"
      },
      "Rapid Recuperation + Frenzy": {
-      "gain": -0.0252,
-      "interaction": -0.0,
+      "gain": -0.0215,
+      "interaction": 0.0,
       "kind": "swap"
      },
      "Rapid Recuperation + Bestial Wrath": {
-      "gain": -0.5542,
+      "gain": -0.5532,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Rapid Recuperation + Improved Tracking": {
-      "gain": -0.0157,
-      "interaction": 0.0,
+      "gain": -0.0127,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Barrage + Deadly Aspects": {
-      "gain": -0.0125,
-      "interaction": 0.0044,
+      "gain": -0.0051,
+      "interaction": -0.004,
       "kind": "swap"
      },
      "Barrage + Focused Fire": {
-      "gain": -0.013,
-      "interaction": 0.0033,
+      "gain": -0.0065,
+      "interaction": -0.0035,
       "kind": "swap"
      },
      "Barrage + Unleashed Fury": {
-      "gain": -0.0354,
-      "interaction": 0.0093,
+      "gain": -0.0314,
+      "interaction": -0.0006,
       "kind": "swap"
      },
      "Barrage + Ferocity": {
-      "gain": -0.0237,
-      "interaction": 0.0081,
+      "gain": -0.0197,
+      "interaction": 0.0014,
       "kind": "swap"
      },
      "Barrage + Intimidation": {
-      "gain": 0.0041,
-      "interaction": 0.0037,
+      "gain": 0.009,
+      "interaction": -0.0021,
       "kind": "swap"
      },
      "Barrage + Bestial Discipline": {
-      "gain": -0.0347,
-      "interaction": -0.0037,
+      "gain": -0.0246,
+      "interaction": -0.0054,
       "kind": "swap"
      },
      "Barrage + Frenzy": {
-      "gain": -0.0244,
-      "interaction": 0.0023,
+      "gain": -0.0136,
+      "interaction": 0.0017,
       "kind": "swap"
      },
      "Barrage + Bestial Wrath": {
-      "gain": -0.5532,
-      "interaction": 0.0025,
+      "gain": -0.5517,
+      "interaction": -0.0047,
       "kind": "swap"
      },
      "Barrage + Improved Tracking": {
-      "gain": -0.0113,
-      "interaction": 0.0059,
+      "gain": -0.0074,
+      "interaction": -0.0009,
       "kind": "swap"
      },
      "Scatter Shot + Deadly Aspects": {
-      "gain": -0.0154,
+      "gain": -0.0073,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Scatter Shot + Focused Fire": {
-      "gain": -0.0148,
+      "gain": -0.0092,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Scatter Shot + Unleashed Fury": {
-      "gain": -0.0432,
+      "gain": -0.037,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Scatter Shot + Ferocity": {
-      "gain": -0.0303,
+      "gain": -0.0273,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Scatter Shot + Intimidation": {
-      "gain": 0.0019,
+      "gain": 0.0049,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Scatter Shot + Bestial Discipline": {
-      "gain": -0.0295,
+      "gain": -0.0254,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Scatter Shot + Frenzy": {
-      "gain": -0.0252,
-      "interaction": -0.0,
+      "gain": -0.0215,
+      "interaction": 0.0,
       "kind": "swap"
      },
      "Scatter Shot + Bestial Wrath": {
-      "gain": -0.5542,
+      "gain": -0.5532,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Scatter Shot + Improved Tracking": {
-      "gain": -0.0157,
-      "interaction": 0.0,
+      "gain": -0.0127,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Ranged Weapon Specialization + Deadly Aspects": {
-      "gain": -0.0035,
-      "interaction": 0.0065,
+      "gain": 0.0052,
+      "interaction": 0.001,
       "kind": "swap"
      },
      "Ranged Weapon Specialization + Focused Fire": {
-      "gain": -0.0038,
-      "interaction": 0.0056,
-      "kind": "swap"
-     },
-     "Ranged Weapon Specialization + Unleashed Fury": {
-      "gain": -0.027,
-      "interaction": 0.0108,
-      "kind": "swap"
-     },
-     "Ranged Weapon Specialization + Ferocity": {
-      "gain": -0.0211,
-      "interaction": 0.0038,
-      "kind": "swap"
-     },
-     "Ranged Weapon Specialization + Intimidation": {
-      "gain": 0.0111,
-      "interaction": 0.0038,
-      "kind": "swap"
-     },
-     "Ranged Weapon Specialization + Bestial Discipline": {
-      "gain": -0.0225,
-      "interaction": 0.0016,
-      "kind": "swap"
-     },
-     "Ranged Weapon Specialization + Frenzy": {
-      "gain": -0.017,
+      "gain": 0.0051,
       "interaction": 0.0028,
       "kind": "swap"
      },
+     "Ranged Weapon Specialization + Unleashed Fury": {
+      "gain": -0.0224,
+      "interaction": 0.0031,
+      "kind": "swap"
+     },
+     "Ranged Weapon Specialization + Ferocity": {
+      "gain": -0.0156,
+      "interaction": 0.0002,
+      "kind": "swap"
+     },
+     "Ranged Weapon Specialization + Intimidation": {
+      "gain": 0.0173,
+      "interaction": 0.0009,
+      "kind": "swap"
+     },
+     "Ranged Weapon Specialization + Bestial Discipline": {
+      "gain": -0.0158,
+      "interaction": -0.0019,
+      "kind": "swap"
+     },
+     "Ranged Weapon Specialization + Frenzy": {
+      "gain": -0.01,
+      "interaction": -0.0,
+      "kind": "swap"
+     },
      "Ranged Weapon Specialization + Bestial Wrath": {
-      "gain": -0.5512,
-      "interaction": -0.0024,
+      "gain": -0.5465,
+      "interaction": -0.0048,
       "kind": "swap"
      },
      "Ranged Weapon Specialization + Improved Tracking": {
-      "gain": -0.0008,
-      "interaction": 0.0095,
+      "gain": 0.0018,
+      "interaction": 0.003,
       "kind": "swap"
      },
      "Sniper Shot + Deadly Aspects": {
-      "gain": -0.0154,
+      "gain": -0.0073,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Sniper Shot + Focused Fire": {
-      "gain": -0.0148,
+      "gain": -0.0092,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Sniper Shot + Unleashed Fury": {
-      "gain": -0.0432,
+      "gain": -0.037,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Sniper Shot + Ferocity": {
-      "gain": -0.0303,
+      "gain": -0.0273,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Sniper Shot + Intimidation": {
-      "gain": 0.0019,
+      "gain": 0.0049,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Sniper Shot + Bestial Discipline": {
-      "gain": -0.0295,
+      "gain": -0.0254,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Sniper Shot + Frenzy": {
-      "gain": -0.0252,
-      "interaction": -0.0,
+      "gain": -0.0215,
+      "interaction": 0.0,
       "kind": "swap"
      },
      "Sniper Shot + Bestial Wrath": {
-      "gain": -0.5542,
+      "gain": -0.5532,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Sniper Shot + Improved Tracking": {
-      "gain": -0.0157,
-      "interaction": 0.0,
+      "gain": -0.0127,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Savage Strikes + Deadly Aspects": {
-      "gain": -0.013,
-      "interaction": 0.0024,
+      "gain": -0.0073,
+      "interaction": -0.0001,
       "kind": "swap"
      },
      "Savage Strikes + Focused Fire": {
-      "gain": -0.0148,
-      "interaction": 0.0,
+      "gain": -0.009,
+      "interaction": 0.0001,
       "kind": "swap"
      },
      "Savage Strikes + Unleashed Fury": {
-      "gain": -0.0429,
-      "interaction": 0.0003,
+      "gain": -0.037,
+      "interaction": -0.0001,
       "kind": "swap"
      },
      "Savage Strikes + Ferocity": {
-      "gain": -0.0302,
-      "interaction": 0.0001,
+      "gain": -0.0242,
+      "interaction": 0.003,
       "kind": "swap"
      },
      "Savage Strikes + Intimidation": {
-      "gain": 0.0019,
-      "interaction": -0.0,
+      "gain": 0.0049,
+      "interaction": -0.0001,
       "kind": "swap"
      },
      "Savage Strikes + Bestial Discipline": {
-      "gain": -0.0295,
-      "interaction": -0.0,
+      "gain": -0.0254,
+      "interaction": -0.0001,
       "kind": "swap"
      },
      "Savage Strikes + Frenzy": {
-      "gain": -0.0251,
-      "interaction": 0.0001,
+      "gain": -0.0215,
+      "interaction": -0.0001,
       "kind": "swap"
      },
      "Savage Strikes + Bestial Wrath": {
-      "gain": -0.5542,
-      "interaction": 0.0,
+      "gain": -0.5532,
+      "interaction": -0.0001,
       "kind": "swap"
      },
      "Savage Strikes + Lethal Attacks": {
-      "gain": -0.0278,
-      "interaction": 0.0001,
+      "gain": -0.0183,
+      "interaction": -0.0001,
       "kind": "swap"
      },
      "Savage Strikes + Improved Stings": {
-      "gain": -0.0182,
-      "interaction": 0.0001,
+      "gain": -0.0135,
+      "interaction": -0.0001,
       "kind": "swap"
      },
      "Savage Strikes + Efficiency": {
-      "gain": -0.0294,
-      "interaction": -0.0,
+      "gain": -0.0217,
+      "interaction": -0.0001,
       "kind": "swap"
      },
      "Savage Strikes + Careful Aim": {
-      "gain": -0.0091,
-      "interaction": 0.0,
+      "gain": -0.0075,
+      "interaction": -0.0001,
       "kind": "swap"
      },
      "Savage Strikes + Trueshot Aura": {
-      "gain": -0.0193,
-      "interaction": 0.0,
+      "gain": -0.0126,
+      "interaction": -0.0001,
       "kind": "swap"
      },
      "Clever Traps + Deadly Aspects": {
-      "gain": -0.0154,
+      "gain": -0.0073,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Clever Traps + Focused Fire": {
-      "gain": -0.0148,
+      "gain": -0.0092,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Clever Traps + Unleashed Fury": {
-      "gain": -0.0432,
+      "gain": -0.037,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Clever Traps + Ferocity": {
-      "gain": -0.0303,
+      "gain": -0.0273,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Clever Traps + Intimidation": {
-      "gain": 0.0019,
+      "gain": 0.0049,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Clever Traps + Bestial Discipline": {
-      "gain": -0.0295,
+      "gain": -0.0254,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Clever Traps + Frenzy": {
-      "gain": -0.0252,
-      "interaction": -0.0,
+      "gain": -0.0215,
+      "interaction": 0.0,
       "kind": "swap"
      },
      "Clever Traps + Bestial Wrath": {
-      "gain": -0.5542,
+      "gain": -0.5532,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Clever Traps + Lethal Attacks": {
-      "gain": -0.0279,
-      "interaction": 0.0,
+      "gain": -0.0183,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Clever Traps + Improved Stings": {
-      "gain": -0.0183,
-      "interaction": 0.0,
+      "gain": -0.0135,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Clever Traps + Efficiency": {
-      "gain": -0.0294,
+      "gain": -0.0217,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Clever Traps + Careful Aim": {
-      "gain": -0.0091,
+      "gain": -0.0075,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Clever Traps + Trueshot Aura": {
-      "gain": -0.0193,
+      "gain": -0.0126,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Surefooted + Deadly Aspects": {
-      "gain": 0.0039,
-      "interaction": 0.0038,
+      "gain": 0.0073,
+      "interaction": -0.0034,
       "kind": "swap"
      },
      "Surefooted + Focused Fire": {
-      "gain": 0.0036,
-      "interaction": 0.0029,
+      "gain": 0.0103,
+      "interaction": 0.0015,
       "kind": "swap"
      },
      "Surefooted + Unleashed Fury": {
-      "gain": -0.025,
-      "interaction": 0.0027,
-      "kind": "swap"
-     },
-     "Surefooted + Ferocity": {
-      "gain": -0.0159,
-      "interaction": -0.0011,
-      "kind": "swap"
-     },
-     "Surefooted + Intimidation": {
-      "gain": 0.0174,
-      "interaction": 0.0,
-      "kind": "swap"
-     },
-     "Surefooted + Bestial Discipline": {
-      "gain": -0.0196,
-      "interaction": -0.0056,
-      "kind": "swap"
-     },
-     "Surefooted + Frenzy": {
-      "gain": -0.0119,
-      "interaction": -0.0022,
-      "kind": "swap"
-     },
-     "Surefooted + Bestial Wrath": {
-      "gain": -0.5478,
-      "interaction": -0.0091,
-      "kind": "swap"
-     },
-     "Surefooted + Lethal Attacks": {
-      "gain": -0.0121,
+      "gain": -0.0187,
       "interaction": 0.0003,
       "kind": "swap"
      },
+     "Surefooted + Ferocity": {
+      "gain": -0.0093,
+      "interaction": -0.0,
+      "kind": "swap"
+     },
+     "Surefooted + Intimidation": {
+      "gain": 0.0238,
+      "interaction": 0.0009,
+      "kind": "swap"
+     },
+     "Surefooted + Bestial Discipline": {
+      "gain": -0.0099,
+      "interaction": -0.0025,
+      "kind": "swap"
+     },
+     "Surefooted + Frenzy": {
+      "gain": -0.0046,
+      "interaction": -0.0011,
+      "kind": "swap"
+     },
+     "Surefooted + Bestial Wrath": {
+      "gain": -0.544,
+      "interaction": -0.0088,
+      "kind": "swap"
+     },
+     "Surefooted + Lethal Attacks": {
+      "gain": -0.0058,
+      "interaction": -0.0055,
+      "kind": "swap"
+     },
      "Surefooted + Improved Stings": {
-      "gain": -0.0052,
-      "interaction": -0.0024,
+      "gain": 0.0038,
+      "interaction": -0.0007,
       "kind": "swap"
      },
      "Surefooted + Efficiency": {
-      "gain": -0.0133,
-      "interaction": 0.0006,
-      "kind": "swap"
-     },
-     "Surefooted + Careful Aim": {
-      "gain": 0.0112,
-      "interaction": 0.0048,
-      "kind": "swap"
-     },
-     "Surefooted + Trueshot Aura": {
-      "gain": -0.0027,
+      "gain": -0.0026,
       "interaction": 0.0011,
       "kind": "swap"
      },
+     "Surefooted + Careful Aim": {
+      "gain": 0.0146,
+      "interaction": 0.0041,
+      "kind": "swap"
+     },
+     "Surefooted + Trueshot Aura": {
+      "gain": 0.0056,
+      "interaction": 0.0002,
+      "kind": "swap"
+     },
      "Survival Tactics + Deadly Aspects": {
-      "gain": -0.0154,
+      "gain": -0.0073,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Survival Tactics + Focused Fire": {
-      "gain": -0.0148,
+      "gain": -0.0092,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Survival Tactics + Unleashed Fury": {
-      "gain": -0.0432,
+      "gain": -0.037,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Survival Tactics + Ferocity": {
-      "gain": -0.0303,
+      "gain": -0.0273,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Survival Tactics + Intimidation": {
-      "gain": 0.0019,
+      "gain": 0.0049,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Survival Tactics + Bestial Discipline": {
-      "gain": -0.0295,
+      "gain": -0.0254,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Survival Tactics + Frenzy": {
-      "gain": -0.0252,
-      "interaction": -0.0,
+      "gain": -0.0215,
+      "interaction": 0.0,
       "kind": "swap"
      },
      "Survival Tactics + Bestial Wrath": {
-      "gain": -0.5542,
+      "gain": -0.5532,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Survival Tactics + Lethal Attacks": {
-      "gain": -0.0279,
-      "interaction": 0.0,
+      "gain": -0.0183,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Survival Tactics + Improved Stings": {
-      "gain": -0.0183,
-      "interaction": 0.0,
+      "gain": -0.0135,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Survival Tactics + Efficiency": {
-      "gain": -0.0294,
+      "gain": -0.0217,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Survival Tactics + Careful Aim": {
-      "gain": -0.0091,
+      "gain": -0.0075,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Survival Tactics + Trueshot Aura": {
-      "gain": -0.0193,
+      "gain": -0.0126,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Predator's Edge + Deadly Aspects": {
-      "gain": -0.0154,
+      "gain": -0.0073,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Predator's Edge + Focused Fire": {
-      "gain": -0.0148,
+      "gain": -0.0092,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Predator's Edge + Unleashed Fury": {
-      "gain": -0.0432,
-      "interaction": 0.0,
+      "gain": -0.0371,
+      "interaction": -0.0001,
       "kind": "swap"
      },
      "Predator's Edge + Ferocity": {
-      "gain": -0.0303,
-      "interaction": 0.0,
+      "gain": -0.0272,
+      "interaction": 0.0001,
       "kind": "swap"
      },
      "Predator's Edge + Intimidation": {
-      "gain": 0.0019,
-      "interaction": -0.0,
+      "gain": 0.005,
+      "interaction": 0.0001,
       "kind": "swap"
      },
      "Predator's Edge + Bestial Discipline": {
-      "gain": -0.0295,
+      "gain": -0.0254,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Predator's Edge + Frenzy": {
-      "gain": -0.0252,
-      "interaction": -0.0,
+      "gain": -0.0216,
+      "interaction": -0.0001,
       "kind": "swap"
      },
      "Predator's Edge + Bestial Wrath": {
-      "gain": -0.5542,
+      "gain": -0.5532,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Predator's Edge + Lethal Attacks": {
-      "gain": -0.0279,
-      "interaction": 0.0,
+      "gain": -0.0183,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Predator's Edge + Improved Stings": {
-      "gain": -0.0182,
-      "interaction": 0.0001,
+      "gain": -0.0135,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Predator's Edge + Efficiency": {
-      "gain": -0.0294,
+      "gain": -0.0217,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Predator's Edge + Careful Aim": {
-      "gain": -0.0091,
-      "interaction": 0.0,
+      "gain": -0.0074,
+      "interaction": 0.0001,
       "kind": "swap"
      },
      "Predator's Edge + Trueshot Aura": {
-      "gain": -0.0193,
+      "gain": -0.0126,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Counterattack + Deadly Aspects": {
-      "gain": -0.0154,
+      "gain": -0.0073,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Counterattack + Focused Fire": {
-      "gain": -0.0148,
+      "gain": -0.0092,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Counterattack + Unleashed Fury": {
-      "gain": -0.0432,
+      "gain": -0.037,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Counterattack + Ferocity": {
-      "gain": -0.0303,
+      "gain": -0.0273,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Counterattack + Intimidation": {
-      "gain": 0.0019,
+      "gain": 0.0049,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Counterattack + Bestial Discipline": {
-      "gain": -0.0295,
+      "gain": -0.0254,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Counterattack + Frenzy": {
-      "gain": -0.0252,
-      "interaction": -0.0,
+      "gain": -0.0215,
+      "interaction": 0.0,
       "kind": "swap"
      },
      "Counterattack + Bestial Wrath": {
-      "gain": -0.5542,
+      "gain": -0.5532,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Counterattack + Lethal Attacks": {
-      "gain": -0.0279,
-      "interaction": 0.0,
+      "gain": -0.0183,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Counterattack + Improved Stings": {
-      "gain": -0.0183,
-      "interaction": 0.0,
+      "gain": -0.0135,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Counterattack + Efficiency": {
-      "gain": -0.0294,
+      "gain": -0.0217,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Counterattack + Careful Aim": {
-      "gain": -0.0091,
+      "gain": -0.0075,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Counterattack + Trueshot Aura": {
-      "gain": -0.0193,
+      "gain": -0.0126,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Resourcefulness + Deadly Aspects": {
-      "gain": -0.0131,
-      "interaction": 0.0046,
+      "gain": -0.0081,
+      "interaction": -0.0035,
       "kind": "swap"
      },
      "Resourcefulness + Focused Fire": {
-      "gain": -0.0134,
-      "interaction": 0.0037,
+      "gain": -0.0126,
+      "interaction": -0.0061,
       "kind": "swap"
      },
      "Resourcefulness + Unleashed Fury": {
-      "gain": -0.038,
-      "interaction": 0.0075,
+      "gain": -0.0357,
+      "interaction": -0.0014,
       "kind": "swap"
      },
      "Resourcefulness + Ferocity": {
-      "gain": -0.0308,
-      "interaction": 0.0018,
+      "gain": -0.0213,
+      "interaction": 0.0033,
       "kind": "swap"
      },
      "Resourcefulness + Intimidation": {
-      "gain": 0.006,
-      "interaction": 0.0064,
+      "gain": 0.0069,
+      "interaction": -0.0007,
       "kind": "swap"
      },
      "Resourcefulness + Bestial Discipline": {
-      "gain": -0.0241,
-      "interaction": 0.0077,
+      "gain": -0.0177,
+      "interaction": 0.005,
       "kind": "swap"
      },
      "Resourcefulness + Frenzy": {
-      "gain": -0.0244,
-      "interaction": 0.0031,
+      "gain": -0.0226,
+      "interaction": -0.0038,
       "kind": "swap"
      },
      "Resourcefulness + Bestial Wrath": {
-      "gain": -0.5551,
-      "interaction": 0.0014,
+      "gain": -0.552,
+      "interaction": -0.0015,
       "kind": "swap"
      },
      "Resourcefulness + Lethal Attacks": {
-      "gain": -0.0274,
-      "interaction": 0.0028,
+      "gain": -0.0181,
+      "interaction": -0.0025,
       "kind": "swap"
      },
      "Resourcefulness + Improved Stings": {
-      "gain": -0.0209,
-      "interaction": -0.0003,
+      "gain": -0.0137,
+      "interaction": -0.0029,
       "kind": "swap"
      },
      "Resourcefulness + Efficiency": {
-      "gain": -0.0247,
-      "interaction": 0.007,
+      "gain": -0.0151,
+      "interaction": 0.0039,
       "kind": "swap"
      },
      "Resourcefulness + Careful Aim": {
-      "gain": -0.0085,
-      "interaction": 0.0029,
+      "gain": -0.0014,
+      "interaction": 0.0034,
       "kind": "swap"
      },
      "Resourcefulness + Trueshot Aura": {
-      "gain": -0.0169,
-      "interaction": 0.0047,
+      "gain": -0.0134,
+      "interaction": -0.0035,
       "kind": "swap"
      },
      "Expose Prey + Deadly Aspects": {
-      "gain": -0.0154,
+      "gain": -0.0073,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Expose Prey + Focused Fire": {
-      "gain": -0.0148,
+      "gain": -0.0092,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Expose Prey + Unleashed Fury": {
-      "gain": -0.0432,
+      "gain": -0.037,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Expose Prey + Ferocity": {
-      "gain": -0.0303,
+      "gain": -0.0273,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Expose Prey + Intimidation": {
-      "gain": 0.0019,
+      "gain": 0.0049,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Expose Prey + Bestial Discipline": {
-      "gain": -0.0295,
+      "gain": -0.0254,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Expose Prey + Frenzy": {
-      "gain": -0.0252,
-      "interaction": -0.0,
+      "gain": -0.0215,
+      "interaction": 0.0,
       "kind": "swap"
      },
      "Expose Prey + Bestial Wrath": {
-      "gain": -0.5542,
+      "gain": -0.5532,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Expose Prey + Lethal Attacks": {
-      "gain": -0.0279,
-      "interaction": 0.0,
+      "gain": -0.0183,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Expose Prey + Improved Stings": {
-      "gain": -0.0183,
-      "interaction": 0.0,
+      "gain": -0.0135,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Expose Prey + Efficiency": {
-      "gain": -0.0294,
+      "gain": -0.0217,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Expose Prey + Careful Aim": {
-      "gain": -0.0091,
+      "gain": -0.0075,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Expose Prey + Trueshot Aura": {
-      "gain": -0.0193,
+      "gain": -0.0126,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Survivalist's Discipline + Deadly Aspects": {
-      "gain": -0.0154,
+      "gain": -0.0073,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Survivalist's Discipline + Focused Fire": {
-      "gain": -0.0148,
+      "gain": -0.0092,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Survivalist's Discipline + Unleashed Fury": {
-      "gain": -0.0432,
+      "gain": -0.037,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Survivalist's Discipline + Ferocity": {
-      "gain": -0.0303,
+      "gain": -0.0273,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Survivalist's Discipline + Intimidation": {
-      "gain": 0.0019,
+      "gain": 0.0049,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Survivalist's Discipline + Bestial Discipline": {
-      "gain": -0.0295,
+      "gain": -0.0254,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Survivalist's Discipline + Frenzy": {
-      "gain": -0.0252,
-      "interaction": -0.0,
+      "gain": -0.0215,
+      "interaction": 0.0,
       "kind": "swap"
      },
      "Survivalist's Discipline + Bestial Wrath": {
-      "gain": -0.5542,
+      "gain": -0.5532,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Survivalist's Discipline + Lethal Attacks": {
-      "gain": -0.0279,
-      "interaction": 0.0,
+      "gain": -0.0183,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Survivalist's Discipline + Improved Stings": {
-      "gain": -0.0183,
-      "interaction": 0.0,
+      "gain": -0.0135,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Survivalist's Discipline + Efficiency": {
-      "gain": -0.0294,
+      "gain": -0.0217,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Survivalist's Discipline + Careful Aim": {
-      "gain": -0.0091,
+      "gain": -0.0075,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Survivalist's Discipline + Trueshot Aura": {
-      "gain": -0.0193,
+      "gain": -0.0126,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Strider Kick + Deadly Aspects": {
-      "gain": -0.0154,
+      "gain": -0.0073,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Strider Kick + Focused Fire": {
-      "gain": -0.0148,
+      "gain": -0.0092,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Strider Kick + Unleashed Fury": {
-      "gain": -0.0432,
+      "gain": -0.037,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Strider Kick + Ferocity": {
-      "gain": -0.0303,
+      "gain": -0.0273,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Strider Kick + Intimidation": {
-      "gain": 0.0019,
+      "gain": 0.0049,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Strider Kick + Bestial Discipline": {
-      "gain": -0.0295,
+      "gain": -0.0254,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Strider Kick + Frenzy": {
-      "gain": -0.0252,
-      "interaction": -0.0,
+      "gain": -0.0215,
+      "interaction": 0.0,
       "kind": "swap"
      },
      "Strider Kick + Bestial Wrath": {
-      "gain": -0.5542,
+      "gain": -0.5532,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Strider Kick + Lethal Attacks": {
-      "gain": -0.0279,
-      "interaction": 0.0,
+      "gain": -0.0183,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Strider Kick + Improved Stings": {
-      "gain": -0.0183,
-      "interaction": 0.0,
+      "gain": -0.0135,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Strider Kick + Efficiency": {
-      "gain": -0.0294,
+      "gain": -0.0217,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Strider Kick + Careful Aim": {
-      "gain": -0.0091,
+      "gain": -0.0075,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Strider Kick + Trueshot Aura": {
-      "gain": -0.0193,
+      "gain": -0.0126,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Lacerating Strikes + Deadly Aspects": {
-      "gain": -0.0154,
+      "gain": -0.0073,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Lacerating Strikes + Focused Fire": {
-      "gain": -0.0148,
+      "gain": -0.0092,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Lacerating Strikes + Unleashed Fury": {
-      "gain": -0.0432,
+      "gain": -0.037,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Lacerating Strikes + Ferocity": {
-      "gain": -0.0303,
+      "gain": -0.0273,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Lacerating Strikes + Intimidation": {
-      "gain": 0.0019,
+      "gain": 0.0049,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Lacerating Strikes + Bestial Discipline": {
-      "gain": -0.0295,
+      "gain": -0.0254,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Lacerating Strikes + Frenzy": {
-      "gain": -0.0252,
-      "interaction": -0.0,
+      "gain": -0.0215,
+      "interaction": 0.0,
       "kind": "swap"
      },
      "Lacerating Strikes + Bestial Wrath": {
-      "gain": -0.5542,
+      "gain": -0.5532,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Lacerating Strikes + Lethal Attacks": {
-      "gain": -0.0279,
-      "interaction": 0.0,
+      "gain": -0.0183,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Lacerating Strikes + Improved Stings": {
-      "gain": -0.0183,
-      "interaction": 0.0,
+      "gain": -0.0135,
+      "interaction": -0.0,
       "kind": "swap"
      },
      "Lacerating Strikes + Efficiency": {
-      "gain": -0.0294,
+      "gain": -0.0217,
       "interaction": -0.0,
       "kind": "swap"
      },
      "Lacerating Strikes + Careful Aim": {
-      "gain": -0.0091,
+      "gain": -0.0075,
       "interaction": 0.0,
       "kind": "swap"
      },
      "Lacerating Strikes + Trueshot Aura": {
-      "gain": -0.0193,
+      "gain": -0.0126,
       "interaction": -0.0,
       "kind": "swap"
      }
     },
     "removed_pairs_all": {
      "Deadly Aspects + Focused Fire": {
-      "gain": -0.0269,
-      "interaction": 0.0033
+      "gain": -0.0213,
+      "interaction": -0.0048
      },
      "Deadly Aspects + Unleashed Fury": {
-      "gain": -0.0559,
-      "interaction": 0.0027
-     },
-     "Deadly Aspects + Ferocity": {
-      "gain": -0.0503,
-      "interaction": -0.0046
-     },
-     "Deadly Aspects + Intimidation": {
-      "gain": -0.0076,
-      "interaction": 0.0059
-     },
-     "Deadly Aspects + Bestial Discipline": {
-      "gain": -0.0436,
-      "interaction": 0.0013
-     },
-     "Deadly Aspects + Frenzy": {
-      "gain": -0.0366,
-      "interaction": 0.004
-     },
-     "Deadly Aspects + Bestial Wrath": {
-      "gain": -0.025,
-      "interaction": 0.5446
-     },
-     "Deadly Aspects + Lethal Attacks": {
-      "gain": -0.0399,
-      "interaction": 0.0034
-     },
-     "Deadly Aspects + Improved Stings": {
-      "gain": -0.0256,
-      "interaction": 0.0081
-     },
-     "Deadly Aspects + Efficiency": {
-      "gain": -0.037,
-      "interaction": 0.0078
-     },
-     "Deadly Aspects + Careful Aim": {
-      "gain": -0.0156,
-      "interaction": 0.0089
-     },
-     "Deadly Aspects + Trueshot Aura": {
-      "gain": -0.0316,
-      "interaction": 0.0031
-     },
-     "Deadly Aspects + Improved Tracking": {
-      "gain": -0.0248,
-      "interaction": 0.0063
-     },
-     "Focused Fire + Unleashed Fury": {
-      "gain": -0.0555,
-      "interaction": 0.0025
-     },
-     "Focused Fire + Ferocity": {
-      "gain": -0.0412,
-      "interaction": 0.0039
-     },
-     "Focused Fire + Intimidation": {
-      "gain": -0.0092,
-      "interaction": 0.0037
-     },
-     "Focused Fire + Bestial Discipline": {
-      "gain": -0.0382,
-      "interaction": 0.0061
-     },
-     "Focused Fire + Frenzy": {
-      "gain": -0.0375,
-      "interaction": 0.0025
-     },
-     "Focused Fire + Bestial Wrath": {
-      "gain": -0.0232,
-      "interaction": 0.5458
-     },
-     "Focused Fire + Lethal Attacks": {
-      "gain": -0.0373,
-      "interaction": 0.0054
-     },
-     "Focused Fire + Improved Stings": {
-      "gain": -0.03,
-      "interaction": 0.0031
-     },
-     "Focused Fire + Efficiency": {
-      "gain": -0.0365,
-      "interaction": 0.0077
-     },
-     "Focused Fire + Careful Aim": {
-      "gain": -0.0201,
-      "interaction": 0.0038
-     },
-     "Focused Fire + Trueshot Aura": {
-      "gain": -0.0338,
-      "interaction": 0.0003
-     },
-     "Focused Fire + Improved Tracking": {
-      "gain": -0.0253,
-      "interaction": 0.0052
-     },
-     "Unleashed Fury + Ferocity": {
-      "gain": -0.0667,
-      "interaction": 0.0068
-     },
-     "Unleashed Fury + Intimidation": {
-      "gain": -0.0349,
-      "interaction": 0.0064
-     },
-     "Unleashed Fury + Bestial Discipline": {
-      "gain": -0.0706,
-      "interaction": 0.0021
-     },
-     "Unleashed Fury + Frenzy": {
-      "gain": -0.062,
-      "interaction": 0.0064
-     },
-     "Unleashed Fury + Bestial Wrath": {
-      "gain": -0.0518,
-      "interaction": 0.5456
-     },
-     "Unleashed Fury + Lethal Attacks": {
-      "gain": -0.067,
-      "interaction": 0.0041
-     },
-     "Unleashed Fury + Improved Stings": {
-      "gain": -0.0619,
-      "interaction": -0.0004
-     },
-     "Unleashed Fury + Efficiency": {
-      "gain": -0.0646,
-      "interaction": 0.008
-     },
-     "Unleashed Fury + Careful Aim": {
-      "gain": -0.0481,
-      "interaction": 0.0042
-     },
-     "Unleashed Fury + Trueshot Aura": {
-      "gain": -0.057,
-      "interaction": 0.0055
-     },
-     "Unleashed Fury + Improved Tracking": {
-      "gain": -0.0515,
-      "interaction": 0.0074
-     },
-     "Ferocity + Intimidation": {
-      "gain": -0.0295,
-      "interaction": -0.0011
-     },
-     "Ferocity + Bestial Discipline": {
-      "gain": -0.0594,
-      "interaction": 0.0004
-     },
-     "Ferocity + Frenzy": {
-      "gain": -0.0484,
-      "interaction": 0.0071
-     },
-     "Ferocity + Bestial Wrath": {
-      "gain": -0.0392,
-      "interaction": 0.5453
-     },
-     "Ferocity + Lethal Attacks": {
-      "gain": -0.0609,
+      "gain": -0.047,
       "interaction": -0.0027
      },
-     "Ferocity + Improved Stings": {
-      "gain": -0.0479,
-      "interaction": 0.0007
+     "Deadly Aspects + Ferocity": {
+      "gain": -0.04,
+      "interaction": -0.0054
      },
-     "Ferocity + Efficiency": {
-      "gain": -0.0573,
-      "interaction": 0.0024
+     "Deadly Aspects + Intimidation": {
+      "gain": -0.0019,
+      "interaction": 0.0005
      },
-     "Ferocity + Careful Aim": {
-      "gain": -0.035,
-      "interaction": 0.0044
+     "Deadly Aspects + Bestial Discipline": {
+      "gain": -0.0366,
+      "interaction": -0.0039
      },
-     "Ferocity + Trueshot Aura": {
-      "gain": -0.0464,
-      "interaction": 0.0032
+     "Deadly Aspects + Frenzy": {
+      "gain": -0.0329,
+      "interaction": -0.0041
      },
-     "Ferocity + Improved Tracking": {
-      "gain": -0.0406,
-      "interaction": 0.0054
+     "Deadly Aspects + Bestial Wrath": {
+      "gain": -0.0217,
+      "interaction": 0.5388
      },
-     "Intimidation + Bestial Discipline": {
-      "gain": -0.0296,
-      "interaction": -0.002
+     "Deadly Aspects + Lethal Attacks": {
+      "gain": -0.0378,
+      "interaction": -0.0122
      },
-     "Intimidation + Frenzy": {
-      "gain": -0.021,
-      "interaction": 0.0023
+     "Deadly Aspects + Improved Stings": {
+      "gain": -0.026,
+      "interaction": -0.0052
      },
-     "Intimidation + Bestial Wrath": {
-      "gain": -0.0067,
-      "interaction": 0.5456
-     },
-     "Intimidation + Lethal Attacks": {
-      "gain": -0.019,
-      "interaction": 0.007
-     },
-     "Intimidation + Improved Stings": {
-      "gain": -0.0158,
-      "interaction": 0.0006
-     },
-     "Intimidation + Efficiency": {
-      "gain": -0.0226,
-      "interaction": 0.0049
-     },
-     "Intimidation + Careful Aim": {
-      "gain": -0.0039,
-      "interaction": 0.0033
-     },
-     "Intimidation + Trueshot Aura": {
-      "gain": -0.0151,
-      "interaction": 0.0023
-     },
-     "Intimidation + Improved Tracking": {
-      "gain": -0.0093,
-      "interaction": 0.0045
-     },
-     "Bestial Discipline + Frenzy": {
-      "gain": -0.059,
-      "interaction": -0.0043
-     },
-     "Bestial Discipline + Bestial Wrath": {
-      "gain": -0.0439,
-      "interaction": 0.5398
-     },
-     "Bestial Discipline + Lethal Attacks": {
-      "gain": -0.0563,
+     "Deadly Aspects + Efficiency": {
+      "gain": -0.0279,
       "interaction": 0.0011
      },
-     "Bestial Discipline + Improved Stings": {
-      "gain": -0.0482,
-      "interaction": -0.0004
+     "Deadly Aspects + Careful Aim": {
+      "gain": -0.0103,
+      "interaction": 0.0045
      },
-     "Bestial Discipline + Efficiency": {
-      "gain": -0.0552,
-      "interaction": 0.0037
+     "Deadly Aspects + Trueshot Aura": {
+      "gain": -0.027,
+      "interaction": -0.0071
      },
-     "Bestial Discipline + Careful Aim": {
-      "gain": -0.0373,
-      "interaction": 0.0013
+     "Deadly Aspects + Improved Tracking": {
+      "gain": -0.0213,
+      "interaction": -0.0013
      },
-     "Bestial Discipline + Trueshot Aura": {
-      "gain": -0.0502,
+     "Focused Fire + Unleashed Fury": {
+      "gain": -0.0456,
+      "interaction": 0.0006
+     },
+     "Focused Fire + Ferocity": {
+      "gain": -0.0362,
+      "interaction": 0.0003
+     },
+     "Focused Fire + Intimidation": {
+      "gain": -0.008,
+      "interaction": -0.0037
+     },
+     "Focused Fire + Bestial Discipline": {
+      "gain": -0.0332,
+      "interaction": 0.0014
+     },
+     "Focused Fire + Frenzy": {
+      "gain": -0.037,
+      "interaction": -0.0063
+     },
+     "Focused Fire + Bestial Wrath": {
+      "gain": -0.0171,
+      "interaction": 0.5453
+     },
+     "Focused Fire + Lethal Attacks": {
+      "gain": -0.0307,
+      "interaction": -0.0032
+     },
+     "Focused Fire + Improved Stings": {
+      "gain": -0.0276,
+      "interaction": -0.0049
+     },
+     "Focused Fire + Efficiency": {
+      "gain": -0.03,
+      "interaction": 0.0009
+     },
+     "Focused Fire + Careful Aim": {
+      "gain": -0.0151,
+      "interaction": 0.0016
+     },
+     "Focused Fire + Trueshot Aura": {
+      "gain": -0.0263,
+      "interaction": -0.0045
+     },
+     "Focused Fire + Improved Tracking": {
+      "gain": -0.0185,
+      "interaction": 0.0034
+     },
+     "Unleashed Fury + Ferocity": {
+      "gain": -0.0583,
+      "interaction": 0.006
+     },
+     "Unleashed Fury + Intimidation": {
+      "gain": -0.0329,
+      "interaction": -0.0008
+     },
+     "Unleashed Fury + Bestial Discipline": {
+      "gain": -0.0638,
       "interaction": -0.0014
      },
+     "Unleashed Fury + Frenzy": {
+      "gain": -0.0545,
+      "interaction": 0.004
+     },
+     "Unleashed Fury + Bestial Wrath": {
+      "gain": -0.0459,
+      "interaction": 0.5443
+     },
+     "Unleashed Fury + Lethal Attacks": {
+      "gain": -0.0562,
+      "interaction": -0.0009
+     },
+     "Unleashed Fury + Improved Stings": {
+      "gain": -0.0522,
+      "interaction": -0.0017
+     },
+     "Unleashed Fury + Efficiency": {
+      "gain": -0.0548,
+      "interaction": 0.0039
+     },
+     "Unleashed Fury + Careful Aim": {
+      "gain": -0.0428,
+      "interaction": 0.0017
+     },
+     "Unleashed Fury + Trueshot Aura": {
+      "gain": -0.0482,
+      "interaction": 0.0014
+     },
+     "Unleashed Fury + Improved Tracking": {
+      "gain": -0.045,
+      "interaction": 0.0047
+     },
+     "Ferocity + Intimidation": {
+      "gain": -0.0269,
+      "interaction": -0.0045
+     },
+     "Ferocity + Bestial Discipline": {
+      "gain": -0.0518,
+      "interaction": 0.0009
+     },
+     "Ferocity + Frenzy": {
+      "gain": -0.0426,
+      "interaction": 0.0062
+     },
+     "Ferocity + Bestial Wrath": {
+      "gain": -0.0368,
+      "interaction": 0.5437
+     },
+     "Ferocity + Lethal Attacks": {
+      "gain": -0.0562,
+      "interaction": -0.0106
+     },
+     "Ferocity + Improved Stings": {
+      "gain": -0.0404,
+      "interaction": 0.0004
+     },
+     "Ferocity + Efficiency": {
+      "gain": -0.0423,
+      "interaction": 0.0067
+     },
+     "Ferocity + Careful Aim": {
+      "gain": -0.0319,
+      "interaction": 0.0029
+     },
+     "Ferocity + Trueshot Aura": {
+      "gain": -0.0371,
+      "interaction": 0.0028
+     },
+     "Ferocity + Improved Tracking": {
+      "gain": -0.0334,
+      "interaction": 0.0066
+     },
+     "Intimidation + Bestial Discipline": {
+      "gain": -0.0188,
+      "interaction": 0.0017
+     },
+     "Intimidation + Frenzy": {
+      "gain": -0.0154,
+      "interaction": 0.0012
+     },
+     "Intimidation + Bestial Wrath": {
+      "gain": -0.0036,
+      "interaction": 0.5447
+     },
+     "Intimidation + Lethal Attacks": {
+      "gain": -0.0141,
+      "interaction": -0.0007
+     },
+     "Intimidation + Improved Stings": {
+      "gain": -0.0109,
+      "interaction": -0.0023
+     },
+     "Intimidation + Efficiency": {
+      "gain": -0.0177,
+      "interaction": -0.0009
+     },
+     "Intimidation + Careful Aim": {
+      "gain": -0.0003,
+      "interaction": 0.0023
+     },
+     "Intimidation + Trueshot Aura": {
+      "gain": -0.006,
+      "interaction": 0.0017
+     },
+     "Intimidation + Improved Tracking": {
+      "gain": -0.0032,
+      "interaction": 0.0046
+     },
+     "Bestial Discipline + Frenzy": {
+      "gain": -0.0464,
+      "interaction": 0.0005
+     },
+     "Bestial Discipline + Bestial Wrath": {
+      "gain": -0.0277,
+      "interaction": 0.5509
+     },
+     "Bestial Discipline + Lethal Attacks": {
+      "gain": -0.0507,
+      "interaction": -0.007
+     },
+     "Bestial Discipline + Improved Stings": {
+      "gain": -0.0373,
+      "interaction": 0.0016
+     },
+     "Bestial Discipline + Efficiency": {
+      "gain": -0.0398,
+      "interaction": 0.0073
+     },
+     "Bestial Discipline + Careful Aim": {
+      "gain": -0.0238,
+      "interaction": 0.0091
+     },
+     "Bestial Discipline + Trueshot Aura": {
+      "gain": -0.0371,
+      "interaction": 0.0009
+     },
      "Bestial Discipline + Improved Tracking": {
-      "gain": -0.0387,
-      "interaction": 0.0065
+      "gain": -0.034,
+      "interaction": 0.0041
      },
      "Frenzy + Bestial Wrath": {
-      "gain": -0.0323,
-      "interaction": 0.5471
+      "gain": -0.0293,
+      "interaction": 0.5454
      },
      "Frenzy + Lethal Attacks": {
       "gain": -0.0485,
-      "interaction": 0.0046
+      "interaction": -0.0087
      },
      "Frenzy + Improved Stings": {
-      "gain": -0.0428,
-      "interaction": 0.0007
+      "gain": -0.04,
+      "interaction": -0.005
      },
      "Frenzy + Efficiency": {
-      "gain": -0.0493,
-      "interaction": 0.0053
+      "gain": -0.0424,
+      "interaction": 0.0008
      },
      "Frenzy + Careful Aim": {
-      "gain": -0.0264,
-      "interaction": 0.0079
+      "gain": -0.0276,
+      "interaction": 0.0014
      },
      "Frenzy + Trueshot Aura": {
-      "gain": -0.0433,
-      "interaction": 0.0012
+      "gain": -0.0381,
+      "interaction": -0.004
      },
      "Frenzy + Improved Tracking": {
-      "gain": -0.0356,
-      "interaction": 0.0053
+      "gain": -0.0364,
+      "interaction": -0.0022
      },
      "Bestial Wrath + Lethal Attacks": {
-      "gain": -0.565,
-      "interaction": 0.0171
+      "gain": -0.5633,
+      "interaction": 0.0082
      },
      "Bestial Wrath + Improved Stings": {
-      "gain": -0.5623,
-      "interaction": 0.0102
-     },
-     "Bestial Wrath + Efficiency": {
-      "gain": -0.5666,
-      "interaction": 0.017
-     },
-     "Bestial Wrath + Careful Aim": {
-      "gain": -0.5564,
-      "interaction": 0.0069
-     },
-     "Bestial Wrath + Trueshot Aura": {
-      "gain": -0.5635,
-      "interaction": 0.01
-     },
-     "Bestial Wrath + Improved Tracking": {
-      "gain": -0.5571,
-      "interaction": 0.0128
-     },
-     "Lethal Attacks + Improved Stings": {
-      "gain": -0.0391,
-      "interaction": 0.0071
-     },
-     "Lethal Attacks + Efficiency": {
-      "gain": -0.0494,
-      "interaction": 0.0079
-     },
-     "Lethal Attacks + Careful Aim": {
-      "gain": -0.0326,
-      "interaction": 0.0044
-     },
-     "Lethal Attacks + Trueshot Aura": {
-      "gain": -0.0408,
+      "gain": -0.5603,
       "interaction": 0.0064
      },
+     "Bestial Wrath + Efficiency": {
+      "gain": -0.5629,
+      "interaction": 0.012
+     },
+     "Bestial Wrath + Careful Aim": {
+      "gain": -0.5557,
+      "interaction": 0.005
+     },
+     "Bestial Wrath + Trueshot Aura": {
+      "gain": -0.5596,
+      "interaction": 0.0062
+     },
+     "Bestial Wrath + Improved Tracking": {
+      "gain": -0.5572,
+      "interaction": 0.0087
+     },
+     "Lethal Attacks + Improved Stings": {
+      "gain": -0.0355,
+      "interaction": -0.0037
+     },
+     "Lethal Attacks + Efficiency": {
+      "gain": -0.0393,
+      "interaction": 0.0007
+     },
+     "Lethal Attacks + Careful Aim": {
+      "gain": -0.0242,
+      "interaction": 0.0016
+     },
+     "Lethal Attacks + Trueshot Aura": {
+      "gain": -0.0344,
+      "interaction": -0.0035
+     },
      "Lethal Attacks + Improved Tracking": {
-      "gain": -0.0352,
-      "interaction": 0.0084
+      "gain": -0.0293,
+      "interaction": 0.0017
      },
      "Improved Stings + Efficiency": {
-      "gain": -0.0447,
-      "interaction": 0.003
+      "gain": -0.0337,
+      "interaction": 0.0015
      },
      "Improved Stings + Careful Aim": {
-      "gain": -0.0275,
-      "interaction": -0.0001
+      "gain": -0.021,
+      "interaction": -0.0
      },
      "Improved Stings + Trueshot Aura": {
-      "gain": -0.0358,
-      "interaction": 0.0018
+      "gain": -0.0216,
+      "interaction": 0.0045
      },
      "Improved Stings + Improved Tracking": {
-      "gain": -0.0251,
-      "interaction": 0.0089
+      "gain": -0.0254,
+      "interaction": 0.0008
      },
      "Efficiency + Careful Aim": {
-      "gain": -0.0354,
-      "interaction": 0.0031
+      "gain": -0.0238,
+      "interaction": 0.0054
      },
      "Efficiency + Trueshot Aura": {
-      "gain": -0.0401,
-      "interaction": 0.0086
+      "gain": -0.0303,
+      "interaction": 0.004
      },
      "Efficiency + Improved Tracking": {
-      "gain": -0.0393,
-      "interaction": 0.0058
+      "gain": -0.0252,
+      "interaction": 0.0092
      },
      "Careful Aim + Trueshot Aura": {
-      "gain": -0.0251,
-      "interaction": 0.0033
+      "gain": -0.0186,
+      "interaction": 0.0015
      },
      "Careful Aim + Improved Tracking": {
-      "gain": -0.0199,
-      "interaction": 0.0049
+      "gain": -0.0184,
+      "interaction": 0.0018
      },
      "Trueshot Aura + Improved Tracking": {
-      "gain": -0.033,
-      "interaction": 0.002
+      "gain": -0.0237,
+      "interaction": 0.0016
      }
     },
     "builds_all": {
@@ -3607,7 +3606,7 @@
        "Rapid Killing": 2
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Improved Arcane Shot": {
       "added": {
@@ -3621,14 +3620,14 @@
        "Lone Wolf": 1
       },
       "removed": {},
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Mortal Shots": {
       "added": {
        "Mortal Shots": 5
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00709
      },
      "Rapid Recuperation": {
       "added": {
@@ -3642,7 +3641,7 @@
        "Barrage": 3
       },
       "removed": {},
-      "gain": -0.00152
+      "gain": 0.00618
      },
      "Scatter Shot": {
       "added": {
@@ -3656,7 +3655,7 @@
        "Ranged Weapon Specialization": 5
       },
       "removed": {},
-      "gain": 0.00541
+      "gain": 0.01153
      },
      "Sniper Shot": {
       "added": {
@@ -3670,7 +3669,7 @@
        "Savage Strikes": 2
       },
       "removed": {},
-      "gain": 0.0
+      "gain": 7e-05
      },
      "Clever Traps": {
       "added": {
@@ -3684,7 +3683,7 @@
        "Surefooted": 3
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Survival Tactics": {
       "added": {
@@ -3712,7 +3711,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.00228
+      "gain": 0.00269
      },
      "Expose Prey": {
       "added": {
@@ -3747,231 +3746,231 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01544
+      "gain": -0.00731
      },
      "Deadly Aspects -1": {
       "added": {},
       "removed": {
        "Deadly Aspects": 1
       },
-      "gain": -0.00841
+      "gain": 0.0
      },
      "Deadly Aspects -2": {
       "added": {},
       "removed": {
        "Deadly Aspects": 2
       },
-      "gain": -0.00967
+      "gain": -0.00138
      },
      "-Focused Fire": {
       "added": {},
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01475
+      "gain": -0.00919
      },
      "Focused Fire -1": {
       "added": {},
       "removed": {
        "Focused Fire": 1
       },
-      "gain": -0.00832
+      "gain": -0.00603
      },
      "-Unleashed Fury": {
       "added": {},
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.0432
+      "gain": -0.037
      },
      "Unleashed Fury -1": {
       "added": {},
       "removed": {
        "Unleashed Fury": 1
       },
-      "gain": -0.0115
+      "gain": -0.00844
      },
      "Unleashed Fury -2": {
       "added": {},
       "removed": {
        "Unleashed Fury": 2
       },
-      "gain": -0.02131
+      "gain": -0.01296
      },
      "-Ferocity": {
       "added": {},
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03028
+      "gain": -0.0273
      },
      "Ferocity -1": {
       "added": {},
       "removed": {
        "Ferocity": 1
       },
-      "gain": -0.00703
+      "gain": -0.00168
      },
      "Ferocity -2": {
       "added": {},
       "removed": {
        "Ferocity": 2
       },
-      "gain": -0.01031
+      "gain": -0.00671
      },
      "-Intimidation": {
       "added": {},
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00187
+      "gain": 0.00489
      },
      "-Bestial Discipline": {
       "added": {},
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.0295
+      "gain": -0.02542
      },
      "Bestial Discipline -1": {
       "added": {},
       "removed": {
        "Bestial Discipline": 1
       },
-      "gain": -0.02415
+      "gain": -0.00798
      },
      "-Frenzy": {
       "added": {},
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.0252
+      "gain": -0.02149
      },
      "Frenzy -1": {
       "added": {},
       "removed": {
        "Frenzy": 1
       },
-      "gain": -0.00751
+      "gain": -0.00156
      },
      "Frenzy -2": {
       "added": {},
       "removed": {
        "Frenzy": 2
       },
-      "gain": -0.00985
+      "gain": -0.00438
      },
      "-Bestial Wrath": {
       "added": {},
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.5542
+      "gain": -0.5532
      },
      "-Lethal Attacks": {
       "added": {},
       "removed": {
        "Lethal Attacks": 5
       },
-      "gain": -0.02789
+      "gain": -0.01832
      },
      "Lethal Attacks -1": {
       "added": {},
       "removed": {
        "Lethal Attacks": 1
       },
-      "gain": -0.00683
+      "gain": -0.00441
      },
      "Lethal Attacks -2": {
       "added": {},
       "removed": {
        "Lethal Attacks": 2
       },
-      "gain": -0.01281
+      "gain": -0.01166
      },
      "-Improved Stings": {
       "added": {},
       "removed": {
        "Improved Stings": 3
       },
-      "gain": -0.01826
+      "gain": -0.01354
      },
      "Improved Stings -1": {
       "added": {},
       "removed": {
        "Improved Stings": 1
       },
-      "gain": -0.00821
+      "gain": -0.00398
      },
      "Improved Stings -2": {
       "added": {},
       "removed": {
        "Improved Stings": 2
       },
-      "gain": -0.01628
+      "gain": -0.01033
      },
      "-Efficiency": {
       "added": {},
       "removed": {
        "Efficiency": 5
       },
-      "gain": -0.02943
+      "gain": -0.02175
      },
      "Efficiency -1": {
       "added": {},
       "removed": {
        "Efficiency": 1
       },
-      "gain": -0.00921
+      "gain": -0.00475
      },
      "Efficiency -2": {
       "added": {},
       "removed": {
        "Efficiency": 2
       },
-      "gain": -0.01596
+      "gain": -0.00407
      },
      "-Careful Aim": {
       "added": {},
       "removed": {
        "Careful Aim": 2
       },
-      "gain": -0.00906
+      "gain": -0.00748
      },
      "Careful Aim -1": {
       "added": {},
       "removed": {
        "Careful Aim": 1
       },
-      "gain": -0.00761
+      "gain": -0.00395
      },
      "-Trueshot Aura": {
       "added": {},
       "removed": {
        "Trueshot Aura": 1
       },
-      "gain": -0.01931
+      "gain": -0.01264
      },
      "-Improved Tracking": {
       "added": {},
       "removed": {
        "Improved Tracking": 4
       },
-      "gain": -0.01565
+      "gain": -0.0127
      },
      "Improved Tracking -1": {
       "added": {},
       "removed": {
        "Improved Tracking": 1
       },
-      "gain": -0.00805
+      "gain": -0.00241
      },
      "Improved Tracking -2": {
       "added": {},
       "removed": {
        "Improved Tracking": 2
       },
-      "gain": -0.01204
+      "gain": -0.00553
      },
      "Summon Hawk + Improved Concussive Shot": {
       "added": {
@@ -3987,7 +3986,7 @@
        "Rapid Killing": 2
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Summon Hawk + Improved Arcane Shot": {
       "added": {
@@ -4003,7 +4002,7 @@
        "Lone Wolf": 1
       },
       "removed": {},
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Summon Hawk + Mortal Shots": {
       "added": {
@@ -4011,7 +4010,7 @@
        "Mortal Shots": 5
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00709
      },
      "Summon Hawk + Rapid Recuperation": {
       "added": {
@@ -4027,7 +4026,7 @@
        "Barrage": 3
       },
       "removed": {},
-      "gain": -0.00152
+      "gain": 0.00618
      },
      "Summon Hawk + Scatter Shot": {
       "added": {
@@ -4043,7 +4042,7 @@
        "Ranged Weapon Specialization": 5
       },
       "removed": {},
-      "gain": 0.00541
+      "gain": 0.01153
      },
      "Summon Hawk + Sniper Shot": {
       "added": {
@@ -4059,7 +4058,7 @@
        "Savage Strikes": 2
       },
       "removed": {},
-      "gain": 0.0
+      "gain": 7e-05
      },
      "Summon Hawk + Clever Traps": {
       "added": {
@@ -4075,7 +4074,7 @@
        "Surefooted": 3
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Summon Hawk + Survival Tactics": {
       "added": {
@@ -4107,7 +4106,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.00228
+      "gain": 0.00269
      },
      "Summon Hawk + Expose Prey": {
       "added": {
@@ -4147,7 +4146,7 @@
        "Rapid Killing": 2
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Improved Concussive Shot + Improved Arcane Shot": {
       "added": {
@@ -4163,7 +4162,7 @@
        "Lone Wolf": 1
       },
       "removed": {},
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Improved Concussive Shot + Mortal Shots": {
       "added": {
@@ -4171,7 +4170,7 @@
        "Mortal Shots": 5
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00709
      },
      "Improved Concussive Shot + Rapid Recuperation": {
       "added": {
@@ -4187,7 +4186,7 @@
        "Barrage": 3
       },
       "removed": {},
-      "gain": -0.00152
+      "gain": 0.00618
      },
      "Improved Concussive Shot + Scatter Shot": {
       "added": {
@@ -4203,7 +4202,7 @@
        "Ranged Weapon Specialization": 5
       },
       "removed": {},
-      "gain": 0.00541
+      "gain": 0.01153
      },
      "Improved Concussive Shot + Sniper Shot": {
       "added": {
@@ -4219,7 +4218,7 @@
        "Savage Strikes": 2
       },
       "removed": {},
-      "gain": 0.0
+      "gain": 7e-05
      },
      "Improved Concussive Shot + Clever Traps": {
       "added": {
@@ -4235,7 +4234,7 @@
        "Surefooted": 3
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Improved Concussive Shot + Survival Tactics": {
       "added": {
@@ -4267,7 +4266,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.00228
+      "gain": 0.00269
      },
      "Improved Concussive Shot + Expose Prey": {
       "added": {
@@ -4307,7 +4306,7 @@
        "Improved Arcane Shot": 5
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Rapid Killing + Lone Wolf": {
       "added": {
@@ -4315,7 +4314,7 @@
        "Lone Wolf": 1
       },
       "removed": {},
-      "gain": -0.96943
+      "gain": -0.97217
      },
      "Rapid Killing + Mortal Shots": {
       "added": {
@@ -4323,7 +4322,7 @@
        "Mortal Shots": 5
       },
       "removed": {},
-      "gain": -0.00157
+      "gain": 0.00978
      },
      "Rapid Killing + Rapid Recuperation": {
       "added": {
@@ -4331,7 +4330,7 @@
        "Rapid Recuperation": 2
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Rapid Killing + Barrage": {
       "added": {
@@ -4339,7 +4338,7 @@
        "Barrage": 3
       },
       "removed": {},
-      "gain": 0.00087
+      "gain": 0.00948
      },
      "Rapid Killing + Scatter Shot": {
       "added": {
@@ -4347,7 +4346,7 @@
        "Scatter Shot": 1
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Rapid Killing + Ranged Weapon Specialization": {
       "added": {
@@ -4355,7 +4354,7 @@
        "Ranged Weapon Specialization": 5
       },
       "removed": {},
-      "gain": 0.00305
+      "gain": 0.01371
      },
      "Rapid Killing + Sniper Shot": {
       "added": {
@@ -4363,7 +4362,7 @@
        "Sniper Shot": 1
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Rapid Killing + Savage Strikes": {
       "added": {
@@ -4371,7 +4370,7 @@
        "Savage Strikes": 2
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Rapid Killing + Clever Traps": {
       "added": {
@@ -4379,7 +4378,7 @@
        "Clever Traps": 2
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Rapid Killing + Surefooted": {
       "added": {
@@ -4387,7 +4386,7 @@
        "Surefooted": 3
       },
       "removed": {},
-      "gain": 0.01091
+      "gain": 0.02125
      },
      "Rapid Killing + Survival Tactics": {
       "added": {
@@ -4395,7 +4394,7 @@
        "Survival Tactics": 2
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Rapid Killing + Predator's Edge": {
       "added": {
@@ -4403,7 +4402,7 @@
        "Predator's Edge": 5
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Rapid Killing + Counterattack": {
       "added": {
@@ -4411,7 +4410,7 @@
        "Counterattack": 1
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Rapid Killing + Resourcefulness": {
       "added": {
@@ -4419,7 +4418,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.00454
+      "gain": 0.00076
      },
      "Rapid Killing + Expose Prey": {
       "added": {
@@ -4427,7 +4426,7 @@
        "Expose Prey": 2
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Rapid Killing + Survivalist's Discipline": {
       "added": {
@@ -4435,7 +4434,7 @@
        "Survivalist's Discipline": 2
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Rapid Killing + Strider Kick": {
       "added": {
@@ -4443,7 +4442,7 @@
        "Strider Kick": 1
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Rapid Killing + Lacerating Strikes": {
       "added": {
@@ -4451,7 +4450,7 @@
        "Lacerating Strikes": 1
       },
       "removed": {},
-      "gain": -0.00246
+      "gain": 0.00078
      },
      "Improved Arcane Shot + Lone Wolf": {
       "added": {
@@ -4459,7 +4458,7 @@
        "Lone Wolf": 1
       },
       "removed": {},
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Improved Arcane Shot + Mortal Shots": {
       "added": {
@@ -4467,7 +4466,7 @@
        "Mortal Shots": 5
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00709
      },
      "Improved Arcane Shot + Rapid Recuperation": {
       "added": {
@@ -4483,7 +4482,7 @@
        "Barrage": 3
       },
       "removed": {},
-      "gain": -0.00152
+      "gain": 0.00618
      },
      "Improved Arcane Shot + Scatter Shot": {
       "added": {
@@ -4499,7 +4498,7 @@
        "Ranged Weapon Specialization": 5
       },
       "removed": {},
-      "gain": 0.00541
+      "gain": 0.01153
      },
      "Improved Arcane Shot + Sniper Shot": {
       "added": {
@@ -4515,7 +4514,7 @@
        "Savage Strikes": 2
       },
       "removed": {},
-      "gain": 0.0
+      "gain": 7e-05
      },
      "Improved Arcane Shot + Clever Traps": {
       "added": {
@@ -4531,7 +4530,7 @@
        "Surefooted": 3
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Improved Arcane Shot + Survival Tactics": {
       "added": {
@@ -4563,7 +4562,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.00228
+      "gain": 0.00269
      },
      "Improved Arcane Shot + Expose Prey": {
       "added": {
@@ -4603,7 +4602,7 @@
        "Mortal Shots": 5
       },
       "removed": {},
-      "gain": -0.96908
+      "gain": -0.97195
      },
      "Lone Wolf + Rapid Recuperation": {
       "added": {
@@ -4611,7 +4610,7 @@
        "Rapid Recuperation": 2
       },
       "removed": {},
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Lone Wolf + Barrage": {
       "added": {
@@ -4619,7 +4618,7 @@
        "Barrage": 3
       },
       "removed": {},
-      "gain": -0.96891
+      "gain": -0.97153
      },
      "Lone Wolf + Scatter Shot": {
       "added": {
@@ -4627,7 +4626,7 @@
        "Scatter Shot": 1
       },
       "removed": {},
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Lone Wolf + Ranged Weapon Specialization": {
       "added": {
@@ -4635,7 +4634,7 @@
        "Ranged Weapon Specialization": 5
       },
       "removed": {},
-      "gain": -0.96849
+      "gain": -0.97114
      },
      "Lone Wolf + Sniper Shot": {
       "added": {
@@ -4643,7 +4642,7 @@
        "Sniper Shot": 1
       },
       "removed": {},
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Lone Wolf + Savage Strikes": {
       "added": {
@@ -4651,7 +4650,7 @@
        "Savage Strikes": 2
       },
       "removed": {},
-      "gain": -0.96906
+      "gain": -0.97185
      },
      "Lone Wolf + Clever Traps": {
       "added": {
@@ -4659,7 +4658,7 @@
        "Clever Traps": 2
       },
       "removed": {},
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Lone Wolf + Surefooted": {
       "added": {
@@ -4667,7 +4666,7 @@
        "Surefooted": 3
       },
       "removed": {},
-      "gain": -0.96826
+      "gain": -0.97073
      },
      "Lone Wolf + Survival Tactics": {
       "added": {
@@ -4675,7 +4674,7 @@
        "Survival Tactics": 2
       },
       "removed": {},
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Lone Wolf + Predator's Edge": {
       "added": {
@@ -4683,7 +4682,7 @@
        "Predator's Edge": 5
       },
       "removed": {},
-      "gain": -0.96947
+      "gain": -0.97198
      },
      "Lone Wolf + Counterattack": {
       "added": {
@@ -4691,7 +4690,7 @@
        "Counterattack": 1
       },
       "removed": {},
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Lone Wolf + Resourcefulness": {
       "added": {
@@ -4699,7 +4698,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.96945
+      "gain": -0.9721
      },
      "Lone Wolf + Expose Prey": {
       "added": {
@@ -4707,7 +4706,7 @@
        "Expose Prey": 2
       },
       "removed": {},
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Lone Wolf + Survivalist's Discipline": {
       "added": {
@@ -4715,7 +4714,7 @@
        "Survivalist's Discipline": 2
       },
       "removed": {},
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Lone Wolf + Strider Kick": {
       "added": {
@@ -4723,7 +4722,7 @@
        "Strider Kick": 1
       },
       "removed": {},
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Lone Wolf + Lacerating Strikes": {
       "added": {
@@ -4731,7 +4730,7 @@
        "Lacerating Strikes": 1
       },
       "removed": {},
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Mortal Shots + Rapid Recuperation": {
       "added": {
@@ -4739,7 +4738,7 @@
        "Rapid Recuperation": 2
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00709
      },
      "Mortal Shots + Barrage": {
       "added": {
@@ -4747,7 +4746,7 @@
        "Barrage": 3
       },
       "removed": {},
-      "gain": 0.00474
+      "gain": 0.01211
      },
      "Mortal Shots + Scatter Shot": {
       "added": {
@@ -4755,7 +4754,7 @@
        "Scatter Shot": 1
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00709
      },
      "Mortal Shots + Ranged Weapon Specialization": {
       "added": {
@@ -4763,7 +4762,7 @@
        "Ranged Weapon Specialization": 5
       },
       "removed": {},
-      "gain": 0.00984
+      "gain": 0.02091
      },
      "Mortal Shots + Sniper Shot": {
       "added": {
@@ -4771,7 +4770,7 @@
        "Sniper Shot": 1
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00709
      },
      "Mortal Shots + Savage Strikes": {
       "added": {
@@ -4779,7 +4778,7 @@
        "Savage Strikes": 2
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00709
      },
      "Mortal Shots + Clever Traps": {
       "added": {
@@ -4787,7 +4786,7 @@
        "Clever Traps": 2
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00709
      },
      "Mortal Shots + Surefooted": {
       "added": {
@@ -4795,7 +4794,7 @@
        "Surefooted": 3
       },
       "removed": {},
-      "gain": 0.01768
+      "gain": 0.02186
      },
      "Mortal Shots + Survival Tactics": {
       "added": {
@@ -4803,7 +4802,7 @@
        "Survival Tactics": 2
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00709
      },
      "Mortal Shots + Predator's Edge": {
       "added": {
@@ -4811,7 +4810,7 @@
        "Predator's Edge": 5
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00715
      },
      "Mortal Shots + Counterattack": {
       "added": {
@@ -4819,7 +4818,7 @@
        "Counterattack": 1
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00709
      },
      "Mortal Shots + Resourcefulness": {
       "added": {
@@ -4827,7 +4826,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": 0.00325
+      "gain": 0.00925
      },
      "Mortal Shots + Expose Prey": {
       "added": {
@@ -4835,7 +4834,7 @@
        "Expose Prey": 2
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00709
      },
      "Mortal Shots + Survivalist's Discipline": {
       "added": {
@@ -4843,7 +4842,7 @@
        "Survivalist's Discipline": 2
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00709
      },
      "Mortal Shots + Strider Kick": {
       "added": {
@@ -4851,7 +4850,7 @@
        "Strider Kick": 1
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00709
      },
      "Mortal Shots + Lacerating Strikes": {
       "added": {
@@ -4859,7 +4858,7 @@
        "Lacerating Strikes": 1
       },
       "removed": {},
-      "gain": 0.00092
+      "gain": 0.00709
      },
      "Rapid Recuperation + Barrage": {
       "added": {
@@ -4867,7 +4866,7 @@
        "Barrage": 3
       },
       "removed": {},
-      "gain": -0.00152
+      "gain": 0.00618
      },
      "Rapid Recuperation + Scatter Shot": {
       "added": {
@@ -4883,7 +4882,7 @@
        "Ranged Weapon Specialization": 5
       },
       "removed": {},
-      "gain": 0.00541
+      "gain": 0.01153
      },
      "Rapid Recuperation + Sniper Shot": {
       "added": {
@@ -4899,7 +4898,7 @@
        "Savage Strikes": 2
       },
       "removed": {},
-      "gain": 0.0
+      "gain": 7e-05
      },
      "Rapid Recuperation + Clever Traps": {
       "added": {
@@ -4915,7 +4914,7 @@
        "Surefooted": 3
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Rapid Recuperation + Survival Tactics": {
       "added": {
@@ -4947,7 +4946,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.00228
+      "gain": 0.00269
      },
      "Rapid Recuperation + Expose Prey": {
       "added": {
@@ -4987,7 +4986,7 @@
        "Scatter Shot": 1
       },
       "removed": {},
-      "gain": -0.00152
+      "gain": 0.00618
      },
      "Barrage + Ranged Weapon Specialization": {
       "added": {
@@ -4995,7 +4994,7 @@
        "Ranged Weapon Specialization": 5
       },
       "removed": {},
-      "gain": 0.01205
+      "gain": 0.02253
      },
      "Barrage + Sniper Shot": {
       "added": {
@@ -5003,7 +5002,7 @@
        "Sniper Shot": 1
       },
       "removed": {},
-      "gain": -0.00152
+      "gain": 0.00618
      },
      "Barrage + Savage Strikes": {
       "added": {
@@ -5011,7 +5010,7 @@
        "Savage Strikes": 2
       },
       "removed": {},
-      "gain": -0.00152
+      "gain": 0.00754
      },
      "Barrage + Clever Traps": {
       "added": {
@@ -5019,7 +5018,7 @@
        "Clever Traps": 2
       },
       "removed": {},
-      "gain": -0.00152
+      "gain": 0.00618
      },
      "Barrage + Surefooted": {
       "added": {
@@ -5027,7 +5026,7 @@
        "Surefooted": 3
       },
       "removed": {},
-      "gain": 0.01437
+      "gain": 0.02315
      },
      "Barrage + Survival Tactics": {
       "added": {
@@ -5035,7 +5034,7 @@
        "Survival Tactics": 2
       },
       "removed": {},
-      "gain": -0.00152
+      "gain": 0.00618
      },
      "Barrage + Predator's Edge": {
       "added": {
@@ -5043,7 +5042,7 @@
        "Predator's Edge": 5
       },
       "removed": {},
-      "gain": -0.00165
+      "gain": 0.00721
      },
      "Barrage + Counterattack": {
       "added": {
@@ -5051,7 +5050,7 @@
        "Counterattack": 1
       },
       "removed": {},
-      "gain": -0.00152
+      "gain": 0.00618
      },
      "Barrage + Resourcefulness": {
       "added": {
@@ -5059,7 +5058,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.00105
+      "gain": 0.00709
      },
      "Barrage + Expose Prey": {
       "added": {
@@ -5067,7 +5066,7 @@
        "Expose Prey": 2
       },
       "removed": {},
-      "gain": -0.00152
+      "gain": 0.00618
      },
      "Barrage + Survivalist's Discipline": {
       "added": {
@@ -5075,7 +5074,7 @@
        "Survivalist's Discipline": 2
       },
       "removed": {},
-      "gain": -0.00152
+      "gain": 0.00618
      },
      "Barrage + Strider Kick": {
       "added": {
@@ -5083,7 +5082,7 @@
        "Strider Kick": 1
       },
       "removed": {},
-      "gain": -0.00152
+      "gain": 0.00618
      },
      "Barrage + Lacerating Strikes": {
       "added": {
@@ -5091,7 +5090,7 @@
        "Lacerating Strikes": 1
       },
       "removed": {},
-      "gain": -0.00152
+      "gain": 0.00618
      },
      "Scatter Shot + Ranged Weapon Specialization": {
       "added": {
@@ -5099,7 +5098,7 @@
        "Ranged Weapon Specialization": 5
       },
       "removed": {},
-      "gain": 0.00541
+      "gain": 0.01153
      },
      "Scatter Shot + Sniper Shot": {
       "added": {
@@ -5115,7 +5114,7 @@
        "Savage Strikes": 2
       },
       "removed": {},
-      "gain": 0.0
+      "gain": 7e-05
      },
      "Scatter Shot + Clever Traps": {
       "added": {
@@ -5131,7 +5130,7 @@
        "Surefooted": 3
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Scatter Shot + Survival Tactics": {
       "added": {
@@ -5163,7 +5162,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.00228
+      "gain": 0.00269
      },
      "Scatter Shot + Expose Prey": {
       "added": {
@@ -5203,7 +5202,7 @@
        "Sniper Shot": 1
       },
       "removed": {},
-      "gain": 0.00541
+      "gain": 0.01153
      },
      "Ranged Weapon Specialization + Savage Strikes": {
       "added": {
@@ -5211,7 +5210,7 @@
        "Savage Strikes": 2
       },
       "removed": {},
-      "gain": 0.00735
+      "gain": 0.01075
      },
      "Ranged Weapon Specialization + Clever Traps": {
       "added": {
@@ -5219,7 +5218,7 @@
        "Clever Traps": 2
       },
       "removed": {},
-      "gain": 0.00541
+      "gain": 0.01153
      },
      "Ranged Weapon Specialization + Surefooted": {
       "added": {
@@ -5227,7 +5226,7 @@
        "Surefooted": 3
       },
       "removed": {},
-      "gain": 0.0231
+      "gain": 0.03231
      },
      "Ranged Weapon Specialization + Survival Tactics": {
       "added": {
@@ -5235,7 +5234,7 @@
        "Survival Tactics": 2
       },
       "removed": {},
-      "gain": 0.00541
+      "gain": 0.01153
      },
      "Ranged Weapon Specialization + Predator's Edge": {
       "added": {
@@ -5243,7 +5242,7 @@
        "Predator's Edge": 5
       },
       "removed": {},
-      "gain": 0.00573
+      "gain": 0.01153
      },
      "Ranged Weapon Specialization + Counterattack": {
       "added": {
@@ -5251,7 +5250,7 @@
        "Counterattack": 1
       },
       "removed": {},
-      "gain": 0.00541
+      "gain": 0.01153
      },
      "Ranged Weapon Specialization + Resourcefulness": {
       "added": {
@@ -5259,7 +5258,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": 0.00376
+      "gain": 0.01402
      },
      "Ranged Weapon Specialization + Expose Prey": {
       "added": {
@@ -5267,7 +5266,7 @@
        "Expose Prey": 2
       },
       "removed": {},
-      "gain": 0.00541
+      "gain": 0.01153
      },
      "Ranged Weapon Specialization + Survivalist's Discipline": {
       "added": {
@@ -5275,7 +5274,7 @@
        "Survivalist's Discipline": 2
       },
       "removed": {},
-      "gain": 0.00541
+      "gain": 0.01153
      },
      "Ranged Weapon Specialization + Strider Kick": {
       "added": {
@@ -5283,7 +5282,7 @@
        "Strider Kick": 1
       },
       "removed": {},
-      "gain": 0.00541
+      "gain": 0.01153
      },
      "Ranged Weapon Specialization + Lacerating Strikes": {
       "added": {
@@ -5291,7 +5290,7 @@
        "Lacerating Strikes": 1
       },
       "removed": {},
-      "gain": 0.00541
+      "gain": 0.01153
      },
      "Sniper Shot + Savage Strikes": {
       "added": {
@@ -5299,7 +5298,7 @@
        "Savage Strikes": 2
       },
       "removed": {},
-      "gain": 0.0
+      "gain": 7e-05
      },
      "Sniper Shot + Clever Traps": {
       "added": {
@@ -5315,7 +5314,7 @@
        "Surefooted": 3
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Sniper Shot + Survival Tactics": {
       "added": {
@@ -5347,7 +5346,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.00228
+      "gain": 0.00269
      },
      "Sniper Shot + Expose Prey": {
       "added": {
@@ -5387,7 +5386,7 @@
        "Clever Traps": 2
       },
       "removed": {},
-      "gain": 0.0
+      "gain": 7e-05
      },
      "Savage Strikes + Surefooted": {
       "added": {
@@ -5395,7 +5394,7 @@
        "Surefooted": 3
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Savage Strikes + Survival Tactics": {
       "added": {
@@ -5403,7 +5402,7 @@
        "Survival Tactics": 2
       },
       "removed": {},
-      "gain": 0.0
+      "gain": 7e-05
      },
      "Savage Strikes + Predator's Edge": {
       "added": {
@@ -5411,7 +5410,7 @@
        "Predator's Edge": 5
       },
       "removed": {},
-      "gain": 0.0
+      "gain": 0.00014
      },
      "Savage Strikes + Counterattack": {
       "added": {
@@ -5419,7 +5418,7 @@
        "Counterattack": 1
       },
       "removed": {},
-      "gain": 0.0
+      "gain": 7e-05
      },
      "Savage Strikes + Resourcefulness": {
       "added": {
@@ -5427,7 +5426,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.00228
+      "gain": 0.00264
      },
      "Savage Strikes + Expose Prey": {
       "added": {
@@ -5435,7 +5434,7 @@
        "Expose Prey": 2
       },
       "removed": {},
-      "gain": 0.0
+      "gain": 7e-05
      },
      "Savage Strikes + Survivalist's Discipline": {
       "added": {
@@ -5443,7 +5442,7 @@
        "Survivalist's Discipline": 2
       },
       "removed": {},
-      "gain": 0.0
+      "gain": 7e-05
      },
      "Savage Strikes + Strider Kick": {
       "added": {
@@ -5451,7 +5450,7 @@
        "Strider Kick": 1
       },
       "removed": {},
-      "gain": 0.0
+      "gain": 7e-05
      },
      "Savage Strikes + Lacerating Strikes": {
       "added": {
@@ -5459,7 +5458,7 @@
        "Lacerating Strikes": 1
       },
       "removed": {},
-      "gain": 0.0
+      "gain": 7e-05
      },
      "Clever Traps + Surefooted": {
       "added": {
@@ -5467,7 +5466,7 @@
        "Surefooted": 3
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Clever Traps + Survival Tactics": {
       "added": {
@@ -5499,7 +5498,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.00228
+      "gain": 0.00269
      },
      "Clever Traps + Expose Prey": {
       "added": {
@@ -5539,7 +5538,7 @@
        "Survival Tactics": 2
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Surefooted + Predator's Edge": {
       "added": {
@@ -5547,7 +5546,7 @@
        "Predator's Edge": 5
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Surefooted + Counterattack": {
       "added": {
@@ -5555,7 +5554,7 @@
        "Counterattack": 1
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Surefooted + Resourcefulness": {
       "added": {
@@ -5563,7 +5562,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": 0.01329
+      "gain": 0.01877
      },
      "Surefooted + Expose Prey": {
       "added": {
@@ -5571,7 +5570,7 @@
        "Expose Prey": 2
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Surefooted + Survivalist's Discipline": {
       "added": {
@@ -5579,7 +5578,7 @@
        "Survivalist's Discipline": 2
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Surefooted + Strider Kick": {
       "added": {
@@ -5587,7 +5586,7 @@
        "Strider Kick": 1
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Surefooted + Lacerating Strikes": {
       "added": {
@@ -5595,7 +5594,7 @@
        "Lacerating Strikes": 1
       },
       "removed": {},
-      "gain": 0.01549
+      "gain": 0.01795
      },
      "Survival Tactics + Predator's Edge": {
       "added": {
@@ -5619,7 +5618,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.00228
+      "gain": 0.00269
      },
      "Survival Tactics + Expose Prey": {
       "added": {
@@ -5667,7 +5666,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.00221
+      "gain": 0.00269
      },
      "Predator's Edge + Expose Prey": {
       "added": {
@@ -5707,7 +5706,7 @@
        "Resourcefulness": 2
       },
       "removed": {},
-      "gain": -0.00228
+      "gain": 0.00269
      },
      "Counterattack + Expose Prey": {
       "added": {
@@ -5747,7 +5746,7 @@
        "Expose Prey": 2
       },
       "removed": {},
-      "gain": -0.00228
+      "gain": 0.00269
      },
      "Resourcefulness + Survivalist's Discipline": {
       "added": {
@@ -5755,7 +5754,7 @@
        "Survivalist's Discipline": 2
       },
       "removed": {},
-      "gain": -0.00228
+      "gain": 0.00269
      },
      "Resourcefulness + Strider Kick": {
       "added": {
@@ -5763,7 +5762,7 @@
        "Strider Kick": 1
       },
       "removed": {},
-      "gain": -0.00228
+      "gain": 0.00269
      },
      "Resourcefulness + Lacerating Strikes": {
       "added": {
@@ -5771,7 +5770,7 @@
        "Lacerating Strikes": 1
       },
       "removed": {},
-      "gain": -0.00228
+      "gain": 0.00269
      },
      "Expose Prey + Survivalist's Discipline": {
       "added": {
@@ -5828,7 +5827,7 @@
       "removed": {
        "Lethal Attacks": 5
       },
-      "gain": -0.02789
+      "gain": -0.01832
      },
      "Summon Hawk - Improved Stings": {
       "added": {
@@ -5837,7 +5836,7 @@
       "removed": {
        "Improved Stings": 3
       },
-      "gain": -0.01826
+      "gain": -0.01354
      },
      "Summon Hawk - Efficiency": {
       "added": {
@@ -5846,7 +5845,7 @@
       "removed": {
        "Efficiency": 5
       },
-      "gain": -0.02943
+      "gain": -0.02175
      },
      "Summon Hawk - Careful Aim": {
       "added": {
@@ -5855,7 +5854,7 @@
       "removed": {
        "Careful Aim": 2
       },
-      "gain": -0.00906
+      "gain": -0.00748
      },
      "Summon Hawk - Trueshot Aura": {
       "added": {
@@ -5864,7 +5863,7 @@
       "removed": {
        "Trueshot Aura": 1
       },
-      "gain": -0.01931
+      "gain": -0.01264
      },
      "Summon Hawk - Improved Tracking": {
       "added": {
@@ -5873,7 +5872,7 @@
       "removed": {
        "Improved Tracking": 4
       },
-      "gain": -0.01565
+      "gain": -0.0127
      },
      "Improved Concussive Shot - Deadly Aspects": {
       "added": {
@@ -5882,7 +5881,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01544
+      "gain": -0.00731
      },
      "Improved Concussive Shot - Focused Fire": {
       "added": {
@@ -5891,7 +5890,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01475
+      "gain": -0.00919
      },
      "Improved Concussive Shot - Unleashed Fury": {
       "added": {
@@ -5900,7 +5899,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.0432
+      "gain": -0.037
      },
      "Improved Concussive Shot - Ferocity": {
       "added": {
@@ -5909,7 +5908,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03028
+      "gain": -0.0273
      },
      "Improved Concussive Shot - Intimidation": {
       "added": {
@@ -5918,7 +5917,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00187
+      "gain": 0.00489
      },
      "Improved Concussive Shot - Bestial Discipline": {
       "added": {
@@ -5927,7 +5926,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.0295
+      "gain": -0.02542
      },
      "Improved Concussive Shot - Frenzy": {
       "added": {
@@ -5936,7 +5935,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.0252
+      "gain": -0.02149
      },
      "Improved Concussive Shot - Bestial Wrath": {
       "added": {
@@ -5945,7 +5944,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.5542
+      "gain": -0.5532
      },
      "Improved Concussive Shot - Improved Tracking": {
       "added": {
@@ -5954,7 +5953,7 @@
       "removed": {
        "Improved Tracking": 4
       },
-      "gain": -0.01565
+      "gain": -0.0127
      },
      "Rapid Killing - Deadly Aspects": {
       "added": {
@@ -5963,7 +5962,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.0144
+      "gain": -0.00905
      },
      "Rapid Killing - Focused Fire": {
       "added": {
@@ -5972,7 +5971,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01555
+      "gain": -0.0073
      },
      "Rapid Killing - Unleashed Fury": {
       "added": {
@@ -5981,7 +5980,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.04189
+      "gain": -0.03575
      },
      "Rapid Killing - Ferocity": {
       "added": {
@@ -5990,7 +5989,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03093
+      "gain": -0.022
      },
      "Rapid Killing - Intimidation": {
       "added": {
@@ -5999,7 +5998,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00074
+      "gain": 0.00528
      },
      "Rapid Killing - Bestial Discipline": {
       "added": {
@@ -6008,7 +6007,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.03191
+      "gain": -0.02128
      },
      "Rapid Killing - Frenzy": {
       "added": {
@@ -6017,7 +6016,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.02561
+      "gain": -0.01724
      },
      "Rapid Killing - Bestial Wrath": {
       "added": {
@@ -6026,7 +6025,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.55491
+      "gain": -0.5539
      },
      "Rapid Killing - Improved Tracking": {
       "added": {
@@ -6035,7 +6034,7 @@
       "removed": {
        "Improved Tracking": 4
       },
-      "gain": -0.01587
+      "gain": -0.01051
      },
      "Improved Arcane Shot - Deadly Aspects": {
       "added": {
@@ -6044,7 +6043,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01544
+      "gain": -0.00731
      },
      "Improved Arcane Shot - Focused Fire": {
       "added": {
@@ -6053,7 +6052,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01475
+      "gain": -0.00919
      },
      "Improved Arcane Shot - Unleashed Fury": {
       "added": {
@@ -6062,7 +6061,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.0432
+      "gain": -0.037
      },
      "Improved Arcane Shot - Ferocity": {
       "added": {
@@ -6071,7 +6070,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03028
+      "gain": -0.0273
      },
      "Improved Arcane Shot - Intimidation": {
       "added": {
@@ -6080,7 +6079,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00187
+      "gain": 0.00489
      },
      "Improved Arcane Shot - Bestial Discipline": {
       "added": {
@@ -6089,7 +6088,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.0295
+      "gain": -0.02542
      },
      "Improved Arcane Shot - Frenzy": {
       "added": {
@@ -6098,7 +6097,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.0252
+      "gain": -0.02149
      },
      "Improved Arcane Shot - Bestial Wrath": {
       "added": {
@@ -6107,7 +6106,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.5542
+      "gain": -0.5532
      },
      "Improved Arcane Shot - Improved Tracking": {
       "added": {
@@ -6116,7 +6115,7 @@
       "removed": {
        "Improved Tracking": 4
       },
-      "gain": -0.01565
+      "gain": -0.0127
      },
      "Lone Wolf - Deadly Aspects": {
       "added": {
@@ -6125,7 +6124,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.56581
+      "gain": -0.61689
      },
      "Lone Wolf - Focused Fire": {
       "added": {
@@ -6134,7 +6133,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.56324
+      "gain": -0.61857
      },
      "Lone Wolf - Unleashed Fury": {
       "added": {
@@ -6143,7 +6142,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.56324
+      "gain": -0.61857
      },
      "Lone Wolf - Ferocity": {
       "added": {
@@ -6152,7 +6151,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.56324
+      "gain": -0.61857
      },
      "Lone Wolf - Intimidation": {
       "added": {
@@ -6161,7 +6160,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Lone Wolf - Bestial Discipline": {
       "added": {
@@ -6170,7 +6169,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.56772
+      "gain": -0.61869
      },
      "Lone Wolf - Frenzy": {
       "added": {
@@ -6179,7 +6178,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.56324
+      "gain": -0.61857
      },
      "Lone Wolf - Bestial Wrath": {
       "added": {
@@ -6188,7 +6187,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.96983
+      "gain": -0.97225
      },
      "Lone Wolf - Improved Tracking": {
       "added": {
@@ -6197,7 +6196,7 @@
       "removed": {
        "Improved Tracking": 4
       },
-      "gain": -0.97163
+      "gain": -0.97415
      },
      "Mortal Shots - Deadly Aspects": {
       "added": {
@@ -6206,7 +6205,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.00767
+      "gain": -0.00357
      },
      "Mortal Shots - Focused Fire": {
       "added": {
@@ -6215,7 +6214,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.00968
+      "gain": -0.00169
      },
      "Mortal Shots - Unleashed Fury": {
       "added": {
@@ -6224,7 +6223,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.03162
+      "gain": -0.03451
      },
      "Mortal Shots - Ferocity": {
       "added": {
@@ -6233,7 +6232,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.02587
+      "gain": -0.01851
      },
      "Mortal Shots - Intimidation": {
       "added": {
@@ -6242,7 +6241,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00667
+      "gain": 0.01063
      },
      "Mortal Shots - Bestial Discipline": {
       "added": {
@@ -6251,7 +6250,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.03166
+      "gain": -0.01593
      },
      "Mortal Shots - Frenzy": {
       "added": {
@@ -6260,7 +6259,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.02182
+      "gain": -0.01255
      },
      "Mortal Shots - Bestial Wrath": {
       "added": {
@@ -6269,7 +6268,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.55163
+      "gain": -0.55432
      },
      "Mortal Shots - Improved Tracking": {
       "added": {
@@ -6278,7 +6277,7 @@
       "removed": {
        "Improved Tracking": 4
       },
-      "gain": -0.00836
+      "gain": -0.00316
      },
      "Rapid Recuperation - Deadly Aspects": {
       "added": {
@@ -6287,7 +6286,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01544
+      "gain": -0.00731
      },
      "Rapid Recuperation - Focused Fire": {
       "added": {
@@ -6296,7 +6295,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01475
+      "gain": -0.00919
      },
      "Rapid Recuperation - Unleashed Fury": {
       "added": {
@@ -6305,7 +6304,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.0432
+      "gain": -0.037
      },
      "Rapid Recuperation - Ferocity": {
       "added": {
@@ -6314,7 +6313,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03028
+      "gain": -0.0273
      },
      "Rapid Recuperation - Intimidation": {
       "added": {
@@ -6323,7 +6322,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00187
+      "gain": 0.00489
      },
      "Rapid Recuperation - Bestial Discipline": {
       "added": {
@@ -6332,7 +6331,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.00911
+      "gain": -0.00486
      },
      "Rapid Recuperation - Frenzy": {
       "added": {
@@ -6341,7 +6340,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.0252
+      "gain": -0.02149
      },
      "Rapid Recuperation - Bestial Wrath": {
       "added": {
@@ -6350,7 +6349,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.5542
+      "gain": -0.5532
      },
      "Rapid Recuperation - Improved Tracking": {
       "added": {
@@ -6359,7 +6358,7 @@
       "removed": {
        "Improved Tracking": 4
       },
-      "gain": -0.01565
+      "gain": -0.0127
      },
      "Barrage - Deadly Aspects": {
       "added": {
@@ -6368,7 +6367,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01253
+      "gain": -0.00511
      },
      "Barrage - Focused Fire": {
       "added": {
@@ -6377,7 +6376,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01303
+      "gain": -0.00648
      },
      "Barrage - Unleashed Fury": {
       "added": {
@@ -6386,7 +6385,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.03536
+      "gain": -0.03141
      },
      "Barrage - Ferocity": {
       "added": {
@@ -6395,7 +6394,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.02367
+      "gain": -0.01968
      },
      "Barrage - Intimidation": {
       "added": {
@@ -6404,7 +6403,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00414
+      "gain": 0.00902
      },
      "Barrage - Bestial Discipline": {
       "added": {
@@ -6413,7 +6412,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.03472
+      "gain": -0.02457
      },
      "Barrage - Frenzy": {
       "added": {
@@ -6422,7 +6421,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.02437
+      "gain": -0.01365
      },
      "Barrage - Bestial Wrath": {
       "added": {
@@ -6431,7 +6430,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.55318
+      "gain": -0.55167
      },
      "Barrage - Improved Tracking": {
       "added": {
@@ -6440,7 +6439,7 @@
       "removed": {
        "Improved Tracking": 4
       },
-      "gain": -0.01131
+      "gain": -0.0074
      },
      "Scatter Shot - Deadly Aspects": {
       "added": {
@@ -6449,7 +6448,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01544
+      "gain": -0.00731
      },
      "Scatter Shot - Focused Fire": {
       "added": {
@@ -6458,7 +6457,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01475
+      "gain": -0.00919
      },
      "Scatter Shot - Unleashed Fury": {
       "added": {
@@ -6467,7 +6466,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.0432
+      "gain": -0.037
      },
      "Scatter Shot - Ferocity": {
       "added": {
@@ -6476,7 +6475,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03028
+      "gain": -0.0273
      },
      "Scatter Shot - Intimidation": {
       "added": {
@@ -6485,7 +6484,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00187
+      "gain": 0.00489
      },
      "Scatter Shot - Bestial Discipline": {
       "added": {
@@ -6494,7 +6493,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.0295
+      "gain": -0.02542
      },
      "Scatter Shot - Frenzy": {
       "added": {
@@ -6503,7 +6502,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.0252
+      "gain": -0.02149
      },
      "Scatter Shot - Bestial Wrath": {
       "added": {
@@ -6512,7 +6511,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.5542
+      "gain": -0.5532
      },
      "Scatter Shot - Improved Tracking": {
       "added": {
@@ -6521,7 +6520,7 @@
       "removed": {
        "Improved Tracking": 4
       },
-      "gain": -0.01565
+      "gain": -0.0127
      },
      "Ranged Weapon Specialization - Deadly Aspects": {
       "added": {
@@ -6530,7 +6529,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.00346
+      "gain": 0.00524
      },
      "Ranged Weapon Specialization - Focused Fire": {
       "added": {
@@ -6539,7 +6538,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.00378
+      "gain": 0.00513
      },
      "Ranged Weapon Specialization - Unleashed Fury": {
       "added": {
@@ -6548,7 +6547,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.02703
+      "gain": -0.02244
      },
      "Ranged Weapon Specialization - Ferocity": {
       "added": {
@@ -6557,7 +6556,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.02109
+      "gain": -0.01564
      },
      "Ranged Weapon Specialization - Intimidation": {
       "added": {
@@ -6566,7 +6565,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.01105
+      "gain": 0.01731
      },
      "Ranged Weapon Specialization - Bestial Discipline": {
       "added": {
@@ -6575,7 +6574,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.02245
+      "gain": -0.01582
      },
      "Ranged Weapon Specialization - Frenzy": {
       "added": {
@@ -6584,7 +6583,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.01703
+      "gain": -0.01003
      },
      "Ranged Weapon Specialization - Bestial Wrath": {
       "added": {
@@ -6593,7 +6592,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.55115
+      "gain": -0.54654
      },
      "Ranged Weapon Specialization - Improved Tracking": {
       "added": {
@@ -6602,7 +6601,7 @@
       "removed": {
        "Improved Tracking": 4
       },
-      "gain": -0.00083
+      "gain": 0.00176
      },
      "Sniper Shot - Deadly Aspects": {
       "added": {
@@ -6611,7 +6610,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01544
+      "gain": -0.00731
      },
      "Sniper Shot - Focused Fire": {
       "added": {
@@ -6620,7 +6619,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01475
+      "gain": -0.00919
      },
      "Sniper Shot - Unleashed Fury": {
       "added": {
@@ -6629,7 +6628,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.0432
+      "gain": -0.037
      },
      "Sniper Shot - Ferocity": {
       "added": {
@@ -6638,7 +6637,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03028
+      "gain": -0.0273
      },
      "Sniper Shot - Intimidation": {
       "added": {
@@ -6647,7 +6646,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00187
+      "gain": 0.00489
      },
      "Sniper Shot - Bestial Discipline": {
       "added": {
@@ -6656,7 +6655,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.0295
+      "gain": -0.02542
      },
      "Sniper Shot - Frenzy": {
       "added": {
@@ -6665,7 +6664,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.0252
+      "gain": -0.02149
      },
      "Sniper Shot - Bestial Wrath": {
       "added": {
@@ -6674,7 +6673,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.5542
+      "gain": -0.5532
      },
      "Sniper Shot - Improved Tracking": {
       "added": {
@@ -6683,7 +6682,7 @@
       "removed": {
        "Improved Tracking": 4
       },
-      "gain": -0.01565
+      "gain": -0.0127
      },
      "Savage Strikes - Deadly Aspects": {
       "added": {
@@ -6692,7 +6691,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01298
+      "gain": -0.00731
      },
      "Savage Strikes - Focused Fire": {
       "added": {
@@ -6701,7 +6700,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01475
+      "gain": -0.00899
      },
      "Savage Strikes - Unleashed Fury": {
       "added": {
@@ -6710,7 +6709,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.04291
+      "gain": -0.03702
      },
      "Savage Strikes - Ferocity": {
       "added": {
@@ -6719,7 +6718,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03018
+      "gain": -0.02423
      },
      "Savage Strikes - Intimidation": {
       "added": {
@@ -6728,7 +6727,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00187
+      "gain": 0.00489
      },
      "Savage Strikes - Bestial Discipline": {
       "added": {
@@ -6737,7 +6736,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.0295
+      "gain": -0.02542
      },
      "Savage Strikes - Frenzy": {
       "added": {
@@ -6746,7 +6745,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.02512
+      "gain": -0.02149
      },
      "Savage Strikes - Bestial Wrath": {
       "added": {
@@ -6755,7 +6754,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.55419
+      "gain": -0.5532
      },
      "Savage Strikes - Lethal Attacks": {
       "added": {
@@ -6764,7 +6763,7 @@
       "removed": {
        "Lethal Attacks": 5
       },
-      "gain": -0.02775
+      "gain": -0.01832
      },
      "Savage Strikes - Improved Stings": {
       "added": {
@@ -6773,7 +6772,7 @@
       "removed": {
        "Improved Stings": 3
       },
-      "gain": -0.01815
+      "gain": -0.01354
      },
      "Savage Strikes - Efficiency": {
       "added": {
@@ -6782,7 +6781,7 @@
       "removed": {
        "Efficiency": 5
       },
-      "gain": -0.0294
+      "gain": -0.02175
      },
      "Savage Strikes - Careful Aim": {
       "added": {
@@ -6791,7 +6790,7 @@
       "removed": {
        "Careful Aim": 2
       },
-      "gain": -0.00906
+      "gain": -0.00747
      },
      "Savage Strikes - Trueshot Aura": {
       "added": {
@@ -6800,7 +6799,7 @@
       "removed": {
        "Trueshot Aura": 1
       },
-      "gain": -0.0193
+      "gain": -0.01264
      },
      "Clever Traps - Deadly Aspects": {
       "added": {
@@ -6809,7 +6808,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01544
+      "gain": -0.00731
      },
      "Clever Traps - Focused Fire": {
       "added": {
@@ -6818,7 +6817,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01475
+      "gain": -0.00919
      },
      "Clever Traps - Unleashed Fury": {
       "added": {
@@ -6827,7 +6826,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.0432
+      "gain": -0.037
      },
      "Clever Traps - Ferocity": {
       "added": {
@@ -6836,7 +6835,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03028
+      "gain": -0.0273
      },
      "Clever Traps - Intimidation": {
       "added": {
@@ -6845,7 +6844,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00187
+      "gain": 0.00489
      },
      "Clever Traps - Bestial Discipline": {
       "added": {
@@ -6854,7 +6853,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.0295
+      "gain": -0.02542
      },
      "Clever Traps - Frenzy": {
       "added": {
@@ -6863,7 +6862,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.0252
+      "gain": -0.02149
      },
      "Clever Traps - Bestial Wrath": {
       "added": {
@@ -6872,7 +6871,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.5542
+      "gain": -0.5532
      },
      "Clever Traps - Lethal Attacks": {
       "added": {
@@ -6881,7 +6880,7 @@
       "removed": {
        "Lethal Attacks": 5
       },
-      "gain": -0.02789
+      "gain": -0.01832
      },
      "Clever Traps - Improved Stings": {
       "added": {
@@ -6890,7 +6889,7 @@
       "removed": {
        "Improved Stings": 3
       },
-      "gain": -0.01826
+      "gain": -0.01354
      },
      "Clever Traps - Efficiency": {
       "added": {
@@ -6899,7 +6898,7 @@
       "removed": {
        "Efficiency": 5
       },
-      "gain": -0.02943
+      "gain": -0.02175
      },
      "Clever Traps - Careful Aim": {
       "added": {
@@ -6908,7 +6907,7 @@
       "removed": {
        "Careful Aim": 2
       },
-      "gain": -0.00906
+      "gain": -0.00748
      },
      "Clever Traps - Trueshot Aura": {
       "added": {
@@ -6917,7 +6916,7 @@
       "removed": {
        "Trueshot Aura": 1
       },
-      "gain": -0.01931
+      "gain": -0.01264
      },
      "Surefooted - Deadly Aspects": {
       "added": {
@@ -6926,7 +6925,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": 0.00392
+      "gain": 0.00726
      },
      "Surefooted - Focused Fire": {
       "added": {
@@ -6935,7 +6934,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": 0.00362
+      "gain": 0.01027
      },
      "Surefooted - Unleashed Fury": {
       "added": {
@@ -6944,7 +6943,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.02501
+      "gain": -0.01873
      },
      "Surefooted - Ferocity": {
       "added": {
@@ -6953,7 +6952,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.01594
+      "gain": -0.00932
      },
      "Surefooted - Intimidation": {
       "added": {
@@ -6962,7 +6961,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.01743
+      "gain": 0.02384
      },
      "Surefooted - Bestial Discipline": {
       "added": {
@@ -6971,7 +6970,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.01961
+      "gain": -0.00988
      },
      "Surefooted - Frenzy": {
       "added": {
@@ -6980,7 +6979,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.01192
+      "gain": -0.00457
      },
      "Surefooted - Bestial Wrath": {
       "added": {
@@ -6989,7 +6988,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.54782
+      "gain": -0.54405
      },
      "Surefooted - Lethal Attacks": {
       "added": {
@@ -6998,7 +6997,7 @@
       "removed": {
        "Lethal Attacks": 5
       },
-      "gain": -0.01208
+      "gain": -0.00582
      },
      "Surefooted - Improved Stings": {
       "added": {
@@ -7007,7 +7006,7 @@
       "removed": {
        "Improved Stings": 3
       },
-      "gain": -0.00521
+      "gain": 0.00382
      },
      "Surefooted - Efficiency": {
       "added": {
@@ -7016,7 +7015,7 @@
       "removed": {
        "Efficiency": 5
       },
-      "gain": -0.01325
+      "gain": -0.00256
      },
      "Surefooted - Careful Aim": {
       "added": {
@@ -7025,7 +7024,7 @@
       "removed": {
        "Careful Aim": 2
       },
-      "gain": 0.01119
+      "gain": 0.01458
      },
      "Surefooted - Trueshot Aura": {
       "added": {
@@ -7034,7 +7033,7 @@
       "removed": {
        "Trueshot Aura": 1
       },
-      "gain": -0.00273
+      "gain": 0.00561
      },
      "Survival Tactics - Deadly Aspects": {
       "added": {
@@ -7043,7 +7042,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01544
+      "gain": -0.00731
      },
      "Survival Tactics - Focused Fire": {
       "added": {
@@ -7052,7 +7051,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01475
+      "gain": -0.00919
      },
      "Survival Tactics - Unleashed Fury": {
       "added": {
@@ -7061,7 +7060,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.0432
+      "gain": -0.037
      },
      "Survival Tactics - Ferocity": {
       "added": {
@@ -7070,7 +7069,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03028
+      "gain": -0.0273
      },
      "Survival Tactics - Intimidation": {
       "added": {
@@ -7079,7 +7078,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00187
+      "gain": 0.00489
      },
      "Survival Tactics - Bestial Discipline": {
       "added": {
@@ -7088,7 +7087,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.0295
+      "gain": -0.02542
      },
      "Survival Tactics - Frenzy": {
       "added": {
@@ -7097,7 +7096,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.0252
+      "gain": -0.02149
      },
      "Survival Tactics - Bestial Wrath": {
       "added": {
@@ -7106,7 +7105,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.5542
+      "gain": -0.5532
      },
      "Survival Tactics - Lethal Attacks": {
       "added": {
@@ -7115,7 +7114,7 @@
       "removed": {
        "Lethal Attacks": 5
       },
-      "gain": -0.02789
+      "gain": -0.01832
      },
      "Survival Tactics - Improved Stings": {
       "added": {
@@ -7124,7 +7123,7 @@
       "removed": {
        "Improved Stings": 3
       },
-      "gain": -0.01826
+      "gain": -0.01354
      },
      "Survival Tactics - Efficiency": {
       "added": {
@@ -7133,7 +7132,7 @@
       "removed": {
        "Efficiency": 5
       },
-      "gain": -0.02943
+      "gain": -0.02175
      },
      "Survival Tactics - Careful Aim": {
       "added": {
@@ -7142,7 +7141,7 @@
       "removed": {
        "Careful Aim": 2
       },
-      "gain": -0.00906
+      "gain": -0.00748
      },
      "Survival Tactics - Trueshot Aura": {
       "added": {
@@ -7151,7 +7150,7 @@
       "removed": {
        "Trueshot Aura": 1
       },
-      "gain": -0.01931
+      "gain": -0.01264
      },
      "Predator's Edge - Deadly Aspects": {
       "added": {
@@ -7160,7 +7159,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01544
+      "gain": -0.00731
      },
      "Predator's Edge - Focused Fire": {
       "added": {
@@ -7169,7 +7168,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01475
+      "gain": -0.00919
      },
      "Predator's Edge - Unleashed Fury": {
       "added": {
@@ -7178,7 +7177,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.04318
+      "gain": -0.03708
      },
      "Predator's Edge - Ferocity": {
       "added": {
@@ -7187,7 +7186,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03028
+      "gain": -0.0272
      },
      "Predator's Edge - Intimidation": {
       "added": {
@@ -7196,7 +7195,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00189
+      "gain": 0.00504
      },
      "Predator's Edge - Bestial Discipline": {
       "added": {
@@ -7205,7 +7204,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.0295
+      "gain": -0.02541
      },
      "Predator's Edge - Frenzy": {
       "added": {
@@ -7214,7 +7213,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.0252
+      "gain": -0.02159
      },
      "Predator's Edge - Bestial Wrath": {
       "added": {
@@ -7223,7 +7222,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.5542
+      "gain": -0.5532
      },
      "Predator's Edge - Lethal Attacks": {
       "added": {
@@ -7232,7 +7231,7 @@
       "removed": {
        "Lethal Attacks": 5
       },
-      "gain": -0.02789
+      "gain": -0.01832
      },
      "Predator's Edge - Improved Stings": {
       "added": {
@@ -7241,7 +7240,7 @@
       "removed": {
        "Improved Stings": 3
       },
-      "gain": -0.01822
+      "gain": -0.01354
      },
      "Predator's Edge - Efficiency": {
       "added": {
@@ -7250,7 +7249,7 @@
       "removed": {
        "Efficiency": 5
       },
-      "gain": -0.02943
+      "gain": -0.02174
      },
      "Predator's Edge - Careful Aim": {
       "added": {
@@ -7259,7 +7258,7 @@
       "removed": {
        "Careful Aim": 2
       },
-      "gain": -0.00906
+      "gain": -0.00743
      },
      "Predator's Edge - Trueshot Aura": {
       "added": {
@@ -7268,7 +7267,7 @@
       "removed": {
        "Trueshot Aura": 1
       },
-      "gain": -0.01931
+      "gain": -0.01264
      },
      "Counterattack - Deadly Aspects": {
       "added": {
@@ -7277,7 +7276,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01544
+      "gain": -0.00731
      },
      "Counterattack - Focused Fire": {
       "added": {
@@ -7286,7 +7285,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01475
+      "gain": -0.00919
      },
      "Counterattack - Unleashed Fury": {
       "added": {
@@ -7295,7 +7294,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.0432
+      "gain": -0.037
      },
      "Counterattack - Ferocity": {
       "added": {
@@ -7304,7 +7303,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03028
+      "gain": -0.0273
      },
      "Counterattack - Intimidation": {
       "added": {
@@ -7313,7 +7312,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00187
+      "gain": 0.00489
      },
      "Counterattack - Bestial Discipline": {
       "added": {
@@ -7322,7 +7321,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.0295
+      "gain": -0.02542
      },
      "Counterattack - Frenzy": {
       "added": {
@@ -7331,7 +7330,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.0252
+      "gain": -0.02149
      },
      "Counterattack - Bestial Wrath": {
       "added": {
@@ -7340,7 +7339,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.5542
+      "gain": -0.5532
      },
      "Counterattack - Lethal Attacks": {
       "added": {
@@ -7349,7 +7348,7 @@
       "removed": {
        "Lethal Attacks": 5
       },
-      "gain": -0.02789
+      "gain": -0.01832
      },
      "Counterattack - Improved Stings": {
       "added": {
@@ -7358,7 +7357,7 @@
       "removed": {
        "Improved Stings": 3
       },
-      "gain": -0.01826
+      "gain": -0.01354
      },
      "Counterattack - Efficiency": {
       "added": {
@@ -7367,7 +7366,7 @@
       "removed": {
        "Efficiency": 5
       },
-      "gain": -0.02943
+      "gain": -0.02175
      },
      "Counterattack - Careful Aim": {
       "added": {
@@ -7376,7 +7375,7 @@
       "removed": {
        "Careful Aim": 2
       },
-      "gain": -0.00906
+      "gain": -0.00748
      },
      "Counterattack - Trueshot Aura": {
       "added": {
@@ -7385,7 +7384,7 @@
       "removed": {
        "Trueshot Aura": 1
       },
-      "gain": -0.01931
+      "gain": -0.01264
      },
      "Resourcefulness - Deadly Aspects": {
       "added": {
@@ -7394,7 +7393,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01314
+      "gain": -0.00807
      },
      "Resourcefulness - Focused Fire": {
       "added": {
@@ -7403,7 +7402,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01343
+      "gain": -0.01264
      },
      "Resourcefulness - Unleashed Fury": {
       "added": {
@@ -7412,7 +7411,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.03802
+      "gain": -0.03575
      },
      "Resourcefulness - Ferocity": {
       "added": {
@@ -7421,7 +7420,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03077
+      "gain": -0.02127
      },
      "Resourcefulness - Intimidation": {
       "added": {
@@ -7430,7 +7429,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00601
+      "gain": 0.00694
      },
      "Resourcefulness - Bestial Discipline": {
       "added": {
@@ -7439,7 +7438,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.02411
+      "gain": -0.01773
      },
      "Resourcefulness - Frenzy": {
       "added": {
@@ -7448,7 +7447,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.02436
+      "gain": -0.02262
      },
      "Resourcefulness - Bestial Wrath": {
       "added": {
@@ -7457,7 +7456,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.55509
+      "gain": -0.55199
      },
      "Resourcefulness - Lethal Attacks": {
       "added": {
@@ -7466,7 +7465,7 @@
       "removed": {
        "Lethal Attacks": 5
       },
-      "gain": -0.02736
+      "gain": -0.01812
      },
      "Resourcefulness - Improved Stings": {
       "added": {
@@ -7475,7 +7474,7 @@
       "removed": {
        "Improved Stings": 3
       },
-      "gain": -0.02093
+      "gain": -0.01372
      },
      "Resourcefulness - Efficiency": {
       "added": {
@@ -7484,7 +7483,7 @@
       "removed": {
        "Efficiency": 5
       },
-      "gain": -0.02475
+      "gain": -0.01508
      },
      "Resourcefulness - Careful Aim": {
       "added": {
@@ -7493,7 +7492,7 @@
       "removed": {
        "Careful Aim": 2
       },
-      "gain": -0.00852
+      "gain": -0.0014
      },
      "Resourcefulness - Trueshot Aura": {
       "added": {
@@ -7502,7 +7501,7 @@
       "removed": {
        "Trueshot Aura": 1
       },
-      "gain": -0.01687
+      "gain": -0.01338
      },
      "Expose Prey - Deadly Aspects": {
       "added": {
@@ -7511,7 +7510,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01544
+      "gain": -0.00731
      },
      "Expose Prey - Focused Fire": {
       "added": {
@@ -7520,7 +7519,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01475
+      "gain": -0.00919
      },
      "Expose Prey - Unleashed Fury": {
       "added": {
@@ -7529,7 +7528,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.0432
+      "gain": -0.037
      },
      "Expose Prey - Ferocity": {
       "added": {
@@ -7538,7 +7537,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03028
+      "gain": -0.0273
      },
      "Expose Prey - Intimidation": {
       "added": {
@@ -7547,7 +7546,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00187
+      "gain": 0.00489
      },
      "Expose Prey - Bestial Discipline": {
       "added": {
@@ -7556,7 +7555,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.0295
+      "gain": -0.02542
      },
      "Expose Prey - Frenzy": {
       "added": {
@@ -7565,7 +7564,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.0252
+      "gain": -0.02149
      },
      "Expose Prey - Bestial Wrath": {
       "added": {
@@ -7574,7 +7573,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.5542
+      "gain": -0.5532
      },
      "Expose Prey - Lethal Attacks": {
       "added": {
@@ -7583,7 +7582,7 @@
       "removed": {
        "Lethal Attacks": 5
       },
-      "gain": -0.02789
+      "gain": -0.01832
      },
      "Expose Prey - Improved Stings": {
       "added": {
@@ -7592,7 +7591,7 @@
       "removed": {
        "Improved Stings": 3
       },
-      "gain": -0.01826
+      "gain": -0.01354
      },
      "Expose Prey - Efficiency": {
       "added": {
@@ -7601,7 +7600,7 @@
       "removed": {
        "Efficiency": 5
       },
-      "gain": -0.02943
+      "gain": -0.02175
      },
      "Expose Prey - Careful Aim": {
       "added": {
@@ -7610,7 +7609,7 @@
       "removed": {
        "Careful Aim": 2
       },
-      "gain": -0.00906
+      "gain": -0.00748
      },
      "Expose Prey - Trueshot Aura": {
       "added": {
@@ -7619,7 +7618,7 @@
       "removed": {
        "Trueshot Aura": 1
       },
-      "gain": -0.01931
+      "gain": -0.01264
      },
      "Survivalist's Discipline - Deadly Aspects": {
       "added": {
@@ -7628,7 +7627,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01544
+      "gain": -0.00731
      },
      "Survivalist's Discipline - Focused Fire": {
       "added": {
@@ -7637,7 +7636,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01475
+      "gain": -0.00919
      },
      "Survivalist's Discipline - Unleashed Fury": {
       "added": {
@@ -7646,7 +7645,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.0432
+      "gain": -0.037
      },
      "Survivalist's Discipline - Ferocity": {
       "added": {
@@ -7655,7 +7654,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03028
+      "gain": -0.0273
      },
      "Survivalist's Discipline - Intimidation": {
       "added": {
@@ -7664,7 +7663,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00187
+      "gain": 0.00489
      },
      "Survivalist's Discipline - Bestial Discipline": {
       "added": {
@@ -7673,7 +7672,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.0295
+      "gain": -0.02542
      },
      "Survivalist's Discipline - Frenzy": {
       "added": {
@@ -7682,7 +7681,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.0252
+      "gain": -0.02149
      },
      "Survivalist's Discipline - Bestial Wrath": {
       "added": {
@@ -7691,7 +7690,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.5542
+      "gain": -0.5532
      },
      "Survivalist's Discipline - Lethal Attacks": {
       "added": {
@@ -7700,7 +7699,7 @@
       "removed": {
        "Lethal Attacks": 5
       },
-      "gain": -0.02789
+      "gain": -0.01832
      },
      "Survivalist's Discipline - Improved Stings": {
       "added": {
@@ -7709,7 +7708,7 @@
       "removed": {
        "Improved Stings": 3
       },
-      "gain": -0.01826
+      "gain": -0.01354
      },
      "Survivalist's Discipline - Efficiency": {
       "added": {
@@ -7718,7 +7717,7 @@
       "removed": {
        "Efficiency": 5
       },
-      "gain": -0.02943
+      "gain": -0.02175
      },
      "Survivalist's Discipline - Careful Aim": {
       "added": {
@@ -7727,7 +7726,7 @@
       "removed": {
        "Careful Aim": 2
       },
-      "gain": -0.00906
+      "gain": -0.00748
      },
      "Survivalist's Discipline - Trueshot Aura": {
       "added": {
@@ -7736,7 +7735,7 @@
       "removed": {
        "Trueshot Aura": 1
       },
-      "gain": -0.01931
+      "gain": -0.01264
      },
      "Strider Kick - Deadly Aspects": {
       "added": {
@@ -7745,7 +7744,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01544
+      "gain": -0.00731
      },
      "Strider Kick - Focused Fire": {
       "added": {
@@ -7754,7 +7753,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01475
+      "gain": -0.00919
      },
      "Strider Kick - Unleashed Fury": {
       "added": {
@@ -7763,7 +7762,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.0432
+      "gain": -0.037
      },
      "Strider Kick - Ferocity": {
       "added": {
@@ -7772,7 +7771,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03028
+      "gain": -0.0273
      },
      "Strider Kick - Intimidation": {
       "added": {
@@ -7781,7 +7780,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00187
+      "gain": 0.00489
      },
      "Strider Kick - Bestial Discipline": {
       "added": {
@@ -7790,7 +7789,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.0295
+      "gain": -0.02542
      },
      "Strider Kick - Frenzy": {
       "added": {
@@ -7799,7 +7798,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.0252
+      "gain": -0.02149
      },
      "Strider Kick - Bestial Wrath": {
       "added": {
@@ -7808,7 +7807,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.5542
+      "gain": -0.5532
      },
      "Strider Kick - Lethal Attacks": {
       "added": {
@@ -7817,7 +7816,7 @@
       "removed": {
        "Lethal Attacks": 5
       },
-      "gain": -0.02789
+      "gain": -0.01832
      },
      "Strider Kick - Improved Stings": {
       "added": {
@@ -7826,7 +7825,7 @@
       "removed": {
        "Improved Stings": 3
       },
-      "gain": -0.01826
+      "gain": -0.01354
      },
      "Strider Kick - Efficiency": {
       "added": {
@@ -7835,7 +7834,7 @@
       "removed": {
        "Efficiency": 5
       },
-      "gain": -0.02943
+      "gain": -0.02175
      },
      "Strider Kick - Careful Aim": {
       "added": {
@@ -7844,7 +7843,7 @@
       "removed": {
        "Careful Aim": 2
       },
-      "gain": -0.00906
+      "gain": -0.00748
      },
      "Strider Kick - Trueshot Aura": {
       "added": {
@@ -7853,7 +7852,7 @@
       "removed": {
        "Trueshot Aura": 1
       },
-      "gain": -0.01931
+      "gain": -0.01264
      },
      "Lacerating Strikes - Deadly Aspects": {
       "added": {
@@ -7862,7 +7861,7 @@
       "removed": {
        "Deadly Aspects": 5
       },
-      "gain": -0.01544
+      "gain": -0.00731
      },
      "Lacerating Strikes - Focused Fire": {
       "added": {
@@ -7871,7 +7870,7 @@
       "removed": {
        "Focused Fire": 2
       },
-      "gain": -0.01475
+      "gain": -0.00919
      },
      "Lacerating Strikes - Unleashed Fury": {
       "added": {
@@ -7880,7 +7879,7 @@
       "removed": {
        "Unleashed Fury": 5
       },
-      "gain": -0.0432
+      "gain": -0.037
      },
      "Lacerating Strikes - Ferocity": {
       "added": {
@@ -7889,7 +7888,7 @@
       "removed": {
        "Ferocity": 5
       },
-      "gain": -0.03028
+      "gain": -0.0273
      },
      "Lacerating Strikes - Intimidation": {
       "added": {
@@ -7898,7 +7897,7 @@
       "removed": {
        "Intimidation": 1
       },
-      "gain": 0.00187
+      "gain": 0.00489
      },
      "Lacerating Strikes - Bestial Discipline": {
       "added": {
@@ -7907,7 +7906,7 @@
       "removed": {
        "Bestial Discipline": 2
       },
-      "gain": -0.0295
+      "gain": -0.02542
      },
      "Lacerating Strikes - Frenzy": {
       "added": {
@@ -7916,7 +7915,7 @@
       "removed": {
        "Frenzy": 5
       },
-      "gain": -0.0252
+      "gain": -0.02149
      },
      "Lacerating Strikes - Bestial Wrath": {
       "added": {
@@ -7925,7 +7924,7 @@
       "removed": {
        "Bestial Wrath": 1
       },
-      "gain": -0.5542
+      "gain": -0.5532
      },
      "Lacerating Strikes - Lethal Attacks": {
       "added": {
@@ -7934,7 +7933,7 @@
       "removed": {
        "Lethal Attacks": 5
       },
-      "gain": -0.02789
+      "gain": -0.01832
      },
      "Lacerating Strikes - Improved Stings": {
       "added": {
@@ -7943,7 +7942,7 @@
       "removed": {
        "Improved Stings": 3
       },
-      "gain": -0.01826
+      "gain": -0.01354
      },
      "Lacerating Strikes - Efficiency": {
       "added": {
@@ -7952,7 +7951,7 @@
       "removed": {
        "Efficiency": 5
       },
-      "gain": -0.02943
+      "gain": -0.02175
      },
      "Lacerating Strikes - Careful Aim": {
       "added": {
@@ -7961,7 +7960,7 @@
       "removed": {
        "Careful Aim": 2
       },
-      "gain": -0.00906
+      "gain": -0.00748
      },
      "Lacerating Strikes - Trueshot Aura": {
       "added": {
@@ -7970,7 +7969,7 @@
       "removed": {
        "Trueshot Aura": 1
       },
-      "gain": -0.01931
+      "gain": -0.01264
      },
      "-Deadly Aspects - Focused Fire": {
       "added": {},
@@ -7978,7 +7977,7 @@
        "Deadly Aspects": 5,
        "Focused Fire": 2
       },
-      "gain": -0.02689
+      "gain": -0.02126
      },
      "-Deadly Aspects - Unleashed Fury": {
       "added": {},
@@ -7986,7 +7985,7 @@
        "Deadly Aspects": 5,
        "Unleashed Fury": 5
       },
-      "gain": -0.05586
+      "gain": -0.04702
      },
      "-Deadly Aspects - Ferocity": {
       "added": {},
@@ -7994,7 +7993,7 @@
        "Deadly Aspects": 5,
        "Ferocity": 5
       },
-      "gain": -0.05033
+      "gain": -0.03999
      },
      "-Deadly Aspects - Intimidation": {
       "added": {},
@@ -8002,7 +8001,7 @@
        "Deadly Aspects": 5,
        "Intimidation": 1
       },
-      "gain": -0.00761
+      "gain": -0.00186
      },
      "-Deadly Aspects - Bestial Discipline": {
       "added": {},
@@ -8010,7 +8009,7 @@
        "Deadly Aspects": 5,
        "Bestial Discipline": 2
       },
-      "gain": -0.04362
+      "gain": -0.03664
      },
      "-Deadly Aspects - Frenzy": {
       "added": {},
@@ -8018,7 +8017,7 @@
        "Deadly Aspects": 5,
        "Frenzy": 5
       },
-      "gain": -0.03659
+      "gain": -0.03293
      },
      "-Deadly Aspects - Bestial Wrath": {
       "added": {},
@@ -8026,7 +8025,7 @@
        "Deadly Aspects": 5,
        "Bestial Wrath": 1
       },
-      "gain": -0.02498
+      "gain": -0.02174
      },
      "-Deadly Aspects - Lethal Attacks": {
       "added": {},
@@ -8034,7 +8033,7 @@
        "Deadly Aspects": 5,
        "Lethal Attacks": 5
       },
-      "gain": -0.03986
+      "gain": -0.03777
      },
      "-Deadly Aspects - Improved Stings": {
       "added": {},
@@ -8042,7 +8041,7 @@
        "Deadly Aspects": 5,
        "Improved Stings": 3
       },
-      "gain": -0.0256
+      "gain": -0.02598
      },
      "-Deadly Aspects - Efficiency": {
       "added": {},
@@ -8050,7 +8049,7 @@
        "Deadly Aspects": 5,
        "Efficiency": 5
       },
-      "gain": -0.03705
+      "gain": -0.02795
      },
      "-Deadly Aspects - Careful Aim": {
       "added": {},
@@ -8058,7 +8057,7 @@
        "Deadly Aspects": 5,
        "Careful Aim": 2
       },
-      "gain": -0.01561
+      "gain": -0.01027
      },
      "-Deadly Aspects - Trueshot Aura": {
       "added": {},
@@ -8066,7 +8065,7 @@
        "Deadly Aspects": 5,
        "Trueshot Aura": 1
       },
-      "gain": -0.03156
+      "gain": -0.02702
      },
      "-Deadly Aspects - Improved Tracking": {
       "added": {},
@@ -8074,7 +8073,7 @@
        "Deadly Aspects": 5,
        "Improved Tracking": 4
       },
-      "gain": -0.02484
+      "gain": -0.02132
      },
      "-Focused Fire - Unleashed Fury": {
       "added": {},
@@ -8082,7 +8081,7 @@
        "Focused Fire": 2,
        "Unleashed Fury": 5
       },
-      "gain": -0.05548
+      "gain": -0.04558
      },
      "-Focused Fire - Ferocity": {
       "added": {},
@@ -8090,7 +8089,7 @@
        "Focused Fire": 2,
        "Ferocity": 5
       },
-      "gain": -0.04122
+      "gain": -0.03616
      },
      "-Focused Fire - Intimidation": {
       "added": {},
@@ -8098,7 +8097,7 @@
        "Focused Fire": 2,
        "Intimidation": 1
       },
-      "gain": -0.00916
+      "gain": -0.00798
      },
      "-Focused Fire - Bestial Discipline": {
       "added": {},
@@ -8106,7 +8105,7 @@
        "Focused Fire": 2,
        "Bestial Discipline": 2
       },
-      "gain": -0.03825
+      "gain": -0.03323
      },
      "-Focused Fire - Frenzy": {
       "added": {},
@@ -8114,7 +8113,7 @@
        "Focused Fire": 2,
        "Frenzy": 5
       },
-      "gain": -0.0375
+      "gain": -0.03699
      },
      "-Focused Fire - Bestial Wrath": {
       "added": {},
@@ -8122,7 +8121,7 @@
        "Focused Fire": 2,
        "Bestial Wrath": 1
       },
-      "gain": -0.02318
+      "gain": -0.01713
      },
      "-Focused Fire - Lethal Attacks": {
       "added": {},
@@ -8130,7 +8129,7 @@
        "Focused Fire": 2,
        "Lethal Attacks": 5
       },
-      "gain": -0.03732
+      "gain": -0.03072
      },
      "-Focused Fire - Improved Stings": {
       "added": {},
@@ -8138,7 +8137,7 @@
        "Focused Fire": 2,
        "Improved Stings": 3
       },
-      "gain": -0.03001
+      "gain": -0.02762
      },
      "-Focused Fire - Efficiency": {
       "added": {},
@@ -8146,7 +8145,7 @@
        "Focused Fire": 2,
        "Efficiency": 5
       },
-      "gain": -0.0365
+      "gain": -0.03
      },
      "-Focused Fire - Careful Aim": {
       "added": {},
@@ -8154,7 +8153,7 @@
        "Focused Fire": 2,
        "Careful Aim": 2
       },
-      "gain": -0.02008
+      "gain": -0.01509
      },
      "-Focused Fire - Trueshot Aura": {
       "added": {},
@@ -8162,7 +8161,7 @@
        "Focused Fire": 2,
        "Trueshot Aura": 1
       },
-      "gain": -0.03377
+      "gain": -0.02632
      },
      "-Focused Fire - Improved Tracking": {
       "added": {},
@@ -8170,7 +8169,7 @@
        "Focused Fire": 2,
        "Improved Tracking": 4
       },
-      "gain": -0.02526
+      "gain": -0.01847
      },
      "-Unleashed Fury - Ferocity": {
       "added": {},
@@ -8178,7 +8177,7 @@
        "Unleashed Fury": 5,
        "Ferocity": 5
       },
-      "gain": -0.0667
+      "gain": -0.05833
      },
      "-Unleashed Fury - Intimidation": {
       "added": {},
@@ -8186,7 +8185,7 @@
        "Unleashed Fury": 5,
        "Intimidation": 1
       },
-      "gain": -0.03492
+      "gain": -0.03291
      },
      "-Unleashed Fury - Bestial Discipline": {
       "added": {},
@@ -8194,7 +8193,7 @@
        "Unleashed Fury": 5,
        "Bestial Discipline": 2
       },
-      "gain": -0.07062
+      "gain": -0.06382
      },
      "-Unleashed Fury - Frenzy": {
       "added": {},
@@ -8202,7 +8201,7 @@
        "Unleashed Fury": 5,
        "Frenzy": 5
       },
-      "gain": -0.062
+      "gain": -0.0545
      },
      "-Unleashed Fury - Bestial Wrath": {
       "added": {},
@@ -8210,7 +8209,7 @@
        "Unleashed Fury": 5,
        "Bestial Wrath": 1
       },
-      "gain": -0.05179
+      "gain": -0.04592
      },
      "-Unleashed Fury - Lethal Attacks": {
       "added": {},
@@ -8218,7 +8217,7 @@
        "Unleashed Fury": 5,
        "Lethal Attacks": 5
       },
-      "gain": -0.06696
+      "gain": -0.05619
      },
      "-Unleashed Fury - Improved Stings": {
       "added": {},
@@ -8226,7 +8225,7 @@
        "Unleashed Fury": 5,
        "Improved Stings": 3
       },
-      "gain": -0.06189
+      "gain": -0.05216
      },
      "-Unleashed Fury - Efficiency": {
       "added": {},
@@ -8234,7 +8233,7 @@
        "Unleashed Fury": 5,
        "Efficiency": 5
       },
-      "gain": -0.06459
+      "gain": -0.05485
      },
      "-Unleashed Fury - Careful Aim": {
       "added": {},
@@ -8242,7 +8241,7 @@
        "Unleashed Fury": 5,
        "Careful Aim": 2
       },
-      "gain": -0.04815
+      "gain": -0.04279
      },
      "-Unleashed Fury - Trueshot Aura": {
       "added": {},
@@ -8250,7 +8249,7 @@
        "Unleashed Fury": 5,
        "Trueshot Aura": 1
       },
-      "gain": -0.05702
+      "gain": -0.04825
      },
      "-Unleashed Fury - Improved Tracking": {
       "added": {},
@@ -8258,7 +8257,7 @@
        "Unleashed Fury": 5,
        "Improved Tracking": 4
       },
-      "gain": -0.05151
+      "gain": -0.04504
      },
      "-Ferocity - Intimidation": {
       "added": {},
@@ -8266,7 +8265,7 @@
        "Ferocity": 5,
        "Intimidation": 1
       },
-      "gain": -0.02949
+      "gain": -0.02688
      },
      "-Ferocity - Bestial Discipline": {
       "added": {},
@@ -8274,7 +8273,7 @@
        "Ferocity": 5,
        "Bestial Discipline": 2
       },
-      "gain": -0.05943
+      "gain": -0.05179
      },
      "-Ferocity - Frenzy": {
       "added": {},
@@ -8282,7 +8281,7 @@
        "Ferocity": 5,
        "Frenzy": 5
       },
-      "gain": -0.04836
+      "gain": -0.04256
      },
      "-Ferocity - Bestial Wrath": {
       "added": {},
@@ -8290,7 +8289,7 @@
        "Ferocity": 5,
        "Bestial Wrath": 1
       },
-      "gain": -0.03916
+      "gain": -0.03676
      },
      "-Ferocity - Lethal Attacks": {
       "added": {},
@@ -8298,7 +8297,7 @@
        "Ferocity": 5,
        "Lethal Attacks": 5
       },
-      "gain": -0.06087
+      "gain": -0.0562
      },
      "-Ferocity - Improved Stings": {
       "added": {},
@@ -8306,7 +8305,7 @@
        "Ferocity": 5,
        "Improved Stings": 3
       },
-      "gain": -0.0479
+      "gain": -0.04038
      },
      "-Ferocity - Efficiency": {
       "added": {},
@@ -8314,7 +8313,7 @@
        "Ferocity": 5,
        "Efficiency": 5
       },
-      "gain": -0.05734
+      "gain": -0.04226
      },
      "-Ferocity - Careful Aim": {
       "added": {},
@@ -8322,7 +8321,7 @@
        "Ferocity": 5,
        "Careful Aim": 2
       },
-      "gain": -0.03503
+      "gain": -0.03191
      },
      "-Ferocity - Trueshot Aura": {
       "added": {},
@@ -8330,7 +8329,7 @@
        "Ferocity": 5,
        "Trueshot Aura": 1
       },
-      "gain": -0.04641
+      "gain": -0.03713
      },
      "-Ferocity - Improved Tracking": {
       "added": {},
@@ -8338,7 +8337,7 @@
        "Ferocity": 5,
        "Improved Tracking": 4
       },
-      "gain": -0.04058
+      "gain": -0.03341
      },
      "-Intimidation - Bestial Discipline": {
       "added": {},
@@ -8346,7 +8345,7 @@
        "Intimidation": 1,
        "Bestial Discipline": 2
       },
-      "gain": -0.02964
+      "gain": -0.01877
      },
      "-Intimidation - Frenzy": {
       "added": {},
@@ -8354,7 +8353,7 @@
        "Intimidation": 1,
        "Frenzy": 5
       },
-      "gain": -0.02105
+      "gain": -0.01542
      },
      "-Intimidation - Bestial Wrath": {
       "added": {},
@@ -8362,7 +8361,7 @@
        "Intimidation": 1,
        "Bestial Wrath": 1
       },
-      "gain": -0.00671
+      "gain": -0.00361
      },
      "-Intimidation - Lethal Attacks": {
       "added": {},
@@ -8370,7 +8369,7 @@
        "Intimidation": 1,
        "Lethal Attacks": 5
       },
-      "gain": -0.01896
+      "gain": -0.01409
      },
      "-Intimidation - Improved Stings": {
       "added": {},
@@ -8378,7 +8377,7 @@
        "Intimidation": 1,
        "Improved Stings": 3
       },
-      "gain": -0.01576
+      "gain": -0.0109
      },
      "-Intimidation - Efficiency": {
       "added": {},
@@ -8386,7 +8385,7 @@
        "Intimidation": 1,
        "Efficiency": 5
       },
-      "gain": -0.02258
+      "gain": -0.01766
      },
      "-Intimidation - Careful Aim": {
       "added": {},
@@ -8394,7 +8393,7 @@
        "Intimidation": 1,
        "Careful Aim": 2
       },
-      "gain": -0.00393
+      "gain": -0.00031
      },
      "-Intimidation - Trueshot Aura": {
       "added": {},
@@ -8402,7 +8401,7 @@
        "Intimidation": 1,
        "Trueshot Aura": 1
       },
-      "gain": -0.01512
+      "gain": -0.00599
      },
      "-Intimidation - Improved Tracking": {
       "added": {},
@@ -8410,7 +8409,7 @@
        "Intimidation": 1,
        "Improved Tracking": 4
       },
-      "gain": -0.00934
+      "gain": -0.00319
      },
      "-Bestial Discipline - Frenzy": {
       "added": {},
@@ -8418,7 +8417,7 @@
        "Bestial Discipline": 2,
        "Frenzy": 5
       },
-      "gain": -0.059
+      "gain": -0.04636
      },
      "-Bestial Discipline - Bestial Wrath": {
       "added": {},
@@ -8426,7 +8425,7 @@
        "Bestial Discipline": 2,
        "Bestial Wrath": 1
       },
-      "gain": -0.04385
+      "gain": -0.0277
      },
      "-Bestial Discipline - Lethal Attacks": {
       "added": {},
@@ -8434,7 +8433,7 @@
        "Bestial Discipline": 2,
        "Lethal Attacks": 5
       },
-      "gain": -0.05632
+      "gain": -0.05074
      },
      "-Bestial Discipline - Improved Stings": {
       "added": {},
@@ -8442,7 +8441,7 @@
        "Bestial Discipline": 2,
        "Improved Stings": 3
       },
-      "gain": -0.0482
+      "gain": -0.03731
      },
      "-Bestial Discipline - Efficiency": {
       "added": {},
@@ -8450,7 +8449,7 @@
        "Bestial Discipline": 2,
        "Efficiency": 5
       },
-      "gain": -0.05519
+      "gain": -0.03977
      },
      "-Bestial Discipline - Careful Aim": {
       "added": {},
@@ -8458,7 +8457,7 @@
        "Bestial Discipline": 2,
        "Careful Aim": 2
       },
-      "gain": -0.03727
+      "gain": -0.02376
      },
      "-Bestial Discipline - Trueshot Aura": {
       "added": {},
@@ -8466,7 +8465,7 @@
        "Bestial Discipline": 2,
        "Trueshot Aura": 1
       },
-      "gain": -0.05018
+      "gain": -0.03705
      },
      "-Bestial Discipline - Improved Tracking": {
       "added": {},
@@ -8474,7 +8473,7 @@
        "Bestial Discipline": 2,
        "Improved Tracking": 4
       },
-      "gain": -0.03868
+      "gain": -0.03403
      },
      "-Frenzy - Bestial Wrath": {
       "added": {},
@@ -8482,7 +8481,7 @@
        "Frenzy": 5,
        "Bestial Wrath": 1
       },
-      "gain": -0.03225
+      "gain": -0.02926
      },
      "-Frenzy - Lethal Attacks": {
       "added": {},
@@ -8490,7 +8489,7 @@
        "Frenzy": 5,
        "Lethal Attacks": 5
       },
-      "gain": -0.04846
+      "gain": -0.04854
      },
      "-Frenzy - Improved Stings": {
       "added": {},
@@ -8498,7 +8497,7 @@
        "Frenzy": 5,
        "Improved Stings": 3
       },
-      "gain": -0.04284
+      "gain": -0.03995
      },
      "-Frenzy - Efficiency": {
       "added": {},
@@ -8506,7 +8505,7 @@
        "Frenzy": 5,
        "Efficiency": 5
       },
-      "gain": -0.04931
+      "gain": -0.04243
      },
      "-Frenzy - Careful Aim": {
       "added": {},
@@ -8514,7 +8513,7 @@
        "Frenzy": 5,
        "Careful Aim": 2
       },
-      "gain": -0.02641
+      "gain": -0.02757
      },
      "-Frenzy - Trueshot Aura": {
       "added": {},
@@ -8522,7 +8521,7 @@
        "Frenzy": 5,
        "Trueshot Aura": 1
       },
-      "gain": -0.04325
+      "gain": -0.03815
      },
      "-Frenzy - Improved Tracking": {
       "added": {},
@@ -8530,7 +8529,7 @@
        "Frenzy": 5,
        "Improved Tracking": 4
       },
-      "gain": -0.03558
+      "gain": -0.03641
      },
      "-Bestial Wrath - Lethal Attacks": {
       "added": {},
@@ -8538,7 +8537,7 @@
        "Bestial Wrath": 1,
        "Lethal Attacks": 5
       },
-      "gain": -0.56496
+      "gain": -0.56329
      },
      "-Bestial Wrath - Improved Stings": {
       "added": {},
@@ -8546,7 +8545,7 @@
        "Bestial Wrath": 1,
        "Improved Stings": 3
       },
-      "gain": -0.56234
+      "gain": -0.5603
      },
      "-Bestial Wrath - Efficiency": {
       "added": {},
@@ -8554,7 +8553,7 @@
        "Bestial Wrath": 1,
        "Efficiency": 5
       },
-      "gain": -0.5666
+      "gain": -0.56285
      },
      "-Bestial Wrath - Careful Aim": {
       "added": {},
@@ -8562,7 +8561,7 @@
        "Bestial Wrath": 1,
        "Careful Aim": 2
       },
-      "gain": -0.55635
+      "gain": -0.55565
      },
      "-Bestial Wrath - Trueshot Aura": {
       "added": {},
@@ -8570,7 +8569,7 @@
        "Bestial Wrath": 1,
        "Trueshot Aura": 1
       },
-      "gain": -0.56346
+      "gain": -0.55957
      },
      "-Bestial Wrath - Improved Tracking": {
       "added": {},
@@ -8578,7 +8577,7 @@
        "Bestial Wrath": 1,
        "Improved Tracking": 4
       },
-      "gain": -0.55709
+      "gain": -0.55717
      },
      "-Lethal Attacks - Improved Stings": {
       "added": {},
@@ -8586,7 +8585,7 @@
        "Lethal Attacks": 5,
        "Improved Stings": 3
       },
-      "gain": -0.0391
+      "gain": -0.03552
      },
      "-Lethal Attacks - Efficiency": {
       "added": {},
@@ -8594,7 +8593,7 @@
        "Lethal Attacks": 5,
        "Efficiency": 5
       },
-      "gain": -0.04941
+      "gain": -0.03935
      },
      "-Lethal Attacks - Careful Aim": {
       "added": {},
@@ -8602,7 +8601,7 @@
        "Lethal Attacks": 5,
        "Careful Aim": 2
       },
-      "gain": -0.03262
+      "gain": -0.02419
      },
      "-Lethal Attacks - Trueshot Aura": {
       "added": {},
@@ -8610,7 +8609,7 @@
        "Lethal Attacks": 5,
        "Trueshot Aura": 1
       },
-      "gain": -0.04079
+      "gain": -0.03441
      },
      "-Lethal Attacks - Improved Tracking": {
       "added": {},
@@ -8618,7 +8617,7 @@
        "Lethal Attacks": 5,
        "Improved Tracking": 4
       },
-      "gain": -0.03516
+      "gain": -0.02931
      },
      "-Improved Stings - Efficiency": {
       "added": {},
@@ -8626,7 +8625,7 @@
        "Improved Stings": 3,
        "Efficiency": 5
       },
-      "gain": -0.04469
+      "gain": -0.03375
      },
      "-Improved Stings - Careful Aim": {
       "added": {},
@@ -8634,7 +8633,7 @@
        "Improved Stings": 3,
        "Careful Aim": 2
       },
-      "gain": -0.02748
+      "gain": -0.02105
      },
      "-Improved Stings - Trueshot Aura": {
       "added": {},
@@ -8642,7 +8641,7 @@
        "Improved Stings": 3,
        "Trueshot Aura": 1
       },
-      "gain": -0.0358
+      "gain": -0.02162
      },
      "-Improved Stings - Improved Tracking": {
       "added": {},
@@ -8650,7 +8649,7 @@
        "Improved Stings": 3,
        "Improved Tracking": 4
       },
-      "gain": -0.02514
+      "gain": -0.02543
      },
      "-Efficiency - Careful Aim": {
       "added": {},
@@ -8658,7 +8657,7 @@
        "Efficiency": 5,
        "Careful Aim": 2
       },
-      "gain": -0.03536
+      "gain": -0.02382
      },
      "-Efficiency - Trueshot Aura": {
       "added": {},
@@ -8666,7 +8665,7 @@
        "Efficiency": 5,
        "Trueshot Aura": 1
       },
-      "gain": -0.04014
+      "gain": -0.03031
      },
      "-Efficiency - Improved Tracking": {
       "added": {},
@@ -8674,7 +8673,7 @@
        "Efficiency": 5,
        "Improved Tracking": 4
       },
-      "gain": -0.03931
+      "gain": -0.02519
      },
      "-Careful Aim - Trueshot Aura": {
       "added": {},
@@ -8682,7 +8681,7 @@
        "Careful Aim": 2,
        "Trueshot Aura": 1
       },
-      "gain": -0.02508
+      "gain": -0.01857
      },
      "-Careful Aim - Improved Tracking": {
       "added": {},
@@ -8690,7 +8689,7 @@
        "Careful Aim": 2,
        "Improved Tracking": 4
       },
-      "gain": -0.01988
+      "gain": -0.01841
      },
      "-Trueshot Aura - Improved Tracking": {
       "added": {},
@@ -8698,20 +8697,20 @@
        "Trueshot Aura": 1,
        "Improved Tracking": 4
       },
-      "gain": -0.033
+      "gain": -0.02367
      }
     },
-    "minutes": 2.8
+    "minutes": 3.0
    },
    "signature": {
     "spec": "Beast Mastery",
     "rotation": "bm-leveling",
-    "date": "2026-12-04",
+    "date": "2026-12-09",
     "fights": 600,
     "split": "31/16/4",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.3718,
+    "core_share": 0.3784,
     "min_share": 0.3,
     "required": [
      "Bestial Wrath"
@@ -8733,9 +8732,9 @@
     },
     "fingerprint": "bdbcaa0912b4"
    },
-   "minutes": 6.4,
+   "minutes": 6.6,
    "done": true,
-   "date": "2026-12-04"
+   "date": "2026-12-09"
   }
  },
  "tree": "Beast Mastery"
