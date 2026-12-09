@@ -12,7 +12,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60); it beat the hand-made build (Leveling — Shadow), which stays below as the alternative. A model of the beta, to check at launch.
 
-*Signature spells (**Shadow Word: Pain**, **Mind Blast**, **Mind Flay**): not checked for this build in its rotation yet (fightlab/signature_audit.py).*
+**Signature spells:** 99% of the damage at level 60 in the fight lab comes from the spec's core spells (Shadow Word: Pain, Mind Blast, Mind Flay, Shadow Word: Death; this build never casts Devouring Plague) (the spec's rule: at least 60%; **Shadow Word: Pain**, **Mind Blast**, **Mind Flay** cast at level 60).
 
 ## How to play
 
@@ -31,22 +31,22 @@
 
 ## Why this rotation
 
-Shadow levels on a short loop: **Shadow Word: Pain** and **Mind Blast** land while the mob runs in, **Mind Flay** slows and kills it, and **Shadow Word: Death** or your wand finishes it. **Shadowform** at 40 is the big step. In the fight lab a kill takes about 24 seconds level-weighted (20 at level 60), the fastest priest leveling page by far.
+Shadow levels on a short loop: **Shadow Word: Pain** and **Mind Blast** land while the mob runs in, **Mind Flay** slows and kills it, and **Shadow Word: Death** or your wand finishes it. **Shadowform** at 40 is the big step. In the fight lab a kill takes about 23 seconds level-weighted (20 at level 60), the fastest priest leveling page by far.
 
 **Why it works**
 
 - Open from as far away as you can: the fight lab casts the instants first (**Vampiric Embrace** from 39 when it is ready, then **Shadow Word: Pain**) and **Mind Blast**, your biggest hit, right after, so they land while the mob walks in. **Shadow Reach** (19 and 23) adds 20% range to your Shadow spells.
-- **Mind Flay** (level 20) is your filler down to the last of your mana (the tuned rules of 2026-12-08; before, they wanded below 30% mana): it slows the mob by 50% while you channel, so a mob walking in reaches you later, and **Improved Mind Flay** (21-22) makes each tick 20% stronger than the last. **Mind Blast** goes out whenever it is ready; **Improved Mind Blast** (24, 31-34) takes 2.5 seconds off its 8-second cooldown.
-- **Shadow Word: Death** (32) finishes: the fight lab casts it when one cast will kill the mob, so its backlash (30% of your maximum health when the target survives) never lands. **Early Demise** (35, its second point at 52) adds 15% crit chance to it, 30% with both points, on a mob at or below 20% of its health, and the lab casts it there too. The tooltip gives no other bonus, so that cast can leave the mob alive and cost you the backlash.
+- **Mind Flay** (level 20) is your filler down to the last of your mana (the tuned rules of 2026-12-08; before, they wanded below 30% mana): it slows the mob by 50% while you channel, so a mob walking in reaches you later, and **Improved Mind Flay** (21-22) makes each tick 35% stronger than the last (18% with its first point). **Mind Blast** goes out whenever it is ready; **Improved Mind Blast** (24, 31-34) takes 2.5 seconds off its 8-second cooldown.
+- **Shadow Word: Death** (32) finishes: the fight lab casts it when one cast will kill the mob, so its backlash (30% of your maximum health when the target survives) never lands. **Early Demise** (35, its second point at 59) adds 15% crit chance to it, 30% with both points, on a mob at or below 20% of its health, and the lab casts it there too. The tooltip gives no other bonus, so that cast can leave the mob alive and cost you the backlash.
 - Before 20 your wand fills the gaps between **Mind Blast** casts and finishes: when a mob has a hit or two of wand damage left, a new spell is wasted mana.
-- **Vampiric Embrace** (39) is your heal once **Shadowform** stops real heals: for 30 seconds your party heals for 20% of the Shadow damage you deal to that mob, and the fight lab casts it whenever it is ready. **Shadowform** (40) adds 10% Shadow damage, halves your Shadow costs and takes 15% off physical damage: time per kill drops from 37 seconds at level 39 to 22 at level 40.
+- **Vampiric Embrace** (39) is your heal once **Shadowform** stops real heals: for 30 seconds your party heals for 20% of the Shadow damage you deal to that mob, and the fight lab casts it whenever it is ready. **Shadowform** (40) adds 10% Shadow damage, halves your Shadow costs and takes 15% off physical damage: time per kill drops from 31 seconds at level 39 to 22 at level 40.
 - Mana: **Spirit Tap** (10-14) gives a chance after a kill to double your Spirit for 15 seconds and keeps half your regeneration going meanwhile, and **Shadowform** halves your Shadow costs, so the tuned rules drink only below 15% mana. They also skip the pre-pull **Power Word: Shield** unless you start a pull below half your health: the shield is not a Shadow spell and costs full mana. Since 2026-12-08 they channel **Mind Flay** to the last of your mana (the 2026-11-15 rule that wanded below 30% mana was about 0.5% slower per kill).
 
 **Caveats**
 
 - The tuned rules never cast **Devouring Plague** (it costs a lot of mana and most mobs die before its 24 seconds end) nor **Smite**.
 - **Shadowform** blocks your heals but cuts the physical damage you take by 15%: from 40 your only healing in a fight is **Vampiric Embrace**, and between fights you eat (below 40% of your health, the tuned rule) instead of casting **Renew**. Whenever you sit down to drink or eat, do both while the other bar is not full: it costs no extra time (the tuned rules of 2026-11-17).
-- Most points go into Shadow damage and hit: **Shadow Focus** (15-18), **Darkness** (36-38, 41-42, up to 10% Shadow damage), **Shadow Weaving** (28-30), **Dark Inspiration** (25-27, 43-44). The last 16 points (45-60) go to mana and filler: **Twin Disciplines** (45-49), **Twilight Focus** (50-52), **Mental Strength** (53-54), **Wand Specialization** (55, 60), **Silent Resolve** (56: 10% less threat and shorter stuns, fears and silences on you), **Martyrdom** (57), **Meditation** (58) and **Early Demise**'s second point (59).
+- Most points go into Shadow damage and hit: **Shadow Focus** (15-18), **Darkness** (36-38, 41-42, up to 10% Shadow damage), **Shadow Weaving** (28-30). **Dark Inspiration** (25-27, 43-44) is there for the tier points: its Spirit buff does nothing measurable in the fight lab. The last 16 points (45-60) go to mana and filler: **Twin Disciplines** (45-49), **Twilight Focus** (50-52), **Mental Strength** (53-54), **Wand Specialization** (55, 60), **Silent Resolve** (56: 10% less threat and shorter stuns, fears and silences on you), **Martyrdom** (57), **Meditation** (58) and **Early Demise**'s second point (59).
 - Two or three mobs at once: put **Shadow Word: Pain** on each and use **Psychic Scream** (below 40% of your health with a mob on you) to buy time. The rules were tuned on single pulls.
 
 **When to change it**
@@ -76,7 +76,7 @@ One point per level from 10, in this order:
 | 39 | Vampiric Embrace (Shadow) | 1 |
 | 40 | Shadowform (Shadow) | 1 |
 | 41-42 | Darkness (Shadow) | 2 |
-| 43-44 | Dark Inspiration (Shadow) (tier point: needed to reach Early Demise) | 2 |
+| 43-44 | Dark Inspiration (Shadow) (no effect in the fight lab; taken after the talent it opened, because no legal talent that helps was left) | 2 |
 | 45-49 | Twin Disciplines (Discipline) | 5 |
 | 50-52 | Twilight Focus (Holy) | 3 |
 | 53-54 | Mental Strength (Discipline) | 2 |

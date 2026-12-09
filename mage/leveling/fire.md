@@ -8,7 +8,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 
-*Signature spells (**Fireball**, **Pyroblast**): not checked for this build in its rotation yet (fightlab/signature_audit.py).*
+**Signature spells:** 71% of the damage at level 60 in the fight lab comes from the spec's core spells (Fireball, Pyroblast, Fire Blast, Ignite; this build never casts Scorch, Flamestrike) (the spec's rule: at least 60%; **Fireball**, **Pyroblast** cast at level 60).
 
 ## How to play
 

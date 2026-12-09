@@ -254,6 +254,8 @@ def check_steps(tree, cls, pages, out):
     """The "How to play" list of a leveling page against leveling-steps.json: a page left behind by a corrected rotation."""
     steps = json.loads(tree.text("_reference/data/leveling-steps.json") or "{}").get(cls, {})   # the same tree as the pages (--pushed)
     allowed = {x for v in steps.values() for k in ("before", "steps", "between") for x in v.get(k) or []}
+    # render_modes drops "(if your build has it)" after a talent the page's build takes (2026-12-09, the Delegator's read G34)
+    allowed |= {re.sub(r"(\*\*[^*]+\*\*) \(if your build has it\)", r"\1", x) for x in allowed}
     for p in pages:
         if "/leveling/" not in p or p.endswith(("README.md", "keybinds.md", "-by-level.md")):
             continue

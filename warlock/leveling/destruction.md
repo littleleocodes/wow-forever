@@ -45,6 +45,7 @@ Destruction levels as a nuker behind the Voidwalker, and the wand is the filler:
 - **Suppression** (levels 42-45): 4% hit and 16% less threat keep the mob on the Voidwalker while you nuke, about 1.7 seconds a kill at 60 in the open search. **Aftermath** (41, 46-49) adds 50% to **Immolate**'s first hit, and **Unholy Power** (50-54), **Improved Voidwalker** (55), **Demonic Energies** (56-57) and **Fel Vitality** (58) make the Voidwalker stronger, and **Improved Life Tap** (59-60) adds 20% to the mana of **Life Tap**.
 - **Bane of Havoc** (30) is the step to **Incinerate** and does nothing here: this list fights one mob. The rules never cast **Incinerate** (40), but with it the list wands a burning mob instead of bolting it, which the fight lab measured faster: the open search of 2026-11-20 measured the build 1.8 seconds a kill slower at 60 without it.
 - When a mob reaches you: **Death Coil** (level 42) below 60% health and let the Voidwalker's **Torment** take it back. The tuned rules never **Fear** it. A Healthstone below 35% health.
+- **Soul Fire** (48) as a filler was worth about 0.6% per kill in the fight lab (tried at 60), but each cast costs a Soul Shard, which the lab gives free, so the rotation leaves it out.
 
 **When to change it**
 

@@ -37,7 +37,7 @@ This file is hand-written: the regeneration that rewrites the rest of this folde
 | E | Fear (8) | A mob reaches you: it runs for up to 10 seconds (15 from rank 2 at level 32, 20 from rank 3 at level 56), the Voidwalker takes it back | League E, the CC key |
 | R | Drain Life (14) | Right after E, while the feared mob runs; and whenever you are below 60% of your health | League R, the payoff after the CC |
 | F | Death Coil (42) | A mob is on you and you are below 60% of your health: it runs in horror for 3 seconds and you heal for the damage. 2-minute cooldown | Flash, the save |
-| Mouse 5 (front side button) | Searing Pain (18; a key from 28, with Demonic Brand) | The brand has dropped, the Voidwalker is hitting the mob, the mob has more than a third of its health and you more than 30% of your mana | Thumb reaction |
+| Mouse 5 (front side button) | Searing Pain (18; a key from 28, with Demonic Brand) | The brand has dropped, the Voidwalker is hitting the mob, the mob has more than a third of its health and you more than 15% of your mana | Thumb reaction |
 | Mouse 4 (back side button) | Corruption pull macro (4) | The pull, every fight: it sends your demon and casts Corruption, on a mob above about a third of its health | Thumb: the pull, as on the priest and the hunter |
 | 1 | Bane of Agony (8); the Amplify Curse macro from 50 | Right after the pull, on a mob above about a third of its health | Deadlock ability 1 |
 | 2 | Immolate (1) | On every mob at levels 1-27 while you have more than half your mana; rare after that, since the brand costs mana | Deadlock ability 2 |

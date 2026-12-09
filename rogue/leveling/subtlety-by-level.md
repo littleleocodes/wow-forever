@@ -225,7 +225,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **If the fight goes wrong:** Below half your health, while the mob has more than 30% of its own: **Evasion**. **Gouge** for a breather. **Vanish** is the emergency exit.
 
-- At 22 the fight lab opens with **Ambush** on about two pulls in three and with **Garrote** on the rest.
+- At 22 the fight lab opens with **Ambush** on about one pull in three and with **Garrote** on the rest.
 - **Vanish** (22) is the emergency exit: the mob loses you, and you walk away.
 - **Initiative** (23): your opener may add a second combo point.
 
@@ -313,8 +313,8 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **If the fight goes wrong:** Below half your health, while the mob has more than 30% of its own: **Evasion**. **Gouge** for a breather. **Vanish** is the emergency exit.
 
-- Q keeps its job: change the Q macro's spell to **Hemorrhage** (the [macros page](../macros.md) has it). **Hemorrhage** also makes your **Garrote** bleed 15% harder for 15 seconds.
-- **Garrote** rank 3 (30) makes the bleed bigger still: at 30 the fight lab opens with it on almost every pull. **Ambush** rank 3 (34) tips about half the pulls back to **Ambush**.
+- Q keeps its job: change the Q macro's spell to **Hemorrhage** (the [macros page](../macros.md) has it). **Hemorrhage** also makes your **Garrote** bleed 40% harder for 15 seconds.
+- **Garrote** rank 3 (30) makes the bleed bigger still: at 30 the fight lab opens with it on almost every pull. **Ambush** rank 3 (34) tips about one pull in four back to **Ambush**.
 - **Instant Poison** stays on both weapons: Deadly Poison (30) on the off hand measured about 1% slower per kill in the fight lab (the tuned rules, 2026-11-15). A buff you reapply between fights, no key.
 - **Kidney Shot** (30): off. The tuned rotation never casts it.
 - **Preparation** (31): when you need **Evasion** and it is on cooldown, Preparation resets it (and your other cooldowns). The fight lab never needed it.
@@ -343,7 +343,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 **If the fight goes wrong:** Below half your health, while the mob has more than 30% of its own: **Evasion**. **Gouge** for a breather. **Vanish** is the emergency exit. If **Evasion** is on cooldown, **Preparation** resets it.
 
 - **Boot Knife** takes a point a level: a 20% chance a point, a sure 2 combo points at 39.
-- At 35 the fight lab opens with **Ambush** on about half the pulls. **Garrote** rank 4 (38) makes the bleed bigger again, and from 40 the fight lab opens with **Garrote** on every pull.
+- At 35 the fight lab opens with **Ambush** on about one pull in four. **Garrote** rank 4 (38) makes the bleed bigger again, and from 40 the fight lab opens with **Garrote** on every pull.
 
 *Fight lab, seconds per kill: 19 at level 35. Presses per kill at level 35: Melee 6.0, Melee (off-hand) 5.5, Hemorrhage 3.0, Shank 1.4, Eviscerate 1.3, Garrote 0.8, Ghostly Strike 0.8, Ambush 0.3, Premeditation 0.1.*
 

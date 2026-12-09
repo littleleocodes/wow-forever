@@ -10,7 +10,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60); it beat the hand-made build (Leveling — Marksmanship with a pet), which stays below as the alternative. A model of the beta, to check at launch.
 
-**Signature spells:** 97% of the damage at level 60 in the fight lab comes from the spec's core spells (Auto Shot, Aimed Shot, Arcane Shot, Barrage, Serpent Sting; this build never casts Multi-Shot, Sniper Shot) (the spec's rule: at least 60%; **Aimed Shot** cast at level 60). The rule costs about 4% a kill here, all of it drinking: **Aimed Shot** shortens the fight, but its mana adds more drinking than that saves (the fight lab, levels 20-60, 2026-11-22).
+**Signature spells:** 96% of the damage at level 60 in the fight lab comes from the spec's core spells (Auto Shot, Aimed Shot, Arcane Shot, Barrage, Serpent Sting; this build never casts Multi-Shot, Sniper Shot) (the spec's rule: at least 60%; **Aimed Shot** cast at level 60). The rule costs about 4% a kill here, all of it drinking: **Aimed Shot** shortens the fight, but its mana adds more drinking than that saves (the fight lab, levels 20-60, 2026-11-22).
 
 ## How to play
 
@@ -46,7 +46,7 @@ Marksmanship levels with the pet tanking, but more of the damage is your own: **
 - **Rapid Killing** also makes your next Shot within 20 seconds of a kill hit 20% harder; the fight lab leaves that half out, so let the next pull's first **Aimed Shot** spend it. Without the bonus the talent measured almost nothing: its points open **Rapid Recuperation**.
 - **Endurance Training** (47) and **Improved Aspect of the Monkey** (48-49) measured nothing at 60 in the fight lab: they fill tiers. **Ranged Weapon Specialization** (35-38) is 4% more damage with your bow, and **Improved Tracking** (39 and 60) adds 1% a point, only against the creature type you are tracking: switch tracking to what you are killing.
 - A mob that turns on you while it still has more than 35% of its health: **Feign Death** sends it back to the pet; while it is on cooldown, **Mongoose Bite** after a dodge, **Raptor Strike** and **Wing Clip**.
-- Buy the new ranks: in the beta client (build 70753) the top ranks are the strongest. **Aspect of the Hawk** rank 7 gives +120 ranged attack power (rank 6 +110), **Hunter's Mark** rank 4 +143 (rank 3 +98) and **Trueshot Aura** rank 5 +100 (rank 4 +75). Cast the highest rank you know; the fight lab does.
+- Buy the new ranks: on client 1.60.1.71309 the top ranks are the strongest. **Aspect of the Hawk** rank 6 gives +110 ranged attack power (rank 5 +90; rank 7's +120 comes from a class book, not in Forever on the evidence there is), **Hunter's Mark** rank 4 +90 (rank 3 +60) and **Trueshot Aura** rank 5 +90 (rank 4 +65). Cast the highest rank you know; the fight lab does.
 - **Auto Shot** keeps firing while you cast **Aimed Shot**, but after you step back it waits until you have stood still for half a second (Blizzard's 16 Oct notes), so don't shuffle between shots.
 
 **When to change it**

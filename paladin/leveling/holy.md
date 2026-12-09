@@ -10,7 +10,7 @@
 
 > 🔬 These are your **raid talents** ([Holy — Raid healing](../raid/holy.md)), taken in the order that levels fastest: the fight lab raced three orders to them (stats model's order: 34 s per kill; own tree last: 34 s per kill; own tree first: 35 s per kill). A model of the beta, to check at launch.
 
-**Signature spells:** 77% of the damage at level 60 in the fight lab comes from the spec's core spells (Holy Shock, Judgement, melee, Seal of Righteousness; this build never casts Exorcism, Seal of Command) (the spec's rule: at least 60%; **Holy Shock** cast at level 60).
+**Signature spells:** 76% of the damage at level 60 in the fight lab comes from the spec's core spells (Holy Shock, Judgement, melee, Seal of Righteousness; this build never casts Exorcism, Seal of Command) (the spec's rule: at least 60%; **Holy Shock** cast at level 60).
 
 **Leveling as Holy or as Retribution?** This build takes 33 s per kill (level-weighted, 20-60), [Retribution](../leveling/retribution.md) 28 s: Holy is 19% slower. Your first Holy point comes at level 10. Level this way if you want to heal dungeons later on the way; otherwise level as Retribution and switch at 60 (a respec at a class trainer).
 

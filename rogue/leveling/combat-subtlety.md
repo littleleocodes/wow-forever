@@ -12,7 +12,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 
-*Signature spells (**Ghostly Strike**): not checked for this build in its rotation yet (fightlab/signature_audit.py).*
+**Signature spells:** 80% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Hemorrhage, Ghostly Strike, Ambush, Eviscerate; this build never casts Sinister Strike) (the spec's rule: at least 60%; **Ghostly Strike** cast at level 60).
 
 ## How to play
 
@@ -22,7 +22,7 @@
 
 **In the fight**, top to bottom:
 
-1. Open with **Ambush** in short fights; **Garrote** once its bleed outlasts the fight (with the Subtlety build the fight lab opens with **Ambush** on most pulls up to level 25 and at 35, with **Garrote** at 30 and on every pull from 40; the Combat-Subtlety build opens with **Ambush** from level 18, with **Garrote** on about half the pulls at 23-25, and with **Ambush** on every pull from 30).
+1. Open with **Ambush** in short fights; **Garrote** once its bleed outlasts the fight (the fight lab's openers, 2026-12-09: the Subtlety build opens with **Ambush** on about two pulls in three at 18, then mostly with **Garrote**, about four in five at 22-25 and 35 and every pull at 30 and from 40; the Combat-Subtlety build opens with **Ambush** on about three pulls in five at 18, with **Garrote** on about four in five at 24-25, with **Ambush** on almost every pull at 30-33, and with **Garrote** more often again from 39).
 2. **Ghostly Strike** whenever it is ready (it also makes you dodge more). With **Dirty Deeds**, follow it with a **Garrote** when none is bleeding and the mob has more than half its health.
 3. **Shank** whenever it is ready (level 24), unless the energy it gives would go over your maximum; with **Boot Knife** also to build combo points.
 4. **Sinister Strike** to build combo points; once you have **Hemorrhage**, it replaces **Sinister Strike**.
@@ -34,13 +34,13 @@
 
 ## Why this rotation
 
-Combat-Subtlety levels on Subtlety's openers and Combat's finishers: **Premeditation** (24) and a stealth opener, **Ambush** on most pulls, start the fight at up to 4 points, **Sinister Strike** builds until **Hemorrhage** (33) takes over, **Ghostly Strike** (25) goes in on its cooldown, and **Eviscerate** finishes.
+Combat-Subtlety levels on Subtlety's openers and Combat's finishers: **Premeditation** (24) and a stealth opener, **Ambush** or **Garrote**, start the fight at up to 4 points, **Sinister Strike** builds until **Hemorrhage** (33) takes over, **Ghostly Strike** (25) goes in on its cooldown, and **Eviscerate** finishes.
 
 **Why it works**
 
-- From stealth, **Premeditation** (level 24) adds 2 points (a 2-minute cooldown, so about one pull in six or seven) and **Initiative** (1 rank at 23, all 3 by 29) makes your opener add a second one: up to 4 points before your first builder.
-- Open with **Ambush** from level 18: **Opportunity** (5 ranks by 18) and **Improved Ambush** (19, 26-27) make it hit harder and crit more, and the fight lab opens with it on most pulls at 20 and from 30. In between, until **Improved Ambush** takes its last two points, **Garrote** rank 2 (22) outweighs **Ambush** on the mobs that will take a while to kill: at 23-25 the fight lab opens with **Garrote** on about half the pulls. **Garrote** is also the opener before 18 (14-17), and the fight lab casts it after a **Ghostly Strike**, whose next **Garrote** needs no stealth (**Dirty Deeds** lets it land from the front), when no bleed is on the mob and it has more than half its health.
-- **Sinister Strike** builds to 32. **Hemorrhage** (33: it needs 20 points in Subtlety and 3 ranks of **Serrated Blades**) takes over: 35 energy for 145% weapon damage with a dagger, and your **Garrote** bleeds 15% harder for 15 seconds after it. **Efficient Strikes** (37-38) cut its cost by 5.
+- From stealth, **Premeditation** (level 24) adds 2 points (a 2-minute cooldown, so about one pull in six or seven) and **Initiative** (1 rank at 23, all 3 at 32) makes your opener add a second one: up to 4 points before your first builder.
+- Open with **Ambush** from level 18: **Opportunity** (5 ranks by 18) and **Improved Ambush** (19, 26-27) make it hit harder and crit more, and the fight lab opens with it on almost every pull at 20 and at 30-33. In between, until **Improved Ambush** takes its last two points, **Garrote** rank 2 (22) outweighs **Ambush** on the mobs that will take a while to kill: at 23-25 the fight lab opens with **Garrote** on about four pulls in five. From 39, with Combat's talents, **Garrote** opens more often again: per kill about 0.4 **Ambush** and 0.7 **Garrote** at 40, 0.2 and 0.9 at 60 (a **Garrote** after **Ghostly Strike** counts there too). **Garrote** is also the opener before 18 (14-17), and the fight lab casts it after a **Ghostly Strike**, whose next **Garrote** needs no stealth (**Dirty Deeds** lets it land from the front), when no bleed is on the mob and it has more than half its health.
+- **Sinister Strike** builds to 32. **Hemorrhage** (33: it needs 20 points in Subtlety and 3 ranks of **Serrated Blades**) takes over: 35 energy for 210% weapon damage with a dagger, and your **Garrote** bleeds 40% harder for 15 seconds after it. **Efficient Strikes** (37-38) cut its cost by 5.
 - **Ghostly Strike** (level 25) goes in on its 20-second cooldown: 180% weapon damage with a dagger, 15% more dodge for 7 seconds. With **Setup** (12-14, 45% at 3 ranks) a dodge can add a combo point.
 - At 5 points, wait for the energy for **Eviscerate** rather than press a builder whose point would be lost, and cast it earlier when it would kill the mob. **Coup de Grace** (34-36) makes it hit 20% harder.
 - Pull the next mob within 20 seconds of a kill: **Remorseless Attacks** (28-29) gives your next **Ambush**, **Sinister Strike** or **Ghostly Strike** 40% more crit chance; **Hemorrhage** does not use it.

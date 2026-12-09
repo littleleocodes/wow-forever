@@ -1133,6 +1133,11 @@ def pick_checked_lines(cls, b, entry):
     if pc and sd and pc[1] < sd:
         what = (f"a full search on {pc[1]}" if pc[0] == "full search" else f"raced against a full search's best of {pc[1]}"
                 if pc[0] == "raced" else f"a short check on {pc[1]} ({pc[2]})")
+        # a point moved by hand after the search (a dated note saying so; 2026-12-09, the Delegator's read H43: the Assassination/
+        # Subtlety hybrid's Vile Poisons point went to Improved Gouge on 2026-12-08 and the line named only the search of 2026-11-10)
+        hand = sorted(m.group(1) for nt in b.get("notes") or [] for m in [re.match(r"(20\d\d-\d\d-\d\d)\b", nt)]
+                      if m and m.group(1) > pc[1] and re.search(r"\bmoved?\b", nt))
+        what += f", then a point moved by hand on {hand[-1]} (the build's notes say why)" if hand else ""
         return [f"**How this pick was checked:** {what}, under the simulator and rotation of that date; none yet in the current setup "
                 f"(since {sd}): one follows in the optimality pass.", ""]
     if not pc:
@@ -1632,6 +1637,16 @@ def variant_ids(cls, top, builds, nums):
     return {lab for lab, _ in variant_best(cls, top, builds, nums)[1].values()}
 
 
+# mana potions by item id (Minor to Major, the Superior and Greater ones): a potion bought for mana, not for the cooldowns
+MANA_POTIONS = {2455, 3385, 3827, 6149, 13443, 13444, 18841}
+
+
+def talent_names(cls):
+    """Every talent name of the class's Forever trees."""
+    import validate_builds as VB
+    return {n for tree in VB.load_forever()[cls].values() for n in tree["talents"]}
+
+
 def fastest_damage_leveling(cls, spec, nums):
     """(spec, build, level-weighted seconds per kill) of the class's fastest leveling damage spec: every spec with a leveling page but
     the healing and tanking ones (LEVEL_AS keys, HEAL_TREES), each by its page pick (2026-11-20)."""
@@ -1864,8 +1879,17 @@ def mode_section(cls, spec, mode, builds, nums, src):
         if top.get("order"):
             idle = idle_points(cls, spec, top, "leveling")
             talents += ["## Talents while leveling", "", "One point per level from 10, in this order:", "", "| Levels | Talent | Points |", "|---|---|---|"]
-            talents += [f"| {s['levels']} | {s['talent']} ({s['tree']})" + (f" ({idle[s['talent']]})" if s["talent"] in idle else "")
-                        + f" | {s['points']} |" for s in top["order"]] + [""]
+            first = {}
+            for s in top["order"]:
+                first.setdefault(s["talent"], int(str(s["levels"]).split("-")[0]))
+
+            def mark(s):   # a gate's later points, taken after the talent it opens (2026-12-09, the Delegator's read D26: Shadow's
+                t = idle.get(s["talent"])   # Dark Inspiration at 43-44 read "needed to reach Early Demise", taken at 35)
+                m = re.match(r"tier point: needed to reach (.+)", t or "")
+                if m and first.get(m.group(1), 99) < int(str(s["levels"]).split("-")[0]):
+                    return " (no effect in the fight lab; taken after the talent it opened, because no legal talent that helps was left)"
+                return f" ({t})" if t else ""
+            talents += [f"| {s['levels']} | {s['talent']} ({s['tree']})" + mark(s) + f" | {s['points']} |" for s in top["order"]] + [""]
             if any(v.startswith("tier point") for v in idle.values()):   # (2026-11-22, N2: only when a row carries the mark)
                 talents += ["A talent marked as a tier point does nothing in the fight lab's leveling fights; it is in the build because no legal "
                             "talent that helps can take that point.", ""]
@@ -1885,6 +1909,10 @@ def mode_section(cls, spec, mode, builds, nums, src):
             lead_name = lambda x: (re.findall(r"\*\*(.+?)\*\*", x) or [None])[0]   # noqa: E731
             st = dict(st, before=[x for x in (st.get("before") or []) if lead_name(x) not in lacking],
                       steps=[x for x in (st.get("steps") or []) if lead_name(x) not in lacking])
+            # (2026-12-09, the Delegator's read G34) "**X** (if your build has it)" on a build that takes X: the hedge goes
+            has_it = lambda x: re.sub(r"\*\*([^*]+)\*\* \(if your build has it\)",   # noqa: E731
+                                      lambda m: f"**{m.group(1)}**" if m.group(1) in held else m.group(0), x)
+            st = dict(st, before=[has_it(x) for x in st["before"]], steps=[has_it(x) for x in st["steps"]])
             kept = {m for x in st["before"] + st["steps"] + (st.get("between") or []) for m in re.findall(r"\*\*(.+?)\*\*", x)}
             lacking = [n for n in lacking if n in kept]
             if lacking:
@@ -1975,8 +2003,9 @@ def mode_section(cls, spec, mode, builds, nums, src):
             late, twists = [], []   # end-of-fight extras after the filler; seal twisting (simple_rotation.simplify)
             simple_rotation.CONST_NAMED = const_named(cls, r["entry"])   # switches the rotation keeps on or off (2026-11-21)
             simple_rotation.GEAR_MISSING = gear_missing(cls, r["entry"])   # gear buffs the entry's set does not have
-            keep, prio = simple_rotation.simplify(cls, texts, late, twists)
             held = {n for items in top["allocation"].values() for n, k in items if k}
+            simple_rotation.LACKING = talent_names(cls) - held   # talent abilities this build lacks: never ready (2026-12-09, A6)
+            keep, prio = simple_rotation.simplify(cls, texts, late, twists)
             pre = simple_rotation.pre_pull(cls, r["d"]["pre"], held)
             names_kept = [x.split("|")[0] for x in keep]
             # a form or self-buff put up before the pull is kept up all fight (Moonkin Form, Shadowform): said once, not left out
@@ -2060,7 +2089,11 @@ def mode_section(cls, spec, mode, builds, nums, src):
                 if extra:
                     play += ["**Advanced: your cooldowns and extras.** Once the list above feels easy, add these:", ""] + [f"- {x}" for x in extra]
                     if any("cooldown" in x or "once a fight" in x for x in extra):
-                        play += ["- Use your trinkets and a potion together with your big cooldowns.", ""]
+                        # a mana potion is drunk for mana, not with the cooldowns (2026-12-09 page read D24: Enhancement's Major Mana Potion
+                        # goes below 80% mana, and the line had told players to save it for the cooldowns)
+                        pot = (((r["d"].get("entry") or {}).get("consumables") or {}).get("potId"))
+                        play += ["- Use your trinkets together with your big cooldowns; your potion is a mana potion, for when your mana runs low."
+                                 if pot in MANA_POTIONS else "- Use your trinkets and a potion together with your big cooldowns.", ""]
                     else:
                         play += [""]
                 play += [f"*The simulator's full rotation for this build, with every condition: [research rotation page]"
@@ -2146,6 +2179,8 @@ def mode_section(cls, spec, mode, builds, nums, src):
                     extra += "; signature check pending (raced before the entry's current rotation or gear)"
             if mode == "leveling" and weighted(L.get(b["id"]) or {}):
                 extra = f", {weighted(L[b['id']]):.0f} s per kill, level-weighted"   # no nested parentheses (2026-10-15 page audit B17)
+            if not extra and not (R.get(b["id"]) or {}).get("tank") and b.get("role") not in ("healer", "tank"):
+                extra = ", not raced on this simulator version" if mode == "raid" else ", not measured in the fight lab"   # (2026-12-09, G37)
             o.append(f"- {link(cls, b, src)} ({rs.split_of(cls, rs.flat(b))}{extra}) — {tree_link(cls, b)}")
         o.append("")
     # builds with 30+ points in this tree that play as a hybrid (their `spec` field: a build played around another tree's spells is a

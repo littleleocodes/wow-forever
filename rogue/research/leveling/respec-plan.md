@@ -8,10 +8,10 @@ Talentless baseline: 90 h for levels 10-60 under these assumptions.
 
 - **Levels 10-60: combat-swords-raid -> level-30 build (3/18/0)**
   - at level 10: **Combat**: Coup de Grace 1
-  - at level 60: **Combat**: Coup de Grace 3, Lightning Reflexes 5, Precision 3, Deflection 3, Riposte 1, Flawless Execution 1, Weapon Expertise 2, Aggression 3, Dual Wield Specialization 2; **Assassination**: Remorseless Attacks 2, Malice 5; **Subtlety**: Opportunity 2, Setup 3, Dirty Deeds 2, Master of Deception 3, Serrated Blades 3, Initiative 3, Premeditation 1, Ghostly Strike 1, Elusiveness 2, Preparation 1
-  - order: 10-12 Coup de Grace x3, 13-14 Remorseless Attacks x2, 15 Malice, 16-17 Lightning Reflexes x2, 18-19 Precision x2, 20-22 Deflection x3, 23 Riposte, 24 Precision, 25-27 Lightning Reflexes x3, 28 Flawless Execution, 29-30 Weapon Expertise x2, 31-34 Malice x4, 35-37 Aggression x3, 38-39 Opportunity x2, 40-42 Setup x3, 43-44 Dirty Deeds x2, 45-47 Master of Deception x3, 48-50 Serrated Blades x3, 51 Initiative, 52 Premeditation, 53 Ghostly Strike, 54-55 Initiative x2, 56-57 Dual Wield Specialization x2, 58-59 Elusiveness x2, 60 Preparation
+  - at level 60: **Combat**: Coup de Grace 3, Efficient Strikes 2, Precision 3, Deflection 3, Riposte 1, Lightning Reflexes 3, Flawless Execution 1, Weapon Expertise 2, Aggression 3, Dual Wield Specialization 2; **Assassination**: Remorseless Attacks 2, Malice 5; **Subtlety**: Opportunity 2, Setup 3, Dirty Deeds 2, Master of Deception 3, Serrated Blades 3, Initiative 3, Premeditation 1, Ghostly Strike 1, Elusiveness 2, Preparation 1
+  - order: 10-12 Coup de Grace x3, 13-14 Remorseless Attacks x2, 15-16 Efficient Strikes x2, 17-18 Precision x2, 19-21 Deflection x3, 22 Riposte, 23 Malice, 24 Precision, 25-27 Lightning Reflexes x3, 28 Flawless Execution, 29-30 Weapon Expertise x2, 31-34 Malice x4, 35-37 Aggression x3, 38-39 Opportunity x2, 40-42 Setup x3, 43-44 Dirty Deeds x2, 45-47 Master of Deception x3, 48-50 Serrated Blades x3, 51 Initiative, 52 Premeditation, 53 Ghostly Strike, 54-55 Initiative x2, 56-57 Dual Wield Specialization x2, 58-59 Elusiveness x2, 60 Preparation
 
-Total: **67.9 h** (24.5% faster than talentless), no respec.
+Total: **67.1 h** (25.4% faster than talentless), no respec.
 
 ## Best schedule if you stay in one spec model
 
@@ -19,10 +19,10 @@ Total: **67.9 h** (24.5% faster than talentless), no respec.
 
 - **Levels 10-60: combat-swords-raid -> level-30 build (3/18/0)**
   - at level 10: **Combat**: Coup de Grace 1
-  - at level 60: **Combat**: Coup de Grace 3, Lightning Reflexes 5, Precision 3, Deflection 3, Riposte 1, Flawless Execution 1, Weapon Expertise 2, Aggression 3, Dual Wield Specialization 2; **Assassination**: Remorseless Attacks 2, Malice 5; **Subtlety**: Opportunity 2, Setup 3, Dirty Deeds 2, Master of Deception 3, Serrated Blades 3, Initiative 3, Premeditation 1, Ghostly Strike 1, Elusiveness 2, Preparation 1
-  - order: 10-12 Coup de Grace x3, 13-14 Remorseless Attacks x2, 15 Malice, 16-17 Lightning Reflexes x2, 18-19 Precision x2, 20-22 Deflection x3, 23 Riposte, 24 Precision, 25-27 Lightning Reflexes x3, 28 Flawless Execution, 29-30 Weapon Expertise x2, 31-34 Malice x4, 35-37 Aggression x3, 38-39 Opportunity x2, 40-42 Setup x3, 43-44 Dirty Deeds x2, 45-47 Master of Deception x3, 48-50 Serrated Blades x3, 51 Initiative, 52 Premeditation, 53 Ghostly Strike, 54-55 Initiative x2, 56-57 Dual Wield Specialization x2, 58-59 Elusiveness x2, 60 Preparation
+  - at level 60: **Combat**: Coup de Grace 3, Efficient Strikes 2, Precision 3, Deflection 3, Riposte 1, Lightning Reflexes 3, Flawless Execution 1, Weapon Expertise 2, Aggression 3, Dual Wield Specialization 2; **Assassination**: Remorseless Attacks 2, Malice 5; **Subtlety**: Opportunity 2, Setup 3, Dirty Deeds 2, Master of Deception 3, Serrated Blades 3, Initiative 3, Premeditation 1, Ghostly Strike 1, Elusiveness 2, Preparation 1
+  - order: 10-12 Coup de Grace x3, 13-14 Remorseless Attacks x2, 15-16 Efficient Strikes x2, 17-18 Precision x2, 19-21 Deflection x3, 22 Riposte, 23 Malice, 24 Precision, 25-27 Lightning Reflexes x3, 28 Flawless Execution, 29-30 Weapon Expertise x2, 31-34 Malice x4, 35-37 Aggression x3, 38-39 Opportunity x2, 40-42 Setup x3, 43-44 Dirty Deeds x2, 45-47 Master of Deception x3, 48-50 Serrated Blades x3, 51 Initiative, 52 Premeditation, 53 Ghostly Strike, 54-55 Initiative x2, 56-57 Dual Wield Specialization x2, 58-59 Elusiveness x2, 60 Preparation
 
-Total: **67.9 h** (24.5% faster than talentless), no respec.
+Total: **67.1 h** (25.4% faster than talentless), no respec.
 
 ### combat-daggers-raid
 
@@ -31,32 +31,32 @@ Total: **67.9 h** (24.5% faster than talentless), no respec.
   - at level 60: **Subtlety**: Opportunity 2, Master of Deception 3, Dirty Deeds 2, Improved Ambush 3, Serrated Blades 2; **Combat**: Lightning Reflexes 5, Puncturing Wounds 3, Precision 3, Deflection 3, Riposte 1, Flawless Execution 1, Aggression 3, Weapon Expertise 2, Blade Flurry 1, Hack and Slash 5, Dual Wield Specialization 2, Endurance 1, Adrenaline Rush 1; **Assassination**: Malice 5, Ruthlessness 3
   - order: 10-11 Opportunity x2, 12-16 Lightning Reflexes x5, 17-19 Puncturing Wounds x3, 20-22 Precision x3, 23-25 Deflection x3, 26 Riposte, 27 Flawless Execution, 28-30 Aggression x3, 31-32 Weapon Expertise x2, 33 Blade Flurry, 34-38 Malice x5, 39-41 Ruthlessness x3, 42-46 Hack and Slash x5, 47-48 Dual Wield Specialization x2, 49 Endurance, 50 Adrenaline Rush, 51-53 Master of Deception x3, 54-55 Dirty Deeds x2, 56-58 Improved Ambush x3, 59-60 Serrated Blades x2
 
-Total: **71.3 h** (20.8% faster than talentless), no respec.
+Total: **70.6 h** (21.6% faster than talentless), no respec.
 
 ## Never respec: best single plan
 
 | Plan | Hours 10-60 | vs. schedule |
 |---|---|---|
-| combat-swords-raid -> level-30 build (3/18/0) | 67.9 | +0.0 h |
-| combat-swords-raid -> level-20 build (0/11/0) | 68.0 | +0.1 h |
-| combat-swords-raid -> level-40 build (7/21/3) | 68.2 | +0.3 h |
-| combat-swords-raid -> level-50 build (7/18/16) | 68.2 | +0.3 h |
-| combat-swords-raid -> level-60 build (28/21/2) | 68.4 | +0.5 h |
-| combat-daggers-raid -> level-30 build (0/19/2) | 71.3 | +3.4 h |
-| combat-daggers-raid -> level-20 build (0/9/2) | 71.6 | +3.7 h |
-| combat-daggers-raid -> level-50 build (8/31/2) | 71.7 | +3.8 h |
-| combat-daggers-raid -> level-40 build (8/21/2) | 72.2 | +4.3 h |
-| combat-daggers-raid -> level-60 build (31/18/2) | 75.5 | +7.6 h |
+| combat-swords-raid -> level-30 build (3/18/0) | 67.1 | -0.0 h |
+| combat-swords-raid -> level-20 build (0/11/0) | 67.3 | +0.2 h |
+| combat-swords-raid -> level-50 build (7/18/16) | 67.3 | +0.2 h |
+| combat-swords-raid -> level-40 build (7/21/3) | 67.3 | +0.2 h |
+| combat-swords-raid -> level-60 build (28/21/2) | 67.6 | +0.5 h |
+| combat-daggers-raid -> level-30 build (0/19/2) | 70.6 | +3.5 h |
+| combat-daggers-raid -> level-20 build (0/9/2) | 70.8 | +3.7 h |
+| combat-daggers-raid -> level-50 build (8/31/2) | 71.0 | +3.9 h |
+| combat-daggers-raid -> level-40 build (8/21/2) | 71.4 | +4.3 h |
+| combat-daggers-raid -> level-60 build (31/18/2) | 74.7 | +7.6 h |
 
 ## Leveling score by level (fraction of time per kill saved)
 
 | Plan | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 | 55 | 60 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| combat-swords-raid -> level-20 build (0/11/0) | +2.7% | +7.5% | +12.1% | +15.5% | +19.6% | +22.9% | +25.2% | +26.5% | +28.4% | +31.5% | +32.5% |
-| combat-swords-raid -> level-30 build (3/18/0) | +2.7% | +9.2% | +10.5% | +15.4% | +20.7% | +23.2% | +25.3% | +26.5% | +28.9% | +31.8% | +32.5% |
-| combat-swords-raid -> level-40 build (7/21/3) | +2.7% | +9.2% | +10.5% | +12.7% | +18.5% | +22.3% | +25.3% | +26.5% | +28.9% | +31.8% | +32.5% |
-| combat-swords-raid -> level-50 build (7/18/16) | +2.7% | +9.2% | +10.8% | +13.0% | +18.5% | +22.3% | +24.6% | +26.2% | +29.6% | +31.8% | +32.5% |
-| combat-swords-raid -> level-60 build (28/21/2) | +2.7% | +9.2% | +10.5% | +12.7% | +18.5% | +22.3% | +25.0% | +26.0% | +28.0% | +31.0% | +33.6% |
+| combat-swords-raid -> level-20 build (0/11/0) | +2.7% | +8.6% | +13.0% | +16.4% | +20.5% | +23.8% | +26.1% | +27.4% | +29.3% | +32.4% | +33.3% |
+| combat-swords-raid -> level-30 build (3/18/0) | +2.7% | +9.4% | +11.1% | +16.3% | +21.6% | +24.1% | +26.1% | +27.4% | +29.7% | +32.6% | +33.3% |
+| combat-swords-raid -> level-40 build (7/21/3) | +2.7% | +9.4% | +11.1% | +16.6% | +19.4% | +23.2% | +26.1% | +27.4% | +29.7% | +32.6% | +33.3% |
+| combat-swords-raid -> level-50 build (7/18/16) | +2.7% | +9.4% | +11.1% | +16.6% | +19.4% | +23.2% | +25.5% | +27.1% | +30.5% | +32.6% | +33.3% |
+| combat-swords-raid -> level-60 build (28/21/2) | +2.7% | +9.4% | +11.9% | +16.6% | +19.4% | +23.2% | +25.9% | +26.9% | +28.8% | +31.8% | +34.4% |
 | combat-daggers-raid -> level-20 build (0/9/2) | +1.6% | +3.6% | +14.1% | +16.1% | +20.2% | +23.3% | +25.2% | +27.5% | +29.5% | +30.7% | +32.1% |
 | combat-daggers-raid -> level-30 build (0/19/2) | +1.6% | +3.6% | +14.1% | +15.9% | +21.4% | +23.6% | +25.8% | +27.6% | +29.5% | +30.7% | +32.3% |
 | combat-daggers-raid -> level-40 build (8/21/2) | +1.6% | +4.6% | +8.0% | +11.7% | +19.2% | +23.3% | +25.9% | +27.6% | +29.5% | +30.7% | +32.3% |

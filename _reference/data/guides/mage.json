@@ -6,9 +6,9 @@
    "raid": {
     "plan": "Frost in a raid builds **Winter's Chill** on the boss with **Frostbolt** and spends it with **Cone of Cold**: every Frostbolt adds a stack, and at five stacks Cone of Cold deals twice its damage plus 35% of your spell damage, a quarter of the build's damage from one cast about every 15 seconds. **Ice Lance** takes the second charge of each **Fingers of Frost** proc, **Ice Barrier** keeps Frigid Power up, and **Cold Snap** buys one more Cone of Cold a fight. Cone of Cold is a cone in front of you: stand within 10 yards of the boss and face it (behind it, with the melee). 854 DPS in a full raid. This is the official simulator's own Frost build and list (wowsims/forever's Frost preset), which the page starts from since 2026-11-20.",
     "why": [
-     "**Frostbolt** is the base: 60 casts and 66% of the damage, at rank 10, the trainer's top rank. **Improved Frostbolt** takes its cast to 2.5 seconds, **Ice Shards** doubles its critical bonus and **Precision** adds 6% hit. With 5 points in **Winter's Chill** every Frostbolt that hits puts a stack on the boss: 20% more damage from your next **Cone of Cold** and 7% of your spell damage added to it, up to 5 stacks.",
+     "**Frostbolt** is the base: 60 casts and 67% of the damage, at rank 10, the trainer's top rank. **Improved Frostbolt** takes its cast to 2.5 seconds, **Ice Shards** doubles its critical bonus and **Precision** adds 6% hit. With 5 points in **Winter's Chill** every Frostbolt that hits puts a stack on the boss: 20% more damage from your next **Cone of Cold** and 7% of your spell damage added to it, up to 5 stacks.",
      "**Cone of Cold** at five stacks (12 casts, 25% of the damage): twice its damage and 35% of your spell damage on top, and **Improved Cone of Cold** adds 35%. Its 10-second cooldown is shorter than five Frostbolts, so the list waits for the stacks, not for the cooldown. ",
-     "**Ice Lance** on the last charge of **Fingers of Frost** (6 casts, 8.5%): each chill has a 15% chance to give you two charges that make your next spells count as cast on a frozen target, which **Shatter** turns into 50% more critical chance. The first charge goes to a Frostbolt; the instant Ice Lance takes the second and adds a Winter's Chill stack of its own.",
+     "**Ice Lance** on the last charge of **Fingers of Frost** (6 casts, 8%): each chill has a 15% chance to give you two charges that make your next spells count as cast on a frozen target, which **Shatter** turns into 50% more critical chance. The first charge goes to a Frostbolt; the instant Ice Lance takes the second and adds a Winter's Chill stack of its own.",
      "**Ice Barrier** before the pull and whenever Frigid Power has under 3 seconds left (4 casts): 15% more Frost damage for a minute, and 5% more while the shield holds.",
      "**Cold Snap** once a fight, when **Cone of Cold** still has 7 seconds or more of its cooldown left: it ends every other Frost cooldown, so one more five-stack Cone. This build takes no Ice Block."
     ],
@@ -23,7 +23,7 @@
      "If you cannot stand within 10 yards of the boss: **Frostbolt** in place of **Cone of Cold**.",
      "When raid damage breaks the shield, recast **Ice Barrier** as soon as its 30-second cooldown allows: the extra 5% lasts only while the shield holds."
     ],
-    "written": "2026-11-20",
+    "written": "2026-12-09",
     "rotations": {
      "frost-raid": "42c56f53d8e8"
     }
@@ -66,9 +66,9 @@
     "plan": "Arcane-Frost is an Arcane list with a **Frostbolt** filler: keep two stacks of your **Arcane Blast** buff up, **Arcane Wrath** whenever it is ready, a free **Arcane Missiles** on every **Missile Barrage** proc, and **Frostbolt** in every gap, which rolls for the proc too. There is no cooldown to press: the build takes neither Presence of Mind nor Arcane Power. 762 DPS in a full raid, in its own entry (arcane-frost-raid, the rotation its search tuned), 17% behind the Arcane page.",
     "why": [
      "**Arcane Missiles** on **Missile Barrage** comes first: 14 casts and 29% of the damage. **Arcane Blast** gives a 40% chance per cast, **Arcane Wrath** and **Frostbolt** 20% each, so with three sources the proc is up often; it makes the next Missiles free, 2.5 seconds long and twice as dense. **Arcane Impact** adds 6% crit, **Arcane Mind** doubles the crit bonus of your Arcane spells, and **Arcane Instability** adds 3% damage and 3% crit to everything.",
-     "**Arcane Blast**, 24 casts and 16%: keep its buff stacked on you. Each cast gives you 12% of your Intellect as spell damage for 18 seconds, stacking to 4, and adds 100% to its mana cost per stack; the list casts it when the buff is missing or about to run out and until it has 2 stacks, then lets **Frostbolt** fill. Adding that line was the raid search's biggest gain for this entry (+6.1%).",
+     "**Arcane Blast**, 25 casts and 16%: keep its buff stacked on you. Each cast gives you 12% of your Intellect as spell damage for 18 seconds, stacking to 4, and adds 100% to its mana cost per stack; the list casts it when the buff is missing or about to run out and until it has 2 stacks, then lets **Frostbolt** fill. Adding that line was the raid search's biggest gain for this entry (+6.1%).",
      "**Arcane Wrath** whenever it is ready (14 casts, 25%): 3 seconds with **Accelerant**, a 6-second cooldown, 406-496 damage plus 5% of your maximum mana as spell damage, and its own **Missile Barrage** roll. The list stops it with 20 seconds left: late casts and their flight time overrun the fight (+0.4% in the search).",
-     "**Frostbolt** fills everything else (26 casts, 29%): 2.5 seconds with **Improved Frostbolt**, 260 mana at rank 10, the trainer's top rank, **Precision**'s 6% hit, **Ice Shards**' doubled crit bonus, and a 20% **Missile Barrage** roll of its own. The Frost half ends at **Ice Shards**: this build has no Ice Lance, Shatter or Fingers of Frost.",
+     "**Frostbolt** fills everything else (26 casts, 28%): 2.5 seconds with **Improved Frostbolt**, 260 mana at rank 10, the trainer's top rank, **Precision**'s 6% hit, **Ice Shards**' doubled crit bonus, and a 20% **Missile Barrage** roll of its own. The Frost half ends at **Ice Shards**: this build has no Ice Lance, Shatter or Fingers of Frost.",
      "**Fire Blast** only in the last 3 seconds, when a **Frostbolt** would land too late; **Incineration** gives it 10% crit.",
      "Mana: a Demonic Rune below 80% mana (it shares its cooldown with your mana gem, and the simulator measured the rune better), a mana potion, **Arcane Concentration** at 4 points (8% free casts) and **Magic Absorption** (2% of your mana back for each spell you fully resist). With a raid's buffs the simulator almost never needed **Evocation** here (one fight in 3,000); its line fires below 20% mana with more than 25 seconds left."
     ],
@@ -81,7 +81,7 @@
      "In the last 20 seconds no **Arcane Wrath**; in the last 3 seconds **Fire Blast** instead of a **Frostbolt**.",
      "Without raid mana buffs, the simulator's list for playing alone channels **Evocation** only below 5% mana while more than 50 seconds remain; later, the mana comes back too late to spend."
     ],
-    "written": "2026-11-20",
+    "written": "2026-12-09",
     "rotations": {
      "frost-raid": "42c56f53d8e8",
      "arcane-dps": "73fe4d121543",
@@ -181,13 +181,13 @@
    "raid": {
     "plan": "Fire keeps its own **Improved Scorch** debuff at 5 stacks, fires **Fire Blast** every 6 seconds, casts **Pyroblast** whenever three crits have made it a 1.5-second cast, keeps one stack of its **Arcane Blast** buff up, spends **Missile Barrage** procs on free **Arcane Missiles**, and fills with **Fireball** or **Scorch**. The best mage page in the simulator: 945 DPS in a full raid.",
     "why": [
-     "**Pyroblast** at 3 stacks of **Heating Up** is the first spell on the list (14 casts, 25%; its crits also feed **Ignite**, 10%): crits from **Fireball**, **Fire Blast** and **Scorch** each cut its 6-second cast by 25%, and **Fire Blast** adds a stack on every hit, so three stacks come about every 13 seconds and the cast takes 1.5 seconds. One hard cast before the pull lands as the fight starts.",
-     "**Fire Blast** on cooldown (29 casts, 21%): every 6 seconds with **Improved Fire Blast**, instant, 10% crit from **Incineration** and 6% from **Critical Mass**; its crits start **Ignite** (40% of the hit over 4 seconds) and every hit feeds **Heating Up**.",
-     "**Scorch** keeps Fire Vulnerability at 5 stacks (**Improved Scorch**: 3% more Fire damage per stack for 30 seconds) and refreshes it under 5 seconds left. It is also the short filler (23 casts in all, 11%): when **Fire Blast** will be back before a 3-second **Fireball** could land, the list casts a 1.5-second **Scorch** instead.",
-     "**Fire Power** is why the burns matter: 3% more Fire damage per Fire effect of yours on the target, up to 12%, and Fire Vulnerability, **Ignite**, **Pyroblast**'s burn and **Fireball**'s burn are four. **Fireball** (18 casts, 20%) casts in 3 seconds with all five points of **Accelerant**; the list names rank 11 (rank 12 comes from a tome).",
-     "The 17 Arcane points: one **Arcane Blast** about every 20 seconds (9 casts, 4%) keeps its buff on you (12% of your Intellect as spell damage for 18 seconds) and rolls 40% for **Missile Barrage**, which **Fireball** rolls at 20%; the proc's free, fast **Arcane Missiles** are 9% of the damage (6 casts). **Arcane Concentration** makes one cast in ten free.",
+     "**Pyroblast** at 3 stacks of **Heating Up** is the first spell on the list (15 casts, 26%; its crits also feed **Ignite**, 12%): crits from **Fireball**, **Fire Blast** and **Scorch** each cut its 6-second cast by 25%, and **Fire Blast** adds a stack on every hit, so three stacks come about every 12 seconds and the cast takes 1.5 seconds. One hard cast before the pull lands as the fight starts.",
+     "**Fire Blast** on cooldown (30 casts, 22%): every 6 seconds with **Improved Fire Blast**, instant, 10% crit from **Incineration** and 6% from **Critical Mass**; its crits start **Ignite** (40% of the hit over 4 seconds) and every hit feeds **Heating Up**.",
+     "**Scorch** keeps Fire Vulnerability at 5 stacks (**Improved Scorch**: 3% more Fire damage per stack for 30 seconds) and refreshes it under 5 seconds left. It is also the short filler (18 casts in all, 8%): when **Fire Blast** will be back before a 3-second **Fireball** could land, the list casts a 1.5-second **Scorch** instead.",
+     "**Fire Power** is why the burns matter: 3% more Fire damage per Fire effect of yours on the target, up to 12%, and Fire Vulnerability, **Ignite**, **Pyroblast**'s burn and **Fireball**'s burn are four. **Fireball** (18 casts, 21%) casts in 3 seconds with all five points of **Accelerant**; the list names rank 11 (rank 12 comes from a tome).",
+     "The 17 Arcane points: one **Arcane Blast** about every 20 seconds (9 casts, 3%) keeps its buff on you (12% of your Intellect as spell damage for 18 seconds) and rolls 40% for **Missile Barrage**, which **Fireball** rolls at 20%; the proc's free, fast **Arcane Missiles** are 8% of the damage (6 casts). **Arcane Concentration** makes one cast in ten free.",
      "**Combustion** once Fire Vulnerability has 5 stacks (the list holds every cooldown until then; one a fight on its 3-minute cooldown): each Fire hit adds 10% Fire crit until you land 3 crits, which fills **Heating Up** fast.",
-     "Mana: a mana potion whenever it is ready (2 a fight, the list's top line), a Demonic Rune (one a fight: it shares its cooldown with your mana gem), and **Master of Elements**' 20% refund on every Fire crit. The raid list no longer channels **Evocation**: the search dropped that line on 2026-11-10 (+0.4%). Without a raid's mana buffs the simulator's DPS falls 23% from a 3-minute to a 6-minute fight: the mana runs out."
+     "Mana: a mana potion whenever it is ready (2 a fight, the list's top line), a Demonic Rune (one a fight: it shares its cooldown with your mana gem), and **Master of Elements**' 20% refund on every Fire crit. The raid list no longer channels **Evocation**: the search dropped that line on 2026-11-10 (+0.4%). Without a raid's mana buffs the mana runs out in a long fight: the last fight-length run (training dummy, your own buffs; 2026-11-24, before client 1.60.1.71309) was a fifth lower at 6 minutes than at 3."
     ],
     "caveats": [
      "Mana without a raid's buffs: the simulator's list for playing alone adds **Evocation** below 10% mana with more than 25 seconds left.",
@@ -200,7 +200,7 @@
      "Moving: **Fire Blast** and the 1.5-second **Scorch** keep the stacks and **Heating Up** going; **Pyroblast** and **Fireball** wait.",
      "The list has no 2-stack **Pyroblast** line (the simulator's own Fire rotation, which this list is built on, dropped it): with 2 stacks and the boss about to die, a **Scorch** and a **Fire Blast** in the same 3 seconds are its choice."
     ],
-    "written": "2026-11-10",
+    "written": "2026-12-09",
     "rotations": {
      "fire-raid": "bcd0addba112"
     }
@@ -239,7 +239,7 @@
   },
   "Hybrid Fire/Frost": {
    "raid": {
-    "plan": "Frostfire is a Fire list whose main spell is **Frostfire Bolt**: it counts as both Fire and Frost, so both trees' talents apply, its chill rolls **Fingers of Frost**, and its crits stack **Heating Up** for a 1.5-second **Pyroblast**. **Scorch** keeps Fire Vulnerability at 5 stacks and **Fire Blast** goes out on cooldown. **Ice Lance** is in the build only because **Fingers of Frost** requires it: the list never casts it. It is the official simulator's own Frostfire build and list (its FFB preset) since 2026-11-20; our tuned list was 0.46% ahead with these talents, under the 0.5% bar. In a 3-minute raid fight: **Frostfire Bolt** 40 casts, **Fire Blast** 21, **Pyroblast** 13, **Scorch** 13, **Evocation** 1; **Frostfire Bolt** 40% of the damage, **Pyroblast** 23%, **Fire Blast** 17%, **Ignite** 14%, **Scorch** 6%. 871 DPS in a full raid, 8% behind the Fire page.",
+    "plan": "Frostfire is a Fire list whose main spell is **Frostfire Bolt**: it counts as both Fire and Frost, so both trees' talents apply, its chill rolls **Fingers of Frost**, and its crits stack **Heating Up** for a 1.5-second **Pyroblast**. **Scorch** keeps Fire Vulnerability at 5 stacks and **Fire Blast** goes out on cooldown. **Ice Lance** is in the build only because **Fingers of Frost** requires it: the list never casts it. It is the official simulator's own Frostfire build and list (its FFB preset) since 2026-11-20; our tuned list was 0.46% ahead with these talents, under the 0.5% bar. In a 3-minute raid fight: **Frostfire Bolt** 40 casts, **Fire Blast** 21, **Pyroblast** 14, **Scorch** 12, **Evocation** 1; **Frostfire Bolt** 40% of the damage, **Pyroblast** 24%, **Fire Blast** 16%, **Ignite** 15%, **Scorch** 6%. 871 DPS in a full raid, 8% behind the Fire page.",
     "why": [
      "**Scorch** comes first: with **Improved Scorch** each one adds a stack of Fire Vulnerability, 3% more Fire damage from you for 30 seconds, up to 5, and **Frostfire Bolt** counts as Fire. The list casts it while the boss has fewer than 5 stacks or they have under 5 seconds left, and from 4 stacks on never twice in a row. Trinkets and the other cooldowns wait for the fifth stack.",
      "**Pyroblast** at 3 stacks of **Heating Up**, never twice in a row: each crit of **Frostfire Bolt**, **Fire Blast** or **Scorch** takes 25% off your next Pyroblast's cast (the stacks last 20 seconds), and each **Fire Blast** that hits adds a stack of its own, so three stacks turn 6 seconds into 1.5. One full cast before the pull, timed to finish as the fight starts.",
@@ -260,7 +260,7 @@
      "The list has no end-of-fight rule: in the last 3 seconds a **Frostfire Bolt** (2.5 seconds plus its flight) may land after the boss dies; **Fire Blast** if it is ready, else **Scorch**.",
      "Out of mana with **Evocation** spent: **Scorch** (150 mana, half a **Frostfire Bolt**) keeps Fire Vulnerability and **Heating Up** going until a potion or your gem is back."
     ],
-    "written": "2026-11-21",
+    "written": "2026-12-09",
     "rotations": {
      "frost-raid": "42c56f53d8e8",
      "fire-raid": "bcd0addba112",

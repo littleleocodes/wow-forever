@@ -32,7 +32,7 @@ Between these, your white swings do the rest.
 
 ## Why this rotation
 
-A raid cat opens from **Prowl** with **Ravage**, keeps **Rip** and **Rake** bleeding on the boss, turns mana into energy with **Shifting Power**, fills with **Shred** from behind and spends high energy on **Ferocious Bite**. This is the official simulator's own Feral rotation (again since 2026-11-20, when it beat ours by 0.8% on this build; the version of 2026-11-23 is one flat list where the earlier one picked a group by the number of targets and the points in **Blood Frenzy**, and on one boss it presses the same); the conditions it names (the lines marked "timing: see below") are explained here. In a 3-minute raid fight: **Shred** 47 casts, **Shifting Power** 22, **Rake** 19, **Rip** 14, **Ferocious Bite** 7; **Rip** 25% of the damage, **Shred** 24%, white swings 23%, **Rake** 16%.
+A raid cat opens from **Prowl** with **Ravage**, keeps **Rip** and **Rake** bleeding on the boss, turns mana into energy with **Shifting Power**, fills with **Shred** from behind and spends high energy on **Ferocious Bite**. This is the official simulator's own Feral rotation (again since 2026-11-20, when it beat ours by 0.8% on this build; the version of 2026-11-23 is one flat list where the earlier one picked a group by the number of targets and the points in **Blood Frenzy**, and on one boss it presses the same); the conditions it names (the lines marked "timing: see below") are explained here. In a 3-minute raid fight: **Shred** 49 casts, **Shifting Power** 22, **Rake** 19, **Rip** 12, **Ferocious Bite** 7; **Shred** 25% of the damage, white swings 23%, **Rip** 22%, **Rake** 15%.
 
 **Why it works**
 
@@ -181,10 +181,10 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Legs | [Warbear Woolies](https://www.wowhead.com/forever/item=15065) | crafted, Leatherworking | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
 | Feet | [Feralheart Walkers](https://www.wowhead.com/forever/item=226794) | Tier 0.5 chain, sold by Mokvar | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
 | Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Stormpike Guard, Exalted), sold by Grunnda Wolfheart | - |
+| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Frostwolf Clan, Exalted), sold by Grunnda Wolfheart | - |
 | Trinket | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) | quest: For The Horde! | - |
 | Trinket | [Behemoth Bones](https://www.wowhead.com/forever/item=280065) | Blackmaw Behemoth, Blackmaw Hold, about 33% a run | - |
-| Main hand | [The Unstoppable Force](https://www.wowhead.com/forever/item=19323) **PvP** | battleground (Stormpike Guard, Exalted), sold by Grunnda Wolfheart | [Enchant Weapon - Crusader](https://www.wowhead.com/forever/spell=20007) (needs Righteous Orb x2) |
+| Main hand | [The Unstoppable Force](https://www.wowhead.com/forever/item=19323) **PvP** | battleground (Frostwolf Clan, Exalted), sold by Grunnda Wolfheart | [Enchant Weapon - Crusader](https://www.wowhead.com/forever/spell=20007) (needs Righteous Orb x2) |
 | Ranged/relic | [Idol of the Dream](https://www.wowhead.com/forever/item=220606) | crafted, Enchanting | - |
 
 *Hit: melee (main hand) 6% of 8%.*
@@ -218,7 +218,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 #### True BiS
 
-*everything obtainable: True Pre-BiS plus raid content open now (today only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, open on 2026-12-09); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 61.9.
+*everything obtainable: True Pre-BiS plus raid content open when these lists were made (only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, opened on 2026-12-09, after the lists); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 61.9.
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -262,10 +262,10 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Legs | [Warbear Woolies](https://www.wowhead.com/forever/item=15065) | crafted, Leatherworking | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
 | Feet | [Feralheart Walkers](https://www.wowhead.com/forever/item=226794) | Tier 0.5 chain, sold by Mokvar | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
 | Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
-| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Stormpike Guard, Exalted), sold by Grunnda Wolfheart | - |
+| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Frostwolf Clan, Exalted), sold by Grunnda Wolfheart | - |
 | Trinket | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) | quest: For The Horde! | - |
 | Trinket | [Behemoth Bones](https://www.wowhead.com/forever/item=280065) | Blackmaw Behemoth, Blackmaw Hold, about 33% a run | - |
-| Main hand | [The Unstoppable Force](https://www.wowhead.com/forever/item=19323) **PvP** | battleground (Stormpike Guard, Exalted), sold by Grunnda Wolfheart | [Enchant Weapon - Crusader](https://www.wowhead.com/forever/spell=20007) (needs Righteous Orb x2) |
+| Main hand | [The Unstoppable Force](https://www.wowhead.com/forever/item=19323) **PvP** | battleground (Frostwolf Clan, Exalted), sold by Grunnda Wolfheart | [Enchant Weapon - Crusader](https://www.wowhead.com/forever/spell=20007) (needs Righteous Orb x2) |
 | Ranged/relic | [Idol of the Dream](https://www.wowhead.com/forever/item=220606) | crafted, Enchanting | - |
 
 *Hit: melee (main hand) 6% of 8%.*
@@ -364,7 +364,7 @@ Tank value 1.99: this build's threat and damage taken against the hand-written b
 
 #### True BiS
 
-*everything obtainable: True Pre-BiS plus raid content open now (today only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, open on 2026-12-09); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 61.4. Here it also differs from True Pre-BiS outside the raid slots, in Legs (Grovekeeper Leggings): the True BiS make chose it with its raid items in the set.
+*everything obtainable: True Pre-BiS plus raid content open when these lists were made (only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, opened on 2026-12-09, after the lists); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 61.4. Here it also differs from True Pre-BiS outside the raid slots, in Legs (Grovekeeper Leggings): the True BiS make chose it with its raid items in the set.
 
 | Slot | Item | From | Enchant |
 |---|---|---|---|
@@ -403,7 +403,7 @@ Tank value 1.99: this build's threat and damage taken against the hand-written b
 - [Feral Combat — Raid tank](../research/raid/builds/feral-combat-bear-preset-tank.md) (9/32/10) — [open the talent tree](https://talentsforever.com/druid/60/050022-5023030212310112501-055-12)
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*
 
-*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a neutral target type (bonuses against a creature type are not counted); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
+*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
 

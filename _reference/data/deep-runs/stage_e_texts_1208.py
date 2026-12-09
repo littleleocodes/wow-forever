@@ -191,8 +191,8 @@ def hotfix_lines():
             lines.append("In the game Windfury Totem does not roll on shield strikes (Shield Slam, Shield Bash); the simulator learned that on "
                          f"2026-11-28, after this page's build, so this build's threat may read slightly high (Windfury Totem is {wf:.0%} "
                          "of its damage here).")
-        if cls == "rogue":
-            lines.append("Poisons cannot be traded for now (Blizzard, 2026-11-25): make them with your own Poisons skill.")
+        # (2026-12-09, the Delegator's read H42: the poison trade change of 2026-11-25 predates the page data of 2026-12-08, so it is
+        # not "changed since"; the consumables line already says it)
         if lines and (T[k].get("pick") or {}).get("build"):
             rows.append(f"- **{k}** ({dn(cls, T[k]['pick']['build'])}):")
             rows += [f"  - \"{x}\"" for x in lines]
@@ -244,8 +244,8 @@ def footer():
 
 
 FOOTER = ("Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full "
-            "raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a neutral target type "
-            "(bonuses against a creature type are not counted); trainer ranks only; no world buffs; consumables as listed on each page. Spell "
+            "raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names "
+            "(a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell "
             "Piercing (on items: \"Decreases the magical resistances of your spell targets by N\") counts as Forever's piercing bonus, the "
             "simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage "
             "over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier "
@@ -598,7 +598,7 @@ def extra_1208():
             f"This page's build changed on 2026-12-08: the Lone Wolf build, the pick before, now does {lw['page']:.0f} against this "
             f"build's {mm['number']:.0f}. Blizzard's class tuning of 2026-12-04 lowered Lone Wolf (20% to 15%), Arcane Shot (30% less), "
             "Hunter's Mark (143 to 90) and Trueshot Aura (100 to 90), and the build with a pet lost less. The Lone Wolf build is under "
-            "Other builds.")
+            "Other setups, just below.")
         put("hunter|Marksmanship", "lists_note",
             "These lists were made for the Lone Wolf build, the pick until 2026-12-08; this build is measured in them as shown. A re-make "
             "for this build is pending; what it would gain is not measured (the Beast Mastery lists' set, made for a build with a pet, "

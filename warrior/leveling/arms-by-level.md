@@ -16,7 +16,7 @@ What an Arms warrior presses from level 1 to 60, stage by stage, as the trainer 
 | 12-19 | **Overpower** lights up when the mob dodges: a cheap hit that cannot be dodged. Keep rage for it. |
 | 20-23 | **Victory Rush** is a free strike after each kill. Open the next fight with it when you are hurt. |
 | 24 | **Execute** finishes a mob below 20% health. From then on it comes first. |
-| 25-34 | **Spearing Strike** (talent): an instant strike for 40% weapon damage, 15 rage, on a 20-second cooldown. It takes spare rage before **Heroic Strike**. |
+| 25-34 | **Spearing Strike** (talent): an instant strike for 75% weapon damage, 15 rage, on a 20-second cooldown. It takes spare rage before **Heroic Strike**. |
 | 35-39 | **Improved Slam** (talent) makes **Slam** the first use of spare rage, ahead of **Spearing Strike** and **Heroic Strike**. |
 | 40-60 | **Mortal Strike** (talent): your main attack from here to 60, whenever it is ready. |
 
@@ -275,7 +275,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 7. Spare rage: **Slam**, unless **Mortal Strike** is almost ready and needs the rage.
 
 - From 40 **Mortal Strike** takes the rage: the fight lab casts **Spearing Strike** under once in five kills and **Heroic Strike** never. **Heroic Strike** moves to C for rage you cannot spend otherwise (keep 15 back for **Overpower**); **Spearing Strike** leaves your bar.
-- The remaining points go to Fury: **Cruelty** (41-45) for critical hits, **Unbridled Wrath** (47-50) and **Enrage** (52-56) for rage and damage.
+- The remaining points go to Fury: **Cruelty** (41-45) for critical hits, **Unbridled Wrath** (47-51) and **Enrage** (52-56) for rage and damage.
 - Two or more mobs: **Sweeping Strikes**, then **Thunder Clap** and **Cleave**.
 
 *Fight lab, seconds per kill: 23 at level 40, 24 at level 50, 25 at level 60. Presses per kill at level 40: Melee 4.8, Mortal Strike 2.1, Rend 1.1, Charge 1.0, Execute 1.0, Overpower 0.9, Victory Rush 0.6, Slam 0.5, Bloodrage 0.3, Spearing Strike 0.2, Battle Shout 0.1.*

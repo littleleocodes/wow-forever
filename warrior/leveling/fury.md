@@ -12,7 +12,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 
-**Signature spells:** 86% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Bloodthirst, Heroic Strike, Execute, Deep Wounds; this build never casts Whirlwind, Slam) (the spec's rule: at least 80%; **Bloodthirst** cast at level 60).
+**Signature spells:** 85% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Bloodthirst, Heroic Strike, Execute, Deep Wounds; this build never casts Whirlwind, Slam) (the spec's rule: at least 80%; **Bloodthirst** cast at level 60).
 
 ## How to play
 
@@ -24,7 +24,7 @@
 2. **Battle Shout**: keep it up (it lasts 3 minutes).
 3. **Execute** first once the mob is below 20% health.
 4. **Overpower** whenever it lights up (after a dodge).
-5. **Reckless Swings** (if your build has it) whenever it is ready while you are above 80% health and the mob above 30%: your next 4 hits give 5 more rage each.
+5. **Reckless Swings** whenever it is ready while you are above 80% health and the mob above 30%: your next 4 hits give 5 more rage each.
 6. **Bloodthirst** whenever ready.
 7. **Rend** once, while the mob has more than a third of its health.
 8. **Heroic Strike** with spare rage: keep 15 for **Overpower**.

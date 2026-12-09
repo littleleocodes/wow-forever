@@ -2,7 +2,7 @@
 
 [Rogue](../README.md) > [Leveling (solo)](README.md) > [Combat-Subtlety](combat-subtlety.md) > Level by level
 
-What a Combat-Subtlety rogue presses from level 1 to 60, stage by stage, as the trainer and the talent tree hand you new buttons. This split plays Subtlety's rotation with a dagger in each hand: **Premeditation** and a stealth opener, **Ambush** on most pulls, put combo points on the mob before your first builder, **Ghostly Strike**, its signature strike, goes in on its cooldown, and Combat's talents add hit, dodge and cheaper finishers. **Sinister Strike** stays your builder until **Hemorrhage** takes over at 33. Each stage lists the full priority, so you can jump in at your level.
+What a Combat-Subtlety rogue presses from level 1 to 60, stage by stage, as the trainer and the talent tree hand you new buttons. This split plays Subtlety's rotation with a dagger in each hand: **Premeditation** and a stealth opener, **Ambush** or **Garrote**, put combo points on the mob before your first builder, **Ghostly Strike**, its signature strike, goes in on its cooldown, and Combat's talents add hit, dodge and cheaper finishers. **Sinister Strike** stays your builder until **Hemorrhage** takes over at 33. Each stage lists the full priority, so you can jump in at your level.
 
 **The build:** 3/27/21 ([open the talent tree](https://talentsforever.com/rogue/60/021-323023000201232022-3051030313010001-12)), the one on the [Combat-Subtlety leveling page](combat-subtlety.md), which has the full talent table and the reasons behind the level-60 rotation.
 
@@ -194,7 +194,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **If the fight goes wrong:** Below half your health, while the mob has more than 30% of its own: **Evasion**. **Gouge** for a breather.
 
-- **Ambush** needs a dagger in your main hand and you behind the mob. **Improved Ambush** (19) raises its crit chance. The fight lab opens with **Ambush** on most pulls at 18 and on every pull at 20; **Garrote** rank 2 (22) makes the bleed bigger, and at 23 it opens with **Garrote** on about half the pulls.
+- **Ambush** needs a dagger in your main hand and you behind the mob. **Improved Ambush** (19) raises its crit chance. The fight lab opens with **Ambush** on most pulls at 18 and on almost every pull at 20; **Garrote** rank 2 (22) makes the bleed bigger, and at 23 it opens with **Garrote** on about four pulls in five.
 - **Poised** (18) makes the opener 10 energy cheaper.
 - **Rupture** (20) is never cast: the points are worth more as **Eviscerate**.
 - **Serrated Blades** (20-22): your attacks ignore part of the mob's armor. **Initiative** (23): your opener may add a second combo point.
@@ -313,7 +313,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **If the fight goes wrong:** Below half your health, while the mob has more than 30% of its own: **Evasion**. **Gouge** for a breather. **Vanish** is the emergency exit.
 
-- Q keeps its job: change the Q macro's spell to **Hemorrhage** (the [macros page](../macros.md) has it). **Hemorrhage** also makes your **Garrote** bleed 15% harder for 15 seconds.
+- Q keeps its job: change the Q macro's spell to **Hemorrhage** (the [macros page](../macros.md) has it). **Hemorrhage** also makes your **Garrote** bleed 40% harder for 15 seconds.
 - **Coup de Grace** (34-36) makes **Eviscerate** hit 20% harder. **Efficient Strikes** (37-38) makes **Hemorrhage** 5 energy cheaper. **Precision** (39-41) is hit.
 - **Blind** (34) handles a second mob that joins mid-fight.
 
@@ -333,7 +333,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 1. **Stealth** up behind the mob with full energy.
 2. **Premeditation** whenever it is ready (every 2 minutes): 2 combo points on the mob before you open.
-3. Open with **Ambush**.
+3. Open with **Ambush**, or with **Garrote** on a mob that will take a while to kill (a lot of health or armor).
 4. **Shank** whenever it is ready, unless the energy it gives would go over your maximum.
 5. **Ghostly Strike** whenever it is ready, unless you have 5 points. Right after it, **Garrote** if none is bleeding on the mob and it has more than half its health: **Ghostly Strike** lets **Garrote** go without **Stealth**, and **Dirty Deeds** lets it go from the front.
 6. **Hemorrhage** until you have 5 combo points.
@@ -341,6 +341,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **If the fight goes wrong:** Below half your health, while the mob has more than 30% of its own: **Evasion**. **Gouge** for a breather. **Vanish** is the emergency exit.
 
+- From 39 the fight lab opens with **Garrote** more often again: per kill about 0.4 **Ambush** and 0.7 **Garrote** at 40, 0.5 and 0.7 at 50, 0.2 and 0.9 at 60 (a **Garrote** after **Ghostly Strike** counts there too).
 - **Deflection** (42-43) is parry. **Lightning Reflexes** (44-46) is dodge, and with **Setup** a dodge can be a combo point.
 - **Composure** (47-48) makes the opener cheaper, **Flawless Execution** (49) makes **Eviscerate** cheaper, **Aggression** (50-52) makes **Eviscerate** hit harder, **Weapon Expertise** (53-54) cuts dodges and parries.
 - **Dual Wield Specialization** (55-56) and **Hack and Slash** (57-58) are off-hand damage and dagger crit. **Flash of Steel** (59-60) makes **Shank** give 6 more energy and come back 0.8 seconds sooner.

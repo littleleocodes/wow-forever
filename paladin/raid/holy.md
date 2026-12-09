@@ -95,7 +95,7 @@ Healing capacity 0.64 (the raid damage it heals through in this project's healer
 
 #### True BiS
 
-*everything obtainable: True Pre-BiS plus raid content open now (today only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, open on 2026-12-09); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 61.4. It differs from True Pre-BiS in Neck (Wavefront Necklace, a summoned Abyssal lord's drop). Here it also differs from True Pre-BiS outside the raid slots, in Waist (Whipvine Cord): the True BiS make chose it with its raid items in the set.
+*everything obtainable: True Pre-BiS plus raid content open when these lists were made (only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, opened on 2026-12-09, after the lists); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 61.4. It differs from True Pre-BiS in Neck (Wavefront Necklace, a summoned Abyssal lord's drop). Here it also differs from True Pre-BiS outside the raid slots, in Waist (Whipvine Cord): the True BiS make chose it with its raid items in the set.
 
 | Slot | Item | From | Enchant |
 |---|---|---|---|

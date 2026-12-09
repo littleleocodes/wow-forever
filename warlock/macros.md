@@ -166,7 +166,7 @@ Demon builds.
 - **Replaces:** Searing Pain on Mouse 5, if you would rather send the pet with the brand than with the Corruption pull on Mouse 4.
 - **Frees:** Nothing: the pull macro on Mouse 4 already sends the pet.
 - **Fill it with:** Nothing: Fear has E.
-- **Why it works:** The pet goes in with your Searing Pain. The fight lab opens with Corruption instead (the pull macro on Mouse 4), so this is for players who would rather open with the brand. The tuned rules cast Searing Pain only on a mob above a third of its health and while you have more than 30% mana, so do not open with it on a nearly dead mob.
+- **Why it works:** The pet goes in with your Searing Pain. The fight lab opens with Corruption instead (the pull macro on Mouse 4), so this is for players who would rather open with the brand. The tuned rules cast Searing Pain only on a mob above a third of its health and while you have more than 15% mana, so do not open with it on a nearly dead mob.
 
 ### A wand that never turns itself off
 

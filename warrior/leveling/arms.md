@@ -12,7 +12,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60); it beat the hand-made build (Leveling — Arms two-hander), which stays below as the alternative. A model of the beta, to check at launch.
 
-*Signature spells (**Mortal Strike**): not checked for this build in its rotation yet (fightlab/signature_audit.py).*
+**Signature spells:** 99% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Mortal Strike, Overpower, Slam, Execute, Rend, Heroic Strike, Deep Wounds, Spearing Strike; this build never casts Whirlwind, Hamstring) (the spec's rule: at least 80%; **Mortal Strike** cast at level 60).
 
 ## How to play
 
@@ -26,7 +26,7 @@
 4. **Overpower** whenever it lights up: after a dodge, or from **Bloodthrill** while **Rend** ticks.
 5. **Mortal Strike** whenever ready.
 6. **Rend** once, while the mob has more than a third of its health.
-7. Spare rage: **Slam** (only with **Improved Slam**), then **Spearing Strike** (if your build has it), then **Heroic Strike**; keep 15 for **Overpower**, and 30 more when **Mortal Strike** is almost ready.
+7. Spare rage: **Slam** (only with **Improved Slam**), then **Spearing Strike**, then **Heroic Strike**; keep 15 for **Overpower**, and 30 more when **Mortal Strike** is almost ready.
 8. Two or more mobs: **Sweeping Strikes**, then **Thunder Clap** and **Cleave**.
 
 **Between fights:** Bandage below 60% health, eat below 40% (the tuned rule).
@@ -41,7 +41,7 @@ Arms levels with a two-hander in **Battle Stance**. Open with **Bloodrage** and 
 - Once the mob is below 20%, **Execute** goes before everything else in the fight lab: it spends all your rage (600 damage plus 15 per extra point at rank 5) and usually ends the fight. It is about an eighth of your damage at 40-60.
 - **Overpower** comes next whenever it lights up: 5 rage, 50% more crit chance with both ranks of **Improved Overpower** (taken at 15-16), and a window of only 5 seconds. With **Bloodthrill** (2 ranks, taken at 30-31; 10% then 20% per main-hand hit), main-hand hits on a mob with your **Rend** light it up too, so you press it more than once a kill; it is the build's most valuable talent at 60 in the fight lab (1.3 seconds per kill).
 - **Mortal Strike** (from 40) on cooldown is your biggest attack, about a fifth of your damage at 40-60. **Rend** goes on once per mob, early: the fight lab casts it only while the mob has more than a third of its health and you have 40 rage or **Mortal Strike** is cooling down, so it never delays **Mortal Strike**.
-- Rage left over goes to **Slam** first, but only with **Improved Slam** (35, its second rank at 58): it lets your swing keep running and cuts the cast and the global cooldown by 0.25 seconds and the 15-second cooldown by 2.5 (0.5 and 5 seconds at two ranks). Without the talent **Slam** stops and restarts your swing, which cost 3-6% per kill in the fight lab, so you leave it off your bar before 35. Then **Spearing Strike** (talent, 25: 40% weapon damage for 15 rage, 20-second cooldown), and **Heroic Strike** takes the rest.
+- Rage left over goes to **Slam** first, but only with **Improved Slam** (35, its second rank at 58): it lets your swing keep running and cuts the cast and the global cooldown by 0.25 seconds and the 15-second cooldown by 2.5 (0.5 and 5 seconds at two ranks). Without the talent **Slam** stops and restarts your swing, which cost 3-6% per kill in the fight lab, so you leave it off your bar before 35. Then **Spearing Strike** (talent, 25: 75% weapon damage for 15 rage, 20-second cooldown), and **Heroic Strike** takes the rest.
 - **Heroic Strike** only takes rage you will not need: the fight lab keeps 15 for an **Overpower** and, when **Mortal Strike** is 3 seconds or less from ready, 30 more for it. Before 40 it is your main rage dump (about two fifths of your damage at 20; from 25 **Spearing Strike** takes part of the rage); after **Mortal Strike** the fight lab, in green gear, never casts it, and **Spearing Strike** under once in five kills.
 - **Battle Shout** lasts 3 minutes in Forever, so one shout covers several pulls. **Victory Rush** is free for 20 seconds after a kill and heals 10% of your health: it opens your next fight whenever you are below 90%.
 

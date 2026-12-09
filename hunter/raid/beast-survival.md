@@ -34,7 +34,7 @@
 
 **Advanced: your cooldowns and extras.** Once the list above feels easy, add these:
 
-- **Track Beasts**: about 1 time a fight
+- **Track Beasts**: turn it on before the pull, for the boss's creature type; it stays on
 - **Rapid Fire**: a cooldown, use it at the start of the fight and again whenever it is ready (about 1 time a fight)
 - Use your trinkets and a potion together with your big cooldowns.
 
@@ -42,7 +42,7 @@
 
 ## Why this rotation
 
-Beast-Survival in a raid is the official simulator's own SV Melee build (16/10/25) with its pet out: your raptor, the hawks of **Summon Hawk** and you in melee, on the Survival raid list. In a 3-minute raid fight: **Wing Clip** 32 casts, **Raptor Strike** 24, **Summon Hawk** 23, **Mongoose Bite** 20, **Strider Kick** 19, **Serpent Sting** 10, **Immolation Trap** 10, and the raptor's Claw 75; your white swings 20% of the damage, the raptor's 23%, **Raptor Strike** 9%, Windfury Totem's extra swings 8%, **Serpent Sting** 8%, **Immolation Trap** 7%, **Mongoose Bite** 6%, **Strider Kick** 5%. 984 DPS in a full raid (2026-12-08, client 1.60.1.71309). The page's earlier pick was the petless build with Lone Wolf.
+Beast-Survival in a raid is the official simulator's own SV Melee build (16/10/25) with its pet out: your raptor, the hawks of **Summon Hawk** and you in melee, on the Survival raid list. In a 3-minute raid fight: **Wing Clip** 33 casts, **Raptor Strike** 24, **Summon Hawk** 23, **Mongoose Bite** 20, **Strider Kick** 19, **Serpent Sting** 10, **Immolation Trap** 10, and the raptor's Claw 75; your white swings 20% of the damage, the raptor's and the hawks' swings 19% (one line in the record), **Raptor Strike** 9%, Windfury Totem's extra swings 8%, **Serpent Sting** 7.5%, **Immolation Trap** 7%, **Mongoose Bite** 6%, **Strider Kick** 5%. 984 DPS in a full raid (2026-12-08, client 1.60.1.71309). The page's earlier pick was the petless build with Lone Wolf.
 
 **Why it works**
 
@@ -51,7 +51,7 @@ Beast-Survival in a raid is the official simulator's own SV Melee build (16/10/2
 - **Hunter's Mark** whenever it is missing: with **Expose Prey**, each of your hits on a marked target has a 10% chance to light up **Mongoose Bite** for 10 seconds, and in a raid the boss hits your tank, so your own dodges, the bite's other trigger, rarely come. Bite at once: weapon damage plus 57 on a 5-second cooldown.
 - **Strider Kick** on cooldown (full weapon damage, 8 seconds), and its 3 seconds of 30% speed are your window for **Serpent Sting**: with the sting off the boss and more than 30% mana, run out past your shots' 8-yard minimum range (the simulator goes to about 13 yards), sting, shoot **Arcane Shot** and **Multi-Shot** if they are ready, and walk back in, pausing for an **Auto Shot** when one is due.
 - **Immolation Trap** whenever it is ready, set in melee at the boss: 690 Fire damage over 15 seconds, 30% more with **Clever Traps**, every 18 seconds with 2 points in **Survivalist's Discipline**.
-- **Summon Hawk** next: a dive for 108 plus 5% of your ranged attack power, then a hawk that attacks for 18 seconds, two at a time, 15% harder with **Unleashed Fury**. **Endurance Training** gives your raptor more health and opens **Unleashed Fury**'s row.
+- **Summon Hawk** next: a dive for 81 plus 4% of your ranged attack power (rank 4), then a hawk that attacks for 18 seconds, two at a time, 15% harder with **Unleashed Fury**. **Endurance Training** gives your raptor more health and opens **Unleashed Fury**'s row.
 - **Wing Clip** fills every global cooldown left: its own hit is 50 damage, but each hit on your marked target is another 10% chance at **Mongoose Bite**.
 
 **Caveats**
@@ -66,10 +66,8 @@ Beast-Survival in a raid is the official simulator's own SV Melee build (16/10/2
 
 - Adds around you: **Multi-Shot** on the way in hits 3 targets, and for a pack set **Explosive Trap** instead of **Immolation Trap** (everything within 10 yards). The official list never casts it, and the simulator gives all traps one cooldown, so it is one or the other.
 - Pulled off the boss by a mechanic: **Summon Hawk** reaches 35 yards, so keep the hawks coming, and make **Strider Kick** your last hit before you run (30% movement speed for 3 seconds).
-- Short on mana: the list already skips the **Serpent Sting** trips below 30%; let **Wing Clip** go next, about 80 damage for 80 mana in this build's full-raid numbers, the least for its mana of anything you press.
+- Short on mana: the list already skips the **Serpent Sting** trips below 30%; let **Wing Clip** go next, about 65 damage for 80 mana in this build's full-raid numbers, the least for its mana of anything you press.
 - If you pull threat, **Feign Death** (30-second cooldown).
-
-*This guide was written for the rotation of 2026-11-21; the list above was re-tuned since, so follow the list where the two differ.*
 
 ## Talents
 
@@ -160,12 +158,12 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Shoulders | [Darkspear Pauldrons](https://www.wowhead.com/forever/item=272105) **PvP** | battleground (Darkspear Raiders, Exalted), Darkspear Raiders reputation | - |
 | Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
 | Chest | [Dawn Armor](https://www.wowhead.com/forever/item=252483) | crafted, Leatherworking | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
-| Wrist | [Windtalker's Wristguards](https://www.wowhead.com/forever/item=19582) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Kelm Hargunth | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
+| Wrist | [Windtalker's Wristguards](https://www.wowhead.com/forever/item=19582) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
 | Hands | [Bloodmail Gauntlets](https://www.wowhead.com/forever/item=14615) | Doctor Theolen Krastinov, Scholomance, about 2.8% a run | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
 | Waist | [Bloodmail Belt](https://www.wowhead.com/forever/item=14614) | Lord Alexei Barov, Scholomance, about 2.9% a run | - |
 | Legs | [Outrider's Chain Leggings](https://www.wowhead.com/forever/item=22673) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Arcanum of Rapidity](https://www.wowhead.com/forever/item=18329) |
 | Feet | [Bloodmail Boots](https://www.wowhead.com/forever/item=14616) | Lord Alexei Barov, Scholomance, about 2.6% a run | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
-| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Stormpike Guard, Exalted), sold by Grunnda Wolfheart | - |
+| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Frostwolf Clan, Exalted), sold by Grunnda Wolfheart | - |
 | Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |
 | Trinket | [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289) | quest (its turn-in comes from the auction house), quest: Darkmoon Elementals Deck | - |
@@ -177,7 +175,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 *Set bonuses on: Bloodmail Regalia (2pc), Bloodmail Regalia (3pc).*
 *Currency: 75 Tarnished Undermine Reals.*
 
-**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.6% DPS on the same fights): Main hand: [Premier High Warlord's Blade](https://www.wowhead.com/forever/item=272452) (Horde; Alliance: [Premier Grand Marshal's Longsword](https://www.wowhead.com/forever/item=272693)) in place of [Teebu's Blazing Longsword](https://www.wowhead.com/forever/item=1728); Ranged/relic: [Premier High Warlord's Crossbow](https://www.wowhead.com/forever/item=272595) (Horde; Alliance: [Premier Grand Marshal's Repeater](https://www.wowhead.com/forever/item=272842)) in place of [Precisely Calibrated Boomstick](https://www.wowhead.com/forever/item=2100).
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.6% DPS on the same fights): Main hand: [Premier High Warlord's Blade](https://www.wowhead.com/forever/item=272452) (Horde only; Alliance: [Premier Grand Marshal's Longsword](https://www.wowhead.com/forever/item=272693)) in place of [Teebu's Blazing Longsword](https://www.wowhead.com/forever/item=1728); Ranged/relic: [Premier High Warlord's Crossbow](https://www.wowhead.com/forever/item=272595) (Horde only; Alliance: [Premier Grand Marshal's Repeater](https://www.wowhead.com/forever/item=272842)) in place of [Precisely Calibrated Boomstick](https://www.wowhead.com/forever/item=2100).
 
 **True Pre-BiS without PvP rewards** (the set most players can wear now):
 
@@ -207,7 +205,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 #### True BiS
 
-*everything obtainable: True Pre-BiS plus raid content open now (today only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, open on 2026-12-09); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 61.3.
+*everything obtainable: True Pre-BiS plus raid content open when these lists were made (only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, opened on 2026-12-09, after the lists); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 61.3.
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -246,12 +244,12 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Shoulders | [Darkspear Pauldrons](https://www.wowhead.com/forever/item=272105) **PvP** | battleground (Darkspear Raiders, Exalted), Darkspear Raiders reputation | - |
 | Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
 | Chest | [Dawn Armor](https://www.wowhead.com/forever/item=252483) | crafted, Leatherworking | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
-| Wrist | [Windtalker's Wristguards](https://www.wowhead.com/forever/item=19582) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Kelm Hargunth | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
+| Wrist | [Windtalker's Wristguards](https://www.wowhead.com/forever/item=19582) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
 | Hands | [Bloodmail Gauntlets](https://www.wowhead.com/forever/item=14615) | Doctor Theolen Krastinov, Scholomance, about 2.8% a run | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
 | Waist | [Bloodmail Belt](https://www.wowhead.com/forever/item=14614) | Lord Alexei Barov, Scholomance, about 2.9% a run | - |
 | Legs | [Outrider's Chain Leggings](https://www.wowhead.com/forever/item=22673) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Arcanum of Rapidity](https://www.wowhead.com/forever/item=18329) |
 | Feet | [Bloodmail Boots](https://www.wowhead.com/forever/item=14616) | Lord Alexei Barov, Scholomance, about 2.6% a run | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
-| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Stormpike Guard, Exalted), sold by Grunnda Wolfheart | - |
+| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Frostwolf Clan, Exalted), sold by Grunnda Wolfheart | - |
 | Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |
 | Trinket | [Darkmoon Card: Maelstrom](https://www.wowhead.com/forever/item=19289) | quest (its turn-in comes from the auction house), quest: Darkmoon Elementals Deck | - |
@@ -263,7 +261,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 *Set bonuses on: Bloodmail Regalia (2pc), Bloodmail Regalia (3pc).*
 *Currency: 75 Tarnished Undermine Reals.*
 
-**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.2% DPS on the same fights): Main hand: [Premier High Warlord's Blade](https://www.wowhead.com/forever/item=272452) (Horde; Alliance: [Premier Grand Marshal's Longsword](https://www.wowhead.com/forever/item=272693)) in place of [Teebu's Blazing Longsword](https://www.wowhead.com/forever/item=1728); Off hand: [Premier High Warlord's Quickblade](https://www.wowhead.com/forever/item=272684) (Horde; Alliance: [Premier Grand Marshal's Swiftblade](https://www.wowhead.com/forever/item=272859)) in place of [Distracting Dagger](https://www.wowhead.com/forever/item=18392); Ranged/relic: [Premier High Warlord's Crossbow](https://www.wowhead.com/forever/item=272595) (Horde; Alliance: [Premier Grand Marshal's Repeater](https://www.wowhead.com/forever/item=272842)) in place of [Precisely Calibrated Boomstick](https://www.wowhead.com/forever/item=2100).
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.2% DPS on the same fights): Main hand: [Premier High Warlord's Blade](https://www.wowhead.com/forever/item=272452) (Horde only; Alliance: [Premier Grand Marshal's Longsword](https://www.wowhead.com/forever/item=272693)) in place of [Teebu's Blazing Longsword](https://www.wowhead.com/forever/item=1728); Off hand: [Premier High Warlord's Quickblade](https://www.wowhead.com/forever/item=272684) (Horde only; Alliance: [Premier Grand Marshal's Swiftblade](https://www.wowhead.com/forever/item=272859)) in place of [Distracting Dagger](https://www.wowhead.com/forever/item=18392); Ranged/relic: [Premier High Warlord's Crossbow](https://www.wowhead.com/forever/item=272595) (Horde only; Alliance: [Premier Grand Marshal's Repeater](https://www.wowhead.com/forever/item=272842)) in place of [Precisely Calibrated Boomstick](https://www.wowhead.com/forever/item=2100).
 
 **True BiS without PvP rewards** (the set most players can wear now):
 
@@ -312,7 +310,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 - [Beast-Survival — Raid (16/11/24)](../research/raid/builds/beast-survival-open-raid.md) (16/11/24, 898 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/55000005001-005005001-5002302300500211-12)
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*
 
-*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a neutral target type (bonuses against a creature type are not counted); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
+*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
 

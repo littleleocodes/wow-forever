@@ -10,7 +10,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 
-**Signature spells:** 58% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Raptor Strike, Mongoose Bite, your pet, Strider Kick, Lacerating Strikes; this build never casts Wing Clip) (the spec's rule: at least 50%).
+**Signature spells:** 57% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Raptor Strike, Mongoose Bite, your pet, Strider Kick, Lacerating Strikes; this build never casts Wing Clip) (the spec's rule: at least 50%).
 
 ## How to play
 

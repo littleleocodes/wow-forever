@@ -79,7 +79,7 @@ One point per level from 10, in this order:
 | 47-49 | Two-Handed Weapon Specialization (Retribution) | 3 |
 | 50 | Vindication (Retribution) (tier point: needed to reach Vengeance) | 1 |
 | 51-53 | Vengeance (Retribution) | 3 |
-| 54 | Vindication (Retribution) (tier point: needed to reach Vengeance) | 1 |
+| 54 | Vindication (Retribution) (no effect in the fight lab; taken after the talent it opened, because no legal talent that helps was left) | 1 |
 | 55 | Deflection (Retribution) | 1 |
 | 56-60 | Champion of the Light (Retribution) | 5 |
 

@@ -10,7 +10,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60); it beat the hand-made build (Beast Mastery), which stays below as the alternative. A model of the beta, to check at launch.
 
-**Signature spells:** 38% of the damage at level 60 in the fight lab comes from the spec's core spells (your pet) (the spec's rule: at least 30%; **Bestial Wrath** cast at level 60).
+**Signature spells:** 39% of the damage at level 60 in the fight lab comes from the spec's core spells (your pet) (the spec's rule: at least 30%; **Bestial Wrath** cast at level 60).
 
 ## How to play
 
@@ -46,7 +46,7 @@ Beast Mastery levels with the cat as the tank: it holds the mob while **Auto Sho
 - A mob that turns on you: **Feign Death** sends it back to the pet; while it is on cooldown, **Mongoose Bite** after a dodge, **Raptor Strike** and **Wing Clip** until the pet's Growl takes the mob back.
 - Several mobs at once: **Multi-Shot** and **Volley** (from level 40; a 6-second channel with no cooldown in Forever) are your area damage.
 - **Improved Tracking** (levels 57-58, 3 points) adds 1% a point, and only against the creature type you are tracking: switch tracking to what you are killing.
-- Buy the new ranks: in the beta client (build 70753) the top ranks are the strongest. **Aspect of the Hawk** rank 7 gives +120 ranged attack power (rank 6 +110), **Hunter's Mark** rank 4 +143 (rank 3 +98) and **Trueshot Aura** rank 5 +100 (rank 4 +75). Cast the highest rank you know; the fight lab does.
+- Buy the new ranks: on client 1.60.1.71309 the top ranks are the strongest. **Aspect of the Hawk** rank 6 gives +110 ranged attack power (rank 5 +90; rank 7's +120 comes from a class book, not in Forever on the evidence there is), **Hunter's Mark** rank 4 +90 (rank 3 +60) and **Trueshot Aura** rank 5 +90 (rank 4 +65). Cast the highest rank you know; the fight lab does.
 - **Auto Shot** keeps firing while you cast **Aimed Shot**, but after you step back it waits until you have stood still for half a second (Blizzard's 16 Oct notes), so don't shuffle between shots.
 
 **When to change it**

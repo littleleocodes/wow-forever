@@ -10,39 +10,12 @@
  ],
  "builds": {
   "druid": {
-   "balance-open-leveling": {
-    "spec": "Balance",
-    "rotation": "balance-dps",
-    "ok": true,
-    "verdict": "OK",
-    "core_share": 0.9676,
-    "min_share": 0.7,
-    "required": [
-     "Starfire",
-     "Moonfire"
-    ],
-    "core": [
-     "Wrath",
-     "Starfire",
-     "Moonfire",
-     "Insect Swarm"
-    ],
-    "casts_60": {
-     "Starfire": 3.94,
-     "Moonfire": 1.08
-    },
-    "missing_talents": [],
-    "uncast": [],
-    "fingerprint": "b8bbdf7f5df8",
-    "date": "2026-12-01",
-    "fights": 300
-   },
    "opt-balance-dps-leveling-st": {
     "spec": "Balance",
     "rotation": "balance-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9682,
+    "core_share": 0.9709,
     "min_share": 0.7,
     "required": [
      "Starfire",
@@ -55,45 +28,40 @@
      "Insect Swarm"
     ],
     "casts_60": {
-     "Starfire": 3.91,
-     "Moonfire": 1.08
+     "Starfire": 3.85,
+     "Moonfire": 1.06
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "d7f155c38f5f",
-    "date": "2026-12-01",
+    "fingerprint": "921f69851220",
+    "date": "2026-12-09",
     "fights": 300
    },
-   "feral-combat-open-leveling": {
-    "spec": "Feral Combat",
-    "rotation": "feral-cat-dps",
+   "balance-open-leveling": {
+    "spec": "Balance",
+    "rotation": "balance-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9708,
-    "min_share": 0.8,
+    "core_share": 0.9706,
+    "min_share": 0.7,
     "required": [
-     "Claw",
-     "Ferocious Bite"
+     "Starfire",
+     "Moonfire"
     ],
     "core": [
-     "melee",
-     "Claw",
-     "Rake",
-     "Rip",
-     "Ferocious Bite",
-     "Shred",
-     "Primal Bite",
-     "Ravage",
-     "Pounce"
+     "Wrath",
+     "Starfire",
+     "Moonfire",
+     "Insect Swarm"
     ],
     "casts_60": {
-     "Claw": 3.06,
-     "Ferocious Bite": 1.02
+     "Starfire": 3.88,
+     "Moonfire": 1.06
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "bbd1879350a1",
-    "date": "2026-12-01",
+    "fingerprint": "b50110ece540",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-feral-cat-dps-solo-60": {
@@ -119,13 +87,45 @@
      "Pounce"
     ],
     "casts_60": {
-     "Claw": 3.05,
-     "Ferocious Bite": 1.02
+     "Claw": 3.04,
+     "Ferocious Bite": 1.01
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "455ceb4e0d8b",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
+    "fights": 300
+   },
+   "feral-combat-open-leveling": {
+    "spec": "Feral Combat",
+    "rotation": "feral-cat-dps",
+    "ok": true,
+    "verdict": "OK",
+    "core_share": 0.9707,
+    "min_share": 0.8,
+    "required": [
+     "Claw",
+     "Ferocious Bite"
+    ],
+    "core": [
+     "melee",
+     "Claw",
+     "Rake",
+     "Rip",
+     "Ferocious Bite",
+     "Shred",
+     "Primal Bite",
+     "Ravage",
+     "Pounce"
+    ],
+    "casts_60": {
+     "Claw": 3.07,
+     "Ferocious Bite": 1.02
+    },
+    "missing_talents": [],
+    "uncast": [],
+    "fingerprint": "7834e3855fb8",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-feral-cat-dps-leveling-st": {
@@ -157,7 +157,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "77aaa440278c",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "leveling-feral": {
@@ -183,13 +183,13 @@
      "Pounce"
     ],
     "casts_60": {
-     "Claw": 3.12,
-     "Ferocious Bite": 1.01
+     "Claw": 3.11,
+     "Ferocious Bite": 1.0
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "8c601269c965",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "restoration-leveling": {
@@ -204,18 +204,40 @@
     "casts_60": {},
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "9f83bcd593f9",
-    "date": "2026-12-01",
+    "fingerprint": "2e72c66d82ca",
+    "date": "2026-12-09",
     "fights": 300
    }
   },
   "hunter": {
+   "beast-mastery-open-leveling": {
+    "spec": "Beast Mastery",
+    "rotation": "bm-leveling",
+    "ok": true,
+    "verdict": "OK",
+    "core_share": 0.3868,
+    "min_share": 0.3,
+    "required": [
+     "Bestial Wrath"
+    ],
+    "core": [
+     "pet"
+    ],
+    "casts_60": {
+     "Bestial Wrath": 0.18
+    },
+    "missing_talents": [],
+    "uncast": [],
+    "fingerprint": "748f312b3c8b",
+    "date": "2026-12-09",
+    "fights": 300
+   },
    "beast-mastery-leveling": {
     "spec": "Beast Mastery",
     "rotation": "bm-leveling",
     "ok": false,
     "verdict": "FAIL: lacks Bestial Wrath",
-    "core_share": 0.3615,
+    "core_share": 0.3673,
     "min_share": 0.3,
     "required": [
      "Bestial Wrath"
@@ -231,29 +253,7 @@
     ],
     "uncast": [],
     "fingerprint": "093ccbc3b98b",
-    "date": "2026-12-01",
-    "fights": 300
-   },
-   "beast-mastery-open-leveling": {
-    "spec": "Beast Mastery",
-    "rotation": "bm-leveling",
-    "ok": true,
-    "verdict": "OK",
-    "core_share": 0.3751,
-    "min_share": 0.3,
-    "required": [
-     "Bestial Wrath"
-    ],
-    "core": [
-     "pet"
-    ],
-    "casts_60": {
-     "Bestial Wrath": 0.19
-    },
-    "missing_talents": [],
-    "uncast": [],
-    "fingerprint": "748f312b3c8b",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "bm-solo-farm": {
@@ -261,7 +261,7 @@
     "rotation": "bm-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.396,
+    "core_share": 0.4031,
     "min_share": 0.3,
     "required": [
      "Bestial Wrath"
@@ -275,7 +275,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "541a0617d737",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "marksmanship-open-leveling": {
@@ -283,7 +283,7 @@
     "rotation": "mm-raid",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9664,
+    "core_share": 0.9636,
     "min_share": 0.6,
     "required": [
      "Aimed Shot"
@@ -298,12 +298,12 @@
      "Serpent Sting"
     ],
     "casts_60": {
-     "Aimed Shot": 1.04
+     "Aimed Shot": 1.03
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "2be5cf3c5655",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-bm-leveling-solo-60": {
@@ -311,35 +311,7 @@
     "rotation": "mm-raid",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9598,
-    "min_share": 0.6,
-    "required": [
-     "Aimed Shot"
-    ],
-    "core": [
-     "Auto Shot",
-     "Aimed Shot",
-     "Arcane Shot",
-     "Multi-Shot",
-     "Sniper Shot",
-     "Barrage",
-     "Serpent Sting"
-    ],
-    "casts_60": {
-     "Aimed Shot": 1.05
-    },
-    "missing_talents": [],
-    "uncast": [],
-    "fingerprint": "62400448425e",
-    "date": "2026-12-01",
-    "fights": 300
-   },
-   "opt-mm-raid-leveling-st": {
-    "spec": "Marksmanship",
-    "rotation": "mm-raid",
-    "ok": true,
-    "verdict": "OK",
-    "core_share": 0.9373,
+    "core_share": 0.9615,
     "min_share": 0.6,
     "required": [
      "Aimed Shot"
@@ -358,8 +330,92 @@
     },
     "missing_talents": [],
     "uncast": [],
+    "fingerprint": "62400448425e",
+    "date": "2026-12-09",
+    "fights": 300
+   },
+   "opt-bm-leveling-leveling-st": {
+    "spec": "Marksmanship",
+    "rotation": "mm-raid",
+    "ok": true,
+    "verdict": "OK",
+    "core_share": 0.9692,
+    "min_share": 0.6,
+    "required": [
+     "Aimed Shot"
+    ],
+    "core": [
+     "Auto Shot",
+     "Aimed Shot",
+     "Arcane Shot",
+     "Multi-Shot",
+     "Sniper Shot",
+     "Barrage",
+     "Serpent Sting"
+    ],
+    "casts_60": {
+     "Aimed Shot": 1.04
+    },
+    "missing_talents": [],
+    "uncast": [],
+    "fingerprint": "de03b7c42153",
+    "date": "2026-12-09",
+    "fights": 300
+   },
+   "opt-mm-raid-leveling-st": {
+    "spec": "Marksmanship",
+    "rotation": "mm-raid",
+    "ok": true,
+    "verdict": "OK",
+    "core_share": 0.934,
+    "min_share": 0.6,
+    "required": [
+     "Aimed Shot"
+    ],
+    "core": [
+     "Auto Shot",
+     "Aimed Shot",
+     "Arcane Shot",
+     "Multi-Shot",
+     "Sniper Shot",
+     "Barrage",
+     "Serpent Sting"
+    ],
+    "casts_60": {
+     "Aimed Shot": 1.07
+    },
+    "missing_talents": [],
+    "uncast": [],
     "fingerprint": "9549284ff294",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
+    "fights": 300
+   },
+   "leveling-beast-mastery": {
+    "spec": "Marksmanship",
+    "rotation": "mm-raid",
+    "ok": true,
+    "verdict": "OK",
+    "core_share": 0.9716,
+    "min_share": 0.6,
+    "required": [
+     "Aimed Shot"
+    ],
+    "core": [
+     "Auto Shot",
+     "Aimed Shot",
+     "Arcane Shot",
+     "Multi-Shot",
+     "Sniper Shot",
+     "Barrage",
+     "Serpent Sting"
+    ],
+    "casts_60": {
+     "Aimed Shot": 1.02
+    },
+    "missing_talents": [],
+    "uncast": [],
+    "fingerprint": "d7bbc4b9f010",
+    "date": "2026-12-09",
     "fights": 300
    },
    "survival-open-leveling": {
@@ -367,7 +423,7 @@
     "rotation": "melee-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.5812,
+    "core_share": 0.5746,
     "min_share": 0.5,
     "required": [],
     "core": [
@@ -384,7 +440,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "3b939fd92882",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-bm-leveling-leveling-aoe": {
@@ -392,7 +448,7 @@
     "rotation": "melee-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.6262,
+    "core_share": 0.6204,
     "min_share": 0.5,
     "required": [],
     "core": [
@@ -409,7 +465,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "61594a704b0f",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "beast-marks-open-leveling": {
@@ -417,7 +473,7 @@
     "rotation": "bm-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.978,
+    "core_share": 0.984,
     "min_share": 0.7,
     "required": [
      "Aimed Shot"
@@ -433,12 +489,12 @@
      "Serpent Sting"
     ],
     "casts_60": {
-     "Aimed Shot": 1.03
+     "Aimed Shot": 1.04
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "ca321f7f5211",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "beast-survival-open-leveling": {
@@ -446,7 +502,7 @@
     "rotation": "melee-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.6206,
+    "core_share": 0.6172,
     "min_share": 0.5,
     "required": [],
     "core": [
@@ -463,7 +519,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "723ebdce64ba",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-melee-dps-solo-60": {
@@ -471,7 +527,7 @@
     "rotation": "melee-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.6853,
+    "core_share": 0.6737,
     "min_share": 0.5,
     "required": [],
     "core": [
@@ -488,7 +544,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "fb625522dc23",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-melee-dps-leveling-st": {
@@ -496,7 +552,7 @@
     "rotation": "melee-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.6853,
+    "core_share": 0.6737,
     "min_share": 0.5,
     "required": [],
     "core": [
@@ -513,7 +569,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "fb625522dc23",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "leveling-melee": {
@@ -521,7 +577,7 @@
     "rotation": "melee-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.6954,
+    "core_share": 0.687,
     "min_share": 0.5,
     "required": [],
     "core": [
@@ -538,7 +594,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "1a4d9098fada",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    }
   },
@@ -548,7 +604,7 @@
     "rotation": "arcane-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.7665,
+    "core_share": 0.7733,
     "min_share": 0.5,
     "required": [
      "Arcane Blast"
@@ -564,7 +620,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "3a7cb10c54b8",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "arcane-leveling": {
@@ -572,7 +628,7 @@
     "rotation": "arcane-leveling",
     "ok": false,
     "verdict": "FAIL: lacks Arcane Blast",
-    "core_share": 0.7009,
+    "core_share": 0.6923,
     "min_share": 0.5,
     "required": [
      "Arcane Blast"
@@ -590,7 +646,7 @@
     ],
     "uncast": [],
     "fingerprint": "51f7058a50af",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "fire-open-leveling": {
@@ -598,7 +654,7 @@
     "rotation": "fire-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.7243,
+    "core_share": 0.711,
     "min_share": 0.6,
     "required": [
      "Fireball",
@@ -613,13 +669,13 @@
      "Flamestrike"
     ],
     "casts_60": {
-     "Fireball": 0.8,
-     "Pyroblast": 1.36
+     "Fireball": 1.12,
+     "Pyroblast": 1.03
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "82c31fee76bc",
-    "date": "2026-12-01",
+    "fingerprint": "9ded3427bda8",
+    "date": "2026-12-09",
     "fights": 300
    },
    "fire-leveling": {
@@ -627,7 +683,7 @@
     "rotation": "fire-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.7173,
+    "core_share": 0.7337,
     "min_share": 0.6,
     "required": [
      "Fireball",
@@ -642,13 +698,13 @@
      "Flamestrike"
     ],
     "casts_60": {
-     "Fireball": 0.8,
-     "Pyroblast": 1.35
+     "Fireball": 1.16,
+     "Pyroblast": 1.04
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "44140c5e07f5",
-    "date": "2026-12-01",
+    "fingerprint": "9310dd62a532",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-fire-leveling-leveling-st": {
@@ -656,7 +712,7 @@
     "rotation": "fire-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.7674,
+    "core_share": 0.7629,
     "min_share": 0.6,
     "required": [
      "Fireball",
@@ -671,13 +727,13 @@
      "Flamestrike"
     ],
     "casts_60": {
-     "Fireball": 1.06,
-     "Pyroblast": 1.3
+     "Fireball": 1.43,
+     "Pyroblast": 1.02
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "cfba0eda577c",
-    "date": "2026-12-01",
+    "fingerprint": "f1e47bdb5ccd",
+    "date": "2026-12-09",
     "fights": 300
    },
    "frost-open-leveling": {
@@ -685,7 +741,7 @@
     "rotation": "frost-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.943,
+    "core_share": 0.948,
     "min_share": 0.6,
     "required": [
      "Frostbolt"
@@ -697,12 +753,12 @@
      "Blizzard"
     ],
     "casts_60": {
-     "Frostbolt": 3.52
+     "Frostbolt": 3.46
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "9a88d1d21f46",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "leveling-frost": {
@@ -710,7 +766,7 @@
     "rotation": "frost-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9346,
+    "core_share": 0.931,
     "min_share": 0.6,
     "required": [
      "Frostbolt"
@@ -722,12 +778,12 @@
      "Blizzard"
     ],
     "casts_60": {
-     "Frostbolt": 3.44
+     "Frostbolt": 3.39
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "47a6387c6e5b",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-frost-aoe-leveling-aoe": {
@@ -735,7 +791,7 @@
     "rotation": "frost-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9447,
+    "core_share": 0.9424,
     "min_share": 0.6,
     "required": [
      "Frostbolt"
@@ -747,12 +803,12 @@
      "Blizzard"
     ],
     "casts_60": {
-     "Frostbolt": 3.59
+     "Frostbolt": 3.54
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "bc93f2c54f15",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "arcane-frost-open-leveling": {
@@ -760,7 +816,7 @@
     "rotation": "barrage-frost-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9478,
+    "core_share": 0.9485,
     "min_share": 0.6,
     "required": [
      "Frostbolt",
@@ -774,13 +830,13 @@
      "Cone of Cold"
     ],
     "casts_60": {
-     "Frostbolt": 3.3,
-     "Arcane Missiles": 0.69
+     "Frostbolt": 3.37,
+     "Arcane Missiles": 0.66
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "5da1fcd98f3f",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-frost-leveling-leveling-st": {
@@ -788,7 +844,7 @@
     "rotation": "barrage-frost-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9329,
+    "core_share": 0.9354,
     "min_share": 0.6,
     "required": [
      "Frostbolt",
@@ -802,13 +858,13 @@
      "Cone of Cold"
     ],
     "casts_60": {
-     "Frostbolt": 3.36,
-     "Arcane Missiles": 0.6
+     "Frostbolt": 3.45,
+     "Arcane Missiles": 0.56
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "c1ecb3159cab",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "frostfire-open-leveling": {
@@ -816,7 +872,7 @@
     "rotation": "frostfire-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.329,
+    "core_share": 0.3207,
     "min_share": 0.3,
     "required": [
      "Frostfire Bolt"
@@ -825,12 +881,12 @@
      "Frostfire Bolt"
     ],
     "casts_60": {
-     "Frostfire Bolt": 2.7
+     "Frostfire Bolt": 2.64
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "ce41d5b861b7",
-    "date": "2026-12-01",
+    "fingerprint": "c5899cec5a48",
+    "date": "2026-12-09",
     "fights": 300
    }
   },
@@ -840,7 +896,7 @@
     "rotation": "holy-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.7675,
+    "core_share": 0.7633,
     "min_share": 0.6,
     "required": [
      "Holy Shock"
@@ -854,12 +910,12 @@
      "Seal of Command"
     ],
     "casts_60": {
-     "Holy Shock": 2.04
+     "Holy Shock": 2.07
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "8241c9c182a8",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "protection-leveling": {
@@ -867,7 +923,7 @@
     "rotation": "prot-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.7513,
+    "core_share": 0.7285,
     "min_share": 0.6,
     "required": [
      "Holy Shield"
@@ -881,12 +937,12 @@
      "Seal of Righteousness"
     ],
     "casts_60": {
-     "Holy Shield": 2.08
+     "Holy Shield": 2.21
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "645983e1933a",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "protection-open-leveling": {
@@ -894,7 +950,7 @@
     "rotation": "prot-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.75,
+    "core_share": 0.7235,
     "min_share": 0.6,
     "required": [
      "Holy Shield"
@@ -908,12 +964,12 @@
      "Seal of Righteousness"
     ],
     "casts_60": {
-     "Holy Shield": 2.04
+     "Holy Shield": 2.17
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "e13e62769ed5",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "leveling-retribution": {
@@ -921,7 +977,7 @@
     "rotation": "ret-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9993,
+    "core_share": 0.9992,
     "min_share": 0.6,
     "required": [
      "Judgement"
@@ -935,12 +991,12 @@
      "Vengeance"
     ],
     "casts_60": {
-     "Judgement": 2.93
+     "Judgement": 2.94
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "2e4838398100",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-ret-dps-leveling-st": {
@@ -962,12 +1018,12 @@
      "Vengeance"
     ],
     "casts_60": {
-     "Judgement": 2.97
+     "Judgement": 2.99
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "868bb2fe8be8",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "shockadin-open-leveling": {
@@ -975,7 +1031,7 @@
     "rotation": "holy-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.1894,
+    "core_share": 0.1931,
     "min_share": 0.12,
     "required": [
      "Holy Shock"
@@ -984,12 +1040,12 @@
      "Holy Shock"
     ],
     "casts_60": {
-     "Holy Shock": 1.61
+     "Holy Shock": 1.62
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "0911bb9e15b1",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "prot-ret-open-leveling": {
@@ -1016,7 +1072,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "45f1efdf52ba",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-ret-dps-leveling-aoe": {
@@ -1038,12 +1094,12 @@
      "Holy Strike"
     ],
     "casts_60": {
-     "Judgement": 3.0
+     "Judgement": 3.03
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "84fe1b689271",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-ret-dps-solo-60": {
@@ -1065,12 +1121,12 @@
      "Holy Strike"
     ],
     "casts_60": {
-     "Judgement": 3.38
+     "Judgement": 3.35
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "47788cf2264b",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    }
   },
@@ -1080,7 +1136,7 @@
     "rotation": "discipline-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.4415,
+    "core_share": 0.4354,
     "min_share": 0.4,
     "required": [
      "Penance",
@@ -1099,7 +1155,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "98fdb3cdf9a6",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "discipline-open-leveling": {
@@ -1107,7 +1163,7 @@
     "rotation": "discipline-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.4592,
+    "core_share": 0.4559,
     "min_share": 0.4,
     "required": [
      "Penance",
@@ -1121,12 +1177,12 @@
     ],
     "casts_60": {
      "Penance": 1.0,
-     "Smite": 1.22
+     "Smite": 1.24
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "d05eb39a4b45",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "holy-leveling": {
@@ -1134,7 +1190,7 @@
     "rotation": "holy-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.4298,
+    "core_share": 0.4272,
     "min_share": 0.4,
     "required": [
      "Smite",
@@ -1145,13 +1201,13 @@
      "Holy Fire"
     ],
     "casts_60": {
-     "Smite": 4.48,
-     "Holy Fire": 1.67
+     "Smite": 4.49,
+     "Holy Fire": 1.66
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "4cf5e7cc0a87",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "shadow-open-leveling": {
@@ -1159,7 +1215,7 @@
     "rotation": "shadow-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9913,
+    "core_share": 0.9906,
     "min_share": 0.6,
     "required": [
      "Shadow Word: Pain",
@@ -1175,13 +1231,13 @@
     ],
     "casts_60": {
      "Shadow Word: Pain": 1.0,
-     "Mind Blast": 1.93,
-     "Mind Flay": 2.08
+     "Mind Blast": 1.82,
+     "Mind Flay": 1.93
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "a9d22c88324c",
-    "date": "2026-12-01",
+    "fingerprint": "e117161a0773",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-shadow-dps-solo-60": {
@@ -1189,7 +1245,7 @@
     "rotation": "shadow-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9903,
+    "core_share": 0.9904,
     "min_share": 0.6,
     "required": [
      "Shadow Word: Pain",
@@ -1205,13 +1261,13 @@
     ],
     "casts_60": {
      "Shadow Word: Pain": 1.0,
-     "Mind Blast": 1.27,
-     "Mind Flay": 2.65
+     "Mind Blast": 1.13,
+     "Mind Flay": 2.54
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "27c8ed900dd1",
-    "date": "2026-12-01",
+    "fingerprint": "069d0462e832",
+    "date": "2026-12-09",
     "fights": 300
    },
    "leveling-shadow": {
@@ -1219,7 +1275,7 @@
     "rotation": "shadow-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9919,
+    "core_share": 0.992,
     "min_share": 0.6,
     "required": [
      "Shadow Word: Pain",
@@ -1235,13 +1291,13 @@
     ],
     "casts_60": {
      "Shadow Word: Pain": 1.0,
-     "Mind Blast": 1.2,
-     "Mind Flay": 2.68
+     "Mind Blast": 1.1,
+     "Mind Flay": 2.57
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "877c1307780b",
-    "date": "2026-12-01",
+    "fingerprint": "5ea5d2af5f4b",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-shadow-dps-leveling-aoe": {
@@ -1249,7 +1305,7 @@
     "rotation": "shadow-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9443,
+    "core_share": 0.9896,
     "min_share": 0.6,
     "required": [
      "Shadow Word: Pain",
@@ -1265,13 +1321,13 @@
     ],
     "casts_60": {
      "Shadow Word: Pain": 1.0,
-     "Mind Blast": 1.54,
-     "Mind Flay": 1.97
+     "Mind Blast": 1.14,
+     "Mind Flay": 2.6
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "d27ee3759f53",
-    "date": "2026-12-01",
+    "fingerprint": "dd723be7a368",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-shadow-dps-leveling-st": {
@@ -1279,7 +1335,7 @@
     "rotation": "shadow-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9903,
+    "core_share": 0.9904,
     "min_share": 0.6,
     "required": [
      "Shadow Word: Pain",
@@ -1295,13 +1351,13 @@
     ],
     "casts_60": {
      "Shadow Word: Pain": 1.0,
-     "Mind Blast": 1.27,
-     "Mind Flay": 2.65
+     "Mind Blast": 1.13,
+     "Mind Flay": 2.54
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "9eb8c364c0e4",
-    "date": "2026-12-01",
+    "fingerprint": "d884dd897bcf",
+    "date": "2026-12-09",
     "fights": 300
    },
    "smite-open-leveling": {
@@ -1309,7 +1365,7 @@
     "rotation": "holy-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.5027,
+    "core_share": 0.5007,
     "min_share": 0.5,
     "required": [
      "Smite",
@@ -1320,13 +1376,13 @@
      "Holy Fire"
     ],
     "casts_60": {
-     "Smite": 5.33,
-     "Holy Fire": 1.31
+     "Smite": 5.25,
+     "Holy Fire": 1.32
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "d4470a9f723d",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    }
   },
@@ -1603,7 +1659,7 @@
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "7d9626154f62",
+    "fingerprint": "130c87306931",
     "date": "2026-12-09",
     "fights": 300
    }
@@ -1614,7 +1670,7 @@
     "rotation": "elemental-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.7708,
+    "core_share": 0.7687,
     "min_share": 0.6,
     "required": [
      "Lightning Bolt"
@@ -1626,12 +1682,12 @@
      "Flame Shock"
     ],
     "casts_60": {
-     "Lightning Bolt": 3.62
+     "Lightning Bolt": 3.6
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "33fb3da9eafe",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "enhancement-open-leveling": {
@@ -1639,7 +1695,7 @@
     "rotation": "enhancement-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.787,
+    "core_share": 0.7515,
     "min_share": 0.6,
     "required": [
      "Stormstrike"
@@ -1653,12 +1709,12 @@
      "Flame Shock"
     ],
     "casts_60": {
-     "Stormstrike": 2.13
+     "Stormstrike": 2.05
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "6a54a31c353f",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "leveling-enhancement": {
@@ -1666,7 +1722,7 @@
     "rotation": "enhancement-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.7965,
+    "core_share": 0.7584,
     "min_share": 0.6,
     "required": [
      "Stormstrike"
@@ -1680,39 +1736,12 @@
      "Flame Shock"
     ],
     "casts_60": {
-     "Stormstrike": 2.1
+     "Stormstrike": 2.03
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "be7ef0a44714",
-    "date": "2026-12-01",
-    "fights": 300
-   },
-   "opt-enhancement-dps-solo-60": {
-    "spec": "Enhancement",
-    "rotation": "enhancement-dps",
-    "ok": true,
-    "verdict": "OK",
-    "core_share": 0.8042,
-    "min_share": 0.6,
-    "required": [
-     "Stormstrike"
-    ],
-    "core": [
-     "melee",
-     "Stormstrike",
-     "Windfury Weapon",
-     "Flametongue Weapon",
-     "Earth Shock",
-     "Flame Shock"
-    ],
-    "casts_60": {
-     "Stormstrike": 1.92
-    },
-    "missing_talents": [],
-    "uncast": [],
-    "fingerprint": "01d723681435",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-enhancement-dps-leveling-st": {
@@ -1720,7 +1749,7 @@
     "rotation": "enhancement-dps",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.8042,
+    "core_share": 0.7885,
     "min_share": 0.6,
     "required": [
      "Stormstrike"
@@ -1734,12 +1763,39 @@
      "Flame Shock"
     ],
     "casts_60": {
-     "Stormstrike": 1.92
+     "Stormstrike": 1.9
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "01d723681435",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
+    "fights": 300
+   },
+   "opt-enhancement-dps-solo-60": {
+    "spec": "Enhancement",
+    "rotation": "enhancement-dps",
+    "ok": true,
+    "verdict": "OK",
+    "core_share": 0.7885,
+    "min_share": 0.6,
+    "required": [
+     "Stormstrike"
+    ],
+    "core": [
+     "melee",
+     "Stormstrike",
+     "Windfury Weapon",
+     "Flametongue Weapon",
+     "Earth Shock",
+     "Flame Shock"
+    ],
+    "casts_60": {
+     "Stormstrike": 1.9
+    },
+    "missing_talents": [],
+    "uncast": [],
+    "fingerprint": "01d723681435",
+    "date": "2026-12-09",
     "fights": 300
    },
    "restoration-leveling": {
@@ -1755,7 +1811,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "afb18e51de13",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    }
   },
@@ -1765,7 +1821,7 @@
     "rotation": "affliction-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.8555,
+    "core_share": 0.9495,
     "min_share": 0.5,
     "required": [
      "Corruption",
@@ -1780,13 +1836,13 @@
      "Drain Soul"
     ],
     "casts_60": {
-     "Corruption": 1.11,
+     "Corruption": 1.0,
      "Bane of Agony": 1.0
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "d4c0a3e935ff",
-    "date": "2026-12-01",
+    "fingerprint": "a9f21f6d5009",
+    "date": "2026-12-09",
     "fights": 300
    },
    "affliction-leveling": {
@@ -1794,7 +1850,7 @@
     "rotation": "affliction-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.5929,
+    "core_share": 0.5862,
     "min_share": 0.5,
     "required": [
      "Corruption",
@@ -1814,8 +1870,8 @@
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "801b87b1e49a",
-    "date": "2026-12-01",
+    "fingerprint": "b4d2b179758f",
+    "date": "2026-12-09",
     "fights": 300
    },
    "demonology-open-leveling": {
@@ -1823,7 +1879,7 @@
     "rotation": "demonology-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.127,
+    "core_share": 0.1417,
     "min_share": 0.0,
     "required": [],
     "core": [
@@ -1832,8 +1888,8 @@
     "casts_60": {},
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "aa718e4e5134",
-    "date": "2026-12-01",
+    "fingerprint": "122c46da3976",
+    "date": "2026-12-09",
     "fights": 300
    },
    "demonology-leveling": {
@@ -1841,7 +1897,7 @@
     "rotation": "demonology-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.1274,
+    "core_share": 0.1408,
     "min_share": 0.0,
     "required": [],
     "core": [
@@ -1850,8 +1906,8 @@
     "casts_60": {},
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "092d3e2a40d8",
-    "date": "2026-12-01",
+    "fingerprint": "389cc9007ab1",
+    "date": "2026-12-09",
     "fights": 300
    },
    "destruction-open-leveling": {
@@ -1859,7 +1915,7 @@
     "rotation": "destruction-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.6017,
+    "core_share": 0.6006,
     "min_share": 0.6,
     "required": [],
     "core": [
@@ -1875,7 +1931,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "118dc4588df3",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "destruction-leveling": {
@@ -1883,7 +1939,7 @@
     "rotation": "destruction-leveling",
     "ok": false,
     "verdict": "FAIL: core share 33% < 60%",
-    "core_share": 0.3276,
+    "core_share": 0.3328,
     "min_share": 0.6,
     "required": [],
     "core": [
@@ -1899,7 +1955,34 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "22eeb11e377c",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
+    "fights": 300
+   },
+   "affliction-demonology-open-leveling": {
+    "spec": "Hybrid Affliction/Demonology",
+    "rotation": "demonology-leveling",
+    "ok": true,
+    "verdict": "OK",
+    "core_share": 0.6641,
+    "min_share": 0.5,
+    "required": [
+     "Corruption"
+    ],
+    "core": [
+     "Corruption",
+     "Bane of Agony",
+     "Siphon Life",
+     "Drain Life",
+     "Wrack",
+     "pet"
+    ],
+    "casts_60": {
+     "Corruption": 1.19
+    },
+    "missing_talents": [],
+    "uncast": [],
+    "fingerprint": "89694b0c3141",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-affliction-leveling-leveling-st": {
@@ -1907,7 +1990,88 @@
     "rotation": "demonology-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.6438,
+    "core_share": 0.6266,
+    "min_share": 0.5,
+    "required": [
+     "Corruption"
+    ],
+    "core": [
+     "Corruption",
+     "Bane of Agony",
+     "Siphon Life",
+     "Drain Life",
+     "Wrack",
+     "pet"
+    ],
+    "casts_60": {
+     "Corruption": 1.2
+    },
+    "missing_talents": [],
+    "uncast": [],
+    "fingerprint": "e655a7dc2af7",
+    "date": "2026-12-09",
+    "fights": 300
+   },
+   "opt-affliction-leveling-solo-60": {
+    "spec": "Hybrid Affliction/Demonology",
+    "rotation": "demonology-leveling",
+    "ok": true,
+    "verdict": "OK",
+    "core_share": 0.6263,
+    "min_share": 0.5,
+    "required": [
+     "Corruption"
+    ],
+    "core": [
+     "Corruption",
+     "Bane of Agony",
+     "Siphon Life",
+     "Drain Life",
+     "Wrack",
+     "pet"
+    ],
+    "casts_60": {
+     "Corruption": 1.2
+    },
+    "missing_talents": [],
+    "uncast": [],
+    "fingerprint": "72c487c91291",
+    "date": "2026-12-09",
+    "fights": 300
+   },
+   "leveling-affliction": {
+    "spec": "Hybrid Affliction/Demonology",
+    "rotation": "demonology-leveling",
+    "ok": true,
+    "verdict": "OK",
+    "core_share": 0.6297,
+    "min_share": 0.5,
+    "required": [
+     "Corruption"
+    ],
+    "core": [
+     "Corruption",
+     "Bane of Agony",
+     "Siphon Life",
+     "Drain Life",
+     "Wrack",
+     "pet"
+    ],
+    "casts_60": {
+     "Corruption": 1.36
+    },
+    "missing_talents": [],
+    "uncast": [],
+    "fingerprint": "27e455892e3e",
+    "date": "2026-12-09",
+    "fights": 300
+   },
+   "opt-affliction-leveling-leveling-aoe": {
+    "spec": "Hybrid Affliction/Demonology",
+    "rotation": "demonology-leveling",
+    "ok": true,
+    "verdict": "OK",
+    "core_share": 0.6163,
     "min_share": 0.5,
     "required": [
      "Corruption"
@@ -1925,116 +2089,8 @@
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "40f9f324839a",
-    "date": "2026-12-01",
-    "fights": 300
-   },
-   "leveling-affliction": {
-    "spec": "Hybrid Affliction/Demonology",
-    "rotation": "demonology-leveling",
-    "ok": true,
-    "verdict": "OK",
-    "core_share": 0.6358,
-    "min_share": 0.5,
-    "required": [
-     "Corruption"
-    ],
-    "core": [
-     "Corruption",
-     "Bane of Agony",
-     "Siphon Life",
-     "Drain Life",
-     "Wrack",
-     "pet"
-    ],
-    "casts_60": {
-     "Corruption": 1.33
-    },
-    "missing_talents": [],
-    "uncast": [],
-    "fingerprint": "664973bb2a24",
-    "date": "2026-12-01",
-    "fights": 300
-   },
-   "affliction-demonology-open-leveling": {
-    "spec": "Hybrid Affliction/Demonology",
-    "rotation": "demonology-leveling",
-    "ok": true,
-    "verdict": "OK",
-    "core_share": 0.6717,
-    "min_share": 0.5,
-    "required": [
-     "Corruption"
-    ],
-    "core": [
-     "Corruption",
-     "Bane of Agony",
-     "Siphon Life",
-     "Drain Life",
-     "Wrack",
-     "pet"
-    ],
-    "casts_60": {
-     "Corruption": 1.24
-    },
-    "missing_talents": [],
-    "uncast": [],
-    "fingerprint": "fc10c153a4e5",
-    "date": "2026-12-01",
-    "fights": 300
-   },
-   "opt-affliction-leveling-solo-60": {
-    "spec": "Hybrid Affliction/Demonology",
-    "rotation": "demonology-leveling",
-    "ok": true,
-    "verdict": "OK",
-    "core_share": 0.638,
-    "min_share": 0.5,
-    "required": [
-     "Corruption"
-    ],
-    "core": [
-     "Corruption",
-     "Bane of Agony",
-     "Siphon Life",
-     "Drain Life",
-     "Wrack",
-     "pet"
-    ],
-    "casts_60": {
-     "Corruption": 1.25
-    },
-    "missing_talents": [],
-    "uncast": [],
-    "fingerprint": "0b195fdc0cbe",
-    "date": "2026-12-01",
-    "fights": 300
-   },
-   "opt-affliction-leveling-leveling-aoe": {
-    "spec": "Hybrid Affliction/Demonology",
-    "rotation": "demonology-leveling",
-    "ok": true,
-    "verdict": "OK",
-    "core_share": 0.6288,
-    "min_share": 0.5,
-    "required": [
-     "Corruption"
-    ],
-    "core": [
-     "Corruption",
-     "Bane of Agony",
-     "Siphon Life",
-     "Drain Life",
-     "Wrack",
-     "pet"
-    ],
-    "casts_60": {
-     "Corruption": 1.35
-    },
-    "missing_talents": [],
-    "uncast": [],
-    "fingerprint": "cb8c69546567",
-    "date": "2026-12-01",
+    "fingerprint": "28b2bd5afcd4",
+    "date": "2026-12-09",
     "fights": 300
    }
   },
@@ -2044,7 +2100,7 @@
     "rotation": "arms-2h-raid",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9863,
+    "core_share": 0.9875,
     "min_share": 0.8,
     "required": [
      "Mortal Strike"
@@ -2063,47 +2119,15 @@
      "Hamstring"
     ],
     "casts_60": {
-     "Mortal Strike": 2.37
+     "Mortal Strike": 2.46
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "f0e39bd89d80",
-    "date": "2026-12-01",
+    "fingerprint": "8d818ed6b451",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-arms-2h-raid-leveling-st": {
-    "spec": "Arms",
-    "rotation": "arms-2h-raid",
-    "ok": true,
-    "verdict": "OK",
-    "core_share": 0.9866,
-    "min_share": 0.8,
-    "required": [
-     "Mortal Strike"
-    ],
-    "core": [
-     "melee",
-     "Mortal Strike",
-     "Overpower",
-     "Slam",
-     "Execute",
-     "Rend",
-     "Whirlwind",
-     "Heroic Strike",
-     "Deep Wounds",
-     "Spearing Strike",
-     "Hamstring"
-    ],
-    "casts_60": {
-     "Mortal Strike": 2.57
-    },
-    "missing_talents": [],
-    "uncast": [],
-    "fingerprint": "3c19d340a8e7",
-    "date": "2026-12-01",
-    "fights": 300
-   },
-   "leveling-arms": {
     "spec": "Arms",
     "rotation": "arms-2h-raid",
     "ok": true,
@@ -2127,12 +2151,44 @@
      "Hamstring"
     ],
     "casts_60": {
-     "Mortal Strike": 2.4
+     "Mortal Strike": 2.55
+    },
+    "missing_talents": [],
+    "uncast": [],
+    "fingerprint": "3c19d340a8e7",
+    "date": "2026-12-09",
+    "fights": 300
+   },
+   "leveling-arms": {
+    "spec": "Arms",
+    "rotation": "arms-2h-raid",
+    "ok": true,
+    "verdict": "OK",
+    "core_share": 0.9862,
+    "min_share": 0.8,
+    "required": [
+     "Mortal Strike"
+    ],
+    "core": [
+     "melee",
+     "Mortal Strike",
+     "Overpower",
+     "Slam",
+     "Execute",
+     "Rend",
+     "Whirlwind",
+     "Heroic Strike",
+     "Deep Wounds",
+     "Spearing Strike",
+     "Hamstring"
+    ],
+    "casts_60": {
+     "Mortal Strike": 2.41
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "8f699dc53262",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "fury-open-leveling": {
@@ -2140,7 +2196,7 @@
     "rotation": "fury-dw-raid",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.8564,
+    "core_share": 0.8536,
     "min_share": 0.8,
     "required": [
      "Bloodthirst"
@@ -2155,12 +2211,12 @@
      "Deep Wounds"
     ],
     "casts_60": {
-     "Bloodthirst": 2.76
+     "Bloodthirst": 2.79
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "8d9cfb60e5f5",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-fury-dw-raid-leveling-st": {
@@ -2168,7 +2224,7 @@
     "rotation": "fury-dw-raid",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.8796,
+    "core_share": 0.8809,
     "min_share": 0.8,
     "required": [
      "Bloodthirst"
@@ -2183,12 +2239,12 @@
      "Deep Wounds"
     ],
     "casts_60": {
-     "Bloodthirst": 2.95
+     "Bloodthirst": 2.94
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "775060ae859c",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-fury-dw-raid-solo-60": {
@@ -2196,7 +2252,7 @@
     "rotation": "fury-dw-raid",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.8943,
+    "core_share": 0.8964,
     "min_share": 0.8,
     "required": [
      "Bloodthirst"
@@ -2216,7 +2272,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "0ecad35fbee4",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-arms-2h-raid-leveling-aoe": {
@@ -2224,7 +2280,7 @@
     "rotation": "fury-dw-raid",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.8074,
+    "core_share": 0.8102,
     "min_share": 0.8,
     "required": [
      "Bloodthirst"
@@ -2239,12 +2295,12 @@
      "Deep Wounds"
     ],
     "casts_60": {
-     "Bloodthirst": 2.54
+     "Bloodthirst": 2.57
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "152eb88ecf63",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "protection-leveling": {
@@ -2252,7 +2308,7 @@
     "rotation": "prot-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9126,
+    "core_share": 0.9107,
     "min_share": 0.7,
     "required": [
      "Shield Slam"
@@ -2265,12 +2321,12 @@
      "Thunder Clap"
     ],
     "casts_60": {
-     "Shield Slam": 3.42
+     "Shield Slam": 3.38
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "3fd71cc286c3",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "protection-open-leveling": {
@@ -2278,7 +2334,7 @@
     "rotation": "prot-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9365,
+    "core_share": 0.933,
     "min_share": 0.7,
     "required": [
      "Shield Slam"
@@ -2291,12 +2347,12 @@
      "Thunder Clap"
     ],
     "casts_60": {
-     "Shield Slam": 3.46
+     "Shield Slam": 3.45
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "4e70064f90be",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    }
   }
@@ -2306,7 +2362,7 @@
    {
     "spec": "Balance",
     "name": "Balance",
-    "build": "balance-open-leveling",
+    "build": "opt-balance-dps-leveling-st",
     "split": "36/0/15",
     "rotation": "balance-dps",
     "rules": "tuned",
@@ -2323,27 +2379,28 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Starfire": 3.94,
-     "Moonfire": 1.08
+     "Starfire": 3.85,
+     "Moonfire": 1.06
     },
-    "core_share": 0.9676,
+    "core_share": 0.9709,
     "min_share": 0.7,
-    "weighted": 31.72,
+    "weighted": 28.07,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Starfire": 0.683,
-     "Moonfire": 0.193,
-     "Wrath": 0.092,
-     "Thorns": 0.032
+     "Starfire": 0.684,
+     "Moonfire": 0.188,
+     "Wrath": 0.099,
+     "Thorns": 0.029,
+     "Entangling Roots": 0.0
     }
    },
    {
     "spec": "Balance",
     "name": "Balance",
-    "build": "opt-balance-dps-leveling-st",
+    "build": "balance-open-leveling",
     "split": "36/0/15",
     "rotation": "balance-dps",
     "rules": "tuned",
@@ -2360,65 +2417,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Starfire": 3.91,
-     "Moonfire": 1.08
+     "Starfire": 3.88,
+     "Moonfire": 1.06
     },
-    "core_share": 0.9682,
+    "core_share": 0.9706,
     "min_share": 0.7,
-    "weighted": 32.25,
+    "weighted": 28.09,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Starfire": 0.687,
-     "Moonfire": 0.192,
-     "Wrath": 0.089,
-     "Thorns": 0.032
-    }
-   },
-   {
-    "spec": "Feral Combat",
-    "name": "Feral Combat",
-    "build": "feral-combat-open-leveling",
-    "split": "11/29/11",
-    "rotation": "feral-cat-dps",
-    "rules": "tuned",
-    "kind": "page",
-    "required": [
-     "Claw",
-     "Ferocious Bite"
-    ],
-    "core": [
-     "melee",
-     "Claw",
-     "Rake",
-     "Rip",
-     "Ferocious Bite",
-     "Shred",
-     "Primal Bite",
-     "Ravage",
-     "Pounce"
-    ],
-    "rule_issues": [],
-    "casts_60": {
-     "Claw": 3.06,
-     "Ferocious Bite": 1.02
-    },
-    "core_share": 0.9708,
-    "min_share": 0.8,
-    "weighted": 22.75,
-    "verdict": "OK",
-    "ok": true,
-    "missing_talents": [],
-    "uncast": [],
-    "top_shares": {
-     "Melee": 0.232,
-     "Claw": 0.211,
-     "Ferocious Bite": 0.206,
-     "Ravage": 0.164,
-     "Rake": 0.124,
-     "Rip": 0.033
+     "Starfire": 0.681,
+     "Moonfire": 0.19,
+     "Wrath": 0.1,
+     "Thorns": 0.029,
+     "Entangling Roots": 0.0
     }
    },
    {
@@ -2428,6 +2442,50 @@
     "split": "9/30/12",
     "rotation": "feral-cat-dps",
     "rules": "tuned",
+    "kind": "page",
+    "required": [
+     "Claw",
+     "Ferocious Bite"
+    ],
+    "core": [
+     "melee",
+     "Claw",
+     "Rake",
+     "Rip",
+     "Ferocious Bite",
+     "Shred",
+     "Primal Bite",
+     "Ravage",
+     "Pounce"
+    ],
+    "rule_issues": [],
+    "casts_60": {
+     "Claw": 3.04,
+     "Ferocious Bite": 1.01
+    },
+    "core_share": 0.9712,
+    "min_share": 0.8,
+    "weighted": 22.93,
+    "verdict": "OK",
+    "ok": true,
+    "missing_talents": [],
+    "uncast": [],
+    "top_shares": {
+     "Melee": 0.231,
+     "Claw": 0.213,
+     "Ferocious Bite": 0.21,
+     "Ravage": 0.164,
+     "Rake": 0.124,
+     "Rip": 0.029
+    }
+   },
+   {
+    "spec": "Feral Combat",
+    "name": "Feral Combat",
+    "build": "feral-combat-open-leveling",
+    "split": "11/29/11",
+    "rotation": "feral-cat-dps",
+    "rules": "tuned",
     "kind": "slot",
     "required": [
      "Claw",
@@ -2446,23 +2504,23 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Claw": 3.05,
+     "Claw": 3.07,
      "Ferocious Bite": 1.02
     },
-    "core_share": 0.9712,
+    "core_share": 0.9707,
     "min_share": 0.8,
-    "weighted": 22.94,
+    "weighted": 22.75,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.231,
-     "Claw": 0.214,
-     "Ferocious Bite": 0.209,
+     "Melee": 0.233,
+     "Claw": 0.211,
+     "Ferocious Bite": 0.207,
      "Ravage": 0.164,
-     "Rake": 0.124,
-     "Rip": 0.029
+     "Rake": 0.125,
+     "Rip": 0.031
     }
    },
    {
@@ -2495,18 +2553,18 @@
     },
     "core_share": 0.9712,
     "min_share": 0.8,
-    "weighted": 22.95,
+    "weighted": 22.96,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.23,
+     "Melee": 0.231,
      "Claw": 0.214,
      "Ferocious Bite": 0.209,
      "Ravage": 0.164,
      "Rake": 0.124,
-     "Rip": 0.03
+     "Thorns": 0.029
     }
    },
    {
@@ -2534,12 +2592,12 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Claw": 3.12,
-     "Ferocious Bite": 1.01
+     "Claw": 3.11,
+     "Ferocious Bite": 1.0
     },
     "core_share": 0.9708,
     "min_share": 0.8,
-    "weighted": 23.05,
+    "weighted": 22.91,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
@@ -2547,10 +2605,10 @@
     "top_shares": {
      "Melee": 0.232,
      "Claw": 0.213,
-     "Ferocious Bite": 0.205,
+     "Ferocious Bite": 0.204,
      "Ravage": 0.161,
      "Rake": 0.123,
-     "Rip": 0.037
+     "Rip": 0.038
     }
    },
    {
@@ -2567,18 +2625,18 @@
     "casts_60": {},
     "core_share": null,
     "min_share": null,
-    "weighted": 29.16,
+    "weighted": 29.3,
     "verdict": "no rule",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.283,
-     "Claw": 0.183,
-     "Ferocious Bite": 0.155,
+     "Melee": 0.284,
+     "Claw": 0.182,
+     "Ferocious Bite": 0.154,
      "Rake": 0.15,
-     "Ravage": 0.129,
-     "Rip": 0.055
+     "Ravage": 0.128,
+     "Rip": 0.056
     }
    }
   ],
@@ -2586,8 +2644,8 @@
    {
     "spec": "Beast Mastery",
     "name": "Beast Mastery",
-    "build": "beast-mastery-leveling",
-    "split": "30/21/0",
+    "build": "beast-mastery-open-leveling",
+    "split": "32/17/2",
     "rotation": "bm-leveling",
     "rules": "tuned",
     "kind": "page",
@@ -2599,31 +2657,29 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Bestial Wrath": 0.0
+     "Bestial Wrath": 0.18
     },
-    "core_share": 0.3615,
+    "core_share": 0.3868,
     "min_share": 0.3,
-    "weighted": 22.1,
-    "verdict": "FAIL: lacks Bestial Wrath",
-    "ok": false,
-    "missing_talents": [
-     "Bestial Wrath"
-    ],
+    "weighted": 21.98,
+    "verdict": "OK",
+    "ok": true,
+    "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Auto Shot": 0.334,
-     "Cat melee": 0.234,
-     "Serpent Sting": 0.19,
-     "Aimed Shot": 0.111,
-     "Claw": 0.104,
-     "Bite": 0.023
+     "Auto Shot": 0.319,
+     "Cat melee": 0.251,
+     "Serpent Sting": 0.179,
+     "Aimed Shot": 0.112,
+     "Claw": 0.109,
+     "Bite": 0.027
     }
    },
    {
     "spec": "Beast Mastery",
     "name": "Beast Mastery",
-    "build": "beast-mastery-open-leveling",
-    "split": "32/17/2",
+    "build": "beast-mastery-leveling",
+    "split": "30/21/0",
     "rotation": "bm-leveling",
     "rules": "tuned",
     "kind": "slot",
@@ -2635,22 +2691,24 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Bestial Wrath": 0.19
+     "Bestial Wrath": 0.0
     },
-    "core_share": 0.3751,
+    "core_share": 0.3673,
     "min_share": 0.3,
-    "weighted": 22.21,
-    "verdict": "OK",
-    "ok": true,
-    "missing_talents": [],
+    "weighted": 22.14,
+    "verdict": "FAIL: lacks Bestial Wrath",
+    "ok": false,
+    "missing_talents": [
+     "Bestial Wrath"
+    ],
     "uncast": [],
     "top_shares": {
-     "Auto Shot": 0.324,
-     "Cat melee": 0.241,
-     "Serpent Sting": 0.179,
+     "Auto Shot": 0.325,
+     "Cat melee": 0.239,
+     "Serpent Sting": 0.191,
      "Aimed Shot": 0.113,
-     "Claw": 0.107,
-     "Bite": 0.026
+     "Claw": 0.106,
+     "Bite": 0.023
     }
    },
    {
@@ -2671,19 +2729,19 @@
     "casts_60": {
      "Bestial Wrath": 0.2
     },
-    "core_share": 0.396,
+    "core_share": 0.4031,
     "min_share": 0.3,
-    "weighted": 22.31,
+    "weighted": 21.97,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Auto Shot": 0.328,
-     "Cat melee": 0.266,
-     "Serpent Sting": 0.153,
-     "Aimed Shot": 0.119,
-     "Claw": 0.085,
+     "Auto Shot": 0.321,
+     "Cat melee": 0.272,
+     "Serpent Sting": 0.159,
+     "Aimed Shot": 0.115,
+     "Claw": 0.086,
      "Bite": 0.045
     }
    },
@@ -2709,22 +2767,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Aimed Shot": 1.04
+     "Aimed Shot": 1.03
     },
-    "core_share": 0.9664,
+    "core_share": 0.9636,
     "min_share": 0.6,
-    "weighted": 21.94,
+    "weighted": 21.9,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Auto Shot": 0.303,
-     "Serpent Sting": 0.173,
-     "Cat melee": 0.153,
-     "Aimed Shot": 0.134,
-     "Arcane Shot": 0.108,
-     "Claw": 0.069
+     "Auto Shot": 0.3,
+     "Serpent Sting": 0.177,
+     "Cat melee": 0.164,
+     "Aimed Shot": 0.135,
+     "Arcane Shot": 0.091,
+     "Claw": 0.072
     }
    },
    {
@@ -2749,22 +2807,62 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Aimed Shot": 1.05
+     "Aimed Shot": 1.04
     },
-    "core_share": 0.9598,
+    "core_share": 0.9615,
     "min_share": 0.6,
-    "weighted": 22.18,
+    "weighted": 22.12,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Auto Shot": 0.298,
-     "Serpent Sting": 0.174,
-     "Cat melee": 0.153,
-     "Aimed Shot": 0.133,
-     "Arcane Shot": 0.111,
-     "Claw": 0.068
+     "Auto Shot": 0.302,
+     "Serpent Sting": 0.181,
+     "Cat melee": 0.165,
+     "Aimed Shot": 0.131,
+     "Arcane Shot": 0.086,
+     "Claw": 0.071
+    }
+   },
+   {
+    "spec": "Marksmanship",
+    "name": "Marksmanship",
+    "build": "opt-bm-leveling-leveling-st",
+    "split": "20/31/0",
+    "rotation": "mm-raid",
+    "rules": "tuned",
+    "kind": "slot",
+    "required": [
+     "Aimed Shot"
+    ],
+    "core": [
+     "Auto Shot",
+     "Aimed Shot",
+     "Arcane Shot",
+     "Multi-Shot",
+     "Sniper Shot",
+     "Barrage",
+     "Serpent Sting"
+    ],
+    "rule_issues": [],
+    "casts_60": {
+     "Aimed Shot": 1.04
+    },
+    "core_share": 0.9692,
+    "min_share": 0.6,
+    "weighted": 22.1,
+    "verdict": "OK",
+    "ok": true,
+    "missing_talents": [],
+    "uncast": [],
+    "top_shares": {
+     "Auto Shot": 0.313,
+     "Serpent Sting": 0.178,
+     "Cat melee": 0.167,
+     "Aimed Shot": 0.124,
+     "Arcane Shot": 0.09,
+     "Claw": 0.072
     }
    },
    {
@@ -2789,22 +2887,62 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Aimed Shot": 1.04
+     "Aimed Shot": 1.07
     },
-    "core_share": 0.9373,
+    "core_share": 0.934,
     "min_share": 0.6,
-    "weighted": 22.47,
+    "weighted": 22.4,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Auto Shot": 0.305,
-     "Serpent Sting": 0.194,
-     "Aimed Shot": 0.137,
-     "Cat melee": 0.13,
-     "Arcane Shot": 0.097,
-     "Claw": 0.058
+     "Auto Shot": 0.303,
+     "Serpent Sting": 0.202,
+     "Aimed Shot": 0.141,
+     "Cat melee": 0.135,
+     "Arcane Shot": 0.078,
+     "Claw": 0.059
+    }
+   },
+   {
+    "spec": "Marksmanship",
+    "name": "Marksmanship",
+    "build": "leveling-beast-mastery",
+    "split": "20/31/0",
+    "rotation": "mm-raid",
+    "rules": "tuned",
+    "kind": "slot",
+    "required": [
+     "Aimed Shot"
+    ],
+    "core": [
+     "Auto Shot",
+     "Aimed Shot",
+     "Arcane Shot",
+     "Multi-Shot",
+     "Sniper Shot",
+     "Barrage",
+     "Serpent Sting"
+    ],
+    "rule_issues": [],
+    "casts_60": {
+     "Aimed Shot": 1.02
+    },
+    "core_share": 0.9716,
+    "min_share": 0.6,
+    "weighted": 22.91,
+    "verdict": "OK",
+    "ok": true,
+    "missing_talents": [],
+    "uncast": [],
+    "top_shares": {
+     "Auto Shot": 0.299,
+     "Serpent Sting": 0.184,
+     "Cat melee": 0.162,
+     "Aimed Shot": 0.12,
+     "Claw": 0.07,
+     "Summon Hawk": 0.067
     }
    },
    {
@@ -2828,19 +2966,19 @@
     ],
     "rule_issues": [],
     "casts_60": {},
-    "core_share": 0.5812,
+    "core_share": 0.5746,
     "min_share": 0.5,
-    "weighted": 21.01,
+    "weighted": 21.17,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Serpent Sting": 0.201,
-     "Cat melee": 0.17,
-     "Immolation Trap": 0.166,
-     "Melee": 0.12,
-     "Melee (off-hand)": 0.105,
+     "Serpent Sting": 0.202,
+     "Cat melee": 0.173,
+     "Immolation Trap": 0.171,
+     "Melee": 0.123,
+     "Melee (off-hand)": 0.103,
      "Claw": 0.062
     }
    },
@@ -2865,19 +3003,19 @@
     ],
     "rule_issues": [],
     "casts_60": {},
-    "core_share": 0.6262,
+    "core_share": 0.6204,
     "min_share": 0.5,
-    "weighted": 24.55,
+    "weighted": 24.48,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Cat melee": 0.197,
-     "Serpent Sting": 0.174,
-     "Immolation Trap": 0.149,
-     "Melee": 0.146,
-     "Melee (off-hand)": 0.083,
+     "Cat melee": 0.201,
+     "Serpent Sting": 0.175,
+     "Immolation Trap": 0.155,
+     "Melee": 0.149,
+     "Melee (off-hand)": 0.086,
      "Claw": 0.071
     }
    },
@@ -2904,21 +3042,21 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Aimed Shot": 1.03
+     "Aimed Shot": 1.04
     },
-    "core_share": 0.978,
+    "core_share": 0.984,
     "min_share": 0.7,
-    "weighted": 22.03,
+    "weighted": 21.94,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Auto Shot": 0.346,
-     "Serpent Sting": 0.199,
-     "Cat melee": 0.189,
-     "Aimed Shot": 0.119,
-     "Claw": 0.102,
+     "Auto Shot": 0.345,
+     "Serpent Sting": 0.201,
+     "Cat melee": 0.196,
+     "Aimed Shot": 0.115,
+     "Claw": 0.105,
      "Bite": 0.023
     }
    },
@@ -2943,20 +3081,20 @@
     ],
     "rule_issues": [],
     "casts_60": {},
-    "core_share": 0.6206,
+    "core_share": 0.6172,
     "min_share": 0.5,
-    "weighted": 21.09,
+    "weighted": 21.29,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Cat melee": 0.221,
-     "Immolation Trap": 0.178,
-     "Serpent Sting": 0.157,
-     "Melee": 0.12,
+     "Cat melee": 0.222,
+     "Immolation Trap": 0.183,
+     "Serpent Sting": 0.156,
+     "Melee": 0.119,
      "Claw": 0.109,
-     "Melee (off-hand)": 0.1
+     "Melee (off-hand)": 0.103
     }
    },
    {
@@ -2980,19 +3118,19 @@
     ],
     "rule_issues": [],
     "casts_60": {},
-    "core_share": 0.6853,
+    "core_share": 0.6737,
     "min_share": 0.5,
-    "weighted": 22.21,
+    "weighted": 22.54,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Cat melee": 0.219,
-     "Serpent Sting": 0.173,
-     "Melee": 0.141,
-     "Melee (off-hand)": 0.118,
-     "Immolation Trap": 0.094,
+     "Cat melee": 0.218,
+     "Serpent Sting": 0.169,
+     "Melee": 0.138,
+     "Melee (off-hand)": 0.119,
+     "Immolation Trap": 0.109,
      "Claw": 0.078
     }
    },
@@ -3017,19 +3155,19 @@
     ],
     "rule_issues": [],
     "casts_60": {},
-    "core_share": 0.6853,
+    "core_share": 0.6737,
     "min_share": 0.5,
-    "weighted": 22.21,
+    "weighted": 22.54,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Cat melee": 0.219,
-     "Serpent Sting": 0.173,
-     "Melee": 0.141,
-     "Melee (off-hand)": 0.118,
-     "Immolation Trap": 0.094,
+     "Cat melee": 0.218,
+     "Serpent Sting": 0.169,
+     "Melee": 0.138,
+     "Melee (off-hand)": 0.119,
+     "Immolation Trap": 0.109,
      "Claw": 0.078
     }
    },
@@ -3054,20 +3192,20 @@
     ],
     "rule_issues": [],
     "casts_60": {},
-    "core_share": 0.6954,
+    "core_share": 0.687,
     "min_share": 0.5,
-    "weighted": 22.41,
+    "weighted": 22.76,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Cat melee": 0.204,
-     "Serpent Sting": 0.179,
+     "Cat melee": 0.208,
+     "Serpent Sting": 0.181,
      "Melee": 0.159,
-     "Melee (off-hand)": 0.13,
-     "Immolation Trap": 0.075,
-     "Claw": 0.071
+     "Melee (off-hand)": 0.132,
+     "Immolation Trap": 0.082,
+     "Claw": 0.072
     }
    }
   ],
@@ -3092,18 +3230,18 @@
     "casts_60": {
      "Arcane Blast": 1.82
     },
-    "core_share": 0.7665,
+    "core_share": 0.7733,
     "min_share": 0.5,
-    "weighted": 26.34,
+    "weighted": 25.74,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Arcane Missiles": 0.486,
-     "Ice Lance": 0.182,
-     "Arcane Blast": 0.151,
-     "Arcane Wrath": 0.13,
+     "Arcane Missiles": 0.489,
+     "Ice Lance": 0.177,
+     "Arcane Blast": 0.152,
+     "Arcane Wrath": 0.132,
      "Fire Blast": 0.03,
      "Frost Nova": 0.016
     }
@@ -3128,9 +3266,9 @@
     "casts_60": {
      "Arcane Blast": 0.0
     },
-    "core_share": 0.7009,
+    "core_share": 0.6923,
     "min_share": 0.5,
-    "weighted": 32.42,
+    "weighted": 31.78,
     "verdict": "FAIL: lacks Arcane Blast",
     "ok": false,
     "missing_talents": [
@@ -3138,12 +3276,12 @@
     ],
     "uncast": [],
     "top_shares": {
-     "Arcane Missiles": 0.701,
-     "Ice Lance": 0.214,
-     "Fire Blast": 0.035,
+     "Arcane Missiles": 0.692,
+     "Ice Lance": 0.216,
+     "Fire Blast": 0.04,
      "Frost Nova": 0.018,
      "Frostbolt": 0.013,
-     "Cone of Cold": 0.01
+     "Cone of Cold": 0.012
     }
    },
    {
@@ -3168,23 +3306,23 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Fireball": 0.8,
-     "Pyroblast": 1.36
+     "Fireball": 1.12,
+     "Pyroblast": 1.03
     },
-    "core_share": 0.7243,
+    "core_share": 0.711,
     "min_share": 0.6,
-    "weighted": 32.95,
+    "weighted": 31.91,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Pyroblast": 0.264,
-     "Fire Blast": 0.212,
-     "Ice Lance": 0.208,
-     "Fireball": 0.125,
-     "Ignite": 0.061,
-     "Pyroblast burn": 0.055
+     "Fire Blast": 0.223,
+     "Ice Lance": 0.214,
+     "Fireball": 0.184,
+     "Pyroblast": 0.184,
+     "Ignite": 0.06,
+     "Wand": 0.055
     }
    },
    {
@@ -3209,23 +3347,23 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Fireball": 0.8,
-     "Pyroblast": 1.35
+     "Fireball": 1.16,
+     "Pyroblast": 1.04
     },
-    "core_share": 0.7173,
+    "core_share": 0.7337,
     "min_share": 0.6,
-    "weighted": 34.13,
+    "weighted": 33.37,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Pyroblast": 0.255,
-     "Fire Blast": 0.213,
-     "Ice Lance": 0.209,
-     "Fireball": 0.127,
-     "Ignite": 0.059,
-     "Pyroblast burn": 0.057
+     "Fire Blast": 0.233,
+     "Ice Lance": 0.191,
+     "Fireball": 0.191,
+     "Pyroblast": 0.188,
+     "Ignite": 0.061,
+     "Wand": 0.055
     }
    },
    {
@@ -3250,23 +3388,23 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Fireball": 1.06,
-     "Pyroblast": 1.3
+     "Fireball": 1.43,
+     "Pyroblast": 1.02
     },
-    "core_share": 0.7674,
+    "core_share": 0.7629,
     "min_share": 0.6,
-    "weighted": 34.82,
+    "weighted": 33.67,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Pyroblast": 0.24,
-     "Fire Blast": 0.234,
-     "Fireball": 0.16,
-     "Ice Lance": 0.115,
-     "Wand": 0.069,
-     "Pyroblast burn": 0.065
+     "Fire Blast": 0.233,
+     "Fireball": 0.218,
+     "Pyroblast": 0.185,
+     "Ice Lance": 0.121,
+     "Wand": 0.075,
+     "Pyroblast burn": 0.057
     }
    },
    {
@@ -3288,21 +3426,21 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Frostbolt": 3.52
+     "Frostbolt": 3.46
     },
-    "core_share": 0.943,
+    "core_share": 0.948,
     "min_share": 0.6,
-    "weighted": 26.78,
+    "weighted": 26.17,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Frostbolt": 0.575,
-     "Ice Lance": 0.368,
-     "Wand": 0.034,
-     "Frost Nova": 0.019,
-     "Fire Blast": 0.004
+     "Frostbolt": 0.568,
+     "Ice Lance": 0.38,
+     "Wand": 0.03,
+     "Frost Nova": 0.018,
+     "Fire Blast": 0.005
     }
    },
    {
@@ -3324,19 +3462,19 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Frostbolt": 3.44
+     "Frostbolt": 3.39
     },
-    "core_share": 0.9346,
+    "core_share": 0.931,
     "min_share": 0.6,
-    "weighted": 27.71,
+    "weighted": 27.26,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Frostbolt": 0.562,
-     "Ice Lance": 0.373,
-     "Wand": 0.04,
+     "Frostbolt": 0.551,
+     "Ice Lance": 0.38,
+     "Wand": 0.044,
      "Frost Nova": 0.017,
      "Fire Blast": 0.008
     }
@@ -3360,21 +3498,21 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Frostbolt": 3.59
+     "Frostbolt": 3.54
     },
-    "core_share": 0.9447,
+    "core_share": 0.9424,
     "min_share": 0.6,
-    "weighted": 30.19,
+    "weighted": 29.59,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Frostbolt": 0.567,
-     "Ice Lance": 0.378,
+     "Frostbolt": 0.556,
+     "Ice Lance": 0.386,
      "Wand": 0.028,
      "Frost Nova": 0.023,
-     "Fire Blast": 0.004
+     "Fire Blast": 0.006
     }
    },
    {
@@ -3398,23 +3536,23 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Frostbolt": 3.3,
-     "Arcane Missiles": 0.69
+     "Frostbolt": 3.37,
+     "Arcane Missiles": 0.66
     },
-    "core_share": 0.9478,
+    "core_share": 0.9485,
     "min_share": 0.6,
-    "weighted": 26.88,
+    "weighted": 26.77,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Frostbolt": 0.462,
-     "Ice Lance": 0.3,
-     "Arcane Missiles": 0.185,
-     "Wand": 0.027,
-     "Frost Nova": 0.017,
-     "Fire Blast": 0.008
+     "Frostbolt": 0.473,
+     "Ice Lance": 0.303,
+     "Arcane Missiles": 0.172,
+     "Wand": 0.029,
+     "Frost Nova": 0.018,
+     "Fire Blast": 0.005
     }
    },
    {
@@ -3438,23 +3576,23 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Frostbolt": 3.36,
-     "Arcane Missiles": 0.6
+     "Frostbolt": 3.45,
+     "Arcane Missiles": 0.56
     },
-    "core_share": 0.9329,
+    "core_share": 0.9354,
     "min_share": 0.6,
-    "weighted": 28.33,
+    "weighted": 28.31,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Frostbolt": 0.457,
-     "Ice Lance": 0.326,
-     "Arcane Missiles": 0.15,
-     "Wand": 0.036,
+     "Frostbolt": 0.471,
+     "Ice Lance": 0.323,
+     "Arcane Missiles": 0.141,
+     "Wand": 0.035,
      "Frost Nova": 0.016,
-     "Fire Blast": 0.015
+     "Fire Blast": 0.013
     }
    },
    {
@@ -3473,22 +3611,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Frostfire Bolt": 2.7
+     "Frostfire Bolt": 2.64
     },
-    "core_share": 0.329,
+    "core_share": 0.3207,
     "min_share": 0.3,
-    "weighted": 32.74,
+    "weighted": 32.18,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Frostfire Bolt": 0.298,
-     "Ice Lance": 0.256,
-     "Fire Blast": 0.173,
-     "Pyroblast": 0.091,
-     "Wand": 0.061,
-     "Ignite": 0.057
+     "Frostfire Bolt": 0.291,
+     "Ice Lance": 0.237,
+     "Fire Blast": 0.197,
+     "Pyroblast": 0.101,
+     "Wand": 0.055,
+     "Ignite": 0.054
     }
    }
   ],
@@ -3514,22 +3652,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Holy Shock": 2.04
+     "Holy Shock": 2.07
     },
-    "core_share": 0.7675,
+    "core_share": 0.7633,
     "min_share": 0.6,
-    "weighted": 34.58,
+    "weighted": 33.57,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.311,
-     "Holy Shock": 0.195,
+     "Melee": 0.306,
+     "Holy Shock": 0.198,
      "Judgement": 0.131,
-     "Seal of Righteousness": 0.13,
-     "Holy Strike": 0.125,
-     "Hammer of Wrath": 0.107
+     "Seal of Righteousness": 0.129,
+     "Holy Strike": 0.123,
+     "Hammer of Wrath": 0.114
     }
    },
    {
@@ -3553,22 +3691,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Holy Shield": 2.08
+     "Holy Shield": 2.21
     },
-    "core_share": 0.7513,
+    "core_share": 0.7285,
     "min_share": 0.6,
-    "weighted": 31.26,
+    "weighted": 33.75,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.308,
-     "Holy Shield": 0.188,
-     "Holy Strike": 0.187,
-     "Judgement": 0.175,
-     "Seal of Fury": 0.081,
-     "Reckoning": 0.062
+     "Melee": 0.345,
+     "Holy Strike": 0.206,
+     "Holy Shield": 0.162,
+     "Judgement": 0.147,
+     "Seal of Fury": 0.074,
+     "Reckoning": 0.065
     }
    },
    {
@@ -3592,22 +3730,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Holy Shield": 2.04
+     "Holy Shield": 2.17
     },
-    "core_share": 0.75,
+    "core_share": 0.7235,
     "min_share": 0.6,
-    "weighted": 30.59,
+    "weighted": 32.96,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.312,
-     "Holy Strike": 0.187,
-     "Holy Shield": 0.186,
-     "Judgement": 0.172,
-     "Seal of Fury": 0.081,
-     "Reckoning": 0.063
+     "Melee": 0.342,
+     "Holy Strike": 0.205,
+     "Holy Shield": 0.167,
+     "Judgement": 0.142,
+     "Seal of Fury": 0.072,
+     "Reckoning": 0.072
     }
    },
    {
@@ -3631,20 +3769,20 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Judgement": 2.93
+     "Judgement": 2.94
     },
-    "core_share": 0.9993,
+    "core_share": 0.9992,
     "min_share": 0.6,
-    "weighted": 28.23,
+    "weighted": 27.93,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.378,
-     "Judgement": 0.239,
-     "Seal of Command": 0.195,
-     "Holy Strike": 0.187,
+     "Melee": 0.376,
+     "Judgement": 0.241,
+     "Seal of Command": 0.199,
+     "Holy Strike": 0.183,
      "Eye for an Eye": 0.001
     }
    },
@@ -3669,20 +3807,20 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Judgement": 2.97
+     "Judgement": 2.99
     },
     "core_share": 1.0,
     "min_share": 0.6,
-    "weighted": 28.38,
+    "weighted": 28.12,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
      "Melee": 0.385,
-     "Judgement": 0.231,
-     "Seal of Command": 0.195,
-     "Holy Strike": 0.189
+     "Judgement": 0.235,
+     "Seal of Command": 0.193,
+     "Holy Strike": 0.187
     }
    },
    {
@@ -3701,22 +3839,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Holy Shock": 1.61
+     "Holy Shock": 1.62
     },
-    "core_share": 0.1894,
+    "core_share": 0.1931,
     "min_share": 0.12,
-    "weighted": 28.65,
+    "weighted": 28.02,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.241,
-     "Holy Shock": 0.189,
-     "Judgement": 0.177,
+     "Melee": 0.239,
+     "Holy Shock": 0.193,
+     "Judgement": 0.176,
      "Hammer of Wrath": 0.138,
-     "Holy Strike": 0.129,
-     "Seal of Command": 0.125
+     "Holy Strike": 0.127,
+     "Seal of Command": 0.127
     }
    },
    {
@@ -3744,16 +3882,16 @@
     },
     "core_share": 1.0,
     "min_share": 0.6,
-    "weighted": 27.57,
+    "weighted": 27.38,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.369,
-     "Judgement": 0.261,
-     "Seal of Command": 0.193,
-     "Holy Strike": 0.177
+     "Melee": 0.37,
+     "Judgement": 0.258,
+     "Seal of Command": 0.19,
+     "Holy Strike": 0.181
     }
    },
    {
@@ -3777,20 +3915,20 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Judgement": 3.0
+     "Judgement": 3.03
     },
     "core_share": 1.0,
     "min_share": 0.6,
-    "weighted": 28.24,
+    "weighted": 28.01,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.388,
-     "Judgement": 0.229,
-     "Seal of Command": 0.193,
-     "Holy Strike": 0.19
+     "Melee": 0.387,
+     "Judgement": 0.231,
+     "Holy Strike": 0.192,
+     "Seal of Command": 0.191
     }
    },
    {
@@ -3814,20 +3952,20 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Judgement": 3.38
+     "Judgement": 3.35
     },
     "core_share": 1.0,
     "min_share": 0.6,
-    "weighted": 28.47,
+    "weighted": 28.2,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.379,
-     "Judgement": 0.264,
-     "Seal of Command": 0.184,
-     "Holy Strike": 0.173
+     "Melee": 0.386,
+     "Judgement": 0.255,
+     "Seal of Command": 0.18,
+     "Holy Strike": 0.179
     }
    }
   ],
@@ -3855,18 +3993,18 @@
      "Penance": 1.05,
      "Smite": 1.28
     },
-    "core_share": 0.4415,
+    "core_share": 0.4354,
     "min_share": 0.4,
-    "weighted": 42.1,
+    "weighted": 40.88,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Mind Blast": 0.266,
-     "Shadow Word: Pain": 0.224,
-     "Devouring Plague": 0.169,
-     "Wand": 0.165,
+     "Mind Blast": 0.26,
+     "Shadow Word: Pain": 0.226,
+     "Wand": 0.171,
+     "Devouring Plague": 0.168,
      "Penance": 0.095,
      "Smite": 0.08
     }
@@ -3892,21 +4030,21 @@
     "rule_issues": [],
     "casts_60": {
      "Penance": 1.0,
-     "Smite": 1.22
+     "Smite": 1.24
     },
-    "core_share": 0.4592,
+    "core_share": 0.4559,
     "min_share": 0.4,
-    "weighted": 36.75,
+    "weighted": 35.82,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Mind Blast": 0.283,
-     "Shadow Word: Pain": 0.241,
-     "Devouring Plague": 0.174,
-     "Wand": 0.126,
-     "Penance": 0.097,
+     "Mind Blast": 0.279,
+     "Shadow Word: Pain": 0.242,
+     "Devouring Plague": 0.176,
+     "Wand": 0.125,
+     "Penance": 0.096,
      "Smite": 0.08
     }
    },
@@ -3928,22 +4066,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Smite": 4.48,
-     "Holy Fire": 1.67
+     "Smite": 4.49,
+     "Holy Fire": 1.66
     },
-    "core_share": 0.4298,
+    "core_share": 0.4272,
     "min_share": 0.4,
-    "weighted": 50.34,
+    "weighted": 48.27,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Smite": 0.274,
-     "Shadow Word: Pain": 0.228,
-     "Mind Blast": 0.223,
-     "Holy Fire": 0.156,
-     "Wand": 0.12
+     "Smite": 0.273,
+     "Shadow Word: Pain": 0.226,
+     "Mind Blast": 0.225,
+     "Holy Fire": 0.155,
+     "Wand": 0.121
     }
    },
    {
@@ -3969,21 +4107,21 @@
     "rule_issues": [],
     "casts_60": {
      "Shadow Word: Pain": 1.0,
-     "Mind Blast": 1.93,
-     "Mind Flay": 2.08
+     "Mind Blast": 1.82,
+     "Mind Flay": 1.93
     },
-    "core_share": 0.9913,
+    "core_share": 0.9906,
     "min_share": 0.6,
-    "weighted": 23.85,
+    "weighted": 22.87,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Mind Flay": 0.36,
-     "Mind Blast": 0.313,
-     "Shadow Word: Death": 0.173,
-     "Shadow Word: Pain": 0.145,
+     "Mind Flay": 0.388,
+     "Mind Blast": 0.299,
+     "Shadow Word: Death": 0.166,
+     "Shadow Word: Pain": 0.138,
      "Wand": 0.009
     }
    },
@@ -4010,21 +4148,21 @@
     "rule_issues": [],
     "casts_60": {
      "Shadow Word: Pain": 1.0,
-     "Mind Blast": 1.27,
-     "Mind Flay": 2.65
+     "Mind Blast": 1.13,
+     "Mind Flay": 2.54
     },
-    "core_share": 0.9903,
+    "core_share": 0.9904,
     "min_share": 0.6,
-    "weighted": 24.59,
+    "weighted": 23.41,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Mind Flay": 0.457,
-     "Mind Blast": 0.201,
-     "Shadow Word: Death": 0.169,
-     "Shadow Word: Pain": 0.162,
+     "Mind Flay": 0.51,
+     "Mind Blast": 0.184,
+     "Shadow Word: Pain": 0.155,
+     "Shadow Word: Death": 0.142,
      "Wand": 0.01
     }
    },
@@ -4051,21 +4189,21 @@
     "rule_issues": [],
     "casts_60": {
      "Shadow Word: Pain": 1.0,
-     "Mind Blast": 1.2,
-     "Mind Flay": 2.68
+     "Mind Blast": 1.1,
+     "Mind Flay": 2.57
     },
-    "core_share": 0.9919,
+    "core_share": 0.992,
     "min_share": 0.6,
-    "weighted": 25.05,
+    "weighted": 23.89,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Mind Flay": 0.468,
-     "Mind Blast": 0.193,
-     "Shadow Word: Pain": 0.167,
-     "Shadow Word: Death": 0.163,
+     "Mind Flay": 0.51,
+     "Mind Blast": 0.174,
+     "Shadow Word: Pain": 0.157,
+     "Shadow Word: Death": 0.15,
      "Wand": 0.008
     }
    },
@@ -4092,22 +4230,22 @@
     "rule_issues": [],
     "casts_60": {
      "Shadow Word: Pain": 1.0,
-     "Mind Blast": 1.54,
-     "Mind Flay": 1.97
+     "Mind Blast": 1.14,
+     "Mind Flay": 2.6
     },
-    "core_share": 0.9443,
+    "core_share": 0.9896,
     "min_share": 0.6,
-    "weighted": 27.71,
+    "weighted": 25.81,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Mind Flay": 0.337,
-     "Mind Blast": 0.242,
-     "Shadow Word: Pain": 0.187,
-     "Shadow Word: Death": 0.179,
-     "Wand": 0.056
+     "Mind Flay": 0.503,
+     "Mind Blast": 0.177,
+     "Shadow Word: Pain": 0.158,
+     "Shadow Word: Death": 0.151,
+     "Wand": 0.01
     }
    },
    {
@@ -4133,21 +4271,21 @@
     "rule_issues": [],
     "casts_60": {
      "Shadow Word: Pain": 1.0,
-     "Mind Blast": 1.27,
-     "Mind Flay": 2.65
+     "Mind Blast": 1.13,
+     "Mind Flay": 2.54
     },
-    "core_share": 0.9903,
+    "core_share": 0.9904,
     "min_share": 0.6,
-    "weighted": 29.89,
+    "weighted": 29.12,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Mind Flay": 0.457,
-     "Mind Blast": 0.201,
-     "Shadow Word: Death": 0.169,
-     "Shadow Word: Pain": 0.162,
+     "Mind Flay": 0.51,
+     "Mind Blast": 0.184,
+     "Shadow Word: Pain": 0.155,
+     "Shadow Word: Death": 0.142,
      "Wand": 0.01
     }
    },
@@ -4169,22 +4307,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Smite": 5.33,
-     "Holy Fire": 1.31
+     "Smite": 5.25,
+     "Holy Fire": 1.32
     },
-    "core_share": 0.5027,
+    "core_share": 0.5007,
     "min_share": 0.5,
-    "weighted": 42.73,
+    "weighted": 41.11,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Smite": 0.374,
-     "Mind Blast": 0.229,
+     "Smite": 0.37,
+     "Mind Blast": 0.228,
      "Shadow Word: Pain": 0.218,
-     "Holy Fire": 0.129,
-     "Wand": 0.05
+     "Holy Fire": 0.131,
+     "Wand": 0.054
     }
    }
   ],
@@ -4571,7 +4709,7 @@
     },
     "core_share": 0.8027,
     "min_share": 0.6,
-    "weighted": 19.21,
+    "weighted": 18.92,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
@@ -4606,20 +4744,20 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Lightning Bolt": 3.62
+     "Lightning Bolt": 3.6
     },
-    "core_share": 0.7708,
+    "core_share": 0.7687,
     "min_share": 0.6,
-    "weighted": 27.5,
+    "weighted": 26.38,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
      "Lightning Bolt": 0.51,
-     "Earth Shock": 0.139,
-     "Flame Shock": 0.121,
-     "Melee": 0.108,
+     "Earth Shock": 0.14,
+     "Flame Shock": 0.119,
+     "Melee": 0.111,
      "Lightning Shield": 0.083,
      "Searing Totem": 0.038
     }
@@ -4645,22 +4783,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Stormstrike": 2.13
+     "Stormstrike": 2.05
     },
-    "core_share": 0.787,
+    "core_share": 0.7515,
     "min_share": 0.6,
-    "weighted": 25.88,
+    "weighted": 25.27,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Earth Shock": 0.341,
-     "Melee": 0.292,
-     "Stormstrike": 0.154,
-     "Lightning Shield": 0.115,
-     "Lightning Bolt": 0.055,
-     "Searing Totem": 0.043
+     "Earth Shock": 0.326,
+     "Melee": 0.277,
+     "Stormstrike": 0.148,
+     "Lightning Shield": 0.109,
+     "Lightning Bolt": 0.091,
+     "Searing Totem": 0.048
     }
    },
    {
@@ -4684,61 +4822,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Stormstrike": 2.1
+     "Stormstrike": 2.03
     },
-    "core_share": 0.7965,
+    "core_share": 0.7584,
     "min_share": 0.6,
-    "weighted": 26.42,
+    "weighted": 25.71,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Earth Shock": 0.344,
-     "Melee": 0.299,
-     "Stormstrike": 0.153,
-     "Lightning Shield": 0.104,
-     "Lightning Bolt": 0.053,
-     "Searing Totem": 0.047
-    }
-   },
-   {
-    "spec": "Enhancement",
-    "name": "Enhancement",
-    "build": "opt-enhancement-dps-solo-60",
-    "split": "12/31/8",
-    "rotation": "enhancement-dps",
-    "rules": "tuned",
-    "kind": "slot",
-    "required": [
-     "Stormstrike"
-    ],
-    "core": [
-     "melee",
-     "Stormstrike",
-     "Windfury Weapon",
-     "Flametongue Weapon",
-     "Earth Shock",
-     "Flame Shock"
-    ],
-    "rule_issues": [],
-    "casts_60": {
-     "Stormstrike": 1.92
-    },
-    "core_share": 0.8042,
-    "min_share": 0.6,
-    "weighted": 26.98,
-    "verdict": "OK",
-    "ok": true,
-    "missing_talents": [],
-    "uncast": [],
-    "top_shares": {
-     "Earth Shock": 0.383,
-     "Melee": 0.291,
-     "Stormstrike": 0.131,
-     "Lightning Shield": 0.123,
-     "Searing Totem": 0.046,
-     "Lightning Bolt": 0.026
+     "Earth Shock": 0.333,
+     "Melee": 0.278,
+     "Stormstrike": 0.148,
+     "Lightning Shield": 0.101,
+     "Lightning Bolt": 0.093,
+     "Searing Totem": 0.048
     }
    },
    {
@@ -4762,22 +4861,61 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Stormstrike": 1.92
+     "Stormstrike": 1.9
     },
-    "core_share": 0.8042,
+    "core_share": 0.7885,
     "min_share": 0.6,
-    "weighted": 26.98,
+    "weighted": 26.45,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Earth Shock": 0.383,
-     "Melee": 0.291,
-     "Stormstrike": 0.131,
-     "Lightning Shield": 0.123,
-     "Searing Totem": 0.046,
-     "Lightning Bolt": 0.026
+     "Earth Shock": 0.368,
+     "Melee": 0.292,
+     "Stormstrike": 0.129,
+     "Lightning Shield": 0.126,
+     "Searing Totem": 0.054,
+     "Lightning Bolt": 0.032
+    }
+   },
+   {
+    "spec": "Enhancement",
+    "name": "Enhancement",
+    "build": "opt-enhancement-dps-solo-60",
+    "split": "12/31/8",
+    "rotation": "enhancement-dps",
+    "rules": "tuned",
+    "kind": "slot",
+    "required": [
+     "Stormstrike"
+    ],
+    "core": [
+     "melee",
+     "Stormstrike",
+     "Windfury Weapon",
+     "Flametongue Weapon",
+     "Earth Shock",
+     "Flame Shock"
+    ],
+    "rule_issues": [],
+    "casts_60": {
+     "Stormstrike": 1.9
+    },
+    "core_share": 0.7885,
+    "min_share": 0.6,
+    "weighted": 26.45,
+    "verdict": "OK",
+    "ok": true,
+    "missing_talents": [],
+    "uncast": [],
+    "top_shares": {
+     "Earth Shock": 0.368,
+     "Melee": 0.292,
+     "Stormstrike": 0.129,
+     "Lightning Shield": 0.126,
+     "Searing Totem": 0.054,
+     "Lightning Bolt": 0.032
     }
    },
    {
@@ -4794,16 +4932,16 @@
     "casts_60": {},
     "core_share": null,
     "min_share": null,
-    "weighted": 35.79,
+    "weighted": 34.3,
     "verdict": "no rule",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Earth Shock": 0.444,
-     "Melee": 0.414,
-     "Lightning Shield": 0.082,
-     "Searing Totem": 0.06
+     "Earth Shock": 0.439,
+     "Melee": 0.408,
+     "Lightning Shield": 0.089,
+     "Searing Totem": 0.064
     }
    }
   ],
@@ -4830,23 +4968,23 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Corruption": 1.11,
+     "Corruption": 1.0,
      "Bane of Agony": 1.0
     },
-    "core_share": 0.8555,
+    "core_share": 0.9495,
     "min_share": 0.5,
-    "weighted": 31.17,
+    "weighted": 30.12,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Bane of Agony": 0.268,
-     "Wrack": 0.217,
-     "Corruption": 0.204,
-     "Wand": 0.135,
-     "Siphon Life": 0.115,
-     "Voidwalker melee": 0.06
+     "Wrack": 0.328,
+     "Bane of Agony": 0.258,
+     "Corruption": 0.215,
+     "Siphon Life": 0.107,
+     "Voidwalker melee": 0.045,
+     "Immolate": 0.028
     }
    },
    {
@@ -4874,20 +5012,20 @@
      "Corruption": 1.39,
      "Bane of Agony": 1.0
     },
-    "core_share": 0.5929,
+    "core_share": 0.5862,
     "min_share": 0.5,
-    "weighted": 35.99,
+    "weighted": 36.56,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Wand": 0.299,
-     "Bane of Agony": 0.245,
-     "Corruption": 0.191,
-     "Siphon Life": 0.111,
-     "Voidwalker melee": 0.077,
-     "Immolate": 0.076
+     "Wand": 0.295,
+     "Bane of Agony": 0.241,
+     "Corruption": 0.19,
+     "Siphon Life": 0.11,
+     "Immolate": 0.087,
+     "Voidwalker melee": 0.076
     }
    },
    {
@@ -4904,20 +5042,20 @@
     ],
     "rule_issues": [],
     "casts_60": {},
-    "core_share": 0.127,
+    "core_share": 0.1417,
     "min_share": 0.0,
-    "weighted": 34.37,
+    "weighted": 34.58,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Wand": 0.269,
-     "Bane of Agony": 0.249,
-     "Corruption": 0.193,
-     "Siphon Life": 0.097,
-     "Voidwalker melee": 0.079,
-     "Searing Pain": 0.063
+     "Bane of Agony": 0.238,
+     "Wand": 0.237,
+     "Corruption": 0.184,
+     "Siphon Life": 0.091,
+     "Searing Pain": 0.088,
+     "Voidwalker melee": 0.075
     }
    },
    {
@@ -4934,20 +5072,20 @@
     ],
     "rule_issues": [],
     "casts_60": {},
-    "core_share": 0.1274,
+    "core_share": 0.1408,
     "min_share": 0.0,
-    "weighted": 34.78,
+    "weighted": 35.12,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Wand": 0.264,
-     "Bane of Agony": 0.252,
-     "Corruption": 0.193,
-     "Siphon Life": 0.098,
-     "Voidwalker melee": 0.079,
-     "Searing Pain": 0.063
+     "Bane of Agony": 0.239,
+     "Wand": 0.238,
+     "Corruption": 0.185,
+     "Siphon Life": 0.092,
+     "Searing Pain": 0.087,
+     "Voidwalker melee": 0.075
     }
    },
    {
@@ -4970,20 +5108,20 @@
     ],
     "rule_issues": [],
     "casts_60": {},
-    "core_share": 0.6017,
+    "core_share": 0.6006,
     "min_share": 0.6,
-    "weighted": 35.38,
+    "weighted": 35.04,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Conflagrate": 0.218,
-     "Wand": 0.214,
+     "Conflagrate": 0.217,
+     "Wand": 0.215,
      "Immolate": 0.182,
-     "Bane of Agony": 0.156,
-     "Shadowburn": 0.105,
-     "Shadow Bolt": 0.061
+     "Bane of Agony": 0.155,
+     "Shadowburn": 0.106,
+     "Shadow Bolt": 0.06
     }
    },
    {
@@ -5006,26 +5144,26 @@
     ],
     "rule_issues": [],
     "casts_60": {},
-    "core_share": 0.3276,
+    "core_share": 0.3328,
     "min_share": 0.6,
-    "weighted": 39.69,
+    "weighted": 40.5,
     "verdict": "FAIL: core share 33% < 60%",
     "ok": false,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Wand": 0.383,
-     "Immolate": 0.257,
+     "Wand": 0.379,
+     "Immolate": 0.247,
      "Bane of Agony": 0.232,
      "Voidwalker melee": 0.083,
-     "Shadow Bolt": 0.043,
+     "Shadow Bolt": 0.058,
      "Death Coil": 0.001
     }
    },
    {
     "spec": "Hybrid Affliction/Demonology",
     "name": "Affliction-Demonology",
-    "build": "opt-affliction-leveling-leveling-st",
+    "build": "affliction-demonology-open-leveling",
     "split": "27/24/0",
     "rotation": "demonology-leveling",
     "rules": "tuned",
@@ -5043,67 +5181,28 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Corruption": 1.28
+     "Corruption": 1.19
     },
-    "core_share": 0.6438,
+    "core_share": 0.6641,
     "min_share": 0.5,
-    "weighted": 34.65,
+    "weighted": 34.2,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Wand": 0.268,
-     "Bane of Agony": 0.261,
-     "Corruption": 0.203,
-     "Siphon Life": 0.104,
-     "Immolate": 0.088,
-     "Voidwalker melee": 0.076
+     "Bane of Agony": 0.242,
+     "Wand": 0.23,
+     "Corruption": 0.189,
+     "Siphon Life": 0.092,
+     "Searing Pain": 0.087,
+     "Voidwalker melee": 0.072
     }
    },
    {
     "spec": "Hybrid Affliction/Demonology",
     "name": "Affliction-Demonology",
-    "build": "leveling-affliction",
-    "split": "23/26/2",
-    "rotation": "demonology-leveling",
-    "rules": "tuned",
-    "kind": "slot",
-    "required": [
-     "Corruption"
-    ],
-    "core": [
-     "Corruption",
-     "Bane of Agony",
-     "Siphon Life",
-     "Drain Life",
-     "Wrack",
-     "pet"
-    ],
-    "rule_issues": [],
-    "casts_60": {
-     "Corruption": 1.33
-    },
-    "core_share": 0.6358,
-    "min_share": 0.5,
-    "weighted": 35.06,
-    "verdict": "OK",
-    "ok": true,
-    "missing_talents": [],
-    "uncast": [],
-    "top_shares": {
-     "Wand": 0.278,
-     "Bane of Agony": 0.256,
-     "Corruption": 0.196,
-     "Siphon Life": 0.105,
-     "Immolate": 0.086,
-     "Voidwalker melee": 0.078
-    }
-   },
-   {
-    "spec": "Hybrid Affliction/Demonology",
-    "name": "Affliction-Demonology",
-    "build": "affliction-demonology-open-leveling",
+    "build": "opt-affliction-leveling-leveling-st",
     "split": "27/24/0",
     "rotation": "demonology-leveling",
     "rules": "tuned",
@@ -5121,22 +5220,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Corruption": 1.24
+     "Corruption": 1.2
     },
-    "core_share": 0.6717,
+    "core_share": 0.6266,
     "min_share": 0.5,
-    "weighted": 33.94,
+    "weighted": 35.09,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
      "Wand": 0.264,
-     "Bane of Agony": 0.251,
-     "Corruption": 0.196,
-     "Siphon Life": 0.098,
-     "Voidwalker melee": 0.075,
-     "Searing Pain": 0.063
+     "Bane of Agony": 0.257,
+     "Corruption": 0.193,
+     "Immolate": 0.109,
+     "Siphon Life": 0.103,
+     "Voidwalker melee": 0.074
     }
    },
    {
@@ -5160,22 +5259,61 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Corruption": 1.25
+     "Corruption": 1.2
     },
-    "core_share": 0.638,
+    "core_share": 0.6263,
     "min_share": 0.5,
-    "weighted": 34.81,
+    "weighted": 35.38,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Wand": 0.267,
-     "Bane of Agony": 0.261,
+     "Wand": 0.262,
+     "Bane of Agony": 0.257,
+     "Corruption": 0.192,
+     "Immolate": 0.112,
+     "Siphon Life": 0.103,
+     "Voidwalker melee": 0.074
+    }
+   },
+   {
+    "spec": "Hybrid Affliction/Demonology",
+    "name": "Affliction-Demonology",
+    "build": "leveling-affliction",
+    "split": "23/26/2",
+    "rotation": "demonology-leveling",
+    "rules": "tuned",
+    "kind": "slot",
+    "required": [
+     "Corruption"
+    ],
+    "core": [
+     "Corruption",
+     "Bane of Agony",
+     "Siphon Life",
+     "Drain Life",
+     "Wrack",
+     "pet"
+    ],
+    "rule_issues": [],
+    "casts_60": {
+     "Corruption": 1.36
+    },
+    "core_share": 0.6297,
+    "min_share": 0.5,
+    "weighted": 35.68,
+    "verdict": "OK",
+    "ok": true,
+    "missing_talents": [],
+    "uncast": [],
+    "top_shares": {
+     "Wand": 0.272,
+     "Bane of Agony": 0.253,
      "Corruption": 0.197,
-     "Siphon Life": 0.104,
-     "Immolate": 0.095,
-     "Voidwalker melee": 0.076
+     "Siphon Life": 0.102,
+     "Immolate": 0.098,
+     "Voidwalker melee": 0.077
     }
    },
    {
@@ -5199,22 +5337,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Corruption": 1.35
+     "Corruption": 1.28
     },
-    "core_share": 0.6288,
+    "core_share": 0.6163,
     "min_share": 0.5,
-    "weighted": 35.53,
+    "weighted": 36.06,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Wand": 0.294,
-     "Bane of Agony": 0.239,
-     "Corruption": 0.202,
-     "Siphon Life": 0.108,
-     "Voidwalker melee": 0.08,
-     "Immolate": 0.076
+     "Wand": 0.29,
+     "Bane of Agony": 0.236,
+     "Corruption": 0.195,
+     "Siphon Life": 0.106,
+     "Immolate": 0.093,
+     "Voidwalker melee": 0.078
     }
    }
   ],
@@ -5245,21 +5383,21 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Mortal Strike": 2.37
+     "Mortal Strike": 2.46
     },
-    "core_share": 0.9863,
+    "core_share": 0.9875,
     "min_share": 0.8,
-    "weighted": 24.05,
+    "weighted": 24.1,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.319,
-     "Mortal Strike": 0.208,
-     "Execute": 0.164,
-     "Overpower": 0.149,
-     "Slam": 0.054,
+     "Melee": 0.317,
+     "Mortal Strike": 0.221,
+     "Execute": 0.156,
+     "Overpower": 0.146,
+     "Slam": 0.056,
      "Rend": 0.047
     }
    },
@@ -5289,22 +5427,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Mortal Strike": 2.57
+     "Mortal Strike": 2.55
     },
-    "core_share": 0.9866,
+    "core_share": 0.986,
     "min_share": 0.8,
-    "weighted": 24.66,
+    "weighted": 24.68,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.335,
-     "Mortal Strike": 0.215,
-     "Execute": 0.145,
-     "Overpower": 0.142,
-     "Rend": 0.052,
-     "Slam": 0.051
+     "Melee": 0.328,
+     "Mortal Strike": 0.216,
+     "Overpower": 0.154,
+     "Execute": 0.137,
+     "Slam": 0.051,
+     "Rend": 0.051
     }
    },
    {
@@ -5333,22 +5471,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Mortal Strike": 2.4
+     "Mortal Strike": 2.41
     },
-    "core_share": 0.986,
+    "core_share": 0.9862,
     "min_share": 0.8,
-    "weighted": 24.7,
+    "weighted": 24.65,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.345,
-     "Mortal Strike": 0.218,
-     "Execute": 0.15,
-     "Overpower": 0.141,
+     "Melee": 0.339,
+     "Mortal Strike": 0.217,
+     "Overpower": 0.148,
+     "Execute": 0.144,
      "Rend": 0.05,
-     "Slam": 0.049
+     "Slam": 0.05
     }
    },
    {
@@ -5373,22 +5511,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Bloodthirst": 2.76
+     "Bloodthirst": 2.79
     },
-    "core_share": 0.8564,
+    "core_share": 0.8536,
     "min_share": 0.8,
-    "weighted": 24.35,
+    "weighted": 24.37,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee (off-hand)": 0.18,
-     "Melee": 0.176,
-     "Bloodthirst": 0.174,
-     "Execute": 0.162,
-     "Heroic Strike": 0.149,
-     "Overpower": 0.067
+     "Melee (off-hand)": 0.177,
+     "Bloodthirst": 0.175,
+     "Melee": 0.173,
+     "Execute": 0.159,
+     "Heroic Strike": 0.156,
+     "Overpower": 0.07
     }
    },
    {
@@ -5413,22 +5551,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Bloodthirst": 2.95
+     "Bloodthirst": 2.94
     },
-    "core_share": 0.8796,
+    "core_share": 0.8809,
     "min_share": 0.8,
-    "weighted": 25.32,
+    "weighted": 25.23,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.228,
-     "Melee (off-hand)": 0.194,
-     "Bloodthirst": 0.193,
-     "Execute": 0.164,
-     "Heroic Strike": 0.087,
-     "Rend": 0.069
+     "Melee": 0.222,
+     "Melee (off-hand)": 0.197,
+     "Bloodthirst": 0.189,
+     "Execute": 0.161,
+     "Heroic Strike": 0.098,
+     "Rend": 0.07
     }
    },
    {
@@ -5455,20 +5593,20 @@
     "casts_60": {
      "Bloodthirst": 3.07
     },
-    "core_share": 0.8943,
+    "core_share": 0.8964,
     "min_share": 0.8,
-    "weighted": 25.37,
+    "weighted": 25.36,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.224,
-     "Bloodthirst": 0.204,
-     "Melee (off-hand)": 0.196,
-     "Execute": 0.165,
-     "Heroic Strike": 0.105,
-     "Rend": 0.051
+     "Melee": 0.222,
+     "Bloodthirst": 0.198,
+     "Melee (off-hand)": 0.198,
+     "Execute": 0.169,
+     "Heroic Strike": 0.108,
+     "Rend": 0.052
     }
    },
    {
@@ -5493,21 +5631,21 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Bloodthirst": 2.54
+     "Bloodthirst": 2.57
     },
-    "core_share": 0.8074,
+    "core_share": 0.8102,
     "min_share": 0.8,
-    "weighted": 26.22,
+    "weighted": 26.03,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Melee": 0.268,
-     "Bloodthirst": 0.164,
+     "Melee": 0.269,
+     "Bloodthirst": 0.168,
      "Execute": 0.158,
-     "Melee (off-hand)": 0.148,
-     "Overpower": 0.084,
+     "Melee (off-hand)": 0.147,
+     "Overpower": 0.081,
      "Rend": 0.073
     }
    },
@@ -5531,22 +5669,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Shield Slam": 3.42
+     "Shield Slam": 3.38
     },
-    "core_share": 0.9126,
+    "core_share": 0.9107,
     "min_share": 0.7,
-    "weighted": 25.96,
+    "weighted": 25.8,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Shield Slam": 0.369,
-     "Melee": 0.252,
-     "Revenge": 0.241,
+     "Shield Slam": 0.365,
+     "Melee": 0.248,
+     "Revenge": 0.245,
      "Rend": 0.071,
      "Heroic Strike": 0.052,
-     "Deep Wounds": 0.009
+     "Deep Wounds": 0.01
     }
    },
    {
@@ -5569,22 +5707,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Shield Slam": 3.46
+     "Shield Slam": 3.45
     },
-    "core_share": 0.9365,
+    "core_share": 0.933,
     "min_share": 0.7,
-    "weighted": 25.03,
+    "weighted": 25.04,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Shield Slam": 0.375,
-     "Revenge": 0.257,
-     "Melee": 0.23,
-     "Heroic Strike": 0.074,
+     "Shield Slam": 0.371,
+     "Revenge": 0.255,
+     "Melee": 0.229,
+     "Heroic Strike": 0.078,
      "Rend": 0.058,
-     "Victory Rush": 0.005
+     "Victory Rush": 0.008
     }
    }
   ]

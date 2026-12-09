@@ -2,7 +2,7 @@
 
 [Hunter](../README.md) > [Raid (group)](README.md) > Marksmanship
 
-> **This page's build changed on 2026-12-08: the Lone Wolf build, the pick before, now does 966 against this build's 993. Blizzard's class tuning of 2026-12-04 lowered Lone Wolf (20% to 15%), Arcane Shot (30% less), Hunter's Mark (143 to 90) and Trueshot Aura (100 to 90), and the build with a pet lost less. The Lone Wolf build is under Other builds.**
+> **This page's build changed on 2026-12-08: the Lone Wolf build, the pick before, now does 966 against this build's 993. Blizzard's class tuning of 2026-12-04 lowered Lone Wolf (20% to 15%), Arcane Shot (30% less), Hunter's Mark (143 to 90) and Trueshot Aura (100 to 90), and the build with a pet lost less. The Lone Wolf build is under Other setups, just below.**
 
 **✅ Recommended** for raid (the best hunter spec here, or within 3% of it).
 
@@ -32,14 +32,14 @@ Between these, **Auto Shot** keeps firing on its own.
 **Advanced: your cooldowns and extras.** Once the list above feels easy, add these:
 
 - **Rapid Fire**: a cooldown, use it at the start of the fight and again whenever it is ready (about 1 time a fight)
-- **Track Beasts**: about 1 time a fight
-- Use your trinkets and a potion together with your big cooldowns.
+- **Track Beasts**: turn it on before the pull, for the boss's creature type; it stays on
+- Use your trinkets together with your big cooldowns; your potion is a mana potion, for when your mana runs low.
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
 ## Why this rotation
 
-Marksmanship raids with a cat out since 2026-12-08: keep **Hunter's Mark** and **Serpent Sting** on the boss, then fire **Arcane Shot**, **Aimed Shot** and **Sniper Shot**, in that order, whenever one is ready, while the cat claws the boss. Blizzard's class tuning of 2026-12-04 lowered Lone Wolf from 20% to 15%, and with a pet the build now does 993 DPS in a full raid against the Lone Wolf build's 966. In a 3-minute raid fight: **Arcane Shot** 38 casts, **Aimed Shot** 20, **Serpent Sting** 12, **Sniper Shot** 10, **Rapid Fire** 1; **Auto Shot** 36% of the damage, **Arcane Shot** 14%, **Aimed Shot** 14%, **Serpent Sting** 12%, the cat 14% (its swings 9%, Claw 4%), **Sniper Shot** 8%.
+Marksmanship raids with a cat out since 2026-12-08: keep **Hunter's Mark** and **Serpent Sting** on the boss, then fire **Arcane Shot**, **Aimed Shot** and **Sniper Shot**, in that order, whenever one is ready, while the cat claws the boss. Blizzard's class tuning of 2026-12-04 lowered Lone Wolf from 20% to 15%, and with a pet the build now does 993 DPS in a full raid against the Lone Wolf build's 966. In a 3-minute raid fight: **Arcane Shot** 38 casts, **Aimed Shot** 20, **Serpent Sting** 12, **Sniper Shot** 10, **Rapid Fire** 1; **Auto Shot** 36% of the damage, **Arcane Shot** 14%, **Aimed Shot** 14%, **Serpent Sting** 12%, the cat 13.5% (its swings 9.5%, Claw 3.7%, Bite 0.3%), **Sniper Shot** 8%.
 
 **Why it works**
 
@@ -57,7 +57,7 @@ Marksmanship raids with a cat out since 2026-12-08: keep **Hunter's Mark** and *
 - Moving: **Auto Shot**, **Aimed Shot** and **Sniper Shot** need you to stand still; **Arcane Shot** and **Serpent Sting** are instant. Do not start a 4-second **Sniper Shot** when you must move soon; move right after an **Auto Shot** goes off.
 - Before the pull, turn on the Track for the boss's creature type (**Track Beasts**, Demons, Dragonkin, Elementals, Giants, Humanoids or Undead) and leave it on: **Improved Tracking** adds 5% only while it is up. Against a Mechanical boss no Track counts. The page's numbers are against a Beast, with **Track Beasts** up from the pull.
 - **Rapid Killing**'s other half (a kill makes your next Shot within 20 seconds hit harder) never happens on a boss; on trash, let the next pull's first **Aimed Shot** spend it.
-- Keep the cat alive and on the boss: its 14% of the damage is lost while it is dead or out of reach, and a dead pet's resurrection costs you casts.
+- Keep the cat alive and on the boss: its 13.5% of the damage is lost while it is dead or out of reach, and a dead pet's resurrection costs you casts.
 - Ranks: the list casts the trainer's top ranks, **Serpent Sting** rank 8 and **Aspect of the Hawk** rank 6 (ranks 9 and 7 are class books, not in Forever on the evidence there is).
 
 **When to change it**
@@ -182,7 +182,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
 | Legs | [Outrider's Chain Leggings](https://www.wowhead.com/forever/item=22673) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
 | Feet | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967) | Kirtonos the Herald, Scholomance, about 18% a run | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
-| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Stormpike Guard, Exalted), sold by Grunnda Wolfheart | - |
+| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Frostwolf Clan, Exalted), sold by Grunnda Wolfheart | - |
 | Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Trinket | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) | quest: For The Horde! | - |
 | Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |
@@ -192,7 +192,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 *Hit: ranged 8% (cap 8%).*
 *Currency: 75 Tarnished Undermine Reals.*
 
-**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.2% DPS on the same fights): Ranged/relic: [Premier High Warlord's Recurve](https://www.wowhead.com/forever/item=272594) (Horde; Alliance: [Premier Grand Marshal's Bullseye](https://www.wowhead.com/forever/item=272841)) in place of [Eaglehorn Long Bow](https://www.wowhead.com/forever/item=13023).
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.2% DPS on the same fights): Ranged/relic: [Premier High Warlord's Recurve](https://www.wowhead.com/forever/item=272594) (Horde only; Alliance: [Premier Grand Marshal's Bullseye](https://www.wowhead.com/forever/item=272841)) in place of [Eaglehorn Long Bow](https://www.wowhead.com/forever/item=13023).
 
 **True Pre-BiS without PvP rewards** (the set most players can wear now):
 
@@ -222,7 +222,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 #### True BiS
 
-*everything obtainable: True Pre-BiS plus raid content open now (today only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, open on 2026-12-09); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 62.6.
+*everything obtainable: True Pre-BiS plus raid content open when these lists were made (only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, opened on 2026-12-09, after the lists); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 62.6.
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -263,12 +263,12 @@ This set also differs from True Pre-BiS outside the raid slots, in Wrist (Forest
 | Shoulders | [Darkspear Pauldrons](https://www.wowhead.com/forever/item=272105) **PvP** | battleground (Darkspear Raiders, Exalted), Darkspear Raiders reputation | - |
 | Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
 | Chest | [Dawn Armor](https://www.wowhead.com/forever/item=252483) | crafted, Leatherworking | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
-| Wrist | [Forest Stalker's Bracers](https://www.wowhead.com/forever/item=19587) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Kelm Hargunth | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
+| Wrist | [Forest Stalker's Bracers](https://www.wowhead.com/forever/item=19587) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
 | Hands | [Wildstalker's Gauntlets](https://www.wowhead.com/forever/item=273901) *(a raid reward, from 2026-12-09; otherwise [Mourning Handguards](https://www.wowhead.com/forever/item=279257), about 0.3% less)* | a raid of 2026-12-09, Leatherworking | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
 | Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
 | Legs | [Outrider's Chain Leggings](https://www.wowhead.com/forever/item=22673) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
 | Feet | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967) | Kirtonos the Herald, Scholomance, about 18% a run | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
-| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Stormpike Guard, Exalted), sold by Grunnda Wolfheart | - |
+| Finger | [Don Julio's Band](https://www.wowhead.com/forever/item=19325) **PvP** | battleground (Frostwolf Clan, Exalted), sold by Grunnda Wolfheart | - |
 | Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Trinket | [Blackhand's Breadth](https://www.wowhead.com/forever/item=13965) | quest: For The Horde! | - |
 | Trinket | [Heart of Wyrmthalak](https://www.wowhead.com/forever/item=22321) | Overlord Wyrmthalak, Blackrock Spire, about 15% a run | - |
@@ -278,7 +278,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Wrist (Forest
 *Hit: ranged 8% (cap 8%).*
 *Currency: 75 Tarnished Undermine Reals.*
 
-**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.2% DPS on the same fights): Ranged/relic: [Premier High Warlord's Recurve](https://www.wowhead.com/forever/item=272594) (Horde; Alliance: [Premier Grand Marshal's Bullseye](https://www.wowhead.com/forever/item=272841)) in place of [Eaglehorn Long Bow](https://www.wowhead.com/forever/item=13023).
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.2% DPS on the same fights): Ranged/relic: [Premier High Warlord's Recurve](https://www.wowhead.com/forever/item=272594) (Horde only; Alliance: [Premier Grand Marshal's Bullseye](https://www.wowhead.com/forever/item=272841)) in place of [Eaglehorn Long Bow](https://www.wowhead.com/forever/item=13023).
 
 **True BiS without PvP rewards** (the set most players can wear now):
 
@@ -294,7 +294,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Sh
 | Wrist | [Beastmaster's Bindings](https://www.wowhead.com/forever/item=226885) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
 | Hands | [Wildstalker's Gauntlets](https://www.wowhead.com/forever/item=273901) *(a raid reward, from 2026-12-09; otherwise [Mourning Handguards](https://www.wowhead.com/forever/item=279257), about 0.3% less)* | a raid of 2026-12-09, Leatherworking | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
 | Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
-| Legs | [Plaguehound Leggings](https://www.wowhead.com/forever/item=18736) *(otherwise [Sentinel's Chain Leggings](https://www.wowhead.com/forever/item=22748), about as good)* | world drop: the auction house, about 200 gold | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
+| Legs | [Plaguehound Leggings](https://www.wowhead.com/forever/item=18736) *(otherwise [Infernal Trickster Leggings](https://www.wowhead.com/forever/item=17754), about 1.9% less)* | world drop: the auction house, about 200 gold | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
 | Feet | [Windreaver Greaves](https://www.wowhead.com/forever/item=13967) | Kirtonos the Herald, Scholomance, about 18% a run | [Enchant Boots - Greater Agility](https://www.wowhead.com/forever/item=16245) |
 | Finger | [Cutthroat's Signet](https://www.wowhead.com/forever/item=272408) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Finger | [Tarnished Elven Ring](https://www.wowhead.com/forever/item=18500) | the Gordok Tribute chest, Dire Maul North (a tribute run), about 33% | - |
@@ -327,7 +327,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Sh
 - [Marksmanship with Beast Mastery support](../research/raid/builds/bm-mm-full-buffs-raid.md) (21/30/0, 892 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/53200005050001-005155000150305--12)
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*
 
-*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a neutral target type (bonuses against a creature type are not counted); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
+*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
 

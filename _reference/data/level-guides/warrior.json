@@ -96,7 +96,7 @@
     {
      "from": 25,
      "title": "Spearing Strike",
-     "change": "**Spearing Strike** (talent): an instant strike for 40% weapon damage, 15 rage, on a 20-second cooldown. It takes spare rage before **Heroic Strike**.",
+     "change": "**Spearing Strike** (talent): an instant strike for 75% weapon damage, 15 rage, on a 20-second cooldown. It takes spare rage before **Heroic Strike**.",
      "press": [
       "**Bloodrage** while you are above 45% of your health, then **Charge** in. Open with **Victory Rush** when it is up and you are below 90% of your health.",
       "Keep **Battle Shout** up.",
@@ -143,7 +143,7 @@
      ],
      "notes": [
       "From 40 **Mortal Strike** takes the rage: the fight lab casts **Spearing Strike** under once in five kills and **Heroic Strike** never. **Heroic Strike** moves to C for rage you cannot spend otherwise (keep 15 back for **Overpower**); **Spearing Strike** leaves your bar.",
-      "The remaining points go to Fury: **Cruelty** (41-45) for critical hits, **Unbridled Wrath** (47-50) and **Enrage** (52-56) for rage and damage.",
+      "The remaining points go to Fury: **Cruelty** (41-45) for critical hits, **Unbridled Wrath** (47-51) and **Enrage** (52-56) for rage and damage.",
       "Two or more mobs: **Sweeping Strikes**, then **Thunder Clap** and **Cleave**."
      ]
     }

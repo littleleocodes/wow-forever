@@ -215,9 +215,13 @@ def _clause(c, spell, ok):
             return None                     # a rogue's "Use Ambush Opener"): dropped like the swing timers it stands for
         return ("named", m.group(2))
     m = re.match(r"time until (.+?) is ready > 0s?$", c)
+    if m and m.group(1) in LACKING:
+        return ("true", None)
     if m:
         return ("when", f"{m.group(1)} is on cooldown")
     m = re.fullmatch(r"(not )?(.+?) is ready", c)   # (2026-11-21, B10: Subtlety's Preparation, once Vanish is on cooldown)
+    if m and m.group(2) != spell and m.group(2) in LACKING:
+        return ("true", None) if m.group(1) else ("false", None)
     if m and m.group(2) != spell:
         return ("when", f"{m.group(2)} is on cooldown" if m.group(1) else f"{m.group(2)} is ready")
     m = re.fullmatch(r"(not )?(.+?) is being cast", c)
@@ -368,7 +372,9 @@ def _cond_parts(cond):
     return _split_top(cond, " and ")
 
 
-LINE = re.compile(r"^(?:[Ii]f (.+): )?((?:cast|channel|keep|use|strict sequence|sequence)\b.*)$", re.I)
+# the condition ends at the FIRST ": " before an action (2026-12-09, the Delegator's page read A2: greedy, it ran on through a named
+# sequence's own colon, "sequence 'HHA': cast Summon Hawk; ...", and the Beast Mastery list lost its hawks and Arcane Shot)
+LINE = re.compile(r"^(?:[Ii]f (.+?): )?((?:cast|channel|keep|use|strict sequence|sequence)\b.*)$", re.I)
 
 
 # abilities that only light up after something happens: said so when the rotation line has no condition of its own
@@ -396,6 +402,10 @@ CONST_NAMED = {}
 # buffs of gear (an enchant, an item) that the page's gear set does not have: a line that needs one never fires there (render_modes sets
 # it per page; 2026-11-21, A5: the Demonology list's Shadow Bolt on Revelation, an enchant the simulated weapon lacks)
 GEAR_MISSING = set()
+# the class's talent abilities the page's build does not take (render_modes sets it per page; 2026-12-09, the Delegator's page read A6:
+# Subtlety's Preparation read "when ... Cold Blood is on cooldown and Blade Flurry is on cooldown", talents neither build has: a spell
+# the build lacks is never ready, so a "not ready" clause on it always holds and is not worded)
+LACKING = set()
 FLOOR = [None]   # (spell, seconds) when the line just parsed is an always-ready spell cast while more than that many seconds are left
 
 
@@ -439,7 +449,18 @@ def _parse(cls, t):
     if "every other cooldown" in act:
         return None
     if act.lower().startswith(("strict sequence", "sequence")):
-        sp = [x.strip() for x in re.findall(r"cast ([^;]+)", act) if x.strip() in ok and x.strip() not in RACIAL]
+        sp = [re.sub(r" \(rank \d+\)$", "", x.strip()) for x in re.findall(r"cast ([^;]+)", act)]
+        sp = [x for x in sp if x in ok and x not in RACIAL]
+        if act.lower().startswith("sequence") and len(sp) >= 2:   # a plain sequence: its casts in turn, each when it is ready, then
+            runs = []                                             # from the start (the official hunter lists' hawk, hawk, Arcane Shot)
+            for x in sp:
+                if runs and runs[-1][0] == x:
+                    runs[-1][1] += 1
+                else:
+                    runs.append([x, 1])
+            parts = [f"**{x}**" + {1: "", 2: " twice"}.get(n, f" {n} times") for x, n in runs]
+            return (list(dict.fromkeys(sp)), ", ".join(parts[:-1]) + ", then " + parts[-1]
+                    + ", in turn, each as it is ready; then from the start again", swing)
         return (sp, f"**{sp[0]}**, then straight away **{sp[1]}**", swing) if len(sp) >= 2 else None
     km = re.match(r"^[Kk]eep (.+?) on up to", act)
     if km:
@@ -749,6 +770,8 @@ def advanced(cls, casts, shown, window=None):
         times = f"about {round(n)} time{'s' if round(n) != 1 else ''} a fight"
         if sp in ADV_TEXT:
             out.append(f"**{sp}**: {ADV_TEXT[sp]}")
+        elif sp.startswith("Track ") and n < 2:   # a tracking is turned on once, not a cooldown (2026-12-09, the Delegator's read G35)
+            out.append(f"**{sp}**: turn it on before the pull, for the boss's creature type; it stays on")
         elif sp in EMERGENCY:
             out.append(f"**{sp}**: {EMERGENCY[sp]}")
         elif is_self(sp):   # an aura, a seal or a form is no cooldown (2026-11-08 full page read S1: "Retribution Aura: a cooldown")

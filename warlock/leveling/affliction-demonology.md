@@ -12,7 +12,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60); it beat the hand-made build (Leveling — Affliction DoTs with a Voidwalker), which stays below as the alternative. A model of the beta, to check at launch.
 
-*Signature spells (**Corruption**): not checked for this build in its rotation yet (fightlab/signature_audit.py).*
+**Signature spells:** 66% of the damage at level 60 in the fight lab comes from the spec's core spells (Corruption, Bane of Agony, Siphon Life, your pet; this build never casts Drain Life, Wrack) (the spec's rule: at least 50%; **Corruption** cast at level 60).
 
 ## How to play
 
@@ -34,16 +34,16 @@ The 27/24/0 split plays the Demonology list: the Voidwalker holds the mob, **Ban
 
 **Why it works**
 
-- Send the Voidwalker in first: its **Torment** holds the mob while you stand at range. **Suppression** (levels 36, 41-43 and 57) gives 5% hit and cuts your threat by 20%, so the Voidwalker keeps the mob. **Amplify Curse** (level 44) goes on whenever it is ready (3-minute cooldown): it makes that fight's **Bane of Agony** 50% stronger.
+- Send the Voidwalker in first: its **Torment** holds the mob while you stand at range. **Suppression** (levels 36, 41-43 and 57: 5% hit, 20% less threat) is there for the tier points before **Improved Bane of Agony**: in this build the fight lab measures it at nothing, since the Voidwalker keeps the mob anyway. **Amplify Curse** (level 44) goes on whenever it is ready (3-minute cooldown): it makes that fight's **Bane of Agony** 50% stronger.
 - **Bane of Agony** and **Corruption** on every mob above about a third of its health (**Corruption** only above 35%, the tuned rule of 2026-11-06, about 1% faster per kill), **Siphon Life** from level 54. **Searing Pain** from 27 whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 15% of your mana. **Immolate** only while you have more than half your mana.
 - The wand is your filler: **Shadow Bolt** waits for 80% mana, which the dots leave you on some pulls before level 30 and almost never after, and the fight lab needs almost no drinking.
-- The Demonology points come first because the Voidwalker does much of the damage early: **Unholy Power** (10-14) adds 10% to its damage, **Demonic Energies** (15 and 19) heals it for 15% of your spell damage, **Improved Voidwalker** (16-18) makes its **Torment** and **Consume Shadows** 30% stronger, **Fel Vitality** (20 and 23-24) gives it 15% more health and mana (and you 15% more mana), **Demonic Embrace** (21-22 and 26) adds 9% to your Stamina, **Demonic Brand** (27-29) adds 65 to 68 damage to its next 6 attacks after each **Searing Pain**, **Soul Link** (30) moves 30% of your damage taken to it and adds 3% damage for both, and **Demonic Knowledge** (31-33) adds spell damage while it is out. Taken in this order the same 27/24 split levels 1.7% faster per kill than with the Affliction points first (the fight lab, levels 20-60, client 1.60.1.71139, 2026-12-04).
+- The Demonology points come first because the Voidwalker does much of the damage early: **Unholy Power** (10-14) adds 10% to its damage, **Demonic Energies** (15 and 19) heals it for 15% of your spell damage, **Improved Voidwalker** (16-18) makes its **Torment** and **Consume Shadows** 30% stronger, **Fel Vitality** (20 and 23-24) gives it 15% more health and mana (and you 15% more mana), **Demonic Embrace** (21-22 and 26) adds 9% to your Stamina, **Demonic Brand** (27-29) adds 65 to 68 damage to its next 6 attacks after each **Searing Pain**, **Soul Link** (30) moves 30% of your damage taken to it and adds 3% damage for both, and **Demonic Knowledge** (31-33) adds spell damage while it is out. Taken in this order the same 27/24 split levels 1.7% faster per kill than with the Affliction points first (the fight lab, levels 20-60, client 1.60.1.71139, 2026-12-04; not repeated on client 1.60.1.71309).
 - The Affliction points then make the dots hit harder: **Improved Life Tap** (34-35) adds 20% to each **Life Tap**, **Improved Corruption** (37-40 and 47) makes **Corruption** instant from 47, **Improved Bane of Agony** (45-46) adds 10% to the bane, **Pandemic** (48, 52 and 55) and **Malevolence** (49-51, 53 and 56) make your dots crit more often and harder, and **Shadow Mastery** (59-60) adds 4% to your Shadow damage.
 - **Drain Life** below 60% health, and in place of the wand below 85%. **Life Tap** in a fight only when you are short of mana and above 60% health; between fights tap back to about 70% mana and eat only below 55% health. Whenever you sit down to drink or eat, do both while the other bar is not full: it costs no extra time (the tuned rules of 2026-11-17).
 
 **Caveats**
 
-- This build has no Improved Health Funnel, so the in-fight **Health Funnel** line does not apply: heal the Voidwalker between fights. **Demonic Sacrifice** (25) is only the step to **Soul Link**: never sacrifice your tank. **Grim Reach** (58) only adds range.
+- This build has no Improved Health Funnel: heal the Voidwalker between fights (**Consume Shadows** or **Health Funnel**), not in a fight. **Soul Fire** (48) as a filler was worth about 0.7% per kill in the fight lab (tried at 50), but each cast costs a Soul Shard, which the lab gives free, so the rotation leaves it out. **Demonic Sacrifice** (25) is only the step to **Soul Link**: never sacrifice your tank. **Grim Reach** (58) only adds range.
 - When a mob reaches you: **Death Coil** (level 42) if you are below about 60% health (it heals you for its damage), otherwise **Fear** it and **Drain Life** while it runs, until the Voidwalker's **Torment** takes it back.
 
 **When to change it**
@@ -84,7 +84,7 @@ One point per level from 10, in this order:
 | 54 | Siphon Life (Affliction) | 1 |
 | 55 | Pandemic (Affliction) | 1 |
 | 56 | Malevolence (Affliction) | 1 |
-| 57 | Suppression (Affliction) (tier point: needed to reach Improved Bane of Agony) | 1 |
+| 57 | Suppression (Affliction) (no effect in the fight lab; taken after the talent it opened, because no legal talent that helps was left) | 1 |
 | 58 | Grim Reach (Affliction) | 1 |
 | 59-60 | Shadow Mastery (Affliction) | 2 |
 

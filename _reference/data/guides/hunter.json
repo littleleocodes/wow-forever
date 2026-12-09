@@ -4,10 +4,10 @@
  "guides": {
   "Beast Mastery": {
    "raid": {
-    "plan": "Beast Mastery in a raid shoots from range with its cat out: keep **Hunter's Mark** and **Serpent Sting** on the boss, spend the cooldown **Summon Hawk** shares with **Arcane Shot** as hawk, hawk, **Arcane Shot**, fire **Aimed Shot** whenever it is ready, and use **Bestial Wrath** and **Rapid Fire** as they come up. This is the official simulator's own rotation with hawks (its turret_hawk file; since 2026-11-20, when it beat ours by 2.1% on this build). In a 3-minute raid fight: **Aimed Shot** 23 casts, **Summon Hawk** 20, **Serpent Sting** 12, **Arcane Shot** 10, **Bestial Wrath** 2, **Rapid Fire** 1; **Auto Shot** 31% of the damage, the cat's and the hawks' swings 30% (one line in the record), **Aimed Shot** 14%, **Serpent Sting** 11%, the cat's Claw 5%, **Arcane Shot** 5%, the hawks' dives 3%.",
+    "plan": "Beast Mastery in a raid shoots from range with its cat out: keep **Hunter's Mark** and **Serpent Sting** on the boss, spend the cooldown **Summon Hawk** shares with **Arcane Shot** as hawk, hawk, **Arcane Shot**, fire **Aimed Shot** whenever it is ready, and use **Bestial Wrath** and **Rapid Fire** as they come up. This is the official simulator's own rotation with hawks (its turret_hawk file; since 2026-11-20, when it beat ours by 2.1% on this build). In a 3-minute raid fight: **Aimed Shot** 23 casts, **Summon Hawk** 20, **Serpent Sting** 12, **Arcane Shot** 10, **Bestial Wrath** 2, **Rapid Fire** 1; **Auto Shot** 34% of the damage, the cat's and the hawks' swings 28% (one line in the record), **Aimed Shot** 13%, **Serpent Sting** 12%, the cat's Claw 6%, **Arcane Shot** 3%, the hawks' dives 2.5%. 964 DPS in a full raid.",
     "why": [
      "**Hunter's Mark** and **Serpent Sting** come first, each cast only when it is missing from the boss: the mark lasts 2 minutes (2 casts a fight), the sting 15 seconds (12 casts, never refreshed early; 20% stronger with **Improved Stings**). The mark and **Aspect of the Hawk** go up before the pull; **Deadly Aspects** needs the aspect: each **Auto Shot** then has a 10% chance to speed your shots by 30% for 12 seconds.",
-     "**Summon Hawk** and **Arcane Shot** share one cooldown, spent in a fixed order: hawk, hawk, **Arcane Shot**, then again (20 hawks and 10 Arcane Shots a fight, a use about every 6 seconds). A hawk dives for 108 plus 5% of your ranged attack power, then attacks for 18 seconds; only 2 can be out, and one every 9 seconds keeps both out nearly all fight. **Unleashed Fury** and **Ferocity** work on the hawks as well as the cat.",
+     "**Summon Hawk** and **Arcane Shot** share one cooldown, spent in a fixed order: hawk, hawk, **Arcane Shot**, then again (20 hawks and 10 Arcane Shots a fight, a use about every 6 seconds). A hawk dives for 81 plus 4% of your ranged attack power (rank 4), then attacks for 18 seconds; only 2 can be out, and one every 9 seconds keeps both out nearly all fight. **Unleashed Fury** and **Ferocity** work on the hawks as well as the cat.",
      "**Aimed Shot** whenever it is ready: a 2-second cast on a 6-second cooldown, 23 casts a fight. **Multi-Shot** shares that cooldown and is switched off for a single target (the rotation's \"Use Multi-Shot\").",
      "From 5 seconds in, the rotation uses every other cooldown as it comes ready: **Bestial Wrath** (+50% pet damage for 18 seconds) about 5 seconds in and 2 minutes later, **Rapid Fire** (40% faster attacks for 15 seconds) once, your on-use trinket (the page's sets carry Blackhand's Breadth) and a Major Frenzy Potion. **Intimidation** has no line: the build takes it only because **Bestial Wrath** requires it.",
      "The cat takes a tenth of your attack power and your crit chance. **Ferocity** (+10% crit), **Frenzy** (30% faster attacks for 8 seconds after each crit), **Unleashed Fury** (+15% damage) and **Bestial Wrath** build on that, and **Focused Fire** adds 2% to you both while it is out. It attacks and uses Claw on its own; keep it on the boss."
@@ -16,19 +16,19 @@
      "Full raid: every raid buff and debuff, the True Pre-BiS list's gear, 3-minute fights. The list has no mana guard: on the simulator's training dummy (your own buffs only), the raid's mana buffs alone (Mana Spring Totem, Mana Tide Totem, Greater Blessing of Wisdom, Judgement of Wisdom) add 18% to this build's damage.",
      "Keep the cat alive with **Mend Pet**: Forever pets take no stat buffs from players, and a dead cat takes **Bestial Wrath** and **Focused Fire** with it. In the simulator a pet keeps the attack power it took from you when called until it is dismissed (its authors' reading of combat logs), so call it after your buffs are up.",
      "The pet and the hawks are the simulator's models, unmeasured at 60: since 2026-11-19 a faster pet's swing hits for less, so its damage a second stays the same (fitted to one level-30 combat log), and the hawks' attacks after the dive, which the game files do not describe, are fitted to combat logs.",
-     "Ranks: the list casts the trainer's top ranks, **Serpent Sting** rank 8 and **Aspect of the Hawk** rank 6 (ranks 9 and 7 are class books, not in Forever on the evidence there is; checked again when the raids open on 2026-12-09). For **Hunter's Mark** the simulator uses rank 3's +98 ranged attack power, as the client data it reads lists rank 4 lower; the beta tooltip (build 70753) reads rank 4 +143. Cast whichever rank your tooltip shows higher.",
+     "Ranks: the list casts the trainer's top ranks, **Serpent Sting** rank 8 and **Aspect of the Hawk** rank 6 (ranks 9 and 7 are class books, not in Forever on the evidence there is; the raids opened on 2026-12-09, after these numbers; their loot is still to be checked for class books). **Hunter's Mark** is rank 4: +90 ranged attack power for every attacker (client 1.60.1.71309; Blizzard's tuning of 2026-12-04 took it from 143).",
      "Moving: **Auto Shot** and **Aimed Shot** stop while you move; **Arcane Shot**, **Serpent Sting** and **Summon Hawk** are instant. Move right after an **Auto Shot** goes off, as the simulator's walk to its spot does (\"Windup close\", \"Just shot\")."
     ],
     "diverge": [
      "Two or more targets close together: **Multi-Shot** in place of **Aimed Shot** (it hits 3 targets). For a pack, **Volley**: a 6-second channel with no cooldown.",
      "In the last few seconds, skip the **Serpent Sting** recast: its damage comes over 15 seconds.",
      "Inside 8 yards your shots and **Auto Shot** stop: step back out. **Summon Hawk** has no minimum range.",
-     "Short on mana: let **Aimed Shot** go first. In this build's full-raid numbers it does about 1,030 damage for 310 mana, **Arcane Shot** 810 for 190, **Serpent Sting** 1,600 for 230."
+     "Short on mana: let **Aimed Shot** go first. In this build's full-raid numbers it does about 990 damage for 310 mana, **Arcane Shot** 600 for 190 (30% less since Blizzard's tuning of 2026-12-04), **Serpent Sting** 1,690 for 230."
     ],
     "rotations": {
-     "bm-raid": "e4559ca39160"
+     "bm-raid": "52160e675a05"
     },
-    "written": "2026-11-21"
+    "written": "2026-12-09"
    },
    "leveling": {
     "plan": "Beast Mastery levels with the cat as the tank: it holds the mob while **Auto Shot**, **Serpent Sting** and **Aimed Shot** kill it from range. The build puts its first 31 points into the pet (**Deadly Aspects** from level 10, **Unleashed Fury** at 20, **Ferocity** at 25, **Bestial Wrath** at 40) and then adds Marksmanship's crit and cheaper shots. Your job is to keep the mob on the pet and to spend mana only where it shortens the fight.",
@@ -45,7 +45,7 @@
      "A mob that turns on you: **Feign Death** sends it back to the pet; while it is on cooldown, **Mongoose Bite** after a dodge, **Raptor Strike** and **Wing Clip** until the pet's Growl takes the mob back.",
      "Several mobs at once: **Multi-Shot** and **Volley** (from level 40; a 6-second channel with no cooldown in Forever) are your area damage.",
      "**Improved Tracking** (levels 57-58, 3 points) adds 1% a point, and only against the creature type you are tracking: switch tracking to what you are killing.",
-     "Buy the new ranks: in the beta client (build 70753) the top ranks are the strongest. **Aspect of the Hawk** rank 7 gives +120 ranged attack power (rank 6 +110), **Hunter's Mark** rank 4 +143 (rank 3 +98) and **Trueshot Aura** rank 5 +100 (rank 4 +75). Cast the highest rank you know; the fight lab does.",
+     "Buy the new ranks: on client 1.60.1.71309 the top ranks are the strongest. **Aspect of the Hawk** rank 6 gives +110 ranged attack power (rank 5 +90; rank 7's +120 comes from a class book, not in Forever on the evidence there is), **Hunter's Mark** rank 4 +90 (rank 3 +60) and **Trueshot Aura** rank 5 +90 (rank 4 +65). Cast the highest rank you know; the fight lab does.",
      "**Auto Shot** keeps firing while you cast **Aimed Shot**, but after you step back it waits until you have stood still for half a second (Blizzard's 16 Oct notes), so don't shuffle between shots."
     ],
     "diverge": [
@@ -57,12 +57,12 @@
      "leveling:mm-raid": "2ed9006ff9b5",
      "leveling:melee-dps": "7d7e11f5a76f"
     },
-    "written": "2026-11-15"
+    "written": "2026-12-09"
    }
   },
   "Marksmanship": {
    "raid": {
-    "plan": "Marksmanship raids with a cat out since 2026-12-08: keep **Hunter's Mark** and **Serpent Sting** on the boss, then fire **Arcane Shot**, **Aimed Shot** and **Sniper Shot**, in that order, whenever one is ready, while the cat claws the boss. Blizzard's class tuning of 2026-12-04 lowered Lone Wolf from 20% to 15%, and with a pet the build now does 993 DPS in a full raid against the Lone Wolf build's 966. In a 3-minute raid fight: **Arcane Shot** 38 casts, **Aimed Shot** 20, **Serpent Sting** 12, **Sniper Shot** 10, **Rapid Fire** 1; **Auto Shot** 36% of the damage, **Arcane Shot** 14%, **Aimed Shot** 14%, **Serpent Sting** 12%, the cat 14% (its swings 9%, Claw 4%), **Sniper Shot** 8%.",
+    "plan": "Marksmanship raids with a cat out since 2026-12-08: keep **Hunter's Mark** and **Serpent Sting** on the boss, then fire **Arcane Shot**, **Aimed Shot** and **Sniper Shot**, in that order, whenever one is ready, while the cat claws the boss. Blizzard's class tuning of 2026-12-04 lowered Lone Wolf from 20% to 15%, and with a pet the build now does 993 DPS in a full raid against the Lone Wolf build's 966. In a 3-minute raid fight: **Arcane Shot** 38 casts, **Aimed Shot** 20, **Serpent Sting** 12, **Sniper Shot** 10, **Rapid Fire** 1; **Auto Shot** 36% of the damage, **Arcane Shot** 14%, **Aimed Shot** 14%, **Serpent Sting** 12%, the cat 13.5% (its swings 9.5%, Claw 3.7%, Bite 0.3%), **Sniper Shot** 8%.",
     "why": [
      "Setup: call your cat and send it at the boss; it attacks on its own (Claw about 85 times a fight). **Focused Fire** adds 2% to all the damage you and your pet deal while the pet is out. Cast **Trueshot Aura** too: in Forever a 30-minute buff (+90 ranged attack power to your party and raid within 45 yards since 2026-12-04), which the simulator applies for you, so it has no line. Pets take no individual buffs in Forever.",
      "The opener: **Hunter's Mark** and **Aspect of the Hawk** before the pull, then **Sniper Shot** started 4 seconds before so it lands as the fight begins. The aspect is what **Deadly Aspects** needs: each **Auto Shot** has a 10% chance to speed your shots by 30% for 12 seconds.",
@@ -77,7 +77,7 @@
      "Moving: **Auto Shot**, **Aimed Shot** and **Sniper Shot** need you to stand still; **Arcane Shot** and **Serpent Sting** are instant. Do not start a 4-second **Sniper Shot** when you must move soon; move right after an **Auto Shot** goes off.",
      "Before the pull, turn on the Track for the boss's creature type (**Track Beasts**, Demons, Dragonkin, Elementals, Giants, Humanoids or Undead) and leave it on: **Improved Tracking** adds 5% only while it is up. Against a Mechanical boss no Track counts. The page's numbers are against a Beast, with **Track Beasts** up from the pull.",
      "**Rapid Killing**'s other half (a kill makes your next Shot within 20 seconds hit harder) never happens on a boss; on trash, let the next pull's first **Aimed Shot** spend it.",
-     "Keep the cat alive and on the boss: its 14% of the damage is lost while it is dead or out of reach, and a dead pet's resurrection costs you casts.",
+     "Keep the cat alive and on the boss: its 13.5% of the damage is lost while it is dead or out of reach, and a dead pet's resurrection costs you casts.",
      "Ranks: the list casts the trainer's top ranks, **Serpent Sting** rank 8 and **Aspect of the Hawk** rank 6 (ranks 9 and 7 are class books, not in Forever on the evidence there is)."
     ],
     "diverge": [
@@ -87,7 +87,7 @@
     ],
     "rotations": {
      "mm-raid": "365288736355",
-     "mm-lonewolf-raid": "cfdd01bf5bf5"
+     "mm-lonewolf-raid": "c7d2c8696a0b"
     },
     "written": "2026-12-09"
    },
@@ -106,7 +106,7 @@
      "**Rapid Killing** also makes your next Shot within 20 seconds of a kill hit 20% harder; the fight lab leaves that half out, so let the next pull's first **Aimed Shot** spend it. Without the bonus the talent measured almost nothing: its points open **Rapid Recuperation**.",
      "**Endurance Training** (47) and **Improved Aspect of the Monkey** (48-49) measured nothing at 60 in the fight lab: they fill tiers. **Ranged Weapon Specialization** (35-38) is 4% more damage with your bow, and **Improved Tracking** (39 and 60) adds 1% a point, only against the creature type you are tracking: switch tracking to what you are killing.",
      "A mob that turns on you while it still has more than 35% of its health: **Feign Death** sends it back to the pet; while it is on cooldown, **Mongoose Bite** after a dodge, **Raptor Strike** and **Wing Clip**.",
-     "Buy the new ranks: in the beta client (build 70753) the top ranks are the strongest. **Aspect of the Hawk** rank 7 gives +120 ranged attack power (rank 6 +110), **Hunter's Mark** rank 4 +143 (rank 3 +98) and **Trueshot Aura** rank 5 +100 (rank 4 +75). Cast the highest rank you know; the fight lab does.",
+     "Buy the new ranks: on client 1.60.1.71309 the top ranks are the strongest. **Aspect of the Hawk** rank 6 gives +110 ranged attack power (rank 5 +90; rank 7's +120 comes from a class book, not in Forever on the evidence there is), **Hunter's Mark** rank 4 +90 (rank 3 +60) and **Trueshot Aura** rank 5 +90 (rank 4 +65). Cast the highest rank you know; the fight lab does.",
      "**Auto Shot** keeps firing while you cast **Aimed Shot**, but after you step back it waits until you have stood still for half a second (Blizzard's 16 Oct notes), so don't shuffle between shots."
     ],
     "diverge": [
@@ -119,12 +119,12 @@
      "leveling:mm-raid": "2ed9006ff9b5",
      "leveling:melee-dps": "7d7e11f5a76f"
     },
-    "written": "2026-10-26"
+    "written": "2026-12-09"
    }
   },
   "Survival": {
    "raid": {
-    "plan": "Raid Survival fights in melee with two one-handers and a Raptor out: **Raptor Strike** whenever it is ready, **Hunter's Mark** kept up for **Expose Prey**, **Mongoose Bite** each time it lights up, **Strider Kick**, **Immolation Trap** and **Summon Hawk** on cooldown and **Wing Clip** in every global cooldown left, stepping out for **Serpent Sting** when it falls off. This is the official simulator's own melee rotation, build and pet (since the evening of 2026-11-20, when it beat ours by 4.1% on this build). In a 3-minute raid fight: **Wing Clip** 35 casts, **Raptor Strike** 25, **Summon Hawk** 23, **Mongoose Bite** 20, **Strider Kick** 19, **Immolation Trap** 10, **Serpent Sting** 8; your white swings 24% of the damage, the Raptor's and the hawks' swings 20% (one line in the record), **Immolation Trap** 8%, **Raptor Strike** 7%, **Serpent Sting** 7%, Windfury Totem's extra swings 7%, **Mongoose Bite** 6%, **Strider Kick** 5%.",
+    "plan": "Raid Survival fights in melee with two one-handers and a Raptor out: **Raptor Strike** whenever it is ready, **Hunter's Mark** kept up for **Expose Prey**, **Mongoose Bite** each time it lights up, **Strider Kick**, **Immolation Trap** and **Summon Hawk** on cooldown and **Wing Clip** in every global cooldown left, stepping out for **Serpent Sting** when it falls off. This is the official simulator's own melee rotation, build and pet (since the evening of 2026-11-20, when it beat ours by 4.1% on this build). In a 3-minute raid fight: **Wing Clip** 33 casts, **Raptor Strike** 24, **Summon Hawk** 23, **Mongoose Bite** 20, **Strider Kick** 19, **Serpent Sting** 10, **Immolation Trap** 10; the Raptor's and the hawks' swings 19% of the damage (one line in the record), your white swings 19%, **Raptor Strike** 9%, **Serpent Sting** 8%, Windfury Totem's extra swings 7.5%, **Immolation Trap** 7%, **Mongoose Bite** 6%, **Strider Kick** 5%. 995 DPS in a full raid.",
     "why": [
      "Before the pull: **Hunter's Mark** and **Aspect of the Beast** (+110 melee attack power; with **Deadly Aspects** each melee auto attack has a 10% chance to speed your swings by 30% for 12 seconds). The simulator starts you 25 yards out and walks you in, casting **Serpent Sting**, **Arcane Shot** and **Multi-Shot** on the way. From 5 seconds in the other cooldowns go as they come ready: **Rapid Fire** (in Forever 40% faster melee attacks too, for 15 seconds) once, your on-use trinket (the page's sets carry Blackhand's Breadth) and a Major Frenzy Potion.",
      "**Raptor Strike** first: it replaces your next main-hand swing and costs no global cooldown, so queue it whenever its 6-second cooldown ends.",
@@ -136,7 +136,7 @@
      "The Raptor is the simulator's own choice (Faster Attack II, a 1.6-second swing); its Claw is 4% of your damage, and **Focused Fire** adds 2% to you both while it is out."
     ],
     "caveats": [
-     "Full raid: every raid buff and debuff, the True Pre-BiS list's gear, 3-minute fights. Windfury Totem's extra swings are 7% of your damage: you need a shaman's totem in your group.",
+     "Full raid: every raid buff and debuff, the True Pre-BiS list's gear, 3-minute fights. Windfury Totem's extra swings are 7.5% of your damage: you need a shaman's totem in your group.",
      "Mana: no **Resourcefulness** or **Efficiency** in this build. On the simulator's training dummy (your own buffs only), the raid's mana buffs alone (Mana Spring Totem, Mana Tide Totem, Greater Blessing of Wisdom, Judgement of Wisdom) add 31% to its damage.",
      "The class page says **Expose Prey** needs your own **Hunter's Mark**; the simulator accepts any hunter's. With several hunters, make sure the mark on the boss is yours.",
      "Traps in combat are the simulator's assumption, still to check in game: a trap lies where you stand and springs on the boss beside you, so the list sets it only in melee.",
@@ -148,13 +148,13 @@
      "Adds around you: **Multi-Shot** on the way in hits 3 targets, and for a pack set **Explosive Trap** instead of **Immolation Trap** (everything within 10 yards). The official list never casts it, and the simulator gives all traps one cooldown, so it is one or the other.",
      "When you must leave the boss, make **Strider Kick** your last hit: 30% movement speed for 3 seconds.",
      "If you pull threat, **Feign Death** (30-second cooldown).",
-     "Short on mana: the list already skips the **Serpent Sting** trips below 30%; let **Wing Clip** go next, about 70 damage for 80 mana in this build's full-raid numbers, the least for its mana of anything you press."
+     "Short on mana: the list already skips the **Serpent Sting** trips below 30%; let **Wing Clip** go next, about 65 damage for 80 mana in this build's full-raid numbers, the least for its mana of anything you press."
     ],
     "rotations": {
-     "survival-pet-raid": "5b1b1d573c82",
-     "melee-dps": "5b1b1d573c82"
+     "survival-pet-raid": "c4c67ea04d0c",
+     "melee-dps": "c4c67ea04d0c"
     },
-    "written": "2026-11-21"
+    "written": "2026-12-09"
    },
    "leveling": {
     "plan": "Melee Survival levels with the pet as the tank: you walk in behind it and fight beside it with two one-handers. **Raptor Strike** finishes the mob (with **Strider Kick** from level 54), **Mongoose Bite** comes when it lights up, **Immolation Trap** burns the longer fights, and white swings do the rest. The build puts 32 points into Survival and 19 into Marksmanship (**Lethal Attacks**, **Careful Aim**, **Improved Stings**, **Efficiency**, **Trueshot Aura**).",
@@ -188,10 +188,10 @@
   },
   "Hybrid Beast Mastery/Marksmanship": {
    "raid": {
-    "plan": "Beast-Marks puts Beast Mastery's pet talents on a Marksmanship shot core and plays the Beast Mastery list exactly, without **Bestial Wrath**: keep **Hunter's Mark** and **Serpent Sting** on the boss, spend the cooldown **Summon Hawk** shares with **Arcane Shot** as hawk, hawk, **Arcane Shot**, and fire **Aimed Shot** whenever it is ready. This is the official simulator's own rotation with hawks (its turret_hawk file; since 2026-11-20, when it beat ours by 2.1% on this build). In a 3-minute raid fight: **Aimed Shot** 23 casts, **Summon Hawk** 20, **Serpent Sting** 12, **Arcane Shot** 10, **Rapid Fire** 1; **Auto Shot** 32% of the damage, the cat's and the hawks' swings 28% (one line in the record), **Aimed Shot** 15%, **Serpent Sting** 12%, the cat's Claw 5%, **Arcane Shot** 5%, the hawks' dives 3%. In the same raid it does 1052 DPS (1052.2), level with the Beast Mastery page's build (1053.4).",
+    "plan": "Beast-Marks puts Beast Mastery's pet talents on a Marksmanship shot core and plays the Beast Mastery list exactly, without **Bestial Wrath**: keep **Hunter's Mark** and **Serpent Sting** on the boss, spend the cooldown **Summon Hawk** shares with **Arcane Shot** as hawk, hawk, **Arcane Shot**, and fire **Aimed Shot** whenever it is ready. This is the official simulator's own rotation with hawks (its turret_hawk file; since 2026-11-20, when it beat ours by 2.1% on this build). In a 3-minute raid fight: **Aimed Shot** 23 casts, **Summon Hawk** 20, **Serpent Sting** 12, **Arcane Shot** 10, **Rapid Fire** 1; **Auto Shot** 35% of the damage, the cat's and the hawks' swings 25% (one line in the record), **Aimed Shot** 15%, **Serpent Sting** 12%, the cat's Claw 6%, **Arcane Shot** 3%, the hawks' dives 2.5%. In the same raid it does 964 DPS (964.2), level with the Beast Mastery page's build (964.0).",
     "why": [
      "**Hunter's Mark** and **Serpent Sting** come first, each cast only when it is missing from the boss: the mark lasts 2 minutes (2 casts a fight), the sting 15 seconds (12 casts, never refreshed early; 20% stronger with **Improved Stings**). The mark and **Aspect of the Hawk** go up before the pull; **Deadly Aspects** needs the aspect: each **Auto Shot** then has a 10% chance to speed your shots by 30% for 12 seconds.",
-     "**Summon Hawk** and **Arcane Shot** share one cooldown, spent in a fixed order: hawk, hawk, **Arcane Shot**, then again (20 hawks and 10 Arcane Shots a fight, a use about every 6 seconds). A hawk dives for 108 plus 5% of your ranged attack power, then attacks for 18 seconds; only 2 can be out, and one every 9 seconds keeps both out nearly all fight.",
+     "**Summon Hawk** and **Arcane Shot** share one cooldown, spent in a fixed order: hawk, hawk, **Arcane Shot**, then again (20 hawks and 10 Arcane Shots a fight, a use about every 6 seconds). A hawk dives for 81 plus 4% of your ranged attack power (rank 4), then attacks for 18 seconds; only 2 can be out, and one every 9 seconds keeps both out nearly all fight.",
      "**Aimed Shot** whenever it is ready: a 2-second cast on a 6-second cooldown, 23 casts a fight, 10% stronger with 2 points in **Barrage**. **Multi-Shot** shares that cooldown and is switched off for a single target (\"Use Multi-Shot\").",
      "From 5 seconds in, every other cooldown as it comes ready: **Rapid Fire** (40% faster attacks for 15 seconds) once, your on-use trinket (the page's sets carry Blackhand's Breadth) and a Major Frenzy Potion. At 27 Beast Mastery points there is no **Bestial Wrath** to time, and **Intimidation** has no line: it only counts toward the points **Frenzy** needs.",
      "The pet half: **Unleashed Fury** (+15% damage to the cat and the hawks), **Ferocity** (+10% crit to both), **Frenzy** (2 points: a 40% chance of 30% faster attacks for 8 seconds after each pet crit) and **Focused Fire** (+2% to you both while the cat is out). The cat takes a tenth of your attack power and your crit chance, and attacks and uses Claw on its own."
@@ -201,22 +201,22 @@
      "Keep the cat alive with **Mend Pet**: Forever pets take no stat buffs from players. In the simulator a pet keeps the attack power it took from you when called until it is dismissed (its authors' reading of combat logs), so call it after your buffs are up.",
      "The pet and the hawks are the simulator's models, unmeasured at 60: since 2026-11-19 a faster pet's swing hits for less, so its damage a second stays the same (fitted to one level-30 combat log), and the hawks' attacks after the dive, which the game files do not describe, are fitted to combat logs.",
      "Before the pull, turn on the Track for the boss's creature type (**Track Beasts**, Demons, Dragonkin, Elementals, Giants, Humanoids or Undead) and leave it on: **Improved Tracking** adds 2% (2 points here) only while it is up. Against a Mechanical boss no Track counts. The page's numbers are against a Beast, with **Track Beasts** up from the pull.",
-     "Ranks: the list casts the trainer's top ranks, **Serpent Sting** rank 8 and **Aspect of the Hawk** rank 6 (ranks 9 and 7 are class books, not in Forever on the evidence there is; checked again when the raids open on 2026-12-09). For **Hunter's Mark** the simulator uses rank 3's +98 ranged attack power, as the client data it reads lists rank 4 lower; the beta tooltip (build 70753) reads rank 4 +143. Cast whichever rank your tooltip shows higher.",
+     "Ranks: the list casts the trainer's top ranks, **Serpent Sting** rank 8 and **Aspect of the Hawk** rank 6 (ranks 9 and 7 are class books, not in Forever on the evidence there is; the raids opened on 2026-12-09, after these numbers; their loot is still to be checked for class books). **Hunter's Mark** is rank 4: +90 ranged attack power for every attacker (client 1.60.1.71309; Blizzard's tuning of 2026-12-04 took it from 143).",
      "Moving: **Auto Shot** and **Aimed Shot** stop while you move; **Arcane Shot**, **Serpent Sting** and **Summon Hawk** are instant. Move right after an **Auto Shot** goes off, as the simulator's walk to its spot does (\"Windup close\", \"Just shot\").",
-     "The page's With a pet setup (22/29/0, also with **Summon Hawk**) runs another entry's list: the official turret file with our search's edits of 2026-11-20, which drop the turret file's hawk switch, add a **Summon Hawk** line above 60% mana and put a Major Mana Potion at the end. It plays like this page's list (20 hawks, 9 Arcane Shots, 23 Aimed Shots a fight) with a second Major Mana Potion."
+     "The page's With a pet setup (22/29/0, also with **Summon Hawk**) runs another entry's list: the official turret file with our search's edits of 2026-11-20, which drop the turret file's hawk switch, add a **Summon Hawk** line above 60% mana and put a Major Mana Potion at the end. It plays like this page's list (20 hawks, about 10 Arcane Shots, 23 Aimed Shots a fight) with a second Major Mana Potion."
     ],
     "diverge": [
      "Two or more targets close together: **Multi-Shot** in place of **Aimed Shot** (it hits 3 targets). For a pack, **Volley**: a 6-second channel with no cooldown.",
      "In the last few seconds, skip the **Serpent Sting** recast: its damage comes over 15 seconds.",
      "Inside 8 yards your shots and **Auto Shot** stop: step back out. **Summon Hawk** has no minimum range, and the cat keeps attacking meanwhile.",
-     "Short on mana: let **Aimed Shot** go first. In this build's full-raid numbers it does about 1,160 damage for 310 mana, **Arcane Shot** 830 for 190, **Serpent Sting** 1,640 for 230."
+     "Short on mana: let **Aimed Shot** go first. In this build's full-raid numbers it does about 1,110 damage for 310 mana, **Arcane Shot** 615 for 190 (30% less since Blizzard's tuning of 2026-12-04), **Serpent Sting** 1,750 for 230."
     ],
     "rotations": {
      "mm-raid": "365288736355",
-     "mm-lonewolf-raid": "cfdd01bf5bf5",
-     "bm-raid": "e4559ca39160"
+     "mm-lonewolf-raid": "c7d2c8696a0b",
+     "bm-raid": "52160e675a05"
     },
-    "written": "2026-11-21"
+    "written": "2026-12-09"
    },
    "leveling": {
     "plan": "Beast-Marks levels like Beast Mastery without its two cooldowns: the cat tanks and you shoot from range. The split takes Marksmanship first (levels 10-30 and 32: **Lethal Attacks**, **Efficiency**, **Improved Stings**, **Careful Aim**, **Trueshot Aura**, **Rapid Killing** and **Rapid Recuperation**), **Improved Tracking** at 31, 33-35 and 60, and the pet talents (36-59: **Deadly Aspects**, **Focused Fire**, **Unleashed Fury**, **Ferocity**, **Bestial Discipline**).",
@@ -232,7 +232,7 @@
      "**Endurance Training** (43-44), **Improved Revive Pet** (45) and **Spirit Bond** (59) measured nothing at 60 in the fight lab, where the pet rarely dies. The leveling filler passes moved the other points that measured nothing into **Mortal Shots** (58), **Improved Tracking** (31 and 60) and **Bestial Discipline**'s second point (56, Bestial Swiftness until 2026-11-22). **Rapid Killing** measured almost nothing: its shot bonus after a kill is not in the fight lab.",
      "**Improved Tracking** (levels 33-35, 3 points) adds 1% a point, and only against the creature type you are tracking: switch tracking to what you are killing.",
      "The lab drinks below 15% of your mana (the tuned rules of 2026-11-15: fewer stops measured slightly faster) and eats below 65% of your health. Whenever you sit down to drink or eat, do both while the other bar is not full: it costs no extra time (the tuned rules of 2026-11-17). A mob that turns on you: **Feign Death** sends it back to the pet; while it is on cooldown, **Mongoose Bite**, **Raptor Strike** and **Wing Clip** hold it until the pet's Growl takes it back.",
-     "Buy the new ranks: in the beta client (build 70753) the top ranks are the strongest. **Aspect of the Hawk** rank 7 gives +120 ranged attack power (rank 6 +110), **Hunter's Mark** rank 4 +143 (rank 3 +98) and **Trueshot Aura** rank 5 +100 (rank 4 +75). Cast the highest rank you know; the fight lab does.",
+     "Buy the new ranks: on client 1.60.1.71309 the top ranks are the strongest. **Aspect of the Hawk** rank 6 gives +110 ranged attack power (rank 5 +90; rank 7's +120 comes from a class book, not in Forever on the evidence there is), **Hunter's Mark** rank 4 +90 (rank 3 +60) and **Trueshot Aura** rank 5 +90 (rank 4 +65). Cast the highest rank you know; the fight lab does.",
      "**Auto Shot** keeps firing while you cast **Aimed Shot**, but after you step back it waits until you have stood still for half a second (Blizzard's 16 Oct notes), so don't shuffle between shots."
     ],
     "diverge": [
@@ -244,7 +244,7 @@
      "leveling:mm-raid": "2ed9006ff9b5",
      "leveling:melee-dps": "7d7e11f5a76f"
     },
-    "written": "2026-11-15"
+    "written": "2026-12-09"
    }
   },
   "Hybrid Marksmanship/Survival": {
@@ -278,14 +278,14 @@
   },
   "Hybrid Beast Mastery/Survival": {
    "raid": {
-    "plan": "Beast-Survival in a raid is the official simulator's own SV Melee build (16/10/25) with its pet out: your raptor, the hawks of **Summon Hawk** and you in melee, on the Survival raid list. In a 3-minute raid fight: **Wing Clip** 32 casts, **Raptor Strike** 24, **Summon Hawk** 23, **Mongoose Bite** 20, **Strider Kick** 19, **Serpent Sting** 10, **Immolation Trap** 10, and the raptor's Claw 75; your white swings 20% of the damage, the raptor's 23%, **Raptor Strike** 9%, Windfury Totem's extra swings 8%, **Serpent Sting** 8%, **Immolation Trap** 7%, **Mongoose Bite** 6%, **Strider Kick** 5%. 984 DPS in a full raid (2026-12-08, client 1.60.1.71309). The page's earlier pick was the petless build with Lone Wolf.",
+    "plan": "Beast-Survival in a raid is the official simulator's own SV Melee build (16/10/25) with its pet out: your raptor, the hawks of **Summon Hawk** and you in melee, on the Survival raid list. In a 3-minute raid fight: **Wing Clip** 33 casts, **Raptor Strike** 24, **Summon Hawk** 23, **Mongoose Bite** 20, **Strider Kick** 19, **Serpent Sting** 10, **Immolation Trap** 10, and the raptor's Claw 75; your white swings 20% of the damage, the raptor's and the hawks' swings 19% (one line in the record), **Raptor Strike** 9%, Windfury Totem's extra swings 8%, **Serpent Sting** 7.5%, **Immolation Trap** 7%, **Mongoose Bite** 6%, **Strider Kick** 5%. 984 DPS in a full raid (2026-12-08, client 1.60.1.71309). The page's earlier pick was the petless build with Lone Wolf.",
     "why": [
      "Before the pull: your raptor out, **Hunter's Mark** and **Aspect of the Beast** (+110 melee attack power; with **Deadly Aspects** each melee auto attack has a 10% chance to speed your swings by 30% for 12 seconds). The simulator walks you in from 25 yards, casting **Serpent Sting**, **Arcane Shot** and **Multi-Shot** on the way. From 5 seconds in the other cooldowns go as they come ready: **Rapid Fire** (40% faster melee attacks too, for 15 seconds) once, on-use trinkets and a Major Frenzy Potion.",
      "**Raptor Strike** first: it replaces your next main-hand swing and costs no global cooldown, so queue it whenever its 6-second cooldown ends.",
      "**Hunter's Mark** whenever it is missing: with **Expose Prey**, each of your hits on a marked target has a 10% chance to light up **Mongoose Bite** for 10 seconds, and in a raid the boss hits your tank, so your own dodges, the bite's other trigger, rarely come. Bite at once: weapon damage plus 57 on a 5-second cooldown.",
      "**Strider Kick** on cooldown (full weapon damage, 8 seconds), and its 3 seconds of 30% speed are your window for **Serpent Sting**: with the sting off the boss and more than 30% mana, run out past your shots' 8-yard minimum range (the simulator goes to about 13 yards), sting, shoot **Arcane Shot** and **Multi-Shot** if they are ready, and walk back in, pausing for an **Auto Shot** when one is due.",
      "**Immolation Trap** whenever it is ready, set in melee at the boss: 690 Fire damage over 15 seconds, 30% more with **Clever Traps**, every 18 seconds with 2 points in **Survivalist's Discipline**.",
-     "**Summon Hawk** next: a dive for 108 plus 5% of your ranged attack power, then a hawk that attacks for 18 seconds, two at a time, 15% harder with **Unleashed Fury**. **Endurance Training** gives your raptor more health and opens **Unleashed Fury**'s row.",
+     "**Summon Hawk** next: a dive for 81 plus 4% of your ranged attack power (rank 4), then a hawk that attacks for 18 seconds, two at a time, 15% harder with **Unleashed Fury**. **Endurance Training** gives your raptor more health and opens **Unleashed Fury**'s row.",
      "**Wing Clip** fills every global cooldown left: its own hit is 50 damage, but each hit on your marked target is another 10% chance at **Mongoose Bite**."
     ],
     "caveats": [
@@ -298,15 +298,15 @@
     "diverge": [
      "Adds around you: **Multi-Shot** on the way in hits 3 targets, and for a pack set **Explosive Trap** instead of **Immolation Trap** (everything within 10 yards). The official list never casts it, and the simulator gives all traps one cooldown, so it is one or the other.",
      "Pulled off the boss by a mechanic: **Summon Hawk** reaches 35 yards, so keep the hawks coming, and make **Strider Kick** your last hit before you run (30% movement speed for 3 seconds).",
-     "Short on mana: the list already skips the **Serpent Sting** trips below 30%; let **Wing Clip** go next, about 80 damage for 80 mana in this build's full-raid numbers, the least for its mana of anything you press.",
+     "Short on mana: the list already skips the **Serpent Sting** trips below 30%; let **Wing Clip** go next, about 65 damage for 80 mana in this build's full-raid numbers, the least for its mana of anything you press.",
      "If you pull threat, **Feign Death** (30-second cooldown)."
     ],
     "rotations": {
-     "survival-pet-raid": "5b1b1d573c82",
-     "bm-raid": "e4559ca39160",
-     "melee-dps": "5b1b1d573c82"
+     "survival-pet-raid": "c4c67ea04d0c",
+     "bm-raid": "52160e675a05",
+     "melee-dps": "c4c67ea04d0c"
     },
-    "written": "2026-11-21"
+    "written": "2026-12-09"
    },
    "leveling": {
     "plan": "Beast-Survival levels on **Immolation Trap** and a strong pet: the cat tanks and hits hard, you walk in behind it, drop a trap at your feet and fight beside it with **Raptor Strike** and your white swings. Survival comes first (levels 10-34), then **Lethal Attacks** (35-37) and the pet (38-60).",

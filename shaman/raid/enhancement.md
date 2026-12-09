@@ -25,30 +25,30 @@ Between these, your white swings do the rest.
 **Advanced: your cooldowns and extras.** Once the list above feels easy, add these:
 
 - **Rage of the Farseer**: a cooldown, use it at the start of the fight and again whenever it is ready (about 1 time a fight)
-- Use your trinkets and a potion together with your big cooldowns.
+- Use your trinkets together with your big cooldowns; your potion is a mana potion, for when your mana runs low.
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
 ## Why this rotation
 
-Enhancement is a melee spec that spends mana: your two-hander and **Windfury Weapon** do the most damage, and between swings you press **Flame Shock**, **Stormstrike**, **Earth Shock**, an instant **Lightning Bolt** at 5 **Maelstrom Weapon** stacks and **Fire Nova**, in that order. Drop **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem** and **Magma Totem**, each again as it runs out. 945 DPS in a full raid.
+Enhancement is a melee spec that spends mana: your two-hander and **Windfury Weapon** do the most damage, and between swings you press **Flame Shock**, **Stormstrike**, an instant **Lightning Bolt** at 5 **Maelstrom Weapon** stacks, **Earth Shock** and **Fire Nova**, in that order. Drop **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem** and **Magma Totem**, each again as it runs out. 1039 DPS in a full raid.
 
 **Why it works**
 
 - Before the pull, drop **Windfury Totem**, **Strength of Earth Totem** and **Mana Spring Totem**; the list recasts each of them, and **Magma Totem**, when it has 2 seconds left. **Windfury Totem**: since Blizzard's change of 2026-11-10 it works together with your own **Windfury Weapon**, for you and for your party's melee.
-- **Flame Shock** leads the list (about 9 a fight; it lasts 21 seconds with **Call of Flame** and shares its cooldown with **Earth Shock**), and most presses go to **Stormstrike**: it costs only 8% of your base mana, hits for 100% of your weapon damage (150% before the 2026-11-10 hotfix) and makes your next **Lightning Bolt**, **Chain Lightning** or **Earth Shock** deal 20% more for 12 seconds. With **Improved Stormstrike** each one also keeps half your mana regeneration going while you cast for 15 seconds, so on its 8-second cooldown that never drops, and a dodge or parry resets the cooldown.
+- **Flame Shock** leads the list (about 8 a fight; it lasts 21 seconds with **Call of Flame** and shares its cooldown with **Earth Shock**), and most presses go to **Stormstrike**: it costs only 8% of your base mana, hits for 100% of your weapon damage (150% before the 2026-11-10 hotfix) and makes your next **Lightning Bolt**, **Chain Lightning** or **Earth Shock** deal 20% more for 12 seconds. With **Improved Stormstrike** each one also keeps half your mana regeneration going while you cast for 15 seconds, so on its 8-second cooldown that never drops, and a dodge or parry resets the cooldown.
 - **Magma Totem** is your Fire totem from the pull (one Fire totem at a time): it burns everything within 8 yards for 73 Fire damage every 2 seconds, and **Trial by Fire** stretches it to 40 seconds, so about 5 a fight. The list drops it again when it has 2 seconds left.
 - **Flame Shock** and **Earth Shock** share one cooldown (6 seconds, 5.2 with your 4 points in **Reverberation**), and **Shamanistic Focus** makes both 45% cheaper. Every shock that is not a Flame Shock is an **Earth Shock**: about 23 a fight and your biggest spell, 5% stronger with **Concussion** and 20% with **Stormstrike**.
 - **Lightning Bolt** only at 5 stacks of **Maelstrom Weapon**: 5 stacks make the bolt instant and free. Waiting for the full stack measured better than casting at 3.
-- **Fire Nova** erupts around your Fire totem, not around you, so keep the totem within 10 yards of the boss. Adding Fire Nova measured about 7% more damage in the rotation search. With **Trial by Fire** it hits 20% harder and its cooldown is 6 seconds (10 without), about 24 casts a fight; when nothing is ready you keep swinging.
+- **Fire Nova** erupts around your Fire totem, not around you, so keep the totem within 10 yards of the boss. Adding Fire Nova measured about 7% more damage in the rotation search. With **Trial by Fire** it hits 20% harder and its cooldown is 6 seconds (10 without), about 25 casts a fight; when nothing is ready you keep swinging.
 - Your Elemental points: **Elemental Devastation** turns each spell crit into 9% more melee crit chance for 10 seconds, which feeds **Flurry**; **Call of Flame** adds 15% to your Fire spells and totems; **Elemental Focus** makes a damage spell free now and then. The two Restoration points are **Tidal Focus**: 2% more chance to hit.
-- Put **Windfury Weapon** on your two-hander with a sharpening stone or Shadow Oil on top: in Forever an imbue and a stone or oil stack. Its extra attacks are about 15% of your damage, and your point in **Elemental Weapons** makes them 13% stronger. Keep it on: the re-tune of 2026-11-17 measured **Rockbiter Weapon** about 10% worse in a full raid. Press **Rage of the Farseer** (30% attack speed for 25 seconds) at the pull with your trinkets and potion.
+- Put **Windfury Weapon** on your two-hander with a sharpening stone or Shadow Oil on top: in Forever an imbue and a stone or oil stack. Its extra attacks are about 13% of your damage, and your point in **Elemental Weapons** makes them 13% stronger. Keep it on: the re-tune of 2026-11-17 measured **Rockbiter Weapon** about 10% worse in a full raid. Press **Rage of the Farseer** (30% attack speed for 25 seconds) at the pull with your trinkets and potion.
 
 **Caveats**
 
 - Mana runs short: with only your own buffs the simulator's build runs out of mana for a few seconds of a 3-minute fight. Do not hold shocks in reserve (casting **Earth Shock** freely measured 3% better than keeping 60% of your mana, on the training dummy), and the list uses a mana potion below 80% of your mana and a Demonic Rune below 70%. Clearcasting from **Elemental Focus** makes your next damage spell free: nothing to change, the next line takes it.
 - Several targets: **Magma Totem** and **Fire Nova** hit every enemy within 8 and 10 yards of your Fire totem, so they gain the most from adds. You can have only one Fire totem out at a time; if the adds stand away from it, **Totemic Call** brings it to you, with all your other totems.
-- **Maelstrom Weapon**'s proc rate is not published. The stacks last 30 seconds, so cast the bolt when you reach 5.
+- **Maelstrom Weapon** (5 points): by its tooltip a melee hit adds a stack about 10 times a minute (based on weapon speed); each stack makes your next **Lightning Bolt** 20% faster and cheaper and 15% stronger, up to 5, and the talent adds 9% spell hit. The stacks last 30 seconds, so cast the bolt when you reach 5.
 - Forced out of melee range? A 5-stack **Lightning Bolt** (instant) and the shocks (20 yards) still land.
 - The page's full-raid number counts a party **Windfury Totem**: since Blizzard's change of 2026-11-10 it works together with your own **Windfury Weapon**.
 
@@ -57,8 +57,6 @@ Enhancement is a melee spec that spends mana: your two-hander and **Windfury Wea
 - In the last 10 seconds, skip **Flame Shock**: its burn would not finish. Use the shock on **Earth Shock** instead.
 - If the fight runs past 3 minutes, press **Rage of the Farseer** again as soon as it is ready.
 - In a party of warriors and rogues, your **Windfury Totem** serves them too: keep it down rather than another Air totem.
-
-*This guide was written for the rotation of 2026-11-17; the list above was re-tuned since, so follow the list where the two differ.*
 
 ## Talents
 
@@ -160,7 +158,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 *Set bonus not simulated: The Five Thunders (5 pieces): an effect the simulator does not play*
 *Currency: 150 Tarnished Undermine Reals.*
 
-**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.8% DPS on the same fights): Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Unstoppable Force](https://www.wowhead.com/forever/item=19323).
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.8% DPS on the same fights): Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde only; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Unstoppable Force](https://www.wowhead.com/forever/item=19323).
 
 **True Pre-BiS without PvP rewards** (the set most players can wear now):
 
@@ -190,7 +188,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 #### True BiS
 
-*everything obtainable: True Pre-BiS plus raid content open now (today only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, open on 2026-12-09); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 62.3. Here it also differs from True Pre-BiS outside the raid slots, in Shoulders (Spaulders of The Five Thunders), Ranged/relic (Totem of the Storm): the True BiS make chose them with its raid items in the set.
+*everything obtainable: True Pre-BiS plus raid content open when these lists were made (only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, opened on 2026-12-09, after the lists); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 62.3. Here it also differs from True Pre-BiS outside the raid slots, in Shoulders (Spaulders of The Five Thunders), Ranged/relic (Totem of the Storm): the True BiS make chose them with its raid items in the set.
 
 | Slot | Item | From | Enchant |
 |---|---|---|---|
@@ -216,7 +214,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 *Set bonus not simulated: The Five Thunders (5 pieces): an effect the simulator does not play*
 *Currency: 150 Tarnished Undermine Reals.*
 
-**If you have the honor rank** (rank gear is not in the set above; with it allowed, +2.0% DPS on the same fights): Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Unstoppable Force](https://www.wowhead.com/forever/item=19323).
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +2.0% DPS on the same fights): Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde only; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Unstoppable Force](https://www.wowhead.com/forever/item=19323).
 
 **True BiS without PvP rewards** (the set most players can wear now):
 
@@ -261,7 +259,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Sp
 - [Enhancement — Stormstrike / Maelstrom Weapon](../research/raid/builds/enhancement-raid-dps.md) (11/31/9, 938 DPS in a full raid) — [open the talent tree](https://talentsforever.com/shaman/60/5230001-055030310051002051-05004-12)
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*
 
-*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a neutral target type (bonuses against a creature type are not counted); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
+*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
 

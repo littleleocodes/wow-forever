@@ -12,7 +12,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60); it beat the hand-made build (Leveling — Frost), which stays below as the alternative. A model of the beta, to check at launch.
 
-**Signature spells:** 94% of the damage at level 60 in the fight lab comes from the spec's core spells (Frostbolt, Ice Lance; this build never casts Cone of Cold, Blizzard) (the spec's rule: at least 60%; **Frostbolt** cast at level 60).
+**Signature spells:** 95% of the damage at level 60 in the fight lab comes from the spec's core spells (Frostbolt, Ice Lance; this build never casts Cone of Cold, Blizzard) (the spec's rule: at least 60%; **Frostbolt** cast at level 60).
 
 ## How to play
 
@@ -87,7 +87,7 @@ One point per level from 10, in this order:
 | 47-49 | Arcane Concentration (Arcane) | 3 |
 | 50 | Arcane Subtlety (Arcane) | 1 |
 | 51 | Missile Barrage (Arcane) (tier point: needed to reach Arcane Meditation) | 1 |
-| 52 | Arcane Resilience (Arcane) (tier point: needed to reach Arcane Subtlety) | 1 |
+| 52 | Arcane Resilience (Arcane) (no effect in the fight lab; taken after the talent it opened, because no legal talent that helps was left) | 1 |
 | 53-54 | Arcane Concentration (Arcane) | 2 |
 | 55 | Arcane Subtlety (Arcane) | 1 |
 | 56 | Magic Absorption (Arcane) (tier point: needed to reach Arcane Meditation) | 1 |

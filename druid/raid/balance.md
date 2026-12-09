@@ -29,22 +29,22 @@
 
 ## Why this rotation
 
-The simulator's own Balance rotation on the simulator's Moonkin build: start two **Wrath** casts before the pull, keep **Moonfire** and **Insect Swarm** on the boss, cast **Starfire** while **Eclipse** has a charge and **Wrath** otherwise, about three **Starfire** to two **Wrath**. In the last 2.5 seconds, an instant **Moonfire**.
+The simulator's own Balance rotation on the simulator's Moonkin build: start two **Wrath** casts before the pull, keep **Moonfire** and **Insect Swarm** on the boss, cast **Starfire** while **Eclipse** has a charge and **Wrath** otherwise, about 45 **Starfire** to 26 **Wrath** a fight. In the last 2.5 seconds, an instant **Moonfire**.
 
 **Why it works**
 
-- **Moonkin Form** for the whole fight: it gives all party or raid members within 45 yards 3% spell critical strike chance. You cannot heal while in the form.
+- **Moonkin Form** for the whole fight: it gives all party or raid members within 45 yards 3% critical strike chance, and 10% more Arcane and Nature damage for you. You cannot heal while in the form.
 - **Wrath** first: the rotation starts two before the pull, timed so the first lands as the fight begins, because each landed **Wrath** gives **Eclipse** 2 charges (up to 4, for 15 seconds) and each charge makes one **Starfire** faster.
-- **Moonfire** whenever it has fallen off the boss, then **Insect Swarm** whenever it has fallen off, while more than 8 seconds of the fight are left: 14 and 11.5 casts a fight, 16% and 15% of your damage. Recast each one when it runs out, not before: recasting a running one throws away the ticks it had left.
-- **Starfire** while **Eclipse** has a charge left after the cast you are in: 44 casts a fight, 52% of your damage.
-- **Wrath** fills every other gap, and it goes first when **Moonfire** or **Insect Swarm** would run out during the cast, so the landing **Wrath** renews **Eclipse** before you recast the damage over time: 28 casts a fight, 17% of your damage.
+- **Moonfire** whenever it has fallen off the boss, then **Insect Swarm** whenever it has fallen off, while more than 8 seconds of the fight are left: 14 and 11 casts a fight, 16% and 14% of your damage. Recast each one when it runs out, not before: recasting a running one throws away the ticks it had left.
+- **Starfire** while **Eclipse** has a charge left after the cast you are in: 45 casts a fight, 54% of your damage.
+- **Wrath** fills every other gap, and it goes first when **Moonfire** or **Insect Swarm** would run out during the cast, so the landing **Wrath** renews **Eclipse** before you recast the damage over time: 26 casts a fight, 16% of your damage.
 
 **Caveats**
 
 - Moving: **Starfire** needs 3 seconds standing still. Refresh **Insect Swarm** or **Moonfire** while you move, then go back to **Starfire**.
 - Damage taken pushes your casts back, and this build has no **Nature's Focus**: press **Barkskin** (1-minute cooldown, no pushback for 15 seconds) when the raid is taking damage. The alternative below keeps all five points of that talent for 0.6% less damage.
 - Five of the build's points do nothing on a boss: **Improved Entangling Roots** (Roots resists pushback), **Subtlety** 3 (less threat from your spells) and **Natural Shapeshifter** (cheaper shapeshifts). On trash they keep a Roots cast going under hits, your threat lower and your mana for a form change.
-- **Dreamstate** 2 does nothing in the simulator, which casts **Innervate** only on yourself (0.2 times a fight). In a raid your **Innervate** goes to a healer, and **Dreamstate** gives you its effect as well.
+- **Dreamstate** 2 does nothing in the simulator, which casts **Innervate** only on yourself (0.7 times a fight). In a raid your **Innervate** goes to a healer, and **Dreamstate** gives you its effect as well.
 
 **When to change it**
 
@@ -52,8 +52,6 @@ The simulator's own Balance rotation on the simulator's Moonkin build: start two
 - In the last 8 seconds, recast neither **Moonfire** nor **Insect Swarm** for their ticks: most would land on nothing.
 - On several enemies the list casts **Hurricane**: on 5 or more, on 3 or more with under 14 seconds left, and on 4 once **Moonfire** and **Insect Swarm** tick on every one; below that it keeps up to four **Moonfire** and **Insect Swarm** at once.
 - If you end fights with mana to spare, give your **Innervate** to a healer: with **Dreamstate** you get its effect as well.
-
-*This guide was written for the rotation of 2026-12-04; the list above was re-tuned since, so follow the list where the two differ.*
 
 ## Talents
 
@@ -72,7 +70,7 @@ The simulator's own Balance rotation on the simulator's Moonkin build: start two
 
 **Gear: the three lists** (each list's own set for this build, chosen in a full raid in the community simulator; each item opens its Wowhead page):
 
-**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 733; True Pre-BiS 873 (+19.1% over Easy Pre-BiS); True BiS 873 (+19.1% over Easy Pre-BiS).
+**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 733; True Pre-BiS 873 (+19.1% over Easy Pre-BiS); True BiS 873 (+19.1% over Easy Pre-BiS), the same as True Pre-BiS within the noise (under 0.2% on both seeds).
 
 #### Easy Pre-BiS
 
@@ -168,7 +166,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Shoulders | [Feralheart Spaulders](https://www.wowhead.com/forever/item=226778) | Tier 0.5 chain, sold by Mokvar | - |
 | Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Chest | [Feralheart Vest](https://www.wowhead.com/forever/item=226776) | Tier 0.5 chain, sold by Mokvar | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Wrist | [Dryad's Wrist Bindings](https://www.wowhead.com/forever/item=19595) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Kelm Hargunth | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Wrist | [Dryad's Wrist Bindings](https://www.wowhead.com/forever/item=19595) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
 | Hands | [Feralheart Hands](https://www.wowhead.com/forever/item=226777) | Tier 0.5 chain, sold by Mokvar | [Enchant Gloves - Arcane Power](https://www.wowhead.com/forever/spell=1213626) (needs Skin of Shadow x2) |
 | Waist | [Feralheart Sash](https://www.wowhead.com/forever/item=226772) | Tier 0.5 chain, sold by Mokvar | - |
 | Legs | [Ironfeather Leggings](https://www.wowhead.com/forever/item=252486) | crafted, Leatherworking | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
@@ -211,7 +209,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 #### True BiS
 
-*everything obtainable: True Pre-BiS plus raid content open now (today only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, open on 2026-12-09); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 62.6.
+*everything obtainable: True Pre-BiS plus raid content open when these lists were made (only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, opened on 2026-12-09, after the lists); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 62.6.
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -253,7 +251,7 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 | Shoulders | [Feralheart Spaulders](https://www.wowhead.com/forever/item=226778) | Tier 0.5 chain, sold by Mokvar | - |
 | Back | [Arcanoweave Cloak](https://www.wowhead.com/forever/item=272411) | Pix Xizzix, for Tarnished Undermine Reals | - |
 | Chest | [Feralheart Vest](https://www.wowhead.com/forever/item=226776) | Tier 0.5 chain, sold by Mokvar | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
-| Wrist | [Dryad's Wrist Bindings](https://www.wowhead.com/forever/item=19595) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Kelm Hargunth | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
+| Wrist | [Dryad's Wrist Bindings](https://www.wowhead.com/forever/item=19595) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/spell=1220624) (needs Essence of Undeath x12, Purple Lotus x2) |
 | Hands | [Feralheart Hands](https://www.wowhead.com/forever/item=226777) | Tier 0.5 chain, sold by Mokvar | [Enchant Gloves - Arcane Power](https://www.wowhead.com/forever/spell=1213626) (needs Skin of Shadow x2) |
 | Waist | [Feralheart Sash](https://www.wowhead.com/forever/item=226772) | Tier 0.5 chain, sold by Mokvar | - |
 | Legs | [Ironfeather Leggings](https://www.wowhead.com/forever/item=252486) | crafted, Leatherworking | [Arcanum of Focus](https://www.wowhead.com/forever/item=18330) |
@@ -313,7 +311,7 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 - [Balance — Raid (38/0/13)](../research/raid/builds/balance-eclipse-preset-raid.md) (38/0/13, 868 DPS in a full raid) — [open the talent tree](https://talentsforever.com/druid/60/5532223115221301--5053-12)
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*
 
-*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a neutral target type (bonuses against a creature type are not counted); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
+*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
 

@@ -10,7 +10,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60); it beat the hand-made build (Leveling — Enhancement), which stays below as the alternative. A model of the beta, to check at launch.
 
-**Signature spells:** 79% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Stormstrike, Earth Shock; this build never casts Windfury Weapon, Flametongue Weapon, Flame Shock) (the spec's rule: at least 60%; **Stormstrike** cast at level 60).
+**Signature spells:** 75% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Stormstrike, Earth Shock; this build never casts Windfury Weapon, Flametongue Weapon, Flame Shock) (the spec's rule: at least 60%; **Stormstrike** cast at level 60).
 
 ## How to play
 

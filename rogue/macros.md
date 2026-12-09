@@ -162,6 +162,7 @@ Mutilate builds (the Assassination leveling build takes Mutilate at level 40; be
 - **Replaces:** The finisher key and the Cold Blood key.
 - **Frees:** One key.
 - **Fill it with:** Blind, or leave it free: the tuned rotation never casts Kick (2026-11-15).
+- **Only for a build that has Cold Blood.** The Assassination leveling build takes it at 25; the Assassination raid build does not take it (check the talent link of the raid page you follow), so in a raid keep Eviscerate on its own key.
 - **Why it works:** Off the global cooldown, as for Combat. The Assassination leveling build has Cold Blood from level 25. It fires on every Eviscerate, including the small one that kills a mob, so press it at 5 points.
 
 ## Subtlety and Combat-Subtlety

@@ -49,6 +49,9 @@
 - [ ] Is there a cat Mangle rank? The demo talent is bear-only.
 - [ ] Rend and Tear rank scaling.
 
+**Balance — Raid (the simulator's Moonkin, Nature's Focus moved)** (`druid/research/raid/builds/balance-moonkin-sim-raid.md`)
+- [ ] Eclipse's trigger and Wrath's weave in Forever: check the rotation's Wrath-Starfire alternation against a combat log at launch.
+
 **Balance — Raid (the simulator's Moonkin, Eclipse)** (`druid/research/raid/builds/balance-eclipse-preset-raid.md`)
 - [ ] Eclipse's trigger and Wrath's weave in Forever: check the rotation's Wrath-Starfire alternation against a combat log at launch.
 

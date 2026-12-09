@@ -7,6 +7,7 @@ and raidsim/ml_builds.py --rank (_reference/dps-rankings.md). Without the file t
 import functools
 import json
 import pathlib
+import re
 
 HERE = pathlib.Path(__file__).resolve().parent
 LINKS = HERE / "raidsim" / "gear-links.json"
@@ -148,8 +149,8 @@ LIST_DEF = {"dungeon": "dungeons and quests: no crafted gear, no auction house, 
             "prebis": "everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus "
                       "count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; "
                       "honor-rank gear in its own line below the set",
-            "bis": "everything obtainable: True Pre-BiS plus raid content open now (today only the summoned Abyssal lords of Silithus; "
-                   "the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, open on 2026-12-09); the set differs from True Pre-BiS "
+            "bis": "everything obtainable: True Pre-BiS plus raid content open when these lists were made (only the summoned Abyssal lords of Silithus; "
+                   "the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, opened on 2026-12-09, after the lists); the set differs from True Pre-BiS "
                    "only where a raid-class item wins"}
 KIND_WORDS = {"dungeon_drop_easy": "dungeon", "dungeon_drop": "dungeon", "world_drop": "world drop", "quest": "quest", "quest_ubrs": "quest",
               "quest_traded": "quest (its turn-in comes from the auction house)",
@@ -375,6 +376,18 @@ def _ah_copper(iid):
     return (f or {}).get("price_copper")
 
 
+@functools.lru_cache(maxsize=None)
+def _pvp_item(iid):
+    """An item the simulator's database sells only for PvP: an honor or rank source, or a battleground quartermaster."""
+    srcs = (_items().get(iid) or {}).get("sources") or []
+    return any("pvp" in x or (x.get("soldBy") or {}).get("npcName") in BG_SIDE for x in srcs)
+
+
+@functools.lru_cache(maxsize=None)
+def _pvp_ids():
+    return frozenset(i for i in _items() if _pvp_item(i))
+
+
 def raced_alt(ctx, row, non_ah=False, exclude=()):
     """(name, url, percent less) of the raced runner-up for a row's slot in its list, or None: the auction race's previous item when that
     item was adopted by it (unless `non_ah` and the previous item is itself an auction buy), else the one-slot pass's best candidate for
@@ -382,13 +395,15 @@ def raced_alt(ctx, row, non_ah=False, exclude=()):
     if not ctx:
         return None
     cls, spec, key = ctx[:3]
+    if str(key).endswith("nopvp"):   # (2026-12-09, the Delegator's read F33: the no-PvP set's runner-up had been a PvP reward)
+        exclude = set(exclude) | _pvp_ids()
     # (2026-12-01) the forced passes' own records first: the slot's winner against its raced runner-up (damage: both seeds, the page
     # setting; healers: capacity on 1,000 seeds)
     fr = _forced().get(f"{cls}|{spec}|{key}|{row.get('index')}") or _forced_heal().get(f"{cls}|{spec}|{key}")
-    if fr and fr.get("winner") == row.get("id") and fr.get("runner_up"):
+    if fr and fr.get("winner") == row.get("id") and fr.get("runner_up") and fr["runner_up"] not in exclude:
         return (fr["runner_up_name"], f"https://www.wowhead.com/forever/item={fr['runner_up']}", fr["runner_up_less"])
     ar = _alt_races().get(f"{cls}|{spec}|{key}|{row.get('index')}")
-    if ar and ar.get("alt") and ar.get("item") == row.get("id"):   # the exact race (deep-runs/alt_race_1201.py), before any screen
+    if ar and ar.get("alt") and ar.get("item") == row.get("id") and ar["alt"] not in exclude:   # the exact race (deep-runs/alt_race_1201.py), before any screen
         return (ar["alt_name"], f"https://www.wowhead.com/forever/item={ar['alt']}", ar["less"])
     exclude = set(exclude) | set(ctx[3] if len(ctx) > 3 else ())   # the set's own items: never the item already in the other ring slot
     lst = f"{cls}|{spec}|{key.split('-')[0]}"
@@ -398,7 +413,7 @@ def raced_alt(ctx, row, non_ah=False, exclude=()):
     a = auc.get((lst, row.get("id")))
     if a and a[0]:
         ids = [next((int(i) for i, r in src.items() if r.get("name") == n), None) for n in a[0]]
-        if not (non_ah and any(i and _ah_buy(i) for i in ids)):
+        if not (non_ah and any(i and _ah_buy(i) for i in ids)) and not any(i in exclude for i in ids if i):
             return (" + ".join(a[0]), None, abs(a[1]))
     cands = slot.get((lst, row.get("index")))
     if not cands:
@@ -443,6 +458,46 @@ def source_words(row):
     return ", ".join(x for x in (kind, detail) if x) or "-"
 
 
+# battleground factions and their quartermasters by side (2026-12-09, the Delegator's read F31: a Horde table's row had read "Stormpike Guard,
+# Exalted, sold by Grunnda Wolfheart" and "Silverwing Sentinels, Exalted, sold by Kelm Hargunth": the record keeps one side's faction)
+BG_SIDE = {"Stormpike Guard": "alliance", "Silverwing Sentinels": "alliance", "The League of Arathor": "alliance",
+           "Frostwolf Clan": "horde", "Warsong Outriders": "horde", "The Defilers": "horde",
+           "Gaelden Hammersmith": "alliance", "Thanthaldis Snowgleam": "alliance", "Illiyana Moonblaze": "alliance",
+           "Grunnda Wolfheart": "horde", "Jekyll Flandring": "horde", "Kelm Hargunth": "horde"}
+BG_TWIN = {"Stormpike Guard": "Frostwolf Clan", "Silverwing Sentinels": "Warsong Outriders", "The League of Arathor": "The Defilers",
+           "Gaelden Hammersmith": "Grunnda Wolfheart", "Thanthaldis Snowgleam": "Jekyll Flandring", "Illiyana Moonblaze": "Kelm Hargunth"}
+BG_TWIN.update({v: k for k, v in list(BG_TWIN.items())})
+
+
+def side_words(text, side):
+    """A battleground source in a faction's table names that faction's reputation and quartermaster; in a shared table (side None) a
+    row whose faction and quartermaster are of different sides names both sides."""
+    m = re.match(r"battleground \((.+?) \(Alliance\) or (.+?) \(Horde\), ([A-Za-z]+)\)(.*)$", text)
+    if m and side in ("alliance", "horde"):
+        fac = m.group(1) if side == "alliance" else m.group(2)
+        rest = m.group(4)
+        v = re.search(r"sold by (.+?) \(Alliance\) or sold by (.+?) \(Horde\)", rest)
+        if v:
+            rest = rest[:v.start()] + "sold by " + (v.group(1) if side == "alliance" else v.group(2)) + rest[v.end():]
+        text = f"battleground ({fac}, {m.group(3)}){rest}"
+    names = sorted(BG_SIDE, key=len, reverse=True)
+    found = [n for n in names if n in text]
+    if not found:
+        return text
+    if side in ("alliance", "horde"):
+        for n in found:
+            if BG_SIDE[n] != side and n in BG_TWIN:
+                text = text.replace(n, BG_TWIN[n])
+        return text
+    sides = {BG_SIDE[n] for n in found}
+    m = re.match(r"battleground \(([^(),]+), ([A-Za-z]+)\), sold by ([^,|]+?)\s*$", text)
+    if len(sides) > 1 and m and m.group(1) in BG_TWIN and m.group(3) in BG_TWIN:
+        a, h = (m.group(1), BG_TWIN[m.group(1)]) if BG_SIDE[m.group(1)] == "alliance" else (BG_TWIN[m.group(1)], m.group(1))
+        va, vh = (m.group(3), BG_TWIN[m.group(3)]) if BG_SIDE[m.group(3)] == "alliance" else (BG_TWIN[m.group(3)], m.group(3))
+        return f"battleground ({a} (Alliance) or {h} (Horde), {m.group(2)}), sold by {va} (Alliance) or sold by {vh} (Horde)"
+    return text
+
+
 def _alt_text(alt):
     name, url, less = alt
     # a candidate level with or ahead of the shown item on the pass's screen reads "about as good" (inside its noise: the item stays
@@ -461,7 +516,7 @@ def list_rows(rows, ctx=None):
         tags = (" **PvP**" if m.get("pvp") else "") + (f" *(you need {m['profession']})*" if m.get("profession") else "") \
             + (" *(effect not simulated)*" if row.get("effect_not_simulated") else "")
         h = dict(row["hard"]) if row.get("hard") else None
-        sw = source_words(row)
+        sw = side_words(source_words(row), (ctx[2].split("-")[1] if ctx and len(ctx) > 2 and "-" in str(ctx[2]) else None))
         if h and h.get("why") == "an epic only the auction house sells (a world drop)" and not sw.startswith(("world drop: the auction",
                                                                                                                   "auction house")):
             # (2026-12-01, finding 9) a bound boss drop is no auction buy: the Abyssal lords' rings and necklaces
@@ -620,6 +675,12 @@ def lists_section(cls, spec_name, role=None, lacks=None):
         for t in LIST_ORDER:
             if t in d:
                 gap = f" ({d[t] / d['dungeon'] - 1:+.1%} over Easy Pre-BiS)" if t != "dungeon" and "dungeon" in d else ""
+                # (2026-12-09, the Delegator's read D29) a later list that reads lower than the one before it by under 0.2% on both seeds
+                # is the same within the noise: say so, so a player does not read True BiS as losing to True Pre-BiS
+                prev = LIST_ORDER[LIST_ORDER.index(t) - 1] if LIST_ORDER.index(t) else None
+                if pt and not tank and prev in d and d[t] < d[prev] and all(
+                        abs((pt[t].get(k) or 0) / ((pt[prev].get(k) or 1)) - 1) < 0.002 for k in ("seed1", "seed2")):
+                    gap += f", the same as {LIST_NAME[prev]} within the noise (under 0.2% on both seeds)"
                 parts.append(f"{LIST_NAME[t]} {d[t]:.2f}{gap}" if tank else f"{LIST_NAME[t]} {d[t]:.0f}{gap}")
         o += ["**This build in each list's set** (" + ("tank value against the page's reference build, the page setting, 10,000 fights "
               "on two seeds; True Pre-BiS is the page's tank value" if tank else "the page setting, 10,000 fights on two seeds; "
@@ -657,7 +718,14 @@ def lists_section(cls, spec_name, role=None, lacks=None):
         elif rv and rv.get("slots"):   # (2026-11-23b) honor-rank gear: a short variant under the list, never in its set
             parts = []
             for y in rv["slots"]:
-                twin = (f" ({y['faction']}; {y['twin_for']}: [{y['twin_name']}]({y['twin_url']}))" if y.get("twin_name") else "")
+                # (2026-12-09, the Delegator's read F32: the other side's entry is its best item for the slot with rank gear allowed, no
+                # rank twin; when that is the set's own item it read "Alliance: Felstriker ... in place of Felstriker")
+                if y.get("twin_name") and y.get("twin_name") == y.get("main_name"):
+                    twin = f" ({y['faction']} only; {y['twin_for']}: keep [{y['twin_name']}]({y['twin_url']}))"
+                elif y.get("twin_name"):
+                    twin = f" ({y['faction']} only; {y['twin_for']}: [{y['twin_name']}]({y['twin_url']}))"
+                else:
+                    twin = ""
                 was = f" in place of [{y['main_name']}]({y['main_url']})" if y.get("main_name") else ""
                 parts.append(f"{y['slot']}: [{y['name']}]({y['url']}){twin}{was}")
             g = rv.get("gain")

@@ -10,7 +10,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 
-*Signature spells: not checked for this build in its rotation yet (fightlab/signature_audit.py).*
+**Signature spells:** 14% of the damage at level 60 in the fight lab comes from the spec's core spells (your pet).
 
 ## How to play
 
@@ -41,7 +41,7 @@ Demonology levels on the Voidwalker: its talents make the demon both the tank an
 
 **Caveats**
 
-- This build has no Decimation and no Improved Health Funnel, so the **Soul Fire** and in-fight **Health Funnel** lines do not apply.
+- **Soul Fire** (48) as a filler was worth about 0.7% per kill in the fight lab (tried at 50), but each cast costs a Soul Shard, which the lab gives free, so the rotation leaves it out (this build has no Decimation to make it cheaper). With no Improved Health Funnel, heal the Voidwalker between fights, not in a fight.
 - **Fel Vitality** (levels 18, 20-21: 15% more health and mana for the Voidwalker, 15% more mana for you), **Demonic Embrace** (22-23: 6% more Stamina) and **Demonic Aegis** (25-26: **Demon Armor** 30% stronger) fill the tiers on the way to **Soul Link** (30) and **Master Demonologist**. The leveling filler passes of 2026-11-20 and 2026-11-21 moved three points into **Fel Vitality** (0.1-0.2% faster per kill each), the fifth **Master Demonologist** point into **Suppression** (0.2%), and Improved Imp's three points, which only strengthen the Imp, into **Demonic Embrace** and **Improved Voidwalker** (no slower).
 - When a mob reaches you, cast **Death Coil** (level 42) if you are below about 60% health (it heals you for its damage), otherwise **Fear** it and let the Voidwalker take it back.
 - The Affliction/Demonology hybrid plays this same list with other talents; its page and guide show the difference.

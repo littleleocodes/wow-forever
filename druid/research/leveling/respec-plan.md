@@ -6,16 +6,12 @@ Talentless baseline: 90 h for levels 10-60 under these assumptions.
 
 ## Recommended schedule
 
-- **Levels 10-30: feral-cat-dps -> level-30 build (0/21/0)**
-  - at level 10: **Feral Combat**: Ferocity 1
-  - at level 30: **Feral Combat**: Ferocity 5, Thick Hide 3, Feral Swiftness 2, Sharpened Claws 2, Savage Fury 2, Furor 1, Predatory Strikes 3, Blood Frenzy 2, Leader of the Pack 1
-  - order: 10-14 Ferocity x5, 15-17 Thick Hide x3, 18-19 Feral Swiftness x2, 20-21 Sharpened Claws x2, 22-23 Savage Fury x2, 24 Furor, 25-27 Predatory Strikes x3, 28-29 Blood Frenzy x2, 30 Leader of the Pack
-- **Levels 31-60: balance-dps -> level-30 build (21/0/0)** (respec here)
-  - at level 31: **Balance**: Improved Wrath 5, Moonglow 3, Improved Moonfire 2, Nature's Majesty 2, Nature's Splendor 1, Improved Entangling Roots 2, Improved Starfire 5, Eclipse 2
-  - at level 60: **Balance**: Improved Wrath 5, Moonglow 3, Improved Moonfire 2, Nature's Majesty 2, Nature's Splendor 1, Improved Entangling Roots 3, Improved Starfire 5, Eclipse 3, Nature's Grace 1, Vengeance 5, Moonfury 5, Moonkin Form 1, Genesis 1; **Restoration**: Heart of the Wild 5, Reflection 3, Naturalist 5, Subtlety 1
-  - order: 32 Eclipse, 33 Nature's Grace, 34 Vengeance, 35-37 Moonfury x3, 38-39 Vengeance x2, 40 Moonkin Form, 41-42 Vengeance x2, 43-44 Moonfury x2, 45 Improved Entangling Roots, 46-50 Heart of the Wild x5, 51 Reflection, 52-56 Naturalist x5, 57-58 Reflection x2, 59 Subtlety, 60 Genesis
+- **Levels 10-60: balance-dps -> level-50 build (31/0/10)**
+  - at level 10: **Balance**: Starlight Wrath 1
+  - at level 60: **Balance**: Starlight Wrath 5, Moon and Stars 2, Moonglow 3, Nature's Majesty 2, Nature's Splendor 1, Improved Entangling Roots 3, Vengeance 5, Eclipse 3, Nature's Grace 1, Improved Starfire 2, Dreamstate 1, Genesis 2, Moonkin Form 1; **Restoration**: Heart of the Wild 5, Reflection 3, Naturalist 5; **Feral Combat**: Ferocity 5, Feral Swiftness 2
+  - order: 10-14 Starlight Wrath x5, 15-16 Moon and Stars x2, 17-19 Moonglow x3, 20-21 Nature's Majesty x2, 22 Nature's Splendor, 23-24 Improved Entangling Roots x2, 25-29 Vengeance x5, 30-32 Eclipse x3, 33 Nature's Grace, 34-35 Improved Starfire x2, 36 Improved Entangling Roots, 37 Dreamstate, 38-39 Genesis x2, 40 Moonkin Form, 41-45 Heart of the Wild x5, 46 Reflection, 47-51 Naturalist x5, 52-53 Reflection x2, 54-58 Ferocity x5, 59-60 Feral Swiftness x2
 
-Total: **62.8 h** (30.2% faster than talentless), 1 respec.
+Total: **55.2 h** (38.6% faster than talentless), no respec.
 
 ## Best schedule if you stay in one spec model
 
@@ -30,27 +26,27 @@ Total: **73.0 h** (18.8% faster than talentless), no respec.
 
 ### balance-dps
 
-- **Levels 10-60: balance-dps -> level-40 build (31/0/0)**
-  - at level 10: **Balance**: Improved Wrath 1
-  - at level 60: **Balance**: Improved Wrath 5, Improved Moonfire 2, Moonglow 3, Nature's Majesty 2, Nature's Splendor 1, Improved Entangling Roots 3, Improved Starfire 5, Eclipse 3, Nature's Grace 1, Vengeance 5, Moonfury 5, Moonkin Form 1, Genesis 1; **Restoration**: Heart of the Wild 5, Reflection 3, Naturalist 5, Subtlety 1
-  - order: 10-14 Improved Wrath x5, 15-16 Improved Moonfire x2, 17-19 Moonglow x3, 20-21 Nature's Majesty x2, 22 Nature's Splendor, 23-24 Improved Entangling Roots x2, 25-29 Improved Starfire x5, 30-32 Eclipse x3, 33 Nature's Grace, 34 Vengeance, 35 Moonfury, 36-39 Vengeance x4, 40 Moonkin Form, 41-44 Moonfury x4, 45 Improved Entangling Roots, 46-50 Heart of the Wild x5, 51 Reflection, 52-56 Naturalist x5, 57-58 Reflection x2, 59 Subtlety, 60 Genesis
+- **Levels 10-60: balance-dps -> level-50 build (31/0/10)**
+  - at level 10: **Balance**: Starlight Wrath 1
+  - at level 60: **Balance**: Starlight Wrath 5, Moon and Stars 2, Moonglow 3, Nature's Majesty 2, Nature's Splendor 1, Improved Entangling Roots 3, Vengeance 5, Eclipse 3, Nature's Grace 1, Improved Starfire 2, Dreamstate 1, Genesis 2, Moonkin Form 1; **Restoration**: Heart of the Wild 5, Reflection 3, Naturalist 5; **Feral Combat**: Ferocity 5, Feral Swiftness 2
+  - order: 10-14 Starlight Wrath x5, 15-16 Moon and Stars x2, 17-19 Moonglow x3, 20-21 Nature's Majesty x2, 22 Nature's Splendor, 23-24 Improved Entangling Roots x2, 25-29 Vengeance x5, 30-32 Eclipse x3, 33 Nature's Grace, 34-35 Improved Starfire x2, 36 Improved Entangling Roots, 37 Dreamstate, 38-39 Genesis x2, 40 Moonkin Form, 41-45 Heart of the Wild x5, 46 Reflection, 47-51 Naturalist x5, 52-53 Reflection x2, 54-58 Ferocity x5, 59-60 Feral Swiftness x2
 
-Total: **65.4 h** (27.3% faster than talentless), no respec.
+Total: **55.2 h** (38.6% faster than talentless), no respec.
 
 ## Never respec: best single plan
 
 | Plan | Hours 10-60 | vs. schedule |
 |---|---|---|
-| balance-dps -> level-40 build (31/0/0) | 65.4 | +2.6 h |
-| balance-dps -> level-30 build (21/0/0) | 65.4 | +2.7 h |
-| balance-dps -> level-50 build (35/0/6) | 65.4 | +2.7 h |
-| balance-dps -> level-60 build (35/7/9) | 65.7 | +2.9 h |
-| balance-dps -> level-20 build (11/0/0) | 66.7 | +3.9 h |
-| feral-cat-dps -> level-50 build (9/23/9) | 73.0 | +10.3 h |
-| feral-cat-dps -> level-60 build (9/30/12) | 73.1 | +10.4 h |
-| feral-cat-dps -> level-40 build (9/22/0) | 73.2 | +10.4 h |
-| feral-cat-dps -> level-30 build (0/21/0) | 73.3 | +10.5 h |
-| feral-cat-dps -> level-20 build (9/2/0) | 73.7 | +10.9 h |
+| balance-dps -> level-50 build (31/0/10) | 55.2 | -0.0 h |
+| balance-dps -> level-60 build (31/7/13) | 55.2 | -0.0 h |
+| balance-dps -> level-30 build (21/0/0) | 55.3 | +0.1 h |
+| balance-dps -> level-40 build (31/0/0) | 55.3 | +0.1 h |
+| balance-dps -> level-20 build (11/0/0) | 55.4 | +0.1 h |
+| feral-cat-dps -> level-50 build (9/23/9) | 73.0 | +17.8 h |
+| feral-cat-dps -> level-60 build (9/30/12) | 73.1 | +17.9 h |
+| feral-cat-dps -> level-40 build (9/22/0) | 73.2 | +17.9 h |
+| feral-cat-dps -> level-30 build (0/21/0) | 73.3 | +18.0 h |
+| feral-cat-dps -> level-20 build (9/2/0) | 73.7 | +18.4 h |
 
 ## Leveling score by level (fraction of time per kill saved)
 
@@ -61,11 +57,11 @@ Total: **65.4 h** (27.3% faster than talentless), no respec.
 | feral-cat-dps -> level-40 build (9/22/0) | +0.8% | +5.6% | +3.8% | +9.0% | +14.0% | +16.1% | +20.5% | +21.8% | +22.6% | +24.6% | +26.1% |
 | feral-cat-dps -> level-50 build (9/23/9) | +0.8% | +5.5% | +3.8% | +8.9% | +14.0% | +16.5% | +20.2% | +21.4% | +23.5% | +25.0% | +26.5% |
 | feral-cat-dps -> level-60 build (9/30/12) | +0.8% | +5.5% | +3.8% | +8.9% | +14.0% | +16.5% | +20.2% | +21.8% | +23.2% | +24.4% | +26.6% |
-| balance-dps -> level-20 build (11/0/0) | +1.4% | +11.5% | +21.0% | +26.3% | +34.7% | +44.5% | +51.1% | +55.8% | +56.2% | +57.5% | +58.7% |
-| balance-dps -> level-30 build (21/0/0) | +1.4% | +11.5% | +19.3% | +25.5% | +35.9% | +45.9% | +53.0% | +56.9% | +57.1% | +58.7% | +59.5% |
-| balance-dps -> level-40 build (31/0/0) | +1.4% | +10.6% | +19.3% | +25.5% | +35.9% | +45.9% | +53.1% | +56.9% | +57.1% | +58.7% | +59.5% |
-| balance-dps -> level-50 build (35/0/6) | +1.4% | +10.6% | +19.3% | +25.5% | +35.9% | +45.9% | +53.0% | +56.7% | +57.1% | +58.7% | +59.5% |
-| balance-dps -> level-60 build (35/7/9) | +1.4% | +10.6% | +19.3% | +25.5% | +35.9% | +45.9% | +53.0% | +56.7% | +57.1% | +58.1% | +59.6% |
+| balance-dps -> level-20 build (11/0/0) | +1.4% | +11.5% | +29.6% | +33.0% | +39.9% | +48.2% | +56.9% | +57.1% | +58.7% | +59.5% | +59.6% |
+| balance-dps -> level-30 build (21/0/0) | +1.4% | +10.6% | +28.2% | +33.0% | +39.9% | +48.2% | +56.9% | +57.1% | +58.7% | +59.5% | +59.6% |
+| balance-dps -> level-40 build (31/0/0) | +1.4% | +10.6% | +28.2% | +33.0% | +39.9% | +48.2% | +56.9% | +57.1% | +58.7% | +59.5% | +59.6% |
+| balance-dps -> level-50 build (31/0/10) | +1.4% | +10.6% | +28.2% | +33.0% | +39.9% | +48.2% | +56.9% | +57.1% | +58.7% | +59.5% | +61.0% |
+| balance-dps -> level-60 build (31/7/13) | +1.4% | +10.6% | +28.2% | +33.0% | +39.9% | +48.2% | +56.9% | +57.1% | +58.7% | +59.5% | +61.0% |
 
 ## Reading it
 

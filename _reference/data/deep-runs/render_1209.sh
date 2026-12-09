@@ -16,7 +16,9 @@ MC=$D/characters/cache/market-110.json
 SAVE=$D/deep-runs/r1209/market-110.working.json
 cp "$MC" "$SAVE" && git show HEAD:$MC > "$MC"
 echo "=== $(date +%F_%H:%M) market cache: committed copy in, working copy saved" >> $LOG
-for s in "render_builds.py" "raidsim/ml_builds.py --rank" "render_modes.py" "render_tier_list.py" "guides.py --check --write" "page_lint.py --write"; do
+# 2026-12-09 (the Delegator's read, E30): the full regen step, not a hand-picked subset: the first copy of this script left out
+# signature_audit (every leveling signature line read "not checked") and the research renderers (27 research pages dated 2026-12-01)
+for s in "raidsim/ml_builds.py --rank" "rebuild.py --steps regen" "guides.py --check --write"; do
   echo "##### $(date +%F_%H:%M) $s" >> $LOG
   python -u $D/$s < /dev/null >> $LOG 2>&1
   echo "=== $(date +%F_%H:%M) $s rc=$?" >> $LOG

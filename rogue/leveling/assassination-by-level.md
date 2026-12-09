@@ -258,7 +258,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 **If the fight goes wrong:** Below half your health, while the mob has more than 30% of its own: **Evasion**. **Gouge** for a breather. **Vanish** is the emergency exit.
 
 - Q keeps its job: change the Q macro's spell to **Mutilate** (the [macros page](../macros.md) has it).
-- **Mutilate** hits 20% harder on a mob your Deadly Poison is on, but the fight lab still kills faster with **Instant Poison** on both weapons: keep it.
+- **Mutilate** hits 50% harder on a mob your Deadly Poison is on, but the fight lab still kills faster with **Instant Poison** on both weapons: keep it.
 - From 41 the points go to Combat: **Lightning Reflexes** (41-42) is dodge, **Coup de Grace** (43-45) a bigger **Eviscerate**, **Puncturing Wounds** (46-48) crit on **Mutilate**, **Precision** (49-51) hit, **Deflection** (52-53) parry, **Composure** (54-55) a cheaper opener, **Flawless Execution** (56) a cheaper **Eviscerate**, **Aggression** (57-58) a harder one, **Weapon Expertise** (59-60) fewer dodges and parries.
 - Adrenaline Rush, Blade Flurry and Riposte belong to Combat builds. This one does not take them.
 

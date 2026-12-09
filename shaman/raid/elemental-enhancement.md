@@ -26,7 +26,7 @@ Between these, your white swings do the rest.
 
 ## Why this rotation
 
-This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **Maelstrom Weapon** with Elemental's **Elemental Devastation**, **Call of Flame** and **Trial by Fire**. It plays the Enhancement raid list: **Flame Shock**, **Stormstrike**, **Earth Shock**, an instant **Lightning Bolt** at 5 **Maelstrom Weapon** stacks and **Fire Nova** between your swings, which with **Windfury Weapon** do the most damage; **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem** and **Magma Totem** down. 927 DPS in a full raid.
+This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **Maelstrom Weapon** with Elemental's **Elemental Devastation**, **Call of Flame** and **Trial by Fire**. It plays the Enhancement raid list: **Flame Shock**, **Stormstrike**, an instant **Lightning Bolt** at 5 **Maelstrom Weapon** stacks, **Earth Shock** and **Fire Nova** between your swings, which with **Windfury Weapon** do the most damage; **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem** and **Magma Totem** down. 998 DPS in a full raid.
 
 **Why it works**
 
@@ -51,8 +51,6 @@ This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **M
 
 - In the last 10 seconds, skip **Flame Shock** (its burn would not finish) and use **Earth Shock**.
 - In a party of warriors and rogues, your **Windfury Totem** serves them too: keep it down rather than another Air totem.
-
-*This guide was written for the rotation of 2026-11-17; the list above was re-tuned since, so follow the list where the two differ.*
 
 ## Talents
 
@@ -158,7 +156,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 *Set bonus not simulated: The Five Thunders (5 pieces): an effect the simulator does not play*
 *Currency: 150 Tarnished Undermine Reals.*
 
-**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.4% DPS on the same fights): Feet: [Premier Centurion's Mail Boots](https://www.wowhead.com/forever/item=273336) (Horde; Alliance: [Premier Knight-Champion's Scalemail Boots](https://www.wowhead.com/forever/item=274198)) in place of [Treads of The Five Thunders](https://www.wowhead.com/forever/item=227023); Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Blackrock Slicer](https://www.wowhead.com/forever/item=13285).
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.4% DPS on the same fights): Feet: [Premier Centurion's Mail Boots](https://www.wowhead.com/forever/item=273336) (Horde only; Alliance: [Premier Knight-Champion's Scalemail Boots](https://www.wowhead.com/forever/item=274198)) in place of [Treads of The Five Thunders](https://www.wowhead.com/forever/item=227023); Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde only; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Blackrock Slicer](https://www.wowhead.com/forever/item=13285).
 
 **True Pre-BiS without PvP rewards** (the set most players can wear now):
 
@@ -187,7 +185,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 #### True BiS
 
-*everything obtainable: True Pre-BiS plus raid content open now (today only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, open on 2026-12-09); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 62.2.
+*everything obtainable: True Pre-BiS plus raid content open when these lists were made (only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, opened on 2026-12-09, after the lists); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 62.2.
 
 | Slot | Item | From | Enchant |
 |---|---|---|---|
@@ -213,7 +211,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 *Set bonus not simulated: The Five Thunders (5 pieces): an effect the simulator does not play*
 *Currency: 150 Tarnished Undermine Reals.*
 
-**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.9% DPS on the same fights): Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Blackrock Slicer](https://www.wowhead.com/forever/item=13285).
+**If you have the honor rank** (rank gear is not in the set above; with it allowed, +1.9% DPS on the same fights): Main hand: [Premier High Warlord's Destroyer](https://www.wowhead.com/forever/item=272682) (Horde only; Alliance: [Premier Grand Marshal's Demolisher](https://www.wowhead.com/forever/item=272858)) in place of [The Blackrock Slicer](https://www.wowhead.com/forever/item=13285).
 
 **True BiS without PvP rewards** (the set most players can wear now):
 
@@ -256,7 +254,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Waist (Cord o
 - Spiritcaller Leggings: its stats changed in the simulator's data after this page's (no expertise now, 11 spell power and 11 healing instead; Strength 16 to 18, Agility 14 to 12, Intellect 15 to 14): re-chosen at the next update.
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*
 
-*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a neutral target type (bonuses against a creature type are not counted); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
+*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
 

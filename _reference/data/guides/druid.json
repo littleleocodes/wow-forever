@@ -4,19 +4,19 @@
  "guides": {
   "Balance": {
    "raid": {
-    "plan": "The simulator's own Balance rotation on the simulator's Moonkin build: start two **Wrath** casts before the pull, keep **Moonfire** and **Insect Swarm** on the boss, cast **Starfire** while **Eclipse** has a charge and **Wrath** otherwise, about three **Starfire** to two **Wrath**. In the last 2.5 seconds, an instant **Moonfire**.",
+    "plan": "The simulator's own Balance rotation on the simulator's Moonkin build: start two **Wrath** casts before the pull, keep **Moonfire** and **Insect Swarm** on the boss, cast **Starfire** while **Eclipse** has a charge and **Wrath** otherwise, about 45 **Starfire** to 26 **Wrath** a fight. In the last 2.5 seconds, an instant **Moonfire**.",
     "why": [
-     "**Moonkin Form** for the whole fight: it gives all party or raid members within 45 yards 3% spell critical strike chance. You cannot heal while in the form.",
+     "**Moonkin Form** for the whole fight: it gives all party or raid members within 45 yards 3% critical strike chance, and 10% more Arcane and Nature damage for you. You cannot heal while in the form.",
      "**Wrath** first: the rotation starts two before the pull, timed so the first lands as the fight begins, because each landed **Wrath** gives **Eclipse** 2 charges (up to 4, for 15 seconds) and each charge makes one **Starfire** faster.",
-     "**Moonfire** whenever it has fallen off the boss, then **Insect Swarm** whenever it has fallen off, while more than 8 seconds of the fight are left: 14 and 11.5 casts a fight, 16% and 15% of your damage. Recast each one when it runs out, not before: recasting a running one throws away the ticks it had left.",
-     "**Starfire** while **Eclipse** has a charge left after the cast you are in: 44 casts a fight, 52% of your damage.",
-     "**Wrath** fills every other gap, and it goes first when **Moonfire** or **Insect Swarm** would run out during the cast, so the landing **Wrath** renews **Eclipse** before you recast the damage over time: 28 casts a fight, 17% of your damage."
+     "**Moonfire** whenever it has fallen off the boss, then **Insect Swarm** whenever it has fallen off, while more than 8 seconds of the fight are left: 14 and 11 casts a fight, 16% and 14% of your damage. Recast each one when it runs out, not before: recasting a running one throws away the ticks it had left.",
+     "**Starfire** while **Eclipse** has a charge left after the cast you are in: 45 casts a fight, 54% of your damage.",
+     "**Wrath** fills every other gap, and it goes first when **Moonfire** or **Insect Swarm** would run out during the cast, so the landing **Wrath** renews **Eclipse** before you recast the damage over time: 26 casts a fight, 16% of your damage."
     ],
     "caveats": [
      "Moving: **Starfire** needs 3 seconds standing still. Refresh **Insect Swarm** or **Moonfire** while you move, then go back to **Starfire**.",
      "Damage taken pushes your casts back, and this build has no **Nature's Focus**: press **Barkskin** (1-minute cooldown, no pushback for 15 seconds) when the raid is taking damage. The alternative below keeps all five points of that talent for 0.6% less damage.",
      "Five of the build's points do nothing on a boss: **Improved Entangling Roots** (Roots resists pushback), **Subtlety** 3 (less threat from your spells) and **Natural Shapeshifter** (cheaper shapeshifts). On trash they keep a Roots cast going under hits, your threat lower and your mana for a form change.",
-     "**Dreamstate** 2 does nothing in the simulator, which casts **Innervate** only on yourself (0.2 times a fight). In a raid your **Innervate** goes to a healer, and **Dreamstate** gives you its effect as well."
+     "**Dreamstate** 2 does nothing in the simulator, which casts **Innervate** only on yourself (0.7 times a fight). In a raid your **Innervate** goes to a healer, and **Dreamstate** gives you its effect as well."
     ],
     "diverge": [
      "In the last 2.5 seconds of a fight, cast **Moonfire**: its first hit lands at once, where a **Starfire** would not finish.",
@@ -25,9 +25,9 @@
      "If you end fights with mana to spare, give your **Innervate** to a healer: with **Dreamstate** you get its effect as well."
     ],
     "rotations": {
-     "balance-dps": "edf6f5794bcc"
+     "balance-dps": "8254204be036"
     },
-    "written": "2026-12-04"
+    "written": "2026-12-09"
    },
    "leveling": {
     "plan": "From 20 to 31 **Starfire** is your nuke whenever you can afford it, with **Moonfire** at the pull and **Wrath** to finish. From 32 (**Eclipse** 3/3) pull with an instant, then cast: **Moonfire** on the mob, **Wrath** while it runs in, then **Starfire** whenever **Eclipse** has shortened it or the mob cannot hit you, **Wrath** otherwise, and **Wrath** to finish. Eat between fights below 40% health: the tuned rules cast no heal, in a fight or between fights.",
@@ -57,7 +57,7 @@
   },
   "Feral Combat": {
    "raid": {
-    "plan": "A raid cat opens from **Prowl** with **Ravage**, keeps **Rip** and **Rake** bleeding on the boss, turns mana into energy with **Shifting Power**, fills with **Shred** from behind and spends high energy on **Ferocious Bite**. This is the official simulator's own Feral rotation (again since 2026-11-20, when it beat ours by 0.8% on this build; the version of 2026-11-23 is one flat list where the earlier one picked a group by the number of targets and the points in **Blood Frenzy**, and on one boss it presses the same); the conditions it names (the lines marked \"timing: see below\") are explained here. In a 3-minute raid fight: **Shred** 47 casts, **Shifting Power** 22, **Rake** 19, **Rip** 14, **Ferocious Bite** 7; **Rip** 25% of the damage, **Shred** 24%, white swings 23%, **Rake** 16%.",
+    "plan": "A raid cat opens from **Prowl** with **Ravage**, keeps **Rip** and **Rake** bleeding on the boss, turns mana into energy with **Shifting Power**, fills with **Shred** from behind and spends high energy on **Ferocious Bite**. This is the official simulator's own Feral rotation (again since 2026-11-20, when it beat ours by 0.8% on this build; the version of 2026-11-23 is one flat list where the earlier one picked a group by the number of targets and the points in **Blood Frenzy**, and on one boss it presses the same); the conditions it names (the lines marked \"timing: see below\") are explained here. In a 3-minute raid fight: **Shred** 49 casts, **Shifting Power** 22, **Rake** 19, **Rip** 12, **Ferocious Bite** 7; **Shred** 25% of the damage, white swings 23%, **Rip** 22%, **Rake** 15%.",
     "why": [
      "The opener: **Prowl** before the pull and **Dash** to close in, then **Ravage** while still prowling, from behind: 435% weapon damage plus 98 and a combo point. The rotation drops **Prowl** instead when the approach is too long for the opener to land.",
      "**Rip** (\"Rip due\"): put it back up as soon as it falls off. With this build's 2 points in **Blood Frenzy** and **Shifting Power** that is at 5 combo points, or at 4 when one more **Shred** would not leave the energy for **Rip** on the next global cooldown, and not with under 8 seconds of the fight left. **Rend and Tear** adds 15% to your melee abilities on a bleeding target.",
@@ -82,7 +82,7 @@
      "feral-cat-dps": "009fd2dc0fa6",
      "feral-bear-tank": "5065a32aa1af"
     },
-    "written": "2026-11-21"
+    "written": "2026-12-09"
    },
    "leveling": {
     "plan": "Level 10-19 as a bear, then as a cat: open every pull from **Prowl** behind the mob, bleed it with **Rake**, build combo points with **Claw** and finish with **Ferocious Bite** when it will kill. Heal in caster form between fights.",

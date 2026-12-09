@@ -4,34 +4,34 @@
  "guides": {
   "Elemental": {
    "raid": {
-    "plan": "**Lightning Bolt** fills every gap. Around it you keep a **Searing Totem** down and **Flame Shock** ticking, and cast **Chain Lightning** when two or more enemies stand together or when your mana is ahead of the time left. You play the same list from pull to kill. The official simulator ships no Elemental rotation, so this is the project's own: built on the deleted ElliotWood/Forever fork's preset and tuned in a full raid in 17 passes from 2026-09-28 to 2026-11-17; the play check of 2026-11-20 took out two lines that cast nothing (Lava Burst, no longer in Forever's spellbook, and an id the simulator does not know). This 31/11/9 build takes **Lightning Mastery**: about one and a half times a fight it gives 15 seconds of **Lightning Bolt** casts 0.5 seconds faster and **Chain Lightning** without its cooldown. In a 3-minute raid fight: **Lightning Bolt** 71 casts, **Chain Lightning** 13, **Flame Shock** 9, **Searing Totem** 4; **Lightning Bolt** 70% of the damage, **Chain Lightning** 14%, **Flame Shock** 11%, **Searing Totem** 4%.",
+    "plan": "**Lightning Bolt** fills every gap. Around it you keep a **Searing Totem** down and **Flame Shock** ticking, and cast **Chain Lightning** when two or more enemies stand together or when your mana is ahead of the time left. You play the same list from pull to kill. The official simulator ships no Elemental rotation, so this is the project's own: built on the deleted ElliotWood/Forever fork's preset and tuned in a full raid in 17 passes from 2026-09-28 to 2026-11-17; the play check of 2026-11-20 took out two lines that cast nothing (Lava Burst, no longer in Forever's spellbook, and an id the simulator does not know). This 31/11/9 build takes **Lightning Mastery**: about twice a fight it gives 15 seconds of **Lightning Bolt** casts 0.5 seconds faster and **Chain Lightning** without its cooldown. In a 3-minute raid fight: **Lightning Bolt** 65 casts, **Chain Lightning** 19, **Flame Shock** 9, **Searing Totem** 4; **Lightning Bolt** 64% of the damage, **Chain Lightning** 20%, **Flame Shock** 11%, **Searing Totem** 4%. 865 DPS in a full raid.",
     "why": [
      "**Searing Totem** first: a new one when the old has 2 seconds or less left, so it never lapses (it lasts 55 seconds, 4 a fight), but none in the last 10 seconds. It shoots an enemy within 20 yards; the simulator stands you 15 yards from the boss. It is 4% of your damage, with **Call of Flame**'s 15% and **Elemental Fury**'s bigger crits on it.",
      "**Flame Shock** whenever it is off the boss: 11% of your damage. With 3 points in **Call of Flame** it lasts 21 seconds and hits 15% harder, so it is recast about every 21 seconds; the shocks' 6-second cooldown never holds it up.",
      "Then your cooldowns and a potion: the simulated gear's trinkets (Talisman of Ephemeral Power twice a fight, Weakness Analyzer once) and a Demonic Rune (twice) whenever ready, a Major Mana Potion below 80% mana (about twice). This build has no class cooldown on that line.",
-     "**Chain Lightning** (6-second cooldown) on two or more targets whenever it is ready, and on one target while your mana is at least 50 for every second of the fight left (3,000 mana with a minute to go): 13 casts, 14% of your damage. On one target it deals about 8% more per cast than a **Lightning Bolt** in the same 2 seconds (this build's full-raid damage per cast), but costs 315 mana against 220, so on one target the list casts it only while you have mana to spare by that rule. Our rotation search lowered the threshold from 100 to 50 a second on 2026-11-04 (+2.2% on two seeds), and the list no longer saves Clearcasting for **Chain Lightning**.",
-     "**Lightning Bolt** is the filler, 71 casts and 70% of your damage, at the top rank (rank 10); the list drops to rank 8 only when it cannot pay for rank 10, 0.2 casts a fight in a full raid. **Elemental Alacrity** (3 points) makes **Lightning Bolt** and **Chain Lightning** 2-second casts. Start the first **Lightning Bolt** 2 seconds before the pull so it lands as the fight starts.",
+     "**Chain Lightning** (6-second cooldown) on two or more targets whenever it is ready, and on one target while your mana is at least 50 for every second of the fight left (3,000 mana with a minute to go): 19 casts, 20% of your damage. On one target it deals about 7% more per cast than a **Lightning Bolt** in the same 2 seconds (this build's full-raid damage per cast), but costs 315 mana against 220, so on one target the list casts it only while you have mana to spare by that rule. Our rotation search lowered the threshold from 100 to 50 a second on 2026-11-04 (+2.2% on two seeds), and the list no longer saves Clearcasting for **Chain Lightning**.",
+     "**Lightning Bolt** is the filler, 65 casts and 64% of your damage, at the top rank (rank 10); the list drops to rank 8 only when it cannot pay for rank 10, which never happened in the full-raid runs. **Elemental Alacrity** (3 points) makes **Lightning Bolt** and **Chain Lightning** 2-second casts. Start the first **Lightning Bolt** 2 seconds before the pull so it lands as the fight starts.",
      "The rest of the build feeds the bolts: **Concussion** adds 5% to **Lightning Bolt** and **Chain Lightning**, **Call of Thunder** and **Thundering Strikes** 5% crit each, **Elemental Fury** (5 points) 100% to your crit bonus (a spell crit deals 200% instead of 150%), **Lightning Overload** a 30% chance of a second, half-damage copy at no cost, and **Elemental Focus** sometimes makes your next damage spell free. **Convection** and **Shamanistic Focus** cut your mana costs. From Enhancement, **Ancestral Knowledge** adds 10% Intellect. From Restoration, **Tidal Focus** adds 5% to your chance to hit, **Mindfulness** keeps half your mana regeneration going while you cast, and **Natural Grace** takes 15% off your spells' threat. **Eye of the Storm** and **Elemental Reach** are there to reach the next tiers: the simulator finds no change without either."
     ],
     "caveats": [
      "**Lightning Overload** on **Chain Lightning**: in the simulator each target it hits rolls its own copy at a third of **Lightning Bolt**'s chance; the tooltip gives both 30%.",
      "Several targets: with two or more enemies close together the list casts **Chain Lightning** whenever it is ready (3 targets, each jump 30% weaker), and once your Fire totem has run out it drops a **Magma Totem** instead of a **Searing Totem**: 20 seconds, hitting enemies within 8 yards of it, at your feet.",
-     "Mana: in a full raid the list almost never runs short in 3 minutes: it falls back to rank 8 **Lightning Bolt** 0.2 times a fight. Without a raid's mana buffs, or in a longer fight, the **Chain Lightning** rule spends less on its own, as long as you count the time left right.",
+     "Mana: in a full raid the list almost never runs short in 3 minutes: it never fell back to rank 8 **Lightning Bolt** in the runs. Without a raid's mana buffs, or in a longer fight, the **Chain Lightning** rule spends less on its own, as long as you count the time left right.",
      "Your other totems: the simulated full raid already counts **Mana Spring Totem**, **Strength of Earth Totem** and **Windfury Totem** as up, so this list drops only your Fire totem. If you are your group's shaman, drop what your group needs at the pull: they last 5 minutes.",
-     "Ranks: the list casts **Flame Shock** at rank 5, the trainer's top rank: rank 6 comes from a class book that is not in Forever on the evidence there is (2026-11-20; checked again when the raids open on 2026-12-09).",
+     "Ranks: the list casts **Flame Shock** at rank 5, the trainer's top rank: rank 6 comes from a class book that is not in Forever on the evidence there is (2026-11-20; the raids opened on 2026-12-09, after these numbers; their loot is still to be checked for class books).",
      "Moving: **Flame Shock** (20 yards) and your totems are instant; the bolts are not."
     ],
     "diverge": [
      "In the last 10 seconds, do not drop a new **Searing Totem**: it would shoot only a few times. Cast a **Lightning Bolt** instead.",
      "On a boss that lives much longer than 3 minutes, count the real time left for the **Chain Lightning** rule: counted against a shorter fight, it spends mana you will need later.",
      "If the boss will die before a 2-second cast can finish, only an instant still lands: an **Earth Shock** hits harder at once than **Flame Shock** (the two share a cooldown).",
-     "If you play one of the 31-point builds under Other builds (32/11/8 or 31/11/9), press Lightning Mastery whenever it is ready (3-minute cooldown, about once a fight in the simulator): for 15 seconds it takes 0.5 seconds off each **Lightning Bolt** and removes **Chain Lightning**'s cooldown."
+     "If you play one of the 31-point builds under Other builds (32/11/8 or 31/11/9), press Lightning Mastery whenever it is ready (3-minute cooldown; about twice a fight in the simulator, at the pull and once more): for 15 seconds it takes 0.5 seconds off each **Lightning Bolt** and removes **Chain Lightning**'s cooldown."
     ],
     "rotations": {
-     "elemental-dps": "8c077f2cce20",
+     "elemental-dps": "37a8d695994c",
      "stormcaller-dps": "c1614c103cf9"
     },
-    "written": "2026-11-21"
+    "written": "2026-12-09"
    },
    "leveling": {
     "plan": "Kill as much as you can with **Lightning Bolt** before the mob reaches you, then use your shocks whenever they are ready and bolt between them while your mana holds. Mana is the limit: about a third of each kill is drinking in the fight lab.",
@@ -64,21 +64,21 @@
   },
   "Enhancement": {
    "raid": {
-    "plan": "Enhancement is a melee spec that spends mana: your two-hander and **Windfury Weapon** do the most damage, and between swings you press **Flame Shock**, **Stormstrike**, **Earth Shock**, an instant **Lightning Bolt** at 5 **Maelstrom Weapon** stacks and **Fire Nova**, in that order. Drop **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem** and **Magma Totem**, each again as it runs out. 945 DPS in a full raid.",
+    "plan": "Enhancement is a melee spec that spends mana: your two-hander and **Windfury Weapon** do the most damage, and between swings you press **Flame Shock**, **Stormstrike**, an instant **Lightning Bolt** at 5 **Maelstrom Weapon** stacks, **Earth Shock** and **Fire Nova**, in that order. Drop **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem** and **Magma Totem**, each again as it runs out. 1039 DPS in a full raid.",
     "why": [
      "Before the pull, drop **Windfury Totem**, **Strength of Earth Totem** and **Mana Spring Totem**; the list recasts each of them, and **Magma Totem**, when it has 2 seconds left. **Windfury Totem**: since Blizzard's change of 2026-11-10 it works together with your own **Windfury Weapon**, for you and for your party's melee.",
-     "**Flame Shock** leads the list (about 9 a fight; it lasts 21 seconds with **Call of Flame** and shares its cooldown with **Earth Shock**), and most presses go to **Stormstrike**: it costs only 8% of your base mana, hits for 100% of your weapon damage (150% before the 2026-11-10 hotfix) and makes your next **Lightning Bolt**, **Chain Lightning** or **Earth Shock** deal 20% more for 12 seconds. With **Improved Stormstrike** each one also keeps half your mana regeneration going while you cast for 15 seconds, so on its 8-second cooldown that never drops, and a dodge or parry resets the cooldown.",
+     "**Flame Shock** leads the list (about 8 a fight; it lasts 21 seconds with **Call of Flame** and shares its cooldown with **Earth Shock**), and most presses go to **Stormstrike**: it costs only 8% of your base mana, hits for 100% of your weapon damage (150% before the 2026-11-10 hotfix) and makes your next **Lightning Bolt**, **Chain Lightning** or **Earth Shock** deal 20% more for 12 seconds. With **Improved Stormstrike** each one also keeps half your mana regeneration going while you cast for 15 seconds, so on its 8-second cooldown that never drops, and a dodge or parry resets the cooldown.",
      "**Magma Totem** is your Fire totem from the pull (one Fire totem at a time): it burns everything within 8 yards for 73 Fire damage every 2 seconds, and **Trial by Fire** stretches it to 40 seconds, so about 5 a fight. The list drops it again when it has 2 seconds left.",
      "**Flame Shock** and **Earth Shock** share one cooldown (6 seconds, 5.2 with your 4 points in **Reverberation**), and **Shamanistic Focus** makes both 45% cheaper. Every shock that is not a Flame Shock is an **Earth Shock**: about 23 a fight and your biggest spell, 5% stronger with **Concussion** and 20% with **Stormstrike**.",
      "**Lightning Bolt** only at 5 stacks of **Maelstrom Weapon**: 5 stacks make the bolt instant and free. Waiting for the full stack measured better than casting at 3.",
-     "**Fire Nova** erupts around your Fire totem, not around you, so keep the totem within 10 yards of the boss. Adding Fire Nova measured about 7% more damage in the rotation search. With **Trial by Fire** it hits 20% harder and its cooldown is 6 seconds (10 without), about 24 casts a fight; when nothing is ready you keep swinging.",
+     "**Fire Nova** erupts around your Fire totem, not around you, so keep the totem within 10 yards of the boss. Adding Fire Nova measured about 7% more damage in the rotation search. With **Trial by Fire** it hits 20% harder and its cooldown is 6 seconds (10 without), about 25 casts a fight; when nothing is ready you keep swinging.",
      "Your Elemental points: **Elemental Devastation** turns each spell crit into 9% more melee crit chance for 10 seconds, which feeds **Flurry**; **Call of Flame** adds 15% to your Fire spells and totems; **Elemental Focus** makes a damage spell free now and then. The two Restoration points are **Tidal Focus**: 2% more chance to hit.",
-     "Put **Windfury Weapon** on your two-hander with a sharpening stone or Shadow Oil on top: in Forever an imbue and a stone or oil stack. Its extra attacks are about 15% of your damage, and your point in **Elemental Weapons** makes them 13% stronger. Keep it on: the re-tune of 2026-11-17 measured **Rockbiter Weapon** about 10% worse in a full raid. Press **Rage of the Farseer** (30% attack speed for 25 seconds) at the pull with your trinkets and potion."
+     "Put **Windfury Weapon** on your two-hander with a sharpening stone or Shadow Oil on top: in Forever an imbue and a stone or oil stack. Its extra attacks are about 13% of your damage, and your point in **Elemental Weapons** makes them 13% stronger. Keep it on: the re-tune of 2026-11-17 measured **Rockbiter Weapon** about 10% worse in a full raid. Press **Rage of the Farseer** (30% attack speed for 25 seconds) at the pull with your trinkets and potion."
     ],
     "caveats": [
      "Mana runs short: with only your own buffs the simulator's build runs out of mana for a few seconds of a 3-minute fight. Do not hold shocks in reserve (casting **Earth Shock** freely measured 3% better than keeping 60% of your mana, on the training dummy), and the list uses a mana potion below 80% of your mana and a Demonic Rune below 70%. Clearcasting from **Elemental Focus** makes your next damage spell free: nothing to change, the next line takes it.",
      "Several targets: **Magma Totem** and **Fire Nova** hit every enemy within 8 and 10 yards of your Fire totem, so they gain the most from adds. You can have only one Fire totem out at a time; if the adds stand away from it, **Totemic Call** brings it to you, with all your other totems.",
-     "**Maelstrom Weapon**'s proc rate is not published. The stacks last 30 seconds, so cast the bolt when you reach 5.",
+     "**Maelstrom Weapon** (5 points): by its tooltip a melee hit adds a stack about 10 times a minute (based on weapon speed); each stack makes your next **Lightning Bolt** 20% faster and cheaper and 15% stronger, up to 5, and the talent adds 9% spell hit. The stacks last 30 seconds, so cast the bolt when you reach 5.",
      "Forced out of melee range? A 5-stack **Lightning Bolt** (instant) and the shocks (20 yards) still land.",
      "The page's full-raid number counts a party **Windfury Totem**: since Blizzard's change of 2026-11-10 it works together with your own **Windfury Weapon**."
     ],
@@ -88,9 +88,9 @@
      "In a party of warriors and rogues, your **Windfury Totem** serves them too: keep it down rather than another Air totem."
     ],
     "rotations": {
-     "enhancement-dps": "72de53474751"
+     "enhancement-dps": "061134f50070"
     },
-    "written": "2026-11-17"
+    "written": "2026-12-09"
    },
    "leveling": {
     "plan": "Melee with a slow two-hander and your weapon imbue (**Windfury Weapon** from 30, **Rockbiter Weapon** again from 40), and use your spells to finish mobs rather than to open on them: every spell costs mana, and mana costs drinking time.",
@@ -175,7 +175,7 @@
   },
   "Hybrid Elemental/Enhancement": {
    "raid": {
-    "plan": "This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **Maelstrom Weapon** with Elemental's **Elemental Devastation**, **Call of Flame** and **Trial by Fire**. It plays the Enhancement raid list: **Flame Shock**, **Stormstrike**, **Earth Shock**, an instant **Lightning Bolt** at 5 **Maelstrom Weapon** stacks and **Fire Nova** between your swings, which with **Windfury Weapon** do the most damage; **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem** and **Magma Totem** down. 927 DPS in a full raid.",
+    "plan": "This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **Maelstrom Weapon** with Elemental's **Elemental Devastation**, **Call of Flame** and **Trial by Fire**. It plays the Enhancement raid list: **Flame Shock**, **Stormstrike**, an instant **Lightning Bolt** at 5 **Maelstrom Weapon** stacks, **Earth Shock** and **Fire Nova** between your swings, which with **Windfury Weapon** do the most damage; **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem** and **Magma Totem** down. 998 DPS in a full raid.",
     "why": [
      "Before the pull, drop **Windfury Totem**, **Strength of Earth Totem** and **Mana Spring Totem**; the list recasts each of them, and **Magma Totem**, when it has 2 seconds left. **Windfury Totem**: since Blizzard's change of 2026-11-10 it works together with your own **Windfury Weapon**, for you and for your party's melee.",
      "**Stormstrike** is your main button: 8% of your base mana, a hit for 100% of your weapon damage and 20% more on your next **Lightning Bolt**, **Chain Lightning** or **Earth Shock**; with **Improved Stormstrike** each one keeps half your mana regeneration going while you cast for 15 seconds.",
@@ -198,11 +198,11 @@
      "In a party of warriors and rogues, your **Windfury Totem** serves them too: keep it down rather than another Air totem."
     ],
     "rotations": {
-     "elemental-dps": "8c077f2cce20",
-     "enhancement-dps": "72de53474751",
+     "elemental-dps": "37a8d695994c",
+     "enhancement-dps": "061134f50070",
      "stormcaller-dps": "c1614c103cf9"
     },
-    "written": "2026-11-17"
+    "written": "2026-12-09"
    }
   }
  }

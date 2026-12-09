@@ -8,75 +8,77 @@ Rows: **page** = the build the leveling page shows (before the rule), in the rot
 
 | Spec | Row | Build | Rotation | Rules on required spells | Required casts per kill at 60 | Core share at 60 | s/kill (20-60) | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| Balance | page | balance-open-leveling (36/0/15) | balance-dps | - | Starfire 3.94, Moonfire 1.08 | 97% (min 70%) | 31.7 | OK |
-| Balance | slot | opt-balance-dps-leveling-st (36/0/15) | balance-dps | - | Starfire 3.91, Moonfire 1.08 | 97% (min 70%) | 32.2 | OK |
-| Feral Combat | page | feral-combat-open-leveling (11/29/11) | feral-cat-dps | - | Claw 3.06, Ferocious Bite 1.02 | 97% (min 80%) | 22.8 | OK |
-| Feral Combat | slot | opt-feral-cat-dps-solo-60 (9/30/12) | feral-cat-dps | - | Claw 3.05, Ferocious Bite 1.02 | 97% (min 80%) | 22.9 | OK |
-| Feral Combat | slot | opt-feral-cat-dps-leveling-st (9/30/12) | feral-cat-dps | - | Claw 3.05, Ferocious Bite 1.01 | 97% (min 80%) | 22.9 | OK |
-| Feral Combat | slot | leveling-feral (9/30/12) | feral-cat-dps | - | Claw 3.12, Ferocious Bite 1.01 | 97% (min 80%) | 23.1 | OK |
-| Restoration | page | restoration-leveling (11/0/40) | feral-cat-dps | - | - | - (min -) | 29.2 | no rule |
+| Balance | page | opt-balance-dps-leveling-st (36/0/15) | balance-dps | - | Starfire 3.85, Moonfire 1.06 | 97% (min 70%) | 28.1 | OK |
+| Balance | slot | balance-open-leveling (36/0/15) | balance-dps | - | Starfire 3.88, Moonfire 1.06 | 97% (min 70%) | 28.1 | OK |
+| Feral Combat | page | opt-feral-cat-dps-solo-60 (9/30/12) | feral-cat-dps | - | Claw 3.04, Ferocious Bite 1.01 | 97% (min 80%) | 22.9 | OK |
+| Feral Combat | slot | feral-combat-open-leveling (11/29/11) | feral-cat-dps | - | Claw 3.07, Ferocious Bite 1.02 | 97% (min 80%) | 22.8 | OK |
+| Feral Combat | slot | opt-feral-cat-dps-leveling-st (9/30/12) | feral-cat-dps | - | Claw 3.05, Ferocious Bite 1.01 | 97% (min 80%) | 23.0 | OK |
+| Feral Combat | slot | leveling-feral (9/30/12) | feral-cat-dps | - | Claw 3.11, Ferocious Bite 1.00 | 97% (min 80%) | 22.9 | OK |
+| Restoration | page | restoration-leveling (11/0/40) | feral-cat-dps | - | - | - (min -) | 29.3 | no rule |
 
 ## Hunter
 
 | Spec | Row | Build | Rotation | Rules on required spells | Required casts per kill at 60 | Core share at 60 | s/kill (20-60) | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| Beast Mastery | page | beast-mastery-leveling (30/21/0) | bm-leveling | - | Bestial Wrath 0.00 | 36% (min 30%) | 22.1 | FAIL: lacks Bestial Wrath |
-| Beast Mastery | slot | beast-mastery-open-leveling (32/17/2) | bm-leveling | - | Bestial Wrath 0.19 | 38% (min 30%) | 22.2 | OK |
-| Beast Mastery | slot | bm-solo-farm (31/20/0) | bm-leveling | - | Bestial Wrath 0.20 | 40% (min 30%) | 22.3 | OK |
-| Marksmanship | page | marksmanship-open-leveling (20/29/2) | mm-raid | - | Aimed Shot 1.04 | 97% (min 60%) | 21.9 | OK |
-| Marksmanship | slot | opt-bm-leveling-solo-60 (20/31/0) | mm-raid | - | Aimed Shot 1.05 | 96% (min 60%) | 22.2 | OK |
-| Marksmanship | slot | opt-mm-raid-leveling-st (13/33/5) | mm-raid | - | Aimed Shot 1.04 | 94% (min 60%) | 22.5 | OK |
-| Survival | page | survival-open-leveling (0/19/32) | melee-dps | - | - | 58% (min 50%) | 21.0 | OK |
-| Survival | slot | opt-bm-leveling-leveling-aoe (8/12/31) | melee-dps | - | - | 63% (min 50%) | 24.6 | OK |
-| Beast-Marks | page | beast-marks-open-leveling (23/23/5) | bm-leveling | - | Aimed Shot 1.03 | 98% (min 70%) | 22.0 | OK |
-| Beast-Survival | page | beast-survival-open-leveling (22/4/25) | melee-dps | - | - | 62% (min 50%) | 21.1 | OK |
-| Beast-Survival | slot | opt-melee-dps-solo-60 (15/10/26) | melee-dps | - | - | 69% (min 50%) | 22.2 | OK |
-| Beast-Survival | slot | opt-melee-dps-leveling-st (15/10/26) | melee-dps | - | - | 69% (min 50%) | 22.2 | OK |
-| Beast-Survival | slot | leveling-melee (12/10/29) | melee-dps | - | - | 70% (min 50%) | 22.4 | OK |
+| Beast Mastery | page | beast-mastery-open-leveling (32/17/2) | bm-leveling | - | Bestial Wrath 0.18 | 39% (min 30%) | 22.0 | OK |
+| Beast Mastery | slot | beast-mastery-leveling (30/21/0) | bm-leveling | - | Bestial Wrath 0.00 | 37% (min 30%) | 22.1 | FAIL: lacks Bestial Wrath |
+| Beast Mastery | slot | bm-solo-farm (31/20/0) | bm-leveling | - | Bestial Wrath 0.20 | 40% (min 30%) | 22.0 | OK |
+| Marksmanship | page | marksmanship-open-leveling (20/29/2) | mm-raid | - | Aimed Shot 1.03 | 96% (min 60%) | 21.9 | OK |
+| Marksmanship | slot | opt-bm-leveling-solo-60 (20/31/0) | mm-raid | - | Aimed Shot 1.04 | 96% (min 60%) | 22.1 | OK |
+| Marksmanship | slot | opt-bm-leveling-leveling-st (20/31/0) | mm-raid | - | Aimed Shot 1.04 | 97% (min 60%) | 22.1 | OK |
+| Marksmanship | slot | opt-mm-raid-leveling-st (13/33/5) | mm-raid | - | Aimed Shot 1.07 | 93% (min 60%) | 22.4 | OK |
+| Marksmanship | slot | leveling-beast-mastery (20/31/0) | mm-raid | - | Aimed Shot 1.02 | 97% (min 60%) | 22.9 | OK |
+| Survival | page | survival-open-leveling (0/19/32) | melee-dps | - | - | 57% (min 50%) | 21.2 | OK |
+| Survival | slot | opt-bm-leveling-leveling-aoe (8/12/31) | melee-dps | - | - | 62% (min 50%) | 24.5 | OK |
+| Beast-Marks | page | beast-marks-open-leveling (23/23/5) | bm-leveling | - | Aimed Shot 1.04 | 98% (min 70%) | 21.9 | OK |
+| Beast-Survival | page | beast-survival-open-leveling (22/4/25) | melee-dps | - | - | 62% (min 50%) | 21.3 | OK |
+| Beast-Survival | slot | opt-melee-dps-solo-60 (15/10/26) | melee-dps | - | - | 67% (min 50%) | 22.5 | OK |
+| Beast-Survival | slot | opt-melee-dps-leveling-st (15/10/26) | melee-dps | - | - | 67% (min 50%) | 22.5 | OK |
+| Beast-Survival | slot | leveling-melee (12/10/29) | melee-dps | - | - | 69% (min 50%) | 22.8 | OK |
 
 ## Mage
 
 | Spec | Row | Build | Rotation | Rules on required spells | Required casts per kill at 60 | Core share at 60 | s/kill (20-60) | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| Arcane | page | arcane-open-leveling (33/0/18) | arcane-leveling | - | Arcane Blast 1.82 | 77% (min 50%) | 26.3 | OK |
-| Arcane | slot | arcane-leveling (29/0/22) | arcane-leveling | - | Arcane Blast 0.00 | 70% (min 50%) | 32.4 | FAIL: lacks Arcane Blast |
-| Fire | page | fire-open-leveling (1/32/18) | fire-leveling | - | Fireball 0.80, Pyroblast 1.36 | 72% (min 60%) | 33.0 | OK |
-| Fire | slot | fire-leveling (1/32/18) | fire-leveling | - | Fireball 0.80, Pyroblast 1.35 | 72% (min 60%) | 34.1 | OK |
-| Fire | slot | opt-fire-leveling-leveling-st (4/31/16) | fire-leveling | - | Fireball 1.06, Pyroblast 1.30 | 77% (min 60%) | 34.8 | OK |
-| Frost | page | frost-open-leveling (18/1/32) | frost-leveling | - | Frostbolt 3.52 | 94% (min 60%) | 26.8 | OK |
-| Frost | slot | leveling-frost (17/0/34) | frost-leveling | - | Frostbolt 3.44 | 93% (min 60%) | 27.7 | OK |
-| Frost | slot | opt-frost-aoe-leveling-aoe (7/3/41) | frost-leveling | - | Frostbolt 3.59 | 94% (min 60%) | 30.2 | OK |
-| Arcane-Frost | page | arcane-frost-open-leveling (28/0/23) | barrage-frost-leveling | - | Frostbolt 3.30, Arcane Missiles 0.69 | 95% (min 60%) | 26.9 | OK |
-| Arcane-Frost | slot | opt-frost-leveling-leveling-st (22/3/26) | barrage-frost-leveling | - | Frostbolt 3.36, Arcane Missiles 0.60 | 93% (min 60%) | 28.3 | OK |
-| Frostfire | page | frostfire-open-leveling (2/26/23) | frostfire-leveling | - | Frostfire Bolt 2.70 | 33% (min 30%) | 32.7 | OK |
+| Arcane | page | arcane-open-leveling (33/0/18) | arcane-leveling | - | Arcane Blast 1.82 | 77% (min 50%) | 25.7 | OK |
+| Arcane | slot | arcane-leveling (29/0/22) | arcane-leveling | - | Arcane Blast 0.00 | 69% (min 50%) | 31.8 | FAIL: lacks Arcane Blast |
+| Fire | page | fire-open-leveling (1/32/18) | fire-leveling | - | Fireball 1.12, Pyroblast 1.03 | 71% (min 60%) | 31.9 | OK |
+| Fire | slot | fire-leveling (1/32/18) | fire-leveling | - | Fireball 1.16, Pyroblast 1.04 | 73% (min 60%) | 33.4 | OK |
+| Fire | slot | opt-fire-leveling-leveling-st (4/31/16) | fire-leveling | - | Fireball 1.43, Pyroblast 1.02 | 76% (min 60%) | 33.7 | OK |
+| Frost | page | frost-open-leveling (18/1/32) | frost-leveling | - | Frostbolt 3.46 | 95% (min 60%) | 26.2 | OK |
+| Frost | slot | leveling-frost (17/0/34) | frost-leveling | - | Frostbolt 3.39 | 93% (min 60%) | 27.3 | OK |
+| Frost | slot | opt-frost-aoe-leveling-aoe (7/3/41) | frost-leveling | - | Frostbolt 3.54 | 94% (min 60%) | 29.6 | OK |
+| Arcane-Frost | page | arcane-frost-open-leveling (28/0/23) | barrage-frost-leveling | - | Frostbolt 3.37, Arcane Missiles 0.66 | 95% (min 60%) | 26.8 | OK |
+| Arcane-Frost | slot | opt-frost-leveling-leveling-st (22/3/26) | barrage-frost-leveling | - | Frostbolt 3.45, Arcane Missiles 0.56 | 94% (min 60%) | 28.3 | OK |
+| Frostfire | page | frostfire-open-leveling (2/26/23) | frostfire-leveling | - | Frostfire Bolt 2.64 | 32% (min 30%) | 32.2 | OK |
 
 ## Paladin
 
 | Spec | Row | Build | Rotation | Rules on required spells | Required casts per kill at 60 | Core share at 60 | s/kill (20-60) | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| Holy | page | holy-leveling (32/5/14) | holy-leveling | - | Holy Shock 2.04 | 77% (min 60%) | 34.6 | OK |
-| Protection | page | protection-leveling (0/35/16) | prot-leveling | - | Holy Shield 2.08 | 75% (min 60%) | 31.3 | OK |
-| Protection | slot | protection-open-leveling (3/31/17) | prot-leveling | - | Holy Shield 2.04 | 75% (min 60%) | 30.6 | OK |
-| Retribution | page | leveling-retribution (12/8/31) | ret-dps | - | Judgement 2.93 | 100% (min 60%) | 28.2 | OK |
-| Retribution | slot | opt-ret-dps-leveling-st (10/11/30) | ret-dps | - | Judgement 2.97 | 100% (min 60%) | 28.4 | OK |
-| Shockadin | page | shockadin-open-leveling (21/0/30) | holy-leveling | - | Holy Shock 1.61 | 19% (min 12%) | 28.6 | OK |
-| Prot-Ret | page | prot-ret-open-leveling (12/16/23) | ret-dps | - | Judgement 3.27 | 100% (min 60%) | 27.6 | OK |
-| Prot-Ret | slot | opt-ret-dps-leveling-aoe (8/14/29) | ret-dps | - | Judgement 3.00 | 100% (min 60%) | 28.2 | OK |
-| Prot-Ret | slot | opt-ret-dps-solo-60 (8/19/24) | ret-dps | - | Judgement 3.38 | 100% (min 60%) | 28.5 | OK |
+| Holy | page | holy-leveling (32/5/14) | holy-leveling | - | Holy Shock 2.07 | 76% (min 60%) | 33.6 | OK |
+| Protection | page | protection-leveling (0/35/16) | prot-leveling | - | Holy Shield 2.21 | 73% (min 60%) | 33.8 | OK |
+| Protection | slot | protection-open-leveling (3/31/17) | prot-leveling | - | Holy Shield 2.17 | 72% (min 60%) | 33.0 | OK |
+| Retribution | page | leveling-retribution (12/8/31) | ret-dps | - | Judgement 2.94 | 100% (min 60%) | 27.9 | OK |
+| Retribution | slot | opt-ret-dps-leveling-st (10/11/30) | ret-dps | - | Judgement 2.99 | 100% (min 60%) | 28.1 | OK |
+| Shockadin | page | shockadin-open-leveling (21/0/30) | holy-leveling | - | Holy Shock 1.62 | 19% (min 12%) | 28.0 | OK |
+| Prot-Ret | page | prot-ret-open-leveling (12/16/23) | ret-dps | - | Judgement 3.27 | 100% (min 60%) | 27.4 | OK |
+| Prot-Ret | slot | opt-ret-dps-leveling-aoe (8/14/29) | ret-dps | - | Judgement 3.03 | 100% (min 60%) | 28.0 | OK |
+| Prot-Ret | slot | opt-ret-dps-solo-60 (8/19/24) | ret-dps | - | Judgement 3.35 | 100% (min 60%) | 28.2 | OK |
 
 ## Priest
 
 | Spec | Row | Build | Rotation | Rules on required spells | Required casts per kill at 60 | Core share at 60 | s/kill (20-60) | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| Discipline | page | discipline-leveling (29/22/0) | discipline-leveling | - | Penance 1.05, Smite 1.28 | 44% (min 40%) | 42.1 | OK |
-| Discipline | slot | discipline-open-leveling (30/0/21) | discipline-leveling | - | Penance 1.00, Smite 1.22 | 46% (min 40%) | 36.8 | OK |
-| Holy | page | holy-leveling (22/29/0) | holy-leveling | - | Smite 4.48, Holy Fire 1.67 | 43% (min 40%) | 50.3 | OK |
-| Shadow | page | shadow-open-leveling (12/3/36) | shadow-dps | - | Shadow Word: Pain 1.00, Mind Blast 1.93, Mind Flay 2.08 | 99% (min 60%) | 23.9 | OK |
-| Shadow | slot | opt-shadow-dps-solo-60 (16/2/33) | shadow-dps | - | Shadow Word: Pain 1.00, Mind Blast 1.27, Mind Flay 2.65 | 99% (min 60%) | 24.6 | OK |
-| Shadow | slot | leveling-shadow (18/0/33) | shadow-dps | - | Shadow Word: Pain 1.00, Mind Blast 1.20, Mind Flay 2.68 | 99% (min 60%) | 25.1 | OK |
-| Shadow | slot | opt-shadow-dps-leveling-aoe (20/0/31) | shadow-dps | - | Shadow Word: Pain 1.00, Mind Blast 1.54, Mind Flay 1.97 | 94% (min 60%) | 27.7 | OK |
-| Shadow | slot | opt-shadow-dps-leveling-st (16/2/33) | shadow-dps | - | Shadow Word: Pain 1.00, Mind Blast 1.27, Mind Flay 2.65 | 99% (min 60%) | 29.9 | OK |
-| Smite | page | smite-open-leveling (21/21/9) | holy-leveling | - | Smite 5.33, Holy Fire 1.31 | 50% (min 50%) | 42.7 | OK |
+| Discipline | page | discipline-leveling (29/22/0) | discipline-leveling | - | Penance 1.05, Smite 1.28 | 44% (min 40%) | 40.9 | OK |
+| Discipline | slot | discipline-open-leveling (30/0/21) | discipline-leveling | - | Penance 1.00, Smite 1.24 | 46% (min 40%) | 35.8 | OK |
+| Holy | page | holy-leveling (22/29/0) | holy-leveling | - | Smite 4.49, Holy Fire 1.66 | 43% (min 40%) | 48.3 | OK |
+| Shadow | page | shadow-open-leveling (12/3/36) | shadow-dps | - | Shadow Word: Pain 1.00, Mind Blast 1.82, Mind Flay 1.93 | 99% (min 60%) | 22.9 | OK |
+| Shadow | slot | opt-shadow-dps-solo-60 (16/2/33) | shadow-dps | - | Shadow Word: Pain 1.00, Mind Blast 1.13, Mind Flay 2.54 | 99% (min 60%) | 23.4 | OK |
+| Shadow | slot | leveling-shadow (18/0/33) | shadow-dps | - | Shadow Word: Pain 1.00, Mind Blast 1.10, Mind Flay 2.57 | 99% (min 60%) | 23.9 | OK |
+| Shadow | slot | opt-shadow-dps-leveling-aoe (20/0/31) | shadow-dps | - | Shadow Word: Pain 1.00, Mind Blast 1.14, Mind Flay 2.60 | 99% (min 60%) | 25.8 | OK |
+| Shadow | slot | opt-shadow-dps-leveling-st (16/2/33) | shadow-dps | - | Shadow Word: Pain 1.00, Mind Blast 1.13, Mind Flay 2.54 | 99% (min 60%) | 29.1 | OK |
+| Smite | page | smite-open-leveling (21/21/9) | holy-leveling | - | Smite 5.25, Holy Fire 1.32 | 50% (min 50%) | 41.1 | OK |
 
 ## Rogue
 
@@ -91,46 +93,46 @@ Rows: **page** = the build the leveling page shows (before the rule), in the rot
 | Combat | slot | combat-leveling (21/30/0) | combat-swords-raid | - | - | 75% (min 70%) | 19.9 | OK |
 | Subtlety | page | subtlety-open-leveling (0/20/31) | subtlety-leveling | - | Hemorrhage 4.00, Death Mark 0.99 | 80% (min 60%) | 19.4 | OK |
 | Subtlety | slot | subtlety-leveling (5/16/30) | subtlety-leveling | - | Hemorrhage 0.00, Death Mark 0.00 | 56% (min 60%) | 22.1 | FAIL: lacks Hemorrhage, Death Mark; core share 56% < 60% |
-| Combat-Subtlety | page | combat-subtlety-open-leveling (3/27/21) | subtlety-leveling | - | Ghostly Strike 0.78 | 80% (min 60%) | 19.2 | OK |
+| Combat-Subtlety | page | combat-subtlety-open-leveling (3/27/21) | subtlety-leveling | - | Ghostly Strike 0.78 | 80% (min 60%) | 18.9 | OK |
 
 ## Shaman
 
 | Spec | Row | Build | Rotation | Rules on required spells | Required casts per kill at 60 | Core share at 60 | s/kill (20-60) | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| Elemental | page | elemental-open-leveling (32/11/8) | elemental-dps | - | Lightning Bolt 3.62 | 77% (min 60%) | 27.5 | OK |
-| Enhancement | page | enhancement-open-leveling (12/33/6) | enhancement-dps | - | Stormstrike 2.13 | 79% (min 60%) | 25.9 | OK |
-| Enhancement | slot | leveling-enhancement (7/34/10) | enhancement-dps | - | Stormstrike 2.10 | 80% (min 60%) | 26.4 | OK |
-| Enhancement | slot | opt-enhancement-dps-solo-60 (12/31/8) | enhancement-dps | - | Stormstrike 1.92 | 80% (min 60%) | 27.0 | OK |
-| Enhancement | slot | opt-enhancement-dps-leveling-st (12/31/8) | enhancement-dps | - | Stormstrike 1.92 | 80% (min 60%) | 27.0 | OK |
-| Restoration | page | restoration-leveling (0/10/41) | enhancement-dps | - | - | - (min -) | 35.8 | no rule |
+| Elemental | page | elemental-open-leveling (32/11/8) | elemental-dps | - | Lightning Bolt 3.60 | 77% (min 60%) | 26.4 | OK |
+| Enhancement | page | enhancement-open-leveling (12/33/6) | enhancement-dps | - | Stormstrike 2.05 | 75% (min 60%) | 25.3 | OK |
+| Enhancement | slot | leveling-enhancement (7/34/10) | enhancement-dps | - | Stormstrike 2.03 | 76% (min 60%) | 25.7 | OK |
+| Enhancement | slot | opt-enhancement-dps-leveling-st (12/31/8) | enhancement-dps | - | Stormstrike 1.90 | 79% (min 60%) | 26.4 | OK |
+| Enhancement | slot | opt-enhancement-dps-solo-60 (12/31/8) | enhancement-dps | - | Stormstrike 1.90 | 79% (min 60%) | 26.4 | OK |
+| Restoration | page | restoration-leveling (0/10/41) | enhancement-dps | - | - | - (min -) | 34.3 | no rule |
 
 ## Warlock
 
 | Spec | Row | Build | Rotation | Rules on required spells | Required casts per kill at 60 | Core share at 60 | s/kill (20-60) | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| Affliction | page | affliction-open-leveling (35/14/2) | affliction-leveling | - | Corruption 1.11, Bane of Agony 1.00 | 86% (min 50%) | 31.2 | OK |
-| Affliction | slot | affliction-leveling (33/6/12) | affliction-leveling | - | Corruption 1.39, Bane of Agony 1.00 | 59% (min 50%) | 36.0 | OK |
-| Demonology | page | demonology-open-leveling (22/29/0) | demonology-leveling | - | - | 13% (min 0%) | 34.4 | OK |
-| Demonology | slot | demonology-leveling (21/30/0) | demonology-leveling | - | - | 13% (min 0%) | 34.8 | OK |
-| Destruction | page | destruction-open-leveling (6/9/36) | destruction-leveling | - | - | 60% (min 60%) | 35.4 | OK |
-| Destruction | slot | destruction-leveling (21/0/30) | destruction-leveling | - | - | 33% (min 60%) | 39.7 | FAIL: core share 33% < 60% |
-| Affliction-Demonology | page | opt-affliction-leveling-leveling-st (27/24/0) | demonology-leveling | - | Corruption 1.28 | 64% (min 50%) | 34.6 | OK |
-| Affliction-Demonology | slot | leveling-affliction (23/26/2) | demonology-leveling | - | Corruption 1.33 | 64% (min 50%) | 35.1 | OK |
-| Affliction-Demonology | slot | affliction-demonology-open-leveling (27/24/0) | demonology-leveling | - | Corruption 1.24 | 67% (min 50%) | 33.9 | OK |
-| Affliction-Demonology | slot | opt-affliction-leveling-solo-60 (27/24/0) | demonology-leveling | - | Corruption 1.25 | 64% (min 50%) | 34.8 | OK |
-| Affliction-Demonology | slot | opt-affliction-leveling-leveling-aoe (21/24/6) | demonology-leveling | - | Corruption 1.35 | 63% (min 50%) | 35.5 | OK |
+| Affliction | page | affliction-open-leveling (35/14/2) | affliction-leveling | - | Corruption 1.00, Bane of Agony 1.00 | 95% (min 50%) | 30.1 | OK |
+| Affliction | slot | affliction-leveling (33/6/12) | affliction-leveling | - | Corruption 1.39, Bane of Agony 1.00 | 59% (min 50%) | 36.6 | OK |
+| Demonology | page | demonology-open-leveling (22/29/0) | demonology-leveling | - | - | 14% (min 0%) | 34.6 | OK |
+| Demonology | slot | demonology-leveling (21/30/0) | demonology-leveling | - | - | 14% (min 0%) | 35.1 | OK |
+| Destruction | page | destruction-open-leveling (6/9/36) | destruction-leveling | - | - | 60% (min 60%) | 35.0 | OK |
+| Destruction | slot | destruction-leveling (21/0/30) | destruction-leveling | - | - | 33% (min 60%) | 40.5 | FAIL: core share 33% < 60% |
+| Affliction-Demonology | page | affliction-demonology-open-leveling (27/24/0) | demonology-leveling | - | Corruption 1.19 | 66% (min 50%) | 34.2 | OK |
+| Affliction-Demonology | slot | opt-affliction-leveling-leveling-st (27/24/0) | demonology-leveling | - | Corruption 1.20 | 63% (min 50%) | 35.1 | OK |
+| Affliction-Demonology | slot | opt-affliction-leveling-solo-60 (27/24/0) | demonology-leveling | - | Corruption 1.20 | 63% (min 50%) | 35.4 | OK |
+| Affliction-Demonology | slot | leveling-affliction (23/26/2) | demonology-leveling | - | Corruption 1.36 | 63% (min 50%) | 35.7 | OK |
+| Affliction-Demonology | slot | opt-affliction-leveling-leveling-aoe (21/24/6) | demonology-leveling | - | Corruption 1.28 | 62% (min 50%) | 36.1 | OK |
 
 ## Warrior
 
 | Spec | Row | Build | Rotation | Rules on required spells | Required casts per kill at 60 | Core share at 60 | s/kill (20-60) | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| Arms | page | arms-open-leveling (33/16/2) | arms-2h-raid | - | Mortal Strike 2.37 | 99% (min 80%) | 24.1 | OK |
-| Arms | slot | opt-arms-2h-raid-leveling-st (42/9/0) | arms-2h-raid | - | Mortal Strike 2.57 | 99% (min 80%) | 24.7 | OK |
-| Arms | slot | leveling-arms (31/20/0) | arms-2h-raid | - | Mortal Strike 2.40 | 99% (min 80%) | 24.7 | OK |
-| Fury | page | fury-open-leveling (16/35/0) | fury-dw-raid | - | Bloodthirst 2.76 | 86% (min 80%) | 24.4 | OK |
-| Fury | slot | opt-fury-dw-raid-leveling-st (13/38/0) | fury-dw-raid | - | Bloodthirst 2.95 | 88% (min 80%) | 25.3 | OK |
-| Fury | slot | opt-fury-dw-raid-solo-60 (11/40/0) | fury-dw-raid | - | Bloodthirst 3.07 | 89% (min 80%) | 25.4 | OK |
-| Fury | slot | opt-arms-2h-raid-leveling-aoe (20/31/0) | fury-dw-raid | - | Bloodthirst 2.54 | 81% (min 80%) | 26.2 | OK |
-| Protection | page | protection-leveling (17/3/31) | prot-leveling | - | Shield Slam 3.42 | 91% (min 70%) | 26.0 | OK |
-| Protection | slot | protection-open-leveling (3/17/31) | prot-leveling | - | Shield Slam 3.46 | 94% (min 70%) | 25.0 | OK |
+| Arms | page | arms-open-leveling (33/16/2) | arms-2h-raid | - | Mortal Strike 2.46 | 99% (min 80%) | 24.1 | OK |
+| Arms | slot | opt-arms-2h-raid-leveling-st (42/9/0) | arms-2h-raid | - | Mortal Strike 2.55 | 99% (min 80%) | 24.7 | OK |
+| Arms | slot | leveling-arms (31/20/0) | arms-2h-raid | - | Mortal Strike 2.41 | 99% (min 80%) | 24.6 | OK |
+| Fury | page | fury-open-leveling (16/35/0) | fury-dw-raid | - | Bloodthirst 2.79 | 85% (min 80%) | 24.4 | OK |
+| Fury | slot | opt-fury-dw-raid-leveling-st (13/38/0) | fury-dw-raid | - | Bloodthirst 2.94 | 88% (min 80%) | 25.2 | OK |
+| Fury | slot | opt-fury-dw-raid-solo-60 (11/40/0) | fury-dw-raid | - | Bloodthirst 3.07 | 90% (min 80%) | 25.4 | OK |
+| Fury | slot | opt-arms-2h-raid-leveling-aoe (20/31/0) | fury-dw-raid | - | Bloodthirst 2.57 | 81% (min 80%) | 26.0 | OK |
+| Protection | page | protection-leveling (17/3/31) | prot-leveling | - | Shield Slam 3.38 | 91% (min 70%) | 25.8 | OK |
+| Protection | slot | protection-open-leveling (3/17/31) | prot-leveling | - | Shield Slam 3.45 | 93% (min 70%) | 25.0 | OK |
 
