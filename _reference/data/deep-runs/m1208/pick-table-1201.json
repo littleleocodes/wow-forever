@@ -3638,13 +3638,43 @@
    ]
   },
   "rogue|Hybrid Assassination/Subtlety": {
-   "pick": null,
+   "pick": {
+    "build": "hybrid-assassination-subtlety-open-raid",
+    "entry": "subtlety-raid",
+    "number": 1060.93,
+    "seeds": [
+     1060.857635897499,
+     1061.011286953278
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/rogue/subtlety-raid-official-vanish-guard.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-prebis.gear.json",
+    "consumables": {
+     "foodId": 13932,
+     "potId": 250943,
+     "conjuredId": 7676,
+     "elixirIds": [
+      13452
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8412
+     ],
+     "mhWeaponImbueId": 8928,
+     "mhImbueId": 12404,
+     "ohWeaponImbueId": 8985,
+     "ohImbueId": 12404
+    }
+   },
    "next": null,
    "preset": {
     "label": "sim preset: Hemo Seal Fate",
     "entry": "combat-swords-raid",
     "number": 1062.69,
-    "gap": null
+    "gap": 0.00166
    },
    "presets": [
     {
@@ -3656,7 +3686,7 @@
       1062.7346283743766
      ],
      "gated_from": null,
-     "gap": null,
+     "gap": 0.00166,
      "ahead_both_seeds": false
     }
    ],
@@ -3674,7 +3704,7 @@
      "nums": {
       "hybrid-assassination-subtlety-open-raid": {
        "entry": "subtlety-raid",
-       "group": 1066.73
+       "group": 1060.93
       }
      },
      "flags": {
@@ -3683,7 +3713,7 @@
        "preset": null,
        "generated": "2026-11-10",
        "alternative": null,
-       "sig_fail": true,
+       "sig_fail": false,
        "missing_talents": []
       }
      }
@@ -3696,13 +3726,13 @@
      "subtlety-raid: hybrid-assassination-subtlety-open-raid"
     ]
    },
-   "first_in_entry": null,
+   "first_in_entry": "subtlety-hemo-raid",
    "candidates": [
     {
      "build": "hybrid-assassination-subtlety-open-raid",
      "entry": "subtlety-raid",
-     "number": 1066.73,
-     "signature": "FAIL: core share 59% under 60% (melee, Hemorrhage, Ghostly Strike, Ambush, Eviscerate, Death Mark)",
+     "number": 1060.93,
+     "signature": "PASS",
      "play": "pass"
     }
    ]

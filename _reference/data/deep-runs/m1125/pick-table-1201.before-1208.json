@@ -1,0 +1,5965 @@
+{
+ "made": "2026-12-01",
+ "note": "(d2) f, the pick table (the audit session's ruling of 2026-12-01 ~04:2x): one table every tool downstream reads, computed from the page\nrecords alone (each entry's <entry>-page.json, fresh), the stored signature verdicts and the play check.\nPer damage spec (the ML records, the weapon variants left out) and per tank (the prot-tank and feral-bear-tank pages):\n  pick = the best build of ours shown for that spec (player_page not false) that passes its stored signature verdict and its play check,\n         with its entry, rotation file, set, consumables and number; the stability rule: the current pick (the ML record's best) stays\n         unless another passing build is 0.5% ahead on both seeds;\n  next = the next best passing build of ours;\n  preset = the best simulator preset of that spec in any entry, with its number and gap;\n  presets = every simulator preset row of that spec in any entry (including those page_setting raced in a sibling family's entry\n         because the weapon-layout gate left them out of their own: gated_from), each with its seeds and gap against the pick (2026-12-03,\n         search-improvements 3w);\n  columns: the pick the page records named before (page_stat_weights --list), the ML record's best, the build the lists were made for\n           (pick_tiers.build and the True Pre-BiS block's evaluated_on), the first build of the pick's entry in specs.json.\nHealers: the healer lab's own records (heallab/deep/<class>-<spec>.json best), listed as they stand.\nEvery disagreement between the pick and any column is listed. Read-only: writes deep-runs/m1125/pick-table-1201.json and .md.",
+ "table": {
+  "druid|Balance": {
+   "pick": {
+    "build": "balance-moonkin-sim-raid",
+    "entry": "balance-dps",
+    "number": 878.8,
+    "seeds": [
+     878.697603978457,
+     878.8951759285936
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/druid/upstream/balance-default.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 13933,
+     "potId": 250937,
+     "elixirIds": [
+      250343,
+      13452,
+      13454
+     ],
+     "extraIds": [
+      8423
+     ],
+     "mhImbueId": 20750
+    }
+   },
+   "next": {
+    "build": "balance-eclipse-preset-raid",
+    "entry": "balance-dps",
+    "number": 873.42
+   },
+   "preset": {
+    "label": "sim preset: Moonkin",
+    "entry": "balance-dps",
+    "number": 878.8,
+    "gap": 0.0
+   },
+   "presets": [
+    {
+     "label": "sim preset: Moonkin",
+     "entry": "balance-dps",
+     "number": 878.8,
+     "seeds": [
+      878.697603978457,
+      878.8951759285936
+     ],
+     "gated_from": null,
+     "gap": 0.0,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Default",
+     "entry": "balance-dps",
+     "number": 878.8,
+     "seeds": [
+      878.697603978457,
+      878.8951759285936
+     ],
+     "gated_from": null,
+     "gap": 0.0,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "balance-moonkin-sim-raid",
+    "entry": "balance-dps",
+    "rank": {
+     "top": "balance-moonkin-sim-raid",
+     "order": [
+      "balance-moonkin-sim-raid",
+      "balance-eclipse-preset-raid",
+      "opt-balance-dps-raid-dps",
+      "balance-moonkin-raid",
+      "opt-balance-dps-parse"
+     ],
+     "in_grid": [
+      "balance-moonkin-sim-raid",
+      "balance-eclipse-preset-raid",
+      "balance-moonkin-raid",
+      "opt-balance-dps-raid-dps",
+      "opt-balance-dps-parse"
+     ],
+     "nums": {
+      "balance-moonkin-sim-raid": {
+       "entry": "balance-dps",
+       "group": 878.8
+      },
+      "balance-eclipse-preset-raid": {
+       "entry": "balance-dps",
+       "group": 873.42
+      },
+      "balance-moonkin-raid": {
+       "entry": "balance-dps",
+       "group": 734.83
+      },
+      "opt-balance-dps-raid-dps": {
+       "entry": "balance-dps",
+       "group": 809.67
+      },
+      "opt-balance-dps-parse": {
+       "entry": null,
+       "group": null
+      }
+     },
+     "flags": {
+      "balance-moonkin-sim-raid": {
+       "derived": "raid",
+       "preset": "Moonkin",
+       "generated": "2026-12-04",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "balance-eclipse-preset-raid": {
+       "derived": "raid",
+       "preset": "Moonkin",
+       "generated": "2026-11-30",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "balance-moonkin-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": true,
+       "missing_talents": []
+      },
+      "opt-balance-dps-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-balance-dps-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      }
+     }
+    }
+   },
+   "record_best": "balance-moonkin-raid",
+   "lists_for": {
+    "pick_tiers": "balance-moonkin-raid",
+    "evaluated_on": [
+     "balance-dps: balance-moonkin-raid"
+    ]
+   },
+   "first_in_entry": "balance-moonkin-sim-raid",
+   "candidates": [
+    {
+     "build": "balance-moonkin-sim-raid",
+     "entry": "balance-dps",
+     "number": 878.8,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "balance-eclipse-preset-raid",
+     "entry": "balance-dps",
+     "number": 873.42,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "druid|Feral Combat": {
+   "pick": {
+    "build": "feral-combat-open-raid",
+    "entry": "feral-cat-dps",
+    "number": 1030.6,
+    "seeds": [
+     1030.8224393088315,
+     1030.3867160180755
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/druid/upstream/adaptive.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13511,
+     "foodId": 250069,
+     "potId": 13442,
+     "conjuredId": 7676,
+     "elixirIds": [
+      13452
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8412
+     ],
+     "mhImbueId": 12643
+    }
+   },
+   "next": {
+    "build": "feral-combat-shifting-power-raid",
+    "entry": "feral-cat-dps",
+    "number": 1012.13
+   },
+   "preset": {
+    "label": "sim preset: Cat",
+    "entry": "feral-cat-dps",
+    "number": 1018.38,
+    "gap": -0.01186
+   },
+   "presets": [
+    {
+     "label": "sim preset: Cat",
+     "entry": "feral-cat-dps",
+     "number": 1018.38,
+     "seeds": [
+      1018.4197226777084,
+      1018.3392443758316
+     ],
+     "gated_from": null,
+     "gap": -0.01186,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Hybrid",
+     "entry": "feral-cat-dps",
+     "number": 957.24,
+     "seeds": [
+      957.3069865899287,
+      957.1722568122199
+     ],
+     "gated_from": null,
+     "gap": -0.07118,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "feral-combat-open-raid",
+    "entry": "feral-cat-dps",
+    "rank": {
+     "top": "feral-combat-open-raid",
+     "order": [
+      "feral-combat-open-raid",
+      "feral-combat-shifting-power-raid",
+      "opt-feral-cat-dps-raid-dps",
+      "feral-cat-dps",
+      "feral-combat-bear-preset-tank",
+      "opt-feral-bear-tank-raid-tank",
+      "feral-combat-ml-tank",
+      "feral-bear-tank",
+      "opt-feral-cat-dps-parse"
+     ],
+     "in_grid": [
+      "feral-cat-dps",
+      "feral-combat-shifting-power-raid",
+      "opt-feral-cat-dps-raid-dps",
+      "opt-feral-cat-dps-parse",
+      "feral-combat-open-raid",
+      "feral-bear-tank",
+      "opt-feral-bear-tank-raid-tank",
+      "feral-combat-ml-tank",
+      "feral-combat-bear-preset-tank"
+     ],
+     "nums": {
+      "feral-cat-dps": {
+       "entry": "feral-cat-dps",
+       "group": 845.83
+      },
+      "feral-combat-shifting-power-raid": {
+       "entry": "feral-cat-dps",
+       "group": 1012.13
+      },
+      "opt-feral-cat-dps-raid-dps": {
+       "entry": "feral-cat-dps",
+       "group": 863.26
+      },
+      "opt-feral-cat-dps-parse": {
+       "entry": null,
+       "group": null
+      },
+      "feral-combat-open-raid": {
+       "entry": "feral-cat-dps",
+       "group": 1030.6
+      },
+      "feral-bear-tank": {
+       "entry": "feral-bear-tank",
+       "group": 1.00019
+      },
+      "opt-feral-bear-tank-raid-tank": {
+       "entry": "feral-bear-tank",
+       "group": 1.33012
+      },
+      "feral-combat-ml-tank": {
+       "entry": "feral-bear-tank",
+       "group": 1.00797
+      },
+      "feral-combat-bear-preset-tank": {
+       "entry": "feral-bear-tank",
+       "group": 1.93436
+      }
+     },
+     "flags": {
+      "feral-cat-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "feral-combat-shifting-power-raid": {
+       "derived": "raid",
+       "preset": "Feral Cat 9/35/7",
+       "generated": "2026-10-09",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-feral-cat-dps-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-feral-cat-dps-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "feral-combat-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-01",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "feral-bear-tank": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "opt-feral-bear-tank-raid-tank": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "feral-combat-ml-tank": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-10-29",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "feral-combat-bear-preset-tank": {
+       "derived": "raid",
+       "preset": "Bear",
+       "generated": "2026-11-22",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      }
+     }
+    }
+   },
+   "record_best": "feral-combat-open-raid",
+   "lists_for": {
+    "pick_tiers": "feral-combat-open-raid",
+    "evaluated_on": [
+     "feral-cat-dps: feral-combat-open-raid"
+    ]
+   },
+   "first_in_entry": "feral-cat-dps",
+   "candidates": [
+    {
+     "build": "feral-combat-open-raid",
+     "entry": "feral-cat-dps",
+     "number": 1030.6,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "feral-combat-shifting-power-raid",
+     "entry": "feral-cat-dps",
+     "number": 1012.13,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "opt-feral-cat-dps-raid-dps",
+     "entry": "feral-cat-dps",
+     "number": 863.26,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "feral-cat-dps",
+     "entry": "feral-cat-dps",
+     "number": 845.83,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "druid|Feral Combat (tank)": {
+   "pick": {
+    "build": "feral-combat-bear-preset-tank",
+    "entry": "feral-bear-tank",
+    "number": 1.93436,
+    "seeds": [
+     {
+      "threat": 3292.6468913019344,
+      "dtps": 428.1727269699173,
+      "value": 1.9334879923314998,
+      "value_old_ref": 1.950226305805599
+     },
+     {
+      "threat": 3294.603365294078,
+      "dtps": 427.3808874760885,
+      "value": 1.9352292788310157,
+      "value_old_ref": 1.9519772926234131
+     }
+    ],
+    "signature": "no rule",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/druid/feral-bear-tank-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13510,
+     "foodId": 20452,
+     "potId": 13442,
+     "elixirIds": [
+      13452,
+      3825,
+      9088,
+      13445
+     ],
+     "extraIds": [
+      12451,
+      12460,
+      8410,
+      21151
+     ]
+    }
+   },
+   "next": null,
+   "preset": {
+    "label": "sim preset: Bear",
+    "entry": "feral-bear-tank",
+    "number": 1.93436,
+    "gap": 0.0
+   },
+   "presets": [
+    {
+     "label": "sim preset: Bear",
+     "entry": "feral-bear-tank",
+     "number": 1.93436,
+     "seeds": [
+      {
+       "threat": 3292.6468913019344,
+       "dtps": 428.1727269699173,
+       "value": 1.9334879923314998,
+       "value_old_ref": 1.950226305805599
+      },
+      {
+       "threat": 3294.603365294078,
+       "dtps": 427.3808874760885,
+       "value": 1.9352292788310157,
+       "value_old_ref": 1.9519772926234131
+      }
+     ],
+     "gated_from": null,
+     "gap": 0.0,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Hybrid",
+     "entry": "feral-bear-tank",
+     "number": 1.88981,
+     "seeds": [
+      {
+       "threat": 3193.7542765252915,
+       "dtps": 428.33954844961585,
+       "value": 1.8893708665166642,
+       "value_old_ref": 1.9056006724538033
+      },
+      {
+       "threat": 3196.3870838037456,
+       "dtps": 428.61359538769193,
+       "value": 1.8902396697395971,
+       "value_old_ref": 1.9064831403108211
+      }
+     ],
+     "gated_from": null,
+     "gap": -0.02303,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": null,
+   "record_best": null,
+   "lists_for": {
+    "pick_tiers": null,
+    "evaluated_on": null
+   },
+   "first_in_entry": "feral-bear-tank",
+   "candidates": [
+    {
+     "build": "feral-combat-bear-preset-tank",
+     "entry": "feral-bear-tank",
+     "number": 1.93436,
+     "signature": "no rule",
+     "play": "pass"
+    }
+   ]
+  },
+  "hunter|Beast Mastery": {
+   "pick": {
+    "build": "beast-mastery-ml-raid",
+    "entry": "bm-raid",
+    "number": 1053.35,
+    "seeds": [
+     1053.2407688323578,
+     1053.4495427664847
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/hunter/upstream/turret_hawk.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-prebis.gear.json",
+    "consumables": {
+     "foodId": 250069,
+     "potId": 250943,
+     "elixirIds": [
+      13452
+     ],
+     "extraIds": [
+      12460,
+      8412
+     ]
+    }
+   },
+   "next": null,
+   "preset": {
+    "label": "sim preset: BM",
+    "entry": "bm-raid",
+    "number": 1046.45,
+    "gap": -0.00655
+   },
+   "presets": [
+    {
+     "label": "sim preset: BM",
+     "entry": "bm-raid",
+     "number": 1046.45,
+     "seeds": [
+      1046.3469058118246,
+      1046.5487283326245
+     ],
+     "gated_from": null,
+     "gap": -0.00655,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: BM",
+     "entry": "mm-raid",
+     "number": 1040.71,
+     "seeds": [
+      1040.4363630905568,
+      1040.9840328248429
+     ],
+     "gated_from": null,
+     "gap": -0.012,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: BM",
+     "entry": "mm-lonewolf-raid",
+     "number": 714.95,
+     "seeds": [
+      714.951264646669,
+      714.951910497926
+     ],
+     "gated_from": null,
+     "gap": -0.32126,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "beast-mastery-ml-raid",
+    "entry": "bm-raid",
+    "rank": {
+     "top": "beast-mastery-ml-raid",
+     "order": [
+      "beast-mastery-ml-raid",
+      "opt-mm-raid-raid-dps",
+      "opt-mm-raid-parse"
+     ],
+     "in_grid": [
+      "beast-mastery-ml-raid",
+      "opt-mm-raid-raid-dps",
+      "opt-mm-raid-parse"
+     ],
+     "nums": {
+      "beast-mastery-ml-raid": {
+       "entry": "bm-raid",
+       "group": 1053.35
+      },
+      "opt-mm-raid-raid-dps": {
+       "entry": null,
+       "group": null
+      },
+      "opt-mm-raid-parse": {
+       "entry": null,
+       "group": null
+      }
+     },
+     "flags": {
+      "beast-mastery-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-10-16",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-mm-raid-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "opt-mm-raid-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      }
+     }
+    }
+   },
+   "record_best": "beast-mastery-ml-raid",
+   "lists_for": {
+    "pick_tiers": "beast-mastery-ml-raid",
+    "evaluated_on": [
+     "bm-raid: beast-mastery-ml-raid"
+    ]
+   },
+   "first_in_entry": "mm-hawk-raid",
+   "candidates": [
+    {
+     "build": "beast-mastery-ml-raid",
+     "entry": "bm-raid",
+     "number": 1053.35,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "hunter|Hybrid Beast Mastery/Marksmanship": {
+   "pick": {
+    "build": "beast-marks-ml-raid",
+    "entry": "bm-raid",
+    "number": 1052.22,
+    "seeds": [
+     1052.2909116563383,
+     1052.144893014658
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/hunter/upstream/turret_hawk.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-prebis.gear.json",
+    "consumables": {
+     "foodId": 250069,
+     "potId": 250943,
+     "elixirIds": [
+      13452
+     ],
+     "extraIds": [
+      12460,
+      8412
+     ]
+    }
+   },
+   "next": {
+    "build": "mm-hawk-raid",
+    "entry": "bm-raid",
+    "number": 1013.27
+   },
+   "preset": null,
+   "presets": [],
+   "named_before": {
+    "build": "beast-marks-ml-raid",
+    "entry": "bm-raid",
+    "rank": {
+     "top": "beast-marks-ml-raid",
+     "order": [
+      "beast-marks-ml-raid",
+      "mm-hawk-raid",
+      "bm-mm-raid"
+     ],
+     "in_grid": [
+      "bm-mm-raid",
+      "mm-hawk-raid",
+      "beast-marks-ml-raid"
+     ],
+     "nums": {
+      "bm-mm-raid": {
+       "entry": "mm-raid",
+       "group": 1006.02
+      },
+      "mm-hawk-raid": {
+       "entry": "bm-raid",
+       "group": 1013.27
+      },
+      "beast-marks-ml-raid": {
+       "entry": "bm-raid",
+       "group": 1052.22
+      }
+     },
+     "flags": {
+      "bm-mm-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "mm-hawk-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "beast-marks-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-02",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "beast-marks-ml-raid",
+   "lists_for": {
+    "pick_tiers": "beast-marks-ml-raid",
+    "evaluated_on": [
+     "bm-raid: beast-marks-ml-raid"
+    ]
+   },
+   "first_in_entry": "mm-hawk-raid",
+   "candidates": [
+    {
+     "build": "beast-marks-ml-raid",
+     "entry": "bm-raid",
+     "number": 1052.22,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "mm-hawk-raid",
+     "entry": "bm-raid",
+     "number": 1013.27,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "bm-mm-raid",
+     "entry": "mm-raid",
+     "number": 1006.02,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "hunter|Hybrid Beast Mastery/Survival": {
+   "pick": {
+    "build": "beast-survival-sv-melee-preset-raid",
+    "entry": "survival-pet-raid",
+    "number": 1034.83,
+    "seeds": [
+     1035.003730349035,
+     1034.6574701374598
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/hunter/upstream/melee.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13511,
+     "foodId": 13932,
+     "potId": 250943,
+     "conjuredId": 12662,
+     "elixirIds": [
+      13452
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8412
+     ],
+     "mhImbueId": 12404,
+     "ohImbueId": 12404
+    }
+   },
+   "next": {
+    "build": "beast-survival-open-raid",
+    "entry": "melee-dps",
+    "number": 986.23
+   },
+   "preset": {
+    "label": "sim preset: SV Melee",
+    "entry": "survival-pet-raid",
+    "number": 1034.83,
+    "gap": 0.0
+   },
+   "presets": [
+    {
+     "label": "sim preset: SV Melee",
+     "entry": "survival-pet-raid",
+     "number": 1034.83,
+     "seeds": [
+      1035.003730349035,
+      1034.6574701374598
+     ],
+     "gated_from": null,
+     "gap": 0.0,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: SV Melee",
+     "entry": "melee-dps",
+     "number": 838.54,
+     "seeds": [
+      838.6707425513338,
+      838.4104975861391
+     ],
+     "gated_from": null,
+     "gap": -0.18968,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "beast-survival-sv-melee-preset-raid",
+    "entry": "survival-pet-raid",
+    "rank": {
+     "top": "beast-survival-sv-melee-preset-raid",
+     "order": [
+      "beast-survival-sv-melee-preset-raid",
+      "beast-survival-open-raid"
+     ],
+     "in_grid": [
+      "beast-survival-sv-melee-preset-raid",
+      "beast-survival-open-raid"
+     ],
+     "nums": {
+      "beast-survival-sv-melee-preset-raid": {
+       "entry": "survival-pet-raid",
+       "group": 1034.83
+      },
+      "beast-survival-open-raid": {
+       "entry": "melee-dps",
+       "group": 986.23
+      }
+     },
+     "flags": {
+      "beast-survival-sv-melee-preset-raid": {
+       "derived": "raid",
+       "preset": "SV Melee",
+       "generated": "2026-11-30",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "beast-survival-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-19",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "beast-survival-sv-melee-preset-raid",
+   "lists_for": {
+    "pick_tiers": "beast-survival-sv-melee-preset-raid",
+    "evaluated_on": [
+     "survival-pet-raid: beast-survival-sv-melee-preset-raid"
+    ]
+   },
+   "first_in_entry": "survival-raptor-raid",
+   "candidates": [
+    {
+     "build": "beast-survival-sv-melee-preset-raid",
+     "entry": "survival-pet-raid",
+     "number": 1034.83,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "beast-survival-open-raid",
+     "entry": "melee-dps",
+     "number": 986.23,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "hunter|Marksmanship": {
+   "pick": {
+    "build": "mm-lone-wolf-raid",
+    "entry": "mm-lonewolf-raid",
+    "number": 1093.06,
+    "seeds": [
+     1092.8264153754114,
+     1093.2930954002115
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/hunter/upstream/turret.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-prebis.gear.json",
+    "consumables": {
+     "foodId": 250069,
+     "potId": 13444,
+     "conjuredId": 12662,
+     "elixirIds": [
+      13452
+     ],
+     "extraIds": [
+      12460,
+      8412
+     ]
+    }
+   },
+   "next": {
+    "build": "marksmanship-lone-wolf-sim-raid",
+    "entry": "mm-lonewolf-raid",
+    "number": 1085.79
+   },
+   "preset": {
+    "label": "sim preset: MM",
+    "entry": "mm-lonewolf-raid",
+    "number": 1085.79,
+    "gap": -0.00665
+   },
+   "presets": [
+    {
+     "label": "sim preset: MM",
+     "entry": "mm-lonewolf-raid",
+     "number": 1085.79,
+     "seeds": [
+      1085.6375970011009,
+      1085.9374905388254
+     ],
+     "gated_from": null,
+     "gap": -0.00665,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: MM",
+     "entry": "mm-raid",
+     "number": 1026.13,
+     "seeds": [
+      1026.107271937685,
+      1026.157067183635
+     ],
+     "gated_from": null,
+     "gap": -0.06123,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "mm-lone-wolf-raid",
+    "entry": "mm-lonewolf-raid",
+    "rank": {
+     "top": "mm-lone-wolf-raid",
+     "order": [
+      "mm-lone-wolf-raid",
+      "marksmanship-lone-wolf-sim-raid",
+      "marksmanship-ml-raid",
+      "opt-mm-lonewolf-raid-raid-dps",
+      "bm-mm-full-buffs-raid",
+      "opt-mm-lonewolf-raid-parse"
+     ],
+     "in_grid": [
+      "bm-mm-full-buffs-raid",
+      "mm-lone-wolf-raid",
+      "opt-mm-lonewolf-raid-raid-dps",
+      "opt-mm-lonewolf-raid-parse",
+      "marksmanship-ml-raid",
+      "marksmanship-lone-wolf-sim-raid"
+     ],
+     "nums": {
+      "bm-mm-full-buffs-raid": {
+       "entry": "mm-raid",
+       "group": 955.84
+      },
+      "mm-lone-wolf-raid": {
+       "entry": "mm-lonewolf-raid",
+       "group": 1093.06
+      },
+      "opt-mm-lonewolf-raid-raid-dps": {
+       "entry": "mm-lonewolf-raid",
+       "group": 1020.57
+      },
+      "opt-mm-lonewolf-raid-parse": {
+       "entry": null,
+       "group": null
+      },
+      "marksmanship-ml-raid": {
+       "entry": "mm-raid",
+       "group": 1073.69
+      },
+      "marksmanship-lone-wolf-sim-raid": {
+       "entry": "mm-lonewolf-raid",
+       "group": 1085.79
+      }
+     },
+     "flags": {
+      "bm-mm-full-buffs-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "mm-lone-wolf-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-mm-lonewolf-raid-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-mm-lonewolf-raid-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "marksmanship-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-19",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "marksmanship-lone-wolf-sim-raid": {
+       "derived": null,
+       "preset": "MM",
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "mm-lone-wolf-raid",
+   "lists_for": {
+    "pick_tiers": "mm-lone-wolf-raid",
+    "evaluated_on": [
+     "mm-lonewolf-raid: mm-lone-wolf-raid"
+    ]
+   },
+   "first_in_entry": "mm-lone-wolf-raid",
+   "candidates": [
+    {
+     "build": "mm-lone-wolf-raid",
+     "entry": "mm-lonewolf-raid",
+     "number": 1093.06,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "marksmanship-lone-wolf-sim-raid",
+     "entry": "mm-lonewolf-raid",
+     "number": 1085.79,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "marksmanship-ml-raid",
+     "entry": "mm-raid",
+     "number": 1073.69,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "bm-mm-full-buffs-raid",
+     "entry": "mm-raid",
+     "number": 955.84,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "marksmanship-ml-raid",
+     "entry": "mm-lonewolf-raid",
+     "number": 912.11,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "hunter|Survival": {
+   "pick": {
+    "build": "survival-raptor-raid",
+    "entry": "survival-pet-raid",
+    "number": 1048.9,
+    "seeds": [
+     1048.8741408096982,
+     1048.9283494100289
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/hunter/upstream/melee.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13511,
+     "foodId": 13932,
+     "potId": 250943,
+     "conjuredId": 12662,
+     "elixirIds": [
+      13452
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8412
+     ],
+     "mhImbueId": 12404,
+     "ohImbueId": 12404
+    }
+   },
+   "next": {
+    "build": "melee-survival-raid",
+    "entry": "melee-dps",
+    "number": 957.96
+   },
+   "preset": null,
+   "presets": [],
+   "named_before": {
+    "build": "survival-raptor-raid",
+    "entry": "survival-pet-raid",
+    "rank": {
+     "top": "survival-raptor-raid",
+     "order": [
+      "survival-raptor-raid",
+      "melee-survival-raid",
+      "survival-raid",
+      "opt-melee-dps-raid-dps",
+      "survival-ml-parse",
+      "survival-melee"
+     ],
+     "in_grid": [
+      "survival-melee",
+      "melee-survival-raid",
+      "survival-raid",
+      "survival-ml-parse",
+      "opt-melee-dps-raid-dps",
+      "survival-raptor-raid"
+     ],
+     "nums": {
+      "survival-melee": {
+       "entry": null,
+       "group": null
+      },
+      "melee-survival-raid": {
+       "entry": "melee-dps",
+       "group": 957.96
+      },
+      "survival-raid": {
+       "entry": "melee-dps",
+       "group": 915.02
+      },
+      "survival-ml-parse": {
+       "entry": "melee-dps",
+       "group": 910.05
+      },
+      "opt-melee-dps-raid-dps": {
+       "entry": "melee-dps",
+       "group": 910.66
+      },
+      "survival-raptor-raid": {
+       "entry": "survival-pet-raid",
+       "group": 1048.9
+      }
+     },
+     "flags": {
+      "survival-melee": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "melee-survival-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "survival-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-09-30",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "survival-ml-parse": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-10-02",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-melee-dps-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "survival-raptor-raid": {
+       "derived": null,
+       "preset": "SV Melee",
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "survival-raptor-raid",
+   "lists_for": {
+    "pick_tiers": "survival-raptor-raid",
+    "evaluated_on": [
+     "survival-pet-raid: survival-raptor-raid"
+    ]
+   },
+   "first_in_entry": "survival-raptor-raid",
+   "candidates": [
+    {
+     "build": "survival-raptor-raid",
+     "entry": "survival-pet-raid",
+     "number": 1048.9,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "melee-survival-raid",
+     "entry": "melee-dps",
+     "number": 957.96,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "melee-survival-raid",
+     "entry": "survival-pet-raid",
+     "number": 939.09,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "survival-raid",
+     "entry": "melee-dps",
+     "number": 915.02,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "opt-melee-dps-raid-dps",
+     "entry": "melee-dps",
+     "number": 910.66,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "survival-ml-parse",
+     "entry": "melee-dps",
+     "number": 910.05,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "mage|Arcane": {
+   "pick": {
+    "build": "arcane-fire-raid",
+    "entry": "arcane-dps",
+    "number": 920.51,
+    "seeds": [
+     920.2854928566888,
+     920.7425025932387
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/mage/upstream/arcaneFireFill.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 13933,
+     "potId": 13444,
+     "conjuredId": 12662,
+     "elixirIds": [
+      6373,
+      250341,
+      13452,
+      13454
+     ],
+     "extraIds": [
+      8423
+     ],
+     "mhImbueId": 20750
+    }
+   },
+   "next": {
+    "build": "arcane-open-raid",
+    "entry": "arcane-dps",
+    "number": 904.02
+   },
+   "preset": {
+    "label": "sim preset: Arcane Fire",
+    "entry": "arcane-dps",
+    "number": 920.51,
+    "gap": 0.0
+   },
+   "presets": [
+    {
+     "label": "sim preset: Arcane Fire",
+     "entry": "arcane-dps",
+     "number": 920.51,
+     "seeds": [
+      920.2854928566888,
+      920.7425025932387
+     ],
+     "gated_from": null,
+     "gap": 0.0,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Arcane Fire",
+     "entry": "fire-raid",
+     "number": 667.25,
+     "seeds": [
+      666.8669105955655,
+      667.6385989632015
+     ],
+     "gated_from": null,
+     "gap": -0.27513,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Arcane",
+     "entry": "fire-raid",
+     "number": 449.28,
+     "seeds": [
+      449.29978334507047,
+      449.26067699340564
+     ],
+     "gated_from": null,
+     "gap": -0.51192,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Arcane",
+     "entry": "frost-raid",
+     "number": 396.19,
+     "seeds": [
+      396.1375967853421,
+      396.24604659630603
+     ],
+     "gated_from": null,
+     "gap": -0.5696,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Arcane Fire",
+     "entry": "frost-raid",
+     "number": 396.19,
+     "seeds": [
+      396.1375967853421,
+      396.24604659630603
+     ],
+     "gated_from": null,
+     "gap": -0.5696,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "arcane-fire-raid",
+    "entry": "arcane-dps",
+    "rank": {
+     "top": "arcane-fire-raid",
+     "order": [
+      "arcane-fire-raid",
+      "arcane-open-raid",
+      "arcane-blast-raid"
+     ],
+     "in_grid": [
+      "arcane-blast-raid",
+      "arcane-open-raid",
+      "arcane-fire-raid"
+     ],
+     "nums": {
+      "arcane-blast-raid": {
+       "entry": "arcane-dps",
+       "group": 768.94
+      },
+      "arcane-open-raid": {
+       "entry": "arcane-dps",
+       "group": 904.02
+      },
+      "arcane-fire-raid": {
+       "entry": "arcane-dps",
+       "group": 920.51
+      }
+     },
+     "flags": {
+      "arcane-blast-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "arcane-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-11",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "arcane-fire-raid": {
+       "derived": null,
+       "preset": "Arcane Fire",
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "arcane-fire-raid",
+   "lists_for": {
+    "pick_tiers": "arcane-fire-raid",
+    "evaluated_on": [
+     "arcane-dps: arcane-fire-raid"
+    ]
+   },
+   "first_in_entry": "arcane-blast-raid",
+   "candidates": [
+    {
+     "build": "arcane-fire-raid",
+     "entry": "arcane-dps",
+     "number": 920.51,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "arcane-open-raid",
+     "entry": "arcane-dps",
+     "number": 904.02,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "mage|Fire": {
+   "pick": {
+    "build": "fire-open-raid",
+    "entry": "fire-raid",
+    "number": 945.13,
+    "seeds": [
+     945.0807593643285,
+     945.1865287230322
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/mage/fire-raid-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 13933,
+     "potId": 13444,
+     "conjuredId": 12662,
+     "elixirIds": [
+      13452,
+      250341,
+      6373,
+      13454
+     ],
+     "extraIds": [
+      8423
+     ],
+     "mhImbueId": 20750
+    }
+   },
+   "next": {
+    "build": "fire-raid",
+    "entry": "fire-raid",
+    "number": 924.22
+   },
+   "preset": {
+    "label": "sim preset: Fire",
+    "entry": "fire-raid",
+    "number": 944.71,
+    "gap": -0.00044
+   },
+   "presets": [
+    {
+     "label": "sim preset: Fire",
+     "entry": "fire-raid",
+     "number": 944.71,
+     "seeds": [
+      944.8509130022079,
+      944.5782351269553
+     ],
+     "gated_from": null,
+     "gap": -0.00044,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Fire Skyborne GT 180",
+     "entry": "fire-raid",
+     "number": 936.09,
+     "seeds": [
+      936.6584306672746,
+      935.5267044417167
+     ],
+     "gated_from": null,
+     "gap": -0.00956,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Fire Skyborne LT 180",
+     "entry": "fire-raid",
+     "number": 935.93,
+     "seeds": [
+      936.6094171780499,
+      935.250266645644
+     ],
+     "gated_from": null,
+     "gap": -0.00973,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Fire",
+     "entry": "frost-raid",
+     "number": 373.93,
+     "seeds": [
+      373.7479373966196,
+      374.1184536240709
+     ],
+     "gated_from": null,
+     "gap": -0.60436,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Fire Skyborne LT 180",
+     "entry": "frost-raid",
+     "number": 373.93,
+     "seeds": [
+      373.7479373966196,
+      374.1184536240709
+     ],
+     "gated_from": null,
+     "gap": -0.60436,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Fire Skyborne GT 180",
+     "entry": "frost-raid",
+     "number": 373.93,
+     "seeds": [
+      373.7479373966196,
+      374.1184536240709
+     ],
+     "gated_from": null,
+     "gap": -0.60436,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "fire-open-raid",
+    "entry": "fire-raid",
+    "rank": {
+     "top": "fire-open-raid",
+     "order": [
+      "fire-open-raid",
+      "fire-raid",
+      "opt-fire-raid-raid-dps",
+      "opt-fire-raid-parse"
+     ],
+     "in_grid": [
+      "fire-raid",
+      "opt-fire-raid-raid-dps",
+      "opt-fire-raid-parse",
+      "fire-open-raid"
+     ],
+     "nums": {
+      "fire-raid": {
+       "entry": "fire-raid",
+       "group": 924.22
+      },
+      "opt-fire-raid-raid-dps": {
+       "entry": "fire-raid",
+       "group": 908.66
+      },
+      "opt-fire-raid-parse": {
+       "entry": null,
+       "group": null
+      },
+      "fire-open-raid": {
+       "entry": "fire-raid",
+       "group": 945.13
+      }
+     },
+     "flags": {
+      "fire-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-fire-raid-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-fire-raid-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "fire-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-11",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "fire-open-raid",
+   "lists_for": {
+    "pick_tiers": "fire-open-raid",
+    "evaluated_on": [
+     "fire-raid: fire-open-raid"
+    ]
+   },
+   "first_in_entry": "fire-raid",
+   "candidates": [
+    {
+     "build": "fire-open-raid",
+     "entry": "fire-raid",
+     "number": 945.13,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "fire-raid",
+     "entry": "fire-raid",
+     "number": 924.22,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "opt-fire-raid-raid-dps",
+     "entry": "fire-raid",
+     "number": 908.66,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "mage|Frost": {
+   "pick": {
+    "build": "frost-ml-raid",
+    "entry": "frost-raid",
+    "number": 853.61,
+    "seeds": [
+     853.5697379781708,
+     853.6537472235893
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/mage/frost-raid-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 13933,
+     "potId": 13444,
+     "conjuredId": 12662,
+     "elixirIds": [
+      13452,
+      13454
+     ],
+     "extraIds": [
+      8423
+     ],
+     "mhImbueId": 20750
+    }
+   },
+   "next": {
+    "build": "frost-med-raid",
+    "entry": "frost-raid",
+    "number": 847.02
+   },
+   "preset": {
+    "label": "sim preset: Frost Med",
+    "entry": "frost-raid",
+    "number": 847.02,
+    "gap": -0.00772
+   },
+   "presets": [
+    {
+     "label": "sim preset: Frost Med",
+     "entry": "frost-raid",
+     "number": 847.02,
+     "seeds": [
+      846.712363406376,
+      847.3205550922318
+     ],
+     "gated_from": null,
+     "gap": -0.00772,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Frost Incin",
+     "entry": "frost-raid",
+     "number": 828.53,
+     "seeds": [
+      828.8328215132724,
+      828.2340758385625
+     ],
+     "gated_from": null,
+     "gap": -0.02938,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Frost Med",
+     "entry": "fire-raid",
+     "number": 415.31,
+     "seeds": [
+      415.47803875819716,
+      415.1423075763423
+     ],
+     "gated_from": null,
+     "gap": -0.51347,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Frost Incin",
+     "entry": "fire-raid",
+     "number": 412.33,
+     "seeds": [
+      412.4449598296306,
+      412.20675709661754
+     ],
+     "gated_from": null,
+     "gap": -0.51696,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "frost-ml-raid",
+    "entry": "frost-raid",
+    "rank": {
+     "top": "frost-ml-raid",
+     "order": [
+      "frost-ml-raid",
+      "frost-med-raid",
+      "frost-winters-chill-raid"
+     ],
+     "in_grid": [
+      "frost-winters-chill-raid",
+      "frost-med-raid",
+      "frost-ml-raid"
+     ],
+     "nums": {
+      "frost-winters-chill-raid": {
+       "entry": "frost-raid",
+       "group": 554.0
+      },
+      "frost-med-raid": {
+       "entry": "frost-raid",
+       "group": 847.02
+      },
+      "frost-ml-raid": {
+       "entry": "frost-raid",
+       "group": 853.61
+      }
+     },
+     "flags": {
+      "frost-winters-chill-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "frost-med-raid": {
+       "derived": null,
+       "preset": "Frost Med",
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "frost-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-20",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "frost-ml-raid",
+   "lists_for": {
+    "pick_tiers": "frost-ml-raid",
+    "evaluated_on": [
+     "frost-raid: frost-med-raid"
+    ]
+   },
+   "first_in_entry": "frost-winters-chill-raid",
+   "candidates": [
+    {
+     "build": "frost-ml-raid",
+     "entry": "frost-raid",
+     "number": 853.61,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "frost-med-raid",
+     "entry": "frost-raid",
+     "number": 847.02,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "mage|Hybrid Arcane/Frost": {
+   "pick": {
+    "build": "arcane-frost-open-raid",
+    "entry": "arcane-frost-raid",
+    "number": 761.82,
+    "seeds": [
+     761.9060282814452,
+     761.7346085356635
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/mage/arcane-frost-raid-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 13933,
+     "potId": 250937,
+     "conjuredId": 12662,
+     "elixirIds": [
+      13452,
+      13454
+     ],
+     "extraIds": [
+      8423
+     ],
+     "mhImbueId": 20750
+    }
+   },
+   "next": {
+    "build": "frost-arcane-power-raid",
+    "entry": "arcane-frost-raid",
+    "number": 752.37
+   },
+   "preset": null,
+   "presets": [],
+   "named_before": {
+    "build": "arcane-frost-open-raid",
+    "entry": "arcane-frost-raid",
+    "rank": {
+     "top": "arcane-frost-open-raid",
+     "order": [
+      "arcane-frost-open-raid",
+      "frost-arcane-power-raid",
+      "frost-fingers-of-frost-raid",
+      "opt-frost-raid-raid-dps",
+      "opt-frost-raid-raid-dps-extwc",
+      "opt-frost-raid-parse"
+     ],
+     "in_grid": [
+      "frost-arcane-power-raid",
+      "frost-fingers-of-frost-raid",
+      "opt-frost-raid-raid-dps-extwc",
+      "opt-frost-raid-raid-dps",
+      "opt-frost-raid-parse",
+      "arcane-frost-open-raid"
+     ],
+     "nums": {
+      "frost-arcane-power-raid": {
+       "entry": "arcane-frost-raid",
+       "group": 752.37
+      },
+      "frost-fingers-of-frost-raid": {
+       "entry": "frost-raid",
+       "group": 645.13
+      },
+      "opt-frost-raid-raid-dps-extwc": {
+       "entry": "frost-raid",
+       "group": 617.62
+      },
+      "opt-frost-raid-raid-dps": {
+       "entry": "frost-raid",
+       "group": 617.77
+      },
+      "opt-frost-raid-parse": {
+       "entry": null,
+       "group": null
+      },
+      "arcane-frost-open-raid": {
+       "entry": "arcane-frost-raid",
+       "group": 761.82
+      }
+     },
+     "flags": {
+      "frost-arcane-power-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "frost-fingers-of-frost-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": true,
+       "missing_talents": []
+      },
+      "opt-frost-raid-raid-dps-extwc": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": true,
+       "missing_talents": []
+      },
+      "opt-frost-raid-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": true,
+       "missing_talents": []
+      },
+      "opt-frost-raid-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "arcane-frost-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-11",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "arcane-frost-open-raid",
+   "lists_for": {
+    "pick_tiers": "arcane-frost-open-raid",
+    "evaluated_on": [
+     "arcane-frost-raid: arcane-frost-open-raid"
+    ]
+   },
+   "first_in_entry": "arcane-frost-open-raid",
+   "candidates": [
+    {
+     "build": "arcane-frost-open-raid",
+     "entry": "arcane-frost-raid",
+     "number": 761.82,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "frost-arcane-power-raid",
+     "entry": "arcane-frost-raid",
+     "number": 752.37,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "mage|Hybrid Fire/Frost": {
+   "pick": {
+    "build": "frostfire-ffb-raid",
+    "entry": "frostfire-raid",
+    "number": 870.64,
+    "seeds": [
+     870.676685436756,
+     870.6126423377315
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/mage/upstream/ffb.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 13933,
+     "potId": 13444,
+     "conjuredId": 12662,
+     "elixirIds": [
+      6373,
+      13454,
+      13452
+     ],
+     "extraIds": [
+      18284,
+      8423
+     ],
+     "mhImbueId": 20750
+    }
+   },
+   "next": {
+    "build": "frostfire-ml-raid",
+    "entry": "frostfire-raid",
+    "number": 871.6
+   },
+   "preset": {
+    "label": "sim preset: FFB",
+    "entry": "frostfire-raid",
+    "number": 870.64,
+    "gap": 0.0
+   },
+   "presets": [
+    {
+     "label": "sim preset: FFB",
+     "entry": "frostfire-raid",
+     "number": 870.64,
+     "seeds": [
+      870.676685436756,
+      870.6126423377315
+     ],
+     "gated_from": null,
+     "gap": 0.0,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: FFB",
+     "entry": "fire-raid",
+     "number": 656.93,
+     "seeds": [
+      656.6424789449957,
+      657.216715550295
+     ],
+     "gated_from": null,
+     "gap": -0.24546,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: FFB",
+     "entry": "frost-raid",
+     "number": 461.1,
+     "seeds": [
+      461.07008674158453,
+      461.12335086953425
+     ],
+     "gated_from": null,
+     "gap": -0.47039,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "frostfire-ffb-raid",
+    "entry": "frostfire-raid",
+    "rank": {
+     "top": "frostfire-ffb-raid",
+     "order": [
+      "frostfire-ffb-raid",
+      "frostfire-ml-raid",
+      "frostfire-fingers-of-frost-raid",
+      "frostfire-raid"
+     ],
+     "in_grid": [
+      "frostfire-raid",
+      "frostfire-fingers-of-frost-raid",
+      "frostfire-ml-raid",
+      "frostfire-ffb-raid"
+     ],
+     "nums": {
+      "frostfire-raid": {
+       "entry": "frostfire-raid",
+       "group": 785.44
+      },
+      "frostfire-fingers-of-frost-raid": {
+       "entry": "frostfire-raid",
+       "group": 858.17
+      },
+      "frostfire-ml-raid": {
+       "entry": "frostfire-raid",
+       "group": 871.6
+      },
+      "frostfire-ffb-raid": {
+       "entry": "frostfire-raid",
+       "group": 870.64
+      }
+     },
+     "flags": {
+      "frostfire-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "frostfire-fingers-of-frost-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "frostfire-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-10-29",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "frostfire-ffb-raid": {
+       "derived": null,
+       "preset": "FFB",
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "frostfire-ffb-raid",
+   "lists_for": {
+    "pick_tiers": "frostfire-ffb-raid",
+    "evaluated_on": [
+     "frostfire-raid: frostfire-ffb-raid"
+    ]
+   },
+   "first_in_entry": "frostfire-raid",
+   "candidates": [
+    {
+     "build": "frostfire-ml-raid",
+     "entry": "frostfire-raid",
+     "number": 871.6,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "frostfire-ffb-raid",
+     "entry": "frostfire-raid",
+     "number": 870.64,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "frostfire-fingers-of-frost-raid",
+     "entry": "frostfire-raid",
+     "number": 858.17,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "frostfire-raid",
+     "entry": "frostfire-raid",
+     "number": 785.44,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "paladin|Hybrid Holy/Retribution": {
+   "pick": {
+    "build": "shockadin-holy-shock-raid",
+    "entry": "shockadin-raid",
+    "number": 914.42,
+    "seeds": [
+     914.2881367811924,
+     914.5464305718097
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/paladin/shockadin-raid-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 250069,
+     "potId": 250937,
+     "conjuredId": 12662,
+     "elixirIds": [
+      13452,
+      21546,
+      13454
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8410
+     ],
+     "mhImbueId": 3824
+    }
+   },
+   "next": {
+    "build": "shockadin-open-raid",
+    "entry": "shockadin-raid",
+    "number": 912.83
+   },
+   "preset": null,
+   "presets": [],
+   "named_before": {
+    "build": "shockadin-holy-shock-raid",
+    "entry": "shockadin-raid",
+    "rank": {
+     "top": "shockadin-holy-shock-raid",
+     "order": [
+      "shockadin-holy-shock-raid",
+      "shockadin-open-raid",
+      "opt-ret-dps-parse"
+     ],
+     "in_grid": [
+      "ret-raid-dps",
+      "opt-ret-dps-raid-dps",
+      "opt-ret-dps-parse",
+      "shockadin-open-raid",
+      "shockadin-holy-shock-raid"
+     ],
+     "nums": {
+      "ret-raid-dps": {
+       "entry": "ret-dps",
+       "group": 706.58
+      },
+      "opt-ret-dps-raid-dps": {
+       "entry": "ret-dps",
+       "group": 706.79
+      },
+      "opt-ret-dps-parse": {
+       "entry": null,
+       "group": null
+      },
+      "shockadin-open-raid": {
+       "entry": "shockadin-raid",
+       "group": 912.83
+      },
+      "shockadin-holy-shock-raid": {
+       "entry": "shockadin-raid",
+       "group": 914.42
+      }
+     },
+     "flags": {
+      "ret-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": true,
+       "missing_talents": [
+        "Holy Shock"
+       ]
+      },
+      "opt-ret-dps-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": true,
+       "missing_talents": [
+        "Holy Shock"
+       ]
+      },
+      "opt-ret-dps-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "shockadin-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-10",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "shockadin-holy-shock-raid": {
+       "derived": null,
+       "preset": "Holy Shock",
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "shockadin-holy-shock-raid",
+   "lists_for": {
+    "pick_tiers": "shockadin-holy-shock-raid",
+    "evaluated_on": [
+     "shockadin-raid: shockadin-holy-shock-raid"
+    ]
+   },
+   "first_in_entry": "shockadin-open-raid",
+   "candidates": [
+    {
+     "build": "shockadin-holy-shock-raid",
+     "entry": "shockadin-raid",
+     "number": 914.42,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "shockadin-open-raid",
+     "entry": "shockadin-raid",
+     "number": 912.83,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "paladin|Hybrid Protection/Retribution": {
+   "pick": {
+    "build": "prot-ret-ml-raid",
+    "entry": "ret-dps",
+    "number": 803.37,
+    "seeds": [
+     803.6126263350034,
+     803.1268679620129
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/paladin/ret-dps-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 250070,
+     "potId": 250937,
+     "conjuredId": 12662,
+     "elixirIds": [
+      13452,
+      21546,
+      13454
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8410
+     ],
+     "mhImbueId": 3824
+    }
+   },
+   "next": {
+    "build": "ret-full-buffs-raid",
+    "entry": "ret-dps",
+    "number": 780.24
+   },
+   "preset": null,
+   "presets": [],
+   "named_before": {
+    "build": "prot-ret-ml-raid",
+    "entry": "ret-dps",
+    "rank": {
+     "top": "prot-ret-ml-raid",
+     "order": [
+      "prot-ret-ml-raid",
+      "ret-full-buffs-raid"
+     ],
+     "in_grid": [
+      "ret-full-buffs-raid",
+      "prot-ret-ml-raid"
+     ],
+     "nums": {
+      "ret-full-buffs-raid": {
+       "entry": "ret-dps",
+       "group": 780.24
+      },
+      "prot-ret-ml-raid": {
+       "entry": "ret-dps",
+       "group": 803.37
+      }
+     },
+     "flags": {
+      "ret-full-buffs-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "prot-ret-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-13",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "prot-ret-ml-raid",
+   "lists_for": {
+    "pick_tiers": "prot-ret-ml-raid",
+    "evaluated_on": [
+     "ret-dps: prot-ret-ml-raid"
+    ]
+   },
+   "first_in_entry": "ret-raid-dps",
+   "candidates": [
+    {
+     "build": "prot-ret-ml-raid",
+     "entry": "ret-dps",
+     "number": 803.37,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "ret-full-buffs-raid",
+     "entry": "ret-dps",
+     "number": 780.24,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "paladin|Protection (tank)": {
+   "pick": {
+    "build": "prot-tank",
+    "entry": "prot-tank",
+    "number": 1.00013,
+    "seeds": [
+     {
+      "threat": 1182.4123358517056,
+      "dtps": 197.86118471422344,
+      "value": 1.0001659026600414,
+      "value_old_ref": 0.9930614807456339
+     },
+     {
+      "threat": 1182.7971663049136,
+      "dtps": 197.95615957447163,
+      "value": 1.0000885767789396,
+      "value_old_ref": 0.9929875604047825
+     }
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/paladin/prot-tank-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13510,
+     "foodId": 13933,
+     "potId": 13444,
+     "elixirIds": [
+      13452,
+      3825,
+      21546,
+      13454,
+      13445,
+      9088
+     ],
+     "extraIds": [
+      12451,
+      12460,
+      8412,
+      21151
+     ]
+    }
+   },
+   "next": {
+    "build": "protection-ml-tank",
+    "entry": "prot-tank",
+    "number": 0.9972
+   },
+   "preset": {
+    "label": "sim preset: Default",
+    "entry": "prot-tank",
+    "number": 0.9784,
+    "gap": -0.02173
+   },
+   "presets": [
+    {
+     "label": "sim preset: Default",
+     "entry": "prot-tank",
+     "number": 0.9784,
+     "seeds": [
+      {
+       "threat": 1205.2885418738924,
+       "dtps": 211.12168233486364,
+       "value": 0.9784150912342164,
+       "value_old_ref": 0.9717565901482924
+      },
+      {
+       "threat": 1205.3134021759356,
+       "dtps": 211.1355923980793,
+       "value": 0.9783947123578824,
+       "value_old_ref": 0.9717366496197163
+      }
+     ],
+     "gated_from": null,
+     "gap": -0.02173,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "prot-tank",
+    "entry": "prot-tank",
+    "rank": {
+     "top": "prot-tank",
+     "order": [
+      "prot-tank",
+      "protection-ml-tank",
+      "opt-prot-tank-raid-tank"
+     ],
+     "in_grid": [
+      "prot-tank",
+      "opt-prot-tank-raid-tank",
+      "protection-ml-tank"
+     ],
+     "nums": {
+      "prot-tank": {
+       "entry": "prot-tank",
+       "group": 1.00013
+      },
+      "opt-prot-tank-raid-tank": {
+       "entry": "prot-tank",
+       "group": 0.97842
+      },
+      "protection-ml-tank": {
+       "entry": "prot-tank",
+       "group": 0.9972
+      }
+     },
+     "flags": {
+      "prot-tank": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-prot-tank-raid-tank": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "protection-ml-tank": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-02",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": null,
+   "lists_for": {
+    "pick_tiers": null,
+    "evaluated_on": null
+   },
+   "first_in_entry": "prot-tank",
+   "candidates": [
+    {
+     "build": "prot-tank",
+     "entry": "prot-tank",
+     "number": 1.00013,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "protection-ml-tank",
+     "entry": "prot-tank",
+     "number": 0.9972,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "opt-prot-tank-raid-tank",
+     "entry": "prot-tank",
+     "number": 0.97842,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "paladin|Retribution": {
+   "pick": {
+    "build": "retribution-unsealed-wrath-raid",
+    "entry": "ret-dps",
+    "number": 937.61,
+    "seeds": [
+     938.2797512744745,
+     936.9406464729148
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/paladin/ret-dps-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 250070,
+     "potId": 250937,
+     "conjuredId": 12662,
+     "elixirIds": [
+      13452,
+      21546,
+      13454
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8410
+     ],
+     "mhImbueId": 3824
+    }
+   },
+   "next": {
+    "build": "retribution-open-raid",
+    "entry": "ret-dps",
+    "number": 927.73
+   },
+   "preset": {
+    "label": "sim preset: Unsealed Wrath",
+    "entry": "ret-dps",
+    "number": 940.9,
+    "gap": 0.00351
+   },
+   "presets": [
+    {
+     "label": "sim preset: Unsealed Wrath",
+     "entry": "ret-dps",
+     "number": 940.9,
+     "seeds": [
+      940.1500547487863,
+      941.6555153712178
+     ],
+     "gated_from": null,
+     "gap": 0.00351,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Holy Shock",
+     "entry": "ret-dps",
+     "number": 819.86,
+     "seeds": [
+      819.703987583121,
+      820.0194795667354
+     ],
+     "gated_from": null,
+     "gap": -0.12559,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "retribution-unsealed-wrath-raid",
+    "entry": "ret-dps",
+    "rank": {
+     "top": "retribution-unsealed-wrath-raid",
+     "order": [
+      "retribution-unsealed-wrath-raid",
+      "retribution-open-raid",
+      "retribution-ml-raid"
+     ],
+     "in_grid": [
+      "retribution-ml-raid",
+      "retribution-open-raid",
+      "retribution-unsealed-wrath-raid"
+     ],
+     "nums": {
+      "retribution-ml-raid": {
+       "entry": "ret-dps",
+       "group": 779.43
+      },
+      "retribution-open-raid": {
+       "entry": "ret-dps",
+       "group": 927.73
+      },
+      "retribution-unsealed-wrath-raid": {
+       "entry": "ret-dps",
+       "group": 937.61
+      }
+     },
+     "flags": {
+      "retribution-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-10-02",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "retribution-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-10",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "retribution-unsealed-wrath-raid": {
+       "derived": null,
+       "preset": "Unsealed Wrath",
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "retribution-unsealed-wrath-raid",
+   "lists_for": {
+    "pick_tiers": "retribution-unsealed-wrath-raid",
+    "evaluated_on": [
+     "ret-dps: retribution-unsealed-wrath-raid"
+    ]
+   },
+   "first_in_entry": "ret-raid-dps",
+   "candidates": [
+    {
+     "build": "retribution-unsealed-wrath-raid",
+     "entry": "ret-dps",
+     "number": 937.61,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "retribution-open-raid",
+     "entry": "ret-dps",
+     "number": 927.73,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "retribution-ml-raid",
+     "entry": "ret-dps",
+     "number": 779.43,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "priest|Hybrid Discipline/Holy": {
+   "pick": {
+    "build": "smite-open-raid",
+    "entry": "smite-dps",
+    "number": 668.33,
+    "seeds": [
+     668.1766459479996,
+     668.4858171184372
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/priest/smite-dps-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 13933,
+     "potId": 13444,
+     "conjuredId": 12662,
+     "elixirIds": [
+      21546,
+      250341,
+      9264,
+      13454,
+      13452
+     ],
+     "extraIds": [
+      8423
+     ],
+     "mhImbueId": 20750
+    }
+   },
+   "next": {
+    "build": "smite-discipline-raid",
+    "entry": "smite-dps",
+    "number": 652.67
+   },
+   "preset": null,
+   "presets": [],
+   "named_before": {
+    "build": "smite-open-raid",
+    "entry": "smite-dps",
+    "rank": {
+     "top": "smite-open-raid",
+     "order": [
+      "smite-open-raid",
+      "smite-discipline-raid"
+     ],
+     "in_grid": [
+      "smite-discipline-raid",
+      "smite-open-raid"
+     ],
+     "nums": {
+      "smite-discipline-raid": {
+       "entry": "smite-dps",
+       "group": 652.67
+      },
+      "smite-open-raid": {
+       "entry": "smite-dps",
+       "group": 668.33
+      }
+     },
+     "flags": {
+      "smite-discipline-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "smite-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-03",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "smite-open-raid",
+   "lists_for": {
+    "pick_tiers": "smite-open-raid",
+    "evaluated_on": [
+     "smite-dps: smite-open-raid"
+    ]
+   },
+   "first_in_entry": "smite-discipline-raid",
+   "candidates": [
+    {
+     "build": "smite-open-raid",
+     "entry": "smite-dps",
+     "number": 668.33,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "smite-discipline-raid",
+     "entry": "smite-dps",
+     "number": 652.67,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "priest|Shadow": {
+   "pick": {
+    "build": "shadow-ml-raid",
+    "entry": "shadow-dps",
+    "number": 832.35,
+    "seeds": [
+     832.0973658032902,
+     832.6062295726277
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/priest/upstream/shadow-testing.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 13933,
+     "potId": 250937,
+     "conjuredId": 12662,
+     "elixirIds": [
+      13452,
+      9264,
+      13454
+     ],
+     "extraIds": [
+      8423
+     ],
+     "mhImbueId": 20750
+    }
+   },
+   "next": {
+    "build": "opt-shadow-dps-raid-dps",
+    "entry": "shadow-dps",
+    "number": 826.33
+   },
+   "preset": {
+    "label": "sim preset: Standard",
+    "entry": "shadow-dps",
+    "number": 825.93,
+    "gap": -0.00771
+   },
+   "presets": [
+    {
+     "label": "sim preset: Standard",
+     "entry": "shadow-dps",
+     "number": 825.93,
+     "seeds": [
+      825.8065345757365,
+      826.0623256440933
+     ],
+     "gated_from": null,
+     "gap": -0.00771,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Shadow",
+     "entry": "shadow-dps",
+     "number": 825.93,
+     "seeds": [
+      825.8065345757365,
+      826.0623256440933
+     ],
+     "gated_from": null,
+     "gap": -0.00771,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "shadow-ml-raid",
+    "entry": "shadow-dps",
+    "rank": {
+     "top": "shadow-ml-raid",
+     "order": [
+      "shadow-ml-raid",
+      "opt-shadow-dps-raid-dps",
+      "opt-shadow-dps-parse"
+     ],
+     "in_grid": [
+      "opt-shadow-dps-raid-dps",
+      "opt-shadow-dps-parse",
+      "shadow-ml-raid"
+     ],
+     "nums": {
+      "opt-shadow-dps-raid-dps": {
+       "entry": "shadow-dps",
+       "group": 826.33
+      },
+      "opt-shadow-dps-parse": {
+       "entry": null,
+       "group": null
+      },
+      "shadow-ml-raid": {
+       "entry": "shadow-dps",
+       "group": 832.35
+      }
+     },
+     "flags": {
+      "opt-shadow-dps-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-shadow-dps-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "shadow-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-03",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "opt-shadow-dps-raid-dps",
+   "lists_for": {
+    "pick_tiers": "opt-shadow-dps-raid-dps",
+    "evaluated_on": [
+     "shadow-dps: opt-shadow-dps-raid-dps"
+    ]
+   },
+   "first_in_entry": "opt-shadow-dps-raid-dps",
+   "candidates": [
+    {
+     "build": "shadow-ml-raid",
+     "entry": "shadow-dps",
+     "number": 832.35,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "opt-shadow-dps-raid-dps",
+     "entry": "shadow-dps",
+     "number": 826.33,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "rogue|Assassination": {
+   "pick": {
+    "build": "assassination-open-raid",
+    "entry": "assassination-raid",
+    "number": 917.07,
+    "seeds": [
+     917.0119172157886,
+     917.1273319573033
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/rogue/assassination-raid-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-assassination-prebis.gear.json",
+    "consumables": {
+     "foodId": 13932,
+     "potId": 250943,
+     "conjuredId": 7676,
+     "elixirIds": [
+      13452
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8412
+     ],
+     "mhWeaponImbueId": 8928,
+     "mhImbueId": 12404,
+     "ohWeaponImbueId": 8985,
+     "ohImbueId": 12404
+    }
+   },
+   "next": null,
+   "preset": {
+    "label": "sim preset: Asn Muti",
+    "entry": "assassination-raid",
+    "number": 914.81,
+    "gap": -0.00246
+   },
+   "presets": [
+    {
+     "label": "sim preset: Asn Muti",
+     "entry": "assassination-raid",
+     "number": 914.81,
+     "seeds": [
+      914.8634908224482,
+      914.7658179681059
+     ],
+     "gated_from": null,
+     "gap": -0.00246,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Asn Muti",
+     "entry": "combat-daggers-raid",
+     "number": 908.45,
+     "seeds": [
+      908.191900605585,
+      908.7005727204403
+     ],
+     "gated_from": null,
+     "gap": -0.0094,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "assassination-open-raid",
+    "entry": "assassination-raid",
+    "rank": {
+     "top": "assassination-open-raid",
+     "order": [
+      "assassination-open-raid"
+     ],
+     "in_grid": [
+      "assassination-ml-raid",
+      "assassination-open-raid"
+     ],
+     "nums": {
+      "assassination-ml-raid": {
+       "entry": "assassination-raid",
+       "group": 791.75
+      },
+      "assassination-open-raid": {
+       "entry": "assassination-raid",
+       "group": 917.07
+      }
+     },
+     "flags": {
+      "assassination-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-10-29",
+       "alternative": null,
+       "sig_fail": true,
+       "missing_talents": [
+        "Mutilate"
+       ]
+      },
+      "assassination-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-10",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "assassination-open-raid",
+   "lists_for": {
+    "pick_tiers": "assassination-open-raid",
+    "evaluated_on": [
+     "assassination-raid: assassination-open-raid"
+    ]
+   },
+   "first_in_entry": "assassination-mutilate-raid",
+   "candidates": [
+    {
+     "build": "assassination-open-raid",
+     "entry": "assassination-raid",
+     "number": 917.07,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "rogue|Combat": {
+   "pick": {
+    "build": "combat-venom-preset-raid",
+    "entry": "combat-swords-raid",
+    "number": 907.89,
+    "seeds": [
+     907.4913039682532,
+     908.2928005615121
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/rogue/upstream/combat-configurable.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-prebis.gear.json",
+    "consumables": {
+     "foodId": 13932,
+     "potId": 250943,
+     "conjuredId": 7676,
+     "elixirIds": [
+      13452
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8412
+     ],
+     "mhWeaponImbueId": 8928,
+     "mhImbueId": 12404,
+     "ohWeaponImbueId": 8985,
+     "ohImbueId": 12404
+    }
+   },
+   "next": {
+    "build": "combat-ml-raid",
+    "entry": "combat-daggers-raid",
+    "number": 880.18
+   },
+   "preset": {
+    "label": "sim preset: Combat Venom",
+    "entry": "combat-swords-raid",
+    "number": 907.89,
+    "gap": 0.0
+   },
+   "presets": [
+    {
+     "label": "sim preset: Combat Venom",
+     "entry": "combat-swords-raid",
+     "number": 907.89,
+     "seeds": [
+      907.4913039682532,
+      908.2928005615121
+     ],
+     "gated_from": null,
+     "gap": 0.0,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Combat SS",
+     "entry": "combat-swords-raid",
+     "number": 886.51,
+     "seeds": [
+      886.6786734234497,
+      886.3436328965904
+     ],
+     "gated_from": null,
+     "gap": -0.02355,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Combat BS",
+     "entry": "combat-daggers-raid",
+     "number": 867.85,
+     "seeds": [
+      867.997758611428,
+      867.6951256164158
+     ],
+     "gated_from": null,
+     "gap": -0.0441,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Combat BS",
+     "entry": "combat-swords-raid",
+     "number": 866.56,
+     "seeds": [
+      866.629847055679,
+      866.4960379668383
+     ],
+     "gated_from": null,
+     "gap": -0.04552,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Combat Venom",
+     "entry": "combat-daggers-raid",
+     "number": 809.5,
+     "seeds": [
+      809.5768056246873,
+      809.4316921396761
+     ],
+     "gated_from": null,
+     "gap": -0.10837,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Combat SS",
+     "entry": "combat-daggers-raid",
+     "number": 775.25,
+     "seeds": [
+      775.347021821029,
+      775.1533037162409
+     ],
+     "gated_from": null,
+     "gap": -0.1461,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "combat-venom-preset-raid",
+    "entry": "combat-swords-raid",
+    "rank": {
+     "top": "combat-venom-preset-raid",
+     "order": [
+      "combat-venom-preset-raid",
+      "combat-ml-raid",
+      "opt-combat-swords-raid-raid-dps",
+      "combat-swords-raid",
+      "combat-daggers-raid",
+      "opt-combat-daggers-raid-raid-dps",
+      "opt-combat-swords-raid-parse",
+      "opt-combat-daggers-raid-parse"
+     ],
+     "in_grid": [
+      "combat-swords-raid",
+      "combat-daggers-raid",
+      "opt-combat-swords-raid-raid-dps",
+      "opt-combat-swords-raid-parse",
+      "opt-combat-daggers-raid-raid-dps",
+      "opt-combat-daggers-raid-parse",
+      "combat-ml-raid",
+      "combat-venom-preset-raid"
+     ],
+     "nums": {
+      "combat-swords-raid": {
+       "entry": "combat-swords-raid",
+       "group": 796.66
+      },
+      "combat-daggers-raid": {
+       "entry": "combat-daggers-raid",
+       "group": 773.19
+      },
+      "opt-combat-swords-raid-raid-dps": {
+       "entry": "combat-swords-raid",
+       "group": 809.29
+      },
+      "opt-combat-swords-raid-parse": {
+       "entry": null,
+       "group": null
+      },
+      "opt-combat-daggers-raid-raid-dps": {
+       "entry": "combat-daggers-raid",
+       "group": 773.19
+      },
+      "opt-combat-daggers-raid-parse": {
+       "entry": null,
+       "group": null
+      },
+      "combat-ml-raid": {
+       "entry": "combat-daggers-raid",
+       "group": 880.18
+      },
+      "combat-venom-preset-raid": {
+       "entry": "combat-swords-raid",
+       "group": 907.89
+      }
+     },
+     "flags": {
+      "combat-swords-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "combat-daggers-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-combat-swords-raid-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-combat-swords-raid-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "opt-combat-daggers-raid-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-combat-daggers-raid-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "combat-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-20",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "combat-venom-preset-raid": {
+       "derived": "raid",
+       "preset": "Combat Venom",
+       "generated": "2026-12-01",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "combat-venom-preset-raid",
+   "lists_for": {
+    "pick_tiers": "combat-venom-preset-raid",
+    "evaluated_on": [
+     "combat-swords-raid: combat-venom-preset-raid"
+    ]
+   },
+   "first_in_entry": "combat-venom-preset-raid",
+   "candidates": [
+    {
+     "build": "combat-venom-preset-raid",
+     "entry": "combat-swords-raid",
+     "number": 907.89,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "combat-ml-raid",
+     "entry": "combat-daggers-raid",
+     "number": 880.18,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "opt-combat-swords-raid-raid-dps",
+     "entry": "combat-swords-raid",
+     "number": 809.29,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "combat-swords-raid",
+     "entry": "combat-swords-raid",
+     "number": 796.66,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "combat-daggers-raid",
+     "entry": "combat-daggers-raid",
+     "number": 773.19,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "opt-combat-daggers-raid-raid-dps",
+     "entry": "combat-daggers-raid",
+     "number": 773.19,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "rogue|Hybrid Assassination/Combat": {
+   "pick": {
+    "build": "daggers-split-open-raid",
+    "entry": "combat-daggers-raid",
+    "number": 887.07,
+    "seeds": [
+     887.3222037470858,
+     886.8258735597233
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/rogue/combat-daggers-raid-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-combat-prebis.gear.json",
+    "consumables": {
+     "foodId": 13932,
+     "potId": 250943,
+     "conjuredId": 7676,
+     "elixirIds": [
+      13452
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8412
+     ],
+     "mhWeaponImbueId": 8928,
+     "mhImbueId": 12404,
+     "ohWeaponImbueId": 8985,
+     "ohImbueId": 12404
+    }
+   },
+   "next": {
+    "build": "assassination-seal-fate-raid",
+    "entry": "assassination-raid",
+    "number": 781.04
+   },
+   "preset": null,
+   "presets": [],
+   "named_before": {
+    "build": "daggers-split-open-raid",
+    "entry": "combat-daggers-raid",
+    "rank": {
+     "top": "daggers-split-open-raid",
+     "order": [
+      "daggers-split-open-raid",
+      "assassination-seal-fate-raid",
+      "assassination-mutilate-raid"
+     ],
+     "in_grid": [
+      "assassination-mutilate-raid",
+      "assassination-seal-fate-raid",
+      "daggers-split-open-raid"
+     ],
+     "nums": {
+      "assassination-mutilate-raid": {
+       "entry": "assassination-raid",
+       "group": 776.66
+      },
+      "assassination-seal-fate-raid": {
+       "entry": "assassination-raid",
+       "group": 781.04
+      },
+      "daggers-split-open-raid": {
+       "entry": "combat-daggers-raid",
+       "group": 887.07
+      }
+     },
+     "flags": {
+      "assassination-mutilate-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "assassination-seal-fate-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "daggers-split-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-10",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "daggers-split-open-raid",
+   "lists_for": {
+    "pick_tiers": "daggers-split-open-raid",
+    "evaluated_on": [
+     "combat-daggers-raid: daggers-split-open-raid"
+    ]
+   },
+   "first_in_entry": "combat-daggers-raid",
+   "candidates": [
+    {
+     "build": "daggers-split-open-raid",
+     "entry": "combat-daggers-raid",
+     "number": 887.07,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "assassination-seal-fate-raid",
+     "entry": "assassination-raid",
+     "number": 781.04,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "rogue|Hybrid Assassination/Subtlety": {
+   "pick": {
+    "build": "hybrid-assassination-subtlety-open-raid",
+    "entry": "subtlety-raid",
+    "number": 893.61,
+    "seeds": [
+     893.5446480747089,
+     893.6849788792331
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/rogue/subtlety-raid-official-vanish-guard.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-prebis.gear.json",
+    "consumables": {
+     "foodId": 13932,
+     "potId": 250943,
+     "conjuredId": 7676,
+     "elixirIds": [
+      13452
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8412
+     ],
+     "mhWeaponImbueId": 8928,
+     "mhImbueId": 12404,
+     "ohWeaponImbueId": 8985,
+     "ohImbueId": 12404
+    }
+   },
+   "next": null,
+   "preset": {
+    "label": "sim preset: Hemo Seal Fate",
+    "entry": "combat-swords-raid",
+    "number": 895.47,
+    "gap": 0.00208
+   },
+   "presets": [
+    {
+     "label": "sim preset: Hemo Seal Fate",
+     "entry": "combat-swords-raid",
+     "number": 895.47,
+     "seeds": [
+      895.3147707527826,
+      895.6219538024263
+     ],
+     "gated_from": null,
+     "gap": 0.00208,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "hybrid-assassination-subtlety-open-raid",
+    "entry": "subtlety-raid",
+    "rank": {
+     "top": "hybrid-assassination-subtlety-open-raid",
+     "order": [
+      "hybrid-assassination-subtlety-open-raid"
+     ],
+     "in_grid": [
+      "hybrid-assassination-subtlety-open-raid"
+     ],
+     "nums": {
+      "hybrid-assassination-subtlety-open-raid": {
+       "entry": "subtlety-raid",
+       "group": 893.61
+      }
+     },
+     "flags": {
+      "hybrid-assassination-subtlety-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-10",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "hybrid-assassination-subtlety-open-raid",
+   "lists_for": {
+    "pick_tiers": "hybrid-assassination-subtlety-open-raid",
+    "evaluated_on": [
+     "subtlety-raid: hybrid-assassination-subtlety-open-raid"
+    ]
+   },
+   "first_in_entry": "subtlety-hemo-raid",
+   "candidates": [
+    {
+     "build": "hybrid-assassination-subtlety-open-raid",
+     "entry": "subtlety-raid",
+     "number": 893.61,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "rogue|Subtlety": {
+   "pick": {
+    "build": "subtlety-ml-raid",
+    "entry": "subtlety-raid",
+    "number": 898.67,
+    "seeds": [
+     898.280924595212,
+     899.0659802088128
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/rogue/subtlety-raid-official-vanish-guard.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-subtlety-prebis.gear.json",
+    "consumables": {
+     "foodId": 13932,
+     "potId": 250943,
+     "conjuredId": 7676,
+     "elixirIds": [
+      13452
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8412
+     ],
+     "mhWeaponImbueId": 8928,
+     "mhImbueId": 12404,
+     "ohWeaponImbueId": 8985,
+     "ohImbueId": 12404
+    }
+   },
+   "next": null,
+   "preset": {
+    "label": "sim preset: Subtlety Hemo",
+    "entry": "subtlety-raid",
+    "number": 901.03,
+    "gap": 0.00263
+   },
+   "presets": [
+    {
+     "label": "sim preset: Subtlety Hemo",
+     "entry": "subtlety-raid",
+     "number": 901.03,
+     "seeds": [
+      901.0163357316056,
+      901.0509697498765
+     ],
+     "gated_from": null,
+     "gap": 0.00263,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Subtlety Hemo",
+     "entry": "combat-daggers-raid",
+     "number": 882.88,
+     "seeds": [
+      882.7998633248793,
+      882.9643351823607
+     ],
+     "gated_from": null,
+     "gap": -0.01757,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "subtlety-ml-raid",
+    "entry": "subtlety-raid",
+    "rank": {
+     "top": "subtlety-ml-raid",
+     "order": [
+      "subtlety-ml-raid",
+      "subtlety-hemo-raid"
+     ],
+     "in_grid": [
+      "subtlety-hemo-raid",
+      "subtlety-ml-raid"
+     ],
+     "nums": {
+      "subtlety-hemo-raid": {
+       "entry": "subtlety-raid",
+       "group": 742.87
+      },
+      "subtlety-ml-raid": {
+       "entry": "subtlety-raid",
+       "group": 898.67
+      }
+     },
+     "flags": {
+      "subtlety-hemo-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "subtlety-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-10",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "subtlety-ml-raid",
+   "lists_for": {
+    "pick_tiers": "subtlety-ml-raid",
+    "evaluated_on": [
+     "subtlety-raid: subtlety-ml-raid"
+    ]
+   },
+   "first_in_entry": "subtlety-hemo-raid",
+   "candidates": [
+    {
+     "build": "subtlety-ml-raid",
+     "entry": "subtlety-raid",
+     "number": 898.67,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "shaman|Elemental": {
+   "pick": {
+    "build": "opt-elemental-dps-raid-dps",
+    "entry": "elemental-dps",
+    "number": 857.58,
+    "seeds": [
+     857.6898494573841,
+     857.4617101792512
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/shaman/elemental-dps-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 13933,
+     "potId": 13444,
+     "conjuredId": 12662,
+     "elixirIds": [
+      250343,
+      6373,
+      13454,
+      13452
+     ],
+     "extraIds": [
+      8423
+     ],
+     "mhImbueId": 20750
+    }
+   },
+   "next": {
+    "build": "elemental-ml-raid",
+    "entry": "elemental-dps",
+    "number": 859.69
+   },
+   "preset": {
+    "label": "sim preset: Standard",
+    "entry": "elemental-dps",
+    "number": 859.27,
+    "gap": 0.00197
+   },
+   "presets": [
+    {
+     "label": "sim preset: Standard",
+     "entry": "elemental-dps",
+     "number": 859.27,
+     "seeds": [
+      859.4959321196391,
+      859.0508960777978
+     ],
+     "gated_from": null,
+     "gap": 0.00197,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Default",
+     "entry": "elemental-dps",
+     "number": 859.27,
+     "seeds": [
+      859.4959321196391,
+      859.0508960777978
+     ],
+     "gated_from": null,
+     "gap": 0.00197,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Mana Tide",
+     "entry": "elemental-dps",
+     "number": 837.64,
+     "seeds": [
+      837.3989670969385,
+      837.8844767105282
+     ],
+     "gated_from": null,
+     "gap": -0.02325,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "opt-elemental-dps-raid-dps",
+    "entry": "elemental-dps",
+    "rank": {
+     "top": "opt-elemental-dps-raid-dps",
+     "order": [
+      "opt-elemental-dps-raid-dps",
+      "elemental-ml-raid",
+      "elemental-raid",
+      "elemental-raid-dps",
+      "opt-elemental-dps-parse"
+     ],
+     "in_grid": [
+      "elemental-raid-dps",
+      "elemental-raid",
+      "opt-elemental-dps-raid-dps",
+      "opt-elemental-dps-parse",
+      "elemental-ml-raid"
+     ],
+     "nums": {
+      "elemental-raid-dps": {
+       "entry": "elemental-dps",
+       "group": 830.55
+      },
+      "elemental-raid": {
+       "entry": "elemental-dps",
+       "group": 833.53
+      },
+      "opt-elemental-dps-raid-dps": {
+       "entry": "elemental-dps",
+       "group": 857.58
+      },
+      "opt-elemental-dps-parse": {
+       "entry": null,
+       "group": null
+      },
+      "elemental-ml-raid": {
+       "entry": "elemental-dps",
+       "group": 859.69
+      }
+     },
+     "flags": {
+      "elemental-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "elemental-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": "2026-09-29",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-elemental-dps-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-elemental-dps-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "elemental-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-07",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "opt-elemental-dps-raid-dps",
+   "lists_for": {
+    "pick_tiers": "opt-elemental-dps-raid-dps",
+    "evaluated_on": [
+     "elemental-dps: opt-elemental-dps-raid-dps"
+    ]
+   },
+   "first_in_entry": "elemental-raid-dps",
+   "candidates": [
+    {
+     "build": "elemental-ml-raid",
+     "entry": "elemental-dps",
+     "number": 859.69,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "opt-elemental-dps-raid-dps",
+     "entry": "elemental-dps",
+     "number": 857.58,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "elemental-raid",
+     "entry": "elemental-dps",
+     "number": 833.53,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "elemental-raid-dps",
+     "entry": "elemental-dps",
+     "number": 830.55,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "shaman|Enhancement": {
+   "pick": {
+    "build": "enhancement-open-raid",
+    "entry": "enhancement-dps",
+    "number": 945.46,
+    "seeds": [
+     944.41598409073,
+     946.5085604386716
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/shaman/upstream/enhancement-default.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-enhancement-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 250070,
+     "potId": 13444,
+     "conjuredId": 12662,
+     "elixirIds": [
+      13452,
+      250341,
+      6373,
+      13454,
+      250343
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8410
+     ],
+     "mhImbueId": 3824
+    }
+   },
+   "next": {
+    "build": "enhancement-ml-raid",
+    "entry": "enhancement-dps",
+    "number": 927.81
+   },
+   "preset": {
+    "label": "sim preset: Standard",
+    "entry": "enhancement-dps",
+    "number": 939.53,
+    "gap": -0.00627
+   },
+   "presets": [
+    {
+     "label": "sim preset: Standard",
+     "entry": "enhancement-dps",
+     "number": 939.53,
+     "seeds": [
+      939.3879263742105,
+      939.6732125354467
+     ],
+     "gated_from": null,
+     "gap": -0.00627,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "enhancement-open-raid",
+    "entry": "enhancement-dps",
+    "rank": {
+     "top": "enhancement-open-raid",
+     "order": [
+      "enhancement-open-raid",
+      "enhancement-ml-raid",
+      "opt-enhancement-dps-raid-dps",
+      "enhancement-raid-dps",
+      "opt-enhancement-dps-parse"
+     ],
+     "in_grid": [
+      "enhancement-raid-dps",
+      "opt-enhancement-dps-raid-dps",
+      "opt-enhancement-dps-parse",
+      "enhancement-ml-raid",
+      "enhancement-open-raid"
+     ],
+     "nums": {
+      "enhancement-raid-dps": {
+       "entry": "enhancement-dps",
+       "group": 858.78
+      },
+      "opt-enhancement-dps-raid-dps": {
+       "entry": "enhancement-dps",
+       "group": 893.7
+      },
+      "opt-enhancement-dps-parse": {
+       "entry": null,
+       "group": null
+      },
+      "enhancement-ml-raid": {
+       "entry": "enhancement-dps",
+       "group": 927.81
+      },
+      "enhancement-open-raid": {
+       "entry": "enhancement-dps",
+       "group": 945.46
+      }
+     },
+     "flags": {
+      "enhancement-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-enhancement-dps-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-enhancement-dps-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "enhancement-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-07",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "enhancement-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-17",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "enhancement-open-raid",
+   "lists_for": {
+    "pick_tiers": "enhancement-open-raid",
+    "evaluated_on": [
+     "enhancement-dps: enhancement-open-raid"
+    ]
+   },
+   "first_in_entry": "enhancement-raid-dps",
+   "candidates": [
+    {
+     "build": "enhancement-open-raid",
+     "entry": "enhancement-dps",
+     "number": 945.46,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "enhancement-ml-raid",
+     "entry": "enhancement-dps",
+     "number": 927.81,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "opt-enhancement-dps-raid-dps",
+     "entry": "enhancement-dps",
+     "number": 893.7,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "enhancement-raid-dps",
+     "entry": "enhancement-dps",
+     "number": 858.78,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "shaman|Hybrid Elemental/Enhancement": {
+   "pick": {
+    "build": "elemental-enhancement-ml-raid",
+    "entry": "enhancement-dps",
+    "number": 926.77,
+    "seeds": [
+     926.5373198876918,
+     927.0071986681694
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/shaman/upstream/enhancement-default.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-hybrid-elemental-enhancement-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 250070,
+     "potId": 13444,
+     "conjuredId": 12662,
+     "elixirIds": [
+      13452,
+      250341,
+      6373,
+      13454,
+      250343
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8410
+     ],
+     "mhImbueId": 3824
+    }
+   },
+   "next": null,
+   "preset": null,
+   "presets": [],
+   "named_before": {
+    "build": "elemental-enhancement-ml-raid",
+    "entry": "enhancement-dps",
+    "rank": {
+     "top": "elemental-enhancement-ml-raid",
+     "order": [
+      "elemental-enhancement-ml-raid"
+     ],
+     "in_grid": [
+      "elemental-enhancement-ml-raid"
+     ],
+     "nums": {
+      "elemental-enhancement-ml-raid": {
+       "entry": "enhancement-dps",
+       "group": 926.77
+      }
+     },
+     "flags": {
+      "elemental-enhancement-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-17",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "elemental-enhancement-ml-raid",
+   "lists_for": {
+    "pick_tiers": "elemental-enhancement-ml-raid",
+    "evaluated_on": [
+     "enhancement-dps: elemental-enhancement-ml-raid"
+    ]
+   },
+   "first_in_entry": "enhancement-raid-dps",
+   "candidates": [
+    {
+     "build": "elemental-enhancement-ml-raid",
+     "entry": "enhancement-dps",
+     "number": 926.77,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "warlock|Affliction": {
+   "pick": {
+    "build": "affliction-wrack-raid",
+    "entry": "affliction-wrack-raid",
+    "number": 987.12,
+    "seeds": [
+     986.7032835306777,
+     987.5311997416675
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/warlock/affliction-wrack-raid-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 13933,
+     "potId": 250937,
+     "conjuredId": 12662,
+     "elixirIds": [
+      13452,
+      250341,
+      9264,
+      13454
+     ],
+     "extraIds": [
+      8423
+     ],
+     "mhImbueId": 20750,
+     "mhWeaponImbueId": 13700
+    }
+   },
+   "next": null,
+   "preset": {
+    "label": "sim preset: Aff (Wrack)",
+    "entry": "affliction-wrack-raid",
+    "number": 987.12,
+    "gap": 0.0
+   },
+   "presets": [
+    {
+     "label": "sim preset: Aff (Wrack)",
+     "entry": "affliction-wrack-raid",
+     "number": 987.12,
+     "seeds": [
+      986.7032835306777,
+      987.5311997416675
+     ],
+     "gated_from": null,
+     "gap": 0.0,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: SM/Ruin",
+     "entry": "affliction-raid",
+     "number": 850.07,
+     "seeds": [
+      850.085229665544,
+      850.0636623104705
+     ],
+     "gated_from": null,
+     "gap": -0.13884,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: SM/Ruin",
+     "entry": "sb-raid",
+     "number": 779.69,
+     "seeds": [
+      779.142380461627,
+      780.2382333817789
+     ],
+     "gated_from": null,
+     "gap": -0.21014,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: SM/Ruin",
+     "entry": "fire-destro-raid",
+     "number": 779.13,
+     "seeds": [
+      778.5299688930751,
+      779.7240843550177
+     ],
+     "gated_from": null,
+     "gap": -0.2107,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Aff (Wrack)",
+     "entry": "sb-raid",
+     "number": 703.37,
+     "seeds": [
+      702.7985614137289,
+      703.9417937345237
+     ],
+     "gated_from": null,
+     "gap": -0.28745,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Aff (Wrack)",
+     "entry": "fire-destro-raid",
+     "number": 702.5,
+     "seeds": [
+      701.9275166577415,
+      703.0732849753288
+     ],
+     "gated_from": null,
+     "gap": -0.28833,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Aff (Wrack)",
+     "entry": "affliction-raid",
+     "number": 702.22,
+     "seeds": [
+      701.9082982015418,
+      702.5281589173563
+     ],
+     "gated_from": null,
+     "gap": -0.28862,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "affliction-wrack-raid",
+    "entry": "affliction-wrack-raid",
+    "rank": {
+     "top": "affliction-wrack-raid",
+     "order": [
+      "affliction-wrack-raid",
+      "opt-affliction-raid-parse"
+     ],
+     "in_grid": [
+      "opt-affliction-raid-parse",
+      "affliction-wrack-raid"
+     ],
+     "nums": {
+      "opt-affliction-raid-parse": {
+       "entry": null,
+       "group": null
+      },
+      "affliction-wrack-raid": {
+       "entry": "affliction-wrack-raid",
+       "group": 987.12
+      }
+     },
+     "flags": {
+      "opt-affliction-raid-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "affliction-wrack-raid": {
+       "derived": null,
+       "preset": "Aff (Wrack)",
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "affliction-wrack-raid",
+   "lists_for": {
+    "pick_tiers": "affliction-wrack-raid",
+    "evaluated_on": [
+     "affliction-wrack-raid: affliction-wrack-raid"
+    ]
+   },
+   "first_in_entry": "affliction-wrack-raid",
+   "candidates": [
+    {
+     "build": "affliction-wrack-raid",
+     "entry": "affliction-wrack-raid",
+     "number": 987.12,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "warlock|Demonology": {
+   "pick": {
+    "build": "demonology-ml-raid",
+    "entry": "demonology-raid",
+    "number": 986.53,
+    "seeds": [
+     985.7058986838954,
+     987.3539755387817
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/warlock/demonology-raid-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-demonology-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 13933,
+     "potId": 13444,
+     "conjuredId": 12662,
+     "elixirIds": [
+      13452,
+      250341,
+      9264,
+      13454
+     ],
+     "extraIds": [
+      8423
+     ],
+     "mhImbueId": 20750,
+     "mhWeaponImbueId": 13603
+    }
+   },
+   "next": {
+    "build": "demonology-pact-raid",
+    "entry": "demonology-raid",
+    "number": 979.82
+   },
+   "preset": {
+    "label": "sim preset: Demo (Shadow Brand)",
+    "entry": "demonology-raid",
+    "number": 986.53,
+    "gap": 0.0
+   },
+   "presets": [
+    {
+     "label": "sim preset: Demo (Shadow Brand)",
+     "entry": "demonology-raid",
+     "number": 986.53,
+     "seeds": [
+      985.7058986838954,
+      987.3539755387817
+     ],
+     "gated_from": null,
+     "gap": 0.0,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Demo (Fire Brand)",
+     "entry": "demonology-raid",
+     "number": 945.59,
+     "seeds": [
+      944.9646890304737,
+      946.2192605119301
+     ],
+     "gated_from": null,
+     "gap": -0.0415,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Demo (Shadow Brand)",
+     "entry": "affliction-raid",
+     "number": 832.96,
+     "seeds": [
+      833.1607815222565,
+      832.7659956436407
+     ],
+     "gated_from": null,
+     "gap": -0.15567,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Demo (Fire Brand)",
+     "entry": "affliction-raid",
+     "number": 786.38,
+     "seeds": [
+      786.5038457652138,
+      786.2513125805713
+     ],
+     "gated_from": null,
+     "gap": -0.20288,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Demo (Shadow Brand)",
+     "entry": "fire-destro-raid",
+     "number": 719.83,
+     "seeds": [
+      719.6954846279276,
+      719.9610440375398
+     ],
+     "gated_from": null,
+     "gap": -0.27034,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Demo (Shadow Brand)",
+     "entry": "sb-raid",
+     "number": 719.09,
+     "seeds": [
+      718.9609412597382,
+      719.2254935886641
+     ],
+     "gated_from": null,
+     "gap": -0.27109,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Demo (Fire Brand)",
+     "entry": "fire-destro-raid",
+     "number": 679.7,
+     "seeds": [
+      679.4920036251233,
+      679.9173445442035
+     ],
+     "gated_from": null,
+     "gap": -0.31102,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Demo (Fire Brand)",
+     "entry": "sb-raid",
+     "number": 678.89,
+     "seeds": [
+      678.6737346488273,
+      679.0979551455215
+     ],
+     "gated_from": null,
+     "gap": -0.31184,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "demonology-ml-raid",
+    "entry": "demonology-raid",
+    "rank": {
+     "top": "demonology-ml-raid",
+     "order": [
+      "demonology-ml-raid",
+      "demonology-pact-raid"
+     ],
+     "in_grid": [
+      "demonology-pact-raid",
+      "demonology-ml-raid"
+     ],
+     "nums": {
+      "demonology-pact-raid": {
+       "entry": "demonology-raid",
+       "group": 979.82
+      },
+      "demonology-ml-raid": {
+       "entry": "demonology-raid",
+       "group": 986.53
+      }
+     },
+     "flags": {
+      "demonology-pact-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "demonology-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-10-03",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "demonology-ml-raid",
+   "lists_for": {
+    "pick_tiers": "demonology-ml-raid",
+    "evaluated_on": [
+     "demonology-raid: demonology-ml-raid"
+    ]
+   },
+   "first_in_entry": "demonology-pact-raid",
+   "candidates": [
+    {
+     "build": "demonology-ml-raid",
+     "entry": "demonology-raid",
+     "number": 986.53,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "demonology-pact-raid",
+     "entry": "demonology-raid",
+     "number": 979.82,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "warlock|Destruction": {
+   "pick": {
+    "build": "destruction-succubus-raid",
+    "entry": "destro-raid",
+    "number": 941.16,
+    "seeds": [
+     940.8403672167634,
+     941.4748064030183
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/warlock/destro-raid-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 13933,
+     "potId": 13444,
+     "conjuredId": 12662,
+     "elixirIds": [
+      6373,
+      250341,
+      9264,
+      13454,
+      13452
+     ],
+     "extraIds": [
+      8423
+     ],
+     "mhImbueId": 20750,
+     "mhWeaponImbueId": 13701
+    }
+   },
+   "next": {
+    "build": "destruction-ml-raid",
+    "entry": "sb-raid",
+    "number": 856.5
+   },
+   "preset": {
+    "label": "sim preset: Destro",
+    "entry": "destro-raid",
+    "number": 941.16,
+    "gap": 0.0
+   },
+   "presets": [
+    {
+     "label": "sim preset: Destro",
+     "entry": "destro-raid",
+     "number": 941.16,
+     "seeds": [
+      940.8403672167634,
+      941.4748064030183
+     ],
+     "gated_from": null,
+     "gap": 0.0,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Destro",
+     "entry": "incinerate-raid",
+     "number": 826.19,
+     "seeds": [
+      826.026120069071,
+      826.3558979309594
+     ],
+     "gated_from": null,
+     "gap": -0.12216,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Destro",
+     "entry": "fire-destro-raid",
+     "number": 789.12,
+     "seeds": [
+      789.0542318459934,
+      789.1927394192725
+     ],
+     "gated_from": null,
+     "gap": -0.16155,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Destro",
+     "entry": "sb-raid",
+     "number": 759.69,
+     "seeds": [
+      759.549431669868,
+      759.8264003147514
+     ],
+     "gated_from": null,
+     "gap": -0.19282,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Destro",
+     "entry": "affliction-raid",
+     "number": 714.78,
+     "seeds": [
+      714.2457795473159,
+      715.3118570236718
+     ],
+     "gated_from": null,
+     "gap": -0.24053,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "destruction-succubus-raid",
+    "entry": "destro-raid",
+    "rank": {
+     "top": "destruction-succubus-raid",
+     "order": [
+      "destruction-succubus-raid",
+      "destruction-ml-raid",
+      "destruction-incinerate-open-raid",
+      "destruction-incinerate-raid",
+      "opt-fire-destro-raid-parse",
+      "opt-sb-raid-parse"
+     ],
+     "in_grid": [
+      "destruction-incinerate-raid",
+      "opt-fire-destro-raid-parse",
+      "opt-sb-raid-parse",
+      "destruction-ml-raid",
+      "destruction-incinerate-open-raid",
+      "destruction-succubus-raid"
+     ],
+     "nums": {
+      "destruction-incinerate-raid": {
+       "entry": "incinerate-raid",
+       "group": 823.65
+      },
+      "opt-fire-destro-raid-parse": {
+       "entry": null,
+       "group": null
+      },
+      "opt-sb-raid-parse": {
+       "entry": null,
+       "group": null
+      },
+      "destruction-ml-raid": {
+       "entry": "sb-raid",
+       "group": 856.5
+      },
+      "destruction-incinerate-open-raid": {
+       "entry": "incinerate-raid",
+       "group": 830.11
+      },
+      "destruction-succubus-raid": {
+       "entry": "destro-raid",
+       "group": 941.16
+      }
+     },
+     "flags": {
+      "destruction-incinerate-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-fire-destro-raid-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "opt-sb-raid-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "destruction-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-10-29",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "destruction-incinerate-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-17",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "destruction-succubus-raid": {
+       "derived": null,
+       "preset": "Destro",
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "destruction-succubus-raid",
+   "lists_for": {
+    "pick_tiers": "destruction-succubus-raid",
+    "evaluated_on": [
+     "destro-raid: destruction-succubus-raid"
+    ]
+   },
+   "first_in_entry": "destruction-succubus-raid",
+   "candidates": [
+    {
+     "build": "destruction-succubus-raid",
+     "entry": "destro-raid",
+     "number": 941.16,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "destruction-ml-raid",
+     "entry": "sb-raid",
+     "number": 856.5,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "destruction-incinerate-open-raid",
+     "entry": "incinerate-raid",
+     "number": 830.11,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "destruction-incinerate-raid",
+     "entry": "incinerate-raid",
+     "number": 823.65,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "warlock|Hybrid Affliction/Destruction": {
+   "pick": {
+    "build": "opt-affliction-raid-raid-dps",
+    "entry": "affliction-raid",
+    "number": 864.06,
+    "seeds": [
+     863.614373789606,
+     864.5098307805933
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/warlock/affliction-raid-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13512,
+     "foodId": 13933,
+     "potId": 13444,
+     "conjuredId": 12662,
+     "elixirIds": [
+      13452,
+      250341,
+      9264,
+      13454
+     ],
+     "extraIds": [
+      8423
+     ],
+     "mhImbueId": 20750,
+     "mhWeaponImbueId": 13603
+    }
+   },
+   "next": {
+    "build": "shadow-bolt-hybrid-fire-open-raid",
+    "entry": "fire-destro-raid",
+    "number": 859.62
+   },
+   "preset": null,
+   "presets": [],
+   "named_before": {
+    "build": "opt-affliction-raid-raid-dps",
+    "entry": "affliction-raid",
+    "rank": {
+     "top": "opt-affliction-raid-raid-dps",
+     "order": [
+      "opt-affliction-raid-raid-dps",
+      "shadow-bolt-hybrid-fire-open-raid",
+      "affliction-dot-raid",
+      "opt-fire-destro-raid-raid-dps",
+      "opt-sb-raid-raid-dps",
+      "ds-ruin-raid",
+      "destruction-fire-raid"
+     ],
+     "in_grid": [
+      "ds-ruin-raid",
+      "affliction-dot-raid",
+      "destruction-fire-raid",
+      "opt-affliction-raid-raid-dps",
+      "opt-fire-destro-raid-raid-dps",
+      "opt-sb-raid-raid-dps",
+      "shadow-bolt-hybrid-fire-open-raid"
+     ],
+     "nums": {
+      "ds-ruin-raid": {
+       "entry": "sb-raid",
+       "group": 804.68
+      },
+      "affliction-dot-raid": {
+       "entry": "affliction-raid",
+       "group": 856.77
+      },
+      "destruction-fire-raid": {
+       "entry": "fire-destro-raid",
+       "group": 790.78
+      },
+      "opt-affliction-raid-raid-dps": {
+       "entry": "affliction-raid",
+       "group": 864.06
+      },
+      "opt-fire-destro-raid-raid-dps": {
+       "entry": "fire-destro-raid",
+       "group": 808.9
+      },
+      "opt-sb-raid-raid-dps": {
+       "entry": "sb-raid",
+       "group": 807.73
+      },
+      "shadow-bolt-hybrid-fire-open-raid": {
+       "entry": "fire-destro-raid",
+       "group": 859.62
+      }
+     },
+     "flags": {
+      "ds-ruin-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "affliction-dot-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "destruction-fire-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-affliction-raid-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-fire-destro-raid-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-sb-raid-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "shadow-bolt-hybrid-fire-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-17",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "opt-affliction-raid-raid-dps",
+   "lists_for": {
+    "pick_tiers": "opt-affliction-raid-raid-dps",
+    "evaluated_on": [
+     "affliction-raid: opt-affliction-raid-raid-dps"
+    ]
+   },
+   "first_in_entry": "affliction-dot-raid",
+   "candidates": [
+    {
+     "build": "opt-affliction-raid-raid-dps",
+     "entry": "affliction-raid",
+     "number": 864.06,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "shadow-bolt-hybrid-fire-open-raid",
+     "entry": "fire-destro-raid",
+     "number": 859.62,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "affliction-dot-raid",
+     "entry": "affliction-raid",
+     "number": 856.77,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "opt-fire-destro-raid-raid-dps",
+     "entry": "fire-destro-raid",
+     "number": 808.9,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "opt-sb-raid-raid-dps",
+     "entry": "sb-raid",
+     "number": 807.73,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "ds-ruin-raid",
+     "entry": "sb-raid",
+     "number": 804.68,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "warrior|Arms": {
+   "pick": {
+    "build": "arms-battle-raid",
+    "entry": "arms-battle-raid",
+    "number": 941.87,
+    "seeds": [
+     942.1047481974277,
+     941.6271996971524
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/warrior/arms-battle-raid-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis.gear.json",
+    "consumables": {
+     "foodId": 20452,
+     "potId": 13442,
+     "elixirIds": [
+      13452
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8410,
+      21151
+     ],
+     "mhImbueId": 12404
+    }
+   },
+   "next": {
+    "build": "arms-ml-raid",
+    "entry": "arms-battle-raid",
+    "number": 936.52
+   },
+   "preset": {
+    "label": "sim preset: Arms",
+    "entry": "arms-battle-raid",
+    "number": 945.28,
+    "gap": 0.00362
+   },
+   "presets": [
+    {
+     "label": "sim preset: Arms",
+     "entry": "arms-battle-raid",
+     "number": 945.28,
+     "seeds": [
+      945.6638801035652,
+      944.8997363789712
+     ],
+     "gated_from": null,
+     "gap": 0.00362,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Arms",
+     "entry": "arms-2h-raid",
+     "number": 830.6,
+     "seeds": [
+      830.836755377329,
+      830.3542946947298
+     ],
+     "gated_from": null,
+     "gap": -0.11814,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "arms-battle-raid",
+    "entry": "arms-battle-raid",
+    "rank": {
+     "top": "arms-battle-raid",
+     "order": [
+      "arms-battle-raid",
+      "arms-ml-raid",
+      "arms-community-parse"
+     ],
+     "in_grid": [
+      "arms-battle-raid",
+      "arms-community-parse",
+      "arms-ml-raid"
+     ],
+     "nums": {
+      "arms-battle-raid": {
+       "entry": "arms-battle-raid",
+       "group": 941.87
+      },
+      "arms-community-parse": {
+       "entry": "arms-battle-raid",
+       "group": 932.3
+      },
+      "arms-ml-raid": {
+       "entry": "arms-battle-raid",
+       "group": 936.52
+      }
+     },
+     "flags": {
+      "arms-battle-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "arms-community-parse": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-09-30",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "arms-ml-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-10-29",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "arms-battle-raid",
+   "lists_for": {
+    "pick_tiers": "arms-battle-raid",
+    "evaluated_on": [
+     "arms-battle-raid: arms-battle-raid"
+    ]
+   },
+   "first_in_entry": "arms-battle-raid",
+   "candidates": [
+    {
+     "build": "arms-battle-raid",
+     "entry": "arms-battle-raid",
+     "number": 941.87,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "arms-ml-raid",
+     "entry": "arms-battle-raid",
+     "number": 936.52,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "warrior|Fury": {
+   "pick": {
+    "build": "fury-dual-wield-open-raid",
+    "entry": "fury-dw-raid",
+    "number": 993.27,
+    "seeds": [
+     993.4737313053959,
+     993.0745533236818
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/warrior/fury-dw-raid-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13510,
+     "foodId": 20452,
+     "potId": 13442,
+     "elixirIds": [
+      13452
+     ],
+     "extraIds": [
+      12217,
+      12451,
+      12460,
+      8410,
+      21151
+     ],
+     "mhImbueId": 12643,
+     "ohImbueId": 12643
+    }
+   },
+   "next": {
+    "build": "opt-fury-dw-raid-raid-dps",
+    "entry": "fury-dw-raid",
+    "number": 970.48
+   },
+   "preset": {
+    "label": "sim preset: Fury",
+    "entry": "fury-dw-raid",
+    "number": 990.51,
+    "gap": -0.00278
+   },
+   "presets": [
+    {
+     "label": "sim preset: Fury",
+     "entry": "fury-dw-raid",
+     "number": 990.51,
+     "seeds": [
+      990.2608491678055,
+      990.7549070991581
+     ],
+     "gated_from": null,
+     "gap": -0.00278,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Fury Dragonkin/Giant",
+     "entry": "fury-dw-raid",
+     "number": 990.51,
+     "seeds": [
+      990.2608491678055,
+      990.7549070991581
+     ],
+     "gated_from": null,
+     "gap": -0.00278,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Fury 2H",
+     "entry": "arms-2h-raid",
+     "number": 967.59,
+     "seeds": [
+      966.3673609879419,
+      968.8111547200087
+     ],
+     "gated_from": null,
+     "gap": -0.02585,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Fury",
+     "entry": "arms-2h-raid",
+     "number": 918.48,
+     "seeds": [
+      917.3851709465764,
+      919.5683328471789
+     ],
+     "gated_from": null,
+     "gap": -0.0753,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Fury Dragonkin/Giant",
+     "entry": "arms-2h-raid",
+     "number": 918.48,
+     "seeds": [
+      917.3851709465764,
+      919.5683328471789
+     ],
+     "gated_from": null,
+     "gap": -0.0753,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Fury 2H",
+     "entry": "fury-dw-raid",
+     "number": 907.75,
+     "seeds": [
+      908.8313564049805,
+      906.6687060234792
+     ],
+     "gated_from": null,
+     "gap": -0.0861,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "fury-dual-wield-open-raid",
+    "entry": "fury-dw-raid",
+    "rank": {
+     "top": "fury-dual-wield-open-raid",
+     "order": [
+      "fury-dual-wield-open-raid",
+      "opt-fury-dw-raid-raid-dps",
+      "fury-open-raid",
+      "opt-arms-2h-raid-raid-dps",
+      "arms-2h-raid",
+      "fury-dw-raid",
+      "opt-arms-2h-raid-parse",
+      "opt-fury-dw-raid-parse"
+     ],
+     "in_grid": [
+      "fury-dw-raid",
+      "arms-2h-raid",
+      "opt-arms-2h-raid-raid-dps",
+      "opt-arms-2h-raid-parse",
+      "opt-fury-dw-raid-raid-dps",
+      "opt-fury-dw-raid-parse",
+      "fury-open-raid",
+      "fury-dual-wield-open-raid"
+     ],
+     "nums": {
+      "fury-dw-raid": {
+       "entry": "fury-dw-raid",
+       "group": 929.94
+      },
+      "arms-2h-raid": {
+       "entry": "arms-2h-raid",
+       "group": 945.92
+      },
+      "opt-arms-2h-raid-raid-dps": {
+       "entry": "arms-2h-raid",
+       "group": 958.48
+      },
+      "opt-arms-2h-raid-parse": {
+       "entry": null,
+       "group": null
+      },
+      "opt-fury-dw-raid-raid-dps": {
+       "entry": "fury-dw-raid",
+       "group": 970.48
+      },
+      "opt-fury-dw-raid-parse": {
+       "entry": null,
+       "group": null
+      },
+      "fury-open-raid": {
+       "entry": "arms-2h-raid",
+       "group": 967.59
+      },
+      "fury-dual-wield-open-raid": {
+       "entry": "fury-dw-raid",
+       "group": 993.27
+      }
+     },
+     "flags": {
+      "fury-dw-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "arms-2h-raid": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-arms-2h-raid-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-arms-2h-raid-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "opt-fury-dw-raid-raid-dps": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-fury-dw-raid-parse": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": null
+      },
+      "fury-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-08",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "fury-dual-wield-open-raid": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-11-08",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": "fury-dual-wield-open-raid",
+   "lists_for": {
+    "pick_tiers": "fury-dual-wield-open-raid",
+    "evaluated_on": [
+     "fury-dw-raid: fury-dual-wield-open-raid"
+    ]
+   },
+   "first_in_entry": "fury-dw-raid",
+   "candidates": [
+    {
+     "build": "fury-dual-wield-open-raid",
+     "entry": "fury-dw-raid",
+     "number": 993.27,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "opt-fury-dw-raid-raid-dps",
+     "entry": "fury-dw-raid",
+     "number": 970.48,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "fury-open-raid",
+     "entry": "arms-2h-raid",
+     "number": 967.59,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "opt-arms-2h-raid-raid-dps",
+     "entry": "arms-2h-raid",
+     "number": 958.48,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "arms-2h-raid",
+     "entry": "arms-2h-raid",
+     "number": 945.92,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "fury-dw-raid",
+     "entry": "fury-dw-raid",
+     "number": 929.94,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  },
+  "warrior|Protection (tank)": {
+   "pick": {
+    "build": "protection-ml-tank",
+    "entry": "prot-tank",
+    "number": 1.02284,
+    "seeds": [
+     {
+      "threat": 1784.2869820519606,
+      "dtps": 246.5286311369663,
+      "value": 1.0224388293969353,
+      "value_old_ref": 1.0040536619312685
+     },
+     {
+      "threat": 1784.8104903555636,
+      "dtps": 246.213331238906,
+      "value": 1.0232311921712496,
+      "value_old_ref": 1.0048347793244319
+     }
+    ],
+    "signature": "PASS",
+    "play": "pass",
+    "rotation": "_reference/data/raidsim/apls/warrior/prot-tank-raid.apl.json",
+    "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+    "consumables": {
+     "flaskId": 13510,
+     "foodId": 250069,
+     "potId": 13442,
+     "elixirIds": [
+      13452,
+      3825,
+      9088,
+      13445
+     ],
+     "extraIds": [
+      12451,
+      12460,
+      8412,
+      21151
+     ]
+    }
+   },
+   "next": {
+    "build": "opt-prot-tank-raid-tank",
+    "entry": "prot-tank",
+    "number": 1.00131
+   },
+   "preset": {
+    "label": "sim preset: Balanced",
+    "entry": "prot-tank",
+    "number": 1.01488,
+    "gap": -0.00778
+   },
+   "presets": [
+    {
+     "label": "sim preset: Balanced",
+     "entry": "prot-tank",
+     "number": 1.01488,
+     "seeds": [
+      {
+       "threat": 1754.845791095781,
+       "dtps": 245.61088829312715,
+       "value": 1.015661762550511,
+       "value_old_ref": 0.9974600099190952
+      },
+      {
+       "threat": 1752.614293874472,
+       "dtps": 246.05609372178054,
+       "value": 1.014101015454239,
+       "value_old_ref": 0.9959256077029796
+      }
+     ],
+     "gated_from": null,
+     "gap": -0.00778,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Offensive",
+     "entry": "prot-tank",
+     "number": 0.96467,
+     "seeds": [
+      {
+       "threat": 1800.781924072837,
+       "dtps": 281.93217795512584,
+       "value": 0.9646476091088505,
+       "value_old_ref": 0.9468915622567537
+      },
+      {
+       "threat": 1799.906041029748,
+       "dtps": 281.737827839687,
+       "value": 0.9646914009990699,
+       "value_old_ref": 0.946937894444668
+      }
+     ],
+     "gated_from": null,
+     "gap": -0.05687,
+     "ahead_both_seeds": false
+    }
+   ],
+   "named_before": {
+    "build": "protection-ml-tank",
+    "entry": "prot-tank",
+    "rank": {
+     "top": "protection-ml-tank",
+     "order": [
+      "protection-ml-tank",
+      "opt-prot-tank-raid-tank",
+      "prot-raid-tank"
+     ],
+     "in_grid": [
+      "prot-raid-tank",
+      "opt-prot-tank-raid-tank",
+      "protection-ml-tank"
+     ],
+     "nums": {
+      "prot-raid-tank": {
+       "entry": "prot-tank",
+       "group": 1.00028
+      },
+      "opt-prot-tank-raid-tank": {
+       "entry": "prot-tank",
+       "group": 1.00131
+      },
+      "protection-ml-tank": {
+       "entry": "prot-tank",
+       "group": 1.02284
+      }
+     },
+     "flags": {
+      "prot-raid-tank": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "opt-prot-tank-raid-tank": {
+       "derived": null,
+       "preset": null,
+       "generated": null,
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      },
+      "protection-ml-tank": {
+       "derived": "raid",
+       "preset": null,
+       "generated": "2026-10-28",
+       "alternative": null,
+       "sig_fail": false,
+       "missing_talents": []
+      }
+     }
+    }
+   },
+   "record_best": null,
+   "lists_for": {
+    "pick_tiers": null,
+    "evaluated_on": null
+   },
+   "first_in_entry": "prot-raid-tank",
+   "candidates": [
+    {
+     "build": "protection-ml-tank",
+     "entry": "prot-tank",
+     "number": 1.02284,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "opt-prot-tank-raid-tank",
+     "entry": "prot-tank",
+     "number": 1.00131,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "prot-raid-tank",
+     "entry": "prot-tank",
+     "number": 1.00028,
+     "signature": "PASS",
+     "play": "pass"
+    }
+   ]
+  }
+ },
+ "healers": {
+  "druid-restoration": {
+   "render_pick": "restoration-ml-heal",
+   "deep_written": "restoration-ml-heal",
+   "date": "2026-11-16",
+   "capacity": {
+    "deep winner": 0.7,
+    "resto-raid-healer": 0.6829,
+    "resto-regrowth-natures-grace": 0.6064,
+    "opt-resto-heal-raid-heal": 0.6829,
+    "restoration-ml-heal": 0.6974
+   }
+  },
+  "paladin-holy": {
+   "render_pick": "holy-ml-heal",
+   "deep_written": "holy-ml-heal",
+   "date": "2026-11-01",
+   "capacity": {
+    "deep winner": 0.6294,
+    "holy-raid-healer": 0.5049,
+    "opt-holy-heal-raid-heal": 0.495,
+    "holy-ml-heal": 0.4881
+   }
+  },
+  "priest-discipline": {
+   "render_pick": "discipline-ml-heal",
+   "deep_written": null,
+   "date": "2026-11-03",
+   "capacity": {}
+  },
+  "priest-holy": {
+   "render_pick": "holy-raid-healer",
+   "deep_written": null,
+   "date": "2026-11-02",
+   "capacity": {
+    "deep winner": 0.6934,
+    "holy-raid-healer": 0.6919,
+    "holy-ml-heal": 0.6911,
+    "opt-holy-heal-raid-heal": 0.6983
+   }
+  },
+  "shaman-restoration": {
+   "render_pick": "resto-raid-healer",
+   "deep_written": null,
+   "date": "2026-10-21",
+   "capacity": {
+    "deep winner": 0.7077,
+    "resto-raid-healer": 0.7073,
+    "opt-resto-heal-raid-heal": 0.7073
+   }
+  }
+ },
+ "disagreements": [
+  {
+   "spec": "druid|Balance",
+   "column": "record best",
+   "pick": "balance-moonkin-sim-raid",
+   "other": "balance-moonkin-raid",
+   "gap": -0.16383,
+   "other_seeds": [
+    734.7393035832811,
+    734.9202125326473
+   ],
+   "pick_seeds": [
+    878.697603978457,
+    878.8951759285936
+   ]
+  },
+  {
+   "spec": "druid|Balance",
+   "column": "lists made for",
+   "pick": "balance-moonkin-sim-raid",
+   "other": "balance-moonkin-raid",
+   "gap": -0.16383,
+   "other_seeds": [
+    734.7393035832811,
+    734.9202125326473
+   ],
+   "pick_seeds": [
+    878.697603978457,
+    878.8951759285936
+   ]
+  },
+  {
+   "spec": "druid|Balance",
+   "column": "True Pre-BiS evaluated on",
+   "pick": "balance-moonkin-sim-raid",
+   "other": "balance-dps: balance-moonkin-raid",
+   "gap": -0.16383,
+   "other_seeds": [
+    734.7393035832811,
+    734.9202125326473
+   ],
+   "pick_seeds": [
+    878.697603978457,
+    878.8951759285936
+   ]
+  },
+  {
+   "spec": "mage|Frost",
+   "column": "True Pre-BiS evaluated on",
+   "pick": "frost-ml-raid",
+   "other": "frost-raid: frost-med-raid",
+   "gap": -0.00772,
+   "other_seeds": [
+    846.712363406376,
+    847.3205550922318
+   ],
+   "pick_seeds": [
+    853.5697379781708,
+    853.6537472235893
+   ]
+  },
+  {
+   "spec": "priest|Shadow",
+   "column": "record best",
+   "pick": "shadow-ml-raid",
+   "other": "opt-shadow-dps-raid-dps",
+   "gap": -0.00723,
+   "other_seeds": [
+    826.3095912691425,
+    826.3440524531181
+   ],
+   "pick_seeds": [
+    832.0973658032902,
+    832.6062295726277
+   ]
+  },
+  {
+   "spec": "priest|Shadow",
+   "column": "lists made for",
+   "pick": "shadow-ml-raid",
+   "other": "opt-shadow-dps-raid-dps",
+   "gap": -0.00723,
+   "other_seeds": [
+    826.3095912691425,
+    826.3440524531181
+   ],
+   "pick_seeds": [
+    832.0973658032902,
+    832.6062295726277
+   ]
+  },
+  {
+   "spec": "priest|Shadow",
+   "column": "True Pre-BiS evaluated on",
+   "pick": "shadow-ml-raid",
+   "other": "shadow-dps: opt-shadow-dps-raid-dps",
+   "gap": -0.00723,
+   "other_seeds": [
+    826.3095912691425,
+    826.3440524531181
+   ],
+   "pick_seeds": [
+    832.0973658032902,
+    832.6062295726277
+   ]
+  }
+ ]
+}

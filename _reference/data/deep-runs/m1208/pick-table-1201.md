@@ -24,7 +24,7 @@
 | rogue|Assassination | assassination-open-raid | assassination-raid | 1068.02 | None  | sim preset: Asn Muti 1065.51 (-0.24%) | assassination-open-raid | assassination-open-raid | assassination-open-raid |
 | rogue|Combat | combat-venom-preset-raid | combat-swords-raid | 1037.29 | combat-ml-raid 982.76 | sim preset: Combat Venom 1037.29 (+0.00%) | combat-venom-preset-raid | combat-venom-preset-raid | combat-venom-preset-raid |
 | rogue|Hybrid Assassination/Combat | daggers-split-open-raid | combat-daggers-raid | 995.69 | assassination-seal-fate-raid 849.17 | none | daggers-split-open-raid | daggers-split-open-raid | daggers-split-open-raid |
-| rogue|Hybrid Assassination/Subtlety | None | None | None | None  | sim preset: Hemo Seal Fate 1062.69 (+0.00%) | hybrid-assassination-subtlety-open-raid | hybrid-assassination-subtlety-open-raid | hybrid-assassination-subtlety-open-raid |
+| rogue|Hybrid Assassination/Subtlety | hybrid-assassination-subtlety-open-raid | subtlety-raid | 1060.93 | None  | sim preset: Hemo Seal Fate 1062.69 (+0.17%) | hybrid-assassination-subtlety-open-raid | hybrid-assassination-subtlety-open-raid | hybrid-assassination-subtlety-open-raid |
 | rogue|Subtlety | subtlety-ml-raid | subtlety-raid | 1127.39 | None  | sim preset: Death Mark with Slice 1089.73 (-3.34%) | subtlety-ml-raid | subtlety-ml-raid | subtlety-ml-raid |
 | shaman|Elemental | opt-elemental-dps-raid-dps | elemental-dps | 865.35 | elemental-ml-raid 865.48 | sim preset: Standard 865.46 (+0.01%) | opt-elemental-dps-raid-dps | opt-elemental-dps-raid-dps | opt-elemental-dps-raid-dps |
 | shaman|Enhancement | enhancement-open-raid | enhancement-dps | 1039.23 | enhancement-ml-raid 1022.16 | sim preset: Standard 1018.45 (-2.00%) | enhancement-open-raid | enhancement-open-raid | enhancement-open-raid |
@@ -101,7 +101,7 @@
 - rogue|Combat: sim preset: Combat BS in combat-daggers-raid: 960.05 (-7.45%)
 - rogue|Combat: sim preset: Combat Venom in combat-daggers-raid: 910.86 (-12.19%)
 - rogue|Combat: sim preset: Combat SS in combat-daggers-raid: 862.02 (-16.90%)
-- rogue|Hybrid Assassination/Subtlety: sim preset: Hemo Seal Fate in combat-swords-raid: 1062.69
+- rogue|Hybrid Assassination/Subtlety: sim preset: Hemo Seal Fate in combat-swords-raid: 1062.69 (+0.17%)
 - rogue|Subtlety: sim preset: Death Mark with Slice in combat-daggers-raid: 1089.73 (-3.34%)
 - rogue|Subtlety: sim preset: Death Mark no Slice in combat-daggers-raid: 1057.54 (-6.20%)
 - shaman|Elemental: sim preset: Standard in elemental-dps: 865.46 (+0.01%)

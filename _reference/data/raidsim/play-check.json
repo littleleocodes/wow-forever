@@ -6556,7 +6556,7 @@
    "date": "2026-12-08"
   },
   "subtlety-raid": {
-   "fingerprint": "17e44d636d1aa575",
+   "fingerprint": "04da6965fc96c581",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/rogue/subtlety-raid-official-vanish-guard.apl.json",
@@ -6688,7 +6688,7 @@
      ]
     },
     "hybrid-assassination-subtlety-open-raid": {
-     "dps": 1068.35,
+     "dps": 1062.55,
      "never_cast": [
       "prepull[0] Blade Flurry (13877): talent not taken",
       "prepull[2] Stealth (1787): switch off (Start In Stealth)",
@@ -6708,6 +6708,7 @@
      "zero_talents": [
       "Camouflage 2: gate: tier point for Preparation (tier 5)",
       "Improved Ambush 1: gate: tier point for Preparation (tier 5)",
+      "Improved Gouge 1: gate: tier point for Relentless Strikes (tier 5)",
       "Setup 2: gate: tier point for Preparation (tier 5)"
      ],
      "inert_switches": [],
@@ -6720,8 +6721,8 @@
      },
      "simulator_rotation": {
       "DPS": [
-       1068.35,
-       1072.02,
+       1062.55,
+       1066.21,
        "default.apl.json"
       ]
      },

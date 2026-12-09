@@ -6,10 +6,10 @@
    "pick": {
     "build": "balance-moonkin-sim-raid",
     "entry": "balance-dps",
-    "number": 878.8,
+    "number": 873.18,
     "seeds": [
-     878.697603978457,
-     878.8951759285936
+     872.8223801728453,
+     873.5298966654407
     ],
     "signature": "PASS",
     "play": "pass",
@@ -33,22 +33,22 @@
    "next": {
     "build": "balance-eclipse-preset-raid",
     "entry": "balance-dps",
-    "number": 873.42
+    "number": 867.96
    },
    "preset": {
     "label": "sim preset: Moonkin",
     "entry": "balance-dps",
-    "number": 878.8,
+    "number": 873.18,
     "gap": 0.0
    },
    "presets": [
     {
      "label": "sim preset: Moonkin",
      "entry": "balance-dps",
-     "number": 878.8,
+     "number": 873.18,
      "seeds": [
-      878.697603978457,
-      878.8951759285936
+      872.8223801728453,
+      873.5298966654407
      ],
      "gated_from": null,
      "gap": 0.0,
@@ -57,10 +57,10 @@
     {
      "label": "sim preset: Default",
      "entry": "balance-dps",
-     "number": 878.8,
+     "number": 873.18,
      "seeds": [
-      878.697603978457,
-      878.8951759285936
+      872.8223801728453,
+      873.5298966654407
      ],
      "gated_from": null,
      "gap": 0.0,
@@ -89,11 +89,11 @@
      "nums": {
       "balance-moonkin-sim-raid": {
        "entry": "balance-dps",
-       "group": 878.8
+       "group": 873.18
       },
       "balance-eclipse-preset-raid": {
        "entry": "balance-dps",
-       "group": 873.42
+       "group": 867.96
       },
       "balance-moonkin-raid": {
        "entry": "balance-dps",
@@ -101,7 +101,7 @@
       },
       "opt-balance-dps-raid-dps": {
        "entry": "balance-dps",
-       "group": 809.67
+       "group": 804.1
       },
       "opt-balance-dps-parse": {
        "entry": null,
@@ -164,14 +164,14 @@
     {
      "build": "balance-moonkin-sim-raid",
      "entry": "balance-dps",
-     "number": 878.8,
+     "number": 873.18,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "balance-eclipse-preset-raid",
      "entry": "balance-dps",
-     "number": 873.42,
+     "number": 867.96,
      "signature": "PASS",
      "play": "pass"
     }
@@ -181,10 +181,10 @@
    "pick": {
     "build": "feral-combat-open-raid",
     "entry": "feral-cat-dps",
-    "number": 1030.6,
+    "number": 1030.8,
     "seeds": [
-     1030.8224393088315,
-     1030.3867160180755
+     1030.9284420556291,
+     1030.6796102056185
     ],
     "signature": "PASS",
     "play": "pass",
@@ -210,34 +210,34 @@
    "next": {
     "build": "feral-combat-shifting-power-raid",
     "entry": "feral-cat-dps",
-    "number": 1012.13
+    "number": 1012.33
    },
    "preset": {
     "label": "sim preset: Cat",
     "entry": "feral-cat-dps",
-    "number": 1018.38,
-    "gap": -0.01186
+    "number": 1018.56,
+    "gap": -0.01187
    },
    "presets": [
     {
      "label": "sim preset: Cat",
      "entry": "feral-cat-dps",
-     "number": 1018.38,
+     "number": 1018.56,
      "seeds": [
-      1018.4197226777084,
-      1018.3392443758316
+      1018.5580906361099,
+      1018.5561462136897
      ],
      "gated_from": null,
-     "gap": -0.01186,
+     "gap": -0.01187,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Hybrid",
      "entry": "feral-cat-dps",
-     "number": 957.24,
+     "number": 957.43,
      "seeds": [
-      957.3069865899287,
-      957.1722568122199
+      957.4594834548755,
+      957.4073219502419
      ],
      "gated_from": null,
      "gap": -0.07118,
@@ -274,15 +274,15 @@
      "nums": {
       "feral-cat-dps": {
        "entry": "feral-cat-dps",
-       "group": 845.83
+       "group": 845.84
       },
       "feral-combat-shifting-power-raid": {
        "entry": "feral-cat-dps",
-       "group": 1012.13
+       "group": 1012.33
       },
       "opt-feral-cat-dps-raid-dps": {
        "entry": "feral-cat-dps",
-       "group": 863.26
+       "group": 863.38
       },
       "opt-feral-cat-dps-parse": {
        "entry": null,
@@ -290,23 +290,23 @@
       },
       "feral-combat-open-raid": {
        "entry": "feral-cat-dps",
-       "group": 1030.6
+       "group": 1030.8
       },
       "feral-bear-tank": {
        "entry": "feral-bear-tank",
-       "group": 1.00019
+       "group": 0.99969
       },
       "opt-feral-bear-tank-raid-tank": {
        "entry": "feral-bear-tank",
-       "group": 1.33012
+       "group": 1.3218
       },
       "feral-combat-ml-tank": {
        "entry": "feral-bear-tank",
-       "group": 1.00797
+       "group": 1.00882
       },
       "feral-combat-bear-preset-tank": {
        "entry": "feral-bear-tank",
-       "group": 1.93436
+       "group": 1.98568
       }
      },
      "flags": {
@@ -397,28 +397,28 @@
     {
      "build": "feral-combat-open-raid",
      "entry": "feral-cat-dps",
-     "number": 1030.6,
+     "number": 1030.8,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "feral-combat-shifting-power-raid",
      "entry": "feral-cat-dps",
-     "number": 1012.13,
+     "number": 1012.33,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "opt-feral-cat-dps-raid-dps",
      "entry": "feral-cat-dps",
-     "number": 863.26,
+     "number": 863.38,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "feral-cat-dps",
      "entry": "feral-cat-dps",
-     "number": 845.83,
+     "number": 845.84,
      "signature": "PASS",
      "play": "pass"
     }
@@ -428,19 +428,19 @@
    "pick": {
     "build": "feral-combat-bear-preset-tank",
     "entry": "feral-bear-tank",
-    "number": 1.93436,
+    "number": 1.98568,
     "seeds": [
      {
-      "threat": 3292.6468913019344,
-      "dtps": 428.1727269699173,
-      "value": 1.9334879923314998,
-      "value_old_ref": 1.950226305805599
+      "threat": 2554.7512583202997,
+      "dtps": 427.64307657347445,
+      "value": 1.9851713158341973,
+      "value_old_ref": 1.6191983965409822
      },
      {
-      "threat": 3294.603365294078,
-      "dtps": 427.3808874760885,
-      "value": 1.9352292788310157,
-      "value_old_ref": 1.9519772926234131
+      "threat": 2555.0124638802426,
+      "dtps": 426.82259781863195,
+      "value": 1.986181269703633,
+      "value_old_ref": 1.6202213599487958
      }
     ],
     "signature": "no rule",
@@ -469,26 +469,26 @@
    "preset": {
     "label": "sim preset: Bear",
     "entry": "feral-bear-tank",
-    "number": 1.93436,
+    "number": 1.98568,
     "gap": 0.0
    },
    "presets": [
     {
      "label": "sim preset: Bear",
      "entry": "feral-bear-tank",
-     "number": 1.93436,
+     "number": 1.98568,
      "seeds": [
       {
-       "threat": 3292.6468913019344,
-       "dtps": 428.1727269699173,
-       "value": 1.9334879923314998,
-       "value_old_ref": 1.950226305805599
+       "threat": 2554.7512583202997,
+       "dtps": 427.64307657347445,
+       "value": 1.9851713158341973,
+       "value_old_ref": 1.6191983965409822
       },
       {
-       "threat": 3294.603365294078,
-       "dtps": 427.3808874760885,
-       "value": 1.9352292788310157,
-       "value_old_ref": 1.9519772926234131
+       "threat": 2555.0124638802426,
+       "dtps": 426.82259781863195,
+       "value": 1.986181269703633,
+       "value_old_ref": 1.6202213599487958
       }
      ],
      "gated_from": null,
@@ -498,23 +498,23 @@
     {
      "label": "sim preset: Hybrid",
      "entry": "feral-bear-tank",
-     "number": 1.88981,
+     "number": 1.94136,
      "seeds": [
       {
-       "threat": 3193.7542765252915,
-       "dtps": 428.33954844961585,
-       "value": 1.8893708665166642,
-       "value_old_ref": 1.9056006724538033
+       "threat": 2483.2707167934755,
+       "dtps": 427.86555524304316,
+       "value": 1.9418024359450061,
+       "value_old_ref": 1.586830051703308
       },
       {
-       "threat": 3196.3870838037456,
-       "dtps": 428.61359538769193,
-       "value": 1.8902396697395971,
-       "value_old_ref": 1.9064831403108211
+       "threat": 2483.0673416444315,
+       "dtps": 428.6004127982974,
+       "value": 1.940919887991826,
+       "value_old_ref": 1.585931363297765
       }
      ],
      "gated_from": null,
-     "gap": -0.02303,
+     "gap": -0.02232,
      "ahead_both_seeds": false
     }
    ],
@@ -529,7 +529,7 @@
     {
      "build": "feral-combat-bear-preset-tank",
      "entry": "feral-bear-tank",
-     "number": 1.93436,
+     "number": 1.98568,
      "signature": "no rule",
      "play": "pass"
     }
@@ -539,10 +539,10 @@
    "pick": {
     "build": "beast-mastery-ml-raid",
     "entry": "bm-raid",
-    "number": 1053.35,
+    "number": 963.96,
     "seeds": [
-     1053.2407688323578,
-     1053.4495427664847
+     963.8999667679775,
+     964.0139866781078
     ],
     "signature": "PASS",
     "play": "pass",
@@ -564,44 +564,44 @@
    "preset": {
     "label": "sim preset: BM",
     "entry": "bm-raid",
-    "number": 1046.45,
-    "gap": -0.00655
+    "number": 957.32,
+    "gap": -0.00689
    },
    "presets": [
     {
      "label": "sim preset: BM",
      "entry": "bm-raid",
-     "number": 1046.45,
+     "number": 957.32,
      "seeds": [
-      1046.3469058118246,
-      1046.5487283326245
+      957.265003870819,
+      957.3756624562928
      ],
      "gated_from": null,
-     "gap": -0.00655,
+     "gap": -0.00689,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: BM",
      "entry": "mm-raid",
-     "number": 1040.71,
+     "number": 952.5,
      "seeds": [
-      1040.4363630905568,
-      1040.9840328248429
+      952.5566745639115,
+      952.4466798076413
      ],
      "gated_from": null,
-     "gap": -0.012,
+     "gap": -0.01189,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: BM",
      "entry": "mm-lonewolf-raid",
-     "number": 714.95,
+     "number": 658.91,
      "seeds": [
-      714.951264646669,
-      714.951910497926
+      658.8619917892163,
+      658.9500897605511
      ],
      "gated_from": null,
-     "gap": -0.32126,
+     "gap": -0.31646,
      "ahead_both_seeds": false
     }
    ],
@@ -623,7 +623,7 @@
      "nums": {
       "beast-mastery-ml-raid": {
        "entry": "bm-raid",
-       "group": 1053.35
+       "group": 963.96
       },
       "opt-mm-raid-raid-dps": {
        "entry": null,
@@ -674,7 +674,7 @@
     {
      "build": "beast-mastery-ml-raid",
      "entry": "bm-raid",
-     "number": 1053.35,
+     "number": 963.96,
      "signature": "PASS",
      "play": "pass"
     }
@@ -684,10 +684,10 @@
    "pick": {
     "build": "beast-marks-ml-raid",
     "entry": "bm-raid",
-    "number": 1052.22,
+    "number": 964.21,
     "seeds": [
-     1052.2909116563383,
-     1052.144893014658
+     964.2257477313323,
+     964.1898471307485
     ],
     "signature": "PASS",
     "play": "pass",
@@ -708,7 +708,7 @@
    "next": {
     "build": "mm-hawk-raid",
     "entry": "bm-raid",
-    "number": 1013.27
+    "number": 927.66
    },
    "preset": null,
    "presets": [],
@@ -730,15 +730,15 @@
      "nums": {
       "bm-mm-raid": {
        "entry": "mm-raid",
-       "group": 1006.02
+       "group": 921.77
       },
       "mm-hawk-raid": {
        "entry": "bm-raid",
-       "group": 1013.27
+       "group": 927.66
       },
       "beast-marks-ml-raid": {
        "entry": "bm-raid",
-       "group": 1052.22
+       "group": 964.21
       }
      },
      "flags": {
@@ -781,21 +781,21 @@
     {
      "build": "beast-marks-ml-raid",
      "entry": "bm-raid",
-     "number": 1052.22,
+     "number": 964.21,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "mm-hawk-raid",
      "entry": "bm-raid",
-     "number": 1013.27,
+     "number": 927.66,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "bm-mm-raid",
      "entry": "mm-raid",
-     "number": 1006.02,
+     "number": 921.77,
      "signature": "PASS",
      "play": "pass"
     }
@@ -805,10 +805,10 @@
    "pick": {
     "build": "beast-survival-sv-melee-preset-raid",
     "entry": "survival-pet-raid",
-    "number": 1034.83,
+    "number": 984.08,
     "seeds": [
-     1035.003730349035,
-     1034.6574701374598
+     984.3669150077777,
+     983.8025612094499
     ],
     "signature": "PASS",
     "play": "pass",
@@ -835,22 +835,22 @@
    "next": {
     "build": "beast-survival-open-raid",
     "entry": "melee-dps",
-    "number": 986.23
+    "number": 898.4
    },
    "preset": {
     "label": "sim preset: SV Melee",
     "entry": "survival-pet-raid",
-    "number": 1034.83,
+    "number": 984.08,
     "gap": 0.0
    },
    "presets": [
     {
      "label": "sim preset: SV Melee",
      "entry": "survival-pet-raid",
-     "number": 1034.83,
+     "number": 984.08,
      "seeds": [
-      1035.003730349035,
-      1034.6574701374598
+      984.3669150077777,
+      983.8025612094499
      ],
      "gated_from": null,
      "gap": 0.0,
@@ -859,13 +859,13 @@
     {
      "label": "sim preset: SV Melee",
      "entry": "melee-dps",
-     "number": 838.54,
+     "number": 798.0,
      "seeds": [
-      838.6707425513338,
-      838.4104975861391
+      798.0536528488814,
+      797.9472178223763
      ],
      "gated_from": null,
-     "gap": -0.18968,
+     "gap": -0.18909,
      "ahead_both_seeds": false
     }
    ],
@@ -885,11 +885,11 @@
      "nums": {
       "beast-survival-sv-melee-preset-raid": {
        "entry": "survival-pet-raid",
-       "group": 1034.83
+       "group": 984.08
       },
       "beast-survival-open-raid": {
        "entry": "melee-dps",
-       "group": 986.23
+       "group": 898.4
       }
      },
      "flags": {
@@ -924,14 +924,14 @@
     {
      "build": "beast-survival-sv-melee-preset-raid",
      "entry": "survival-pet-raid",
-     "number": 1034.83,
+     "number": 984.08,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "beast-survival-open-raid",
      "entry": "melee-dps",
-     "number": 986.23,
+     "number": 898.4,
      "signature": "PASS",
      "play": "pass"
     }
@@ -939,16 +939,16 @@
   },
   "hunter|Marksmanship": {
    "pick": {
-    "build": "mm-lone-wolf-raid",
-    "entry": "mm-lonewolf-raid",
-    "number": 1093.06,
+    "build": "marksmanship-ml-raid",
+    "entry": "mm-raid",
+    "number": 993.47,
     "seeds": [
-     1092.8264153754114,
-     1093.2930954002115
+     993.578771488706,
+     993.3679433201686
     ],
     "signature": "PASS",
     "play": "pass",
-    "rotation": "_reference/data/raidsim/apls/hunter/upstream/turret.apl.json",
+    "rotation": "_reference/data/raidsim/apls/hunter/mm-raid-raid.apl.json",
     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-prebis.gear.json",
     "consumables": {
      "foodId": 250069,
@@ -964,39 +964,39 @@
     }
    },
    "next": {
-    "build": "marksmanship-lone-wolf-sim-raid",
+    "build": "mm-lone-wolf-raid",
     "entry": "mm-lonewolf-raid",
-    "number": 1085.79
+    "number": 965.59
    },
    "preset": {
     "label": "sim preset: MM",
-    "entry": "mm-lonewolf-raid",
-    "number": 1085.79,
-    "gap": -0.00665
+    "entry": "mm-raid",
+    "number": 975.87,
+    "gap": -0.01772
    },
    "presets": [
     {
      "label": "sim preset: MM",
-     "entry": "mm-lonewolf-raid",
-     "number": 1085.79,
+     "entry": "mm-raid",
+     "number": 975.87,
      "seeds": [
-      1085.6375970011009,
-      1085.9374905388254
+      975.7678175233899,
+      975.964660009933
      ],
      "gated_from": null,
-     "gap": -0.00665,
+     "gap": -0.01772,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: MM",
-     "entry": "mm-raid",
-     "number": 1026.13,
+     "entry": "mm-lonewolf-raid",
+     "number": 822.91,
      "seeds": [
-      1026.107271937685,
-      1026.157067183635
+      822.8088137532069,
+      823.0074882114344
      ],
      "gated_from": null,
-     "gap": -0.06123,
+     "gap": -0.17168,
      "ahead_both_seeds": false
     }
    ],
@@ -1007,8 +1007,8 @@
      "top": "mm-lone-wolf-raid",
      "order": [
       "mm-lone-wolf-raid",
-      "marksmanship-lone-wolf-sim-raid",
       "marksmanship-ml-raid",
+      "marksmanship-lone-wolf-sim-raid",
       "opt-mm-lonewolf-raid-raid-dps",
       "bm-mm-full-buffs-raid",
       "opt-mm-lonewolf-raid-parse"
@@ -1024,15 +1024,15 @@
      "nums": {
       "bm-mm-full-buffs-raid": {
        "entry": "mm-raid",
-       "group": 955.84
+       "group": 891.59
       },
       "mm-lone-wolf-raid": {
        "entry": "mm-lonewolf-raid",
-       "group": 1093.06
+       "group": 965.59
       },
       "opt-mm-lonewolf-raid-raid-dps": {
        "entry": "mm-lonewolf-raid",
-       "group": 1020.57
+       "group": 915.58
       },
       "opt-mm-lonewolf-raid-parse": {
        "entry": null,
@@ -1040,11 +1040,11 @@
       },
       "marksmanship-ml-raid": {
        "entry": "mm-raid",
-       "group": 1073.69
+       "group": 993.47
       },
       "marksmanship-lone-wolf-sim-raid": {
        "entry": "mm-lonewolf-raid",
-       "group": 1085.79
+       "group": 958.84
       }
      },
      "flags": {
@@ -1106,40 +1106,40 @@
      "mm-lonewolf-raid: mm-lone-wolf-raid"
     ]
    },
-   "first_in_entry": "mm-lone-wolf-raid",
+   "first_in_entry": "bm-mm-raid",
    "candidates": [
+    {
+     "build": "marksmanship-ml-raid",
+     "entry": "mm-raid",
+     "number": 993.47,
+     "signature": "PASS",
+     "play": "pass"
+    },
     {
      "build": "mm-lone-wolf-raid",
      "entry": "mm-lonewolf-raid",
-     "number": 1093.06,
+     "number": 965.59,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "marksmanship-lone-wolf-sim-raid",
      "entry": "mm-lonewolf-raid",
-     "number": 1085.79,
-     "signature": "PASS",
-     "play": "pass"
-    },
-    {
-     "build": "marksmanship-ml-raid",
-     "entry": "mm-raid",
-     "number": 1073.69,
+     "number": 958.84,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "bm-mm-full-buffs-raid",
      "entry": "mm-raid",
-     "number": 955.84,
+     "number": 891.59,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "marksmanship-ml-raid",
      "entry": "mm-lonewolf-raid",
-     "number": 912.11,
+     "number": 840.67,
      "signature": "PASS",
      "play": "pass"
     }
@@ -1149,10 +1149,10 @@
    "pick": {
     "build": "survival-raptor-raid",
     "entry": "survival-pet-raid",
-    "number": 1048.9,
+    "number": 995.0,
     "seeds": [
-     1048.8741408096982,
-     1048.9283494100289
+     994.9115427536444,
+     995.0969798233758
     ],
     "signature": "PASS",
     "play": "pass",
@@ -1178,8 +1178,8 @@
    },
    "next": {
     "build": "melee-survival-raid",
-    "entry": "melee-dps",
-    "number": 957.96
+    "entry": "survival-pet-raid",
+    "number": 933.02
    },
    "preset": null,
    "presets": [],
@@ -1210,24 +1210,24 @@
        "group": null
       },
       "melee-survival-raid": {
-       "entry": "melee-dps",
-       "group": 957.96
+       "entry": "survival-pet-raid",
+       "group": 933.02
       },
       "survival-raid": {
        "entry": "melee-dps",
-       "group": 915.02
+       "group": 871.44
       },
       "survival-ml-parse": {
        "entry": "melee-dps",
-       "group": 910.05
+       "group": 866.67
       },
       "opt-melee-dps-raid-dps": {
        "entry": "melee-dps",
-       "group": 910.66
+       "group": 867.09
       },
       "survival-raptor-raid": {
        "entry": "survival-pet-raid",
-       "group": 1048.9
+       "group": 995.0
       }
      },
      "flags": {
@@ -1294,42 +1294,42 @@
     {
      "build": "survival-raptor-raid",
      "entry": "survival-pet-raid",
-     "number": 1048.9,
-     "signature": "PASS",
-     "play": "pass"
-    },
-    {
-     "build": "melee-survival-raid",
-     "entry": "melee-dps",
-     "number": 957.96,
+     "number": 995.0,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "melee-survival-raid",
      "entry": "survival-pet-raid",
-     "number": 939.09,
+     "number": 933.02,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "melee-survival-raid",
+     "entry": "melee-dps",
+     "number": 912.71,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "survival-raid",
      "entry": "melee-dps",
-     "number": 915.02,
+     "number": 871.44,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "opt-melee-dps-raid-dps",
      "entry": "melee-dps",
-     "number": 910.66,
+     "number": 867.09,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "survival-ml-parse",
      "entry": "melee-dps",
-     "number": 910.05,
+     "number": 866.67,
      "signature": "PASS",
      "play": "pass"
     }
@@ -2261,10 +2261,10 @@
    "pick": {
     "build": "shockadin-holy-shock-raid",
     "entry": "shockadin-raid",
-    "number": 914.42,
+    "number": 916.08,
     "seeds": [
-     914.2881367811924,
-     914.5464305718097
+     915.80102360096,
+     916.3581995118061
     ],
     "signature": "PASS",
     "play": "pass",
@@ -2292,7 +2292,7 @@
    "next": {
     "build": "shockadin-open-raid",
     "entry": "shockadin-raid",
-    "number": 912.83
+    "number": 915.24
    },
    "preset": null,
    "presets": [],
@@ -2316,11 +2316,11 @@
      "nums": {
       "ret-raid-dps": {
        "entry": "ret-dps",
-       "group": 706.58
+       "group": 706.59
       },
       "opt-ret-dps-raid-dps": {
        "entry": "ret-dps",
-       "group": 706.79
+       "group": 706.81
       },
       "opt-ret-dps-parse": {
        "entry": null,
@@ -2328,11 +2328,11 @@
       },
       "shockadin-open-raid": {
        "entry": "shockadin-raid",
-       "group": 912.83
+       "group": 915.24
       },
       "shockadin-holy-shock-raid": {
        "entry": "shockadin-raid",
-       "group": 914.42
+       "group": 916.08
       }
      },
      "flags": {
@@ -2395,14 +2395,14 @@
     {
      "build": "shockadin-holy-shock-raid",
      "entry": "shockadin-raid",
-     "number": 914.42,
+     "number": 916.08,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "shockadin-open-raid",
      "entry": "shockadin-raid",
-     "number": 912.83,
+     "number": 915.24,
      "signature": "PASS",
      "play": "pass"
     }
@@ -2412,10 +2412,10 @@
    "pick": {
     "build": "prot-ret-ml-raid",
     "entry": "ret-dps",
-    "number": 803.37,
+    "number": 800.83,
     "seeds": [
-     803.6126263350034,
-     803.1268679620129
+     800.784754315921,
+     800.8674931084292
     ],
     "signature": "PASS",
     "play": "pass",
@@ -2443,7 +2443,7 @@
    "next": {
     "build": "ret-full-buffs-raid",
     "entry": "ret-dps",
-    "number": 780.24
+    "number": 777.56
    },
    "preset": null,
    "presets": [],
@@ -2463,11 +2463,11 @@
      "nums": {
       "ret-full-buffs-raid": {
        "entry": "ret-dps",
-       "group": 780.24
+       "group": 777.56
       },
       "prot-ret-ml-raid": {
        "entry": "ret-dps",
-       "group": 803.37
+       "group": 800.83
       }
      },
      "flags": {
@@ -2502,14 +2502,14 @@
     {
      "build": "prot-ret-ml-raid",
      "entry": "ret-dps",
-     "number": 803.37,
+     "number": 800.83,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "ret-full-buffs-raid",
      "entry": "ret-dps",
-     "number": 780.24,
+     "number": 777.56,
      "signature": "PASS",
      "play": "pass"
     }
@@ -2519,19 +2519,19 @@
    "pick": {
     "build": "prot-tank",
     "entry": "prot-tank",
-    "number": 1.00013,
+    "number": 1.00031,
     "seeds": [
      {
-      "threat": 1182.4123358517056,
-      "dtps": 197.86118471422344,
-      "value": 1.0001659026600414,
-      "value_old_ref": 0.9930614807456339
+      "threat": 1461.4963288649665,
+      "dtps": 184.34329769791538,
+      "value": 1.0003005655155093,
+      "value_old_ref": 1.1472137908773825
      },
      {
-      "threat": 1182.7971663049136,
-      "dtps": 197.95615957447163,
-      "value": 1.0000885767789396,
-      "value_old_ref": 0.9929875604047825
+      "threat": 1461.9702954630452,
+      "dtps": 184.39787327212187,
+      "value": 1.0003145526569521,
+      "value_old_ref": 1.147257501945403
      }
     ],
     "signature": "PASS",
@@ -2561,35 +2561,35 @@
    "next": {
     "build": "protection-ml-tank",
     "entry": "prot-tank",
-    "number": 0.9972
+    "number": 0.99752
    },
    "preset": {
     "label": "sim preset: Default",
     "entry": "prot-tank",
-    "number": 0.9784,
-    "gap": -0.02173
+    "number": 1.0043,
+    "gap": 0.00399
    },
    "presets": [
     {
      "label": "sim preset: Default",
      "entry": "prot-tank",
-     "number": 0.9784,
+     "number": 1.0043,
      "seeds": [
       {
-       "threat": 1205.2885418738924,
-       "dtps": 211.12168233486364,
-       "value": 0.9784150912342164,
-       "value_old_ref": 0.9717565901482924
+       "threat": 1508.6913395427805,
+       "dtps": 189.09789707911642,
+       "value": 1.00385883716344,
+       "value_old_ref": 1.153856825659612
       },
       {
-       "threat": 1205.3134021759356,
-       "dtps": 211.1355923980793,
-       "value": 0.9783947123578824,
-       "value_old_ref": 0.9717366496197163
+       "threat": 1508.9439709458777,
+       "dtps": 188.78994219763592,
+       "value": 1.004741048781475,
+       "value_old_ref": 1.1548053809591161
       }
      ],
      "gated_from": null,
-     "gap": -0.02173,
+     "gap": 0.00399,
      "ahead_both_seeds": false
     }
    ],
@@ -2611,15 +2611,15 @@
      "nums": {
       "prot-tank": {
        "entry": "prot-tank",
-       "group": 1.00013
+       "group": 1.00031
       },
       "opt-prot-tank-raid-tank": {
        "entry": "prot-tank",
-       "group": 0.97842
+       "group": 0.98074
       },
       "protection-ml-tank": {
        "entry": "prot-tank",
-       "group": 0.9972
+       "group": 0.99752
       }
      },
      "flags": {
@@ -2660,21 +2660,21 @@
     {
      "build": "prot-tank",
      "entry": "prot-tank",
-     "number": 1.00013,
+     "number": 1.00031,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "protection-ml-tank",
      "entry": "prot-tank",
-     "number": 0.9972,
+     "number": 0.99752,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "opt-prot-tank-raid-tank",
      "entry": "prot-tank",
-     "number": 0.97842,
+     "number": 0.98074,
      "signature": "PASS",
      "play": "pass"
     }
@@ -2684,10 +2684,10 @@
    "pick": {
     "build": "retribution-unsealed-wrath-raid",
     "entry": "ret-dps",
-    "number": 937.61,
+    "number": 937.29,
     "seeds": [
-     938.2797512744745,
-     936.9406464729148
+     936.7590086745104,
+     937.8113735663213
     ],
     "signature": "PASS",
     "play": "pass",
@@ -2715,37 +2715,37 @@
    "next": {
     "build": "retribution-open-raid",
     "entry": "ret-dps",
-    "number": 927.73
+    "number": 927.28
    },
    "preset": {
     "label": "sim preset: Unsealed Wrath",
     "entry": "ret-dps",
-    "number": 940.9,
-    "gap": 0.00351
+    "number": 940.97,
+    "gap": 0.00393
    },
    "presets": [
     {
      "label": "sim preset: Unsealed Wrath",
      "entry": "ret-dps",
-     "number": 940.9,
+     "number": 940.97,
      "seeds": [
-      940.1500547487863,
-      941.6555153712178
+      940.3872914895015,
+      941.5533129191825
      ],
      "gated_from": null,
-     "gap": 0.00351,
+     "gap": 0.00393,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Holy Shock",
      "entry": "ret-dps",
-     "number": 819.86,
+     "number": 819.76,
      "seeds": [
-      819.703987583121,
-      820.0194795667354
+      819.7477855069709,
+      819.7772814836811
      ],
      "gated_from": null,
-     "gap": -0.12559,
+     "gap": -0.12539,
      "ahead_both_seeds": false
     }
    ],
@@ -2767,15 +2767,15 @@
      "nums": {
       "retribution-ml-raid": {
        "entry": "ret-dps",
-       "group": 779.43
+       "group": 780.13
       },
       "retribution-open-raid": {
        "entry": "ret-dps",
-       "group": 927.73
+       "group": 927.28
       },
       "retribution-unsealed-wrath-raid": {
        "entry": "ret-dps",
-       "group": 937.61
+       "group": 937.29
       }
      },
      "flags": {
@@ -2818,21 +2818,21 @@
     {
      "build": "retribution-unsealed-wrath-raid",
      "entry": "ret-dps",
-     "number": 937.61,
+     "number": 937.29,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "retribution-open-raid",
      "entry": "ret-dps",
-     "number": 927.73,
+     "number": 927.28,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "retribution-ml-raid",
      "entry": "ret-dps",
-     "number": 779.43,
+     "number": 780.13,
      "signature": "PASS",
      "play": "pass"
     }
@@ -2842,10 +2842,10 @@
    "pick": {
     "build": "smite-open-raid",
     "entry": "smite-dps",
-    "number": 668.33,
+    "number": 677.6,
     "seeds": [
-     668.1766459479996,
-     668.4858171184372
+     677.4189936725421,
+     677.7757616948929
     ],
     "signature": "PASS",
     "play": "pass",
@@ -2896,7 +2896,7 @@
       },
       "smite-open-raid": {
        "entry": "smite-dps",
-       "group": 668.33
+       "group": 677.6
       }
      },
      "flags": {
@@ -2931,7 +2931,7 @@
     {
      "build": "smite-open-raid",
      "entry": "smite-dps",
-     "number": 668.33,
+     "number": 677.6,
      "signature": "PASS",
      "play": "pass"
     },
@@ -2948,10 +2948,10 @@
    "pick": {
     "build": "shadow-ml-raid",
     "entry": "shadow-dps",
-    "number": 832.35,
+    "number": 920.43,
     "seeds": [
-     832.0973658032902,
-     832.6062295726277
+     920.17984367528,
+     920.6755744071764
     ],
     "signature": "PASS",
     "play": "pass",
@@ -2976,37 +2976,37 @@
    "next": {
     "build": "opt-shadow-dps-raid-dps",
     "entry": "shadow-dps",
-    "number": 826.33
+    "number": 913.77
    },
    "preset": {
     "label": "sim preset: Standard",
     "entry": "shadow-dps",
-    "number": 825.93,
-    "gap": -0.00771
+    "number": 913.53,
+    "gap": -0.0075
    },
    "presets": [
     {
      "label": "sim preset: Standard",
      "entry": "shadow-dps",
-     "number": 825.93,
+     "number": 913.53,
      "seeds": [
-      825.8065345757365,
-      826.0623256440933
+      913.3976974423232,
+      913.6629595846016
      ],
      "gated_from": null,
-     "gap": -0.00771,
+     "gap": -0.0075,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Shadow",
      "entry": "shadow-dps",
-     "number": 825.93,
+     "number": 913.53,
      "seeds": [
-      825.8065345757365,
-      826.0623256440933
+      913.3976974423232,
+      913.6629595846016
      ],
      "gated_from": null,
-     "gap": -0.00771,
+     "gap": -0.0075,
      "ahead_both_seeds": false
     }
    ],
@@ -3028,7 +3028,7 @@
      "nums": {
       "opt-shadow-dps-raid-dps": {
        "entry": "shadow-dps",
-       "group": 826.33
+       "group": 913.77
       },
       "opt-shadow-dps-parse": {
        "entry": null,
@@ -3036,7 +3036,7 @@
       },
       "shadow-ml-raid": {
        "entry": "shadow-dps",
-       "group": 832.35
+       "group": 920.43
       }
      },
      "flags": {
@@ -3079,14 +3079,14 @@
     {
      "build": "shadow-ml-raid",
      "entry": "shadow-dps",
-     "number": 832.35,
+     "number": 920.43,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "opt-shadow-dps-raid-dps",
      "entry": "shadow-dps",
-     "number": 826.33,
+     "number": 913.77,
      "signature": "PASS",
      "play": "pass"
     }
@@ -3096,10 +3096,10 @@
    "pick": {
     "build": "assassination-open-raid",
     "entry": "assassination-raid",
-    "number": 917.07,
+    "number": 1068.02,
     "seeds": [
-     917.0119172157886,
-     917.1273319573033
+     1067.6483386524271,
+     1068.3867724980273
     ],
     "signature": "PASS",
     "play": "pass",
@@ -3128,32 +3128,32 @@
    "preset": {
     "label": "sim preset: Asn Muti",
     "entry": "assassination-raid",
-    "number": 914.81,
-    "gap": -0.00246
+    "number": 1065.51,
+    "gap": -0.00235
    },
    "presets": [
     {
      "label": "sim preset: Asn Muti",
      "entry": "assassination-raid",
-     "number": 914.81,
+     "number": 1065.51,
      "seeds": [
-      914.8634908224482,
-      914.7658179681059
+      1065.7120078569076,
+      1065.3010681628336
      ],
      "gated_from": null,
-     "gap": -0.00246,
+     "gap": -0.00235,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Asn Muti",
      "entry": "combat-daggers-raid",
-     "number": 908.45,
+     "number": 1057.69,
      "seeds": [
-      908.191900605585,
-      908.7005727204403
+      1057.2013901631926,
+      1058.1694475074694
      ],
      "gated_from": null,
-     "gap": -0.0094,
+     "gap": -0.00967,
      "ahead_both_seeds": false
     }
    ],
@@ -3172,11 +3172,11 @@
      "nums": {
       "assassination-ml-raid": {
        "entry": "assassination-raid",
-       "group": 791.75
+       "group": 879.89
       },
       "assassination-open-raid": {
        "entry": "assassination-raid",
-       "group": 917.07
+       "group": 1068.02
       }
      },
      "flags": {
@@ -3213,7 +3213,7 @@
     {
      "build": "assassination-open-raid",
      "entry": "assassination-raid",
-     "number": 917.07,
+     "number": 1068.02,
      "signature": "PASS",
      "play": "pass"
     }
@@ -3223,10 +3223,10 @@
    "pick": {
     "build": "combat-venom-preset-raid",
     "entry": "combat-swords-raid",
-    "number": 907.89,
+    "number": 1037.29,
     "seeds": [
-     907.4913039682532,
-     908.2928005615121
+     1036.8616322665014,
+     1037.7101847901451
     ],
     "signature": "PASS",
     "play": "pass",
@@ -3254,22 +3254,22 @@
    "next": {
     "build": "combat-ml-raid",
     "entry": "combat-daggers-raid",
-    "number": 880.18
+    "number": 982.76
    },
    "preset": {
     "label": "sim preset: Combat Venom",
     "entry": "combat-swords-raid",
-    "number": 907.89,
+    "number": 1037.29,
     "gap": 0.0
    },
    "presets": [
     {
      "label": "sim preset: Combat Venom",
      "entry": "combat-swords-raid",
-     "number": 907.89,
+     "number": 1037.29,
      "seeds": [
-      907.4913039682532,
-      908.2928005615121
+      1036.8616322665014,
+      1037.7101847901451
      ],
      "gated_from": null,
      "gap": 0.0,
@@ -3278,61 +3278,61 @@
     {
      "label": "sim preset: Combat SS",
      "entry": "combat-swords-raid",
-     "number": 886.51,
+     "number": 1003.81,
      "seeds": [
-      886.6786734234497,
-      886.3436328965904
+      1003.9510316512965,
+      1003.6766443834931
      ],
      "gated_from": null,
-     "gap": -0.02355,
-     "ahead_both_seeds": false
-    },
-    {
-     "label": "sim preset: Combat BS",
-     "entry": "combat-daggers-raid",
-     "number": 867.85,
-     "seeds": [
-      867.997758611428,
-      867.6951256164158
-     ],
-     "gated_from": null,
-     "gap": -0.0441,
+     "gap": -0.03228,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Combat BS",
      "entry": "combat-swords-raid",
-     "number": 866.56,
+     "number": 981.79,
      "seeds": [
-      866.629847055679,
-      866.4960379668383
+      981.8699269089796,
+      981.7150842370025
      ],
      "gated_from": null,
-     "gap": -0.04552,
+     "gap": -0.0535,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Combat BS",
+     "entry": "combat-daggers-raid",
+     "number": 960.05,
+     "seeds": [
+      959.7396064828163,
+      960.3569694045507
+     ],
+     "gated_from": null,
+     "gap": -0.07446,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Combat Venom",
      "entry": "combat-daggers-raid",
-     "number": 809.5,
+     "number": 910.86,
      "seeds": [
-      809.5768056246873,
-      809.4316921396761
+      910.766180035959,
+      910.9465864735754
      ],
      "gated_from": null,
-     "gap": -0.10837,
+     "gap": -0.12188,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Combat SS",
      "entry": "combat-daggers-raid",
-     "number": 775.25,
+     "number": 862.02,
      "seeds": [
-      775.347021821029,
-      775.1533037162409
+      862.0252742992477,
+      862.0071751066997
      ],
      "gated_from": null,
-     "gap": -0.1461,
+     "gap": -0.16897,
      "ahead_both_seeds": false
     }
    ],
@@ -3364,15 +3364,15 @@
      "nums": {
       "combat-swords-raid": {
        "entry": "combat-swords-raid",
-       "group": 796.66
+       "group": 901.85
       },
       "combat-daggers-raid": {
        "entry": "combat-daggers-raid",
-       "group": 773.19
+       "group": 860.87
       },
       "opt-combat-swords-raid-raid-dps": {
        "entry": "combat-swords-raid",
-       "group": 809.29
+       "group": 917.59
       },
       "opt-combat-swords-raid-parse": {
        "entry": null,
@@ -3380,7 +3380,7 @@
       },
       "opt-combat-daggers-raid-raid-dps": {
        "entry": "combat-daggers-raid",
-       "group": 773.19
+       "group": 860.87
       },
       "opt-combat-daggers-raid-parse": {
        "entry": null,
@@ -3388,11 +3388,11 @@
       },
       "combat-ml-raid": {
        "entry": "combat-daggers-raid",
-       "group": 880.18
+       "group": 982.76
       },
       "combat-venom-preset-raid": {
        "entry": "combat-swords-raid",
-       "group": 907.89
+       "group": 1037.29
       }
      },
      "flags": {
@@ -3475,42 +3475,42 @@
     {
      "build": "combat-venom-preset-raid",
      "entry": "combat-swords-raid",
-     "number": 907.89,
+     "number": 1037.29,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "combat-ml-raid",
      "entry": "combat-daggers-raid",
-     "number": 880.18,
+     "number": 982.76,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "opt-combat-swords-raid-raid-dps",
      "entry": "combat-swords-raid",
-     "number": 809.29,
+     "number": 917.59,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "combat-swords-raid",
      "entry": "combat-swords-raid",
-     "number": 796.66,
+     "number": 901.85,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "combat-daggers-raid",
      "entry": "combat-daggers-raid",
-     "number": 773.19,
+     "number": 860.87,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "opt-combat-daggers-raid-raid-dps",
      "entry": "combat-daggers-raid",
-     "number": 773.19,
+     "number": 860.87,
      "signature": "PASS",
      "play": "pass"
     }
@@ -3520,10 +3520,10 @@
    "pick": {
     "build": "daggers-split-open-raid",
     "entry": "combat-daggers-raid",
-    "number": 887.07,
+    "number": 995.69,
     "seeds": [
-     887.3222037470858,
-     886.8258735597233
+     995.534204738371,
+     995.8524047985876
     ],
     "signature": "PASS",
     "play": "pass",
@@ -3551,7 +3551,7 @@
    "next": {
     "build": "assassination-seal-fate-raid",
     "entry": "assassination-raid",
-    "number": 781.04
+    "number": 849.17
    },
    "preset": null,
    "presets": [],
@@ -3562,8 +3562,8 @@
      "top": "daggers-split-open-raid",
      "order": [
       "daggers-split-open-raid",
-      "assassination-seal-fate-raid",
-      "assassination-mutilate-raid"
+      "assassination-mutilate-raid",
+      "assassination-seal-fate-raid"
      ],
      "in_grid": [
       "assassination-mutilate-raid",
@@ -3573,15 +3573,15 @@
      "nums": {
       "assassination-mutilate-raid": {
        "entry": "assassination-raid",
-       "group": 776.66
+       "group": 862.42
       },
       "assassination-seal-fate-raid": {
        "entry": "assassination-raid",
-       "group": 781.04
+       "group": 849.17
       },
       "daggers-split-open-raid": {
        "entry": "combat-daggers-raid",
-       "group": 887.07
+       "group": 995.69
       }
      },
      "flags": {
@@ -3624,14 +3624,14 @@
     {
      "build": "daggers-split-open-raid",
      "entry": "combat-daggers-raid",
-     "number": 887.07,
+     "number": 995.69,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "assassination-seal-fate-raid",
      "entry": "assassination-raid",
-     "number": 781.04,
+     "number": 849.17,
      "signature": "PASS",
      "play": "pass"
     }
@@ -3641,10 +3641,10 @@
    "pick": {
     "build": "hybrid-assassination-subtlety-open-raid",
     "entry": "subtlety-raid",
-    "number": 893.61,
+    "number": 1060.93,
     "seeds": [
-     893.5446480747089,
-     893.6849788792331
+     1060.857635897499,
+     1061.011286953278
     ],
     "signature": "PASS",
     "play": "pass",
@@ -3673,20 +3673,20 @@
    "preset": {
     "label": "sim preset: Hemo Seal Fate",
     "entry": "combat-swords-raid",
-    "number": 895.47,
-    "gap": 0.00208
+    "number": 1062.69,
+    "gap": 0.00166
    },
    "presets": [
     {
      "label": "sim preset: Hemo Seal Fate",
      "entry": "combat-swords-raid",
-     "number": 895.47,
+     "number": 1062.69,
      "seeds": [
-      895.3147707527826,
-      895.6219538024263
+      1062.6361673846063,
+      1062.7346283743766
      ],
      "gated_from": null,
-     "gap": 0.00208,
+     "gap": 0.00166,
      "ahead_both_seeds": false
     }
    ],
@@ -3704,7 +3704,7 @@
      "nums": {
       "hybrid-assassination-subtlety-open-raid": {
        "entry": "subtlety-raid",
-       "group": 893.61
+       "group": 1060.93
       }
      },
      "flags": {
@@ -3731,7 +3731,7 @@
     {
      "build": "hybrid-assassination-subtlety-open-raid",
      "entry": "subtlety-raid",
-     "number": 893.61,
+     "number": 1060.93,
      "signature": "PASS",
      "play": "pass"
     }
@@ -3741,10 +3741,10 @@
    "pick": {
     "build": "subtlety-ml-raid",
     "entry": "subtlety-raid",
-    "number": 898.67,
+    "number": 1127.39,
     "seeds": [
-     898.280924595212,
-     899.0659802088128
+     1127.0497757781488,
+     1127.731175659035
     ],
     "signature": "PASS",
     "play": "pass",
@@ -3771,34 +3771,34 @@
    },
    "next": null,
    "preset": {
-    "label": "sim preset: Subtlety Hemo",
-    "entry": "subtlety-raid",
-    "number": 901.03,
-    "gap": 0.00263
+    "label": "sim preset: Death Mark with Slice",
+    "entry": "combat-daggers-raid",
+    "number": 1089.73,
+    "gap": -0.0334
    },
    "presets": [
     {
-     "label": "sim preset: Subtlety Hemo",
-     "entry": "subtlety-raid",
-     "number": 901.03,
+     "label": "sim preset: Death Mark with Slice",
+     "entry": "combat-daggers-raid",
+     "number": 1089.73,
      "seeds": [
-      901.0163357316056,
-      901.0509697498765
+      1090.1036630789172,
+      1089.3566094244707
      ],
      "gated_from": null,
-     "gap": 0.00263,
+     "gap": -0.0334,
      "ahead_both_seeds": false
     },
     {
-     "label": "sim preset: Subtlety Hemo",
+     "label": "sim preset: Death Mark no Slice",
      "entry": "combat-daggers-raid",
-     "number": 882.88,
+     "number": 1057.54,
      "seeds": [
-      882.7998633248793,
-      882.9643351823607
+      1057.5534322625551,
+      1057.5198202464073
      ],
      "gated_from": null,
-     "gap": -0.01757,
+     "gap": -0.06196,
      "ahead_both_seeds": false
     }
    ],
@@ -3818,11 +3818,11 @@
      "nums": {
       "subtlety-hemo-raid": {
        "entry": "subtlety-raid",
-       "group": 742.87
+       "group": 878.71
       },
       "subtlety-ml-raid": {
        "entry": "subtlety-raid",
-       "group": 898.67
+       "group": 1127.39
       }
      },
      "flags": {
@@ -3831,7 +3831,7 @@
        "preset": null,
        "generated": null,
        "alternative": null,
-       "sig_fail": false,
+       "sig_fail": true,
        "missing_talents": []
       },
       "subtlety-ml-raid": {
@@ -3857,7 +3857,7 @@
     {
      "build": "subtlety-ml-raid",
      "entry": "subtlety-raid",
-     "number": 898.67,
+     "number": 1127.39,
      "signature": "PASS",
      "play": "pass"
     }
@@ -3867,10 +3867,10 @@
    "pick": {
     "build": "opt-elemental-dps-raid-dps",
     "entry": "elemental-dps",
-    "number": 857.58,
+    "number": 865.35,
     "seeds": [
-     857.6898494573841,
-     857.4617101792512
+     865.540173678658,
+     865.1677768390873
     ],
     "signature": "PASS",
     "play": "pass",
@@ -3896,49 +3896,49 @@
    "next": {
     "build": "elemental-ml-raid",
     "entry": "elemental-dps",
-    "number": 859.69
+    "number": 865.48
    },
    "preset": {
     "label": "sim preset: Standard",
     "entry": "elemental-dps",
-    "number": 859.27,
-    "gap": 0.00197
+    "number": 865.46,
+    "gap": 0.00013
    },
    "presets": [
     {
      "label": "sim preset: Standard",
      "entry": "elemental-dps",
-     "number": 859.27,
+     "number": 865.46,
      "seeds": [
-      859.4959321196391,
-      859.0508960777978
+      865.2871824142962,
+      865.6288621598836
      ],
      "gated_from": null,
-     "gap": 0.00197,
+     "gap": 0.00013,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Default",
      "entry": "elemental-dps",
-     "number": 859.27,
+     "number": 865.46,
      "seeds": [
-      859.4959321196391,
-      859.0508960777978
+      865.2871824142962,
+      865.6288621598836
      ],
      "gated_from": null,
-     "gap": 0.00197,
+     "gap": 0.00013,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Mana Tide",
      "entry": "elemental-dps",
-     "number": 837.64,
+     "number": 845.72,
      "seeds": [
-      837.3989670969385,
-      837.8844767105282
+      845.2354708869369,
+      846.2044972387226
      ],
      "gated_from": null,
-     "gap": -0.02325,
+     "gap": -0.02268,
      "ahead_both_seeds": false
     }
    ],
@@ -3950,8 +3950,8 @@
      "order": [
       "opt-elemental-dps-raid-dps",
       "elemental-ml-raid",
-      "elemental-raid",
       "elemental-raid-dps",
+      "elemental-raid",
       "opt-elemental-dps-parse"
      ],
      "in_grid": [
@@ -3964,15 +3964,15 @@
      "nums": {
       "elemental-raid-dps": {
        "entry": "elemental-dps",
-       "group": 830.55
+       "group": 841.87
       },
       "elemental-raid": {
        "entry": "elemental-dps",
-       "group": 833.53
+       "group": 836.2
       },
       "opt-elemental-dps-raid-dps": {
        "entry": "elemental-dps",
-       "group": 857.58
+       "group": 865.35
       },
       "opt-elemental-dps-parse": {
        "entry": null,
@@ -3980,7 +3980,7 @@
       },
       "elemental-ml-raid": {
        "entry": "elemental-dps",
-       "group": 859.69
+       "group": 865.48
       }
      },
      "flags": {
@@ -4039,28 +4039,28 @@
     {
      "build": "elemental-ml-raid",
      "entry": "elemental-dps",
-     "number": 859.69,
+     "number": 865.48,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "opt-elemental-dps-raid-dps",
      "entry": "elemental-dps",
-     "number": 857.58,
-     "signature": "PASS",
-     "play": "pass"
-    },
-    {
-     "build": "elemental-raid",
-     "entry": "elemental-dps",
-     "number": 833.53,
+     "number": 865.35,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "elemental-raid-dps",
      "entry": "elemental-dps",
-     "number": 830.55,
+     "number": 841.87,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "elemental-raid",
+     "entry": "elemental-dps",
+     "number": 836.2,
      "signature": "PASS",
      "play": "pass"
     }
@@ -4070,10 +4070,10 @@
    "pick": {
     "build": "enhancement-open-raid",
     "entry": "enhancement-dps",
-    "number": 945.46,
+    "number": 1039.23,
     "seeds": [
-     944.41598409073,
-     946.5085604386716
+     1039.1306514346275,
+     1039.33533760576
     ],
     "signature": "PASS",
     "play": "pass",
@@ -4103,25 +4103,37 @@
    "next": {
     "build": "enhancement-ml-raid",
     "entry": "enhancement-dps",
-    "number": 927.81
+    "number": 1022.16
    },
    "preset": {
     "label": "sim preset: Standard",
     "entry": "enhancement-dps",
-    "number": 939.53,
-    "gap": -0.00627
+    "number": 1018.45,
+    "gap": -0.02
    },
    "presets": [
     {
      "label": "sim preset: Standard",
      "entry": "enhancement-dps",
-     "number": 939.53,
+     "number": 1018.45,
      "seeds": [
-      939.3879263742105,
-      939.6732125354467
+      1018.7022883029883,
+      1018.205290905655
      ],
      "gated_from": null,
-     "gap": -0.00627,
+     "gap": -0.02,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Default",
+     "entry": "enhancement-dps",
+     "number": 1018.45,
+     "seeds": [
+      1018.7022883029883,
+      1018.205290905655
+     ],
+     "gated_from": null,
+     "gap": -0.02,
      "ahead_both_seeds": false
     }
    ],
@@ -4147,11 +4159,11 @@
      "nums": {
       "enhancement-raid-dps": {
        "entry": "enhancement-dps",
-       "group": 858.78
+       "group": 937.77
       },
       "opt-enhancement-dps-raid-dps": {
        "entry": "enhancement-dps",
-       "group": 893.7
+       "group": 970.28
       },
       "opt-enhancement-dps-parse": {
        "entry": null,
@@ -4159,11 +4171,11 @@
       },
       "enhancement-ml-raid": {
        "entry": "enhancement-dps",
-       "group": 927.81
+       "group": 1022.16
       },
       "enhancement-open-raid": {
        "entry": "enhancement-dps",
-       "group": 945.46
+       "group": 1039.23
       }
      },
      "flags": {
@@ -4222,28 +4234,28 @@
     {
      "build": "enhancement-open-raid",
      "entry": "enhancement-dps",
-     "number": 945.46,
+     "number": 1039.23,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "enhancement-ml-raid",
      "entry": "enhancement-dps",
-     "number": 927.81,
+     "number": 1022.16,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "opt-enhancement-dps-raid-dps",
      "entry": "enhancement-dps",
-     "number": 893.7,
+     "number": 970.28,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "enhancement-raid-dps",
      "entry": "enhancement-dps",
-     "number": 858.78,
+     "number": 937.77,
      "signature": "PASS",
      "play": "pass"
     }
@@ -4253,10 +4265,10 @@
    "pick": {
     "build": "elemental-enhancement-ml-raid",
     "entry": "enhancement-dps",
-    "number": 926.77,
+    "number": 998.46,
     "seeds": [
-     926.5373198876918,
-     927.0071986681694
+     998.084291281688,
+     998.8281411503251
     ],
     "signature": "PASS",
     "play": "pass",
@@ -4300,7 +4312,7 @@
      "nums": {
       "elemental-enhancement-ml-raid": {
        "entry": "enhancement-dps",
-       "group": 926.77
+       "group": 998.46
       }
      },
      "flags": {
@@ -4327,7 +4339,7 @@
     {
      "build": "elemental-enhancement-ml-raid",
      "entry": "enhancement-dps",
-     "number": 926.77,
+     "number": 998.46,
      "signature": "PASS",
      "play": "pass"
     }
@@ -4387,13 +4399,13 @@
     {
      "label": "sim preset: SM/Ruin",
      "entry": "affliction-raid",
-     "number": 850.07,
+     "number": 856.33,
      "seeds": [
-      850.085229665544,
-      850.0636623104705
+      856.3393381999956,
+      856.3127085873236
      ],
      "gated_from": null,
-     "gap": -0.13884,
+     "gap": -0.1325,
      "ahead_both_seeds": false
     },
     {
@@ -4422,6 +4434,18 @@
     },
     {
      "label": "sim preset: Aff (Wrack)",
+     "entry": "affliction-raid",
+     "number": 708.48,
+     "seeds": [
+      708.1667595408222,
+      708.7864579118681
+     ],
+     "gated_from": null,
+     "gap": -0.28228,
+     "ahead_both_seeds": false
+    },
+    {
+     "label": "sim preset: Aff (Wrack)",
      "entry": "sb-raid",
      "number": 703.37,
      "seeds": [
@@ -4442,18 +4466,6 @@
      ],
      "gated_from": null,
      "gap": -0.28833,
-     "ahead_both_seeds": false
-    },
-    {
-     "label": "sim preset: Aff (Wrack)",
-     "entry": "affliction-raid",
-     "number": 702.22,
-     "seeds": [
-      701.9082982015418,
-      702.5281589173563
-     ],
-     "gated_from": null,
-     "gap": -0.28862,
      "ahead_both_seeds": false
     }
    ],
@@ -4522,10 +4534,10 @@
    "pick": {
     "build": "demonology-ml-raid",
     "entry": "demonology-raid",
-    "number": 986.53,
+    "number": 993.91,
     "seeds": [
-     985.7058986838954,
-     987.3539755387817
+     993.0080381403949,
+     994.8191458255928
     ],
     "signature": "PASS",
     "play": "pass",
@@ -4552,22 +4564,22 @@
    "next": {
     "build": "demonology-pact-raid",
     "entry": "demonology-raid",
-    "number": 979.82
+    "number": 987.02
    },
    "preset": {
     "label": "sim preset: Demo (Shadow Brand)",
     "entry": "demonology-raid",
-    "number": 986.53,
+    "number": 993.91,
     "gap": 0.0
    },
    "presets": [
     {
      "label": "sim preset: Demo (Shadow Brand)",
      "entry": "demonology-raid",
-     "number": 986.53,
+     "number": 993.91,
      "seeds": [
-      985.7058986838954,
-      987.3539755387817
+      993.0080381403949,
+      994.8191458255928
      ],
      "gated_from": null,
      "gap": 0.0,
@@ -4576,37 +4588,37 @@
     {
      "label": "sim preset: Demo (Fire Brand)",
      "entry": "demonology-raid",
-     "number": 945.59,
+     "number": 952.99,
      "seeds": [
-      944.9646890304737,
-      946.2192605119301
+      952.2947319367591,
+      953.6785489724243
      ],
      "gated_from": null,
-     "gap": -0.0415,
+     "gap": -0.04117,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Demo (Shadow Brand)",
      "entry": "affliction-raid",
-     "number": 832.96,
+     "number": 840.19,
      "seeds": [
-      833.1607815222565,
-      832.7659956436407
+      840.3878770524045,
+      839.9899612142505
      ],
      "gated_from": null,
-     "gap": -0.15567,
+     "gap": -0.15466,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Demo (Fire Brand)",
      "entry": "affliction-raid",
-     "number": 786.38,
+     "number": 793.6,
      "seeds": [
-      786.5038457652138,
-      786.2513125805713
+      793.7317015582819,
+      793.4748937618082
      ],
      "gated_from": null,
-     "gap": -0.20288,
+     "gap": -0.20154,
      "ahead_both_seeds": false
     },
     {
@@ -4618,7 +4630,7 @@
       719.9610440375398
      ],
      "gated_from": null,
-     "gap": -0.27034,
+     "gap": -0.27576,
      "ahead_both_seeds": false
     },
     {
@@ -4630,7 +4642,7 @@
       719.2254935886641
      ],
      "gated_from": null,
-     "gap": -0.27109,
+     "gap": -0.2765,
      "ahead_both_seeds": false
     },
     {
@@ -4642,7 +4654,7 @@
       679.9173445442035
      ],
      "gated_from": null,
-     "gap": -0.31102,
+     "gap": -0.31614,
      "ahead_both_seeds": false
     },
     {
@@ -4654,7 +4666,7 @@
       679.0979551455215
      ],
      "gated_from": null,
-     "gap": -0.31184,
+     "gap": -0.31695,
      "ahead_both_seeds": false
     }
    ],
@@ -4674,11 +4686,11 @@
      "nums": {
       "demonology-pact-raid": {
        "entry": "demonology-raid",
-       "group": 979.82
+       "group": 987.02
       },
       "demonology-ml-raid": {
        "entry": "demonology-raid",
-       "group": 986.53
+       "group": 993.91
       }
      },
      "flags": {
@@ -4713,14 +4725,14 @@
     {
      "build": "demonology-ml-raid",
      "entry": "demonology-raid",
-     "number": 986.53,
+     "number": 993.91,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "demonology-pact-raid",
      "entry": "demonology-raid",
-     "number": 979.82,
+     "number": 987.02,
      "signature": "PASS",
      "play": "pass"
     }
@@ -4730,10 +4742,10 @@
    "pick": {
     "build": "destruction-succubus-raid",
     "entry": "destro-raid",
-    "number": 941.16,
+    "number": 949.63,
     "seeds": [
-     940.8403672167634,
-     941.4748064030183
+     949.3005273238138,
+     949.9514912661915
     ],
     "signature": "PASS",
     "play": "pass",
@@ -4766,17 +4778,17 @@
    "preset": {
     "label": "sim preset: Destro",
     "entry": "destro-raid",
-    "number": 941.16,
+    "number": 949.63,
     "gap": 0.0
    },
    "presets": [
     {
      "label": "sim preset: Destro",
      "entry": "destro-raid",
-     "number": 941.16,
+     "number": 949.63,
      "seeds": [
-      940.8403672167634,
-      941.4748064030183
+      949.3005273238138,
+      949.9514912661915
      ],
      "gated_from": null,
      "gap": 0.0,
@@ -4791,7 +4803,7 @@
       826.3558979309594
      ],
      "gated_from": null,
-     "gap": -0.12216,
+     "gap": -0.12999,
      "ahead_both_seeds": false
     },
     {
@@ -4803,7 +4815,7 @@
       789.1927394192725
      ],
      "gated_from": null,
-     "gap": -0.16155,
+     "gap": -0.16902,
      "ahead_both_seeds": false
     },
     {
@@ -4815,19 +4827,19 @@
       759.8264003147514
      ],
      "gated_from": null,
-     "gap": -0.19282,
+     "gap": -0.20001,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Destro",
      "entry": "affliction-raid",
-     "number": 714.78,
+     "number": 721.26,
      "seeds": [
-      714.2457795473159,
-      715.3118570236718
+      720.7195925726676,
+      721.7984141450328
      ],
      "gated_from": null,
-     "gap": -0.24053,
+     "gap": -0.24048,
      "ahead_both_seeds": false
     }
    ],
@@ -4875,7 +4887,7 @@
       },
       "destruction-succubus-raid": {
        "entry": "destro-raid",
-       "group": 941.16
+       "group": 949.63
       }
      },
      "flags": {
@@ -4942,7 +4954,7 @@
     {
      "build": "destruction-succubus-raid",
      "entry": "destro-raid",
-     "number": 941.16,
+     "number": 949.63,
      "signature": "PASS",
      "play": "pass"
     },
@@ -4973,10 +4985,10 @@
    "pick": {
     "build": "opt-affliction-raid-raid-dps",
     "entry": "affliction-raid",
-    "number": 864.06,
+    "number": 870.52,
     "seeds": [
-     863.614373789606,
-     864.5098307805933
+     870.0758536884189,
+     870.9729006655411
     ],
     "signature": "PASS",
     "play": "pass",
@@ -5001,9 +5013,9 @@
     }
    },
    "next": {
-    "build": "shadow-bolt-hybrid-fire-open-raid",
-    "entry": "fire-destro-raid",
-    "number": 859.62
+    "build": "affliction-dot-raid",
+    "entry": "affliction-raid",
+    "number": 863.23
    },
    "preset": null,
    "presets": [],
@@ -5014,8 +5026,8 @@
      "top": "opt-affliction-raid-raid-dps",
      "order": [
       "opt-affliction-raid-raid-dps",
-      "shadow-bolt-hybrid-fire-open-raid",
       "affliction-dot-raid",
+      "shadow-bolt-hybrid-fire-open-raid",
       "opt-fire-destro-raid-raid-dps",
       "opt-sb-raid-raid-dps",
       "ds-ruin-raid",
@@ -5037,7 +5049,7 @@
       },
       "affliction-dot-raid": {
        "entry": "affliction-raid",
-       "group": 856.77
+       "group": 863.23
       },
       "destruction-fire-raid": {
        "entry": "fire-destro-raid",
@@ -5045,7 +5057,7 @@
       },
       "opt-affliction-raid-raid-dps": {
        "entry": "affliction-raid",
-       "group": 864.06
+       "group": 870.52
       },
       "opt-fire-destro-raid-raid-dps": {
        "entry": "fire-destro-raid",
@@ -5132,7 +5144,14 @@
     {
      "build": "opt-affliction-raid-raid-dps",
      "entry": "affliction-raid",
-     "number": 864.06,
+     "number": 870.52,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "affliction-dot-raid",
+     "entry": "affliction-raid",
+     "number": 863.23,
      "signature": "PASS",
      "play": "pass"
     },
@@ -5140,13 +5159,6 @@
      "build": "shadow-bolt-hybrid-fire-open-raid",
      "entry": "fire-destro-raid",
      "number": 859.62,
-     "signature": "PASS",
-     "play": "pass"
-    },
-    {
-     "build": "affliction-dot-raid",
-     "entry": "affliction-raid",
-     "number": 856.77,
      "signature": "PASS",
      "play": "pass"
     },
@@ -5177,10 +5189,10 @@
    "pick": {
     "build": "arms-battle-raid",
     "entry": "arms-battle-raid",
-    "number": 941.87,
+    "number": 949.05,
     "seeds": [
-     942.1047481974277,
-     941.6271996971524
+     949.1477570112178,
+     948.9479239824626
     ],
     "signature": "PASS",
     "play": "pass",
@@ -5205,37 +5217,37 @@
    "next": {
     "build": "arms-ml-raid",
     "entry": "arms-battle-raid",
-    "number": 936.52
+    "number": 943.27
    },
    "preset": {
     "label": "sim preset: Arms",
     "entry": "arms-battle-raid",
-    "number": 945.28,
-    "gap": 0.00362
+    "number": 952.09,
+    "gap": 0.0032
    },
    "presets": [
     {
      "label": "sim preset: Arms",
      "entry": "arms-battle-raid",
-     "number": 945.28,
+     "number": 952.09,
      "seeds": [
-      945.6638801035652,
-      944.8997363789712
+      952.1117665208626,
+      952.0767395050891
      ],
      "gated_from": null,
-     "gap": 0.00362,
+     "gap": 0.0032,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Arms",
      "entry": "arms-2h-raid",
-     "number": 830.6,
+     "number": 842.4,
      "seeds": [
-      830.836755377329,
-      830.3542946947298
+      843.1025067974424,
+      841.696395411183
      ],
      "gated_from": null,
-     "gap": -0.11814,
+     "gap": -0.11238,
      "ahead_both_seeds": false
     }
    ],
@@ -5257,15 +5269,15 @@
      "nums": {
       "arms-battle-raid": {
        "entry": "arms-battle-raid",
-       "group": 941.87
+       "group": 949.05
       },
       "arms-community-parse": {
        "entry": "arms-battle-raid",
-       "group": 932.3
+       "group": 939.05
       },
       "arms-ml-raid": {
        "entry": "arms-battle-raid",
-       "group": 936.52
+       "group": 943.27
       }
      },
      "flags": {
@@ -5308,14 +5320,14 @@
     {
      "build": "arms-battle-raid",
      "entry": "arms-battle-raid",
-     "number": 941.87,
+     "number": 949.05,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "arms-ml-raid",
      "entry": "arms-battle-raid",
-     "number": 936.52,
+     "number": 943.27,
      "signature": "PASS",
      "play": "pass"
     }
@@ -5325,10 +5337,10 @@
    "pick": {
     "build": "fury-dual-wield-open-raid",
     "entry": "fury-dw-raid",
-    "number": 993.27,
+    "number": 992.69,
     "seeds": [
-     993.4737313053959,
-     993.0745533236818
+     992.4247517569684,
+     992.9576988820119
     ],
     "signature": "PASS",
     "play": "pass",
@@ -5353,87 +5365,87 @@
     }
    },
    "next": {
-    "build": "opt-fury-dw-raid-raid-dps",
-    "entry": "fury-dw-raid",
-    "number": 970.48
+    "build": "fury-open-raid",
+    "entry": "arms-2h-raid",
+    "number": 970.11
    },
    "preset": {
     "label": "sim preset: Fury",
     "entry": "fury-dw-raid",
-    "number": 990.51,
-    "gap": -0.00278
+    "number": 989.53,
+    "gap": -0.00318
    },
    "presets": [
     {
      "label": "sim preset: Fury",
      "entry": "fury-dw-raid",
-     "number": 990.51,
+     "number": 989.53,
      "seeds": [
-      990.2608491678055,
-      990.7549070991581
+      989.5706351256782,
+      989.4940461424503
      ],
      "gated_from": null,
-     "gap": -0.00278,
+     "gap": -0.00318,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Fury Dragonkin/Giant",
      "entry": "fury-dw-raid",
-     "number": 990.51,
+     "number": 989.53,
      "seeds": [
-      990.2608491678055,
-      990.7549070991581
+      989.5706351256782,
+      989.4940461424503
      ],
      "gated_from": null,
-     "gap": -0.00278,
+     "gap": -0.00318,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Fury 2H",
      "entry": "arms-2h-raid",
-     "number": 967.59,
+     "number": 970.11,
      "seeds": [
-      966.3673609879419,
-      968.8111547200087
+      969.4355299658239,
+      970.7830991231667
      ],
      "gated_from": null,
-     "gap": -0.02585,
+     "gap": -0.02275,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Fury",
      "entry": "arms-2h-raid",
-     "number": 918.48,
+     "number": 920.87,
      "seeds": [
-      917.3851709465764,
-      919.5683328471789
+      920.2118437441163,
+      921.5279109624125
      ],
      "gated_from": null,
-     "gap": -0.0753,
+     "gap": -0.07235,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Fury Dragonkin/Giant",
      "entry": "arms-2h-raid",
-     "number": 918.48,
+     "number": 920.87,
      "seeds": [
-      917.3851709465764,
-      919.5683328471789
+      920.2118437441163,
+      921.5279109624125
      ],
      "gated_from": null,
-     "gap": -0.0753,
+     "gap": -0.07235,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Fury 2H",
      "entry": "fury-dw-raid",
-     "number": 907.75,
+     "number": 906.12,
      "seeds": [
-      908.8313564049805,
-      906.6687060234792
+      905.908244311418,
+      906.323627408205
      ],
      "gated_from": null,
-     "gap": -0.0861,
+     "gap": -0.08721,
      "ahead_both_seeds": false
     }
    ],
@@ -5444,8 +5456,8 @@
      "top": "fury-dual-wield-open-raid",
      "order": [
       "fury-dual-wield-open-raid",
-      "opt-fury-dw-raid-raid-dps",
       "fury-open-raid",
+      "opt-fury-dw-raid-raid-dps",
       "opt-arms-2h-raid-raid-dps",
       "arms-2h-raid",
       "fury-dw-raid",
@@ -5465,15 +5477,15 @@
      "nums": {
       "fury-dw-raid": {
        "entry": "fury-dw-raid",
-       "group": 929.94
+       "group": 928.89
       },
       "arms-2h-raid": {
        "entry": "arms-2h-raid",
-       "group": 945.92
+       "group": 948.34
       },
       "opt-arms-2h-raid-raid-dps": {
        "entry": "arms-2h-raid",
-       "group": 958.48
+       "group": 960.97
       },
       "opt-arms-2h-raid-parse": {
        "entry": null,
@@ -5481,7 +5493,7 @@
       },
       "opt-fury-dw-raid-raid-dps": {
        "entry": "fury-dw-raid",
-       "group": 970.48
+       "group": 969.39
       },
       "opt-fury-dw-raid-parse": {
        "entry": null,
@@ -5489,11 +5501,11 @@
       },
       "fury-open-raid": {
        "entry": "arms-2h-raid",
-       "group": 967.59
+       "group": 970.11
       },
       "fury-dual-wield-open-raid": {
        "entry": "fury-dw-raid",
-       "group": 993.27
+       "group": 992.69
       }
      },
      "flags": {
@@ -5576,42 +5588,42 @@
     {
      "build": "fury-dual-wield-open-raid",
      "entry": "fury-dw-raid",
-     "number": 993.27,
-     "signature": "PASS",
-     "play": "pass"
-    },
-    {
-     "build": "opt-fury-dw-raid-raid-dps",
-     "entry": "fury-dw-raid",
-     "number": 970.48,
+     "number": 992.69,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "fury-open-raid",
      "entry": "arms-2h-raid",
-     "number": 967.59,
+     "number": 970.11,
+     "signature": "PASS",
+     "play": "pass"
+    },
+    {
+     "build": "opt-fury-dw-raid-raid-dps",
+     "entry": "fury-dw-raid",
+     "number": 969.39,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "opt-arms-2h-raid-raid-dps",
      "entry": "arms-2h-raid",
-     "number": 958.48,
+     "number": 960.97,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "arms-2h-raid",
      "entry": "arms-2h-raid",
-     "number": 945.92,
+     "number": 948.34,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "fury-dw-raid",
      "entry": "fury-dw-raid",
-     "number": 929.94,
+     "number": 928.89,
      "signature": "PASS",
      "play": "pass"
     }
@@ -5621,19 +5633,19 @@
    "pick": {
     "build": "protection-ml-tank",
     "entry": "prot-tank",
-    "number": 1.02284,
+    "number": 1.02356,
     "seeds": [
      {
-      "threat": 1784.2869820519606,
-      "dtps": 246.5286311369663,
-      "value": 1.0224388293969353,
-      "value_old_ref": 1.0040536619312685
+      "threat": 1790.4898261354501,
+      "dtps": 245.15880363413066,
+      "value": 1.0232518641159145,
+      "value_old_ref": 1.0085845763912171
      },
      {
-      "threat": 1784.8104903555636,
-      "dtps": 246.213331238906,
-      "value": 1.0232311921712496,
-      "value_old_ref": 1.0048347793244319
+      "threat": 1790.8883202714455,
+      "dtps": 244.91765074510067,
+      "value": 1.0238601210879335,
+      "value_old_ref": 1.0091867230464007
      }
     ],
     "signature": "PASS",
@@ -5661,57 +5673,57 @@
    "next": {
     "build": "opt-prot-tank-raid-tank",
     "entry": "prot-tank",
-    "number": 1.00131
+    "number": 1.00122
    },
    "preset": {
     "label": "sim preset: Balanced",
     "entry": "prot-tank",
-    "number": 1.01488,
-    "gap": -0.00778
+    "number": 1.01397,
+    "gap": -0.00937
    },
    "presets": [
     {
      "label": "sim preset: Balanced",
      "entry": "prot-tank",
-     "number": 1.01488,
+     "number": 1.01397,
      "seeds": [
       {
-       "threat": 1754.845791095781,
-       "dtps": 245.61088829312715,
-       "value": 1.015661762550511,
-       "value_old_ref": 0.9974600099190952
+       "threat": 1760.535796018083,
+       "dtps": 244.9717044874746,
+       "value": 1.0148682165748972,
+       "value_old_ref": 1.0003809767621035
       },
       {
-       "threat": 1752.614293874472,
-       "dtps": 246.05609372178054,
-       "value": 1.014101015454239,
-       "value_old_ref": 0.9959256077029796
+       "threat": 1758.4295671892144,
+       "dtps": 245.5488401135915,
+       "value": 1.0130773920784466,
+       "value_old_ref": 0.9986117972086418
       }
      ],
      "gated_from": null,
-     "gap": -0.00778,
+     "gap": -0.00937,
      "ahead_both_seeds": false
     },
     {
      "label": "sim preset: Offensive",
      "entry": "prot-tank",
-     "number": 0.96467,
+     "number": 0.96541,
      "seeds": [
       {
-       "threat": 1800.781924072837,
-       "dtps": 281.93217795512584,
-       "value": 0.9646476091088505,
-       "value_old_ref": 0.9468915622567537
+       "threat": 1806.9418897481892,
+       "dtps": 280.38905545450433,
+       "value": 0.9653267012795503,
+       "value_old_ref": 0.9510281889355479
       },
       {
-       "threat": 1799.906041029748,
-       "dtps": 281.737827839687,
-       "value": 0.9646914009990699,
-       "value_old_ref": 0.946937894444668
+       "threat": 1806.588354260419,
+       "dtps": 280.21166580969344,
+       "value": 0.9654996356506509,
+       "value_old_ref": 0.9512012149041582
       }
      ],
      "gated_from": null,
-     "gap": -0.05687,
+     "gap": -0.05681,
      "ahead_both_seeds": false
     }
    ],
@@ -5733,15 +5745,15 @@
      "nums": {
       "prot-raid-tank": {
        "entry": "prot-tank",
-       "group": 1.00028
+       "group": 1.00025
       },
       "opt-prot-tank-raid-tank": {
        "entry": "prot-tank",
-       "group": 1.00131
+       "group": 1.00122
       },
       "protection-ml-tank": {
        "entry": "prot-tank",
-       "group": 1.02284
+       "group": 1.02356
       }
      },
      "flags": {
@@ -5782,21 +5794,21 @@
     {
      "build": "protection-ml-tank",
      "entry": "prot-tank",
-     "number": 1.02284,
+     "number": 1.02356,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "opt-prot-tank-raid-tank",
      "entry": "prot-tank",
-     "number": 1.00131,
+     "number": 1.00122,
      "signature": "PASS",
      "play": "pass"
     },
     {
      "build": "prot-raid-tank",
      "entry": "prot-tank",
-     "number": 1.00028,
+     "number": 1.00025,
      "signature": "PASS",
      "play": "pass"
     }
@@ -5861,14 +5873,14 @@
    "column": "record best",
    "pick": "balance-moonkin-sim-raid",
    "other": "balance-moonkin-raid",
-   "gap": -0.16383,
+   "gap": -0.15844,
    "other_seeds": [
     734.7393035832811,
     734.9202125326473
    ],
    "pick_seeds": [
-    878.697603978457,
-    878.8951759285936
+    872.8223801728453,
+    873.5298966654407
    ]
   },
   {
@@ -5876,14 +5888,14 @@
    "column": "lists made for",
    "pick": "balance-moonkin-sim-raid",
    "other": "balance-moonkin-raid",
-   "gap": -0.16383,
+   "gap": -0.15844,
    "other_seeds": [
     734.7393035832811,
     734.9202125326473
    ],
    "pick_seeds": [
-    878.697603978457,
-    878.8951759285936
+    872.8223801728453,
+    873.5298966654407
    ]
   },
   {
@@ -5891,14 +5903,77 @@
    "column": "True Pre-BiS evaluated on",
    "pick": "balance-moonkin-sim-raid",
    "other": "balance-dps: balance-moonkin-raid",
-   "gap": -0.16383,
+   "gap": -0.15844,
    "other_seeds": [
     734.7393035832811,
     734.9202125326473
    ],
    "pick_seeds": [
-    878.697603978457,
-    878.8951759285936
+    872.8223801728453,
+    873.5298966654407
+   ]
+  },
+  {
+   "spec": "hunter|Marksmanship",
+   "column": "named before",
+   "pick": "marksmanship-ml-raid",
+   "other": "mm-lone-wolf-raid",
+   "gap": -0.02806,
+   "other_seeds": [
+    965.6073532520036,
+    965.5626477875142
+   ],
+   "pick_seeds": [
+    993.578771488706,
+    993.3679433201686
+   ],
+   "why": "render reads another row for the pick (mm-raid: 993.47) than the page record (840.67)",
+   "pick_ahead_both": true,
+   "wrong_live": true
+  },
+  {
+   "spec": "hunter|Marksmanship",
+   "column": "record best",
+   "pick": "marksmanship-ml-raid",
+   "other": "mm-lone-wolf-raid",
+   "gap": -0.02806,
+   "other_seeds": [
+    965.6073532520036,
+    965.5626477875142
+   ],
+   "pick_seeds": [
+    993.578771488706,
+    993.3679433201686
+   ]
+  },
+  {
+   "spec": "hunter|Marksmanship",
+   "column": "lists made for",
+   "pick": "marksmanship-ml-raid",
+   "other": "mm-lone-wolf-raid",
+   "gap": -0.02806,
+   "other_seeds": [
+    965.6073532520036,
+    965.5626477875142
+   ],
+   "pick_seeds": [
+    993.578771488706,
+    993.3679433201686
+   ]
+  },
+  {
+   "spec": "hunter|Marksmanship",
+   "column": "True Pre-BiS evaluated on",
+   "pick": "marksmanship-ml-raid",
+   "other": "mm-lonewolf-raid: mm-lone-wolf-raid",
+   "gap": -0.02806,
+   "other_seeds": [
+    965.6073532520036,
+    965.5626477875142
+   ],
+   "pick_seeds": [
+    993.578771488706,
+    993.3679433201686
    ]
   },
   {
@@ -5921,14 +5996,14 @@
    "column": "record best",
    "pick": "shadow-ml-raid",
    "other": "opt-shadow-dps-raid-dps",
-   "gap": -0.00723,
+   "gap": -0.00724,
    "other_seeds": [
-    826.3095912691425,
-    826.3440524531181
+    913.7666302192355,
+    913.7757373308696
    ],
    "pick_seeds": [
-    832.0973658032902,
-    832.6062295726277
+    920.17984367528,
+    920.6755744071764
    ]
   },
   {
@@ -5936,14 +6011,14 @@
    "column": "lists made for",
    "pick": "shadow-ml-raid",
    "other": "opt-shadow-dps-raid-dps",
-   "gap": -0.00723,
+   "gap": -0.00724,
    "other_seeds": [
-    826.3095912691425,
-    826.3440524531181
+    913.7666302192355,
+    913.7757373308696
    ],
    "pick_seeds": [
-    832.0973658032902,
-    832.6062295726277
+    920.17984367528,
+    920.6755744071764
    ]
   },
   {
@@ -5951,14 +6026,14 @@
    "column": "True Pre-BiS evaluated on",
    "pick": "shadow-ml-raid",
    "other": "shadow-dps: opt-shadow-dps-raid-dps",
-   "gap": -0.00723,
+   "gap": -0.00724,
    "other_seeds": [
-    826.3095912691425,
-    826.3440524531181
+    913.7666302192355,
+    913.7757373308696
    ],
    "pick_seeds": [
-    832.0973658032902,
-    832.6062295726277
+    920.17984367528,
+    920.6755744071764
    ]
   }
  ]

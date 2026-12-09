@@ -1577,13 +1577,13 @@
       "summary": "The Assassination/Subtlety hybrid (an Assassination/Subtlety hybrid) raid build the open talent search found on 2026-11-10: every legal 51-point build with no tree rule, searched in the community simulator's subtlety-raid rotation in a full raid (every raid buff and debuff: the group setting; raidsim/family_search.py: every pair of keystones polished by a short hill climb first, then the machine-learning search, the winner raced against the rotation's builds over 30,000 fights). +24.4% over subtlety-hemo-raid, the best of our builds in that rotation.",
       "allocation": {
         "Assassination": [
+          ["Improved Gouge", 1],
           ["Malice", 5],
           ["Ruthlessness", 3],
           ["Improved Slice and Dice", 3],
           ["Vigor", 1],
           ["Blood Splatter", 1],
           ["Lethality", 2],
-          ["Vile Poisons", 1],
           ["Improved Poisons", 4],
           ["Relentless Strikes", 5],
           ["Venom", 1],
@@ -1617,7 +1617,7 @@
         {"talent": "Malice", "why": "35 DPS lost without it (4% of the build in a full raid; removal, 12,000 fights)."}
       ],
       "flex": [],
-      "notes": ["Open search result (subtlety-raid, full raid): 27/2/22 (Assassination/Subtlety hybrid (an Assassination/Subtlety hybrid)) at 795.2 DPS; subtlety-hemo-raid 639.1 in the same fights; 2,316 builds simulated, 1 independent runs reached the top.", "The subtlety-raid raid rotation was re-tuned on this build (a pass in its rotation-search record); the numbers use it.", "Sibling rotations tried on it (10,000 fights): combat-swords-raid -0.8%, combat-daggers-raid -1.5%, assassination-raid -2.2%; none adopted.", "A phase-1 BiS set picked for this family (_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-bis.gear.json, item level 62.4): 795.9 DPS against 795.2 in the rotation's standard set: a lead for the gear sets (not applied).", "Talents the simulator measures at 0 DPS in this build (tier fillers; the filler audit may move them): Setup, Camouflage, Improved Ambush.", "Simulator numbers are the community's model of the beta (wowsims/forever 16e8542 (client 70790) with this project's patches), not in-game measurements."],
+      "notes": ["Open search result (subtlety-raid, full raid): 27/2/22 (Assassination/Subtlety hybrid (an Assassination/Subtlety hybrid)) at 795.2 DPS; subtlety-hemo-raid 639.1 in the same fights; 2,316 builds simulated, 1 independent runs reached the top.", "The subtlety-raid raid rotation was re-tuned on this build (a pass in its rotation-search record); the numbers use it.", "Sibling rotations tried on it (10,000 fights): combat-swords-raid -0.8%, combat-daggers-raid -1.5%, assassination-raid -2.2%; none adopted.", "A phase-1 BiS set picked for this family (_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-bis.gear.json, item level 62.4): 795.9 DPS against 795.2 in the rotation's standard set: a lead for the gear sets (not applied).", "Talents the simulator measures at 0 DPS in this build (tier fillers; the filler audit may move them): Setup, Camouflage, Improved Ambush.", "Simulator numbers are the community's model of the beta (wowsims/forever 16e8542 (client 70790) with this project's patches), not in-game measurements.", "2026-12-08 (the December re-pin, stage C; the Delegator's answer 1b): Vile Poisons 1 moved to Improved Gouge 1 (a tier point for Relentless Strikes and Venom). At 9d41fb0 the 2026-12-04 rogue tuning grew Garrote and the poisons, which sit outside the core of the rule this hybrid is judged by (Subtlety's: melee, Hemorrhage, Ghostly Strike, Ambush, Eviscerate, Death Mark; the entry subtlety-raid is built for Subtlety, raid_signature.rule_specs since 2026-10-23), and the search's build read 58.8% against the 60% floor. Short check of five legal moves out of the poison talents (deep-runs/repin-1207/rogue-hybrid-check-1208.json, page setting, 10,000 fights, seeds 1 and 2): this one keeps 59.1% (the one-point tolerance) at 1060.9 / 1061.0 DPS against 1066.7 / 1066.8 for the failing build (-0.55%); the others pass at 1046.3 and below."],
       "open_questions": ["An open-search Assassination/Subtlety hybrid build: check it against the community's Assassination/Subtlety hybrid builds at launch."],
       "sources": ["https://github.com/ElliotWood/Forever", "https://talentsforever.com/rogue/60/0053031121045101-02-2052210313010011-12"]
     },
