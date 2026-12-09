@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-09",
  "fights": 300,
  "levels": [
   20,
@@ -1336,35 +1336,7 @@
     "rotation": "combat-daggers-raid",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.9035,
-    "min_share": 0.6,
-    "required": [
-     "Mutilate"
-    ],
-    "core": [
-     "melee",
-     "Mutilate",
-     "Eviscerate",
-     "Venom",
-     "Rupture",
-     "Deadly Poison",
-     "Instant Poison"
-    ],
-    "casts_60": {
-     "Mutilate": 2.95
-    },
-    "missing_talents": [],
-    "uncast": [],
-    "fingerprint": "255f174b7a8c",
-    "date": "2026-12-01",
-    "fights": 300
-   },
-   "leveling-combat-swords": {
-    "spec": "Assassination",
-    "rotation": "combat-daggers-raid",
-    "ok": true,
-    "verdict": "OK",
-    "core_share": 0.8583,
+    "core_share": 0.9061,
     "min_share": 0.6,
     "required": [
      "Mutilate"
@@ -1383,16 +1355,16 @@
     },
     "missing_talents": [],
     "uncast": [],
-    "fingerprint": "83b034ec7b7c",
-    "date": "2026-12-01",
+    "fingerprint": "255f174b7a8c",
+    "date": "2026-12-09",
     "fights": 300
    },
-   "opt-combat-swords-raid-solo-60": {
+   "leveling-combat-swords": {
     "spec": "Assassination",
     "rotation": "combat-daggers-raid",
-    "ok": false,
-    "verdict": "FAIL: lacks Mutilate",
-    "core_share": 0.6527,
+    "ok": true,
+    "verdict": "OK",
+    "core_share": 0.8603,
     "min_share": 0.6,
     "required": [
      "Mutilate"
@@ -1407,14 +1379,12 @@
      "Instant Poison"
     ],
     "casts_60": {
-     "Mutilate": 0.0
+     "Mutilate": 2.49
     },
-    "missing_talents": [
-     "Mutilate"
-    ],
+    "missing_talents": [],
     "uncast": [],
-    "fingerprint": "ae7d0b404d9d",
-    "date": "2026-12-01",
+    "fingerprint": "83b034ec7b7c",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-combat-daggers-raid-leveling-st": {
@@ -1422,7 +1392,7 @@
     "rotation": "combat-daggers-raid",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.8424,
+    "core_share": 0.8469,
     "min_share": 0.6,
     "required": [
      "Mutilate"
@@ -1437,12 +1407,12 @@
      "Instant Poison"
     ],
     "casts_60": {
-     "Mutilate": 2.81
+     "Mutilate": 2.56
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "b796a528d3ba",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "opt-combat-swords-raid-leveling-st": {
@@ -1450,7 +1420,7 @@
     "rotation": "combat-daggers-raid",
     "ok": false,
     "verdict": "FAIL: lacks Mutilate",
-    "core_share": 0.6527,
+    "core_share": 0.662,
     "min_share": 0.6,
     "required": [
      "Mutilate"
@@ -1472,7 +1442,37 @@
     ],
     "uncast": [],
     "fingerprint": "c5165b0213d3",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
+    "fights": 300
+   },
+   "opt-combat-swords-raid-solo-60": {
+    "spec": "Assassination",
+    "rotation": "combat-daggers-raid",
+    "ok": false,
+    "verdict": "FAIL: lacks Mutilate",
+    "core_share": 0.662,
+    "min_share": 0.6,
+    "required": [
+     "Mutilate"
+    ],
+    "core": [
+     "melee",
+     "Mutilate",
+     "Eviscerate",
+     "Venom",
+     "Rupture",
+     "Deadly Poison",
+     "Instant Poison"
+    ],
+    "casts_60": {
+     "Mutilate": 0.0
+    },
+    "missing_talents": [
+     "Mutilate"
+    ],
+    "uncast": [],
+    "fingerprint": "ae7d0b404d9d",
+    "date": "2026-12-09",
     "fights": 300
    },
    "combat-open-leveling": {
@@ -1480,7 +1480,7 @@
     "rotation": "combat-swords-raid",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.7149,
+    "core_share": 0.7241,
     "min_share": 0.7,
     "required": [],
     "core": [
@@ -1494,7 +1494,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "beeb75e8ce0d",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "combat-leveling": {
@@ -1502,7 +1502,7 @@
     "rotation": "combat-swords-raid",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.7351,
+    "core_share": 0.7459,
     "min_share": 0.7,
     "required": [],
     "core": [
@@ -1516,7 +1516,7 @@
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "fd7684783f7a",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "subtlety-open-leveling": {
@@ -1524,7 +1524,7 @@
     "rotation": "subtlety-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.7902,
+    "core_share": 0.8021,
     "min_share": 0.6,
     "required": [
      "Hemorrhage",
@@ -1539,21 +1539,21 @@
      "Death Mark"
     ],
     "casts_60": {
-     "Hemorrhage": 4.16,
+     "Hemorrhage": 4.0,
      "Death Mark": 0.99
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "75f9d873132e",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "subtlety-leveling": {
     "spec": "Subtlety",
     "rotation": "subtlety-leveling",
     "ok": false,
-    "verdict": "FAIL: lacks Hemorrhage, Death Mark",
-    "core_share": 0.7184,
+    "verdict": "FAIL: lacks Hemorrhage, Death Mark; core share 56% < 60%",
+    "core_share": 0.5644,
     "min_share": 0.6,
     "required": [
      "Hemorrhage",
@@ -1577,7 +1577,7 @@
     ],
     "uncast": [],
     "fingerprint": "25a56022ea67",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    },
    "combat-subtlety-open-leveling": {
@@ -1585,7 +1585,7 @@
     "rotation": "subtlety-leveling",
     "ok": true,
     "verdict": "OK",
-    "core_share": 0.8739,
+    "core_share": 0.8027,
     "min_share": 0.6,
     "required": [
      "Ghostly Strike"
@@ -1599,12 +1599,12 @@
      "Eviscerate"
     ],
     "casts_60": {
-     "Ghostly Strike": 0.85
+     "Ghostly Strike": 0.78
     },
     "missing_talents": [],
     "uncast": [],
     "fingerprint": "7d9626154f62",
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "fights": 300
    }
   },
@@ -4211,22 +4211,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Mutilate": 2.95
+     "Mutilate": 2.66
     },
-    "core_share": 0.9035,
+    "core_share": 0.9061,
     "min_share": 0.6,
-    "weighted": 21.62,
+    "weighted": 20.47,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Eviscerate": 0.348,
-     "Mutilate": 0.204,
-     "Instant Poison": 0.203,
-     "Melee": 0.101,
-     "Garrote": 0.089,
-     "Melee (off-hand)": 0.048
+     "Eviscerate": 0.393,
+     "Instant Poison": 0.214,
+     "Mutilate": 0.172,
+     "Garrote": 0.087,
+     "Melee": 0.087,
+     "Melee (off-hand)": 0.04
     }
    },
    {
@@ -4251,64 +4251,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Mutilate": 2.66
+     "Mutilate": 2.49
     },
-    "core_share": 0.8583,
+    "core_share": 0.8603,
     "min_share": 0.6,
-    "weighted": 22.86,
+    "weighted": 21.74,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Eviscerate": 0.311,
-     "Instant Poison": 0.208,
-     "Mutilate": 0.172,
-     "Melee": 0.114,
-     "Garrote": 0.107,
-     "Melee (off-hand)": 0.053
-    }
-   },
-   {
-    "spec": "Assassination",
-    "name": "Assassination",
-    "build": "opt-combat-swords-raid-solo-60",
-    "split": "33/16/2",
-    "rotation": "combat-daggers-raid",
-    "rules": "tuned",
-    "kind": "slot",
-    "required": [
-     "Mutilate"
-    ],
-    "core": [
-     "melee",
-     "Mutilate",
-     "Eviscerate",
-     "Venom",
-     "Rupture",
-     "Deadly Poison",
-     "Instant Poison"
-    ],
-    "rule_issues": [],
-    "casts_60": {
-     "Mutilate": 0.0
-    },
-    "core_share": 0.6527,
-    "min_share": 0.6,
-    "weighted": 23.11,
-    "verdict": "FAIL: lacks Mutilate",
-    "ok": false,
-    "missing_talents": [
-     "Mutilate"
-    ],
-    "uncast": [],
-    "top_shares": {
-     "Eviscerate": 0.294,
-     "Sinister Strike": 0.175,
-     "Instant Poison": 0.167,
-     "Garrote": 0.132,
-     "Melee": 0.13,
-     "Melee (off-hand)": 0.061
+     "Eviscerate": 0.337,
+     "Instant Poison": 0.226,
+     "Mutilate": 0.149,
+     "Garrote": 0.108,
+     "Melee": 0.101,
+     "Melee (off-hand)": 0.047
     }
    },
    {
@@ -4333,22 +4291,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Mutilate": 2.81
+     "Mutilate": 2.56
     },
-    "core_share": 0.8424,
+    "core_share": 0.8469,
     "min_share": 0.6,
-    "weighted": 23.31,
+    "weighted": 22.22,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Eviscerate": 0.282,
-     "Mutilate": 0.204,
-     "Instant Poison": 0.18,
+     "Eviscerate": 0.326,
+     "Instant Poison": 0.194,
+     "Mutilate": 0.172,
      "Garrote": 0.123,
-     "Melee": 0.119,
-     "Melee (off-hand)": 0.057
+     "Melee": 0.104,
+     "Melee (off-hand)": 0.05
     }
    },
    {
@@ -4375,9 +4333,9 @@
     "casts_60": {
      "Mutilate": 0.0
     },
-    "core_share": 0.6527,
+    "core_share": 0.662,
     "min_share": 0.6,
-    "weighted": 23.08,
+    "weighted": 22.11,
     "verdict": "FAIL: lacks Mutilate",
     "ok": false,
     "missing_talents": [
@@ -4385,12 +4343,54 @@
     ],
     "uncast": [],
     "top_shares": {
-     "Eviscerate": 0.294,
-     "Sinister Strike": 0.175,
-     "Instant Poison": 0.167,
-     "Garrote": 0.132,
-     "Melee": 0.13,
-     "Melee (off-hand)": 0.061
+     "Eviscerate": 0.299,
+     "Instant Poison": 0.187,
+     "Sinister Strike": 0.163,
+     "Garrote": 0.138,
+     "Melee": 0.119,
+     "Melee (off-hand)": 0.057
+    }
+   },
+   {
+    "spec": "Assassination",
+    "name": "Assassination",
+    "build": "opt-combat-swords-raid-solo-60",
+    "split": "33/16/2",
+    "rotation": "combat-daggers-raid",
+    "rules": "tuned",
+    "kind": "slot",
+    "required": [
+     "Mutilate"
+    ],
+    "core": [
+     "melee",
+     "Mutilate",
+     "Eviscerate",
+     "Venom",
+     "Rupture",
+     "Deadly Poison",
+     "Instant Poison"
+    ],
+    "rule_issues": [],
+    "casts_60": {
+     "Mutilate": 0.0
+    },
+    "core_share": 0.662,
+    "min_share": 0.6,
+    "weighted": 22.14,
+    "verdict": "FAIL: lacks Mutilate",
+    "ok": false,
+    "missing_talents": [
+     "Mutilate"
+    ],
+    "uncast": [],
+    "top_shares": {
+     "Eviscerate": 0.299,
+     "Instant Poison": 0.187,
+     "Sinister Strike": 0.163,
+     "Garrote": 0.138,
+     "Melee": 0.119,
+     "Melee (off-hand)": 0.057
     }
    },
    {
@@ -4411,20 +4411,20 @@
     ],
     "rule_issues": [],
     "casts_60": {},
-    "core_share": 0.7149,
+    "core_share": 0.7241,
     "min_share": 0.7,
-    "weighted": 20.0,
+    "weighted": 18.54,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Eviscerate": 0.266,
-     "Sinister Strike": 0.256,
-     "Instant Poison": 0.15,
-     "Melee": 0.111,
-     "Garrote": 0.094,
-     "Melee (off-hand)": 0.075
+     "Eviscerate": 0.289,
+     "Sinister Strike": 0.254,
+     "Instant Poison": 0.149,
+     "Melee": 0.091,
+     "Garrote": 0.088,
+     "Melee (off-hand)": 0.083
     }
    },
    {
@@ -4445,20 +4445,20 @@
     ],
     "rule_issues": [],
     "casts_60": {},
-    "core_share": 0.7351,
+    "core_share": 0.7459,
     "min_share": 0.7,
-    "weighted": 21.4,
+    "weighted": 19.88,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Eviscerate": 0.257,
-     "Sinister Strike": 0.245,
-     "Melee": 0.128,
-     "Garrote": 0.112,
-     "Instant Poison": 0.107,
-     "Melee (off-hand)": 0.089
+     "Eviscerate": 0.285,
+     "Sinister Strike": 0.242,
+     "Melee": 0.107,
+     "Garrote": 0.106,
+     "Instant Poison": 0.106,
+     "Melee (off-hand)": 0.097
     }
    },
    {
@@ -4483,23 +4483,23 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Hemorrhage": 4.16,
+     "Hemorrhage": 4.0,
      "Death Mark": 0.99
     },
-    "core_share": 0.7902,
+    "core_share": 0.8021,
     "min_share": 0.6,
-    "weighted": 21.16,
+    "weighted": 19.38,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Death Mark": 0.264,
-     "Eviscerate": 0.208,
-     "Garrote": 0.123,
-     "Hemorrhage": 0.121,
-     "Melee": 0.111,
-     "Instant Poison": 0.079
+     "Death Mark": 0.314,
+     "Eviscerate": 0.17,
+     "Hemorrhage": 0.159,
+     "Garrote": 0.112,
+     "Melee": 0.088,
+     "Instant Poison": 0.081
     }
    },
    {
@@ -4527,10 +4527,10 @@
      "Hemorrhage": 0.0,
      "Death Mark": 0.0
     },
-    "core_share": 0.7184,
+    "core_share": 0.5644,
     "min_share": 0.6,
-    "weighted": 22.6,
-    "verdict": "FAIL: lacks Hemorrhage, Death Mark",
+    "weighted": 22.05,
+    "verdict": "FAIL: lacks Hemorrhage, Death Mark; core share 56% < 60%",
     "ok": false,
     "missing_talents": [
      "Hemorrhage",
@@ -4538,12 +4538,12 @@
     ],
     "uncast": [],
     "top_shares": {
-     "Eviscerate": 0.284,
-     "Ambush": 0.2,
-     "Melee": 0.135,
-     "Instant Poison": 0.093,
-     "Sinister Strike": 0.091,
-     "Melee (off-hand)": 0.063
+     "Eviscerate": 0.328,
+     "Garrote": 0.161,
+     "Melee": 0.127,
+     "Sinister Strike": 0.124,
+     "Instant Poison": 0.113,
+     "Melee (off-hand)": 0.061
     }
    },
    {
@@ -4567,22 +4567,22 @@
     ],
     "rule_issues": [],
     "casts_60": {
-     "Ghostly Strike": 0.85
+     "Ghostly Strike": 0.78
     },
-    "core_share": 0.8739,
+    "core_share": 0.8027,
     "min_share": 0.6,
-    "weighted": 20.26,
+    "weighted": 19.21,
     "verdict": "OK",
     "ok": true,
     "missing_talents": [],
     "uncast": [],
     "top_shares": {
-     "Eviscerate": 0.332,
-     "Ambush": 0.216,
-     "Hemorrhage": 0.11,
-     "Melee": 0.109,
-     "Instant Poison": 0.083,
-     "Melee (off-hand)": 0.076
+     "Eviscerate": 0.393,
+     "Hemorrhage": 0.167,
+     "Garrote": 0.097,
+     "Instant Poison": 0.089,
+     "Melee": 0.087,
+     "Melee (off-hand)": 0.085
     }
    }
   ],

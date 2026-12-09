@@ -11765,16 +11765,14 @@
     "rotation": "arms-2h-raid",
     "provisional_order": false,
     "fingerprint": "5675a629689282a1",
-    "inputs_fingerprint": "76bc73eec40701ac",
-    "guide_fingerprint": "51409dc66d02",
-    "fail": [
-     "Lc: Booming Voice worth nothing at 60: only a tier point for Enrage (tier 3), and no filler record on this build shows a more useful legal home was tried (its verdict: kept: no home faster on both seeds) (fightlab/fl_filler_pass.py)"
-    ],
+    "inputs_fingerprint": "5e623c2ea0c4b434",
+    "guide_fingerprint": "db7c015eb2dc",
+    "fail": [],
     "notes": [
      "Lh: 19.5 s a kill at 12, 23.6 at 19 (+21%): ordinary scaling: the mob's health grows +73%, your damage per second +50%; fight time 19.6 -> 22.6 s (+15%), downtime 0.0 -> 0.9 s (idle 0% -> 4%); mob health +73% against damage per second +50%; points Deflection 0->2, Improved Charge 0->2, Improved Overpower 0->2, Improved Tactical Mastery 0->1; ranks Heroic Strike rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Deflection 0->2, Improved Charge 0->2, Improved Overpower 0->2, Improved Tactical Mastery 0->1; ranks: Heroic Strike rank 2->3; gear main stats 34->70; mob health 243->438 (+80%), swing 21->36, armor 541->789]",
      "Lh: 20.4 s a kill at 25, 23.3 at 30 (+14%): ordinary scaling: the mob's health grows +51%, your damage per second +37%; fight time 20.2 -> 22.3 s (+10%), downtime 0.2 -> 0.6 s (idle 1% -> 3%); mob health +51% against damage per second +37%; points Anger Management 0->1, Bloodthrill 0->1, Two-Handed Weapon Specialization 0->3; ranks Charge rank 1->2, Overpower rank 1->2, Rend rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Anger Management 0->1, Bloodthrill 0->1, Two-Handed Weapon Specialization 0->3; ranks: Charge rank 1->2, Overpower rank 1->2, Rend rank 3->4; gear main stats 102->126; mob health 688->1002 (+46%), swing 49->57, armor 1026->1200]",
      "Lh: 20.3 s a kill at 35, 22.9 at 40 (+13%): ordinary scaling: the mob's health grows +88%, your damage per second +66%; fight time 20.0 -> 22.7 s (+13%), downtime 0.3 -> 0.6 s (idle 1% -> 3%); mob health +88% against damage per second +66%; pressed now: Mortal Strike; no longer pressed: Heroic Strike, Spearing Strike; points Impale 0->1, Mortal Strike 0->1, Sweeping Strikes 0->1, Weaponmaster 3->5; ranks Execute rank 2->3, Mortal Strike rank 0->1, Rend rank 4->5, Slam rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Impale 0->1, Mortal Strike 0->1, Sweeping Strikes 0->1, Weaponmaster 3->5; ranks: Execute rank 2->3, Heroic Strike rank 5->6, Mortal Strike rank 0->1, Rend rank 4->5, Slam rank 2->3; gear main stats 158->178; mob health 1310->1844 (+41%), swing 67->81, armor 1401->2101]",
-     "Lh: 23.9 s a kill at 50, 25.3 at 60 (+6%): ordinary scaling over four or more levels [points: Booming Voice 0->1, Enrage 0->5, Improved Bloodrage 0->2, Improved Execute 0->1, Improved Slam 1->2; ranks: Battle Shout rank 5->7, Execute rank 4->5, Heroic Strike rank 7->9, Mortal Strike rank 2->4, Overpower rank 3->4, Rend rank 6->7, Slam rank 4->5; gear main stats 258->308; mob health 2672->3878 (+45%), swing 114->140, armor 2999->3489]",
+     "Lh: 23.9 s a kill at 50, 25.3 at 60 (+6%): ordinary scaling over four or more levels [points: Enrage 0->5, Improved Bloodrage 0->2, Improved Execute 0->1, Improved Slam 1->2, Unbridled Wrath 4->5; ranks: Battle Shout rank 5->7, Execute rank 4->5, Heroic Strike rank 7->9, Mortal Strike rank 2->4, Overpower rank 3->4, Rend rank 6->7, Slam rank 4->5; gear main stats 258->308; mob health 2672->3878 (+45%), swing 114->140, armor 2999->3489]",
      "Lg: Hamstring never pressed: forced into the priority on 2026-12-09 (top and filler, levels 20-60, seeds 1/2, 2000 fights): within noise at best (-0.52%), never faster by the bar",
      "Lg: Intercept never pressed: forced into the priority on 2026-12-09: the game never allows it in this playstyle (needs Berserker Stance (in Battle Stance))",
      "Lg: Mocking Blow never pressed: forced into the priority on 2026-12-09 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 0.2% at least",
@@ -12124,33 +12122,33 @@
      "60": {
       "seconds": 25.3,
       "deaths_per_100": 0.0,
-      "idle_share": 0.035,
+      "idle_share": 0.034,
       "casts": {
        "Bloodrage": 0.34,
        "Charge": 1.0,
        "Melee": 5.42,
        "Battle Shout": 0.14,
-       "Overpower": 1.22,
-       "Mortal Strike": 2.4,
-       "Rend": 1.2,
-       "Slam": 0.72,
-       "Victory Rush": 0.64,
-       "Execute": 1.08,
-       "Spearing Strike": 0.38,
-       "Heroic Strike": 0.06
+       "Overpower": 1.18,
+       "Mortal Strike": 2.43,
+       "Rend": 1.19,
+       "Slam": 0.71,
+       "Victory Rush": 0.65,
+       "Execute": 1.06,
+       "Spearing Strike": 0.37,
+       "Heroic Strike": 0.08
       },
       "pet_casts": null,
       "shares": {
-       "Melee": 0.322,
-       "Mortal Strike": 0.211,
-       "Execute": 0.168,
-       "Overpower": 0.137,
-       "Slam": 0.056,
-       "Rend": 0.047,
+       "Melee": 0.326,
+       "Mortal Strike": 0.221,
+       "Execute": 0.155,
+       "Overpower": 0.136,
+       "Slam": 0.055,
+       "Rend": 0.048,
        "Deep Wounds": 0.021,
-       "Spearing Strike": 0.019,
-       "Victory Rush": 0.012,
-       "Heroic Strike": 0.007
+       "Spearing Strike": 0.017,
+       "Victory Rush": 0.013,
+       "Heroic Strike": 0.008
       }
      }
     },
@@ -12177,7 +12175,7 @@
     "rotation": "fury-dw-raid",
     "provisional_order": false,
     "fingerprint": "9f6f8f85deb8da8b",
-    "inputs_fingerprint": "43c6053c55747697",
+    "inputs_fingerprint": "069c874794b4f73a",
     "guide_fingerprint": "99314f0986a4",
     "fail": [],
     "notes": [
@@ -12600,7 +12598,7 @@
     "rotation": "prot-leveling",
     "provisional_order": false,
     "fingerprint": "1dda5a5a52505cf2",
-    "inputs_fingerprint": "2a07f5336afa6ede",
+    "inputs_fingerprint": "fc19dc12d0744878",
     "guide_fingerprint": "dd1090c458f3",
     "fail": [],
     "notes": [

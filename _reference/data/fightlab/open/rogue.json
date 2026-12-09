@@ -36582,7 +36582,15 @@
    },
    "minutes": 5.1,
    "done": true,
-   "date": "2026-12-09"
+   "date": "2026-12-09",
+   "builds": {
+    "written": [
+     "combat-subtlety-open-leveling"
+    ],
+    "why": null,
+    "spec": "Hybrid Combat/Subtlety",
+    "date": "2026-12-09"
+   }
   }
  },
  "cross": {}

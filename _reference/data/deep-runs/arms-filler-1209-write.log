@@ -1,0 +1,22 @@
+throttle: pid 27476 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+  record chain: kept: no model recorded, the same order (2 moves)
+  signature talents kept where they are: Mortal Strike
+== warrior Arms: arms-open-leveling (arms-2h-raid), 51 points
+  weighted 23.39 s; zero points: Improved Bloodrage, Improved Execute; dead talents held: Improved Tactical Mastery
+  best move Improved Bloodrage -> Improved Hamstring: 23.39 -> 23.37 s: under the bar, no tie-break
+  gates: Anger Management, Bloodthrill, Booming Voice (does nothing), Cruelty, Deep Wounds, Deflection, Enrage, Improved Charge, Improved Overpower, Improved Rend, Improved Tactical Mastery (does nothing), Spearing Strike, Sweeping Strikes (does nothing), Two-Handed Weapon Specialization, Unbridled Wrath, Weaponmaster; 27 legal moves
+  gate Booming Voice (level 51) -> Unbridled Wrath: 23.39 -> 23.37 s; seed 4 -0.10%
+  gates: Anger Management, Bloodthrill, Cruelty, Deep Wounds, Deflection, Enrage, Improved Charge, Improved Overpower, Improved Rend, Improved Tactical Mastery (does nothing), Spearing Strike, Sweeping Strikes (does nothing), Two-Handed Weapon Specialization, Weaponmaster; 20 legal moves
+  gates: best move Enrage -> Blood Craze: 23.37 -> 23.38 s, not faster on both seeds; no legal home that does something at no loss for Improved Tactical Mastery, Sweeping Strikes
+record warrior-arms.json
+[
+ {
+  "from": "Booming Voice",
+  "to": "Unbridled Wrath",
+  "level": 51,
+  "seed3": -0.0007,
+  "seed4": -0.001,
+  "why": "gate"
+ }
+]
+wrote F:\wow-forever\warrior\research\talents\forever\proposed-builds.json

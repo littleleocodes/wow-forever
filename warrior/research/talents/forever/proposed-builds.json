@@ -1362,9 +1362,8 @@
           ["Mortal Strike", 1]
         ],
         "Fury": [
-          ["Booming Voice", 1],
           ["Cruelty", 5],
-          ["Unbridled Wrath", 4],
+          ["Unbridled Wrath", 5],
           ["Enrage", 5],
           ["Improved Execute", 1]
         ],
@@ -1392,8 +1391,7 @@
         {"levels": "40", "tree": "Arms", "talent": "Mortal Strike", "points": 1},
         {"levels": "41-45", "tree": "Fury", "talent": "Cruelty", "points": 5},
         {"levels": "46", "tree": "Arms", "talent": "Impale", "points": 1},
-        {"levels": "47-50", "tree": "Fury", "talent": "Unbridled Wrath", "points": 4},
-        {"levels": "51", "tree": "Fury", "talent": "Booming Voice", "points": 1},
+        {"levels": "47-51", "tree": "Fury", "talent": "Unbridled Wrath", "points": 5},
         {"levels": "52-56", "tree": "Fury", "talent": "Enrage", "points": 5},
         {"levels": "57", "tree": "Fury", "talent": "Improved Execute", "points": 1},
         {"levels": "58", "tree": "Arms", "talent": "Improved Slam", "points": 1},
@@ -1410,7 +1408,7 @@
         {"talent": "Improved Slam", "why": "+0.7 s per kill at level 60 without it (removal, 3,000 fights)."}
       ],
       "flex": [],
-      "notes": ["2026-11-21: leveling filler pass (fightlab/fl_filler_pass.py, 1500 fights a level): points that measured nothing, or held a tier open, moved: Lingering Rage to Booming Voice at 51 (gate that did nothing, no loss: -0.2% seed 3, -0.0% seed 4, level-weighted time per kill). Earlier: 2026-11-21: leveling filler pass (fightlab/fl_filler_pass.py, 1500 fights a level): points that measured nothing, or held a tier open, moved: Improved Execute to Improved Slam at 58 (tie-break: -0.1% seed 3, -0.1% seed 4, level-weighted time per kill).", "+2.2% faster than the hand draft leveling-arms, over the replacement bar: this build is the spec's leveling pick, the hand draft stays as the alternative.", "Race at levels 20-60 (seed 3, 3,000 fights per level; level-weighted seconds per kill, lower is faster): this build 23.92; opt-arms-2h-raid-leveling-st 24.37, leveling-arms 24.45. The search simulated 25,870 builds.", "The talent order takes the spec's signature talents at the earliest level their tree allows (the signature rule since 2026-11-06, fl_signature.sig_order), then follows the order the fight lab raced fastest.", "Fight-lab numbers are a model of the beta (the assumptions in fightlab/tables.py), not in-game measurements."],
+      "notes": ["2026-12-09: leveling filler pass (fightlab/fl_filler_pass.py, 1500 fights a level): points that measured nothing, or held a tier open, moved: Booming Voice to Unbridled Wrath at 51 (gate: -0.1% seed 3, -0.1% seed 4, level-weighted time per kill).", "2026-11-21: leveling filler pass (fightlab/fl_filler_pass.py, 1500 fights a level): points that measured nothing, or held a tier open, moved: Lingering Rage to Booming Voice at 51 (gate that did nothing, no loss: -0.2% seed 3, -0.0% seed 4, level-weighted time per kill). Earlier: 2026-11-21: leveling filler pass (fightlab/fl_filler_pass.py, 1500 fights a level): points that measured nothing, or held a tier open, moved: Improved Execute to Improved Slam at 58 (tie-break: -0.1% seed 3, -0.1% seed 4, level-weighted time per kill).", "+2.2% faster than the hand draft leveling-arms, over the replacement bar: this build is the spec's leveling pick, the hand draft stays as the alternative.", "Race at levels 20-60 (seed 3, 3,000 fights per level; level-weighted seconds per kill, lower is faster): this build 23.92; opt-arms-2h-raid-leveling-st 24.37, leveling-arms 24.45. The search simulated 25,870 builds.", "The talent order takes the spec's signature talents at the earliest level their tree allows (the signature rule since 2026-11-06, fl_signature.sig_order), then follows the order the fight lab raced fastest.", "Fight-lab numbers are a model of the beta (the assumptions in fightlab/tables.py), not in-game measurements."],
       "open_questions": ["An open-search Arms leveling build: check it while leveling at launch."],
       "sources": ["https://talentsforever.com/warrior", "https://talentsforever.com/warrior/60/02323213132215101-05140005002-2-12"],
       "replaces": "leveling-arms"

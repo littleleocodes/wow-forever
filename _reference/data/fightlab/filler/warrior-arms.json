@@ -3,7 +3,7 @@
  "spec": "Arms",
  "build": "arms-open-leveling",
  "rotation": "arms-2h-raid",
- "date": "2026-11-22",
+ "date": "2026-12-09",
  "fights": 1500,
  "start_order": [
   {
@@ -153,14 +153,17 @@
  ],
  "steps": [
   {
-   "weighted": 23.473,
+   "weighted": 23.389,
    "values_at_60": {
-    "Impale": -0.35,
-    "Improved Bloodrage": -0.29,
-    "Improved Execute": -0.19,
-    "Improved Slam": -0.253
+    "Impale": -0.188,
+    "Improved Bloodrage": 0.09,
+    "Improved Execute": -0.075,
+    "Improved Slam": -0.153
    },
-   "zero": [],
+   "zero": [
+    "Improved Bloodrage",
+    "Improved Execute"
+   ],
    "dead_held": [
     "Improved Tactical Mastery"
    ]
@@ -182,11 +185,21 @@
    "seed3": -0.0018,
    "seed4": -0.0004,
    "why": "gate that did nothing, no loss"
+  },
+  {
+   "from": "Booming Voice",
+   "to": "Unbridled Wrath",
+   "level": 51,
+   "seed3": -0.0007,
+   "seed4": -0.001,
+   "why": "gate"
   }
  ],
  "kept_signature": [
   "Mortal Strike"
  ],
+ "model": "f7035dd438a7416342e8bebf8d9ad401eca0601e",
+ "chain": "kept: no model recorded, the same order",
  "gates_checked": {
   "Anger Management": {
    "level": 26,
@@ -195,11 +208,11 @@
    "homes": [
     {
      "to": "Deflection",
-     "seed3": 0.0147
+     "seed3": 0.0122
     },
     {
      "to": "Improved Heroic Strike",
-     "seed3": 0.0168
+     "seed3": 0.014
     }
    ],
    "verdict": "kept: no home faster on both seeds"
@@ -210,12 +223,12 @@
    "does_nothing": null,
    "homes": [
     {
-     "to": "Improved Heroic Strike",
-     "seed3": 0.0194
+     "to": "Deflection",
+     "seed3": 0.021
     },
     {
-     "to": "Deflection",
-     "seed3": 0.0198
+     "to": "Improved Heroic Strike",
+     "seed3": 0.0227
     }
    ],
    "verdict": "kept: no home faster on both seeds"
@@ -223,29 +236,24 @@
   "Booming Voice": {
    "level": 51,
    "kind": "tier point for Enrage (tier 3)",
-   "does_nothing": null,
+   "does_nothing": "worth nothing: its last rank's removal leaves the time per kill the same to 0.01 s at 60",
    "homes": [
     {
      "to": "Unbridled Wrath",
-     "seed3": 0.0016
+     "seed3": -0.0007
     },
     {
      "to": "Lingering Rage",
-     "seed3": 0.0018
+     "seed3": 0.0008
     }
    ],
-   "verdict": "kept: no home faster on both seeds"
+   "verdict": "moved to Unbridled Wrath"
   },
   "Cruelty": {
    "level": 45,
-   "kind": "tier point for Enrage (tier 3)",
+   "kind": "tier point for Unbridled Wrath (tier 2)",
    "does_nothing": null,
-   "homes": [
-    {
-     "to": "Booming Voice",
-     "seed3": 0.0057
-    }
-   ],
+   "homes": [],
    "verdict": "kept: no home faster on both seeds"
   },
   "Deep Wounds": {
@@ -262,7 +270,7 @@
    "homes": [
     {
      "to": "Improved Heroic Strike",
-     "seed3": 0.0018
+     "seed3": 0.0021
     }
    ],
    "verdict": "kept: no home faster on both seeds"
@@ -273,28 +281,20 @@
    "does_nothing": null,
    "homes": [
     {
-     "to": "Unbridled Wrath",
-     "seed3": 0.0009
-    },
-    {
-     "to": "Booming Voice",
-     "seed3": 0.0012
-    },
-    {
      "to": "Blood Craze",
-     "seed3": 0.0022
+     "seed3": 0.0004
     },
     {
      "to": "Lingering Rage",
-     "seed3": 0.0029
+     "seed3": 0.0019
     },
     {
      "to": "Furious Precision",
-     "seed3": 0.0029
+     "seed3": 0.0019
     },
     {
      "to": "Piercing Howl",
-     "seed3": 0.0029
+     "seed3": 0.0019
     }
    ],
    "verdict": "kept: no home faster on both seeds"
@@ -306,11 +306,11 @@
    "homes": [
     {
      "to": "Deflection",
-     "seed3": 0.0127
+     "seed3": 0.0106
     },
     {
      "to": "Improved Heroic Strike",
-     "seed3": 0.014
+     "seed3": 0.0131
     }
    ],
    "verdict": "kept: no home faster on both seeds"
@@ -321,12 +321,12 @@
    "does_nothing": null,
    "homes": [
     {
-     "to": "Deflection",
-     "seed3": 0.0199
+     "to": "Improved Heroic Strike",
+     "seed3": 0.0194
     },
     {
-     "to": "Improved Heroic Strike",
-     "seed3": 0.0209
+     "to": "Deflection",
+     "seed3": 0.0197
     }
    ],
    "verdict": "kept: no home faster on both seeds"
@@ -341,7 +341,7 @@
   "Improved Tactical Mastery": {
    "level": 24,
    "kind": "prerequisite of Anger Management",
-   "does_nothing": "improves only Tactical Mastery, which the build never casts (its removal changes nothing at 30, 40, 50, 60)",
+   "does_nothing": "improves only Tactical Mastery, which the build never casts from level 24 on (its removal changes nothing at 30, 40, 50, 60)",
    "homes": [],
    "verdict": "no legal home"
   },
@@ -352,11 +352,11 @@
    "homes": [
     {
      "to": "Improved Heroic Strike",
-     "seed3": 0.0182
+     "seed3": 0.0218
     },
     {
      "to": "Deflection",
-     "seed3": 0.0196
+     "seed3": 0.0225
     }
    ],
    "verdict": "kept: no home faster on both seeds"
@@ -375,11 +375,11 @@
    "homes": [
     {
      "to": "Improved Heroic Strike",
-     "seed3": 0.0124
+     "seed3": 0.0095
     },
     {
      "to": "Deflection",
-     "seed3": 0.0128
+     "seed3": 0.0144
     }
    ],
    "verdict": "kept: no home faster on both seeds"
@@ -390,15 +390,14 @@
    "does_nothing": null,
    "homes": [
     {
-     "to": "Lingering Rage",
-     "seed3": 0.0024
+     "to": "Booming Voice",
+     "seed3": 0.0011
     },
     {
-     "to": "Booming Voice",
-     "seed3": 0.0035
+     "to": "Lingering Rage",
+     "seed3": 0.0014
     }
-   ],
-   "verdict": "kept: no home faster on both seeds"
+   ]
   },
   "Weaponmaster": {
    "level": 37,
@@ -406,26 +405,38 @@
    "does_nothing": null,
    "homes": [
     {
-     "to": "Deflection",
-     "seed3": 0.0066
-    },
-    {
      "to": "Improved Heroic Strike",
      "seed3": 0.008
     },
     {
+     "to": "Deflection",
+     "seed3": 0.0085
+    },
+    {
      "to": "Improved Hamstring",
-     "seed3": 0.0084
+     "seed3": 0.0092
     }
    ],
    "verdict": "kept: no home faster on both seeds"
   }
  },
  "no_better_home": {
+  "Improved Bloodrage": {
+   "kind": "zero point",
+   "exact": false,
+   "why": "time per kill at 60 without its last rank: -0.09 s (seed 3)",
+   "homes": 14
+  },
+  "Improved Execute": {
+   "kind": "zero point",
+   "exact": false,
+   "why": "time per kill at 60 without its last rank: +0.07 s (seed 3)",
+   "homes": 13
+  },
   "Improved Tactical Mastery": {
    "kind": "prerequisite of Anger Management",
    "exact": true,
-   "why": "improves only Tactical Mastery, which the build never casts (its removal changes nothing at 30, 40, 50, 60)",
+   "why": "improves only Tactical Mastery, which the build never casts from level 24 on (its removal changes nothing at 30, 40, 50, 60)",
    "homes": 0
   },
   "Sweeping Strikes": {
@@ -551,16 +562,10 @@
    "points": 1
   },
   {
-   "levels": "47-50",
+   "levels": "47-51",
    "tree": "Fury",
    "talent": "Unbridled Wrath",
-   "points": 4
-  },
-  {
-   "levels": "51",
-   "tree": "Fury",
-   "talent": "Booming Voice",
-   "points": 1
+   "points": 5
   },
   {
    "levels": "52-56",
@@ -585,6 +590,12 @@
    "tree": "Protection",
    "talent": "Improved Bloodrage",
    "points": 2
+  }
+ ],
+ "reruns": [
+  {
+   "date": "2026-11-22",
+   "moves": 0
   }
  ],
  "written": {
@@ -653,16 +664,12 @@
    ],
    "Fury": [
     [
-     "Booming Voice",
-     1
-    ],
-    [
      "Cruelty",
      5
     ],
     [
      "Unbridled Wrath",
-     4
+     5
     ],
     [
      "Enrage",
@@ -796,16 +803,10 @@
     "points": 1
    },
    {
-    "levels": "47-50",
+    "levels": "47-51",
     "tree": "Fury",
     "talent": "Unbridled Wrath",
-    "points": 4
-   },
-   {
-    "levels": "51",
-    "tree": "Fury",
-    "talent": "Booming Voice",
-    "points": 1
+    "points": 5
    },
    {
     "levels": "52-56",
@@ -832,12 +833,6 @@
     "points": 2
    }
   ],
-  "note": "2026-11-21: leveling filler pass (fightlab/fl_filler_pass.py, 1500 fights a level): points that measured nothing, or held a tier open, moved: Lingering Rage to Booming Voice at 51 (gate that did nothing, no loss: -0.2% seed 3, -0.0% seed 4, level-weighted time per kill). Earlier: 2026-11-21: leveling filler pass (fightlab/fl_filler_pass.py, 1500 fights a level): points that measured nothing, or held a tier open, moved: Improved Execute to Improved Slam at 58 (tie-break: -0.1% seed 3, -0.1% seed 4, level-weighted time per kill)."
- },
- "reruns": [
-  {
-   "date": "2026-11-22",
-   "moves": 0
-  }
- ]
+  "note": "2026-12-09: leveling filler pass (fightlab/fl_filler_pass.py, 1500 fights a level): points that measured nothing, or held a tier open, moved: Booming Voice to Unbridled Wrath at 51 (gate: -0.1% seed 3, -0.1% seed 4, level-weighted time per kill). Earlier: 2026-11-21: leveling filler pass (fightlab/fl_filler_pass.py, 1500 fights a level): points that measured nothing, or held a tier open, moved: Lingering Rage to Booming Voice at 51 (gate that did nothing, no loss: -0.2% seed 3, -0.0% seed 4, level-weighted time per kill). Earlier: 2026-11-21: leveling filler pass (fightlab/fl_filler_pass.py, 1500 fights a level): points that measured nothing, or held a tier open, moved: Improved Execute to Improved Slam at 58 (tie-break: -0.1% seed 3, -0.1% seed 4, level-weighted time per kill)."
+ }
 }
