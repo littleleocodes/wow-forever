@@ -4,23 +4,19 @@
 
 77 guides. Problems:
 
-- hunter Marksmanship raid: "1043 DPS" is no current number of a hunter build (full raid or training dummy, within 0.5%); the page's own is 993.5
 - hunter Hybrid Beast Mastery/Marksmanship raid: "1052 DPS" is no current number of a hunter build (full raid or training dummy, within 0.5%); the page's own is 964.2
-- hunter Hybrid Beast Mastery/Survival raid: "1035 DPS" is no current number of a hunter build (full raid or training dummy, within 0.5%); the page's own is 984.1
 - priest Shadow raid: "832 DPS" is no current number of a priest build (full raid or training dummy, within 0.5%); the page's own is 920.4
 - priest Hybrid Discipline/Holy raid: "668 DPS" is no current number of a priest build (full raid or training dummy, within 0.5%); the page's own is 677.6
 - rogue Combat raid: "908 DPS" is no current number of a rogue build (full raid or training dummy, within 0.5%); the page's own is 1037.3
 - shaman Enhancement raid: "945 DPS" is no current number of a shaman build (full raid or training dummy, within 0.5%); the page's own is 1039.2
 - shaman Hybrid Elemental/Enhancement raid: "927 DPS" is no current number of a shaman build (full raid or training dummy, within 0.5%); the page's own is 998.5
 - warlock Destruction raid: "941 DPS" is no current number of a warlock build (full raid or training dummy, within 0.5%); the page's own is 949.6
-- hunter Hybrid Beast Mastery/Survival raid: "1035 DPS in a full raid" is not the pick table's number for the page, 984.0
 - priest Shadow raid: "832 DPS in a full raid" is not the pick table's number for the page, 920.0
 - priest Hybrid Discipline/Holy raid: "668 DPS in a full raid" is not the pick table's number for the page, 678.0
 - rogue Combat raid: "908 DPS in a full raid" is not the pick table's number for the page, 1037.0
 - shaman Enhancement raid: "945 DPS in a full raid" is not the pick table's number for the page, 1039.0
 - shaman Hybrid Elemental/Enhancement raid: "927 DPS in a full raid" is not the pick table's number for the page, 998.0
 - warlock Destruction raid: "941 DPS in a full raid" is not the pick table's number for the page, 950.0
-- rogue Hybrid Assassination/Subtlety raid caveats: names the talent **Vile Poisons**, which the pick hybrid-assassination-subtlety-open-raid does not take: "**Improved Poisons** makes them land more often and **Vile Poisons** hit harder; **Malice** adds 5% crit to your attacks and poisons."
 
 Guides whose rotation changed since they were stamped (9; rewrite or confirm, then `--stamp`):
 
@@ -48,7 +44,7 @@ Leveling steps that name a spell the tuned rules never cast (0; `fightlab/rotati
 | druid | Restoration | leveling | 2026-11-08 | leveling:balance-dps f4dd8214865a, leveling:feral-cat-dps a0616ca097da |
 | hunter | Beast Mastery | raid | 2026-11-21 | bm-raid e4559ca39160 |
 | hunter | Beast Mastery | leveling | 2026-11-15 | leveling:bm-leveling 77f174ea0a4d, leveling:melee-dps 7d7e11f5a76f, leveling:mm-raid 2ed9006ff9b5 |
-| hunter | Marksmanship | raid | 2026-11-21 | mm-lonewolf-raid cfdd01bf5bf5, mm-raid 365288736355 |
+| hunter | Marksmanship | raid | 2026-12-09 | mm-lonewolf-raid cfdd01bf5bf5, mm-raid 365288736355 |
 | hunter | Marksmanship | leveling | 2026-10-26 | leveling:bm-leveling 77f174ea0a4d, leveling:melee-dps 7d7e11f5a76f, leveling:mm-raid 2ed9006ff9b5 |
 | hunter | Survival | raid | 2026-11-21 | melee-dps 5b1b1d573c82, survival-pet-raid 5b1b1d573c82 |
 | hunter | Survival | leveling | 2026-11-15 | leveling:bm-leveling 77f174ea0a4d, leveling:melee-dps 7d7e11f5a76f, leveling:mm-raid 2ed9006ff9b5 |

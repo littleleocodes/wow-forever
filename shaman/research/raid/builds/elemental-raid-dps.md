@@ -7,7 +7,7 @@
 | **Build** | 29/22/0 (Elemental / Enhancement / Restoration) |
 | **Role** | DPS — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 | **Based on** | Classic baseline `elemental-raid-dps` |
 
 ## Summary
@@ -27,7 +27,7 @@ Allocation adopted on 2026-09-26 from `cand-elemental-dps-r1`, the best build in
 | **Reverberation** | 2/5 | changed | Reduces the cooldown of your Shock spells by 0.4 sec. |
 | **Elemental Focus** | 1/1 | moved | Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell. The Clearcasting state reduces the mana cost of your next damage spell by 100%. |
 | **Eye of the Storm** | 2/3 | changed | Gives your Lightning Bolt and Chain Lightning spells a 47% chance to not lose casting time when you take damage. |
-| **Call of Thunder** | 1/1 | changed | Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%. |
+| **Call of Thunder** | 1/1 | changed | Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5% and reduces their Mana cost by 50%. |
 | **Lightning Overload** | 3/3 | **NEW** | Gives your Lightning Bolt and Chain Lightning spells a 30% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat. |
 | **Elemental Fury** | 4/5 | changed | Increases the critical strike damage bonus of your Searing and Magma Totems and your Fire, Frost, and Nature spells by 80%. |
 
@@ -88,7 +88,7 @@ Allocation adopted on 2026-09-26 from `cand-elemental-dps-r1`, the best build in
   2. only with 20s or more of the fight left: if number of targets = 1 and not Searing Totem is on the target: cast Searing Totem (+0.5%, pass 1)
   3. always rank 8 instead of rank 10: if mana ≥ (time left in the fight × 35): cast Lightning Bolt (+0.3%, pass 1)
   4. always rank 7 instead of rank 8: if mana ≥ (time left in the fight × 35): cast Lightning Bolt + threshold 35 -> 26.25: if mana ≥ (time left in the fight × 35): cast Lightning Bolt (+0.2%, pass 1)
-- **A fully buffed raid:** our tuned rotation (`raidsim/apl_opt.py`, 2026-09-28, 17 passes, the last 2026-11-17, 12 changes to the base rotation; third-seed check: elemental-ml-raid 764 -> 772 DPS (+1.1%), sim preset: Standard 763 -> 771 DPS (+1.0%), elemental-raid-dps 760 -> 759 DPS (-0.2%), opt-elemental-dps-raid-dps 763 -> 769 DPS (+0.8%), elemental-raid 744 -> 746 DPS (+0.3%)):
+- **A fully buffed raid:** our tuned rotation (`raidsim/apl_opt.py`, 2026-09-28, 18 passes, the last 2026-11-17, 13 changes to the base rotation; third-seed check: elemental-ml-raid 764 -> 772 DPS (+1.1%), sim preset: Standard 763 -> 771 DPS (+1.0%), elemental-raid-dps 760 -> 759 DPS (-0.2%), opt-elemental-dps-raid-dps 763 -> 769 DPS (+0.8%), elemental-raid 744 -> 746 DPS (+0.3%)):
   1. only with 10s or more of the fight left: if number of targets = 1 and not Searing Totem is on the target: cast Searing Totem (+0.5%, pass 1)
   2. always rank 2 instead of rank 4: cast Lightning Bolt (+0.4%, pass 1)
   3. threshold 100 -> 200: if (Clearcasting is up or number of targets ≥ 2 or mana ≥ (time left in the fight × 100)): cast Chain Lightning (+0.2%, pass 2)
@@ -101,6 +101,7 @@ Allocation adopted on 2026-09-26 from `cand-elemental-dps-r1`, the best build in
   10. threshold 1s -> 2s: if number of targets = 1 and time left on the totem ≤ 1s and time left in the fight ≥ 10s: cast Searing Totem (+0.2%, pass 11)
   11. threshold 200 -> 100: if (number of targets ≥ 2 or mana ≥ (time left in the fight × 200)): cast Chain Lightning (+1.0%, pass 13)
   12. threshold 100 -> 50: if (number of targets ≥ 2 or mana ≥ (time left in the fight × 100)): cast Chain Lightning (+2.2%, pass 13)
+  hand. drop the last line: cast Lightning Bolt rank 8 (10392), the out-of-mana fallback after the unconditional rank 10 (gain not re-measured, pass 18)
 
 Before the pull: at -2s: cast Lightning Bolt.
 

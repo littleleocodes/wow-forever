@@ -1,0 +1,185 @@
+# Player pages changed against origin/main (54779518), 2026-12-09
+
+- hunter/raid/marksmanship.md: pick: mm-lone-wolf-raid -> marksmanship-ml-raid
+- rogue/raid/hybrid-assassination-subtlety.md: pick: hybrid-assassination-subtlety-open-raid -> hybrid-assassination-subtlety-open-raid (talents or order)
+- warrior/leveling/arms.md: pick: arms-open-leveling -> arms-open-leveling (talents or order)
+- druid/pvp/hybrid-balance-restoration.md: new page
+- hunter/pvp/beast-survival.md: new page
+- paladin/pvp/shockadin.md: new page
+- priest/pvp/discipline-holy-healer.md: new page
+- priest/pvp/hybrid-discipline-shadow.md: new page
+- rogue/pvp/hybrid-assassination-subtlety.md: new page
+- shaman/pvp/elemental-enhancement.md: new page
+- warlock/pvp/affliction-demonology.md: new page
+- warlock/pvp/shadow-bolt-hybrid.md: new page
+- README.md: wording (and numbers)
+- druid/README.md: wording (and numbers)
+- druid/leveling/README.md: wording (and numbers)
+- druid/leveling/balance.md: wording (and numbers)
+- druid/leveling/feral-combat.md: wording (and numbers)
+- druid/leveling/restoration.md: wording (and numbers)
+- druid/pvp/README.md: wording (and numbers)
+- druid/pvp/balance.md: wording (and numbers)
+- druid/pvp/feral-combat.md: wording (and numbers)
+- druid/pvp/restoration.md: wording (and numbers)
+- druid/raid/balance.md: wording (and numbers)
+- druid/raid/restoration.md: wording (and numbers)
+- hunter/README.md: wording (and numbers)
+- hunter/leveling/README.md: wording (and numbers)
+- hunter/leveling/beast-marks-by-level.md: wording (and numbers)
+- hunter/leveling/beast-marks.md: wording (and numbers)
+- hunter/leveling/beast-mastery-by-level.md: wording (and numbers)
+- hunter/leveling/beast-mastery.md: wording (and numbers)
+- hunter/leveling/beast-survival.md: wording (and numbers)
+- hunter/leveling/marksmanship-by-level.md: wording (and numbers)
+- hunter/leveling/marksmanship.md: wording (and numbers)
+- hunter/leveling/survival.md: wording (and numbers)
+- hunter/pvp/README.md: wording (and numbers)
+- hunter/pvp/beast-mastery.md: wording (and numbers)
+- hunter/pvp/marksmanship.md: wording (and numbers)
+- hunter/pvp/survival.md: wording (and numbers)
+- hunter/raid/README.md: wording (and numbers)
+- hunter/raid/beast-marks.md: wording (and numbers)
+- hunter/raid/beast-mastery.md: wording (and numbers)
+- hunter/raid/beast-survival.md: wording (and numbers)
+- hunter/raid/survival.md: wording (and numbers)
+- mage/README.md: wording (and numbers)
+- mage/leveling/README.md: wording (and numbers)
+- mage/leveling/arcane-by-level.md: wording (and numbers)
+- mage/leveling/arcane-frost.md: wording (and numbers)
+- mage/leveling/arcane.md: wording (and numbers)
+- mage/leveling/fire.md: wording (and numbers)
+- mage/leveling/frost.md: wording (and numbers)
+- mage/leveling/frostfire.md: wording (and numbers)
+- mage/pvp/README.md: wording (and numbers)
+- mage/pvp/arcane.md: wording (and numbers)
+- mage/pvp/fire.md: wording (and numbers)
+- mage/pvp/frost.md: wording (and numbers)
+- paladin/README.md: wording (and numbers)
+- paladin/leveling/README.md: wording (and numbers)
+- paladin/leveling/holy.md: wording (and numbers)
+- paladin/leveling/prot-ret.md: wording (and numbers)
+- paladin/leveling/protection-by-level.md: wording (and numbers)
+- paladin/leveling/protection.md: wording (and numbers)
+- paladin/leveling/retribution.md: wording (and numbers)
+- paladin/leveling/shockadin.md: wording (and numbers)
+- paladin/pvp/README.md: wording (and numbers)
+- paladin/pvp/holy.md: wording (and numbers)
+- paladin/pvp/protection.md: wording (and numbers)
+- paladin/pvp/retribution.md: wording (and numbers)
+- paladin/raid/holy.md: wording (and numbers)
+- paladin/raid/prot-ret.md: wording (and numbers)
+- paladin/raid/protection.md: wording (and numbers)
+- paladin/raid/retribution.md: wording (and numbers)
+- priest/README.md: wording (and numbers)
+- priest/leveling/README.md: wording (and numbers)
+- priest/leveling/discipline-by-level.md: wording (and numbers)
+- priest/leveling/discipline.md: wording (and numbers)
+- priest/leveling/holy-by-level.md: wording (and numbers)
+- priest/leveling/holy.md: wording (and numbers)
+- priest/leveling/shadow-by-level.md: wording (and numbers)
+- priest/leveling/shadow.md: wording (and numbers)
+- priest/leveling/smite-by-level.md: wording (and numbers)
+- priest/leveling/smite.md: wording (and numbers)
+- priest/pvp/README.md: wording (and numbers)
+- priest/pvp/discipline.md: wording (and numbers)
+- priest/pvp/holy.md: wording (and numbers)
+- priest/pvp/shadow.md: wording (and numbers)
+- priest/raid/discipline.md: wording (and numbers)
+- priest/raid/holy.md: wording (and numbers)
+- rogue/README.md: wording (and numbers)
+- rogue/leveling/README.md: wording (and numbers)
+- rogue/leveling/assassination.md: wording (and numbers)
+- rogue/leveling/combat-by-level.md: wording (and numbers)
+- rogue/leveling/combat-subtlety-by-level.md: wording (and numbers)
+- rogue/leveling/combat-subtlety.md: wording (and numbers)
+- rogue/leveling/combat.md: wording (and numbers)
+- rogue/leveling/subtlety-by-level.md: wording (and numbers)
+- rogue/leveling/subtlety.md: wording (and numbers)
+- rogue/pvp/README.md: wording (and numbers)
+- rogue/pvp/assassination.md: wording (and numbers)
+- rogue/pvp/combat.md: wording (and numbers)
+- rogue/pvp/subtlety.md: wording (and numbers)
+- rogue/raid/README.md: wording (and numbers)
+- rogue/raid/assassination.md: wording (and numbers)
+- rogue/raid/combat.md: wording (and numbers)
+- rogue/raid/subtlety.md: wording (and numbers)
+- shaman/README.md: wording (and numbers)
+- shaman/leveling/README.md: wording (and numbers)
+- shaman/leveling/elemental-by-level.md: wording (and numbers)
+- shaman/leveling/elemental.md: wording (and numbers)
+- shaman/leveling/enhancement-by-level.md: wording (and numbers)
+- shaman/leveling/enhancement.md: wording (and numbers)
+- shaman/leveling/restoration-by-level.md: wording (and numbers)
+- shaman/leveling/restoration.md: wording (and numbers)
+- shaman/pvp/README.md: wording (and numbers)
+- shaman/pvp/elemental.md: wording (and numbers)
+- shaman/pvp/enhancement.md: wording (and numbers)
+- shaman/pvp/restoration.md: wording (and numbers)
+- shaman/raid/elemental-enhancement.md: wording (and numbers)
+- shaman/raid/elemental.md: wording (and numbers)
+- shaman/raid/enhancement.md: wording (and numbers)
+- shaman/raid/restoration.md: wording (and numbers)
+- tier-list.md: wording (and numbers)
+- warlock/README.md: wording (and numbers)
+- warlock/leveling/README.md: wording (and numbers)
+- warlock/leveling/affliction-demonology-by-level.md: wording (and numbers)
+- warlock/leveling/affliction-demonology.md: wording (and numbers)
+- warlock/leveling/affliction.md: wording (and numbers)
+- warlock/leveling/demonology-by-level.md: wording (and numbers)
+- warlock/leveling/demonology.md: wording (and numbers)
+- warlock/leveling/destruction-by-level.md: wording (and numbers)
+- warlock/leveling/destruction.md: wording (and numbers)
+- warlock/pvp/README.md: wording (and numbers)
+- warlock/pvp/affliction.md: wording (and numbers)
+- warlock/pvp/demonology.md: wording (and numbers)
+- warlock/pvp/destruction.md: wording (and numbers)
+- warlock/raid/README.md: wording (and numbers)
+- warlock/raid/affliction.md: wording (and numbers)
+- warlock/raid/demonology.md: wording (and numbers)
+- warlock/raid/destruction.md: wording (and numbers)
+- warlock/raid/shadow-bolt-hybrid.md: wording (and numbers)
+- warrior/README.md: wording (and numbers)
+- warrior/leveling/README.md: wording (and numbers)
+- warrior/leveling/arms-by-level.md: wording (and numbers)
+- warrior/leveling/fury-by-level.md: wording (and numbers)
+- warrior/leveling/fury.md: wording (and numbers)
+- warrior/leveling/protection-by-level.md: wording (and numbers)
+- warrior/leveling/protection.md: wording (and numbers)
+- warrior/pvp/README.md: wording (and numbers)
+- warrior/pvp/arms.md: wording (and numbers)
+- warrior/pvp/fury.md: wording (and numbers)
+- warrior/pvp/protection.md: wording (and numbers)
+- druid/leveling/balance-by-level.md: numbers only
+- druid/leveling/feral-combat-by-level.md: numbers only
+- druid/leveling/restoration-by-level.md: numbers only
+- druid/raid/README.md: numbers only
+- druid/raid/feral-combat.md: numbers only
+- hunter/leveling/beast-survival-by-level.md: numbers only
+- hunter/leveling/survival-by-level.md: numbers only
+- mage/leveling/arcane-frost-by-level.md: numbers only
+- mage/leveling/fire-by-level.md: numbers only
+- mage/leveling/frost-by-level.md: numbers only
+- paladin/leveling/holy-by-level.md: numbers only
+- paladin/leveling/prot-ret-by-level.md: numbers only
+- paladin/leveling/retribution-by-level.md: numbers only
+- paladin/leveling/shockadin-by-level.md: numbers only
+- paladin/raid/README.md: numbers only
+- paladin/raid/shockadin.md: numbers only
+- priest/raid/README.md: numbers only
+- priest/raid/shadow.md: numbers only
+- priest/raid/smite.md: numbers only
+- rogue/leveling/assassination-by-level.md: numbers only
+- rogue/raid/daggers-split.md: numbers only
+- shaman/raid/README.md: numbers only
+- warlock/leveling/affliction-by-level.md: numbers only
+- warrior/raid/README.md: numbers only
+- warrior/raid/arms.md: numbers only
+- warrior/raid/fury.md: numbers only
+- warrior/raid/protection.md: numbers only
+- mage/raid/README.md: footer or dates only
+- mage/raid/arcane-frost.md: footer or dates only
+- mage/raid/arcane.md: footer or dates only
+- mage/raid/fire.md: footer or dates only
+- mage/raid/frost.md: footer or dates only
+- mage/raid/frostfire.md: footer or dates only

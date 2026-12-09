@@ -145,7 +145,7 @@
     }
    },
    "leveling": {
-    "plan": "You level with your raid talents, Discipline first: the first Holy point comes at level 32. The fight is a Smite priest's: **Holy Fire** to open, **Shadow Word: Pain** and **Mind Blast** whenever they are ready, **Smite** in every gap and your wand for the last hit. In the fight lab a kill takes about 50 seconds level-weighted, 2.1 times the Shadow page's 24.",
+    "plan": "You level with your raid talents, Discipline first: the first Holy point comes at level 32. The fight is a Smite priest's: **Holy Fire** to open, **Shadow Word: Pain** and **Mind Blast** whenever they are ready, **Smite** in every gap and your wand for the last hit. In the fight lab a kill takes about 48 seconds level-weighted, 2.1 times the Shadow page's 23.",
     "why": [
      "**Holy Fire** (level 20) opens from range: a 3.4-second cast (this build takes one point of **Divine Fury**, 0.1 seconds off) that hits hard and burns for 10 seconds more. The fight lab casts it again once the burn has ended while the mob has more than 40% of its health, in melee only while your **Power Word: Shield** holds (damage would push the long cast back). **Inner Focus** (23) goes up as the pull starts, so the opening **Holy Fire** is free and its hit 25% more likely to crit.",
      "**Shadow Word: Pain** is instant and ticks for the whole fight; **Twin Disciplines** (10-14) adds 5% to it and your other instant spells.",
@@ -156,7 +156,7 @@
      "From 32 to 49 **Shadow Word: Death** finishes a mob below 20% of its health whenever it is ready: the tuned rules of 2026-11-22 force it there, 2.7% faster per kill over levels 20-60 in the fight lab, and leave it out from 50: pressed on to 60 it would keep **Smite** and **Holy Fire** under the signature rule's share at 60 (38% on the Holy page against 40%, 43% on the Smite page against half), though it would be faster at 50 and 55. It hurts you for 30% of your maximum health when the mob survives it."
     ],
     "caveats": [
-     "Most of your Holy points are for healing (**Improved Renew**, **Inspiration**, **Holy Binding**, **Improved Healing**, **Litany of Light**, **Spiritual Guidance**, **Spiritual Healing**), so this is a slow way to level: 50 seconds per kill level-weighted in the fight lab against 24 for Shadow.",
+     "Most of your Holy points are for healing (**Improved Renew**, **Inspiration**, **Holy Binding**, **Improved Healing**, **Litany of Light**, **Spiritual Guidance**, **Spiritual Healing**), so this is a slow way to level: 48 seconds per kill level-weighted in the fight lab against 23 for Shadow.",
      "The tuned rules never cast **Devouring Plague** or **Penance** (the gates that keep **Smite** and **Holy Fire** your main damage, the spec's rule). Until 2026-11-17 they also held **Mind Blast** below 30% mana; once you eat while you drink, that hold only cost time (about 2.5% per kill on the Smite build the list is tuned on), and **Smite** and **Holy Fire** still do 43% of the damage at 60 on this page's build (half on the Smite page's).",
      "**Holy Nova** (42) is for pulls of several mobs: the fight lab casts it only when two or more are in reach.",
      "After a fight, **Renew** heals you while you loot and walk on (below 85% health); you eat below 80% health (a tuned rule). Whenever you sit down to drink or eat, do both while the other bar is not full: it costs no extra time (the tuned rules of 2026-11-17)."

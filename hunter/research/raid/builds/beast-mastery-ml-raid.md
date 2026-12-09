@@ -7,7 +7,7 @@
 | **Build** | 31/20/0 (Beast Mastery / Marksmanship / Survival) |
 | **Role** | DPS — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -25,7 +25,7 @@ The Beast Mastery build the machine-learning talent search found in a full raid 
 | **Bestial Swiftness** | 1/1 | changed | Increases the movement speed of your pets by 30%. |
 | **Unleashed Fury** | 5/5 | changed | Increases the damage done by your pets and hawks by 15%. |
 | **Ferocity** | 5/5 | changed | Increases the critical strike chance of your pets and hawks by 10%. |
-| **Summon Hawk** | 1/1 | **NEW** | Command a hawk to dive-bomb your targeted enemy, dealing 32 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot. |
+| **Summon Hawk** | 1/1 | **NEW** | Command a hawk to dive-bomb your targeted enemy, dealing 24 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot. |
 | **Intimidation** | 1/1 | changed | Command your pet to Stun the target for 3 sec on its next successful attack, which also gains 100% increased critical strike chance. Generates high threat. |
 | **Bestial Discipline** | 2/2 | changed | Increases the Focus regeneration of your pets by 20% and allows 50% of your Mana regeneration to continue while casting. |
 | **Frenzy** | 5/5 | unchanged | Gives your pet a 100% chance to gain a 30% attack speed increase for 8 sec after dealing a critical strike. |
@@ -67,14 +67,16 @@ Before the pull: at -24s: groupReference; at -22s: cast Hunter's Mark; at -20s: 
 |---|---|---|
 | 1 | if time into the fight ≥ 5s: use every other cooldown when ready | as ready |
 | 2 | if not Hunter's Mark is on the target: cast Hunter's Mark | 0.7 |
-| 3 | if not Serpent Sting is on the target: cast Serpent Sting | 2.4 |
-| 4 | if “Use Summon Hawk” and “Use Arcane Shot” and the sequence is complete: reset sequence 'HHA' | as ready |
-| 5 | if “Use Summon Hawk” and “Use Arcane Shot”: sequence 'HHA': cast Summon Hawk; cast Summon Hawk; cast Arcane Shot | 13.2 |
-| 6 | if “Use Aimed Shot”: cast Aimed Shot | 4.0 |
-| 7 | if unitDistance ≠ “Shoot spot” and not (Arcane Shot is in range and (“Windup close” or “Just shot”)): move to “Shoot spot” yd | as ready |
-| 8 | if unitDistance ≠ “Shoot spot”: wait inputDelay | as ready |
+| 3 | if number of targets ≥ 5: channel Volley | as ready |
+| 4 | if not Serpent Sting is on the target: cast Serpent Sting | 2.4 |
+| 5 | if mana % > 50%: keep Serpent Sting on up to 3 targets (refresh under 0ms) | 2.4 |
+| 6 | if “Use Summon Hawk” and “Use Arcane Shot” and the sequence is complete: reset sequence 'HHA' | as ready |
+| 7 | if “Use Summon Hawk” and “Use Arcane Shot”: sequence 'HHA': cast Summon Hawk; cast Summon Hawk; cast Arcane Shot | 13.2 |
+| 8 | if “Use Aimed Shot”: cast Aimed Shot | 4.0 |
+| 9 | if unitDistance ≠ “Shoot spot” and not (Arcane Shot is in range and (“Windup close” or “Just shot”)): move to “Shoot spot” yd | as ready |
+| 10 | if unitDistance ≠ “Shoot spot”: wait inputDelay | as ready |
 
-Lines of the simulator's rotation these builds never cast: cast Summon Hawk, cast Arcane Shot, cast Multi-Shot (a switch this rotation keeps off).
+Lines of the simulator's rotation these builds never cast: cast Multi-Shot (its condition never held in these fights); cast Summon Hawk, cast Arcane Shot, cast Multi-Shot (a switch this rotation keeps off).
 
 Damage by ability:
 

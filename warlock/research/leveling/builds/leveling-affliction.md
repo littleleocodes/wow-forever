@@ -7,7 +7,7 @@
 | **Build** | 23/26/2 (Affliction / Demonology / Destruction) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 | **Based on** | Classic baseline `leveling-affliction-demo` |
 
 ## Summary
@@ -116,12 +116,12 @@ What this build casts per kill ([report](../fightlab/affliction-leveling.md), al
 
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
-| Wand | 7.7 | 11.3 | 14.1 | 14.9 | 13.1 | 27% |
-| Torment | 3.6 | 4.7 | 5.5 | 5.7 | 5.4 | 0% |
-| Corruption | 1.0 | 1.0 | 1.3 | 1.3 | 1.3 | 20% |
+| Wand | 7.7 | 11.3 | 13.9 | 14.6 | 12.9 | 27% |
+| Torment | 3.6 | 4.7 | 5.4 | 5.6 | 5.4 | 0% |
+| Corruption | 1.0 | 1.0 | 1.3 | 1.3 | 1.3 | 19% |
 | Bane of Agony | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 25% |
 | Siphon Life | 0.0 | 0.0 | 0.0 | 0.0 | 1.0 | 10% |
-| Immolate | 1.0 | 1.0 | 0.9 | 0.8 | 0.7 | 10% |
+| Immolate | 1.0 | 1.0 | 0.9 | 0.9 | 0.8 | 11% |
 
 ## Notes
 

@@ -1401,10 +1401,10 @@
       "content": "leveling",
       "tier": "draft",
       "spec": "Restoration",
-      "generated": "2026-11-23",
+      "generated": "2026-12-09",
       "derived": "leveling",
       "raid_path": "resto-raid-healer",
-      "summary": "Level with the talents of the Restoration raid build (resto-raid-healer) so you arrive at 60 ready to heal; the order is the fastest of three the fight lab raced (stats model's order: 35 s per kill over levels 20-60, the enhancement-dps rotation).",
+      "summary": "Level with the talents of the Restoration raid build (resto-raid-healer) so you arrive at 60 ready to heal; the order is the fastest of three the fight lab raced (stats model's order: 34 s per kill over levels 20-60, the enhancement-dps rotation).",
       "allocation": {
         "Elemental": [],
         "Enhancement": [
@@ -1457,7 +1457,7 @@
         {"talent": "Ancestral Healing", "why": "Armor on crit heals (8%/rank est. 24%). Healer lab (2026-09-26): removing it costs +2% healing capacity."}
       ],
       "flex": [],
-      "notes": ["2026-11-23 (raid_path_leveling.py, user decision): healer and tank specs level into their raid build. Orders raced (fight lab, seed 3, 3000 fights per level, level-weighted): stats model's order 35 s; own tree first 36 s; own tree last 36 s. First Restoration point at level 10.", "Fight-lab numbers are a model of the beta, not in-game measurements."],
+      "notes": ["2026-12-09 (raid_path_leveling.py, user decision): healer and tank specs level into their raid build. Orders raced (fight lab, seed 3, 3000 fights per level, level-weighted): stats model's order 34 s; own tree first 35 s; own tree last 34 s. First Restoration point at level 10.", "Fight-lab numbers are a model of the beta, not in-game measurements."],
       "open_questions": ["Check the Restoration leveling pace at launch; the raid build's talents may cost speed early."],
       "sources": ["https://warcraftforever.games/talents/shaman"]
     }

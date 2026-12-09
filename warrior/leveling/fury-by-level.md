@@ -149,7 +149,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Unbridled Wrath** (15-19) gives extra rage from your white swings, with both hands. Nothing new to press.
 - **Shield Bash** (12) and **Revenge** (14) need a shield or Defensive Stance. Skip them. **Tactical Mastery** (14) only matters when you change stance, and Fury never does.
 
-*Fight lab, seconds per kill: 19 at level 12, 21 at level 19. Presses per kill at level 12: Melee (off-hand) 4.8, Melee 2.7, Heroic Strike 2.2, Rend 1.2, Charge 1.0, Overpower 0.5, Bloodrage 0.3, Battle Shout 0.1.*
+*Fight lab, seconds per kill: 18 at level 12, 22 at level 19. Presses per kill at level 12: Melee (off-hand) 4.8, Melee 2.6, Heroic Strike 2.2, Rend 1.2, Charge 1.0, Overpower 0.5, Bloodrage 0.3, Battle Shout 0.1.*
 
 ## Levels 20-23: Victory Rush
 
@@ -174,7 +174,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Slam** (20) stays off your bar: this build never takes **Improved Slam**, and plain Slam stops your swings. **Cleave** (20) is for two or more mobs.
 - **Enrage** (20-24): more damage for 12 seconds after a mob hits you. Nothing to press. **Retaliation** (20, key 4) and **Intimidating Shout** (22, F) are for a pull that goes wrong.
 
-*Fight lab, seconds per kill: 20 at level 20. Presses per kill at level 20: Melee (off-hand) 5.4, Heroic Strike 2.7, Melee 2.7, Rend 1.2, Charge 1.0, Overpower 0.6, Victory Rush 0.4, Bloodrage 0.3, Battle Shout 0.1.*
+*Fight lab, seconds per kill: 20 at level 20. Presses per kill at level 20: Melee (off-hand) 5.5, Heroic Strike 2.8, Melee 2.7, Rend 1.2, Charge 1.0, Overpower 0.6, Victory Rush 0.5, Bloodrage 0.3, Battle Shout 0.1.*
 
 ## Levels 24-29: Execute
 
@@ -199,7 +199,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 - **Furious Precision** (25, 32-33) and **Dual Wield Specialization** (26-29, 31) are why Fury wants two weapons: the off hand hits more often, harder, and gives more rage. Nothing new to press.
 
-*Fight lab, seconds per kill: 20 at level 24, 22 at level 29. Presses per kill at level 24: Melee (off-hand) 5.4, Melee 3.7, Heroic Strike 1.7, Rend 1.2, Execute 1.0, Charge 1.0, Overpower 0.6, Victory Rush 0.5, Bloodrage 0.3, Battle Shout 0.1.*
+*Fight lab, seconds per kill: 20 at level 24, 23 at level 29. Presses per kill at level 24: Melee (off-hand) 5.3, Melee 3.7, Heroic Strike 1.7, Rend 1.2, Execute 1.0, Charge 1.0, Victory Rush 0.5, Overpower 0.5, Bloodrage 0.3, Battle Shout 0.1.*
 
 ## Levels 30-39: Death Wish
 
@@ -226,7 +226,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Berserker Stance** (30) opens **Berserker Rage** and **Intercept** (30), **Whirlwind** (36) and **Pummel** (38). This rotation stays in **Battle Stance**: the fight lab has not measured the swap.
 - **Blood Craze** (34, 38-39) heals you after a big hit, **Flurry** (35-37) swings faster after a critical strike. Nothing new to press.
 
-*Fight lab, seconds per kill: 22 at level 30, 26 at level 39. Presses per kill at level 30: Melee (off-hand) 6.0, Melee 3.6, Heroic Strike 2.5, Rend 1.2, Execute 1.1, Charge 1.0, Overpower 0.6, Victory Rush 0.6, Bloodrage 0.3, Battle Shout 0.1, Death Wish 0.1.*
+*Fight lab, seconds per kill: 23 at level 30, 26 at level 39. Presses per kill at level 30: Melee (off-hand) 6.1, Melee 3.6, Heroic Strike 2.5, Rend 1.2, Execute 1.1, Charge 1.0, Overpower 0.6, Victory Rush 0.6, Bloodrage 0.3, Battle Shout 0.1, Death Wish 0.1.*
 
 ## Levels 40-42: Bloodthirst
 
@@ -251,7 +251,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Gore Drinker** (41-42): your next 3 hits after **Bloodrage**, **Death Wish**, **Bloodthirst** or an **Enrage** each heal 0.5% of your health, 1% with both points.
 - Two or more mobs: **Thunder Clap** and **Cleave**.
 
-*Fight lab, seconds per kill: 24 at level 40. Presses per kill at level 40: Melee (off-hand) 7.1, Melee 6.1, Bloodthirst 2.1, Rend 1.2, Execute 1.0, Charge 1.0, Heroic Strike 1.0, Overpower 0.7, Victory Rush 0.6, Bloodrage 0.3, Battle Shout 0.1, Death Wish 0.1.*
+*Fight lab, seconds per kill: 24 at level 40. Presses per kill at level 40: Melee (off-hand) 7.1, Melee 6.0, Bloodthirst 2.1, Rend 1.2, Execute 1.0, Heroic Strike 1.0, Charge 1.0, Overpower 0.8, Victory Rush 0.6, Bloodrage 0.3, Battle Shout 0.1, Death Wish 0.1.*
 
 ## Levels 43-60: Reckless Swings, the finished rotation
 
@@ -280,7 +280,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - From 44 the points go to Arms: **Improved Rend**, **Improved Heroic Strike**, **Improved Charge**, **Deep Wounds** and **Improved Overpower** make the buttons you have better. Nothing new to press.
 - Two or more mobs: **Thunder Clap** and **Cleave**.
 
-*Fight lab, seconds per kill: 23 at level 43, 24 at level 50, 26 at level 60. Presses per kill at level 43: Melee (off-hand) 7.0, Melee 5.3, Bloodthirst 2.3, Heroic Strike 1.7, Rend 1.1, Reckless Swings 1.0, Execute 1.0, Charge 1.0, Overpower 0.8, Victory Rush 0.7, Bloodrage 0.3, Battle Shout 0.1, Death Wish 0.1.*
+*Fight lab, seconds per kill: 24 at level 43, 24 at level 50, 26 at level 60. Presses per kill at level 43: Melee (off-hand) 7.1, Melee 5.5, Bloodthirst 2.2, Heroic Strike 1.5, Rend 1.2, Execute 1.1, Charge 1.0, Reckless Swings 0.8, Overpower 0.8, Victory Rush 0.7, Bloodrage 0.3, Battle Shout 0.1, Death Wish 0.1.*
 
 ## Between fights
 
@@ -294,4 +294,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - Several mobs: **Thunder Clap** and **Cleave** in **Battle Stance**. **Whirlwind** needs **Berserker Stance**; the fight lab has not measured Fury fighting there.
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-04: the stages are hand-kept in `_reference/data/level-guides/warrior.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71139) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-09: the stages are hand-kept in `_reference/data/level-guides/warrior.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71309) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

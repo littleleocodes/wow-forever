@@ -161,7 +161,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Arcane Resilience** (10) adds a quarter of your Intellect to your armor, and **Arcane Concentration** (15-19) makes about one cast in ten free. Short of mana for the Missiles, click the **Frostbolt** on your side bar: the fight lab does that about once in five kills at 19 and almost never from 20.
 - **Arcane Explosion** (14) and **Flamestrike** (16) are for packs. One mob at a time never needs them.
 
-*Fight lab, seconds per kill: 22 at level 10, 30 at level 19. Presses per kill at level 10: Arcane Missiles 2.4, Fire Blast 0.5, Frost Nova 0.4, Wand 0.3, Frostbolt 0.1.*
+*Fight lab, seconds per kill: 22 at level 10, 29 at level 19. Presses per kill at level 10: Arcane Missiles 2.4, Fire Blast 0.5, Frost Nova 0.4, Wand 0.3, Frostbolt 0.1.*
 
 ## Levels 20-24: Arcane Blast stacks
 
@@ -190,7 +190,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Arcane Subtlety** (23-24) lowers the mob's resistance to all your spells by 15. **Counterspell** (24): a mob that starts casting stops standing back and walks to you.
 - **Evocation** (20) is for between fights, in place of a drink under 15% mana. **Blink** (20) and **Mana Shield** (20) are for a pull that goes wrong. **Blizzard** (20) is for packs.
 
-*Fight lab, seconds per kill: 29 at level 20. Presses per kill at level 20: Arcane Missiles 2.4, Arcane Blast 1.9, Frost Nova 0.6, Fire Blast 0.4, Wand 0.3, Frostbolt 0.1.*
+*Fight lab, seconds per kill: 29 at level 20. Presses per kill at level 20: Arcane Missiles 2.4, Arcane Blast 1.9, Frost Nova 0.6, Fire Blast 0.4, Wand 0.4, Frostbolt 0.1.*
 
 ## Levels 25-29: Arcane Wrath opens the pull
 
@@ -220,7 +220,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Cone of Cold** (26) only when the mob is on you, **Frost Nova** is down and the mob is below a fifth of its health (a tuned rule); step back after it. It comes up rarely.
 - **Arcane Meditation** (26-28) keeps half your mana regeneration going while you cast. **Improved Channeling** (29) gets its fifth point: a hit no longer pushes your Missiles back.
 
-*Fight lab, seconds per kill: 26 at level 25. Presses per kill at level 25: Arcane Blast 1.9, Arcane Missiles 1.6, Frost Nova 0.6, Arcane Wrath 0.6, Fire Blast 0.3, Counterspell 0.2, Wand 0.2, Frostbolt 0.1.*
+*Fight lab, seconds per kill: 25 at level 25. Presses per kill at level 25: Arcane Blast 1.9, Arcane Missiles 1.6, Frost Nova 0.6, Arcane Wrath 0.5, Fire Blast 0.3, Counterspell 0.2, Wand 0.2.*
 
 ## Levels 30-41: Presence of Mind on the pull
 
@@ -252,7 +252,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Arcane Impact** (31-33) adds 6% crit to your Arcane spells. **Arcane Mind** (34, 40-41) adds Intellect and bigger Arcane crits, **Arcane Instability** (35-37) damage and crit.
 - **Precision** (38-39), your first two Frost points, adds 4% hit. Frostfire Bolt (40) is not part of this list.
 
-*Fight lab, seconds per kill: 27 at level 30, 26 at level 40, 26 at level 41. Presses per kill at level 30: Arcane Missiles 1.9, Arcane Blast 1.8, Arcane Wrath 0.7, Frost Nova 0.7, Fire Blast 0.5, Counterspell 0.1, Wand 0.1.*
+*Fight lab, seconds per kill: 27 at level 30, 26 at level 40, 26 at level 41. Presses per kill at level 30: Arcane Missiles 1.9, Arcane Blast 1.8, Arcane Wrath 0.7, Frost Nova 0.7, Fire Blast 0.6, Counterspell 0.1.*
 
 ## Levels 42-52: Arcane Power on the pull
 
@@ -283,7 +283,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Arcane Power** (42) goes on Shift+1. The fight lab uses it at the pull, next to **Presence of Mind**, whenever it is ready and you have more than half your mana; in the open search of 2026-11-20 it is worth about 0.3 seconds a kill at 60.
 - **Arcane Mind** (43-44) gets its last two points. From 45 the points go to Frost: **Improved Frostbolt** (45-47, which this list never uses: it casts no **Frostbolt**), **Ice Shards** (48 and 51-52) and **Improved Frost Nova** (49-50: **Frost Nova** comes back 4 seconds sooner); with **Ice Shards**' third point at 52 the ten Frost points open the row of **Ice Lance** (53). Nothing new to press until 53.
 
-*Fight lab, seconds per kill: 26 at level 42, 26 at level 50, 26 at level 52. Presses per kill at level 42: Arcane Blast 1.9, Arcane Missiles 1.7, Arcane Wrath 0.7, Frost Nova 0.6, Fire Blast 0.5, Counterspell 0.1, Cone of Cold 0.1.*
+*Fight lab, seconds per kill: 26 at level 42, 25 at level 50, 26 at level 52. Presses per kill at level 42: Arcane Blast 1.9, Arcane Missiles 1.7, Arcane Wrath 0.7, Frost Nova 0.6, Fire Blast 0.5, Counterspell 0.1, Cone of Cold 0.1.*
 
 ## Levels 53-60: Ice Lance into the freeze
 
@@ -314,7 +314,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Ice Shards** gets its fourth point at 54 (your Frost crits hit harder), and **Frost Channeling** (55) makes your Frost spells 5% cheaper. **Frost Warding** (56) and **Frostbite** (57) are there to open **Shatter**'s row: **Frost Warding** improves **Frost Armor**, **Ice Armor** and **Frost Ward**, so in **Mage Armor** it does nothing for this list, and **Frostbite** freezes only through chill effects, which this list almost never casts.
 - **Shatter** (58-60): your spells crit more often on a frozen mob, 50% more with the third point at 60, so the **Ice Lance** into a **Frost Nova** crits far more often.
 
-*Fight lab, seconds per kill: 26 at level 53, 25 at level 60. Presses per kill at level 53: Arcane Blast 1.8, Arcane Missiles 1.7, Frost Nova 0.8, Ice Lance 0.8, Arcane Wrath 0.6, Fire Blast 0.2, Counterspell 0.2, Wand 0.1.*
+*Fight lab, seconds per kill: 26 at level 53, 24 at level 60. Presses per kill at level 53: Arcane Blast 1.8, Arcane Missiles 1.8, Frost Nova 0.8, Ice Lance 0.8, Arcane Wrath 0.6, Counterspell 0.2, Fire Blast 0.2, Wand 0.1.*
 
 ## Between fights
 
@@ -330,4 +330,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - Packs: **Frost Nova** when two or more reach you, then **Arcane Explosion** while they stand around you. For pulls of several mobs on purpose, **Ice Armor** is the armor: in the fight lab's pulls of four on the AoE Frost build, Mage Armor was 9-20% slower per kill.
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-04: the stages are hand-kept in `_reference/data/level-guides/mage.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71139) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-09: the stages are hand-kept in `_reference/data/level-guides/mage.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71309) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

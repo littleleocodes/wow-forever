@@ -7,7 +7,7 @@
 | **Build** | 9/30/12 (Balance / Feral Combat / Restoration) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 | **Based on** | Classic baseline `leveling-feral` |
 
 ## Summary
@@ -31,7 +31,7 @@ Allocation and order adopted on 2026-09-27 from `cand-cat-r4`, the fastest build
 | **Ferocity** | 5/5 | changed | Reduces the cost of your Maul, Primal Bite, Swipe, Claw, and Rake abilities by 5 Rage or Energy. |
 | **Furor** | 3/5 | changed | Gives you a 60% chance to gain 10 Rage when shapeshifting into Bear Form or Dire Bear Form. Shapeshifting into Cat Form restores 60% of the Energy you had when last in Cat Form, plus 6 Energy per second spent outside Bear Form or Dire Bear Form, up to 60 Energy. |
 | **Feral Swiftness** | 2/2 | **NEW** | Increases your movement speed while in Cat Form by 30%, and increases your chance to Dodge by 4%. |
-| **Thick Hide** | 3/3 | changed | While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 3 additional base Armor per level and another 2.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms. |
+| **Thick Hide** | 3/3 | changed | While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 3 additional base Armor per level and another 3.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms. |
 | **Savage Fury** | 2/2 | changed | Increases the damage caused by your Claw, Rake, Shred, Maul, and Swipe abilities by 10%. |
 | **Sharpened Claws** | 2/2 | changed | Increases your critical strike chance while in Bear Form, Dire Bear Form, or Cat Form by 6%. |
 | **Blood Frenzy** | 2/2 | changed | Gives you a 100% chance to gain an additional 5 Rage any time you get a critical strike while in Bear Form or Dire Bear Form. In addition, your non-periodic critical strikes from Cat Form abilities that generate Combo Points have a 100% chance to add an additional Combo Point. |
@@ -99,7 +99,7 @@ What this build casts per kill ([report](../fightlab/feral-cat-dps.md), all leve
 
 | Ability | L15 casts/kill | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|---|
-| Melee | 4.5 | 9.7 | 11.3 | 12.5 | 11.7 | 13.7 | 23% |
+| Melee | 4.4 | 9.7 | 11.3 | 12.5 | 11.7 | 13.7 | 23% |
 | Claw | 0.0 | 4.6 | 4.0 | 2.9 | 2.7 | 3.1 | 21% |
 | Rake | 0.0 | 0.0 | 1.4 | 1.4 | 1.3 | 1.5 | 13% |
 | Ferocious Bite | 0.0 | 0.0 | 0.9 | 1.0 | 1.0 | 1.0 | 20% |
@@ -107,7 +107,7 @@ What this build casts per kill ([report](../fightlab/feral-cat-dps.md), all leve
 | Rip | 0.0 | 1.0 | 0.0 | 0.1 | 0.1 | 0.1 | 4% |
 | Enrage | 0.5 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
 | Demoralizing Roar | 1.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
-| Maul | 4.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
+| Maul | 4.2 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
 | Bash | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
 
 ## Notes

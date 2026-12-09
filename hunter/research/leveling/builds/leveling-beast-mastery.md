@@ -7,7 +7,7 @@
 | **Build** | 20/31/0 (Beast Mastery / Marksmanship / Survival) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 | **Based on** | Classic baseline `leveling-beast-mastery` |
 
 ## Summary
@@ -27,7 +27,7 @@ Allocation and order adopted on 2026-09-26 from `cand-bm-r2`, the fastest build 
 | **Pathfinding** | 2/2 | moved | Increases the speed bonus of your Aspect of the Cheetah and Aspect of the Pack by 6%. |
 | **Unleashed Fury** | 5/5 | changed | Increases the damage done by your pets and hawks by 15%. |
 | **Ferocity** | 2/5 | changed | Increases the critical strike chance of your pets and hawks by 4%. |
-| **Summon Hawk** | 1/1 | **NEW** | Command a hawk to dive-bomb your targeted enemy, dealing 32 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot. |
+| **Summon Hawk** | 1/1 | **NEW** | Command a hawk to dive-bomb your targeted enemy, dealing 24 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot. |
 
 ### Marksmanship (31)
 
@@ -39,7 +39,7 @@ Allocation and order adopted on 2026-09-26 from `cand-bm-r2`, the fastest build 
 | **Efficiency** | 5/5 | changed | Reduces the Mana cost of your Shots, Stings, and melee abilities by 15%. |
 | **Improved Stings** | 3/3 | **NEW** | Increases the damage of your Serpent Sting ability by 20%, reduces the cooldown of your Viper Sting ability by 6 sec, and increases the duration of your Scorpid Sting ability by 45 sec. |
 | **Rapid Killing** | 2/2 | **NEW** | Reduces the cooldown on your Rapid Fire ability by 2 min. In addition, when you kill a non-trivial enemy or it dies while afflicted by your Serpent Sting, you gain Rapid Killing, increasing the damage of your next Shot ability within 20 sec by 20%. |
-| **Trueshot Aura** | 1/1 | changed | Increases the Ranged Attack Power of party or raid members within 45 yds by 20. |
+| **Trueshot Aura** | 1/1 | changed | Increases the Ranged Attack Power of party or raid members within 45 yds by 15. |
 | **Barrage** | 2/3 | changed | Increases the damage done by your Multi-Shot, Aimed Shot, and Volley abilities by 10%. |
 | **Rapid Recuperation** | 2/2 | **NEW** | Afflicting a target with Serpent Sting allows 50% of your Mana Regeneration to continue while casting for 15 sec, increased to 100% when Rapid Killing is consumed. |
 | **Scatter Shot** | 1/1 | moved | A short-range shot that deals 50% weapon damage and disorients the target for 4 sec. Any damage caused will remove the effect. Turns off your attack when used. |
@@ -112,17 +112,17 @@ What this build casts per kill ([report](../fightlab/bm-leveling.md), all leveli
 
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
-| Auto Shot | 3.0 | 4.7 | 5.8 | 6.3 | 6.6 | 34% |
-| Claw | 3.8 | 4.7 | 5.3 | 5.5 | 6.0 | 7% |
-| Growl | 1.3 | 1.8 | 2.3 | 2.5 | 2.7 | 0% |
+| Auto Shot | 3.1 | 4.8 | 6.0 | 6.5 | 6.8 | 34% |
+| Claw | 3.9 | 4.8 | 5.4 | 5.5 | 6.1 | 8% |
+| Growl | 1.3 | 1.9 | 2.4 | 2.5 | 2.8 | 0% |
 | Bite | 1.0 | 1.1 | 1.6 | 1.7 | 1.8 | 4% |
-| Aimed Shot | 1.0 | 1.0 | 1.0 | 1.0 | 1.1 | 13% |
+| Aimed Shot | 1.0 | 1.0 | 1.0 | 1.1 | 1.1 | 13% |
 | Serpent Sting | 1.0 | 1.0 | 1.0 | 1.1 | 1.1 | 21% |
 | Hunter's Mark | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 0% |
-| Feign Death | 0.0 | 0.2 | 0.4 | 0.4 | 0.5 | 0% |
-| Melee | 0.0 | 0.0 | 0.2 | 0.3 | 0.3 | 1% |
-| Wing Clip | 0.0 | 0.0 | 0.1 | 0.2 | 0.2 | 0% |
-| Raptor Strike | 0.0 | 0.0 | 0.1 | 0.2 | 0.2 | 1% |
+| Feign Death | 0.0 | 0.2 | 0.3 | 0.4 | 0.4 | 0% |
+| Melee | 0.0 | 0.0 | 0.1 | 0.2 | 0.3 | 1% |
+| Wing Clip | 0.0 | 0.0 | 0.1 | 0.1 | 0.2 | 0% |
+| Raptor Strike | 0.0 | 0.0 | 0.1 | 0.1 | 0.2 | 1% |
 | Mongoose Bite | 0.0 | 0.0 | 0.0 | 0.1 | 0.1 | 0% |
 
 ## Notes

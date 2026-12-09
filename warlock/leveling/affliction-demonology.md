@@ -20,7 +20,7 @@
 
 **In the fight**, top to bottom:
 
-1. With **Demonic Brand**: **Searing Pain** whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 30% of your mana.
+1. With **Demonic Brand**: **Searing Pain** whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 15% of your mana.
 2. **Bane of Agony** and **Siphon Life** on a mob above about a third of its health; **Corruption** only on a mob above 35% of its health; **Immolate** only above half your mana, and not on a mob below about a third of its health.
 3. Your wand is the filler: **Shadow Bolt** only above 80% mana, which the dots and brands rarely leave you.
 4. **Drain Life** whenever you drop below 60% health, and in place of the wand while you are below 85%; **Life Tap** in a fight only when you are short of mana and above 60% health.
@@ -35,7 +35,7 @@ The 27/24/0 split plays the Demonology list: the Voidwalker holds the mob, **Ban
 **Why it works**
 
 - Send the Voidwalker in first: its **Torment** holds the mob while you stand at range. **Suppression** (levels 36, 41-43 and 57) gives 5% hit and cuts your threat by 20%, so the Voidwalker keeps the mob. **Amplify Curse** (level 44) goes on whenever it is ready (3-minute cooldown): it makes that fight's **Bane of Agony** 50% stronger.
-- **Bane of Agony** and **Corruption** on every mob above about a third of its health (**Corruption** only above 35%, the tuned rule of 2026-11-06, about 1% faster per kill), **Siphon Life** from level 54. **Searing Pain** from 27 whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 30% of your mana. **Immolate** only while you have more than half your mana.
+- **Bane of Agony** and **Corruption** on every mob above about a third of its health (**Corruption** only above 35%, the tuned rule of 2026-11-06, about 1% faster per kill), **Siphon Life** from level 54. **Searing Pain** from 27 whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 15% of your mana. **Immolate** only while you have more than half your mana.
 - The wand is your filler: **Shadow Bolt** waits for 80% mana, which the dots leave you on some pulls before level 30 and almost never after, and the fight lab needs almost no drinking.
 - The Demonology points come first because the Voidwalker does much of the damage early: **Unholy Power** (10-14) adds 10% to its damage, **Demonic Energies** (15 and 19) heals it for 15% of your spell damage, **Improved Voidwalker** (16-18) makes its **Torment** and **Consume Shadows** 30% stronger, **Fel Vitality** (20 and 23-24) gives it 15% more health and mana (and you 15% more mana), **Demonic Embrace** (21-22 and 26) adds 9% to your Stamina, **Demonic Brand** (27-29) adds 65 to 68 damage to its next 6 attacks after each **Searing Pain**, **Soul Link** (30) moves 30% of your damage taken to it and adds 3% damage for both, and **Demonic Knowledge** (31-33) adds spell damage while it is out. Taken in this order the same 27/24 split levels 1.7% faster per kill than with the Affliction points first (the fight lab, levels 20-60, client 1.60.1.71139, 2026-12-04).
 - The Affliction points then make the dots hit harder: **Improved Life Tap** (34-35) adds 20% to each **Life Tap**, **Improved Corruption** (37-40 and 47) makes **Corruption** instant from 47, **Improved Bane of Agony** (45-46) adds 10% to the bane, **Pandemic** (48, 52 and 55) and **Malevolence** (49-51, 53 and 56) make your dots crit more often and harder, and **Shadow Mastery** (59-60) adds 4% to your Shadow damage.
@@ -94,7 +94,7 @@ A talent marked as a tier point does nothing in the fight lab's leveling fights;
 
 | Level | Seconds per kill (same-level mobs, eating and drinking included) | In good Forever gear |
 |---|---|---|
-| 20 | 26 | 21 |
+| 20 | 27 | 22 |
 | 30 | 32 | 25 |
 | 40 | 35 | 28 |
 | 50 | 36 | 29 |
@@ -104,11 +104,13 @@ A talent marked as a tier point does nothing in the fight lab's leveling fights;
 
 ## Other builds of this spec
 
-- [Affliction-Demonology (optimized)](../research/leveling/builds/opt-affliction-leveling-leveling-st.md) (27/24/0, 34 s per kill, level-weighted) — [open the talent tree](https://talentsforever.com/warlock/60/2550002013500112-00552232010000013--12)
+- [Affliction-Demonology (optimized)](../research/leveling/builds/opt-affliction-leveling-leveling-st.md) (27/24/0, 35 s per kill, level-weighted) — [open the talent tree](https://talentsforever.com/warlock/60/2550002013500112-00552232010000013--12)
 - [Affliction-Demonology (optimized, solo at 60)](../research/leveling/builds/opt-affliction-leveling-solo-60.md) (27/24/0, 35 s per kill, level-weighted) — [open the talent tree](https://talentsforever.com/warlock/60/2550002013500112-03450302010200013--12)
 - [Leveling — Affliction DoTs with a Voidwalker](../research/leveling/builds/leveling-affliction.md) (23/26/2, 35 s per kill, level-weighted) — [open the talent tree](https://talentsforever.com/warlock/60/23500020135011-20050302312110213-2-12)
-- [Affliction-Demonology (optimized, AoE pulls)](../research/leveling/builds/opt-affliction-leveling-leveling-aoe.md) (21/24/6, 35 s per kill, level-weighted) — [open the talent tree](https://talentsforever.com/warlock/60/05500020035001-00552031012010013-0051-12)
+- [Affliction-Demonology (optimized, AoE pulls)](../research/leveling/builds/opt-affliction-leveling-leveling-aoe.md) (21/24/6, 36 s per kill, level-weighted) — [open the talent tree](https://talentsforever.com/warlock/60/05500020035001-00552031012010013-0051-12)
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-04 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71139). Simulations, not in-game measurements. Between fights, your own health and mana regeneration keeps running while you eat and drink, as on Classic's servers; not yet checked against a Forever combat log. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309). Simulations, not in-game measurements. Between fights, your own health and mana regeneration keeps running while you eat and drink, as on Classic's servers; not yet checked against a Forever combat log. Do not hand-edit.*
+
+*The live client is 1.60.1.71346 (2026-12-09); the spell and talent text these pages quote is on 1.60.1.71309; an update follows.*
 

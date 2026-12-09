@@ -122,7 +122,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 **If the fight goes wrong:** Below half your health, while the mob has more than 30% of its own: **Evasion**. **Gouge** for a breather.
 
-*Fight lab, seconds per kill: 16 at level 8. Presses per kill at level 8: Melee 4.6, Melee (off-hand) 4.0, Sinister Strike 3.6, Eviscerate 0.5.*
+*Fight lab, seconds per kill: 16 at level 8. Presses per kill at level 8: Melee 4.6, Melee (off-hand) 4.0, Sinister Strike 3.5, Eviscerate 0.6.*
 
 ## Levels 10-13: Talents begin; Sprint and Sap
 
@@ -146,7 +146,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Kick** (12): the tuned rotation never interrupts. A caster that stands and casts walks to you when you close in, and the kill is faster without the detour.
 - **Setup** (12-14): a dodge can add a combo point. Nothing to press.
 
-*Fight lab, seconds per kill: 18 at level 10. Presses per kill at level 10: Melee 5.6, Melee (off-hand) 5.0, Sinister Strike 3.9, Eviscerate 0.6.*
+*Fight lab, seconds per kill: 17 at level 10. Presses per kill at level 10: Melee 5.5, Melee (off-hand) 4.9, Sinister Strike 3.9, Eviscerate 0.6.*
 
 ## Levels 14-17: Garrote from stealth
 
@@ -172,7 +172,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Dirty Deeds** (15-16) makes **Garrote** 10 energy cheaper a point and lets it go from the front.
 - **Expose Armor** (14) is never cast. **Master of Deception** (17) makes you harder to spot in **Stealth**; the fight lab does not model it.
 
-*Fight lab, seconds per kill: 19 at level 14. Presses per kill at level 14: Melee 5.9, Melee (off-hand) 5.4, Sinister Strike 2.8, Garrote 1.0, Eviscerate 0.7.*
+*Fight lab, seconds per kill: 19 at level 14. Presses per kill at level 14: Melee 5.6, Melee (off-hand) 5.2, Sinister Strike 2.7, Garrote 1.0, Eviscerate 0.7.*
 
 ## Levels 18-21: Ambush
 
@@ -202,7 +202,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Serrated Blades** (20-22): your attacks ignore part of the mob's armor.
 - Put **Instant Poison** on both weapons once you have it (20).
 
-*Fight lab, seconds per kill: 18 at level 18, 17 at level 20. Presses per kill at level 18: Melee 5.7, Melee (off-hand) 5.1, Sinister Strike 2.8, Ambush 0.9, Eviscerate 0.8, Garrote 0.1.*
+*Fight lab, seconds per kill: 19 at level 18, 18 at level 20. Presses per kill at level 18: Melee 5.6, Melee (off-hand) 5.1, Sinister Strike 2.9, Eviscerate 0.8, Ambush 0.7, Garrote 0.3.*
 
 ## Levels 22-23: Vanish, and Garrote rank 2
 
@@ -229,7 +229,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Vanish** (22) is the emergency exit: the mob loses you, and you walk away.
 - **Initiative** (23): your opener may add a second combo point.
 
-*Fight lab, seconds per kill: 18 at level 22. Presses per kill at level 22: Melee 5.8, Melee (off-hand) 5.3, Sinister Strike 3.1, Eviscerate 0.7, Ambush 0.7, Garrote 0.3.*
+*Fight lab, seconds per kill: 19 at level 22. Presses per kill at level 22: Melee 5.7, Melee (off-hand) 5.2, Sinister Strike 3.2, Garrote 0.7, Eviscerate 0.7, Ambush 0.3.*
 
 ## Level 24: Premeditation and Shank
 
@@ -257,7 +257,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Stealth** and **Premeditation** are off the global cooldown: Stealth, Premeditation, then the opener. Use the points within 20 seconds.
 - **Mind-numbing Poison** (24) is for casters in groups.
 
-*Fight lab, seconds per kill: 19 at level 24. Presses per kill at level 24: Melee 5.8, Melee (off-hand) 5.3, Sinister Strike 3.1, Shank 1.4, Eviscerate 1.0, Ambush 0.6, Garrote 0.4, Premeditation 0.1.*
+*Fight lab, seconds per kill: 19 at level 24. Presses per kill at level 24: Melee 5.7, Melee (off-hand) 5.3, Sinister Strike 3.2, Shank 1.2, Eviscerate 0.9, Garrote 0.8, Ambush 0.2, Premeditation 0.1.*
 
 ## Levels 25-29: Ghostly Strike
 
@@ -287,7 +287,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Cheap Shot** (26): the rotation opens with it only when neither **Ambush** nor **Garrote** can go, which the fight lab never saw.
 - **Opportunity** (28-29) makes **Garrote** and **Ambush** hit harder.
 
-*Fight lab, seconds per kill: 19 at level 25. Presses per kill at level 25: Melee 5.8, Melee (off-hand) 5.3, Sinister Strike 2.4, Shank 1.4, Eviscerate 1.0, Ghostly Strike 0.8, Garrote 0.6, Ambush 0.5, Premeditation 0.1.*
+*Fight lab, seconds per kill: 19 at level 25. Presses per kill at level 25: Melee 5.7, Melee (off-hand) 5.3, Sinister Strike 2.5, Shank 1.2, Eviscerate 1.0, Garrote 0.8, Ghostly Strike 0.8, Ambush 0.2, Premeditation 0.1.*
 
 ## Levels 30-34: Hemorrhage
 
@@ -320,7 +320,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Preparation** (31): when you need **Evasion** and it is on cooldown, Preparation resets it (and your other cooldowns). The fight lab never needed it.
 - The last point of **Improved Ambush** (33) adds crit to **Ambush**; **Dirty Tricks** (34) makes **Sap** and **Blind** cheaper. **Blind** (34) handles a second mob that joins mid-fight.
 
-*Fight lab, seconds per kill: 20 at level 30. Presses per kill at level 30: Melee 6.3, Melee (off-hand) 5.8, Hemorrhage 3.2, Shank 1.4, Eviscerate 1.3, Garrote 1.0, Ghostly Strike 0.8, Premeditation 0.1, Ambush 0.1.*
+*Fight lab, seconds per kill: 18 at level 30. Presses per kill at level 30: Melee 5.4, Melee (off-hand) 5.0, Hemorrhage 3.0, Eviscerate 1.2, Shank 1.1, Garrote 1.0, Ghostly Strike 0.7, Premeditation 0.1.*
 
 ## Levels 35-39: Boot Knife
 
@@ -345,7 +345,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Boot Knife** takes a point a level: a 20% chance a point, a sure 2 combo points at 39.
 - At 35 the fight lab opens with **Ambush** on about half the pulls. **Garrote** rank 4 (38) makes the bleed bigger again, and from 40 the fight lab opens with **Garrote** on every pull.
 
-*Fight lab, seconds per kill: 20 at level 35. Presses per kill at level 35: Melee 6.7, Melee (off-hand) 6.2, Hemorrhage 3.0, Shank 1.6, Eviscerate 1.4, Ghostly Strike 0.8, Garrote 0.6, Ambush 0.6, Premeditation 0.2.*
+*Fight lab, seconds per kill: 19 at level 35. Presses per kill at level 35: Melee 6.0, Melee (off-hand) 5.5, Hemorrhage 3.0, Shank 1.4, Eviscerate 1.3, Garrote 0.8, Ghostly Strike 0.8, Ambush 0.3, Premeditation 0.1.*
 
 ## Levels 40-60: Death Mark
 
@@ -376,7 +376,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Coup de Grace** (41-43) makes **Eviscerate** and **Death Mark** stronger. **Lightning Reflexes** (44-45) is dodge, and with **Setup** a dodge can be a combo point. **Precision** (46-48) is hit; **Efficient Strikes** (49-50) makes **Hemorrhage** cheaper.
 - **Deflection** (51-52) is 4% more parry and two tier points on the way to **Weapon Expertise** (57-58) and **Aggression** (59-60). **Lightning Reflexes** (53) takes its third point: more dodge. **Composure** (54-55) and **Flawless Execution** (56) make the opener and **Eviscerate** cheaper.
 
-*Fight lab, seconds per kill: 22 at level 40, 22 at level 50, 21 at level 60. Presses per kill at level 40: Melee 7.2, Melee (off-hand) 6.8, Hemorrhage 3.5, Shank 1.7, Garrote 1.1, Death Mark 1.0, Ghostly Strike 0.9, Eviscerate 0.7, Premeditation 0.2.*
+*Fight lab, seconds per kill: 20 at level 40, 20 at level 50, 19 at level 60. Presses per kill at level 40: Melee 6.2, Melee (off-hand) 5.9, Hemorrhage 3.6, Shank 1.4, Garrote 1.1, Death Mark 1.0, Ghostly Strike 0.8, Eviscerate 0.4, Premeditation 0.2.*
 
 ## Between fights
 
@@ -389,4 +389,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - The Combat-Subtlety split plays this same rotation with Combat's weapon talents and is faster in the fight lab; Combat with swords is the rogue's fastest leveling spec. Both have pages in this folder.
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-04: the stages are hand-kept in `_reference/data/level-guides/rogue.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71139) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-09: the stages are hand-kept in `_reference/data/level-guides/rogue.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71309) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

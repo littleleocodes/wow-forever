@@ -7,7 +7,7 @@
 | **Build** | 29/22/0 (Assassination / Combat / Subtlety) |
 | **Role** | DPS — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -42,10 +42,10 @@ Seal Fate daggers with Vigor and Lethality: an Assassination Backstab build. It 
 | **Deflection** | 1/3 | changed | Increases your Parry chance by 2%. |
 | **Precision** | 3/3 | changed | Improves your chance to hit by 3%. |
 | **Puncturing Wounds** | 3/3 | **NEW** | Increases the critical strike chance of your Backstab by 30% and your Mutilate by 15%, and gives Backstab a 45% chance to add an additional Combo Point. |
-| **Aggression** | 2/3 | changed | Increases the damage of your Sinister Strike and Eviscerate abilities by 10%. |
+| **Aggression** | 2/3 | changed | Increases the damage of your Sinister Strike and Eviscerate abilities by 20%. |
 | **Flawless Execution** | 1/1 | **NEW** | Reduces the Energy cost of your Eviscerate ability by 15. |
 | **Weapon Expertise** | 2/2 | changed | Reduces the chance for your attacks to be Dodged or Parried by 2%. |
-| **Dual Wield Specialization** | 2/2 | changed | Increases the damage done by your off-hand weapon by 50%. |
+| **Dual Wield Specialization** | 2/2 | changed | Increases the damage done by your off-hand weapon by 100%. |
 
 ### Subtlety (0)
 

@@ -130,7 +130,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - The tuned rules cast **Arcane Shot** only once the mob is below 35% of its health: cast earlier, it measured slower in the fight lab.
 - **Concussive Shot** (8) slows a mob that runs. Not in the rotation.
 
-*Fight lab, seconds per kill: 12 at level 6. Presses per kill at level 6: Claw 2.4, Auto Shot 2.2, Hunter's Mark 1.0, Growl 1.0, Serpent Sting 1.0, Arcane Shot 1.0, Bite 1.0.*
+*Fight lab, seconds per kill: 12 at level 6. Presses per kill at level 6: Claw 2.8, Auto Shot 2.3, Growl 1.0, Hunter's Mark 1.0, Serpent Sting 1.0, Bite 1.0, Arcane Shot 1.0.*
 
 ## Levels 10-11: The pet, Aspect of the Hawk, and talents begin
 
@@ -156,7 +156,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Lethal Attacks** (10-14): 5% more crit with every attack.
 - **Call Pet**, **Feed Pet** and **Revive Pet** (10) are between-fights buttons.
 
-*Fight lab, seconds per kill: 12 at level 10. Presses per kill at level 10: Claw 2.9, Auto Shot 2.3, Growl 1.0, Hunter's Mark 1.0, Serpent Sting 1.0, Bite 1.0, Arcane Shot 1.0.*
+*Fight lab, seconds per kill: 13 at level 10. Presses per kill at level 10: Claw 3.1, Auto Shot 2.4, Growl 1.0, Hunter's Mark 1.0, Serpent Sting 1.0, Bite 1.0, Arcane Shot 1.0.*
 
 ## Levels 12-19: Mend Pet and Wing Clip
 
@@ -184,7 +184,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Mongoose Bite** (16) lights up after you dodge: one more button for a mob on you.
 - **Scare Beast** (14) holds a second beast. **Multi-Shot** (18) is for packs: the tuned rules never cast it on one mob, because it shares **Aimed Shot**'s cooldown.
 
-*Fight lab, seconds per kill: 13 at level 12, 15 at level 19. Presses per kill at level 12: Claw 3.4, Auto Shot 2.5, Growl 1.1, Serpent Sting 1.0, Hunter's Mark 1.0, Arcane Shot 1.0, Bite 1.0.*
+*Fight lab, seconds per kill: 14 at level 12, 15 at level 19. Presses per kill at level 12: Claw 3.7, Auto Shot 2.7, Growl 1.1, Serpent Sting 1.0, Hunter's Mark 1.0, Arcane Shot 1.0, Bite 1.0.*
 
 ## Levels 20-25: Aimed Shot
 
@@ -214,7 +214,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Trueshot Aura** (25) is a buff you cast in Forever: keep it on, no key.
 - **Freezing Trap** (20): drop it before a pull that will bring two mobs. **Aspect of the Cheetah** (20) is for the road.
 
-*Fight lab, seconds per kill: 16 at level 20, 17 at level 25. Presses per kill at level 20: Claw 3.4, Auto Shot 2.4, Growl 1.1, Serpent Sting 1.0, Hunter's Mark 1.0, Bite 1.0, Aimed Shot 0.9, Arcane Shot 0.8.*
+*Fight lab, seconds per kill: 16 at level 20, 17 at level 25. Presses per kill at level 20: Claw 3.5, Auto Shot 2.5, Growl 1.1, Serpent Sting 1.0, Hunter's Mark 1.0, Bite 1.0, Aimed Shot 0.9, Arcane Shot 0.8.*
 
 ## Levels 26-29: Rapid Fire
 
@@ -243,7 +243,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - The fight lab casts **Rapid Fire** at the start of every fight it is ready for.
 - **Efficiency** (26-29, 31) makes your shots and stings 15% cheaper. **Frost Trap** (28) slows a pack.
 
-*Fight lab, seconds per kill: 18 at level 26. Presses per kill at level 26: Claw 3.5, Auto Shot 3.1, Growl 1.1, Serpent Sting 1.0, Hunter's Mark 1.0, Bite 1.0, Aimed Shot 1.0, Arcane Shot 0.9.*
+*Fight lab, seconds per kill: 18 at level 26. Presses per kill at level 26: Claw 3.6, Auto Shot 3.3, Growl 1.2, Serpent Sting 1.0, Hunter's Mark 1.0, Bite 1.0, Aimed Shot 1.0, Arcane Shot 0.9.*
 
 ## Levels 30-39: Feign Death
 
@@ -273,7 +273,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Rapid Recuperation** (30): after **Serpent Sting**, a quarter of your mana regeneration continues while casting for 15 seconds (half after you spend a **Rapid Killing**). **Barrage** (32-34): **Aimed Shot**, Multi-Shot and Volley do 15% more damage. **Ranged Weapon Specialization** (35-38): 4% more damage with your bow. **Improved Tracking** (39, its second point at 60): 1% more damage a point against the creature type you track.
 - **Explosive Trap** (34) is for packs.
 
-*Fight lab, seconds per kill: 18 at level 30, 22 at level 39. Presses per kill at level 30: Claw 3.9, Auto Shot 3.6, Growl 1.3, Serpent Sting 1.0, Hunter's Mark 1.0, Bite 1.0, Aimed Shot 1.0, Arcane Shot 1.0, Melee 0.1.*
+*Fight lab, seconds per kill: 18 at level 30, 22 at level 39. Presses per kill at level 30: Claw 3.9, Auto Shot 3.9, Growl 1.4, Serpent Sting 1.0, Hunter's Mark 1.0, Bite 1.0, Aimed Shot 1.0, Arcane Shot 1.0, Melee 0.1.*
 
 ## Levels 40-60: Nothing new to press
 
@@ -303,7 +303,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Focused Fire** (45-46), **Endurance Training** (47), **Unleashed Fury** (50-54) and **Ferocity** (55-59) go to the pet: more damage and crit, and health. The last point (60) is **Improved Tracking**'s second. **Improved Aspect of the Monkey** (48-49) holds the points the row needs: a ranged hunter has no use for the Monkey.
 - **Volley** (40) is a channel for packs, with **Multi-Shot**.
 
-*Fight lab, seconds per kill: 22 at level 40, 23 at level 50, 24 at level 60. Presses per kill at level 40: Auto Shot 4.8, Claw 4.7, Growl 1.9, Bite 1.2, Serpent Sting 1.0, Aimed Shot 1.0, Hunter's Mark 1.0, Arcane Shot 0.9, Melee 0.3, Feign Death 0.2.*
+*Fight lab, seconds per kill: 22 at level 40, 23 at level 50, 24 at level 60. Presses per kill at level 40: Auto Shot 5.1, Claw 4.9, Growl 2.1, Bite 1.3, Serpent Sting 1.0, Aimed Shot 1.0, Hunter's Mark 1.0, Arcane Shot 1.0, Melee 0.3, Feign Death 0.2, Raptor Strike 0.1.*
 
 ## Between fights
 
@@ -318,4 +318,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - Beast Mastery and Beast-Marks shoot with the same pet, give it more talents and never cast **Arcane Shot**: [Beast Mastery](beast-mastery-by-level.md), [Beast-Marks](beast-marks-by-level.md).
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-04: the stages are hand-kept in `_reference/data/level-guides/hunter.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71139) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-09: the stages are hand-kept in `_reference/data/level-guides/hunter.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71309) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

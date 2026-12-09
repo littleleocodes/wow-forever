@@ -7,7 +7,7 @@
 | **Build** | 27/2/22 (Assassination / Combat / Subtlety) |
 | **Role** | DPS — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -19,13 +19,13 @@ The Assassination/Subtlety hybrid (an Assassination/Subtlety hybrid) raid build 
 
 | Talent | Pts | vs Classic | Effect at this rank |
 |---|---|---|---|
+| **Improved Gouge** | 1/3 | changed | Increases the duration of your Gouge ability by 0.5 sec. |
 | **Malice** | 5/5 | changed | Increases your critical strike chance with all attacks and Poisons by 5%. |
 | **Ruthlessness** | 3/3 | unchanged | Gives your finishing moves a 60% chance to add a Combo Point to your target. |
 | **Improved Slice and Dice** | 3/3 | unchanged | Increases the duration of your Slice and Dice ability by 45%. |
 | **Vigor** | 1/2 | changed | Increases your maximum Energy by 5. |
 | **Blood Splatter** | 1/1 | **NEW** | Increases the duration of your Rupture ability by 6 sec and your Garrote ability by 9 sec. |
 | **Lethality** | 2/2 | changed | Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 20%. |
-| **Vile Poisons** | 1/5 | moved | Increases the damage dealt by your poisons by 4% and gives your poisons an additional 8% chance to resist dispel effects. |
 | **Improved Poisons** | 4/5 | changed | Increases the chance to apply Poisons to your target by 8%, and gives Poison applications a 40% chance to not consume a charge. |
 | **Relentless Strikes** | 5/5 | unchanged | Your finishing moves have a 20% chance per Combo Point to restore 25 Energy. |
 | **Venom** | 1/1 | **NEW** | Causes your Shank ability to increase your Poison damage by 30% and your chance to apply Poisons by 20% for 6 sec. |
@@ -51,7 +51,7 @@ The Assassination/Subtlety hybrid (an Assassination/Subtlety hybrid) raid build 
 | **Serrated Blades** | 3/3 | changed | Causes your attacks to ignore 9% of your target's Armor and increases the damage dealt by your Rupture ability by 30%. |
 | **Ghostly Strike** | 1/1 | changed | A strike that deals 125% (180% if a Dagger is equipped in your Main Hand) weapon damage, increases your chance to dodge by 15% for 7 sec, and causes your next Ambush or Garrote cast within 7 sec to not require Stealth. Awards 1 combo point. |
 | **Preparation** | 1/1 | unchanged | When activated, this ability immediately finishes the cooldown on your other Rogue abilities. |
-| **Hemorrhage** | 1/1 | changed | An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point. |
+| **Hemorrhage** | 1/1 | changed | An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point. |
 
 ## Core talents (priority order)
 
@@ -164,6 +164,7 @@ Damage by ability:
 - A phase-1 BiS set picked for this family (_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-bis.gear.json, item level 62.4): 795.9 DPS against 795.2 in the rotation's standard set: a lead for the gear sets (not applied).
 - Talents the simulator measures at 0 DPS in this build (tier fillers; the filler audit may move them): Setup, Camouflage, Improved Ambush.
 - Simulator numbers are the community's model of the beta (wowsims/forever 16e8542 (client 70790) with this project's patches), not in-game measurements.
+- 2026-12-08 (the December re-pin, stage C; the Delegator's answer 1b): Vile Poisons 1 moved to Improved Gouge 1 (a tier point for Relentless Strikes and Venom). At 9d41fb0 the 2026-12-04 rogue tuning grew Garrote and the poisons, which sit outside the core of the rule this hybrid is judged by (Subtlety's: melee, Hemorrhage, Ghostly Strike, Ambush, Eviscerate, Death Mark; the entry subtlety-raid is built for Subtlety, raid_signature.rule_specs since 2026-10-23), and the search's build read 58.8% against the 60% floor. Short check of five legal moves out of the poison talents (deep-runs/repin-1207/rogue-hybrid-check-1208.json, page setting, 10,000 fights, seeds 1 and 2): this one keeps 59.1% (the one-point tolerance) at 1060.9 / 1061.0 DPS against 1066.7 / 1066.8 for the failing build (-0.55%); the others pass at 1046.3 and below.
 
 ## Open questions (verify in the live game)
 

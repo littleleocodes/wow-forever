@@ -7,7 +7,7 @@
 | **Build** | 13/33/5 (Beast Mastery / Marksmanship / Survival) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -36,7 +36,7 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `mm-raid`
 | **Improved Stings** | 3/3 | **NEW** | Increases the damage of your Serpent Sting ability by 20%, reduces the cooldown of your Viper Sting ability by 6 sec, and increases the duration of your Scorpid Sting ability by 45 sec. |
 | **Rapid Killing** | 2/2 | **NEW** | Reduces the cooldown on your Rapid Fire ability by 2 min. In addition, when you kill a non-trivial enemy or it dies while afflicted by your Serpent Sting, you gain Rapid Killing, increasing the damage of your next Shot ability within 20 sec by 20%. |
 | **Mortal Shots** | 1/5 | changed | Increases the critical strike damage bonus on all ranged abilities by 6%. |
-| **Trueshot Aura** | 1/1 | changed | Increases the Ranged Attack Power of party or raid members within 45 yds by 20. |
+| **Trueshot Aura** | 1/1 | changed | Increases the Ranged Attack Power of party or raid members within 45 yds by 15. |
 | **Barrage** | 2/3 | changed | Increases the damage done by your Multi-Shot, Aimed Shot, and Volley abilities by 10%. |
 | **Rapid Recuperation** | 2/2 | **NEW** | Afflicting a target with Serpent Sting allows 50% of your Mana Regeneration to continue while casting for 15 sec, increased to 100% when Rapid Killing is consumed. |
 | **Scatter Shot** | 1/1 | moved | A short-range shot that deals 50% weapon damage and disorients the target for 4 sec. Any damage caused will remove the effect. Turns off your attack when used. |
@@ -98,18 +98,18 @@ What this build casts per kill ([report](../fightlab/mm-raid.md), all leveling b
 
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
-| Claw | 3.5 | 3.9 | 4.9 | 5.0 | 5.7 | 6% |
-| Auto Shot | 2.4 | 3.7 | 4.9 | 5.4 | 5.4 | 31% |
-| Growl | 1.1 | 1.3 | 2.0 | 2.1 | 2.5 | 0% |
-| Bite | 1.0 | 1.0 | 1.2 | 1.3 | 1.6 | 3% |
+| Claw | 3.5 | 4.1 | 5.0 | 5.1 | 5.8 | 6% |
+| Auto Shot | 2.5 | 3.9 | 5.2 | 5.7 | 5.6 | 31% |
+| Growl | 1.1 | 1.5 | 2.2 | 2.2 | 2.6 | 0% |
+| Bite | 1.0 | 1.0 | 1.3 | 1.4 | 1.6 | 3% |
 | Aimed Shot | 0.9 | 1.0 | 1.0 | 1.0 | 1.1 | 14% |
-| Serpent Sting | 1.0 | 1.1 | 1.1 | 1.0 | 1.0 | 19% |
+| Serpent Sting | 1.0 | 1.1 | 1.1 | 1.0 | 1.0 | 20% |
 | Hunter's Mark | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 0% |
-| Arcane Shot | 0.8 | 1.0 | 1.0 | 0.9 | 0.8 | 10% |
-| Melee | 0.0 | 0.1 | 0.2 | 0.4 | 0.6 | 3% |
+| Arcane Shot | 0.8 | 1.0 | 1.0 | 0.9 | 0.8 | 8% |
+| Melee | 0.0 | 0.2 | 0.2 | 0.3 | 0.6 | 3% |
 | Feign Death | 0.0 | 0.0 | 0.2 | 0.3 | 0.4 | 0% |
-| Raptor Strike | 0.0 | 0.0 | 0.0 | 0.1 | 0.3 | 1% |
-| Wing Clip | 0.0 | 0.0 | 0.0 | 0.1 | 0.2 | 0% |
+| Raptor Strike | 0.0 | 0.0 | 0.0 | 0.1 | 0.3 | 2% |
+| Wing Clip | 0.0 | 0.0 | 0.0 | 0.1 | 0.3 | 0% |
 | Mongoose Bite | 0.0 | 0.0 | 0.0 | 0.1 | 0.1 | 1% |
 
 ## Notes

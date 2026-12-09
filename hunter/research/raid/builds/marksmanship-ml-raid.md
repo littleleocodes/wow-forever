@@ -7,7 +7,7 @@
 | **Build** | 7/39/5 (Beast Mastery / Marksmanship / Survival) |
 | **Role** | DPS — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -32,7 +32,7 @@ The Marksmanship build the machine-learning talent search found in a full raid (
 | **Careful Aim** | 5/5 | **NEW** | Increases your Attack Power by 100% of your Intellect. |
 | **Rapid Killing** | 2/2 | **NEW** | Reduces the cooldown on your Rapid Fire ability by 2 min. In addition, when you kill a non-trivial enemy or it dies while afflicted by your Serpent Sting, you gain Rapid Killing, increasing the damage of your next Shot ability within 20 sec by 20%. |
 | **Improved Arcane Shot** | 5/5 | changed | Reduces the cooldown of your Arcane Shot by 1.5 sec. Does not affect the cooldown of abilities which share a cooldown with Arcane Shot. |
-| **Trueshot Aura** | 1/1 | changed | Increases the Ranged Attack Power of party or raid members within 45 yds by 20. |
+| **Trueshot Aura** | 1/1 | changed | Increases the Ranged Attack Power of party or raid members within 45 yds by 15. |
 | **Mortal Shots** | 5/5 | changed | Increases the critical strike damage bonus on all ranged abilities by 30%. |
 | **Rapid Recuperation** | 2/2 | **NEW** | Afflicting a target with Serpent Sting allows 50% of your Mana Regeneration to continue while casting for 15 sec, increased to 100% when Rapid Killing is consumed. |
 | **Barrage** | 3/3 | changed | Increases the damage done by your Multi-Shot, Aimed Shot, and Volley abilities by 15%. |
@@ -94,14 +94,16 @@ Before the pull: at -24s: groupReference; at -22s: cast Hunter's Mark; at -20s: 
 |---|---|---|
 | 1 | if time into the fight ≥ 5s: use every other cooldown when ready | as ready |
 | 2 | if not Hunter's Mark is on the target: cast Hunter's Mark | 0.7 |
-| 3 | if not Serpent Sting is on the target: cast Serpent Sting | 2.0 |
-| 4 | if “Use Arcane Shot” and not “Use Summon Hawk”: cast Arcane Shot | 8.2 |
-| 5 | if “Use Aimed Shot”: cast Aimed Shot | 2.9 |
-| 6 | if “Use Sniper Shot”: cast Sniper Shot | 1.7 |
-| 7 | if unitDistance ≠ “Shoot spot” and not (Arcane Shot is in range and (“Windup close” or “Just shot”)): move to “Shoot spot” yd | as ready |
-| 8 | if unitDistance ≠ “Shoot spot”: wait inputDelay | as ready |
+| 3 | if number of targets ≥ 4: channel Volley | as ready |
+| 4 | if not Serpent Sting is on the target: cast Serpent Sting | 2.0 |
+| 5 | keep Serpent Sting on up to 3 targets (refresh under 0ms) | 2.0 |
+| 6 | if “Use Arcane Shot” and not “Use Summon Hawk”: cast Arcane Shot | 8.2 |
+| 7 | if “Use Aimed Shot”: cast Aimed Shot | 2.9 |
+| 8 | if “Use Sniper Shot”: cast Sniper Shot | 1.7 |
+| 9 | if unitDistance ≠ “Shoot spot” and not (Arcane Shot is in range and (“Windup close” or “Just shot”)): move to “Shoot spot” yd | as ready |
+| 10 | if unitDistance ≠ “Shoot spot”: wait inputDelay | as ready |
 
-Lines of the simulator's rotation these builds never cast: reset sequence 'HHA', sequence 'HHA': cast Summon Hawk; cast Summon Hawk; cast Arcane Shot, cast Summon Hawk, cast Multi-Shot (a switch this rotation keeps off).
+Lines of the simulator's rotation these builds never cast: cast Multi-Shot (its condition never held in these fights); reset sequence 'HHA', sequence 'HHA': cast Summon Hawk; cast Summon Hawk; cast Arcane Shot, cast Summon Hawk, cast Multi-Shot (a switch this rotation keeps off).
 
 Damage by ability:
 

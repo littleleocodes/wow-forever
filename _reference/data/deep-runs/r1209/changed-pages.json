@@ -1,0 +1,734 @@
+[
+ {
+  "page": "hunter/raid/marksmanship.md",
+  "kind": "pick: mm-lone-wolf-raid -> marksmanship-ml-raid"
+ },
+ {
+  "page": "rogue/raid/hybrid-assassination-subtlety.md",
+  "kind": "pick: hybrid-assassination-subtlety-open-raid -> hybrid-assassination-subtlety-open-raid (talents or order)"
+ },
+ {
+  "page": "warrior/leveling/arms.md",
+  "kind": "pick: arms-open-leveling -> arms-open-leveling (talents or order)"
+ },
+ {
+  "page": "druid/pvp/hybrid-balance-restoration.md",
+  "kind": "new page"
+ },
+ {
+  "page": "hunter/pvp/beast-survival.md",
+  "kind": "new page"
+ },
+ {
+  "page": "paladin/pvp/shockadin.md",
+  "kind": "new page"
+ },
+ {
+  "page": "priest/pvp/discipline-holy-healer.md",
+  "kind": "new page"
+ },
+ {
+  "page": "priest/pvp/hybrid-discipline-shadow.md",
+  "kind": "new page"
+ },
+ {
+  "page": "rogue/pvp/hybrid-assassination-subtlety.md",
+  "kind": "new page"
+ },
+ {
+  "page": "shaman/pvp/elemental-enhancement.md",
+  "kind": "new page"
+ },
+ {
+  "page": "warlock/pvp/affliction-demonology.md",
+  "kind": "new page"
+ },
+ {
+  "page": "warlock/pvp/shadow-bolt-hybrid.md",
+  "kind": "new page"
+ },
+ {
+  "page": "README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "druid/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "druid/leveling/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "druid/leveling/balance.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "druid/leveling/feral-combat.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "druid/leveling/restoration.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "druid/pvp/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "druid/pvp/balance.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "druid/pvp/feral-combat.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "druid/pvp/restoration.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "druid/raid/balance.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "druid/raid/restoration.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/leveling/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/leveling/beast-marks-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/leveling/beast-marks.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/leveling/beast-mastery-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/leveling/beast-mastery.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/leveling/beast-survival.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/leveling/marksmanship-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/leveling/marksmanship.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/leveling/survival.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/pvp/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/pvp/beast-mastery.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/pvp/marksmanship.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/pvp/survival.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/raid/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/raid/beast-marks.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/raid/beast-mastery.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/raid/beast-survival.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "hunter/raid/survival.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "mage/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "mage/leveling/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "mage/leveling/arcane-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "mage/leveling/arcane-frost.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "mage/leveling/arcane.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "mage/leveling/fire.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "mage/leveling/frost.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "mage/leveling/frostfire.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "mage/pvp/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "mage/pvp/arcane.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "mage/pvp/fire.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "mage/pvp/frost.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/leveling/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/leveling/holy.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/leveling/prot-ret.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/leveling/protection-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/leveling/protection.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/leveling/retribution.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/leveling/shockadin.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/pvp/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/pvp/holy.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/pvp/protection.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/pvp/retribution.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/raid/holy.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/raid/prot-ret.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/raid/protection.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "paladin/raid/retribution.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/leveling/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/leveling/discipline-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/leveling/discipline.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/leveling/holy-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/leveling/holy.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/leveling/shadow-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/leveling/shadow.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/leveling/smite-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/leveling/smite.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/pvp/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/pvp/discipline.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/pvp/holy.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/pvp/shadow.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/raid/discipline.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "priest/raid/holy.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/leveling/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/leveling/assassination.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/leveling/combat-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/leveling/combat-subtlety-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/leveling/combat-subtlety.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/leveling/combat.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/leveling/subtlety-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/leveling/subtlety.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/pvp/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/pvp/assassination.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/pvp/combat.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/pvp/subtlety.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/raid/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/raid/assassination.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/raid/combat.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "rogue/raid/subtlety.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/leveling/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/leveling/elemental-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/leveling/elemental.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/leveling/enhancement-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/leveling/enhancement.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/leveling/restoration-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/leveling/restoration.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/pvp/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/pvp/elemental.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/pvp/enhancement.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/pvp/restoration.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/raid/elemental-enhancement.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/raid/elemental.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/raid/enhancement.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "shaman/raid/restoration.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "tier-list.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/leveling/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/leveling/affliction-demonology-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/leveling/affliction-demonology.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/leveling/affliction.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/leveling/demonology-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/leveling/demonology.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/leveling/destruction-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/leveling/destruction.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/pvp/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/pvp/affliction.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/pvp/demonology.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/pvp/destruction.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/raid/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/raid/affliction.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/raid/demonology.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/raid/destruction.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warlock/raid/shadow-bolt-hybrid.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warrior/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warrior/leveling/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warrior/leveling/arms-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warrior/leveling/fury-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warrior/leveling/fury.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warrior/leveling/protection-by-level.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warrior/leveling/protection.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warrior/pvp/README.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warrior/pvp/arms.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warrior/pvp/fury.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "warrior/pvp/protection.md",
+  "kind": "wording (and numbers)"
+ },
+ {
+  "page": "druid/leveling/balance-by-level.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "druid/leveling/feral-combat-by-level.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "druid/leveling/restoration-by-level.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "druid/raid/README.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "druid/raid/feral-combat.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "hunter/leveling/beast-survival-by-level.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "hunter/leveling/survival-by-level.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "mage/leveling/arcane-frost-by-level.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "mage/leveling/fire-by-level.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "mage/leveling/frost-by-level.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "paladin/leveling/holy-by-level.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "paladin/leveling/prot-ret-by-level.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "paladin/leveling/retribution-by-level.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "paladin/leveling/shockadin-by-level.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "paladin/raid/README.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "paladin/raid/shockadin.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "priest/raid/README.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "priest/raid/shadow.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "priest/raid/smite.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "rogue/leveling/assassination-by-level.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "rogue/raid/daggers-split.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "shaman/raid/README.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "warlock/leveling/affliction-by-level.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "warrior/raid/README.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "warrior/raid/arms.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "warrior/raid/fury.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "warrior/raid/protection.md",
+  "kind": "numbers only"
+ },
+ {
+  "page": "mage/raid/README.md",
+  "kind": "footer or dates only"
+ },
+ {
+  "page": "mage/raid/arcane-frost.md",
+  "kind": "footer or dates only"
+ },
+ {
+  "page": "mage/raid/arcane.md",
+  "kind": "footer or dates only"
+ },
+ {
+  "page": "mage/raid/fire.md",
+  "kind": "footer or dates only"
+ },
+ {
+  "page": "mage/raid/frost.md",
+  "kind": "footer or dates only"
+ },
+ {
+  "page": "mage/raid/frostfire.md",
+  "kind": "footer or dates only"
+ }
+]

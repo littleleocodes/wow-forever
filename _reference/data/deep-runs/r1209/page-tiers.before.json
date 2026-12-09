@@ -1,0 +1,1230 @@
+{
+ "rows": {
+  "druid|Feral Combat": {
+   "build": "feral-combat-open-raid",
+   "entry": "feral-cat-dps",
+   "tiers": {
+    "prebis": {
+     "dps": 1030.6,
+     "seed1": 1030.8224393088315,
+     "seed2": 1030.3867160180755,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-prebis.gear.json",
+     "content_sha": "36f7d7a1daeb8670",
+     "target": "Beast",
+     "source": "the page record (feral-cat-dps-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 925.87,
+     "seed1": 926.0250541939121,
+     "seed2": 925.7235065119935,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-dungeon.gear.json",
+     "content_sha": "9df7686227b33faa",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 1030.6,
+     "seed1": 1030.8224393088235,
+     "seed2": 1030.3867160180728,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-bis.gear.json",
+     "content_sha": "36f7d7a1daeb8670",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "hunter|Beast Mastery": {
+   "build": "beast-mastery-ml-raid",
+   "entry": "bm-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 1053.35,
+     "seed1": 1053.2407688323578,
+     "seed2": 1053.4495427664847,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-prebis.gear.json",
+     "content_sha": "98cc3392d82692be",
+     "target": "Beast",
+     "source": "the page record (bm-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 927.5,
+     "seed1": 927.4556846908846,
+     "seed2": 927.5467405689274,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-dungeon.gear.json",
+     "content_sha": "ed8150622d15d95f",
+     "target": "Undead",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 1060.37,
+     "seed1": 1060.3011296430068,
+     "seed2": 1060.444033348961,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-bis.gear.json",
+     "content_sha": "f5391690c71118c4",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "hunter|Hybrid Beast Mastery/Marksmanship": {
+   "build": "beast-marks-ml-raid",
+   "entry": "bm-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 1052.22,
+     "seed1": 1052.2909116563383,
+     "seed2": 1052.144893014658,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-prebis.gear.json",
+     "content_sha": "8404c31bf6fa39aa",
+     "target": "Beast",
+     "source": "the page record (bm-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 915.91,
+     "seed1": 915.6676510329568,
+     "seed2": 916.1469341743204,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-dungeon.gear.json",
+     "content_sha": "6222c5f84945882a",
+     "target": "Undead",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 1065.62,
+     "seed1": 1065.500826083139,
+     "seed2": 1065.7295688129304,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-bis.gear.json",
+     "content_sha": "fdd1470a53ec4806",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "hunter|Hybrid Beast Mastery/Survival": {
+   "build": "beast-survival-sv-melee-preset-raid",
+   "entry": "survival-pet-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 1034.83,
+     "seed1": 1035.003730349035,
+     "seed2": 1034.6574701374598,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-prebis.gear.json",
+     "content_sha": "d3a930510b3c1f62",
+     "target": "Beast",
+     "source": "the page record (survival-pet-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 950.48,
+     "seed1": 950.6468993459993,
+     "seed2": 950.3074840913733,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-dungeon.gear.json",
+     "content_sha": "ec39459c2b1bc33c",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 1034.83,
+     "seed1": 1035.0037303490358,
+     "seed2": 1034.6574701374575,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-bis.gear.json",
+     "content_sha": "d3a930510b3c1f62",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "hunter|Marksmanship": {
+   "build": "mm-lone-wolf-raid",
+   "entry": "mm-lonewolf-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 1093.06,
+     "seed1": 1092.8264153754114,
+     "seed2": 1093.2930954002115,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-prebis.gear.json",
+     "content_sha": "6cc31cbef28e2d16",
+     "target": "Beast",
+     "source": "the page record (mm-lonewolf-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 959.79,
+     "seed1": 959.7814135824674,
+     "seed2": 959.8067612428429,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-dungeon.gear.json",
+     "content_sha": "5938a96c540950b9",
+     "target": "Undead",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 1103.02,
+     "seed1": 1102.75374701486,
+     "seed2": 1103.2828179557528,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-bis.gear.json",
+     "content_sha": "2d00f5c64988c38e",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "hunter|Survival": {
+   "build": "survival-raptor-raid",
+   "entry": "survival-pet-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 1048.9,
+     "seed1": 1048.8741408096982,
+     "seed2": 1048.9283494100289,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis.gear.json",
+     "content_sha": "bc1b0754e72e3394",
+     "target": "Beast",
+     "source": "the page record (survival-pet-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 951.93,
+     "seed1": 951.9039778689337,
+     "seed2": 951.9568439784465,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-dungeon.gear.json",
+     "content_sha": "e35c1a35ee19291b",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 1048.9,
+     "seed1": 1048.8741408097035,
+     "seed2": 1048.928349410027,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-bis.gear.json",
+     "content_sha": "bc1b0754e72e3394",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "mage|Arcane": {
+   "build": "arcane-fire-raid",
+   "entry": "arcane-dps",
+   "tiers": {
+    "prebis": {
+     "dps": 920.51,
+     "seed1": 920.2854928566888,
+     "seed2": 920.7425025932387,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis.gear.json",
+     "content_sha": "eccfcdeee128009d",
+     "target": "Beast",
+     "source": "the page record (arcane-dps-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 789.84,
+     "seed1": 790.3108168242246,
+     "seed2": 789.359840400821,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-dungeon.gear.json",
+     "content_sha": "8a90817f388966bd",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 925.57,
+     "seed1": 925.8068008614782,
+     "seed2": 925.3260717595142,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-bis.gear.json",
+     "content_sha": "05e4dfd8fd0e9fb5",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "mage|Fire": {
+   "build": "fire-open-raid",
+   "entry": "fire-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 945.13,
+     "seed1": 945.0807593643285,
+     "seed2": 945.1865287230322,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json",
+     "content_sha": "9b0688c9c11de886",
+     "target": "Beast",
+     "source": "the page record (fire-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 814.33,
+     "seed1": 814.0087158832263,
+     "seed2": 814.6504811126779,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-dungeon.gear.json",
+     "content_sha": "3085721f26ee18c7",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 948.3,
+     "seed1": 948.4708320653134,
+     "seed2": 948.135929587844,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-bis.gear.json",
+     "content_sha": "0486d894b3e2ffe6",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "mage|Frost": {
+   "build": "frost-ml-raid",
+   "entry": "frost-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 853.61,
+     "seed1": 853.5697379781708,
+     "seed2": 853.6537472235893,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-prebis.gear.json",
+     "content_sha": "c95a9c5840e37ee5",
+     "target": "Beast",
+     "source": "the page record (frost-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 751.41,
+     "seed1": 751.7204715234936,
+     "seed2": 751.1020349731677,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-dungeon.gear.json",
+     "content_sha": "87c6865ce0ef4e59",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 857.58,
+     "seed1": 857.4513457654215,
+     "seed2": 857.7117632017713,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-bis.gear.json",
+     "content_sha": "951b08e3a3ca7c4c",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "mage|Hybrid Arcane/Frost": {
+   "build": "arcane-frost-open-raid",
+   "entry": "arcane-frost-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 761.82,
+     "seed1": 761.9060282814452,
+     "seed2": 761.7346085356635,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-prebis.gear.json",
+     "content_sha": "440ba67f28512fea",
+     "target": "Beast",
+     "source": "the page record (arcane-frost-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 645.45,
+     "seed1": 645.2546752757439,
+     "seed2": 645.636982768204,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-dungeon.gear.json",
+     "content_sha": "6d311c11308d84dc",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 765.01,
+     "seed1": 765.0224286084243,
+     "seed2": 765.0039631453324,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-bis.gear.json",
+     "content_sha": "1ffeab10c8605f31",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "mage|Hybrid Fire/Frost": {
+   "build": "frostfire-ffb-raid",
+   "entry": "frostfire-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 870.64,
+     "seed1": 870.676685436756,
+     "seed2": 870.6126423377315,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-prebis.gear.json",
+     "content_sha": "84a8b189fb7e11ab",
+     "target": "Beast",
+     "source": "the page record (frostfire-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 739.63,
+     "seed1": 739.9444588433812,
+     "seed2": 739.3090220405396,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-dungeon.gear.json",
+     "content_sha": "4c3cd45c98cabdd5",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 871.47,
+     "seed1": 871.3248232940681,
+     "seed2": 871.606527563082,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-bis.gear.json",
+     "content_sha": "e4c016f8b065e3b7",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "paladin|Hybrid Holy/Retribution": {
+   "build": "shockadin-holy-shock-raid",
+   "entry": "shockadin-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 914.42,
+     "seed1": 914.2881367811924,
+     "seed2": 914.5464305718097,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-prebis.gear.json",
+     "content_sha": "8a6fbc35431fc416",
+     "target": "Beast",
+     "source": "the page record (shockadin-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 800.71,
+     "seed1": 800.6738272753877,
+     "seed2": 800.7437855269425,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-dungeon.gear.json",
+     "content_sha": "8e33cc1ed0f57d3c",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 914.71,
+     "seed1": 914.6657239684068,
+     "seed2": 914.7558795786715,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-bis.gear.json",
+     "content_sha": "b2d81d91ff7151c3",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "paladin|Hybrid Protection/Retribution": {
+   "build": "prot-ret-ml-raid",
+   "entry": "ret-dps",
+   "tiers": {
+    "prebis": {
+     "dps": 803.37,
+     "seed1": 803.6126263350034,
+     "seed2": 803.1268679620129,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-prebis.gear.json",
+     "content_sha": "4d7fb96eb954bd1f",
+     "target": "Beast",
+     "source": "the page record (ret-dps-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 710.19,
+     "seed1": 709.9641715704022,
+     "seed2": 710.4092252875894,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-dungeon.gear.json",
+     "content_sha": "2b35045be9be7625",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 803.37,
+     "seed1": 803.612626335004,
+     "seed2": 803.1268679620111,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-bis.gear.json",
+     "content_sha": "4d7fb96eb954bd1f",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "paladin|Retribution": {
+   "build": "retribution-unsealed-wrath-raid",
+   "entry": "ret-dps",
+   "tiers": {
+    "prebis": {
+     "dps": 937.61,
+     "seed1": 938.2797512744745,
+     "seed2": 936.9406464729148,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-prebis.gear.json",
+     "content_sha": "3e70271203e5039b",
+     "target": "Beast",
+     "source": "the page record (ret-dps-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 812.1,
+     "seed1": 811.9290609263704,
+     "seed2": 812.2689383685522,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-dungeon.gear.json",
+     "content_sha": "4e035c3a4ba79dd7",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 937.61,
+     "seed1": 938.2797512744784,
+     "seed2": 936.9406464729154,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-bis.gear.json",
+     "content_sha": "3e70271203e5039b",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "priest|Hybrid Discipline/Holy": {
+   "build": "smite-open-raid",
+   "entry": "smite-dps",
+   "tiers": {
+    "prebis": {
+     "dps": 668.33,
+     "seed1": 668.1766459479996,
+     "seed2": 668.4858171184372,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis.gear.json",
+     "content_sha": "53312b3f6c8c7c19",
+     "target": "Beast",
+     "source": "the page record (smite-dps-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 581.05,
+     "seed1": 581.0262350004534,
+     "seed2": 581.0754698614113,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-dungeon.gear.json",
+     "content_sha": "6af86eb6622b7b57",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 670.62,
+     "seed1": 670.4551757622104,
+     "seed2": 670.783014267342,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-bis.gear.json",
+     "content_sha": "0d6b974b99180f57",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "priest|Shadow": {
+   "build": "shadow-ml-raid",
+   "entry": "shadow-dps",
+   "tiers": {
+    "prebis": {
+     "dps": 832.35,
+     "seed1": 832.0973658032902,
+     "seed2": 832.6062295726277,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-prebis.gear.json",
+     "content_sha": "c3d91573d961a142",
+     "target": "Beast",
+     "source": "the page record (shadow-dps-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 747.08,
+     "seed1": 746.8706597280309,
+     "seed2": 747.2980405720563,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-dungeon.gear.json",
+     "content_sha": "0a9609d7e6238140",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 833.84,
+     "seed1": 833.5007442752593,
+     "seed2": 834.1810729078804,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-bis.gear.json",
+     "content_sha": "b8ced387b5ddc42a",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "rogue|Assassination": {
+   "build": "assassination-open-raid",
+   "entry": "assassination-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 917.07,
+     "seed1": 917.0119172157886,
+     "seed2": 917.1273319573033,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-assassination-prebis.gear.json",
+     "content_sha": "7e438d12ea8c54ca",
+     "target": "Beast",
+     "source": "the page record (assassination-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 806.39,
+     "seed1": 806.4205562347486,
+     "seed2": 806.3583443001603,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-assassination-dungeon.gear.json",
+     "content_sha": "86248b023c86732f",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 919.97,
+     "seed1": 919.7166031324031,
+     "seed2": 920.2260689991159,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-assassination-bis.gear.json",
+     "content_sha": "00a2e69312257fd0",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "rogue|Combat": {
+   "build": "combat-venom-preset-raid",
+   "entry": "combat-swords-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 907.89,
+     "seed1": 907.4913039682532,
+     "seed2": 908.2928005615121,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-prebis.gear.json",
+     "content_sha": "be89e59cd67ea69d",
+     "target": "Beast",
+     "source": "the page record (combat-swords-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 818.95,
+     "seed1": 818.9964491880252,
+     "seed2": 818.9119114066795,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-dungeon.gear.json",
+     "content_sha": "b3b80972c2525c49",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 907.89,
+     "seed1": 907.4913039682535,
+     "seed2": 908.2928005615149,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-bis.gear.json",
+     "content_sha": "be89e59cd67ea69d",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "rogue|Hybrid Assassination/Combat": {
+   "build": "daggers-split-open-raid",
+   "entry": "combat-daggers-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 887.07,
+     "seed1": 887.3222037470858,
+     "seed2": 886.8258735597233,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-combat-prebis.gear.json",
+     "content_sha": "a473d0b4b43f9e62",
+     "target": "Beast",
+     "source": "the page record (combat-daggers-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 796.49,
+     "seed1": 795.9954278983744,
+     "seed2": 796.9749083088232,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-combat-dungeon.gear.json",
+     "content_sha": "a14ab0f4ebf30d5b",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 889.4,
+     "seed1": 889.5335635495682,
+     "seed2": 889.2608200481477,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-combat-bis.gear.json",
+     "content_sha": "03178b9d5d4d4fe8",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "rogue|Hybrid Assassination/Subtlety": {
+   "build": "hybrid-assassination-subtlety-open-raid",
+   "entry": "subtlety-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 893.61,
+     "seed1": 893.5446480747089,
+     "seed2": 893.6849788792331,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-prebis.gear.json",
+     "content_sha": "93495d9c8fe19de5",
+     "target": "Beast",
+     "source": "the page record (subtlety-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 814.28,
+     "seed1": 814.2298503745204,
+     "seed2": 814.3363330656003,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-dungeon.gear.json",
+     "content_sha": "4fb49b07fd5617f9",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 899.82,
+     "seed1": 900.1362067833621,
+     "seed2": 899.5123063700131,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-bis.gear.json",
+     "content_sha": "ac62f2330218cf7f",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "rogue|Subtlety": {
+   "build": "subtlety-ml-raid",
+   "entry": "subtlety-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 898.67,
+     "seed1": 898.280924595212,
+     "seed2": 899.0659802088128,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-subtlety-prebis.gear.json",
+     "content_sha": "e444bb7e9bdd5ccb",
+     "target": "Beast",
+     "source": "the page record (subtlety-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 813.99,
+     "seed1": 814.1482989416428,
+     "seed2": 813.8231578335303,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-subtlety-dungeon.gear.json",
+     "content_sha": "d4f6cdde59335c6f",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 899.51,
+     "seed1": 899.4910961826658,
+     "seed2": 899.5333089909445,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-subtlety-bis.gear.json",
+     "content_sha": "782caa6d8c0eb6d6",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "shaman|Elemental": {
+   "build": "opt-elemental-dps-raid-dps",
+   "entry": "elemental-dps",
+   "tiers": {
+    "prebis": {
+     "dps": 857.58,
+     "seed1": 857.6898494573841,
+     "seed2": 857.4617101792512,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis.gear.json",
+     "content_sha": "1dcc5333e4bdaacc",
+     "target": "Beast",
+     "source": "the page record (elemental-dps-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 730.8,
+     "seed1": 730.4992472800097,
+     "seed2": 731.0943816309813,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-dungeon.gear.json",
+     "content_sha": "73314665eabff759",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 857.58,
+     "seed1": 857.6898494573886,
+     "seed2": 857.4617101792519,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-bis.gear.json",
+     "content_sha": "1dcc5333e4bdaacc",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "shaman|Enhancement": {
+   "build": "enhancement-open-raid",
+   "entry": "enhancement-dps",
+   "tiers": {
+    "prebis": {
+     "dps": 945.46,
+     "seed1": 944.41598409073,
+     "seed2": 946.5085604386716,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-enhancement-prebis.gear.json",
+     "content_sha": "6909501729a03147",
+     "target": "Beast",
+     "source": "the page record (enhancement-dps-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 855.53,
+     "seed1": 855.4995154510037,
+     "seed2": 855.5635974464208,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-enhancement-dungeon.gear.json",
+     "content_sha": "b52a7463fa58d9cb",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 943.47,
+     "seed1": 944.2877852047744,
+     "seed2": 942.6484492598682,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-enhancement-bis.gear.json",
+     "content_sha": "6bac82ab1a5d6a6c",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "shaman|Hybrid Elemental/Enhancement": {
+   "build": "elemental-enhancement-ml-raid",
+   "entry": "enhancement-dps",
+   "tiers": {
+    "prebis": {
+     "dps": 926.77,
+     "seed1": 926.5373198876918,
+     "seed2": 927.0071986681694,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-hybrid-elemental-enhancement-prebis.gear.json",
+     "content_sha": "050ade5386df11db",
+     "target": "Beast",
+     "source": "the page record (enhancement-dps-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 838.37,
+     "seed1": 838.0963418520095,
+     "seed2": 838.6427774606634,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-hybrid-elemental-enhancement-dungeon.gear.json",
+     "content_sha": "e4f3bdce372d537a",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 920.84,
+     "seed1": 920.2148639813092,
+     "seed2": 921.4661079376051,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-hybrid-elemental-enhancement-bis.gear.json",
+     "content_sha": "9c8f77cb95a88a78",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "warlock|Affliction": {
+   "build": "affliction-wrack-raid",
+   "entry": "affliction-wrack-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 987.12,
+     "seed1": 986.7032835306777,
+     "seed2": 987.5311997416675,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-prebis.gear.json",
+     "content_sha": "7287d1915c56d692",
+     "target": "Beast",
+     "source": "the page record (affliction-wrack-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 850.16,
+     "seed1": 849.8710798759237,
+     "seed2": 850.4393628221442,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-dungeon.gear.json",
+     "content_sha": "4d952849b30584ce",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 992.4,
+     "seed1": 992.10863679333,
+     "seed2": 992.6981849349435,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-bis.gear.json",
+     "content_sha": "6b618fb693ad97c5",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "warlock|Demonology": {
+   "build": "demonology-ml-raid",
+   "entry": "demonology-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 986.53,
+     "seed1": 985.7058986838954,
+     "seed2": 987.3539755387817,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-demonology-prebis.gear.json",
+     "content_sha": "4f6c10c5b8e63eff",
+     "target": "Beast",
+     "source": "the page record (demonology-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 867.24,
+     "seed1": 867.2522455711855,
+     "seed2": 867.2320040993592,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-demonology-dungeon.gear.json",
+     "content_sha": "c9628bc8af440712",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 991.89,
+     "seed1": 991.8225253255578,
+     "seed2": 991.9503883627618,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-demonology-bis.gear.json",
+     "content_sha": "134b58cf778dfc60",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "warlock|Destruction": {
+   "build": "destruction-succubus-raid",
+   "entry": "destro-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 941.16,
+     "seed1": 940.8403672167634,
+     "seed2": 941.4748064030183,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-prebis.gear.json",
+     "content_sha": "bdcdd17aca2bc194",
+     "target": "Beast",
+     "source": "the page record (destro-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 830.04,
+     "seed1": 829.608592103788,
+     "seed2": 830.4775221481179,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-dungeon.gear.json",
+     "content_sha": "b6d31abf93887ad1",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 947.37,
+     "seed1": 947.539869931959,
+     "seed2": 947.1937306417125,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-bis.gear.json",
+     "content_sha": "ae9760fe4397bcb4",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "warlock|Hybrid Affliction/Destruction": {
+   "build": "opt-affliction-raid-raid-dps",
+   "entry": "affliction-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 864.06,
+     "seed1": 863.614373789606,
+     "seed2": 864.5098307805933,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-prebis.gear.json",
+     "content_sha": "0cbc788677dcf932",
+     "target": "Beast",
+     "source": "the page record (affliction-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 748.25,
+     "seed1": 747.8981767847188,
+     "seed2": 748.6011808358032,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-dungeon.gear.json",
+     "content_sha": "d151825814a4b1e1",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 869.68,
+     "seed1": 869.6961218444957,
+     "seed2": 869.6646313004047,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-bis.gear.json",
+     "content_sha": "11d79b471e0a5fb4",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "warrior|Arms": {
+   "build": "arms-battle-raid",
+   "entry": "arms-battle-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 941.87,
+     "seed1": 942.1047481974277,
+     "seed2": 941.6271996971524,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis.gear.json",
+     "content_sha": "8a6674394010726f",
+     "target": "Beast",
+     "source": "the page record (arms-battle-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 793.74,
+     "seed1": 794.2548366799159,
+     "seed2": 793.2190210308653,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-dungeon.gear.json",
+     "content_sha": "6ff26ae8d16e7636",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 947.33,
+     "seed1": 947.6308308024736,
+     "seed2": 947.03462183007,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-bis.gear.json",
+     "content_sha": "cb559ba8fd87f8f0",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "warrior|Fury": {
+   "build": "fury-dual-wield-open-raid",
+   "entry": "fury-dw-raid",
+   "tiers": {
+    "prebis": {
+     "dps": 993.27,
+     "seed1": 993.4737313053959,
+     "seed2": 993.0745533236818,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-prebis.gear.json",
+     "content_sha": "769c942ccf39aa14",
+     "target": "Beast",
+     "source": "the page record (fury-dw-raid-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 824.24,
+     "seed1": 824.2700848534865,
+     "seed2": 824.2009870922678,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-dungeon.gear.json",
+     "content_sha": "5cb6b7eec5670d62",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 999.47,
+     "seed1": 999.1317057322321,
+     "seed2": 999.8081143543304,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-bis.gear.json",
+     "content_sha": "2b349281bdb8daee",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "druid|Feral Combat (tank)": {
+   "build": "feral-combat-bear-preset-tank",
+   "entry": "feral-bear-tank",
+   "tank": true,
+   "tiers": {
+    "prebis": {
+     "value": 1.93436,
+     "seed1": {
+      "threat": 3292.6468913019344,
+      "dtps": 428.1727269699173,
+      "value": 1.9334879923314998,
+      "value_old_ref": 1.950226305805599
+     },
+     "seed2": {
+      "threat": 3294.603365294078,
+      "dtps": 427.3808874760885,
+      "value": 1.9352292788310157,
+      "value_old_ref": 1.9519772926234131
+     },
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
+     "content_sha": "ed8eb51ad1fde6ae",
+     "target": "Beast",
+     "reference": "feral-bear-tank",
+     "source": "the page record (feral-bear-tank-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "value": 1.76553,
+     "seed1": {
+      "threat": 2944.9023926635577,
+      "dtps": 440.64401616806515,
+      "value": 1.7656777562865893
+     },
+     "seed2": {
+      "threat": 2944.631415750655,
+      "dtps": 440.8158185483143,
+      "value": 1.76537911378605
+     },
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-dungeon.gear.json",
+     "content_sha": "c9fe53ce364c5f50",
+     "target": "Beast",
+     "reference": "feral-bear-tank",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "value": 1.90764,
+     "seed1": {
+      "threat": 3201.2074062824468,
+      "dtps": 415.0952987344579,
+      "value": 1.9076946668222392
+     },
+     "seed2": {
+      "threat": 3201.748299217958,
+      "dtps": 415.3906364594213,
+      "value": 1.9075897541108529
+     },
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-bis.gear.json",
+     "content_sha": "97b1a590be591578",
+     "target": "Beast",
+     "reference": "feral-bear-tank",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "paladin|Protection (tank)": {
+   "build": "prot-tank",
+   "entry": "prot-tank",
+   "tank": true,
+   "tiers": {
+    "prebis": {
+     "value": 1.00013,
+     "seed1": {
+      "threat": 1182.4123358517056,
+      "dtps": 197.86118471422344,
+      "value": 1.0001659026600414,
+      "value_old_ref": 0.9930614807456339
+     },
+     "seed2": {
+      "threat": 1182.7971663049136,
+      "dtps": 197.95615957447163,
+      "value": 1.0000885767789396,
+      "value_old_ref": 0.9929875604047825
+     },
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-prebis.gear.json",
+     "content_sha": "5d63551120306468",
+     "target": "Beast",
+     "reference": "prot-tank",
+     "source": "the page record (prot-tank-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "value": 0.88543,
+     "seed1": {
+      "threat": 1003.8994533128767,
+      "dtps": 214.52861151968037,
+      "value": 0.8858277289121137
+     },
+     "seed2": {
+      "threat": 1003.7948913593494,
+      "dtps": 214.88017457336926,
+      "value": 0.885028618628156
+     },
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-dungeon.gear.json",
+     "content_sha": "ae45fbc1bab5a787",
+     "target": "Beast",
+     "reference": "prot-tank",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "value": 1.0045,
+     "seed1": {
+      "threat": 1178.5320891800495,
+      "dtps": 195.66865457103853,
+      "value": 1.0041312008250118
+     },
+     "seed2": {
+      "threat": 1178.8511872117242,
+      "dtps": 195.4346293047141,
+      "value": 1.0048718798451044
+     },
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-bis.gear.json",
+     "content_sha": "bac94bb085ae1b7f",
+     "target": "Beast",
+     "reference": "prot-tank",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "warrior|Protection (tank)": {
+   "build": "protection-ml-tank",
+   "entry": "prot-tank",
+   "tank": true,
+   "tiers": {
+    "prebis": {
+     "value": 1.02284,
+     "seed1": {
+      "threat": 1784.2869820519606,
+      "dtps": 246.5286311369663,
+      "value": 1.0224388293969353,
+      "value_old_ref": 1.0040536619312685
+     },
+     "seed2": {
+      "threat": 1784.8104903555636,
+      "dtps": 246.213331238906,
+      "value": 1.0232311921712496,
+      "value_old_ref": 1.0048347793244319
+     },
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+     "content_sha": "c61170b1541da353",
+     "target": "Beast",
+     "reference": "prot-raid-tank",
+     "source": "the page record (prot-tank-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "value": 0.93373,
+     "seed1": {
+      "threat": 1397.9013201054909,
+      "dtps": 235.05982701228294,
+      "value": 0.9333731776860019
+     },
+     "seed2": {
+      "threat": 1399.360851100983,
+      "dtps": 234.92752749596943,
+      "value": 0.9340961221797157
+     },
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-dungeon.gear.json",
+     "content_sha": "e138f195839ff2d3",
+     "target": "Beast",
+     "reference": "prot-raid-tank",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "value": 1.0352,
+     "seed1": {
+      "threat": 1794.9029625188796,
+      "dtps": 241.83573793624745,
+      "value": 1.0352332236892061
+     },
+     "seed2": {
+      "threat": 1793.8391777153477,
+      "dtps": 241.7203833218876,
+      "value": 1.0351636533661206
+     },
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-bis.gear.json",
+     "content_sha": "a443a40566b32de9",
+     "target": "Beast",
+     "reference": "prot-raid-tank",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  },
+  "druid|Balance": {
+   "build": "balance-moonkin-sim-raid",
+   "entry": "balance-dps",
+   "tiers": {
+    "prebis": {
+     "dps": 878.8,
+     "seed1": 878.697603978457,
+     "seed2": 878.8951759285936,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-prebis.gear.json",
+     "content_sha": "6b671b60e56d91ff",
+     "target": "Beast",
+     "source": "the page record (balance-dps-page.json, 2026-12-04)"
+    },
+    "dungeon": {
+     "dps": 736.91,
+     "seed1": 737.0802900878988,
+     "seed2": 736.7351197714441,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-dungeon.gear.json",
+     "content_sha": "67a421ffa7e1cd7c",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    },
+    "bis": {
+     "dps": 879.71,
+     "seed1": 879.490807983241,
+     "seed2": 879.9238219737861,
+     "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-balance-bis.gear.json",
+     "content_sha": "a7071ba74eb88a87",
+     "target": "Beast",
+     "source": "page_tiers.py (2026-12-04)"
+    }
+   }
+  }
+ },
+ "made": "2026-12-04",
+ "iterations": 10000,
+ "seeds": [
+  1,
+  2
+ ],
+ "pin": "496baf7f1",
+ "setting": "the page setting (page_setting.page_config); True Pre-BiS is the page record's own number",
+ "removed": {
+  "druid|Balance": {
+   "why": "2026-12-04, the narrow re-pin: no Balance pick on 496baf7f1 (every Balance build fails the play check after the 71139 rework); the row was the old pin's (828.29, balance-eclipse-preset-raid) and page_tiers skips a spec with no pick",
+   "row_build": "balance-eclipse-preset-raid"
+  }
+ }
+}

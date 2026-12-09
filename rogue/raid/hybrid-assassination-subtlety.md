@@ -4,11 +4,9 @@
 
 *Subtlety's rotation (Hemorrhage, Ghostly Strike, the openers) with Assassination's Seal Fate, Lethality and poisons (the open raid search).* (a hybrid: Assassination/Subtlety).
 
-**✅ Recommended** for raid (the best rogue spec here, or within 3% of it).
+**[Assassination/Subtlety hybrid — Raid](../research/raid/builds/hybrid-assassination-subtlety-open-raid.md)** (27/2/22) — [open the talent tree](https://talentsforever.com/rogue/60/1053031120045101-02-2052210313010011-12)
 
-**[Assassination/Subtlety hybrid — Raid](../research/raid/builds/hybrid-assassination-subtlety-open-raid.md)** (27/2/22) — [open the talent tree](https://talentsforever.com/rogue/60/0053031121045101-02-2052210313010011-12)
-
-**Points with no effect on a boss:** **Camouflage** (2), **Improved Ambush** (1) and **Setup** (2) are tier points for **Preparation**.
+**Points with no effect on a boss:** **Camouflage** (2), **Improved Ambush** (1) and **Setup** (2) are tier points for **Preparation**; **Improved Gouge** (1) is a tier point for **Relentless Strikes**.
 
 > 🔬 Derived build: found by this project's open talent search (every legal build, no tree rule, in the community's raid simulator in a full raid, raced against the rotation's builds). A model of the beta, to check at launch.
 
@@ -52,7 +50,7 @@ The Assassination/Subtlety hybrid plays Subtlety's raid list, the official list 
 
 - The **Garrote** after **Vanish** needs stealth, and damage you take breaks it: if something hits you right after **Vanish**, the next **Ghostly Strike** opens the **Garrote** instead.
 - Almost all of this works from the front: **Hemorrhage**, **Ghostly Strike**, **Shank**, **Eviscerate**, **Rupture**, and **Garrote** with **Dirty Deeds**. **Ambush** and **Backstab** need a dagger and you behind the target; the list casts neither (switches it keeps off).
-- The numbers are a full raid: every raid buff and debuff, Sunder Armor and Expose Armor on the boss from others, a shaman's Windfury Totem in your group, Instant Poison on the main hand and Deadly Poison on the off hand. **Improved Poisons** makes them land more often and **Vile Poisons** hit harder; **Malice** adds 5% crit to your attacks and poisons.
+- The numbers are a full raid: every raid buff and debuff, Sunder Armor and Expose Armor on the boss from others, a shaman's Windfury Totem in your group, Instant Poison on the main hand and Deadly Poison on the off hand. **Improved Poisons** makes them land more often; **Malice** adds 5% crit to your attacks and poisons. The build has no **Vile Poisons** since the re-pin of 2026-12-08: Blizzard's rogue tuning of 2026-12-04 grew the poisons, and with Vile Poisons the Subtlety strikes this hybrid is judged by fell under 60% of its damage (58.8%), so that point holds **Improved Gouge**, a tier point for **Relentless Strikes** and **Venom** (59.1% on both seeds).
 - **Setup**, **Camouflage** and **Improved Ambush** are tier points on the way to **Preparation**: nothing in a raid fight uses them.
 - No cleave: on adds, stay on the kill target, and do not **Rupture** a target that dies within a few seconds.
 
@@ -66,7 +64,7 @@ The Assassination/Subtlety hybrid plays Subtlety's raid list, the official list 
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
-| Assassination | 27 | Malice 5, Ruthlessness 3, Improved Slice and Dice 3, Vigor 1, Blood Splatter 1, Lethality 2, Vile Poisons 1, Improved Poisons 4, Relentless Strikes 5, Venom 1, Seal Fate 1 |
+| Assassination | 27 | Improved Gouge 1 (tier point: needed to reach Relentless Strikes), Malice 5, Ruthlessness 3, Improved Slice and Dice 3, Vigor 1, Blood Splatter 1, Lethality 2, Improved Poisons 4, Relentless Strikes 5, Venom 1, Seal Fate 1 |
 | Combat | 2 | Efficient Strikes 2 |
 | Subtlety | 22 | Setup 2 (tier point: needed to reach Preparation), Opportunity 5, Dirty Deeds 2, Camouflage 2 (tier point: needed to reach Preparation), Improved Ambush 1 (tier point: needed to reach Preparation), Initiative 3, Premeditation 1, Serrated Blades 3, Ghostly Strike 1, Preparation 1, Hemorrhage 1 |
 
@@ -74,15 +72,15 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 
 ## The numbers
 
-**How this pick was checked:** a full search on 2026-11-10, under the simulator and rotation of that date; none yet in the current setup (since 2026-12-04): one follows in the optimality pass.
+**How this pick was checked:** a full search on 2026-11-10, under the simulator and rotation of that date; none yet in the current setup (since 2026-12-08): one follows in the optimality pass.
 
 | Setting | DPS |
 |---|---|
-| Full raid, 3-minute fight (every raid buff and debuff: what this page ranks on) | 894 |
+| Full raid, 3-minute fight (every raid buff and debuff: what this page ranks on) | 1061 |
 
 **Gear: the three lists** (each list's own set for this build, chosen in a full raid in the community simulator; each item opens its Wowhead page):
 
-**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 814; True Pre-BiS 894 (+9.7% over Easy Pre-BiS); True BiS 900 (+10.5% over Easy Pre-BiS).
+**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 971; True Pre-BiS 1061 (+9.2% over Easy Pre-BiS); True BiS 1068 (+10.0% over Easy Pre-BiS).
 
 #### Easy Pre-BiS
 
@@ -338,10 +336,11 @@ This set also differs from True Pre-BiS outside the raid slots, in Ranged/relic 
 
 **Notes on the lists:**
 
-- The simulator's own Hemo Seal Fate build: 895 (+0.21% against this page's 894), level within the 0.5% the pages use.
+- These lists were made for this build's earlier version (Vile Poisons in place of Improved Gouge, changed on 2026-12-08); this build is measured in them as shown.
+- The simulator's own Hemo Seal Fate build: 1063 (+0.17% against this page's 1061), level within the 0.5% the pages use.
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-04 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71139; raid numbers: the official wowsims/forever simulator at 496baf7 (client 1.60.1.71139)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. Checked again when the raids of 2026-12-09 open. Do not hand-edit.*
 
-*Raid numbers: the official wowsims/forever simulator at 496baf7f1 with game client data 1.60.1.71139 (2026-12-04); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a neutral target type (bonuses against a creature type are not counted); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (496baf7). The lists are made again after the raids open on 2026-12-09.*
+*Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a neutral target type (bonuses against a creature type are not counted); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The lists are made again after the raids open on 2026-12-09.*
 

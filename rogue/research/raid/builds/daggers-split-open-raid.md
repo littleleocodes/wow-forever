@@ -7,7 +7,7 @@
 | **Build** | 29/22/0 (Assassination / Combat / Subtlety) |
 | **Role** | DPS — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -43,8 +43,8 @@ The Daggers (split) (an Assassination/Combat hybrid) raid build the open talent 
 | **Composure** | 2/2 | **NEW** | Increases the Energy cost reduction of your Poised ability by 10. |
 | **Flawless Execution** | 1/1 | **NEW** | Reduces the Energy cost of your Eviscerate ability by 15. |
 | **Weapon Expertise** | 1/2 | changed | Reduces the chance for your attacks to be Dodged or Parried by 1%. |
-| **Aggression** | 3/3 | changed | Increases the damage of your Sinister Strike and Eviscerate abilities by 15%. |
-| **Dual Wield Specialization** | 2/2 | changed | Increases the damage done by your off-hand weapon by 50%. |
+| **Aggression** | 3/3 | changed | Increases the damage of your Sinister Strike and Eviscerate abilities by 30%. |
+| **Dual Wield Specialization** | 2/2 | changed | Increases the damage done by your off-hand weapon by 100%. |
 
 ### Subtlety (0)
 

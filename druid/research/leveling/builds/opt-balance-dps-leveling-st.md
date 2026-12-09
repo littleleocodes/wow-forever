@@ -7,7 +7,7 @@
 | **Build** | 36/0/15 (Balance / Feral Combat / Restoration) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -96,8 +96,8 @@ What this build casts per kill ([report](../fightlab/balance-dps.md), all leveli
 |---|---|---|---|---|---|---|---|
 | Starfire | 0.0 | 3.3 | 4.5 | 4.6 | 3.8 | 3.9 | 68% |
 | Wrath | 8.5 | 0.4 | 0.4 | 2.3 | 2.0 | 2.0 | 10% |
-| Moonfire | 1.2 | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 19% |
-| Entangling Roots | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
+| Moonfire | 1.2 | 1.0 | 1.0 | 1.1 | 1.0 | 1.0 | 19% |
+| Entangling Roots | 0.1 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
 
 ## Notes
 

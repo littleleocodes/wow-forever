@@ -7,7 +7,7 @@
 | **Build** | 12/10/29 (Beast Mastery / Marksmanship / Survival) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -44,7 +44,7 @@ Leveling as a melee hunter with the pet as the tank: Survival's melee package fi
 | **Predator's Edge** | 5/5 | **NEW** | Increases your melee ability critical strike damage by 30% and your Off Hand weapon damage by 50%. |
 | **Expose Prey** | 2/2 | **NEW** | Grants your melee and ranged attacks against enemies afflicted by Hunter's Mark a 10% chance to allow an activation of Mongoose Bite. Lasts 10 sec. |
 | **Resourcefulness** | 2/2 | **NEW** | Reduces the Mana cost of your Trap and melee abilities by 60%, and grants your melee and ranged ability Critical Strikes a 100% chance to allow 50% of your Mana Regeneration to continue while casting for 30 sec. |
-| **Strider Kick** | 1/1 | **NEW** | A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. |
+| **Strider Kick** | 1/1 | **NEW** | A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot. |
 | **Lightning Reflexes** | 4/5 | changed | Increases your Agility by 12%. |
 
 ## Leveling order
@@ -102,8 +102,8 @@ What this build casts per kill ([report](../fightlab/melee-dps.md), all leveling
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
 | Claw | 4.7 | 5.3 | 6.1 | 6.1 | 6.8 | 7% |
-| Melee (off-hand) | 3.0 | 3.9 | 5.3 | 5.7 | 6.7 | 14% |
-| Melee | 2.3 | 3.3 | 4.5 | 4.9 | 5.8 | 16% |
+| Melee (off-hand) | 3.0 | 3.9 | 5.2 | 5.7 | 6.7 | 14% |
+| Melee | 2.3 | 3.3 | 4.5 | 4.9 | 5.8 | 15% |
 | Growl | 1.8 | 2.3 | 3.0 | 3.0 | 3.4 | 0% |
 | Bite | 1.0 | 1.2 | 1.7 | 1.7 | 1.9 | 4% |
 | Auto Shot | 1.2 | 1.2 | 1.2 | 1.2 | 1.1 | 5% |

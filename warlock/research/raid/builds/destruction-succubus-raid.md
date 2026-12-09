@@ -7,7 +7,7 @@
 | **Build** | 18/0/33 (Affliction / Demonology / Destruction) |
 | **Role** | DPS — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -94,7 +94,7 @@ Before the pull: cast Headmaster's Charge; cast Soul Fire; at -1s: petAttack; at
 | 19 | if (Immolate is on the target or not Shadow is up): cast Conflagrate | 5.2 |
 | 20 | cast Shadowburn | 3.6 |
 | 21 | if (“Amount of Dooms left” < 1 and not Bane of Doom is on the target or (Bane of Doom is on the target or “in 5y range of 3T”)) and (time left on Bane of Doom < 15s and Bane of Doom is on the target or not Bane of Doom is on the target): cast Frozen Heart of the Mountain | as ready |
-| 22 | if (“Amount of Dooms left” < 1 and not Bane of Doom is on the target or (Bane of Doom is on the target or “in 5y range of 3T”)) and (time left on Bane of Doom < 30s and Bane of Doom is on the target or not Bane of Doom is on the target): cast Major Spellblasting Potion | as ready |
+| 22 | if (“Amount of Dooms left” < 1 and not Bane of Doom is on the target or (Bane of Doom is on the target or “in 5y range of 3T”)) and (time left on Bane of Doom < 30s and Bane of Doom is on the target or not Bane of Doom is on the target): cast OffensivePotion | as ready |
 | 23 | if (“Amount of Dooms left” < 1 and not Bane of Doom is on the target or (Bane of Doom is on the target or “in 5y range of 3T”)) and time left on Bane of Doom < 15s and Bane of Doom is on the target and number of targets = 1 and time left on Immolate < cast time of Incinerate: cast Immolate | 4.0 |
 | 24 | if (cast time of Incinerate + spellTravelTime) > time left in the fight: cast Searing Pain | 0.2 |
 | 25 | if mana % < 35% and time left in the fight > 60s: cast Life Tap | 7.1 |

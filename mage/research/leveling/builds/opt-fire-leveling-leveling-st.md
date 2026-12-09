@@ -7,7 +7,7 @@
 | **Build** | 4/31/16 (Arcane / Fire / Frost) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -103,14 +103,14 @@ What this build casts per kill ([report](../fightlab/fire-leveling.md), all leve
 
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
-| Wand | 2.0 | 2.7 | 3.0 | 3.0 | 3.0 | 7% |
+| Wand | 1.9 | 2.6 | 2.9 | 3.0 | 2.9 | 7% |
 | Fire Blast | 1.3 | 2.0 | 2.3 | 2.2 | 1.7 | 24% |
-| Fireball | 2.0 | 1.5 | 2.0 | 1.8 | 1.4 | 21% |
+| Fireball | 2.1 | 1.5 | 2.0 | 1.8 | 1.4 | 22% |
 | Pyroblast | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 18% |
 | Frost Nova | 0.8 | 0.9 | 0.9 | 0.9 | 0.9 | 2% |
 | Ice Lance | 0.0 | 0.0 | 0.0 | 0.0 | 0.7 | 11% |
 | Blast Wave | 0.0 | 0.2 | 0.2 | 0.2 | 0.2 | 3% |
-| Counterspell | 0.0 | 0.2 | 0.1 | 0.1 | 0.1 | 0% |
+| Counterspell | 0.0 | 0.1 | 0.1 | 0.1 | 0.1 | 0% |
 
 ## Notes
 

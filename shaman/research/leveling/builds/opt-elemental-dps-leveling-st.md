@@ -7,7 +7,7 @@
 | **Build** | 26/17/8 (Elemental / Enhancement / Restoration) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -26,7 +26,7 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `elementa
 | **Elemental Focus** | 1/1 | moved | Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell. The Clearcasting state reduces the mana cost of your next damage spell by 100%. |
 | **Earthbound** | 1/1 | **NEW** | Your Earthbind Totem Immobilizes nearby targets for 5 sec when cast. |
 | **Eye of the Storm** | 3/3 | changed | Gives your Lightning Bolt and Chain Lightning spells a 70% chance to not lose casting time when you take damage. |
-| **Call of Thunder** | 1/1 | changed | Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%. |
+| **Call of Thunder** | 1/1 | changed | Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5% and reduces their Mana cost by 50%. |
 | **Lightning Overload** | 3/3 | **NEW** | Gives your Lightning Bolt and Chain Lightning spells a 30% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat. |
 | **Elemental Fury** | 1/5 | changed | Increases the critical strike damage bonus of your Searing and Magma Totems and your Fire, Frost, and Nature spells by 20%. |
 
@@ -98,10 +98,10 @@ What this build casts per kill ([report](../fightlab/elemental-dps.md), all leve
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
 | Lightning Bolt | 3.1 | 4.0 | 4.0 | 4.0 | 4.2 | 57% |
-| Melee | 1.1 | 1.6 | 1.6 | 1.6 | 1.5 | 9% |
+| Melee | 1.2 | 1.6 | 1.6 | 1.6 | 1.5 | 8% |
 | Flame Shock | 0.8 | 0.8 | 0.9 | 0.9 | 0.9 | 12% |
-| Earth Shock | 0.4 | 0.8 | 0.8 | 0.8 | 0.7 | 11% |
-| Searing Totem | 0.8 | 0.7 | 0.7 | 0.7 | 0.7 | 4% |
+| Earth Shock | 0.5 | 0.8 | 0.8 | 0.8 | 0.7 | 11% |
+| Searing Totem | 0.7 | 0.7 | 0.7 | 0.7 | 0.7 | 4% |
 | Lightning Shield | 0.5 | 0.5 | 0.6 | 0.5 | 0.5 | 8% |
 | Windfury | 0.0 | 0.6 | 0.6 | 0.0 | 0.0 | 0% |
 

@@ -115,7 +115,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 - No **Fear** when the mob reaches you: at level 8 the fight lab killed 3% faster dotting and wanding it where it stands (you eat a little more between fights instead). The Voidwalker arrives at 10.
 
-*Fight lab, seconds per kill: 23 at level 8. Presses per kill at level 8: Wand 6.4, Bane of Agony 1.1, Corruption 1.0, Immolate 0.1.*
+*Fight lab, seconds per kill: 24 at level 8. Presses per kill at level 8: Wand 6.4, Bane of Agony 1.1, Corruption 1.0, Immolate 0.1.*
 
 ## Levels 10-19: The Voidwalker tanks: three dots and the wand
 
@@ -144,7 +144,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - No **Shadow Bolt** here either: at level 10 the fight lab killed 15% faster without it. A bolt hardly shortens a fight the Voidwalker holds, and the mana it costs took 3 seconds of drinking a kill to win back.
 - **Drain Life** (14) goes on R: your heal in a fight.
 
-*Fight lab, seconds per kill: 21 at level 10, 26 at level 19. Presses per kill at level 10: Wand 4.8, Torment 2.7, Bane of Agony 1.1, Immolate 1.0, Corruption 1.0.*
+*Fight lab, seconds per kill: 22 at level 10, 27 at level 19. Presses per kill at level 10: Wand 4.8, Torment 2.7, Bane of Agony 1.1, Immolate 1.0, Corruption 1.0.*
 
 ## Levels 20-33: Amplify Curse
 
@@ -173,7 +173,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Curse of the Elements** (20) is not part of the list: the tuned rules measured about 2-3% faster kills without it.
 - Without **Shadow Bolt** a kill costs a third of the mana: at 20-30 the fight lab neither drinks nor taps in a fight, and the Voidwalker keeps every mob, so **Drain Life** is rare too. The re-tune of 2026-11-16 measured kills about a quarter faster than with bolts at 20 and 30.
 
-*Fight lab, seconds per kill: 26 at level 20, 31 at level 30, 34 at level 33. Presses per kill at level 20: Wand 7.7, Torment 3.4, Corruption 1.0, Bane of Agony 1.0, Immolate 1.0.*
+*Fight lab, seconds per kill: 26 at level 20, 32 at level 30, 35 at level 33. Presses per kill at level 20: Wand 7.7, Torment 3.4, Corruption 1.0, Bane of Agony 1.0, Immolate 1.0.*
 
 ## Levels 34-39: Siphon Life
 
@@ -199,7 +199,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Soul Siphon** (32-33) waits for **Wrack** at 40. **Shadow Mastery** (35-39) adds 10% to your Shadow damage.
 - **Siphon Life** is worth about 4.8 seconds a kill at 60 in the fight lab, the build's second most valuable talent.
 
-*Fight lab, seconds per kill: 34 at level 34, 35 at level 39. Presses per kill at level 34: Wand 10.9, Torment 4.7, Corruption 1.1, Bane of Agony 1.0, Siphon Life 1.0, Immolate 1.0.*
+*Fight lab, seconds per kill: 34 at level 34, 36 at level 39. Presses per kill at level 34: Wand 10.9, Torment 4.7, Corruption 1.0, Bane of Agony 1.0, Siphon Life 1.0, Immolate 1.0.*
 
 ## Levels 40-41: Wrack
 
@@ -227,7 +227,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Immolate** keeps its rule (above half your mana), but after the three dots and **Wrack** the fight lab never has that much mana from 40: key 2 goes quiet.
 - **Howl of Terror** (40) fears every mob near you: the escape from a pull that brings friends (Shift+F).
 
-*Fight lab, seconds per kill: 34 at level 40. Presses per kill at level 40: Torment 3.7, Wrack 1.9, Wand 1.5, Corruption 1.0, Bane of Agony 1.0, Siphon Life 1.0, Immolate 0.4, Life Tap 0.2.*
+*Fight lab, seconds per kill: 33 at level 40. Presses per kill at level 40: Torment 3.7, Wrack 1.9, Wand 1.5, Corruption 1.0, Bane of Agony 1.0, Siphon Life 1.0, Immolate 0.4, Life Tap 0.2.*
 
 ## Levels 42-60: Death Coil
 
@@ -254,7 +254,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Malevolence**'s last point (44) adds 1% to your Shadow spells' critical strike chance.
 - The 14 Demonology points are for the Voidwalker and for you: **Unholy Power** (45-48, 60) adds 10% to its damage, **Demonic Energies** (49-50) heals it for 15% of your spell damage and gives it all the mana of each **Life Tap**, **Improved Voidwalker** (53-55) makes **Torment** and **Consume Shadows** 30% stronger and **Demonic Embrace** (42-43, 56, 59) adds 12% to your Stamina. **Bane** (58) takes 0.1 seconds off **Immolate**'s cast. The rest do nothing in the fight lab: **Curse of Exhaustion** (52) is a curse this list does not cast, and **Destructive Reach** (51) and **Grim Reach** (57) only lengthen the range of your Destruction and Affliction spells. The leveling filler passes of 2026-11-20 to 2026-11-23 moved the points that measured nothing into these, no slower in the fight lab.
 
-*Fight lab, seconds per kill: 33 at level 42, 30 at level 50, 29 at level 60. Presses per kill at level 42: Torment 3.6, Wrack 1.9, Wand 1.4, Corruption 1.0, Bane of Agony 1.0, Siphon Life 1.0, Immolate 0.4, Life Tap 0.1.*
+*Fight lab, seconds per kill: 33 at level 42, 30 at level 50, 28 at level 60. Presses per kill at level 42: Torment 3.7, Wrack 1.9, Wand 1.5, Corruption 1.0, Bane of Agony 1.0, Siphon Life 1.0, Immolate 0.4, Life Tap 0.2.*
 
 ## Between fights
 
@@ -271,4 +271,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - The Affliction/Demonology hybrid plays the Demonology list, not this one: see its own guide.
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-04: the stages are hand-kept in `_reference/data/level-guides/warlock.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71139) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-09: the stages are hand-kept in `_reference/data/level-guides/warlock.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71309) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

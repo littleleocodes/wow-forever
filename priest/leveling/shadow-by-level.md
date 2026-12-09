@@ -91,7 +91,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Renew** (8) heals you between fights for less mana than **Lesser Heal**.
 - Stop casting **Smite**. The tuned rotation never uses it: the wand is free and the mana buys more as **Shadow Word: Pain**.
 
-*Fight lab, seconds per kill: 18 at level 4, 27 at level 9. Presses per kill at level 4: Wand 6.0, Shadow Word: Pain 1.0.*
+*Fight lab, seconds per kill: 19 at level 4, 28 at level 9. Presses per kill at level 4: Wand 6.0, Shadow Word: Pain 1.0.*
 
 ## Levels 10-19: Mind Blast, and talents begin
 
@@ -119,7 +119,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Holy Fire** (20) is not part of the Shadow rotation, and **Starshards** (10, Night Elf only) is not either.
 - Racial spells in the list above: Divine Grace (Human), Desperate Prayer (Dwarf), Starshards (Night Elf), Confounding Flash (Gnome), Touch of Weakness (Undead), Hex of Weakness (Troll). Only that race can learn its own.
 
-*Fight lab, seconds per kill: 23 at level 10, 29 at level 19. Presses per kill at level 10: Wand 5.7, Mind Blast 1.8, Shadow Word: Pain 1.0.*
+*Fight lab, seconds per kill: 23 at level 10, 30 at level 19. Presses per kill at level 10: Wand 5.7, Mind Blast 1.8, Shadow Word: Pain 1.0.*
 
 ## Levels 20-31: Mind Flay
 
@@ -137,17 +137,18 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 1. **Shadow Word: Pain** to pull.
 2. **Mind Blast** whenever it is ready.
-3. **Mind Flay** in between while you have more than 30% of your mana; below that, your wand. **Mind Flay** slows the mob while you channel.
+3. **Mind Flay** in between, down to the last of your mana. **Mind Flay** slows the mob while you channel.
 4. Your wand finishes a mob with a hit or two left.
 
 **If the fight goes wrong:** Below a third of your health: **Flash Heal**. **Psychic Scream** if a mob is on you and you are below 40%. **Power Word: Shield** before a pull you start below half your health.
 
 - **Devouring Plague** (20): leave it off your bar. The tuned rotation never casts it: it costs too much mana for what it does before the mob dies.
-- The wand below 30% mana is a tuned rule (2026-11-15), slightly faster per kill than channelling to the last drop.
+- Channelling to the last of your mana is a tuned rule (2026-12-08): about 0.5% faster per kill than switching to the wand below 30% mana, the rule before it; the fight lab's pulls are single mobs, so it does not test a second one joining.
 - **Improved Mind Blast** (24, 31-34) shortens the cooldown, so **Mind Blast** comes round more often as you level.
 - Racial spells in the list above: Feedback (Human), Chastise (Dwarf), Elune's Grace (Night Elf), Contingency Plan (Gnome), Dark Sacrifice (Undead), Shadowguard (Troll). Only that race can learn its own.
+- Keep enough mana for a **Power Word: Shield** if a second mob may join: the rule spends the last mana on **Mind Flay**, and the fight lab's pulls are single mobs.
 
-*Fight lab, seconds per kill: 30 at level 20, 32 at level 30, 33 at level 31. Presses per kill at level 20: Wand 3.7, Mind Flay 2.1, Mind Blast 2.0, Shadow Word: Pain 1.0.*
+*Fight lab, seconds per kill: 29 at level 20, 30 at level 30, 31 at level 31. Presses per kill at level 20: Mind Flay 2.9, Mind Blast 2.0, Wand 1.9, Shadow Word: Pain 1.0.*
 
 ## Levels 32-38: Shadow Word: Death
 
@@ -166,15 +167,16 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 1. **Shadow Word: Pain** to pull.
 2. **Mind Blast** whenever it is ready.
 3. **Shadow Word: Death** when one cast will kill the mob.
-4. **Mind Flay** in between while you have more than 30% of your mana; below that, your wand.
+4. **Mind Flay** in between, down to the last of your mana.
 5. Your wand finishes a mob with a hit or two left.
 
 **If the fight goes wrong:** Below a third of your health: **Flash Heal**. **Psychic Scream** if a mob is on you and you are below 40%. **Power Word: Shield** before a pull you start below half your health.
 
 - **Early Demise** (35) adds 15% critical strike chance to **Shadow Word: Death** on a mob at or below 20% of its health. It does not unlock a cast: the spell was always castable. The fight lab casts it there too.
 - **Shadow Word: Death** hurts you for 30% of your maximum health when the mob survives it. Keep it for the finish.
+- Keep enough mana for a **Power Word: Shield** if a second mob may join: the rule spends the last mana on **Mind Flay**, and the fight lab's pulls are single mobs.
 
-*Fight lab, seconds per kill: 31 at level 32, 32 at level 38. Presses per kill at level 32: Mind Flay 2.4, Wand 2.1, Mind Blast 2.0, Shadow Word: Pain 1.0, Shadow Word: Death 1.0.*
+*Fight lab, seconds per kill: 29 at level 32, 30 at level 38. Presses per kill at level 32: Mind Flay 2.8, Mind Blast 1.8, Wand 1.0, Shadow Word: Pain 1.0, Shadow Word: Death 1.0.*
 
 ## Levels 39-60: Vampiric Embrace, then Shadowform
 
@@ -193,7 +195,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 1. Pull with the instants: **Vampiric Embrace** when it is ready, then **Shadow Word: Pain**.
 2. **Mind Blast** whenever it is ready.
 3. **Shadow Word: Death** when one cast will kill the mob, or on a mob at or below 20% of its health (**Early Demise** adds crit there; if the mob survives you take the backlash).
-4. **Mind Flay** in between while you have more than 30% of your mana; below that, your wand.
+4. **Mind Flay** in between, down to the last of your mana.
 5. Your wand finishes a mob with a hit or two left.
 
 **If the fight goes wrong:** **Psychic Scream** if a mob is on you and you are below 40% of your health. At 39, before Shadowform, a **Flash Heal** below a third.
@@ -201,8 +203,9 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Shadowform** at 40 is the biggest jump of the whole climb: the fight lab's time per kill drops by more than a third. Never leave it.
 - In **Shadowform** you cannot cast Holy spells. Eat or bandage between fights instead of healing yourself.
 - The remaining points: **Darkness** (41-42) and **Dark Inspiration** (43-44), then mana: **Twin Disciplines** (45-49), **Twilight Focus** (50-52), **Mental Strength** (53-54), **Wand Specialization** (55, 60), **Silent Resolve** (56: 10% less threat from your spells and 5% shorter stuns, fears and silences on you), **Martyrdom** (57), **Meditation** (58) and **Early Demise**'s second point (59: 30% crit chance for **Shadow Word: Death** on a mob at or below 20% of its health).
+- Keep enough mana for a **Power Word: Shield** if a second mob may join: the rule spends the last mana on **Mind Flay**, and the fight lab's pulls are single mobs.
 
-*Fight lab, seconds per kill: 33 at level 39, 22 at level 40, 21 at level 50, 20 at level 60. Presses per kill at level 39: Wand 3.0, Mind Blast 2.3, Mind Flay 2.1, Shadow Word: Pain 1.0, Shadow Word: Death 1.0, Vampiric Embrace 0.8.*
+*Fight lab, seconds per kill: 31 at level 39, 22 at level 40, 21 at level 50, 20 at level 60. Presses per kill at level 39: Mind Flay 2.7, Mind Blast 2.1, Wand 1.1, Shadow Word: Pain 1.0, Shadow Word: Death 0.9, Vampiric Embrace 0.8.*
 
 ## Between fights
 
@@ -218,4 +221,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - Shadow is the fastest priest leveler at every level the fight lab simulates (20 to 60). Before 20 the wand does most of the work in every spec.
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-04: the stages are hand-kept in `_reference/data/level-guides/priest.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71139) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-09: the stages are hand-kept in `_reference/data/level-guides/priest.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71309) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

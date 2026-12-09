@@ -7,7 +7,7 @@
 | **Build** | 31/0/20 (Holy / Protection / Retribution) |
 | **Role** | HEALER — PvP |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 | **Based on** | Classic baseline `pvp-shockadin` |
 
 ## Summary
@@ -30,7 +30,7 @@ Holy Shock (tier 5) with Holy Power's +15% Holy Shock crit, Divine Favor, Light'
 | **Divine Precision** | 1/2 | **NEW** | Improves your chance to hit with Holy spells by 4%, and reduces the duration of Silence effects on you by 10%. |
 | **Infusion of Light** | 2/2 | **NEW** | Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 1.0 sec. |
 | **Boundless Light** | 2/2 | **NEW** | Increases the critical strike chance of your Holy Shock spell by 30% when cast on allies not affected by your Oath of Light. |
-| **Holy Shock** | 1/1 | changed | Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 110 to 118 healing to an ally. |
+| **Holy Shock** | 1/1 | changed | Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally. |
 | **Holy Power** | 5/5 | changed | Increases the critical strike healing bonus of your Holy spells by 50%. |
 | **Light's Vigil** | 1/1 | **NEW** | Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 325 to 343. Only one Vigil per Paladin may be active in each party. |
 

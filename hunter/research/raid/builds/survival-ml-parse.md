@@ -7,7 +7,7 @@
 | **Build** | 5/14/32 (Beast Mastery / Marksmanship / Survival) |
 | **Role** | DPS — Raid |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -27,7 +27,7 @@ The Survival build the machine-learning talent search found in a full raid (ever
 |---|---|---|---|
 | **Lethal Attacks** | 5/5 | **NEW** | Increases your critical strike chance with all attacks by 5%. |
 | **Careful Aim** | 5/5 | **NEW** | Increases your Attack Power by 100% of your Intellect. |
-| **Lone Wolf** | 1/1 | **NEW** | You deal 20% increased damage with all attacks while you do not have an active pet. |
+| **Lone Wolf** | 1/1 | **NEW** | You deal 15% increased damage with all attacks while you do not have an active pet. |
 | **Efficiency** | 3/5 | changed | Reduces the Mana cost of your Shots, Stings, and melee abilities by 9%. |
 
 ### Survival (32)
@@ -43,7 +43,7 @@ The Survival build the machine-learning talent search found in a full raid (ever
 | **Predator's Edge** | 5/5 | **NEW** | Increases your melee ability critical strike damage by 30% and your Off Hand weapon damage by 50%. |
 | **Expose Prey** | 2/2 | **NEW** | Grants your melee and ranged attacks against enemies afflicted by Hunter's Mark a 10% chance to allow an activation of Mongoose Bite. Lasts 10 sec. |
 | **Survivalist's Discipline** | 2/2 | **NEW** | Reduces the cooldown of your Trap and Deterrence abilities by 40%. |
-| **Strider Kick** | 1/1 | **NEW** | A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. |
+| **Strider Kick** | 1/1 | **NEW** | A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot. |
 | **Lightning Reflexes** | 5/5 | changed | Increases your Agility by 15%. |
 | **Lacerating Strikes** | 1/1 | **NEW** | Your Mongoose Bite also causes the target to Bleed for damage equal to 40% of the damage done by Mongoose Bite over 21 sec |
 
@@ -70,20 +70,22 @@ Before the pull: at -24s: groupReference; at -22s: cast Hunter's Mark; at -20s: 
 | # | Priority (the first line whose condition holds is cast) | [`survival-ml-parse`](survival-ml-parse.md) casts/min |
 |---|---|---|
 | 1 | if time into the fight ≥ 5s: use every other cooldown when ready | as ready |
-| 2 | cast Raptor Strike | 3.8 |
-| 3 | if not Hunter's Mark is on the target: cast Hunter's Mark | 0.7 |
-| 4 | if Strider Kick is up and not Serpent Sting is on the target and mana % > 30%: move to “Shoot spot” yd | as ready |
-| 5 | if unitDistance > “Melee range” and not Serpent Sting is on the target: cast Serpent Sting | 1.3 |
-| 6 | if unitDistance > “Melee range”: cast Arcane Shot | 0.5 |
-| 7 | if unitDistance > “Melee range”: cast Multi-Shot | 0.3 |
-| 8 | if unitDistance > “Melee range” and not (Arcane Shot is in range and (“Windup close” or “Just shot”)): move to “Melee range” yd | as ready |
-| 9 | if unitDistance > “Melee range”: wait inputDelay | as ready |
-| 10 | cast Immolation Trap | 1.7 |
-| 11 | cast Mongoose Bite | 4.9 |
-| 12 | cast Strider Kick | 2.9 |
-| 13 | cast Wing Clip | 10.0 |
+| 2 | if number of targets ≥ 5: channel Volley | as ready |
+| 3 | cast Raptor Strike | 3.8 |
+| 4 | if not Hunter's Mark is on the target: cast Hunter's Mark | 0.7 |
+| 5 | if Strider Kick is up and not Serpent Sting is on the target and mana % > 30%: move to “Shoot spot” yd | as ready |
+| 6 | if unitDistance > “Melee range” and not Serpent Sting is on the target: cast Serpent Sting | 1.3 |
+| 7 | if unitDistance > “Melee range” and mana % > 50%: keep Serpent Sting on up to 3 targets (refresh under 0ms) | 1.3 |
+| 8 | if unitDistance > “Melee range”: cast Arcane Shot | 0.5 |
+| 9 | if unitDistance > “Melee range”: cast Multi-Shot | 0.3 |
+| 10 | if unitDistance > “Melee range” and not (Arcane Shot is in range and (“Windup close” or “Just shot”)): move to “Melee range” yd | as ready |
+| 11 | if unitDistance > “Melee range”: wait inputDelay | as ready |
+| 12 | cast Immolation Trap | 1.7 |
+| 13 | cast Mongoose Bite | 4.9 |
+| 14 | cast Strider Kick | 2.9 |
+| 15 | cast Wing Clip | 10.0 |
 
-Lines of the simulator's rotation these builds never cast: cast Summon Hawk (needs the Summon Hawk talent).
+Lines of the simulator's rotation these builds never cast: cast Explosive Trap (its condition never held in these fights); cast Summon Hawk (needs the Summon Hawk talent).
 
 Damage by ability:
 

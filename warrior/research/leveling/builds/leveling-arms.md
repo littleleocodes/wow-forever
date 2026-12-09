@@ -7,7 +7,7 @@
 | **Build** | 31/20/0 (Arms / Fury / Protection) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 | **Based on** | Classic baseline `leveling-arms` |
 
 ## Summary
@@ -107,18 +107,18 @@ What this build casts per kill ([report](../fightlab/arms-2h-raid.md), all level
 
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
-| Melee | 2.4 | 3.5 | 5.1 | 5.3 | 5.9 | 35% |
+| Melee | 2.3 | 3.5 | 5.1 | 5.2 | 5.9 | 34% |
 | Mortal Strike | 0.0 | 0.0 | 2.0 | 2.2 | 2.4 | 21% |
-| Overpower | 0.3 | 0.7 | 0.9 | 1.1 | 1.3 | 14% |
-| Rend | 1.2 | 1.2 | 1.1 | 1.1 | 1.1 | 5% |
-| Execute | 0.0 | 1.0 | 0.9 | 1.0 | 1.1 | 15% |
+| Overpower | 0.3 | 0.7 | 0.9 | 1.1 | 1.3 | 15% |
+| Rend | 1.2 | 1.2 | 1.1 | 1.2 | 1.1 | 5% |
+| Execute | 0.0 | 1.0 | 0.9 | 1.0 | 1.0 | 15% |
 | Charge | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 0% |
-| Victory Rush | 0.5 | 0.6 | 0.6 | 0.6 | 0.7 | 1% |
-| Slam | 0.0 | 0.0 | 0.4 | 0.6 | 0.6 | 5% |
-| Bloodrage | 0.3 | 0.3 | 0.3 | 0.3 | 0.3 | 0% |
-| Spearing Strike | 0.0 | 1.0 | 0.1 | 0.2 | 0.3 | 1% |
+| Victory Rush | 0.6 | 0.6 | 0.6 | 0.6 | 0.7 | 1% |
+| Slam | 0.0 | 0.0 | 0.5 | 0.6 | 0.7 | 5% |
+| Bloodrage | 0.3 | 0.3 | 0.3 | 0.3 | 0.4 | 0% |
+| Spearing Strike | 0.0 | 1.0 | 0.1 | 0.3 | 0.3 | 1% |
 | Battle Shout | 0.1 | 0.1 | 0.1 | 0.1 | 0.1 | 0% |
-| Heroic Strike | 2.7 | 1.4 | 0.0 | 0.0 | 0.0 | 0% |
+| Heroic Strike | 2.7 | 1.5 | 0.0 | 0.0 | 0.0 | 0% |
 
 ## Notes
 

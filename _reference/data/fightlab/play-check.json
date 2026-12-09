@@ -7547,7 +7547,7 @@
     "rotation": "combat-swords-raid",
     "provisional_order": false,
     "fingerprint": "9003921394d16333",
-    "inputs_fingerprint": "0755691ee7a0775c",
+    "inputs_fingerprint": "a10df0281ca3cd15",
     "guide_fingerprint": "f66fcf9a1b43",
     "fail": [],
     "notes": [
@@ -7967,7 +7967,7 @@
     "rotation": "combat-daggers-raid",
     "provisional_order": false,
     "fingerprint": "4062bf99fa86b8cc",
-    "inputs_fingerprint": "e9cedcdf3ccf9748",
+    "inputs_fingerprint": "16af05aa595b45c1",
     "guide_fingerprint": "4c97a77f46ea",
     "fail": [],
     "notes": [
@@ -8312,7 +8312,7 @@
     "rotation": "subtlety-leveling",
     "provisional_order": false,
     "fingerprint": "59bbc53ab8953f30",
-    "inputs_fingerprint": "4e58ed8524018407",
+    "inputs_fingerprint": "7fb5f1f053093917",
     "guide_fingerprint": "9f7e20c424c6",
     "fail": [],
     "notes": [
@@ -8708,17 +8708,16 @@
     "rotation": "subtlety-leveling",
     "provisional_order": false,
     "fingerprint": "59bbc53ab8953f30",
-    "inputs_fingerprint": "bf8dc86f1cb2f9d6",
+    "inputs_fingerprint": "29fbbe9e5f12a612",
     "guide_fingerprint": "72b66e2762e3",
-    "fail": [
-     "Lh: 17.4 s a kill at 33, 20.5 at 39 (+18%) [points: Coup de Grace 0->3, Efficient Strikes 0->2, Precision 0->1; ranks: Ambush rank 2->3, Garrote rank 3->4; gear main stats 134->172; mob health 1187->1737 (+46%), swing 63->78, armor 1321->1961]"
-    ],
+    "fail": [],
     "notes": [
      "Ld: the rules file's veto takes Kick off; the guide names it only to say it is not cast",
      "Ld: the rules file's veto takes Kidney Shot off; the guide names it only to say it is not cast",
      "Ld: the rules file's veto takes Slice and Dice off; the guide names it only to say it is not cast",
      "Lh: 17.4 s a kill at 10, 18.6 at 14 (+7%): ordinary scaling over four or more levels [points: Opportunity 1->2, Setup 0->3; ranks: Garrote rank 0->1, Sinister Strike rank 2->3; gear main stats 28->32; mob health 187->300 (+60%), swing 16->26, armor 450->632]",
      "Lh: 17.6 s a kill at 20, 19.4 at 23 (+10%): ordinary scaling: the mob's health grows +32%, your damage per second +21%; fight time 17.1 -> 18.6 s (+9%), downtime 0.6 -> 1.1 s (idle 4% -> 6%); mob health +32% against damage per second +21%; pressed now: Garrote; points Initiative 0->1, Serrated Blades 1->3; ranks Garrote rank 1->2, Sinister Strike rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Initiative 0->1, Serrated Blades 1->3; ranks: Garrote rank 1->2, Sinister Strike rank 3->4; gear main stats 70->82; mob health 466->599 (+29%), swing 38->45, armor 817->942]",
+     "Lh: 17.4 s a kill at 33, 20.5 at 39 (+18%): ordinary scaling over six levels: mob health +46% against Coup de Grace 3, Efficient Strikes 2, Precision 1 and Ambush/Garrote ranks; no rank or tool lost (waiver of 2026-12-09, up to +19.2%) [points: Coup de Grace 0->3, Efficient Strikes 0->2, Precision 0->1; ranks: Ambush rank 2->3, Garrote rank 3->4; gear main stats 134->172; mob health 1187->1737 (+46%), swing 63->78, armor 1321->1961]",
      "Lg: Deadly Poison never pressed: a poison the rules knob POISONS compares: the tune kept Instant Poison on both hands (2026-11-15) (the lane session, 2026-11-21)",
      "Lg: Gouge never pressed: forced into the priority on 2026-12-09 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 1.0% at least",
      "Lg: Instant Poison never pressed: kept on the weapons, not pressed: the lab's standing effects (the rules knob POISONS chooses it) (the lane session, 2026-11-21)",
@@ -10123,11 +10122,9 @@
     "rotation": "demonology-leveling",
     "provisional_order": false,
     "fingerprint": "0bc9ab582e945a0b",
-    "inputs_fingerprint": "bdd7a858dadb13c1",
+    "inputs_fingerprint": "7379893a50a3878b",
     "guide_fingerprint": "3f8cbf457ae2",
-    "fail": [
-     "Lg: Soul Fire (from level 48) is never pressed; forced: LEAD: filler at 50: -0.67%"
-    ],
+    "fail": [],
     "notes": [
      "Le: Demonology levels 50-59: the fight lab presses Immolate 0.3 times a kill and the stage never names it",
      "Lh: 21.7 s a kill at 10, 26.5 at 20 (+22%): ordinary scaling: the mob's health grows +149%, your damage per second +106%; fight time 20.7 -> 25.1 s (+21%), downtime 0.5 -> 0.8 s (idle 2% -> 3%); mob health +149% against damage per second +106%; points Demonic Energies 0->2, Fel Vitality 0->2, Improved Voidwalker 0->2, Unholy Power 1->5; ranks Bane of Agony rank 1->2, Corruption rank 1->2, Immolate rank 2->3, Shadow Bolt rank 2->4, Torment rank 1->2 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Demonic Energies 0->2, Fel Vitality 0->2, Improved Voidwalker 0->2, Unholy Power 1->5; ranks: Bane of Agony rank 1->2, Corruption rank 1->2, Immolate rank 2->3, Shadow Bolt rank 2->4, Torment rank 1->2; gear main stats 27->71; mob health 187->466 (+149%), swing 16->38, armor 450->817]",
@@ -10139,6 +10136,7 @@
      "Lg: Drain Soul never pressed: forced into the priority on 2026-12-09 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 22.8% at least",
      "Lg: Inferno never pressed: situational: a one-hour cooldown that summons an Infernal the fight lab does not model (the lane session, 2026-11-21)",
      "Lg: Shadow Ward never pressed: situational: absorbs one school (the audit session, 2026-11-21)",
+     "Lg: Soul Fire never pressed; forced: LEAD: filler at 50: -0.67%: the forced run cast it as the filler at 50 without its Soul Shard (0.67% faster per kill); the lab keeps no shards, so it is a page note, not a rotation line (the Delegator's ruling, 2026-12-09)",
      "Ll: parses to 0: **Bane of Doom** (rank 1) parses to no damage: \"Afflicts the target with impending doom, causing 1,742 Shadow damage after 1 min. If the target dies from this\" (its hit lands a minute after the cast, after every leveling fight has ended (a recorded Lg verdict))",
      "Ll: parses to 0: **Fire Shield** (rank 5) parses to no damage: \"Surrounds the target in a shield of fire. Every strike against the target causes 13 Fire damage to the attacke\" (a demon's spell the lab never casts (the Voidwalker presses Torment; the Imp's Firebolt is its swing))",
      "Ll: parses to 0: **Inferno** (rank 1) parses to no damage: \"Summons a meteor from the Twisting Nether, causing 200 Fire damage and stunning all enemy targets in the area \" (a one-hour cooldown that summons an Infernal the lab does not model (a recorded Lg verdict))",
@@ -10529,7 +10527,7 @@
     "rotation": "affliction-leveling",
     "provisional_order": false,
     "fingerprint": "698ddb73c692357d",
-    "inputs_fingerprint": "e25f81c10dba3cad",
+    "inputs_fingerprint": "07ae0b755ce8d925",
     "guide_fingerprint": "d86f2e126d19",
     "fail": [],
     "notes": [
@@ -10889,7 +10887,7 @@
     "rotation": "destruction-leveling",
     "provisional_order": false,
     "fingerprint": "c10c47c239d3a96c",
-    "inputs_fingerprint": "cfd9af3476407dc9",
+    "inputs_fingerprint": "14b837c34b64e7a8",
     "guide_fingerprint": "3359860e0d7c",
     "fail": [],
     "notes": [
@@ -11307,11 +11305,9 @@
     "rotation": "demonology-leveling",
     "provisional_order": false,
     "fingerprint": "0bc9ab582e945a0b",
-    "inputs_fingerprint": "96380b1231fe926a",
+    "inputs_fingerprint": "be114e481aa3a4d0",
     "guide_fingerprint": "4d69b73ad361",
-    "fail": [
-     "Lg: Soul Fire (from level 48) is never pressed; forced: LEAD: filler at 50: -0.67%"
-    ],
+    "fail": [],
     "notes": [
      "Lh: 21.7 s a kill at 10, 27.3 at 19 (+26%): ordinary scaling: the mob's health grows +140%, your damage per second +99%; fight time 20.7 -> 25.1 s (+21%), downtime 0.5 -> 1.3 s (idle 2% -> 5%); mob health +140% against damage per second +99%; pressed now: Shadow Bolt; points Improved Corruption 0->4, Improved Life Tap 1->2, Suppression 0->4; ranks Bane of Agony rank 1->2, Corruption rank 1->2, Shadow Bolt rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session) [points: Demonic Energies 0->2, Improved Voidwalker 0->3, Unholy Power 1->5; ranks: Bane of Agony rank 1->2, Corruption rank 1->2, Shadow Bolt rank 2->3; gear main stats 27->65; mob health 187->438 (+134%), swing 16->36, armor 450->789]",
      "Lh: 26.6 s a kill at 20, 29.5 at 26 (+11%): ordinary scaling over four or more levels [points: Demonic Embrace 0->3, Demonic Sacrifice 0->1, Fel Vitality 1->3; ranks: Corruption rank 2->3; gear main stats 71->109; mob health 466->751 (+61%), swing 38->51, armor 817->1061]",
@@ -11323,6 +11319,7 @@
      "Lg: Drain Soul never pressed: forced into the priority on 2026-12-09 (top and filler, levels 20-60, seeds 1/2, 2000 fights): slower at every level, by 22.8% at least",
      "Lg: Inferno never pressed: situational: a one-hour cooldown that summons an Infernal the fight lab does not model (the lane session, 2026-11-21)",
      "Lg: Shadow Ward never pressed: situational: absorbs one school (the audit session, 2026-11-21)",
+     "Lg: Soul Fire never pressed; forced: LEAD: filler at 50: -0.67%: the forced run cast it as the filler at 50 without its Soul Shard (0.67% faster per kill); the lab keeps no shards, so it is a page note, not a rotation line (the Delegator's ruling, 2026-12-09)",
      "Ll: parses to 0: **Bane of Doom** (rank 1) parses to no damage: \"Afflicts the target with impending doom, causing 1,742 Shadow damage after 1 min. If the target dies from this\" (its hit lands a minute after the cast, after every leveling fight has ended (a recorded Lg verdict))",
      "Ll: parses to 0: **Fire Shield** (rank 5) parses to no damage: \"Surrounds the target in a shield of fire. Every strike against the target causes 13 Fire damage to the attacke\" (a demon's spell the lab never casts (the Voidwalker presses Torment; the Imp's Firebolt is its swing))",
      "Ll: parses to 0: **Inferno** (rank 1) parses to no damage: \"Summons a meteor from the Twisting Nether, causing 200 Fire damage and stunning all enemy targets in the area \" (a one-hour cooldown that summons an Infernal the lab does not model (a recorded Lg verdict))",

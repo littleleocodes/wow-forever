@@ -12,7 +12,7 @@
 
 > 🔬 Derived build: found by this project's open leveling search (every legal build, no tree rule, in the fight lab, this project's leveling simulator; the winner picked by a race at levels 20-60). A model of the beta, to check at launch.
 
-**Signature spells:** 87% of the damage at level 60 in the fight lab comes from the spec's core spells (melee, Hemorrhage, Ghostly Strike, Ambush, Eviscerate; this build never casts Sinister Strike) (the spec's rule: at least 60%; **Ghostly Strike** cast at level 60).
+*Signature spells (**Ghostly Strike**): not checked for this build in its rotation yet (fightlab/signature_audit.py).*
 
 ## How to play
 
@@ -34,16 +34,16 @@
 
 ## Why this rotation
 
-Combat-Subtlety levels on Subtlety's openers and Combat's finishers: **Premeditation** (24) and a stealth opener, **Ambush** on most pulls, start the fight at up to 4 points, **Sinister Strike** builds until **Hemorrhage** (32) takes over, **Ghostly Strike** (25) goes in on its cooldown, and **Eviscerate** finishes.
+Combat-Subtlety levels on Subtlety's openers and Combat's finishers: **Premeditation** (24) and a stealth opener, **Ambush** on most pulls, start the fight at up to 4 points, **Sinister Strike** builds until **Hemorrhage** (33) takes over, **Ghostly Strike** (25) goes in on its cooldown, and **Eviscerate** finishes.
 
 **Why it works**
 
 - From stealth, **Premeditation** (level 24) adds 2 points (a 2-minute cooldown, so about one pull in six or seven) and **Initiative** (1 rank at 23, all 3 by 29) makes your opener add a second one: up to 4 points before your first builder.
-- Open with **Ambush** from level 18: **Opportunity** (5 ranks by 18) and **Improved Ambush** (19, 30-31) make it hit harder and crit more, and the fight lab opens with it on every pull at 20 and from 30. In between, until **Improved Ambush** takes its last two points, **Garrote** rank 2 (22) outweighs **Ambush** on the mobs that will take a while to kill: at 23-25 the fight lab opens with **Garrote** on about half the pulls. **Garrote** is also the opener before 18 (14-17), and the fight lab casts it after a **Ghostly Strike**, whose next **Garrote** needs no stealth (**Dirty Deeds** lets it land from the front), when no bleed is on the mob and it has more than half its health.
-- **Sinister Strike** builds to 31. **Hemorrhage** (32: it needs 20 points in Subtlety and 3 ranks of **Serrated Blades**) takes over: 35 energy for 145% weapon damage with a dagger, and your **Garrote** bleeds 15% harder for 15 seconds after it. **Efficient Strikes** (44-45) cut its cost by 5.
+- Open with **Ambush** from level 18: **Opportunity** (5 ranks by 18) and **Improved Ambush** (19, 26-27) make it hit harder and crit more, and the fight lab opens with it on most pulls at 20 and from 30. In between, until **Improved Ambush** takes its last two points, **Garrote** rank 2 (22) outweighs **Ambush** on the mobs that will take a while to kill: at 23-25 the fight lab opens with **Garrote** on about half the pulls. **Garrote** is also the opener before 18 (14-17), and the fight lab casts it after a **Ghostly Strike**, whose next **Garrote** needs no stealth (**Dirty Deeds** lets it land from the front), when no bleed is on the mob and it has more than half its health.
+- **Sinister Strike** builds to 32. **Hemorrhage** (33: it needs 20 points in Subtlety and 3 ranks of **Serrated Blades**) takes over: 35 energy for 145% weapon damage with a dagger, and your **Garrote** bleeds 15% harder for 15 seconds after it. **Efficient Strikes** (37-38) cut its cost by 5.
 - **Ghostly Strike** (level 25) goes in on its 20-second cooldown: 180% weapon damage with a dagger, 15% more dodge for 7 seconds. With **Setup** (12-14, 45% at 3 ranks) a dodge can add a combo point.
-- At 5 points, wait for the energy for **Eviscerate** rather than press a builder whose point would be lost, and cast it earlier when it would kill the mob. **Coup de Grace** (33-35) makes it hit 20% harder.
-- Pull the next mob within 20 seconds of a kill: **Remorseless Attacks** (26-27) gives your next **Ambush**, **Sinister Strike** or **Ghostly Strike** 40% more crit chance; **Hemorrhage** does not use it.
+- At 5 points, wait for the energy for **Eviscerate** rather than press a builder whose point would be lost, and cast it earlier when it would kill the mob. **Coup de Grace** (34-36) makes it hit 20% harder.
+- Pull the next mob within 20 seconds of a kill: **Remorseless Attacks** (28-29) gives your next **Ambush**, **Sinister Strike** or **Ghostly Strike** 40% more crit chance; **Hemorrhage** does not use it.
 
 **Caveats**
 
@@ -73,24 +73,23 @@ One point per level from 10, in this order:
 | 23 | Initiative (Subtlety) | 1 |
 | 24 | Premeditation (Subtlety) | 1 |
 | 25 | Ghostly Strike (Subtlety) | 1 |
-| 26-27 | Remorseless Attacks (Assassination) | 2 |
-| 28-29 | Initiative (Subtlety) | 2 |
-| 30-31 | Improved Ambush (Subtlety) | 2 |
-| 32 | Hemorrhage (Subtlety) | 1 |
-| 33-35 | Coup de Grace (Combat) | 3 |
-| 36-37 | Lightning Reflexes (Combat) | 2 |
-| 38-40 | Precision (Combat) | 3 |
-| 41-42 | Deflection (Combat) | 2 |
-| 43 | Lightning Reflexes (Combat) | 1 |
-| 44-45 | Efficient Strikes (Combat) | 2 |
-| 46-47 | Composure (Combat) | 2 |
-| 48 | Flawless Execution (Combat) | 1 |
-| 49-50 | Weapon Expertise (Combat) | 2 |
-| 51-53 | Aggression (Combat) | 3 |
-| 54-55 | Dual Wield Specialization (Combat) | 2 |
-| 56-57 | Hack and Slash (Combat) | 2 |
-| 58-59 | Flash of Steel (Combat) | 2 |
-| 60 | Malice (Assassination) | 1 |
+| 26-27 | Improved Ambush (Subtlety) | 2 |
+| 28-29 | Remorseless Attacks (Assassination) | 2 |
+| 30 | Malice (Assassination) | 1 |
+| 31-32 | Initiative (Subtlety) | 2 |
+| 33 | Hemorrhage (Subtlety) | 1 |
+| 34-36 | Coup de Grace (Combat) | 3 |
+| 37-38 | Efficient Strikes (Combat) | 2 |
+| 39-41 | Precision (Combat) | 3 |
+| 42-43 | Deflection (Combat) | 2 |
+| 44-46 | Lightning Reflexes (Combat) | 3 |
+| 47-48 | Composure (Combat) | 2 |
+| 49 | Flawless Execution (Combat) | 1 |
+| 50-52 | Aggression (Combat) | 3 |
+| 53-54 | Weapon Expertise (Combat) | 2 |
+| 55-56 | Dual Wield Specialization (Combat) | 2 |
+| 57-58 | Hack and Slash (Combat) | 2 |
+| 59-60 | Flash of Steel (Combat) | 2 |
 
 ## The numbers
 
@@ -98,12 +97,14 @@ One point per level from 10, in this order:
 |---|---|---|
 | 20 | 18 | 13 |
 | 30 | 19 | 13 |
-| 40 | 22 | 17 |
-| 50 | 20 | 17 |
-| 60 | 20 | 15 |
+| 40 | 20 | 16 |
+| 50 | 19 | 16 |
+| 60 | 18 | 14 |
 
 **In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. Casters gain the most (25-40% faster), physical specs 9-20%. The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-04 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71139). Simulations, not in-game measurements. Between fights, your own health and mana regeneration keeps running while you eat and drink, as on Classic's servers; not yet checked against a Forever combat log. Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-09 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309). Simulations, not in-game measurements. Between fights, your own health and mana regeneration keeps running while you eat and drink, as on Classic's servers; not yet checked against a Forever combat log. Do not hand-edit.*
+
+*The live client is 1.60.1.71346 (2026-12-09); the spell and talent text these pages quote is on 1.60.1.71309; an update follows.*
 

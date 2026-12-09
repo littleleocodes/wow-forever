@@ -7,7 +7,7 @@
 | **Build** | 31/18/2 (Assassination / Combat / Subtlety) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -33,7 +33,7 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `combat-d
 | **Relentless Strikes** | 1/5 | unchanged | Your finishing moves have a 4% chance per Combo Point to restore 25 Energy. |
 | **Venom** | 1/1 | **NEW** | Causes your Shank ability to increase your Poison damage by 30% and your chance to apply Poisons by 20% for 6 sec. |
 | **Seal Fate** | 3/3 | moved | Your critical strikes from abilities that add Combo Points have a 100% chance to add an additional Combo Point. |
-| **Mutilate** | 1/1 | **NEW** | Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points. |
+| **Mutilate** | 1/1 | **NEW** | Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points. |
 
 ### Combat (18)
 
@@ -44,7 +44,7 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `combat-d
 | **Precision** | 3/3 | changed | Improves your chance to hit by 3%. |
 | **Puncturing Wounds** | 3/3 | **NEW** | Increases the critical strike chance of your Backstab by 30% and your Mutilate by 15%, and gives Backstab a 45% chance to add an additional Combo Point. |
 | **Riposte** | 1/1 | unchanged | A strike that becomes active after parrying an opponent's attack. This attack deals 150% weapon damage and disarms the target for 6 sec. |
-| **Aggression** | 2/3 | changed | Increases the damage of your Sinister Strike and Eviscerate abilities by 10%. |
+| **Aggression** | 2/3 | changed | Increases the damage of your Sinister Strike and Eviscerate abilities by 20%. |
 | **Flawless Execution** | 1/1 | **NEW** | Reduces the Energy cost of your Eviscerate ability by 15. |
 
 ### Subtlety (2)
@@ -104,16 +104,16 @@ What this build casts per kill ([report](../fightlab/combat-daggers-raid.md), al
 
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
-| Melee | 6.4 | 7.4 | 8.0 | 8.2 | 7.6 | 12% |
-| Melee (off-hand) | 5.8 | 6.8 | 7.5 | 7.7 | 7.1 | 6% |
-| Mutilate | 0.0 | 0.0 | 2.7 | 3.0 | 2.9 | 18% |
-| Eviscerate | 0.5 | 0.7 | 1.5 | 1.8 | 1.9 | 29% |
-| Shank | 0.0 | 1.7 | 1.8 | 1.9 | 1.8 | 1% |
+| Melee | 6.1 | 7.1 | 7.4 | 7.5 | 6.6 | 11% |
+| Melee (off-hand) | 5.5 | 6.5 | 6.9 | 7.0 | 6.2 | 5% |
+| Mutilate | 0.0 | 0.0 | 2.5 | 2.8 | 2.6 | 18% |
+| Eviscerate | 0.5 | 0.7 | 1.4 | 1.7 | 1.8 | 32% |
+| Shank | 0.0 | 1.6 | 1.7 | 1.7 | 1.6 | 1% |
 | Garrote | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 12% |
-| Riposte | 0.0 | 0.0 | 0.0 | 0.0 | 0.9 | 3% |
+| Riposte | 0.0 | 0.0 | 0.0 | 0.0 | 0.8 | 2% |
 | Cold Blood | 0.0 | 0.1 | 0.1 | 0.1 | 0.1 | 0% |
 | Evasion | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
-| Sinister Strike | 3.4 | 4.4 | 0.0 | 0.0 | 0.0 | 0% |
+| Sinister Strike | 3.3 | 4.2 | 0.0 | 0.0 | 0.0 | 0% |
 
 ## Notes
 

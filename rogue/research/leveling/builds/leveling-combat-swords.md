@@ -7,7 +7,7 @@
 | **Build** | 31/20/0 (Assassination / Combat / Subtlety) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 | **Based on** | Classic baseline `leveling-combat-swords` |
 
 ## Summary
@@ -33,7 +33,7 @@ Allocation and order adopted on 2026-09-26 from `cand-combat-r6`, the fastest bu
 | **Relentless Strikes** | 1/5 | unchanged | Your finishing moves have a 4% chance per Combo Point to restore 25 Energy. |
 | **Venom** | 1/1 | **NEW** | Causes your Shank ability to increase your Poison damage by 30% and your chance to apply Poisons by 20% for 6 sec. |
 | **Seal Fate** | 3/3 | moved | Your critical strikes from abilities that add Combo Points have a 100% chance to add an additional Combo Point. |
-| **Mutilate** | 1/1 | **NEW** | Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points. |
+| **Mutilate** | 1/1 | **NEW** | Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points. |
 
 ### Combat (20)
 
@@ -47,7 +47,7 @@ Allocation and order adopted on 2026-09-26 from `cand-combat-r6`, the fastest bu
 | **Puncturing Wounds** | 3/3 | **NEW** | Increases the critical strike chance of your Backstab by 30% and your Mutilate by 15%, and gives Backstab a 45% chance to add an additional Combo Point. |
 | **Endurance** | 1/2 | changed | Reduces the cooldown of your Sprint and Evasion abilities by 30%. |
 | **Riposte** | 1/1 | unchanged | A strike that becomes active after parrying an opponent's attack. This attack deals 150% weapon damage and disarms the target for 6 sec. |
-| **Aggression** | 1/3 | changed | Increases the damage of your Sinister Strike and Eviscerate abilities by 5%. |
+| **Aggression** | 1/3 | changed | Increases the damage of your Sinister Strike and Eviscerate abilities by 10%. |
 | **Flawless Execution** | 1/1 | **NEW** | Reduces the Energy cost of your Eviscerate ability by 15. |
 
 ### Subtlety (0)
@@ -120,13 +120,13 @@ What this build casts per kill ([report](../fightlab/combat-swords-raid.md), all
 
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
-| Melee | 4.2 | 5.0 | 5.6 | 5.4 | 5.2 | 12% |
-| Melee (off-hand) | 3.6 | 4.5 | 5.1 | 4.9 | 4.7 | 6% |
-| Sinister Strike | 3.2 | 4.2 | 4.1 | 4.7 | 4.7 | 22% |
-| Eviscerate | 0.4 | 0.6 | 1.3 | 1.6 | 1.7 | 28% |
-| Shank | 0.0 | 1.6 | 1.8 | 1.8 | 1.7 | 1% |
+| Melee | 4.0 | 4.8 | 5.3 | 5.0 | 4.7 | 11% |
+| Sinister Strike | 3.1 | 4.0 | 3.9 | 4.4 | 4.3 | 21% |
+| Melee (off-hand) | 3.4 | 4.3 | 4.8 | 4.5 | 4.2 | 5% |
+| Eviscerate | 0.4 | 0.6 | 1.2 | 1.5 | 1.6 | 30% |
+| Shank | 0.0 | 1.5 | 1.7 | 1.7 | 1.5 | 1% |
 | Garrote | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 11% |
-| Riposte | 0.0 | 0.0 | 0.0 | 0.0 | 0.8 | 3% |
+| Riposte | 0.0 | 0.0 | 0.0 | 0.0 | 0.7 | 3% |
 | Cold Blood | 0.0 | 0.0 | 0.1 | 0.1 | 0.1 | 0% |
 | Evasion | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
 

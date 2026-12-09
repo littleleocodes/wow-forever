@@ -7,7 +7,7 @@
 | **Build** | 33/16/2 (Arms / Fury / Protection) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -39,9 +39,8 @@ The Arms leveling build the open leveling search found on 2026-11-21: every lega
 
 | Talent | Pts | vs Classic | Effect at this rank |
 |---|---|---|---|
-| **Booming Voice** | 1/5 | changed | Increases the area of effect of your Shouts by 10% and reduces the Rage cost by of your Shouts and Howls by 5%. |
 | **Cruelty** | 5/5 | changed | Improves your chance to get a critical strike with melee attacks by 5%. |
-| **Unbridled Wrath** | 4/5 | changed | Gives you a 48% chance to generate 1 additional Rage when you deal melee damage with a weapon. |
+| **Unbridled Wrath** | 5/5 | changed | Gives you a 60% chance to generate 1 additional Rage when you deal melee damage with a weapon. |
 | **Enrage** | 5/5 | changed | Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack. |
 | **Improved Execute** | 1/2 | changed | Reduces the Rage cost of your Execute ability by 3. |
 
@@ -74,8 +73,7 @@ The Arms leveling build the open leveling search found on 2026-11-21: every lega
 | 40 | Arms | Mortal Strike | 1 | 31/0/0 |
 | 41-45 | Fury | Cruelty | 5 | 31/5/0 |
 | 46 | Arms | Impale | 1 | 32/5/0 |
-| 47-50 | Fury | Unbridled Wrath | 4 | 32/9/0 |
-| 51 | Fury | Booming Voice | 1 | 32/10/0 |
+| 47-51 | Fury | Unbridled Wrath | 5 | 32/10/0 |
 | 52-56 | Fury | Enrage | 5 | 32/15/0 |
 | 57 | Fury | Improved Execute | 1 | 32/16/0 |
 | 58 | Arms | Improved Slam | 1 | 33/16/0 |
@@ -98,6 +96,7 @@ Not simulated in the fight lab; the class's leveling priority is on the [levelin
 
 ## Notes
 
+- 2026-12-09: leveling filler pass (fightlab/fl_filler_pass.py, 1500 fights a level): points that measured nothing, or held a tier open, moved: Booming Voice to Unbridled Wrath at 51 (gate: -0.1% seed 3, -0.1% seed 4, level-weighted time per kill).
 - 2026-11-21: leveling filler pass (fightlab/fl_filler_pass.py, 1500 fights a level): points that measured nothing, or held a tier open, moved: Lingering Rage to Booming Voice at 51 (gate that did nothing, no loss: -0.2% seed 3, -0.0% seed 4, level-weighted time per kill). Earlier: 2026-11-21: leveling filler pass (fightlab/fl_filler_pass.py, 1500 fights a level): points that measured nothing, or held a tier open, moved: Improved Execute to Improved Slam at 58 (tie-break: -0.1% seed 3, -0.1% seed 4, level-weighted time per kill).
 - +2.2% faster than the hand draft leveling-arms, over the replacement bar: this build is the spec's leveling pick, the hand draft stays as the alternative.
 - Race at levels 20-60 (seed 3, 3,000 fights per level; level-weighted seconds per kill, lower is faster): this build 23.92; opt-arms-2h-raid-leveling-st 24.37, leveling-arms 24.45. The search simulated 25,870 builds.

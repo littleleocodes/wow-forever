@@ -73,7 +73,7 @@ Planned per-class addition: `professions/`.
 
 ## Classes
 
-| Class | Classic baseline builds | Forever tree (beta client 1.60.1.71139) | Forever builds | Scenario folders |
+| Class | Classic baseline builds | Forever tree (beta client 1.60.1.71309) | Forever builds | Scenario folders |
 |---|---|---|---|---|
 | [Druid](../druid/README.md) | 7 | 52 talents | 7 hand drafts + 13 derived + 9 optimizer builds | [leveling](../druid/research/leveling/README.md) · [raid](../druid/research/raid/README.md) · [pvp](../druid/research/pvp/README.md) |
 | [Hunter](../hunter/README.md) | 5 | 50 talents | 12 hand drafts + 16 derived + 11 optimizer builds | [leveling](../hunter/research/leveling/README.md) · [raid](../hunter/research/raid/README.md) · [pvp](../hunter/research/pvp/README.md) |

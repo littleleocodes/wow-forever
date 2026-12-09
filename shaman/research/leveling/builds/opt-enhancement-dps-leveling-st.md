@@ -7,7 +7,7 @@
 | **Build** | 12/31/8 (Elemental / Enhancement / Restoration) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -39,7 +39,7 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `enhancem
 | **Improved Ghost Wolf** | 2/2 | changed | Reduces the cast time of your Ghost Wolf spell by 3.0 sec, and Ghost Wolf may be used indoors. |
 | **Stormstrike** | 1/1 | changed | Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec. |
 | **Mental Quickness** | 2/2 | **NEW** | Increases your spell damage and healing by up to 30% of your Intellect. |
-| **Maelstrom Weapon** | 1/5 | **NEW** | When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 6 times per minute. |
+| **Maelstrom Weapon** | 1/5 | **NEW** | Increases your chance to hit with spells by 1% and when you deal damage with a melee attack, you have a chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 3%. Stacks up to 5 times. Lasts 30 sec. Activates about 6 times per minute. |
 | **Rage of the Farseer** | 1/1 | **NEW** | Increases your attack speed by 30% for 25 sec. |
 
 ### Restoration (8)
@@ -100,14 +100,14 @@ What this build casts per kill ([report](../fightlab/enhancement-dps.md), all le
 
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
-| Melee | 3.1 | 3.2 | 3.4 | 3.8 | 4.2 | 29% |
+| Melee | 3.1 | 3.1 | 3.4 | 3.8 | 4.1 | 29% |
 | Earth Shock | 2.0 | 0.9 | 1.0 | 2.1 | 2.3 | 38% |
-| Stormstrike | 0.0 | 1.5 | 1.7 | 1.8 | 1.9 | 13% |
-| Searing Totem | 1.0 | 0.8 | 0.8 | 0.8 | 0.7 | 5% |
-| Lightning Shield | 0.6 | 0.6 | 0.7 | 0.7 | 0.7 | 12% |
+| Stormstrike | 0.0 | 1.5 | 1.6 | 1.8 | 1.9 | 13% |
+| Searing Totem | 1.0 | 0.9 | 0.9 | 0.8 | 0.8 | 5% |
+| Lightning Shield | 0.6 | 0.6 | 0.7 | 0.7 | 0.8 | 12% |
 | Lightning Bolt | 0.0 | 0.0 | 0.0 | 0.0 | 0.2 | 3% |
 | Flame Shock | 0.0 | 1.1 | 1.2 | 0.0 | 0.0 | 0% |
-| Windfury | 0.0 | 1.6 | 0.0 | 0.0 | 0.0 | 0% |
+| Windfury | 0.0 | 1.5 | 0.0 | 0.0 | 0.0 | 0% |
 
 ## Notes
 

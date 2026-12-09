@@ -80,17 +80,17 @@ Talent-by-talent check against the Forever beta-client trees (`../forever/talent
 | Balance | Improved Moonfire | 5 | unknown | not found in Forever data |
 | Balance | Improved Thorns | 3 | **REMOVED** | removed from Classic |
 | Balance | Nature's Reach | 2 | changed | tier 2, max 2 — tooltip changed; was Balance row 3, col 4 |
-| Balance | Vengeance | 5 | changed | tier 4, max 5 — tooltip changed; prerequisite changed in build 1.60.1.71139: was improved moonfire |
-| Balance | Improved Starfire | 5 | changed | tier 4, max 2 — tooltip changed; max rank 5 -> 2 in build 1.60.1.71139; tooltip changed in build 1.60.1.71139 (ranks 1, 2) |
+| Balance | Vengeance | 5 | changed | tier 4, max 5 — tooltip changed; prerequisite changed in build 1.60.1.71309: was improved moonfire |
+| Balance | Improved Starfire | 5 | changed | tier 4, max 2 — tooltip changed; max rank 5 -> 2 in build 1.60.1.71309; tooltip changed in build 1.60.1.71309 (ranks 1, 2) |
 | Balance | Nature's Grace | 1 | changed | tier 5, max 1 — tooltip changed |
 | Balance | Moonglow | 3 | changed | tier 2, max 3 — tooltip changed; was Balance row 5, col 3 |
 | Balance | Moonfury | 5 | unknown | not found in Forever data |
-| Balance | Moonkin Form | 1 | changed | tier 7, max 1 — tooltip changed; tooltip changed in build 1.60.1.71139 (ranks 1) |
+| Balance | Moonkin Form | 1 | changed | tier 7, max 1 — tooltip changed; tooltip changed in build 1.60.1.71309 (ranks 1) |
 | Restoration | Improved Mark of the Wild | 5 | **REMOVED** | removed from Classic |
-| Restoration | Nature's Focus | 5 | changed | tier 1, max 5 — tooltip changed; was Restoration row 2, col 2; tooltip changed in build 1.60.1.71139 (ranks 1, 2, 3, 4, 5) |
-| Restoration | Reflection | 3 | changed | tier 2, max 3 — tooltip changed; moved in build 1.60.1.71139: was row 3, col 2 |
+| Restoration | Nature's Focus | 5 | changed | tier 1, max 5 — tooltip changed; was Restoration row 2, col 2; tooltip changed in build 1.60.1.71309 (ranks 1, 2, 3, 4, 5) |
+| Restoration | Reflection | 3 | changed | tier 2, max 3 — tooltip changed; moved in build 1.60.1.71309: was row 3, col 2 |
 | Restoration | Insect Swarm | 1 | moved-tree | now in Balance, tier 4 |
-| Restoration | Subtlety | 2 | changed | tier 3, max 3 — max rank 5 → 3; tooltip changed; was Restoration row 3, col 4; moved in build 1.60.1.71139: was row 2, col 2 |
+| Restoration | Subtlety | 2 | changed | tier 3, max 3 — max rank 5 → 3; tooltip changed; was Restoration row 3, col 4; moved in build 1.60.1.71309: was row 2, col 2 |
 
 **8 point(s) of this build no longer exist in Forever** and must be re-spent; see `../forever/README.md` for how they were re-spent.
 

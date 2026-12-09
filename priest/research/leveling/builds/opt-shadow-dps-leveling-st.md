@@ -7,7 +7,7 @@
 | **Build** | 16/2/33 (Discipline / Holy / Shadow) |
 | **Role** | DPS — Leveling |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -42,9 +42,9 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `shadow-d
 | **Shadow Reach** | 2/2 | changed | Increases the range of your offensive Shadow spells by 20%. |
 | **Improved Mind Blast** | 1/5 | changed | Reduces the cooldown of your Mind Blast spell by 0.5 sec. |
 | **Mind Flay** | 1/1 | changed | Assault the target's mind with Shadow energy, causing 63 Shadow damage over 3 sec and slowing their movement speed by 50%. |
-| **Improved Mind Flay** | 2/2 | **NEW** | Each instance of damage of Mind Flay deals 20% more damage than its previous instance of damage. |
+| **Improved Mind Flay** | 2/2 | **NEW** | Each instance of damage of Mind Flay deals 35% more damage than its previous instance of damage. |
 | **Vampiric Embrace** | 1/1 | changed | Afflicts your target with Shadow energy that causes all party members to be healed for 10% of any Shadow spell damage you deal for 30 sec. You receive 100% increased healing on yourself from this effect. |
-| **Shadow Weaving** | 3/3 | changed | Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times. |
+| **Shadow Weaving** | 3/3 | changed | Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times. |
 | **Early Demise** | 2/2 | **NEW** | Increases Shadow Word: Death's critical strike chance on targets at or below 20% health by 30%. |
 | **Darkness** | 5/5 | changed | Increases your Shadow damage done by 10%. |
 | **Shadowform** | 1/1 | changed | Assume Shadowform, increasing your Shadow damage by 10%, reducing the Mana cost of all Shadow spells by 50%, increasing the critical strike damage bonus of your Shadow spells by 100%, and reducing Physical damage taken by you by 15%. However, you may not cast healing spells while in this form. |
@@ -91,21 +91,21 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `shadow-d
 
 Single-target leveling fights against normal mobs of your level: Power Word: Shield and Inner Fire before the pull, Mind Blast at 30 yd, Shadow Word: Pain, Mind Flay channels (50% slow) and Mind Blast on cooldown while the mob walks in and once it is on you (the shield stops pushback while it holds), Vampiric Embrace and Devouring Plague heal, Shadow Word: Death below 20%, wand to finish without overkill; Psychic Scream when health runs low. Between fights: 2 s loot, 6 s travel, Renew (not in Shadowform), conjured water below 35% mana, food below 65% health; a death costs 90 s.
 
-**Tuned rules** (`fightlab/rotation_opt.py`, 2026-11-15, on top of the priority below): SHIELD_BELOW = 0.5; never cast Devouring Plague; never cast Smite; eat below 40% health; drink below 15% mana; WAND_BELOW = 0.3. Together +29.9% time per kill saved for `shadow-open-leveling` (level-weighted, a third seed of 3000 fights per level).
+**Tuned rules** (`fightlab/rotation_opt.py`, 2026-12-08, on top of the priority below): WAND_BELOW = 0.0. Together +0.5% time per kill saved for `shadow-open-leveling` (level-weighted, a third seed of 3000 fights per level).
 
 What this build casts per kill ([report](../fightlab/shadow-dps.md), all leveling builds: [leveling rotations](../rotation.md)):
 
 | Ability | L20 casts/kill | L30 casts/kill | L40 casts/kill | L50 casts/kill | L60 casts/kill | Damage at L60 |
 |---|---|---|---|---|---|---|
-| Mind Flay | 2.1 | 2.3 | 3.0 | 2.6 | 2.6 | 46% |
-| Mind Blast | 2.0 | 2.2 | 2.1 | 2.2 | 1.3 | 20% |
-| Shadow Word: Pain | 1.0 | 1.0 | 1.0 | 1.1 | 1.0 | 16% |
-| Shadow Word: Death | 0.0 | 0.0 | 1.0 | 1.0 | 0.8 | 17% |
-| Vampiric Embrace | 0.0 | 0.0 | 0.0 | 0.9 | 0.6 | 0% |
-| Wand | 4.0 | 5.0 | 2.5 | 3.2 | 0.5 | 1% |
+| Mind Flay | 2.9 | 3.7 | 3.8 | 3.5 | 2.5 | 51% |
+| Mind Blast | 2.0 | 2.0 | 2.0 | 2.0 | 1.1 | 18% |
+| Shadow Word: Pain | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 | 15% |
+| Shadow Word: Death | 0.0 | 0.0 | 1.0 | 0.9 | 0.7 | 15% |
+| Vampiric Embrace | 0.0 | 0.0 | 0.0 | 0.8 | 0.6 | 0% |
+| Wand | 1.9 | 2.1 | 1.0 | 1.2 | 0.5 | 1% |
 | Power Word: Shield | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
-| Psychic Scream | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
 | Flash Heal | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
+| Psychic Scream | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0% |
 
 ## Notes
 

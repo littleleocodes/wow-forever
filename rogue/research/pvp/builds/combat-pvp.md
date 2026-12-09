@@ -7,7 +7,7 @@
 | **Build** | 2/31/18 (Assassination / Combat / Subtlety) |
 | **Role** | DPS — PvP |
 | **Status** | Draft |
-| **Data** | WoW: Forever beta client build 1.60.1.71139 (2026-12-04 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
+| **Data** | WoW: Forever beta client build 1.60.1.71309 (2026-12-08 snapshot in `_reference/data/forever-talents/`) — **subject to change before launch** |
 
 ## Summary
 
@@ -33,7 +33,7 @@ The Combat PvP build derived on 2026-09-30 (derive_pvp.py): the stats model's Pv
 | **Precision** | 3/3 | changed | Improves your chance to hit by 3%. |
 | **Endurance** | 2/2 | changed | Reduces the cooldown of your Sprint and Evasion abilities by 60%. |
 | **Riposte** | 1/1 | unchanged | A strike that becomes active after parrying an opponent's attack. This attack deals 150% weapon damage and disarms the target for 6 sec. |
-| **Aggression** | 3/3 | changed | Increases the damage of your Sinister Strike and Eviscerate abilities by 15%. |
+| **Aggression** | 3/3 | changed | Increases the damage of your Sinister Strike and Eviscerate abilities by 30%. |
 | **Flawless Execution** | 1/1 | **NEW** | Reduces the Energy cost of your Eviscerate ability by 15. |
 | **Improved Kick** | 2/2 | unchanged | Gives your Kick ability a 100% chance to Silence the target for 2 sec. |
 | **Weapon Expertise** | 2/2 | changed | Reduces the chance for your attacks to be Dodged or Parried by 2%. |

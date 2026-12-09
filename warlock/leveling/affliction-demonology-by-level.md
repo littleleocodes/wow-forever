@@ -122,7 +122,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 - The fight lab casts **Fear** about once a mob at these levels: the Imp's **Firebolt** deals damage but holds nothing. The Voidwalker arrives at 10.
 
-*Fight lab, seconds per kill: 24 at level 8. Presses per kill at level 8: Wand 5.1, Fear 1.3, Corruption 1.1, Bane of Agony 1.0, Immolate 0.9.*
+*Fight lab, seconds per kill: 24 at level 8. Presses per kill at level 8: Wand 5.2, Fear 1.4, Corruption 1.1, Bane of Agony 1.0, Immolate 0.9.*
 
 ## Levels 10-19: The Voidwalker tanks
 
@@ -152,7 +152,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Unholy Power** (10-14) adds 10% to the Voidwalker's damage. **Demonic Energies** (15, 19) heals it for 15% of your spell damage and gives it the mana of each **Life Tap**. **Improved Voidwalker** (16-18) makes **Torment** and **Consume Shadows** 30% stronger.
 - **Searing Pain** (18) waits for **Demonic Brand** at 27.
 
-*Fight lab, seconds per kill: 21 at level 10, 27 at level 19. Presses per kill at level 10: Wand 4.8, Torment 2.7, Bane of Agony 1.1, Immolate 1.0, Corruption 1.0.*
+*Fight lab, seconds per kill: 22 at level 10, 27 at level 19. Presses per kill at level 10: Wand 4.8, Torment 2.7, Bane of Agony 1.1, Immolate 1.0, Corruption 1.0.*
 
 ## Levels 20-26: A tougher Voidwalker
 
@@ -179,7 +179,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Demonic Sacrifice** (25) is only the step to **Soul Link**: never sacrifice your tank.
 - **Demon Armor** (20) replaces **Demon Skin**. **Rain of Fire** (20) is for packs: one mob at a time never needs it.
 
-*Fight lab, seconds per kill: 26 at level 20, 29 at level 26. Presses per kill at level 20: Wand 7.6, Torment 3.5, Bane of Agony 1.1, Corruption 1.0, Immolate 1.0, Shadow Bolt 0.1.*
+*Fight lab, seconds per kill: 27 at level 20, 30 at level 26. Presses per kill at level 20: Wand 7.5, Torment 3.5, Bane of Agony 1.1, Corruption 1.0, Immolate 1.0, Shadow Bolt 0.1.*
 
 ## Levels 27-29: Demonic Brand
 
@@ -197,7 +197,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 1. Send the Voidwalker in with **Corruption** (Mouse 4), on a mob above about a third of its health; its **Torment** holds the mob.
 2. **Bane of Agony** on a mob above about a third of its health.
-3. **Searing Pain** (Mouse 5) whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 30% of your mana.
+3. **Searing Pain** (Mouse 5) whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 15% of your mana.
 4. **Immolate** while you have more than half your mana.
 5. Your wand until the mob dies.
 
@@ -205,7 +205,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 - **Searing Pain** is no finisher here: the tuned rules cast it only on a mob above a third of its health. **Banish** (28) holds a second mob if it is a demon or an elemental.
 
-*Fight lab, seconds per kill: 30 at level 27. Presses per kill at level 27: Wand 9.4, Torment 4.2, Searing Pain 2.2, Corruption 1.0, Bane of Agony 1.0, Immolate 0.1.*
+*Fight lab, seconds per kill: 31 at level 27. Presses per kill at level 27: Wand 8.1, Torment 4.1, Searing Pain 2.6, Corruption 1.0, Bane of Agony 1.0, Immolate 0.3, Shadow Bolt 0.1.*
 
 ## Levels 30-41: Soul Link
 
@@ -223,7 +223,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 1. Send the Voidwalker in with **Corruption** (Mouse 4), on a mob above about a third of its health; its **Torment** holds the mob.
 2. **Bane of Agony** on a mob above about a third of its health.
-3. **Searing Pain** (Mouse 5) whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 30% of your mana.
+3. **Searing Pain** (Mouse 5) whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 15% of your mana.
 4. **Immolate** while you have more than half your mana.
 5. Your wand until the mob dies.
 
@@ -233,7 +233,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - The Affliction points start at 34: **Improved Life Tap** (34-35) adds 20% to every **Life Tap**. **Suppression** (36, then 41-43 and 57) gives up to 5% hit and cuts your threat by up to 20%, so the Voidwalker keeps the mob. **Improved Corruption** (37-40, 47) shortens **Corruption**'s cast; it is instant from 47.
 - **Howl of Terror** (40) fears every mob near you: the escape from a pull that brings friends (Shift+F).
 
-*Fight lab, seconds per kill: 31 at level 30, 35 at level 40, 35 at level 41. Presses per kill at level 30: Wand 9.9, Torment 4.5, Searing Pain 1.7, Corruption 1.0, Bane of Agony 1.0, Immolate 0.4.*
+*Fight lab, seconds per kill: 32 at level 30, 35 at level 40, 35 at level 41. Presses per kill at level 30: Wand 9.7, Torment 4.4, Searing Pain 1.7, Corruption 1.0, Bane of Agony 1.0, Immolate 0.5.*
 
 ## Levels 42-43: Death Coil
 
@@ -251,7 +251,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 1. Send the Voidwalker in with **Corruption** (Mouse 4), on a mob above about a third of its health; its **Torment** holds the mob.
 2. **Bane of Agony** on a mob above about a third of its health.
-3. **Searing Pain** (Mouse 5) whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 30% of your mana.
+3. **Searing Pain** (Mouse 5) whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 15% of your mana.
 4. **Immolate** while you have more than half your mana.
 5. Your wand until the mob dies.
 
@@ -259,7 +259,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 - **Immolate** only while you have more than half your mana: **Searing Pain** and the dots share it.
 
-*Fight lab, seconds per kill: 35 at level 42. Presses per kill at level 42: Wand 13.1, Torment 5.2, Searing Pain 1.8, Corruption 1.2, Bane of Agony 1.0.*
+*Fight lab, seconds per kill: 36 at level 42. Presses per kill at level 42: Wand 12.8, Torment 5.1, Searing Pain 1.9, Corruption 1.2, Bane of Agony 1.0, Immolate 0.1.*
 
 ## Levels 44-53: Amplify Curse
 
@@ -277,7 +277,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 1. Send the Voidwalker in with **Corruption** (Mouse 4), on a mob above about a third of its health; its **Torment** holds the mob.
 2. **Bane of Agony** with key 1's macro (it adds Amplify Curse when that is ready), on a mob above about a third of its health.
-3. **Searing Pain** (Mouse 5) whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 30% of your mana.
+3. **Searing Pain** (Mouse 5) whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 15% of your mana.
 4. **Immolate** while you have more than half your mana.
 5. Your wand until the mob dies.
 
@@ -285,8 +285,9 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 - **Amplify Curse** (44): it is off the global cooldown, so the macro on key 1 casts it and the bane in one press when it is ready, and the plain bane otherwise.
 - **Improved Bane of Agony** (45-46) adds 10% to the bane. **Pandemic** (48, 52) and **Malevolence** (49-51, 53) make your dots crit more often and harder.
+- **Soul Fire** (48) as a filler is worth about 0.7% per kill in the fight lab (tried at 50) if you keep shards up, but each cast costs a Soul Shard, so about every second kill has to end on **Drain Soul**. The lab gives shards free and does not count that time, so the rotation leaves it out.
 
-*Fight lab, seconds per kill: 35 at level 44, 36 at level 50, 37 at level 53. Presses per kill at level 44: Wand 13.2, Torment 5.1, Searing Pain 1.5, Corruption 1.2, Bane of Agony 1.0.*
+*Fight lab, seconds per kill: 35 at level 44, 36 at level 50, 37 at level 53. Presses per kill at level 44: Wand 12.3, Torment 5.0, Searing Pain 1.8, Corruption 1.1, Bane of Agony 1.0, Immolate 0.1.*
 
 ## Levels 54-60: Siphon Life
 
@@ -304,7 +305,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 
 1. Send the Voidwalker in with **Corruption** (Mouse 4), on a mob above about a third of its health; its **Torment** holds the mob.
 2. **Bane of Agony** with key 1's macro (it adds Amplify Curse when that is ready), on a mob above about a third of its health. **Siphon Life** (key 3) on the same mobs.
-3. **Searing Pain** (Mouse 5) whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 30% of your mana.
+3. **Searing Pain** (Mouse 5) whenever the brand is gone, the Voidwalker is hitting the mob, the mob has more than a third of its health and you have more than 15% of your mana.
 4. **Immolate** while you have more than half your mana.
 5. Your wand until the mob dies.
 
@@ -313,7 +314,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - The third dot costs mana: **Life Tap** between fights, and in a fight only when you are short of mana and above 60% health.
 - **Pandemic** (55) and **Malevolence** (56) take their last points: your dots' critical strikes hit harder, and your Shadow spells crit 5% more often. **Suppression** (57) completes 5% hit and 20% less threat. **Grim Reach** (58) adds 10% to your Affliction spells' range. **Shadow Mastery** (59-60) adds 4% to your Shadow damage.
 
-*Fight lab, seconds per kill: 35 at level 54, 34 at level 60. Presses per kill at level 54: Wand 12.5, Torment 5.1, Corruption 1.2, Searing Pain 1.2, Bane of Agony 1.0, Siphon Life 1.0, Life Tap 0.1.*
+*Fight lab, seconds per kill: 35 at level 54, 35 at level 60. Presses per kill at level 54: Wand 10.7, Torment 4.9, Searing Pain 1.7, Corruption 1.1, Bane of Agony 1.0, Siphon Life 1.0, Immolate 0.2, Life Tap 0.2.*
 
 ## Between fights
 
@@ -329,4 +330,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - This hybrid plays the Demonology list with the Voidwalker's talents first and Affliction's dot talents after. The Demonology and Affliction guides in this folder show the two specs it is made of; the leveling index ranks the specs by time per kill. Its build changed on 2026-12-04 (client 1.60.1.71139): the same 27/24 split in the Demonology-first order levels 1.7% faster than the Affliction-first build this guide followed before.
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-04: the stages are hand-kept in `_reference/data/level-guides/warlock.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71139) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-09: the stages are hand-kept in `_reference/data/level-guides/warlock.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71309) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

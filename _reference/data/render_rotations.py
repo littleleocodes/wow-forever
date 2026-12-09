@@ -389,7 +389,10 @@ def spec_data(cls, spec, setting="dummy"):
                 continue
             cpm = sum(casts.get(i, 0.0) for i in cast_ids(ln["ids"])) / dur * 60
             need = [grant[i] for i in ln["ids"] if i in grant and grant[i] not in alloc]
-            per_line.append({"used": cpm >= MIN_CPM, "cpm": cpm, "why": f"needs the {need[0]} talent" if need else "its condition never held in these fights"})
+            # (2026-12-09) a line of several spells (a sequence: the Marksmanship turret's Summon Hawk, Summon Hawk, Arcane Shot) cannot fire
+            # without a talent one of them needs; its other spells' casts come from other lines, so the casts alone had read it as used
+            used = cpm >= MIN_CPM and not (need and len(set(ln["ids"])) > 1)
+            per_line.append({"used": used, "cpm": cpm, "why": f"needs the {need[0]} talent" if need else "its condition never held in these fights"})
         rows.append({"label": x["label"], "by": made_by(cls, x["label"]), "split": x.get("split") or "", "dps": x["dps"], "value": tval[x["label"]] if tpage else x.get("value"),
                      "threat": x.get("threat"), "dtps": x.get("dtps"), "oom": x.get("oom_seconds"), "shares": named_shares(x.get("shares")),
                      "raid": (env_by.get(x["label"]) or {}).get("raid"), "lines": per_line})
