@@ -422,6 +422,144 @@ def plain_coins(c):
 MOONCLOTH = 18560   # the Mooncloth craft's spell (the cooldowns export's spell_id)
 
 
+
+# ----------------------------------------------------------------------------------------------------------------------------------
+# The Azeroth Commerce Authority row (2026-12-09, the Delegator's draft with its edits; Blizzard's hotfix post, section 2026-12-08:
+# writs are one-time quests, two new one-time quests from Marcy Baker). Counts from ForeverTape's bags and bank, prices from the
+# add-on's prices.csv at every refresh.
+_AH = {}
+
+
+def ah(C):
+    """{item name: (cheapest copper, as_of)} from the add-on's prices.csv (the auction house's cheapest unit now)."""
+    if "p" not in _AH:
+        import csv
+        _AH["p"] = {}
+        f = (C["cfg"].get("ah") or {}).get("prices_csv")
+        try:
+            for r in csv.DictReader(open(f, encoding="utf-8")):
+                c = num(r.get("cheapest"))
+                if c:
+                    _AH["p"][r["name"]] = (c, num(r.get("as_of")))
+        except (OSError, TypeError, ValueError):
+            pass
+    return _AH["p"]
+
+
+def coins(c):
+    g, sv, cp = int(c) // G, int(c) // 100 % 100, int(c) % 100
+    if g:
+        return f"{g}g" + (f" {sv}s" if sv else "")
+    return f"{sv}s" if sv else f"{cp}c"
+
+
+def ah_coins(C, name, n=1):
+    v = ah(C).get(name)
+    return coins(v[0] * n) if v else None
+
+
+# (the Delegator, 2026-12-09: bundle lists from a fan site, forevergoldcraft.com/waylaid-crates; any one bundle fills a crate)
+CRATE_BUNDLES = {
+    "Artisan Curiosities": [(20, "Dream Dust"), (4, "Greater Nether Essence"), (6, "Small Brilliant Shard"), (2, "Large Brilliant Shard")],
+    "Artisan Fabrics": [(8, "Bolt of Runecloth"), (2, "Cured Thick Hide")],
+    "Artisan Ingots": [(2, "Dark Iron Bar"), (10, "Truesilver Bar"), (20, "Thorium Bar")],
+    "Artisan Textiles": [(40, "Runecloth"), (20, "Thick Leather"), (20, "Rugged Leather")],
+    "Artisan Ore": [(10, "Truesilver Ore"), (20, "Thorium Ore"), (20, "Dark Iron Ore")],
+    "Artisan Parts": [(5, "Thorium Widget"), (5, "Truesilver Transformer"), (2, "Thorium Tube")],
+    "Earthly Artisan Herbs": [(10, "Golden Sansam"), (20, "Sungrass"), (10, "Blindweed"), (10, "Ghost Mushroom"), (10, "Gromsblood")],
+    "Earthly Expert Herbs": [(20, "Liferoot"), (10, "Fadeleaf"), (10, "Goldthorn"), (10, "Khadgar's Whisker")],
+    "Flowering Expert Herbs": [(10, "Wintersbite"), (10, "Firebloom"), (20, "Purple Lotus"), (10, "Arthas' Tears")],
+    "Expert Curiosities": [(20, "Vision Dust"), (4, "Greater Mystic Essence"), (6, "Small Radiant Shard"), (2, "Large Radiant Shard")],
+    "Expert Ingots": [(20, "Mithril Bar"), (15, "Steel Bar"), (10, "Gold Bar")],
+    "Expert Ore": [(10, "Gold Ore"), (20, "Mithril Ore")],
+    "Expert Parts": [(8, "Iron Strut"), (5, "Mithril Tube"), (12, "Unstable Trigger"), (5, "Mithril Casing")],
+    "Expert Textiles": [(40, "Mageweave Cloth"), (20, "Heavy Leather")],
+    "Journeyman Curiosities": [(20, "Soul Dust"), (4, "Greater Astral Essence"), (6, "Small Glowing Shard"), (2, "Large Glowing Shard")],
+    "Journeyman Herbs": [(10, "Stranglekelp"), (10, "Bruiseweed"), (10, "Wild Steelbloom"), (10, "Grave Moss"), (10, "Kingsblood")],
+    "Journeyman Ore": [(10, "Silver Ore"), (20, "Iron Ore")],
+    "Journeyman Textiles": [(20, "Wool Cloth"), (40, "Silk Cloth"), (20, "Medium Leather")],
+    "Apprentice Curiosities": [(20, "Strange Dust"), (4, "Greater Magic Essence"), (6, "Small Glimmering Shard"), (2, "Large Glimmering Shard")],
+}
+CRATE_TIERS = ("Artisan", "Expert", "Journeyman", "Apprentice")
+WRIT_RE = re.compile(r"^Craftsman'?s Writ\s*[-:\u2013]\s*(.+)$")
+
+
+def aca_row(C, add):
+    """The Commerce row: standing, what Arcea holds, the two one-time quests, the writs priced by the item each needs, and a fold-out
+    with the cheapest fill per crate held (a bundle Arcea already holds whole is used first)."""
+    own, when = C["own"], C["bags_when"]
+    crates = {k[len("Waylaid Crate: "):]: v for k, v in own.items() if isinstance(k, str) and k.startswith("Waylaid Crate: ")}
+    writs = {}
+    for k, v in own.items():
+        m = WRIT_RE.match(k) if isinstance(k, str) else None
+        if m:
+            writs[m.group(1).strip()] = v
+    sealed = sum(v for k, v in own.items() if isinstance(k, str) and k.startswith("Sealed ") and "Writ" in k)
+    st = C["reps"].get("Azeroth Commerce Authority")
+    fr = currency(C, 3402, "Merchant's Favor")
+    fav = num(fr.get("quantity")) if fr else None
+    nc, nw = sum(crates.values()), sum(writs.values())
+    state = (f"{st['name']} {st['value']:,}/{st['max']:,} (your logout {C['logout']})" if st else "standing not in the armory") + (
+        f" and {fav} Merchant's Favor (ForeverTape, {read_at(fr['read_at'])})." if fav is not None else ".")
+    if nc or nw or sealed:
+        tiers = ", ".join(f"{t} {n}" for t in CRATE_TIERS for n in [sum(v for k, v in crates.items() if t in k)] if n)
+        state += (f" In your bags and bank ({when}): {nc} Waylaid Crates" + (f" ({tiers})" if tiers else "") + f", {nw} Craftsman's Writs"
+                  + (f" and {sealed} sealed writs" if sealed else "") + ".")
+    else:
+        state += f" No crates or writs in Arcea's bags or bank at {when} (ForeverTape)."
+    need = None
+    if st:
+        r = raw_rep(st)
+        need = max(0, STAND["Honored"] - r)
+    lines = [state,
+             "1. Stock and hand in 3 Waylaid Crates: You're Hired! (Marcy Baker; Shipping Label is done) gives 3,000 reputation, 25 Favor "
+             "and a Sealed Journeyman Writ.",
+             "2. Fulfil 3 writs: Special Deliveries (Marcy Baker) gives 4,000 reputation, 30 Favor and a sealed writ of your choice."]
+    if writs:
+        priced = sorted(((ah(C).get(w, (None,))[0], w, n) for w, n in writs.items()), key=lambda x: (x[0] is None, x[0] or 0))
+        lines.append("Your writs by the auction price of the item each needs (cheapest first; prices.csv): " + "; ".join(
+            f"{w}" + (f" x{n}" if n > 1 else "") + f" {coins(c) if c else 'no price'}" for c, w, n in priced)
+            + ". The cheapest three for step 2: " + ", ".join(w for _, w, _ in priced[:3]) + " (buy the items on the auction house).")
+        for c, w, n in priced:
+            if n > 1:
+                lines.append(f"You hold the {w} writ {n} times; whether a one-time writ can be done twice is not known (likely not): a "
+                             f"spare {w} is worth about {coins(c) if c else 'an unknown price'} on the auction house now.")
+    lines.append("Each of the two quests gives one sealed writ.")
+    if need is not None:
+        lines.append("Together about 7,500 reputation with three writs' own (175-300 each): " + (
+            f"{need:,} more is Honored, so this reaches it." if need and need <= 7525 else
+            f"{need:,} more is Honored." if need else "you are Honored already."))
+    lines.append("Not known: the reputation and Favor a stocked crate gives (no source; a fan site guesses), and the formulas' Favor "
+                 "prices at Honored (240 each is a boost seller's number).")
+    fold = []
+    total = 0
+    for k in sorted(crates, key=lambda k: (next((i for i, t in enumerate(CRATE_TIERS) if t in k), 9), k)):
+        opts = []
+        for n, item in CRATE_BUNDLES.get(k, []):
+            have = own.get(item, 0)
+            pr = ah(C).get(item, (None,))[0]
+            opts.append((0 if have >= n * crates[k] else (pr * n if pr else None), n, item, have))   # (whole bundles for every crate of the kind)
+        known = [o for o in opts if o[0] is not None]
+        if not known:
+            fold.append(f"{k} x{crates[k]}: no bundle priced")
+            continue
+        best = min(known, key=lambda o: o[0])
+        uses_own = best[0] == 0
+        cost = 0 if uses_own else best[0] * crates[k]
+        total += cost
+        fold.append(f"{k} x{crates[k]}: {best[1]} {best[2]}" + (f" (you hold {best[3]})" if uses_own else f", {coins(best[0])} a crate")
+                    + " (or: " + "; ".join(f"{n} {it}" + (f" {coins(c)}" if c else "") for c, n, it, _ in opts if it != best[2]) + ")")
+    if crates:
+        fold.append(f"About {coins(total)} for all {nc} at today's cheapest units (prices.csv; a large buy climbs past the cheapest unit).")
+    else:
+        fold.append(f"No Waylaid Crates in Arcea's bags or bank at {when} (ForeverTape).")
+    fold.append("Bundle lists from a fan site (forevergoldcraft.com/waylaid-crates): one bundle fills a crate; read the crate's tooltip "
+                "before buying. Favor per turn-in on that site (the site's, not ours): Apprentice 5, Journeyman 10, Expert 15, green "
+                "crates double, Artisan not recorded.")
+    add("Reputations", "Azeroth Commerce Authority: Honored (You're Hired!, then Special Deliveries)",
+        {"kind": "rep", "faction": "Azeroth Commerce Authority", "standing": "Honored"}, lines, tier="clear",
+        fold=("Cheapest fill per crate", fold))
+
 def items(C, lists, val, ctx=None):
     ctx = ctx or {}
     gp = ctx.get("gold") or {}
@@ -429,11 +567,11 @@ def items(C, lists, val, ctx=None):
     msrc = gp.get("mount_source") or "a beta-era guide's prices (Method, 2026-10-21); check the riding trainer"
     E = []
 
-    def add(track, title, tick, detail, tier="clear", at60=False, when=None, src=None, progress_label=None, id_=None):
+    def add(track, title, tick, detail, tier="clear", at60=False, when=None, src=None, progress_label=None, id_=None, fold=None):
         state, how = check(tick, C)
         E.append({"id": id_ or re.sub(r"[^a-z0-9]+", "-", (track + " " + title).lower())[:60], "track": track, "title": title,
                   "tick": tick, "state": state, "done": done_of(state), "how": how, "detail": [x for x in detail if x], "tier": tier, "at60": at60,
-                  "when": when, "src": src, "label": progress_label})
+                  "when": when, "src": src, "label": progress_label, "fold": fold})
 
     # -- Gold: the mount first (the user's order)
     add("Gold", "Epic mount: Journeyman Riding and a swift mechanostrider", {"kind": "gold", "need": mount},
@@ -519,13 +657,7 @@ def items(C, lists, val, ctx=None):
             [f"Azeroth Commerce Authority at {st}, {fav} Merchant's Favor (Alynsia, Three Corners, Redridge; boost-seller and guide sites, "
              f"not checked). {mats}.", "Skill 300 for the bracer and off-hand; 210 for the necklace."])
     # -- Reputations (three tiers)
-    add("Reputations", "Azeroth Commerce Authority: Honored", {"kind": "rep", "faction": "Azeroth Commerce Authority", "standing": "Honored"},
-        ["Clear win: the Craftsman's Writs and Waylaid Crates you hold (ForeverTape's bags and bank).",
-         # (2026-12-09, Blizzard's hotfix post, section 2026-12-08, relayed by the Delegator: writs are one-time quests now, not dailies)
-         "Since Blizzard's hotfixes of 2026-12-08 each writ is a one-time quest, not a daily: Journeyman 175 reputation and up to 1g, "
-         "Expert 225 and up to 2g 50s (level 20), Artisan 300 and up to 6g (level 35). Filled crates give Merchant's Favor, which buys "
-         "the formulas.",
-         "Merchant's Favor comes from ForeverTape's currency export (the Favor row below); the box there overrides it."], tier="clear")
+    aca_row(C, add)
     fr = currency(C, 3402, "Merchant's Favor")
     add("Reputations", "Merchant's Favor for the three formulas", {"kind": "number", "need": 600,
                                                                    "export": {"id": 3402, "name": "Merchant's Favor"}},
@@ -639,7 +771,8 @@ def items(C, lists, val, ctx=None):
     add("Raid prep", "Consumables to stock for a raid night", {"kind": "manual"},
         ["Flask of Supreme Power (about 30g), Greater Arcane Elixir (1.5g), Elixir of Fire Power, Major Mana Potion (1.5g) x2, Wizard Oil "
          "(your own Enchanting: Illusion Dust x3, Firebloom x2), Lobster Stew or Runn Tum Tuber Surprise; Fire Protection Potion "
-         "(1.2g) for Onyxia. (The Fire raid page's list; prices from your auction data.)"], at60=True, id_="consumables")
+         f"({ah_coins(C, 'Fire Protection Potion') or '1.2g'}) for Onyxia. (The Fire raid page's list; prices from your auction data.)"],
+        at60=True, id_="consumables")
     add("Raid prep", "Fire resistance for Onyxia", {"kind": "manual"},
         ["Blizzard advises fire resistance for Onyxia's Lair. No amount is given; potions first, gear only if the raid asks for it."],
         at60=True, tier="worth", id_="fire-resistance")
@@ -736,7 +869,8 @@ def next_up(C, E, runs):
             why.append("Argent Dawn reputation")
         why += r["steps"]
         out.append({"title": f"Run {r['name']}" + (" as Fire" if C["cfg"].get("spec2") else ""), "why": "; ".join(why)})
-    if any(e["track"] == "Reputations" and "Commerce" in e["title"] and not e["done"] for e in E):
+    holds = any(isinstance(k, str) and (k.startswith("Waylaid Crate: ") or WRIT_RE.match(k)) for k in C["own"])
+    if holds and any(e["track"] == "Reputations" and "Commerce" in e["title"] and not e["done"] for e in E):
         out.append({"title": "Turn in the writs and crates you hold at Three Corners (Redridge)",
                     "why": "each writ is a one-time quest since 2026-12-08 (175-300 reputation); about 1,000 short of Friendly at "
                            "the last armory read"})
@@ -842,6 +976,9 @@ def row_html(e, C):
         tags += f'<span class="tg">{esc(e["when"])}</span> '
     meter = bar(*e["state"])[0] if isinstance(e["state"], tuple) and not e["done"] else ""
     det = "".join(f"<p>{esc(p)}</p>" for p in e["detail"])
+    if e.get("fold"):   # (2026-12-09) a fold-out inside the row: (summary, [lines])
+        det += (f'<details class="fold"><summary>&#9656; {esc(e["fold"][0])}</summary><ul class="small">'
+                + "".join(f"<li>{esc(x)}</li>" for x in e["fold"][1]) + "</ul></details>")
     return (f'<details class="{cls}"><summary>{ctl}<span class="t">{esc(e["title"])} {tags}</span>'
             f'<span class="st">{esc(state_text(e))}</span></summary><div class="d">{meter}{det}'
             f'<p class="tick">Ticks from: {esc(e["how"])}</p></div></details>')

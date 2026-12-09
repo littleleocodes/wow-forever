@@ -6,7 +6,7 @@
 
 Level **60** Gnome Mage, Alliance. Professions: Tailoring 240/300, Enchanting 225/300, Cooking 161/225, Fishing 122/150, First Aid 260/300. Gold: **143g 2s 94c**.
 
-> **Heads up:** Gold is your bag add-on's of 2026-12-09 06:52, before your logout at 2026-12-09 06:47: anything you spent or looted after it is not in it.
+> **Heads up:** Gold is your bag add-on's (2026-12-09 06:52): Blizzard's data are from your logout at 2026-12-09 06:47.
 > **Heads up:** Your RestedXP guide and the guide text on this PC do not fully match: the guide part you are on in RestedXP (levels 0-0) is not in the guide text on this PC. Quests whose place on the route cannot be confirmed are marked Unknown; detours and catch-up are off until they match.
 
 ## Talents
@@ -484,7 +484,7 @@ Count a piece's stats in spell power: 1 intellect = 0.11, 1 spirit = 0.39, 1 sta
 
 ### Oils, food and elixirs
 
-The best three of each kind you can use now, with today's prices (auction house snapshot 0.5 hours old). "For your trip": enough to keep it up for about 4.0 hours of play, to your next training at level 62 (character.json "hours_out" sets your own). "Earns its price back": the play minutes an hour of it saves against the play minutes an hour of it costs to earn at your income.
+The best three of each kind you can use now, with today's prices (auction house snapshot 0.6 hours old). "For your trip": enough to keep it up for about 4.0 hours of play, to your next training at level 62 (character.json "hours_out" sets your own). "Earns its price back": the play minutes an hour of it saves against the play minutes an hour of it costs to earn at your income.
 
 | Kind | Item | Effect | Faster kills | Lasts | How | One costs | For your trip | Earns its price back |
 |---|---|---|---|---|---|---|---|---|
