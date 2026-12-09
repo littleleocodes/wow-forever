@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# render_1209.sh (2026-12-09, the December re-pin, stage C): the one render after the Delegator's answers on the leveling lane (rogue
+# order, Arms filler, Soul Fire notes, Shadow kept) and the raid half (Marksmanship, rogue C1). Full power by default (BelowNormal, all CPUs;
+# RESERVE_CPUS / PRIORITY override). The committed market cache is swapped in for the render (the working copy holds a character refresh's newer one) and put
+# back after. No push, no add-on files.
+cd F:/wow-forever || exit 1
+export PATH="/usr/bin:/bin:$PATH"
+export PYTHONIOENCODING=utf-8
+unset WOW_FOREVER_SIM
+D=_reference/data
+LOG=$D/deep-runs/r1209/render.log
+WINPID=$(cat /proc/$$/winpid 2>/dev/null)
+[ -n "$WINPID" ] && powershell -NoProfile -ExecutionPolicy Bypass -File "$D/deep-runs/throttle.ps1" -ProcId "$WINPID" \
+  -Reserve "${RESERVE_CPUS:-0}" -Priority "${PRIORITY:-BelowNormal}" >> $LOG 2>&1
+MC=$D/characters/cache/market-110.json
+SAVE=$D/deep-runs/r1209/market-110.working.json
+cp "$MC" "$SAVE" && git show HEAD:$MC > "$MC"
+echo "=== $(date +%F_%H:%M) market cache: committed copy in, working copy saved" >> $LOG
+for s in "render_builds.py" "raidsim/ml_builds.py --rank" "render_modes.py" "render_tier_list.py" "guides.py --check --write" "page_lint.py --write"; do
+  echo "##### $(date +%F_%H:%M) $s" >> $LOG
+  python -u $D/$s < /dev/null >> $LOG 2>&1
+  echo "=== $(date +%F_%H:%M) $s rc=$?" >> $LOG
+done
+cp "$SAVE" "$MC" && echo "=== $(date +%F_%H:%M) market cache: working copy back" >> $LOG
+echo "=== render done" >> $LOG

@@ -203,7 +203,13 @@
   "Hybrid Combat/Subtlety": {
    "jump": {
     "20-23": "ordinary scaling: the mob's health grows +32%, your damage per second +21%; fight time 17.1 -> 18.6 s (+9%), downtime 0.6 -> 1.1 s (idle 4% -> 6%); mob health +32% against damage per second +21%; pressed now: Garrote; points Initiative 0->1, Serrated Blades 1->3; ranks Garrote rank 1->2, Sinister Strike rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session)",
-    "32-39": "ordinary scaling: the mob's health grows +48%, your damage per second +24%; fight time 17.6 -> 21.0 s (+19%), downtime 0.7 -> 1.6 s (idle 4% -> 7%); mob health +48% against damage per second +24%; pressed now: Garrote; points Coup de Grace 0->3, Lightning Reflexes 0->2, Precision 0->2; ranks Ambush rank 2->3, Garrote rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session)"
+    "32-39": "ordinary scaling: the mob's health grows +48%, your damage per second +24%; fight time 17.6 -> 21.0 s (+19%), downtime 0.7 -> 1.6 s (idle 4% -> 7%); mob health +48% against damage per second +24%; pressed now: Garrote; points Coup de Grace 0->3, Lightning Reflexes 0->2, Precision 0->2; ranks Ambush rank 2->3, Garrote rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session)",
+    "33-39": {
+     "note": "ordinary scaling over six levels: mob health +46% against Coup de Grace 3, Efficient Strikes 2, Precision 1 and Ambush/Garrote ranks; no rank or tool lost",
+     "size": 0.182,
+     "date": "2026-12-09",
+     "by": "the Delegator's ruling on the December re-pin's leveling play check"
+    }
    }
   }
  },
@@ -238,7 +244,8 @@
     "30-40": "ordinary scaling: the mob's health grows +73%, your damage per second +54%; fight time 29.7 -> 33.5 s (+13%), downtime 1.4 -> 1.4 s (idle 4% -> 4%); mob health +73% against damage per second +54%; no longer pressed: Immolate; points Demonic Brand 2->3, Demonic Knowledge 0->3, Improved Corruption 0->5, Master Demonologist 0->1; ranks Bane of Agony rank 3->4, Corruption rank 3->4, Searing Pain rank 2->3, Torment rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session)"
    },
    "lead": {
-    "Death Coil": "a lead under 1% the audit session put on the optimality pass's list (2026-11-22)"
+    "Death Coil": "a lead under 1% the audit session put on the optimality pass's list (2026-11-22)",
+    "Soul Fire": "the forced run cast it as the filler at 50 without its Soul Shard (0.67% faster per kill); the lab keeps no shards, so it is a page note, not a rotation line (the Delegator's ruling, 2026-12-09)"
    }
   },
   "Affliction": {
@@ -277,7 +284,8 @@
     }
    },
    "lead": {
-    "Death Coil": "a lead under 1% the audit session put on the optimality pass's list (2026-11-22)"
+    "Death Coil": "a lead under 1% the audit session put on the optimality pass's list (2026-11-22)",
+    "Soul Fire": "the forced run cast it as the filler at 50 without its Soul Shard (0.67% faster per kill); the lab keeps no shards, so it is a page note, not a rotation line (the Delegator's ruling, 2026-12-09)"
    }
   }
  },

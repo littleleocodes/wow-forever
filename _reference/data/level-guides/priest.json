@@ -68,9 +68,10 @@
      "if_hurt": "Below a third of your health: **Flash Heal**. **Psychic Scream** if a mob is on you and you are below 40%. **Power Word: Shield** before a pull you start below half your health.",
      "notes": [
       "**Devouring Plague** (20): leave it off your bar. The tuned rotation never casts it: it costs too much mana for what it does before the mob dies.",
-      "Channelling to the last of your mana is a tuned rule (2026-12-08): about 0.5% faster per kill than switching to the wand below 30% mana, the rule before it.",
+      "Channelling to the last of your mana is a tuned rule (2026-12-08): about 0.5% faster per kill than switching to the wand below 30% mana, the rule before it; the fight lab's pulls are single mobs, so it does not test a second one joining.",
       "**Improved Mind Blast** (24, 31-34) shortens the cooldown, so **Mind Blast** comes round more often as you level.",
-      "Racial spells in the list above: Feedback (Human), Chastise (Dwarf), Elune's Grace (Night Elf), Contingency Plan (Gnome), Dark Sacrifice (Undead), Shadowguard (Troll). Only that race can learn its own."
+      "Racial spells in the list above: Feedback (Human), Chastise (Dwarf), Elune's Grace (Night Elf), Contingency Plan (Gnome), Dark Sacrifice (Undead), Shadowguard (Troll). Only that race can learn its own.",
+      "Keep enough mana for a **Power Word: Shield** if a second mob may join: the rule spends the last mana on **Mind Flay**, and the fight lab's pulls are single mobs."
      ]
     },
     {
@@ -87,7 +88,8 @@
      "if_hurt": "Below a third of your health: **Flash Heal**. **Psychic Scream** if a mob is on you and you are below 40%. **Power Word: Shield** before a pull you start below half your health.",
      "notes": [
       "**Early Demise** (35) adds 15% critical strike chance to **Shadow Word: Death** on a mob at or below 20% of its health. It does not unlock a cast: the spell was always castable. The fight lab casts it there too.",
-      "**Shadow Word: Death** hurts you for 30% of your maximum health when the mob survives it. Keep it for the finish."
+      "**Shadow Word: Death** hurts you for 30% of your maximum health when the mob survives it. Keep it for the finish.",
+      "Keep enough mana for a **Power Word: Shield** if a second mob may join: the rule spends the last mana on **Mind Flay**, and the fight lab's pulls are single mobs."
      ]
     },
     {
@@ -105,7 +107,8 @@
      "notes": [
       "**Shadowform** at 40 is the biggest jump of the whole climb: the fight lab's time per kill drops by more than a third. Never leave it.",
       "In **Shadowform** you cannot cast Holy spells. Eat or bandage between fights instead of healing yourself.",
-      "The remaining points: **Darkness** (41-42) and **Dark Inspiration** (43-44), then mana: **Twin Disciplines** (45-49), **Twilight Focus** (50-52), **Mental Strength** (53-54), **Wand Specialization** (55, 60), **Silent Resolve** (56: 10% less threat from your spells and 5% shorter stuns, fears and silences on you), **Martyrdom** (57), **Meditation** (58) and **Early Demise**'s second point (59: 30% crit chance for **Shadow Word: Death** on a mob at or below 20% of its health)."
+      "The remaining points: **Darkness** (41-42) and **Dark Inspiration** (43-44), then mana: **Twin Disciplines** (45-49), **Twilight Focus** (50-52), **Mental Strength** (53-54), **Wand Specialization** (55, 60), **Silent Resolve** (56: 10% less threat from your spells and 5% shorter stuns, fears and silences on you), **Martyrdom** (57), **Meditation** (58) and **Early Demise**'s second point (59: 30% crit chance for **Shadow Word: Death** on a mob at or below 20% of its health).",
+      "Keep enough mana for a **Power Word: Shield** if a second mob may join: the rule spends the last mana on **Mind Flay**, and the fight lab's pulls are single mobs."
      ]
     }
    ],

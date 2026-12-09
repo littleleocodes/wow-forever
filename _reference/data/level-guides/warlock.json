@@ -102,7 +102,8 @@
      "notes": [
       "**Immolate** only while you have more than half your mana, which the brand almost never leaves you: the fight lab casts it on fewer than one mob in twenty from here.",
       "**Howl of Terror** (40) fears every mob near you: the escape from a pull that brings friends (Shift+F).",
-      "With the Voidwalker out, **Master Demonologist** (42-43) cuts the physical damage you and it take by 8%. **Improved Life Tap** (45-46) adds 20% to each **Life Tap**; **Suppression** (44, 47-49) gives 4% hit and cuts your threat by 16%."
+      "With the Voidwalker out, **Master Demonologist** (42-43) cuts the physical damage you and it take by 8%. **Improved Life Tap** (45-46) adds 20% to each **Life Tap**; **Suppression** (44, 47-49) gives 4% hit and cuts your threat by 16%.",
+      "**Soul Fire** (48) as a filler is worth about 0.7% per kill in the fight lab (tried at 50) if you keep shards up, but each cast costs a Soul Shard, so about every second kill has to end on **Drain Soul**. The lab gives shards free and does not count that time, so the rotation leaves it out."
      ]
     },
     {
@@ -929,7 +930,8 @@
      "if_hurt": "A mob on you below 60% health: **Death Coil** (F), and let the Voidwalker's taunt take it back. Otherwise **Shadowburn** or **Conflagrate** if ready, else wand it until the Voidwalker's taunt takes it back. Your Healthstone below 35% health.",
      "notes": [
       "No **Life Tap** in a fight: the fight lab almost never needs one (0.06 a kill at 50-60), since the wand costs nothing.",
-      "**Suppression** (42-45) gives 4% hit and cuts your threat by 16%, so the Voidwalker keeps the mob. **Aftermath** (41, 46-49) adds 50% to **Immolate**'s first hit and makes **Conflagrate** daze the mob. From 50 to 58, **Unholy Power** (50-54), **Improved Voidwalker** (55), **Demonic Energies** (56-57) and **Fel Vitality** (58) make the Voidwalker hit harder and last longer, and **Improved Life Tap** (59-60) adds 20% to the mana of **Life Tap**."
+      "**Suppression** (42-45) gives 4% hit and cuts your threat by 16%, so the Voidwalker keeps the mob. **Aftermath** (41, 46-49) adds 50% to **Immolate**'s first hit and makes **Conflagrate** daze the mob. From 50 to 58, **Unholy Power** (50-54), **Improved Voidwalker** (55), **Demonic Energies** (56-57) and **Fel Vitality** (58) make the Voidwalker hit harder and last longer, and **Improved Life Tap** (59-60) adds 20% to the mana of **Life Tap**.",
+      "**Soul Fire** (48) as a filler is worth about 0.6% per kill in the fight lab (tried at 60) if you keep shards up, but each cast costs a Soul Shard, so about every second kill has to end on **Drain Soul**. The lab gives shards free and does not count that time, so the rotation leaves it out."
      ]
     }
    ],
@@ -1322,7 +1324,8 @@
      "if_hurt": "A mob on you: **Death Coil** below 60% health, otherwise **Fear** it, then **Drain Life** while it runs. Your Healthstone below 35% health.",
      "notes": [
       "**Amplify Curse** (44): it is off the global cooldown, so the macro on key 1 casts it and the bane in one press when it is ready, and the plain bane otherwise.",
-      "**Improved Bane of Agony** (45-46) adds 10% to the bane. **Pandemic** (48, 52) and **Malevolence** (49-51, 53) make your dots crit more often and harder."
+      "**Improved Bane of Agony** (45-46) adds 10% to the bane. **Pandemic** (48, 52) and **Malevolence** (49-51, 53) make your dots crit more often and harder.",
+      "**Soul Fire** (48) as a filler is worth about 0.7% per kill in the fight lab (tried at 50) if you keep shards up, but each cast costs a Soul Shard, so about every second kill has to end on **Drain Soul**. The lab gives shards free and does not count that time, so the rotation leaves it out."
      ]
     },
     {
