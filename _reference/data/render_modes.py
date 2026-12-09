@@ -331,6 +331,13 @@ def setup_line(cls, entry, held, named=()):
         return f"**Setup, before the pull:** **Summon {s}** and keep it out all fight." + arm
     if cls == "hunter" and co.get("petType") == "PetNone" and "Lone Wolf" in held:
         return "**Setup, before the pull:** **Dismiss Pet**: **Lone Wolf** only works while you have no pet out."
+    pet = co.get("petType")
+    if cls == "hunter" and pet and pet != "PetNone":
+        # (2026-12-09, the Delegator's read A3/R3) the entry fights with a pet the rotation never summons: a player following How to
+        # play alone had no pet out on the Marksmanship pet build
+        tsa = " Turn on **Trueshot Aura** too." if "Trueshot Aura" in held and "Trueshot Aura" not in named else ""
+        return (f"**Setup, before the pull:** **Call Pet** (your {re.sub(r'^Pet', '', pet).lower()}) and send it at the boss as the "
+                "fight starts; it attacks on its own, and the numbers on this page count it out all fight." + tsa)
     return None
 
 
@@ -2298,6 +2305,9 @@ def ranking(cls, g, specs, mode, nums, prefix=""):
             for i, (d, spec, b) in enumerate(dps, 1):
                 o.append(f"| {i} | {name(spec, b)} | {-d:.0f} | {'best' if i == 1 else gap_text(-d / best - 1)} |")
             o.append("")
+            cn = (page_texts(cls).get("class_notes") or {}).get(cls)   # (2026-12-09, the Delegator's R35) a bias the whole class's numbers carry
+            if cn:
+                o += [f"> **Note:** {cn}", ""]
         if tanks:
             o += ["**Tanking**: " + ", ".join(name(spec, b) for spec, b in tanks) + ".", ""]
         if heals:

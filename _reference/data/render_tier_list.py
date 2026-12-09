@@ -169,6 +169,11 @@ def main():
           "(its engine gives pets nothing from the hunter; [our comparison](_reference/mythicsim-comparison.md)), which also ranks in "
           "dungeon gear without trinkets.", ""]
     o += tiers(dps, "Full raid DPS", lambda v: f"{v:.0f}") + [""]
+    # (2026-12-09, the Delegator's R35) a bias a whole class's numbers carry, from raidsim/page-texts.json class_notes
+    ptf = HERE / "raidsim" / "page-texts.json"
+    cnotes = (json.load(open(ptf, encoding="utf-8")).get("class_notes") or {}) if ptf.exists() else {}
+    o += [f"> **{c.capitalize()}:** {t}" for c, t in sorted(cnotes.items()) if any(x[1] == c for x in dps)]
+    o += [""] if any(any(x[1] == c for x in dps) for c in cnotes) else []
     o += ["## Healing", "",
           "Healing capacity in this project's healer lab: how much of the lab's standard raid damage the healer keeps one group (a tank and "
           "four raid members) alive through for five minutes, in 90% of the runs. Healers are in no community simulator; the lab is a model "

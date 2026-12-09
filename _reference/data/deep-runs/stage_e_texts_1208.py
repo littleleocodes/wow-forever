@@ -666,8 +666,14 @@ def main():
     for k in PAGE:
         if isinstance(PAGE[k].get("dated"), dict):
             PAGE[k]["dated"] = list(PAGE[k]["dated"].values())
+    # (2026-12-09, the Delegator's R35) the Hunter's Mark note: each hunter page's changed line and the class note (r1209/mark_note_1209.py)
+    sys.path.insert(0, str(DATA / "deep-runs" / "r1209"))
+    import mark_note_1209 as MN
+    mark_pages, class_notes = MN.texts()
+    for k, line in mark_pages.items():
+        PAGE.setdefault(k, {}).setdefault("changed", []).append(line)
     out = {"made": "2026-12-08", "source": "deep-runs/stage_e_texts_1208.py (stage_e_texts_1204.py at the pin 9d41fb062, with extra_1208)",
-           "footer": FOOTER, "pages": PAGE}
+           "footer": FOOTER, "pages": PAGE, "class_notes": class_notes}
     (DATA / "raidsim" / "page-texts.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + chr(10), encoding="utf-8")
     print("written raidsim/page-texts.json:", len(PAGE), "pages")
 

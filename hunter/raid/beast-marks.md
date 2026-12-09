@@ -16,6 +16,8 @@
 
 ## How to play
 
+**Setup, before the pull:** **Call Pet** (your cat) and send it at the boss as the fight starts; it attacks on its own, and the numbers on this page count it out all fight.
+
 **Before the pull:** **Hunter's Mark**, **Aspect of the Hawk**.
 
 **Keep up all fight:** **Aspect of the Hawk**.
@@ -313,6 +315,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Sh
 **Changed in the game since this page's data:**
 
 - Blizzard's hotfixes of 2026-12-08 changed the Tier 1 5-piece bonus (Aimed Shot and Multi-Shot). No simulator has the change yet; Tier 1 drops in the raids that open on 2026-12-09, after this page's lists.
+- Hunter's Mark is modelled at +60 ranged attack power; the game's rank 4 gives +90 since client 71309. This build reads about 0.7% low (measured once: the page setting with +30 ranged attack power on you, 10,000 fights, seed 1, 964 to 971); the hunter numbers are re-raced next.
 
 **Notes on the lists:**
 

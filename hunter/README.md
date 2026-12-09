@@ -58,6 +58,8 @@ Ranked by time per kill in the fight lab (levels 20-60, higher levels count more
 | 4 | [Beast-Marks](raid/beast-marks.md) 🔬 | 964 | -3% |
 | 5 | [Beast Mastery](raid/beast-mastery.md) 🔬 | 964 | -3% |
 
+> **Note:** Hunter's Mark is modelled at +60 ranged attack power; the game's rank 4 gives +90 since client 71309. The hunter numbers here are low by about 0.7% for the ranged builds (Marksmanship, Beast Mastery, Beast-Marks) and about 0.2% for the melee ones (Survival, Beast-Survival), measured once (+30 ranged attack power on the hunter, the page setting, 10,000 fights, seed 1); re-raced next. With it, Marksmanship (about 1001) would read above Survival (about 997): the two swap places; the order here stays until the re-race. No hunter row crosses a tier line with it.
+
 ### PvP (duels)
 
 The builds the community agrees on (no spec is ranked; the duel lab adds a note on each page):

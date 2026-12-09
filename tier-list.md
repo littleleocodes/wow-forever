@@ -40,6 +40,8 @@ DPS in a full raid: a 3-minute fight against a raid boss with every raid buff an
 | **C** | [Mage: Arcane-Frost](mage/raid/arcane-frost.md) | 28/10/13 | 762 | 32.4% |
 | **C** | [Priest: Smite](priest/raid/smite.md) | 17/17/17 | 678 | 39.9% |
 
+> **Hunter:** Hunter's Mark is modelled at +60 ranged attack power; the game's rank 4 gives +90 since client 71309. The hunter numbers here are low by about 0.7% for the ranged builds (Marksmanship, Beast Mastery, Beast-Marks) and about 0.2% for the melee ones (Survival, Beast-Survival), measured once (+30 ranged attack power on the hunter, the page setting, 10,000 fights, seed 1); re-raced next. With it, Marksmanship (about 1001) would read above Survival (about 997): the two swap places; the order here stays until the re-race. No hunter row crosses a tier line with it.
+
 ## Healing
 
 Healing capacity in this project's healer lab: how much of the lab's standard raid damage the healer keeps one group (a tank and four raid members) alive through for five minutes, in 90% of the runs. Healers are in no community simulator; the lab is a model of stated assumptions (`_reference/data/heallab/tables.py`), the same group, damage and fight for every class. Real raids spread damage differently and value utility (dispels, buffs, battle resurrection) the lab does not count.

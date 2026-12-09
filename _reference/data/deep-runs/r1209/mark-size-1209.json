@@ -1,0 +1,42 @@
+{
+ "hunter|Beast Mastery": {
+  "build": "beast-mastery-ml-raid",
+  "entry": "bm-raid",
+  "page": 963.96,
+  "seed1_as": 963.8999667679775,
+  "seed1_rank4": 970.4576005172672,
+  "gain": 0.00680323060003607
+ },
+ "hunter|Hybrid Beast Mastery/Marksmanship": {
+  "build": "beast-marks-ml-raid",
+  "entry": "bm-raid",
+  "page": 964.21,
+  "seed1_as": 964.2257477313323,
+  "seed1_rank4": 970.939884293863,
+  "gain": 0.006963241313901802
+ },
+ "hunter|Hybrid Beast Mastery/Survival": {
+  "build": "beast-survival-sv-melee-preset-raid",
+  "entry": "survival-pet-raid",
+  "page": 984.08,
+  "seed1_as": 984.3669150077777,
+  "seed1_rank4": 986.5921579516148,
+  "gain": 0.002260582827308344
+ },
+ "hunter|Marksmanship": {
+  "build": "marksmanship-ml-raid",
+  "entry": "mm-raid",
+  "page": 993.47,
+  "seed1_as": 993.578771488706,
+  "seed1_rank4": 1000.9433229600221,
+  "gain": 0.0074121465581249435
+ },
+ "hunter|Survival": {
+  "build": "survival-raptor-raid",
+  "entry": "survival-pet-raid",
+  "page": 995.0,
+  "seed1_as": 994.9115427536444,
+  "seed1_rank4": 997.160781203584,
+  "gain": 0.0022607421396623195
+ }
+}
