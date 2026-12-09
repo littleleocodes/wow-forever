@@ -318,10 +318,14 @@ def casts_by_id(row, names):
 
 
 def cast_lines(apl):
-    """[(part, index, spell id, condition or None, the line)] of every cast line, groups inlined."""
+    """[(part, index, spell id, condition or None, the line)] of every cast line, groups inlined. Hidden lines stay out: the simulator skips
+    them (sim/core/apl.go; 2026-12-08: upstream's Enhancement defaults carry a hidden pre-pull Windfury Weapon, the imbue being an option,
+    and the check had failed it as an unconditional line never cast; expand_groups already left hidden priority lines out)."""
     out = []
     for part, items in (("prepull", apl.get("prepullActions") or []), ("priority", RR.expand_groups(apl) or [])):
         for i, x in enumerate(items):
+            if (x or {}).get("hide"):
+                continue
             act = (x or {}).get("action") or x or {}
             for k in ("castSpell", "channelSpell", "multidot", "strictMultidot"):
                 sid = ((act.get(k) or {}).get("spellId") or {}).get("spellId")

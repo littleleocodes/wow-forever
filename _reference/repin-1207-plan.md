@@ -200,6 +200,14 @@ Three sources, all read 2026-12-07 between 08:30 and 09:40:
 
 **D. Waits for 2026-12-09.** The class books, reachable reputations, live logs, and the gear re-make list in HANDOFF.md. Tier 1 enters
 True BiS only when the raids open.
+- Added in C (2026-12-08, the Delegator):
+  - The demon swing switch (`WOW_FOREVER_DEMON_SWING_CUT`; demons without Pet Scaling's -20% by default, as the game does now): re-check at
+    every new push and in the live logs; flip it when the fix is live.
+  - Pushes 114837-114867 (cache of 2026-12-08 18:49), live and in no simulator: the Tier 1 Balance 5-piece (Insect Swarm) and Hunter
+    5-piece (Aimed and Multi-Shot) effects, Revelation (1323419), Symbol of Life and Divinity, the aura options of Iceblade Hacker,
+    Warblade of Caer Darrow, Dreadfrost Saber and Defias Juggernaut, Moonsilver Blade. Named on the affected pages.
+  - Elemental Focus Band and Wavefront Necklace (the Abyssal lords): upstream dates them phase 2 at 9d41fb0, so 41 True BiS sets break
+    the list rule: for the re-make.
 
 **Before 2026-12-09:** all of B, and C's raid half if the second batch is in data by the evening of 12-08. The leveling half can follow
 on the same pin.
@@ -238,3 +246,16 @@ I agree: prepare now and re-pin once. One addition: set a cutoff.
   - Arcane Power's -60 s does nothing for either spec (neither takes it).
   - Our pin has carried the new bonus since 12-04.
 - **The Reals row.** Magician's Cord (Undermine Reals) is now usable by priests and warlocks. Nothing changes for a mage.
+
+### C: the shaman Elemental fallback line (the Delegator's answer, 2026-12-07)
+
+The dry play check at head fails every Elemental build on priority[7], Lightning Bolt 10392: an OOM fallback rank after the unconditional
+top rank. On the record it fired 0.08 times a fight; at head it never fires. In C:
+- First confirm the cause by the cost per cast in the two logs. The likely cause: Call of Thunder's 12-04 50% cost cut on Lightning Bolt
+  and Chain Lightning.
+- Drop the line only if it never fires anywhere the page claims to cover:
+  - every gear tier of the entry (Easy Pre-BiS has the least mana);
+  - the longest fight length raced;
+  - the mana buffs off, where an environment does that.
+- Otherwise keep it, and let the play check accept a fallback-rank line with the reason written in the record.
+- Either way, the reason goes into the pick-change list.

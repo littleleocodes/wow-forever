@@ -270,6 +270,13 @@
     "gain_seed2": 0.022169339079157968,
     "candidates": 341,
     "pass": 13
+   },
+   {
+    "round": "hand",
+    "change": "drop the last line: cast Lightning Bolt rank 8 (10392), the out-of-mana fallback after the unconditional rank 10",
+    "pass": 18,
+    "date": "2026-12-08",
+    "why": "never cast at pin 9d41fb062: Call of Thunder's 50% cost cut (2026-12-04) halves rank 10 to 110 mana and no build runs out of mana; 0 casts in 56 runs (the four page builds in Easy Pre-BiS, True Pre-BiS and True BiS, at 180 s and 360 s, and True Pre-BiS with the raid's mana buffs off; 3,000 fights, seeds 1 and 2: deep-runs/repin-1207/elemental-fallback-probe.json); it had fired 0.08 times a fight on the 2026-12-04 record. The Delegator's rule of 2026-12-07 (repin-1207-plan.md); results unchanged (a line never reached)"
    }
   ],
   "final": {
@@ -336,6 +343,6 @@
    "on": true
   },
   "first_date": "2026-09-28",
-  "passes": 17
+  "passes": 18
  }
 }
