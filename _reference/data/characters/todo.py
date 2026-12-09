@@ -520,8 +520,11 @@ def items(C, lists, val, ctx=None):
              f"not checked). {mats}.", "Skill 300 for the bracer and off-hand; 210 for the necklace."])
     # -- Reputations (three tiers)
     add("Reputations", "Azeroth Commerce Authority: Honored", {"kind": "rep", "faction": "Azeroth Commerce Authority", "standing": "Honored"},
-        ["Clear win: your bank holds six Craftsman's Writs, four Sealed Expert's Writs and five Waylaid Crates (ForeverTape).",
-         "A writ gives 75, 125 or 200 reputation, each order once a day; filled crates give Merchant's Favor, which buys the formulas.",
+        ["Clear win: the Craftsman's Writs and Waylaid Crates you hold (ForeverTape's bags and bank).",
+         # (2026-12-09, Blizzard's hotfix post, section 2026-12-08, relayed by the Delegator: writs are one-time quests now, not dailies)
+         "Since Blizzard's hotfixes of 2026-12-08 each writ is a one-time quest, not a daily: Journeyman 175 reputation and up to 1g, "
+         "Expert 225 and up to 2g 50s (level 20), Artisan 300 and up to 6g (level 35). Filled crates give Merchant's Favor, which buys "
+         "the formulas.",
          "Merchant's Favor comes from ForeverTape's currency export (the Favor row below); the box there overrides it."], tier="clear")
     fr = currency(C, 3402, "Merchant's Favor")
     add("Reputations", "Merchant's Favor for the three formulas", {"kind": "number", "need": 600,
@@ -734,8 +737,9 @@ def next_up(C, E, runs):
         why += r["steps"]
         out.append({"title": f"Run {r['name']}" + (" as Fire" if C["cfg"].get("spec2") else ""), "why": "; ".join(why)})
     if any(e["track"] == "Reputations" and "Commerce" in e["title"] and not e["done"] for e in E):
-        out.append({"title": "Turn in the writs and crates in your bank at Three Corners (Redridge)",
-                    "why": "six Craftsman's Writs, four Sealed Expert's Writs, five Waylaid Crates: about 1,000 short of Friendly"})
+        out.append({"title": "Turn in the writs and crates you hold at Three Corners (Redridge)",
+                    "why": "each writ is a one-time quest since 2026-12-08 (175-300 reputation); about 1,000 short of Friendly at "
+                           "the last armory read"})
     if not done_of(check({"kind": "quest", "ids": [6402]}, C)[0]):
         out.append({"title": "Stormwind Rendezvous (Onyxia), on your next Stormwind visit",
                     "why": "Jail Break! is done: the next step is outside Stormwind's gates"})

@@ -139,8 +139,8 @@
     }
    },
    "durability": {
-    "value": 43,
-    "display_string": "Durability 43 / 50"
+    "value": 50,
+    "display_string": "Durability 50 / 50"
    }
   },
   {
@@ -394,8 +394,8 @@
     }
    },
    "durability": {
-    "value": 44,
-    "display_string": "Durability 44 / 50"
+    "value": 50,
+    "display_string": "Durability 50 / 50"
    }
   },
   {
@@ -593,8 +593,8 @@
     }
    },
    "durability": {
-    "value": 66,
-    "display_string": "Durability 66 / 80"
+    "value": 80,
+    "display_string": "Durability 80 / 80"
    }
   },
   {
@@ -716,8 +716,8 @@
     }
    },
    "durability": {
-    "value": 22,
-    "display_string": "Durability 22 / 25"
+    "value": 25,
+    "display_string": "Durability 25 / 25"
    }
   },
   {
@@ -816,8 +816,8 @@
     }
    },
    "durability": {
-    "value": 47,
-    "display_string": "Durability 47 / 55"
+    "value": 55,
+    "display_string": "Durability 55 / 55"
    }
   },
   {
@@ -944,34 +944,17 @@
     }
    },
    "durability": {
-    "value": 34,
-    "display_string": "Durability 34 / 40"
+    "value": 40,
+    "display_string": "Durability 40 / 40"
    }
   },
   {
    "item": {
     "key": {
-     "href": "https://us.api.blizzard.com/data/wow/item/9448?namespace=static-1.60.1_70399-forever-us"
+     "href": "https://us.api.blizzard.com/data/wow/item/16703?namespace=static-1.60.1_70399-forever-us"
     },
-    "id": 9448
+    "id": 16703
    },
-   "enchantments": [
-    {
-     "display_string": "Enchanted: Strength +5",
-     "source_item": {
-      "key": {
-       "href": "https://us.api.blizzard.com/data/wow/item/273510?namespace=static-1.60.1_70399-forever-us"
-      },
-      "name": "Enchant Bracer - Strength",
-      "id": 273510
-     },
-     "enchantment_id": 856,
-     "enchantment_slot": {
-      "id": 0,
-      "type": "PERMANENT"
-     }
-    }
-   ],
    "slot": {
     "type": "WRIST",
     "name": "Wrist"
@@ -982,12 +965,12 @@
     "type": "RARE",
     "name": "Rare"
    },
-   "name": "Spidertank Oilrag",
+   "name": "Dreadmist Bracers",
    "media": {
     "key": {
-     "href": "https://us.api.blizzard.com/data/wow/media/item/9448?namespace=static-1.60.1_70399-forever-us"
+     "href": "https://us.api.blizzard.com/data/wow/media/item/16703?namespace=static-1.60.1_70399-forever-us"
     },
-    "id": 9448
+    "id": 16703
    },
    "item_class": {
     "key": {
@@ -1008,13 +991,13 @@
     "name": "Wrist"
    },
    "binding": {
-    "type": "ON_ACQUIRE",
-    "name": "Binds when picked up"
+    "type": "ON_EQUIP",
+    "name": "Binds when equipped"
    },
    "armor": {
-    "value": 22,
+    "value": 35,
     "display": {
-     "display_string": "22 Armor",
+     "display_string": "35 Armor",
      "color": {
       "r": 255,
       "g": 255,
@@ -1026,13 +1009,45 @@
    "stats": [
     {
      "type": {
-      "type": "MANA_REGENERATION",
-      "name": "Mana Regeneration per 5 sec"
+      "type": "INTELLECT",
+      "name": "Intellect"
      },
-     "value": 3,
+     "value": 11,
+     "display": {
+      "display_string": "+11 Intellect",
+      "color": {
+       "r": 255,
+       "g": 255,
+       "b": 255,
+       "a": 1.0
+      }
+     }
+    },
+    {
+     "type": {
+      "type": "STAMINA",
+      "name": "Stamina"
+     },
+     "value": 10,
+     "display": {
+      "display_string": "+10 Stamina",
+      "color": {
+       "r": 255,
+       "g": 255,
+       "b": 255,
+       "a": 1.0
+      }
+     }
+    },
+    {
+     "type": {
+      "type": "SPELL_POWER",
+      "name": "Spell Power"
+     },
+     "value": 5,
      "is_equip_bonus": true,
      "display": {
-      "display_string": "+3 Mana Regeneration per 5 sec",
+      "display_string": "+5 Spell Power",
       "color": {
        "r": 0,
        "g": 255,
@@ -1043,13 +1058,13 @@
     },
     {
      "type": {
-      "type": "SPELL_POWER",
-      "name": "Spell Power"
+      "type": "SPIRIT",
+      "name": "Spirit"
      },
-     "value": 9,
+     "value": 5,
      "is_equip_bonus": true,
      "display": {
-      "display_string": "+9 Spell Power",
+      "display_string": "+5 Spirit",
       "color": {
        "r": 0,
        "g": 255,
@@ -1060,23 +1075,130 @@
     }
    ],
    "sell_price": {
-    "value": 1578,
+    "value": 8512,
     "display_strings": {
      "header": "Sell Price:",
      "gold": "0",
-     "silver": "15",
-     "copper": "78"
+     "silver": "85",
+     "copper": "12"
     }
    },
    "requirements": {
     "level": {
-     "value": 29,
-     "display_string": "Requires Level 29"
+     "value": 52,
+     "display_string": "Requires Level 52"
     }
    },
+   "set": {
+    "item_set": {
+     "key": {
+      "href": "https://us.api.blizzard.com/data/wow/item-set/183?namespace=static-1.60.1_70399-forever-us"
+     },
+     "name": "Dreadmist Raiment",
+     "id": 183
+    },
+    "items": [
+     {
+      "item": {
+       "key": {
+        "href": "https://us.api.blizzard.com/data/wow/item/16702?namespace=static-1.60.1_70399-forever-us"
+       },
+       "name": "Dreadmist Belt",
+       "id": 16702
+      }
+     },
+     {
+      "item": {
+       "key": {
+        "href": "https://us.api.blizzard.com/data/wow/item/16703?namespace=static-1.60.1_70399-forever-us"
+       },
+       "name": "Dreadmist Bracers",
+       "id": 16703
+      },
+      "is_equipped": true
+     },
+     {
+      "item": {
+       "key": {
+        "href": "https://us.api.blizzard.com/data/wow/item/16699?namespace=static-1.60.1_70399-forever-us"
+       },
+       "name": "Dreadmist Leggings",
+       "id": 16699
+      }
+     },
+     {
+      "item": {
+       "key": {
+        "href": "https://us.api.blizzard.com/data/wow/item/16701?namespace=static-1.60.1_70399-forever-us"
+       },
+       "name": "Dreadmist Mantle",
+       "id": 16701
+      }
+     },
+     {
+      "item": {
+       "key": {
+        "href": "https://us.api.blizzard.com/data/wow/item/16700?namespace=static-1.60.1_70399-forever-us"
+       },
+       "name": "Dreadmist Robe",
+       "id": 16700
+      }
+     },
+     {
+      "item": {
+       "key": {
+        "href": "https://us.api.blizzard.com/data/wow/item/16704?namespace=static-1.60.1_70399-forever-us"
+       },
+       "name": "Dreadmist Sandals",
+       "id": 16704
+      }
+     },
+     {
+      "item": {
+       "key": {
+        "href": "https://us.api.blizzard.com/data/wow/item/16698?namespace=static-1.60.1_70399-forever-us"
+       },
+       "name": "Dreadmist Mask",
+       "id": 16698
+      }
+     },
+     {
+      "item": {
+       "key": {
+        "href": "https://us.api.blizzard.com/data/wow/item/16705?namespace=static-1.60.1_70399-forever-us"
+       },
+       "name": "Dreadmist Wraps",
+       "id": 16705
+      }
+     }
+    ],
+    "effects": [
+     {
+      "display_string": "(2) Set: +8 All Resistances.",
+      "required_count": 2
+     },
+     {
+      "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
+      "required_count": 3
+     },
+     {
+      "display_string": "(4) Set: When struck in combat has a 2% chance of causing the attacker to flee in terror for 2 sec. Can only occur once every 60 sec.",
+      "required_count": 4
+     },
+     {
+      "display_string": "(5) Set: Your spellcasts have a 5% chance to heal you for 270 to 330.",
+      "required_count": 5
+     },
+     {
+      "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+      "required_count": 6
+     }
+    ],
+    "display_string": "Dreadmist Raiment (1/8)"
+   },
    "durability": {
-    "value": 26,
-    "display_string": "Durability 26 / 30"
+    "value": 30,
+    "display_string": "Durability 30 / 30"
    }
   },
   {
@@ -1221,8 +1343,8 @@
     }
    },
    "durability": {
-    "value": 23,
-    "display_string": "Durability 23 / 30"
+    "value": 30,
+    "display_string": "Durability 30 / 30"
    }
   },
   {
@@ -1816,8 +1938,8 @@
     }
    },
    "durability": {
-    "value": 90,
-    "display_string": "Durability 90 / 100"
+    "value": 100,
+    "display_string": "Durability 100 / 100"
    }
   },
   {
@@ -1932,9 +2054,118 @@
     }
    },
    "durability": {
-    "value": 58,
-    "display_string": "Durability 58 / 65"
+    "value": 65,
+    "display_string": "Durability 65 / 65"
    }
+  }
+ ],
+ "equipped_item_sets": [
+  {
+   "item_set": {
+    "key": {
+     "href": "https://us.api.blizzard.com/data/wow/item-set/183?namespace=static-1.60.1_70399-forever-us"
+    },
+    "name": "Dreadmist Raiment",
+    "id": 183
+   },
+   "items": [
+    {
+     "item": {
+      "key": {
+       "href": "https://us.api.blizzard.com/data/wow/item/16702?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Dreadmist Belt",
+      "id": 16702
+     }
+    },
+    {
+     "item": {
+      "key": {
+       "href": "https://us.api.blizzard.com/data/wow/item/16703?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Dreadmist Bracers",
+      "id": 16703
+     },
+     "is_equipped": true
+    },
+    {
+     "item": {
+      "key": {
+       "href": "https://us.api.blizzard.com/data/wow/item/16699?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Dreadmist Leggings",
+      "id": 16699
+     }
+    },
+    {
+     "item": {
+      "key": {
+       "href": "https://us.api.blizzard.com/data/wow/item/16701?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Dreadmist Mantle",
+      "id": 16701
+     }
+    },
+    {
+     "item": {
+      "key": {
+       "href": "https://us.api.blizzard.com/data/wow/item/16700?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Dreadmist Robe",
+      "id": 16700
+     }
+    },
+    {
+     "item": {
+      "key": {
+       "href": "https://us.api.blizzard.com/data/wow/item/16704?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Dreadmist Sandals",
+      "id": 16704
+     }
+    },
+    {
+     "item": {
+      "key": {
+       "href": "https://us.api.blizzard.com/data/wow/item/16698?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Dreadmist Mask",
+      "id": 16698
+     }
+    },
+    {
+     "item": {
+      "key": {
+       "href": "https://us.api.blizzard.com/data/wow/item/16705?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Dreadmist Wraps",
+      "id": 16705
+     }
+    }
+   ],
+   "effects": [
+    {
+     "display_string": "(2) Set: +8 All Resistances.",
+     "required_count": 2
+    },
+    {
+     "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
+     "required_count": 3
+    },
+    {
+     "display_string": "(4) Set: When struck in combat has a 2% chance of causing the attacker to flee in terror for 2 sec. Can only occur once every 60 sec.",
+     "required_count": 4
+    },
+    {
+     "display_string": "(5) Set: Your spellcasts have a 5% chance to heal you for 270 to 330.",
+     "required_count": 5
+    },
+    {
+     "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+     "required_count": 6
+    }
+   ],
+   "display_string": "Dreadmist Raiment (1/8)"
   }
  ]
 }

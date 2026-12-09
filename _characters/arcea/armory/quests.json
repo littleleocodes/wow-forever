@@ -16,115 +16,10 @@
  "in_progress": [
   {
    "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/95148?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Southern Watch Gnoll Report",
-   "id": 95148
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/5781?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Of Forgotten Memories",
-   "id": 5781
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/6021?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Zaeldarr the Outcast",
-   "id": 6021
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/7441?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Pusillin and the Elder Azj'Tordin",
-   "id": 7441
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/7482?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Elven Legends",
-   "id": 7482
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/3378?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Prayer to Elune",
-   "id": 3378
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/7488?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Lethtendris's Web",
-   "id": 7488
-  },
-  {
-   "key": {
     "href": "https://us.api.blizzard.com/data/wow/quest/1124?namespace=static-1.60.1_70399-forever-us"
    },
    "name": "Wasteland",
    "id": 1124
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/4513?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "A Little Slime Goes a Long Way",
-   "id": 4513
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/94928?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "A Few Furs for Friz",
-   "id": 94928
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/94886?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "The Western Front",
-   "id": 94886
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/91952?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "The Source of the Corruption",
-   "id": 91952
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/8464?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Winterfall Activity",
-   "id": 8464
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/5211?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Defenders of Darrowshire",
-   "id": 5211
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/95991?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "WANTED: Ghostmaw",
-   "id": 95991
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/96125?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "In Need of Relief",
-   "id": 96125
   },
   {
    "key": {
@@ -135,38 +30,10 @@
   },
   {
    "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/6185?namespace=static-1.60.1_70399-forever-us"
+    "href": "https://us.api.blizzard.com/data/wow/quest/5152?namespace=static-1.60.1_70399-forever-us"
    },
-   "name": "The Eastern Plagues",
-   "id": 6185
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/97332?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Twice Misplaced Trust",
-   "id": 97332
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/95961?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Stepped Out",
-   "id": 95961
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/4808?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Felnok Steelspring",
-   "id": 4808
-  },
-  {
-   "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/8253?namespace=static-1.60.1_70399-forever-us"
-   },
-   "name": "Destroy Morphaz",
-   "id": 8253
+   "name": "Auntie Marlene",
+   "id": 5152
   },
   {
    "key": {
@@ -177,24 +44,122 @@
   },
   {
    "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/5518?namespace=static-1.60.1_70399-forever-us"
+    "href": "https://us.api.blizzard.com/data/wow/quest/6185?namespace=static-1.60.1_70399-forever-us"
    },
-   "name": "The Gordok Ogre Suit",
-   "id": 5518
+   "name": "The Eastern Plagues",
+   "id": 6185
   },
   {
    "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/5152?namespace=static-1.60.1_70399-forever-us"
+    "href": "https://us.api.blizzard.com/data/wow/quest/7441?namespace=static-1.60.1_70399-forever-us"
    },
-   "name": "Auntie Marlene",
-   "id": 5152
+   "name": "Pusillin and the Elder Azj'Tordin",
+   "id": 7441
   },
   {
    "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/6501?namespace=static-1.60.1_70399-forever-us"
+    "href": "https://us.api.blizzard.com/data/wow/quest/94886?namespace=static-1.60.1_70399-forever-us"
    },
-   "name": "The Dragon's Eye",
-   "id": 6501
+   "name": "The Western Front",
+   "id": 94886
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/94928?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "A Few Furs for Friz",
+   "id": 94928
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/96125?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "In Need of Relief",
+   "id": 96125
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/96075?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "In Demand - Blackrock Legal Records",
+   "id": 96075
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5121?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "High Chief Winterfall",
+   "id": 5121
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/3378?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Prayer to Elune",
+   "id": 3378
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/8253?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Destroy Morphaz",
+   "id": 8253
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/91952?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "The Source of the Corruption",
+   "id": 91952
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/84377?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "End of the Dark Horde",
+   "id": 84377
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/95148?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Southern Watch Gnoll Report",
+   "id": 95148
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/6021?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Zaeldarr the Outcast",
+   "id": 6021
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/97332?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Twice Misplaced Trust",
+   "id": 97332
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/4808?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Felnok Steelspring",
+   "id": 4808
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/7488?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Lethtendris's Web",
+   "id": 7488
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/95991?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "WANTED: Ghostmaw",
+   "id": 95991
   },
   {
    "key": {
@@ -205,10 +170,52 @@
   },
   {
    "key": {
-    "href": "https://us.api.blizzard.com/data/wow/quest/5121?namespace=static-1.60.1_70399-forever-us"
+    "href": "https://us.api.blizzard.com/data/wow/quest/4513?namespace=static-1.60.1_70399-forever-us"
    },
-   "name": "High Chief Winterfall",
-   "id": 5121
+   "name": "A Little Slime Goes a Long Way",
+   "id": 4513
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/8464?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Winterfall Activity",
+   "id": 8464
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/7482?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Elven Legends",
+   "id": 7482
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/95961?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Stepped Out",
+   "id": 95961
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5211?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Defenders of Darrowshire",
+   "id": 5211
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5518?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "The Gordok Ogre Suit",
+   "id": 5518
+  },
+  {
+   "key": {
+    "href": "https://us.api.blizzard.com/data/wow/quest/5781?namespace=static-1.60.1_70399-forever-us"
+   },
+   "name": "Of Forgotten Memories",
+   "id": 5781
   }
  ],
  "completed": {

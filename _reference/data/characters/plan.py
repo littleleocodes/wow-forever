@@ -3178,6 +3178,17 @@ def main():
         for n, k in FR.allocation_at({"allocation": b["allocation"], "order": order}, min(60, L + LEG.talented(cfg))).items():
             if k:
                 TRAIN.setdefault("talent_from", {}).setdefault(n, L)
+    # (2026-12-09: Arcea logged out in her Fire talent group, whose spellbook lacks Frost's Ice Lance and Ice Barrier; the trainer teaches a
+    # talent's ranks only to the group that holds the talent, so with two groups the active one's talents decide, and the other group's
+    # abilities are not owed training: the Train step had listed Ice Lance 2-6 and Ice Barrier 2-4)
+    groups = (snap.get("specializations") or {}).get("specialization_groups") or []
+    act = next((g for g in groups if g.get("is_active")), None)
+    if len(groups) > 1 and act:
+        held = {t["talent"]["name"] for sp in act.get("specializations") or [] for t in sp.get("talents") or [] if t.get("talent")}
+        if held:
+            TRAIN["other_group"] = sorted(n for n in (TRAIN.get("talent_from") or {}) if n not in held)
+            for n in TRAIN["other_group"]:
+                TRAIN["talent_from"].pop(n, None)
     wfile = cfg.get("weights") or f"{cfg['class']}-{rot}.json"
     aw = None if cfg.get("weights") else addon_weights(dict(cfg, _level=snap["profile"].get("level")), b, order, rot, d)
     if aw:

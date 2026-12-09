@@ -15,7 +15,7 @@
  },
  "specialization_groups": [
   {
-   "is_active": true,
+   "is_active": false,
    "specializations": [
     {
      "specialization": {
@@ -287,7 +287,7 @@
         },
         "description": "Deals 28 to 33 Frost damage to an enemy target. Deals 300% increased damage to Frozen targets.",
         "cast_time": "Instant",
-        "power_cost": "33 Mana",
+        "power_cost": "45 Mana",
         "range": "30 yd range",
         "cooldown": "8 sec cooldown"
        },
@@ -320,7 +320,7 @@
         },
         "description": "You become encased in a block of ice, protecting you from all physical attacks and spells for 10 sec, but during that time you cannot attack, move, or cast spells.",
         "cast_time": "Instant",
-        "power_cost": "13 Mana",
+        "power_cost": "15 Mana",
         "cooldown": "5 min cooldown"
        },
        "talent_rank": 1
@@ -384,7 +384,7 @@
         },
         "description": "Shield yourself, absorbing 473 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
         "cast_time": "Instant",
-        "power_cost": "259 Mana",
+        "power_cost": "305 Mana",
         "cooldown": "30 sec cooldown"
        },
        "talent_rank": 1
@@ -396,7 +396,7 @@
    ]
   },
   {
-   "is_active": false,
+   "is_active": true,
    "specializations": [
     {
      "specialization": {
@@ -480,7 +480,7 @@
          "name": "Arcane Blast",
          "id": 400574
         },
-        "description": "Blasts the target with energy, dealing 97 to 102 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+        "description": "Blasts the target with energy, dealing 94 to 98 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
         "cast_time": "1.5 sec cast",
         "power_cost": "182 Mana",
         "range": "30 yd range"
@@ -572,7 +572,7 @@
          "name": "Pyroblast",
          "id": 11366
         },
-        "description": "Hurls an immense fiery boulder that causes 230 to 259 Fire damage and an additional 127 Fire damage over 12 sec.",
+        "description": "Hurls an immense fiery boulder that causes 228 to 254 Fire damage and an additional 125 Fire damage over 12 sec.",
         "cast_time": "6 sec cast",
         "power_cost": "125 Mana",
         "range": "35 yd range"
