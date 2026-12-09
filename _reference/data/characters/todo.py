@@ -56,6 +56,18 @@ def load(name, ctx=None):
                 where.setdefault(k, set()).add(it.get("where") or "bags")
                 if it["name"]:
                     own[it["name"]] = own.get(it["name"], 0) + (it["count"] or 1) if it["id"] else own[it["name"]]
+    alts = {}   # (2026-12-09) the other characters' bags and bank, for what the user parks on a bank character
+    for f in bags.saved_files(cfg):
+        text = pathlib.Path(f).read_text(encoding="utf-8", errors="replace")
+        for nm in bags.inventory_names(text):
+            snap = None if nm == char else bags.snapshot(text, nm)
+            if snap and (nm not in alts or snap[0] > alts[nm]["t"]):
+                o = {}
+                for it in snap[1]:
+                    o[it["id"] or it["name"]] = o.get(it["id"] or it["name"], 0) + (it["count"] or 1)
+                    if it["name"] and it["id"]:
+                        o[it["name"]] = o.get(it["name"], 0) + (it["count"] or 1)
+                alts[nm] = {"t": snap[0], "when": datetime.datetime.fromtimestamp(snap[0]).strftime("%Y-%m-%d %H:%M"), "own": o}
     rec = bags.record(cfg, char)
     worn = {it["item"]["id"]: it["name"] for it in arm["equipment"]["equipped_items"]}
     worn_slot = {it["slot"]["type"]: (it["item"]["id"], it["name"]) for it in arm["equipment"]["equipped_items"]}
@@ -75,7 +87,7 @@ def load(name, ctx=None):
     gold = head.get("gold") if head.get("gold") is not None else (rec or {}).get("money")
     gold_from = (f"the planner's figure, as of {head.get('seen') or head.get('fetched')}" if head.get("gold") is not None
                  else f"ForeverTape, {(rec or {}).get('when')}")
-    return {"cfg": cfg, "dir": name, "name": char, "level": head.get("level") or arm["profile"]["level"], "own": own, "where": where, "bags_when": when,
+    return {"cfg": cfg, "dir": name, "name": char, "level": head.get("level") or arm["profile"]["level"], "own": own, "where": where, "bags_when": when, "alts": alts,
             "gold": gold, "gold_from": gold_from, "worn": worn, "worn_slot": worn_slot, "reps": reps,
             "done": done, "log": log, "skills": skills, "recipes": recipes, "fetched": fetched, "exp": exports(cfg, char),
             "snap": {"specializations": json.loads((d / "armory" / "specializations.json").read_text(encoding="utf-8"))},
@@ -481,6 +493,7 @@ CRATE_BUNDLES = {
     "Apprentice Curiosities": [(20, "Strange Dust"), (4, "Greater Magic Essence"), (6, "Small Glimmering Shard"), (2, "Large Glimmering Shard")],
 }
 CRATE_TIERS = ("Artisan", "Expert", "Journeyman", "Apprentice")
+PROF_KEEP = re.compile(r"Dust|Essence|Shard|cloth|Bolt of", re.I)
 WRIT_RE = re.compile(r"^Craftsman'?s Writ\s*[-:\u2013]\s*(.+)$")
 
 
@@ -488,6 +501,16 @@ def aca_row(C, add):
     """The Commerce row: standing, what Arcea holds, the two one-time quests, the writs priced by the item each needs, and a fold-out
     with the cheapest fill per crate held (a bundle Arcea already holds whole is used first)."""
     own, when = C["own"], C["bags_when"]
+
+    def held(o):
+        return any(isinstance(k, str) and (k.startswith("Waylaid Crate: ") or WRIT_RE.match(k) or (k.startswith("Sealed ") and "Writ" in k))
+                   for k, v in o.items() if v)
+    holder = None   # (2026-12-09, the user: "Moved them all back to Pepitoz, I'm going to work on leveling my professions first")
+    if not held(own):
+        holder = next((n for n, a in sorted((C.get("alts") or {}).items(), key=lambda kv: -kv[1]["t"]) if held(a["own"])), None)
+        if holder:
+            own, when = C["alts"][holder]["own"], C["alts"][holder]["when"]
+    who = holder or "you"
     crates = {k[len("Waylaid Crate: "):]: v for k, v in own.items() if isinstance(k, str) and k.startswith("Waylaid Crate: ")}
     writs = {}
     wname = {}
@@ -507,7 +530,11 @@ def aca_row(C, add):
         tiers = ", ".join(f"{t} {n}" for t in CRATE_TIERS for n in [sum(v for k, v in crates.items() if t in k)] if n)
         held_ = ([f"{nc} Waylaid Crates" + (f" ({tiers})" if tiers else "")] if nc else []) + ([f"{nw} Craftsman's Writs"] if nw else []) + (
             [f"{sealed} sealed writs"] if sealed else [])
-        state += f" In your bags and bank ({when}): " + ", ".join(held_[:-1]) + (" and " if len(held_) > 1 else "") + held_[-1] + "."
+        state += (f" Held on {holder}" if holder else " In your bags and bank") + f" ({when}, ForeverTape): " + ", ".join(held_[:-1]) + (
+            " and " if len(held_) > 1 else "") + held_[-1] + "."
+        if holder:
+            state += (f" None on {C['name']}: they are parked on {holder} while you level your professions first (2026-12-09), so this "
+                      f"row is off the Next-up list; the steps and the fold-out below price {holder}'s.")
     else:
         state += f" No crates or writs in Arcea's bags or bank at {when} (ForeverTape)."
     need = None
@@ -520,7 +547,7 @@ def aca_row(C, add):
              "2. Fulfil 3 writs: Special Deliveries (Marcy Baker) gives 4,000 reputation, 30 Favor and a sealed writ of your choice."]
     if writs:
         priced = sorted(((ah(C).get(w, (None,))[0], w, n) for w, n in writs.items()), key=lambda x: (x[0] is None, x[0] or 0))
-        lines.append("Your writs by the auction price of the item each needs (cheapest first; prices.csv): " + "; ".join(
+        lines.append(("Your" if not holder else f"{holder}'s") + " writs by the auction price of the item each needs (cheapest first; prices.csv): " + "; ".join(
             f"{w}" + (f" x{n}" if n > 1 else "") + f" {coins(c) if c else 'no price'}" for c, w, n in priced)
             + ". The cheapest three for step 2: " + ", ".join(w for _, w, _ in priced[:3]) + " (buy the items on the auction house).")
         for c, w, n in priced:
@@ -542,7 +569,7 @@ def aca_row(C, add):
     for k in sorted(crates, key=lambda k: (next((i for i, t in enumerate(CRATE_TIERS) if t in k), 9), k)):
         opts = []
         for n, item in CRATE_BUNDLES.get(k, []):
-            have = own.get(item, 0)
+            have = 0 if PROF_KEEP.search(item) else own.get(item, 0)   # (2026-12-09) materials the Enchanting and Tailoring rows will use
             pr = ah(C).get(item, (None,))[0]
             opts.append((0 if have >= n * crates[k] else (pr * n if pr else None), n, item, have))   # (whole bundles for every crate of the kind)
         known = [o for o in opts if o[0] is not None]
@@ -553,12 +580,14 @@ def aca_row(C, add):
         uses_own = best[0] == 0
         cost = 0 if uses_own else best[0] * crates[k]
         total += cost
-        fold.append(f"{k} x{crates[k]}: {best[1]} {best[2]}" + (f" (you hold {best[3]})" if uses_own else f", {coins(best[0])} a crate")
+        fold.append(f"{k} x{crates[k]}: {best[1]} {best[2]}" + (f" ({'you hold' if not holder else holder + ' holds'} {best[3]})" if uses_own else f", {coins(best[0])} a crate")
                     + " (or: " + "; ".join(f"{n} {it}" + (f" {coins(c)}" if c else "") for c, n, it, _ in opts if it != best[2]) + ")")
     if crates:
         fold.append(f"About {coins(total)} for all {nc} at today's cheapest units (prices.csv; a large buy climbs past the cheapest unit).")
     else:
         fold.append(f"No Waylaid Crates in Arcea's bags or bank at {when} (ForeverTape).")
+    fold.append("Dust, essences, shards and cloth are priced from the auction house even when held: the Enchanting and Tailoring rows "
+                "plan to use them.")
     fold.append("Bundle lists from a fan site (forevergoldcraft.com/waylaid-crates): one bundle fills a crate; read the crate's tooltip "
                 "before buying. Favor per turn-in on that site (the site's, not ours): Apprentice 5, Journeyman 10, Expert 15, green "
                 "crates double, Artisan not recorded.")

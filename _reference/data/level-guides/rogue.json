@@ -1,6 +1,6 @@
 {
  "class": "rogue",
- "updated": "2026-11-21",
+ "updated": "2026-12-09",
  "guides": [
   {
    "spec": "Combat",
@@ -1248,7 +1248,7 @@
   },
   {
    "spec": "Hybrid Combat/Subtlety",
-   "intro": "What a Combat-Subtlety rogue presses from level 1 to 60, stage by stage, as the trainer and the talent tree hand you new buttons. This split plays Subtlety's rotation with a dagger in each hand: **Premeditation** and a stealth opener, **Ambush** on most pulls, put combo points on the mob before your first builder, **Ghostly Strike**, its signature strike, goes in on its cooldown, and Combat's talents add hit, dodge and cheaper finishers. **Sinister Strike** stays your builder until **Hemorrhage** takes over at 32. Each stage lists the full priority, so you can jump in at your level.",
+   "intro": "What a Combat-Subtlety rogue presses from level 1 to 60, stage by stage, as the trainer and the talent tree hand you new buttons. This split plays Subtlety's rotation with a dagger in each hand: **Premeditation** and a stealth opener, **Ambush** on most pulls, put combo points on the mob before your first builder, **Ghostly Strike**, its signature strike, goes in on its cooldown, and Combat's talents add hit, dodge and cheaper finishers. **Sinister Strike** stays your builder until **Hemorrhage** takes over at 33. Each stage lists the full priority, so you can jump in at your level.",
    "stages": [
     {
      "from": 1,
@@ -1259,7 +1259,7 @@
       "At 5 points: **Eviscerate**. Earlier when it would kill the mob."
      ],
      "notes": [
-      "Carry a dagger in each hand from the start: **Ambush** (18) needs one in your main hand, and **Ghostly Strike** (25) and **Hemorrhage** (32) hit much harder with it.",
+      "Carry a dagger in each hand from the start: **Ambush** (18) needs one in your main hand, and **Ghostly Strike** (25) and **Hemorrhage** (33) hit much harder with it.",
       "**Backstab** (4) needs the mob's back, and a mob you fight alone turns to face you after your first hit: never Backstab.",
       "**Stealth** (1) has nothing to open with yet and is not worth the walk: mobs die in a few hits. It gets its key at 14, with **Garrote**."
      ]
@@ -1381,8 +1381,8 @@
      "if_hurt": "Below half your health, while the mob has more than 30% of its own: **Evasion**. **Gouge** for a breather. **Vanish** is the emergency exit.",
      "notes": [
       "**Cheap Shot** (26): the rotation opens with it only when neither **Ambush** nor **Garrote** can go, which the fight lab never saw.",
-      "**Remorseless Attacks** (26-27): the first **Ambush** or strike after a kill is likelier to crit. Pull the next mob within 20 seconds.",
-      "**Initiative** (28-29): from 29 your opener always adds a second combo point."
+      "**Improved Ambush** (26-27) takes its last two points: 45% more crit on **Ambush** at three points, and by 30 the fight lab opens most pulls with it.",
+      "**Remorseless Attacks** (28-29): the first **Ambush** or strike after a kill is likelier to crit. Pull the next mob within 20 seconds."
      ],
      "unsimulated": [
       "Stealth"
@@ -1390,8 +1390,8 @@
     },
     {
      "from": 30,
-     "title": "Improved Ambush; Kidney Shot stays off",
-     "change": "**Improved Ambush** takes its last two points, and **Ambush** opens every pull again. **Instant Poison** stays on both weapons and **Kidney Shot** (30) stays off.",
+     "title": "Malice; Kidney Shot stays off",
+     "change": "**Malice** (30) adds 1% crit, and **Ambush** opens most pulls now that **Improved Ambush** has all three points. **Instant Poison** stays on both weapons and **Kidney Shot** (30) stays off.",
      "press": [
       "**Stealth** up behind the mob with full energy.",
       "**Premeditation** whenever it is ready (every 2 minutes): 2 combo points on the mob before you open.",
@@ -1405,14 +1405,14 @@
      "notes": [
       "Deadly Poison (30) on the off hand measured about 1% slower per kill than **Instant Poison** there in the fight lab (the tuned rules, 2026-11-15): Instant Poison on both weapons, a buff you reapply between fights, no key.",
       "**Kidney Shot** (30): off. The tuned rotation never casts it.",
-      "**Improved Ambush** (30-31): 45% more crit on **Ambush** at three points. From 30 the fight lab opens with it on every pull."
+      "**Initiative** (31-32): from 32 your opener always adds a second combo point."
      ],
      "unsimulated": [
       "Stealth"
      ]
     },
     {
-     "from": 32,
+     "from": 33,
      "title": "Hemorrhage",
      "change": "**Hemorrhage** (talent) takes over from **Sinister Strike** as your builder.",
      "press": [
@@ -1427,7 +1427,7 @@
      "if_hurt": "Below half your health, while the mob has more than 30% of its own: **Evasion**. **Gouge** for a breather. **Vanish** is the emergency exit.",
      "notes": [
       "Q keeps its job: change the Q macro's spell to **Hemorrhage** (the [macros page](../macros.md) has it). **Hemorrhage** also makes your **Garrote** bleed 15% harder for 15 seconds.",
-      "**Coup de Grace** (33-35) makes **Eviscerate** hit 20% harder. **Lightning Reflexes** (36-37) is dodge, and with **Setup** a dodge can be a combo point. **Precision** (38-40) is hit.",
+      "**Coup de Grace** (34-36) makes **Eviscerate** hit 20% harder. **Efficient Strikes** (37-38) makes **Hemorrhage** 5 energy cheaper. **Precision** (39-41) is hit.",
       "**Blind** (34) handles a second mob that joins mid-fight."
      ],
      "unsimulated": [
@@ -1449,9 +1449,9 @@
      ],
      "if_hurt": "Below half your health, while the mob has more than 30% of its own: **Evasion**. **Gouge** for a breather. **Vanish** is the emergency exit.",
      "notes": [
-      "**Deflection** (41-42) is parry, **Lightning Reflexes** (43) takes its third point, **Efficient Strikes** (44-45) makes **Hemorrhage** 5 energy cheaper.",
-      "**Composure** (46-47) makes the opener cheaper, **Flawless Execution** (48) makes **Eviscerate** cheaper, **Weapon Expertise** (49-50) cuts dodges and parries, **Aggression** (51-53) makes **Eviscerate** hit harder.",
-      "**Dual Wield Specialization** (54-55) and **Hack and Slash** (56-57) are off-hand damage and dagger crit. **Flash of Steel** (58-59) makes **Shank** give 6 more energy and come back 0.8 seconds sooner, and the last point is **Malice** (60): 1% more crit."
+      "**Deflection** (42-43) is parry. **Lightning Reflexes** (44-46) is dodge, and with **Setup** a dodge can be a combo point.",
+      "**Composure** (47-48) makes the opener cheaper, **Flawless Execution** (49) makes **Eviscerate** cheaper, **Aggression** (50-52) makes **Eviscerate** hit harder, **Weapon Expertise** (53-54) cuts dodges and parries.",
+      "**Dual Wield Specialization** (55-56) and **Hack and Slash** (57-58) are off-hand damage and dagger crit. **Flash of Steel** (59-60) makes **Shank** give 6 more energy and come back 0.8 seconds sooner."
      ],
      "unsimulated": [
       "Stealth"
@@ -1461,7 +1461,7 @@
    "between": [
     "Bandage when you are below 60% of your health, eat when you are below 40%. That is the tuned rule.",
     "Reapply your poisons when they run out, and **Stealth** before each pull from 14.",
-    "Visit the trainer every even level: **Ambush**, **Garrote** and **Eviscerate** have many ranks, and **Sinister Strike** until **Hemorrhage** replaces it at 32."
+    "Visit the trainer every even level: **Ambush**, **Garrote** and **Eviscerate** have many ranks, and **Sinister Strike** until **Hemorrhage** replaces it at 33."
    ],
    "other": [
     "Combat with swords is the rogue's fastest leveling spec in the fight lab, this split close behind it. Subtlety plays the same rotation deeper in its tree, with **Hemorrhage** from 30 and Death Mark from 40. Both have pages in this folder."
@@ -1481,7 +1481,7 @@
           "spell": "Sinister Strike"
          },
          {
-          "from": 32,
+          "from": 33,
           "spell": "Hemorrhage"
          }
         ]
@@ -1681,11 +1681,11 @@
     ],
     "no_key": [],
     "notes": [
-     "The Combat layout for every spell the two share, and the Subtlety layout's keys for the rest: Mouse 4 holds **Ghostly Strike** (no **Riposte** in this build), C **Ambush** (no **Cold Blood**), Shift+Q **Premeditation**, and Q takes **Hemorrhage** at 32. **Garrote** keeps 1 as in every rogue layout: the opener before 18 and on a long fight at 22-29, and from 25 the bleed that follows **Ghostly Strike**. **Kick** stays on Shift+E, although this rotation never casts it.",
+     "The Combat layout for every spell the two share, and the Subtlety layout's keys for the rest: Mouse 4 holds **Ghostly Strike** (no **Riposte** in this build), C **Ambush** (no **Cold Blood**), Shift+Q **Premeditation**, and Q takes **Hemorrhage** at 33. **Garrote** keeps 1 as in every rogue layout: the opener before 18 and on a long fight at 22-29, and from 25 the bleed that follows **Ghostly Strike**. **Kick** stays on Shift+E, although this rotation never casts it.",
      "WoW switches bar 1 to a second page while you are in **Stealth** (the stealth bar, as in Classic). Put the same spells in the same slots on it, so every key does the same thing in and out of Stealth.",
      "Before each pull: Shift+1 (**Stealth**), Shift+Q (**Premeditation**, when it is ready), then C (**Ambush**) or 1 (**Garrote**: before 18, and at 22-29 on a mob that will take a while to kill). Stealth and Premeditation are off the global cooldown, so the three go one after the other.",
      "No key: the poisons, **Slice and Dice** and **Kidney Shot** (the tuned rotation never casts them), **Cheap Shot** and **Backstab** (not in this list), food, bandages, the mount and the Hearthstone.",
-     "Levels 1-5 fight with Q and R. Q is a macro on the [keybinds page](keybinds.md) that also starts your swings, so the middle mouse button stays free; at 32 change its spell to **Hemorrhage**. Add a key when its spell arrives."
+     "Levels 1-5 fight with Q and R. Q is a macro on the [keybinds page](keybinds.md) that also starts your swings, so the middle mouse button stays free; at 33 change its spell to **Hemorrhage**. Add a key when its spell arrives."
     ]
    }
   }

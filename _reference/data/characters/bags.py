@@ -143,6 +143,16 @@ def record(cfg, name):
     return best
 
 
+def inventory_names(text):
+    """The character names ForeverTapeDB.inventory holds ("<Name>-<Realm>" keys; 2026-12-09: the user keeps crates and writs on a bank
+    character, and the To-do's Commerce row says where they are)."""
+    i = text.find('["inventory"] = {')
+    if i < 0:
+        return []
+    body = text[i:_close(text, i + len('["inventory"] = {'))]
+    return sorted({m.group(1) for m in re.finditer(r'\["([^"\-|]+)-[^"|]*"\] = \{', body)})
+
+
 def snapshot(text, name):
     """The add-on's bag and bank snapshot of the character, or None: (time, [{"id", "name", "count", "where"}])."""
     block = _block(text, "inventory", name)

@@ -1,0 +1,147 @@
+{
+ "made": "2026-12-09",
+ "levels": [
+  20,
+  30,
+  40,
+  50,
+  60
+ ],
+ "fights": 3000,
+ "same_allocation": true,
+ "seeds": {
+  "3": {
+   "new": 18.748,
+   "pushed": 18.955,
+   "gain": 0.011
+  },
+  "4": {
+   "new": 18.865,
+   "pushed": 19.08,
+   "gain": 0.0114
+  }
+ },
+ "first_point_moves": [
+  {
+   "talent": "Remorseless Attacks",
+   "new": 28,
+   "pushed": 26,
+   "later_by": 2,
+   "signature": false
+  },
+  {
+   "talent": "Malice",
+   "new": 30,
+   "pushed": 60,
+   "later_by": -30,
+   "signature": false
+  },
+  {
+   "talent": "Hemorrhage",
+   "new": 33,
+   "pushed": 32,
+   "later_by": 1,
+   "signature": true
+  },
+  {
+   "talent": "Coup de Grace",
+   "new": 34,
+   "pushed": 33,
+   "later_by": 1,
+   "signature": false
+  },
+  {
+   "talent": "Efficient Strikes",
+   "new": 37,
+   "pushed": 44,
+   "later_by": -7,
+   "signature": false
+  },
+  {
+   "talent": "Precision",
+   "new": 39,
+   "pushed": 38,
+   "later_by": 1,
+   "signature": false
+  },
+  {
+   "talent": "Deflection",
+   "new": 42,
+   "pushed": 41,
+   "later_by": 1,
+   "signature": false
+  },
+  {
+   "talent": "Lightning Reflexes",
+   "new": 44,
+   "pushed": 36,
+   "later_by": 8,
+   "signature": false
+  },
+  {
+   "talent": "Composure",
+   "new": 47,
+   "pushed": 46,
+   "later_by": 1,
+   "signature": false
+  },
+  {
+   "talent": "Flawless Execution",
+   "new": 49,
+   "pushed": 48,
+   "later_by": 1,
+   "signature": false
+  },
+  {
+   "talent": "Aggression",
+   "new": 50,
+   "pushed": 51,
+   "later_by": -1,
+   "signature": false
+  },
+  {
+   "talent": "Weapon Expertise",
+   "new": 53,
+   "pushed": 49,
+   "later_by": 4,
+   "signature": false
+  },
+  {
+   "talent": "Dual Wield Specialization",
+   "new": 55,
+   "pushed": 54,
+   "later_by": 1,
+   "signature": false
+  },
+  {
+   "talent": "Hack and Slash",
+   "new": 57,
+   "pushed": 56,
+   "later_by": 1,
+   "signature": false
+  },
+  {
+   "talent": "Flash of Steel",
+   "new": 59,
+   "pushed": 58,
+   "later_by": 1,
+   "signature": false
+  }
+ ],
+ "later_than_two": [
+  {
+   "talent": "Lightning Reflexes",
+   "new": 44,
+   "pushed": 36,
+   "later_by": 8,
+   "signature": false
+  },
+  {
+   "talent": "Weapon Expertise",
+   "new": 53,
+   "pushed": 49,
+   "later_by": 4,
+   "signature": false
+  }
+ ]
+}

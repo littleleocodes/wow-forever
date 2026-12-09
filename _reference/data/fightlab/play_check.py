@@ -107,6 +107,7 @@ JUMP, DEATHS, IDLE, PET_SHARE, PET_DEATHS, LE_MIN = 0.05, 2.0, 0.40, 0.05, 10.0,
 # ordinary scaling against the mob, its printed cause the note; a rise over JUMP within JUMP_NEAR levels, any rise over JUMP_MAX, and a
 # drop over DROP within JUMP_NEAR levels (too good needs explaining as well) need a person's note in play-check-notes.json
 JUMP_MAX, JUMP_NEAR, DROP = 0.12, 3, 0.15
+WAIVER_SLACK = 0.01
 # Lc for the healer and tank picks that level as their raid build (raid_path_leveling.py; the user's decision of 2026-09-30)
 # a key whose job is a pull of several mobs (the Shift bar's pack keys): the single-target veto does not apply to it; a mention that
 # stands between fights (Regrowth's heal after the fight) is no press in one (2026-11-21, the lane session's reading, put to the audit)
@@ -478,6 +479,13 @@ def check_class(cls, pool, fights, removal):
             why = ((notes.get(spec) or {}).get("jump") or {}).get(f"{a}-{c}")
             txt = f"Lh: {s0} s a kill at {a}, {s1} at {c} ({r:+.0%})"
             cause = what_changed(cls, bb, a, c, lv[c].get("casts"))
+            # a dated waiver (2026-12-09, the Delegator's ruling on the December re-pin's jumps): {note, size, date} holds for that pair
+            # at that size only; a jump more than WAIVER_SLACK (one point) larger than the size waived fails again
+            if isinstance(why, dict):
+                if r > why.get("size", 0) + WAIVER_SLACK:
+                    f["fail"].append(f"{txt}: larger than the waiver of {why.get('date')} ({why.get('size', 0):+.1%}) [{cause}]")
+                    continue
+                why = f"{why.get('note')} (waiver of {why.get('date')}, up to {why.get('size', 0) + WAIVER_SLACK:+.1%})"
             if need and not why:
                 f["fail"].append(f"{txt} [{cause}]")
             else:

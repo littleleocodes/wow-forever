@@ -17,7 +17,13 @@
     "19-20": "Too good, explained: Starfire arrives at 20 and becomes the nuke (druid.STARFIRE_NO_ECLIPSE, 2026-11-21: until Eclipse is 3/3 the list casts it whenever it is affordable): 3.2 Starfire a kill at 20, 75% of the damage, where 19 had Wrath alone (9.6 a kill); eating falls from 7.2 to 5.0 s a kill with the shorter fights. Nature's Majesty 0->1, gear main stats 60->66, mob health +6% (drafted from the printed cause; cleared by the audit session, 2026-11-23)",
     "20-30": "ordinary scaling over ten levels: the mob's health grows +115%, your damage per second +97%; fight time 24.5 -> 26.7 s (+9%), idle 18% -> 22%; points Genesis 0->2, Improved Starfire 0->5, Nature's Grace 0->1, Nature's Majesty 1->2, Nature's Splendor 0->1; ranks Moonfire 3->5, Starfire 1->2, Wrath 3->5; gear main stats 66->118. The stage now spans Nature's Grace at 30 (Eclipse moved to 31-33); 20->29 had read +11% (drafted from the printed cause; cleared by the audit session, 2026-11-23)",
     "31-33": "ordinary scaling over two levels and the Wrath weave from 33 (Eclipse 3/3, ECLIPSE_GATE_RANK 3): the mob's health grows +12%, your damage per second +6%; Wrath 0.5 -> 2.5 a kill. 400 fights read +5.3%; the A/B of 2026-11-23 at 3,000 fights reads +4.7% (seed 1) and +4.4% (seed 2), under the line, and never weaving (gate 4) is 2.6% / 2.8% slower at 33, 1.8% / 1.9% at 34 and 2.1% / 1.4% at 35, so the weave is the faster play from 33 (drafted from the printed cause; cleared by the audit session, 2026-11-23)",
-    "32-39": "ordinary scaling over seven levels, measured side by side since the guide's stage moved to 32 (Eclipse 3/3 in the repaired order of client 1.60.1.71139); points: Genesis 0->3, Improved Entangling Roots 2->3, Improved Starfire 0->2, Nature's Grace 0->1; ranks: Entangling Roots rank 3->4, Moonfire rank 5->6, Starfire rank 2->3, Wrath rank 5->6; gear main stats 131->168; mob health 1125->1737 (+54%), swing 51->65, armor 1280->1961; the same span on the Restoration page reads +23% (the printed cause, 2026-12-04; not yet read by the audit session)"
+    "32-39": "ordinary scaling over seven levels, measured side by side since the guide's stage moved to 32 (Eclipse 3/3 in the repaired order of client 1.60.1.71139); points: Genesis 0->3, Improved Entangling Roots 2->3, Improved Starfire 0->2, Nature's Grace 0->1; ranks: Entangling Roots rank 3->4, Moonfire rank 5->6, Starfire rank 2->3, Wrath rank 5->6; gear main stats 131->168; mob health 1125->1737 (+54%), swing 51->65, armor 1280->1961; the same span on the Restoration page reads +23% (the printed cause, 2026-12-04; not yet read by the audit session)",
+    "30-32": {
+     "note": "ordinary scaling: the mob's health grows faster than the build's small gains between these levels (Eclipse 1->3; no rank new; mob health +12%); no rank or tool lost",
+     "size": 0.0563,
+     "date": "2026-12-09",
+     "by": "the Delegator's ruling on the December re-pin's leveling play check"
+    }
    }
   },
   "Restoration": {
@@ -56,7 +62,13 @@
   "Survival": {
    "jump": {
     "10-15": "ordinary scaling: the mob's health grows +75%, your damage per second +45%; fight time 13.8 -> 16.7 s (+21%), downtime 0.0 -> 0.0 s (idle 0% -> 0%); mob health +75% against damage per second +45%; points Improved Tracking 1->5, Savage Strikes 0->1; ranks none new (drafted from the printed cause, 2026-11-21; read by the audit session)",
-    "30-39": "ordinary scaling: the mob's health grows +55%, your damage per second +41%; fight time 18.6 -> 20.5 s (+10%), downtime 0.1 -> 0.5 s (idle 0% -> 2%); mob health +55% against damage per second +41%; points Lethal Attacks 0->5, Resourcefulness 1->2, Survival Tactics 0->1, Survivalist's Discipline 0->2; ranks Bite rank 4->5, Claw rank 4->5, Immolation Trap rank 2->3, Raptor Strike rank 4->5, Serpent Sting rank 4->5 (drafted from the printed cause, 2026-11-21; read by the audit session)"
+    "30-39": "ordinary scaling: the mob's health grows +55%, your damage per second +41%; fight time 18.6 -> 20.5 s (+10%), downtime 0.1 -> 0.5 s (idle 0% -> 2%); mob health +55% against damage per second +41%; points Lethal Attacks 0->5, Resourcefulness 1->2, Survival Tactics 0->1, Survivalist's Discipline 0->2; ranks Bite rank 4->5, Claw rank 4->5, Immolation Trap rank 2->3, Raptor Strike rank 4->5, Serpent Sting rank 4->5 (drafted from the printed cause, 2026-11-21; read by the audit session)",
+    "50-53": {
+     "note": "ordinary scaling: the mob's health grows faster than the build's small gains between these levels (Efficiency 1->2, Improved Stings 2->3, Survival Tactics 1->2; no rank new; mob health +13%); no rank or tool lost",
+     "size": 0.0556,
+     "date": "2026-12-09",
+     "by": "the Delegator's ruling on the December re-pin's leveling play check"
+    }
    }
   },
   "Hybrid Beast Mastery/Marksmanship": {
@@ -153,7 +165,13 @@
     "10-19": "ordinary scaling: the mob's health grows +140%, your damage per second +93%; fight time 19.9 -> 24.7 s (+25%), downtime 10.2 -> 18.4 s (idle 34% -> 43%); mob health +140% against damage per second +93%; points Mental Strength 0->5, Twin Disciplines 1->5; ranks Mind Blast rank 1->2, Power Word: Shield rank 1->3, Shadow Word: Pain rank 2->3, Smite rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session)",
     "20-29": "ordinary scaling: the mob's health grows +104%, your damage per second +71%; fight time 26.7 -> 31.8 s (+19%), downtime 18.0 -> 19.1 s (idle 40% -> 38%); mob health +104% against damage per second +71%; points Improved Power Word: Shield 0->3, Inner Focus 0->1, Meditation 1->3, Silent Resolve 0->3; ranks Holy Fire rank 1->2, Mind Blast rank 2->4, Power Word: Shield rank 3->4, Shadow Word: Pain rank 3->4, Smite rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session)",
     "30-40": "ordinary scaling: the mob's health grows +73%, your damage per second +43%; fight time 29.9 -> 36.2 s (+21%), downtime 23.7 -> 26.8 s (idle 44% -> 43%); mob health +73% against damage per second +43%; points Holy Specialization 0->5, Improved Renew 0->1, Soul Warding 0->1, Twilight Focus 0->3; ranks Holy Fire rank 3->4, Mind Blast rank 4->6, Power Word: Shield rank 5->6, Shadow Word: Pain rank 4->5, Smite rank 5->6 (drafted from the printed cause, 2026-11-21; read by the audit session)",
-    "32-40": "ordinary scaling over eight levels: the mob's health grows +64%, your damage per second +49%; fight time 29.1 -> 31.9 s (+10%), idle 36% -> 37%; points Holy Specialization 0->5, Improved Renew 0->1, Twilight Focus 1->3; ranks Holy Fire 3->4, Mind Blast 4->6, Power Word: Shield 5->6, Shadow Word: Death 1->2, Shadow Word: Pain 4->5, Smite 5->6; gear main stats 152->168. The stage edge moved to 32 with Shadow Word: Death (30->32 reads -2%); 30->40 had read +11% (drafted from the printed cause, 2026-11-23; read by the audit session)"
+    "32-40": "ordinary scaling over eight levels: the mob's health grows +64%, your damage per second +49%; fight time 29.1 -> 31.9 s (+10%), idle 36% -> 37%; points Holy Specialization 0->5, Improved Renew 0->1, Twilight Focus 1->3; ranks Holy Fire 3->4, Mind Blast 4->6, Power Word: Shield 5->6, Shadow Word: Death 1->2, Shadow Word: Pain 4->5, Smite 5->6; gear main stats 152->168. The stage edge moved to 32 with Shadow Word: Death (30->32 reads -2%); 30->40 had read +11% (drafted from the printed cause, 2026-11-23; read by the audit session)",
+    "19-20": {
+     "note": "ordinary scaling: the mob's health grows faster than the build's small gains between these levels (Meditation 0->1, Holy Fire rank 1; mob health +6%); no rank or tool lost",
+     "size": 0.0526,
+     "date": "2026-12-09",
+     "by": "the Delegator's ruling on the December re-pin's leveling play check"
+    }
    }
   },
   "Hybrid Discipline/Holy": {
@@ -250,7 +268,13 @@
    "jump": {
     "10-19": "ordinary scaling: the mob's health grows +140%, your damage per second +99%; fight time 20.7 -> 25.1 s (+21%), downtime 0.5 -> 1.3 s (idle 2% -> 5%); mob health +140% against damage per second +99%; pressed now: Shadow Bolt; points Improved Corruption 0->4, Improved Life Tap 1->2, Suppression 0->4; ranks Bane of Agony rank 1->2, Corruption rank 1->2, Shadow Bolt rank 2->3 (drafted from the printed cause, 2026-11-21; read by the audit session)",
     "20-29": "ordinary scaling: the mob's health grows +104%, your damage per second +69%; fight time 24.3 -> 29.4 s (+21%), downtime 1.5 -> 2.0 s (idle 6% -> 6%); mob health +104% against damage per second +69%; pressed now: Shadow Bolt; points Improved Bane of Agony 0->2, Improved Corruption 4->5, Malevolence 0->4, Pandemic 0->2; ranks Bane of Agony rank 2->3, Corruption rank 2->3, Shadow Bolt rank 4->5 (drafted from the printed cause, 2026-11-21; read by the audit session)",
-    "30-40": "ordinary scaling: the mob's health grows +73%, your damage per second +51%; fight time 28.9 -> 33.2 s (+15%), downtime 2.8 -> 3.7 s (idle 9% -> 10%); mob health +73% against damage per second +51%; points Malevolence 4->5, Pandemic 2->3, Shadow Mastery 0->2, Soul Siphon 0->1, Suppression 4->5, Unholy Power 0->4; ranks Bane of Agony rank 3->4, Corruption rank 3->4, Immolate rank 4->5, Siphon Life rank 1->2, Torment rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session)"
+    "30-40": "ordinary scaling: the mob's health grows +73%, your damage per second +51%; fight time 28.9 -> 33.2 s (+15%), downtime 2.8 -> 3.7 s (idle 9% -> 10%); mob health +73% against damage per second +51%; points Malevolence 4->5, Pandemic 2->3, Shadow Mastery 0->2, Soul Siphon 0->1, Suppression 4->5, Unholy Power 0->4; ranks Bane of Agony rank 3->4, Corruption rank 3->4, Immolate rank 4->5, Siphon Life rank 1->2, Torment rank 3->4 (drafted from the printed cause, 2026-11-21; read by the audit session)",
+    "26-27": {
+     "note": "ordinary scaling: the mob's health grows faster than the build's small gains between these levels (Demonic Brand 0->1; no rank new; mob health +8%); no rank or tool lost",
+     "size": 0.0576,
+     "date": "2026-12-09",
+     "by": "the Delegator's ruling on the December re-pin's leveling play check"
+    }
    },
    "lead": {
     "Death Coil": "a lead under 1% the audit session put on the optimality pass's list (2026-11-22)"
