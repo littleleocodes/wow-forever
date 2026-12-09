@@ -6,7 +6,7 @@
 
 Level **60** Gnome Mage, Alliance. Professions: Tailoring 240/300, Enchanting 225/300, Cooking 161/225, Fishing 122/150, First Aid 260/300. Gold: **143g 2s 94c**.
 
-> **Heads up:** Gold is your bag add-on's (2026-12-09 06:52): Blizzard's data are from your logout at 2026-12-09 06:47.
+> **Heads up:** Gold is your bag add-on's (2026-12-09 06:55): Blizzard's data are from your logout at 2026-12-09 06:47.
 > **Heads up:** Your RestedXP guide and the guide text on this PC do not fully match: the guide part you are on in RestedXP (levels 0-0) is not in the guide text on this PC. Quests whose place on the route cannot be confirmed are marked Unknown; detours and catch-up are off until they match.
 
 ## Talents
@@ -433,7 +433,7 @@ Closest next points: Novice Paladin: Tara 23/25; Novice Spelunker: 5 of 6 dungeo
 
 Gold now: **143g 2s 94c**. Training you need at the next two levels: **0c**. Free for gear now: **143g 2s 94c**.
 
-Your spellbook (ForeverTape, 2026-12-09 06:47) has every rank your build and kit use up to level 60. Optional ranks it lacks: Detect Magic, Teleport: Dalaran (3g 35s).
+Your spellbook (ForeverTape, 2026-12-09 06:53) has every rank your build and kit use up to level 60. Optional ranks it lacks: Detect Magic, Teleport: Dalaran (3g 35s).
 
 Income is an estimate from Classic's data: coin and loot from about 315 kills a level (cloth, greens and other trade goods at the auction house's usual sale price after its cut, the rest at vendor prices), plus your pace of 18.6 quests a level at Classic's quest money. It assumes you sell what drops or use it in place of buying it. "Training" counts the spells your rotation and kit use; optional ones (spells your build does not press, teleports) are listed apart. Only spells your race can learn are counted, and a talent's spell only once your build has the talent. Spells new in Forever (Arcane Blast, Frostfire Bolt) are not in Classic's trainer table: their price here is Classic's usual price for the level, an estimate.
 
@@ -484,19 +484,19 @@ Count a piece's stats in spell power: 1 intellect = 0.11, 1 spirit = 0.39, 1 sta
 
 ### Oils, food and elixirs
 
-The best three of each kind you can use now, with today's prices (auction house snapshot 0.6 hours old). "For your trip": enough to keep it up for about 4.0 hours of play, to your next training at level 62 (character.json "hours_out" sets your own). "Earns its price back": the play minutes an hour of it saves against the play minutes an hour of it costs to earn at your income.
+The best three of each kind you can use now, with today's prices (auction house snapshot 0.9 hours old). "For your trip": enough to keep it up for about 4.0 hours of play, to your next training at level 62 (character.json "hours_out" sets your own). "Earns its price back": the play minutes an hour of it saves against the play minutes an hour of it costs to earn at your income.
 
 | Kind | Item | Effect | Faster kills | Lasts | How | One costs | For your trip | Earns its price back |
 |---|---|---|---|---|---|---|---|---|
 | Weapon oil | Brilliant Wizard Oil | +36 spell power | 2.8% | 30 min | buy (you make it at Enchanting 300; you have 225) | no price | ? | ? |
-| Weapon oil | Wizard Oil | +24 spell power | 1.9% | 30 min | buy (you make it at Enchanting 275; you have 225) | 1g 9s 75c | ×8 (8g 78s) | no: saves 0.6 min an hour, costs 24.5 |
+| Weapon oil | Wizard Oil | +24 spell power | 1.9% | 30 min | buy (you make it at Enchanting 275; you have 225) | 1g 8s 73c | ×8 (8g 69s 84c) | no: saves 0.6 min an hour, costs 24.3 |
 | Weapon oil | Lesser Wizard Oil | +16 spell power | 1.3% | 30 min | make it (Enchanting 200) | 15s 76c | ×8 (1g 26s 8c) | no: saves 0.4 min an hour, costs 3.5 |
-| Food | Lobster Stew | +28 spell power, +5% kill experience | 2.2% | 15 min | buy (you make it at Cooking 275; you have 161) | 8s 94c | ×16 (1g 43s 4c) | no: saves 2.2 min an hour, costs 4.0 |
-| Food | Baked Salmon | +28 spell power, +5% kill experience | 2.2% | 15 min | buy (you make it at Cooking 275; you have 161) | 16s 77c | ×16 (2g 68s 32c) | no: saves 2.2 min an hour, costs 7.5 |
+| Food | Lobster Stew | +28 spell power, +5% kill experience | 2.2% | 15 min | buy (you make it at Cooking 275; you have 161) | 8s 92c | ×16 (1g 42s 72c) | no: saves 2.2 min an hour, costs 4.0 |
+| Food | Baked Salmon | +28 spell power, +5% kill experience | 2.2% | 15 min | buy (you make it at Cooking 275; you have 161) | 16s 74c | ×16 (2g 67s 84c) | no: saves 2.2 min an hour, costs 7.5 |
 | Food | Spotted Yellowtail | +22 spell power, +5% kill experience | 1.7% | 15 min | buy (you make it at Cooking 225; you have 161) | 97c | ×16 (15s 52c) | yes: saves 2.0 min an hour, costs 0.4 |
-| Elixir | Elixir of Nature Power | +40 spell power | 3.2% | 30 min | buy | 1g 99s 94c | ×8 (15g 99s 52c) | no: saves 0.9 min an hour, costs 44.7 |
-| Elixir | Greater Arcane Elixir | +35 spell power | 2.8% | 60 min | buy | 2g 60s | ×4 (10g 40s) | no: saves 0.8 min an hour, costs 29.1 |
-| Elixir | Arcane Elixir | +20 spell power | 1.6% | 30 min | buy | 68s 91c | ×8 (5g 51s 28c) | no: saves 0.5 min an hour, costs 15.4 |
+| Elixir | Elixir of Nature Power | +40 spell power | 3.2% | 30 min | buy | 1g 99s 92c | ×8 (15g 99s 36c) | no: saves 0.9 min an hour, costs 44.7 |
+| Elixir | Greater Arcane Elixir | +35 spell power | 2.8% | 60 min | buy | 2g 59s | ×4 (10g 36s) | no: saves 0.8 min an hour, costs 29.0 |
+| Elixir | Arcane Elixir | +20 spell power | 1.6% | 30 min | buy | 69s 39c | ×8 (5g 55s 12c) | no: saves 0.5 min an hour, costs 15.5 |
 
 One food at a time (well fed), one weapon oil, scrolls by stat. Kill experience is extra: a food's +5% speeds up the experience you get from kills, not from quests. Elixirs: Classic lets several stack; Forever's rule is not confirmed.
 
@@ -518,54 +518,86 @@ The cheapest way up with the recipes you know, materials at today's prices (auct
 
 | Skill | Recipe | Crafts (expected) | Cost after selling what you make |
 |---|---|---|---|
-| 240-242 | Dreamweave Circlet | 6 | makes 1g 18s 82c |
-| 242-246 | Cindercloth Vest | 7 | makes 24s 60c |
-| 246-248 | Runecloth Belt | 7 | 2g 85s 85c |
-| 248-285 | Runecloth Pants | 127 | 435g 26s 43c |
+| 240-242 | Dreamweave Circlet | 6 | makes 1g 31s 74c |
+| 242-246 | Cindercloth Vest | 7 | makes 31s 33c |
+| 246-248 | Runecloth Belt | 7 | 2g 93s 29c |
+| 248-285 | Runecloth Pants | 127 | 446g 4s 65c |
 
-You spend about 436g 68s 86c in all to reach 285, after selling what you make (its usual sale price, or under today's cheapest listing when that is lower) (at most 8 of each, and no more than a day's sales; products without a sales history count as unsold); from 285 no recipe you know gives points: learn new ones at the trainer.
+You spend about 447g 34s 87c in all to reach 285, after selling what you make (its usual sale price, or under today's cheapest listing when that is lower) (at most 8 of each, and no more than a day's sales; products without a sales history count as unsold); from 285 no recipe you know gives points: learn new ones at the trainer.
 Materials: Bolt of Runecloth x819, Ironweb Spider Silk x254, Rune Thread x141, Bolt of Mageweave x51, Heart of Fire x22, Heavy Silken Thread x19.
 
+The skills to learn a recipe are Classic's; your trainer's window in game shows what it offers at your skill: check it at 250 and 275.
+
+Formulas you hold that this path does not use, worth selling: Pattern: Runecloth Headband x1, about 1g 6s 35c each after the auction house's cut; Pattern: Runecloth Shoulders x1, about 1g 8s 89c each after the auction house's cut.
+
 ### Enchanting 225 to 300
+
+With recipes to learn on the way (your profession window lists them, or you hold the formula; Blizzard's data say you have not learned them):
+
+| Skill | Recipe | Crafts (expected) | Cost after selling what you make |
+|---|---|---|---|
+| 225-254 | Enchant Gloves - Agility | 41 | 3g 33s 85c |
+| 254-268 | Lesser Mana Oil (to learn) | 16 | 4g 28s 34c |
+| 268-275 | Enchant Bracer - Greater Stamina (to learn) | 8 | 4g 27s 91c |
+| 275-283 | Wizard Oil (to learn) | 8 | 3g 95s 47c |
+| 283-285 | Enchant Bracer - Greater Stamina (to learn) | 4 | 1g 92s 77c |
+| 285-300 | Enchant Shield - Greater Stamina (to learn) | 19 | 19g 16s 21c |
+
+You spend about 41g 50s 55c in all to reach 300, learning included, after selling what you make (its usual sale price, or under today's cheapest listing when that is lower) (at most 8 of each, and no more than a day's sales; products without a sales history count as unsold).
+To learn: **Lesser Mana Oil**: Formula: Lesser Mana Oil, Kania in Silithus (52.0, 39.7): Classic's vendor (not checked in Forever); 1g; usable from Enchanting 250; **Enchant Bracer - Greater Stamina**: Formula: Enchant Bracer - Greater Stamina, a drop; on the auction house; 36s; usable from Enchanting 245; **Wizard Oil**: Formula: Wizard Oil, Kania in Silithus (52.0, 39.7): Classic's vendor (not checked in Forever); 2g; usable from Enchanting 275; **Enchant Shield - Greater Stamina**: Formula: Enchant Shield - Greater Stamina, Mythrin'dir in Teldrassil (29.9, 50.6), limited stock: Classic's vendor (not checked in Forever); 1g 20s; usable from Enchanting 265.
+Materials: Dream Dust x163, Illusion Dust x24, Firebloom x16, Vision Dust x41, Purple Lotus x16, Crystal Vial x24.
+
+<details><summary>With only the recipes you know: about 85g 94s 98c to reach 285; dearer by its Enchant Gloves - Advanced Herbalism step (277-285, about 64g 48s 93c); it stops at 285</summary>
 
 | Skill | Recipe | Crafts (expected) | Cost after selling what you make |
 |---|---|---|---|
 | 225-265 | Enchant Gloves - Agility | 85 | 6g 92s 4c |
-| 265-266 | Enchant Boots - Stamina | 4 | 65s 28c |
-| 266-277 | Enchant Chest - Superior Stamina | 57 | 13g 88s 73c |
-| 277-285 | Enchant Gloves - Advanced Herbalism | 109 | 60g 58s 65c |
+| 265-277 | Enchant Chest - Superior Stamina | 59 | 14g 54s 1c |
+| 277-285 | Enchant Gloves - Advanced Herbalism | 109 | 64g 48s 93c |
 
-You spend about 82g 4s 69c in all to reach 285, after selling what you make (its usual sale price, or under today's cheapest listing when that is lower) (at most 8 of each, and no more than a day's sales; products without a sales history count as unsold); from 285 no recipe you know gives points: learn new ones at the trainer.
+You spend about 85g 94s 98c in all to reach 285, after selling what you make (its usual sale price, or under today's cheapest listing when that is lower) (at most 8 of each, and no more than a day's sales; products without a sales history count as unsold); from 285 no recipe you know gives points: learn new ones at the trainer.
 Materials: Sungrass x109, Vision Dust x480.
+
+</details>
+
+The skills to learn a recipe are Classic's; your trainer's window in game shows what it offers at your skill: check it at 250 and 275.
+
+Formulas you hold that this path does not use, worth selling: Formula: Enchant Boots - Greater Stamina x3, about 97s 6c each after the auction house's cut; Formula: Smoking Heart of the Mountain x1, about 29s 73c each after the auction house's cut.
 
 ### Cooking 161 to 225
 
 | Skill | Recipe | Crafts (expected) | Cost after selling what you make |
 |---|---|---|---|
-| 161-162 | Succulent Pork Ribs | 4 | makes 2s 84c |
-| 162-170 | Curiously Tasty Omelet | 8 | 1s 1c |
-| 170-176 | Goblin Deviled Clams | 7 | 1s 46c |
-| 176-180 | Crocolisk Gumbo | 7 | 2s 67c |
-| 180-188 | Tasty Lion Steak | 8 | 7s 62c |
-| 188-194 | Goblin Deviled Clams | 17 | 17s 77c |
-| 194-202 | Curiously Tasty Omelet | 27 | 41s 63c |
-| 202-225 | Tasty Lion Steak | 66 | 3g 53s 75c |
+| 161-163 | Succulent Pork Ribs | 9 | makes 6s 6c |
+| 163-170 | Goblin Deviled Clams | 7 | 78c |
+| 170-175 | Crocolisk Gumbo | 7 | 89c |
+| 175-181 | Curiously Tasty Omelet | 7 | 2s 64c |
+| 181-189 | Tasty Lion Steak | 8 | 7s 78c |
+| 189-195 | Goblin Deviled Clams | 18 | 17s 42c |
+| 195-196 | Curiously Tasty Omelet | 3 | 3s 94c |
+| 196-199 | Goblin Deviled Clams | 15 | 15s 16c |
+| 199-201 | Curiously Tasty Omelet | 8 | 13s 75c |
+| 201-225 | Tasty Lion Steak | 67 | 3g 62s 52c |
 
-You spend about 4g 23s 6c in all to reach 225, after selling what you make (its usual sale price, or under today's cheapest listing when that is lower) (at most 8 of each, and no more than a day's sales; products without a sales history count as unsold).
-Materials: Lion Meat x148, Soothing Spices x74, Raptor Egg x35, Hot Spices x70, Tangy Clam Meat x24, Tender Crocolisk Meat x7.
+You spend about 4g 18s 80c in all to reach 225, after selling what you make (its usual sale price, or under today's cheapest listing when that is lower) (at most 8 of each, and no more than a day's sales; products without a sales history count as unsold).
+Materials: Lion Meat x150, Soothing Spices x75, Hot Spices x75, Raptor Egg x18, Tangy Clam Meat x40, Boar Ribs x19.
+
+The skills to learn a recipe are Classic's; your trainer's window in game shows what it offers at your skill: check it at 175 and 200.
 
 ### First Aid 260 to 300
 
 | Skill | Recipe | Crafts (expected) | Cost after selling what you make |
 |---|---|---|---|
-| 260-300 | Runecloth Bandage | 65 | 2g 78s 17c |
+| 260-300 | Runecloth Bandage | 65 | 2g 74s 27c |
 
-You spend about 2g 78s 17c in all to reach 300, after selling what you make (its usual sale price, or under today's cheapest listing when that is lower) (at most 8 of each, and no more than a day's sales; products without a sales history count as unsold).
+You spend about 2g 74s 27c in all to reach 300, after selling what you make (its usual sale price, or under today's cheapest listing when that is lower) (at most 8 of each, and no more than a day's sales; products without a sales history count as unsold).
 Materials: Runecloth x65.
 
-**Mooncloth** has a 95-hour cooldown (the client's data): one craft every 4 days, not a way to raise your skill. One sells for about 47g 49s 99c after the auction house's cut; its materials cost about 1g 40s.
+The skills to learn a recipe are Classic's; your trainer's window in game shows what it offers at your skill: check it at 275.
 
-**Mooncloth** has a 95-hour cooldown (the client's data): one craft every 4 days, not a way to raise your skill. One sells for about 47g 49s 99c after the auction house's cut; its materials cost about 1g 40s.
+**Mooncloth** has a 95-hour cooldown (the client's data): one craft every 4 days, not a way to raise your skill. One sells for about 47g 26s 24c after the auction house's cut; its materials cost about 1g 40s 56c.
+
+**Mooncloth** has a 95-hour cooldown (the client's data): one craft every 4 days, not a way to raise your skill. One sells for about 47g 26s 24c after the auction house's cut; its materials cost about 1g 40s 56c.
 
 ## Your gear
 

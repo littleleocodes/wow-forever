@@ -7069,18 +7069,6 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 7766,
-  "name": "Enchant Bracer - Minor Spirit",
-  "out_item": null,
-  "reagents": [
-   [
-    10938,
-    1
-   ]
-  ]
- },
- {
-  "profession": "Enchanting",
   "spell": 7779,
   "name": "Enchant Bracer - Minor Agility",
   "out_item": null,
@@ -7097,13 +7085,41 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 13822,
-  "name": "Enchant Bracer - Intellect",
+  "spell": 13642,
+  "name": "Enchant Bracer - Spirit",
   "out_item": null,
   "reagents": [
    [
-    11174,
+    11134,
     1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 1249057,
+  "name": "Enchant Necklace - Spell Power",
+  "out_item": null,
+  "reagents": [
+   [
+    11175,
+    5
+   ],
+   [
+    11178,
+    2
+   ],
+   [
+    11176,
+    8
+   ],
+   [
+    249409,
+    2
+   ],
+   [
+    249430,
+    2
    ]
   ]
  },
@@ -7121,16 +7137,20 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 13529,
-  "name": "Enchant 2H Weapon - Lesser Impact",
+  "spell": 1248599,
+  "name": "Enchant Bracer - Superior Agility",
   "out_item": null,
   "reagents": [
    [
-    11083,
-    1
+    16204,
+    3
    ],
    [
-    11084,
+    16203,
+    3
+   ],
+   [
+    14344,
     1
    ]
   ]
@@ -7149,16 +7169,12 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 13380,
-  "name": "Enchant 2H Weapon - Lesser Spirit",
+  "spell": 13858,
+  "name": "Enchant Chest - Superior Stamina",
   "out_item": null,
   "reagents": [
    [
-    10998,
-    1
-   ],
-   [
-    10940,
+    11137,
     3
    ]
   ]
@@ -7249,6 +7265,22 @@
  },
  {
   "profession": "Enchanting",
+  "spell": 13612,
+  "name": "Enchant Gloves - Mining",
+  "out_item": null,
+  "reagents": [
+   [
+    11083,
+    1
+   ],
+   [
+    2772,
+    1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
   "spell": 7457,
   "name": "Enchant Bracer - Minor Stamina",
   "out_item": null,
@@ -7261,16 +7293,76 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 7857,
-  "name": "Enchant Chest - Stamina",
-  "out_item": null,
+  "spell": 20051,
+  "name": "Runed Arcanite Rod",
+  "out_item": 16207,
   "reagents": [
    [
-    10940,
+    16206,
+    1
+   ],
+   [
+    13926,
+    1
+   ],
+   [
+    16204,
+    10
+   ],
+   [
+    16203,
+    4
+   ],
+   [
+    14343,
+    4
+   ],
+   [
+    14344,
+    2
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 13628,
+  "name": "Runed Golden Rod",
+  "out_item": 11130,
+  "reagents": [
+   [
+    11128,
+    1
+   ],
+   [
+    5500,
+    1
+   ],
+   [
+    11082,
+    1
+   ],
+   [
+    11083,
+    1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 25126,
+  "name": "Lesser Wizard Oil",
+  "out_item": 20746,
+  "reagents": [
+   [
+    11137,
+    1
+   ],
+   [
+    17035,
     2
    ],
    [
-    10998,
+    3372,
     1
    ]
   ]
@@ -7293,12 +7385,16 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 13536,
-  "name": "Enchant Bracer - Lesser Strength",
-  "out_item": null,
+  "spell": 1245321,
+  "name": "Novice's Practice Wand",
+  "out_item": 247789,
   "reagents": [
    [
-    11083,
+    4470,
+    1
+   ],
+   [
+    247786,
     1
    ]
   ]
@@ -7325,16 +7421,32 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 14809,
-  "name": "Lesser Mystic Wand",
-  "out_item": 11289,
+  "spell": 13931,
+  "name": "Enchant Bracer - Deflection",
+  "out_item": null,
   "reagents": [
    [
-    11291,
+    11174,
+    2
+   ],
+   [
+    11176,
+    1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 13698,
+  "name": "Enchant Gloves - Skinning",
+  "out_item": null,
+  "reagents": [
+   [
+    11137,
     1
    ],
    [
-    11134,
+    7392,
     1
    ]
   ]
@@ -7348,6 +7460,30 @@
    [
     11137,
     2
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 1219580,
+  "name": "Enchant 2H Weapon - Spellblasting",
+  "out_item": null,
+  "reagents": [
+   [
+    20725,
+    3
+   ],
+   [
+    16204,
+    24
+   ],
+   [
+    12938,
+    1
+   ],
+   [
+    8831,
+    6
    ]
   ]
  },
@@ -7413,6 +7549,34 @@
  },
  {
   "profession": "Enchanting",
+  "spell": 1249058,
+  "name": "Enchant Necklace - Healing Power",
+  "out_item": null,
+  "reagents": [
+   [
+    11175,
+    3
+   ],
+   [
+    11178,
+    2
+   ],
+   [
+    11176,
+    4
+   ],
+   [
+    249391,
+    4
+   ],
+   [
+    249424,
+    4
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
   "spell": 7418,
   "name": "Enchant Bracer - Inferior Stamina",
   "out_item": null,
@@ -7448,6 +7612,26 @@
    [
     10940,
     4
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 25127,
+  "name": "Lesser Mana Oil",
+  "out_item": 20747,
+  "reagents": [
+   [
+    11176,
+    1
+   ],
+   [
+    8831,
+    1
+   ],
+   [
+    8925,
+    1
    ]
   ]
  },
@@ -7505,25 +7689,33 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 7782,
-  "name": "Enchant Bracer - Minor Strength",
-  "out_item": null,
+  "spell": 25128,
+  "name": "Wizard Oil",
+  "out_item": 20750,
   "reagents": [
    [
-    10940,
+    16204,
     3
+   ],
+   [
+    4625,
+    2
+   ],
+   [
+    8925,
+    1
    ]
   ]
  },
  {
   "profession": "Enchanting",
-  "spell": 13661,
-  "name": "Enchant Bracer - Strength",
+  "spell": 20017,
+  "name": "Enchant Shield - Greater Stamina",
   "out_item": null,
   "reagents": [
    [
-    11137,
-    1
+    11176,
+    6
    ]
   ]
  },
@@ -7536,6 +7728,26 @@
    [
     10940,
     2
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 13915,
+  "name": "Enchant Weapon - Demonslaying",
+  "out_item": null,
+  "reagents": [
+   [
+    11177,
+    1
+   ],
+   [
+    11176,
+    1
+   ],
+   [
+    9224,
+    1
    ]
   ]
  },
@@ -7569,16 +7781,60 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 13378,
-  "name": "Enchant Shield - Minor Stamina",
+  "spell": 13905,
+  "name": "Enchant Shield - Greater Spirit",
   "out_item": null,
   "reagents": [
    [
-    10998,
+    11174,
+    2
+   ],
+   [
+    11176,
+    1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 13700,
+  "name": "Enchant Chest - Lesser Stats",
+  "out_item": null,
+  "reagents": [
+   [
+    11135,
     1
    ],
    [
-    10940,
+    11137,
+    1
+   ],
+   [
+    11139,
+    1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 1328948,
+  "name": "Enchant Boots - Speed",
+  "out_item": null,
+  "reagents": [
+   [
+    11178,
+    2
+   ],
+   [
+    11176,
+    8
+   ],
+   [
+    11175,
+    2
+   ],
+   [
+    12361,
     1
    ]
   ]
@@ -7697,12 +7953,48 @@
  },
  {
   "profession": "Enchanting",
+  "spell": 14809,
+  "name": "Lesser Mystic Wand",
+  "out_item": 11289,
+  "reagents": [
+   [
+    11291,
+    1
+   ],
+   [
+    11134,
+    1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
   "spell": 13794,
   "name": "Enchant Cloak - Resistance",
   "out_item": null,
   "reagents": [
    [
     11174,
+    1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 14810,
+  "name": "Greater Mystic Wand",
+  "out_item": 217287,
+  "reagents": [
+   [
+    11291,
+    1
+   ],
+   [
+    11134,
+    1
+   ],
+   [
+    11137,
     1
    ]
   ]
@@ -7737,6 +8029,166 @@
  },
  {
   "profession": "Enchanting",
+  "spell": 7857,
+  "name": "Enchant Chest - Stamina",
+  "out_item": null,
+  "reagents": [
+   [
+    10940,
+    2
+   ],
+   [
+    10998,
+    1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 13501,
+  "name": "Enchant Bracer - Lesser Stamina",
+  "out_item": null,
+  "reagents": [
+   [
+    11083,
+    1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 1220624,
+  "name": "Enchant Bracer - Greater Spellpower",
+  "out_item": null,
+  "reagents": [
+   [
+    16203,
+    3
+   ],
+   [
+    16204,
+    9
+   ],
+   [
+    12808,
+    12
+   ],
+   [
+    8831,
+    2
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 13661,
+  "name": "Enchant Bracer - Strength",
+  "out_item": null,
+  "reagents": [
+   [
+    11137,
+    1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 13917,
+  "name": "Enchant Chest - Superior Intellect",
+  "out_item": null,
+  "reagents": [
+   [
+    11175,
+    1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 23801,
+  "name": "Enchant Bracer - Mana Regeneration",
+  "out_item": null,
+  "reagents": [
+   [
+    16204,
+    16
+   ],
+   [
+    16203,
+    4
+   ],
+   [
+    7080,
+    2
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 1248636,
+  "name": "Enchant 2H Weapon - Mighty Healing Power",
+  "out_item": null,
+  "reagents": [
+   [
+    248819,
+    4
+   ],
+   [
+    16203,
+    6
+   ],
+   [
+    249726,
+    4
+   ],
+   [
+    249274,
+    4
+   ],
+   [
+    20725,
+    4
+   ],
+   [
+    248820,
+    4
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 1248607,
+  "name": "Enchant 2H Weapon - Mighty Spell Power",
+  "out_item": null,
+  "reagents": [
+   [
+    248819,
+    2
+   ],
+   [
+    16203,
+    6
+   ],
+   [
+    7076,
+    4
+   ],
+   [
+    12808,
+    4
+   ],
+   [
+    20725,
+    2
+   ],
+   [
+    248820,
+    2
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
   "spell": 13648,
   "name": "Enchant Bracer - Stamina",
   "out_item": null,
@@ -7744,6 +8196,22 @@
    [
     11083,
     3
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 20035,
+  "name": "Enchant 2H Weapon - Major Spirit",
+  "out_item": null,
+  "reagents": [
+   [
+    16203,
+    12
+   ],
+   [
+    14344,
+    2
    ]
   ]
  },
@@ -7765,17 +8233,21 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 1230643,
-  "name": "Enchanted Lute",
-  "out_item": 279976,
+  "spell": 1249114,
+  "name": "Dormant Heart of the Mountain",
+  "out_item": 249473,
   "reagents": [
    [
-    4470,
+    11382,
     1
    ],
    [
-    10940,
+    7080,
     1
+   ],
+   [
+    14343,
+    3
    ]
   ]
  },
@@ -7793,16 +8265,12 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 13503,
-  "name": "Enchant Weapon - Lesser Striking",
+  "spell": 13935,
+  "name": "Enchant Boots - Agility",
   "out_item": null,
   "reagents": [
    [
-    11083,
-    1
-   ],
-   [
-    11084,
+    11175,
     1
    ]
   ]
@@ -7825,6 +8293,50 @@
  },
  {
   "profession": "Enchanting",
+  "spell": 13378,
+  "name": "Enchant Shield - Minor Stamina",
+  "out_item": null,
+  "reagents": [
+   [
+    10998,
+    1
+   ],
+   [
+    10940,
+    1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 13485,
+  "name": "Enchant Shield - Lesser Spirit",
+  "out_item": null,
+  "reagents": [
+   [
+    10998,
+    1
+   ],
+   [
+    10940,
+    2
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 13822,
+  "name": "Enchant Bracer - Intellect",
+  "out_item": null,
+  "reagents": [
+   [
+    11174,
+    1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
   "spell": 7428,
   "name": "Enchant Bracer - Minor Deflect",
   "out_item": null,
@@ -7837,12 +8349,28 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 13501,
-  "name": "Enchant Bracer - Lesser Stamina",
+  "spell": 20011,
+  "name": "Enchant Bracer - Superior Stamina",
+  "out_item": null,
+  "reagents": [
+   [
+    16204,
+    15
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 13529,
+  "name": "Enchant 2H Weapon - Lesser Impact",
   "out_item": null,
   "reagents": [
    [
     11083,
+    1
+   ],
+   [
+    11084,
     1
    ]
   ]
@@ -7877,16 +8405,16 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 1245321,
-  "name": "Novice's Practice Wand",
-  "out_item": 247789,
+  "spell": 13898,
+  "name": "Enchant Weapon - Fiery Weapon",
+  "out_item": null,
   "reagents": [
    [
-    4470,
-    1
+    11177,
+    2
    ],
    [
-    247786,
+    7078,
     1
    ]
   ]
@@ -7917,60 +8445,48 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 1248745,
-  "name": "Orb of Mystic Insight",
-  "out_item": 249394,
-  "reagents": [
-   [
-    10978,
-    2
-   ],
-   [
-    11082,
-    2
-   ],
-   [
-    10940,
-    5
-   ]
-  ]
- },
- {
-  "profession": "Enchanting",
-  "spell": 13628,
-  "name": "Runed Golden Rod",
-  "out_item": 11130,
-  "reagents": [
-   [
-    11128,
-    1
-   ],
-   [
-    5500,
-    1
-   ],
-   [
-    11082,
-    1
-   ],
-   [
-    11083,
-    1
-   ]
-  ]
- },
- {
-  "profession": "Enchanting",
-  "spell": 13464,
-  "name": "Enchant Shield - Lesser Protection",
+  "spell": 13655,
+  "name": "Enchant Weapon - Lesser Elemental Slayer",
   "out_item": null,
   "reagents": [
    [
-    10940,
+    7067,
     1
    ],
    [
-    10978,
+    11138,
+    1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 13503,
+  "name": "Enchant Weapon - Lesser Striking",
+  "out_item": null,
+  "reagents": [
+   [
+    11083,
+    1
+   ],
+   [
+    11084,
+    1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 13846,
+  "name": "Enchant Bracer - Greater Spirit",
+  "out_item": null,
+  "reagents": [
+   [
+    11174,
+    1
+   ],
+   [
+    11137,
     1
    ]
   ]
@@ -7989,49 +8505,41 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 13485,
-  "name": "Enchant Shield - Lesser Spirit",
-  "out_item": null,
+  "spell": 1230643,
+  "name": "Enchanted Lute",
+  "out_item": 279976,
   "reagents": [
    [
-    10998,
+    4470,
     1
    ],
    [
     10940,
-    2
-   ]
-  ]
- },
- {
-  "profession": "Enchanting",
-  "spell": 13700,
-  "name": "Enchant Chest - Lesser Stats",
-  "out_item": null,
-  "reagents": [
-   [
-    11135,
-    1
-   ],
-   [
-    11137,
-    1
-   ],
-   [
-    11139,
     1
    ]
   ]
  },
  {
   "profession": "Enchanting",
-  "spell": 13858,
-  "name": "Enchant Chest - Superior Stamina",
+  "spell": 13945,
+  "name": "Enchant Bracer - Greater Stamina",
   "out_item": null,
   "reagents": [
    [
-    11137,
+    11176,
     3
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 13882,
+  "name": "Enchant Cloak - Lesser Agility",
+  "out_item": null,
+  "reagents": [
+   [
+    11174,
+    1
    ]
   ]
  },
@@ -8069,18 +8577,6 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 13642,
-  "name": "Enchant Bracer - Spirit",
-  "out_item": null,
-  "reagents": [
-   [
-    11134,
-    1
-   ]
-  ]
- },
- {
-  "profession": "Enchanting",
   "spell": 7454,
   "name": "Enchant Cloak - Minor Resistance",
   "out_item": null,
@@ -8092,6 +8588,26 @@
    [
     10938,
     1
+   ]
+  ]
+ },
+ {
+  "profession": "Enchanting",
+  "spell": 15596,
+  "name": "Smoking Heart of the Mountain",
+  "out_item": 11811,
+  "reagents": [
+   [
+    11382,
+    1
+   ],
+   [
+    7078,
+    1
+   ],
+   [
+    14343,
+    3
    ]
   ]
  },
@@ -8109,21 +8625,13 @@
  },
  {
   "profession": "Enchanting",
-  "spell": 14810,
-  "name": "Greater Mystic Wand",
-  "out_item": 217287,
+  "spell": 20020,
+  "name": "Enchant Boots - Greater Stamina",
+  "out_item": null,
   "reagents": [
    [
-    11291,
-    1
-   ],
-   [
-    11134,
-    1
-   ],
-   [
-    11137,
-    1
+    11176,
+    6
    ]
   ]
  }

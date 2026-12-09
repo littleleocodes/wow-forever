@@ -662,15 +662,24 @@ def items(C, lists, val, ctx=None):
         add("Reals (Pix Xizzix, Booty Bay)", f"{nm} ({cost} Reals)", {"kind": "item", "ids": [iid], "name": nm},
             [f"True Pre-BiS for Fire. {cost} Reals."], at60=True)
     # -- Professions
+    profs = {pp["name"]: pp for pp in ctx.get("professions") or []}   # (2026-12-09) the page's own paths, not hand-kept figures
+
+    def prof_line(name):
+        pp = profs.get(name)
+        if not pp or not pp.get("steps"):
+            return f"No recipe you know or can learn on the way gives {name} points now: see the trainer (your page's {name} table)."
+        lrn = pp.get("learn") or []
+        t = (f"About {AH.money(pp['total'])} to reach {pp['stop']}" + (", learning on the way " + ", ".join(
+            x["name"] for x in lrn) if lrn else " with the recipes you know") + f" (your page's {name} table).")
+        if pp.get("known_only"):
+            k = pp["known_only"]
+            t += f" With only the recipes you know: about {AH.money(k['total'])} to reach {k['stop']}."
+        return t + " The skills to learn a recipe are Classic's: the trainer's window shows what it offers at your skill."
     add("Professions", "Enchanting to 300", {"kind": "skill", "prof": "Enchanting", "need": 300},
-        ["About 55g to 285 with the recipes you know (your page's Enchanting table), then Enchant Cloak - Superior Defense from the "
-         "trainer, orange to 305 at about 1g a cast, or your three Formula: Enchant Boots - Greater Stamina (in the bank).",
+        [prof_line("Enchanting"),
          "Opens your own Fire enchants: Bracer - Greater Spellpower, Off-Hand - Wisdom, Necklace - Spell Power."])
     add("Professions", "Tailoring to 300", {"kind": "skill", "prof": "Tailoring", "need": 300},
-        ["About 80-150g to 300 once you have learned the trainer's Runecloth patterns (Runecloth Cuffs, Runecloth Shoulders and the like): "
-         "an estimate, about 90 crafts at about 1g lost each after resale (none sells for its materials). The recipes you know today stop "
-         "at 260 and would cost about 350g to get there (your page's Tailoring table), so learn the patterns first. The trainer check "
-         "below (which Runecloth patterns from 250 up you can learn) settles the figure.",
+        [prof_line("Tailoring"),
          "Robe of the Archmage needs about 290-300 (the client's yellow is 310).",
          "Mooncloth is not a way up: one craft every 4 days (its 95-hour cooldown in the client's data)."])
     add("Professions", "Pattern: Robe of the Archmage (then make it)", {"kind": "recipe", "name": "Robe of the Archmage"},
@@ -756,8 +765,9 @@ def items(C, lists, val, ctx=None):
          "by 12-12. Belt of the Archmage takes 8 and waits until after the mount (your order)."], tier="clear",
         when="sell from 2026-12-09", id_="mooncloth-bank")
     add("Gold-making crafts", "Sell your spare formulas and materials", {"kind": "manual"},
-        ["Formula: Enchant Bracer - Greater Agility (bank), the three Boots - Greater Stamina once learned, Formula: Smoking Heart of "
-         "the Mountain if you will not make it; Large Radiant Shards, Greater Astral Essence and the dusts you will not use."],
+        ["Formula: Enchant Bracer - Greater Agility (bank), the three Formula: Enchant Boots - Greater Stamina (the Enchanting path does not "
+         "use them), Formula: Smoking Heart of the Mountain if you will not make it; Large Radiant Shards, Greater Astral Essence and the "
+         "dusts you will not use."],
         tier="worth", id_="sell-spares")
     add("Gold-making crafts", "Felcloth Bag and Mooncloth Reagent Bag (later)", {"kind": "manual"},
         ["Small margins (about 5g and 7g over materials at today's prices); the reagent bag's pattern is Barkskin Burrow's. Belt of the "

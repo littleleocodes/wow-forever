@@ -395,6 +395,7 @@ def reagents_of(spell):
 PRICES = None     # ah_prices.Prices of the character's auction house (character.json "ah"), or None
 VENDOR = {}       # vendor price of vendor-sold reagents (thread, dye, vials), copper
 RECIPES = []        # the recipes the character knows (professions.known_recipes)
+UNLEARNED = []      # (2026-12-09) recipes ForeverTape's profession window lists that Blizzard's known list lacks: not learned yet
 KNOWN = set()       # their spell ids
 COMPLETED = set()   # quest ids the character has completed (Blizzard's API): their rewards are gone
 INLOG = set()       # quest ids in the character's quest log now
@@ -2817,29 +2818,35 @@ def profession_section(profs):
             continue
         groups, stop, mats = PF.skill_plan(prof, skill, cap, RECIPES, tri, unit_price, sell=resale)
         o += [f"### {prof} {skill} to {cap}", ""]
-        if not groups:
-            CTX["professions"].append({"name": prof, "skill": skill, "cap": cap, "stop": skill, "total": 0, "steps": [], "mats": []})
-            o += ["No recipe you know gives a point at your skill: learn new ones at the trainer.", ""]
-            continue
-        o += ["| Skill | Recipe | Crafts (expected) | Cost after selling what you make |", "|---|---|---|---|"]
-        total = 0.0
-        for a, b, r, crafts, c in groups:
-            total += c
-            o += [f"| {a}-{b} | {r['name']} | {crafts:.0f} | {net_money(c)} |"]
-        top6 = sorted(mats.items(), key=lambda kv: -(unit_price(kv[0]) or 0) * kv[1])[:6]
-        CTX["professions"].append({"name": prof, "skill": skill, "cap": cap, "stop": stop, "total": total,
+        total = sum(c for *_, c in groups)
+        known = path_lines(groups, mats, total, stop, cap, known_only=True) if groups else [
+            "No recipe you know gives a point at your skill: learn new ones at the trainer.", ""]
+        lp = learn_path(prof, skill, cap, tri, total if groups else None, stop if groups else skill)
+        lead = lp["groups"] if lp else groups
+        CTX["professions"].append({"name": prof, "skill": skill, "cap": cap, "stop": lp["stop"] if lp else (stop if groups else skill),
+                                   "total": lp["total"] if lp else total,
                                    "steps": [{"from": a, "to": b, "recipe": r["name"], "crafts": round(crafts), "cost": c,
+                                              "learn": bool(lp) and r["spell"] in lp["fee"],
                                               "mats": [(item_name(i), round(n * crafts)) for i, n in r["reagents"]],
                                               "product": item_name(r["out_item"]) if r.get("out_item") else None,
                                               "sell": resale(r["out_item"]) if r.get("out_item") else None}
-                                             for a, b, r, crafts, c in groups],
-                                   "mats": [(item_name(i), round(n)) for i, n in top6]})
-        o += ["", (f"You spend about {AH.money(total)} in all" if total >= 0 else f"You make about {AH.money(-total)} in all")
-              + f" to reach {stop}, after selling what you make (its usual sale price, or under today's cheapest listing when that is lower) (at most 8 of each, and "
-              "no more than a day's sales; products without a sales history count as unsold)"
-              + ("." if stop >= cap else f"; from {stop} no recipe you know gives points: learn new ones at the trainer.")]
-        top = sorted(mats.items(), key=lambda kv: -(unit_price(kv[0]) or 0) * kv[1])[:6]
-        o += ["Materials: " + ", ".join(f"{item_name(i)} x{n:.0f}" for i, n in top) + ".", ""]
+                                             for a, b, r, crafts, c in lead],
+                                   "mats": [(item_name(i), round(n)) for i, n in sorted(
+                                       (lp["mats"] if lp else mats).items(), key=lambda kv: -(unit_price(kv[0]) or 0) * kv[1])[:6]],
+                                   "learn": lp["learn"] if lp else [],
+                                   "known_only": {"total": total, "stop": stop} if lp and groups else None})
+        if lp:
+            o += lp["lines"]
+            if groups:
+                why = lp["why_dearer"]
+                o += [f"<details><summary>With only the recipes you know: about {AH.money(total)} to reach {stop}{why}</summary>", ""]
+                o += known + ["</details>", ""]
+            else:
+                o += known
+        else:
+            o += known
+        o += trainer_caution(prof, skill, cap)
+        o += spare_formulas(prof, lp)
     cd = PF.cooldowns()   # 2026-12-06: a craft on a long cooldown is no skill path (professions.skill_plan): say what it is instead
     for r in [r for r in RECIPES if cd.get(r["spell"], 0) >= PF.LONG_COOLDOWN]:
         sold = resale(r["out_item"]) if r.get("out_item") else None
@@ -2851,6 +2858,147 @@ def profession_section(profs):
               + (f" One sells for about {AH.money(sold[0])} after the auction house's cut; its materials cost about {AH.money(cost)}."
                  if sold and sold[0] else ""), ""]
     return o
+
+
+def path_lines(groups, mats, total, stop, cap, known_only=False, fee=None):
+    """A skill path's table, its total and its materials (the profession rows)."""
+    fee = fee or {}
+    o = ["| Skill | Recipe | Crafts (expected) | Cost after selling what you make |", "|---|---|---|---|"]
+    for a, b, r, crafts, c in groups:
+        o += [f"| {a}-{b} | {r['name']}" + (" (to learn)" if r["spell"] in fee else "") + f" | {crafts:.0f} | {net_money(c)} |"]
+    tail = "" if stop >= cap else (f"; from {stop} no recipe you know gives points: learn new ones at the trainer." if known_only
+                                   else f"; from {stop} none of these gives points.")
+    o += ["", (f"You spend about {AH.money(total)} in all" if total >= 0 else f"You make about {AH.money(-total)} in all")
+          + f" to reach {stop}" + (", learning included" if fee else "") + ", after selling what you make (its usual sale price, or under "
+          "today's cheapest listing when that is lower) (at most 8 of each, and no more than a day's sales; products without a sales history "
+          "count as unsold)" + ("." if not tail else tail)]
+    top = sorted(mats.items(), key=lambda kv: -(unit_price(kv[0]) or 0) * kv[1])[:6]
+    o += ["Materials: " + ", ".join(f"{item_name(i)} x{n:.0f}" for i, n in top) + ".", ""]
+    return o
+
+
+RECIPE_ITEM = re.compile(r"^(Formula|Pattern|Recipe|Plans|Schematic|Manual): ", re.I)
+
+
+def owned_recipe_items(line):
+    """{craft spell: (item name, count, where)} of the recipe items you hold whose recipe belongs to the skill line (Classic's
+    recipe_items: the item and the craft it teaches)."""
+    by_item = {v["item"]: sp for sp, v in (LEARN_SRC or {}).items() if v["kind"] == "formula" and v.get("line") == line}
+    out = {}
+    for k, o in OWN.items():
+        if k.startswith("id:") and o.get("id") in by_item and RECIPE_ITEM.match(o.get("name") or ""):
+            out[by_item[o["id"]]] = (o["name"], o["count"], o.get("where") or "bags")
+    return out
+
+
+def learn_path(prof, skill, cap, tri, total, stop):
+    """(2026-12-09, the Delegator's answers) the climb with the recipes your profession window lists but you have not learned (Blizzard's
+    known list lacks them) and the recipe items you hold, each from the skill Classic asks to learn it: a trainer, a formula or pattern you
+    hold (free), or one at its vendor or auction price, added to the path. None unless it is cheaper or goes further than the known
+    recipes (`total` None: they give no point at all). The lead path's lines, with "to learn" marks and the To learn list."""
+    line = PF.LINE.get(prof)
+    src = LEARN_SRC or {}
+    held = owned_recipe_items(line)
+    cand, gate, fee, how = [], {}, {}, {}
+    pool = {r["spell"]: r for r in UNLEARNED}
+    for sp in held:   # a recipe item you hold for a recipe you do not know: free to learn
+        if sp not in KNOWN and sp not in pool and sp in FRECIPES:
+            f = FRECIPES[sp]
+            pool[sp] = {"profession": prof, "spell": sp, "name": f["name"], "out_item": f["item"], "reagents": list(f["reagents"])}
+    for r in pool.values():
+        if r["spell"] in KNOWN or tri.get(r["spell"], (None,))[0] != line:
+            continue
+        s0 = src.get(r["spell"])
+        if not s0:
+            continue
+        if r["spell"] in held:
+            nm, n, where = held[r["spell"]]
+            fee[r["spell"]] = 0.0
+            how[r["spell"]] = f"{nm}: you hold it ({where}, x{n}), free; usable from {prof} {s0['skill']}"
+        elif s0["kind"] == "trainer":
+            fee[r["spell"]], how[r["spell"]] = 0.0, f"the trainer, from {prof} {s0['skill']} (its fee is not in our data)"
+        else:
+            pr = unit_price(s0["item"])
+            vs = PF.vendors_for(s0, FACTION) if s0["vendor"] else []
+            if vs:
+                v = vs[0]
+                where = (f"{v['name']} in {v['zone'] or 'an unknown zone'}" + (f" ({v['x']}, {v['y']})" if v["x"] else "")
+                         + (", limited stock" if v["limited"] else "") + ": Classic's vendor (not checked in Forever)")
+            elif s0["vendor"]:
+                where = "a vendor of the other faction in Classic's data (not checked in Forever)"
+            else:
+                where = "a drop; on the auction house"
+            fee[r["spell"]] = pr or 0.0
+            how[r["spell"]] = (f"{s0['name']}, {where}; " + (AH.money(pr) if pr is not None else "price not in our data")
+                               + f"; usable from {prof} {s0['skill']}")
+        gate[r["spell"]] = s0["skill"]
+        cand.append(r)
+    if not cand:
+        return None
+    groups, stop2, mats = PF.skill_plan(prof, skill, cap, RECIPES + cand, tri, unit_price, sell=resale, min_skill=gate)
+    used = []
+    for a, b, r, crafts, c in groups:
+        if r["spell"] in fee and r["spell"] not in [u["spell"] for u in used]:
+            used.append(r)
+    if not used:
+        return None
+    total2 = sum(c for *_, c in groups) + sum(fee[r["spell"]] for r in used)
+    if total is not None and not (total2 < total or stop2 > stop):
+        return None
+    fee = {r["spell"]: fee[r["spell"]] for r in used}
+    o = ["With recipes to learn on the way (your profession window lists them, or you hold the formula; Blizzard's data say you have "
+         "not learned them):", ""]
+    o += path_lines(groups, mats, total2, stop2, cap, fee=fee)
+    o.insert(len(o) - 2, "To learn: " + "; ".join(f"**{r['name']}**: {how[r['spell']]}" for r in used) + ".")
+    unpriced = [r["name"] for r in used if "price not in our data" in how[r["spell"]]]
+    if unpriced:
+        o.insert(len(o) - 2, "The total leaves out the price of " + ", ".join(unpriced) + " (not in our data).")
+    why = ""
+    lead_spells = {g[2]["spell"] for g in groups}
+    if total is not None:
+        extra = [g for g in PF_known_groups(prof, skill, cap, tri) if g[2]["spell"] not in lead_spells]
+        if extra:
+            g = max(extra, key=lambda g: g[4])
+            why = f"; dearer by its {g[2]['name']} step ({g[0]}-{g[1]}, about {AH.money(g[4])})"
+        if stop2 > stop:
+            why += f"; it stops at {stop}"
+    CTX.setdefault("learn_paths", {})[prof] = {"total": total2, "stop": stop2}
+    return {"lines": o, "groups": groups, "mats": mats, "total": total2, "stop": stop2, "fee": fee, "why_dearer": why,
+            "learn": [{"name": r["name"], "how": how[r["spell"]], "cost": fee[r["spell"]]} for r in used]}
+
+
+def PF_known_groups(prof, skill, cap, tri):
+    return PF.skill_plan(prof, skill, cap, RECIPES, tri, unit_price, sell=resale)[0]
+
+
+def trainer_caution(prof, skill, cap):
+    """(2026-12-09, the Delegator) the skill figures for recipes to learn are Classic's: the trainer's window shows what it offers."""
+    marks = [x for x in range((skill // 25 + 1) * 25, cap, 25)][:2]
+    if not marks or skill < 150:
+        return []
+    return [f"The skills to learn a recipe are Classic's; your trainer's window in game shows what it offers at your skill: check it at "
+            + " and ".join(str(m) for m in marks) + ".", ""]
+
+
+def spare_formulas(prof, lp):
+    """Recipe items you hold for this profession that the lead path does not use (a used one keeps one copy): worth selling."""
+    held = owned_recipe_items(PF.LINE.get(prof))
+    used = set((lp or {}).get("fee") or {})
+    out = []
+    for sp, (nm, n, where) in sorted(held.items(), key=lambda kv: kv[1][0]):
+        spare = n - (1 if sp in used else 0)
+        if spare <= 0:
+            continue
+        it = (LEARN_SRC or {}).get(sp, {}).get("item")
+        rs = resale(it) if it else None
+        out.append(f"{nm} x{spare}" + (" (you know the recipe)" if sp in KNOWN else "")
+                   + (f", about {AH.money(rs[0])} each after the auction house's cut" if rs and rs[0] else ", no sales history"))
+    CTX.setdefault("spare_formulas", {})[prof] = out
+    return [f"Formulas you hold that this path does not use, worth selling: " + "; ".join(out) + ".", ""] if out else []
+
+
+LEARN_SRC = None
+FACTION = None
 
 
 CONSUMABLE_KIND = {6: "Weapon oil", 3: "Food", 11: "Elixir", 4: "Scroll"}
@@ -3327,6 +3475,19 @@ def main():
             if s["kind"] == "craft" and not s.get("skill") and s.get("spell") in FRECIPES:
                 s["skill"] = FRECIPES[s["spell"]]["yellow"]
                 s["learn"] = s.get("learn") or "a Forever recipe: where it is taught is not in the data yet"
+    # (2026-12-09, the Delegator's finding) ForeverTape's list holds the profession window's recipes, learned or not, with no flag (Arcea's
+    # 06:51 save added 31 Enchanting recipes she does not know); Blizzard's known list at the last logout decides, and a recipe it lacks is
+    # one to learn. A recipe Blizzard lists that the add-on lacks comes from Forever's recipe book.
+    global LEARN_SRC, FACTION
+    LEARN_SRC = PF.learn_sources()
+    FACTION = cfg.get("faction")
+    arm = PF.armory_known(snap.get("professions"))
+    if arm:
+        have = {r["spell"] for r in RECIPES}
+        UNLEARNED[:] = [r for r in RECIPES if r["spell"] not in arm]
+        RECIPES[:] = [r for r in RECIPES if r["spell"] in arm] + [
+            {"profession": f["profession"], "spell": sp, "name": f["name"], "out_item": f["item"], "reagents": list(f["reagents"])}
+            for sp, f in FRECIPES.items() if sp in arm and sp not in have]
     KNOWN.update(r["spell"] for r in RECIPES)
     INLOG.update(q["id"] for q in (snap.get("quests") or {}).get("in_progress") or [])
     global GEAR_SHARE

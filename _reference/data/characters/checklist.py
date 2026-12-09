@@ -273,9 +273,14 @@ def steps_html(C, lv):
         rest = [st for st in pp["steps"] if st["cost"] >= 0]
         if rest:
             more = sum(st["cost"] for st in rest)
+            lrn = pp.get("learn") or []   # (2026-12-09) formulas the path learns on the way, with where and from which skill
             items.append(info(f"To keep raising {esc(pp['name'])}",
                               f"next {esc(rest[0]['recipe'])} ×{rest[0]['crafts']} ({coins(rest[0]['cost'])}); "
-                              f"about {coins(more)} more to reach {pp['stop']}"))
+                              f"about {coins(more + sum(x['cost'] for x in lrn))} more to reach {pp['stop']}"
+                              + (", learning included" if lrn else "")
+                              + ("".join(f"<br>To learn: {esc(x['how'])}" for x in lrn))
+                              + (f"<br>With only the recipes you know: about {coins(pp['known_only']['total'])} to reach "
+                                 f"{pp['known_only']['stop']}" if pp.get("known_only") else "")))
     if C.get("timeline") is not None:   # (with a route: the goals sit here, the road list holds only what leaves the guide)
         for cr in C.get("crafts") or []:
             if not cr["known"] and cr["level"] <= lv + 8 and (cr.get("skill") or 0) > cr["have"]:

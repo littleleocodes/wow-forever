@@ -87,6 +87,61 @@ def forever_recipes(professions, region="us"):
     return out
 
 
+CLASSIC = DATA / "raw" / "2026-11-09-cmangos-classic-db-c33f90b8e"
+
+
+def armory_known(professions_doc):
+    """{craft spell} the character knows by Blizzard's profession data (the armory's known_recipes: recipe ids are SkillLineAbility ids)
+    (2026-12-09, the Delegator's finding: ForeverTape's list of the profession window also holds recipes not learned yet, with no flag;
+    Arcea's Enchanting plan had used Wizard Oil and Lesser Mana Oil)."""
+    sla = {int(r["ID"]): int(r["Spell"]) for r in csv.DictReader(open(SLA, encoding="utf-8"))}
+    out = set()
+    for p in (professions_doc or {}).get("primaries", []) + (professions_doc or {}).get("secondaries", []):
+        for t in p.get("tiers", []):
+            out |= {sla[r["id"]] for r in t.get("known_recipes", []) if r.get("id") in sla}
+    return out
+
+
+def learn_sources():
+    """{craft spell: {"kind": "trainer"|"formula", "skill": Classic's skill to learn it, "item", "name", "vendor", "drop"}} from the
+    Classic dump (trainer_spells, recipe_items, learn_spells). Forever has let a character learn some trainer recipes below Classic's
+    skill (Spidersilk Boots at 106 for Classic's 125); Classic's figure is the conservative one."""
+    teach = {}
+    for r in csv.DictReader(open(CLASSIC / "learn_spells.csv", encoding="utf-8")):
+        teach[int(r["spell"])] = int(r["learns"])
+    out = {}
+    for r in csv.DictReader(open(CLASSIC / "trainer_spells.csv", encoding="utf-8")):
+        sp = teach.get(int(r["spell"]), int(r["spell"]))
+        if int(r["reqskill"] or 0):
+            out.setdefault(sp, {"kind": "trainer", "skill": int(r["reqskillvalue"] or 0)})
+    for r in csv.DictReader(open(CLASSIC / "recipe_items.csv", encoding="utf-8")):
+        sp = teach.get(int(r["teaches"] or 0))
+        if sp and int(r["required_skill"] or 0) and sp not in out:
+            out[sp] = {"kind": "formula", "skill": int(r["required_rank"] or 0), "item": int(r["item"]), "name": r["name"],
+                       "vendor": r["vendor"] == "1", "drop": r["drop"] == "1", "line": int(r["required_skill"] or 0)}
+    vend = CLASSIC / "recipe_vendors.csv"   # (2026-12-09) who sells each recipe item in Classic (recipe_vendor_extract.py)
+    if vend.exists():
+        by_item = {}
+        for r in csv.DictReader(open(vend, encoding="utf-8")):
+            by_item.setdefault(int(r["item"]), []).append({"name": r["name"], "zone": r["zone"], "x": r["x"], "y": r["y"],
+                                                           "limited": r["limited"] == "1", "price": int(r["price"] or 0)})
+        for v in out.values():
+            if v["kind"] == "formula":
+                v["vendors"] = by_item.get(v["item"], [])
+    return out
+
+
+OTHER_SIDE = {"alliance": {"Orgrimmar", "Thunder Bluff", "Undercity", "Durotar", "Mulgore", "Tirisfal Glades"},
+              "horde": {"Stormwind City", "Ironforge", "Darnassus", "Teldrassil", "Elwynn Forest", "Dun Morogh"}}
+
+
+def vendors_for(src, faction):
+    """The vendors of a recipe item a character of `faction` can use: those outside the other side's capitals and home zones (Classic's
+    data; a neutral vendor elsewhere stays)."""
+    bad = OTHER_SIDE.get((faction or "").lower(), set())
+    return [v for v in src.get("vendors") or [] if v["zone"] not in bad]
+
+
 def known_recipes(char, duckdb_path, cache):
     """[{profession, spell, name, out_item, reagents: [(item, count)]}] of the character's known recipes; from the add-on's database when
     it can be read now, else the last copy."""
@@ -141,7 +196,7 @@ def cooldowns():
 LONG_COOLDOWN = 20   # hours: a recipe on a cooldown this long is no skill-up path (one craft every few days)
 
 
-def skill_plan(prof, skill, target, known, tri, price, sell=None):
+def skill_plan(prof, skill, target, known, tri, price, sell=None, min_skill=None):
     """Cheapest expected path from `skill` to `target` with the known recipes: per skill point the recipe with the lowest expected
     material cost per point (cost / chance). [(from, to, recipe, crafts, cost)] grouped by recipe, the skill where it stops (no known
     recipe gives points), and the material count {item: n} of the whole path. A recipe on a cooldown of LONG_COOLDOWN hours or more
@@ -168,6 +223,8 @@ def skill_plan(prof, skill, target, known, tri, price, sell=None):
     while s < target:
         best = None
         for r in rec:
+            if min_skill and s < min_skill.get(r["spell"], 0):   # (2026-12-09) a recipe to learn, from the skill its source asks
+                continue
             y, g = tri[r["spell"]][1], tri[r["spell"]][2]
             p = chance(y, g, s)
             if p <= 0 or cost[r["spell"]] is None:
