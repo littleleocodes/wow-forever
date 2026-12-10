@@ -47,14 +47,14 @@ The Beast Mastery build the machine-learning talent search found in a full raid 
 
 ## Rank among our builds and the community simulator's
 
-**3 of 4** for `bm-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**2 of 4** for `bm-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`mm-hawk-raid`](mm-hawk-raid.md) | ours: hand draft | 22/29/0 | 463 | +0.0% | 863 | -2.7% | 64 s |
-| 2 | *BM* | community simulator | - | 462 | -0.3% | 881 | -0.7% | 82 s |
-| 3 | **[`beast-mastery-ml-raid`](beast-mastery-ml-raid.md)** | ours: derived (ML search) | 31/20/0 | 451 | -2.6% | 887 | +0.0% | 82 s |
-| 4 | [`beast-marks-ml-raid`](beast-marks-ml-raid.md) | ours: derived (ML search) | 27/22/2 | 450 | -2.8% | 885 | -0.2% | 73 s |
+| 1 | *BM* | community simulator | - | 410 | +0.0% | 881 | -0.7% | 127 s |
+| 2 | **[`beast-mastery-ml-raid`](beast-mastery-ml-raid.md)** | ours: derived (ML search) | 31/20/0 | 403 | -1.8% | 887 | +0.0% | 127 s |
+| 3 | [`mm-hawk-raid`](mm-hawk-raid.md) | ours: hand draft | 22/29/0 | 401 | -2.1% | 863 | -2.7% | 117 s |
+| 4 | [`beast-marks-ml-raid`](beast-marks-ml-raid.md) | ours: derived (ML search) | 27/22/2 | 398 | -2.9% | 885 | -0.2% | 126 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -68,11 +68,11 @@ Before the pull: at -24s: cast Track Beasts; at -24s: cast Track Demons; at -24s
 | 1 | if time into the fight ≥ 5s: use every other cooldown when ready | as ready |
 | 2 | if not Hunter's Mark is on the target: cast Hunter's Mark | 0.7 |
 | 3 | if number of targets ≥ 5: channel Volley | as ready |
-| 4 | if not Serpent Sting is on the target: cast Serpent Sting | 2.4 |
-| 5 | if mana % > 50%: keep Serpent Sting on up to 3 targets (refresh under 0ms) | 2.4 |
+| 4 | if not Serpent Sting is on the target: cast Serpent Sting | 1.3 |
+| 5 | if mana % > 50%: keep Serpent Sting on up to 3 targets (refresh under 0ms) | 1.3 |
 | 6 | if “Use Summon Hawk” and “Use Arcane Shot” and the sequence is complete: reset sequence 'HHA' | as ready |
-| 7 | if “Use Summon Hawk” and “Use Arcane Shot”: sequence 'HHA': cast Summon Hawk; cast Summon Hawk; cast Arcane Shot | 13.2 |
-| 8 | if “Use Aimed Shot”: cast Aimed Shot | 4.0 |
+| 7 | if “Use Summon Hawk” and “Use Arcane Shot”: sequence 'HHA': cast Summon Hawk; cast Summon Hawk; cast Arcane Shot | 10.6 |
+| 8 | if “Use Aimed Shot”: cast Aimed Shot | 2.0 |
 | 9 | if unitDistance ≠ “Shoot spot” and not (Arcane Shot is in range and (“Windup close” or “Just shot”)): move to “Shoot spot” yd | as ready |
 | 10 | if unitDistance ≠ “Shoot spot”: wait inputDelay | as ready |
 
@@ -82,14 +82,14 @@ Damage by ability:
 
 | Ability | [`beast-mastery-ml-raid`](beast-mastery-ml-raid.md) |
 |---|---|
-| Auto Shot | 36% |
-| Pet: Auto Attack | 28% |
-| Serpent Sting | 11% |
-| Aimed Shot | 9% |
-| Pet: Claw | 7% |
-| Arcane Shot | 6% |
-| Summon Hawk | 3% |
-| Pet: Bite | 0% |
+| Auto Shot | 41% |
+| Pet: Auto Attack | 31% |
+| Pet: Claw | 8% |
+| Serpent Sting | 7% |
+| Aimed Shot | 5% |
+| Arcane Shot | 4% |
+| Summon Hawk | 2% |
+| Pet: Bite | 1% |
 
 ## Notes
 

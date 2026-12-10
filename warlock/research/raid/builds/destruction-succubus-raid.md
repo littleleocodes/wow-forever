@@ -57,12 +57,12 @@ The official wowsims/forever simulator's own Destruction build (its destro build
 
 ## Rank among our builds and the community simulator's
 
-**1 of 2** for `destro-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 2** for `destro-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`destruction-succubus-raid`](destruction-succubus-raid.md)** | ours: derived (simulator preset) | 18/0/33 | 782 | +0.0% | 881 | +0.0% | 0 s |
-| 2 | *Destro* | community simulator | - | 782 | +0.0% | 881 | +0.0% | 0 s |
+| 1 | **[`destruction-succubus-raid`](destruction-succubus-raid.md)** | ours: derived (simulator preset) | 18/0/33 | 808 | +0.0% | 881 | +0.0% | 5 s |
+| 2 | *Destro* | community simulator | - | 808 | +0.0% | 881 | +0.0% | 5 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -77,30 +77,30 @@ Before the pull: cast Headmaster's Charge; cast Soul Fire; at -1s: petAttack; at
 | 2 | if not warlockAssignedCurseIsActive and not warlockIsAssignedCurse: castWarlockAssignedCurse | as ready |
 | 3 | if warlockAssignedCurseIsActive and not warlockAssignedCurseIsActiveOnAllTargets and number of targets > 1: change target | as ready |
 | 4 | if number of targets ≥ 3 and unitDistance > 5 and not unitIsMoving: move to 5 yd | as ready |
-| 5 | if time left in the fight > “Doom tick”: cast Bane of Doom | 0.7 |
+| 5 | if time left in the fight > “Doom tick”: cast Bane of Doom | 0.8 |
 | 6 | if Bane of Havoc is on the target: change target | as ready |
 | 7 | if number of targets = 1 and not Bane of Doom is on the target and (not Bane of Doom is ready or time left in the fight < “Doom tick”) and not Bane of Agony is on the target and time left in the fight > dotBaseDuration: cast Amplify Curse | 0.3 |
-| 8 | if number of targets = 1 and not Bane of Doom is on the target and not Bane of Agony is on the target and time left in the fight > dotBaseDuration: cast Bane of Agony | 0.9 |
+| 8 | if number of targets = 1 and not Bane of Doom is on the target and not Bane of Agony is on the target and time left in the fight > dotBaseDuration: cast Bane of Agony | 0.6 |
 | 9 | if number of targets = 1 and not Immolate is on the target and time left in the fight > dotBaseDuration: cast Immolate | 4.0 |
 | 10 | if number of targets = 1 and not Corruption is on the target and time left in the fight > dotBaseDuration: cast Corruption | 3.2 |
 | 11 | if number of targets > 1 and not Bane of Doom is on the target and (not Bane of Doom is ready or time left in the fight < “Doom tick”) and not Bane of Agony is on the target and not Bane of Havoc is on the target and number of targets < 5: cast Amplify Curse | 0.3 |
-| 12 | if number of targets > 1 and not Bane of Doom is on the target and not Bane of Agony is on the target and not Bane of Havoc is on the target and number of targets < 5: cast Bane of Agony | 0.9 |
+| 12 | if number of targets > 1 and not Bane of Doom is on the target and not Bane of Agony is on the target and not Bane of Havoc is on the target and number of targets < 5: cast Bane of Agony | 0.6 |
 | 13 | if number of targets > 1 and (Bane of Agony is on the target or Bane of Doom is on the target or Bane of Havoc is on the target) and (warlockAssignedCurseIsActive or warlockIsAssignedCurse) and not warlockBaneIsActiveOnAllTargets and number of targets < 5: change target | as ready |
 | 14 | if number of targets > 1 and not Immolate is on the target and time left in the fight > dotBaseDuration and not “in 5y range of 3T”: cast Immolate | 4.0 |
 | 15 | if number of targets > 1 and Immolate is on the target and not dotIsActiveOnAllTargets and (warlockAssignedCurseIsActive or warlockIsAssignedCurse) and ((Bane of Agony is on the target or Bane of Doom is on the target) or not (number of targets < 5)) and time left in the fight > dotBaseDuration and not “in 5y range of 3T”: change target | as ready |
 | 16 | if number of targets > 1 and not Corruption is on the target and time left in the fight > dotBaseDuration and not “in 5y range of 3T”: cast Corruption | 3.2 |
 | 17 | if number of targets > 1 and Corruption is on the target and not dotIsActiveOnAllTargets and (warlockAssignedCurseIsActive or warlockIsAssignedCurse) and ((Bane of Agony is on the target or Bane of Doom is on the target) or not (number of targets < 5)) and Immolate is on the target and time left in the fight > dotBaseDuration and not “in 5y range of 3T”: change target | as ready |
 | 18 | if number of targets > 1 and (warlockAssignedCurseIsActiveOnAllTargets or warlockIsAssignedCurse) and (warlockBaneIsActiveOnAllTargets or not (number of targets < 5)) and (dotIsActiveOnAllTargets or not (time left in the fight > dotBaseDuration and not “in 5y range of 3T”)) and (dotIsActiveOnAllTargets or not (time left in the fight > dotBaseDuration and not “in 5y range of 3T”)): change target | as ready |
-| 19 | if (Immolate is on the target or not Shadow and Flame's buff is up): cast Conflagrate | 5.2 |
+| 19 | if (Immolate is on the target or not Shadow and Flame's buff is up): cast Conflagrate | 5.0 |
 | 20 | cast Shadowburn | 3.6 |
 | 21 | if (“Amount of Dooms left” < 1 and not Bane of Doom is on the target or (Bane of Doom is on the target or “in 5y range of 3T”)) and (time left on Bane of Doom < 15s and Bane of Doom is on the target or not Bane of Doom is on the target): cast Frozen Heart of the Mountain | as ready |
 | 22 | if (“Amount of Dooms left” < 1 and not Bane of Doom is on the target or (Bane of Doom is on the target or “in 5y range of 3T”)) and (time left on Bane of Doom < 30s and Bane of Doom is on the target or not Bane of Doom is on the target): cast OffensivePotion | as ready |
 | 23 | if (“Amount of Dooms left” < 1 and not Bane of Doom is on the target or (Bane of Doom is on the target or “in 5y range of 3T”)) and time left on Bane of Doom < 15s and Bane of Doom is on the target and number of targets = 1 and time left on Immolate < cast time of Incinerate: cast Immolate | 4.0 |
 | 24 | if (cast time of Incinerate + spellTravelTime) > time left in the fight: cast Searing Pain | 0.2 |
-| 25 | if mana % < 35% and time left in the fight > 60s: cast Life Tap | 7.1 |
+| 25 | if mana % < 35% and time left in the fight > 60s: cast Life Tap | 7.0 |
 | 26 | if time left on Immolate < cast time of Incinerate: cast Immolate | 4.0 |
 | 27 | cast Incinerate | 11.4 |
-| 28 | cast Life Tap | 7.1 |
+| 28 | cast Life Tap | 7.0 |
 
 Lines of the simulator's rotation these builds never cast: cast Bane of Havoc, cast Eureka!, cast Blood Fury, cast Berserking, cast Hellfire, cast Death Coil (its condition never held in these fights).
 
@@ -108,13 +108,13 @@ Damage by ability:
 
 | Ability | [`destruction-succubus-raid`](destruction-succubus-raid.md) |
 |---|---|
-| Incinerate | 32% |
+| Incinerate | 33% |
 | Immolate | 14% |
 | Corruption | 13% |
-| Conflagrate | 12% |
-| Bane of Doom | 10% |
+| Conflagrate | 11% |
+| Bane of Doom | 11% |
 | Shadowburn | 7% |
-| Bane of Agony | 6% |
+| Bane of Agony | 4% |
 | Pet: Auto Attack | 4% |
 | Demonic Rune | 1% |
 | Pet: Lash of Pain | 1% |

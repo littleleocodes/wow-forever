@@ -70,16 +70,17 @@ Allocation adopted on 2026-09-26 from `cand-elemental-dps-r1`, the best build in
 
 ## Rank among our builds and the community simulator's
 
-**4 of 6** for `elemental-dps` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**6 of 7** for `elemental-dps` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`elemental-ml-raid`](elemental-ml-raid.md) | ours: derived (ML search) | 32/11/8 | 571 | +0.0% | 736 | +0.0% | 1 s |
-| 2 | *Standard* | community simulator | - | 570 | -0.1% | 736 | -0.1% | 0 s |
-| 3 | [`opt-elemental-dps-raid-dps`](opt-elemental-dps-raid-dps.md) | ours: optimizer | 31/11/9 | 566 | -0.7% | 736 | -0.1% | 2 s |
-| 4 | **[`elemental-raid-dps`](elemental-raid-dps.md)** | ours: hand draft | 29/22/0 | 552 | -3.2% | 733 | -0.5% | 8 s |
-| 5 | *Mana Tide* | community simulator | - | 548 | -4.0% | 715 | -2.9% | 5 s |
-| 6 | [`elemental-raid`](elemental-raid.md) | ours: generated | 30/8/13 | 547 | -4.1% | 711 | -3.4% | 5 s |
+| 1 | [`opt-elemental-dps-raid-dps`](opt-elemental-dps-raid-dps.md) | ours: optimizer | 31/11/9 | 617 | +0.0% | 736 | -0.1% | 0 s |
+| 2 | [`elemental-ml-raid`](elemental-ml-raid.md) | ours: derived (ML search) | 32/11/8 | 617 | -0.1% | 736 | +0.0% | 0 s |
+| 3 | *Standard* | community simulator | - | 617 | -0.1% | 736 | -0.1% | 0 s |
+| 4 | *Default* | community simulator | - | 617 | -0.1% | - | - | 0 s |
+| 5 | *Mana Tide* | community simulator | - | 606 | -1.8% | 715 | -2.9% | 0 s |
+| 6 | **[`elemental-raid-dps`](elemental-raid-dps.md)** | ours: hand draft | 29/22/0 | 602 | -2.5% | 733 | -0.5% | 0 s |
+| 7 | [`elemental-raid`](elemental-raid.md) | ours: generated | 30/8/13 | 594 | -3.8% | 711 | -3.4% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -107,12 +108,12 @@ Before the pull: at -2s: cast Lightning Bolt.
 
 | # | Priority (the first line whose condition holds is cast) | [`elemental-raid-dps`](elemental-raid-dps.md) casts/min |
 |---|---|---|
-| 1 | if number of targets = 1 and time left on the totem ≤ 0s and time left in the fight ≥ 20s: cast Searing Totem | 1.0 |
+| 1 | if number of targets = 1 and time left on the totem ≤ 0s and time left in the fight ≥ 20s: cast Searing Totem | 1.1 |
 | 2 | use every other cooldown when ready | as ready |
-| 3 | if not Flame Shock is on the target: cast Flame Shock | 3.1 |
-| 4 | if (Clearcasting is up or number of targets ≥ 2 or mana ≥ (time left in the fight × 100)): cast Chain Lightning | 2.5 |
-| 5 | if mana ≥ (time left in the fight × 26.25): cast Lightning Bolt (rank 8) | 23.3 |
-| 6 | cast Lightning Bolt (rank 8) | 23.3 |
+| 3 | if not Flame Shock is on the target: cast Flame Shock | 3.2 |
+| 4 | if (Clearcasting is up or number of targets ≥ 2 or mana ≥ (time left in the fight × 100)): cast Chain Lightning | 3.4 |
+| 5 | if mana ≥ (time left in the fight × 26.25): cast Lightning Bolt (rank 8) | 23.5 |
+| 6 | cast Lightning Bolt (rank 8) | 23.5 |
 
 Lines of the simulator's rotation these builds never cast: cast Magma Totem (its condition never held in these fights).
 
@@ -120,10 +121,10 @@ Damage by ability:
 
 | Ability | [`elemental-raid-dps`](elemental-raid-dps.md) |
 |---|---|
-| Lightning Bolt | 70% |
+| Lightning Bolt | 68% |
 | Flame Shock | 14% |
-| Chain Lightning | 9% |
-| Searing Totem | 5% |
+| Chain Lightning | 12% |
+| Searing Totem | 4% |
 | Demonic Rune | 2% |
 
 ## Notes

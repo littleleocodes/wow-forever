@@ -40,7 +40,7 @@ Between these, **Auto Shot** keeps firing on its own.
 
 ## Why this rotation
 
-Marksmanship raids with a cat out since 2026-12-08: keep **Hunter's Mark** and **Serpent Sting** on the boss, then fire **Arcane Shot**, **Aimed Shot** and **Sniper Shot**, in that order, whenever one is ready, while the cat claws the boss. Blizzard's class tuning of 2026-12-04 lowered Lone Wolf from 20% to 15%, and with a pet the build now does 1001 DPS in a full raid against the Lone Wolf build's 974. In a 3-minute raid fight: **Arcane Shot** 38 casts, **Aimed Shot** 20, **Serpent Sting** 12, **Sniper Shot** 10, **Rapid Fire** 1; **Auto Shot** 36% of the damage, **Arcane Shot** 14%, **Aimed Shot** 14%, **Serpent Sting** 12%, the cat 13.5% (its swings 9.5%, Claw 3.7%, Bite 0.3%), **Sniper Shot** 8%.
+Marksmanship raids with a cat out since 2026-12-08: keep **Hunter's Mark** and **Serpent Sting** on the boss, then fire **Arcane Shot**, **Aimed Shot** and **Sniper Shot**, in that order, whenever one is ready, while the cat claws the boss. Blizzard's class tuning of 2026-12-04 lowered Lone Wolf from 20% to 15%, and with a pet the build now does 1004 DPS in a full raid against the Lone Wolf build's 974. In a 3-minute raid fight: **Arcane Shot** 38 casts, **Aimed Shot** 20, **Serpent Sting** 12, **Sniper Shot** 10, **Rapid Fire** 1; **Auto Shot** 36% of the damage, **Arcane Shot** 14%, **Aimed Shot** 14%, **Serpent Sting** 12%, the cat 13.5% (its swings 9.5%, Claw 3.7%, Bite 0.3%), **Sniper Shot** 8%.
 
 **Why it works**
 
@@ -65,7 +65,7 @@ Marksmanship raids with a cat out since 2026-12-08: keep **Hunter's Mark** and *
 
 - Two or three targets close together: **Multi-Shot** in place of **Aimed Shot** (it hits 3 targets). For a pack, **Volley**: a 6-second channel with no cooldown.
 - In the last seconds, skip the **Serpent Sting** recast and do not start a **Sniper Shot** that will not land before the boss dies.
-- Without a pet: the page's Lone Wolf setup (5/41/5: Lone Wolf and a third point of **Efficiency** in place of **Focused Fire**, with **Dismiss Pet** before the pull) plays the same shots, 974 DPS against this build's 1001 in a full raid since Blizzard's tuning of 2026-12-04. Take it where a pet would die or pull trouble.
+- Without a pet: the page's Lone Wolf setup (5/41/5: Lone Wolf and a third point of **Efficiency** in place of **Focused Fire**, with **Dismiss Pet** before the pull) plays the same shots, 974 DPS against this build's 1004 in a full raid since Blizzard's tuning of 2026-12-04. Take it where a pet would die or pull trouble.
 
 ## Talents
 
@@ -77,15 +77,15 @@ Marksmanship raids with a cat out since 2026-12-08: keep **Hunter's Mark** and *
 
 ## The numbers
 
-**How this pick was checked:** a short check on 2026-11-20 (every one-move and chain-move neighbour raced in a full raid, two rounds; nothing better) (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-09): one follows in the optimality pass.
+**How this pick was checked:** a short check on 2026-11-20 (every one-move and chain-move neighbour raced in a full raid, two rounds; nothing better) (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-10): one follows in the optimality pass.
 
 | Setting | DPS |
 |---|---|
-| Full raid, 3-minute fight (every raid buff and debuff: what this page ranks on) | 1001 |
+| Full raid, 3-minute fight (every raid buff and debuff: what this page ranks on) | 1004 |
 
 **Gear: the three lists** (each list's own set for this build, chosen in a full raid in the community simulator; each item opens its Wowhead page):
 
-**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 886; True Pre-BiS 1001 (+12.9% over Easy Pre-BiS); True BiS 1010 (+14.1% over Easy Pre-BiS).
+**This build in each list's set** (the page setting, 10,000 fights on two seeds; True Pre-BiS is the number at the top of the page): Easy Pre-BiS 889; True Pre-BiS 1004 (+12.9% over Easy Pre-BiS); True BiS 1014 (+14.0% over Easy Pre-BiS).
 
 #### Easy Pre-BiS
 
@@ -154,7 +154,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Shoulders | [Theramore Pauldrons](https://www.wowhead.com/forever/item=271955) **PvP** | battleground (Theramore Expeditionary Force, Exalted), Theramore Expeditionary Force reputation | - |
 | Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
 | Chest | [Dawn Armor](https://www.wowhead.com/forever/item=252483) | crafted, Leatherworking | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
-| Wrist | [Beastmaster's Bindings](https://www.wowhead.com/forever/item=226885) | Tier 0.5 chain, sold by Deliana | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
+| Wrist | [Beastmaster's Bindings](https://www.wowhead.com/forever/item=226885) | Tier 0.5 chain, sold by Deliana | [Enchant Bracer - Superior Agility](https://www.wowhead.com/forever/spell=1248599) |
 | Hands | [Theramore Gloves](https://www.wowhead.com/forever/item=271948) **PvP** | battleground (Theramore Expeditionary Force, Exalted), Theramore Expeditionary Force reputation | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
 | Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
 | Legs | [Sentinel's Chain Leggings](https://www.wowhead.com/forever/item=22748) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
@@ -178,7 +178,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Shoulders | [Darkspear Pauldrons](https://www.wowhead.com/forever/item=272105) **PvP** | battleground (Darkspear Raiders, Exalted), Darkspear Raiders reputation | - |
 | Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
 | Chest | [Dawn Armor](https://www.wowhead.com/forever/item=252483) | crafted, Leatherworking | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
-| Wrist | [Beastmaster's Bindings](https://www.wowhead.com/forever/item=226885) | Tier 0.5 chain, sold by Mokvar | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
+| Wrist | [Beastmaster's Bindings](https://www.wowhead.com/forever/item=226885) | Tier 0.5 chain, sold by Mokvar | [Enchant Bracer - Superior Agility](https://www.wowhead.com/forever/spell=1248599) |
 | Hands | [Raider Gloves](https://www.wowhead.com/forever/item=272099) **PvP** | battleground (Darkspear Raiders, Exalted), Darkspear Raiders reputation | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
 | Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
 | Legs | [Outrider's Chain Leggings](https://www.wowhead.com/forever/item=22673) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
@@ -204,7 +204,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Shoulders | [Bone Golem Shoulders](https://www.wowhead.com/forever/item=18686) | Rattlegore, Scholomance, about 11% a run | - |
 | Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
 | Chest | [Dawn Armor](https://www.wowhead.com/forever/item=252483) | crafted, Leatherworking | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
-| Wrist | [Marksman Bands](https://www.wowhead.com/forever/item=18296) | Wildspawn Betrayer, Dire Maul, about 2.8% a run; 4 other creatures there drop it too (1.4%-2.7% a kill) | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
+| Wrist | [Marksman Bands](https://www.wowhead.com/forever/item=18296) | Wildspawn Betrayer, Dire Maul, about 2.8% a run; 4 other creatures there drop it too (1.4%-2.7% a kill) | [Enchant Bracer - Superior Agility](https://www.wowhead.com/forever/spell=1248599) |
 | Hands | [Devilsaur Gauntlets](https://www.wowhead.com/forever/item=15063) | crafted, Leatherworking | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
 | Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
 | Legs | [Devilsaur Leggings](https://www.wowhead.com/forever/item=15062) | crafted, Leatherworking | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
@@ -238,7 +238,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Wrist (Forest
 | Shoulders | [Theramore Pauldrons](https://www.wowhead.com/forever/item=271955) **PvP** | battleground (Theramore Expeditionary Force, Exalted), Theramore Expeditionary Force reputation | - |
 | Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
 | Chest | [Dawn Armor](https://www.wowhead.com/forever/item=252483) | crafted, Leatherworking | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
-| Wrist | [Forest Stalker's Bracers](https://www.wowhead.com/forever/item=19587) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
+| Wrist | [Forest Stalker's Bracers](https://www.wowhead.com/forever/item=19587) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | [Enchant Bracer - Superior Agility](https://www.wowhead.com/forever/spell=1248599) |
 | Hands | [Wildstalker's Gauntlets](https://www.wowhead.com/forever/item=273901) *(a raid reward, from 2026-12-09; otherwise [Mourning Handguards](https://www.wowhead.com/forever/item=279257), about 0.3% less)* | a raid of 2026-12-09, Leatherworking | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
 | Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
 | Legs | [Sentinel's Chain Leggings](https://www.wowhead.com/forever/item=22748) **PvP** | battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
@@ -264,7 +264,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Wrist (Forest
 | Shoulders | [Darkspear Pauldrons](https://www.wowhead.com/forever/item=272105) **PvP** | battleground (Darkspear Raiders, Exalted), Darkspear Raiders reputation | - |
 | Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
 | Chest | [Dawn Armor](https://www.wowhead.com/forever/item=252483) | crafted, Leatherworking | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
-| Wrist | [Forest Stalker's Bracers](https://www.wowhead.com/forever/item=19587) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
+| Wrist | [Forest Stalker's Bracers](https://www.wowhead.com/forever/item=19587) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Enchant Bracer - Superior Agility](https://www.wowhead.com/forever/spell=1248599) |
 | Hands | [Wildstalker's Gauntlets](https://www.wowhead.com/forever/item=273901) *(a raid reward, from 2026-12-09; otherwise [Mourning Handguards](https://www.wowhead.com/forever/item=279257), about 0.3% less)* | a raid of 2026-12-09, Leatherworking | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
 | Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
 | Legs | [Outrider's Chain Leggings](https://www.wowhead.com/forever/item=22673) **PvP** | battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
@@ -292,7 +292,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Sh
 | Shoulders | [Shadowcraft Spaulders](https://www.wowhead.com/forever/item=16708) | Cannon Master Willey, Stratholme, about 16% a run | - |
 | Back | [Cape of the Black Baron](https://www.wowhead.com/forever/item=13340) | Baron Rivendare, Stratholme, about 14% a run | [Enchant Cloak - Agility](https://www.wowhead.com/forever/spell=1219587) (needs Essence of Fire) |
 | Chest | [Dawn Armor](https://www.wowhead.com/forever/item=252483) | crafted, Leatherworking | [Enchant Chest - Greater Stats](https://www.wowhead.com/forever/spell=19988) |
-| Wrist | [Beastmaster's Bindings](https://www.wowhead.com/forever/item=226885) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Bracer - Agility (+9 Agility)](https://www.wowhead.com/forever/spell=1217203) (needs Essence of Air x2) |
+| Wrist | [Beastmaster's Bindings](https://www.wowhead.com/forever/item=226885) | Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde) | [Enchant Bracer - Superior Agility](https://www.wowhead.com/forever/spell=1248599) |
 | Hands | [Wildstalker's Gauntlets](https://www.wowhead.com/forever/item=273901) *(a raid reward, from 2026-12-09; otherwise [Mourning Handguards](https://www.wowhead.com/forever/item=279257), about 0.3% less)* | a raid of 2026-12-09, Leatherworking | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/spell=20012) |
 | Waist | [Marksman's Girdle](https://www.wowhead.com/forever/item=22232) | Urok Doomhowl, Blackrock Spire, about 24% a run | - |
 | Legs | [Plaguehound Leggings](https://www.wowhead.com/forever/item=18736) *(otherwise [Infernal Trickster Leggings](https://www.wowhead.com/forever/item=17754), about 1.9% less)* | world drop: the auction house, about 200 gold | [Lesser Arcane Amalgamation (+8 Agility)](https://www.wowhead.com/forever/item=11647) |
@@ -313,8 +313,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Sh
 
 **Changed in the game since this page's data:**
 
-- Blizzard's hotfixes of 2026-12-08 changed the Tier 1 5-piece bonus (Aimed Shot and Multi-Shot). No simulator has the change yet; Tier 1 drops in the raids that opened on 2026-12-09, after this page's lists.
-- Blizzard's hotfix of 2026-12-09 raised pets' auto attack damage (the cut went from 20% to 17%); these numbers do not include it yet, and builds with a pet gain a little from it.
+- Blizzard's hotfixes since 2026-12-08 changed the Tier 1 5-piece bonus (Aimed Shot, Multi-Shot and Strider Kick cooldowns 1 sec shorter); the simulator has the change since its update of 2026-12-10. Tier 1 drops in the raids that opened on 2026-12-09, after this page's lists.
 
 **Notes on the lists:**
 
@@ -326,10 +325,10 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Sh
 ## Other builds of this spec
 
 - [Marksmanship — Lone Wolf (5/41/5, the simulator's own build)](../research/raid/builds/marksmanship-lone-wolf-sim-raid.md) (5/41/5, 967 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/5-0053452511522051-5-12)
-- [Marksmanship with Beast Mastery support](../research/raid/builds/bm-mm-full-buffs-raid.md) (21/30/0, 898 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/53200005050001-005155000150305--12)
+- [Marksmanship with Beast Mastery support](../research/raid/builds/bm-mm-full-buffs-raid.md) (21/30/0, 902 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/53200005050001-005155000150305--12)
 
 ---
-*Generated by `_reference/data/render_modes.py` on 2026-12-10 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-10 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; raid numbers: the official wowsims/forever simulator at 14ebe87 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*
 
 *Raid numbers: the official wowsims/forever simulator at 9d41fb062 with game client data 1.60.1.71309 (2026-12-08); full raid, 180 +- 15 s fights, 10,000 fights on two seeds; each build in its spec's True Pre-BiS list gear; a target of a creature type no worn item names (a Beast, unless the set holds a Beast-slaying item, so no item's bonus against a creature type counts; a hunter's Track Beasts and Improved Tracking do count on it); trainer ranks only; no world buffs; consumables as listed on each page. Spell Piercing (on items: "Decreases the magical resistances of your spell targets by N") counts as Forever's piercing bonus, the simulator's model of live combat logs: bonus damage past the target's resistance, none under about 5 points, none on most damage over time; raid bosses here have no resistance. Gear lists, and the item comparisons in them, were chosen on the earlier simulator version (03b1a2c, client 71037, 2026-11-24 to 12-01). The numbers shown for them here are measured on the current one (9d41fb0). The raids opened on 2026-12-09, after these lists; the lists are made again with their loot.*
 

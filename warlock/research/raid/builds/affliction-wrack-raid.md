@@ -57,12 +57,12 @@ The official wowsims/forever simulator's own Affliction build (its aff_wrack bui
 
 ## Rank among our builds and the community simulator's
 
-**1 of 2** for `affliction-wrack-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 2** for `affliction-wrack-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`affliction-wrack-raid`](affliction-wrack-raid.md)** | ours: derived (simulator preset) | 35/11/5 | 869 | +0.0% | 941 | +0.0% | 1 s |
-| 2 | *Aff (Wrack)* | community simulator | - | 869 | +0.0% | 941 | +0.0% | 1 s |
+| 1 | **[`affliction-wrack-raid`](affliction-wrack-raid.md)** | ours: derived (simulator preset) | 35/11/5 | 871 | +0.0% | 941 | +0.0% | 5 s |
+| 2 | *Aff (Wrack)* | community simulator | - | 871 | +0.0% | 941 | +0.0% | 5 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -83,20 +83,20 @@ Before the pull: cast Shadow Bolt; at -1s: petAttack.
 | 5 | if warlockAssignedCurseIsActive and not warlockAssignedCurseIsActiveOnAllTargets and number of targets > 1: change target | as ready |
 | 6 | if number of targets = 1 and not Bane of Agony is on the target and time left in the fight > 12: cast Amplify Curse | 0.3 |
 | 7 | if number of targets = 1 and not Bane of Agony is on the target and time left in the fight > 12: cast Bane of Agony | 2.6 |
-| 8 | if number of targets = 1 and not Corruption is on the target and time left in the fight > 9: cast Corruption | 3.3 |
-| 9 | if number of targets = 1 and not Siphon Life is on the target and time left in the fight > dotBaseDuration and not Shadow Vulnerability is on the target and not Blood Fury is up and not spellIsChanneling: cast Siphon Life | 1.8 |
+| 8 | if number of targets = 1 and not Corruption is on the target and time left in the fight > 9: cast Corruption | 3.4 |
+| 9 | if number of targets = 1 and not Siphon Life is on the target and time left in the fight > dotBaseDuration and not Shadow Vulnerability is on the target and not Blood Fury is up and not spellIsChanneling: cast Siphon Life | 1.7 |
 | 10 | if number of targets > 1 and not Bane of Doom is on the target and (not Bane of Doom is ready or time left in the fight < “Doom tick”) and not Bane of Agony is on the target and number of targets < 5: cast Amplify Curse | 0.3 |
 | 11 | if number of targets > 1 and not Bane of Doom is on the target and not Bane of Agony is on the target and number of targets < 5: cast Bane of Agony | 2.6 |
 | 12 | if number of targets > 1 and (Bane of Agony is on the target or Bane of Doom is on the target) and not warlockBaneIsActiveOnAllTargets and (warlockAssignedCurseIsActive or warlockIsAssignedCurse) and number of targets < 5: change target | as ready |
-| 13 | if number of targets > 1 and not Corruption is on the target and time left in the fight > dotBaseDuration and not “in 5y range of 3T”: cast Corruption | 3.3 |
+| 13 | if number of targets > 1 and not Corruption is on the target and time left in the fight > dotBaseDuration and not “in 5y range of 3T”: cast Corruption | 3.4 |
 | 14 | if number of targets > 1 and Corruption is on the target and not dotIsActiveOnAllTargets and (warlockAssignedCurseIsActive or warlockIsAssignedCurse) and ((Bane of Agony is on the target or Bane of Doom is on the target) or not (number of targets < 5)) and time left in the fight > dotBaseDuration and not “in 5y range of 3T”: change target | as ready |
 | 15 | if number of targets > 1 and (warlockAssignedCurseIsActiveOnAllTargets or warlockIsAssignedCurse) and (warlockBaneIsActiveOnAllTargets or not (number of targets < 5)) and (dotIsActiveOnAllTargets or time left in the fight > dotBaseDuration): change target | as ready |
-| 16 | if (Shadow Trance is up or “Improved Shadow Bolt Known” and Revelation is known and Revelation is up and (not Shadow Vulnerability is on the target or time left on Shadow Vulnerability < (cast time of Shadow Bolt + spellTravelTime))): cast Shadow Bolt | 2.6 |
-| 17 | if (Shadow Trance is up or “Improved Shadow Bolt Known” and Revelation is known and Revelation is up and (not Shadow Vulnerability is on the target or time left on Shadow Vulnerability < (cast time of Shadow Bolt + spellTravelTime))): cast Shadow Bolt | 2.6 |
-| 18 | if (cast time of Shadow Bolt + spellTravelTime) > time left in the fight: cast Death Coil | 0.3 |
-| 19 | if mana % < 30% and time left in the fight > 60s: cast Life Tap | 1.8 |
+| 16 | if (Shadow Trance is up or “Improved Shadow Bolt Known” and Revelation is known and Revelation is up and (not Shadow Vulnerability is on the target or time left on Shadow Vulnerability < (cast time of Shadow Bolt + spellTravelTime))): cast Shadow Bolt | 2.5 |
+| 17 | if (Shadow Trance is up or “Improved Shadow Bolt Known” and Revelation is known and Revelation is up and (not Shadow Vulnerability is on the target or time left on Shadow Vulnerability < (cast time of Shadow Bolt + spellTravelTime))): cast Shadow Bolt | 2.5 |
+| 18 | if (cast time of Shadow Bolt + spellTravelTime) > time left in the fight: cast Death Coil | 0.1 |
+| 19 | if mana % < 30% and time left in the fight > 60s: cast Life Tap | 3.1 |
 | 20 | channel Wrack (stop it when (ticks of Wrack channeled ≥ 2 and not Corruption is on the target or ticks of Wrack channeled ≥ 2 and not Bane of Agony is on the target and not Bane of Doom is on the target or ticks of Wrack channeled ≥ 2 and “Blood Fury Ready” and (number of targets = 1 or time left on Bane of Doom ≤ 15))) | as ready |
-| 21 | cast Life Tap | 1.8 |
+| 21 | cast Life Tap | 3.1 |
 
 Lines of the simulator's rotation these builds never cast: cast Eureka!, cast Blood Fury, cast Bane of Doom (its condition never held in these fights).
 
@@ -105,7 +105,7 @@ Damage by ability:
 | Ability | [`affliction-wrack-raid`](affliction-wrack-raid.md) |
 |---|---|
 | Wrack | 36% |
-| Bane of Agony | 26% |
+| Bane of Agony | 27% |
 | Corruption | 23% |
 | Siphon Life | 7% |
 | Shadow Bolt | 6% |

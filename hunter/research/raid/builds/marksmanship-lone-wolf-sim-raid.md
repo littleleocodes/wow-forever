@@ -55,19 +55,19 @@ The official wowsims/forever simulator's own Marksmanship build (MM, 5/41/5), pl
 
 ## Rank among our builds and the community simulator's
 
-**1 of 9** for `mm-lonewolf-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 9** for `mm-lonewolf-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`marksmanship-lone-wolf-sim-raid`](marksmanship-lone-wolf-sim-raid.md)** | ours: derived (simulator preset) | 5/41/5 | 479 | +0.0% | 988 | -0.6% | 89 s |
-| 2 | *MM* | community simulator | - | 479 | +0.0% | 988 | -0.6% | 89 s |
-| 3 | [`opt-mm-lonewolf-raid-raid-dps`](opt-mm-lonewolf-raid-raid-dps.md) | ours: optimizer | 7/41/3 | 473 | -1.2% | 934 | -6.1% | 77 s |
-| 4 | [`mm-lone-wolf-raid`](mm-lone-wolf-raid.md) | ours: hand draft | 5/41/5 | 472 | -1.4% | 994 | +0.0% | 93 s |
-| 5 | *SV* | community simulator | - | 424 | -11.4% | 841 | -15.4% | 84 s |
-| 6 | *SV Weave* | community simulator | - | 423 | -11.6% | 818 | -17.7% | 77 s |
-| 7 | [`marksmanship-ml-raid`](marksmanship-ml-raid.md) | ours: derived (ML search) | 7/39/5 | 387 | -19.2% | 825 | -17.0% | 97 s |
-| 8 | *BM* | community simulator | - | 344 | -28.1% | 657 | -33.9% | 77 s |
-| 9 | *SV Melee* | community simulator | - | 310 | -35.3% | 609 | -38.7% | 86 s |
+| 1 | **[`marksmanship-lone-wolf-sim-raid`](marksmanship-lone-wolf-sim-raid.md)** | ours: derived (simulator preset) | 5/41/5 | 464 | +0.0% | 988 | -0.6% | 69 s |
+| 2 | [`mm-lone-wolf-raid`](mm-lone-wolf-raid.md) | ours: hand draft | 5/41/5 | 460 | -0.9% | 994 | +0.0% | 73 s |
+| 3 | [`opt-mm-lonewolf-raid-raid-dps`](opt-mm-lonewolf-raid-raid-dps.md) | ours: optimizer | 7/41/3 | 460 | -1.0% | 934 | -6.1% | 59 s |
+| 4 | *SV Weave* | community simulator | - | 405 | -12.7% | 818 | -17.7% | 58 s |
+| 5 | *SV* | community simulator | - | 405 | -12.8% | 841 | -15.4% | 63 s |
+| 6 | *MM* | community simulator | - | 405 | -12.9% | 988 | -0.6% | 65 s |
+| 7 | [`marksmanship-ml-raid`](marksmanship-ml-raid.md) | ours: derived (ML search) | 7/39/5 | 395 | -14.9% | 825 | -17.0% | 76 s |
+| 8 | *BM* | community simulator | - | 340 | -26.9% | 657 | -33.9% | 58 s |
+| 9 | *SV Melee* | community simulator | - | 311 | -33.1% | 609 | -38.7% | 65 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -81,11 +81,11 @@ Before the pull: at -24s: cast Track Beasts; at -24s: cast Track Demons; at -24s
 | 1 | if time into the fight ≥ 5s: use every other cooldown when ready | as ready |
 | 2 | if not Hunter's Mark is on the target: cast Hunter's Mark | 0.7 |
 | 3 | if number of targets ≥ 4: channel Volley | as ready |
-| 4 | if not Serpent Sting is on the target: cast Serpent Sting | 2.2 |
-| 5 | keep Serpent Sting on up to 3 targets (refresh under 0ms) | 2.2 |
-| 6 | if “Use Arcane Shot” and not “Use Summon Hawk”: cast Arcane Shot | 8.7 |
-| 7 | if “Use Aimed Shot”: cast Aimed Shot | 3.2 |
-| 8 | if “Use Sniper Shot”: cast Sniper Shot | 1.7 |
+| 4 | if not Serpent Sting is on the target: cast Serpent Sting | 2.6 |
+| 5 | keep Serpent Sting on up to 3 targets (refresh under 0ms) | 2.6 |
+| 6 | if “Use Arcane Shot” and not “Use Summon Hawk”: cast Arcane Shot | 9.1 |
+| 7 | if “Use Aimed Shot”: cast Aimed Shot | 4.0 |
+| 8 | if “Use Sniper Shot”: cast Sniper Shot | 2.3 |
 | 9 | if unitDistance ≠ “Shoot spot” and not (Arcane Shot is in range and (“Windup close” or “Just shot”)): move to “Shoot spot” yd | as ready |
 | 10 | if unitDistance ≠ “Shoot spot”: wait inputDelay | as ready |
 
@@ -95,11 +95,12 @@ Damage by ability:
 
 | Ability | [`marksmanship-lone-wolf-sim-raid`](marksmanship-lone-wolf-sim-raid.md) |
 |---|---|
-| Auto Shot | 46% |
-| Arcane Shot | 25% |
-| Serpent Sting | 13% |
-| Aimed Shot | 10% |
-| Sniper Shot | 6% |
+| Auto Shot | 45% |
+| Arcane Shot | 18% |
+| Serpent Sting | 15% |
+| Aimed Shot | 12% |
+| Sniper Shot | 8% |
+| Demonic Rune | 2% |
 
 ## Notes
 

@@ -49,14 +49,14 @@ The Shadow build the machine-learning talent search found in a full raid (every 
 
 ## Rank among our builds and the community simulator's
 
-**3 of 4** for `shadow-dps` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**4 of 4** for `shadow-dps` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`opt-shadow-dps-raid-dps`](opt-shadow-dps-raid-dps.md) | ours: optimizer | 17/3/31 | 673 | +0.0% | 770 | -0.4% | 1 s |
-| 2 | *Standard* | community simulator | - | 628 | -6.8% | 769 | -0.6% | 0 s |
-| 3 | **[`shadow-ml-raid`](shadow-ml-raid.md)** | ours: derived (ML search) | 16/0/35 | 601 | -10.7% | 774 | +0.0% | 16 s |
-| 4 | *Smite* | community simulator | - | 226 | -66.4% | 307 | -60.3% | 9 s |
+| 1 | *Standard* | community simulator | - | 673 | +0.0% | 769 | -0.6% | 22 s |
+| 2 | *Shadow* | community simulator | - | 673 | +0.0% | - | - | 22 s |
+| 3 | [`opt-shadow-dps-raid-dps`](opt-shadow-dps-raid-dps.md) | ours: optimizer | 17/3/31 | 664 | -1.4% | 770 | -0.4% | 41 s |
+| 4 | **[`shadow-ml-raid`](shadow-ml-raid.md)** | ours: derived (ML search) | 16/0/35 | 564 | -16.2% | 774 | +0.0% | 57 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -76,21 +76,21 @@ Before the pull: at -1s: cast Shadowform.
 | # | Priority (the first line whose condition holds is cast) | [`shadow-ml-raid`](shadow-ml-raid.md) casts/min |
 |---|---|---|
 | 1 | use every other cooldown when ready | as ready |
-| 2 | if not Shadow Word: Pain is on the target and time left in the fight ≥ 10: cast Shadow Word: Pain | 2.6 |
-| 3 | strict sequence: cast Inner Focus; cast Devouring Plague | 0.7 |
-| 4 | cast Shadow Word: Death | 3.1 |
-| 5 | cast Shadow Word: Death (rank 2) | 0.2 |
-| 6 | cast Mind Blast | 6.4 |
+| 2 | if not Shadow Word: Pain is on the target and time left in the fight ≥ 10: cast Shadow Word: Pain | 2.1 |
+| 3 | strict sequence: cast Inner Focus; cast Devouring Plague | 0.9 |
+| 4 | cast Shadow Word: Death | 2.2 |
+| 5 | cast Shadow Word: Death (rank 2) | 0.8 |
+| 6 | cast Mind Blast | 4.7 |
 | 7 | channel Mind Flay | as ready |
 
 Damage by ability:
 
 | Ability | [`shadow-ml-raid`](shadow-ml-raid.md) |
 |---|---|
-| Mind Flay | 45% |
-| Shadow Word: Pain | 22% |
-| Mind Blast | 19% |
-| Shadow Word: Death | 10% |
+| Mind Flay | 49% |
+| Shadow Word: Pain | 20% |
+| Mind Blast | 16% |
+| Shadow Word: Death | 11% |
 | Devouring Plague | 2% |
 | Demonic Rune | 2% |
 

@@ -51,16 +51,16 @@ The official simulator's own Bear preset (9/32/10), raced against our bear build
 
 ## Rank among our builds and the community simulator's
 
-**1 of 6** for `feral-bear-tank` by tank value in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 6** for `feral-bear-tank` by tank value in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Tank value | vs best | Threat/s | Damage taken/s |
 |---|---|---|---|---|---|---|---|
-| 1 | **[`feral-combat-bear-preset-tank`](feral-combat-bear-preset-tank.md)** | ours: derived (simulator preset) | 9/32/10 | 1.881 | +0.0% | 2797 | 434 |
-| 2 | *Bear* | community simulator | - | 1.881 | +0.0% | 2797 | 434 |
-| 3 | *Hybrid* | community simulator | - | 1.824 | -3.0% | 2682 | 432 |
-| 4 | [`opt-feral-bear-tank-raid-tank`](opt-feral-bear-tank-raid-tank.md) | ours: optimizer | 9/37/5 | 1.327 | -29.4% | 1601 | 392 |
-| 5 | [`feral-combat-ml-tank`](feral-combat-ml-tank.md) | ours: derived (ML search) | 9/35/7 | 1.009 | -46.3% | 1008 | 406 |
-| 6 | [`feral-bear-tank`](feral-bear-tank.md) | ours: hand draft | 7/35/9 | 1.000 | -46.8% | 990 | 406 |
+| 1 | **[`feral-combat-bear-preset-tank`](feral-combat-bear-preset-tank.md)** | ours: derived (simulator preset) | 9/32/10 | 1.916 | +0.0% | 2245 | 433 |
+| 2 | *Bear* | community simulator | - | 1.871 | -2.3% | 2079 | 378 |
+| 3 | *Hybrid* | community simulator | - | 1.869 | -2.5% | 2174 | 434 |
+| 4 | [`opt-feral-bear-tank-raid-tank`](opt-feral-bear-tank-raid-tank.md) | ours: optimizer | 9/37/5 | 1.319 | -31.2% | 1210 | 363 |
+| 5 | [`feral-combat-ml-tank`](feral-combat-ml-tank.md) | ours: derived (ML search) | 9/35/7 | 1.010 | -47.3% | 774 | 379 |
+| 6 | [`feral-bear-tank`](feral-bear-tank.md) | ours: hand draft | 7/35/9 | 1.000 | -47.8% | 758 | 378 |
 
 ## Rotation (community simulator, raid setting)
 
@@ -87,18 +87,18 @@ Before the pull: at -10s: if Furor is taken and rage < 10: cast Dire Bear Form; 
 | 6 | if “Offensive potion is useful without a defensive potion”: cast OffensivePotion | as ready |
 | 7 | if selectedConjured and health % ≤ “Healthstone health threshold”: cast Major Healthstone on self | as ready |
 | 8 | if health % < “Frenzied Regeneration health threshold”: cast Frenzied Regeneration | 0.3 |
-| 9 | if “Enrage can rescue the next attack”: cast Enrage | 0.9 |
+| 9 | if “Enrage can rescue the next attack”: cast Enrage | 0.8 |
 | 10 | if “Ready to return to the main weapon”: swap to the Main item set | as ready |
-| 11 | if number of targets = 2 and not druidBleedIsActive and not Lacerate is on the target: cast Lacerate on currenttarget | 26.9 |
-| 12 | if number of targets = 2 and “Enough rage to queue Maul in cleave”: cast Maul | 19.9 |
-| 13 | if number of targets = 2 and Primal Bite is known: cast Primal Bite (rank 3) | 9.8 |
-| 14 | if number of targets = 3 and “Enough rage to queue Maul for three-target Swipe”: cast Maul | 19.9 |
-| 15 | if number of targets = 3 and not druidBleedIsActive and not Lacerate is on the target: cast Lacerate on currenttarget | 26.9 |
-| 16 | if number of targets = 3 and Primal Bite is known: cast Primal Bite (rank 3) | 9.8 |
-| 17 | if not (number of targets = 3) and not (number of targets = 2) and “Five-stack Lacerate is near expiry”: cast Lacerate | 26.9 |
-| 18 | if not (number of targets = 3) and not (number of targets = 2) and Primal Bite is known: cast Primal Bite (rank 3) | 9.8 |
-| 19 | if not (number of targets = 3) and not (number of targets = 2): cast Lacerate | 26.9 |
-| 20 | if not (number of targets = 3) and not (number of targets = 2) and “Enough rage to queue Maul”: cast Maul | 19.9 |
+| 11 | if number of targets = 2 and not druidBleedIsActive and not Lacerate is on the target: cast Lacerate on currenttarget | 27.5 |
+| 12 | if number of targets = 2 and “Enough rage to queue Maul in cleave”: cast Maul | 21.1 |
+| 13 | if number of targets = 2 and Primal Bite is known: cast Primal Bite (rank 3) | 9.9 |
+| 14 | if number of targets = 3 and “Enough rage to queue Maul for three-target Swipe”: cast Maul | 21.1 |
+| 15 | if number of targets = 3 and not druidBleedIsActive and not Lacerate is on the target: cast Lacerate on currenttarget | 27.5 |
+| 16 | if number of targets = 3 and Primal Bite is known: cast Primal Bite (rank 3) | 9.9 |
+| 17 | if not (number of targets = 3) and not (number of targets = 2) and “Five-stack Lacerate is near expiry”: cast Lacerate | 27.5 |
+| 18 | if not (number of targets = 3) and not (number of targets = 2) and Primal Bite is known: cast Primal Bite (rank 3) | 9.9 |
+| 19 | if not (number of targets = 3) and not (number of targets = 2): cast Lacerate | 27.5 |
+| 20 | if not (number of targets = 3) and not (number of targets = 2) and “Enough rage to queue Maul”: cast Maul | 21.1 |
 
 Lines of the simulator's rotation these builds never cast: cast Feral Charge (Bear), cast Elune's Light, cast Faerie Fire, cast Demoralizing Roar, cast Swipe (its condition never held in these fights).
 
@@ -106,16 +106,16 @@ Damage by ability (threat for tanks):
 
 | Ability | [`feral-combat-bear-preset-tank`](feral-combat-bear-preset-tank.md) |
 |---|---|
-| Lacerate | 39% |
-| Maul | 30% |
-| Primal Bite | 20% |
-| Windfury Totem | 5% |
+| Lacerate | 40% |
+| Maul | 27% |
+| Primal Bite | 18% |
+| Windfury Totem | 6% |
+| Frenzied Regeneration | 3% |
 | Auto Attack | 2% |
-| Frenzied Regeneration | 2% |
 | Judgement of Light | 1% |
-| Retribution Aura | 0% |
-| Thorns | 0% |
-| OtherActionRageGain | 0% |
+| Gift of Arthas | 1% |
+| Retribution Aura | 1% |
+| OtherActionRageGain | 1% |
 
 ## Notes
 

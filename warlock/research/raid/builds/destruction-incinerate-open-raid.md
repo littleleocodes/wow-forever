@@ -58,13 +58,13 @@ The Destruction raid build the open talent search found on 2026-11-17: every leg
 
 ## Rank among our builds and the community simulator's
 
-**1 of 3** for `incinerate-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 3** for `incinerate-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`destruction-incinerate-open-raid`](destruction-incinerate-open-raid.md)** | ours: derived (open search) | 10/11/30 | 685 | +0.0% | 771 | -1.0% | 1 s |
-| 2 | [`destruction-incinerate-raid`](destruction-incinerate-raid.md) | ours: hand draft | 9/11/31 | 663 | -3.3% | 779 | +0.0% | 1 s |
-| 3 | *Destro* | community simulator | - | 626 | -8.7% | 778 | -0.1% | 1 s |
+| 1 | **[`destruction-incinerate-open-raid`](destruction-incinerate-open-raid.md)** | ours: derived (open search) | 10/11/30 | 720 | +0.0% | 771 | -1.0% | 1 s |
+| 2 | [`destruction-incinerate-raid`](destruction-incinerate-raid.md) | ours: hand draft | 9/11/31 | 692 | -3.9% | 779 | +0.0% | 1 s |
+| 3 | *Destro* | community simulator | - | 655 | -9.0% | 778 | -0.1% | 1 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -96,17 +96,17 @@ Before the pull: at -1.5s: cast Life Tap.
 
 | # | Priority (the first line whose condition holds is cast) | [`destruction-incinerate-open-raid`](destruction-incinerate-open-raid.md) casts/min |
 |---|---|---|
-| 1 | if time left on Corruption ≤ cast time of Corruption and time left in the fight ≥ 10s: cast Corruption | 3.3 |
+| 1 | if time left on Corruption ≤ cast time of Corruption and time left in the fight ≥ 10s: cast Corruption | 3.4 |
 | 2 | if time left in the fight ≥ 15s and mana % ≤ 75%: cast Potion | as ready |
 | 3 | if time left in the fight ≥ 15s and mana % ≤ 60%: cast Demonic Rune | as ready |
 | 4 | use every other cooldown when ready | as ready |
 | 5 | if time left in the fight ≤ 3.938: cast Searing Pain | 0.5 |
-| 6 | if time left on Bane of Agony ≤ cast time of Bane of Agony: cast Bane of Agony | 2.6 |
+| 6 | if time left on Bane of Agony ≤ cast time of Bane of Agony: cast Bane of Agony | 2.7 |
 | 7 | if mana % < 10%: cast Life Tap | 6.2 |
 | 8 | if not Curse of the Elements is on the target: cast Curse of the Elements | 0.4 |
 | 9 | if time left on Immolate ≤ cast time of Immolate and time left in the fight ≥ 20s: cast Immolate | 3.4 |
-| 10 | if Immolate is on the target: cast Conflagrate | 3.9 |
-| 11 | cast Shadow Bolt | 12.4 |
+| 10 | if Immolate is on the target: cast Conflagrate | 3.8 |
+| 11 | cast Shadow Bolt | 12.3 |
 
 Lines of the simulator's rotation these builds never cast: cast Shadowburn (needs the Shadowburn talent); cast Incinerate (needs the Incinerate talent).
 

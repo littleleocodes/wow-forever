@@ -3,7 +3,7 @@
  "site": "https://wowsims.com/forever",
  "wowhead": "https://www.wowhead.com/forever",
  "api_version": 4,
- "commit": "9d41fb062c",
+ "commit": "14ebe87351",
  "specs": {
   "druid|Balance": {
    "class": "druid",
@@ -4733,10 +4733,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -4948,10 +4947,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -6218,10 +6216,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -6595,10 +6592,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -6918,10 +6914,9 @@
        "quality": 3,
        "source": "sold by Deliana",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -7273,10 +7268,9 @@
        "quality": 3,
        "source": "sold by Mokvar",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -7629,10 +7623,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -8006,10 +7999,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -8329,10 +8321,9 @@
        "quality": 3,
        "source": "sold by Deliana",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -8684,10 +8675,9 @@
        "quality": 3,
        "source": "sold by Mokvar",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -9221,10 +9211,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -9442,10 +9431,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -10596,10 +10584,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -11027,10 +11014,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -11361,10 +11347,9 @@
        "quality": 3,
        "source": "sold by Deliana",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -11734,10 +11719,9 @@
        "quality": 3,
        "source": "sold by Mokvar",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -12120,10 +12104,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -12558,10 +12541,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -12904,10 +12886,9 @@
        "quality": 3,
        "source": "sold by Deliana",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -13284,10 +13265,9 @@
        "quality": 3,
        "source": "sold by Mokvar",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -13836,10 +13816,9 @@
       "quality": 3,
       "source": "Dire Maul",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -14057,10 +14036,9 @@
       "quality": 3,
       "source": "Dire Maul",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -15223,10 +15201,9 @@
        "quality": 3,
        "source": "Dire Maul",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "dungeon_drop"
@@ -15652,10 +15629,9 @@
        "quality": 3,
        "source": "Dire Maul",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "dungeon_drop"
@@ -15984,10 +15960,9 @@
        "quality": 3,
        "source": "Dire Maul",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "dungeon_drop"
@@ -16355,10 +16330,9 @@
        "quality": 3,
        "source": "Dire Maul",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "dungeon_drop"
@@ -16739,10 +16713,9 @@
        "quality": 3,
        "source": "Dire Maul",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "dungeon_drop"
@@ -17179,10 +17152,9 @@
        "quality": 3,
        "source": "Dire Maul",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "dungeon_drop"
@@ -17522,10 +17494,9 @@
        "quality": 3,
        "source": "Dire Maul",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "dungeon_drop"
@@ -17904,10 +17875,9 @@
        "quality": 3,
        "source": "Dire Maul",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "dungeon_drop"
@@ -18481,10 +18451,9 @@
       "source": "sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde)",
       "standing": "Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -18718,10 +18687,9 @@
       "source": "sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde)",
       "standing": "Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -19341,10 +19309,9 @@
        "source": "sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde)",
        "standing": "Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "battleground",
@@ -19833,10 +19800,9 @@
        "quality": 3,
        "source": "Prince Tortheldrin, Dire Maul",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "dungeon_drop_easy"
@@ -20190,10 +20156,9 @@
        "source": "sold by Illiyana Moonblaze",
        "standing": "Silverwing Sentinels, Exalted",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "battleground",
@@ -20614,10 +20579,9 @@
        "source": "sold by Kelm Hargunth",
        "standing": "Silverwing Sentinels, Exalted",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "battleground",
@@ -21044,10 +21008,9 @@
        "source": "sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde)",
        "standing": "Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "battleground",
@@ -21547,10 +21510,9 @@
        "quality": 3,
        "source": "Prince Tortheldrin, Dire Maul",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "dungeon_drop_easy"
@@ -21904,10 +21866,9 @@
        "source": "sold by Illiyana Moonblaze",
        "standing": "Silverwing Sentinels, Exalted",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "battleground",
@@ -22328,10 +22289,9 @@
        "source": "sold by Kelm Hargunth",
        "standing": "Silverwing Sentinels, Exalted",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "battleground",
@@ -22930,10 +22890,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -23153,10 +23112,9 @@
       "source": "sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde)",
       "standing": "Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -24307,10 +24265,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -24764,10 +24721,9 @@
        "quality": 3,
        "source": "Dire Maul",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "dungeon_drop"
@@ -25104,10 +25060,9 @@
        "quality": 3,
        "source": "sold by Deliana",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -25484,10 +25439,9 @@
        "quality": 3,
        "source": "sold by Mokvar",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -25879,10 +25833,9 @@
        "source": "sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde)",
        "standing": "Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "battleground",
@@ -26330,10 +26283,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -26674,10 +26626,9 @@
        "source": "sold by Illiyana Moonblaze",
        "standing": "Silverwing Sentinels, Exalted",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "battleground",
@@ -27068,10 +27019,9 @@
        "source": "sold by Kelm Hargunth",
        "standing": "Silverwing Sentinels, Exalted",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "battleground",
@@ -27650,10 +27600,9 @@
       "source": "sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde)",
       "standing": "Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -27888,10 +27837,9 @@
       "source": "sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde)",
       "standing": "Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -28501,10 +28449,9 @@
        "source": "sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde)",
        "standing": "Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "battleground",
@@ -28996,10 +28943,9 @@
        "quality": 3,
        "source": "Prince Tortheldrin, Dire Maul",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "dungeon_drop_easy"
@@ -29357,10 +29303,9 @@
        "source": "sold by Illiyana Moonblaze",
        "standing": "Silverwing Sentinels, Exalted",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "battleground",
@@ -29776,10 +29721,9 @@
        "source": "sold by Kelm Hargunth",
        "standing": "Silverwing Sentinels, Exalted",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "battleground",
@@ -30202,10 +30146,9 @@
        "source": "sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde)",
        "standing": "Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "battleground",
@@ -30704,10 +30647,9 @@
        "quality": 3,
        "source": "Instructor Malicia, Scholomance",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "dungeon_drop",
@@ -31068,10 +31010,9 @@
        "source": "sold by Illiyana Moonblaze",
        "standing": "Silverwing Sentinels, Exalted",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "battleground",
@@ -31487,10 +31428,9 @@
        "source": "sold by Kelm Hargunth",
        "standing": "Silverwing Sentinels, Exalted",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "battleground",
@@ -65316,10 +65256,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -65545,10 +65484,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -66850,10 +66788,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -67216,10 +67153,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -67571,10 +67507,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -67983,10 +67918,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -68319,10 +68253,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -68584,10 +68517,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -69197,10 +69129,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -69425,10 +69356,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -70772,10 +70702,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -71201,10 +71130,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -71562,10 +71490,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -71991,10 +71918,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -72544,10 +72470,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -72773,10 +72698,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -74078,10 +74002,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -74482,10 +74405,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -74836,10 +74758,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -75258,10 +75179,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -75797,10 +75717,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -76029,10 +75948,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -77338,10 +77256,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -77789,10 +77706,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -78144,10 +78060,9 @@
        "quality": 3,
        "source": "sold by Deliana",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -78535,10 +78450,9 @@
        "quality": 3,
        "source": "sold by Mokvar",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -78941,10 +78855,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -79399,10 +79312,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -79769,10 +79681,9 @@
        "quality": 3,
        "source": "sold by Deliana",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -80165,10 +80076,9 @@
        "quality": 3,
        "source": "sold by Mokvar",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -80743,10 +80653,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -80971,10 +80880,9 @@
       "quality": 3,
       "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
       "enchant": {
-       "name": "Enchant Bracer - Agility (+9 Agility)",
-       "url": "https://www.wowhead.com/forever/spell=1217203",
-       "effect": 7656,
-       "needs": "needs Essence of Air x2"
+       "name": "Enchant Bracer - Superior Agility",
+       "url": "https://www.wowhead.com/forever/spell=1248599",
+       "effect": 7656
       }
      },
      {
@@ -82279,10 +82187,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -82701,10 +82608,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -83051,10 +82957,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",
@@ -83469,10 +83374,9 @@
        "quality": 3,
        "source": "sold by Deliana (Alliance) or sold by Mokvar (Horde)",
        "enchant": {
-        "name": "Enchant Bracer - Agility (+9 Agility)",
-        "url": "https://www.wowhead.com/forever/spell=1217203",
-        "effect": 7656,
-        "needs": "needs Essence of Air x2"
+        "name": "Enchant Bracer - Superior Agility",
+        "url": "https://www.wowhead.com/forever/spell=1248599",
+        "effect": 7656
        },
        "kinds": [
         "tier05",

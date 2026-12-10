@@ -66,24 +66,24 @@ Winter's Chill now buffs Frostbolt and Ice Lance crit (demo text says it stacks 
 
 ## Rank among our builds and the community simulator's
 
-**8 of 14** for `frost-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**8 of 14** for `frost-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`frost-ml-raid`](frost-ml-raid.md) | ours: derived (ML search) | 17/2/32 | 665 | +0.0% | 794 | +0.0% | 0 s |
-| 2 | [`frost-med-raid`](frost-med-raid.md) | ours: derived (simulator preset) | 18/0/33 | 643 | -3.2% | 790 | -0.4% | 6 s |
-| 3 | *Frost Med* | community simulator | - | 643 | -3.2% | 790 | -0.4% | 6 s |
-| 4 | *Frost Incin* | community simulator | - | 622 | -6.4% | 775 | -2.4% | 12 s |
-| 5 | [`opt-frost-raid-raid-dps-extwc`](opt-frost-raid-raid-dps-extwc.md) | ours: optimizer | 28/1/22 | 524 | -21.1% | 592 | -25.4% | 0 s |
-| 6 | [`frost-fingers-of-frost-raid`](frost-fingers-of-frost-raid.md) | ours: hand draft | 22/0/29 | 524 | -21.2% | 618 | -22.2% | 0 s |
-| 7 | [`opt-frost-raid-raid-dps`](opt-frost-raid-raid-dps.md) | ours: optimizer | 29/0/22 | 508 | -23.6% | 592 | -25.4% | 0 s |
-| 8 | **[`frost-winters-chill-raid`](frost-winters-chill-raid.md)** | ours: hand draft | 21/0/30 | 452 | -32.0% | 505 | -36.4% | 0 s |
-| 9 | *FFB* | community simulator | - | 401 | -39.6% | 457 | -42.5% | 0 s |
-| 10 | *Arcane* | community simulator | - | 357 | -46.4% | 374 | -52.9% | 0 s |
-| 11 | *Arcane Fire* | community simulator | - | 357 | -46.4% | 374 | -52.9% | 0 s |
-| 12 | *Fire Skyborne GT 180* | community simulator | - | 325 | -51.1% | 357 | -55.1% | 0 s |
-| 13 | *Fire* | community simulator | - | 325 | -51.1% | 357 | -55.1% | 0 s |
-| 14 | *Fire Skyborne LT 180* | community simulator | - | 325 | -51.1% | 357 | -55.1% | 0 s |
+| 1 | [`frost-ml-raid`](frost-ml-raid.md) | ours: derived (ML search) | 17/2/32 | 671 | +0.0% | 794 | +0.0% | 1 s |
+| 2 | [`frost-med-raid`](frost-med-raid.md) | ours: derived (simulator preset) | 18/0/33 | 630 | -6.1% | 790 | -0.4% | 11 s |
+| 3 | *Frost Med* | community simulator | - | 630 | -6.1% | 790 | -0.4% | 11 s |
+| 4 | *Frost Incin* | community simulator | - | 605 | -9.8% | 775 | -2.4% | 18 s |
+| 5 | [`frost-fingers-of-frost-raid`](frost-fingers-of-frost-raid.md) | ours: hand draft | 22/0/29 | 529 | -21.1% | 618 | -22.2% | 0 s |
+| 6 | [`opt-frost-raid-raid-dps-extwc`](opt-frost-raid-raid-dps-extwc.md) | ours: optimizer | 28/1/22 | 524 | -21.9% | 592 | -25.4% | 0 s |
+| 7 | [`opt-frost-raid-raid-dps`](opt-frost-raid-raid-dps.md) | ours: optimizer | 29/0/22 | 511 | -23.9% | 592 | -25.4% | 0 s |
+| 8 | **[`frost-winters-chill-raid`](frost-winters-chill-raid.md)** | ours: hand draft | 21/0/30 | 458 | -31.7% | 505 | -36.4% | 0 s |
+| 9 | *FFB* | community simulator | - | 403 | -39.9% | 457 | -42.5% | 0 s |
+| 10 | *Arcane* | community simulator | - | 361 | -46.2% | 374 | -52.9% | 0 s |
+| 11 | *Arcane Fire* | community simulator | - | 361 | -46.2% | 374 | -52.9% | 0 s |
+| 12 | *Fire Skyborne GT 180* | community simulator | - | 329 | -51.0% | 357 | -55.1% | 0 s |
+| 13 | *Fire* | community simulator | - | 327 | -51.3% | 357 | -55.1% | 0 s |
+| 14 | *Fire Skyborne LT 180* | community simulator | - | 327 | -51.3% | 357 | -55.1% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -119,7 +119,7 @@ Before the pull: cast Ice Barrier; cast Frostbolt.
 | 4 | if number of targets ≥ 3 and time until Cone of Cold is ready ≥ 5: cast Cold Snap | 0.3 |
 | 5 | if time until Cone of Cold is ready ≥ 7: cast Cold Snap | 0.3 |
 | 6 | if stacks of Winter's Chill on the target = 5: cast Cone of Cold | 3.9 |
-| 7 | cast Frostbolt | 20.9 |
+| 7 | cast Frostbolt | 21.0 |
 
 Lines of the simulator's rotation these builds never cast: cast Read Leyline, cast Blizzard (its condition never held in these fights); cast Ice Lance (needs the Ice Lance talent); cast Ice Barrier (needs the Ice Barrier talent).
 
@@ -127,8 +127,8 @@ Damage by ability:
 
 | Ability | [`frost-winters-chill-raid`](frost-winters-chill-raid.md) |
 |---|---|
-| Frostbolt | 78% |
-| Cone of Cold | 21% |
+| Frostbolt | 79% |
+| Cone of Cold | 20% |
 | Demonic Rune | 1% |
 
 ## Notes

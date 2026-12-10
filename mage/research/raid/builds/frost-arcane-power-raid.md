@@ -68,12 +68,12 @@ The Classic 31/0/20 survives: Arcane Power (+30% damage, now +30% mana cost), Pr
 
 ## Rank among our builds and the community simulator's
 
-**1 of 2** for `arcane-frost-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 2** for `arcane-frost-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`frost-arcane-power-raid`](frost-arcane-power-raid.md)** | ours: hand draft | 32/3/16 | 571 | +0.0% | 680 | -1.7% | 2 s |
-| 2 | [`arcane-frost-open-raid`](arcane-frost-open-raid.md) | ours: derived (open search) | 28/10/13 | 536 | -6.0% | 692 | +0.0% | 6 s |
+| 1 | **[`frost-arcane-power-raid`](frost-arcane-power-raid.md)** | ours: hand draft | 32/3/16 | 566 | +0.0% | 680 | -1.7% | 6 s |
+| 2 | [`arcane-frost-open-raid`](arcane-frost-open-raid.md) | ours: derived (open search) | 28/10/13 | 510 | -9.9% | 692 | +0.0% | 19 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -104,23 +104,24 @@ Before the pull: at -2s: cast Ice Barrier.
 |---|---|---|
 | 1 | if mana % ≤ 60% and mana % ≥ 60%: cast Mana Ruby | as ready |
 | 2 | use every other cooldown when ready | as ready |
-| 3 | if Missile Barrage is known and Missile Barrage is up: cast Arcane Missiles | 4.7 |
-| 4 | if (time left on Arcane Blast < cast time of Arcane Blast or stacks of Arcane Blast on you < 2): cast Arcane Blast | 8.3 |
-| 5 | if Arcane Wrath is ready: cast Presence of Mind | 0.3 |
-| 6 | if time left in the fight ≥ 3s: cast Frostbolt | 13.9 |
-| 7 | if (Clearcasting is up or mana % ≥ 10%): cast Fire Blast | 0.1 |
-| 8 | cast Arcane Blast | 8.3 |
-| 9 | cast Robe of the Archmage | as ready |
+| 3 | if Missile Barrage is known and Missile Barrage is up: cast Arcane Missiles | 4.5 |
+| 4 | if (time left on Arcane Blast < cast time of Arcane Blast or stacks of Arcane Blast on you < 2): cast Arcane Blast | 8.0 |
+| 5 | if Arcane Wrath is ready: cast Presence of Mind | 0.5 |
+| 6 | if mana % < 5% and time left in the fight > 50s: cast Evocation | 0.2 |
+| 7 | if time left in the fight ≥ 3s: cast Frostbolt | 13.1 |
+| 8 | if (Clearcasting is up or mana % ≥ 10%): cast Fire Blast | 0.1 |
+| 9 | cast Arcane Blast | 8.0 |
+| 10 | cast Robe of the Archmage | as ready |
 
-Lines of the simulator's rotation these builds never cast: cast Ice Barrier (needs the Ice Barrier talent); cast Ice Lance (needs the Ice Lance talent); cast Evocation (its condition never held in these fights).
+Lines of the simulator's rotation these builds never cast: cast Ice Barrier (needs the Ice Barrier talent); cast Ice Lance (needs the Ice Lance talent).
 
 Damage by ability:
 
 | Ability | [`frost-arcane-power-raid`](frost-arcane-power-raid.md) |
 |---|---|
-| Frostbolt | 49% |
-| Arcane Missiles | 32% |
-| Arcane Blast | 17% |
+| Frostbolt | 48% |
+| Arcane Missiles | 33% |
+| Arcane Blast | 18% |
 | Demonic Rune | 2% |
 | Fire Blast | 0% |
 

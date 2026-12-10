@@ -48,18 +48,18 @@ The Destruction build the machine-learning talent search found in a full raid (e
 
 ## Rank among our builds and the community simulator's
 
-**1 of 8** for `sb-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 8** for `sb-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`destruction-ml-raid`](destruction-ml-raid.md)** | ours: derived (ML search) | 9/11/31 | 703 | +0.0% | 812 | +0.0% | 0 s |
-| 2 | [`ds-ruin-raid`](ds-ruin-raid.md) | ours: hand draft | 22/11/18 | 673 | -4.3% | 765 | -5.8% | 0 s |
-| 3 | [`opt-sb-raid-raid-dps`](opt-sb-raid-raid-dps.md) | ours: optimizer | 22/11/18 | 673 | -4.3% | 767 | -5.5% | 0 s |
-| 4 | *SM/Ruin* | community simulator | - | 660 | -6.1% | 746 | -8.2% | 0 s |
-| 5 | *Destro* | community simulator | - | 648 | -7.8% | 726 | -10.6% | 0 s |
-| 6 | *Aff (Wrack)* | community simulator | - | 614 | -12.7% | 676 | -16.8% | 0 s |
-| 7 | *Demo (Shadow Brand)* | community simulator | - | 572 | -18.6% | 665 | -18.2% | 0 s |
-| 8 | *Demo (Fire Brand)* | community simulator | - | 558 | -20.6% | 636 | -21.7% | 0 s |
+| 1 | **[`destruction-ml-raid`](destruction-ml-raid.md)** | ours: derived (ML search) | 9/11/31 | 716 | +0.0% | 812 | +0.0% | 0 s |
+| 2 | [`ds-ruin-raid`](ds-ruin-raid.md) | ours: hand draft | 22/11/18 | 686 | -4.2% | 765 | -5.8% | 0 s |
+| 3 | [`opt-sb-raid-raid-dps`](opt-sb-raid-raid-dps.md) | ours: optimizer | 22/11/18 | 686 | -4.2% | 767 | -5.5% | 0 s |
+| 4 | *SM/Ruin* | community simulator | - | 674 | -5.9% | 746 | -8.2% | 0 s |
+| 5 | *Destro* | community simulator | - | 661 | -7.7% | 726 | -10.6% | 0 s |
+| 6 | *Aff (Wrack)* | community simulator | - | 627 | -12.5% | 676 | -16.8% | 0 s |
+| 7 | *Demo (Shadow Brand)* | community simulator | - | 593 | -17.2% | 665 | -18.2% | 0 s |
+| 8 | *Demo (Fire Brand)* | community simulator | - | 578 | -19.3% | 636 | -21.7% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -93,11 +93,11 @@ Before the pull: at -5s: cast Amplify Curse; at -1.5s: cast Life Tap.
 | 5 | if time left in the fight ≤ 3.5: cast Searing Pain | 0.4 |
 | 6 | if mana % < 10%: cast Life Tap | 6.2 |
 | 7 | if time left on Bane of Agony ≤ cast time of Bane of Agony: cast Bane of Agony | 2.7 |
-| 8 | if time left on Corruption ≤ cast time of Corruption: cast Corruption | 3.3 |
+| 8 | if time left on Corruption ≤ cast time of Corruption: cast Corruption | 3.4 |
 | 9 | if time left on Immolate ≤ cast time of Immolate and time left in the fight ≥ 20s: cast Immolate | 3.4 |
 | 10 | cast Conflagrate | 3.9 |
 | 11 | if mana % ≥ 25%: cast Talisman of Ephemeral Power | as ready |
-| 12 | cast Shadow Bolt | 12.4 |
+| 12 | cast Shadow Bolt | 12.3 |
 
 Lines of the simulator's rotation these builds never cast: cast Shadowburn (needs the Shadowburn talent); cast Amplify Curse (needs the Amplify Curse talent); cast Eureka! (its condition never held in these fights).
 

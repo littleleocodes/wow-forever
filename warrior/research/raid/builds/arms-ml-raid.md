@@ -52,14 +52,14 @@ The Arms build the machine-learning talent search found in a full raid (every ra
 
 ## Rank among our builds and the community simulator's
 
-**3 of 4** for `arms-battle-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**3 of 4** for `arms-battle-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *Arms* | community simulator | - | 404 | +0.0% | 871 | +0.0% | 0 s |
-| 2 | [`arms-battle-raid`](arms-battle-raid.md) | ours: hand draft | 32/19/0 | 401 | -0.7% | 869 | -0.2% | 0 s |
-| 3 | **[`arms-ml-raid`](arms-ml-raid.md)** | ours: derived (ML search) | 33/13/5 | 396 | -1.9% | 861 | -1.1% | 0 s |
-| 4 | [`arms-community-parse`](arms-community-parse.md) | ours: derived (simulator search) | 37/14/0 | 393 | -2.7% | 858 | -1.4% | 0 s |
+| 1 | *Arms* | community simulator | - | 406 | +0.0% | 871 | +0.0% | 0 s |
+| 2 | [`arms-battle-raid`](arms-battle-raid.md) | ours: hand draft | 32/19/0 | 401 | -1.2% | 869 | -0.2% | 0 s |
+| 3 | **[`arms-ml-raid`](arms-ml-raid.md)** | ours: derived (ML search) | 33/13/5 | 397 | -2.3% | 861 | -1.1% | 0 s |
+| 4 | [`arms-community-parse`](arms-community-parse.md) | ours: derived (simulator search) | 37/14/0 | 392 | -3.4% | 858 | -1.4% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -99,9 +99,9 @@ Before the pull: at -1s: cast Battle Stance.
 
 | # | Priority (the first line whose condition holds is cast) | [`arms-ml-raid`](arms-ml-raid.md) casts/min |
 |---|---|---|
-| 1 | if not Battle Stance is up: cast Battle Stance | 26.3 |
+| 1 | if not Battle Stance is up: cast Battle Stance | 26.4 |
 | 2 | cast Overpower | 4.2 |
-| 3 | if execute phase (E20): cast Execute | 3.5 |
+| 3 | if execute phase (E20): cast Execute | 3.6 |
 | 4 | cast Goblin Sapper Charge | as ready |
 | 5 | cast Dense Dynamite | as ready |
 | 6 | if (time left in the fight ≤ 20s or time left in the fight ≥ 140s): cast Potion | as ready |
@@ -109,17 +109,17 @@ Before the pull: at -1s: cast Battle Stance.
 | 8 | if (time left in the fight ≤ 30s or time left in the fight ≥ 130s): cast Slayer's Crest | as ready |
 | 9 | if (time left in the fight ≤ 30s or time left in the fight ≥ 130s): cast Slayer's Crest | as ready |
 | 10 | if time left in the fight ≤ 36.75s: use every other cooldown when ready | as ready |
-| 11 | if rage < 90: cast Bloodrage | 1.0 |
+| 11 | if rage < 90: cast Bloodrage | 1.2 |
 | 12 | if number of targets > 1: cast Whirlwind | 0.9 |
-| 13 | cast Mortal Strike | 2.8 |
+| 13 | cast Mortal Strike | 2.7 |
 | 14 | if not Rend is on the target: cast Rend | 2.5 |
 | 15 | cast Slam | 3.5 |
 | 16 | if not Battle Shout is up: cast Battle Shout | 0.3 |
-| 17 | if stacks of Sunder Armor on the target < 5 and not (Expose Armor is on the target or Expose Armor is on the target): cast Sunder Armor | 5.7 |
+| 17 | if stacks of Sunder Armor on the target < 5 and not (Expose Armor is on the target or Expose Armor is on the target): cast Sunder Armor | 5.8 |
 | 18 | if not Berserker Stance is up: cast Berserker Stance | 26.2 |
 | 19 | cast Spearing Strike | 1.2 |
 | 20 | if time until Bloodthirst is ready > 1.5s: cast Whirlwind | 0.9 |
-| 21 | cast Sunder Armor | 5.7 |
+| 21 | cast Sunder Armor | 5.8 |
 
 Lines of the simulator's rotation these builds never cast: cast Death Wish (needs the Death Wish talent); cast Blood Fury, cast Cleave, cast Hamstring (its condition never held in these fights); cast Bloodthirst (needs the Bloodthirst talent).
 
@@ -127,7 +127,7 @@ Damage by ability:
 
 | Ability | [`arms-ml-raid`](arms-ml-raid.md) |
 |---|---|
-| Auto Attack | 36% |
+| Auto Attack | 35% |
 | Overpower | 15% |
 | Execute | 14% |
 | Slam | 9% |
@@ -136,6 +136,7 @@ Damage by ability:
 | Rend | 6% |
 | Whirlwind | 2% |
 | Spearing Strike | 2% |
+| Dragonbreath Chili | 0% |
 
 ## Notes
 

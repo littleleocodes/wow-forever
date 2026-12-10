@@ -70,14 +70,14 @@ Deep Arms played in Battle Stance (2026-09-29): Rend kept up so Bloodthrill open
 
 ## Rank among our builds and the community simulator's
 
-**2 of 4** for `arms-battle-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**2 of 4** for `arms-battle-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *Arms* | community simulator | - | 404 | +0.0% | 871 | +0.0% | 0 s |
-| 2 | **[`arms-battle-raid`](arms-battle-raid.md)** | ours: hand draft | 32/19/0 | 401 | -0.7% | 869 | -0.2% | 0 s |
-| 3 | [`arms-ml-raid`](arms-ml-raid.md) | ours: derived (ML search) | 33/13/5 | 396 | -1.9% | 861 | -1.1% | 0 s |
-| 4 | [`arms-community-parse`](arms-community-parse.md) | ours: derived (simulator search) | 37/14/0 | 393 | -2.7% | 858 | -1.4% | 0 s |
+| 1 | *Arms* | community simulator | - | 406 | +0.0% | 871 | +0.0% | 0 s |
+| 2 | **[`arms-battle-raid`](arms-battle-raid.md)** | ours: hand draft | 32/19/0 | 401 | -1.2% | 869 | -0.2% | 0 s |
+| 3 | [`arms-ml-raid`](arms-ml-raid.md) | ours: derived (ML search) | 33/13/5 | 397 | -2.3% | 861 | -1.1% | 0 s |
+| 4 | [`arms-community-parse`](arms-community-parse.md) | ours: derived (simulator search) | 37/14/0 | 392 | -3.4% | 858 | -1.4% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -117,9 +117,9 @@ Before the pull: at -1s: cast Battle Stance.
 
 | # | Priority (the first line whose condition holds is cast) | [`arms-battle-raid`](arms-battle-raid.md) casts/min |
 |---|---|---|
-| 1 | if not Battle Stance is up: cast Battle Stance | 26.3 |
+| 1 | if not Battle Stance is up: cast Battle Stance | 26.4 |
 | 2 | cast Overpower | 4.2 |
-| 3 | if execute phase (E20): cast Execute | 3.7 |
+| 3 | if execute phase (E20): cast Execute | 3.9 |
 | 4 | cast Goblin Sapper Charge | as ready |
 | 5 | cast Dense Dynamite | as ready |
 | 6 | if (time left in the fight ≤ 20s or time left in the fight ≥ 140s): cast Potion | as ready |
@@ -127,7 +127,7 @@ Before the pull: at -1s: cast Battle Stance.
 | 8 | if (time left in the fight ≤ 30s or time left in the fight ≥ 130s): cast Slayer's Crest | as ready |
 | 9 | if (time left in the fight ≤ 30s or time left in the fight ≥ 130s): cast Slayer's Crest | as ready |
 | 10 | if time left in the fight ≤ 36.75s: use every other cooldown when ready | as ready |
-| 11 | if rage < 90: cast Bloodrage | 1.0 |
+| 11 | if rage < 90: cast Bloodrage | 1.1 |
 | 12 | if number of targets > 1: cast Whirlwind | 0.8 |
 | 13 | cast Mortal Strike | 2.8 |
 | 14 | if not Rend is on the target: cast Rend | 2.4 |
@@ -146,7 +146,7 @@ Damage by ability:
 | Ability | [`arms-battle-raid`](arms-battle-raid.md) |
 |---|---|
 | Auto Attack | 35% |
-| Execute | 15% |
+| Execute | 16% |
 | Overpower | 15% |
 | Slam | 9% |
 | Mortal Strike | 8% |
@@ -154,6 +154,7 @@ Damage by ability:
 | Rend | 6% |
 | Spearing Strike | 2% |
 | Whirlwind | 2% |
+| Dragonbreath Chili | 0% |
 
 ## Notes
 

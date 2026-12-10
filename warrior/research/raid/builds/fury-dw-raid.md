@@ -71,17 +71,17 @@ Allocation adopted on 2026-09-26 from `opt-fury-dw-raid-raid-dps`, the best buil
 
 ## Rank among our builds and the community simulator's
 
-**5 of 7** for `fury-dw-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**5 of 7** for `fury-dw-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`fury-dual-wield-open-raid`](fury-dual-wield-open-raid.md) | ours: derived (open search) | 17/32/2 | 497 | +0.0% | 979 | +0.0% | 0 s |
-| 2 | [`opt-fury-dw-raid-raid-dps`](opt-fury-dw-raid-raid-dps.md) | ours: optimizer | 17/34/0 | 494 | -0.6% | 956 | -2.4% | 0 s |
-| 3 | *Fury* | community simulator | - | 494 | -0.6% | 978 | -0.1% | 0 s |
-| 4 | *Fury Dragonkin/Giant* | community simulator | - | 494 | -0.6% | 978 | -0.1% | 0 s |
-| 5 | **[`fury-dw-raid`](fury-dw-raid.md)** | ours: hand draft | 13/36/2 | 469 | -5.7% | 911 | -6.9% | 0 s |
-| 6 | *Fury 2H* | community simulator | - | 427 | -14.0% | 892 | -8.9% | 0 s |
-| 7 | *Arms* | community simulator | - | 352 | -29.3% | 672 | -31.3% | 0 s |
+| 1 | [`fury-dual-wield-open-raid`](fury-dual-wield-open-raid.md) | ours: derived (open search) | 17/32/2 | 489 | +0.0% | 979 | +0.0% | 0 s |
+| 2 | [`opt-fury-dw-raid-raid-dps`](opt-fury-dw-raid-raid-dps.md) | ours: optimizer | 17/34/0 | 486 | -0.6% | 956 | -2.4% | 0 s |
+| 3 | *Fury* | community simulator | - | 486 | -0.6% | 978 | -0.1% | 0 s |
+| 4 | *Fury Dragonkin/Giant* | community simulator | - | 486 | -0.6% | 978 | -0.1% | 0 s |
+| 5 | **[`fury-dw-raid`](fury-dw-raid.md)** | ours: hand draft | 13/36/2 | 461 | -5.6% | 911 | -6.9% | 0 s |
+| 6 | *Fury 2H* | community simulator | - | 422 | -13.7% | 892 | -8.9% | 0 s |
+| 7 | *Arms* | community simulator | - | 346 | -29.3% | 672 | -31.3% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -146,10 +146,10 @@ Allocation adopted on 2026-09-26 from `opt-fury-dw-raid-raid-dps`, the best buil
 | 9 | if (time left in the fight ≤ 30s or time left in the fight ≥ 130s): cast Slayer's Crest | as ready |
 | 10 | if (time left in the fight ≤ 30s or time left in the fight ≥ 130s): cast Slayer's Crest | as ready |
 | 11 | if (time left in the fight ≤ 33.75s or time left in the fight ≥ 70s): use every other cooldown when ready | as ready |
-| 12 | cast Whirlwind | 5.3 |
-| 13 | if time until Bloodthirst is ready > 1.5s: cast Whirlwind | 5.3 |
-| 14 | if not Battle Shout is up: cast Battle Shout | 0.3 |
-| 15 | if stacks of Sunder Armor on the target < 5 and not (Expose Armor is on the target or Expose Armor is on the target): cast Sunder Armor | 6.6 |
+| 12 | cast Whirlwind | 5.2 |
+| 13 | if time until Bloodthirst is ready > 1.5s: cast Whirlwind | 5.2 |
+| 14 | if not Battle Shout is up: cast Battle Shout | 0.4 |
+| 15 | if stacks of Sunder Armor on the target < 5 and not (Expose Armor is on the target or Expose Armor is on the target): cast Sunder Armor | 6.4 |
 
 Lines of the simulator's rotation these builds never cast: cast Recklessness (a switch this rotation keeps off); cast Blood Fury, cast Heroic Strike, cast Cleave, cast Berserker Stance (its condition never held in these fights); cast Mortal Strike (needs the Mortal Strike talent); cast Spearing Strike (needs the Spearing Strike talent).
 
@@ -162,6 +162,7 @@ Damage by ability:
 | Bloodthirst | 15% |
 | Whirlwind | 13% |
 | Deep Wound | 4% |
+| Dragonbreath Chili | 1% |
 
 ## Notes
 

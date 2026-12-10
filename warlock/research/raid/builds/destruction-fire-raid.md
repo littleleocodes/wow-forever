@@ -68,18 +68,18 @@ Allocation adopted on 2026-09-28 from `opt-fire-destro-raid-raid-dps`, the best 
 
 ## Rank among our builds and the community simulator's
 
-**3 of 8** for `fire-destro-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**3 of 8** for `fire-destro-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`shadow-bolt-hybrid-fire-open-raid`](shadow-bolt-hybrid-fire-open-raid.md) | ours: derived (open search) | 9/11/31 | 689 | +0.0% | 790 | +0.0% | 1 s |
-| 2 | [`opt-fire-destro-raid-raid-dps`](opt-fire-destro-raid-raid-dps.md) | ours: optimizer | 20/11/20 | 649 | -5.8% | 743 | -6.0% | 1 s |
-| 3 | **[`destruction-fire-raid`](destruction-fire-raid.md)** | ours: hand draft | 22/11/18 | 645 | -6.4% | 727 | -8.0% | 1 s |
-| 4 | *SM/Ruin* | community simulator | - | 637 | -7.6% | 722 | -8.7% | 1 s |
-| 5 | *Destro* | community simulator | - | 629 | -8.8% | 735 | -6.9% | 1 s |
-| 6 | *Aff (Wrack)* | community simulator | - | 589 | -14.5% | 653 | -17.3% | 1 s |
-| 7 | *Demo (Shadow Brand)* | community simulator | - | 560 | -18.7% | 644 | -18.5% | 1 s |
-| 8 | *Demo (Fire Brand)* | community simulator | - | 547 | -20.6% | 618 | -21.8% | 1 s |
+| 1 | [`shadow-bolt-hybrid-fire-open-raid`](shadow-bolt-hybrid-fire-open-raid.md) | ours: derived (open search) | 9/11/31 | 725 | +0.0% | 790 | +0.0% | 1 s |
+| 2 | [`opt-fire-destro-raid-raid-dps`](opt-fire-destro-raid-raid-dps.md) | ours: optimizer | 20/11/20 | 685 | -5.5% | 743 | -6.0% | 1 s |
+| 3 | **[`destruction-fire-raid`](destruction-fire-raid.md)** | ours: hand draft | 22/11/18 | 680 | -6.1% | 727 | -8.0% | 1 s |
+| 4 | *SM/Ruin* | community simulator | - | 670 | -7.5% | 722 | -8.7% | 1 s |
+| 5 | *Destro* | community simulator | - | 657 | -9.3% | 735 | -6.9% | 1 s |
+| 6 | *Aff (Wrack)* | community simulator | - | 620 | -14.5% | 653 | -17.3% | 1 s |
+| 7 | *Demo (Shadow Brand)* | community simulator | - | 601 | -17.1% | 644 | -18.5% | 1 s |
+| 8 | *Demo (Fire Brand)* | community simulator | - | 585 | -19.2% | 618 | -21.8% | 1 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -118,15 +118,15 @@ Before the pull: at -1.5s: cast Life Tap.
 
 | # | Priority (the first line whose condition holds is cast) | [`destruction-fire-raid`](destruction-fire-raid.md) casts/min |
 |---|---|---|
-| 1 | if time left on Corruption ≤ cast time of Corruption and time left in the fight ≥ 20s: cast Corruption | 3.3 |
+| 1 | if time left on Corruption ≤ cast time of Corruption and time left in the fight ≥ 20s: cast Corruption | 3.2 |
 | 2 | if time left in the fight ≥ 15s and mana % ≤ 60%: cast Demonic Rune | as ready |
 | 3 | use every other cooldown when ready | as ready |
-| 4 | if time left in the fight ≤ 1.125: cast Shadowburn | 0.1 |
-| 5 | if time left in the fight ≤ 3.5: cast Searing Pain | 0.3 |
+| 4 | if time left in the fight ≤ 1.125: cast Shadowburn | 0.2 |
+| 5 | if time left in the fight ≤ 3.5: cast Searing Pain | 0.4 |
 | 6 | if time left on Bane of Agony ≤ cast time of Bane of Agony and time left in the fight ≥ 10s: cast Bane of Agony | 2.6 |
 | 7 | if mana % < 10%: cast Life Tap | 6.7 |
 | 8 | if not Curse of the Elements is on the target: cast Curse of the Elements | 0.4 |
-| 9 | if time left on Immolate ≤ cast time of Immolate and time left in the fight ≥ 20s: cast Immolate | 3.5 |
+| 9 | if time left on Immolate ≤ cast time of Immolate and time left in the fight ≥ 20s: cast Immolate | 3.4 |
 | 10 | if mana % ≥ 25%: cast Talisman of Ephemeral Power | as ready |
 | 11 | cast Shadow Bolt | 14.5 |
 
@@ -136,12 +136,12 @@ Damage by ability:
 
 | Ability | [`destruction-fire-raid`](destruction-fire-raid.md) |
 |---|---|
-| Shadow Bolt | 52% |
-| Bane of Agony | 17% |
+| Shadow Bolt | 53% |
+| Bane of Agony | 18% |
 | Corruption | 17% |
 | Immolate | 11% |
 | Demonic Rune | 2% |
-| Searing Pain | 0% |
+| Searing Pain | 1% |
 | Shadowburn | 0% |
 
 ## Notes

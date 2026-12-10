@@ -67,16 +67,16 @@ Allocation adopted on 2026-09-26 from `opt-feral-cat-dps-raid-dps`, the best bui
 
 ## Rank among our builds and the community simulator's
 
-**6 of 6** for `feral-cat-dps` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**6 of 6** for `feral-cat-dps` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *Cat* | community simulator | - | 557 | +0.0% | 921 | -1.2% | 24 s |
-| 2 | [`feral-combat-shifting-power-raid`](feral-combat-shifting-power-raid.md) | ours: derived (simulator preset) | 9/33/9 | 553 | -0.6% | 916 | -1.8% | 23 s |
-| 3 | [`feral-combat-open-raid`](feral-combat-open-raid.md) | ours: derived (open search) | 9/32/10 | 546 | -1.8% | 932 | +0.0% | 24 s |
-| 4 | *Hybrid* | community simulator | - | 512 | -8.0% | 862 | -7.5% | 26 s |
-| 5 | [`opt-feral-cat-dps-raid-dps`](opt-feral-cat-dps-raid-dps.md) | ours: optimizer | 9/30/12 | 475 | -14.6% | 770 | -17.4% | 0 s |
-| 6 | **[`feral-cat-dps`](feral-cat-dps.md)** | ours: hand draft | 9/32/10 | 466 | -16.2% | 756 | -18.9% | 0 s |
+| 1 | *Cat* | community simulator | - | 552 | +0.0% | 921 | -1.2% | 65 s |
+| 2 | [`feral-combat-shifting-power-raid`](feral-combat-shifting-power-raid.md) | ours: derived (simulator preset) | 9/33/9 | 548 | -0.6% | 916 | -1.8% | 65 s |
+| 3 | [`feral-combat-open-raid`](feral-combat-open-raid.md) | ours: derived (open search) | 9/32/10 | 540 | -2.1% | 932 | +0.0% | 65 s |
+| 4 | *Hybrid* | community simulator | - | 506 | -8.2% | 862 | -7.5% | 64 s |
+| 5 | [`opt-feral-cat-dps-raid-dps`](opt-feral-cat-dps-raid-dps.md) | ours: optimizer | 9/30/12 | 486 | -11.8% | 770 | -17.4% | 0 s |
+| 6 | **[`feral-cat-dps`](feral-cat-dps.md)** | ours: hand draft | 9/32/10 | 475 | -13.8% | 756 | -18.9% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -93,20 +93,20 @@ Before the pull: at -33s: if Manual Crowd Pummeler is known: swap to the Swap1 i
 | 4 | if unitDistance > 5: move to 5 yd | as ready |
 | 5 | if unitDistance > 5: wait until not (unitDistance > 5) | as ready |
 | 6 | if Manual Crowd Pummeler is known and “Ready to activate MCP”: cast Manual Crowd Pummeler | as ready |
-| 7 | if “Final-global Bite”: cast Ferocious Bite | 0.3 |
+| 7 | if “Final-global Bite”: cast Ferocious Bite | 0.2 |
 | 8 | use every other cooldown when ready | as ready |
 | 9 | if “Mana potion fits and is needed”: cast ResourcePotion on self | as ready |
-| 10 | if “Midfight Bite is worthwhile”: cast Ferocious Bite | 0.3 |
-| 11 | if “Bleed-immune Bite is ready”: cast Ferocious Bite | 0.3 |
+| 10 | if “Midfight Bite is worthwhile”: cast Ferocious Bite | 0.2 |
+| 11 | if “Bleed-immune Bite is ready”: cast Ferocious Bite | 0.2 |
 | 12 | if “Tea is selected and energy is low”: cast Thistle Tea | as ready |
 | 13 | if “Demonic Rune can restore mana after Tea”: cast Demonic Rune | as ready |
 | 14 | if “Dark Rune can restore mana after Tea”: cast Dark Rune | as ready |
 | 15 | if OffensivePotion is known and Cat Form is up: cast OffensivePotion | as ready |
-| 16 | if “Fight-end Bite is worthwhile”: cast Ferocious Bite | 0.3 |
-| 17 | if Cat Form is up and Clearcasting is up: cast Shred | 9.2 |
-| 18 | if Cat Form is up and “Rip due”: cast Rip | 4.5 |
-| 19 | if Cat Form is up and “Rake due”: cast Rake | 6.2 |
-| 20 | if Cat Form is up and Shredding Attacks is taken and energy ≥ current cost and “Paid builder fits the energy pool”: cast Shred | 9.2 |
+| 16 | if “Fight-end Bite is worthwhile”: cast Ferocious Bite | 0.2 |
+| 17 | if Cat Form is up and Clearcasting is up: cast Shred | 10.5 |
+| 18 | if Cat Form is up and “Rip due”: cast Rip | 4.4 |
+| 19 | if Cat Form is up and “Rake due”: cast Rake | 5.7 |
+| 20 | if Cat Form is up and Shredding Attacks is taken and energy ≥ current cost and “Paid builder fits the energy pool”: cast Shred | 10.5 |
 
 Lines of the simulator's rotation these builds never cast: cast Ravage, cast Cat Form, cast Elune's Light, cast Claw, cast Innervate (its condition never held in these fights); cast Shifting Power (needs the Shifting Power talent).
 
@@ -114,12 +114,12 @@ Damage by ability:
 
 | Ability | [`feral-cat-dps`](feral-cat-dps.md) |
 |---|---|
-| Rip | 36% |
-| Auto Attack | 24% |
-| Rake | 22% |
-| Shred | 16% |
-| Goblin Sapper Charge | 1% |
+| Rip | 35% |
+| Auto Attack | 25% |
+| Rake | 20% |
+| Shred | 19% |
 | Ferocious Bite | 1% |
+| Dragonbreath Chili | 1% |
 | Item and consumable procs | 0% |
 
 ## Notes

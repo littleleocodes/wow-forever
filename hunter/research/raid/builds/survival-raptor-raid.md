@@ -57,14 +57,14 @@ The official wowsims/forever simulator's own melee Survival build (SV Melee, 16/
 
 ## Rank among our builds and the community simulator's
 
-**2 of 4** for `survival-pet-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**2 of 4** for `survival-pet-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`melee-survival-raid`](melee-survival-raid.md) | ours: hand draft | 5/11/35 | 427 | +0.0% | 812 | -9.2% | 0 s |
-| 2 | **[`survival-raptor-raid`](survival-raptor-raid.md)** | ours: derived (simulator preset) | 16/4/31 | 360 | -15.7% | 890 | -0.5% | 107 s |
-| 3 | [`beast-survival-sv-melee-preset-raid`](beast-survival-sv-melee-preset-raid.md) | ours: derived (simulator preset) | 16/10/25 | 359 | -15.9% | - | - | 107 s |
-| 4 | *SV Melee* | community simulator | - | 359 | -15.9% | 894 | +0.0% | 107 s |
+| 1 | [`melee-survival-raid`](melee-survival-raid.md) | ours: hand draft | 5/11/35 | 444 | +0.0% | 812 | -9.2% | 0 s |
+| 2 | **[`survival-raptor-raid`](survival-raptor-raid.md)** | ours: derived (simulator preset) | 16/4/31 | 369 | -16.9% | 890 | -0.5% | 106 s |
+| 3 | [`beast-survival-sv-melee-preset-raid`](beast-survival-sv-melee-preset-raid.md) | ours: derived (simulator preset) | 16/10/25 | 367 | -17.2% | - | - | 106 s |
+| 4 | *SV Melee* | community simulator | - | 367 | -17.2% | 894 | +0.0% | 106 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -77,20 +77,20 @@ Before the pull: at -24s: cast Track Beasts; at -24s: cast Track Demons; at -24s
 |---|---|---|
 | 1 | if time into the fight ≥ 5s: use every other cooldown when ready | as ready |
 | 2 | if number of targets ≥ 5: channel Volley | as ready |
-| 3 | cast Raptor Strike | 3.3 |
+| 3 | cast Raptor Strike | 3.4 |
 | 4 | if not Hunter's Mark is on the target: cast Hunter's Mark | 0.7 |
 | 5 | if Strider Kick is up and not Serpent Sting is on the target and mana % > 30%: move to “Shoot spot” yd | as ready |
-| 6 | if unitDistance > “Melee range” and not Serpent Sting is on the target: cast Serpent Sting | 0.9 |
-| 7 | if unitDistance > “Melee range” and mana % > 50%: keep Serpent Sting on up to 3 targets (refresh under 0ms) | 0.9 |
-| 8 | if unitDistance > “Melee range”: cast Arcane Shot | 0.4 |
-| 9 | if unitDistance > “Melee range”: cast Multi-Shot | 0.4 |
+| 6 | if unitDistance > “Melee range” and not Serpent Sting is on the target: cast Serpent Sting | 1.0 |
+| 7 | if unitDistance > “Melee range” and mana % > 50%: keep Serpent Sting on up to 3 targets (refresh under 0ms) | 1.0 |
+| 8 | if unitDistance > “Melee range”: cast Arcane Shot | 0.3 |
+| 9 | if unitDistance > “Melee range”: cast Multi-Shot | 0.3 |
 | 10 | if unitDistance > “Melee range” and not (Arcane Shot is in range and (“Windup close” or “Just shot”)): move to “Melee range” yd | as ready |
 | 11 | if unitDistance > “Melee range”: wait inputDelay | as ready |
-| 12 | cast Immolation Trap | 1.4 |
+| 12 | cast Immolation Trap | 1.5 |
 | 13 | cast Mongoose Bite | 4.6 |
-| 14 | cast Strider Kick | 2.4 |
+| 14 | cast Strider Kick | 2.5 |
 | 15 | if “Use Summon Hawk”: cast Summon Hawk | 3.0 |
-| 16 | cast Wing Clip | 5.9 |
+| 16 | cast Wing Clip | 6.1 |
 
 Lines of the simulator's rotation these builds never cast: cast Explosive Trap (its condition never held in these fights).
 
@@ -98,16 +98,16 @@ Damage by ability:
 
 | Ability | [`survival-raptor-raid`](survival-raptor-raid.md) |
 |---|---|
-| Auto Attack | 36% |
-| Pet: Auto Attack | 23% |
+| Auto Attack | 35% |
+| Pet: Auto Attack | 24% |
 | Immolation Trap | 7% |
 | Pet: Claw | 6% |
 | Mongoose Bite | 6% |
-| Serpent Sting | 4% |
+| Serpent Sting | 5% |
 | Raptor Strike | 4% |
 | Demonic Rune | 3% |
 | Strider Kick | 3% |
-| Summon Hawk | 2% |
+| Auto Shot | 2% |
 
 ## Notes
 

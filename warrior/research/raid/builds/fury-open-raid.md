@@ -63,17 +63,17 @@ The Fury raid build the open talent search found on 2026-11-08: every legal 51-p
 
 ## Rank among our builds and the community simulator's
 
-**1 of 7** for `arms-2h-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**2 of 7** for `arms-2h-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`fury-open-raid`](fury-open-raid.md)** | ours: derived (open search) | 20/31/0 | 396 | +0.0% | 913 | +0.0% | 0 s |
-| 2 | *Fury 2H* | community simulator | - | 396 | +0.0% | 913 | +0.0% | 0 s |
-| 3 | [`opt-arms-2h-raid-raid-dps`](opt-arms-2h-raid-raid-dps.md) | ours: optimizer | 20/31/0 | 396 | -0.0% | 904 | -1.0% | 0 s |
-| 4 | [`arms-2h-raid`](arms-2h-raid.md) | ours: hand draft | 19/31/1 | 384 | -3.1% | 891 | -2.4% | 0 s |
-| 5 | *Fury* | community simulator | - | 375 | -5.3% | 866 | -5.2% | 0 s |
-| 6 | *Fury Dragonkin/Giant* | community simulator | - | 375 | -5.3% | 866 | -5.2% | 0 s |
-| 7 | *Arms* | community simulator | - | 329 | -16.9% | 752 | -17.6% | 0 s |
+| 1 | [`opt-arms-2h-raid-raid-dps`](opt-arms-2h-raid-raid-dps.md) | ours: optimizer | 20/31/0 | 388 | +0.0% | 904 | -1.0% | 0 s |
+| 2 | **[`fury-open-raid`](fury-open-raid.md)** | ours: derived (open search) | 20/31/0 | 388 | -0.0% | 913 | +0.0% | 0 s |
+| 3 | *Fury 2H* | community simulator | - | 388 | -0.0% | 913 | +0.0% | 0 s |
+| 4 | [`arms-2h-raid`](arms-2h-raid.md) | ours: hand draft | 19/31/1 | 376 | -3.0% | 891 | -2.4% | 0 s |
+| 5 | *Fury* | community simulator | - | 367 | -5.3% | 866 | -5.2% | 0 s |
+| 6 | *Fury Dragonkin/Giant* | community simulator | - | 367 | -5.3% | 866 | -5.2% | 0 s |
+| 7 | *Arms* | community simulator | - | 324 | -16.5% | 752 | -17.6% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -117,24 +117,24 @@ The Fury raid build the open talent search found on 2026-11-08: every legal 51-p
 
 | # | Priority (the first line whose condition holds is cast) | [`fury-open-raid`](fury-open-raid.md) casts/min |
 |---|---|---|
-| 1 | cast Berserker Rage | 2.0 |
-| 2 | if not Battle Shout is up: cast Battle Shout | 0.3 |
-| 3 | if execute phase (E20): cast Execute | 5.1 |
+| 1 | cast Berserker Rage | 2.2 |
+| 2 | if not Battle Shout is up: cast Battle Shout | 0.5 |
+| 3 | if execute phase (E20): cast Execute | 4.9 |
 | 4 | cast Goblin Sapper Charge | as ready |
 | 5 | cast Dense Dynamite | as ready |
 | 6 | if (time left in the fight ≤ 30s or time left in the fight ≥ 211.5s): cast Death Wish | 0.3 |
 | 7 | if (time left in the fight ≤ 20s or time left in the fight ≥ 140s): cast Potion | as ready |
 | 8 | if (time left in the fight ≤ 30s or time left in the fight ≥ 130s): cast Earthstrike | as ready |
 | 9 | if (time left in the fight ≤ 30s or time left in the fight ≥ 130s): cast Slayer's Crest | as ready |
-| 10 | if stacks of Sunder Armor on the target < 4 and not Expose Armor is on the target and not (Expose Armor is on the target or Expose Armor is on the target): cast Sunder Armor | 7.2 |
+| 10 | if stacks of Sunder Armor on the target < 4 and not Expose Armor is on the target and not (Expose Armor is on the target or Expose Armor is on the target): cast Sunder Armor | 7.1 |
 | 11 | if (time left in the fight ≤ 30s or time left in the fight ≥ 130s): cast Slayer's Crest | as ready |
 | 12 | if (time left in the fight ≤ 25.5s or time left in the fight ≥ 70s): use every other cooldown when ready | as ready |
 | 13 | cast Whirlwind | 4.8 |
-| 14 | cast Bloodthirst | 5.4 |
+| 14 | cast Bloodthirst | 5.3 |
 | 15 | cast Death Wish | 0.3 |
 | 16 | cast Whirlwind | 4.8 |
-| 17 | if time until Bloodthirst is ready > 1.5s and time until Whirlwind is ready > 1.5s and rage > 80: cast Hamstring | 1.1 |
-| 18 | if stacks of Sunder Armor on the target < 5 and not (Expose Armor is on the target or Expose Armor is on the target): cast Sunder Armor | 7.2 |
+| 17 | if time until Bloodthirst is ready > 1.5s and time until Whirlwind is ready > 1.5s and rage > 80: cast Hamstring | 0.9 |
+| 18 | if stacks of Sunder Armor on the target < 5 and not (Expose Armor is on the target or Expose Armor is on the target): cast Sunder Armor | 7.1 |
 
 Lines of the simulator's rotation these builds never cast: cast Blood Fury, cast Cleave, cast Berserker Stance (its condition never held in these fights); cast Mortal Strike (needs the Mortal Strike talent); cast Spearing Strike (needs the Spearing Strike talent).
 
@@ -143,10 +143,11 @@ Damage by ability:
 | Ability | [`fury-open-raid`](fury-open-raid.md) |
 |---|---|
 | Auto Attack | 44% |
-| Execute | 17% |
-| Bloodthirst | 16% |
 | Whirlwind | 16% |
+| Execute | 16% |
+| Bloodthirst | 16% |
 | Deep Wound | 7% |
+| Dragonbreath Chili | 0% |
 | Hamstring | 0% |
 
 ## Notes

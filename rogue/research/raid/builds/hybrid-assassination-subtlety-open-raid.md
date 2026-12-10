@@ -66,14 +66,13 @@ The Assassination/Subtlety hybrid (an Assassination/Subtlety hybrid) raid build 
 
 ## Rank among our builds and the community simulator's
 
-**3 of 4** for `subtlety-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**2 of 3** for `subtlety-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`subtlety-ml-raid`](subtlety-ml-raid.md) | ours: derived (ML search) | 12/8/31 | 486 | +0.0% | 826 | -0.0% | 0 s |
-| 2 | *Subtlety Hemo* | community simulator | - | 486 | +0.0% | 826 | -0.0% | 0 s |
-| 3 | **[`hybrid-assassination-subtlety-open-raid`](hybrid-assassination-subtlety-open-raid.md)** | ours: derived (open search) | 27/2/22 | 469 | -3.6% | 826 | +0.0% | 0 s |
-| 4 | [`subtlety-hemo-raid`](subtlety-hemo-raid.md) | ours: hand draft | 21/0/30 | 377 | -22.4% | 676 | -18.2% | 0 s |
+| 1 | [`subtlety-ml-raid`](subtlety-ml-raid.md) | ours: derived (ML search) | 12/8/31 | 629 | +0.0% | 826 | -0.0% | 0 s |
+| 2 | **[`hybrid-assassination-subtlety-open-raid`](hybrid-assassination-subtlety-open-raid.md)** | ours: derived (open search) | 27/2/22 | 593 | -5.7% | 826 | +0.0% | 0 s |
+| 3 | [`subtlety-hemo-raid`](subtlety-hemo-raid.md) | ours: hand draft | 21/0/30 | 477 | -24.1% | 676 | -18.2% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -125,19 +124,19 @@ Before the pull: at -3: cast Blade Flurry; at -2s: cast Premeditation; at -1s: i
 
 | # | Priority (the first line whose condition holds is cast) | [`hybrid-assassination-subtlety-open-raid`](hybrid-assassination-subtlety-open-raid.md) casts/min |
 |---|---|---|
-| 1 | if (not “Use Ambush Opener” or “Use Vanish for Damage” and not “Use Ambush when Vanishing”) and “Current Points less than 5” and not Garrote is on the target: cast Garrote | 2.3 |
-| 2 | if (“Vanish - Garrote” or “Vanish - Ambush”): cast Vanish | 0.4 |
+| 1 | if (not “Use Ambush Opener” or “Use Vanish for Damage” and not “Use Ambush when Vanishing”) and “Current Points less than 5” and not Garrote is on the target: cast Garrote | 2.4 |
+| 2 | if (“Vanish - Garrote” or “Vanish - Ambush”): cast Vanish | 0.5 |
 | 3 | if not Vanish is ready and not Ghostly Strike is ready and not Premeditation is ready and not Cold Blood is ready and not Blade Flurry is ready and energy ≤ 85: cast Preparation | 0.3 |
 | 4 | if Slice and Dice is up: use every other cooldown when ready | as ready |
 | 5 | if “Gnome Eureka - Should Cast”: strict sequence: wait until energy ≥ 90 | as ready |
-| 6 | if (“Boot Knife Known” and combo points ≤ 3 and energy ≤ 80 or not “Boot Knife Known” and energy ≤ 80): cast Shank | 6.0 |
+| 6 | if (“Boot Knife Known” and combo points ≤ 3 and energy ≤ 80 or not “Boot Knife Known” and energy ≤ 80): cast Shank | 6.2 |
 | 7 | if (not Blade Flurry is known or Blade Flurry is up): cast OffensivePotion | as ready |
 | 8 | if (energy ≤ 15 and not Death Mark is taken or Eureka! is known and energy ≤ 25 and energy ≤ 25 or energy ≤ 25 and Death Mark is on the target) and (combo points < 3 or “Expose - Low Duration” or Eureka! is up): cast Thistle Tea | as ready |
 | 9 | if combo points ≤ 3: cast Premeditation | 1.0 |
 | 10 | if (Blood Splatter is taken or Hemorrhage is taken) and (combo points ≥ 3) and not Rupture is on the target and not “Fight About to End” and not “Expose - Prevent Other Finishers” and not Flawless Execution is taken: cast Rupture | 3.0 |
 | 11 | if “At or Below SnD Clipping Threshold” and “Above SnD Point Threshold” and not “Fight About to End” and not “Expose - Prevent Other Finishers”: cast Slice and Dice | 2.8 |
 | 12 | if (combo points ≥ 5 or combo points ≥ 4 and “Use Backstab” or combo points ≥ 3 and (Mutilate is known or “Fight About to End”)) and not “Expose - Prevent Other Finishers” and not Death Mark is taken and (not Serrated Blades is taken or time left on Rupture ≥ 3s) and not “SnD Fall Imminent”: cast Eviscerate | 2.8 |
-| 13 | if “Current Points less than 5” and (not in front of the target or “Dirty Deeds Known”) and (time left on Garrote ≤ 4s or time left on Garrote ≥ 21s and time left on Hemorrhage ≥ 2s): cast Ghostly Strike | 2.4 |
+| 13 | if “Current Points less than 5” and (not in front of the target or “Dirty Deeds Known”) and (time left on Garrote ≤ 4s or time left on Garrote ≥ 21s and time left on Hemorrhage ≥ 2s): cast Ghostly Strike | 2.5 |
 | 14 | if not “Use Backstab” and “Current Points less than 5” and (not “SnD Fall Imminent” or energy > (current cost + current cost) and not “SnD Fall Imminent” or not “Above SnD Point Threshold” or “In Danger of Energy Capping” or “Expose - Low Duration”) and “Gnome Eureka - Active or Not Ready” and (“Hemo+Ghostly - Check for Timers” or not Ghostly Strike is taken or “In Danger of Energy Capping”): cast Hemorrhage | 18.8 |
 
 Lines of the simulator's rotation these builds never cast: cast Expose Armor, cast Hemorrhage, cast Backstab (a switch this rotation keeps off); cast Ambush, cast Blood Fury, cast Elune's Light, cast Eureka!, cast Sinister Strike (its condition never held in these fights); strict sequence: cast Blood Fury; cast Blade Flurry (needs the Blade Flurry talent); cast Adrenaline Rush, strict sequence: cast Blood Fury; cast Adrenaline Rush, strict sequence: cast Elune's Light; cast Adrenaline Rush (needs the Adrenaline Rush talent); cast Death Mark (needs the Death Mark talent); cast Cold Blood (needs the Cold Blood talent); cast Mutilate (needs the Mutilate talent).
@@ -146,15 +145,15 @@ Damage by ability:
 
 | Ability | [`hybrid-assassination-subtlety-open-raid`](hybrid-assassination-subtlety-open-raid.md) |
 |---|---|
-| Auto Attack | 26% |
-| Item and consumable procs | 20% |
-| Rupture | 15% |
-| Garrote | 14% |
-| Hemorrhage | 13% |
-| Eviscerate | 7% |
+| Auto Attack | 22% |
+| Item and consumable procs | 21% |
+| Rupture | 17% |
+| Garrote | 16% |
+| Hemorrhage | 15% |
+| Eviscerate | 6% |
 | Ghostly Strike | 2% |
-| Goblin Sapper Charge | 1% |
 | Shank | 1% |
+| Dragonbreath Chili | 0% |
 
 ## Notes
 

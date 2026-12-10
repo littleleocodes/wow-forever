@@ -58,16 +58,16 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `melee-dp
 
 ## Rank among our builds and the community simulator's
 
-**3 of 6** for `melee-dps` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**3 of 6** for `melee-dps` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`survival-raid`](survival-raid.md) | ours: derived (simulator search) | 5/16/30 | 401 | +0.0% | 812 | -6.5% | 1 s |
-| 2 | [`melee-survival-raid`](melee-survival-raid.md) | ours: hand draft | 5/11/35 | 399 | -0.6% | 850 | -2.1% | 18 s |
-| 3 | **[`opt-melee-dps-raid-dps`](opt-melee-dps-raid-dps.md)** | ours: optimizer | 5/15/31 | 378 | -5.8% | 800 | -7.8% | 0 s |
-| 4 | [`beast-survival-open-raid`](beast-survival-open-raid.md) | ours: derived (open search) | 16/11/24 | 302 | -24.8% | 868 | +0.0% | 111 s |
-| 5 | [`survival-ml-parse`](survival-ml-parse.md) | ours: derived (ML search) | 5/14/32 | 301 | -24.9% | 805 | -7.2% | 96 s |
-| 6 | *SV Melee* | community simulator | - | 256 | -36.2% | 740 | -14.7% | 112 s |
+| 1 | [`survival-raid`](survival-raid.md) | ours: derived (simulator search) | 5/16/30 | 385 | +0.0% | 812 | -6.5% | 13 s |
+| 2 | [`melee-survival-raid`](melee-survival-raid.md) | ours: hand draft | 5/11/35 | 381 | -1.2% | 850 | -2.1% | 35 s |
+| 3 | **[`opt-melee-dps-raid-dps`](opt-melee-dps-raid-dps.md)** | ours: optimizer | 5/15/31 | 365 | -5.2% | 800 | -7.8% | 10 s |
+| 4 | [`survival-ml-parse`](survival-ml-parse.md) | ours: derived (ML search) | 5/14/32 | 291 | -24.4% | 805 | -7.2% | 99 s |
+| 5 | [`beast-survival-open-raid`](beast-survival-open-raid.md) | ours: derived (open search) | 16/11/24 | 283 | -26.5% | 868 | +0.0% | 113 s |
+| 6 | *SV Melee* | community simulator | - | 251 | -35.0% | 740 | -14.7% | 115 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -80,19 +80,19 @@ Before the pull: at -24s: cast Track Beasts; at -24s: cast Track Demons; at -24s
 |---|---|---|
 | 1 | if time into the fight ≥ 5s: use every other cooldown when ready | as ready |
 | 2 | if number of targets ≥ 5: channel Volley | as ready |
-| 3 | cast Raptor Strike | 8.3 |
+| 3 | cast Raptor Strike | 7.8 |
 | 4 | if not Hunter's Mark is on the target: cast Hunter's Mark | 0.7 |
 | 5 | if Strider Kick is up and not Serpent Sting is on the target and mana % > 30%: move to “Shoot spot” yd | as ready |
-| 6 | if unitDistance > “Melee range” and not Serpent Sting is on the target: cast Serpent Sting | 2.1 |
-| 7 | if unitDistance > “Melee range” and mana % > 50%: keep Serpent Sting on up to 3 targets (refresh under 0ms) | 2.1 |
-| 8 | if unitDistance > “Melee range”: cast Arcane Shot | 0.5 |
+| 6 | if unitDistance > “Melee range” and not Serpent Sting is on the target: cast Serpent Sting | 2.5 |
+| 7 | if unitDistance > “Melee range” and mana % > 50%: keep Serpent Sting on up to 3 targets (refresh under 0ms) | 2.5 |
+| 8 | if unitDistance > “Melee range”: cast Arcane Shot | 0.4 |
 | 9 | if unitDistance > “Melee range”: cast Multi-Shot | 0.3 |
 | 10 | if unitDistance > “Melee range” and not (Arcane Shot is in range and (“Windup close” or “Just shot”)): move to “Melee range” yd | as ready |
 | 11 | if unitDistance > “Melee range”: wait inputDelay | as ready |
 | 12 | cast Immolation Trap | 2.0 |
-| 13 | cast Mongoose Bite | 6.3 |
-| 14 | cast Strider Kick | 6.4 |
-| 15 | cast Wing Clip | 21.7 |
+| 13 | cast Mongoose Bite | 6.2 |
+| 14 | cast Strider Kick | 6.0 |
+| 15 | cast Wing Clip | 20.4 |
 
 Lines of the simulator's rotation these builds never cast: cast Explosive Trap (its condition never held in these fights); cast Summon Hawk (needs the Summon Hawk talent).
 
@@ -100,16 +100,16 @@ Damage by ability:
 
 | Ability | [`opt-melee-dps-raid-dps`](opt-melee-dps-raid-dps.md) |
 |---|---|
-| Auto Attack | 37% |
-| Serpent Sting | 12% |
-| Raptor Strike | 12% |
-| Immolation Trap | 9% |
+| Auto Attack | 36% |
+| Serpent Sting | 14% |
+| Raptor Strike | 11% |
 | Mongoose Bite | 9% |
-| Strider Kick | 8% |
+| Immolation Trap | 9% |
+| Strider Kick | 7% |
 | Auto Shot | 5% |
 | Wing Clip | 4% |
 | Lacerating Strikes | 2% |
-| Arcane Shot | 2% |
+| Arcane Shot | 1% |
 
 ## Notes
 

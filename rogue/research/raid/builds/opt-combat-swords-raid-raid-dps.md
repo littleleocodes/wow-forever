@@ -58,19 +58,20 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `combat-s
 
 ## Rank among our builds and the community simulator's
 
-**7 of 9** for `combat-swords-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**8 of 10** for `combat-swords-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *Subtlety Hemo* | community simulator | - | 485 | +0.0% | 823 | +0.0% | 0 s |
-| 2 | *Hemo Seal Fate* | community simulator | - | 455 | -6.1% | 808 | -1.8% | 0 s |
-| 3 | [`combat-venom-preset-raid`](combat-venom-preset-raid.md) | ours: derived (simulator preset) | 21/30/0 | 423 | -12.8% | - | - | 0 s |
-| 4 | *Combat Venom* | community simulator | - | 423 | -12.8% | 810 | -1.5% | 0 s |
-| 5 | *Combat SS* | community simulator | - | 387 | -20.1% | 781 | -5.0% | 0 s |
-| 6 | *Combat BS* | community simulator | - | 379 | -21.8% | 766 | -7.0% | 0 s |
-| 7 | **[`opt-combat-swords-raid-raid-dps`](opt-combat-swords-raid-raid-dps.md)** | ours: optimizer | 21/30/0 | 362 | -25.3% | 724 | -12.0% | 0 s |
-| 8 | [`combat-swords-raid`](combat-swords-raid.md) | ours: hand draft | 21/30/0 | 348 | -28.2% | 706 | -14.2% | 0 s |
-| 9 | *Asn Muti* | community simulator | - | 145 | -70.0% | 294 | -64.2% | 0 s |
+| 1 | *Death Mark with Slice* | community simulator | - | 626 | +0.0% | - | - | 0 s |
+| 2 | *Death Mark no Slice* | community simulator | - | 602 | -3.8% | - | - | 0 s |
+| 3 | *Hemo Seal Fate* | community simulator | - | 576 | -7.9% | 808 | -0.3% | 0 s |
+| 4 | [`combat-venom-preset-raid`](combat-venom-preset-raid.md) | ours: derived (simulator preset) | 21/30/0 | 520 | -17.0% | - | - | 0 s |
+| 5 | *Combat Venom* | community simulator | - | 520 | -17.0% | 810 | +0.0% | 0 s |
+| 6 | *Combat SS* | community simulator | - | 466 | -25.5% | 781 | -3.6% | 0 s |
+| 7 | *Combat BS* | community simulator | - | 456 | -27.1% | 766 | -5.5% | 0 s |
+| 8 | **[`opt-combat-swords-raid-raid-dps`](opt-combat-swords-raid-raid-dps.md)** | ours: optimizer | 21/30/0 | 436 | -30.4% | 724 | -10.6% | 0 s |
+| 9 | [`combat-swords-raid`](combat-swords-raid.md) | ours: hand draft | 21/30/0 | 418 | -33.2% | 706 | -12.9% | 0 s |
+| 10 | *Asn Muti* | community simulator | - | 163 | -74.0% | 294 | -63.7% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -103,8 +104,8 @@ Before the pull: at -3: cast Blade Flurry; at -2s: cast Premeditation; at -1s: i
 | 7 | if (not Blade Flurry is known or Blade Flurry is up): cast OffensivePotion | as ready |
 | 8 | if (energy ≤ 15 and not Death Mark is taken or Eureka! is known and energy ≤ 25 and energy ≤ 25 or energy ≤ 25 and Death Mark is on the target) and (combo points < 3 or “Expose - Low Duration” or Eureka! is up): cast Thistle Tea | as ready |
 | 9 | if “At or Below SnD Clipping Threshold” and “Above SnD Point Threshold” and not “Fight About to End” and not “Expose - Prevent Other Finishers”: cast Slice and Dice | 3.3 |
-| 10 | if (combo points ≥ 5 or combo points = 4 and Mutilate is known or combo points ≥ 4 and time left on Slice and Dice ≤ 6s and not “SnD Fall Imminent” or combo points ≥ 3 and “Fight About to End”) and not “Expose - Prevent Other Finishers” and not Death Mark is taken: cast Eviscerate | 3.3 |
-| 11 | if not Mutilate is known and not Hemorrhage is known and not “Use Backstab” and “Current Points less than 5” and (not “SnD Fall Imminent” or energy > (current cost + current cost) and not “SnD Fall Imminent” or not “Above SnD Point Threshold” or “In Danger of Energy Capping” or “Expose - Low Duration”) and “Gnome Eureka - Active or Not Ready”: cast Sinister Strike | 16.4 |
+| 10 | if (combo points ≥ 5 or combo points = 4 and Mutilate is known or combo points ≥ 4 and time left on Slice and Dice ≤ 6s and not “SnD Fall Imminent” or combo points ≥ 3 and “Fight About to End”) and not “Expose - Prevent Other Finishers” and not Death Mark is taken: cast Eviscerate | 3.2 |
+| 11 | if not Mutilate is known and not Hemorrhage is known and not “Use Backstab” and “Current Points less than 5” and (not “SnD Fall Imminent” or energy > (current cost + current cost) and not “SnD Fall Imminent” or not “Above SnD Point Threshold” or “In Danger of Energy Capping” or “Expose - Low Duration”) and “Gnome Eureka - Active or Not Ready”: cast Sinister Strike | 16.5 |
 
 Lines of the simulator's rotation these builds never cast: cast Expose Armor, cast Ambush, cast Vanish, cast Hemorrhage, cast Backstab (a switch this rotation keeps off); cast Preparation (needs the Preparation talent); cast Blood Fury, cast Elune's Light, cast Eureka!, cast Rupture (its condition never held in these fights); cast Adrenaline Rush, strict sequence: cast Blood Fury; cast Adrenaline Rush, strict sequence: cast Elune's Light; cast Adrenaline Rush (needs the Adrenaline Rush talent); cast Premeditation (needs the Premeditation talent); cast Death Mark (needs the Death Mark talent); cast Cold Blood (needs the Cold Blood talent); cast Ghostly Strike (needs the Ghostly Strike talent); cast Mutilate (needs the Mutilate talent); cast Hemorrhage (needs the Hemorrhage talent).
 
@@ -112,9 +113,9 @@ Damage by ability:
 
 | Ability | [`opt-combat-swords-raid-raid-dps`](opt-combat-swords-raid-raid-dps.md) |
 |---|---|
-| Auto Attack | 44% |
-| Sinister Strike | 21% |
-| Item and consumable procs | 18% |
+| Auto Attack | 42% |
+| Sinister Strike | 20% |
+| Item and consumable procs | 19% |
 | Eviscerate | 13% |
 | Shank | 2% |
 | Garrote | 1% |

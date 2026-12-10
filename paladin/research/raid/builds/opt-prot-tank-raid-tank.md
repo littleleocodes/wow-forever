@@ -61,14 +61,14 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `prot-tan
 
 ## Rank among our builds and the community simulator's
 
-**4 of 4** for `prot-tank` by tank value in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**4 of 4** for `prot-tank` by tank value in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Tank value | vs best | Threat/s | Damage taken/s |
 |---|---|---|---|---|---|---|---|
-| 1 | [`protection-ml-tank`](protection-ml-tank.md) | ours: derived (ML search) | 0/35/16 | 1.017 | +0.0% | 1108 | 302 |
-| 2 | [`prot-tank`](prot-tank.md) | ours: hand draft | 0/33/18 | 1.000 | -1.6% | 1052 | 296 |
-| 3 | *Default* | community simulator | - | 0.990 | -2.6% | 1082 | 310 |
-| 4 | **[`opt-prot-tank-raid-tank`](opt-prot-tank-raid-tank.md)** | ours: optimizer | 1/34/16 | 0.977 | -3.9% | 1000 | 295 |
+| 1 | [`protection-ml-tank`](protection-ml-tank.md) | ours: derived (ML search) | 0/35/16 | 1.014 | +0.0% | 1468 | 279 |
+| 2 | *Default* | community simulator | - | 1.010 | -0.4% | 1462 | 280 |
+| 3 | [`prot-tank`](prot-tank.md) | ours: hand draft | 0/33/18 | 1.000 | -1.4% | 1403 | 274 |
+| 4 | **[`opt-prot-tank-raid-tank`](opt-prot-tank-raid-tank.md)** | ours: optimizer | 1/34/16 | 0.981 | -3.2% | 1345 | 273 |
 
 ## Rotation (community simulator, raid setting)
 
@@ -86,29 +86,28 @@ Before the pull: at -20s: cast Righteous Fury; at -18.5s: cast Retribution Aura;
 | 1 | if autoTimeSinceLast ≥ 0.1s and time to the next auto attack ≥ 0.1s and not Judgement is ready and time until Judgement is ready ≤ (spellFullCooldown − inputDelay): cast Holy Strike | 9.7 |
 | 2 | use every other cooldown when ready | as ready |
 | 3 | cast Judgement | 0.3 |
-| 4 | if time left on Seal of Fury < time to the next auto attack and not Seal of Fury is up: cast Seal of Fury | 2.0 |
-| 5 | if mana % ≥ 25%: cast Consecration | 4.3 |
+| 4 | if time left on Seal of Fury < time to the next auto attack and not Seal of Fury is up: cast Seal of Fury | 2.1 |
+| 5 | if mana % ≥ 25%: cast Consecration | 6.4 |
 | 6 | cast Holy Shield | 5.6 |
-| 7 | cast Holy Shield (rank 3) | 0.1 |
-| 8 | cast Holy Strike | 9.7 |
-| 9 | cast Lay on Hands | 0.3 |
-| 10 | if (cast time of Hammer of Wrath = 0s or autoTimeSinceLast < 0.2s): cast Hammer of Wrath | 1.0 |
+| 7 | cast Holy Strike | 9.7 |
+| 8 | cast Lay on Hands | 0.3 |
+| 9 | if (cast time of Hammer of Wrath = 0s or autoTimeSinceLast < 0.2s): cast Hammer of Wrath | 1.0 |
 
-Lines of the simulator's rotation these builds never cast: cast Swift Judgement (needs the Swift Judgement talent); cast Holy Shock (needs the Holy Shock talent); cast Exorcism (its condition never held in these fights).
+Lines of the simulator's rotation these builds never cast: cast Swift Judgement (needs the Swift Judgement talent); cast Holy Shock (needs the Holy Shock talent); cast Holy Shield (rank 3), cast Exorcism (its condition never held in these fights).
 
 Damage by ability (threat for tanks):
 
 | Ability | [`opt-prot-tank-raid-tank`](opt-prot-tank-raid-tank.md) |
 |---|---|
-| Holy Shield | 22% |
 | Holy Strike | 20% |
+| Holy Shield | 19% |
+| Consecration | 13% |
 | Auto Attack | 12% |
-| Judgement of Fury | 10% |
-| Seal of Fury | 9% |
-| Consecration | 8% |
-| Lay on Hands | 6% |
+| Judgement of Fury | 8% |
+| Seal of Fury | 8% |
+| Lay on Hands | 7% |
 | Hammer of Wrath | 3% |
-| Windfury Totem | 3% |
+| Windfury Totem | 2% |
 | Retribution Aura | 2% |
 
 ## Notes

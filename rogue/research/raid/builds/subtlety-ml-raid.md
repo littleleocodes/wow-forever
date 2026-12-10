@@ -52,14 +52,13 @@ The Subtlety build the machine-learning talent search found in a full raid (ever
 
 ## Rank among our builds and the community simulator's
 
-**1 of 4** for `subtlety-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 3** for `subtlety-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`subtlety-ml-raid`](subtlety-ml-raid.md)** | ours: derived (ML search) | 12/8/31 | 486 | +0.0% | 826 | -0.0% | 0 s |
-| 2 | *Subtlety Hemo* | community simulator | - | 486 | +0.0% | 826 | -0.0% | 0 s |
-| 3 | [`hybrid-assassination-subtlety-open-raid`](hybrid-assassination-subtlety-open-raid.md) | ours: derived (open search) | 27/2/22 | 469 | -3.6% | 826 | +0.0% | 0 s |
-| 4 | [`subtlety-hemo-raid`](subtlety-hemo-raid.md) | ours: hand draft | 21/0/30 | 377 | -22.4% | 676 | -18.2% | 0 s |
+| 1 | **[`subtlety-ml-raid`](subtlety-ml-raid.md)** | ours: derived (ML search) | 12/8/31 | 629 | +0.0% | 826 | -0.0% | 0 s |
+| 2 | [`hybrid-assassination-subtlety-open-raid`](hybrid-assassination-subtlety-open-raid.md) | ours: derived (open search) | 27/2/22 | 593 | -5.7% | 826 | +0.0% | 0 s |
+| 3 | [`subtlety-hemo-raid`](subtlety-hemo-raid.md) | ours: hand draft | 21/0/30 | 477 | -24.1% | 676 | -18.2% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -111,20 +110,20 @@ Before the pull: at -3: cast Blade Flurry; at -2s: cast Premeditation; at -1s: i
 
 | # | Priority (the first line whose condition holds is cast) | [`subtlety-ml-raid`](subtlety-ml-raid.md) casts/min |
 |---|---|---|
-| 1 | if (not “Use Ambush Opener” or “Use Vanish for Damage” and not “Use Ambush when Vanishing”) and “Current Points less than 5” and not Garrote is on the target: cast Garrote | 2.3 |
+| 1 | if (not “Use Ambush Opener” or “Use Vanish for Damage” and not “Use Ambush when Vanishing”) and “Current Points less than 5” and not Garrote is on the target: cast Garrote | 2.4 |
 | 2 | if (“Vanish - Garrote” or “Vanish - Ambush”): cast Vanish | 0.5 |
 | 3 | if not Vanish is ready and not Ghostly Strike is ready and not Premeditation is ready and not Cold Blood is ready and not Blade Flurry is ready and energy ≤ 85: cast Preparation | 0.3 |
 | 4 | if Slice and Dice is up: use every other cooldown when ready | as ready |
 | 5 | if “Gnome Eureka - Should Cast”: strict sequence: wait until energy ≥ 90 | as ready |
-| 6 | if (“Boot Knife Known” and combo points ≤ 3 and energy ≤ 80 or not “Boot Knife Known” and energy ≤ 80): cast Shank | 5.9 |
+| 6 | if (“Boot Knife Known” and combo points ≤ 3 and energy ≤ 80 or not “Boot Knife Known” and energy ≤ 80): cast Shank | 6.0 |
 | 7 | if (not Blade Flurry is known or Blade Flurry is up): cast OffensivePotion | as ready |
 | 8 | if (energy ≤ 15 and not Death Mark is taken or Eureka! is known and energy ≤ 25 and energy ≤ 25 or energy ≤ 25 and Death Mark is on the target) and (combo points < 3 or “Expose - Low Duration” or Eureka! is up): cast Thistle Tea | as ready |
 | 9 | if combo points ≤ 3: cast Premeditation | 1.0 |
 | 10 | if combo points ≥ 4: cast Death Mark | 4.9 |
-| 11 | if (Blood Splatter is taken or Hemorrhage is taken) and (combo points ≥ 3) and not Rupture is on the target and not “Fight About to End” and not “Expose - Prevent Other Finishers” and not Flawless Execution is taken: cast Rupture | 2.7 |
-| 12 | if “At or Below SnD Clipping Threshold” and “Above SnD Point Threshold” and not “Fight About to End” and not “Expose - Prevent Other Finishers”: cast Slice and Dice | 3.0 |
-| 13 | if “Current Points less than 5” and (not in front of the target or “Dirty Deeds Known”) and (time left on Garrote ≤ 4s or time left on Garrote ≥ 21s and time left on Hemorrhage ≥ 2s): cast Ghostly Strike | 2.3 |
-| 14 | if not “Use Backstab” and “Current Points less than 5” and (not “SnD Fall Imminent” or energy > (current cost + current cost) and not “SnD Fall Imminent” or not “Above SnD Point Threshold” or “In Danger of Energy Capping” or “Expose - Low Duration”) and “Gnome Eureka - Active or Not Ready” and (“Hemo+Ghostly - Check for Timers” or not Ghostly Strike is taken or “In Danger of Energy Capping”): cast Hemorrhage | 12.4 |
+| 11 | if (Blood Splatter is taken or Hemorrhage is taken) and (combo points ≥ 3) and not Rupture is on the target and not “Fight About to End” and not “Expose - Prevent Other Finishers” and not Flawless Execution is taken: cast Rupture | 2.8 |
+| 12 | if “At or Below SnD Clipping Threshold” and “Above SnD Point Threshold” and not “Fight About to End” and not “Expose - Prevent Other Finishers”: cast Slice and Dice | 2.8 |
+| 13 | if “Current Points less than 5” and (not in front of the target or “Dirty Deeds Known”) and (time left on Garrote ≤ 4s or time left on Garrote ≥ 21s and time left on Hemorrhage ≥ 2s): cast Ghostly Strike | 2.4 |
+| 14 | if not “Use Backstab” and “Current Points less than 5” and (not “SnD Fall Imminent” or energy > (current cost + current cost) and not “SnD Fall Imminent” or not “Above SnD Point Threshold” or “In Danger of Energy Capping” or “Expose - Low Duration”) and “Gnome Eureka - Active or Not Ready” and (“Hemo+Ghostly - Check for Timers” or not Ghostly Strike is taken or “In Danger of Energy Capping”): cast Hemorrhage | 14.3 |
 
 Lines of the simulator's rotation these builds never cast: cast Expose Armor, cast Hemorrhage, cast Backstab (a switch this rotation keeps off); cast Ambush, cast Blood Fury, cast Elune's Light, cast Eureka!, cast Eviscerate, cast Sinister Strike (its condition never held in these fights); strict sequence: cast Blood Fury; cast Blade Flurry (needs the Blade Flurry talent); cast Adrenaline Rush, strict sequence: cast Blood Fury; cast Adrenaline Rush, strict sequence: cast Elune's Light; cast Adrenaline Rush (needs the Adrenaline Rush talent); cast Cold Blood (needs the Cold Blood talent); cast Mutilate (needs the Mutilate talent).
 
@@ -132,15 +131,15 @@ Damage by ability:
 
 | Ability | [`subtlety-ml-raid`](subtlety-ml-raid.md) |
 |---|---|
-| Death Mark | 27% |
-| Auto Attack | 26% |
-| Garrote | 14% |
-| Rupture | 12% |
-| Item and consumable procs | 9% |
-| Hemorrhage | 8% |
+| Death Mark | 26% |
+| Auto Attack | 21% |
+| Garrote | 15% |
+| Rupture | 14% |
+| Hemorrhage | 11% |
+| Item and consumable procs | 10% |
 | Ghostly Strike | 2% |
-| Goblin Sapper Charge | 1% |
 | Shank | 1% |
+| Dragonbreath Chili | 0% |
 
 ## Notes
 

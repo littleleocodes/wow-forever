@@ -47,19 +47,19 @@ The Marksmanship build the machine-learning talent search found in a full raid (
 
 ## Rank among our builds and the community simulator's
 
-**4 of 9** for `mm-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**5 of 9** for `mm-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`bm-mm-raid`](bm-mm-raid.md) | ours: hand draft | 22/29/0 | 474 | +0.0% | 864 | -9.6% | 58 s |
-| 2 | [`opt-mm-raid-raid-dps`](opt-mm-raid-raid-dps.md) | ours: optimizer | 31/16/4 | 470 | -0.8% | 815 | -14.8% | 63 s |
-| 3 | [`bm-mm-full-buffs-raid`](bm-mm-full-buffs-raid.md) | ours: hand draft | 21/30/0 | 465 | -1.8% | 839 | -12.3% | 64 s |
-| 4 | **[`marksmanship-ml-raid`](marksmanship-ml-raid.md)** | ours: derived (ML search) | 7/39/5 | 462 | -2.4% | 957 | +0.0% | 97 s |
-| 5 | *BM* | community simulator | - | 457 | -3.4% | 881 | -7.9% | 86 s |
-| 6 | *MM* | community simulator | - | 454 | -4.1% | 917 | -4.2% | 89 s |
-| 7 | *SV* | community simulator | - | 409 | -13.7% | 792 | -17.2% | 84 s |
-| 8 | *SV Weave* | community simulator | - | 409 | -13.7% | 773 | -19.2% | 77 s |
-| 9 | *SV Melee* | community simulator | - | 393 | -17.1% | 775 | -19.0% | 86 s |
+| 1 | [`opt-mm-raid-raid-dps`](opt-mm-raid-raid-dps.md) | ours: optimizer | 31/16/4 | 493 | +0.0% | 815 | -14.8% | 44 s |
+| 2 | *MM* | community simulator | - | 492 | -0.1% | 917 | -4.2% | 65 s |
+| 3 | [`bm-mm-raid`](bm-mm-raid.md) | ours: hand draft | 22/29/0 | 489 | -0.9% | 864 | -9.6% | 41 s |
+| 4 | *BM* | community simulator | - | 484 | -1.8% | 881 | -7.9% | 63 s |
+| 5 | **[`marksmanship-ml-raid`](marksmanship-ml-raid.md)** | ours: derived (ML search) | 7/39/5 | 483 | -2.0% | 957 | +0.0% | 76 s |
+| 6 | [`bm-mm-full-buffs-raid`](bm-mm-full-buffs-raid.md) | ours: hand draft | 21/30/0 | 483 | -2.2% | 839 | -12.3% | 46 s |
+| 7 | *SV* | community simulator | - | 420 | -14.8% | 792 | -17.2% | 63 s |
+| 8 | *SV Weave* | community simulator | - | 419 | -15.0% | 773 | -19.2% | 58 s |
+| 9 | *SV Melee* | community simulator | - | 408 | -17.3% | 775 | -19.0% | 65 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -95,11 +95,11 @@ Before the pull: at -24s: cast Track Beasts; at -24s: cast Track Demons; at -24s
 | 1 | if time into the fight ≥ 5s: use every other cooldown when ready | as ready |
 | 2 | if not Hunter's Mark is on the target: cast Hunter's Mark | 0.7 |
 | 3 | if number of targets ≥ 4: channel Volley | as ready |
-| 4 | if not Serpent Sting is on the target: cast Serpent Sting | 2.0 |
-| 5 | keep Serpent Sting on up to 3 targets (refresh under 0ms) | 2.0 |
-| 6 | if “Use Arcane Shot” and not “Use Summon Hawk”: cast Arcane Shot | 8.2 |
-| 7 | if “Use Aimed Shot”: cast Aimed Shot | 2.9 |
-| 8 | if “Use Sniper Shot”: cast Sniper Shot | 1.7 |
+| 4 | if not Serpent Sting is on the target: cast Serpent Sting | 2.5 |
+| 5 | keep Serpent Sting on up to 3 targets (refresh under 0ms) | 2.5 |
+| 6 | if “Use Arcane Shot” and not “Use Summon Hawk”: cast Arcane Shot | 8.8 |
+| 7 | if “Use Aimed Shot”: cast Aimed Shot | 3.8 |
+| 8 | if “Use Sniper Shot”: cast Sniper Shot | 2.1 |
 | 9 | if unitDistance ≠ “Shoot spot” and not (Arcane Shot is in range and (“Windup close” or “Just shot”)): move to “Shoot spot” yd | as ready |
 | 10 | if unitDistance ≠ “Shoot spot”: wait inputDelay | as ready |
 
@@ -109,13 +109,14 @@ Damage by ability:
 
 | Ability | [`marksmanship-ml-raid`](marksmanship-ml-raid.md) |
 |---|---|
-| Auto Shot | 40% |
-| Arcane Shot | 21% |
-| Serpent Sting | 10% |
-| Pet: Auto Attack | 10% |
-| Aimed Shot | 8% |
-| Sniper Shot | 5% |
+| Auto Shot | 38% |
+| Arcane Shot | 15% |
+| Serpent Sting | 12% |
+| Pet: Auto Attack | 12% |
+| Aimed Shot | 10% |
+| Sniper Shot | 6% |
 | Pet: Claw | 4% |
+| Demonic Rune | 2% |
 | Pet: Bite | 0% |
 
 ## Notes

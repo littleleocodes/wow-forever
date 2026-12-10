@@ -4,10 +4,11 @@
 
 77 guides. Problems:
 
-- hunter Beast Mastery raid: "969 DPS in a full raid" is not the pick table's number for the page, 964.0
-- hunter Marksmanship raid: "1001 DPS in a full raid" is not the pick table's number for the page, 993.0
-- hunter Survival raid: "996 DPS in a full raid" is not the pick table's number for the page, 995.0
-- hunter Hybrid Beast Mastery/Survival raid: "986 DPS in a full raid" is not the pick table's number for the page, 984.0
+- hunter Beast Mastery raid: "976 DPS in a full raid" is not the pick table's number for the page, 964.0
+- hunter Marksmanship raid: "1004 DPS in a full raid" is not the pick table's number for the page, 993.0
+- hunter Survival raid: "1001 DPS in a full raid" is not the pick table's number for the page, 995.0
+- hunter Hybrid Beast Mastery/Survival raid: "990 DPS in a full raid" is not the pick table's number for the page, 984.0
+- warlock Destruction raid: "940 DPS in a full raid" is not the pick table's number for the page, 950.0
 
 Guides whose rotation changed since they were stamped (0; rewrite or confirm, then `--stamp`):
 

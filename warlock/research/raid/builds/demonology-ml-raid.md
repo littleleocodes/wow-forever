@@ -50,14 +50,14 @@ The Demonology build the machine-learning talent search found in a full raid (ev
 
 ## Rank among our builds and the community simulator's
 
-**2 of 4** for `demonology-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**2 of 4** for `demonology-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`demonology-pact-raid`](demonology-pact-raid.md) | ours: hand draft | 2/31/18 | 731 | +0.0% | 901 | -0.8% | 0 s |
-| 2 | **[`demonology-ml-raid`](demonology-ml-raid.md)** | ours: derived (ML search) | 2/31/18 | 729 | -0.2% | 908 | +0.0% | 0 s |
-| 3 | *Demo (Shadow Brand)* | community simulator | - | 729 | -0.2% | 908 | +0.0% | 0 s |
-| 4 | *Demo (Fire Brand)* | community simulator | - | 709 | -3.0% | 879 | -3.2% | 0 s |
+| 1 | [`demonology-pact-raid`](demonology-pact-raid.md) | ours: hand draft | 2/31/18 | 754 | +0.0% | 901 | -0.8% | 0 s |
+| 2 | **[`demonology-ml-raid`](demonology-ml-raid.md)** | ours: derived (ML search) | 2/31/18 | 753 | -0.1% | 908 | +0.0% | 0 s |
+| 3 | *Demo (Shadow Brand)* | community simulator | - | 753 | -0.1% | 908 | +0.0% | 0 s |
+| 4 | *Demo (Fire Brand)* | community simulator | - | 729 | -3.2% | 879 | -3.2% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -94,24 +94,24 @@ The Demonology build the machine-learning talent search found in a full raid (ev
 | 4 | if time left in the fight ≥ 15s and mana % ≤ 75%: cast Potion | as ready |
 | 5 | if time left in the fight ≥ 15s and mana % ≤ 60%: cast Demonic Rune | as ready |
 | 6 | use every other cooldown when ready | as ready |
-| 7 | if time left in the fight ≤ 3.5: cast Searing Pain | 0.4 |
-| 8 | if time left on Bane of Agony ≤ cast time of Bane of Agony: cast Bane of Agony | 2.7 |
-| 9 | if mana % < 15% and time left in the fight ≥ 6s: cast Life Tap | 7.2 |
+| 7 | if time left in the fight ≤ 3.5: cast Searing Pain | 0.3 |
+| 8 | if time left on Bane of Agony ≤ cast time of Bane of Agony: cast Bane of Agony | 2.8 |
+| 9 | if mana % < 15% and time left in the fight ≥ 6s: cast Life Tap | 7.3 |
 | 10 | if time left on Immolate ≤ cast time of Immolate and time left in the fight ≥ 20s: cast Immolate | 3.4 |
-| 11 | cast Shadow Bolt | 13.7 |
+| 11 | cast Shadow Bolt | 13.5 |
 
 Damage by ability:
 
 | Ability | [`demonology-ml-raid`](demonology-ml-raid.md) |
 |---|---|
-| Shadow Bolt | 50% |
+| Shadow Bolt | 51% |
 | Bane of Agony | 16% |
 | Corruption | 15% |
 | Immolate | 10% |
-| Pet: Auto Attack | 5% |
+| Pet: Auto Attack | 4% |
 | Pet: Lash of Pain | 2% |
 | Demonic Rune | 2% |
-| Searing Pain | 1% |
+| Searing Pain | 0% |
 | Pet: spell 1293697 | 0% |
 
 ## Notes

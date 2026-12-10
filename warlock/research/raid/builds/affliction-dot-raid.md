@@ -57,17 +57,17 @@ Allocation adopted on 2026-09-27 from `opt-affliction-raid-raid-dps`, the best b
 
 ## Rank among our builds and the community simulator's
 
-**2 of 7** for `affliction-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**2 of 7** for `affliction-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`opt-affliction-raid-raid-dps`](opt-affliction-raid-raid-dps.md) | ours: optimizer | 30/0/21 | 705 | +0.0% | 821 | +0.0% | 0 s |
-| 2 | **[`affliction-dot-raid`](affliction-dot-raid.md)** | ours: hand draft | 30/0/21 | 700 | -0.7% | 815 | -0.7% | 0 s |
-| 3 | *SM/Ruin* | community simulator | - | 697 | -1.1% | 818 | -0.4% | 0 s |
-| 4 | *Demo (Shadow Brand)* | community simulator | - | 649 | -7.9% | 772 | -6.0% | 0 s |
-| 5 | *Demo (Fire Brand)* | community simulator | - | 631 | -10.4% | 738 | -10.2% | 0 s |
-| 6 | *Destro* | community simulator | - | 600 | -14.9% | 686 | -16.4% | 0 s |
-| 7 | *Aff (Wrack)* | community simulator | - | 587 | -16.7% | 677 | -17.6% | 0 s |
+| 1 | [`opt-affliction-raid-raid-dps`](opt-affliction-raid-raid-dps.md) | ours: optimizer | 30/0/21 | 719 | +0.0% | 821 | +0.0% | 0 s |
+| 2 | **[`affliction-dot-raid`](affliction-dot-raid.md)** | ours: hand draft | 30/0/21 | 712 | -0.9% | 815 | -0.7% | 0 s |
+| 3 | *SM/Ruin* | community simulator | - | 711 | -1.1% | 818 | -0.4% | 0 s |
+| 4 | *Demo (Shadow Brand)* | community simulator | - | 672 | -6.6% | 772 | -6.0% | 0 s |
+| 5 | *Demo (Fire Brand)* | community simulator | - | 652 | -9.3% | 738 | -10.2% | 0 s |
+| 6 | *Destro* | community simulator | - | 613 | -14.8% | 686 | -16.4% | 0 s |
+| 7 | *Aff (Wrack)* | community simulator | - | 601 | -16.4% | 677 | -17.6% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -96,13 +96,13 @@ Before the pull: at -5s: cast Amplify Curse.
 | 2 | if time left in the fight ≥ 15s and mana % ≤ 55%: cast Potion | as ready |
 | 3 | if time left in the fight ≥ 15s and mana % ≤ 60%: cast Demonic Rune | as ready |
 | 4 | use every other cooldown when ready | as ready |
-| 5 | if time left in the fight ≤ 3.5: cast Searing Pain | 0.3 |
+| 5 | if time left in the fight ≤ 3.5: cast Searing Pain | 0.4 |
 | 6 | if mana % < 10%: cast Life Tap | 6.8 |
-| 7 | cast Amplify Curse | 0.7 |
-| 8 | if time left on Bane of Agony ≤ cast time of Bane of Agony: cast Bane of Agony | 2.6 |
+| 7 | cast Amplify Curse | 0.5 |
+| 8 | if time left on Bane of Agony ≤ cast time of Bane of Agony: cast Bane of Agony | 2.7 |
 | 9 | if time left on Corruption ≤ cast time of Corruption and time left in the fight ≥ 10s: cast Corruption | 3.3 |
 | 10 | if time left on Immolate ≤ cast time of Immolate and time left in the fight ≥ 20s: cast Immolate | 3.4 |
-| 11 | cast Shadow Bolt | 14.6 |
+| 11 | cast Shadow Bolt | 14.5 |
 
 Lines of the simulator's rotation these builds never cast: cast Shadowburn (needs the Shadowburn talent); cast Siphon Life (needs the Siphon Life talent).
 

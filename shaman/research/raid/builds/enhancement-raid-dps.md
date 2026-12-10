@@ -60,16 +60,17 @@ Allocation adopted on 2026-09-27 from `opt-enhancement-dps-raid-dps`, the best b
 
 ## Rank among our builds and the community simulator's
 
-**6 of 6** for `enhancement-dps` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**7 of 7** for `enhancement-dps` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`enhancement-open-raid`](enhancement-open-raid.md) | ours: derived (open search) | 18/31/2 | 424 | +0.0% | 730 | +0.0% | 18 s |
-| 2 | *Standard* | community simulator | - | 422 | -0.3% | 727 | -0.5% | 18 s |
-| 3 | [`enhancement-ml-raid`](enhancement-ml-raid.md) | ours: derived (ML search) | 17/31/3 | 422 | -0.5% | 719 | -1.5% | 8 s |
-| 4 | [`elemental-enhancement-ml-raid`](elemental-enhancement-ml-raid.md) | ours: derived (ML search) | 17/29/5 | 418 | -1.3% | 719 | -1.6% | 18 s |
-| 5 | [`opt-enhancement-dps-raid-dps`](opt-enhancement-dps-raid-dps.md) | ours: optimizer | 14/31/6 | 408 | -3.6% | 688 | -5.9% | 24 s |
-| 6 | **[`enhancement-raid-dps`](enhancement-raid-dps.md)** | ours: hand draft | 11/31/9 | 390 | -8.0% | 659 | -9.8% | 15 s |
+| 1 | [`enhancement-open-raid`](enhancement-open-raid.md) | ours: derived (open search) | 18/31/2 | 527 | +0.0% | 730 | +0.0% | 0 s |
+| 2 | *Standard* | community simulator | - | 524 | -0.6% | 727 | -0.5% | 0 s |
+| 3 | *Default* | community simulator | - | 524 | -0.6% | - | - | 0 s |
+| 4 | [`enhancement-ml-raid`](enhancement-ml-raid.md) | ours: derived (ML search) | 17/31/3 | 511 | -3.1% | 719 | -1.5% | 0 s |
+| 5 | [`opt-enhancement-dps-raid-dps`](opt-enhancement-dps-raid-dps.md) | ours: optimizer | 14/31/6 | 508 | -3.7% | 688 | -5.9% | 1 s |
+| 6 | [`elemental-enhancement-ml-raid`](elemental-enhancement-ml-raid.md) | ours: derived (ML search) | 17/29/5 | 500 | -5.2% | 719 | -1.6% | 0 s |
+| 7 | **[`enhancement-raid-dps`](enhancement-raid-dps.md)** | ours: hand draft | 11/31/9 | 479 | -9.1% | 659 | -9.8% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -103,24 +104,27 @@ Before the pull: at -4.5s: cast Strength of Earth Totem; at -3s: cast Grace of A
 | 1 | if time left on the totem ≤ 0s: cast Strength of Earth Totem | 0.3 |
 | 2 | if time left on the totem ≤ 0s: cast Grace of Air Totem | 0.3 |
 | 3 | use every other cooldown when ready | as ready |
-| 4 | cast Stormstrike | 7.2 |
+| 4 | cast Stormstrike | 7.4 |
 | 5 | if stacks of Maelstrom Weapon on you ≥ 3.75: cast Lightning Bolt | 4.4 |
 | 6 | if time left on the totem ≤ 0s and time left in the fight ≥ 20s: cast Searing Totem | 1.3 |
-| 7 | if not Flame Shock is on the target: cast Flame Shock | 4.1 |
-| 8 | cast Earth Shock | 4.3 |
+| 7 | if not Flame Shock is on the target: cast Flame Shock | 4.4 |
+| 8 | cast Earth Shock | 4.9 |
 | 9 | if number of targets = 1 and time left on the totem ≤ 0s: cast Searing Totem | 1.3 |
 
 Damage by ability:
 
 | Ability | [`enhancement-raid-dps`](enhancement-raid-dps.md) |
 |---|---|
-| Auto Attack | 24% |
-| Windfury Weapon | 16% |
-| Lightning Bolt | 16% |
-| Earth Shock | 15% |
-| Flame Shock | 14% |
-| Stormstrike | 9% |
-| Searing Totem | 6% |
+| Lightning Bolt | 22% |
+| Auto Attack | 19% |
+| Earth Shock | 14% |
+| Windfury Weapon | 13% |
+| Flame Shock | 12% |
+| Stormstrike | 8% |
+| Searing Totem | 5% |
+| Item and consumable procs | 3% |
+| Dragonbreath Chili | 2% |
+| Demonic Rune | 2% |
 
 ## Notes
 

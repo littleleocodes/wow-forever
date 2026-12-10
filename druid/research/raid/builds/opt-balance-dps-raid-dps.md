@@ -60,14 +60,16 @@ Produced by the stats model (`_reference/data/scorer/`) for spec model `balance-
 
 ## Rank among our builds and the community simulator's
 
-**4 of 4** for `balance-dps` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**5 of 6** for `balance-dps` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`balance-eclipse-preset-raid`](balance-eclipse-preset-raid.md) | ours: derived (simulator preset) | 38/0/13 | 590 | +0.0% | - | - | 40 s |
-| 2 | *Moonkin* | community simulator | - | 590 | +0.0% | 726 | +0.0% | 40 s |
-| 3 | [`balance-moonkin-raid`](balance-moonkin-raid.md) | ours: hand draft | 33/0/18 | 546 | -7.6% | 689 | -5.0% | 37 s |
-| 4 | **[`opt-balance-dps-raid-dps`](opt-balance-dps-raid-dps.md)** | ours: optimizer | 36/0/15 | 546 | -7.6% | 689 | -5.0% | 37 s |
+| 1 | [`balance-moonkin-sim-raid`](balance-moonkin-sim-raid.md) | ours: derived (simulator preset) | 34/0/17 | 641 | +0.0% | - | - | 35 s |
+| 2 | *Moonkin* | community simulator | - | 641 | +0.0% | 726 | +0.0% | 35 s |
+| 3 | *Default* | community simulator | - | 641 | +0.0% | - | - | 35 s |
+| 4 | [`balance-eclipse-preset-raid`](balance-eclipse-preset-raid.md) | ours: derived (simulator preset) | 38/0/13 | 623 | -2.8% | - | - | 41 s |
+| 5 | **[`opt-balance-dps-raid-dps`](opt-balance-dps-raid-dps.md)** | ours: optimizer | 36/0/15 | 620 | -3.4% | 689 | -5.0% | 20 s |
+| 6 | [`balance-moonkin-raid`](balance-moonkin-raid.md) | ours: hand draft | 33/0/18 | 578 | -9.9% | 689 | -5.0% | 32 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -91,21 +93,21 @@ Before the pull: at -10s: activate Moonkin Form.
 |---|---|---|
 | 1 | use every other cooldown when ready | as ready |
 | 2 | if mana % ≤ 30%: cast Innervate | 0.3 |
-| 3 | if time left in the fight ≥ 10s: keep Insect Swarm on up to 1 targets (refresh under 0ms) | 3.3 |
-| 4 | keep Moonfire on up to 1 targets (refresh under 0ms) | 3.2 |
-| 5 | if Eclipse is known and stacks of Eclipse on you < 2: cast Wrath | 2.7 |
-| 6 | cast Starfire | 12.6 |
-| 7 | if mana % < 15%: cast Starfire | 12.6 |
-| 8 | cast Wrath | 2.7 |
+| 3 | if time left in the fight ≥ 10s: keep Insect Swarm on up to 1 targets (refresh under 0ms) | 3.6 |
+| 4 | keep Moonfire on up to 1 targets (refresh under 0ms) | 3.5 |
+| 5 | if Eclipse is known and stacks of Eclipse on you < 2: cast Wrath | 10.3 |
+| 6 | cast Starfire | 11.2 |
+| 7 | if mana % < 15%: cast Starfire | 11.2 |
+| 8 | cast Wrath | 10.3 |
 
 Damage by ability:
 
 | Ability | [`opt-balance-dps-raid-dps`](opt-balance-dps-raid-dps.md) |
 |---|---|
-| Starfire | 61% |
+| Starfire | 47% |
+| Wrath | 20% |
 | Insect Swarm | 17% |
 | Moonfire | 16% |
-| Wrath | 6% |
 
 ## Notes
 

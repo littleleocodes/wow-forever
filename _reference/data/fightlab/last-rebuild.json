@@ -5781,7 +5781,7 @@
   }
  },
  "last_run": {
-  "date": "2026-12-10T00:39:41",
+  "date": "2026-12-10T03:04:16",
   "classes": [
    "mage",
    "priest",
@@ -5802,7 +5802,7 @@
    "report": 2000,
    "sensitivity": 1000
   },
-  "seconds": 1192,
+  "seconds": 1173,
   "refresh": null,
   "regen_log": [
    {
@@ -5813,8 +5813,8 @@
      "live client 1.60.1.71346 (2026-12-09)",
      "  spell numbers on 1.60.1.71309  << BEHIND",
      "  talent data on 1.60.1.71309  << BEHIND (the older of the two; talent_client_diff.py compares the trees)",
-     "simulator pin 9d41fb062; upstream 32522a2db (2026-12-10), 9 commits ahead of the pin  << BEHIND",
-     "hotfix push: game cache 114950 (build 1.60.1.71346, written 2026-12-09T22:28); spell store at the pin 114836, at upstream's head 114916  << LIVE TUNING NO SIMULATOR CARRIES (hotfix_cache.py --since 114916)",
+     "simulator pin 14ebe8735; upstream 14ebe8735 (2026-12-10), 0 commits ahead of the pin",
+     "hotfix push: game cache 114950 (build 1.60.1.71346, written 2026-12-09T22:28); spell store at the pin 114916, at upstream's head 114916  << LIVE TUNING NO SIMULATOR CARRIES (hotfix_cache.py --since 114916)",
      "wrote _reference\\data\\client-gap.json"
     ],
     "stderr": []
@@ -5848,7 +5848,7 @@
      "warrior: README section + leveling-arms note written",
      "rogue: README section + leveling-combat-swords note written",
      "paladin: README section + leveling-retribution note written",
-     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now 29cb44097a98eb2f: left out of the pages until it is raced again",
+     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again",
      "formatted F:\\wow-forever\\shaman\\research\\talents\\forever\\proposed-builds.json",
      "formatted F:\\wow-forever\\druid\\research\\talents\\forever\\proposed-builds.json",
      "shaman: README section + leveling-enhancement note written",
@@ -5882,7 +5882,7 @@
      "druid: healer lab section written (1 specs)",
      "paladin: healer lab section written (1 specs)",
      "priest: healer lab section written (1 specs)",
-     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now 29cb44097a98eb2f: left out of the pages until it is raced again",
+     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again",
      "shaman: healer lab section written (1 specs)",
      "wrote _reference\\heallab-summary.md"
     ],
@@ -5900,7 +5900,7 @@
      "warrior: leveling/guide.md written (arms-open-leveling)",
      "rogue: leveling/guide.md written (combat-open-leveling)",
      "paladin: leveling/guide.md written (prot-ret-open-leveling)",
-     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now 29cb44097a98eb2f: left out of the pages until it is raced again",
+     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again",
      "shaman: leveling/guide.md written (enhancement-open-leveling)",
      "druid: leveling/guide.md written (feral-combat-open-leveling)"
     ],
@@ -5935,7 +5935,7 @@
      "warrior: raid and leveling rotations, DPS ranking written",
      "rogue: raid and leveling rotations, DPS ranking written",
      "paladin: raid and leveling rotations, DPS ranking written",
-     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now 29cb44097a98eb2f: left out of the pages until it is raced again",
+     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again",
      "shaman: raid and leveling rotations, DPS ranking written",
      "druid: raid and leveling rotations, DPS ranking written"
     ],
@@ -6033,8 +6033,8 @@
     "rc": 0,
     "seconds": 107,
     "tail": [
-     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now 29cb44097a98eb2f: left out of the pages until it is raced again",
-     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now 29cb44097a98eb2f: left out of the pages until it is raced again",
+     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again",
+     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again",
      "druid: README.md sections and 3 mode folders written",
      "hunter: README.md sections and 3 mode folders written",
      "mage: README.md sections and 3 mode folders written",
@@ -6053,7 +6053,7 @@
     "rc": 0,
     "seconds": 2,
     "tail": [
-     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now 29cb44097a98eb2f: left out of the pages until it is raced again",
+     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again",
      "wrote tier-list.md: 31 damage specs, 5 healers, 3 tanks"
     ],
     "stderr": []
@@ -6061,7 +6061,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py mage --write",
     "rc": 0,
-    "seconds": 164,
+    "seconds": 163,
     "tail": [
      "| fire-leveling -> level-20 build (0/0/11) | +2.0% | +4.2% | +43.2% | +47.7% | +55.4% | +58.9% | +62.6% | +63.6% | +65.2% | +68.3% | +69.5% |",
      "| fire-leveling -> level-30 build (0/10/11) | +1.8% | +13.1% | +25.5% | +25.9% | +55.4% | +58.9% | +62.6% | +63.6% | +65.2% | +68.3% | +69.5% |",
@@ -6101,7 +6101,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py warlock --write",
     "rc": 0,
-    "seconds": 71,
+    "seconds": 70,
     "tail": [
      "| affliction-leveling -> level-20 build (11/0/0) | +1.2% | +5.2% | +7.7% | +9.6% | +16.8% | +18.9% | +22.4% | +23.0% | +25.1% | +25.4% | +25.7% |",
      "| affliction-leveling -> level-30 build (21/0/0) | +1.2% | +5.2% | +7.7% | +9.3% | +16.9% | +18.9% | +22.4% | +23.0% | +25.1% | +25.4% | +25.7% |",
@@ -6141,7 +6141,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py warrior --write",
     "rc": 0,
-    "seconds": 98,
+    "seconds": 97,
     "tail": [
      "| fury-dw-raid -> level-20 build (0/11/0) | +0.6% | +4.1% | +8.9% | +13.6% | +19.7% | +22.2% | +34.2% | +35.6% | +36.4% | +37.2% | +38.3% |",
      "| fury-dw-raid -> level-30 build (0/21/0) | +0.6% | +4.1% | +8.9% | +13.9% | +19.7% | +22.2% | +34.2% | +35.6% | +36.4% | +37.2% | +38.3% |",
@@ -6161,7 +6161,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py rogue --write",
     "rc": 0,
-    "seconds": 130,
+    "seconds": 113,
     "tail": [
      "| combat-daggers-raid -> level-20 build (0/9/2) | +1.6% | +3.6% | +14.1% | +16.1% | +20.2% | +23.3% | +25.2% | +27.5% | +29.5% | +30.7% | +32.1% |",
      "| combat-daggers-raid -> level-30 build (0/19/2) | +1.6% | +3.6% | +14.1% | +15.9% | +21.4% | +23.6% | +25.8% | +27.6% | +29.5% | +30.7% | +32.3% |",
@@ -6181,7 +6181,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py paladin --write",
     "rc": 0,
-    "seconds": 72,
+    "seconds": 73,
     "tail": [
      "| ret-dps -> level-20 build (0/0/11) | +1.4% | +7.5% | +17.6% | +23.1% | +26.5% | +29.3% | +33.0% | +32.6% | +35.6% | +37.1% | +39.4% |",
      "| ret-dps -> level-30 build (0/0/21) | +1.4% | +7.5% | +17.6% | +23.1% | +26.5% | +29.3% | +33.0% | +32.6% | +35.6% | +37.1% | +39.4% |",
@@ -6221,7 +6221,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py druid --write",
     "rc": 0,
-    "seconds": 185,
+    "seconds": 186,
     "tail": [
      "| balance-dps -> level-20 build (11/0/0) | +1.4% | +11.5% | +29.6% | +33.0% | +39.9% | +48.2% | +56.9% | +57.1% | +58.7% | +59.5% | +59.6% |",
      "| balance-dps -> level-30 build (21/0/0) | +1.4% | +10.6% | +28.2% | +33.0% | +39.9% | +48.2% | +56.9% | +57.1% | +58.7% | +59.5% | +59.6% |",
@@ -6320,7 +6320,7 @@
    {
     "cmd": "F:\\wow-forever\\_reference\\data\\render_report_index.py",
     "rc": 0,
-    "seconds": 5,
+    "seconds": 3,
     "tail": [
      "druid: leveling 3, raid 16, classic 10",
      "hunter: leveling 6, raid 16, classic 5",
@@ -6339,6 +6339,7 @@
     "rc": 0,
     "seconds": 2,
     "tail": [
+     "| quoted | 0 |",
      "| keys | 0 |",
      "| steps | 0 |",
      "| macros | 0 |",
@@ -6348,7 +6349,6 @@
      "## client",
      "",
      "- all: The live client is 1.60.1.71346 (2026-12-09); the spell and talent text these pages quote is on 1.60.1.71309; an update follows. (talents 1.60.1.71309, spells 1.60.1.71309; the pages' footers say so)",
-     "- all: the official simulator's upstream is 9 commits ahead of the pin 9d41fb062 (head 32522a2db, 2026-12-10): a re-pin is due",
      "",
      ""
     ],

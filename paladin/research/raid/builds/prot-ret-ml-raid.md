@@ -51,19 +51,19 @@ The Prot-Ret build the machine-learning talent search found in a full raid (ever
 
 ## Rank among our builds and the community simulator's
 
-**7 of 9** for `ret-dps` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**7 of 9** for `ret-dps` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [`retribution-unsealed-wrath-raid`](retribution-unsealed-wrath-raid.md) | ours: derived (simulator preset) | 14/6/31 | 463 | +0.0% | 774 | +0.0% | 21 s |
-| 2 | *Unsealed Wrath* | community simulator | - | 463 | +0.0% | 774 | +0.0% | 21 s |
-| 3 | [`retribution-open-raid`](retribution-open-raid.md) | ours: derived (open search) | 16/4/31 | 449 | -2.9% | 770 | -0.5% | 33 s |
-| 4 | *Holy Shock* | community simulator | - | 425 | -8.2% | 667 | -13.8% | 0 s |
-| 5 | [`ret-raid-dps`](ret-raid-dps.md) | ours: hand draft | 17/6/28 | 406 | -12.3% | 634 | -18.0% | 0 s |
-| 6 | [`opt-ret-dps-raid-dps`](opt-ret-dps-raid-dps.md) | ours: optimizer | 17/6/28 | 406 | -12.4% | 634 | -18.0% | 0 s |
-| 7 | **[`prot-ret-ml-raid`](prot-ret-ml-raid.md)** | ours: derived (ML search) | 10/12/29 | 387 | -16.3% | 663 | -14.3% | 4 s |
-| 8 | [`retribution-ml-raid`](retribution-ml-raid.md) | ours: derived (ML search) | 9/14/28 | 371 | -19.7% | 642 | -17.0% | 5 s |
-| 9 | [`ret-full-buffs-raid`](ret-full-buffs-raid.md) | ours: hand draft | 8/15/28 | 371 | -19.9% | 643 | -17.0% | 6 s |
+| 1 | [`retribution-unsealed-wrath-raid`](retribution-unsealed-wrath-raid.md) | ours: derived (simulator preset) | 14/6/31 | 464 | +0.0% | 774 | +0.0% | 51 s |
+| 2 | *Unsealed Wrath* | community simulator | - | 457 | -1.5% | 774 | +0.0% | 62 s |
+| 3 | *Holy Shock* | community simulator | - | 453 | -2.4% | 667 | -13.8% | 4 s |
+| 4 | [`ret-raid-dps`](ret-raid-dps.md) | ours: hand draft | 17/6/28 | 429 | -7.4% | 634 | -18.0% | 1 s |
+| 5 | [`opt-ret-dps-raid-dps`](opt-ret-dps-raid-dps.md) | ours: optimizer | 17/6/28 | 429 | -7.4% | 634 | -18.0% | 1 s |
+| 6 | [`retribution-open-raid`](retribution-open-raid.md) | ours: derived (open search) | 16/4/31 | 427 | -7.9% | 770 | -0.5% | 66 s |
+| 7 | **[`prot-ret-ml-raid`](prot-ret-ml-raid.md)** | ours: derived (ML search) | 10/12/29 | 392 | -15.4% | 663 | -14.3% | 16 s |
+| 8 | [`retribution-ml-raid`](retribution-ml-raid.md) | ours: derived (ML search) | 9/14/28 | 380 | -18.2% | 642 | -17.0% | 16 s |
+| 9 | [`ret-full-buffs-raid`](ret-full-buffs-raid.md) | ours: hand draft | 8/15/28 | 374 | -19.3% | 643 | -17.0% | 18 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -76,14 +76,14 @@ Before the pull: at -20s: cast Retribution Aura; at -20s: move to “Pull range�
 
 | # | Priority (the first line whose condition holds is cast) | [`prot-ret-ml-raid`](prot-ret-ml-raid.md) casts/min |
 |---|---|---|
-| 1 | if not Holy Strike is in range and “Has assigned judgement” and Seal of Command is taken and (“Use Seal of Command” or not “Use Seal of Righteousness” or Unsealed Wrath is taken) and not the sequence is complete: sequence 'move1': move to “Melee range” yd; wait until Judgement is in range; cast Judgement; wait inputDelay; cast Seal of Command; wait until Holy Strike is in range | 9.6 |
-| 2 | if not Holy Strike is in range and “Has assigned judgement” and (not Unsealed Wrath is taken or not Seal of Command is taken or not “Use Seal of Command”) and not the sequence is complete: sequence 'move2': move to “Melee range” yd; wait until Judgement is in range; cast Judgement; wait inputDelay; cast Seal of Righteousness; wait until Holy Strike is in range | 7.5 |
-| 3 | if “WF guard”: cast Judgement | 7.5 |
+| 1 | if not Holy Strike is in range and “Has assigned judgement” and Seal of Command is taken and (“Use Seal of Command” or not “Use Seal of Righteousness” or Unsealed Wrath is taken) and not the sequence is complete: sequence 'move1': move to “Melee range” yd; wait until Judgement is in range; cast Judgement; wait inputDelay; cast Seal of Command; wait until Holy Strike is in range | 9.1 |
+| 2 | if not Holy Strike is in range and “Has assigned judgement” and (not Unsealed Wrath is taken or not Seal of Command is taken or not “Use Seal of Command”) and not the sequence is complete: sequence 'move2': move to “Melee range” yd; wait until Judgement is in range; cast Judgement; wait inputDelay; cast Seal of Righteousness; wait until Holy Strike is in range | 7.0 |
+| 3 | if “WF guard”: cast Judgement | 7.0 |
 | 4 | if time into the fight ≥ “Delay Major CDs”: use every other cooldown when ready | as ready |
-| 5 | if (cast time of Hammer of Wrath = 0s or autoTimeSinceLast < 0.2s): cast Hammer of Wrath | 0.9 |
-| 6 | if “WF guard” and not Judgement is ready and “Judge realism protection”: cast Holy Strike | 6.0 |
+| 5 | if (cast time of Hammer of Wrath = 0s or autoTimeSinceLast < 0.2s): cast Hammer of Wrath | 0.5 |
+| 6 | if “WF guard” and not Judgement is ready and “Judge realism protection”: cast Holy Strike | 5.7 |
 | 7 | if “Should refresh SoC”: cast Seal of Command | 2.1 |
-| 8 | if time to the next auto attack > 1.5s and mana % ≥ 10% and not Judgement is ready and not Holy Strike is ready: cast Consecration | 5.6 |
+| 8 | if time to the next auto attack > 1.5s and mana % ≥ 10% and not Judgement is ready and not Holy Strike is ready: cast Consecration | 4.3 |
 
 Lines of the simulator's rotation these builds never cast: sequence 'move3': move to “Melee range” yd; wait until Judgement is in range; cast Judgement; wait until Holy Strike is in range (a switch this rotation keeps off); cast Seal of Righteousness, cast Exorcism (its condition never held in these fights); cast Divine Favor (needs the Divine Favor talent).
 
@@ -91,14 +91,15 @@ Damage by ability:
 
 | Ability | [`prot-ret-ml-raid`](prot-ret-ml-raid.md) |
 |---|---|
-| Judgement of Command | 23% |
-| Auto Attack | 23% |
-| Holy Strike | 16% |
-| Consecration | 16% |
-| Seal of Command | 14% |
-| Hammer of Wrath | 4% |
+| Auto Attack | 22% |
+| Judgement of Command | 22% |
+| Holy Strike | 15% |
+| Seal of Command | 13% |
+| Consecration | 12% |
+| Item and consumable procs | 7% |
+| Dragonbreath Chili | 4% |
 | Demonic Rune | 2% |
-| Item and consumable procs | 2% |
+| Hammer of Wrath | 2% |
 
 ## Notes
 

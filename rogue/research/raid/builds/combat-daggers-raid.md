@@ -69,20 +69,21 @@ The conservative dagger adaptation: Puncturing Wounds replaces Improved Backstab
 
 ## Rank among our builds and the community simulator's
 
-**9 of 10** for `combat-daggers-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**10 of 11** for `combat-daggers-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | *Subtlety Hemo* | community simulator | - | 491 | +0.0% | 816 | -0.0% | 0 s |
-| 2 | *Hemo Seal Fate* | community simulator | - | 468 | -4.8% | 812 | -0.6% | 0 s |
-| 3 | *Asn Muti* | community simulator | - | 439 | -10.7% | 817 | +0.0% | 0 s |
-| 4 | *Combat Venom* | community simulator | - | 405 | -17.6% | 726 | -11.1% | 0 s |
-| 5 | [`combat-ml-raid`](combat-ml-raid.md) | ours: derived (ML search) | 21/30/0 | 388 | -21.0% | 798 | -2.3% | 0 s |
-| 6 | [`daggers-split-open-raid`](daggers-split-open-raid.md) | ours: derived (open search) | 29/22/0 | 382 | -22.3% | 808 | -1.1% | 0 s |
-| 7 | *Combat SS* | community simulator | - | 369 | -24.8% | 695 | -14.9% | 0 s |
-| 8 | *Combat BS* | community simulator | - | 361 | -26.6% | 785 | -3.8% | 0 s |
-| 9 | **[`combat-daggers-raid`](combat-daggers-raid.md)** | ours: hand draft | 21/30/0 | 319 | -35.0% | 693 | -15.2% | 0 s |
-| 10 | [`opt-combat-daggers-raid-raid-dps`](opt-combat-daggers-raid-raid-dps.md) | ours: optimizer | 21/30/0 | 319 | -35.0% | 693 | -15.2% | 0 s |
+| 1 | *Death Mark with Slice* | community simulator | - | 639 | +0.0% | - | - | 0 s |
+| 2 | *Death Mark no Slice* | community simulator | - | 615 | -3.7% | - | - | 0 s |
+| 3 | *Hemo Seal Fate* | community simulator | - | 591 | -7.4% | 812 | -0.6% | 0 s |
+| 4 | *Asn Muti* | community simulator | - | 537 | -16.0% | 817 | +0.0% | 0 s |
+| 5 | *Combat Venom* | community simulator | - | 499 | -21.8% | 726 | -11.1% | 0 s |
+| 6 | [`combat-ml-raid`](combat-ml-raid.md) | ours: derived (ML search) | 21/30/0 | 472 | -26.1% | 798 | -2.3% | 0 s |
+| 7 | [`daggers-split-open-raid`](daggers-split-open-raid.md) | ours: derived (open search) | 29/22/0 | 464 | -27.4% | 808 | -1.1% | 0 s |
+| 8 | *Combat SS* | community simulator | - | 449 | -29.8% | 695 | -14.9% | 0 s |
+| 9 | *Combat BS* | community simulator | - | 438 | -31.4% | 785 | -3.8% | 0 s |
+| 10 | **[`combat-daggers-raid`](combat-daggers-raid.md)** | ours: hand draft | 21/30/0 | 387 | -39.4% | 693 | -15.2% | 0 s |
+| 11 | [`opt-combat-daggers-raid-raid-dps`](opt-combat-daggers-raid-raid-dps.md) | ours: optimizer | 21/30/0 | 387 | -39.4% | 693 | -15.2% | 0 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -112,13 +113,13 @@ Before the pull: at -3: cast Blade Flurry; at -2s: cast Premeditation; at -1s: i
 | 3 | if Blade Flurry is ready and Blood Fury is known: strict sequence: cast Blood Fury; cast Blade Flurry | 0.7 |
 | 4 | if Slice and Dice is up: use every other cooldown when ready | as ready |
 | 5 | if “Gnome Eureka - Should Cast”: strict sequence: wait until energy ≥ 90 | as ready |
-| 6 | if (“Boot Knife Known” and combo points ≤ 3 and energy ≤ 80 or not “Boot Knife Known” and energy ≤ 80): cast Shank | 6.0 |
+| 6 | if (“Boot Knife Known” and combo points ≤ 3 and energy ≤ 80 or not “Boot Knife Known” and energy ≤ 80): cast Shank | 6.1 |
 | 7 | if (not Blade Flurry is known or Blade Flurry is up): cast OffensivePotion | as ready |
 | 8 | if (energy ≤ 15 and not Death Mark is taken or Eureka! is known and energy ≤ 25 and energy ≤ 25 or energy ≤ 25 and Death Mark is on the target) and (combo points < 3 or “Expose - Low Duration” or Eureka! is up): cast Thistle Tea | as ready |
-| 9 | if “At or Below SnD Clipping Threshold” and “Above SnD Point Threshold” and not “Fight About to End” and not “Expose - Prevent Other Finishers”: cast Slice and Dice | 3.3 |
+| 9 | if “At or Below SnD Clipping Threshold” and “Above SnD Point Threshold” and not “Fight About to End” and not “Expose - Prevent Other Finishers”: cast Slice and Dice | 3.2 |
 | 10 | if combo points = 5 and not “SnD Fall Imminent” and energy ≥ current cost and not “Expose - Prevent Other Finishers” and not Elune's Light is up: cast Cold Blood | 0.3 |
 | 11 | if (combo points ≥ 5 or combo points = 4 and Mutilate is known or combo points ≥ 4 and time left on Slice and Dice ≤ 6s and not “SnD Fall Imminent” or combo points ≥ 3 and “Fight About to End”) and not “Expose - Prevent Other Finishers” and not Death Mark is taken: cast Eviscerate | 2.7 |
-| 12 | if not Mutilate is known and not Hemorrhage is known and not “Use Backstab” and “Current Points less than 5” and (not “SnD Fall Imminent” or energy > (current cost + current cost) and not “SnD Fall Imminent” or not “Above SnD Point Threshold” or “In Danger of Energy Capping” or “Expose - Low Duration”) and “Gnome Eureka - Active or Not Ready”: cast Sinister Strike | 14.7 |
+| 12 | if not Mutilate is known and not Hemorrhage is known and not “Use Backstab” and “Current Points less than 5” and (not “SnD Fall Imminent” or energy > (current cost + current cost) and not “SnD Fall Imminent” or not “Above SnD Point Threshold” or “In Danger of Energy Capping” or “Expose - Low Duration”) and “Gnome Eureka - Active or Not Ready”: cast Sinister Strike | 14.9 |
 
 Lines of the simulator's rotation these builds never cast: cast Expose Armor, cast Ambush, cast Vanish, cast Hemorrhage, cast Backstab (a switch this rotation keeps off); cast Preparation (needs the Preparation talent); cast Blood Fury, cast Elune's Light, cast Eureka!, cast Rupture (its condition never held in these fights); cast Adrenaline Rush, strict sequence: cast Blood Fury; cast Adrenaline Rush, strict sequence: cast Elune's Light; cast Adrenaline Rush (needs the Adrenaline Rush talent); cast Premeditation (needs the Premeditation talent); cast Death Mark (needs the Death Mark talent); cast Ghostly Strike (needs the Ghostly Strike talent); cast Mutilate (needs the Mutilate talent); cast Hemorrhage (needs the Hemorrhage talent).
 
@@ -126,13 +127,13 @@ Damage by ability:
 
 | Ability | [`combat-daggers-raid`](combat-daggers-raid.md) |
 |---|---|
-| Auto Attack | 47% |
+| Auto Attack | 46% |
+| Item and consumable procs | 18% |
 | Sinister Strike | 18% |
-| Item and consumable procs | 16% |
 | Eviscerate | 14% |
-| Goblin Sapper Charge | 2% |
 | Shank | 2% |
 | Garrote | 2% |
+| Dragonbreath Chili | 1% |
 
 ## Notes
 

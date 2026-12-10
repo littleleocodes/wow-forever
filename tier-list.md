@@ -4,7 +4,7 @@ Every spec of every class, by the build its raid page recommends. Tiers by how f
 
 ## Damage
 
-DPS in a full raid: a 3-minute fight against a raid boss with every raid buff and debuff up, phase-1 gear from one item pool for every spec, racials off. The community's combat simulator (the official wowsims/forever simulator at 9d41fb0 (client 1.60.1.71309)) with this project's patches and tuned rotations: a model of the beta, not a measurement in the game. Patches that move whole classes (from Forever's client and community numbers, `_reference/data/raidsim/patches/README.md`): hunter pets scale with the hunter's gear and warlock demons with the warlock's (Forever's client numbers), and a pet's swing follows the official simulator's own rule since 2026-11-19. The boss is a Beast (a creature type no worn item names, so no item's bonus against a type counts; the page runs of 2026-12-08), which hunters' Track Beasts and Improved Tracking count. Pet scaling is the largest difference from MythicSim's tier list (its engine gives pets nothing from the hunter; [our comparison](_reference/mythicsim-comparison.md)), which also ranks in dungeon gear without trinkets.
+DPS in a full raid: a 3-minute fight against a raid boss with every raid buff and debuff up, phase-1 gear from one item pool for every spec, racials off. The community's combat simulator (the official wowsims/forever simulator at 14ebe87 (client 1.60.1.71346)) with this project's patches and tuned rotations: a model of the beta, not a measurement in the game. Patches that move whole classes (from Forever's client and community numbers, `_reference/data/raidsim/patches/README.md`): hunter pets scale with the hunter's gear and warlock demons with the warlock's (Forever's client numbers), and a pet's swing follows the official simulator's own rule since 2026-11-19. The boss is a Beast (a creature type no worn item names, so no item's bonus against a type counts; the page runs of 2026-12-08), which hunters' Track Beasts and Improved Tracking count. Pet scaling is the largest difference from MythicSim's tier list (its engine gives pets nothing from the hunter; [our comparison](_reference/mythicsim-comparison.md)), which also ranks in dungeon gear without trinkets.
 
 | Tier | Spec | Build | Full raid DPS | Behind the best |
 |---|---|---|---|---|
@@ -14,27 +14,27 @@ DPS in a full raid: a 3-minute fight against a raid boss with every raid buff an
 | **A** | [Shaman: Enhancement](shaman/raid/enhancement.md) | 18/31/2 | 1039 | 7.8% |
 | **A** | [Rogue: Combat](rogue/raid/combat.md) | 21/30/0 | 1037 | 8.0% |
 | **A** | [Druid: Feral Combat](druid/raid/feral-combat.md) | 9/32/10 | 1031 | 8.6% |
-| **B** | [Hunter: Marksmanship](hunter/raid/marksmanship.md) | 7/39/5 | 1001 | 11.2% |
+| **B** | [Hunter: Marksmanship](hunter/raid/marksmanship.md) | 7/39/5 | 1004 | 11.0% |
+| **B** | [Hunter: Survival](hunter/raid/survival.md) | 16/4/31 | 1001 | 11.2% |
 | **B** | [Shaman: Elemental-Enhancement](shaman/raid/elemental-enhancement.md) | 17/29/5 | 998 | 11.4% |
-| **B** | [Hunter: Survival](hunter/raid/survival.md) | 16/4/31 | 996 | 11.6% |
 | **B** | [Rogue: Daggers (split)](rogue/raid/daggers-split.md) | 29/22/0 | 996 | 11.7% |
-| **B** | [Warlock: Demonology](warlock/raid/demonology.md) | 2/31/18 | 994 | 11.8% |
 | **B** | [Warrior: Fury](warrior/raid/fury.md) | 17/32/2 | 993 | 11.9% |
+| **B** | [Hunter: Beast-Survival](hunter/raid/beast-survival.md) | 16/10/25 | 990 | 12.2% |
 | **B** | [Warlock: Affliction](warlock/raid/affliction.md) | 35/11/5 | 987 | 12.4% |
-| **B** | [Hunter: Beast-Survival](hunter/raid/beast-survival.md) | 16/10/25 | 986 | 12.6% |
-| **B** | [Hunter: Beast-Marks](hunter/raid/beast-marks.md) | 27/22/2 | 970 | 14.0% |
-| **B** | [Hunter: Beast Mastery](hunter/raid/beast-mastery.md) | 31/20/0 | 969 | 14.0% |
-| **B** | [Warlock: Destruction](warlock/raid/destruction.md) | 18/0/33 | 950 | 15.8% |
+| **B** | [Warlock: Demonology](warlock/raid/demonology.md) | 2/31/18 | 983 | 12.8% |
+| **B** | [Hunter: Beast Mastery](hunter/raid/beast-mastery.md) | 31/20/0 | 976 | 13.4% |
+| **B** | [Hunter: Beast-Marks](hunter/raid/beast-marks.md) | 27/22/2 | 975 | 13.5% |
 | **B** | [Warrior: Arms](warrior/raid/arms.md) | 32/19/0 | 949 | 15.8% |
 | **B** | [Mage: Fire](mage/raid/fire.md) | 17/31/3 | 945 | 16.2% |
+| **B** | [Warlock: Destruction](warlock/raid/destruction.md) | 18/0/33 | 940 | 16.6% |
 | **B** | [Paladin: Retribution](paladin/raid/retribution.md) | 14/6/31 | 937 | 16.9% |
 | **B** | [Mage: Arcane](mage/raid/arcane.md) | 32/16/3 | 921 | 18.4% |
 | **B** | [Priest: Shadow](priest/raid/shadow.md) | 16/0/35 | 920 | 18.4% |
 | **B** | [Paladin: Shockadin](paladin/raid/shockadin.md) | 23/0/28 | 916 | 18.7% |
 | **C** | [Druid: Balance](druid/raid/balance.md) | 34/0/17 | 873 | 22.5% |
 | **C** | [Mage: Frostfire](mage/raid/frostfire.md) | 0/29/22 | 871 | 22.8% |
-| **C** | [Warlock: Shadow Bolt hybrid](warlock/raid/shadow-bolt-hybrid.md) | 30/0/21 | 871 | 22.8% |
 | **C** | [Shaman: Elemental](shaman/raid/elemental.md) | 31/11/9 | 865 | 23.2% |
+| **C** | [Warlock: Shadow Bolt hybrid](warlock/raid/shadow-bolt-hybrid.md) | 30/0/21 | 861 | 23.6% |
 | **C** | [Mage: Frost](mage/raid/frost.md) | 17/2/32 | 854 | 24.3% |
 | **C** | [Paladin: Prot-Ret](paladin/raid/prot-ret.md) | 10/12/29 | 801 | 29.0% |
 | **C** | [Mage: Arcane-Frost](mage/raid/arcane-frost.md) | 28/10/13 | 762 | 32.4% |
@@ -77,10 +77,10 @@ The tiers above run with racials off. With them on, the race matters by this muc
 | [Hunter: Marksmanship](hunter/raid/marksmanship.md) | Skyborne (Windshaper) | 4.5% (Dwarf) |
 | [Shaman: Elemental-Enhancement](shaman/raid/elemental-enhancement.md) | Skyborne (Windshaper) | 6.2% (Troll) |
 | [Rogue: Daggers (split)](rogue/raid/daggers-split.md) | Skyborne (Windshaper) | 6.4% (Dwarf) |
-| [Warlock: Demonology](warlock/raid/demonology.md) | Human | 1.8% (Troll) |
 | [Warrior: Fury](warrior/raid/fury.md) | Skyborne (Windshaper) | 6.7% (Dwarf) |
-| [Hunter: Beast-Marks](hunter/raid/beast-marks.md) | Skyborne (Windshaper) | 4.9% (Dwarf) |
+| [Warlock: Demonology](warlock/raid/demonology.md) | Human | 1.8% (Troll) |
 | [Hunter: Beast Mastery](hunter/raid/beast-mastery.md) | Skyborne (Windshaper) | 4.9% (Dwarf) |
+| [Hunter: Beast-Marks](hunter/raid/beast-marks.md) | Skyborne (Windshaper) | 4.9% (Dwarf) |
 | [Warrior: Arms](warrior/raid/arms.md) | Skyborne (Windshaper) | 6.1% (Gnome) |
 | [Mage: Fire](mage/raid/fire.md) | Skyborne (High Order) | 6.8% (Troll) |
 | [Paladin: Retribution](paladin/raid/retribution.md) | Human | 0.7% (Undead) |
@@ -89,8 +89,8 @@ The tiers above run with racials off. With them on, the race matters by this muc
 | [Paladin: Shockadin](paladin/raid/shockadin.md) | Human | 0.6% (Dwarf) |
 | [Druid: Balance](druid/raid/balance.md) | Skyborne (Windshaper) | 6.2% (Night Elf) |
 | [Mage: Frostfire](mage/raid/frostfire.md) | Skyborne (High Order) | 4.8% (Troll) |
-| [Warlock: Shadow Bolt hybrid](warlock/raid/shadow-bolt-hybrid.md) | Human | 2.0% (Troll) |
 | [Shaman: Elemental](shaman/raid/elemental.md) | Skyborne (Windshaper) | 6.8% (Dwarf) |
+| [Warlock: Shadow Bolt hybrid](warlock/raid/shadow-bolt-hybrid.md) | Human | 2.0% (Troll) |
 | [Mage: Frost](mage/raid/frost.md) | Skyborne (High Order) | 7.1% (Troll) |
 | [Paladin: Prot-Ret](paladin/raid/prot-ret.md) | Human | 0.7% (Undead) |
 | [Priest: Smite](priest/raid/smite.md) | Undead | 1.1% (Dwarf) |
@@ -142,5 +142,5 @@ The trinket pair in each spec's own gear sets (damage specs and tanks: raced in 
 | [Warrior: Protection](warrior/raid/protection.md) (tank) | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437), [Royal Seal of Eldre'Thalas](https://www.wowhead.com/forever/item=18466) | [Adaptive Combat Assistant](https://www.wowhead.com/forever/item=272437), [Arena Grand Master](https://www.wowhead.com/forever/item=19024) |
 
 ---
-*Generated by `_reference/data/render_tier_list.py` on 2026-12-10 from the pages' own picks and numbers (talent and spell data: client build 1.60.1.71309; raid numbers: wowsims/forever at 9d41fb0 (client 71309)). Simulations, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/render_tier_list.py` on 2026-12-10 from the pages' own picks and numbers (talent and spell data: client build 1.60.1.71309; raid numbers: wowsims/forever at 14ebe87 (client 71346)). Simulations, not in-game measurements. Do not hand-edit.*
 

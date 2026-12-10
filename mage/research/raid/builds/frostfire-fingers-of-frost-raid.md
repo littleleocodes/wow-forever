@@ -60,15 +60,15 @@ A Frostfire Bolt build the user brought on 2026-10-06 (talentsforever.com link):
 
 ## Rank among our builds and the community simulator's
 
-**1 of 5** for `frostfire-raid` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**1 of 5** for `frostfire-raid` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`frostfire-fingers-of-frost-raid`](frostfire-fingers-of-frost-raid.md)** | ours: hand draft | 0/29/22 | 528 | +0.0% | 765 | -1.9% | 38 s |
-| 2 | [`frostfire-ml-raid`](frostfire-ml-raid.md) | ours: derived (ML search) | 0/29/22 | 525 | -0.6% | 775 | -0.6% | 42 s |
-| 3 | [`frostfire-raid`](frostfire-raid.md) | ours: hand draft | 7/31/13 | 503 | -4.7% | 703 | -9.9% | 35 s |
-| 4 | [`frostfire-ffb-raid`](frostfire-ffb-raid.md) | ours: derived (simulator preset) | 0/29/22 | 498 | -5.6% | 780 | +0.0% | 50 s |
-| 5 | *FFB* | community simulator | - | 498 | -5.6% | 780 | +0.0% | 50 s |
+| 1 | **[`frostfire-fingers-of-frost-raid`](frostfire-fingers-of-frost-raid.md)** | ours: hand draft | 0/29/22 | 542 | +0.0% | 765 | -1.9% | 39 s |
+| 2 | [`frostfire-ml-raid`](frostfire-ml-raid.md) | ours: derived (ML search) | 0/29/22 | 538 | -0.7% | 775 | -0.6% | 42 s |
+| 3 | [`frostfire-raid`](frostfire-raid.md) | ours: hand draft | 7/31/13 | 514 | -5.2% | 703 | -9.9% | 37 s |
+| 4 | [`frostfire-ffb-raid`](frostfire-ffb-raid.md) | ours: derived (simulator preset) | 0/29/22 | 512 | -5.6% | 780 | +0.0% | 50 s |
+| 5 | *FFB* | community simulator | - | 512 | -5.6% | 780 | +0.0% | 50 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -84,7 +84,7 @@ Before the pull: cast Headmaster's Charge; cast Pyroblast.
 | 3 | if stacks of Fire Vulnerability on the target = 5: use every other cooldown when ready | as ready |
 | 4 | if stacks of Heating Up on you = 3 and not Pyroblast is being cast: cast Pyroblast | 2.9 |
 | 5 | if stacks of Fingers of Frost on you < 2: cast Fire Blast | 4.8 |
-| 6 | cast Frostfire Bolt | 11.3 |
+| 6 | cast Frostfire Bolt | 11.2 |
 
 Lines of the simulator's rotation these builds never cast: strict sequence: cast Read Leyline; channel Evocation (stop it when mana % ≥ 99%) (its condition never held in these fights).
 
@@ -96,7 +96,7 @@ Damage by ability:
 | Pyroblast | 21% |
 | Fire Blast | 15% |
 | Ignite | 12% |
-| Scorch | 8% |
+| Scorch | 7% |
 | Demonic Rune | 1% |
 
 ## Notes

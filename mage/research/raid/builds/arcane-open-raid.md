@@ -63,14 +63,14 @@ The Arcane raid build the open talent search found on 2026-11-11: every legal 51
 
 ## Rank among our builds and the community simulator's
 
-**1 of 4** for `arcane-dps` by training-dummy DPS in the community simulator (wowsims/forever 03b1a2c (client 71037)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
+**3 of 4** for `arcane-dps` by training-dummy DPS in the community simulator (wowsims/forever 14ebe87 (client 71346)); full ranking and the other builds' rotations: [raid README](../README.md), [raid rotations](../rotation.md).
 
 | Rank | Build | By | Split | Dummy DPS | vs best | Raid DPS | vs best in a raid | Out of mana on the dummy |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **[`arcane-open-raid`](arcane-open-raid.md)** | ours: derived (open search) | 31/17/3 | 579 | +0.0% | 824 | -0.6% | 4 s |
-| 2 | [`arcane-fire-raid`](arcane-fire-raid.md) | ours: derived (simulator preset) | 32/16/3 | 578 | -0.1% | 829 | +0.0% | 3 s |
-| 3 | *Arcane Fire* | community simulator | - | 578 | -0.1% | 829 | +0.0% | 3 s |
-| 4 | [`arcane-blast-raid`](arcane-blast-raid.md) | ours: hand draft | 31/13/7 | 557 | -3.8% | 693 | -16.5% | 4 s |
+| 1 | [`arcane-fire-raid`](arcane-fire-raid.md) | ours: derived (simulator preset) | 32/16/3 | 589 | +0.0% | 829 | +0.0% | 4 s |
+| 2 | *Arcane Fire* | community simulator | - | 589 | +0.0% | 829 | +0.0% | 4 s |
+| 3 | **[`arcane-open-raid`](arcane-open-raid.md)** | ours: derived (open search) | 31/17/3 | 588 | -0.1% | 824 | -0.6% | 6 s |
+| 4 | [`arcane-blast-raid`](arcane-blast-raid.md) | ours: hand draft | 31/13/7 | 570 | -3.3% | 693 | -16.5% | 5 s |
 
 ## Rotation (community simulator, training dummy)
 
@@ -125,10 +125,10 @@ Before the pull: at -2s: if Ice Barrier is known: cast Ice Barrier.
 | # | Priority (the first line whose condition holds is cast) | [`arcane-open-raid`](arcane-open-raid.md) casts/min |
 |---|---|---|
 | 1 | use every other cooldown when ready | as ready |
-| 2 | if Missile Barrage is up: cast Arcane Missiles | 3.6 |
-| 3 | cast Fire Blast | 7.1 |
+| 2 | if Missile Barrage is up: cast Arcane Missiles | 3.5 |
+| 3 | cast Fire Blast | 7.0 |
 | 4 | if Arcane Blast is up and time left on Arcane Blast < cast time of Arcane Blast: cast Arcane Blast | 6.3 |
-| 5 | cast Arcane Wrath | 5.5 |
+| 5 | cast Arcane Wrath | 5.4 |
 | 6 | if stacks of Arcane Blast on you ≥ 1.5 and time left in the fight ≥ 10s: cast Frostbolt | 3.5 |
 | 7 | cast Arcane Blast | 6.3 |
 | 8 | cast Robe of the Archmage | as ready |
@@ -141,9 +141,9 @@ Damage by ability:
 | Ability | [`arcane-open-raid`](arcane-open-raid.md) |
 |---|---|
 | Arcane Wrath | 30% |
-| Arcane Missiles | 25% |
+| Arcane Missiles | 24% |
 | Fire Blast | 18% |
-| Arcane Blast | 13% |
+| Arcane Blast | 14% |
 | Frostbolt | 11% |
 | Ignite | 2% |
 | Demonic Rune | 1% |
