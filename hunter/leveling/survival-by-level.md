@@ -99,7 +99,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Aspect of the Monkey** (4) stays on from here to 30: more dodges, and from 16 each dodge lights up **Mongoose Bite**. No key, click it.
 - **Arcane Shot** (6) and **Concussive Shot** (8) are ranged tools, and the fight lab's melee hunter never casts **Hunter's Mark**. Walk in instead.
 
-*Fight lab, seconds per kill: 12 at level 4, 14 at level 9. Presses per kill at level 4: Claw 2.8, Melee (off-hand) 1.5, Melee 1.2, Auto Shot 1.1, Growl 1.1, Bite 1.0, Serpent Sting 1.0, Raptor Strike 0.3.*
+*Fight lab, seconds per kill: 12 at level 4, 14 at level 9. Presses per kill at level 4: Claw 2.8, Melee (off-hand) 1.5, Melee 1.2, Auto Shot 1.1, Growl 1.1, Bite 1.0, Serpent Sting 1.0, Raptor Strike 0.4.*
 
 ## Levels 10-15: The pet, and talents begin
 
@@ -124,7 +124,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Call Pet**, **Feed Pet** and **Revive Pet** (10) are between-fights buttons. **Aspect of the Hawk** (10) is for ranged hunters.
 - **Mend Pet** (12) when the pet drops below a third of its health. **Wing Clip** (12) stops a mob that runs.
 
-*Fight lab, seconds per kill: 14 at level 10, 17 at level 15. Presses per kill at level 10: Claw 3.9, Melee (off-hand) 2.1, Melee 1.6, Growl 1.3, Auto Shot 1.1, Serpent Sting 1.0, Bite 1.0, Raptor Strike 0.5.*
+*Fight lab, seconds per kill: 14 at level 10, 17 at level 15. Presses per kill at level 10: Claw 4.0, Melee (off-hand) 2.2, Melee 1.7, Growl 1.3, Auto Shot 1.1, Serpent Sting 1.0, Bite 1.0, Raptor Strike 0.5.*
 
 ## Levels 16-19: Immolation Trap and Mongoose Bite
 
@@ -152,7 +152,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Deflection** (17-19) adds 3% to your parry chance. Nothing to press.
 - **Multi-Shot** (18) is a ranged spell. Not for this build.
 
-*Fight lab, seconds per kill: 16 at level 16. Presses per kill at level 16: Claw 4.7, Melee (off-hand) 2.9, Melee 2.2, Growl 1.8, Auto Shot 1.1, Bite 1.0, Serpent Sting 1.0, Raptor Strike 0.6, Immolation Trap 0.5.*
+*Fight lab, seconds per kill: 16 at level 16. Presses per kill at level 16: Claw 4.8, Melee (off-hand) 3.0, Melee 2.4, Growl 1.9, Auto Shot 1.1, Bite 1.0, Serpent Sting 1.0, Raptor Strike 0.7, Immolation Trap 0.5.*
 
 ## Levels 20-25: Freezing Trap
 
@@ -180,7 +180,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Freezing Trap** (20): drop it before a pull that will bring two mobs; the second one stands frozen.
 - **Aspect of the Cheetah** (20) is for the road. **Aimed Shot** (20) is a ranged spell: not for this build.
 
-*Fight lab, seconds per kill: 16 at level 20, 18 at level 25. Presses per kill at level 20: Claw 4.7, Melee (off-hand) 3.0, Melee 2.3, Growl 1.8, Auto Shot 1.2, Bite 1.0, Serpent Sting 1.0, Raptor Strike 0.7, Immolation Trap 0.5.*
+*Fight lab, seconds per kill: 17 at level 20, 19 at level 25. Presses per kill at level 20: Claw 4.8, Melee (off-hand) 3.1, Melee 2.4, Growl 1.9, Auto Shot 1.2, Bite 1.0, Serpent Sting 1.0, Raptor Strike 0.7, Immolation Trap 0.5.*
 
 ## Levels 26-29: Rapid Fire
 
@@ -208,7 +208,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Rapid Fire** speeds your melee swings as well as your shots. The fight lab casts it at the start of every fight it is ready for, on a 5-minute cooldown.
 - **Frost Trap** (28) is a slow field for packs and escapes.
 
-*Fight lab, seconds per kill: 18 at level 26. Presses per kill at level 26: Claw 5.0, Melee (off-hand) 3.4, Melee 2.7, Growl 2.0, Auto Shot 1.2, Bite 1.1, Serpent Sting 1.0, Raptor Strike 0.8, Immolation Trap 0.5.*
+*Fight lab, seconds per kill: 19 at level 26. Presses per kill at level 26: Claw 5.1, Melee (off-hand) 3.6, Melee 2.9, Growl 2.1, Auto Shot 1.2, Bite 1.1, Serpent Sting 1.0, Raptor Strike 0.8, Immolation Trap 0.5.*
 
 ## Levels 30-39: Feign Death, Aspect of the Beast
 
@@ -238,7 +238,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Survivalist's Discipline** (33-34) cuts the trap's cooldown by 40%. **Lethal Attacks** (35-39): 5% more crit.
 - **Counterattack** and **Deterrence** belong to other builds. This one does not take them. **Strider Kick** comes at 54.
 
-*Fight lab, seconds per kill: 19 at level 30, 21 at level 39. Presses per kill at level 30: Claw 5.4, Melee (off-hand) 4.0, Melee 3.2, Growl 2.3, Bite 1.3, Auto Shot 1.2, Serpent Sting 1.0, Raptor Strike 0.8, Immolation Trap 0.5.*
+*Fight lab, seconds per kill: 19 at level 30, 22 at level 39. Presses per kill at level 30: Claw 5.5, Melee (off-hand) 4.2, Melee 3.4, Growl 2.4, Bite 1.3, Auto Shot 1.2, Serpent Sting 1.0, Raptor Strike 0.8, Immolation Trap 0.5.*
 
 ## Levels 40-53: Nothing new to press
 
@@ -265,7 +265,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Efficiency** (50-51): your shots, stings and strikes 6% cheaper. **Improved Stings** (52): its third point, **Serpent Sting** 20% stronger. **Survival Tactics** (53): its second point, +10% chance to hit with your traps and **Feign Death**.
 - **Explosive Trap** (34) replaces **Immolation Trap** when two or more mobs stand at your feet: they share the cooldown.
 
-*Fight lab, seconds per kill: 22 at level 40, 22 at level 50, 23 at level 53. Presses per kill at level 40: Claw 5.8, Melee (off-hand) 4.8, Melee 4.0, Growl 2.7, Bite 1.6, Auto Shot 1.2, Serpent Sting 1.0, Immolation Trap 1.0, Raptor Strike 0.8.*
+*Fight lab, seconds per kill: 22 at level 40, 22 at level 50, 23 at level 53. Presses per kill at level 40: Claw 5.9, Melee (off-hand) 4.9, Melee 4.1, Growl 2.8, Bite 1.7, Auto Shot 1.2, Serpent Sting 1.0, Immolation Trap 1.0, Raptor Strike 0.9.*
 
 ## Levels 54-60: Strider Kick
 
@@ -295,7 +295,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Efficiency** (55-57) makes your strikes and stings cheaper, 12% at four points. **Careful Aim** (58-59): its fourth and fifth points, attack power from all of your Intellect. **Trueshot Aura** (60): 20 ranged attack power for you and your party.
 - **Explosive Trap** (34) replaces **Immolation Trap** when two or more mobs stand at your feet: they share the cooldown.
 
-*Fight lab, seconds per kill: 23 at level 54, 23 at level 60. Presses per kill at level 54: Claw 5.9, Melee (off-hand) 4.9, Melee 4.3, Growl 2.9, Bite 1.6, Auto Shot 1.2, Serpent Sting 1.0, Immolation Trap 1.0, Strider Kick 1.0, Raptor Strike 0.7, Mongoose Bite 0.1.*
+*Fight lab, seconds per kill: 23 at level 54, 23 at level 60. Presses per kill at level 54: Claw 6.0, Melee (off-hand) 5.0, Melee 4.5, Growl 2.9, Bite 1.7, Auto Shot 1.2, Serpent Sting 1.0, Immolation Trap 1.0, Strider Kick 1.0, Raptor Strike 0.7, Mongoose Bite 0.2.*
 
 ## Between fights
 
@@ -310,4 +310,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - Marksmanship, Beast Mastery and Beast-Marks are the ranged hunters: [Marksmanship](marksmanship-by-level.md), [Beast Mastery](beast-mastery-by-level.md), [Beast-Marks](beast-marks-by-level.md).
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-09: the stages are hand-kept in `_reference/data/level-guides/hunter.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71309) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-10: the stages are hand-kept in `_reference/data/level-guides/hunter.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71309) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

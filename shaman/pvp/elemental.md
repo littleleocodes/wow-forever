@@ -64,21 +64,19 @@ The 2026-12-04 tuning raised three talents: Call of Thunder and Lightning Master
 
 This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
 
-The duel lab still plays the shaman's numbers from before the 2026-12-04 tuning (Call of Thunder, Maelstrom Weapon); they come in with the December re-pin.
-
 | Build | Source | Duels won against the field | Easiest | Hardest |
 |---|---|---|---|---|
-| [30/0/21](https://talentsforever.com/shaman/60/050530120312134--05300213140101-12) | Wowhead (Lucenia) (its "Ele/Resto hybrid": damage and healing with Nature's Swiftness (30 Elemental points: Elemental by this project's rule)) | 45% | Mage 100% | Warlock 0% |
-| [40/11/0](https://talentsforever.com/shaman/60/4503331323121351-25120001--12) | Forever Battlegrounds (Rag) (defender: totem control, Fire Nova and wider Earthbind roots) | 41% | Druid 97% | Warlock 0% |
-| [40/11/0](https://talentsforever.com/shaman/60/4505331303121351-05500001--12) | Forever Battlegrounds (Rag) | 41% | Druid 96% | Warlock 0% |
-| [31/20/0](https://talentsforever.com/shaman/60/1500331303121341-2552000103002--12) | RankedBoost | 22% | Mage 90% | Warlock 0% |
-| [33/18/0](https://talentsforever.com/shaman/60/0505301303121351-2522000130012--12) | Wowhead (Lucenia) | 21% | Mage 84% | Warlock 0% |
-| [33/18/0](https://talentsforever.com/shaman/60/5505301003101351-0552000130002--12) | WoWForeverBuilds | 21% | Mage 71% | Warlock 0% |
+| [30/0/21](https://talentsforever.com/shaman/60/050530120312134--05300213140101-12) | Wowhead (Lucenia) (its "Ele/Resto hybrid": damage and healing with Nature's Swiftness (30 Elemental points: Elemental by this project's rule)) | 44% | Mage 100% | Warlock 0% |
+| [40/11/0](https://talentsforever.com/shaman/60/4503331323121351-25120001--12) | Forever Battlegrounds (Rag) (defender: totem control, Fire Nova and wider Earthbind roots) | 40% | Druid 97% | Warlock 0% |
+| [40/11/0](https://talentsforever.com/shaman/60/4505331303121351-05500001--12) | Forever Battlegrounds (Rag) | 39% | Druid 96% | Warlock 0% |
+| [31/20/0](https://talentsforever.com/shaman/60/1500331303121341-2552000103002--12) | RankedBoost | 21% | Mage 92% | Warlock 0% |
+| [33/18/0](https://talentsforever.com/shaman/60/5505301003101351-0552000130002--12) | WoWForeverBuilds | 20% | Mage 83% | Warlock 0% |
+| [33/18/0](https://talentsforever.com/shaman/60/0505301303121351-2522000130012--12) | Wowhead (Lucenia) | 20% | Mage 90% | Warlock 0% |
 
 240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
 
-- **The lab's own duel build:** 30/0/21, 44% of duels (duelled on 2026-12-07 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/shaman/60/050432120310135--05304103120101-12); every tree's search is on [the research page](../research/pvp/README.md)).
-- **Where the two differ** (the lab's build first, then the Wowhead (Lucenia) build): the druid 91% and 28%, the shaman 54% and 2%, the paladin 62% and 13%, the rogue 85% and 48%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **The lab's own duel build:** 30/0/21, 44% of duels (duelled on 2026-12-10 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/shaman/60/050432120310135--05304103120101-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Wowhead (Lucenia) build): the druid 91% and 28%, the shaman 58% and 1%, the paladin 62% and 13%, the rogue 76% and 35%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
 - **What wins those duels for the lab's build:** its Restoration points more than one talent. The lab's build heals about twice as much (Nature's Swiftness, Water Shield and Mana Tide Totem: 3,887 healing a duel against the paladin, against 1,988) and lands more Lightning Bolts (5.3 a duel against the druid, against 2.1; 4.6 against the paladin, against 1.6). The Wowhead build spends global cooldowns on Ghost Wolf, instant with Improved Ghost Wolf (2.3 a duel against the paladin), which the lab's AI uses to run rather than to fight.
 - **It agrees on:** Concussion, Elemental Alacrity, Elemental Focus, Eye of the Storm, Earthbound, Call of Thunder, Lightning Overload, Elemental Fury.
 - **It leaves out:** Lightning Mastery (4 of 4 sources take 1; it takes 0), Thundering Strikes (4 of 4 sources take 5; it takes 0), Ancestral Knowledge (4 of 4 sources take 2-5; it takes 0), Shamanistic Focus (4 of 4 sources take 1; it takes 0), Convection (3 of 4 sources take 1-5; it takes 0), Reverberation (3 of 4 sources take 5; it takes 4), Elemental Warding (3 of 4 sources take 3; it takes 2), Elemental Reach (3 of 4 sources take 2; it takes 0), Guardian Totems (3 of 4 sources take 2; it takes 0), Improved Ghost Wolf (3 of 4 sources take 2; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown; the others carry their measured cost below.
@@ -95,5 +93,5 @@ More: [the research page](../research/pvp/README.md) (the duel lab's searches an
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-09 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-10 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

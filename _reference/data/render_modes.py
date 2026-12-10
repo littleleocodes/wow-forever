@@ -2581,6 +2581,8 @@ def class_pages(cls):
                  f"[{cls.capitalize()}](../README.md) > [{SM.MODE_TITLE[mode]}](README.md) > {SM.spec_name(cls, spec)}", ""]
             if mode == "raid" and page_texts(cls, spec).get("banner"):   # (2026-12-01, stage (e)) Balance's rework
                 o += [f"> **{page_texts(cls, spec)['banner']}**", ""]
+            if mode == "leveling" and page_texts(cls, spec).get("leveling_banner"):   # (2026-12-10, R4: the pets' auto attack cut)
+                o += [f"> {page_texts(cls, spec)['leveling_banner']}", ""]
             if mode == "raid" and spec in raid_pending(cls):
                 o += [f"> **Raid search still running:** {raid_pending(cls)[spec]} The build and numbers on this page will change when it "
                       "ends.", ""]

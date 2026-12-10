@@ -77,20 +77,18 @@ Every source but Wowhead's Standard PvP page was written before the 2026-12-04 t
 
 This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
 
-The duel lab still plays the rogue's numbers from before the 2026-12-04 tuning; they come in with the December re-pin.
-
 | Build | Source | Duels won against the field | Easiest | Hardest |
 |---|---|---|---|---|
-| [16/4/31](https://talentsforever.com/rogue/60/30530020201-31-302230231321021141-12) | WoWForeverBuilds | 35% | Druid 89% | Hunter 3% |
-| [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | Skill-Capped | 34% | Druid 85% | Hunter 3% |
-| [17/0/34](https://talentsforever.com/rogue/60/30530021201--035203231321011151-12) | Forever Battlegrounds (Rag) (bleed pressure (Hemorrhage, Death Mark)) | 30% | Druid 78% | Hunter 1% |
-| [5/17/29](https://talentsforever.com/rogue/60/005-30500322002-3322032313210211-12) | RankedBoost | 27% | Druid 88% | Paladin 0% |
-| [16/0/35](https://talentsforever.com/rogue/60/30530020201--035233231321221101-12) | Forever Battlegrounds (Rag) | 19% | Druid 70% | Hunter 0% |
+| [16/4/31](https://talentsforever.com/rogue/60/30530020201-31-302230231321021141-12) | WoWForeverBuilds | 48% | Druid 96% | Hunter 6% |
+| [16/7/28](https://talentsforever.com/rogue/60/30502021201-3200002-0232132313211211-12) | Skill-Capped | 46% | Druid 94% | Hunter 5% |
+| [17/0/34](https://talentsforever.com/rogue/60/30530021201--035203231321011151-12) | Forever Battlegrounds (Rag) (bleed pressure (Hemorrhage, Death Mark)) | 43% | Druid 88% | Hunter 2% |
+| [5/17/29](https://talentsforever.com/rogue/60/005-30500322002-3322032313210211-12) | RankedBoost | 36% | Druid 90% | Hunter 3% |
+| [16/0/35](https://talentsforever.com/rogue/60/30530020201--035233231321221101-12) | Forever Battlegrounds (Rag) | 29% | Druid 83% | Hunter 1% |
 
 240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
 
-- **The lab's own duel build:** 21/0/30, 45% of duels (duelled on 2026-12-07 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/rogue/60/01530310211301--31221223130102115-12); every tree's search is on [the research page](../research/pvp/README.md)).
-- **Where the two differ** (the lab's build first, then the Skill-Capped build): the priest 49% and 16%, the warlock 50% and 25%, the shaman 65% and 41%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **The lab's own duel build:** 21/0/30, 58% of duels (duelled on 2026-12-10 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/rogue/60/01530310211301--31221223130102115-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Skill-Capped build): the priest 78% and 49%, the shaman 78% and 51%, the paladin 30% and 5%, the warlock 68% and 58%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
 - **What wins those duels for the lab's build:** more combo points. The lab's build takes Boot Knife 5 (Shank adds 2), Ruthlessness 3 and Setup 3, which the Skill-Capped build skips, and Improved and Vile Poisons; it finishes with Eviscerate 1.7 to 2.9 times a duel against 0.6 to 1.5, for 1.3 to 1.9 times the Eviscerate damage, while the Skill-Capped build presses more Hemorrhage. Skill-Capped spends the points on Elusiveness, Improved Gouge, Improved Sprint and Coup de Grace. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/rogue-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)
 - **It agrees on:** Malice, Opportunity, Dirty Deeds, Dirty Tricks, Initiative, Premeditation, Serrated Blades, Ghostly Strike, Heightened Senses, Preparation, Hemorrhage, Lethality, Cold Blood, Camouflage.
 - **It leaves out:** Elusiveness (4 of 4 sources take 2; it takes 0), Improved Gouge (3 of 4 sources take 3; it takes 0), Vigor (3 of 4 sources take 2; it takes 1), Coup de Grace (3 of 4 sources take 3; it takes 0), Master of Deception (3 of 4 sources take 2-3; it takes 1), Improved Ambush (3 of 4 sources take 3; it takes 2). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown; the others carry their measured cost below.
@@ -107,5 +105,5 @@ More: [the research page](../research/pvp/README.md) (the duel lab's searches an
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-09 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-10 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

@@ -92,7 +92,6 @@
     "2026-12-04 (rogue tuning): Mutilate (100% weapon damage and 44 a weapon, +50% on poisoned targets); Hemorrhage (145% weapon damage, 210% with a dagger, bleed bonus 40%); Aggression 10/20/30%; Dual Wield Specialization 50/100%; Boot Knife's Shank also takes 10 Energy off the next finisher; Eviscerate, Garrote (+17%), Rupture, Instant Poison (+20%) and Deadly Poison (+33%) up."
    ],
    "hotfix_verdict": "Every source but Wowhead's Standard PvP page was written before the 2026-12-04 tuning or may have been: Forever Battlegrounds' pages carry that date, but its Assassination and Combat text gives the old Mutilate, Aggression and Dual Wield Specialization numbers, and its Subtlety text says nothing either way. The tuning changed talents these builds choose between (Mutilate, Hemorrhage, Aggression, Dual Wield Specialization, Boot Knife): their builds are marked, and kept until sources written after the change exist.",
-   "lab_caveat": "The duel lab still plays the rogue's numbers from before the 2026-12-04 tuning; they come in with the December re-pin.",
    "common_reasons": [
     {"talents": ["Heightened Senses"], "why": "Sees stealthed rogues and druids sooner, and 4% fewer spell and ranged hits land.", "sources": ["ours, from its tooltip"]},
     {"talents": ["Vigor"], "why": "10 more maximum Energy: a bigger opener.", "sources": ["ours, from its tooltip"]},
@@ -227,7 +226,7 @@
     "2026-12-04 (hunter tuning): Arcane Shot about 30% less damage; Hunter's Mark 90 ranged attack power at the top rank (from 143); Trueshot Aura 90 (from 100); Lone Wolf 15% (from 20%); Summon Hawk 24 plus 4% of ranged attack power (from 32 plus 5%); Strider Kick shares its cooldown with Aimed Shot and Multi-Shot; Volley a 30-second cooldown."
    ],
    "hotfix_verdict": "WoWForeverBuilds, Skill-Capped and RankedBoost wrote their builds before the 2026-12-04 tuning; Forever Battlegrounds (2026-12-05) and Wowhead's pages (2026-12-04 to 06) are later, and Mobalytics' guide is dated the day itself. The tuning cut Lone Wolf, Summon Hawk, Arcane Shot and Trueshot Aura, talents these builds choose between: the earlier builds are marked, and kept until sources written after the change exist.",
-   "lab_caveat": "The duel lab still plays the hunter's numbers from before the 2026-12-04 tuning; they come in with the December re-pin.",
+   "lab_caveat": "Blizzard's hotfixes of 2026-12-08 and 2026-12-09 cut pets' auto attack damage by 17% (logs at level 60); the lab's duels of 2026-12-10 include the cut.",
    "index_note": "Wowhead's Survival PvP build has 29 Survival points: it is on the Beast-Survival page, with the split it belongs to by this project's rule.",
    "not_read": [
     "Skill-Capped: its Beast Mastery talents page says the builds are coming; no Marksmanship guide.",
@@ -364,7 +363,6 @@
     "2026-12-04 (priest tuning, Shadow only): Shadow Weaving 3% a stack (from 2%); Improved Mind Flay makes each tick 18% or 35% stronger than the last by rank (from 20%). Read from the hotfix data; the notes' own reading of Improved Mind Flay differed."
    ],
    "hotfix_verdict": "The 2026-12-04 tuning raised two Shadow talents, Shadow Weaving and Improved Mind Flay, and touched nothing in Discipline or Holy. A build is marked \"written before\" only when it holds one of them: Skill-Capped's, Forever Battlegrounds' (dated 2026-12-02) and Wowhead (Jereico)'s Shadow builds and the two Discipline-Shadow builds. Forever Battlegrounds' talent tooltips show the new numbers, but they come from the site's game data and update by themselves; its own text gives none. Mobalytics' guide is dated the day itself. The change makes talents these builds already take stronger, not different.",
-   "lab_caveat": "The duel lab still plays the priest's numbers from before the 2026-12-04 tuning (Shadow Weaving, Improved Mind Flay); they come in with the December re-pin.",
    "index_note": "Wowhead's Holy PvP build has 34 Discipline points: it is counted on the Discipline page. The two healer builds short of 30 points in a tree are on Discipline-Holy (healer), which is not the Smite build.",
    "not_read": [
     "Skill-Capped: no Holy priest guide. Mobalytics: one priest PvP guide (Shadow). RankedBoost: one priest PvP page (Discipline).",
@@ -500,7 +498,6 @@
     "2026-12-04 (shaman tuning): Call of Thunder also halves the mana cost of Lightning Bolt and Chain Lightning; Lightning Mastery a 2-minute cooldown; Maelstrom Weapon also gives 1-9% spell hit and 3-15% more Lightning Bolt damage a stack, by rank."
    ],
    "hotfix_verdict": "The 2026-12-04 tuning raised three talents: Call of Thunder and Lightning Mastery (Elemental) and Maelstrom Weapon (Enhancement). Builds holding one are marked when they were written before it: WoWForeverBuilds', RankedBoost's and Forever Battlegrounds' Elemental (dated 2026-12-02), WoWForeverBuilds', Skill-Capped's and Forever Battlegrounds' Enhancement. The change makes talents they already take stronger, not different. Restoration and the Elemental-Enhancement build hold none of them.",
-   "lab_caveat": "The duel lab still plays the shaman's numbers from before the 2026-12-04 tuning (Call of Thunder, Maelstrom Weapon); they come in with the December re-pin.",
    "index_note": "Wowhead's Enhancement guide posts two PvP builds that land elsewhere by this project's rule: its Control build (18/26/7) on Elemental-Enhancement, its Sustain build (0/19/32) on Restoration.",
    "not_read": [
     "Skill-Capped: one shaman PvP guide (Enhancement). Mobalytics: no shaman PvP guide. RankedBoost: one shaman PvP page (Elemental).",
@@ -625,7 +622,6 @@
     "2026-12-04 (paladin tuning): Oath of Light 400/115/229 -> 600/175/345 more healing (Holy Light, Flash of Light, Holy Shock); Holy Shock's heal 110-118 -> 132-142; Improved Righteous Fury 9% -> 12% less damage taken; Holy Shield 75 -> 62 damage a block."
    ],
    "hotfix_verdict": "The 2026-12-04 tuning made Holy Shock and Oath of Light heal more, Improved Righteous Fury take more off, and Holy Shield hit less. Builds holding one of them are marked when they were written before it. Forever Battlegrounds' Holy and Protection pages are dated that day and still quote the old numbers. The change makes talents the builds already take stronger or weaker, not different.",
-   "lab_caveat": "The duel lab still plays the paladin's numbers from before the 2026-12-04 tuning (Holy Shock, Oath of Light, Improved Righteous Fury, Holy Shield); they come in with the December re-pin.",
    "index_note": "Two Holy/Protection splits land on no page of their own: RankedBoost's healer (24/27/0) is shown on Holy, Wowhead (Riyani)'s Holy Shock burst off-healer (23/28/0) on Protection. Different purposes, so neither has a second source.",
    "not_read": [
     "Skill-Capped: one paladin PvP guide with a build (Retribution); its Holy guide is \"coming soon\", no Protection guide.",
@@ -834,6 +830,7 @@
   },
   "warlock": {
    "checked": "2026-12-07",
+   "lab_caveat": "Blizzard's hotfixes of 2026-12-08 and 2026-12-09 cut pets' auto attack damage by 17% (logs at level 60); the lab's duels of 2026-12-10 include the cut.",
    "client": "1.60.1.71309",
    "hotfixes": [],
    "hotfix_verdict": "No hotfix since the sources were written changes a warlock talent (the 2026-12-04 tuning touched none; talentsforever.com's export of 2026-12-05 matches our trees), so no build is marked.",
@@ -977,7 +974,6 @@
     "2026-12-04 (druid tuning): Thick Hide: 3 armor (from 2) for each defense point past five times your level at rank 3, since 2026-12-04. Lacerate: 20% weapon damage a stack (from 10%) since 2026-12-04. Natural Reaction: 10% dodge (from 5%) at rank 5 since 2026-12-04."
    ],
    "hotfix_verdict": "The 2026-12-04 tuning strengthened three bear talents: Thick Hide, Lacerate and Natural Reaction. Builds holding one of them are marked when they were written before it. None of them is a talent the cat or caster builds choose between, so the change mostly matters to the bear and flag-carrier builds.",
-   "lab_caveat": "The duel lab still plays the druid's numbers from before the 2026-12-04 tuning (Thick Hide, Lacerate, Natural Reaction); they come in with the December re-pin.",
    "index_note": "Skill-Capped's Resto Feral Build (11/23/17) lands on no page of its own: it is shown on Restoration.",
    "not_read": [
     "WoWForeverBuilds' Balance build (2026-11-15): its calculator was made with older talent data and holds Improved Starfire at 5 of 2 ranks, so there is no legal build to count.",

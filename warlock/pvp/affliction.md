@@ -66,18 +66,20 @@ No hotfix since the sources were written changes a warlock talent (the 2026-12-0
 
 This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
 
+Blizzard's hotfixes of 2026-12-08 and 2026-12-09 cut pets' auto attack damage by 17% (logs at level 60); the lab's duels of 2026-12-10 include the cut.
+
 | Build | Source | Duels won against the field | Easiest | Hardest |
 |---|---|---|---|---|
-| [30/21/0](https://talentsforever.com/warlock/60/0252011310421125-2050203221201001--12) | WoWForeverBuilds | 51% | Mage 100% | Paladin 4% |
-| [30/21/0](https://talentsforever.com/warlock/60/2252002013421105-0050233201201101--12) | Wowhead (Zephan) | 49% | Mage 100% | Paladin 1% |
-| [35/16/0](https://talentsforever.com/warlock/60/05500322133011351-2050203001201--12) | Forever Battlegrounds (Rag) | 37% | Mage 100% | Paladin 5% |
-| [31/7/13](https://talentsforever.com/warlock/60/00520303131211351-00502-25050001-12) | Wowhead (Zephan) (Wrack and the drains, with Molten Skin and Demonic Aegis: the weakest of the three, the author says, and it needs strong gear) | 35% | Mage 100% | Paladin 4% |
-| [31/0/20](https://talentsforever.com/warlock/60/05500020134011351--20350501031-12) | Forever Battlegrounds (Rag) (kiter: Molten Skin, Aftermath and Conflagrate from Destruction in place of the Demonology points) | 34% | Mage 100% | Paladin 2% |
+| [30/21/0](https://talentsforever.com/warlock/60/0252011310421125-2050203221201001--12) | WoWForeverBuilds | 48% | Mage 100% | Priest 0% |
+| [30/21/0](https://talentsforever.com/warlock/60/2252002013421105-0050233201201101--12) | Wowhead (Zephan) | 48% | Mage 100% | Priest 2% |
+| [35/16/0](https://talentsforever.com/warlock/60/05500322133011351-2050203001201--12) | Forever Battlegrounds (Rag) | 37% | Mage 100% | Rogue 3% |
+| [31/7/13](https://talentsforever.com/warlock/60/00520303131211351-00502-25050001-12) | Wowhead (Zephan) (Wrack and the drains, with Molten Skin and Demonic Aegis: the weakest of the three, the author says, and it needs strong gear) | 37% | Mage 100% | Rogue 2% |
+| [31/0/20](https://talentsforever.com/warlock/60/05500020134011351--20350501031-12) | Forever Battlegrounds (Rag) (kiter: Molten Skin, Aftermath and Conflagrate from Destruction in place of the Demonology points) | 36% | Mage 100% | Paladin 0% |
 
 240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
 
-- **The lab's own duel build:** 30/21/0, 67% of duels (duelled on 2026-12-07 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/warlock/60/0450032113020135-0053203031201001--12); every tree's search is on [the research page](../research/pvp/README.md)).
-- **Where the two differ** (the lab's build first, then the Wowhead (Zephan) build): the druid 95% and 23%, the rogue 83% and 36%, the hunter 85% and 61%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **The lab's own duel build:** 30/21/0, 65% of duels (duelled on 2026-12-10 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/warlock/60/0450032113020135-0053203031201001--12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Wowhead (Zephan) build): the druid 94% and 25%, the rogue 58% and 18%, the shaman 98% and 76%, the warlock 70% and 59%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
 - **What wins those duels for the lab's build:** harder drains and no snare to keep up. Both builds are 30/21/0. The lab's takes Improved Drains, Soul Siphon, Suppression, Unholy Power and Improved Sayaad where Wowhead (Zephan)'s takes Curse of Exhaustion, Malevolence, Grim Reach, Improved Life Tap and Improved Voidwalker. Against the druid the Wowhead build spends 5.5 global cooldowns a duel on Curse of Exhaustion (the druid shifts it off) and 3 on the wand; the lab's kills in 37 seconds against 79 and wins 97% of those duels against 20%. Against the warrior the two are close (57% and 52%). A snare that a druid's shift removes is worth less in this lab's open-field duel than with a team. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/warlock-2026-12-07.log.)
 - **It agrees on:** Suppression, Improved Corruption, Improved Bane of Agony, Amplify Curse, Siphon Life, Shadow Mastery, Demonic Embrace, Demonic Aegis, Fel Vitality, Demonic Sacrifice, Master Summoner, Fel Domination.
 - **It leaves out:** Malevolence (3 of 3 sources take 3-4; it takes 0), Curse of Exhaustion (3 of 3 sources take 1; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown; the others carry their measured cost below.
@@ -94,5 +96,5 @@ More: [the research page](../research/pvp/README.md) (the duel lab's searches an
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-09 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-10 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

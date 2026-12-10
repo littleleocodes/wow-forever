@@ -75,20 +75,22 @@ No hotfix since the sources were written changes a warlock talent (the 2026-12-0
 
 This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
 
+Blizzard's hotfixes of 2026-12-08 and 2026-12-09 cut pets' auto attack damage by 17% (logs at level 60); the lab's duels of 2026-12-10 include the cut.
+
 | Build | Source | Duels won against the field | Easiest | Hardest |
 |---|---|---|---|---|
-| [7/33/11](https://talentsforever.com/warlock/60/0052-0052203201201231351-20350001-12) | Skill-Capped | 53% | Mage 100% | Paladin 2% |
-| [7/33/11](https://talentsforever.com/warlock/60/0052-0050233201201131351-00550001-12) | Wowhead (Zephan) (Demonic Pact/Shadowburn: Bane, Molten Skin and Shadowburn from Destruction for burst and a finisher) | 53% | Mage 100% | Paladin 1% |
-| [18/33/0](https://talentsforever.com/warlock/60/0052031310021-0053203201201221351--12) | Skill-Capped (Deep Demonology/Affliction: Curse of Exhaustion, Nightfall and the drains in place of Shadowburn and Molten Skin) | 48% | Mage 100% | Paladin 2% |
-| [16/35/0](https://talentsforever.com/warlock/60/0052031310001-2054203201201031351--12) | WoWForeverBuilds | 48% | Mage 100% | Paladin 1% |
-| [0/31/20](https://talentsforever.com/warlock/60/-2050203201221011351-20350501301-12) | Forever Battlegrounds (Rag) (carrier and anchor: Molten Skin, Aftermath, Intensity and Conflagrate in place of Improved Shadow Bolt and Ruin) | 45% | Mage 100% | Paladin 5% |
-| [20/31/0](https://talentsforever.com/warlock/60/0052030313021-0050233201201131151--12) | Wowhead (Zephan) | 43% | Mage 100% | Paladin 1% |
-| [0/31/20](https://talentsforever.com/warlock/60/-2050203201221011351-0555005-12) | Forever Battlegrounds (Rag) | 41% | Mage 100% | Paladin 0% |
+| [7/33/11](https://talentsforever.com/warlock/60/0052-0052203201201231351-20350001-12) | Skill-Capped | 48% | Mage 100% | Paladin 2% |
+| [7/33/11](https://talentsforever.com/warlock/60/0052-0050233201201131351-00550001-12) | Wowhead (Zephan) (Demonic Pact/Shadowburn: Bane, Molten Skin and Shadowburn from Destruction for burst and a finisher) | 47% | Mage 100% | Paladin 2% |
+| [18/33/0](https://talentsforever.com/warlock/60/0052031310021-0053203201201221351--12) | Skill-Capped (Deep Demonology/Affliction: Curse of Exhaustion, Nightfall and the drains in place of Shadowburn and Molten Skin) | 43% | Mage 100% | Paladin 2% |
+| [16/35/0](https://talentsforever.com/warlock/60/0052031310001-2054203201201031351--12) | WoWForeverBuilds | 43% | Mage 100% | Paladin 2% |
+| [0/31/20](https://talentsforever.com/warlock/60/-2050203201221011351-20350501301-12) | Forever Battlegrounds (Rag) (carrier and anchor: Molten Skin, Aftermath, Intensity and Conflagrate in place of Improved Shadow Bolt and Ruin) | 41% | Mage 100% | Priest 3% |
+| [20/31/0](https://talentsforever.com/warlock/60/0052030313021-0050233201201131151--12) | Wowhead (Zephan) | 38% | Mage 100% | Paladin 1% |
+| [0/31/20](https://talentsforever.com/warlock/60/-2050203201221011351-0555005-12) | Forever Battlegrounds (Rag) | 37% | Mage 100% | Druid 0% |
 
 240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
 
-- **The lab's own duel build:** 11/30/10, 69% of duels (duelled on 2026-12-07 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/warlock/60/034003001-005520310120101135-0055-12); every tree's search is on [the research page](../research/pvp/README.md)).
-- **Where the two differ** (the lab's build first, then the Skill-Capped build): the druid 74% and 22%, the warlock 86% and 63%, the priest 29% and 10%, the warrior 39% and 21%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **The lab's own duel build:** 11/30/10, 63% of duels (duelled on 2026-12-10 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/warlock/60/034003001-005520310120101135-0055-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Skill-Capped build): the druid 53% and 11%, the warlock 78% and 52%, the shaman 93% and 70%, the warrior 45% and 24%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
 - **What wins those duels for the lab's build:** hit and drains. The lab's 11/30/10 takes Suppression, Improved Drains, Unholy Power, Amplify Curse and Bane where Skill-Capped's 7/33/11 takes Demonic Pact, Demonic Brand, Improved Felhunter, Destructive Reach, Grim Reach and Shadowburn. Against the druid the lab's kills in 51 seconds against 79 and wins 78% of those duels against 23%; against the warrior 38% against 20%, ending with 9% of its health against 4%. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/warlock-2026-12-07.log.)
 - **It agrees on:** Demonic Embrace, Demonic Aegis, Fel Vitality, Demonic Sacrifice, Master Summoner, Fel Domination, Improved Felhunter, Soul Link, Demonic Knowledge, Master Demonologist.
 - **It leaves out:** Demonic Energies (4 of 4 sources take 2; it takes 1), Demonic Pact (4 of 4 sources take 1; it takes 0), Improved Corruption (3 of 4 sources take 5; it takes 4), Grim Reach (3 of 4 sources take 2; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown; the others carry their measured cost below.
@@ -105,5 +107,5 @@ More: [the research page](../research/pvp/README.md) (the duel lab's searches an
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-09 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-10 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

@@ -75,22 +75,20 @@ The 2026-12-04 tuning strengthened three bear talents: Thick Hide, Lacerate and 
 
 This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
 
-The duel lab still plays the druid's numbers from before the 2026-12-04 tuning (Thick Hide, Lacerate, Natural Reaction); they come in with the December re-pin.
-
 The lab plays Restoration with the class's leveling rotation, Feral's: Cat Form melee with Rejuvenation, Swiftmend and Nature's Swiftness in between (Forever Battlegrounds' build: about 21 swings and 5 Claws a duel against 2.8 Rejuvenations). The community's builds are battleground healers; a duel between two AIs measures little of what they are for.
 
 | Build | Source | Duels won against the field | Easiest | Hardest |
 |---|---|---|---|---|
-| [0/13/38](https://talentsforever.com/druid/60/-052023001-3552305103113051-12) | Forever Battlegrounds (Rag) (self-healing flag carrier: Thick Hide 3 and Heart of the Wild 5) | 29% | Warlock 90% | Priest 0% |
-| [0/11/40](https://talentsforever.com/druid/60/-052021001-5453305103113051-12) | Forever Battlegrounds (Rag) | 29% | Warlock 92% | Priest 0% |
-| [0/11/40](https://talentsforever.com/druid/60/-052021001-5550325103113051-12) | RankedBoost | 27% | Warlock 88% | Priest 0% |
-| [0/20/31](https://talentsforever.com/druid/60/-05202302123-5053002113113051-12) | WoWForeverBuilds | 27% | Warlock 85% | Hunter 0% |
-| [21/0/30](https://talentsforever.com/druid/60/4532220110001--505330010311305-12) | Skill-Capped | 23% | Warlock 91% | Shaman 0% |
+| [0/13/38](https://talentsforever.com/druid/60/-052023001-3552305103113051-12) | Forever Battlegrounds (Rag) (self-healing flag carrier: Thick Hide 3 and Heart of the Wild 5) | 29% | Warlock 96% | Priest 0% |
+| [0/11/40](https://talentsforever.com/druid/60/-052021001-5453305103113051-12) | Forever Battlegrounds (Rag) | 28% | Warlock 93% | Priest 0% |
+| [0/20/31](https://talentsforever.com/druid/60/-05202302123-5053002113113051-12) | WoWForeverBuilds | 26% | Warlock 91% | Priest 0% |
+| [0/11/40](https://talentsforever.com/druid/60/-052021001-5550325103113051-12) | RankedBoost | 26% | Warlock 89% | Priest 0% |
+| [21/0/30](https://talentsforever.com/druid/60/4532220110001--505330010311305-12) | Skill-Capped | 23% | Warlock 98% | Hunter 0% |
 
 240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
 
-- **The lab's own duel build:** 11/9/31, 42% of duels (duelled on 2026-12-07 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/druid/60/05102201-351-2553305003113-12); every tree's search is on [the research page](../research/pvp/README.md)).
-- **Where the two differ** (the lab's build first, then the Forever Battlegrounds (Rag) build): the paladin 76% and 35%, the druid 58% and 24%, the rogue 36% and 21%, the shaman 19% and 5%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **The lab's own duel build:** 11/9/31, 40% of duels (duelled on 2026-12-10 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/druid/60/05102201-351-2553305003113-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Forever Battlegrounds (Rag) build): the paladin 76% and 35%, the druid 58% and 24%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
 - **What wins those duels for the lab's build:** not shown by the profile: against the druid the two won 48% and 46% of 120 duels in the lab's default gear (the same-day duels give each build its best gear row), and the paladin gap was not profiled. The lab's 11/9/31 takes Genesis, Nature's Majesty, Nature's Reach and Ferocity where Forever Battlegrounds' 0/11/40 takes Feral Charge, Brutal Impact, Improved Regrowth and Wild Growth. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/druid-2026-12-07.log.)
 - **It agrees on:** Naturalist, Improved Rejuvenation, Swiftmend, Nature's Swiftness, Living Spirit, Furor, Reflection, Natural Shapeshifter, Gift of Nature.
 - **It leaves out:** Nature's Focus (4 of 4 sources take 5; it takes 2), Bloom (4 of 4 sources take 1; it takes 0), Improved Regrowth (4 of 4 sources take 5; it takes 0), Feral Swiftness (3 of 4 sources take 2; it takes 1), Brutal Impact (3 of 4 sources take 2; it takes 0), Thick Hide (3 of 4 sources take 1-3; it takes 0), Feral Charge (3 of 4 sources take 1; it takes 0), Wild Growth (3 of 4 sources take 1; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown; the others carry their measured cost below.
@@ -107,5 +105,5 @@ More: [the research page](../research/pvp/README.md) (the duel lab's searches an
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-09 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-10 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

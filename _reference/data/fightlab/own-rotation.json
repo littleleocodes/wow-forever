@@ -3,30 +3,30 @@
   "leveling-beast-mastery": {
    "rotation": "mm-raid",
    "levels": {
-    "20": 16.01,
-    "30": 19.79,
-    "40": 23.02,
-    "50": 24.06,
-    "60": 25.75
+    "20": 16.21,
+    "30": 20.08,
+    "40": 23.45,
+    "50": 24.53,
+    "60": 26.37
    },
-   "weighted": 22.91,
+   "weighted": 23.37,
    "was": "bm-leveling",
    "spec": "Marksmanship",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "opt-bm-leveling-leveling-st": {
    "rotation": "mm-raid",
    "levels": {
-    "20": 15.63,
-    "30": 19.23,
-    "40": 22.59,
-    "50": 23.56,
-    "60": 24.43
+    "20": 15.84,
+    "30": 19.53,
+    "40": 23.03,
+    "50": 24.04,
+    "60": 25.02
    },
-   "weighted": 22.18,
+   "weighted": 22.63,
    "was": "bm-leveling",
    "spec": "Marksmanship",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   }
  },
  "rogue": {
@@ -79,30 +79,30 @@
   "leveling-affliction": {
    "rotation": "demonology-leveling",
    "levels": {
-    "20": 26.69,
-    "30": 32.91,
-    "40": 37.12,
-    "50": 37.9,
-    "60": 36.38
+    "20": 27.13,
+    "30": 33.61,
+    "40": 37.85,
+    "50": 38.48,
+    "60": 36.73
    },
-   "weighted": 35.42,
+   "weighted": 35.96,
    "was": "affliction-leveling",
    "spec": "Hybrid Affliction/Demonology",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "opt-affliction-leveling-leveling-st": {
    "rotation": "demonology-leveling",
    "levels": {
-    "20": 26.21,
-    "30": 32.33,
-    "40": 37.63,
-    "50": 37.56,
-    "60": 35.17
+    "20": 26.61,
+    "30": 32.8,
+    "40": 38.2,
+    "50": 38.03,
+    "60": 35.45
    },
-   "weighted": 34.94,
+   "weighted": 35.36,
    "was": "affliction-leveling",
    "spec": "Hybrid Affliction/Demonology",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   }
  }
 }

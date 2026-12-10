@@ -10,51 +10,51 @@ Single-target leveling fights against normal mobs of your level with a cat: the 
 
 | Level | Talents | Fight mean | median | p90 | Downtime/kill | Deaths/100 kills | Time/kill | Kills/hour | Mana/kill | Pushbacks/kill | Pet deaths/100 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 20 | 11 | 8.3s | 8.1s | 10.1s | 0.0s | 0.0 | 16.3s | 220 | 79 | 0.00 | 0% |
-| 30 | 21 | 10.4s | 9.8s | 12.5s | 1.4s | 0.0 | 19.8s | 182 | 170 | 0.00 | 0% |
-| 40 | 31 | 13.9s | 13.5s | 17.9s | 0.9s | 0.0 | 22.8s | 158 | 114 | 0.00 | 0% |
-| 50 | 41 | 14.0s | 13.9s | 17.9s | 1.3s | 0.0 | 23.4s | 154 | 194 | 0.00 | 0% |
-| 60 | 51 | 16.1s | 15.5s | 20.6s | 1.6s | 0.0 | 25.7s | 140 | 252 | 0.00 | 0% |
+| 20 | 11 | 8.7s | 9.0s | 10.8s | 0.1s | 0.0 | 16.8s | 214 | 78 | 0.00 | 0% |
+| 30 | 21 | 10.9s | 10.3s | 12.9s | 1.4s | 0.0 | 20.2s | 178 | 166 | 0.00 | 0% |
+| 40 | 31 | 14.5s | 14.7s | 17.9s | 0.8s | 0.0 | 23.3s | 155 | 110 | 0.00 | 0% |
+| 50 | 41 | 14.6s | 14.6s | 18.1s | 1.2s | 0.0 | 23.8s | 151 | 192 | 0.00 | 0% |
+| 60 | 51 | 16.9s | 16.4s | 21.8s | 1.5s | 0.0 | 26.3s | 137 | 251 | 0.00 | 0% |
 
 ## Measured damage shares (vs. the spec model's assumed shares)
 
 | Level | Auto Shot | Bite | Cat melee | Claw | Immolation Trap | Melee | Melee (off-hand) | Mongoose Bite | Raptor Strike | Serpent Sting | Strider Kick |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 20 | 13% | 5% | 24% | 12% | 3% | 14% | 9% | 0% | 8% | 12% | 0% |
-| 30 | 9% | 4% | 21% | 9% | 5% | 15% | 14% | 0% | 5% | 13% | 6% |
-| 40 | 7% | 4% | 20% | 9% | 6% | 16% | 14% | 0% | 5% | 15% | 5% |
-| 50 | 6% | 4% | 20% | 8% | 7% | 16% | 14% | 0% | 5% | 18% | 4% |
-| 60 | 5% | 4% | 20% | 7% | 8% | 15% | 14% | 0% | 4% | 18% | 4% |
+| 20 | 13% | 5% | 20% | 12% | 3% | 14% | 10% | 0% | 8% | 13% | 0% |
+| 30 | 9% | 4% | 18% | 9% | 5% | 16% | 14% | 0% | 5% | 14% | 6% |
+| 40 | 7% | 4% | 17% | 9% | 7% | 17% | 14% | 0% | 5% | 16% | 5% |
+| 50 | 6% | 4% | 17% | 8% | 7% | 16% | 14% | 0% | 5% | 18% | 4% |
+| 60 | 5% | 4% | 17% | 8% | 9% | 16% | 14% | 1% | 4% | 18% | 4% |
 
 Spec model (`_reference/data/scorer/specs`) assumes: melee 26%, melee_oh 12%, raptor_strike 18%, mongoose_bite 12%, lacerate 5%, counterattack 4%, strider_kick 5%, serpent 6%, pet 12%, lacerate_spell 0%.
 
 ## Realized crit rates and player at each level
 
 - **Level 20**: 902 health, 688 mana, 34 Int, 33 Spirit, 30 Str, 80 Agi, 130 AP, melee crit 3.7%, 0 spell power, base spell crit 5.0%, armor 492 (Aspect of the Monkey); mob 466 health, hits for 38, casters 19% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 4%, Serpent Sting 14%, Growl 0%, Immolation Trap 0%, Bite 4%, Melee 4%, Melee (off-hand) 4%, Claw 3%, Raptor Strike 8%, Mongoose Bite 0%. Health after a fight 100%, mana 84%.
-- **Level 30**: 1502 health, 1185 mana, 46 Int, 56 Spirit, 38 Str, 118 Agi, 246 AP, melee crit 3.4%, 0 spell power, base spell crit 5.0%, armor 564 (Aspect of the Beast); mob 1002 health, hits for 57, casters 16% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 4%, Serpent Sting 15%, Growl 0%, Bite 3%, Claw 3%, Immolation Trap 0%, Melee 3%, Melee (off-hand) 3%, Raptor Strike 7%, Strider Kick 7%, Mongoose Bite 0%. Health after a fight 100%, mana 59%.
-- **Level 40**: 2097 health, 1545 mana, 48 Int, 59 Spirit, 53 Str, 159 Agi, 352 AP, melee crit 8.3%, 0 spell power, base spell crit 4.8%, armor 866 (Aspect of the Beast); mob 1844 health, hits for 81, casters 15% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 9%, Serpent Sting 42%, Growl 0%, Bite 7%, Claw 7%, Immolation Trap 0%, Melee 9%, Melee (off-hand) 8%, Strider Kick 12%, Raptor Strike 13%, Mongoose Bite 4%. Health after a fight 100%, mana 66%.
-- **Level 50**: 2657 health, 2032 mana, 60 Int, 89 Spirit, 68 Str, 204 Agi, 501 AP, melee crit 8.2%, 0 spell power, base spell crit 4.8%, armor 1520 (Aspect of the Beast); mob 2672 health, hits for 114, casters 14% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 9%, Serpent Sting 41%, Growl 0%, Bite 7%, Claw 7%, Immolation Trap 0%, Melee 9%, Melee (off-hand) 8%, Strider Kick 14%, Raptor Strike 13%, Mongoose Bite 15%, Mend Pet 0%. Health after a fight 98%, mana 63%.
-- **Level 60**: 3827 health, 2588 mana, 76 Int, 94 Spirit, 65 Str, 268 Agi, 620 AP, melee crit 8.5%, 0 spell power, base spell crit 4.9%, armor 1700 (Aspect of the Beast); mob 3878 health, hits for 140, casters 9% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 9%, Serpent Sting 47%, Growl 0%, Bite 8%, Claw 7%, Immolation Trap 0%, Melee 8%, Melee (off-hand) 9%, Strider Kick 13%, Raptor Strike 13%, Mongoose Bite 10%. Health after a fight 97%, mana 63%.
+- **Level 30**: 1502 health, 1185 mana, 46 Int, 56 Spirit, 38 Str, 118 Agi, 246 AP, melee crit 3.4%, 0 spell power, base spell crit 5.0%, armor 564 (Aspect of the Beast); mob 1002 health, hits for 57, casters 16% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 4%, Serpent Sting 15%, Growl 0%, Bite 3%, Claw 3%, Immolation Trap 0%, Melee 3%, Melee (off-hand) 4%, Strider Kick 8%, Raptor Strike 7%, Mongoose Bite 0%, Mend Pet 0%. Health after a fight 100%, mana 59%.
+- **Level 40**: 2097 health, 1545 mana, 48 Int, 59 Spirit, 53 Str, 159 Agi, 352 AP, melee crit 8.3%, 0 spell power, base spell crit 4.8%, armor 866 (Aspect of the Beast); mob 1844 health, hits for 81, casters 15% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 8%, Serpent Sting 42%, Growl 0%, Bite 7%, Claw 7%, Immolation Trap 0%, Melee 8%, Melee (off-hand) 8%, Strider Kick 13%, Raptor Strike 14%, Mongoose Bite 9%. Health after a fight 99%, mana 66%.
+- **Level 50**: 2657 health, 2032 mana, 60 Int, 89 Spirit, 68 Str, 204 Agi, 501 AP, melee crit 8.2%, 0 spell power, base spell crit 4.8%, armor 1520 (Aspect of the Beast); mob 2672 health, hits for 114, casters 14% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 8%, Serpent Sting 43%, Growl 0%, Bite 7%, Claw 7%, Immolation Trap 0%, Melee 9%, Melee (off-hand) 8%, Strider Kick 12%, Mongoose Bite 12%, Raptor Strike 13%, Mend Pet 0%. Health after a fight 97%, mana 63%.
+- **Level 60**: 3827 health, 2588 mana, 76 Int, 94 Spirit, 65 Str, 268 Agi, 620 AP, melee crit 8.5%, 0 spell power, base spell crit 4.9%, armor 1700 (Aspect of the Beast); mob 3878 health, hits for 140, casters 9% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 9%, Serpent Sting 45%, Growl 0%, Bite 8%, Claw 7%, Immolation Trap 0%, Melee 8%, Melee (off-hand) 9%, Strider Kick 13%, Raptor Strike 12%, Mongoose Bite 12%. Health after a fight 95%, mana 62%.
 
 ## Other builds (same mobs, same seeds)
 
 | Level | Build | Time/kill | vs. main | Fight mean | Deaths/100 | Downtime/kill |
 |---|---|---|---|---|---|---|
-| 20 | leveling-melee | 16.3s | - | 8.3s | 0.0 | 0.0s |
-| 20 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 15.5s | -4.9% | 6.7s | 0.0 | 0.9s |
-| 20 | opt-melee-dps-leveling-st | 16.3s | +0.0% | 8.3s | 0.0 | 0.0s |
-| 30 | leveling-melee | 19.8s | - | 10.4s | 0.0 | 1.4s |
-| 30 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 19.4s | -2.2% | 9.6s | 0.0 | 1.8s |
-| 30 | opt-melee-dps-leveling-st | 19.8s | +0.0% | 10.4s | 0.0 | 1.4s |
-| 40 | leveling-melee | 22.8s | - | 13.9s | 0.0 | 0.9s |
-| 40 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 22.8s | +0.2% | 13.1s | 0.0 | 1.8s |
-| 40 | opt-melee-dps-leveling-st | 22.8s | +0.0% | 13.9s | 0.0 | 0.9s |
-| 50 | leveling-melee | 23.4s | - | 14.0s | 0.0 | 1.3s |
-| 50 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 23.8s | +1.8% | 13.9s | 0.0 | 1.9s |
-| 50 | opt-melee-dps-leveling-st | 23.4s | +0.0% | 14.0s | 0.0 | 1.3s |
-| 60 | leveling-melee | 25.7s | - | 16.1s | 0.0 | 1.6s |
-| 60 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 24.8s | -3.6% | 14.6s | 0.0 | 2.2s |
-| 60 | opt-melee-dps-leveling-st | 25.0s | -2.9% | 15.1s | 0.0 | 1.8s |
+| 20 | leveling-melee | 16.8s | - | 8.7s | 0.0 | 0.1s |
+| 20 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 15.8s | -5.9% | 6.9s | 0.0 | 0.9s |
+| 20 | opt-melee-dps-leveling-st | 16.8s | +0.0% | 8.7s | 0.0 | 0.1s |
+| 30 | leveling-melee | 20.2s | - | 10.9s | 0.0 | 1.4s |
+| 30 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 19.8s | -2.1% | 10.0s | 0.0 | 1.8s |
+| 30 | opt-melee-dps-leveling-st | 20.2s | +0.0% | 10.9s | 0.0 | 1.4s |
+| 40 | leveling-melee | 23.3s | - | 14.5s | 0.0 | 0.8s |
+| 40 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 23.4s | +0.3% | 13.5s | 0.0 | 1.8s |
+| 40 | opt-melee-dps-leveling-st | 23.3s | +0.0% | 14.5s | 0.0 | 0.8s |
+| 50 | leveling-melee | 23.8s | - | 14.6s | 0.0 | 1.2s |
+| 50 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 24.4s | +2.2% | 14.4s | 0.0 | 2.0s |
+| 50 | opt-melee-dps-leveling-st | 23.8s | +0.0% | 14.6s | 0.0 | 1.2s |
+| 60 | leveling-melee | 26.3s | - | 16.9s | 0.0 | 1.5s |
+| 60 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 25.6s | -3.0% | 15.2s | 0.0 | 2.4s |
+| 60 | opt-melee-dps-leveling-st | 25.4s | -3.5% | 15.7s | 0.0 | 1.7s |
 
 ## Talent values at level 30
 
@@ -62,11 +62,11 @@ Sim: how much longer each kill takes (fight + downtime + deaths) when the talent
 
 | Talent | Ranks | Sim time/kill | Sim fight time | per point | EV scorer | Deaths/100 without |
 |---|---|---|---|---|---|---|
-| Predator's Edge | 5 | +2.9% | +5.5% ± 0.3 | +0.6% | +7.5% | 0.0 |
-| Surefooted | 3 | +2.0% | +4.0% ± 0.4 | +0.7% | +1.9% | 0.0 |
-| Improved Tracking | 5 | +1.9% | +3.5% ± 0.3 | +0.4% | +2.3% | 0.0 |
-| Savage Strikes | 2 | +0.3% | +0.5% ± 0.3 | +0.1% | +1.9% | 0.0 |
-| Deflection | 4 | +0.0% | +0.0% ± 0.0 | +0.0% | +0.1% | 0.0 |
+| Predator's Edge | 5 | +3.1% | +5.9% ± 0.4 | +0.6% | +7.5% | 0.0 |
+| Surefooted | 3 | +2.2% | +3.8% ± 0.4 | +0.7% | +1.9% | 0.0 |
+| Improved Tracking | 5 | +1.9% | +3.7% ± 0.3 | +0.4% | +2.3% | 0.0 |
+| Savage Strikes | 2 | +0.2% | +0.4% ± 0.3 | +0.1% | +1.9% | 0.0 |
+| Deflection | 4 | +0.0% | +0.1% ± 0.3 | +0.0% | +0.1% | 0.0 |
 | Deterrence | 1 | +0.0% | +0.0% ± 0.0 | +0.0% | +0.2% | 0.0 |
 | Strider Kick | 1 | -1.4% | +6.3% ± 0.3 | -1.4% | +10.9% | 0.0 |
 
@@ -76,23 +76,23 @@ Sim: how much longer each kill takes (fight + downtime + deaths) when the talent
 
 | Talent | Ranks | Sim time/kill | Sim fight time | per point | EV scorer | Deaths/100 without |
 |---|---|---|---|---|---|---|
-| Resourcefulness | 2 | +6.1% | -1.0% ± 0.4 | +3.0% | +7.8% | 0.0 |
-| Lethal Attacks | 5 | +4.8% | +5.7% ± 0.4 | +1.0% | +5.1% | 0.0 |
-| Predator's Edge | 5 | +4.8% | +5.9% ± 0.4 | +1.0% | +8.2% | 0.0 |
-| Careful Aim | 5 | +3.2% | +4.0% ± 0.4 | +0.6% | +3.2% | 0.0 |
+| Resourcefulness | 2 | +5.9% | -1.4% ± 0.4 | +3.0% | +7.8% | 0.0 |
+| Predator's Edge | 5 | +4.6% | +5.8% ± 0.4 | +0.9% | +8.2% | 0.0 |
+| Lethal Attacks | 5 | +4.4% | +5.2% ± 0.4 | +0.9% | +5.1% | 0.0 |
+| Careful Aim | 5 | +3.3% | +4.2% ± 0.4 | +0.7% | +3.2% | 0.0 |
 | Improved Tracking | 5 | +3.0% | +3.7% ± 0.4 | +0.6% | +2.5% | 0.0 |
-| Surefooted | 3 | +2.7% | +3.7% ± 0.4 | +0.9% | +2.1% | 0.0 |
-| Deadly Aspects | 5 | +2.3% | +3.0% ± 0.4 | +0.5% | +2.4% | 0.0 |
-| Lightning Reflexes | 4 | +1.7% | +2.0% ± 0.4 | +0.4% | +1.2% | 0.0 |
-| Focused Fire | 2 | +1.4% | +1.8% ± 0.4 | +0.7% | +1.8% | 0.0 |
-| Strider Kick | 1 | +1.4% | +3.7% ± 0.4 | +1.4% | +10.9% | 0.0 |
-| Endurance Training | 1 | +0.7% | +0.4% ± 0.4 | +0.7% | +0.0% | 0.0 |
-| Savage Strikes | 2 | +0.3% | +0.3% ± 0.4 | +0.2% | +2.1% | 0.0 |
+| Deadly Aspects | 5 | +2.6% | +3.2% ± 0.4 | +0.5% | +2.4% | 0.0 |
+| Surefooted | 3 | +2.4% | +3.3% ± 0.4 | +0.8% | +2.1% | 0.0 |
+| Lightning Reflexes | 4 | +2.0% | +2.5% ± 0.4 | +0.5% | +1.2% | 0.0 |
+| Strider Kick | 1 | +1.4% | +3.5% ± 0.4 | +1.4% | +10.9% | 0.0 |
+| Focused Fire | 2 | +1.3% | +1.6% ± 0.4 | +0.7% | +1.8% | 0.0 |
+| Savage Strikes | 2 | +0.4% | +0.3% ± 0.4 | +0.2% | +2.1% | 0.0 |
+| Endurance Training | 1 | +0.1% | -0.4% ± 0.4 | +0.1% | +0.0% | 0.0 |
 | Deterrence | 1 | +0.0% | +0.0% ± 0.0 | +0.0% | +0.3% | 0.0 |
 | Expose Prey | 2 | +0.0% | +0.0% ± 0.0 | +0.0% | +7.3% | 0.0 |
 | Improved Revive Pet | 2 | +0.0% | +0.0% ± 0.0 | +0.0% | +0.1% | 0.0 |
 | Pathfinding | 2 | +0.0% | +0.0% ± 0.0 | +0.0% | +1.0% | 0.0 |
-| Deflection | 4 | -0.2% | -0.3% ± 0.3 | -0.0% | +0.1% | 0.0 |
+| Deflection | 4 | -0.5% | -0.7% ± 0.4 | -0.1% | +0.1% | 0.0 |
 
 ## Assumptions (edit `tables.py` to change them)
 

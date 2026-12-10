@@ -71,23 +71,21 @@ The 2026-12-04 tuning strengthened three bear talents: Thick Hide, Lacerate and 
 
 This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
 
-The duel lab still plays the druid's numbers from before the 2026-12-04 tuning (Thick Hide, Lacerate, Natural Reaction); they come in with the December re-pin.
-
 | Build | Source | Duels won against the field | Easiest | Hardest |
 |---|---|---|---|---|
-| [0/30/21](https://talentsforever.com/druid/60/-052023021230021205-355030400001-12) | Forever Battlegrounds (Rag) (bear flag carrier with Nature's Swiftness and Gift of Nature) | 40% | Warlock 90% | Priest 0% |
-| [0/30/21](https://talentsforever.com/druid/60/-052023021220121205-055330010211-12) | Skill-Capped (Flag Carrier Build (also on its Restoration guide): Thick Hide, Natural Reaction, Nature's Swiftness and Swiftmend) | 37% | Warlock 95% | Priest 0% |
+| [0/30/21](https://talentsforever.com/druid/60/-052023021230021205-355030400001-12) | Forever Battlegrounds (Rag) (bear flag carrier with Nature's Swiftness and Gift of Nature) | 41% | Warlock 86% | Priest 0% |
+| [0/30/21](https://talentsforever.com/druid/60/-052023021220121205-055330010211-12) | Skill-Capped (Flag Carrier Build (also on its Restoration guide): Thick Hide, Natural Reaction, Nature's Swiftness and Swiftmend) | 39% | Warlock 98% | Priest 0% |
+| [0/35/16](https://talentsforever.com/druid/60/-55202002123112124011-05433000001-12) | Wowhead (Lexolas) | 26% | Warlock 75% | Priest 0% |
 | [7/31/13](https://talentsforever.com/druid/60/050002-25202002123012125001-05503-12) | Skill-Capped | 24% | Druid 53% | Priest 0% |
-| [0/35/16](https://talentsforever.com/druid/60/-55202002123112124011-05433000001-12) | Wowhead (Lexolas) | 24% | Mage 57% | Hunter 0% |
-| [0/35/16](https://talentsforever.com/druid/60/-53202032123112125-55500000001-12) | Skill-Capped (Feral Dueling Build: Shredding Attacks, Lacerate and Swiftmend in place of Shifting Power and the Balance points) | 21% | Warlock 60% | Priest 0% |
+| [0/35/16](https://talentsforever.com/druid/60/-53202032123112125-55500000001-12) | Skill-Capped (Feral Dueling Build: Shredding Attacks, Lacerate and Swiftmend in place of Shifting Power and the Balance points) | 22% | Warlock 80% | Hunter 0% |
+| [0/38/13](https://talentsforever.com/druid/60/-5523230212310210051-05503-12) | Forever Battlegrounds (Rag) (bear in battlegrounds (its Feral tank page): Feral Instinct, Thick Hide, Lacerate and Natural Reaction) | 19% | Paladin 49% | Priest 0% |
 | [0/36/15](https://talentsforever.com/druid/60/-05202332123012125011-05523-12) | Forever Battlegrounds (Rag) | 18% | Druid 45% | Priest 0% |
-| [0/38/13](https://talentsforever.com/druid/60/-5523230212310210051-05503-12) | Forever Battlegrounds (Rag) (bear in battlegrounds (its Feral tank page): Feral Instinct, Thick Hide, Lacerate and Natural Reaction) | 18% | Paladin 43% | Priest 0% |
-| [0/30/21](https://talentsforever.com/druid/60/-50202202123012125-0552300050001-12) | WoWForeverBuilds | 8% | Druid 24% | Hunter 0% |
+| [0/30/21](https://talentsforever.com/druid/60/-50202202123012125-0552300050001-12) | WoWForeverBuilds | 8% | Druid 24% | Priest 0% |
 
 240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
 
-- **The lab's own duel build:** 0/30/21, 41% of duels (duelled on 2026-12-07 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/druid/60/-55201102023002115-055030300311-12); every tree's search is on [the research page](../research/pvp/README.md)).
-- **Where the two differ** (the lab's build first, then the Skill-Capped build): the warlock 98% and 19%, the mage 82% and 48%, the rogue 31% and 15%, the shaman 19% and 4%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **The lab's own duel build:** 0/30/21, 40% of duels (duelled on 2026-12-10 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/druid/60/-55201102023002115-055030300311-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Skill-Capped build): the warlock 100% and 21%, the mage 82% and 48%, the shaman 23% and 6%, the paladin 59% and 47%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
 - **What wins those duels for the lab's build:** heals. The lab's 0/30/21 takes Nature's Swiftness, Swiftmend, Gift of Nature 3 and Improved Rejuvenation 3 where Skill-Capped's 7/31/13 takes Genesis 5, Nature's Reach, Feral Charge, Shifting Power, Predatory Discipline and Natural Instinct. Against the warlock it heals 4,278 a duel against 1,601 (Nature's Swiftness into Healing Touch: 2,146), deals 9,014 damage against 6,141 and ends with 46% of its health against 11% (98% of duels won against 20%); against the mage 84% against 48%. The rogue and shaman gaps were not profiled. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/druid-2026-12-07.log.)
 - **It agrees on:** Feral Swiftness, Savage Fury, Sharpened Claws, Predatory Strikes, Blood Frenzy, Leader of the Pack, Rend and Tear, Heart of the Wild, Naturalist, Natural Shapeshifter, Ferocity, Furor.
 - **It leaves out:** Brutal Impact (4 of 4 sources take 2; it takes 1), Feral Charge (4 of 4 sources take 1; it takes 0), Predatory Discipline (4 of 4 sources take 1; it takes 0), Natural Instinct (4 of 4 sources take 2; it takes 1), Shifting Power (3 of 4 sources take 1; it takes 0), Reflection (3 of 4 sources take 2-3; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown; the others carry their measured cost below.
@@ -104,5 +102,5 @@ More: [the research page](../research/pvp/README.md) (the duel lab's searches an
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-09 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-10 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

@@ -10,46 +10,46 @@ Single-target leveling fights against normal mobs of your level with a Voidwalke
 
 | Level | Talents | Fight mean | median | p90 | Downtime/kill | Deaths/100 kills | Time/kill | Kills/hour | Mana/kill | Pushbacks/kill | Pet deaths/100 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 20 | 11 | 16.5s | 16.1s | 19.6s | 1.6s | 0.0 | 26.1s | 138 | 107 | 0.00 | 0% |
-| 30 | 21 | 21.2s | 21.5s | 25.0s | 3.1s | 0.0 | 32.3s | 111 | 332 | 0.00 | 0% |
-| 40 | 31 | 25.5s | 25.6s | 30.4s | 4.2s | 0.0 | 37.6s | 96 | 493 | 0.00 | 0% |
-| 50 | 41 | 27.1s | 27.1s | 32.5s | 2.6s | 0.0 | 37.7s | 96 | 652 | 0.00 | 0% |
-| 60 | 51 | 25.6s | 25.6s | 30.4s | 1.7s | 0.0 | 35.2s | 102 | 838 | 0.00 | 0% |
+| 20 | 11 | 16.9s | 16.9s | 20.1s | 1.7s | 0.0 | 26.5s | 136 | 103 | 0.00 | 0% |
+| 30 | 21 | 21.6s | 21.6s | 25.6s | 3.2s | 0.0 | 32.8s | 110 | 330 | 0.00 | 0% |
+| 40 | 31 | 25.9s | 26.2s | 31.2s | 4.3s | 0.0 | 38.2s | 94 | 499 | 0.00 | 0% |
+| 50 | 41 | 27.5s | 27.2s | 33.1s | 2.6s | 0.0 | 38.1s | 95 | 656 | 0.00 | 0% |
+| 60 | 51 | 25.9s | 25.6s | 31.2s | 1.7s | 0.0 | 35.6s | 101 | 847 | 0.00 | 0% |
 
 ## Measured damage shares (vs. the spec model's assumed shares)
 
 | Level | Bane of Agony | Corruption | Immolate | Siphon Life | Voidwalker melee | Wand |
 |---|---|---|---|---|---|---|
-| 20 | 17% | 15% | 16% | 0% | 14% | 38% |
-| 30 | 17% | 16% | 14% | 7% | 12% | 35% |
-| 40 | 21% | 16% | 11% | 9% | 10% | 33% |
-| 50 | 23% | 17% | 10% | 10% | 9% | 30% |
-| 60 | 26% | 19% | 11% | 10% | 7% | 26% |
+| 20 | 17% | 15% | 16% | 0% | 12% | 39% |
+| 30 | 17% | 16% | 14% | 7% | 10% | 36% |
+| 40 | 21% | 17% | 11% | 9% | 9% | 33% |
+| 50 | 23% | 18% | 10% | 10% | 8% | 31% |
+| 60 | 26% | 20% | 11% | 11% | 6% | 26% |
 
 Spec model (`_reference/data/scorer/specs`) assumes: corruption 22%, agony 22%, drain_life 2%, shadow_bolt 23%, immolate 4%, wand 6%, voidwalker 10%, siphon_life 10%, death_coil 0%, rain_of_fire 0%.
 
 ## Realized crit rates and player at each level
 
-- **Level 20**: 721 health, 1212 mana, 74 Int, 64 Spirit, 0 spell power, base spell crit 5.7%, armor 444 (Demon Armor); mob 466 health, hits for 38, casters 19% of pulls (0.00 interrupts per kill). Crit rates: Corruption 29%, Bane of Agony 43%, Torment 0%, Immolate 25%, Wand 3%. Health after a fight 100%, mana 85%.
-- **Level 30**: 1215 health, 2143 mana, 119 Int, 93 Spirit, 0 spell power, base spell crit 5.9%, armor 572 (Demon Armor); mob 1002 health, hits for 57, casters 16% of pulls (0.00 interrupts per kill). Crit rates: Corruption 60%, Torment 0%, Bane of Agony 93%, Siphon Life 55%, Immolate 30%, Wand 3%. Health after a fight 86%, mana 63%.
-- **Level 40**: 1268 health, 3178 mana, 169 Int, 111 Spirit, 26 spell power, base spell crit 6.1%, armor 712 (Demon Armor); mob 1844 health, hits for 81, casters 15% of pulls (0.00 interrupts per kill). Crit rates: Corruption 60%, Torment 0%, Bane of Agony 121%, Siphon Life 77%, Immolate 35%, Wand 3%. Health after a fight 92%, mana 56%.
-- **Level 50**: 2086 health, 4336 mana, 193 Int, 144 Spirit, 48 spell power, base spell crit 5.6%, armor 943 (Demon Armor); mob 2672 health, hits for 114, casters 14% of pulls (0.00 interrupts per kill). Crit rates: Corruption 57%, Torment 0%, Bane of Agony 118%, Siphon Life 84%, Immolate 31%, Wand 3%. Health after a fight 89%, mana 51%.
-- **Level 60**: 3006 health, 5311 mana, 235 Int, 184 Spirit, 138 spell power, base spell crit 5.6%, armor 1214 (Demon Armor); mob 3878 health, hits for 140, casters 9% of pulls (0.00 interrupts per kill). Crit rates: Corruption 59%, Torment 0%, Bane of Agony 115%, Siphon Life 76%, Immolate 31%, Wand 3%. Health after a fight 88%, mana 52%.
+- **Level 20**: 721 health, 1212 mana, 74 Int, 64 Spirit, 0 spell power, base spell crit 5.7%, armor 444 (Demon Armor); mob 466 health, hits for 38, casters 19% of pulls (0.00 interrupts per kill). Crit rates: Corruption 29%, Bane of Agony 44%, Torment 0%, Immolate 26%, Wand 3%. Health after a fight 100%, mana 87%.
+- **Level 30**: 1215 health, 2143 mana, 119 Int, 93 Spirit, 0 spell power, base spell crit 5.9%, armor 572 (Demon Armor); mob 1002 health, hits for 57, casters 16% of pulls (0.00 interrupts per kill). Crit rates: Corruption 60%, Torment 0%, Bane of Agony 95%, Siphon Life 56%, Immolate 30%, Wand 3%. Health after a fight 88%, mana 65%.
+- **Level 40**: 1268 health, 3178 mana, 169 Int, 111 Spirit, 26 spell power, base spell crit 6.1%, armor 712 (Demon Armor); mob 1844 health, hits for 81, casters 15% of pulls (0.00 interrupts per kill). Crit rates: Corruption 61%, Torment 0%, Bane of Agony 119%, Siphon Life 80%, Immolate 35%, Wand 3%. Health after a fight 92%, mana 56%.
+- **Level 50**: 2086 health, 4336 mana, 193 Int, 144 Spirit, 48 spell power, base spell crit 5.6%, armor 943 (Demon Armor); mob 2672 health, hits for 114, casters 14% of pulls (0.00 interrupts per kill). Crit rates: Corruption 57%, Torment 0%, Bane of Agony 120%, Siphon Life 80%, Immolate 31%, Wand 3%. Health after a fight 89%, mana 51%.
+- **Level 60**: 3006 health, 5311 mana, 235 Int, 184 Spirit, 138 spell power, base spell crit 5.6%, armor 1214 (Demon Armor); mob 3878 health, hits for 140, casters 9% of pulls (0.00 interrupts per kill). Crit rates: Corruption 57%, Torment 0%, Bane of Agony 115%, Siphon Life 78%, Immolate 31%, Wand 3%. Health after a fight 88%, mana 52%.
 
 ## Other builds (same mobs, same seeds)
 
 | Level | Build | Time/kill | vs. main | Fight mean | Deaths/100 | Downtime/kill |
 |---|---|---|---|---|---|---|
-| 20 | opt-affliction-leveling-leveling-st | 26.1s | - | 16.5s | 0.0 | 1.6s |
-| 20 | leveling-affliction | 26.6s | +2.0% | 17.3s | 0.0 | 1.3s |
-| 30 | opt-affliction-leveling-leveling-st | 32.3s | - | 21.2s | 0.0 | 3.1s |
-| 30 | leveling-affliction | 32.9s | +1.8% | 23.1s | 0.0 | 1.8s |
-| 40 | opt-affliction-leveling-leveling-st | 37.6s | - | 25.5s | 0.0 | 4.2s |
-| 40 | leveling-affliction | 37.0s | -1.8% | 26.6s | 0.0 | 2.4s |
-| 50 | opt-affliction-leveling-leveling-st | 37.7s | - | 27.1s | 0.0 | 2.6s |
-| 50 | leveling-affliction | 37.7s | +0.2% | 27.4s | 0.0 | 2.3s |
-| 60 | opt-affliction-leveling-leveling-st | 35.2s | - | 25.6s | 0.0 | 1.7s |
-| 60 | leveling-affliction | 36.5s | +3.6% | 26.2s | 0.0 | 2.3s |
+| 20 | opt-affliction-leveling-leveling-st | 26.5s | - | 16.9s | 0.0 | 1.7s |
+| 20 | leveling-affliction | 27.1s | +2.0% | 17.7s | 0.0 | 1.3s |
+| 30 | opt-affliction-leveling-leveling-st | 32.8s | - | 21.6s | 0.0 | 3.2s |
+| 30 | leveling-affliction | 33.6s | +2.6% | 23.7s | 0.0 | 1.9s |
+| 40 | opt-affliction-leveling-leveling-st | 38.2s | - | 25.9s | 0.0 | 4.3s |
+| 40 | leveling-affliction | 37.7s | -1.2% | 27.2s | 0.0 | 2.5s |
+| 50 | opt-affliction-leveling-leveling-st | 38.1s | - | 27.5s | 0.0 | 2.6s |
+| 50 | leveling-affliction | 38.3s | +0.6% | 28.0s | 0.0 | 2.4s |
+| 60 | opt-affliction-leveling-leveling-st | 35.6s | - | 25.9s | 0.0 | 1.7s |
+| 60 | leveling-affliction | 36.9s | +3.6% | 26.6s | 0.0 | 2.3s |
 
 ## Gear tiers (main build)
 
@@ -57,16 +57,16 @@ Spec model (`_reference/data/scorer/specs`) assumes: corruption 22%, agony 22%, 
 
 | Level | Gear | Time/kill | vs. greens | Fight mean | Deaths/100 | Downtime/kill | Kills/hour |
 |---|---|---|---|---|---|---|---|
-| 20 | greens | 26.1s | - | 16.5s | 0.0 | 1.6s | 138 |
-| 20 | blues | 23.5s | -10.0% | 14.2s | 0.0 | 1.3s | 153 |
-| 30 | greens | 32.3s | - | 21.2s | 0.0 | 3.1s | 111 |
-| 30 | blues | 28.3s | -12.3% | 18.0s | 0.0 | 2.3s | 127 |
-| 40 | greens | 37.6s | - | 25.5s | 0.0 | 4.2s | 96 |
-| 40 | blues | 31.8s | -15.5% | 20.9s | 0.0 | 3.0s | 113 |
-| 50 | greens | 37.7s | - | 27.1s | 0.0 | 2.6s | 96 |
-| 50 | blues | 32.8s | -13.0% | 23.2s | 0.0 | 1.5s | 110 |
-| 60 | greens | 35.2s | - | 25.6s | 0.0 | 1.7s | 102 |
-| 60 | blues | 32.7s | -7.2% | 23.4s | 0.0 | 1.3s | 110 |
+| 20 | greens | 26.5s | - | 16.9s | 0.0 | 1.7s | 136 |
+| 20 | blues | 23.8s | -10.5% | 14.5s | 0.0 | 1.3s | 152 |
+| 30 | greens | 32.8s | - | 21.6s | 0.0 | 3.2s | 110 |
+| 30 | blues | 28.6s | -12.6% | 18.2s | 0.0 | 2.4s | 126 |
+| 40 | greens | 38.2s | - | 25.9s | 0.0 | 4.3s | 94 |
+| 40 | blues | 32.1s | -15.8% | 21.2s | 0.0 | 3.0s | 112 |
+| 50 | greens | 38.1s | - | 27.5s | 0.0 | 2.6s | 95 |
+| 50 | blues | 33.1s | -13.1% | 23.5s | 0.0 | 1.6s | 109 |
+| 60 | greens | 35.6s | - | 25.9s | 0.0 | 1.7s | 101 |
+| 60 | blues | 32.9s | -7.5% | 23.6s | 0.0 | 1.3s | 109 |
 
 ## Talent values at level 30
 
@@ -74,14 +74,14 @@ Sim: how much longer each kill takes (fight + downtime + deaths) when the talent
 
 | Talent | Ranks | Sim time/kill | Sim fight time | per point | EV scorer | Deaths/100 without |
 |---|---|---|---|---|---|---|
-| Improved Corruption | 5 | +2.5% | +3.4% ± 0.2 | +0.5% | +2.3% | 0.0 |
-| Suppression | 4 | +1.5% | +1.9% ± 0.2 | +0.4% | +3.2% | 0.0 |
-| Improved Life Tap | 2 | +1.0% | +1.2% ± 0.1 | +0.5% | +2.7% | 0.0 |
-| Improved Bane of Agony | 2 | +1.0% | +1.4% ± 0.1 | +0.5% | +0.8% | 0.0 |
+| Improved Corruption | 5 | +2.7% | +3.7% ± 0.2 | +0.5% | +2.3% | 0.0 |
+| Suppression | 4 | +1.6% | +1.9% ± 0.2 | +0.4% | +3.2% | 0.0 |
+| Improved Bane of Agony | 2 | +1.1% | +1.4% ± 0.1 | +0.6% | +0.8% | 0.0 |
+| Improved Life Tap | 2 | +0.9% | +0.9% ± 0.1 | +0.5% | +2.7% | 0.0 |
+| Malevolence | 4 | +0.9% | +1.2% ± 0.1 | +0.2% | +1.8% | 0.0 |
+| Amplify Curse | 1 | +0.9% | +1.1% ± 0.1 | +0.9% | +0.7% | 0.0 |
 | Pandemic | 2 | +0.8% | +1.1% ± 0.1 | +0.4% | +1.0% | 0.0 |
-| Malevolence | 4 | +0.8% | +1.1% ± 0.1 | +0.2% | +1.8% | 0.0 |
-| Amplify Curse | 1 | +0.7% | +1.0% ± 0.1 | +0.7% | +0.7% | 0.0 |
-| Siphon Life | 1 | -0.7% | +2.7% ± 0.2 | -0.7% | +6.9% | 0.0 |
+| Siphon Life | 1 | -0.2% | +3.3% ± 0.2 | -0.2% | +6.9% | 0.0 |
 
 ## Talent values at level 60
 
@@ -89,23 +89,23 @@ Sim: how much longer each kill takes (fight + downtime + deaths) when the talent
 
 | Talent | Ranks | Sim time/kill | Sim fight time | per point | EV scorer | Deaths/100 without |
 |---|---|---|---|---|---|---|
-| Siphon Life | 1 | +8.2% | +12.2% ± 0.3 | +8.2% | +7.0% | 0.0 |
-| Demonic Knowledge | 3 | +7.3% | +8.2% ± 0.3 | +2.4% | +5.2% | 0.0 |
-| Demonic Energies | 2 | +3.5% | -1.6% ± 0.2 | +1.7% | +1.3% | 0.0 |
-| Improved Corruption | 5 | +2.9% | +3.4% ± 0.3 | +0.6% | +2.5% | 0.0 |
-| Pandemic | 3 | +2.6% | +3.0% ± 0.2 | +0.9% | +1.6% | 0.0 |
-| Malevolence | 5 | +2.5% | +2.8% ± 0.2 | +0.5% | +2.4% | 0.0 |
-| Soul Link | 1 | +2.2% | +2.5% ± 0.2 | +2.2% | +2.5% | 0.0 |
-| Improved Life Tap | 2 | +2.2% | +2.3% ± 0.2 | +1.1% | +2.5% | 0.0 |
-| Shadow Mastery | 2 | +2.2% | +2.4% ± 0.2 | +1.1% | +2.2% | 0.0 |
-| Suppression | 5 | +2.0% | +2.4% ± 0.2 | +0.4% | +3.5% | 0.0 |
-| Improved Bane of Agony | 2 | +2.0% | +2.1% ± 0.2 | +1.0% | +0.8% | 0.0 |
-| Amplify Curse | 1 | +1.8% | +1.9% ± 0.2 | +1.8% | +0.7% | 0.0 |
-| Fel Vitality | 3 | +1.0% | -0.2% ± 0.2 | +0.3% | +0.0% | 0.0 |
-| Unholy Power | 5 | +0.7% | +0.8% ± 0.2 | +0.1% | +0.8% | 0.0 |
-| Improved Voidwalker | 2 | +0.3% | +0.4% ± 0.2 | +0.1% | +1.0% | 0.0 |
-| Demonic Embrace | 5 | +0.2% | +0.3% ± 0.2 | +0.0% | +0.0% | 0.0 |
-| Demonic Aegis | 2 | +0.1% | +0.0% ± 0.2 | +0.0% | +0.0% | 0.0 |
+| Siphon Life | 1 | +8.4% | +12.4% ± 0.3 | +8.4% | +7.0% | 0.0 |
+| Demonic Knowledge | 3 | +7.4% | +8.3% ± 0.3 | +2.5% | +5.2% | 0.0 |
+| Demonic Energies | 2 | +3.4% | -1.6% ± 0.2 | +1.7% | +1.3% | 0.0 |
+| Improved Corruption | 5 | +3.1% | +3.8% ± 0.3 | +0.6% | +2.5% | 0.0 |
+| Pandemic | 3 | +2.5% | +2.9% ± 0.2 | +0.8% | +1.6% | 0.0 |
+| Malevolence | 5 | +2.3% | +2.7% ± 0.2 | +0.5% | +2.4% | 0.0 |
+| Improved Life Tap | 2 | +2.1% | +2.3% ± 0.3 | +1.1% | +2.5% | 0.0 |
+| Shadow Mastery | 2 | +2.1% | +2.4% ± 0.2 | +1.0% | +2.2% | 0.0 |
+| Suppression | 5 | +2.0% | +2.4% ± 0.3 | +0.4% | +3.5% | 0.0 |
+| Soul Link | 1 | +1.9% | +2.3% ± 0.2 | +1.9% | +2.5% | 0.0 |
+| Improved Bane of Agony | 2 | +1.9% | +2.1% ± 0.2 | +0.9% | +0.8% | 0.0 |
+| Amplify Curse | 1 | +1.7% | +1.9% ± 0.2 | +1.7% | +0.7% | 0.0 |
+| Fel Vitality | 3 | +0.8% | -0.3% ± 0.2 | +0.3% | +0.0% | 0.0 |
+| Unholy Power | 5 | +0.5% | +0.7% ± 0.2 | +0.1% | +0.8% | 0.0 |
+| Demonic Embrace | 5 | +0.3% | +0.3% ± 0.2 | +0.1% | +0.0% | 0.0 |
+| Demonic Aegis | 2 | +0.1% | +0.1% ± 0.2 | +0.1% | +0.0% | 0.0 |
+| Improved Voidwalker | 2 | +0.1% | +0.2% ± 0.2 | +0.0% | +1.0% | 0.0 |
 | Demonic Sacrifice | 1 | +0.0% | +0.0% ± 0.0 | +0.0% | +0.0% | 0.0 |
 | Soul Siphon | 1 | +0.0% | +0.0% ± 0.0 | +0.0% | +0.2% | 0.0 |
 

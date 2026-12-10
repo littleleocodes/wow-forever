@@ -1,0 +1,71 @@
+GearCheck leveling values, HEAD (ea2754a6 data, 2026-12-09 fight lab) against R4 (2026-12-10: 71346 text, pet cut 0.17); moves over 5%
+on stats worth at least a tenth of the point's largest value (smaller ones move by noise and matter little)
+
+hunter Beast Mastery (beast-mastery-open-leveling): 55 of 114 values moved >5%
+   L60 standard  mh_weapon_dps      0.00221 -> 0.00380 (+71.9%)
+   L55 standard  weapon_skill       0.00459 -> 0.00626 (+36.4%)
+   L50 standard  ranged_weapon_dps  0.03900 -> 0.05207 (+33.5%)
+   L40 standard  weapon_skill       0.00778 -> 0.01031 (+32.5%)
+   L40 standard  ranged_weapon_dps  0.04995 -> 0.06483 (+29.8%)
+   L60 standard  ranged_weapon_dps  0.02920 -> 0.03660 (+25.3%)
+hunter Marksmanship (marksmanship-open-leveling): 61 of 155 values moved >5%
+   L50 standard  mh_weapon_dps      0.00433 -> 0.00840 (+94.0%)
+   L55 standard  mh_weapon_dps      0.00425 -> 0.00568 (+33.6%)
+   L35 standard  weapon_skill       0.00962 -> 0.01279 (+33.0%)
+   L45 standard  mh_weapon_dps      0.00572 -> 0.00718 (+25.5%)
+   L10 standard  ranged_weapon_dps  0.08101 -> 0.10047 (+24.0%)
+   L40 standard  ranged_weapon_dps  0.05856 -> 0.07144 (+22.0%)
+hunter Survival (survival-open-leveling): 114 of 233 values moved >5%
+   L60 standard  mp5                0.03154 -> 0.01058 (-66.5%)
+   L40 standard  mh_weapon_dps      0.03632 -> 0.05863 (+61.4%)
+   L60 standard  spell_penetration  0.00309 -> 0.00129 (-58.3%)
+   L55 standard  oh_weapon_dps      0.01908 -> 0.02988 (+56.6%)
+   L50 standard  ranged_weapon_dps  0.00863 -> 0.01311 (+51.9%)
+   L40 standard  mp5                0.01971 -> 0.00972 (-50.7%)
+hunter Hybrid Beast Mastery/Marksmanship (beast-marks-open-leveling): 64 of 140 values moved >5%
+   L40 standard  mh_weapon_dps      0.00597 -> 0.00968 (+62.1%)
+   L50 standard  weapon_skill       0.00890 -> 0.01388 (+56.0%)
+   L40 standard  ranged_weapon_dps  0.04495 -> 0.06775 (+50.7%)
+   L50 standard  ranged_weapon_dps  0.03591 -> 0.05267 (+46.7%)
+   L45 standard  hit_rating         0.00664 -> 0.00939 (+41.4%)
+   L55 standard  weapon_skill       0.01375 -> 0.00906 (-34.1%)
+hunter Hybrid Beast Mastery/Survival (beast-survival-open-leveling): 115 of 229 values moved >5%
+   L45 standard  ranged_weapon_dps  0.01145 -> 0.02026 (+76.9%)
+   L60 standard  ranged_weapon_dps  0.00604 -> 0.01061 (+75.7%)
+   L45 standard  weapon_skill       0.02021 -> 0.03507 (+73.5%)
+   L50 standard  haste_rating       0.00269 -> 0.00458 (+70.3%)
+   L60 standard  oh_weapon_dps      0.01666 -> 0.02799 (+68.0%)
+   L60 standard  crit_rating        0.00423 -> 0.00696 (+64.5%)
+warlock Affliction (affliction-open-leveling): 65 of 157 values moved >5%
+   L60 standard  spell_penetration  0.00189 -> 0.00647 (+242.3%)
+   L55 standard  spell_penetration  0.00410 -> 0.00825 (+101.2%)
+   L45 standard  wand_dps           0.11526 -> 0.01513 (-86.9%)
+   L40 standard  wand_dps           0.13860 -> 0.01831 (-86.8%)
+   L50 standard  wand_dps           0.07752 -> 0.01030 (-86.7%)
+   L55 standard  wand_dps           0.06636 -> 0.00891 (-86.6%)
+warlock Demonology (demonology-open-leveling): 46 of 138 values moved >5%
+   L60 standard  hit_rating         0.01181 -> 0.01727 (+46.2%)
+   L55 standard  mp5                0.06578 -> 0.04456 (-32.3%)
+   L50 standard  mp5                0.07717 -> 0.05528 (-28.4%)
+   L25 standard  shadow_damage      0.03601 -> 0.04500 (+25.0%)
+   L25 standard  spell_power        0.05108 -> 0.06365 (+24.6%)
+   L25 standard  spell_damage       0.05108 -> 0.06365 (+24.6%)
+warlock Destruction (destruction-open-leveling): 71 of 184 values moved >5%
+   L60 standard  spell_penetration  0.01732 -> 0.02268 (+30.9%)
+   L10 standard  spell_penetration  0.02734 -> 0.03505 (+28.2%)
+   L30 standard  wand_dps           0.21331 -> 0.26279 (+23.2%)
+   L55 standard  mp5                0.05881 -> 0.04756 (-19.1%)
+   L55 standard  spirit             0.02380 -> 0.01939 (-18.5%)
+   L40 standard  mp5                0.09452 -> 0.07717 (-18.4%)
+warlock Hybrid Affliction/Demonology (affliction-demonology-open-leveling): 64 of 138 values moved >5%
+   L40 standard  spell_power        0.03591 -> 0.06618 (+84.3%)
+   L40 standard  spell_damage       0.03591 -> 0.06618 (+84.3%)
+   L40 standard  shadow_damage      0.02830 -> 0.05195 (+83.6%)
+   L40 standard  spirit             0.01644 -> 0.02998 (+82.4%)
+   L35 standard  spell_power        0.03189 -> 0.05803 (+82.0%)
+   L35 standard  spell_damage       0.03189 -> 0.05803 (+82.0%)
+paladin Holy (holy-leveling): 0 of 223 values moved >5%
+paladin Protection (protection-leveling): 0 of 189 values moved >5%
+paladin Retribution (leveling-retribution): 0 of 157 values moved >5%
+paladin Hybrid Holy/Retribution (shockadin-open-leveling): 0 of 215 values moved >5%
+paladin Hybrid Protection/Retribution (prot-ret-open-leveling): 0 of 165 values moved >5%

@@ -1109,7 +1109,7 @@
    "spec": "affliction-leveling",
    "hand": "leveling-affliction",
    "opt": "opt-affliction-leveling-leveling-st",
-   "started": "2026-12-09T02:57:01",
+   "started": "2026-12-10T10:29:52",
    "steps": [
     "race",
     "report"
@@ -1638,44 +1638,44 @@
      }
     }
    },
-   "seconds": 820,
+   "seconds": 856,
    "log": [
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py warlock --spec affliction-leveling --build leveling-affliction --compare F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-hand-2026-09-28.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r1.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r10.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r11.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r12.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r2.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r3.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r4.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r5.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r6.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r7.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r8.json F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\candidates\\cand-affliction-r9.json --levels 20,30,40,50,60 --fights 1000",
      "rc": 0,
-     "seconds": 366,
+     "seconds": 387,
      "tail": [
-      "   vs cand-affliction-r10: time/kill 37.5s (+2.6%), fight 25.7s, deaths/100 0.0",
-      "   vs cand-affliction-r11: time/kill 37.5s (+2.6%), fight 25.7s, deaths/100 0.0",
-      "   vs cand-affliction-r12: time/kill 35.5s (-2.8%), fight 25.4s, deaths/100 0.0",
-      "   vs cand-affliction-r2: time/kill 35.7s (-2.3%), fight 25.7s, deaths/100 0.0",
-      "   vs cand-affliction-r3: time/kill 35.6s (-2.8%), fight 25.4s, deaths/100 0.0",
-      "   vs cand-affliction-r4: time/kill 36.6s (+0.0%), fight 26.2s, deaths/100 0.0",
-      "   vs cand-affliction-r5: time/kill 37.3s (+2.1%), fight 26.9s, deaths/100 0.0",
-      "   vs cand-affliction-r6: time/kill 36.8s (+0.5%), fight 26.4s, deaths/100 0.0",
-      "   vs cand-affliction-r7: time/kill 43.3s (+18.3%), fight 30.4s, deaths/100 0.0",
-      "   vs cand-affliction-r8: time/kill 42.5s (+16.3%), fight 29.7s, deaths/100 0.0",
-      "   vs cand-affliction-r9: time/kill 36.4s (-0.6%), fight 26.1s, deaths/100 0.0",
-      "done in 366s"
+      "   vs cand-affliction-r10: time/kill 37.9s (+2.4%), fight 26.0s, deaths/100 0.0",
+      "   vs cand-affliction-r11: time/kill 37.9s (+2.4%), fight 26.0s, deaths/100 0.0",
+      "   vs cand-affliction-r12: time/kill 36.0s (-2.6%), fight 25.8s, deaths/100 0.0",
+      "   vs cand-affliction-r2: time/kill 36.1s (-2.4%), fight 26.0s, deaths/100 0.0",
+      "   vs cand-affliction-r3: time/kill 36.0s (-2.5%), fight 25.8s, deaths/100 0.0",
+      "   vs cand-affliction-r4: time/kill 37.0s (+0.0%), fight 26.6s, deaths/100 0.0",
+      "   vs cand-affliction-r5: time/kill 37.7s (+2.0%), fight 27.2s, deaths/100 0.0",
+      "   vs cand-affliction-r6: time/kill 37.1s (+0.3%), fight 26.7s, deaths/100 0.0",
+      "   vs cand-affliction-r7: time/kill 43.8s (+18.4%), fight 30.8s, deaths/100 0.0",
+      "   vs cand-affliction-r8: time/kill 42.9s (+16.1%), fight 30.0s, deaths/100 0.0",
+      "   vs cand-affliction-r9: time/kill 36.8s (-0.5%), fight 26.5s, deaths/100 0.0",
+      "done in 387s"
      ],
      "stderr": []
     },
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py warlock --spec affliction-leveling --build opt-affliction-leveling-leveling-st --compare leveling-affliction --levels 20,30,40,50,60 --fights 2000 --deltas 30,60 --gear-tiers --write",
      "rc": 0,
-     "seconds": 454,
+     "seconds": 469,
      "tail": [
-      "   Improved Life Tap        2  sim   +2.2% (fight   +2.3% +-0.2)  EV   +2.5%",
-      "   Improved Voidwalker      2  sim   +0.3% (fight   +0.4% +-0.2)  EV   +1.0%",
-      "   Malevolence              5  sim   +2.5% (fight   +2.8% +-0.2)  EV   +2.4%",
-      "   Pandemic                 3  sim   +2.6% (fight   +3.0% +-0.2)  EV   +1.6%",
-      "   Shadow Mastery           2  sim   +2.2% (fight   +2.4% +-0.2)  EV   +2.2%",
-      "   Siphon Life              1  sim   +8.2% (fight  +12.2% +-0.3)  EV   +7.0%",
-      "   Soul Link                1  sim   +2.2% (fight   +2.5% +-0.2)  EV   +2.5%",
+      "   Improved Life Tap        2  sim   +2.1% (fight   +2.3% +-0.3)  EV   +2.5%",
+      "   Improved Voidwalker      2  sim   +0.1% (fight   +0.2% +-0.2)  EV   +1.0%",
+      "   Malevolence              5  sim   +2.3% (fight   +2.7% +-0.2)  EV   +2.4%",
+      "   Pandemic                 3  sim   +2.5% (fight   +2.9% +-0.2)  EV   +1.6%",
+      "   Shadow Mastery           2  sim   +2.1% (fight   +2.4% +-0.2)  EV   +2.2%",
+      "   Siphon Life              1  sim   +8.4% (fight  +12.4% +-0.3)  EV   +7.0%",
+      "   Soul Link                1  sim   +1.9% (fight   +2.3% +-0.2)  EV   +2.5%",
       "   Soul Siphon              1  sim   +0.0% (fight   +0.0% +-0.0)  EV   +0.2%",
-      "   Suppression              5  sim   +2.0% (fight   +2.4% +-0.2)  EV   +3.5%",
-      "   Unholy Power             5  sim   +0.7% (fight   +0.8% +-0.2)  EV   +0.8%",
-      "done in 454s",
+      "   Suppression              5  sim   +2.0% (fight   +2.4% +-0.3)  EV   +3.5%",
+      "   Unholy Power             5  sim   +0.5% (fight   +0.7% +-0.2)  EV   +0.8%",
+      "done in 469s",
       "wrote F:\\wow-forever\\warlock\\research\\leveling\\fightlab\\affliction-leveling.md"
      ],
      "stderr": []
@@ -1685,122 +1685,122 @@
    "race": {
     "time_per_kill": {
      "leveling-affliction": {
-      "20": 26.8,
-      "30": 32.9,
-      "40": 37.1,
-      "50": 37.8,
-      "60": 36.6
+      "20": 27.2,
+      "30": 33.7,
+      "40": 37.8,
+      "50": 38.4,
+      "60": 37.0
      },
      "cand-affliction-hand-2026-09-28": {
-      "20": 26.2,
-      "30": 32.6,
-      "40": 33.9,
-      "50": 31.9,
-      "60": 31.0
+      "20": 26.7,
+      "30": 33.1,
+      "40": 34.2,
+      "50": 32.0,
+      "60": 31.2
      },
      "cand-affliction-r1": {
-      "20": 26.3,
-      "30": 33.1,
-      "40": 39.0,
-      "50": 41.4,
-      "60": 42.8
+      "20": 26.8,
+      "30": 33.5,
+      "40": 39.5,
+      "50": 41.9,
+      "60": 43.2
      },
      "cand-affliction-r10": {
-      "20": 26.2,
-      "30": 32.6,
-      "40": 38.2,
-      "50": 39.7,
-      "60": 37.5
+      "20": 26.7,
+      "30": 33.1,
+      "40": 38.7,
+      "50": 40.1,
+      "60": 37.9
      },
      "cand-affliction-r11": {
-      "20": 26.2,
-      "30": 32.6,
-      "40": 38.2,
-      "50": 39.7,
-      "60": 37.5
+      "20": 26.7,
+      "30": 33.1,
+      "40": 38.7,
+      "50": 40.1,
+      "60": 37.9
      },
      "cand-affliction-r12": {
-      "20": 26.3,
-      "30": 32.4,
-      "40": 37.7,
-      "50": 38.0,
-      "60": 35.5
+      "20": 26.8,
+      "30": 32.9,
+      "40": 38.3,
+      "50": 38.5,
+      "60": 36.0
      },
      "cand-affliction-r2": {
-      "20": 26.3,
-      "30": 32.5,
-      "40": 37.9,
-      "50": 38.2,
-      "60": 35.7
+      "20": 26.7,
+      "30": 32.9,
+      "40": 38.5,
+      "50": 38.6,
+      "60": 36.1
      },
      "cand-affliction-r3": {
-      "20": 26.2,
-      "30": 32.6,
-      "40": 37.9,
-      "50": 38.0,
-      "60": 35.6
+      "20": 26.7,
+      "30": 33.1,
+      "40": 38.5,
+      "50": 38.5,
+      "60": 36.0
      },
      "cand-affliction-r4": {
-      "20": 26.3,
-      "30": 32.5,
-      "40": 37.3,
-      "50": 38.9,
-      "60": 36.6
+      "20": 26.7,
+      "30": 32.9,
+      "40": 37.9,
+      "50": 39.4,
+      "60": 37.0
      },
      "cand-affliction-r5": {
-      "20": 26.8,
-      "30": 32.7,
-      "40": 38.8,
-      "50": 39.5,
-      "60": 37.3
+      "20": 27.1,
+      "30": 33.2,
+      "40": 39.4,
+      "50": 40.2,
+      "60": 37.7
      },
      "cand-affliction-r6": {
-      "20": 26.3,
-      "30": 32.5,
-      "40": 37.4,
-      "50": 39.0,
-      "60": 36.8
+      "20": 26.7,
+      "30": 32.9,
+      "40": 37.9,
+      "50": 39.6,
+      "60": 37.1
      },
      "cand-affliction-r7": {
-      "20": 26.8,
-      "30": 33.0,
-      "40": 39.2,
-      "50": 41.7,
-      "60": 43.3
+      "20": 27.1,
+      "30": 33.5,
+      "40": 39.8,
+      "50": 42.2,
+      "60": 43.8
      },
      "cand-affliction-r8": {
-      "20": 26.3,
-      "30": 33.0,
-      "40": 39.2,
-      "50": 41.2,
-      "60": 42.5
+      "20": 26.8,
+      "30": 33.5,
+      "40": 39.8,
+      "50": 41.7,
+      "60": 42.9
      },
      "cand-affliction-r9": {
-      "20": 26.2,
-      "30": 32.7,
-      "40": 38.4,
-      "50": 38.7,
-      "60": 36.4
+      "20": 26.7,
+      "30": 33.1,
+      "40": 39.0,
+      "50": 39.2,
+      "60": 36.8
      }
     },
     "mean": {
-     "leveling-affliction": 35.464999999999996,
-     "cand-affliction-hand-2026-09-28": 31.564999999999998,
-     "cand-affliction-r1": 38.585,
-     "cand-affliction-r10": 36.325,
-     "cand-affliction-r11": 36.325,
-     "cand-affliction-r12": 35.18,
-     "cand-affliction-r2": 35.345,
-     "cand-affliction-r3": 35.269999999999996,
-     "cand-affliction-r4": 35.67,
-     "cand-affliction-r5": 36.410000000000004,
-     "cand-affliction-r6": 35.775,
-     "cand-affliction-r7": 38.885000000000005,
-     "cand-affliction-r8": 38.47,
-     "cand-affliction-r9": 35.8
+     "leveling-affliction": 36.035000000000004,
+     "cand-affliction-hand-2026-09-28": 31.835,
+     "cand-affliction-r1": 39.04,
+     "cand-affliction-r10": 36.769999999999996,
+     "cand-affliction-r11": 36.769999999999996,
+     "cand-affliction-r12": 35.7,
+     "cand-affliction-r2": 35.785000000000004,
+     "cand-affliction-r3": 35.760000000000005,
+     "cand-affliction-r4": 36.135000000000005,
+     "cand-affliction-r5": 36.93,
+     "cand-affliction-r6": 36.214999999999996,
+     "cand-affliction-r7": 39.385000000000005,
+     "cand-affliction-r8": 38.959999999999994,
+     "cand-affliction-r9": 36.275
     },
     "winner": "cand-affliction-hand-2026-09-28",
-    "gain_vs_hand": 0.11,
+    "gain_vs_hand": 0.1166,
     "recommended": "cand-affliction-hand-2026-09-28",
     "margin": 0.005,
     "candidate_files": {
@@ -1927,18 +1927,18 @@
    ],
    "converged": true,
    "time_per_kill": {
-    "20": 26.1,
-    "30": 32.3,
-    "40": 37.6,
-    "50": 37.7,
-    "60": 35.2
+    "20": 26.5,
+    "30": 32.8,
+    "40": 38.2,
+    "50": 38.1,
+    "60": 35.6
    },
    "hand_time_per_kill": {
-    "20": 26.6,
-    "30": 32.9,
-    "40": 37.0,
-    "50": 37.7,
-    "60": 36.5
+    "20": 27.1,
+    "30": 33.6,
+    "40": 37.7,
+    "50": 38.3,
+    "60": 36.9
    },
    "classic": {
     "sb-raid": {
@@ -1981,7 +1981,7 @@
    "spec": "bm-leveling",
    "hand": "leveling-beast-mastery",
    "opt": "opt-bm-leveling-leveling-st",
-   "started": "2026-12-09T04:04:43",
+   "started": "2026-12-10T06:45:48",
    "steps": [
     "race",
     "report"
@@ -2454,44 +2454,44 @@
      }
     }
    },
-   "seconds": 458,
+   "seconds": 744,
    "log": [
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py hunter --spec bm-leveling --build leveling-beast-mastery --compare F:\\wow-forever\\hunter\\research\\leveling\\fightlab\\candidates\\cand-bm-hand-2026-09-26.json F:\\wow-forever\\hunter\\research\\leveling\\fightlab\\candidates\\cand-bm-r1.json F:\\wow-forever\\hunter\\research\\leveling\\fightlab\\candidates\\cand-bm-r2.json F:\\wow-forever\\hunter\\research\\leveling\\fightlab\\candidates\\cand-bm-r3.json F:\\wow-forever\\hunter\\research\\leveling\\fightlab\\candidates\\cand-bm-r4.json F:\\wow-forever\\hunter\\research\\leveling\\fightlab\\candidates\\cand-bm-r5.json F:\\wow-forever\\hunter\\research\\leveling\\fightlab\\candidates\\cand-bm-r6.json F:\\wow-forever\\hunter\\research\\leveling\\fightlab\\candidates\\cand-bm-r7.json --levels 20,30,40,50,60 --fights 1000",
      "rc": 0,
-     "seconds": 69,
+     "seconds": 111,
      "tail": [
-      "   vs cand-bm-r6: time/kill 24.0s (-0.8%), fight 13.9s, deaths/100 0.0",
-      "   vs cand-bm-r7: time/kill 23.9s (-1.1%), fight 13.9s, deaths/100 0.0",
-      "L60: fight 15.2s (median 15.7, p90 18.3), downtime 2.3s, deaths/100 0.0, time/kill 25.5s, 141 kills/h, mana/kill 474, shares Auto Shot 34%, Serpent Sting 21%, Cat melee 18%, Aimed Shot 13%, Claw 7%",
-      "   vs cand-bm-hand-2026-09-26: time/kill 25.5s (-0.2%), fight 14.5s, deaths/100 0.0",
-      "   vs cand-bm-r1: time/kill 25.8s (+0.9%), fight 15.3s, deaths/100 0.0",
-      "   vs cand-bm-r2: time/kill 25.8s (+1.1%), fight 15.4s, deaths/100 0.0",
-      "   vs cand-bm-r3: time/kill 25.7s (+0.9%), fight 15.3s, deaths/100 0.0",
-      "   vs cand-bm-r4: time/kill 25.8s (+0.9%), fight 15.3s, deaths/100 0.0",
-      "   vs cand-bm-r5: time/kill 25.2s (-1.4%), fight 14.8s, deaths/100 0.0",
-      "   vs cand-bm-r6: time/kill 25.0s (-1.9%), fight 14.7s, deaths/100 0.0",
-      "   vs cand-bm-r7: time/kill 24.9s (-2.3%), fight 14.6s, deaths/100 0.0",
-      "done in 69s"
+      "   vs cand-bm-r6: time/kill 24.5s (-1.2%), fight 14.4s, deaths/100 0.0",
+      "   vs cand-bm-r7: time/kill 24.4s (-1.5%), fight 14.3s, deaths/100 0.0",
+      "L60: fight 15.8s (median 16.1, p90 18.7), downtime 2.4s, deaths/100 0.0, time/kill 26.3s, 137 kills/h, mana/kill 496, shares Auto Shot 35%, Serpent Sting 22%, Cat melee 16%, Aimed Shot 13%, Claw 8%",
+      "   vs cand-bm-hand-2026-09-26: time/kill 26.4s (+0.5%), fight 15.2s, deaths/100 0.0",
+      "   vs cand-bm-r1: time/kill 26.4s (+0.6%), fight 15.8s, deaths/100 0.0",
+      "   vs cand-bm-r2: time/kill 26.6s (+1.2%), fight 16.1s, deaths/100 0.0",
+      "   vs cand-bm-r3: time/kill 26.5s (+0.9%), fight 15.9s, deaths/100 0.0",
+      "   vs cand-bm-r4: time/kill 26.5s (+0.9%), fight 15.9s, deaths/100 0.0",
+      "   vs cand-bm-r5: time/kill 25.8s (-2.0%), fight 15.3s, deaths/100 0.0",
+      "   vs cand-bm-r6: time/kill 25.7s (-2.2%), fight 15.2s, deaths/100 0.0",
+      "   vs cand-bm-r7: time/kill 25.5s (-2.9%), fight 15.1s, deaths/100 0.0",
+      "done in 110s"
      ],
      "stderr": []
     },
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py hunter --spec bm-leveling --build opt-bm-leveling-leveling-st --compare leveling-beast-mastery --levels 20,30,40,50,60 --fights 2000 --deltas 30,60 --gear-tiers --write",
      "rc": 0,
-     "seconds": 126,
+     "seconds": 204,
      "tail": [
-      "   Focused Fire             2  sim   +1.1% (fight   +1.8% +-0.2)  EV   +0.9%",
-      "   Improved Stings          3  sim   +2.1% (fight   +3.4% +-0.3)  EV   +1.7%",
-      "   Lethal Attacks           5  sim   +3.2% (fight   +5.1% +-0.3)  EV   +1.4%",
-      "   Ranged Weapon Specialization 5  sim   +1.8% (fight   +3.0% +-0.3)  EV   +3.1%",
-      "   Rapid Killing            2  sim   +0.1% (fight   +0.4% +-0.2)  EV   +0.0%",
-      "   Rapid Recuperation       2  sim   +2.1% (fight   +0.2% +-0.2)  EV   +2.0%",
+      "   Focused Fire             2  sim   +1.1% (fight   +1.9% +-0.2)  EV   +0.9%",
+      "   Improved Stings          3  sim   +2.0% (fight   +3.2% +-0.3)  EV   +1.7%",
+      "   Lethal Attacks           5  sim   +2.7% (fight   +4.2% +-0.3)  EV   +1.4%",
+      "   Ranged Weapon Specialization 5  sim   +1.7% (fight   +2.7% +-0.3)  EV   +3.1%",
+      "   Rapid Killing            2  sim   +0.0% (fight   +0.6% +-0.2)  EV   +0.0%",
+      "   Rapid Recuperation       2  sim   +2.1% (fight   +0.1% +-0.2)  EV   +2.0%",
       "   Scatter Shot             1  sim   +0.0% (fight   +0.0% +-0.0)  EV   +0.8%",
       "   Sniper Shot              1  sim   +0.0% (fight   +0.0% +-0.0)  EV   +3.7%",
-      "   Trueshot Aura            1  sim   +1.7% (fight   +2.9% +-0.3)  EV   +1.3%",
-      "   Unleashed Fury           5  sim   +4.0% (fight   +5.5% +-0.3)  EV   +4.8%",
-      "done in 125s",
+      "   Trueshot Aura            1  sim   +1.6% (fight   +2.8% +-0.3)  EV   +1.3%",
+      "   Unleashed Fury           5  sim   +4.0% (fight   +5.4% +-0.3)  EV   +4.8%",
+      "done in 204s",
       "wrote F:\\wow-forever\\hunter\\research\\leveling\\fightlab\\bm-leveling.md"
      ],
      "stderr": []
@@ -2499,19 +2499,19 @@
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py hunter --spec mm-raid --build opt-mm-raid-leveling-st --compare opt-bm-leveling-leveling-st --levels 20,30,40,50,60 --fights 2000 --deltas 30,60 --write",
      "rc": 0,
-     "seconds": 104,
+     "seconds": 174,
      "tail": [
-      "   Improved Tracking        5  sim   +2.2% (fight   +3.6% +-0.4)  EV   +2.3%",
-      "   Lethal Attacks           5  sim   +3.7% (fight   +6.4% +-0.4)  EV   +1.7%",
-      "   Mortal Shots             1  sim   +0.1% (fight   +0.1% +-0.2)  EV   +0.2%",
+      "   Improved Tracking        5  sim   +2.1% (fight   +3.1% +-0.4)  EV   +2.3%",
+      "   Lethal Attacks           5  sim   +3.5% (fight   +5.7% +-0.5)  EV   +1.7%",
+      "   Mortal Shots             1  sim   -0.0% (fight   -0.1% +-0.4)  EV   +0.2%",
       "   Pathfinding              2  sim   +0.0% (fight   +0.0% +-0.0)  EV   +0.8%",
-      "   Ranged Weapon Specialization 5  sim   +2.1% (fight   +3.5% +-0.4)  EV   +2.3%",
-      "   Rapid Killing            2  sim   +0.0% (fight   +0.3% +-0.3)  EV   +1.3%",
-      "   Rapid Recuperation       2  sim   +2.5% (fight   +0.3% +-0.4)  EV   +1.2%",
+      "   Ranged Weapon Specialization 5  sim   +2.0% (fight   +2.9% +-0.4)  EV   +2.3%",
+      "   Rapid Killing            2  sim   +0.1% (fight   +0.2% +-0.4)  EV   +1.3%",
+      "   Rapid Recuperation       2  sim   +2.1% (fight   -0.3% +-0.4)  EV   +1.2%",
       "   Scatter Shot             1  sim   +0.0% (fight   +0.0% +-0.0)  EV   +0.8%",
       "   Sniper Shot              1  sim   +0.0% (fight   +0.0% +-0.0)  EV   +2.3%",
-      "   Trueshot Aura            1  sim   +2.0% (fight   +3.5% +-0.4)  EV   +1.8%",
-      "done in 104s",
+      "   Trueshot Aura            1  sim   +1.7% (fight   +2.5% +-0.4)  EV   +1.8%",
+      "done in 174s",
       "wrote F:\\wow-forever\\hunter\\research\\leveling\\fightlab\\mm-raid.md"
      ],
      "stderr": []
@@ -2521,26 +2521,26 @@
      "rc": 0,
      "seconds": 0,
      "tail": [
-      "0.997"
+      "1.002"
      ],
      "stderr": []
     },
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py hunter --spec melee-dps --build leveling-melee --compare opt-bm-leveling-leveling-st opt-melee-dps-leveling-st --levels 20,30,40,50,60 --fights 2000 --deltas 30,60 --write",
      "rc": 0,
-     "seconds": 159,
+     "seconds": 255,
      "tail": [
       "   Improved Revive Pet      2  sim   +0.0% (fight   +0.0% +-0.0)  EV   +0.1%",
       "   Improved Tracking        5  sim   +3.0% (fight   +3.7% +-0.4)  EV   +2.5%",
-      "   Lethal Attacks           5  sim   +4.8% (fight   +5.7% +-0.4)  EV   +5.1%",
-      "   Lightning Reflexes       4  sim   +1.7% (fight   +2.0% +-0.4)  EV   +1.2%",
+      "   Lethal Attacks           5  sim   +4.4% (fight   +5.2% +-0.4)  EV   +5.1%",
+      "   Lightning Reflexes       4  sim   +2.0% (fight   +2.5% +-0.4)  EV   +1.2%",
       "   Pathfinding              2  sim   +0.0% (fight   +0.0% +-0.0)  EV   +1.0%",
-      "   Predator's Edge          5  sim   +4.8% (fight   +5.9% +-0.4)  EV   +8.2%",
-      "   Resourcefulness          2  sim   +6.1% (fight   -1.0% +-0.4)  EV   +7.8%",
-      "   Savage Strikes           2  sim   +0.3% (fight   +0.3% +-0.4)  EV   +2.1%",
-      "   Strider Kick             1  sim   +1.4% (fight   +3.7% +-0.4)  EV  +10.9%",
-      "   Surefooted               3  sim   +2.7% (fight   +3.7% +-0.4)  EV   +2.1%",
-      "done in 159s",
+      "   Predator's Edge          5  sim   +4.6% (fight   +5.8% +-0.4)  EV   +8.2%",
+      "   Resourcefulness          2  sim   +5.9% (fight   -1.4% +-0.4)  EV   +7.8%",
+      "   Savage Strikes           2  sim   +0.4% (fight   +0.3% +-0.4)  EV   +2.1%",
+      "   Strider Kick             1  sim   +1.4% (fight   +3.5% +-0.4)  EV  +10.9%",
+      "   Surefooted               3  sim   +2.4% (fight   +3.3% +-0.4)  EV   +2.1%",
+      "done in 255s",
       "wrote F:\\wow-forever\\hunter\\research\\leveling\\fightlab\\melee-dps.md"
      ],
      "stderr": []
@@ -2550,7 +2550,7 @@
      "rc": 0,
      "seconds": 0,
      "tail": [
-      "0.986"
+      "0.989"
      ],
      "stderr": []
     }
@@ -2559,82 +2559,82 @@
    "race": {
     "time_per_kill": {
      "leveling-beast-mastery": {
-      "20": 15.7,
-      "30": 19.8,
-      "40": 23.2,
-      "50": 24.1,
-      "60": 25.5
+      "20": 16.0,
+      "30": 20.2,
+      "40": 23.7,
+      "50": 24.8,
+      "60": 26.3
      },
      "cand-bm-hand-2026-09-26": {
-      "20": 16.2,
-      "30": 19.7,
-      "40": 23.7,
-      "50": 24.2,
-      "60": 25.5
+      "20": 16.4,
+      "30": 20.1,
+      "40": 24.2,
+      "50": 25.0,
+      "60": 26.4
      },
      "cand-bm-r1": {
-      "20": 16.1,
-      "30": 19.6,
-      "40": 23.8,
-      "50": 24.0,
-      "60": 25.8
+      "20": 16.3,
+      "30": 20.0,
+      "40": 24.3,
+      "50": 24.4,
+      "60": 26.4
      },
      "cand-bm-r2": {
-      "20": 16.1,
-      "30": 19.7,
-      "40": 23.5,
-      "50": 24.0,
-      "60": 25.8
+      "20": 16.3,
+      "30": 20.1,
+      "40": 24.0,
+      "50": 24.5,
+      "60": 26.6
      },
      "cand-bm-r3": {
+      "20": 16.0,
+      "30": 19.3,
+      "40": 24.0,
+      "50": 25.1,
+      "60": 26.5
+     },
+     "cand-bm-r4": {
+      "20": 16.1,
+      "30": 19.3,
+      "40": 24.0,
+      "50": 25.1,
+      "60": 26.5
+     },
+     "cand-bm-r5": {
       "20": 15.7,
-      "30": 18.9,
+      "30": 19.9,
+      "40": 23.4,
+      "50": 24.5,
+      "60": 25.8
+     },
+     "cand-bm-r6": {
+      "20": 15.7,
+      "30": 19.0,
       "40": 23.4,
       "50": 24.5,
       "60": 25.7
      },
-     "cand-bm-r4": {
-      "20": 15.8,
-      "30": 18.9,
-      "40": 23.5,
-      "50": 24.5,
-      "60": 25.8
-     },
-     "cand-bm-r5": {
-      "20": 15.5,
-      "30": 19.4,
-      "40": 22.9,
-      "50": 23.9,
-      "60": 25.2
-     },
-     "cand-bm-r6": {
-      "20": 15.5,
-      "30": 18.6,
-      "40": 22.9,
-      "50": 24.0,
-      "60": 25.0
-     },
      "cand-bm-r7": {
-      "20": 15.5,
-      "30": 19.3,
-      "40": 22.9,
-      "50": 23.9,
-      "60": 24.9
+      "20": 15.7,
+      "30": 19.7,
+      "40": 23.4,
+      "50": 24.4,
+      "60": 25.5
      }
     },
     "mean": {
-     "leveling-beast-mastery": 22.855,
-     "cand-bm-hand-2026-09-26": 23.015,
-     "cand-bm-r1": 23.05,
-     "cand-bm-r2": 23.005000000000003,
-     "cand-bm-r3": 22.919999999999998,
-     "cand-bm-r4": 22.98,
-     "cand-bm-r5": 22.575,
-     "cand-bm-r6": 22.419999999999998,
-     "cand-bm-r7": 22.47
+     "leveling-beast-mastery": 23.46,
+     "cand-bm-hand-2026-09-26": 23.665,
+     "cand-bm-r1": 23.509999999999998,
+     "cand-bm-r2": 23.55,
+     "cand-bm-r3": 23.52,
+     "cand-bm-r4": 23.53,
+     "cand-bm-r5": 23.1,
+     "cand-bm-r6": 22.935,
+     "cand-bm-r7": 22.955000000000002
     },
     "winner": "cand-bm-r6",
-    "gain_vs_hand": 0.019,
+    "gain_vs_hand": 0.0224,
     "recommended": "cand-bm-r6",
     "margin": 0.005,
     "candidate_files": {
@@ -2743,18 +2743,18 @@
    ],
    "converged": true,
    "time_per_kill": {
-    "20": 15.5,
-    "30": 19.4,
-    "40": 22.8,
-    "50": 23.8,
-    "60": 24.8
+    "20": 15.8,
+    "30": 19.8,
+    "40": 23.4,
+    "50": 24.4,
+    "60": 25.6
    },
    "hand_time_per_kill": {
-    "20": 15.8,
-    "30": 19.9,
-    "40": 23.3,
-    "50": 24.3,
-    "60": 25.7
+    "20": 16.0,
+    "30": 20.3,
+    "40": 23.8,
+    "50": 24.9,
+    "60": 26.5
    },
    "classic": {
     "mm-raid": {
@@ -4078,7 +4078,7 @@
    "spec": "ret-dps",
    "hand": "leveling-retribution",
    "opt": "opt-ret-dps-leveling-st",
-   "started": "2026-12-08T23:07:13",
+   "started": "2026-12-10T05:54:18",
    "steps": [
     "race",
     "report"
@@ -4289,12 +4289,12 @@
      "environments": null
     }
    },
-   "seconds": 198,
+   "seconds": 195,
    "log": [
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py paladin --spec ret-dps --build leveling-retribution --compare --levels 20,30,40,50,60 --fights 1000",
      "rc": 0,
-     "seconds": 10,
+     "seconds": 9,
      "tail": [
       "== paladin ret-dps leveling-retribution: 1000 fights per level, seed 1",
       "L20: fight 12.4s (median 11.7, p90 18.2), downtime 0.9s, deaths/100 0.0, time/kill 21.4s, 168 kills/h, mana/kill 24, shares Melee 51%, Judgement 20%, Seal of Command 18%, Holy Strike 11%",
@@ -4302,14 +4302,14 @@
       "L40: fight 17.1s (median 17.2, p90 22.6), downtime 2.7s, deaths/100 0.0, time/kill 27.8s, 129 kills/h, mana/kill 90, shares Melee 43%, Judgement 22%, Seal of Command 20%, Holy Strike 14%",
       "L50: fight 18.5s (median 18.7, p90 25.2), downtime 2.6s, deaths/100 0.0, time/kill 29.1s, 124 kills/h, mana/kill 102, shares Melee 42%, Judgement 22%, Seal of Command 20%, Holy Strike 16%",
       "L60: fight 20.6s (median 21.3, p90 26.7), downtime 2.3s, deaths/100 0.0, time/kill 30.9s, 117 kills/h, mana/kill 59, shares Melee 38%, Judgement 23%, Seal of Command 20%, Holy Strike 18%, Eye for an Eye 0%",
-      "done in 10s"
+      "done in 9s"
      ],
      "stderr": []
     },
     {
      "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\run.py paladin --spec ret-dps --build opt-ret-dps-leveling-st --compare leveling-retribution --levels 20,30,40,50,60 --fights 2000 --deltas 30,60 --gear-tiers --write",
      "rc": 0,
-     "seconds": 188,
+     "seconds": 186,
      "tail": [
       "   Repentance               1  sim   +0.0% (fight   +0.0% +-0.0)  EV   +0.5%",
       "   Reverence                2  sim   +0.1% (fight   -0.3% +-0.4)  EV   +0.4%",
@@ -4321,7 +4321,7 @@
       "   Two-Handed Weapon Specialization 3  sim   +4.8% (fight   +6.6% +-0.5)  EV   +2.5%",
       "   Vengeance                3  sim   +5.3% (fight   +7.4% +-0.4)  EV   +3.8%",
       "   Vindication              3  sim   +2.2% (fight   +1.5% +-0.6)  EV   +1.1%",
-      "done in 188s",
+      "done in 185s",
       "wrote F:\\wow-forever\\paladin\\research\\leveling\\fightlab\\ret-dps.md"
      ],
      "stderr": []
@@ -5781,20 +5781,13 @@
   }
  },
  "last_run": {
-  "date": "2026-12-10T03:04:16",
+  "date": "2026-12-10T10:44:09",
   "classes": [
-   "mage",
-   "priest",
-   "warlock",
-   "hunter",
-   "warrior",
-   "rogue",
-   "paladin",
-   "shaman",
-   "druid"
+   "warlock"
   ],
   "steps": [
-   "regen"
+   "race",
+   "report"
   ],
   "fights": {
    "calibrate": 1500,
@@ -5802,558 +5795,8 @@
    "report": 2000,
    "sensitivity": 1000
   },
-  "seconds": 1173,
+  "seconds": 856,
   "refresh": null,
-  "regen_log": [
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\client_gap.py --write",
-    "rc": 0,
-    "seconds": 4,
-    "tail": [
-     "live client 1.60.1.71346 (2026-12-09)",
-     "  spell numbers on 1.60.1.71309  << BEHIND",
-     "  talent data on 1.60.1.71309  << BEHIND (the older of the two; talent_client_diff.py compares the trees)",
-     "simulator pin 14ebe8735; upstream 14ebe8735 (2026-12-10), 0 commits ahead of the pin",
-     "hotfix push: game cache 114950 (build 1.60.1.71346, written 2026-12-09T22:28); spell store at the pin 114916, at upstream's head 114916  << LIVE TUNING NO SIMULATOR CARRIES (hotfix_cache.py --since 114916)",
-     "wrote _reference\\data\\client-gap.json"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\render_trees.py mage priest warlock hunter warrior rogue paladin shaman druid",
-    "rc": 0,
-    "seconds": 0,
-    "tail": [
-     "wrote F:\\wow-forever\\warrior\\research\\talents\\forever\\talent-trees.md",
-     "wrote F:\\wow-forever\\paladin\\research\\talents\\forever\\talent-trees.md",
-     "wrote F:\\wow-forever\\hunter\\research\\talents\\forever\\talent-trees.md",
-     "wrote F:\\wow-forever\\rogue\\research\\talents\\forever\\talent-trees.md",
-     "wrote F:\\wow-forever\\priest\\research\\talents\\forever\\talent-trees.md",
-     "wrote F:\\wow-forever\\shaman\\research\\talents\\forever\\talent-trees.md",
-     "wrote F:\\wow-forever\\mage\\research\\talents\\forever\\talent-trees.md",
-     "wrote F:\\wow-forever\\warlock\\research\\talents\\forever\\talent-trees.md",
-     "wrote F:\\wow-forever\\druid\\research\\talents\\forever\\talent-trees.md"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\render_fightlab_sections.py mage priest warlock hunter warrior rogue paladin shaman druid",
-    "rc": 0,
-    "seconds": 3,
-    "tail": [
-     "mage: README section + leveling-frost note written",
-     "priest: README section + leveling-shadow note written",
-     "warlock: README section + leveling-affliction note written",
-     "hunter: README section + leveling-beast-mastery note written",
-     "warrior: README section + leveling-arms note written",
-     "rogue: README section + leveling-combat-swords note written",
-     "paladin: README section + leveling-retribution note written",
-     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again",
-     "formatted F:\\wow-forever\\shaman\\research\\talents\\forever\\proposed-builds.json",
-     "formatted F:\\wow-forever\\druid\\research\\talents\\forever\\proposed-builds.json",
-     "shaman: README section + leveling-enhancement note written",
-     "druid: README section + leveling-feral note written"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\render_raidsim_sections.py mage priest warlock hunter warrior rogue paladin shaman druid",
-    "rc": 0,
-    "seconds": 0,
-    "tail": [
-     "druid: raid sim section written (3 specs)",
-     "hunter: raid sim section written (5 specs)",
-     "mage: raid sim section written (5 specs)",
-     "paladin: raid sim section written (3 specs)",
-     "priest: raid sim section written (2 specs)",
-     "rogue: raid sim section written (4 specs)",
-     "shaman: raid sim section written (3 specs)",
-     "warlock: raid sim section written (7 specs)",
-     "warrior: raid sim section written (4 specs)",
-     "wrote _reference\\raidsim-summary.md"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\render_heallab_sections.py mage priest warlock hunter warrior rogue paladin shaman druid",
-    "rc": 0,
-    "seconds": 1,
-    "tail": [
-     "druid: healer lab section written (1 specs)",
-     "paladin: healer lab section written (1 specs)",
-     "priest: healer lab section written (1 specs)",
-     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again",
-     "shaman: healer lab section written (1 specs)",
-     "wrote _reference\\heallab-summary.md"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\render_leveling_guides.py mage priest warlock hunter warrior rogue paladin shaman druid",
-    "rc": 0,
-    "seconds": 2,
-    "tail": [
-     "mage: leveling/guide.md written (arcane-open-leveling)",
-     "priest: leveling/guide.md written (shadow-open-leveling)",
-     "warlock: leveling/guide.md written (affliction-open-leveling)",
-     "hunter: leveling/guide.md written (survival-open-leveling)",
-     "warrior: leveling/guide.md written (arms-open-leveling)",
-     "rogue: leveling/guide.md written (combat-open-leveling)",
-     "paladin: leveling/guide.md written (prot-ret-open-leveling)",
-     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again",
-     "shaman: leveling/guide.md written (enhancement-open-leveling)",
-     "druid: leveling/guide.md written (feral-combat-open-leveling)"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\render_sim_presets.py mage priest warlock hunter warrior rogue paladin shaman druid",
-    "rc": 0,
-    "seconds": 0,
-    "tail": [
-     "mage: raid gear and consumables written",
-     "priest: raid gear and consumables written",
-     "warlock: raid gear and consumables written",
-     "hunter: raid gear and consumables written",
-     "warrior: raid gear and consumables written",
-     "rogue: raid gear and consumables written",
-     "paladin: raid gear and consumables written",
-     "shaman: raid gear and consumables written",
-     "druid: raid gear and consumables written"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\render_rotations.py mage priest warlock hunter warrior rogue paladin shaman druid",
-    "rc": 0,
-    "seconds": 3,
-    "tail": [
-     "mage: raid and leveling rotations, DPS ranking written",
-     "priest: raid and leveling rotations, DPS ranking written",
-     "warlock: raid and leveling rotations, DPS ranking written",
-     "hunter: raid and leveling rotations, DPS ranking written",
-     "warrior: raid and leveling rotations, DPS ranking written",
-     "rogue: raid and leveling rotations, DPS ranking written",
-     "paladin: raid and leveling rotations, DPS ranking written",
-     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again",
-     "shaman: raid and leveling rotations, DPS ranking written",
-     "druid: raid and leveling rotations, DPS ranking written"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\validate_builds.py",
-    "rc": 0,
-    "seconds": 0,
-    "tail": [
-     "  ok   opt-feral-cat-dps-parse (9/30/12)",
-     "  ok   feral-combat-open-raid (9/32/10)",
-     "  ok   restoration-ml-heal (11/0/40)",
-     "  ok   restoration-leveling (11/0/40)",
-     "  ok   feral-bear-tank (7/35/9)",
-     "  ok   opt-feral-bear-tank-raid-tank (9/37/5)",
-     "  ok   feral-combat-ml-tank (9/35/7)",
-     "  ok   feral-combat-bear-preset-tank (9/32/10)",
-     "  ok   balance-open-leveling (36/0/15)",
-     "  ok   feral-combat-open-leveling (11/29/11)",
-     "",
-     "all builds valid"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\render_builds.py",
-    "rc": 0,
-    "seconds": 2,
-    "tail": [
-     "rogue/classic-baseline: 5 build pages + README.md",
-     "rogue: 31 Forever build pages in leveling/builds, raid/builds, pvp/builds + scenario READMEs",
-     "priest/classic-baseline: 4 build pages + README.md",
-     "priest: 22 Forever build pages in leveling/builds, raid/builds, pvp/builds + scenario READMEs",
-     "shaman/classic-baseline: 5 build pages + README.md",
-     "shaman: 25 Forever build pages in leveling/builds, raid/builds, pvp/builds + scenario READMEs",
-     "mage/classic-baseline: 7 build pages + README.md",
-     "mage: 35 Forever build pages in leveling/builds, raid/builds, pvp/builds + scenario READMEs",
-     "warlock/classic-baseline: 4 build pages + README.md",
-     "warlock: 32 Forever build pages in leveling/builds, raid/builds, pvp/builds + scenario READMEs",
-     "druid/classic-baseline: 7 build pages + README.md",
-     "druid: 29 Forever build pages in leveling/builds, raid/builds, pvp/builds + scenario READMEs"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\duellab\\render_pvp_research.py mage priest warlock hunter warrior rogue paladin shaman druid",
-    "rc": 0,
-    "seconds": 3,
-    "tail": [
-     "wrote druid\\research\\pvp\\README.md (Duel lab)",
-     "wrote hunter\\research\\pvp\\README.md (Duel lab)",
-     "wrote mage\\research\\pvp\\README.md (Duel lab)",
-     "wrote paladin\\research\\pvp\\README.md (Duel lab)",
-     "wrote priest\\research\\pvp\\README.md (Duel lab)",
-     "wrote rogue\\research\\pvp\\README.md (Duel lab)",
-     "wrote shaman\\research\\pvp\\README.md (Duel lab)",
-     "wrote warlock\\research\\pvp\\README.md (Duel lab)",
-     "wrote warrior\\research\\pvp\\README.md (Duel lab)"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\render_new_builds.py mage priest warlock hunter warrior rogue paladin shaman druid",
-    "rc": 0,
-    "seconds": 1,
-    "tail": [
-     "wrote _reference\\new-builds-survey.md",
-     "wrote the New spells and builds section of 9 raid READMEs"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\signature_audit.py mage priest warlock hunter warrior rogue paladin shaman druid --write --no-default",
-    "rc": 0,
-    "seconds": 98,
-    "tail": [
-     "  Feral Combat [page: opt-feral-cat-dps-solo-60 9/30/12] feral-cat-dps (tuned): casts/kill at 60 {'Claw': 3.04, 'Ferocious Bite': 1.01}, core 97% (min 80%), 22.9 s/kill; rules: -; OK",
-     "      shares at 60: {'Melee': 0.231, 'Claw': 0.213, 'Ferocious Bite': 0.21, 'Ravage': 0.164, 'Rake': 0.124, 'Rip': 0.029}",
-     "  Feral Combat [slot: feral-combat-open-leveling 11/29/11] feral-cat-dps (tuned): casts/kill at 60 {'Claw': 3.07, 'Ferocious Bite': 1.02}, core 97% (min 80%), 22.8 s/kill; rules: -; OK",
-     "      shares at 60: {'Melee': 0.233, 'Claw': 0.211, 'Ferocious Bite': 0.207, 'Ravage': 0.164, 'Rake': 0.125, 'Rip': 0.031}",
-     "  Feral Combat [slot: opt-feral-cat-dps-leveling-st 9/30/12] feral-cat-dps (tuned): casts/kill at 60 {'Claw': 3.05, 'Ferocious Bite': 1.01}, core 97% (min 80%), 23.0 s/kill; rules: -; OK",
-     "      shares at 60: {'Melee': 0.231, 'Claw': 0.214, 'Ferocious Bite': 0.209, 'Ravage': 0.164, 'Rake': 0.124, 'Thorns': 0.029}",
-     "  Feral Combat [slot: leveling-feral 9/30/12] feral-cat-dps (tuned): casts/kill at 60 {'Claw': 3.11, 'Ferocious Bite': 1.0}, core 97% (min 80%), 22.9 s/kill; rules: -; OK",
-     "      shares at 60: {'Melee': 0.232, 'Claw': 0.213, 'Ferocious Bite': 0.204, 'Ravage': 0.161, 'Rake': 0.123, 'Rip': 0.038}",
-     "  Restoration [page: restoration-leveling 11/0/40] feral-cat-dps (tuned): casts/kill at 60 {}, core - (min -), 29.3 s/kill; rules: -; no rule",
-     "      shares at 60: {'Melee': 0.284, 'Claw': 0.182, 'Ferocious Bite': 0.154, 'Rake': 0.15, 'Ravage': 0.128, 'Rip': 0.056}",
-     "wrote _reference\\signature-audit.md",
-     "wrote _reference\\data\\fightlab\\signature-audit.json"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\render_modes.py",
-    "rc": 0,
-    "seconds": 107,
-    "tail": [
-     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again",
-     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again",
-     "druid: README.md sections and 3 mode folders written",
-     "hunter: README.md sections and 3 mode folders written",
-     "mage: README.md sections and 3 mode folders written",
-     "paladin: README.md sections and 3 mode folders written",
-     "priest: README.md sections and 3 mode folders written",
-     "rogue: README.md sections and 3 mode folders written",
-     "shaman: README.md sections and 3 mode folders written",
-     "warlock: README.md sections and 3 mode folders written",
-     "warrior: README.md sections and 3 mode folders written",
-     "wrote README.md"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\render_tier_list.py",
-    "rc": 0,
-    "seconds": 2,
-    "tail": [
-     "WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again",
-     "wrote tier-list.md: 31 damage specs, 5 healers, 3 tanks"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py mage --write",
-    "rc": 0,
-    "seconds": 163,
-    "tail": [
-     "| fire-leveling -> level-20 build (0/0/11) | +2.0% | +4.2% | +43.2% | +47.7% | +55.4% | +58.9% | +62.6% | +63.6% | +65.2% | +68.3% | +69.5% |",
-     "| fire-leveling -> level-30 build (0/10/11) | +1.8% | +13.1% | +25.5% | +25.9% | +55.4% | +58.9% | +62.6% | +63.6% | +65.2% | +68.3% | +69.5% |",
-     "| fire-leveling -> level-40 build (0/20/11) | +1.8% | +13.1% | +26.3% | +30.1% | +36.6% | +38.1% | +62.6% | +63.5% | +65.7% | +68.3% | +69.5% |",
-     "| fire-leveling -> level-50 build (0/30/11) | +1.8% | +13.1% | +26.3% | +30.1% | +36.6% | +39.4% | +43.3% | +43.6% | +65.8% | +68.3% | +69.5% |",
-     "| fire-leveling -> level-60 build (0/35/16) | +1.8% | +13.1% | +26.3% | +30.1% | +36.6% | +39.4% | +42.3% | +47.7% | +48.0% | +68.3% | +69.5% |",
-     "",
-     "## Reading it",
-     "",
-     "- A respec only pays when the level-optimal build differs from the 60-build's path *and* the gap, summed over the levels until the next switch, beats the respec fee in hours. Small gaps (a few %) rarely do before 40; large ones (a different tree, e.g. Fire vs Frost, or a two-hander build vs a dual-wield build) can.",
-     "- 'Extended greedily' plans (target < 60) show what happens if you stop planning after the target level; if the schedule ends on one, the 60-build path was not worth its early sacrifices.",
-     "- Everything downstream of the effect encodings inherits their uncertainty; treat differences under ~1 h as noise.",
-     ""
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py priest --write",
-    "rc": 0,
-    "seconds": 77,
-    "tail": [
-     "| shadow-dps -> level-20 build (11/0/0) | +0.6% | +2.8% | +29.5% | +36.0% | +36.7% | +34.8% | +36.4% | +36.9% | +38.9% | +52.3% | +53.3% |",
-     "| shadow-dps -> level-30 build (17/0/4) | +0.6% | +2.8% | +29.0% | +36.1% | +38.6% | +37.2% | +37.8% | +39.4% | +40.0% | +41.5% | +53.5% |",
-     "| shadow-dps -> level-40 build (0/0/31) | +0.4% | +2.8% | +4.9% | +22.4% | +25.8% | +26.2% | +50.2% | +51.8% | +52.7% | +53.2% | +54.5% |",
-     "| shadow-dps -> level-50 build (5/3/33) | -0.1% | +0.4% | +3.7% | +23.5% | +25.8% | +26.2% | +50.2% | +51.8% | +52.7% | +53.2% | +54.5% |",
-     "| shadow-dps -> level-60 build (16/2/33) | +0.6% | +2.8% | +29.0% | +36.1% | +38.4% | +37.0% | +37.6% | +39.2% | +27.8% | +34.4% | +54.6% |",
-     "",
-     "## Reading it",
-     "",
-     "- A respec only pays when the level-optimal build differs from the 60-build's path *and* the gap, summed over the levels until the next switch, beats the respec fee in hours. Small gaps (a few %) rarely do before 40; large ones (a different tree, e.g. Fire vs Frost, or a two-hander build vs a dual-wield build) can.",
-     "- 'Extended greedily' plans (target < 60) show what happens if you stop planning after the target level; if the schedule ends on one, the 60-build path was not worth its early sacrifices.",
-     "- Everything downstream of the effect encodings inherits their uncertainty; treat differences under ~1 h as noise.",
-     ""
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py warlock --write",
-    "rc": 0,
-    "seconds": 70,
-    "tail": [
-     "| affliction-leveling -> level-20 build (11/0/0) | +1.2% | +5.2% | +7.7% | +9.6% | +16.8% | +18.9% | +22.4% | +23.0% | +25.1% | +25.4% | +25.7% |",
-     "| affliction-leveling -> level-30 build (21/0/0) | +1.2% | +5.2% | +7.7% | +9.3% | +16.9% | +18.9% | +22.4% | +23.0% | +25.1% | +25.4% | +25.7% |",
-     "| affliction-leveling -> level-40 build (31/0/0) | +1.2% | +5.2% | +7.7% | +9.6% | +16.8% | +18.9% | +22.4% | +23.0% | +25.1% | +25.4% | +25.9% |",
-     "| affliction-leveling -> level-50 build (32/9/0) | +1.2% | +5.2% | +7.7% | +9.6% | +16.8% | +18.9% | +22.4% | +23.0% | +25.1% | +25.4% | +26.0% |",
-     "| affliction-leveling -> level-60 build (27/24/0) | +1.2% | +5.2% | +7.7% | +9.6% | +16.8% | +18.9% | +20.3% | +22.4% | +22.5% | +22.7% | +28.3% |",
-     "",
-     "## Reading it",
-     "",
-     "- A respec only pays when the level-optimal build differs from the 60-build's path *and* the gap, summed over the levels until the next switch, beats the respec fee in hours. Small gaps (a few %) rarely do before 40; large ones (a different tree, e.g. Fire vs Frost, or a two-hander build vs a dual-wield build) can.",
-     "- 'Extended greedily' plans (target < 60) show what happens if you stop planning after the target level; if the schedule ends on one, the 60-build path was not worth its early sacrifices.",
-     "- Everything downstream of the effect encodings inherits their uncertainty; treat differences under ~1 h as noise.",
-     ""
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py hunter --write",
-    "rc": 0,
-    "seconds": 39,
-    "tail": [
-     "| bm-leveling -> level-20 build (1/10/0) | +0.8% | +2.0% | +6.6% | +8.8% | +10.9% | +13.5% | +16.2% | +20.9% | +22.2% | +24.3% | +26.5% |",
-     "| bm-leveling -> level-30 build (5/16/0) | +0.8% | +3.2% | +5.0% | +8.8% | +11.7% | +13.1% | +15.7% | +20.9% | +22.2% | +24.3% | +26.5% |",
-     "| bm-leveling -> level-40 build (0/31/0) | +0.3% | +2.4% | +6.5% | +9.5% | +11.0% | +13.6% | +19.0% | +21.0% | +21.8% | +25.1% | +26.7% |",
-     "| bm-leveling -> level-50 build (7/32/2) | +0.3% | +2.4% | +6.5% | +9.5% | +10.6% | +13.6% | +19.0% | +20.9% | +22.4% | +23.8% | +26.4% |",
-     "| bm-leveling -> level-60 build (20/31/0) | +0.3% | +2.4% | +6.5% | +9.5% | +11.0% | +13.6% | +19.0% | +20.9% | +21.8% | +25.1% | +26.7% |",
-     "",
-     "## Reading it",
-     "",
-     "- A respec only pays when the level-optimal build differs from the 60-build's path *and* the gap, summed over the levels until the next switch, beats the respec fee in hours. Small gaps (a few %) rarely do before 40; large ones (a different tree, e.g. Fire vs Frost, or a two-hander build vs a dual-wield build) can.",
-     "- 'Extended greedily' plans (target < 60) show what happens if you stop planning after the target level; if the schedule ends on one, the 60-build path was not worth its early sacrifices.",
-     "- Everything downstream of the effect encodings inherits their uncertainty; treat differences under ~1 h as noise.",
-     ""
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py warrior --write",
-    "rc": 0,
-    "seconds": 97,
-    "tail": [
-     "| fury-dw-raid -> level-20 build (0/11/0) | +0.6% | +4.1% | +8.9% | +13.6% | +19.7% | +22.2% | +34.2% | +35.6% | +36.4% | +37.2% | +38.3% |",
-     "| fury-dw-raid -> level-30 build (0/21/0) | +0.6% | +4.1% | +8.9% | +13.9% | +19.7% | +22.2% | +34.2% | +35.6% | +36.4% | +37.2% | +38.3% |",
-     "| fury-dw-raid -> level-40 build (0/31/0) | +0.6% | +4.1% | +8.9% | +13.9% | +19.7% | +22.2% | +34.2% | +35.6% | +36.4% | +37.2% | +38.3% |",
-     "| fury-dw-raid -> level-50 build (2/39/0) | +0.6% | +4.1% | +8.9% | +13.9% | +19.7% | +22.2% | +34.2% | +35.6% | +36.4% | +37.2% | +38.3% |",
-     "| fury-dw-raid -> level-60 build (11/40/0) | +0.6% | +4.1% | +8.9% | +13.9% | +19.7% | +22.2% | +34.2% | +35.6% | +36.4% | +37.2% | +38.3% |",
-     "",
-     "## Reading it",
-     "",
-     "- A respec only pays when the level-optimal build differs from the 60-build's path *and* the gap, summed over the levels until the next switch, beats the respec fee in hours. Small gaps (a few %) rarely do before 40; large ones (a different tree, e.g. Fire vs Frost, or a two-hander build vs a dual-wield build) can.",
-     "- 'Extended greedily' plans (target < 60) show what happens if you stop planning after the target level; if the schedule ends on one, the 60-build path was not worth its early sacrifices.",
-     "- Everything downstream of the effect encodings inherits their uncertainty; treat differences under ~1 h as noise.",
-     ""
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py rogue --write",
-    "rc": 0,
-    "seconds": 113,
-    "tail": [
-     "| combat-daggers-raid -> level-20 build (0/9/2) | +1.6% | +3.6% | +14.1% | +16.1% | +20.2% | +23.3% | +25.2% | +27.5% | +29.5% | +30.7% | +32.1% |",
-     "| combat-daggers-raid -> level-30 build (0/19/2) | +1.6% | +3.6% | +14.1% | +15.9% | +21.4% | +23.6% | +25.8% | +27.6% | +29.5% | +30.7% | +32.3% |",
-     "| combat-daggers-raid -> level-40 build (8/21/2) | +1.6% | +4.6% | +8.0% | +11.7% | +19.2% | +23.3% | +25.9% | +27.6% | +29.5% | +30.7% | +32.3% |",
-     "| combat-daggers-raid -> level-50 build (8/31/2) | +0.1% | +4.0% | +12.4% | +15.4% | +19.4% | +23.5% | +25.3% | +27.6% | +29.5% | +30.7% | +32.3% |",
-     "| combat-daggers-raid -> level-60 build (31/18/2) | +1.6% | +4.6% | +8.1% | +9.4% | +10.4% | +12.8% | +19.5% | +24.2% | +27.1% | +29.1% | +34.1% |",
-     "",
-     "## Reading it",
-     "",
-     "- A respec only pays when the level-optimal build differs from the 60-build's path *and* the gap, summed over the levels until the next switch, beats the respec fee in hours. Small gaps (a few %) rarely do before 40; large ones (a different tree, e.g. Fire vs Frost, or a two-hander build vs a dual-wield build) can.",
-     "- 'Extended greedily' plans (target < 60) show what happens if you stop planning after the target level; if the schedule ends on one, the 60-build path was not worth its early sacrifices.",
-     "- Everything downstream of the effect encodings inherits their uncertainty; treat differences under ~1 h as noise.",
-     ""
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py paladin --write",
-    "rc": 0,
-    "seconds": 73,
-    "tail": [
-     "| ret-dps -> level-20 build (0/0/11) | +1.4% | +7.5% | +17.6% | +23.1% | +26.5% | +29.3% | +33.0% | +32.6% | +35.6% | +37.1% | +39.4% |",
-     "| ret-dps -> level-30 build (0/0/21) | +1.4% | +7.5% | +17.6% | +23.1% | +26.5% | +29.3% | +33.0% | +32.6% | +35.6% | +37.1% | +39.4% |",
-     "| ret-dps -> level-40 build (8/0/23) | +1.4% | +7.5% | +17.6% | +23.1% | +26.5% | +29.3% | +33.0% | +33.0% | +34.6% | +37.1% | +39.8% |",
-     "| ret-dps -> level-50 build (8/8/25) | +1.4% | +7.5% | +17.6% | +23.1% | +26.5% | +29.3% | +33.0% | +32.7% | +35.6% | +37.1% | +39.8% |",
-     "| ret-dps -> level-60 build (8/16/27) | +1.4% | +7.5% | +17.6% | +23.1% | +26.5% | +29.3% | +33.0% | +33.0% | +34.6% | +37.1% | +39.8% |",
-     "",
-     "## Reading it",
-     "",
-     "- A respec only pays when the level-optimal build differs from the 60-build's path *and* the gap, summed over the levels until the next switch, beats the respec fee in hours. Small gaps (a few %) rarely do before 40; large ones (a different tree, e.g. Fire vs Frost, or a two-hander build vs a dual-wield build) can.",
-     "- 'Extended greedily' plans (target < 60) show what happens if you stop planning after the target level; if the schedule ends on one, the 60-build path was not worth its early sacrifices.",
-     "- Everything downstream of the effect encodings inherits their uncertainty; treat differences under ~1 h as noise.",
-     ""
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py shaman --write",
-    "rc": 0,
-    "seconds": 120,
-    "tail": [
-     "| elemental-dps -> level-20 build (11/0/0) | +1.5% | +7.5% | +15.0% | +16.4% | +17.3% | +21.4% | +24.4% | +30.2% | +34.4% | +35.9% | +37.1% |",
-     "| elemental-dps -> level-30 build (12/1/8) | +1.5% | +7.5% | +15.0% | +18.2% | +23.4% | +24.7% | +27.4% | +28.6% | +33.1% | +35.9% | +37.1% |",
-     "| elemental-dps -> level-40 build (12/11/8) | +1.5% | +7.5% | +15.0% | +18.2% | +23.4% | +24.7% | +27.4% | +28.6% | +33.1% | +35.9% | +37.1% |",
-     "| elemental-dps -> level-50 build (11/22/8) | +1.5% | +7.5% | +15.0% | +18.2% | +23.1% | +24.5% | +27.2% | +30.6% | +34.4% | +35.9% | +37.1% |",
-     "| elemental-dps -> level-60 build (21/22/8) | +1.5% | +7.5% | +15.0% | +18.2% | +23.4% | +24.7% | +25.9% | +27.6% | +30.2% | +33.6% | +37.3% |",
-     "",
-     "## Reading it",
-     "",
-     "- A respec only pays when the level-optimal build differs from the 60-build's path *and* the gap, summed over the levels until the next switch, beats the respec fee in hours. Small gaps (a few %) rarely do before 40; large ones (a different tree, e.g. Fire vs Frost, or a two-hander build vs a dual-wield build) can.",
-     "- 'Extended greedily' plans (target < 60) show what happens if you stop planning after the target level; if the schedule ends on one, the 60-build path was not worth its early sacrifices.",
-     "- Everything downstream of the effect encodings inherits their uncertainty; treat differences under ~1 h as noise.",
-     ""
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\respec.py druid --write",
-    "rc": 0,
-    "seconds": 186,
-    "tail": [
-     "| balance-dps -> level-20 build (11/0/0) | +1.4% | +11.5% | +29.6% | +33.0% | +39.9% | +48.2% | +56.9% | +57.1% | +58.7% | +59.5% | +59.6% |",
-     "| balance-dps -> level-30 build (21/0/0) | +1.4% | +10.6% | +28.2% | +33.0% | +39.9% | +48.2% | +56.9% | +57.1% | +58.7% | +59.5% | +59.6% |",
-     "| balance-dps -> level-40 build (31/0/0) | +1.4% | +10.6% | +28.2% | +33.0% | +39.9% | +48.2% | +56.9% | +57.1% | +58.7% | +59.5% | +59.6% |",
-     "| balance-dps -> level-50 build (31/0/10) | +1.4% | +10.6% | +28.2% | +33.0% | +39.9% | +48.2% | +56.9% | +57.1% | +58.7% | +59.5% | +61.0% |",
-     "| balance-dps -> level-60 build (31/7/13) | +1.4% | +10.6% | +28.2% | +33.0% | +39.9% | +48.2% | +56.9% | +57.1% | +58.7% | +59.5% | +61.0% |",
-     "",
-     "## Reading it",
-     "",
-     "- A respec only pays when the level-optimal build differs from the 60-build's path *and* the gap, summed over the levels until the next switch, beats the respec fee in hours. Small gaps (a few %) rarely do before 40; large ones (a different tree, e.g. Fire vs Frost, or a two-hander build vs a dual-wield build) can.",
-     "- 'Extended greedily' plans (target < 60) show what happens if you stop planning after the target level; if the schedule ends on one, the 60-build path was not worth its early sacrifices.",
-     "- Everything downstream of the effect encodings inherits their uncertainty; treat differences under ~1 h as noise.",
-     ""
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\render_optimizer_sections.py",
-    "rc": 0,
-    "seconds": 0,
-    "tail": [
-     "updated hunter/leveling/README.md and hunter/raid/README.md",
-     "updated mage/leveling/README.md and mage/raid/README.md",
-     "updated warrior/leveling/README.md and warrior/raid/README.md",
-     "updated rogue/leveling/README.md and rogue/raid/README.md",
-     "updated priest/leveling/README.md and priest/raid/README.md",
-     "updated paladin/leveling/README.md and paladin/raid/README.md",
-     "updated shaman/leveling/README.md and shaman/raid/README.md",
-     "updated warlock/leveling/README.md and warlock/raid/README.md",
-     "updated druid/leveling/README.md and druid/raid/README.md"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\compare_effects.py",
-    "rc": 0,
-    "seconds": 0,
-    "tail": [
-     "druid    buff=10 nerf=14 reworked=0 new=21 removed=16 same=7 unscored=0",
-     "hunter   buff=3 nerf=21 reworked=0 new=18 removed=14 same=8 unscored=0",
-     "mage     buff=9 nerf=14 reworked=3 new=14 removed=9 same=10 unscored=3",
-     "paladin  buff=11 nerf=10 reworked=1 new=21 removed=14 same=7 unscored=1",
-     "priest   buff=12 nerf=12 reworked=1 new=15 removed=10 same=10 unscored=2",
-     "rogue    buff=11 nerf=11 reworked=0 new=14 removed=11 same=18 unscored=0",
-     "shaman   buff=11 nerf=15 reworked=2 new=17 removed=12 same=5 unscored=0",
-     "warlock  buff=6 nerf=18 reworked=1 new=23 removed=20 same=3 unscored=1",
-     "warrior  buff=9 nerf=17 reworked=1 new=13 removed=12 same=13 unscored=0"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\scorer\\loop_audit.py",
-    "rc": 0,
-    "seconds": 1,
-    "tail": [
-     "druid    flagged 32/100  open 1",
-     "hunter   flagged 23/62  open 6",
-     "mage     flagged 51/100  open 1",
-     "paladin  flagged 27/72  open 4",
-     "priest   flagged 23/58  open 4",
-     "rogue    flagged 22/64  open 4",
-     "shaman   flagged 37/76  open 5",
-     "warlock  flagged 24/65  open 7",
-     "warrior  flagged 21/76  open 9",
-     "total flagged: 260 -> _reference\\data\\scorer\\loops\\audit.md"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\build_launch_checklist.py",
-    "rc": 0,
-    "seconds": 0,
-    "tail": [
-     "wrote _reference\\launch-checklist.md (328 per-build questions)"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\build_beta_checklist.py",
-    "rc": 0,
-    "seconds": 0,
-    "tail": [
-     "wrote _reference\\beta-checklist.md"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\fightlab\\summary.py --write",
-    "rc": 0,
-    "seconds": 0,
-    "tail": [
-     "wrote _reference\\fightlab-summary.md"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\render_report_index.py",
-    "rc": 0,
-    "seconds": 3,
-    "tail": [
-     "druid: leveling 3, raid 16, classic 10",
-     "hunter: leveling 6, raid 16, classic 5",
-     "mage: leveling 3, raid 15, classic 10",
-     "paladin: leveling 3, raid 14, classic 7",
-     "priest: leveling 3, raid 10, classic 3",
-     "rogue: leveling 4, raid 12, classic 8",
-     "shaman: leveling 4, raid 15, classic 9",
-     "warlock: leveling 3, raid 20, classic 5",
-     "warrior: leveling 4, raid 14, classic 6"
-    ],
-    "stderr": []
-   },
-   {
-    "cmd": "F:\\wow-forever\\_reference\\data\\page_lint.py --write",
-    "rc": 0,
-    "seconds": 2,
-    "tail": [
-     "| quoted | 0 |",
-     "| keys | 0 |",
-     "| steps | 0 |",
-     "| macros | 0 |",
-     "| coverage | 0 |",
-     "| names | 0 |",
-     "",
-     "## client",
-     "",
-     "- all: The live client is 1.60.1.71346 (2026-12-09); the spell and talent text these pages quote is on 1.60.1.71309; an update follows. (talents 1.60.1.71309, spells 1.60.1.71309; the pages' footers say so)",
-     "",
-     ""
-    ],
-    "stderr": []
-   }
-  ]
+  "regen_log": []
  }
 }

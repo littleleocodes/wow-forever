@@ -135,7 +135,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - From 10 to 19 the wand does 35-36% of your damage, **Shadow Bolt** 16-22% and **Bane of Agony** 18-19% (the fight lab, 2026-11-23). The list casts **Shadow Bolt** only while you have more than 60% of your mana: the wand costs nothing, and every bolt's mana has to be drunk back after the fight, so below that line the wand kills faster overall (the re-tune of 2026-11-21: 3% faster per kill over levels 20-60). No **Life Tap** in a fight: with the bolt kept for spare mana the fight lab never runs short.
 - **Drain Life** (14) and **Searing Pain** (18) are not part of this list: the tuned rules measured faster kills without them.
 
-*Fight lab, seconds per kill: 22 at level 10, 29 at level 19. Presses per kill at level 10: Wand 4.5, Torment 2.6, Shadow Bolt 1.2, Bane of Agony 1.0, Immolate 1.0.*
+*Fight lab, seconds per kill: 22 at level 10, 29 at level 19. Presses per kill at level 10: Wand 4.6, Torment 2.6, Shadow Bolt 1.2, Bane of Agony 1.0, Immolate 1.0.*
 
 ## Levels 20-28: Ruin and Demon Armor
 
@@ -162,7 +162,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - From 20 to 28 the wand does 38-43% of your damage, **Shadow Bolt** 16% and **Bane of Agony** 16% (the fight lab, 2026-11-23).
 - **Demon Armor** (20) replaces **Demon Skin**. **Rain of Fire** (20) is for packs: one mob at a time never needs it.
 
-*Fight lab, seconds per kill: 28 at level 20, 33 at level 28. Presses per kill at level 20: Wand 7.3, Torment 3.4, Shadow Bolt 1.3, Bane of Agony 1.1, Immolate 1.0.*
+*Fight lab, seconds per kill: 28 at level 20, 34 at level 28. Presses per kill at level 20: Wand 7.5, Torment 3.4, Shadow Bolt 1.4, Bane of Agony 1.1, Immolate 1.0.*
 
 ## Levels 29-30: Shadowburn
 
@@ -187,7 +187,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Shadowburn** costs a Soul Shard and gives it back when the mob dies within 8 seconds, so a killing **Shadowburn** is free.
 - **Bane of Havoc** (30) is the step to **Incinerate** (40), which the tuned rules never cast: this list fights one mob at a time, so **Bane of Havoc** does nothing here.
 
-*Fight lab, seconds per kill: 33 at level 29, 33 at level 30. Presses per kill at level 29: Wand 11.6, Torment 3.9, Immolate 1.1, Bane of Agony 1.0, Shadowburn 1.0, Shadow Bolt 0.7.*
+*Fight lab, seconds per kill: 34 at level 29, 33 at level 30. Presses per kill at level 29: Wand 11.7, Torment 4.0, Immolate 1.1, Bane of Agony 1.1, Shadowburn 1.0, Shadow Bolt 0.8, Create Healthstone 0.1.*
 
 ## Levels 31-38: Conflagrate, held until 39
 
@@ -213,7 +213,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Fire and Brimstone** (32-34) adds 25% critical strike chance to **Conflagrate**, from 39 when you start pressing it.
 - From 31 to 38 the wand does 44% of your damage, with **Shadow Bolt** at 4% at most (the fight lab, 2026-11-23). The list keeps **Shadow Bolt** for when you have more than 60% of your mana and spends the rest on **Immolate**, **Bane of Agony** and **Shadowburn**: the wand costs nothing, and a bolt's mana has to be drunk back, so the re-tune of 2026-11-21 measured level 35 18% faster per kill that way (44.7 to 36.5 seconds) than bolting through it.
 
-*Fight lab, seconds per kill: 34 at level 31, 39 at level 38. Presses per kill at level 31: Wand 12.2, Torment 4.4, Immolate 1.2, Bane of Agony 1.1, Shadowburn 1.0, Shadow Bolt 0.5.*
+*Fight lab, seconds per kill: 34 at level 31, 39 at level 38. Presses per kill at level 31: Wand 12.6, Torment 4.5, Immolate 1.2, Bane of Agony 1.0, Shadowburn 1.0, Shadow Bolt 0.5.*
 
 ## Level 39: Shadow and Flame 5/5: Conflagrate on its cooldown
 
@@ -233,7 +233,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Conflagrate** is no kill shot: the tuned rules cast it only on a mob above a fifth of its health.
 - **Shadow and Flame** also adds 20% to your Fire damage for 20 seconds after a **Shadowburn**.
 
-*Fight lab, seconds per kill: 37 at level 39. Presses per kill at level 39: Wand 10.1, Torment 3.9, Conflagrate 1.6, Immolate 1.1, Bane of Agony 1.1, Shadowburn 1.0, Shadow Bolt 0.9, Create Healthstone 0.2.*
+*Fight lab, seconds per kill: 37 at level 39. Presses per kill at level 39: Wand 10.2, Torment 4.0, Conflagrate 1.6, Immolate 1.1, Bane of Agony 1.1, Shadowburn 1.0, Shadow Bolt 1.0, Create Healthstone 0.2.*
 
 ## Levels 40-41: Conflagrate on cooldown, the wand on a burning mob
 
@@ -260,7 +260,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Aftermath**'s first point (41) adds 10% to **Immolate**'s first hit and gives **Conflagrate** a 20% chance to daze the mob.
 - **Howl of Terror** (40) fears every mob near you: the escape from a pull that brings friends (Shift+F).
 
-*Fight lab, seconds per kill: 38 at level 40. Presses per kill at level 40: Wand 10.0, Torment 4.2, Conflagrate 1.7, Immolate 1.1, Bane of Agony 1.1, Shadowburn 1.0, Shadow Bolt 0.6.*
+*Fight lab, seconds per kill: 38 at level 40. Presses per kill at level 40: Wand 10.2, Torment 4.2, Conflagrate 1.7, Immolate 1.1, Bane of Agony 1.0, Shadowburn 1.0, Shadow Bolt 0.6.*
 
 ## Levels 42-60: Death Coil, the save
 
@@ -287,7 +287,7 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - **Suppression** (42-45) gives 4% hit and cuts your threat by 16%, so the Voidwalker keeps the mob. **Aftermath** (41, 46-49) adds 50% to **Immolate**'s first hit and makes **Conflagrate** daze the mob. From 50 to 58, **Unholy Power** (50-54), **Improved Voidwalker** (55), **Demonic Energies** (56-57) and **Fel Vitality** (58) make the Voidwalker hit harder and last longer, and **Improved Life Tap** (59-60) adds 20% to the mana of **Life Tap**.
 - **Soul Fire** (48) as a filler is worth about 0.6% per kill in the fight lab (tried at 60) if you keep shards up, but each cast costs a Soul Shard, so about every second kill has to end on **Drain Soul**. The lab gives shards free and does not count that time, so the rotation leaves it out.
 
-*Fight lab, seconds per kill: 38 at level 42, 36 at level 50, 35 at level 60. Presses per kill at level 42: Wand 10.0, Torment 4.2, Conflagrate 1.8, Immolate 1.1, Bane of Agony 1.0, Shadowburn 1.0, Shadow Bolt 0.6, Death Coil 0.1.*
+*Fight lab, seconds per kill: 38 at level 42, 37 at level 50, 35 at level 60. Presses per kill at level 42: Wand 10.1, Torment 4.2, Conflagrate 1.8, Immolate 1.1, Bane of Agony 1.0, Shadowburn 1.0, Shadow Bolt 0.6, Death Coil 0.1.*
 
 ## Between fights
 
@@ -303,4 +303,4 @@ Your two action bars, slot by slot: bar 1 is Q, E, R, F, Mouse 5, Mouse 4, 1, 2,
 - Demonology and Affliction level with lists of their own: their guides are in this folder, and the leveling index ranks the specs by time per kill.
 
 ---
-*Generated by `_reference/data/level_guides.py` on 2026-12-09: the stages are hand-kept in `_reference/data/level-guides/warlock.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71309) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*
+*Generated by `_reference/data/level_guides.py` on 2026-12-10: the stages are hand-kept in `_reference/data/level-guides/warlock.json`; trainer levels, talents and numbers are read from this project's data (client build 1.60.1.71309) and its fight lab (green gear, same-level mobs, one mob per pull, 400 fights per level). A simulation of stated assumptions, not in-game measurements. Do not hand-edit.*

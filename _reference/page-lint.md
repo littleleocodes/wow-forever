@@ -26,5 +26,5 @@
 
 ## client
 
-- all: The live client is 1.60.1.71346 (2026-12-09); the spell and talent text these pages quote is on 1.60.1.71309; an update follows. (talents 1.60.1.71309, spells 1.60.1.71309; the pages' footers say so)
+- all: the official simulator's upstream is 3 commits ahead of the pin 14ebe8735 (head 8816da9d8, 2026-12-10): a re-pin is due
 

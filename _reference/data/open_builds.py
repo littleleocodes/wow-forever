@@ -731,10 +731,14 @@ def main():
         if a.only != "raid":   # the one-tree searches (fl_open_search.py --tree, 2026-10-25): a pure spec whose rotation a hybrid won
             for pf in sorted(x for x in (OPEN / "pure").glob(f"{cls}-*.json") if not x.stem.endswith((".pre-mutilate", ".pre-fix", ".prev"))):
                 pr = load_record(pf)
-                if pr and str(pr.get("date", "")) < DB.CAPTURED:
+                # (2026-12-10, R4; search-improvements 4v) the record's date is its rotations' newest: fl_open_search.py --tree and
+                # refresh_keys.py date each rotation and never the record, so the top-level date had skipped every one-tree record
+                # since the data of 2026-12-08 although its rotations were redone that day
+                when = max([str(v.get("date", "")) for v in (pr.get("rotations") or {}).values()] + [str(pr.get("date", ""))]) if pr else ""
+                if pr and when < DB.CAPTURED:
                     # 2026-11-03: a one-tree record from before the current data (the shaman's 10-26 Elemental record wrote a build
                     # holding Lava Burst after the 11-02 patch): re-run fl_open_search.py --tree first
-                    print(f"  {pf.stem}: one-tree record of {pr.get('date')}, before the data of {DB.CAPTURED} ({DB.BUILD}): skipped "
+                    print(f"  {pf.stem}: one-tree record of {when}, before the data of {DB.CAPTURED} ({DB.BUILD}): skipped "
                           f"(fl_open_search.py {cls} --tree {pr.get('tree')} --fresh)")
                     continue
                 if pr and (complete(pr, "rotations") or (a.partial and pr.get("rotations"))):

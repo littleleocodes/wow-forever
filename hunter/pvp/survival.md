@@ -75,22 +75,22 @@ WoWForeverBuilds, Skill-Capped and RankedBoost wrote their builds before the 202
 
 This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
 
-The duel lab still plays the hunter's numbers from before the 2026-12-04 tuning; they come in with the December re-pin.
+Blizzard's hotfixes of 2026-12-08 and 2026-12-09 cut pets' auto attack damage by 17% (logs at level 60); the lab's duels of 2026-12-10 include the cut.
 
 | Build | Source | Duels won against the field | Easiest | Hardest |
 |---|---|---|---|---|
-| [21/0/30](https://talentsforever.com/hunter/60/5023201501101--50302013104120215-12) | Skill-Capped (the Beast Mastery side instead: Intimidation, Summon Hawk) | 48% | Rogue 92% | Warlock 0% |
-| [0/21/30](https://talentsforever.com/hunter/60/-30430500014001-50005323100121214-12) | Mobalytics (Feor) | 45% | Hunter 73% | Priest 0% |
-| [0/21/30](https://talentsforever.com/hunter/60/-05500500014001-50302013104120215-12) | Skill-Capped | 43% | Rogue 75% | Priest 0% |
-| [0/5/46](https://talentsforever.com/hunter/60/-005-555253231201222141-12) | Forever Battlegrounds (Rag) | 41% | Rogue 85% | Warlock 0% |
-| [9/0/42](https://talentsforever.com/hunter/60/0513--55505323120120215-12) | Forever Battlegrounds (Rag) (flag carrier: snare resistance and traps) | 38% | Rogue 79% | Warlock 0% |
-| [0/21/30](https://talentsforever.com/hunter/60/-35020500005001-05501323120100205-12) | WoWForeverBuilds | 37% | Rogue 68% | Warlock 0% |
-| [0/21/30](https://talentsforever.com/hunter/60/-35500510100001-05500323120110205-12) | RankedBoost | 11% | Druid 29% | Warlock 0% |
+| [21/0/30](https://talentsforever.com/hunter/60/5023201501101--50302013104120215-12) | Skill-Capped (the Beast Mastery side instead: Intimidation, Summon Hawk) | 44% | Hunter 78% | Warlock 0% |
+| [0/21/30](https://talentsforever.com/hunter/60/-30430500014001-50005323100121214-12) | Mobalytics (Feor) | 41% | Hunter 83% | Priest 0% |
+| [0/21/30](https://talentsforever.com/hunter/60/-05500500014001-50302013104120215-12) | Skill-Capped | 39% | Hunter 75% | Priest 0% |
+| [0/5/46](https://talentsforever.com/hunter/60/-005-555253231201222141-12) | Forever Battlegrounds (Rag) | 38% | Hunter 82% | Warlock 0% |
+| [9/0/42](https://talentsforever.com/hunter/60/0513--55505323120120215-12) | Forever Battlegrounds (Rag) (flag carrier: snare resistance and traps) | 35% | Hunter 77% | Warlock 0% |
+| [0/21/30](https://talentsforever.com/hunter/60/-35020500005001-05501323120100205-12) | WoWForeverBuilds | 33% | Hunter 74% | Warlock 0% |
+| [0/21/30](https://talentsforever.com/hunter/60/-35500510100001-05500323120110205-12) | RankedBoost | 8% | Shaman 22% | Paladin 0% |
 
 240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
 
-- **The lab's own duel build:** 0/21/30, 49% of duels (duelled on 2026-12-07 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/hunter/60/-35530300010001-50005023115102005-12); every tree's search is on [the research page](../research/pvp/README.md)).
-- **Where the two differ** (the lab's build first, then the Skill-Capped build): the hunter 79% and 63%, the mage 80% and 65%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **The lab's own duel build:** 0/21/30, 45% of duels (duelled on 2026-12-10 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/hunter/60/-35530300010001-50005023115102005-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Skill-Capped build): the warrior 35% and 23%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
 - **What wins those duels for the lab's build:** more health and harder traps. The lab's build takes Survivalist 5 against 2 and Clever Traps 2 against 1; its Immolation Trap does 1.5 to 2.9 times the damage (552 against 192 against the warrior, 757 against 511 against the druid), and it ends its duels with more health left (11% and 34%, against 7% and 28%). The Skill-Capped build spends those points on Strider Kick, Entrapment and Survivalist's Discipline: control and cooldowns, which an open duel values least. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/hunter-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.) The hunter and mage gaps of the same-day duels were not profiled; the warrior and druid ones above were.
 - **It agrees on:** Clever Traps, Surefooted, Deterrence, Counterattack, Lightning Reflexes, Lethal Attacks, Scatter Shot, Survivalist.
 - **It leaves out:** Survivalist's Discipline (5 of 5 sources take 2; it takes 0), Careful Aim (4 of 5 sources take 5; it takes 3), Entrapment (4 of 5 sources take 3-5; it takes 0), Improved Wing Clip (4 of 5 sources take 3; it takes 0), Resourcefulness (4 of 5 sources take 1-2; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown; the others carry their measured cost below.
@@ -106,5 +106,5 @@ More: [the research page](../research/pvp/README.md) (the duel lab's searches an
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-09 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-10 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

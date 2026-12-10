@@ -1,6 +1,6 @@
 {
  "class": "warlock",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "fights": 400,
  "seed": 3,
  "guides": {
@@ -77,25 +77,25 @@
      "standing": "Demon Skin"
     },
     "10": {
-     "seconds": 21.7,
+     "seconds": 22.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 2.68,
+      "Torment": 2.72,
       "Corruption": 1.03,
       "Bane of Agony": 1.05,
       "Immolate": 1.04,
-      "Shadow Bolt": 0.02,
-      "Wand": 4.78
+      "Shadow Bolt": 0.01,
+      "Wand": 4.93
      },
-     "idle_share": 0.049,
+     "idle_share": 0.047,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.66,
+     "eat_per_kill": 0.7,
      "shares": {
-      "Wand": 0.364,
-      "Corruption": 0.174,
-      "Bane of Agony": 0.161,
-      "Immolate": 0.15,
-      "Voidwalker melee": 0.15
+      "Wand": 0.374,
+      "Corruption": 0.178,
+      "Bane of Agony": 0.166,
+      "Immolate": 0.154,
+      "Voidwalker melee": 0.126
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -104,26 +104,26 @@
      "standing": "Demon Skin"
     },
     "20": {
-     "seconds": 26.5,
+     "seconds": 27.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 3.54,
+      "Torment": 3.6,
       "Corruption": 1.03,
       "Bane of Agony": 1.05,
       "Immolate": 1.03,
-      "Shadow Bolt": 0.1,
-      "Wand": 7.55
+      "Shadow Bolt": 0.15,
+      "Wand": 7.7
      },
-     "idle_share": 0.054,
+     "idle_share": 0.056,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.377,
-      "Voidwalker melee": 0.163,
-      "Immolate": 0.159,
-      "Bane of Agony": 0.158,
-      "Corruption": 0.13,
-      "Shadow Bolt": 0.013
+      "Wand": 0.384,
+      "Immolate": 0.163,
+      "Bane of Agony": 0.163,
+      "Voidwalker melee": 0.139,
+      "Corruption": 0.133,
+      "Shadow Bolt": 0.019
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -132,26 +132,26 @@
      "standing": "Demon Armor"
     },
     "27": {
-     "seconds": 31.0,
+     "seconds": 31.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 4.34,
+      "Torment": 4.47,
       "Corruption": 1.03,
       "Bane of Agony": 1.05,
       "Immolate": 1.03,
-      "Shadow Bolt": 0.43,
-      "Wand": 9.62
+      "Shadow Bolt": 0.49,
+      "Wand": 9.88
      },
-     "idle_share": 0.054,
+     "idle_share": 0.057,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.401,
-      "Corruption": 0.165,
-      "Voidwalker melee": 0.153,
-      "Bane of Agony": 0.124,
-      "Immolate": 0.12,
-      "Shadow Bolt": 0.035
+      "Wand": 0.412,
+      "Corruption": 0.168,
+      "Voidwalker melee": 0.131,
+      "Bane of Agony": 0.128,
+      "Immolate": 0.122,
+      "Shadow Bolt": 0.04
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -160,30 +160,29 @@
      "standing": "Demon Armor"
     },
     "28": {
-     "seconds": 32.0,
+     "seconds": 32.4,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 4.17,
+      "Torment": 4.23,
       "Corruption": 1.03,
-      "Searing Pain": 2.64,
+      "Searing Pain": 2.65,
       "Bane of Agony": 1.03,
-      "Immolate": 0.38,
-      "Shadow Bolt": 0.06,
-      "Wand": 8.2,
-      "Life Tap": 0.04
+      "Immolate": 0.35,
+      "Shadow Bolt": 0.05,
+      "Wand": 8.62,
+      "Life Tap": 0.07
      },
-     "idle_share": 0.115,
-     "drink_per_kill": 1.71,
+     "idle_share": 0.11,
+     "drink_per_kill": 1.57,
      "eat_per_kill": 0.17,
      "shares": {
-      "Wand": 0.328,
-      "Corruption": 0.146,
-      "Bane of Agony": 0.139,
-      "Voidwalker melee": 0.139,
+      "Wand": 0.344,
+      "Corruption": 0.148,
+      "Bane of Agony": 0.143,
+      "Voidwalker melee": 0.118,
       "Searing Pain": 0.107,
-      "Demonic Brand": 0.099,
-      "Immolate": 0.036,
-      "Shadow Bolt": 0.005
+      "Demonic Brand": 0.098,
+      "Immolate": 0.036
      },
      "pet_sources": [
       "Demonic Brand",
@@ -193,27 +192,27 @@
      "standing": "Demon Armor"
     },
     "30": {
-     "seconds": 31.7,
+     "seconds": 32.2,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 4.49,
+      "Torment": 4.56,
       "Corruption": 1.03,
-      "Searing Pain": 1.92,
+      "Searing Pain": 1.96,
       "Bane of Agony": 1.03,
-      "Immolate": 0.34,
-      "Wand": 9.79
+      "Immolate": 0.36,
+      "Wand": 10.07
      },
      "idle_share": 0.065,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.355,
-      "Voidwalker melee": 0.146,
-      "Corruption": 0.134,
-      "Bane of Agony": 0.131,
-      "Demonic Brand": 0.122,
+      "Wand": 0.367,
+      "Corruption": 0.135,
+      "Bane of Agony": 0.134,
+      "Demonic Brand": 0.124,
+      "Voidwalker melee": 0.122,
       "Searing Pain": 0.07,
-      "Immolate": 0.043
+      "Immolate": 0.047
      },
      "pet_sources": [
       "Demonic Brand",
@@ -223,26 +222,25 @@
      "standing": "Demon Armor"
     },
     "40": {
-     "seconds": 35.2,
+     "seconds": 35.8,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.22,
-      "Torment": 5.09,
+      "Corruption": 1.25,
+      "Torment": 5.18,
       "Searing Pain": 1.9,
       "Bane of Agony": 1.04,
-      "Immolate": 0.07,
-      "Wand": 12.52,
-      "Life Tap": 0.03
+      "Immolate": 0.08,
+      "Wand": 12.88
      },
-     "idle_share": 0.067,
+     "idle_share": 0.068,
      "drink_per_kill": 0.25,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.335,
-      "Bane of Agony": 0.184,
-      "Corruption": 0.178,
-      "Voidwalker melee": 0.112,
-      "Demonic Brand": 0.097,
+      "Wand": 0.345,
+      "Bane of Agony": 0.187,
+      "Corruption": 0.181,
+      "Demonic Brand": 0.098,
+      "Voidwalker melee": 0.095,
       "Searing Pain": 0.083,
       "Immolate": 0.009
      },
@@ -254,27 +252,27 @@
      "standing": "Demon Armor"
     },
     "41": {
-     "seconds": 35.5,
+     "seconds": 36.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.24,
-      "Torment": 5.12,
+      "Corruption": 1.27,
+      "Torment": 5.26,
       "Searing Pain": 1.89,
       "Bane of Agony": 1.04,
-      "Immolate": 0.07,
-      "Wand": 12.77
+      "Immolate": 0.1,
+      "Wand": 12.99
      },
-     "idle_share": 0.065,
-     "drink_per_kill": 0.08,
+     "idle_share": 0.068,
+     "drink_per_kill": 0.17,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.343,
-      "Bane of Agony": 0.181,
-      "Corruption": 0.176,
-      "Voidwalker melee": 0.112,
-      "Demonic Brand": 0.097,
+      "Wand": 0.35,
+      "Bane of Agony": 0.184,
+      "Corruption": 0.18,
+      "Demonic Brand": 0.098,
+      "Voidwalker melee": 0.094,
       "Searing Pain": 0.081,
-      "Immolate": 0.009
+      "Immolate": 0.013
      },
      "pet_sources": [
       "Demonic Brand",
@@ -284,29 +282,29 @@
      "standing": "Demon Armor"
     },
     "42": {
-     "seconds": 35.9,
+     "seconds": 36.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.23,
-      "Torment": 5.12,
+      "Corruption": 1.25,
+      "Torment": 5.25,
       "Searing Pain": 1.89,
       "Bane of Agony": 1.04,
-      "Immolate": 0.14,
-      "Wand": 12.54,
-      "Life Tap": 0.03,
-      "Shadow Bolt": 0.03
+      "Immolate": 0.15,
+      "Wand": 12.87,
+      "Life Tap": 0.04,
+      "Shadow Bolt": 0.02
      },
      "idle_share": 0.079,
      "drink_per_kill": 0.66,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.338,
-      "Bane of Agony": 0.176,
-      "Corruption": 0.171,
-      "Voidwalker melee": 0.109,
-      "Demonic Brand": 0.094,
-      "Searing Pain": 0.093,
-      "Immolate": 0.017
+      "Wand": 0.346,
+      "Bane of Agony": 0.179,
+      "Corruption": 0.173,
+      "Demonic Brand": 0.096,
+      "Searing Pain": 0.094,
+      "Voidwalker melee": 0.092,
+      "Immolate": 0.019
      },
      "pet_sources": [
       "Demonic Brand",
@@ -316,29 +314,29 @@
      "standing": "Demon Armor"
     },
     "49": {
-     "seconds": 37.0,
+     "seconds": 37.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.25,
-      "Torment": 5.33,
-      "Searing Pain": 1.89,
+      "Corruption": 1.28,
+      "Torment": 5.47,
+      "Searing Pain": 1.9,
       "Bane of Agony": 1.0,
       "Immolate": 0.2,
       "Shadow Bolt": 0.03,
-      "Wand": 13.19,
-      "Life Tap": 0.04
+      "Wand": 13.53,
+      "Life Tap": 0.05
      },
-     "idle_share": 0.075,
+     "idle_share": 0.076,
      "drink_per_kill": 0.81,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.31,
-      "Bane of Agony": 0.208,
-      "Corruption": 0.189,
-      "Voidwalker melee": 0.096,
-      "Demonic Brand": 0.087,
-      "Searing Pain": 0.084,
-      "Immolate": 0.022
+      "Wand": 0.317,
+      "Bane of Agony": 0.21,
+      "Corruption": 0.193,
+      "Demonic Brand": 0.088,
+      "Searing Pain": 0.085,
+      "Voidwalker melee": 0.081,
+      "Immolate": 0.023
      },
      "pet_sources": [
       "Demonic Brand",
@@ -348,29 +346,29 @@
      "standing": "Demon Armor"
     },
     "50": {
-     "seconds": 36.9,
+     "seconds": 37.4,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.21,
-      "Torment": 5.34,
+      "Corruption": 1.25,
+      "Torment": 5.42,
       "Searing Pain": 1.85,
       "Bane of Agony": 1.0,
-      "Immolate": 0.22,
+      "Immolate": 0.23,
       "Shadow Bolt": 0.04,
-      "Wand": 13.13,
-      "Life Tap": 0.06
+      "Wand": 13.25,
+      "Life Tap": 0.04
      },
-     "idle_share": 0.077,
-     "drink_per_kill": 1.08,
+     "idle_share": 0.08,
+     "drink_per_kill": 1.15,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.298,
-      "Bane of Agony": 0.216,
-      "Corruption": 0.18,
+      "Wand": 0.301,
+      "Bane of Agony": 0.219,
+      "Corruption": 0.186,
       "Searing Pain": 0.094,
-      "Voidwalker melee": 0.094,
       "Demonic Brand": 0.084,
-      "Immolate": 0.031
+      "Voidwalker melee": 0.079,
+      "Immolate": 0.033
      },
      "pet_sources": [
       "Demonic Brand",
@@ -380,29 +378,29 @@
      "standing": "Demon Armor"
     },
     "59": {
-     "seconds": 36.6,
+     "seconds": 37.1,
      "deaths_per_100": 0.0,
      "casts": {
       "Corruption": 1.25,
-      "Torment": 5.32,
-      "Searing Pain": 1.82,
+      "Torment": 5.39,
+      "Searing Pain": 1.83,
       "Bane of Agony": 1.0,
       "Immolate": 0.32,
       "Shadow Bolt": 0.06,
-      "Wand": 12.71,
-      "Life Tap": 0.05
+      "Wand": 13.02,
+      "Life Tap": 0.06
      },
-     "idle_share": 0.074,
-     "drink_per_kill": 1.55,
+     "idle_share": 0.073,
+     "drink_per_kill": 1.61,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.271,
-      "Bane of Agony": 0.251,
-      "Corruption": 0.198,
+      "Wand": 0.277,
+      "Bane of Agony": 0.252,
+      "Corruption": 0.201,
       "Searing Pain": 0.09,
-      "Voidwalker melee": 0.079,
-      "Demonic Brand": 0.069,
-      "Immolate": 0.036,
+      "Demonic Brand": 0.07,
+      "Voidwalker melee": 0.067,
+      "Immolate": 0.037,
       "Shadow Bolt": 0.006
      },
      "pet_sources": [
@@ -413,29 +411,29 @@
      "standing": "Demon Armor"
     },
     "60": {
-     "seconds": 35.4,
+     "seconds": 35.8,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.22,
-      "Torment": 5.22,
-      "Searing Pain": 1.76,
+      "Corruption": 1.24,
+      "Torment": 5.25,
+      "Searing Pain": 1.82,
       "Bane of Agony": 1.0,
       "Siphon Life": 1.0,
       "Immolate": 0.15,
-      "Wand": 11.49,
-      "Life Tap": 0.33
+      "Wand": 11.61,
+      "Life Tap": 0.25
      },
-     "idle_share": 0.064,
-     "drink_per_kill": 1.14,
+     "idle_share": 0.069,
+     "drink_per_kill": 1.22,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.24,
-      "Bane of Agony": 0.239,
-      "Corruption": 0.185,
-      "Siphon Life": 0.092,
-      "Searing Pain": 0.086,
-      "Voidwalker melee": 0.075,
-      "Demonic Brand": 0.064,
+      "Wand": 0.242,
+      "Bane of Agony": 0.24,
+      "Corruption": 0.188,
+      "Siphon Life": 0.093,
+      "Searing Pain": 0.089,
+      "Demonic Brand": 0.066,
+      "Voidwalker melee": 0.063,
       "Immolate": 0.019
      },
      "pet_sources": [
@@ -514,24 +512,24 @@
      "standing": "Demon Skin"
     },
     "10": {
-     "seconds": 21.7,
+     "seconds": 21.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 2.69,
+      "Torment": 2.72,
       "Corruption": 1.03,
       "Bane of Agony": 1.05,
       "Immolate": 1.04,
-      "Wand": 4.82
+      "Wand": 4.97
      },
      "idle_share": 0.046,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.67,
+     "eat_per_kill": 0.7,
      "shares": {
-      "Wand": 0.366,
-      "Corruption": 0.174,
-      "Bane of Agony": 0.161,
-      "Immolate": 0.15,
-      "Voidwalker melee": 0.148
+      "Wand": 0.378,
+      "Corruption": 0.178,
+      "Bane of Agony": 0.166,
+      "Immolate": 0.154,
+      "Voidwalker melee": 0.124
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -540,24 +538,24 @@
      "standing": "Demon Skin"
     },
     "19": {
-     "seconds": 27.0,
+     "seconds": 27.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Corruption": 1.01,
-      "Torment": 3.35,
+      "Torment": 3.37,
       "Bane of Agony": 1.0,
       "Immolate": 1.0,
-      "Wand": 8.14
+      "Wand": 8.41
      },
-     "idle_share": 0.075,
+     "idle_share": 0.076,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.421,
-      "Bane of Agony": 0.175,
-      "Corruption": 0.164,
-      "Voidwalker melee": 0.141,
-      "Immolate": 0.1
+      "Wand": 0.435,
+      "Bane of Agony": 0.179,
+      "Corruption": 0.165,
+      "Voidwalker melee": 0.119,
+      "Immolate": 0.102
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -566,24 +564,24 @@
      "standing": "Demon Skin"
     },
     "20": {
-     "seconds": 26.3,
+     "seconds": 26.7,
      "deaths_per_100": 0.0,
      "casts": {
       "Corruption": 1.0,
-      "Torment": 3.36,
+      "Torment": 3.42,
       "Bane of Agony": 1.0,
       "Immolate": 1.0,
-      "Wand": 7.66
+      "Wand": 7.93
      },
-     "idle_share": 0.076,
+     "idle_share": 0.079,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.385,
-      "Bane of Agony": 0.167,
-      "Immolate": 0.16,
-      "Corruption": 0.15,
-      "Voidwalker melee": 0.137
+      "Wand": 0.398,
+      "Bane of Agony": 0.17,
+      "Immolate": 0.163,
+      "Corruption": 0.151,
+      "Voidwalker melee": 0.117
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -592,24 +590,24 @@
      "standing": "Demon Armor"
     },
     "30": {
-     "seconds": 32.0,
+     "seconds": 32.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.0,
-      "Torment": 4.34,
+      "Corruption": 1.01,
+      "Torment": 4.4,
       "Bane of Agony": 1.0,
       "Immolate": 1.0,
-      "Wand": 11.01
+      "Wand": 11.33
      },
-     "idle_share": 0.085,
+     "idle_share": 0.084,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.399,
-      "Bane of Agony": 0.173,
-      "Corruption": 0.158,
-      "Immolate": 0.148,
-      "Voidwalker melee": 0.122
+      "Wand": 0.411,
+      "Bane of Agony": 0.177,
+      "Corruption": 0.16,
+      "Immolate": 0.149,
+      "Voidwalker melee": 0.103
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -618,24 +616,24 @@
      "standing": "Demon Armor"
     },
     "33": {
-     "seconds": 34.8,
+     "seconds": 35.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.06,
-      "Torment": 4.77,
+      "Corruption": 1.08,
+      "Torment": 4.89,
       "Bane of Agony": 1.0,
       "Immolate": 1.0,
-      "Wand": 12.46
+      "Wand": 12.85
      },
      "idle_share": 0.096,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.438,
-      "Bane of Agony": 0.163,
-      "Corruption": 0.141,
-      "Immolate": 0.133,
-      "Voidwalker melee": 0.125
+      "Wand": 0.451,
+      "Bane of Agony": 0.166,
+      "Corruption": 0.143,
+      "Immolate": 0.134,
+      "Voidwalker melee": 0.107
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -644,26 +642,26 @@
      "standing": "Demon Armor"
     },
     "34": {
-     "seconds": 34.3,
+     "seconds": 34.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.04,
-      "Torment": 4.65,
+      "Corruption": 1.07,
+      "Torment": 4.69,
       "Bane of Agony": 1.0,
       "Siphon Life": 1.0,
       "Immolate": 0.98,
-      "Wand": 10.88
+      "Wand": 11.17
      },
      "idle_share": 0.11,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.381,
-      "Corruption": 0.167,
-      "Bane of Agony": 0.151,
-      "Immolate": 0.121,
-      "Voidwalker melee": 0.119,
-      "Siphon Life": 0.06
+      "Wand": 0.391,
+      "Corruption": 0.171,
+      "Bane of Agony": 0.153,
+      "Immolate": 0.122,
+      "Voidwalker melee": 0.101,
+      "Siphon Life": 0.062
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -672,27 +670,27 @@
      "standing": "Demon Armor"
     },
     "39": {
-     "seconds": 36.2,
+     "seconds": 36.8,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.14,
-      "Torment": 4.64,
+      "Corruption": 1.19,
+      "Torment": 4.68,
       "Bane of Agony": 1.0,
       "Siphon Life": 1.0,
-      "Immolate": 0.95,
-      "Wand": 11.86,
+      "Immolate": 0.97,
+      "Wand": 12.1,
       "Drain Life": 0.01
      },
-     "idle_share": 0.111,
+     "idle_share": 0.114,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.25,
+     "eat_per_kill": 0.41,
      "shares": {
-      "Wand": 0.333,
-      "Bane of Agony": 0.216,
-      "Corruption": 0.163,
-      "Immolate": 0.098,
-      "Siphon Life": 0.095,
-      "Voidwalker melee": 0.094
+      "Wand": 0.337,
+      "Bane of Agony": 0.219,
+      "Corruption": 0.167,
+      "Immolate": 0.1,
+      "Siphon Life": 0.097,
+      "Voidwalker melee": 0.078
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -701,29 +699,29 @@
      "standing": "Demon Armor"
     },
     "40": {
-     "seconds": 33.3,
+     "seconds": 33.4,
      "deaths_per_100": 0.0,
      "casts": {
       "Corruption": 1.0,
-      "Torment": 3.69,
+      "Torment": 3.72,
       "Bane of Agony": 1.0,
       "Siphon Life": 1.0,
-      "Immolate": 0.38,
-      "Wrack": 1.85,
-      "Wand": 1.54,
-      "Life Tap": 0.16
+      "Immolate": 0.36,
+      "Wrack": 1.89,
+      "Wand": 1.53,
+      "Life Tap": 0.19
      },
-     "idle_share": 0.212,
-     "drink_per_kill": 4.27,
-     "eat_per_kill": 0.06,
+     "idle_share": 0.209,
+     "drink_per_kill": 4.08,
+     "eat_per_kill": 0.03,
      "shares": {
-      "Wrack": 0.264,
-      "Bane of Agony": 0.257,
-      "Corruption": 0.22,
-      "Siphon Life": 0.113,
-      "Voidwalker melee": 0.068,
+      "Wrack": 0.268,
+      "Bane of Agony": 0.261,
+      "Corruption": 0.222,
+      "Siphon Life": 0.115,
+      "Voidwalker melee": 0.057,
       "Wand": 0.041,
-      "Immolate": 0.037
+      "Immolate": 0.036
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -732,29 +730,30 @@
      "standing": "Demon Armor"
     },
     "42": {
-     "seconds": 32.7,
+     "seconds": 32.9,
      "deaths_per_100": 0.0,
      "casts": {
       "Corruption": 1.0,
-      "Torment": 3.67,
+      "Torment": 3.64,
       "Bane of Agony": 1.0,
       "Siphon Life": 1.0,
-      "Immolate": 0.36,
-      "Wrack": 1.88,
-      "Wand": 1.53,
-      "Life Tap": 0.18
+      "Immolate": 0.38,
+      "Wrack": 1.91,
+      "Wand": 1.39,
+      "Life Tap": 0.16,
+      "Drain Life": 0.01
      },
-     "idle_share": 0.196,
-     "drink_per_kill": 3.55,
-     "eat_per_kill": 0.12,
+     "idle_share": 0.201,
+     "drink_per_kill": 3.79,
+     "eat_per_kill": 0,
      "shares": {
-      "Wrack": 0.305,
-      "Bane of Agony": 0.243,
-      "Corruption": 0.208,
-      "Siphon Life": 0.106,
-      "Voidwalker melee": 0.064,
-      "Wand": 0.041,
-      "Immolate": 0.033
+      "Wrack": 0.31,
+      "Bane of Agony": 0.246,
+      "Corruption": 0.21,
+      "Siphon Life": 0.107,
+      "Voidwalker melee": 0.053,
+      "Wand": 0.037,
+      "Immolate": 0.036
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -767,25 +766,25 @@
      "deaths_per_100": 0.0,
      "casts": {
       "Corruption": 1.0,
-      "Torment": 3.21,
+      "Torment": 3.23,
       "Bane of Agony": 1.0,
       "Siphon Life": 1.0,
       "Immolate": 0.35,
-      "Wrack": 1.79,
-      "Wand": 1.09,
+      "Wrack": 1.82,
+      "Wand": 1.07,
       "Life Tap": 0.1,
       "Drain Life": 0.03
      },
-     "idle_share": 0.162,
-     "drink_per_kill": 3.82,
-     "eat_per_kill": 0.06,
+     "idle_share": 0.16,
+     "drink_per_kill": 3.74,
+     "eat_per_kill": 0.13,
      "shares": {
-      "Wrack": 0.314,
-      "Bane of Agony": 0.256,
-      "Corruption": 0.211,
-      "Siphon Life": 0.108,
-      "Voidwalker melee": 0.051,
-      "Immolate": 0.033,
+      "Wrack": 0.319,
+      "Bane of Agony": 0.258,
+      "Corruption": 0.212,
+      "Siphon Life": 0.109,
+      "Voidwalker melee": 0.042,
+      "Immolate": 0.034,
       "Wand": 0.024
      },
      "pet_sources": [
@@ -795,29 +794,29 @@
      "standing": "Demon Armor"
     },
     "60": {
-     "seconds": 28.3,
+     "seconds": 28.5,
      "deaths_per_100": 0.0,
      "casts": {
       "Corruption": 1.0,
-      "Torment": 3.5,
+      "Torment": 3.55,
       "Bane of Agony": 1.0,
       "Siphon Life": 1.0,
       "Immolate": 0.27,
-      "Wrack": 1.83,
-      "Wand": 1.1,
-      "Life Tap": 0.14
+      "Wrack": 1.81,
+      "Wand": 1.28,
+      "Life Tap": 0.19
      },
-     "idle_share": 0.117,
-     "drink_per_kill": 2.28,
+     "idle_share": 0.112,
+     "drink_per_kill": 2.22,
      "eat_per_kill": 0,
      "shares": {
-      "Wrack": 0.326,
-      "Bane of Agony": 0.258,
-      "Corruption": 0.215,
-      "Siphon Life": 0.108,
-      "Voidwalker melee": 0.046,
-      "Immolate": 0.024,
-      "Wand": 0.023
+      "Wrack": 0.323,
+      "Bane of Agony": 0.261,
+      "Corruption": 0.216,
+      "Siphon Life": 0.109,
+      "Voidwalker melee": 0.039,
+      "Wand": 0.027,
+      "Immolate": 0.025
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -896,24 +895,24 @@
      "standing": "Demon Skin"
     },
     "10": {
-     "seconds": 21.8,
+     "seconds": 22.1,
      "deaths_per_100": 0.0,
      "casts": {
       "Bane of Agony": 1.04,
       "Torment": 2.63,
       "Immolate": 1.03,
-      "Shadow Bolt": 1.22,
-      "Wand": 4.52
+      "Shadow Bolt": 1.24,
+      "Wand": 4.64
      },
-     "idle_share": 0.063,
+     "idle_share": 0.066,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.43,
+     "eat_per_kill": 0.54,
      "shares": {
-      "Wand": 0.349,
-      "Bane of Agony": 0.188,
-      "Immolate": 0.169,
-      "Shadow Bolt": 0.155,
-      "Voidwalker melee": 0.14
+      "Wand": 0.361,
+      "Bane of Agony": 0.192,
+      "Immolate": 0.172,
+      "Shadow Bolt": 0.158,
+      "Voidwalker melee": 0.118
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -922,24 +921,24 @@
      "standing": "Demon Skin"
     },
     "19": {
-     "seconds": 28.7,
+     "seconds": 29.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 3.41,
-      "Shadow Bolt": 2.3,
+      "Torment": 3.44,
+      "Shadow Bolt": 2.31,
       "Bane of Agony": 1.05,
       "Immolate": 1.03,
-      "Wand": 6.64
+      "Wand": 6.93
      },
-     "idle_share": 0.096,
+     "idle_share": 0.093,
      "drink_per_kill": 0,
      "eat_per_kill": 0.04,
      "shares": {
-      "Wand": 0.347,
-      "Shadow Bolt": 0.231,
-      "Bane of Agony": 0.176,
-      "Voidwalker melee": 0.147,
-      "Immolate": 0.1
+      "Wand": 0.362,
+      "Shadow Bolt": 0.232,
+      "Bane of Agony": 0.18,
+      "Voidwalker melee": 0.123,
+      "Immolate": 0.102
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -948,24 +947,24 @@
      "standing": "Demon Skin"
     },
     "20": {
-     "seconds": 27.8,
+     "seconds": 28.2,
      "deaths_per_100": 0.0,
      "casts": {
       "Torment": 3.35,
-      "Shadow Bolt": 1.33,
+      "Shadow Bolt": 1.38,
       "Bane of Agony": 1.05,
-      "Immolate": 1.03,
-      "Wand": 7.33
+      "Immolate": 1.02,
+      "Wand": 7.53
      },
      "idle_share": 0.094,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.369,
-      "Shadow Bolt": 0.169,
-      "Immolate": 0.166,
-      "Bane of Agony": 0.156,
-      "Voidwalker melee": 0.14
+      "Wand": 0.379,
+      "Shadow Bolt": 0.176,
+      "Immolate": 0.168,
+      "Bane of Agony": 0.16,
+      "Voidwalker melee": 0.117
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -974,25 +973,25 @@
      "standing": "Demon Armor"
     },
     "28": {
-     "seconds": 33.4,
+     "seconds": 34.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 3.92,
-      "Shadow Bolt": 1.48,
-      "Bane of Agony": 1.04,
-      "Immolate": 1.03,
-      "Wand": 10.62,
+      "Torment": 3.95,
+      "Shadow Bolt": 1.59,
+      "Bane of Agony": 1.05,
+      "Immolate": 1.04,
+      "Wand": 10.68,
       "Create Healthstone": 0.07
      },
-     "idle_share": 0.089,
+     "idle_share": 0.095,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.76,
+     "eat_per_kill": 1.1,
      "shares": {
-      "Wand": 0.426,
-      "Bane of Agony": 0.164,
-      "Shadow Bolt": 0.158,
-      "Immolate": 0.132,
-      "Voidwalker melee": 0.121
+      "Wand": 0.43,
+      "Shadow Bolt": 0.169,
+      "Bane of Agony": 0.168,
+      "Immolate": 0.133,
+      "Voidwalker melee": 0.101
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -1001,27 +1000,27 @@
      "standing": "Demon Armor"
     },
     "29": {
-     "seconds": 33.0,
+     "seconds": 33.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 3.93,
-      "Shadow Bolt": 0.73,
-      "Bane of Agony": 1.04,
-      "Immolate": 1.13,
-      "Wand": 11.55,
+      "Torment": 3.97,
+      "Shadow Bolt": 0.82,
+      "Bane of Agony": 1.05,
+      "Immolate": 1.14,
+      "Wand": 11.7,
       "Shadowburn": 1.0,
-      "Create Healthstone": 0.04
+      "Create Healthstone": 0.06
      },
-     "idle_share": 0.092,
+     "idle_share": 0.095,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.81,
+     "eat_per_kill": 1.03,
      "shares": {
-      "Wand": 0.437,
-      "Bane of Agony": 0.152,
-      "Immolate": 0.123,
-      "Voidwalker melee": 0.115,
-      "Shadowburn": 0.102,
-      "Shadow Bolt": 0.071
+      "Wand": 0.442,
+      "Bane of Agony": 0.154,
+      "Immolate": 0.126,
+      "Shadowburn": 0.101,
+      "Voidwalker melee": 0.097,
+      "Shadow Bolt": 0.08
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -1030,26 +1029,26 @@
      "standing": "Demon Armor"
     },
     "30": {
-     "seconds": 33.0,
+     "seconds": 33.4,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 4.27,
-      "Shadow Bolt": 0.54,
+      "Torment": 4.31,
+      "Shadow Bolt": 0.43,
       "Bane of Agony": 1.05,
-      "Immolate": 1.11,
-      "Wand": 11.75,
+      "Immolate": 1.17,
+      "Wand": 12.29,
       "Shadowburn": 1.0
      },
-     "idle_share": 0.1,
+     "idle_share": 0.096,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.14,
+     "eat_per_kill": 0.09,
      "shares": {
-      "Wand": 0.423,
-      "Immolate": 0.173,
-      "Bane of Agony": 0.139,
-      "Voidwalker melee": 0.121,
-      "Shadowburn": 0.096,
-      "Shadow Bolt": 0.048
+      "Wand": 0.443,
+      "Immolate": 0.181,
+      "Bane of Agony": 0.143,
+      "Voidwalker melee": 0.101,
+      "Shadowburn": 0.094,
+      "Shadow Bolt": 0.038
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -1058,26 +1057,26 @@
      "standing": "Demon Armor"
     },
     "31": {
-     "seconds": 33.6,
+     "seconds": 34.2,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 4.39,
-      "Shadow Bolt": 0.54,
-      "Bane of Agony": 1.05,
-      "Immolate": 1.16,
-      "Wand": 12.22,
+      "Torment": 4.49,
+      "Shadow Bolt": 0.51,
+      "Bane of Agony": 1.04,
+      "Immolate": 1.2,
+      "Wand": 12.61,
       "Shadowburn": 1.0
      },
      "idle_share": 0.095,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.435,
-      "Immolate": 0.17,
-      "Bane of Agony": 0.135,
-      "Voidwalker melee": 0.121,
-      "Shadowburn": 0.092,
-      "Shadow Bolt": 0.047
+      "Wand": 0.449,
+      "Immolate": 0.176,
+      "Bane of Agony": 0.139,
+      "Voidwalker melee": 0.102,
+      "Shadowburn": 0.091,
+      "Shadow Bolt": 0.043
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -1086,27 +1085,27 @@
      "standing": "Demon Armor"
     },
     "38": {
-     "seconds": 38.8,
-     "deaths_per_100": 0.5,
+     "seconds": 39.0,
+     "deaths_per_100": 0.25,
      "casts": {
-      "Torment": 4.85,
-      "Shadow Bolt": 0.43,
-      "Bane of Agony": 1.06,
-      "Immolate": 1.49,
-      "Wand": 14.88,
+      "Torment": 4.95,
+      "Shadow Bolt": 0.36,
+      "Bane of Agony": 1.05,
+      "Immolate": 1.54,
+      "Wand": 15.31,
       "Shadowburn": 1.0,
-      "Create Healthstone": 0.06
+      "Create Healthstone": 0.08
      },
-     "idle_share": 0.1,
+     "idle_share": 0.097,
      "drink_per_kill": 0.3,
-     "eat_per_kill": 0.7,
+     "eat_per_kill": 0.59,
      "shares": {
-      "Wand": 0.431,
-      "Immolate": 0.175,
-      "Bane of Agony": 0.167,
-      "Voidwalker melee": 0.1,
-      "Shadowburn": 0.091,
-      "Shadow Bolt": 0.036
+      "Wand": 0.446,
+      "Immolate": 0.179,
+      "Bane of Agony": 0.17,
+      "Shadowburn": 0.09,
+      "Voidwalker melee": 0.086,
+      "Shadow Bolt": 0.03
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -1115,29 +1114,30 @@
      "standing": "Demon Armor"
     },
     "39": {
-     "seconds": 36.7,
-     "deaths_per_100": 0.5,
+     "seconds": 36.8,
+     "deaths_per_100": 0.25,
      "casts": {
-      "Torment": 3.94,
-      "Shadow Bolt": 0.9,
-      "Bane of Agony": 1.05,
-      "Immolate": 1.06,
+      "Torment": 3.96,
+      "Shadow Bolt": 0.97,
+      "Bane of Agony": 1.06,
+      "Immolate": 1.08,
       "Conflagrate": 1.61,
-      "Wand": 10.06,
+      "Wand": 10.19,
       "Shadowburn": 0.99,
-      "Create Healthstone": 0.16
+      "Create Healthstone": 0.17,
+      "Life Tap": 0.01
      },
-     "idle_share": 0.172,
-     "drink_per_kill": 4.3,
-     "eat_per_kill": 2.14,
+     "idle_share": 0.17,
+     "drink_per_kill": 3.81,
+     "eat_per_kill": 2.38,
      "shares": {
-      "Wand": 0.275,
-      "Conflagrate": 0.19,
-      "Bane of Agony": 0.149,
-      "Immolate": 0.129,
+      "Wand": 0.28,
+      "Conflagrate": 0.191,
+      "Bane of Agony": 0.151,
+      "Immolate": 0.13,
       "Shadowburn": 0.104,
-      "Shadow Bolt": 0.078,
-      "Voidwalker melee": 0.074
+      "Shadow Bolt": 0.082,
+      "Voidwalker melee": 0.063
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -1146,30 +1146,30 @@
      "standing": "Demon Armor"
     },
     "40": {
-     "seconds": 37.6,
+     "seconds": 37.7,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 4.24,
-      "Shadow Bolt": 0.57,
-      "Bane of Agony": 1.05,
-      "Immolate": 1.08,
-      "Wand": 9.99,
-      "Conflagrate": 1.71,
+      "Torment": 4.23,
+      "Shadow Bolt": 0.56,
+      "Bane of Agony": 1.04,
+      "Immolate": 1.09,
+      "Wand": 10.21,
+      "Conflagrate": 1.72,
       "Shadowburn": 0.96,
       "Life Tap": 0.04,
       "Create Healthstone": 0.01
      },
-     "idle_share": 0.226,
-     "drink_per_kill": 5.83,
-     "eat_per_kill": 0.11,
+     "idle_share": 0.223,
+     "drink_per_kill": 5.84,
+     "eat_per_kill": 0.22,
      "shares": {
-      "Wand": 0.264,
-      "Conflagrate": 0.213,
-      "Immolate": 0.147,
-      "Bane of Agony": 0.138,
-      "Shadowburn": 0.113,
-      "Voidwalker melee": 0.077,
-      "Shadow Bolt": 0.047
+      "Wand": 0.269,
+      "Conflagrate": 0.216,
+      "Immolate": 0.149,
+      "Bane of Agony": 0.139,
+      "Shadowburn": 0.117,
+      "Voidwalker melee": 0.064,
+      "Shadow Bolt": 0.046
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -1178,31 +1178,31 @@
      "standing": "Demon Armor"
     },
     "42": {
-     "seconds": 37.5,
+     "seconds": 37.7,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 4.17,
-      "Shadow Bolt": 0.55,
+      "Torment": 4.24,
+      "Shadow Bolt": 0.57,
       "Bane of Agony": 1.03,
-      "Immolate": 1.08,
-      "Wand": 10.04,
-      "Conflagrate": 1.77,
-      "Shadowburn": 0.97,
-      "Death Coil": 0.06,
-      "Life Tap": 0.03
+      "Immolate": 1.1,
+      "Wand": 10.14,
+      "Conflagrate": 1.78,
+      "Shadowburn": 0.98,
+      "Death Coil": 0.07,
+      "Life Tap": 0.02
      },
-     "idle_share": 0.22,
-     "drink_per_kill": 5.53,
-     "eat_per_kill": 0.04,
+     "idle_share": 0.219,
+     "drink_per_kill": 5.64,
+     "eat_per_kill": 0.07,
      "shares": {
-      "Wand": 0.264,
-      "Conflagrate": 0.217,
-      "Immolate": 0.149,
-      "Bane of Agony": 0.131,
-      "Shadowburn": 0.109,
-      "Voidwalker melee": 0.074,
-      "Shadow Bolt": 0.045,
-      "Death Coil": 0.011
+      "Wand": 0.268,
+      "Conflagrate": 0.218,
+      "Immolate": 0.15,
+      "Bane of Agony": 0.132,
+      "Shadowburn": 0.112,
+      "Voidwalker melee": 0.061,
+      "Shadow Bolt": 0.047,
+      "Death Coil": 0.012
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -1211,31 +1211,31 @@
      "standing": "Demon Armor"
     },
     "50": {
-     "seconds": 36.5,
+     "seconds": 37.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 4.13,
-      "Shadow Bolt": 0.6,
+      "Torment": 4.22,
+      "Shadow Bolt": 0.59,
       "Bane of Agony": 1.0,
-      "Immolate": 1.03,
-      "Wand": 9.66,
-      "Conflagrate": 1.72,
+      "Immolate": 1.04,
+      "Wand": 9.95,
+      "Conflagrate": 1.76,
       "Shadowburn": 0.96,
-      "Death Coil": 0.04,
-      "Life Tap": 0.03
+      "Death Coil": 0.05,
+      "Life Tap": 0.04
      },
      "idle_share": 0.215,
-     "drink_per_kill": 5.11,
-     "eat_per_kill": 0.04,
+     "drink_per_kill": 5.06,
+     "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.218,
-      "Conflagrate": 0.216,
-      "Immolate": 0.184,
-      "Bane of Agony": 0.149,
+      "Wand": 0.222,
+      "Conflagrate": 0.22,
+      "Immolate": 0.185,
+      "Bane of Agony": 0.15,
       "Shadowburn": 0.112,
-      "Voidwalker melee": 0.062,
       "Shadow Bolt": 0.052,
-      "Death Coil": 0.007
+      "Voidwalker melee": 0.052,
+      "Death Coil": 0.008
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -1244,29 +1244,30 @@
      "standing": "Demon Armor"
     },
     "60": {
-     "seconds": 34.8,
+     "seconds": 35.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 4.37,
+      "Torment": 4.43,
       "Shadow Bolt": 0.57,
       "Bane of Agony": 1.0,
-      "Immolate": 1.03,
-      "Wand": 10.35,
-      "Conflagrate": 1.71,
-      "Shadowburn": 0.97,
-      "Death Coil": 0.03
+      "Immolate": 1.04,
+      "Wand": 10.63,
+      "Conflagrate": 1.74,
+      "Shadowburn": 0.96,
+      "Death Coil": 0.03,
+      "Life Tap": 0.01
      },
-     "idle_share": 0.151,
-     "drink_per_kill": 4.72,
+     "idle_share": 0.149,
+     "drink_per_kill": 4.65,
      "eat_per_kill": 0,
      "shares": {
-      "Conflagrate": 0.222,
-      "Wand": 0.214,
-      "Immolate": 0.182,
-      "Bane of Agony": 0.155,
-      "Shadowburn": 0.104,
-      "Shadow Bolt": 0.06,
-      "Voidwalker melee": 0.059
+      "Conflagrate": 0.224,
+      "Wand": 0.22,
+      "Immolate": 0.184,
+      "Bane of Agony": 0.156,
+      "Shadowburn": 0.106,
+      "Shadow Bolt": 0.058,
+      "Voidwalker melee": 0.049
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -1349,25 +1350,25 @@
      "standing": "Demon Skin"
     },
     "10": {
-     "seconds": 21.7,
+     "seconds": 22.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 2.68,
+      "Torment": 2.72,
       "Corruption": 1.03,
       "Bane of Agony": 1.05,
       "Immolate": 1.04,
-      "Shadow Bolt": 0.02,
-      "Wand": 4.78
+      "Shadow Bolt": 0.01,
+      "Wand": 4.93
      },
-     "idle_share": 0.049,
+     "idle_share": 0.047,
      "drink_per_kill": 0,
-     "eat_per_kill": 0.66,
+     "eat_per_kill": 0.7,
      "shares": {
-      "Wand": 0.364,
-      "Corruption": 0.174,
-      "Bane of Agony": 0.161,
-      "Immolate": 0.15,
-      "Voidwalker melee": 0.15
+      "Wand": 0.374,
+      "Corruption": 0.178,
+      "Bane of Agony": 0.166,
+      "Immolate": 0.154,
+      "Voidwalker melee": 0.126
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -1376,26 +1377,26 @@
      "standing": "Demon Skin"
     },
     "19": {
-     "seconds": 27.3,
+     "seconds": 27.7,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 3.62,
+      "Torment": 3.73,
       "Corruption": 1.03,
       "Bane of Agony": 1.05,
       "Immolate": 1.03,
-      "Shadow Bolt": 0.53,
-      "Wand": 7.09
+      "Shadow Bolt": 0.59,
+      "Wand": 7.26
      },
-     "idle_share": 0.063,
+     "idle_share": 0.062,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.364,
-      "Bane of Agony": 0.174,
-      "Voidwalker melee": 0.17,
-      "Corruption": 0.141,
-      "Immolate": 0.099,
-      "Shadow Bolt": 0.052
+      "Wand": 0.376,
+      "Bane of Agony": 0.179,
+      "Corruption": 0.143,
+      "Voidwalker melee": 0.142,
+      "Immolate": 0.101,
+      "Shadow Bolt": 0.058
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -1404,26 +1405,26 @@
      "standing": "Demon Skin"
     },
     "20": {
-     "seconds": 26.6,
+     "seconds": 27.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 3.54,
+      "Torment": 3.59,
       "Corruption": 1.03,
       "Bane of Agony": 1.05,
       "Immolate": 1.03,
-      "Shadow Bolt": 0.13,
-      "Wand": 7.49
+      "Shadow Bolt": 0.14,
+      "Wand": 7.69
      },
-     "idle_share": 0.058,
+     "idle_share": 0.059,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.374,
-      "Voidwalker melee": 0.163,
-      "Immolate": 0.16,
-      "Bane of Agony": 0.158,
-      "Corruption": 0.13,
-      "Shadow Bolt": 0.016
+      "Wand": 0.385,
+      "Immolate": 0.163,
+      "Bane of Agony": 0.163,
+      "Voidwalker melee": 0.138,
+      "Corruption": 0.133,
+      "Shadow Bolt": 0.019
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -1432,26 +1433,26 @@
      "standing": "Demon Armor"
     },
     "26": {
-     "seconds": 29.5,
+     "seconds": 30.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 4.14,
+      "Torment": 4.2,
       "Corruption": 1.03,
       "Bane of Agony": 1.05,
       "Immolate": 1.04,
-      "Shadow Bolt": 0.24,
-      "Wand": 9.1
+      "Shadow Bolt": 0.29,
+      "Wand": 9.32
      },
      "idle_share": 0.054,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.401,
-      "Corruption": 0.173,
-      "Voidwalker melee": 0.149,
-      "Immolate": 0.127,
-      "Bane of Agony": 0.127,
-      "Shadow Bolt": 0.022
+      "Wand": 0.412,
+      "Corruption": 0.177,
+      "Bane of Agony": 0.13,
+      "Immolate": 0.129,
+      "Voidwalker melee": 0.126,
+      "Shadow Bolt": 0.025
      },
      "pet_sources": [
       "Voidwalker melee"
@@ -1460,29 +1461,29 @@
      "standing": "Demon Armor"
     },
     "27": {
-     "seconds": 31.2,
+     "seconds": 31.5,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 4.11,
+      "Torment": 4.17,
       "Corruption": 1.03,
-      "Searing Pain": 2.58,
+      "Searing Pain": 2.61,
       "Bane of Agony": 1.03,
-      "Immolate": 0.34,
-      "Shadow Bolt": 0.06,
-      "Wand": 8.12,
+      "Immolate": 0.33,
+      "Shadow Bolt": 0.04,
+      "Wand": 8.47,
       "Life Tap": 0.01
      },
-     "idle_share": 0.103,
-     "drink_per_kill": 1.2,
-     "eat_per_kill": 0.13,
+     "idle_share": 0.1,
+     "drink_per_kill": 0.97,
+     "eat_per_kill": 0.24,
      "shares": {
-      "Wand": 0.339,
-      "Corruption": 0.157,
-      "Voidwalker melee": 0.144,
-      "Searing Pain": 0.111,
-      "Bane of Agony": 0.107,
-      "Demonic Brand": 0.1,
-      "Immolate": 0.037
+      "Wand": 0.356,
+      "Corruption": 0.159,
+      "Voidwalker melee": 0.121,
+      "Searing Pain": 0.112,
+      "Bane of Agony": 0.11,
+      "Demonic Brand": 0.101,
+      "Immolate": 0.036
      },
      "pet_sources": [
       "Demonic Brand",
@@ -1492,27 +1493,27 @@
      "standing": "Demon Armor"
     },
     "30": {
-     "seconds": 31.6,
+     "seconds": 32.1,
      "deaths_per_100": 0.0,
      "casts": {
-      "Torment": 4.44,
+      "Torment": 4.57,
       "Corruption": 1.03,
-      "Searing Pain": 1.68,
+      "Searing Pain": 1.76,
       "Bane of Agony": 1.03,
-      "Immolate": 0.49,
-      "Wand": 9.71
+      "Immolate": 0.48,
+      "Wand": 9.99
      },
-     "idle_share": 0.065,
+     "idle_share": 0.066,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.355,
-      "Voidwalker melee": 0.145,
-      "Corruption": 0.134,
-      "Bane of Agony": 0.13,
-      "Demonic Brand": 0.112,
-      "Immolate": 0.063,
-      "Searing Pain": 0.061
+      "Wand": 0.365,
+      "Corruption": 0.135,
+      "Bane of Agony": 0.134,
+      "Voidwalker melee": 0.123,
+      "Demonic Brand": 0.116,
+      "Searing Pain": 0.064,
+      "Immolate": 0.063
      },
      "pet_sources": [
       "Demonic Brand",
@@ -1522,86 +1523,26 @@
      "standing": "Demon Armor"
     },
     "40": {
-     "seconds": 35.1,
+     "seconds": 35.7,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.21,
-      "Torment": 5.07,
-      "Searing Pain": 1.87,
+      "Corruption": 1.25,
+      "Torment": 5.2,
+      "Searing Pain": 1.89,
       "Bane of Agony": 1.03,
-      "Immolate": 0.1,
-      "Wand": 12.52
+      "Immolate": 0.09,
+      "Wand": 12.89
      },
-     "idle_share": 0.067,
-     "drink_per_kill": 0.09,
-     "eat_per_kill": 0,
-     "shares": {
-      "Wand": 0.334,
-      "Bane of Agony": 0.184,
-      "Corruption": 0.175,
-      "Voidwalker melee": 0.113,
-      "Demonic Brand": 0.097,
-      "Searing Pain": 0.083,
-      "Immolate": 0.013
-     },
-     "pet_sources": [
-      "Demonic Brand",
-      "Voidwalker melee"
-     ],
-     "pet_deaths_per_100": 0.0,
-     "standing": "Demon Armor"
-    },
-    "41": {
-     "seconds": 35.4,
-     "deaths_per_100": 0.0,
-     "casts": {
-      "Corruption": 1.2,
-      "Torment": 5.09,
-      "Searing Pain": 1.86,
-      "Bane of Agony": 1.02,
-      "Immolate": 0.17,
-      "Wand": 12.52
-     },
-     "idle_share": 0.069,
+     "idle_share": 0.065,
      "drink_per_kill": 0,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.337,
-      "Bane of Agony": 0.181,
-      "Corruption": 0.171,
-      "Voidwalker melee": 0.111,
-      "Demonic Brand": 0.096,
-      "Searing Pain": 0.081,
-      "Immolate": 0.023
-     },
-     "pet_sources": [
-      "Demonic Brand",
-      "Voidwalker melee"
-     ],
-     "pet_deaths_per_100": 0.0,
-     "standing": "Demon Armor"
-    },
-    "42": {
-     "seconds": 35.6,
-     "deaths_per_100": 0.0,
-     "casts": {
-      "Corruption": 1.21,
-      "Torment": 5.12,
-      "Searing Pain": 1.85,
-      "Bane of Agony": 1.01,
-      "Immolate": 0.09,
-      "Wand": 12.77
-     },
-     "idle_share": 0.071,
-     "drink_per_kill": 0.08,
-     "eat_per_kill": 0,
-     "shares": {
-      "Wand": 0.344,
-      "Bane of Agony": 0.176,
-      "Corruption": 0.17,
-      "Voidwalker melee": 0.109,
-      "Demonic Brand": 0.096,
-      "Searing Pain": 0.094,
+      "Wand": 0.345,
+      "Bane of Agony": 0.187,
+      "Corruption": 0.179,
+      "Demonic Brand": 0.099,
+      "Voidwalker melee": 0.096,
+      "Searing Pain": 0.084,
       "Immolate": 0.011
      },
      "pet_sources": [
@@ -1611,30 +1552,91 @@
      "pet_deaths_per_100": 0.0,
      "standing": "Demon Armor"
     },
-    "44": {
-     "seconds": 35.0,
+    "41": {
+     "seconds": 35.9,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.13,
-      "Torment": 4.97,
-      "Searing Pain": 1.77,
+      "Corruption": 1.25,
+      "Torment": 5.22,
+      "Searing Pain": 1.87,
+      "Bane of Agony": 1.02,
+      "Immolate": 0.16,
+      "Wand": 12.82
+     },
+     "idle_share": 0.069,
+     "drink_per_kill": 0,
+     "eat_per_kill": 0,
+     "shares": {
+      "Wand": 0.346,
+      "Bane of Agony": 0.183,
+      "Corruption": 0.176,
+      "Demonic Brand": 0.098,
+      "Voidwalker melee": 0.094,
+      "Searing Pain": 0.082,
+      "Immolate": 0.021
+     },
+     "pet_sources": [
+      "Demonic Brand",
+      "Voidwalker melee"
+     ],
+     "pet_deaths_per_100": 0.0,
+     "standing": "Demon Armor"
+    },
+    "42": {
+     "seconds": 36.2,
+     "deaths_per_100": 0.0,
+     "casts": {
+      "Corruption": 1.24,
+      "Torment": 5.24,
+      "Searing Pain": 1.86,
+      "Bane of Agony": 1.01,
+      "Immolate": 0.1,
+      "Wand": 13.06,
+      "Life Tap": 0.01
+     },
+     "idle_share": 0.073,
+     "drink_per_kill": 0.08,
+     "eat_per_kill": 0,
+     "shares": {
+      "Wand": 0.351,
+      "Bane of Agony": 0.179,
+      "Corruption": 0.173,
+      "Demonic Brand": 0.098,
+      "Searing Pain": 0.094,
+      "Voidwalker melee": 0.092,
+      "Immolate": 0.013
+     },
+     "pet_sources": [
+      "Demonic Brand",
+      "Voidwalker melee"
+     ],
+     "pet_deaths_per_100": 0.0,
+     "standing": "Demon Armor"
+    },
+    "44": {
+     "seconds": 35.6,
+     "deaths_per_100": 0.0,
+     "casts": {
+      "Corruption": 1.15,
+      "Torment": 5.07,
+      "Searing Pain": 1.8,
       "Bane of Agony": 1.0,
-      "Immolate": 0.12,
+      "Immolate": 0.1,
       "Shadow Bolt": 0.02,
-      "Wand": 12.27,
+      "Wand": 12.55,
       "Life Tap": 0.04
      },
      "idle_share": 0.082,
-     "drink_per_kill": 0.57,
+     "drink_per_kill": 0.48,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.333,
-      "Corruption": 0.197,
-      "Bane of Agony": 0.176,
-      "Voidwalker melee": 0.1,
-      "Demonic Brand": 0.09,
-      "Searing Pain": 0.087,
-      "Immolate": 0.015
+      "Wand": 0.34,
+      "Corruption": 0.2,
+      "Bane of Agony": 0.18,
+      "Demonic Brand": 0.092,
+      "Searing Pain": 0.088,
+      "Voidwalker melee": 0.085,
+      "Immolate": 0.013
      },
      "pet_sources": [
       "Demonic Brand",
@@ -1644,29 +1646,29 @@
      "standing": "Demon Armor"
     },
     "50": {
-     "seconds": 36.3,
+     "seconds": 36.6,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.18,
-      "Torment": 5.21,
-      "Searing Pain": 1.82,
+      "Corruption": 1.21,
+      "Torment": 5.25,
+      "Searing Pain": 1.84,
       "Bane of Agony": 1.0,
       "Immolate": 0.2,
       "Shadow Bolt": 0.04,
-      "Wand": 12.66,
-      "Life Tap": 0.04
+      "Wand": 12.81,
+      "Life Tap": 0.06
      },
-     "idle_share": 0.085,
-     "drink_per_kill": 1.01,
+     "idle_share": 0.082,
+     "drink_per_kill": 1.08,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.287,
-      "Bane of Agony": 0.238,
-      "Corruption": 0.18,
+      "Wand": 0.29,
+      "Bane of Agony": 0.241,
+      "Corruption": 0.183,
       "Searing Pain": 0.093,
-      "Voidwalker melee": 0.09,
-      "Demonic Brand": 0.081,
-      "Immolate": 0.028
+      "Demonic Brand": 0.083,
+      "Voidwalker melee": 0.076,
+      "Immolate": 0.029
      },
      "pet_sources": [
       "Demonic Brand",
@@ -1676,29 +1678,29 @@
      "standing": "Demon Armor"
     },
     "53": {
-     "seconds": 36.7,
+     "seconds": 37.4,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.25,
-      "Torment": 5.28,
-      "Searing Pain": 1.83,
+      "Corruption": 1.29,
+      "Torment": 5.43,
+      "Searing Pain": 1.84,
       "Bane of Agony": 1.0,
-      "Immolate": 0.17,
-      "Shadow Bolt": 0.03,
-      "Wand": 13.07,
-      "Life Tap": 0.06
+      "Immolate": 0.12,
+      "Shadow Bolt": 0.02,
+      "Wand": 13.64,
+      "Life Tap": 0.03
      },
-     "idle_share": 0.078,
-     "drink_per_kill": 0.62,
+     "idle_share": 0.076,
+     "drink_per_kill": 0.42,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.306,
-      "Bane of Agony": 0.231,
-      "Corruption": 0.18,
-      "Voidwalker melee": 0.089,
-      "Searing Pain": 0.088,
+      "Wand": 0.319,
+      "Bane of Agony": 0.234,
+      "Corruption": 0.184,
+      "Searing Pain": 0.089,
       "Demonic Brand": 0.08,
-      "Immolate": 0.024
+      "Voidwalker melee": 0.076,
+      "Immolate": 0.016
      },
      "pet_sources": [
       "Demonic Brand",
@@ -1708,29 +1710,29 @@
      "standing": "Demon Armor"
     },
     "54": {
-     "seconds": 35.4,
+     "seconds": 35.8,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.13,
-      "Torment": 4.86,
-      "Searing Pain": 1.74,
+      "Corruption": 1.17,
+      "Torment": 4.93,
+      "Searing Pain": 1.7,
       "Bane of Agony": 1.0,
       "Siphon Life": 1.0,
       "Immolate": 0.21,
-      "Wand": 10.7,
-      "Life Tap": 0.19
+      "Wand": 10.93,
+      "Life Tap": 0.23
      },
-     "idle_share": 0.104,
-     "drink_per_kill": 1.51,
+     "idle_share": 0.102,
+     "drink_per_kill": 1.44,
      "eat_per_kill": 0,
      "shares": {
-      "Wand": 0.253,
-      "Bane of Agony": 0.209,
-      "Corruption": 0.202,
-      "Searing Pain": 0.083,
-      "Voidwalker melee": 0.079,
-      "Siphon Life": 0.077,
-      "Demonic Brand": 0.071,
+      "Wand": 0.26,
+      "Bane of Agony": 0.212,
+      "Corruption": 0.209,
+      "Searing Pain": 0.081,
+      "Siphon Life": 0.078,
+      "Demonic Brand": 0.07,
+      "Voidwalker melee": 0.067,
       "Immolate": 0.025
      },
      "pet_sources": [
@@ -1741,30 +1743,30 @@
      "standing": "Demon Armor"
     },
     "60": {
-     "seconds": 34.6,
+     "seconds": 35.0,
      "deaths_per_100": 0.0,
      "casts": {
-      "Corruption": 1.14,
-      "Torment": 4.98,
-      "Searing Pain": 1.79,
+      "Corruption": 1.15,
+      "Torment": 5.0,
+      "Searing Pain": 1.81,
       "Bane of Agony": 1.0,
       "Siphon Life": 1.0,
-      "Immolate": 0.14,
-      "Wand": 11.0,
-      "Life Tap": 0.28
+      "Immolate": 0.16,
+      "Wand": 11.14,
+      "Life Tap": 0.23
      },
-     "idle_share": 0.07,
-     "drink_per_kill": 1.14,
+     "idle_share": 0.074,
+     "drink_per_kill": 1.2,
      "eat_per_kill": 0,
      "shares": {
-      "Bane of Agony": 0.243,
-      "Wand": 0.233,
-      "Corruption": 0.186,
-      "Siphon Life": 0.091,
+      "Bane of Agony": 0.246,
+      "Wand": 0.234,
+      "Corruption": 0.188,
+      "Siphon Life": 0.093,
       "Searing Pain": 0.088,
-      "Voidwalker melee": 0.072,
-      "Demonic Brand": 0.07,
-      "Immolate": 0.017
+      "Demonic Brand": 0.071,
+      "Voidwalker melee": 0.06,
+      "Immolate": 0.02
      },
      "pet_sources": [
       "Demonic Brand",

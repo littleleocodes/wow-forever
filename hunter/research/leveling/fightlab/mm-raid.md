@@ -10,46 +10,46 @@ Single-target leveling fights against normal mobs of your level with a cat: the 
 
 | Level | Talents | Fight mean | median | p90 | Downtime/kill | Deaths/100 kills | Time/kill | Kills/hour | Mana/kill | Pushbacks/kill | Pet deaths/100 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 20 | 11 | 5.6s | 5.1s | 7.5s | 2.4s | 0.0 | 16.0s | 225 | 179 | 0.00 | 0% |
-| 30 | 21 | 8.3s | 7.9s | 10.5s | 3.2s | 0.0 | 19.4s | 185 | 290 | 0.00 | 0% |
-| 40 | 31 | 11.5s | 11.1s | 14.2s | 3.1s | 0.0 | 22.6s | 159 | 347 | 0.00 | 0% |
-| 50 | 41 | 12.3s | 12.5s | 15.7s | 3.1s | 0.0 | 23.5s | 153 | 476 | 0.00 | 0% |
-| 60 | 51 | 13.8s | 13.6s | 16.6s | 3.4s | 0.0 | 25.2s | 143 | 660 | 0.01 | 0% |
+| 20 | 11 | 5.7s | 5.3s | 7.6s | 2.5s | 0.0 | 16.2s | 223 | 182 | 0.00 | 0% |
+| 30 | 21 | 8.5s | 8.2s | 10.6s | 3.2s | 0.0 | 19.7s | 183 | 292 | 0.00 | 0% |
+| 40 | 31 | 11.9s | 12.2s | 15.6s | 3.2s | 0.0 | 23.1s | 156 | 353 | 0.00 | 0% |
+| 50 | 41 | 12.8s | 13.1s | 16.2s | 3.2s | 0.0 | 24.0s | 150 | 482 | 0.00 | 0% |
+| 60 | 51 | 14.4s | 13.6s | 18.3s | 3.5s | 0.0 | 25.8s | 139 | 666 | 0.00 | 0% |
 
 ## Measured damage shares (vs. the spec model's assumed shares)
 
 | Level | Aimed Shot | Arcane Shot | Auto Shot | Bite | Cat melee | Claw | Melee | Mongoose Bite | Raptor Strike | Serpent Sting | Wing Clip |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 20 | 18% | 13% | 33% | 5% | 14% | 9% | 0% | 0% | 0% | 7% | 0% |
-| 30 | 15% | 12% | 38% | 3% | 13% | 7% | 1% | 0% | 0% | 11% | 0% |
-| 40 | 12% | 10% | 37% | 3% | 13% | 7% | 1% | 0% | 0% | 15% | 0% |
-| 50 | 12% | 9% | 35% | 3% | 13% | 6% | 2% | 0% | 1% | 19% | 0% |
-| 60 | 14% | 8% | 31% | 3% | 13% | 6% | 3% | 1% | 2% | 20% | 0% |
+| 20 | 19% | 14% | 34% | 5% | 12% | 9% | 0% | 0% | 0% | 7% | 0% |
+| 30 | 15% | 12% | 39% | 3% | 11% | 7% | 2% | 0% | 0% | 12% | 0% |
+| 40 | 12% | 10% | 38% | 3% | 11% | 7% | 2% | 0% | 0% | 16% | 0% |
+| 50 | 12% | 9% | 35% | 3% | 11% | 6% | 2% | 0% | 1% | 20% | 0% |
+| 60 | 14% | 7% | 31% | 3% | 11% | 6% | 3% | 1% | 2% | 21% | 0% |
 
 Spec model (`_reference/data/scorer/specs`) assumes: auto 37%, multi 1%, aimed 12%, arcane 2%, serpent 16%, melee 0%, pet 32%.
 
 ## Realized crit rates and player at each level
 
-- **Level 20**: 902 health, 688 mana, 34 Int, 33 Spirit, 30 Str, 80 Agi, 165 AP, melee crit 8.7%, 0 spell power, base spell crit 5.0%, armor 492 (Aspect of the Hawk); mob 466 health, hits for 38, casters 19% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 9%, Hunter's Mark 0%, Serpent Sting 18%, Growl 0%, Bite 7%, Claw 7%, Aimed Shot 8%, Arcane Shot 9%, Melee 0%. Health after a fight 100%, mana 41%.
-- **Level 30**: 1502 health, 1185 mana, 46 Int, 56 Spirit, 38 Str, 118 Agi, 242 AP, melee crit 8.4%, 0 spell power, base spell crit 5.0%, armor 564 (Aspect of the Hawk); mob 1002 health, hits for 57, casters 16% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 8%, Hunter's Mark 0%, Growl 0%, Bite 7%, Claw 7%, Serpent Sting 24%, Aimed Shot 8%, Arcane Shot 9%, Melee 9%, Feign Death 0%, Mongoose Bite 0%, Raptor Strike 0%. Health after a fight 99%, mana 41%.
-- **Level 40**: 2097 health, 1545 mana, 48 Int, 59 Spirit, 53 Str, 159 Agi, 320 AP, melee crit 8.3%, 0 spell power, base spell crit 4.8%, armor 866 (Aspect of the Hawk); mob 1844 health, hits for 81, casters 15% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 8%, Hunter's Mark 0%, Growl 0%, Bite 7%, Claw 7%, Serpent Sting 30%, Aimed Shot 7%, Feign Death 0%, Arcane Shot 8%, Melee 10%, Wing Clip 7%, Raptor Strike 5%, Mongoose Bite 4%. Health after a fight 98%, mana 42%.
-- **Level 50**: 2657 health, 2032 mana, 60 Int, 89 Spirit, 68 Str, 204 Agi, 411 AP, melee crit 8.2%, 0 spell power, base spell crit 4.8%, armor 1520 (Aspect of the Hawk); mob 2672 health, hits for 114, casters 14% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 8%, Hunter's Mark 0%, Growl 0%, Bite 7%, Claw 7%, Serpent Sting 34%, Aimed Shot 8%, Arcane Shot 9%, Melee 9%, Feign Death 0%, Raptor Strike 10%, Mongoose Bite 4%, Wing Clip 11%. Health after a fight 97%, mana 42%.
-- **Level 60**: 3827 health, 2588 mana, 76 Int, 94 Spirit, 65 Str, 240 Agi, 481 AP, melee crit 8.0%, 0 spell power, base spell crit 4.9%, armor 1700 (Aspect of the Hawk); mob 3878 health, hits for 140, casters 9% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 8%, Hunter's Mark 0%, Growl 0%, Bite 7%, Claw 7%, Serpent Sting 34%, Aimed Shot 7%, Arcane Shot 7%, Melee 7%, Raptor Strike 8%, Feign Death 0%, Wing Clip 7%, Mongoose Bite 9%. Health after a fight 95%, mana 39%.
+- **Level 20**: 902 health, 688 mana, 34 Int, 33 Spirit, 30 Str, 80 Agi, 165 AP, melee crit 8.7%, 0 spell power, base spell crit 5.0%, armor 492 (Aspect of the Hawk); mob 466 health, hits for 38, casters 19% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 9%, Hunter's Mark 0%, Serpent Sting 18%, Growl 0%, Bite 7%, Claw 7%, Aimed Shot 8%, Arcane Shot 9%, Melee 0%. Health after a fight 100%, mana 42%.
+- **Level 30**: 1502 health, 1185 mana, 46 Int, 56 Spirit, 38 Str, 118 Agi, 242 AP, melee crit 8.4%, 0 spell power, base spell crit 5.0%, armor 564 (Aspect of the Hawk); mob 1002 health, hits for 57, casters 16% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 8%, Hunter's Mark 0%, Growl 0%, Bite 7%, Claw 7%, Serpent Sting 24%, Aimed Shot 8%, Arcane Shot 9%, Melee 9%, Feign Death 0%, Mongoose Bite 5%, Raptor Strike 14%, Wing Clip 0%. Health after a fight 99%, mana 40%.
+- **Level 40**: 2097 health, 1545 mana, 48 Int, 59 Spirit, 53 Str, 159 Agi, 320 AP, melee crit 8.3%, 0 spell power, base spell crit 4.8%, armor 866 (Aspect of the Hawk); mob 1844 health, hits for 81, casters 15% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 8%, Hunter's Mark 0%, Growl 0%, Bite 7%, Claw 7%, Serpent Sting 32%, Aimed Shot 7%, Feign Death 0%, Arcane Shot 8%, Melee 8%, Raptor Strike 8%, Wing Clip 7%, Mongoose Bite 4%. Health after a fight 98%, mana 42%.
+- **Level 50**: 2657 health, 2032 mana, 60 Int, 89 Spirit, 68 Str, 204 Agi, 411 AP, melee crit 8.2%, 0 spell power, base spell crit 4.8%, armor 1520 (Aspect of the Hawk); mob 2672 health, hits for 114, casters 14% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 8%, Hunter's Mark 0%, Growl 0%, Bite 7%, Claw 7%, Serpent Sting 34%, Aimed Shot 7%, Arcane Shot 8%, Melee 10%, Feign Death 0%, Wing Clip 7%, Raptor Strike 6%, Mongoose Bite 8%. Health after a fight 96%, mana 41%.
+- **Level 60**: 3827 health, 2588 mana, 76 Int, 94 Spirit, 65 Str, 240 Agi, 481 AP, melee crit 8.0%, 0 spell power, base spell crit 4.9%, armor 1700 (Aspect of the Hawk); mob 3878 health, hits for 140, casters 9% of pulls (0.00 interrupts per kill). Crit rates: Auto Shot 8%, Hunter's Mark 0%, Growl 0%, Bite 7%, Claw 7%, Serpent Sting 36%, Aimed Shot 7%, Arcane Shot 8%, Melee 8%, Raptor Strike 7%, Feign Death 0%, Wing Clip 8%, Mongoose Bite 5%. Health after a fight 93%, mana 39%.
 
 ## Other builds (same mobs, same seeds)
 
 | Level | Build | Time/kill | vs. main | Fight mean | Deaths/100 | Downtime/kill |
 |---|---|---|---|---|---|---|
-| 20 | opt-mm-raid-leveling-st | 16.0s | - | 5.6s | 0.0 | 2.4s |
-| 20 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 15.5s | -2.7% | 6.7s | 0.0 | 0.9s |
-| 30 | opt-mm-raid-leveling-st | 19.4s | - | 8.3s | 0.0 | 3.2s |
-| 30 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 19.4s | -0.1% | 9.6s | 0.0 | 1.8s |
-| 40 | opt-mm-raid-leveling-st | 22.6s | - | 11.5s | 0.0 | 3.1s |
-| 40 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 22.8s | +0.8% | 13.1s | 0.0 | 1.8s |
-| 50 | opt-mm-raid-leveling-st | 23.5s | - | 12.3s | 0.0 | 3.1s |
-| 50 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 23.8s | +1.4% | 13.9s | 0.0 | 1.9s |
-| 60 | opt-mm-raid-leveling-st | 25.2s | - | 13.8s | 0.0 | 3.4s |
-| 60 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 24.8s | -1.8% | 14.6s | 0.0 | 2.2s |
+| 20 | opt-mm-raid-leveling-st | 16.2s | - | 5.7s | 0.0 | 2.5s |
+| 20 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 15.8s | -2.2% | 6.9s | 0.0 | 0.9s |
+| 30 | opt-mm-raid-leveling-st | 19.7s | - | 8.5s | 0.0 | 3.2s |
+| 30 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 19.8s | +0.6% | 10.0s | 0.0 | 1.8s |
+| 40 | opt-mm-raid-leveling-st | 23.1s | - | 11.9s | 0.0 | 3.2s |
+| 40 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 23.4s | +1.1% | 13.5s | 0.0 | 1.8s |
+| 50 | opt-mm-raid-leveling-st | 24.0s | - | 12.8s | 0.0 | 3.2s |
+| 50 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 24.4s | +1.6% | 14.4s | 0.0 | 2.0s |
+| 60 | opt-mm-raid-leveling-st | 25.8s | - | 14.4s | 0.0 | 3.5s |
+| 60 | opt-bm-leveling-leveling-st (played as `bm-leveling`) | 25.6s | -1.1% | 15.2s | 0.0 | 2.4s |
 
 ## Talent values at level 30
 
@@ -57,13 +57,13 @@ Sim: how much longer each kill takes (fight + downtime + deaths) when the talent
 
 | Talent | Ranks | Sim time/kill | Sim fight time | per point | EV scorer | Deaths/100 without |
 |---|---|---|---|---|---|---|
-| Efficiency | 4 | +3.0% | -0.0% ± 0.2 | +0.7% | +2.1% | 0.0 |
-| Lethal Attacks | 5 | +2.6% | +6.1% ± 0.3 | +0.5% | +1.6% | 0.0 |
-| Careful Aim | 5 | +2.4% | +5.8% ± 0.3 | +0.5% | +3.8% | 0.0 |
-| Improved Stings | 3 | +0.9% | +2.0% ± 0.3 | +0.3% | +1.9% | 0.0 |
-| Trueshot Aura | 1 | +0.7% | +1.6% ± 0.3 | +0.7% | +1.8% | 0.0 |
+| Efficiency | 4 | +3.1% | +0.3% ± 0.2 | +0.8% | +2.1% | 0.0 |
+| Lethal Attacks | 5 | +2.7% | +6.0% ± 0.3 | +0.5% | +1.6% | 0.0 |
+| Careful Aim | 5 | +2.6% | +6.1% ± 0.3 | +0.5% | +3.8% | 0.0 |
+| Improved Stings | 3 | +1.0% | +2.5% ± 0.3 | +0.3% | +1.9% | 0.0 |
+| Trueshot Aura | 1 | +0.8% | +1.9% ± 0.3 | +0.8% | +1.8% | 0.0 |
 | Scatter Shot | 1 | +0.0% | +0.0% ± 0.0 | +0.0% | +0.7% | 0.0 |
-| Rapid Killing | 2 | -0.2% | +0.2% ± 0.2 | -0.1% | +1.1% | 0.0 |
+| Rapid Killing | 2 | -0.1% | +0.5% ± 0.2 | -0.0% | +1.1% | 0.0 |
 
 ## Talent values at level 60
 
@@ -71,25 +71,25 @@ Sim: how much longer each kill takes (fight + downtime + deaths) when the talent
 
 | Talent | Ranks | Sim time/kill | Sim fight time | per point | EV scorer | Deaths/100 without |
 |---|---|---|---|---|---|---|
-| Lethal Attacks | 5 | +3.7% | +6.4% ± 0.4 | +0.7% | +1.7% | 0.0 |
-| Efficiency | 5 | +2.7% | +0.2% ± 0.4 | +0.5% | +2.5% | 0.0 |
-| Rapid Recuperation | 2 | +2.5% | +0.3% ± 0.4 | +1.2% | +1.2% | 0.0 |
-| Improved Tracking | 5 | +2.2% | +3.6% ± 0.4 | +0.4% | +2.3% | 0.0 |
-| Ranged Weapon Specialization | 5 | +2.1% | +3.5% ± 0.4 | +0.4% | +2.3% | 0.0 |
-| Improved Stings | 3 | +2.0% | +3.1% ± 0.4 | +0.7% | +1.8% | 0.0 |
-| Trueshot Aura | 1 | +2.0% | +3.5% ± 0.4 | +2.0% | +1.8% | 0.0 |
-| Careful Aim | 5 | +1.8% | +3.2% ± 0.4 | +0.4% | +3.7% | 0.0 |
-| Focused Fire | 2 | +1.4% | +2.4% ± 0.4 | +0.7% | +1.1% | 0.0 |
-| Deadly Aspects | 5 | +1.1% | +2.0% ± 0.5 | +0.2% | +2.6% | 0.0 |
-| Barrage | 2 | +0.6% | +1.0% ± 0.4 | +0.3% | +0.6% | 0.0 |
-| Mortal Shots | 1 | +0.1% | +0.1% ± 0.2 | +0.1% | +0.2% | 0.0 |
-| Rapid Killing | 2 | +0.0% | +0.3% ± 0.3 | +0.0% | +1.3% | 0.0 |
+| Lethal Attacks | 5 | +3.5% | +5.7% ± 0.5 | +0.7% | +1.7% | 0.0 |
+| Efficiency | 5 | +2.6% | -0.3% ± 0.4 | +0.5% | +2.5% | 0.0 |
+| Improved Tracking | 5 | +2.1% | +3.1% ± 0.4 | +0.4% | +2.3% | 0.0 |
+| Rapid Recuperation | 2 | +2.1% | -0.3% ± 0.4 | +1.1% | +1.2% | 0.0 |
+| Improved Stings | 3 | +2.1% | +3.1% ± 0.4 | +0.7% | +1.8% | 0.0 |
+| Ranged Weapon Specialization | 5 | +2.0% | +2.9% ± 0.4 | +0.4% | +2.3% | 0.0 |
+| Careful Aim | 5 | +1.9% | +3.0% ± 0.4 | +0.4% | +3.7% | 0.0 |
+| Trueshot Aura | 1 | +1.7% | +2.5% ± 0.4 | +1.7% | +1.8% | 0.0 |
+| Deadly Aspects | 5 | +1.5% | +2.3% ± 0.5 | +0.3% | +2.6% | 0.0 |
+| Focused Fire | 2 | +1.3% | +2.0% ± 0.4 | +0.6% | +1.1% | 0.0 |
+| Barrage | 2 | +0.3% | +0.4% ± 0.4 | +0.2% | +0.6% | 0.0 |
+| Rapid Killing | 2 | +0.1% | +0.2% ± 0.4 | +0.1% | +1.3% | 0.0 |
 | Bestial Swiftness | 1 | +0.0% | +0.0% ± 0.0 | +0.0% | +0.7% | 0.0 |
 | Endurance Training | 1 | +0.0% | +0.0% ± 0.0 | +0.0% | +0.1% | 0.0 |
 | Improved Revive Pet | 2 | +0.0% | +0.0% ± 0.0 | +0.0% | +1.0% | 0.0 |
 | Pathfinding | 2 | +0.0% | +0.0% ± 0.0 | +0.0% | +0.8% | 0.0 |
 | Scatter Shot | 1 | +0.0% | +0.0% ± 0.0 | +0.0% | +0.8% | 0.0 |
 | Sniper Shot | 1 | +0.0% | +0.0% ± 0.0 | +0.0% | +2.3% | 0.0 |
+| Mortal Shots | 1 | -0.0% | -0.1% ± 0.4 | -0.0% | +0.2% | 0.0 |
 
 ## Assumptions (edit `tables.py` to change them)
 

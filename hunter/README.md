@@ -1,6 +1,6 @@
 # Hunter
 
-> **2026-12-10:** the raid pages were made again on the simulator's update of 2026-12-10 (wowsims/forever 14ebe8735, client 1.60.1.71346); the leveling pages are those of 2026-12-09 (client 1.60.1.71309). Since 2026-12-08 Marksmanship raids with a cat: after Blizzard's class tuning of 2026-12-04 the build with a pet does 1004 DPS in a full raid against the Lone Wolf build's 974 (re-raced 2026-12-10).
+> **2026-12-10:** the raid pages were made again on the simulator's update of 2026-12-10 (wowsims/forever 14ebe8735, client 1.60.1.71346); the leveling pages were measured again on 2026-12-10 with client 1.60.1.71346's spell text and the pets' cut below; no leveling pick changed. Blizzard's hotfixes of 2026-12-08 and 2026-12-09 cut pets' auto attack damage by 17%; logs show it at level 60; no log of a pet below 60 has been published, so that it applies while leveling is taken from the notes, not measured. Since 2026-12-08 Marksmanship raids with a cat: after Blizzard's class tuning of 2026-12-04 the build with a pet does 1004 DPS in a full raid against the Lone Wolf build's 974 (re-raced 2026-12-10).
 
 > Classic's ranged physical DPS: Beast Mastery/Marksmanship in raids for Trueshot Aura and personal damage, Marksmanship/Survival
 > in PvP. Forever makes Aimed Shot a trained spell, moves Trueshot Aura to tier 4 as a party buff you cast, adds Lone Wolf (no pet),
@@ -13,9 +13,9 @@ Pick what you want to do (the columns) and the spec you want to play (the rows).
 
 | Spec | Leveling (solo) | Raid (group: full raid DPS) | PvP (duels) |
 |---|---|---|---|
-| **Beast Mastery** | [Beast Mastery — Leveling (32/17/2)](leveling/beast-mastery.md) 🔬<br>22 s/kill | **✅ Recommended**<br>[Beast Mastery — Raid](raid/beast-mastery.md) 🔬<br>976 DPS (raid) | [Beast Mastery — PvP](pvp/beast-mastery.md)<br>community: Wowhead (Docoda)'s 31/16/4 |
+| **Beast Mastery** | [Beast Mastery — Leveling (32/17/2)](leveling/beast-mastery.md) 🔬<br>23 s/kill | **✅ Recommended**<br>[Beast Mastery — Raid](raid/beast-mastery.md) 🔬<br>976 DPS (raid) | [Beast Mastery — PvP](pvp/beast-mastery.md)<br>community: Wowhead (Docoda)'s 31/16/4 |
 | **Marksmanship** | [Marksmanship — Leveling](leveling/marksmanship.md) 🔬<br>22 s/kill | **✅ Recommended**<br>[Marksmanship — Raid](raid/marksmanship.md) 🔬<br>1004 DPS (raid) | [Marksmanship — PvP](pvp/marksmanship.md)<br>community: Forever Battlegrounds (Rag)'s 0/37/14 |
-| **Survival** | **✅ Recommended**<br>[Survival — Leveling](leveling/survival.md) 🔬<br>21 s/kill | **✅ Recommended**<br>[Survival — melee with a Raptor](raid/survival.md)<br>1001 DPS (raid) | [Survival — PvP](pvp/survival.md)<br>community: Skill-Capped's 0/21/30 |
+| **Survival** | **✅ Recommended**<br>[Survival — Leveling](leveling/survival.md) 🔬<br>22 s/kill | **✅ Recommended**<br>[Survival — melee with a Raptor](raid/survival.md)<br>1001 DPS (raid) | [Survival — PvP](pvp/survival.md)<br>community: Skill-Capped's 0/21/30 |
 
 **✅ Recommended**: the best spec for that column, or within 3% of it (a tie in the simulations). 🔬: a derived build (searched in a simulator). ⚗: a generated build, a starting point until someone drafts that spec by hand. **PvP:** the share of duels the build wins in this project's duel lab against one PvP build of every class; no spec is marked recommended there (the lab's AI against itself in an open field is a model of PvP, not PvP).
 
@@ -25,8 +25,8 @@ Builds that spend their points across two trees, each made for a particular job.
 
 | Hybrid | What it is | Builds |
 |---|---|---|
-| **Beast-Marks** | Leveling: Marksmanship's shot talents first (Lethal Attacks, Efficiency, Careful Aim, Trueshot Aura), then Beast Mastery's pet talents (Unleashed Fury, Ferocity, Spirit Bond).<br>Raid: Beast Mastery's pet talents with Marksmanship's shot talents (Mortal Shots, Improved Arcane Shot, Careful Aim): a pet build short of 30 Beast Mastery points. | Leveling: [Beast-Marks — Leveling](leveling/beast-marks.md) 🔬 · 22 s/kill<br>Raid: **✅ Recommended** · [Beast-Marks — Raid](raid/beast-marks.md) 🔬 · 975 DPS (raid) |
-| **Beast-Survival** | Leveling: Dual-wield melee with a pet and Beast Mastery's aspect and pet talents, short of 30 Survival points.<br>Raid: Dual-wield melee with the pet out: the official simulator's own SV Melee build (16/10/25), Survival's melee talents with Beast Mastery's pet talents and Summon Hawk; in a full raid 1.1% behind the Survival page (990 against 1001 DPS, 2026-12-10, client 1.60.1.71346). | Leveling: **✅ Recommended** · [Beast-Survival — Leveling](leveling/beast-survival.md) 🔬 · 21 s/kill<br>Raid: **✅ Recommended** · [Beast-Survival — Raid (16/10/25)](raid/beast-survival.md) 🔬 · 990 DPS (raid) |
+| **Beast-Marks** | Leveling: Marksmanship's shot talents first (Lethal Attacks, Efficiency, Careful Aim, Trueshot Aura), then Beast Mastery's pet talents (Unleashed Fury, Ferocity, Spirit Bond).<br>Raid: Beast Mastery's pet talents with Marksmanship's shot talents (Mortal Shots, Improved Arcane Shot, Careful Aim): a pet build short of 30 Beast Mastery points. | Leveling: [Beast-Marks — Leveling](leveling/beast-marks.md) 🔬 · 23 s/kill<br>Raid: **✅ Recommended** · [Beast-Marks — Raid](raid/beast-marks.md) 🔬 · 975 DPS (raid) |
+| **Beast-Survival** | Leveling: Dual-wield melee with a pet and Beast Mastery's aspect and pet talents, short of 30 Survival points.<br>Raid: Dual-wield melee with the pet out: the official simulator's own SV Melee build (16/10/25), Survival's melee talents with Beast Mastery's pet talents and Summon Hawk; in a full raid 1.1% behind the Survival page (990 against 1001 DPS, 2026-12-10, client 1.60.1.71346). | Leveling: **✅ Recommended** · [Beast-Survival — Leveling](leveling/beast-survival.md) 🔬 · 22 s/kill<br>Raid: **✅ Recommended** · [Beast-Survival — Raid (16/10/25)](raid/beast-survival.md) 🔬 · 990 DPS (raid) |
 
 *Generated by `_reference/data/render_modes.py` on 2026-12-10. Do not hand-edit this section.*
 
@@ -38,11 +38,11 @@ Ranked by time per kill in the fight lab (levels 20-60, higher levels count more
 
 | # | Spec and build | Seconds per kill | Behind the fastest | In good Forever gear |
 |---|---|---|---|---|
-| 1 | [Survival](leveling/survival.md) 🔬 | 21 | fastest | 19 |
-| 2 | [Beast-Survival](leveling/beast-survival.md) 🔬 | 21 | +0.7% | 19 |
+| 1 | [Survival](leveling/survival.md) 🔬 | 22 | fastest | 20 |
+| 2 | [Beast-Survival](leveling/beast-survival.md) 🔬 | 22 | +0.9% | 20 |
 | 3 | [Marksmanship](leveling/marksmanship.md) 🔬 | 22 | +4% | 18 |
-| 4 | [Beast-Marks](leveling/beast-marks.md) 🔬 | 22 | +4% | 19 |
-| 5 | [Beast Mastery](leveling/beast-mastery.md) — Leveling (32/17/2) 🔬 | 22 | +4% | 19 |
+| 4 | [Beast-Marks](leveling/beast-marks.md) 🔬 | 23 | +5% | 19 |
+| 5 | [Beast Mastery](leveling/beast-mastery.md) — Leveling (32/17/2) 🔬 | 23 | +5% | 19 |
 
 **In good Forever gear**: the same build in the best greens and blues Forever's own item list offers at each level (its random-suffix greens such as "of Frozen Wrath" included, which the fight lab's standard Classic-style gear leaves out), raced the same way (`characters/forever_race.py`, 3,000 fights x 2 seeds, levels 20-60) and scaled to this page's numbers. How much faster depends on the spec: compare the two columns. A "-" marks a build that race has not run (it ran on 2026-11-13, on that day's fight lab; a pick made since has no row yet). The ranking stays on the standard gear, the same gear for every spec; real gear sits in between.
 
@@ -70,8 +70,6 @@ The builds the community agrees on (no spec is ranked; the duel lab adds a note 
 | [Beast-Survival](pvp/beast-survival.md) | thin: [22/0/29](https://talentsforever.com/hunter/60/5023001504101--5022030310512221-12) | 1 counted | not played as built |
 
 Differences under 2-3% are within the simulations' noise and assumptions: treat them as a tie. Everything is a simulation of the beta, not a measurement in the game. Leveling: Between fights, your own health and mana regeneration keeps running while you eat and drink, as on Classic's servers; not yet checked against a Forever combat log.
-
-> **The live client is 1.60.1.71346 (2026-12-09); the spell and talent text these pages quote is on 1.60.1.71309; an update follows.**
 
 *Generated by `_reference/data/render_modes.py` on 2026-12-10. Do not hand-edit this section.*
 

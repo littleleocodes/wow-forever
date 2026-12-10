@@ -1,0 +1,108 @@
+{
+ "hunter": {
+  "leveling-beast-mastery": {
+   "rotation": "mm-raid",
+   "levels": {
+    "20": 16.01,
+    "30": 19.79,
+    "40": 23.02,
+    "50": 24.06,
+    "60": 25.75
+   },
+   "weighted": 22.91,
+   "was": "bm-leveling",
+   "spec": "Marksmanship",
+   "date": "2026-12-09"
+  },
+  "opt-bm-leveling-leveling-st": {
+   "rotation": "mm-raid",
+   "levels": {
+    "20": 15.63,
+    "30": 19.23,
+    "40": 22.59,
+    "50": 23.56,
+    "60": 24.43
+   },
+   "weighted": 22.18,
+   "was": "bm-leveling",
+   "spec": "Marksmanship",
+   "date": "2026-12-09"
+  }
+ },
+ "rogue": {
+  "leveling-combat-swords": {
+   "rotation": "combat-daggers-raid",
+   "levels": {
+    "20": 19.64,
+    "30": 21.97,
+    "40": 22.39,
+    "50": 22.26,
+    "60": 20.6
+   },
+   "weighted": 21.48,
+   "was": "combat-swords-raid",
+   "spec": "Assassination",
+   "date": "2026-12-09"
+  },
+  "opt-combat-swords-raid-leveling-st": {
+   "rotation": "combat-daggers-raid",
+   "levels": {
+    "20": 19.07,
+    "30": 20.01,
+    "40": 22.83,
+    "50": 22.88,
+    "60": 22.57
+   },
+   "weighted": 21.97,
+   "was": "combat-swords-raid",
+   "spec": "Assassination",
+   "date": "2026-12-09"
+  }
+ },
+ "mage": {
+  "opt-frost-leveling-leveling-st": {
+   "rotation": "barrage-frost-leveling",
+   "levels": {
+    "20": 25.36,
+    "30": 32.02,
+    "40": 33.43,
+    "50": 26.2,
+    "60": 25.81
+   },
+   "weighted": 28.32,
+   "was": "frost-leveling",
+   "spec": "Hybrid Arcane/Frost",
+   "date": "2026-12-09"
+  }
+ },
+ "warlock": {
+  "leveling-affliction": {
+   "rotation": "demonology-leveling",
+   "levels": {
+    "20": 26.69,
+    "30": 32.91,
+    "40": 37.12,
+    "50": 37.9,
+    "60": 36.38
+   },
+   "weighted": 35.42,
+   "was": "affliction-leveling",
+   "spec": "Hybrid Affliction/Demonology",
+   "date": "2026-12-09"
+  },
+  "opt-affliction-leveling-leveling-st": {
+   "rotation": "demonology-leveling",
+   "levels": {
+    "20": 26.21,
+    "30": 32.33,
+    "40": 37.63,
+    "50": 37.56,
+    "60": 35.17
+   },
+   "weighted": 34.94,
+   "was": "affliction-leveling",
+   "spec": "Hybrid Affliction/Demonology",
+   "date": "2026-12-09"
+  }
+ }
+}

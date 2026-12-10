@@ -64,19 +64,17 @@ The 2026-12-04 tuning made Holy Shock and Oath of Light heal more, Improved Righ
 
 This project's duel lab (level-60 duels between its own AI, an open field; a model, not PvP) no longer picks the build. What it says about the community's:
 
-The duel lab still plays the paladin's numbers from before the 2026-12-04 tuning (Holy Shock, Oath of Light, Improved Righteous Fury, Holy Shield); they come in with the December re-pin.
-
 | Build | Source | Duels won against the field | Easiest | Hardest |
 |---|---|---|---|---|
-| [32/7/12](https://talentsforever.com/paladin/60/50320215022101251-5002-052300002-12) | Wowhead (Harreks) | 62% | Warlock 100% | Priest 0% |
-| [32/7/12](https://talentsforever.com/paladin/60/50320215022101251-5002-550000002-12) | Forever Battlegrounds (Rag) (mobile healer for flag carrying: Pursuit of Justice through Deflection and Benediction, in place of Templar's Bulwark, Sacred Duty and Improved Hammer of Justice) | 58% | Warlock 100% | Priest 0% |
-| [33/18/0](https://talentsforever.com/paladin/60/50320215222001251-53022030003--12) | WoWForeverBuilds | 54% | Warlock 99% | Priest 0% |
-| [32/19/0](https://talentsforever.com/paladin/60/50320215022101251-501221305--12) | Forever Battlegrounds (Rag) | 49% | Mage 98% | Priest 0% |
+| [32/7/12](https://talentsforever.com/paladin/60/50320215022101251-5002-052300002-12) | Wowhead (Harreks) | 64% | Warlock 100% | Priest 0% |
+| [32/7/12](https://talentsforever.com/paladin/60/50320215022101251-5002-550000002-12) | Forever Battlegrounds (Rag) (mobile healer for flag carrying: Pursuit of Justice through Deflection and Benediction, in place of Templar's Bulwark, Sacred Duty and Improved Hammer of Justice) | 59% | Warlock 100% | Priest 0% |
+| [33/18/0](https://talentsforever.com/paladin/60/50320215222001251-53022030003--12) | WoWForeverBuilds | 56% | Warlock 100% | Priest 0% |
+| [32/19/0](https://talentsforever.com/paladin/60/50320215022101251-501221305--12) | Forever Battlegrounds (Rag) | 50% | Warlock 99% | Priest 0% |
 
 240 duels a matchup on each of two seeds against the field (each class's most-tagged PvP build on talentsforever.com). A few points between builds is within what the lab's AI can tell apart; battlegrounds are not simulated.
 
-- **The lab's own duel build:** 30/0/21, 77% of duels (duelled on 2026-12-07 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/paladin/60/5132301511200105--23033310021201-12); every tree's search is on [the research page](../research/pvp/README.md)).
-- **Where the two differ** (the lab's build first, then the Forever Battlegrounds (Rag) build): the warrior 100% and 29%, the shaman 86% and 23%, the paladin 92% and 43%, the druid 52% and 8%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
+- **The lab's own duel build:** 30/0/21, 77% of duels (duelled on 2026-12-10 with the builds above, on the same fights and seeds) ([open the talent tree](https://talentsforever.com/paladin/60/5132301511200105--23033310021201-12); every tree's search is on [the research page](../research/pvp/README.md)).
+- **Where the two differ** (the lab's build first, then the Forever Battlegrounds (Rag) build): the warrior 100% and 28%, the shaman 82% and 12%, the paladin 92% and 43%, the druid 52% and 9%. Against the rest of the field they are within 10 points. The lab's AI plays every build the same way; whether the gap holds in real play is open.
 - **What wins those duels for the lab's build:** damage from Retribution. The lab's 30/0/21 is a melee Holy build: it takes Improved Seals, Conviction, Vindication, Two-Handed Weapon Specialization and Eye for an Eye where Forever Battlegrounds' healer takes Protection's survival points (Templar's Bulwark, Sacred Duty, Guardian's Favor, Toughness, Improved Hammer of Justice). Its Seals, Judgements, Holy Strikes and offensive Holy Shocks do 1.2 to 1.7 times the damage in the matchups profiled: against the shaman 6,846 damage a duel against 4,080, and it wins 65% of those duels against 4%. Against the warrior it also heals with Holy Light far more (3,456 a duel against 174). The community's build is a battleground healer for a group; a duel between two AIs measures little of that. (duel_profile.py: 120 duels a matchup, seed 3, the lab's default gear; it shows the direction of the gaps, not their full size, and the record is _reference/data/duellab/profiles/paladin-2026-12-07.log. The lab plays the numbers from before the 12-04 tuning.)
 - **It agrees on:** Spiritual Focus, Healing Light, Reverence, Divine Favor, Illumination, Infusion of Light, Holy Shock, Holy Power.
 - **It leaves out:** Purifying Power (3 of 3 sources take 2; it takes 0), Divine Precision (3 of 3 sources take 2; it takes 1), Boundless Light (3 of 3 sources take 2; it takes 0), Light's Vigil (3 of 3 sources take 1; it takes 0), Divine Intellect (3 of 3 sources take 5; it takes 0), Guardian's Favor (3 of 3 sources take 2; it takes 0). Where these are escapes, defensives or control (the lab's blind spots, which it values least), the community's choice stands with no cost shown; the others carry their measured cost below.
@@ -93,5 +91,5 @@ More: [the research page](../research/pvp/README.md) (the duel lab's searches an
 **Macro ideas:** [every spec's macros](../macros.md), with the keys each one frees.
 
 ---
-*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-09 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
+*Generated by `_reference/data/duellab/render_pvp_pages.py` on 2026-12-10 from `_reference/data/pvp-community.json` (sources read 2026-12-07) and the duel lab's records. Do not hand-edit.*
 

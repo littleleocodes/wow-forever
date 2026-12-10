@@ -520,8 +520,16 @@ def check_class(cls, pool, fights, removal):
                 # a recorded reason for a pet that is not there for its damage (2026-12-04, the Delegator's ruling on the Affliction
                 # Voidwalker): play-check-notes.json {cls: {spec: {"pet": {level: why}}}} turns the row into a note
                 pet_why = ((notes.get(spec) or {}).get("pet") or {}).get(str(L))
-                (f["notes"] if pet_why else f["fail"]).append(f"Lj: the pet deals {share:.0%} of the damage at {L}"
-                                                               + (f" ({pet_why})" if pet_why else ""))
+                # a dated note with a floor (2026-12-10, the Delegator's ruling on R4's pet auto attack cut): {note, floor, date, by}
+                # holds while the share stays at or above `floor`; a further drift fails again
+                if isinstance(pet_why, dict) and share < pet_why.get("floor", PET_SHARE):
+                    f["fail"].append(f"Lj: the pet deals {share:.1%} of the damage at {L}: under the note's floor of "
+                                     f"{pet_why.get('floor', PET_SHARE):.1%} ({pet_why.get('date')})")
+                else:
+                    if isinstance(pet_why, dict):
+                        pet_why = f"{pet_why.get('note')} (note of {pet_why.get('date')}, down to {pet_why.get('floor', PET_SHARE):.1%})"
+                    (f["notes"] if pet_why else f["fail"]).append(f"Lj: the pet deals {share:.0%} of the damage at {L}"
+                                                                   + (f" ({pet_why})" if pet_why else ""))
             if (r.get("pet_deaths_per_100") or 0) > PET_DEATHS:
                 f["fail"].append(f"Lj: the pet dies in {r['pet_deaths_per_100']} of 100 pulls at {L}")
         if "idle_share" not in next(iter(lv.values()), {}):
