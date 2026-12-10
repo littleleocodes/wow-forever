@@ -1243,6 +1243,8 @@ class Fight:
             amount = (self.rng.uniform(pet.dmg_min, pet.dmg_max) + pet.attack_power / 14.0 * 2.0) * (ns / 2.0) * pet.dmg_mult
         else:
             amount = (self.rng.uniform(pet.dmg_min, pet.dmg_max) + pet.attack_power / 14.0 * pet.speed) * pet.dmg_mult
+        if tables.PET_SCALING_CUT:   # Pet Scaling's auto attack cut on the white swing (2026-12-10; 0 = the lab before)
+            amount *= 1.0 - tables.PET_SCALING_CUT
         crit = self.rng.random() < pet.crit
         if crit:
             amount *= 2.0
