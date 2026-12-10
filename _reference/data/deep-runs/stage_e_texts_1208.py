@@ -668,12 +668,14 @@ def main():
     for k in PAGE:
         if isinstance(PAGE[k].get("dated"), dict):
             PAGE[k]["dated"] = list(PAGE[k]["dated"].values())
-    # (2026-12-09, the Delegator's R35) the Hunter's Mark note: each hunter page's changed line and the class note (r1209/mark_note_1209.py)
-    sys.path.insert(0, str(DATA / "deep-runs" / "r1209"))
-    import mark_note_1209 as MN
-    mark_pages, class_notes = MN.texts()
-    for k, line in mark_pages.items():
-        PAGE.setdefault(k, {}).setdefault("changed", []).append(line)
+    # (2026-12-09, the Delegator's R35) the Hunter's Mark note (r1209/mark_note_1209.py) came off in stage D: the patch is retired
+    # (a1918cb1) and the hunter numbers are rank 4's (+90). class_notes stays as the place for a bias a whole class's numbers carry.
+    class_notes = {}
+    # (2026-12-09, stage D, the Delegator) push 114915: Pet Scaling's auto attack cut 20% -> 17%, in upstream 9aa8ca99, not at the pin
+    pet_line = ("Blizzard's hotfix of 2026-12-09 raised pets' auto attack damage (the cut went from 20% to 17%); these numbers do not include it "
+                "yet, and builds with a pet gain a little from it.")
+    for k in [k for k in PAGE if k.startswith("hunter|")]:
+        PAGE[k].setdefault("changed", []).append(pet_line)
     out = {"made": "2026-12-08", "source": "deep-runs/stage_e_texts_1208.py (stage_e_texts_1204.py at the pin 9d41fb062, with extra_1208)",
            "footer": FOOTER, "pages": PAGE, "class_notes": class_notes}
     (DATA / "raidsim" / "page-texts.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + chr(10), encoding="utf-8")

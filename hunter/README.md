@@ -1,6 +1,6 @@
 # Hunter
 
-> **2026-12-09:** the raid and leveling pages were made again on client 1.60.1.71309 (the simulator at 9d41fb062). Since 2026-12-08 Marksmanship raids with a cat: after Blizzard's class tuning of 2026-12-04 the build with a pet does 993 DPS in a full raid against the Lone Wolf build's 966.
+> **2026-12-09:** the raid and leveling pages were made again on client 1.60.1.71309 (the simulator at 9d41fb062). Since 2026-12-08 Marksmanship raids with a cat: after Blizzard's class tuning of 2026-12-04 the build with a pet does 1001 DPS in a full raid against the Lone Wolf build's 974 (re-raced 2026-12-09).
 
 > Classic's ranged physical DPS: Beast Mastery/Marksmanship in raids for Trueshot Aura and personal damage, Marksmanship/Survival
 > in PvP. Forever makes Aimed Shot a trained spell, moves Trueshot Aura to tier 4 as a party buff you cast, adds Lone Wolf (no pet),
@@ -13,9 +13,9 @@ Pick what you want to do (the columns) and the spec you want to play (the rows).
 
 | Spec | Leveling (solo) | Raid (group: full raid DPS) | PvP (duels) |
 |---|---|---|---|
-| **Beast Mastery** | [Beast Mastery — Leveling (32/17/2)](leveling/beast-mastery.md) 🔬<br>22 s/kill | [Beast Mastery — Raid](raid/beast-mastery.md) 🔬<br>964 DPS (raid) | [Beast Mastery — PvP](pvp/beast-mastery.md)<br>community: Wowhead (Docoda)'s 31/16/4 |
-| **Marksmanship** | [Marksmanship — Leveling](leveling/marksmanship.md) 🔬<br>22 s/kill | **✅ Recommended**<br>[Marksmanship — Raid](raid/marksmanship.md) 🔬<br>993 DPS (raid) | [Marksmanship — PvP](pvp/marksmanship.md)<br>community: Forever Battlegrounds (Rag)'s 0/37/14 |
-| **Survival** | **✅ Recommended**<br>[Survival — Leveling](leveling/survival.md) 🔬<br>21 s/kill | **✅ Recommended**<br>[Survival — melee with a Raptor](raid/survival.md)<br>995 DPS (raid) | [Survival — PvP](pvp/survival.md)<br>community: Skill-Capped's 0/21/30 |
+| **Beast Mastery** | [Beast Mastery — Leveling (32/17/2)](leveling/beast-mastery.md) 🔬<br>22 s/kill | [Beast Mastery — Raid](raid/beast-mastery.md) 🔬<br>969 DPS (raid) | [Beast Mastery — PvP](pvp/beast-mastery.md)<br>community: Wowhead (Docoda)'s 31/16/4 |
+| **Marksmanship** | [Marksmanship — Leveling](leveling/marksmanship.md) 🔬<br>22 s/kill | **✅ Recommended**<br>[Marksmanship — Raid](raid/marksmanship.md) 🔬<br>1001 DPS (raid) | [Marksmanship — PvP](pvp/marksmanship.md)<br>community: Forever Battlegrounds (Rag)'s 0/37/14 |
+| **Survival** | **✅ Recommended**<br>[Survival — Leveling](leveling/survival.md) 🔬<br>21 s/kill | **✅ Recommended**<br>[Survival — melee with a Raptor](raid/survival.md)<br>996 DPS (raid) | [Survival — PvP](pvp/survival.md)<br>community: Skill-Capped's 0/21/30 |
 
 **✅ Recommended**: the best spec for that column, or within 3% of it (a tie in the simulations). 🔬: a derived build (searched in a simulator). ⚗: a generated build, a starting point until someone drafts that spec by hand. **PvP:** the share of duels the build wins in this project's duel lab against one PvP build of every class; no spec is marked recommended there (the lab's AI against itself in an open field is a model of PvP, not PvP).
 
@@ -25,10 +25,10 @@ Builds that spend their points across two trees, each made for a particular job.
 
 | Hybrid | What it is | Builds |
 |---|---|---|
-| **Beast-Marks** | Leveling: Marksmanship's shot talents first (Lethal Attacks, Efficiency, Careful Aim, Trueshot Aura), then Beast Mastery's pet talents (Unleashed Fury, Ferocity, Spirit Bond).<br>Raid: Beast Mastery's pet talents with Marksmanship's shot talents (Mortal Shots, Improved Arcane Shot, Careful Aim): a pet build short of 30 Beast Mastery points. | Leveling: [Beast-Marks — Leveling](leveling/beast-marks.md) 🔬 · 22 s/kill<br>Raid: [Beast-Marks — Raid](raid/beast-marks.md) 🔬 · 964 DPS (raid) |
-| **Beast-Survival** | Leveling: Dual-wield melee with a pet and Beast Mastery's aspect and pet talents, short of 30 Survival points.<br>Raid: Dual-wield melee with the pet out: the official simulator's own SV Melee build (16/10/25), Survival's melee talents with Beast Mastery's pet talents and Summon Hawk; in a full raid 1.1% behind the Survival page (984 against 995 DPS, 2026-12-08, client 1.60.1.71309). | Leveling: **✅ Recommended** · [Beast-Survival — Leveling](leveling/beast-survival.md) 🔬 · 21 s/kill<br>Raid: **✅ Recommended** · [Beast-Survival — Raid (16/10/25)](raid/beast-survival.md) 🔬 · 984 DPS (raid) |
+| **Beast-Marks** | Leveling: Marksmanship's shot talents first (Lethal Attacks, Efficiency, Careful Aim, Trueshot Aura), then Beast Mastery's pet talents (Unleashed Fury, Ferocity, Spirit Bond).<br>Raid: Beast Mastery's pet talents with Marksmanship's shot talents (Mortal Shots, Improved Arcane Shot, Careful Aim): a pet build short of 30 Beast Mastery points. | Leveling: [Beast-Marks — Leveling](leveling/beast-marks.md) 🔬 · 22 s/kill<br>Raid: [Beast-Marks — Raid](raid/beast-marks.md) 🔬 · 970 DPS (raid) |
+| **Beast-Survival** | Leveling: Dual-wield melee with a pet and Beast Mastery's aspect and pet talents, short of 30 Survival points.<br>Raid: Dual-wield melee with the pet out: the official simulator's own SV Melee build (16/10/25), Survival's melee talents with Beast Mastery's pet talents and Summon Hawk; in a full raid 1.1% behind the Survival page (986 against 996 DPS, 2026-12-09, client 1.60.1.71309). | Leveling: **✅ Recommended** · [Beast-Survival — Leveling](leveling/beast-survival.md) 🔬 · 21 s/kill<br>Raid: **✅ Recommended** · [Beast-Survival — Raid (16/10/25)](raid/beast-survival.md) 🔬 · 986 DPS (raid) |
 
-*Generated by `_reference/data/render_modes.py` on 2026-12-09. Do not hand-edit this section.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-10. Do not hand-edit this section.*
 
 ## Which spec is best?
 
@@ -52,13 +52,11 @@ Ranked by time per kill in the fight lab (levels 20-60, higher levels count more
 
 | # | Spec and build | Full raid DPS | Behind the best |
 |---|---|---|---|
-| 1 | [Survival](raid/survival.md) — melee with a Raptor | 995 | best |
-| 2 | [Marksmanship](raid/marksmanship.md) 🔬 | 993 | -0.2% |
-| 3 | [Beast-Survival](raid/beast-survival.md) — Raid (16/10/25) 🔬 | 984 | -1% |
-| 4 | [Beast-Marks](raid/beast-marks.md) 🔬 | 964 | -3% |
-| 5 | [Beast Mastery](raid/beast-mastery.md) 🔬 | 964 | -3% |
-
-> **Note:** Hunter's Mark is modelled at +60 ranged attack power; the game's rank 4 gives +90 since client 71309. The hunter numbers here are low by about 0.7% for the ranged builds (Marksmanship, Beast Mastery, Beast-Marks) and about 0.2% for the melee ones (Survival, Beast-Survival), measured once (+30 ranged attack power on the hunter, the page setting, 10,000 fights, seed 1); re-raced next. With it, Marksmanship (about 1001) would read above Survival (about 997): the two swap places; the order here stays until the re-race. No hunter row crosses a tier line with it.
+| 1 | [Marksmanship](raid/marksmanship.md) 🔬 | 1001 | best |
+| 2 | [Survival](raid/survival.md) — melee with a Raptor | 996 | -0.4% |
+| 3 | [Beast-Survival](raid/beast-survival.md) — Raid (16/10/25) 🔬 | 986 | -2% |
+| 4 | [Beast-Marks](raid/beast-marks.md) 🔬 | 970 | -3% |
+| 5 | [Beast Mastery](raid/beast-mastery.md) 🔬 | 969 | -3% |
 
 ### PvP (duels)
 
@@ -75,14 +73,14 @@ Differences under 2-3% are within the simulations' noise and assumptions: treat 
 
 > **The live client is 1.60.1.71346 (2026-12-09); the spell and talent text these pages quote is on 1.60.1.71309; an update follows.**
 
-*Generated by `_reference/data/render_modes.py` on 2026-12-09. Do not hand-edit this section.*
+*Generated by `_reference/data/render_modes.py` on 2026-12-10. Do not hand-edit this section.*
 
 ## Roles and specs
 
 | Spec | Raid role | Classic standing | Forever outlook (client 1.60.1.71309, 2026-12-09) |
 |---|---|---|---|
 | Beast Mastery | Ranged DPS with a pet | 20-point dip for Improved Aspect of the Hawk and pet damage | Pets inherit from the hunter (10% of the higher attack power, all of the crit), so Unleashed Fury, Ferocity, Frenzy and Bestial Wrath make the pet a large part of the damage. Summon Hawk shares Arcane Shot's timer. Bestial Wrath needs Intimidation, which needs Bestial Swiftness. |
-| Marksmanship | Ranged DPS with a cat (since 2026-12-08) | The raid spec (Trueshot Aura) | Lone Wolf (+15% damage with no pet out since Blizzard's tuning of 2026-12-04, +20% before) is the pet-free setup, now behind the build with a cat in a full raid (966 against 993). Both play Aimed Shot, Arcane Shot (every 4.5 s with 5 points in Improved Arcane Shot) and Sniper Shot, the 4-second capstone shot, which needs Trueshot Aura. While leveling it keeps the pet. |
+| Marksmanship | Ranged DPS with a cat (since 2026-12-08) | The raid spec (Trueshot Aura) | Lone Wolf (+15% damage with no pet out since Blizzard's tuning of 2026-12-04, +20% before) is the pet-free setup, now behind the build with a cat in a full raid (974 against 1001). Both play Aimed Shot, Arcane Shot (every 4.5 s with 5 points in Improved Arcane Shot) and Sniper Shot, the 4-second capstone shot, which needs Trueshot Aura. While leveling it keeps the pet. |
 | Survival | Melee DPS | Surefooted for hit; otherwise weak | A dual-wield melee tree: Raptor Strike on the next swing, Mongoose Bite through Expose Prey on a marked target, Strider Kick, Lacerating Strikes, Immolation Trap in combat and Aspect of the Beast's attack power. Resourcefulness cuts trap and melee costs by 60% at 2 points; Expose Prey (10% at 2 points) only works on a mob marked with your Hunter's Mark. |
 
 Hybrids with their own pages: Beast-Marks (Beast Mastery's pet talents with Marksmanship's shots; leveling and raid) and Beast-Survival

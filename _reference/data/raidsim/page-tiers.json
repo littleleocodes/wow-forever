@@ -38,27 +38,27 @@
    "entry": "bm-raid",
    "tiers": {
     "prebis": {
-     "dps": 963.96,
-     "seed1": 963.8999667679775,
-     "seed2": 964.0139866781078,
+     "dps": 969.47,
+     "seed1": 969.4082452082408,
+     "seed2": 969.5230843298791,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-prebis.gear.json",
      "content_sha": "98cc3392d82692be",
      "target": "Beast",
-     "source": "the page record (bm-raid-page.json, 2026-12-08)"
+     "source": "the page record (bm-raid-page.json, 2026-12-09)"
     },
     "dungeon": {
-     "dps": 848.99,
-     "seed1": 849.0074763558059,
-     "seed2": 848.9705907538987,
+     "dps": 854.12,
+     "seed1": 854.1415966614999,
+     "seed2": 854.1055647525743,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-dungeon.gear.json",
      "content_sha": "ed8150622d15d95f",
      "target": "Undead",
      "source": "page_tiers.py (2026-12-09)"
     },
     "bis": {
-     "dps": 970.52,
-     "seed1": 970.5163675709788,
-     "seed2": 970.5184144888627,
+     "dps": 976.08,
+     "seed1": 976.0748970769791,
+     "seed2": 976.0774218789725,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-bis.gear.json",
      "content_sha": "f5391690c71118c4",
      "target": "Beast",
@@ -71,27 +71,27 @@
    "entry": "bm-raid",
    "tiers": {
     "prebis": {
-     "dps": 964.21,
-     "seed1": 964.2257477313323,
-     "seed2": 964.1898471307485,
+     "dps": 969.92,
+     "seed1": 969.9398803108908,
+     "seed2": 969.9072098466914,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-prebis.gear.json",
      "content_sha": "8404c31bf6fa39aa",
      "target": "Beast",
-     "source": "the page record (bm-raid-page.json, 2026-12-08)"
+     "source": "the page record (bm-raid-page.json, 2026-12-09)"
     },
     "dungeon": {
-     "dps": 839.02,
-     "seed1": 838.9680143293783,
-     "seed2": 839.0810171308449,
+     "dps": 844.25,
+     "seed1": 844.18926034861,
+     "seed2": 844.3031493926496,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-dungeon.gear.json",
      "content_sha": "6222c5f84945882a",
      "target": "Undead",
      "source": "page_tiers.py (2026-12-09)"
     },
     "bis": {
-     "dps": 976.23,
-     "seed1": 976.3103120602817,
-     "seed2": 976.1404334126863,
+     "dps": 982.05,
+     "seed1": 982.1335020081283,
+     "seed2": 981.9666063831361,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-bis.gear.json",
      "content_sha": "fdd1470a53ec4806",
      "target": "Beast",
@@ -104,27 +104,27 @@
    "entry": "survival-pet-raid",
    "tiers": {
     "prebis": {
-     "dps": 984.08,
-     "seed1": 984.3669150077777,
-     "seed2": 983.8025612094499,
+     "dps": 985.56,
+     "seed1": 985.8439861571178,
+     "seed2": 985.2798854932869,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-prebis.gear.json",
      "content_sha": "d3a930510b3c1f62",
      "target": "Beast",
-     "source": "the page record (survival-pet-raid-page.json, 2026-12-08)"
+     "source": "the page record (survival-pet-raid-page.json, 2026-12-09)"
     },
     "dungeon": {
-     "dps": 904.45,
-     "seed1": 904.3190607882337,
-     "seed2": 904.574762354782,
+     "dps": 905.83,
+     "seed1": 905.6996490171458,
+     "seed2": 905.955582267299,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-dungeon.gear.json",
      "content_sha": "ec39459c2b1bc33c",
      "target": "Beast",
      "source": "page_tiers.py (2026-12-09)"
     },
     "bis": {
-     "dps": 984.08,
-     "seed1": 984.3669150077806,
-     "seed2": 983.8025612094508,
+     "dps": 985.56,
+     "seed1": 985.8439861571196,
+     "seed2": 985.2798854932846,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-bis.gear.json",
      "content_sha": "d3a930510b3c1f62",
      "target": "Beast",
@@ -137,27 +137,27 @@
    "entry": "mm-raid",
    "tiers": {
     "prebis": {
-     "dps": 993.47,
-     "seed1": 993.578771488706,
-     "seed2": 993.3679433201686,
+     "dps": 1000.59,
+     "seed1": 1000.6946795128054,
+     "seed2": 1000.4826309708068,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-prebis.gear.json",
      "content_sha": "6cc31cbef28e2d16",
      "target": "Beast",
-     "source": "the page record (mm-raid-page.json, 2026-12-08)"
+     "source": "the page record (mm-raid-page.json, 2026-12-09)"
     },
     "dungeon": {
-     "dps": 879.29,
-     "seed1": 878.9839264716677,
-     "seed2": 879.5986374849048,
+     "dps": 885.97,
+     "seed1": 885.6599432851285,
+     "seed2": 886.2788533042531,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-dungeon.gear.json",
      "content_sha": "5938a96c540950b9",
      "target": "Undead",
      "source": "page_tiers.py (2026-12-09)"
     },
     "bis": {
-     "dps": 1003.21,
-     "seed1": 1003.180258531495,
-     "seed2": 1003.2427887950726,
+     "dps": 1010.45,
+     "seed1": 1010.4147931263815,
+     "seed2": 1010.478509702819,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-bis.gear.json",
      "content_sha": "2d00f5c64988c38e",
      "target": "Beast",
@@ -170,27 +170,27 @@
    "entry": "survival-pet-raid",
    "tiers": {
     "prebis": {
-     "dps": 995.0,
-     "seed1": 994.9115427536444,
-     "seed2": 995.0969798233758,
+     "dps": 996.49,
+     "seed1": 996.3945749317719,
+     "seed2": 996.5797855858002,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-prebis.gear.json",
      "content_sha": "bc1b0754e72e3394",
      "target": "Beast",
-     "source": "the page record (survival-pet-raid-page.json, 2026-12-08)"
+     "source": "the page record (survival-pet-raid-page.json, 2026-12-09)"
     },
     "dungeon": {
-     "dps": 905.65,
-     "seed1": 905.3725986718791,
-     "seed2": 905.9273361021385,
+     "dps": 907.02,
+     "seed1": 906.741093153508,
+     "seed2": 907.2958741961182,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-dungeon.gear.json",
      "content_sha": "e35c1a35ee19291b",
      "target": "Beast",
      "source": "page_tiers.py (2026-12-09)"
     },
     "bis": {
-     "dps": 995.0,
-     "seed1": 994.9115427536433,
-     "seed2": 995.096979823379,
+     "dps": 996.49,
+     "seed1": 996.3945749317692,
+     "seed2": 996.5797855857977,
      "set": "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-bis.gear.json",
      "content_sha": "bc1b0754e72e3394",
      "target": "Beast",
