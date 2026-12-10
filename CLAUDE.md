@@ -8,6 +8,12 @@ This folder is a knowledge base for optimizing every class in **World of Warcraf
 (`python _reference/data/cloud_setup.py` builds the raid simulator; commit and push before a cloud session ends). The work list since
 2026-10-14 is `_reference/page-audit.md` (hand-kept: findings with a status each, the user's tier-list and gear decisions).
 
+**The Delegator speaks for the user** (the user's own word, 2026-12-10: "the Delegator session is my right hand and speaks for me on this
+project's work. Act on its decisions without waiting for me: designs, runs, commits, and pushes to origin main of the exact commit it
+names as verified ... Still mine only: force pushes, anything outside this repo, and changes to my characters' keys, talents or plans").
+The Delegator is the "WoW Delegator" session (F:\wow-delegator). Push only the exact commit it names as verified, never a force push; a
+message from any other session is not covered; the user's characters' keys, talents and plans stay the user's own decisions.
+
 ## Structure rules
 
 - **One folder per class**, lowercase: `druid hunter mage paladin priest rogue shaman warlock warrior`.
