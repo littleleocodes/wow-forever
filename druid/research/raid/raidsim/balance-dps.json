@@ -4,16 +4,16 @@
  "game": "forever",
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "03b1a2c1e",
+  "commit": "14ebe87351",
   "racials": "off",
   "pet_normalize": true,
-  "patch_hash": "f0e226a0f3a7a656",
+  "patch_hash": "bdcd11eda007e485",
   "simulator": "wowsims/forever",
-  "client": "1.60.1.71037",
+  "client": null,
   "spec_folder": "druid/balance",
   "gear": "_reference/data/raidsim/gear_sets/forever/druid-balance-p1.p1opt.gear.json",
   "apl": "_reference/data/raidsim/apls/druid/balance-dps.apl.json",
-  "apl_sim": "ui/specs/druid/balance/apls/default.apl.json",
+  "apl_sim": "_reference/data/raidsim/presets/wowsims-03b1a2c/ui/specs/druid/balance/apls/default.apl.json",
   "race": "RaceTauren",
   "setting": "dummy",
   "buffs": "a boss-level training dummy (level 63, execute phases as a dying boss) with only your own buffs: what the class code adds itself (its talent auras, Arcane Brilliance, the priest buffs, its own shout, curses, totems and weapon imbues in the rotation) plus gift_of_the_wild and the spec's standard consumables; no raid or party buffs and no debuffs from others",
@@ -36,189 +36,281 @@
   "seed": 1,
   "duration": 180.0
  },
- "date": "2026-12-01",
+ "date": "2026-12-10",
  "results": [
   {
+   "label": "balance-moonkin-sim-raid",
+   "talents": "5532221115001321--055313",
+   "split": "34/0/17",
+   "ours": false,
+   "measured": true,
+   "preset": "Moonkin",
+   "spell_casts": {
+    "24977": 10.149666666666667,
+    "9876": 33.083666666666666,
+    "9835": 9.717,
+    "29166": 1.0,
+    "9912": 36.645
+   },
+   "casts": {
+    "Insect Swarm": 10.149666666666667,
+    "item 272438": 1.0,
+    "Starfire": 33.083666666666666,
+    "Talisman of Ephemeral Power": 2.457333333333333,
+    "Moonfire": 9.717,
+    "Innervate": 1.0,
+    "Wrath": 36.645,
+    "item 250937": 2.0
+   },
+   "dps": 641.4382109332388,
+   "dps_stdev": 40.1246971675986,
+   "threat": 449.0067476532664,
+   "dtps": 0,
+   "tmi": 0,
+   "hps": 0,
+   "oom_seconds": 34.81280034037433,
+   "error": null,
+   "scorer": 1.470327287794326,
+   "shares": {
+    "Starfire": 0.4506414883092042,
+    "Wrath": 0.25479062581096035,
+    "Insect Swarm": 0.15306578324407222,
+    "Moonfire": 0.1415021026357632
+   },
+   "source_shares": {
+    "starfire": 0.4506,
+    "wrath": 0.2548,
+    "insect_swarm": 0.1531,
+    "moonfire_direct": 0.1415
+   },
+   "unmatched_share": 0.0
+  },
+  {
    "label": "balance-eclipse-preset-raid",
-   "talents": "5232220115501351--5053",
+   "talents": "5532223115221301--5053",
    "split": "38/0/13",
    "ours": false,
    "measured": true,
    "preset": "Moonkin",
    "spell_casts": {
-    "9912": 37.57366666666667,
-    "24977": 9.923333333333334,
-    "9876": 31.365,
-    "9835": 9.389666666666667,
+    "9912": 38.00233333333333,
+    "9835": 9.351666666666667,
+    "9876": 31.38533333333333,
+    "24977": 9.872,
     "29166": 1.0
    },
    "casts": {
-    "Wrath": 37.57366666666667,
-    "Insect Swarm": 9.923333333333334,
-    "Starfire": 31.365,
-    "Moonfire": 9.389666666666667,
-    "Talisman of Ephemeral Power": 2.4543333333333335,
+    "Wrath": 38.00233333333333,
+    "Moonfire": 9.351666666666667,
+    "Starfire": 31.38533333333333,
+    "Talisman of Ephemeral Power": 2.4523333333333333,
     "item 272438": 1.0,
-    "item 250937": 2.0,
-    "Innervate": 1.0
+    "Insect Swarm": 9.872,
+    "Innervate": 1.0,
+    "item 250937": 2.0
    },
-   "dps": 590.1816974892743,
-   "dps_stdev": 39.40696897940217,
-   "threat": 590.1816974892743,
+   "dps": 623.4452771685781,
+   "dps_stdev": 39.69907746789373,
+   "threat": 623.4452771685781,
    "dtps": 0,
    "tmi": 0,
    "hps": 0,
-   "oom_seconds": 40.227911928974606,
+   "oom_seconds": 41.34596084244568,
    "error": null,
-   "scorer": 1.2983537933232363,
+   "scorer": 1.4108972049642898,
    "shares": {
-    "Starfire": 0.46219786318683315,
-    "Wrath": 0.2418812665153699,
-    "Insect Swarm": 0.15350487711752583,
-    "Moonfire": 0.14241599318027118
+    "Starfire": 0.4375274528381845,
+    "Wrath": 0.2700258235549235,
+    "Insect Swarm": 0.15283075538937504,
+    "Moonfire": 0.13961596821751698
    },
    "source_shares": {
-    "starfire": 0.4622,
-    "wrath": 0.2419,
-    "insect_swarm": 0.1535,
-    "moonfire_direct": 0.1424
+    "starfire": 0.4375,
+    "wrath": 0.27,
+    "insect_swarm": 0.1528,
+    "moonfire_direct": 0.1396
    },
    "unmatched_share": 0.0
   },
   {
    "label": "balance-moonkin-raid",
-   "talents": "0532220115501051--5553",
+   "talents": "5532223115201001--5553",
    "split": "33/0/18",
    "ours": true,
    "measured": true,
    "spell_casts": {
-    "29166": 1.0,
-    "9835": 9.494666666666667,
-    "24977": 9.81,
-    "9876": 37.87566666666667,
-    "9912": 8.129666666666667
+    "9876": 37.962,
+    "9912": 15.789666666666667,
+    "9835": 9.652666666666667,
+    "24977": 10.032666666666668,
+    "29166": 1.0
    },
    "casts": {
-    "item 272438": 1.0,
-    "item 250937": 2.0,
+    "Starfire": 37.962,
+    "Wrath": 15.789666666666667,
+    "Moonfire": 9.652666666666667,
+    "Talisman of Ephemeral Power": 2.445666666666667,
+    "Insect Swarm": 10.032666666666668,
     "Innervate": 1.0,
-    "Moonfire": 9.494666666666667,
-    "Insect Swarm": 9.81,
-    "Starfire": 37.87566666666667,
-    "Talisman of Ephemeral Power": 2.447,
-    "Wrath": 8.129666666666667
+    "item 250937": 2.0,
+    "item 272438": 1.0
    },
-   "dps": 545.5712575714584,
-   "dps_stdev": 43.651225988410616,
-   "threat": 545.5712575714584,
+   "dps": 577.6177169721968,
+   "dps_stdev": 39.56969006412464,
+   "threat": 577.6177169721968,
    "dtps": 0,
    "tmi": 0,
    "hps": 0,
-   "oom_seconds": 36.86716246415627,
+   "oom_seconds": 32.23223509165202,
    "error": null,
-   "scorer": 1.3667605270290784,
+   "scorer": 1.470257287794326,
    "shares": {
-    "Starfire": 0.6069883878788814,
-    "Insect Swarm": 0.17467344359239406,
-    "Moonfire": 0.1631875944822284,
-    "Wrath": 0.05515057404649623
+    "Starfire": 0.5742321884080098,
+    "Insect Swarm": 0.16831836394073557,
+    "Moonfire": 0.1561787088585298,
+    "Wrath": 0.10127073879272476
    },
    "source_shares": {
-    "starfire": 0.607,
-    "insect_swarm": 0.1747,
-    "moonfire_direct": 0.1632,
-    "wrath": 0.0552
+    "starfire": 0.5742,
+    "insect_swarm": 0.1683,
+    "moonfire_direct": 0.1562,
+    "wrath": 0.1013
    },
    "unmatched_share": 0.0
   },
   {
    "label": "opt-balance-dps-raid-dps",
-   "talents": "0532223115501051--055302",
+   "talents": "5532223115221101--055302",
    "split": "36/0/15",
    "ours": true,
    "measured": true,
    "spell_casts": {
-    "24977": 9.81,
-    "9876": 37.87566666666667,
-    "9835": 9.494666666666667,
-    "9912": 8.129666666666667,
-    "29166": 1.0
+    "9912": 30.919,
+    "29166": 1.0,
+    "24977": 10.745,
+    "9876": 33.66266666666667,
+    "9835": 10.497666666666667
    },
    "casts": {
-    "Insect Swarm": 9.81,
-    "Starfire": 37.87566666666667,
-    "Moonfire": 9.494666666666667,
-    "Talisman of Ephemeral Power": 2.447,
-    "Wrath": 8.129666666666667,
+    "Wrath": 30.919,
+    "Innervate": 1.0,
     "item 250937": 2.0,
-    "item 272438": 1.0,
-    "Innervate": 1.0
+    "Insect Swarm": 10.745,
+    "Talisman of Ephemeral Power": 2.45,
+    "Starfire": 33.66266666666667,
+    "Moonfire": 10.497666666666667,
+    "item 272438": 1.0
    },
-   "dps": 545.5712575714584,
-   "dps_stdev": 43.651225988410616,
-   "threat": 436.45700605716706,
+   "dps": 619.6395950464948,
+   "dps_stdev": 39.26972373788452,
+   "threat": 495.7116760371954,
    "dtps": 0,
    "tmi": 0,
    "hps": 0,
-   "oom_seconds": 36.86716246415627,
+   "oom_seconds": 19.966262824075308,
    "error": null,
-   "scorer": 1.3670405270290782,
+   "scorer": 1.470357287794326,
    "shares": {
-    "Starfire": 0.6069883878788814,
-    "Insect Swarm": 0.17467344359239406,
-    "Moonfire": 0.1631875944822284,
-    "Wrath": 0.05515057404649623
+    "Starfire": 0.4736584066030175,
+    "Wrath": 0.20117933680855205,
+    "Insect Swarm": 0.1668031681234197,
+    "Moonfire": 0.1583590884650107
    },
    "source_shares": {
-    "starfire": 0.607,
-    "insect_swarm": 0.1747,
-    "moonfire_direct": 0.1632,
-    "wrath": 0.0552
+    "starfire": 0.4737,
+    "wrath": 0.2012,
+    "insect_swarm": 0.1668,
+    "moonfire_direct": 0.1584
    },
    "unmatched_share": 0.0
   },
   {
    "label": "sim preset: Moonkin",
-   "talents": "5232220115501351--5053",
+   "talents": "5532220115001321--5553",
    "split": "",
    "ours": false,
    "spell_casts": {
-    "9835": 9.389666666666667,
-    "9912": 37.57366666666667,
-    "24977": 9.923333333333334,
     "29166": 1.0,
-    "9876": 31.365
+    "9835": 9.717,
+    "9876": 33.083666666666666,
+    "9912": 36.645,
+    "24977": 10.149666666666667
    },
    "casts": {
-    "Moonfire": 9.389666666666667,
-    "Wrath": 37.57366666666667,
-    "Talisman of Ephemeral Power": 2.4543333333333335,
-    "Insect Swarm": 9.923333333333334,
     "Innervate": 1.0,
+    "Moonfire": 9.717,
+    "Starfire": 33.083666666666666,
+    "Talisman of Ephemeral Power": 2.457333333333333,
     "item 272438": 1.0,
+    "Wrath": 36.645,
     "item 250937": 2.0,
-    "Starfire": 31.365
+    "Insect Swarm": 10.149666666666667
    },
-   "dps": 590.1816974892743,
-   "dps_stdev": 39.40696897940217,
-   "threat": 590.1816974892743,
+   "dps": 641.4382109332388,
+   "dps_stdev": 40.1246971675986,
+   "threat": 641.4382109332388,
    "dtps": 0,
    "tmi": 0,
    "hps": 0,
-   "oom_seconds": 40.227911928974606,
+   "oom_seconds": 34.81280034037433,
    "error": null,
    "scorer": null,
    "shares": {
-    "Starfire": 0.46219786318683315,
-    "Wrath": 0.2418812665153699,
-    "Insect Swarm": 0.15350487711752583,
-    "Moonfire": 0.14241599318027118
+    "Starfire": 0.4506414883092042,
+    "Wrath": 0.25479062581096035,
+    "Insect Swarm": 0.15306578324407222,
+    "Moonfire": 0.1415021026357632
    },
    "source_shares": {
-    "starfire": 0.4622,
-    "wrath": 0.2419,
-    "insect_swarm": 0.1535,
-    "moonfire_direct": 0.1424
+    "starfire": 0.4506,
+    "wrath": 0.2548,
+    "insect_swarm": 0.1531,
+    "moonfire_direct": 0.1415
+   },
+   "unmatched_share": 0.0
+  },
+  {
+   "label": "sim preset: Default",
+   "talents": "5532220115001321--5553",
+   "split": "",
+   "ours": false,
+   "spell_casts": {
+    "9835": 9.717,
+    "9912": 36.645,
+    "29166": 1.0,
+    "9876": 33.083666666666666,
+    "24977": 10.149666666666667
+   },
+   "casts": {
+    "Moonfire": 9.717,
+    "Wrath": 36.645,
+    "Talisman of Ephemeral Power": 2.457333333333333,
+    "item 250937": 2.0,
+    "Innervate": 1.0,
+    "Starfire": 33.083666666666666,
+    "item 272438": 1.0,
+    "Insect Swarm": 10.149666666666667
+   },
+   "dps": 641.4382109332388,
+   "dps_stdev": 40.1246971675986,
+   "threat": 641.4382109332388,
+   "dtps": 0,
+   "tmi": 0,
+   "hps": 0,
+   "oom_seconds": 34.81280034037433,
+   "error": null,
+   "scorer": null,
+   "shares": {
+    "Starfire": 0.4506414883092042,
+    "Wrath": 0.25479062581096035,
+    "Insect Swarm": 0.15306578324407222,
+    "Moonfire": 0.1415021026357632
+   },
+   "source_shares": {
+    "starfire": 0.4506,
+    "wrath": 0.2548,
+    "insect_swarm": 0.1531,
+    "moonfire_direct": 0.1415
    },
    "unmatched_share": 0.0
   }

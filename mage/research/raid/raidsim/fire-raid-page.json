@@ -1,16 +1,16 @@
 {
  "class": "mage",
  "entry": "fire-raid",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "setting": "each build in its spec's prebis list's main set",
  "target": "Beast",
  "duration_variation": 15,
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "9d41fb062c",
+  "commit": "14ebe87351",
   "racials": "off",
   "pet_normalize": true,
-  "patch_hash": "29cb44097a98eb2f",
+  "patch_hash": "bdcd11eda007e485",
   "simulator": "wowsims/forever",
   "client": null,
   "iterations": 10000,
@@ -31,29 +31,29 @@
     "seed2": 924.5073220125396
    },
    "raid_spell_casts": {
-    "11129": 1.0,
-    "10212": 4.4006,
-    "10199": 29.4756,
-    "10274": 4.4006,
-    "18809": 15.3973,
+    "10207": 21.9804,
     "10151": 22.3345,
-    "10207": 21.9804
+    "18809": 15.3973,
+    "10274": 4.4006,
+    "10199": 29.4756,
+    "10212": 4.4006,
+    "11129": 1.0
    },
    "raid_casts": {
-    "OtherActionManaGain": 92.2191,
-    "Robe of the Archmage": 1.0,
-    "Combustion": 1.0,
-    "Arcane Missiles": 8.8012,
+    "Scorch": 21.9804,
     "Major Mana Potion": 2.0,
     "Mana Ruby": 0.976,
-    "item 272438": 1.0,
-    "Fire Blast": 29.4756,
-    "Mana Citrine": 0.0031,
-    "item 13968": 1.0,
-    "Pyroblast": 15.3973,
     "Fireball": 22.3345,
     "Demonic Rune": 0.9902,
-    "Scorch": 21.9804
+    "item 272438": 1.0,
+    "Pyroblast": 15.3973,
+    "Mana Citrine": 0.0031,
+    "Arcane Missiles": 8.8012,
+    "item 13968": 1.0,
+    "OtherActionManaGain": 92.2191,
+    "Fire Blast": 29.4756,
+    "Robe of the Archmage": 1.0,
+    "Combustion": 1.0
    },
    "raid_shares": {
     "Pyroblast": 0.2611,
@@ -64,7 +64,7 @@
     "Arcane Missiles": 0.0573,
     "Demonic Rune": 0.0045
    },
-   "raid_fp": "1d717ef1059c6c79",
+   "raid_fp": "21107e3b7119d676",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json",
     "sha": "c2dfc5acca5e14ba",
@@ -83,29 +83,29 @@
     "seed2": 908.8734526975923
    },
    "raid_spell_casts": {
-    "10151": 22.7718,
-    "18809": 15.3437,
-    "10207": 20.9928,
     "10199": 29.9031,
+    "10151": 22.7718,
+    "10212": 4.457,
+    "18809": 15.3437,
     "11129": 1.0,
     "10274": 4.457,
-    "10212": 4.457
+    "10207": 20.9928
    },
    "raid_casts": {
-    "Mana Ruby": 0.9976,
-    "Fireball": 22.7718,
-    "Mana Citrine": 0.0304,
-    "OtherActionManaGain": 90.2259,
-    "Pyroblast": 15.3437,
-    "item 272438": 1.0,
-    "Scorch": 20.9928,
-    "Demonic Rune": 0.8587,
-    "Major Mana Potion": 2.0,
     "Fire Blast": 29.9031,
-    "item 13968": 1.0,
-    "Combustion": 1.0,
+    "OtherActionManaGain": 90.2259,
+    "Demonic Rune": 0.8587,
+    "Fireball": 22.7718,
+    "Major Mana Potion": 2.0,
     "Arcane Missiles": 8.914,
-    "Robe of the Archmage": 1.0
+    "Pyroblast": 15.3437,
+    "Combustion": 1.0,
+    "Mana Ruby": 0.9976,
+    "Robe of the Archmage": 1.0,
+    "Scorch": 20.9928,
+    "item 272438": 1.0,
+    "item 13968": 1.0,
+    "Mana Citrine": 0.0304
    },
    "raid_shares": {
     "Pyroblast": 0.2596,
@@ -116,7 +116,7 @@
     "Arcane Missiles": 0.0577,
     "Demonic Rune": 0.004
    },
-   "raid_fp": "c023d17b3aa2fbdf",
+   "raid_fp": "f4310f1f812f7043",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json",
     "sha": "c2dfc5acca5e14ba",
@@ -135,31 +135,31 @@
     "seed2": 945.1865287230322
    },
    "raid_spell_casts": {
-    "10151": 18.402,
-    "11129": 1.0,
-    "10207": 17.5769,
-    "1239700": 8.6054,
-    "10274": 6.3139,
     "18809": 15.3964,
+    "1239700": 8.6054,
+    "11129": 1.0,
+    "10151": 18.402,
+    "10207": 17.5769,
+    "10274": 6.3139,
     "10199": 29.831,
     "10212": 6.3139
    },
    "raid_casts": {
-    "Fireball": 18.402,
-    "item 272438": 1.0,
     "Robe of the Archmage": 1.0,
-    "item 13968": 1.0,
-    "Combustion": 1.0,
-    "Mana Ruby": 0.9905,
-    "Scorch": 17.5769,
-    "OtherActionManaGain": 97.8252,
-    "Mana Citrine": 0.0155,
-    "Arcane Blast": 8.6054,
-    "Demonic Rune": 0.9259,
-    "Arcane Missiles": 12.6278,
+    "Major Mana Potion": 2.0,
     "Pyroblast": 15.3964,
+    "Mana Ruby": 0.9905,
+    "Mana Citrine": 0.0155,
+    "Demonic Rune": 0.9259,
+    "Arcane Blast": 8.6054,
+    "Combustion": 1.0,
+    "item 13968": 1.0,
+    "item 272438": 1.0,
+    "Fireball": 18.402,
+    "Scorch": 17.5769,
+    "Arcane Missiles": 12.6278,
     "Fire Blast": 29.831,
-    "Major Mana Potion": 2.0
+    "OtherActionManaGain": 97.8252
    },
    "raid_shares": {
     "Pyroblast": 0.2618,
@@ -171,7 +171,7 @@
     "Arcane Blast": 0.0342,
     "Demonic Rune": 0.0042
    },
-   "raid_fp": "e5eec3c90a3ffade",
+   "raid_fp": "cd747f0b3bc6aa3f",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json",
     "sha": "c2dfc5acca5e14ba",
@@ -190,20 +190,20 @@
     "seed2": 449.26067699340564
    },
    "raid_spell_casts": {
-    "10207": 99.1798,
-    "10199": 20.5058
+    "10199": 20.5058,
+    "10207": 99.1798
    },
    "raid_casts": {
-    "Scorch": 99.1798,
-    "OtherActionManaGain": 63.9575,
+    "Major Mana Potion": 2.0,
     "Fire Blast": 20.5058,
-    "Major Mana Potion": 2.0
+    "Scorch": 99.1798,
+    "OtherActionManaGain": 63.9575
    },
    "raid_shares": {
     "Scorch": 0.7569,
     "Fire Blast": 0.2431
    },
-   "raid_fp": "2ae3c7090665590a",
+   "raid_fp": "4c4639d266111dfa",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis.gear.json",
     "sha": "b6f3c8635cd0c210",
@@ -222,16 +222,16 @@
     "seed2": 667.6385989632015
    },
    "raid_spell_casts": {
-    "10207": 75.6405,
     "18809": 15.6091,
+    "10207": 75.6405,
     "10199": 24.5005
    },
    "raid_casts": {
-    "Scorch": 75.6405,
     "Pyroblast": 15.6091,
+    "Scorch": 75.6405,
+    "Fire Blast": 24.5005,
     "OtherActionManaGain": 62.6884,
-    "Major Mana Potion": 2.0,
-    "Fire Blast": 24.5005
+    "Major Mana Potion": 2.0
    },
    "raid_shares": {
     "Scorch": 0.3895,
@@ -239,7 +239,7 @@
     "Fire Blast": 0.1961,
     "Ignite": 0.1284
    },
-   "raid_fp": "df32b9e8fd60af9a",
+   "raid_fp": "7fa06df9201288e4",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-prebis.gear.json",
     "sha": "b6f3c8635cd0c210",
@@ -258,23 +258,23 @@
     "seed2": 657.216715550295
    },
    "raid_spell_casts": {
-    "18809": 10.0051,
-    "10151": 13.7307,
     "10207": 40.9152,
-    "10199": 17.3949
+    "10199": 17.3949,
+    "18809": 10.0051,
+    "10151": 13.7307
    },
    "raid_casts": {
-    "OtherActionManaGain": 69.0736,
     "item 272438": 1.0,
-    "Demonic Rune": 1.2342,
-    "Major Mana Potion": 2.0,
-    "Mana Ruby": 0.7658,
-    "Pyroblast": 10.0051,
-    "Robe of the Archmage": 1.0,
-    "Fireball": 13.7307,
     "Scorch": 40.9152,
+    "Mana Ruby": 0.7658,
+    "OtherActionManaGain": 69.0736,
+    "Robe of the Archmage": 1.0,
     "item 13968": 1.0,
-    "Fire Blast": 17.3949
+    "Major Mana Potion": 2.0,
+    "Fire Blast": 17.3949,
+    "Pyroblast": 10.0051,
+    "Demonic Rune": 1.2342,
+    "Fireball": 13.7307
    },
    "raid_shares": {
     "Scorch": 0.2536,
@@ -284,7 +284,7 @@
     "Ignite": 0.1254,
     "Demonic Rune": 0.0077
    },
-   "raid_fp": "8d63fe59bb05e0a9",
+   "raid_fp": "8b3dea9fb4b02411",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-prebis.gear.json",
     "sha": "435722a420881e38",
@@ -303,31 +303,31 @@
     "seed2": 944.5782351269553
    },
    "raid_spell_casts": {
-    "10207": 17.6573,
-    "10274": 6.313,
-    "10199": 29.7977,
     "10151": 18.3669,
     "18809": 15.3841,
-    "11129": 1.0,
+    "10274": 6.313,
     "10212": 6.313,
-    "1239700": 8.6037
+    "11129": 1.0,
+    "10207": 17.6573,
+    "1239700": 8.6037,
+    "10199": 29.7977
    },
    "raid_casts": {
-    "Major Mana Potion": 2.0,
-    "Mana Ruby": 0.9838,
-    "Scorch": 17.6573,
     "Demonic Rune": 0.935,
-    "Arcane Missiles": 12.626,
-    "Fire Blast": 29.7977,
-    "Mana Citrine": 0.0121,
     "Fireball": 18.3669,
     "Pyroblast": 15.3841,
-    "Combustion": 1.0,
+    "Major Mana Potion": 2.0,
+    "Robe of the Archmage": 1.0,
     "item 13968": 1.0,
-    "OtherActionManaGain": 97.849,
     "item 272438": 1.0,
+    "Arcane Missiles": 12.626,
+    "OtherActionManaGain": 97.849,
+    "Mana Citrine": 0.0121,
+    "Combustion": 1.0,
+    "Scorch": 17.6573,
     "Arcane Blast": 8.6037,
-    "Robe of the Archmage": 1.0
+    "Fire Blast": 29.7977,
+    "Mana Ruby": 0.9838
    },
    "raid_shares": {
     "Pyroblast": 0.2617,
@@ -339,7 +339,7 @@
     "Arcane Blast": 0.0342,
     "Demonic Rune": 0.0042
    },
-   "raid_fp": "8104bccf4b107c7f",
+   "raid_fp": "adf90f78aa653138",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json",
     "sha": "c2dfc5acca5e14ba",
@@ -358,22 +358,22 @@
     "seed2": 412.20675709661754
    },
    "raid_spell_casts": {
-    "10199": 18.3893,
     "13033": 3.06,
-    "10207": 93.1231
+    "10207": 93.1231,
+    "10199": 18.3893
    },
    "raid_casts": {
-    "Major Mana Potion": 2.0,
-    "Fire Blast": 18.3893,
     "Ice Barrier": 3.06,
+    "Major Mana Potion": 2.0,
+    "Scorch": 93.1231,
     "OtherActionManaGain": 60.9837,
-    "Scorch": 93.1231
+    "Fire Blast": 18.3893
    },
    "raid_shares": {
     "Scorch": 0.7639,
     "Fire Blast": 0.2361
    },
-   "raid_fp": "08a2fbe7dbcc919a",
+   "raid_fp": "7fac16f47701c169",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-prebis.gear.json",
     "sha": "da54338fe3dcf6b8",
@@ -392,22 +392,22 @@
     "seed2": 415.1423075763423
    },
    "raid_spell_casts": {
+    "13033": 3.6998,
     "10207": 96.5289,
-    "10199": 20.4889,
-    "13033": 3.6998
+    "10199": 20.4889
    },
    "raid_casts": {
+    "Ice Barrier": 3.6998,
     "Scorch": 96.5289,
-    "OtherActionManaGain": 63.912,
     "Major Mana Potion": 2.0,
-    "Fire Blast": 20.4889,
-    "Ice Barrier": 3.6998
+    "OtherActionManaGain": 63.912,
+    "Fire Blast": 20.4889
    },
    "raid_shares": {
     "Scorch": 0.7508,
     "Fire Blast": 0.2492
    },
-   "raid_fp": "4dbeb8cd578e50b5",
+   "raid_fp": "4fbb5e2ca07d756a",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-prebis.gear.json",
     "sha": "da54338fe3dcf6b8",
@@ -426,31 +426,31 @@
     "seed2": 935.250266645644
    },
    "raid_spell_casts": {
-    "18809": 16.4248,
-    "11129": 1.0,
     "1239700": 9.3049,
-    "10199": 29.5108,
+    "18809": 16.4248,
     "10212": 5.3304,
+    "11129": 1.0,
+    "10207": 33.4722,
     "10274": 5.3304,
     "10151": 10.4604,
-    "10207": 33.4722
+    "10199": 29.5108
    },
    "raid_casts": {
-    "Pyroblast": 16.4248,
-    "OtherActionManaGain": 102.3527,
-    "Combustion": 1.0,
     "Arcane Blast": 9.3049,
-    "item 272438": 1.0,
-    "Fire Blast": 29.5108,
-    "Mana Citrine": 0.0162,
-    "Robe of the Archmage": 1.0,
-    "item 13968": 1.0,
-    "Major Mana Potion": 2.0,
+    "Pyroblast": 16.4248,
     "Arcane Missiles": 10.6608,
+    "Combustion": 1.0,
+    "Major Mana Potion": 2.0,
     "Demonic Rune": 0.9193,
+    "Scorch": 33.4722,
+    "OtherActionManaGain": 102.3527,
+    "item 272438": 1.0,
+    "item 13968": 1.0,
+    "Robe of the Archmage": 1.0,
     "Mana Ruby": 0.9827,
     "Fireball": 10.4604,
-    "Scorch": 33.4722
+    "Fire Blast": 29.5108,
+    "Mana Citrine": 0.0162
    },
    "raid_shares": {
     "Pyroblast": 0.2778,
@@ -462,7 +462,7 @@
     "Arcane Blast": 0.0375,
     "Demonic Rune": 0.0042
    },
-   "raid_fp": "c361da4569a9feaa",
+   "raid_fp": "4764d58af13d84b1",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json",
     "sha": "c2dfc5acca5e14ba",
@@ -482,30 +482,30 @@
    },
    "raid_spell_casts": {
     "11129": 1.0,
-    "10199": 29.5663,
-    "10207": 33.3958,
     "10151": 10.465,
-    "10212": 5.335,
-    "10274": 5.335,
     "18809": 16.4628,
-    "1239700": 9.3193
+    "10212": 5.335,
+    "10199": 29.5663,
+    "1239700": 9.3193,
+    "10274": 5.335,
+    "10207": 33.3958
    },
    "raid_casts": {
+    "Robe of the Archmage": 1.0,
+    "Mana Ruby": 0.9948,
     "item 13968": 1.0,
     "Combustion": 1.0,
-    "item 272438": 1.0,
-    "Robe of the Archmage": 1.0,
-    "Fire Blast": 29.5663,
-    "Scorch": 33.3958,
-    "Mana Citrine": 0.0474,
     "Fireball": 10.465,
-    "Arcane Missiles": 10.67,
+    "item 272438": 1.0,
     "Major Mana Potion": 2.0,
     "Demonic Rune": 0.8127,
     "Pyroblast": 16.4628,
+    "Arcane Missiles": 10.67,
+    "Fire Blast": 29.5663,
+    "Arcane Blast": 9.3193,
     "OtherActionManaGain": 102.0248,
-    "Mana Ruby": 0.9948,
-    "Arcane Blast": 9.3193
+    "Mana Citrine": 0.0474,
+    "Scorch": 33.3958
    },
    "raid_shares": {
     "Pyroblast": 0.2784,
@@ -517,7 +517,7 @@
     "Arcane Blast": 0.0372,
     "Demonic Rune": 0.0037
    },
-   "raid_fp": "f134f0b7a66b43c4",
+   "raid_fp": "3e3c127bfcb4e288",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-prebis.gear.json",
     "sha": "c2dfc5acca5e14ba",

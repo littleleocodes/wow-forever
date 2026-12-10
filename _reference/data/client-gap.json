@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T00:19",
+ "checked": "2026-12-10T01:19",
  "data": {
   "talents": "1.60.1.71309",
   "spells": "1.60.1.71309",
@@ -7,11 +7,11 @@
  },
  "errors": [],
  "sim": {
-  "pin": "9d41fb062cec6ed1998a20ab24d83f02e7c7772e",
+  "pin": "14ebe873517b589d00a5c90f7911e1a527eb0bae",
   "upstream": {
-   "head": "32522a2dbc7c1145a71bed2e805a659fd16454b4",
+   "head": "14ebe873517b589d00a5c90f7911e1a527eb0bae",
    "date": "2026-12-10",
-   "behind": 9
+   "behind": 0
   }
  },
  "live": {
@@ -27,7 +27,7 @@
    "newest_push": 114950,
    "pushes": 1133
   },
-  "pin": 114836,
+  "pin": 114916,
   "upstream": 114916
  },
  "hotfix_ahead": true

@@ -1,13 +1,13 @@
 {
  "hunter": {
   "mm-raid": {
-   "fingerprint": "6db781e2360e793a",
+   "fingerprint": "3ff8fd9de468efbe",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/hunter/mm-raid-raid.apl.json",
    "builds": {
     "bm-mm-raid": {
-     "dps": 927.42,
+     "dps": 931.76,
      "never_cast": [
       "prepull[4] Sniper Shot (1310786): talent not taken",
       "priority[8] Multi-Shot (2643): switch off (Use Multi-Shot)"
@@ -28,8 +28,8 @@
      },
      "simulator_rotation": {
       "DPS": [
-       927.42,
-       927.26,
+       931.76,
+       931.61,
        "turret_hawk.apl.json"
       ]
      },
@@ -39,8 +39,8 @@
       "Serpent Sting": 12.04,
       "Arcane Shot": 9.52,
       "Hunter's Mark": 2,
-      "Track Elementals": 1,
-      "Aspect of the Hawk": 1
+      "Aspect of the Hawk": 1,
+      "Track Elementals": 1
      },
      "procs_and_triggered": {
       "Rapid Fire": 1
@@ -58,9 +58,9 @@
       "14287": 9.52,
       "17261": 5.47,
       "14325": 2.0,
-      "19880": 1.0,
-      "3045": 1.0,
       "14322": 1.0,
+      "3045": 1.0,
+      "19880": 1.0,
       "23110": 1.0
      },
      "cooldown_bound": [
@@ -119,7 +119,7 @@
      "explain": []
     },
     "bm-mm-full-buffs-raid": {
-     "dps": 898.06,
+     "dps": 902.24,
      "never_cast": [
       "prepull[4] Sniper Shot (1310786): talent not taken",
       "priority[5] Summon Hawk (1293527): talent not taken",
@@ -141,8 +141,8 @@
      },
      "simulator_rotation": {
       "DPS": [
-       898.06,
-       898.05,
+       902.24,
+       902.22,
        "turret_hawk.apl.json"
       ]
      },
@@ -151,8 +151,8 @@
       "Aimed Shot": 22.58,
       "Serpent Sting": 12.07,
       "Hunter's Mark": 2,
-      "Aspect of the Hawk": 1,
-      "Track Elementals": 1
+      "Track Elementals": 1,
+      "Aspect of the Hawk": 1
      },
      "procs_and_triggered": {
       "Rapid Fire": 1
@@ -169,9 +169,9 @@
       "13555": 12.07,
       "17261": 6.23,
       "14325": 2.0,
-      "14322": 1.0,
-      "19880": 1.0,
       "3045": 1.0,
+      "19880": 1.0,
+      "14322": 1.0,
       "23110": 1.0
      },
      "cooldown_bound": [
@@ -219,7 +219,7 @@
      "explain": []
     },
     "opt-mm-raid-raid-dps": {
-     "dps": 891.4,
+     "dps": 897.76,
      "never_cast": [
       "prepull[4] Sniper Shot (1310786): talent not taken",
       "priority[5] Summon Hawk (1293527): talent not taken",
@@ -244,8 +244,8 @@
      },
      "simulator_rotation": {
       "DPS": [
-       891.4,
-       891.35,
+       897.76,
+       897.7,
        "turret.apl.json"
       ]
      },
@@ -254,8 +254,8 @@
       "Aimed Shot": 22.71,
       "Serpent Sting": 12.1,
       "Hunter's Mark": 2,
-      "Track Elementals": 1,
-      "Aspect of the Hawk": 1
+      "Aspect of the Hawk": 1,
+      "Track Elementals": 1
      },
      "procs_and_triggered": {
       "Bestial Wrath": 2,
@@ -274,9 +274,9 @@
       "17261": 5.5,
       "14325": 2.0,
       "19574": 2.0,
-      "19880": 1.0,
-      "14322": 1.0,
       "3045": 1.0,
+      "14322": 1.0,
+      "19880": 1.0,
       "23110": 1.0
      },
      "cooldown_bound": [
@@ -332,7 +332,7 @@
      "explain": []
     },
     "marksmanship-ml-raid": {
-     "dps": 1000.3,
+     "dps": 1003.62,
      "never_cast": [
       "priority[5] Summon Hawk (1293527): talent not taken",
       "priority[8] Multi-Shot (2643): switch off (Use Multi-Shot)"
@@ -351,8 +351,8 @@
      },
      "simulator_rotation": {
       "DPS": [
-       1000.3,
-       998.3,
+       1003.62,
+       1001.61,
        "turret.apl.json"
       ]
      },
@@ -448,10 +448,10 @@
    "rotation_fail": [],
    "simulator_rotation": "default.apl.json, turret.apl.json, turret_hawk.apl.json, melee.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "mm-lonewolf-raid": {
-   "fingerprint": "354f285d3356eb03",
+   "fingerprint": "047bc263cb95e638",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/hunter/upstream/turret.apl.json",
@@ -653,8 +653,8 @@
       "Serpent Sting": 11.68,
       "Sniper Shot": 9.96,
       "Hunter's Mark": 2,
-      "Aspect of the Hawk": 1,
-      "Track Elementals": 1
+      "Track Elementals": 1,
+      "Aspect of the Hawk": 1
      },
      "procs_and_triggered": {
       "Rapid Fire": 1.3
@@ -667,8 +667,8 @@
       "1310786": 9.96,
       "14325": 2.0,
       "3045": 1.3,
-      "14322": 1.0,
-      "19880": 1.0
+      "19880": 1.0,
+      "14322": 1.0
      },
      "cooldown_bound": [
       {
@@ -806,16 +806,16 @@
    "fail": [
     "opt-mm-lonewolf-raid-raid-dps"
    ],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "bm-raid": {
-   "fingerprint": "2d979f3c24ce2e90",
+   "fingerprint": "5b5d490faa878cb7",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/hunter/upstream/turret_hawk.apl.json",
    "builds": {
     "mm-hawk-raid": {
-     "dps": 933.33,
+     "dps": 937.75,
      "never_cast": [
       "priority[2] Volley (14295): condition never held",
       "priority[3] Multi-Shot (2643): condition never held"
@@ -842,8 +842,8 @@
       "Serpent Sting": 12.1,
       "Arcane Shot": 9.48,
       "Hunter's Mark": 2,
-      "Aspect of the Hawk": 1,
-      "Track Elementals": 1
+      "Track Elementals": 1,
+      "Aspect of the Hawk": 1
      },
      "procs_and_triggered": {
       "Rapid Fire": 1
@@ -861,9 +861,9 @@
       "14287": 9.48,
       "17261": 6.24,
       "14325": 2.0,
-      "14322": 1.0,
       "3045": 1.0,
       "19880": 1.0,
+      "14322": 1.0,
       "23110": 1.0
      },
      "cooldown_bound": [
@@ -919,7 +919,7 @@
      "explain": []
     },
     "beast-mastery-ml-raid": {
-     "dps": 969.48,
+     "dps": 975.83,
      "never_cast": [
       "priority[2] Volley (14295): condition never held",
       "priority[3] Multi-Shot (2643): condition never held"
@@ -946,8 +946,8 @@
       "Serpent Sting": 11.94,
       "Arcane Shot": 9.58,
       "Hunter's Mark": 2,
-      "Track Elementals": 1,
-      "Aspect of the Hawk": 1
+      "Aspect of the Hawk": 1,
+      "Track Elementals": 1
      },
      "procs_and_triggered": {
       "Bestial Wrath": 2,
@@ -965,11 +965,11 @@
       "13555": 11.94,
       "14287": 9.58,
       "17261": 5.45,
-      "14325": 2.0,
       "19574": 2.0,
+      "14325": 2.0,
       "3045": 1.0,
-      "19880": 1.0,
       "14322": 1.0,
+      "19880": 1.0,
       "23110": 1.0
      },
      "cooldown_bound": [
@@ -1036,7 +1036,7 @@
      "explain": []
     },
     "beast-marks-ml-raid": {
-     "dps": 970.07,
+     "dps": 975.61,
      "never_cast": [
       "priority[2] Volley (14295): condition never held",
       "priority[3] Multi-Shot (2643): condition never held"
@@ -1146,10 +1146,10 @@
    "rotation_fail": [],
    "simulator_rotation": "the entry's raid rotation is the simulator's own (turret_hawk.apl.json)",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "melee-dps": {
-   "fingerprint": "1bc42e8ea4ea605b",
+   "fingerprint": "069b2590ca2c8cac",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/hunter/upstream/melee.apl.json",
@@ -1181,9 +1181,9 @@
       "Immolation Trap": 10.06,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.14,
-      "Aspect of the Beast": 1,
       "Track Elementals": 1,
-      "Multi-Shot": 1
+      "Multi-Shot": 1,
+      "Aspect of the Beast": 1
      },
      "procs_and_triggered": {
       "Raptor Strike": 24.04,
@@ -1199,9 +1199,9 @@
       "14305": 10.06,
       "14325": 2.0,
       "14287": 1.14,
-      "1299447": 1.0,
       "19880": 1.0,
       "2643": 1.0,
+      "1299447": 1.0,
       "3045": 1.0
      },
      "cooldown_bound": [
@@ -1294,9 +1294,9 @@
       "Immolation Trap": 6.23,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.2,
-      "Aspect of the Beast": 1,
+      "Multi-Shot": 1,
       "Track Elementals": 1,
-      "Multi-Shot": 1
+      "Aspect of the Beast": 1
      },
      "procs_and_triggered": {
       "Raptor Strike": 24.07,
@@ -1312,10 +1312,10 @@
       "14305": 6.23,
       "14325": 2.0,
       "14287": 1.2,
-      "1299447": 1.0,
-      "3045": 1.0,
+      "2643": 1.0,
       "19880": 1.0,
-      "2643": 1.0
+      "3045": 1.0,
+      "1299447": 1.0
      },
      "cooldown_bound": [
       {
@@ -1359,20 +1359,20 @@
        "at_most": 31
       },
       {
-       "spell": "Rapid Fire",
-       "id": 3045,
-       "casts": 1.0,
-       "cooldown": 300.0,
-       "effective": 300.0,
-       "at_most": 1
-      },
-      {
        "spell": "Multi-Shot",
        "id": 2643,
        "casts": 1.0,
        "cooldown": 6.0,
        "effective": 6.0,
        "at_most": 31
+      },
+      {
+       "spell": "Rapid Fire",
+       "id": 3045,
+       "casts": 1.0,
+       "cooldown": 300.0,
+       "effective": 300.0,
+       "at_most": 1
       }
      ],
      "explain": []
@@ -1423,8 +1423,8 @@
       "14305": 10.06,
       "14325": 2.0,
       "14287": 1.14,
-      "1299447": 1.0,
       "3045": 1.0,
+      "1299447": 1.0,
       "19880": 1.0,
       "2643": 1.0
      },
@@ -1518,8 +1518,8 @@
       "Immolation Trap": 10.06,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.13,
-      "Track Elementals": 1,
       "Aspect of the Beast": 1,
+      "Track Elementals": 1,
       "Multi-Shot": 1
      },
      "procs_and_triggered": {
@@ -1536,9 +1536,9 @@
       "14305": 10.06,
       "14325": 2.0,
       "14287": 1.13,
-      "19880": 1.0,
-      "1299447": 1.0,
       "3045": 1.0,
+      "1299447": 1.0,
+      "19880": 1.0,
       "2643": 1.0
      },
      "cooldown_bound": [
@@ -1631,8 +1631,8 @@
       "Immolation Trap": 7.62,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.17,
-      "Aspect of the Beast": 1,
       "Track Elementals": 1,
+      "Aspect of the Beast": 1,
       "Multi-Shot": 1
      },
      "procs_and_triggered": {
@@ -1650,9 +1650,9 @@
       "14305": 7.62,
       "14325": 2.0,
       "14287": 1.17,
-      "1299447": 1.0,
-      "3045": 1.0,
       "19880": 1.0,
+      "3045": 1.0,
+      "1299447": 1.0,
       "2643": 1.0
      },
      "cooldown_bound": [
@@ -1729,16 +1729,16 @@
    "rotation_fail": [],
    "simulator_rotation": "the entry's raid rotation is the simulator's own (melee.apl.json)",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "survival-pet-raid": {
-   "fingerprint": "4220e12b31a1d45c",
+   "fingerprint": "e949916237b9f14c",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/hunter/upstream/melee.apl.json",
    "builds": {
     "survival-raptor-raid": {
-     "dps": 996.96,
+     "dps": 1001.68,
      "never_cast": [
       "priority[1] Explosive Trap (14317): condition never held",
       "priority[2] Volley (14295): condition never held"
@@ -1765,9 +1765,9 @@
       "Immolation Trap": 10.05,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.13,
-      "Track Elementals": 1,
+      "Multi-Shot": 1,
       "Aspect of the Beast": 1,
-      "Multi-Shot": 1
+      "Track Elementals": 1
      },
      "procs_and_triggered": {
       "Raptor Strike": 24.02,
@@ -1789,10 +1789,10 @@
       "14325": 2.0,
       "17261": 1.89,
       "14287": 1.13,
-      "19880": 1.0,
-      "1299447": 1.0,
+      "2643": 1.0,
       "3045": 1.0,
-      "2643": 1.0
+      "1299447": 1.0,
+      "19880": 1.0
      },
      "cooldown_bound": [
       {
@@ -1852,20 +1852,20 @@
        "at_most": 31
       },
       {
-       "spell": "Rapid Fire",
-       "id": 3045,
-       "casts": 1.0,
-       "cooldown": 300.0,
-       "effective": 300.0,
-       "at_most": 1
-      },
-      {
        "spell": "Multi-Shot",
        "id": 2643,
        "casts": 1.0,
        "cooldown": 6.0,
        "effective": 6.0,
        "at_most": 31
+      },
+      {
+       "spell": "Rapid Fire",
+       "id": 3045,
+       "casts": 1.0,
+       "cooldown": 300.0,
+       "effective": 300.0,
+       "at_most": 1
       }
      ],
      "explain": [
@@ -1873,7 +1873,7 @@
      ]
     },
     "melee-survival-raid": {
-     "dps": 933.71,
+     "dps": 937.31,
      "never_cast": [
       "priority[1] Explosive Trap (14317): condition never held",
       "priority[2] Volley (14295): condition never held",
@@ -1924,8 +1924,8 @@
       "14287": 1.13,
       "19880": 1.0,
       "2643": 1.0,
-      "3045": 1.0,
-      "1299447": 1.0
+      "1299447": 1.0,
+      "3045": 1.0
      },
      "cooldown_bound": [
       {
@@ -1998,7 +1998,7 @@
      ]
     },
     "beast-survival-sv-melee-preset-raid": {
-     "dps": 985.22,
+     "dps": 989.71,
      "never_cast": [
       "priority[1] Explosive Trap (14317): condition never held",
       "priority[2] Volley (14295): condition never held"
@@ -2025,9 +2025,9 @@
       "Immolation Trap": 10.05,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.12,
+      "Track Elementals": 1,
       "Aspect of the Beast": 1,
-      "Multi-Shot": 1,
-      "Track Elementals": 1
+      "Multi-Shot": 1
      },
      "procs_and_triggered": {
       "Raptor Strike": 23.99,
@@ -2049,10 +2049,10 @@
       "14325": 2.0,
       "17261": 1.89,
       "14287": 1.12,
-      "3045": 1.0,
+      "19880": 1.0,
       "1299447": 1.0,
-      "2643": 1.0,
-      "19880": 1.0
+      "3045": 1.0,
+      "2643": 1.0
      },
      "cooldown_bound": [
       {
@@ -2136,12 +2136,12 @@
    "rotation_fail": [],
    "simulator_rotation": "the entry's raid rotation is the simulator's own (melee.apl.json)",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   }
  },
  "mage": {
   "frost-raid": {
-   "fingerprint": "158a32d55d87a81b",
+   "fingerprint": "0c90ce5000a3a235",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/mage/frost-raid-raid.apl.json",
@@ -2184,7 +2184,7 @@
      "simulator_rotation": {
       "DPS": [
        554.34,
-       583.11,
+       582.64,
        "frost.apl.json (upstream's rule)"
       ]
      },
@@ -2253,7 +2253,7 @@
      "simulator_rotation": {
       "DPS": [
        645.69,
-       645.69,
+       645.71,
        "frost.apl.json"
       ]
      },
@@ -2333,7 +2333,7 @@
      "simulator_rotation": {
       "DPS": [
        619.17,
-       619.17,
+       619.15,
        "frost.apl.json"
       ]
      },
@@ -2403,7 +2403,7 @@
      "simulator_rotation": {
       "DPS": [
        618.54,
-       618.54,
+       618.58,
        "frost.apl.json"
       ]
      },
@@ -2612,10 +2612,10 @@
    "fail": [
     "frost-winters-chill-raid"
    ],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "arcane-frost-raid": {
-   "fingerprint": "c5eabb8fc47b202c",
+   "fingerprint": "0dd7598a9d9c67da",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/mage/arcane-frost-raid-raid.apl.json",
@@ -2664,8 +2664,8 @@
       "10181": 25.47,
       "1239700": 24.73,
       "1326082": 14.03,
-      "10274": 13.64,
       "10212": 13.64,
+      "10274": 13.64,
       "10199": 0.64,
       "12051": 0.03
      },
@@ -2720,8 +2720,8 @@
      },
      "procs_and_triggered": {
       "Arcane Missiles": 13.43,
-      "Presence of Mind": 1.42,
-      "Arcane Power": 1.42
+      "Arcane Power": 1.42,
+      "Presence of Mind": 1.42
      },
      "pet_casts": {},
      "casts_by_id": {
@@ -2730,8 +2730,8 @@
       "10274": 13.43,
       "10212": 13.43,
       "1326082": 12.6,
-      "12043": 1.42,
       "12042": 1.42,
+      "12043": 1.42,
       "10199": 0.67
      },
      "cooldown_bound": [
@@ -2744,16 +2744,16 @@
        "at_most": 31
       },
       {
-       "spell": "Presence of Mind",
-       "id": 12043,
+       "spell": "Arcane Power",
+       "id": 12042,
        "casts": 1.42,
        "cooldown": 180.0,
        "effective": 180.0,
        "at_most": 2
       },
       {
-       "spell": "Arcane Power",
-       "id": 12042,
+       "spell": "Presence of Mind",
+       "id": 12043,
        "casts": 1.42,
        "cooldown": 180.0,
        "effective": 180.0,
@@ -2766,10 +2766,10 @@
    "rotation_fail": [],
    "simulator_rotation": "frost.apl.json, arcane.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "fire-raid": {
-   "fingerprint": "a22eeeaa26353f78",
+   "fingerprint": "bad790abf477a0f0",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/mage/fire-raid-raid.apl.json",
@@ -2818,8 +2818,8 @@
       "10151": 22.35,
       "10207": 21.82,
       "18809": 15.41,
-      "10212": 4.42,
       "10274": 4.42,
+      "10212": 4.42,
       "11129": 1.0
      },
      "cooldown_bound": [
@@ -2889,8 +2889,8 @@
       "10151": 22.74,
       "10207": 21.0,
       "18809": 15.31,
-      "10274": 4.47,
       "10212": 4.47,
+      "10274": 4.47,
       "11129": 1.0
      },
      "cooldown_bound": [
@@ -2990,10 +2990,10 @@
    "rotation_fail": [],
    "simulator_rotation": "deepFire.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "arcane-dps": {
-   "fingerprint": "93da555960701fe4",
+   "fingerprint": "e6740bfd01ac8c25",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/mage/upstream/arcaneFireFill.apl.json",
@@ -3248,10 +3248,10 @@
    "fail": [
     "arcane-blast-raid"
    ],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "frostfire-raid": {
-   "fingerprint": "b71c9edb427715b6",
+   "fingerprint": "323bcb4c6a9c9552",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/mage/upstream/ffb.apl.json",
@@ -3513,18 +3513,18 @@
    "rotation_fail": [],
    "simulator_rotation": "the entry's raid rotation is the simulator's own (ffb.apl.json)",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   }
  },
  "warlock": {
   "affliction-raid": {
-   "fingerprint": "d3bc8f3d5bcee06a",
+   "fingerprint": "5b495e3cc4bb1e18",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/warlock/affliction-raid-raid.apl.json",
    "builds": {
     "affliction-dot-raid": {
-     "dps": 863.1,
+     "dps": 853.53,
      "never_cast": [
       "priority[7] Siphon Life (18881): talent not taken"
      ],
@@ -3540,8 +3540,8 @@
      },
      "simulator_rotation": {
       "DPS": [
-       863.1,
-       863.1,
+       853.53,
+       853.53,
        "sm_ruin.apl.json"
       ]
      },
@@ -3592,7 +3592,7 @@
      "explain": []
     },
     "opt-affliction-raid-raid-dps": {
-     "dps": 870.88,
+     "dps": 861.31,
      "never_cast": [
       "priority[7] Siphon Life (18881): talent not taken"
      ],
@@ -3608,8 +3608,8 @@
      },
      "simulator_rotation": {
       "DPS": [
-       870.88,
-       870.88,
+       861.31,
+       861.31,
        "sm_ruin.apl.json"
       ]
      },
@@ -3663,10 +3663,10 @@
    "rotation_fail": [],
    "simulator_rotation": "aff_wrack.apl.json, demo_shadow_brand.apl.json, demo_fire_brand.apl.json, destro.apl.json, sm_ruin.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "affliction-wrack-raid": {
-   "fingerprint": "0138e28d69594e54",
+   "fingerprint": "8d774785b75f109f",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/warlock/affliction-wrack-raid-raid.apl.json",
@@ -3741,16 +3741,16 @@
    "rotation_fail": [],
    "simulator_rotation": "aff_wrack.apl.json, demo_shadow_brand.apl.json, demo_fire_brand.apl.json, destro.apl.json, sm_ruin.apl.json, aff-wrack.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "destro-raid": {
-   "fingerprint": "073ee9dfa1796d33",
+   "fingerprint": "4134770d9785c6ab",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/warlock/destro-raid-raid.apl.json",
    "builds": {
     "destruction-succubus-raid": {
-     "dps": 950.23,
+     "dps": 940.41,
      "never_cast": [
       "priority[5] Bane of Havoc (1225228): condition never held",
       "priority[23] Eureka! (1259821): racial (racials are off)",
@@ -3775,8 +3775,8 @@
      },
      "simulator_rotation": {
       "DPS": [
-       950.23,
-       950.23,
+       940.41,
+       940.41,
        "destro.apl.json"
       ]
      },
@@ -3862,10 +3862,10 @@
    "rotation_fail": [],
    "simulator_rotation": "aff_wrack.apl.json, demo_shadow_brand.apl.json, demo_fire_brand.apl.json, destro.apl.json, sm_ruin.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "fire-destro-raid": {
-   "fingerprint": "688157bca1a87618",
+   "fingerprint": "666a3596a9f85342",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/warlock/fire-destro-raid-raid.apl.json",
@@ -4094,10 +4094,10 @@
    "fail": [
     "destruction-fire-raid"
    ],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "sb-raid": {
-   "fingerprint": "5932b07a2f4d283a",
+   "fingerprint": "dbc596b0e5156fcf",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/warlock/sb-raid-raid.apl.json",
@@ -4329,16 +4329,16 @@
    "rotation_fail": [],
    "simulator_rotation": "aff_wrack.apl.json, demo_shadow_brand.apl.json, demo_fire_brand.apl.json, destro.apl.json, sm_ruin.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "demonology-raid": {
-   "fingerprint": "98120ede82c85e9f",
+   "fingerprint": "0592c8be177558e7",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/warlock/demonology-raid-raid.apl.json",
    "builds": {
     "demonology-pact-raid": {
-     "dps": 986.1,
+     "dps": 975.31,
      "never_cast": [
       "priority[19] Eureka! (1259821): racial (racials are off)",
       "priority[20] Blood Fury (20572): racial (racials are off)",
@@ -4363,8 +4363,8 @@
      },
      "simulator_rotation": {
       "DPS": [
-       986.1,
-       984.89,
+       975.31,
+       974.12,
        "demo_shadow_brand.apl.json"
       ]
      },
@@ -4417,7 +4417,7 @@
      "explain": []
     },
     "demonology-ml-raid": {
-     "dps": 992.81,
+     "dps": 981.97,
      "never_cast": [
       "priority[19] Eureka! (1259821): racial (racials are off)",
       "priority[20] Blood Fury (20572): racial (racials are off)",
@@ -4442,8 +4442,8 @@
      },
      "simulator_rotation": {
       "DPS": [
-       992.81,
-       993.26,
+       981.97,
+       982.43,
        "demo_shadow_brand.apl.json"
       ]
      },
@@ -4499,10 +4499,10 @@
    "rotation_fail": [],
    "simulator_rotation": "aff_wrack.apl.json, demo_shadow_brand.apl.json, demo_fire_brand.apl.json, destro.apl.json, sm_ruin.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "incinerate-raid": {
-   "fingerprint": "5271cdfd1fcff5ba",
+   "fingerprint": "c9d88224b1f6488e",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/warlock/incinerate-raid-raid.apl.json",
@@ -4646,12 +4646,12 @@
    "rotation_fail": [],
    "simulator_rotation": "aff_wrack.apl.json, demo_shadow_brand.apl.json, demo_fire_brand.apl.json, destro.apl.json, sm_ruin.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   }
  },
  "paladin": {
   "ret-dps": {
-   "fingerprint": "b8fb09da49a699f6",
+   "fingerprint": "38dd5e27714e338b",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/paladin/ret-dps-raid.apl.json",
@@ -4777,8 +4777,8 @@
       "Holy Strike": 17.51,
       "Seal of Command": 6.55,
       "Hammer of Wrath": 3.44,
-      "Retribution Aura": 1,
-      "Seal of the Crusader": 1
+      "Seal of the Crusader": 1,
+      "Retribution Aura": 1
      },
      "procs_and_triggered": {
       "Judgement of Command": 21.61,
@@ -4791,9 +4791,9 @@
       "10333": 17.51,
       "20920": 6.55,
       "24239": 3.44,
-      "10301": 1.0,
+      "20308": 1.0,
       "20303": 1.0,
-      "20308": 1.0
+      "10301": 1.0
      },
      "cooldown_bound": [
       {
@@ -4950,8 +4950,8 @@
       "10333": 17.54,
       "20920": 6.57,
       "24239": 4.25,
-      "20303": 1.0,
       "10301": 1.0,
+      "20303": 1.0,
       "20308": 1.0
      },
      "cooldown_bound": [
@@ -5017,8 +5017,8 @@
       "Seal of Command": 12.15,
       "Seal of Righteousness": 11.45,
       "Hammer of Wrath": 6.17,
-      "Retribution Aura": 1,
-      "Seal of the Crusader": 1
+      "Seal of the Crusader": 1,
+      "Retribution Aura": 1
      },
      "procs_and_triggered": {
       "Judgement of Command": 16.05,
@@ -5034,9 +5034,9 @@
       "20293": 11.45,
       "24239": 6.17,
       "20286": 5.68,
-      "10301": 1.0,
       "20303": 1.0,
-      "20308": 1.0
+      "20308": 1.0,
+      "10301": 1.0
      },
      "cooldown_bound": [
       {
@@ -5103,8 +5103,8 @@
       "Holy Strike": 17.5,
       "Seal of Command": 6.58,
       "Hammer of Wrath": 3.67,
-      "Seal of the Crusader": 1,
-      "Retribution Aura": 1
+      "Retribution Aura": 1,
+      "Seal of the Crusader": 1
      },
      "procs_and_triggered": {
       "Judgement of Command": 21.61,
@@ -5117,9 +5117,9 @@
       "10333": 17.5,
       "20920": 6.58,
       "24239": 3.67,
+      "10301": 1.0,
       "20308": 1.0,
-      "20303": 1.0,
-      "10301": 1.0
+      "20303": 1.0
      },
      "cooldown_bound": [
       {
@@ -5235,10 +5235,10 @@
    "rotation_fail": [],
    "simulator_rotation": "default.apl.json, uw_sor_sof.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "prot-tank": {
-   "fingerprint": "beefec5da189a145",
+   "fingerprint": "8baf4dd6ef6ddd58",
    "fights": 3000,
    "setting": "entry",
    "rotation": "_reference/data/raidsim/apls/paladin/prot-tank-raid.apl.json",
@@ -5280,10 +5280,10 @@
       "Holy Shield": 16.75,
       "Seal of Fury": 6.41,
       "Hammer of Wrath": 3.07,
-      "Lay on Hands": 1,
-      "Seal of the Crusader": 1,
       "Righteous Fury": 1,
-      "Retribution Aura": 1
+      "Retribution Aura": 1,
+      "Seal of the Crusader": 1,
+      "Lay on Hands": 1
      },
      "procs_and_triggered": {
       "Judgement of Fury": 50.73,
@@ -5294,19 +5294,19 @@
      "pet_casts": {},
      "casts_by_id": {
       "10333": 29.15,
-      "20232": 25.37,
       "20414": 25.37,
+      "20232": 25.37,
       "20924": 19.92,
       "1239570": 16.73,
       "11374": 12.23,
       "20423": 6.41,
       "24239": 3.07,
-      "10310": 1.0,
       "20303": 1.0,
-      "1311015": 1.0,
-      "20308": 1.0,
       "25780": 1.0,
       "10301": 1.0,
+      "20308": 1.0,
+      "1311015": 1.0,
+      "10310": 1.0,
       "20928": 0.02
      },
      "cooldown_bound": [
@@ -5346,19 +5346,19 @@
        "at_most": 31
       },
       {
-       "spell": "Lay on Hands",
-       "id": 10310,
-       "casts": 1.0,
-       "cooldown": 1200.0,
-       "effective": 1200.0,
-       "at_most": 1
-      },
-      {
        "spell": "Templar's Bulwark",
        "id": 1311015,
        "casts": 1.0,
        "cooldown": 300.0,
        "effective": 300.0,
+       "at_most": 1
+      },
+      {
+       "spell": "Lay on Hands",
+       "id": 10310,
+       "casts": 1.0,
+       "cooldown": 1200.0,
+       "effective": 1200.0,
        "at_most": 1
       }
      ],
@@ -5401,8 +5401,8 @@
       "Hammer of Wrath": 2.97,
       "Righteous Fury": 1,
       "Lay on Hands": 1,
-      "Retribution Aura": 1,
-      "Seal of the Crusader": 1
+      "Seal of the Crusader": 1,
+      "Retribution Aura": 1
      },
      "procs_and_triggered": {
       "Judgement of Fury": 34.56,
@@ -5420,12 +5420,12 @@
       "11374": 12.17,
       "20423": 6.43,
       "24239": 2.97,
-      "1311015": 1.0,
       "25780": 1.0,
-      "20303": 1.0,
       "10310": 1.0,
-      "10301": 1.0,
+      "1311015": 1.0,
       "20308": 1.0,
+      "10301": 1.0,
+      "20303": 1.0,
       "20928": 0.04
      },
      "cooldown_bound": [
@@ -5465,19 +5465,19 @@
        "at_most": 31
       },
       {
-       "spell": "Templar's Bulwark",
-       "id": 1311015,
-       "casts": 1.0,
-       "cooldown": 300.0,
-       "effective": 300.0,
-       "at_most": 1
-      },
-      {
        "spell": "Lay on Hands",
        "id": 10310,
        "casts": 1.0,
        "cooldown": 1200.0,
        "effective": 1200.0,
+       "at_most": 1
+      },
+      {
+       "spell": "Templar's Bulwark",
+       "id": 1311015,
+       "casts": 1.0,
+       "cooldown": 300.0,
+       "effective": 300.0,
        "at_most": 1
       }
      ],
@@ -5521,8 +5521,8 @@
       "Seal of Fury": 6.42,
       "Hammer of Wrath": 3.08,
       "Lay on Hands": 1,
-      "Seal of the Crusader": 1,
       "Righteous Fury": 1,
+      "Seal of the Crusader": 1,
       "Retribution Aura": 1
      },
      "procs_and_triggered": {
@@ -5534,18 +5534,18 @@
      "pet_casts": {},
      "casts_by_id": {
       "10333": 29.11,
-      "20414": 25.37,
       "20232": 25.37,
+      "20414": 25.37,
       "20924": 20.72,
       "1239570": 16.74,
       "11374": 12.35,
       "20423": 6.42,
       "24239": 3.08,
       "10310": 1.0,
+      "25780": 1.0,
       "20308": 1.0,
       "1311015": 1.0,
       "20303": 1.0,
-      "25780": 1.0,
       "10301": 1.0,
       "20928": 0.0
      },
@@ -5611,10 +5611,10 @@
    "rotation_fail": [],
    "simulator_rotation": "protection-default.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "shockadin-raid": {
-   "fingerprint": "04574472a65207e9",
+   "fingerprint": "1804d32b0fc70d3e",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/paladin/shockadin-raid-raid.apl.json",
@@ -5658,8 +5658,8 @@
       "Seal of Righteousness": 10.33,
       "Hammer of Wrath": 4.6,
       "Divine Favor": 2,
-      "Seal of the Crusader": 1,
-      "Retribution Aura": 1
+      "Retribution Aura": 1,
+      "Seal of the Crusader": 1
      },
      "procs_and_triggered": {
       "Judgement of Righteousness": 22.69
@@ -5673,8 +5673,8 @@
       "20293": 10.33,
       "24239": 4.6,
       "20216": 2.0,
-      "20308": 1.0,
-      "10301": 1.0
+      "10301": 1.0,
+      "20308": 1.0
      },
      "cooldown_bound": [
       {
@@ -5749,8 +5749,8 @@
       "Seal of Righteousness": 10.34,
       "Hammer of Wrath": 4.59,
       "Divine Favor": 2,
-      "Retribution Aura": 1,
-      "Seal of the Crusader": 1
+      "Seal of the Crusader": 1,
+      "Retribution Aura": 1
      },
      "procs_and_triggered": {
       "Judgement of Righteousness": 22.72
@@ -5764,8 +5764,8 @@
       "20293": 10.34,
       "24239": 4.59,
       "20216": 2.0,
-      "10301": 1.0,
-      "20308": 1.0
+      "20308": 1.0,
+      "10301": 1.0
      },
      "cooldown_bound": [
       {
@@ -5807,12 +5807,12 @@
    "rotation_fail": [],
    "simulator_rotation": "holy_shock.apl.json, uw_sor_sof.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   }
  },
  "rogue": {
   "combat-daggers-raid": {
-   "fingerprint": "90ea2b10ada58a35",
+   "fingerprint": "2edeab51a8cc739c",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/rogue/combat-daggers-raid-raid.apl.json",
@@ -5862,8 +5862,8 @@
       "Backstab": 33.15,
       "Shank": 18.24,
       "Blade Flurry": 2,
-      "Vanish": 1,
       "Garrote": 1,
+      "Vanish": 1,
       "Cold Blood": 0.71
      },
      "procs_and_triggered": {
@@ -5881,8 +5881,8 @@
       "11300": 14.38,
       "6774": 10.29,
       "13877": 2.0,
-      "1857": 1.0,
       "11290": 1.0,
+      "1857": 1.0,
       "14177": 0.71
      },
      "cooldown_bound": [
@@ -6146,8 +6146,8 @@
      "casts": {
       "Backstab": 38.42,
       "Shank": 18.24,
-      "Vanish": 1,
       "Garrote": 1,
+      "Vanish": 1,
       "Cold Blood": 1.0
      },
      "procs_and_triggered": {
@@ -6164,8 +6164,8 @@
       "11300": 21.95,
       "1329549": 18.24,
       "6774": 9.73,
-      "1857": 1.0,
       "11290": 1.0,
+      "1857": 1.0,
       "14177": 1.0
      },
      "cooldown_bound": [
@@ -6192,10 +6192,10 @@
    "rotation_fail": [],
    "simulator_rotation": "default.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "assassination-raid": {
-   "fingerprint": "2686aea16ee9167d",
+   "fingerprint": "f92c5aa67e27fc7c",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/rogue/assassination-raid-raid.apl.json",
@@ -6553,10 +6553,10 @@
    "fail": [
     "assassination-mutilate-raid"
    ],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "subtlety-raid": {
-   "fingerprint": "9c8bda1b6632f294",
+   "fingerprint": "3a176410ab61a39d",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/rogue/subtlety-raid-official-vanish-guard.apl.json",
@@ -6939,10 +6939,10 @@
    "fail": [
     "subtlety-hemo-raid"
    ],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "combat-swords-raid": {
-   "fingerprint": "9840ddaf4d775bbb",
+   "fingerprint": "d8b5b229ea1c5f2f",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/rogue/upstream/combat-configurable.apl.json",
@@ -7100,8 +7100,8 @@
       "Shank": 18.24,
       "Blade Flurry": 2,
       "Cold Blood": 1.0,
-      "Garrote": 1,
-      "Vanish": 1
+      "Vanish": 1,
+      "Garrote": 1
      },
      "procs_and_triggered": {
       "11354": 39.93,
@@ -7119,8 +7119,8 @@
       "11300": 8.47,
       "13877": 2.0,
       "14177": 1.0,
-      "11290": 1.0,
-      "1857": 1.0
+      "1857": 1.0,
+      "11290": 1.0
      },
      "cooldown_bound": [
       {
@@ -7256,12 +7256,12 @@
    "rotation_fail": [],
    "simulator_rotation": "default.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   }
  },
  "priest": {
   "shadow-dps": {
-   "fingerprint": "cad2dddebb32d5fa",
+   "fingerprint": "6fe2454d942d9478",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/priest/upstream/shadow-testing.apl.json",
@@ -7298,8 +7298,8 @@
       "Shadow Word: Death": 8.98,
       "Shadow Word: Pain": 8.37,
       "Devouring Plague": 7.57,
-      "Shadowform": 1,
-      "Shadowguard": 1
+      "Shadowguard": 1,
+      "Shadowform": 1
      },
      "procs_and_triggered": {},
      "pet_casts": {},
@@ -7309,8 +7309,8 @@
       "1309636": 8.98,
       "10894": 8.37,
       "19280": 7.57,
-      "15473": 1.0,
-      "19312": 1.0
+      "19312": 1.0,
+      "15473": 1.0
      },
      "cooldown_bound": [
       {
@@ -7435,10 +7435,10 @@
    "rotation_fail": [],
    "simulator_rotation": "the entry's raid rotation is the simulator's own (shadow-testing.apl.json)",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "smite-dps": {
-   "fingerprint": "96bf17ef9be61346",
+   "fingerprint": "352d6bb316715b3a",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/priest/smite-dps-raid.apl.json",
@@ -7476,8 +7476,8 @@
       "Shadow Word: Death": 9.09,
       "Holy Fire": 6.74,
       "Power Infusion": 1.45,
-      "Inner Focus": 1.37,
-      "Devouring Plague": 1.37
+      "Devouring Plague": 1.37,
+      "Inner Focus": 1.37
      },
      "procs_and_triggered": {},
      "pet_casts": {},
@@ -7490,8 +7490,8 @@
       "15261": 6.74,
       "10933": 2.25,
       "10060": 1.45,
-      "14751": 1.37,
-      "19280": 1.37
+      "19280": 1.37,
+      "14751": 1.37
      },
      "cooldown_bound": [
       {
@@ -7519,20 +7519,20 @@
        "at_most": 2
       },
       {
-       "spell": "Inner Focus",
-       "id": 14751,
-       "casts": 1.37,
-       "cooldown": 180.0,
-       "effective": 180.0,
-       "at_most": 2
-      },
-      {
        "spell": "Devouring Plague",
        "id": 19280,
        "casts": 1.37,
        "cooldown": 24.0,
        "effective": 24.0,
        "at_most": 8
+      },
+      {
+       "spell": "Inner Focus",
+       "id": 14751,
+       "casts": 1.37,
+       "cooldown": 180.0,
+       "effective": 180.0,
+       "at_most": 2
       }
      ],
      "explain": []
@@ -7628,12 +7628,12 @@
    "rotation_fail": [],
    "simulator_rotation": "no yardstick: the official rotation was withdrawn upstream (smite-testing.apl.json: upstream's smite_testing.build.json, removed 2026-11-26 (572038df4); lines 5-7 hidden)",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   }
  },
  "shaman": {
   "elemental-dps": {
-   "fingerprint": "181854b7f3012ddc",
+   "fingerprint": "9142e17a36ddbcd3",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/shaman/elemental-dps-raid.apl.json",
@@ -7908,10 +7908,10 @@
    "rotation_fail": [],
    "simulator_rotation": "elemental-default.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "enhancement-dps": {
-   "fingerprint": "c52f6fab075892da",
+   "fingerprint": "d0d07a6b5ada115a",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/shaman/upstream/enhancement-default.apl.json",
@@ -7938,9 +7938,9 @@
       "Earth Shock": 14.53,
       "Lightning Bolt": 11.98,
       "Magma Totem": 10.36,
-      "Mana Spring Totem": 1,
       "Windfury Totem": 1,
-      "Strength of Earth Totem": 1
+      "Strength of Earth Totem": 1,
+      "Mana Spring Totem": 1
      },
      "procs_and_triggered": {
       "Fire Nova": 16.16,
@@ -7956,9 +7956,9 @@
       "15208": 11.98,
       "10587": 10.36,
       "425336": 1.48,
-      "10497": 1.0,
       "10614": 1.0,
-      "10442": 1.0
+      "10442": 1.0,
+      "10497": 1.0
      },
      "cooldown_bound": [
       {
@@ -8030,9 +8030,9 @@
       "Stormstrike": 21.84,
       "Lightning Bolt": 12.08,
       "Magma Totem": 10.14,
+      "Windfury Totem": 1,
       "Mana Spring Totem": 1,
-      "Strength of Earth Totem": 1,
-      "Windfury Totem": 1
+      "Strength of Earth Totem": 1
      },
      "procs_and_triggered": {
       "Fire Nova": 15.98,
@@ -8048,9 +8048,9 @@
       "10587": 10.14,
       "10448": 8.36,
       "425336": 1.48,
+      "10614": 1.0,
       "10497": 1.0,
-      "10442": 1.0,
-      "10614": 1.0
+      "10442": 1.0
      },
      "cooldown_bound": [
       {
@@ -8124,8 +8124,8 @@
       "Earth Shock": 20.58,
       "Lightning Bolt": 12.13,
       "Magma Totem": 5.1,
-      "Windfury Totem": 1,
       "Mana Spring Totem": 1,
+      "Windfury Totem": 1,
       "Strength of Earth Totem": 1
      },
      "procs_and_triggered": {
@@ -8142,8 +8142,8 @@
       "10448": 7.87,
       "10587": 5.1,
       "425336": 1.48,
-      "10614": 1.0,
       "10497": 1.0,
+      "10614": 1.0,
       "10442": 1.0
      },
      "cooldown_bound": [
@@ -8220,9 +8220,9 @@
       "Stormstrike": 21.44,
       "Lightning Bolt": 12.37,
       "Magma Totem": 5.09,
-      "Mana Spring Totem": 1,
       "Strength of Earth Totem": 1,
-      "Windfury Totem": 1
+      "Windfury Totem": 1,
+      "Mana Spring Totem": 1
      },
      "procs_and_triggered": {
       "Fire Nova": 24.98,
@@ -8236,9 +8236,9 @@
       "15208": 12.37,
       "10448": 8.36,
       "10587": 5.09,
-      "10497": 1.0,
       "10442": 1.0,
-      "10614": 1.0
+      "10614": 1.0,
+      "10497": 1.0
      },
      "cooldown_bound": [
       {
@@ -8306,9 +8306,9 @@
       "Stormstrike": 21.68,
       "Lightning Bolt": 12.19,
       "Magma Totem": 5.1,
+      "Mana Spring Totem": 1,
       "Strength of Earth Totem": 1,
-      "Windfury Totem": 1,
-      "Mana Spring Totem": 1
+      "Windfury Totem": 1
      },
      "procs_and_triggered": {
       "Fire Nova": 25.14,
@@ -8324,9 +8324,9 @@
       "10448": 8.34,
       "10587": 5.1,
       "425336": 1.48,
+      "10497": 1.0,
       "10442": 1.0,
-      "10614": 1.0,
-      "10497": 1.0
+      "10614": 1.0
      },
      "cooldown_bound": [
       {
@@ -8384,12 +8384,12 @@
    "rotation_fail": [],
    "simulator_rotation": "the entry's raid rotation is the simulator's own (enhancement-default.apl.json)",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   }
  },
  "druid": {
   "balance-dps": {
-   "fingerprint": "804c48837b7591ce",
+   "fingerprint": "c1b7fdc7bad7ad3c",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/druid/upstream/balance-default.apl.json",
@@ -8569,10 +8569,10 @@
    "fail": [
     "balance-moonkin-raid"
    ],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "feral-cat-dps": {
-   "fingerprint": "7f605dab69eaddae",
+   "fingerprint": "46ff1ee8e8ac86b4",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/druid/upstream/adaptive.apl.json",
@@ -8609,8 +8609,8 @@
       "Rake": 18.13,
       "Rip": 12.68,
       "Prowl": 1,
-      "Dash": 1,
       "Ravage": 1,
+      "Dash": 1,
       "Ferocious Bite": 0.81
      },
      "procs_and_triggered": {},
@@ -8620,8 +8620,8 @@
       "9904": 18.13,
       "9896": 12.68,
       "9913": 1.0,
-      "9821": 1.0,
       "9867": 1.0,
+      "9821": 1.0,
       "22829": 0.81
      },
      "cooldown_bound": [
@@ -8673,8 +8673,8 @@
       "Shred": 30.36,
       "Rake": 17.69,
       "Rip": 12.54,
-      "Ravage": 1,
       "Prowl": 1,
+      "Ravage": 1,
       "Dash": 1,
       "Ferocious Bite": 0.77
      },
@@ -8684,8 +8684,8 @@
       "9830": 30.36,
       "9904": 17.69,
       "9896": 12.54,
-      "9867": 1.0,
       "9913": 1.0,
+      "9867": 1.0,
       "9821": 1.0,
       "22829": 0.77
      },
@@ -8816,8 +8816,8 @@
       "Rip": 12.03,
       "Ferocious Bite": 6.57,
       "Dash": 1,
-      "Prowl": 1,
-      "Ravage": 1
+      "Ravage": 1,
+      "Prowl": 1
      },
      "procs_and_triggered": {},
      "pet_casts": {},
@@ -8828,8 +8828,8 @@
       "9896": 12.03,
       "22829": 6.57,
       "9821": 1.0,
-      "9913": 1.0,
-      "9867": 1.0
+      "9867": 1.0,
+      "9913": 1.0
      },
      "cooldown_bound": [
       {
@@ -8863,10 +8863,10 @@
    "rotation_fail": [],
    "simulator_rotation": "the entry's raid rotation is the simulator's own (adaptive.apl.json)",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "feral-bear-tank": {
-   "fingerprint": "c0be89092e4e958b",
+   "fingerprint": "3f063f6276baab96",
    "fights": 3000,
    "setting": "entry",
    "rotation": "_reference/data/raidsim/apls/druid/feral-bear-tank-raid.apl.json",
@@ -8897,20 +8897,20 @@
      "simulator_rotation": {
       "DPS": [
        258.39,
-       356.75,
+       356.45,
        "feralbear-adaptive.apl.json"
       ],
       "threat": [
        758.31,
-       1095.71,
+       1094.54,
        "feralbear-adaptive.apl.json"
       ]
      },
      "casts": {
       "Enrage": 3.83,
       "Barkskin": 3.09,
-      "Dire Bear Form": 1,
-      "Frenzied Regeneration": 1
+      "Frenzied Regeneration": 1,
+      "Dire Bear Form": 1
      },
      "procs_and_triggered": {
       "Maul": 72.2,
@@ -8922,8 +8922,8 @@
       "11374": 11.56,
       "5229": 3.83,
       "22812": 3.09,
-      "9634": 1.0,
-      "22842": 1.0
+      "22842": 1.0,
+      "9634": 1.0
      },
      "cooldown_bound": [
       {
@@ -8979,12 +8979,12 @@
      "simulator_rotation": {
       "DPS": [
        368.46,
-       445.79,
+       445.24,
        "feralbear-adaptive.apl.json"
       ],
       "threat": [
        1209.8,
-       1478.67,
+       1476.32,
        "feralbear-adaptive.apl.json"
       ]
      },
@@ -9067,12 +9067,12 @@
      "simulator_rotation": {
       "DPS": [
        264.35,
-       368.31,
+       368.65,
        "feralbear-adaptive.apl.json"
       ],
       "threat": [
        773.78,
-       1129.46,
+       1130.06,
        "feralbear-adaptive.apl.json"
       ]
      },
@@ -9148,12 +9148,12 @@
      "simulator_rotation": {
       "DPS": [
        675.5,
-       665.12,
+       665.43,
        "feralbear-adaptive.apl.json"
       ],
       "threat": [
        2244.58,
-       2205.39,
+       2205.8,
        "feralbear-adaptive.apl.json"
       ]
      },
@@ -9218,12 +9218,12 @@
    "rotation_fail": [],
    "simulator_rotation": "feralbear-adaptive.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   }
  },
  "warrior": {
   "arms-2h-raid": {
-   "fingerprint": "c49c2d5250da6521",
+   "fingerprint": "ed4be3c126457977",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/warrior/arms-2h-raid-raid.apl.json",
@@ -9491,8 +9491,8 @@
       "Execute": 13.03,
       "Reckless Swings": 2.52,
       "Bloodrage": 2.1,
-      "Recklessness": 1,
-      "Death Wish": 1
+      "Death Wish": 1,
+      "Recklessness": 1
      },
      "procs_and_triggered": {
       "Deep Wound": 74.71,
@@ -9508,8 +9508,8 @@
       "11567": 5.48,
       "1329555": 2.52,
       "2687": 2.1,
-      "1719": 1.0,
-      "12328": 1.0
+      "12328": 1.0,
+      "1719": 1.0
      },
      "cooldown_bound": [
       {
@@ -9548,20 +9548,20 @@
        "at_most": 4
       },
       {
-       "spell": "Recklessness",
-       "id": 1719,
-       "casts": 1.0,
-       "cooldown": 1800.0,
-       "effective": 1800.0,
-       "at_most": 1
-      },
-      {
        "spell": "Death Wish",
        "id": 12328,
        "casts": 1.0,
        "cooldown": 180.0,
        "effective": 180.0,
        "at_most": 2
+      },
+      {
+       "spell": "Recklessness",
+       "id": 1719,
+       "casts": 1.0,
+       "cooldown": 1800.0,
+       "effective": 1800.0,
+       "at_most": 1
       }
      ],
      "explain": []
@@ -9570,10 +9570,10 @@
    "rotation_fail": [],
    "simulator_rotation": "arms.apl.json, fury.apl.json, fury_2h.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "fury-dw-raid": {
-   "fingerprint": "e6df4c37e20eb819",
+   "fingerprint": "e9a0e92e1a909083",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/warrior/fury-dw-raid-raid.apl.json",
@@ -9620,8 +9620,8 @@
       "Execute": 17.82,
       "Berserker Rage": 4.17,
       "Bloodrage": 3.02,
-      "Death Wish": 1,
-      "Recklessness": 1
+      "Recklessness": 1,
+      "Death Wish": 1
      },
      "procs_and_triggered": {
       "Deep Wound": 126.87,
@@ -9637,8 +9637,8 @@
       "20662": 17.82,
       "18499": 4.17,
       "2687": 3.02,
-      "12328": 1.0,
-      "1719": 1.0
+      "1719": 1.0,
+      "12328": 1.0
      },
      "cooldown_bound": [
       {
@@ -9677,20 +9677,20 @@
        "at_most": 4
       },
       {
-       "spell": "Death Wish",
-       "id": 12328,
-       "casts": 1.0,
-       "cooldown": 180.0,
-       "effective": 180.0,
-       "at_most": 2
-      },
-      {
        "spell": "Recklessness",
        "id": 1719,
        "casts": 1.0,
        "cooldown": 1800.0,
        "effective": 1800.0,
        "at_most": 1
+      },
+      {
+       "spell": "Death Wish",
+       "id": 12328,
+       "casts": 1.0,
+       "cooldown": 180.0,
+       "effective": 180.0,
+       "at_most": 2
       }
      ],
      "explain": []
@@ -9939,10 +9939,10 @@
    "rotation_fail": [],
    "simulator_rotation": "fury.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "prot-tank": {
-   "fingerprint": "83ccb080fd44fb12",
+   "fingerprint": "fac68fec02a074a7",
    "fights": 3000,
    "setting": "entry",
    "rotation": "_reference/data/raidsim/apls/warrior/prot-tank-raid.apl.json",
@@ -10250,10 +10250,10 @@
    "rotation_fail": [],
    "simulator_rotation": "default.apl.json",
    "fail": [],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   "arms-battle-raid": {
-   "fingerprint": "391697114ebde03f",
+   "fingerprint": "bc5287483d721d38",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/warrior/arms-battle-raid-raid.apl.json",
@@ -10592,7 +10592,7 @@
    "fail": [
     "arms-community-parse"
    ],
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   }
  }
 }

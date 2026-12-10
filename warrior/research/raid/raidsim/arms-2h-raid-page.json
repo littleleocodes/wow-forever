@@ -1,16 +1,16 @@
 {
  "class": "warrior",
  "entry": "arms-2h-raid",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "setting": "each build in its spec's prebis list's main set",
  "target": "Beast",
  "duration_variation": 15,
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "9d41fb062c",
+  "commit": "14ebe87351",
   "racials": "off",
   "pet_normalize": true,
-  "patch_hash": "29cb44097a98eb2f",
+  "patch_hash": "bdcd11eda007e485",
   "simulator": "wowsims/forever",
   "client": null,
   "iterations": 10000,
@@ -31,29 +31,29 @@
     "seed2": 947.9004137592219
    },
    "raid_spell_casts": {
-    "2687": 2.1228,
-    "7373": 56.3372,
     "20662": 13.064,
-    "12328": 1.0,
-    "23894": 27.0817,
-    "1719": 1.0,
-    "412609": 74.726,
     "11567": 5.0337,
-    "1680": 17.5697
+    "1719": 1.0,
+    "7373": 56.3372,
+    "412609": 74.726,
+    "12328": 1.0,
+    "1680": 17.5697,
+    "2687": 2.1228,
+    "23894": 27.0817
    },
    "raid_casts": {
-    "Bloodrage": 2.1228,
-    "Mighty Rage Potion": 2.0,
-    "Hamstring": 56.3372,
-    "Execute": 13.064,
-    "Death Wish": 1.0,
-    "Bloodthirst": 27.0817,
-    "Recklessness": 1.0,
     "Auto Attack": 61.4842,
-    "Deep Wound": 74.726,
+    "Execute": 13.064,
     "Heroic Strike": 5.0337,
     "OtherActionRageGain": 113.734,
-    "Whirlwind": 17.5697
+    "Recklessness": 1.0,
+    "Mighty Rage Potion": 2.0,
+    "Hamstring": 56.3372,
+    "Deep Wound": 74.726,
+    "Death Wish": 1.0,
+    "Whirlwind": 17.5697,
+    "Bloodrage": 2.1228,
+    "Bloodthirst": 27.0817
    },
    "raid_shares": {
     "Auto Attack": 0.2638,
@@ -68,7 +68,7 @@
     "spell 23687": 0.0198,
     "Dragonbreath Chili": 0.0028
    },
-   "raid_fp": "cb7c63e07f083597",
+   "raid_fp": "9e8b5e03ad8b56a4",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-two-hander-prebis.gear.json",
     "sha": "f0f4b48ca979da47",
@@ -87,29 +87,29 @@
     "seed2": 960.5285400519822
    },
    "raid_spell_casts": {
+    "2687": 2.1228,
     "412609": 74.726,
-    "12328": 1.0,
-    "23894": 27.0817,
-    "1719": 1.0,
-    "11567": 5.0337,
-    "20662": 13.064,
     "7373": 56.3372,
+    "12328": 1.0,
+    "1719": 1.0,
+    "23894": 27.0817,
+    "11567": 5.0337,
     "1680": 17.5697,
-    "2687": 2.1228
+    "20662": 13.064
    },
    "raid_casts": {
+    "Bloodrage": 2.1228,
+    "Auto Attack": 61.4842,
     "OtherActionRageGain": 113.734,
     "Deep Wound": 74.726,
-    "Death Wish": 1.0,
-    "Bloodthirst": 27.0817,
-    "Mighty Rage Potion": 2.0,
-    "Recklessness": 1.0,
-    "Heroic Strike": 5.0337,
-    "Execute": 13.064,
-    "Auto Attack": 61.4842,
     "Hamstring": 56.3372,
+    "Death Wish": 1.0,
+    "Recklessness": 1.0,
+    "Bloodthirst": 27.0817,
+    "Heroic Strike": 5.0337,
     "Whirlwind": 17.5697,
-    "Bloodrage": 2.1228
+    "Mighty Rage Potion": 2.0,
+    "Execute": 13.064
    },
    "raid_shares": {
     "Auto Attack": 0.2604,
@@ -124,7 +124,7 @@
     "spell 23687": 0.0195,
     "Dragonbreath Chili": 0.0028
    },
-   "raid_fp": "4ab2a0e36900a3ba",
+   "raid_fp": "eb29e9f2ad92e76b",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-two-hander-prebis.gear.json",
     "sha": "f0f4b48ca979da47",
@@ -143,31 +143,31 @@
     "seed2": 970.7830991231667
    },
    "raid_spell_casts": {
-    "20662": 13.0374,
-    "2687": 2.0887,
-    "11567": 5.5044,
-    "412609": 74.7191,
-    "1719": 1.0,
-    "7373": 55.9551,
     "1329555": 2.5156,
-    "12328": 1.0,
+    "7373": 55.9551,
+    "2687": 2.0887,
     "23894": 27.4341,
-    "1680": 17.9303
+    "1719": 1.0,
+    "11567": 5.5044,
+    "20662": 13.0374,
+    "1680": 17.9303,
+    "12328": 1.0,
+    "412609": 74.7191
    },
    "raid_casts": {
+    "Reckless Swings": 2.5156,
+    "OtherActionRageGain": 121.6207,
+    "Hamstring": 55.9551,
+    "Bloodrage": 2.0887,
+    "Mighty Rage Potion": 2.0,
+    "Bloodthirst": 27.4341,
+    "Recklessness": 1.0,
+    "Heroic Strike": 5.5044,
     "Execute": 13.0374,
     "Auto Attack": 61.0187,
-    "Bloodrage": 2.0887,
-    "Heroic Strike": 5.5044,
-    "Deep Wound": 74.7191,
-    "Recklessness": 1.0,
-    "Hamstring": 55.9551,
-    "Mighty Rage Potion": 2.0,
-    "OtherActionRageGain": 121.6207,
-    "Reckless Swings": 2.5156,
+    "Whirlwind": 17.9303,
     "Death Wish": 1.0,
-    "Bloodthirst": 27.4341,
-    "Whirlwind": 17.9303
+    "Deep Wound": 74.7191
    },
    "raid_shares": {
     "Auto Attack": 0.2562,
@@ -182,7 +182,7 @@
     "spell 23687": 0.0194,
     "Dragonbreath Chili": 0.0028
    },
-   "raid_fp": "c23b8eb24ccf9dda",
+   "raid_fp": "e2c82c47c5ba9771",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-two-hander-prebis.gear.json",
     "sha": "f0f4b48ca979da47",
@@ -201,31 +201,31 @@
     "seed2": 921.5279109624125
    },
    "raid_spell_casts": {
-    "12328": 1.0,
     "1680": 17.9304,
-    "7373": 55.9551,
-    "2687": 2.0886,
-    "23894": 27.4331,
     "1329555": 2.516,
+    "2687": 2.0886,
     "11567": 5.5041,
+    "7373": 55.9551,
     "20662": 13.0381,
+    "1719": 1.0,
     "412609": 74.7129,
-    "1719": 1.0
+    "12328": 1.0,
+    "23894": 27.4331
    },
    "raid_casts": {
-    "Death Wish": 1.0,
     "Whirlwind": 17.9304,
-    "Auto Attack": 61.0191,
-    "Hamstring": 55.9551,
-    "Bloodrage": 2.0886,
-    "OtherActionRageGain": 121.6258,
-    "Bloodthirst": 27.4331,
     "Reckless Swings": 2.516,
-    "Heroic Strike": 5.5041,
-    "Execute": 13.0381,
-    "Deep Wound": 74.7129,
     "Mighty Rage Potion": 2.0,
-    "Recklessness": 1.0
+    "Bloodrage": 2.0886,
+    "Heroic Strike": 5.5041,
+    "Hamstring": 55.9551,
+    "Execute": 13.0381,
+    "Auto Attack": 61.0191,
+    "OtherActionRageGain": 121.6258,
+    "Recklessness": 1.0,
+    "Deep Wound": 74.7129,
+    "Death Wish": 1.0,
+    "Bloodthirst": 27.4331
    },
    "raid_shares": {
     "Auto Attack": 0.2548,
@@ -240,7 +240,7 @@
     "Hamstring": 0.0198,
     "Dragonbreath Chili": 0.0029
    },
-   "raid_fp": "a1d1deefbc6fef68",
+   "raid_fp": "650db43a80741313",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-two-hander-prebis.gear.json",
     "sha": "f0f4b48ca979da47",
@@ -259,31 +259,31 @@
     "seed2": 921.5279109624125
    },
    "raid_spell_casts": {
-    "412609": 74.7129,
-    "2687": 2.0886,
-    "7373": 55.9551,
-    "20662": 13.0381,
     "23894": 27.4331,
+    "2687": 2.0886,
+    "20662": 13.0381,
+    "1329555": 2.516,
+    "11567": 5.5041,
+    "7373": 55.9551,
+    "412609": 74.7129,
     "12328": 1.0,
     "1719": 1.0,
-    "11567": 5.5041,
-    "1329555": 2.516,
     "1680": 17.9304
    },
    "raid_casts": {
-    "Deep Wound": 74.7129,
-    "Bloodrage": 2.0886,
-    "Hamstring": 55.9551,
-    "Execute": 13.0381,
-    "Bloodthirst": 27.4331,
     "Auto Attack": 61.0191,
-    "OtherActionRageGain": 121.6258,
-    "Death Wish": 1.0,
-    "Mighty Rage Potion": 2.0,
-    "Recklessness": 1.0,
-    "Heroic Strike": 5.5041,
+    "Bloodthirst": 27.4331,
+    "Bloodrage": 2.0886,
+    "Execute": 13.0381,
     "Reckless Swings": 2.516,
-    "Whirlwind": 17.9304
+    "Heroic Strike": 5.5041,
+    "Hamstring": 55.9551,
+    "Deep Wound": 74.7129,
+    "Death Wish": 1.0,
+    "Recklessness": 1.0,
+    "OtherActionRageGain": 121.6258,
+    "Whirlwind": 17.9304,
+    "Mighty Rage Potion": 2.0
    },
    "raid_shares": {
     "Auto Attack": 0.2548,
@@ -298,7 +298,7 @@
     "Hamstring": 0.0198,
     "Dragonbreath Chili": 0.0029
    },
-   "raid_fp": "6f98068c62d7bab3",
+   "raid_fp": "b88c058d1f56295d",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-two-hander-prebis.gear.json",
     "sha": "f0f4b48ca979da47",
@@ -317,25 +317,25 @@
     "seed2": 841.696395411183
    },
    "raid_spell_casts": {
-    "1719": 1.0,
     "1680": 16.5616,
-    "7373": 59.7383,
+    "412609": 74.9468,
     "21553": 21.2825,
+    "1719": 1.0,
+    "7373": 59.7383,
     "2687": 2.1057,
-    "20662": 15.2683,
-    "412609": 74.9468
+    "20662": 15.2683
    },
    "raid_casts": {
-    "Recklessness": 1.0,
     "Whirlwind": 16.5616,
-    "OtherActionRageGain": 102.569,
-    "Auto Attack": 60.51650000000001,
-    "Hamstring": 59.7383,
+    "Deep Wound": 74.9468,
     "Mortal Strike": 21.2825,
+    "Recklessness": 1.0,
+    "Hamstring": 59.7383,
     "Bloodrage": 2.1057,
     "Execute": 15.2683,
-    "Mighty Rage Potion": 2.0,
-    "Deep Wound": 74.9468
+    "Auto Attack": 60.51650000000001,
+    "OtherActionRageGain": 102.569,
+    "Mighty Rage Potion": 2.0
    },
    "raid_shares": {
     "Auto Attack": 0.2904,
@@ -349,7 +349,7 @@
     "spell 23687": 0.0215,
     "Dragonbreath Chili": 0.0031
    },
-   "raid_fp": "4a27ba12c0888433",
+   "raid_fp": "0911fe34b658c242",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis.gear.json",
     "sha": "70a799d8be9a0821",
@@ -368,31 +368,31 @@
     "seed2": 970.7830991231667
    },
    "raid_spell_casts": {
-    "7373": 55.9551,
-    "412609": 74.7191,
+    "12328": 1.0,
+    "1329555": 2.5156,
     "23894": 27.4341,
     "20662": 13.0374,
-    "1680": 17.9303,
-    "1329555": 2.5156,
-    "12328": 1.0,
     "1719": 1.0,
+    "11567": 5.5044,
     "2687": 2.0887,
-    "11567": 5.5044
+    "7373": 55.9551,
+    "1680": 17.9303,
+    "412609": 74.7191
    },
    "raid_casts": {
-    "Hamstring": 55.9551,
-    "Auto Attack": 61.0187,
-    "Deep Wound": 74.7191,
+    "OtherActionRageGain": 121.6207,
+    "Death Wish": 1.0,
+    "Reckless Swings": 2.5156,
     "Bloodthirst": 27.4341,
     "Execute": 13.0374,
-    "Whirlwind": 17.9303,
-    "OtherActionRageGain": 121.6207,
-    "Reckless Swings": 2.5156,
-    "Death Wish": 1.0,
-    "Mighty Rage Potion": 2.0,
     "Recklessness": 1.0,
+    "Heroic Strike": 5.5044,
     "Bloodrage": 2.0887,
-    "Heroic Strike": 5.5044
+    "Hamstring": 55.9551,
+    "Auto Attack": 61.0187,
+    "Whirlwind": 17.9303,
+    "Deep Wound": 74.7191,
+    "Mighty Rage Potion": 2.0
    },
    "raid_shares": {
     "Auto Attack": 0.2562,
@@ -407,7 +407,7 @@
     "spell 23687": 0.0194,
     "Dragonbreath Chili": 0.0028
    },
-   "raid_fp": "25cbfe8fcc0f8e68",
+   "raid_fp": "0c58e8f58a53caba",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-two-hander-prebis.gear.json",
     "sha": "f0f4b48ca979da47",

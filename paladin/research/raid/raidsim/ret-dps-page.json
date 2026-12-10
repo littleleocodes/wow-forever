@@ -1,16 +1,16 @@
 {
  "class": "paladin",
  "entry": "ret-dps",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "setting": "each build in its spec's prebis list's main set",
  "target": "Beast",
  "duration_variation": 15,
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "9d41fb062c",
+  "commit": "14ebe87351",
   "racials": "off",
   "pet_normalize": true,
-  "patch_hash": "29cb44097a98eb2f",
+  "patch_hash": "bdcd11eda007e485",
   "simulator": "wowsims/forever",
   "client": null,
   "iterations": 10000,
@@ -31,32 +31,32 @@
     "seed2": 706.5976652179602
    },
    "raid_spell_casts": {
-    "10301": 1.0,
-    "20968": 21.7147,
-    "10333": 17.4682,
-    "20920": 6.4897,
-    "20924": 21.9812,
     "24239": 5.1404,
-    "20216": 2.0,
+    "20968": 21.7147,
     "20308": 1.0,
-    "20303": 1.0
+    "20924": 21.9812,
+    "20303": 1.0,
+    "20216": 2.0,
+    "20920": 6.4897,
+    "10333": 17.4682,
+    "10301": 1.0
    },
    "raid_casts": {
-    "Auto Attack": 89.4717,
-    "Retribution Aura": 1.0,
-    "Judgement of Command": 21.7147,
-    "item 250937": 2.0,
-    "Holy Strike": 17.4682,
-    "Seal of Command": 6.4897,
-    "Consecration": 21.9812,
     "Hammer of Wrath": 5.1404,
-    "OtherActionManaGain": 84.5241,
-    "Divine Favor": 2.0,
-    "OtherActionMove": 2.0,
-    "Seal of the Crusader": 1.0,
-    "Demonic Rune": 0.0069,
+    "Auto Attack": 89.4717,
     "item 13965": 1.0,
-    "Judgement of the Crusader": 1.0
+    "Judgement of Command": 21.7147,
+    "Demonic Rune": 0.0069,
+    "Seal of the Crusader": 1.0,
+    "Consecration": 21.9812,
+    "Judgement of the Crusader": 1.0,
+    "OtherActionMove": 2.0,
+    "Divine Favor": 2.0,
+    "OtherActionManaGain": 84.5241,
+    "item 250937": 2.0,
+    "Seal of Command": 6.4897,
+    "Holy Strike": 17.4682,
+    "Retribution Aura": 1.0
    },
    "raid_shares": {
     "Auto Attack": 0.2321,
@@ -71,7 +71,7 @@
     "spell 1325508": 0.0146,
     "Demonic Rune": 0.0
    },
-   "raid_fp": "491a34de4179226c",
+   "raid_fp": "aba0f37cf09b6141",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-prebis.gear.json",
     "sha": "dc4a95bdf9e896f8",
@@ -90,29 +90,29 @@
     "seed2": 777.6105689949862
    },
    "raid_spell_casts": {
-    "24239": 3.443,
-    "20924": 20.8093,
-    "20303": 1.0,
-    "20920": 6.5599,
-    "10333": 17.5248,
-    "20968": 21.6255,
     "20308": 1.0,
-    "10301": 1.0
+    "20303": 1.0,
+    "10301": 1.0,
+    "20920": 6.5599,
+    "24239": 3.443,
+    "10333": 17.5248,
+    "20924": 20.8093,
+    "20968": 21.6255
    },
    "raid_casts": {
-    "Hammer of Wrath": 3.443,
-    "Consecration": 20.8093,
-    "OtherActionMove": 2.0,
-    "item 250937": 2.0,
-    "Judgement of the Crusader": 1.0,
-    "Auto Attack": 49.2556,
-    "OtherActionManaGain": 74.8239,
-    "Seal of Command": 6.5599,
-    "Demonic Rune": 1.5567,
-    "Holy Strike": 17.5248,
-    "Judgement of Command": 21.6255,
     "Seal of the Crusader": 1.0,
-    "Retribution Aura": 1.0
+    "Demonic Rune": 1.5567,
+    "Judgement of the Crusader": 1.0,
+    "Retribution Aura": 1.0,
+    "item 250937": 2.0,
+    "Seal of Command": 6.5599,
+    "OtherActionManaGain": 74.8239,
+    "Hammer of Wrath": 3.443,
+    "Holy Strike": 17.5248,
+    "Auto Attack": 49.2556,
+    "OtherActionMove": 2.0,
+    "Consecration": 20.8093,
+    "Judgement of Command": 21.6255
    },
    "raid_shares": {
     "Auto Attack": 0.2638,
@@ -129,7 +129,7 @@
     "Demonic Rune": 0.0089,
     "spell 1299739": 0.0043
    },
-   "raid_fp": "3c33516d64773a7b",
+   "raid_fp": "396578eb0c6922fa",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-prebis.gear.json",
     "sha": "befe54916fb1dfad",
@@ -148,30 +148,30 @@
     "seed2": 707.2003466413125
    },
    "raid_spell_casts": {
-    "20920": 6.4897,
-    "10333": 17.4682,
-    "20303": 1.0,
-    "24239": 5.1404,
-    "10301": 1.0,
-    "20924": 21.9812,
+    "20968": 21.7147,
     "20308": 1.0,
-    "20968": 21.7147
+    "10301": 1.0,
+    "10333": 17.4682,
+    "24239": 5.1404,
+    "20920": 6.4897,
+    "20924": 21.9812,
+    "20303": 1.0
    },
    "raid_casts": {
+    "item 13965": 1.0,
+    "Judgement of Command": 21.7147,
+    "Seal of the Crusader": 1.0,
+    "Retribution Aura": 1.0,
+    "OtherActionManaGain": 83.6223,
     "OtherActionMove": 2.0,
-    "Seal of Command": 6.4897,
     "Holy Strike": 17.4682,
-    "Auto Attack": 89.4717,
-    "Demonic Rune": 0.0067,
-    "Judgement of the Crusader": 1.0,
     "Hammer of Wrath": 5.1404,
     "item 250937": 2.0,
-    "item 13965": 1.0,
-    "OtherActionManaGain": 83.6223,
-    "Retribution Aura": 1.0,
+    "Demonic Rune": 0.0067,
+    "Auto Attack": 89.4717,
+    "Seal of Command": 6.4897,
     "Consecration": 21.9812,
-    "Seal of the Crusader": 1.0,
-    "Judgement of Command": 21.7147
+    "Judgement of the Crusader": 1.0
    },
    "raid_shares": {
     "Auto Attack": 0.2319,
@@ -186,7 +186,7 @@
     "spell 1325508": 0.0146,
     "Demonic Rune": 0.0
    },
-   "raid_fp": "59ed0d3cc86ae501",
+   "raid_fp": "f2b9d7af5a9637d4",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-prebis.gear.json",
     "sha": "dc4a95bdf9e896f8",
@@ -205,29 +205,29 @@
     "seed2": 779.9231701730733
    },
    "raid_spell_casts": {
-    "20303": 1.0,
-    "20924": 21.8377,
-    "24239": 4.2489,
+    "10333": 17.5545,
     "20308": 1.0,
     "20968": 21.7049,
-    "10333": 17.5545,
     "10301": 1.0,
-    "20920": 6.5807
+    "20924": 21.8377,
+    "20920": 6.5807,
+    "20303": 1.0,
+    "24239": 4.2489
    },
    "raid_casts": {
-    "Judgement of the Crusader": 1.0,
-    "Consecration": 21.8377,
-    "Hammer of Wrath": 4.2489,
-    "OtherActionMove": 2.0,
-    "Auto Attack": 49.1519,
     "item 250937": 2.0,
-    "Seal of the Crusader": 1.0,
-    "OtherActionManaGain": 76.8228,
-    "Judgement of Command": 21.7049,
     "Holy Strike": 17.5545,
-    "Demonic Rune": 1.1092,
+    "Auto Attack": 49.1519,
+    "Seal of the Crusader": 1.0,
+    "Judgement of Command": 21.7049,
     "Retribution Aura": 1.0,
-    "Seal of Command": 6.5807
+    "Consecration": 21.8377,
+    "Seal of Command": 6.5807,
+    "Demonic Rune": 1.1092,
+    "OtherActionMove": 2.0,
+    "Judgement of the Crusader": 1.0,
+    "Hammer of Wrath": 4.2489,
+    "OtherActionManaGain": 76.8228
    },
    "raid_shares": {
     "Auto Attack": 0.2505,
@@ -242,7 +242,7 @@
     "spell 27655": 0.0171,
     "Demonic Rune": 0.0062
    },
-   "raid_fp": "f9005292bd7fe6f3",
+   "raid_fp": "688390fa4cc7bf6e",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-prebis.gear.json",
     "sha": "5bf93bd294072712",
@@ -261,33 +261,33 @@
     "seed2": 928.0140815704547
    },
    "raid_spell_casts": {
-    "24239": 6.1619,
     "10301": 1.0,
+    "20924": 22.0152,
+    "20286": 5.635,
+    "20968": 16.1037,
+    "20308": 1.0,
     "10333": 17.1518,
     "20303": 1.0,
     "20920": 12.154,
     "20293": 11.4501,
-    "20308": 1.0,
-    "20924": 22.0152,
-    "20968": 16.1037,
-    "20286": 5.635
+    "24239": 6.1619
    },
    "raid_casts": {
-    "Hammer of Wrath": 6.1619,
-    "Demonic Rune": 1.0041,
+    "OtherActionManaGain": 81.449,
     "Retribution Aura": 1.0,
+    "Consecration": 22.0152,
+    "OtherActionMove": 2.0,
+    "Auto Attack": 49.8314,
+    "item 250937": 2.0,
+    "Judgement of Righteousness": 5.635,
+    "Judgement of Command": 16.1037,
+    "Seal of the Crusader": 1.0,
     "Holy Strike": 17.1518,
     "Judgement of the Crusader": 1.0,
     "Seal of Command": 12.154,
-    "Auto Attack": 49.8314,
     "Seal of Righteousness": 11.4501,
-    "Seal of the Crusader": 1.0,
-    "OtherActionManaGain": 81.449,
-    "OtherActionMove": 2.0,
-    "Consecration": 22.0152,
-    "item 250937": 2.0,
-    "Judgement of Command": 16.1037,
-    "Judgement of Righteousness": 5.635
+    "Demonic Rune": 1.0041,
+    "Hammer of Wrath": 6.1619
    },
    "raid_shares": {
     "Auto Attack": 0.2157,
@@ -304,7 +304,7 @@
     "spell 27655": 0.014,
     "Demonic Rune": 0.0047
    },
-   "raid_fp": "426c81ce2e5cfbdb",
+   "raid_fp": "c14996212b00d05e",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-prebis.gear.json",
     "sha": "5bf93bd294072712",
@@ -323,29 +323,29 @@
     "seed2": 800.8674931084292
    },
    "raid_spell_casts": {
-    "10301": 1.0,
     "10333": 17.5178,
-    "20920": 6.5803,
     "20924": 21.113,
+    "10301": 1.0,
     "24239": 3.6932,
+    "20308": 1.0,
     "20303": 1.0,
     "20968": 21.6244,
-    "20308": 1.0
+    "20920": 6.5803
    },
    "raid_casts": {
-    "Auto Attack": 49.4278,
-    "Retribution Aura": 1.0,
-    "Holy Strike": 17.5178,
-    "Seal of Command": 6.5803,
-    "Consecration": 21.113,
-    "Hammer of Wrath": 3.6932,
-    "OtherActionMove": 2.0,
     "OtherActionManaGain": 75.1015,
+    "Holy Strike": 17.5178,
+    "Consecration": 21.113,
+    "Auto Attack": 49.4278,
+    "OtherActionMove": 2.0,
+    "Retribution Aura": 1.0,
+    "Hammer of Wrath": 3.6932,
+    "Seal of the Crusader": 1.0,
     "Demonic Rune": 1.5674,
     "Judgement of the Crusader": 1.0,
     "Judgement of Command": 21.6244,
-    "item 250937": 2.0,
-    "Seal of the Crusader": 1.0
+    "Seal of Command": 6.5803,
+    "item 250937": 2.0
    },
    "raid_shares": {
     "Auto Attack": 0.2569,
@@ -362,7 +362,7 @@
     "Demonic Rune": 0.0087,
     "spell 1299739": 0.0042
    },
-   "raid_fp": "24ffb086cfdae3a5",
+   "raid_fp": "c43098771b726b41",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-prebis.gear.json",
     "sha": "befe54916fb1dfad",
@@ -381,33 +381,33 @@
     "seed2": 937.8113735663213
    },
    "raid_spell_casts": {
-    "20293": 11.5637,
-    "20286": 5.7738,
-    "20308": 1.0,
-    "20924": 22.0077,
-    "24239": 6.16,
     "10333": 17.1681,
+    "20920": 12.2552,
+    "24239": 6.16,
     "10301": 1.0,
     "20303": 1.0,
     "20968": 15.9678,
-    "20920": 12.2552
+    "20286": 5.7738,
+    "20924": 22.0077,
+    "20308": 1.0,
+    "20293": 11.5637
    },
    "raid_casts": {
-    "Seal of Righteousness": 11.5637,
-    "Demonic Rune": 0.9996,
-    "Judgement of Righteousness": 5.7738,
-    "Auto Attack": 49.8314,
-    "Seal of the Crusader": 1.0,
-    "Consecration": 22.0077,
-    "Hammer of Wrath": 6.16,
     "Holy Strike": 17.1681,
+    "Auto Attack": 49.8314,
+    "Seal of Command": 12.2552,
+    "Hammer of Wrath": 6.16,
+    "OtherActionMove": 2.0,
     "item 250937": 2.0,
     "Retribution Aura": 1.0,
     "Judgement of the Crusader": 1.0,
-    "OtherActionManaGain": 80.6583,
     "Judgement of Command": 15.9678,
-    "Seal of Command": 12.2552,
-    "OtherActionMove": 2.0
+    "Judgement of Righteousness": 5.7738,
+    "Demonic Rune": 0.9996,
+    "Consecration": 22.0077,
+    "OtherActionManaGain": 80.6583,
+    "Seal of the Crusader": 1.0,
+    "Seal of Righteousness": 11.5637
    },
    "raid_shares": {
     "Seal of Command": 0.2164,
@@ -424,7 +424,7 @@
     "spell 27655": 0.0142,
     "Demonic Rune": 0.0047
    },
-   "raid_fp": "581803b3af98e7be",
+   "raid_fp": "da28036c9b14b62e",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-prebis.gear.json",
     "sha": "5bf93bd294072712",
@@ -443,33 +443,33 @@
     "seed2": 941.5533129191825
    },
    "raid_spell_casts": {
-    "20920": 12.2515,
-    "20308": 1.0,
     "20286": 5.7803,
-    "20968": 15.9612,
     "20303": 1.0,
     "20293": 11.565,
-    "20924": 22.0092,
-    "10301": 1.0,
+    "10333": 17.1676,
     "24239": 6.157,
-    "10333": 17.1676
+    "20924": 22.0092,
+    "20920": 12.2515,
+    "20968": 15.9612,
+    "20308": 1.0,
+    "10301": 1.0
    },
    "raid_casts": {
-    "Demonic Rune": 1.0008,
-    "Seal of Command": 12.2515,
-    "Seal of the Crusader": 1.0,
     "Judgement of Righteousness": 5.7803,
-    "OtherActionManaGain": 81.9804,
-    "Judgement of Command": 15.9612,
-    "Judgement of the Crusader": 1.0,
     "Auto Attack": 49.8314,
-    "Seal of Righteousness": 11.565,
-    "Consecration": 22.0092,
-    "Retribution Aura": 1.0,
+    "Demonic Rune": 1.0008,
     "OtherActionMove": 2.0,
+    "Judgement of the Crusader": 1.0,
+    "OtherActionManaGain": 81.9804,
+    "Seal of Righteousness": 11.565,
+    "Holy Strike": 17.1676,
     "Hammer of Wrath": 6.157,
-    "item 250937": 2.0,
-    "Holy Strike": 17.1676
+    "Consecration": 22.0092,
+    "Seal of Command": 12.2515,
+    "Judgement of Command": 15.9612,
+    "Seal of the Crusader": 1.0,
+    "Retribution Aura": 1.0,
+    "item 250937": 2.0
    },
    "raid_shares": {
     "Seal of Command": 0.216,
@@ -486,7 +486,7 @@
     "spell 27655": 0.0145,
     "Demonic Rune": 0.0047
    },
-   "raid_fp": "bf280d9b33777af4",
+   "raid_fp": "e9e9409af83d3289",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-prebis.gear.json",
     "sha": "5bf93bd294072712",
@@ -505,31 +505,31 @@
     "seed2": 819.7772814836811
    },
    "raid_spell_casts": {
-    "20924": 21.9498,
     "20303": 1.0,
-    "20216": 2.0,
-    "10333": 17.4379,
-    "20920": 6.6106,
-    "20308": 1.0,
     "20968": 21.7416,
+    "20308": 1.0,
+    "24239": 6.2892,
+    "20216": 2.0,
+    "20920": 6.6106,
     "10301": 1.0,
-    "24239": 6.2892
+    "20924": 21.9498,
+    "10333": 17.4379
    },
    "raid_casts": {
-    "Auto Attack": 49.7855,
-    "Consecration": 21.9498,
+    "Demonic Rune": 0.2007,
     "Judgement of the Crusader": 1.0,
-    "OtherActionMove": 2.0,
-    "item 250937": 2.0,
-    "Divine Favor": 2.0,
-    "Holy Strike": 17.4379,
-    "Seal of Command": 6.6106,
-    "Seal of the Crusader": 1.0,
     "Judgement of Command": 21.7416,
+    "item 250937": 2.0,
+    "Seal of the Crusader": 1.0,
+    "Hammer of Wrath": 6.2892,
+    "OtherActionMove": 2.0,
+    "Divine Favor": 2.0,
+    "Seal of Command": 6.6106,
+    "Auto Attack": 49.7855,
     "Retribution Aura": 1.0,
     "OtherActionManaGain": 71.4681,
-    "Hammer of Wrath": 6.2892,
-    "Demonic Rune": 0.2007
+    "Consecration": 21.9498,
+    "Holy Strike": 17.4379
    },
    "raid_shares": {
     "Auto Attack": 0.2401,
@@ -544,7 +544,7 @@
     "spell 27655": 0.0157,
     "Demonic Rune": 0.0011
    },
-   "raid_fp": "5998ee59084c5a02",
+   "raid_fp": "71bbf2e442a62a7b",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-prebis.gear.json",
     "sha": "5bf93bd294072712",

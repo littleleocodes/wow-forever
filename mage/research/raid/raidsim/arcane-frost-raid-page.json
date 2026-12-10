@@ -1,16 +1,16 @@
 {
  "class": "mage",
  "entry": "arcane-frost-raid",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "setting": "each build in its spec's prebis list's main set",
  "target": "Beast",
  "duration_variation": 15,
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "9d41fb062c",
+  "commit": "14ebe87351",
   "racials": "off",
   "pet_normalize": true,
-  "patch_hash": "29cb44097a98eb2f",
+  "patch_hash": "bdcd11eda007e485",
   "simulator": "wowsims/forever",
   "client": null,
   "iterations": 10000,
@@ -31,29 +31,29 @@
     "seed2": 761.7346085356635
    },
    "raid_spell_casts": {
-    "10181": 25.4979,
-    "12051": 0.0338,
-    "10274": 13.6204,
-    "10199": 0.6476,
     "10212": 13.6204,
+    "10199": 0.6476,
+    "1326082": 14.0549,
     "1239700": 24.7222,
-    "1326082": 14.0549
+    "10274": 13.6204,
+    "12051": 0.0338,
+    "10181": 25.4979
    },
    "raid_casts": {
-    "item 13968": 1.0,
-    "Frostbolt": 25.4979,
-    "item 250937": 2.0,
-    "Evocation": 0.0338,
     "item 272438": 1.0,
-    "OtherActionManaGain": 77.8713,
     "Arcane Missiles": 27.2408,
-    "Robe of the Archmage": 1.0,
-    "Mana Citrine": 0.0155,
-    "Fire Blast": 0.6476,
     "Mana Ruby": 1.0,
-    "Demonic Rune": 0.6061,
+    "Fire Blast": 0.6476,
+    "Arcane Wrath": 14.0549,
     "Arcane Blast": 24.7222,
-    "Arcane Wrath": 14.0549
+    "Mana Citrine": 0.0155,
+    "item 250937": 2.0,
+    "item 13968": 1.0,
+    "Evocation": 0.0338,
+    "Robe of the Archmage": 1.0,
+    "Frostbolt": 25.4979,
+    "OtherActionManaGain": 77.8713,
+    "Demonic Rune": 0.6061
    },
    "raid_shares": {
     "Arcane Missiles": 0.2936,
@@ -63,7 +63,7 @@
     "Fire Blast": 0.0049,
     "Demonic Rune": 0.0034
    },
-   "raid_fp": "7734861340e95599",
+   "raid_fp": "4ded8d86148e4b91",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-prebis.gear.json",
     "sha": "0dca8515b48c7919",
@@ -82,31 +82,31 @@
     "seed2": 752.353845989763
    },
    "raid_spell_casts": {
-    "12042": 1.4203,
-    "1239700": 24.6641,
-    "10181": 25.2588,
+    "10212": 13.3697,
     "1326082": 12.6004,
     "10199": 0.6588,
-    "10212": 13.3697,
     "10274": 13.3697,
-    "12043": 1.4203
+    "12043": 1.4203,
+    "1239700": 24.6641,
+    "10181": 25.2588,
+    "12042": 1.4203
    },
    "raid_casts": {
-    "Mana Ruby": 0.9251,
-    "item 272438": 1.0,
-    "Arcane Power": 1.4203,
-    "item 13968": 1.0,
-    "Arcane Blast": 24.6641,
-    "Frostbolt": 25.2588,
+    "Arcane Missiles": 26.7394,
     "Mana Citrine": 0.0622,
+    "OtherActionManaGain": 73.1977,
     "Arcane Wrath": 12.6004,
     "Fire Blast": 0.6588,
-    "Robe of the Archmage": 1.0,
-    "Arcane Missiles": 26.7394,
-    "OtherActionManaGain": 73.1977,
-    "Presence of Mind": 1.4203,
     "item 250937": 2.0,
-    "Demonic Rune": 0.1172
+    "Presence of Mind": 1.4203,
+    "Mana Ruby": 0.9251,
+    "Arcane Blast": 24.6641,
+    "Frostbolt": 25.2588,
+    "item 272438": 1.0,
+    "Arcane Power": 1.4203,
+    "Demonic Rune": 0.1172,
+    "Robe of the Archmage": 1.0,
+    "item 13968": 1.0
    },
    "raid_shares": {
     "Arcane Missiles": 0.3012,
@@ -116,7 +116,7 @@
     "Fire Blast": 0.0056,
     "Demonic Rune": 0.0007
    },
-   "raid_fp": "5177e01d0cd6c2c5",
+   "raid_fp": "70de8207405002be",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-prebis.gear.json",
     "sha": "0dca8515b48c7919",

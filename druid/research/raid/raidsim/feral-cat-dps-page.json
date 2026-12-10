@@ -1,16 +1,16 @@
 {
  "class": "druid",
  "entry": "feral-cat-dps",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "setting": "each build in its spec's prebis list's main set",
  "target": "Beast",
  "duration_variation": 15,
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "9d41fb062c",
+  "commit": "14ebe87351",
   "racials": "off",
   "pet_normalize": true,
-  "patch_hash": "29cb44097a98eb2f",
+  "patch_hash": "bdcd11eda007e485",
   "simulator": "wowsims/forever",
   "client": null,
   "iterations": 10000,
@@ -32,26 +32,26 @@
    },
    "raid_spell_casts": {
     "9830": 31.0811,
-    "22829": 0.7992,
-    "9821": 1.0,
-    "9896": 12.6755,
     "9904": 18.1403,
+    "22829": 0.7992,
+    "9867": 1.0,
+    "9896": 12.6755,
     "9913": 1.0,
-    "9867": 1.0
+    "9821": 1.0
    },
    "raid_casts": {
     "Shred": 31.0811,
-    "Ferocious Bite": 0.7992,
-    "Mighty Rage Potion": 2.0,
-    "Thistle Tea": 1.0,
-    "Dash": 1.0,
-    "OtherActionRageGain": 2.0,
-    "Rip": 12.6755,
     "item 13965": 1.0,
     "Rake": 18.1403,
-    "Prowl": 1.0,
+    "Mighty Rage Potion": 2.0,
+    "Ferocious Bite": 0.7992,
+    "Thistle Tea": 1.0,
     "Ravage": 1.0,
-    "Auto Attack": 180.5516
+    "Rip": 12.6755,
+    "OtherActionRageGain": 2.0,
+    "Auto Attack": 180.5516,
+    "Prowl": 1.0,
+    "Dash": 1.0
    },
    "raid_shares": {
     "Auto Attack": 0.2793,
@@ -63,7 +63,7 @@
     "Ferocious Bite": 0.0082,
     "Dragonbreath Chili": 0.004
    },
-   "raid_fp": "19fa383d7a8e011b",
+   "raid_fp": "ec8abbbfc2d186cb",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-prebis.gear.json",
     "sha": "0b60d5e4817934bb",
@@ -82,27 +82,27 @@
     "seed2": 863.4664119207747
    },
    "raid_spell_casts": {
-    "9830": 30.3804,
-    "9821": 1.0,
-    "22829": 0.772,
-    "9904": 17.6678,
-    "9896": 12.521,
+    "9867": 1.0,
     "9913": 1.0,
-    "9867": 1.0
+    "9904": 17.6678,
+    "9821": 1.0,
+    "9830": 30.3804,
+    "9896": 12.521,
+    "22829": 0.772
    },
    "raid_casts": {
-    "Mighty Rage Potion": 2.0,
-    "Shred": 30.3804,
-    "Dash": 1.0,
-    "Ferocious Bite": 0.772,
-    "Rake": 17.6678,
-    "Rip": 12.521,
     "OtherActionRageGain": 2.0,
-    "item 13965": 1.0,
-    "Thistle Tea": 1.0,
-    "Prowl": 1.0,
     "Ravage": 1.0,
-    "Auto Attack": 180.5516
+    "Prowl": 1.0,
+    "Mighty Rage Potion": 2.0,
+    "Rake": 17.6678,
+    "Dash": 1.0,
+    "item 13965": 1.0,
+    "Auto Attack": 180.5516,
+    "Shred": 30.3804,
+    "Rip": 12.521,
+    "Ferocious Bite": 0.772,
+    "Thistle Tea": 1.0
    },
    "raid_shares": {
     "Rip": 0.2745,
@@ -114,7 +114,7 @@
     "Ferocious Bite": 0.0083,
     "Dragonbreath Chili": 0.0039
    },
-   "raid_fp": "b2e700a44efd144d",
+   "raid_fp": "5cf0c889ec3d726a",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-prebis.gear.json",
     "sha": "0b60d5e4817934bb",
@@ -134,29 +134,29 @@
    },
    "raid_spell_casts": {
     "9913": 1.0,
+    "9904": 18.5932,
+    "9896": 12.0292,
     "9867": 1.0,
+    "22829": 6.5574,
     "9830": 49.31,
     "9821": 1.0,
-    "1322605": 22.4408,
-    "9896": 12.0292,
-    "9904": 18.5932,
-    "22829": 6.5574
+    "1322605": 22.4408
    },
    "raid_casts": {
     "Prowl": 1.0,
-    "Ravage": 1.0,
-    "Shred": 49.31,
-    "Dash": 1.0,
-    "Shifting Power": 22.4408,
+    "OtherActionManaGain": 138.8555,
+    "OtherActionRageGain": 2.0,
+    "Rake": 18.5932,
     "Auto Attack": 180.5516,
     "Mighty Rage Potion": 2.0,
-    "OtherActionRageGain": 2.0,
     "item 13965": 1.0,
     "Rip": 12.0292,
-    "Rake": 18.5932,
+    "Thistle Tea": 1.0,
+    "Ravage": 1.0,
     "Ferocious Bite": 6.5574,
-    "OtherActionManaGain": 138.8555,
-    "Thistle Tea": 1.0
+    "Shred": 49.31,
+    "Dash": 1.0,
+    "Shifting Power": 22.4408
    },
    "raid_shares": {
     "Shred": 0.2494,
@@ -168,7 +168,7 @@
     "Ravage": 0.011,
     "Dragonbreath Chili": 0.0035
    },
-   "raid_fp": "7b2210c69c0511a6",
+   "raid_fp": "cbdee624a5e920ae",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-prebis.gear.json",
     "sha": "0b60d5e4817934bb",
@@ -187,30 +187,30 @@
     "seed2": 1030.6796102056185
    },
    "raid_spell_casts": {
-    "9896": 12.0292,
-    "9830": 49.31,
     "9867": 1.0,
-    "22829": 6.5574,
-    "9821": 1.0,
-    "9913": 1.0,
     "1322605": 22.4408,
-    "9904": 18.5932
+    "9830": 49.31,
+    "9904": 18.5932,
+    "9913": 1.0,
+    "22829": 6.5574,
+    "9896": 12.0292,
+    "9821": 1.0
    },
    "raid_casts": {
-    "OtherActionManaGain": 138.8555,
-    "Rip": 12.0292,
-    "Mighty Rage Potion": 2.0,
-    "Shred": 49.31,
     "Ravage": 1.0,
-    "Thistle Tea": 1.0,
-    "Ferocious Bite": 6.5574,
-    "Dash": 1.0,
-    "Prowl": 1.0,
-    "item 13965": 1.0,
     "Shifting Power": 22.4408,
+    "Shred": 49.31,
+    "OtherActionManaGain": 138.8555,
     "Rake": 18.5932,
+    "item 13965": 1.0,
+    "Thistle Tea": 1.0,
+    "Prowl": 1.0,
     "OtherActionRageGain": 2.0,
-    "Auto Attack": 180.5516
+    "Auto Attack": 180.5516,
+    "Ferocious Bite": 6.5574,
+    "Rip": 12.0292,
+    "Dash": 1.0,
+    "Mighty Rage Potion": 2.0
    },
    "raid_shares": {
     "Shred": 0.2495,
@@ -222,7 +222,7 @@
     "Ravage": 0.011,
     "Dragonbreath Chili": 0.0035
    },
-   "raid_fp": "b9ece4089cf9c57b",
+   "raid_fp": "9d48d4149f9b3f01",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-prebis.gear.json",
     "sha": "0b60d5e4817934bb",
@@ -241,30 +241,30 @@
     "seed2": 1018.5561462136897
    },
    "raid_spell_casts": {
-    "9913": 1.0,
     "9830": 49.989,
-    "9904": 18.9942,
-    "22829": 6.5491,
-    "1322605": 22.4174,
     "9896": 12.2834,
+    "9821": 1.0,
+    "9913": 1.0,
+    "22829": 6.5491,
     "9867": 1.0,
-    "9821": 1.0
+    "9904": 18.9942,
+    "1322605": 22.4174
    },
    "raid_casts": {
-    "Prowl": 1.0,
     "Shred": 49.989,
-    "Rake": 18.9942,
-    "Ferocious Bite": 6.5491,
-    "Shifting Power": 22.4174,
-    "OtherActionManaGain": 136.1973,
     "Rip": 12.2834,
-    "Mighty Rage Potion": 2.0,
-    "Thistle Tea": 1.0,
-    "Ravage": 1.0,
     "Dash": 1.0,
+    "OtherActionManaGain": 136.1973,
+    "Prowl": 1.0,
+    "OtherActionRageGain": 2.0,
     "item 13965": 1.0,
+    "Ferocious Bite": 6.5491,
     "Auto Attack": 180.5516,
-    "OtherActionRageGain": 2.0
+    "Ravage": 1.0,
+    "Rake": 18.9942,
+    "Thistle Tea": 1.0,
+    "Shifting Power": 22.4174,
+    "Mighty Rage Potion": 2.0
    },
    "raid_shares": {
     "Shred": 0.2499,
@@ -276,7 +276,7 @@
     "Ravage": 0.0109,
     "Dragonbreath Chili": 0.0034
    },
-   "raid_fp": "ac0b83048a379a6c",
+   "raid_fp": "804bf58fa6c6b77c",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-prebis.gear.json",
     "sha": "0b60d5e4817934bb",
@@ -295,32 +295,32 @@
     "seed2": 957.4073219502419
    },
    "raid_spell_casts": {
-    "9830": 5.6885,
     "9850": 49.8108,
-    "9896": 12.5848,
-    "9904": 18.9363,
     "9867": 1.0,
-    "9821": 1.0,
+    "22829": 1.3584,
     "1322605": 22.4375,
     "9913": 1.0,
-    "22829": 1.3584
+    "9830": 5.6885,
+    "9904": 18.9363,
+    "9821": 1.0,
+    "9896": 12.5848
    },
    "raid_casts": {
-    "Shred": 5.6885,
-    "Claw": 49.8108,
-    "Rip": 12.5848,
-    "item 13965": 1.0,
-    "Rake": 18.9363,
-    "Auto Attack": 180.5516,
-    "Ravage": 1.0,
-    "Dash": 1.0,
-    "Shifting Power": 22.4375,
-    "OtherActionRageGain": 2.0,
-    "OtherActionManaGain": 139.6729,
-    "Mighty Rage Potion": 2.0,
     "Thistle Tea": 1.0,
+    "Claw": 49.8108,
+    "Mighty Rage Potion": 2.0,
+    "Ravage": 1.0,
+    "Ferocious Bite": 1.3584,
+    "Shifting Power": 22.4375,
+    "Auto Attack": 180.5516,
     "Prowl": 1.0,
-    "Ferocious Bite": 1.3584
+    "OtherActionManaGain": 139.6729,
+    "item 13965": 1.0,
+    "Shred": 5.6885,
+    "Rake": 18.9363,
+    "Dash": 1.0,
+    "Rip": 12.5848,
+    "OtherActionRageGain": 2.0
    },
    "raid_shares": {
     "Rip": 0.2527,
@@ -333,7 +333,7 @@
     "Ravage": 0.0116,
     "Dragonbreath Chili": 0.0037
    },
-   "raid_fp": "75dcaf6737e3b46d",
+   "raid_fp": "804439b50571b070",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-prebis.gear.json",
     "sha": "0b60d5e4817934bb",

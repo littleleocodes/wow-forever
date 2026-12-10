@@ -4,12 +4,12 @@
  "game": "forever",
  "sim": {
   "repo": "~/.wow-forever-tools/wowsims-forever",
-  "commit": "03b1a2c1e",
+  "commit": "14ebe87351",
   "racials": "off",
   "pet_normalize": true,
-  "patch_hash": "125d59c4f975f5df",
+  "patch_hash": "bdcd11eda007e485",
   "simulator": "wowsims/forever",
-  "client": "1.60.1.71037",
+  "client": null,
   "spec_folder": "shaman/elemental",
   "gear": "_reference/data/raidsim/gear_sets/forever/shaman-elemental-phase_1.p1opt.gear.json",
   "apl": "_reference/data/raidsim/apls/shaman/elemental-dps.apl.json",
@@ -19,23 +19,26 @@
   "buffs": "a boss-level training dummy (level 63, execute phases as a dying boss) with only your own buffs: what the class code adds itself (its talent auras, Arcane Brilliance, the priest buffs, its own shout, curses, totems and weapon imbues in the rotation) plus mana_spring_totem and the spec's standard consumables; no raid or party buffs and no debuffs from others",
   "consumables": {
    "flaskId": 13512,
-   "spellPowerElixirId": 13454,
-   "schoolElixirId": 6373,
-   "guardianElixirId": 20007,
-   "strengthBuffId": 12451,
-   "attackPowerBuffId": 12460,
-   "zanzaId": 8423,
-   "foodId": 18254,
+   "foodId": 13933,
    "potId": 13444,
    "conjuredId": 12662,
-   "mhImbueId": 25122
+   "elixirIds": [
+    250343,
+    6373,
+    13454,
+    13452
+   ],
+   "extraIds": [
+    8423
+   ],
+   "mhImbueId": 20750
   },
   "encounter": "a boss-level training dummy (level 63, creature type Elemental), 180.0s, execute phases 20/25/35/45/90%",
   "iterations": 3000,
   "seed": 1,
   "duration": 180.0
  },
- "date": "2026-11-24",
+ "date": "2026-12-10",
  "results": [
   {
    "label": "elemental-raid-dps",
@@ -44,46 +47,46 @@
    "ours": true,
    "measured": true,
    "spell_casts": {
-    "10605": 7.403,
-    "10392": 69.98166666666667,
-    "10438": 3.0,
+    "10392": 70.414,
     "15208": 1.0,
-    "10448": 9.418666666666667
+    "10605": 10.183,
+    "10448": 9.617666666666667,
+    "10438": 3.2803333333333335
    },
    "casts": {
-    "Talisman of Ephemeral Power": 2.0,
-    "Major Mana Potion": 1.9873333333333334,
-    "Chain Lightning": 7.403,
     "item 272438": 1.0,
-    "Lightning Bolt": 70.98166666666667,
-    "Searing Totem": 3.0,
-    "OtherActionManaGain": 3.9873333333333334,
-    "Demonic Rune": 2.0,
-    "Flame Shock": 9.418666666666667
+    "Lightning Bolt": 71.414,
+    "OtherActionManaGain": 2.997333333333333,
+    "Chain Lightning": 10.183,
+    "Demonic Rune": 1.9946666666666666,
+    "Talisman of Ephemeral Power": 2.427,
+    "Flame Shock": 9.617666666666667,
+    "Major Mana Potion": 1.0026666666666666,
+    "Searing Totem": 3.2803333333333335
    },
-   "dps": 552.1711171539296,
-   "dps_stdev": 32.48540812202208,
-   "threat": 521.1009117694141,
-   "dtps": 9.746192909420355,
+   "dps": 601.7785555452233,
+   "dps_stdev": 30.74072834576025,
+   "threat": 562.5084531577569,
+   "dtps": 9.734998272726003,
    "tmi": 0,
    "hps": 0,
-   "oom_seconds": 8.076299999920282,
+   "oom_seconds": 0,
    "error": null,
-   "scorer": 0.8527750109317884,
+   "scorer": 0.8528150109317885,
    "shares": {
-    "Lightning Bolt": 0.7013110545484081,
-    "Flame Shock": 0.14485752429079543,
-    "Chain Lightning": 0.09073693259652098,
-    "Searing Totem": 0.045749956308592535,
-    "Demonic Rune": 0.017344532255682884
+    "Lightning Bolt": 0.6826562376969891,
+    "Flame Shock": 0.1374415074793041,
+    "Chain Lightning": 0.11990035912071031,
+    "Searing Totem": 0.04410860688646068,
+    "Demonic Rune": 0.015893288816535855
    },
    "source_shares": {
-    "lightning_bolt": 0.7137,
-    "flame_shock": 0.1474,
-    "chain_lightning": 0.0923,
-    "searing_totem": 0.0466
+    "lightning_bolt": 0.6937,
+    "flame_shock": 0.1397,
+    "chain_lightning": 0.1218,
+    "searing_totem": 0.0448
    },
-   "unmatched_share": 0.0173
+   "unmatched_share": 0.0159
   },
   {
    "label": "opt-elemental-dps-raid-dps",
@@ -92,48 +95,48 @@
    "ours": true,
    "measured": true,
    "spell_casts": {
+    "10448": 9.19,
+    "10438": 3.2643333333333335,
+    "10605": 13.504333333333333,
     "15208": 1.0,
-    "10448": 9.194666666666667,
-    "10605": 8.196333333333333,
-    "10392": 74.04666666666667,
-    "16166": 1.2716666666666667,
-    "10438": 3.0
+    "10392": 70.505,
+    "16166": 2.0
    },
    "casts": {
-    "OtherActionManaGain": 3.9863333333333335,
-    "Lightning Bolt": 75.04666666666667,
-    "Flame Shock": 9.194666666666667,
-    "Chain Lightning": 8.196333333333333,
-    "Demonic Rune": 2.0,
-    "Talisman of Ephemeral Power": 2.0433333333333334,
-    "Lightning Mastery": 1.2716666666666667,
-    "Searing Totem": 3.0,
     "item 272438": 1.0,
-    "Major Mana Potion": 1.9863333333333333
+    "Demonic Rune": 1.9856666666666667,
+    "Flame Shock": 9.19,
+    "Major Mana Potion": 1.0,
+    "Searing Totem": 3.2643333333333335,
+    "Chain Lightning": 13.504333333333333,
+    "OtherActionManaGain": 2.9856666666666665,
+    "Lightning Bolt": 71.505,
+    "Talisman of Ephemeral Power": 2.4526666666666666,
+    "Lightning Mastery": 2.0
    },
-   "dps": 566.4480358331344,
-   "dps_stdev": 26.93331898081397,
-   "threat": 479.68802451170967,
-   "dtps": 9.768567707859036,
+   "dps": 617.1993183829793,
+   "dps_stdev": 28.597151215139075,
+   "threat": 518.5789086351763,
+   "dtps": 9.667059224423477,
    "tmi": 0,
    "hps": 0,
-   "oom_seconds": 1.9732333333333443,
+   "oom_seconds": 0,
    "error": null,
-   "scorer": 0.9402909016410175,
+   "scorer": 0.9403309016410174,
    "shares": {
-    "Lightning Bolt": 0.702711030153233,
-    "Flame Shock": 0.13607129987729497,
-    "Chain Lightning": 0.0979828466309647,
-    "Searing Totem": 0.04628187951872011,
-    "Demonic Rune": 0.016952943819787143
+    "Lightning Bolt": 0.6576265752397202,
+    "Chain Lightning": 0.15454796827062214,
+    "Flame Shock": 0.12774005925179427,
+    "Searing Totem": 0.04469024058295517,
+    "Demonic Rune": 0.015395156654908166
    },
    "source_shares": {
-    "lightning_bolt": 0.7148,
-    "flame_shock": 0.1384,
-    "chain_lightning": 0.0997,
-    "searing_totem": 0.0471
+    "lightning_bolt": 0.6679,
+    "chain_lightning": 0.157,
+    "flame_shock": 0.1297,
+    "searing_totem": 0.0454
    },
-   "unmatched_share": 0.017
+   "unmatched_share": 0.0154
   },
   {
    "label": "elemental-raid",
@@ -142,46 +145,46 @@
    "ours": true,
    "measured": true,
    "spell_casts": {
-    "10605": 7.408666666666667,
-    "10438": 3.0,
-    "10392": 71.64833333333333,
+    "10392": 70.364,
+    "10605": 10.643,
     "15208": 1.0,
-    "10448": 9.111
+    "10438": 3.269,
+    "10448": 9.185666666666666
    },
    "casts": {
-    "item 272438": 1.0,
-    "OtherActionManaGain": 3.904,
-    "Demonic Rune": 2.0,
-    "Chain Lightning": 7.408666666666667,
-    "Talisman of Ephemeral Power": 2.0003333333333333,
-    "Searing Totem": 3.0,
-    "Lightning Bolt": 72.64833333333333,
-    "Major Mana Potion": 1.904,
-    "Flame Shock": 9.111
+    "Lightning Bolt": 71.364,
+    "Demonic Rune": 1.95,
+    "OtherActionManaGain": 2.9503333333333335,
+    "Talisman of Ephemeral Power": 2.421333333333333,
+    "Chain Lightning": 10.643,
+    "Searing Totem": 3.269,
+    "Major Mana Potion": 1.0003333333333333,
+    "Flame Shock": 9.185666666666666,
+    "item 272438": 1.0
    },
-   "dps": 547.1801079342997,
-   "dps_stdev": 28.153320821386874,
-   "threat": 513.3450109635048,
-   "dtps": 9.78574883098752,
+   "dps": 593.5182916258537,
+   "dps_stdev": 26.980728888154616,
+   "threat": 551.9206255975723,
+   "dtps": 9.46051050318008,
    "tmi": 0,
    "hps": 0,
-   "oom_seconds": 5.148099999999735,
+   "oom_seconds": 0,
    "error": null,
-   "scorer": 0.8658391685727531,
+   "scorer": 0.8658791685727532,
    "shares": {
-    "Lightning Bolt": 0.7037764743396022,
-    "Flame Shock": 0.13915266584520464,
-    "Chain Lightning": 0.09166603126764533,
-    "Searing Totem": 0.04783508219393724,
-    "Demonic Rune": 0.017569746353610596
+    "Lightning Bolt": 0.6787192787657746,
+    "Flame Shock": 0.1324754451385028,
+    "Chain Lightning": 0.12676687416983415,
+    "Searing Totem": 0.04636082270496043,
+    "Demonic Rune": 0.01567757922092798
    },
    "source_shares": {
-    "lightning_bolt": 0.7164,
-    "flame_shock": 0.1416,
-    "chain_lightning": 0.0933,
-    "searing_totem": 0.0487
+    "lightning_bolt": 0.6895,
+    "flame_shock": 0.1346,
+    "chain_lightning": 0.1288,
+    "searing_totem": 0.0471
    },
-   "unmatched_share": 0.0176
+   "unmatched_share": 0.0157
   },
   {
    "label": "elemental-ml-raid",
@@ -190,48 +193,48 @@
    "ours": true,
    "measured": true,
    "spell_casts": {
-    "10605": 8.285,
-    "10448": 9.327,
-    "10392": 74.609,
-    "15208": 1.0,
-    "16166": 1.3246666666666667,
-    "10438": 3.0
+    "16166": 2.0,
+    "10605": 14.063,
+    "10392": 69.73266666666666,
+    "10438": 3.267,
+    "10448": 9.257666666666667,
+    "15208": 1.0
    },
    "casts": {
-    "Chain Lightning": 8.285,
-    "Talisman of Ephemeral Power": 2.017333333333333,
-    "OtherActionManaGain": 3.9543333333333335,
-    "Demonic Rune": 2.0,
-    "Flame Shock": 9.327,
-    "Lightning Bolt": 75.609,
-    "Major Mana Potion": 1.9543333333333333,
     "item 272438": 1.0,
-    "Lightning Mastery": 1.3246666666666667,
-    "Searing Totem": 3.0
+    "OtherActionManaGain": 2.9246666666666665,
+    "Lightning Mastery": 2.0,
+    "Chain Lightning": 14.063,
+    "Major Mana Potion": 1.0,
+    "Lightning Bolt": 70.73266666666666,
+    "Searing Totem": 3.267,
+    "Flame Shock": 9.257666666666667,
+    "Demonic Rune": 1.9246666666666667,
+    "Talisman of Ephemeral Power": 2.453666666666667
    },
-   "dps": 570.5827304300236,
-   "dps_stdev": 26.048761989167286,
-   "threat": 534.9777123781981,
-   "dtps": 9.84742869500023,
+   "dps": 616.8536892189361,
+   "dps_stdev": 28.31056900702454,
+   "threat": 574.5136820468427,
+   "dtps": 9.363538828457994,
    "tmi": 0,
    "hps": 0,
-   "oom_seconds": 0.5054999999999986,
+   "oom_seconds": 0,
    "error": null,
-   "scorer": 0.9401409016410175,
+   "scorer": 0.9401809016410174,
    "shares": {
-    "Lightning Bolt": 0.7020948541911647,
-    "Flame Shock": 0.13649202454874518,
-    "Chain Lightning": 0.09853058962846557,
-    "Searing Totem": 0.04591678900059914,
-    "Demonic Rune": 0.016965742631025387
+    "Lightning Bolt": 0.6514226558158114,
+    "Chain Lightning": 0.16036408249243625,
+    "Flame Shock": 0.12849541725387334,
+    "Searing Totem": 0.044764326132096306,
+    "Demonic Rune": 0.014953518305782733
    },
    "source_shares": {
-    "lightning_bolt": 0.7142,
-    "flame_shock": 0.1388,
-    "chain_lightning": 0.1002,
-    "searing_totem": 0.0467
+    "lightning_bolt": 0.6613,
+    "chain_lightning": 0.1628,
+    "flame_shock": 0.1304,
+    "searing_totem": 0.0454
    },
-   "unmatched_share": 0.017
+   "unmatched_share": 0.015
   },
   {
    "label": "sim preset: Mana Tide",
@@ -239,50 +242,50 @@
    "split": "",
    "ours": false,
    "spell_casts": {
-    "16166": 1.2866666666666666,
-    "10605": 7.286666666666667,
-    "15208": 1.0,
-    "10438": 3.0,
-    "10392": 73.27266666666667,
     "1325256": 1.0,
-    "10448": 8.9
+    "10392": 70.57666666666667,
+    "10438": 3.2336666666666667,
+    "10605": 12.958666666666666,
+    "15208": 1.0,
+    "16166": 2.0,
+    "10448": 9.146666666666667
    },
    "casts": {
-    "Lightning Mastery": 1.2866666666666666,
-    "Chain Lightning": 7.286666666666667,
-    "Talisman of Ephemeral Power": 2.048,
-    "item 272438": 1.0,
-    "Major Mana Potion": 1.2436666666666667,
-    "OtherActionManaGain": 3.2436666666666665,
-    "Lightning Bolt": 74.27266666666667,
-    "Demonic Rune": 2.0,
-    "Searing Totem": 3.0,
     "Mana Tide Totem": 1.0,
-    "Flame Shock": 8.9
+    "item 272438": 1.0,
+    "Talisman of Ephemeral Power": 2.453333333333333,
+    "Major Mana Potion": 1.0,
+    "OtherActionManaGain": 2.5283333333333333,
+    "Lightning Bolt": 71.57666666666667,
+    "Searing Totem": 3.2336666666666667,
+    "Chain Lightning": 12.958666666666666,
+    "Lightning Mastery": 2.0,
+    "Flame Shock": 9.146666666666667,
+    "Demonic Rune": 1.5283333333333333
    },
-   "dps": 548.0067019821321,
-   "dps_stdev": 28.35473393588583,
-   "threat": 485.72820172379625,
-   "dtps": 9.64682888947383,
+   "dps": 605.7848053377447,
+   "dps_stdev": 27.030771659100456,
+   "threat": 534.9651169086087,
+   "dtps": 7.335569543981108,
    "tmi": 0,
    "hps": 0,
-   "oom_seconds": 5.417833333333364,
+   "oom_seconds": 0,
    "error": null,
    "scorer": null,
    "shares": {
-    "Lightning Bolt": 0.7100397066853973,
-    "Flame Shock": 0.13589884993058884,
-    "Chain Lightning": 0.08966583595172241,
-    "Searing Totem": 0.047096642473895244,
-    "Demonic Rune": 0.017298964958396192
+    "Lightning Bolt": 0.6644432116666158,
+    "Chain Lightning": 0.15045515973946227,
+    "Flame Shock": 0.1282708794168648,
+    "Searing Totem": 0.04475755655045115,
+    "Demonic Rune": 0.012073192626605923
    },
    "source_shares": {
-    "lightning_bolt": 0.7225,
-    "flame_shock": 0.1383,
-    "chain_lightning": 0.0912,
-    "searing_totem": 0.0479
+    "lightning_bolt": 0.6726,
+    "chain_lightning": 0.1523,
+    "flame_shock": 0.1298,
+    "searing_totem": 0.0453
    },
-   "unmatched_share": 0.0173
+   "unmatched_share": 0.0121
   },
   {
    "label": "sim preset: Standard",
@@ -290,48 +293,97 @@
    "split": "",
    "ours": false,
    "spell_casts": {
+    "16166": 2.0,
+    "10448": 9.205,
     "15208": 1.0,
-    "10448": 9.212,
-    "10392": 74.652,
-    "16166": 1.326,
-    "10605": 8.266666666666667,
-    "10438": 3.0
+    "10605": 14.108,
+    "10392": 69.71033333333334,
+    "10438": 3.2663333333333333
    },
    "casts": {
-    "Talisman of Ephemeral Power": 2.0196666666666667,
-    "Lightning Bolt": 75.652,
-    "Flame Shock": 9.212,
-    "OtherActionManaGain": 3.9563333333333333,
-    "Lightning Mastery": 1.326,
-    "Chain Lightning": 8.266666666666667,
+    "OtherActionManaGain": 2.9223333333333334,
+    "Major Mana Potion": 1.0,
+    "Lightning Mastery": 2.0,
     "item 272438": 1.0,
-    "Major Mana Potion": 1.9563333333333333,
-    "Demonic Rune": 2.0,
-    "Searing Totem": 3.0
+    "Demonic Rune": 1.9223333333333332,
+    "Flame Shock": 9.205,
+    "Lightning Bolt": 70.71033333333334,
+    "Chain Lightning": 14.108,
+    "Searing Totem": 3.2663333333333333,
+    "Talisman of Ephemeral Power": 2.454
    },
-   "dps": 570.1322449260948,
-   "dps_stdev": 25.91257729228911,
-   "threat": 534.490521672047,
-   "dtps": 9.851538177291015,
+   "dps": 616.6135784133253,
+   "dps_stdev": 28.38312898477946,
+   "threat": 574.287077609212,
+   "dtps": 9.374210439791042,
    "tmi": 0,
    "hps": 0,
-   "oom_seconds": 0.4740999999999989,
+   "oom_seconds": 0,
    "error": null,
    "scorer": null,
    "shares": {
-    "Lightning Bolt": 0.7032129418008718,
-    "Flame Shock": 0.13561127091434674,
-    "Chain Lightning": 0.09825110665582873,
-    "Searing Totem": 0.04593879505026067,
-    "Demonic Rune": 0.016985885578692045
+    "Lightning Bolt": 0.6517051277133445,
+    "Chain Lightning": 0.16078801781960117,
+    "Flame Shock": 0.12774261044146318,
+    "Searing Totem": 0.0447871275155424,
+    "Demonic Rune": 0.014977116510048792
    },
    "source_shares": {
-    "lightning_bolt": 0.7154,
-    "flame_shock": 0.138,
-    "chain_lightning": 0.0999,
-    "searing_totem": 0.0467
+    "lightning_bolt": 0.6616,
+    "chain_lightning": 0.1632,
+    "flame_shock": 0.1297,
+    "searing_totem": 0.0455
    },
-   "unmatched_share": 0.017
+   "unmatched_share": 0.015
+  },
+  {
+   "label": "sim preset: Default",
+   "talents": "5500331023001351-05500001-053",
+   "split": "",
+   "ours": false,
+   "spell_casts": {
+    "10448": 9.205,
+    "15208": 1.0,
+    "10392": 69.71033333333334,
+    "16166": 2.0,
+    "10605": 14.108,
+    "10438": 3.2663333333333333
+   },
+   "casts": {
+    "Flame Shock": 9.205,
+    "Lightning Bolt": 70.71033333333334,
+    "Lightning Mastery": 2.0,
+    "Talisman of Ephemeral Power": 2.454,
+    "item 272438": 1.0,
+    "Chain Lightning": 14.108,
+    "OtherActionManaGain": 2.9223333333333334,
+    "Demonic Rune": 1.9223333333333332,
+    "Searing Totem": 3.2663333333333333,
+    "Major Mana Potion": 1.0
+   },
+   "dps": 616.6135784133253,
+   "dps_stdev": 28.38312898477946,
+   "threat": 574.287077609212,
+   "dtps": 9.374210439791042,
+   "tmi": 0,
+   "hps": 0,
+   "oom_seconds": 0,
+   "error": null,
+   "scorer": null,
+   "shares": {
+    "Lightning Bolt": 0.6517051277133445,
+    "Chain Lightning": 0.16078801781960117,
+    "Flame Shock": 0.12774261044146318,
+    "Searing Totem": 0.0447871275155424,
+    "Demonic Rune": 0.014977116510048792
+   },
+   "source_shares": {
+    "lightning_bolt": 0.6616,
+    "chain_lightning": 0.1632,
+    "flame_shock": 0.1297,
+    "searing_totem": 0.0455
+   },
+   "unmatched_share": 0.015
   }
  ],
  "deltas": {}
