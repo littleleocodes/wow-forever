@@ -1,7 +1,7 @@
 {
  "class": "paladin",
  "entry": "shockadin-raid",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "setting": "each build in its spec's prebis list's main set",
  "target": "Beast",
  "duration_variation": 15,
@@ -10,7 +10,7 @@
   "commit": "9d41fb062c",
   "racials": "off",
   "pet_normalize": true,
-  "patch_hash": "76602d6ee0f528b4",
+  "patch_hash": "29cb44097a98eb2f",
   "simulator": "wowsims/forever",
   "client": null,
   "iterations": 10000,
@@ -32,31 +32,31 @@
    },
    "raid_spell_casts": {
     "10333": 17.5739,
-    "20308": 1.0,
-    "10301": 1.0,
-    "20286": 22.703,
-    "25902": 17.2558,
-    "20216": 2.0,
     "24239": 4.5993,
-    "20293": 10.3261,
-    "20924": 22.0342
+    "20286": 22.703,
+    "10301": 1.0,
+    "20924": 22.0342,
+    "20308": 1.0,
+    "20216": 2.0,
+    "25902": 17.2558,
+    "20293": 10.3261
    },
    "raid_casts": {
     "Holy Strike": 17.5739,
     "OtherActionManaGain": 93.3986,
-    "Demonic Rune": 1.0253,
-    "Seal of the Crusader": 1.0,
     "item 250937": 2.0,
-    "item 13965": 1.0,
-    "Retribution Aura": 1.0,
-    "Judgement of Righteousness": 22.703,
-    "Holy Shock": 17.2558,
-    "Divine Favor": 2.0,
     "Hammer of Wrath": 4.5993,
-    "Seal of Righteousness": 10.3261,
-    "Consecration": 22.0342,
+    "item 13965": 1.0,
+    "Judgement of Righteousness": 22.703,
+    "Retribution Aura": 1.0,
     "Auto Attack": 88.3132,
-    "OtherActionMove": 2.0
+    "OtherActionMove": 2.0,
+    "Consecration": 22.0342,
+    "Seal of the Crusader": 1.0,
+    "Divine Favor": 2.0,
+    "Demonic Rune": 1.0253,
+    "Holy Shock": 17.2558,
+    "Seal of Righteousness": 10.3261
    },
    "raid_shares": {
     "Seal of Righteousness": 0.1858,
@@ -72,7 +72,7 @@
     "spell 1325508": 0.0108,
     "Demonic Rune": 0.0048
    },
-   "raid_fp": "3c68bfddf707a4c8",
+   "raid_fp": "0e1b5e99cfa9b4dc",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-prebis.gear.json",
     "sha": "dc4a95bdf9e896f8",
@@ -91,32 +91,32 @@
     "seed2": 916.3581995118061
    },
    "raid_spell_casts": {
-    "10333": 17.594,
+    "20216": 2.0,
     "24239": 4.598,
-    "20308": 1.0,
     "20293": 10.333,
-    "20924": 22.0615,
-    "20286": 22.7291,
+    "20308": 1.0,
     "25902": 17.2739,
     "10301": 1.0,
-    "20216": 2.0
+    "20924": 22.0615,
+    "20286": 22.7291,
+    "10333": 17.594
    },
    "raid_casts": {
     "OtherActionManaGain": 93.4335,
-    "Holy Strike": 17.594,
+    "Divine Favor": 2.0,
     "Hammer of Wrath": 4.598,
-    "Seal of the Crusader": 1.0,
     "Seal of Righteousness": 10.333,
     "Auto Attack": 88.4298,
+    "Demonic Rune": 1.0288,
+    "Seal of the Crusader": 1.0,
+    "Holy Shock": 17.2739,
+    "Retribution Aura": 1.0,
     "item 13965": 1.0,
-    "OtherActionMove": 2.0,
     "Consecration": 22.0615,
+    "OtherActionMove": 2.0,
     "item 250937": 2.0,
     "Judgement of Righteousness": 22.7291,
-    "Holy Shock": 17.2739,
-    "Demonic Rune": 1.0288,
-    "Retribution Aura": 1.0,
-    "Divine Favor": 2.0
+    "Holy Strike": 17.594
    },
    "raid_shares": {
     "Seal of Righteousness": 0.1858,
@@ -132,7 +132,7 @@
     "spell 1325508": 0.0108,
     "Demonic Rune": 0.0049
    },
-   "raid_fp": "2e8006ab20f5e031",
+   "raid_fp": "ebb876013aeaabf8",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-prebis.gear.json",
     "sha": "dc4a95bdf9e896f8",

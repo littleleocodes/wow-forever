@@ -1,7 +1,7 @@
 {
  "class": "priest",
  "entry": "smite-dps",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "setting": "each build in its spec's prebis list's main set",
  "target": "Beast",
  "duration_variation": 15,
@@ -10,7 +10,7 @@
   "commit": "9d41fb062c",
   "racials": "off",
   "pet_normalize": true,
-  "patch_hash": "76602d6ee0f528b4",
+  "patch_hash": "29cb44097a98eb2f",
   "simulator": "wowsims/forever",
   "client": null,
   "iterations": 10000,
@@ -31,30 +31,30 @@
     "seed2": 652.5272302469141
    },
    "raid_spell_casts": {
-    "19280": 1.3682,
-    "10933": 2.2854,
-    "1309635": 9.0987,
+    "15261": 6.7175,
+    "10894": 10.8219,
+    "14751": 1.3682,
+    "10934": 27.9848,
     "984": 21.8159,
     "10947": 17.2102,
+    "1309635": 9.0987,
     "10060": 1.4524,
-    "14751": 1.3682,
-    "10894": 10.8219,
-    "10934": 27.9848,
-    "15261": 6.7175
+    "10933": 2.2854,
+    "19280": 1.3682
    },
    "raid_casts": {
-    "OtherActionManaGain": 55.2496,
     "item 272438": 1.0,
-    "Devouring Plague": 1.3682,
-    "Smite": 52.0861,
-    "Shadow Word: Death": 9.0987,
-    "Mind Blast": 17.2102,
-    "Power Infusion": 1.4524,
-    "Inner Focus": 1.3682,
-    "Major Mana Potion": 1.9995,
-    "Demonic Rune": 2.0,
+    "Holy Fire": 6.7175,
     "Shadow Word: Pain": 10.8219,
-    "Holy Fire": 6.7175
+    "Major Mana Potion": 1.9995,
+    "Inner Focus": 1.3682,
+    "Smite": 52.0861,
+    "Demonic Rune": 2.0,
+    "Mind Blast": 17.2102,
+    "Shadow Word: Death": 9.0987,
+    "Power Infusion": 1.4524,
+    "Devouring Plague": 1.3682,
+    "OtherActionManaGain": 55.2496
    },
    "raid_shares": {
     "Smite": 0.5082,
@@ -65,7 +65,7 @@
     "Devouring Plague": 0.0159,
     "Demonic Rune": 0.0143
    },
-   "raid_fp": "5d6bd0dd726cacb6",
+   "raid_fp": "67eafe444ab11eb3",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis.gear.json",
     "sha": "cd758a03caba8f44",
@@ -84,30 +84,30 @@
     "seed2": 677.7757616948929
    },
    "raid_spell_casts": {
-    "1309635": 8.8704,
-    "15261": 6.1529,
-    "10934": 23.9238,
-    "10933": 2.3228,
-    "19280": 1.3637,
-    "984": 24.763,
-    "14751": 1.3637,
     "18807": 0.0623,
+    "1309635": 8.8704,
+    "10933": 2.3228,
     "10947": 22.5623,
+    "10934": 23.9238,
+    "984": 24.763,
+    "19280": 1.3637,
+    "15261": 6.1529,
+    "14751": 1.3637,
     "10894": 8.0534
    },
    "raid_casts": {
-    "Shadow Word: Death": 8.8704,
-    "Holy Fire": 6.1529,
-    "Smite": 51.0096,
-    "Devouring Plague": 1.3637,
-    "Inner Focus": 1.3637,
-    "Major Mana Potion": 1.9998,
     "Mind Flay": 0.0623,
-    "Mind Blast": 22.5623,
-    "Shadow Word: Pain": 8.0534,
-    "Demonic Rune": 2.0,
+    "Shadow Word: Death": 8.8704,
     "OtherActionManaGain": 55.8752,
-    "item 272438": 1.0
+    "Smite": 51.0096,
+    "Mind Blast": 22.5623,
+    "Demonic Rune": 2.0,
+    "Devouring Plague": 1.3637,
+    "Major Mana Potion": 1.9998,
+    "Holy Fire": 6.1529,
+    "Inner Focus": 1.3637,
+    "item 272438": 1.0,
+    "Shadow Word: Pain": 8.0534
    },
    "raid_shares": {
     "Smite": 0.471,
@@ -119,7 +119,7 @@
     "Demonic Rune": 0.0125,
     "Mind Flay": 0.0003
    },
-   "raid_fp": "e30fa06eb45597db",
+   "raid_fp": "072b1869142536fa",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis.gear.json",
     "sha": "cd758a03caba8f44",

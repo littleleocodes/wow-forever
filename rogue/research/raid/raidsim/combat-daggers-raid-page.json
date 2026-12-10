@@ -1,7 +1,7 @@
 {
  "class": "rogue",
  "entry": "combat-daggers-raid",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "setting": "each build in its spec's prebis list's main set",
  "target": "Beast",
  "duration_variation": 15,
@@ -10,7 +10,7 @@
   "commit": "9d41fb062c",
   "racials": "off",
   "pet_normalize": true,
-  "patch_hash": "76602d6ee0f528b4",
+  "patch_hash": "29cb44097a98eb2f",
   "simulator": "wowsims/forever",
   "client": null,
   "iterations": 10000,
@@ -31,31 +31,31 @@
     "seed2": 860.9201246620585
    },
    "raid_spell_casts": {
-    "11300": 14.4027,
-    "1329549": 18.2517,
     "6774": 10.2982,
-    "13877": 2.0,
+    "11354": 51.4468,
     "11281": 33.1611,
+    "1329549": 18.2517,
     "11337": 39.7648,
-    "11290": 1.0,
+    "11300": 14.4027,
     "1857": 1.0,
     "14177": 0.7072,
-    "11354": 51.4468
+    "13877": 2.0,
+    "11290": 1.0
    },
    "raid_casts": {
-    "Eviscerate": 14.4027,
-    "Auto Attack": 325.2893,
-    "Shank": 18.2517,
     "Slice and Dice": 10.2982,
-    "Blade Flurry": 2.0,
-    "Backstab": 33.1611,
-    "spell 11337": 39.7648,
-    "Thistle Tea": 1.0,
-    "Garrote": 1.0,
-    "Vanish": 1.0,
-    "Cold Blood": 0.7072,
+    "spell 11354": 51.4468,
     "item 250943": 2.0,
-    "spell 11354": 51.4468
+    "Backstab": 33.1611,
+    "Shank": 18.2517,
+    "spell 11337": 39.7648,
+    "Eviscerate": 14.4027,
+    "Vanish": 1.0,
+    "Auto Attack": 325.2893,
+    "Cold Blood": 0.7072,
+    "Thistle Tea": 1.0,
+    "Blade Flurry": 2.0,
+    "Garrote": 1.0
    },
    "raid_shares": {
     "Auto Attack": 0.4227,
@@ -70,7 +70,7 @@
     "Garrote": 0.0084,
     "Dragonbreath Chili": 0.0046
    },
-   "raid_fp": "6989e00175fc8cd3",
+   "raid_fp": "0a8731587309ad25",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-daggers-prebis.gear.json",
     "sha": "1e7fe748284251f8",
@@ -90,30 +90,30 @@
    },
    "raid_spell_casts": {
     "11281": 33.1611,
-    "6774": 10.2982,
-    "1857": 1.0,
     "11300": 14.4027,
     "11354": 51.4468,
     "1329549": 18.2517,
-    "11337": 39.7648,
-    "13877": 2.0,
+    "6774": 10.2982,
     "14177": 0.7072,
-    "11290": 1.0
+    "13877": 2.0,
+    "11290": 1.0,
+    "1857": 1.0,
+    "11337": 39.7648
    },
    "raid_casts": {
     "Backstab": 33.1611,
-    "Slice and Dice": 10.2982,
-    "Vanish": 1.0,
     "Eviscerate": 14.4027,
-    "item 250943": 2.0,
     "spell 11354": 51.4468,
     "Shank": 18.2517,
-    "spell 11337": 39.7648,
-    "Blade Flurry": 2.0,
-    "Auto Attack": 325.2893,
+    "Slice and Dice": 10.2982,
     "Cold Blood": 0.7072,
+    "item 250943": 2.0,
+    "Auto Attack": 325.2893,
+    "Blade Flurry": 2.0,
     "Garrote": 1.0,
-    "Thistle Tea": 1.0
+    "Vanish": 1.0,
+    "Thistle Tea": 1.0,
+    "spell 11337": 39.7648
    },
    "raid_shares": {
     "Auto Attack": 0.4227,
@@ -128,7 +128,7 @@
     "Garrote": 0.0084,
     "Dragonbreath Chili": 0.0046
    },
-   "raid_fp": "b1efb368f953b939",
+   "raid_fp": "bef9522691c65b9e",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-daggers-prebis.gear.json",
     "sha": "1e7fe748284251f8",
@@ -147,29 +147,29 @@
     "seed2": 983.0233052504875
    },
    "raid_spell_casts": {
-    "1857": 1.0,
-    "11354": 87.3035,
-    "11300": 16.6784,
-    "13877": 2.0,
     "6774": 10.233300000000002,
-    "1329549": 22.6612,
-    "11281": 38.3255,
+    "11300": 16.6784,
+    "1857": 1.0,
     "11337": 82.055,
-    "11290": 1.0
+    "11354": 87.3035,
+    "1329549": 22.6612,
+    "11290": 1.0,
+    "13877": 2.0,
+    "11281": 38.3255
    },
    "raid_casts": {
-    "Vanish": 1.0,
-    "spell 11354": 87.3035,
-    "Eviscerate": 16.6784,
-    "Blade Flurry": 2.0,
-    "Slice and Dice": 10.233300000000002,
-    "Auto Attack": 325.6347,
     "Thistle Tea": 1.0,
-    "Shank": 22.6612,
-    "item 250943": 2.0,
-    "Backstab": 38.3255,
+    "Slice and Dice": 10.233300000000002,
+    "Eviscerate": 16.6784,
+    "Vanish": 1.0,
+    "Auto Attack": 325.6347,
     "spell 11337": 82.055,
-    "Garrote": 1.0
+    "spell 11354": 87.3035,
+    "Shank": 22.6612,
+    "Garrote": 1.0,
+    "Blade Flurry": 2.0,
+    "Backstab": 38.3255,
+    "item 250943": 2.0
    },
    "raid_shares": {
     "Auto Attack": 0.3609,
@@ -184,7 +184,7 @@
     "Garrote": 0.0108,
     "Dragonbreath Chili": 0.0041
    },
-   "raid_fp": "dc3329eb85d2eafb",
+   "raid_fp": "05ce1be17fd15444",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-daggers-prebis.gear.json",
     "sha": "1e7fe748284251f8",
@@ -203,29 +203,29 @@
     "seed2": 995.8524047985876
    },
    "raid_spell_casts": {
-    "11281": 38.4339,
-    "11290": 1.0,
-    "1329549": 18.2417,
     "6774": 9.7347,
-    "1857": 1.0,
-    "11354": 75.3421,
+    "11290": 1.0,
     "14177": 0.9986,
+    "11354": 75.3421,
     "11300": 21.9643,
-    "11337": 73.8225
+    "11281": 38.4339,
+    "11337": 73.8225,
+    "1329549": 18.2417,
+    "1857": 1.0
    },
    "raid_casts": {
-    "Backstab": 38.4339,
-    "Garrote": 1.0,
-    "Shank": 18.2417,
     "Slice and Dice": 9.7347,
-    "Vanish": 1.0,
-    "spell 11354": 75.3421,
-    "Cold Blood": 0.9986,
     "Auto Attack": 309.90999999999997,
+    "Garrote": 1.0,
+    "Cold Blood": 0.9986,
+    "spell 11354": 75.3421,
     "Eviscerate": 21.9643,
-    "Thistle Tea": 1.0,
+    "Backstab": 38.4339,
     "spell 11337": 73.8225,
-    "item 250943": 2.0
+    "Shank": 18.2417,
+    "Vanish": 1.0,
+    "item 250943": 2.0,
+    "Thistle Tea": 1.0
    },
    "raid_shares": {
     "Auto Attack": 0.3335,
@@ -240,7 +240,7 @@
     "Garrote": 0.0106,
     "Dragonbreath Chili": 0.0039
    },
-   "raid_fp": "bc9072cb2cec1a24",
+   "raid_fp": "f7944fc830725362",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-combat-prebis.gear.json",
     "sha": "af4a2ee0c70a32e7",
@@ -259,29 +259,29 @@
     "seed2": 1058.1694475074694
    },
    "raid_spell_casts": {
+    "11354": 92.7543,
     "6774": 9.0894,
     "11300": 30.8126,
-    "1241584": 42.899,
     "14177": 1.0017,
-    "11354": 92.7543,
     "11337": 77.6852,
-    "11290": 1.0,
+    "1329549": 18.2037,
     "1857": 1.0,
-    "1329549": 18.2037
+    "1241584": 42.899,
+    "11290": 1.0
    },
    "raid_casts": {
+    "spell 11354": 92.7543,
     "Slice and Dice": 9.0894,
+    "item 250943": 2.0,
     "Eviscerate": 30.8126,
-    "Mutilate": 42.899,
     "Auto Attack": 309.5797,
     "Cold Blood": 1.0017,
-    "spell 11354": 92.7543,
     "spell 11337": 77.6852,
-    "Garrote": 1.0,
-    "item 250943": 2.0,
-    "Vanish": 1.0,
+    "Shank": 18.2037,
     "Thistle Tea": 0.9911,
-    "Shank": 18.2037
+    "Vanish": 1.0,
+    "Mutilate": 42.899,
+    "Garrote": 1.0
    },
    "raid_shares": {
     "Eviscerate": 0.2497,
@@ -297,7 +297,7 @@
     "spell 18980": 0.005,
     "Dragonbreath Chili": 0.0039
    },
-   "raid_fp": "3c212ec6d495109b",
+   "raid_fp": "b8a1da022476d041",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-assassination-prebis.gear.json",
     "sha": "7d6aed773933c1fa",
@@ -316,31 +316,31 @@
     "seed2": 862.0071751066997
    },
    "raid_spell_casts": {
-    "11337": 42.0138,
-    "11300": 13.9716,
-    "11290": 1.0,
     "13877": 2.0,
-    "1857": 1.0,
-    "6774": 10.7442,
+    "11300": 13.9716,
     "11281": 41.9816,
+    "6774": 10.7442,
+    "1857": 1.0,
+    "11337": 42.0138,
     "11354": 52.8418,
-    "1329549": 22.6601,
-    "13750": 1.0
+    "13750": 1.0,
+    "11290": 1.0,
+    "1329549": 22.6601
    },
    "raid_casts": {
-    "spell 11337": 42.0138,
-    "Eviscerate": 13.9716,
-    "Garrote": 1.0,
     "Blade Flurry": 2.0,
-    "Vanish": 1.0,
-    "Auto Attack": 326.5387,
+    "Eviscerate": 13.9716,
     "Thistle Tea": 1.0,
-    "Slice and Dice": 10.7442,
     "Backstab": 41.9816,
+    "Slice and Dice": 10.7442,
+    "Vanish": 1.0,
+    "spell 11337": 42.0138,
     "spell 11354": 52.8418,
-    "Shank": 22.6601,
+    "Auto Attack": 326.5387,
     "Adrenaline Rush": 1.0,
-    "item 250943": 2.0
+    "item 250943": 2.0,
+    "Garrote": 1.0,
+    "Shank": 22.6601
    },
    "raid_shares": {
     "Auto Attack": 0.4241,
@@ -355,7 +355,7 @@
     "Garrote": 0.0084,
     "Dragonbreath Chili": 0.0047
    },
-   "raid_fp": "d500f608a559670e",
+   "raid_fp": "6d5f90065b5e3559",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-daggers-prebis.gear.json",
     "sha": "1e7fe748284251f8",
@@ -374,31 +374,31 @@
     "seed2": 960.3569694045507
    },
    "raid_spell_casts": {
+    "13877": 2.0,
     "11300": 17.4823,
-    "11290": 1.0,
-    "11337": 42.2921,
-    "6774": 10.1783,
     "13750": 1.0,
-    "1329549": 22.6751,
-    "11281": 40.3318,
-    "1857": 1.0,
     "11354": 52.7964,
-    "13877": 2.0
+    "6774": 10.1783,
+    "11337": 42.2921,
+    "11281": 40.3318,
+    "1329549": 22.6751,
+    "11290": 1.0,
+    "1857": 1.0
    },
    "raid_casts": {
+    "Blade Flurry": 2.0,
     "Eviscerate": 17.4823,
-    "Garrote": 1.0,
-    "spell 11337": 42.2921,
-    "Slice and Dice": 10.1783,
-    "item 250943": 2.0,
+    "Thistle Tea": 1.0,
     "Adrenaline Rush": 1.0,
+    "spell 11354": 52.7964,
+    "Slice and Dice": 10.1783,
+    "spell 11337": 42.2921,
+    "Backstab": 40.3318,
     "Shank": 22.6751,
     "Auto Attack": 325.54110000000003,
-    "Backstab": 40.3318,
+    "Garrote": 1.0,
     "Vanish": 1.0,
-    "spell 11354": 52.7964,
-    "Thistle Tea": 1.0,
-    "Blade Flurry": 2.0
+    "item 250943": 2.0
    },
    "raid_shares": {
     "Auto Attack": 0.3731,
@@ -413,7 +413,7 @@
     "Garrote": 0.0089,
     "Dragonbreath Chili": 0.0042
    },
-   "raid_fp": "b3ee4cefb3ed26ba",
+   "raid_fp": "d06751fd078c7750",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-daggers-prebis.gear.json",
     "sha": "1e7fe748284251f8",
@@ -432,36 +432,36 @@
     "seed2": 1057.5198202464073
    },
    "raid_spell_casts": {
-    "1325758": 13.808800000000002,
     "6774": 12.689400000000001,
-    "11290": 6.7046,
-    "14278": 5.5731,
-    "11337": 40.8595,
-    "16511": 38.1691,
     "14183": 3.0,
-    "11281": 4.147,
-    "1857": 1.8155,
+    "14278": 5.5731,
     "11275": 8.2335,
-    "14185": 1.0,
+    "1857": 1.8155,
+    "1325758": 13.808800000000002,
+    "11337": 40.8595,
+    "11281": 4.147,
+    "16511": 38.1691,
     "1329549": 17.5301,
-    "11354": 47.5415
+    "11354": 47.5415,
+    "11290": 6.7046,
+    "14185": 1.0
    },
    "raid_casts": {
+    "Slice and Dice": 12.689400000000001,
+    "Premeditation": 3.0,
+    "Ghostly Strike": 5.5731,
+    "Rupture": 8.2335,
+    "Vanish": 1.8155,
     "Death Mark": 13.808800000000002,
     "Auto Attack": 310.1037,
-    "Slice and Dice": 12.689400000000001,
-    "Garrote": 6.7046,
     "item 250943": 2.0,
-    "Ghostly Strike": 5.5731,
     "spell 11337": 40.8595,
-    "Hemorrhage": 38.1691,
-    "Premeditation": 3.0,
     "Backstab": 4.147,
-    "Vanish": 1.8155,
-    "Rupture": 8.2335,
-    "Preparation": 1.0,
+    "Hemorrhage": 38.1691,
     "Shank": 17.5301,
     "spell 11354": 47.5415,
+    "Garrote": 6.7046,
+    "Preparation": 1.0,
     "Thistle Tea": 1.0
    },
    "raid_shares": {
@@ -480,7 +480,7 @@
     "Shank": 0.0059,
     "Dragonbreath Chili": 0.0036
    },
-   "raid_fp": "7dda5b62c08adcb2",
+   "raid_fp": "af3de94e78095439",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-subtlety-prebis.gear.json",
     "sha": "83837aff601f73fe",
@@ -499,37 +499,37 @@
     "seed2": 1089.3566094244707
    },
    "raid_spell_casts": {
-    "1329549": 17.3211,
-    "14185": 1.0,
-    "16511": 38.6076,
     "6774": 8.6435,
+    "14185": 1.0,
+    "11275": 8.4119,
+    "11281": 5.0973,
+    "11354": 47.8073,
+    "14278": 5.6564,
+    "16511": 38.6076,
+    "1857": 1.7099,
     "11337": 41.5577,
     "11290": 6.7593,
     "14183": 3.0,
-    "14278": 5.6564,
-    "11354": 47.8073,
-    "11275": 8.4119,
     "1325758": 14.5631,
-    "11281": 5.0973,
-    "1857": 1.7099
+    "1329549": 17.3211
    },
    "raid_casts": {
-    "Shank": 17.3211,
-    "Preparation": 1.0,
-    "Hemorrhage": 38.6076,
     "Slice and Dice": 8.6435,
+    "Preparation": 1.0,
+    "Rupture": 8.4119,
+    "Backstab": 5.0973,
+    "Auto Attack": 313.3198,
+    "spell 11354": 47.8073,
+    "Ghostly Strike": 5.6564,
+    "Hemorrhage": 38.6076,
+    "Vanish": 1.7099,
     "Thistle Tea": 1.0,
     "spell 11337": 41.5577,
     "Garrote": 6.7593,
-    "Premeditation": 3.0,
-    "Auto Attack": 313.3198,
-    "Ghostly Strike": 5.6564,
-    "spell 11354": 47.8073,
-    "Rupture": 8.4119,
-    "Death Mark": 14.5631,
     "item 250943": 2.0,
-    "Backstab": 5.0973,
-    "Vanish": 1.7099
+    "Premeditation": 3.0,
+    "Death Mark": 14.5631,
+    "Shank": 17.3211
    },
    "raid_shares": {
     "Auto Attack": 0.2353,
@@ -547,7 +547,7 @@
     "Shank": 0.0056,
     "Dragonbreath Chili": 0.0035
    },
-   "raid_fp": "6fa3e70f5016bb26",
+   "raid_fp": "bbe2242fc7a987cd",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-subtlety-prebis.gear.json",
     "sha": "83837aff601f73fe",
@@ -566,29 +566,29 @@
     "seed2": 910.9465864735754
    },
    "raid_spell_casts": {
-    "6774": 10.6734,
-    "11354": 80.3018,
     "1857": 1.0,
     "11300": 13.354999999999999,
-    "11290": 1.0,
-    "11281": 39.7164,
+    "6774": 10.6734,
+    "1329549": 22.668,
     "13877": 2.0,
+    "11354": 80.3018,
     "11337": 72.9429,
-    "1329549": 22.668
+    "11281": 39.7164,
+    "11290": 1.0
    },
    "raid_casts": {
-    "Thistle Tea": 1.0,
-    "Slice and Dice": 10.6734,
-    "item 250943": 2.0,
-    "spell 11354": 80.3018,
     "Vanish": 1.0,
-    "Auto Attack": 326.07280000000003,
+    "Thistle Tea": 1.0,
     "Eviscerate": 13.354999999999999,
-    "Garrote": 1.0,
-    "Backstab": 39.7164,
+    "Auto Attack": 326.07280000000003,
+    "Slice and Dice": 10.6734,
+    "Shank": 22.668,
     "Blade Flurry": 2.0,
+    "spell 11354": 80.3018,
+    "item 250943": 2.0,
     "spell 11337": 72.9429,
-    "Shank": 22.668
+    "Backstab": 39.7164,
+    "Garrote": 1.0
    },
    "raid_shares": {
     "Auto Attack": 0.3861,
@@ -603,7 +603,7 @@
     "Garrote": 0.0077,
     "Dragonbreath Chili": 0.0044
    },
-   "raid_fp": "13112781ce0ba378",
+   "raid_fp": "d426e7aad4f4f023",
    "gear": {
     "file": "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-daggers-prebis.gear.json",
     "sha": "1e7fe748284251f8",
