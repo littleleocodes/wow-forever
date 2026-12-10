@@ -6,12 +6,6 @@
   "why": "racial effects off on request, so builds compare without the preset's race (user preference 2026-10-07: as unbiased as possible)"
  },
  {
-  "file": "sim/core/buffs/debuffs_auto_gen.go",
-  "replace": "var huntersMarkSpell = spelldata.MustFind(14325)\n",
-  "with": "var huntersMarkSpell = spelldata.MustFind(14324) // wow-forever patch: rank 3 (+98 ranged attack power) outvalues rank 4 (+71) in the client data; a hunter casts the stronger (audit 2 row 13)\n",
-  "why": "Hunter's Mark rank 3 gives +98 ranged attack power, rank 4 +71 (both in the official spell store); the raid debuff and the hunter's own mark used rank 4"
- },
- {
   "file": "sim/hunter/pets.go",
   "replace": "\thp.applyAttackSpeed(petAttackSpeeds[opts.PetAttackSpeed].Highest())\n",
   "with": "\tif foreverPetNormalize() { // wow-forever patch: Forever keeps a faster pet's swing damage whole (patches/forever/sim/hunter/forever_pet_rule.go)\n\t\thp.applyAttackSpeed(petAttackSpeeds[opts.PetAttackSpeed].Highest())\n\t} else if rank := petAttackSpeeds[opts.PetAttackSpeed].Highest(); rank != spelldata.Nil {\n\t\thp.applyPassiveAura(rank)\n\t}\n",

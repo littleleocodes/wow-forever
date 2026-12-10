@@ -261,10 +261,31 @@
   "incinerate-raid:incinerate-raid.base.apl.json": {}
  },
  "hunter": {
-  "mm-raid:turret.apl.json": {},
+  "mm-raid:turret.apl.json": {
+   "priority[5]": {
+    "messages": [
+     "Warning: Encounter only has 1 targets. Using that for Max Dots instead of 3"
+    ],
+    "line": "{\"multidot\": {\"spellId\": {\"spellId\": 13555, \"rank\": 8}, \"maxDots\": 3, \"maxOverlap\": {\"const\": {\"val\": \"0ms\"}}}}"
+   }
+  },
   "mm-raid:mm-raid-raid.apl.json": {},
-  "mm-lonewolf-raid:turret.apl.json": {},
-  "bm-raid:turret_hawk.apl.json": {},
+  "mm-lonewolf-raid:turret.apl.json": {
+   "priority[5]": {
+    "messages": [
+     "Warning: Encounter only has 1 targets. Using that for Max Dots instead of 3"
+    ],
+    "line": "{\"multidot\": {\"spellId\": {\"spellId\": 13555, \"rank\": 8}, \"maxDots\": 3, \"maxOverlap\": {\"const\": {\"val\": \"0ms\"}}}}"
+   }
+  },
+  "bm-raid:turret_hawk.apl.json": {
+   "priority[5]": {
+    "messages": [
+     "Warning: Encounter only has 1 targets. Using that for Max Dots instead of 3"
+    ],
+    "line": "{\"condition\": {\"cmp\": {\"op\": \"OpGt\", \"lhs\": {\"currentManaPercent\": {}}, \"rhs\": {\"const\": {\"val\": \"50%\"}}}}, \"multidot\": {\"spellId\": {\"spellId\": 13555, \"rank\": 8}, \"maxDots\": 3, \"maxOverlap\": {\"const\": {\"val\": \"0ms\"}}}}"
+   }
+  },
   "melee-dps:melee.apl.json": {},
   "survival-pet-raid:melee.apl.json": {}
  },

@@ -56,7 +56,9 @@ ENTRIES = {
 # DPS). Only the aura moves: the hunter still casts rank 4 (hunters_mark.go registers HuntersMark.Highest(), 14325), so the casts keep
 # 14325. Until the evening of 2026-11-20 the swap moved the casts too (PATCH_RANKS, a text swap): no spell 14324 is registered, both cast
 # lines were dropped and the boss never carried the mark (hunter entries 1-9% low, Expose Prey reading 0; deep-runs/mark_cast_fix_1120.py).
-PATCH_AURAS = {14325: 14324}
+# Since 2026-12-09 (stage D, page-audit R35) the mark patch is gone: client 71309 gives rank 4 +90 ranged attack power against rank 3's
+# +60, so the simulator's own rank 4 is right and no aura moves. The mapping stays as a hook for a future aura patch.
+PATCH_AURAS = {}
 
 
 def patch_auras(rot):

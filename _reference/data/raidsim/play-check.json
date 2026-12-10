@@ -1,13 +1,13 @@
 {
  "hunter": {
   "mm-raid": {
-   "fingerprint": "2ca7b15be9af393a",
+   "fingerprint": "6db781e2360e793a",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/hunter/mm-raid-raid.apl.json",
    "builds": {
     "bm-mm-raid": {
-     "dps": 921.68,
+     "dps": 927.42,
      "never_cast": [
       "prepull[4] Sniper Shot (1310786): talent not taken",
       "priority[8] Multi-Shot (2643): switch off (Use Multi-Shot)"
@@ -28,8 +28,8 @@
      },
      "simulator_rotation": {
       "DPS": [
-       921.68,
-       921.52,
+       927.42,
+       927.26,
        "turret_hawk.apl.json"
       ]
      },
@@ -39,8 +39,8 @@
       "Serpent Sting": 12.04,
       "Arcane Shot": 9.52,
       "Hunter's Mark": 2,
-      "Aspect of the Hawk": 1,
-      "Track Elementals": 1
+      "Track Elementals": 1,
+      "Aspect of the Hawk": 1
      },
      "procs_and_triggered": {
       "Rapid Fire": 1
@@ -58,9 +58,9 @@
       "14287": 9.52,
       "17261": 5.47,
       "14325": 2.0,
+      "19880": 1.0,
       "3045": 1.0,
       "14322": 1.0,
-      "19880": 1.0,
       "23110": 1.0
      },
      "cooldown_bound": [
@@ -119,7 +119,7 @@
      "explain": []
     },
     "bm-mm-full-buffs-raid": {
-     "dps": 891.9,
+     "dps": 898.06,
      "never_cast": [
       "prepull[4] Sniper Shot (1310786): talent not taken",
       "priority[5] Summon Hawk (1293527): talent not taken",
@@ -141,8 +141,8 @@
      },
      "simulator_rotation": {
       "DPS": [
-       891.9,
-       891.88,
+       898.06,
+       898.05,
        "turret_hawk.apl.json"
       ]
      },
@@ -151,8 +151,8 @@
       "Aimed Shot": 22.58,
       "Serpent Sting": 12.07,
       "Hunter's Mark": 2,
-      "Track Elementals": 1,
-      "Aspect of the Hawk": 1
+      "Aspect of the Hawk": 1,
+      "Track Elementals": 1
      },
      "procs_and_triggered": {
       "Rapid Fire": 1
@@ -169,9 +169,9 @@
       "13555": 12.07,
       "17261": 6.23,
       "14325": 2.0,
+      "14322": 1.0,
       "19880": 1.0,
       "3045": 1.0,
-      "14322": 1.0,
       "23110": 1.0
      },
      "cooldown_bound": [
@@ -219,7 +219,7 @@
      "explain": []
     },
     "opt-mm-raid-raid-dps": {
-     "dps": 885.76,
+     "dps": 891.4,
      "never_cast": [
       "prepull[4] Sniper Shot (1310786): talent not taken",
       "priority[5] Summon Hawk (1293527): talent not taken",
@@ -244,8 +244,8 @@
      },
      "simulator_rotation": {
       "DPS": [
-       885.76,
-       885.71,
+       891.4,
+       891.35,
        "turret.apl.json"
       ]
      },
@@ -272,11 +272,11 @@
       "20904": 22.71,
       "13555": 12.1,
       "17261": 5.5,
-      "19574": 2.0,
       "14325": 2.0,
+      "19574": 2.0,
       "19880": 1.0,
-      "3045": 1.0,
       "14322": 1.0,
+      "3045": 1.0,
       "23110": 1.0
      },
      "cooldown_bound": [
@@ -332,7 +332,7 @@
      "explain": []
     },
     "marksmanship-ml-raid": {
-     "dps": 993.19,
+     "dps": 1000.3,
      "never_cast": [
       "priority[5] Summon Hawk (1293527): talent not taken",
       "priority[8] Multi-Shot (2643): switch off (Use Multi-Shot)"
@@ -351,8 +351,8 @@
      },
      "simulator_rotation": {
       "DPS": [
-       993.19,
-       991.2,
+       1000.3,
+       998.3,
        "turret.apl.json"
       ]
      },
@@ -448,16 +448,16 @@
    "rotation_fail": [],
    "simulator_rotation": "default.apl.json, turret.apl.json, turret_hawk.apl.json, melee.apl.json",
    "fail": [],
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "mm-lonewolf-raid": {
-   "fingerprint": "d4fa2f92e51fc741",
+   "fingerprint": "354f285d3356eb03",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/hunter/upstream/turret.apl.json",
    "builds": {
     "mm-lone-wolf-raid": {
-     "dps": 965.77,
+     "dps": 973.78,
      "never_cast": [
       "priority[2] Volley (14295): condition never held",
       "priority[3] Multi-Shot (2643): condition never held",
@@ -481,8 +481,8 @@
       "Serpent Sting": 11.69,
       "Sniper Shot": 9.97,
       "Hunter's Mark": 2,
-      "Track Elementals": 1,
-      "Aspect of the Hawk": 1
+      "Aspect of the Hawk": 1,
+      "Track Elementals": 1
      },
      "procs_and_triggered": {
       "Rapid Fire": 1.3
@@ -495,8 +495,8 @@
       "1310786": 9.97,
       "14325": 2.0,
       "3045": 1.3,
-      "19880": 1.0,
-      "14322": 1.0
+      "14322": 1.0,
+      "19880": 1.0
      },
      "cooldown_bound": [
       {
@@ -541,7 +541,7 @@
      "explain": []
     },
     "opt-mm-lonewolf-raid-raid-dps": {
-     "dps": 914.98,
+     "dps": 922.6,
      "never_cast": [
       "priority[2] Volley (14295): condition never held",
       "priority[3] Multi-Shot (2643): condition never held",
@@ -570,8 +570,8 @@
       "Serpent Sting": 11.47,
       "Sniper Shot": 10.28,
       "Hunter's Mark": 2,
-      "Aspect of the Hawk": 1,
-      "Track Elementals": 1
+      "Track Elementals": 1,
+      "Aspect of the Hawk": 1
      },
      "procs_and_triggered": {
       "Rapid Fire": 1.3
@@ -584,8 +584,8 @@
       "1310786": 10.28,
       "14325": 2.0,
       "3045": 1.3,
-      "14322": 1.0,
-      "19880": 1.0
+      "19880": 1.0,
+      "14322": 1.0
      },
      "cooldown_bound": [
       {
@@ -627,7 +627,7 @@
      "explain": []
     },
     "marksmanship-ml-raid": {
-     "dps": 839.99,
+     "dps": 846.95,
      "never_cast": [
       "priority[2] Volley (14295): condition never held",
       "priority[3] Multi-Shot (2643): condition never held",
@@ -653,8 +653,8 @@
       "Serpent Sting": 11.68,
       "Sniper Shot": 9.96,
       "Hunter's Mark": 2,
-      "Track Elementals": 1,
-      "Aspect of the Hawk": 1
+      "Aspect of the Hawk": 1,
+      "Track Elementals": 1
      },
      "procs_and_triggered": {
       "Rapid Fire": 1.3
@@ -667,8 +667,8 @@
       "1310786": 9.96,
       "14325": 2.0,
       "3045": 1.3,
-      "19880": 1.0,
-      "14322": 1.0
+      "14322": 1.0,
+      "19880": 1.0
      },
      "cooldown_bound": [
       {
@@ -717,7 +717,7 @@
      ]
     },
     "marksmanship-lone-wolf-sim-raid": {
-     "dps": 958.74,
+     "dps": 966.69,
      "never_cast": [
       "priority[2] Volley (14295): condition never held",
       "priority[3] Multi-Shot (2643): condition never held",
@@ -741,8 +741,8 @@
       "Serpent Sting": 11.68,
       "Sniper Shot": 9.97,
       "Hunter's Mark": 2,
-      "Track Elementals": 1,
-      "Aspect of the Hawk": 1
+      "Aspect of the Hawk": 1,
+      "Track Elementals": 1
      },
      "procs_and_triggered": {
       "Rapid Fire": 1.3
@@ -755,8 +755,8 @@
       "1310786": 9.97,
       "14325": 2.0,
       "3045": 1.3,
-      "19880": 1.0,
-      "14322": 1.0
+      "14322": 1.0,
+      "19880": 1.0
      },
      "cooldown_bound": [
       {
@@ -806,16 +806,16 @@
    "fail": [
     "opt-mm-lonewolf-raid-raid-dps"
    ],
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "bm-raid": {
-   "fingerprint": "a66e6d337ad42230",
+   "fingerprint": "2d979f3c24ce2e90",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/hunter/upstream/turret_hawk.apl.json",
    "builds": {
     "mm-hawk-raid": {
-     "dps": 927.59,
+     "dps": 933.33,
      "never_cast": [
       "priority[2] Volley (14295): condition never held",
       "priority[3] Multi-Shot (2643): condition never held"
@@ -842,8 +842,8 @@
       "Serpent Sting": 12.1,
       "Arcane Shot": 9.48,
       "Hunter's Mark": 2,
-      "Track Elementals": 1,
-      "Aspect of the Hawk": 1
+      "Aspect of the Hawk": 1,
+      "Track Elementals": 1
      },
      "procs_and_triggered": {
       "Rapid Fire": 1
@@ -861,9 +861,9 @@
       "14287": 9.48,
       "17261": 6.24,
       "14325": 2.0,
-      "19880": 1.0,
       "14322": 1.0,
       "3045": 1.0,
+      "19880": 1.0,
       "23110": 1.0
      },
      "cooldown_bound": [
@@ -919,7 +919,7 @@
      "explain": []
     },
     "beast-mastery-ml-raid": {
-     "dps": 963.97,
+     "dps": 969.48,
      "never_cast": [
       "priority[2] Volley (14295): condition never held",
       "priority[3] Multi-Shot (2643): condition never held"
@@ -946,8 +946,8 @@
       "Serpent Sting": 11.94,
       "Arcane Shot": 9.58,
       "Hunter's Mark": 2,
-      "Aspect of the Hawk": 1,
-      "Track Elementals": 1
+      "Track Elementals": 1,
+      "Aspect of the Hawk": 1
      },
      "procs_and_triggered": {
       "Bestial Wrath": 2,
@@ -965,11 +965,11 @@
       "13555": 11.94,
       "14287": 9.58,
       "17261": 5.45,
-      "19574": 2.0,
       "14325": 2.0,
-      "14322": 1.0,
+      "19574": 2.0,
       "3045": 1.0,
       "19880": 1.0,
+      "14322": 1.0,
       "23110": 1.0
      },
      "cooldown_bound": [
@@ -1036,7 +1036,7 @@
      "explain": []
     },
     "beast-marks-ml-raid": {
-     "dps": 964.35,
+     "dps": 970.07,
      "never_cast": [
       "priority[2] Volley (14295): condition never held",
       "priority[3] Multi-Shot (2643): condition never held"
@@ -1063,8 +1063,8 @@
       "Serpent Sting": 11.94,
       "Arcane Shot": 9.57,
       "Hunter's Mark": 2,
-      "Aspect of the Hawk": 1,
-      "Track Elementals": 1
+      "Track Elementals": 1,
+      "Aspect of the Hawk": 1
      },
      "procs_and_triggered": {
       "Rapid Fire": 1
@@ -1082,9 +1082,9 @@
       "14287": 9.57,
       "17261": 5.47,
       "14325": 2.0,
-      "3045": 1.0,
-      "14322": 1.0,
       "19880": 1.0,
+      "14322": 1.0,
+      "3045": 1.0,
       "23110": 1.0
      },
      "cooldown_bound": [
@@ -1146,16 +1146,16 @@
    "rotation_fail": [],
    "simulator_rotation": "the entry's raid rotation is the simulator's own (turret_hawk.apl.json)",
    "fail": [],
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "melee-dps": {
-   "fingerprint": "acea4fcfbf9ae656",
+   "fingerprint": "1bc42e8ea4ea605b",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/hunter/upstream/melee.apl.json",
    "builds": {
     "melee-survival-raid": {
-     "dps": 913.15,
+     "dps": 914.67,
      "never_cast": [
       "priority[1] Explosive Trap (14317): condition never held",
       "priority[2] Volley (14295): condition never held",
@@ -1181,9 +1181,9 @@
       "Immolation Trap": 10.06,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.14,
-      "Multi-Shot": 1,
       "Aspect of the Beast": 1,
-      "Track Elementals": 1
+      "Track Elementals": 1,
+      "Multi-Shot": 1
      },
      "procs_and_triggered": {
       "Raptor Strike": 24.04,
@@ -1199,10 +1199,10 @@
       "14305": 10.06,
       "14325": 2.0,
       "14287": 1.14,
-      "2643": 1.0,
-      "3045": 1.0,
       "1299447": 1.0,
-      "19880": 1.0
+      "19880": 1.0,
+      "2643": 1.0,
+      "3045": 1.0
      },
      "cooldown_bound": [
       {
@@ -1267,7 +1267,7 @@
      ]
     },
     "opt-melee-dps-raid-dps": {
-     "dps": 866.97,
+     "dps": 868.31,
      "never_cast": [
       "priority[1] Explosive Trap (14317): condition never held",
       "priority[2] Volley (14295): condition never held",
@@ -1294,9 +1294,9 @@
       "Immolation Trap": 6.23,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.2,
+      "Aspect of the Beast": 1,
       "Track Elementals": 1,
-      "Multi-Shot": 1,
-      "Aspect of the Beast": 1
+      "Multi-Shot": 1
      },
      "procs_and_triggered": {
       "Raptor Strike": 24.07,
@@ -1312,10 +1312,10 @@
       "14305": 6.23,
       "14325": 2.0,
       "14287": 1.2,
-      "19880": 1.0,
-      "2643": 1.0,
       "1299447": 1.0,
-      "3045": 1.0
+      "3045": 1.0,
+      "19880": 1.0,
+      "2643": 1.0
      },
      "cooldown_bound": [
       {
@@ -1359,26 +1359,26 @@
        "at_most": 31
       },
       {
-       "spell": "Multi-Shot",
-       "id": 2643,
-       "casts": 1.0,
-       "cooldown": 6.0,
-       "effective": 6.0,
-       "at_most": 31
-      },
-      {
        "spell": "Rapid Fire",
        "id": 3045,
        "casts": 1.0,
        "cooldown": 300.0,
        "effective": 300.0,
        "at_most": 1
+      },
+      {
+       "spell": "Multi-Shot",
+       "id": 2643,
+       "casts": 1.0,
+       "cooldown": 6.0,
+       "effective": 6.0,
+       "at_most": 31
       }
      ],
      "explain": []
     },
     "survival-raid": {
-     "dps": 870.58,
+     "dps": 872.07,
      "never_cast": [
       "priority[1] Explosive Trap (14317): condition never held",
       "priority[2] Volley (14295): condition never held",
@@ -1405,9 +1405,9 @@
       "Immolation Trap": 10.06,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.14,
-      "Multi-Shot": 1,
       "Aspect of the Beast": 1,
-      "Track Elementals": 1
+      "Track Elementals": 1,
+      "Multi-Shot": 1
      },
      "procs_and_triggered": {
       "Raptor Strike": 24.04,
@@ -1423,10 +1423,10 @@
       "14305": 10.06,
       "14325": 2.0,
       "14287": 1.14,
-      "2643": 1.0,
       "1299447": 1.0,
+      "3045": 1.0,
       "19880": 1.0,
-      "3045": 1.0
+      "2643": 1.0
      },
      "cooldown_bound": [
       {
@@ -1470,20 +1470,20 @@
        "at_most": 31
       },
       {
-       "spell": "Multi-Shot",
-       "id": 2643,
-       "casts": 1.0,
-       "cooldown": 6.0,
-       "effective": 6.0,
-       "at_most": 31
-      },
-      {
        "spell": "Rapid Fire",
        "id": 3045,
        "casts": 1.0,
        "cooldown": 300.0,
        "effective": 300.0,
        "at_most": 1
+      },
+      {
+       "spell": "Multi-Shot",
+       "id": 2643,
+       "casts": 1.0,
+       "cooldown": 6.0,
+       "effective": 6.0,
+       "at_most": 31
       }
      ],
      "explain": [
@@ -1491,7 +1491,7 @@
      ]
     },
     "survival-ml-parse": {
-     "dps": 866.55,
+     "dps": 867.99,
      "never_cast": [
       "priority[1] Explosive Trap (14317): condition never held",
       "priority[2] Volley (14295): condition never held",
@@ -1518,8 +1518,8 @@
       "Immolation Trap": 10.06,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.13,
-      "Aspect of the Beast": 1,
       "Track Elementals": 1,
+      "Aspect of the Beast": 1,
       "Multi-Shot": 1
      },
      "procs_and_triggered": {
@@ -1536,8 +1536,8 @@
       "14305": 10.06,
       "14325": 2.0,
       "14287": 1.13,
-      "1299447": 1.0,
       "19880": 1.0,
+      "1299447": 1.0,
       "3045": 1.0,
       "2643": 1.0
      },
@@ -1604,7 +1604,7 @@
      ]
     },
     "beast-survival-open-raid": {
-     "dps": 898.4,
+     "dps": 899.97,
      "never_cast": [
       "priority[1] Explosive Trap (14317): condition never held",
       "priority[2] Volley (14295): condition never held"
@@ -1631,9 +1631,9 @@
       "Immolation Trap": 7.62,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.17,
+      "Aspect of the Beast": 1,
       "Track Elementals": 1,
-      "Multi-Shot": 1,
-      "Aspect of the Beast": 1
+      "Multi-Shot": 1
      },
      "procs_and_triggered": {
       "Raptor Strike": 24.1,
@@ -1650,10 +1650,10 @@
       "14305": 7.62,
       "14325": 2.0,
       "14287": 1.17,
-      "19880": 1.0,
-      "2643": 1.0,
+      "1299447": 1.0,
       "3045": 1.0,
-      "1299447": 1.0
+      "19880": 1.0,
+      "2643": 1.0
      },
      "cooldown_bound": [
       {
@@ -1705,20 +1705,20 @@
        "at_most": 31
       },
       {
-       "spell": "Multi-Shot",
-       "id": 2643,
-       "casts": 1.0,
-       "cooldown": 6.0,
-       "effective": 6.0,
-       "at_most": 31
-      },
-      {
        "spell": "Rapid Fire",
        "id": 3045,
        "casts": 1.0,
        "cooldown": 300.0,
        "effective": 300.0,
        "at_most": 1
+      },
+      {
+       "spell": "Multi-Shot",
+       "id": 2643,
+       "casts": 1.0,
+       "cooldown": 6.0,
+       "effective": 6.0,
+       "at_most": 31
       }
      ],
      "explain": [
@@ -1729,16 +1729,16 @@
    "rotation_fail": [],
    "simulator_rotation": "the entry's raid rotation is the simulator's own (melee.apl.json)",
    "fail": [],
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "survival-pet-raid": {
-   "fingerprint": "9b606ee2ca3586eb",
+   "fingerprint": "4220e12b31a1d45c",
    "fights": 3000,
    "setting": "page",
    "rotation": "_reference/data/raidsim/apls/hunter/upstream/melee.apl.json",
    "builds": {
     "survival-raptor-raid": {
-     "dps": 995.47,
+     "dps": 996.96,
      "never_cast": [
       "priority[1] Explosive Trap (14317): condition never held",
       "priority[2] Volley (14295): condition never held"
@@ -1765,9 +1765,9 @@
       "Immolation Trap": 10.05,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.13,
-      "Multi-Shot": 1,
       "Track Elementals": 1,
-      "Aspect of the Beast": 1
+      "Aspect of the Beast": 1,
+      "Multi-Shot": 1
      },
      "procs_and_triggered": {
       "Raptor Strike": 24.02,
@@ -1789,10 +1789,10 @@
       "14325": 2.0,
       "17261": 1.89,
       "14287": 1.13,
-      "2643": 1.0,
-      "3045": 1.0,
       "19880": 1.0,
-      "1299447": 1.0
+      "1299447": 1.0,
+      "3045": 1.0,
+      "2643": 1.0
      },
      "cooldown_bound": [
       {
@@ -1852,20 +1852,20 @@
        "at_most": 31
       },
       {
-       "spell": "Multi-Shot",
-       "id": 2643,
-       "casts": 1.0,
-       "cooldown": 6.0,
-       "effective": 6.0,
-       "at_most": 31
-      },
-      {
        "spell": "Rapid Fire",
        "id": 3045,
        "casts": 1.0,
        "cooldown": 300.0,
        "effective": 300.0,
        "at_most": 1
+      },
+      {
+       "spell": "Multi-Shot",
+       "id": 2643,
+       "casts": 1.0,
+       "cooldown": 6.0,
+       "effective": 6.0,
+       "at_most": 31
       }
      ],
      "explain": [
@@ -1873,7 +1873,7 @@
      ]
     },
     "melee-survival-raid": {
-     "dps": 932.39,
+     "dps": 933.71,
      "never_cast": [
       "priority[1] Explosive Trap (14317): condition never held",
       "priority[2] Volley (14295): condition never held",
@@ -1899,9 +1899,9 @@
       "Immolation Trap": 10.04,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.13,
-      "Aspect of the Beast": 1,
       "Track Elementals": 1,
-      "Multi-Shot": 1
+      "Multi-Shot": 1,
+      "Aspect of the Beast": 1
      },
      "procs_and_triggered": {
       "Raptor Strike": 24.04,
@@ -1922,10 +1922,10 @@
       "14325": 2.0,
       "17261": 1.89,
       "14287": 1.13,
-      "1299447": 1.0,
       "19880": 1.0,
       "2643": 1.0,
-      "3045": 1.0
+      "3045": 1.0,
+      "1299447": 1.0
      },
      "cooldown_bound": [
       {
@@ -1998,7 +1998,7 @@
      ]
     },
     "beast-survival-sv-melee-preset-raid": {
-     "dps": 983.74,
+     "dps": 985.22,
      "never_cast": [
       "priority[1] Explosive Trap (14317): condition never held",
       "priority[2] Volley (14295): condition never held"
@@ -2025,9 +2025,9 @@
       "Immolation Trap": 10.05,
       "Hunter's Mark": 2,
       "Arcane Shot": 1.12,
-      "Track Elementals": 1,
+      "Aspect of the Beast": 1,
       "Multi-Shot": 1,
-      "Aspect of the Beast": 1
+      "Track Elementals": 1
      },
      "procs_and_triggered": {
       "Raptor Strike": 23.99,
@@ -2049,10 +2049,10 @@
       "14325": 2.0,
       "17261": 1.89,
       "14287": 1.12,
-      "19880": 1.0,
-      "2643": 1.0,
       "3045": 1.0,
-      "1299447": 1.0
+      "1299447": 1.0,
+      "2643": 1.0,
+      "19880": 1.0
      },
      "cooldown_bound": [
       {
@@ -2112,20 +2112,20 @@
        "at_most": 31
       },
       {
-       "spell": "Multi-Shot",
-       "id": 2643,
-       "casts": 1.0,
-       "cooldown": 6.0,
-       "effective": 6.0,
-       "at_most": 31
-      },
-      {
        "spell": "Rapid Fire",
        "id": 3045,
        "casts": 1.0,
        "cooldown": 300.0,
        "effective": 300.0,
        "at_most": 1
+      },
+      {
+       "spell": "Multi-Shot",
+       "id": 2643,
+       "casts": 1.0,
+       "cooldown": 6.0,
+       "effective": 6.0,
+       "at_most": 31
       }
      ],
      "explain": [
@@ -2136,7 +2136,7 @@
    "rotation_fail": [],
    "simulator_rotation": "the entry's raid rotation is the simulator's own (melee.apl.json)",
    "fail": [],
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   }
  },
  "mage": {
