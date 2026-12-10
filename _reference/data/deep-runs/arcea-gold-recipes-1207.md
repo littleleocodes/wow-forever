@@ -1,5 +1,8 @@
 # Arcea: the enchants and tailoring patterns worth buying or grinding for gold (draft, 2026-12-07)
 
+**Re-priced 2026-12-09** after Blizzard's profession hotfix of 2026-12-08 (119 of these recipes take fewer reagents) and on that day's
+market: `arcea-gold-recipes-1209.md`. This file stays as written on 2026-12-07.
+
 A draft for the Delegator. It changes nothing: no page, plan or To-do change until the user has seen it.
 
 **Data and what each tag means**

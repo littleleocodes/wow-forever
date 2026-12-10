@@ -31,6 +31,38 @@ def thresholds():
     return out
 
 
+_HOTFIX = {}
+
+
+def hotfix_reagents():
+    """{craft spell: [(item, count)]} from the live game's hotfix pushes (2026-12-09, stage D; the Delegator: Blizzard's profession hotfix
+    of 2026-12-08, push 114720, cut 191 recipes' reagents). Blizzard's recipe API and the client's base table still list the old amounts;
+    the game's own cache (hotfix_cache.py, DBCache.bin) holds the live rows. The newest valid row of each SpellReagents record wins.
+    Empty when the cache cannot be read, or with WOW_FOREVER_NO_HOTFIX_REAGENTS=1 (the planner as before, for comparisons)."""
+    import os
+    if os.environ.get("WOW_FOREVER_NO_HOTFIX_REAGENTS") == "1":
+        return {}
+    if "rows" not in _HOTFIX:
+        rows, newest = {}, {}
+        try:
+            import struct
+            import sys
+            if str(DATA) not in sys.path:
+                sys.path.append(str(DATA))
+            import hotfix_cache
+            for push, table, rec, valid, size, data in hotfix_cache.read()["records"]:
+                if table != "SpellReagents" or not valid or size < 52 or push < newest.get(rec, 0):
+                    continue
+                spell, = struct.unpack_from("<i", data, 0)
+                items, counts = struct.unpack_from("<8i", data, 4), struct.unpack_from("<8h", data, 36)
+                newest[rec] = push
+                rows[spell] = [(i, n) for i, n in zip(items, counts) if i]
+        except (OSError, ValueError, ImportError) as e:
+            print(f"  recipes: the game's hotfix cache could not be read ({type(e).__name__}); reagents as Blizzard's API lists them")
+        _HOTFIX["rows"] = rows
+    return _HOTFIX["rows"]
+
+
 PROFESSION_ID = {"Tailoring": 197, "Enchanting": 333, "Cooking": 185, "Alchemy": 171, "First Aid": 129, "Blacksmithing": 164,
                  "Leatherworking": 165, "Engineering": 202, "Mining": 186}
 
@@ -76,13 +108,14 @@ def forever_recipes(professions, region="us"):
             path.parent.mkdir(exist_ok=True)
             path.write_text(json.dumps(cache, separators=(",", ":")) + "\n", encoding="utf-8")   # saved after each profession
     sla = {int(r["ID"]): (int(r["Spell"]), int(r["TrivialSkillLineRankLow"])) for r in csv.DictReader(open(SLA, encoding="utf-8"))}
+    hot = hotfix_reagents()
     out = {}
     for prof in professions:
         for rid, r in ((cache.get(prof) or {}).get("recipes") or {}).items():
             if int(rid) in sla:
                 spell, yellow = sla[int(rid)]
                 out[spell] = {"recipe": int(rid), "profession": prof, "name": r["name"], "item": r["item"],
-                              "reagents": [(g[0], g[1]) for g in r["reagents"]], "yellow": yellow,
+                              "reagents": hot.get(spell) or [(g[0], g[1]) for g in r["reagents"]], "yellow": yellow,
                               "names": {g[0]: g[2] for g in r["reagents"] if len(g) > 2 and g[2]}}
     return out
 
@@ -163,10 +196,16 @@ def known_recipes(char, duckdb_path, cache):
                 rg = [(int(a), int(b)) for a, b in (x.split(":") for x in (reag or "").split(",") if ":" in x)]
                 out.append({"profession": prof, "spell": int(key[1:]), "name": name, "out_item": item, "reagents": rg})
             cache.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-            return out
+            return with_hotfix(out)
         except Exception as e:   # noqa: BLE001   (a lock held by the add-on's writer: the last copy)
             print(f"  recipes: the add-on database could not be read ({type(e).__name__}); using the last copy")
-    return json.loads(cache.read_text(encoding="utf-8")) if cache.exists() else []
+    return with_hotfix(json.loads(cache.read_text(encoding="utf-8")) if cache.exists() else [])
+
+
+def with_hotfix(recipes):
+    """The known recipes with the live game's hotfixed reagents (hotfix_reagents); the copy on disk stays as read."""
+    hot = hotfix_reagents()
+    return [{**r, "reagents": hot[r["spell"]]} if r.get("spell") in hot else r for r in recipes]
 
 
 def chance(yellow, grey, skill):
