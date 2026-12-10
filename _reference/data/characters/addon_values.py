@@ -695,11 +695,23 @@ def tank_errors(cls, w, e):
     return {k: round(x, 6) for k, x in sorted(se.items())}
 
 
+def tank_current(cls, name, w):
+    """(2026-12-10, lesson 4t) a tank weights file measured on another simulator pin or patch set (or before tank_weights.py stored them)
+    is refused, as raid_points refuses a raid point."""
+    sys.path.insert(0, str(RAID))
+    import setup as _setup
+    now = (_setup.GAMES["forever"]["commit"][:9], _setup.patch_hash())
+    if (w.get("pin"), w.get("patch_hash")) != now:
+        raise SystemExit(f"addon_values: {cls} weights/{name}: measured on simulator {w.get('pin')} patch set {w.get('patch_hash')}, now "
+                         f"{now[0]} {now[1]}: run characters/tank_weights.py again")
+
+
 def tank(cls, werr=None):
     f = HERE / "weights" / f"{cls}-tank.json"
     if not f.exists():
         return None
     w = json.loads(f.read_text(encoding="utf-8"))
+    tank_current(cls, f.name, w)
     sp = w["share_per_point"]
     b = builds_of(cls).get(w["build"])
     row = {"spec": "Protection" if cls != "druid" else "Feral Combat (bear)", "build": w["build"],
@@ -721,6 +733,7 @@ def tank(cls, werr=None):
         pw = json.loads(pf.read_text(encoding="utf-8"))
         if not pw.get("gear") or pw.get("build") != w["build"]:
             continue
+        tank_current(cls, fn, pw)
         psp = pw["share_per_point"]
         pts.append({"label": label, "set": pw["gear"].replace("\\", "/"), "item_stats": tank_item_stats(pw["gear"]),
                     "values": norm({TANK_STAT.get(k, k): x / psp["stamina"] for k, x in psp.items()}, "tank", cls),
@@ -989,7 +1002,7 @@ def raid_points(cls):
     raidsim/addon-weights.json (addon_weights.py: each page pick in the page setting at two gear points, True Pre-BiS and Easy Pre-BiS):
     the entry's values are the True Pre-BiS point's, "gear" carries both points with their item_stats, values and errors (the bench's
     weights_se over the unit's weight). A point whose set content or rotation file changed since it was measured is refused (the guard of
-    render's page_guard). None when the file has no rows for the class (the older readings then stand)."""
+    render's page_guard), and since 2026-12-10 one measured on another simulator pin or patch set. None when the file has no rows for the class (the older readings then stand)."""
     if not AW_FILE.exists():
         return None
     import hashlib
@@ -1001,6 +1014,10 @@ def raid_points(cls):
         return hashlib.sha256(json.dumps({"items": items, "bag": bag}, sort_keys=True).encode("utf-8")).hexdigest()[:16]
     aw = json.loads(AW_FILE.read_text(encoding="utf-8"))
     rows = [r for k, r in sorted(aw.get("rows", {}).items()) if r.get("class") == cls and not r.get("tank")]
+    # (2026-12-10, lesson 4t) a point measured on another simulator pin or patch set is refused like a changed set
+    sys.path.insert(0, str(RAID))
+    import setup as _setup
+    pin_now, patch_now = _setup.GAMES["forever"]["commit"][:9], _setup.patch_hash()
     if not rows:
         return None
     B = builds_of(cls)
@@ -1022,6 +1039,9 @@ def raid_points(cls):
             if content_sha(f, p.get("bag")) != p["content_sha"]:
                 raise SystemExit(f"addon_values: {cls} {r['spec']} {label}: {p['set']} changed since its stat values were measured: run "
                                  "raidsim/addon_weights.py again")
+            if (p.get("pin"), p.get("patch_hash")) != (pin_now, patch_now):
+                raise SystemExit(f"addon_values: {cls} {r['spec']} {label}: measured on simulator {p.get('pin')} patch set "
+                                 f"{p.get('patch_hash')}, now {pin_now} {patch_now}: run raidsim/addon_weights.py again")
             vals = sim_keys(p["weights"])
             if p.get("hit_below_cap") is not None:
                 vals["hit_rating_below_cap"] = p["hit_below_cap"]
@@ -1196,8 +1216,11 @@ def main():
                   "the beta (fight lab, raid simulator, healer lab), not measurements."),
          "classes": {}}
     for cls in CLASSES:
-        rp = raid_points(cls)   # (2026-12-01) the page picks' two gear points, when measured; else the older readings
-        o["classes"][cls] = {"leveling": leveling(cls), "raid": rp if rp is not None else raid(cls, below, page, werr), "heal": heal(cls, hv),
+        rp = raid_points(cls)   # (2026-12-01) the page picks' two gear points
+        if rp is None:   # (2026-12-10, the Delegator's (3)) no silent fallback to the older readings (page-stat-weights.json, 2026-11):
+            raise SystemExit(f"addon_values: {cls} has no rows in raidsim/addon-weights.json: run raidsim/addon_weights.py {cls}; "
+                             "the older readings (raid(), page-stat-weights.json) are not a fallback")   # the same failure as lesson 4t
+        o["classes"][cls] = {"leveling": leveling(cls), "raid": rp, "heal": heal(cls, hv),
                              "tank": tank(cls, werr)}
         print(f"{cls}: {len(o['classes'][cls]['leveling'])} leveling builds, {len(o['classes'][cls]['raid'])} raid specs, "
               f"{len(o['classes'][cls]['heal'])} healer specs, tank {'yes' if o['classes'][cls]['tank'] else 'no'}", flush=True)

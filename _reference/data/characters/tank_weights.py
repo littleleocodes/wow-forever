@@ -111,7 +111,9 @@ def main():
             hit_below = {"hit_rating_in_set": hit_in, "tps": hb.get("threat"), "dtps": hb.get("dtps"),
                          "share_per_point": round(0.5 * ht / hb["threat"] + 0.25 * (-hd) / hb["dtps"], 7)
                          if hb.get("threat") and hb.get("dtps") else None}
+    # (2026-12-10, lesson 4t) the simulator the values were measured on: addon_values.py refuses a file measured on another pin or patch set
     out = {"class": a.cls, "spec": a.spec, "build": a.build, "entry": a.entry, "kind": "tank", "date": datetime.date.today().isoformat(),
+           "pin": setup.GAMES["forever"]["commit"][:9], "patch_hash": R.bench_stamp(repo),
            **({"gear": str(gp), "setting": "the class's True Pre-BiS tank list set, in front of the boss, the entry's raid setting",
                "se": sw.get("weights_se"), "dtps_se": sw.get("dtps_se"), "hit_below_cap": hit_below} if a.gear else {}),
            "iterations": a.iterations, "tps": tps, "dtps": dtps, "health": round(hp), "armor": round(armor),

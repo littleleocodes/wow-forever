@@ -11,7 +11,8 @@ tool, and hit's value below the cap (the same run with the set's hit rating take
 reference (the bench's tank weights). Each point carries what it was measured on: the set file and its content hash
 (page_setting.content_sha), the rotation file's sha, the simulator pin, the date, and item_stats (the sum of the set's item and enchant
 stats, for GearCheck to place a player between the points). Writes raidsim/addon-weights.json; addon_values.py reads it and refuses a point
-whose set or rotation has changed since (the same guard as render's page_guard)."""
+whose set or rotation has changed since (the same guard as render's page_guard), or that was measured on another simulator pin or patch set
+(each point stores both since 2026-12-10)."""
 import argparse
 import datetime
 import hashlib
@@ -101,6 +102,9 @@ def main():
     import setup as SETUP
     rec.update(made=datetime.date.today().isoformat(), setting=SETTING, pin=SETUP.GAMES["forever"]["commit"][:9],
                iterations=a.iterations)
+    # (2026-12-10, lesson 4t) each point carries the simulator it was measured on: the pin and the bench's patch set; a point measured on
+    # another is stale like a point whose set or rotation changed (32 of 62 raid points had read current after two re-pins)
+    pin, phash = SETUP.GAMES["forever"]["commit"][:9], R.bench_stamp(repo)
     tank_gear = json.load(open(HERE / "tank-gear.json", encoding="utf-8"))
     for key, row in sorted(table.items()):
         cls = key.split("|")[0]
@@ -134,7 +138,7 @@ def main():
                 continue
             bag = PS.list_bag(cls, spec, tier) if cls == "hunter" else None
             csha = PS.content_sha(f, bag)
-            if done and done.get("content_sha") == csha and done.get("rotation_sha") == out["rotation_sha"] and done.get("iterations") == a.iterations:
+            if done and done.get("content_sha") == csha and done.get("rotation_sha") == out["rotation_sha"] and done.get("iterations") == a.iterations                     and done.get("pin") == pin and done.get("patch_hash") == phash:
                 print(f"{key} {label}: current", flush=True)
                 continue
             items = json.load(open(f, encoding="utf-8"))["items"]
@@ -153,7 +157,8 @@ def main():
                 below = (bench(repo, cfg2, f"{cls}-{SM.slug(spec)}-{pt}-hit")["w"].get("weights") or {}).get("StatHitRating")
             out.setdefault("points", {})[label] = {
                 "set": str(f.relative_to(ROOT)).replace("\\", "/"), "content_sha": csha, "rotation_sha": out["rotation_sha"],
-                "iterations": a.iterations, "made": datetime.date.today().isoformat(), "weights": w.get("weights") or {},
+                "iterations": a.iterations, "made": datetime.date.today().isoformat(), "pin": pin, "patch_hash": phash,
+                "weights": w.get("weights") or {},
                 "weights_se": w.get("weights_se") or {}, **({"dtps_weights": w["dtps_weights"]} if w.get("dtps_weights") else {}),
                 "hit_rating_in_set": hit, "hit_below_cap": round(below, 4) if below is not None else None,
                 "item_stats": item_stats(items, db, ench, names), "bag": bag}

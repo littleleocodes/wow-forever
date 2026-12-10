@@ -11,6 +11,11 @@ own phase-1 BiS set (gear_sets/forever/tiers/<class>-<spec slug>-bis.gear.json, 
 the build's biggest tree; hit under the cap with the set's hit taken off (bonus_stats StatHitRating, as hit_below_cap.py). Record
 raidsim/page-stat-weights.json; characters/addon_values.py reads it after the ML records.
 
+(2026-12-10, R2, the Delegator's (3)) The record was last measured on 2026-12-09 (wowsims/forever 9d41fb062), in the ML records' BiS
+sets rather than the page setting, and stores no pin: it is not current after the re-pin to 14ebe8735. GearCheck's raid values come from
+raidsim/addon-weights.json (addon_weights.py) only, and addon_values.py stops instead of falling back to this file.
+It stays for two research tools, raidsim/pawn_raid_compare.py and raidsim/weight_errors.py; `--list` (the page picks) reads no record.
+
 --all (2026-11-19) measures every damage page's pick, the ML records' too, in the record's BiS set. A record's gear.bis.weights were
 measured on the search's starting build when its BiS set was picked, which can be far from the page's pick (17 of 29 searches of the
 gear night of 2026-11-18 started from a fallback; Frost's start was the old 21/0/30 with Arcane Blast, its pick 15/5/31 with Ice Barrier).
