@@ -303,7 +303,7 @@ Tool: `page_lint.py` (report `_reference/page-lint.md`; CLAUDE.md "Page audit").
 | R17 | D27: Subtlety "the simulated set's sword" | **fixed 2026-12-09** (daggers: Felstriker) |
 | R18 | D28: the hybrid's 60% floor explained without the tolerance | **fixed 2026-12-09** |
 | R19 | D29: Enhancement True BiS 1037 below True Pre-BiS 1039 | open: inside the noise (the same set but one slot); the tier line should say "the same within noise" when two lists differ by under 0.2% on both seeds (render_modes.tier_lines) |
-| R20 | E30: leveling signature lines "not checked" | **fixed 2026-12-09** (render_1209.sh runs the full regen step, signature_audit included; search-improvements 4k) |
+| R20 | E30: leveling signature lines "not checked" | **fixed 2026-12-09** (render_1209.sh runs the full regen step, signature_audit included; search-improvements 4k); since 2026-12-09 stage D render_modes refuses a "not checked" leveling signature line |
 | R21 | F31: Horde rows naming Alliance reputations | **fixed 2026-12-09** (gear_tables.side_words) |
 | R22 | F32: the honor-rank line's other side | **fixed 2026-12-09** ("keep <item>" when it is the set's own) |
 | R23 | F33: a PvP item as the no-PvP set's runner-up | **fixed 2026-12-09** (raced_alt drops PvP items for a -nopvp list) |

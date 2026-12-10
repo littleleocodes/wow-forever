@@ -1259,6 +1259,12 @@ def lev_sig_lines(cls, spec, top):
     req = ", ".join(f"**{x}**" for x in rl["required"])
     core = ", ".join("your pet" if x == "pet" else x for x in rl["core"])
     if c is None:
+        # (2026-12-09, search-improvements 4k; the Delegator's read E30) a page whose check is missing or stale is not rendered as if
+        # checked: the render stops, as the raid self-check does. Run fightlab/signature_audit.py (rebuild.py's regen step runs it) first.
+        # WOW_FOREVER_ALLOW_UNCHECKED_SIG=1 renders the old "not checked" line (a research render, never a page push).
+        if os.environ.get("WOW_FOREVER_ALLOW_UNCHECKED_SIG") != "1":
+            raise SystemExit(f"render: {cls} {spec}: the leveling pick {top.get('id')} has no current signature check "
+                             f"(run fightlab/signature_audit.py {cls} --write, or rebuild.py --steps regen, first)")
         return [f"*Signature spells{' (' + req + ')' if req else ''}: not checked for this build in its rotation yet "
                 f"(fightlab/signature_audit.py).*", ""]
     share = f"{c['core_share']:.0%}" if c.get("core_share") is not None else "?"
