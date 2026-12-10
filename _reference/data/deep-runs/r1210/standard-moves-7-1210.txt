@@ -1,0 +1,117 @@
+GearCheck leveling values, standard gear point: HEAD (2026-12-10 15:40) against now; moves over 5% on values worth at least a tenth of the point's largest value
+
+druid: 128 of 237 values that matter moved >5%
+  Balance (balance-open-leveling): 88 of 106 values moved >5%
+     L20 mp5 0.01418 -> 0.03170 (+123.6%)
+     L20 agility 0.01154 -> 0.00050 (-95.7%)
+     L25 mp5 0.00684 -> 0.01337 (+95.5%)
+  Feral Combat (feral-combat-open-leveling): 22 of 64 values moved >5%
+     L60 mp5 0.00302 -> 0.01048 (+247.0%)
+     L55 stamina 0.00764 -> 0.01257 (+64.5%)
+     L45 mp5 0.02203 -> 0.01374 (-37.6%)
+  Restoration (restoration-leveling): 18 of 67 values moved >5%
+     L50 stamina 0.01096 -> 0.01765 (+61.0%)
+     L60 mp5 0.02001 -> 0.02915 (+45.7%)
+     L45 mp5 0.03604 -> 0.02560 (-29.0%)
+mage: 309 of 555 values that matter moved >5%
+  Arcane (arcane-open-leveling): 53 of 104 values moved >5%
+     L50 wand_dps 0.00476 -> 0.00000 (-100.0%)
+     L45 stamina 0.00285 -> 0.00550 (+93.0%)
+     L55 wand_dps 0.00854 -> 0.00189 (-77.9%)
+  Fire (fire-open-leveling): 58 of 108 values moved >5%
+     L35 wand_dps 0.05174 -> 0.07300 (+41.1%)
+     L50 wand_dps 0.03217 -> 0.04177 (+29.8%)
+     L45 wand_dps 0.03612 -> 0.04620 (+27.9%)
+  Frost (frost-open-leveling): 58 of 108 values moved >5%
+     L60 intellect 0.00342 -> 0.00178 (-48.0%)
+     L25 mp5 0.06938 -> 0.05054 (-27.2%)
+     L60 mp5 0.03335 -> 0.02519 (-24.5%)
+  Hybrid Arcane/Frost (arcane-frost-open-leveling): 73 of 116 values moved >5%
+     L55 defense_rating 0.00192 -> 0.00417 (+117.2%)
+     L40 stamina 0.00503 -> 0.00965 (+91.8%)
+     L45 stamina 0.00433 -> 0.00611 (+41.1%)
+  Hybrid Fire/Frost (frostfire-open-leveling): 67 of 119 values moved >5%
+     L50 stamina 0.00452 -> 0.00748 (+65.5%)
+     L40 stamina 0.01697 -> 0.02399 (+41.4%)
+     L40 intellect 0.01399 -> 0.01869 (+33.6%)
+paladin: 209 of 474 values that matter moved >5%
+  Holy (holy-leveling): 28 of 103 values moved >5%
+     L50 mp5 0.01668 -> 0.00796 (-52.3%)
+     L55 mp5 0.01696 -> 0.00982 (-42.1%)
+     L60 mp5 0.03707 -> 0.02492 (-32.8%)
+  Protection (protection-leveling): 74 of 95 values moved >5%
+     L50 strength 0.01994 -> 0.02657 (+33.2%)
+     L45 strength 0.02412 -> 0.03174 (+31.6%)
+     L50 mh_weapon_dps 0.14384 -> 0.18819 (+30.8%)
+  Retribution (leveling-retribution): 34 of 86 values moved >5%
+     L55 mp5 0.03206 -> 0.02490 (-22.3%)
+     L40 mp5 0.06914 -> 0.05549 (-19.7%)
+     L60 mp5 0.05013 -> 0.04050 (-19.2%)
+  Hybrid Holy/Retribution (shockadin-open-leveling): 38 of 101 values moved >5%
+     L60 weapon_skill 0.03801 -> 0.05205 (+36.9%)
+     L55 weapon_skill 0.05441 -> 0.03763 (-30.8%)
+     L60 mp5 0.02673 -> 0.01935 (-27.6%)
+  Hybrid Protection/Retribution (prot-ret-open-leveling): 35 of 89 values moved >5%
+     L60 weapon_skill 0.04687 -> 0.06189 (+32.0%)
+     L60 mp5 0.03319 -> 0.02569 (-22.6%)
+     L30 mp5 0.03548 -> 0.02828 (-20.3%)
+priest: 195 of 408 values that matter moved >5%
+  Discipline (discipline-leveling): 50 of 102 values moved >5%
+     L45 spell_penetration 0.01535 -> 0.02300 (+49.8%)
+     L60 intellect 0.00747 -> 0.01051 (+40.7%)
+     L25 mp5 0.12511 -> 0.09449 (-24.5%)
+  Holy (holy-leveling): 36 of 105 values moved >5%
+     L25 spell_penetration 0.02585 -> 0.03318 (+28.4%)
+     L60 intellect 0.01522 -> 0.01900 (+24.8%)
+     L55 spell_penetration 0.02071 -> 0.02544 (+22.8%)
+  Shadow (shadow-open-leveling): 71 of 93 values moved >5%
+     L50 mp5 0.00304 -> 0.00000 (-100.0%)
+     L20 intellect 0.01281 -> 0.00170 (-86.7%)
+     L55 mp5 0.01133 -> 0.00184 (-83.8%)
+  Hybrid Discipline/Holy (smite-open-leveling): 38 of 108 values moved >5%
+     L20 spirit 0.02979 -> 0.02241 (-24.8%)
+     L20 mp5 0.12250 -> 0.09446 (-22.9%)
+     L50 mp5 0.06028 -> 0.04756 (-21.1%)
+rogue: 250 of 317 values that matter moved >5%
+  Assassination (assassination-open-leveling): 70 of 89 values moved >5%
+     L50 spell_penetration 0.00526 -> 0.00850 (+61.6%)
+     L55 spell_penetration 0.00832 -> 0.00483 (-41.9%)
+     L45 spell_penetration 0.01112 -> 0.00806 (-27.5%)
+  Combat (combat-open-leveling): 57 of 74 values moved >5%
+     L55 mh_weapon_dps 0.07845 -> 0.05781 (-26.3%)
+     L55 crit_rating 0.00820 -> 0.00607 (-26.0%)
+     L40 weapon_skill 0.02825 -> 0.02157 (-23.6%)
+  Subtlety (subtlety-open-leveling): 69 of 81 values moved >5%
+     L50 oh_weapon_dps 0.01984 -> 0.00943 (-52.5%)
+     L60 haste_rating 0.00481 -> 0.00234 (-51.4%)
+     L60 attack_power 0.00653 -> 0.00328 (-49.8%)
+  Hybrid Combat/Subtlety (combat-subtlety-open-leveling): 54 of 73 values moved >5%
+     L55 strength 0.02124 -> 0.01175 (-44.7%)
+     L40 oh_weapon_dps 0.04391 -> 0.02430 (-44.7%)
+     L40 expertise_rating 0.03272 -> 0.02081 (-36.4%)
+shaman: 280 of 389 values that matter moved >5%
+  Elemental (elemental-open-leveling): 115 of 151 values moved >5%
+     L50 weapon_skill 0.00173 -> 0.00646 (+273.4%)
+     L25 weapon_skill 0.00332 -> 0.00861 (+159.3%)
+     L60 weapon_skill 0.00357 -> 0.00672 (+88.2%)
+  Enhancement (enhancement-open-leveling): 92 of 123 values moved >5%
+     L55 stamina 0.00620 -> 0.00299 (-51.8%)
+     L50 stamina 0.00495 -> 0.00739 (+49.3%)
+     L30 mp5 0.05159 -> 0.02951 (-42.8%)
+  Restoration (restoration-leveling): 73 of 115 values moved >5%
+     L20 mp5 0.04533 -> 0.02090 (-53.9%)
+     L15 mp5 0.05542 -> 0.03064 (-44.7%)
+     L25 mp5 0.07202 -> 0.04431 (-38.5%)
+warrior: 73 of 214 values that matter moved >5%
+  Arms (arms-open-leveling): 27 of 51 values moved >5%
+     L30 weapon_skill 0.04022 -> 0.05618 (+39.7%)
+     L60 weapon_skill 0.04728 -> 0.06147 (+30.0%)
+     L40 weapon_skill 0.06301 -> 0.04644 (-26.3%)
+  Fury (fury-open-leveling): 29 of 86 values moved >5%
+     L60 weapon_skill 0.04070 -> 0.05147 (+26.5%)
+     L50 weapon_skill 0.06413 -> 0.05458 (-14.9%)
+     L45 oh_weapon_dps 0.05176 -> 0.05924 (+14.5%)
+  Protection (protection-leveling): 17 of 77 values moved >5%
+     L40 block_value 0.01224 -> 0.01055 (-13.8%)
+     L50 block_value 0.00889 -> 0.00771 (-13.3%)
+     L40 haste_rating 0.00988 -> 0.00872 (-11.7%)

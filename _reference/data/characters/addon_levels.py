@@ -1837,7 +1837,11 @@ def main():
             if FOREVER else f"Version 1 holds Classic's items and quests only: WoW: Forever's own items (ids 100000 and up) and quests "
             f"(90000 and up) are not in it yet. ") + f"Nothing "
             f"from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.")
-    o = {"version": VERSION, "made": datetime.date.today().isoformat(), "client_build": data_build.BUILD, "sample": False, "note": note,
+    # (2026-12-10, the Delegator) the values file the vectors were scored on: addon_values.py refuses to finish while a class's file names
+    # another one (the 2026-12-05 vectors had stood under the values of 2026-12-10)
+    values_made = json.loads((HERE / "addon" / "forever-gear-values.json").read_text(encoding="utf-8")).get("made")
+    o = {"version": VERSION, "made": datetime.date.today().isoformat(), "values_made": values_made, "client_build": data_build.BUILD,
+         "sample": False, "note": note,
          "credits": CREDITS, "classes": a.classes, "forever_items": FOREVER and any(v.get("forever") for v in items.values()),
          "forever_items_missing": stat_from.get("forever_absent", 0) if FOREVER else 0,
          "learned_at": LEARNED_AT.get(cls, []),

@@ -50,6 +50,14 @@ def main():
         want = {k: SW.FULL_STEPS[k] for k in SW.CLASS_STATS[cls]}
         extra = []
         stale = bool(a.since) and f.exists() and json.loads(f.read_text(encoding="utf-8")).get("date", "") < a.since
+        # (2026-12-10, the Delegator after lessons 4t and 4w) a file measured on another lab (code, table knobs, rules, data, the build) is
+        # redone like --fresh: its date alone said nothing after a knob-on commit
+        if f.exists() and not stale:
+            b, order, _, rot = LG.pick(cls, spec)
+            stale = json.loads(f.read_text(encoding="utf-8")).get("lab") != SW.lab_fingerprint(
+                cls, rot, {"allocation": b["allocation"], "order": order}, a.base)
+            if stale:
+                print(f"[{i}/{len(todo)}] {cls} {spec}: measured on another lab, redone", flush=True)
         if f.exists() and not a.fresh and not stale:
             have = json.loads(f.read_text(encoding="utf-8")).get("steps") or {}
             if have == want:

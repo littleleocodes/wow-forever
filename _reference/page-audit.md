@@ -343,6 +343,7 @@ sources (the status table sent to the Delegator lists each); the rest:
 | S46 | 46: Arcane's Easy waist note names Dustfeather Sash, the table Highlander's Cloth Girdle | open: the note is the faction alternative line (Highlander's is Alliance); it should say "Horde: Dustfeather Sash"; gear_tables faction wording |
 | S48 | 48: the tier list's Race table holds 26 of 31 damage specs | open: the race was run on 2026-11-13 (the fight lab's race of picks); specs picked since have no row; the table should say so as the class tables do (render_tier_list) |
 | S57 | 57: Discipline's Power in Light 1 and Holy Precision 1 with no line saying why | open: both are tier points for Discipline's deeper talents in the healer lab's build; zero_talents lists healer builds only from the healer filler pass, which has not run on 71309; the next healer filler pass |
+| S58 | (R4 step 2, 2026-12-10) the Warlock Demonology by-level guide's 50-59 stage never names Immolate, which the lab presses 0.3 a kill there (level_guides --check's one warning; the same at HEAD before R4) | open, small: name it in the stage's text (or say why it is a rare press); the Delegator, 2026-12-10: not for R4's push |
 
 Pages no person has read yet (the Delegator's list): shockadin, prot-ret, elemental-enhancement, arcane-frost, the Frostfire raid page,
 shadow-bolt-hybrid, most by-level guides, the gear tables row by row.

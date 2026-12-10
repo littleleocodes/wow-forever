@@ -58,6 +58,32 @@ ABOVE = "hit_rating_above_cap"   # a pseudo-stat (2026-11-13): hit rating past t
 ABOVE_STEP = 60.0                # dual-wielder's white swings (24% miss vs 5%); measured from the cap up, --only hit_rating_above_cap
 
 
+LAB_VERSION = 1
+
+
+def lab_fingerprint(cls, rot, build, base="standard"):
+    """What a leveling stat weight depends on, as one hash (2026-12-10, the Delegator after lessons 4t and 4w: "Store the lab date and the
+    table knobs in each point so a stale one is refused, as for the raid points"): the fight lab's engine, tables (every table knob's
+    default) and run.py, the class's module, the rotation's tuned rules (the knobs a rules file sets), the class's talent and spell data,
+    the lab's mob, gear, stat, GCD and scaling tables, the build with its order, and for the second gear point forever-base.json. A pet
+    cut turned on in tables.py or a rules install changes it, so a point measured before reads stale (4w: a knob-on commit moved no
+    capture date). Per class: another class's module does not touch it."""
+    import hashlib
+    lab = DATA / "fightlab"
+    h = hashlib.sha1()
+    files = [lab / "engine.py", lab / "tables.py", lab / "run.py", lab / f"{FR.MODULES[cls][0]}.py", FR.rotation_file(cls, rot),
+             DATA / "forever-talents" / f"{cls}.json", DATA / "forever-spells" / f"{cls}.json"]
+    files += [lab / n for n in ("mob_stats.json", "gear_stats.json", "player_expected_stat.json", "spell_gcd.json", "spell_scaling.json")]
+    if base == "best":
+        files.append(HERE / "weights" / "forever-base.json")
+    for f in files:
+        h.update(f.name.encode("utf-8"))
+        h.update(f.read_bytes().replace(b"\r\n", b"\n") if f.exists() else b"-")
+    h.update(json.dumps([LAB_VERSION, cls, rot, sorted((n, r) for n, r in build["allocation"].items() if r), build.get("order")],
+                        sort_keys=True).encode("utf-8"))
+    return h.hexdigest()[:16]
+
+
 def special_cap_rating(cls, alloc, level, rot):
     """The hit rating that brings the build to the special-attack cap against a same-level mob (its talents' hit counted)."""
     mod = FR.make_module(cls, alloc, level, rot)
@@ -134,7 +160,8 @@ def main():
         res = pool.map(job, jobs, chunksize=1)
     t = dict(zip(keys, res))
     out = {"class": a.cls, "spec": a.spec, "build": b["id"], "rotation": rot, "date": datetime.date.today().isoformat(), "fights": a.fights,
-           "seeds": [3, 4], "steps": steps, "unit": "seconds per kill saved per point (negative: slower)", "levels": {}}
+           "seeds": [3, 4], "steps": steps, "unit": "seconds per kill saved per point (negative: slower)", "levels": {},
+           "lab": lab_fingerprint(a.cls, rot, build, a.base)}
     if a.full:
         out["note"] = ("Negative steps (hit_rating, expertise_rating): the value per point while under the cap, measured as a step down. "
                        "Ratings in rating points (the same at every level). A fight-lab model of the beta, not a measurement.")
@@ -159,6 +186,8 @@ def main():
     path.parent.mkdir(parents=True, exist_ok=True)
     if a.full and a.only and path.exists():   # merge: the file's other stats stay, these are added or replaced
         old = json.loads(path.read_text(encoding="utf-8"))
+        if old.get("lab") != out["lab"]:   # (2026-12-10) a merge into a file the lab has moved under would mix two labs
+            raise SystemExit(f"{path.name}: measured on lab {old.get('lab')}, now {out['lab']}: measure every stat again (stat_weights_all.py --fresh)")
         for L, row in out["levels"].items():
             o = old["levels"].get(L)
             if o is None:

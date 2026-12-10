@@ -31,6 +31,10 @@ DATA = HERE.parent
 ROOT = DATA.parent.parent
 RAID = DATA / "raidsim"
 OUT = HERE / "addon"
+# (2026-12-10) comparisons only, never for the shipped file: leave the second leveling gear point out (deep-runs/r1210/standard_moves_1210.py
+# compares the standard point while the best-set point is being re-measured)
+SKIP_BEST = False
+LEVEL_CLASSES = "druid hunter mage paladin priest rogue shaman warlock warrior".split()   # GearCheck's leveling data files
 sys.path[:0] = [str(DATA / "fightlab"), str(DATA / "scorer"), str(DATA)]
 
 RATINGS = {"hit_rating": 10, "crit_rating": 14, "haste_rating": 10, "expertise_rating": 10, "dodge_rating": 12, "parry_rating": 15,
@@ -432,9 +436,18 @@ def leveling(cls):
         w = json.loads(f.read_text(encoding="utf-8"))
         final = w.get("steps") == {k: SW.FULL_STEPS[k] for k in SW.CLASS_STATS[cls]}
         fb = HERE / "weights" / "leveling-best" / f.name   # the second gear point: each level's best Forever set (forever_base.py)
-        wb = json.loads(fb.read_text(encoding="utf-8")) if fb.exists() else None
+        wb = json.loads(fb.read_text(encoding="utf-8")) if fb.exists() and not SKIP_BEST else None
         base = json.loads(BASE_FILE.read_text(encoding="utf-8"))["builds"].get(f"{cls}-{b['id']}", {}) if BASE_FILE.exists() else {}
         _, order, _, rot = LG.pick(cls, spec)
+        # (2026-12-10, the Delegator after lessons 4t and 4w) a leveling point measured on another lab (code, table knobs, rules, data,
+        # the build and its order) is refused, as raid_points refuses a raid point; the second gear point likewise
+        for pf, pw, base_kind in ((f, w, "standard"), (fb, wb, "best")):
+            if pw is None:
+                continue
+            now = SW.lab_fingerprint(cls, rot, {"allocation": b["allocation"], "order": order}, base_kind)
+            if pw.get("lab") != now:
+                raise SystemExit(f"addon_values: {cls} {pf.parent.name}/{pf.name}: measured {pw.get('date')} on lab {pw.get('lab')}, now {now}: "
+                                 f"run characters/stat_weights_all.py {cls}{' --base best' if base_kind == 'best' else ''}")
         lv = {}
         for L, row in sorted(w["levels"].items(), key=lambda kv: int(kv[0])):
             alloc = FR.allocation_at({"allocation": b["allocation"], "order": order}, int(L))
@@ -485,7 +498,10 @@ def leveling(cls):
                 x["caster"] = cst
                 x["unit"] = "spell_power" if cst else "attack_power"
         out.append({"spec": spec, "build": b["id"], "rotation": rot,
-                    "source": f"fight lab {w['date']}, {w['fights']} fights x 2 seeds" + ("" if final else "; FIRST PASS (small steps, noisy): being re-measured"),
+                    # (2026-12-10, the Delegator) both points' date and lab fingerprint, so a mixed entry cannot hide behind one date
+                    "source": (f"fight lab, {w['fights']} fights x 2 seeds; standard point {w['date']} (lab {w.get('lab')})"
+                               + (f"; best Forever set point {wb['date']} (lab {wb.get('lab')})" if wb else "")
+                               + ("" if final else "; FIRST PASS (small steps, noisy): being re-measured")),
                     "final": final, "levels": lv})
     # the tie-break for the add-on's spec match (2026-11-13, Addons: three mage builds share 0/0/21 at 30): the class's fastest leveling
     # build, by the mean seconds per kill at levels 20-60 in the lab's standard gear
@@ -1297,6 +1313,26 @@ def main():
     tail = ((rc.stdout or "") + (rc.stderr or "")).strip().splitlines()
     print(("rest cues: " if rc.returncode == 0 else f"WARNING: rest_cues.py failed (rc {rc.returncode}); forever-rest-cues.json left as it was: ")
           + (tail[-1] if tail else ""))
+    # (2026-12-10, the Delegator: "every addon_values write is followed by addon_levels; make that one command or a refusal") GearCheck's
+    # leveling data files score their check vectors on this file: they are made again here, all nine, and the run refuses to finish while
+    # any of them names another values file (on 2026-12-10 the files of 12-05 failed four of Addons' 410 checks against the new values)
+    levels(o["made"])
+
+
+def levels(made):
+    import subprocess
+    bad = []
+    for cls in LEVEL_CLASSES:
+        r = subprocess.run([sys.executable, "-u", str(HERE / "addon_levels.py"), cls, "--write"], capture_output=True, text=True,
+                           encoding="utf-8", errors="replace")
+        f = OUT / f"forever-gear-leveling-{cls}.json"
+        got = json.loads(f.read_text(encoding="utf-8")).get("values_made") if f.exists() else None
+        if r.returncode or got != made:
+            bad.append(f"{cls} (rc {r.returncode}, scored on {got}): {((r.stderr or r.stdout or '').strip().splitlines() or [''])[-1]}")
+    if bad:
+        raise SystemExit("addon_values: forever-gear-values.json written, but these leveling data files do not match it; do not hand the "
+                         "files over: " + "; ".join(bad))
+    print(f"leveling data files: {len(LEVEL_CLASSES)} made again on the values of {made}")
 
 
 if __name__ == "__main__":
