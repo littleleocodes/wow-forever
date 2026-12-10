@@ -42,6 +42,20 @@
   },
   {
    "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 9881
+     }
+    }
+   },
+   "doAtValue": {
+    "const": {
+     "val": "-0.15s"
+    }
+   }
+  },
+  {
+   "action": {
     "condition": {
      "not": {
       "val": {

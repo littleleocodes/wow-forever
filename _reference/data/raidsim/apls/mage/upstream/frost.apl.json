@@ -111,29 +111,39 @@
    },
    "doAtValue": {
     "math": {
-     "op": "OpMul",
+     "op": "OpAdd",
      "lhs": {
       "math": {
-       "op": "OpAdd",
+       "op": "OpMul",
        "lhs": {
-        "spellCastTime": {
-         "spellId": {
-          "spellId": 10181
+        "math": {
+         "op": "OpAdd",
+         "lhs": {
+          "spellCastTime": {
+           "spellId": {
+            "spellId": 10181
+           }
+          }
+         },
+         "rhs": {
+          "spellTravelTime": {
+           "spellId": {
+            "spellId": 10181
+           }
+          }
          }
         }
        },
        "rhs": {
-        "spellTravelTime": {
-         "spellId": {
-          "spellId": 10181
-         }
+        "const": {
+         "val": "-1"
         }
        }
       }
      },
      "rhs": {
       "const": {
-       "val": "-1"
+       "val": "0.05s"
       }
      }
     }

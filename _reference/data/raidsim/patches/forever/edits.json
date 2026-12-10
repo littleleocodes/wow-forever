@@ -88,11 +88,5 @@
   "replace": "damage+procCoefficient*spell.SpellDamage(target),",
   "with": "damage+procCoefficient*spell.SpellDamage(target)*core.ForeverLowLevel(spell), /* wow-forever patch: below-20 ranks */",
   "why": "Seal of Fury's proc adds its spell power by hand (finding 2B)"
- },
- {
-  "file": "sim/warlock/pets.go",
-  "replace": "\t\tpet.AutoAttacks.MHConfig().DamageMultiplier *= 1 + spellData.WarlockPetScaling.Highest().Effect(dbcenums.A_MOD_AUTOATTACK_DAMAGE, 0).Percent()\n",
-  "with": "\t\tif foreverDemonSwingCut { // wow-forever patch: WOW_FOREVER_DEMON_SWING_CUT=1 (patches/forever/sim/warlock/forever_demon_swing.go)\n\t\t\tpet.AutoAttacks.MHConfig().DamageMultiplier *= 1 + spellData.WarlockPetScaling.Highest().Effect(dbcenums.A_MOD_AUTOATTACK_DAMAGE, 0).Percent()\n\t\t}\n",
-  "why": "demons' swings without Pet Scaling's -20% while the live game leaves it out (upstream's EV-0280 Sayaad log, 2026-12-08); 1 restores upstream's rule"
  }
 ]

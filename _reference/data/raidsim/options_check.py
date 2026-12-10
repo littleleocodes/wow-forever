@@ -276,11 +276,7 @@ def decision(cls, field):
 # Differences in the simulator's own rules (our patches, raidsim/patches/forever/), one plain line each: what the game does now, what
 # upstream models, the evidence, the date. Not entry options, so no row above finds them (2026-12-08, the Delegator's condition).
 PATCH_DIFFERENCES = [
-    "Warlock demons swing without Pet Scaling's -20% auto attack damage, as the game does now; upstream (9d41fb062, pull request #1477) "
-    "gives every pet the 2026-12-08 hotfix's cut. Evidence: upstream's own EV-0280, a Sayaad's normal swing 154.3 after the hotfix "
-    "against 153.0 without the cut and 122.4 with it, a second warlock's log agreeing; hunter pets do take it (0.77 and 0.80 of before) "
-    "and follow upstream. Since 2026-12-08 (`sim/warlock/forever_demon_swing.go`; WOW_FOREVER_DEMON_SWING_CUT=1 restores upstream's); "
-    "re-checked at every new push and in the live logs of 2026-12-09.",
+    # (2026-12-10) the demon-swing patch was retired at the re-pin to 14ebe8735 (page-audit R36): none left.
 ]
 
 
@@ -361,7 +357,7 @@ def main():
     table("Fields upstream sets that our entry leaves at zero", rows_gap, ["Class", "Entry", "Sim spec", "Field", "Upstream", "Ours"])
     table("Fields both set, to different values", rows_diff, ["Class", "Entry", "Sim spec", "Field", "Upstream", "Ours"])
     table("Player options (the bench's, for every entry) against OtherDefaults", rows_player, ["Class", "Entry", "Sim spec", "Option", "Upstream", "Ours"])
-    lines.extend(["## Our patches' differences from upstream's rules", ""] + [f"- {n}" for n in PATCH_DIFFERENCES] + [""])
+    lines.extend(["## Our patches' differences from upstream's rules", ""] + ([f"- {n}" for n in PATCH_DIFFERENCES] or ["- none (the demon-swing patch was retired on 2026-12-10)"]) + [""])
     if notes:
         lines.extend(["## Notes", ""] + [f"- {n}" for n in notes] + [""])
     srcs = sorted({str(pathlib.Path(v[2]).relative_to(repo)).replace("\\", "/") for v in cache.values() if v[2]})

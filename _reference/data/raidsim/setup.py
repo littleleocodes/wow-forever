@@ -43,7 +43,7 @@ GAMES = {"forever": {"url": "https://github.com/wowsims/forever", "dir": "wowsim
                      # 114344, Stamina 15 health above 20) from 2026-12-04 (the narrow re-pin; the user's "Go with your recommendation"); 03b1a2c before.
                      # 9d41fb0 (master 2026-12-08 16:18 -0600: client 1.60.1.71309 with the hotfixes to push 114836, the class tuning of
                      # 2026-12-04, pets' -20% auto attack damage (EV-0280), creature values regenerated) since 2026-12-08 (the December re-pin, stage C).
-                     "commit": "9d41fb062cec6ed1998a20ab24d83f02e7c7772e"},
+                     "commit": "14ebe873517b589d00a5c90f7911e1a527eb0bae"},
          "classic": {"url": "https://github.com/wowsims/classic", "dir": "classic-repo", "module": "github.com/wowsims/classic", "bench": "classicbench",
                      "commit": "7779ebbf79dc7f1341e6ab939b28a3402c9a730a"}}
 

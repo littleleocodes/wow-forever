@@ -1028,9 +1028,6 @@ def sim_switches(repo=None):
             # the below-20 rule (2026-12-03, the Delegator's finding 8): named only when switched off, so a record made with the rule on
             # keeps its fingerprint and one made with WOW_FOREVER_LOW_LEVEL_PENALTY=0 differs (play_fingerprint reads this, not the env)
             **({"low_level_penalty": "off"} if os.environ.get("WOW_FOREVER_LOW_LEVEL_PENALTY") == "0" else {}),
-            # demons' swings (2026-12-08, the December re-pin): without Pet Scaling's -20% by default, as the live game does; named only
-            # when WOW_FOREVER_DEMON_SWING_CUT=1 gives demons upstream's cut, so a record made either way says which
-            **({"demon_swing_cut": "on"} if os.environ.get("WOW_FOREVER_DEMON_SWING_CUT") == "1" else {}),
             **({"patch_hash": bench_stamp(repo)} if repo and bench_stamp(repo) else {}),
             **(sim_info.identity(repo) if repo else {})}
 
