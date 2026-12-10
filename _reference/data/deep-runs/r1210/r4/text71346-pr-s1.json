@@ -1,0 +1,116 @@
+{
+ "cut": 0.0,
+ "fights": 8000,
+ "seed": 1,
+ "tree": "F:\\wow-forever-r4text",
+ "picks": {
+  "paladin/Holy": {
+   "build": "holy-leveling",
+   "rotation": "holy-leveling",
+   "weighted": 33.33014187544156,
+   "levels": {
+    "20": 23.708862500493286,
+    "30": 28.910387500601487,
+    "40": 34.142612500595995,
+    "50": 34.844425000474935,
+    "60": 36.9435625002136
+   }
+  },
+  "paladin/Protection": {
+   "build": "protection-leveling",
+   "rotation": "prot-leveling",
+   "weighted": 33.36419312562654,
+   "levels": {
+    "20": 26.881925000624445,
+    "30": 30.51387500074072,
+    "40": 34.76942500060036,
+    "50": 34.91006250058329,
+    "60": 34.72506250062366
+   }
+  },
+  "paladin/Retribution": {
+   "build": "leveling-retribution",
+   "rotation": "ret-dps",
+   "weighted": 27.78313625065227,
+   "levels": {
+    "20": 21.355887500390285,
+    "30": 24.163075000477743,
+    "40": 27.83833750063487,
+    "50": 28.990375000690783,
+    "60": 30.692750000806367
+   }
+  },
+  "paladin/Hybrid Holy/Retribution": {
+   "build": "shockadin-open-leveling",
+   "rotation": "holy-leveling",
+   "weighted": 28.01843375059505,
+   "levels": {
+    "20": 23.162187500469294,
+    "30": 27.571462500547476,
+    "40": 31.503412500757726,
+    "50": 28.568212500594345,
+    "60": 27.079200000552888
+   }
+  },
+  "paladin/Hybrid Protection/Retribution": {
+   "build": "prot-ret-open-leveling",
+   "rotation": "ret-dps",
+   "weighted": 27.218668750637715,
+   "levels": {
+    "20": 21.28877500038991,
+    "30": 23.847912500472887,
+    "40": 27.07010000062221,
+    "50": 28.65908750068753,
+    "60": 29.779375000771555
+   }
+  },
+  "rogue/Assassination": {
+   "build": "assassination-open-leveling",
+   "rotation": "combat-daggers-raid",
+   "weighted": 20.37333625032815,
+   "levels": {
+    "20": 19.35227500028905,
+    "30": 20.637912500339368,
+    "40": 22.007012500390914,
+    "50": 21.423587500362817,
+    "60": 18.61707500026484
+   }
+  },
+  "rogue/Combat": {
+   "build": "combat-open-leveling",
+   "rotation": "combat-swords-raid",
+   "weighted": 18.510356250258244,
+   "levels": {
+    "20": 17.98351250024439,
+    "30": 17.61153750023052,
+    "40": 19.09006250028168,
+    "50": 18.6981375002587,
+    "60": 18.592425000260718
+   }
+  },
+  "rogue/Subtlety": {
+   "build": "subtlety-open-leveling",
+   "rotation": "subtlety-leveling",
+   "weighted": 19.414173125295896,
+   "levels": {
+    "20": 17.547512500222854,
+    "30": 18.341075000257284,
+    "40": 20.268725000327464,
+    "50": 20.032762500314,
+    "60": 19.48775000030341
+   }
+  },
+  "rogue/Hybrid Combat/Subtlety": {
+   "build": "combat-subtlety-open-leveling",
+   "rotation": "subtlety-leveling",
+   "weighted": 18.854871875272824,
+   "levels": {
+    "20": 17.6974500002274,
+    "30": 18.903600000276896,
+    "40": 20.134412500319634,
+    "50": 19.050187500278803,
+    "60": 18.20052500024974
+   }
+  }
+ }
+}

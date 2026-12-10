@@ -26,6 +26,7 @@ Candidate head: wowsims/forever 9fdf463ea (2026-12-03 20:29 -0500; 970 commits a
       (act on every warning the record lacks), `spec_check.py --all-checkouts`, `config_check.py`, `options_check.py --write` (one new
       open row on 2026-12-03: shaman classOptions.name), `gear_check.py`, `flags_bench.py --build --write`, `stats_bench.py --build`,
       `sim_value_audit.py --write`, `spelldata_diff.py`, `client_gap.py --write`.
+- [ ] Regression baseline current: `fightlab/regression.py` prints IDENTICAL. When it differs, bisect to the commit (a worktree) and re-record (`--update`) only for an intended move that commit names, with a note naming it; a move nobody can name is a stop. A commit that turns on a fight-lab table or mechanic knob re-records it in the same commit (search-improvements 4u; 2026-12-10).
 - [ ] `deep-runs/track_lines_1203.py --write` after the head's hunter rotations are converted (upstream e26d635da: Improved Tracking only
       while Track is up). Rehearsed 2026-12-03: Survival, Lone Wolf back to the pin's numbers. Then flags_bench: every Track id "rotation".
 - [ ] The official rotations re-converted from the head's `.siml` files (Balance's, Shadow's and Elemental's now in `defaults.siml`; the

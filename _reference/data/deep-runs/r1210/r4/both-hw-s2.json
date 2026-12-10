@@ -1,0 +1,116 @@
+{
+ "cut": 0.17,
+ "fights": 8000,
+ "seed": 2,
+ "tree": "F:\\wow-forever-r4text",
+ "picks": {
+  "hunter/Beast Mastery": {
+   "build": "beast-mastery-open-leveling",
+   "rotation": "bm-leveling",
+   "weighted": 22.61185562542221,
+   "levels": {
+    "20": 16.24866250016193,
+    "30": 19.440137500288667,
+    "40": 23.270675000443752,
+    "50": 23.835200000480462,
+    "60": 24.86011250051283
+   }
+  },
+  "hunter/Marksmanship": {
+   "build": "marksmanship-open-leveling",
+   "rotation": "mm-raid",
+   "weighted": 22.33075562537595,
+   "levels": {
+    "20": 16.12771250013197,
+    "30": 18.83452500023891,
+    "40": 22.806500000388617,
+    "50": 23.70733750043148,
+    "60": 24.68223750047107
+   }
+  },
+  "hunter/Survival": {
+   "build": "survival-open-leveling",
+   "rotation": "melee-dps",
+   "weighted": 21.62501625040803,
+   "levels": {
+    "20": 16.790650000211798,
+    "30": 19.696775000331463,
+    "40": 22.093912500426395,
+    "50": 22.241225000428518,
+    "60": 23.374487500482406
+   }
+  },
+  "hunter/Hybrid Beast Mastery/Marksmanship": {
+   "build": "beast-marks-open-leveling",
+   "rotation": "bm-leveling",
+   "weighted": 22.472449556768403,
+   "levels": {
+    "20": 15.776800000155633,
+    "30": 18.962687500283746,
+    "40": 23.059976071305265,
+    "50": 23.74850486916241,
+    "60": 25.004150000528735
+   }
+  },
+  "hunter/Hybrid Beast Mastery/Survival": {
+   "build": "beast-survival-open-leveling",
+   "rotation": "melee-dps",
+   "weighted": 21.77246937541621,
+   "levels": {
+    "20": 16.790650000211798,
+    "30": 19.743512500333427,
+    "40": 22.27130000043274,
+    "50": 22.54192500043999,
+    "60": 23.473787500494907
+   }
+  },
+  "warlock/Affliction": {
+   "build": "affliction-open-leveling",
+   "rotation": "affliction-leveling",
+   "weighted": 30.39174062568619,
+   "levels": {
+    "20": 26.86662500060877,
+    "30": 32.70011250088138,
+    "40": 33.68825000061327,
+    "50": 30.00895000068155,
+    "60": 28.533912500666883
+   }
+  },
+  "warlock/Demonology": {
+   "build": "demonology-open-leveling",
+   "rotation": "demonology-leveling",
+   "weighted": 35.02893937542335,
+   "levels": {
+    "20": 27.011537500644298,
+    "30": 32.475250000894164,
+    "40": 36.21481250036352,
+    "50": 37.67856250011743,
+    "60": 35.9796500004091
+   }
+  },
+  "warlock/Destruction": {
+   "build": "destruction-open-leveling",
+   "rotation": "destruction-leveling",
+   "weighted": 35.44243312535578,
+   "levels": {
+    "20": 28.4326375006706,
+    "30": 33.608700000748925,
+    "40": 37.91817500005687,
+    "50": 37.369487500132955,
+    "60": 35.439525000439225
+   }
+  },
+  "warlock/Hybrid Affliction/Demonology": {
+   "build": "affliction-demonology-open-leveling",
+   "rotation": "demonology-leveling",
+   "weighted": 34.617224375492434,
+   "levels": {
+    "20": 27.15608750064549,
+    "30": 32.4622125008935,
+    "40": 36.06370000038472,
+    "50": 36.95852500023608,
+    "60": 35.26637500052632
+   }
+  }
+ }
+}
