@@ -2493,7 +2493,7 @@
       {
        "rank": "Rank 4",
        "id": 20419,
-       "text": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 16 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 67 to 73 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+       "text": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 16 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 72 to 78 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
        "school": "Holy",
        "coefficient": "35.2% and 8.2% of spell power (direct)",
        "tooltip_source": "beta",
@@ -2506,12 +2506,17 @@
        "level": 34,
        "classic": {
         "status": "new"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 16 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 67 to 73 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=20419)"
        }
       },
       {
        "rank": "Rank 5",
        "id": 20421,
-       "text": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 21 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 75 to 83 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+       "text": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 21 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 92 to 100 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
        "school": "Holy",
        "coefficient": "35.2% and 8.2% of spell power (direct)",
        "tooltip_source": "beta",
@@ -2524,12 +2529,17 @@
        "level": 42,
        "classic": {
         "status": "new"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 21 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 75 to 83 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=20421)"
        }
       },
       {
        "rank": "Rank 6",
        "id": 20422,
-       "text": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 26 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 97 to 105 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+       "text": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 26 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 115 to 124 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
        "school": "Holy",
        "coefficient": "35.2% and 8.2% of spell power (direct)",
        "tooltip_source": "beta",
@@ -2542,12 +2552,17 @@
        "level": 50,
        "classic": {
         "status": "new"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 26 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 97 to 105 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=20422)"
        }
       },
       {
        "rank": "Rank 7",
        "id": 20423,
-       "text": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 29 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 120 to 130 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+       "text": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 29 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 125 to 137 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
        "school": "Holy",
        "coefficient": "35.2% and 8.2% of spell power (direct)",
        "tooltip_source": "beta",
@@ -2560,6 +2575,11 @@
        "level": 58,
        "classic": {
         "status": "new"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Fills the Paladin with divine fury for 30 sec, causing melee attacks to deal an additional 29 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to 100% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.\n\nUnleashing this Seal's energy inflicts 120 to 130 Holy damage to an enemy and taunts the target to attack you for 3 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=20423)"
        }
       }
      ]

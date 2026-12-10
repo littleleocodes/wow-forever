@@ -543,7 +543,7 @@
       {
        "rank": "Rank 1",
        "id": 136,
-       "text": "Heals your pet 20 health every second while you focus. Lasts 5 sec.",
+       "text": "Heals your pet 25 health every second while you focus. Lasts 5 sec.",
        "school": "Nature",
        "coefficient": "14% of spell power (per tick)",
        "tooltip_source": "beta",
@@ -556,12 +556,17 @@
        "level": 12,
        "classic": {
         "status": "same"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Heals your pet 20 health every second while you focus. Lasts 5 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=136)"
        }
       },
       {
        "rank": "Rank 2",
        "id": 3111,
-       "text": "Heals your pet 38 health every second while you focus. Lasts 5 sec.",
+       "text": "Heals your pet 48 health every second while you focus. Lasts 5 sec.",
        "school": "Nature",
        "coefficient": "20% of spell power (per tick)",
        "tooltip_source": "beta",
@@ -574,12 +579,17 @@
        "level": 20,
        "classic": {
         "status": "same"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Heals your pet 38 health every second while you focus. Lasts 5 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=3111)"
        }
       },
       {
        "rank": "Rank 3",
        "id": 3661,
-       "text": "Heals your pet 68 health every second while you focus. Lasts 5 sec.",
+       "text": "Heals your pet 85 health every second while you focus. Lasts 5 sec.",
        "school": "Nature",
        "coefficient": "20% of spell power (per tick)",
        "tooltip_source": "beta",
@@ -592,12 +602,17 @@
        "level": 28,
        "classic": {
         "status": "same"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Heals your pet 68 health every second while you focus. Lasts 5 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=3661)"
        }
       },
       {
        "rank": "Rank 4",
        "id": 3662,
-       "text": "Heals your pet 103 health every second while you focus. Lasts 5 sec.",
+       "text": "Heals your pet 129 health every second while you focus. Lasts 5 sec.",
        "school": "Nature",
        "coefficient": "20% of spell power (per tick)",
        "tooltip_source": "beta",
@@ -610,12 +625,17 @@
        "level": 36,
        "classic": {
         "status": "same"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Heals your pet 103 health every second while you focus. Lasts 5 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=3662)"
        }
       },
       {
        "rank": "Rank 5",
        "id": 13542,
-       "text": "Heals your pet 142 health every second while you focus. Lasts 5 sec.",
+       "text": "Heals your pet 178 health every second while you focus. Lasts 5 sec.",
        "school": "Nature",
        "coefficient": "20% of spell power (per tick)",
        "tooltip_source": "beta",
@@ -628,12 +648,17 @@
        "level": 44,
        "classic": {
         "status": "same"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Heals your pet 142 health every second while you focus. Lasts 5 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=13542)"
        }
       },
       {
        "rank": "Rank 6",
        "id": 13543,
-       "text": "Heals your pet 189 health every second while you focus. Lasts 5 sec.",
+       "text": "Heals your pet 236 health every second while you focus. Lasts 5 sec.",
        "school": "Nature",
        "coefficient": "20% of spell power (per tick)",
        "tooltip_source": "beta",
@@ -646,12 +671,17 @@
        "level": 52,
        "classic": {
         "status": "same"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Heals your pet 189 health every second while you focus. Lasts 5 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=13543)"
        }
       },
       {
        "rank": "Rank 7",
        "id": 13544,
-       "text": "Heals your pet 245 health every second while you focus. Lasts 5 sec.",
+       "text": "Heals your pet 306 health every second while you focus. Lasts 5 sec.",
        "school": "Nature",
        "coefficient": "20% of spell power (per tick)",
        "tooltip_source": "beta",
@@ -664,6 +694,11 @@
        "level": 60,
        "classic": {
         "status": "same"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Heals your pet 245 health every second while you focus. Lasts 5 sec.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=13544)"
        }
       }
      ]

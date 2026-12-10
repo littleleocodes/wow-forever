@@ -32,13 +32,13 @@ Rank entries: 117 changed, 61 new in Forever, 115 as Classic; tooltips read: 293
 | Eyes of the Beast | - | 14 | 20 Mana | 2 sec cast | Take direct control of your pet and see through its eyes for 2 min. |  | changed: Take direct control of your pet and see through its eyes for 1 min. |
 | Feed Pet | - | 10 |  | Instant | Feed your pet the selected item. Feeding your pet increases happiness. Using food close to the pet's level will have a better result. |  | as Classic |
 | Intimidation | - | 30 (talent-taught) | 8% of base mana | Instant / 1 min cooldown | Command your pet to Stun the target for 3 sec on its next successful attack, which also gains 100% increased critical strike chance. Generates high threat. |  | changed: Command your pet to intimidate the target on the next successful melee attack, causing a high amount of threat and stunning the target for 3 sec. |
-| Mend Pet | Rank 1 | 12 | 50 Mana | Channeled | Heals your pet 20 health every second while you focus. Lasts 5 sec. | 14% of spell power (per tick) | as Classic |
-| Mend Pet | Rank 2 | 20 | 90 Mana | Channeled | Heals your pet 38 health every second while you focus. Lasts 5 sec. | 20% of spell power (per tick) | as Classic |
-| Mend Pet | Rank 3 | 28 | 155 Mana | Channeled | Heals your pet 68 health every second while you focus. Lasts 5 sec. | 20% of spell power (per tick) | as Classic |
-| Mend Pet | Rank 4 | 36 | 225 Mana | Channeled | Heals your pet 103 health every second while you focus. Lasts 5 sec. | 20% of spell power (per tick) | as Classic |
-| Mend Pet | Rank 5 | 44 | 300 Mana | Channeled | Heals your pet 142 health every second while you focus. Lasts 5 sec. | 20% of spell power (per tick) | as Classic |
-| Mend Pet | Rank 6 | 52 | 385 Mana | Channeled | Heals your pet 189 health every second while you focus. Lasts 5 sec. | 20% of spell power (per tick) | as Classic |
-| Mend Pet | Rank 7 | 60 | 480 Mana | Channeled | Heals your pet 245 health every second while you focus. Lasts 5 sec. | 20% of spell power (per tick) | as Classic |
+| Mend Pet | Rank 1 | 12 | 50 Mana | Channeled | Heals your pet 25 health every second while you focus. Lasts 5 sec. | 14% of spell power (per tick) | as Classic |
+| Mend Pet | Rank 2 | 20 | 90 Mana | Channeled | Heals your pet 48 health every second while you focus. Lasts 5 sec. | 20% of spell power (per tick) | as Classic |
+| Mend Pet | Rank 3 | 28 | 155 Mana | Channeled | Heals your pet 85 health every second while you focus. Lasts 5 sec. | 20% of spell power (per tick) | as Classic |
+| Mend Pet | Rank 4 | 36 | 225 Mana | Channeled | Heals your pet 129 health every second while you focus. Lasts 5 sec. | 20% of spell power (per tick) | as Classic |
+| Mend Pet | Rank 5 | 44 | 300 Mana | Channeled | Heals your pet 178 health every second while you focus. Lasts 5 sec. | 20% of spell power (per tick) | as Classic |
+| Mend Pet | Rank 6 | 52 | 385 Mana | Channeled | Heals your pet 236 health every second while you focus. Lasts 5 sec. | 20% of spell power (per tick) | as Classic |
+| Mend Pet | Rank 7 | 60 | 480 Mana | Channeled | Heals your pet 306 health every second while you focus. Lasts 5 sec. | 20% of spell power (per tick) | as Classic |
 | Revive Pet | - | 10 | 100% of base mana | 10 sec cast | Revive your pet, returning it to life with 15% of its health. |  | as Classic |
 | Scare Beast | Rank 1 | 14 | 35 Mana | 1.5 sec cast / 30 sec cooldown | Scares a beast, causing it to run in fear for up to 10 sec. Damage caused may interrupt the effect. Only one beast can be feared at a time. |  | as Classic |
 | Scare Beast | Rank 2 | 30 | 50 Mana | 1.5 sec cast / 30 sec cooldown | Scares a beast, causing it to run in fear for up to 15 sec. Damage caused may interrupt the effect. Only one beast can be feared at a time. |  | as Classic |

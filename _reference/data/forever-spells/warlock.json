@@ -1572,7 +1572,7 @@
       {
        "rank": "Rank 1",
        "id": 6201,
-       "text": "Creates a Minor Healthstone that can be used to instantly restore 120 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+       "text": "Creates a Minor Healthstone that can be used to instantly restore 150 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
        "school": "Shadow",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -1587,12 +1587,17 @@
         "status": "changed",
         "text": "Creates a Minor Healthstone that can be used to instantly restore 100 health. Conjured items disappear if logged out for more than 15 minutes.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Creates a Minor Healthstone that can be used to instantly restore 120 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=6201)"
        }
       },
       {
        "rank": "Rank 2",
        "id": 6202,
-       "text": "Creates a Lesser Healthstone that can be used to instantly restore 300 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+       "text": "Creates a Lesser Healthstone that can be used to instantly restore 375 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
        "school": "Shadow",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -1607,12 +1612,17 @@
         "status": "changed",
         "text": "Creates a Lesser Healthstone that can be used to instantly restore 250 health. Conjured items disappear if logged out for more than 15 minutes.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Creates a Lesser Healthstone that can be used to instantly restore 300 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=6202)"
        }
       },
       {
        "rank": "Rank 3",
        "id": 5699,
-       "text": "Creates a Healthstone that can be used to instantly restore 600 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+       "text": "Creates a Healthstone that can be used to instantly restore 750 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
        "school": "Shadow",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -1627,12 +1637,17 @@
         "status": "changed",
         "text": "Creates a Healthstone that can be used to instantly restore 500 health. Conjured items disappear if logged out for more than 15 minutes.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Creates a Healthstone that can be used to instantly restore 600 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=5699)"
        }
       },
       {
        "rank": "Rank 4",
        "id": 11729,
-       "text": "Creates a Greater Healthstone that can be used to instantly restore 960 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+       "text": "Creates a Greater Healthstone that can be used to instantly restore 1200 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
        "school": "Shadow",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -1647,12 +1662,17 @@
         "status": "changed",
         "text": "Creates a Greater Healthstone that can be used to instantly restore 800 health. Conjured items disappear if logged out for more than 15 minutes.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Creates a Greater Healthstone that can be used to instantly restore 960 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=11729)"
        }
       },
       {
        "rank": "Rank 5",
        "id": 11730,
-       "text": "Creates a Major Healthstone that can be used to instantly restore 1,440 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+       "text": "Creates a Major Healthstone that can be used to instantly restore 1800 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
        "school": "Shadow",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -1667,6 +1687,11 @@
         "status": "changed",
         "text": "Creates a Major Healthstone that can be used to instantly restore 1,200 health. Conjured items disappear if logged out for more than 15 minutes.",
         "change_kind": "numbers"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Creates a Major Healthstone that can be used to instantly restore 1,440 health.\n\nConjured items disappear if logged out for more than 15 minutes.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=11730)"
        }
       }
      ]
@@ -2122,7 +2147,7 @@
       {
        "rank": "Rank 1",
        "id": 755,
-       "text": "Gives 12 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+       "text": "Gives 15 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
        "school": "Shadow",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2137,12 +2162,17 @@
         "status": "changed",
         "text": "Gives 12 health to the caster's pet every second for 10 sec as long as the caster channels.",
         "change_kind": "reworded"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Gives 12 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=755)"
        }
       },
       {
        "rank": "Rank 2",
        "id": 3698,
-       "text": "Gives 24 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+       "text": "Gives 30 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
        "school": "Shadow",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2157,12 +2187,17 @@
         "status": "changed",
         "text": "Gives 24 health to the caster's pet every second for 10 sec as long as the caster channels.",
         "change_kind": "reworded"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Gives 24 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=3698)"
        }
       },
       {
        "rank": "Rank 3",
        "id": 3699,
-       "text": "Gives 43 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+       "text": "Gives 54 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
        "school": "Shadow",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2177,12 +2212,17 @@
         "status": "changed",
         "text": "Gives 43 health to the caster's pet every second for 10 sec as long as the caster channels.",
         "change_kind": "reworded"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Gives 43 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=3699)"
        }
       },
       {
        "rank": "Rank 4",
        "id": 3700,
-       "text": "Gives 64 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+       "text": "Gives 80 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
        "school": "Shadow",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2199,12 +2239,17 @@
         "classic_range": "20 yd range",
         "classic_cast": "Channeled",
         "change_kind": "reworded"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Gives 64 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=3700)"
        }
       },
       {
        "rank": "Rank 5",
        "id": 11693,
-       "text": "Gives 89 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+       "text": "Gives 111 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
        "school": "Shadow",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2221,12 +2266,17 @@
         "classic_range": "20 yd range",
         "classic_cast": "Channeled",
         "change_kind": "reworded"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Gives 89 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=11693)"
        }
       },
       {
        "rank": "Rank 6",
        "id": 11694,
-       "text": "Gives 119 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+       "text": "Gives 149 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
        "school": "Shadow",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2243,12 +2293,17 @@
         "classic_range": "20 yd range",
         "classic_cast": "Channeled",
         "change_kind": "reworded"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Gives 119 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=11694)"
        }
       },
       {
        "rank": "Rank 7",
        "id": 11695,
-       "text": "Gives 153 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+       "text": "Gives 191 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
        "school": "Shadow",
        "coefficient": null,
        "tooltip_source": "beta",
@@ -2265,6 +2320,11 @@
         "classic_range": "20 yd range",
         "classic_cast": "Channeled",
         "change_kind": "reworded"
+       },
+       "live": {
+        "build": "1.60.1.71346",
+        "before": "Gives 153 health to the caster's pet every second for 10 sec as long as the caster channels. Generates reduced threat.",
+        "source": "Wowhead's Forever tooltip, brought to level 60 with wowsims/forever 14ebe8735's spell data (https://www.wowhead.com/forever/spell=11695)"
        }
       }
      ]
