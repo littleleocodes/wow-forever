@@ -1,6 +1,6 @@
 # Hunter
 
-> **2026-12-09:** the raid and leveling pages were made again on client 1.60.1.71309 (the simulator at 9d41fb062). Since 2026-12-08 Marksmanship raids with a cat: after Blizzard's class tuning of 2026-12-04 the build with a pet does 1001 DPS in a full raid against the Lone Wolf build's 974 (re-raced 2026-12-09).
+> **2026-12-10:** the raid pages were made again on the simulator's update of 2026-12-10 (wowsims/forever 14ebe8735, client 1.60.1.71346); the leveling pages are those of 2026-12-09 (client 1.60.1.71309). Since 2026-12-08 Marksmanship raids with a cat: after Blizzard's class tuning of 2026-12-04 the build with a pet does 1004 DPS in a full raid against the Lone Wolf build's 974 (re-raced 2026-12-10).
 
 > Classic's ranged physical DPS: Beast Mastery/Marksmanship in raids for Trueshot Aura and personal damage, Marksmanship/Survival
 > in PvP. Forever makes Aimed Shot a trained spell, moves Trueshot Aura to tier 4 as a party buff you cast, adds Lone Wolf (no pet),
@@ -80,7 +80,7 @@ Differences under 2-3% are within the simulations' noise and assumptions: treat 
 | Spec | Raid role | Classic standing | Forever outlook (client 1.60.1.71309, 2026-12-09) |
 |---|---|---|---|
 | Beast Mastery | Ranged DPS with a pet | 20-point dip for Improved Aspect of the Hawk and pet damage | Pets inherit from the hunter (10% of the higher attack power, all of the crit), so Unleashed Fury, Ferocity, Frenzy and Bestial Wrath make the pet a large part of the damage. Summon Hawk shares Arcane Shot's timer. Bestial Wrath needs Intimidation, which needs Bestial Swiftness. |
-| Marksmanship | Ranged DPS with a cat (since 2026-12-08) | The raid spec (Trueshot Aura) | Lone Wolf (+15% damage with no pet out since Blizzard's tuning of 2026-12-04, +20% before) is the pet-free setup, now behind the build with a cat in a full raid (974 against 1001). Both play Aimed Shot, Arcane Shot (every 4.5 s with 5 points in Improved Arcane Shot) and Sniper Shot, the 4-second capstone shot, which needs Trueshot Aura. While leveling it keeps the pet. |
+| Marksmanship | Ranged DPS with a cat (since 2026-12-08) | The raid spec (Trueshot Aura) | Lone Wolf (+15% damage with no pet out since Blizzard's tuning of 2026-12-04, +20% before) is the pet-free setup, now behind the build with a cat in a full raid (974 against 1004). Both play Aimed Shot, Arcane Shot (every 4.5 s with 5 points in Improved Arcane Shot) and Sniper Shot, the 4-second capstone shot, which needs Trueshot Aura. While leveling it keeps the pet. |
 | Survival | Melee DPS | Surefooted for hit; otherwise weak | A dual-wield melee tree: Raptor Strike on the next swing, Mongoose Bite through Expose Prey on a marked target, Strider Kick, Lacerating Strikes, Immolation Trap in combat and Aspect of the Beast's attack power. Resourcefulness cuts trap and melee costs by 60% at 2 points; Expose Prey (10% at 2 points) only works on a mob marked with your Hunter's Mark. |
 
 Hybrids with their own pages: Beast-Marks (Beast Mastery's pet talents with Marksmanship's shots; leveling and raid) and Beast-Survival

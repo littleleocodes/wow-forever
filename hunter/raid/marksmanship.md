@@ -2,7 +2,7 @@
 
 [Hunter](../README.md) > [Raid (group)](README.md) > Marksmanship
 
-> **This page's build changed on 2026-12-08: the Lone Wolf build, the pick before, now does 974 against this build's 1001. Blizzard's class tuning of 2026-12-04 lowered Lone Wolf (20% to 15%), Arcane Shot (30% less), Hunter's Mark (143 to 90) and Trueshot Aura (100 to 90), and the build with a pet lost less. The Lone Wolf build is under Other setups, just below.**
+> **This page's build changed on 2026-12-08: the Lone Wolf build, the pick before, now does 974 against this build's 1004 (2026-12-10, client 1.60.1.71346). Blizzard's class tuning of 2026-12-04 lowered Lone Wolf (20% to 15%), Arcane Shot (30% less), Hunter's Mark (143 to 90) and Trueshot Aura (100 to 90), and the build with a pet lost less. The Lone Wolf build is under Other setups, just below.**
 
 **✅ Recommended** for raid (the best hunter spec here, or within 3% of it).
 

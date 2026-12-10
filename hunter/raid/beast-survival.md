@@ -57,7 +57,7 @@ Beast-Survival in a raid is the official simulator's own SV Melee build (16/10/2
 
 **Caveats**
 
-- Full raid: every raid buff and debuff, the True Pre-BiS list's gear, 3-minute fights. Windfury Totem's extra swings are 8% of your damage: you need a shaman's totem in your group. There it does 986, against 996 for the Survival page's build (2026-12-09, client 1.60.1.71309).
+- Full raid: every raid buff and debuff, the True Pre-BiS list's gear, 3-minute fights. Windfury Totem's extra swings are 8% of your damage: you need a shaman's totem in your group. There it does 990, against 1001 for the Survival page's build (2026-12-10, client 1.60.1.71346).
 - Mana: no **Resourcefulness** or **Efficiency**, and each hawk costs 190 mana. On the simulator's training dummy (your own buffs only), the raid's mana buffs alone (Mana Spring Totem, Mana Tide Totem, Greater Blessing of Wisdom, Judgement of Wisdom) add 43% to its damage. Without Blessing of Wisdom or Mana Spring Totem, play Survival.
 - The class page says **Expose Prey** needs your own **Hunter's Mark**; the simulator accepts any hunter's. With several hunters, make sure the mark on the boss is yours.
 - Traps in combat are the simulator's assumption, still to check in game: a trap lies where you stand and springs on the boss beside you, so the list sets it only in melee.

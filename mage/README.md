@@ -1,6 +1,6 @@
 # Mage
 
-> **2026-12-09:** the raid and leveling pages were made again on client 1.60.1.71309 (the December re-pin, records of 2026-12-08); the rankings and picks on this page come from the same render.
+> **2026-12-10:** the raid pages were made again on the simulator's update of 2026-12-10 (wowsims/forever 14ebe8735, client 1.60.1.71346); the leveling pages are those of 2026-12-09 (client 1.60.1.71309). The rankings and picks on this page come from the same render.
 
 > Classic: Frost for Molten Core and Blackwing Lair, Fire once fire immunity stops mattering, one Winter's Chill mage per raid.
 > Forever adds Ice Lance, Fingers of Frost and a 3-rank Shatter to Frost, Heating Up to Fire, Arcane Blast, Missile Barrage and Arcane

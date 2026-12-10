@@ -161,19 +161,29 @@ def own_numbers():
                     continue
                 out.append(f"{cls} {spec} raid: \"{m.group(0)}\" reads as the page's own number, which is {own:.1f} ({n / own - 1:+.1%})")
     # (2026-12-01, the audit session's ruling on (e) b) a guide's "<N> DPS in a full raid" is the page's own number: it must equal the pick
-    # table's (deep-runs/m1125/pick-table-1201.json, or WOW_FOREVER_PICK_TABLE) within the guide's own rounding
+    # table's (deep-runs/m1125/pick-table-1201.json, or WOW_FOREVER_PICK_TABLE) within the guide's own rounding. Since 2026-12-10 (R2, the
+    # Delegator's (c)): the table gives the pick (build and entry), the number is the pick's in its entry's page record (the pages' own
+    # source); the table's number only where no page record holds the pick (its numbers are of 2026-12-01 and moved with every re-pin)
+    import paths
     pt = pathlib.Path(os.environ.get("WOW_FOREVER_PICK_TABLE") or (HERE / "deep-runs" / "m1125" / "pick-table-1201.json"))
     table = (json.loads(pt.read_text(encoding="utf-8")).get("table") or {}) if pt.exists() else {}
     for cls in SM.CLASSES:
         for spec, modes in (load(cls).get("guides") or {}).items():
             g = (modes or {}).get("raid")
-            own = ((table.get(f"{cls}|{spec}") or {}).get("pick") or {}).get("number")
+            pk = (table.get(f"{cls}|{spec}") or {}).get("pick") or {}
+            own, src = pk.get("number"), "the pick table's number"
+            pf = paths.raidsim_dir(cls) / f"{pk.get('entry')}-page.json"
+            if pk.get("build") and pf.exists():
+                row = next((r for r in json.loads(pf.read_text(encoding="utf-8")).get("results", [])
+                            if r.get("label") == pk["build"] and (r.get("dps") or {}).get("page")), None)
+                if row:
+                    own, src = row["dps"]["page"], f"the page record's number ({pk['entry']})"
             if not g or not own:
                 continue
             for m in re.finditer(r"\b(\d{3,4}(?:\.(\d+))?) DPS in a full raid\b", json.dumps(g, ensure_ascii=False)):
                 n, dec = float(m.group(1)), len(m.group(2) or "")
                 if round(own, dec) != n:
-                    out.append(f"{cls} {spec} raid: \"{m.group(0)}\" is not the pick table's number for the page, {round(own, dec)}")
+                    out.append(f"{cls} {spec} raid: \"{m.group(0)}\" is not {src} for the page, {round(own, dec)}")
     out += pick_checks(table)
     return out
 
