@@ -182,3 +182,70 @@ R5 as the logs appear.
   date-only). Before committing, compare against HEAD with the date put back, and restore the files that differ only by it.
 - 4r. A rotation file changed by an aura or spell id alone (14324 -> 14325) shows its guide as "re-tuned since". Confirm the stamp after
   reading the diff; it is not a re-tune.
+
+## 5. R1's findings (2026-12-10, read only)
+
+**Upstream** moved again: head 14ebe8735 (2026-12-10 07:06), 55 commits past the pin (10 merges). The commits after 32522a2d are docs
+and a test file. R2 pins the head as it stands at the rehearsal.
+
+**Client tables 71346 against 71309** (wago CSVs, cap-1210):
+- Every class-spell change is the December tuning that our 2026-12-08 live pull (raw/2026-12-08-live-71309) already took from Wowhead's
+  live tooltips: rogue finishers, poisons and Garrote; Hunter's Mark, Arcane Shot and Trueshot Aura; Seal of Fury, Holy Shield and
+  Holy Shock; Lacerate; Volley's 30 s category cooldown; Strider Kick; Maelstrom Weapon, Call of Thunder and Boot Knife.
+- Items: no stat changes. 12 rows changed only binding or vendor prices (the bosses' quest trophies at a fifth of the price).
+- New spells: encounter abilities (Onyxia's enrage timer, Frost Aura, Rootbound Agony and others) and "(DNT) Watchers Reputation
+  + 700".
+- A live_spells pull at 71346 belongs in R2 (CLAUDE.md, at every simulator update). It should take nothing for class spells beyond
+  the pushes 114837-114916 that Wowhead shows.
+
+**Pushes above upstream's carry** (cache 114950, 2026-12-09 22:28):
+- none touches a player spell or a gear item;
+- 114921: Draconic Infused Emblem (22268, General Drakkisath's drop, the Onyxia attunement chain);
+- 114930: Enrage, the text re-issued unchanged;
+- 114932: Onyxia's enrage timer;
+- 114935 and 114945: Frost Aura (1334683) and two hidden encounter spells;
+- 114947: Lunar Bombardment, one attribute bit, not a class spell;
+- the rest: creature and creature-difficulty deletions.
+
+**Raid items on Wowhead Forever** (public pages, Drops in... (Zone)):
+- Hyjal Summit: 22 new items of item level 65 (one 75), from four bosses, all with live loot counts:
+  - Bandalar, Summit Guardian (57 kills looted);
+  - Old Gloomlurker;
+  - Anara Chillwind;
+  - Kathris, who also drops the first Tier 1 tokens (Corrupted Pauldrons of the Sentinel and of the Harbinger).
+- The Barrow Deeps: no item listed under the zone yet.
+- Onyxia's Lair: her loot exists on Wowhead Forever, reached by item, not by zone. Eskhandar's Collar 2 of 23, Sapphiron Drape 3 of
+  23, Head of Onyxia 9 of 23.
+- The upstream database (head) holds none of these items, Onyxia's included. R3a has nothing to read from the simulator yet. Adding
+  Wowhead's items ourselves is a design question for the Delegator, not part of the plan.
+
+**Pet Scaling's swing cut** (hotfix cache; upstream EV-0280, 2026-12-10):
+- Hunter Pet Scaling (415429) took -20% at push 114672. Warlock Pet Scaling (416189) took -20% at 114854. Both went to -17% at 114915.
+- Upstream's EV-0280 counts Warcraft Logs:
+  - demons do take it: the Sayaad's median hit is 0.796 of the earlier one, the same 17 owners 0.795, Lash of Pain unchanged as the
+    control;
+  - hunter pets the same way.
+  Upstream's head drops "a demon's swing does not take [it] in game yet". Our demon-swing patch (forever_demon_swing.go, default: no
+  cut) reads against the new evidence: **a stop before the pin, condition b**.
+  Recommendation: retire the patch at R2, so upstream's rule stands (the demon swings at -17%), and drop R5's demon-swing check.
+- The fight lab (R4 question): it has no Pet Scaling cut. Its hunter pet swing was fitted to EV-0071, a level-30 log of 2026-10-20,
+  before both cuts, and its demons have none either. Leveling pets are about 17% too strong in the lab's swings, if the cut applies
+  below 60 (the spells carry no level; both counts are level 60: unconfirmed).
+  This is a real change the lab reads, so R4 is called for. Its plan goes to the Delegator first.
+
+**R2's rehearsal** (worktree ~/.wow-forever-tools/wowsims-forever-r1210 at 14ebe8735; deep-runs/r1209/rehearsal-1210.log): every
+patch file copied and every edit applied, the bench built.
+Read against the new code and spell store (`spells_auto_gen.go`, 9d41fb062..14ebe8735):
+- Pet Scaling: both cuts at -17.
+- Item and set effects:
+  - Hunter Tier 1 5-piece adds Strider Kick;
+  - Shadow 5-piece is now Shadow Word: Death;
+  - druid Tier 1 flat modifier 3000 -> 4000;
+  - Defias Juggernaut gains a 10 s ICD;
+  - Lesser Deflection (an item's defense) 2 -> 5;
+  - two new item effects.
+- Hunter traps: Explosive Trap's ground effect is now its own triggered spell (1334709, 1334724, 1334727).
+- Racials: Touch of the Grave reads its rows. Our no_racials guard still covers it (the check at the top of the racial effects).
+- No upstream change touches the files or spells of our other patches: the absent rule, below-20 ranks, the pet rule, the paladin
+  edits, spell_result and the APL values.
+- **One difference: forever_demon_swing.go.** It still applies, but its premise is gone (section 5). Stop before the pin.
