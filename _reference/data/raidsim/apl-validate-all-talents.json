@@ -193,7 +193,7 @@
   "destro-raid:destro.apl.json": {
    "priority[4]": {
     "messages": [
-     "Warning: No unit found matching reference: type:Target  index:1"
+     "Warning: No unit found matching reference: type:Target index:1"
     ],
     "line": "{\"condition\": {\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpGt\", \"lhs\": {\"numberTargets\": {}}, \"rhs\": {\"const\": {\"val\": \"1\"}}}}, {\"not\": {\"val\": {\"auraIsActiveOnAnyTarget\": {\"auraId\": {\"spellId\": 1225228}}}}}]}}, \"castSpell\": {\"sp"
    },
@@ -207,7 +207,7 @@
   "destro-raid:destro-raid-raid.apl.json": {
    "priority[4]": {
     "messages": [
-     "Warning: No unit found matching reference: type:Target  index:1"
+     "Warning: No unit found matching reference: type:Target index:1"
     ],
     "line": "{\"condition\": {\"and\": {\"vals\": [{\"cmp\": {\"op\": \"OpGt\", \"lhs\": {\"numberTargets\": {}}, \"rhs\": {\"const\": {\"val\": \"1\"}}}}, {\"not\": {\"val\": {\"auraIsActiveOnAnyTarget\": {\"auraId\": {\"spellId\": 1225228}}}}}]}}, \"castSpell\": {\"sp"
    }
