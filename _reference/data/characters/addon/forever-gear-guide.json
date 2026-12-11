@@ -2,10 +2,10 @@
  "version": 2,
  "sample": false,
  "made": "2026-12-10",
- "commit": "096c5dc6",
+ "commit": "92d06c57",
  "pin": "14ebe87351",
  "values_made": "2026-12-10 15:40",
- "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at 096c5dc6: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
+ "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at 92d06c57: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
  "items": {
   "647": {
    "name": "Destiny",
@@ -6747,9 +6747,14 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 50010
-     }
+     },
+     "side": "horde"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "19121": {
    "name": "Deep Woodlands Cloak",

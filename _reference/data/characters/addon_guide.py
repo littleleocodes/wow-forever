@@ -185,6 +185,14 @@ def _standing_faction(iid, dbi):
     return _GLB["gl"].standing(dbi, _GLB["bind"].get(iid) or {})[0]
 
 
+# (2026-12-11, the Delegator's follow-up on 92d06c57) vendors the pinned database gives no side, by the Classic dump's faction template
+# (cmangos ClassicDB creature_template.Faction, the client's FactionTemplate: FactionGroup 4 with EnemyGroup 2 is Horde and hostile
+# to Alliance players, as Kelm Hargunth's 1515). Checked for every side-less vendor of the export: Primal Torntusk 14736, template
+# 1494 (Revantusk Trolls); Gelvas Grimegate 14828 (1555) and Linken 8737 (35) are neutral; Pix Xizzix, Ironforge Guard, Kor'kron
+# Elite and Bryanna Embreeze are Forever's own and not in the dump.
+VENDOR_SIDE = {14736: "horde"}
+
+
 def rep_side(fid, dbi=None):
     """A reputation's side: the database's rep source for it (factionId 1 / 2), else BG_FACTION_SIDE (the Classic battleground ids)."""
     for x in (dbi or {}).get("sources") or []:
@@ -347,7 +355,8 @@ def sources(iid, row):
                 s["text"] += ", " + cost_words(costs[0])
             vs = next((side_of(x["soldBy"].get("faction")) for x in dbi.get("sources") or []
                        if "soldBy" in x and x["soldBy"].get("npcId") == f.get("npc")), None)
-            if vs:   # (2026-12-11) the vendor's side, from the database's own soldBy row for this vendor
+            vs = vs or VENDOR_SIDE.get(f.get("npc"))
+            if vs:   # (2026-12-11) the vendor's side, from the database's own soldBy row for this vendor, else VENDOR_SIDE
                 s["side"] = vs
             out.append(s)
         elif k == "battleground_easy":
@@ -375,8 +384,8 @@ def sources(iid, row):
             v = src["soldBy"]
             s = {"kind": "vendor", "key": f"vendor:{v.get('npcId')}", "group": v.get("npcName"), "text": f"sold by {v.get('npcName')}",
                  "npc_id": v.get("npcId"), "npc_name": v.get("npcName"), "zone": ZONE_NAME.get(v.get("zoneId"))}
-            if side_of(v.get("faction")):
-                s["side"] = side_of(v["faction"])
+            if side_of(v.get("faction")) or VENDOR_SIDE.get(v.get("npcId")):
+                s["side"] = side_of(v.get("faction")) or VENDOR_SIDE[v["npcId"]]
             out.append(s)
         elif "quest" in src and src["quest"].get("id") not in quests:
             q = src["quest"]
