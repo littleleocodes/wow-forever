@@ -23,6 +23,7 @@ import sys
 HERE = pathlib.Path(__file__).resolve().parent
 DATA = HERE.parent
 sys.path[:0] = [str(HERE), str(DATA)]
+import data_build as DB  # noqa: E402
 import run as FR  # noqa: E402
 import signature as SG  # noqa: E402
 import spec_modes as SM  # noqa: E402
@@ -268,6 +269,7 @@ def build_fingerprint(cls, build, rot):
     import hashlib
     import json
     rules = [SG.rule(cls, s_, "leveling") for s_ in rule_specs(cls, rot, spec_for(cls, rot, flat_of(build)))] if enabled() else []
-    key = json.dumps([sorted(flat_of(build).items()), build.get("order") or [], rot, rules_fingerprint(cls, rot), CHECK_VERSION, rules],
+    key = json.dumps([sorted(flat_of(build).items()), build.get("order") or [], rot, rules_fingerprint(cls, rot), CHECK_VERSION, rules]
+                     + ([DB.LAB_MOVED[cls][0]] if cls in DB.LAB_MOVED else []),   # (2026-12-11, 4w) a fight-lab change that moved the class
                      sort_keys=True)
     return hashlib.sha1(key.encode("utf-8")).hexdigest()[:12]

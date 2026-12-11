@@ -39,7 +39,7 @@ import render_rotations as rr  # noqa: E402
 import render_start_here as rs  # noqa: E402
 import spec_modes as SM  # noqa: E402
 import sim_info as SI  # noqa: E402  (which simulator a record ran on)
-from data_build import BUILD as DATA_BUILD, CAPTURED as DATA_CAPTURED  # noqa: E402
+from data_build import BUILD as DATA_BUILD, CAPTURED as DATA_CAPTURED, lab_date  # noqa: E402
 sys.path.insert(1, str(HERE / "duellab"))
 import render_pvp_pages as PP  # noqa: E402  (the PvP player pages from the duel lab, 2026-11-18)
 
@@ -798,11 +798,11 @@ def raid_numbers(cls):
     return out
 
 
-def current_record(rec):
+def current_record(rec, cls=None):
     """Audit 2026-10-18 row 75: a record's numbers count only from the day the current data were captured, like the reports (B13).
     derived-leveling.json, spec-builds.json, own-rotation.json and the open-search records carry a `date`; one older than
     data_build.CAPTURED (or without a date) is ignored, so a 2026-09-30 race never overrides a report on the current data."""
-    return not DATA_CAPTURED or (rec.get("date") or "")[:10] >= DATA_CAPTURED
+    return not DATA_CAPTURED or (rec.get("date") or "")[:10] >= (lab_date(cls) if cls else DATA_CAPTURED)
 
 
 def leveling_numbers(cls):
@@ -819,7 +819,7 @@ def leveling_numbers(cls):
         if f.stem.endswith(("-aoe", "sensitivity", "-calibration")):
             continue
         fd = report_date(f)
-        if DATA_CAPTURED and fd < DATA_CAPTURED:
+        if DATA_CAPTURED and fd < lab_date(cls):
             continue
         try:
             rep = json.load(open(f, encoding="utf-8"))
@@ -841,12 +841,12 @@ def leveling_numbers(cls):
         out[bid] = per
         LEVEL_MODEL.setdefault((cls, bid), model)
     for tree, rec in (DERIVED["leveling"].get(cls) or {}).items():   # derived builds: the race's numbers (seed 3)
-        if rec.get("verdict") in ("replaces", "new") and rec.get("levels") and current_record(rec):
+        if rec.get("verdict") in ("replaces", "new") and rec.get("levels") and current_record(rec, cls):
             bid = f"{SM.slug(tree)}-leveling"
             out[bid] = {int(Lv): v for Lv, v in rec["levels"].items()}
             LEVEL_MODEL[(cls, bid)] = rec["spec"]
     for whole, spec, rec in open_leveling_rows(cls):   # open-search builds (open_builds.py): the 20-60 race's numbers (seed 3)
-        if not current_record({"date": rec.get("date") or whole.get("date")}):   # a rotation's own date, else the record's (its start)
+        if not current_record({"date": rec.get("date") or whole.get("date")}, cls):   # a rotation's own date, else the record's (its start)
             continue
         lv = ((rec.get("race") or {}).get("open winner") or {}).get("levels") or {}
         model = spec   # the rotation it was found in: a faster sibling rotation (fl_synergy.cross_rotations) is research only since
@@ -864,12 +864,12 @@ def leveling_numbers(cls):
             out[bid] = {int(Lv): v for Lv, v in row["levels"].items()}
             LEVEL_MODEL[(cls, bid)] = model
     for bid, info in (GEN.get(cls) or {}).items():
-        if info.get("levels") and current_record(info):
+        if info.get("levels") and current_record(info, cls):
             out.setdefault(bid, {int(L): v for L, v in info["levels"].items()})
         if info.get("model"):   # setdefault (2026-10-08): a stale generated record (arcane-leveling from 2026-09-29, the borrowed
             LEVEL_MODEL.setdefault((cls, bid), info["model"])   # frost-leveling model) had overwritten the derived build's own rotation
     for bid, rec in (OWN_ROT.get(cls) or {}).items():   # fightlab/own_rotation_race.py: page builds raced with their spec's own rotation
-        if rec.get("levels") and current_record(rec):
+        if rec.get("levels") and current_record(rec, cls):
             out[bid] = {int(L): v for L, v in rec["levels"].items()}
             LEVEL_MODEL[(cls, bid)] = rec["rotation"]
     return out

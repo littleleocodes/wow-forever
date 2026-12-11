@@ -134,7 +134,8 @@ def pick(cls, spec):
 
 def fingerprint(cls, b, order, rot):
     import fl_signature as FS
-    key = json.dumps([b["id"], sorted(SG.held(b).items()), order, rot, FS.rules_fingerprint(cls, rot), DB.BUILD], sort_keys=True)
+    key = json.dumps([b["id"], sorted(SG.held(b).items()), order, rot, FS.rules_fingerprint(cls, rot), DB.BUILD]
+                     + ([DB.LAB_MOVED[cls][0]] if cls in DB.LAB_MOVED else []), sort_keys=True)   # (2026-12-11, 4w)
     return hashlib.sha1(key.encode("utf-8")).hexdigest()[:12]
 
 

@@ -69,7 +69,7 @@ def main():
         for cls in classes:
             # 2026-12-04 (the narrow re-pin): a row older than the current data counts as missing. render_modes ignores it (current_record),
             # so the build fell back to the other rotation's numbers and left its page (the Affliction-Demonology pick), while this skipped it
-            have = {b: r for b, r in (st.get(cls) or {}).items() if (r.get("date") or "")[:10] >= DB.CAPTURED}
+            have = {b: r for b, r in (st.get(cls) or {}).items() if (r.get("date") or "")[:10] >= DB.lab_date(cls)}
             todo = [x for x in mismatched(cls) if a.fresh or x[0]["id"] not in have]
             if not todo:
                 print(f"== {cls}: every leveling page build plays its own spec's rotation", flush=True)
