@@ -2,10 +2,10 @@
  "version": 2,
  "sample": false,
  "made": "2026-12-10",
- "commit": "b5e6d4a9",
+ "commit": "bc0c04f5",
  "pin": "14ebe87351",
  "values_made": "2026-12-10 15:40",
- "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at b5e6d4a9: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
+ "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at bc0c04f5: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
  "items": {
   "647": {
    "name": "Destiny",
@@ -1276,7 +1276,11 @@
      "done_in": "Blackrock Depths",
      "page_text": "quest: The Princess Saved?, Blackrock Depths"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "12545": {
    "name": "Eye of Orgrimmar",
@@ -1293,7 +1297,11 @@
      "done_in": "Blackrock Depths",
      "page_text": "quest: The Princess Saved?, Blackrock Depths"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "12548": {
    "name": "Magni's Will",
@@ -4479,7 +4487,11 @@
      "recipe_spell_id": 22119,
      "note": "the recipe's profession is not in the records"
     }
-   ]
+   ],
+   "needs": {
+    "side": "alliance",
+    "side_text": "Alliance only"
+   }
   },
   "18048": {
    "name": "Mastersmith's Hammer",
@@ -6475,7 +6487,7 @@
       "currency": "copper",
       "amount": 48402
      },
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Honored), sold by Grunnda Wolfheart, 4g 84s 2c"
+     "page_text": "battleground (Frostwolf Clan, Honored), sold by Grunnda Wolfheart, 4g 84s 2c"
     },
     {
      "kind": "vendor",
@@ -6491,7 +6503,11 @@
       "amount": 57857
      }
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "19094": {
    "name": "Stormpike Cloth Girdle",
@@ -6527,7 +6543,11 @@
       "amount": 44946
      }
     }
-   ]
+   ],
+   "needs": {
+    "side": "alliance",
+    "side_text": "Alliance only"
+   }
   },
   "19099": {
    "name": "Glacial Blade",
@@ -6595,7 +6615,11 @@
       "amount": 303153
      }
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "19107": {
    "name": "Bloodseeker",
@@ -6719,7 +6743,11 @@
       "amount": 50010
      }
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "19121": {
    "name": "Deep Woodlands Cloak",
@@ -7223,9 +7251,13 @@
       "currency": "copper",
       "amount": 75000
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Honored), sold by Kelm Hargunth, 7g 50s"
+     "page_text": "battleground (Warsong Outriders, Honored), sold by Kelm Hargunth, 7g 50s"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "19511": {
    "name": "Legionnaire's Band (level 48)",
@@ -7267,9 +7299,13 @@
       "currency": "copper",
       "amount": 75000
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Honored), sold by Illiyana Moonblaze, 7g 50s"
+     "page_text": "battleground (Silverwing Sentinels, Honored), sold by Illiyana Moonblaze, 7g 50s"
     }
-   ]
+   ],
+   "needs": {
+    "side": "alliance",
+    "side_text": "Alliance only"
+   }
   },
   "19518": {
    "name": "Advisor's Ring",
@@ -7564,7 +7600,8 @@
      "name": "The League of Arathor",
      "standing": "Honored"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20042": {
@@ -7604,7 +7641,8 @@
      "name": "The League of Arathor",
      "standing": "Honored"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20043": {
@@ -7644,7 +7682,8 @@
      "name": "The League of Arathor",
      "standing": "Honored"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20045": {
@@ -7684,7 +7723,8 @@
      "name": "The League of Arathor",
      "standing": "Honored"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20046": {
@@ -7724,7 +7764,8 @@
      "name": "The League of Arathor",
      "standing": "Honored"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20047": {
@@ -7764,7 +7805,8 @@
      "name": "The League of Arathor",
      "standing": "Honored"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20049": {
@@ -7800,7 +7842,8 @@
      "name": "The League of Arathor",
      "standing": "Revered"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20052": {
@@ -7840,7 +7883,8 @@
      "name": "The League of Arathor",
      "standing": "Revered"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20057": {
@@ -7880,7 +7924,8 @@
      "name": "The League of Arathor",
      "standing": "Exalted"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20058": {
@@ -7926,7 +7971,8 @@
      "name": "The League of Arathor",
      "standing": "Exalted"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20059": {
@@ -7966,7 +8012,8 @@
      "name": "The League of Arathor",
      "standing": "Exalted"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20068": {
@@ -8002,7 +8049,8 @@
      "name": "The Defilers",
      "standing": "Exalted"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "20069": {
@@ -8042,7 +8090,8 @@
      "name": "The League of Arathor",
      "standing": "Exalted"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20070": {
@@ -8082,7 +8131,8 @@
      "name": "The League of Arathor",
      "standing": "Exalted"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20073": {
@@ -8118,7 +8168,8 @@
      "name": "The League of Arathor",
      "standing": "Exalted"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20082": {
@@ -8171,7 +8222,8 @@
      "name": "The League of Arathor",
      "standing": "Honored"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20115": {
@@ -8207,7 +8259,8 @@
      "name": "The League of Arathor",
      "standing": "Honored"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "20133": {
@@ -8249,7 +8302,7 @@
      "quest_id": 8258,
      "quest_name": "The Darkreaver Menace",
      "side": "horde",
-     "page_text": "quest: The Darkreaver Menace"
+     "page_text": "quest: The Darkreaver Menace (Horde)"
     },
     {
      "kind": "quest",
@@ -8269,7 +8322,11 @@
      "quest_name": "A More Fitting Reward",
      "side": "horde"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "20150": {
    "name": "Defiler's Chain Girdle",
@@ -8308,7 +8365,8 @@
      "name": "The Defilers",
      "standing": "Honored"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "20163": {
@@ -8348,7 +8406,8 @@
      "name": "The Defilers",
      "standing": "Honored"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "20165": {
@@ -8384,7 +8443,8 @@
      "name": "The Defilers",
      "standing": "Honored"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "20171": {
@@ -8424,7 +8484,8 @@
      "name": "The Defilers",
      "standing": "Honored"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "20177": {
@@ -8459,7 +8520,8 @@
      "name": "The Defilers",
      "standing": "Honored"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "20190": {
@@ -8499,7 +8561,8 @@
      "name": "The Defilers",
      "standing": "Honored"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "20193": {
@@ -8535,7 +8598,8 @@
      "name": "The Defilers",
      "standing": "Honored"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "20194": {
@@ -8571,7 +8635,8 @@
      "name": "The Defilers",
      "standing": "Exalted"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "20195": {
@@ -8607,7 +8672,8 @@
      "name": "The Defilers",
      "standing": "Honored"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "20204": {
@@ -8647,7 +8713,8 @@
      "name": "The Defilers",
      "standing": "Honored"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "20220": {
@@ -8687,7 +8754,8 @@
      "name": "The Defilers",
      "standing": "Exalted"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "20512": {
@@ -9753,7 +9821,11 @@
      },
      "page_text": "battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth, 25g 4s 60c"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "22740": {
    "name": "Outrider's Leather Pants",
@@ -9773,9 +9845,13 @@
       "currency": "copper",
       "amount": 219678
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Kelm Hargunth, 21g 96s 78c"
+     "page_text": "battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth, 21g 96s 78c"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "22747": {
    "name": "Outrider's Silk Leggings",
@@ -9795,9 +9871,13 @@
       "currency": "copper",
       "amount": 167633
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Kelm Hargunth, 16g 76s 33c"
+     "page_text": "battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth, 16g 76s 33c"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "22748": {
    "name": "Sentinel's Chain Leggings",
@@ -9817,9 +9897,13 @@
       "currency": "copper",
       "amount": 242207
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze, 24g 22s 7c"
+     "page_text": "battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze, 24g 22s 7c"
     }
-   ]
+   ],
+   "needs": {
+    "side": "alliance",
+    "side_text": "Alliance only"
+   }
   },
   "22749": {
    "name": "Sentinel's Leather Pants",
@@ -9839,9 +9923,13 @@
       "currency": "copper",
       "amount": 211086
      },
-     "page_text": "battleground (Warsong Outriders, Exalted), sold by Illiyana Moonblaze, 21g 10s 86c"
+     "page_text": "battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze, 21g 10s 86c"
     }
-   ]
+   ],
+   "needs": {
+    "side": "alliance",
+    "side_text": "Alliance only"
+   }
   },
   "22752": {
    "name": "Sentinel's Silk Leggings",
@@ -9863,7 +9951,11 @@
      },
      "page_text": "battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze, 17g 7s 48c"
     }
-   ]
+   ],
+   "needs": {
+    "side": "alliance",
+    "side_text": "Alliance only"
+   }
   },
   "22753": {
    "name": "Sentinel's Lamellar Legguards",
@@ -9955,7 +10047,11 @@
      "npc_id": 13256,
      "npc_name": "Lokholar the Ice Lord"
     }
-   ]
+   ],
+   "needs": {
+    "side": "alliance",
+    "side_text": "Alliance only"
+   }
   },
   "23197": {
    "name": "Idol of the Moon",
@@ -17053,7 +17149,8 @@
      "name": "Theramore Expeditionary Force",
      "standing": "Exalted"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "271948": {
@@ -17093,7 +17190,8 @@
      "name": "Theramore Expeditionary Force",
      "standing": "Exalted"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "271949": {
@@ -17119,7 +17217,8 @@
      "name": "Theramore Expeditionary Force",
      "standing": "Exalted"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "271955": {
@@ -17159,7 +17258,8 @@
      "name": "Theramore Expeditionary Force",
      "standing": "Exalted"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "271956": {
@@ -17199,7 +17299,8 @@
      "name": "Theramore Expeditionary Force",
      "standing": "Exalted"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "272095": {
@@ -17239,7 +17340,8 @@
      "name": "Darkspear Raiders",
      "standing": "Exalted"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "272099": {
@@ -17279,7 +17381,8 @@
      "name": "Darkspear Raiders",
      "standing": "Exalted"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "272100": {
@@ -17315,7 +17418,8 @@
      "name": "Darkspear Raiders",
      "standing": "Exalted"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "272105": {
@@ -17355,7 +17459,8 @@
      "name": "Darkspear Raiders",
      "standing": "Exalted"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "272106": {
@@ -17395,7 +17500,8 @@
      "name": "Darkspear Raiders",
      "standing": "Exalted"
     },
-    "side": "horde"
+    "side": "horde",
+    "side_text": "Horde only"
    }
   },
   "272393": {
@@ -17889,7 +17995,8 @@
      "name": "Theramore Expeditionary Force",
      "standing": "Exalted"
     },
-    "side": "alliance"
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "273887": {
@@ -18838,7 +18945,7 @@
      "quest_id": 95925,
      "quest_name": "Mapping the Way Forward",
      "side": "alliance",
-     "page_text": "quest: Mapping the Way Forward"
+     "page_text": "quest: Mapping the Way Forward (Alliance)"
     },
     {
      "kind": "quest",
@@ -18849,7 +18956,11 @@
      "quest_name": "The Dark Crystal",
      "side": "horde"
     }
-   ]
+   ],
+   "needs": {
+    "side": "alliance",
+    "side_text": "Alliance only"
+   }
   },
   "280012": {
    "name": "Talon of Tor'Rel",
