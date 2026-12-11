@@ -64,7 +64,7 @@ for p, ts in tokens.items():
     items[str(p)] = {"name": db[p]["name"], "raid": raid, "boss": boss, "npc": int(npc), "count": f"its token (item {t}) {max(c, 0)} of {k} kills", "kind": "onyxia" if raid == ONY else "new_raid",
                      "seen": c >= 1, "test": f"its token passes: {TEST[raid]}; Wowhead Forever's quest {q} gives the piece for the token", "read": "2026-12-11"}
 # Tier 1 (2026-12-11, the Delegator's yes): the helms, shoulders and boots of the 18 sets. A token's counted drop, Wowhead's Forever tier guide
-# (34806: a token becomes a Tier 1 piece through Loren Ravenlock's quest near the Hyjal summit; the class groups) and one group read on a
+# (34806: a token becomes a Tier 1 piece through Loren Ravenlock's quest near the Hyjal summit; the class groups; Blizzard's quest API has the same groups on the quests of all six slots, with no faction asked, r1211/tier1-quests-1211.json) and one group read on a
 # token's own page (279034: hunter, mage, druid). Assumed: each token gives its class's set piece of that slot; a class with several sets
 # picks one. Gloves, legs and chests stay out (no counted token).
 GROUP = {**dict.fromkeys((3, 8, 11), 0), **dict.fromkeys((2, 4, 5), 1), **dict.fromkeys((1, 7, 9), 2)}   # Warden, Sentinel, Harbinger
@@ -106,6 +106,18 @@ for i in [i for i, v in items.items() if not v["seen"]]:
     if src or set((other.get(i) or {}).get("kinds") or []) - {"onyxia", "new_raid"}:
         print("another source, left out:", i, items[i]["name"])
         del items[i]
+# the crafted Tier 1 gloves, shoulders and boots (2026-12-11, the Delegator): their patterns need more than Friendly with Guardians of Hyjal and a
+# specialization in the slot, and none has been listed in the user's auction history: not seen, until one is (re-checked before stage B and
+# each morning, essence_crafts_1211.py). The legs (Friendly, "Friendly Advice") are in: 8 of the 18 were listed.
+ess = json.load(open(HERE / "essence-crafts-1211.json", encoding="utf-8"))
+listed_ah = {c["item"] for c in ess["crafts"] if c["craft_seen"] or c["pattern_seen"]}
+n2 = 0
+for i, it in db.items():
+    if it.get("limitCategory") == 708 and it.get("type") != 9 and i not in listed_ah:
+        items[str(i)] = {"name": it["name"], "raid": HY, "boss": "Aisarra Nightmeadow's pattern", "npc": None, "count": "none", "kind": "new_raid", "seen": False,
+                         "test": "the pattern needs an unread standing with Guardians of Hyjal and a specialization; none listed in the auction history", "read": "2026-12-11"}
+        n2 += 1
+print("crafted Tier 1 pieces not seen:", n2)
 json.dump({"note": "The live raids' items (Hyjal Summit, The Barrow Deeps, Onyxia's Lair) as Wowhead Forever showed them on 2026-12-11; seen = a drop counted by the "
                    "test named (the Delegator's rule of 2026-12-11). Onyxia: her Wowhead page separates Forever's 130 kills (2026-12-11; 23 on 2026-12-10) from Classic's 37,824, so her counts pass. gear_lists.raid_sources reads it; made by deep-runs/r1211/raid_sources_1211.py.",
            "items": dict(sorted(items.items(), key=lambda x: int(x[0])))}, open(RS / "raid-sources.json", "w", encoding="utf-8", newline="\n"), indent=1)

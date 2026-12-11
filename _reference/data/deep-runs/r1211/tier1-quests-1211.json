@@ -1,0 +1,412 @@
+{
+ "read": "2026-12-11, Blizzard quest API (static-forever-us)",
+ "quests": {
+  "98968": {
+   "title": "The Eyes of the Spire",
+   "classes": [
+    "Warlock"
+   ],
+   "faction": null
+  },
+  "98969": {
+   "title": "The Eyes of the Spire",
+   "classes": [
+    "Warrior",
+    "Shaman",
+    "Warlock"
+   ],
+   "faction": null
+  },
+  "98970": {
+   "title": "The Eyes of the Spire",
+   "classes": [
+    "Hunter",
+    "Mage",
+    "Druid"
+   ],
+   "faction": null
+  },
+  "98971": {
+   "title": "The Eyes of the Spire",
+   "classes": [
+    "Hunter"
+   ],
+   "faction": null
+  },
+  "98972": {
+   "title": "The Eyes of the Spire",
+   "classes": [
+    "Mage"
+   ],
+   "faction": null
+  },
+  "98974": {
+   "title": "The Eyes of the Spire",
+   "classes": [
+    "Paladin",
+    "Rogue",
+    "Priest"
+   ],
+   "faction": null
+  },
+  "98975": {
+   "title": "The Eyes of the Spire",
+   "classes": [
+    "Priest"
+   ],
+   "faction": null
+  },
+  "98976": {
+   "title": "The Eyes of the Spire",
+   "classes": [
+    "Rogue"
+   ],
+   "faction": null
+  },
+  "98978": {
+   "title": "The Weight of the World",
+   "classes": [
+    "Rogue"
+   ],
+   "faction": null
+  },
+  "98979": {
+   "title": "The Weight of the World",
+   "classes": [
+    "Paladin",
+    "Rogue",
+    "Priest"
+   ],
+   "faction": null
+  },
+  "98980": {
+   "title": "The Weight of the World",
+   "classes": [
+    "Priest"
+   ],
+   "faction": null
+  },
+  "98981": {
+   "title": "The Weight of the World",
+   "classes": [
+    "Warrior",
+    "Shaman",
+    "Warlock"
+   ],
+   "faction": null
+  },
+  "98982": {
+   "title": "The Weight of the World",
+   "classes": [
+    "Warlock"
+   ],
+   "faction": null
+  },
+  "98985": {
+   "title": "The Weight of the World",
+   "classes": [
+    "Warrior"
+   ],
+   "faction": null
+  },
+  "99004": {
+   "title": "The Weight of the World",
+   "classes": [
+    "Hunter",
+    "Mage",
+    "Druid"
+   ],
+   "faction": null
+  },
+  "99005": {
+   "title": "The Weight of the World",
+   "classes": [
+    "Hunter"
+   ],
+   "faction": null
+  },
+  "99006": {
+   "title": "The Weight of the World",
+   "classes": [
+    "Mage"
+   ],
+   "faction": null
+  },
+  "99007": {
+   "title": "Blood Pact",
+   "classes": [
+    "Mage"
+   ],
+   "faction": null
+  },
+  "99008": {
+   "title": "Blood Pact",
+   "classes": [
+    "Hunter",
+    "Mage",
+    "Druid"
+   ],
+   "faction": null
+  },
+  "99009": {
+   "title": "Blood Pact",
+   "classes": [
+    "Hunter"
+   ],
+   "faction": null
+  },
+  "99010": {
+   "title": "Blood Pact",
+   "classes": [
+    "Paladin",
+    "Rogue",
+    "Priest"
+   ],
+   "faction": null
+  },
+  "99011": {
+   "title": "Blood Pact",
+   "classes": [
+    "Priest"
+   ],
+   "faction": null
+  },
+  "99012": {
+   "title": "Blood Pact",
+   "classes": [
+    "Rogue"
+   ],
+   "faction": null
+  },
+  "99013": {
+   "title": "Blood Pact",
+   "classes": [
+    "Warrior"
+   ],
+   "faction": null
+  },
+  "99014": {
+   "title": "Blood Pact",
+   "classes": [
+    "Warlock"
+   ],
+   "faction": null
+  },
+  "99015": {
+   "title": "Blood Pact",
+   "classes": [
+    "Warrior",
+    "Shaman",
+    "Warlock"
+   ],
+   "faction": null
+  },
+  "99016": {
+   "title": "Heart of Flesh, Heart of Stone",
+   "classes": [
+    "Warrior"
+   ],
+   "faction": null
+  },
+  "99017": {
+   "title": "A Kingly Tribute",
+   "classes": [
+    "Warrior"
+   ],
+   "faction": null
+  },
+  "99018": {
+   "title": "Heart of Flesh, Heart of Stone",
+   "classes": [
+    "Warlock"
+   ],
+   "faction": null
+  },
+  "99019": {
+   "title": "Heart of Flesh, Heart of Stone",
+   "classes": [
+    "Warrior",
+    "Shaman",
+    "Warlock"
+   ],
+   "faction": null
+  },
+  "99020": {
+   "title": "Heart of Flesh, Heart of Stone",
+   "classes": [
+    "Hunter",
+    "Mage",
+    "Druid"
+   ],
+   "faction": null
+  },
+  "99021": {
+   "title": "Heart of Flesh, Heart of Stone",
+   "classes": [
+    "Hunter"
+   ],
+   "faction": null
+  },
+  "99022": {
+   "title": "Heart of Flesh, Heart of Stone",
+   "classes": [
+    "Mage"
+   ],
+   "faction": null
+  },
+  "99023": {
+   "title": "Heart of Flesh, Heart of Stone",
+   "classes": [
+    "Rogue"
+   ],
+   "faction": null
+  },
+  "99024": {
+   "title": "Heart of Flesh, Heart of Stone",
+   "classes": [
+    "Priest"
+   ],
+   "faction": null
+  },
+  "99025": {
+   "title": "Heart of Flesh, Heart of Stone",
+   "classes": [
+    "Paladin",
+    "Rogue",
+    "Priest"
+   ],
+   "faction": null
+  },
+  "99026": {
+   "title": "A Kingly Tribute",
+   "classes": [
+    "Warlock"
+   ],
+   "faction": null
+  },
+  "99027": {
+   "title": "A Kingly Tribute",
+   "classes": [
+    "Warrior",
+    "Shaman",
+    "Warlock"
+   ],
+   "faction": null
+  },
+  "99028": {
+   "title": "A Kingly Tribute",
+   "classes": [
+    "Rogue"
+   ],
+   "faction": null
+  },
+  "99029": {
+   "title": "A Kingly Tribute",
+   "classes": [
+    "Priest"
+   ],
+   "faction": null
+  },
+  "99030": {
+   "title": "A Kingly Tribute",
+   "classes": [
+    "Paladin",
+    "Rogue",
+    "Priest"
+   ],
+   "faction": null
+  },
+  "99031": {
+   "title": "A Kingly Tribute",
+   "classes": [
+    "Mage"
+   ],
+   "faction": null
+  },
+  "99032": {
+   "title": "A Kingly Tribute",
+   "classes": [
+    "Hunter"
+   ],
+   "faction": null
+  },
+  "99033": {
+   "title": "A Kingly Tribute",
+   "classes": [
+    "Hunter",
+    "Mage",
+    "Druid"
+   ],
+   "faction": null
+  },
+  "99034": {
+   "title": "The Path of Frost",
+   "classes": [
+    "Warrior"
+   ],
+   "faction": null
+  },
+  "99035": {
+   "title": "The Path of Frost",
+   "classes": [
+    "Warlock"
+   ],
+   "faction": null
+  },
+  "99036": {
+   "title": "The Path of Frost",
+   "classes": [
+    "Warrior",
+    "Shaman",
+    "Warlock"
+   ],
+   "faction": null
+  },
+  "99037": {
+   "title": "The Path of Frost",
+   "classes": [
+    "Rogue"
+   ],
+   "faction": null
+  },
+  "99038": {
+   "title": "The Path of Frost",
+   "classes": [
+    "Priest"
+   ],
+   "faction": null
+  },
+  "99039": {
+   "title": "The Path of Frost",
+   "classes": [
+    "Paladin",
+    "Rogue",
+    "Priest"
+   ],
+   "faction": null
+  },
+  "99040": {
+   "title": "The Path of Frost",
+   "classes": [
+    "Mage"
+   ],
+   "faction": null
+  },
+  "99041": {
+   "title": "The Path of Frost",
+   "classes": [
+    "Hunter"
+   ],
+   "faction": null
+  },
+  "99042": {
+   "title": "The Path of Frost",
+   "classes": [
+    "Hunter",
+    "Mage",
+    "Druid"
+   ],
+   "faction": null
+  }
+ }
+}
