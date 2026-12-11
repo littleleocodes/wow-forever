@@ -58,6 +58,30 @@ Items queued for the re-make once the raids are open; none of them starts before
 - Lesson of the same day (the Delegator's): a research file must not cite a source a refresh overwrites. Keep a dated copy of the
   armory snapshot a finding cites beside the report (Arcea's 12-05 quest list was overwritten before the Onyxia finding was checked).
 
+## Parked: item effects for leveling (the user's yes of 2026-12-11; starts only on the Delegator's word)
+
+The user, 2026-12-11 14:20: "I say yes to the leveling project but we keep it on the list of things to do for now. We have a bunch of
+other things to run currently that are more important with all this new raids and content coming out." It starts after the combined
+gear run and whatever raid work comes before it, on the Delegator's word.
+- What: the fight lab plays no item effect today (neither does the healer lab), so GearCheck's leveling tooltip says "not counted" for
+  procs and uses. Sizing of 2026-12-11 (`deep-runs/r1211/leveling_effects_count_1211.py`, `leveling-effects-1211.json`): 385 items of
+  required level 10-59 (green to epic, out now, no raid drop) carry a proc or a use.
+- Stage 1: damage on hit and damage procs while worn (214 items). Build one shared effect layer in the engine: on-hit rolls by procs per
+  minute or chance, internal cooldowns, direct and periodic damage spells. Each class module needs a hook where it lands its own hits
+  (spells, the hunter's ranged, pets). The rates come from the client (proc chance, internal cooldown) and the simulator's generator
+  (procs per minute of chance-on-hit items); Classic's rate is a stated guess where neither has one.
+- Stage 2: timed stat or damage buffs and uses (about 50 items), through the gear-bonus path, pressed when ready at the pull. Long
+  cooldowns are fair because the lab's sessions carry cooldowns and rest between kills.
+- Tests: the mage regression stays bit-identical with no item; one test per effect kind; the play check covers item casts.
+- Measuring: each effect for the leveling picks that can wear it, every 5 levels from its own level to 60, 3,000 fights on two seeds
+  (12,000 within 1% of the anchor), at both of the lab's gear points per level (standard gear and the level's best Forever set), as the
+  stat values are, so GearCheck places it by the character's own gear. About two nights at full power; 2-3 working sessions to build.
+- Export: `item_effects` (the raid key agreed with the Addons session on 2026-12-11) gains a `levels` block beside `lists`:
+  levels = { "<level>": { points, se_points, pct, ref, anchor } } in the leveling values' unit, its final form settled with Addons when
+  the work starts.
+- Not counted for good: escapes, speed, most utility ("other" in the count), summons that only tank, random effects (Six Demon Bag).
+  Heals, absorbs and stuns (a later stage 3) show only as less eating and fewer deaths, and are rougher.
+
 ## Where things stand (2026-10-17)
 
 - **The 70425 re-run** (started 2026-10-16; plan, scope and checklist in `_reference/rerun-70425.md`). Talent and spellbook data are client
