@@ -504,13 +504,24 @@ def unavailable(iid):
 
 @functools.lru_cache(maxsize=None)
 def bop_craft(iid):
-    """The profession of a craft that binds when picked up, so only its crafter wears it (gear_lists.marks' rule), else None."""
+    """The profession only whose crafters wear the item: a craft that binds when picked up (gear_lists.marks' rule), or (2026-12-11,
+    the Delegator's ruling on the Arcanite Dragonling) an item the client asks the profession for to wear (wear_skill.py); else None."""
     _, _, db, _, _, ctx, _ = _rules()
+    import wear_skill
+    if wear_skill.need(iid):
+        return wear_skill.need(iid)[0]
     it = db.get(iid) or {}
     srcs = it.get("sources") or []
     if srcs and all("crafted" in s for s in srcs) and (ctx["bind"].get(iid) or {}).get("bind") == 1:
         return ctx["professions"].get(int(srcs[0]["crafted"].get("profession") or 0), "the profession")
     return None
+
+
+def prof_words(iid, prof):
+    """What the mark "you need ..." says: "Engineering 300 to wear it" for an item the client asks the skill for, else the profession."""
+    _rules()
+    import wear_skill
+    return wear_skill.words(iid) or prof
 
 
 @functools.lru_cache(maxsize=None)
@@ -572,7 +583,7 @@ def ranked_alts(ctx, row, non_ah=False, exclude=(), n=2, elig=True, side=None):
     def ok(i):   # (2026-12-11) an item the pinned database lists (the guide export drops the others too), of this table's side, and
         # (the Delegator's finding 1) one the list's own rules admit now; `elig` False for the report's before-and-after only
         if elig:   # the simulator's raw database (the pages' links and names) and the rules' database (gear_opt's) both list it
-            return i in db and why_out(rkey, i) is None and not (prof and bop_craft(i) == prof)
+            return i in db and why_out(rkey, i) is None and not (prof and bop_craft(i))   # (2026-12-11, the Delegator) its 2nd best needs no profession
         return i in db and not (side and item_side(i) not in (None, side))
     # (2026-12-10, the Delegator's F2/F3) a tank (ctx's fifth element "tank") reads only its own one-slot pass, "tank|<class>|<list>"
     # (tank value): the bear shares the cat's spec name, and every other record under "druid|Feral Combat" is the cat's DPS
@@ -958,7 +969,7 @@ def _alt_cell(a, side, unit, row, rows, on, why="", first=None, where="", key=No
     **PvP** when only PvP puts it in the list), how much less, the set bonus it loses, where it comes from."""
     nm = a["name"] + (f" ({tags[a['id']]})" if tags and a.get("id") in tags else "")
     mk = (alt_row(a["id"], str(key)).get("marks") or {}) if key is not None and a.get("id") else {}
-    pvp = (" **PvP**" if mk.get("pvp") else "") + (f" *(you need {mk['profession']})*" if mk.get("profession") else "")
+    pvp = (" **PvP**" if mk.get("pvp") else "") + (f" *(you need {prof_words(a.get('id'), mk['profession'])})*" if mk.get("profession") else "")
     link = (f"[{nm}]({a['url']})" if a.get("url") else nm) + pvp
     if first is not None and abs(a["less"] - first["less"]) < SAME:
         num = "about the same as the 2nd"
@@ -1008,7 +1019,7 @@ def list_rows(rows, ctx=None, sets_on=None):
         m = dict(row.get("marks") or {})
         if not m.get("profession") and bop_craft(row.get("id")):   # (2026-12-11) a set made before the database knew the craft (Idol of the Dream)
             m["profession"] = bop_craft(row["id"])
-        tags = (" **PvP**" if m.get("pvp") else "") + (f" *(you need {m['profession']})*" if m.get("profession") else "") \
+        tags = (" **PvP**" if m.get("pvp") else "") + (f" *(you need {prof_words(row.get('id'), m['profession'])})*" if m.get("profession") else "") \
             + (" *(effect not simulated)*" if row.get("effect_not_simulated") else "")
         h = dict(row["hard"]) if row.get("hard") else None
         sw = say_once(side_words(quest_words(source_words(row), row.get("id"), side), side or (ctx[2].split("-")[1] if ctx and "-" in str(ctx[2]) else None)))
@@ -1110,7 +1121,7 @@ def _fallback_ok(h, ctx, row=None):
     if not ctx or not fid:
         return True
     prof = ((row or {}).get("marks") or {}).get("profession") or bop_craft((row or {}).get("id"))
-    w = why_out(str(ctx[2]), fid) or (f"a craft of {prof} that binds" if prof and bop_craft(fid) == prof else None)
+    w = why_out(str(ctx[2]), fid) or (f"it needs {bop_craft(fid)} too" if prof and bop_craft(fid) else None)
     if w:
         COUNT[f"fallback out: {w}"] += 1
         CHANGES.append(("fallback", w, f"{ctx[0]}|{ctx[1]}|{ctx[2]}: {h['fallback']}"))
@@ -1149,7 +1160,7 @@ def list_rows_one(rows, ctx=None):
     o = ["| Slot | Item | From | Enchant |", "|---|---|---|---|"]
     for row in rows:
         m = row.get("marks") or {}
-        tags = (" **PvP**" if m.get("pvp") else "") + (f" *(you need {m['profession']})*" if m.get("profession") else "") \
+        tags = (" **PvP**" if m.get("pvp") else "") + (f" *(you need {prof_words(row.get('id'), m['profession'])})*" if m.get("profession") else "") \
             + (" *(effect not simulated)*" if row.get("effect_not_simulated") else "")
         h = dict(row["hard"]) if row.get("hard") else None
         sw = side_words(source_words(row), (ctx[2].split("-")[1] if ctx and len(ctx) > 2 and "-" in str(ctx[2]) else None))
@@ -1163,7 +1174,8 @@ def list_rows_one(rows, ctx=None):
             alt = (f"; otherwise {_alt_text(ra)}" if ra else
                    f"; otherwise [{h['fallback']}]({h['fallback_url']}), not raced" if h.get("fallback") else "")
             if m.get("profession") and h["why"].startswith("needs "):   # one tag: the profession tag above already names the need
-                tags = tags.replace(f" *(you need {m['profession']})*", f" *(you need {m['profession']}{alt})*")
+                pw = prof_words(row.get("id"), m["profession"])
+                tags = tags.replace(f" *(you need {pw})*", f" *(you need {pw}{alt})*")
             else:
                 tags += f" *({h['why']}{alt})*"
         if not h and _ah_buy(row.get("id")) and (_ah_copper(row.get("id")) or 0) >= 1000000:

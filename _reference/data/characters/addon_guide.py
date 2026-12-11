@@ -696,8 +696,8 @@ def slot_records(cls, spec, key, rows, v1slots, where, twins=(), role=None, side
             fid = by_name(h["fallback"], h.get("fallback_url")) if h and h.get("fallback") else None
             fo = GT.why_out(f"{key}-{side}" if side and side not in key.split("-") else str(key), fid) if fid else None
             mp = (row.get("marks") or {}).get("profession") or GT.bop_craft(row.get("id"))
-            if not fo and fid and mp and GT.bop_craft(fid) == mp:
-                fo = f"a craft of {mp} that binds"
+            if not fo and fid and mp and GT.bop_craft(fid):
+                fo = f"it needs {GT.bop_craft(fid)} too"
             if fo:   # (2026-12-11) a fallback today's list rules keep out is not offered
                 REPORT["fallback_out"].append(f"{where} {sl}: {h['fallback']} ({fo})")
             elif h and h.get("fallback"):

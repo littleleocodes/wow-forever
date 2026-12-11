@@ -12,6 +12,8 @@ R = GT.R; R.set_game("forever")
 import argparse  # noqa: E402
 db, zones = GT.load_db(R.repo_path(argparse.Namespace(repo=None)))[:2]
 pc = {k: v[0] for k, v in json.load(open(H / "pool-change-1211.json")).items()}
+# items with an effect the simulator plays since the pushed lists were made (pin 03b1a2c1e, late November; newly-simulated-1211.json)
+NEWSIM = {i for i in json.load(open(H / "newly-simulated-1211.json")) if (db.get(i) or {}).get("itemEffects")}
 gains = json.load(open(H / "remake-gains-1211.json", encoding="utf-8"))
 SL = ["head", "neck", "shoulders", "back", "chest", "wrist", "hands", "waist", "legs", "feet", "ring", "ring", "trinket", "trinket", "main hand", "off hand", "ranged"]
 PAIR = [(10, 11), (12, 13)]
@@ -44,6 +46,10 @@ for cls, rows in by.items():
                 why.append("new to the list")
             if pc.get(f"{a[i]}|{r['list']}") in ("out", "gone") or i in (r.get("repaired_slots") or []):
                 why.append("the old one is not in the list now")
+            if b[i] in NEWSIM:
+                why.append("its effect is simulated since the pushed lists were made")
+            if a[i] in NEWSIM:
+                why.append("the old one's effect is simulated since then")
             for x, w in ((a[i], "the old one's"), (b[i], "the new one's")):
                 if x and db.get(x) and GL.type_conditioned(db[x]):
                     why.append(f"{w} creature-type bonus no longer counts")

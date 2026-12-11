@@ -1,0 +1,169 @@
+{
+"_note": "items the client asks a profession for to wear (ItemSparse RequiredSkill, client 1.60.1.71309; wago.tools): {item id: [profession, skill]}. Read by wear_skill.py for the pages' marks; no list choice rests on it.",
+"items": {
+"4548": [
+"Engineering",
+100
+],
+"8663": [
+"Blacksmithing",
+210
+],
+"10418": [
+"Blacksmithing",
+225
+],
+"10500": [
+"Engineering",
+205
+],
+"10501": [
+"Engineering",
+220
+],
+"10502": [
+"Engineering",
+215
+],
+"10503": [
+"Engineering",
+230
+],
+"10504": [
+"Engineering",
+245
+],
+"10506": [
+"Engineering",
+230
+],
+"10518": [
+"Engineering",
+225
+],
+"10542": [
+"Engineering",
+205
+],
+"10543": [
+"Engineering",
+205
+],
+"10545": [
+"Engineering",
+210
+],
+"10588": [
+"Engineering",
+235
+],
+"10721": [
+"Engineering",
+215
+],
+"10724": [
+"Engineering",
+225
+],
+"10725": [
+"Engineering",
+230
+],
+"10726": [
+"Engineering",
+215
+],
+"13503": [
+"Alchemy",
+275
+],
+"15999": [
+"Engineering",
+270
+],
+"16008": [
+"Engineering",
+280
+],
+"16022": [
+"Engineering",
+300
+],
+"18168": [
+"Engineering",
+300
+],
+"18634": [
+"Engineering",
+260
+],
+"18637": [
+"Engineering",
+275
+],
+"18638": [
+"Engineering",
+290
+],
+"18639": [
+"Engineering",
+300
+],
+"19022": [
+"Fishing",
+100
+],
+"19969": [
+"Fishing",
+1
+],
+"19970": [
+"Fishing",
+300
+],
+"19972": [
+"Fishing",
+1
+],
+"19998": [
+"Engineering",
+300
+],
+"19999": [
+"Engineering",
+300
+],
+"259846": [
+"Fishing",
+1
+],
+"280310": [
+"Engineering",
+200
+],
+"280311": [
+"Engineering",
+200
+],
+"280312": [
+"Engineering",
+200
+],
+"280313": [
+"Engineering",
+200
+],
+"285277": [
+"Engineering",
+230
+],
+"285278": [
+"Engineering",
+285
+],
+"285281": [
+"Blacksmithing",
+270
+]
+}
+}
