@@ -111,8 +111,9 @@ def raid_note(cls, spec_name, role=None):
             if (found.get(t) or {}).get(raid):
                 cols.append(f"{TIER_NAME[t]}: {', '.join(dict.fromkeys(found[t][raid]))} ({raid})")
     mc = any("Molten Core" in v for v in found.values())
-    head = ("Molten Core is not in Forever: no raid is open yet, and the raids of 2026-12-09 are The Barrow Deeps, Hyjal Summit and "
-            "Onyxia's Lair." if mc else "No raid is open yet: Onyxia's Lair opens on 2026-12-09.")
+    if not mc:   # (2026-12-11) Onyxia's Lair is open since 2026-12-09
+        return []
+    head = "Molten Core is not in Forever."
     return [f"*{head} These sets still count raid gear ({'; '.join(cols)}). The gear lists are being made again.*", ""]
 
 
@@ -152,8 +153,9 @@ LIST_DEF = {"dungeon": "dungeons and quests: no crafted gear, no auction house, 
                       "count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; "
                       "honor-rank gear in its own line below the set",
             # (2026-12-11, the user: "I don't think they are killable yet"; the Delegator's read)
-            "bis": "True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are "
-                   "the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists"}
+            "bis": "True Pre-BiS plus raid loot: The Barrow Deeps, Hyjal Summit and Onyxia's Lair (open since 2026-12-09), only items Wowhead has "
+                   "counted from a kill in Forever (some bosses have none yet); the Abyssal lords of Silithus can't be killed yet as far as we "
+                   "know. Chances come from the first days' kills and will move"}
 KIND_WORDS = {"dungeon_drop_easy": "dungeon", "dungeon_drop": "dungeon", "world_drop": "world drop", "quest": "quest", "quest_ubrs": "quest",
               "quest_traded": "quest (its turn-in comes from the auction house)",
               "tier05": "Tier 0.5 chain", "craft": "crafted", "rep_to_honored": "reputation (Honored or below)",
@@ -162,7 +164,7 @@ KIND_WORDS = {"dungeon_drop_easy": "dungeon", "dungeon_drop": "dungeon", "world_
               "dungeon_currency": "Pix Xizzix, for Tarnished Undermine Reals", "auction": "auction house", "vetted": "no listed source",
               "onyxia": "Onyxia's Lair", "new_raid": "a raid",
               "vendor_unread": "vendor (its price or requirement not read yet)",
-              "rep_unattainable": "reputation not obtainable yet (expected with the raids of 2026-12-09, not confirmed)",
+              "rep_unattainable": "reputation not obtainable yet (not seen on the live game)",
               "no_live_source": "not yet seen on the live game", "pvp_honor": "honor (no rank)"}
 RAID_KINDS = {"onyxia", "new_raid", "molten_core", "later_raid", "rep_unattainable", "no_live_source"}   # the item kinds only True BiS takes (gear_lists.ITEM_KINDS)
 HIT_NAME = {"melee_main_hand": "melee (main hand)", "melee_off_hand": "melee (off hand)", "ranged": "ranged", "spell": "spells"}

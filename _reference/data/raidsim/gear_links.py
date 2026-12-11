@@ -338,7 +338,7 @@ def hard_why(it, kinds, marks):
     if (marks or {}).get("profession"):
         return f"needs {marks['profession']}"
     if ks & {"new_raid", "onyxia"} and not ks - {"new_raid", "onyxia", "molten_core", "later_raid"}:
-        return f"a raid reward, from {RAIDS_OPEN}"
+        return "a raid reward"   # (2026-12-11) the raids are open
     if ks == {"no_live_source"}:   # (2026-11-25, ruling 1)
         return "not yet seen on the live game (no source on Wowhead)"
     if "rep_unattainable" in ks and not ks - {"rep_unattainable", "new_raid", "onyxia", "molten_core", "later_raid"}:
@@ -349,7 +349,7 @@ def hard_why(it, kinds, marks):
                 m = GLm.rep_capped(s["rep"].get("repFactionId"), (s["rep"].get("repLevel") or 1) - 1)
                 if m:
                     return m
-        return "needs a reputation standing not obtainable yet (expected with the raids of 2026-12-09, not confirmed)"
+        return "needs a reputation standing not obtainable yet (not seen on the live game)"
     return None
 
 

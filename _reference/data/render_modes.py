@@ -635,8 +635,8 @@ def tier_table(cls, specs, src):
         o.append(f"| [{SM.spec_name(cls, spec)}]({SM.spec_slug(cls, spec)}.md) | " + " | ".join(tier_dps(r, f"{t}-raid") for t, _ in keys) + " |")
     o.append("")
     if any(name == "Raid BiS" for _, name in keys) and gear_tables.any_mc(cls, [s for s, _ in rows]):   # (2026-11-22)
-        o += ["*The Raid BiS column still counts Molten Core gear, which is not in Forever: no raid is open yet, and the raids of "
-              "2026-12-09 are The Barrow Deeps, Hyjal Summit and Onyxia's Lair. The gear lists are being made again.*", ""]
+        o += ["*The Raid BiS column still counts Molten Core gear, which is not in Forever. The gear lists "
+              "are being made again.*", ""]
     return o + tier_stale_note([tier_date(r) for _, r in rows])
 
 

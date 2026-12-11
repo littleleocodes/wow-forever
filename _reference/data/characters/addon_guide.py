@@ -584,8 +584,6 @@ def item_rec(iid, row=None, where=None):
     if GT.unavailable(iid):   # (2026-12-11, agreed with the Addons session: {"why": a clause, "asof"}) a first pick no player can get yet
         r["unavailable"] = dict(GT.unavailable(iid))
     h = row.get("hard") or {}
-    if "from 2026-12-09" in h.get("why", ""):
-        r["opens"] = "2026-12-09"
     ITEMS[iid] = r
     if not r["sources"] and where:
         REPORT["no_source"][iid].add(where)
