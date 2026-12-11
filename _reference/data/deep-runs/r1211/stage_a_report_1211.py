@@ -10,7 +10,7 @@ import gear_tiers as GT  # noqa: E402
 import gear_lists as GL  # noqa: E402
 R = GT.R; R.set_game("forever")
 import argparse  # noqa: E402
-db, zones = GT.load_db(R.repo_path(argparse.Namespace(repo=None)))[:2]
+db, zones = GT.load_db(R.repo_path(argparse.Namespace(repo=None)))[:2]; CTX = GT.rules_ctx(zones, R.repo_path(argparse.Namespace(repo=None)))
 pc = {k: v[0] for k, v in json.load(open(H / "pool-change-1211.json")).items()}
 # items with an effect the simulator plays since the pushed lists were made (pin 03b1a2c1e, late November; newly-simulated-1211.json)
 NEWSIM = {i for i in json.load(open(H / "newly-simulated-1211.json")) if (db.get(i) or {}).get("itemEffects")}
@@ -44,7 +44,11 @@ for cls, rows in by.items():
             why = []
             if pc.get(f"{b[i]}|{r['list']}", "").startswith("in"):
                 why.append("new to the list")
-            if pc.get(f"{a[i]}|{r['list']}") in ("out", "gone") or i in (r.get("repaired_slots") or []):
+            if a[i] and db.get(a[i]) and GL.ALLIANCE_ONLY and GL.faction_of(db[a[i]], CTX) == "Horde":
+                why.append("the old one is the Horde's alone")
+            elif a[i] and db.get(a[i]) and GL.long_use(db[a[i]]):
+                why.append("the old one's use has a cooldown of 30 minutes or more")
+            elif pc.get(f"{a[i]}|{r['list']}") in ("out", "gone") or i in (r.get("repaired_slots") or []):
                 why.append("the old one is not in the list now")
             if b[i] in NEWSIM:
                 why.append("its effect is simulated since the pushed lists were made")
