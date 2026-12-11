@@ -68,8 +68,9 @@ FD_STATS = {"StatArmor": 100, "StatBonusArmor": 100, "StatDefenseRating": 10, "S
             "StatBlockRating": 10, "StatBlockValue": 10, "StatAgility": 10}
 
 
-def set_path(cls, tier, smoke=False, armor=False):
-    return (SMOKE_DIR if smoke else SETS) / f"{cls}-{FILE_SLUG[cls]}-{tier}{'-classic-armor' if armor else ''}.gear.json"
+def set_path(cls, tier, smoke=False, armor=False, side=None):
+    return (SMOKE_DIR if smoke else SETS) / (f"{cls}-{FILE_SLUG[cls]}-{tier}{'-' + side.lower() if side else ''}"
+                                             f"{'-classic-armor' if armor else ''}.gear.json")
 
 
 def tier_gear(cls, spec, tier, armor=False):
@@ -461,8 +462,46 @@ def run_class(cls, tiers, repo, db, zones, edb, a, rec):
             f"({rt['vs_standard']['value']:+.1%}), threat {m['threat']} ({rt['vs_standard']['threat']:+.1%}), damage taken {m['dtps']} "
             f"({rt['vs_standard']['dtps']:+.1%})")
         log("    " + "; ".join(n for n in rt["names"] if n))
+        side_sets(cls, tier, entry_name, e, talents, pick, items, r["weights"], wf, ref, repo, db, zones, edb, a, out)
         yield
     out["minutes"] = round((time.time() - t0) / 60, 1)
+
+
+def side_sets(cls, tier, entry_name, e, talents, pick, items, w, wf, ref, repo, db, zones, edb, a, out):
+    """The list's Alliance and Horde sets (2026-12-11, the combined gear run; page-audit S63: a Horde tank's lists named Alliance items)
+    when the list's set holds an item only one side can have: the set swapped slot by slot (gear_tiers.slot_swap_prep) starts and
+    competes in the side's own make. Records under "<tier>-alliance" / "<tier>-horde"; a set with no such item serves both sides, and
+    a stale side set goes."""
+    ctx = GT.rules_ctx(zones, repo)
+    of = sorted({f"{db[x['id']]['name']} ({GT.GL.faction_of(db[x['id']], ctx)})" for x in items if x.get("id") in db and GT.GL.faction_of(db[x["id"]], ctx)})
+    for side in ("Alliance", "Horde"):
+        key, p = f"{tier}-{side.lower()}", set_path(cls, tier, a.smoke, a.armor, side)
+        if not of:
+            out.pop(key, None)
+            p.unlink(missing_ok=True)
+            continue
+        pool = GT.pool_of(tier, zones, repo, side=side)
+        _, _, greedy = G.class_picker(repo, cls, db, pool)
+        cur, notes = GT.slot_swap_prep(cls, tier, db, zones, repo, side=side)(items, w, greedy)
+        cur = [dict(x) if x.get("id") in db and pool(db[x["id"]]) else {} for x in cur]
+        bl = GT.before_lane(p)
+        r = GT.optimize_set(cls, [(entry_name, e, "raid", talents, pick)], cur, pool, repo, db, a, f"tank-{cls}-{key}",
+                            keep_current=(tier == "bis"), weights_fn=wf, score=lambda row: R.tank_value(row, ref) or 0,
+                            refine=None if a.no_refine else tier, zones=zones, tank=True,
+                            extra={"the list's set, swapped": cur, **({"before the lane": bl} if bl else {})})
+        r.pop("enchant_map", None)
+        got = GT.norm17(r["items"])
+        bad = GT.list_guard(got, tier, db, zones, repo, side=side, cls=cls)
+        if bad:
+            raise SystemExit(f"FATAL {p.name}: the {cls} tank's {side} set breaks its list's rule: " + "; ".join(bad))
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(dict(set_file(got, tier), side=side), indent=1) + "\n", encoding="utf-8")
+        m = measure(e, repo, talents, got, a.final, 3, ref, f"m-{cls}")
+        out[key] = dict(r, **GT.list_fields(cls, got, r["weights"], tier, db, zones, repo, pool, side=side), side=side, items=got,
+                        names=[db.get(x.get("id"), {}).get("name") if x.get("id") else None for x in got], raw_weights=wf.last,
+                        one_faction_in_main=of, swapped=notes, gear=p.relative_to(ROOT).as_posix(),
+                        pick=m | {"stats": gear_stats(got, db, edb)}, date=TODAY)
+        log(f"  {key}: {r['chosen']}; tank value {m['value']:.4f} (the list's set holds {', '.join(of)})")
 
 
 def set_file(items, tier):

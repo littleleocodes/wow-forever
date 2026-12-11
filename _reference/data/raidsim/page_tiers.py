@@ -77,7 +77,7 @@ def tank_row(rec, key, cls, pk, repo, iterations):
         seeds = {}
         for s in (1, 2):
             cfg = PS.page_config(cls, pk["entry"], entry, repo, iterations, tt, None)
-            cfg.update(seed=R.sim_seed(s), builds=[{"label": "t", "talents": tal, "gear_json": {"items": items}}])
+            cfg.update(seed=R.sim_seed(s), builds=[{"label": "t", "talents": tal, "gear_json": {"items": items}, **R.scroll_build(entry, repo, items)}])
             d = bench(repo, cfg, f"{cls}-tank-{tier}-{s}")["t"]
             seeds[f"seed{s}"] = {"threat": d.get("threat"), "dtps": d.get("dtps"), "value": R.tank_value(d, ref)}
         v = [x["value"] for x in seeds.values()]
@@ -136,7 +136,7 @@ def main():
             res = []
             for s in (1, 2):
                 cfg = PS.page_config(cls, pk["entry"], entry, repo, a.iterations, tt, bag)
-                cfg.update(seed=R.sim_seed(s), builds=[{"label": "t", "talents": tal, "gear_json": {"items": items}}])
+                cfg.update(seed=R.sim_seed(s), builds=[{"label": "t", "talents": tal, "gear_json": {"items": items}, **R.scroll_build(entry, repo, items)}])
                 res.append(bench(repo, cfg, f"{cls}-{SM.slug(spec)}-{tier}-{s}")["t"]["dps"])
             tiers[tier] = {"dps": round(sum(res) / 2, 2), "seed1": res[0], "seed2": res[1], "set": str(f.relative_to(ROOT)).replace("\\", "/"),
                            "content_sha": PS.content_sha(f, bag), "target": tt, "source": f"page_tiers.py ({rec['made']})"}

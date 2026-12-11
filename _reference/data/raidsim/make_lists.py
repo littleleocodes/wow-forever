@@ -26,6 +26,7 @@ import datetime
 import json
 import os
 import pathlib
+import shutil
 import subprocess
 import sys
 import time
@@ -107,6 +108,26 @@ def key(s, step):
 
 PHASE_STEPS = {"lists": ["easy", "true"], "nopvp": ["nopvp"], "sides": ["sides"], "rank": ["rank"]}
 ORDER = ["easy", "true", "down", "nopvp", "sides", "pairs", "tanks", "healers", "check", "rank"]
+# (2026-12-11, the combined gear run) --only prebis | bis splits a run: Easy and True Pre-BiS for every spec first, True BiS after it, so a
+# raid hotfix cannot send the raid-free lists back. Each half's steps keep their own state ("nopvp@prebis"); "moved@<list>" is marked
+# when the top-down feedback changes a list of that half, so only that spec's later steps of the half are made again.
+ONLY = None
+HALF = {"prebis": ("dungeon", "prebis"), "bis": ("bis",)}
+AFTER = {"true@prebis": ["easy"], "moved@prebis": [], "nopvp@prebis": ["easy", "true@prebis", "moved@prebis"],
+         "sides@prebis": ["easy", "true@prebis", "moved@prebis", "nopvp@prebis"],
+         "rank@prebis": ["easy", "true@prebis", "moved@prebis", "nopvp@prebis", "sides@prebis"],
+         "true@bis": ["easy", "true@prebis"], "nopvp@bis": ["true@bis"], "sides@bis": ["true@bis", "nopvp@bis"],
+         "rank@bis": ["true@bis", "nopvp@bis", "sides@bis"]}
+
+
+def sk(step):
+    """The state name of a step: "nopvp@prebis" under --only prebis, the plain name otherwise (Easy belongs to the first half)."""
+    return f"{step}@{ONLY}" if ONLY and step in ("true", "nopvp", "sides", "rank") else step
+
+
+def half(tiers):
+    """The lists of `tiers` the run makes (--only's half, else all of them)."""
+    return [t for t in tiers if not ONLY or t in HALF[ONLY]]
 
 
 def done(st, s, step, fresh):
@@ -116,9 +137,13 @@ def done(st, s, step, fresh):
     x = st.get(key(s, step))
     if not x or x.get("rules") != GL.RULES:
         return False
+    if step.endswith("@bis") and x.get("raid_fp") != MF.raid_fingerprint():  # maker_fp
+        return False  # maker_fp
     if x.get("fp") != MF.fingerprint():  # maker_fp
         return False  # maker_fp
-    for earlier in ORDER[:ORDER.index(step)]:
+    seq = AFTER[step] if step in AFTER else ORDER[:ORDER.index(step)] + ([k for k in AFTER if k != "moved@prebis"] if step == "check" else
+                                                                         ["true@prebis", "true@bis"] if step != "easy" else [])
+    for earlier in seq:
         y = st.get(key(s, earlier))
         if y and y.get("at", "") > x.get("at", ""):
             return False
@@ -128,6 +153,8 @@ def done(st, s, step, fresh):
 def mark(st, s, step, **kw):
     st[key(s, step)] = {"at": datetime.datetime.now().isoformat(timespec="seconds"), "rules": GL.RULES, **kw}
     st[key(s, step)]["fp"] = MF.fingerprint()  # maker_fp
+    if step.endswith("@bis"):
+        st[key(s, step)]["raid_fp"] = MF.raid_fingerprint()  # maker_fp
     save_state(st)
 
 
@@ -212,17 +239,144 @@ def keep(r):
     return {k: r[k] for k in KEEP if k in r}
 
 
+# (2026-12-11, the Delegator's word on the narrowed stage A) --carry: a version set (no-PvP, a side's, the rank set) is kept as pushed when its
+# main list kept its pushed set, it passes today's rules, and no item of its pool in the slots where it differs from the main is 0.2% ahead (the Delegator: 0.5%; the tie line is stricter)
+# on two seeds; anything else is made in full. The record's `carried` says from which make and the race's numbers.
+CARRY, CARRY_BAR, CARRY_TOP, CARRY_EFFECTS = False, 0.002, 20, 5
+
+
+def same_set(x, y):
+    f = lambda z: [(v.get("id"), v.get("enchant")) for v in GT.norm17(z or [])]   # noqa: E731
+    return bool(x) and bool(y) and f(x) == f(y)
+
+
+def slot_race(s, shown, slots, pool, tier, w, repo, db, zones, guard, tag):
+    """Every item of `pool` that can stand in one of `slots` of the set `shown` (per slot the top CARRY_TOP by the weights `w` and the next
+    CARRY_EFFECTS with an effect), one swap at a time: 1,000 fights, then 3,000 of those within 1%, then 12,000 on seeds 1 and 2 of those
+    within 0.15%. {"n", "best": [label, name, gain seed 1, gain seed 2] or None}."""
+    entry, tal = R.SPECS[s["cls"]][s["entry"]], talents_of(s, repo)
+    shown = GT.norm17(shown)
+    _, _, greedy = G.class_picker(repo, s["cls"], db, pool)
+    cand = {}
+    for i in slots:
+        cur = db.get(shown[i].get("id")) if shown[i].get("id") else None
+        if cur is None and i in (14, 15, 16):
+            continue
+        worn = {x.get("id") for x in shown if x.get("id")}
+        uk = set().union(*[G.unique_keys(db[x["id"]]) for j, x in enumerate(shown) if j != i and x.get("id") in db] or [set()])
+        fits = [it for it in db.values() if it.get("type") == G.SLOT_TYPE[i] and it["id"] not in worn and greedy.fits(it, i, cur or {})
+                and not (G.unique_keys(it) & uk)]
+        fits.sort(key=lambda it: -G.value(it, w, i))
+        for it in fits[:CARRY_TOP] + [x for x in fits[CARRY_TOP:] if x.get("itemEffects")][:CARRY_EFFECTS]:
+            v = [dict(x) for x in shown]
+            v[i] = {"id": it["id"], **GT.item_enchant(s["cls"], cur, it, i, shown[i].get("enchant"), w, tier, zones)}
+            if i == 14 and it.get("handType") == 4:
+                v[15] = {}
+            if not guard(v):
+                cand[f"{it['id']}@{i}"] = (v, it["name"])
+
+    def race(labels, its, seed):
+        out = {}
+        for n in range(0, len(labels), 60):
+            part = {"shown": shown, **{x: cand[x][0] for x in labels[n:n + 60]}}
+            rows = G.run_bench(repo, G.bench_cfg(entry, repo, [{"label": x, "talents": tal, "gear_json": {"items": v}} for x, v in part.items()],
+                                                 its, seed, "raid"), f"{tag}-{seed}-{n}")
+            base = (rows.get("shown") or {}).get("dps") or 0.0
+            out.update({x: ((rows.get(x) or {}).get("dps") or 0.0) / base - 1 for x in part if x != "shown"})
+        return out
+
+    labels, n = list(cand), len(cand)
+    for its, line in ((1000, -0.010), (3000, -0.0015)):
+        r = race(labels, its, 1)
+        labels = [x for x in labels if r[x] >= line]
+    r1, r2 = race(labels, 12000, 1), race(labels, 12000, 2)
+    best = max(labels, key=lambda x: min(r1[x], r2[x]), default=None)
+    return {"n": n, "raced": len(labels), "best": [best, cand[best][1], round(r1[best], 5), round(r2[best], 5)] if best else None}
+
+
+def carried(s, k, tier, repo, db, zones, nopvp=False, side=None, rank=False):
+    """The record entry of version `k` carried from the pushed sets, or None (made in full): the Delegator's three conditions of 2026-12-11."""
+    bd = os.environ.get("WOW_FOREVER_BEFORE_DIR")
+    if not CARRY or not bd:
+        return None
+    before = lambda p: set_items(pathlib.Path(bd) / p.name)   # noqa: E731
+    mp, vp = GT.set_path(s["cls"], s["spec"], tier), GT.set_path(s["cls"], s["spec"], tier, nopvp=nopvp, side=side, rank=rank)
+    main, ver = set_items(mp), before(vp)
+    rec = json.load(open(s["record"], encoding="utf-8"))
+    g = (rec.get("gear") or {}).get(k)
+    if not ver or not g or not same_set(main, before(mp)):
+        return None
+    if g.get("maker_fp") == MF.fingerprint():  # maker_fp
+        return None   # made by today's code already
+    old = json.load(open(pathlib.Path(bd).parent / "ml" / s["record"].name, encoding="utf-8"))   # the pushed record (the lane's snapshot)
+    if (old.get("best_entry"), old.get("best")) != (s["entry"], s["build"]):
+        return None   # made for another pick
+    guard = lambda v: GT.list_guard(v, tier, db, zones, repo, nopvp=nopvp, side=side, cls=s["cls"], rank=rank)   # noqa: E731
+    bad = guard(ver)
+    if bad:
+        print(f"  {s['cls']} {s['spec']} {k}: not carried, {bad[0]}", flush=True)
+        return None
+    w = ((rec.get("gear") or {}).get(tier) or {}).get("weights") or g.get("weights") or {}
+    mv, vv = GT.norm17(main), GT.norm17(ver)
+    slots = [i for i in range(17) if mv[i].get("id") != vv[i].get("id")]
+    race = slot_race(s, vv, slots, GT.pool_of(tier, zones, repo, nopvp=nopvp, side=side, rank=rank), tier, w, repo, db, zones, guard,
+                     f"carry-{s['cls']}-{GT.SM.slug(s['spec'])}-{k}") if slots else {"n": 0, "raced": 0, "best": None}
+    b = race["best"]
+    if b and min(b[2], b[3]) >= CARRY_BAR:
+        print(f"  {s['cls']} {s['spec']} {k}: not carried, {b[1]} {b[2]:+.2%} / {b[3]:+.2%}", flush=True)
+        return None
+    if not vp.exists() or not same_set(set_items(vp), ver):
+        shutil.copyfile(pathlib.Path(bd) / vp.name, vp)
+    new = redescribe(s, dict(g, weights=w), vv, k, db, zones, repo, g.get("chosen"), g.get("feedback_race"))
+    new.update(chosen_source=g.get("chosen_source"), rules=GL.RULES, guard_version=GT.GUARD_VERSION, gear=vp.relative_to(ROOT).as_posix(),
+               carried={"made": g.get("date"), "maker_fp": g.get("maker_fp"), "on": time.strftime("%Y-%m-%d"), "slots": slots, "race": race})
+    for x in ("before_feedback", "feedback_race"):
+        if x not in g:
+            new.pop(x, None)
+        else:
+            new[x] = g[x]
+    new["maker_fp"] = MF.fingerprint()  # maker_fp
+    print(f"  {s['cls']} {s['spec']} {k}: carried from the make of {g.get('date')} ({race['n']} swaps in {len(slots)} slots; best "
+          + (f"{b[1]} {b[2]:+.2%} / {b[3]:+.2%}" if b else "none") + ")", flush=True)
+    return new
+
+
 def nopvp(s, repo, db, zones, a, st):
     tal = talents_of(s, repo)
     made = {}
-    for tier in ("prebis", "bis"):
+    ctx = GT.rules_ctx(zones, repo)
+    stale = []
+    for tier in half(("prebis", "bis")):
         t0 = time.time()
-        r = GT.make(s["cls"], s["spec"], tier, s["entry"], tal, s["build"], repo, db, zones, a, nopvp=True)
-        made[f"{tier}-nopvp"] = dict(keep(r), minutes=round((time.time() - t0) / 60, 1))
-        print(f"  {s['cls']} {s['spec']} {GL.LABEL[tier]} without PvP: {r.get('chosen')} ({r.get('chosen_source')}), "
-              f"{made[f'{tier}-nopvp']['minutes']} min", flush=True)
-    update_record(s, lambda rec: (rec["gear"].update(made), rec.setdefault("lists", {}).update(rules=GL.RULES)))
-    mark(st, s, "nopvp")
+        c = carried(s, f"{tier}-nopvp", tier, repo, db, zones, nopvp=True)
+        if c:
+            made[f"{tier}-nopvp"] = dict(c, minutes=round((time.time() - t0) / 60, 1))
+            r = {"items": set_items(GT.set_path(s["cls"], s["spec"], tier, nopvp=True))}
+        else:
+            r = GT.make(s["cls"], s["spec"], tier, s["entry"], tal, s["build"], repo, db, zones, a, nopvp=True)
+            made[f"{tier}-nopvp"] = dict(keep(r), minutes=round((time.time() - t0) / 60, 1))
+            print(f"  {s['cls']} {s['spec']} {GL.LABEL[tier]} without PvP: {r.get('chosen')} ({r.get('chosen_source')}), "
+                  f"{made[f'{tier}-nopvp']['minutes']} min", flush=True)
+        # (2026-12-11, S63: one faction's items in the other's no-PvP list) a side's no-PvP set where the page shows a no-PvP set (the main
+        # set holds an item only PvP puts in the list) and that set holds a one-faction item
+        full = r["items"]
+        main = set_items(GT.set_path(s["cls"], s["spec"], tier)) or []
+        shown = any(GL.pvp_only(db[x["id"]], tier, ctx) for x in GT.norm17(main) if x.get("id") in db)
+        of = one_faction(full, db, ctx)
+        for side in SIDES:
+            k = f"{tier}-nopvp-{side.lower()}"
+            if not (shown and of):
+                stale.append(k)
+                GT.set_path(s["cls"], s["spec"], tier, nopvp=True, side=side).unlink(missing_ok=True)
+                continue
+            t0 = time.time()
+            r2 = GT.make(s["cls"], s["spec"], tier, s["entry"], tal, s["build"], repo, db, zones, a, nopvp=True, side=side, full_set=full)
+            made[k] = dict(keep(r2), minutes=round((time.time() - t0) / 60, 1))
+            print(f"  {s['cls']} {s['spec']} {GL.LABEL[tier]} without PvP, {side}: {r2.get('chosen')} ({r2.get('chosen_source')}), "
+                  f"{made[k]['minutes']} min", flush=True)
+    update_record(s, lambda rec: ([rec["gear"].pop(k, None) for k in stale], rec["gear"].update(made),
+                                  rec.setdefault("lists", {}).update(rules=GL.RULES)))
+    mark(st, s, sk("nopvp"))
 
 
 def rank_variant(s, repo, db, zones, a, st):
@@ -236,7 +390,7 @@ def rank_variant(s, repo, db, zones, a, st):
     tal = talents_of(s, repo)
     entry = R.SPECS[s["cls"]][s["entry"]]
     made, rv = {}, {}
-    for tier in ("prebis", "bis"):
+    for tier in half(("prebis", "bis")):
         rec = json.load(open(s["record"], encoding="utf-8"))
         g = (rec.get("gear") or {}).get(tier) or {}
         if not (g.get("gear") and (ROOT / g["gear"]).exists()):
@@ -244,8 +398,12 @@ def rank_variant(s, repo, db, zones, a, st):
             continue
         main = GT.norm17(set_items(ROOT / g["gear"]))
         t0 = time.time()
-        r = GT.make(s["cls"], s["spec"], tier, s["entry"], tal, s["build"], repo, db, zones, a, rank=True, full_set=main)
-        made[f"{tier}-rank"] = dict(keep(r), minutes=round((time.time() - t0) / 60, 1))
+        c = carried(s, f"{tier}-rank", tier, repo, db, zones, rank=True)
+        if c:   # the pushed rank set; its gain over the main set is raced again below
+            r = dict(c, items=set_items(GT.set_path(s["cls"], s["spec"], tier, rank=True)))
+        else:
+            r = GT.make(s["cls"], s["spec"], tier, s["entry"], tal, s["build"], repo, db, zones, a, rank=True, full_set=main)
+        made[f"{tier}-rank"] = dict(c or keep(r), minutes=round((time.time() - t0) / 60, 1))
         made_set = GT.norm17(r["items"])
         # only what rank gear changes (2026-11-23b, the test on Frost: a full make also moved slots rank gear has nothing to do with): the
         # main set with the make's honor-rank items swapped in, a two-handed rank weapon taking the off hand with it and a rank off hand
@@ -293,8 +451,9 @@ def rank_variant(s, repo, db, zones, a, st):
         print(f"  {s['cls']} {s['spec']} {GL.LABEL[tier]}, if you have the rank: " + (f"{len(slots)} slots, {gain:+.2%} "
               f"({res[1]['rank']} / {res[2]['rank']} against {res[1]['main']} / {res[2]['main']})" if slots else "the main set") +
               f", {rv[tier]['minutes']} min", flush=True)
-    update_record(s, lambda rec: (rec["gear"].update(made), rec.setdefault("lists", {}).update(rank_variant=rv, rules=GL.RULES)))
-    mark(st, s, "rank", variants={k: len(v.get("slots") or []) for k, v in rv.items()})
+    update_record(s, lambda rec: (rec["gear"].update(made), rec.setdefault("lists", {}).update(
+        rank_variant={**((rec.get("lists") or {}).get("rank_variant") or {}), **rv}, rules=GL.RULES)))
+    mark(st, s, sk("rank"), variants={k: len(v.get("slots") or []) for k, v in rv.items()})
 
 
 def redescribe(s, g, new, tier, db, zones, repo, how, race):
@@ -387,6 +546,8 @@ def down(s, repo, db, zones, a, st, after_sides=False):
         update_record(s, lambda r: r.setdefault("lists", {}).update(down_feedback=fb))
     if changed:
         run([str(HERE / "pick_tiers.py"), s["cls"], s["spec"], "--entry", s["entry"], "--build", s["build"]], f"{s['spec']}'s race")
+    if changed and ONLY:   # a list of the first half moved: its no-PvP, side and rank steps are stale (a "moved" step never makes itself stale)
+        mark(st, s, "moved@prebis", by="down")
     if changed or not after_sides:
         mark(st, s, "down", changed=changed, **({"after_sides": True} if after_sides else {}))
     if changed and after_sides:
@@ -461,7 +622,7 @@ def sides(s, repo, db, zones, ctx, a, st):
     tal = talents_of(s, repo)
     entry = R.SPECS[s["cls"]][s["entry"]]
     made, skipped, feedback = {}, {}, {}
-    for tier in LISTS:
+    for tier in half(LISTS):
         p = GT.set_path(s["cls"], s["spec"], tier)
         full = set_items(p)
         if not full:
@@ -474,17 +635,21 @@ def sides(s, repo, db, zones, ctx, a, st):
             continue
         for side in SIDES:
             t0 = time.time()
+            c = carried(s, f"{tier}-{side.lower()}", tier, repo, db, zones, side=side)
+            if c:
+                made[f"{tier}-{side.lower()}"] = dict(c, minutes=round((time.time() - t0) / 60, 1))
+                continue
             r = GT.make(s["cls"], s["spec"], tier, s["entry"], tal, s["build"], repo, db, zones, a, side=side, full_set=full)
             made[f"{tier}-{side.lower()}"] = dict(keep(r), minutes=round((time.time() - t0) / 60, 1))
             print(f"  {s['cls']} {s['spec']} {GL.LABEL[tier]} {side}: {r.get('chosen')} ({r.get('chosen_source')}), "
                   f"{made[f'{tier}-{side.lower()}']['minutes']} min", flush=True)
-    for k_, v_ in pair_enchants(s, repo, db, zones, a, [t for t in LISTS if f"{t}-alliance" in made]).items():   # (2026-11-24)
+    for k_, v_ in pair_enchants(s, repo, db, zones, a, [t for t in half(LISTS) if f"{t}-alliance" in made]).items():   # (2026-11-24)
         made[k_]["pair_enchants"] = v_
     # the side feedback, from the bottom list up
     changed = False
     lower_changed = None
     took = {}
-    for tier in LISTS:
+    for tier in half(LISTS):
         p = GT.set_path(s["cls"], s["spec"], tier)
         full = set_items(p)
         if not full:
@@ -529,12 +694,14 @@ def sides(s, repo, db, zones, ctx, a, st):
             g = rec["gear"].get(tier) or {}
             rec["gear"][tier] = dict(redescribe(s, g, new, tier, db, zones, repo, f"the side feedback: {best}", race), side_feedback=race)
     update_record(s, lambda rec: (rewrite(rec), rec["gear"].update(made), rec.setdefault("lists", {}).update(
-        rules=GL.RULES, skipped=skipped, side_feedback=feedback,
+        rules=GL.RULES,
+        skipped={**{k: v for k, v in ((rec.get("lists") or {}).get("skipped") or {}).items() if k not in half(LISTS)}, **skipped},
+        side_feedback={**{k: v for k, v in ((rec.get("lists") or {}).get("side_feedback") or {}).items() if k not in half(LISTS)}, **feedback},
         feedback_cause="the weapon passes depend on their order (main hand, off hand, ranged, main hand again), and a side's make can "
                        "reach a better set than the full list's")))
     if changed:
         run([str(HERE / "pick_tiers.py"), s["cls"], s["spec"], "--entry", s["entry"], "--build", s["build"]], f"{s['spec']}'s race")
-    mark(st, s, "sides", changed=changed)
+    mark(st, s, sk("sides"), changed=changed)
     if any(t_ in took for t_ in ("prebis", "bis")):   # (2026-11-24) a list above Easy changed: feed it down again (see down())
         down(s, repo, db, zones, a, st, after_sides=True)
 
@@ -788,12 +955,21 @@ def main():
     ap.add_argument("--variant", choices=sorted(VARIANTS), help="(2026-11-30, the audit session's variant design) one weapon variant's True "
                                                              "Pre-BiS set (raidsim/weapon-variants.json), the lists phase only")
     ap.add_argument("--fresh", action="store_true")
+    ap.add_argument("--only", choices=sorted(HALF), help="(2026-12-11) one half of the run: prebis (Easy and True Pre-BiS) or bis (True BiS)")
+    ap.add_argument("--carry", action="store_true", help="(2026-12-11) with --only prebis: keep a pushed version set whose main list did "
+                    "not move and that passes the checks of carried()")
     ap.add_argument("--no-adopt", action="store_true", help="the check phase reports a missed set without taking it (2026-11-24: by "
                                                              "default a miss from the list above, wholly in the list's pool, is adopted)")
     ap.add_argument("--exclude-fails", help="a play gate's play-fails.json (tonight_1123.sh): the specs whose raid page pick fails the play "
                                             "check are left out, the tanks among them too (2026-11-23, the audit session: their lists wait "
                                             "until the FAIL is fixed and read)")
     a0 = ap.parse_args()
+    global ONLY, CARRY
+    ONLY, CARRY = a0.only, a0.carry
+    if CARRY and (ONLY != "prebis" or not os.environ.get("WOW_FOREVER_BEFORE_DIR")):
+        raise SystemExit("make_lists --carry: only with --only prebis and WOW_FOREVER_BEFORE_DIR (the pushed sets)")
+    if ONLY == "prebis" and set(a0.phases.split(",")) & {"down", "check", "tanks-healers"}:
+        raise SystemExit("make_lists --only prebis: the phases down, check and tanks-healers need True BiS (--only bis, or no --only)")
     if os.environ.get("WOW_FOREVER_NO_RACIALS") != "1" and not a0.dry_run:   # (2026-11-23) the pages' numbers are made with racials off
         raise SystemExit("make_lists: STOP: WOW_FOREVER_NO_RACIALS is not 1 (the pages' numbers are made with racials off)")
     phases = [p for p in a0.phases.split(",") if p]
@@ -872,26 +1048,26 @@ def main():
                         f"{s['spec']}'s True Pre-BiS (weapon variant {s['variant']})")
                     mark(st, s, "true", variant=s["variant"])
             elif phase == "lists":
-                if not done(st, s, "easy", a0.fresh):
+                if ONLY != "bis" and not done(st, s, "easy", a0.fresh):
                     run([str(HERE / "dungeon_tier.py"), s["cls"], "--spec", s["spec"], "--fresh", "--build", s["build"], "--entry", s["entry"]],
                         f"{s['spec']}'s Easy Pre-BiS")
                     mark(st, s, "easy")
-                if not done(st, s, "true", a0.fresh):
-                    run([str(HERE / "pick_tiers.py"), s["cls"], s["spec"], "--entry", s["entry"], "--build", s["build"], "--make"],
-                        f"{s['spec']}'s True lists")
-                    mark(st, s, "true")
+                if not done(st, s, sk("true"), a0.fresh):
+                    run([str(HERE / "pick_tiers.py"), s["cls"], s["spec"], "--entry", s["entry"], "--build", s["build"], "--make",
+                         *(["--tiers", ONLY] if ONLY else [])], f"{s['spec']}'s True lists")
+                    mark(st, s, sk("true"))
             elif phase == "down" and not done(st, s, "down", a0.fresh):
                 down(s, repo, db, zones, a, st)
-            elif phase == "nopvp" and not done(st, s, "nopvp", a0.fresh):
+            elif phase == "nopvp" and not done(st, s, sk("nopvp"), a0.fresh):
                 nopvp(s, repo, db, zones, a, st)
-            elif phase == "sides" and not done(st, s, "sides", a0.fresh):
+            elif phase == "sides" and not done(st, s, sk("sides"), a0.fresh):
                 sides(s, repo, db, zones, ctx, a, st)
             elif phase == "pairs" and not done(st, s, "pairs", a0.fresh):   # (2026-11-24) the side sets made before pair_enchants
                 nts = pair_enchants(s, repo, db, zones, a)
                 update_record(s, lambda rec, nts=nts: [rec["gear"].setdefault(k, {}).update(pair_enchants=v) for k, v in nts.items()])
                 if nts:   # marked only when a file changed: the mark makes the spec's check and rank steps stale (done())
                     mark(st, s, "pairs", changed=sorted(nts))
-            elif phase == "rank" and not done(st, s, "rank", a0.fresh):
+            elif phase == "rank" and not done(st, s, sk("rank"), a0.fresh):
                 rank_variant(s, repo, db, zones, a, st)
         close_calls(sp, phase, st)
         if phase == "nopvp":

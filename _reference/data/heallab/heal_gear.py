@@ -495,7 +495,7 @@ def run_spec(cls, spec, a, B, rec, out_dir):
         log("  weights at the lab's assumed gear (capacity per unit; healing-power equivalents): "
             + ", ".join(f"{k} {v['w']:.2e}±{v['se']:.1e} ({v['hp_eq']:.2f})" for k, v in w0.items()))
         weights = {"default": {"gear": lab_gear(default), "capacity": c0, "capacity_se": c0se, "weights": w0}}
-        sets = {}
+        sets, side_sets = {}, {}
         gs = GT.load_db(repo())
         for tier in TIERS:
             pool = GT.pool_of(tier, gs[1])
@@ -571,6 +571,33 @@ def run_spec(cls, spec, a, B, rec, out_dir):
                           "kinds": {str(i): [k for k, _ in GT.GL.item_kinds(gs[0][x["id"]], ctx)] for i, x in enumerate(chosen)
                                     if x and x.get("id") in gs[0]}}
             log(f"  {tier}: wrote {p.relative_to(ROOT).as_posix()} (item level {ilvl}): " + "; ".join(n for n in names if n))
+            # (2026-12-11, the combined gear run; page-audit S63) the list's Alliance and Horde sets when its set holds an item only one
+            # side can have: the side's pool picked by the same weights, against the list's set with its other-side items re-filled
+            of = [gs[0][x["id"]]["name"] for x in chosen if x and x.get("id") in gs[0] and GT.GL.faction_of(gs[0][x["id"]], ctx)]
+            for side in ("Alliance", "Horde"):
+                sp = out_dir / f"{cls}-{spec_slug(cls, spec)}-{tier}-{side.lower()}.gear.json"
+                if not of:
+                    sp.unlink(missing_ok=True)
+                    continue
+                spool = GT.pool_of(tier, gs[1], repo(), side=side)
+                sa, sn = choose(cls, admissible(cls, tier, spool), {k: v["w"] for k, v in w1.items()}, tier, gs[1])
+                swap, _ = GT.refill(cls, chosen, GT.norm17(sa), gs[0], lambda i, spool=spool: i in gs[0] and spool(gs[0][i]))
+                cands = {"picked for the side": sa, **({"the list's set, its other-side items re-filled": swap} if swap else {})}
+                cands = {k: v for k, v in cands.items() if not GT.list_guard(GT.norm17(v), tier, gs[0], gs[1], repo(), side=side, cls=cls)}
+                if not cands:
+                    raise SystemExit(f"FATAL {sp.name}: no set for the {side} passes its list's rule")
+                sc = {k: tail_mean(v) for k, v in lab.caps({k: lab_gear(gear_stats(v)) for k, v in cands.items()}, vseeds, B["verify_steps"]).items()}
+                how = max(sc, key=sc.get)
+                sn_, si_, sr_ = describe(cands[how])
+                sp.write_text(json.dumps({"items": cands[how], "list": GT.GL.LABEL.get(tier, tier), "rules": GT.GL.RULES, "side": side,
+                                          "maker_fp": GT.MF.fingerprint()}, indent=1) + "\n", encoding="utf-8")
+                side_sets[f"{tier}-{side.lower()}"] = {"gear": sp.relative_to(ROOT).as_posix(), "items": cands[how], "names": sn_, "ilvl": si_,
+                                                       "rows": sr_, "stats": gear_stats(cands[how]), "chosen": how, "capacities": sc, "side": side,
+                                                       "one_faction_in_main": of, "list": GT.GL.LABEL.get(tier, tier),
+                                                       "kinds": {str(i): [k for k, _ in GT.GL.item_kinds(gs[0][x["id"]], ctx)]
+                                                                 for i, x in enumerate(cands[how]) if x and x.get("id") in gs[0]},
+                                                       "rules": GT.GL.RULES, "maker_fp": GT.MF.fingerprint()}
+                log(f"  {tier} {side}: {how} (the list's set holds {', '.join(of)})")
         # the check: the build in the lab's assumed gear and in both sets, on fresh seeds and on the lab's standard seeds
         gears = {"default": lab_gear(default), **{t: lab_gear(sets[t]["stats"]) for t in TIERS}}
         vc = lab.caps(gears, vseeds, B["verify_steps"])
@@ -587,7 +614,7 @@ def run_spec(cls, spec, a, B, rec, out_dir):
     rec.setdefault("specs", {})[f"{cls}|{spec}"] = {
         "class": cls, "spec": spec, "slug": spec_slug(cls, spec), "build": bid, "build_reason": "the raid page's pick: the spec's raid healer "
         "builds ranked by healer-lab capacity (render_modes.rank_builds)", "capacities_of_spec_builds": caps, "date": TODAY,
-        "budgets": B, "weights": weights, "sets": sets, "check": check, "seconds": round(time.time() - t0)}
+        "budgets": B, "weights": weights, "sets": sets, "side_sets": side_sets, "check": check, "seconds": round(time.time() - t0)}
     log(f"  {cls} {spec} done in {time.time() - t0:.0f}s")
 
 

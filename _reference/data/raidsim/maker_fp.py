@@ -32,6 +32,13 @@ def fingerprint():
     return _FP["v"]
 
 
+def raid_fingerprint():
+    """8 hex characters over the raids' item facts (raid-sources.json, 2026-12-11). Not part of fingerprint(): those items are in True BiS
+    only, so new raid facts send the True BiS steps back and leave the raid-free lists as made (make_lists' "@bis" steps)."""
+    p = HERE / "raid-sources.json"
+    return hashlib.sha256(p.read_bytes().replace(b"\r\n", b"\n") if p.exists() else b"-").hexdigest()[:8]
+
+
 def tagged():
     """[(file, line)] of the lines the hash leaves out (the audit session's limit, 2026-11-25: only lines that read or write the fingerprint
     may carry the tag; the count is printed beside the fingerprint so a growing number is seen)."""

@@ -1,0 +1,95 @@
+"""raidsim/raid-sources.json from the Wowhead Forever reads of 2026-12-11 (the raids' bosses, each item's drop count over the boss's kills), by
+the Delegator's rule: True BiS only with a counted drop that cannot be Classic's.
+  wh-npc-1211.txt   "<npc> <name> <item>:<count>/<kills> ..." (Wowhead's boss pages)
+  wh-item-1211.txt  "<item> <npc> <name> <count>/<kills>"     (the item pages, for bosses with no page read)
+  wh-quest-1211.txt "<quest> <token> <piece> <piece> ..."     (the tokens' quests and what they give)"""
+import json
+import pathlib
+
+HERE = pathlib.Path(__file__).resolve().parent
+RS = HERE.parents[1] / "raidsim"
+db = {x["id"]: x for x in json.load(open(pathlib.Path.home() / ".wow-forever-tools/wowsims-forever/assets/database/db.json", encoding="utf-8"))["items"]}
+zones = json.load(open(HERE / "raid-zones-1211.json", encoding="utf-8"))
+HY, BD, ONY = "Hyjal Summit", "The Barrow Deeps", "Onyxia's Lair"
+BARROW = {271413, 260152, 259866, 259867, 259902, 259904, 259907}
+TEST = {HY: "a Forever-only raid: a looted kill and a drop counted", BD: "a Forever-only raid: a looted kill and a drop counted",
+        ONY: "Onyxia is Classic's too: her Wowhead Forever kills grew from 23 (2026-12-10) to 130 (2026-12-11), after the raid opened on 2026-12-09"}
+items, shared = {}, []
+
+
+def drop(iid, npc, boss, count, kills):
+    it = db.get(iid)   # 17xxx-18xxx: Classic raid items, named by hand in the reads
+    raid = ONY if npc == 10184 else BD if npc in BARROW else HY
+    if not it:
+        return
+    old = items.get(str(iid))
+    seen = count >= 1 and kills >= 1
+    if old and (old["seen"] or not seen):
+        return
+    items[str(iid)] = {"name": it["name"], "raid": raid, "boss": boss, "npc": npc, "count": f"{max(count, 0)} of {kills} kills", "kind": "onyxia" if raid == ONY else "new_raid",
+                       "seen": seen, "test": TEST[raid] if seen else "no drop counted", "read": "2026-12-11"}
+
+
+for line in (HERE / "wh-npc-1211.txt").read_text(encoding="utf-8").splitlines():
+    w = line.split()
+    at = next((i for i, x in enumerate(w) if ":" in x and "/" in x), len(w))
+    for x in w[at:]:
+        i, r = x.split(":")
+        c, k = r.split("/")
+        drop(int(i), int(w[0]), " ".join(w[1:at]).replace(" (2)", ""), int(c), int(k))
+f = HERE / "wh-item-1211.txt"
+for line in f.read_text(encoding="utf-8").splitlines() if f.exists() else []:
+    w = line.split()
+    c, k = w[-1].split("/")
+    drop(int(w[0]), int(w[1]), " ".join(w[2:-1]), int(c), int(k))
+tokens = {}
+f = HERE / "wh-quest-1211.txt"
+for line in f.read_text(encoding="utf-8").splitlines() if f.exists() else []:
+    w = line.split()
+    for p in w[2:]:
+        if int(p) in db:
+            tokens.setdefault(int(p), []).append((int(w[1]), int(w[0])))
+TOK = {}
+for line in (HERE / "wh-npc-1211.txt").read_text(encoding="utf-8").splitlines():
+    w = line.split()
+    for x in w:
+        if ":" in x and "/" in x:
+            i, r = x.split(":")
+            c, k = r.split("/")
+            TOK[int(i)] = (w[0], " ".join(y for y in w[1:] if ":" not in y), int(c), int(k))
+for p, ts in tokens.items():
+    t, q = max(ts, key=lambda x: (TOK.get(x[0]) or (0, 0, -1, 0))[2])
+    npc, boss, c, k = TOK[t]
+    raid = ONY if npc == "10184" else HY
+    items[str(p)] = {"name": db[p]["name"], "raid": raid, "boss": boss, "npc": int(npc), "count": f"its token (item {t}) {max(c, 0)} of {k} kills", "kind": "onyxia" if raid == ONY else "new_raid",
+                     "seen": c >= 1, "test": f"its token passes: {TEST[raid]}; Wowhead Forever's quest {q} gives the piece for the token", "read": "2026-12-11"}
+# the rest the database or the zone pages name for these raids, with no count: not seen yet
+znames = {z["id"]: z["name"] for z in json.load(open(pathlib.Path.home() / ".wow-forever-tools/wowsims-forever/assets/database/db.json", encoding="utf-8")).get("zones", [])}
+RAIDZ = {"Hyjal Summit": HY, "The Barrow Deeps": BD, "Barrow Deeps": BD, "Onyxia's Lair": ONY}
+listed = {i: HY for i in zones["hyjal_summit_16597"]} | {i: BD for i in zones["barrow_deeps_16871"]}
+for i, it in db.items():
+    for s in it.get("sources") or []:
+        z = znames.get((s.get("drop") or {}).get("zoneId"))
+        if z in RAIDZ:
+            listed.setdefault(i, RAIDZ[z])
+    if 280450 <= i <= 281003 and str(i) not in items:
+        listed.setdefault(i, HY)
+for i, raid in listed.items():
+    if i in db and str(i) not in items and i > 200000:   # (a Classic random green on a zone page is no raid item)
+        items[str(i)] = {"name": db[i]["name"], "raid": raid, "boss": "boss not named", "npc": None, "count": "none", "kind": "onyxia" if raid == ONY else "new_raid",
+                         "seen": False, "test": "no drop counted", "read": "2026-12-11"}
+# an item another source gives too (Valiant's Waistguard: Pix Xizzix; the shaman's Tempest's Weapons quest) is that source's: no "not seen" row
+other = json.load(open(RS / "item-sources.json", encoding="utf-8"))["items"]
+for i in [i for i, v in items.items() if not v["seen"]]:
+    src = [s for s in db[int(i)].get("sources") or [] if znames.get((s.get("drop") or {}).get("zoneId")) not in RAIDZ]
+    if src or set((other.get(i) or {}).get("kinds") or []) - {"onyxia", "new_raid"}:
+        print("another source, left out:", i, items[i]["name"])
+        del items[i]
+json.dump({"note": "The live raids' items (Hyjal Summit, The Barrow Deeps, Onyxia's Lair) as Wowhead Forever showed them on 2026-12-11; seen = a drop counted by the "
+                   "test named (the Delegator's rule of 2026-12-11). gear_lists.raid_sources reads it; made by deep-runs/r1211/raid_sources_1211.py.",
+           "items": dict(sorted(items.items(), key=lambda x: int(x[0])))}, open(RS / "raid-sources.json", "w", encoding="utf-8", newline="\n"), indent=1)
+import collections
+print(collections.Counter((v["raid"], v["seen"]) for v in items.values()))
+multi = [(i, v["name"], db[int(i)].get("sources")) for i, v in items.items() if v["seen"] and any((s.get("drop") or {}).get("zoneId") and znames.get(s["drop"]["zoneId"]) not in RAIDZ for s in db[int(i)].get("sources") or [])]
+print("seen here and elsewhere:", multi)
+print("not gear-typed:", [v["name"] for i, v in items.items() if not db[int(i)].get("type")])

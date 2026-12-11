@@ -143,7 +143,7 @@ def main():
                 continue
             items = json.load(open(f, encoding="utf-8"))["items"]
             cfg = PS.page_config(cls, pk["entry"], entry, repo, a.iterations, page.get("target"), bag)
-            cfg.update(seed=R.sim_seed(1), statweights=True, builds=[{"label": "w", "talents": tal, "gear_json": {"items": items}}])
+            cfg.update(seed=R.sim_seed(1), statweights=True, builds=[{"label": "w", "talents": tal, "gear_json": {"items": items}, **R.scroll_build(entry, repo, items)}])
             if tank and (page.get("reference") or {}).get("new"):
                 cfg["tankReference"] = {"threat": page["reference"]["new"]["threat"], "dtps": page["reference"]["new"]["dtps"]}
             w = bench(repo, cfg, f"{cls}-{SM.slug(spec)}-{pt}")["w"]
@@ -153,7 +153,7 @@ def main():
                       for x in items if x)
             below = None
             if hit:
-                cfg2 = dict(cfg, builds=[{"label": "w", "talents": tal, "gear_json": {"items": items}, "bonus_stats": {"StatHitRating": -float(hit)}}])
+                cfg2 = dict(cfg, builds=[{"label": "w", "talents": tal, "gear_json": {"items": items}, **R.scroll_build(entry, repo, items), "bonus_stats": {"StatHitRating": -float(hit)}}])
                 below = (bench(repo, cfg2, f"{cls}-{SM.slug(spec)}-{pt}-hit")["w"].get("weights") or {}).get("StatHitRating")
             out.setdefault("points", {})[label] = {
                 "set": str(f.relative_to(ROOT)).replace("\\", "/"), "content_sha": csha, "rotation_sha": out["rotation_sha"],

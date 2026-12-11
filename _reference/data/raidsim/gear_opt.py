@@ -639,7 +639,31 @@ def screen_trinkets(db, trinkets, items, race, its, keep=TRINKET_SCREEN):
     return top, {db[i]["name"] + f" ({i})": round(r[str(i)], 4) for i in sorted(trinkets, key=lambda i: -r[str(i)])}
 
 
+# The target's creature type in a set race (2026-12-11): one no raced item's bonus is conditioned on, so such a bonus (gear_lists.
+# type_conditioned: the items' mobTypes) never counts in a choice, as in the page runs (page_setting.target_type, whose order this is).
+# Until then the makers raced on the bench's default target, an Elemental: an Elemental-conditioned item could win a race on a bonus
+# raid bosses do not give. A paladin is never on Undead or Demon (Exorcism, Holy Wrath); Humanoid and Giant come last (Murder).
+# WOW_FOREVER_MAKER_TARGET names one type for a test ("Elemental": the races before).
+MOB = {1: "Beast", 2: "Demon", 3: "Dragonkin", 4: "Elemental", 5: "Giant", 6: "Humanoid", 8: "Undead"}
+
+
+def neutral_target(entry, repo, builds):
+    if os.environ.get("WOW_FOREVER_MAKER_TARGET"):
+        return os.environ["WOW_FOREVER_MAKER_TARGET"]
+    db, on = R.db_items(repo), set()
+    for b in builds:
+        for x in (b.get("gear_json") or {}).get("items") or []:
+            on |= {int(t) for t in ((db.get((x or {}).get("id")) or {}).get("mobTypes") or [])}
+    for t in (1, 4, 3, 5, 6) if entry["sim_class"] == "ClassPaladin" else (1, 8, 4, 2, 3, 5, 6):
+        if t not in on:
+            return MOB[t]
+    raise SystemExit("gear_opt.neutral_target: every creature type is named by a raced item's condition; race fewer items together")
+
+
 def bench_cfg(entry, repo, builds, its, seed, where, **extra):
+    builds = [dict(b, consumables=c) if (c := None if b.get("consumables") else R.scroll_consumables(entry, repo, (b.get("gear_json") or {}).get("items")))
+              else b for b in builds]
+    extra.setdefault("mobType", neutral_target(entry, repo, builds))
     return {"class": entry["sim_class"], "race": entry.get("race", "RaceHuman"), "gear": R.sim_path(entry["gear"]), "apl": str(R.apl_path(entry, repo, where)),
             "spec": entry.get("spec", {}), **R.setting_cfg(entry, where), "profession1": entry.get("profession1", "Engineering"),
             "profession2": entry.get("profession2", ""), "distanceFromTarget": entry.get("distance", 5), "inFrontOfTarget": entry.get("in_front", False),

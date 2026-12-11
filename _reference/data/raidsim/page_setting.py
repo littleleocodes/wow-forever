@@ -260,9 +260,12 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
     names = R.spell_names(repo, cls)
     dps = {b["label"]: {} for b in builds}
     casts, shares = {}, {}
+
+    def row_cfg(b):   # a build's own consumables when its set's main hand is a staff and the entry has a mage's scroll (2026-12-11)
+        return {"label": b["label"], "talents": b["talents"], "gear_json": {"items": items[b["label"]]}, **R.scroll_build(entry, repo, items[b["label"]])}
+
     for sd in seeds:
-        cfg = dict(base, seed=R.sim_seed(sd), builds=[{"label": b["label"], "talents": b["talents"], "gear_json": {"items": items[b["label"]]}}
-                                                      for b in builds])
+        cfg = dict(base, seed=R.sim_seed(sd), builds=[row_cfg(b) for b in builds])
         cp = repo / "bench" / f"page-{cls}-{ename}-{sd}.json"
         cp.write_text(json.dumps(cfg, indent=1), encoding="utf-8")
         r = subprocess.run([str(exe), "--config", str(cp), "--root", str(repo)], capture_output=True, text=True, encoding="utf-8",
@@ -287,8 +290,7 @@ def page_entry(cls, ename, repo, iterations, seeds=(1, 2)):
     for b in builds:
         d = dps[b["label"]]
         mean = sum(d.values()) / len(d) if d else None
-        fp = R.cfg_fingerprint(dict(base, seed=R.sim_seed(seeds[0]), builds=[{"label": b["label"], "talents": b["talents"],
-                                                                             "gear_json": {"items": items[b["label"]]}}]), exe, repo, commit)
+        fp = R.cfg_fingerprint(dict(base, seed=R.sim_seed(seeds[0]), builds=[row_cfg(b)]), exe, repo, commit)
         c = casts.get(b["label"]) or ({}, {})
         rows.append({"label": b["label"], "ours": b["ours"], "spec": b["spec"], "talents": b["talents"],   # talents: 3z, render reads them
                      **({"gated_from": b["gated_from"]} if b.get("gated_from") else {}),   # 3w: a preset the gate left out of that entry

@@ -597,6 +597,37 @@ def setting_cfg(entry, name, level=0, no_execute=False):
             "targetLevel": level, "noExecute": no_execute, "channelClipDelayMs": CLIP_MS, "durationVariation": DURATION_VARIATION, **({"spec": raid_spec(entry)} if entry.get("raid_spec") else {})}
 
 
+# A mage's Scroll of Imbue goes on a staff only (the simulator's weaponSubclassMask 1024; 2026-12-11, fire-vs-preset-1210.md: a second main-hand
+# imbue beside Wizard Oil that no entry of ours wore). An entry's `staff_scroll` {"id", "name", "why"} (specs.json) is worn by every
+# build whose main hand is a staff, so a staff competes with its scroll on: the makers (gear_opt.bench_cfg) and the page runs
+# (page_setting). WOW_FOREVER_NO_SCROLL=1 leaves it off (the numbers before).
+_MH = {}
+
+
+def db_items(repo):
+    """{id: item} of the simulator's database, read once per checkout."""
+    k = str(repo)
+    if k not in _MH:
+        _MH[k] = {x["id"]: x for x in json.load(open(pathlib.Path(repo) / "assets" / "database" / "db.json", encoding="utf-8"))["items"]}
+    return _MH[k]
+
+
+def scroll_consumables(entry, repo, items):
+    """The entry's consumables with its staff scroll when the set's main hand is a staff (proto WeaponType 8), else None."""
+    sc = entry.get("staff_scroll")
+    if not sc or os.environ.get("WOW_FOREVER_NO_SCROLL") == "1" or not items or len(items) < 15:
+        return None
+    if (db_items(repo).get((items[14] or {}).get("id")) or {}).get("weaponType") != 8:
+        return None
+    return dict(entry.get("consumables", {}), extraMhImbueId=sc["id"])
+
+
+def scroll_build(entry, repo, items):
+    """{"consumables": ...} for a bench build whose set wears the entry's staff scroll (scroll_consumables), else {}."""
+    sc = scroll_consumables(entry, repo, items)
+    return {"consumables": sc} if sc else {}
+
+
 def setting_text(entry, name):
     if name == "dummy":
         own = [*entry.get("self_buffs", {}), *entry.get("self_debuffs", {})]

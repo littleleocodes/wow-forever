@@ -288,11 +288,13 @@ def support_lists(sets_rec, files, db, skipped, cls=None, weights=None, valuer=N
     2026-11-23 (the audit session, on the healers' Artisan's Tier pieces) also rule 3's mark and its fallback, as the damage pages carry
     them: `weights` {tier: the maker's weights for that set}, `valuer` for weights that are not the simulator's (the healers')."""
     out = {}
-    for t in LIST_KEYS:
-        g, f = sets_rec.get(t) or {}, files.get(t)
+    for key in [t + v for t in LIST_KEYS for v in ("", "-alliance", "-horde")]:   # (2026-12-11, S63) each side's set where the list's
+        t, _, sd = key.partition("-")                                               # holds an item only one side can have
+        side_ = sd.capitalize() or None
+        g, f = sets_rec.get(key) or {}, files.get(key)
         if not g.get("rules") or not f:
             continue
-        rows = db.rows(f)
+        rows = db.rows(f, side=side_)
         kinds, marks = g.get("kinds") or {}, g.get("marks") or {}
         set_items = json.load(open(resolve(f), encoding="utf-8")).get("items") or []
         for row in rows:
@@ -303,9 +305,11 @@ def support_lists(sets_rec, files, db, skipped, cls=None, weights=None, valuer=N
             why = hard_why(db.items.get(row["id"]), row["kinds"], row["marks"])   # (2026-11-23b, rule 3) a mark and a fallback
             if why:
                 w = (weights or {}).get(t) or {}
-                fb = fallback(cls, t, set_items, row["index"], w, valuer=valuer) if cls and w else None
+                fb = fallback(cls, t, set_items, row["index"], w, side=side_, valuer=valuer) if cls and w else None
                 row["hard"] = {"why": why, **({"fallback": fb.get("name"), "fallback_url": f"{WOWHEAD}/item={fb['id']}"} if fb else {})}
-        out[t] = {"list": g.get("list"), "rules": g.get("rules"), "rows": rows, "ilvl": g.get("ilvl"), "currency_cost": g.get("currency_cost"),
+        if side_ and t in out:
+            out[t]["one_faction"] = True   # gear_tables.shown_tables: the page shows each side's table
+        out[key] = {"list": g.get("list"), "rules": g.get("rules"), "rows": rows, "ilvl": g.get("ilvl"), "currency_cost": g.get("currency_cost"),
                   "faction_alternatives": g.get("faction_alternatives") or [], "pvp_alternatives": g.get("pvp_alternatives") or []}
     return out
 
@@ -521,6 +525,7 @@ def support_sets(classes, db, repo, apiv):
         if not sets:
             continue
         gear = {t: db.rows(p) for t, p in sets.items()}
+        files = {**sets, **{k: v["gear"] for k, v in (rec.get(cls) or {}).items() if "-" in k and isinstance(v, dict) and v.get("gear")}}
         ilvl = {t: round(sum(x["ilvl"] or 0 for x in rows) / max(1, sum(1 for x in rows if x["ilvl"])), 1) for t, rows in gear.items()}
         r = rec.get(cls) or {}
         sim = {}
@@ -536,7 +541,7 @@ def support_sets(classes, db, repo, apiv):
                         sim[f"{t}-raid"] = f"{SITE}/{e['sim_spec']}/#{row['link']}"
         out[f"{cls}|{spec}|tank"] = {"class": cls, "spec": spec, "role": "tank", "gear": gear, "ilvl": ilvl, "sim": sim,
                                      "build": r.get("build"), "lists": support_lists(
-                                         r, sets, db, skipped_ids(), cls=cls, weights={t: (r.get(t) or {}).get("weights") or {} for t in sets})}
+                                         r, files, db, skipped_ids(), cls=cls, weights={t: (r.get(t) or {}).get("weights") or {} for t in sets})}
     hg = ROOT / "_reference/data/heallab/heal_gear.py"
     if hg.exists():
         HG = _load("heal_gear", hg)
@@ -553,7 +558,8 @@ def support_sets(classes, db, repo, apiv):
                         .get("specs") or {}).get(f"{cls}|{spec}") or {}
                 hw = {t: {k: x["w"] for k, x in ((v or {}).get("weights") or {}).items() if isinstance(x, dict) and "w" in x}
                       for t, v in (hrec.get("weights") or {}).items() if t != "default"}   # heal_gear's {stat: {w, se, ...}} -> {stat: w}
-                lists = support_lists(hrec.get("sets") or {}, {t: v["gear"] for t, v in sets.items()}, db, skipped_ids(), cls=cls, weights=hw,
+                both = {**(hrec.get("sets") or {}), **(hrec.get("side_sets") or {})}
+                lists = support_lists(both, {t: v["gear"] for t, v in [*sets.items(), *(hrec.get("side_sets") or {}).items()]}, db, skipped_ids(), cls=cls, weights=hw,
                                       valuer=lambda it, w: HG.value(HG.item_stats(it), w))
                 out[f"{cls}|{spec}|heal"] = {"class": cls, "spec": spec, "role": "heal", "gear": gear, "ilvl": ilvl, "sim": {}, "lists": lists}
     return out

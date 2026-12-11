@@ -89,6 +89,13 @@ def page_files():
     return out
 
 
+def raid_live():
+    """The raids' items of raid-sources.json as live-source records (2026-12-11): seen = sourced, else no source found."""
+    p = HERE / "raid-sources.json"
+    rows = json.load(open(p, encoding="utf-8")).get("items", {}) if p.exists() else {}
+    return {k: dict(v, status="sourced" if v.get("seen") else "no source found", fetched=v.get("read", "")) for k, v in rows.items()}
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("classes", nargs="*")
@@ -179,7 +186,7 @@ def main():
                 # names (the tanks' and the healers' sets) as it reaches the ML blocks below: until then an item with no item-sources.json
                 # record in a tank or healer set passed lists-final (nine ids, two of them adopted on 2026-11-27/28)
                 if "live" not in _GT:
-                    _GT["live"] = json.load(open(HERE / "item-sources.json", encoding="utf-8")).get("items") or {}
+                    _GT["live"] = {**(json.load(open(HERE / "item-sources.json", encoding="utf-8")).get("items") or {}), **raid_live()}
                     _GT["unread"] = {}
                 for i_, x_ in enumerate(items_of(f)):
                     iid_ = (x_ or {}).get("id")
@@ -257,7 +264,7 @@ def main():
                     # (item-sources.json: Wowhead Forever's item page read), and the record shows a source; an item with no record is
                     # listed for the audit session to read (deep-runs/live-unread.json) and fails until read
                     if "live" not in _GT:
-                        _GT["live"] = json.load(open(HERE / "item-sources.json", encoding="utf-8")).get("items") or {}
+                        _GT["live"] = {**(json.load(open(HERE / "item-sources.json", encoding="utf-8")).get("items") or {}), **raid_live()}
                         _GT["unread"] = {}
                     for i_, x_ in enumerate(items_of(gf)):
                         iid_ = (x_ or {}).get("id")

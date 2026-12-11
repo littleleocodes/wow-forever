@@ -44962,8 +44962,936 @@
    "added": "patch 1.60.1",
    "fetched": null,
    "read_by": "the audit session (2026-12-01)"
+  },
+  "12752": {
+   "id": 12752,
+   "name": "Cap of the Scarlet Savant",
+   "quality": 4,
+   "ilvl": 62,
+   "type": 1,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 5063,
+     "name": "Cap of the Scarlet Savant",
+     "zone": "Winterspring",
+     "level": 60,
+     "choice": false,
+     "side": 3
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "12756": {
+   "id": 12756,
+   "name": "Leggings of Arcana",
+   "quality": 4,
+   "ilvl": 62,
+   "type": 9,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 5067,
+     "name": "Leggings of Arcana",
+     "zone": "Winterspring",
+     "level": 60,
+     "choice": false,
+     "side": 3
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "12757": {
+   "id": 12757,
+   "name": "Breastplate of Bloodthirst",
+   "quality": 4,
+   "ilvl": 62,
+   "type": 5,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 5068,
+     "name": "Breastplate of Bloodthirst",
+     "zone": "Winterspring",
+     "level": 60,
+     "choice": false,
+     "side": 3
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "219345": {
+   "id": 219345,
+   "name": "Infernal Lasso",
+   "quality": 3,
+   "ilvl": 50,
+   "type": 12,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 81919,
+     "name": "Brought to Heel",
+     "zone": "Blasted Lands",
+     "level": 54,
+     "choice": false,
+     "side": 3
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "260169": {
+   "id": 260169,
+   "name": "Amice of Sorrow",
+   "quality": 2,
+   "ilvl": 52,
+   "type": 3,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 86813,
+     "name": "Potential Panacea",
+     "zone": "Azshara",
+     "level": 53,
+     "choice": true,
+     "side": 3
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "270089": {
+   "id": 270089,
+   "name": "Ironforge Agent's Gloves",
+   "quality": 2,
+   "ilvl": 45,
+   "type": 7,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 762,
+     "name": "An Ambassador of Evil",
+     "zone": "Badlands",
+     "level": 44,
+     "choice": true,
+     "side": 1
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "270106": {
+   "id": 270106,
+   "name": "Vicious Throwing Stars",
+   "quality": 2,
+   "ilvl": 50,
+   "type": 14,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 7850,
+     "name": "Dark Vessels",
+     "zone": "The Hinterlands",
+     "level": 50,
+     "choice": true,
+     "side": 2
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "270107": {
+   "id": 270107,
+   "name": "Bloodstained Longbow",
+   "quality": 2,
+   "ilvl": 50,
+   "type": 14,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 7850,
+     "name": "Dark Vessels",
+     "zone": "The Hinterlands",
+     "level": 50,
+     "choice": true,
+     "side": 2
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "270111": {
+   "id": 270111,
+   "name": "Forest Troll Leggings",
+   "quality": 2,
+   "ilvl": 51,
+   "type": 9,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 7847,
+     "name": "Return to Primal Torntusk",
+     "zone": "The Hinterlands",
+     "level": 51,
+     "choice": true,
+     "side": 2
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "270113": {
+   "id": 270113,
+   "name": "Singed Cloth Robe",
+   "quality": 2,
+   "ilvl": 50,
+   "type": 5,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 7701,
+     "name": "WANTED: Overseer Maltorius",
+     "zone": "Searing Gorge",
+     "level": 50,
+     "choice": true,
+     "side": 3
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "270117": {
+   "id": 270117,
+   "name": "Shapeshifter's Helm",
+   "quality": 3,
+   "ilvl": 54,
+   "type": 1,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 3528,
+     "name": "The God Hakkar",
+     "zone": "The Temple of Atal'Hakkar",
+     "level": 53,
+     "choice": true,
+     "side": 3
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "270119": {
+   "id": 270119,
+   "name": "Dark Iron Signet",
+   "quality": 2,
+   "ilvl": 54,
+   "type": 11,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 7201,
+     "name": "The Last Element",
+     "zone": "Blackrock Depths",
+     "level": 54,
+     "choice": true,
+     "side": 2
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "270225": {
+   "id": 270225,
+   "name": "Jewel of the Guard Captain",
+   "quality": 2,
+   "ilvl": 51,
+   "type": 12,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 7862,
+     "name": "Job Opening: Guard Captain of Revantusk Village",
+     "zone": "The Hinterlands",
+     "level": 51,
+     "choice": false,
+     "side": 2
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "270275": {
+   "id": 270275,
+   "name": "Cleansed Vilebranch Medallion",
+   "quality": 2,
+   "ilvl": 51,
+   "type": 12,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 2994,
+     "name": "Saving Sharpbeak",
+     "zone": "The Hinterlands",
+     "level": 51,
+     "choice": false,
+     "side": 1
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "270276": {
+   "id": 270276,
+   "name": "Cleansed Vilebranch Icon",
+   "quality": 2,
+   "ilvl": 51,
+   "type": 12,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 2994,
+     "name": "Saving Sharpbeak",
+     "zone": "The Hinterlands",
+     "level": 51,
+     "choice": false,
+     "side": 1
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "272186": {
+   "id": 272186,
+   "name": "Overgrown Cuffs",
+   "quality": 3,
+   "ilvl": 43,
+   "type": 6,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 93404,
+     "name": "Rot and Regret",
+     "zone": "Maraudon",
+     "level": 49,
+     "choice": true,
+     "side": 3
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "275043": {
+   "id": 275043,
+   "name": "Bloodmaster's Ring",
+   "quality": 3,
+   "ilvl": 45,
+   "type": 11,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 95063,
+     "name": "Bloodmaster's Ring",
+     "zone": "Riverglades",
+     "level": 45,
+     "choice": true,
+     "side": 2
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "275044": {
+   "id": 275044,
+   "name": "Bloodsport Band",
+   "quality": 3,
+   "ilvl": 45,
+   "type": 11,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 95063,
+     "name": "Bloodmaster's Ring",
+     "zone": "Riverglades",
+     "level": 45,
+     "choice": true,
+     "side": 2
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "275738": {
+   "id": 275738,
+   "name": "Jereman's Bauble",
+   "quality": 3,
+   "ilvl": 61,
+   "type": 11,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 99670,
+     "name": "Return to Jereman",
+     "zone": "Mount Hyjal",
+     "level": 60,
+     "choice": true,
+     "side": 3
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "276732": {
+   "id": 276732,
+   "name": "Alcaz Willcrusher",
+   "quality": 3,
+   "ilvl": 52,
+   "type": 13,
+   "status": "sourced",
+   "kinds": [
+    "dungeon_drop_easy"
+   ],
+   "facts": [
+    {
+     "kind": "dungeon_drop_easy",
+     "npc": 255391,
+     "name": "Overseer Wrex",
+     "zones": [
+      "Alcaz Prison"
+     ],
+     "chance": 0.3375,
+     "count": 1529,
+     "outof": 4531,
+     "classification": 1,
+     "env": null
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "276740": {
+   "id": 276740,
+   "name": "Sentimental Locket",
+   "quality": 3,
+   "ilvl": 54,
+   "type": 2,
+   "status": "sourced",
+   "kinds": [
+    "dungeon_drop_easy"
+   ],
+   "facts": [
+    {
+     "kind": "dungeon_drop_easy",
+     "npc": 257016,
+     "name": "Katerina the Cleaner",
+     "zones": [
+      "Alcaz Prison"
+     ],
+     "chance": 0.329,
+     "count": 1432,
+     "outof": 4353,
+     "classification": 1,
+     "env": null
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "276741": {
+   "id": 276741,
+   "name": "Defias Enforcer's Shoulderpads",
+   "quality": 3,
+   "ilvl": 53,
+   "type": 3,
+   "status": "sourced",
+   "kinds": [
+    "dungeon_drop_easy"
+   ],
+   "facts": [
+    {
+     "kind": "dungeon_drop_easy",
+     "npc": 256236,
+     "name": "The Questioner",
+     "zones": [
+      "Alcaz Prison"
+     ],
+     "chance": 0.3121,
+     "count": 1726,
+     "outof": 5530,
+     "classification": 1,
+     "env": null
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "276902": {
+   "id": 276902,
+   "name": "Youngster's First Bow",
+   "quality": 2,
+   "ilvl": 54,
+   "type": 14,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 96812,
+     "name": "Thicker Than Water",
+     "zone": "City of Dalaran",
+     "level": 54,
+     "choice": true,
+     "side": 1
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "277236": {
+   "id": 277236,
+   "name": "Pauldrons of Vindication",
+   "quality": 3,
+   "ilvl": 45,
+   "type": 3,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 79970,
+     "name": "Aeonas the Vindicated",
+     "zone": null,
+     "level": 40,
+     "choice": false,
+     "side": 1
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "280045": {
+   "id": 280045,
+   "name": "Regal Direhorn Drape",
+   "quality": 3,
+   "ilvl": 63,
+   "type": 4,
+   "status": "sourced",
+   "kinds": [
+    "dungeon_drop_easy"
+   ],
+   "facts": [
+    {
+     "kind": "dungeon_drop_easy",
+     "npc": 262127,
+     "name": "Direhorn Matriarch",
+     "zones": [
+      "The Shaper's Terrace"
+     ],
+     "chance": 0.3255,
+     "count": 859,
+     "outof": 2639,
+     "classification": 1,
+     "env": null
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "281276": {
+   "id": 281276,
+   "name": "Pauldrons of Scaleslaying",
+   "quality": 2,
+   "ilvl": 50,
+   "type": 3,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 97378,
+     "name": "Mirrorscale",
+     "zone": "Feralas",
+     "level": 50,
+     "choice": true,
+     "side": 2
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "281278": {
+   "id": 281278,
+   "name": "Shoulderplates of Scaleslaying",
+   "quality": 2,
+   "ilvl": 50,
+   "type": 3,
+   "status": "sourced",
+   "kinds": [
+    "quest"
+   ],
+   "facts": [
+    {
+     "kind": "quest",
+     "quest": 97378,
+     "name": "Mirrorscale",
+     "zone": "Feralas",
+     "level": 50,
+     "choice": true,
+     "side": 2
+    }
+   ],
+   "lists": [
+    "bis",
+    "dungeon",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "282704": {
+   "id": 282704,
+   "name": "Shadow Council Apprentice's Mantle",
+   "quality": 3,
+   "ilvl": 41,
+   "type": 3,
+   "status": "sourced",
+   "kinds": [
+    "world_drop"
+   ],
+   "facts": [
+    {
+     "kind": "world_drop",
+     "npc": 2598,
+     "name": "Darbel Montrose",
+     "zones": [
+      "Arathi Highlands"
+     ],
+     "chance": 0.35,
+     "count": 7,
+     "outof": 20,
+     "classification": 2,
+     "env": null,
+     "truncated": false
+    }
+   ],
+   "lists": [
+    "bis",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "284262": {
+   "id": 284262,
+   "name": "Howling Hide",
+   "quality": 2,
+   "ilvl": 57,
+   "type": 4,
+   "status": "sourced",
+   "kinds": [
+    "world_drop"
+   ],
+   "facts": [
+    {
+     "kind": "world_drop",
+     "npc": 10197,
+     "name": "Mezzir the Howler",
+     "zones": [
+      "Winterspring"
+     ],
+     "chance": 0.1154,
+     "count": 6,
+     "outof": 52,
+     "classification": 4,
+     "env": null,
+     "truncated": false
+    }
+   ],
+   "lists": [
+    "bis",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
+  },
+  "284282": {
+   "id": 284282,
+   "name": "Queen Guard's Royal Seal",
+   "quality": 3,
+   "ilvl": 50,
+   "type": 11,
+   "status": "sourced",
+   "kinds": [
+    "world_drop"
+   ],
+   "facts": [
+    {
+     "kind": "world_drop",
+     "npc": 6118,
+     "name": "Varo'then's Ghost",
+     "zones": [
+      "Azshara"
+     ],
+     "chance": 0.0541,
+     "count": 2,
+     "outof": 37,
+     "classification": 4,
+     "env": null,
+     "truncated": false
+    }
+   ],
+   "lists": [
+    "bis",
+    "prebis"
+   ],
+   "client": [],
+   "classic": [],
+   "fetched": "2026-12-11"
   }
  },
- "date": "2026-11-30",
- "note": "Sources of record, in order (the audit session's ruling):\n  1. the client's own tables: a spell whose SpellEffect creates the item (Effect 24), its profession from SkillLineAbility; the recipe's\n     own source then decides the tier by the lists' rules, else \"craft, recipe source not found\" (no lower than True Pre-BiS);\n  2. Wowhead's Forever item page, read in the user's browser by the audit session (dropped by, sold by, reward from, created by, contained\n     in), the live game's data;\n  3. Classic's dump, for a Classic id only, and only when (2) does not contradict it.\nA guide's source column or a site's list is a pointer, never a source. An item whose page was not read is \"not looked up\", apart from\n\"no source found\". Writes raidsim/item-sources.json (ids, kinds, places, dates: no page text); gear_opt's pool reads it (ADDED_SOURCES).\n    python _reference/data/raidsim/item_sources.py --parse <the saved item pages file>   (and --report)\n  2026-11-30 (the audit session's rulings): the three Savage Gladiator pieces' live drop counts; 15 items with no Wowhead source get an auction fact from the user's auction history (gear_lists' auction kind: True lists)."
+ "date": "2026-12-11",
+ "note": "Sources of record, in order (the audit session's ruling):\n  1. the client's own tables: a spell whose SpellEffect creates the item (Effect 24), its profession from SkillLineAbility; the recipe's\n     own source then decides the tier by the lists' rules, else \"craft, recipe source not found\" (no lower than True Pre-BiS);\n  2. Wowhead's Forever item page, read in the user's browser by the audit session (dropped by, sold by, reward from, created by, contained\n     in), the live game's data;\n  3. Classic's dump, for a Classic id only, and only when (2) does not contradict it.\nA guide's source column or a site's list is a pointer, never a source. An item whose page was not read is \"not looked up\", apart from\n\"no source found\". Writes raidsim/item-sources.json (ids, kinds, places, dates: no page text); gear_opt's pool reads it (ADDED_SOURCES).\n    python _reference/data/raidsim/item_sources.py --parse <the saved item pages file>   (and --report)"
 }

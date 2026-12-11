@@ -34,7 +34,7 @@ import bind_types as BT  # noqa: E402
 
 LISTS = ("bis", "prebis", "dungeon")
 LABEL = {"bis": "True BiS", "prebis": "True Pre-BiS", "dungeon": "Easy Pre-BiS"}
-RULES = "lists-2026-11-25"   # the rules a set was made under (written into each set's record; the pages label a set by it)
+RULES = "lists-2026-12-11"   # the rules a set was made under (written into each set's record; the pages label a set by it)
 # changes made under a label without bumping it (2026-11-24, the audit session's ruling: the label plus its amendments describes every set
 # on the pages; the label is bumped at the next full make with the amendments folded in). gear_check --lists-final runs list_guard on every
 # list file, so a set an amendment rules out fails it.
@@ -45,6 +45,13 @@ AMENDMENTS = {"lists-2026-11-23b": [
      "Affliction/Destruction, and the bear tank's), with their side sets",
      "why": "1,200 tickets is weeks of turn-ins on the weeks the Faire is in town: not something you can count on, Easy's definition "
      "(the audit session's page read, item 8)"},
+], "lists-2026-12-11": [
+    {"date": "2026-12-11", "kind": "raid_not_seen, summon_boss", "change": "a raid's item is in True BiS only once a drop of it is counted on the live "
+     "game; the Abyssal lords' items are in no list", "sets": "every list made again in the combined gear run",
+     "why": "the Delegator's kill-seen rule; the user, of the Abyssal lords: \"I don't think they are killable yet\""},
+    {"date": "2026-12-11", "kind": "quest_traded, rep_above_honored, dungeon_drop_easy", "change": "Malyfous Darkhammer's three turn-ins and "
+     "Greater Friend of the Library's rewards out of Easy; a Forever dungeon's drop whose chance the live page gives counts by that chance",
+     "sets": "every list made again in the combined gear run", "why": "the pins of December list those quests and drops as plain sources"},
 ]}
 T, P, E = "bis", "prebis", "dungeon"
 ALL3, TRUE2, BIS, NONE = frozenset((T, P, E)), frozenset((T, P)), frozenset((T,)), frozenset()
@@ -87,7 +94,9 @@ UBRS_EASY = True
 # (Classic's ids; the deck is eight cards that drop rarely in the world and are traded); their rewards are True lists only
 TURNIN_GATHER = {(7, 9): "a herb (herbalism)", (7, 7): "metal or stone (mining)", (7, 6): "leather (skinning)"}
 TICKETS_EASY_MAX = 1199   # (2026-11-24, the audit session's page read item 8) a Darkmoon ticket reward above this is True lists only
-TRADED_TURNIN_QUESTS = {7907: "Darkmoon Beast Deck", 7927: "Darkmoon Portals Deck", 7928: "Darkmoon Warlords Deck", 7929: "Darkmoon Elementals Deck"}
+# (2026-12-11) and Malyfous Darkhammer's three: Arcanite Bars or Thorium and The Beast's skinned hide (quest_geo.csv's objectives; the bars
+# are class 7 subclass 0 in Classic's item table, which TURNIN_GATHER misses), in the database as plain quests since the pins of December
+TRADED_TURNIN_QUESTS = {5063: "Cap of the Scarlet Savant", 5067: "Leggings of Arcana", 5068: "Breastplate of Bloodthirst", 7907: "Darkmoon Beast Deck", 7927: "Darkmoon Portals Deck", 7928: "Darkmoon Warlords Deck", 7929: "Darkmoon Elementals Deck"}
 # - Warsong Gulch and Arathi Basin "Yes they are" open, with their reputation vendors: all three battlegrounds follow one rule (the audit
 #   session's reading): rewards up to Honored in Easy (battleground_easy, marked PvP), Revered and Exalted in the True lists, a standing no
 #   source gives out of Easy. True open, None as the database dates them (the True lists), False closed (no list);
@@ -171,7 +180,8 @@ ITEM_KINDS = [
     ("world_boss", NONE, "a world boss's drop (Azuregos, Kazzak, the Dragons of Nightmare): a raid, and none is in the game; since "
      "2026-12-01 any boss-class creature outside a dungeon or raid instance whose content is not live (boss_kind)",
      "gear_opt.WORLD_BOSSES; boss_kind (the creature's classification, item-sources.json)"),
-    ("summon_boss", BIS, "a summoned boss of live content outside any instance (the Silithus wind stones' Abyssal Council: LIVE_SUMMONS): "
+    ("summon_boss", NONE, "in no list since 2026-12-11 (the user, of the Abyssal lords: \"I don't think they are killable yet\"; their kill "
+     "counts on Wowhead Forever have not moved), until a kill is seen. Before: a summoned boss of live content outside any instance (the Silithus wind stones' Abyssal Council: LIVE_SUMMONS): "
      "raid-class, so True BiS only (2026-12-01, the user: \"I would count them as raids\", of the lords)",
      "boss_kind; LIVE_SUMMONS"),
     ("event", NONE, "events: the Scourge Invasion's bosses, the Darkmoon Faire's vendors, items the client ties to a holiday",
@@ -198,6 +208,8 @@ ITEM_KINDS.append(("pvp_honor", TRUE2, "an honor purchase with no rank and no st
                    "Wowhead Forever's item page (sold-by) and tooltip"))
 ITEM_KINDS.append(("container", TRUE2, "inside a container whose own source is not placed (item-sources.json: the audit session's ruling of "
                    "2026-11-24, the True lists until the container is read)", "Wowhead's Forever item page (contained-in-item)"))
+ITEM_KINDS.append(("raid_not_seen", NONE, "an item of the live raids (Hyjal Summit, The Barrow Deeps, Onyxia's Lair) with no drop seen on the "
+                   "live game: listed, not seen yet (2026-12-11, the Delegator's kill-seen rule)", "raid-sources.json"))
 ITEM_LISTS = {k: l for k, l, _, _ in ITEM_KINDS}
 
 # (2026-12-01) THE BOSS RULE. A drop from a boss-class creature (classification 3) outside any dungeon or raid instance is raid-class:
@@ -350,7 +362,28 @@ def added_sources():
                               + (f", {f['objectives']}" if f.get("objectives") else "") + ")"))
         if ks:
             out[int(iid)] = ks
+    # (2026-12-11) the raids' items (raidsim/raid-sources.json): the Delegator's kill-seen rule; True BiS only, whatever else the file says
+    for iid, r in raid_sources().items():
+        k = r.get("kind")
+        if k not in ("new_raid", "onyxia"):
+            raise SystemExit(f"gear_lists: raid-sources.json {iid}: kind {k!r} (only new_raid and onyxia: the file is not in maker_fp)")
+        if r.get("seen"):
+            out[iid] = [(k, f"{r['boss']} ({r['raid']}), seen: {r['count']}")]
     return out
+
+
+_RAID = {}
+
+
+def raid_sources():
+    """{item id: row} of raidsim/raid-sources.json (2026-12-11; the Delegator's answer to the combined run's plan): the raid items read on
+    Wowhead Forever, each {name, raid, boss, npc, count, kind, seen, test, why}. `seen`: a drop of it counted on the live game by a count
+    that cannot be Classic's. A listed item with no such count ("listed, not seen yet") has seen false and is in no list, whatever
+    source the simulator's database gives it (item_kinds)."""
+    if "v" not in _RAID:
+        p = pathlib.Path(__file__).resolve().parent / "raid-sources.json"
+        _RAID["v"] = {int(k): v for k, v in json.load(open(p, encoding="utf-8")).get("items", {}).items()} if p.exists() else {}
+    return _RAID["v"]
 # enchants and modifiers (the same rules; the reading (5) for Easy)
 ENCHANT_KINDS = [
     ("taught", ALL3, "a recipe a profession trainer teaches", "cmangos trainer_spells.csv, learn_spells.csv"),
@@ -694,6 +727,13 @@ def dungeon_kind(it, npc, z, d, ctx, info=None):
     if spawn == "pool" or (rk in RARE_RANKS and spawn not in SET_SPAWNS and who not in ENCOUNTER_RARES):
         return "dungeon_drop", f"{z}, {who}, {say}, a rare spawn (" + ("a spawn pool can leave it out" if spawn == "pool" else
                                                                        f"Classic's rank; the dump spawns it: {spawn}") + ")"
+    # (2026-12-11; the re-pin checklist's pool fault of 2026-12-03) Forever's own drops: since the pins of December the database names their
+    # creature but no chance, and that row hid our own reading of the live page (item-sources.json: Easy by item_sources.py's rule)
+    if ch is None and npc and who not in ARENA_BOSSES:
+        for f in (ctx.get("added_facts") or {}).get(it["id"], []):
+            if f.get("kind") == "dungeon_drop_easy" and (int(f.get("npc") or 0) == int(npc) or f.get("name") == who):
+                return "dungeon_drop_easy", (f"{z}, {who}, {f.get('chance') or 0:.1%} a kill; live counts {f.get('count')}/{f.get('outof')} "
+                                             "(Wowhead)")
     if not (bool(npc) and (UBRS_EASY or who not in Tm.UBRS_BOSSES) and ch is not None):
         return "dungeon_drop", f"{z}, {who}, {say}"
     if who in GROUP_CREATURES:   # each creature's own row of Classic's dump
@@ -755,6 +795,9 @@ def item_kinds(it, ctx):
     b = ctx["bind"].get(iid) or {}
     if b.get("holiday"):
         return [("event", f"holiday {b['holiday']}")]
+    rs_ = raid_sources().get(iid)
+    if rs_ and not rs_.get("seen"):   # (2026-12-11) a raid's item with no drop seen on the live game, whatever the database says
+        return [("raid_not_seen", f"{rs_['boss']} ({rs_['raid']}), listed, not seen yet")]
     if not it.get("sources") and iid in ctx.get("added", {}):   # (2026-11-24) a source the database lacks, from item-sources.json
         f_, rk_, _ = standing(it, b)   # (2026-11-25) the live tooltip's standing goes through the reputation table here too
         if rep_capped(f_, rk_):        # (the Barkskin vendor items had kept their plain vendor kind)
@@ -798,10 +841,9 @@ def item_kinds(it, ctx):
                 out.append(("event", npcs.get(npc)))
             elif z == MC_ZONE:
                 out.append(("molten_core", "drop"))
-            elif z == ONY_ZONE:
-                out.append(("onyxia", "drop"))
-            elif z in NEW_RAIDS:
-                out.append(("new_raid", z))
+            elif z == ONY_ZONE or z in NEW_RAIDS:   # (2026-12-11) a raid's drop counts once a drop of it is seen (raid-sources.json)
+                k_ = "onyxia" if z == ONY_ZONE else "new_raid"
+                out.append((k_, f"{rs_['boss']}, seen: {rs_['count']}") if rs_ and rs_.get("seen") else ("raid_not_seen", f"{z}, not read"))
             elif z in LATER_RAIDS:
                 out.append(("later_raid", z))
             elif z in Tm.DUNGEONS:
@@ -827,6 +869,8 @@ def item_kinds(it, ctx):
             elif ctx["quest_rep"].get(int(q.get("id") or 0), (0, 0))[1] >= QUEST_REVERED:
                 out.append(("rep_above_honored", f"quest {qn} asks reputation {ctx['quest_rep'][int(q['id'])][0]} at "
                             f"{ctx['quest_rep'][int(q['id'])][1]:,}"))
+            elif any(k_ == "rep_above_honored" for k_, _ in ctx["added"].get(iid, ())):   # (2026-12-11) the live page's reading of the
+                out.append(("rep_above_honored", qn))   # quest (Greater Friend of the Library) over the database's plain quest row
             elif not UBRS_EASY and int(q.get("id") or 0) in ctx["ubrs_quests"]:
                 out.append(("quest_ubrs", qn))
             elif re.match(r"(\d+) Tickets - ", qn) and int(re.match(r"(\d+)", qn).group(1)) > TICKETS_EASY_MAX:
@@ -903,6 +947,8 @@ def item_kinds(it, ctx):
                 out.append(("vendor" if iid in ctx.get("added", {}) else "vendor_unread", vn))
         elif "pvp" in s:
             out.append(("pvp", "honor"))
+    if rs_ and rs_.get("seen") and not any(k_ in ("new_raid", "onyxia") for k_, _ in out):   # (2026-12-11) a live raid's counted drop the
+        out.append((rs_["kind"], f"{rs_['boss']}, seen: {rs_['count']}"))   # database files elsewhere (Eskhandar's Right Claw: Magmadar's)
     if not out:   # no source the database lists
         if name in G.RAID_QUEST:
             out.append(("onyxia", "quest reward (no source listed)"))

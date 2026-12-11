@@ -1167,7 +1167,7 @@ def shown_tables(L, t):
     """[(label, key)] of the tables the page shows for list t: each faction's set when the best set holds one-faction items, else the
     list's own set (label "")."""
     sides = [k for k in (f"{t}-alliance", f"{t}-horde") if k in L]
-    if L[t].get("faction_alternatives") and sides:
+    if (L[t].get("faction_alternatives") or L[t].get("one_faction")) and sides:
         return [(k.split("-")[1].capitalize(), k) for k in sides]
     return [("", t)]
 
