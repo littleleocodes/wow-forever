@@ -63,6 +63,27 @@ for p, ts in tokens.items():
     raid = ONY if npc == "10184" else HY
     items[str(p)] = {"name": db[p]["name"], "raid": raid, "boss": boss, "npc": int(npc), "count": f"its token (item {t}) {max(c, 0)} of {k} kills", "kind": "onyxia" if raid == ONY else "new_raid",
                      "seen": c >= 1, "test": f"its token passes: {TEST[raid]}; Wowhead Forever's quest {q} gives the piece for the token", "read": "2026-12-11"}
+# Tier 1 (2026-12-11, the Delegator's yes): the helms, shoulders and boots of the 18 sets. A token's counted drop, Wowhead's Forever tier guide
+# (34806: a token becomes a Tier 1 piece through Loren Ravenlock's quest near the Hyjal summit; the class groups) and one group read on a
+# token's own page (279034: hunter, mage, druid). Assumed: each token gives its class's set piece of that slot; a class with several sets
+# picks one. Gloves, legs and chests stay out (no counted token).
+GROUP = {**dict.fromkeys((3, 8, 11), 0), **dict.fromkeys((2, 4, 5), 1), **dict.fromkeys((1, 7, 9), 2)}   # Warden, Sentinel, Harbinger
+T1 = {1: ([279031, 279032, 279033], "Corrupted Helm", "the Eye of Blackhand and the Eye of Drakkisath (Upper Blackrock Spire)"),
+      3: ([279028, 279029, 279030], "Corrupted Pauldrons", "the Mantle of The Grand Crusader and the Shattered Pauldron of Rivendare (Stratholme)"),
+      10: ([279040, 279041, 279042], "Corrupted Boots", "an Everfrost Sample and Gandling's Signet Ring (Scholomance)")}
+GN = ("the Warden", "the Sentinel", "the Harbinger")
+n1 = 0
+for i, it in db.items():
+    if 280450 <= i <= 281003 and it.get("setId") and it.get("type") in T1 and str(i) not in items:
+        ids, word, extra = T1[it["type"]]
+        g = GROUP[it["classAllowlist"][0]]
+        npc, boss, c, k = TOK[ids[g]]
+        raid = ONY if npc == "10184" else HY
+        items[str(i)] = {"name": it["name"], "raid": raid, "boss": boss, "npc": int(npc), "count": f"its token {c} of {k} kills", "kind": "onyxia" if raid == ONY else "new_raid",
+                         "seen": c >= 1, "token": ids[g], "test": f"its token passes: {TEST[raid]}; the piece by Wowhead's tier guide (34806); the exact piece per token not confirmed on an item or quest page",
+                         "words": f"{word} of {GN[g]} from {boss} ({raid}; {100 * c / k:.0f}%, {c} of {k} kills), turned in to Loren Ravenlock, Hyjal, with {extra}", "read": "2026-12-11"}
+        n1 += 1
+print("Tier 1 pieces by their tokens:", n1)
 # the rest the database or the zone pages name for these raids, with no count: not seen yet
 znames = {z["id"]: z["name"] for z in json.load(open(pathlib.Path.home() / ".wow-forever-tools/wowsims-forever/assets/database/db.json", encoding="utf-8")).get("zones", [])}
 RAIDZ = {"Hyjal Summit": HY, "The Barrow Deeps": BD, "Barrow Deeps": BD, "Onyxia's Lair": ONY}
