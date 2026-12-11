@@ -1,0 +1,587 @@
+"""GearCheck's list guide, layout version 2 (2026-12-10, the Delegator, for the user's "The GearCheck still has items that are missing
+locations like Mage Fire Easy pre-bis"): every spec and list GearCheck carries, each item with where it comes from.
+
+The layout is the one agreed with the Addons session on 2026-12-04 (its A-D shape: items, enchants, lists, vectors; plus world_boss,
+chance_basis, second_none "not raced", second_no_auction, the Easy per-slot no-PvP line and an explicit nopvp_status per list), as in
+the sample of that day (gearcheck-v2-sample-1204.json, Addons' test fixture), with the export's promises: "quality" (0-5) per item,
+fallback = {items, name, why} beside second_none, per-item currency amounts on vendor sources, a quest's "done_in" place, the first
+source always the one to go for (it carries page_text, the page's own words) and an item with no known source exported with sources [].
+
+Read-only: the committed records (gear-links.json's lists, forever-gear-values.json's list block, item-sources.json's facts,
+page-texts.json, the raced runner-ups under deep-runs/) and the pinned simulator's item database. Nothing is measured, raced or picked.
+The lists are Values.lua's: a slot's items come from forever-gear-values.json's list block; a page row that disagrees is reported.
+    python _reference/data/characters/addon_guide.py [--out FILE]     writes characters/addon/forever-gear-guide.json and prints the report
+"""
+import argparse
+import collections
+import json
+import os
+import pathlib
+import re
+import subprocess
+import sys
+
+DATA = pathlib.Path(__file__).resolve().parents[1]
+ROOT = DATA.parents[1]
+OUT = DATA / "characters" / "addon" / "forever-gear-guide.json"
+sys.path[:0] = [str(DATA), str(DATA / "raidsim")]
+
+
+def git(*a):
+    return subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+
+
+def head(path):
+    rel = pathlib.Path(path).resolve().relative_to(ROOT).as_posix()
+    return json.loads(git("show", f"HEAD:{rel}"))
+
+
+import gear_tables as GT  # noqa: E402
+
+LINKS = head(DATA / "raidsim" / "gear-links.json")
+GT.data = lambda: LINKS   # the committed lists
+VALUES = head(DATA / "characters" / "addon" / "forever-gear-values.json")
+V1 = VALUES["lists"]
+SRC = head(DATA / "raidsim" / "item-sources.json")["items"]
+PAGES = head(DATA / "raidsim" / "page-texts.json")["pages"]
+DB = GT._items()
+_DBFULL = json.load(open(os.path.expanduser("~/.wow-forever-tools/wowsims-forever/assets/database/db.json"), encoding="utf-8"))
+ZONE_NAME = {z["id"]: z["name"] for z in _DBFULL["zones"]}
+NPC_ZONE = {n["id"]: n.get("zoneId") for n in _DBFULL["npcs"]}
+NPC_NAME = {n["id"]: n.get("name") for n in _DBFULL["npcs"]}
+FACTION = {f["id"]: f["name"] for f in _DBFULL.get("factions") or [] if "id" in f}
+ENCH = {}
+ENCH_ALL = collections.defaultdict(list)   # one effect id serves several slots (Minor Agility: a cloak, a bracer and a boot enchant)
+for _e in _DBFULL["enchants"]:
+    ENCH.setdefault(_e.get("effectId"), _e.get("name"))
+    ENCH_ALL[_e.get("effectId")].append(_e)
+SLOT_TYPE = {"head": 1, "neck": 2, "shoulders": 3, "back": 4, "chest": 5, "wrist": 6, "hands": 7, "waist": 8, "legs": 9, "feet": 10,
+             "finger1": 11, "finger2": 11, "trinket1": 12, "trinket2": 12, "main_hand": 13, "off_hand": 13, "ranged": 14}
+
+
+def ench_name(eid, slot, iid):
+    """The enchant's name for this slot and item (the agreed rule: matched by slot plus id): the database row of the slot's item type;
+    for a weapon slot the row whose enchant type fits the item (two-hand 1, shield 2, held in the off hand 5, else 0)."""
+    rows = ENCH_ALL.get(eid) or []
+    t = SLOT_TYPE[slot]
+    cand = [e for e in rows if e.get("type") == t] or rows
+    if t == 13 and len(cand) > 1:
+        it = DB.get(iid) or {}
+        want = 1 if it.get("handType") == 4 else 2 if it.get("weaponType") == 7 else 5 if it.get("weaponType") == 5 else 0
+        cand = [e for e in cand if (e.get("enchantType") or 0) == want] or cand
+    return cand[0].get("name") if cand else None
+# a name the database gives two zone ids (Zul'Farrak 978 / 1176, The Shaper's Terrace 16667 / 16985): the one its creatures stand in
+_npcs_in = collections.Counter(NPC_ZONE.values())
+ZONE_ID = {}
+for _z in sorted(_DBFULL["zones"], key=lambda z: (_npcs_in.get(z["id"], 0), "expansion" in z, -z["id"])):
+    ZONE_ID[_z["name"]] = _z["id"]
+# the 5-player dungeons, raids and battlegrounds by the names the database and the facts use (the database marks terrain, not instances)
+INSTANCES = {"Stratholme", "Scholomance", "Blackrock Spire", "Blackrock Depths", "Dire Maul", "Blackmaw Hold", "The Shaper's Terrace",
+             "Alcaz Prison", "Lower Blackrock Spire", "Upper Blackrock Spire", "Zul'Farrak", "Maraudon", "Sunken Temple",
+             "The Temple of Atal'Hakkar", "Uldaman", "Scarlet Monastery", "Razorfen Downs", "Razorfen Kraul", "Gnomeregan",
+             "Shadowfang Keep", "The Stockade", "Wailing Caverns", "Blackfathom Deeps", "The Deadmines", "Ragefire Chasm",
+             "Onyxia's Lair", "Molten Core", "Blackwing Lair", "Zul'Gurub", "Ruins of Ahn'Qiraj", "Temple of Ahn'Qiraj", "Ahn'Qiraj",
+             "Naxxramas", "The Barrow Deeps", "Hyjal Summit", "Alterac Valley", "Arathi Basin", "Warsong Gulch", "The Black Morass",
+             "Old Hillsbrad Foothills", "Utgarde Keep", "Utgarde Pinnacle", "Vault of Chains", "Blackmaw Den", "Manor Mistmantle",
+             "Vor'danar Prison", "The Hall of Thanes"}
+# Classic's instance map ids (the cmangos dump's dungeon_quests.csv) as the database's zone ids
+MAP_ZONE = {36: 1581, 33: 209, 34: 717, 43: 718, 47: 491, 48: 719, 70: 1337, 90: 721, 109: 1477, 129: 722, 189: 796, 209: 1176,
+            229: 1583, 230: 1584, 249: 2159, 289: 2057, 329: 2017, 349: 2100, 389: 2437, 409: 2717, 429: 2557, 469: 2677, 509: 3429,
+            531: 16076, 533: 3456, 309: 1977}
+CURRENCY = {3469: "Tarnished Undermine Real", 1792: "Honor", 515: "Darkmoon Prize Ticket"}   # todo.py names 3469; the others are the client's
+REP = {4: "Neutral", 5: "Friendly", 6: "Honored", 7: "Revered", 8: "Exalted"}
+PROF = {1: "Alchemy", 2: "Blacksmithing", 3: "Enchanting", 4: "Engineering", 5: "Herbalism", 6: "Inscription", 7: "Jewelcrafting",
+        8: "Leatherworking", 9: "Mining", 10: "Skinning", 11: "Tailoring"}
+LIST = {"dungeon": "easy_prebis", "prebis": "true_prebis", "bis": "true_bis"}
+SLOT_NAMES = {0: "head", 1: "neck", 2: "shoulders", 3: "back", 4: "chest", 5: "wrist", 6: "hands", 7: "waist", 8: "legs", 9: "feet",
+              10: "finger1", 11: "finger2", 12: "trinket1", 13: "trinket2", 14: "main_hand", 15: "off_hand", 16: "ranged"}
+DROP_FACTS = ("dungeon_drop", "dungeon_drop_easy", "world_drop", "molten_core", "onyxia", "later_raid", "not_placed")
+# the list kind (a row's first kind, the page's choice) -> the source kinds that lead
+LEAD = {"dungeon_drop_easy": ("drop", "world_boss"), "dungeon_drop": ("drop", "world_boss"), "world_drop": ("drop", "world_boss"),
+        "onyxia": ("drop", "world_boss"), "molten_core": ("drop", "world_boss"), "later_raid": ("drop", "world_boss"),
+        "new_raid": ("drop", "world_boss"), "no_live_source": ("drop", "world_boss"),
+        "quest": ("quest",), "quest_ubrs": ("quest",), "quest_traded": ("quest",), "tier05": ("chain",), "craft": ("craft",),
+        "rep_to_honored": ("reputation", "vendor"), "rep_above_honored": ("reputation", "quest", "vendor"),
+        "rep_unattainable": ("reputation", "vendor"), "battleground_easy": ("reputation", "vendor"), "battleground": ("reputation", "vendor"),
+        "pvp": ("vendor",), "pvp_honor": ("vendor",), "vendor": ("vendor",), "vendor_unread": ("vendor",), "dungeon_currency": ("vendor",),
+        "auction": ("auction",)}
+REPORT = {"done_in_gap": {}, "no_source": collections.defaultdict(set), "row_vs_values": [], "container": set(), "second_dropped": [],
+          "not_in_db": collections.defaultdict(set)}
+
+
+def place_key(zone_name):
+    z = ZONE_ID.get(zone_name)
+    if z is None:
+        return None
+    return f"{'instance' if zone_name in INSTANCES else 'zone'}:{z}"
+
+
+def side_of(x):
+    return {1: "alliance", 2: "horde"}.get(x)
+
+
+def _csv(name):
+    import csv
+    for d in sorted((DATA / "raw").glob("*cmangos-classic-db*")):
+        f = d / name
+        if f.exists():
+            return list(csv.DictReader(open(f, encoding="utf-8")))
+    return []
+
+
+_DQ = {int(r["quest"]): int(r["map"]) for r in _csv("dungeon_quests.csv")}
+_QZ = {int(r["quest"]): int(r["zone_or_sort"]) for r in _csv("quests.csv") if r.get("zone_or_sort", "").lstrip("-").isdigit()}
+_INAME = {int(r[k]): r.get("name") for r in _csv("item_names.csv") for k in ("item", "entry", "id") if k in r and r[k].isdigit()}
+
+
+def done_in(f):
+    """Where a quest is done: the fact's zone, else Classic's dungeon the quest belongs to (dungeon_quests.csv), else Classic's quest zone
+    (quests.csv, a zone and not a sort); None when no committed record says (reported)."""
+    if f.get("zone"):
+        return f["zone"]
+    q = f.get("quest")
+    if q in _DQ and MAP_ZONE.get(_DQ[q]) in ZONE_NAME:
+        return ZONE_NAME[MAP_ZONE[_DQ[q]]]
+    if _QZ.get(q, 0) > 0 and _QZ[q] in ZONE_NAME:
+        return ZONE_NAME[_QZ[q]]
+    REPORT["done_in_gap"][q] = f.get("name")
+    return None
+
+
+def item_name(i):
+    return (DB.get(i) or {}).get("name") or (SRC.get(str(i)) or {}).get("name") or _INAME.get(i)
+
+
+def plural(name, n):
+    """A currency's name for n of it: the client's names are singular (Tarnished Undermine Real); an item name stays as it is."""
+    return name + "s" if n != 1 and name in CURRENCY.values() and name != "Honor" else name
+
+
+def cost_of(c):
+    """One vendor price, [copper, [[currency, n]], [[item, n]]] in the facts: the per-item amounts."""
+    parts = []
+    for cid, n in (c[1] if len(c) > 1 else []) or []:
+        parts.append({"kind": "currency", "id": cid, "currency": CURRENCY.get(cid), "amount": n})
+    for iid, n in (c[2] if len(c) > 2 else []) or []:
+        part = {"kind": "item", "id": iid, "currency": item_name(iid), "amount": n}
+        # an item traded in (Channeler's Ring for a Blessed Band of Light): that item's own currency price, when one vendor sells it
+        own = [cc for f in (SRC.get(str(iid)) or {}).get("facts") or [] if f.get("kind") == "vendor" for cc in f.get("cost") or []
+               if len(cc) > 1 and cc[1]]
+        if len(own) == 1 and len(own[0][1]) == 1 and own[0][1][0][0] in CURRENCY:
+            cid, m = own[0][1][0]
+            part["item_cost"] = {"kind": "currency", "id": cid, "currency": CURRENCY[cid], "amount": m}
+        parts.append(part)
+    if c and c[0]:
+        parts.append({"kind": "copper", "currency": "copper", "amount": c[0]})
+    if not parts:
+        return None
+    out = {k: v for k, v in parts[0].items() if v is not None}
+    if len(parts) > 1:
+        out["parts"] = [{k: v for k, v in p.items() if v is not None} for p in parts]
+    return out
+
+
+def sources(iid, row):
+    """Ordered sources: the kind the page leads with first (the row's list kind, then the creature or quest its words name), the rest
+    after it; nothing invented."""
+    rec = SRC.get(str(iid)) or {}
+    facts = rec.get("facts") or []
+    kinds = list(row.get("kinds") or rec.get("kinds") or [])
+    dbi = DB.get(iid) or {}
+    first = GT.source_words(row) if row.get("kinds") else "-"
+    if first.startswith(("auction house", "world drop: the auction")):   # the user: no auction prices in the window
+        first = "auction house" if first.startswith("auction") else "world drop: the auction house"
+    # a one-faction item's words name its own side's faction and quartermaster (the page's faction tables do the same)
+    own = side_of(dbi.get("factionRestriction")) or next((side_of(x["rep"].get("factionId")) for x in dbi.get("sources") or []
+                                                          if "rep" in x and side_of(x["rep"].get("factionId"))), None)
+    if own and first != "-":
+        first = GT.side_words(first, own)
+    out = []
+    for f in sorted((f for f in GT._facts(rec)), key=lambda x: -(x.get("chance") or 0)):
+        if not f.get("name"):
+            continue
+        f = {**f, "zones": [x for x in f.get("zones") or [] if x]}   # a fact may list an unnamed zone (None)
+        z = (f.get("zones") or [None])[0]
+        wb = f.get("npc") in GT.SUMMONED or (f.get("kind") == "world_drop" and f.get("classification") == 3)
+        basis = ("Classic's counts" if wb else
+                 "Forever's live counts (Wowhead Forever)" if "Forever's own" in str(f.get("counts", "")) or f.get("outof") else
+                 "Classic's table")
+        s = {"kind": "world_boss" if wb else "drop", "key": place_key(z) or f"zone:{NPC_ZONE.get(f.get('npc'))}", "group": z,
+             "text": GT._creature_words(f) if f.get("chance") else f"{f['name']}, {z}", "npc_id": f.get("npc"), "npc_name": f["name"]}
+        if f.get("chance") is not None:
+            s["chance"] = round(f["chance"], 4)
+            s["chance_basis"] = basis
+        out.append(s)
+    for f in facts:
+        k = f.get("kind")
+        if k in ("quest", "rep_above_honored") and f.get("quest"):
+            z = done_in(f)
+            s = {"kind": "quest", "key": (place_key(z) if z else None) or "quest", "group": z or "Quests", "text": f"quest: {f['name']}",
+                 "quest_id": f.get("quest"), "quest_name": f.get("name"), "done_in": z}
+            if side_of(f.get("side")):
+                s["side"] = side_of(f["side"])
+            out.append(s)
+        elif k == "vendor":
+            z = (f.get("zones") or [None])[0]
+            s = {"kind": "vendor", "key": f"vendor:{f.get('npc')}", "group": f.get("name"), "text": f"sold by {f.get('name')}",
+                 "npc_id": f.get("npc"), "npc_name": f.get("name"), "zone": z}
+            costs = [c for c in (cost_of(c) for c in f.get("cost") or []) if c]
+            if costs:
+                s["cost"] = costs[0]
+                if len(costs) > 1:
+                    s["cost_options"] = costs
+                cur = costs[0].get("currency") if costs[0]["kind"] != "copper" else None
+                if cur:
+                    s["group"] = f"{f.get('name')}: for {plural(cur, 2)}"
+                    s["text"] += f", {costs[0]['amount']} {plural(cur, costs[0]['amount'])}"
+                    ic = costs[0].get("item_cost")
+                    if ic:
+                        s["text"] += f" ({ic['amount']} {plural(ic['currency'], ic['amount'])})"
+            out.append(s)
+        elif k == "battleground_easy":
+            out.append({"kind": "reputation", "key": f"faction:{f.get('faction')}", "group": f.get("faction_name"),
+                        "text": f"{f.get('faction_name')}, {f.get('standing')}", "faction_id": f.get("faction"),
+                        "faction_name": f.get("faction_name"), "standing": f.get("standing")})
+        elif k == "container":
+            REPORT["container"].add(iid)
+            out.append({"kind": "container", "key": f"container:{f.get('item')}", "group": f.get("name"),
+                        "text": f"from {f.get('name')}", "container_id": f.get("item"), "container_name": f.get("name")})
+        elif k == "craft_recipe_not_found":
+            out.append({"kind": "craft", "key": "craft:unknown", "group": "Crafted", "text": f"crafted ({f.get('name')})",
+                        "recipe_spell_id": f.get("spell"), "note": "the recipe's profession is not in the records"})
+        elif k == "auction":
+            out.append({"kind": "auction", "key": "auction", "group": "Auction house", "text": "auction house"})
+    vendors = {s.get("npc_id") for s in out if s["kind"] == "vendor"}
+    quests = {s.get("quest_id") for s in out if s["kind"] == "quest"}
+    for src in dbi.get("sources") or []:
+        if "soldBy" in src and src["soldBy"].get("npcId") not in vendors:
+            v = src["soldBy"]
+            s = {"kind": "vendor", "key": f"vendor:{v.get('npcId')}", "group": v.get("npcName"), "text": f"sold by {v.get('npcName')}",
+                 "npc_id": v.get("npcId"), "npc_name": v.get("npcName"), "zone": ZONE_NAME.get(v.get("zoneId"))}
+            if side_of(v.get("faction")):
+                s["side"] = side_of(v["faction"])
+            out.append(s)
+        elif "quest" in src and src["quest"].get("id") not in quests:
+            q = src["quest"]
+            z = ZONE_NAME.get(q.get("zoneId")) or done_in({"quest": q.get("id"), "name": q.get("name")})
+            s = {"kind": "quest", "key": (place_key(z) if z else None) or "quest", "group": z or "Quests", "text": f"quest: {q.get('name')}",
+                 "quest_id": q.get("id"), "quest_name": q.get("name"), "done_in": z}
+            if side_of(q.get("faction")):
+                s["side"] = side_of(q["faction"])
+            out.append(s)
+        elif "drop" in src and not any(s["kind"] in ("drop", "world_boss") for s in out):
+            dr = src["drop"]
+            z = ZONE_NAME.get(dr.get("zoneId")) or ZONE_NAME.get(NPC_ZONE.get(dr.get("npcId")))
+            nm = NPC_NAME.get(dr.get("npcId"))
+            out.append({"kind": "drop", "key": (place_key(z) if z else None) or "world_drop", "group": z,
+                        "text": ", ".join(x for x in (nm, z) if x), "npc_id": dr.get("npcId"), "npc_name": nm,
+                        "chance_basis": "none: no drop facts yet"})
+        elif "crafted" in src:
+            c = src["crafted"]
+            p = PROF.get(c.get("profession"), str(c.get("profession")))
+            out = [s for s in out if not (s["kind"] == "craft" and s.get("recipe_spell_id") == c.get("spellId"))]
+            out.append({"kind": "craft", "key": f"craft:{p.lower()}", "group": f"Crafted: {p}", "text": f"crafted, {p}",
+                        "profession": p, "recipe_spell_id": c.get("spellId"), "binds": "on pickup" if dbi.get("requiredProfession") else None})
+        elif "rep" in src:
+            r = src["rep"]
+            out.append({"kind": "reputation", "key": f"faction:{r.get('repFactionId')}", "group": FACTION.get(r.get("repFactionId")),
+                        "text": f"{FACTION.get(r.get('repFactionId'))}, {REP.get(r.get('repLevel'), r.get('repLevel'))}",
+                        "faction_id": r.get("repFactionId"), "faction_name": FACTION.get(r.get("repFactionId")),
+                        "standing": REP.get(r.get("repLevel"), r.get("repLevel")), "side": side_of(r.get("factionId"))})
+    if "tier05" in kinds:
+        out.insert(0, {"kind": "chain", "key": "chain:tier-0.5", "group": "Tier 0.5 chain", "text": first})
+    if ("auction" in kinds or first.startswith(("auction house", "world drop: the auction"))) and not any(s["kind"] == "auction" for s in out):
+        out.append({"kind": "auction", "key": "auction", "group": "Auction house", "text": "auction house (a world drop)"})
+    # the one to go for first: the page's kind, then a source its words name (the creature, the quest, the vendor), then by order above
+    lead = LEAD.get(kinds[0], ()) if kinds else ()
+    if first.startswith(("auction house", "world drop: the auction")):
+        lead = ("auction",)
+
+    def rank(s):
+        named = any(s.get(k) and str(s[k]) in first for k in ("npc_name", "quest_name", "faction_name", "container_name"))
+        return (0 if s["kind"] in lead else 1, 0 if named else 1)
+    out.sort(key=rank)
+    # (the Delegator, 2026-12-10, from the Addons reader: it prints the words only) a quest's place and a vendor's per-item price go
+    # into the words: text, and the first source's page_text
+    for s in out:
+        if s["kind"] == "quest" and s.get("done_in") and s["done_in"] not in s["text"]:
+            s["text"] += f", {s['done_in']}"
+    if out:
+        s0 = out[0]
+        pt = first if first != "-" else s0["text"]
+        c = s0.get("cost") or {}
+        if s0["kind"] == "vendor" and c.get("kind") == "item" and c.get("currency") and c["currency"] not in pt:
+            ic = c.get("item_cost")
+            words = f"{c['amount']} {c['currency']}" + (f" ({ic['amount']} {plural(ic['currency'], ic['amount'])})" if ic else "")
+            many = plural(ic["currency"], 2) if ic else None
+            pt = pt.replace(f"for {many}", f"for {words}", 1) if many and f"for {many}" in pt else f"{pt}, {words}"
+        elif s0["kind"] == "vendor" and c.get("kind") == "currency" and c.get("currency") and str(c["amount"]) not in pt:
+            many = plural(c["currency"], 2)
+            pt = (pt.replace(many, f"{c['amount']} {plural(c['currency'], c['amount'])}", 1) if many in pt else
+                  f"{pt}, {c['amount']} {plural(c['currency'], c['amount'])}")
+        if s0["kind"] == "quest" and s0.get("done_in") and s0["done_in"] not in pt:
+            pt += f", {s0['done_in']}"
+        s0["page_text"] = pt
+    return [{k: v for k, v in s.items() if v is not None} for s in out]
+
+
+ITEMS, ENCHANTS = {}, {}
+
+
+def item_rec(iid, row=None, where=None):
+    if iid in ITEMS:
+        return
+    rec = SRC.get(str(iid)) or {}
+    row = row or {"id": iid, "kinds": rec.get("kinds") or [], "source": ""}
+    dbi = DB.get(iid) or {}
+    m = row.get("marks") or {}
+    needs = {}
+    if m.get("profession") or dbi.get("requiredProfession"):
+        needs["profession"] = m.get("profession") or PROF.get(dbi.get("requiredProfession"))
+    for s in dbi.get("sources") or []:
+        if "rep" in s:
+            needs["reputation"] = {"faction_id": s["rep"]["repFactionId"], "name": FACTION.get(s["rep"]["repFactionId"]),
+                                   "standing": REP.get(s["rep"]["repLevel"])}
+    if side_of(dbi.get("factionRestriction")):
+        needs["side"] = side_of(dbi["factionRestriction"])
+    r = {"name": item_name(iid) or row.get("name"), "quality": dbi.get("quality"),
+         "pvp": bool(m.get("pvp")) or any("pvp" in s for s in dbi.get("sources") or []), "sources": sources(iid, row)}
+    if iid not in DB and where:
+        REPORT["not_in_db"][iid].add(where)
+    if not isinstance(r["quality"], int):
+        REPORT.setdefault("no_quality", set()).add(iid)
+        r["quality"] = None
+    if needs:
+        r["needs"] = needs
+    h = row.get("hard") or {}
+    if "from 2026-12-09" in h.get("why", ""):
+        r["opens"] = "2026-12-09"
+    ITEMS[iid] = r
+    if not r["sources"] and where:
+        REPORT["no_source"][iid].add(where)
+
+
+def alt_id(alt):
+    if not alt:
+        return None
+    name, url, less = alt
+    if url:
+        return [int(url.rsplit("=", 1)[1])], less
+    ids = [next((int(i) for i, r in SRC.items() if r.get("name") == n), None) for n in name.split(" + ")]
+    return ids, less
+
+
+def by_name(name, url=None):
+    if url and "item=" in url:
+        return int(re.search(r"item=(\d+)", url).group(1))
+    hits = [i for i, x in DB.items() if x.get("name") == name]
+    return hits[0] if len(hits) == 1 else next((int(i) for i, r in SRC.items() if r.get("name") == name), None)
+
+
+def slot_records(cls, spec, key, rows, v1slots, where, twins=()):
+    out = {}
+    ctx = (cls, spec, key, frozenset(r["id"] for r in rows) | frozenset(twins))
+    for row in rows:
+        i = row["index"]
+        pairs = v1slots.get(str(i))
+        if pairs is None:
+            pairs = [[row["id"], (row.get("enchant") or {}).get("effect")]]
+        elif row["id"] not in [p[0] for p in pairs]:
+            REPORT["row_vs_values"].append(f"{where} {SLOT_NAMES[i]}: the page row holds {row['id']} ({row.get('name')}), "
+                                           f"forever-gear-values.json {[p[0] for p in pairs]}")
+        items = list(dict.fromkeys(p[0] for p in pairs))
+        shown = (row.get("enchant") or {}).get("effect")
+        sl = SLOT_NAMES[i]
+        if shown is None and any(p[1] is None for p in pairs):
+            # the page shows no enchant and "no enchant" ties the best: the other ties are enchants worth nothing here (a cloak
+            # enchant for a mage); kept aside, not shown as choices
+            rec = {"items": items, "enchants": []}
+            zero = list(dict.fromkeys(p[1] for p in pairs if p[1] is not None))
+            if zero:
+                rec["enchants_worth_nothing"] = zero
+        else:
+            enchs = ([shown] if shown else []) + [p[1] for p in pairs if p[1] is not None and p[1] != shown]
+            rec = {"items": items, "enchants": list(dict.fromkeys(enchs))}
+            if any(p[1] is None for p in pairs) and enchs:
+                rec["enchant_optional"] = True
+        rec["enchant_names"] = [ench_name(e, sl, items[0]) for e in rec["enchants"]]
+        for iid in items:
+            item_rec(iid, row if iid == row["id"] else None, where)
+        for e, en in zip(rec["enchants"], rec["enchant_names"]):
+            ee = row.get("enchant") or {}
+            if ee.get("effect") == e and ee.get("name"):
+                en = ee["name"]
+                rec["enchant_names"][rec["enchants"].index(e)] = en
+            x = ENCHANTS.setdefault(e, {"name": en})
+            x.setdefault("slots", {})[sl] = en
+            if ee.get("effect") == e and ee.get("needs"):
+                x["needs"] = ee["needs"]
+        h = row.get("hard")
+        ahb = bool(h and "auction house" in h.get("why", ""))
+        ra = alt_id(GT.raced_alt(ctx, row, non_ah=ahb))
+        if ra and all(ra[0]) and not all(x in DB for x in ra[0]):
+            # a raced runner-up the pinned database no longer lists (re-pin of 2026-12-10): not offered in the window, kept aside
+            rec["second_dropped"] = {"items": ra[0], "gap_pct": max(0.0, round(100 * ra[1], 2)),
+                                     "why": f"not in the pinned item database ({str(LINKS.get('commit'))[:9]})"}
+            REPORT["second_dropped"].append(f"{where} {sl}: {ra[0]}")
+            ra = None
+        if ra and all(ra[0]):
+            rec["second"] = {"items": ra[0], "gap_pct": max(0.0, round(100 * ra[1], 2))}
+            if h:
+                rec["second"]["why"] = "without " + h["why"][6:] if h["why"].startswith("needs ") else h["why"]
+            for x in ra[0]:
+                item_rec(x, where=where)
+        else:
+            rec["second_none"] = "not raced"
+            if h and h.get("fallback"):
+                fid = by_name(h["fallback"], h.get("fallback_url"))
+                rec["fallback"] = {"items": [fid] if fid else [], "name": h["fallback"], "why": h["why"]}
+                if fid:
+                    item_rec(fid, where=where)
+        if GT._ah_buy(row.get("id")):
+            r2 = alt_id(GT.raced_alt(ctx, row, non_ah=True))
+            if r2 and all(r2[0]) and not all(x in DB for x in r2[0]):
+                REPORT["second_dropped"].append(f"{where} {sl} (no auction): {r2[0]}")
+                r2 = None
+            if r2 and all(r2[0]):
+                rec["second_no_auction"] = {"items": r2[0], "gap_pct": max(0.0, round(100 * r2[1], 2))}
+                for x in r2[0]:
+                    item_rec(x, where=where)
+        out[SLOT_NAMES[i]] = rec
+    return out
+
+
+def notes(x):
+    return [ln.strip("*") for ln in GT.list_facts(x)]
+
+
+def split_name(name):
+    """forever-gear-values.json's spec name -> (spec, role): "Protection (tank)", "Holy (heal)"."""
+    m = re.match(r"^(.*) \((tank|heal)\)$", name)
+    return (m.group(1), m.group(2)) if m else (name, None)
+
+
+def lists_for(cls, name):
+    spec, role = split_name(name)
+    s = GT.spec(cls, spec, role) or {}
+    L = s.get("lists") or {}
+    e = V1[cls][name]
+    out = {"entry": e.get("entry"), "build": e.get("build")}
+    for t, key in LIST.items():
+        if t not in L:
+            continue
+        where = f"{cls}|{name}|{key}"
+        v1base = e.get(key) or {}
+        twins = {fa.get(k) for fa in L[t].get("faction_alternatives") or [] for k in ("item", "alternative")} - {None}
+        base = slot_records(cls, spec, t, L[t]["rows"], v1base, where, twins)
+        blk = {"slots": base, "notes": notes(L[t])}
+        for side in ("alliance", "horde"):
+            k = f"{t}-{side}"
+            if k in L and (e.get("sides") or {}).get(side, {}).get(key):
+                full = slot_records(cls, spec, k, L[k]["rows"], {**v1base, **e["sides"][side][key]}, f"{where}|{side}", twins)
+                diff = {sl: r for sl, r in full.items() if r["items"] != base.get(sl, {}).get("items")}
+                if diff:
+                    blk.setdefault("sides", {})[side] = diff
+        pvp_rows = [r for k in [t, f"{t}-alliance", f"{t}-horde"] if k in L for r in L[k]["rows"] if (r.get("marks") or {}).get("pvp")]
+        if not pvp_rows:
+            blk["nopvp_status"] = "same"
+        elif t != "dungeon" and f"{t}-nopvp" in L and (e.get("nopvp") or {}).get(key):
+            full = slot_records(cls, spec, f"{t}-nopvp", L[f"{t}-nopvp"]["rows"], {**v1base, **e["nopvp"][key]}, f"{where}|nopvp")
+            blk["nopvp_status"] = "block"
+            blk["nopvp"] = {sl: r for sl, r in full.items() if r["items"] != base.get(sl, {}).get("items")}
+        elif t == "dungeon" and role is None:
+            # the page's own committed line (page-texts.json "waist", stage E of 2026-12-04, from deep-runs/easy-waist-1130.json)
+            pt = PAGES.get(f"{cls}|{spec}", {}).get("waist") or ""
+            m = re.search(r"or (.+?) without PvP, about ([\d.]+)% less", pt)
+            nid = next((int(i) for i, r in SRC.items() if m and r.get("name") == m.group(1)), None) if m else None
+            if nid:
+                blk["nopvp_status"] = "per_slot"
+                blk["nopvp_slots"] = {"waist": {"items": [nid], "gap_pct": float(m.group(2)), "text": pt}}
+                item_rec(nid, where=where)
+            else:
+                blk["nopvp_status"] = "not_made"
+        else:
+            blk["nopvp_status"] = "not_made"
+        out[key] = blk
+    return out
+
+
+def resolve(lst, side, nopvp):
+    """The reader's rule: base, then the side's slots, then (with the no-PvP box) the list's nopvp answer by its status."""
+    slots = {k: v["items"][0] for k, v in lst["slots"].items()}
+    for k, v in (lst.get("sides") or {}).get(side, {}).items():
+        slots[k] = v["items"][0]
+    if nopvp:
+        st = lst.get("nopvp_status", "not_made")
+        if st == "block":
+            for k, v in lst["nopvp"].items():
+                slots[k] = v["items"][0]
+        elif st == "per_slot":
+            for k, v in lst["nopvp_slots"].items():
+                slots[k] = v["items"][0]
+    return slots
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default=str(OUT))
+    a = ap.parse_args()
+    tree, vec = {}, []
+    for cls in V1:
+        for name in V1[cls]:
+            tree.setdefault(cls, {})[name] = lists_for(cls, name)
+    for cls in tree:
+        for name in tree[cls]:
+            for key, lst in tree[cls][name].items():
+                if not isinstance(lst, dict):
+                    continue
+                for side in ("alliance", "horde"):
+                    for nopvp in (False, True):
+                        vec.append({"class": cls, "spec": name, "list": key, "faction": side, "nopvp": nopvp,
+                                    "status": lst.get("nopvp_status"), "expect": resolve(lst, side, nopvp)})
+    commit = git("rev-parse", "--short=8", "HEAD").strip()
+    out = {"version": 2, "sample": False, "made": __import__("datetime").date.today().isoformat(), "commit": commit,
+           "pin": LINKS.get("commit"), "values_made": VALUES.get("made"),
+           "note": ("GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made "
+                    f"from committed records at {commit}: the lists of forever-gear-values.json (Values.lua's), the pages' rows "
+                    "(gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources "
+                    "lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: "
+                    "instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, "
+                    "container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper)."),
+           "items": {str(k): v for k, v in sorted(ITEMS.items())},
+           "enchants": {str(k): v for k, v in sorted(ENCHANTS.items(), key=lambda x: x[0] or 0)},
+           "lists": tree, "vectors": vec}
+    pathlib.Path(a.out).write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    # the report
+    kinds = collections.Counter(s["kind"] for r in ITEMS.values() for s in r["sources"][:1])
+    allk = collections.Counter(s["kind"] for r in ITEMS.values() for s in r["sources"])
+    print(a.out, f"{len(ITEMS)} items, {len(ENCHANTS)} enchants, {sum(len(v) for v in tree.values())} specs, {len(vec)} vectors")
+    print("first source kind per item:", dict(kinds.most_common()), "| no source:", sum(1 for r in ITEMS.values() if not r["sources"]))
+    print("every source kind:", dict(allk.most_common()))
+    st = collections.Counter(); nm = []
+    nr = collections.Counter()
+    for cls in tree:
+        for name in tree[cls]:
+            for key, lst in tree[cls][name].items():
+                if isinstance(lst, dict):
+                    st[lst["nopvp_status"]] += 1
+                    if lst["nopvp_status"] == "not_made":
+                        nm.append(f"{cls}|{name}|{key}")
+                    for blk in [lst["slots"], *(lst.get("sides") or {}).values(), lst.get("nopvp") or {}]:
+                        for r in blk.values():
+                            nr["not raced" if r.get("second_none") else "raced"] += 1
+    print("nopvp status:", dict(st)); print("not_made:", nm)
+    print("second choices:", dict(nr))
+    print("no source:"); [print(" ", i, ITEMS[i]["name"], sorted(w)) for i, w in sorted(REPORT["no_source"].items())]
+    print("container sources:", sorted(REPORT["container"]))
+    print("items with no quality in the database:", sorted(REPORT.get("no_quality", ())))
+    print("items not in the pinned database:", {i: sorted(w) for i, w in REPORT["not_in_db"].items()})
+    print("raced runner-ups not offered (not in the pinned database):"); [print(" ", x) for x in REPORT["second_dropped"]]
+    names = {(c, n) for c in tree for n in tree[c]}
+    print("spec names equal the values file's list block:", names == {(c, n) for c in V1 for n in V1[c]}, len(names))
+    print("quests with no done_in:", REPORT["done_in_gap"])
+    print("page rows against forever-gear-values.json:", len(REPORT["row_vs_values"])); [print(" ", x) for x in REPORT["row_vs_values"]]
+
+
+if __name__ == "__main__":
+    main()
