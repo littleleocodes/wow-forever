@@ -2,10 +2,10 @@
  "version": 2,
  "sample": false,
  "made": "2026-12-10",
- "commit": "d69838d6",
+ "commit": "ed717232",
  "pin": "14ebe87351",
  "values_made": "2026-12-10 15:40",
- "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at d69838d6: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
+ "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at ed717232: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
  "items": {
   "647": {
    "name": "Destiny",
@@ -2717,7 +2717,7 @@
      "quest_name": "Warlord's Command",
      "done_in": "Blackrock Spire",
      "side": "horde",
-     "page_text": "quest: Maxwell's Mission (Alliance) or quest: Warlord's Command (Horde), Blackrock Spire"
+     "page_text": "quest: Maxwell's Mission (Alliance) or Warlord's Command (Horde), Blackrock Spire"
     },
     {
      "kind": "quest",
@@ -2745,7 +2745,7 @@
      "quest_name": "Warlord's Command",
      "done_in": "Blackrock Spire",
      "side": "horde",
-     "page_text": "quest: Maxwell's Mission (Alliance) or quest: Warlord's Command (Horde), Blackrock Spire"
+     "page_text": "quest: Maxwell's Mission (Alliance) or Warlord's Command (Horde), Blackrock Spire"
     },
     {
      "kind": "quest",
@@ -2819,7 +2819,7 @@
      "quest_name": "For The Horde!",
      "done_in": "Blackrock Spire",
      "side": "horde",
-     "page_text": "quest: General Drakkisath's Demise (Alliance) or quest: For The Horde! (Horde), Blackrock Spire"
+     "page_text": "quest: General Drakkisath's Demise (Alliance) or For The Horde! (Horde), Blackrock Spire"
     },
     {
      "kind": "quest",
@@ -2847,7 +2847,7 @@
      "quest_name": "For The Horde!",
      "done_in": "Blackrock Spire",
      "side": "horde",
-     "page_text": "quest: General Drakkisath's Demise (Alliance) or quest: For The Horde! (Horde), Blackrock Spire"
+     "page_text": "quest: General Drakkisath's Demise (Alliance) or For The Horde! (Horde), Blackrock Spire"
     },
     {
      "kind": "quest",
@@ -2893,7 +2893,7 @@
      "quest_name": "For The Horde!",
      "done_in": "Blackrock Spire",
      "side": "horde",
-     "page_text": "quest: General Drakkisath's Demise (Alliance) or quest: For The Horde! (Horde), Blackrock Spire"
+     "page_text": "quest: General Drakkisath's Demise (Alliance) or For The Horde! (Horde), Blackrock Spire"
     },
     {
      "kind": "quest",
@@ -4764,7 +4764,7 @@
      "quest_name": "For All To See",
      "done_in": "Orgrimmar",
      "side": "horde",
-     "page_text": "Onyxia's Lair, quest: Celebrating Good Times (Alliance) or quest: For All To See (Horde), Orgrimmar"
+     "page_text": "Onyxia's Lair, quest: Celebrating Good Times (Alliance) or For All To See (Horde), Orgrimmar"
     },
     {
      "kind": "quest",
@@ -4793,7 +4793,7 @@
      "quest_name": "For All To See",
      "done_in": "Orgrimmar",
      "side": "horde",
-     "page_text": "Onyxia's Lair, quest: Celebrating Good Times (Alliance) or quest: For All To See (Horde), Orgrimmar"
+     "page_text": "Onyxia's Lair, quest: Celebrating Good Times (Alliance) or For All To See (Horde), Orgrimmar"
     },
     {
      "kind": "quest",
@@ -6152,7 +6152,7 @@
      "quest_id": 7181,
      "quest_name": "The Legend of Korrak",
      "done_in": "Alterac Valley",
-     "page_text": "quest: Korrak the Bloodrager (Alliance) or quest: The Legend of Korrak (Horde), Alterac Valley"
+     "page_text": "quest: Korrak the Bloodrager (Alliance) or The Legend of Korrak (Horde), Alterac Valley"
     },
     {
      "kind": "quest",
@@ -6198,7 +6198,7 @@
      "quest_id": 7181,
      "quest_name": "The Legend of Korrak",
      "done_in": "Alterac Valley",
-     "page_text": "quest: Korrak the Bloodrager (Alliance) or quest: The Legend of Korrak (Horde), Alterac Valley"
+     "page_text": "quest: Korrak the Bloodrager (Alliance) or The Legend of Korrak (Horde), Alterac Valley"
     },
     {
      "kind": "quest",
@@ -6379,7 +6379,7 @@
       "currency": "copper",
       "amount": 500000
      },
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde), 50g"
+     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 50g"
     },
     {
      "kind": "vendor",
@@ -6443,7 +6443,7 @@
       "currency": "copper",
       "amount": 500000
      },
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde), 50g"
+     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 50g"
     },
     {
      "kind": "vendor",
@@ -6507,7 +6507,7 @@
       "currency": "copper",
       "amount": 795297
      },
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde), 79g 52s 97c"
+     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 79g 52s 97c"
     },
     {
      "kind": "vendor",
@@ -6571,7 +6571,7 @@
       "currency": "copper",
       "amount": 1564900
      },
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde), 156g 49s"
+     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 156g 49s"
     },
     {
      "kind": "vendor",
@@ -6635,7 +6635,7 @@
       "currency": "copper",
       "amount": 755555
      },
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde), 75g 55s 55c"
+     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 75g 55s 55c"
     },
     {
      "kind": "vendor",
@@ -6841,7 +6841,7 @@
       "currency": "copper",
       "amount": 88497
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde), 8g 84s 97c"
+     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or Kelm Hargunth (Horde), 8g 84s 97c"
     },
     {
      "kind": "vendor",
@@ -6877,7 +6877,7 @@
       "currency": "copper",
       "amount": 121103
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde), 12g 11s 3c"
+     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or Kelm Hargunth (Horde), 12g 11s 3c"
     },
     {
      "kind": "vendor",
@@ -6913,7 +6913,7 @@
       "currency": "copper",
       "amount": 100919
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde), 10g 9s 19c"
+     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or Kelm Hargunth (Horde), 10g 9s 19c"
     },
     {
      "kind": "vendor",
@@ -6977,7 +6977,7 @@
       "currency": "copper",
       "amount": 87549
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde), 8g 75s 49c"
+     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or Kelm Hargunth (Horde), 8g 75s 49c"
     },
     {
      "kind": "vendor",
@@ -7753,7 +7753,7 @@
      "quest_id": 8258,
      "quest_name": "The Darkreaver Menace",
      "side": "horde",
-     "page_text": "quest: The Darkreaver Menace (Alliance) or quest: The Darkreaver Menace (Horde)"
+     "page_text": "quest: The Darkreaver Menace (Alliance) or The Darkreaver Menace (Horde)"
     },
     {
      "kind": "quest",
@@ -8399,7 +8399,7 @@
       "currency": "copper",
       "amount": 755555
      },
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde), 75g 55s 55c"
+     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 75g 55s 55c"
     },
     {
      "kind": "vendor",
@@ -8463,7 +8463,7 @@
       "currency": "copper",
       "amount": 40000
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Friendly), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde), 4g"
+     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Friendly), sold by Illiyana Moonblaze (Alliance) or Kelm Hargunth (Horde), 4g"
     },
     {
      "kind": "vendor",
@@ -9821,8 +9821,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -9899,8 +9899,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -9969,8 +9969,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -10039,8 +10039,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -10129,8 +10129,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -10199,8 +10199,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -10277,8 +10277,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -10347,8 +10347,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -10417,8 +10417,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -10495,8 +10495,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -10593,8 +10593,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -10683,8 +10683,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -10753,8 +10753,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -10823,8 +10823,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -11029,8 +11029,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -11119,8 +11119,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -11209,8 +11209,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -11299,8 +11299,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -11389,8 +11389,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -11479,8 +11479,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -11569,8 +11569,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -11711,8 +11711,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -11801,8 +11801,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -11891,8 +11891,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -12065,8 +12065,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -12229,8 +12229,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -12319,8 +12319,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -12409,8 +12409,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -12499,8 +12499,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -12579,8 +12579,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -12669,8 +12669,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -12759,8 +12759,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -12839,8 +12839,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -13021,8 +13021,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -13091,8 +13091,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -13169,8 +13169,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -13259,8 +13259,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -13337,8 +13337,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -13407,8 +13407,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -13477,8 +13477,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -13547,8 +13547,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -13617,8 +13617,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -13687,8 +13687,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -13765,8 +13765,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -13835,8 +13835,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -13905,8 +13905,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -13975,8 +13975,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -14065,8 +14065,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -14171,8 +14171,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -14241,8 +14241,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -14311,8 +14311,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -14389,8 +14389,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -14459,8 +14459,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -14537,8 +14537,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -14627,8 +14627,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -14697,8 +14697,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -14767,8 +14767,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -14837,8 +14837,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -14907,8 +14907,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -14977,8 +14977,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -15047,8 +15047,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -15117,8 +15117,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -15187,8 +15187,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -15355,8 +15355,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -15425,8 +15425,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -15495,8 +15495,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -15573,8 +15573,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -15643,8 +15643,8 @@
      "kind": "chain",
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
-     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
-     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)"
     },
     {
      "kind": "vendor",
@@ -16115,7 +16115,7 @@
      "quest_name": "Deadliest Catch",
      "done_in": "Azshara",
      "side": "alliance",
-     "page_text": "quest: Deadliest Catch (Alliance) or quest: Deadliest Catch (Horde), Azshara"
+     "page_text": "quest: Deadliest Catch (Alliance) or Deadliest Catch (Horde), Azshara"
     },
     {
      "kind": "quest",
@@ -16194,7 +16194,7 @@
      "quest_name": "Lethtendris's Web",
      "done_in": "Dire Maul",
      "side": "alliance",
-     "page_text": "quest: Lethtendris's Web (Alliance) or quest: Lethtendris's Web (Horde), Dire Maul"
+     "page_text": "quest: Lethtendris's Web (Alliance) or Lethtendris's Web (Horde), Dire Maul"
     },
     {
      "kind": "quest",
@@ -17188,10 +17188,10 @@
      "kind": "craft",
      "key": "craft:leatherworking",
      "group": "Crafted: Leatherworking",
-     "text": "crafted, Leatherworking",
+     "text": "crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Leatherworking",
      "recipe_spell_id": 1292931,
-     "page_text": "a raid of 2026-12-09, Leatherworking"
+     "page_text": "crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17237,10 +17237,10 @@
      "kind": "craft",
      "key": "craft:leatherworking",
      "group": "Crafted: Leatherworking",
-     "text": "crafted, Leatherworking",
+     "text": "crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Leatherworking",
      "recipe_spell_id": 1292938,
-     "page_text": "a raid of 2026-12-09, Leatherworking"
+     "page_text": "crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17286,10 +17286,10 @@
      "kind": "craft",
      "key": "craft:tailoring",
      "group": "Crafted: Tailoring",
-     "text": "crafted, Tailoring",
+     "text": "crafted, Tailoring (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Tailoring",
      "recipe_spell_id": 1292943,
-     "page_text": "a raid of 2026-12-09, Tailoring"
+     "page_text": "crafted, Tailoring (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17319,10 +17319,10 @@
      "kind": "craft",
      "key": "craft:blacksmithing",
      "group": "Crafted: Blacksmithing",
-     "text": "crafted, Blacksmithing",
+     "text": "crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Blacksmithing",
      "recipe_spell_id": 1292948,
-     "page_text": "a raid of 2026-12-09, Blacksmithing"
+     "page_text": "crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17336,10 +17336,10 @@
      "kind": "craft",
      "key": "craft:blacksmithing",
      "group": "Crafted: Blacksmithing",
-     "text": "crafted, Blacksmithing",
+     "text": "crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Blacksmithing",
      "recipe_spell_id": 1292952,
-     "page_text": "a raid of 2026-12-09, Blacksmithing"
+     "page_text": "crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17385,10 +17385,10 @@
      "kind": "craft",
      "key": "craft:tailoring",
      "group": "Crafted: Tailoring",
-     "text": "crafted, Tailoring",
+     "text": "crafted, Tailoring (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Tailoring",
      "recipe_spell_id": 1292962,
-     "page_text": "a raid of 2026-12-09, Tailoring"
+     "page_text": "crafted, Tailoring (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17402,10 +17402,10 @@
      "kind": "craft",
      "key": "craft:tailoring",
      "group": "Crafted: Tailoring",
-     "text": "crafted, Tailoring",
+     "text": "crafted, Tailoring (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Tailoring",
      "recipe_spell_id": 1292963,
-     "page_text": "a raid of 2026-12-09, Tailoring"
+     "page_text": "crafted, Tailoring (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17419,10 +17419,10 @@
      "kind": "craft",
      "key": "craft:leatherworking",
      "group": "Crafted: Leatherworking",
-     "text": "crafted, Leatherworking",
+     "text": "crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Leatherworking",
      "recipe_spell_id": 1292965,
-     "page_text": "a raid of 2026-12-09, Leatherworking"
+     "page_text": "crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17484,10 +17484,10 @@
      "kind": "craft",
      "key": "craft:leatherworking",
      "group": "Crafted: Leatherworking",
-     "text": "crafted, Leatherworking",
+     "text": "crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Leatherworking",
      "recipe_spell_id": 1292969,
-     "page_text": "a raid of 2026-12-09, Leatherworking"
+     "page_text": "crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17501,10 +17501,10 @@
      "kind": "craft",
      "key": "craft:leatherworking",
      "group": "Crafted: Leatherworking",
-     "text": "crafted, Leatherworking",
+     "text": "crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Leatherworking",
      "recipe_spell_id": 1292975,
-     "page_text": "a raid of 2026-12-09, Leatherworking"
+     "page_text": "crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17518,10 +17518,10 @@
      "kind": "craft",
      "key": "craft:tailoring",
      "group": "Crafted: Tailoring",
-     "text": "crafted, Tailoring",
+     "text": "crafted, Tailoring (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Tailoring",
      "recipe_spell_id": 1292979,
-     "page_text": "a raid of 2026-12-09, Tailoring"
+     "page_text": "crafted, Tailoring (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17535,10 +17535,10 @@
      "kind": "craft",
      "key": "craft:blacksmithing",
      "group": "Crafted: Blacksmithing",
-     "text": "crafted, Blacksmithing",
+     "text": "crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Blacksmithing",
      "recipe_spell_id": 1292983,
-     "page_text": "a raid of 2026-12-09, Blacksmithing"
+     "page_text": "crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17552,10 +17552,10 @@
      "kind": "craft",
      "key": "craft:blacksmithing",
      "group": "Crafted: Blacksmithing",
-     "text": "crafted, Blacksmithing",
+     "text": "crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Blacksmithing",
      "recipe_spell_id": 1292984,
-     "page_text": "a raid of 2026-12-09, Blacksmithing"
+     "page_text": "crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17807,10 +17807,10 @@
      "kind": "craft",
      "key": "craft:enchanting",
      "group": "Crafted: Enchanting",
-     "text": "crafted, Enchanting",
+     "text": "crafted, Enchanting (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Enchanting",
      "recipe_spell_id": 1306520,
-     "page_text": "a raid of 2026-12-09, Enchanting"
+     "page_text": "crafted, Enchanting (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17888,10 +17888,10 @@
      "kind": "craft",
      "key": "craft:blacksmithing",
      "group": "Crafted: Blacksmithing",
-     "text": "crafted, Blacksmithing",
+     "text": "crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Blacksmithing",
      "recipe_spell_id": 1306533,
-     "page_text": "a raid of 2026-12-09, Blacksmithing"
+     "page_text": "crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17905,10 +17905,10 @@
      "kind": "craft",
      "key": "craft:blacksmithing",
      "group": "Crafted: Blacksmithing",
-     "text": "crafted, Blacksmithing",
+     "text": "crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Blacksmithing",
      "recipe_spell_id": 1306534,
-     "page_text": "a raid of 2026-12-09, Blacksmithing"
+     "page_text": "crafted, Blacksmithing (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"
@@ -17976,10 +17976,10 @@
      "kind": "craft",
      "key": "craft:tailoring",
      "group": "Crafted: Tailoring",
-     "text": "crafted, Tailoring",
+     "text": "crafted, Tailoring (raid materials: Hyjal Summit and The Barrow Deeps)",
      "profession": "Tailoring",
      "recipe_spell_id": 1306543,
-     "page_text": "a raid of 2026-12-09, Tailoring"
+     "page_text": "crafted, Tailoring (raid materials: Hyjal Summit and The Barrow Deeps)"
     }
    ],
    "opens": "2026-12-09"

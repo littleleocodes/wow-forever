@@ -106,7 +106,8 @@ LEAD = {"dungeon_drop_easy": ("drop", "world_boss"), "dungeon_drop": ("drop", "w
         "pvp": ("vendor",), "pvp_honor": ("vendor",), "vendor": ("vendor",), "vendor_unread": ("vendor",), "dungeon_currency": ("vendor",),
         "auction": ("auction",)}
 REPORT = {"done_in_gap": {}, "no_source": collections.defaultdict(set), "row_vs_values": [], "container": set(), "second_dropped": [],
-          "not_in_db": collections.defaultdict(set), "auction_listed": set()}
+          "not_in_db": collections.defaultdict(set), "auction_listed": set(),
+          "raid_craft": set()}
 
 
 def place_key(zone_name):
@@ -134,6 +135,20 @@ _QZ = {int(r["quest"]): int(r["zone_or_sort"]) for r in _csv("quests.csv") if r.
 _INAME = {int(r[k]): r.get("name") for r in _csv("item_names.csv") for k in ("item", "entry", "id") if k in r and r[k].isdigit()}
 
 
+def _raid_mats_words():
+    """The raid materials' words from gear_lists.NEW_RAID_MATS (the record that makes these crafts True BiS items): the raids each
+    material comes from ("raid materials: Hyjal Summit and The Barrow Deeps"); the opening date when the record names no raid."""
+    import ast
+    src = (DATA / "raidsim" / "gear_lists.py").read_text(encoding="utf-8")
+    m = re.search(r"^NEW_RAID_MATS = (\{.*?\})$", src, re.M)
+    mats = ast.literal_eval(m.group(1)) if m else {}
+    raids = sorted({r for v in mats.values() for r in re.findall(r"from (.+?) items", v)})
+    if not raids:
+        return "materials from the raids opened 2026-12-09"
+    return "raid materials: " + " and ".join(raids).replace("and Barrow Deeps", "and The Barrow Deeps")
+
+
+RAID_MATS_WORDS = _raid_mats_words()
 _MARKET = None
 
 
@@ -373,7 +388,23 @@ def sources(iid, row):
         if s0["kind"] == "quest" and s0.get("side") and (own == s0["side"] or qsides == {s0["side"]})                 and "(Alliance)" not in pt and "(Horde)" not in pt:
             pt += f" ({s0['side'].capitalize()})"   # a one-faction quest reward: its side, as the faction tables say it
         s0["page_text"] = pt
+    # (the Delegator's read of ed717232) a craft from the new raids' materials: a player cannot act on "a raid of 2026-12-09"
+    if kinds and kinds[0] == "new_raid":
+        for s in out:
+            if s["kind"] == "craft" and s.get("profession"):
+                words = f"crafted, {s['profession']} ({RAID_MATS_WORDS})"
+                s["text"] = words
+                if "page_text" in s and s["page_text"].startswith(GT.KIND_WORDS["new_raid"]):
+                    s["page_text"] = words
+                    REPORT["raid_craft"].add(iid)
+    for s in out:   # "sold by" and "quest:" said once in an either-faction line
+        for k in ("text", "page_text"):
+            if k in s:
+                s[k] = ONCE.sub(r"\1 \2 (\3) or ", s[k])
     return [{k: v for k, v in s.items() if v is not None} for s in out]
+
+
+ONCE = re.compile(r"(sold by|quest:) ([^()]+?) \((Alliance|Horde)\) or \1 ")
 
 
 ITEMS, ENCHANTS = {}, {}
@@ -631,6 +662,7 @@ def main():
     print("second choices:", dict(nr))
     print("no source:"); [print(" ", i, ITEMS[i]["name"], sorted(w)) for i, w in sorted(REPORT["no_source"].items())]
     print("container sources:", sorted(REPORT["container"]))
+    print("raid-material crafts reworded:", len(REPORT["raid_craft"]), "|", RAID_MATS_WORDS, "|", sorted(ITEMS[i]["name"] for i in REPORT["raid_craft"]))
     print("unsourced items given the auction house (listed on the realm):", sorted(REPORT["auction_listed"]))
     vend = [s for r in ITEMS.values() for s in r["sources"] if s["kind"] == "vendor"]
     print("vendor sources:", len(vend), "| with a copper part in the words:", sum(1 for s in vend for p in (s.get("cost") or {}).get("parts") or [s.get("cost") or {}] if p.get("kind") == "copper"),
