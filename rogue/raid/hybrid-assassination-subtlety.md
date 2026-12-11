@@ -233,13 +233,13 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 #### True BiS
 
-*everything obtainable: True Pre-BiS plus raid content open when these lists were made (only the summoned Abyssal lords of Silithus; the raids, The Barrow Deeps, Hyjal Summit and Onyxia's Lair, opened on 2026-12-09, after the lists); the set differs from True Pre-BiS only where a raid-class item wins.* Average item level 61.5.
+*True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 61.5.
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
 **Alliance**
 
-This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Theramore Pauldrons), Chest (Dawn Armor), Ranged/relic (Riphook): the raid items (Neck, Legs) break True Pre-BiS's Darkmantle Armor (6pc), so the set is chosen again around them.
+This set differs from True Pre-BiS outside the raid slots, in Shoulders (Theramore Pauldrons), Chest (Dawn Armor), Ranged/relic (Riphook): the raid items (Neck, Legs) break True Pre-BiS's Darkmantle Armor (6pc), so the set is chosen again around them.
 
 | Slot | Best | 2nd best | 3rd best |
 |---|---|---|---|
@@ -268,7 +268,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Th
 
 **Horde**
 
-This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Darkspear Pauldrons), Chest (Dawn Armor), Ranged/relic (Riphook): the raid items (Neck, Legs) break True Pre-BiS's Darkmantle Armor (6pc), so the set is chosen again around them.
+This set differs from True Pre-BiS outside the raid slots, in Shoulders (Darkspear Pauldrons), Chest (Dawn Armor), Ranged/relic (Riphook): the raid items (Neck, Legs) break True Pre-BiS's Darkmantle Armor (6pc), so the set is chosen again around them.
 
 | Slot | Best | 2nd best | 3rd best |
 |---|---|---|---|
@@ -299,7 +299,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Da
 
 **True BiS without PvP rewards** (the set most players can wear now):
 
-This set also differs from True Pre-BiS outside the raid slots, in Ranged/relic (Precisely Calibrated Boomstick): the True BiS make chose it with its raid items in the set.
+This set differs from True Pre-BiS outside the raid slots, in Ranged/relic (Precisely Calibrated Boomstick): the True BiS make chose it with its raid items in the set.
 
 | Slot | Best | 2nd best | 3rd best |
 |---|---|---|---|
