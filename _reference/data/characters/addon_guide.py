@@ -107,7 +107,7 @@ LEAD = {"dungeon_drop_easy": ("drop", "world_boss"), "dungeon_drop": ("drop", "w
         "auction": ("auction",)}
 REPORT = {"done_in_gap": {}, "no_source": collections.defaultdict(set), "row_vs_values": [], "container": set(), "second_dropped": [],
           "not_in_db": collections.defaultdict(set), "auction_listed": set(),
-          "side_conflict": {}, "raid_craft": set(), "ewn_copied": collections.Counter(), "ench_lost": [], "renamed": {}}
+          "side_conflict": {}, "dnd_dropped": set(), "raid_craft": set(), "ewn_copied": collections.Counter(), "ench_lost": [], "renamed": {}}
 
 
 def place_key(zone_name):
@@ -185,33 +185,33 @@ def _standing_faction(iid, dbi):
     return _GLB["gl"].standing(dbi, _GLB["bind"].get(iid) or {})[0]
 
 
-def item_side(iid):
-    """The side an item belongs to when every way to get it is one side's (the Delegator's rule of 2026-12-11), else None: the
-    database's faction restriction; else each database source's side: a vendor's or a quest's faction (a quest open to every race
-    counts for both: open_to_all), a reputation's side (the source's factionId, else BG_FACTION_SIDE); a drop, a craft or any
-    source without a side makes the item both sides'. The pvp marker is no source. A reputation the item asks that points the
-    other way is reported (REPORT["side_conflict"])."""
+def rep_side(fid, dbi=None):
+    """A reputation's side: the database's rep source for it (factionId 1 / 2), else BG_FACTION_SIDE (the Classic battleground ids)."""
+    for x in (dbi or {}).get("sources") or []:
+        if "rep" in x and x["rep"].get("repFactionId") == fid and side_of(x["rep"].get("factionId")):
+            return side_of(x["rep"]["factionId"])
+    return BG_FACTION_SIDE.get(fid)
+
+
+def exported_side(iid, srcs, report=False):
+    """The side an item belongs to, read on the sources it is exported with (the Delegator's rule of 2026-12-11, second read): the
+    database's faction restriction wins (a source of the other side is reported); else the side every source gives (a vendor's, a
+    quest's, a reputation's; a quest open to every race has none); a source with no side (a drop, a craft, the auction house, a
+    chain) makes the item both sides'. With `report`, a reputation record naming the other side's battleground faction is listed."""
     dbi = DB.get(iid) or {}
-    if side_of(dbi.get("factionRestriction")):
-        return side_of(dbi["factionRestriction"])
-    sides = []
-    for x in dbi.get("sources") or []:
-        if "pvp" in x and len(x) == 1:
-            continue
-        if "soldBy" in x:
-            sides.append(side_of(x["soldBy"].get("faction")))
-        elif "quest" in x:
-            sides.append(None if open_to_all(x["quest"].get("id"), dbi) else side_of(x["quest"].get("faction")))
-        elif "rep" in x:
-            sides.append(side_of(x["rep"].get("factionId")) or BG_FACTION_SIDE.get(x["rep"].get("repFactionId")))
-        else:
-            sides.append(None)
+    sides = [s.get("side") or (rep_side(s.get("faction_id"), dbi) if s.get("kind") == "reputation" else None) for s in srcs]
+    fr = side_of(dbi.get("factionRestriction"))
+    if fr:
+        if report and any(x and x != fr for x in sides):
+            REPORT["side_conflict"][iid] = f"{dbi.get('name')}: the database restricts it to the {fr}; a source is the other side's"
+        return fr
     if not sides or None in sides or len(set(sides)) != 1:
         return None
     side = sides[0]
-    f = _standing_faction(iid, dbi)
-    if f in BG_FACTION_SIDE and BG_FACTION_SIDE[f] != side:
-        REPORT["side_conflict"][iid] = f"{dbi.get('name')}: sold or given on the {side} side; the reputation record names faction {f}"
+    if report:
+        f = _standing_faction(iid, dbi)
+        if f in BG_FACTION_SIDE and BG_FACTION_SIDE[f] != side:
+            REPORT["side_conflict"][iid] = f"{dbi.get('name')}: every source is the {side}'s; the reputation record names faction {f}"
     return side
 
 
@@ -305,10 +305,6 @@ def sources(iid, row):
     first = GT.source_words(row) if row.get("kinds") else "-"
     if first.startswith(("auction house", "world drop: the auction")):   # the user: no auction prices in the window
         first = "auction house" if first.startswith("auction") else "world drop: the auction house"
-    # a one-faction item's words name its own side's faction and quartermaster (the page's faction tables do the same)
-    own = item_side(iid)
-    if own and first != "-":
-        first = GT.side_words(first, own)
     out = []
     for f in sorted((f for f in GT._facts(rec)), key=lambda x: -(x.get("chance") or 0)):
         if not f.get("name"):
@@ -331,8 +327,10 @@ def sources(iid, row):
             z = done_in(f)
             s = {"kind": "quest", "key": (place_key(z) if z else None) or "quest", "group": z or "Quests", "text": f"quest: {f['name']}",
                  "quest_id": f.get("quest"), "quest_name": f.get("name"), "done_in": z}
-            if side_of(f.get("side")) and not open_to_all(f.get("quest"), dbi):
-                s["side"] = side_of(f["side"])
+            qs = side_of(f.get("side")) or next((side_of(x["quest"].get("faction")) for x in dbi.get("sources") or []
+                                                 if "quest" in x and x["quest"].get("id") == f.get("quest")), None)
+            if qs and not open_to_all(f.get("quest"), dbi):   # (2026-12-11) the fact's side, else the database's for the same quest
+                s["side"] = qs
             out.append(s)
         elif k == "vendor":
             z = (f.get("zones") or [None])[0]
@@ -347,15 +345,24 @@ def sources(iid, row):
                 if cur:
                     s["group"] = f"{f.get('name')}: for {plural(cur, 2)}"
                 s["text"] += ", " + cost_words(costs[0])
+            vs = next((side_of(x["soldBy"].get("faction")) for x in dbi.get("sources") or []
+                       if "soldBy" in x and x["soldBy"].get("npcId") == f.get("npc")), None)
+            if vs:   # (2026-12-11) the vendor's side, from the database's own soldBy row for this vendor
+                s["side"] = vs
             out.append(s)
         elif k == "battleground_easy":
             out.append({"kind": "reputation", "key": f"faction:{f.get('faction')}", "group": f.get("faction_name"),
                         "text": f"{f.get('faction_name')}, {f.get('standing')}", "faction_id": f.get("faction"),
                         "faction_name": f.get("faction_name"), "standing": f.get("standing")})
+            if rep_side(f.get("faction"), dbi):
+                out[-1]["side"] = rep_side(f.get("faction"), dbi)
         elif k == "container":
             REPORT["container"].add(iid)
             out.append({"kind": "container", "key": f"container:{f.get('item')}", "group": f.get("name"),
                         "text": f"from {f.get('name')}", "container_id": f.get("item"), "container_name": f.get("name")})
+        elif k == "craft_recipe_not_found" and str(f.get("name") or "").endswith(" DND"):
+            # (2026-12-11) a "Do Not Display" spell (Conjure Stormpike Rank 6 Insignia DND) is the server's, no way to get the item
+            REPORT["dnd_dropped"].add((iid, f.get("name")))
         elif k == "craft_recipe_not_found":
             out.append({"kind": "craft", "key": "craft:unknown", "group": "Crafted", "text": f"crafted ({f.get('name')})",
                         "recipe_spell_id": f.get("spell"), "note": "the recipe's profession is not in the records"})
@@ -408,6 +415,10 @@ def sources(iid, row):
         REPORT["auction_listed"].add(iid)
     if ("auction" in kinds or first.startswith(("auction house", "world drop: the auction"))) and not any(s["kind"] == "auction" for s in out):
         out.append({"kind": "auction", "key": "auction", "group": "Auction house", "text": "auction house (a world drop)"})
+    # a one-faction item's words name its own side's faction and quartermaster (the page's faction tables do the same)
+    own = exported_side(iid, out)
+    if own and first != "-":
+        first = GT.side_words(first, own)
     # the one to go for first: the page's kind, then a source its words name (the creature, the quest, the vendor), then by order above
     lead = LEAD.get(kinds[0], ()) if kinds else ()
     if first.startswith(("auction house", "world drop: the auction")):
@@ -495,9 +506,7 @@ def item_rec(iid, row=None, where=None):
         if "rep" in s:
             needs["reputation"] = {"faction_id": s["rep"]["repFactionId"], "name": FACTION.get(s["rep"]["repFactionId"]),
                                    "standing": REP.get(s["rep"]["repLevel"])}
-    if item_side(iid):
-        needs["side"] = item_side(iid)
-        needs["side_text"] = f"{needs['side'].capitalize()} only"
+
     r = {"name": item_name(iid) or row.get("name"), "quality": dbi.get("quality"),
          "pvp": bool(m.get("pvp")) or any("pvp" in s for s in dbi.get("sources") or []), "sources": sources(iid, row)}
     if iid not in DB and where:
@@ -505,11 +514,10 @@ def item_rec(iid, row=None, where=None):
     if not isinstance(r["quality"], int):
         REPORT.setdefault("no_quality", set()).add(iid)
         r["quality"] = None
-    sides = {s.get("side") for s in r["sources"]}
-    if r["sources"] and None not in sides and len(sides) == 1 and "side" not in needs:
-        # (the Delegator's read of 4d0a11c0) every source is one side's: the item is that side's only ("Alliance only")
-        needs["side"] = sides.pop()
-        needs["side_text"] = f"{needs['side'].capitalize()} only"
+    own = exported_side(iid, r["sources"], report=True)
+    if own:   # (the Delegator's reads of 4d0a11c0 and 096c5dc6) every exported source is one side's, or the database restricts it
+        needs["side"] = own
+        needs["side_text"] = f"{own.capitalize()} only"
     if needs:
         r["needs"] = needs
     h = row.get("hard") or {}
@@ -782,7 +790,8 @@ def main():
     print("no source:"); [print(" ", i, ITEMS[i]["name"], sorted(w)) for i, w in sorted(REPORT["no_source"].items())]
     print("container sources:", sorted(REPORT["container"]))
     print("raid-material crafts reworded:", len(REPORT["raid_craft"]), "|", RAID_MATS_WORDS, "|", sorted(ITEMS[i]["name"] for i in REPORT["raid_craft"]))
-    print("one side's items whose reputation record names the other side's faction:", len(REPORT["side_conflict"]))
+    print("sources dropped as no way to get the item (DND spells):", sorted(REPORT["dnd_dropped"]))
+    print("side conflicts (a mark against a source or a reputation record):", len(REPORT["side_conflict"]))
     [print(" ", v) for v in REPORT["side_conflict"].values()]
     print("enchants_worth_nothing copied from the base slot:", dict(REPORT["ewn_copied"]), "| faction/no-PvP records with no enchant where the base shows one:", len(REPORT["ench_lost"]))
     [print(" ", x) for x in REPORT["ench_lost"][:20]]

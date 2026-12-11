@@ -2,10 +2,10 @@
  "version": 2,
  "sample": false,
  "made": "2026-12-10",
- "commit": "bc0c04f5",
+ "commit": "096c5dc6",
  "pin": "14ebe87351",
  "values_made": "2026-12-10 15:40",
- "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at bc0c04f5: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
+ "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at 096c5dc6: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
  "items": {
   "647": {
    "name": "Destiny",
@@ -1274,7 +1274,8 @@
      "quest_id": 4004,
      "quest_name": "The Princess Saved?",
      "done_in": "Blackrock Depths",
-     "page_text": "quest: The Princess Saved?, Blackrock Depths"
+     "side": "horde",
+     "page_text": "quest: The Princess Saved?, Blackrock Depths (Horde)"
     }
    ],
    "needs": {
@@ -1295,7 +1296,8 @@
      "quest_id": 4004,
      "quest_name": "The Princess Saved?",
      "done_in": "Blackrock Depths",
-     "page_text": "quest: The Princess Saved?, Blackrock Depths"
+     "side": "horde",
+     "page_text": "quest: The Princess Saved?, Blackrock Depths (Horde)"
     }
    ],
    "needs": {
@@ -4478,14 +4480,6 @@
      "done_in": "Alterac Valley",
      "side": "alliance",
      "page_text": "reputation (Revered or Exalted), quest: The Eye of Command, Alterac Valley (Alliance)"
-    },
-    {
-     "kind": "craft",
-     "key": "craft:unknown",
-     "group": "Crafted",
-     "text": "crafted (Conjure Stormpike Rank 6 Insignia DND)",
-     "recipe_spell_id": 22119,
-     "note": "the recipe's profession is not in the records"
     }
    ],
    "needs": {
@@ -5310,6 +5304,7 @@
      "quest_id": 7462,
      "quest_name": "The Treasure of the Shen'dralar",
      "done_in": "Dire Maul",
+     "side": "alliance",
      "page_text": "quest: The Treasure of the Shen'dralar, Dire Maul"
     },
     {
@@ -5336,6 +5331,7 @@
      "quest_id": 7462,
      "quest_name": "The Treasure of the Shen'dralar",
      "done_in": "Dire Maul",
+     "side": "alliance",
      "page_text": "quest: The Treasure of the Shen'dralar, Dire Maul"
     },
     {
@@ -6487,6 +6483,7 @@
       "currency": "copper",
       "amount": 48402
      },
+     "side": "horde",
      "page_text": "battleground (Frostwolf Clan, Honored), sold by Grunnda Wolfheart, 4g 84s 2c"
     },
     {
@@ -6501,7 +6498,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 57857
-     }
+     },
+     "side": "horde"
     }
    ],
    "needs": {
@@ -6527,6 +6525,7 @@
       "currency": "copper",
       "amount": 47442
      },
+     "side": "alliance",
      "page_text": "battleground (Stormpike Guard, Honored), sold by Gaelden Hammersmith, 4g 74s 42c"
     },
     {
@@ -6541,7 +6540,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 44946
-     }
+     },
+     "side": "alliance"
     }
    ],
    "needs": {
@@ -6599,6 +6599,7 @@
       "currency": "copper",
       "amount": 301171
      },
+     "side": "horde",
      "page_text": "sold by Grunnda Wolfheart, 30g 11s 71c"
     },
     {
@@ -6613,7 +6614,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 303153
-     }
+     },
+     "side": "horde"
     }
    ],
    "needs": {
@@ -6634,6 +6636,7 @@
      "quest_id": 7181,
      "quest_name": "The Legend of Korrak",
      "done_in": "Alterac Valley",
+     "side": "horde",
      "page_text": "quest: Korrak the Bloodrager (Alliance) or The Legend of Korrak (Horde), Alterac Valley"
     },
     {
@@ -6643,7 +6646,8 @@
      "text": "quest: Korrak the Bloodrager, Alterac Valley",
      "quest_id": 7202,
      "quest_name": "Korrak the Bloodrager",
-     "done_in": "Alterac Valley"
+     "done_in": "Alterac Valley",
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -6680,6 +6684,7 @@
      "quest_id": 7181,
      "quest_name": "The Legend of Korrak",
      "done_in": "Alterac Valley",
+     "side": "horde",
      "page_text": "quest: Korrak the Bloodrager (Alliance) or The Legend of Korrak (Horde), Alterac Valley"
     },
     {
@@ -6689,7 +6694,8 @@
      "text": "quest: Korrak the Bloodrager, Alterac Valley",
      "quest_id": 7202,
      "quest_name": "Korrak the Bloodrager",
-     "done_in": "Alterac Valley"
+     "done_in": "Alterac Valley",
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -6743,11 +6749,7 @@
       "amount": 50010
      }
     }
-   ],
-   "needs": {
-    "side": "horde",
-    "side_text": "Horde only"
-   }
+   ]
   },
   "19121": {
    "name": "Deep Woodlands Cloak",
@@ -6805,6 +6807,7 @@
       "currency": "copper",
       "amount": 500000
      },
+     "side": "alliance",
      "page_text": "sold by Gaelden Hammersmith, 50g"
     },
     {
@@ -6819,7 +6822,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 473684
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -6833,7 +6837,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -6847,7 +6852,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 473684
-     }
+     },
+     "side": "horde"
     }
    ]
   },
@@ -6869,6 +6875,7 @@
       "currency": "copper",
       "amount": 500000
      },
+     "side": "alliance",
      "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 50g"
     },
     {
@@ -6883,7 +6890,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -6897,7 +6905,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 473684
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -6911,7 +6920,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 473684
-     }
+     },
+     "side": "horde"
     }
    ]
   },
@@ -6933,6 +6943,7 @@
       "currency": "copper",
       "amount": 500000
      },
+     "side": "alliance",
      "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 50g"
     },
     {
@@ -6947,7 +6958,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -6961,7 +6973,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 473684
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -6975,7 +6988,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 473684
-     }
+     },
+     "side": "horde"
     }
    ]
   },
@@ -6997,6 +7011,7 @@
       "currency": "copper",
       "amount": 795297
      },
+     "side": "alliance",
      "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 79g 52s 97c"
     },
     {
@@ -7011,7 +7026,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 795297
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -7025,7 +7041,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 894710
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -7039,7 +7056,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 894710
-     }
+     },
+     "side": "horde"
     }
    ]
   },
@@ -7061,6 +7079,7 @@
       "currency": "copper",
       "amount": 1564900
      },
+     "side": "alliance",
      "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 156g 49s"
     },
     {
@@ -7075,7 +7094,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 1564900
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -7089,7 +7109,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 1482536
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -7103,7 +7124,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 1482536
-     }
+     },
+     "side": "horde"
     }
    ]
   },
@@ -7125,6 +7147,7 @@
       "currency": "copper",
       "amount": 755555
      },
+     "side": "alliance",
      "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 75g 55s 55c"
     },
     {
@@ -7139,7 +7162,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 755555
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -7153,7 +7177,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 715789
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -7167,7 +7192,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 715789
-     }
+     },
+     "side": "horde"
     }
    ]
   },
@@ -7251,6 +7277,7 @@
       "currency": "copper",
       "amount": 75000
      },
+     "side": "horde",
      "page_text": "battleground (Warsong Outriders, Honored), sold by Kelm Hargunth, 7g 50s"
     }
    ],
@@ -7299,6 +7326,7 @@
       "currency": "copper",
       "amount": 75000
      },
+     "side": "alliance",
      "page_text": "battleground (Silverwing Sentinels, Honored), sold by Illiyana Moonblaze, 7g 50s"
     }
    ],
@@ -7347,6 +7375,7 @@
       "currency": "copper",
       "amount": 88497
      },
+     "side": "alliance",
      "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or Kelm Hargunth (Horde), 8g 84s 97c"
     },
     {
@@ -7361,7 +7390,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 88497
-     }
+     },
+     "side": "horde"
     }
    ]
   },
@@ -7383,6 +7413,7 @@
       "currency": "copper",
       "amount": 121103
      },
+     "side": "alliance",
      "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or Kelm Hargunth (Horde), 12g 11s 3c"
     },
     {
@@ -7397,7 +7428,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 121103
-     }
+     },
+     "side": "horde"
     }
    ]
   },
@@ -7419,6 +7451,7 @@
       "currency": "copper",
       "amount": 100919
      },
+     "side": "alliance",
      "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or Kelm Hargunth (Horde), 10g 9s 19c"
     },
     {
@@ -7433,7 +7466,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 100919
-     }
+     },
+     "side": "horde"
     }
    ]
   },
@@ -7483,6 +7517,7 @@
       "currency": "copper",
       "amount": 87549
      },
+     "side": "alliance",
      "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or Kelm Hargunth (Horde), 8g 75s 49c"
     },
     {
@@ -7497,7 +7532,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 87549
-     }
+     },
+     "side": "horde"
     }
    ]
   },
@@ -7591,7 +7627,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 56764
-     }
+     },
+     "side": "alliance"
     }
    ],
    "needs": {
@@ -7632,7 +7669,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 56972
-     }
+     },
+     "side": "alliance"
     }
    ],
    "needs": {
@@ -7663,6 +7701,7 @@
       "currency": "copper",
       "amount": 88066
      },
+     "side": "alliance",
      "page_text": "sold by Samuel Hawke (The League of Arathor, Honored), 8g 80s 66c"
     },
     {
@@ -7714,7 +7753,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 73921
-     }
+     },
+     "side": "alliance"
     }
    ],
    "needs": {
@@ -7755,7 +7795,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 74180
-     }
+     },
+     "side": "alliance"
     }
    ],
    "needs": {
@@ -7796,7 +7837,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 59557
-     }
+     },
+     "side": "alliance"
     }
    ],
    "needs": {
@@ -7874,7 +7916,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 102849
-     }
+     },
+     "side": "alliance"
     }
    ],
    "needs": {
@@ -7915,7 +7958,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 123274
-     }
+     },
+     "side": "alliance"
     }
    ],
    "needs": {
@@ -7962,7 +8006,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 123744
-     }
+     },
+     "side": "alliance"
     }
    ],
    "needs": {
@@ -8003,7 +8048,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 159473
-     }
+     },
+     "side": "alliance"
     }
    ],
    "needs": {
@@ -8081,7 +8127,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 550995
-     }
+     },
+     "side": "alliance"
     }
    ],
    "needs": {
@@ -8112,6 +8159,7 @@
       "currency": "copper",
       "amount": 442362
      },
+     "side": "alliance",
      "page_text": "sold by Samuel Hawke (The League of Arathor, Exalted), 44g 23s 62c"
     },
     {
@@ -8302,7 +8350,7 @@
      "quest_id": 8258,
      "quest_name": "The Darkreaver Menace",
      "side": "horde",
-     "page_text": "quest: The Darkreaver Menace (Horde)"
+     "page_text": "quest: The Darkreaver Menace"
     },
     {
      "kind": "quest",
@@ -8322,11 +8370,7 @@
      "quest_name": "A More Fitting Reward",
      "side": "horde"
     }
-   ],
-   "needs": {
-    "side": "horde",
-    "side_text": "Horde only"
-   }
+   ]
   },
   "20150": {
    "name": "Defiler's Chain Girdle",
@@ -8346,6 +8390,7 @@
       "currency": "copper",
       "amount": 83877
      },
+     "side": "horde",
      "page_text": "sold by Rutherford Twing (The Defilers, Honored), 8g 38s 77c"
     },
     {
@@ -8397,7 +8442,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 60191
-     }
+     },
+     "side": "horde"
     }
    ],
    "needs": {
@@ -8475,7 +8521,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 70149
-     }
+     },
+     "side": "horde"
     }
    ],
    "needs": {
@@ -8501,6 +8548,7 @@
      "faction_id": 510,
      "faction_name": "The Defilers",
      "standing": "Honored",
+     "side": "horde",
      "page_text": "battleground (The Defilers, Honored), The Defilers reputation"
     },
     {
@@ -8552,7 +8600,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 71783
-     }
+     },
+     "side": "horde"
     }
    ],
    "needs": {
@@ -8704,7 +8753,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 56148
-     }
+     },
+     "side": "horde"
     }
    ],
    "needs": {
@@ -8745,7 +8795,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 504598
-     }
+     },
+     "side": "horde"
     }
    ],
    "needs": {
@@ -8958,6 +9009,7 @@
       "currency": "copper",
       "amount": 755555
      },
+     "side": "alliance",
      "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 75g 55s 55c"
     },
     {
@@ -8972,7 +9024,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 755555
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -8986,7 +9039,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 715789
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -9000,7 +9054,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 715789
-     }
+     },
+     "side": "horde"
     }
    ]
   },
@@ -9022,6 +9077,7 @@
       "currency": "copper",
       "amount": 40000
      },
+     "side": "alliance",
      "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Friendly), sold by Illiyana Moonblaze (Alliance) or Kelm Hargunth (Horde), 4g"
     },
     {
@@ -9036,7 +9092,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 40000
-     }
+     },
+     "side": "horde"
     }
    ]
   },
@@ -9819,6 +9876,7 @@
       "currency": "copper",
       "amount": 250460
      },
+     "side": "horde",
      "page_text": "battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth, 25g 4s 60c"
     }
    ],
@@ -9845,6 +9903,7 @@
       "currency": "copper",
       "amount": 219678
      },
+     "side": "horde",
      "page_text": "battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth, 21g 96s 78c"
     }
    ],
@@ -9871,6 +9930,7 @@
       "currency": "copper",
       "amount": 167633
      },
+     "side": "horde",
      "page_text": "battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth, 16g 76s 33c"
     }
    ],
@@ -9897,6 +9957,7 @@
       "currency": "copper",
       "amount": 242207
      },
+     "side": "alliance",
      "page_text": "battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze, 24g 22s 7c"
     }
    ],
@@ -9923,6 +9984,7 @@
       "currency": "copper",
       "amount": 211086
      },
+     "side": "alliance",
      "page_text": "battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze, 21g 10s 86c"
     }
    ],
@@ -9949,6 +10011,7 @@
       "currency": "copper",
       "amount": 170748
      },
+     "side": "alliance",
      "page_text": "battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze, 17g 7s 48c"
     }
    ],
@@ -10047,11 +10110,7 @@
      "npc_id": 13256,
      "npc_name": "Lokholar the Ice Lord"
     }
-   ],
-   "needs": {
-    "side": "alliance",
-    "side_text": "Alliance only"
-   }
+   ]
   },
   "23197": {
    "name": "Idol of the Moon",
@@ -10409,7 +10468,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 69860
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -10423,7 +10483,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 77622
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -10487,7 +10548,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -10501,7 +10563,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -10557,7 +10620,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 109727
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -10571,7 +10635,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 121920
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -10627,7 +10692,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 70652
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -10641,7 +10707,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 83120
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -10717,7 +10784,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -10731,7 +10799,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -10787,7 +10856,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 56635
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -10801,7 +10871,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 62928
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -10865,7 +10936,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 106610
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -10879,7 +10951,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 118455
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -10935,7 +11008,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 112611
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -10949,7 +11023,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 125123
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -11005,7 +11080,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 58107
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -11019,7 +11095,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 64564
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -11083,7 +11160,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 109371
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -11097,7 +11175,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 121523
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -11181,7 +11260,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 68795
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -11195,7 +11275,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 80935
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -11271,7 +11352,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 103430
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -11285,7 +11367,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 114922
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -11341,7 +11424,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -11355,7 +11439,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -11411,7 +11496,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 109705
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -11425,7 +11511,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 121894
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -11475,6 +11562,7 @@
       "currency": "copper",
       "amount": 947368
      },
+     "side": "horde",
      "page_text": "sold by Mokvar, 94g 73s 68c"
     },
     {
@@ -11489,7 +11577,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -11539,6 +11628,7 @@
       "currency": "copper",
       "amount": 116393
      },
+     "side": "horde",
      "page_text": "sold by Mokvar, 11g 63s 93c"
     },
     {
@@ -11553,7 +11643,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 129325
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -11617,7 +11708,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -11631,7 +11723,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -11707,7 +11800,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 125091
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -11721,7 +11815,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 250000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -11797,7 +11892,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 64372
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -11811,7 +11907,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 60796
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -11887,7 +11984,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -11901,7 +11999,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -11977,7 +12076,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 77006
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -11991,7 +12091,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 81536
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -12067,7 +12168,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 120497
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -12081,7 +12183,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -12157,7 +12260,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 176337
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -12171,7 +12275,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 176337
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -12221,6 +12326,7 @@
       "currency": "copper",
       "amount": 91518
      },
+     "side": "horde",
      "page_text": "sold by Mokvar, 9g 15s 18c"
     },
     {
@@ -12235,7 +12341,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 91518
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -12293,6 +12400,7 @@
       "currency": "copper",
       "amount": 947368
      },
+     "side": "horde",
      "page_text": "sold by Mokvar, 94g 73s 68c"
     },
     {
@@ -12307,7 +12415,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -12357,6 +12466,7 @@
       "currency": "copper",
       "amount": 87910
      },
+     "side": "horde",
      "page_text": "sold by Mokvar, 8g 79s 10c"
     },
     {
@@ -12371,7 +12481,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 87910
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -12463,7 +12574,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 147021
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -12477,7 +12589,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -12553,7 +12666,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 69534
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -12567,7 +12681,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 72967
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -12643,7 +12758,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 88060
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -12657,7 +12773,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 83167
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -12817,7 +12934,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 470588
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -12831,7 +12949,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -12911,7 +13030,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 470588
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -12925,7 +13045,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -12981,7 +13102,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 62520
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -12995,7 +13117,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 62520
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -13071,7 +13194,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 49928
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -13085,7 +13209,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 44935
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -13161,7 +13286,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 470588
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -13175,7 +13301,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -13251,7 +13378,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -13265,7 +13393,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -13331,7 +13460,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 470588
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -13345,7 +13475,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -13421,7 +13552,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 65370
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -13435,7 +13567,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 58832
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -13511,7 +13644,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -13525,7 +13659,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -13591,7 +13726,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 235294
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -13605,7 +13741,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 250000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -13703,6 +13840,7 @@
       "currency": "copper",
       "amount": 470588
      },
+     "side": "horde",
      "page_text": "sold by Mokvar, 47g 5s 88c"
     },
     {
@@ -13717,7 +13855,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -13773,7 +13912,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -13787,7 +13927,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -13843,7 +13984,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 60950
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -13857,7 +13999,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 67722
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -13921,7 +14064,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 57775
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -13935,7 +14079,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 67971
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -14011,7 +14156,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 48849
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -14025,7 +14171,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 54276
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -14089,7 +14236,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 235294
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -14103,7 +14251,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 250000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -14159,7 +14308,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 470588
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -14173,7 +14323,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -14229,7 +14380,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 235294
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -14243,7 +14395,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 250000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -14299,7 +14452,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 470588
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -14313,7 +14467,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -14369,7 +14524,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -14383,7 +14539,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -14439,7 +14596,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 50264
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -14453,7 +14611,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 55849
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -14517,7 +14676,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 470588
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -14531,7 +14691,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -14587,7 +14748,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -14601,7 +14763,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -14657,7 +14820,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 168175
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -14671,7 +14835,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 168175
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -14727,7 +14892,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 120056
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -14741,7 +14907,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 113386
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -14817,7 +14984,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 120482
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -14831,7 +14999,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 113788
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -14923,7 +15092,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -14937,7 +15107,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -14993,7 +15164,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 178892
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -15007,7 +15179,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 178892
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -15063,7 +15236,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 97241
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -15077,7 +15251,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 91838
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -15141,7 +15316,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 171837
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -15155,7 +15331,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 171837
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -15211,7 +15388,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 95498
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -15225,7 +15403,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 90193
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -15289,7 +15468,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 93455
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -15303,7 +15483,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 93455
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -15379,7 +15560,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -15393,7 +15575,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -15449,7 +15632,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 235294
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -15463,7 +15647,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 250000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -15519,7 +15704,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -15533,7 +15719,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -15589,7 +15776,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 75748
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -15603,7 +15791,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 80204
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -15659,7 +15848,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 470588
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -15673,7 +15863,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -15729,7 +15920,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 95912
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -15743,7 +15935,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 101554
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -15799,7 +15992,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 470588
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -15813,7 +16007,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -15869,7 +16064,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -15883,7 +16079,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -15939,7 +16136,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 92046
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -15953,7 +16151,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 92046
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "quest",
@@ -16029,7 +16228,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 97834
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -16043,7 +16243,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 92398
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -16107,7 +16308,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 235294
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -16121,7 +16323,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 250000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -16177,7 +16380,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -16191,7 +16395,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -16247,7 +16452,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 74627
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -16261,7 +16467,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 79017
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -16325,7 +16532,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 470588
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -16339,7 +16547,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 500000
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -16395,7 +16604,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     }
+     },
+     "side": "horde"
     },
     {
      "kind": "vendor",
@@ -16409,7 +16619,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 888888
-     }
+     },
+     "side": "alliance"
     },
     {
      "kind": "vendor",
@@ -17331,7 +17542,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 149102
-     }
+     },
+     "side": "horde"
     }
    ],
    "needs": {
@@ -17372,7 +17584,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 108393
-     }
+     },
+     "side": "horde"
     }
    ],
    "needs": {
@@ -17450,7 +17663,8 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 165432
-     }
+     },
+     "side": "horde"
     }
    ],
    "needs": {
@@ -17481,6 +17695,7 @@
       "currency": "copper",
       "amount": 199595
      },
+     "side": "horde",
      "page_text": "sold by Creeg Bothunk (Darkspear Raiders, Exalted), 19g 95s 95c"
     },
     {
@@ -18945,7 +19160,7 @@
      "quest_id": 95925,
      "quest_name": "Mapping the Way Forward",
      "side": "alliance",
-     "page_text": "quest: Mapping the Way Forward (Alliance)"
+     "page_text": "quest: Mapping the Way Forward"
     },
     {
      "kind": "quest",
@@ -18956,11 +19171,7 @@
      "quest_name": "The Dark Crystal",
      "side": "horde"
     }
-   ],
-   "needs": {
-    "side": "alliance",
-    "side_text": "Alliance only"
-   }
+   ]
   },
   "280012": {
    "name": "Talon of Tor'Rel",
