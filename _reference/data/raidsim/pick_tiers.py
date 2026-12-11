@@ -150,7 +150,14 @@ def main():
             gp = pathlib.Path(gpath) if pathlib.Path(gpath).is_absolute() else ROOT / gpath
             items = json.load(open(gp, encoding="utf-8"))["items"]
             sw = (((src.get("search") or {}).get(f"{tier}-{setting}") or {}).get("winner") or {})
-            alt_t = R.talents_string(trees, flat_of(sw["allocation"])) if sw.get("allocation") else None
+            alt_al = flat_of(sw["allocation"]) if sw.get("allocation") else None
+            # (2026-12-11) an old search's winner can hold talents the client has renamed or removed since (Balance's Improved Wrath,
+            # 71309): it is a comparison only, so it is left out, and the pick's set is made and raced all the same
+            gone = [n for n in (alt_al or {}) if n not in {R.talent_key(t) for tr in trees for t in tr["talents"]}]
+            if gone:
+                print(f"  {tier} {setting}: the last search's winner is left out, its talents are gone from the trees: {', '.join(gone)}", flush=True)
+                alt_al = None
+            alt_t = R.talents_string(trees, alt_al) if alt_al else None
             bl = [{"label": a.build, "talents": talents, "gear_json": {"items": items}}]
             if alt_t and alt_t != talents:
                 bl.append({"label": "search winner", "talents": alt_t, "gear_json": {"items": items}})
