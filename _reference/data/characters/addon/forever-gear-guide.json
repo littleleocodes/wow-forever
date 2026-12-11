@@ -2,10 +2,10 @@
  "version": 2,
  "sample": false,
  "made": "2026-12-10",
- "commit": "4d0a11c0",
+ "commit": "b5e6d4a9",
  "pin": "14ebe87351",
  "values_made": "2026-12-10 15:40",
- "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at 4d0a11c0: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
+ "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at b5e6d4a9: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
  "items": {
   "647": {
    "name": "Destiny",
@@ -152,6 +152,21 @@
      "group": "Auction house",
      "text": "auction house",
      "page_text": "auction house"
+    }
+   ]
+  },
+  "1168": {
+   "name": "Skullflame Shield",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "auction",
+     "key": "auction",
+     "group": "Auction house",
+     "text": "auction house",
+     "page_text": "auction house",
+     "basis": "listed on the user's realm auction house, 2026-11 to 2026-12-10 (API history)"
     }
    ]
   },
@@ -841,6 +856,23 @@
     }
    ]
   },
+  "11669": {
+   "name": "Naglering",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:1584",
+     "group": "Blackrock Depths",
+     "text": "Golem Lord Argelmach, Blackrock Depths",
+     "npc_id": 8983,
+     "npc_name": "Golem Lord Argelmach",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Golem Lord Argelmach, Blackrock Depths"
+    }
+   ]
+  },
   "11684": {
    "name": "Ironfoe",
    "quality": 4,
@@ -1423,6 +1455,32 @@
      "chance": 0.0173,
      "chance_basis": "Forever's live counts (Wowhead Forever)",
      "page_text": "General Drakkisath, Blackrock Spire, about 1.7% a run"
+    }
+   ]
+  },
+  "12602": {
+   "name": "Draconian Deflector",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:1583",
+     "group": "Blackrock Spire",
+     "text": "General Drakkisath, Blackrock Spire, about 23% a run",
+     "npc_id": 10363,
+     "npc_name": "General Drakkisath",
+     "chance": 0.2272,
+     "chance_basis": "Forever's live counts (Wowhead Forever)",
+     "page_text": "General Drakkisath, Blackrock Spire, about 23% a run"
+    },
+    {
+     "kind": "container",
+     "key": "container:189420",
+     "group": "Fire Resist Plate Gear",
+     "text": "from Fire Resist Plate Gear",
+     "container_id": 189420,
+     "container_name": "Fire Resist Plate Gear"
     }
    ]
   },
@@ -2104,6 +2162,23 @@
     }
    ]
   },
+  "13259": {
+   "name": "Ribsteel Footguards",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:1583",
+     "group": "Blackrock Spire",
+     "text": "Urok Doomhowl, Blackrock Spire",
+     "npc_id": 10584,
+     "npc_name": "Urok Doomhowl",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Urok Doomhowl, Blackrock Spire"
+    }
+   ]
+  },
   "13285": {
    "name": "The Blackrock Slicer",
    "quality": 3,
@@ -2715,6 +2790,23 @@
     }
    ]
   },
+  "13957": {
+   "name": "Gargoyle Slashers",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:2057",
+     "group": "Scholomance",
+     "text": "Kirtonos the Herald, Scholomance",
+     "npc_id": 10506,
+     "npc_name": "Kirtonos the Herald",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Kirtonos the Herald, Scholomance"
+    }
+   ]
+  },
   "13958": {
    "name": "Wyrmthalak's Shackles",
    "quality": 3,
@@ -3138,6 +3230,100 @@
     }
    ]
   },
+  "14552": {
+   "name": "Stockade Pauldrons",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "auction",
+     "key": "auction",
+     "group": "Auction house",
+     "text": "auction house (a world drop)",
+     "page_text": "world drop: the auction house"
+    },
+    {
+     "kind": "drop",
+     "key": "zone:618",
+     "group": "Winterspring",
+     "text": "Cobalt Scalebane, Winterspring, about 0.3% a kill",
+     "npc_id": 7436,
+     "npc_name": "Cobalt Scalebane",
+     "chance": 0.0034,
+     "chance_basis": "Forever's live counts (Wowhead Forever)"
+    },
+    {
+     "kind": "drop",
+     "key": "zone:28",
+     "group": "Western Plaguelands",
+     "text": "Wailing Death, Western Plaguelands, about 0.3% a kill",
+     "npc_id": 1804,
+     "npc_name": "Wailing Death",
+     "chance": 0.0028,
+     "chance_basis": "Forever's live counts (Wowhead Forever)"
+    },
+    {
+     "kind": "drop",
+     "key": "zone:618",
+     "group": "Winterspring",
+     "text": "Frostsaber Cub, Winterspring, about 0.1% a kill",
+     "npc_id": 7430,
+     "npc_name": "Frostsaber Cub",
+     "chance": 0.0015,
+     "chance_basis": "Forever's live counts (Wowhead Forever)"
+    },
+    {
+     "kind": "drop",
+     "key": "instance:1584",
+     "group": "Blackrock Depths",
+     "text": "Anvilrage Captain, Blackrock Depths, about 0.1% a run",
+     "npc_id": 8903,
+     "npc_name": "Anvilrage Captain",
+     "chance": 0.0009,
+     "chance_basis": "Forever's live counts (Wowhead Forever)"
+    },
+    {
+     "kind": "drop",
+     "key": "instance:1584",
+     "group": "Blackrock Depths",
+     "text": "Doomforge Dragoon, Blackrock Depths, about 0.1% a run",
+     "npc_id": 8899,
+     "npc_name": "Doomforge Dragoon",
+     "chance": 0.0008,
+     "chance_basis": "Forever's live counts (Wowhead Forever)"
+    },
+    {
+     "kind": "drop",
+     "key": "zone:28",
+     "group": "Western Plaguelands",
+     "text": "Searing Ghoul, Western Plaguelands, about 0.1% a kill",
+     "npc_id": 1795,
+     "npc_name": "Searing Ghoul",
+     "chance": 0.0005,
+     "chance_basis": "Forever's live counts (Wowhead Forever)"
+    },
+    {
+     "kind": "drop",
+     "key": "zone:618",
+     "group": "Winterspring",
+     "text": "Shardtooth Mauler, Winterspring, about 0.1% a kill",
+     "npc_id": 7443,
+     "npc_name": "Shardtooth Mauler",
+     "chance": 0.0005,
+     "chance_basis": "Forever's live counts (Wowhead Forever)"
+    },
+    {
+     "kind": "drop",
+     "key": "zone:618",
+     "group": "Winterspring",
+     "text": "Ice Thistle Matriarch, Winterspring, about 0.1% a kill",
+     "npc_id": 7459,
+     "npc_name": "Ice Thistle Matriarch",
+     "chance": 0.0005,
+     "chance_basis": "Forever's live counts (Wowhead Forever)"
+    }
+   ]
+  },
   "14555": {
    "name": "Alcor's Sunrazor",
    "quality": 4,
@@ -3150,6 +3336,70 @@
      "text": "auction house",
      "page_text": "auction house",
      "basis": "listed on the user's realm auction house, 2026-11 to 2026-12-10 (API history)"
+    }
+   ]
+  },
+  "14557": {
+   "name": "The Lion Horn of Stormwind",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "auction",
+     "key": "auction",
+     "group": "Auction house",
+     "text": "auction house (a world drop)",
+     "page_text": "world drop: the auction house"
+    },
+    {
+     "kind": "drop",
+     "key": "instance:1583",
+     "group": "Blackrock Spire",
+     "text": "Blackhand Summoner, Blackrock Spire, about 0.1% a run",
+     "npc_id": 9818,
+     "npc_name": "Blackhand Summoner",
+     "chance": 0.0006,
+     "chance_basis": "Forever's live counts (Wowhead Forever)"
+    },
+    {
+     "kind": "drop",
+     "key": "instance:1583",
+     "group": "Blackrock Spire",
+     "text": "Blackhand Iron Guard, Blackrock Spire, about 0.1% a run",
+     "npc_id": 10319,
+     "npc_name": "Blackhand Iron Guard",
+     "chance": 0.0006,
+     "chance_basis": "Forever's live counts (Wowhead Forever)"
+    },
+    {
+     "kind": "drop",
+     "key": "instance:1583",
+     "group": "Blackrock Spire",
+     "text": "Warchief Rend Blackhand, Blackrock Spire, about 0.0% a run",
+     "npc_id": 10429,
+     "npc_name": "Warchief Rend Blackhand",
+     "chance": 0.0002,
+     "chance_basis": "Forever's live counts (Wowhead Forever)"
+    },
+    {
+     "kind": "drop",
+     "key": "instance:1583",
+     "group": "Blackrock Spire",
+     "text": "Blackhand Elite, Blackrock Spire",
+     "npc_id": 10317,
+     "npc_name": "Blackhand Elite",
+     "chance": 0.0,
+     "chance_basis": "Forever's live counts (Wowhead Forever)"
+    },
+    {
+     "kind": "drop",
+     "key": "instance:2017",
+     "group": "Stratholme",
+     "text": "Venom Belcher, Stratholme",
+     "npc_id": 10417,
+     "npc_name": "Venom Belcher",
+     "chance": 0.0,
+     "chance_basis": "Forever's live counts (Wowhead Forever)"
     }
    ]
   },
@@ -4036,6 +4286,60 @@
     }
    ]
   },
+  "16732": {
+   "name": "Legplates of Valor",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:2017",
+     "group": "Stratholme",
+     "text": "Baron Rivendare, Stratholme, about 9.3% a run",
+     "npc_id": 10440,
+     "npc_name": "Baron Rivendare",
+     "chance": 0.0926,
+     "chance_basis": "Forever's live counts (Wowhead Forever)",
+     "page_text": "Baron Rivendare, Stratholme, about 9.3% a run"
+    }
+   ]
+  },
+  "16733": {
+   "name": "Spaulders of Valor",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:1583",
+     "group": "Blackrock Spire",
+     "text": "Warchief Rend Blackhand, Blackrock Spire, about 19% a run",
+     "npc_id": 10429,
+     "npc_name": "Warchief Rend Blackhand",
+     "chance": 0.1852,
+     "chance_basis": "Forever's live counts (Wowhead Forever)",
+     "page_text": "Warchief Rend Blackhand, Blackrock Spire, about 19% a run"
+    }
+   ]
+  },
+  "16737": {
+   "name": "Gauntlets of Valor",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:2017",
+     "group": "Stratholme",
+     "text": "Ramstein the Gorger, Stratholme, about 16% a run",
+     "npc_id": 10439,
+     "npc_name": "Ramstein the Gorger",
+     "chance": 0.1562,
+     "chance_basis": "Forever's live counts (Wowhead Forever)",
+     "page_text": "Ramstein the Gorger, Stratholme, about 16% a run"
+    }
+   ]
+  },
   "17045": {
    "name": "Blood of the Martyr",
    "quality": 3,
@@ -4113,6 +4417,23 @@
      "npc_name": "Tinkerer Gizlock",
      "chance_basis": "none: no drop facts yet",
      "page_text": "Tinkerer Gizlock, Maraudon"
+    }
+   ]
+  },
+  "17734": {
+   "name": "Helm of the Mountain",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:2100",
+     "group": "Maraudon",
+     "text": "Landslide, Maraudon",
+     "npc_id": 12203,
+     "npc_name": "Landslide",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Landslide, Maraudon"
     }
    ]
   },
@@ -4531,6 +4852,24 @@
     }
    ]
   },
+  "18370": {
+   "name": "Vigilance Charm",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:2557",
+     "group": "Dire Maul",
+     "text": "Immol'thar, Dire Maul, about 19% a run",
+     "npc_id": 11496,
+     "npc_name": "Immol'thar",
+     "chance": 0.1864,
+     "chance_basis": "Forever's live counts (Wowhead Forever)",
+     "page_text": "Immol'thar, Dire Maul, about 19% a run"
+    }
+   ]
+  },
   "18371": {
    "name": "Mindtap Talisman",
    "quality": 3,
@@ -4585,6 +4924,23 @@
     }
    ]
   },
+  "18377": {
+   "name": "Quickdraw Gloves",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:2557",
+     "group": "Dire Maul",
+     "text": "Immol'thar, Dire Maul",
+     "npc_id": 11496,
+     "npc_name": "Immol'thar",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Immol'thar, Dire Maul"
+    }
+   ]
+  },
   "18381": {
    "name": "Evil Eye Pendant",
    "quality": 3,
@@ -4617,6 +4973,23 @@
      "chance": 0.2304,
      "chance_basis": "Forever's live counts (Wowhead Forever)",
      "page_text": "Illyanna Ravenoak, Dire Maul, about 23% a run"
+    }
+   ]
+  },
+  "18384": {
+   "name": "Bile-etched Spaulders",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:2557",
+     "group": "Dire Maul",
+     "text": "Immol'thar, Dire Maul",
+     "npc_id": 11496,
+     "npc_name": "Immol'thar",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Immol'thar, Dire Maul"
     }
    ]
   },
@@ -4833,6 +5206,34 @@
      "profession": "Tailoring",
      "recipe_spell_id": 22866,
      "page_text": "crafted, Tailoring"
+    }
+   ]
+  },
+  "18406": {
+   "name": "Onyxia Blood Talisman",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "quest",
+     "key": "zone:1637",
+     "group": "Orgrimmar",
+     "text": "quest: For All To See, Orgrimmar",
+     "quest_id": 7491,
+     "quest_name": "For All To See",
+     "done_in": "Orgrimmar",
+     "side": "horde",
+     "page_text": "quest: For All To See, Orgrimmar"
+    },
+    {
+     "kind": "quest",
+     "key": "zone:1519",
+     "group": "Stormwind City",
+     "text": "quest: Celebrating Good Times, Stormwind City",
+     "quest_id": 7496,
+     "quest_name": "Celebrating Good Times",
+     "done_in": "Stormwind City",
+     "side": "alliance"
     }
    ]
   },
@@ -5473,6 +5874,23 @@
     }
    ]
   },
+  "18689": {
+   "name": "Phantasmal Cloak",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:2057",
+     "group": "Scholomance",
+     "text": "Jandice Barov, Scholomance",
+     "npc_id": 10503,
+     "npc_name": "Jandice Barov",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Jandice Barov, Scholomance"
+    }
+   ]
+  },
   "18691": {
    "name": "Dark Advisor's Pendant",
    "quality": 3,
@@ -5757,6 +6175,23 @@
      "npc_name": "Crypt Crawler",
      "chance": 0.0,
      "chance_basis": "Forever's live counts (Wowhead Forever)"
+    }
+   ]
+  },
+  "18737": {
+   "name": "Bone Slicing Hatchet",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:2017",
+     "group": "Stratholme",
+     "text": "Maleki the Pallid, Stratholme",
+     "npc_id": 10438,
+     "npc_name": "Maleki the Pallid",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Maleki the Pallid, Stratholme"
     }
    ]
   },
@@ -8420,6 +8855,23 @@
     }
    ]
   },
+  "21322": {
+   "name": "Ursa's Embrace",
+   "quality": 2,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "quest",
+     "key": "zone:1769",
+     "group": "Timbermaw Hold",
+     "text": "quest: Winterfall Activity, Timbermaw Hold",
+     "quest_id": 8464,
+     "quest_name": "Winterfall Activity",
+     "done_in": "Timbermaw Hold",
+     "page_text": "quest: Winterfall Activity, Timbermaw Hold"
+    }
+   ]
+  },
   "21563": {
    "name": "Don Rodrigo's Band",
    "quality": 4,
@@ -8579,23 +9031,6 @@
      "quest_name": "Falrin's Vendetta",
      "done_in": "Dire Maul",
      "page_text": "quest: Falrin's Vendetta, Dire Maul"
-    }
-   ]
-  },
-  "22204": {
-   "name": "Wristguards of Renown",
-   "quality": 3,
-   "pvp": false,
-   "sources": [
-    {
-     "kind": "drop",
-     "key": "instance:1584",
-     "group": "Blackrock Depths",
-     "text": "Emperor Dagran Thaurissan, Blackrock Depths",
-     "npc_id": 9019,
-     "npc_name": "Emperor Dagran Thaurissan",
-     "chance_basis": "none: no drop facts yet",
-     "page_text": "Emperor Dagran Thaurissan, Blackrock Depths"
     }
    ]
   },
@@ -8811,22 +9246,6 @@
     }
    ]
   },
-  "22274": {
-   "name": "Grizzled Pelt",
-   "quality": 3,
-   "pvp": false,
-   "sources": [
-    {
-     "kind": "quest",
-     "key": "quest",
-     "group": "Quests",
-     "text": "quest: A Better Ingredient",
-     "quest_id": 9053,
-     "quest_name": "A Better Ingredient",
-     "page_text": "quest: A Better Ingredient"
-    }
-   ]
-  },
   "22275": {
    "name": "Firemoss Boots",
    "quality": 3,
@@ -8889,6 +9308,21 @@
   },
   "22327": {
    "name": "Amulet of the Redeemed",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "drop",
+     "key": "instance:2017",
+     "group": "Stratholme",
+     "text": "Stratholme",
+     "chance_basis": "none: no drop facts yet",
+     "page_text": "Stratholme"
+    }
+   ]
+  },
+  "22328": {
+   "name": "Legplates of Vigilance",
    "quality": 3,
    "pvp": false,
    "sources": [
@@ -11742,6 +12176,170 @@
      "text": "from Unstoppable Gloves and Belt Set",
      "container_id": 227357,
      "container_name": "Unstoppable Gloves and Belt Set"
+    }
+   ]
+  },
+  "226869": {
+   "name": "Faceguard of Heroism",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "vendor",
+     "key": "vendor:230317",
+     "group": "Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
+     "npc_id": 230317,
+     "npc_name": "Mokvar",
+     "zone": "Orgrimmar",
+     "cost": {
+      "kind": "copper",
+      "currency": "copper",
+      "amount": 947368
+     },
+     "page_text": "sold by Mokvar, 94g 73s 68c"
+    },
+    {
+     "kind": "vendor",
+     "key": "vendor:230319",
+     "group": "Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
+     "npc_id": 230319,
+     "npc_name": "Deliana",
+     "zone": "Ironforge",
+     "cost": {
+      "kind": "copper",
+      "currency": "copper",
+      "amount": 888888
+     }
+    },
+    {
+     "kind": "vendor",
+     "key": "vendor:230565",
+     "group": "Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
+     "npc_id": 230565,
+     "npc_name": "Ironforge Guard",
+     "zone": "Ironforge",
+     "cost": {
+      "kind": "copper",
+      "currency": "copper",
+      "amount": 1000000
+     }
+    },
+    {
+     "kind": "vendor",
+     "key": "vendor:230566",
+     "group": "Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
+     "npc_id": 230566,
+     "npc_name": "Kor'kron Elite",
+     "zone": "Orgrimmar",
+     "cost": {
+      "kind": "copper",
+      "currency": "copper",
+      "amount": 1000000
+     }
+    }
+   ]
+  },
+  "226870": {
+   "name": "Handguards of Heroism",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "vendor",
+     "key": "vendor:230317",
+     "group": "Mokvar",
+     "text": "sold by Mokvar, 8g 79s 10c",
+     "npc_id": 230317,
+     "npc_name": "Mokvar",
+     "zone": "Orgrimmar",
+     "cost": {
+      "kind": "copper",
+      "currency": "copper",
+      "amount": 87910
+     },
+     "page_text": "sold by Mokvar, 8g 79s 10c"
+    },
+    {
+     "kind": "vendor",
+     "key": "vendor:230319",
+     "group": "Deliana",
+     "text": "sold by Deliana, 8g 79s 10c",
+     "npc_id": 230319,
+     "npc_name": "Deliana",
+     "zone": "Ironforge",
+     "cost": {
+      "kind": "copper",
+      "currency": "copper",
+      "amount": 87910
+     }
+    },
+    {
+     "kind": "vendor",
+     "key": "vendor:230565",
+     "group": "Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
+     "npc_id": 230565,
+     "npc_name": "Ironforge Guard",
+     "zone": "Ironforge",
+     "cost": {
+      "kind": "copper",
+      "currency": "copper",
+      "amount": 500000
+     }
+    },
+    {
+     "kind": "vendor",
+     "key": "vendor:230566",
+     "group": "Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
+     "npc_id": 230566,
+     "npc_name": "Kor'kron Elite",
+     "zone": "Orgrimmar",
+     "cost": {
+      "kind": "copper",
+      "currency": "copper",
+      "amount": 500000
+     }
+    },
+    {
+     "kind": "container",
+     "key": "container:227356",
+     "group": "Immoveable Gloves and Belt Set",
+     "text": "from Immoveable Gloves and Belt Set",
+     "container_id": 227356,
+     "container_name": "Immoveable Gloves and Belt Set"
+    }
+   ]
+  },
+  "226872": {
+   "name": "Chestguard of Heroism",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "vendor",
+     "key": "vendor:230317",
+     "group": "Mokvar",
+     "text": "sold by Mokvar",
+     "npc_id": 230317,
+     "npc_name": "Mokvar",
+     "zone": "Orgrimmar",
+     "side": "horde",
+     "page_text": "sold by Mokvar"
+    },
+    {
+     "kind": "vendor",
+     "key": "vendor:230319",
+     "group": "Deliana",
+     "text": "sold by Deliana",
+     "npc_id": 230319,
+     "npc_name": "Deliana",
+     "zone": "Ironforge",
+     "side": "alliance"
     }
    ]
   },
@@ -15807,6 +16405,22 @@
     "profession": "Enchanting"
    }
   },
+  "250553": {
+   "name": "Warder's Gloves",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "craft",
+     "key": "craft:blacksmithing",
+     "group": "Crafted: Blacksmithing",
+     "text": "crafted, Blacksmithing",
+     "profession": "Blacksmithing",
+     "recipe_spell_id": 1252302,
+     "page_text": "crafted, Blacksmithing"
+    }
+   ]
+  },
   "250573": {
    "name": "Warder's Waistguard",
    "quality": 3,
@@ -15825,6 +16439,22 @@
    "needs": {
     "profession": "Blacksmithing"
    }
+  },
+  "250582": {
+   "name": "Sentinel's Wristguards",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "craft",
+     "key": "craft:blacksmithing",
+     "group": "Crafted: Blacksmithing",
+     "text": "crafted, Blacksmithing",
+     "profession": "Blacksmithing",
+     "recipe_spell_id": 1252331,
+     "page_text": "crafted, Blacksmithing"
+    }
+   ]
   },
   "250583": {
    "name": "Warder's Wristguards",
@@ -15889,6 +16519,22 @@
      "text": "crafted, Blacksmithing",
      "profession": "Blacksmithing",
      "recipe_spell_id": 1252350,
+     "page_text": "crafted, Blacksmithing"
+    }
+   ]
+  },
+  "250618": {
+   "name": "Bagh Nakh",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "craft",
+     "key": "craft:blacksmithing",
+     "group": "Crafted: Blacksmithing",
+     "text": "crafted, Blacksmithing",
+     "profession": "Blacksmithing",
+     "recipe_spell_id": 1252367,
      "page_text": "crafted, Blacksmithing"
     }
    ]
@@ -16180,6 +16826,23 @@
     }
    ]
   },
+  "260216": {
+   "name": "Ouroboros Ring",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "quest",
+     "key": "instance:16554",
+     "group": "Blackmaw Hold",
+     "text": "quest: Blackmaw Reclamation, Blackmaw Hold",
+     "quest_id": 92065,
+     "quest_name": "Blackmaw Reclamation",
+     "done_in": "Blackmaw Hold",
+     "page_text": "quest: Blackmaw Reclamation, Blackmaw Hold"
+    }
+   ]
+  },
   "260217": {
    "name": "Eagle's Head Signet",
    "quality": 3,
@@ -16329,6 +16992,28 @@
    "needs": {
     "side": "horde",
     "side_text": "Horde only"
+   }
+  },
+  "270275": {
+   "name": "Cleansed Vilebranch Medallion",
+   "quality": 2,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "quest",
+     "key": "zone:47",
+     "group": "The Hinterlands",
+     "text": "quest: Saving Sharpbeak, The Hinterlands",
+     "quest_id": 2994,
+     "quest_name": "Saving Sharpbeak",
+     "done_in": "The Hinterlands",
+     "side": "alliance",
+     "page_text": "quest: Saving Sharpbeak, The Hinterlands (Alliance)"
+    }
+   ],
+   "needs": {
+    "side": "alliance",
+    "side_text": "Alliance only"
    }
   },
   "271940": {
@@ -17012,6 +17697,23 @@
     }
    ]
   },
+  "272428": {
+   "name": "Enraged Idol",
+   "quality": 3,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "vendor",
+     "key": "vendor:227853",
+     "group": "Pix Xizzix",
+     "text": "sold by Pix Xizzix",
+     "npc_id": 227853,
+     "npc_name": "Pix Xizzix",
+     "zone": "Stranglethorn Vale",
+     "page_text": "sold by Pix Xizzix"
+    }
+   ]
+  },
   "272430": {
    "name": "Swarming Idol",
    "quality": 3,
@@ -17202,6 +17904,22 @@
      "text": "crafted, Leatherworking",
      "profession": "Leatherworking",
      "recipe_spell_id": 1292924,
+     "page_text": "crafted, Leatherworking"
+    }
+   ]
+  },
+  "273888": {
+   "name": "Grovekeeper Kilt",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "craft",
+     "key": "craft:leatherworking",
+     "group": "Crafted: Leatherworking",
+     "text": "crafted, Leatherworking",
+     "profession": "Leatherworking",
+     "recipe_spell_id": 1292925,
      "page_text": "crafted, Leatherworking"
     }
    ]
@@ -17874,6 +18592,22 @@
    ],
    "opens": "2026-12-09"
   },
+  "279247": {
+   "name": "Steadfast Libram",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "craft",
+     "key": "craft:enchanting",
+     "group": "Crafted: Enchanting",
+     "text": "crafted, Enchanting",
+     "profession": "Enchanting",
+     "recipe_spell_id": 1306521,
+     "page_text": "crafted, Enchanting"
+    }
+   ]
+  },
   "279248": {
    "name": "Libram of Infusion",
    "quality": 4,
@@ -17886,6 +18620,22 @@
      "text": "crafted, Enchanting",
      "profession": "Enchanting",
      "recipe_spell_id": 1306522,
+     "page_text": "crafted, Enchanting"
+    }
+   ]
+  },
+  "279251": {
+   "name": "Idol of the Ursine Twins",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "craft",
+     "key": "craft:enchanting",
+     "group": "Crafted: Enchanting",
+     "text": "crafted, Enchanting",
+     "profession": "Enchanting",
+     "recipe_spell_id": 1306525,
      "page_text": "crafted, Enchanting"
     }
    ]
@@ -17984,6 +18734,22 @@
      "text": "crafted, Blacksmithing",
      "profession": "Blacksmithing",
      "recipe_spell_id": 1306535,
+     "page_text": "crafted, Blacksmithing"
+    }
+   ]
+  },
+  "279262": {
+   "name": "Evergreen Shield",
+   "quality": 4,
+   "pvp": false,
+   "sources": [
+    {
+     "kind": "craft",
+     "key": "craft:blacksmithing",
+     "group": "Crafted: Blacksmithing",
+     "text": "crafted, Blacksmithing",
+     "profession": "Blacksmithing",
+     "recipe_spell_id": 1306536,
      "page_text": "crafted, Blacksmithing"
     }
    ]
@@ -21547,9 +22313,10 @@
        ],
        "second": {
         "items": [
-         11925
+         13404
         ],
-        "gap_pct": 0.51
+        "gap_pct": 0.15,
+        "gap_basis": "tank value"
        }
       },
       "neck": {
@@ -21560,9 +22327,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         18381
+         22150
         ],
-        "gap_pct": 0.45
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
        }
       },
       "shoulders": {
@@ -21573,9 +22341,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         22241
+         14503
         ],
-        "gap_pct": 0.65
+        "gap_pct": 0.22,
+        "gap_basis": "tank value"
        }
       },
       "back": {
@@ -21590,9 +22359,10 @@
        ],
        "second": {
         "items": [
-         11626
+         18689
         ],
-        "gap_pct": 0.31
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
        }
       },
       "chest": {
@@ -21607,9 +22377,10 @@
        ],
        "second": {
         "items": [
-         22274
+         16721
         ],
-        "gap_pct": 1.03
+        "gap_pct": 0.2,
+        "gap_basis": "tank value"
        }
       },
       "wrist": {
@@ -21624,9 +22395,10 @@
        ],
        "second": {
         "items": [
-         22204
+         12966
         ],
-        "gap_pct": 0.06
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
        }
       },
       "hands": {
@@ -21641,9 +22413,10 @@
        ],
        "second": {
         "items": [
-         21319
+         13957
         ],
-        "gap_pct": 0.12
+        "gap_pct": 0.58,
+        "gap_basis": "tank value"
        }
       },
       "waist": {
@@ -21654,9 +22427,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         260196
+         20045
         ],
-        "gap_pct": 0.06
+        "gap_pct": 0.09,
+        "gap_basis": "tank value"
        }
       },
       "legs": {
@@ -21671,9 +22445,10 @@
        ],
        "second": {
         "items": [
-         16709
+         276746
         ],
-        "gap_pct": 0.25
+        "gap_pct": 0.6,
+        "gap_basis": "tank value"
        }
       },
       "feet": {
@@ -21690,7 +22465,8 @@
         "items": [
          12553
         ],
-        "gap_pct": 0.78
+        "gap_pct": 0.72,
+        "gap_basis": "tank value"
        }
       },
       "finger1": {
@@ -21701,9 +22477,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         20721
+         260216
         ],
-        "gap_pct": 0.29
+        "gap_pct": 0.27,
+        "gap_basis": "tank value"
        }
       },
       "finger2": {
@@ -21714,9 +22491,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         20721
+         12548
         ],
-        "gap_pct": 0.29
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
        }
       },
       "trinket1": {
@@ -21727,9 +22505,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         11815
+         13213
         ],
-        "gap_pct": 0.58
+        "gap_pct": 0.06,
+        "gap_basis": "tank value"
        }
       },
       "trinket2": {
@@ -21740,9 +22519,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         280060
+         13213
         ],
-        "gap_pct": 0.23
+        "gap_pct": 0.04,
+        "gap_basis": "tank value"
        }
       },
       "main_hand": {
@@ -21757,9 +22537,10 @@
        ],
        "second": {
         "items": [
-         280018
+         279910
         ],
-        "gap_pct": 0.12
+        "gap_pct": 0.96,
+        "gap_basis": "tank value"
        }
       },
       "ranged": {
@@ -21772,7 +22553,7 @@
         "items": [
          263411
         ],
-        "gap_pct": 0.6,
+        "gap_pct": 1.01,
         "why": "not in the pinned item database (14ebe8735)"
        },
        "second_none": "not raced"
@@ -21795,9 +22576,10 @@
        ],
        "second": {
         "items": [
-         226801
+         12587
         ],
-        "gap_pct": 1.27
+        "gap_pct": 0.13,
+        "gap_basis": "tank value"
        }
       },
       "neck": {
@@ -21814,7 +22596,8 @@
         "items": [
          15411
         ],
-        "gap_pct": 0.55
+        "gap_pct": 0.05,
+        "gap_basis": "tank value"
        }
       },
       "shoulders": {
@@ -21827,7 +22610,8 @@
         "items": [
          271955
         ],
-        "gap_pct": 0.08
+        "gap_pct": 1.11,
+        "gap_basis": "tank value"
        }
       },
       "back": {
@@ -21842,9 +22626,10 @@
        ],
        "second": {
         "items": [
-         11626
+         13340
         ],
-        "gap_pct": 0.22
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
        }
       },
       "chest": {
@@ -21861,7 +22646,8 @@
         "items": [
          252483
         ],
-        "gap_pct": 0.31
+        "gap_pct": 0.5,
+        "gap_basis": "tank value"
        }
       },
       "wrist": {
@@ -21878,7 +22664,8 @@
         "items": [
          19589
         ],
-        "gap_pct": 0.4
+        "gap_pct": 0.21,
+        "gap_basis": "tank value"
        }
       },
       "hands": {
@@ -21893,9 +22680,10 @@
        ],
        "second": {
         "items": [
-         272099
+         271948
         ],
-        "gap_pct": 0.0
+        "gap_pct": 1.46,
+        "gap_basis": "tank value"
        }
       },
       "waist": {
@@ -21906,9 +22694,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         19044
+         13252
         ],
-        "gap_pct": 0.38
+        "gap_pct": 0.42,
+        "gap_basis": "tank value"
        }
       },
       "legs": {
@@ -21925,7 +22714,8 @@
         "items": [
          22740
         ],
-        "gap_pct": 0.32
+        "gap_pct": 1.24,
+        "gap_basis": "tank value"
        }
       },
       "feet": {
@@ -21940,9 +22730,10 @@
        ],
        "second": {
         "items": [
-         226803
+         16711
         ],
-        "gap_pct": 0.33
+        "gap_pct": 0.6,
+        "gap_basis": "tank value"
        }
       },
       "finger1": {
@@ -21955,7 +22746,8 @@
         "items": [
          19510
         ],
-        "gap_pct": 0.0
+        "gap_pct": 0.06,
+        "gap_basis": "tank value"
        }
       },
       "finger2": {
@@ -21966,9 +22758,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         19510
+         260219
         ],
-        "gap_pct": 0.1
+        "gap_pct": 1.11,
+        "gap_basis": "tank value"
        }
       },
       "trinket1": {
@@ -21979,9 +22772,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         18537
+         11815
         ],
-        "gap_pct": 0.53
+        "gap_pct": 1.34,
+        "gap_basis": "tank value"
        }
       },
       "trinket2": {
@@ -21992,9 +22786,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         18537
+         270275
         ],
-        "gap_pct": 0.11
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
        }
       },
       "main_hand": {
@@ -22009,9 +22804,10 @@
        ],
        "second": {
         "items": [
-         250619
+         280059
         ],
-        "gap_pct": 0.21
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
        }
       },
       "ranged": {
@@ -22022,9 +22818,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         272427
+         272428
         ],
-        "gap_pct": 0.73
+        "gap_pct": 0.53,
+        "gap_basis": "tank value"
        }
       }
      },
@@ -22047,9 +22844,10 @@
        ],
        "second": {
         "items": [
-         226801
+         12587
         ],
-        "gap_pct": 1.27
+        "gap_pct": 0.13,
+        "gap_basis": "tank value"
        }
       },
       "neck": {
@@ -22066,7 +22864,8 @@
         "items": [
          18404
         ],
-        "gap_pct": 0.25
+        "gap_pct": 0.01,
+        "gap_basis": "tank value"
        }
       },
       "shoulders": {
@@ -22077,9 +22876,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         271955
+         273890
         ],
-        "gap_pct": 0.08
+        "gap_pct": 0.47,
+        "gap_basis": "tank value"
        }
       },
       "back": {
@@ -22094,9 +22894,10 @@
        ],
        "second": {
         "items": [
-         11626
+         13340
         ],
-        "gap_pct": 0.22
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
        }
       },
       "chest": {
@@ -22113,7 +22914,8 @@
         "items": [
          252483
         ],
-        "gap_pct": 0.31
+        "gap_pct": 0.5,
+        "gap_basis": "tank value"
        }
       },
       "wrist": {
@@ -22130,7 +22932,8 @@
         "items": [
          19589
         ],
-        "gap_pct": 0.4
+        "gap_pct": 0.21,
+        "gap_basis": "tank value"
        }
       },
       "hands": {
@@ -22145,9 +22948,10 @@
        ],
        "second": {
         "items": [
-         272099
+         271948
         ],
-        "gap_pct": 0.0
+        "gap_pct": 1.46,
+        "gap_basis": "tank value"
        }
       },
       "waist": {
@@ -22158,9 +22962,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         19044
+         13252
         ],
-        "gap_pct": 0.38
+        "gap_pct": 0.42,
+        "gap_basis": "tank value"
        }
       },
       "legs": {
@@ -22175,9 +22980,10 @@
        ],
        "second": {
         "items": [
-         22740
+         273888
         ],
-        "gap_pct": 0.32
+        "gap_pct": 0.7,
+        "gap_basis": "tank value"
        }
       },
       "feet": {
@@ -22192,9 +22998,10 @@
        ],
        "second": {
         "items": [
-         226803
+         273891
         ],
-        "gap_pct": 0.33
+        "gap_pct": 0.44,
+        "gap_basis": "tank value"
        }
       },
       "finger1": {
@@ -22207,7 +23014,8 @@
         "items": [
          19510
         ],
-        "gap_pct": 0.0
+        "gap_pct": 0.06,
+        "gap_basis": "tank value"
        }
       },
       "finger2": {
@@ -22218,9 +23026,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         19510
+         260219
         ],
-        "gap_pct": 0.1
+        "gap_pct": 1.11,
+        "gap_basis": "tank value"
        }
       },
       "trinket1": {
@@ -22231,9 +23040,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         18537
+         11815
         ],
-        "gap_pct": 0.53
+        "gap_pct": 1.34,
+        "gap_basis": "tank value"
        }
       },
       "trinket2": {
@@ -22244,9 +23054,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         18537
+         270275
         ],
-        "gap_pct": 0.11
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
        }
       },
       "main_hand": {
@@ -22261,9 +23072,10 @@
        ],
        "second": {
         "items": [
-         250619
+         280059
         ],
-        "gap_pct": 0.21
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
        }
       },
       "ranged": {
@@ -22274,9 +23086,10 @@
        "enchant_names": [],
        "second": {
         "items": [
-         272427
+         279251
         ],
-        "gap_pct": 0.73
+        "gap_pct": 0.05,
+        "gap_basis": "tank value"
        }
       }
      },
@@ -36758,7 +37571,13 @@
        "enchant_names": [
         "Arcanum of Protection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         17734
+        ],
+        "gap_pct": 0.79,
+        "gap_basis": "tank value"
+       }
       },
       "neck": {
        "items": [
@@ -36770,7 +37589,13 @@
        "enchant_names": [
         "Enchant Necklace - Healing Power"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18381
+        ],
+        "gap_pct": 0.59,
+        "gap_basis": "tank value"
+       }
       },
       "shoulders": {
        "items": [
@@ -36778,7 +37603,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18384
+        ],
+        "gap_pct": 0.41,
+        "gap_basis": "tank value"
+       }
       },
       "back": {
        "items": [
@@ -36790,7 +37621,13 @@
        "enchant_names": [
         "Enchant Cloak - Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         22269
+        ],
+        "gap_pct": 0.13,
+        "gap_basis": "tank value"
+       }
       },
       "chest": {
        "items": [
@@ -36802,7 +37639,13 @@
        "enchant_names": [
         "Enchant Chest - Absorption"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         21322
+        ],
+        "gap_pct": 0.92,
+        "gap_basis": "tank value"
+       }
       },
       "wrist": {
        "items": [
@@ -36814,7 +37657,13 @@
        "enchant_names": [
         "Enchant Bracer - Superior Deflection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         12936
+        ],
+        "gap_pct": 0.27,
+        "gap_basis": "tank value"
+       }
       },
       "hands": {
        "items": [
@@ -36826,7 +37675,13 @@
        "enchant_names": [
         "Thick Armor Kit"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18377
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "waist": {
        "items": [
@@ -36834,7 +37689,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         22232
+        ],
+        "gap_pct": 0.01,
+        "gap_basis": "tank value"
+       }
       },
       "legs": {
        "items": [
@@ -36846,7 +37707,13 @@
        "enchant_names": [
         "Arcanum of Protection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         12935
+        ],
+        "gap_pct": 0.91,
+        "gap_basis": "tank value"
+       }
       },
       "feet": {
        "items": [
@@ -36858,7 +37725,13 @@
        "enchant_names": [
         "Enchant Boots - Lesser Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         13967
+        ],
+        "gap_pct": 0.45,
+        "gap_basis": "tank value"
+       }
       },
       "finger1": {
        "items": [
@@ -36866,7 +37739,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         11669
+        ],
+        "gap_pct": 0.16,
+        "gap_basis": "tank value"
+       }
       },
       "finger2": {
        "items": [
@@ -36874,7 +37753,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         260217
+        ],
+        "gap_pct": 0.1,
+        "gap_basis": "tank value"
+       }
       },
       "trinket1": {
        "items": [
@@ -36882,7 +37767,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18370
+        ],
+        "gap_pct": 0.73,
+        "gap_basis": "tank value"
+       }
       },
       "trinket2": {
        "items": [
@@ -36890,7 +37781,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18370
+        ],
+        "gap_pct": 1.24,
+        "gap_basis": "tank value"
+       }
       },
       "main_hand": {
        "items": [
@@ -36902,7 +37799,13 @@
        "enchant_names": [
         "Enchant Weapon - Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18737
+        ],
+        "gap_pct": 0.23,
+        "gap_basis": "tank value"
+       }
       },
       "off_hand": {
        "items": [
@@ -36914,7 +37817,13 @@
        "enchant_names": [
         "Enchant Shield - Greater Stamina"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         12602
+        ],
+        "gap_pct": 0.16,
+        "gap_basis": "tank value"
+       }
       },
       "ranged": {
        "items": [
@@ -36940,7 +37849,13 @@
        "enchant_names": [
         "Arcanum of Protection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18313
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "neck": {
        "items": [
@@ -36952,7 +37867,13 @@
        "enchant_names": [
         "Enchant Necklace - Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18381
+        ],
+        "gap_pct": 0.47,
+        "gap_basis": "tank value"
+       }
       },
       "shoulders": {
        "items": [
@@ -36960,7 +37881,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         14552
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "back": {
        "items": [
@@ -36972,7 +37899,13 @@
        "enchant_names": [
         "Enchant Cloak - Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         13340
+        ],
+        "gap_pct": 1.07,
+        "gap_basis": "tank value"
+       }
       },
       "chest": {
        "items": [
@@ -36984,7 +37917,13 @@
        "enchant_names": [
         "Wild Leather Armor Kit"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         12895
+        ],
+        "gap_pct": 0.51,
+        "gap_basis": "tank value"
+       }
       },
       "wrist": {
        "items": [
@@ -36996,13 +37935,13 @@
        "enchant_names": [
         "Enchant Bracer - Superior Deflection"
        ],
-       "second_none": "not raced",
-       "fallback": {
+       "second": {
         "items": [
-         19578
+         250582
         ],
-        "name": "Berserker Bracers",
-        "why": "needs Blacksmithing"
+        "gap_pct": 0.1,
+        "gap_basis": "tank value",
+        "why": "without Blacksmithing"
        }
       },
       "hands": {
@@ -37015,7 +37954,13 @@
        "enchant_names": [
         "Enchant Gloves - Greater Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         250553
+        ],
+        "gap_pct": 0.03,
+        "gap_basis": "tank value"
+       }
       },
       "waist": {
        "items": [
@@ -37023,13 +37968,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced",
-       "fallback": {
+       "second": {
         "items": [
-         13502
+         280067
         ],
-        "name": "Handcrafted Mastersmith Girdle",
-        "why": "needs Blacksmithing"
+        "gap_pct": 0.05,
+        "gap_basis": "tank value",
+        "why": "without Blacksmithing"
        }
       },
       "legs": {
@@ -37042,7 +37987,13 @@
        "enchant_names": [
         "Arcanum of Protection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         22328
+        ],
+        "gap_pct": 0.7,
+        "gap_basis": "tank value"
+       }
       },
       "feet": {
        "items": [
@@ -37054,7 +38005,13 @@
        "enchant_names": [
         "Wild Leather Armor Kit"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18521
+        ],
+        "gap_pct": 0.16,
+        "gap_basis": "tank value"
+       }
       },
       "finger1": {
        "items": [
@@ -37062,7 +38019,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         276396
+        ],
+        "gap_pct": 0.34,
+        "gap_basis": "tank value"
+       }
       },
       "finger2": {
        "items": [
@@ -37070,7 +38033,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18500
+        ],
+        "gap_pct": 0.49,
+        "gap_basis": "tank value"
+       }
       },
       "trinket1": {
        "items": [
@@ -37078,7 +38047,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         14557
+        ],
+        "gap_pct": 0.46,
+        "gap_basis": "tank value"
+       }
       },
       "trinket2": {
        "items": [
@@ -37086,7 +38061,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         14557
+        ],
+        "gap_pct": 0.83,
+        "gap_basis": "tank value"
+       }
       },
       "main_hand": {
        "items": [
@@ -37098,7 +38079,13 @@
        "enchant_names": [
         "Enchant Weapon - Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         2243
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "off_hand": {
        "items": [
@@ -37110,7 +38097,13 @@
        "enchant_names": [
         "Enchant Shield - Lesser Block"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18499
+        ],
+        "gap_pct": 0.53,
+        "gap_basis": "tank value"
+       }
       },
       "ranged": {
        "items": [
@@ -37118,7 +38111,20 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         272435
+        ],
+        "gap_pct": 0.95,
+        "gap_basis": "tank value"
+       },
+       "second_no_auction": {
+        "items": [
+         272435
+        ],
+        "gap_pct": 0.95,
+        "gap_basis": "tank value"
+       }
       }
      },
      "notes": [
@@ -37138,7 +38144,13 @@
        "enchant_names": [
         "Arcanum of Protection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18313
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "neck": {
        "items": [
@@ -37150,7 +38162,13 @@
        "enchant_names": [
         "Enchant Necklace - Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18381
+        ],
+        "gap_pct": 0.47,
+        "gap_basis": "tank value"
+       }
       },
       "shoulders": {
        "items": [
@@ -37158,7 +38176,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         14552
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "back": {
        "items": [
@@ -37170,7 +38194,13 @@
        "enchant_names": [
         "Enchant Cloak - Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         13340
+        ],
+        "gap_pct": 1.07,
+        "gap_basis": "tank value"
+       }
       },
       "chest": {
        "items": [
@@ -37182,7 +38212,13 @@
        "enchant_names": [
         "Wild Leather Armor Kit"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         12895
+        ],
+        "gap_pct": 0.51,
+        "gap_basis": "tank value"
+       }
       },
       "wrist": {
        "items": [
@@ -37194,13 +38230,13 @@
        "enchant_names": [
         "Enchant Bracer - Superior Deflection"
        ],
-       "second_none": "not raced",
-       "fallback": {
+       "second": {
         "items": [
-         19578
+         250582
         ],
-        "name": "Berserker Bracers",
-        "why": "needs Blacksmithing"
+        "gap_pct": 0.1,
+        "gap_basis": "tank value",
+        "why": "without Blacksmithing"
        }
       },
       "hands": {
@@ -37213,7 +38249,13 @@
        "enchant_names": [
         "Enchant Gloves - Greater Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         250553
+        ],
+        "gap_pct": 0.03,
+        "gap_basis": "tank value"
+       }
       },
       "waist": {
        "items": [
@@ -37221,13 +38263,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced",
-       "fallback": {
+       "second": {
         "items": [
-         13502
+         280067
         ],
-        "name": "Handcrafted Mastersmith Girdle",
-        "why": "needs Blacksmithing"
+        "gap_pct": 0.05,
+        "gap_basis": "tank value",
+        "why": "without Blacksmithing"
        }
       },
       "legs": {
@@ -37240,7 +38282,13 @@
        "enchant_names": [
         "Arcanum of Protection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         22328
+        ],
+        "gap_pct": 0.7,
+        "gap_basis": "tank value"
+       }
       },
       "feet": {
        "items": [
@@ -37252,7 +38300,13 @@
        "enchant_names": [
         "Wild Leather Armor Kit"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18521
+        ],
+        "gap_pct": 0.16,
+        "gap_basis": "tank value"
+       }
       },
       "finger1": {
        "items": [
@@ -37260,7 +38314,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18500
+        ],
+        "gap_pct": 0.49,
+        "gap_basis": "tank value"
+       }
       },
       "finger2": {
        "items": [
@@ -37268,7 +38328,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         276396
+        ],
+        "gap_pct": 0.34,
+        "gap_basis": "tank value"
+       }
       },
       "trinket1": {
        "items": [
@@ -37276,7 +38342,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18406
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "trinket2": {
        "items": [
@@ -37284,7 +38356,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18406
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "main_hand": {
        "items": [
@@ -37296,7 +38374,13 @@
        "enchant_names": [
         "Enchant Weapon - Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         2243
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "off_hand": {
        "items": [
@@ -37308,7 +38392,13 @@
        "enchant_names": [
         "Enchant Shield - Lesser Block"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         279262
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "ranged": {
        "items": [
@@ -37316,7 +38406,20 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         279247
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       },
+       "second_no_auction": {
+        "items": [
+         279247
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       }
      },
      "notes": [
@@ -59182,7 +60285,13 @@
        "enchant_names": [
         "Arcanum of Protection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         22411
+        ],
+        "gap_pct": 0.59,
+        "gap_basis": "tank value"
+       }
       },
       "neck": {
        "items": [
@@ -59190,7 +60299,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18381
+        ],
+        "gap_pct": 0.18,
+        "gap_basis": "tank value"
+       }
       },
       "shoulders": {
        "items": [
@@ -59198,7 +60313,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         16733
+        ],
+        "gap_pct": 0.19,
+        "gap_basis": "tank value"
+       }
       },
       "back": {
        "items": [
@@ -59210,7 +60331,13 @@
        "enchant_names": [
         "Enchant Cloak - Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         11626
+        ],
+        "gap_pct": 0.16,
+        "gap_basis": "tank value"
+       }
       },
       "chest": {
        "items": [
@@ -59222,7 +60349,13 @@
        "enchant_names": [
         "Enchant Chest - Absorption"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         21322
+        ],
+        "gap_pct": 0.34,
+        "gap_basis": "tank value"
+       }
       },
       "wrist": {
        "items": [
@@ -59234,7 +60367,13 @@
        "enchant_names": [
         "Enchant Bracer - Superior Deflection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18351
+        ],
+        "gap_pct": 0.23,
+        "gap_basis": "tank value"
+       }
       },
       "hands": {
        "items": [
@@ -59246,7 +60385,13 @@
        "enchant_names": [
         "Thick Armor Kit"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         16737
+        ],
+        "gap_pct": 0.08,
+        "gap_basis": "tank value"
+       }
       },
       "waist": {
        "items": [
@@ -59254,7 +60399,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         280067
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "legs": {
        "items": [
@@ -59266,7 +60417,13 @@
        "enchant_names": [
         "Arcanum of Protection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         16732
+        ],
+        "gap_pct": 0.16,
+        "gap_basis": "tank value"
+       }
       },
       "feet": {
        "items": [
@@ -59278,7 +60435,13 @@
        "enchant_names": [
         "Enchant Boots - Lesser Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         13259
+        ],
+        "gap_pct": 0.87,
+        "gap_basis": "tank value"
+       }
       },
       "finger1": {
        "items": [
@@ -59286,7 +60449,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         20721
+        ],
+        "gap_pct": 0.41,
+        "gap_basis": "tank value"
+       }
       },
       "finger2": {
        "items": [
@@ -59294,7 +60463,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         20721
+        ],
+        "gap_pct": 0.11,
+        "gap_basis": "tank value"
+       }
       },
       "trinket1": {
        "items": [
@@ -59302,7 +60477,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18370
+        ],
+        "gap_pct": 1.64,
+        "gap_basis": "tank value"
+       }
       },
       "trinket2": {
        "items": [
@@ -59310,7 +60491,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18370
+        ],
+        "gap_pct": 0.01,
+        "gap_basis": "tank value"
+       }
       },
       "main_hand": {
        "items": [
@@ -59322,7 +60509,13 @@
        "enchant_names": [
         "Enchant Weapon - Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         280068
+        ],
+        "gap_pct": 0.16,
+        "gap_basis": "tank value"
+       }
       },
       "off_hand": {
        "items": [
@@ -59334,7 +60527,13 @@
        "enchant_names": [
         "Enchant Shield - Greater Stamina"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         12602
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "ranged": {
        "items": [
@@ -59342,7 +60541,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         12651
+        ],
+        "gap_pct": 0.13,
+        "gap_basis": "tank value"
+       }
       }
      },
      "notes": [],
@@ -59360,7 +60565,13 @@
        "enchant_names": [
         "Arcanum of Protection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18313
+        ],
+        "gap_pct": 0.48,
+        "gap_basis": "tank value"
+       }
       },
       "neck": {
        "items": [
@@ -59372,7 +60583,13 @@
        "enchant_names": [
         "Enchant Necklace - Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18381
+        ],
+        "gap_pct": 0.03,
+        "gap_basis": "tank value"
+       }
       },
       "shoulders": {
        "items": [
@@ -59380,7 +60597,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         271956
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "back": {
        "items": [
@@ -59392,7 +60615,13 @@
        "enchant_names": [
         "Enchant Cloak - Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         13340
+        ],
+        "gap_pct": 0.54,
+        "gap_basis": "tank value"
+       }
       },
       "chest": {
        "items": [
@@ -59404,7 +60633,13 @@
        "enchant_names": [
         "Enchant Chest - Absorption"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         226872
+        ],
+        "gap_pct": 0.05,
+        "gap_basis": "tank value"
+       }
       },
       "wrist": {
        "items": [
@@ -59416,7 +60651,13 @@
        "enchant_names": [
         "Enchant Bracer - Superior Deflection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         19587
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "hands": {
        "items": [
@@ -59428,7 +60669,13 @@
        "enchant_names": [
         "Enchant Gloves - Greater Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         226870
+        ],
+        "gap_pct": 0.05,
+        "gap_basis": "tank value"
+       }
       },
       "waist": {
        "items": [
@@ -59436,7 +60683,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         13502
+        ],
+        "gap_pct": 0.53,
+        "gap_basis": "tank value"
+       }
       },
       "legs": {
        "items": [
@@ -59448,7 +60701,13 @@
        "enchant_names": [
         "Arcanum of Protection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         22385
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "feet": {
        "items": [
@@ -59460,7 +60719,20 @@
        "enchant_names": [
         "Enchant Boots - Greater Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18521
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       },
+       "second_no_auction": {
+        "items": [
+         18521
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "finger1": {
        "items": [
@@ -59468,7 +60740,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         19510
+        ],
+        "gap_pct": 0.07,
+        "gap_basis": "tank value"
+       }
       },
       "finger2": {
        "items": [
@@ -59476,7 +60754,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         19510
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "trinket1": {
        "items": [
@@ -59484,7 +60768,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         19024
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "trinket2": {
        "items": [
@@ -59492,7 +60782,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         19024
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "main_hand": {
        "items": [
@@ -59504,7 +60800,13 @@
        "enchant_names": [
         "Enchant Weapon - Crusader"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         250618
+        ],
+        "gap_pct": 0.17,
+        "gap_basis": "tank value"
+       }
       },
       "off_hand": {
        "items": [
@@ -59516,7 +60818,13 @@
        "enchant_names": [
         "Enchant Shield - Lesser Protection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         1168
+        ],
+        "gap_pct": 1.3,
+        "gap_basis": "tank value"
+       }
       },
       "ranged": {
        "items": [
@@ -59524,7 +60832,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         2100
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       }
      },
      "notes": [
@@ -59544,7 +60858,13 @@
        "enchant_names": [
         "Arcanum of Protection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         226869
+        ],
+        "gap_pct": 0.87,
+        "gap_basis": "tank value"
+       }
       },
       "neck": {
        "items": [
@@ -59556,7 +60876,13 @@
        "enchant_names": [
         "Enchant Necklace - Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18381
+        ],
+        "gap_pct": 0.06,
+        "gap_basis": "tank value"
+       }
       },
       "shoulders": {
        "items": [
@@ -59564,12 +60890,12 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced",
-       "fallback": {
+       "second": {
         "items": [
-         20057
+         273950
         ],
-        "name": "Highlander's Plate Spaulders",
+        "gap_pct": 0.43,
+        "gap_basis": "tank value",
         "why": "a raid reward, from 2026-12-09"
        }
       },
@@ -59583,7 +60909,13 @@
        "enchant_names": [
         "Enchant Cloak - Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         13340
+        ],
+        "gap_pct": 0.59,
+        "gap_basis": "tank value"
+       }
       },
       "chest": {
        "items": [
@@ -59595,7 +60927,13 @@
        "enchant_names": [
         "Enchant Chest - Absorption"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         226872
+        ],
+        "gap_pct": 0.17,
+        "gap_basis": "tank value"
+       }
       },
       "wrist": {
        "items": [
@@ -59607,7 +60945,13 @@
        "enchant_names": [
         "Enchant Bracer - Superior Deflection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         19587
+        ],
+        "gap_pct": 0.4,
+        "gap_basis": "tank value"
+       }
       },
       "hands": {
        "items": [
@@ -59619,12 +60963,12 @@
        "enchant_names": [
         "Enchant Gloves - Greater Agility"
        ],
-       "second_none": "not raced",
-       "fallback": {
+       "second": {
         "items": [
          271940
         ],
-        "name": "Theramore Gauntlets",
+        "gap_pct": 0.04,
+        "gap_basis": "tank value",
         "why": "a raid reward, from 2026-12-09"
        }
       },
@@ -59634,7 +60978,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         13502
+        ],
+        "gap_pct": 0.55,
+        "gap_basis": "tank value"
+       }
       },
       "legs": {
        "items": [
@@ -59646,7 +60996,13 @@
        "enchant_names": [
         "Arcanum of Protection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         22385
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       },
       "feet": {
        "items": [
@@ -59658,7 +61014,20 @@
        "enchant_names": [
         "Enchant Boots - Greater Agility"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         11787
+        ],
+        "gap_pct": 0.41,
+        "gap_basis": "tank value"
+       },
+       "second_no_auction": {
+        "items": [
+         11787
+        ],
+        "gap_pct": 0.41,
+        "gap_basis": "tank value"
+       }
       },
       "finger1": {
        "items": [
@@ -59666,7 +61035,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         19325
+        ],
+        "gap_pct": 0.3,
+        "gap_basis": "tank value"
+       }
       },
       "finger2": {
        "items": [
@@ -59674,7 +61049,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         19325
+        ],
+        "gap_pct": 0.07,
+        "gap_basis": "tank value"
+       }
       },
       "trinket1": {
        "items": [
@@ -59682,7 +61063,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18406
+        ],
+        "gap_pct": 0.15,
+        "gap_basis": "tank value"
+       }
       },
       "trinket2": {
        "items": [
@@ -59690,7 +61077,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         18406
+        ],
+        "gap_pct": 0.03,
+        "gap_basis": "tank value"
+       }
       },
       "main_hand": {
        "items": [
@@ -59702,7 +61095,13 @@
        "enchant_names": [
         "Enchant Weapon - Crusader"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         279261
+        ],
+        "gap_pct": 0.03,
+        "gap_basis": "tank value"
+       }
       },
       "off_hand": {
        "items": [
@@ -59714,7 +61113,13 @@
        "enchant_names": [
         "Enchant Shield - Lesser Protection"
        ],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         279262
+        ],
+        "gap_pct": 0.32,
+        "gap_basis": "tank value"
+       }
       },
       "ranged": {
        "items": [
@@ -59722,7 +61127,13 @@
        ],
        "enchants": [],
        "enchant_names": [],
-       "second_none": "not raced"
+       "second": {
+        "items": [
+         19107
+        ],
+        "gap_pct": 0.0,
+        "gap_basis": "tank value"
+       }
       }
      },
      "notes": [

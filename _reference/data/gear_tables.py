@@ -419,12 +419,13 @@ def _side_ids(side):
 
 
 def raced_alt(ctx, row, non_ah=False, exclude=()):
-    """(name, url, percent less) of the raced runner-up for a row's slot in its list, or None: the auction race's previous item when that
+    """(name, url, percent less) of the raced runner-up for a row's slot in its list, or None (a tank's: percent less tank value): the auction race's previous item when that
     item was adopted by it (unless `non_ah` and the previous item is itself an auction buy), else the one-slot pass's best candidate for
     the slot (with `non_ah`: the best that is no auction buy)."""
     if not ctx:
         return None
     cls, spec, key = ctx[:3]
+    tank = len(ctx) > 4 and ctx[4] == "tank"
     if str(key).endswith("nopvp"):   # (2026-12-09, the Delegator's read F33: the no-PvP set's runner-up had been a PvP reward)
         exclude = set(exclude) | _pvp_ids()
     side = next((s for s in ("horde", "alliance") if s in str(key).split("-")), None)
@@ -432,18 +433,20 @@ def raced_alt(ctx, row, non_ah=False, exclude=()):
         exclude = set(exclude) | _side_ids("Alliance" if side == "horde" else "Horde")
     # (2026-12-01) the forced passes' own records first: the slot's winner against its raced runner-up (damage: both seeds, the page
     # setting; healers: capacity on 1,000 seeds)
-    fr = _forced().get(f"{cls}|{spec}|{key}|{row.get('index')}") or _forced_heal().get(f"{cls}|{spec}|{key}")
+    # (2026-12-10, the Delegator's F2/F3) a tank (ctx's fifth element "tank") reads only its own one-slot pass, "tank|<class>|<list>"
+    # (tank value): the bear shares the cat's spec name, and every other record under "druid|Feral Combat" is the cat's DPS
+    fr = None if tank else _forced().get(f"{cls}|{spec}|{key}|{row.get('index')}") or _forced_heal().get(f"{cls}|{spec}|{key}")
     if fr and fr.get("winner") == row.get("id") and fr.get("runner_up") and fr["runner_up"] not in exclude:
         return (fr["runner_up_name"], f"https://www.wowhead.com/forever/item={fr['runner_up']}", fr["runner_up_less"])
-    ar = _alt_races().get(f"{cls}|{spec}|{key}|{row.get('index')}")
+    ar = None if tank else _alt_races().get(f"{cls}|{spec}|{key}|{row.get('index')}")
     if ar and ar.get("alt") and ar.get("item") == row.get("id") and ar["alt"] not in exclude:   # the exact race (deep-runs/alt_race_1201.py), before any screen
         return (ar["alt_name"], f"https://www.wowhead.com/forever/item={ar['alt']}", ar["less"])
     exclude = set(exclude) | set(ctx[3] if len(ctx) > 3 else ())   # the set's own items: never the item already in the other ring slot
-    lst = f"{cls}|{spec}|{key.split('-')[0]}"
+    lst = f"tank|{cls}|{key.split('-')[0]}" if tank else f"{cls}|{spec}|{key.split('-')[0]}"
     auc, slot = _races()
     src = _live()[0]
     db = _items()
-    a = auc.get((lst, row.get("id")))
+    a = None if tank else auc.get((lst, row.get("id")))
     if a and a[0]:
         ids = [next((int(i) for i, r in src.items() if r.get("name") == n), None) for n in a[0]]
         if not (non_ah and any(i and _ah_buy(i) for i in ids)) and not any(i in exclude for i in ids if i):

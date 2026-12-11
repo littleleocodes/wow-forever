@@ -488,9 +488,9 @@ def by_name(name, url=None):
     return hits[0] if len(hits) == 1 else next((int(i) for i, r in SRC.items() if r.get("name") == name), None)
 
 
-def slot_records(cls, spec, key, rows, v1slots, where, twins=()):
+def slot_records(cls, spec, key, rows, v1slots, where, twins=(), role=None):
     out = {}
-    ctx = (cls, spec, key, frozenset(r["id"] for r in rows) | frozenset(twins))
+    ctx = (cls, spec, key, frozenset(r["id"] for r in rows) | frozenset(twins), role)
     for row in rows:
         i = row["index"]
         pairs = v1slots.get(str(i))
@@ -537,6 +537,8 @@ def slot_records(cls, spec, key, rows, v1slots, where, twins=()):
             ra = None
         if ra and all(ra[0]):
             rec["second"] = {"items": ra[0], "gap_pct": max(0.0, round(100 * ra[1], 2))}
+            if role == "tank":   # (2026-12-10) a tank's gap is tank value, the tank pages' measure, not damage
+                rec["second"]["gap_basis"] = "tank value"
             if h:
                 rec["second"]["why"] = "without " + h["why"][6:] if h["why"].startswith("needs ") else h["why"]
             for x in ra[0]:
@@ -555,6 +557,8 @@ def slot_records(cls, spec, key, rows, v1slots, where, twins=()):
                 r2 = None
             if r2 and all(r2[0]):
                 rec["second_no_auction"] = {"items": r2[0], "gap_pct": max(0.0, round(100 * r2[1], 2))}
+                if role == "tank":
+                    rec["second_no_auction"]["gap_basis"] = "tank value"
                 for x in r2[0]:
                     item_rec(x, where=where)
         out[SLOT_NAMES[i]] = rec
@@ -583,12 +587,12 @@ def lists_for(cls, name):
         where = f"{cls}|{name}|{key}"
         v1base = e.get(key) or {}
         twins = {fa.get(k) for fa in L[t].get("faction_alternatives") or [] for k in ("item", "alternative")} - {None}
-        base = slot_records(cls, spec, t, L[t]["rows"], v1base, where, twins)
+        base = slot_records(cls, spec, t, L[t]["rows"], v1base, where, twins, role)
         blk = {"slots": base, "notes": notes(L[t])}
         for side in ("alliance", "horde"):
             k = f"{t}-{side}"
             if k in L and (e.get("sides") or {}).get(side, {}).get(key):
-                full = slot_records(cls, spec, k, L[k]["rows"], {**v1base, **e["sides"][side][key]}, f"{where}|{side}", twins)
+                full = slot_records(cls, spec, k, L[k]["rows"], {**v1base, **e["sides"][side][key]}, f"{where}|{side}", twins, role)
                 diff = {sl: r for sl, r in full.items() if r["items"] != base.get(sl, {}).get("items")}
                 if diff:
                     blk.setdefault("sides", {})[side] = diff
@@ -596,7 +600,7 @@ def lists_for(cls, name):
         if not pvp_rows:
             blk["nopvp_status"] = "same"
         elif t != "dungeon" and f"{t}-nopvp" in L and (e.get("nopvp") or {}).get(key):
-            full = slot_records(cls, spec, f"{t}-nopvp", L[f"{t}-nopvp"]["rows"], {**v1base, **e["nopvp"][key]}, f"{where}|nopvp")
+            full = slot_records(cls, spec, f"{t}-nopvp", L[f"{t}-nopvp"]["rows"], {**v1base, **e["nopvp"][key]}, f"{where}|nopvp", (), role)
             blk["nopvp_status"] = "block"
             blk["nopvp"] = {sl: r for sl, r in full.items() if r["items"] != base.get(sl, {}).get("items")}
         elif t == "dungeon" and role is None:
