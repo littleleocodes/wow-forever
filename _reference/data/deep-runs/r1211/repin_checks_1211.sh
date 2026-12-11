@@ -19,7 +19,7 @@ step python -u $R/apl_validate.py --all-talents --write
 step python -u $R/flags_bench.py --build --write
 step python -u $R/stats_bench.py --build
 step python -u $R/sim_value_audit.py --write
-step python -u $R/spelldata_diff.py 14ebe873517b589d00a5c90f7911e1a527eb0bae 3f7c259bc6cba353338670cf325c3881618aea1f --write
+step python -u $R/spelldata_diff.py 14ebe873517b589d00a5c90f7911e1a527eb0bae 9774cb96397cddfccfc6b421bbf4c022c0110050 --write
 step python -u $D/client_gap.py --write
 step python -u -c "import sys; sys.path[:0]=['$R']; import apl_opt as A; print('hand_priced_unlisted:', A.hand_priced_unlisted())"
 step python -u $D/fightlab/module_lint.py --write
