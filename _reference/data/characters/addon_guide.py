@@ -105,7 +105,7 @@ LEAD = {"dungeon_drop_easy": ("drop", "world_boss"), "dungeon_drop": ("drop", "w
         "rep_unattainable": ("reputation", "vendor"), "battleground_easy": ("reputation", "vendor"), "battleground": ("reputation", "vendor"),
         "pvp": ("vendor",), "pvp_honor": ("vendor",), "vendor": ("vendor",), "vendor_unread": ("vendor",), "dungeon_currency": ("vendor",),
         "auction": ("auction",)}
-REPORT = {"done_in_gap": {}, "no_source": collections.defaultdict(set), "row_vs_values": [], "container": set(), "second_dropped": [],
+REPORT = {"fallback_out": [], "done_in_gap": {}, "no_source": collections.defaultdict(set), "row_vs_values": [], "container": set(), "second_dropped": [],
           "not_in_db": collections.defaultdict(set), "auction_listed": set(),
           "side_conflict": {}, "dnd_dropped": set(), "raid_craft": set(), "ewn_copied": collections.Counter(), "ench_lost": [], "renamed": {}}
 
@@ -135,20 +135,7 @@ _QZ = {int(r["quest"]): int(r["zone_or_sort"]) for r in _csv("quests.csv") if r.
 _INAME = {int(r[k]): r.get("name") for r in _csv("item_names.csv") for k in ("item", "entry", "id") if k in r and r[k].isdigit()}
 
 
-def _raid_mats_words():
-    """The raid materials' words from gear_lists.NEW_RAID_MATS (the record that makes these crafts True BiS items): the raids each
-    material comes from ("raid materials: Hyjal Summit and The Barrow Deeps"); the opening date when the record names no raid."""
-    import ast
-    src = (DATA / "raidsim" / "gear_lists.py").read_text(encoding="utf-8")
-    m = re.search(r"^NEW_RAID_MATS = (\{.*?\})$", src, re.M)
-    mats = ast.literal_eval(m.group(1)) if m else {}
-    raids = sorted({r for v in mats.values() for r in re.findall(r"from (.+?) items", v)})
-    if not raids:
-        return "materials from the raids opened 2026-12-09"
-    return "raid materials: " + " and ".join(raids).replace("and Barrow Deeps", "and The Barrow Deeps")
-
-
-RAID_MATS_WORDS = _raid_mats_words()
+RAID_MATS_WORDS = GT.RAID_MATS_WORDS   # (2026-12-11) one helper for the pages and the guide: gear_tables._raid_mats_words
 _QRACES = {int(r["quest"]): int(r["required_races"] or 0) for r in _csv("quests.csv") if r.get("required_races", "").isdigit()}
 _QCLASS = {int(r["quest"]): int(r["required_classes"] or 0) for r in _csv("quests.csv") if r.get("required_classes", "").isdigit()}
 for _r in _csv("quests.csv"):
@@ -596,6 +583,21 @@ def item_rec(iid, row=None, where=None):
         REPORT["no_source"][iid].add(where)
 
 
+def alt_item(iid, key, where):
+    """An alternative's item record: its page row's words when a list shows it, else a row made for this list (gear_tables.alt_row:
+    the kinds that admit it first, its source and standing; 2026-12-11, the Delegator's finding 4: "sold by Pix Xizzix" had had no
+    currency). A Pre-BiS alternative is remembered for the raid-class check of the report."""
+    if key.split("-")[0] in ("prebis", "dungeon"):
+        PRE_ALTS.setdefault(iid, set()).add(where)
+    if iid in ITEMS or iid in ROW_BY_ID or iid not in DB:
+        item_rec(iid, where=where)
+        return
+    item_rec(iid, dict(GT.alt_row(iid, str(key))), where)
+
+
+PRE_ALTS = {}
+
+
 def alt_id(alt):
     if not alt:
         return None
@@ -653,7 +655,12 @@ def slot_records(cls, spec, key, rows, v1slots, where, twins=(), role=None):
                 x["needs"] = ee["needs"]
         h = row.get("hard")
         ahb = bool(h and "auction house" in h.get("why", ""))
-        ra = alt_id(GT.raced_alt(ctx, row, non_ah=ahb))
+        # (2026-12-11, the Delegator's read of 6c0f8289) the pages' own ranking (gear_tables.ranked_alts: each item's best measurement,
+        # today's list rules for every alternative), the 2nd and the 3rd
+        alts = GT.ranked_alts(ctx, row, non_ah=ahb, n=2)
+        ra = alt_id((alts[0]["name"], alts[0]["url"], alts[0]["less"])) if alts else None
+        if alts and not alts[0].get("url") and alts[0].get("ids"):
+            ra = (alts[0]["ids"], alts[0]["less"])
         if ra and all(ra[0]) and not all(x in DB for x in ra[0]):
             # a raced runner-up the pinned database no longer lists (re-pin of 2026-12-10): not offered in the window, kept aside
             rec["second_dropped"] = {"items": ra[0], "gap_pct": max(0.0, round(100 * ra[1], 2)),
@@ -661,20 +668,28 @@ def slot_records(cls, spec, key, rows, v1slots, where, twins=(), role=None):
             REPORT["second_dropped"].append(f"{where} {sl}: {ra[0]}")
             ra = None
         if ra and all(ra[0]):
-            rec["second"] = {"items": ra[0], "gap_pct": max(0.0, round(100 * ra[1], 2))}
+            rec["second"] = {"items": ra[0], "gap_pct": max(0.0, round(100 * ra[1], 2)), "evidence": alts[0]["evidence"]}
             if role == "tank":   # (2026-12-10) a tank's gap is tank value, the tank pages' measure, not damage
                 rec["second"]["gap_basis"] = "tank value"
             if h:
                 rec["second"]["why"] = "without " + h["why"][6:] if h["why"].startswith("needs ") else h["why"]
             for x in ra[0]:
-                item_rec(x, where=where)
+                alt_item(x, key, where)
+            if len(alts) > 1 and alts[1].get("id") in DB:   # the 3rd, in the 2nd's shape (no reason: the reason is the 2nd's)
+                rec["third"] = {"items": [alts[1]["id"]], "gap_pct": max(0.0, round(100 * alts[1]["less"], 2)),
+                                "evidence": alts[1]["evidence"]}
+                if role == "tank":
+                    rec["third"]["gap_basis"] = "tank value"
+                alt_item(alts[1]["id"], key, where)
         else:
             rec["second_none"] = "not raced"
-            if h and h.get("fallback"):
-                fid = by_name(h["fallback"], h.get("fallback_url"))
+            fid = by_name(h["fallback"], h.get("fallback_url")) if h and h.get("fallback") else None
+            if fid and GT.why_out(str(key), fid):   # (2026-12-11) a fallback today's list rules keep out is not offered
+                REPORT["fallback_out"].append(f"{where} {sl}: {h['fallback']} ({GT.why_out(str(key), fid)})")
+            elif h and h.get("fallback"):
                 rec["fallback"] = {"items": [fid] if fid else [], "name": h["fallback"], "why": h["why"]}
                 if fid:
-                    item_rec(fid, where=where)
+                    alt_item(fid, key, where)
         if GT._ah_buy(row.get("id")):
             r2 = alt_id(GT.raced_alt(ctx, row, non_ah=True))
             if r2 and all(r2[0]) and not all(x in DB for x in r2[0]):
@@ -685,7 +700,7 @@ def slot_records(cls, spec, key, rows, v1slots, where, twins=(), role=None):
                 if role == "tank":
                     rec["second_no_auction"]["gap_basis"] = "tank value"
                 for x in r2[0]:
-                    item_rec(x, where=where)
+                    alt_item(x, key, where)
         out[SLOT_NAMES[i]] = rec
     return out
 
@@ -769,20 +784,7 @@ def disambiguate():
     for name, ids in by.items():
         if len(ids) < 2 or not name:
             continue
-        tags = None
-        lv = {i: (DB.get(i) or {}).get("reqLvl") for i in ids}
-        if all(lv.values()) and len(set(lv.values())) == len(ids):
-            tags = {i: f"level {lv[i]}" for i in ids}
-        if tags is None:
-            cl = {i: CLASS_BITS.get(_QCLASS.get(-i, 0)) for i in ids}
-            if all(cl.values()) and len(set(cl.values())) == len(ids):
-                tags = cl
-        if tags is None:
-            sd = {i: (ITEMS[i].get("needs") or {}).get("side") for i in ids}
-            if all(sd.values()) and len(set(sd.values())) == len(ids):
-                tags = {i: v.capitalize() for i, v in sd.items()}
-        if tags is None:
-            tags = {i: f"item {i}" for i in ids}
+        tags = GT.name_tags(sorted(ids))   # (2026-12-11) the pages' helper, the same rule
         for i in ids:
             ITEMS[i]["name"] = f"{name} ({tags[i]})"
             REPORT["renamed"][i] = ITEMS[i]["name"]

@@ -4,6 +4,7 @@ Reads raidsim/gear-links.json (written by raidsim/gear_links.py: every item and 
 share links that open each tier x setting character in the community simulator's live web UI). Used by render_modes.py (raid pages)
 and raidsim/ml_builds.py --rank (_reference/dps-rankings.md). Without the file the callers fall back to plain item names.
 """
+import collections
 import functools
 import json
 import pathlib
@@ -294,6 +295,9 @@ def live_words(row):
     if kinds[0] not in DROP_KINDS:
         return None
     drops = _facts(rec)
+    if row.get("list") in ("prebis", "dungeon"):   # (2026-12-11, the Delegator's finding 1) an alternative in a Pre-BiS table
+        drops = [f for f in drops if f.get("npc") not in LORDS and f.get("npc") not in DUKES
+                 and not (f.get("kind") == "world_drop" and f.get("classification") == 3)]
     # a named creature at 1% or more on 50 kills or more (a 1-in-4 sample is no chance: Teebu's from Colossus of Regal)
     named = [f for f in drops if f.get("name") and (f.get("chance") or 0) >= 0.01 and ((f.get("outof") or 0) >= 50 or f.get("outof") is None)]
     if named:   # a named creature at 1% or more, whatever its kind (the Abyssal lords had read "rare drop from Silithus's creatures")
@@ -328,7 +332,11 @@ def live_words(row):
 def _races():
     """The raced alternatives by list and slot: the auction items' pass (deep-runs/auction-race-1201.json: an adopted item against the
     slot's previous items, both seeds) and the one-slot pool pass (deep-runs/slot-pass-1127.json: every candidate of a slot with its gain
-    against the shown set, the screen's 3,000 fights)."""
+    against the shown set). The pass measures in four steps, each on fewer candidates: the pre-screen (1,000 fights on seed 1, every
+    candidate), the screen (3,000), the race (12,000 on seed 1), and seed 2 (12,000) for those 0.2% or more ahead. Each candidate keeps
+    its best measurement, both seeds' mean before seed 1 before the screen before the pre-screen (2026-12-11, the Delegator's F1), from
+    the last round that measured it (a later round measures against the set as the earlier one left it): slot[(list, slot)][item] =
+    (gain, evidence, pre-screen gain)."""
     D = HERE / "deep-runs"
     auc, slot = {}, {}
     f = D / "auction-race-1201.json"
@@ -344,12 +352,25 @@ def _races():
             continue
         lst = "|".join(k.split("|")[-3:])
         for rd in v.get("rounds") or []:
-            for c, gain in (rd.get("pre") or {}).items():
-                if c.count("@") != 1 or not c.split("@")[0].isdigit():   # pair moves ("a+b") are not one slot's candidate
-                    continue
+            got = {}
+            for lvl in ("pre", "screen", "seed1"):
+                for c, gain in (rd.get(lvl) or {}).items():
+                    if c.count("@") != 1 or not c.split("@")[0].isdigit():   # pair moves ("a+b") are not one slot's candidate
+                        continue
+                    got[c] = (gain, EVIDENCE[("pre", "screen", "seed1").index(lvl)], got.get(c, (None, None, gain))[2])
+            for c, g2 in (rd.get("seed2") or {}).items():
+                if c in got and got[c][1] == "seed 1":
+                    got[c] = ((got[c][0] + g2) / 2, "both seeds", got[c][2])
+            for c, x in got.items():
                 iid, sl = c.split("@")
-                slot.setdefault((lst, int(sl)), {})[int(iid)] = gain
+                slot.setdefault((lst, int(sl)), {})[int(iid)] = x
     return auc, slot
+
+
+EVIDENCE = ("pre-screen", "screen", "seed 1", "both seeds")   # the one-slot pass's measurements, weakest first
+SAME = 0.0025   # (2026-12-11, the Delegator's F1) two alternatives closer than this are about the same
+COUNT = collections.Counter()   # the render's own counts for the report (reordered rows, evidence of the 2nd and 3rd)
+FINDINGS = []   # list findings: an alternative level with or ahead of the item shown
 
 
 @functools.lru_cache(maxsize=None)
@@ -418,12 +439,91 @@ def _side_ids(side):
                      or any((s.get("rep") or {}).get("factionId") == n for s in it.get("sources") or []))
 
 
-def raced_alt(ctx, row, non_ah=False, exclude=()):
-    """(name, url, percent less) of the raced runner-up for a row's slot in its list, or None (a tank's: percent less tank value): the auction race's previous item when that
-    item was adopted by it (unless `non_ah` and the previous item is itself an auction buy), else the one-slot pass's best candidate for
-    the slot (with `non_ah`: the best that is no auction buy)."""
+@functools.lru_cache(maxsize=None)
+def _rules():
+    """raidsim/gear_tiers.py, gear_lists.py, their database, zones and the lists' context, and gear_links' database, loaded once: the
+    lists' own rules as they stand now, for the alternatives (2026-12-11, the Delegator's finding 1)."""
+    import argparse
+    if str(HERE / "raidsim") not in sys.path:
+        sys.path.insert(0, str(HERE / "raidsim"))
+    argv, sys.argv = sys.argv, sys.argv[:1]
+    try:
+        import gear_tiers as Tm   # its own copy of the simulator's run.py (render_modes has the fight lab's on the path first)
+        import gear_lists as GLm
+        import gear_links as GLk
+    finally:
+        sys.argv = argv
+    R = Tm.R
+    repo = R.repo_path(argparse.Namespace(repo=None))
+    db, zones = Tm.load_db(repo)
+    return Tm, GLm, db, zones, repo, Tm.rules_ctx(zones, repo), GLk.DB(pathlib.Path(repo))
+
+
+def key_parts(key):
+    """(list, side, no-PvP) of a list key ("prebis-alliance", "bis-nopvp", "dungeon"): list "bis", "prebis" or "dungeon"."""
+    parts = str(key).split("-")
+    return (parts[0] if parts[0] in ("bis", "prebis", "dungeon") else "prebis",
+            next((s for s in ("alliance", "horde") if s in parts), None), "nopvp" in parts)
+
+
+@functools.lru_cache(maxsize=None)
+def why_out(key, iid):
+    """None when the item may stand in the list `key` by the lists' rules as they stand now (gear_tiers.pool_of's test: gear_lists'
+    kinds for the list, the no-PvP rule, the side), else the rule that keeps it out. The one-slot pass of 2026-11-27 predates rules
+    made since (summoned Abyssal lords count as raids, 2026-12-01; the reputations not reachable yet), so its candidates are tested
+    here, an alternative as a set's own item would be."""
+    Tm, GLm, db, zones, repo, ctx, _ = _rules()
+    it = db.get(iid)
+    if not it:
+        return "not in the pinned item database"
+    lst, side, nopvp = key_parts(key)
+    if not GLm.in_list(it, lst, ctx):
+        kinds = [k for k, _ in GLm.item_kinds(it, ctx)]
+        if any(lst in GLm.ITEM_LISTS.get(k, ()) for k in kinds):   # its kinds admit it, a higher bracket of it from the same source wins
+            return f"not in {GLm.LABEL[lst]} (a lower bracket: the list holds the higher one from the same source)"
+        return f"not in {GLm.LABEL[lst]} ({', '.join(dict.fromkeys(kinds)) or 'no source the rules know'})"
+    if nopvp and GLm.pvp_only(it, lst, ctx):
+        return "only PvP puts it in the list (a no-PvP table)"
+    if side and GLm.faction_of(it, ctx) not in (None, side.capitalize()):
+        return "the other side's item"
+    if side and item_side(iid) not in (None, side):
+        return "the other side's item (its quest or vendor)"
+    return None
+
+
+@functools.lru_cache(maxsize=None)
+def alt_row(iid, key):
+    """A row for an alternative, made as gear_links makes a set's rows (its source for the table's side, its standing) with the
+    item's kinds, those that put it in this list first: its words lead with the way the list admits it (a world drop the list takes
+    through the auction house reads as one, not as its world boss). `list` tells live_words to leave raid-class creatures out of a
+    Pre-BiS list's words."""
+    Tm, GLm, db, zones, repo, ctx, gdb = _rules()
+    it = gdb.items.get(iid) or {}
+    lst, side, _ = key_parts(key)
+    adm = GLm.admitting(db[iid], lst, ctx) if iid in db else set()
+    kinds = [k for k, _ in GLm.item_kinds(db[iid], ctx)] if iid in db else []
+    kinds = list(dict.fromkeys([k for k in kinds if k in adm] + kinds))
+    row = {"id": iid, "name": it.get("name"), "kinds": kinds, "source": gdb.source(it, side.capitalize() if side else None),
+           "list": lst}
+    st = gdb.standing(it, both=side is None)
+    if st:
+        row["standing"] = st
+    if iid in db and GLm.pvp_only(db[iid], lst, ctx):
+        row["marks"] = {"pvp": True}
+    return row
+
+
+def ranked_alts(ctx, row, non_ah=False, exclude=(), n=2, elig=True):
+    """The raced alternatives for a row's slot in its list, best first, at most `n`: [{"id", "name", "url", "less", "evidence"}], `less`
+    the fraction below the item shown (a tank's: tank value), `evidence` the measurement it rests on. The first comes from the first
+    record that holds the row's slot, in this order: a forced pass (the slot's winner against its raced runner-up: damage on both seeds
+    in the page setting, healers capacity on 1,000 seeds), the exact alternative race, the auction race (the slot's previous items, when
+    the auction item was adopted), the one-slot pass. The rest come from the same forced pass, else from the one-slot pass, ranked by
+    each item's best measurement there (2026-12-11, the Delegator's F1); a weaker measurement moves ahead of a stronger one only when
+    it reads SAME or more better. `non_ah`: no auction buy. Never the set's own items, a PvP reward in a no-PvP table or the other
+    side's item in one side's table."""
     if not ctx:
-        return None
+        return []
     cls, spec, key = ctx[:3]
     tank = len(ctx) > 4 and ctx[4] == "tank"
     if str(key).endswith("nopvp"):   # (2026-12-09, the Delegator's read F33: the no-PvP set's runner-up had been a PvP reward)
@@ -431,39 +531,86 @@ def raced_alt(ctx, row, non_ah=False, exclude=()):
     side = next((s for s in ("horde", "alliance") if s in str(key).split("-")), None)
     if side:   # (2026-12-09, the Delegator's second read: a Horde table offered Theramore Gloves, an Alliance reward) one side's table
         exclude = set(exclude) | _side_ids("Alliance" if side == "horde" else "Horde")
-    # (2026-12-01) the forced passes' own records first: the slot's winner against its raced runner-up (damage: both seeds, the page
-    # setting; healers: capacity on 1,000 seeds)
+    src = _live()[0]
+    db = _items()
+
+    def name(i):
+        return (db.get(i) or {}).get("name") or (src.get(str(i)) or {}).get("name") or f"item {i}"
+
+    def alt(i, less, ev, nm=None):
+        return {"id": i, "name": nm or name(i), "url": f"https://www.wowhead.com/forever/item={i}" if i else None, "less": less,
+                "evidence": ev}
+    out = []
+
+    def ok(i):   # (2026-12-11) an item the pinned database lists (the guide export drops the others too), of this table's side, and
+        # (the Delegator's finding 1) one the list's own rules admit now; `elig` False for the report's before-and-after only
+        if elig:   # the simulator's raw database (the pages' links and names) and the rules' database (gear_opt's) both list it
+            return i in db and why_out(str(key), i) is None
+        return i in db and not (side and item_side(i) not in (None, side))
     # (2026-12-10, the Delegator's F2/F3) a tank (ctx's fifth element "tank") reads only its own one-slot pass, "tank|<class>|<list>"
     # (tank value): the bear shares the cat's spec name, and every other record under "druid|Feral Combat" is the cat's DPS
-    fr = None if tank else _forced().get(f"{cls}|{spec}|{key}|{row.get('index')}") or _forced_heal().get(f"{cls}|{spec}|{key}")
-    if fr and fr.get("winner") == row.get("id") and fr.get("runner_up") and fr["runner_up"] not in exclude:
-        return (fr["runner_up_name"], f"https://www.wowhead.com/forever/item={fr['runner_up']}", fr["runner_up_less"])
+    fr = None if tank else _forced().get(f"{cls}|{spec}|{key}|{row.get('index')}")
+    fh = None if tank or fr else _forced_heal().get(f"{cls}|{spec}|{key}")
+    if fr and fr.get("winner") == row.get("id") and fr.get("runner_up") and fr["runner_up"] not in exclude and ok(fr["runner_up"]):
+        out.append(alt(fr["runner_up"], fr["runner_up_less"], "both seeds", fr.get("runner_up_name")))
+        w = sum(fr.get("winner_gains_vs_shown") or [0, 0]) / 2
+        s1, s2 = fr.get("seed1") or {}, fr.get("seed2") or {}
+        more = sorted((w - (s1[c] + s2[c]) / 2, int(c.split("@")[0])) for c in s1 if c in s2 and c.split("@")[0].isdigit())
+        own = set(ctx[3] if len(ctx) > 3 else ())
+        out += [alt(i, less, "both seeds") for less, i in more if i not in exclude and i not in own and i != row.get("id") and i != fr["runner_up"]
+                and not (non_ah and _ah_buy(i)) and ok(i)][:n - 1]
+        return out[:n]
+    if fh and fh.get("winner") == row.get("id") and fh.get("runner_up") and fh["runner_up"] not in exclude:
+        return [alt(fh["runner_up"], fh["runner_up_less"], "healer capacity", fh.get("runner_up_name"))]
     ar = None if tank else _alt_races().get(f"{cls}|{spec}|{key}|{row.get('index')}")
-    if ar and ar.get("alt") and ar.get("item") == row.get("id") and ar["alt"] not in exclude:   # the exact race (deep-runs/alt_race_1201.py), before any screen
-        return (ar["alt_name"], f"https://www.wowhead.com/forever/item={ar['alt']}", ar["less"])
+    if ar and ar.get("alt") and ar.get("item") == row.get("id") and ar["alt"] not in exclude and ok(ar["alt"]):   # the exact race (deep-runs/alt_race_1201.py), before any screen
+        out.append(alt(ar["alt"], ar["less"], "both seeds", ar.get("alt_name")))
     exclude = set(exclude) | set(ctx[3] if len(ctx) > 3 else ())   # the set's own items: never the item already in the other ring slot
     lst = f"tank|{cls}|{key.split('-')[0]}" if tank else f"{cls}|{spec}|{key.split('-')[0]}"
     auc, slot = _races()
-    src = _live()[0]
-    db = _items()
-    a = None if tank else auc.get((lst, row.get("id")))
+    a = None if tank or out else auc.get((lst, row.get("id")))
     if a and a[0]:
-        ids = [next((int(i) for i, r in src.items() if r.get("name") == n), None) for n in a[0]]
+        ids = [next((int(i) for i, r in src.items() if r.get("name") == nm), None) for nm in a[0]]
         if not (non_ah and any(i and _ah_buy(i) for i in ids)) and not any(i in exclude for i in ids if i):
-            return (" + ".join(a[0]), None, abs(a[1]))
-    cands = slot.get((lst, row.get("index")))
-    if not cands:
-        return None
-    best = None
-    for iid, gain in cands.items():
-        if iid == row.get("id") or iid in exclude or (non_ah and _ah_buy(iid)):
-            continue
-        if best is None or gain > best[1]:
-            best = (iid, gain)
-    if not best:
-        return None
-    nm = (db.get(best[0]) or {}).get("name") or (src.get(str(best[0])) or {}).get("name") or f"item {best[0]}"
-    return (nm, f"https://www.wowhead.com/forever/item={best[0]}", -best[1])
+            out.append({"id": ids[0] if len(ids) == 1 else None, "ids": ids, "name": " + ".join(a[0]), "url": None, "less": abs(a[1]),
+                        "evidence": "both seeds"})
+    cands = slot.get((lst, row.get("index"))) or {}
+    taken = {x.get("id") for x in out}
+    pool = [(iid, g) for iid, g in cands.items() if iid != row.get("id") and iid not in exclude and iid not in taken
+            and not (non_ah and _ah_buy(iid))]
+    rank = {e: k for k, e in enumerate(EVIDENCE)}
+
+    def better(x, y):   # x before y: the higher gain, unless y rests on a stronger measurement and x leads it by less than SAME
+        (_, gx), (_, gy) = x, y
+        if rank[gx[1]] < rank[gy[1]]:
+            return gx[0] - gy[0] >= SAME
+        if rank[gx[1]] > rank[gy[1]]:
+            return gx[0] > gy[0] - SAME
+        return gx[0] > gy[0]
+    ordered = []
+    for c in sorted(pool, key=lambda x: -x[1][0]):
+        k = 0
+        while k < len(ordered) and not better(c, ordered[k]):
+            k += 1
+        ordered.insert(k, c)
+    if pool and not out and n > 1 and elig:   # (the report: page rows only, not the guide export) the row whose 2nd moved against the pre-screen's order, raced_alt's before 2026-12-11
+        old = max(pool, key=lambda x: x[1][2] if x[1][2] is not None else -9)[0]
+        if ordered[0][0] != old:
+            COUNT["reordered"] += 1
+            FINDINGS.append(("reordered", f"{cls}|{spec}|{key}|{row.get('slot')}: 2nd {name(ordered[0][0])} ({ordered[0][1][1]}) "
+                             f"for the pre-screen's {name(old)}"))
+    for i, g in ordered:
+        if len(out) >= n:
+            break
+        if ok(i):
+            out.append(alt(i, -g[0], g[1]))
+    return out[:n]
+
+
+def raced_alt(ctx, row, non_ah=False, exclude=()):
+    """(name, url, fraction less) of the first of ranked_alts, or None (the guide export's and the one-table layout's runner-up)."""
+    r = ranked_alts(ctx, row, non_ah=non_ah, exclude=exclude, n=1)
+    return (r[0]["name"], r[0]["url"], r[0]["less"]) if r else None
 
 
 @functools.lru_cache(maxsize=None)
@@ -485,6 +632,10 @@ def source_words(row):
     if kinds and row.get("standing") and kinds[0] in ("rep_to_honored", "rep_above_honored", "battleground_easy", "battleground"):
         kind = ("reputation" if kinds[0].startswith("rep") else "battleground") + f" ({row['standing']})"   # the faction and standing
     detail = row.get("source") or ""
+    if kinds and kinds[0] == "new_raid" and detail and " " not in detail.strip():
+        # (page-audit S62, 2026-12-11) a craft from the new raids' materials: the profession and the raids, not a date a player cannot
+        # act on (the guide export's words, characters/addon_guide.py)
+        return f"crafted, {detail} ({RAID_MATS_WORDS})"
     if detail.startswith("sold by ") and detail[8:] in kind:   # "Pix Xizzix, for Tarnished Undermine Reals" says the vendor once
         detail = ""
     if detail.endswith(" reputation") and kind.startswith("reputation ("):
@@ -550,7 +701,306 @@ PHYSICAL_NECK = {"warrior", "rogue", "hunter"}
 PHYSICAL_NECK_NOTE = "worth 0.02% for this spec in the simulator: an optional purchase"
 
 
-def list_rows(rows, ctx=None):
+# (2026-12-11, the Delegator's decision on the user's "2nd best / 3rd best" question) the list tables' layout, one switch: "B" Slot | Best |
+# 2nd best | 3rd best, each item's source and enchant under it; "A" Slot | Best | From | Enchant | 2nd best | 3rd best; "one" the
+# four-column table of 2026-11-23 to 2026-12-10 (Slot | Item | From | Enchant, the raced runner-up in a hard row's note)
+LIST_LAYOUT = "B"
+# "sold by" and "quest:" said once in an either-faction line (page-audit S62; the guide export's words since 2026-12-10)
+ONCE = re.compile(r"(sold by|quest:) ([^()]+?) \((Alliance|Horde)\) or \1 ")
+
+
+def say_once(s):
+    return ONCE.sub(r"\1 \2 (\3) or ", s) if s else s
+
+
+def _raid_mats_words():
+    """The raid materials' words from gear_lists.NEW_RAID_MATS (the record that makes these crafts True BiS items): the raids each
+    material comes from ("raid materials: Hyjal Summit and The Barrow Deeps"); the opening date when the record names no raid."""
+    import ast
+    src = (HERE / "raidsim" / "gear_lists.py").read_text(encoding="utf-8")
+    m = re.search(r"^NEW_RAID_MATS = (\{.*?\})$", src, re.M)
+    mats = ast.literal_eval(m.group(1)) if m else {}
+    raids = sorted({r for v in mats.values() for r in re.findall(r"from (.+?) items", v)})
+    if not raids:
+        return "materials from the raids opened 2026-12-09"
+    # the raid's own name, The Barrow Deeps (the guide's words since 2026-12-10; the record says "Hyjal Summit and Barrow Deeps")
+    return "raid materials: " + " and ".join(raids).replace("and Barrow Deeps", "and The Barrow Deeps")
+
+
+RAID_MATS_WORDS = _raid_mats_words()
+
+
+@functools.lru_cache(maxsize=None)
+def _row_by_id():
+    """Every list row of every spec by item id, a shared table's row before a faction table's (whose words name one side)."""
+    out = {}
+    specs = data().get("specs") or {}
+    for k in sorted(specs):
+        for lk in sorted(specs[k].get("lists") or {}, key=lambda x: ("-" in x, x)):
+            for r in specs[k]["lists"][lk]["rows"]:
+                out.setdefault(r["id"], r)
+    return out
+
+
+def own_side(iid, words=""):
+    """"alliance" or "horde" for an item only one side can have, else None: the database's restriction or a reputation of one side
+    (_side_ids), else a battleground source whose quartermaster is one side's alone (page-audit S66: vendor_rep.csv keeps both
+    reputations for every Warsong Gulch quartermaster item, so Legionnaire's Band read as either side's, "sold by Kelm Hargunth")."""
+    if iid in _side_ids("Alliance"):
+        return "alliance"
+    if iid in _side_ids("Horde"):
+        return "horde"
+    v = re.search(r"sold by ([^,(|]+?)\s*(?:,|$)", words or "")
+    if (words or "").startswith("battleground") and v and " or sold by " not in words and v.group(1) in BG_SIDE:
+        return BG_SIDE[v.group(1)]
+    return None
+
+
+def side_tag(iid, words, side):
+    """(words, tag) for an item in a table: a shared table's one-side item reads that side's words and says "(Horde only)"."""
+    own = None if side else item_side(iid) if iid else own_side(iid, words)
+    if own:
+        return side_words(words, own), f" *({own.capitalize()} only)*"
+    return words, ""
+
+
+def _guide():
+    """characters/addon_guide.py, loaded once (its sources, sides and words for an item no list shows)."""
+    if str(HERE / "characters") not in sys.path:
+        sys.path.insert(0, str(HERE / "characters"))
+    argv, sys.argv = sys.argv, sys.argv[:1]
+    try:
+        import addon_guide as AG
+    finally:
+        sys.argv = argv
+    return AG
+
+
+@functools.lru_cache(maxsize=None)
+def _guide_rec(iid):
+    AG = _guide()
+    if iid not in AG.ITEMS:
+        AG.item_rec(iid, where=None)
+    r = AG.ITEMS[iid]
+    AG.faction_words(r)
+    return r
+
+
+@functools.lru_cache(maxsize=None)
+def item_side(iid):
+    """"alliance" or "horde" for an item only one side can have: the database's restriction, a lone quartermaster in the page's own
+    words, else the guide export's side (a quest or vendor of one side: Deep Woodlands Cloak, a Horde quest's reward the database marks
+    for neither side, had been offered in Alliance tables); None for both sides."""
+    row = _row_by_id().get(iid)
+    own = own_side(iid, source_words(row) if row else "")
+    if own:
+        return own
+    return (_guide_rec(iid).get("needs") or {}).get("side") or None
+
+
+def alt_words(iid, side=None, key=None):
+    """Where an alternative comes from, in a player's words: the page's own words when some list shows the item (side_words for a
+    faction table, "sold by" said once), else the guide export's first source that side can use (characters/addon_guide.py); in a
+    shared table a one-side item says so."""
+    if not iid:
+        return ""
+    own = None if side else item_side(iid)
+    tag = f" ({own.capitalize()} only)" if own else ""
+    if key is not None and iid in _rules()[2]:   # (2026-12-11, the Delegator's finding 4) the page's words, made for this list and side
+        w = source_words(alt_row(iid, str(key)))
+        if w and w != "-":
+            return say_once(side_words(w, side or own)) + tag
+    row = _row_by_id().get(iid)
+    if row:
+        return say_once(side_words(source_words(row), side or own)) + tag
+    r = _guide_rec(iid)
+    want = side or own
+    s = next((x for x in r.get("sources") or [] if x.get("side") in (None, want)), None) if want else (r.get("sources") or [None])[0]
+    return say_once((s or {}).get("page_text") or (s or {}).get("text") or "source not in the records") + tag
+
+
+def _why_alt(h):
+    """A hard row's reason in the 2nd best cell: what a player is without when they take the 2nd."""
+    w = h["why"]
+    if w.startswith("needs "):
+        return "without " + w[6:]
+    if w.startswith("a raid reward"):
+        return "without the raids"
+    if "auction house" in w:
+        return "without the auction house"
+    return w
+
+
+def _sets_on(sets_on):
+    """{set name: [bonus piece counts on]} from a list's sets_on ("Shadowcraft Armor (2pc)")."""
+    on = collections.defaultdict(list)
+    for x in sets_on or []:
+        m = re.match(r"(.+) \((\d)pc\)$", x)
+        if m:
+            on[m.group(1)].append(int(m.group(2)))
+    return on
+
+
+def _loses(row, alt_id, rows, on):
+    """" (loses the <set> 3-piece bonus)" when the swap takes a counted set piece out and the count falls under a bonus that is on."""
+    db = _items()
+    sn = (db.get(row.get("id")) or {}).get("setName")
+    if not sn or not alt_id or (db.get(alt_id) or {}).get("setName") == sn or sn not in on:
+        return ""
+    have = sum(1 for r in rows if (db.get(r.get("id")) or {}).get("setName") == sn)
+    lost = sorted(k for k in on[sn] if k > have - 1)
+    return f" (loses {'' if sn.startswith('The ') else 'the '}{sn} {', '.join(f'{k}-piece' for k in lost)} bonus)" if lost else ""
+
+
+def _alt_cell(a, side, unit, row, rows, on, why="", first=None, where="", key=None, tags=None):
+    """One alternative's cell: the reason (a hard row's), the item (its name told apart from another item of the same name in the row,
+    **PvP** when only PvP puts it in the list), how much less, the set bonus it loses, where it comes from."""
+    nm = a["name"] + (f" ({tags[a['id']]})" if tags and a.get("id") in tags else "")
+    pvp = " **PvP**" if key is not None and a.get("id") and (alt_row(a["id"], str(key)).get("marks") or {}).get("pvp") else ""
+    link = (f"[{nm}]({a['url']})" if a.get("url") else nm) + pvp
+    if first is not None and abs(a["less"] - first["less"]) < SAME:
+        num = "about the same as the 2nd"
+    elif a["less"] < 0.0005:
+        num = "about the same"
+        FINDINGS.append(("level", f"{where}: {a['name']} reads {-a['less']:+.2%} against the item shown ({a['evidence']})",
+                         -a["less"], a["evidence"]))
+    else:
+        num = f"about {a['less']:.1%} less{unit}"
+    w = alt_words(a.get("id") or next((i for i in a.get("ids") or [] if i), None), side, key)
+    return f"{f'*{why}:* ' if why else ''}{link}, {num}{_loses(row, a.get('id'), rows, on)}" + (f"<br>{w}" if w else "")
+
+
+def list_rows(rows, ctx=None, sets_on=None):
+    """A list set's table in LIST_LAYOUT's layout. PvP items and profession-bound crafts are marked. `ctx` (class, spec, list key, the
+    set's items, role) gives the raced alternatives (ranked_alts): the 2nd and 3rd best of a slot, each one slot swapped against the set
+    as listed; a hard row (an item most players cannot simply get) keeps its requirement in the Best cell and its 2nd best names what a
+    player is without; a costly auction buy (100 gold or more) gets the best alternatives that are no auction buy. `sets_on`: the
+    list's set bonuses on, to say which a swap loses."""
+    if LIST_LAYOUT == "one":
+        return list_rows_one(rows, ctx)
+    side = next((s for s in ("alliance", "horde") if ctx and len(ctx) > 2 and s in str(ctx[2]).split("-")), None)
+    role = ctx[4] if ctx and len(ctx) > 4 else None
+    unit = " tank value" if role == "tank" else " capacity" if role == "heal" else ""
+    on = _sets_on(sets_on)
+    o = (["| Slot | Best | 2nd best | 3rd best |", "|---|---|---|---|"] if LIST_LAYOUT == "B" else
+         ["| Slot | Best | From | Enchant | 2nd best | 3rd best |", "|---|---|---|---|---|---|"])
+    for row in rows:
+        m = row.get("marks") or {}
+        tags = (" **PvP**" if m.get("pvp") else "") + (f" *(you need {m['profession']})*" if m.get("profession") else "") \
+            + (" *(effect not simulated)*" if row.get("effect_not_simulated") else "")
+        h = dict(row["hard"]) if row.get("hard") else None
+        sw = say_once(side_words(source_words(row), side or (ctx[2].split("-")[1] if ctx and "-" in str(ctx[2]) else None)))
+        if not row.get("faction_alt"):   # (page-audit S66) a shared table's one-side item
+            sw, st = side_tag(row.get("id"), sw, side)
+            tags += st
+        if h and h.get("why") == "an epic only the auction house sells (a world drop)" and not sw.startswith(("world drop: the auction",
+                                                                                                                  "auction house")):
+            h["why"] = ("a summoned Abyssal lord's drop: a group fight" if "Abyssal lord" in sw else
+                        "a world boss's drop" if "(a world boss)" in sw else "a drop that binds")
+        costly = not h and _ah_buy(row.get("id")) and (_ah_copper(row.get("id")) or 0) >= 1000000
+        nah = bool(costly or (h and "auction house" in h.get("why", "")))
+        alts = ranked_alts(ctx, row, non_ah=nah)
+        if ctx and REPORT_CHANGES:   # (2026-12-11, the Delegator's finding 1) what the lists' rules of today change in the two cells
+            before = ranked_alts(ctx, row, non_ah=nah, elig=False)
+            for k_, lab in ((0, "2nd"), (1, "3rd")):
+                b_ = before[k_]["id"] if len(before) > k_ else None
+                a_ = alts[k_]["id"] if len(alts) > k_ else None
+                if b_ == a_:
+                    continue
+                cause = (why_out(str(ctx[2]), b_) if b_ else None) or "moved up: an item ahead of it went out"
+                CHANGES.append((lab, cause, f"{ctx[0]}|{ctx[1]}|{ctx[2]}|{row['slot']}: {before[k_]['name'] if len(before) > k_ else '-'} -> "
+                                + (alts[k_]["name"] if len(alts) > k_ else "not raced")))
+        ids = [row.get("id")] + [x.get("id") for x in alts]
+        names = collections.defaultdict(set)
+        for i_ in ids:
+            if i_:
+                names[(_items().get(i_) or {}).get("name")].add(i_)
+        ntags = {}
+        for nm_, s_ in names.items():   # (the Delegator's finding 2) two items of one name in a row: the guide export's suffixes
+            if len(s_) > 1:
+                ntags.update(name_tags(sorted(s_)))
+        if h and not (m.get("profession") and h["why"].startswith("needs ")):   # the profession tag says it already
+            tags += f" *({h['why']})*"
+        why = _why_alt(h) if h else "without the auction house" if costly else ""
+        fa = row.get("faction_alt")
+        if fa:   # a one-faction item in a set shown as one set: the other side's item (its twin when the stats are the same)
+            if fa.get("twin") and fa.get("name") == row.get("name"):
+                tags += f" ({fa['faction']}; {fa['for']}: [its own copy]({fa['url']}), the same name and stats)"
+            else:
+                tags += f" ({fa['faction']}; {fa['for']}: [{fa['name']}]({fa['url']}){', the same stats' if fa.get('twin') else ''})"
+        e = row.get("enchant")
+        ench = ench_text(e, needs=True) if e else "-"
+        if e and e.get("name") == "Enchant Necklace - Healing Power" and ctx and ctx[0] in PHYSICAL_NECK:
+            ench += " *(" + PHYSICAL_NECK_NOTE + ")*"
+        where = f"{ctx[0]}|{ctx[1]}|{ctx[2]}|{row['slot']}" if ctx else row["slot"]
+        if alts:
+            c2 = _alt_cell(alts[0], side, unit, row, rows, on, why, where=where, key=ctx[2] if ctx else None, tags=ntags)
+            COUNT[f"2nd {alts[0]['evidence']}"] += 1
+        elif h and h.get("fallback") and _fallback_ok(h, ctx):
+            fid = int(re.sub(r"\D", "", (h.get("fallback_url") or "").rsplit("=", 1)[-1]) or 0) or None
+            w = alt_words(fid, side, ctx[2] if ctx else None) if fid else ""
+            c2 = f"*{why}:* [{h['fallback']}]({h['fallback_url']}), not raced" + (f"<br>{w}" if w else "")
+            COUNT["2nd not raced (a fallback named)"] += 1
+        else:
+            c2 = "not raced"
+            COUNT["2nd not raced"] += 1
+        if len(alts) > 1:
+            c3 = _alt_cell(alts[1], side, unit, row, rows, on, first=alts[0], where=where, key=ctx[2] if ctx else None, tags=ntags)
+            COUNT[f"3rd {alts[1]['evidence']}"] += 1
+            if abs(alts[1]["less"] - alts[0]["less"]) < SAME:
+                COUNT["3rd about the same as the 2nd"] += 1
+        else:
+            c3 = "not raced"
+            COUNT["3rd not raced"] += 1
+        best = f"[{row['name']}" + (f" ({ntags[row['id']]})" if row.get("id") in ntags else "") + f"]({row['url']}){tags}"
+        if LIST_LAYOUT == "B":
+            o.append(f"| {row['slot']} | {best}<br>{sw}" + (f"<br>Enchant: {ench}" if ench != "-" else "") + f" | {c2} | {c3} |")
+        else:
+            o.append(f"| {row['slot']} | {best} | {sw} | {ench} | {c2} | {c3} |")
+    return o
+
+
+REPORT_CHANGES = False   # the report script's switch: list each 2nd and 3rd cell the lists' rules of today change, with the cause
+CHANGES = []
+
+
+def _fallback_ok(h, ctx):
+    """A hard row's named fallback, when the list's rules of today admit it (the Delegator's finding 1); counted when they do not."""
+    fid = int(re.sub(r"\D", "", (h.get("fallback_url") or "").rsplit("=", 1)[-1]) or 0) or None
+    if not ctx or not fid:
+        return True
+    w = why_out(str(ctx[2]), fid)
+    if w:
+        COUNT[f"fallback out: {w}"] += 1
+        CHANGES.append(("fallback", w, f"{ctx[0]}|{ctx[1]}|{ctx[2]}: {h['fallback']}"))
+    return not w
+
+
+def name_tags(ids):
+    """{id: suffix} telling apart items of one name (the guide export's rule, characters/addon_guide.disambiguate): the required
+    level when it separates them, else the class the rewarding quest asks for, else the side, else the item id."""
+    db = _items()
+    lv = {i: (db.get(i) or {}).get("reqLvl") for i in ids}
+    if all(lv.values()) and len(set(lv.values())) == len(ids):
+        return {i: f"level {lv[i]}" for i in ids}
+    AG = _guide()
+    cl = {i: AG.CLASS_BITS.get(AG._QCLASS.get(-i, 0)) for i in ids}
+    if all(cl.values()) and len(set(cl.values())) == len(ids):
+        return cl
+    sd = {i: item_side(i) for i in ids}
+    if all(sd.values()) and len(set(sd.values())) == len(ids):
+        return {i: v.capitalize() for i, v in sd.items()}
+    return {i: f"item {i}" for i in ids}
+
+
+ALT_NOTE = ("2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on "
+            "2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 "
+            "or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined "
+            "gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell "
+            "says which.")
+
+
+def list_rows_one(rows, ctx=None):
     """A list set's table: Slot | Item | From | Enchant; PvP items and profession-bound crafts marked. `ctx` (class, spec, list key): the
     raced runner-ups (2026-12-01, the audit session's read, findings 10 and 11): a hard row's "otherwise" is the raced runner-up with its
     gap wherever a race exists ("not raced" only where none does), and an auction buy of 100 gold or more gets the best raced item of the
@@ -759,9 +1209,9 @@ def lists_section(cls, spec_name, role=None, lacks=None):
                 head = f"**{lab}**" + (f" ({L[k]['dps']:.0f})" if L[k].get("dps") else "")
                 d_ = beyond_raid(L, k, lab) if t == "bis" else None
                 ld_ = lord_diff(L, k, lab) if t == "bis" else ""
-                o += [head, ""] + ([f"It differs from True Pre-BiS in {ld_}.", ""] if ld_ else []) + ([f"This set also{d_}", ""] if d_ else []) + list_rows(L[k]["rows"], (cls, spec_name, k, frozenset(r_["id"] for r_ in L[k]["rows"]))) + [""] + list_facts(L[k]) + [""]
+                o += [head, ""] + ([f"It differs from True Pre-BiS in {ld_}.", ""] if ld_ else []) + ([f"This set also{d_}", ""] if d_ else []) + list_rows(L[k]["rows"], (cls, spec_name, k, frozenset(r_["id"] for r_ in L[k]["rows"]), role), L[k].get("sets_on")) + [""] + list_facts(L[k]) + [""]
         else:
-            o += list_rows(x["rows"], (cls, spec_name, t, frozenset(r_["id"] for r_ in x["rows"]))) + [""] + list_facts(x) + [""]
+            o += list_rows(x["rows"], (cls, spec_name, t, frozenset(r_["id"] for r_ in x["rows"]), role), x.get("sets_on")) + [""] + list_facts(x) + [""]
         rv = x.get("rank_variant")
         rd = (rv or {}).get("dps") or {}
         rg = [rd[sd]["rank"] / rd[sd]["main"] - 1 for sd in rd if (rd[sd] or {}).get("main")]
@@ -796,7 +1246,7 @@ def lists_section(cls, spec_name, role=None, lacks=None):
             ld_ = lord_diff(L, nk, "without PvP rewards") if t == "bis" else ""
             o += [f"**{LIST_NAME[t]} without PvP rewards** (the set most players can wear now):", ""] + (
                 [f"It differs from True Pre-BiS in {ld_}.", ""] if ld_ else []) + ([f"This set also{d_}", ""] if d_ else [])
-            o += list_rows(L[nk]["rows"], (cls, spec_name, nk, frozenset(r_["id"] for r_ in L[nk]["rows"]))) + [""] + list_facts(L[nk]) + [""]
+            o += list_rows(L[nk]["rows"], (cls, spec_name, nk, frozenset(r_["id"] for r_ in L[nk]["rows"]), role), L[nk].get("sets_on")) + [""] + list_facts(L[nk]) + [""]
     foot = []
     # (2026-11-24, the audit session's page read item 4: no page says work is in progress that is not) the budgets as made, and this
     # page's own close calls by count; the second pass at the full budgets has not run
@@ -814,6 +1264,8 @@ def lists_section(cls, spec_name, role=None, lacks=None):
     ns = sorted({r["name"] for k in L for r in L[k]["rows"] if r.get("effect_not_simulated")})
     if ns:
         foot.append("Effects not simulated (the item counts for its stats only): " + ", ".join(ns) + ".")
+    if LIST_LAYOUT != "one":   # (2026-12-11, the Delegator's F1) what the 2nd and 3rd best columns rest on, once a page
+        foot.append(ALT_NOTE)
     if lacks:
         foot.append(lacks)
     if foot:
