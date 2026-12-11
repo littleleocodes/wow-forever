@@ -474,7 +474,7 @@ def side_sets(cls, tier, entry_name, e, talents, pick, items, w, wf, ref, repo, 
     a stale side set goes."""
     ctx = GT.rules_ctx(zones, repo)
     of = sorted({f"{db[x['id']]['name']} ({GT.GL.faction_of(db[x['id']], ctx)})" for x in items if x.get("id") in db and GT.GL.faction_of(db[x["id"]], ctx)})
-    for side in ("Alliance", "Horde"):
+    for side in () if GT.GL.ALLIANCE_ONLY else ("Alliance", "Horde"):   # (2026-12-11) the user: Alliance only, no faction set
         key, p = f"{tier}-{side.lower()}", set_path(cls, tier, a.smoke, a.armor, side)
         if not of:
             out.pop(key, None)

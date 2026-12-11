@@ -43,7 +43,7 @@ ML = HERE / "ml"
 VARIANTS = json.load(open(HERE / "weapon-variants.json", encoding="utf-8"))["variants"]   # (2026-11-30) make_lists --variant <key>
 STATE = HERE.parent / "deep-runs" / "make-lists-state.json"
 LISTS = ("dungeon", "prebis", "bis")
-SIDES = ("Alliance", "Horde")
+SIDES = ()   # (2026-12-11) the user: "Alliance only"; one list each, made from an Alliance pool (gear_lists.ALLIANCE_ONLY), no faction set
 KEEP = ("list", "rules", "entry", "gear", "date", "setting", "chosen", "ilvl", "trinkets", "names", "race_seed1", "confirm_seed2", "weights",
         "weapons", "set_pieces", "enchants", "kinds", "marks", "faction_alternatives", "pvp_alternatives", "currency_cost") + GT.LIST_RECORD_FIELDS
 MINUTES = {"hunter": 3.3, "rogue": 2.0, "warrior": 2.0, "shaman": 1.5, "paladin": 1.5, "druid": 1.2, "mage": 0.7, "warlock": 0.7, "priest": 0.7}
@@ -955,7 +955,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("classes", nargs="*")
     ap.add_argument("--spec", nargs="*", default=[])
-    ap.add_argument("--phases", default="lists,down,nopvp,sides,tanks-healers,check,rank")
+    ap.add_argument("--phases", default="lists,down,nopvp,tanks-healers,check,rank")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--variant", choices=sorted(VARIANTS), help="(2026-11-30, the audit session's variant design) one weapon variant's True "
                                                              "Pre-BiS set (raidsim/weapon-variants.json), the lists phase only")

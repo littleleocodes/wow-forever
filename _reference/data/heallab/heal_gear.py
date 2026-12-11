@@ -574,7 +574,7 @@ def run_spec(cls, spec, a, B, rec, out_dir):
             # (2026-12-11, the combined gear run; page-audit S63) the list's Alliance and Horde sets when its set holds an item only one
             # side can have: the side's pool picked by the same weights, against the list's set with its other-side items re-filled
             of = [gs[0][x["id"]]["name"] for x in chosen if x and x.get("id") in gs[0] and GT.GL.faction_of(gs[0][x["id"]], ctx)]
-            for side in ("Alliance", "Horde"):
+            for side in () if GT.GL.ALLIANCE_ONLY else ("Alliance", "Horde"):   # (2026-12-11) the user: Alliance only, no faction set
                 sp = out_dir / f"{cls}-{spec_slug(cls, spec)}-{tier}-{side.lower()}.gear.json"
                 if not of:
                     sp.unlink(missing_ok=True)

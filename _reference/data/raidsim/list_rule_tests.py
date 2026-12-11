@@ -30,6 +30,10 @@ CASES = [
     (276404, "Masterwork Crimson Hammer", ["dungeon", "prebis", "bis"], [], LIVE),
     (280045, "Regal Direhorn Drape", ["dungeon", "prebis", "bis"], [], "a Forever dungeon's drop read on 2026-12-11: 859 of 2,639 kills"),
     (284262, "Howling Hide", ["prebis", "bis"], ["dungeon"], "a rare open-world creature's drop"),
+    (12543, "Songstone of Ironforge", ["dungeon", "prebis", "bis"], [], "an Alliance quest reward (the user, 2026-12-11: Alliance only)"),
+    (12545, "Eye of Orgrimmar", [], ["dungeon", "prebis", "bis"], "the Horde's copy (the user, 2026-12-11: Alliance only)"),
+    (22673, "Outrider's Chain Leggings", [], ["dungeon", "prebis", "bis"], "the Horde's copy (the user, 2026-12-11: Alliance only)"),
+    (16022, "Arcanite Dragonling", [], ["dungeon", "prebis", "bis"], "worn for a use with a 60-minute cooldown (the Delegator, 2026-12-11)"),
     (278419, "Old Gloomlurker Eye", ["bis"], ["dungeon", "prebis"], RAID),
     (17068, "Deathbringer", ["bis"], ["dungeon", "prebis"], RAID),
     (20682, "Elemental Focus Band", [], ["dungeon", "prebis", "bis"], "an Abyssal lord's drop: no kill seen (2026-12-11)"),
@@ -49,7 +53,8 @@ def main():
     db, zones = GT.load_db(repo)
     ctx = GT.rules_ctx(zones, repo)
     bad = 0
-    raid = [(i, r["name"], ["bis"] if r["seen"] else [], ["dungeon", "prebis"] + ([] if r["seen"] else ["bis"]), RAID) for i, r in GL.raid_sources().items()]
+    raid = [(i, r["name"], ["bis"] if r["seen"] else [], ["dungeon", "prebis"] + ([] if r["seen"] else ["bis"]), RAID) for i, r in GL.raid_sources().items()
+            if not GL.long_use(db.get(i) or {})]   # (2026-12-11) Gift of Cenarius: used every 30 minutes and not worn at all
     for iid, name, yes, no, why in CASES + raid:
         it = db.get(iid)
         if not it:

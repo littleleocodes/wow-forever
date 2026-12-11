@@ -25,6 +25,7 @@ for f in sorted((D / "raidsim/ml").glob("*.json")):
     if ch and write: f.write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8")
 st = M.load_state(); n = 0
 for k, v in st.items():
+    if k.count("|") != 2: print("state key", k, v.get("fp")); continue
     c, s, step = k.split("|")
     if v.get("fp") == F0 and step not in bad_steps.get((c, s), set()):
         v["fp"] = F1; n += 1

@@ -31,6 +31,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path[:0] = [str(HERE)]
 import bind_types as BT  # noqa: E402
+import wear_skill  # noqa: E402
 
 LISTS = ("bis", "prebis", "dungeon")
 LABEL = {"bis": "True BiS", "prebis": "True Pre-BiS", "dungeon": "Easy Pre-BiS"}
@@ -1022,12 +1023,35 @@ def higher_brackets(it, ctx):
     return [x for x in (ctx.get("brackets") or {}).get(bracket_key(it), []) if x["id"] != it["id"] and (x.get("reqLvl") or 0) > lv]
 
 
+# (2026-12-11, the Delegator's ruling) the lists rank what a set is worth on every boss, and the simulator presses a use at every pull:
+# an item worn for a use with a cooldown of 30 minutes or more is in no list (the pages name it in a note instead)
+LONG_USE_MS = 30 * 60 * 1000
+
+
+def long_use(it):
+    """The longest use cooldown in ms of an item worn for that use (30 minutes or more; no stats but armor, no weapon damage), else 0."""
+    cd = max([int((e.get("onUse") or {}).get("cooldownMs") or 0) for e in it.get("itemEffects") or []] or [0])
+    if cd < LONG_USE_MS:
+        return 0
+    o = (it.get("scalingOptions") or {}).get("0") or {}
+    if o.get("weaponDamageMax") or any(v for k, v in (o.get("stats") or {}).items() if str(k) != "27"):
+        return 0
+    return cd
+
+
+# (2026-12-11) the user: "Alliance only, no friend uses Horde so it can be totally scraped". No list takes an item only the Horde can get
+# (faction_of); no faction set is made (make_lists.SIDES). The 796 items of that day: deep-runs/r1211/horde-removal-1211.md.
+ALLIANCE_ONLY = True
+
+
 def lists_of(it, ctx):
     """The lists the item is in (a frozenset of "bis", "prebis", "dungeon"). A lower bracket of an item is in no list a higher bracket of
     it from the same source is in (2026-12-01, the audit session's ruling: same name, slot and source, a lower required level: superseded;
     a level-60 list holds the top bracket it can)."""
     q = it.get("quality", 0)
-    if q < 2 or q >= 5 or it["id"] in ctx["G"].SUSPECT_ITEMS:
+    if q < 2 or q >= 5 or it["id"] in ctx["G"].SUSPECT_ITEMS or long_use(it):
+        return NONE
+    if ALLIANCE_ONLY and faction_of(it, ctx) == "Horde":
         return NONE
     out, kinds = set(), set()
     for k, _ in item_kinds(it, ctx):
@@ -1322,6 +1346,8 @@ def marks(items, lst, db, ctx):
         srcs = it.get("sources") or []
         if srcs and all("crafted" in s for s in srcs) and (ctx["bind"].get(it["id"]) or {}).get("bind") == 1:
             m["profession"] = ctx["professions"].get(int(srcs[0]["crafted"].get("profession") or 0), "the profession")
+        if wear_skill.need(it["id"]):   # (2026-12-11, the Delegator's ruling) the client asks a profession to wear it: marked, still eligible
+            m["profession"] = wear_skill.need(it["id"])[0]
         by_spell, by_item = ctx["client_reagents"]
         watch = sorted({WATCH_MATS[r] for sp in by_item.get(it["id"], []) for r in by_spell.get(sp, set()) if r in WATCH_MATS})
         if watch:
