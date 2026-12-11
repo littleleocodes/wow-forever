@@ -61,6 +61,11 @@ def page_picks(classes):
     """{(class, spec): (build id, entry)}: each raid page's damage pick as the pages show it (render_modes.rank_builds through
     page_stat_weights.py --list, in its own process: the page code and the simulator share the module name `run`)."""
     cls = classes or "druid hunter mage paladin priest rogue shaman warlock warrior".split()
+    frozen = os.environ.get("WOW_FOREVER_PAGE_PICKS")
+    if frozen:   # (2026-12-11) a lane that makes a class in several runs: the picks as the pages showed them at its launch (--list's json),
+        #            since a page record raced in a set the lane has remade is no longer readable (page_setting.py races it again at the end)
+        d = json.load(open(frozen, encoding="utf-8"))
+        return {(c, s): (b["id"], e) for c in cls for s, b, e in d[c]}
     r = subprocess.run([sys.executable, str(HERE / "page_stat_weights.py"), "--list", *cls], capture_output=True, text=True, cwd=str(ROOT))
     if r.returncode:
         raise SystemExit(f"make_lists: the page picks could not be read: {r.stderr[-800:]}")

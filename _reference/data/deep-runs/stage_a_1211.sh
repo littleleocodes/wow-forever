@@ -7,6 +7,7 @@
 export PATH="/usr/bin:/bin:/mingw64/bin:$PATH"
 export PYTHONIOENCODING=utf-8 WOW_FOREVER_NO_RACIALS=1
 export WOW_FOREVER_BEFORE_DIR=F:/wow-forever/_reference/data/deep-runs/r1211/before/tiers
+export WOW_FOREVER_PAGE_PICKS=F:/wow-forever/_reference/data/deep-runs/r1211/page-picks-1211.json   # the pushed pages' picks (make_lists.page_picks)
 unset WOW_FOREVER_GEAR_BUDGET WOW_FOREVER_SIM WOW_FOREVER_MAKER_TARGET
 cd F:/wow-forever || exit 1
 L=_reference/data/deep-runs; R=_reference/data/raidsim; W=$L/r1211; M=$W/sa
