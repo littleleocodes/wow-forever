@@ -2,10 +2,10 @@
  "version": 2,
  "sample": false,
  "made": "2026-12-10",
- "commit": "0ee80530",
+ "commit": "d69838d6",
  "pin": "14ebe87351",
  "values_made": "2026-12-10 15:40",
- "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at 0ee80530: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
+ "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at d69838d6: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
  "items": {
   "647": {
    "name": "Destiny",
@@ -159,7 +159,16 @@
    "name": "Brain Hacker",
    "quality": 4,
    "pvp": false,
-   "sources": []
+   "sources": [
+    {
+     "kind": "auction",
+     "key": "auction",
+     "group": "Auction house",
+     "text": "auction house",
+     "page_text": "auction house",
+     "basis": "listed on the user's realm auction house, 2026-11 to 2026-12-10 (API history)"
+    }
+   ]
   },
   "1443": {
    "name": "Jeweled Amulet of Cainwyn",
@@ -314,7 +323,16 @@
    "name": "Dwarven Hand Cannon",
    "quality": 4,
    "pvp": false,
-   "sources": []
+   "sources": [
+    {
+     "kind": "auction",
+     "key": "auction",
+     "group": "Auction house",
+     "text": "auction house",
+     "page_text": "auction house",
+     "basis": "listed on the user's realm auction house, 2026-11 to 2026-12-10 (API history)"
+    }
+   ]
   },
   "2100": {
    "name": "Precisely Calibrated Boomstick",
@@ -414,7 +432,16 @@
    "name": "Shadowblade",
    "quality": 4,
    "pvp": false,
-   "sources": []
+   "sources": [
+    {
+     "kind": "auction",
+     "key": "auction",
+     "group": "Auction house",
+     "text": "auction house",
+     "page_text": "auction house",
+     "basis": "listed on the user's realm auction house, 2026-11 to 2026-12-10 (API history)"
+    }
+   ]
   },
   "2243": {
    "name": "Hand of Edward the Odd",
@@ -498,7 +525,16 @@
    "name": "Eye of Flame",
    "quality": 4,
    "pvp": false,
-   "sources": []
+   "sources": [
+    {
+     "kind": "auction",
+     "key": "auction",
+     "group": "Auction house",
+     "text": "auction house",
+     "page_text": "auction house",
+     "basis": "listed on the user's realm auction house, 2026-11 to 2026-12-10 (API history)"
+    }
+   ]
   },
   "6622": {
    "name": "Sword of Zeal",
@@ -647,7 +683,7 @@
      "quest_name": "The Morrow Stone",
      "done_in": "Feralas",
      "side": "alliance",
-     "page_text": "quest: The Morrow Stone, Feralas"
+     "page_text": "quest: The Morrow Stone, Feralas (Alliance)"
     }
    ]
   },
@@ -1034,7 +1070,7 @@
      "kind": "vendor",
      "key": "vendor:8737",
      "group": "Linken",
-     "text": "sold by Linken",
+     "text": "sold by Linken, 8g 3s 8c",
      "npc_id": 8737,
      "npc_name": "Linken",
      "zone": "Un'Goro Crater",
@@ -1181,7 +1217,7 @@
      "quest_name": "The Princess's Surprise",
      "done_in": "Blackrock Depths",
      "side": "alliance",
-     "page_text": "quest: The Princess's Surprise, Blackrock Depths"
+     "page_text": "quest: The Princess's Surprise, Blackrock Depths (Alliance)"
     }
    ]
   },
@@ -1737,7 +1773,16 @@
    "name": "Mageflame Cloak",
    "quality": 3,
    "pvp": false,
-   "sources": []
+   "sources": [
+    {
+     "kind": "auction",
+     "key": "auction",
+     "group": "Auction house",
+     "text": "auction house",
+     "page_text": "auction house",
+     "basis": "listed on the user's realm auction house, 2026-11 to 2026-12-10 (API history)"
+    }
+   ]
   },
   "13023": {
    "name": "Eaglehorn Long Bow",
@@ -1791,7 +1836,16 @@
    "name": "Heartseeking Crossbow",
    "quality": 3,
    "pvp": false,
-   "sources": []
+   "sources": [
+    {
+     "kind": "auction",
+     "key": "auction",
+     "group": "Auction house",
+     "text": "auction house",
+     "page_text": "auction house",
+     "basis": "listed on the user's realm auction house, 2026-11 to 2026-12-10 (API history)"
+    }
+   ]
   },
   "13098": {
    "name": "Painweaver Band",
@@ -1815,13 +1869,31 @@
    "name": "Spaulders of the Unseen",
    "quality": 3,
    "pvp": false,
-   "sources": []
+   "sources": [
+    {
+     "kind": "auction",
+     "key": "auction",
+     "group": "Auction house",
+     "text": "auction house",
+     "page_text": "auction house",
+     "basis": "listed on the user's realm auction house, 2026-11 to 2026-12-10 (API history)"
+    }
+   ]
   },
   "13120": {
    "name": "Deepfury Bracers",
    "quality": 3,
    "pvp": false,
-   "sources": []
+   "sources": [
+    {
+     "kind": "auction",
+     "key": "auction",
+     "group": "Auction house",
+     "text": "auction house",
+     "page_text": "auction house",
+     "basis": "listed on the user's realm auction house, 2026-11 to 2026-12-10 (API history)"
+    }
+   ]
   },
   "13141": {
    "name": "Tooth of Gnarr",
@@ -2645,7 +2717,7 @@
      "quest_name": "Warlord's Command",
      "done_in": "Blackrock Spire",
      "side": "horde",
-     "page_text": "quest: Warlord's Command or Maxwell's Mission, Blackrock Spire"
+     "page_text": "quest: Maxwell's Mission (Alliance) or quest: Warlord's Command (Horde), Blackrock Spire"
     },
     {
      "kind": "quest",
@@ -3058,7 +3130,16 @@
    "name": "Alcor's Sunrazor",
    "quality": 4,
    "pvp": false,
-   "sources": []
+   "sources": [
+    {
+     "kind": "auction",
+     "key": "auction",
+     "group": "Auction house",
+     "text": "auction house",
+     "page_text": "auction house",
+     "basis": "listed on the user's realm auction house, 2026-11 to 2026-12-10 (API history)"
+    }
+   ]
   },
   "14558": {
    "name": "Lady Maye's Pendant",
@@ -4055,7 +4136,7 @@
      "quest_name": "The Eye of Command",
      "done_in": "Alterac Valley",
      "side": "alliance",
-     "page_text": "reputation (Revered or Exalted), quest: The Eye of Command, Alterac Valley"
+     "page_text": "reputation (Revered or Exalted), quest: The Eye of Command, Alterac Valley (Alliance)"
     },
     {
      "kind": "craft",
@@ -4683,7 +4764,7 @@
      "quest_name": "For All To See",
      "done_in": "Orgrimmar",
      "side": "horde",
-     "page_text": "quest: For All To See or Celebrating Good Times, Orgrimmar"
+     "page_text": "Onyxia's Lair, quest: Celebrating Good Times (Alliance) or quest: For All To See (Horde), Orgrimmar"
     },
     {
      "kind": "quest",
@@ -4695,7 +4776,8 @@
      "done_in": "Stormwind City",
      "side": "alliance"
     }
-   ]
+   ],
+   "opens": "2026-12-09"
   },
   "18404": {
    "name": "Onyxia Tooth Pendant",
@@ -4711,7 +4793,7 @@
      "quest_name": "For All To See",
      "done_in": "Orgrimmar",
      "side": "horde",
-     "page_text": "quest: For All To See or Celebrating Good Times, Orgrimmar"
+     "page_text": "Onyxia's Lair, quest: Celebrating Good Times (Alliance) or quest: For All To See (Horde), Orgrimmar"
     },
     {
      "kind": "quest",
@@ -4723,7 +4805,8 @@
      "done_in": "Stormwind City",
      "side": "alliance"
     }
-   ]
+   ],
+   "opens": "2026-12-09"
   },
   "18405": {
    "name": "Belt of the Archmage",
@@ -4948,7 +5031,7 @@
      "quest_name": "Frost Shock and You",
      "done_in": "Dire Maul",
      "side": "horde",
-     "page_text": "quest: Frost Shock and You, Dire Maul"
+     "page_text": "quest: Frost Shock and You, Dire Maul (Horde)"
     }
    ]
   },
@@ -5929,7 +6012,7 @@
      "kind": "vendor",
      "key": "vendor:13218",
      "group": "Grunnda Wolfheart",
-     "text": "sold by Grunnda Wolfheart",
+     "text": "sold by Grunnda Wolfheart, 4g 84s 2c",
      "npc_id": 13218,
      "npc_name": "Grunnda Wolfheart",
      "zone": "Alterac Valley",
@@ -5938,13 +6021,13 @@
       "currency": "copper",
       "amount": 48402
      },
-     "page_text": "vendor"
+     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Honored), sold by Grunnda Wolfheart, 4g 84s 2c"
     },
     {
      "kind": "vendor",
      "key": "vendor:13219",
      "group": "Jekyll Flandring",
-     "text": "sold by Jekyll Flandring",
+     "text": "sold by Jekyll Flandring, 5g 78s 57c",
      "npc_id": 13219,
      "npc_name": "Jekyll Flandring",
      "zone": "Alterac Mountains",
@@ -5965,7 +6048,7 @@
      "kind": "vendor",
      "key": "vendor:13216",
      "group": "Gaelden Hammersmith",
-     "text": "sold by Gaelden Hammersmith",
+     "text": "sold by Gaelden Hammersmith, 4g 74s 42c",
      "npc_id": 13216,
      "npc_name": "Gaelden Hammersmith",
      "zone": "Alterac Valley",
@@ -5974,13 +6057,13 @@
       "currency": "copper",
       "amount": 47442
      },
-     "page_text": "battleground (Stormpike Guard, Honored), sold by Gaelden Hammersmith"
+     "page_text": "battleground (Stormpike Guard, Honored), sold by Gaelden Hammersmith, 4g 74s 42c"
     },
     {
      "kind": "vendor",
      "key": "vendor:13217",
      "group": "Thanthaldis Snowgleam",
-     "text": "sold by Thanthaldis Snowgleam",
+     "text": "sold by Thanthaldis Snowgleam, 4g 49s 46c",
      "npc_id": 13217,
      "npc_name": "Thanthaldis Snowgleam",
      "zone": "Alterac Mountains",
@@ -6029,7 +6112,7 @@
      "kind": "vendor",
      "key": "vendor:13218",
      "group": "Grunnda Wolfheart",
-     "text": "sold by Grunnda Wolfheart",
+     "text": "sold by Grunnda Wolfheart, 30g 11s 71c",
      "npc_id": 13218,
      "npc_name": "Grunnda Wolfheart",
      "zone": "Alterac Valley",
@@ -6038,13 +6121,13 @@
       "currency": "copper",
       "amount": 301171
      },
-     "page_text": "vendor"
+     "page_text": "sold by Grunnda Wolfheart, 30g 11s 71c"
     },
     {
      "kind": "vendor",
      "key": "vendor:13219",
      "group": "Jekyll Flandring",
-     "text": "sold by Jekyll Flandring",
+     "text": "sold by Jekyll Flandring, 30g 31s 53c",
      "npc_id": 13219,
      "npc_name": "Jekyll Flandring",
      "zone": "Alterac Mountains",
@@ -6162,13 +6245,13 @@
      "quest_name": "Job Opening: Guard Captain of Revantusk Village",
      "done_in": "The Hinterlands",
      "side": "horde",
-     "page_text": "quest: Job Opening: Guard Captain of Revantusk Village, The Hinterlands"
+     "page_text": "quest: Job Opening: Guard Captain of Revantusk Village, The Hinterlands (Horde)"
     },
     {
      "kind": "vendor",
      "key": "vendor:14736",
      "group": "Primal Torntusk",
-     "text": "sold by Primal Torntusk",
+     "text": "sold by Primal Torntusk, 5g 10c",
      "npc_id": 14736,
      "npc_name": "Primal Torntusk",
      "zone": "The Hinterlands",
@@ -6194,7 +6277,7 @@
      "quest_name": "Wanted: Vile Priestess Hexx and Her Minions",
      "done_in": "The Hinterlands",
      "side": "horde",
-     "page_text": "quest: Wanted: Vile Priestess Hexx and Her Minions, The Hinterlands"
+     "page_text": "quest: Wanted: Vile Priestess Hexx and Her Minions, The Hinterlands (Horde)"
     }
    ]
   },
@@ -6223,7 +6306,7 @@
      "kind": "vendor",
      "key": "vendor:13216",
      "group": "Gaelden Hammersmith",
-     "text": "sold by Gaelden Hammersmith",
+     "text": "sold by Gaelden Hammersmith, 50g",
      "npc_id": 13216,
      "npc_name": "Gaelden Hammersmith",
      "zone": "Alterac Valley",
@@ -6232,13 +6315,13 @@
       "currency": "copper",
       "amount": 500000
      },
-     "page_text": "vendor"
+     "page_text": "sold by Gaelden Hammersmith, 50g"
     },
     {
      "kind": "vendor",
      "key": "vendor:13217",
      "group": "Thanthaldis Snowgleam",
-     "text": "sold by Thanthaldis Snowgleam",
+     "text": "sold by Thanthaldis Snowgleam, 47g 36s 84c",
      "npc_id": 13217,
      "npc_name": "Thanthaldis Snowgleam",
      "zone": "Alterac Mountains",
@@ -6252,7 +6335,7 @@
      "kind": "vendor",
      "key": "vendor:13218",
      "group": "Grunnda Wolfheart",
-     "text": "sold by Grunnda Wolfheart",
+     "text": "sold by Grunnda Wolfheart, 50g",
      "npc_id": 13218,
      "npc_name": "Grunnda Wolfheart",
      "zone": "Alterac Valley",
@@ -6266,7 +6349,7 @@
      "kind": "vendor",
      "key": "vendor:13219",
      "group": "Jekyll Flandring",
-     "text": "sold by Jekyll Flandring",
+     "text": "sold by Jekyll Flandring, 47g 36s 84c",
      "npc_id": 13219,
      "npc_name": "Jekyll Flandring",
      "zone": "Alterac Mountains",
@@ -6287,7 +6370,7 @@
      "kind": "vendor",
      "key": "vendor:13216",
      "group": "Gaelden Hammersmith",
-     "text": "sold by Gaelden Hammersmith",
+     "text": "sold by Gaelden Hammersmith, 50g",
      "npc_id": 13216,
      "npc_name": "Gaelden Hammersmith",
      "zone": "Alterac Valley",
@@ -6296,13 +6379,13 @@
       "currency": "copper",
       "amount": 500000
      },
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde)"
+     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde), 50g"
     },
     {
      "kind": "vendor",
      "key": "vendor:13218",
      "group": "Grunnda Wolfheart",
-     "text": "sold by Grunnda Wolfheart",
+     "text": "sold by Grunnda Wolfheart, 50g",
      "npc_id": 13218,
      "npc_name": "Grunnda Wolfheart",
      "zone": "Alterac Valley",
@@ -6316,7 +6399,7 @@
      "kind": "vendor",
      "key": "vendor:13217",
      "group": "Thanthaldis Snowgleam",
-     "text": "sold by Thanthaldis Snowgleam",
+     "text": "sold by Thanthaldis Snowgleam, 47g 36s 84c",
      "npc_id": 13217,
      "npc_name": "Thanthaldis Snowgleam",
      "zone": "Alterac Mountains",
@@ -6330,7 +6413,7 @@
      "kind": "vendor",
      "key": "vendor:13219",
      "group": "Jekyll Flandring",
-     "text": "sold by Jekyll Flandring",
+     "text": "sold by Jekyll Flandring, 47g 36s 84c",
      "npc_id": 13219,
      "npc_name": "Jekyll Flandring",
      "zone": "Alterac Mountains",
@@ -6351,7 +6434,7 @@
      "kind": "vendor",
      "key": "vendor:13216",
      "group": "Gaelden Hammersmith",
-     "text": "sold by Gaelden Hammersmith",
+     "text": "sold by Gaelden Hammersmith, 50g",
      "npc_id": 13216,
      "npc_name": "Gaelden Hammersmith",
      "zone": "Alterac Valley",
@@ -6360,13 +6443,13 @@
       "currency": "copper",
       "amount": 500000
      },
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde)"
+     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde), 50g"
     },
     {
      "kind": "vendor",
      "key": "vendor:13218",
      "group": "Grunnda Wolfheart",
-     "text": "sold by Grunnda Wolfheart",
+     "text": "sold by Grunnda Wolfheart, 50g",
      "npc_id": 13218,
      "npc_name": "Grunnda Wolfheart",
      "zone": "Alterac Valley",
@@ -6380,7 +6463,7 @@
      "kind": "vendor",
      "key": "vendor:13217",
      "group": "Thanthaldis Snowgleam",
-     "text": "sold by Thanthaldis Snowgleam",
+     "text": "sold by Thanthaldis Snowgleam, 47g 36s 84c",
      "npc_id": 13217,
      "npc_name": "Thanthaldis Snowgleam",
      "zone": "Alterac Mountains",
@@ -6394,7 +6477,7 @@
      "kind": "vendor",
      "key": "vendor:13219",
      "group": "Jekyll Flandring",
-     "text": "sold by Jekyll Flandring",
+     "text": "sold by Jekyll Flandring, 47g 36s 84c",
      "npc_id": 13219,
      "npc_name": "Jekyll Flandring",
      "zone": "Alterac Mountains",
@@ -6415,7 +6498,7 @@
      "kind": "vendor",
      "key": "vendor:13216",
      "group": "Gaelden Hammersmith",
-     "text": "sold by Gaelden Hammersmith",
+     "text": "sold by Gaelden Hammersmith, 79g 52s 97c",
      "npc_id": 13216,
      "npc_name": "Gaelden Hammersmith",
      "zone": "Alterac Valley",
@@ -6424,13 +6507,13 @@
       "currency": "copper",
       "amount": 795297
      },
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde)"
+     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde), 79g 52s 97c"
     },
     {
      "kind": "vendor",
      "key": "vendor:13218",
      "group": "Grunnda Wolfheart",
-     "text": "sold by Grunnda Wolfheart",
+     "text": "sold by Grunnda Wolfheart, 79g 52s 97c",
      "npc_id": 13218,
      "npc_name": "Grunnda Wolfheart",
      "zone": "Alterac Valley",
@@ -6444,7 +6527,7 @@
      "kind": "vendor",
      "key": "vendor:13217",
      "group": "Thanthaldis Snowgleam",
-     "text": "sold by Thanthaldis Snowgleam",
+     "text": "sold by Thanthaldis Snowgleam, 89g 47s 10c",
      "npc_id": 13217,
      "npc_name": "Thanthaldis Snowgleam",
      "zone": "Alterac Mountains",
@@ -6458,7 +6541,7 @@
      "kind": "vendor",
      "key": "vendor:13219",
      "group": "Jekyll Flandring",
-     "text": "sold by Jekyll Flandring",
+     "text": "sold by Jekyll Flandring, 89g 47s 10c",
      "npc_id": 13219,
      "npc_name": "Jekyll Flandring",
      "zone": "Alterac Mountains",
@@ -6479,7 +6562,7 @@
      "kind": "vendor",
      "key": "vendor:13216",
      "group": "Gaelden Hammersmith",
-     "text": "sold by Gaelden Hammersmith",
+     "text": "sold by Gaelden Hammersmith, 156g 49s",
      "npc_id": 13216,
      "npc_name": "Gaelden Hammersmith",
      "zone": "Alterac Valley",
@@ -6488,13 +6571,13 @@
       "currency": "copper",
       "amount": 1564900
      },
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde)"
+     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde), 156g 49s"
     },
     {
      "kind": "vendor",
      "key": "vendor:13218",
      "group": "Grunnda Wolfheart",
-     "text": "sold by Grunnda Wolfheart",
+     "text": "sold by Grunnda Wolfheart, 156g 49s",
      "npc_id": 13218,
      "npc_name": "Grunnda Wolfheart",
      "zone": "Alterac Valley",
@@ -6508,7 +6591,7 @@
      "kind": "vendor",
      "key": "vendor:13217",
      "group": "Thanthaldis Snowgleam",
-     "text": "sold by Thanthaldis Snowgleam",
+     "text": "sold by Thanthaldis Snowgleam, 148g 25s 36c",
      "npc_id": 13217,
      "npc_name": "Thanthaldis Snowgleam",
      "zone": "Alterac Mountains",
@@ -6522,7 +6605,7 @@
      "kind": "vendor",
      "key": "vendor:13219",
      "group": "Jekyll Flandring",
-     "text": "sold by Jekyll Flandring",
+     "text": "sold by Jekyll Flandring, 148g 25s 36c",
      "npc_id": 13219,
      "npc_name": "Jekyll Flandring",
      "zone": "Alterac Mountains",
@@ -6543,7 +6626,7 @@
      "kind": "vendor",
      "key": "vendor:13216",
      "group": "Gaelden Hammersmith",
-     "text": "sold by Gaelden Hammersmith",
+     "text": "sold by Gaelden Hammersmith, 75g 55s 55c",
      "npc_id": 13216,
      "npc_name": "Gaelden Hammersmith",
      "zone": "Alterac Valley",
@@ -6552,13 +6635,13 @@
       "currency": "copper",
       "amount": 755555
      },
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde)"
+     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde), 75g 55s 55c"
     },
     {
      "kind": "vendor",
      "key": "vendor:13218",
      "group": "Grunnda Wolfheart",
-     "text": "sold by Grunnda Wolfheart",
+     "text": "sold by Grunnda Wolfheart, 75g 55s 55c",
      "npc_id": 13218,
      "npc_name": "Grunnda Wolfheart",
      "zone": "Alterac Valley",
@@ -6572,7 +6655,7 @@
      "kind": "vendor",
      "key": "vendor:13217",
      "group": "Thanthaldis Snowgleam",
-     "text": "sold by Thanthaldis Snowgleam",
+     "text": "sold by Thanthaldis Snowgleam, 71g 57s 89c",
      "npc_id": 13217,
      "npc_name": "Thanthaldis Snowgleam",
      "zone": "Alterac Mountains",
@@ -6586,7 +6669,7 @@
      "kind": "vendor",
      "key": "vendor:13219",
      "group": "Jekyll Flandring",
-     "text": "sold by Jekyll Flandring",
+     "text": "sold by Jekyll Flandring, 71g 57s 89c",
      "npc_id": 13219,
      "npc_name": "Jekyll Flandring",
      "zone": "Alterac Mountains",
@@ -6669,7 +6752,7 @@
      "kind": "vendor",
      "key": "vendor:14754",
      "group": "Kelm Hargunth",
-     "text": "sold by Kelm Hargunth",
+     "text": "sold by Kelm Hargunth, 7g 50s",
      "npc_id": 14754,
      "npc_name": "Kelm Hargunth",
      "zone": "The Barrens",
@@ -6678,7 +6761,7 @@
       "currency": "copper",
       "amount": 75000
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Honored), sold by Kelm Hargunth"
+     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Honored), sold by Kelm Hargunth, 7g 50s"
     }
    ]
   },
@@ -6709,7 +6792,7 @@
      "kind": "vendor",
      "key": "vendor:14753",
      "group": "Illiyana Moonblaze",
-     "text": "sold by Illiyana Moonblaze",
+     "text": "sold by Illiyana Moonblaze, 7g 50s",
      "npc_id": 14753,
      "npc_name": "Illiyana Moonblaze",
      "zone": "Ashenvale",
@@ -6718,7 +6801,7 @@
       "currency": "copper",
       "amount": 75000
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Honored), sold by Illiyana Moonblaze"
+     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Honored), sold by Illiyana Moonblaze, 7g 50s"
     }
    ]
   },
@@ -6749,7 +6832,7 @@
      "kind": "vendor",
      "key": "vendor:14753",
      "group": "Illiyana Moonblaze",
-     "text": "sold by Illiyana Moonblaze",
+     "text": "sold by Illiyana Moonblaze, 8g 84s 97c",
      "npc_id": 14753,
      "npc_name": "Illiyana Moonblaze",
      "zone": "Ashenvale",
@@ -6758,13 +6841,13 @@
       "currency": "copper",
       "amount": 88497
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde)"
+     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde), 8g 84s 97c"
     },
     {
      "kind": "vendor",
      "key": "vendor:14754",
      "group": "Kelm Hargunth",
-     "text": "sold by Kelm Hargunth",
+     "text": "sold by Kelm Hargunth, 8g 84s 97c",
      "npc_id": 14754,
      "npc_name": "Kelm Hargunth",
      "zone": "The Barrens",
@@ -6785,7 +6868,7 @@
      "kind": "vendor",
      "key": "vendor:14753",
      "group": "Illiyana Moonblaze",
-     "text": "sold by Illiyana Moonblaze",
+     "text": "sold by Illiyana Moonblaze, 12g 11s 3c",
      "npc_id": 14753,
      "npc_name": "Illiyana Moonblaze",
      "zone": "Ashenvale",
@@ -6794,13 +6877,13 @@
       "currency": "copper",
       "amount": 121103
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde)"
+     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde), 12g 11s 3c"
     },
     {
      "kind": "vendor",
      "key": "vendor:14754",
      "group": "Kelm Hargunth",
-     "text": "sold by Kelm Hargunth",
+     "text": "sold by Kelm Hargunth, 12g 11s 3c",
      "npc_id": 14754,
      "npc_name": "Kelm Hargunth",
      "zone": "The Barrens",
@@ -6815,13 +6898,13 @@
   "19587": {
    "name": "Forest Stalker's Bracers",
    "quality": 4,
-   "pvp": false,
+   "pvp": true,
    "sources": [
     {
      "kind": "vendor",
      "key": "vendor:14753",
      "group": "Illiyana Moonblaze",
-     "text": "sold by Illiyana Moonblaze",
+     "text": "sold by Illiyana Moonblaze, 10g 9s 19c",
      "npc_id": 14753,
      "npc_name": "Illiyana Moonblaze",
      "zone": "Ashenvale",
@@ -6830,13 +6913,13 @@
       "currency": "copper",
       "amount": 100919
      },
-     "page_text": "vendor"
+     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde), 10g 9s 19c"
     },
     {
      "kind": "vendor",
      "key": "vendor:14754",
      "group": "Kelm Hargunth",
-     "text": "sold by Kelm Hargunth",
+     "text": "sold by Kelm Hargunth, 10g 9s 19c",
      "npc_id": 14754,
      "npc_name": "Kelm Hargunth",
      "zone": "The Barrens",
@@ -6885,7 +6968,7 @@
      "kind": "vendor",
      "key": "vendor:14753",
      "group": "Illiyana Moonblaze",
-     "text": "sold by Illiyana Moonblaze",
+     "text": "sold by Illiyana Moonblaze, 8g 75s 49c",
      "npc_id": 14753,
      "npc_name": "Illiyana Moonblaze",
      "zone": "Ashenvale",
@@ -6894,13 +6977,13 @@
       "currency": "copper",
       "amount": 87549
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde)"
+     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde), 8g 75s 49c"
     },
     {
      "kind": "vendor",
      "key": "vendor:14754",
      "group": "Kelm Hargunth",
-     "text": "sold by Kelm Hargunth",
+     "text": "sold by Kelm Hargunth, 8g 75s 49c",
      "npc_id": 14754,
      "npc_name": "Kelm Hargunth",
      "zone": "The Barrens",
@@ -6980,21 +7063,6 @@
    "pvp": true,
    "sources": [
     {
-     "kind": "vendor",
-     "key": "vendor:15127",
-     "group": "Samuel Hawke",
-     "text": "sold by Samuel Hawke",
-     "npc_id": 15127,
-     "npc_name": "Samuel Hawke",
-     "zone": "Arathi Highlands",
-     "cost": {
-      "kind": "copper",
-      "currency": "copper",
-      "amount": 56764
-     },
-     "page_text": "vendor"
-    },
-    {
      "kind": "reputation",
      "key": "faction:509",
      "group": "The League of Arathor",
@@ -7002,7 +7070,22 @@
      "faction_id": 509,
      "faction_name": "The League of Arathor",
      "standing": "Honored",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "battleground (The League of Arathor, Honored), The League of Arathor reputation"
+    },
+    {
+     "kind": "vendor",
+     "key": "vendor:15127",
+     "group": "Samuel Hawke",
+     "text": "sold by Samuel Hawke, 5g 67s 64c",
+     "npc_id": 15127,
+     "npc_name": "Samuel Hawke",
+     "zone": "Arathi Highlands",
+     "cost": {
+      "kind": "copper",
+      "currency": "copper",
+      "amount": 56764
+     }
     }
    ],
    "needs": {
@@ -7034,7 +7117,7 @@
      "kind": "vendor",
      "key": "vendor:15127",
      "group": "Samuel Hawke",
-     "text": "sold by Samuel Hawke",
+     "text": "sold by Samuel Hawke, 5g 69s 72c",
      "npc_id": 15127,
      "npc_name": "Samuel Hawke",
      "zone": "Arathi Highlands",
@@ -7063,7 +7146,7 @@
      "kind": "vendor",
      "key": "vendor:15127",
      "group": "Samuel Hawke",
-     "text": "sold by Samuel Hawke",
+     "text": "sold by Samuel Hawke, 8g 80s 66c",
      "npc_id": 15127,
      "npc_name": "Samuel Hawke",
      "zone": "Arathi Highlands",
@@ -7072,7 +7155,7 @@
       "currency": "copper",
       "amount": 88066
      },
-     "page_text": "vendor"
+     "page_text": "sold by Samuel Hawke (The League of Arathor, Honored), 8g 80s 66c"
     },
     {
      "kind": "reputation",
@@ -7114,7 +7197,7 @@
      "kind": "vendor",
      "key": "vendor:15127",
      "group": "Samuel Hawke",
-     "text": "sold by Samuel Hawke",
+     "text": "sold by Samuel Hawke, 7g 39s 21c",
      "npc_id": 15127,
      "npc_name": "Samuel Hawke",
      "zone": "Arathi Highlands",
@@ -7154,7 +7237,7 @@
      "kind": "vendor",
      "key": "vendor:15127",
      "group": "Samuel Hawke",
-     "text": "sold by Samuel Hawke",
+     "text": "sold by Samuel Hawke, 7g 41s 80c",
      "npc_id": 15127,
      "npc_name": "Samuel Hawke",
      "zone": "Arathi Highlands",
@@ -7194,7 +7277,7 @@
      "kind": "vendor",
      "key": "vendor:15127",
      "group": "Samuel Hawke",
-     "text": "sold by Samuel Hawke",
+     "text": "sold by Samuel Hawke, 5g 95s 57c",
      "npc_id": 15127,
      "npc_name": "Samuel Hawke",
      "zone": "Arathi Highlands",
@@ -7270,7 +7353,7 @@
      "kind": "vendor",
      "key": "vendor:15127",
      "group": "Samuel Hawke",
-     "text": "sold by Samuel Hawke",
+     "text": "sold by Samuel Hawke, 10g 28s 49c",
      "npc_id": 15127,
      "npc_name": "Samuel Hawke",
      "zone": "Arathi Highlands",
@@ -7310,7 +7393,7 @@
      "kind": "vendor",
      "key": "vendor:15127",
      "group": "Samuel Hawke",
-     "text": "sold by Samuel Hawke",
+     "text": "sold by Samuel Hawke, 12g 32s 74c",
      "npc_id": 15127,
      "npc_name": "Samuel Hawke",
      "zone": "Arathi Highlands",
@@ -7336,19 +7419,11 @@
    "pvp": true,
    "sources": [
     {
-     "kind": "vendor",
-     "key": "vendor:15127",
-     "group": "Samuel Hawke",
-     "text": "sold by Samuel Hawke",
-     "npc_id": 15127,
-     "npc_name": "Samuel Hawke",
-     "zone": "Arathi Highlands",
-     "cost": {
-      "kind": "copper",
-      "currency": "copper",
-      "amount": 123744
-     },
-     "page_text": "vendor"
+     "kind": "chain",
+     "key": "chain:tier-0.5",
+     "group": "Tier 0.5 chain",
+     "text": "Tier 0.5 chain, The League of Arathor reputation",
+     "page_text": "Tier 0.5 chain, The League of Arathor reputation"
     },
     {
      "kind": "reputation",
@@ -7359,6 +7434,20 @@
      "faction_name": "The League of Arathor",
      "standing": "Exalted",
      "side": "alliance"
+    },
+    {
+     "kind": "vendor",
+     "key": "vendor:15127",
+     "group": "Samuel Hawke",
+     "text": "sold by Samuel Hawke, 12g 37s 44c",
+     "npc_id": 15127,
+     "npc_name": "Samuel Hawke",
+     "zone": "Arathi Highlands",
+     "cost": {
+      "kind": "copper",
+      "currency": "copper",
+      "amount": 123744
+     }
     }
    ],
    "needs": {
@@ -7390,7 +7479,7 @@
      "kind": "vendor",
      "key": "vendor:15127",
      "group": "Samuel Hawke",
-     "text": "sold by Samuel Hawke",
+     "text": "sold by Samuel Hawke, 15g 94s 73c",
      "npc_id": 15127,
      "npc_name": "Samuel Hawke",
      "zone": "Arathi Highlands",
@@ -7466,7 +7555,7 @@
      "kind": "vendor",
      "key": "vendor:15127",
      "group": "Samuel Hawke",
-     "text": "sold by Samuel Hawke",
+     "text": "sold by Samuel Hawke, 55g 9s 95c",
      "npc_id": 15127,
      "npc_name": "Samuel Hawke",
      "zone": "Arathi Highlands",
@@ -7495,7 +7584,7 @@
      "kind": "vendor",
      "key": "vendor:15127",
      "group": "Samuel Hawke",
-     "text": "sold by Samuel Hawke",
+     "text": "sold by Samuel Hawke, 44g 23s 62c",
      "npc_id": 15127,
      "npc_name": "Samuel Hawke",
      "zone": "Arathi Highlands",
@@ -7504,7 +7593,7 @@
       "currency": "copper",
       "amount": 442362
      },
-     "page_text": "vendor"
+     "page_text": "sold by Samuel Hawke (The League of Arathor, Exalted), 44g 23s 62c"
     },
     {
      "kind": "reputation",
@@ -7721,7 +7810,7 @@
      "kind": "vendor",
      "key": "vendor:15126",
      "group": "Rutherford Twing",
-     "text": "sold by Rutherford Twing",
+     "text": "sold by Rutherford Twing, 8g 38s 77c",
      "npc_id": 15126,
      "npc_name": "Rutherford Twing",
      "zone": "Arathi Highlands",
@@ -7730,7 +7819,7 @@
       "currency": "copper",
       "amount": 83877
      },
-     "page_text": "vendor"
+     "page_text": "sold by Rutherford Twing (The Defilers, Honored), 8g 38s 77c"
     },
     {
      "kind": "reputation",
@@ -7772,7 +7861,7 @@
      "kind": "vendor",
      "key": "vendor:15126",
      "group": "Rutherford Twing",
-     "text": "sold by Rutherford Twing",
+     "text": "sold by Rutherford Twing, 6g 1s 91c",
      "npc_id": 15126,
      "npc_name": "Rutherford Twing",
      "zone": "Arathi Highlands",
@@ -7848,7 +7937,7 @@
      "kind": "vendor",
      "key": "vendor:15126",
      "group": "Rutherford Twing",
-     "text": "sold by Rutherford Twing",
+     "text": "sold by Rutherford Twing, 7g 1s 49c",
      "npc_id": 15126,
      "npc_name": "Rutherford Twing",
      "zone": "Arathi Highlands",
@@ -7923,7 +8012,7 @@
      "kind": "vendor",
      "key": "vendor:15126",
      "group": "Rutherford Twing",
-     "text": "sold by Rutherford Twing",
+     "text": "sold by Rutherford Twing, 7g 17s 83c",
      "npc_id": 15126,
      "npc_name": "Rutherford Twing",
      "zone": "Arathi Highlands",
@@ -8071,7 +8160,7 @@
      "kind": "vendor",
      "key": "vendor:15126",
      "group": "Rutherford Twing",
-     "text": "sold by Rutherford Twing",
+     "text": "sold by Rutherford Twing, 5g 61s 48c",
      "npc_id": 15126,
      "npc_name": "Rutherford Twing",
      "zone": "Arathi Highlands",
@@ -8111,7 +8200,7 @@
      "kind": "vendor",
      "key": "vendor:15126",
      "group": "Rutherford Twing",
-     "text": "sold by Rutherford Twing",
+     "text": "sold by Rutherford Twing, 50g 45s 98c",
      "npc_id": 15126,
      "npc_name": "Rutherford Twing",
      "zone": "Arathi Highlands",
@@ -8301,7 +8390,7 @@
      "kind": "vendor",
      "key": "vendor:13216",
      "group": "Gaelden Hammersmith",
-     "text": "sold by Gaelden Hammersmith",
+     "text": "sold by Gaelden Hammersmith, 75g 55s 55c",
      "npc_id": 13216,
      "npc_name": "Gaelden Hammersmith",
      "zone": "Alterac Valley",
@@ -8310,13 +8399,13 @@
       "currency": "copper",
       "amount": 755555
      },
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde)"
+     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or sold by Grunnda Wolfheart (Horde), 75g 55s 55c"
     },
     {
      "kind": "vendor",
      "key": "vendor:13218",
      "group": "Grunnda Wolfheart",
-     "text": "sold by Grunnda Wolfheart",
+     "text": "sold by Grunnda Wolfheart, 75g 55s 55c",
      "npc_id": 13218,
      "npc_name": "Grunnda Wolfheart",
      "zone": "Alterac Valley",
@@ -8330,7 +8419,7 @@
      "kind": "vendor",
      "key": "vendor:13217",
      "group": "Thanthaldis Snowgleam",
-     "text": "sold by Thanthaldis Snowgleam",
+     "text": "sold by Thanthaldis Snowgleam, 71g 57s 89c",
      "npc_id": 13217,
      "npc_name": "Thanthaldis Snowgleam",
      "zone": "Alterac Mountains",
@@ -8344,7 +8433,7 @@
      "kind": "vendor",
      "key": "vendor:13219",
      "group": "Jekyll Flandring",
-     "text": "sold by Jekyll Flandring",
+     "text": "sold by Jekyll Flandring, 71g 57s 89c",
      "npc_id": 13219,
      "npc_name": "Jekyll Flandring",
      "zone": "Alterac Mountains",
@@ -8365,7 +8454,7 @@
      "kind": "vendor",
      "key": "vendor:14753",
      "group": "Illiyana Moonblaze",
-     "text": "sold by Illiyana Moonblaze",
+     "text": "sold by Illiyana Moonblaze, 4g",
      "npc_id": 14753,
      "npc_name": "Illiyana Moonblaze",
      "zone": "Ashenvale",
@@ -8374,13 +8463,13 @@
       "currency": "copper",
       "amount": 40000
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Friendly), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde)"
+     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Friendly), sold by Illiyana Moonblaze (Alliance) or sold by Kelm Hargunth (Horde), 4g"
     },
     {
      "kind": "vendor",
      "key": "vendor:14754",
      "group": "Kelm Hargunth",
-     "text": "sold by Kelm Hargunth",
+     "text": "sold by Kelm Hargunth, 4g",
      "npc_id": 14754,
      "npc_name": "Kelm Hargunth",
      "zone": "The Barrens",
@@ -9176,7 +9265,7 @@
      "kind": "vendor",
      "key": "vendor:14754",
      "group": "Kelm Hargunth",
-     "text": "sold by Kelm Hargunth",
+     "text": "sold by Kelm Hargunth, 25g 4s 60c",
      "npc_id": 14754,
      "npc_name": "Kelm Hargunth",
      "zone": "The Barrens",
@@ -9185,7 +9274,7 @@
       "currency": "copper",
       "amount": 250460
      },
-     "page_text": "battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth"
+     "page_text": "battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth, 25g 4s 60c"
     }
    ]
   },
@@ -9198,7 +9287,7 @@
      "kind": "vendor",
      "key": "vendor:14754",
      "group": "Kelm Hargunth",
-     "text": "sold by Kelm Hargunth",
+     "text": "sold by Kelm Hargunth, 21g 96s 78c",
      "npc_id": 14754,
      "npc_name": "Kelm Hargunth",
      "zone": "The Barrens",
@@ -9207,7 +9296,7 @@
       "currency": "copper",
       "amount": 219678
      },
-     "page_text": "vendor"
+     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Kelm Hargunth, 21g 96s 78c"
     }
    ]
   },
@@ -9220,7 +9309,7 @@
      "kind": "vendor",
      "key": "vendor:14754",
      "group": "Kelm Hargunth",
-     "text": "sold by Kelm Hargunth",
+     "text": "sold by Kelm Hargunth, 16g 76s 33c",
      "npc_id": 14754,
      "npc_name": "Kelm Hargunth",
      "zone": "The Barrens",
@@ -9229,7 +9318,7 @@
       "currency": "copper",
       "amount": 167633
      },
-     "page_text": "vendor"
+     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Kelm Hargunth, 16g 76s 33c"
     }
    ]
   },
@@ -9242,7 +9331,7 @@
      "kind": "vendor",
      "key": "vendor:14753",
      "group": "Illiyana Moonblaze",
-     "text": "sold by Illiyana Moonblaze",
+     "text": "sold by Illiyana Moonblaze, 24g 22s 7c",
      "npc_id": 14753,
      "npc_name": "Illiyana Moonblaze",
      "zone": "Ashenvale",
@@ -9251,7 +9340,7 @@
       "currency": "copper",
       "amount": 242207
      },
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze"
+     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze, 24g 22s 7c"
     }
    ]
   },
@@ -9264,7 +9353,7 @@
      "kind": "vendor",
      "key": "vendor:14753",
      "group": "Illiyana Moonblaze",
-     "text": "sold by Illiyana Moonblaze",
+     "text": "sold by Illiyana Moonblaze, 21g 10s 86c",
      "npc_id": 14753,
      "npc_name": "Illiyana Moonblaze",
      "zone": "Ashenvale",
@@ -9273,7 +9362,7 @@
       "currency": "copper",
       "amount": 211086
      },
-     "page_text": "battleground (Warsong Outriders, Exalted), sold by Illiyana Moonblaze"
+     "page_text": "battleground (Warsong Outriders, Exalted), sold by Illiyana Moonblaze, 21g 10s 86c"
     }
    ]
   },
@@ -9286,7 +9375,7 @@
      "kind": "vendor",
      "key": "vendor:14753",
      "group": "Illiyana Moonblaze",
-     "text": "sold by Illiyana Moonblaze",
+     "text": "sold by Illiyana Moonblaze, 17g 7s 48c",
      "npc_id": 14753,
      "npc_name": "Illiyana Moonblaze",
      "zone": "Ashenvale",
@@ -9295,7 +9384,7 @@
       "currency": "copper",
       "amount": 170748
      },
-     "page_text": "battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze"
+     "page_text": "battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze, 17g 7s 48c"
     }
    ]
   },
@@ -9313,7 +9402,7 @@
      "npc_name": "Illiyana Moonblaze",
      "zone": "Ashenvale",
      "side": "alliance",
-     "page_text": "vendor"
+     "page_text": "sold by Illiyana Moonblaze"
     },
     {
      "kind": "drop",
@@ -9739,7 +9828,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 6g 98s 60c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -9753,7 +9842,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 7g 76s 22c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -9767,7 +9856,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -9781,7 +9870,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -9817,7 +9906,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -9831,7 +9920,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -9845,7 +9934,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -9859,7 +9948,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -9887,7 +9976,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 10g 97s 27c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -9901,7 +9990,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 12g 19s 20c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -9915,7 +10004,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -9929,7 +10018,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -9957,7 +10046,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 7g 6s 52c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -9971,7 +10060,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 8g 31s 20c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -10005,7 +10094,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -10019,7 +10108,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -10047,7 +10136,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -10061,7 +10150,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -10075,7 +10164,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -10089,7 +10178,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -10117,7 +10206,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 5g 66s 35c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -10131,7 +10220,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 6g 29s 28c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -10145,7 +10234,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -10159,7 +10248,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -10195,7 +10284,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 10g 66s 10c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -10209,7 +10298,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 11g 84s 55c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -10223,7 +10312,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -10237,7 +10326,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -10265,7 +10354,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 11g 26s 11c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -10279,7 +10368,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 12g 51s 23c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -10293,7 +10382,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -10307,7 +10396,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -10335,7 +10424,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 5g 81s 7c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -10349,7 +10438,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 6g 45s 64c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -10363,7 +10452,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -10377,7 +10466,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -10413,7 +10502,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 10g 93s 71c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -10427,7 +10516,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 12g 15s 23c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -10441,7 +10530,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -10455,7 +10544,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -10511,7 +10600,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 6g 87s 95c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -10525,7 +10614,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 8g 9s 35c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -10559,7 +10648,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -10573,7 +10662,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -10601,7 +10690,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 10g 34s 30c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -10615,7 +10704,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 11g 49s 22c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -10629,7 +10718,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -10643,7 +10732,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -10671,7 +10760,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -10685,7 +10774,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -10699,7 +10788,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -10713,7 +10802,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -10741,7 +10830,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 10g 97s 5c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -10755,7 +10844,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 12g 18s 94c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -10769,7 +10858,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -10783,7 +10872,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -10804,7 +10893,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -10813,13 +10902,13 @@
       "currency": "copper",
       "amount": 947368
      },
-     "page_text": "vendor"
+     "page_text": "sold by Mokvar, 94g 73s 68c"
     },
     {
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -10833,7 +10922,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -10847,7 +10936,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -10868,7 +10957,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 11g 63s 93c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -10877,13 +10966,13 @@
       "currency": "copper",
       "amount": 116393
      },
-     "page_text": "vendor"
+     "page_text": "sold by Mokvar, 11g 63s 93c"
     },
     {
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 12g 93s 25c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -10897,7 +10986,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -10911,7 +11000,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -10947,7 +11036,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -10961,7 +11050,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -10995,7 +11084,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -11009,7 +11098,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -11037,7 +11126,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 12g 50s 91c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -11051,7 +11140,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 25g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -11085,7 +11174,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -11099,7 +11188,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -11127,7 +11216,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 6g 43s 72c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -11141,7 +11230,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 6g 7s 96c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -11175,7 +11264,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -11189,7 +11278,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -11217,7 +11306,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -11231,7 +11320,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -11265,7 +11354,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -11279,7 +11368,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -11307,7 +11396,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 7g 70s 6c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -11321,7 +11410,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 8g 15s 36c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -11355,7 +11444,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -11369,7 +11458,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -11397,7 +11486,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 12g 4s 97c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -11411,7 +11500,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 50g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -11445,7 +11534,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -11459,7 +11548,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -11487,7 +11576,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 17g 63s 37c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -11501,7 +11590,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 17g 63s 37c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -11515,7 +11604,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -11529,7 +11618,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -11550,7 +11639,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 9g 15s 18c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -11559,13 +11648,13 @@
       "currency": "copper",
       "amount": 91518
      },
-     "page_text": "vendor"
+     "page_text": "sold by Mokvar, 9g 15s 18c"
     },
     {
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 9g 15s 18c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -11579,7 +11668,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -11593,7 +11682,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -11629,7 +11718,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 14g 70s 21c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -11643,7 +11732,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 50g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -11677,7 +11766,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -11691,7 +11780,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -11719,7 +11808,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 6g 95s 34c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -11733,7 +11822,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 7g 29s 67c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -11767,7 +11856,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -11781,7 +11870,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -11809,7 +11898,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 8g 80s 60c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -11823,7 +11912,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 8g 31s 67c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -11857,7 +11946,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -11871,7 +11960,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -11973,21 +12062,17 @@
    "pvp": false,
    "sources": [
     {
-     "kind": "quest",
-     "key": "zone:1637",
-     "group": "Orgrimmar",
-     "text": "quest: Anthion's Parting Words, Orgrimmar",
-     "quest_id": 84193,
-     "quest_name": "Anthion's Parting Words",
-     "done_in": "Orgrimmar",
-     "side": "horde",
-     "page_text": "quest: Anthion's Parting Words, Orgrimmar (Horde)"
+     "kind": "chain",
+     "key": "chain:tier-0.5",
+     "group": "Tier 0.5 chain",
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
     },
     {
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 47g 5s 88c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -12001,7 +12086,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 50g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -12012,10 +12097,20 @@
      }
     },
     {
+     "kind": "quest",
+     "key": "zone:1637",
+     "group": "Orgrimmar",
+     "text": "quest: Anthion's Parting Words, Orgrimmar",
+     "quest_id": 84193,
+     "quest_name": "Anthion's Parting Words",
+     "done_in": "Orgrimmar",
+     "side": "horde"
+    },
+    {
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -12029,7 +12124,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -12071,7 +12166,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 47g 5s 88c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -12085,7 +12180,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 50g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -12099,7 +12194,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -12113,7 +12208,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -12141,7 +12236,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 6g 25s 20c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -12155,7 +12250,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 6g 25s 20c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -12189,7 +12284,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -12203,7 +12298,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -12231,7 +12326,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 4g 99s 28c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -12245,7 +12340,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 4g 49s 35c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -12279,7 +12374,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -12293,7 +12388,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -12321,7 +12416,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 47g 5s 88c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -12335,7 +12430,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 50g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -12369,7 +12464,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -12383,7 +12478,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -12411,7 +12506,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -12425,7 +12520,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -12449,7 +12544,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -12463,7 +12558,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -12491,7 +12586,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 47g 5s 88c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -12505,7 +12600,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 50g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -12539,7 +12634,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -12553,7 +12648,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -12581,7 +12676,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 6g 53s 70c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -12595,7 +12690,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 5g 88s 32c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -12629,7 +12724,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -12643,7 +12738,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -12671,7 +12766,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -12685,7 +12780,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -12709,7 +12804,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -12723,7 +12818,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -12751,7 +12846,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 23g 52s 94c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -12765,7 +12860,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 25g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -12799,7 +12894,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -12813,7 +12908,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -12862,7 +12957,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 47g 5s 88c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -12871,13 +12966,13 @@
       "currency": "copper",
       "amount": 470588
      },
-     "page_text": "vendor"
+     "page_text": "sold by Mokvar, 47g 5s 88c"
     },
     {
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 50g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -12891,7 +12986,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -12905,7 +13000,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -12923,10 +13018,17 @@
    "pvp": false,
    "sources": [
     {
+     "kind": "chain",
+     "key": "chain:tier-0.5",
+     "group": "Tier 0.5 chain",
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+    },
+    {
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -12934,14 +13036,13 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     },
-     "page_text": "vendor"
+     }
     },
     {
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -12955,7 +13056,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -12969,7 +13070,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -12997,7 +13098,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 6g 9s 50c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -13011,7 +13112,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 6g 77s 22c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -13025,7 +13126,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -13039,7 +13140,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -13075,7 +13176,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 5g 77s 75c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -13089,7 +13190,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 6g 79s 71c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -13123,7 +13224,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -13137,7 +13238,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -13165,7 +13266,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 4g 88s 49c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -13179,7 +13280,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 5g 42s 76c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -13193,7 +13294,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -13207,7 +13308,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -13243,7 +13344,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 23g 52s 94c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -13257,7 +13358,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 25g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -13271,7 +13372,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -13285,7 +13386,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -13303,10 +13404,17 @@
    "pvp": false,
    "sources": [
     {
+     "kind": "chain",
+     "key": "chain:tier-0.5",
+     "group": "Tier 0.5 chain",
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+    },
+    {
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 47g 5s 88c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -13314,14 +13422,13 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 470588
-     },
-     "page_text": "vendor"
+     }
     },
     {
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 50g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -13335,7 +13442,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -13349,7 +13456,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -13377,7 +13484,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 23g 52s 94c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -13391,7 +13498,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 25g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -13405,7 +13512,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -13419,7 +13526,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -13447,7 +13554,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 47g 5s 88c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -13461,7 +13568,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 50g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -13475,7 +13582,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -13489,7 +13596,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -13517,7 +13624,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -13531,7 +13638,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -13545,7 +13652,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -13559,7 +13666,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -13587,7 +13694,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 5g 2s 64c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -13601,7 +13708,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 5g 58s 49c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -13615,7 +13722,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -13629,7 +13736,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -13665,7 +13772,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 47g 5s 88c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -13679,7 +13786,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 50g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -13693,7 +13800,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -13707,7 +13814,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -13735,7 +13842,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -13749,7 +13856,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -13763,7 +13870,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -13777,7 +13884,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -13805,7 +13912,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 16g 81s 75c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -13819,7 +13926,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 16g 81s 75c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -13833,7 +13940,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -13847,7 +13954,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -13875,7 +13982,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 12g 56c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -13889,7 +13996,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 11g 33s 86c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -13923,7 +14030,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -13937,7 +14044,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -13965,7 +14072,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 12g 4s 82c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -13979,7 +14086,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 11g 37s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -13993,7 +14100,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -14007,7 +14114,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -14071,7 +14178,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -14085,7 +14192,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -14099,7 +14206,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -14113,7 +14220,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -14141,7 +14248,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 17g 88s 92c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -14155,7 +14262,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 17g 88s 92c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -14169,7 +14276,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -14183,7 +14290,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -14211,7 +14318,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 9g 72s 41c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -14225,7 +14332,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 9g 18s 38c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -14239,7 +14346,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -14253,7 +14360,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -14289,7 +14396,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 17g 18s 37c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -14303,7 +14410,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 17g 18s 37c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -14317,7 +14424,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -14331,7 +14438,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -14359,7 +14466,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 9g 54s 98c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -14373,7 +14480,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 9g 1s 93c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -14387,7 +14494,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -14401,7 +14508,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -14437,7 +14544,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 9g 34s 55c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -14451,7 +14558,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 9g 34s 55c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -14485,7 +14592,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -14499,7 +14606,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -14527,7 +14634,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -14541,7 +14648,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -14555,7 +14662,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -14569,7 +14676,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -14597,7 +14704,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 23g 52s 94c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -14611,7 +14718,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 25g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -14625,7 +14732,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -14639,7 +14746,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -14667,7 +14774,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -14681,7 +14788,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -14695,7 +14802,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -14709,7 +14816,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -14737,7 +14844,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 7g 57s 48c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -14751,7 +14858,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 8g 2s 4c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -14765,7 +14872,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -14779,7 +14886,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -14807,7 +14914,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 47g 5s 88c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -14821,7 +14928,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 50g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -14835,7 +14942,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -14849,7 +14956,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -14867,10 +14974,17 @@
    "pvp": false,
    "sources": [
     {
+     "kind": "chain",
+     "key": "chain:tier-0.5",
+     "group": "Tier 0.5 chain",
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+    },
+    {
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 9g 59s 12c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -14878,14 +14992,13 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 95912
-     },
-     "page_text": "vendor"
+     }
     },
     {
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 10g 15s 54c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -14899,7 +15012,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -14913,7 +15026,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -14941,7 +15054,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 47g 5s 88c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -14955,7 +15068,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 50g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -14969,7 +15082,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -14983,7 +15096,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -15011,7 +15124,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -15025,7 +15138,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -15039,7 +15152,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -15053,7 +15166,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -15071,31 +15184,17 @@
    "pvp": false,
    "sources": [
     {
-     "kind": "quest",
-     "key": "zone:1637",
-     "group": "Orgrimmar",
-     "text": "quest: An Earnest Proposition, Orgrimmar",
-     "quest_id": 84160,
-     "quest_name": "An Earnest Proposition",
-     "done_in": "Orgrimmar",
-     "side": "horde",
-     "page_text": "quest: An Earnest Proposition, Orgrimmar"
-    },
-    {
-     "kind": "quest",
-     "key": "zone:1537",
-     "group": "Ironforge",
-     "text": "quest: An Earnest Proposition, Ironforge",
-     "quest_id": 97447,
-     "quest_name": "An Earnest Proposition",
-     "done_in": "Ironforge",
-     "side": "alliance"
+     "kind": "chain",
+     "key": "chain:tier-0.5",
+     "group": "Tier 0.5 chain",
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
     },
     {
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 9g 20s 46c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -15109,7 +15208,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 9g 20s 46c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -15120,10 +15219,30 @@
      }
     },
     {
+     "kind": "quest",
+     "key": "zone:1637",
+     "group": "Orgrimmar",
+     "text": "quest: An Earnest Proposition, Orgrimmar",
+     "quest_id": 84160,
+     "quest_name": "An Earnest Proposition",
+     "done_in": "Orgrimmar",
+     "side": "horde"
+    },
+    {
+     "kind": "quest",
+     "key": "zone:1537",
+     "group": "Ironforge",
+     "text": "quest: An Earnest Proposition, Ironforge",
+     "quest_id": 97447,
+     "quest_name": "An Earnest Proposition",
+     "done_in": "Ironforge",
+     "side": "alliance"
+    },
+    {
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -15137,7 +15256,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -15165,7 +15284,7 @@
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 9g 78s 34c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -15179,7 +15298,7 @@
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 9g 23s 98c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -15193,7 +15312,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -15207,7 +15326,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -15233,10 +15352,17 @@
    "pvp": false,
    "sources": [
     {
+     "kind": "chain",
+     "key": "chain:tier-0.5",
+     "group": "Tier 0.5 chain",
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+    },
+    {
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 23g 52s 94c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -15244,14 +15370,13 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 235294
-     },
-     "page_text": "vendor"
+     }
     },
     {
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 25g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -15265,7 +15390,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 25g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -15279,7 +15404,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 25g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -15297,10 +15422,17 @@
    "pvp": false,
    "sources": [
     {
+     "kind": "chain",
+     "key": "chain:tier-0.5",
+     "group": "Tier 0.5 chain",
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+    },
+    {
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -15308,14 +15440,13 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     },
-     "page_text": "vendor"
+     }
     },
     {
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -15329,7 +15460,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -15343,7 +15474,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -15361,10 +15492,17 @@
    "pvp": false,
    "sources": [
     {
+     "kind": "chain",
+     "key": "chain:tier-0.5",
+     "group": "Tier 0.5 chain",
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+    },
+    {
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 7g 46s 27c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -15372,14 +15510,13 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 74627
-     },
-     "page_text": "vendor"
+     }
     },
     {
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 7g 90s 17c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -15393,7 +15530,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -15407,7 +15544,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -15433,10 +15570,17 @@
    "pvp": false,
    "sources": [
     {
+     "kind": "chain",
+     "key": "chain:tier-0.5",
+     "group": "Tier 0.5 chain",
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+    },
+    {
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 47g 5s 88c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -15444,14 +15588,13 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 470588
-     },
-     "page_text": "vendor"
+     }
     },
     {
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 50g",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -15465,7 +15608,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 50g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -15479,7 +15622,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 50g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -15497,10 +15640,17 @@
    "pvp": false,
    "sources": [
     {
+     "kind": "chain",
+     "key": "chain:tier-0.5",
+     "group": "Tier 0.5 chain",
+     "text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)",
+     "page_text": "Tier 0.5 chain, sold by Deliana (Alliance) or sold by Mokvar (Horde)"
+    },
+    {
      "kind": "vendor",
      "key": "vendor:230317",
      "group": "Mokvar",
-     "text": "sold by Mokvar",
+     "text": "sold by Mokvar, 94g 73s 68c",
      "npc_id": 230317,
      "npc_name": "Mokvar",
      "zone": "Orgrimmar",
@@ -15508,14 +15658,13 @@
       "kind": "copper",
       "currency": "copper",
       "amount": 947368
-     },
-     "page_text": "vendor"
+     }
     },
     {
      "kind": "vendor",
      "key": "vendor:230319",
      "group": "Deliana",
-     "text": "sold by Deliana",
+     "text": "sold by Deliana, 88g 88s 88c",
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
@@ -15529,7 +15678,7 @@
      "kind": "vendor",
      "key": "vendor:230565",
      "group": "Ironforge Guard",
-     "text": "sold by Ironforge Guard",
+     "text": "sold by Ironforge Guard, 100g",
      "npc_id": 230565,
      "npc_name": "Ironforge Guard",
      "zone": "Ironforge",
@@ -15543,7 +15692,7 @@
      "kind": "vendor",
      "key": "vendor:230566",
      "group": "Kor'kron Elite",
-     "text": "sold by Kor'kron Elite",
+     "text": "sold by Kor'kron Elite, 100g",
      "npc_id": 230566,
      "npc_name": "Kor'kron Elite",
      "zone": "Orgrimmar",
@@ -15610,7 +15759,10 @@
      "recipe_spell_id": 1249107,
      "page_text": "crafted, Enchanting"
     }
-   ]
+   ],
+   "needs": {
+    "profession": "Enchanting"
+   }
   },
   "250573": {
    "name": "Warder's Waistguard",
@@ -15712,7 +15864,10 @@
      "recipe_spell_id": 1252368,
      "page_text": "crafted, Blacksmithing"
     }
-   ]
+   ],
+   "needs": {
+    "profession": "Blacksmithing"
+   }
   },
   "252483": {
    "name": "Dawn Armor",
@@ -15942,7 +16097,7 @@
      "quest_name": "Your Final Reward",
      "done_in": "Azshara",
      "side": "alliance",
-     "page_text": "quest: Your Final Reward, Azshara"
+     "page_text": "quest: Your Final Reward, Azshara (Alliance)"
     }
    ]
   },
@@ -16113,7 +16268,7 @@
      "quest_name": "Job Opening: Guard Captain of Revantusk Village",
      "done_in": "The Hinterlands",
      "side": "horde",
-     "page_text": "quest: Job Opening: Guard Captain of Revantusk Village, The Hinterlands"
+     "page_text": "quest: Job Opening: Guard Captain of Revantusk Village, The Hinterlands (Horde)"
     }
    ]
   },
@@ -16137,7 +16292,7 @@
      "kind": "vendor",
      "key": "vendor:263569",
      "group": "Bryanna Embreeze",
-     "text": "sold by Bryanna Embreeze",
+     "text": "sold by Bryanna Embreeze, 15g 15s 69c",
      "npc_id": 263569,
      "npc_name": "Bryanna Embreeze",
      "zone": "The Barrens",
@@ -16177,7 +16332,7 @@
      "kind": "vendor",
      "key": "vendor:263569",
      "group": "Bryanna Embreeze",
-     "text": "sold by Bryanna Embreeze",
+     "text": "sold by Bryanna Embreeze, 11g 16s 34c",
      "npc_id": 263569,
      "npc_name": "Bryanna Embreeze",
      "zone": "The Barrens",
@@ -16226,23 +16381,8 @@
   "271955": {
    "name": "Theramore Pauldrons",
    "quality": 4,
-   "pvp": false,
+   "pvp": true,
    "sources": [
-    {
-     "kind": "vendor",
-     "key": "vendor:263569",
-     "group": "Bryanna Embreeze",
-     "text": "sold by Bryanna Embreeze",
-     "npc_id": 263569,
-     "npc_name": "Bryanna Embreeze",
-     "zone": "The Barrens",
-     "cost": {
-      "kind": "copper",
-      "currency": "copper",
-      "amount": 158959
-     },
-     "page_text": "vendor"
-    },
     {
      "kind": "reputation",
      "key": "faction:2799",
@@ -16251,7 +16391,22 @@
      "faction_id": 2799,
      "faction_name": "Theramore Expeditionary Force",
      "standing": "Exalted",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "battleground (Theramore Expeditionary Force, Exalted), Theramore Expeditionary Force reputation"
+    },
+    {
+     "kind": "vendor",
+     "key": "vendor:263569",
+     "group": "Bryanna Embreeze",
+     "text": "sold by Bryanna Embreeze, 15g 89s 59c",
+     "npc_id": 263569,
+     "npc_name": "Bryanna Embreeze",
+     "zone": "The Barrens",
+     "cost": {
+      "kind": "copper",
+      "currency": "copper",
+      "amount": 158959
+     }
     }
    ],
    "needs": {
@@ -16272,7 +16427,7 @@
      "kind": "vendor",
      "key": "vendor:263569",
      "group": "Bryanna Embreeze",
-     "text": "sold by Bryanna Embreeze",
+     "text": "sold by Bryanna Embreeze, 19g 17s 78c",
      "npc_id": 263569,
      "npc_name": "Bryanna Embreeze",
      "zone": "The Barrens",
@@ -16281,7 +16436,7 @@
       "currency": "copper",
       "amount": 191778
      },
-     "page_text": "vendor"
+     "page_text": "sold by Bryanna Embreeze (Theramore Expeditionary Force, Exalted), 19g 17s 78c"
     },
     {
      "kind": "reputation",
@@ -16323,7 +16478,7 @@
      "kind": "vendor",
      "key": "vendor:263570",
      "group": "Creeg Bothunk",
-     "text": "sold by Creeg Bothunk",
+     "text": "sold by Creeg Bothunk, 14g 91s 2c",
      "npc_id": 263570,
      "npc_name": "Creeg Bothunk",
      "zone": "The Barrens",
@@ -16363,7 +16518,7 @@
      "kind": "vendor",
      "key": "vendor:263570",
      "group": "Creeg Bothunk",
-     "text": "sold by Creeg Bothunk",
+     "text": "sold by Creeg Bothunk, 10g 83s 93c",
      "npc_id": 263570,
      "npc_name": "Creeg Bothunk",
      "zone": "The Barrens",
@@ -16422,23 +16577,8 @@
   "272105": {
    "name": "Darkspear Pauldrons",
    "quality": 4,
-   "pvp": false,
+   "pvp": true,
    "sources": [
-    {
-     "kind": "vendor",
-     "key": "vendor:263570",
-     "group": "Creeg Bothunk",
-     "text": "sold by Creeg Bothunk",
-     "npc_id": 263570,
-     "npc_name": "Creeg Bothunk",
-     "zone": "The Barrens",
-     "cost": {
-      "kind": "copper",
-      "currency": "copper",
-      "amount": 165432
-     },
-     "page_text": "vendor"
-    },
     {
      "kind": "reputation",
      "key": "faction:2798",
@@ -16447,7 +16587,22 @@
      "faction_id": 2798,
      "faction_name": "Darkspear Raiders",
      "standing": "Exalted",
-     "side": "horde"
+     "side": "horde",
+     "page_text": "battleground (Darkspear Raiders, Exalted), Darkspear Raiders reputation"
+    },
+    {
+     "kind": "vendor",
+     "key": "vendor:263570",
+     "group": "Creeg Bothunk",
+     "text": "sold by Creeg Bothunk, 16g 54s 32c",
+     "npc_id": 263570,
+     "npc_name": "Creeg Bothunk",
+     "zone": "The Barrens",
+     "cost": {
+      "kind": "copper",
+      "currency": "copper",
+      "amount": 165432
+     }
     }
    ],
    "needs": {
@@ -16468,7 +16623,7 @@
      "kind": "vendor",
      "key": "vendor:263570",
      "group": "Creeg Bothunk",
-     "text": "sold by Creeg Bothunk",
+     "text": "sold by Creeg Bothunk, 19g 95s 95c",
      "npc_id": 263570,
      "npc_name": "Creeg Bothunk",
      "zone": "The Barrens",
@@ -16477,7 +16632,7 @@
       "currency": "copper",
       "amount": 199595
      },
-     "page_text": "vendor"
+     "page_text": "sold by Creeg Bothunk (Darkspear Raiders, Exalted), 19g 95s 95c"
     },
     {
      "kind": "reputation",
@@ -16581,7 +16736,7 @@
       "currency": "Tarnished Undermine Real",
       "amount": 100
      },
-     "page_text": "vendor, 100 Tarnished Undermine Reals"
+     "page_text": "Pix Xizzix, for 100 Tarnished Undermine Reals"
     }
    ]
   },
@@ -16650,7 +16805,7 @@
       "currency": "Tarnished Undermine Real",
       "amount": 100
      },
-     "page_text": "vendor, 100 Tarnished Undermine Reals"
+     "page_text": "Pix Xizzix, for 100 Tarnished Undermine Reals"
     }
    ]
   },
@@ -16794,7 +16949,7 @@
       "currency": "Tarnished Undermine Real",
       "amount": 50
      },
-     "page_text": "vendor, 50 Tarnished Undermine Reals"
+     "page_text": "sold by Pix Xizzix, 50 Tarnished Undermine Reals"
     }
    ]
   },
@@ -16840,7 +16995,7 @@
       "currency": "Tarnished Undermine Real",
       "amount": 50
      },
-     "page_text": "vendor, 50 Tarnished Undermine Reals"
+     "page_text": "sold by Pix Xizzix, 50 Tarnished Undermine Reals"
     }
    ]
   },
@@ -16945,7 +17100,7 @@
      "kind": "vendor",
      "key": "vendor:263569",
      "group": "Bryanna Embreeze",
-     "text": "sold by Bryanna Embreeze",
+     "text": "sold by Bryanna Embreeze, 19g 46s 9c",
      "npc_id": 263569,
      "npc_name": "Bryanna Embreeze",
      "zone": "The Barrens",
@@ -16954,7 +17109,7 @@
       "currency": "copper",
       "amount": 194609
      },
-     "page_text": "vendor"
+     "page_text": "sold by Bryanna Embreeze (Theramore Expeditionary Force, Exalted), 19g 46s 9c"
     },
     {
      "kind": "reputation",
@@ -17085,9 +17240,10 @@
      "text": "crafted, Leatherworking",
      "profession": "Leatherworking",
      "recipe_spell_id": 1292938,
-     "page_text": "crafted, Leatherworking"
+     "page_text": "a raid of 2026-12-09, Leatherworking"
     }
-   ]
+   ],
+   "opens": "2026-12-09"
   },
   "273903": {
    "name": "Wildstalker's Greaves",
@@ -17266,9 +17422,10 @@
      "text": "crafted, Leatherworking",
      "profession": "Leatherworking",
      "recipe_spell_id": 1292965,
-     "page_text": "crafted, Leatherworking"
+     "page_text": "a raid of 2026-12-09, Leatherworking"
     }
-   ]
+   ],
+   "opens": "2026-12-09"
   },
   "273929": {
    "name": "Grimstitch Gloves",
@@ -17734,9 +17891,10 @@
      "text": "crafted, Blacksmithing",
      "profession": "Blacksmithing",
      "recipe_spell_id": 1306533,
-     "page_text": "crafted, Blacksmithing"
+     "page_text": "a raid of 2026-12-09, Blacksmithing"
     }
-   ]
+   ],
+   "opens": "2026-12-09"
   },
   "279260": {
    "name": "Forest Defender's Axe",
@@ -17750,9 +17908,10 @@
      "text": "crafted, Blacksmithing",
      "profession": "Blacksmithing",
      "recipe_spell_id": 1306534,
-     "page_text": "crafted, Blacksmithing"
+     "page_text": "a raid of 2026-12-09, Blacksmithing"
     }
-   ]
+   ],
+   "opens": "2026-12-09"
   },
   "279261": {
    "name": "Greenhammer",
@@ -17820,9 +17979,10 @@
      "text": "crafted, Tailoring",
      "profession": "Tailoring",
      "recipe_spell_id": 1306543,
-     "page_text": "crafted, Tailoring"
+     "page_text": "a raid of 2026-12-09, Tailoring"
     }
-   ]
+   ],
+   "opens": "2026-12-09"
   },
   "279273": {
    "name": "Hyper Deluxe Sniper Rifle Mk XVII",

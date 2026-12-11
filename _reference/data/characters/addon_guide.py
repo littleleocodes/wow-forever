@@ -106,7 +106,7 @@ LEAD = {"dungeon_drop_easy": ("drop", "world_boss"), "dungeon_drop": ("drop", "w
         "pvp": ("vendor",), "pvp_honor": ("vendor",), "vendor": ("vendor",), "vendor_unread": ("vendor",), "dungeon_currency": ("vendor",),
         "auction": ("auction",)}
 REPORT = {"done_in_gap": {}, "no_source": collections.defaultdict(set), "row_vs_values": [], "container": set(), "second_dropped": [],
-          "not_in_db": collections.defaultdict(set)}
+          "not_in_db": collections.defaultdict(set), "auction_listed": set()}
 
 
 def place_key(zone_name):
@@ -134,6 +134,19 @@ _QZ = {int(r["quest"]): int(r["zone_or_sort"]) for r in _csv("quests.csv") if r.
 _INAME = {int(r[k]): r.get("name") for r in _csv("item_names.csv") for k in ("item", "entry", "id") if k in r and r[k].isdigit()}
 
 
+_MARKET = None
+
+
+def listed(iid):
+    """The user's realm lists the item in the auction cache's hourly windows (characters/cache/market-110.json: [windows, price])."""
+    global _MARKET
+    if _MARKET is None:
+        mp = DATA / "characters" / "cache" / "market-110.json"
+        _MARKET = json.load(open(mp, encoding="utf-8")).get("items", {}) if mp.exists() else {}
+    w = _MARKET.get(f"{iid}:") or _MARKET.get(str(iid))
+    return bool(w and w[0] > 0)
+
+
 def done_in(f):
     """Where a quest is done: the fact's zone, else Classic's dungeon the quest belongs to (dungeon_quests.csv), else Classic's quest zone
     (quests.csv, a zone and not a sort); None when no committed record says (reported)."""
@@ -155,6 +168,26 @@ def item_name(i):
 def plural(name, n):
     """A currency's name for n of it: the client's names are singular (Tarnished Undermine Real); an item name stays as it is."""
     return name + "s" if n != 1 and name in CURRENCY.values() and name != "Honor" else name
+
+
+def money(copper):
+    """A vendor's price as the game shows it: 4g 84s, 25s, 7c (exact; the auction house's rounded words are another thing)."""
+    g, rest = divmod(int(copper or 0), 10000)
+    si, co = divmod(rest, 100)
+    return " ".join(f"{n}{u}" for n, u in ((g, "g"), (si, "s"), (co, "c")) if n)
+
+
+def part_words(p):
+    if p["kind"] == "copper":
+        return money(p["amount"])
+    w = f"{p['amount']} {plural(p['currency'], p['amount']) if p.get('currency') else ('item ' if p['kind'] == 'item' else 'currency ') + str(p.get('id'))}"
+    ic = p.get("item_cost")
+    return w + (f" ({ic['amount']} {plural(ic['currency'], ic['amount'])})" if ic else "")
+
+
+def cost_words(c):
+    """Every part of one price: "100 Tarnished Undermine Reals and 4g 84s"."""
+    return " and ".join(w for w in (part_words(p) for p in (c.get("parts") or [c])) if w)
 
 
 def cost_of(c):
@@ -233,10 +266,7 @@ def sources(iid, row):
                 cur = costs[0].get("currency") if costs[0]["kind"] != "copper" else None
                 if cur:
                     s["group"] = f"{f.get('name')}: for {plural(cur, 2)}"
-                    s["text"] += f", {costs[0]['amount']} {plural(cur, costs[0]['amount'])}"
-                    ic = costs[0].get("item_cost")
-                    if ic:
-                        s["text"] += f" ({ic['amount']} {plural(ic['currency'], ic['amount'])})"
+                s["text"] += ", " + cost_words(costs[0])
             out.append(s)
         elif k == "battleground_easy":
             out.append({"kind": "reputation", "key": f"faction:{f.get('faction')}", "group": f.get("faction_name"),
@@ -290,6 +320,12 @@ def sources(iid, row):
                         "standing": REP.get(r.get("repLevel"), r.get("repLevel")), "side": side_of(r.get("factionId"))})
     if "tier05" in kinds:
         out.insert(0, {"kind": "chain", "key": "chain:tier-0.5", "group": "Tier 0.5 chain", "text": first})
+    if not out and listed(iid):
+        # (the Delegator's read of d69838d6: the nine unsourced second choices are all listed on the user's realm; measured in the
+        # add-on's API history to 2026-12-10, and the market cache agrees) where it drops is not known: an auction-house buy
+        out.append({"kind": "auction", "key": "auction", "group": "Auction house", "text": "auction house", "page_text": "auction house",
+                    "basis": "listed on the user's realm auction house, 2026-11 to 2026-12-10 (API history)"})
+        REPORT["auction_listed"].add(iid)
     if ("auction" in kinds or first.startswith(("auction house", "world drop: the auction"))) and not any(s["kind"] == "auction" for s in out):
         out.append({"kind": "auction", "key": "auction", "group": "Auction house", "text": "auction house (a world drop)"})
     # the one to go for first: the page's kind, then a source its words name (the creature, the quest, the vendor), then by order above
@@ -310,29 +346,50 @@ def sources(iid, row):
         s0 = out[0]
         pt = first if first != "-" else s0["text"]
         c = s0.get("cost") or {}
-        if s0["kind"] == "vendor" and c.get("kind") == "item" and c.get("currency") and c["currency"] not in pt:
-            ic = c.get("item_cost")
-            words = f"{c['amount']} {c['currency']}" + (f" ({ic['amount']} {plural(ic['currency'], ic['amount'])})" if ic else "")
-            many = plural(ic["currency"], 2) if ic else None
-            pt = pt.replace(f"for {many}", f"for {words}", 1) if many and f"for {many}" in pt else f"{pt}, {words}"
-        elif s0["kind"] == "vendor" and c.get("kind") == "currency" and c.get("currency") and str(c["amount"]) not in pt:
-            many = plural(c["currency"], 2)
-            pt = (pt.replace(many, f"{c['amount']} {plural(c['currency'], c['amount'])}", 1) if many in pt else
-                  f"{pt}, {c['amount']} {plural(c['currency'], c['amount'])}")
+        if s0["kind"] == "vendor" and pt.strip() == "vendor":
+            # (the Delegator's read of d69838d6) the page's bare "vendor": the vendor's name and the standing it asks for
+            need = next((x["rep"] for x in dbi.get("sources") or [] if "rep" in x), None)
+            pt = f"sold by {s0['npc_name']}" + (f" ({FACTION.get(need['repFactionId'])}, {REP.get(need['repLevel'])})" if need else "")
+        if s0["kind"] == "vendor" and c:
+            for part in c.get("parts") or [c]:
+                if part["kind"] == "currency" and part.get("currency"):
+                    many = plural(part["currency"], 2)
+                    w = f"{part['amount']} {plural(part['currency'], part['amount'])}"
+                    if w not in pt:
+                        pt = pt.replace(many, w, 1) if many in pt else f"{pt}, {w}"
+                elif part["kind"] == "item" and part.get("currency"):
+                    w = part_words(part)
+                    ic = part.get("item_cost")
+                    many = plural(ic["currency"], 2) if ic else None
+                    if w not in pt:
+                        pt = pt.replace(f"for {many}", f"for {w}", 1) if many and f"for {many}" in pt else f"{pt}, {w}"
+                elif part["kind"] == "copper":
+                    w = money(part["amount"])
+                    if w and w not in pt:
+                        pt = f"{pt}, {w}"
         if s0["kind"] == "quest" and s0.get("done_in") and s0["done_in"] not in pt:
             pt += f", {s0['done_in']}"
+        qsides = {q.get("side") for q in out if q["kind"] == "quest"}
+        if s0["kind"] == "quest" and s0.get("side") and (own == s0["side"] or qsides == {s0["side"]})                 and "(Alliance)" not in pt and "(Horde)" not in pt:
+            pt += f" ({s0['side'].capitalize()})"   # a one-faction quest reward: its side, as the faction tables say it
         s0["page_text"] = pt
     return [{k: v for k, v in s.items() if v is not None} for s in out]
 
 
 ITEMS, ENCHANTS = {}, {}
+ROW_BY_ID = {}
+for _k in sorted(LINKS["specs"]):   # a shared list's row before a faction table's (whose words name one side)
+    for _lk in sorted(LINKS["specs"][_k].get("lists") or {}, key=lambda k: ("-" in k, k)):
+        for _r in LINKS["specs"][_k]["lists"][_lk]["rows"]:
+            ROW_BY_ID.setdefault(_r["id"], _r)
 
 
 def item_rec(iid, row=None, where=None):
     if iid in ITEMS:
         return
     rec = SRC.get(str(iid)) or {}
-    row = row or {"id": iid, "kinds": rec.get("kinds") or [], "source": ""}
+    # an item met first as a second choice: a page row of it elsewhere carries the page's words (its standing, its battleground)
+    row = row or ROW_BY_ID.get(iid) or {"id": iid, "kinds": rec.get("kinds") or [], "source": ""}
     dbi = DB.get(iid) or {}
     m = row.get("marks") or {}
     needs = {}
@@ -574,6 +631,10 @@ def main():
     print("second choices:", dict(nr))
     print("no source:"); [print(" ", i, ITEMS[i]["name"], sorted(w)) for i, w in sorted(REPORT["no_source"].items())]
     print("container sources:", sorted(REPORT["container"]))
+    print("unsourced items given the auction house (listed on the realm):", sorted(REPORT["auction_listed"]))
+    vend = [s for r in ITEMS.values() for s in r["sources"] if s["kind"] == "vendor"]
+    print("vendor sources:", len(vend), "| with a copper part in the words:", sum(1 for s in vend for p in (s.get("cost") or {}).get("parts") or [s.get("cost") or {}] if p.get("kind") == "copper"),
+          "| first-source page_text 'vendor':", sum(1 for r in ITEMS.values() if r["sources"] and r["sources"][0].get("page_text", "").strip() == "vendor"))
     print("items with no quality in the database:", sorted(REPORT.get("no_quality", ())))
     print("items not in the pinned database:", {i: sorted(w) for i, w in REPORT["not_in_db"].items()})
     print("raced runner-ups not offered (not in the pinned database):"); [print(" ", x) for x in REPORT["second_dropped"]]
