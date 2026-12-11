@@ -724,6 +724,30 @@ def unknown_chances(db, ctx):
     return sorted(set(out), key=lambda x: (x[3], x[4] or "", x[1] or ""))
 
 
+def raid_chain(kinds, iid, ctx):
+    """(2026-11-25) a quest chain that needs a raid's item: the reward takes the raid's kind. Since 2026-12-11 also a reward whose own
+    turn-in items drop only from raid bosses or the summoned lords and dukes (Band of the Cultist: the Abyssal Scepter), on the
+    database's and the live-record path alike."""
+    if iid not in (ctx.get("quest_raid") or {}):
+        return kinds
+    k_, q0_, q_, need_ = ctx["quest_raid"][iid]
+    return [(k_, f"quest {q0_}: its chain (quest {q_}) needs item {need_}, a raid's drop") if k == "quest" else (k, d) for k, d in kinds]
+
+
+# (2026-12-11) The Abyssal lords of Silithus: their Wowhead Forever kill counts stood still from 2026-11-25 to 2026-12-11 while General
+# Drakkisath's went from 2,258 to 11,574, and the user: "I don't think they are killable yet". Until a kill shows, their items are no
+# alternative in any list; a set that holds one keeps it, marked, until the combined gear run (page-audit S68). Re-read at each export.
+UNAVAILABLE = {"why": "the Abyssal lords can't be killed yet, as far as we know", "asof": "2026-12-11"}
+
+
+def unavailable(it, ctx):
+    """UNAVAILABLE for an item every source of which is a summoned lord's or duke's (its drop, or a quest that asks for their drops),
+    else None."""
+    ks = item_kinds(it, ctx)
+    lord = lambda k, d: k == "summon_boss" or (k == "later" and str(d).endswith("summon_boss"))   # noqa: E731
+    return dict(UNAVAILABLE) if ks and all(lord(k, d) for k, d in ks) else None
+
+
 def item_kinds(it, ctx):
     """[(kind, detail)] for every source of the item (see ITEM_KINDS), the phase gate and the vetoes applied."""
     G, Tm, zones, npcs = ctx["G"], ctx["T"], ctx["zones"], ctx["npcs"]
@@ -761,7 +785,7 @@ def item_kinds(it, ctx):
                             k_ = "dungeon_drop"
                             d_ = f"{d_}; {run_text(run_, [(f_['name'], ch_, ARENA_SHARE)])}, under Easy's bar"
             out_.append((k_, d_))
-        return out_
+        return raid_chain(out_, iid, ctx)
     out, easy_src = [], []
     has_pvp = any("pvp" in s for s in it.get("sources") or [])
     for s in it.get("sources") or []:
@@ -920,9 +944,7 @@ def item_kinds(it, ctx):
                         f"{z}, {inf['who']}, {run_text(run, allp if len(allp) > 1 else inf['parts'])}{how}")
     if it.get("setName") in Tm.T05_SETS:   # a Tier 0.5 piece is Tier 0.5 whatever entry names it (the database gives some legs a pvp one)
         out = [("tier05", d) if k in ITEM_LISTS and ITEM_LISTS[k] and k not in ("onyxia", "new_raid") else (k, d) for k, d in out]
-    if iid in (ctx.get("quest_raid") or {}):   # (2026-11-25) a quest chain that needs a raid's item: the reward takes the raid's kind
-        k_, q0_, q_, need_ = ctx["quest_raid"][iid]
-        out = [(k_, f"quest {q0_}: its chain (quest {q_}) needs item {need_}, a raid's drop") if k == "quest" else (k, d) for k, d in out]
+    out = raid_chain(out, iid, ctx)
     if iid in (ctx.get("nolive") or {}):   # (2026-11-25, ruling 1) no source on the live game's data: True BiS only, marked
         out = [x for x in out if x[0] in ("onyxia", "new_raid")] or [
             ("no_live_source", f"not yet seen on the live game (no source on Wowhead, read {ctx['nolive'][iid]})")]
@@ -1108,7 +1130,8 @@ def faction_of(it, ctx):
     a PvP listing and a reputation without a factionId name none and are passed over, so Outrider's Chain Leggings, sold by a Horde
     vendor and listed as PvP, is the Horde's; a drop or a craft makes the item anyone's), else, for rank gear (PvP listings only), the
     rank title in its name (RANK_SIDE) or "of the Alliance" / "of the Horde"; None otherwise (2026-11-23: until then a PvP listing or
-    a reputation source made any item anyone's)."""
+    a reputation source made any item anyone's). Since 2026-12-11 the quests of item-sources.json count too: the database keeps one
+    quest an item, and Wowhead names the other side's as well (Beastslayer's Trident, Skyfury Helm: page-audit S69)."""
     fr = it.get("factionRestriction")
     if fr in (1, 2):
         return "Alliance" if fr == 1 else "Horde"
@@ -1127,6 +1150,9 @@ def faction_of(it, ctx):
         if v not in (1, 2):
             return None
         fs.add(v)
+    if fs and any("quest" in s for s in srcs):
+        sides = {f.get("side") for f in (ctx.get("added_facts") or {}).get(it["id"], []) if f.get("kind") == "quest"}
+        fs |= {1, 2} if 3 in sides else sides & {1, 2}
     if fs:
         return ("Alliance" if fs == {1} else "Horde") if len(fs) == 1 else None
     if srcs and all("pvp" in s for s in srcs):

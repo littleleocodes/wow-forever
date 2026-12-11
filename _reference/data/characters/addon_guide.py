@@ -290,6 +290,9 @@ def cost_of(c):
     return out
 
 
+SPOILS = {20601, 20602}   # Sack of Spoils, Chest of Spoils: the rewards for the Abyssal dukes' signets and the lords' scepters
+
+
 def sources(iid, row):
     """Ordered sources: the kind the page leads with first (the row's list kind, then the creature or quest its words name), the rest
     after it; nothing invented."""
@@ -352,6 +355,8 @@ def sources(iid, row):
                         "faction_name": f.get("faction_name"), "standing": f.get("standing")})
             if rep_side(f.get("faction"), dbi):
                 out[-1]["side"] = rep_side(f.get("faction"), dbi)
+        elif k == "container" and f.get("item") in SPOILS and listed(iid):
+            pass   # (2026-12-11) the Abyssal quests' reward bags, which no player can get yet: the auction house is the way (Maiden's Circle)
         elif k == "container":
             REPORT["container"].add(iid)
             out.append({"kind": "container", "key": f"container:{f.get('item')}", "group": f.get("name"),
@@ -555,8 +560,9 @@ def item_rec(iid, row=None, where=None):
     dbi = DB.get(iid) or {}
     m = row.get("marks") or {}
     needs = {}
-    if m.get("profession") or dbi.get("requiredProfession"):
-        needs["profession"] = m.get("profession") or PROF.get(dbi.get("requiredProfession"))
+    prof = m.get("profession") or GT.bop_craft(iid) or PROF.get(dbi.get("requiredProfession"))
+    if prof:   # (2026-12-11, page-audit S70) a craft that binds when picked up, an alternative's too
+        needs["profession"] = prof
     for s in dbi.get("sources") or []:
         if "rep" in s:
             needs["reputation"] = {"faction_id": s["rep"]["repFactionId"], "name": FACTION.get(s["rep"]["repFactionId"]),
@@ -575,6 +581,8 @@ def item_rec(iid, row=None, where=None):
         needs["side_text"] = f"{own.capitalize()} only"
     if needs:
         r["needs"] = needs
+    if GT.unavailable(iid):   # (2026-12-11, agreed with the Addons session: {"why": a clause, "asof"}) a first pick no player can get yet
+        r["unavailable"] = dict(GT.unavailable(iid))
     h = row.get("hard") or {}
     if "from 2026-12-09" in h.get("why", ""):
         r["opens"] = "2026-12-09"
@@ -615,7 +623,8 @@ def by_name(name, url=None):
     return hits[0] if len(hits) == 1 else next((int(i) for i, r in SRC.items() if r.get("name") == name), None)
 
 
-def slot_records(cls, spec, key, rows, v1slots, where, twins=(), role=None):
+def slot_records(cls, spec, key, rows, v1slots, where, twins=(), role=None, side=None):
+    """`side` (2026-12-11): the records of a list both factions share with the alternatives that faction can get."""
     out = {}
     ctx = (cls, spec, key, frozenset(r["id"] for r in rows) | frozenset(twins), role)
     for row in rows:
@@ -654,10 +663,11 @@ def slot_records(cls, spec, key, rows, v1slots, where, twins=(), role=None):
             if ee.get("effect") == e and ee.get("needs"):
                 x["needs"] = ee["needs"]
         h = row.get("hard")
-        ahb = bool(h and "auction house" in h.get("why", ""))
+        un = GT.unavailable(row.get("id"))   # (2026-12-11) a lord item is no auction buy (the stored reason): what it lacks is a kill
+        ahb = bool(h and "auction house" in h.get("why", "")) and not un
         # (2026-12-11, the Delegator's read of 6c0f8289) the pages' own ranking (gear_tables.ranked_alts: each item's best measurement,
         # today's list rules for every alternative), the 2nd and the 3rd
-        alts = GT.ranked_alts(ctx, row, non_ah=ahb, n=2)
+        alts = GT.ranked_alts(ctx, row, non_ah=ahb, n=2, side=side)
         ra = alt_id((alts[0]["name"], alts[0]["url"], alts[0]["less"])) if alts else None
         if alts and not alts[0].get("url") and alts[0].get("ids"):
             ra = (alts[0]["ids"], alts[0]["less"])
@@ -671,7 +681,9 @@ def slot_records(cls, spec, key, rows, v1slots, where, twins=(), role=None):
             rec["second"] = {"items": ra[0], "gap_pct": max(0.0, round(100 * ra[1], 2)), "evidence": alts[0]["evidence"]}
             if role == "tank":   # (2026-12-10) a tank's gap is tank value, the tank pages' measure, not damage
                 rec["second"]["gap_basis"] = "tank value"
-            if h:
+            if un:
+                rec["second"]["why"] = un["why"]
+            elif h:
                 rec["second"]["why"] = "without " + h["why"][6:] if h["why"].startswith("needs ") else h["why"]
             for x in ra[0]:
                 alt_item(x, key, where)
@@ -684,14 +696,18 @@ def slot_records(cls, spec, key, rows, v1slots, where, twins=(), role=None):
         else:
             rec["second_none"] = "not raced"
             fid = by_name(h["fallback"], h.get("fallback_url")) if h and h.get("fallback") else None
-            if fid and GT.why_out(str(key), fid):   # (2026-12-11) a fallback today's list rules keep out is not offered
-                REPORT["fallback_out"].append(f"{where} {sl}: {h['fallback']} ({GT.why_out(str(key), fid)})")
+            fo = GT.why_out(f"{key}-{side}" if side and side not in key.split("-") else str(key), fid) if fid else None
+            mp = (row.get("marks") or {}).get("profession") or GT.bop_craft(row.get("id"))
+            if not fo and fid and mp and GT.bop_craft(fid) == mp:
+                fo = f"a craft of {mp} that binds"
+            if fo:   # (2026-12-11) a fallback today's list rules keep out is not offered
+                REPORT["fallback_out"].append(f"{where} {sl}: {h['fallback']} ({fo})")
             elif h and h.get("fallback"):
-                rec["fallback"] = {"items": [fid] if fid else [], "name": h["fallback"], "why": h["why"]}
+                rec["fallback"] = {"items": [fid] if fid else [], "name": h["fallback"], "why": un["why"] if un else h["why"]}
                 if fid:
                     alt_item(fid, key, where)
         if GT._ah_buy(row.get("id")):
-            r2 = alt_id(GT.raced_alt(ctx, row, non_ah=True))
+            r2 = alt_id(GT.raced_alt(ctx, row, non_ah=True, side=side))
             if r2 and all(r2[0]) and not all(x in DB for x in r2[0]):
                 REPORT["second_dropped"].append(f"{where} {sl} (no auction): {r2[0]}")
                 r2 = None
@@ -715,6 +731,15 @@ def split_name(name):
     return (m.group(1), m.group(2)) if m else (name, None)
 
 
+ALT_FIELDS = ("second", "third", "second_no_auction", "fallback")
+
+
+def own_choices(base, full):
+    """The base slot's record with one faction's choices: the pick and its enchants stay the base's, the choices are `full`'s."""
+    alt = ALT_FIELDS + ("second_none", "second_dropped")
+    return {**{k: v for k, v in base.items() if k not in alt}, **{k: v for k, v in full.items() if k in alt}}
+
+
 def lists_for(cls, name):
     spec, role = split_name(name)
     s = GT.spec(cls, spec, role) or {}
@@ -731,11 +756,22 @@ def lists_for(cls, name):
         blk = {"slots": base, "notes": notes(L[t])}
         for side in ("alliance", "horde"):
             k = f"{t}-{side}"
+            # (2026-12-11, the Delegator) a slot whose 2nd, 3rd or no-auction choice only the other faction can have carries this
+            # faction's own choices, as a slot whose pick differs does
+            other = {sl for sl, r in base.items() if any(GT.item_side(i) not in (None, side) for f in ALT_FIELDS for i in (r.get(f) or {}).get("items") or [])}
             if k in L and (e.get("sides") or {}).get(side, {}).get(key):
                 full = slot_records(cls, spec, k, L[k]["rows"], {**v1base, **e["sides"][side][key]}, f"{where}|{side}", twins, role)
-                diff = {sl: r for sl, r in full.items() if r["items"] != base.get(sl, {}).get("items")}
-                if diff:
-                    blk.setdefault("sides", {})[side] = diff
+                diff = {sl: r if r["items"] != base.get(sl, {}).get("items") else own_choices(base[sl], r) for sl, r in full.items()
+                        if r["items"] != base.get(sl, {}).get("items") or sl in other}
+            elif other:
+                full = slot_records(cls, spec, t, L[t]["rows"], v1base, f"{where}|{side}", twins, role, side=side)
+                diff = {sl: own_choices(base[sl], r) for sl, r in full.items() if sl in other}
+            else:
+                diff = {}
+            REPORT["side_alts"] = REPORT.get("side_alts") or []
+            REPORT["side_alts"] += [f"{where}|{side}|{sl}" for sl in diff if diff[sl]["items"] == base.get(sl, {}).get("items")]
+            if diff:
+                blk.setdefault("sides", {})[side] = diff
         pvp_rows = [r for k in [t, f"{t}-alliance", f"{t}-horde"] if k in L for r in L[k]["rows"] if (r.get("marks") or {}).get("pvp")]
         if not pvp_rows:
             blk["nopvp_status"] = "same"
