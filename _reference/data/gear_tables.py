@@ -935,6 +935,24 @@ def _loses(row, alt_id, rows, on):
     return f" (loses {'' if sn.startswith('The ') else 'the '}{sn} {', '.join(f'{k}-piece' for k in lost)} bonus)" if lost else ""
 
 
+UNSIM_BEST = 0.01   # (2026-12-11, the Delegator) an item whose effect the simulator does not play may be the Best when its stats alone come this close
+
+
+@functools.lru_cache(maxsize=None)
+def _unsimulated():
+    """The item ids whose effect the simulator leaves out (raidsim/effects-inventory.json's skipped_matters, gear_links.skipped_ids)."""
+    p = HERE / "raidsim" / "effects-inventory.json"
+    d = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    return frozenset(x["id"] for v in d.get("lists", {}).values() for c in v.get("classes", {}).values() for x in c.get("skipped_matters") or [])
+
+
+def _unsim_tag(a):
+    """The words after an alternative whose effect the simulator does not play; within UNSIM_BEST of the Best it may be the Best."""
+    if a.get("id") not in _unsimulated():
+        return ""
+    return " *(on its stats alone: its effect is not simulated" + ("; it may be the best)*" if a["less"] <= UNSIM_BEST else ")*")
+
+
 def _alt_cell(a, side, unit, row, rows, on, why="", first=None, where="", key=None, tags=None):
     """One alternative's cell: the reason (a hard row's), the item (its name told apart from another item of the same name in the row,
     **PvP** when only PvP puts it in the list), how much less, the set bonus it loses, where it comes from."""
@@ -951,7 +969,7 @@ def _alt_cell(a, side, unit, row, rows, on, why="", first=None, where="", key=No
     else:
         num = f"about {a['less']:.1%} less{unit}"
     w = alt_words(a.get("id") or next((i for i in a.get("ids") or [] if i), None), side, key)
-    return f"{f'*{why}:* ' if why else ''}{link}, {num}{_loses(row, a.get('id'), rows, on)}" + (f"<br>{w}" if w else "")
+    return f"{f'*{why}:* ' if why else ''}{link}, {num}{_unsim_tag(a)}{_loses(row, a.get('id'), rows, on)}" + (f"<br>{w}" if w else "")
 
 
 def _url_id(url):
@@ -1004,7 +1022,10 @@ def list_rows(rows, ctx=None, sets_on=None):
         un = unavailable(row.get("id"))   # (2026-12-11) a set's own lord item: marked, its 2nd best is the one to use; no swap
         costly = not h and _ah_buy(row.get("id")) and (_ah_copper(row.get("id")) or 0) >= 1000000
         nah = bool(costly or (h and "auction house" in h.get("why", "")))
-        alts = ranked_alts(ctx, row, non_ah=nah)
+        alts = ranked_alts(ctx, row, non_ah=nah, n=12)
+        # (2026-12-11) past the two columns: items whose effect is not simulated and whose stats alone come within UNSIM_BEST of the Best
+        maybe = [x for x in alts[2:] if x.get("id") in _unsimulated() and x["less"] <= UNSIM_BEST]
+        alts = alts[:2]
         fa = row.get("faction_alt")
         per = None   # (2026-12-11) a shared table whose 2nd or 3rd best only one faction can have: each faction's own
         if ctx and not side and any(x.get("id") and item_side(x["id"]) for x in alts):
@@ -1066,6 +1087,11 @@ def list_rows(rows, ctx=None, sets_on=None):
         else:
             c3 = "not raced"
             COUNT["3rd not raced"] += 1
+        for x in maybe:
+            own_ = item_side(x["id"]) if not side else None
+            c3 += (f"<br>*May be the best:* [{x['name']}]({x['url']}){f' ({own_.capitalize()} only)' if own_ else ''}, about {max(x['less'], 0):.1%} less{unit} on its stats "
+                   "alone (its effect is not simulated)")
+            COUNT["may be the best, effect not simulated"] += 1
         best = f"[{row['name']}" + (f" ({ntags[row['id']]})" if row.get("id") in ntags else "") + f"]({row['url']}){tags}"
         if LIST_LAYOUT == "B":
             o.append(f"| {row['slot']} | {best}<br>{sw}" + (f"<br>Enchant: {ench}" if ench != "-" else "") + f" | {c2} | {c3} |")
