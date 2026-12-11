@@ -64,8 +64,8 @@ except ValueError:
 ILLUMINATION = [(c / 100, s / 100) for c, s in _talent_ranks("Illumination", r"(\d+)% chance to gain Mana equal to (\d+)% of the base cost")]
 ILLUMINATION_SPELLS = ("Holy Light", "Flash of Light", "Holy Shock", "Light's Vigil")
 INFUSION = [s for (s,) in _talent_ranks("Infusion of Light", r"by ([\d.]+) sec")]
-# hotfix 113554 (ported 2026-10-31): Holy Power multiplies the whole critical heal (the simulator's applyHolyPower: 5/5 makes a heal crit
-# 225%); until then +3%/rank Holy Shock crit and +1%/rank on other heals
+# Holy Power scales the critical heal's bonus, 5/5 makes a heal crit 175% (2026-12-11, upstream's EV-0290, combat logs:
+# tables.HOLY_POWER_WHOLE_CRIT); from hotfix 113554 (2026-10-31) to then the lab multiplied the whole critical heal, 225%
 HOLY_POWER = [v / 100 for (v,) in _talent_ranks("Holy Power", r"critical strike healing bonus of your Holy spells by (\d+)%")]
 # Oath of Light (one ally, 5 min: sworn on the tank before the pull) and Boundless Light (Holy Shock crit on allies without the Oath)
 OATH_OF_LIGHT = dict(zip(("Holy Light", "Flash of Light", "Holy Shock"), _talent_ranks(
@@ -95,7 +95,7 @@ class Healer(E.BaseHealer):
                         "cost (20%/rank chance; once per spell per cast)",
         "Divine Favor": "a sure critical top-rank Holy Light on the tank every 2 min (its mana paid)",
         "Holy Shock": "instant 307-333 heal on a 10 s cooldown: the emergency heal, and the trigger of Light's Vigil",
-        "Holy Power": "a critical heal heals x(1 + 10%/rank) more (hotfix 113554: 150% -> 225% at 5/5)",
+        "Holy Power": "the critical heal bonus +10%/rank (a heal crit 150% -> 175% at 5/5; combat logs, upstream's EV-0290)",
         "Oath of Light": "sworn on the tank before the pull (5 min): +400 Holy Light, +115 Flash of Light, +229 Holy Shock on the tank",
         "Boundless Light": "+15%/rank critical chance with Holy Shock on a raid member without the Oath (everyone but the tank with Oath of Light)",
         "Infusion of Light": "a critical Holy Shock or Flash of Light makes the next Holy Light within 15 s 0.5 s/rank faster",
@@ -127,7 +127,10 @@ class Healer(E.BaseHealer):
     # ---------------------------------------------------------------- numbers
     def crit_mult(self, spell):
         r = self.rank("Holy Power")
-        return T.CRIT_MULT * (1 + HOLY_POWER[min(r, len(HOLY_POWER)) - 1]) if r else T.CRIT_MULT
+        if not r:
+            return T.CRIT_MULT
+        hp = HOLY_POWER[min(r, len(HOLY_POWER)) - 1]
+        return T.CRIT_MULT * (1 + hp) if T.HOLY_POWER_WHOLE_CRIT else 1 + (T.CRIT_MULT - 1) * (1 + hp)
 
     def crit_target_hook(self, spell, sim, target):
         r = self.rank("Boundless Light")

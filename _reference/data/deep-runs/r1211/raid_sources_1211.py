@@ -86,7 +86,7 @@ for i in [i for i, v in items.items() if not v["seen"]]:
         print("another source, left out:", i, items[i]["name"])
         del items[i]
 json.dump({"note": "The live raids' items (Hyjal Summit, The Barrow Deeps, Onyxia's Lair) as Wowhead Forever showed them on 2026-12-11; seen = a drop counted by the "
-                   "test named (the Delegator's rule of 2026-12-11). gear_lists.raid_sources reads it; made by deep-runs/r1211/raid_sources_1211.py.",
+                   "test named (the Delegator's rule of 2026-12-11). Onyxia: her Wowhead page separates Forever's 130 kills (2026-12-11; 23 on 2026-12-10) from Classic's 37,824, so her counts pass. gear_lists.raid_sources reads it; made by deep-runs/r1211/raid_sources_1211.py.",
            "items": dict(sorted(items.items(), key=lambda x: int(x[0])))}, open(RS / "raid-sources.json", "w", encoding="utf-8", newline="\n"), indent=1)
 import collections
 print(collections.Counter((v["raid"], v["seen"]) for v in items.values()))

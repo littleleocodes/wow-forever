@@ -1,0 +1,82 @@
+[
+ {
+  "spec": "mage Fire",
+  "item": "Old Gloomlurker Eye",
+  "mark": {
+   "types": [
+    "Elemental"
+   ],
+   "text": "its bonus against Elemental is not counted in these numbers"
+  },
+  "dps": {
+   "Elemental": {
+    "set": 944.71,
+    "swap": 957.66
+   },
+   "Beast (the maker's)": {
+    "set": 944.71,
+    "swap": 932.96
+   }
+  }
+ },
+ {
+  "spec": "warrior Arms",
+  "item": "Rootbreaker Boots",
+  "mark": {
+   "types": [
+    "Elemental"
+   ],
+   "text": "its bonus against Elemental is not counted in these numbers"
+  },
+  "dps": {
+   "Elemental": {
+    "set": 949.27,
+    "swap": 947.42
+   },
+   "Beast (the maker's)": {
+    "set": 949.27,
+    "swap": 939.56
+   }
+  }
+ },
+ {
+  "spec": "rogue Combat",
+  "item": "Satyr's Bow",
+  "mark": {
+   "types": [
+    "Elemental"
+   ],
+   "text": "its bonus against Elemental is not counted in these numbers"
+  },
+  "dps": {
+   "Elemental": {
+    "set": 1036.71,
+    "swap": 1038.8
+   },
+   "Beast (the maker's)": {
+    "set": 1036.71,
+    "swap": 1036.68
+   }
+  }
+ },
+ {
+  "spec": "hunter Survival",
+  "item": "Blightbark Hauberk",
+  "mark": {
+   "types": [
+    "Elemental"
+   ],
+   "text": "its bonus against Elemental is not counted in these numbers"
+  },
+  "dps": {
+   "Elemental": {
+    "set": 1001.22,
+    "swap": 957.96
+   },
+   "Beast (the maker's)": {
+    "set": 1001.22,
+    "swap": 957.18
+   }
+  }
+ }
+]

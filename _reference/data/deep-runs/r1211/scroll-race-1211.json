@@ -1,0 +1,142 @@
+[
+ {
+  "spec": "Arcane",
+  "build": "arcane-fire-raid",
+  "entry": "arcane-dps",
+  "own_mh": "Sageblade",
+  "dps": {
+   "own": [
+    920.29,
+    920.74
+   ],
+   "staff": [
+    878.24,
+    878.12
+   ],
+   "flame 277500": [
+    882.99,
+    882.87
+   ],
+   "frost 277501": [
+    878.24,
+    878.12
+   ],
+   "precision 277502": [
+    884.91,
+    883.79
+   ]
+  }
+ },
+ {
+  "spec": "Fire",
+  "build": "fire-open-raid",
+  "entry": "fire-raid",
+  "own_mh": "Sageblade",
+  "dps": {
+   "own": [
+    945.08,
+    945.19
+   ],
+   "staff": [
+    922.34,
+    922.67
+   ],
+   "flame 277500": [
+    934.95,
+    935.27
+   ],
+   "frost 277501": [
+    922.34,
+    922.67
+   ],
+   "precision 277502": [
+    929.39,
+    929.87
+   ]
+  }
+ },
+ {
+  "spec": "Frost",
+  "build": "frost-ml-raid",
+  "entry": "frost-raid",
+  "own_mh": "Elemental Mage Staff",
+  "dps": {
+   "own": [
+    853.57,
+    853.65
+   ],
+   "staff": [
+    853.57,
+    853.65
+   ],
+   "flame 277500": [
+    853.57,
+    853.65
+   ],
+   "frost 277501": [
+    866.79,
+    866.88
+   ],
+   "precision 277502": [
+    860.02,
+    860.2
+   ]
+  }
+ },
+ {
+  "spec": "Hybrid Arcane/Frost",
+  "build": "arcane-frost-open-raid",
+  "entry": "arcane-frost-raid",
+  "own_mh": "Sageblade",
+  "dps": {
+   "own": [
+    761.91,
+    761.73
+   ],
+   "staff": [
+    720.72,
+    720.36
+   ],
+   "flame 277500": [
+    720.76,
+    720.4
+   ],
+   "frost 277501": [
+    724.02,
+    723.66
+   ],
+   "precision 277502": [
+    725.74,
+    725.31
+   ]
+  }
+ },
+ {
+  "spec": "Hybrid Fire/Frost",
+  "build": "frostfire-ffb-raid",
+  "entry": "frostfire-raid",
+  "own_mh": "Sageblade",
+  "dps": {
+   "own": [
+    870.68,
+    870.61
+   ],
+   "staff": [
+    855.07,
+    855.09
+   ],
+   "flame 277500": [
+    869.49,
+    869.5
+   ],
+   "frost 277501": [
+    855.07,
+    855.09
+   ],
+   "precision 277502": [
+    863.15,
+    863.24
+   ]
+  }
+ }
+]

@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-11",
+ "pick": "holy-ml-heal",
+ "ab": {
+  "holy-ml-heal|225|71": [
+   0.6286,
+   0.002
+  ],
+  "holy-ml-heal|225|72": [
+   0.6311,
+   0.002
+  ],
+  "holy-ml-heal|175|71": [
+   0.6199,
+   0.0023
+  ],
+  "holy-ml-heal|175|72": [
+   0.6233,
+   0.0021
+  ],
+  "holy-raid-healer|225|71": [
+   0.494,
+   0.0014
+  ],
+  "holy-raid-healer|225|72": [
+   0.4904,
+   0.0014
+  ],
+  "holy-raid-healer|175|71": [
+   0.4807,
+   0.0015
+  ],
+  "holy-raid-healer|175|72": [
+   0.4833,
+   0.0012
+  ],
+  "opt-holy-heal-raid-heal|225|71": [
+   0.4793,
+   0.0013
+  ],
+  "opt-holy-heal-raid-heal|225|72": [
+   0.4805,
+   0.0013
+  ],
+  "opt-holy-heal-raid-heal|175|71": [
+   0.4753,
+   0.0015
+  ],
+  "opt-holy-heal-raid-heal|175|72": [
+   0.4774,
+   0.0015
+  ]
+ },
+ "values": {
+  "Benediction": {
+   "ranks": 5,
+   "225": 0.0126,
+   "175": 0.0076
+  },
+  "Boundless Light": {
+   "ranks": 1,
+   "225": 0.0015,
+   "175": 0.0027
+  },
+  "Conviction": {
+   "ranks": 3,
+   "225": 0.0622,
+   "175": 0.0544
+  },
+  "Deflection": {
+   "ranks": 2,
+   "225": 0.0,
+   "175": 0.0
+  },
+  "Divine Favor": {
+   "ranks": 1,
+   "225": 0.0084,
+   "175": 0.0095
+  },
+  "Divine Intellect": {
+   "ranks": 5,
+   "225": 0.0381,
+   "175": 0.0418
+  },
+  "Divine Strength": {
+   "ranks": 4,
+   "225": 0.0,
+   "175": 0.0
+  },
+  "Healing Light": {
+   "ranks": 3,
+   "225": 0.0628,
+   "175": 0.0648
+  },
+  "Holy Power": {
+   "ranks": 5,
+   "225": 0.0294,
+   "175": 0.0128
+  },
+  "Holy Shock": {
+   "ranks": 1,
+   "225": 0.0441,
+   "175": 0.0461
+  },
+  "Illumination": {
+   "ranks": 5,
+   "225": 0.1252,
+   "175": 0.1231
+  },
+  "Infusion of Light": {
+   "ranks": 1,
+   "225": 0.0003,
+   "175": 0.0009
+  },
+  "Light's Vigil": {
+   "ranks": 1,
+   "225": 0.0519,
+   "175": 0.0559
+  },
+  "Oath of Light": {
+   "ranks": 1,
+   "225": 0.203,
+   "175": 0.1988
+  },
+  "Purifying Power": {
+   "ranks": 2,
+   "225": 0.0,
+   "175": 0.0
+  },
+  "Pursuit of Justice": {
+   "ranks": 2,
+   "225": 0.0,
+   "175": 0.0
+  },
+  "Reverence": {
+   "ranks": 2,
+   "225": 0.1138,
+   "175": 0.1002
+  },
+  "Spiritual Focus": {
+   "ranks": 5,
+   "225": 0.0,
+   "175": 0.0
+  },
+  "Unyielding Faith": {
+   "ranks": 2,
+   "225": 0.0,
+   "175": 0.0
+  }
+ },
+ "two_move": {
+  "steps": [
+   {
+    "one_move": 397,
+    "two_move": 5371,
+    "expanded": 25,
+    "screen": 24,
+    "screen_best": [
+     [
+      "2 Holy Power -> Consecrated Ground; then 1 Infusion of Light -> Boundless Light",
+      0.0289
+     ],
+     [
+      "2 Holy Power -> Divine Precision; then 1 Infusion of Light -> Boundless Light",
+      0.0289
+     ],
+     [
+      "2 Holy Power -> Holy Conduit; then 1 Infusion of Light -> Boundless Light",
+      0.0289
+     ],
+     [
+      "2 Holy Power -> Improved Seals; then 1 Infusion of Light -> Boundless Light",
+      0.0289
+     ],
+     [
+      "2 Benediction -> Sanctified Judgement; then 1 Holy Power -> Infusion of Light",
+      0.0241
+     ]
+    ],
+    "raced": 30,
+    "confirmed": [
+     [
+      "1 Infusion of Light -> Seal of Command; then 2 Holy Power -> Consecrated Ground",
+      -0.0015
+     ],
+     [
+      "1 Infusion of Light -> Seal of Command; then 2 Holy Power -> Divine Precision",
+      -0.0015
+     ],
+     [
+      "1 Infusion of Light -> Seal of Command; then 2 Holy Power -> Holy Conduit",
+      -0.0015
+     ],
+     [
+      "1 Infusion of Light -> Seal of Command; then 2 Holy Power -> Improved Seals",
+      -0.0015
+     ],
+     [
+      "1 Infusion of Light -> Vindication; then 2 Holy Power -> Consecrated Ground",
+      -0.0015
+     ]
+    ],
+    "minutes": 39.7
+   }
+  ],
+  "moved": false,
+  "winner": {
+   "Spiritual Focus": 5,
+   "Divine Strength": 4,
+   "Healing Light": 3,
+   "Reverence": 2,
+   "Purifying Power": 2,
+   "Divine Favor": 1,
+   "Illumination": 5,
+   "Infusion of Light": 1,
+   "Oath of Light": 1,
+   "Holy Shock": 1,
+   "Boundless Light": 1,
+   "Holy Power": 5,
+   "Light's Vigil": 1,
+   "Divine Intellect": 5,
+   "Deflection": 2,
+   "Benediction": 5,
+   "Conviction": 3,
+   "Unyielding Faith": 2,
+   "Pursuit of Justice": 2
+  },
+  "minutes": 42.2
+ }
+}

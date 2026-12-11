@@ -1,5 +1,5 @@
 {
- "note": "The live raids' items (Hyjal Summit, The Barrow Deeps, Onyxia's Lair) as Wowhead Forever showed them on 2026-12-11; seen = a drop counted by the test named (the Delegator's rule of 2026-12-11). gear_lists.raid_sources reads it; made by deep-runs/r1211/raid_sources_1211.py.",
+ "note": "The live raids' items (Hyjal Summit, The Barrow Deeps, Onyxia's Lair) as Wowhead Forever showed them on 2026-12-11; seen = a drop counted by the test named (the Delegator's rule of 2026-12-11). Onyxia: her Wowhead page separates Forever's 130 kills (2026-12-11; 23 on 2026-12-10) from Classic's 37,824, so her counts pass. gear_lists.raid_sources reads it; made by deep-runs/r1211/raid_sources_1211.py.",
  "items": {
   "17064": {
    "name": "Shard of the Scale",

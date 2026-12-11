@@ -93,6 +93,8 @@ KINGS = 1.10              # Blessing of Kings (+10% stats); 1.0 for a Horde raid
 WISDOM_MP5 = _top_rank_value("paladin", "Blessing of Wisdom", r"restoring (\d+) mana every 5 sec", 40)   # Blessing of Wisdom (rank 6, 40 mp5)
 MANA_PER_INT = 15.0
 CRIT_MULT = 1.5           # a critical heal
+HOLY_POWER_WHOLE_CRIT = False   # (2026-12-11, upstream's EV-0290: combat logs, 32 paladins, 1,512 critical heals) the paladin's Holy Power
+#                           scales only the bonus over a normal heal (5/5: 175%); True = the whole critical heal (225%), the lab before
 # Heals over time whose ticks can crit (Blizzard's beta notes, 2026-09-24, post 1: "Corrected an issue and now Rejuvenation / Tranquility /
 # Wild Growth / Renew / Riptide can land critical hits"; Regrowth is not named). Every tick carries the expected bonus, crit chance at the
 # cast x (CRIT_MULT - 1) (engine.Sim.land; 2026-10-17, page audit finding 14: only Renew had it, in the priest module); a tick crit
