@@ -111,6 +111,17 @@ def skipped_effects(repo):
             m = re.search(r"spell=(\d+)", next((ln for ln in lines if ln.startswith("https://")), ""))
             for iid, name in re.findall(r"ItemID:\s*(\d+),\s*ItemName:\s*\"([^\"]*)\"", body):
                 out[int(iid)] = {"name": name, "text": " ".join(desc), "why": why, "spell": int(m.group(1)) if m else None, "file": fn}
+    # (2026-12-11) an item whose summoned creature the simulator plays (item_guardians.go's GuardianCreatures: the Arcanite Dragonling, the
+    # Cannonball Runner, the Book of the Dead ...) still stands in the generator's list of effects to do: it is simulated. A summon whose
+    # creature is not in GuardianCreatures (Zarla's Snack Pouch) keeps only its stats.
+    d = pathlib.Path(repo) / "sim" / "common" / "forever"
+    if (d / "item_guardians.go").exists() and (d / "item_guardians_auto_gen.go").exists():
+        known = re.search(r"GuardianCreatures = map[^}]*\n\}", (d / "item_guardians.go").read_text(encoding="utf-8", errors="replace"))
+        known = set(re.findall(r"(?m)^\s+([0-9]+):", known.group(0))) if known else set()
+        for iid, npc in re.findall("[{]([0-9]+), [0-9]+[}],.*creature ([0-9]+)",
+                                   (d / "item_guardians_auto_gen.go").read_text(encoding="utf-8", errors="replace")):
+            if npc in known:
+                out.pop(int(iid), None)
     return out
 
 

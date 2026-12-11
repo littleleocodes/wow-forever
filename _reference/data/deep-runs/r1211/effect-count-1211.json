@@ -1,0 +1,590 @@
+{
+ "pool": {
+  "dungeon": {
+   "trinket": [
+    62,
+    11
+   ],
+   "ranged or relic": [
+    8,
+    1
+   ],
+   "weapon or off hand": [
+    104,
+    15
+   ],
+   "armour": [
+    11,
+    2
+   ],
+   "back": [
+    3,
+    3
+   ],
+   "ring": [
+    1,
+    1
+   ]
+  },
+  "prebis": {
+   "weapon or off hand": [
+    252,
+    38
+   ],
+   "trinket": [
+    95,
+    15
+   ],
+   "armour": [
+    56,
+    15
+   ],
+   "ring": [
+    4,
+    2
+   ],
+   "neck": [
+    3,
+    1
+   ],
+   "ranged or relic": [
+    36,
+    13
+   ],
+   "back": [
+    7,
+    4
+   ],
+   "other": [
+    1,
+    0
+   ]
+  },
+  "bis": {
+   "weapon or off hand": [
+    266,
+    44
+   ],
+   "trinket": [
+    100,
+    16
+   ],
+   "armour": [
+    63,
+    21
+   ],
+   "ring": [
+    4,
+    2
+   ],
+   "neck": [
+    3,
+    1
+   ],
+   "ranged or relic": [
+    37,
+    13
+   ],
+   "back": [
+    8,
+    5
+   ],
+   "other": [
+    1,
+    0
+   ]
+  }
+ },
+ "not_simulated": {
+  "weapon or off hand": [
+   "Teebu's Blazing Longsword",
+   "Frost Tiger Blade",
+   "Gutwrencher",
+   "The Shatterer",
+   "Truesilver Champion",
+   "Galgann's Firehammer",
+   "The Jackhammer",
+   "Pendulum of Doom",
+   "Digmaster 5000",
+   "Gahz'rilla Fang",
+   "Bloodletter Scalpel",
+   "Spire of Hakkar",
+   "Dark Iron Sunderer",
+   "Dark Iron Pulverizer",
+   "The Hammer of Grace",
+   "Smoldering Claw",
+   "The Judge's Gavel",
+   "Bleakwood Hew",
+   "Serenity",
+   "Hammer of the Titans",
+   "Hurd Smasher",
+   "Runeblade of Baron Rivendare",
+   "Silent Fang",
+   "Frightalon",
+   "Windreaper",
+   "Quel'Serrar",
+   "Mind Carver",
+   "Sprinter's Sword",
+   "Ogre Pocket Knife",
+   "Baron Charr's Sceptre",
+   "The Unstoppable Force",
+   "Glacial Spike",
+   "Rock Sentinel Slicer",
+   "Farraki Kris",
+   "Depleted Eye of Influence",
+   "Reforged Spear",
+   "Cleansed Ritual Kris",
+   "Wit's Edge",
+   "Dreampiercer",
+   "Wyr'raendor, the Rotcleaver",
+   "Soulrip Staff",
+   "Hexcalibur",
+   "Amalgamation Splitter",
+   "Scalding Staff"
+  ],
+  "armour": [
+   "Whitemane's Chapeau",
+   "Deepdive Helmet",
+   "Invulnerable Mail",
+   "Truefaith Vestments",
+   "Spry Boots",
+   "Highlander's Plate Greaves",
+   "Highlander's Lamellar Greaves",
+   "Highlander's Chain Greaves",
+   "Highlander's Mail Greaves",
+   "Highlander's Leather Boots",
+   "Highlander's Lizardhide Boots",
+   "Highlander's Cloth Boots",
+   "Beastmaster's Tunic",
+   "Premier Linkmail Walkers",
+   "Grovewalker Treads",
+   "Mask of Festering Madness",
+   "Sporebloom Bracers",
+   "Greathelm of the Colossus",
+   "Mask of the Dreadmother",
+   "Venomclasp Gauntlets",
+   "Cliff Jumpers"
+  ],
+  "ranged or relic": [
+   "Flaming Incinerator",
+   "Dark Iron Rifle",
+   "Xorothian Firestick",
+   "Totem of Tides",
+   "Idol of Rejuvenation",
+   "Libram of Truth",
+   "Libram of Hope",
+   "Totem of Sustaining",
+   "Libram of Divinity",
+   "Totem of Ancestral Protection",
+   "Idol of Synthesis",
+   "High Elf's Recurve",
+   "Arcanite Blacksmith Hammer"
+  ],
+  "back": [
+   "Silky Spider Cape",
+   "Onyxia Scale Cloak",
+   "Duskbat Drape",
+   "Guidance of Ursoc",
+   "Howling Hide"
+  ],
+  "ring": [
+   "Seal of Ascension",
+   "Predaceous Band"
+  ],
+  "trinket": [
+   "Briarwood Reed",
+   "Barov Peasant Caller",
+   "Heart of Noxxion",
+   "Pimgib's Collar",
+   "Royal Seal of Eldre'Thalas",
+   "Royal Seal of Eldre'Thalas",
+   "Evonice's Landin' Pilla",
+   "Arena Grand Master",
+   "Darkmoon Card: Twisting Nether",
+   "Diamond Flask",
+   "Defender of the Timbermaw",
+   "Hyjal Postal Clasp",
+   "Parachute-Priest Pager",
+   "Fingerbreaker Stamp",
+   "Zarla's Snack Pouch",
+   "Prism of Duality"
+  ],
+  "neck": [
+   "Rusthowl's Worn Collar"
+  ]
+ },
+ "swaps": {
+  "druid|Balance|dungeon": [
+   55,
+   81
+  ],
+  "druid|Balance|prebis": [
+   94,
+   141
+  ],
+  "druid|Balance|bis": [
+   99,
+   150
+  ],
+  "druid|Feral Combat|dungeon": [
+   43,
+   69
+  ],
+  "druid|Feral Combat|prebis": [
+   95,
+   146
+  ],
+  "druid|Feral Combat|bis": [
+   99,
+   153
+  ],
+  "hunter|Beast Mastery|dungeon": [
+   56,
+   84
+  ],
+  "hunter|Beast Mastery|prebis": [
+   133,
+   186
+  ],
+  "hunter|Beast Mastery|bis": [
+   137,
+   193
+  ],
+  "hunter|Hybrid Beast Mastery/Marksmanship|dungeon": [
+   56,
+   84
+  ],
+  "hunter|Hybrid Beast Mastery/Marksmanship|prebis": [
+   133,
+   186
+  ],
+  "hunter|Hybrid Beast Mastery/Marksmanship|bis": [
+   137,
+   193
+  ],
+  "hunter|Hybrid Beast Mastery/Survival|dungeon": [
+   68,
+   116
+  ],
+  "hunter|Hybrid Beast Mastery/Survival|prebis": [
+   165,
+   277
+  ],
+  "hunter|Hybrid Beast Mastery/Survival|bis": [
+   175,
+   293
+  ],
+  "hunter|Marksmanship|dungeon": [
+   56,
+   84
+  ],
+  "hunter|Marksmanship|prebis": [
+   132,
+   184
+  ],
+  "hunter|Marksmanship|bis": [
+   137,
+   193
+  ],
+  "hunter|Survival|dungeon": [
+   68,
+   116
+  ],
+  "hunter|Survival|prebis": [
+   165,
+   277
+  ],
+  "hunter|Survival|bis": [
+   175,
+   293
+  ],
+  "mage|Arcane|dungeon": [
+   57,
+   84
+  ],
+  "mage|Arcane|prebis": [
+   137,
+   189
+  ],
+  "mage|Arcane|bis": [
+   143,
+   195
+  ],
+  "mage|Fire|dungeon": [
+   57,
+   84
+  ],
+  "mage|Fire|prebis": [
+   136,
+   185
+  ],
+  "mage|Fire|bis": [
+   142,
+   194
+  ],
+  "mage|Frost|dungeon": [
+   57,
+   84
+  ],
+  "mage|Frost|prebis": [
+   68,
+   117
+  ],
+  "mage|Frost|bis": [
+   71,
+   123
+  ],
+  "mage|Hybrid Arcane/Frost|dungeon": [
+   58,
+   86
+  ],
+  "mage|Hybrid Arcane/Frost|prebis": [
+   137,
+   189
+  ],
+  "mage|Hybrid Arcane/Frost|bis": [
+   143,
+   195
+  ],
+  "mage|Hybrid Fire/Frost|dungeon": [
+   58,
+   86
+  ],
+  "mage|Hybrid Fire/Frost|prebis": [
+   69,
+   121
+  ],
+  "mage|Hybrid Fire/Frost|bis": [
+   143,
+   195
+  ],
+  "paladin|Hybrid Holy/Retribution|dungeon": [
+   54,
+   81
+  ],
+  "paladin|Hybrid Holy/Retribution|prebis": [
+   125,
+   177
+  ],
+  "paladin|Hybrid Holy/Retribution|bis": [
+   130,
+   185
+  ],
+  "paladin|Hybrid Protection/Retribution|dungeon": [
+   53,
+   81
+  ],
+  "paladin|Hybrid Protection/Retribution|prebis": [
+   124,
+   176
+  ],
+  "paladin|Hybrid Protection/Retribution|bis": [
+   129,
+   185
+  ],
+  "paladin|Retribution|dungeon": [
+   52,
+   79
+  ],
+  "paladin|Retribution|prebis": [
+   124,
+   176
+  ],
+  "paladin|Retribution|bis": [
+   128,
+   183
+  ],
+  "priest|Hybrid Discipline/Holy|dungeon": [
+   56,
+   84
+  ],
+  "priest|Hybrid Discipline/Holy|prebis": [
+   68,
+   117
+  ],
+  "priest|Hybrid Discipline/Holy|bis": [
+   72,
+   125
+  ],
+  "priest|Shadow|dungeon": [
+   57,
+   85
+  ],
+  "priest|Shadow|prebis": [
+   68,
+   117
+  ],
+  "priest|Shadow|bis": [
+   72,
+   124
+  ],
+  "rogue|Assassination|dungeon": [
+   44,
+   81
+  ],
+  "rogue|Assassination|prebis": [
+   106,
+   185
+  ],
+  "rogue|Assassination|bis": [
+   112,
+   195
+  ],
+  "rogue|Combat|dungeon": [
+   45,
+   77
+  ],
+  "rogue|Combat|prebis": [
+   137,
+   188
+  ],
+  "rogue|Combat|bis": [
+   143,
+   198
+  ],
+  "rogue|Hybrid Assassination/Combat|dungeon": [
+   44,
+   81
+  ],
+  "rogue|Hybrid Assassination/Combat|prebis": [
+   106,
+   185
+  ],
+  "rogue|Hybrid Assassination/Combat|bis": [
+   112,
+   195
+  ],
+  "rogue|Hybrid Assassination/Subtlety|dungeon": [
+   45,
+   77
+  ],
+  "rogue|Hybrid Assassination/Subtlety|prebis": [
+   108,
+   176
+  ],
+  "rogue|Hybrid Assassination/Subtlety|bis": [
+   114,
+   187
+  ],
+  "rogue|Subtlety|dungeon": [
+   45,
+   77
+  ],
+  "rogue|Subtlety|prebis": [
+   107,
+   187
+  ],
+  "rogue|Subtlety|bis": [
+   112,
+   195
+  ],
+  "shaman|Elemental|dungeon": [
+   64,
+   91
+  ],
+  "shaman|Elemental|prebis": [
+   98,
+   146
+  ],
+  "shaman|Elemental|bis": [
+   103,
+   154
+  ],
+  "shaman|Enhancement|dungeon": [
+   44,
+   71
+  ],
+  "shaman|Enhancement|prebis": [
+   97,
+   148
+  ],
+  "shaman|Enhancement|bis": [
+   103,
+   158
+  ],
+  "shaman|Hybrid Elemental/Enhancement|dungeon": [
+   44,
+   71
+  ],
+  "shaman|Hybrid Elemental/Enhancement|prebis": [
+   96,
+   147
+  ],
+  "shaman|Hybrid Elemental/Enhancement|bis": [
+   102,
+   157
+  ],
+  "warlock|Affliction|dungeon": [
+   60,
+   88
+  ],
+  "warlock|Affliction|prebis": [
+   68,
+   117
+  ],
+  "warlock|Affliction|bis": [
+   72,
+   125
+  ],
+  "warlock|Demonology|dungeon": [
+   60,
+   88
+  ],
+  "warlock|Demonology|prebis": [
+   69,
+   121
+  ],
+  "warlock|Demonology|bis": [
+   72,
+   124
+  ],
+  "warlock|Destruction|dungeon": [
+   60,
+   88
+  ],
+  "warlock|Destruction|prebis": [
+   68,
+   117
+  ],
+  "warlock|Destruction|bis": [
+   72,
+   124
+  ],
+  "warlock|Hybrid Affliction/Destruction|dungeon": [
+   60,
+   88
+  ],
+  "warlock|Hybrid Affliction/Destruction|prebis": [
+   69,
+   121
+  ],
+  "warlock|Hybrid Affliction/Destruction|bis": [
+   72,
+   124
+  ],
+  "warrior|Arms|dungeon": [
+   61,
+   88
+  ],
+  "warrior|Arms|prebis": [
+   147,
+   198
+  ],
+  "warrior|Arms|bis": [
+   154,
+   209
+  ],
+  "warrior|Fury|dungeon": [
+   78,
+   132
+  ],
+  "warrior|Fury|prebis": [
+   188,
+   314
+  ],
+  "warrior|Fury|bis": [
+   200,
+   332
+  ]
+ }
+}
