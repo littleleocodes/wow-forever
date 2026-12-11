@@ -4965,7 +4965,7 @@
     "gear": [
      {
       "label": "True Pre-BiS",
-      "set": "F:/wow-forever/_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
+      "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
       "item_stats": {
        "agility": 102,
        "armor": 1086,
@@ -5008,7 +5008,7 @@
      },
      {
       "label": "Easy Pre-BiS",
-      "set": "F:/wow-forever/_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-dungeon.gear.json",
+      "set": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-dungeon.gear.json",
       "item_stats": {
        "agility": 146,
        "armor": 1034,
@@ -29155,7 +29155,7 @@
     "gear": [
      {
       "label": "True Pre-BiS",
-      "set": "F:/wow-forever/_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-prebis.gear.json",
+      "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-prebis.gear.json",
       "item_stats": {
        "agility": 97,
        "armor": 5911,
@@ -29199,7 +29199,7 @@
      },
      {
       "label": "Easy Pre-BiS",
-      "set": "F:/wow-forever/_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-dungeon.gear.json",
+      "set": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-dungeon.gear.json",
       "item_stats": {
        "agility": 80,
        "armor": 5557,
@@ -57466,7 +57466,7 @@
     "gear": [
      {
       "label": "True Pre-BiS",
-      "set": "F:/wow-forever/_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+      "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
       "item_stats": {
        "agility": 197,
        "armor": 6113,
@@ -57509,7 +57509,7 @@
      },
      {
       "label": "Easy Pre-BiS",
-      "set": "F:/wow-forever/_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-dungeon.gear.json",
+      "set": "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-dungeon.gear.json",
       "item_stats": {
        "agility": 91,
        "armor": 5791,
@@ -66948,7 +66948,7 @@
    "tolerance": 1e-05
   },
   {
-   "name": "hunter melee Survival at 45 with a guildmate's level-47 talents",
+   "name": "hunter melee Survival at 45 with another player's level-47 talents",
    "class": "hunter",
    "mode": "leveling",
    "entry": "survival-open-leveling",

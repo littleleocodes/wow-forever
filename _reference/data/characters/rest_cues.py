@@ -174,6 +174,8 @@ def main():
         out["classes"][cls] = {"tools": tools, "specs": specs}
     OUT.parent.mkdir(parents=True, exist_ok=True)
     tmp = OUT.with_name(OUT.name + ".tmp")
+    import addon_privacy
+    addon_privacy.check(out, OUT.name)
     tmp.write_bytes((json.dumps(out, indent=1, ensure_ascii=False) + "\n").encode("utf-8"))
     os.replace(tmp, OUT)
     print(f"wrote {OUT}")

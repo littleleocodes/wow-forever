@@ -835,6 +835,8 @@ def main():
            "items": {str(k): v for k, v in sorted(ITEMS.items())},
            "enchants": {str(k): v for k, v in sorted(ENCHANTS.items(), key=lambda x: x[0] or 0)},
            "lists": tree, "vectors": vec}
+    import addon_privacy
+    addon_privacy.check(out, pathlib.Path(a.out).name)
     pathlib.Path(a.out).write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     # the report
     kinds = collections.Counter(s["kind"] for r in ITEMS.values() for s in r["sources"][:1])

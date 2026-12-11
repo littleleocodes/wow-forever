@@ -26,6 +26,8 @@ import os
 import pathlib
 import sys
 
+import addon_privacy
+
 HERE = pathlib.Path(__file__).resolve().parent
 DATA = HERE.parent
 ROOT = DATA.parent.parent
@@ -294,7 +296,7 @@ def talent_vectors(o):
                     player = hyrax
                 exp = talent_adjust(values, trs, e.get("forms", []), talents, player)
                 out.append({"name": f"{cls} {mode} {e.get('build') or e.get('spec')} level {level}: talents flipped" if player is not hyrax
-                            else "hunter melee Survival at 45 with a guildmate's level-47 talents", "class": cls, "mode": mode,
+                            else "hunter melee Survival at 45 with another player's level-47 talents", "class": cls, "mode": mode,
                             "entry": e.get("build"), "level": level, "forms": e.get("forms", []), "values": values,
                             "build_talents": talents, "player_talents": player, "expected": exp, "tolerance": TALENT_TOLERANCE})
                 break
@@ -676,7 +678,7 @@ def heal(cls, hv):
             for g, rk in (("crit_gear", "crit_rating"), ("haste_gear", "haste_rating")):
                 if st.get(g):
                     ist[rk] = round(st[g] * 100 * {"crit_rating": 14.0, "haste_rating": 10.0}[rk], 1)
-            pts.append({"label": label, "item_stats": ist, "set": rr.get("gear"), "capacity": rr.get("capacity"),
+            pts.append({"label": label, "item_stats": ist, "set": addon_privacy.rel(rr["gear"], ROOT) if rr.get("gear") else None, "capacity": rr.get("capacity"),
                         "values": norm({k: max(0.0, x["healing_eq"]) for k, x in rr["values"].items()}, "heal", cls),
                         "errors": {k: x["healing_eq_se"] for k, x in rr["values"].items()}})
         if len(pts) == 2 or (pts and row.get("tier") == "prebis"):
@@ -751,7 +753,7 @@ def tank(cls, werr=None):
             continue
         tank_current(cls, fn, pw)
         psp = pw["share_per_point"]
-        pts.append({"label": label, "set": pw["gear"].replace("\\", "/"), "item_stats": tank_item_stats(pw["gear"]),
+        pts.append({"label": label, "set": addon_privacy.rel(pw["gear"], ROOT), "item_stats": tank_item_stats(pw["gear"]),
                     "values": norm({TANK_STAT.get(k, k): x / psp["stamina"] for k, x in psp.items()}, "tank", cls),
                     "hit_below_cap": (pw.get("hit_below_cap") or {}).get("share_per_point") and
                     round(pw["hit_below_cap"]["share_per_point"] / psp["stamina"], 5)})
@@ -1303,6 +1305,7 @@ def main():
     o.update(addon_block.block())
     OUT.mkdir(exist_ok=True)
     p = OUT / "forever-gear-values.json"
+    addon_privacy.check(o, p.name)
     p.write_text(json.dumps(o, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(f"wrote {p.relative_to(ROOT)}: {o['status']}; {len(o['test_vectors'])} test vectors")
     # The rest-cue file from the same page picks (rest_cues.py, 2026-11-16): the RestCue add-on finds a character's spec through GearCheck's

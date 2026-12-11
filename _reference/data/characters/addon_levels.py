@@ -1850,6 +1850,9 @@ def main():
     print(f"items {len(items)}, quests {len(quests)}, npcs {len(npcs)}, dungeons {len(dungeons)}, vectors {len(vec)}; stats {stat_from}")
     print("sources", collections.Counter(s["kind"] for it in items.values() for s in it["sources"]))
     txt = json.dumps(o, indent=1, ensure_ascii=False) + "\n"
+    if a.write or a.out:
+        import addon_privacy
+        addon_privacy.check(o, f"forever-gear-leveling-{cls}.json")
     print(f"{len(txt.encode('utf-8')) / 1e6:.2f} MB as indented JSON, {len(json.dumps(o, separators=(',', ':'), ensure_ascii=False)) / 1e6:.2f} MB compact")
     for v in vec:
         print(f"  {v['name']}: {v['expected']['pct_faster']:.3f}%")
