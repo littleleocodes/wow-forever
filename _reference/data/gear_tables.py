@@ -160,7 +160,7 @@ KIND_WORDS = {"dungeon_drop_easy": "dungeon", "dungeon_drop": "dungeon", "world_
               "rep_above_honored": "reputation (Revered or Exalted)", "battleground_easy": "battleground (Honored or below)",
               "battleground": "battleground (Revered or Exalted)", "pvp": "honor rank", "vendor": "vendor",
               "dungeon_currency": "Pix Xizzix, for Tarnished Undermine Reals", "auction": "auction house", "vetted": "no listed source",
-              "onyxia": "Onyxia's Lair", "new_raid": "a raid of 2026-12-09",
+              "onyxia": "Onyxia's Lair", "new_raid": "a raid",
               "vendor_unread": "vendor (its price or requirement not read yet)",
               "rep_unattainable": "reputation not obtainable yet (expected with the raids of 2026-12-09, not confirmed)",
               "no_live_source": "not yet seen on the live game", "pvp_honor": "honor (no rank)"}
@@ -646,10 +646,36 @@ def _items():
     return {x["id"]: x for x in d["items"]}
 
 
+@functools.lru_cache(maxsize=None)
+def _raid_rows():
+    p = HERE / "raidsim" / "raid-sources.json"
+    return {int(k): v for k, v in json.load(open(p, encoding="utf-8")).get("items", {}).items() if v.get("seen")} if p.exists() else {}
+
+
+def raid_words(row):
+    """(2026-12-11) A live raid's item, from raidsim/raid-sources.json: a Tier 1 piece's whole road (its token, the boss, the turn-in), else
+    "Onyxia, Onyxia's Lair, about 8% a kill" by Wowhead Forever's counts. None for a row whose list kind is no raid's."""
+    if not {"new_raid", "onyxia"} & set(row.get("kinds") or []):
+        return None
+    r = _raid_rows().get(row.get("id"))
+    if not r:
+        return None
+    if r.get("words"):
+        return r["words"]
+    c, k = (int(x) for x in re.match(r"(\d+) of (\d+)", r["count"]).groups())
+    if k < 50:   # a small sample is a count, no chance
+        return f"{r['boss']}, {r['raid']}, seen in {c} of {k} kills"
+    pct = 100 * c / k
+    return f"{r['boss']}, {r['raid']}, " + (f"about {pct:.0f}% a kill" if pct >= 9.5 else f"about {pct:.1f}% a kill")
+
+
 def source_words(row):
     """Where an item comes from, in a player's words: the list kind first (dungeon, quest, crafted, reputation, battleground, honor rank,
     auction house ...), then the database's detail (the boss and dungeon, the quest, the profession, the vendor). A drop reads from
     item-sources.json's facts first (live_words, 2026-12-01)."""
+    rw = raid_words(row)
+    if rw:
+        return rw
     lw = live_words(row)
     if lw:
         return lw

@@ -81,7 +81,7 @@ for i, it in db.items():
         raid = ONY if npc == "10184" else HY
         items[str(i)] = {"name": it["name"], "raid": raid, "boss": boss, "npc": int(npc), "count": f"its token {c} of {k} kills", "kind": "onyxia" if raid == ONY else "new_raid",
                          "seen": c >= 1, "token": ids[g], "test": f"its token passes: {TEST[raid]}; the piece by Wowhead's tier guide (34806); the exact piece per token not confirmed on an item or quest page",
-                         "words": f"{word} of {GN[g]} from {boss} ({raid}; {100 * c / k:.0f}%, {c} of {k} kills), turned in to Loren Ravenlock, Hyjal, with {extra}", "read": "2026-12-11"}
+                         "words": f"{word} of {GN[g]} from {boss} ({raid}; {f"{100 * c / k:.0f}%" if k >= 50 else f"seen in {c} of {k} kills"}), turned in to Loren Ravenlock, Hyjal, with {extra}", "read": "2026-12-11"}
         n1 += 1
 print("Tier 1 pieces by their tokens:", n1)
 # the rest the database or the zone pages name for these raids, with no count: not seen yet
