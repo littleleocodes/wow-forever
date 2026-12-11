@@ -492,6 +492,65 @@ def sources(iid, row):
 ONCE = re.compile(r"(sold by|quest:) ([^()]+?) \((Alliance|Horde)\) or \1 ")
 
 
+# (2026-12-11, the Addons session's view comparison on edc5a211; the Delegator's decision) a faction's either-faction words
+PAIR = re.compile(r"(\s?)((?:sold by |quest: )?)([^(),:\s][^(),:]*?) \(Alliance\) or ([^(),:]+?) \(Horde\)")
+PRICE = re.compile(r"(\d+g(?: \d+s)?(?: \d+c)?|\d+s(?: \d+c)?|\d+c)$")
+
+
+def one_side(words, side):
+    """Either-faction words in one faction's own: "X (Alliance) or Y (Horde)" keeps the side's part, with its "sold by" or "quest:"."""
+    return PAIR.sub(lambda m: m.group(1) + m.group(2) + (m.group(3) if side == "alliance" else m.group(4)), words)
+
+
+def faction_words(r):
+    """For each faction, the first source it can use (no side, or its own) carries page_text in that faction's own words, complete:
+    the battleground or reputation and standing, that side's vendor or quest, the place, the price. A source both factions use keeps
+    the either-faction words. Returns the number of sources whose words changed."""
+    srcs = r["sources"]
+    if not srcs:
+        return 0
+    base = srcs[0].get("page_text") or srcs[0]["text"]
+    rep = (r.get("needs") or {}).get("reputation")
+    changed = 0
+    only = (r.get("needs") or {}).get("side")
+    for side in ("alliance", "horde"):
+        sf = next((x for x in srcs if x.get("side") in (None, side)), None)
+        if sf is None or (only and only != side):   # a faction that cannot get the item reads nothing
+            continue
+        if sf.get("side") is None:
+            w = sf.get("page_text") or sf["text"]
+        else:
+            w = one_side(sf.get("page_text") or base, side)
+            name = sf.get("npc_name") or sf.get("quest_name") or ""
+            others = {o.get("npc_name") or o.get("quest_name") for o in srcs if o.get("side") not in (None, side)} - {name, None}
+            if name and (name not in w or any(o in w for o in others)):   # not this side's, or still naming the other side's
+                lead = re.split(r"\b(?:sold by|quest:) ", w, maxsplit=1)[0]
+                w = (lead if lead != w else "") + sf["text"]
+            for o in srcs:   # the other side's quest place is not this side's
+                if o is not sf and o.get("side") not in (None, side) and o.get("done_in") and o["done_in"] != sf.get("done_in"):
+                    w = w.replace(f", {o['done_in']}", "")
+            if sf.get("done_in") and sf["done_in"] not in w:
+                w += f", {sf['done_in']}"
+            if sf["kind"] == "vendor":
+                own = PRICE.search(sf["text"])
+                had = PRICE.search(w)
+                if own and had and own.group(1) != had.group(1):
+                    w = w[:had.start()] + own.group(1)
+                elif own and not had:
+                    w += f", {own.group(1)}"
+        if rep and rep.get("standing") and rep["standing"] not in w:
+            if f"{rep['name']} reputation" in w:
+                w = w.replace(f"{rep['name']} reputation", f"{rep['name']} reputation, {rep['standing']}", 1)
+            elif rep["name"] in w:
+                w = w.replace(rep["name"], f"{rep['name']} ({rep['standing']})", 1)
+            else:
+                w = f"reputation ({rep['name']}, {rep['standing']}), {w}"
+        if sf.get("page_text") != w:
+            sf["page_text"] = w
+            changed += 1
+    return changed
+
+
 ITEMS, ENCHANTS = {}, {}
 ROW_BY_ID = {}
 for _k in sorted(LINKS["specs"]):   # a shared list's row before a faction table's (whose words name one side)
@@ -762,6 +821,7 @@ def main():
                     for nopvp in (False, True):
                         vec.append({"class": cls, "spec": name, "list": key, "faction": side, "nopvp": nopvp,
                                     "status": lst.get("nopvp_status"), "expect": resolve(lst, side, nopvp)})
+    REPORT["faction_words"] = sum(faction_words(r) for r in ITEMS.values())
     disambiguate()
     commit = git("rev-parse", "--short=8", "HEAD").strip()
     out = {"version": 2, "sample": False, "made": __import__("datetime").date.today().isoformat(), "commit": commit,
@@ -799,6 +859,7 @@ def main():
     print("no source:"); [print(" ", i, ITEMS[i]["name"], sorted(w)) for i, w in sorted(REPORT["no_source"].items())]
     print("container sources:", sorted(REPORT["container"]))
     print("raid-material crafts reworded:", len(REPORT["raid_craft"]), "|", RAID_MATS_WORDS, "|", sorted(ITEMS[i]["name"] for i in REPORT["raid_craft"]))
+    print("sources whose words were made a faction's own:", REPORT.get("faction_words"))
     print("sources dropped as no way to get the item (DND spells):", sorted(REPORT["dnd_dropped"]))
     print("side conflicts (a mark against a source or a reputation record):", len(REPORT["side_conflict"]))
     [print(" ", v) for v in REPORT["side_conflict"].values()]

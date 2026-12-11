@@ -2,10 +2,10 @@
  "version": 2,
  "sample": false,
  "made": "2026-12-10",
- "commit": "92d06c57",
+ "commit": "edc5a211",
  "pin": "14ebe87351",
  "values_made": "2026-12-10 15:40",
- "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at 92d06c57: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
+ "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at edc5a211: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
  "items": {
   "647": {
    "name": "Destiny",
@@ -2831,7 +2831,7 @@
      "quest_name": "Warlord's Command",
      "done_in": "Blackrock Spire",
      "side": "horde",
-     "page_text": "quest: Maxwell's Mission (Alliance) or Warlord's Command (Horde), Blackrock Spire"
+     "page_text": "quest: Warlord's Command, Blackrock Spire"
     },
     {
      "kind": "quest",
@@ -2841,7 +2841,8 @@
      "quest_id": 5081,
      "quest_name": "Maxwell's Mission",
      "done_in": "Blackrock Spire",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "quest: Maxwell's Mission, Blackrock Spire"
     }
    ]
   },
@@ -2859,7 +2860,7 @@
      "quest_name": "Warlord's Command",
      "done_in": "Blackrock Spire",
      "side": "horde",
-     "page_text": "quest: Maxwell's Mission (Alliance) or Warlord's Command (Horde), Blackrock Spire"
+     "page_text": "quest: Warlord's Command, Blackrock Spire"
     },
     {
      "kind": "quest",
@@ -2869,7 +2870,8 @@
      "quest_id": 5081,
      "quest_name": "Maxwell's Mission",
      "done_in": "Blackrock Spire",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "quest: Maxwell's Mission, Blackrock Spire"
     }
    ]
   },
@@ -2887,7 +2889,7 @@
      "quest_name": "Warlord's Command",
      "done_in": "Blackrock Spire",
      "side": "horde",
-     "page_text": "quest: Warlord's Command or Maxwell's Mission, Blackrock Spire"
+     "page_text": "quest: Warlord's Command, Blackrock Spire"
     },
     {
      "kind": "quest",
@@ -2897,7 +2899,8 @@
      "quest_id": 5081,
      "quest_name": "Maxwell's Mission",
      "done_in": "Blackrock Spire",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "quest: Maxwell's Mission, Blackrock Spire"
     }
    ]
   },
@@ -2933,7 +2936,7 @@
      "quest_name": "For The Horde!",
      "done_in": "Blackrock Spire",
      "side": "horde",
-     "page_text": "quest: General Drakkisath's Demise (Alliance) or For The Horde! (Horde), Blackrock Spire"
+     "page_text": "quest: For The Horde!, Blackrock Spire"
     },
     {
      "kind": "quest",
@@ -2943,7 +2946,8 @@
      "quest_id": 5102,
      "quest_name": "General Drakkisath's Demise",
      "done_in": "Blackrock Spire",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "quest: General Drakkisath's Demise, Blackrock Spire"
     }
    ]
   },
@@ -2961,7 +2965,7 @@
      "quest_name": "For The Horde!",
      "done_in": "Blackrock Spire",
      "side": "horde",
-     "page_text": "quest: General Drakkisath's Demise (Alliance) or For The Horde! (Horde), Blackrock Spire"
+     "page_text": "quest: For The Horde!, Blackrock Spire"
     },
     {
      "kind": "quest",
@@ -2971,7 +2975,8 @@
      "quest_id": 5102,
      "quest_name": "General Drakkisath's Demise",
      "done_in": "Blackrock Spire",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "quest: General Drakkisath's Demise, Blackrock Spire"
     }
    ]
   },
@@ -3007,7 +3012,7 @@
      "quest_name": "For The Horde!",
      "done_in": "Blackrock Spire",
      "side": "horde",
-     "page_text": "quest: General Drakkisath's Demise (Alliance) or For The Horde! (Horde), Blackrock Spire"
+     "page_text": "quest: For The Horde!, Blackrock Spire"
     },
     {
      "kind": "quest",
@@ -3017,7 +3022,8 @@
      "quest_id": 5102,
      "quest_name": "General Drakkisath's Demise",
      "done_in": "Blackrock Spire",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "quest: General Drakkisath's Demise, Blackrock Spire"
     }
    ]
   },
@@ -4391,7 +4397,8 @@
      "quest_id": 7065,
      "quest_name": "Corruption of Earth and Seed",
      "done_in": "Maraudon",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "quest: Corruption of Earth and Seed, Maraudon"
     }
    ]
   },
@@ -5155,7 +5162,7 @@
      "quest_name": "For All To See",
      "done_in": "Orgrimmar",
      "side": "horde",
-     "page_text": "Onyxia's Lair, quest: Celebrating Good Times (Alliance) or For All To See (Horde), Orgrimmar"
+     "page_text": "Onyxia's Lair, quest: For All To See, Orgrimmar"
     },
     {
      "kind": "quest",
@@ -5165,7 +5172,8 @@
      "quest_id": 7496,
      "quest_name": "Celebrating Good Times",
      "done_in": "Stormwind City",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "Onyxia's Lair, quest: Celebrating Good Times, Stormwind City"
     }
    ],
    "opens": "2026-12-09"
@@ -5184,7 +5192,7 @@
      "quest_name": "For All To See",
      "done_in": "Orgrimmar",
      "side": "horde",
-     "page_text": "Onyxia's Lair, quest: Celebrating Good Times (Alliance) or For All To See (Horde), Orgrimmar"
+     "page_text": "Onyxia's Lair, quest: For All To See, Orgrimmar"
     },
     {
      "kind": "quest",
@@ -5194,7 +5202,8 @@
      "quest_id": 7496,
      "quest_name": "Celebrating Good Times",
      "done_in": "Stormwind City",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "Onyxia's Lair, quest: Celebrating Good Times, Stormwind City"
     }
    ],
    "opens": "2026-12-09"
@@ -5239,7 +5248,8 @@
      "quest_id": 7496,
      "quest_name": "Celebrating Good Times",
      "done_in": "Stormwind City",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "quest: Celebrating Good Times, Stormwind City"
     }
    ]
   },
@@ -5314,7 +5324,8 @@
      "text": "quest: The Treasure of the Shen'dralar, Dire Maul",
      "quest_id": 7877,
      "quest_name": "The Treasure of the Shen'dralar",
-     "done_in": "Dire Maul"
+     "done_in": "Dire Maul",
+     "page_text": "quest: The Treasure of the Shen'dralar, Dire Maul"
     }
    ]
   },
@@ -5341,7 +5352,8 @@
      "text": "quest: The Treasure of the Shen'dralar, Dire Maul",
      "quest_id": 7877,
      "quest_name": "The Treasure of the Shen'dralar",
-     "done_in": "Dire Maul"
+     "done_in": "Dire Maul",
+     "page_text": "quest: The Treasure of the Shen'dralar, Dire Maul"
     }
    ]
   },
@@ -6637,7 +6649,7 @@
      "quest_name": "The Legend of Korrak",
      "done_in": "Alterac Valley",
      "side": "horde",
-     "page_text": "quest: Korrak the Bloodrager (Alliance) or The Legend of Korrak (Horde), Alterac Valley"
+     "page_text": "quest: The Legend of Korrak, Alterac Valley"
     },
     {
      "kind": "quest",
@@ -6647,7 +6659,8 @@
      "quest_id": 7202,
      "quest_name": "Korrak the Bloodrager",
      "done_in": "Alterac Valley",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "quest: Korrak the Bloodrager, Alterac Valley"
     },
     {
      "kind": "quest",
@@ -6685,7 +6698,7 @@
      "quest_name": "The Legend of Korrak",
      "done_in": "Alterac Valley",
      "side": "horde",
-     "page_text": "quest: Korrak the Bloodrager (Alliance) or The Legend of Korrak (Horde), Alterac Valley"
+     "page_text": "quest: The Legend of Korrak, Alterac Valley"
     },
     {
      "kind": "quest",
@@ -6695,7 +6708,8 @@
      "quest_id": 7202,
      "quest_name": "Korrak the Bloodrager",
      "done_in": "Alterac Valley",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "quest: Korrak the Bloodrager, Alterac Valley"
     },
     {
      "kind": "quest",
@@ -6843,7 +6857,8 @@
       "currency": "copper",
       "amount": 500000
      },
-     "side": "horde"
+     "side": "horde",
+     "page_text": "sold by Grunnda Wolfheart, 50g"
     },
     {
      "kind": "vendor",
@@ -6881,7 +6896,7 @@
       "amount": 500000
      },
      "side": "alliance",
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 50g"
+     "page_text": "battleground (Stormpike Guard, Exalted), sold by Gaelden Hammersmith, 50g"
     },
     {
      "kind": "vendor",
@@ -6896,7 +6911,8 @@
       "currency": "copper",
       "amount": 500000
      },
-     "side": "horde"
+     "side": "horde",
+     "page_text": "battleground (Frostwolf Clan, Exalted), sold by Grunnda Wolfheart, 50g"
     },
     {
      "kind": "vendor",
@@ -6949,7 +6965,7 @@
       "amount": 500000
      },
      "side": "alliance",
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 50g"
+     "page_text": "battleground (Stormpike Guard, Exalted), sold by Gaelden Hammersmith, 50g"
     },
     {
      "kind": "vendor",
@@ -6964,7 +6980,8 @@
       "currency": "copper",
       "amount": 500000
      },
-     "side": "horde"
+     "side": "horde",
+     "page_text": "battleground (Frostwolf Clan, Exalted), sold by Grunnda Wolfheart, 50g"
     },
     {
      "kind": "vendor",
@@ -7017,7 +7034,7 @@
       "amount": 795297
      },
      "side": "alliance",
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 79g 52s 97c"
+     "page_text": "battleground (Stormpike Guard, Exalted), sold by Gaelden Hammersmith, 79g 52s 97c"
     },
     {
      "kind": "vendor",
@@ -7032,7 +7049,8 @@
       "currency": "copper",
       "amount": 795297
      },
-     "side": "horde"
+     "side": "horde",
+     "page_text": "battleground (Frostwolf Clan, Exalted), sold by Grunnda Wolfheart, 79g 52s 97c"
     },
     {
      "kind": "vendor",
@@ -7085,7 +7103,7 @@
       "amount": 1564900
      },
      "side": "alliance",
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 156g 49s"
+     "page_text": "battleground (Stormpike Guard, Exalted), sold by Gaelden Hammersmith, 156g 49s"
     },
     {
      "kind": "vendor",
@@ -7100,7 +7118,8 @@
       "currency": "copper",
       "amount": 1564900
      },
-     "side": "horde"
+     "side": "horde",
+     "page_text": "battleground (Frostwolf Clan, Exalted), sold by Grunnda Wolfheart, 156g 49s"
     },
     {
      "kind": "vendor",
@@ -7153,7 +7172,7 @@
       "amount": 755555
      },
      "side": "alliance",
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 75g 55s 55c"
+     "page_text": "battleground (Stormpike Guard, Exalted), sold by Gaelden Hammersmith, 75g 55s 55c"
     },
     {
      "kind": "vendor",
@@ -7168,7 +7187,8 @@
       "currency": "copper",
       "amount": 755555
      },
-     "side": "horde"
+     "side": "horde",
+     "page_text": "battleground (Frostwolf Clan, Exalted), sold by Grunnda Wolfheart, 75g 55s 55c"
     },
     {
      "kind": "vendor",
@@ -7381,7 +7401,7 @@
       "amount": 88497
      },
      "side": "alliance",
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or Kelm Hargunth (Horde), 8g 84s 97c"
+     "page_text": "battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze, 8g 84s 97c"
     },
     {
      "kind": "vendor",
@@ -7396,7 +7416,8 @@
       "currency": "copper",
       "amount": 88497
      },
-     "side": "horde"
+     "side": "horde",
+     "page_text": "battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth, 8g 84s 97c"
     }
    ]
   },
@@ -7419,7 +7440,7 @@
       "amount": 121103
      },
      "side": "alliance",
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or Kelm Hargunth (Horde), 12g 11s 3c"
+     "page_text": "battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze, 12g 11s 3c"
     },
     {
      "kind": "vendor",
@@ -7434,7 +7455,8 @@
       "currency": "copper",
       "amount": 121103
      },
-     "side": "horde"
+     "side": "horde",
+     "page_text": "battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth, 12g 11s 3c"
     }
    ]
   },
@@ -7457,7 +7479,7 @@
       "amount": 100919
      },
      "side": "alliance",
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or Kelm Hargunth (Horde), 10g 9s 19c"
+     "page_text": "battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze, 10g 9s 19c"
     },
     {
      "kind": "vendor",
@@ -7472,7 +7494,8 @@
       "currency": "copper",
       "amount": 100919
      },
-     "side": "horde"
+     "side": "horde",
+     "page_text": "battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth, 10g 9s 19c"
     }
    ]
   },
@@ -7500,7 +7523,8 @@
      "npc_id": 14754,
      "npc_name": "Kelm Hargunth",
      "zone": "The Barrens",
-     "side": "horde"
+     "side": "horde",
+     "page_text": "sold by Kelm Hargunth"
     }
    ]
   },
@@ -7523,7 +7547,7 @@
       "amount": 87549
      },
      "side": "alliance",
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Exalted), sold by Illiyana Moonblaze (Alliance) or Kelm Hargunth (Horde), 8g 75s 49c"
+     "page_text": "battleground (Silverwing Sentinels, Exalted), sold by Illiyana Moonblaze, 8g 75s 49c"
     },
     {
      "kind": "vendor",
@@ -7538,7 +7562,8 @@
       "currency": "copper",
       "amount": 87549
      },
-     "side": "horde"
+     "side": "horde",
+     "page_text": "battleground (Warsong Outriders, Exalted), sold by Kelm Hargunth, 8g 75s 49c"
     }
    ]
   },
@@ -7566,7 +7591,8 @@
      "npc_id": 14754,
      "npc_name": "Kelm Hargunth",
      "zone": "The Barrens",
-     "side": "horde"
+     "side": "horde",
+     "page_text": "sold by Kelm Hargunth"
     }
    ]
   },
@@ -7987,7 +8013,7 @@
      "key": "chain:tier-0.5",
      "group": "Tier 0.5 chain",
      "text": "Tier 0.5 chain, The League of Arathor reputation",
-     "page_text": "Tier 0.5 chain, The League of Arathor reputation"
+     "page_text": "Tier 0.5 chain, The League of Arathor reputation, Exalted"
     },
     {
      "kind": "reputation",
@@ -8329,7 +8355,7 @@
      "quest_id": 8258,
      "quest_name": "The Darkreaver Menace",
      "side": "horde",
-     "page_text": "quest: The Darkreaver Menace (Alliance) or The Darkreaver Menace (Horde)"
+     "page_text": "quest: The Darkreaver Menace"
     },
     {
      "kind": "quest",
@@ -8338,7 +8364,8 @@
      "text": "quest: The Darkreaver Menace",
      "quest_id": 97169,
      "quest_name": "The Darkreaver Menace",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "quest: The Darkreaver Menace"
     }
    ]
   },
@@ -8364,7 +8391,8 @@
      "text": "quest: The Darkreaver Menace",
      "quest_id": 97169,
      "quest_name": "The Darkreaver Menace",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "quest: The Darkreaver Menace"
     },
     {
      "kind": "quest",
@@ -9015,7 +9043,7 @@
       "amount": 755555
      },
      "side": "alliance",
-     "page_text": "battleground (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Exalted), sold by Gaelden Hammersmith (Alliance) or Grunnda Wolfheart (Horde), 75g 55s 55c"
+     "page_text": "battleground (Stormpike Guard, Exalted), sold by Gaelden Hammersmith, 75g 55s 55c"
     },
     {
      "kind": "vendor",
@@ -9030,7 +9058,8 @@
       "currency": "copper",
       "amount": 755555
      },
-     "side": "horde"
+     "side": "horde",
+     "page_text": "battleground (Frostwolf Clan, Exalted), sold by Grunnda Wolfheart, 75g 55s 55c"
     },
     {
      "kind": "vendor",
@@ -9083,7 +9112,7 @@
       "amount": 40000
      },
      "side": "alliance",
-     "page_text": "battleground (Silverwing Sentinels (Alliance) or Warsong Outriders (Horde), Friendly), sold by Illiyana Moonblaze (Alliance) or Kelm Hargunth (Horde), 4g"
+     "page_text": "battleground (Silverwing Sentinels, Friendly), sold by Illiyana Moonblaze, 4g"
     },
     {
      "kind": "vendor",
@@ -9098,7 +9127,8 @@
       "currency": "copper",
       "amount": 40000
      },
-     "side": "horde"
+     "side": "horde",
+     "page_text": "battleground (Warsong Outriders, Friendly), sold by Kelm Hargunth, 4g"
     }
    ]
   },
@@ -9126,7 +9156,8 @@
      "npc_id": 14754,
      "npc_name": "Kelm Hargunth",
      "zone": "The Barrens",
-     "side": "horde"
+     "side": "horde",
+     "page_text": "sold by Kelm Hargunth"
     }
    ]
   },
@@ -10049,7 +10080,8 @@
      "npc_id": 13140,
      "npc_name": "Commander Dardosh",
      "chance": 0.358,
-     "chance_basis": "Forever's live counts (Wowhead Forever)"
+     "chance_basis": "Forever's live counts (Wowhead Forever)",
+     "page_text": "Commander Dardosh, Alterac Valley, about 36% a kill"
     },
     {
      "kind": "drop",
@@ -11237,7 +11269,8 @@
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "sold by Deliana"
     }
    ]
   },
@@ -11583,7 +11616,8 @@
       "currency": "copper",
       "amount": 888888
      },
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "sold by Deliana, 88g 88s 88c"
     },
     {
      "kind": "vendor",
@@ -11649,7 +11683,8 @@
       "currency": "copper",
       "amount": 129325
      },
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "sold by Deliana, 12g 93s 25c"
     },
     {
      "kind": "vendor",
@@ -12347,7 +12382,8 @@
       "currency": "copper",
       "amount": 91518
      },
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "sold by Deliana, 9g 15s 18c"
     },
     {
      "kind": "vendor",
@@ -12421,7 +12457,8 @@
       "currency": "copper",
       "amount": 888888
      },
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "sold by Deliana, 88g 88s 88c"
     },
     {
      "kind": "vendor",
@@ -12487,7 +12524,8 @@
       "currency": "copper",
       "amount": 87910
      },
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "sold by Deliana, 8g 79s 10c"
     },
     {
      "kind": "vendor",
@@ -12551,7 +12589,8 @@
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "sold by Deliana"
     }
    ]
   },
@@ -12855,7 +12894,8 @@
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "sold by Deliana"
     }
    ]
   },
@@ -12883,7 +12923,8 @@
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "sold by Deliana"
     }
    ]
   },
@@ -12911,7 +12952,8 @@
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "sold by Deliana"
     }
    ]
   },
@@ -13021,7 +13063,8 @@
      "quest_id": 84177,
      "quest_name": "Just Compensation",
      "done_in": "Orgrimmar",
-     "side": "horde"
+     "side": "horde",
+     "page_text": "quest: Just Compensation, Orgrimmar"
     },
     {
      "kind": "vendor",
@@ -13823,7 +13866,8 @@
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "sold by Deliana"
     }
    ]
   },
@@ -13861,7 +13905,8 @@
       "currency": "copper",
       "amount": 500000
      },
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "sold by Deliana, 50g"
     },
     {
      "kind": "vendor",
@@ -15069,7 +15114,8 @@
      "npc_id": 230319,
      "npc_name": "Deliana",
      "zone": "Ironforge",
-     "side": "alliance"
+     "side": "alliance",
+     "page_text": "sold by Deliana"
     }
    ]
   },
@@ -17124,7 +17170,7 @@
      "quest_name": "Deadliest Catch",
      "done_in": "Azshara",
      "side": "alliance",
-     "page_text": "quest: Deadliest Catch (Alliance) or Deadliest Catch (Horde), Azshara"
+     "page_text": "quest: Deadliest Catch, Azshara"
     },
     {
      "kind": "quest",
@@ -17134,7 +17180,8 @@
      "quest_id": 91611,
      "quest_name": "Deadliest Catch",
      "done_in": "Azshara",
-     "side": "horde"
+     "side": "horde",
+     "page_text": "quest: Deadliest Catch, Azshara"
     }
    ]
   },
@@ -17220,7 +17267,7 @@
      "quest_name": "Lethtendris's Web",
      "done_in": "Dire Maul",
      "side": "alliance",
-     "page_text": "quest: Lethtendris's Web (Alliance) or Lethtendris's Web (Horde), Dire Maul"
+     "page_text": "quest: Lethtendris's Web, Dire Maul"
     },
     {
      "kind": "quest",
@@ -17230,7 +17277,8 @@
      "quest_id": 7489,
      "quest_name": "Lethtendris's Web",
      "done_in": "Dire Maul",
-     "side": "horde"
+     "side": "horde",
+     "page_text": "quest: Lethtendris's Web, Dire Maul"
     }
    ]
   },
@@ -17258,7 +17306,8 @@
      "quest_id": 7489,
      "quest_name": "Lethtendris's Web",
      "done_in": "Dire Maul",
-     "side": "horde"
+     "side": "horde",
+     "page_text": "quest: Lethtendris's Web, Dire Maul"
     }
    ]
   },
@@ -19174,7 +19223,8 @@
      "text": "quest: The Dark Crystal",
      "quest_id": 95926,
      "quest_name": "The Dark Crystal",
-     "side": "horde"
+     "side": "horde",
+     "page_text": "quest: The Dark Crystal"
     }
    ]
   },
