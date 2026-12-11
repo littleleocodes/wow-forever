@@ -1,0 +1,1040 @@
+{
+ "date": "2026-12-10",
+ "fights": 3000,
+ "rows": [
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "build": "enhancement-open-leveling",
+   "rotation": "enhancement-dps",
+   "level": 40,
+   "sets": {
+    "A": {
+     "set": {
+      "back": "First Sergeant's Cloak",
+      "chest": "Dreamweave Vest",
+      "feet": "Skycaller's Mail Boots",
+      "finger1": "Advisor's Ring",
+      "finger2": "Lorekeeper's Ring",
+      "hands": "Dreamweave Gloves",
+      "head": "Whitemane's Chapeau",
+      "legs": "Warchief Kilt",
+      "neck": "Sergeant's Insignia",
+      "ranged": "Totem of Ancestral Protection",
+      "shoulder": "Revelosh's Spaulders of the Elder",
+      "trinket1": "Ankh of Life",
+      "trinket2": "Gill's Gills",
+      "waist": "Gilded Cord",
+      "weapon": "The Skullcracker",
+      "wrist": "Revelosh's Armguards of the Elder"
+     },
+     "totals": {
+      "stamina": 46,
+      "intellect": 78,
+      "healing": 145,
+      "spell_power": 102,
+      "spirit": 116,
+      "armor": 730,
+      "agility": 12,
+      "strength": 17,
+      "mp5": 6,
+      "attack_power": 30,
+      "mh_weapon_dps": 39.5
+     },
+     "bonus": {
+      "intellect": 76.0,
+      "spirit": 100.5,
+      "stamina": -32.5,
+      "agility": -7.0,
+      "strength": -53.5,
+      "armor": -652.5,
+      "spell_power": 102.0,
+      "healing": 145.0,
+      "mp5": 6,
+      "attack_power": 30,
+      "mh_weapon_dps": 9.3
+     },
+     "score": 9.2237
+    },
+    "B": {
+     "set": {
+      "back": "Waterlogged Burial Shroud",
+      "chest": "Brigade Breastplate of the Tiger",
+      "feet": "Warden's Leather Shoes",
+      "finger1": "Protector's Band",
+      "finger2": "Hematite Link of the Tiger",
+      "hands": "Gauntlets of Divinity",
+      "head": "Raging Berserker's Helm",
+      "legs": "Scarlet Leggings",
+      "neck": "Tellurium Necklace of the Tiger",
+      "ranged": "Totem of Ancestral Protection",
+      "shoulder": "Revelosh's Spaulders of the Tiger",
+      "trinket1": "Gill's Gills",
+      "trinket2": "Rune of Perfection",
+      "waist": "Boar Champion's Belt",
+      "weapon": "The Pacifier",
+      "wrist": "Revelosh's Armguards of the Tiger"
+     },
+     "totals": {
+      "strength": 132,
+      "stamina": 70,
+      "crit": 21,
+      "armor": 1392,
+      "agility": 63,
+      "attack_power": 56,
+      "mh_weapon_dps": 36.6
+     },
+     "bonus": {
+      "intellect": -2.0,
+      "spirit": -15.5,
+      "stamina": -8.5,
+      "agility": 44.0,
+      "strength": 61.5,
+      "armor": 9.5,
+      "crit_rating": 21,
+      "attack_power": 56,
+      "mh_weapon_dps": 6.4
+     },
+     "score": 6.6684
+    },
+    "A_matches_stored": true
+   },
+   "runs": {
+    "A3": {
+     "time_per_kill": 21.4516,
+     "fight_mean": 9.711,
+     "downtime_per_kill": 3.7406,
+     "death_time_per_kill": 0.0
+    },
+    "A4": {
+     "time_per_kill": 21.4269,
+     "fight_mean": 9.7309,
+     "downtime_per_kill": 3.696,
+     "death_time_per_kill": 0.0
+    },
+    "B3": {
+     "time_per_kill": 23.3266,
+     "fight_mean": 9.8712,
+     "downtime_per_kill": 5.4554,
+     "death_time_per_kill": 0.0
+    },
+    "B4": {
+     "time_per_kill": 23.3606,
+     "fight_mean": 9.8936,
+     "downtime_per_kill": 5.467,
+     "death_time_per_kill": 0.0
+    }
+   },
+   "B_vs_A_pct": {
+    "3": 8.740606761267225,
+    "4": 9.024637255039234
+   },
+   "verdict": "A faster or level"
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "build": "enhancement-open-leveling",
+   "rotation": "enhancement-dps",
+   "level": 60,
+   "sets": {
+    "A": {
+     "set": {
+      "back": "Amplifying Cloak",
+      "chest": "Spitfire Breastplate",
+      "feet": "Boots of Elements",
+      "finger1": "The Postmaster's Seal",
+      "finger2": "Band of the Damned",
+      "hands": "Dracorian Gauntlets",
+      "head": "Coif of Elements",
+      "legs": "Silvermoon Leggings",
+      "neck": "Gruff's Tough Tongue",
+      "ranged": "Totem of Tides",
+      "shoulder": "Denwatcher's Shoulders",
+      "trinket1": "Lucky Shovelnose Tuft",
+      "trinket2": "Adaptive Combat Assistant",
+      "waist": "Sash of the Windreaver",
+      "weapon": "90 Green Warrior Axe",
+      "wrist": "Spitfire Bracers"
+     },
+     "totals": {
+      "strength": 46,
+      "stamina": 88,
+      "intellect": 113,
+      "healing": 147,
+      "spell_power": 185.5,
+      "spirit": 145,
+      "armor": 2127,
+      "agility": 40,
+      "expertise": 11,
+      "mh_weapon_dps": 77.3
+     },
+     "bonus": {
+      "intellect": 93.0,
+      "spirit": 136.0,
+      "stamina": -30.5,
+      "agility": 13.0,
+      "strength": -24.5,
+      "armor": 302.5,
+      "spell_power": 163.0,
+      "healing": 128.0,
+      "mh_weapon_dps": 30.0
+     },
+     "score": 9.4798
+    },
+    "B": {
+     "set": {
+      "back": "Cloak of Revanchion",
+      "chest": "Bloodsoul Breastplate",
+      "feet": "Boots of the Qiraji General",
+      "finger1": "Painweaver Band",
+      "finger2": "Protector's Band",
+      "hands": "Bloodsoul Gauntlets",
+      "head": "Crown of Tyranny",
+      "legs": "Devilsaur Leggings",
+      "neck": "90 Green Rogue Neck",
+      "ranged": "Totem of Tides",
+      "shoulder": "Chitinous Shoulderguards",
+      "trinket1": "Behemoth Bones",
+      "trinket2": "Adaptive Combat Assistant",
+      "waist": "Light Obsidian Belt",
+      "weapon": "90 Green Warrior Axe",
+      "wrist": "Scaled Bracers of the Gorger"
+     },
+     "totals": {
+      "stamina": 159,
+      "attack_power": 164,
+      "crit": 98,
+      "armor": 1860,
+      "agility": 124,
+      "strength": 71,
+      "expertise": 11,
+      "mh_weapon_dps": 77.3
+     },
+     "bonus": {
+      "intellect": -20.0,
+      "spirit": -9.0,
+      "stamina": 40.5,
+      "agility": 97.0,
+      "strength": 0.5,
+      "armor": 35.5,
+      "spell_power": -22.5,
+      "healing": -19.0,
+      "crit_rating": 98,
+      "attack_power": 164,
+      "mh_weapon_dps": 30.0
+     },
+     "score": 8.0719
+    },
+    "A_matches_stored": true
+   },
+   "runs": {
+    "A3": {
+     "time_per_kill": 21.9429,
+     "fight_mean": 10.6441,
+     "downtime_per_kill": 3.2988,
+     "death_time_per_kill": 0.0
+    },
+    "A4": {
+     "time_per_kill": 21.943,
+     "fight_mean": 10.6484,
+     "downtime_per_kill": 3.2946,
+     "death_time_per_kill": 0.0
+    },
+    "B3": {
+     "time_per_kill": 23.002,
+     "fight_mean": 10.6356,
+     "downtime_per_kill": 4.3664,
+     "death_time_per_kill": 0.0
+    },
+    "B4": {
+     "time_per_kill": 22.9158,
+     "fight_mean": 10.5804,
+     "downtime_per_kill": 4.3353,
+     "death_time_per_kill": 0.0
+    }
+   },
+   "B_vs_A_pct": {
+    "3": 4.826618177178026,
+    "4": 4.433304470674016
+   },
+   "verdict": "A faster or level"
+  },
+  {
+   "class": "shaman",
+   "spec": "Restoration",
+   "build": "restoration-leveling",
+   "rotation": "enhancement-dps",
+   "level": 40,
+   "sets": {
+    "A": {
+     "set": {
+      "back": "First Sergeant's Cloak",
+      "chest": "Dreamweave Vest",
+      "feet": "Skycaller's Mail Boots",
+      "finger1": "Advisor's Ring",
+      "finger2": "Lorekeeper's Ring",
+      "hands": "Dreamweave Gloves",
+      "head": "Ancient Crown of Magic",
+      "legs": "Brigade Leggings of Magic",
+      "neck": "Triune Amulet",
+      "ranged": "Totem of Ancestral Protection",
+      "shoulder": "Revelosh's Spaulders of Magic",
+      "trinket1": "Ankh of Life",
+      "trinket2": "Gill's Gills",
+      "waist": "Big-Belly Belt",
+      "weapon": "The Skullcracker",
+      "wrist": "Revelosh's Armguards of Magic"
+     },
+     "totals": {
+      "armor": 992,
+      "healing": 181,
+      "spell_power": 164,
+      "stamina": 30,
+      "spirit": 82,
+      "intellect": 26,
+      "strength": 14,
+      "agility": 6,
+      "mp5": 6,
+      "attack_power": 30,
+      "mh_weapon_dps": 39.5
+     },
+     "bonus": {
+      "intellect": 24.0,
+      "spirit": 66.5,
+      "stamina": -48.5,
+      "agility": -13.0,
+      "strength": -56.5,
+      "armor": -390.5,
+      "spell_power": 164.0,
+      "healing": 181.0,
+      "mp5": 6,
+      "attack_power": 30,
+      "mh_weapon_dps": 9.3
+     },
+     "score": 13.9897
+    },
+    "B": {
+     "set": {
+      "back": "Waterlogged Burial Shroud",
+      "chest": "Brigade Breastplate of the Bear",
+      "feet": "Warden's Leather Shoes",
+      "finger1": "Protector's Band",
+      "finger2": "Hematite Link of the Bear",
+      "hands": "Gauntlets of Divinity",
+      "head": "Raging Berserker's Helm",
+      "legs": "Scarlet Leggings",
+      "neck": "Tellurium Necklace of the Bear",
+      "ranged": "Totem of Ancestral Protection",
+      "shoulder": "Revelosh's Spaulders of the Bear",
+      "trinket1": "Gill's Gills",
+      "trinket2": "Rune of Perfection",
+      "waist": "Boar Champion's Belt",
+      "weapon": "Ironshod Bludgeon",
+      "wrist": "Revelosh's Armguards of the Bear"
+     },
+     "totals": {
+      "strength": 120,
+      "stamina": 130,
+      "crit": 21,
+      "armor": 1392,
+      "attack_power": 56,
+      "agility": 15,
+      "mh_weapon_dps": 37.2
+     },
+     "bonus": {
+      "intellect": -2.0,
+      "spirit": -15.5,
+      "stamina": 51.5,
+      "agility": -4.0,
+      "strength": 49.5,
+      "armor": 9.5,
+      "crit_rating": 21,
+      "attack_power": 56,
+      "mh_weapon_dps": 7.0
+     },
+     "score": 10.9744
+    },
+    "A_matches_stored": true
+   },
+   "runs": {
+    "A3": {
+     "time_per_kill": 28.7383,
+     "fight_mean": 13.5587,
+     "downtime_per_kill": 7.1796,
+     "death_time_per_kill": 0.0
+    },
+    "A4": {
+     "time_per_kill": 28.7865,
+     "fight_mean": 13.6313,
+     "downtime_per_kill": 7.1552,
+     "death_time_per_kill": 0.0
+    },
+    "B3": {
+     "time_per_kill": 30.541,
+     "fight_mean": 14.2207,
+     "downtime_per_kill": 8.3203,
+     "death_time_per_kill": 0.0
+    },
+    "B4": {
+     "time_per_kill": 30.6423,
+     "fight_mean": 14.2929,
+     "downtime_per_kill": 8.3494,
+     "death_time_per_kill": 0.0
+    }
+   },
+   "B_vs_A_pct": {
+    "3": 6.272813631982413,
+    "4": 6.446771924339529
+   },
+   "verdict": "A faster or level"
+  },
+  {
+   "class": "shaman",
+   "spec": "Restoration",
+   "build": "restoration-leveling",
+   "rotation": "enhancement-dps",
+   "level": 60,
+   "sets": {
+    "A": {
+     "set": {
+      "back": "Regal Direhorn Drape",
+      "chest": "Scales of the Devourer",
+      "feet": "Boots of Elements",
+      "finger1": "Don Mauricio's Band of Domination",
+      "finger2": "The Postmaster's Seal",
+      "hands": "Dracorian Gauntlets",
+      "head": "Crown of Tyranny",
+      "legs": "Silvermoon Leggings",
+      "neck": "Emberfury Talisman",
+      "ranged": "Totem of Tides",
+      "shoulder": "Denwatcher's Shoulders",
+      "trinket1": "Lucky Shovelnose Tuft",
+      "trinket2": "Adaptive Combat Assistant",
+      "waist": "Sash of the Windreaver",
+      "weapon": "90 Green Warrior Axe",
+      "wrist": "Abyssal Mail Armguards of the Channeler"
+     },
+     "totals": {
+      "stamina": 163,
+      "attack_power": 58,
+      "crit": 42,
+      "armor": 2147,
+      "healing": 135,
+      "spell_power": 161.8,
+      "intellect": 47,
+      "spirit": 85,
+      "strength": 54,
+      "agility": 29,
+      "expertise": 11,
+      "mh_weapon_dps": 77.3
+     },
+     "bonus": {
+      "intellect": 27.0,
+      "spirit": 76.0,
+      "stamina": 44.5,
+      "agility": 2.0,
+      "strength": -16.5,
+      "armor": 322.5,
+      "spell_power": 139.3,
+      "healing": 116.0,
+      "crit_rating": 42,
+      "attack_power": 58,
+      "mh_weapon_dps": 30.0
+     },
+     "score": 19.6147
+    },
+    "B": {
+     "set": {
+      "back": "90 Green Warrior Cloak",
+      "chest": "Bloodsoul Breastplate",
+      "feet": "Heavy Timbermaw Boots",
+      "finger1": "Painweaver Band",
+      "finger2": "Ragnaros Core of the Bear",
+      "hands": "Bloodsoul Gauntlets",
+      "head": "Crown of Tyranny",
+      "legs": "Devilsaur Leggings",
+      "neck": "Abyssal War Beads",
+      "ranged": "Totem of Tides",
+      "shoulder": "Abyssal Mail Pauldrons of the Bandit",
+      "trinket1": "Behemoth Bones",
+      "trinket2": "Adaptive Combat Assistant",
+      "waist": "Light Obsidian Belt",
+      "weapon": "90 Green Warrior Axe",
+      "wrist": "Abyssal Mail Armguards of the Bandit"
+     },
+     "totals": {
+      "stamina": 202,
+      "attack_power": 243,
+      "crit": 98,
+      "armor": 2067,
+      "agility": 34,
+      "strength": 58,
+      "expertise": 11,
+      "mh_weapon_dps": 77.3
+     },
+     "bonus": {
+      "intellect": -20.0,
+      "spirit": -9.0,
+      "stamina": 83.5,
+      "agility": 7.0,
+      "strength": -12.5,
+      "armor": 242.5,
+      "spell_power": -22.5,
+      "healing": -19.0,
+      "crit_rating": 98,
+      "attack_power": 243,
+      "mh_weapon_dps": 30.0
+     },
+     "score": 18.1782
+    },
+    "A_matches_stored": true
+   },
+   "runs": {
+    "A3": {
+     "time_per_kill": 31.6121,
+     "fight_mean": 16.2086,
+     "downtime_per_kill": 7.4035,
+     "death_time_per_kill": 0.0
+    },
+    "A4": {
+     "time_per_kill": 31.6927,
+     "fight_mean": 16.2995,
+     "downtime_per_kill": 7.3932,
+     "death_time_per_kill": 0.0
+    },
+    "B3": {
+     "time_per_kill": 33.0269,
+     "fight_mean": 16.6493,
+     "downtime_per_kill": 8.3777,
+     "death_time_per_kill": 0.0
+    },
+    "B4": {
+     "time_per_kill": 33.063,
+     "fight_mean": 16.6284,
+     "downtime_per_kill": 8.4346,
+     "death_time_per_kill": 0.0
+    }
+   },
+   "B_vs_A_pct": {
+    "3": 4.4755014693740565,
+    "4": 4.323708614286583
+   },
+   "verdict": "A faster or level"
+  },
+  {
+   "class": "paladin",
+   "spec": "Holy",
+   "build": "holy-leveling",
+   "rotation": "holy-leveling",
+   "level": 40,
+   "sets": {
+    "A": {
+     "set": {
+      "back": "Warmonger's Cloak of Holy Wrath",
+      "chest": "Embossed Plate Armor of Holy Wrath",
+      "feet": "Revelosh's Boots of Holy Wrath",
+      "finger1": "Ruul's Secondstone",
+      "finger2": "Advisor's Ring",
+      "hands": "Revelosh's Gloves of Holy Wrath",
+      "head": "Warbringer's Crown of Holy Wrath",
+      "legs": "Warbringer's Legguards of Holy Wrath",
+      "neck": "Triune Amulet",
+      "ranged": "Libram of Invocation",
+      "shoulder": "Brutish Shoulders of Holy Wrath",
+      "trinket1": "Ankh of Life",
+      "trinket2": "Gill's Gills",
+      "waist": "Gothic Plate Girdle of Holy Wrath",
+      "weapon": "The Skullcracker",
+      "wrist": "Revelosh's Armguards of Magic"
+     },
+     "totals": {
+      "armor": 2187,
+      "spell_power": 228.0,
+      "stamina": 12,
+      "healing": 32,
+      "spirit": 50,
+      "mp5": 3,
+      "attack_power": 30,
+      "mh_weapon_dps": 39.5
+     },
+     "bonus": {
+      "intellect": -2.0,
+      "spirit": 48.0,
+      "stamina": -59.0,
+      "agility": -16.5,
+      "strength": -84.0,
+      "armor": -190.5,
+      "spell_power": 212.0,
+      "healing": 32.0,
+      "mp5": 3,
+      "attack_power": 30,
+      "mh_weapon_dps": 9.3
+     },
+     "score": 20.4653
+    },
+    "B": {
+     "set": {
+      "back": "Warmonger's Cloak of the Tiger",
+      "chest": "Embossed Plate Armor of the Tiger",
+      "feet": "Officer's Boots",
+      "finger1": "Protector's Band",
+      "finger2": "Hematite Link of the Tiger",
+      "hands": "Plated Fist of Hakoo",
+      "head": "Raging Berserker's Helm",
+      "legs": "Scarlet Leggings",
+      "neck": "Tellurium Necklace of the Tiger",
+      "ranged": "Libram of Invocation",
+      "shoulder": "Revelosh's Spaulders of the Tiger",
+      "trinket1": "Gill's Gills",
+      "trinket2": "Rune of Perfection",
+      "waist": "Boar Champion's Belt",
+      "weapon": "ZZZZZ sword",
+      "wrist": "Revelosh's Armguards of the Tiger"
+     },
+     "totals": {
+      "strength": 135,
+      "stamina": 56,
+      "crit": 14,
+      "armor": 1903,
+      "agility": 80,
+      "attack_power": 12,
+      "mh_weapon_dps": 41.7
+     },
+     "bonus": {
+      "intellect": -2.0,
+      "spirit": -2.0,
+      "stamina": -15.0,
+      "agility": 63.5,
+      "strength": 51.0,
+      "armor": -474.5,
+      "spell_power": -16.0,
+      "crit_rating": 14,
+      "attack_power": 12,
+      "mh_weapon_dps": 11.5
+     },
+     "score": 15.1543
+    },
+    "A_matches_stored": true
+   },
+   "runs": {
+    "A3": {
+     "time_per_kill": 26.7468,
+     "fight_mean": 14.4936,
+     "downtime_per_kill": 4.2532,
+     "death_time_per_kill": 0.0
+    },
+    "A4": {
+     "time_per_kill": 27.0364,
+     "fight_mean": 14.6931,
+     "downtime_per_kill": 4.3433,
+     "death_time_per_kill": 0.0
+    },
+    "B3": {
+     "time_per_kill": 29.8559,
+     "fight_mean": 16.6563,
+     "downtime_per_kill": 5.1996,
+     "death_time_per_kill": 0.0
+    },
+    "B4": {
+     "time_per_kill": 30.0826,
+     "fight_mean": 16.8626,
+     "downtime_per_kill": 5.22,
+     "death_time_per_kill": 0.0
+    }
+   },
+   "B_vs_A_pct": {
+    "3": 11.624194296140091,
+    "4": 11.26703259309671
+   },
+   "verdict": "A faster or level"
+  },
+  {
+   "class": "paladin",
+   "spec": "Holy",
+   "build": "holy-leveling",
+   "rotation": "holy-leveling",
+   "level": 60,
+   "sets": {
+    "A": {
+     "set": {
+      "back": "Archivist Cape of Holy Wrath",
+      "chest": "Bloodvine Vest",
+      "feet": "Exalted Sabatons of Holy Wrath",
+      "finger1": "Emperor's Seal of Holy Wrath",
+      "finger2": "Rune Band of Wizardry",
+      "hands": "Hyperion Gauntlets of Holy Wrath",
+      "head": "Spellweaver's Turban",
+      "legs": "Bloodvine Leggings",
+      "neck": "Chains of the Lich",
+      "ranged": "Libram of Hope",
+      "shoulder": "Hyperion Pauldrons of Holy Wrath",
+      "trinket1": "Weakness Analyzer",
+      "trinket2": "Adaptive Combat Assistant",
+      "waist": "Hyperion Girdle of Holy Wrath",
+      "weapon": "90 Green Warrior Axe",
+      "wrist": "Hyperion Vambraces of Holy Wrath"
+     },
+     "totals": {
+      "healing": 150,
+      "spell_power": 334.0,
+      "spirit": 13,
+      "hit": 50,
+      "armor": 2089,
+      "mp5": 4,
+      "intellect": 19,
+      "stamina": 34,
+      "expertise": 11,
+      "strength": 28,
+      "mh_weapon_dps": 77.3
+     },
+     "bonus": {
+      "intellect": 19.0,
+      "spirit": 6.5,
+      "stamina": -92.0,
+      "agility": -7.0,
+      "strength": -107.0,
+      "armor": -1133.5,
+      "spell_power": 302.0,
+      "healing": 150.0,
+      "mp5": 4,
+      "mh_weapon_dps": 30.0
+     },
+     "score": 24.2626
+    },
+    "B": {
+     "set": {
+      "back": "Howler's Furs",
+      "chest": "Tombstone Breastplate",
+      "feet": "Slime Kickers",
+      "finger1": "Ragnaros Core of the Tiger",
+      "finger2": "Cutthroat's Signet",
+      "hands": "Reiver Claws",
+      "head": "Eye of Rend",
+      "legs": "Handcrafted Mastersmith Leggings",
+      "neck": "Prismatic Pendant of the Tiger",
+      "ranged": "Libram of Hope",
+      "shoulder": "Truestrike Shoulders",
+      "trinket1": "Behemoth Bones",
+      "trinket2": "Adaptive Combat Assistant",
+      "waist": "Brigam Girdle",
+      "weapon": "90 Green Warrior Axe",
+      "wrist": "Vambraces of the Sadist"
+     },
+     "totals": {
+      "strength": 155,
+      "stamina": 147,
+      "hit": 50,
+      "crit": 77,
+      "armor": 2600,
+      "agility": 51,
+      "attack_power": 86,
+      "expertise": 21,
+      "mh_weapon_dps": 77.3
+     },
+     "bonus": {
+      "spirit": -6.5,
+      "stamina": 21.0,
+      "agility": 44.0,
+      "strength": 20.0,
+      "armor": -622.5,
+      "spell_power": -32.0,
+      "crit_rating": 77,
+      "attack_power": 86,
+      "mh_weapon_dps": 30.0
+     },
+     "score": 20.3218
+    },
+    "A_matches_stored": true
+   },
+   "runs": {
+    "A3": {
+     "time_per_kill": 30.5932,
+     "fight_mean": 15.5077,
+     "downtime_per_kill": 7.0856,
+     "death_time_per_kill": 0.0
+    },
+    "A4": {
+     "time_per_kill": 30.7818,
+     "fight_mean": 15.6308,
+     "downtime_per_kill": 7.151,
+     "death_time_per_kill": 0.0
+    },
+    "B3": {
+     "time_per_kill": 31.8857,
+     "fight_mean": 17.7118,
+     "downtime_per_kill": 6.1739,
+     "death_time_per_kill": 0.0
+    },
+    "B4": {
+     "time_per_kill": 32.1309,
+     "fight_mean": 17.9007,
+     "downtime_per_kill": 6.2302,
+     "death_time_per_kill": 0.0
+    }
+   },
+   "B_vs_A_pct": {
+    "3": 4.2247950524953275,
+    "4": 4.382784632477621
+   },
+   "verdict": "A faster or level"
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "build": "shockadin-open-leveling",
+   "rotation": "holy-leveling",
+   "level": 40,
+   "sets": {
+    "A": {
+     "set": {
+      "back": "Warmonger's Cloak of Holy Wrath",
+      "chest": "Embossed Plate Armor of Holy Wrath",
+      "feet": "Revelosh's Boots of Holy Wrath",
+      "finger1": "Advisor's Ring",
+      "finger2": "Lorekeeper's Ring",
+      "hands": "Revelosh's Gloves of Holy Wrath",
+      "head": "Warbringer's Crown of Holy Wrath",
+      "legs": "Warbringer's Legguards of Holy Wrath",
+      "neck": "Triune Amulet",
+      "ranged": "Libram of Invocation",
+      "shoulder": "Brutish Shoulders of Holy Wrath",
+      "trinket1": "Ankh of Life",
+      "trinket2": "Gill's Gills",
+      "waist": "Gothic Plate Girdle of Holy Wrath",
+      "weapon": "The Skullcracker",
+      "wrist": "Revelosh's Armguards of Magic"
+     },
+     "totals": {
+      "armor": 2187,
+      "spell_power": 228.0,
+      "stamina": 17,
+      "healing": 41,
+      "spirit": 41,
+      "mp5": 6,
+      "attack_power": 30,
+      "mh_weapon_dps": 39.5
+     },
+     "bonus": {
+      "intellect": -2.0,
+      "spirit": 39.0,
+      "stamina": -54.0,
+      "agility": -16.5,
+      "strength": -84.0,
+      "armor": -190.5,
+      "spell_power": 212.0,
+      "healing": 41.0,
+      "mp5": 6,
+      "attack_power": 30,
+      "mh_weapon_dps": 9.3
+     },
+     "score": 20.0271
+    },
+    "B": {
+     "set": {
+      "back": "Waterlogged Burial Shroud",
+      "chest": "Embossed Plate Armor of the Tiger",
+      "feet": "Officer's Boots",
+      "finger1": "Protector's Band",
+      "finger2": "Hematite Link of the Tiger",
+      "hands": "Plated Fist of Hakoo",
+      "head": "Raging Berserker's Helm",
+      "legs": "Scarlet Leggings",
+      "neck": "Tellurium Necklace of the Tiger",
+      "ranged": "Libram of Invocation",
+      "shoulder": "Revelosh's Spaulders of the Tiger",
+      "trinket1": "Gill's Gills",
+      "trinket2": "Rune of Perfection",
+      "waist": "Boar Champion's Belt",
+      "weapon": "ZZZZZ sword",
+      "wrist": "Revelosh's Armguards of the Tiger"
+     },
+     "totals": {
+      "strength": 128,
+      "stamina": 63,
+      "crit": 21,
+      "armor": 1902,
+      "agility": 73,
+      "attack_power": 24,
+      "mh_weapon_dps": 41.7
+     },
+     "bonus": {
+      "intellect": -2.0,
+      "spirit": -2.0,
+      "stamina": -8.0,
+      "agility": 56.5,
+      "strength": 44.0,
+      "armor": -475.5,
+      "spell_power": -16.0,
+      "crit_rating": 21,
+      "attack_power": 24,
+      "mh_weapon_dps": 11.5
+     },
+     "score": 14.3071
+    },
+    "A_matches_stored": true
+   },
+   "runs": {
+    "A3": {
+     "time_per_kill": 24.4608,
+     "fight_mean": 13.6408,
+     "downtime_per_kill": 2.82,
+     "death_time_per_kill": 0.0
+    },
+    "A4": {
+     "time_per_kill": 24.5526,
+     "fight_mean": 13.6931,
+     "downtime_per_kill": 2.8595,
+     "death_time_per_kill": 0.0
+    },
+    "B3": {
+     "time_per_kill": 27.6122,
+     "fight_mean": 15.871,
+     "downtime_per_kill": 3.7412,
+     "death_time_per_kill": 0.0
+    },
+    "B4": {
+     "time_per_kill": 27.8333,
+     "fight_mean": 16.0378,
+     "downtime_per_kill": 3.7955,
+     "death_time_per_kill": 0.0
+    }
+   },
+   "B_vs_A_pct": {
+    "3": 12.883470695970706,
+    "4": 13.361925009978574
+   },
+   "verdict": "A faster or level"
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "build": "shockadin-open-leveling",
+   "rotation": "holy-leveling",
+   "level": 60,
+   "sets": {
+    "A": {
+     "set": {
+      "back": "Arcanoweave Cloak",
+      "chest": "Tunic of the Crescent Moon",
+      "feet": "Bloodvine Boots",
+      "finger1": "Don Mauricio's Band of Domination",
+      "finger2": "Maiden's Circle",
+      "hands": "Heartflame Gauntlets",
+      "head": "Spellweaver's Turban",
+      "legs": "Bloodvine Leggings",
+      "neck": "Emberfury Talisman",
+      "ranged": "Libram of Hope",
+      "shoulder": "Mantle of the Timbermaw",
+      "trinket1": "Weakness Analyzer",
+      "trinket2": "Adaptive Combat Assistant",
+      "waist": "Barrage Girdle",
+      "weapon": "90 Green Warrior Axe",
+      "wrist": "Battleborn Armbraces"
+     },
+     "totals": {
+      "healing": 213,
+      "spell_power": 231.0,
+      "spirit": 43,
+      "hit": 50,
+      "armor": 1402,
+      "stamina": 67,
+      "crit": 84,
+      "intellect": 84,
+      "expertise": 11,
+      "strength": 28,
+      "mh_weapon_dps": 77.3
+     },
+     "bonus": {
+      "intellect": 84.0,
+      "spirit": 36.5,
+      "stamina": -59.0,
+      "agility": -7.0,
+      "strength": -107.0,
+      "armor": -1820.5,
+      "spell_power": 199.0,
+      "healing": 213.0,
+      "crit_rating": 84,
+      "mh_weapon_dps": 30.0
+     },
+     "score": 17.1093
+    },
+    "B": {
+     "set": {
+      "back": "Howler's Furs",
+      "chest": "Tombstone Breastplate",
+      "feet": "Slime Kickers",
+      "finger1": "Painweaver Band",
+      "finger2": "Ragnaros Core of the Tiger",
+      "hands": "Primal Batskin Gloves",
+      "head": "Eye of Rend",
+      "legs": "Handcrafted Mastersmith Leggings",
+      "neck": "Prismatic Pendant of the Tiger",
+      "ranged": "Libram of Hope",
+      "shoulder": "Bloodsoaked Pauldrons",
+      "trinket1": "Behemoth Bones",
+      "trinket2": "Adaptive Combat Assistant",
+      "waist": "Brigam Girdle",
+      "weapon": "90 Green Warrior Axe",
+      "wrist": "Vambraces of the Sadist"
+     },
+     "totals": {
+      "strength": 160,
+      "stamina": 148,
+      "hit": 45,
+      "crit": 77,
+      "armor": 2738,
+      "agility": 58,
+      "attack_power": 74,
+      "expertise": 21,
+      "mh_weapon_dps": 77.3
+     },
+     "bonus": {
+      "spirit": -6.5,
+      "stamina": 22.0,
+      "agility": 51.0,
+      "strength": 25.0,
+      "armor": -484.5,
+      "spell_power": -32.0,
+      "crit_rating": 77,
+      "attack_power": 74,
+      "mh_weapon_dps": 30.0
+     },
+     "score": 15.96
+    },
+    "A_matches_stored": true
+   },
+   "runs": {
+    "A3": {
+     "time_per_kill": 22.2213,
+     "fight_mean": 10.6083,
+     "downtime_per_kill": 3.613,
+     "death_time_per_kill": 0.0
+    },
+    "A4": {
+     "time_per_kill": 22.2834,
+     "fight_mean": 10.6568,
+     "downtime_per_kill": 3.6266,
+     "death_time_per_kill": 0.0
+    },
+    "B3": {
+     "time_per_kill": 22.7532,
+     "fight_mean": 11.4679,
+     "downtime_per_kill": 3.2853,
+     "death_time_per_kill": 0.0
+    },
+    "B4": {
+     "time_per_kill": 22.7676,
+     "fight_mean": 11.4858,
+     "downtime_per_kill": 3.2818,
+     "death_time_per_kill": 0.0
+    }
+   },
+   "B_vs_A_pct": {
+    "3": 2.3936493364474636,
+    "4": 2.172917956864757
+   },
+   "verdict": "A faster or level"
+  }
+ ]
+}

@@ -45,6 +45,7 @@ def main():
     a = ap.parse_args()
     todo = picks(a.classes)
     print(f"{len(todo)} leveling picks", flush=True)
+    failed = []
     for i, (cls, spec, bid) in enumerate(todo, 1):
         f = HERE / "weights" / ("leveling" if a.base == "standard" else "leveling-best") / f"{cls}-{bid}.json"
         want = {k: SW.FULL_STEPS[k] for k in SW.CLASS_STATS[cls]}
@@ -70,6 +71,10 @@ def main():
         r = subprocess.run([sys.executable, "-u", str(HERE / "stat_weights.py"), cls, "--spec", spec, "--full", "--base", a.base, "--fights", str(a.fights),
                             "--jobs", str(a.jobs)] + extra)
         print(f"[{i}/{len(todo)}] {cls} {spec} ({bid}): rc={r.returncode}, {(time.time() - t) / 60:.1f} min", flush=True)
+        if r.returncode:
+            failed.append(f"{cls} {spec}")
+    if failed:   # 2026-12-10: 22 picks failed to start under memory pressure (0xC0000142) and the run still ended with rc 0
+        raise SystemExit(f"stat_weights_all: {len(failed)} pick(s) failed: {', '.join(failed)}; the same command redoes only them")
 
 
 if __name__ == "__main__":

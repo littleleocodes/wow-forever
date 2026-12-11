@@ -1,0 +1,20 @@
+GearCheck leveling values, HEAD against the working tree; moves over 5% on values worth at least a tenth of the point's largest
+
+druid    standard: 112 of 218 values that matter moved >5%; largest Feral Combat L60 mp5 0.0030 -> 0.0105 (+71% of the larger)
+druid    best    : 84 of 212 values that matter moved >5%; largest Balance L25 haste_rating 0.0062 -> 0.0030 (-52% of the larger)
+hunter   standard: 0 of 431 values that matter moved >5%
+hunter   best    : 364 of 460 values that matter moved >5%; largest Beast Mastery L40 mp5 0.0000 -> 0.0309 (+100% of the larger)
+mage     standard: 305 of 552 values that matter moved >5%; largest Arcane L50 wand_dps 0.0048 -> 0.0000 (-100% of the larger)
+mage     best    : 331 of 553 values that matter moved >5%; largest Fire L20 haste_rating 0.0000 -> 0.0067 (+100% of the larger)
+paladin  standard: 187 of 452 values that matter moved >5%; largest Holy L50 mp5 0.0167 -> 0.0080 (-52% of the larger)
+paladin  best    : 270 of 504 values that matter moved >5%; largest Protection L60 mp5 0.0000 -> 0.0247 (+100% of the larger)
+priest   standard: 186 of 398 values that matter moved >5%; largest Shadow L50 mp5 0.0030 -> 0.0000 (-100% of the larger)
+priest   best    : 301 of 419 values that matter moved >5%; largest Shadow L45 mp5 0.0050 -> 0.0000 (-100% of the larger)
+rogue    standard: 230 of 292 values that matter moved >5%; largest Subtlety L50 oh_weapon_dps 0.0198 -> 0.0094 (-52% of the larger)
+rogue    best    : 202 of 288 values that matter moved >5%; largest Subtlety L60 oh_weapon_dps 0.0049 -> 0.0015 (-70% of the larger)
+shaman   standard: 263 of 370 values that matter moved >5%; largest Elemental L50 weapon_skill 0.0017 -> 0.0065 (+73% of the larger)
+shaman   best    : 254 of 393 values that matter moved >5%; largest Elemental L20 weapon_skill 0.0085 -> 0.0008 (-91% of the larger)
+warlock  standard: 0 of 279 values that matter moved >5%
+warlock  best    : 252 of 357 values that matter moved >5%; largest Hybrid Affliction/Demonology L60 stamina 0.0073 -> 0.0004 (-95% of the larger)
+warrior  standard: 73 of 213 values that matter moved >5%; largest Arms L30 weapon_skill 0.0402 -> 0.0562 (+28% of the larger)
+warrior  best    : 88 of 234 values that matter moved >5%; largest Arms L40 weapon_skill 0.0256 -> 0.0407 (+37% of the larger)

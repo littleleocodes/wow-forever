@@ -1,0 +1,10 @@
+WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again
+pick, level: A (as picked) against B (melee suffixes only), seconds a kill [fight + downtime]; seeds 3 / 4
+shaman Enhancement L40 (A recomputed = stored: True): seed 3: A 21.452 [9.71 + 3.74], B 23.327 [9.87 + 5.46], B +8.74%; seed 4: A 21.427 [9.73 + 3.70], B 23.361 [9.89 + 5.47], B +9.02% -> A faster or level
+shaman Enhancement L60 (A recomputed = stored: True): seed 3: A 21.943 [10.64 + 3.30], B 23.002 [10.64 + 4.37], B +4.83%; seed 4: A 21.943 [10.65 + 3.29], B 22.916 [10.58 + 4.34], B +4.43% -> A faster or level
+shaman Restoration L40 (A recomputed = stored: True): seed 3: A 28.738 [13.56 + 7.18], B 30.541 [14.22 + 8.32], B +6.27%; seed 4: A 28.787 [13.63 + 7.16], B 30.642 [14.29 + 8.35], B +6.45% -> A faster or level
+shaman Restoration L60 (A recomputed = stored: True): seed 3: A 31.612 [16.21 + 7.40], B 33.027 [16.65 + 8.38], B +4.48%; seed 4: A 31.693 [16.30 + 7.39], B 33.063 [16.63 + 8.43], B +4.32% -> A faster or level
+paladin Holy L40 (A recomputed = stored: True): seed 3: A 26.747 [14.49 + 4.25], B 29.856 [16.66 + 5.20], B +11.62%; seed 4: A 27.036 [14.69 + 4.34], B 30.083 [16.86 + 5.22], B +11.27% -> A faster or level
+paladin Holy L60 (A recomputed = stored: True): seed 3: A 30.593 [15.51 + 7.09], B 31.886 [17.71 + 6.17], B +4.22%; seed 4: A 30.782 [15.63 + 7.15], B 32.131 [17.90 + 6.23], B +4.38% -> A faster or level
+paladin Hybrid Holy/Retribution L40 (A recomputed = stored: True): seed 3: A 24.461 [13.64 + 2.82], B 27.612 [15.87 + 3.74], B +12.88%; seed 4: A 24.553 [13.69 + 2.86], B 27.833 [16.04 + 3.80], B +13.36% -> A faster or level
+paladin Hybrid Holy/Retribution L60 (A recomputed = stored: True): seed 3: A 22.221 [10.61 + 3.61], B 22.753 [11.47 + 3.29], B +2.39%; seed 4: A 22.283 [10.66 + 3.63], B 22.768 [11.49 + 3.28], B +2.17% -> A faster or level

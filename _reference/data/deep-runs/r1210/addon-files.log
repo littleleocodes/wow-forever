@@ -1,0 +1,202 @@
+=== 2026-12-10_16:30 waiting for the second-point run
+=== 2026-12-10_18:02 second-point run done; addon_values
+addon_values: druid leveling-best/druid-balance-open-leveling.json: measured 2026-11-23 on lab None, now 1506d231f785a91a: run characters/stat_weights_all.py druid --base best
+=== 2026-12-10_18:02 STOP: addon_values failed
+=== 2026-12-10_18:03 relaunched: the wait matched 'forever_base done' (pattern fixed to the bare done line)
+=== 2026-12-10_18:03 waiting for the second-point run
+=== 2026-12-10_19:09 second-point run done; addon_values
+druid: 3 leveling builds, 2 raid specs, 1 healer specs, tank yes
+hunter: 5 leveling builds, 5 raid specs, 0 healer specs, tank no
+mage: 5 leveling builds, 5 raid specs, 0 healer specs, tank no
+addon_values: paladin leveling-best/paladin-protection-leveling.json: measured 2026-11-23 on lab None, now e8f9d1d5e3994914: run characters/stat_weights_all.py paladin --base best
+=== 2026-12-10_19:10 STOP: addon_values failed
+=== 2026-12-11_00:34 relaunched after the restart of the second point
+=== 2026-12-11_00:34 waiting for the second-point run
+=== 2026-12-11_00:34 second-point run done; addon_values
+throttle: pid 19300 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+druid: 3 leveling builds, 2 raid specs, 1 healer specs, tank yes
+hunter: 5 leveling builds, 5 raid specs, 0 healer specs, tank no
+mage: 5 leveling builds, 5 raid specs, 0 healer specs, tank no
+paladin: 5 leveling builds, 3 raid specs, 1 healer specs, tank yes
+priest: 4 leveling builds, 2 raid specs, 2 healer specs, tank no
+rogue: 4 leveling builds, 5 raid specs, 0 healer specs, tank no
+WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again
+shaman: 3 leveling builds, 3 raid specs, 1 healer specs, tank no
+warlock: 4 leveling builds, 4 raid specs, 0 healer specs, tank no
+warrior: 3 leveling builds, 2 raid specs, 0 healer specs, tank yes
+wrote _reference\data\characters\addon\forever-gear-values.json: complete: two gear points per leveling level (the lab's standard gear and each level's best Forever set), raid, heal and tank values; 157 test vectors
+rest cues: wrote F:\wow-forever\_reference\data\characters\addon\forever-rest-cues.json
+leveling data files: 9 made again on the values of 2026-12-11 00:34
+throttle: pid 19300 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+vendor rows left out: {'condition': 0, 'pvp vendor': 82, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
+raid-gated, left out: {'quests': 59, 'crafts': 33}
+Forever items: {'items': 937, 'no_source': 84, 'absent': 311, 'dropped_pvp': 126, 'dropped_raid': 0, 'level_unknown_out': 35}
+items 3079, quests 598, npcs 516, dungeons 28, vectors 9; stats {'client': 1606, 'simulator': 1203, 'classic': 296, 'forever_absent': 311}
+sources Counter({'vendor': 1845, 'quest': 938, 'drop': 733, 'craft': 656, 'world': 621})
+1.83 MB as indented JSON, 1.20 MB compact
+  druid feral combat, level 23: Bristlebark Blouse over Tunic of Westfall: -0.599%
+  druid feral combat, level 25: Thunderbrow Ring into an empty ring slot: 1.818%
+  druid feral combat, level 24: Kam's Walking Stick over Demolition Hammer: 0.745%
+  druid feral combat, level 60: Breastplate of Bloodthirst with hit, 4% hit worn: 3.523%
+  druid feral combat, level 45: Rustler Gloves over Heraldic Gloves: -1.131%
+  druid feral combat, level 30: Azure Silk Belt (its equip effect is not counted) over Meditative Sash: -0.147%
+  druid feral combat, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate: 0.801%
+  druid feral combat, level 40: Dark Hearted Hammer (a WoW: Forever weapon) over Mograine's Might: -6.439%
+  druid feral combat, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: 0.076%
+wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-druid.json
+=== 2026-12-11_00:39 addon_levels druid done
+throttle: pid 19300 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+vendor rows left out: {'condition': 0, 'pvp vendor': 120, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
+raid-gated, left out: {'quests': 60, 'crafts': 52}
+Forever items: {'items': 1201, 'no_source': 114, 'absent': 404, 'dropped_pvp': 75, 'dropped_raid': 0, 'level_unknown_out': 10}
+items 4150, quests 627, npcs 712, dungeons 28, vectors 11; stats {'client': 2136, 'simulator': 1620, 'classic': 411, 'forever_absent': 404}
+sources Counter({'vendor': 3203, 'quest': 1178, 'drop': 997, 'craft': 898, 'world': 883})
+2.45 MB as indented JSON, 1.60 MB compact
+  hunter survival, level 23: Bristlebark Blouse over Tunic of Westfall: -0.581%
+  hunter survival, level 25: Thunderbrow Ring into an empty ring slot: 0.842%
+  hunter survival, level 24: Talonstrike over Callous Axe: -1.425%
+  hunter survival, level 26: Callous Axe over Slatemetal Cutlass in the off hand: 0.887%
+  hunter survival, level 30: Lunaris Bow over Dense Shortbow: -0.104%
+  hunter survival, level 60: Breastplate of Bloodthirst with hit, 4% hit worn: 0.848%
+  hunter survival, level 45: Protector Gauntlets over Tough Scorpid Gloves: -0.433%
+  hunter survival, level 30: Azure Silk Belt (its equip effect is not counted) over Meditative Sash: -0.016%
+  hunter survival, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate: 0.241%
+  hunter survival, level 40: Mithril Claws (a WoW: Forever weapon) over Curve-bladed Ripper: -0.735%
+  hunter survival, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: 0.000%
+wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-hunter.json
+=== 2026-12-11_00:40 addon_levels hunter done
+throttle: pid 19300 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+vendor rows left out: {'condition': 0, 'pvp vendor': 82, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
+raid-gated, left out: {'quests': 59, 'crafts': 19}
+Forever items: {'items': 632, 'no_source': 68, 'absent': 192, 'dropped_pvp': 55, 'dropped_raid': 0, 'level_unknown_out': 10}
+items 2179, quests 542, npcs 442, dungeons 28, vectors 11; stats {'client': 1112, 'simulator': 878, 'classic': 209, 'forever_absent': 192}
+sources Counter({'vendor': 1172, 'quest': 735, 'drop': 527, 'world': 432, 'craft': 377})
+1.31 MB as indented JSON, 0.87 MB compact
+  mage arcane, level 23: Robes of Arugal over Sanguine Armor: 1.782%
+  mage arcane, level 25: Skull Ring into an empty ring slot: 0.287%
+  mage arcane, level 24: Rod of the Sleepwalker over Kam's Walking Stick: 0.610%
+  mage arcane, level 30: Scorching Wand over Moonbeam Wand: -0.679%
+  mage arcane, level 60: Spellweaver's Turban with hit, 4% hit worn: 1.762%
+  mage arcane, level 45: Venomshroud Mitts over Jumanza Grips: -0.808%
+  mage arcane, level 30: Azure Silk Belt (its equip effect is not counted) over Crimson Silk Belt: -2.402%
+  mage arcane, level 40: Triune Amulet over Necklace of Calisea: 0.851%
+  mage arcane, level 30: Magistrate's Pantaloons (a WoW: Forever item) over Necromancer Leggings: 2.020%
+  mage arcane, level 40: Staff of Brutal Cunning (a WoW: Forever weapon) over Spellforce Rod: -1.647%
+  mage arcane, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: 0.953%
+wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-mage.json
+=== 2026-12-11_00:40 addon_levels mage done
+throttle: pid 19300 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+vendor rows left out: {'condition': 0, 'pvp vendor': 90, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
+raid-gated, left out: {'quests': 58, 'crafts': 67}
+Forever items: {'items': 1294, 'no_source': 120, 'absent': 419, 'dropped_pvp': 102, 'dropped_raid': 0, 'level_unknown_out': 27}
+items 4483, quests 632, npcs 616, dungeons 28, vectors 9; stats {'client': 2285, 'simulator': 1801, 'classic': 422, 'forever_absent': 419}
+sources Counter({'vendor': 2892, 'quest': 1224, 'drop': 1082, 'craft': 1008, 'world': 997})
+2.58 MB as indented JSON, 1.69 MB compact
+  paladin retribution, level 23: Orcish War Chain over Violet Scale Armor: 0.938%
+  paladin retribution, level 25: Thunderbrow Ring into an empty ring slot: 1.426%
+  paladin retribution, level 24: Black Metal Greatsword over Demolition Hammer: 2.189%
+  paladin retribution, level 60: Breastplate of Bloodthirst with hit, 4% hit worn (one point below the 5% cap): 1.007%
+  paladin retribution, level 45: Sunscale Gauntlets over Valorous Gauntlets: 0.189%
+  paladin retribution, level 30: Glacial Stone (its chance-on-hit effect is not counted) over Mechanic's Pipehammer: 0.139%
+  paladin retribution, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate: 1.119%
+  paladin retribution, level 40: Mithril Claymore (a WoW: Forever weapon) over Servomechanic Sledgehammer: 3.447%
+  paladin retribution, level 50: Brewmancer Nightcap (a WoW: Forever item; its equip effect is not counted) over Ebonhold Helmet: -1.048%
+wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-paladin.json
+=== 2026-12-11_00:40 addon_levels paladin done
+throttle: pid 19300 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+vendor rows left out: {'condition': 0, 'pvp vendor': 72, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
+raid-gated, left out: {'quests': 59, 'crafts': 19}
+Forever items: {'items': 650, 'no_source': 63, 'absent': 198, 'dropped_pvp': 87, 'dropped_raid': 0, 'level_unknown_out': 19}
+items 2180, quests 546, npcs 440, dungeons 28, vectors 11; stats {'client': 1109, 'simulator': 878, 'classic': 213, 'forever_absent': 198}
+sources Counter({'vendor': 1163, 'quest': 719, 'drop': 525, 'world': 436, 'craft': 382})
+1.31 MB as indented JSON, 0.87 MB compact
+  priest shadow, level 23: Robes of Arugal over Sanguine Armor: 2.843%
+  priest shadow, level 25: Skull Ring into an empty ring slot: 0.110%
+  priest shadow, level 24: Rod of the Sleepwalker over Kam's Walking Stick: 1.335%
+  priest shadow, level 30: Scorching Wand over Moonbeam Wand: 0.304%
+  priest shadow, level 60: Spellweaver's Turban with hit, 4% hit worn: 1.273%
+  priest shadow, level 45: Venomshroud Mitts over Jumanza Grips: -0.543%
+  priest shadow, level 30: Azure Silk Belt (its equip effect is not counted) over Crimson Silk Belt: -1.538%
+  priest shadow, level 40: Triune Amulet over Necklace of Calisea: 0.886%
+  priest shadow, level 30: Magistrate's Pantaloons (a WoW: Forever item) over Necromancer Leggings: -1.267%
+  priest shadow, level 40: Staff of Brutal Cunning (a WoW: Forever weapon) over Spellforce Rod: -2.212%
+  priest shadow, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: 0.605%
+wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-priest.json
+=== 2026-12-11_00:40 addon_levels priest done
+throttle: pid 19300 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+vendor rows left out: {'condition': 0, 'pvp vendor': 92, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
+raid-gated, left out: {'quests': 58, 'crafts': 35}
+Forever items: {'items': 929, 'no_source': 85, 'absent': 305, 'dropped_pvp': 68, 'dropped_raid': 0, 'level_unknown_out': 11}
+items 3161, quests 612, npcs 607, dungeons 28, vectors 10; stats {'client': 1647, 'simulator': 1225, 'classic': 306, 'forever_absent': 305}
+sources Counter({'vendor': 2250, 'quest': 959, 'drop': 761, 'craft': 654, 'world': 649})
+1.90 MB as indented JSON, 1.25 MB compact
+  rogue combat, level 23: Bristlebark Blouse over Tunic of Westfall: -0.673%
+  rogue combat, level 25: Thunderbrow Ring into an empty ring slot: 1.390%
+  rogue combat, level 24: Talonstrike over Beazel's Basher: -7.297%
+  rogue combat, level 26: Slatemetal Cutlass over Prison Shank in the off hand: -1.940%
+  rogue combat, level 60: Breastplate of Bloodthirst with hit, 4% hit worn: 2.484%
+  rogue combat, level 45: Rustler Gloves over Heraldic Gloves: -0.924%
+  rogue combat, level 30: Azure Silk Belt (its equip effect is not counted) over Meditative Sash: -0.070%
+  rogue combat, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate: 0.513%
+  rogue combat, level 40: Mithril Claws (a WoW: Forever weapon) over Black Water Hammer: 2.461%
+  rogue combat, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: 0.000%
+wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-rogue.json
+=== 2026-12-11_00:40 addon_levels rogue done
+throttle: pid 19300 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+vendor rows left out: {'condition': 0, 'pvp vendor': 100, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
+raid-gated, left out: {'quests': 58, 'crafts': 51}
+Forever items: {'items': 1205, 'no_source': 110, 'absent': 415, 'dropped_pvp': 134, 'dropped_raid': 0, 'level_unknown_out': 27}
+items 4137, quests 622, npcs 611, dungeons 28, vectors 9; stats {'client': 2125, 'simulator': 1612, 'classic': 424, 'forever_absent': 415}
+sources Counter({'vendor': 2812, 'quest': 1183, 'drop': 976, 'craft': 891, 'world': 889})
+2.40 MB as indented JSON, 1.57 MB compact
+  shaman enhancement, level 23: Bristlebark Blouse over Tunic of Westfall: -0.170%
+  shaman enhancement, level 25: Thunderbrow Ring into an empty ring slot: 1.078%
+  shaman enhancement, level 24: Kam's Walking Stick over Demolition Hammer: 3.459%
+  shaman enhancement, level 60: Breastplate of Bloodthirst with hit, 4% hit worn: 0.393%
+  shaman enhancement, level 45: Protector Gauntlets over Tough Scorpid Gloves: -0.100%
+  shaman enhancement, level 30: Azure Silk Belt (its equip effect is not counted) over Meditative Sash: -0.422%
+  shaman enhancement, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate: 0.923%
+  shaman enhancement, level 40: Dark Hearted Hammer (a WoW: Forever weapon) over Bonebiter: -3.224%
+  shaman enhancement, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: 0.295%
+wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-shaman.json
+=== 2026-12-11_00:40 addon_levels shaman done
+throttle: pid 19300 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+vendor rows left out: {'condition': 0, 'pvp vendor': 82, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
+raid-gated, left out: {'quests': 59, 'crafts': 19}
+Forever items: {'items': 632, 'no_source': 64, 'absent': 192, 'dropped_pvp': 55, 'dropped_raid': 0, 'level_unknown_out': 10}
+items 2175, quests 539, npcs 443, dungeons 28, vectors 11; stats {'client': 1107, 'simulator': 879, 'classic': 209, 'forever_absent': 192}
+sources Counter({'vendor': 1172, 'quest': 726, 'drop': 528, 'world': 432, 'craft': 377})
+1.31 MB as indented JSON, 0.87 MB compact
+  warlock affliction, level 23: Robes of Arugal over Sanguine Armor: 1.526%
+  warlock affliction, level 25: Skull Ring into an empty ring slot: 0.088%
+  warlock affliction, level 24: Rod of the Sleepwalker over Kam's Walking Stick: 0.029%
+  warlock affliction, level 30: Scorching Wand over Moonbeam Wand: 3.262%
+  warlock affliction, level 60: Spellweaver's Turban with hit, 4% hit worn: 1.967%
+  warlock affliction, level 45: Venomshroud Mitts over Jumanza Grips: -1.033%
+  warlock affliction, level 30: Azure Silk Belt (its equip effect is not counted) over Crimson Silk Belt: -1.652%
+  warlock affliction, level 40: Triune Amulet over Necklace of Calisea: 1.470%
+  warlock affliction, level 30: Magistrate's Pantaloons (a WoW: Forever item) over Necromancer Leggings: -0.077%
+  warlock affliction, level 40: Staff of Brutal Cunning (a WoW: Forever weapon) over Spellforce Rod: -2.752%
+  warlock affliction, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: 0.690%
+wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-warlock.json
+=== 2026-12-11_00:40 addon_levels warlock done
+throttle: pid 19300 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+vendor rows left out: {'condition': 0, 'pvp vendor': 120, 'raid faction': 0} vendors left out as battleground quartermasters: 8 ['Gaelden Hammersmith', 'Grunnda Wolfheart', 'Illiyana Moonblaze', 'Jekyll Flandring', 'Kelm Hargunth', 'Rutherford Twing', 'Samuel Hawke', 'Thanthaldis Snowgleam']
+raid-gated, left out: {'quests': 58, 'crafts': 69}
+Forever items: {'items': 1408, 'no_source': 140, 'absent': 450, 'dropped_pvp': 87, 'dropped_raid': 0, 'level_unknown_out': 19}
+items 4920, quests 668, npcs 740, dungeons 28, vectors 9; stats {'client': 2488, 'simulator': 1994, 'classic': 455, 'forever_absent': 450}
+sources Counter({'vendor': 3673, 'quest': 1400, 'drop': 1208, 'world': 1070, 'craft': 1037})
+2.85 MB as indented JSON, 1.87 MB compact
+  warrior arms, level 23: Hulking Chestguard over Orcish War Chain: -0.170%
+  warrior arms, level 25: Thunderbrow Ring into an empty ring slot: 1.424%
+  warrior arms, level 24: Black Metal Greatsword over Kam's Walking Stick: 2.567%
+  warrior arms, level 60: Breastplate of Bloodthirst with hit, 4% hit worn: 0.594%
+  warrior arms, level 45: Sunscale Gauntlets over Valorous Gauntlets: 0.163%
+  warrior arms, level 30: Azure Silk Belt (its equip effect is not counted) over Meditative Sash: -0.082%
+  warrior arms, level 30: Refractory Scaleguards (a WoW: Forever item) over Mercenary Leggings: 0.473%
+  warrior arms, level 40: Mithril Claymore (a WoW: Forever weapon) over Bonebiter: -3.845%
+  warrior arms, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: 0.000%
+wrote F:\wow-forever\_reference\data\characters\addon\forever-gear-leveling-warrior.json
+=== 2026-12-11_00:40 addon_levels warrior done
+throttle: pid 19300 on 12 of 12 logical processors (mask 4095), priority BelowNormal
+=== 2026-12-11_00:40 done

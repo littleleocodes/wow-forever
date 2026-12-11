@@ -1,0 +1,12 @@
+druid: 3 leveling builds, 2 raid specs, 1 healer specs, tank yes
+hunter: 5 leveling builds, 5 raid specs, 0 healer specs, tank no
+mage: 5 leveling builds, 5 raid specs, 0 healer specs, tank no
+paladin: 5 leveling builds, 3 raid specs, 1 healer specs, tank yes
+priest: 4 leveling builds, 2 raid specs, 2 healer specs, tank no
+rogue: 4 leveling builds, 5 raid specs, 0 healer specs, tank no
+WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again
+shaman: 3 leveling builds, 3 raid specs, 1 healer specs, tank no
+warlock: 4 leveling builds, 4 raid specs, 0 healer specs, tank no
+warrior: 3 leveling builds, 2 raid specs, 0 healer specs, tank yes
+wrote _reference\data\characters\addon\forever-gear-values.json: complete: two gear points per leveling level (the lab's standard gear and each level's best Forever set), raid, heal and tank values; 157 test vectors
+rest cues: wrote F:\wow-forever\_reference\data\characters\addon\forever-rest-cues.json

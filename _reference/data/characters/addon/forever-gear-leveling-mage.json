@@ -1,15 +1,16 @@
 {
  "version": 1,
- "made": "2026-12-05",
- "client_build": "1.60.1.71139",
+ "made": "2026-12-11",
+ "values_made": "2026-12-11 00:34",
+ "client_build": "1.60.1.71309",
  "sample": false,
- "note": "Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, craft or world-drop source; 'learned_at' gives the armor the class learns later (Mail or Plate Mail at 40: such an item is worn from then, whatever its own level). Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 1110 items), else the wowsims/forever simulator's item database (877), else Classic's item table and its equip spells read as stats (210 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses are left out, as are random-suffix items, grey items, white items no vendor or boss gives, relics with no stat, off-hand weapons for a class that does not dual wield, PvP and raid rewards (a quest or craft is a raid reward when it needs what only a raid gives: Head of Onyxia, Fiery Core, Primal Bat Leather, the chains after them), the battleground quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and raid factions' wares and quests that need a raid faction's standing; a standing on the item itself is kept as the vendor source's rep. A quest that exists only during a world event (Classic's game_event tables: the event names the quest, or every npc or object that gives it or takes it spawns only then, or its earlier part is an event's) carries 'event', worded to follow 'only during'; whether and when WoW: Forever runs Classic's events is unknown. An npc that spawns only during an event carries 'event' too. 'needs' lists what a quest's hand-in asks that a character cannot simply go and do: a minimum standing, a rare catch (an item only fishing gives), and every item a repeatable or an event's quest asks for. A quest with no level of its own gets a level_estimate as Forever's own quests do. An outdoor npc of Classic's carries Classic's rank (rank_basis classic: normal, elite, rare for a rare or rare elite, boss). A binding is the client's, else Classic's (bind_basis classic) for an item Forever did not re-make; an item Forever re-made (its quality or required level moved, marked remade) with no client row has none. WoW: Forever's own items (ids 100000 and up, marked forever) come from the simulator's item database, which names their source (a boss and zone, a quest, a vendor, a reputation, a craft) but no drop chance, quest level or position: their drops have no chance, their quests a level_estimate (from the item's required level, the zone's range, or the item level), their npcs no position unless the npc is one of Classic's with a CMaNGOS spawn, and a dungeon of Forever's own its levels from its items (levels_estimated). A drop the database names no npc for gives its dungeon or zone; a reputation reward with no vendor named is a vendor source with its rep and no npc; a craft has no skill (the client holds none). An item whose required level neither the client nor the database holds is marked level_unknown and keeps only its quest and dungeon sources. PvP, battleground, raid and raid-faction rewards and items the database names no source for are left out; 194 Forever items the client lists are not in the simulator's database at all. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
+ "note": "Items every class in 'classes' can equip at required level 1-60, both factions, with a quest, vendor, dungeon boss or rare, craft or world-drop source; 'learned_at' gives the armor the class learns later (Mail or Plate Mail at 40: such an item is worn from then, whatever its own level). Stats in forever-gear-values.json's keys and units (rating points; spell lines split as the tooltip shows them; armor is the whole armor; weapon damage in dps). Stats from the WoW: Forever client's item tables (ItemSparse 1.60.1.71091: 1112 items), else the wowsims/forever simulator's item database (878), else Classic's item table and its equip spells read as stats (209 items, marked classic_stats). An npc's 'side' (extra field) is read from its faction template; 'title' is its subtitle. Drop chances are Classic's (basis classic); trash drops under 1%, dungeon chests and summoned bosses are left out, as are random-suffix items, grey items, white items no vendor or boss gives, relics with no stat, off-hand weapons for a class that does not dual wield, PvP and raid rewards (a quest or craft is a raid reward when it needs what only a raid gives: Head of Onyxia, Fiery Core, Primal Bat Leather, the chains after them), the battleground quartermasters' stock, vendor rows with a condition (an event, a quest done, a standing through the condition table) and raid factions' wares and quests that need a raid faction's standing; a standing on the item itself is kept as the vendor source's rep. A quest that exists only during a world event (Classic's game_event tables: the event names the quest, or every npc or object that gives it or takes it spawns only then, or its earlier part is an event's) carries 'event', worded to follow 'only during'; whether and when WoW: Forever runs Classic's events is unknown. An npc that spawns only during an event carries 'event' too. 'needs' lists what a quest's hand-in asks that a character cannot simply go and do: a minimum standing, a rare catch (an item only fishing gives), and every item a repeatable or an event's quest asks for. A quest with no level of its own gets a level_estimate as Forever's own quests do. An outdoor npc of Classic's carries Classic's rank (rank_basis classic: normal, elite, rare for a rare or rare elite, boss). A binding is the client's, else Classic's (bind_basis classic) for an item Forever did not re-make; an item Forever re-made (its quality or required level moved, marked remade) with no client row has none. WoW: Forever's own items (ids 100000 and up, marked forever) come from the simulator's item database, which names their source (a boss and zone, a quest, a vendor, a reputation, a craft) but no drop chance, quest level or position: their drops have no chance, their quests a level_estimate (from the item's required level, the zone's range, or the item level), their npcs no position unless the npc is one of Classic's with a CMaNGOS spawn, and a dungeon of Forever's own its levels from its items (levels_estimated). A drop the database names no npc for gives its dungeon or zone; a reputation reward with no vendor named is a vendor source with its rep and no npc; a craft has no skill (the client holds none). An item whose required level neither the client nor the database holds is marked level_unknown and keeps only its quest and dungeon sources. PvP, battleground, raid and raid-faction rewards and items the database names no source for are left out; 192 Forever items the client lists are not in the simulator's database at all. Nothing from the RestedXP guides, the user's auction history or characters, or Wowhead's live counts.",
  "credits": "GearCheck Leveling data (forever-gear-leveling-<class>.json), made by the wow-forever knowledge base.\nQuests, quest givers and positions, vendors, dungeon loot and drop chances, crafts and recipes, and the stats of items the WoW: Forever client tables lack come from the CMaNGOS classic-db world database (https://github.com/cmangos/classic-db, commit c33f90b8e), Copyright (C) the CMaNGOS project, licensed under the GNU General Public License version 3. This data file is a work derived from it and is distributed under the same licence: GNU GPL v3 (https://www.gnu.org/licenses/gpl-3.0.html). You may copy, change and share it under that licence's terms; it comes with no warranty.\nItem stats: the WoW: Forever client's item tables (via wago.tools) read by the wowsims/forever simulator's rules, and the simulator's item database (https://github.com/wowsims/forever, MIT licence), which also names the sources of WoW: Forever's own items; their crafts' reagents and their zones' dungeons come from the client's spell and map tables. Map positions use World of Warcraft Classic's map bounds.\nQuest levels, chains and drop chances are Classic's; WoW: Forever may differ. A reward marked checked is named as that item's source by the simulator's Forever item database.",
  "classes": [
   "mage"
  ],
  "forever_items": true,
- "forever_items_missing": 194,
+ "forever_items_missing": 192,
  "learned_at": [],
  "forever_quests": true,
  "items": {
@@ -28951,9 +28952,8 @@
     "armor": 78,
     "crit_rating": 28,
     "intellect": 20,
-    "stamina": 17
+    "stamina": 21
    },
-   "classic_stats": true,
    "sources": [
     {
      "kind": "quest",
@@ -45063,6 +45063,69 @@
       53,
       59
      ]
+    }
+   ]
+  },
+  "210781": {
+   "name": "Phoenix Bindings",
+   "quality": 3,
+   "equip": "INVTYPE_WRIST",
+   "class_id": 4,
+   "subclass_id": 1,
+   "level": 25,
+   "forever": true,
+   "bind": "equip",
+   "stats": {
+    "armor": 21,
+    "fire_damage": 13
+   },
+   "ilvl": 30,
+   "sources": [
+    {
+     "kind": "craft",
+     "profession": "Tailoring",
+     "basis": "forever",
+     "reagents": [
+      [
+       2997,
+       "Bolt of Woolen Cloth",
+       6
+      ],
+      [
+       814,
+       "Flask of Oil",
+       2
+      ],
+      [
+       2321,
+       "Fine Thread",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  "219345": {
+   "name": "Infernal Lasso",
+   "quality": 3,
+   "equip": "INVTYPE_TRINKET",
+   "class_id": 4,
+   "subclass_id": 0,
+   "level": 50,
+   "forever": true,
+   "bind": "pickup",
+   "stats": {
+    "spell_power": 8
+   },
+   "uncounted": [
+    "use"
+   ],
+   "ilvl": 50,
+   "sources": [
+    {
+     "kind": "quest",
+     "quest": 81919,
+     "basis": "forever"
     }
    ]
   },
@@ -71689,7 +71752,8 @@
    ],
    "rewards": [
     12752
-   ]
+   ],
+   "checked": "forever"
   },
   "5064": {
    "name": "Grimtotem Spying",
@@ -74860,6 +74924,22 @@
     "max": 32
    }
   },
+  "81919": {
+   "name": "Brought to Heel",
+   "level_unknown": true,
+   "kind": "normal",
+   "checked": "forever",
+   "giver": {
+    "type": "unknown",
+    "zone": "Blasted Lands",
+    "map": 1419
+   },
+   "level_estimate": {
+    "from": "item",
+    "min": 50,
+    "max": 50
+   }
+  },
   "82208": {
    "name": "Greater Friend of the Library",
    "level_unknown": true,
@@ -75056,6 +75136,10 @@
    "level_unknown": true,
    "kind": "normal",
    "checked": "forever",
+   "giver": {
+    "type": "unknown",
+    "zone": "Mount Hyjal"
+   },
    "level_estimate": {
     "from": "item_level",
     "min": 51,
@@ -75270,6 +75354,10 @@
    "level_unknown": true,
    "kind": "normal",
    "checked": "forever",
+   "giver": {
+    "type": "unknown",
+    "zone": "Mount Hyjal"
+   },
    "level_estimate": {
     "from": "item_level",
     "min": 52,
@@ -75314,6 +75402,10 @@
    "level_unknown": true,
    "kind": "normal",
    "checked": "forever",
+   "giver": {
+    "type": "unknown",
+    "zone": "Mount Hyjal"
+   },
    "level_estimate": {
     "from": "item_level",
     "min": 51,
@@ -75641,6 +75733,10 @@
    "level_unknown": true,
    "kind": "normal",
    "checked": "forever",
+   "giver": {
+    "type": "unknown",
+    "zone": "Mount Hyjal"
+   },
    "level_estimate": {
     "from": "item_level",
     "min": 51,
@@ -75714,6 +75810,10 @@
    "level_unknown": true,
    "kind": "normal",
    "checked": "forever",
+   "giver": {
+    "type": "unknown",
+    "zone": "Mount Hyjal"
+   },
    "level_estimate": {
     "from": "item_level",
     "min": 50,
@@ -75741,6 +75841,11 @@
    "level_unknown": true,
    "kind": "normal",
    "checked": "forever",
+   "giver": {
+    "type": "unknown",
+    "zone": "Stranglethorn Vale",
+    "map": 1434
+   },
    "level_estimate": {
     "from": "item_level",
     "min": 39,
@@ -76069,6 +76174,10 @@
    "level_unknown": true,
    "kind": "normal",
    "checked": "forever",
+   "giver": {
+    "type": "unknown",
+    "zone": "Mount Hyjal"
+   },
    "level_estimate": {
     "from": "item_level",
     "min": 51,
@@ -80136,9 +80245,9 @@
     "item": 6324
    },
    "expected": {
-    "seconds_per_kill": 26.541702,
-    "gain_seconds": 0.491604,
-    "pct_faster": 1.852194
+    "seconds_per_kill": 25.767741,
+    "gain_seconds": 0.459297,
+    "pct_faster": 1.782449
    },
    "tolerance": 1e-06
   },
@@ -80156,9 +80265,9 @@
     "item": 3739
    },
    "expected": {
-    "seconds_per_kill": 25.303709,
-    "gain_seconds": 0.077132,
-    "pct_faster": 0.304825
+    "seconds_per_kill": 24.586848,
+    "gain_seconds": 0.070531,
+    "pct_faster": 0.286865
    },
    "tolerance": 1e-06
   },
@@ -80181,9 +80290,9 @@
     "item": 1155
    },
    "expected": {
-    "seconds_per_kill": 25.922706,
-    "gain_seconds": 0.189579,
-    "pct_faster": 0.731323
+    "seconds_per_kill": 25.177294,
+    "gain_seconds": 0.153699,
+    "pct_faster": 0.610467
    },
    "tolerance": 1e-06
   },
@@ -80206,9 +80315,9 @@
     "item": 5213
    },
    "expected": {
-    "seconds_per_kill": 26.940775,
-    "gain_seconds": -0.198754,
-    "pct_faster": -0.737743
+    "seconds_per_kill": 26.414919,
+    "gain_seconds": -0.179445,
+    "pct_faster": -0.679333
    },
    "tolerance": 1e-06
   },
@@ -80231,9 +80340,9 @@
     "item": 22267
    },
    "expected": {
-    "seconds_per_kill": 24.89,
-    "gain_seconds": 0.44076,
-    "pct_faster": 1.770832
+    "seconds_per_kill": 24.322,
+    "gain_seconds": 0.42866,
+    "pct_faster": 1.762437
    },
    "tolerance": 1e-06
   },
@@ -80256,9 +80365,9 @@
     "item": 14442
    },
    "expected": {
-    "seconds_per_kill": 26.662,
-    "gain_seconds": -0.17663,
-    "pct_faster": -0.662478
+    "seconds_per_kill": 26.43,
+    "gain_seconds": -0.21343,
+    "pct_faster": -0.807529
    },
    "tolerance": 1e-06
   },
@@ -80281,9 +80390,9 @@
     "item": 7052
    },
    "expected": {
-    "seconds_per_kill": 26.940775,
-    "gain_seconds": -0.637574,
-    "pct_faster": -2.366575
+    "seconds_per_kill": 26.414919,
+    "gain_seconds": -0.634548,
+    "pct_faster": -2.402234
    },
    "tolerance": 1e-06,
    "note": "uncounted: left out of the score"
@@ -80307,9 +80416,9 @@
     "item": 7722
    },
    "expected": {
-    "seconds_per_kill": 26.59,
-    "gain_seconds": 0.22362,
-    "pct_faster": 0.840993
+    "seconds_per_kill": 26.031,
+    "gain_seconds": 0.22144,
+    "pct_faster": 0.850678
    },
    "tolerance": 1e-06
   },
@@ -80332,9 +80441,9 @@
     "item": 270036
    },
    "expected": {
-    "seconds_per_kill": 26.940775,
-    "gain_seconds": 0.553409,
-    "pct_faster": 2.054168
+    "seconds_per_kill": 26.414919,
+    "gain_seconds": 0.5335,
+    "pct_faster": 2.019693
    },
    "tolerance": 1e-06
   },
@@ -80357,14 +80466,14 @@
     "item": 277253
    },
    "expected": {
-    "seconds_per_kill": 26.59,
-    "gain_seconds": -0.32792,
-    "pct_faster": -1.233246
+    "seconds_per_kill": 26.031,
+    "gain_seconds": -0.42862,
+    "pct_faster": -1.646575
    },
    "tolerance": 1e-06
   },
   {
-   "name": "mage arcane, level 50: Frozen Heart of the Mountain (a WoW: Forever item; its use effect is not counted) into an empty slot",
+   "name": "mage arcane, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot",
    "class": "mage",
    "entry": "arcane-open-leveling",
    "mode": "leveling",
@@ -80374,12 +80483,12 @@
    "current_hit_pct": 0.0,
    "equipped": [],
    "new": {
-    "item": 249469
+    "item": 219345
    },
    "expected": {
-    "seconds_per_kill": 25.818,
-    "gain_seconds": 0.2682,
-    "pct_faster": 1.03881
+    "seconds_per_kill": 25.322,
+    "gain_seconds": 0.24136,
+    "pct_faster": 0.953163
    },
    "tolerance": 1e-06,
    "note": "uncounted: use left out of the score"

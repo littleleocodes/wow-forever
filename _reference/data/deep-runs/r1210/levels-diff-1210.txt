@@ -1,0 +1,308 @@
+== druid: 2026-12-05 -> 2026-12-11
+  client_build: 1.60.1.71139 -> 1.60.1.71309
+  forever_items_missing: 313 -> 311
+  values_made: None -> 2026-12-11 00:34
+  items: +2 -0 changed 3
+    + 210781 Phoenix Bindings
+    + 219345 Infernal Lasso
+    ~ 12752 Cap of the Scarlet Savant: classic_stats: true -> null; stats: {"armor": 78, "crit_rating": 28, "intellect": 20, "stamina": 17} -> {"armor": 78, "crit_rating": 28, "intellect": 20, "stamina": 21}
+    ~ 12756 Leggings of Arcana: classic_stats: true -> null; stats: {"armor": 166, "intellect": 20, "spell_power": 18, "spirit": 30} -> {"armor": 166, "intellect": 20, "spell_power": 27, "spirit": 26}
+    ~ 12757 Breastplate of Bloodthirst: classic_stats: true -> null; stats: {"armor": 190, "crit_rating": 28, "dodge_rating": 12, "stamina": 20, " -> {"agility": 29, "armor": 190, "hit_rating": 10, "stamina": 20, "streng
+  quests: +1 -0 changed 11
+    + 81919 Brought to Heel
+    ~ 5063 Cap of the Scarlet Savant: checked: null -> "forever"
+    ~ 5067 Leggings of Arcana: checked: null -> "forever"
+    ~ 5068 Breastplate of Bloodthirst: checked: null -> "forever"
+    ~ 91696 Open Season: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93127 Summit Sentries: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93269 Top of the Post: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93617 Prey and Predator: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95107 Deeproar Down: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95318 Taste of Ash: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95385 Torn Mystical Scroll: giver: null -> {"type": "unknown", "zone": "Stranglethorn Vale", "map": 1434}
+    ~ 96558 Soldier's Solace: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+  re-statted beyond cosmetic: 3
+    12752 Cap of the Scarlet Savant (level field 0; Classic -> client): stamina 17 -> 21
+    12756 Leggings of Arcana (level field 0; Classic -> client): spell_power 18 -> 27, spirit 30 -> 26
+    12757 Breastplate of Bloodthirst (level field 0; Classic -> client): agility 0 -> 29, crit_rating 28 -> 0, dodge_rating 12 -> 0, hit_rating 0 -> 10, strength 13 -> 17
+  vectors: 9 -> 9
+    druid feral combat, level 23: Bristlebark Blouse over Tunic of Westfall: exp.gain_seconds -0.120313 -> -0.11777; exp.pct_faster -0.611853 -> -0.599276; exp.seconds_per_kill 19.663667 -> 19.652106
+    druid feral combat, level 25: Thunderbrow Ring into an empty ring slot: exp.gain_seconds 0.37276 -> 0.36513; exp.pct_faster 1.85296 -> 1.817924; exp.seconds_per_kill 20.117 -> 20.085
+    druid feral combat, level 24: Kam's Walking Stick over Demolition Hammer: exp.gain_seconds 0.175709 -> 0.148093; exp.pct_faster 0.883391 -> 0.745366; exp.seconds_per_kill 19.890333 -> 19.868553
+    druid feral combat, level 60: Breastplate of Bloodthirst with hit, 4% hit worn: exp.gain_seconds 0.36672 -> 0.85756; exp.pct_faster 1.536257 -> 3.523254; exp.seconds_per_kill 23.871 -> 24.34; name druid feral combat, level 60: Master Dragonslayer's Ring with hit, 4% hit worn -> druid feral combat, level 60: Breastplate of Bloodthirst with hit, 4% hit worn
+    druid feral combat, level 45: Rustler Gloves over Heraldic Gloves: exp.gain_seconds -0.27775 -> -0.27011; exp.pct_faster -1.14749 -> -1.131398; exp.seconds_per_kill 24.205 -> 23.874
+    druid feral combat, level 30: Azure Silk Belt (its equip effect is not counted) over Meditative Sash: exp.gain_seconds -0.03739 -> -0.03173; exp.pct_faster -0.172766 -> -0.146987; exp.seconds_per_kill 21.642 -> 21.587
+    druid feral combat, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate: exp.gain_seconds 0.1808 -> 0.17288; exp.pct_faster 0.835413 -> 0.800852; exp.seconds_per_kill 21.642 -> 21.587
+    druid feral combat, level 40: Dark Hearted Hammer (a WoW: Forever weapon) over Mograine's Might: exp.gain_seconds -1.518441 -> -1.480283; exp.pct_faster -6.605938 -> -6.439093; exp.seconds_per_kill 22.986 -> 22.989
+    druid feral combat, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: exp.gain_seconds 0.12897 -> 0.01712; exp.pct_faster 0.573098 -> 0.076323; exp.seconds_per_kill 22.504 -> 22.431; name druid feral combat, level 50: Frozen Heart of the Mountain (a WoW: Forever item; its use effect is not counted) into an empty slot -> druid feral combat, level 50: Infernal Lasso (a 
+== hunter: 2026-12-05 -> 2026-12-11
+  client_build: 1.60.1.71139 -> 1.60.1.71309
+  forever_items_missing: 406 -> 404
+  values_made: None -> 2026-12-11 00:34
+  items: +2 -0 changed 2
+    + 210781 Phoenix Bindings
+    + 219345 Infernal Lasso
+    ~ 12756 Leggings of Arcana: classic_stats: true -> null; stats: {"armor": 166, "intellect": 20, "spell_power": 18, "spirit": 30} -> {"armor": 166, "intellect": 20, "spell_power": 27, "spirit": 26}
+    ~ 12757 Breastplate of Bloodthirst: classic_stats: true -> null; stats: {"armor": 190, "crit_rating": 28, "dodge_rating": 12, "stamina": 20, " -> {"agility": 29, "armor": 190, "hit_rating": 10, "stamina": 20, "streng
+  quests: +1 -0 changed 10
+    + 81919 Brought to Heel
+    ~ 5067 Leggings of Arcana: checked: null -> "forever"
+    ~ 5068 Breastplate of Bloodthirst: checked: null -> "forever"
+    ~ 91696 Open Season: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93127 Summit Sentries: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93269 Top of the Post: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93617 Prey and Predator: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95107 Deeproar Down: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95318 Taste of Ash: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95385 Torn Mystical Scroll: giver: null -> {"type": "unknown", "zone": "Stranglethorn Vale", "map": 1434}
+    ~ 96558 Soldier's Solace: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+  re-statted beyond cosmetic: 2
+    12756 Leggings of Arcana (level field 0; Classic -> client): spell_power 18 -> 27, spirit 30 -> 26
+    12757 Breastplate of Bloodthirst (level field 0; Classic -> client): agility 0 -> 29, crit_rating 28 -> 0, dodge_rating 12 -> 0, hit_rating 0 -> 10, strength 13 -> 17
+  vectors: 11 -> 11
+    hunter survival, level 23: Bristlebark Blouse over Tunic of Westfall: exp.gain_seconds -0.091492 -> -0.103536; exp.pct_faster -0.530507 -> -0.581225; exp.seconds_per_kill 17.24617 -> 17.813405
+    hunter survival, level 25: Thunderbrow Ring into an empty ring slot: exp.gain_seconds 0.13522 -> 0.15726; exp.pct_faster 0.750222 -> 0.841638; exp.seconds_per_kill 18.024 -> 18.685
+    hunter survival, level 24: Talonstrike over Callous Axe: exp.gain_seconds -0.223305 -> -0.259974; exp.pct_faster -1.266255 -> -1.424578; exp.seconds_per_kill 17.635085 -> 18.249203
+    hunter survival, level 26: Callous Axe over Slatemetal Cutlass in the off hand: exp.gain_seconds 0.140104 -> 0.167342; exp.pct_faster 0.770141 -> 0.886816; exp.seconds_per_kill 18.192 -> 18.87
+    hunter survival, level 30: Lunaris Bow over Dense Shortbow: exp.gain_seconds -0.0175 -> -0.0203; exp.pct_faster -0.092769 -> -0.103519; exp.seconds_per_kill 18.864 -> 19.61
+    hunter survival, level 60: Breastplate of Bloodthirst with hit, 4% hit worn: exp.gain_seconds 0.05221 -> 0.19834; exp.pct_faster 0.227395 -> 0.848078; exp.seconds_per_kill 22.96 -> 23.387; name hunter survival, level 60: Voone's Vice Grips with hit, 4% hit worn -> hunter survival, level 60: Breastplate of Bloodthirst with hit, 4% hit worn
+    hunter survival, level 45: Protector Gauntlets over Tough Scorpid Gloves: exp.gain_seconds -0.00888 -> -0.09655; exp.pct_faster -0.041124 -> -0.432901; exp.seconds_per_kill 21.593 -> 22.303
+    hunter survival, level 30: Azure Silk Belt (its equip effect is not counted) over Meditative Sash: exp.gain_seconds -0.01238 -> -0.00308; exp.pct_faster -0.065628 -> -0.015706; exp.seconds_per_kill 18.864 -> 19.61
+    hunter survival, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate: exp.gain_seconds 0.05048 -> 0.04731; exp.pct_faster 0.2676 -> 0.241254; exp.seconds_per_kill 18.864 -> 19.61
+    hunter survival, level 40: Mithril Claws (a WoW: Forever weapon) over Curve-bladed Ripper: exp.gain_seconds -0.090806 -> -0.161244; exp.pct_faster -0.426479 -> -0.7352; exp.seconds_per_kill 21.292 -> 21.932
+    hunter survival, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: exp.gain_seconds 0.1008 -> 0.0; exp.pct_faster 0.462576 -> 0.0; exp.seconds_per_kill 21.791 -> 22.149; name hunter survival, level 50: Frozen Heart of the Mountain (a WoW: Forever item; its use effect is not counted) into an empty slot -> hunter survival, level 50: Infernal Lasso (a WoW: Forever ite
+== mage: 2026-12-05 -> 2026-12-11
+  client_build: 1.60.1.71139 -> 1.60.1.71309
+  forever_items_missing: 194 -> 192
+  values_made: None -> 2026-12-11 00:34
+  items: +2 -0 changed 1
+    + 210781 Phoenix Bindings
+    + 219345 Infernal Lasso
+    ~ 12752 Cap of the Scarlet Savant: classic_stats: true -> null; stats: {"armor": 78, "crit_rating": 28, "intellect": 20, "stamina": 17} -> {"armor": 78, "crit_rating": 28, "intellect": 20, "stamina": 21}
+  quests: +1 -0 changed 8
+    + 81919 Brought to Heel
+    ~ 5063 Cap of the Scarlet Savant: checked: null -> "forever"
+    ~ 91696 Open Season: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93127 Summit Sentries: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93269 Top of the Post: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95107 Deeproar Down: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95318 Taste of Ash: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95385 Torn Mystical Scroll: giver: null -> {"type": "unknown", "zone": "Stranglethorn Vale", "map": 1434}
+    ~ 96558 Soldier's Solace: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+  re-statted beyond cosmetic: 1
+    12752 Cap of the Scarlet Savant (level field 0; Classic -> client): stamina 17 -> 21
+  vectors: 11 -> 11
+    mage arcane, level 23: Robes of Arugal over Sanguine Armor: exp.gain_seconds 0.491604 -> 0.459297; exp.pct_faster 1.852194 -> 1.782449; exp.seconds_per_kill 26.541702 -> 25.767741
+    mage arcane, level 25: Skull Ring into an empty ring slot: exp.gain_seconds 0.077132 -> 0.070531; exp.pct_faster 0.304825 -> 0.286865; exp.seconds_per_kill 25.303709 -> 24.586848
+    mage arcane, level 24: Rod of the Sleepwalker over Kam's Walking Stick: exp.gain_seconds 0.189579 -> 0.153699; exp.pct_faster 0.731323 -> 0.610467; exp.seconds_per_kill 25.922706 -> 25.177294
+    mage arcane, level 30: Scorching Wand over Moonbeam Wand: exp.gain_seconds -0.198754 -> -0.179445; exp.pct_faster -0.737743 -> -0.679333; exp.seconds_per_kill 26.940775 -> 26.414919
+    mage arcane, level 60: Spellweaver's Turban with hit, 4% hit worn: exp.gain_seconds 0.44076 -> 0.42866; exp.pct_faster 1.770832 -> 1.762437; exp.seconds_per_kill 24.89 -> 24.322
+    mage arcane, level 45: Venomshroud Mitts over Jumanza Grips: exp.gain_seconds -0.17663 -> -0.21343; exp.pct_faster -0.662478 -> -0.807529; exp.seconds_per_kill 26.662 -> 26.43
+    mage arcane, level 30: Azure Silk Belt (its equip effect is not counted) over Crimson Silk Belt: exp.gain_seconds -0.637574 -> -0.634548; exp.pct_faster -2.366575 -> -2.402234; exp.seconds_per_kill 26.940775 -> 26.414919
+    mage arcane, level 40: Triune Amulet over Necklace of Calisea: exp.gain_seconds 0.22362 -> 0.22144; exp.pct_faster 0.840993 -> 0.850678; exp.seconds_per_kill 26.59 -> 26.031
+    mage arcane, level 30: Magistrate's Pantaloons (a WoW: Forever item) over Necromancer Leggings: exp.gain_seconds 0.553409 -> 0.5335; exp.pct_faster 2.054168 -> 2.019693; exp.seconds_per_kill 26.940775 -> 26.414919
+    mage arcane, level 40: Staff of Brutal Cunning (a WoW: Forever weapon) over Spellforce Rod: exp.gain_seconds -0.32792 -> -0.42862; exp.pct_faster -1.233246 -> -1.646575; exp.seconds_per_kill 26.59 -> 26.031
+    mage arcane, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: exp.gain_seconds 0.2682 -> 0.24136; exp.pct_faster 1.03881 -> 0.953163; exp.seconds_per_kill 25.818 -> 25.322; name mage arcane, level 50: Frozen Heart of the Mountain (a WoW: Forever item; its use effect is not counted) into an empty slot -> mage arcane, level 50: Infernal Lasso (a WoW: Forever ite
+== paladin: 2026-12-05 -> 2026-12-11
+  client_build: 1.60.1.71139 -> 1.60.1.71309
+  forever_items_missing: 421 -> 419
+  values_made: None -> 2026-12-11 00:34
+  items: +2 -0 changed 2
+    + 210781 Phoenix Bindings
+    + 219345 Infernal Lasso
+    ~ 12756 Leggings of Arcana: classic_stats: true -> null; stats: {"armor": 166, "intellect": 20, "spell_power": 18, "spirit": 30} -> {"armor": 166, "intellect": 20, "spell_power": 27, "spirit": 26}
+    ~ 12757 Breastplate of Bloodthirst: classic_stats: true -> null; stats: {"armor": 190, "crit_rating": 28, "dodge_rating": 12, "stamina": 20, " -> {"agility": 29, "armor": 190, "hit_rating": 10, "stamina": 20, "streng
+  quests: +1 -0 changed 9
+    + 81919 Brought to Heel
+    ~ 5067 Leggings of Arcana: checked: null -> "forever"
+    ~ 5068 Breastplate of Bloodthirst: checked: null -> "forever"
+    ~ 91696 Open Season: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93127 Summit Sentries: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93269 Top of the Post: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93617 Prey and Predator: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95107 Deeproar Down: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95385 Torn Mystical Scroll: giver: null -> {"type": "unknown", "zone": "Stranglethorn Vale", "map": 1434}
+    ~ 96558 Soldier's Solace: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+  re-statted beyond cosmetic: 2
+    12756 Leggings of Arcana (level field 0; Classic -> client): spell_power 18 -> 27, spirit 30 -> 26
+    12757 Breastplate of Bloodthirst (level field 0; Classic -> client): agility 0 -> 29, crit_rating 28 -> 0, dodge_rating 12 -> 0, hit_rating 0 -> 10, strength 13 -> 17
+  vectors: 9 -> 9
+    paladin retribution, level 23: Orcish War Chain over Violet Scale Armor: exp.gain_seconds 0.193986 -> 0.199073; exp.pct_faster 0.913726 -> 0.93819; exp.seconds_per_kill 21.230215 -> 21.218826
+    paladin retribution, level 25: Thunderbrow Ring into an empty ring slot: exp.gain_seconds 0.31708 -> 0.30854; exp.pct_faster 1.461333 -> 1.426313; exp.seconds_per_kill 21.698 -> 21.632
+    paladin retribution, level 24: Black Metal Greatsword over Demolition Hammer: exp.gain_seconds 0.49719 -> 0.469; exp.pct_faster 2.316379 -> 2.18899; exp.seconds_per_kill 21.464108 -> 21.425413
+    paladin retribution, level 60: Breastplate of Bloodthirst with hit, 4% hit worn (one point below the 5% cap): exp.gain_seconds 0.40176 -> 0.3102; exp.pct_faster 1.295666 -> 1.007241; exp.seconds_per_kill 31.008 -> 30.797; name paladin retribution, level 60: Voone's Vice Grips with hit, 4% hit worn (one point below the 5% cap) -> paladin retribution, level 60: Breastplate of Bloodthirst with hit, 4% hit worn
+    paladin retribution, level 45: Sunscale Gauntlets over Valorous Gauntlets: exp.gain_seconds 0.06739 -> 0.05332; exp.pct_faster 0.235902 -> 0.189105; exp.seconds_per_kill 28.567 -> 28.196
+    paladin retribution, level 30: Glacial Stone (its chance-on-hit effect is not counted) over Mechanic's Pipehammer: exp.gain_seconds 0.014182 -> 0.033188; exp.pct_faster 0.05882 -> 0.139171; exp.seconds_per_kill 24.111 -> 23.847
+    paladin retribution, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate: exp.gain_seconds 0.29042 -> 0.26692; exp.pct_faster 1.204512 -> 1.119302; exp.seconds_per_kill 24.111 -> 23.847
+    paladin retribution, level 40: Mithril Claymore (a WoW: Forever weapon) over Servomechanic Sledgehammer: exp.gain_seconds 1.094344 -> 0.952478; exp.pct_faster 3.890586 -> 3.446512; exp.seconds_per_kill 28.128 -> 27.636
+    paladin retribution, level 50: Brewmancer Nightcap (a WoW: Forever item; its equip effect is not counted) over Ebonhold Helmet: exp.gain_seconds -0.35241 -> -0.30078; exp.pct_faster -1.214244 -> -1.047795; exp.seconds_per_kill 29.023 -> 28.706
+== priest: 2026-12-05 -> 2026-12-11
+  client_build: 1.60.1.71139 -> 1.60.1.71309
+  forever_items_missing: 200 -> 198
+  values_made: None -> 2026-12-11 00:34
+  items: +2 -0 changed 1
+    + 210781 Phoenix Bindings
+    + 219345 Infernal Lasso
+    ~ 12752 Cap of the Scarlet Savant: classic_stats: true -> null; stats: {"armor": 78, "crit_rating": 28, "intellect": 20, "stamina": 17} -> {"armor": 78, "crit_rating": 28, "intellect": 20, "stamina": 21}
+  quests: +1 -0 changed 8
+    + 81919 Brought to Heel
+    ~ 5063 Cap of the Scarlet Savant: checked: null -> "forever"
+    ~ 91696 Open Season: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93127 Summit Sentries: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93269 Top of the Post: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95107 Deeproar Down: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95318 Taste of Ash: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95385 Torn Mystical Scroll: giver: null -> {"type": "unknown", "zone": "Stranglethorn Vale", "map": 1434}
+    ~ 96558 Soldier's Solace: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+  re-statted beyond cosmetic: 1
+    12752 Cap of the Scarlet Savant (level field 0; Classic -> client): stamina 17 -> 21
+  vectors: 11 -> 11
+    priest shadow, level 23: Robes of Arugal over Sanguine Armor: exp.gain_seconds 0.817835 -> 0.819527; exp.pct_faster 2.731329 -> 2.843457; exp.seconds_per_kill 29.942757 -> 28.821503
+    priest shadow, level 25: Skull Ring into an empty ring slot: exp.gain_seconds 0.037922 -> 0.032293; exp.pct_faster 0.123855 -> 0.110175; exp.seconds_per_kill 30.618266 -> 29.310129
+    priest shadow, level 24: Rod of the Sleepwalker over Kam's Walking Stick: exp.gain_seconds 0.436557 -> 0.388063; exp.pct_faster 1.441709 -> 1.335118; exp.seconds_per_kill 30.280511 -> 29.065816
+    priest shadow, level 30: Scorching Wand over Moonbeam Wand: exp.gain_seconds 0.50636 -> 0.088259; exp.pct_faster 1.598096 -> 0.304058; exp.seconds_per_kill 31.685206 -> 29.027167
+    priest shadow, level 60: Spellweaver's Turban with hit, 4% hit worn: exp.gain_seconds 0.26495 -> 0.2525; exp.pct_faster 1.303246 -> 1.27281; exp.seconds_per_kill 20.33 -> 19.838
+    priest shadow, level 45: Venomshroud Mitts over Jumanza Grips: exp.gain_seconds -0.11316 -> -0.11186; exp.pct_faster -0.536481 -> -0.542878; exp.seconds_per_kill 21.093 -> 20.605
+    priest shadow, level 30: Azure Silk Belt (its equip effect is not counted) over Crimson Silk Belt: exp.gain_seconds -0.470487 -> -0.446455; exp.pct_faster -1.48488 -> -1.538059; exp.seconds_per_kill 31.685206 -> 29.027167
+    priest shadow, level 40: Triune Amulet over Necklace of Calisea: exp.gain_seconds 0.27222 -> 0.19126; exp.pct_faster 1.208417 -> 0.886284; exp.seconds_per_kill 22.527 -> 21.58
+    priest shadow, level 30: Magistrate's Pantaloons (a WoW: Forever item) over Necromancer Leggings: exp.gain_seconds -0.363574 -> -0.367786; exp.pct_faster -1.147456 -> -1.267042; exp.seconds_per_kill 31.685206 -> 29.027167
+    priest shadow, level 40: Staff of Brutal Cunning (a WoW: Forever weapon) over Spellforce Rod: exp.gain_seconds -0.63306 -> -0.47737; exp.pct_faster -2.810228 -> -2.212095; exp.seconds_per_kill 22.527 -> 21.58
+    priest shadow, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: exp.gain_seconds 0.19827 -> 0.1268; exp.pct_faster 0.923604 -> 0.604962; exp.seconds_per_kill 21.467 -> 20.96; name priest shadow, level 50: Frozen Heart of the Mountain (a WoW: Forever item; its use effect is not counted) into an empty slot -> priest shadow, level 50: Infernal Lasso (a WoW: Forever
+== rogue: 2026-12-05 -> 2026-12-11
+  client_build: 1.60.1.71139 -> 1.60.1.71309
+  forever_items_missing: 307 -> 305
+  values_made: None -> 2026-12-11 00:34
+  items: +2 -0 changed 2
+    + 210781 Phoenix Bindings
+    + 219345 Infernal Lasso
+    ~ 12756 Leggings of Arcana: classic_stats: true -> null; stats: {"armor": 166, "intellect": 20, "spell_power": 18, "spirit": 30} -> {"armor": 166, "intellect": 20, "spell_power": 27, "spirit": 26}
+    ~ 12757 Breastplate of Bloodthirst: classic_stats: true -> null; stats: {"armor": 190, "crit_rating": 28, "dodge_rating": 12, "stamina": 20, " -> {"agility": 29, "armor": 190, "hit_rating": 10, "stamina": 20, "streng
+  quests: +1 -0 changed 10
+    + 81919 Brought to Heel
+    ~ 5067 Leggings of Arcana: checked: null -> "forever"
+    ~ 5068 Breastplate of Bloodthirst: checked: null -> "forever"
+    ~ 91696 Open Season: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93127 Summit Sentries: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93269 Top of the Post: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93617 Prey and Predator: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95107 Deeproar Down: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95318 Taste of Ash: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95385 Torn Mystical Scroll: giver: null -> {"type": "unknown", "zone": "Stranglethorn Vale", "map": 1434}
+    ~ 96558 Soldier's Solace: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+  re-statted beyond cosmetic: 2
+    12756 Leggings of Arcana (level field 0; Classic -> client): spell_power 18 -> 27, spirit 30 -> 26
+    12757 Breastplate of Bloodthirst (level field 0; Classic -> client): agility 0 -> 29, crit_rating 28 -> 0, dodge_rating 12 -> 0, hit_rating 0 -> 10, strength 13 -> 17
+  vectors: 10 -> 10
+    rogue combat, level 23: Bristlebark Blouse over Tunic of Westfall: exp.gain_seconds -0.120849 -> -0.115805; exp.pct_faster -0.688281 -> -0.673001; exp.seconds_per_kill 17.558133 -> 17.2072
+    rogue combat, level 25: Thunderbrow Ring into an empty ring slot: exp.gain_seconds 0.25094 -> 0.23882; exp.pct_faster 1.430021 -> 1.390267; exp.seconds_per_kill 17.548 -> 17.178
+    rogue combat, level 24: Talonstrike over Beazel's Basher: exp.gain_seconds -1.335869 -> -1.254611; exp.pct_faster -7.610458 -> -7.297387; exp.seconds_per_kill 17.553067 -> 17.1926
+    rogue combat, level 26: Slatemetal Cutlass over Prison Shank in the off hand: exp.gain_seconds -0.354416 -> -0.334308; exp.pct_faster -1.996103 -> -1.939682; exp.seconds_per_kill 17.7554 -> 17.2352
+    rogue combat, level 60: Breastplate of Bloodthirst with hit, 4% hit worn: exp.gain_seconds 0.35422 -> 0.46119; exp.pct_faster 1.739186 -> 2.484057; exp.seconds_per_kill 20.367 -> 18.566; name rogue combat, level 60: Master Dragonslayer's Ring with hit, 4% hit worn -> rogue combat, level 60: Breastplate of Bloodthirst with hit, 4% hit worn
+    rogue combat, level 45: Rustler Gloves over Heraldic Gloves: exp.gain_seconds -0.20127 -> -0.17452; exp.pct_faster -0.971896 -> -0.923777; exp.seconds_per_kill 20.709 -> 18.892
+    rogue combat, level 30: Azure Silk Belt (its equip effect is not counted) over Meditative Sash: exp.gain_seconds -0.01388 -> -0.0123; exp.pct_faster -0.074684 -> -0.070431; exp.seconds_per_kill 18.585 -> 17.464
+    rogue combat, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate: exp.gain_seconds 0.1001 -> 0.08956; exp.pct_faster 0.538606 -> 0.512826; exp.seconds_per_kill 18.585 -> 17.464
+    rogue combat, level 40: Mithril Claws (a WoW: Forever weapon) over Black Water Hammer: exp.gain_seconds 0.515426 -> 0.46404; exp.pct_faster 2.520544 -> 2.460576; exp.seconds_per_kill 20.449 -> 18.859
+    rogue combat, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: exp.gain_seconds 0.09513 -> 0.0; exp.pct_faster 0.467377 -> 0.0; exp.seconds_per_kill 20.354 -> 18.597; name rogue combat, level 50: Frozen Heart of the Mountain (a WoW: Forever item; its use effect is not counted) into an empty slot -> rogue combat, level 50: Infernal Lasso (a WoW: Forever item; it
+== shaman: 2026-12-05 -> 2026-12-11
+  client_build: 1.60.1.71139 -> 1.60.1.71309
+  forever_items_missing: 417 -> 415
+  values_made: None -> 2026-12-11 00:34
+  items: +2 -0 changed 3
+    + 210781 Phoenix Bindings
+    + 219345 Infernal Lasso
+    ~ 12752 Cap of the Scarlet Savant: classic_stats: true -> null; stats: {"armor": 78, "crit_rating": 28, "intellect": 20, "stamina": 17} -> {"armor": 78, "crit_rating": 28, "intellect": 20, "stamina": 21}
+    ~ 12756 Leggings of Arcana: classic_stats: true -> null; stats: {"armor": 166, "intellect": 20, "spell_power": 18, "spirit": 30} -> {"armor": 166, "intellect": 20, "spell_power": 27, "spirit": 26}
+    ~ 12757 Breastplate of Bloodthirst: classic_stats: true -> null; stats: {"armor": 190, "crit_rating": 28, "dodge_rating": 12, "stamina": 20, " -> {"agility": 29, "armor": 190, "hit_rating": 10, "stamina": 20, "streng
+  quests: +1 -0 changed 11
+    + 81919 Brought to Heel
+    ~ 5063 Cap of the Scarlet Savant: checked: null -> "forever"
+    ~ 5067 Leggings of Arcana: checked: null -> "forever"
+    ~ 5068 Breastplate of Bloodthirst: checked: null -> "forever"
+    ~ 91696 Open Season: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93127 Summit Sentries: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93269 Top of the Post: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93617 Prey and Predator: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95107 Deeproar Down: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95318 Taste of Ash: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95385 Torn Mystical Scroll: giver: null -> {"type": "unknown", "zone": "Stranglethorn Vale", "map": 1434}
+    ~ 96558 Soldier's Solace: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+  re-statted beyond cosmetic: 3
+    12752 Cap of the Scarlet Savant (level field 0; Classic -> client): stamina 17 -> 21
+    12756 Leggings of Arcana (level field 0; Classic -> client): spell_power 18 -> 27, spirit 30 -> 26
+    12757 Breastplate of Bloodthirst (level field 0; Classic -> client): agility 0 -> 29, crit_rating 28 -> 0, dodge_rating 12 -> 0, hit_rating 0 -> 10, strength 13 -> 17
+  vectors: 9 -> 9
+    shaman enhancement, level 23: Bristlebark Blouse over Tunic of Westfall: exp.gain_seconds -0.032624 -> -0.03666; exp.pct_faster -0.151053 -> -0.169612; exp.seconds_per_kill 21.597597 -> 21.613696
+    shaman enhancement, level 25: Thunderbrow Ring into an empty ring slot: exp.gain_seconds 0.23145 -> 0.23188; exp.pct_faster 1.069547 -> 1.07786; exp.seconds_per_kill 21.64 -> 21.513
+    shaman enhancement, level 24: Kam's Walking Stick over Demolition Hammer: exp.gain_seconds 0.732569 -> 0.745949; exp.pct_faster 3.388574 -> 3.459338; exp.seconds_per_kill 21.618798 -> 21.563348
+    shaman enhancement, level 60: Breastplate of Bloodthirst with hit, 4% hit worn: exp.gain_seconds 0.11607 -> 0.10259; exp.pct_faster 0.427703 -> 0.392614; exp.seconds_per_kill 27.138 -> 26.13; name shaman enhancement, level 60: Voone's Vice Grips with hit, 4% hit worn -> shaman enhancement, level 60: Breastplate of Bloodthirst with hit, 4% hit worn
+    shaman enhancement, level 45: Protector Gauntlets over Tough Scorpid Gloves: exp.gain_seconds -0.00028 -> -0.02161; exp.pct_faster -0.001314 -> -0.10026; exp.seconds_per_kill 21.315 -> 21.554
+    shaman enhancement, level 30: Azure Silk Belt (its equip effect is not counted) over Meditative Sash: exp.gain_seconds -0.089543 -> -0.09337; exp.pct_faster -0.411046 -> -0.4217; exp.seconds_per_kill 21.784299 -> 22.141447
+    shaman enhancement, level 30: Dreamer's Chestguard (a WoW: Forever item) over Ribbed Breastplate: exp.gain_seconds 0.191642 -> 0.204383; exp.pct_faster 0.879725 -> 0.923079; exp.seconds_per_kill 21.784299 -> 22.141447
+    shaman enhancement, level 40: Dark Hearted Hammer (a WoW: Forever weapon) over Bonebiter: exp.gain_seconds -0.990761 -> -0.69126; exp.pct_faster -3.888387 -> -3.224311; exp.seconds_per_kill 25.48 -> 21.439
+    shaman enhancement, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: exp.gain_seconds 0.14013 -> 0.07624; exp.pct_faster 0.628188 -> 0.295298; exp.seconds_per_kill 22.307 -> 25.818; name shaman enhancement, level 50: Frozen Heart of the Mountain (a WoW: Forever item; its use effect is not counted) into an empty slot -> shaman enhancement, level 50: Infernal Lasso (a 
+== warlock: 2026-12-05 -> 2026-12-11
+  client_build: 1.60.1.71139 -> 1.60.1.71309
+  forever_items_missing: 194 -> 192
+  values_made: None -> 2026-12-11 00:34
+  items: +2 -0 changed 1
+    + 210781 Phoenix Bindings
+    + 219345 Infernal Lasso
+    ~ 12752 Cap of the Scarlet Savant: classic_stats: true -> null; stats: {"armor": 78, "crit_rating": 28, "intellect": 20, "stamina": 17} -> {"armor": 78, "crit_rating": 28, "intellect": 20, "stamina": 21}
+  quests: +1 -0 changed 8
+    + 81919 Brought to Heel
+    ~ 5063 Cap of the Scarlet Savant: checked: null -> "forever"
+    ~ 91696 Open Season: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93127 Summit Sentries: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93269 Top of the Post: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95107 Deeproar Down: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95318 Taste of Ash: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95385 Torn Mystical Scroll: giver: null -> {"type": "unknown", "zone": "Stranglethorn Vale", "map": 1434}
+    ~ 96558 Soldier's Solace: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+  re-statted beyond cosmetic: 1
+    12752 Cap of the Scarlet Savant (level field 0; Classic -> client): stamina 17 -> 21
+  vectors: 11 -> 11
+    warlock affliction, level 23: Robes of Arugal over Sanguine Armor: exp.gain_seconds 0.365552 -> 0.407974; exp.pct_faster 1.420188 -> 1.526214; exp.seconds_per_kill 25.739698 -> 26.731133
+    warlock affliction, level 25: Skull Ring into an empty ring slot: exp.gain_seconds 0.01985 -> 0.024107; exp.pct_faster 0.075163 -> 0.087858; exp.seconds_per_kill 26.40914 -> 27.43836
+    warlock affliction, level 24: Rod of the Sleepwalker over Kam's Walking Stick: exp.gain_seconds 0.010233 -> 0.007881; exp.pct_faster 0.039247 -> 0.029097; exp.seconds_per_kill 26.074419 -> 27.084747
+    warlock affliction, level 30: Scorching Wand over Moonbeam Wand: exp.gain_seconds 0.938854 -> 1.038309; exp.pct_faster 3.067485 -> 3.261736; exp.seconds_per_kill 30.606647 -> 31.833011
+    warlock affliction, level 60: Spellweaver's Turban with hit, 4% hit worn: exp.gain_seconds 0.63111 -> 0.56019; exp.pct_faster 2.063125 -> 1.967443; exp.seconds_per_kill 30.59 -> 28.473
+    warlock affliction, level 45: Venomshroud Mitts over Jumanza Grips: exp.gain_seconds -0.30282 -> -0.33447; exp.pct_faster -0.897723 -> -1.032634; exp.seconds_per_kill 33.732 -> 32.39
+    warlock affliction, level 30: Azure Silk Belt (its equip effect is not counted) over Crimson Silk Belt: exp.gain_seconds -0.470831 -> -0.525838; exp.pct_faster -1.538331 -> -1.651863; exp.seconds_per_kill 30.606647 -> 31.833011
+    warlock affliction, level 40: Triune Amulet over Necklace of Calisea: exp.gain_seconds 0.51726 -> 0.49276; exp.pct_faster 1.530174 -> 1.469916; exp.seconds_per_kill 33.804 -> 33.523
+    warlock affliction, level 30: Magistrate's Pantaloons (a WoW: Forever item) over Necromancer Leggings: exp.gain_seconds -0.024494 -> -0.024544; exp.pct_faster -0.080028 -> -0.077101; exp.seconds_per_kill 30.606647 -> 31.833011
+    warlock affliction, level 40: Staff of Brutal Cunning (a WoW: Forever weapon) over Spellforce Rod: exp.gain_seconds -0.86715 -> -0.92246; exp.pct_faster -2.565229 -> -2.751723; exp.seconds_per_kill 33.804 -> 33.523
+    warlock affliction, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: exp.gain_seconds 0.198 -> 0.20688; exp.pct_faster 0.625237 -> 0.69029; exp.seconds_per_kill 31.668 -> 29.97; name warlock affliction, level 50: Frozen Heart of the Mountain (a WoW: Forever item; its use effect is not counted) into an empty slot -> warlock affliction, level 50: Infernal Lasso (a WoW:
+== warrior: 2026-12-05 -> 2026-12-11
+  client_build: 1.60.1.71139 -> 1.60.1.71309
+  forever_items_missing: 452 -> 450
+  values_made: None -> 2026-12-11 00:34
+  items: +2 -0 changed 2
+    + 210781 Phoenix Bindings
+    + 219345 Infernal Lasso
+    ~ 12756 Leggings of Arcana: classic_stats: true -> null; stats: {"armor": 166, "intellect": 20, "spell_power": 18, "spirit": 30} -> {"armor": 166, "intellect": 20, "spell_power": 27, "spirit": 26}
+    ~ 12757 Breastplate of Bloodthirst: classic_stats: true -> null; stats: {"armor": 190, "crit_rating": 28, "dodge_rating": 12, "stamina": 20, " -> {"agility": 29, "armor": 190, "hit_rating": 10, "stamina": 20, "streng
+  quests: +1 -0 changed 10
+    + 81919 Brought to Heel
+    ~ 5067 Leggings of Arcana: checked: null -> "forever"
+    ~ 5068 Breastplate of Bloodthirst: checked: null -> "forever"
+    ~ 91696 Open Season: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93127 Summit Sentries: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93269 Top of the Post: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 93617 Prey and Predator: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95107 Deeproar Down: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95318 Taste of Ash: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+    ~ 95385 Torn Mystical Scroll: giver: null -> {"type": "unknown", "zone": "Stranglethorn Vale", "map": 1434}
+    ~ 96558 Soldier's Solace: giver: null -> {"type": "unknown", "zone": "Mount Hyjal"}
+  re-statted beyond cosmetic: 2
+    12756 Leggings of Arcana (level field 0; Classic -> client): spell_power 18 -> 27, spirit 30 -> 26
+    12757 Breastplate of Bloodthirst (level field 0; Classic -> client): agility 0 -> 29, crit_rating 28 -> 0, dodge_rating 12 -> 0, hit_rating 0 -> 10, strength 13 -> 17
+  vectors: 9 -> 9
+    warrior arms, level 23: Hulking Chestguard over Orcish War Chain: exp.gain_seconds -0.03621 -> -0.036038; exp.pct_faster -0.170603 -> -0.16953; exp.seconds_per_kill 21.224817 -> 21.257452
+    warrior arms, level 25: Thunderbrow Ring into an empty ring slot: exp.gain_seconds 0.291 -> 0.29671; exp.pct_faster 1.398097 -> 1.423684; exp.seconds_per_kill 20.814 -> 20.841
+    warrior arms, level 24: Black Metal Greatsword over Kam's Walking Stick: exp.gain_seconds 0.542613 -> 0.540243; exp.pct_faster 2.581487 -> 2.566569; exp.seconds_per_kill 21.019409 -> 21.049226
+    warrior arms, level 60: Breastplate of Bloodthirst with hit, 4% hit worn: exp.gain_seconds 0.36929 -> 0.15082; exp.pct_faster 1.447061 -> 0.593639; exp.seconds_per_kill 25.52 -> 25.406; name warrior arms, level 60: Voone's Vice Grips with hit, 4% hit worn -> warrior arms, level 60: Breastplate of Bloodthirst with hit, 4% hit worn
+    warrior arms, level 45: Sunscale Gauntlets over Valorous Gauntlets: exp.gain_seconds 0.03299 -> 0.03851; exp.pct_faster 0.138468 -> 0.162861; exp.seconds_per_kill 23.825 -> 23.646
+    warrior arms, level 30: Azure Silk Belt (its equip effect is not counted) over Meditative Sash: exp.gain_seconds -0.01531 -> -0.01883; exp.pct_faster -0.066768 -> -0.081519; exp.seconds_per_kill 22.93 -> 23.099
+    warrior arms, level 30: Refractory Scaleguards (a WoW: Forever item) over Mercenary Leggings: exp.gain_seconds 0.10258 -> 0.10918; exp.pct_faster 0.447362 -> 0.472661; exp.seconds_per_kill 22.93 -> 23.099
+    warrior arms, level 40: Mithril Claymore (a WoW: Forever weapon) over Bonebiter: exp.gain_seconds -0.915328 -> -0.888746; exp.pct_faster -3.933511 -> -3.845388; exp.seconds_per_kill 23.27 -> 23.112
+    warrior arms, level 50: Infernal Lasso (a WoW: Forever item; its use effect is not counted) into an empty slot: exp.gain_seconds 0.19575 -> 0.0; exp.pct_faster 0.815965 -> 0.0; exp.seconds_per_kill 23.99 -> 23.819; name warrior arms, level 50: Frozen Heart of the Mountain (a WoW: Forever item; its use effect is not counted) into an empty slot -> warrior arms, level 50: Infernal Lasso (a WoW: Forever item; its
