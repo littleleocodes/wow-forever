@@ -107,7 +107,7 @@ LEAD = {"dungeon_drop_easy": ("drop", "world_boss"), "dungeon_drop": ("drop", "w
         "auction": ("auction",)}
 REPORT = {"done_in_gap": {}, "no_source": collections.defaultdict(set), "row_vs_values": [], "container": set(), "second_dropped": [],
           "not_in_db": collections.defaultdict(set), "auction_listed": set(),
-          "raid_craft": set()}
+          "raid_craft": set(), "ewn_copied": collections.Counter(), "ench_lost": [], "renamed": {}}
 
 
 def place_key(zone_name):
@@ -149,6 +149,23 @@ def _raid_mats_words():
 
 
 RAID_MATS_WORDS = _raid_mats_words()
+_QRACES = {int(r["quest"]): int(r["required_races"] or 0) for r in _csv("quests.csv") if r.get("required_races", "").isdigit()}
+_QCLASS = {int(r["quest"]): int(r["required_classes"] or 0) for r in _csv("quests.csv") if r.get("required_classes", "").isdigit()}
+for _r in _csv("quests.csv"):
+    for _x in (_r.get("rewards", "") + ";" + _r.get("choices", "")).split(";"):
+        if _x.isdigit():
+            _QCLASS.setdefault(-int(_x), _QCLASS.get(int(_r["quest"]), 0))   # -item id: the class its rewarding quest asks for
+CLASS_BITS = {1: "warrior", 2: "paladin", 4: "hunter", 8: "rogue", 16: "priest", 64: "shaman", 128: "mage", 256: "warlock", 1024: "druid"}
+
+
+def open_to_all(qid, dbi):
+    """A quest Wowhead marks one side's that both sides can do (the Delegator's read of 4d0a11c0, Royal Seal of Eldre'Thalas): the
+    pinned database gives the quest no faction and Classic's race mask is every race (255; a class quest such as Frost Shock and You,
+    a Horde-only quest in Classic because only the Horde had shamans; Forever has Dwarf shamans)."""
+    dq = next((x["quest"] for x in dbi.get("sources") or [] if "quest" in x and x["quest"].get("id") == qid), None)
+    return bool(dq) and not dq.get("faction") and _QRACES.get(qid) == 255
+
+
 _MARKET = None
 
 
@@ -266,7 +283,7 @@ def sources(iid, row):
             z = done_in(f)
             s = {"kind": "quest", "key": (place_key(z) if z else None) or "quest", "group": z or "Quests", "text": f"quest: {f['name']}",
                  "quest_id": f.get("quest"), "quest_name": f.get("name"), "done_in": z}
-            if side_of(f.get("side")):
+            if side_of(f.get("side")) and not open_to_all(f.get("quest"), dbi):
                 s["side"] = side_of(f["side"])
             out.append(s)
         elif k == "vendor":
@@ -439,6 +456,11 @@ def item_rec(iid, row=None, where=None):
     if not isinstance(r["quality"], int):
         REPORT.setdefault("no_quality", set()).add(iid)
         r["quality"] = None
+    sides = {s.get("side") for s in r["sources"]}
+    if r["sources"] and None not in sides and len(sides) == 1 and "side" not in needs:
+        # (the Delegator's read of 4d0a11c0) every source is one side's: the item is that side's only ("Alliance only")
+        needs["side"] = sides.pop()
+        needs["side_text"] = f"{needs['side'].capitalize()} only"
     if needs:
         r["needs"] = needs
     h = row.get("hard") or {}
@@ -590,8 +612,51 @@ def lists_for(cls, name):
                 blk["nopvp_status"] = "not_made"
         else:
             blk["nopvp_status"] = "not_made"
+        # (the Delegator's read of 4d0a11c0) a faction or no-PvP slot with no enchant shown: the base slot's rule ("no enchant needed",
+        # the zero-value ties); the values file's side and no-PvP pairs carry no tie list of their own
+        recs = [(f"{where}|{sd}", r, base.get(sl)) for sd, b in (blk.get("sides") or {}).items() for sl, r in b.items()] + \
+               [(f"{where}|nopvp", r, base.get(sl)) for sl, r in (blk.get("nopvp") or {}).items()] + \
+               [(f"{where}|nopvp_slots", r, base.get(sl)) for sl, r in (blk.get("nopvp_slots") or {}).items()]
+        for w, r, b in recs:
+            r.setdefault("enchants", [])
+            r.setdefault("enchant_names", [])
+            if r["enchants"] or not b:
+                continue
+            if "enchants_worth_nothing" in b:
+                r["enchants_worth_nothing"] = list(b["enchants_worth_nothing"])
+                REPORT["ewn_copied"][w.split("|")[-1] if w.split("|")[-1] in ("nopvp", "nopvp_slots") else "side"] += 1
+            elif b.get("enchants"):
+                REPORT["ench_lost"].append(f"{w}: the base slot shows {b['enchant_names']}, this record none")
         out[key] = blk
     return out
+
+
+def disambiguate():
+    """(the Delegator's read of 4d0a11c0) two item ids with one name (the level-48 and level-58 Highlander's Cloth Girdle) get a short
+    suffix from the database: the required level when it separates them, else the class the rewarding quest asks for, else the side."""
+    by = collections.defaultdict(list)
+    for i, r in ITEMS.items():
+        by[r["name"]].append(i)
+    for name, ids in by.items():
+        if len(ids) < 2 or not name:
+            continue
+        tags = None
+        lv = {i: (DB.get(i) or {}).get("reqLvl") for i in ids}
+        if all(lv.values()) and len(set(lv.values())) == len(ids):
+            tags = {i: f"level {lv[i]}" for i in ids}
+        if tags is None:
+            cl = {i: CLASS_BITS.get(_QCLASS.get(-i, 0)) for i in ids}
+            if all(cl.values()) and len(set(cl.values())) == len(ids):
+                tags = cl
+        if tags is None:
+            sd = {i: (ITEMS[i].get("needs") or {}).get("side") for i in ids}
+            if all(sd.values()) and len(set(sd.values())) == len(ids):
+                tags = {i: v.capitalize() for i, v in sd.items()}
+        if tags is None:
+            tags = {i: f"item {i}" for i in ids}
+        for i in ids:
+            ITEMS[i]["name"] = f"{name} ({tags[i]})"
+            REPORT["renamed"][i] = ITEMS[i]["name"]
 
 
 def resolve(lst, side, nopvp):
@@ -627,6 +692,7 @@ def main():
                     for nopvp in (False, True):
                         vec.append({"class": cls, "spec": name, "list": key, "faction": side, "nopvp": nopvp,
                                     "status": lst.get("nopvp_status"), "expect": resolve(lst, side, nopvp)})
+    disambiguate()
     commit = git("rev-parse", "--short=8", "HEAD").strip()
     out = {"version": 2, "sample": False, "made": __import__("datetime").date.today().isoformat(), "commit": commit,
            "pin": LINKS.get("commit"), "values_made": VALUES.get("made"),
@@ -663,6 +729,17 @@ def main():
     print("no source:"); [print(" ", i, ITEMS[i]["name"], sorted(w)) for i, w in sorted(REPORT["no_source"].items())]
     print("container sources:", sorted(REPORT["container"]))
     print("raid-material crafts reworded:", len(REPORT["raid_craft"]), "|", RAID_MATS_WORDS, "|", sorted(ITEMS[i]["name"] for i in REPORT["raid_craft"]))
+    print("enchants_worth_nothing copied from the base slot:", dict(REPORT["ewn_copied"]), "| faction/no-PvP records with no enchant where the base shows one:", len(REPORT["ench_lost"]))
+    [print(" ", x) for x in REPORT["ench_lost"][:20]]
+    print("names made distinct:", len(REPORT["renamed"]), sorted(REPORT["renamed"].values()))
+    one = [(i, r["name"], r["needs"]["side"]) for i, r in ITEMS.items() if (r.get("needs") or {}).get("side_text")]
+    print("items marked one side's only:", len(one))
+    print("rows resolving to the other side's item (list findings):")
+    for v in vec:
+        for sl, i in v["expect"].items():
+            sd = (ITEMS[i].get("needs") or {}).get("side")
+            if sd and sd != v["faction"]:
+                print(f"  {v['class']}|{v['spec']}|{v['list']}|{sl}|{v['faction']}|nopvp={v['nopvp']}: {ITEMS[i]['name']} ({sd} only)")
     print("unsourced items given the auction house (listed on the realm):", sorted(REPORT["auction_listed"]))
     vend = [s for r in ITEMS.values() for s in r["sources"] if s["kind"] == "vendor"]
     print("vendor sources:", len(vend), "| with a copper part in the words:", sum(1 for s in vend for p in (s.get("cost") or {}).get("parts") or [s.get("cost") or {}] if p.get("kind") == "copper"),

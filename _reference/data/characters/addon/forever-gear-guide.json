@@ -2,10 +2,10 @@
  "version": 2,
  "sample": false,
  "made": "2026-12-10",
- "commit": "ed717232",
+ "commit": "4d0a11c0",
  "pin": "14ebe87351",
  "values_made": "2026-12-10 15:40",
- "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at ed717232: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
+ "note": "GearCheck's list guide, layout version 2 (agreed with the Addons session 2026-12-04; the sample's field names). Made from committed records at 4d0a11c0: the lists of forever-gear-values.json (Values.lua's), the pages' rows (gear-links.json), item-sources.json's facts and the pinned simulator's item database; nothing re-measured. Sources lead with the one to go for (page_text: the page's words). An item no record places has sources []. Keys: instance:/zone:<the database's zone id>, vendor:<npc id>, craft:<profession>, faction:<id>, chain:<name>, container:<item id>, auction. Vendor cost: the first price part, all parts under 'parts' (currency, item or copper).",
  "items": {
   "647": {
    "name": "Destiny",
@@ -685,7 +685,11 @@
      "side": "alliance",
      "page_text": "quest: The Morrow Stone, Feralas (Alliance)"
     }
-   ]
+   ],
+   "needs": {
+    "side": "alliance",
+    "side_text": "Alliance only"
+   }
   },
   "10829": {
    "name": "Dragon's Eye",
@@ -1219,7 +1223,11 @@
      "side": "alliance",
      "page_text": "quest: The Princess's Surprise, Blackrock Depths (Alliance)"
     }
-   ]
+   ],
+   "needs": {
+    "side": "alliance",
+    "side_text": "Alliance only"
+   }
   },
   "12544": {
    "name": "Thrall's Resolve",
@@ -1271,7 +1279,11 @@
      "side": "alliance",
      "page_text": "quest: The Princess's Surprise, Blackrock Depths (Alliance)"
     }
-   ]
+   ],
+   "needs": {
+    "side": "alliance",
+    "side_text": "Alliance only"
+   }
   },
   "12553": {
    "name": "Swiftwalker Boots",
@@ -4942,7 +4954,7 @@
    ]
   },
   "18466": {
-   "name": "Royal Seal of Eldre'Thalas",
+   "name": "Royal Seal of Eldre'Thalas (warrior)",
    "quality": 3,
    "pvp": false,
    "sources": [
@@ -4967,7 +4979,7 @@
    ]
   },
   "18467": {
-   "name": "Royal Seal of Eldre'Thalas",
+   "name": "Royal Seal of Eldre'Thalas (warlock)",
    "quality": 3,
    "pvp": false,
    "sources": [
@@ -4984,7 +4996,7 @@
    ]
   },
   "18468": {
-   "name": "Royal Seal of Eldre'Thalas",
+   "name": "Royal Seal of Eldre'Thalas (mage)",
    "quality": 3,
    "pvp": false,
    "sources": [
@@ -5001,7 +5013,7 @@
    ]
   },
   "18469": {
-   "name": "Royal Seal of Eldre'Thalas",
+   "name": "Royal Seal of Eldre'Thalas (priest)",
    "quality": 3,
    "pvp": false,
    "sources": [
@@ -5018,7 +5030,7 @@
    ]
   },
   "18471": {
-   "name": "Royal Seal of Eldre'Thalas",
+   "name": "Royal Seal of Eldre'Thalas (shaman)",
    "quality": 3,
    "pvp": false,
    "sources": [
@@ -5030,8 +5042,7 @@
      "quest_id": 7505,
      "quest_name": "Frost Shock and You",
      "done_in": "Dire Maul",
-     "side": "horde",
-     "page_text": "quest: Frost Shock and You, Dire Maul (Horde)"
+     "page_text": "quest: Frost Shock and You, Dire Maul"
     }
    ]
   },
@@ -5876,7 +5887,11 @@
      "side": "horde",
      "page_text": "quest: The Darkreaver Menace (Horde)"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "19024": {
    "name": "Arena Grand Master",
@@ -6001,7 +6016,11 @@
      "zone": "Alterac Mountains",
      "side": "horde"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "19090": {
    "name": "Frostwolf Cloth Belt",
@@ -6101,7 +6120,11 @@
      "zone": "Alterac Mountains",
      "side": "horde"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "19103": {
    "name": "Frostbite",
@@ -6279,7 +6302,11 @@
      "side": "horde",
      "page_text": "quest: Wanted: Vile Priestess Hexx and Her Minions, The Hinterlands (Horde)"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "19289": {
    "name": "Darkmoon Card: Maelstrom",
@@ -6744,7 +6771,7 @@
    ]
   },
   "19510": {
-   "name": "Legionnaire's Band",
+   "name": "Legionnaire's Band (level 58)",
    "quality": 3,
    "pvp": true,
    "sources": [
@@ -6766,7 +6793,7 @@
    ]
   },
   "19511": {
-   "name": "Legionnaire's Band",
+   "name": "Legionnaire's Band (level 48)",
    "quality": 3,
    "pvp": true,
    "sources": [
@@ -6781,7 +6808,11 @@
      "side": "horde",
      "page_text": "sold by Kelm Hargunth"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "19514": {
    "name": "Protector's Band",
@@ -6821,7 +6852,11 @@
      "side": "horde",
      "page_text": "sold by Kelm Hargunth"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "19578": {
    "name": "Berserker Bracers",
@@ -6896,7 +6931,7 @@
    ]
   },
   "19587": {
-   "name": "Forest Stalker's Bracers",
+   "name": "Forest Stalker's Bracers (level 60)",
    "quality": 4,
    "pvp": true,
    "sources": [
@@ -6932,7 +6967,7 @@
    ]
   },
   "19589": {
-   "name": "Forest Stalker's Bracers",
+   "name": "Forest Stalker's Bracers (level 50)",
    "quality": 4,
    "pvp": false,
    "sources": [
@@ -6960,7 +6995,7 @@
    ]
   },
   "19595": {
-   "name": "Dryad's Wrist Bindings",
+   "name": "Dryad's Wrist Bindings (level 60)",
    "quality": 4,
    "pvp": true,
    "sources": [
@@ -6996,7 +7031,7 @@
    ]
   },
   "19596": {
-   "name": "Dryad's Wrist Bindings",
+   "name": "Dryad's Wrist Bindings (level 50)",
    "quality": 4,
    "pvp": false,
    "sources": [
@@ -7178,7 +7213,7 @@
    }
   },
   "20045": {
-   "name": "Highlander's Leather Girdle",
+   "name": "Highlander's Leather Girdle (level 58)",
    "quality": 3,
    "pvp": true,
    "sources": [
@@ -7258,7 +7293,7 @@
    }
   },
   "20047": {
-   "name": "Highlander's Cloth Girdle",
+   "name": "Highlander's Cloth Girdle (level 58)",
    "quality": 3,
    "pvp": true,
    "sources": [
@@ -7536,7 +7571,7 @@
    }
   },
   "20069": {
-   "name": "Ironbark Staff",
+   "name": "Ironbark Staff (Alliance)",
    "quality": 4,
    "pvp": true,
    "sources": [
@@ -7669,7 +7704,7 @@
    ]
   },
   "20097": {
-   "name": "Highlander's Cloth Girdle",
+   "name": "Highlander's Cloth Girdle (level 48)",
    "quality": 3,
    "pvp": true,
    "sources": [
@@ -7705,7 +7740,7 @@
    }
   },
   "20115": {
-   "name": "Highlander's Leather Girdle",
+   "name": "Highlander's Leather Girdle (level 48)",
    "quality": 3,
    "pvp": true,
    "sources": [
@@ -7842,7 +7877,7 @@
    }
   },
   "20163": {
-   "name": "Defiler's Cloth Girdle",
+   "name": "Defiler's Cloth Girdle (level 58)",
    "quality": 3,
    "pvp": true,
    "sources": [
@@ -7882,7 +7917,7 @@
    }
   },
   "20165": {
-   "name": "Defiler's Cloth Girdle",
+   "name": "Defiler's Cloth Girdle (level 48)",
    "quality": 3,
    "pvp": true,
    "sources": [
@@ -7993,7 +8028,7 @@
    }
   },
   "20190": {
-   "name": "Defiler's Leather Girdle",
+   "name": "Defiler's Leather Girdle (level 58)",
    "quality": 3,
    "pvp": true,
    "sources": [
@@ -8033,7 +8068,7 @@
    }
   },
   "20193": {
-   "name": "Defiler's Leather Girdle",
+   "name": "Defiler's Leather Girdle (level 48)",
    "quality": 3,
    "pvp": true,
    "sources": [
@@ -8181,7 +8216,7 @@
    }
   },
   "20220": {
-   "name": "Ironbark Staff",
+   "name": "Ironbark Staff (Horde)",
    "quality": 4,
    "pvp": true,
    "sources": [
@@ -8235,7 +8270,11 @@
      "side": "alliance",
      "page_text": "quest: Forging the Mightstone (Alliance)"
     }
-   ]
+   ],
+   "needs": {
+    "side": "alliance",
+    "side_text": "Alliance only"
+   }
   },
   "20521": {
    "name": "Fury Visor",
@@ -8446,7 +8485,7 @@
    ]
   },
   "21565": {
-   "name": "Rune of Perfection",
+   "name": "Rune of Perfection (level 40)",
    "quality": 3,
    "pvp": true,
    "sources": [
@@ -8482,7 +8521,7 @@
    ]
   },
   "21566": {
-   "name": "Rune of Perfection",
+   "name": "Rune of Perfection (level 20)",
    "quality": 3,
    "pvp": false,
    "sources": [
@@ -9254,7 +9293,11 @@
      "side": "horde",
      "page_text": "sold by Kelm Hargunth"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "22673": {
    "name": "Outrider's Chain Leggings",
@@ -16081,7 +16124,11 @@
      "side": "horde",
      "page_text": "quest: Vek'zol, Blasted Lands (Horde)"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "260205": {
    "name": "Highborne Research Tablet",
@@ -16099,7 +16146,11 @@
      "side": "alliance",
      "page_text": "quest: Your Final Reward, Azshara (Alliance)"
     }
-   ]
+   ],
+   "needs": {
+    "side": "alliance",
+    "side_text": "Alliance only"
+   }
   },
   "260212": {
    "name": "Bad Hat",
@@ -16252,7 +16303,11 @@
      "side": "horde",
      "page_text": "quest: Operation: Death to Angerforge, Blackrock Depths (Horde)"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "270225": {
    "name": "Jewel of the Guard Captain",
@@ -16270,7 +16325,11 @@
      "side": "horde",
      "page_text": "quest: Job Opening: Guard Captain of Revantusk Village, The Hinterlands (Horde)"
     }
-   ]
+   ],
+   "needs": {
+    "side": "horde",
+    "side_text": "Horde only"
+   }
   },
   "271940": {
    "name": "Theramore Gauntlets",
@@ -16313,7 +16372,7 @@
    }
   },
   "271948": {
-   "name": "Theramore Gloves",
+   "name": "Theramore Gloves (level 60)",
    "quality": 4,
    "pvp": true,
    "sources": [
@@ -16353,7 +16412,7 @@
    }
   },
   "271949": {
-   "name": "Theramore Gloves",
+   "name": "Theramore Gloves (level 50)",
    "quality": 4,
    "pvp": false,
    "sources": [
@@ -16499,7 +16558,7 @@
    }
   },
   "272099": {
-   "name": "Raider Gloves",
+   "name": "Raider Gloves (level 60)",
    "quality": 4,
    "pvp": true,
    "sources": [
@@ -16539,7 +16598,7 @@
    }
   },
   "272100": {
-   "name": "Raider Gloves",
+   "name": "Raider Gloves (level 50)",
    "quality": 4,
    "pvp": false,
    "sources": [
@@ -23335,7 +23394,15 @@
           272106
          ],
          "gap_pct": 0.0
-        }
+        },
+        "enchants_worth_nothing": [
+         2483,
+         2484,
+         2485,
+         2486,
+         2487,
+         2488
+        ]
        },
        "legs": {
         "items": [
@@ -23369,7 +23436,15 @@
          18742
         ],
         "gap_pct": 1.01
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "legs": {
        "items": [
@@ -23712,7 +23787,15 @@
           272106
          ],
          "gap_pct": 0.0
-        }
+        },
+        "enchants_worth_nothing": [
+         2483,
+         2484,
+         2485,
+         2486,
+         2487,
+         2488
+        ]
        },
        "legs": {
         "items": [
@@ -23746,7 +23829,15 @@
          18742
         ],
         "gap_pct": 0.99
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "back": {
        "items": [
@@ -24430,7 +24521,15 @@
           272106
          ],
          "gap_pct": 0.0
-        }
+        },
+        "enchants_worth_nothing": [
+         2483,
+         2484,
+         2485,
+         2486,
+         2487,
+         2488
+        ]
        },
        "legs": {
         "items": [
@@ -24470,7 +24569,15 @@
          18686
         ],
         "gap_pct": 0.99
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "legs": {
        "items": [
@@ -24826,7 +24933,15 @@
           272106
          ],
          "gap_pct": 0.0
-        }
+        },
+        "enchants_worth_nothing": [
+         2483,
+         2484,
+         2485,
+         2486,
+         2487,
+         2488
+        ]
        },
        "legs": {
         "items": [
@@ -24860,7 +24975,15 @@
          18742
         ],
         "gap_pct": 1.03
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "legs": {
        "items": [
@@ -25593,7 +25716,15 @@
           272106
          ],
          "gap_pct": 0.0
-        }
+        },
+        "enchants_worth_nothing": [
+         2483,
+         2484,
+         2485,
+         2486,
+         2487,
+         2488
+        ]
        },
        "trinket2": {
         "items": [
@@ -25623,7 +25754,15 @@
          14503
         ],
         "gap_pct": 0.78
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "wrist": {
        "items": [
@@ -26126,7 +26265,15 @@
           272106
          ],
          "gap_pct": 0.0
-        }
+        },
+        "enchants_worth_nothing": [
+         2483,
+         2484,
+         2485,
+         2486,
+         2487,
+         2488
+        ]
        },
        "trinket2": {
         "items": [
@@ -26156,7 +26303,15 @@
          14503
         ],
         "gap_pct": 0.78
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "wrist": {
        "items": [
@@ -26874,7 +27029,15 @@
           272106
          ],
          "gap_pct": 0.0
-        }
+        },
+        "enchants_worth_nothing": [
+         2483,
+         2484,
+         2485,
+         2486,
+         2487,
+         2488
+        ]
        },
        "hands": {
         "items": [
@@ -26925,7 +27088,15 @@
          18742
         ],
         "gap_pct": 1.21
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "wrist": {
        "items": [
@@ -27336,7 +27507,15 @@
           272106
          ],
          "gap_pct": 0.0
-        }
+        },
+        "enchants_worth_nothing": [
+         2483,
+         2484,
+         2485,
+         2486,
+         2487,
+         2488
+        ]
        }
       }
      },
@@ -27353,7 +27532,15 @@
          18742
         ],
         "gap_pct": 1.13
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "wrist": {
        "items": [
@@ -28076,7 +28263,15 @@
           272106
          ],
          "gap_pct": 0.0
-        }
+        },
+        "enchants_worth_nothing": [
+         2483,
+         2484,
+         2485,
+         2486,
+         2487,
+         2488
+        ]
        },
        "hands": {
         "items": [
@@ -28123,7 +28318,15 @@
          16708
         ],
         "gap_pct": 0.95
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "wrist": {
        "items": [
@@ -28555,7 +28758,15 @@
           272106
          ],
          "gap_pct": 0.0
-        }
+        },
+        "enchants_worth_nothing": [
+         2483,
+         2484,
+         2485,
+         2486,
+         2487,
+         2488
+        ]
        },
        "hands": {
         "items": [
@@ -28620,7 +28831,15 @@
          13116
         ],
         "gap_pct": 1.0
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "wrist": {
        "items": [
@@ -30075,7 +30294,17 @@
           18350
          ],
          "gap_pct": 0.08
-        }
+        },
+        "enchants_worth_nothing": [
+         247,
+         744,
+         783,
+         848,
+         884,
+         1889,
+         2463,
+         7667
+        ]
        },
        "legs": {
         "items": [
@@ -30105,7 +30334,15 @@
           13369
          ],
          "gap_pct": 0.05
-        }
+        },
+        "enchants_worth_nothing": [
+         247,
+         8204,
+         8481,
+         8484,
+         8487,
+         8737
+        ]
        },
        "finger2": {
         "items": [
@@ -30146,7 +30383,17 @@
           18350
          ],
          "gap_pct": 0.08
-        }
+        },
+        "enchants_worth_nothing": [
+         247,
+         744,
+         783,
+         848,
+         884,
+         1889,
+         2463,
+         7667
+        ]
        },
        "waist": {
         "items": [
@@ -30189,7 +30436,15 @@
           13369
          ],
          "gap_pct": 0.05
-        }
+        },
+        "enchants_worth_nothing": [
+         247,
+         8204,
+         8481,
+         8484,
+         8487,
+         8737
+        ]
        },
        "finger1": {
         "items": [
@@ -30239,7 +30494,9 @@
         12589
        ],
        "gap_pct": 0.4,
-       "text": "Waist: Highlander's Cloth Girdle (PvP), or Dustfeather Sash without PvP, about 0.4% less."
+       "text": "Waist: Highlander's Cloth Girdle (PvP), or Dustfeather Sash without PvP, about 0.4% less.",
+       "enchants": [],
+       "enchant_names": []
       }
      }
     },
@@ -31264,7 +31521,9 @@
         12589
        ],
        "gap_pct": 0.5,
-       "text": "Waist: Highlander's Cloth Girdle (PvP), or Dustfeather Sash without PvP, about 0.5% less."
+       "text": "Waist: Highlander's Cloth Girdle (PvP), or Dustfeather Sash without PvP, about 0.5% less.",
+       "enchants": [],
+       "enchant_names": []
       }
      }
     },
@@ -32205,7 +32464,15 @@
           11822
          ],
          "gap_pct": 0.07
-        }
+        },
+        "enchants_worth_nothing": [
+         247,
+         8204,
+         8481,
+         8484,
+         8487,
+         8737
+        ]
        },
        "finger2": {
         "items": [
@@ -32233,7 +32500,15 @@
           11822
          ],
          "gap_pct": 0.07
-        }
+        },
+        "enchants_worth_nothing": [
+         247,
+         8204,
+         8481,
+         8484,
+         8487,
+         8737
+        ]
        },
        "finger1": {
         "items": [
@@ -33244,7 +33519,17 @@
           18350
          ],
          "gap_pct": 0.01
-        }
+        },
+        "enchants_worth_nothing": [
+         247,
+         744,
+         783,
+         848,
+         884,
+         1889,
+         2463,
+         7667
+        ]
        },
        "feet": {
         "items": [
@@ -33257,7 +33542,15 @@
           18102
          ],
          "gap_pct": 0.31
-        }
+        },
+        "enchants_worth_nothing": [
+         247,
+         8204,
+         8481,
+         8484,
+         8487,
+         8737
+        ]
        },
        "finger1": {
         "items": [
@@ -33324,7 +33617,17 @@
           18350
          ],
          "gap_pct": 0.01
-        }
+        },
+        "enchants_worth_nothing": [
+         247,
+         744,
+         783,
+         848,
+         884,
+         1889,
+         2463,
+         7667
+        ]
        },
        "waist": {
         "items": [
@@ -33350,7 +33653,15 @@
           18102
          ],
          "gap_pct": 0.31
-        }
+        },
+        "enchants_worth_nothing": [
+         247,
+         8204,
+         8481,
+         8484,
+         8487,
+         8737
+        ]
        },
        "finger1": {
         "items": [
@@ -33413,7 +33724,9 @@
         13956
        ],
        "gap_pct": 0.1,
-       "text": "Waist: Highlander's Cloth Girdle (PvP), or Clutch of Andros without PvP, about 0.1% less."
+       "text": "Waist: Highlander's Cloth Girdle (PvP), or Clutch of Andros without PvP, about 0.1% less.",
+       "enchants": [],
+       "enchant_names": []
       }
      }
     },
@@ -33753,7 +34066,15 @@
          19059
         ],
         "gap_pct": 0.3
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "wrist": {
        "items": [
@@ -34196,7 +34517,15 @@
          273906
         ],
         "gap_pct": 0.0
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "wrist": {
        "items": [
@@ -40611,7 +40940,15 @@
          14112
         ],
         "gap_pct": 0.56
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "wrist": {
        "items": [
@@ -46240,7 +46577,15 @@
           20194
          ],
          "gap_pct": 0.24
-        }
+        },
+        "enchants_worth_nothing": [
+         2483,
+         2484,
+         2485,
+         2486,
+         2487,
+         2488
+        ]
        }
       }
      },
@@ -46257,7 +46602,15 @@
          16708
         ],
         "gap_pct": 0.68
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "hands": {
        "items": [
@@ -46336,7 +46689,14 @@
          18323
         ],
         "gap_pct": 0.0
-       }
+       },
+       "enchants_worth_nothing": [
+        30,
+        32,
+        33,
+        663,
+        664
+       ]
       }
      }
     }
@@ -47031,7 +47391,14 @@
          18323
         ],
         "gap_pct": 0.0
-       }
+       },
+       "enchants_worth_nothing": [
+        30,
+        32,
+        33,
+        663,
+        664
+       ]
       }
      }
     },
@@ -52952,7 +53319,9 @@
         13956
        ],
        "gap_pct": 0.6,
-       "text": "Waist: Highlander's Cloth Girdle (PvP), or Clutch of Andros without PvP, about 0.6% less."
+       "text": "Waist: Highlander's Cloth Girdle (PvP), or Clutch of Andros without PvP, about 0.6% less.",
+       "enchants": [],
+       "enchant_names": []
       }
      }
     },
@@ -54069,7 +54438,17 @@
           15421
          ],
          "gap_pct": 0.12
-        }
+        },
+        "enchants_worth_nothing": [
+         247,
+         744,
+         783,
+         848,
+         884,
+         1889,
+         2463,
+         7667
+        ]
        },
        "finger2": {
         "items": [
@@ -54097,7 +54476,17 @@
           15421
          ],
          "gap_pct": 0.12
-        }
+        },
+        "enchants_worth_nothing": [
+         247,
+         744,
+         783,
+         848,
+         884,
+         1889,
+         2463,
+         7667
+        ]
        },
        "waist": {
         "items": [
@@ -56928,7 +57317,15 @@
           272106
          ],
          "gap_pct": 0.0
-        }
+        },
+        "enchants_worth_nothing": [
+         2483,
+         2484,
+         2485,
+         2486,
+         2487,
+         2488
+        ]
        },
        "hands": {
         "items": [
@@ -56962,7 +57359,15 @@
          19058
         ],
         "gap_pct": 1.18
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "hands": {
        "items": [
@@ -57366,7 +57771,15 @@
           272106
          ],
          "gap_pct": 0.0
-        }
+        },
+        "enchants_worth_nothing": [
+         2483,
+         2484,
+         2485,
+         2486,
+         2487,
+         2488
+        ]
        },
        "hands": {
         "items": [
@@ -57427,7 +57840,15 @@
         ],
         "gap_pct": 0.89,
         "why": "a raid reward, from 2026-12-09"
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "hands": {
        "items": [
@@ -58140,7 +58561,15 @@
           272106
          ],
          "gap_pct": 0.0
-        }
+        },
+        "enchants_worth_nothing": [
+         2483,
+         2484,
+         2485,
+         2486,
+         2487,
+         2488
+        ]
        },
        "hands": {
         "items": [
@@ -58180,7 +58609,15 @@
          12927
         ],
         "gap_pct": 0.46
-       }
+       },
+       "enchants_worth_nothing": [
+        2483,
+        2484,
+        2485,
+        2486,
+        2487,
+        2488
+       ]
       },
       "back": {
        "items": [
@@ -58300,7 +58737,14 @@
          280020
         ],
         "gap_pct": 0.0
-       }
+       },
+       "enchants_worth_nothing": [
+        30,
+        32,
+        33,
+        663,
+        664
+       ]
       }
      }
     },
