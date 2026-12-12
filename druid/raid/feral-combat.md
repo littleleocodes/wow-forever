@@ -568,7 +568,7 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.8% | 18 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +3.8% | 14 |
 | Ground Scorpok Assay | +25 Agility, 1 hour | +2.0% | 14 |
 | Juju Power | +30 Strength, 30 min | +2.0% | 18 |
 | Dense Weightstone (main hand) | +8 weapon damage, 30 min | +1.9% | 8 |
@@ -623,7 +623,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 ### Shopping list for one raid night
 
-- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Elixir of the Mongoose
 - [ ] 14 × Ground Scorpok Assay (turn-in)
 - [ ] 18 × Juju Power (turn-in)
 - [ ] 8 × Dense Weightstone
@@ -650,6 +650,8 @@ Optional (marginal or about 0 in the model):
 | Wild Thornroot | Gift of the Wild |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
+
 
 </details>
 
@@ -662,9 +664,9 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
   - Kreeg's Stout Beatdown added: about 0 / about 0 (seeds 1 / 2)
 - **What was left out, and why.**
   - Explosives are an engineer's item, and never part of a page number.
-- **Durations.** From the simulator's spell data for Forever.
+- **Durations.** From the simulator's spell data for Forever. Elixir of the Mongoose: 1 hour since 2026-12-11 (Blizzard's hotfix list of 11 December: every stat elixir that lasted 30 minutes; Wowhead's tooltip not yet updated).
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 2 Elixir of the Mongoose, 4 Flank au Poivre, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Weightstone (main hand).
+  - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 1 Elixir of the Mongoose, 4 Flank au Poivre, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Weightstone (main hand).
   - Per boss pull: 1 each of Mighty Rage Potion, Thistle Tea.
   - Per death, to put back: 1 each of Elixir of the Mongoose, Flank au Poivre, Dragonbreath Chili, Juju Power, Juju Might, Ground Scorpok Assay.
   - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
@@ -881,7 +883,7 @@ Tank value 1.99: this build's threat and damage taken against the hand-written b
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.2% | 18 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +2.2% | 14 |
 | Elixir of Greater Defense | +450 armor, 1 hour | +1.4% | 14 |
 | Mighty Rage Potion | +60 Strength and rage, 20 sec, once a pull | +1.1% | 20 |
 | Juju Power | +30 Strength, 30 min | +1.1% | 18 |
@@ -941,7 +943,7 @@ Tank value counts threat and damage taken, not health, so these read no gain in 
 
 ### Shopping list for one raid night
 
-- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Elixir of the Mongoose
 - [ ] 14 × Elixir of Greater Defense
 - [ ] 20 × Mighty Rage Potion
 - [ ] 18 × Juju Power (turn-in)
@@ -966,6 +968,8 @@ Tank value counts threat and damage taken, not health, so these read no gain in 
 | Wild Thornroot | Gift of the Wild |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
+
 
 </details>
 
@@ -981,9 +985,9 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
   - Greater Stoneshield Potion for Mighty Rage Potion: +4.8% / +4.8% (seeds 1 / 2)
 - **What was left out, and why.**
   - Explosives are an engineer's item, and never part of a page number.
-- **Durations.** From the simulator's spell data for Forever.
+- **Durations.** From the simulator's spell data for Forever. Elixir of the Mongoose: 1 hour since 2026-12-11 (Blizzard's hotfix list of 11 December: every stat elixir that lasted 30 minutes; Wowhead's tooltip not yet updated).
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of the Titans, 2 Elixir of the Mongoose, 1 Elixir of Lesser Fortitude, 2 Gift of Arthas, 1 Elixir of Greater Defense, 4 Smoked Desert Dumplings, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 4 Rumsey Rum Black Label.
+  - Per hour of raiding: 0.5 Flask of the Titans, 1 Elixir of the Mongoose, 1 Elixir of Lesser Fortitude, 2 Gift of Arthas, 1 Elixir of Greater Defense, 4 Smoked Desert Dumplings, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 4 Rumsey Rum Black Label.
   - Per boss pull: 1 Mighty Rage Potion.
   - Per death, to put back: 1 each of Elixir of the Mongoose, Elixir of Lesser Fortitude, Gift of Arthas, Elixir of Greater Defense, Smoked Desert Dumplings, Juju Power, Juju Might, R.O.I.D.S., Rumsey Rum Black Label.
   - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay).

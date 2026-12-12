@@ -473,7 +473,7 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 | Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.0% | 26 |
 | Wizard Oil (main hand) | +24 spell damage, 30 min | +1.7% | 8 |
 | Cerebral Cortex Compound | +25 Intellect, 1 hour | +1.4% | 14 |
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.3% | 18 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 1 hour | +1.3% | 14 |
 | Major Spellblasting Potion | +47 spell damage, 30 sec, once a pull | +1.1% | 20 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
@@ -514,7 +514,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - [ ] 26 × Lobster Stew
 - [ ] 8 × Wizard Oil
 - [ ] 14 × Cerebral Cortex Compound (turn-in)
-- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Elixir of the Mongoose
 - [ ] 20 × Major Spellblasting Potion
 - [ ] Mana Ruby, conjured before the raid
 
@@ -532,6 +532,8 @@ Each gain is what you lose without the item, all the others on. The gains do not
 | Light Feather | Slow Fall |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
 
 </details>
 
@@ -551,9 +553,9 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **What was left out, and why.**
   - Brilliant Wizard Oil needs the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
-- **Durations.** From the simulator's spell data for Forever.
+- **Durations.** From the simulator's spell data for Forever. Elixir of the Mongoose: 1 hour since 2026-12-11 (Blizzard's hotfix list of 11 December: every stat elixir that lasted 30 minutes; Wowhead's tooltip not yet updated).
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 1 Greater Arcane Elixir, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil (main hand).
+  - Per hour of raiding: 0.5 Flask of Supreme Power, 1 Elixir of the Mongoose, 1 Greater Arcane Elixir, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil (main hand).
   - Per boss pull: 1 each of Major Spellblasting Potion, Mana Ruby (your own gem).
   - Per death, to put back: 1 each of Elixir of the Mongoose, Greater Arcane Elixir, Lobster Stew, Cerebral Cortex Compound.
   - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.

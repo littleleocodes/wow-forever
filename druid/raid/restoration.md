@@ -238,12 +238,12 @@ For a healer, "Gain (model)" is the item's stats valued in healing power by our 
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | about 69 healing power | 18 |
+| Greater Mageblood Elixir | +20 mana every 5 sec, 1 hour | about 69 healing power | 14 |
 | Lesser Mana Oil (main hand) | +20 healing, +10 mana every 5 sec, 30 min | about 55 healing power | 8 |
 | Cerebral Cortex Compound | +25 Intellect, 1 hour | about 52 healing power | 14 |
 | Sage's Tea | +44 healing (Well Fed), 15 min | about 44 healing power | 26 |
-| Elixir of Sages | +2% crit, +25 Spirit, 30 min | about 41 healing power | 18 |
-| Greater Cleric's Elixir | +40 healing, 30 min | about 40 healing power | 18 |
+| Elixir of Sages | +2% crit, +25 Spirit, 1 hour | about 41 healing power | 14 |
+| Greater Cleric's Elixir | +40 healing, 1 hour | about 40 healing power | 14 |
 | Flask of Distilled Wisdom | +2,000 maximum mana, 2 hours | not measured (maximum mana is no stat in the lab) | 2 |
 | Major Mana Potion | restores mana, once a pull | not measured (the lab drinks it in every run) | 20 |
 
@@ -265,12 +265,12 @@ The stats' values are measured with the whole set on, so the gains do not add up
 
 ### Shopping list for one raid night
 
-- [ ] 18 × Greater Mageblood Elixir
+- [ ] 14 × Greater Mageblood Elixir
 - [ ] 8 × Lesser Mana Oil
 - [ ] 14 × Cerebral Cortex Compound (turn-in)
 - [ ] 26 × Sage's Tea
-- [ ] 18 × Elixir of Sages
-- [ ] 18 × Greater Cleric's Elixir
+- [ ] 14 × Elixir of Sages
+- [ ] 14 × Greater Cleric's Elixir
 - [ ] 2 × Flask of Distilled Wisdom
 - [ ] 20 × Major Mana Potion
 
@@ -287,6 +287,8 @@ The stats' values are measured with the whole set on, so the gains do not add up
 | Wild Thornroot | Gift of the Wild |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+The four Natural flasks (Accuracy, Aggression, Precision, Swiftness) give +30 Stamina and 2% of one stat (hit, crit, less dodged or parried, haste) inside Mount Hyjal, Hyjal Summit and the Barrow Deeps, for 2 hours, kept through death. One flask at a time, so one takes the place of this section's flask. Not raced in our model; only the Aggression tooltip was read on Wowhead (2026-12-12).
+
 
 </details>
 
@@ -297,9 +299,9 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **What was left out, and why.**
   - Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
-- **Durations.** From the simulator's spell data for Forever.
+- **Durations.** From the simulator's spell data for Forever. Greater Mageblood Elixir, Elixir of Sages, Greater Cleric's Elixir: 1 hour since 2026-12-11 (Blizzard's hotfix list of 11 December: every stat elixir that lasted 30 minutes; Wowhead's tooltip not yet updated).
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 2 Greater Mageblood Elixir, 2 Elixir of Sages, 2 Greater Cleric's Elixir, 4 Sage's Tea, 1 Cerebral Cortex Compound, 2 Lesser Mana Oil (main hand).
+  - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 1 Greater Mageblood Elixir, 1 Elixir of Sages, 1 Greater Cleric's Elixir, 4 Sage's Tea, 1 Cerebral Cortex Compound, 2 Lesser Mana Oil (main hand).
   - Per boss pull: 1 Major Mana Potion.
   - Per death, to put back: 1 each of Greater Mageblood Elixir, Elixir of Sages, Greater Cleric's Elixir, Sage's Tea, Cerebral Cortex Compound.
   - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
