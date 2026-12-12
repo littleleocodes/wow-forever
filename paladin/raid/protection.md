@@ -263,7 +263,6 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 
 </details>
 
-> [!NOTE]
 > **Notes on the lists**
 >
 > - The Immovable Object: its block value changed in the simulator's data after this page's (79 to 66): re-chosen at the next update.
@@ -277,7 +276,6 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 <details>
 <summary>What to bring, how much each adds, and the shopping list</summary>
 
-> [!TIP]
 > **The seven core items give most of the gain.**
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
 > The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.

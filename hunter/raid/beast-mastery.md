@@ -559,7 +559,6 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 
 - Blizzard's hotfixes since 2026-12-08 changed the Tier 1 5-piece bonus (Aimed Shot, Multi-Shot and Strider Kick cooldowns 1 sec shorter); the simulator has the change since its update of 2026-12-10. Tier 1 drops in the raids that opened on 2026-12-09, after this page's lists.
 
-> [!NOTE]
 > **Notes on the lists**
 >
 > - True Pre-BiS: Quiver or ammo pouch: Harpy Hide Quiver, 15% ranged attack speed (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Revered: the Alterac Valley quartermasters). Ammo: Thorium Headed Arrow (the auction house; in Classic an engineer's Thorium Shells are traded for them in Ironforge and Orgrimmar: not checked in Forever).
@@ -574,7 +573,6 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 <details>
 <summary>What to bring, how much each adds, and the shopping list</summary>
 
-> [!TIP]
 > **The three core items give most of the gain.**
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
 > The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 45% of them.

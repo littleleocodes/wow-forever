@@ -543,7 +543,6 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 
 </details>
 
-> [!NOTE]
 > **Notes on the lists**
 >
 > - True BiS: Destiny (on the auction house) with Crusader, or Blackblade of Shahram, about 3.5% less. Blackblade of Shahram's haste reaches only the wielder since 2026-11-25; you keep it either way, so this gap does not move.
@@ -558,7 +557,6 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 <details>
 <summary>What to bring, how much each adds, and the shopping list</summary>
 
-> [!TIP]
 > **The seven core items give most of the gain.**
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
 > The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 45% of them.

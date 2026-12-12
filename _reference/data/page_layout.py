@@ -203,6 +203,30 @@ def _fold_lists(body):
     return out
 
 
+ALERT = re.compile(r"^> \[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]$")
+
+
+def unalert(text):
+    """GitHub's file view renders no alert box nested in another element ("alerts cannot be nested within other elements"): inside a
+    fold "> [!TIP]" shows as a plain quote that starts with the literal "[!TIP]" (found on the pushed pages, 2026-12-12). Inside a fold
+    an alert becomes an ordinary quote: the marker line goes when the box already opens with a bold line of its own, else it becomes a
+    bold label ("> **Tip**") and a ">" line (the Delegator, 2026-12-12 09:43). Alerts outside every fold stay. Idempotent."""
+    lines, out, depth = text.split("\n"), [], 0
+    for i, x in enumerate(lines):
+        if x.startswith("<details"):
+            depth += 1
+        elif x == "</details>":
+            depth -= 1
+        m = ALERT.match(x)
+        if m and depth > 0:
+            nxt = lines[i + 1] if i + 1 < len(lines) else ""
+            if not nxt.startswith("> **"):
+                out += [f"> **{m.group(1).capitalize()}**", ">"]
+            continue
+        out.append(x)
+    return "\n".join(out)
+
+
 def fold(text):
     """(The user, 2026-12-12: "I like B layout, but want all the sections to foldable. So you can browse only what you need. Whether
     that's easy bis or true bis list. I also like the layout of the Consumable but think that entire section should be foldable.")
@@ -218,7 +242,7 @@ def fold(text):
     h0 = heads[0]
     nxt = next((x for x in lines[h0 + 1:] if x != ""), "")
     if nxt.startswith("<details"):
-        return text
+        return unalert(text)
     out = lines[:h0]
     for a, h in enumerate(heads):
         if h >= foot:
@@ -229,7 +253,7 @@ def fold(text):
         out += [lines[h], "", "<details open>" if name in OPEN else "<details>", f"<summary>{summary_for(name, body)}</summary>", ""] + body + [
             "", "</details>", ""]
     out += lines[foot:]
-    return re.sub(r"\n{3,}", "\n\n", "\n".join(out))
+    return unalert(re.sub(r"\n{3,}", "\n\n", "\n".join(out)))
 
 
 def apply(text, layout=None):

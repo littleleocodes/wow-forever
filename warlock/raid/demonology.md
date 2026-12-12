@@ -567,7 +567,6 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 
 - Blizzard's hotfixes cut pets' auto attack damage (20% on 2026-12-08, 17% since 2026-12-09). Demons take the cut in the game (the official simulator's count of combat logs, 2026-12-10: a Sayaad's median hit 0.80 of before), and this page's numbers include it since 2026-12-10: this build reads 1.1% lower than without it.
 
-> [!NOTE]
 > **Notes on the lists**
 >
 > - Revelation was changed in the game on 2026-11-25 (it no longer lasts through a whole channelled spell, and rolls once per area spell, not once per target): its number here is from before that change; re-chosen at the next update. It changed again in Blizzard's hotfixes of 2026-12-08, which no simulator has yet.
@@ -580,7 +579,6 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 <details>
 <summary>What to bring, how much each adds, and the shopping list</summary>
 
-> [!TIP]
 > **The nine core items give most of the gain; the flask alone is worth about 14%.**
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one rune each pull.
 > The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.

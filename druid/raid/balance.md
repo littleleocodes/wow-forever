@@ -545,7 +545,6 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 
 </details>
 
-> [!NOTE]
 > **Notes on the lists**
 >
 > - These lists were made before Balance's rework of 2026-11-25, for the earlier Balance build; this page's build is measured in them as shown.
@@ -557,7 +556,6 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 <details>
 <summary>What to bring, how much each adds, and the shopping list</summary>
 
-> [!TIP]
 > **The seven core items give most of the gain; the flask alone is worth about 15%.**
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
 > The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.

@@ -555,7 +555,8 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 
 </details>
 
-> [!NOTE]
+> **Note**
+>
 > 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which.
 
 </details>
@@ -565,7 +566,6 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 <details>
 <summary>What to bring, how much each adds, and the shopping list</summary>
 
-> [!TIP]
 > **The nine core items give most of the gain; the flask alone is worth about 15%.**
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one rune each pull.
 > The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.

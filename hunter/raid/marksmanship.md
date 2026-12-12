@@ -563,7 +563,6 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 
 - Blizzard's hotfixes since 2026-12-08 changed the Tier 1 5-piece bonus (Aimed Shot, Multi-Shot and Strider Kick cooldowns 1 sec shorter); the simulator has the change since its update of 2026-12-10. Tier 1 drops in the raids that opened on 2026-12-09, after this page's lists.
 
-> [!NOTE]
 > **Notes on the lists**
 >
 > - These lists were made for the Lone Wolf build, the pick until 2026-12-08; this build is measured in them as shown. A re-make for this build is pending; what it would gain is not measured (the Beast Mastery lists' set, made for a build with a pet, does 0.5% less for this build).
@@ -579,7 +578,6 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 <details>
 <summary>What to bring, how much each adds, and the shopping list</summary>
 
-> [!TIP]
 > **The four core items give most of the gain.**
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one rune each pull.
 > The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 45% of them.

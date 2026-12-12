@@ -378,7 +378,6 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 
 </details>
 
-> [!NOTE]
 > **Notes on the lists**
 >
 > - True BiS: Destiny (on the auction house) with Crusader, or The Blackrock Slicer, about 0.4% less.
@@ -393,7 +392,6 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 <details>
 <summary>What to bring, how much each adds, and the shopping list</summary>
 
-> [!TIP]
 > **The nine core items give most of the gain; the flask alone is worth about 7%.**
 > Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one rune each pull.
 > The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 45% of them.
