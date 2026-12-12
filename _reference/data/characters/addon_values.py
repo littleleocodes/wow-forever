@@ -1207,6 +1207,247 @@ def SM_slug(spec):
     return SM.slug(spec)
 
 
+# (2026-12-12, GearCheck item 1, the Delegator's yes) Each raid, heal and tank gear point carries the set's own output and what one unit
+# point adds to it, so the add-on can turn an item's gain in unit points into a percent of output: pct = gain x pct_per_point. Before,
+# the Upgrades tab divided by the score of everything equipped, which read 2-3x high (Arcea's Spellweaver's Turban: 5.6% shown, 1.7-1.9%
+# measured). The numbers come from the records the gear points were made from, matched by set content: raid, the page record's DPS
+# (raidsim/page-tiers.json) and the unit's DPS weight (raidsim/addon-weights.json); tanks, the share of tank value one Stamina adds
+# (characters/weights/<class>-tank[-easy].json); healers, heallab/heal-gear.json's capacity and capacity per healing point, only where its
+# set and the point's measured stats are the same (else no fields: the point is listed in output_missing).
+POINT_TIER = {"True Pre-BiS": "prebis", "Easy Pre-BiS": "dungeon"}
+OUTPUT_FIELDS = ("output", "output_unit", "output_per_point", "pct_per_point")
+HEAL_LAB_KEYS = ("intellect", "spirit", "healing", "mp5", "crit_gear")
+OUTPUT_NOTE = (
+    "Raid, heal and tank gear points carry four fields: output (the set's own output: DPS for a damage entry, the healer lab's healing "
+    "capacity for a healer, 1 for a tank, whose tank value is taken as 1 in its own set), output_unit ('dps', 'capacity', 'tank_value'), "
+    "output_per_point (the output one point of the entry's unit stat adds, in the output's own unit) and pct_per_point = output_per_point / "
+    "output, a FRACTION of output per unit point (0.000756 means 0.0756% a point; not a percent). An item's share of output = its gain in "
+    "unit points (sum of stat changes x values, caps applied as for the score) x pct_per_point; place the character between the two gear "
+    "points as for the values (placement_note) and interpolate pct_per_point the same way. Measured at each point's own set, so a character "
+    "far below the Easy Pre-BiS point reads low (its output is lower, so a point is worth a larger share). A point without the fields "
+    "(output_missing says which and why) keeps the older share: gain over the score of everything equipped. output_vectors reproduce "
+    "'expected' within 'tolerance'; the 'measured' vectors set the formula beside a simulator run of one character's swaps, and those "
+    "marked known_miss are not expected to agree.")
+
+
+def _set_sha(path, bag=None):
+    """raidsim/page_setting.content_sha (as raid_points' copy): a set file's items, trailing empty slots dropped, with the hunter's bag."""
+    import hashlib
+    items = [x or {} for x in json.load(open(path, encoding="utf-8"))["items"]]
+    while items and not items[-1]:
+        items.pop()
+    return hashlib.sha256(json.dumps({"items": items, "bag": bag}, sort_keys=True).encode("utf-8")).hexdigest()[:16]
+
+
+def _items_key(items):
+    out = [(int((x or {}).get("id") or 0), int((x or {}).get("enchant") or 0)) for x in items]
+    while out and out[-1] == (0, 0):
+        out.pop()
+    return out
+
+
+def gear_outputs(o):
+    """Adds OUTPUT_FIELDS to every raid, heal and tank gear point of `o` (in place) and returns output_missing, the healer points left
+    without them. A raid or tank point whose records disagree on its set (path, content, simulator pin) stops the run."""
+    INV_SIM = {v: k for k, v in SIM_STAT.items()}
+    aw = json.loads(AW_FILE.read_text(encoding="utf-8"))["rows"]
+    pt = json.loads((RAID / "page-tiers.json").read_text(encoding="utf-8"))
+    hg = json.loads((DATA / "heallab" / "heal-gear.json").read_text(encoding="utf-8"))["specs"]
+    hv = json.loads((DATA / "heallab" / "heal-values.json").read_text(encoding="utf-8"))["specs"]
+    hve = HV_EASY.get("specs") or {}
+    missing = []
+
+    def stop(what):
+        raise SystemExit(f"addon_values: output fields: {what}")
+    for cls, c in o["classes"].items():
+        for e in c.get("raid") or []:
+            key = f"{cls}|{e['spec']}"
+            a, row = aw.get(key), pt["rows"].get(key)
+            if not a or not row or row.get("build") != e["build"] or a.get("build") != e["build"]:
+                stop(f"{key}: the page record and the stat-value record do not both hold {e['build']}")
+            for g in e.get("gear") or []:
+                p, t = a["points"][g["label"]], row["tiers"][POINT_TIER[g["label"]]]
+                if (p["set"], p["content_sha"]) != (t["set"], t["content_sha"]) or _set_sha(ROOT / p["set"], p.get("bag")) != t["content_sha"]:
+                    stop(f"{key} {g['label']}: the DPS ({t['set']} {t['content_sha']}) and the weights ({p['set']} {p['content_sha']}) "
+                         "are not of the same set as it stands")
+                if p.get("pin") != pt.get("pin"):
+                    stop(f"{key} {g['label']}: weights on simulator {p.get('pin')}, DPS on {pt.get('pin')}")
+                w = (p.get("weights") or {}).get(INV_SIM[e["unit"]])
+                if not w or not t.get("dps"):
+                    stop(f"{key} {g['label']}: no DPS or no {e['unit']} weight")
+                opp = round(w, 6)
+                g.update(output=round(t["dps"], 2), output_unit="dps", output_per_point=opp, pct_per_point=round(opp / round(t["dps"], 2), 10))
+        te = c.get("tank")
+        if te:
+            key = f"{cls}|{'Feral Combat' if cls == 'druid' else 'Protection'} (tank)"
+            row = pt["rows"].get(key)
+            if not row or row.get("build") != te["build"]:
+                stop(f"{key}: the page record does not hold {te['build']}")
+            for g in te.get("gear") or []:
+                pw = json.loads((HERE / "weights" / f"{cls}-tank{'' if g['label'] == 'True Pre-BiS' else '-easy'}.json").read_text(encoding="utf-8"))
+                t = row["tiers"][POINT_TIER[g["label"]]]
+                wset = pw["gear"].replace("\\", "/")   # an absolute path of the checkout that measured it: compared from _reference/ on
+                if wset[wset.find("_reference/"):] != t["set"] or g["set"] != t["set"] or _set_sha(ROOT / t["set"]) != t["content_sha"]:
+                    stop(f"{key} {g['label']}: the weights' set {pw['gear']} is not the page record's {t['set']} as it stands")
+                if pw.get("pin") != pt.get("pin") or pw.get("build") != te["build"]:
+                    stop(f"{key} {g['label']}: weights of {pw.get('build')} on {pw.get('pin')}, page record on {pt.get('pin')}")
+                s = round(pw["share_per_point"]["stamina"], 8)
+                g.update(output=1.0, output_unit="tank_value", output_per_point=s, pct_per_point=s)
+        for e in c.get("heal") or []:
+            key = f"{cls}|{e['spec']}"
+            h = hg.get(key) or {}
+            for g in e.get("gear") or []:
+                lst = POINT_TIER[g["label"]]
+                w = (h.get("weights") or {}).get(lst) or {}
+                st = ((hv if g["label"] == "True Pre-BiS" else hve).get(key) or {}).get("stats") or {}
+                s = (h.get("sets") or {}).get(lst) or {}
+                why = None
+                if h.get("build") != e["build"]:
+                    why = f"heal-gear.json holds {h.get('build')}, the entry {e['build']}"
+                elif s.get("gear") != g["set"] or not w.get("weights"):
+                    why = f"heal-gear.json measured no weights in {g['set']}"
+                elif _items_key(s["items"]) != _items_key(json.load(open(ROOT / g["set"], encoding="utf-8"))["items"]):
+                    why = f"{g['set']} changed since heal-gear.json measured it"
+                elif any(abs(float(st.get(k, 0)) - float(w["gear"].get(k, 0))) > 1e-9 for k in HEAL_LAB_KEYS):
+                    why = ("the point's values were measured at " + ", ".join(f"{k} {st.get(k)}" for k in HEAL_LAB_KEYS) + "; heal-gear.json's "
+                           "capacity per point at " + ", ".join(f"{k} {w['gear'].get(k)}" for k in HEAL_LAB_KEYS))
+                if why:
+                    missing.append({"class": cls, "spec": e["spec"], "point": g["label"], "why": why})
+                    print(f"output fields: {key} {g['label']} left without: {why}", flush=True)
+                    continue
+                cap, opp = round(w["capacity"], 6), w["weights"]["healing"]["w"]
+                opp = float(f"{opp:.6g}")
+                g.update(output=cap, output_unit="capacity", output_per_point=opp, pct_per_point=float(f"{opp / cap:.6g}"))
+    return missing
+
+
+ARMOR_SLOTS = (0, 4, 6, 8, 2, 9, 7, 5, 3, 1)   # head, chest, hands, legs, shoulders, feet, waist, wrist, back, neck: no ring, trinket or weapon
+
+
+def _item_keys(db, iid, stat):
+    """An item's stats from the simulator's database in this file's keys: spell damage and healing equal -> spell_power, more healing ->
+    spell_healing and spell_damage (the healing items' two lines), more damage None (the vectors keep to items whose tooltip lines map one to one)."""
+    so = (db[iid].get("scalingOptions") or {}).get("0") or {}
+    raw = {stat.get(int(k)): v for k, v in (so.get("stats") or {}).items()}
+    sd, hp = raw.pop("StatSpellDamage", 0), raw.pop("StatHealingPower", 0)
+    if sd > hp:
+        return None
+    out = {SIM_STAT[k]: v for k, v in raw.items() if k in SIM_STAT}
+    if sd == hp:
+        if sd:
+            out["spell_power"] = sd
+    else:   # a healing item: "+N Spell Healing" with a third as a separate "+N Spell Damage" line (the file's note)
+        out["spell_healing"] = hp
+        if sd:
+            out["spell_damage"] = sd
+    return out
+
+
+ARCEA = {   # (2026-12-12) one character's measured swaps: her Fire talents in her worn gear, the Fire page's setting, 12,000 fights a seed
+    "who": "a level-60 Fire mage (the Fire page's talents) in her own pre-raid gear, 714 DPS in the page setting",
+    "hit_rating": 20,
+    "swaps": [
+        ("Spellweaver's Turban", 22267, 10041, [0.0170, 0.0187], None),
+        ("Rockfury Bracers", 21186, 16703, [0.0233, 0.0244], None),
+        ("Sageblade", 22383, 11922, [0.0409, 0.0420],
+         "the formula reads 3.5-3.6% at the two points: she is far below the Easy Pre-BiS point (714 DPS against 814), where a unit point "
+         "is a larger share of output; placing her below the Easy point is not in the rule"),
+        ("Channeler's Ring", 272406, 7553, [0.0184, 0.0190],
+         "replaces Band of the Unicorn (in the other ring slot, over Songstone of Ironforge: +0.64% / +0.76%); the ring adds 14 Intellect "
+         "and her set holds 110 against the points' 134 and 172, so Intellect is worth more to her than at either point (the Turban and "
+         "the Bracers, which each take 10-11 Intellect away, read a little high for the same reason)"),
+        ("Weakness Analyzer", 272438, 22268, [0.0054, 0.0074],
+         "replaces Draconic Infused Emblem, whose worth is its Use effect (35 spell damage and healing for 10 s) and whose stats score 0; "
+         "the effect is worth about 0.7% here (in the other trinket slot, over Eye of the Beast: -0.50% / -0.45%)"),
+    ]}
+
+
+def output_vectors(o):
+    """One listed swap per raid and tank entry at its True Pre-BiS point and per healer point with fields (the list's item over the Easy
+    Pre-BiS list's item in the first armor slot where they differ, neither carrying hit or expertise), and ARCEA's measured swaps at both
+    Fire points beside what the simulator measured."""
+    import argparse
+    sys.path.insert(0, str(RAID))
+    import gear_tiers as GT
+    GT.G.R.set_game("forever")
+    db, _ = GT.load_db(GT.G.R.repo_path(argparse.Namespace(repo=None)))
+    out = []
+
+    def swap(cls, spec_key, e, g, mode):
+        L = (o.get("lists") or {}).get(cls, {}).get(spec_key) or {}
+        for s in ARMOR_SLOTS:
+            a, b = (L.get("true_prebis") or {}).get(str(s)), (L.get("easy_prebis") or {}).get(str(s))
+            if not a or not b or a[0][0] == b[0][0] or a[0][0] not in db or b[0][0] not in db:
+                continue
+            new, old = _item_keys(db, a[0][0], GT.G.STAT), _item_keys(db, b[0][0], GT.G.STAT)
+            if new is None or old is None or any(k in x for x in (new, old) for k in ("hit_rating", "expertise_rating")):
+                continue
+            gain = sum((new.get(k, 0) - old.get(k, 0)) * g["values"].get(k, 0.0) for k in set(new) | set(old))
+            return {"name": f"{cls} {mode} {spec_key}: slot {s}", "mode": mode, "class": cls, "spec": e["spec"], "point": g["label"],
+                    "old": {"item": b[0][0], "stats": old}, "new": {"item": a[0][0], "stats": new}, "pct_per_point": g["pct_per_point"],
+                    "gain_unit_points": round(gain, 6), "expected": round(gain * g["pct_per_point"], 8), "tolerance": TOLERANCE}
+        return None
+    for cls, c in o["classes"].items():
+        ents = [("raid", e, e["spec"]) for e in c.get("raid") or []] + [("heal", e, f"{e['spec']} (heal)") for e in c.get("heal") or []]
+        if c.get("tank"):
+            ents.append(("tank", c["tank"], f"{'Feral Combat' if cls == 'druid' else 'Protection'} (tank)"))
+        for mode, e, sk in ents:
+            for g in e.get("gear") or []:
+                if "pct_per_point" not in g or (mode != "heal" and g["label"] != "True Pre-BiS"):
+                    continue
+                v = swap(cls, sk, e, g, mode)
+                if v is None:
+                    raise SystemExit(f"addon_values: output vectors: no listed swap for {cls} {sk} {g['label']}")
+                out.append(v)
+    fire = next(e for e in o["classes"]["mage"]["raid"] if e["spec"] == "Fire")
+    for name, new_id, old_id, meas, miss in ARCEA["swaps"]:
+        new, old = _item_keys(db, new_id, GT.G.STAT), _item_keys(db, old_id, GT.G.STAT)
+        for g in fire["gear"]:
+            caps = caps_for("raid", g["values"], True, hit_cur=ARCEA["hit_rating"] / RATINGS["hit_rating"])
+            gain = delta(g["values"], old, new, caps)
+            v = {"name": f"measured: {name} at {g['label']}", "mode": "raid", "class": "mage", "spec": "Fire", "point": g["label"],
+                 "character": ARCEA["who"], "current_hit_rating": ARCEA["hit_rating"], "caps": caps,
+                 "old": {"item": old_id, "stats": old}, "new": {"item": new_id, "stats": new}, "pct_per_point": g["pct_per_point"],
+                 "gain_unit_points": round(gain, 6), "expected": round(gain * g["pct_per_point"], 8), "tolerance": TOLERANCE,
+                 "measured": meas}
+            if miss:
+                v["known_miss"] = miss
+            out.append(v)
+    return out
+
+
+def outputs_only():
+    """(2026-12-12) Adds the output fields, output_missing, output_note and output_vectors to the values file as it stands, changing
+    nothing else in it (checked byte for byte: the file without the new keys must equal the file before), so a push changes no value the
+    add-on reads today. The next full run (main) writes the same fields."""
+    p = OUT / "forever-gear-values.json"
+    before = p.read_text(encoding="utf-8")
+    o = json.loads(before)
+    if any(k in o for k in ("output_note", "output_missing", "output_vectors")):
+        raise SystemExit("addon_values --outputs-only: the file already has the output fields")
+    o["output_missing"] = gear_outputs(o)
+    o["output_note"] = OUTPUT_NOTE
+    o["output_vectors"] = output_vectors(o)
+    strip = json.loads(json.dumps(o))
+    for k in ("output_missing", "output_note", "output_vectors"):
+        strip.pop(k)
+    for c in strip["classes"].values():
+        for mode in ("raid", "heal", "tank"):
+            ents = c.get(mode) or []
+            for e in ([ents] if isinstance(ents, dict) else ents):
+                for g in e.get("gear") or []:
+                    for k in OUTPUT_FIELDS:
+                        g.pop(k, None)
+    if json.dumps(strip, indent=1) + "\n" != before:
+        raise SystemExit("addon_values --outputs-only: the file without the new fields is not byte-equal to the file before; nothing written")
+    addon_privacy.check(o, p.name)
+    p.write_text(json.dumps(o, indent=1) + "\n", encoding="utf-8", newline="\n")
+    n = sum(1 for c in o["classes"].values() for m in ("raid", "heal", "tank") for e in (([c[m]] if isinstance(c.get(m), dict) else c.get(m)) or [])
+            for g in e.get("gear") or [] if "pct_per_point" in g)
+    print(f"wrote {p.relative_to(ROOT)}: output fields on {n} gear points, {len(o['output_missing'])} healer points without, "
+          f"{len(o['output_vectors'])} output vectors; every other byte as before")
+
+
 def main():
     below = json.loads((RAID / "hit-below-cap.json").read_text(encoding="utf-8")) if (RAID / "hit-below-cap.json").exists() else {}
     page = json.loads((RAID / "page-stat-weights.json").read_text(encoding="utf-8")).get("specs", {}) if (RAID / "page-stat-weights.json").exists() else {}
@@ -1303,6 +1544,10 @@ def main():
     # type_conditioned, ranged_haste_pct and its note (characters/addon_block.py); new keys only, so GearCheck 0.2.5 reads the file as before
     import addon_block
     o.update(addon_block.block())
+    # (2026-12-12, GearCheck item 1) each raid, heal and tank gear point's output and output per unit point (OUTPUT_NOTE)
+    o["output_missing"] = gear_outputs(o)
+    o["output_note"] = OUTPUT_NOTE
+    o["output_vectors"] = output_vectors(o)
     OUT.mkdir(exist_ok=True)
     p = OUT / "forever-gear-values.json"
     addon_privacy.check(o, p.name)
@@ -1339,4 +1584,7 @@ def levels(made):
 
 
 if __name__ == "__main__":
-    main()
+    if "--outputs-only" in sys.argv:   # (2026-12-12) add the output fields to the file as it stands; nothing else changes
+        outputs_only()
+    else:
+        main()

@@ -4427,7 +4427,11 @@
         "spell_power": 0.000457,
         "spell_penetration": 0.006365,
         "spirit": 0.00872
-       }
+       },
+       "output": 873.18,
+       "output_unit": "dps",
+       "output_per_point": 0.759323,
+       "pct_per_point": 0.0008696065
       },
       {
        "label": "Easy Pre-BiS",
@@ -4490,7 +4494,11 @@
         "spell_power": 0.000463,
         "spell_penetration": 0.005633,
         "spirit": 0.010268
-       }
+       },
+       "output": 733.03,
+       "output_unit": "dps",
+       "output_per_point": 0.723563,
+       "pct_per_point": 0.0009870851
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -4669,7 +4677,11 @@
         "spell_penetration": 0.000372,
         "spirit": 0.0,
         "strength": 0.000755
-       }
+       },
+       "output": 1030.8,
+       "output_unit": "dps",
+       "output_per_point": 0.274458,
+       "pct_per_point": 0.0002662573
       },
       {
        "label": "Easy Pre-BiS",
@@ -4739,7 +4751,11 @@
         "spell_penetration": 0.000373,
         "spirit": 0.0,
         "strength": 0.000718
-       }
+       },
+       "output": 925.98,
+       "output_unit": "dps",
+       "output_per_point": 0.268604,
+       "pct_per_point": 0.0002900754
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -4872,7 +4888,11 @@
         "mp5": 0.546,
         "crit_rating": 0.1861,
         "haste_rating": 0.0326
-       }
+       },
+       "output": 0.695616,
+       "output_unit": "capacity",
+       "output_per_point": 0.000244286,
+       "pct_per_point": 0.000351179
       }
      ],
      "gear_note": "healer lab, the fixed 300 s fight: item_stats are the set's healing, Intellect, Spirit, mp5 and crit and haste rating; place the player between the points by their own items, as the raid entries",
@@ -5005,7 +5025,11 @@
        "spell_healing": 0.0,
        "feral_attack_power": 0.21838
       },
-      "hit_below_cap": 0.81844
+      "hit_below_cap": 0.81844,
+      "output": 1.0,
+      "output_unit": "tank_value",
+      "output_per_point": 0.0007171,
+      "pct_per_point": 0.0007171
      },
      {
       "label": "Easy Pre-BiS",
@@ -5049,7 +5073,11 @@
        "spell_healing": 0.0,
        "feral_attack_power": 0.21904
       },
-      "hit_below_cap": 0.72731
+      "hit_below_cap": 0.72731,
+      "output": 1.0,
+      "output_unit": "tank_value",
+      "output_per_point": 0.0007921,
+      "pct_per_point": 0.0007921
      }
     ],
     "gear_note": "tank value per point in Stamina units at each gear point (in front of the boss, the entry's raid setting); place the player between the points by their own items",
@@ -12262,7 +12290,11 @@
         "ranged_attack_power": 0.000326,
         "spell_penetration": 0.003884,
         "spirit": 0.008911
-       }
+       },
+       "output": 975.82,
+       "output_unit": "dps",
+       "output_per_point": 0.219133,
+       "pct_per_point": 0.0002245629
       },
       {
        "label": "Easy Pre-BiS",
@@ -12331,7 +12363,11 @@
         "ranged_attack_power": 0.000357,
         "spell_penetration": 0.003874,
         "spirit": 0.027102
-       }
+       },
+       "output": 859.87,
+       "output_unit": "dps",
+       "output_per_point": 0.203931,
+       "pct_per_point": 0.0002371649
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -12503,7 +12539,11 @@
         "ranged_attack_power": 0.000332,
         "spell_penetration": 0.00384,
         "spirit": 0.010793
-       }
+       },
+       "output": 975.46,
+       "output_unit": "dps",
+       "output_per_point": 0.224395,
+       "pct_per_point": 0.0002300402
       },
       {
        "label": "Easy Pre-BiS",
@@ -12571,7 +12611,11 @@
         "ranged_attack_power": 0.000348,
         "spell_penetration": 0.003909,
         "spirit": 0.021698
-       }
+       },
+       "output": 849.05,
+       "output_unit": "dps",
+       "output_per_point": 0.204038,
+       "pct_per_point": 0.0002403133
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -12751,7 +12795,11 @@
         "spell_power": 0.000663,
         "spell_penetration": 0.002762,
         "strength": 0.000694
-       }
+       },
+       "output": 990.06,
+       "output_unit": "dps",
+       "output_per_point": 0.189939,
+       "pct_per_point": 0.0001918459
       },
       {
        "label": "Easy Pre-BiS",
@@ -12829,7 +12877,11 @@
         "spell_power": 0.000666,
         "spell_penetration": 0.002638,
         "strength": 0.000649
-       }
+       },
+       "output": 910.16,
+       "output_unit": "dps",
+       "output_per_point": 0.188262,
+       "pct_per_point": 0.000206845
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -12997,7 +13049,11 @@
         "ranged_attack_power": 0.000327,
         "spell_penetration": 0.007598,
         "spirit": 0.005506
-       }
+       },
+       "output": 1003.91,
+       "output_unit": "dps",
+       "output_per_point": 0.24576,
+       "pct_per_point": 0.0002448028
       },
       {
        "label": "Easy Pre-BiS",
@@ -13065,7 +13121,11 @@
         "ranged_attack_power": 0.000352,
         "spell_penetration": 0.007308,
         "spirit": 0.008042
-       }
+       },
+       "output": 889.09,
+       "output_unit": "dps",
+       "output_per_point": 0.230891,
+       "pct_per_point": 0.0002596936
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -13247,7 +13307,11 @@
         "spell_power": 0.000628,
         "spell_penetration": 0.002663,
         "strength": 0.000682
-       }
+       },
+       "output": 1001.21,
+       "output_unit": "dps",
+       "output_per_point": 0.197385,
+       "pct_per_point": 0.0001971465
       },
       {
        "label": "Easy Pre-BiS",
@@ -13323,7 +13387,11 @@
         "spell_power": 0.000637,
         "spell_penetration": 0.002526,
         "strength": 0.00066
-       }
+       },
+       "output": 911.39,
+       "output_unit": "dps",
+       "output_per_point": 0.192131,
+       "pct_per_point": 0.000210811
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -19951,7 +20019,11 @@
         "spell_power": 0.000507,
         "spell_penetration": 0.007765,
         "spirit": 0.026083
-       }
+       },
+       "output": 920.51,
+       "output_unit": "dps",
+       "output_per_point": 0.615537,
+       "pct_per_point": 0.0006686913
       },
       {
        "label": "Easy Pre-BiS",
@@ -20015,7 +20087,11 @@
         "spell_power": 0.000495,
         "spell_penetration": 0.007112,
         "spirit": 0.029074
-       }
+       },
+       "output": 789.84,
+       "output_unit": "dps",
+       "output_per_point": 0.568563,
+       "pct_per_point": 0.0007198458
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -20181,7 +20257,11 @@
         "spell_power": 0.000495,
         "spell_penetration": 0.007442,
         "spirit": 0.010113
-       }
+       },
+       "output": 945.13,
+       "output_unit": "dps",
+       "output_per_point": 0.714964,
+       "pct_per_point": 0.0007564716
       },
       {
        "label": "Easy Pre-BiS",
@@ -20245,7 +20325,11 @@
         "spell_power": 0.000549,
         "spell_penetration": 0.006982,
         "spirit": 0.019545
-       }
+       },
+       "output": 814.33,
+       "output_unit": "dps",
+       "output_per_point": 0.656529,
+       "pct_per_point": 0.0008062198
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -20423,7 +20507,11 @@
         "spell_power": 0.000678,
         "spell_penetration": 0.008624,
         "spirit": 0.007434
-       }
+       },
+       "output": 853.61,
+       "output_unit": "dps",
+       "output_per_point": 0.661384,
+       "pct_per_point": 0.0007748082
       },
       {
        "label": "Easy Pre-BiS",
@@ -20487,7 +20575,11 @@
         "spell_power": 0.000673,
         "spell_penetration": 0.008286,
         "spirit": 0.010781
-       }
+       },
+       "output": 751.41,
+       "output_unit": "dps",
+       "output_per_point": 0.626158,
+       "pct_per_point": 0.0008333107
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -20665,7 +20757,11 @@
         "spell_power": 0.00047,
         "spell_penetration": 0.008209,
         "spirit": 0.006145
-       }
+       },
+       "output": 761.82,
+       "output_unit": "dps",
+       "output_per_point": 0.536622,
+       "pct_per_point": 0.0007043947
       },
       {
        "label": "Easy Pre-BiS",
@@ -20732,7 +20828,11 @@
         "spell_power": 0.000549,
         "spell_penetration": 0.007712,
         "spirit": 0.01262
-       }
+       },
+       "output": 645.45,
+       "output_unit": "dps",
+       "output_per_point": 0.487478,
+       "pct_per_point": 0.0007552529
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -20909,7 +21009,11 @@
         "spell_power": 0.000673,
         "spell_penetration": 0.010386,
         "spirit": 0.02803
-       }
+       },
+       "output": 870.64,
+       "output_unit": "dps",
+       "output_per_point": 0.715934,
+       "pct_per_point": 0.0008223077
       },
       {
        "label": "Easy Pre-BiS",
@@ -20973,7 +21077,11 @@
         "spell_power": 0.000779,
         "spell_penetration": 0.007586,
         "spirit": 0.031497
-       }
+       },
+       "output": 739.63,
+       "output_unit": "dps",
+       "output_per_point": 0.660728,
+       "pct_per_point": 0.0008933223
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -28249,7 +28357,11 @@
         "spell_penetration": 0.001849,
         "spirit": 0.001381,
         "strength": 0.000336
-       }
+       },
+       "output": 916.08,
+       "output_unit": "dps",
+       "output_per_point": 0.520272,
+       "pct_per_point": 0.0005679329
       },
       {
        "label": "Easy Pre-BiS",
@@ -28321,7 +28433,11 @@
         "spell_penetration": 0.001703,
         "spirit": 0.0013,
         "strength": 0.000344
-       }
+       },
+       "output": 801.56,
+       "output_unit": "dps",
+       "output_per_point": 0.504609,
+       "pct_per_point": 0.0006295337
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -28516,7 +28632,11 @@
         "spell_penetration": 0.004112,
         "spirit": 0.007799,
         "strength": 0.001953
-       }
+       },
+       "output": 800.83,
+       "output_unit": "dps",
+       "output_per_point": 0.181967,
+       "pct_per_point": 0.000227223
       },
       {
        "label": "Easy Pre-BiS",
@@ -28591,7 +28711,11 @@
         "spell_penetration": 0.003568,
         "spirit": 0.008899,
         "strength": 0.001942
-       }
+       },
+       "output": 706.64,
+       "output_unit": "dps",
+       "output_per_point": 0.179673,
+       "pct_per_point": 0.0002542638
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -28786,7 +28910,11 @@
         "spell_penetration": 0.004335,
         "spirit": 0.001276,
         "strength": 0.001909
-       }
+       },
+       "output": 937.29,
+       "output_unit": "dps",
+       "output_per_point": 0.195786,
+       "pct_per_point": 0.0002088852
       },
       {
        "label": "Easy Pre-BiS",
@@ -28862,7 +28990,11 @@
         "spell_penetration": 0.003838,
         "spirit": 0.001411,
         "strength": 0.00192
-       }
+       },
+       "output": 811.08,
+       "output_unit": "dps",
+       "output_per_point": 0.193066,
+       "pct_per_point": 0.0002380357
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -29147,7 +29279,11 @@
        "spell_damage": 0.4417,
        "spell_healing": 0.0
       },
-      "hit_below_cap": 0.83977
+      "hit_below_cap": 0.83977,
+      "output": 1.0,
+      "output_unit": "tank_value",
+      "output_per_point": 0.0007564,
+      "pct_per_point": 0.0007564
      },
      {
       "label": "Easy Pre-BiS",
@@ -29191,7 +29327,11 @@
        "spell_damage": 0.40395,
        "spell_healing": 0.0
       },
-      "hit_below_cap": 0.71683
+      "hit_below_cap": 0.71683,
+      "output": 1.0,
+      "output_unit": "tank_value",
+      "output_per_point": 0.0008719,
+      "pct_per_point": 0.0008719
      }
     ],
     "gear_note": "tank value per point in Stamina units at each gear point (in front of the boss, the entry's raid setting); place the player between the points by their own items",
@@ -34400,7 +34540,11 @@
         "spell_power": 0.000253,
         "spell_penetration": 0.005014,
         "spirit": 0.00948
-       }
+       },
+       "output": 677.6,
+       "output_unit": "dps",
+       "output_per_point": 0.505596,
+       "pct_per_point": 0.000746157
       },
       {
        "label": "Easy Pre-BiS",
@@ -34463,7 +34607,11 @@
         "spell_power": 0.000264,
         "spell_penetration": 0.003281,
         "spirit": 0.011531
-       }
+       },
+       "output": 588.75,
+       "output_unit": "dps",
+       "output_per_point": 0.493847,
+       "pct_per_point": 0.0008388059
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -34638,7 +34786,11 @@
         "shadow_damage": 0.000334,
         "spell_power": 0.000334,
         "spell_penetration": 0.006638
-       }
+       },
+       "output": 920.43,
+       "output_unit": "dps",
+       "output_per_point": 0.564008,
+       "pct_per_point": 0.0006127658
       },
       {
        "label": "Easy Pre-BiS",
@@ -34701,7 +34853,11 @@
         "shadow_damage": 0.00031,
         "spell_power": 0.00031,
         "spell_penetration": 0.006198
-       }
+       },
+       "output": 825.97,
+       "output_unit": "dps",
+       "output_per_point": 0.545298,
+       "pct_per_point": 0.000660191
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -34834,7 +34990,11 @@
         "mp5": 0.6658,
         "crit_rating": 0.2275,
         "haste_rating": 0.04
-       }
+       },
+       "output": 0.664071,
+       "output_unit": "capacity",
+       "output_per_point": 0.000237263,
+       "pct_per_point": 0.000357286
       }
      ],
      "gear_note": "healer lab, the fixed 300 s fight: item_stats are the set's healing, Intellect, Spirit, mp5 and crit and haste rating; place the player between the points by their own items, as the raid entries",
@@ -34962,7 +35122,11 @@
         "mp5": 0.8456,
         "crit_rating": 0.3584,
         "haste_rating": 0.0503
-       }
+       },
+       "output": 0.704799,
+       "output_unit": "capacity",
+       "output_per_point": 0.000181384,
+       "pct_per_point": 0.000257356
       }
      ],
      "gear_note": "healer lab, the fixed 300 s fight: item_stats are the set's healing, Intellect, Spirit, mp5 and crit and haste rating; place the player between the points by their own items, as the raid entries",
@@ -40461,7 +40625,11 @@
         "spell_power": 0.000378,
         "spell_penetration": 0.00315,
         "strength": 0.000452
-       }
+       },
+       "output": 1068.02,
+       "output_unit": "dps",
+       "output_per_point": 0.306333,
+       "pct_per_point": 0.0002868233
       },
       {
        "label": "Easy Pre-BiS",
@@ -40532,7 +40700,11 @@
         "spell_power": 0.000411,
         "spell_penetration": 0.002913,
         "strength": 0.000432
-       }
+       },
+       "output": 936.06,
+       "output_unit": "dps",
+       "output_per_point": 0.275686,
+       "pct_per_point": 0.0002945174
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -40723,7 +40895,11 @@
         "spell_power": 0.000328,
         "spell_penetration": 0.00261,
         "strength": 0.000431
-       }
+       },
+       "output": 1037.29,
+       "output_unit": "dps",
+       "output_per_point": 0.353089,
+       "pct_per_point": 0.0003403956
       },
       {
        "label": "Easy Pre-BiS",
@@ -40796,7 +40972,11 @@
         "spell_power": 0.000344,
         "spell_penetration": 0.002415,
         "strength": 0.000431
-       }
+       },
+       "output": 937.36,
+       "output_unit": "dps",
+       "output_per_point": 0.328281,
+       "pct_per_point": 0.0003502187
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -40987,7 +41167,11 @@
         "spell_power": 0.000378,
         "spell_penetration": 0.00289,
         "strength": 0.000404
-       }
+       },
+       "output": 995.69,
+       "output_unit": "dps",
+       "output_per_point": 0.305639,
+       "pct_per_point": 0.000306962
       },
       {
        "label": "Easy Pre-BiS",
@@ -41058,7 +41242,11 @@
         "spell_power": 0.000401,
         "spell_penetration": 0.002595,
         "strength": 0.000403
-       }
+       },
+       "output": 894.0,
+       "output_unit": "dps",
+       "output_per_point": 0.283469,
+       "pct_per_point": 0.0003170794
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -41250,7 +41438,11 @@
         "spell_power": 0.000323,
         "spell_penetration": 0.00236,
         "strength": 0.000432
-       }
+       },
+       "output": 1060.93,
+       "output_unit": "dps",
+       "output_per_point": 0.35093,
+       "pct_per_point": 0.0003307758
       },
       {
        "label": "Easy Pre-BiS",
@@ -41320,7 +41512,11 @@
         "spell_power": 0.000341,
         "spell_penetration": 0.002134,
         "strength": 0.00042
-       }
+       },
+       "output": 971.26,
+       "output_unit": "dps",
+       "output_per_point": 0.339107,
+       "pct_per_point": 0.0003491413
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -41510,7 +41706,11 @@
         "spell_power": 0.000296,
         "spell_penetration": 0.001709,
         "strength": 0.000388
-       }
+       },
+       "output": 1127.39,
+       "output_unit": "dps",
+       "output_per_point": 0.390739,
+       "pct_per_point": 0.0003465873
       },
       {
        "label": "Easy Pre-BiS",
@@ -41580,7 +41780,11 @@
         "spell_power": 0.000306,
         "spell_penetration": 0.001373,
         "strength": 0.000407
-       }
+       },
+       "output": 1024.61,
+       "output_unit": "dps",
+       "output_per_point": 0.368424,
+       "pct_per_point": 0.0003595749
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -46188,7 +46392,11 @@
         "spell_power": 0.000446,
         "spell_penetration": 0.007124,
         "spirit": 0.015807
-       }
+       },
+       "output": 865.35,
+       "output_unit": "dps",
+       "output_per_point": 0.621673,
+       "pct_per_point": 0.0007184064
       },
       {
        "label": "Easy Pre-BiS",
@@ -46251,7 +46459,11 @@
         "spell_power": 0.000444,
         "spell_penetration": 0.006431,
         "spirit": 0.010082
-       }
+       },
+       "output": 741.87,
+       "output_unit": "dps",
+       "output_per_point": 0.600924,
+       "pct_per_point": 0.0008100125
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -46431,7 +46643,11 @@
         "spell_penetration": 0.010386,
         "spirit": 0.009367,
         "strength": 0.000999
-       }
+       },
+       "output": 1039.23,
+       "output_unit": "dps",
+       "output_per_point": 0.382197,
+       "pct_per_point": 0.0003677694
       },
       {
        "label": "Easy Pre-BiS",
@@ -46505,7 +46721,11 @@
         "spell_penetration": 0.008562,
         "spirit": 0.012498,
         "strength": 0.001025
-       }
+       },
+       "output": 934.74,
+       "output_unit": "dps",
+       "output_per_point": 0.38333,
+       "pct_per_point": 0.0004100926
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -46687,7 +46907,11 @@
         "spell_penetration": 0.009756,
         "spirit": 0.00908,
         "strength": 0.001111
-       }
+       },
+       "output": 998.46,
+       "output_unit": "dps",
+       "output_per_point": 0.357588,
+       "pct_per_point": 0.0003581395
       },
       {
        "label": "Easy Pre-BiS",
@@ -46760,7 +46984,11 @@
         "spell_penetration": 0.00926,
         "spirit": 0.006974,
         "strength": 0.001089
-       }
+       },
+       "output": 897.45,
+       "output_unit": "dps",
+       "output_per_point": 0.344305,
+       "pct_per_point": 0.0003836481
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -52139,7 +52367,11 @@
         "spell_power": 0.000349,
         "spell_penetration": 0.0021,
         "spirit": 0.002735
-       }
+       },
+       "output": 987.12,
+       "output_unit": "dps",
+       "output_per_point": 0.842988,
+       "pct_per_point": 0.0008539874
       },
       {
        "label": "Easy Pre-BiS",
@@ -52203,7 +52435,11 @@
         "spell_power": 0.000333,
         "spell_penetration": 0.002027,
         "spirit": 0.002178
-       }
+       },
+       "output": 850.16,
+       "output_unit": "dps",
+       "output_per_point": 0.834956,
+       "pct_per_point": 0.0009821163
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -52379,7 +52615,11 @@
         "spell_power": 0.000582,
         "spell_penetration": 0.007306,
         "spirit": 0.026615
-       }
+       },
+       "output": 983.08,
+       "output_unit": "dps",
+       "output_per_point": 0.781221,
+       "pct_per_point": 0.0007946668
       },
       {
        "label": "Easy Pre-BiS",
@@ -52443,7 +52683,11 @@
         "spell_power": 0.00058,
         "spell_penetration": 0.00505,
         "spirit": 0.02383
-       }
+       },
+       "output": 864.0,
+       "output_unit": "dps",
+       "output_per_point": 0.750414,
+       "pct_per_point": 0.0008685347
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -52618,7 +52862,11 @@
         "spell_power": 0.000468,
         "spell_penetration": 0.006835,
         "spirit": 0.02066
-       }
+       },
+       "output": 939.82,
+       "output_unit": "dps",
+       "output_per_point": 0.771049,
+       "pct_per_point": 0.000820422
       },
       {
        "label": "Easy Pre-BiS",
@@ -52682,7 +52930,11 @@
         "spell_power": 0.000459,
         "spell_penetration": 0.004638,
         "spirit": 0.018689
-       }
+       },
+       "output": 829.28,
+       "output_unit": "dps",
+       "output_per_point": 0.755618,
+       "pct_per_point": 0.0009111735
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -52855,7 +53107,11 @@
         "spell_power": 0.00062,
         "spell_penetration": 0.00703,
         "spirit": 0.024776
-       }
+       },
+       "output": 860.94,
+       "output_unit": "dps",
+       "output_per_point": 0.73044,
+       "pct_per_point": 0.0008484215
       },
       {
        "label": "Easy Pre-BiS",
@@ -52920,7 +53176,11 @@
         "spell_power": 0.000618,
         "spell_penetration": 0.006776,
         "spirit": 0.02307
-       }
+       },
+       "output": 745.42,
+       "output_unit": "dps",
+       "output_per_point": 0.708052,
+       "pct_per_point": 0.0009498699
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -57011,7 +57271,11 @@
         "spell_power": 0.000436,
         "spell_penetration": 0.002065,
         "strength": 0.00138
-       }
+       },
+       "output": 949.05,
+       "output_unit": "dps",
+       "output_per_point": 0.263597,
+       "pct_per_point": 0.0002777483
       },
       {
        "label": "Easy Pre-BiS",
@@ -57082,7 +57346,11 @@
         "spell_power": 0.00044,
         "spell_penetration": 0.001875,
         "strength": 0.001428
-       }
+       },
+       "output": 799.52,
+       "output_unit": "dps",
+       "output_per_point": 0.260138,
+       "pct_per_point": 0.0003253677
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -57260,7 +57528,11 @@
         "spell_power": 0.00037,
         "spell_penetration": 0.001866,
         "strength": 0.001161
-       }
+       },
+       "output": 992.69,
+       "output_unit": "dps",
+       "output_per_point": 0.319815,
+       "pct_per_point": 0.0003221701
       },
       {
        "label": "Easy Pre-BiS",
@@ -57332,7 +57604,11 @@
         "spell_power": 0.000402,
         "spell_penetration": 0.001473,
         "strength": 0.001187
-       }
+       },
+       "output": 823.32,
+       "output_unit": "dps",
+       "output_per_point": 0.291261,
+       "pct_per_point": 0.000353764
       }
      ],
      "gear_note": "two gear points (the Addons session's shape A): place the player between them by their own worn items' stats (item_stats), as the leveling entries' gear points; values at the top are the True Pre-BiS point's",
@@ -57464,7 +57740,11 @@
        "spell_damage": 0.0,
        "spell_healing": 0.0
       },
-      "hit_below_cap": 0.9915
+      "hit_below_cap": 0.9915,
+      "output": 1.0,
+      "output_unit": "tank_value",
+      "output_per_point": 0.000706,
+      "pct_per_point": 0.000706
      },
      {
       "label": "Easy Pre-BiS",
@@ -57511,7 +57791,11 @@
        "spell_damage": 0.0,
        "spell_healing": 0.0
       },
-      "hit_below_cap": 0.91767
+      "hit_below_cap": 0.91767,
+      "output": 1.0,
+      "output_unit": "tank_value",
+      "output_per_point": 0.000781,
+      "pct_per_point": 0.000781
      }
     ],
     "gear_note": "tank value per point in Stamina units at each gear point (in front of the boss, the entry's raid setting); place the player between the points by their own items",
@@ -96456,5 +96740,1644 @@
   "19320": 15,
   "2663": 14
  },
- "block_note": "lists, item_values, weapons: keyed by class, then spec as the raid entries name it ('<spec> (tank)', '<spec> (heal)' for those roles); lists: each page pick's three lists by slot (0-16), [itemId, enchantId]; a second pair in a slot is an 'or' (the same within 0.2%); sides and nopvp hold only the slots that differ. item_values: a raced weapon's or trinket's measured gain in percent over the slot's runner-up in that list's set, NOT a stat equivalent and not the item over its own plain stats (the simulator cannot build an item without its effect). Weapon speed is not scored: weapons gives what the lists wear (types and swing-speed ranges per hand), so compare a weapon against the lists' speeds; mh_required only where a cast needs the type (daggers). unobtainable: items and consumables a player cannot get in Forever today, with why. sets: only the set bonuses a pass measured (one so far: Shadowcraft Armor 3 to 5 for the Feral cat); every other set bonus is not valued here, and list membership carries it for now. type_conditioned: items whose bonus counts only against one creature type (none of it is in these values). ranged_haste_pct: a hunter bag's ranged attack speed. A raid entry's 'piercing' block scores Spell Piercing (items: 'Decreases the magical resistances of your spell targets by N') from the player's own total, since its bonus starts at about 5 points and bends: its note gives the formula, piercing_vectors the checks, and its linear value stays the fallback."
+ "block_note": "lists, item_values, weapons: keyed by class, then spec as the raid entries name it ('<spec> (tank)', '<spec> (heal)' for those roles); lists: each page pick's three lists by slot (0-16), [itemId, enchantId]; a second pair in a slot is an 'or' (the same within 0.2%); sides and nopvp hold only the slots that differ. item_values: a raced weapon's or trinket's measured gain in percent over the slot's runner-up in that list's set, NOT a stat equivalent and not the item over its own plain stats (the simulator cannot build an item without its effect). Weapon speed is not scored: weapons gives what the lists wear (types and swing-speed ranges per hand), so compare a weapon against the lists' speeds; mh_required only where a cast needs the type (daggers). unobtainable: items and consumables a player cannot get in Forever today, with why. sets: only the set bonuses a pass measured (one so far: Shadowcraft Armor 3 to 5 for the Feral cat); every other set bonus is not valued here, and list membership carries it for now. type_conditioned: items whose bonus counts only against one creature type (none of it is in these values). ranged_haste_pct: a hunter bag's ranged attack speed. A raid entry's 'piercing' block scores Spell Piercing (items: 'Decreases the magical resistances of your spell targets by N') from the player's own total, since its bonus starts at about 5 points and bends: its note gives the formula, piercing_vectors the checks, and its linear value stays the fallback.",
+ "output_missing": [
+  {
+   "class": "druid",
+   "spec": "Restoration",
+   "point": "True Pre-BiS",
+   "why": "the point's values were measured at intellect 172.0, spirit 229.0, healing 616.0, mp5 10.0, crit_gear 0.0; heal-gear.json's capacity per point at intellect 160.0, spirit 219.0, healing 622.0, mp5 18.0, crit_gear 0.0"
+  },
+  {
+   "class": "paladin",
+   "spec": "Holy",
+   "point": "True Pre-BiS",
+   "why": "the point's values were measured at intellect 226.0, spirit 119.0, healing 569.0, mp5 33.0, crit_gear 0.03; heal-gear.json's capacity per point at intellect 192.0, spirit 128.0, healing 709.0, mp5 27.0, crit_gear 0.02"
+  },
+  {
+   "class": "paladin",
+   "spec": "Holy",
+   "point": "Easy Pre-BiS",
+   "why": "the point's values were measured at intellect 211.0, spirit 60.0, healing 392.0, mp5 59.0, crit_gear 0.0; heal-gear.json's capacity per point at intellect 180.0, spirit 95.0, healing 472.0, mp5 49.0, crit_gear 0.01"
+  },
+  {
+   "class": "priest",
+   "spec": "Discipline",
+   "point": "True Pre-BiS",
+   "why": "the point's values were measured at intellect 199.0, spirit 173.0, healing 613.0, mp5 25.0, crit_gear 0.01; heal-gear.json's capacity per point at intellect 187.0, spirit 163.0, healing 619.0, mp5 33.0, crit_gear 0.01"
+  },
+  {
+   "class": "priest",
+   "spec": "Holy",
+   "point": "True Pre-BiS",
+   "why": "the point's values were measured at intellect 158.0, spirit 168.0, healing 603.0, mp5 43.0, crit_gear 0.01; heal-gear.json's capacity per point at intellect 130.0, spirit 162.0, healing 545.0, mp5 64.0, crit_gear 0.01"
+  },
+  {
+   "class": "shaman",
+   "spec": "Restoration",
+   "point": "True Pre-BiS",
+   "why": "the point's values were measured at intellect 204.0, spirit 99.0, healing 682.0, mp5 38.0, crit_gear 0.01; heal-gear.json's capacity per point at intellect 192.0, spirit 89.0, healing 688.0, mp5 46.0, crit_gear 0.01"
+  },
+  {
+   "class": "shaman",
+   "spec": "Restoration",
+   "point": "Easy Pre-BiS",
+   "why": "the point's values were measured at intellect 222.0, spirit 113.0, healing 467.0, mp5 33.0, crit_gear 0.0; heal-gear.json's capacity per point at intellect 192.0, spirit 92.0, healing 493.0, mp5 49.0, crit_gear 0.0"
+  }
+ ],
+ "output_note": "Raid, heal and tank gear points carry four fields: output (the set's own output: DPS for a damage entry, the healer lab's healing capacity for a healer, 1 for a tank, whose tank value is taken as 1 in its own set), output_unit ('dps', 'capacity', 'tank_value'), output_per_point (the output one point of the entry's unit stat adds, in the output's own unit) and pct_per_point = output_per_point / output, a FRACTION of output per unit point (0.000756 means 0.0756% a point; not a percent). An item's share of output = its gain in unit points (sum of stat changes x values, caps applied as for the score) x pct_per_point; place the character between the two gear points as for the values (placement_note) and interpolate pct_per_point the same way. Measured at each point's own set, so a character far below the Easy Pre-BiS point reads low (its output is lower, so a point is worth a larger share). A point without the fields (output_missing says which and why) keeps the older share: gain over the score of everything equipped. output_vectors reproduce 'expected' within 'tolerance'; the 'measured' vectors set the formula beside a simulator run of one character's swaps, and those marked known_miss are not expected to agree.",
+ "output_vectors": [
+  {
+   "name": "druid raid Balance: slot 6",
+   "mode": "raid",
+   "class": "druid",
+   "spec": "Balance",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 13253,
+    "stats": {
+     "intellect": 9,
+     "spirit": 8,
+     "armor": 53,
+     "spell_power": 23
+    }
+   },
+   "new": {
+    "item": 226777,
+    "stats": {
+     "stamina": 11,
+     "intellect": 13,
+     "spirit": 12,
+     "armor": 108,
+     "spell_power": 19
+    }
+   },
+   "pct_per_point": 0.0008696065,
+   "gain_unit_points": -2.902,
+   "expected": -0.0025236,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "druid raid Feral Combat: slot 6",
+   "mode": "raid",
+   "class": "druid",
+   "spec": "Feral Combat",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 16712,
+    "stats": {
+     "strength": 9,
+     "agility": 14,
+     "stamina": 10,
+     "spirit": 11,
+     "armor": 105
+    }
+   },
+   "new": {
+    "item": 271948,
+    "stats": {
+     "strength": 11,
+     "agility": 27,
+     "stamina": 15,
+     "armor": 123
+    }
+   },
+   "pct_per_point": 0.0002662573,
+   "gain_unit_points": 41.62452,
+   "expected": 0.01108283,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "druid heal Restoration (heal): slot 0",
+   "mode": "heal",
+   "class": "druid",
+   "spec": "Restoration",
+   "point": "Easy Pre-BiS",
+   "old": {
+    "item": 260212,
+    "stats": {
+     "intellect": 17,
+     "spirit": 17,
+     "armor": 65,
+     "spell_healing": 37,
+     "spell_damage": 12
+    }
+   },
+   "new": {
+    "item": 252561,
+    "stats": {
+     "intellect": 18,
+     "spirit": 14,
+     "armor": 152,
+     "spell_healing": 73,
+     "spell_damage": 25
+    }
+   },
+   "pct_per_point": 0.000351179,
+   "gain_unit_points": 33.1528,
+   "expected": 0.01164257,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "druid tank Feral Combat (tank): slot 4",
+   "mode": "tank",
+   "class": "druid",
+   "spec": "Feral Combat (bear)",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 13944,
+    "stats": {
+     "strength": 12,
+     "stamina": 12,
+     "crit_rating": 28,
+     "armor": 174
+    }
+   },
+   "new": {
+    "item": 252484,
+    "stats": {
+     "strength": 33,
+     "agility": 18,
+     "crit_rating": 14,
+     "armor": 187
+    }
+   },
+   "pct_per_point": 0.0007171,
+   "gain_unit_points": 4.91591,
+   "expected": 0.0035252,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "hunter raid Beast Mastery: slot 0",
+   "mode": "raid",
+   "class": "hunter",
+   "spec": "Beast Mastery",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 18421,
+    "stats": {
+     "agility": 19,
+     "stamina": 13,
+     "intellect": 10,
+     "spirit": 10,
+     "crit_rating": 14,
+     "armor": 301
+    }
+   },
+   "new": {
+    "item": 252605,
+    "stats": {
+     "agility": 21,
+     "intellect": 38,
+     "crit_rating": 14,
+     "armor": 319
+    }
+   },
+   "pct_per_point": 0.0002245629,
+   "gain_unit_points": 41.6308,
+   "expected": 0.00934873,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "hunter raid Hybrid Beast Mastery/Marksmanship: slot 0",
+   "mode": "raid",
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 16677,
+    "stats": {
+     "agility": 20,
+     "stamina": 20,
+     "intellect": 13,
+     "spirit": 6,
+     "armor": 297
+    }
+   },
+   "new": {
+    "item": 252605,
+    "stats": {
+     "agility": 21,
+     "intellect": 38,
+     "crit_rating": 14,
+     "armor": 319
+    }
+   },
+   "pct_per_point": 0.0002300402,
+   "gain_unit_points": 78.38438,
+   "expected": 0.01803156,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "hunter raid Hybrid Beast Mastery/Survival: slot 0",
+   "mode": "raid",
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Survival",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 18421,
+    "stats": {
+     "agility": 19,
+     "stamina": 13,
+     "intellect": 10,
+     "spirit": 10,
+     "crit_rating": 14,
+     "armor": 301
+    }
+   },
+   "new": {
+    "item": 252605,
+    "stats": {
+     "agility": 21,
+     "intellect": 38,
+     "crit_rating": 14,
+     "armor": 319
+    }
+   },
+   "pct_per_point": 0.0001918459,
+   "gain_unit_points": 50.09032,
+   "expected": 0.00960962,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "hunter raid Marksmanship: slot 0",
+   "mode": "raid",
+   "class": "hunter",
+   "spec": "Marksmanship",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 18421,
+    "stats": {
+     "agility": 19,
+     "stamina": 13,
+     "intellect": 10,
+     "spirit": 10,
+     "crit_rating": 14,
+     "armor": 301
+    }
+   },
+   "new": {
+    "item": 252605,
+    "stats": {
+     "agility": 21,
+     "intellect": 38,
+     "crit_rating": 14,
+     "armor": 319
+    }
+   },
+   "pct_per_point": 0.0002448028,
+   "gain_unit_points": 38.70092,
+   "expected": 0.00947409,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "hunter raid Survival: slot 0",
+   "mode": "raid",
+   "class": "hunter",
+   "spec": "Survival",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 18421,
+    "stats": {
+     "agility": 19,
+     "stamina": 13,
+     "intellect": 10,
+     "spirit": 10,
+     "crit_rating": 14,
+     "armor": 301
+    }
+   },
+   "new": {
+    "item": 252605,
+    "stats": {
+     "agility": 21,
+     "intellect": 38,
+     "crit_rating": 14,
+     "armor": 319
+    }
+   },
+   "pct_per_point": 0.0001971465,
+   "gain_unit_points": 8.23064,
+   "expected": 0.00162264,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "mage raid Arcane: slot 2",
+   "mode": "raid",
+   "class": "mage",
+   "spec": "Arcane",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 18720,
+    "stats": {
+     "intellect": 16,
+     "spirit": 8,
+     "crit_rating": 14,
+     "armor": 67,
+     "spell_power": 7
+    }
+   },
+   "new": {
+    "item": 226936,
+    "stats": {
+     "stamina": 11,
+     "intellect": 16,
+     "crit_rating": 14,
+     "armor": 69,
+     "spell_power": 7
+    }
+   },
+   "pct_per_point": 0.0006686913,
+   "gain_unit_points": -1.52216,
+   "expected": -0.00101786,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "mage raid Fire: slot 2",
+   "mode": "raid",
+   "class": "mage",
+   "spec": "Fire",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 18720,
+    "stats": {
+     "intellect": 16,
+     "spirit": 8,
+     "crit_rating": 14,
+     "armor": 67,
+     "spell_power": 7
+    }
+   },
+   "new": {
+    "item": 226936,
+    "stats": {
+     "stamina": 11,
+     "intellect": 16,
+     "crit_rating": 14,
+     "armor": 69,
+     "spell_power": 7
+    }
+   },
+   "pct_per_point": 0.0007564716,
+   "gain_unit_points": -0.3404,
+   "expected": -0.0002575,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "mage raid Frost: slot 2",
+   "mode": "raid",
+   "class": "mage",
+   "spec": "Frost",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 11782,
+    "stats": {
+     "stamina": 5,
+     "intellect": 8,
+     "frost_damage": 27,
+     "armor": 61
+    }
+   },
+   "new": {
+    "item": 226936,
+    "stats": {
+     "stamina": 11,
+     "intellect": 16,
+     "crit_rating": 14,
+     "armor": 69,
+     "spell_power": 7
+    }
+   },
+   "pct_per_point": 0.0007748082,
+   "gain_unit_points": -8.78864,
+   "expected": -0.00680951,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "mage raid Hybrid Arcane/Frost: slot 2",
+   "mode": "raid",
+   "class": "mage",
+   "spec": "Hybrid Arcane/Frost",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 18720,
+    "stats": {
+     "intellect": 16,
+     "spirit": 8,
+     "crit_rating": 14,
+     "armor": 67,
+     "spell_power": 7
+    }
+   },
+   "new": {
+    "item": 226936,
+    "stats": {
+     "stamina": 11,
+     "intellect": 16,
+     "crit_rating": 14,
+     "armor": 69,
+     "spell_power": 7
+    }
+   },
+   "pct_per_point": 0.0007043947,
+   "gain_unit_points": -0.30512,
+   "expected": -0.00021492,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "mage raid Hybrid Fire/Frost: slot 6",
+   "mode": "raid",
+   "class": "mage",
+   "spec": "Hybrid Fire/Frost",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 13253,
+    "stats": {
+     "intellect": 9,
+     "spirit": 8,
+     "armor": 53,
+     "spell_power": 23
+    }
+   },
+   "new": {
+    "item": 18408,
+    "stats": {
+     "intellect": 9,
+     "fire_damage": 33,
+     "armor": 55
+    }
+   },
+   "pct_per_point": 0.0008223077,
+   "gain_unit_points": 6.06984,
+   "expected": 0.00499128,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "paladin raid Hybrid Holy/Retribution: slot 6",
+   "mode": "raid",
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 280028,
+    "stats": {
+     "intellect": 14,
+     "holy_damage": 18,
+     "crit_rating": 14,
+     "armor": 410
+    }
+   },
+   "new": {
+    "item": 226975,
+    "stats": {
+     "strength": 9,
+     "stamina": 10,
+     "intellect": 10,
+     "crit_rating": 14,
+     "armor": 393,
+     "spell_power": 9
+    }
+   },
+   "pct_per_point": 0.0005679329,
+   "gain_unit_points": -3.38235,
+   "expected": -0.00192095,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "paladin raid Hybrid Protection/Retribution: slot 4",
+   "mode": "raid",
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 13944,
+    "stats": {
+     "strength": 12,
+     "stamina": 12,
+     "crit_rating": 28,
+     "armor": 174
+    }
+   },
+   "new": {
+    "item": 252484,
+    "stats": {
+     "strength": 33,
+     "agility": 18,
+     "crit_rating": 14,
+     "armor": 187
+    }
+   },
+   "pct_per_point": 0.000227223,
+   "gain_unit_points": 47.10262,
+   "expected": 0.0107028,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "paladin raid Retribution: slot 4",
+   "mode": "raid",
+   "class": "paladin",
+   "spec": "Retribution",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 16726,
+    "stats": {
+     "strength": 13,
+     "stamina": 21,
+     "intellect": 16,
+     "spirit": 8,
+     "crit_rating": 7,
+     "armor": 657
+    }
+   },
+   "new": {
+    "item": 252484,
+    "stats": {
+     "strength": 33,
+     "agility": 18,
+     "crit_rating": 14,
+     "armor": 187
+    }
+   },
+   "pct_per_point": 0.0002088852,
+   "gain_unit_points": 79.17815,
+   "expected": 0.01653914,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "paladin tank Protection (tank): slot 6",
+   "mode": "tank",
+   "class": "paladin",
+   "spec": "Protection",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 18383,
+    "stats": {
+     "stamina": 14,
+     "defense_rating": 7,
+     "armor": 398
+    }
+   },
+   "new": {
+    "item": 226990,
+    "stats": {
+     "stamina": 15,
+     "intellect": 11,
+     "defense_rating": 5,
+     "parry_rating": 12,
+     "armor": 393,
+     "spell_power": 12
+    }
+   },
+   "pct_per_point": 0.0007564,
+   "gain_unit_points": 12.06454,
+   "expected": 0.00912562,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "priest raid Hybrid Discipline/Holy: slot 4",
+   "mode": "raid",
+   "class": "priest",
+   "spec": "Hybrid Discipline/Holy",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 13388,
+    "stats": {
+     "stamina": 13,
+     "intellect": 20,
+     "spirit": 10,
+     "armor": 87,
+     "spell_power": 18
+    }
+   },
+   "new": {
+    "item": 226960,
+    "stats": {
+     "stamina": 17,
+     "intellect": 18,
+     "spirit": 18,
+     "armor": 93,
+     "spell_power": 26
+    }
+   },
+   "pct_per_point": 0.000746157,
+   "gain_unit_points": 8.54848,
+   "expected": 0.00637851,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "priest raid Shadow: slot 6",
+   "mode": "raid",
+   "class": "priest",
+   "spec": "Shadow",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 13253,
+    "stats": {
+     "intellect": 9,
+     "spirit": 8,
+     "armor": 53,
+     "spell_power": 23
+    }
+   },
+   "new": {
+    "item": 14146,
+    "stats": {
+     "intellect": 10,
+     "crit_rating": 28,
+     "armor": 60,
+     "spell_power": 9
+    }
+   },
+   "pct_per_point": 0.0006127658,
+   "gain_unit_points": 12.73816,
+   "expected": 0.00780551,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "priest heal Discipline (heal): slot 0",
+   "mode": "heal",
+   "class": "priest",
+   "spec": "Discipline",
+   "point": "Easy Pre-BiS",
+   "old": {
+    "item": 260212,
+    "stats": {
+     "intellect": 17,
+     "spirit": 17,
+     "armor": 65,
+     "spell_healing": 37,
+     "spell_damage": 12
+    }
+   },
+   "new": {
+    "item": 226947,
+    "stats": {
+     "stamina": 16,
+     "intellect": 17,
+     "spirit": 16,
+     "crit_rating": 14,
+     "armor": 75,
+     "spell_healing": 33,
+     "spell_damage": 11
+    }
+   },
+   "pct_per_point": 0.000357286,
+   "gain_unit_points": 10.469,
+   "expected": 0.00374043,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "priest heal Holy (heal): slot 0",
+   "mode": "heal",
+   "class": "priest",
+   "spec": "Holy",
+   "point": "Easy Pre-BiS",
+   "old": {
+    "item": 260212,
+    "stats": {
+     "intellect": 17,
+     "spirit": 17,
+     "armor": 65,
+     "spell_healing": 37,
+     "spell_damage": 12
+    }
+   },
+   "new": {
+    "item": 226947,
+    "stats": {
+     "stamina": 16,
+     "intellect": 17,
+     "spirit": 16,
+     "crit_rating": 14,
+     "armor": 75,
+     "spell_healing": 33,
+     "spell_damage": 11
+    }
+   },
+   "pct_per_point": 0.000257356,
+   "gain_unit_points": 5.0818,
+   "expected": 0.00130783,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "rogue raid Assassination: slot 8",
+   "mode": "raid",
+   "class": "rogue",
+   "spec": "Assassination",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 16709,
+    "stats": {
+     "agility": 25,
+     "stamina": 14,
+     "spirit": 14,
+     "armor": 150
+    }
+   },
+   "new": {
+    "item": 15057,
+    "stats": {
+     "crit_rating": 28,
+     "dodge_rating": 12,
+     "armor": 138
+    }
+   },
+   "pct_per_point": 0.0002868233,
+   "gain_unit_points": 4.00697,
+   "expected": 0.00114929,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "rogue raid Combat: slot 0",
+   "mode": "raid",
+   "class": "rogue",
+   "spec": "Combat",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 16707,
+    "stats": {
+     "strength": 6,
+     "agility": 20,
+     "stamina": 20,
+     "spirit": 13,
+     "armor": 141
+    }
+   },
+   "new": {
+    "item": 226829,
+    "stats": {
+     "agility": 25,
+     "stamina": 21,
+     "spirit": 10,
+     "crit_rating": 14,
+     "armor": 150
+    }
+   },
+   "pct_per_point": 0.0003403956,
+   "gain_unit_points": 25.09313,
+   "expected": 0.00854159,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "rogue raid Hybrid Assassination/Combat: slot 6",
+   "mode": "raid",
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Combat",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 16712,
+    "stats": {
+     "strength": 9,
+     "agility": 14,
+     "stamina": 10,
+     "spirit": 11,
+     "armor": 105
+    }
+   },
+   "new": {
+    "item": 15063,
+    "stats": {
+     "stamina": 9,
+     "attack_power": 28,
+     "ranged_attack_power": 28,
+     "crit_rating": 14,
+     "armor": 103
+    }
+   },
+   "pct_per_point": 0.000306962,
+   "gain_unit_points": 16.448,
+   "expected": 0.00504891,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "rogue raid Hybrid Assassination/Subtlety: slot 6",
+   "mode": "raid",
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Subtlety",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 16712,
+    "stats": {
+     "strength": 9,
+     "agility": 14,
+     "stamina": 10,
+     "spirit": 11,
+     "armor": 105
+    }
+   },
+   "new": {
+    "item": 226828,
+    "stats": {
+     "strength": 9,
+     "agility": 22,
+     "stamina": 9,
+     "spirit": 8,
+     "armor": 108
+    }
+   },
+   "pct_per_point": 0.0003307758,
+   "gain_unit_points": 15.95376,
+   "expected": 0.00527712,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "rogue raid Subtlety: slot 6",
+   "mode": "raid",
+   "class": "rogue",
+   "spec": "Subtlety",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 16712,
+    "stats": {
+     "strength": 9,
+     "agility": 14,
+     "stamina": 10,
+     "spirit": 11,
+     "armor": 105
+    }
+   },
+   "new": {
+    "item": 15063,
+    "stats": {
+     "stamina": 9,
+     "attack_power": 28,
+     "ranged_attack_power": 28,
+     "crit_rating": 14,
+     "armor": 103
+    }
+   },
+   "pct_per_point": 0.0003465873,
+   "gain_unit_points": 13.4716,
+   "expected": 0.00466909,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "shaman raid Elemental: slot 8",
+   "mode": "raid",
+   "class": "shaman",
+   "spec": "Elemental",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 13170,
+    "stats": {
+     "stamina": 11,
+     "intellect": 12,
+     "armor": 75,
+     "spell_power": 30
+    }
+   },
+   "new": {
+    "item": 252486,
+    "stats": {
+     "intellect": 18,
+     "crit_rating": 14,
+     "armor": 164,
+     "spell_power": 38
+    }
+   },
+   "pct_per_point": 0.0007184064,
+   "gain_unit_points": 19.9274,
+   "expected": 0.01431597,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "shaman raid Enhancement: slot 0",
+   "mode": "raid",
+   "class": "shaman",
+   "spec": "Enhancement",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 20134,
+    "stats": {
+     "strength": 18,
+     "stamina": 18,
+     "intellect": 12,
+     "spirit": 12,
+     "crit_rating": 21,
+     "armor": 324
+    }
+   },
+   "new": {
+    "item": 227021,
+    "stats": {
+     "strength": 16,
+     "stamina": 17,
+     "intellect": 17,
+     "crit_rating": 14,
+     "armor": 314,
+     "mp5": 2,
+     "spell_power": 14
+    }
+   },
+   "pct_per_point": 0.0003677694,
+   "gain_unit_points": 6.18891,
+   "expected": 0.00227609,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "shaman raid Hybrid Elemental/Enhancement: slot 0",
+   "mode": "raid",
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 20134,
+    "stats": {
+     "strength": 18,
+     "stamina": 18,
+     "intellect": 12,
+     "spirit": 12,
+     "crit_rating": 21,
+     "armor": 324
+    }
+   },
+   "new": {
+    "item": 252605,
+    "stats": {
+     "agility": 21,
+     "intellect": 38,
+     "crit_rating": 14,
+     "armor": 319
+    }
+   },
+   "pct_per_point": 0.0003581395,
+   "gain_unit_points": 16.94437,
+   "expected": 0.00606845,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "warlock raid Affliction: slot 6",
+   "mode": "raid",
+   "class": "warlock",
+   "spec": "Affliction",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 13253,
+    "stats": {
+     "intellect": 9,
+     "spirit": 8,
+     "armor": 53,
+     "spell_power": 23
+    }
+   },
+   "new": {
+    "item": 18407,
+    "stats": {
+     "stamina": 9,
+     "shadow_damage": 33,
+     "armor": 55
+    }
+   },
+   "pct_per_point": 0.0008539874,
+   "gain_unit_points": 7.00443,
+   "expected": 0.00598169,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "warlock raid Demonology: slot 6",
+   "mode": "raid",
+   "class": "warlock",
+   "spec": "Demonology",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 13253,
+    "stats": {
+     "intellect": 9,
+     "spirit": 8,
+     "armor": 53,
+     "spell_power": 23
+    }
+   },
+   "new": {
+    "item": 14146,
+    "stats": {
+     "intellect": 10,
+     "crit_rating": 28,
+     "armor": 60,
+     "spell_power": 9
+    }
+   },
+   "pct_per_point": 0.0007946668,
+   "gain_unit_points": 8.62541,
+   "expected": 0.00685433,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "warlock raid Destruction: slot 6",
+   "mode": "raid",
+   "class": "warlock",
+   "spec": "Destruction",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 13253,
+    "stats": {
+     "intellect": 9,
+     "spirit": 8,
+     "armor": 53,
+     "spell_power": 23
+    }
+   },
+   "new": {
+    "item": 14146,
+    "stats": {
+     "intellect": 10,
+     "crit_rating": 28,
+     "armor": 60,
+     "spell_power": 9
+    }
+   },
+   "pct_per_point": 0.000820422,
+   "gain_unit_points": 5.30228,
+   "expected": 0.00435011,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "warlock raid Hybrid Affliction/Destruction: slot 6",
+   "mode": "raid",
+   "class": "warlock",
+   "spec": "Hybrid Affliction/Destruction",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 13253,
+    "stats": {
+     "intellect": 9,
+     "spirit": 8,
+     "armor": 53,
+     "spell_power": 23
+    }
+   },
+   "new": {
+    "item": 14146,
+    "stats": {
+     "intellect": 10,
+     "crit_rating": 28,
+     "armor": 60,
+     "spell_power": 9
+    }
+   },
+   "pct_per_point": 0.0008484215,
+   "gain_unit_points": 10.3766,
+   "expected": 0.00880373,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "warrior raid Arms: slot 4",
+   "mode": "raid",
+   "class": "warrior",
+   "spec": "Arms",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 13944,
+    "stats": {
+     "strength": 12,
+     "stamina": 12,
+     "crit_rating": 28,
+     "armor": 174
+    }
+   },
+   "new": {
+    "item": 252484,
+    "stats": {
+     "strength": 33,
+     "agility": 18,
+     "crit_rating": 14,
+     "armor": 187
+    }
+   },
+   "pct_per_point": 0.0002777483,
+   "gain_unit_points": 45.4274,
+   "expected": 0.01261738,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "warrior raid Fury: slot 4",
+   "mode": "raid",
+   "class": "warrior",
+   "spec": "Fury",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 13944,
+    "stats": {
+     "strength": 12,
+     "stamina": 12,
+     "crit_rating": 28,
+     "armor": 174
+    }
+   },
+   "new": {
+    "item": 252484,
+    "stats": {
+     "strength": 33,
+     "agility": 18,
+     "crit_rating": 14,
+     "armor": 187
+    }
+   },
+   "pct_per_point": 0.0003221701,
+   "gain_unit_points": 43.70942,
+   "expected": 0.01408187,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "warrior tank Protection (tank): slot 4",
+   "mode": "tank",
+   "class": "warrior",
+   "spec": "Protection",
+   "point": "True Pre-BiS",
+   "old": {
+    "item": 10845,
+    "stats": {
+     "agility": 6,
+     "stamina": 14,
+     "defense_rating": 8,
+     "dodge_rating": 18,
+     "armor": 567
+    }
+   },
+   "new": {
+    "item": 12895,
+    "stats": {
+     "strength": 20,
+     "agility": 15,
+     "stamina": 27,
+     "defense_rating": 6,
+     "armor": 706
+    }
+   },
+   "pct_per_point": 0.000706,
+   "gain_unit_points": 27.44091,
+   "expected": 0.01937328,
+   "tolerance": 1e-06
+  },
+  {
+   "name": "measured: Spellweaver's Turban at True Pre-BiS",
+   "mode": "raid",
+   "class": "mage",
+   "spec": "Fire",
+   "point": "True Pre-BiS",
+   "character": "a level-60 Fire mage (the Fire page's talents) in her own pre-raid gear, 714 DPS in the page setting",
+   "current_hit_rating": 20,
+   "caps": {
+    "hit_rating": {
+     "cap_pct": 17.0,
+     "current_pct": 2.0,
+     "below": 1.59435,
+     "above": 0.0
+    },
+    "expertise_rating": {
+     "cap_pct": 6.5,
+     "current_pct": 0.0,
+     "below": 0.0,
+     "above": 0.0
+    }
+   },
+   "old": {
+    "item": 10041,
+    "stats": {
+     "intellect": 10,
+     "spirit": 12,
+     "armor": 58,
+     "spell_power": 21
+    }
+   },
+   "new": {
+    "item": 22267,
+    "stats": {
+     "spirit": 13,
+     "hit_rating": 10,
+     "armor": 73,
+     "spell_power": 33
+    }
+   },
+   "pct_per_point": 0.0007564716,
+   "gain_unit_points": 24.52205,
+   "expected": 0.01855023,
+   "tolerance": 1e-06,
+   "measured": [
+    0.017,
+    0.0187
+   ]
+  },
+  {
+   "name": "measured: Spellweaver's Turban at Easy Pre-BiS",
+   "mode": "raid",
+   "class": "mage",
+   "spec": "Fire",
+   "point": "Easy Pre-BiS",
+   "character": "a level-60 Fire mage (the Fire page's talents) in her own pre-raid gear, 714 DPS in the page setting",
+   "current_hit_rating": 20,
+   "caps": {
+    "hit_rating": {
+     "cap_pct": 17.0,
+     "current_pct": 2.0,
+     "below": 1.64121,
+     "above": 0.0
+    },
+    "expertise_rating": {
+     "cap_pct": 6.5,
+     "current_pct": 0.0,
+     "below": 0.0,
+     "above": 0.0
+    }
+   },
+   "old": {
+    "item": 10041,
+    "stats": {
+     "intellect": 10,
+     "spirit": 12,
+     "armor": 58,
+     "spell_power": 21
+    }
+   },
+   "new": {
+    "item": 22267,
+    "stats": {
+     "spirit": 13,
+     "hit_rating": 10,
+     "armor": 73,
+     "spell_power": 33
+    }
+   },
+   "pct_per_point": 0.0008062198,
+   "gain_unit_points": 23.89204,
+   "expected": 0.01926224,
+   "tolerance": 1e-06,
+   "measured": [
+    0.017,
+    0.0187
+   ]
+  },
+  {
+   "name": "measured: Rockfury Bracers at True Pre-BiS",
+   "mode": "raid",
+   "class": "mage",
+   "spec": "Fire",
+   "point": "True Pre-BiS",
+   "character": "a level-60 Fire mage (the Fire page's talents) in her own pre-raid gear, 714 DPS in the page setting",
+   "current_hit_rating": 20,
+   "caps": {
+    "hit_rating": {
+     "cap_pct": 17.0,
+     "current_pct": 2.0,
+     "below": 1.59435,
+     "above": 0.0
+    },
+    "expertise_rating": {
+     "cap_pct": 6.5,
+     "current_pct": 0.0,
+     "below": 0.0,
+     "above": 0.0
+    }
+   },
+   "old": {
+    "item": 16703,
+    "stats": {
+     "stamina": 10,
+     "intellect": 11,
+     "spirit": 5,
+     "armor": 35,
+     "spell_power": 5
+    }
+   },
+   "new": {
+    "item": 21186,
+    "stats": {
+     "stamina": 7,
+     "hit_rating": 10,
+     "armor": 42,
+     "spell_power": 27
+    }
+   },
+   "pct_per_point": 0.0007564716,
+   "gain_unit_points": 33.92035,
+   "expected": 0.02565978,
+   "tolerance": 1e-06,
+   "measured": [
+    0.0233,
+    0.0244
+   ]
+  },
+  {
+   "name": "measured: Rockfury Bracers at Easy Pre-BiS",
+   "mode": "raid",
+   "class": "mage",
+   "spec": "Fire",
+   "point": "Easy Pre-BiS",
+   "character": "a level-60 Fire mage (the Fire page's talents) in her own pre-raid gear, 714 DPS in the page setting",
+   "current_hit_rating": 20,
+   "caps": {
+    "hit_rating": {
+     "cap_pct": 17.0,
+     "current_pct": 2.0,
+     "below": 1.64121,
+     "above": 0.0
+    },
+    "expertise_rating": {
+     "cap_pct": 6.5,
+     "current_pct": 0.0,
+     "below": 0.0,
+     "above": 0.0
+    }
+   },
+   "old": {
+    "item": 16703,
+    "stats": {
+     "stamina": 10,
+     "intellect": 11,
+     "spirit": 5,
+     "armor": 35,
+     "spell_power": 5
+    }
+   },
+   "new": {
+    "item": 21186,
+    "stats": {
+     "stamina": 7,
+     "hit_rating": 10,
+     "armor": 42,
+     "spell_power": 27
+    }
+   },
+   "pct_per_point": 0.0008062198,
+   "gain_unit_points": 31.95139,
+   "expected": 0.02575984,
+   "tolerance": 1e-06,
+   "measured": [
+    0.0233,
+    0.0244
+   ]
+  },
+  {
+   "name": "measured: Sageblade at True Pre-BiS",
+   "mode": "raid",
+   "class": "mage",
+   "spec": "Fire",
+   "point": "True Pre-BiS",
+   "character": "a level-60 Fire mage (the Fire page's talents) in her own pre-raid gear, 714 DPS in the page setting",
+   "current_hit_rating": 20,
+   "caps": {
+    "hit_rating": {
+     "cap_pct": 17.0,
+     "current_pct": 2.0,
+     "below": 1.59435,
+     "above": 0.0
+    },
+    "expertise_rating": {
+     "cap_pct": 6.5,
+     "current_pct": 0.0,
+     "below": 0.0,
+     "above": 0.0
+    }
+   },
+   "old": {
+    "item": 11922,
+    "stats": {
+     "stamina": 12,
+     "spell_power": 66
+    }
+   },
+   "new": {
+    "item": 22383,
+    "stats": {
+     "stamina": 14,
+     "intellect": 6,
+     "hit_rating": 10,
+     "spell_power": 94
+    }
+   },
+   "pct_per_point": 0.0007564716,
+   "gain_unit_points": 46.0219,
+   "expected": 0.03481426,
+   "tolerance": 1e-06,
+   "measured": [
+    0.0409,
+    0.042
+   ],
+   "known_miss": "the formula reads 3.5-3.6% at the two points: she is far below the Easy Pre-BiS point (714 DPS against 814), where a unit point is a larger share of output; placing her below the Easy point is not in the rule"
+  },
+  {
+   "name": "measured: Sageblade at Easy Pre-BiS",
+   "mode": "raid",
+   "class": "mage",
+   "spec": "Fire",
+   "point": "Easy Pre-BiS",
+   "character": "a level-60 Fire mage (the Fire page's talents) in her own pre-raid gear, 714 DPS in the page setting",
+   "current_hit_rating": 20,
+   "caps": {
+    "hit_rating": {
+     "cap_pct": 17.0,
+     "current_pct": 2.0,
+     "below": 1.64121,
+     "above": 0.0
+    },
+    "expertise_rating": {
+     "cap_pct": 6.5,
+     "current_pct": 0.0,
+     "below": 0.0,
+     "above": 0.0
+    }
+   },
+   "old": {
+    "item": 11922,
+    "stats": {
+     "stamina": 12,
+     "spell_power": 66
+    }
+   },
+   "new": {
+    "item": 22383,
+    "stats": {
+     "stamina": 14,
+     "intellect": 6,
+     "hit_rating": 10,
+     "spell_power": 94
+    }
+   },
+   "pct_per_point": 0.0008062198,
+   "gain_unit_points": 47.27056,
+   "expected": 0.03811046,
+   "tolerance": 1e-06,
+   "measured": [
+    0.0409,
+    0.042
+   ],
+   "known_miss": "the formula reads 3.5-3.6% at the two points: she is far below the Easy Pre-BiS point (714 DPS against 814), where a unit point is a larger share of output; placing her below the Easy point is not in the rule"
+  },
+  {
+   "name": "measured: Channeler's Ring at True Pre-BiS",
+   "mode": "raid",
+   "class": "mage",
+   "spec": "Fire",
+   "point": "True Pre-BiS",
+   "character": "a level-60 Fire mage (the Fire page's talents) in her own pre-raid gear, 714 DPS in the page setting",
+   "current_hit_rating": 20,
+   "caps": {
+    "hit_rating": {
+     "cap_pct": 17.0,
+     "current_pct": 2.0,
+     "below": 1.59435,
+     "above": 0.0
+    },
+    "expertise_rating": {
+     "cap_pct": 6.5,
+     "current_pct": 0.0,
+     "below": 0.0,
+     "above": 0.0
+    }
+   },
+   "old": {
+    "item": 7553,
+    "stats": {
+     "spell_power": 13
+    }
+   },
+   "new": {
+    "item": 272406,
+    "stats": {
+     "intellect": 14,
+     "hit_rating": 10,
+     "spell_power": 9
+    }
+   },
+   "pct_per_point": 0.0007564716,
+   "gain_unit_points": 16.7931,
+   "expected": 0.0127035,
+   "tolerance": 1e-06,
+   "measured": [
+    0.0184,
+    0.019
+   ],
+   "known_miss": "replaces Band of the Unicorn (in the other ring slot, over Songstone of Ironforge: +0.64% / +0.76%); the ring adds 14 Intellect and her set holds 110 against the points' 134 and 172, so Intellect is worth more to her than at either point (the Turban and the Bracers, which each take 10-11 Intellect away, read a little high for the same reason)"
+  },
+  {
+   "name": "measured: Channeler's Ring at Easy Pre-BiS",
+   "mode": "raid",
+   "class": "mage",
+   "spec": "Fire",
+   "point": "Easy Pre-BiS",
+   "character": "a level-60 Fire mage (the Fire page's talents) in her own pre-raid gear, 714 DPS in the page setting",
+   "current_hit_rating": 20,
+   "caps": {
+    "hit_rating": {
+     "cap_pct": 17.0,
+     "current_pct": 2.0,
+     "below": 1.64121,
+     "above": 0.0
+    },
+    "expertise_rating": {
+     "cap_pct": 6.5,
+     "current_pct": 0.0,
+     "below": 0.0,
+     "above": 0.0
+    }
+   },
+   "old": {
+    "item": 7553,
+    "stats": {
+     "spell_power": 13
+    }
+   },
+   "new": {
+    "item": 272406,
+    "stats": {
+     "intellect": 14,
+     "hit_rating": 10,
+     "spell_power": 9
+    }
+   },
+   "pct_per_point": 0.0008062198,
+   "gain_unit_points": 19.08184,
+   "expected": 0.01538416,
+   "tolerance": 1e-06,
+   "measured": [
+    0.0184,
+    0.019
+   ],
+   "known_miss": "replaces Band of the Unicorn (in the other ring slot, over Songstone of Ironforge: +0.64% / +0.76%); the ring adds 14 Intellect and her set holds 110 against the points' 134 and 172, so Intellect is worth more to her than at either point (the Turban and the Bracers, which each take 10-11 Intellect away, read a little high for the same reason)"
+  },
+  {
+   "name": "measured: Weakness Analyzer at True Pre-BiS",
+   "mode": "raid",
+   "class": "mage",
+   "spec": "Fire",
+   "point": "True Pre-BiS",
+   "character": "a level-60 Fire mage (the Fire page's talents) in her own pre-raid gear, 714 DPS in the page setting",
+   "current_hit_rating": 20,
+   "caps": {
+    "hit_rating": {
+     "cap_pct": 17.0,
+     "current_pct": 2.0,
+     "below": 1.59435,
+     "above": 0.0
+    },
+    "expertise_rating": {
+     "cap_pct": 6.5,
+     "current_pct": 0.0,
+     "below": 0.0,
+     "above": 0.0
+    }
+   },
+   "old": {
+    "item": 22268,
+    "stats": {}
+   },
+   "new": {
+    "item": 272438,
+    "stats": {
+     "spell_power": 18
+    }
+   },
+   "pct_per_point": 0.0007564716,
+   "gain_unit_points": 18.0,
+   "expected": 0.01361649,
+   "tolerance": 1e-06,
+   "measured": [
+    0.0054,
+    0.0074
+   ],
+   "known_miss": "replaces Draconic Infused Emblem, whose worth is its Use effect (35 spell damage and healing for 10 s) and whose stats score 0; the effect is worth about 0.7% here (in the other trinket slot, over Eye of the Beast: -0.50% / -0.45%)"
+  },
+  {
+   "name": "measured: Weakness Analyzer at Easy Pre-BiS",
+   "mode": "raid",
+   "class": "mage",
+   "spec": "Fire",
+   "point": "Easy Pre-BiS",
+   "character": "a level-60 Fire mage (the Fire page's talents) in her own pre-raid gear, 714 DPS in the page setting",
+   "current_hit_rating": 20,
+   "caps": {
+    "hit_rating": {
+     "cap_pct": 17.0,
+     "current_pct": 2.0,
+     "below": 1.64121,
+     "above": 0.0
+    },
+    "expertise_rating": {
+     "cap_pct": 6.5,
+     "current_pct": 0.0,
+     "below": 0.0,
+     "above": 0.0
+    }
+   },
+   "old": {
+    "item": 22268,
+    "stats": {}
+   },
+   "new": {
+    "item": 272438,
+    "stats": {
+     "spell_power": 18
+    }
+   },
+   "pct_per_point": 0.0008062198,
+   "gain_unit_points": 18.0,
+   "expected": 0.01451196,
+   "tolerance": 1e-06,
+   "measured": [
+    0.0054,
+    0.0074
+   ],
+   "known_miss": "replaces Draconic Infused Emblem, whose worth is its Use effect (35 spell damage and healing for 10 s) and whose stats score 0; the effect is worth about 0.7% here (in the other trinket slot, over Eye of the Beast: -0.50% / -0.45%)"
+  }
+ ]
 }
