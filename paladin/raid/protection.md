@@ -152,12 +152,146 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 
 *2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which. Tank sets are chosen on tank value (threat and damage taken) in the community simulator, with the lists' pools and rules, the set bonuses and each list taking the list below's set when that is better; not yet for tanks: no-PvP and faction sets, a check against published lists, the hit line and the effect race (the next pass).*
 
-**Consumables:** Flask: Flask of the Titans (made by alchemists (recipe from General Drakkisath in Upper Blackrock Spire, or Pix Xizzix); about 20 gold); Food: Lobster Stew (made by cooks; about 12 silver); Potion: Major Mana Potion (made by alchemists; about 1 gold); Elixirs: Elixir of the Mongoose (made by alchemists; about 90 silver), Elixir of Lesser Fortitude (made by alchemists (trainer recipe); about 10 silver), Elixir of Holy Power (made by alchemists; about 45 silver), Greater Arcane Elixir (made by alchemists; about 1 gold), Elixir of Greater Defense (made by alchemists; about 11 silver), Gift of Arthas (made by alchemists; about 40 silver); Also: Juju Power (turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko)), Juju Might (turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko)), Ground Scorpok Assay (a Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok)), Rumsey Rum Black Label (fished; the auction house; about 3 silver). (Prices: on one realm's Alliance auction house, November 2026.) Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts). For more threat at less survival: Flask of Supreme Power (+4.9% / +4.9% tank value).
-
 **Notes on the lists:**
 
 - The Immovable Object: its block value changed in the simulator's data after this page's (79 to 66): re-chosen at the next update.
 - The simulator's own Default build: 1 (+0.40% against this page's 1), level within the 0.5% the pages use.
+
+## Consumables: raid ready
+
+> [!TIP]
+> **The seven core items give most of the gain.**
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion each pull.
+> The gains are tank value (threat and damage taken, weighted evenly), measured on 2026-12-12 in this page's True Pre-BiS tank set, 12,000 fights on two seeds.
+
+### Core
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.3% | 6 |
+| Ground Scorpok Assay | +25 Agility, 1 hour | +2.6% | 3 |
+| Major Mana Potion | restores mana, once a pull | +2.1% | 8 |
+| Elixir of Greater Defense | +450 armor, 1 hour | +1.8% | 3 |
+| Elixir of Holy Power | +40 holy damage, 30 min | +1.5% | 6 |
+| Greater Arcane Elixir | +35 spell damage, 1 hour | +1.3% | 3 |
+| Lobster Stew | +28 spell damage (Well Fed), 15 min | +1.0% | 12 |
+
+Each gain is the tank value you lose without the item, all the others on: threat and damage taken, weighted evenly. The gains do not add up.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Elixir of the Mongoose**: Alchemy.
+  You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
+- **Ground Scorpok Assay**: A Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok). It binds when picked up.
+- **Major Mana Potion**: Alchemy.
+- **Elixir of Greater Defense**: Alchemy.
+- **Elixir of Holy Power**: Alchemy.
+- **Greater Arcane Elixir**: Alchemy.
+- **Lobster Stew**: Cooking.
+
+</details>
+
+### Worth it
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Juju Power | +30 Strength, 30 min | +0.5% | 6 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Juju Power**: Turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko). It binds when picked up.
+
+</details>
+
+### Marginal
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.3% | 18 |
+| Gift of Arthas | +10 Shadow resistance, and a chance to weaken attackers (a proc), 30 min | +0.2% | 6 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Juju Might**: Turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko). It binds when picked up.
+- **Gift of Arthas**: Alchemy.
+
+</details>
+
+### Health
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Flask of the Titans | +1,200 health, 2 hours | health (not in tank value) | 2 |
+| Rumsey Rum Black Label | +15 Stamina, 15 min | health (not in tank value) | 12 |
+| Elixir of Lesser Fortitude | +120 health, 1 hour | health (not in tank value) | 3 |
+
+Tank value counts threat and damage taken, not health, so these read no gain in the model. Health is what carries you through a spike the healers have not caught up with: keep them for the hard pulls.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Flask of the Titans**: Alchemy. The recipe drops from General Drakkisath in Upper Blackrock Spire, or Pix Xizzix sells it.
+- **Rumsey Rum Black Label**: Fished; the auction house.
+- **Elixir of Lesser Fortitude**: Alchemy (trainer recipe).
+
+</details>
+
+### Shopping list for one raid night
+
+- [ ] 6 × Elixir of the Mongoose
+- [ ] 3 × Ground Scorpok Assay (turn-in)
+- [ ] 8 × Major Mana Potion
+- [ ] 3 × Elixir of Greater Defense
+- [ ] 6 × Elixir of Holy Power
+- [ ] 3 × Greater Arcane Elixir
+- [ ] 12 × Lobster Stew
+- [ ] 6 × Juju Power (turn-in)
+- [ ] 18 × Juju Might (turn-in)
+- [ ] 6 × Gift of Arthas
+- [ ] 2 × Flask of the Titans
+- [ ] 12 × Rumsey Rum Black Label
+- [ ] 3 × Elixir of Lesser Fortitude
+
+<details>
+<summary>Not in the model: raiders carry these too</summary>
+
+| Item | When you use it |
+|---|---|
+| Greater Fire Protection Potion | Onyxia's Lair (her breath and the whelps' fire). It shares the potion cooldown. |
+| Major Healing Potion | when a pull goes wrong. It shares the potion cooldown. |
+| Free Action Potion | against stuns and roots |
+| Heavy Runecloth Bandage | between pulls |
+| Greater Stoneshield Potion | +2,000 armor for 2 min on a hard-hitting boss. It shares the potion cooldown. Not raced yet. |
+| Elixir of the Phalanx | +500 armor, in the Health elixir's place. Not raced yet. |
+| Symbol of Kings | the Greater Blessings |
+
+Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+
+</details>
+
+<details>
+<summary>How this was chosen</summary>
+
+- **What was raced.** Each item was raced for its spot on tank value (threat and damage taken) in the consumable pass of 2026-11-29/30. A change that gives up a survival stat for threat is a pair, and the page keeps the survival item.
+- **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS tank set, the page setting (full raid, 180 s fights, in front of the boss), 12,000 fights on seeds 1 and 2, each item taken away in turn. Tank value weighs threat per second and damage taken per second evenly (the raid-tank profile).
+- **Raced against the set, not in it:**
+  - Elixir of Greater Fortitude for Elixir of Lesser Fortitude: +0.1% / +0.1% (seeds 1 / 2)
+  - Elixir of the Phalanx for Elixir of Lesser Fortitude: +0.3% / +0.3% (seeds 1 / 2)
+  - Elixir of the Phalanx for Elixir of Greater Defense: -1.8% / -1.8% (seeds 1 / 2)
+  - Greater Stoneshield Potion for Major Mana Potion: +6.2% / +6.2% (seeds 1 / 2)
+  - Dense Sharpening Stone added (main hand): +0.4% / +0.4% (seeds 1 / 2)
+- **What was left out, and why.**
+  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Explosives are an engineer's item, and never part of a page number.
+- **Durations.** From the simulator's spell data for Forever.
+- **Your own raid night.**
+  - Per hour of raiding: 0.5 Flask of the Titans, 2 Elixir of the Mongoose, 1 Elixir of Lesser Fortitude, 2 Elixir of Holy Power, 1 Greater Arcane Elixir, 1 Elixir of Greater Defense, 2 Gift of Arthas, 4 Lobster Stew, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 4 Rumsey Rum Black Label.
+  - Per boss pull: 1 Major Mana Potion.
+
+</details>
 
 ## Other builds of this spec
 

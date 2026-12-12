@@ -248,11 +248,135 @@ This set differs from True Pre-BiS outside the raid slots, in Shoulders (Spaulde
 
 **Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Easy Pre-BiS: [full raid](https://wowsims.com/forever/shaman/enhancement/#eJzEVU1oXFUUfue+nzlzMmYmt5Pk9lp1OhIdHk68700erXaRl6igC2kyKrizCabJg5oWJ0p2NlhQhmqku0QK1dQgYgNGEONCSlaxqyoS0W5KoBgLwYgwlbqR+2YSM6NuhNKzuO/d73znnvPxXbh0ACEDAnJQgGMwAafgNMDbABcAPgbgqTjLdPYwyMUkOpmEfI0SuHgexK/7yMHPp8X7IVl44RxQAi+/B+L3I+TgHydEDcjBxTHx2xGy8KPzQBb+OKuxhTFdmsAfLoE4q2urszr5WTVel/S6tZ0mB7+dEG9mySAL/1yCfJBZiwrrH6RVbXRo+74qsDPROWC10XnAlZcWRj4d+WngE0idjW4spG9470Y/L6Svw5loEGMJEMJX7AEVlPpUyVN+UQWBKinPUyrwlPL9wCsqf43BVWZusIsJOkid1H7baaPkC5Vocjz37BNDVWDI8kgOWcWSqlAnoXTIwq9viXySEmQXg96gQllKygTZBRNr5XyCbDKLfX+jFs7soKW96JXhBurvRa/tcL0Kde+iN98Q0JjDUxV+r9xPHW4aTc5GDU0h81DQIy1iQvADUv4jqXqkTWamNhqXpvP3UNsyYF2JgB1NPCfvp31uB1rcrpoMmU4Q8yu76loZ0MTQmloZVgtjptzKMFsY18rckuxxgx+SAfXyR1pNoVSeCD8ELeiXZ+q7Zb3DLyJtGPBHZZEybjsCNzfA0MoJvA0Q1PVcNDl+Yiz3/Mir42NTufLJqZGp6OQk75EPxgV2c0E7pQaOPrVLE6b7DvznGV0yO8jJLth4dTgDWguZ6pUKJ1m/M9+/BbxP+vQw76HkFUtDK7cECbcLgbetxm6sxG7E7QN9QoFw83XeJuvXIIFLwzwlSSI5BRvnasJdh+YR+bA8Sk/yQepys+jw5E3UfVZnGoeWKL0MqcYwLGMLoG63E21urzJtJs0z3cjCrXLDjK1yc8dmmea/y2wa+H9p9jv3GM7xO6tu9iZbg2328oxpxJENb4Ojbz1CftZMasg4fTzs0F/D6A33z8/p+Kb/4PE41vv9TSasXL97mRl3JabCnb87Gg9duuN9HovX8sVwoAGEx/QjMgfxxrje75r4ZffgnrdGwWEI4WkYghdhAk7BNExbfw0A3Zv8fg==); True Pre-BiS: [full raid](https://wowsims.com/forever/shaman/enhancement/#eJzEVV1oHFUUnnNnZufsyW52crtJbq9VtyvRZXDjzGyGVvuQzaqgD9JkVfDNJtimA5qWbpCADzZYUII/4EMw8UVNH0RrwIhiFIrkKQ0oi0hQ+1IixVhYrQhbaBHkzm7i7qovQul5mLn3O98953x8Fy7tQ7BBQAZycASOw0k4DfAKwDsA7wPwRJRlKnsQ5Lk4xmxLvkAWfl1Lit/2UAw/mRHfx8jAL2tJsvDtqi3+OEQWVmtJ8VM3WXihlhS/K+SbWlK8lCYDNyLm+U9TjQJvnRIflsjAP+eBDJyv2mTgD9H642UgC2/Mg/j1EGlk4I1lyAb2epjbfDfl1idGr94+B+xM+Caw+sQi4OrTS+Pnxn8c+QASr4aXl1KXvdfDn5dSl+BMWMJICBThC3anGxSG3ILn+nk3CNyC63muG3iu6/uBl3f9dQZVpm+xsxbtp17qvh7roviTlXBqMvPYg6NzwJBlkWJk5AtuhXoJpdJ//prIxskiMx8MBhVKU1xaZOZ0rJezFpmk54f+Rg2c3UELrejGWBP1W9GLO1yvQv276JUXBTTn8NwKv03upR4nhTpnE5qikH4gGJAGMSH4Pin/kXQHpEm6XZ+IjqaySepaAWwoEbCjiWfkHbTH6UGDm3M6Q6YSxPzKrrpOBrQxlKZOhtHBmC13MvQOxsUyNyR7QOMHZECD/N5OUyiRJcL3QAn65dHGbkXt8LNQGQb8Ppkn2+lG4PoWaEo5gbcFgvoeD6cmnz2aeWL81OTR6Uz5xPT4dHhiig/Iu6IDZvuBbkqMHH54lyZ05zX4zxp9Ml3iZOZMrI7ZoLSQ7j5X4SQbd+a7l4EPSZ/u4QMU3zAUtHpNkHD6EHjXWuTGauRG1D5QFXKE28/zLtm4BhYuj/GEJIkUy5m4UBfOJrSPyMfkYXqIl6jPSWOMx6+g6rM22yxaoNQKJJrDMNsUQP1OL5rcXGPKTFpkqpGBtXLTjFq5vWO7TP3fZbYN/L80+70thnP81miYvc3W4Sp7ZlbXokgXr0NM3XqE7Bt6XEHa6WPFHvXXtMHi3sUFFReG9x+LYnPY32bCyAw7XzHtlsR0cWd1U+Puj256n/ujb/lscaQJFI+op2QBoo12adjR8fP+UsuL48JBKMIjMApPwXE4CTMwY/w1AEiMAbs=); True BiS: [full raid](https://wowsims.com/forever/shaman/enhancement/#eJzEVV1oHFUUnnNnZufsyf5MbjfJ7bXqdiW6DG6cmc3Qah+yiQr6IE1WBd9sgm06oGnpBumDYIMFJVQLPgQTH/xJH0RswYBifBDJUxpRFpGgVrBEi7GwWhG2UBHkzm7i7qovQuh5mLn3O98953x8Fy7tQbBBQBbycAiOwnE4BfASwJsA7wDwRJRlKrsf5Pk4xmxLPkcWfl5Lil93kYU/ngXxdYwM/KyWJAtfr9ri9wNkYbWWFD+kyMKLtaT4TSFf1JLihQwZuBYxz3xnqwoxfO2E+D5FBv45B2TgXNUmA9+/oNbfzAFZ+McciF8OkEYGvvEB5AJ7Ncyvv5V26xOj126dBXY6fBVYfWIBcPnJxfH3xr8dfhcSZ8Iri+kr3ivhT4vpy3A6HMFICZTgY3a7GxQH3aLn+gU3CNyi63muG3iu6/uBV3D9VQZVpm+wcxbtpR5K3Yh1UfzxSjg1mX3k/tFZYMhySDEyCkW3Qj2EUun/5LrIxckisxAMBBXKUFxaZOZ1rJdzFpmkFwb/Rg2c2UKLrejaWBP1W9FLW1yvQn3b6NXnBTTn8NwKv0Xupm4njTpnE5qikL4v6JcGMSH4Hin/kXT7pUm6XZ+IjqZzSepaAmwoEbCliWflbbTL6UaDm7M6Q6YSxPzKtrpOBrQxlKZOhtHBmCl3MvQOxqUyNyS7T+P7ZEAD/O5OUyiRI8K3QQn6+eHGbknt8MNQGQb8Hlkg20khcH0DNKWcwNsAQb2PhlOTTx/OPjZ+YvLwdLZ8bHp8Ojw2xfvlHdEBs/1AihLDBx/cpgndeRn+s0avzIxwMvMmVsdsUFpId5+pcJKNO/PVi8AHpU938X6KrxkKWr4uSDi9CLxrJXJjOXIjah+oCnnCzWd5l2xcAwsvjPGEJIkUy5s4XxfOOrSPyMfkQXqAj1Cvk8EYj19F1Wdlplm0SOklSDSHYbYpgPqcHjS5ucKUmbTAVCMDa+WmGbVye8d2mfq/y2wb+H9p9ntaDOf4pdEwe5OtwjX21IyuRZEp3YCYuvUIubN6XEHaqSOlbvXXtIHS7oV5FReH9h6JYn3I32TCyA45nzLtpsR0aWu1o3Hn+R3vc2/0LZ8rDTeB0iH1lsxDtNEuDzk6ftQ30vLkuLAfSvAQjMITcBSOw0k4afw1AGXxAbg=).
 
-**Consumables:** Flask: Flask of Supreme Power (made by alchemists (recipe from Scholomance or Pix Xizzix); about 21 gold); Food: Bear Bruscitti (cooked; the recipe drops in Winterspring; about 14 silver); Potion: Major Mana Potion (made by alchemists; about 1 gold); Conjured: Demonic Rune (binds when picked up: dropped by satyrs and demons, best at the Jadefire camps in Felwood; Classic's drop, not checked in Forever); Elixirs: Elixir of the Mongoose (made by alchemists; about 90 silver), Greater Mageblood Elixir (made by alchemists; the recipe needs Honored with the Azeroth Commerce Authority (Alliance) or Durotar Supply and Logistics (Horde); about 1 gold), Elixir of Fire Power (made by alchemists; about 60 copper), Greater Arcane Elixir (made by alchemists; about 1 gold), Elixir of Nature Power (made by alchemists; the recipe needs Honored with the Azeroth Commerce Authority (Alliance) or Durotar Supply and Logistics (Horde); about 1 gold); Also: Juju Power (turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko)), Juju Might (turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko)), R.O.I.D.S. (a Blasted Lands turn-in (the quests Snickerfang Jowls and Rage of Ages)); Dragonbreath Chili; Main hand: Windfury Weapon (your imbue) with Shadow Oil (about 27 silver) on top. (Prices: on one realm's Alliance auction house, November 2026.) Bear Bruscitti or Smoked Desert Dumplings (the same food); Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts); Eat Dragonbreath Chili last, after your food. Not in Forever today: Elemental Sharpening Stone (-1.2% / -1.1%).
-
 **Notes on the lists:**
 
 - Spiritcaller Leggings: its stats changed in the simulator's data after this page's (no expertise now, 11 spell power and 11 healing instead; Strength 16 to 18, Agility 14 to 12, Intellect 15 to 14): re-chosen at the next update.
+
+## Consumables: raid ready
+
+> [!TIP]
+> **The seven core items give most of the gain; the flask alone is worth about 6%.**
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
+
+### Core
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Flask of Supreme Power | +150 spell damage, 2 hours | +5.8% | 2 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.5% | 6 |
+| Shadow Oil | a chance on hit to deal Shadow damage (a proc), 30 min | +2.3% | 6 |
+| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +1.8% | 18 |
+| Greater Arcane Elixir | +35 spell damage, 1 hour | +1.3% | 3 |
+| Juju Power | +30 Strength, 30 min | +1.2% | 6 |
+| R.O.I.D.S. | +25 Strength, 1 hour | +1.1% | 3 |
+
+Each gain is what you lose without the item, all the others on. The gains do not add up.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Flask of Supreme Power**: Alchemy. The recipe comes from Scholomance or Pix Xizzix.
+- **Elixir of the Mongoose**: Alchemy.
+  You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
+- **Shadow Oil**: Alchemy.
+  Dense Sharpening Stone instead, if your main hand weapon is a blade (sword, axe, dagger or polearm): it does not fit this set's The Unstoppable Force. Not raced.
+- **Dragonbreath Chili**: Cooking.
+- **Greater Arcane Elixir**: Alchemy.
+- **Juju Power**: Turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko). It binds when picked up.
+- **R.O.I.D.S.**: A Blasted Lands turn-in (the quests Snickerfang Jowls and Rage of Ages). It binds when picked up.
+
+</details>
+
+### Worth it
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Major Mana Potion | restores mana, once a pull | +0.9% | 8 |
+| Bear Bruscitti | +20 Strength (Well Fed), 15 min | +0.8% | 12 |
+| Elixir of Nature Power | +40 nature damage, 30 min | +0.8% | 6 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.7% | 18 |
+| Demonic Rune | restores mana (costs some health), once a pull | +0.4% | 8 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Major Mana Potion**: Alchemy.
+- **Bear Bruscitti**: Cooked; the recipe drops in Winterspring.
+- **Elixir of Nature Power**: Alchemy. The recipe needs Honored with the Azeroth Commerce Authority and Merchant's Favor (not confirmed).
+- **Juju Might**: Turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko). It binds when picked up.
+- **Demonic Rune**: It binds when picked up. It drops from satyrs and demons, best at the Jadefire camps in Felwood (Classic's drop, not checked in Forever).
+  Dark Rune is the one you can buy on the auction house: it does the same and shares the Demonic Rune's cooldown, so carry one of them.
+
+</details>
+
+### Marginal
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Elixir of Fire Power | +10 fire damage, 30 min | +0.1% | 6 |
+| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | about 0 | 6 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Elixir of Fire Power**: Alchemy.
+- **Greater Mageblood Elixir**: Alchemy. Nina Surefire in Redridge Mountains sells the recipe for 120 Merchant's Favor, and it needs Friendly with the Azeroth Commerce Authority (Wowhead Forever, read 2026-12-11).
+
+</details>
+
+### Shopping list for one raid night
+
+- [ ] 2 × Flask of Supreme Power
+- [ ] 6 × Elixir of the Mongoose
+- [ ] 6 × Shadow Oil
+- [ ] 18 × Dragonbreath Chili
+- [ ] 3 × Greater Arcane Elixir
+- [ ] 6 × Juju Power (turn-in)
+- [ ] 3 × R.O.I.D.S. (turn-in)
+- [ ] 8 × Major Mana Potion
+- [ ] 12 × Bear Bruscitti
+- [ ] 6 × Elixir of Nature Power
+- [ ] 18 × Juju Might (turn-in)
+- [ ] 8 × Demonic Rune
+- [ ] 6 × Elixir of Fire Power
+- [ ] 6 × Greater Mageblood Elixir
+
+<details>
+<summary>Not in the model: raiders carry these too</summary>
+
+| Item | When you use it |
+|---|---|
+| Greater Fire Protection Potion | Onyxia's Lair (her breath and the whelps' fire). It shares the potion cooldown. |
+| Major Healing Potion | when a pull goes wrong. It shares the potion cooldown. |
+| Free Action Potion | against stuns and roots |
+| Heavy Runecloth Bandage | between pulls |
+| Limited Invulnerability Potion | to drop a boss's attention |
+| Ankh | Reincarnation |
+
+Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+
+</details>
+
+<details>
+<summary>How this was chosen</summary>
+
+- **What was raced.** Each item was raced against the other items for its spot in the official simulator, full raid, two seeds, in the consumable pass of 2026-11-29/30.
+- **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
+- **Raced against the set, not in it:**
+  - Dark Rune for the Demonic Rune: about 0 / about 0 (seeds 1 / 2)
+  - Kreeg's Stout Beatdown added: -0.2% / -0.2% (seeds 1 / 2)
+  - Dense Weightstone for Shadow Oil (main hand): -1.6% / -1.6% (seeds 1 / 2)
+  - Elixir of the Sages added: about 0 / about 0 (seeds 1 / 2)
+- **What was left out, and why.**
+  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Explosives are an engineer's item, and never part of a page number.
+- **Durations.** From the simulator's spell data for Forever.
+- **Your own raid night.**
+  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Greater Mageblood Elixir, 2 Elixir of Fire Power, 1 Greater Arcane Elixir, 2 Elixir of Nature Power, 4 Bear Bruscitti, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 2 Shadow Oil.
+  - Per boss pull: 1 each of Major Mana Potion, Demonic Rune.
+
+</details>
 
 ## Other builds of this spec
 

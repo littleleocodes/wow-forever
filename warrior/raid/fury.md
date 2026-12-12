@@ -322,11 +322,119 @@ This set differs from True Pre-BiS outside the raid slots, in Hands (Timbermaw B
 
 **Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Easy Pre-BiS: [full raid](https://wowsims.com/forever/warrior/dps/#eJzEV11sFNUX3zMzO3v3FMpyKXR7C//cf0NwuzD1zuxOvzDplojxI0bURAgvZdudsqvQXWe2oU18gOoDASIoxshKQv0gwSoaihElSowaAyY8+ELU+GCKD7yYkPhijEnNvexSWXgwpKz3YebMnHvn/j7OnMngagIxiAOHBOyAPJRgL8B+gGmAUwB0icpqMtsL7OwqYsSA+Rgh701DfK4JdXJ2AnUyn0OTHM/Hf9+IOvljF5pkvxc/Z6JB3n4V0CCXjgOa5HxBLjHJ4d3xQxk0yJkDMvfNEXk886E8/nZ9GZrkkBd/sQVNclCdDXL0MHR0xr4tJH49AVuuDm+7OnwAtKlCBZo+G3on+0H2p8ETJ2EGtEOF6zBV2EQUZsjAeY2nnJRICTslhGM5rnBTQgjXdhxbCCdlW85FzZjTvmihLwEdyZZ2DRVLZe4Ip9uybUv09vORfHZsp5fjRZ9nczkvx4cneTnvcb9YzpYLxTEeeFl/JM8Tgefx0XF/0srtsfxsIWfVZlg3ZnQ9GxTHOtkaXJ5cRkyqPRpiEQyjnhIBI2gmDHLlPNAfgI4E42M5zx/aOZ71c0O2I9L9PHiuUAr4nnxhl8ezY5N880SpGHh80N9d9PlIsTTJCwEvjilk5ay/0yvzxHgpKPtedjfv6ekVw3Z61N7ANz9jCcft7mTP4yjNYYra2J5sIzpt/gqaMJwIk8vbqRYLszDqCDbSjhg2z1ZTF7bKFFod67GT3Yets9CCzXy+NqA2YcksRFGvXkmSNx4bZRH52NjrT1NkhJloxL5/BeibtwkvLOEsvvBpXM86lfjGgvhpN8CWJK36gUjQdGy7yw0kUnJqB/0fAcbqV9nV/Lml9I07oe9bfPS2krwOR0oESJOxKnqCJhp2WgTMQC3OaA9z70TZEbdRttOKsnxbf54G6rLUv91NFq808vOTd7Vs38d3vaxYr7ttifTi667qlBw9+iR9/w5Op+zF3/FBfID24zq2FrFCIqjH5tfHWC3et2EhnirEGMaSzdIjPyRxoma7VfNfaMxLtbLetrQb9IdoqTEvRVTuyZvJkaV0BVuO4e80jYCslUSYfPIW1NoMOXNqIX75ryfoQWiMOmuxLdlKwrRpBm52eAkINREsQB9kA2jT+5WVYarPQajWfdtZm7prLhicFjWaiIRDIkx+nAZ6ukEfr4dwI+3DNcn2elKqc9pdtuMGGE+uImGKM1BjeAO5oygndHK5j07V4xV9lnMP8LarFqIr+VTDcpwuV6pL5lvoIwTYZkVIfgLrCKnZsisiS8br6NzMSWLk6yNAj0NjCt7FBF2nSgJuKZRqo6yx7O7pclkUIxwShHy0nU41qDxuk7u7Z0HuC9CYjr0VH6ePqR4qnTNpdAakTbJKo5VINcTVSUbMW1zFSqQWY9MckbUN5LVpuGlyK1uJSzoQySzICqqsUMwqK+L6Ne0iXNdy+/SQGi2ZGa0JoxghegLEn9BxWI/K+6G9o5nl8hwKdWXaKsfkuDTw/1E1rgw417S4wQeSX2qh/2SUM7Xono51p+/5Pn3q+NS7mcHqjcwO+UdzDNRF6JeBpE4+bd30jx8fAb2QgYdhC2yDPJRgAiaMvwcAXKnqKg==); True Pre-BiS: [full raid](https://wowsims.com/forever/warrior/dps/#eJzEV11sFNUX3zMzu3v3FJbpbaHTW/jn/huC24Wpd2Z3+oVJt0SMHzGiJkLwoWy7W7oK3XVmG9rEByg+GDWKwRBYjdQICamCoRIVosQgMWggwZgQMBoJ+ECiiRjfjAZzh11WFh4MKet92D0z5869v49zz2RwMQEdDOAQgw0wCgXYCvAiwDTAAQA6z88qMtsD7MQiounAtgKGyMUh49cmDJEPJ4zzIdTIt6d1DJO3z+rG7ysxTE4eWWBcjmKYbN8Dxg8yOHlaN7Y3o0Z2npUzfzsEcoEwOXqi0fgxihr5axegRnaf1VEjhw/J+MIuudO+p41f5AJXD4EMVPLzUHuH/mUu9tNeWHN5aN3loZdAmcqVoOHo4Lvp99PfDezdDzOgvJK7ClO5VcSnACk4pvCEnRAJYSWEsE3bEU5CCOFYtm0JYScs0z6laJeUz5rpC0CH04VNg/lCkdvC7jItyxQ9fXx4ND22MZvheZenM5lshg9N8uJolrv5YrqYy49xL5t2h0d5zMtm+ci4O2lmtphuOpcxKzPM6zM6n/HyYx1sCTbGF5AQVR4OsDAGUU0IjxEMxTRy7hjQ80CHvfGxTNYd3DiedjODli2Sfdx7Nlfw+JbR3KYsT49N8tUThbyX5QPu5rzLh/OFSZ7zeH7MR1ZMuxuzRR4bL3hFN5vezLu7e8SQlRyxVvDVT5nCdro62HM4QjOYoBa2xVuJSqMnoAGDsSA5s54qepAFUUWwkLbrGJ0tp46vlSk025djB7sHW2ahGaP8WmVAZcK8WYigWr6SJK8vG2Fhuay+60mKjLAQavo3rwN98xbhhSnsuRc+ictZhy++VhU/6XjYHKdlPxAJhmzL6nQ8iZQc2ED/R4Cx2qescv7j+XT37dD3zj16y5e8BkdCeEjjehk9wRBqVlJ4TEPFYLSbObejbItbKFtJn7I8099PA3VY4t/uJotXGvnp/jt6bNuRO34sX6u7ZYrk3Ovu1ynZufNx+t5tnE5Yc7/j/Xgf7cNlbCliiYRR1a8t11kl3raiGk/ldIZ6PCo9cgMSJyqWUzb/+focqoW1tiUdry9AC/U5FBG5J4+SHfNpE2vE4NeKQkDWSixIPnoHKm2GHD5QjV/98zH6MtRHnaXYGm8hQdowAzc6vASEivCq0AdYP1r0Xt/KIFUvQaDSfdtYq383VDU4KSo0EQmHWJBcmAZ6sE4vrwdwJe3FJfG2WlJ+57Q6Ldvx0IgvIkGKM1BheB257VOOqeRML52qxSt6Tfsu4G3zW4jqy+c3LNvudKS65FozfYgAW+0Tkq/AGkL+bNkVkcWNGjo3cpIY+WIH0LegPgXvYIwu80sCbiqUcqOssOzq7nRYBMMcYoR8sJ5O1ak8bpG7q7sq93GoT8dei4/SR/weKp0L0cgMSJtklUZK4XKIi+OMhG5yFUvhSowNl4isbSBvTMMNk1vYQpzXjkhmQVZQqclnVmoy1CvKKbiqZLapAX80p2aUBoxgmKgxEH9A+2tqRN4PbB1JNcr/QKAz1VraI8dX/f8f8ce5fvuKYmi8P/65EvhPRjFVie7qWHbwru/T6/8+sS81UL6R2iA/cPaAfxG42B9XySctq/7xHSSgB1LwIKyBdTAKBZiACe3vAQC6KfG/); True BiS: [full raid](https://wowsims.com/forever/warrior/dps/#eJzEV19sU1UY73fvbXv6Dcrd2WB3Z2COC8GucOe5t737h8k6IsY/MaImQngZ3drRKqy1twss8YENTIwawaBEKgkzSEKmYFiIClFigBg0kugLAcVIgAceTMT4ZjSYc9dSKTwYMup5aL97v3PP+f35zndzcTEBHQzgEIENkIE8bAN4DWAK4BAAnedlFZntAXZ6EdF0YBOAAXJ5yPitCYPk2k4wLgRQI6VLOgbIvozxx0oMkjPHFhhXwxgk2/eC8bMMznynG9ubUSO7v9cxSH4/ArMLHD/VaPwSRo38vQdQJTuGUCNHjwBq5OIewCC5cQSMX+UCP73aKAONHHgX2jv0r7ORa/thzdWhdVeHXgdlMluChuODB5IfJ38c2H8QpkF5M3sDJrOriMcBEnBC4TE7JmLCiglhm7YjnJgQwrFs2xLCjlmmfVbRrihfNtMdQIeT+U2DuXyR28LuMi3LFD19fDiTHN2YTvFcgSdTqXSKD43zYibNC7lispjNjXI3nSwMZ3jETaf5yFhh3ExtMQvJbMqszDBnZ3S+6OZGO9gSbIwuIAGqPOljQfSjGhMuIxiIaOT8CaAXgA67Y6OpdGFw41iykBq0bBHv4+5L2bzLt2Sym9I8OTrOV2/N59w0HyhszhX4cC4/zrMuz416yIrJwsZ0kUfG8m6xkE5u5t3dPWLIio9YK/jqF0xhO10d7GUcoSmMUQvboq1EpeFT0ID+iJ+cW08V3c/8qCJYSNt1DM+UUyfXyhSa7cuxgz2ELTPQjGF+szKgMmHeDIRQLV9JkrPLhlhQLqvveZ4iIyyAmv7D20Dfv0N4YQp77oWP43LW4YmvVcWPOy42R2nZD0SCAduyOh1XIiWHNtAHCDBW+5RVzn82n753N/S9c4/e8iSvwRETLtKoXkZPMICaFRcu01AxGO1mzt0o2+IOylbcoyzP9KUpoA6L/dfdZPFKI784eE+PTRy758dytbpbpojPve5enZLdu5+lH93F6Zg19zs+io/QPlzGliKWSBBV/eZynVXiiRXVeDKrM9SjYelRwSdxomI5ZfNfqc+hWlhrW9xx+3w0X59DEZJ78jDZNZ82sUb0f6soBGStRPzk0w+g0mbI0UPV+K2/nqFvQH3UWYqt0Rbipw3TcKvDS0CoCLcKfYD1o0Uf9qz0U/UK+Crdt421encDVYPjokITkXCI+MnFKaCH6/TyegxX0l5cEm2rJeV1TqvTsh0Xjegi4qc4DRWGs8htj3JEJed66WQtXtFr2vcBb5vXQlRPPq9h2XanI9UlN5vpEwTYao+QfAXWEPJmy66ILGrU0LmVk8TI6V1A90F9Ct7BCF3mlQTcVijlRllh2dXd6bAQBjlECPlkPZ2sU3ncIXdXd1Xuk1Cfjr0Wn6ZPeT1UOhegoWmQNskqDZWC5RAXRxkJ3OYqloKVGBuuEFnbQN6Zglsmt7CFOK8dkcyArKBSk8es1GSo15WzcENJTag+bzQnppUGDGGQqBEQf0L7TjUk7/u2jSQa5b/P15loLe2V45v+B0e8cb7fvq4YGu+PfqX4/pdRTFSi+zqWHb7v+/R6v899mBgo30hskF84e8G78F3uj6rk85ZV//oQEtADCXgc1sA6yEAetsJW7Z8BAPgg8TQ=).
 
-**Consumables:** Flask: Flask of the Titans (made by alchemists (recipe from General Drakkisath in Upper Blackrock Spire, or Pix Xizzix); about 20 gold); Food: Smoked Desert Dumplings (cooked; the recipe is a quest reward in Silithus (Kitchen Assistance); about 22 silver); Potion: Mighty Rage Potion (made by alchemists; about 84 silver); Elixirs: Elixir of the Mongoose (made by alchemists; about 90 silver); Also: Juju Power (turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko)), Juju Might (turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko)), R.O.I.D.S. (a Blasted Lands turn-in (the quests Snickerfang Jowls and Rage of Ages)), Rumsey Rum Black Label (fished; the auction house; about 3 silver); Dragonbreath Chili; Main hand: Dense Weightstone (made by blacksmiths; about 6 silver); Off hand: Dense Weightstone (made by blacksmiths; about 6 silver). (Prices: on one realm's Alliance auction house, November 2026.) Bear Bruscitti or Smoked Desert Dumplings (the same food); Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts); Eat Dragonbreath Chili last, after your food. Not in Forever today: Elemental Sharpening Stone (+0.5% / +0.5%).
-
 **Notes on the lists:**
 
 - With a two-handed weapon: Fury — two-hander (20/31/0) in its own two-hander lists, 970 (-2.3% against dual-wield's 993).
+
+## Consumables: raid ready
+
+> [!TIP]
+> **The seven core items give most of the gain.**
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion each pull.
+> The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
+
+### Core
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.8% | 6 |
+| Mighty Rage Potion | +60 Strength and rage, 20 sec, once a pull | +3.1% | 8 |
+| Juju Power | +30 Strength, 30 min | +2.2% | 6 |
+| R.O.I.D.S. | +25 Strength, 1 hour | +1.8% | 3 |
+| Smoked Desert Dumplings | +20 Strength (Well Fed), 15 min | +1.4% | 12 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.3% | 18 |
+| Dense Weightstone | see its tooltip, 30 min | +1.0% | 6 |
+
+Each gain is what you lose without the item, all the others on. The gains do not add up.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Elixir of the Mongoose**: Alchemy.
+  You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
+- **Mighty Rage Potion**: Alchemy.
+- **Juju Power**: Turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko). It binds when picked up.
+- **R.O.I.D.S.**: A Blasted Lands turn-in (the quests Snickerfang Jowls and Rage of Ages). It binds when picked up.
+- **Smoked Desert Dumplings**: Cooked; the recipe is a quest reward in Silithus (Kitchen Assistance).
+- **Juju Might**: Turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko). It binds when picked up.
+- **Dense Weightstone**: Blacksmithing.
+  Dense Sharpening Stone instead, if your main hand weapon is a blade (sword, axe, dagger or polearm): it does not fit this set's Ironfoe. Not raced.
+
+</details>
+
+### Worth it
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Dense Weightstone | see its tooltip, 30 min | +0.4% | 6 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Dense Weightstone**: Blacksmithing.
+  Dense Sharpening Stone instead, if your off hand weapon is a blade (sword, axe, dagger or polearm): it does not fit this set's Persuader. Not raced.
+
+</details>
+
+### Marginal
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.3% | 18 |
+| Flask of the Titans | +1,200 health, 2 hours | about 0 | 2 |
+| Rumsey Rum Black Label | +15 Stamina, 15 min | about 0 | 12 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Dragonbreath Chili**: Cooking.
+- **Flask of the Titans**: Alchemy. The recipe drops from General Drakkisath in Upper Blackrock Spire, or Pix Xizzix sells it.
+- **Rumsey Rum Black Label**: Fished; the auction house.
+
+</details>
+
+### Shopping list for one raid night
+
+- [ ] 6 × Elixir of the Mongoose
+- [ ] 8 × Mighty Rage Potion
+- [ ] 6 × Juju Power (turn-in)
+- [ ] 3 × R.O.I.D.S. (turn-in)
+- [ ] 12 × Smoked Desert Dumplings
+- [ ] 18 × Juju Might (turn-in)
+- [ ] 12 × Dense Weightstone
+- [ ] 18 × Dragonbreath Chili
+- [ ] 2 × Flask of the Titans
+- [ ] 12 × Rumsey Rum Black Label
+
+<details>
+<summary>Not in the model: raiders carry these too</summary>
+
+| Item | When you use it |
+|---|---|
+| Greater Fire Protection Potion | Onyxia's Lair (her breath and the whelps' fire). It shares the potion cooldown. |
+| Major Healing Potion | when a pull goes wrong. It shares the potion cooldown. |
+| Free Action Potion | against stuns and roots |
+| Heavy Runecloth Bandage | between pulls |
+| Limited Invulnerability Potion | to drop a boss's attention |
+
+Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+
+</details>
+
+<details>
+<summary>How this was chosen</summary>
+
+- **What was raced.** Each item was raced against the other items for its spot in the official simulator, full raid, two seeds, in the consumable pass of 2026-11-29/30.
+- **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
+- **What was left out, and why.**
+  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Explosives are an engineer's item, and never part of a page number.
+- **Durations.** From the simulator's spell data for Forever.
+- **Your own raid night.**
+  - Per hour of raiding: 0.5 Flask of the Titans, 2 Elixir of the Mongoose, 4 Smoked Desert Dumplings, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 4 Rumsey Rum Black Label, 2 Dense Weightstone, 2 Dense Weightstone.
+  - Per boss pull: 1 Mighty Rage Potion.
+
+</details>
 
 ## Other builds of this spec
 

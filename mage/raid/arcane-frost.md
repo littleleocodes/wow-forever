@@ -247,12 +247,111 @@ This set also differs from True Pre-BiS outside the raid slots, in Chest (Sorcer
 
 **Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Easy Pre-BiS: [full raid](https://wowsims.com/forever/mage/dps/#eJzElk+IHMUXx6e6Z3drK7+fu+n867Q5vCxsnB23Jz09mWWzgewkihiDZtGD4sGkZrpmuqSna+iqySQXSRRRYkxC9JKIEEKEYFiFHMQNBIwQWAVBBM1VRDAegjGHoAgq1dObjeRqYh1mqt/3vXqfeu81NNmA0SiyEaAC2odC1EGHEHoToTMInUfI+l+qGlqdRs5H/8d4FDsJGcJ/zCP75ioyhF/7GNnv1UgenzmJiIkvHyBD+Pe3Vtq3ERnCV04g+9dtxMRXW8TE83UyiG81dVwef/K2dv+LEhMfrhMTn2iTPD53ApFBfLRtv7GaDOGjx5F9Q0ffisYmRhd54Ubk3a7PHTuLjiBz4fzISWTcrp9Gxk87PkT5o/wYv4kWzo/sxCkzqqFLxnqv4vv+Ft+rlD3PK3vVilutul61Ul000NfGih+MKyuIRYacAWLin9nYEBkgputL65u8NZ+nQcAC8D1/yi2X3fJWKHQlS2ZgLBQ94BJ2NRjspEnCWQKxUNATiQqBK2iKBJ5IhFRQKpVglwIeNxJGJZMQ0DZtMQhEzKB+EHxvHHohjxhwJYE2FN/PxiZm/nF0L2Qx28/0kbzFA5gTPZZMpgGPlqvjWabsYJ26DG0eT0JIJXTjgCXgg4SINdU2UCEDGXIWBUCDQEJ1OT2EIgokFCRvb9ZHbeYNtrfeZyi1BLRFwCIJdaHCiRI8IyARiiouYhBNEN1EQkgDaFCpgKtJkAI09EGQjCaNEPbTqMuCFEDRiMUKqAIPaNy39S9R73LNIJXodFigPSpeJnUEj5WEAle69DqkUnZTY3bexAyImMGOpEFjBn2Fx0qkNNr/eR4rljwi4bGQR1E/F1T9CrjboTo9DY/PPZfiNHU+tx25CeUBTJVTh6kpD3gMFJrdKIJUKUxNep4HTd4KlZxwgKwrrsGmNXwJDZI8vvDnnDNI8sTwZTZd1gVkvY7uGipvq+tPzywRP82l5BGTIHSa7CkdAt3XTiIak9Dq0kSH1w8C7SZ0l9wdi16sa02z+/S4CkVX3RPfnyDdHQlcORuJba0lw1/mNepXCzYZvoiybUr74x7rA2RR2on2io7K3gHP9Ssz0Ahp3GIBiESPUB9Gl/fOOGQNL0jGslrqcrlLutvXSy9LEU84NTLlbCFO0V6u3OUF2xk+bejtu9/uJmuLq7X2+R1tgJgE+U6mWxsch6wsjuC8ZdRzTvoGT3vj+haji9utvGPM5KyKUyYFa1PqZy77+d54ahqwjKeWTNV+u955yTr0QArwcEoweBeBJ9O7vfrbnLXGWbXUmfcv2an5l2u7rVfuBfP8fxtsPRktPpSBpYNc6Vfm6h7rCHoQAONkQ9HRAC/mHOuiMYLN5SKVy14Kc22PbV43FtFNIzhs5tK1pXZWjwoxMBo7bg5rU+5Qs7ZS/+dypdr606f0+mJ2YzNd38361w07D7PFz4zcf7JUbWl3X9em+fueZ2v6++y52o7MUNunPyZOofQh9/1s0cSfrtt51zeHh6ZRDT2J5tALKEQddAAdyP89AAIXBk4=); True Pre-BiS: [full raid](https://wowsims.com/forever/mage/dps/#eJzEll9oHNUXx/fOTrI3t7806fTXdjr24TSQulmz29nZbkgTaLZRxFq0QR8UH2zv7tzNXJnMXebe7bYPSlUEKdKKSqERQYpCsVahD2IKggpCFIQiaB8VsVghpf+w9knlzk6aSl9tvQ+7d873nnM+95wzMGQTRoPIRoDyaB8KUAsdQuhVhN5F6CRC1v8S1dDqOHIW+jEexM7zJIf/WOq3r6wlOfzyx8ierxET31zqJyZ++9wg6cWLkX1hNcnhq0v99tVJksPXlvrtHyeJiS8cRSSHf1/2vr7Ub384TUx87NwgyeK/KDHxJ8n29TmSw5c/QvbxGsnh68eQfWmSZPG1cGhkcJHnL4XujfrMkRPoMMounBx4Axk36vPI+HXnB8h8jR/hV9DCyYFpnOCjGjprbHQrnudt89xK2XXdslutFKvVolutVBcNdM5Y9bPxxSpikZzTQ7L4NzaUIz0kW/Sk9Z1pnTap7zMfPNcbK5bLxfJ2yLcliydgKBAd4BJ2NRhM0zjmLIZIKOiIWAXAFTRFDA/HQioolUqwSwGPGjGjkknw6RydZeCLiEH9IHjuMHQCHjLgSgJtKL6fDY1M/CN0J2AR2890SD7LfZgRHRaPJg4PlKvDaaY0sE5dhjkejUJAJbQjn8XggYSQNdUkqICBDDgLfaC+L6G6kh4CEfoS8pLPbdWhtvIG21vvMpRmBcwJn4US6kIFIyV4XEAsFFVcRCCaINqxhID60KBSAVejIAVo6IMgGY0bAeynYZv5CYCiIYsUUAUu0Khr616i3uaaQSrRajFfn6i4qdQSPFIS8lzp0muXSrmYGNN4IxMgIgY74waNGHQVHimR0OjzT/FIsfh+CQ8GPAy7uaDqVaC4A6rj4/DQzJMJTlPnK86FxZhyH8bKyYGxMRd4BBSa7TCERMmPjbquC00+Gyg54gDZUFiHs1bfWdRLTHzqzxmnl5jE8GQ6XdYpZL2Cbhsqd3vRG59YJn6MS8lDJkHoNOlTMgS6r61YNEZhtk1j7V4/CLQd011ydyQ6ka41Te/T4SoQbXWHf3eCdHckcOVsJra1nvR9Y2rUbxds0ncGpduE9pc91vvIorQV7hUtlb4DbtGrTEAjoNEs80HEeoS6MLq8t8YhbXheMpbWUperuKwXu3rpOSmiEadGxpxtxCnYK5X7bMF2+uYNvX3r+91kfeH/WvvyltZDsgR5TqpbmxyHrCkMYNMy6hkneYPH3WF9i8HFHZbpGBMZq+KUSd7akpzLrpzz3OHE1GMZjy6bqt12vfmsdeieFOC+hKD3NgJXJnd76eaMtc5Zu9yZd87aifny+d3WC3eCud6/DbaRDBZWp2DJIFe6lflqj3UY3QuAYbKp4GiAZzKOdcYYwNmVIpXLbgJzfo+dvWgsoiuG/2I2k6xttRN6VIiB0dDRbJ82ZQ41a2v0fyZTqm2cP67X11Obm8n6Ycq7aNgmTBU+NzL/yVK15d1dXVtO3/U825PfJ96r7UwNtX36u+I4Sh4yP00VsvjTDdO3fX64aBzV0CNoBj2NAtRCB9AB8+8BAGBIDs4=); True BiS: [full raid](https://wowsims.com/forever/mage/dps/#eJzEVl9oHEUYv9nb9CZT01y3tt2uffgaSL2c2eveXi+kCTTXKGIt2qAPig+2e7dz2ZHNzrEz12tftCqCFGlFpdCIoEWhWKvQBzEVQQUhFoQgaB98UMRihZT+0+qTyOxtmkpfbZ2Hu9nv9/35fb/vW1iyEaM8MhGgAtqLAtRCBxF6GaG3ETqBkHFXgmoKHUXWp30Y57H1HMnhPxf7zMtrSA6/+BEyZ2tEx1d/yBMdv7mQJzn8+2KfeX4VyeEri33mlXGSw1cX+8wfx4mOzx9BJIf/WAq/tthnfjBJdHx0QYWffQcRHX+8kCdZ/OoMyeFLHyLzWI3k8LWjyLw4TrL4ajgwlJ9nhYuhc70+dfg4OoSycyf6X0Pa9fos0n7d8T7SX2GH2WU0d6J/EicNoBo6o21wKq7rbnWdStlxnLJTrdjVqu1UK9V5DS1oK3/WvlhJDJKzekgW/0YHcqSHZG1XGN/qxind833qg+u4I3a5bJe3QaEtaDwGAwHvABOws0Fh0otjRmOIuIQOj2UATEKTx/BgzIWEUqkEOyWwqBFTT1ABvjfjTVPweUShfgBcZxA6AQspMCnAa0i2jw4Mjf0rdSegEd1HVUo2zXyY4h0aDycB95Wrg2mlNLEqXYYZFg1D4AloRz6NwQUBIW3KcZABBREwGvrg+b6A6nJ5CHjoCygINrNFpdrCGnRPvcuhNM1hhvs0FFDnMhgqwaMcYi49yXgEvAm8HQsIPB8anpDA5DAIDor0ARDUixsB7PPCNvUTAtILaSTBk+CAF3Vt3SbqbaY4CMlbLeorj4qTQi3OIimgwKSSXoVUynZiTPMNjQGPKOyIG15EoYuwSPKEjfJ/gkWSxvcKuD9gYditBVW3AvZ2qI6OwgNTjyd0mqqePRPascd8GCknDiMjDrAIPGi2wxASpDAy7DgONNl0IMWQBWR9cS3OGr1n0Aqi45N/T1kriE40V6TbZZxExkvopqVyttnu6NgS40eYECykArgqkz4lS6Dm2op5Yxim216swusHwGvH3k6xK+KdSGntpf10mAx4W94S390gNR0BTFqbiGmsI71ndUX1mzmT9J5G6TVh+8tu4z1keF4r3MNbMn0HHNutjEEj8KJp6gOP1Qp1ySh5b6xDOvCCoDTVUsllL+F2Fy89I3g0ZNXIiLWVWEVzWbnP5kyrd1ZT1ze+20XWFe9W2Jc3sB6SJci1UtzYaFlkdbEf64ZWz1jJGzzqDKou8vPbDd3SxjJGxSqTgrE58csu+7nOYGLqMbSHl0zV7rhef9o4eEcEuCdhsOImBo5IenvhryljrbVmaTJvnTET86Vzu4xnbyXmuP81sQ0kX1yVEksWudJV5qvdxiF0JwgMko1FSxF4KmMZp7V+nF0WqVx2EjLndpvZC9o8uqz5z2czydlaO65WhWgYDRzJ9ipT5mCztlr9ZzKl2obZY+p8PbGpmZzvJ9wLmqnDRPFzLfO/HFlbut3Ws/nUba+zLfl97N3ajtRQ26u+LI6h5CHz00Qxiz9ZP3nTB4iDRlENPYSm0JMoQC20H+3X/xkAbcYPgw==).
 
-**Consumables:** Flask: Flask of Supreme Power (made by alchemists (recipe from Scholomance or Pix Xizzix); about 21 gold); Food: Lobster Stew (made by cooks; about 12 silver); Potion: Major Spellblasting Potion (made by alchemists; the recipe needs Honored with the Azeroth Commerce Authority (Alliance) or Durotar Supply and Logistics (Horde); about 1 gold); Conjured: Demonic Rune (binds when picked up: dropped by satyrs and demons, best at the Jadefire camps in Felwood; Classic's drop, not checked in Forever); Elixirs: Elixir of the Mongoose (made by alchemists; about 90 silver), Greater Arcane Elixir (made by alchemists; about 1 gold); Also: Cerebral Cortex Compound (a Blasted Lands turn-in (the quests The Basilisk's Bite and Infallible Mind)); Main hand: Wizard Oil (made by enchanters; about 57 silver). (Prices: on one realm's Alliance auction house, November 2026.) The potion in a raid with mana support; solo or short of mana keep a mana potion; Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts).
-
 **Notes on the lists:**
 
 - Revelation was changed in the game on 2026-11-25 (it no longer lasts through a whole channelled spell, and rolls once per area spell, not once per target): its number here is from before that change; re-chosen at the next update. It changed again in Blizzard's hotfixes of 2026-12-08, which no simulator has yet.
 - Spell Piercing: this build's Arcane Subtlety already gives 15, past the bonus's floor of about 5 without any gear.
+
+## Consumables: raid ready
+
+> [!TIP]
+> **The seven core items give most of the gain; the flask alone is worth about 12%.**
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> The gains were measured on 2026-12-11 in this page's True Pre-BiS set, 12,000 fights on two seeds.
+
+### Core
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Flask of Supreme Power | +150 spell damage, 2 hours | +11.8% | 2 |
+| Greater Arcane Elixir | +35 spell damage, 1 hour | +2.5% | 3 |
+| Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.0% | 12 |
+| Wizard Oil | +24 spell damage on your main hand, 30 min | +1.7% | 6 |
+| Cerebral Cortex Compound | +25 Intellect, 1 hour | +1.4% | 3 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.3% | 6 |
+| Major Spellblasting Potion | +47 spell damage, 30 sec, once a pull | +1.1% | 8 |
+
+Each gain is what you lose without the item, all the others on. The gains do not add up.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Flask of Supreme Power**: Alchemy. The recipe comes from Scholomance or Pix Xizzix.
+- **Greater Arcane Elixir**: Alchemy.
+- **Lobster Stew**: Cooking.
+- **Wizard Oil**: Enchanting.
+  Scroll of Imbue Precision works on a staff only; with a staff it goes beside Wizard Oil, never in its place (-3.8% in the model with the Elemental Mage Staff (Spellblasting) in place of this set's weapons: behind the page's set); mages make them (Study, from a Light Feather; they come out of a Bundle of Scrolls), or on the auction house.
+- **Cerebral Cortex Compound**: A Blasted Lands turn-in (the quests The Basilisk's Bite and Infallible Mind). It binds when picked up.
+- **Elixir of the Mongoose**: Alchemy.
+  You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
+- **Major Spellblasting Potion**: Alchemy. The recipe needs Honored with the Azeroth Commerce Authority and Merchant's Favor (not confirmed).
+
+</details>
+
+### Worth it
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Mana Ruby (your own gem) | restores mana, once a pull | in every run (the model always uses your gems) | conjured |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Mana Ruby (your own gem)**: Your own spell, Conjure Mana Ruby. Conjure it before the raid and again after each use.
+  Demonic Rune or Dark Rune in its place: about 0 in the model; they share its cooldown, so buying or farming runes gains a mage nothing.
+
+</details>
+
+### Shopping list for one raid night
+
+- [ ] 2 × Flask of Supreme Power
+- [ ] 3 × Greater Arcane Elixir
+- [ ] 12 × Lobster Stew
+- [ ] 6 × Wizard Oil
+- [ ] 3 × Cerebral Cortex Compound (turn-in)
+- [ ] 6 × Elixir of the Mongoose
+- [ ] 8 × Major Spellblasting Potion
+- [ ] Mana Ruby, conjured before the raid
+
+<details>
+<summary>Not in the model: raiders carry these too</summary>
+
+| Item | When you use it |
+|---|---|
+| Greater Fire Protection Potion | Onyxia's Lair (her breath and the whelps' fire). It shares the potion cooldown. |
+| Major Healing Potion | when a pull goes wrong. It shares the potion cooldown. |
+| Free Action Potion | against stuns and roots |
+| Heavy Runecloth Bandage | between pulls |
+| Limited Invulnerability Potion | to drop a boss's attention |
+| Arcane Powder | Arcane Brilliance for the raid |
+| Light Feather | Slow Fall |
+
+Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+
+</details>
+
+<details>
+<summary>How this was chosen</summary>
+
+- **What was raced.** Each item was raced against the other items for its spot in the official simulator, full raid, two seeds, in the consumable pass of 2026-11-29/30.
+- **The gains.** Measured 2026-12-11: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
+- **Raced against the set, not in it:**
+  - Dark Rune for the Demonic Rune: about 0 / about 0 (seeds 1 / 2)
+  - the Demonic Rune taken away, your gems kept (the model uses a mage's gems in every run): about 0 / about 0 (seeds 1 / 2)
+  - staff + Scroll of Imbue Greater Flame + the oil: -4.6% / -4.5% (seeds 1 / 2)
+  - staff + Scroll of Imbue Greater Frost + the oil: -4.2% / -4.1% (seeds 1 / 2)
+  - staff + Scroll of Imbue Precision + the oil: -3.8% / -3.8% (seeds 1 / 2)
+  - staff + the oil, no scroll: -4.6% / -4.5% (seeds 1 / 2)
+  - Kreeg's Stout Beatdown added: -0.2% / -0.2% (seeds 1 / 2)
+- **What was left out, and why.**
+  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Explosives are an engineer's item, and never part of a page number.
+- **Durations.** From the simulator's spell data for Forever.
+- **Your own raid night.**
+  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 1 Greater Arcane Elixir, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil.
+  - Per boss pull: 1 each of Major Spellblasting Potion, Mana Ruby (your own gem).
+
+</details>
 
 ## Other builds of this spec
 

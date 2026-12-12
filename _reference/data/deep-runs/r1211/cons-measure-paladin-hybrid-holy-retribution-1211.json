@@ -1,0 +1,470 @@
+{
+ "date": "2026-12-12",
+ "started": "2026-12-12 00:06",
+ "ended": "2026-12-12 00:08",
+ "class": "paladin",
+ "spec": "Hybrid Holy/Retribution",
+ "entry": "shockadin-raid",
+ "build": "shockadin-holy-shock-raid",
+ "talents": "05025210221021--0523330110130033",
+ "pin": "9774cb9639",
+ "fights": 12000,
+ "seeds": [
+  1,
+  2
+ ],
+ "racials": "off",
+ "setting": "page setting (full raid), True Pre-BiS main set as pushed",
+ "set": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-prebis.gear.json",
+ "entry_from": "origin/main specs.json",
+ "rotation_same_as_origin": true,
+ "target": "Beast",
+ "consumables": {
+  "flaskId": 13512,
+  "foodId": 250069,
+  "potId": 250937,
+  "conjuredId": 12662,
+  "elixirIds": [
+   13452,
+   21546,
+   13454
+  ],
+  "extraIds": [
+   12217,
+   12451,
+   12460,
+   8410
+  ],
+  "mhImbueId": 3824
+ },
+ "base": {
+  "seed1": 915.83,
+  "seed2": 916.41
+ },
+ "rows": {
+  "-conjuredId": {
+   "dps": {
+    "seed1": 915.72,
+    "seed2": 916.08
+   },
+   "gain": {
+    "seed1": 0.00012,
+    "seed2": 0.00036
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 250069,
+    "potId": 250937,
+    "elixirIds": [
+     13452,
+     21546,
+     13454
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410
+    ],
+    "mhImbueId": 3824
+   }
+  },
+  "-elixirIds:13452": {
+   "dps": {
+    "seed1": 894.45,
+    "seed2": 894.88
+   },
+   "gain": {
+    "seed1": 0.0239,
+    "seed2": 0.02406
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 250069,
+    "potId": 250937,
+    "conjuredId": 12662,
+    "elixirIds": [
+     21546,
+     13454
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410
+    ],
+    "mhImbueId": 3824
+   }
+  },
+  "-elixirIds:21546": {
+   "dps": {
+    "seed1": 897.75,
+    "seed2": 898.31
+   },
+   "gain": {
+    "seed1": 0.02014,
+    "seed2": 0.02015
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 250069,
+    "potId": 250937,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     13454
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410
+    ],
+    "mhImbueId": 3824
+   }
+  },
+  "-elixirIds:13454": {
+   "dps": {
+    "seed1": 897.61,
+    "seed2": 898.17
+   },
+   "gain": {
+    "seed1": 0.0203,
+    "seed2": 0.02031
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 250069,
+    "potId": 250937,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     21546
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410
+    ],
+    "mhImbueId": 3824
+   }
+  },
+  "-extraIds:12217": {
+   "dps": {
+    "seed1": 897.34,
+    "seed2": 897.7
+   },
+   "gain": {
+    "seed1": 0.02061,
+    "seed2": 0.02084
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 250069,
+    "potId": 250937,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     21546,
+     13454
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8410
+    ],
+    "mhImbueId": 3824
+   }
+  },
+  "-extraIds:12451": {
+   "dps": {
+    "seed1": 907.26,
+    "seed2": 907.83
+   },
+   "gain": {
+    "seed1": 0.00945,
+    "seed2": 0.00945
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 250069,
+    "potId": 250937,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     21546,
+     13454
+    ],
+    "extraIds": [
+     12217,
+     12460,
+     8410
+    ],
+    "mhImbueId": 3824
+   }
+  },
+  "-extraIds:12460": {
+   "dps": {
+    "seed1": 911.07,
+    "seed2": 911.64
+   },
+   "gain": {
+    "seed1": 0.00522,
+    "seed2": 0.00523
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 250069,
+    "potId": 250937,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     21546,
+     13454
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     8410
+    ],
+    "mhImbueId": 3824
+   }
+  },
+  "-extraIds:8410": {
+   "dps": {
+    "seed1": 908.69,
+    "seed2": 909.26
+   },
+   "gain": {
+    "seed1": 0.00786,
+    "seed2": 0.00786
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 250069,
+    "potId": 250937,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     21546,
+     13454
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460
+    ],
+    "mhImbueId": 3824
+   }
+  },
+  "-flaskId": {
+   "dps": {
+    "seed1": 837.74,
+    "seed2": 838.27
+   },
+   "gain": {
+    "seed1": 0.09322,
+    "seed2": 0.09322
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 250069,
+    "potId": 250937,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     21546,
+     13454
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410
+    ],
+    "mhImbueId": 3824
+   }
+  },
+  "-foodId": {
+   "dps": {
+    "seed1": 909.64,
+    "seed2": 910.19
+   },
+   "gain": {
+    "seed1": 0.0068,
+    "seed2": 0.00683
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "potId": 250937,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     21546,
+     13454
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410
+    ],
+    "mhImbueId": 3824
+   }
+  },
+  "-mhImbueId": {
+   "dps": {
+    "seed1": 886.94,
+    "seed2": 887.35
+   },
+   "gain": {
+    "seed1": 0.03257,
+    "seed2": 0.03275
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 250069,
+    "potId": 250937,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     21546,
+     13454
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410
+    ]
+   }
+  },
+  "-potId": {
+   "dps": {
+    "seed1": 907.61,
+    "seed2": 908.17
+   },
+   "gain": {
+    "seed1": 0.00906,
+    "seed2": 0.00907
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 250069,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     21546,
+     13454
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410
+    ],
+    "mhImbueId": 3824
+   }
+  },
+  "Dark Rune for the Demonic Rune": {
+   "dps": {
+    "seed1": 915.83,
+    "seed2": 916.41
+   },
+   "gain": {
+    "seed1": 0.0,
+    "seed2": 0.0
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 250069,
+    "potId": 250937,
+    "conjuredId": 20520,
+    "elixirIds": [
+     13452,
+     21546,
+     13454
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410
+    ],
+    "mhImbueId": 3824
+   }
+  },
+  "Kreeg's Stout Beatdown added": {
+   "dps": {
+    "seed1": 914.59,
+    "seed2": 915.24
+   },
+   "gain": {
+    "seed1": -0.00135,
+    "seed2": -0.00128
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 250069,
+    "potId": 250937,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     21546,
+     13454
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410,
+     18284
+    ],
+    "mhImbueId": 3824
+   }
+  },
+  "Dense Sharpening Stone for Shadow Oil (main hand)": {
+   "dps": {
+    "seed1": 893.07,
+    "seed2": 893.49
+   },
+   "gain": {
+    "seed1": -0.02485,
+    "seed2": -0.02501
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 250069,
+    "potId": 250937,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     21546,
+     13454
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410
+    ],
+    "mhImbueId": 12404
+   }
+  }
+ }
+}

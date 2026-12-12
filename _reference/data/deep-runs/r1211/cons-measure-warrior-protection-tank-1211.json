@@ -1,0 +1,624 @@
+{
+ "date": "2026-12-12",
+ "started": "2026-12-12 00:21",
+ "ended": "2026-12-12 00:22",
+ "class": "warrior",
+ "spec": "Protection",
+ "entry": "prot-tank",
+ "build": "protection-ml-tank",
+ "talents": "35300103002-03-050530020330001351",
+ "pin": "9774cb9639",
+ "fights": 12000,
+ "seeds": [
+  1,
+  2
+ ],
+ "racials": "off",
+ "setting": "page setting (full raid), the True Pre-BiS tank list set as pushed",
+ "set": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+ "entry_from": "origin/main specs.json",
+ "rotation_same_as_origin": true,
+ "target": "Beast",
+ "consumables": {
+  "flaskId": 13510,
+  "foodId": 250069,
+  "potId": 13442,
+  "elixirIds": [
+   13452,
+   3825,
+   9088,
+   13445
+  ],
+  "extraIds": [
+   12451,
+   12460,
+   8412,
+   21151
+  ]
+ },
+ "base": {
+  "seed1": {
+   "threat": 1790.4079728378986,
+   "dtps": 245.1948498527133,
+   "dps": 526.2637065239724
+  },
+  "seed2": {
+   "threat": 1790.584741037143,
+   "dtps": 245.0039348468717,
+   "dps": 526.427957560211
+  }
+ },
+ "rows": {
+  "-elixirIds:13452": {
+   "dps": {
+    "seed1": {
+     "threat": 1748.299822692347,
+     "dtps": 253.01244075239777,
+     "dps": 511.1210961141968
+    },
+    "seed2": {
+     "threat": 1748.3434367583,
+     "dtps": 252.66959237563267,
+     "dps": 511.090331523726
+    }
+   },
+   "gain": {
+    "seed1": 0.02798,
+    "seed2": 0.02772
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13510,
+    "foodId": 250069,
+    "potId": 13442,
+    "elixirIds": [
+     3825,
+     9088,
+     13445
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8412,
+     21151
+    ]
+   }
+  },
+  "-elixirIds:3825": {
+   "dps": {
+    "seed1": {
+     "threat": 1790.4079728378986,
+     "dtps": 245.1948498527133,
+     "dps": 526.2637065239724
+    },
+    "seed2": {
+     "threat": 1790.584741037143,
+     "dtps": 245.0039348468717,
+     "dps": 526.427957560211
+    }
+   },
+   "gain": {
+    "seed1": 0.0,
+    "seed2": 0.0
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13510,
+    "foodId": 250069,
+    "potId": 13442,
+    "elixirIds": [
+     13452,
+     9088,
+     13445
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8412,
+     21151
+    ]
+   }
+  },
+  "-elixirIds:9088": {
+   "dps": {
+    "seed1": {
+     "threat": 1779.0195119623577,
+     "dtps": 245.2594408167013,
+     "dps": 526.340556162243
+    },
+    "seed2": {
+     "threat": 1779.7454814775615,
+     "dtps": 245.41410169898617,
+     "dps": 526.5849735169402
+    }
+   },
+   "gain": {
+    "seed1": 0.00333,
+    "seed2": 0.00388
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13510,
+    "foodId": 250069,
+    "potId": 13442,
+    "elixirIds": [
+     13452,
+     3825,
+     13445
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8412,
+     21151
+    ]
+   }
+  },
+  "-elixirIds:13445": {
+   "dps": {
+    "seed1": {
+     "threat": 1791.0712544489456,
+     "dtps": 254.06360493446246,
+     "dps": 526.4713718783169
+    },
+    "seed2": {
+     "threat": 1790.7691556290329,
+     "dtps": 253.7352540058206,
+     "dps": 526.4342389486432
+    }
+   },
+   "gain": {
+    "seed1": 0.0179,
+    "seed2": 0.01777
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13510,
+    "foodId": 250069,
+    "potId": 13442,
+    "elixirIds": [
+     13452,
+     3825,
+     9088
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8412,
+     21151
+    ]
+   }
+  },
+  "-extraIds:12451": {
+   "dps": {
+    "seed1": {
+     "threat": 1750.4677876186017,
+     "dtps": 245.47807345022687,
+     "dps": 514.3157323068914
+    },
+    "seed2": {
+     "threat": 1750.5838518085063,
+     "dtps": 245.27075922813748,
+     "dps": 514.4802730115431
+    }
+   },
+   "gain": {
+    "seed1": 0.01199,
+    "seed2": 0.01197
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13510,
+    "foodId": 250069,
+    "potId": 13442,
+    "elixirIds": [
+     13452,
+     3825,
+     9088,
+     13445
+    ],
+    "extraIds": [
+     12460,
+     8412,
+     21151
+    ]
+   }
+  },
+  "-extraIds:12460": {
+   "dps": {
+    "seed1": {
+     "threat": 1766.7399256683761,
+     "dtps": 245.1948498527133,
+     "dps": 519.2734563105514
+    },
+    "seed2": {
+     "threat": 1766.927138279232,
+     "dtps": 245.0039348468717,
+     "dps": 519.4398818101871
+    }
+   },
+   "gain": {
+    "seed1": 0.0067,
+    "seed2": 0.00669
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13510,
+    "foodId": 250069,
+    "potId": 13442,
+    "elixirIds": [
+     13452,
+     3825,
+     9088,
+     13445
+    ],
+    "extraIds": [
+     12451,
+     8412,
+     21151
+    ]
+   }
+  },
+  "-extraIds:8412": {
+   "dps": {
+    "seed1": {
+     "threat": 1776.274085431495,
+     "dtps": 252.86824569699937,
+     "dps": 520.9916320419595
+    },
+    "seed2": {
+     "threat": 1776.099816759558,
+     "dtps": 252.75235734661334,
+     "dps": 520.8770702581955
+    }
+   },
+   "gain": {
+    "seed1": 0.01963,
+    "seed2": 0.01989
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13510,
+    "foodId": 250069,
+    "potId": 13442,
+    "elixirIds": [
+     13452,
+     3825,
+     9088,
+     13445
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     21151
+    ]
+   }
+  },
+  "-extraIds:21151": {
+   "dps": {
+    "seed1": {
+     "threat": 1790.4079728378986,
+     "dtps": 245.1948498527133,
+     "dps": 526.2637065239724
+    },
+    "seed2": {
+     "threat": 1790.584741037143,
+     "dtps": 245.0039348468717,
+     "dps": 526.427957560211
+    }
+   },
+   "gain": {
+    "seed1": 0.0,
+    "seed2": 0.0
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13510,
+    "foodId": 250069,
+    "potId": 13442,
+    "elixirIds": [
+     13452,
+     3825,
+     9088,
+     13445
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8412
+    ]
+   }
+  },
+  "-flaskId": {
+   "dps": {
+    "seed1": {
+     "threat": 1790.4079728378986,
+     "dtps": 245.1948498527133,
+     "dps": 526.2637065239724
+    },
+    "seed2": {
+     "threat": 1790.584741037143,
+     "dtps": 245.0039348468717,
+     "dps": 526.427957560211
+    }
+   },
+   "gain": {
+    "seed1": 0.0,
+    "seed2": 0.0
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 250069,
+    "potId": 13442,
+    "elixirIds": [
+     13452,
+     3825,
+     9088,
+     13445
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8412,
+     21151
+    ]
+   }
+  },
+  "-foodId": {
+   "dps": {
+    "seed1": {
+     "threat": 1779.0242077778414,
+     "dtps": 250.96441906162983,
+     "dps": 522.0677014247776
+    },
+    "seed2": {
+     "threat": 1779.3393154406197,
+     "dtps": 251.52732663588972,
+     "dps": 522.0751926149198
+    }
+   },
+   "gain": {
+    "seed1": 0.01496,
+    "seed2": 0.01647
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13510,
+    "potId": 13442,
+    "elixirIds": [
+     13452,
+     3825,
+     9088,
+     13445
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8412,
+     21151
+    ]
+   }
+  },
+  "-potId": {
+   "dps": {
+    "seed1": {
+     "threat": 1751.29234209965,
+     "dtps": 245.43375935669704,
+     "dps": 516.5269410295786
+    },
+    "seed2": {
+     "threat": 1749.5805873536012,
+     "dtps": 245.2570981567803,
+     "dps": 516.2507530378841
+    }
+   },
+   "gain": {
+    "seed1": 0.01165,
+    "seed2": 0.01223
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13510,
+    "foodId": 250069,
+    "elixirIds": [
+     13452,
+     3825,
+     9088,
+     13445
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8412,
+     21151
+    ]
+   }
+  },
+  "Elixir of Greater Fortitude for Elixir of Lesser Fortitude": {
+   "dps": {
+    "seed1": {
+     "threat": 1790.4079728378986,
+     "dtps": 245.1948498527133,
+     "dps": 526.2637065239724
+    },
+    "seed2": {
+     "threat": 1790.584741037143,
+     "dtps": 245.0039348468717,
+     "dps": 526.427957560211
+    }
+   },
+   "gain": {
+    "seed1": 0.0,
+    "seed2": 0.0
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13510,
+    "foodId": 250069,
+    "potId": 13442,
+    "elixirIds": [
+     13452,
+     9088,
+     13445,
+     250335
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8412,
+     21151
+    ]
+   }
+  },
+  "Elixir of the Phalanx for Elixir of Lesser Fortitude": {
+   "dps": {
+    "seed1": {
+     "threat": 1790.0939100128148,
+     "dtps": 244.13312176693046,
+     "dps": 526.1579901187121
+    },
+    "seed2": {
+     "threat": 1790.507161761762,
+     "dtps": 244.01977807590575,
+     "dps": 526.4023910612601
+    }
+   },
+   "gain": {
+    "seed1": 0.00209,
+    "seed2": 0.00199
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13510,
+    "foodId": 250069,
+    "potId": 13442,
+    "elixirIds": [
+     13452,
+     9088,
+     13445,
+     250329
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8412,
+     21151
+    ]
+   }
+  },
+  "Elixir of the Phalanx for Elixir of Greater Defense": {
+   "dps": {
+    "seed1": {
+     "threat": 1791.0712544489456,
+     "dtps": 254.06360493446246,
+     "dps": 526.4713718783169
+    },
+    "seed2": {
+     "threat": 1790.7691556290329,
+     "dtps": 253.7352540058206,
+     "dps": 526.4342389486432
+    }
+   },
+   "gain": {
+    "seed1": -0.01727,
+    "seed2": -0.01715
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13510,
+    "foodId": 250069,
+    "potId": 13442,
+    "elixirIds": [
+     13452,
+     3825,
+     9088,
+     250329
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8412,
+     21151
+    ]
+   }
+  },
+  "Greater Stoneshield Potion for Mighty Rage Potion": {
+   "dps": {
+    "seed1": {
+     "threat": 1750.6402730688949,
+     "dtps": 211.83612460633174,
+     "dps": 516.365234100045
+    },
+    "seed2": {
+     "threat": 1749.9517437228237,
+     "dtps": 211.67549605182182,
+     "dps": 516.3182415215155
+    }
+   },
+   "gain": {
+    "seed1": 0.06763,
+    "seed2": 0.06738
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13510,
+    "foodId": 250069,
+    "potId": 13455,
+    "elixirIds": [
+     13452,
+     3825,
+     9088,
+     13445
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8412,
+     21151
+    ]
+   }
+  },
+  "Dense Weightstone added (main hand)": {
+   "dps": {
+    "seed1": {
+     "threat": 1800.45155608266,
+     "dtps": 245.1948498527133,
+     "dps": 530.9135135817268
+    },
+    "seed2": {
+     "threat": 1800.633628226002,
+     "dtps": 245.0039348468717,
+     "dps": 531.0802201476349
+    }
+   },
+   "gain": {
+    "seed1": 0.0028,
+    "seed2": 0.00281
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13510,
+    "foodId": 250069,
+    "potId": 13442,
+    "elixirIds": [
+     13452,
+     3825,
+     9088,
+     13445
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8412,
+     21151
+    ],
+    "mhImbueId": 12643
+   }
+  }
+ },
+ "metric": "tank value (raid-tank profile)",
+ "weights": {
+  "threat": 0.5,
+  "mitigation": 0.5
+ }
+}

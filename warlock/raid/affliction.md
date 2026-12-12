@@ -306,7 +306,107 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 
 **Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Easy Pre-BiS: [full raid](https://wowsims.com/forever/warlock/dps/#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); True Pre-BiS: [full raid](https://wowsims.com/forever/warlock/dps/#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); True BiS: [full raid](https://wowsims.com/forever/warlock/dps/#eJzMWF9sU9cZ93fvzfXx5yR2PiCYA4yLS2m44HB9jRGQUhz+jTHaRS0tU4MAJ3YSk+Ab2WbAnhhqp6llMFG1A4Q0SNmW0kFRtrGGp7GHifLE0LqpjIcqHaKaton1oQ+Zpk3n2I5t4iRAVrX3wfH9zvmd73d+55zfd2Kcx8APATCgCfZAD/TDYYAfAJwFGASgWtmqiNZVwF9ZwlS/hx9AN/v3RQjcn4FuNvJjCJyOocbeuuNHjd19tQF19kE68Iv16Gavn4LAv1rQze4dBxHR2N3jgG72+0sSrbNLO/PhG+cANXbuPfF55aYY6O0fiY53z0Dgny3oQpX9sSdo+6+nmv7RZ33e0XZsAF4DdXjQdwKUzztOg3Kv9QJ4jqbuvu27vOVY6jK80nsfhgd965mcAcTgqrLAjkYty7KtcCQqP8Ihy4pathWxrHDIil5X1JuKd0T572JsQQ93Y02Th/2wPdg8pCxlKs0fUjgDwtNKsYXjhdJ3hjpqIat5Ndaj+hm4gm6sQTUUztJivmgEFuKCF1Lp7r7k8mf39+VSxvZ4pjuZMzbsz2STxjanO9VJFm9Gv1nPgNQRcPEaVBHCIzAHZ+eRRcxGZ3sBoXFljYvW8hZspmUYMBtZDSlbXbx+VPeiZ6Pj7DNyqc5eOWpN+ajcgyr7i0aKX6HlPDS+wwgEsLGCaSnrz4GfBzwJ/E1A7xAw1NibRyEA+CrQEcAFo/o85N/Y159xvpNMGC/0xBPOAWO905czvpl2DqTRc0PTUWOHP2krwg9/0hYA/DrfhL7bei1q7MjrQIq/JgBomxZTqe4qYCnMp1iK4hc6SH3x/r7dTn/OsC17ZSgcDtnWGqOzJ57uTiYMJ2PEE4lkwug4ZOR6kkbGycVzKSdtZJPxTGeP0ZRNJo14V1dfqlOEQwcy8c7eUCaeSoSKXUP5rs17s056CWdcR81/5aaf3gU+CHgG+ClAH9V9xXXq52ncxXeO333YQqtxsbmIqTRnVG/Ema37nP3pnOF0GWJ3ZY2+ZFeu2NcXrEOvXdpZFS8j4EXPBsfpSzgH0lmK8gg+ZT7JaqY6VmI7M9SbVPb9oyBhTbQYG0wfU0npcIlTimrEelKG8rtfhlZaWdHWpLN32uke8L/CEfgYUG8C9tGlNv4h8FuAy8iUp0Yn7w2VjTXK+dhYf1v3ospOtovJBACfpjVT975W7F14z0sRAExQxyToWaM6oX99n+MkjM37M4eM55PxxCEsns3KRZljzmYaefeW1BX7DpVwlLzcMzbtgGruntp16nktuoM1qN5WXX8DFy3jJgbJkO+FBuYabxBbNVT8HvPv2oQ20cO7cCe9jN6gB912jeSKJm/C2iAiG4BCRGiiVnWtuqAXPXZ+NtfaJQW1jEJUTJrdPwbSAC1qrsw0JbrYRN/iz+Im2oCNfGY5YmwkKcIt5kIhlZSl5jWmMG38mHlRqI0/hxuotYLCyXacaVLBn/GEeyzKgwFsHNVnYEMqbUQPGRnhTeKARbYXVvJkOw0A/wngW0BvQPmI9cFaxKt66f0BgqKiTDSrmUEaPwFcQfaj8yxMO8534w56scCCjbGYz+fm9auechEPVkyianqZQjFPKRMXQ3FWnqCF1RY+P1z+jNhj20ao81CAYpMsleJslCNOtqPPrCsgpIqrS+u2l/fIMyAXyhanXmPX3gCcZc4oILwn3KVwhasLE5GWmi8dd85CMfC7Mv8YA5sf6eUGOwz8CuC7QIOAMf4MLqUlyM0AUyt9Q3plOJqtNO5xTp7gHQVdSisXxudoG9Ko7sO6HaIyGhudXNZ4sR9X8hXYMKrXY23rvn6jtdtJHxLhfMHbEU/lUuluY4OTzWWNzRnnu8m0sSUZz+SE3v7/nPHRL4FfBvwp0MDU3CPWVNyLha2S+xbaXJW72BRVuOerXyX3NieXctKS9fCgj4aAvwd4Hugc4Dq+Fk1qkk79AGu5C1d9aaQ37c8ke+OCNLv42Tb6DfBfAb4D9LP/xzbp4HuqsN5GW6uyXsHtaqznj+ocA5WsS4VRMr9zFqiXp3AX7ZQlciLGtp0dT3IJPYVk+sX94WV5t0AtvMqyJrtA2LPK6hKxE+58ZbDXVL8QUXBIWcA0ahhS6plSspJolpewSye7+1HdDa3sImf3VnFdeom2S7X1MrUj0r01ct/QhWPWFE22IuqpGmWFqL1s/EWEAtSIngEoiF+8mt45C/ZLDywriVJaZ3uLFigkL77mL0f4BF+I9XZt0blKe+mWNmZndn/ltqA9tOvBcaQN50ndPwb4jPk002jukBJgCnkG3IU491woduGyEWissFwr/N8Wbo5m7WasL2UU+4/mDSlzGFDZAGVI+8/KZG5G7yv81wrON+cWrjczRnX/gxnkiZ5hNjBddsmTFh6Iy80QU+lrQ8pcpkwILweI++VCc0FhpNlDykymklxRu7zbWrPlIcadED5xlsj0spTD7T8o1b12GpoODz6ipsODk812TJThwceZrf1wWSLTy1IOr6JpvhQ8vqaigDySphIwtaay2+NrOkWWyPSylMPtD5WJC9U0dBUO+0i6CsBD6Cq6TUPXybNEppelHP6pch3uK4nvqS75rI6dVhAZ6oYSgy1G8LjqEWHX4a5Yg/jrcjXH5pw+JZ4P1i3sks+f1tmfKgHNWGf+VnF9KU8uVvz2hT6LL37heVbLz+fPx1oLgdge8RPxKZAvro/XmSp7f/b6sl+SLVgFMdgCbfBt6IF+OAgHtf8NAEV6GVY=).
 
-**Consumables:** Flask: Flask of Supreme Power (made by alchemists (recipe from Scholomance or Pix Xizzix); about 21 gold); Food: Lobster Stew (made by cooks; about 12 silver); Potion: Major Spellblasting Potion (made by alchemists; the recipe needs Honored with the Azeroth Commerce Authority (Alliance) or Durotar Supply and Logistics (Horde); about 1 gold); Conjured: Demonic Rune (binds when picked up: dropped by satyrs and demons, best at the Jadefire camps in Felwood; Classic's drop, not checked in Forever); Elixirs: Elixir of the Mongoose (made by alchemists; about 90 silver), Greater Mageblood Elixir (made by alchemists; the recipe needs Honored with the Azeroth Commerce Authority (Alliance) or Durotar Supply and Logistics (Horde); about 1 gold), Elixir of Shadow Power (about 2 gold), Greater Arcane Elixir (made by alchemists; about 1 gold); Also: Cerebral Cortex Compound (a Blasted Lands turn-in (the quests The Basilisk's Bite and Infallible Mind)); Main hand: Greater Firestone (you make it) with Wizard Oil (made by enchanters; about 57 silver). (Prices: on one realm's Alliance auction house, November 2026.) The potion in a raid with mana support; solo or short of mana keep a mana potion; Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts).
+## Consumables: raid ready
+
+> [!TIP]
+> **The nine core items give most of the gain; the flask alone is worth about 15%.**
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> The gains were measured on 2026-12-11 in this page's True Pre-BiS set, 12,000 fights on two seeds.
+
+### Core
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Flask of Supreme Power | +150 spell damage, 2 hours | +14.7% | 2 |
+| Elixir of Shadow Power | +40 shadow damage, 30 min | +3.5% | 6 |
+| Greater Arcane Elixir | +35 spell damage, 1 hour | +3.1% | 3 |
+| Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.5% | 12 |
+| Wizard Oil | +24 spell damage on your main hand, 30 min | +2.1% | 6 |
+| Demonic Rune | restores mana (costs some health), once a pull | +1.9% | 8 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.7% | 6 |
+| Greater Firestone | +17 fire damage on your weapon; your own stone | +1.7% | 6 |
+| Major Spellblasting Potion | +47 spell damage, 30 sec, once a pull | +1.4% | 8 |
+
+Each gain is what you lose without the item, all the others on. The gains do not add up.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Flask of Supreme Power**: Alchemy. The recipe comes from Scholomance or Pix Xizzix.
+- **Elixir of Shadow Power**: Alchemy 250. Maria Lumere in Stormwind sells the recipe, one at a time (Wowhead Forever, read 2026-12-11).
+- **Greater Arcane Elixir**: Alchemy.
+- **Lobster Stew**: Cooking.
+- **Wizard Oil**: Enchanting.
+- **Demonic Rune**: It binds when picked up. It drops from satyrs and demons, best at the Jadefire camps in Felwood (Classic's drop, not checked in Forever).
+  Dark Rune is the one you can buy on the auction house: it does the same and shares the Demonic Rune's cooldown, so carry one of them.
+- **Elixir of the Mongoose**: Alchemy.
+  You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
+- **Greater Firestone**: Conjure it before the raid.
+- **Major Spellblasting Potion**: Alchemy. The recipe needs Honored with the Azeroth Commerce Authority and Merchant's Favor (not confirmed).
+
+</details>
+
+### Worth it
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Cerebral Cortex Compound | +25 Intellect, 1 hour | +0.7% | 3 |
+| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | +0.5% | 6 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Cerebral Cortex Compound**: A Blasted Lands turn-in (the quests The Basilisk's Bite and Infallible Mind). It binds when picked up.
+- **Greater Mageblood Elixir**: Alchemy. Nina Surefire in Redridge Mountains sells the recipe for 120 Merchant's Favor, and it needs Friendly with the Azeroth Commerce Authority (Wowhead Forever, read 2026-12-11).
+
+</details>
+
+### Shopping list for one raid night
+
+- [ ] 2 × Flask of Supreme Power
+- [ ] 6 × Elixir of Shadow Power
+- [ ] 3 × Greater Arcane Elixir
+- [ ] 12 × Lobster Stew
+- [ ] 6 × Wizard Oil
+- [ ] 8 × Demonic Rune
+- [ ] 6 × Elixir of the Mongoose
+- [ ] Greater Firestone (conjure it before the raid)
+- [ ] 8 × Major Spellblasting Potion
+- [ ] 3 × Cerebral Cortex Compound (turn-in)
+- [ ] 6 × Greater Mageblood Elixir
+
+<details>
+<summary>Not in the model: raiders carry these too</summary>
+
+| Item | When you use it |
+|---|---|
+| Greater Fire Protection Potion | Onyxia's Lair (her breath and the whelps' fire). It shares the potion cooldown. |
+| Major Healing Potion | when a pull goes wrong. It shares the potion cooldown. |
+| Free Action Potion | against stuns and roots |
+| Heavy Runecloth Bandage | between pulls |
+| Limited Invulnerability Potion | to drop a boss's attention |
+
+Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+
+</details>
+
+<details>
+<summary>How this was chosen</summary>
+
+- **What was raced.** Each item was raced against the other items for its spot in the official simulator, full raid, two seeds, in the consumable pass of 2026-11-29/30.
+- **The gains.** Measured 2026-12-11: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
+- **Raced against the set, not in it:**
+  - Dark Rune for the Demonic Rune: about 0 / about 0 (seeds 1 / 2)
+  - Kreeg's Stout Beatdown added: -0.1% / -0.1% (seeds 1 / 2)
+- **What was left out, and why.**
+  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Explosives are an engineer's item, and never part of a page number.
+- **Durations.** From the simulator's spell data for Forever.
+- **Your own raid night.**
+  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Greater Mageblood Elixir, 2 Elixir of Shadow Power, 1 Greater Arcane Elixir, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil.
+  - Per boss pull: 1 each of Major Spellblasting Potion, Demonic Rune.
+
+</details>
 
 ## Builds that play as a hybrid
 

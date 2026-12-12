@@ -748,12 +748,20 @@ NOT_SPELL_MARKS = {"PvP",   # (2026-11-23) the gear lists' bold mark of an item 
                    "Alliance", "Horde"}   # (2026-11-24) the faction headings of a gear table whose sets differ by faction
 
 
+CONS_HEAD = "## Consumables: raid ready"
+
+
 def check_names(tree, cls, pages, known, out):
     seen = {}
     for p in pages:
         if p.endswith("keybinds.md"):
             continue
-        for n in BOLD.findall(tree.text(p)):
+        text = tree.text(p)
+        while CONS_HEAD in text:   # (2026-12-11) the consumables sections' bold names are items (raidsim/consumables_section.py; its own gate)
+            a = text.index(CONS_HEAD)
+            b = min([i for i in (text.find("\n## ", a + 1), text.find("\n---\n", a + 1)) if i > 0] or [len(text)])
+            text = text[:a] + text[b:]
+        for n in BOLD.findall(text):
             if n not in known and n not in NOT_SPELL_MARKS and not n.endswith(("s:", ":")) and n.rstrip(":") not in known:
                 seen[n] = seen.get(n, 0) + 1
     for n, c in sorted(seen.items(), key=lambda kv: -kv[1])[:12]:

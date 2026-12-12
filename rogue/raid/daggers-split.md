@@ -252,11 +252,112 @@ This set differs from True Pre-BiS outside the raid slots, in Finger (Painweaver
 
 **Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Easy Pre-BiS: [full raid](https://wowsims.com/forever/rogue/dps/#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); True Pre-BiS: [full raid](https://wowsims.com/forever/rogue/dps/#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); True BiS: [full raid](https://wowsims.com/forever/rogue/dps/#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).
 
-**Consumables:** Food: Poached Sunscale Salmon (made by cooks; about 6 silver); Potion: Major Frenzy Potion (made by alchemists; the recipe needs Honored with the Azeroth Commerce Authority (Alliance) or Durotar Supply and Logistics (Horde); about 2 gold); Conjured: Thistle Tea (made by cooks; about 9 silver); Elixirs: Elixir of the Mongoose (made by alchemists; about 90 silver); Also: Juju Power (turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko)), Juju Might (turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko)), Ground Scorpok Assay (a Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok)); Dragonbreath Chili; Main hand: Instant Poison VI and Dense Sharpening Stone (made by blacksmiths; about 6 silver); Off hand: Deadly Poison IV and Dense Sharpening Stone (made by blacksmiths; about 6 silver). (Prices: on one realm's Alliance auction house, November 2026.) Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts); Eat Dragonbreath Chili last, after your food; Make your poisons with your own Poisons skill: they cannot be traded for now (Blizzard, 2026-11-25).
-
 **Notes on the lists:**
 
 - Felstriker: its proc rate changed in the simulator's data after this page's: was 0.55 procs a minute, now 0.5 procs a minute; its buff now goes up within the swing that procs it; re-chosen at the next update.
+
+## Consumables: raid ready
+
+> [!TIP]
+> **The nine core items give most of the gain.**
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
+
+### Core
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Deadly Poison IV | a chance on hit to poison the target (Deadly Poison), 30 min | +10.8% | 6 |
+| Instant Poison VI | a chance on hit to deal Nature damage (Instant Poison), 30 min | +8.3% | 6 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.2% | 6 |
+| Thistle Tea | restores energy, once a pull | +1.9% | 8 |
+| Ground Scorpok Assay | +25 Agility, 1 hour | +1.5% | 3 |
+| Poached Sunscale Salmon | +40 attack power, +40 ranged attack power (Well Fed), 15 min | +1.2% | 12 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.2% | 18 |
+| Dense Sharpening Stone | see its tooltip, 30 min | +1.1% | 6 |
+| Juju Power | +30 Strength, 30 min | +1.0% | 6 |
+
+Each gain is what you lose without the item, all the others on. The gains do not add up.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Deadly Poison IV**: Rogues make it (Poisons).
+- **Instant Poison VI**: Rogues make it (Poisons).
+- **Elixir of the Mongoose**: Alchemy.
+  You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
+- **Thistle Tea**: Cooking.
+- **Ground Scorpok Assay**: A Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok). It binds when picked up.
+- **Poached Sunscale Salmon**: Cooking.
+- **Juju Might**: Turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko). It binds when picked up.
+- **Dense Sharpening Stone**: Blacksmithing.
+  Dense Weightstone instead, if your main hand weapon is a blunt weapon (mace or staff): it does not fit this set's Felstriker. Not raced.
+- **Juju Power**: Turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko). It binds when picked up.
+
+</details>
+
+### Worth it
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Major Frenzy Potion | +80 attack power, 30 sec, once a pull | +0.9% | 8 |
+| Dense Sharpening Stone | see its tooltip, 30 min | +0.7% | 6 |
+| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.3% | 18 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Major Frenzy Potion**: Alchemy. The recipe needs Honored with the Azeroth Commerce Authority and Merchant's Favor (not confirmed).
+- **Dense Sharpening Stone**: Blacksmithing.
+  Dense Weightstone instead, if your off hand weapon is a blunt weapon (mace or staff): it does not fit this set's Distracting Dagger. Not raced.
+- **Dragonbreath Chili**: Cooking.
+
+</details>
+
+### Shopping list for one raid night
+
+- [ ] 6 × Deadly Poison IV
+- [ ] 6 × Instant Poison VI
+- [ ] 6 × Elixir of the Mongoose
+- [ ] 8 × Thistle Tea
+- [ ] 3 × Ground Scorpok Assay (turn-in)
+- [ ] 12 × Poached Sunscale Salmon
+- [ ] 18 × Juju Might (turn-in)
+- [ ] 12 × Dense Sharpening Stone
+- [ ] 6 × Juju Power (turn-in)
+- [ ] 8 × Major Frenzy Potion
+- [ ] 18 × Dragonbreath Chili
+
+<details>
+<summary>Not in the model: raiders carry these too</summary>
+
+| Item | When you use it |
+|---|---|
+| Greater Fire Protection Potion | Onyxia's Lair (her breath and the whelps' fire). It shares the potion cooldown. |
+| Major Healing Potion | when a pull goes wrong. It shares the potion cooldown. |
+| Free Action Potion | against stuns and roots |
+| Heavy Runecloth Bandage | between pulls |
+| Limited Invulnerability Potion | to drop a boss's attention |
+| Flash Powder | Vanish |
+
+Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+
+</details>
+
+<details>
+<summary>How this was chosen</summary>
+
+- **What was raced.** Each item was raced against the other items for its spot in the official simulator, full raid, two seeds, in the consumable pass of 2026-11-29/30.
+- **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
+- **What was left out, and why.**
+  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Explosives are an engineer's item, and never part of a page number.
+- **Durations.** From the simulator's spell data for Forever.
+- **Your own raid night.**
+  - Per hour of raiding: 2 Elixir of the Mongoose, 4 Poached Sunscale Salmon, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Sharpening Stone, 2 Dense Sharpening Stone, 2 Instant Poison VI, 2 Deadly Poison IV.
+  - Per boss pull: 1 each of Major Frenzy Potion, Thistle Tea.
+
+</details>
 
 ## Other builds of this spec
 

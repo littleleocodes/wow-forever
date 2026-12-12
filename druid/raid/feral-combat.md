@@ -301,7 +301,115 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 **Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Easy Pre-BiS: [full raid](https://wowsims.com/forever/druid/feralcat/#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); True Pre-BiS: [full raid](https://wowsims.com/forever/druid/feralcat/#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); True BiS: [full raid](https://wowsims.com/forever/druid/feralcat/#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).
 
-**Consumables:** Flask: Flask of Distilled Wisdom (made by alchemists (recipe from Stratholme or Pix Xizzix); about 21 gold); Food: Flank au Poivre (crafted; about 17 silver); Potion: Mighty Rage Potion (made by alchemists; about 84 silver); Conjured: Thistle Tea (made by cooks; about 9 silver); Elixirs: Elixir of the Mongoose (made by alchemists; about 90 silver); Also: Juju Power (turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko)), Juju Might (turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko)), Ground Scorpok Assay (a Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok)); Dragonbreath Chili; Main hand: Dense Weightstone (made by blacksmiths; about 6 silver). (Prices: on one realm's Alliance auction house, November 2026.) Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts); Eat Dragonbreath Chili last, after your food. Not in Forever today: Elemental Sharpening Stone (-0.2% / -0.1%).
+## Consumables: raid ready
+
+> [!TIP]
+> **The seven core items give most of the gain.**
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
+
+### Core
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.8% | 6 |
+| Ground Scorpok Assay | +25 Agility, 1 hour | +2.0% | 3 |
+| Juju Power | +30 Strength, 30 min | +2.0% | 6 |
+| Dense Weightstone | see its tooltip, 30 min | +1.9% | 6 |
+| Thistle Tea | restores energy, once a pull | +1.7% | 8 |
+| Flank au Poivre | +20 Agility (Well Fed), 15 min | +1.5% | 12 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.1% | 18 |
+
+Each gain is what you lose without the item, all the others on. The gains do not add up.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Elixir of the Mongoose**: Alchemy.
+  You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
+- **Ground Scorpok Assay**: A Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok). It binds when picked up.
+- **Juju Power**: Turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko). It binds when picked up.
+- **Dense Weightstone**: Blacksmithing.
+  Dense Sharpening Stone instead, if your main hand weapon is a blade (sword, axe, dagger or polearm): it does not fit this set's The Unstoppable Force. Not raced.
+- **Thistle Tea**: Cooking.
+- **Flank au Poivre**: Cooking. The recipe drops in Mount Hyjal.
+- **Juju Might**: Turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko). It binds when picked up.
+
+</details>
+
+### Worth it
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Mighty Rage Potion | +60 Strength and rage, 20 sec, once a pull | +1.0% | 8 |
+| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.4% | 18 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Mighty Rage Potion**: Alchemy.
+- **Dragonbreath Chili**: Cooking.
+
+</details>
+
+### Marginal
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Flask of Distilled Wisdom | +2,000 maximum mana, 2 hours | about 0 | 2 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Flask of Distilled Wisdom**: Alchemy. The recipe drops from Grand Crusader Dathrohan in Stratholme, or Pix Xizzix sells it.
+
+</details>
+
+### Shopping list for one raid night
+
+- [ ] 6 × Elixir of the Mongoose
+- [ ] 3 × Ground Scorpok Assay (turn-in)
+- [ ] 6 × Juju Power (turn-in)
+- [ ] 6 × Dense Weightstone
+- [ ] 8 × Thistle Tea
+- [ ] 12 × Flank au Poivre
+- [ ] 18 × Juju Might (turn-in)
+- [ ] 8 × Mighty Rage Potion
+- [ ] 18 × Dragonbreath Chili
+- [ ] 2 × Flask of Distilled Wisdom
+
+<details>
+<summary>Not in the model: raiders carry these too</summary>
+
+| Item | When you use it |
+|---|---|
+| Greater Fire Protection Potion | Onyxia's Lair (her breath and the whelps' fire). It shares the potion cooldown. |
+| Major Healing Potion | when a pull goes wrong. It shares the potion cooldown. |
+| Free Action Potion | against stuns and roots |
+| Heavy Runecloth Bandage | between pulls |
+| Limited Invulnerability Potion | to drop a boss's attention |
+| Wild Thornroot | Gift of the Wild |
+
+Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+
+</details>
+
+<details>
+<summary>How this was chosen</summary>
+
+- **What was raced.** Each item was raced against the other items for its spot in the official simulator, full raid, two seeds, in the consumable pass of 2026-11-29/30.
+- **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
+- **Raced against the set, not in it:**
+  - Kreeg's Stout Beatdown added: about 0 / about 0 (seeds 1 / 2)
+- **What was left out, and why.**
+  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Explosives are an engineer's item, and never part of a page number.
+- **Durations.** From the simulator's spell data for Forever.
+- **Your own raid night.**
+  - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 2 Elixir of the Mongoose, 4 Flank au Poivre, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Weightstone.
+  - Per boss pull: 1 each of Mighty Rage Potion, Thistle Tea.
+
+</details>
 
 ## Tanking
 
@@ -391,8 +499,6 @@ Tank value 1.99: this build's threat and damage taken against the hand-written b
 
 *2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which. Tank sets are chosen on tank value (threat and damage taken) in the community simulator, with the lists' pools and rules, the set bonuses and each list taking the list below's set when that is better; not yet for tanks: no-PvP and faction sets, a check against published lists, the hit line and the effect race (the next pass).*
 
-**Consumables:** Flask: Flask of the Titans (made by alchemists (recipe from General Drakkisath in Upper Blackrock Spire, or Pix Xizzix); about 20 gold); Food: Smoked Desert Dumplings (cooked; the recipe is a quest reward in Silithus (Kitchen Assistance); about 22 silver); Potion: Mighty Rage Potion (made by alchemists; about 84 silver); Elixirs: Elixir of the Mongoose (made by alchemists; about 90 silver), Elixir of Lesser Fortitude (made by alchemists (trainer recipe); about 10 silver), Gift of Arthas (made by alchemists; about 40 silver), Elixir of Greater Defense (made by alchemists; about 11 silver); Also: Juju Power (turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko)), Juju Might (turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko)), R.O.I.D.S. (a Blasted Lands turn-in (the quests Snickerfang Jowls and Rage of Ages)), Rumsey Rum Black Label (fished; the auction house; about 3 silver). (Prices: on one realm's Alliance auction house, November 2026.) Bear Bruscitti or Smoked Desert Dumplings (the same food); Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts).
-
 **Changed in the game since this page's data:**
 
 - Blizzard's hotfix push 114930 (in the client's hotfix cache on 2026-12-10, after the simulator's data) changed **Enrage**: it now gives part of its rage at once and the rest over its duration. No simulator has it yet; this build casts Enrage about 4 times a fight, so its numbers here lack the earlier rage.
@@ -400,6 +506,124 @@ Tank value 1.99: this build's threat and damage taken against the hand-written b
 **Notes on the lists:**
 
 - Grovekeeper Leggings: its stats changed in the simulator's data after this page's (15 expertise became 15 Agility): re-chosen at the next update.
+
+## Consumables: raid ready (tanking)
+
+> [!TIP]
+> **The four core items give most of the gain.**
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion each pull.
+> The gains are tank value (threat and damage taken, weighted evenly), measured on 2026-12-12 in this page's True Pre-BiS tank set, 12,000 fights on two seeds.
+
+### Core
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.2% | 6 |
+| Elixir of Greater Defense | +450 armor, 1 hour | +1.4% | 3 |
+| Mighty Rage Potion | +60 Strength and rage, 20 sec, once a pull | +1.1% | 8 |
+| Juju Power | +30 Strength, 30 min | +1.1% | 6 |
+
+Each gain is the tank value you lose without the item, all the others on: threat and damage taken, weighted evenly. The gains do not add up.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Elixir of the Mongoose**: Alchemy.
+  You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
+- **Elixir of Greater Defense**: Alchemy.
+- **Mighty Rage Potion**: Alchemy.
+- **Juju Power**: Turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko). It binds when picked up.
+
+</details>
+
+### Worth it
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| R.O.I.D.S. | +25 Strength, 1 hour | +0.9% | 3 |
+| Smoked Desert Dumplings | +20 Strength (Well Fed), 15 min | +0.7% | 12 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.6% | 18 |
+| Gift of Arthas | +10 Shadow resistance, and a chance to weaken attackers (a proc), 30 min | +0.3% | 6 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **R.O.I.D.S.**: A Blasted Lands turn-in (the quests Snickerfang Jowls and Rage of Ages). It binds when picked up.
+- **Smoked Desert Dumplings**: Cooked; the recipe is a quest reward in Silithus (Kitchen Assistance).
+- **Juju Might**: Turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko). It binds when picked up.
+- **Gift of Arthas**: Alchemy.
+
+</details>
+
+### Health
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Flask of the Titans | +1,200 health, 2 hours | health (not in tank value) | 2 |
+| Rumsey Rum Black Label | +15 Stamina, 15 min | health (not in tank value) | 12 |
+| Elixir of Lesser Fortitude | +120 health, 1 hour | health (not in tank value) | 3 |
+
+Tank value counts threat and damage taken, not health, so these read no gain in the model. Health is what carries you through a spike the healers have not caught up with: keep them for the hard pulls.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Flask of the Titans**: Alchemy. The recipe drops from General Drakkisath in Upper Blackrock Spire, or Pix Xizzix sells it.
+- **Rumsey Rum Black Label**: Fished; the auction house.
+- **Elixir of Lesser Fortitude**: Alchemy (trainer recipe).
+
+</details>
+
+### Shopping list for one raid night
+
+- [ ] 6 × Elixir of the Mongoose
+- [ ] 3 × Elixir of Greater Defense
+- [ ] 8 × Mighty Rage Potion
+- [ ] 6 × Juju Power (turn-in)
+- [ ] 3 × R.O.I.D.S. (turn-in)
+- [ ] 12 × Smoked Desert Dumplings
+- [ ] 18 × Juju Might (turn-in)
+- [ ] 6 × Gift of Arthas
+- [ ] 2 × Flask of the Titans
+- [ ] 12 × Rumsey Rum Black Label
+- [ ] 3 × Elixir of Lesser Fortitude
+
+<details>
+<summary>Not in the model: raiders carry these too</summary>
+
+| Item | When you use it |
+|---|---|
+| Greater Fire Protection Potion | Onyxia's Lair (her breath and the whelps' fire). It shares the potion cooldown. |
+| Major Healing Potion | when a pull goes wrong. It shares the potion cooldown. |
+| Free Action Potion | against stuns and roots |
+| Heavy Runecloth Bandage | between pulls |
+| Greater Stoneshield Potion | +2,000 armor for 2 min on a hard-hitting boss. It shares the potion cooldown. Not raced yet. |
+| Elixir of the Phalanx | +500 armor, in the Health elixir's place. Not raced yet. |
+| Wild Thornroot | Gift of the Wild |
+
+Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+
+</details>
+
+<details>
+<summary>How this was chosen</summary>
+
+- **What was raced.** Each item was raced for its spot on tank value (threat and damage taken) in the consumable pass of 2026-11-29/30. A change that gives up a survival stat for threat is a pair, and the page keeps the survival item.
+- **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS tank set, the page setting (full raid, 180 s fights, in front of the boss), 12,000 fights on seeds 1 and 2, each item taken away in turn. Tank value weighs threat per second and damage taken per second evenly (the raid-tank profile).
+- **Raced against the set, not in it:**
+  - Elixir of Greater Fortitude for Elixir of Lesser Fortitude: +0.1% / +0.1% (seeds 1 / 2)
+  - Elixir of the Phalanx for Elixir of Lesser Fortitude: +0.2% / +0.2% (seeds 1 / 2)
+  - Elixir of the Phalanx for Elixir of Greater Defense: -1.3% / -1.3% (seeds 1 / 2)
+  - Greater Stoneshield Potion for Mighty Rage Potion: +4.8% / +4.8% (seeds 1 / 2)
+- **What was left out, and why.**
+  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Explosives are an engineer's item, and never part of a page number.
+- **Durations.** From the simulator's spell data for Forever.
+- **Your own raid night.**
+  - Per hour of raiding: 0.5 Flask of the Titans, 2 Elixir of the Mongoose, 1 Elixir of Lesser Fortitude, 2 Gift of Arthas, 1 Elixir of Greater Defense, 4 Smoked Desert Dumplings, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 4 Rumsey Rum Black Label.
+  - Per boss pull: 1 Mighty Rage Potion.
+
+</details>
 
 ## Other builds of this spec
 

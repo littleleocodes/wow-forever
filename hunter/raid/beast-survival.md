@@ -294,8 +294,6 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 **Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Easy Pre-BiS: [full raid](https://wowsims.com/forever/hunter/dps/#eJzEVk9sG0sZ97e7Xo+/pIkzz238ti8wz08hwWr8NptnaIJQ3EqtWlAhqgvtjWzicbyKvWN213ECl4I4QBQpVXtqixBSEY1Ci9T2AhFSK4TUwgUkpLYHDpBTVVER+g+RC2jWceIkcKzed5j55pud79/vN6PFDwgkIAUMBmESylCDiwA/BPgpwAoA7Qx3Fbl7FIzFbkISqvFdjJE3y5D6x3uok3vzqet5VMl/iqiTH5dTr76EMbJ+CVJvAWPk4TKkXnShRh4sA2rk6W1AndzgzaPL1dRSHjVyZ1Hu/e6SHO/8Uo4vNrpRJ0s89YMkxsjTZZCKRq4sQ/rjxENn8O8V8+3UxOvJC68nF0G9v9J9GZS3U9eA/PpbN+xb9l+OrYKy5GzA/ZXu4yQsAfKwpnyUG7FM0zRzpjk8FE65odyIaZmmNRIuLWv4kaL9SSHryj878UM8uA4UE+c8e3qWBWXOAtub4UGaoI7akPWJjwcxbsQwOqiRN6Jltnw8hGgQ1Ac18q+bX2/ZTR8H8PA6pPDQGTHHWSCYH9he4LgzzLPdGb714fCoTw8ZSUxkuohOlbGIoaOGSs4fi9AFmj/XEEx4rCq8Vj4+s90iOz1QZY7LqrzC+Rg7MV+rCN+Z4+ycZ9eYHbDqAitxHmSNHGbo4JZ3dR0iRhRVBAuTGUo0GvuDrqGS0JrWXFidSl4I+mXad1L62xN7jH1TVCp8IWt8sM9n7vvQPP5E0A4j7BQDsiZon3EYE+ku7LwLcVTJG0GVRHS7kXQN6LcLgecUuce+6kzPDvjMr3FeZI7P6rUjrMC9GncDVgh75/isKBpuswmsbM9xVrVdO+xvzfb4GPPqLhP1gNVsPwhxLHK7yL4jXB4e8qWbrHECP6ZDGL8LOmrkR/cm8EC6A+OWzIqQVw72ZLpJlCpTEZkoqiNm/yr0YPem3olYKAsRML8mAvoToNWCxJWJUhis5MyUgzDQlORRyRPV0B5mP8YadmWWOW4gmtAdYb70JQsTbvhdw15gDScoywokpu4Ms112rB4IViiLIGsM4WczfSS6A11iUz+AHWekuyaz1iGOsfPNQC0kBqPkb9uwDGrkvqCdRpO2IMunaYNhclPvwe5v+JwV6tWqcNkpuzG7Re0n//7a9nGV/Eak1Iz5/6gtCb3TrYl6pdK0Z56oO4mN0N7Trh/YbuC31+64WSO1BwyjpdBZmt9NB+Gyek1mEJQ9vnNFGmWnwv8nP7LGwF5sc2b/cboVIaE2bWbV3y6XkD8KGjdi8pKQPyfpc6BX4PxeICtCzMqM7BnbcRmf494C87g9HTiyOqfKs6wQiNpWatWFHUwHfNZw3GK9Jhk/XRF+eO28uus67syRkEuhI1kDt6fLkjMBm+IleTEloWRY4WaNszia/iLm6AjiS9LKHPuNj7BnU+/CzvPNKGEI7NrUOzD+lbofhP5WIYn7mJQA2k+NQmC7RRmjJLxdiWeNWDqK6poWyfD9D+d2yx53UDSIfNfIz6/Dtn6zTV9p01fb9F+06beug9W7Kz0aPqG5rGlah/fxtrkZeHVu9e66snGMYXR4JDs8aiXb2UnDh9fKWSd3d4p+wfgkfOw0Gv2topCoIStGlvkM0VuW9+4qCaLQ6POYXEVfysnqa2svlQ5U2twJHTxTHsGGUvyeGgklmV+E97EXD5JrlyGxuQSpA5+PhLIxPqmll9W41CMXS/keOUci2fz7165K+f34h6VQHo9bz5SUxsYzD5TIpyJBvqW9U/nc7XceZzQcz/4sf2zLkJ+UP0pXIVxE/jqeUcmveo+3/U+ZcBTycAom4AKUoQbzMK/9dwA+VQcc); True Pre-BiS: [full raid](https://wowsims.com/forever/hunter/dps/#eJzEVl1sFNcV3jszO3v3+GfHlwUPA24vi1y7K7yMx2yLjSovSCBoRWuxtPBWj72z3pF3525nZr12n2jVB4pQaalEDVRVJapiuTQSP5ESKxEoeQiJIgUJCfIQKYnzglBQHP6iWEoU3VmvvbaTR5TzsHPm3L3nfOd8370a2IqRglREUTcaRgVURicQOonQvxGaQYg0B6sCX92NtL/GMFZE7QSCCH795Zj62QaQ8fVJ9WQEJHz3XQVk/M+C+mQPRPCbN2LqJ60QwV9PI/XBHpDxP1z1LxkQ8TkXIvhvV1Ft97SrftgKEv7qHAIJT99RQMJXX+L+o4UYyPhWi3pJhgh+/wxS/xQHGd9Q1OlwYqfylt39aVF/PjL0dPj40+FTSLw5EzuLhOcjFxB+9beXzCvmB3tnkXDaXkA3Z2L7cNAIyqA5YXu6z9B1XU/rem9P8Ej3pPt0Q9eNvuDVMHpvC9IdAc8LnzfDNtg4jwgoR11zdJz6BYv6pjtm+QkMMkg9xi4PNkJUi0C4W8LPWD1seLAJQMMgd0v4i8u/qsd1D7pgyzxSYdNhNmFRn1HPN13fdsaoazpj1tIfe/s9skmLg5JsxTIRBkKaDBIIaW8gRKZI5miVUebSEnPreDxqOjl6qKtEbYeWrKJlDdD9k+Ui8+wJix51zTI1fVqaonnL8lNaGpKkeym7OI9CWhhEQAbEkwRLJPKOLIGgSLVoOuhOxI8Y+RnpOMDzrak9QH/DikVrKqVtXZcz/UdU236fkSYtmBRFeI6RDm0LKIlWaL6GoiDiZ4wISnh5kGQOkd9lfdfOWS79hT063uVRr2xZOWp7tFLeQbOWW7Ycn2aD2dkezbGqUxsCLZgTFi2ZjhnMt2y61gB1Kw5lFZ+WTc8PeMxZZo7+njlWsMnjaVLafthJeiB6Dckg4T9fH4KWRBNEDY4K4yc2tCVjOEyEkRAHCmKf3jmL2iC2KDcDZAuM+dQrM5/8C5FSlvNKWT4olrfHCn5QaITrKO+yUhAP0A/Qqlkcp7bjsxp1O6jHc/HGmBP8r2pO0artF3gHnFNnjJoO3VvxGc0WmJ/SeuCHyQ4cXqFOWZRboOkwT1dT1jyKQuRYrVCdie4w/niZlm4J32SkWavJFvH2SUKjEF+U2yD2a8+i2UqpxBx60KyOL0n7/pe/XN4u4teYKib175I2F/TKtIYqxWItnrwvrgDrI+2HHM83Hd9r7N12Upq6hgyt7pBxklktB+bQSpkj8AuutXJEqgW7aH2rPlJa11pu03rnPrJUQRFrMb3kLbeL8XuMRLUIPyT4bpw8ROTv6NhaIouMjXNE5phpO9SasNwp6lrmqG/z7uySlaJZn5WXoJWmVjjt8mjVdnKVMlf8aJF5wbFzK45jO2M7Ai0FiXgPljla4Jrx6YiV5weTC4qXZU5KOwL9iZ9CmvQBPMZ15NCpbYe2RbkVmo/VqgQloHVRboLozyueH+SbRXFYpyQFkU6iZX3TyfEaeeauAp7SIokwiHNSKGmtvziXR3aviYCG+b2G/3sRLfuXG/yZBn+2wf9fg3/lIjLaV8EjwRWaTum6sWWdbmuLvluxjPZVRzYKEQj39qV6+414ozpJcPEaaePA6kmRn2i7gstOIuE3BAGHNd4x0OQPsFyPbLgmKFgg4YcR/hZ+zB9GR8N4CU8gktpKkOCBcBstCLk/iKHA4plTaDO0w0Z84SxSFk8jteXHocAWBoelxBkxyv3QiXymjT9DoVRm84Xz3N4e3JYP7N6g8UBQJTqYvCWEvhfzM3XvhdqP/v/C6/QHv0f+k9m7FMgM88+l8yh4CX00mBTxK+37Gr6qdLQbZdBBNISOowIqo0k0KX0zAN2iCOc=); True BiS: [full raid](https://wowsims.com/forever/hunter/dps/#eJzEVl1sFNcV3jszO3v3+GfHlwUPA24vi1y7K7yMx2yLjSovSCBoRWuxtPBWj72z3pF3525nZr12n2jVB4pQaalEDVRVJapiuTQSP5ESKxEoeQiJIgUJCfIQKYnzglBQHP6iWEoU3VmvvbaTR5TzsHPm3L3nfOd8370a2IqRglREUTcaRgVURicQOonQvxGaQYg0B6sCX92NtL/GMFZE7QSCCH795Zj62QaQ8fVJ9WQEJHz3XQVk/M+C+mQPRPCbN2LqJ60QwV9PI/XBHpDxP1z1LxkQ8TkXIvhvV1Ft97SrftgKEv7qHAIJT99RQMJXX+L+o4UYyPhWi3pJhgh+/wxS/xQHGd9Q1OlwYqfylt39aVF/PjL0dPj40+FTSLw5EzuLhOcjFxB+9beXzCvmB3tnkXDaXkA3Z2L7cNAIyqA5YXu6z9B1XU/rem9P8Ej3pPt0Q9eNvuDVMHpvC9IdAc8LnzfDNtg4jwgoR11zdJz6BYv6pjtm+QkMMkg9xi4PNkJUi0C4W8LPWD1seLAJQMMgd0v4i8u/qsd1D7pgyzxSYdNhNmFRn1HPN13fdsaoazpj1tIfe/s9skmLg5JsxTIRBkKaDBIIaW8gRKZI5miVUebSEnPreDxqOjl6qKtEbYeWrKJlDdD9k+Ui8+wJix51zTI1fVqaonnL8lNaGpKkeym7OI9CWhhEQAbEkwRLJPKOLIGgSLVoOuhOxI8Y+RnpOMDzrak9QH/DikVrKqVtXZcz/UdU236fkSYtmBRFeI6RDm0LKIlWaL6GoiDiZ4wISnh5kGQOkd9lfdfOWS79hT063uVRr2xZOWp7tFLeQbOWW7Ycn2aD2dkezbGqUxsCLZgTFi2ZjhnMt2y61gB1Kw5lFZ+WTc8PeMxZZo7+njlWsMnjaVLafthJeiB6Dckg4T9fH4KWRBNEDY4K4yc2tCVjOEyEkRAHCmKf3jmL2iC2KDcDZAuM+dQrM5/8C5FSlvNKWT4olrfHCn5QaITrKO+yUhAP0A/Qqlkcp7bjsxp1O6jHc/HGmBP8r2pO0artF3gHnFNnjJoO3VvxGc0WmJ/SeuCHyQ4cXqFOWZRboOkwT1dT1jyKQuRYrVCdie4w/niZlm4J32SkWavJFvH2SUKjEF+U2yD2a8+i2UqpxBx60KyOL0n7/pe/XN4u4teYKib175I2F/TKtIYqxWItnrwvrgDrI+2HHM83Hd9r7N12Upq6hgyt7pBxklktB+bQSpkj8AuutXJEqgW7aH2rPlJa11pu03rnPrJUQRFrMb3kLbeL8XuMRLUIPyT4bpw8ROTv6NhaIouMjXNE5phpO9SasNwp6lrmqG/z7uySlaJZn5WXoJWmVjjt8mjVdnKVMlf8aJF5wbFzK45jO2M7Ai0FiXgPljla4Jrx6YiV5weTC4qXZU5KOwL9iZ9CmvQBPMZ15NCpbYe2RbkVmo/VqgQloHVRboLozyueH+SbRXFYpyQFkU6iZX3TyfEaeeauAp7SIokwiHNSKGmtvziXR3aviYCG+b2G/3sRLfuXG/yZBn+2wf9fg3/lIjLaV8EjwRWaTum6sWWdbmuLvluxjPZVRzYKEQj39qV6+414ozpJcPEaaePA6kmRn2i7gstOIuE3BAGHNd4x0OQPsFyPbLgmKFgg4YcR/hZ+zB9GR8N4CU8gktpKkOCBcBstCLk/iKHA4plTaDO0w0Z84SxSFk8jteXHocAWBoelxBkxyv3QiXymjT9DoVRm84Xz3N4e3JYP7N6g8UBQJTqYvCWEvhfzM3XvhdqP/v/C6/QHv0f+k9m7FMgM88+l8yh4CX00mBTxK+37Gr6qdLQbZdBBNISOowIqo0k0KX0zAN2iCOc=).
 
-**Consumables:** Flask: Flask of Distilled Wisdom (made by alchemists (recipe from Stratholme or Pix Xizzix); about 21 gold); Food: Poached Sunscale Salmon (made by cooks; about 6 silver); Potion: Major Frenzy Potion (made by alchemists; the recipe needs Honored with the Azeroth Commerce Authority (Alliance) or Durotar Supply and Logistics (Horde); about 2 gold); Conjured: Demonic Rune (binds when picked up: dropped by satyrs and demons, best at the Jadefire camps in Felwood; Classic's drop, not checked in Forever); Elixirs: Elixir of the Mongoose (made by alchemists; about 90 silver); Also: Juju Power (turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko)), Juju Might (turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko)), Ground Scorpok Assay (a Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok)); Dragonbreath Chili; Main hand: Dense Sharpening Stone (made by blacksmiths; about 6 silver); Off hand: Dense Sharpening Stone (made by blacksmiths; about 6 silver). (Prices: on one realm's Alliance auction house, November 2026.) The potion in a raid with mana support; solo or short of mana keep a mana potion; Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts); Eat Dragonbreath Chili last, after your food. Not in Forever today: Elemental Sharpening Stone (+0.1% / +0.1%).
-
 **Changed in the game since this page's data:**
 
 - Blizzard's hotfixes since 2026-12-08 changed the Tier 1 5-piece bonus (Aimed Shot, Multi-Shot and Strider Kick cooldowns 1 sec shorter); the simulator has the change since its update of 2026-12-10. Tier 1 drops in the raids that opened on 2026-12-09, after this page's lists.
@@ -305,6 +303,119 @@ This list's best set holds items only one faction can use, so it is shown as the
 - True Pre-BiS: Quiver or ammo pouch: Gnoll Skin Bandolier, 15% ranged attack speed (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Revered: the Alterac Valley quartermasters). Ammo: Thorium Shells (made by engineers; the auction house, about 29 copper each).
 - True BiS: Quiver or ammo pouch: Gnoll Skin Bandolier, 15% ranged attack speed (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Revered: the Alterac Valley quartermasters). Ammo: Thorium Shells (made by engineers; the auction house, about 29 copper each).
 - Easy Pre-BiS: Quiver or ammo pouch: Ribbly's Quiver, 14% ranged attack speed (Ribbly Screwspigot, Blackrock Depths (about 20% a run)). Ammo: Thorium Headed Arrow (the auction house, about 47 copper each; in Classic an engineer's Thorium Shells are traded for them in Ironforge and Orgrimmar: not checked in Forever).
+
+## Consumables: raid ready
+
+> [!TIP]
+> **The four core items give most of the gain.**
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
+
+### Core
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.3% | 6 |
+| Ground Scorpok Assay | +25 Agility, 1 hour | +1.4% | 3 |
+| Poached Sunscale Salmon | +40 attack power, +40 ranged attack power (Well Fed), 15 min | +1.1% | 12 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.1% | 18 |
+
+Each gain is what you lose without the item, all the others on. The gains do not add up.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Elixir of the Mongoose**: Alchemy.
+  You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
+- **Ground Scorpok Assay**: A Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok). It binds when picked up.
+- **Poached Sunscale Salmon**: Cooking.
+- **Juju Might**: Turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko). It binds when picked up.
+
+</details>
+
+### Worth it
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Major Frenzy Potion | +80 attack power, 30 sec, once a pull | +0.7% | 8 |
+| Dense Sharpening Stone | see its tooltip, 30 min | +0.7% | 6 |
+| Juju Power | +30 Strength, 30 min | +0.6% | 6 |
+| Dense Sharpening Stone | see its tooltip, 30 min | +0.4% | 6 |
+| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.3% | 18 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Major Frenzy Potion**: Alchemy. The recipe needs Honored with the Azeroth Commerce Authority and Merchant's Favor (not confirmed).
+- **Dense Sharpening Stone**: Blacksmithing.
+  Dense Weightstone instead, if your main hand weapon is a blunt weapon (mace or staff): it does not fit this set's Teebu's Blazing Longsword. Not raced.
+- **Juju Power**: Turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko). It binds when picked up.
+- **Dense Sharpening Stone**: Blacksmithing.
+  Dense Weightstone instead, if your off hand weapon is a blunt weapon (mace or staff): it does not fit this set's Distracting Dagger. Not raced.
+- **Dragonbreath Chili**: Cooking.
+
+</details>
+
+### Marginal
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Flask of Distilled Wisdom | +2,000 maximum mana, 2 hours | about 0 | 2 |
+| Demonic Rune | restores mana (costs some health), once a pull | about 0 | 8 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Flask of Distilled Wisdom**: Alchemy. The recipe drops from Grand Crusader Dathrohan in Stratholme, or Pix Xizzix sells it.
+- **Demonic Rune**: It binds when picked up. It drops from satyrs and demons, best at the Jadefire camps in Felwood (Classic's drop, not checked in Forever).
+  Dark Rune is the one you can buy on the auction house: it does the same and shares the Demonic Rune's cooldown, so carry one of them.
+
+</details>
+
+### Shopping list for one raid night
+
+- [ ] 6 × Elixir of the Mongoose
+- [ ] 3 × Ground Scorpok Assay (turn-in)
+- [ ] 12 × Poached Sunscale Salmon
+- [ ] 18 × Juju Might (turn-in)
+- [ ] 8 × Major Frenzy Potion
+- [ ] 12 × Dense Sharpening Stone
+- [ ] 6 × Juju Power (turn-in)
+- [ ] 18 × Dragonbreath Chili
+- [ ] 2 × Flask of Distilled Wisdom
+- [ ] 8 × Demonic Rune
+
+<details>
+<summary>Not in the model: raiders carry these too</summary>
+
+| Item | When you use it |
+|---|---|
+| Greater Fire Protection Potion | Onyxia's Lair (her breath and the whelps' fire). It shares the potion cooldown. |
+| Major Healing Potion | when a pull goes wrong. It shares the potion cooldown. |
+| Free Action Potion | against stuns and roots |
+| Heavy Runecloth Bandage | between pulls |
+| Limited Invulnerability Potion | to drop a boss's attention |
+
+Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+
+</details>
+
+<details>
+<summary>How this was chosen</summary>
+
+- **What was raced.** Each item was raced against the other items for its spot in the official simulator, full raid, two seeds, in the consumable pass of 2026-11-29/30.
+- **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
+- **Raced against the set, not in it:**
+  - Dark Rune for the Demonic Rune: about 0 / about 0 (seeds 1 / 2)
+- **What was left out, and why.**
+  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Explosives are an engineer's item, and never part of a page number.
+- **Durations.** From the simulator's spell data for Forever.
+- **Your own raid night.**
+  - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 2 Elixir of the Mongoose, 4 Poached Sunscale Salmon, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Sharpening Stone, 2 Dense Sharpening Stone.
+  - Per boss pull: 1 each of Major Frenzy Potion, Demonic Rune.
+
+</details>
 
 ## Other builds of this spec
 

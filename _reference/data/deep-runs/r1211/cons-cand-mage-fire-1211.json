@@ -1,0 +1,7 @@
+[
+ {"label": "staff + Greater Flame scroll + Wizard Oil", "items_from": "ui/specs/mage/dps/gear_sets/preraidFire.gear.json:14,15", "set": {"mhWeaponImbueId": 277500}},
+ {"label": "staff + Greater Flame scroll, no Wizard Oil", "items_from": "ui/specs/mage/dps/gear_sets/preraidFire.gear.json:14,15", "set": {"mhWeaponImbueId": 277500}, "drop": ["mhImbueId"]},
+ {"label": "staff + Wizard Oil, no scroll", "items_from": "ui/specs/mage/dps/gear_sets/preraidFire.gear.json:14,15"},
+ {"label": "Dark Rune for the Demonic Rune", "set": {"conjuredId": 20520}},
+ {"label": "Mana Ruby for the Demonic Rune", "set": {"conjuredId": 8008}}
+]

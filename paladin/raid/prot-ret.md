@@ -214,13 +214,119 @@ This set differs from True Pre-BiS outside the raid slots, in Wrist (Battleborn 
 
 **Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Easy Pre-BiS: [full raid](https://wowsims.com/forever/paladin/retribution/#eJzEV11sE1cW9hmPxzfHMU4uTjK5BJj1Eki86+x4TFZs+IlJ2F1+Nlpv0BYqVYVJPImNbE+YcaLwUqWV2lKKStWXCopoC0iN0h8KvEBUpAq1EuW1KK1QqSo/8VDUlEqo8kurGcfxD/kpKqj3YXx97plzz/nu/b6jwRYCdSCCBG1wEBIwAhMARwHeAZgEoLX2KmetbgJ2q4nwdRw7jAJ5f0DMeVAgl8fFt6LoJL/EUSCnE+JPm1EgP6fEB4ACOaqJP25Gnnzzaj3y5OZpyzadLLx4Ii0ejyJPLh4D5Mlnr1vPix9Zz3uzPhTIewPijB8dyJOJCxBQ6m4k22be9ckPBmKzq4+B8+qk7w3gHgycAnL1wDn1A/X29ilwH09OTcJryVm4OunrIXbuEIVpTpI7Zbkz1BlRZDksy+GQ3KlEImHFmkfkcGTjDY7PcXcacAOuyoGIjdsHs8kxNatJqmkmhzNaXFJHDTVAUEA+pMgmSuifgnr05YVaxNhoKiUZamZYK/NYh805aER/zNBGpL2ampL0IalXT6fVTDzgRhc6QxET/4prc9CCrMKrPzmcyGr6qJnRTDNQg250hcIdnSa2Y0sOmrGpVzWzpdQOjcaHtbSWyZa50nUsgCsCtYj3iRtdbYTcieXAh94+fUyTsrqU1lKaRptZE3rzAiLZ9y9peFQ14kxAnlw4A3aANcEWIlCuy8H8eaEefTu0lHpE6lMP6YbUu8PsctAeFsWNTMHmYBMB6jnFERTanOTCNbACISeb2BBcSZzUdd/NESez8ZE7FJPNO9IUfVYdSR3QR7KSIit/D4XlUCTcJQ0mLETjkm5IajyuxaWBI1I2oUmGnlWzST0jmZpqDCakNlPTJEPLhuIjZqi4GCosdhwy9Uw7Q3s3F/nkHND/sN3YTbdWlY3egAdrzsJc9bg6LzAUd1vISoamppJmWhox9Kw2aEVnRUhpK/szNuUFP9K9CX00FZcMbcjQzIS0V++d2/TKOVjKrd92I+TzM0BXsvocrMDaXj1jaoOGXSb1MW8OEMk/x3VjMGmmRWewdbEbSj2sxk7ORa7FgjsWvSm0nW3AVXlBxMadqrmAg52UQG6dgeDgwneY7mG7cCvdjGsDq5cMhWJeaMCV/ze16hAlgILnYSkO0BeBvQA4RrPL77YmL6zC5vLdKkJhmP0NWwJs8azQF/CiJ0es5IC8+TaUDij4LV/NoFlg9wCPA30Fls6rPCL2sT1LJBAISMuWMR/uxESsQPQc50ZXWh/TwvSZ4qRhCijW5QUvevoswhdUinoND9bcJ0Wqk3nSuwMudE7zDlpkjHV5VxgVMkJngH0JaNLDSxdsSUMFlFam1dgucxSVhSnFwpTfW1iBbtWFTQB7DiM0vPwlq8wrQv9dnDxqXlUpBOMlntP97CncQ3fZAuqiruvcvIDazaA+6LPEecBhER6dYbm1WsTsLM9CMbjl1yaQm7Fgskpinmb7Hu9O83KrBBbDkNrxs8aopqxd8PDLHFqXYEKZW/NDHYrONSHFX96lC1alU/FXnpILnQidypZSW6Ay7bBREaoaWNgsmsvAkjvCpvISt1AvoD8A/f6x876LbULPbWGeqthON6DnEpQMYrCR8NQzXTKxwkXCKNv2MD3/QtvRe1vAorNYiCBQz3UgyJOvX46JwGycwsv0SOXmQkD008sc/Zizd1+u1Ie0oiLVbWzLI+r4otjZalCOXcFQgZ1tKmL3P/bf3yBtZWDab8+BCUUwvyqBGVkOzJ7F1+j64DrC05qpIhtZwyWOEo7WnHUXLZam3+VuwCwXf97psIc/Og08cugInHDWWAbHxFC03vp1ODqizadOWuOL7j8N2WOmW7nLibzUHfyUc/whIxstzp7oWP/hE9/nH/az/3x0+5whetD65DoJ9h/Hd91BJ7nS1FP2ZSbDJojCTojBfkjACIzDOP/rAFxZA6M=); True Pre-BiS: [full raid](https://wowsims.com/forever/paladin/retribution/#eJzEV11sE8cW9lnb68lxHCeDk2yGAHt9CSS+17nrNbmi4ScmoS0/jeoGtVCpKmziTWzkeNNdJwovVdqqpa1QkfrAnypaCA9R1EILrQRRkSrUSpTXVhSQaJH7wgOogUo8WKpU7TqOf8hPUUGdh/X4zNkz53wz33e02EigGgQQoRn2QByGYAzgXYBPACYAaKW1ypmra4FdryeOao6NIE9u9QoZN/Lk3KhwjUcHOXrXgzz5KC78vg5d5NsvvcKvVegi2SMg3FuHPDmsC2/50E4O6egi905D7u0juvBLFTrIH4cAHeTEGfP5xWnzef0QIE/2O4U7VWhDBxn/Cvxy9eVE89UTXulBb3R62ftgvzDh/RC4B73HgFzYPa58qtzYNAmuA4nJCfggMQ0XJrydxCoAIjDFiVKbJLUF28KyJIUkKRSU2uRwOCSb87AUCq+5zDky3M1aXI1LMyBg3aa+dGJESauiYhiJgZQaE5VhXfET5NERlCUDRfRNQg16s3wlYnQ4mRR1JTWgFnmsxIYM1KEvqqtD4g5VSYpav9ilDQ4qqZjfhU60B8MG/hdXZKARWYlXT2Ignla1YSOlGoa/Al3oDIZa2wxswcYMNGB9l2KkC6ntHY4NqINqKl3kSlcyP1b5KxHvExc6mwm5Gc2AFz3d2ogqpjVxUE2qKm1g9ejJ8ohk5zPiwLCix5h5pGeOgxVgeaCR8JRrtzFflq9B72Y1qewTu5W9mi52bTbabbSTRXANk7EhUE+Auo9xBPlmOzlzEcxAyEkG1gaWEDt13ndxxM4sfKRW2WCzjjRJX1WGkru1obQoS/L/gyEpGA61i31xE9GYqOmiEoupMbF3n5iOq6KupZV0QkuJhqrofXGx2VBVUVfTwdiQEcwvBnOLrXsNLdXC0NrNSb4eB/oc24YddENZ2ejxu7HiJMxUj8uyPENhm4msqKtKMmEMikO6llb7zOgsDyltYv/G+izvQ7ojrg0nY6Ku9uuqERd3aF0zm54fh4Xceiw3Qr47DnQJq8lAFVZ2aSlD7dOtMqmXeTKASJ4e1fS+hDEo2ANN891Q6mYVVnJOcjEa2DzvTaEtbDUuzfIC1m1RjDkcrKR48uNxCPTNfYfpdrYVN9B1uMK/bMFQKGT5WlzyoqGWhygAFDgFC3GAvg3sTcARml58t+VZfik2FO9WEgpD7H/Y6GfzZ4VevwfdGWImB+Twx1A4oMDPjnIGTQO7C3gA6HuwcF7FEbGbbV8gAb9fXLSM2XAHx6I5omc4FzoHtRE1RF/JT2ongWJ1lvegu9skfE6lqEd3Y8V9kqc6mSW9y+9E+5TDRvOMMS9vlV4iI/QqsB8ADfrawgWb0lACpZlpObaLHEVpYXK+MPnvFpajW3lhY8BexzANLX7JSvMK02fzk0fNqyyFQKzAc7qLvYTb6VZLQJ3UeYmbFVCrGdQEvKY499pMwqM9JDWVi5iV5UnIBzf9mnlyJRpIlEnMy2zn491pVm5l/3wYUit+Wh9W5RVzHn6RQ9MCTChya3ioQ9GZJiT7irt0ziq3yb7SU3KiHaFNXl9oC1SirRYqfFkDCxl5cxFYUmvIkN/h5uoF9Degdx4779vZWnTf4Gepii10NbrPQsEgBOqIg7qnCiaWu0gYYRsfpud/aAt6bvCYdxZyEXjqvgQEHeTa/qgAzMIptEiPlK/MBUQPPcfRzzlr98VKfUgrSlLdyNY/oo7Pi52lBsXY5Qwl2FmmPHYvsOf/grQVgWm9PQMm5MH8qQBmeDEwO+dfo6sCK4mDVkzm2chqz3KUcLTipCtvMTX9NncZprnYG3abNXyRKXAghzb/QXuFabCN9UdqzF+brTXScOyoOb7v+Fe/Na52yLc5wSF2BL7hbP/ISEfysyc6Vn32xPd5ynr2nIpsmjFE9pjfXUfB+mO71RGwk/P1nUWfZxKshQhsgSjsgjgMwSiMOv4cAPieBP4=); True BiS: [full raid](https://wowsims.com/forever/paladin/retribution/#eJzEV11sE8cW9lnb68lxHCeDk2yGAHt9CSS+17nrNbmi4ScmoS0/jeoGtVCpKmziTWzkeNNdJwovVdqqpa1QkfrAnypaCA9R1EILrQRRkSrUSpTXVhSQaJH7wgOogUo8WKpU7TqOf8hPUUGdh/X4zNkz53wz33e02EigGgQQoRn2QByGYAzgXYBPACYAaKW1ypmra4FdryeOao6NIE9u9QoZN/Lk3KhwjUcHOXrXgzz5KC78vg5d5NsvvcKvVegi2SMg3FuHPDmsC2/50E4O6egi905D7u0juvBLFTrIH4cAHeTEGfP5xWnzef0QIE/2O4U7VWhDBxn/Cvxy9eVE89UTXulBb3R62ftgvzDh/RC4B73HgFzYPa58qtzYNAmuA4nJCfggMQ0XJrydxCoAIjDFiVKbJLUF28KyJIUkKRSU2uRwOCSb87AUCq+5zDky3M1aXI1LMyBg3aa+dGJESauiYhiJgZQaE5VhXfET5NERlCUDRfRNQg16s3wlYnQ4mRR1JTWgFnmsxIYM1KEvqqtD4g5VSYpav9ilDQ4qqZjfhU60B8MG/hdXZKARWYlXT2Ignla1YSOlGoa/Al3oDIZa2wxswcYMNGB9l2KkC6ntHY4NqINqKl3kSlcyP1b5KxHvExc6mwm5Gc2AFz3d2ogqpjVxUE2qKm1g9ejJ8ohk5zPiwLCix5h5pGeOgxVgeaCR8JRrtzFflq9B72Y1qewTu5W9mi52bTbabbSTRXANk7EhUE+Auo9xBPlmOzlzEcxAyEkG1gaWEDt13ndxxM4sfKRW2WCzjjRJX1WGkru1obQoS/L/gyEpGA61i31xE9GYqOmiEoupMbF3n5iOq6KupZV0QkuJhqrofXGx2VBVUVfTwdiQEcwvBnOLrXsNLdXC0NrNSb4eB/oc24YddENZ2ejxu7HiJMxUj8uyPENhm4msqKtKMmEMikO6llb7zOgsDyltYv/G+izvQ7ojrg0nY6Ku9uuqERd3aF0zm54fh4Xceiw3Qr47DnQJq8lAFVZ2aSlD7dOtMqmXeTKASJ4e1fS+hDEo2ANN891Q6mYVVnJOcjEa2DzvTaEtbDUuzfIC1m1RjDkcrKR48uNxCPTNfYfpdrYVN9B1uMK/bMFQKGT5WlzyoqGWhygAFDgFC3GAvg3sTcARml58t+VZfik2FO9WEgpD7H/Y6GfzZ4VevwfdGWImB+Twx1A4oMDPjnIGTQO7C3gA6HuwcF7FEbGbbV8gAb9fXLSM2XAHx6I5omc4FzoHtRE1RF/JT2ongWJ1lvegu9skfE6lqEd3Y8V9kqc6mSW9y+9E+5TDRvOMMS9vlV4iI/QqsB8ADfrawgWb0lACpZlpObaLHEVpYXK+MPnvFpajW3lhY8BexzANLX7JSvMK02fzk0fNqyyFQKzAc7qLvYTb6VZLQJ3UeYmbFVCrGdQEvKY499pMwqM9JDWVi5iV5UnIBzf9mnlyJRpIlEnMy2zn491pVm5l/3wYUit+Wh9W5RVzHn6RQ9MCTChya3ioQ9GZJiT7irt0ziq3yb7SU3KiHaFNXl9oC1SirRYqfFkDCxl5cxFYUmvIkN/h5uoF9Degdx4779vZWnTf4Gepii10NbrPQsEgBOqIg7qnCiaWu0gYYRsfpud/aAt6bvCYdxZyEXjqvgQEHeTa/qgAzMIptEiPlK/MBUQPPcfRzzlr98VKfUgrSlLdyNY/oo7Pi52lBsXY5Qwl2FmmPHYvsOf/grQVgWm9PQMm5MH8qQBmeDEwO+dfo6sCK4mDVkzm2chqz3KUcLTipCtvMTX9NncZprnYG3abNXyRKXAghzb/QXuFabCN9UdqzF+brTXScOyoOb7v+Fe/Na52yLc5wSF2BL7hbP/ISEfysyc6Vn32xPd5ynr2nIpsmjFE9pjfXUfB+mO71RGwk/P1nUWfZxKshQhsgSjsgjgMwSiMOv4cAPieBP4=).
 
-**Consumables:** Flask: Flask of Supreme Power (made by alchemists (recipe from Scholomance or Pix Xizzix); about 21 gold); Food: Bear Bruscitti (cooked; the recipe drops in Winterspring; about 14 silver); Potion: Major Spellblasting Potion (made by alchemists; the recipe needs Honored with the Azeroth Commerce Authority (Alliance) or Durotar Supply and Logistics (Horde); about 1 gold); Conjured: Demonic Rune (binds when picked up: dropped by satyrs and demons, best at the Jadefire camps in Felwood; Classic's drop, not checked in Forever); Elixirs: Elixir of the Mongoose (made by alchemists; about 90 silver), Elixir of Holy Power (made by alchemists; about 45 silver), Greater Arcane Elixir (made by alchemists; about 1 gold); Also: Juju Power (turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko)), Juju Might (turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko)), R.O.I.D.S. (a Blasted Lands turn-in (the quests Snickerfang Jowls and Rage of Ages)); Dragonbreath Chili; Main hand: Shadow Oil (about 27 silver). (Prices: on one realm's Alliance auction house, November 2026.) Bear Bruscitti or Smoked Desert Dumplings (the same food); The potion in a raid with mana support; solo or short of mana keep a mana potion; Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts); Eat Dragonbreath Chili last, after your food. Not in Forever today: Elemental Sharpening Stone (-1.1% / -1.2%).
-
 **Notes on the lists:**
 
 - Easy Pre-BiS, Horde: Defiler's Lamellar Girdle (PvP: Arathi Basin, Honored), or Omokk's Girth Restrainer without PvP, about 0.6% less.
 - True BiS: Destiny (about 285 gold on one realm's Alliance auction house, November 2026) with Crusader, or The Blackrock Slicer, about 0.7% less.
 - True Pre-BiS: Destiny (about 285 gold on one realm's Alliance auction house, November 2026) with Crusader, or The Blackrock Slicer, about 0.7% less.
+
+## Consumables: raid ready
+
+> [!TIP]
+> **The 10 core items give most of the gain; the flask alone is worth about 6%.**
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
+
+### Core
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Flask of Supreme Power | +150 spell damage, 2 hours | +6.5% | 2 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.6% | 6 |
+| Shadow Oil | a chance on hit to deal Shadow damage (a proc), 30 min | +2.0% | 6 |
+| Demonic Rune | restores mana (costs some health), once a pull | +1.7% | 8 |
+| Juju Power | +30 Strength, 30 min | +1.7% | 6 |
+| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +1.6% | 18 |
+| Greater Arcane Elixir | +35 spell damage, 1 hour | +1.4% | 3 |
+| R.O.I.D.S. | +25 Strength, 1 hour | +1.4% | 3 |
+| Elixir of Holy Power | +40 holy damage, 30 min | +1.3% | 6 |
+| Bear Bruscitti | +20 Strength (Well Fed), 15 min | +1.1% | 12 |
+
+Each gain is what you lose without the item, all the others on. The gains do not add up.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Flask of Supreme Power**: Alchemy. The recipe comes from Scholomance or Pix Xizzix.
+- **Elixir of the Mongoose**: Alchemy.
+  You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
+- **Shadow Oil**: Alchemy.
+  Dense Weightstone instead, if your main hand weapon is a blunt weapon (mace or staff): it does not fit this set's Destiny. Not raced.
+- **Demonic Rune**: It binds when picked up. It drops from satyrs and demons, best at the Jadefire camps in Felwood (Classic's drop, not checked in Forever).
+  Dark Rune is the one you can buy on the auction house: it does the same and shares the Demonic Rune's cooldown, so carry one of them.
+- **Juju Power**: Turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko). It binds when picked up.
+- **Dragonbreath Chili**: Cooking.
+- **Greater Arcane Elixir**: Alchemy.
+- **R.O.I.D.S.**: A Blasted Lands turn-in (the quests Snickerfang Jowls and Rage of Ages). It binds when picked up.
+- **Elixir of Holy Power**: Alchemy.
+- **Bear Bruscitti**: Cooked; the recipe drops in Winterspring.
+
+</details>
+
+### Worth it
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.9% | 18 |
+| Major Spellblasting Potion | +47 spell damage, 30 sec, once a pull | +0.6% | 8 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Juju Might**: Turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko). It binds when picked up.
+- **Major Spellblasting Potion**: Alchemy. The recipe needs Honored with the Azeroth Commerce Authority and Merchant's Favor (not confirmed).
+
+</details>
+
+### Shopping list for one raid night
+
+- [ ] 2 × Flask of Supreme Power
+- [ ] 6 × Elixir of the Mongoose
+- [ ] 6 × Shadow Oil
+- [ ] 8 × Demonic Rune
+- [ ] 6 × Juju Power (turn-in)
+- [ ] 18 × Dragonbreath Chili
+- [ ] 3 × Greater Arcane Elixir
+- [ ] 3 × R.O.I.D.S. (turn-in)
+- [ ] 6 × Elixir of Holy Power
+- [ ] 12 × Bear Bruscitti
+- [ ] 18 × Juju Might (turn-in)
+- [ ] 8 × Major Spellblasting Potion
+
+<details>
+<summary>Not in the model: raiders carry these too</summary>
+
+| Item | When you use it |
+|---|---|
+| Greater Fire Protection Potion | Onyxia's Lair (her breath and the whelps' fire). It shares the potion cooldown. |
+| Major Healing Potion | when a pull goes wrong. It shares the potion cooldown. |
+| Free Action Potion | against stuns and roots |
+| Heavy Runecloth Bandage | between pulls |
+| Limited Invulnerability Potion | to drop a boss's attention |
+| Symbol of Kings | the Greater Blessings |
+
+Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+
+</details>
+
+<details>
+<summary>How this was chosen</summary>
+
+- **What was raced.** Each item was raced against the other items for its spot in the official simulator, full raid, two seeds, in the consumable pass of 2026-11-29/30.
+- **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
+- **Raced against the set, not in it:**
+  - Dark Rune for the Demonic Rune: about 0 / about 0 (seeds 1 / 2)
+  - Kreeg's Stout Beatdown added: -0.2% / -0.2% (seeds 1 / 2)
+  - Dense Sharpening Stone for Shadow Oil (main hand): -1.3% / -1.2% (seeds 1 / 2)
+- **What was left out, and why.**
+  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Explosives are an engineer's item, and never part of a page number.
+- **Durations.** From the simulator's spell data for Forever.
+- **Your own raid night.**
+  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Elixir of Holy Power, 1 Greater Arcane Elixir, 4 Bear Bruscitti, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 2 Shadow Oil.
+  - Per boss pull: 1 each of Major Spellblasting Potion, Demonic Rune.
+
+</details>
 
 ## Other builds of this spec
 

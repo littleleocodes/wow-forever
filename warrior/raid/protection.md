@@ -157,11 +157,127 @@ Tank value 1.02: this build's threat and damage taken against the hand-written P
 
 *2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which. Tank sets are chosen on tank value (threat and damage taken) in the community simulator, with the lists' pools and rules, the set bonuses and each list taking the list below's set when that is better; not yet for tanks: no-PvP and faction sets, a check against published lists, the hit line and the effect race (the next pass).*
 
-**Consumables:** Flask: Flask of the Titans (made by alchemists (recipe from General Drakkisath in Upper Blackrock Spire, or Pix Xizzix); about 20 gold); Food: Flank au Poivre (crafted; about 17 silver); Potion: Mighty Rage Potion (made by alchemists; about 84 silver); Elixirs: Elixir of the Mongoose (made by alchemists; about 90 silver), Elixir of Lesser Fortitude (made by alchemists (trainer recipe); about 10 silver), Gift of Arthas (made by alchemists; about 40 silver), Elixir of Greater Defense (made by alchemists; about 11 silver); Also: Juju Power (turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko)), Juju Might (turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko)), Ground Scorpok Assay (a Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok)), Rumsey Rum Black Label (fished; the auction house; about 3 silver). (Prices: on one realm's Alliance auction house, November 2026.) Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts).
-
 **Notes on the lists:**
 
 - The Immovable Object: its block value changed in the simulator's data after this page's (79 to 66): re-chosen at the next update.
+
+## Consumables: raid ready
+
+> [!TIP]
+> **The six core items give most of the gain.**
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion each pull.
+> The gains are tank value (threat and damage taken, weighted evenly), measured on 2026-12-12 in this page's True Pre-BiS tank set, 12,000 fights on two seeds.
+
+### Core
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.8% | 6 |
+| Ground Scorpok Assay | +25 Agility, 1 hour | +2.0% | 3 |
+| Elixir of Greater Defense | +450 armor, 1 hour | +1.8% | 3 |
+| Flank au Poivre | +20 Agility (Well Fed), 15 min | +1.6% | 12 |
+| Juju Power | +30 Strength, 30 min | +1.2% | 6 |
+| Mighty Rage Potion | +60 Strength and rage, 20 sec, once a pull | +1.2% | 8 |
+
+Each gain is the tank value you lose without the item, all the others on: threat and damage taken, weighted evenly. The gains do not add up.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Elixir of the Mongoose**: Alchemy.
+  You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
+- **Ground Scorpok Assay**: A Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok). It binds when picked up.
+- **Elixir of Greater Defense**: Alchemy.
+- **Flank au Poivre**: Cooking. The recipe drops in Mount Hyjal.
+- **Juju Power**: Turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko). It binds when picked up.
+- **Mighty Rage Potion**: Alchemy.
+
+</details>
+
+### Worth it
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.7% | 18 |
+| Gift of Arthas | +10 Shadow resistance, and a chance to weaken attackers (a proc), 30 min | +0.4% | 6 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Juju Might**: Turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko). It binds when picked up.
+- **Gift of Arthas**: Alchemy.
+
+</details>
+
+### Health
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Flask of the Titans | +1,200 health, 2 hours | health (not in tank value) | 2 |
+| Elixir of Lesser Fortitude | +120 health, 1 hour | health (not in tank value) | 3 |
+| Rumsey Rum Black Label | +15 Stamina, 15 min | health (not in tank value) | 12 |
+
+Tank value counts threat and damage taken, not health, so these read no gain in the model. Health is what carries you through a spike the healers have not caught up with: keep them for the hard pulls.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Flask of the Titans**: Alchemy. The recipe drops from General Drakkisath in Upper Blackrock Spire, or Pix Xizzix sells it.
+- **Elixir of Lesser Fortitude**: Alchemy (trainer recipe).
+- **Rumsey Rum Black Label**: Fished; the auction house.
+
+</details>
+
+### Shopping list for one raid night
+
+- [ ] 6 × Elixir of the Mongoose
+- [ ] 3 × Ground Scorpok Assay (turn-in)
+- [ ] 3 × Elixir of Greater Defense
+- [ ] 12 × Flank au Poivre
+- [ ] 6 × Juju Power (turn-in)
+- [ ] 8 × Mighty Rage Potion
+- [ ] 18 × Juju Might (turn-in)
+- [ ] 6 × Gift of Arthas
+- [ ] 2 × Flask of the Titans
+- [ ] 3 × Elixir of Lesser Fortitude
+- [ ] 12 × Rumsey Rum Black Label
+
+<details>
+<summary>Not in the model: raiders carry these too</summary>
+
+| Item | When you use it |
+|---|---|
+| Greater Fire Protection Potion | Onyxia's Lair (her breath and the whelps' fire). It shares the potion cooldown. |
+| Major Healing Potion | when a pull goes wrong. It shares the potion cooldown. |
+| Free Action Potion | against stuns and roots |
+| Heavy Runecloth Bandage | between pulls |
+| Greater Stoneshield Potion | +2,000 armor for 2 min on a hard-hitting boss. It shares the potion cooldown. Not raced yet. |
+| Elixir of the Phalanx | +500 armor, in the Health elixir's place. Not raced yet. |
+
+Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+
+</details>
+
+<details>
+<summary>How this was chosen</summary>
+
+- **What was raced.** Each item was raced for its spot on tank value (threat and damage taken) in the consumable pass of 2026-11-29/30. A change that gives up a survival stat for threat is a pair, and the page keeps the survival item.
+- **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS tank set, the page setting (full raid, 180 s fights, in front of the boss), 12,000 fights on seeds 1 and 2, each item taken away in turn. Tank value weighs threat per second and damage taken per second evenly (the raid-tank profile).
+- **Raced against the set, not in it:**
+  - Elixir of Greater Fortitude for Elixir of Lesser Fortitude: about 0 / about 0 (seeds 1 / 2)
+  - Elixir of the Phalanx for Elixir of Lesser Fortitude: +0.2% / +0.2% (seeds 1 / 2)
+  - Elixir of the Phalanx for Elixir of Greater Defense: -1.7% / -1.7% (seeds 1 / 2)
+  - Greater Stoneshield Potion for Mighty Rage Potion: +6.8% / +6.7% (seeds 1 / 2)
+  - Dense Weightstone added (main hand): +0.3% / +0.3% (seeds 1 / 2)
+- **What was left out, and why.**
+  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Explosives are an engineer's item, and never part of a page number.
+- **Durations.** From the simulator's spell data for Forever.
+- **Your own raid night.**
+  - Per hour of raiding: 0.5 Flask of the Titans, 2 Elixir of the Mongoose, 1 Elixir of Lesser Fortitude, 2 Gift of Arthas, 1 Elixir of Greater Defense, 4 Flank au Poivre, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 4 Rumsey Rum Black Label.
+  - Per boss pull: 1 Mighty Rage Potion.
+
+</details>
 
 ## Other builds of this spec
 

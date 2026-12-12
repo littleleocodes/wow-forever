@@ -119,6 +119,85 @@ Healing capacity 0.65 (the raid damage it heals through in this project's healer
 
 *2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which. Healer sets are chosen by the stat weights of this project's healer lab (healers are in no community simulator), with the lists' pools and rules and each list taking the list below's set when that is better; not yet for healers: set bonuses and item effects (the lab does not value them), no-PvP and faction sets, a check against published lists (the next pass).*
 
+## Consumables: raid ready
+
+> [!TIP]
+> **The full set for a Discipline priest: Greater Mageblood Elixir gives the most healing power of the items our lab can value (about 115).**
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion each pull.
+> The values come from our healer lab's stat values for this build in its True Pre-BiS set (2026-12-01).
+
+For a healer, "Gain (model)" is the item's stats valued in healing power by our healer lab's stat values for this build in its True Pre-BiS set (2026-12-01). A proc, a crit bonus, maximum mana and a potion's mana are "not measured" until the lab plays the item itself. Once the lab measures each item's remove-one capacity, the rows split into Core, Worth it and Marginal, as on the damage pages.
+
+### The set (to be grouped)
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | about 115 healing power | 6 |
+| Lesser Mana Oil | +20 healing, +10 mana every 5 sec on your main hand, 30 min | about 78 healing power | 6 |
+| Elixir of Sages | +2% crit, +25 Spirit, 30 min | about 58 healing power | 6 |
+| Sage's Tea | +44 healing (Well Fed), 15 min | about 44 healing power | 12 |
+| Cerebral Cortex Compound | +25 Intellect, 1 hour | about 42 healing power | 3 |
+| Greater Cleric's Elixir | +40 healing, 30 min | about 40 healing power | 6 |
+| Flask of Distilled Wisdom | +2,000 maximum mana, 2 hours | not measured (maximum mana is no stat in the lab) | 2 |
+| Major Mana Potion | restores mana, once a pull | not measured (the lab drinks it in every run) | 8 |
+
+The stats' values are measured with the whole set on, so the gains do not add up.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Greater Mageblood Elixir**: Alchemy. Nina Surefire in Redridge Mountains sells the recipe for 120 Merchant's Favor, and it needs Friendly with the Azeroth Commerce Authority (Wowhead Forever, read 2026-12-11).
+- **Lesser Mana Oil**: Enchanting.
+- **Elixir of Sages**: Alchemy 275. The recipe is sold for Merchant's Favor with the Azeroth Commerce Authority; we assume it needs Honored (not confirmed).
+- **Sage's Tea**: Cooking 250, from 1 Morning Glory Dew and 2 Mountain Silversage. The recipe drops from Deadwind Ogre Mages in Deadwind Pass (Wowhead Forever, read 2026-12-11).
+- **Cerebral Cortex Compound**: A Blasted Lands turn-in (the quests The Basilisk's Bite and Infallible Mind). It binds when picked up.
+- **Greater Cleric's Elixir**: Alchemy 195. Nina Surefire in Redridge Mountains sells the recipe for 120 Merchant's Favor, and it needs Friendly with the Azeroth Commerce Authority (Wowhead Forever, read 2026-12-11).
+- **Flask of Distilled Wisdom**: Alchemy. The recipe drops from Grand Crusader Dathrohan in Stratholme, or Pix Xizzix sells it.
+- **Major Mana Potion**: Alchemy.
+
+</details>
+
+### Shopping list for one raid night
+
+- [ ] 6 × Greater Mageblood Elixir
+- [ ] 6 × Lesser Mana Oil
+- [ ] 6 × Elixir of Sages
+- [ ] 12 × Sage's Tea
+- [ ] 3 × Cerebral Cortex Compound (turn-in)
+- [ ] 6 × Greater Cleric's Elixir
+- [ ] 2 × Flask of Distilled Wisdom
+- [ ] 8 × Major Mana Potion
+
+<details>
+<summary>Not in the model: raiders carry these too</summary>
+
+| Item | When you use it |
+|---|---|
+| Greater Fire Protection Potion | Onyxia's Lair (her breath and the whelps' fire). It shares the potion cooldown. |
+| Major Healing Potion | when a pull goes wrong. It shares the potion cooldown. |
+| Free Action Potion | against stuns and roots |
+| Heavy Runecloth Bandage | between pulls |
+| Major Mender's Potion | +88 healing for 30 sec when the raid takes heavy damage. It shares the potion cooldown. |
+| Sacred Candle | Prayer of Fortitude, Prayer of Spirit and Prayer of Shadow Protection. In Forever each one buffs the whole raid for 1 hour, so a night takes about 3 candles a prayer. |
+
+Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+
+</details>
+
+<details>
+<summary>How this was chosen</summary>
+
+- **How healers are measured.** Healers are not in the community's simulator. Our healer lab keeps a five-player group alive for five minutes, and a build's capacity is the damage it can heal through.
+- **What was left out, and why.**
+  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Explosives are an engineer's item, and never part of a page number.
+- **Durations.** From the simulator's spell data for Forever.
+- **Your own raid night.**
+  - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 2 Greater Mageblood Elixir, 2 Elixir of Sages, 2 Greater Cleric's Elixir, 4 Sage's Tea, 1 Cerebral Cortex Compound, 2 Lesser Mana Oil.
+  - Per boss pull: 1 Major Mana Potion.
+
+</details>
+
 ## Other builds of this spec
 
 - [Discipline — Penance / Divine Aegis / Power Infusion](../research/raid/builds/disc-penance-healer.md) (31/20/0) — [open the talent tree](https://talentsforever.com/priest/60/005203031330011531-215050030301--12)

@@ -311,8 +311,6 @@ This set differs from True Pre-BiS outside the raid slots, in Shoulders (Shadowc
 
 **Open in the simulator** (the community's Forever simulator on the web, loaded with the gear, enchants, talents, rotation, consumables and buffs we simulate): Easy Pre-BiS: [full raid](https://wowsims.com/forever/hunter/dps/#eJzEVk9sE1ca9zcztp+/hMR5GDCPwL54BRtZieU4eBeyC3FYLRuttCu2pqVqe2ASj+1R7HnWzDMhp1LEoUJUoXAicGjViqIUKpVeKk4V6oH20kptoYceUFRVtFIlBAKJHKrqjeNkkrSqekB9B8/3vj+/73vfPxm3EohDEjj0w1GoQgNOALwBcAWAdvoiTYn2ALvRTUhcZy5GyaNZSH7bgTr54Dga5KfXASPkUjX58O8YJQtnIflYMS5Wkj92oUGuzQIa5OtrgFFy+aRvGCGz9eSZAhrkyf1uNMjHZwF18lodDfL+e0rvu9M9ydsJDKFBzs9Cqq//qze7s48nToN2yj4H2uOJOTCumt+MzYN2xr4Lp+wDxI8VCnBDS+QHs9n88HA+lx8ayueGs/mhwfwtzfhcIwvalxuwDzctAMX4YdecnOKyanFpuhVLpghG0BjM7fZwE8ZYFMP9Bnkk2uzcCjtCHiyzsx5yTMxDD3YvRjoRDzVrNe6aTsVa0hja6+F+pbMY6cHuZz2LFx27Ybm8WBWSEYz06+TmiUMpdl3bQnTaMact81gEDdQGh+hmlsB4uotEqDYSanHz3kiIbmfbMJ7qws7rEEOdPBJUi4eXI6f76PaDouly4fK6cNvv9Eb4c6JWs2YyrHcJVV+AEAujjrD7JChzndwR9J901+Fpsd76v82atAdV+Lxsu57MsK3rcHIKjnyRoIwlcUOqA2M5hUvIQ5u1CbqP7ixabsNyJC9K26lw4fBmg0vBZdW1lj1mWOIAXbKJ68oc9Wzdo/9m/8J/0BHM0IFgdpv1unD4uDk9FeCOuZOmY/k5R7KghVEfHx9Ltz70JfbC7wWh/S1T9CtokDtP/reKji298jNBC2w/5mj2V9CTqc2/7CEANsr2rUEI6K1BCGCvhNDH/oQbFyNx7FIqY3bdKq34iJArbwHdwXoDKislbtfxZfri4arFa5bpSV4y62bF4qqLPWtSOCUuynzS9FQRB7gnuC35tGlLjzcdade4IxxLqahh86pCetycEMcsbnvctczSTIb95nxQQUeL0nRlG6dsV6pyhFcsqRqmPsO9hpB82pZV0ZS8JjzVUKbDx5pS+FgZNoA70r1Eo9FPIwZqcYO1RrZYFUL65gsQw+gRszbFbSeppy9pyzf6PdDz4F9WvA3wmhBTvp+KaTvcOma5M+pFk9IWDpd23crwohQNPl21a5YyW47mLx6ftp1Ss6GSMFkTnqUGzW06jp9D0ym1gNTjLHOy6ueNT1hlNcjTZs13K5wM+z/uTf0N83QY8QFpVxx3sj9jz2KkCzuPtLz4LrBrMdKBsf80PenjzcNGXJuDONCdlBWl6ZSUi7JwV8WdYdFUGPUbRihtrd+hNMaifsfc7lDjoFYVuXwRlul3AvSVAD0foN8N0FcvQo6t7VrqL1bpNq3ctrXtSmMYxXDZrHlKuHZWVlmu7bWAsHfdLAVxE8F0UX8bD+VyieDub3Fz+dzB1QWgf2W7/V1p0PBNTSNhpjKJPL2DRNqcjde1ONFo+IeouoUfqE9ue6BqVAHotCXxAe5pt+C+VnpFD/mnv3AaOhGRkLlzEF88A6lZPaYEoRPlQo/6hkKZwta5C+p8MtpX9s/t0dw9LWnw0fRHWugPObLQpp7q2XXtqfvZ6/8+83ZhbIlROAqvAlwA/xK6O5rWyYdbDvSu/PnKwh4owDgcguehCg04DseNnwcAgHUSgQ==); True Pre-BiS: [full raid](https://wowsims.com/forever/hunter/dps/#eJzEVl9oFNca3zMzO3v2S0wmx1XXY/Se7EVvWJJlM3Hv1dyr2Xi53nDhXrxdW0vbByfZ2eyQ3TnLzFljoFBbfBCxlVooGn1o6T9JVVBaKEKhWAu2CBVstQ8FJe2DLX0oikJTCuXMZpNJ0lL6ID0PO9/5/vy+73z/WFiLkYGSiKFutBeVUQ0dQOgVhE4jRFoDkSJFWxC93I6xodKnIYbff7c9+XULxPDlcyh5KAYavn7VAB2fKifv/R1i+MN32pNftUEMf/TdiuQdybl61Ui+kAcNf3EWQQy/eB5JAB0frSZvtYGGf3oZgYaPXzNAxc9XQcPnz0m9H99oT95IQAR0fMtOHo+muro/f7U9+2DkMFIOOseQ8mBkCmlnrC+HppFyxLmNDjo7cBA1yqOLSiLXm83m+vtzZq6vL2f2Z3N9vbkrinZNwTPKZyugC1bNIALGbs8aHWeibDNheWO2SGHQQes1N/uwCuI0BtFuDd/nTba5wNbx3Xl21gcGiWnUAe2zeivArnqlwjzLHbPnNPq2+rBd6szqHdD+qG+zguvUbI8VylxQDHq3ii8d2JWiF5Q1WCUtU8o8j+qggdLbR1bTBBjpNqwTZSDS4Ob8gQhZT9eBkWqD1gsoDiq+z4liROcjJ9vI+p287jHusSr3mu/0B9hjvFKxJzO0cw5VnUERGgUV0ObnkDRX8U1O/kk27Z7gy63/W68Ip1eGz0qO54sMXbsMx5Rw+HqCUJqEFakWiJsSF+N7Dm0SZBvZWLC9mu0KVhCOO8a4y+o1JjgTZc+e95ihiR1kzsZQpTmo2apP/k3/Bf8gA5AhPeHs1qtV7rJha2I8xB3yRi3XDnIOeEaJgjo8PJRufMhT9InfC0K6G6YQVFDDN3/43yI6PvfKTznJ0+1gkuyvoCdTq3/ZQwhskG5bghDSW4IQwl4IoYv+CVbO6ga0SZUhp2oXF3zo+PRriGygnSGVhRI36/gMeXJ32WYV2/IFK1pVa8xmsot9e5S7RcZLbNTyZRF7mM+ZI9iE5Qif1V3hVJjLXVuqyGHzy1z4zBrh+2zm+MyzreJkhv7mfBBOBgvC8kQTp+SMlcUAG7OFbJjqJPNrXLAJR5R5XbAK92VDWS4bqgseYGVoD2xId2KFxD7RNVAMjTZGtlDmXATmMygOsT1WZZw5blJNn1Lmb+QbRF5CwWXBWw+rcD4e+BmzHJfZ+2xvUr5oVDjcZcKp2hlWELzGJspOxZZm89H8xWcTjlus12QSRivct+WgeXXXDXJoucUGkHycbY2Wg7yxEbskB3nCqgRuuZuh/4etqb9BjvQD3MXNisNG+mfomNXboHVPw0vgAtpm9RaI/6fuiwBvGq2EpTkwENlIaEFYblG6KHFvUdwZGktFQb2oRdL28h1K4jQWdMyNFjkOclXhN0+iefqtEH06RE+H6LdD9JmTyKRLu5YEi1V4ddtct7RdSRxiEC1ZFV8Kl87KIsulvRYSdi6bpTBuIpwuEmzjPtNMhHd/g2vmzJ2LC0D+SjcHu1Ij0UuKgqNUZhJYegPWm5yVFxQDKyT6bUzeonflx1wfqhqRACppSAKAO8oV9L1SfFaNBKc7fxi1AgDGU8eQMXsEpY6qcSmIHCjlO+Q3Esnk106dkOfjwa5ScG4MmneUpMYG0x8okT/kiHyTeqhn09mH7mdr8PvI6/mhOUZ+LzqE0AkUXCK3B9Mqfm/Njs6Fv2FZtAXl0TDahR5HZVRD+9F+7ecBAO+pFuk=); True BiS: [full raid](https://wowsims.com/forever/hunter/dps/#eJzEVl9oFNca3zMzO3v2S0wmx1XXY/Se7EVvWJJlM3Hv1dyr2Xi53nDhFtu1tbR9cJKdzQ7ZnbPMnDUGCrWtDyK2UgtFow8t/SepFpQWilAotg+2FCrYaqEFJfXBFgpFUWhKoZzZbDJJWkofpOdh5zvfn9/3ne8fC2sxMlASMdSN9qIyqqEDCL2M0GmESGsgUqRoC6IftWNsqPRJiOH3321P3myBGL55FCUPxUDDVz41QMenysk7/4QY/vCd9uQ3bRDDz55AyVuS8/1XRvL5PGj4y7MIYviFc0gC6PhoNXm9DTT880sINHz8sgEqfq4KGj73ttT76fX25NUEREDH1+3k8Wiqq/uLV9qz90YOI+Wgcwwp90amkHbG+npoGilHnBvooLMDB1GjPLqgJHK92Wyuvz9n5vr6cmZ/NtfXm7ukaJcVPKN8vgK6YNUMImDs9qzRcSbKNhOWN2aLFAYdtF5zsw+rIE5jEO3W8F3eZJsLbB3fnmdnfWCQmEYd0D6rtwLsqlcqzLPcMXtOo2+rD9ulzqzeAe0P+zYruE7N9lihzAXFoHer+OKBXSl6XlmDVdIypczzqA4aKL19ZDVNgJFuwzpRBiINbs4fiJD1dB0YqTZoPY/ioOK7nChGdD5yso2s38nrHuMeq3Kv+U5/gD3CKxV7MkM751DVGRShUVABbX4GSXMVX+Pk32TT7gm+3Pr/9YpwemX4rOR4vsjQtctwTAmHryQIpUlYkWqBuClxMb7j0CZBtpGNBdur2a5gBeG4Y4y7rF5jgjNR9ux5jxma2EHmbAxVmoOarfrkv/Q/8C8yABnSE85uvVrlLhu2JsZD3CFv1HLtIOeAZ5QoqMPDQ+nGhzxBH/ujIKS7YQpBBTV87ccHFtHxuVd+xkmebgeTZH8DPZla/eseQmCDdNsShJDeEoQQ9kIIXfQvsHJWN6BNqgw5Vbu44EPHp19FZAPtDKkslLhZx6fI47vLNqvYli9Y0apaYzaTXezbo9wtMl5io5Yvi9jDfM4cwSYsR/is7gqnwlzu2lJFDptf5sJn1gjfZzPHZ55tFScz9Hfng3AyWBCWJ5o4JWesLAbYmC1kw1QnmV/jgk04oszrglW4LxvKctlQXfAAK0N7YEO6Eysk9omugWJotDGyhTLnIjCfQXGI7bEq48xxk2r6lDJ/I98i8iIKLgveeliF8/HAz5jluMzeZ3uT8kWjwuEuE07VzrCC4DU2UXYqtjSbj+ZvPptw3GK9JpMwWuG+LQfNq7tukEPLLTaA5ONsa7Qc5I2N2CU5yBNWJXDL3Qx9ELam/gE50g9wGzcrDhvpX6FjVm+D1j0NL4ELaJvVWyD+v7ovArxptBKW5sBAZCOhBWG5RemixL1FcWdoLBUF9YIWSdvLdyiJ01jQMVdb5DjIVYXfOInm6TdD9OkQPR2i3wrRZ04iky7tWhIsVuHVbXPd0nYlcYhBtGRVfClcOiuLLJf2WkjYuWyWwriJcLpIsI37TDMR3v0Nrpkzdy4uAPk73RzsSo1ELyoKjlKZSWDpDVhvclaeVwyskOh3MXmL3pYfc32oakQCqKQhCQBuKZfQD0rxaTUSnO78YdQKABhPHUPG7BGUOqrGpSByoJTvkN9IJJNfO3VCno8Hu0rBuTpo3lKSGhtMf6BE/pQj8k3qvp5NZ++7n63B70Ov5YfmGPm96BBCJ1BwidwYTKv4vTU7Ohf+hmXRFpRHw2gXehSVUQ3tR/u1XwYA3mgWeQ==).
 
-**Consumables:** Food: Flank au Poivre (crafted; about 17 silver); Potion: Major Mana Potion (made by alchemists; about 1 gold); Conjured: Demonic Rune (binds when picked up: dropped by satyrs and demons, best at the Jadefire camps in Felwood; Classic's drop, not checked in Forever); Elixirs: Elixir of the Mongoose (made by alchemists; about 90 silver); Also: Juju Might (turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko)), Ground Scorpok Assay (a Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok)). (Prices: on one realm's Alliance auction house, November 2026.) Elixir of the Mongoose, or the Owl, Sages, Whale or Grizzly (the same 2% crit; one counts).
-
 **Changed in the game since this page's data:**
 
 - Blizzard's hotfixes since 2026-12-08 changed the Tier 1 5-piece bonus (Aimed Shot, Multi-Shot and Strider Kick cooldowns 1 sec shorter); the simulator has the change since its update of 2026-12-10. Tier 1 drops in the raids that opened on 2026-12-09, after this page's lists.
@@ -323,6 +321,92 @@ This set differs from True Pre-BiS outside the raid slots, in Shoulders (Shadowc
 - True Pre-BiS: Quiver or ammo pouch: Harpy Hide Quiver, 15% ranged attack speed (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Revered: the Alterac Valley quartermasters). Ammo: Thorium Headed Arrow (the auction house, about 47 copper each; in Classic an engineer's Thorium Shells are traded for them in Ironforge and Orgrimmar: not checked in Forever).
 - True BiS: Quiver or ammo pouch: Harpy Hide Quiver, 15% ranged attack speed (Stormpike Guard (Alliance) or Frostwolf Clan (Horde), Revered: the Alterac Valley quartermasters). Ammo: Thorium Headed Arrow (the auction house, about 47 copper each; in Classic an engineer's Thorium Shells are traded for them in Ironforge and Orgrimmar: not checked in Forever).
 - Easy Pre-BiS: Quiver or ammo pouch: Ribbly's Quiver, 14% ranged attack speed (Ribbly Screwspigot, Blackrock Depths (about 20% a run)). Ammo: Thorium Headed Arrow (the auction house, about 47 copper each; in Classic an engineer's Thorium Shells are traded for them in Ironforge and Orgrimmar: not checked in Forever).
+
+## Consumables: raid ready
+
+> [!TIP]
+> **The four core items give most of the gain.**
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
+
+### Core
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.9% | 6 |
+| Ground Scorpok Assay | +25 Agility, 1 hour | +1.9% | 3 |
+| Major Mana Potion | restores mana, once a pull | +1.6% | 8 |
+| Flank au Poivre | +20 Agility (Well Fed), 15 min | +1.5% | 12 |
+
+Each gain is what you lose without the item, all the others on. The gains do not add up.
+
+<details>
+<summary>Where they come from</summary>
+
+- **Elixir of the Mongoose**: Alchemy.
+  You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
+- **Ground Scorpok Assay**: A Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok). It binds when picked up.
+- **Major Mana Potion**: Alchemy.
+- **Flank au Poivre**: Cooking. The recipe drops in Mount Hyjal.
+
+</details>
+
+### Worth it
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.0% | 18 |
+| Demonic Rune | restores mana (costs some health), once a pull | +0.9% | 8 |
+
+<details>
+<summary>Where they come from</summary>
+
+- **Juju Might**: Turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko). It binds when picked up.
+- **Demonic Rune**: It binds when picked up. It drops from satyrs and demons, best at the Jadefire camps in Felwood (Classic's drop, not checked in Forever).
+  Dark Rune is the one you can buy on the auction house: it does the same and shares the Demonic Rune's cooldown, so carry one of them.
+
+</details>
+
+### Shopping list for one raid night
+
+- [ ] 6 × Elixir of the Mongoose
+- [ ] 3 × Ground Scorpok Assay (turn-in)
+- [ ] 8 × Major Mana Potion
+- [ ] 12 × Flank au Poivre
+- [ ] 18 × Juju Might (turn-in)
+- [ ] 8 × Demonic Rune
+
+<details>
+<summary>Not in the model: raiders carry these too</summary>
+
+| Item | When you use it |
+|---|---|
+| Greater Fire Protection Potion | Onyxia's Lair (her breath and the whelps' fire). It shares the potion cooldown. |
+| Major Healing Potion | when a pull goes wrong. It shares the potion cooldown. |
+| Free Action Potion | against stuns and roots |
+| Heavy Runecloth Bandage | between pulls |
+| Limited Invulnerability Potion | to drop a boss's attention |
+
+Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
+
+</details>
+
+<details>
+<summary>How this was chosen</summary>
+
+- **What was raced.** Each item was raced against the other items for its spot in the official simulator, full raid, two seeds, in the consumable pass of 2026-11-29/30.
+- **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
+- **Raced against the set, not in it:**
+  - Dark Rune for the Demonic Rune: about 0 / about 0 (seeds 1 / 2)
+- **What was left out, and why.**
+  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Explosives are an engineer's item, and never part of a page number.
+- **Durations.** From the simulator's spell data for Forever.
+- **Your own raid night.**
+  - Per hour of raiding: 2 Elixir of the Mongoose, 4 Flank au Poivre, 6 Juju Might, 1 Ground Scorpok Assay.
+  - Per boss pull: 1 each of Major Mana Potion, Demonic Rune.
+
+</details>
 
 ## Other builds of this spec
 

@@ -4,7 +4,8 @@ listed and at what price, so the plan can count on gear that is usually for sale
 
 READ ONLY: duckdb read_only, one short connection, never between :25 and :30 (the add-on's hourly writer and import). Two series: the add-on's
 in-game scans (`auctions`, variant "b<suffix>", the usable ones) and Blizzard's hourly API files (`api_auctions`, bonus "<suffix>", house
-110: the alliance house AHCopy.lua reads). A window is one scan or one API file; an item's share is the windows it was listed in. Price:
+110: the alliance house AHCopy.lua reads; both its "auctions" and its "commodities" files since 2026-12-11: consumables, reagents and
+ammunition are commodities, which had been left out; an hour's two files are one window). A window is one scan or one API hour; an item's share is the windows it was listed in. Price:
 the median over its windows of the cheapest unit price. Cached in cache/market-<house>.json for a refresh while the database is busy.
 """
 import datetime
@@ -30,9 +31,9 @@ def history(duckdb_path, house=110):
                                      "using (snapshot_id) where s.usable").fetchone()
                 api = con.execute(
                     "select a.item_id, case when a.bonus is null or a.bonus = '' then '' else 'b' || a.bonus end, a.file_id, "
-                    "min(a.unit_price) from api_auctions a join api_files f using (file_id) where f.house = ? and f.kind = 'auctions' "
+                    "min(a.unit_price) from api_auctions a join api_files f using (file_id) where f.house = ? and f.kind in ('auctions', 'commodities') "
                     "and a.unit_price > 0 group by 1, 2, 3", [house]).fetchall()
-                t_api = con.execute("select count(*), min(lm_t), max(lm_t) from api_files where house = ? and kind = 'auctions'",
+                t_api = con.execute("select count(distinct lm_t), min(lm_t), max(lm_t) from api_files where house = ? and kind in ('auctions', 'commodities')",
                                     [house]).fetchone()
             finally:
                 con.close()

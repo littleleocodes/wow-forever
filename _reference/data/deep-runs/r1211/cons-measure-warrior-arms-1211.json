@@ -1,0 +1,293 @@
+{
+ "date": "2026-12-12",
+ "started": "2026-12-12 00:20",
+ "ended": "2026-12-12 00:20",
+ "class": "warrior",
+ "spec": "Arms",
+ "entry": "arms-battle-raid",
+ "build": "arms-battle-raid",
+ "talents": "03303213132215201-55050020002",
+ "pin": "9774cb9639",
+ "fights": 12000,
+ "seeds": [
+  1,
+  2
+ ],
+ "racials": "off",
+ "setting": "page setting (full raid), True Pre-BiS main set as pushed",
+ "set": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis.gear.json",
+ "entry_from": "origin/main specs.json",
+ "rotation_same_as_origin": true,
+ "target": "Beast",
+ "consumables": {
+  "foodId": 20452,
+  "potId": 13442,
+  "elixirIds": [
+   13452
+  ],
+  "extraIds": [
+   12217,
+   12451,
+   12460,
+   8410,
+   21151
+  ],
+  "mhImbueId": 12404
+ },
+ "base": {
+  "seed1": 949.29,
+  "seed2": 948.68
+ },
+ "rows": {
+  "-elixirIds:13452": {
+   "dps": {
+    "seed1": 917.26,
+    "seed2": 917.08
+   },
+   "gain": {
+    "seed1": 0.03492,
+    "seed2": 0.03446
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 20452,
+    "potId": 13442,
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410,
+     21151
+    ],
+    "mhImbueId": 12404
+   }
+  },
+  "-extraIds:12217": {
+   "dps": {
+    "seed1": 946.32,
+    "seed2": 946.77
+   },
+   "gain": {
+    "seed1": 0.00314,
+    "seed2": 0.00202
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 20452,
+    "potId": 13442,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8410,
+     21151
+    ],
+    "mhImbueId": 12404
+   }
+  },
+  "-extraIds:12451": {
+   "dps": {
+    "seed1": 931.87,
+    "seed2": 931.27
+   },
+   "gain": {
+    "seed1": 0.01869,
+    "seed2": 0.01869
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 20452,
+    "potId": 13442,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12460,
+     8410,
+     21151
+    ],
+    "mhImbueId": 12404
+   }
+  },
+  "-extraIds:12460": {
+   "dps": {
+    "seed1": 938.73,
+    "seed2": 938.13
+   },
+   "gain": {
+    "seed1": 0.01125,
+    "seed2": 0.01125
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 20452,
+    "potId": 13442,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     8410,
+     21151
+    ],
+    "mhImbueId": 12404
+   }
+  },
+  "-extraIds:8410": {
+   "dps": {
+    "seed1": 934.51,
+    "seed2": 933.91
+   },
+   "gain": {
+    "seed1": 0.01582,
+    "seed2": 0.01582
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 20452,
+    "potId": 13442,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     21151
+    ],
+    "mhImbueId": 12404
+   }
+  },
+  "-extraIds:21151": {
+   "dps": {
+    "seed1": 949.29,
+    "seed2": 948.68
+   },
+   "gain": {
+    "seed1": 0.0,
+    "seed2": 0.0
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 20452,
+    "potId": 13442,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410
+    ],
+    "mhImbueId": 12404
+   }
+  },
+  "-foodId": {
+   "dps": {
+    "seed1": 937.68,
+    "seed2": 937.07
+   },
+   "gain": {
+    "seed1": 0.01238,
+    "seed2": 0.01239
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "potId": 13442,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410,
+     21151
+    ],
+    "mhImbueId": 12404
+   }
+  },
+  "-mhImbueId": {
+   "dps": {
+    "seed1": 939.41,
+    "seed2": 938.8
+   },
+   "gain": {
+    "seed1": 0.01052,
+    "seed2": 0.01052
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 20452,
+    "potId": 13442,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410,
+     21151
+    ]
+   }
+  },
+  "-potId": {
+   "dps": {
+    "seed1": 925.61,
+    "seed2": 925.03
+   },
+   "gain": {
+    "seed1": 0.02558,
+    "seed2": 0.02557
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 20452,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410,
+     21151
+    ],
+    "mhImbueId": 12404
+   }
+  },
+  "Gordok Green Grog added": {
+   "dps": {
+    "seed1": 949.29,
+    "seed2": 948.68
+   },
+   "gain": {
+    "seed1": 0.0,
+    "seed2": 0.0
+   },
+   "kind": "candidate",
+   "consumables": {
+    "foodId": 20452,
+    "potId": 13442,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8410,
+     21151,
+     18269
+    ],
+    "mhImbueId": 12404
+   }
+  }
+ }
+}
