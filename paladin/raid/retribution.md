@@ -222,7 +222,7 @@ If you have the rank: honor-rank gear adds nothing to this list in the simulator
 
 > [!TIP]
 > **The nine core items give most of the gain; the flask alone is worth about 7%.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune each pull.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -231,7 +231,7 @@ If you have the rank: honor-rank gear adds nothing to this list in the simulator
 |---|---|---|---|
 | Flask of Supreme Power | +150 spell damage, 2 hours | +6.6% | 2 |
 | Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.7% | 6 |
-| Shadow Oil | a chance on hit to deal Shadow damage (a proc), 30 min | +2.4% | 6 |
+| Shadow Oil (main hand) | a chance on hit to deal Shadow damage (a proc), 30 min | +2.4% | 6 |
 | Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +1.7% | 18 |
 | Juju Power | +30 Strength, 30 min | +1.5% | 6 |
 | Greater Arcane Elixir | +35 spell damage, 1 hour | +1.5% | 3 |
@@ -247,7 +247,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - **Flask of Supreme Power**: Alchemy. The recipe comes from Scholomance or Pix Xizzix.
 - **Elixir of the Mongoose**: Alchemy.
   You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
-- **Shadow Oil**: Alchemy.
+- **Shadow Oil (main hand)**: Alchemy.
   Dense Weightstone instead, if your main hand weapon is a blunt weapon (mace or staff): it does not fit this set's Destiny. Not raced.
 - **Dragonbreath Chili**: Cooking.
 - **Juju Power**: Turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko). It binds when picked up.
@@ -300,6 +300,9 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - [ ] 12 × Bear Bruscitti
 - [ ] 18 × Juju Might (turn-in)
 - [ ] 8 × Major Spellblasting Potion
+
+Optional (marginal or about 0 in the model):
+
 - [ ] 8 × Demonic Rune
 
 <details>
@@ -329,11 +332,10 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
   - Dense Sharpening Stone for Shadow Oil (main hand): -1.7% / -1.8% (seeds 1 / 2)
   - Gordok Green Grog added: about 0 / about 0 (seeds 1 / 2)
 - **What was left out, and why.**
-  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever.
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Elixir of Holy Power, 1 Greater Arcane Elixir, 4 Bear Bruscitti, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 2 Shadow Oil.
+  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Elixir of Holy Power, 1 Greater Arcane Elixir, 4 Bear Bruscitti, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 2 Shadow Oil (main hand).
   - Per boss pull: 1 each of Major Spellblasting Potion, Demonic Rune.
 
 </details>

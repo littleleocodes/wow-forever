@@ -326,7 +326,7 @@ This set differs from True Pre-BiS outside the raid slots, in Shoulders (Shadowc
 
 > [!TIP]
 > **The four core items give most of the gain.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune each pull.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -399,7 +399,6 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Raced against the set, not in it:**
   - Dark Rune for the Demonic Rune: about 0 / about 0 (seeds 1 / 2)
 - **What was left out, and why.**
-  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever.
 - **Your own raid night.**

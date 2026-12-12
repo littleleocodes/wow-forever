@@ -268,7 +268,7 @@ This set differs from True Pre-BiS outside the raid slots, in Waist (Sorcerer's 
 
 > [!TIP]
 > **The six core items give most of the gain; the flask alone is worth about 13%.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one mana gem each pull.
 > The gains were measured on 2026-12-11 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -278,7 +278,7 @@ This set differs from True Pre-BiS outside the raid slots, in Waist (Sorcerer's 
 | Flask of Supreme Power | +150 spell damage, 2 hours | +12.8% | 2 |
 | Greater Arcane Elixir | +35 spell damage, 1 hour | +2.7% | 3 |
 | Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.2% | 12 |
-| Wizard Oil | +24 spell damage on your main hand, 30 min | +1.8% | 6 |
+| Wizard Oil (main hand) | +24 spell damage, 30 min | +1.8% | 6 |
 | Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.5% | 6 |
 | Major Mana Potion | restores mana, once a pull | +1.4% | 8 |
 
@@ -290,7 +290,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - **Flask of Supreme Power**: Alchemy. The recipe comes from Scholomance or Pix Xizzix.
 - **Greater Arcane Elixir**: Alchemy.
 - **Lobster Stew**: Cooking.
-- **Wizard Oil**: Enchanting.
+- **Wizard Oil (main hand)**: Enchanting.
   Scroll of Imbue Greater Flame works on a staff only; with a staff it goes beside Wizard Oil, never in its place (+0.4% in the model with the Elemental Mage Staff (Spellblasting) in place of this set's weapons: a tie with the page's set); mages make them (Study, from a Light Feather; they come out of a Bundle of Scrolls), or on the auction house.
 - **Elixir of the Mongoose**: Alchemy.
   You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
@@ -340,6 +340,9 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - [ ] 6 × Elixir of Fire Power
 - [ ] 3 × Cerebral Cortex Compound (turn-in)
 - [ ] Mana Ruby, conjured before the raid
+
+Optional (marginal or about 0 in the model):
+
 - [ ] 6 × Greater Mageblood Elixir
 
 <details>
@@ -373,11 +376,11 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
   - staff + the oil, no scroll: -0.9% / -0.9% (seeds 1 / 2)
   - Kreeg's Stout Beatdown added: about 0 / -0.1% (seeds 1 / 2)
 - **What was left out, and why.**
-  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Brilliant Wizard Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever.
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Greater Mageblood Elixir, 2 Elixir of Fire Power, 1 Greater Arcane Elixir, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil.
+  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Greater Mageblood Elixir, 2 Elixir of Fire Power, 1 Greater Arcane Elixir, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil (main hand).
   - Per boss pull: 1 each of Major Mana Potion, Mana Ruby (your own gem).
 
 </details>

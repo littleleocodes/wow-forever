@@ -99,9 +99,7 @@ NOT_MODEL_ALL = [
     ("Heavy Runecloth Bandage", 14530, "between pulls", None),
 ]
 NOT_MODEL_DPS = [("Limited Invulnerability Potion", 3387, "to drop a boss's attention", None)]
-NOT_MODEL_TANK = [("Greater Stoneshield Potion", 13455, "+2,000 armor for 2 min on a hard-hitting boss. It shares the potion cooldown. "
-                   "Not raced yet.", None),
-                  ("Elixir of the Phalanx", 250329, "+500 armor, in the Health elixir's place. Not raced yet.", None)]
+NOT_MODEL_TANK = []   # (2026-12-12) Greater Stoneshield and the Phalanx were raced in tank value: no longer "not in the model"
 NOT_MODEL_HEAL = [("Major Mender's Potion", 250949, "+88 healing for 30 sec when the raid takes heavy damage. It shares the potion "
                    "cooldown.", None)]
 REAGENTS = {
@@ -191,11 +189,13 @@ def does(i, field):
         parts.insert(0, f"+{c['pseudoStats'][14]:g}% crit")
     if c.get("groupKey") == "290/0" and not any("crit" in p for p in parts):
         parts.insert(0, "+2% crit")
+    if te.get("weaponDamage"):
+        parts.append(f"+{te['weaponDamage']:g} weapon damage")
     text = ", ".join(parts) or "see its tooltip"
     if c.get("type") == 3:
         text += " (Well Fed)"
-    if tst:
-        text += f" on your {WEAPON.get(field, 'weapon')}"
+    if tst and field not in WEAPON:
+        text += " on your weapon"
     d = duration_min(i)
     return f"{text}, {dur_text(d)}" if d else text
 
@@ -305,7 +305,7 @@ def main():
             med, late, five = price(i)
             n = per_night(i, f)
             free = i in FREE_CONJURED
-            rows.append({"f": f, "id": i, "name": "Mana Ruby (your own gem)" if gem else name(i), "does": does(i, f), "gain": g, "src": src,
+            rows.append({"f": f, "id": i, "name": "Mana Ruby (your own gem)" if gem else (f"{name(i)} ({WEAPON[f]})" if f in WEAPON else name(i)), "base": name(i), "does": does(i, f), "gain": g, "src": src,
                          "hp": hp, "price": med, "latest": late, "five": five, "n": n, "free": free, "bop": i in BOP, "gem": gem,
                          "cost": None if free or med is None or n is None else med * n})
         pages[k] = {"rows": rows, "role": role, "cls": cls, "spec": spec, "entry": ename, "measured": M, "nov": bool(nv),
@@ -340,6 +340,17 @@ def page_file(k):
     return f"{cls}/raid/{h[1] if h else SM.slug(spec)}.md"
 
 
+def stoneshield_line(M, rows):
+    """(The Delegator, 2026-12-12) a tank's raced Greater Stoneshield result, visible under its Core table; the set is not changed."""
+    for kk, v in M["rows"].items():
+        if kk.startswith("Greater Stoneshield Potion for"):
+            g = sum(v["gain"].values()) / len(v["gain"])
+            pot = next((r["base"] for r in rows if r["f"] == "potId"), "its potion")
+            return [f"Raced in the potion's place: Greater Stoneshield Potion, {pct(g)} tank value (much less damage taken, less threat). "
+                    f"The page's set still drinks {pot}; bring Stoneshield for hard-hitting bosses.", ""]
+    return []
+
+
 def health_only(i):
     """An item whose only stats are health or Stamina (the catalogue's stats 29 and 2): tank value (threat and damage taken) does not
     count health, so its remove-one reads 0 whatever it is worth to a tank (Flask of the Titans, 2026-12-12)."""
@@ -349,6 +360,8 @@ def health_only(i):
 
 def group_of(r, role):
     if role == "tank" and health_only(r["id"]):
+        return "Health"
+    if role == "dps" and health_only(r["id"]) and r["gain"] is not None and abs(r["gain"]) < 0.001:
         return "Health"
     if role not in ("dps", "tank") or r["gain"] is None:
         return None
@@ -401,17 +414,18 @@ def render(k, pg, to, price):
         else:
             head += ".**"
     elif role == "heal":
-        top = max(rows, key=lambda r: r["hp"] or 0)
-        head = (f"**The full set for {who}: {top['name']} gives the most healing power of the items our lab can value "
-                f"(about {top['hp']:.0f}).**")
+        head = "**The items our healer lab can value, most healing power first.**"
     elif tank and M:
         head = f"**The full set for {who}; no single item is worth 1% of tank value.**"
     else:
         head = f"**The full set for {who}. Its gains as tank value (threat and damage taken) are still to be measured.**"
     tip = [head]
-    has_rune = any(r["f"] == "conjuredId" for r in rows)
-    tip.append(f"Our assumption for a raid night is {NIGHT_H} hours and {PULLS} boss pulls, with every buff kept up and one potion"
-               + (" and one rune or gem" if has_rune else "") + " each pull.")
+    conj = next((r for r in rows if r["f"] == "conjuredId"), None)
+    per_pull = ("" if not conj else " and one mana gem" if conj.get("gem") else " and one rune" if conj["id"] in (12662, 20520)
+                else f" and one {conj['base']}")
+    has_pot = any(r["f"] == "potId" for r in rows)
+    tip.append(f"Our assumption for a raid night is {NIGHT_H} hours and {PULLS} boss pulls, with every buff kept up"
+               + ((" and one potion" + per_pull) if has_pot else per_pull) + " each pull.")
     if role == "dps" and M:
         tip.append(f"The gains were measured on {M['date']} in this page's True Pre-BiS set, {M['fights']:,} fights on two seeds.")
     elif tank and M:
@@ -444,7 +458,7 @@ def render(k, pg, to, price):
         if r.get("gem"):
             return "in every run (the model always uses your gems)"
         if r.get("group") == "Health":
-            return "health (not in tank value)"
+            return "health (not in tank value)" if tank else "health (not in the damage model)"
         if r["gain"] is None:
             return "not measured yet"
         s = pct(r["gain"])
@@ -457,6 +471,8 @@ def render(k, pg, to, price):
             t.append(f"| {r['name']} | {r['does']} | {gain_cell(r)} |" + (f" {price_cell(r)} |" if SHOW_PRICES else "") + f" {n} |")
         return t
 
+    stacked = [False]
+
     def where(rs, title="Where they come from"):
         w = [f"<details>", f"<summary>{title}</summary>", ""]
         for r in rs:
@@ -466,6 +482,14 @@ def render(k, pg, to, price):
             if r["id"] == 20750 and cls == "mage":
                 w += scroll_lines(M, price)
             w += unfit_lines(pg, r)
+            if r["f"] in ("mhWeaponImbueId", "ohWeaponImbueId") and not stacked[0]:
+                other = "mhImbueId" if r["f"] == "mhWeaponImbueId" else "ohImbueId"
+                if any(x["f"] == other for x in rows):
+                    both = sum(any(x["f"] == a for x in rows) and any(x["f"] == b for x in rows)
+                               for a, b in (("mhImbueId", "mhWeaponImbueId"), ("ohImbueId", "ohWeaponImbueId")))
+                    w.append("  Forever lets a stone or oil and a poison, firestone or scroll sit on one weapon together (the official "
+                             f"simulator models both), so {'each hand' if both == 2 else 'this hand'} carries both.")
+                    stacked[0] = True
             if r["f"] == "conjuredId":
                 w += rune_lines(M, r, price)
         w += ["", "</details>", ""]
@@ -488,9 +512,14 @@ def render(k, pg, to, price):
             if note:
                 o += [note, ""]
                 note = None
-            if gname == "Health":
+            if gname == "Health" and tank:
                 o += ["Tank value counts threat and damage taken, not health, so these read no gain in the model. Health is what carries "
                       "you through a spike the healers have not caught up with: keep them for the hard pulls.", ""]
+            elif gname == "Health":
+                o += ["The damage model does not count health, so these read about 0. They are in this page's set for survival; "
+                      "they are optional.", ""]
+            if gname == "Core" and tank and M:
+                o += stoneshield_line(M, rows)
             o += where(rs)
         rest = [r for r in rows if r["group"] is None]
         if rest:
@@ -502,23 +531,41 @@ def render(k, pg, to, price):
             o += ["The stats' values are measured with the whole set on, so the gains do not add up.", ""]
         o += where(rs)
     o += ["### Shopping list for one raid night", ""]
-    order = ([r for g in ("Core", "Worth it", "Marginal", "Health", None) for r in sorted(rows, key=lambda r: -(r["gain"] or 0)) if r["group"] == g]
-             if role == "dps" or (tank and M) else sorted(rows, key=lambda r: -(r["hp"] or 0)))
+    grouped = role == "dps" or (tank and M)
+    main_g = ("Core", "Worth it", "Health") if tank else ("Core", "Worth it")
+    opt_g = ("Marginal",) if tank else ("Marginal", "Health")
+    by_gain = sorted(rows, key=lambda r: -(r["gain"] or 0))
+    if grouped:
+        main = [r for g in main_g + (None,) for r in by_gain if r["group"] == g]
+        opt = [r for g in opt_g for r in by_gain if r["group"] == g]
+    else:
+        main, opt = sorted(rows, key=lambda r: -(r["hp"] or 0)), []
+
+    def shop(rs, seen):
+        out = []
+        for r in rs:
+            if r["id"] in seen:
+                continue
+            n = sum(x["n"] or 0 for x in rows if x["id"] == r["id"])
+            seen.add(r["id"])
+            nm_ = r["base"]
+            if r.get("gem"):
+                out.append("- [ ] Mana Ruby, conjured before the raid")
+            elif r["free"]:
+                out.append(f"- [ ] {nm_} ({pg['how'][r['id']].rstrip('.').lower()})")
+            elif r["bop"] and r["price"] is None and r["id"] != 12662:
+                out.append(f"- [ ] {n} × {nm_} (turn-in)")
+            else:
+                out.append(f"- [ ] {n} × {nm_}" if n else f"- [ ] {nm_}")
+        return out
+
     seen = set()
-    for r in order:
-        if r["id"] in seen:
-            continue
-        n = sum(x["n"] or 0 for x in rows if x["id"] == r["id"])
-        seen.add(r["id"])
-        if r.get("gem"):
-            o.append("- [ ] Mana Ruby, conjured before the raid")
-        elif r["free"]:
-            o.append(f"- [ ] {r['name']} ({pg['how'][r['id']].rstrip('.').lower()})")
-        elif r["bop"] and r["price"] is None and r["id"] != 12662:
-            o.append(f"- [ ] {n} × {r['name']} (turn-in)")
-        else:
-            o.append(f"- [ ] {n} × {r['name']}" if n else f"- [ ] {r['name']}")
+    o += shop(main, seen)
+    if tank and M and any(kk.startswith("Greater Stoneshield Potion for") for kk in M["rows"]):
+        o.append("- [ ] Greater Stoneshield Potion for hard-hitting bosses (shares the potion cooldown)")
     o.append("")
+    if opt:
+        o += ["Optional (marginal or about 0 in the model):", ""] + shop(opt, seen) + [""]
     nm = NOT_MODEL_ALL + (NOT_MODEL_TANK if tank else NOT_MODEL_HEAL if role == "heal" else NOT_MODEL_DPS) + REAGENTS.get(cls, [])
     o += ["<details>", "<summary>Not in the model: raiders carry these too</summary>", "",
           "| Item | When you use it |" + (" Price |" if SHOW_PRICES else ""), "|---|---|" + ("---|" if SHOW_PRICES else "")]
@@ -635,9 +682,14 @@ def chosen(pg, M, to, rows):
     else:
         o.append("- **How healers are measured.** Healers are not in the community's simulator. Our healer lab keeps a five-player "
                  "group alive for five minutes, and a build's capacity is the damage it can heal through.")
-    o += ["- **What was left out, and why.**",
-          "  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.",
-          "  - Explosives are an engineer's item, and never part of a page number."]
+    ids = {r["id"] for r in rows}
+    zg = ([n for n, ok in (("Brilliant Wizard Oil", 20750 in ids or 20749 in ids), ("Brilliant Mana Oil", bool(ids & {20747, 20748}) or pg["role"] == "heal"),
+                           ("Mageblood Elixir", 250341 in ids)) if ok])
+    o.append("- **What was left out, and why.**")
+    if zg:
+        o.append(f"  - {' and '.join([', '.join(zg[:-1]), zg[-1]] if len(zg) > 1 else zg)} "
+                 f"need{'s' if len(zg) == 1 else ''} the Zandalar Tribe, which Forever does not have yet.")
+    o.append("  - Explosives are an engineer's item, and never part of a page number.")
     o.append("- **Durations.** From the simulator's spell data for Forever.")
     per_h = [f"{60 / duration_min(r['id']):g} {r['name']}" for r in rows
              if duration_min(r["id"]) and r["f"] not in ("potId", "conjuredId") and not r["free"]]

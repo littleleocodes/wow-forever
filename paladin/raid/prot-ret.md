@@ -224,7 +224,7 @@ This set differs from True Pre-BiS outside the raid slots, in Wrist (Battleborn 
 
 > [!TIP]
 > **The 10 core items give most of the gain; the flask alone is worth about 6%.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune each pull.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -233,7 +233,7 @@ This set differs from True Pre-BiS outside the raid slots, in Wrist (Battleborn 
 |---|---|---|---|
 | Flask of Supreme Power | +150 spell damage, 2 hours | +6.5% | 2 |
 | Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.6% | 6 |
-| Shadow Oil | a chance on hit to deal Shadow damage (a proc), 30 min | +2.0% | 6 |
+| Shadow Oil (main hand) | a chance on hit to deal Shadow damage (a proc), 30 min | +2.0% | 6 |
 | Demonic Rune | restores mana (costs some health), once a pull | +1.7% | 8 |
 | Juju Power | +30 Strength, 30 min | +1.7% | 6 |
 | Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +1.6% | 18 |
@@ -250,7 +250,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - **Flask of Supreme Power**: Alchemy. The recipe comes from Scholomance or Pix Xizzix.
 - **Elixir of the Mongoose**: Alchemy.
   You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
-- **Shadow Oil**: Alchemy.
+- **Shadow Oil (main hand)**: Alchemy.
   Dense Weightstone instead, if your main hand weapon is a blunt weapon (mace or staff): it does not fit this set's Destiny. Not raced.
 - **Demonic Rune**: It binds when picked up. It drops from satyrs and demons, best at the Jadefire camps in Felwood (Classic's drop, not checked in Forever).
   Dark Rune is the one you can buy on the auction house: it does the same and shares the Demonic Rune's cooldown, so carry one of them.
@@ -319,11 +319,10 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
   - Kreeg's Stout Beatdown added: -0.2% / -0.2% (seeds 1 / 2)
   - Dense Sharpening Stone for Shadow Oil (main hand): -1.3% / -1.2% (seeds 1 / 2)
 - **What was left out, and why.**
-  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever.
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Elixir of Holy Power, 1 Greater Arcane Elixir, 4 Bear Bruscitti, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 2 Shadow Oil.
+  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Elixir of Holy Power, 1 Greater Arcane Elixir, 4 Bear Bruscitti, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 2 Shadow Oil (main hand).
   - Per boss pull: 1 each of Major Spellblasting Potion, Demonic Rune.
 
 </details>

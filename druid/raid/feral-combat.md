@@ -305,7 +305,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 > [!TIP]
 > **The seven core items give most of the gain.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one Thistle Tea each pull.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -315,7 +315,7 @@ This list's best set holds items only one faction can use, so it is shown as the
 | Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.8% | 6 |
 | Ground Scorpok Assay | +25 Agility, 1 hour | +2.0% | 3 |
 | Juju Power | +30 Strength, 30 min | +2.0% | 6 |
-| Dense Weightstone | see its tooltip, 30 min | +1.9% | 6 |
+| Dense Weightstone (main hand) | +8 weapon damage, 30 min | +1.9% | 6 |
 | Thistle Tea | restores energy, once a pull | +1.7% | 8 |
 | Flank au Poivre | +20 Agility (Well Fed), 15 min | +1.5% | 12 |
 | Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.1% | 18 |
@@ -329,7 +329,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
   You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
 - **Ground Scorpok Assay**: A Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok). It binds when picked up.
 - **Juju Power**: Turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko). It binds when picked up.
-- **Dense Weightstone**: Blacksmithing.
+- **Dense Weightstone (main hand)**: Blacksmithing.
   Dense Sharpening Stone instead, if your main hand weapon is a blade (sword, axe, dagger or polearm): it does not fit this set's The Unstoppable Force. Not raced.
 - **Thistle Tea**: Cooking.
 - **Flank au Poivre**: Cooking. The recipe drops in Mount Hyjal.
@@ -376,6 +376,9 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - [ ] 18 × Juju Might (turn-in)
 - [ ] 8 × Mighty Rage Potion
 - [ ] 18 × Dragonbreath Chili
+
+Optional (marginal or about 0 in the model):
+
 - [ ] 2 × Flask of Distilled Wisdom
 
 <details>
@@ -402,11 +405,10 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Raced against the set, not in it:**
   - Kreeg's Stout Beatdown added: about 0 / about 0 (seeds 1 / 2)
 - **What was left out, and why.**
-  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever.
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 2 Elixir of the Mongoose, 4 Flank au Poivre, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Weightstone.
+  - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 2 Elixir of the Mongoose, 4 Flank au Poivre, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Weightstone (main hand).
   - Per boss pull: 1 each of Mighty Rage Potion, Thistle Tea.
 
 </details>
@@ -525,6 +527,8 @@ Tank value 1.99: this build's threat and damage taken against the hand-written b
 
 Each gain is the tank value you lose without the item, all the others on: threat and damage taken, weighted evenly. The gains do not add up.
 
+Raced in the potion's place: Greater Stoneshield Potion, +4.8% tank value (much less damage taken, less threat). The page's set still drinks Mighty Rage Potion; bring Stoneshield for hard-hitting bosses.
+
 <details>
 <summary>Where they come from</summary>
 
@@ -587,6 +591,7 @@ Tank value counts threat and damage taken, not health, so these read no gain in 
 - [ ] 2 × Flask of the Titans
 - [ ] 12 × Rumsey Rum Black Label
 - [ ] 3 × Elixir of Lesser Fortitude
+- [ ] Greater Stoneshield Potion for hard-hitting bosses (shares the potion cooldown)
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -597,8 +602,6 @@ Tank value counts threat and damage taken, not health, so these read no gain in 
 | Major Healing Potion | when a pull goes wrong. It shares the potion cooldown. |
 | Free Action Potion | against stuns and roots |
 | Heavy Runecloth Bandage | between pulls |
-| Greater Stoneshield Potion | +2,000 armor for 2 min on a hard-hitting boss. It shares the potion cooldown. Not raced yet. |
-| Elixir of the Phalanx | +500 armor, in the Health elixir's place. Not raced yet. |
 | Wild Thornroot | Gift of the Wild |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
@@ -616,7 +619,6 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
   - Elixir of the Phalanx for Elixir of Greater Defense: -1.3% / -1.3% (seeds 1 / 2)
   - Greater Stoneshield Potion for Mighty Rage Potion: +4.8% / +4.8% (seeds 1 / 2)
 - **What was left out, and why.**
-  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever.
 - **Your own raid night.**

@@ -343,7 +343,7 @@ This set differs from True Pre-BiS outside the raid slots, in Hands (Timbermaw B
 | R.O.I.D.S. | +25 Strength, 1 hour | +1.8% | 3 |
 | Smoked Desert Dumplings | +20 Strength (Well Fed), 15 min | +1.4% | 12 |
 | Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.3% | 18 |
-| Dense Weightstone | see its tooltip, 30 min | +1.0% | 6 |
+| Dense Weightstone (main hand) | +8 weapon damage, 30 min | +1.0% | 6 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -357,7 +357,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - **R.O.I.D.S.**: A Blasted Lands turn-in (the quests Snickerfang Jowls and Rage of Ages). It binds when picked up.
 - **Smoked Desert Dumplings**: Cooked; the recipe is a quest reward in Silithus (Kitchen Assistance).
 - **Juju Might**: Turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko). It binds when picked up.
-- **Dense Weightstone**: Blacksmithing.
+- **Dense Weightstone (main hand)**: Blacksmithing.
   Dense Sharpening Stone instead, if your main hand weapon is a blade (sword, axe, dagger or polearm): it does not fit this set's Ironfoe. Not raced.
 
 </details>
@@ -366,12 +366,12 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Dense Weightstone | see its tooltip, 30 min | +0.4% | 6 |
+| Dense Weightstone (off hand) | +8 weapon damage, 30 min | +0.4% | 6 |
 
 <details>
 <summary>Where they come from</summary>
 
-- **Dense Weightstone**: Blacksmithing.
+- **Dense Weightstone (off hand)**: Blacksmithing.
   Dense Sharpening Stone instead, if your off hand weapon is a blade (sword, axe, dagger or polearm): it does not fit this set's Persuader. Not raced.
 
 </details>
@@ -381,13 +381,26 @@ Each gain is what you lose without the item, all the others on. The gains do not
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.3% | 18 |
-| Flask of the Titans | +1,200 health, 2 hours | about 0 | 2 |
-| Rumsey Rum Black Label | +15 Stamina, 15 min | about 0 | 12 |
 
 <details>
 <summary>Where they come from</summary>
 
 - **Dragonbreath Chili**: Cooking.
+
+</details>
+
+### Health
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Flask of the Titans | +1,200 health, 2 hours | health (not in the damage model) | 2 |
+| Rumsey Rum Black Label | +15 Stamina, 15 min | health (not in the damage model) | 12 |
+
+The damage model does not count health, so these read about 0. They are in this page's set for survival; they are optional.
+
+<details>
+<summary>Where they come from</summary>
+
 - **Flask of the Titans**: Alchemy. The recipe drops from General Drakkisath in Upper Blackrock Spire, or Pix Xizzix sells it.
 - **Rumsey Rum Black Label**: Fished; the auction house.
 
@@ -402,6 +415,9 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - [ ] 12 × Smoked Desert Dumplings
 - [ ] 18 × Juju Might (turn-in)
 - [ ] 12 × Dense Weightstone
+
+Optional (marginal or about 0 in the model):
+
 - [ ] 18 × Dragonbreath Chili
 - [ ] 2 × Flask of the Titans
 - [ ] 12 × Rumsey Rum Black Label
@@ -427,11 +443,10 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **What was raced.** Each item was raced against the other items for its spot in the official simulator, full raid, two seeds, in the consumable pass of 2026-11-29/30.
 - **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
 - **What was left out, and why.**
-  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever.
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of the Titans, 2 Elixir of the Mongoose, 4 Smoked Desert Dumplings, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 4 Rumsey Rum Black Label, 2 Dense Weightstone, 2 Dense Weightstone.
+  - Per hour of raiding: 0.5 Flask of the Titans, 2 Elixir of the Mongoose, 4 Smoked Desert Dumplings, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 4 Rumsey Rum Black Label, 2 Dense Weightstone (main hand), 2 Dense Weightstone (off hand).
   - Per boss pull: 1 Mighty Rage Potion.
 
 </details>

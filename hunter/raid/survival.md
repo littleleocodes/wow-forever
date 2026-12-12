@@ -306,7 +306,7 @@ This set differs from True Pre-BiS outside the raid slots, in Shoulders (Shadowc
 
 > [!TIP]
 > **The four core items give most of the gain.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune each pull.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -336,19 +336,19 @@ Each gain is what you lose without the item, all the others on. The gains do not
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Major Frenzy Potion | +80 attack power, 30 sec, once a pull | +0.7% | 8 |
-| Dense Sharpening Stone | see its tooltip, 30 min | +0.7% | 6 |
+| Dense Sharpening Stone (main hand) | +8 weapon damage, 30 min | +0.7% | 6 |
 | Juju Power | +30 Strength, 30 min | +0.7% | 6 |
-| Dense Sharpening Stone | see its tooltip, 30 min | +0.4% | 6 |
+| Dense Sharpening Stone (off hand) | +8 weapon damage, 30 min | +0.4% | 6 |
 | Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.3% | 18 |
 
 <details>
 <summary>Where they come from</summary>
 
 - **Major Frenzy Potion**: Alchemy. The recipe needs Honored with the Azeroth Commerce Authority and Merchant's Favor (not confirmed).
-- **Dense Sharpening Stone**: Blacksmithing.
+- **Dense Sharpening Stone (main hand)**: Blacksmithing.
   Dense Weightstone instead, if your main hand weapon is a blunt weapon (mace or staff): it does not fit this set's Teebu's Blazing Longsword. Not raced.
 - **Juju Power**: Turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko). It binds when picked up.
-- **Dense Sharpening Stone**: Blacksmithing.
+- **Dense Sharpening Stone (off hand)**: Blacksmithing.
   Dense Weightstone instead, if your off hand weapon is a blunt weapon (mace or staff): it does not fit this set's Distracting Dagger. Not raced.
 - **Dragonbreath Chili**: Cooking.
 
@@ -380,6 +380,9 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - [ ] 12 × Dense Sharpening Stone
 - [ ] 6 × Juju Power (turn-in)
 - [ ] 18 × Dragonbreath Chili
+
+Optional (marginal or about 0 in the model):
+
 - [ ] 2 × Flask of Distilled Wisdom
 - [ ] 8 × Demonic Rune
 
@@ -406,11 +409,10 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Raced against the set, not in it:**
   - Dark Rune for the Demonic Rune: about 0 / about 0 (seeds 1 / 2)
 - **What was left out, and why.**
-  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever.
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 2 Elixir of the Mongoose, 4 Poached Sunscale Salmon, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Sharpening Stone, 2 Dense Sharpening Stone.
+  - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 2 Elixir of the Mongoose, 4 Poached Sunscale Salmon, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Sharpening Stone (main hand), 2 Dense Sharpening Stone (off hand).
   - Per boss pull: 1 each of Major Frenzy Potion, Demonic Rune.
 
 </details>

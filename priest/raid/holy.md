@@ -121,7 +121,7 @@ Healing capacity 0.69 (the raid damage it heals through in this project's healer
 ## Consumables: raid ready
 
 > [!TIP]
-> **The full set for a Holy priest: Greater Mageblood Elixir gives the most healing power of the items our lab can value (about 134).**
+> **The items our healer lab can value, most healing power first.**
 > Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion each pull.
 > The values come from our healer lab's stat values for this build in its True Pre-BiS set (2026-12-01).
 
@@ -132,7 +132,7 @@ For a healer, "Gain (model)" is the item's stats valued in healing power by our 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | about 134 healing power | 6 |
-| Lesser Mana Oil | +20 healing, +10 mana every 5 sec on your main hand, 30 min | about 87 healing power | 6 |
+| Lesser Mana Oil (main hand) | +20 healing, +10 mana every 5 sec, 30 min | about 87 healing power | 6 |
 | Elixir of Sages | +2% crit, +25 Spirit, 30 min | about 67 healing power | 6 |
 | Cerebral Cortex Compound | +25 Intellect, 1 hour | about 45 healing power | 3 |
 | Sage's Tea | +44 healing (Well Fed), 15 min | about 44 healing power | 12 |
@@ -146,7 +146,7 @@ The stats' values are measured with the whole set on, so the gains do not add up
 <summary>Where they come from</summary>
 
 - **Greater Mageblood Elixir**: Alchemy. Nina Surefire in Redridge Mountains sells the recipe for 120 Merchant's Favor, and it needs Friendly with the Azeroth Commerce Authority (Wowhead Forever, read 2026-12-11).
-- **Lesser Mana Oil**: Enchanting.
+- **Lesser Mana Oil (main hand)**: Enchanting.
 - **Elixir of Sages**: Alchemy 275. The recipe is sold for Merchant's Favor with the Azeroth Commerce Authority; we assume it needs Honored (not confirmed).
 - **Cerebral Cortex Compound**: A Blasted Lands turn-in (the quests The Basilisk's Bite and Infallible Mind). It binds when picked up.
 - **Sage's Tea**: Cooking 250, from 1 Morning Glory Dew and 2 Mountain Silversage. The recipe drops from Deadwind Ogre Mages in Deadwind Pass (Wowhead Forever, read 2026-12-11).
@@ -188,11 +188,11 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 
 - **How healers are measured.** Healers are not in the community's simulator. Our healer lab keeps a five-player group alive for five minutes, and a build's capacity is the damage it can heal through.
 - **What was left out, and why.**
-  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever.
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 2 Greater Mageblood Elixir, 2 Elixir of Sages, 2 Greater Cleric's Elixir, 4 Sage's Tea, 1 Cerebral Cortex Compound, 2 Lesser Mana Oil.
+  - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 2 Greater Mageblood Elixir, 2 Elixir of Sages, 2 Greater Cleric's Elixir, 4 Sage's Tea, 1 Cerebral Cortex Compound, 2 Lesser Mana Oil (main hand).
   - Per boss pull: 1 Major Mana Potion.
 
 </details>

@@ -178,6 +178,8 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 
 Each gain is the tank value you lose without the item, all the others on: threat and damage taken, weighted evenly. The gains do not add up.
 
+Raced in the potion's place: Greater Stoneshield Potion, +6.2% tank value (much less damage taken, less threat). The page's set still drinks Major Mana Potion; bring Stoneshield for hard-hitting bosses.
+
 <details>
 <summary>Where they come from</summary>
 
@@ -249,11 +251,15 @@ Tank value counts threat and damage taken, not health, so these read no gain in 
 - [ ] 3 × Greater Arcane Elixir
 - [ ] 12 × Lobster Stew
 - [ ] 6 × Juju Power (turn-in)
-- [ ] 18 × Juju Might (turn-in)
-- [ ] 6 × Gift of Arthas
 - [ ] 2 × Flask of the Titans
 - [ ] 12 × Rumsey Rum Black Label
 - [ ] 3 × Elixir of Lesser Fortitude
+- [ ] Greater Stoneshield Potion for hard-hitting bosses (shares the potion cooldown)
+
+Optional (marginal or about 0 in the model):
+
+- [ ] 18 × Juju Might (turn-in)
+- [ ] 6 × Gift of Arthas
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -264,8 +270,6 @@ Tank value counts threat and damage taken, not health, so these read no gain in 
 | Major Healing Potion | when a pull goes wrong. It shares the potion cooldown. |
 | Free Action Potion | against stuns and roots |
 | Heavy Runecloth Bandage | between pulls |
-| Greater Stoneshield Potion | +2,000 armor for 2 min on a hard-hitting boss. It shares the potion cooldown. Not raced yet. |
-| Elixir of the Phalanx | +500 armor, in the Health elixir's place. Not raced yet. |
 | Symbol of Kings | the Greater Blessings |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
@@ -284,7 +288,6 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
   - Greater Stoneshield Potion for Major Mana Potion: +6.2% / +6.2% (seeds 1 / 2)
   - Dense Sharpening Stone added (main hand): +0.4% / +0.4% (seeds 1 / 2)
 - **What was left out, and why.**
-  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever.
 - **Your own raid night.**

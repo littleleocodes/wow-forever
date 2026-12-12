@@ -260,21 +260,21 @@ This set differs from True Pre-BiS outside the raid slots, in Finger (Painweaver
 
 > [!TIP]
 > **The nine core items give most of the gain.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one Thistle Tea each pull.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Deadly Poison IV | a chance on hit to poison the target (Deadly Poison), 30 min | +10.8% | 6 |
-| Instant Poison VI | a chance on hit to deal Nature damage (Instant Poison), 30 min | +8.3% | 6 |
+| Deadly Poison IV (off hand) | a chance on hit to poison the target (Deadly Poison), 30 min | +10.8% | 6 |
+| Instant Poison VI (main hand) | a chance on hit to deal Nature damage (Instant Poison), 30 min | +8.3% | 6 |
 | Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.2% | 6 |
 | Thistle Tea | restores energy, once a pull | +1.9% | 8 |
 | Ground Scorpok Assay | +25 Agility, 1 hour | +1.5% | 3 |
 | Poached Sunscale Salmon | +40 attack power, +40 ranged attack power (Well Fed), 15 min | +1.2% | 12 |
 | Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.2% | 18 |
-| Dense Sharpening Stone | see its tooltip, 30 min | +1.1% | 6 |
+| Dense Sharpening Stone (main hand) | +8 weapon damage, 30 min | +1.1% | 6 |
 | Juju Power | +30 Strength, 30 min | +1.0% | 6 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
@@ -282,15 +282,16 @@ Each gain is what you lose without the item, all the others on. The gains do not
 <details>
 <summary>Where they come from</summary>
 
-- **Deadly Poison IV**: Rogues make it (Poisons).
-- **Instant Poison VI**: Rogues make it (Poisons).
+- **Deadly Poison IV (off hand)**: Rogues make it (Poisons).
+  Forever lets a stone or oil and a poison, firestone or scroll sit on one weapon together (the official simulator models both), so each hand carries both.
+- **Instant Poison VI (main hand)**: Rogues make it (Poisons).
 - **Elixir of the Mongoose**: Alchemy.
   You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
 - **Thistle Tea**: Cooking.
 - **Ground Scorpok Assay**: A Blasted Lands turn-in (the quests The Decisive Striker and Salt of the Scorpok). It binds when picked up.
 - **Poached Sunscale Salmon**: Cooking.
 - **Juju Might**: Turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko). It binds when picked up.
-- **Dense Sharpening Stone**: Blacksmithing.
+- **Dense Sharpening Stone (main hand)**: Blacksmithing.
   Dense Weightstone instead, if your main hand weapon is a blunt weapon (mace or staff): it does not fit this set's Felstriker. Not raced.
 - **Juju Power**: Turn in Winterfall E'ko in Winterspring (the quest Winterfall E'ko). It binds when picked up.
 
@@ -301,14 +302,14 @@ Each gain is what you lose without the item, all the others on. The gains do not
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Major Frenzy Potion | +80 attack power, 30 sec, once a pull | +0.9% | 8 |
-| Dense Sharpening Stone | see its tooltip, 30 min | +0.7% | 6 |
+| Dense Sharpening Stone (off hand) | +8 weapon damage, 30 min | +0.7% | 6 |
 | Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.3% | 18 |
 
 <details>
 <summary>Where they come from</summary>
 
 - **Major Frenzy Potion**: Alchemy. The recipe needs Honored with the Azeroth Commerce Authority and Merchant's Favor (not confirmed).
-- **Dense Sharpening Stone**: Blacksmithing.
+- **Dense Sharpening Stone (off hand)**: Blacksmithing.
   Dense Weightstone instead, if your off hand weapon is a blunt weapon (mace or staff): it does not fit this set's Distracting Dagger. Not raced.
 - **Dragonbreath Chili**: Cooking.
 
@@ -350,11 +351,10 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **What was raced.** Each item was raced against the other items for its spot in the official simulator, full raid, two seeds, in the consumable pass of 2026-11-29/30.
 - **The gains.** Measured 2026-12-12: this page's build in its True Pre-BiS set, the page setting (full raid, 180 s fights), 12,000 fights on seeds 1 and 2, each item taken away in turn.
 - **What was left out, and why.**
-  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever.
 - **Your own raid night.**
-  - Per hour of raiding: 2 Elixir of the Mongoose, 4 Poached Sunscale Salmon, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Sharpening Stone, 2 Dense Sharpening Stone, 2 Instant Poison VI, 2 Deadly Poison IV.
+  - Per hour of raiding: 2 Elixir of the Mongoose, 4 Poached Sunscale Salmon, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Sharpening Stone (main hand), 2 Dense Sharpening Stone (off hand), 2 Instant Poison VI (main hand), 2 Deadly Poison IV (off hand).
   - Per boss pull: 1 each of Major Frenzy Potion, Thistle Tea.
 
 </details>

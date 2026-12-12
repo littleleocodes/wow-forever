@@ -64,11 +64,19 @@ def main():
             if m and "Horde" not in l.replace("Horde", "", 0):
                 fails.append(f"{rel}: '{m.group(0)}' in: {l[:120]}")
             m2 = item_line.match(l) or (row.match(l) if l.startswith("| ") and not l.startswith("| Item ") and "---" not in l else None)
-            if m2 and m2.group(1) not in names:
+            nm2 = re.sub(r" \((main|off) hand\)$", "", m2.group(1)) if m2 else None
+            if "see its tooltip" in l:
+                fails.append(f"{rel}: 'see its tooltip' in: {l[:100]}")
+            if m2 and nm2 not in names:
                 fails.append(f"{rel}: '{m2.group(1)}' is no item of the simulator's catalogue")
             if re.match(r"\| \d+ \|", l):
                 fails.append(f"{rel}: a row with no item name: {l[:80]}")
         for k in ks:
+            cells = [l.split(" | ")[0] for l in d["pages"][k]["lines"] if l.startswith("| ") and not l.startswith("| Item")
+                     and "---" not in l]
+            dup = sorted({c for c in cells if cells.count(c) > 1})
+            if dup:
+                fails.append(f"{k}: the same item cell twice: {dup}")
             t = d["pages"][k]["lines"]
             n = {"november": sum("(measured 2026-11" in l for l in t if l.startswith("| ")),
                  "not measured yet": sum("not measured yet" in l for l in t if l.startswith("| ")),

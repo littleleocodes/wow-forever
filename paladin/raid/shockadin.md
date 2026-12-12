@@ -225,7 +225,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Ma
 
 > [!TIP]
 > **The six core items give most of the gain; the flask alone is worth about 9%.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune each pull.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -233,7 +233,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Ma
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Flask of Supreme Power | +150 spell damage, 2 hours | +9.3% | 2 |
-| Shadow Oil | a chance on hit to deal Shadow damage (a proc), 30 min | +3.3% | 6 |
+| Shadow Oil (main hand) | a chance on hit to deal Shadow damage (a proc), 30 min | +3.3% | 6 |
 | Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.4% | 6 |
 | Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +2.1% | 18 |
 | Greater Arcane Elixir | +35 spell damage, 1 hour | +2.0% | 3 |
@@ -245,7 +245,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 <summary>Where they come from</summary>
 
 - **Flask of Supreme Power**: Alchemy. The recipe comes from Scholomance or Pix Xizzix.
-- **Shadow Oil**: Alchemy.
+- **Shadow Oil (main hand)**: Alchemy.
   Dense Weightstone instead, if your main hand weapon is a blunt weapon (mace or staff): it does not fit this set's Blade of Hanna. Not raced.
 - **Elixir of the Mongoose**: Alchemy.
   You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
@@ -303,6 +303,9 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - [ ] 3 × R.O.I.D.S. (turn-in)
 - [ ] 12 × Flank au Poivre
 - [ ] 18 × Juju Might (turn-in)
+
+Optional (marginal or about 0 in the model):
+
 - [ ] 8 × Demonic Rune
 
 <details>
@@ -331,11 +334,10 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
   - Kreeg's Stout Beatdown added: -0.1% / -0.1% (seeds 1 / 2)
   - Dense Sharpening Stone for Shadow Oil (main hand): -2.5% / -2.5% (seeds 1 / 2)
 - **What was left out, and why.**
-  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever.
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Elixir of Holy Power, 1 Greater Arcane Elixir, 4 Flank au Poivre, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 2 Shadow Oil.
+  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Elixir of Holy Power, 1 Greater Arcane Elixir, 4 Flank au Poivre, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 2 Shadow Oil (main hand).
   - Per boss pull: 1 each of Major Spellblasting Potion, Demonic Rune.
 
 </details>

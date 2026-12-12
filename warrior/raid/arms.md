@@ -319,7 +319,7 @@ This set differs from True Pre-BiS outside the raid slots, in Hands (Bloodmail G
 | R.O.I.D.S. | +25 Strength, 1 hour | +1.6% | 3 |
 | Smoked Desert Dumplings | +20 Strength (Well Fed), 15 min | +1.2% | 12 |
 | Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.1% | 18 |
-| Dense Sharpening Stone | see its tooltip, 30 min | +1.1% | 6 |
+| Dense Sharpening Stone (main hand) | +8 weapon damage, 30 min | +1.1% | 6 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -333,7 +333,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - **R.O.I.D.S.**: A Blasted Lands turn-in (the quests Snickerfang Jowls and Rage of Ages). It binds when picked up.
 - **Smoked Desert Dumplings**: Cooked; the recipe is a quest reward in Silithus (Kitchen Assistance).
 - **Juju Might**: Turn in Frostmaul E'ko in Winterspring (the quest Frostmaul E'ko). It binds when picked up.
-- **Dense Sharpening Stone**: Blacksmithing.
+- **Dense Sharpening Stone (main hand)**: Blacksmithing.
   Dense Weightstone instead, if your main hand weapon is a blunt weapon (mace or staff): it does not fit this set's Destiny. Not raced.
 
 </details>
@@ -343,12 +343,25 @@ Each gain is what you lose without the item, all the others on. The gains do not
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.3% | 18 |
-| Rumsey Rum Black Label | +15 Stamina, 15 min | about 0 | 12 |
 
 <details>
 <summary>Where they come from</summary>
 
 - **Dragonbreath Chili**: Cooking.
+
+</details>
+
+### Health
+
+| Item | What it does | Gain (model) | Per night |
+|---|---|---|---|
+| Rumsey Rum Black Label | +15 Stamina, 15 min | health (not in the damage model) | 12 |
+
+The damage model does not count health, so these read about 0. They are in this page's set for survival; they are optional.
+
+<details>
+<summary>Where they come from</summary>
+
 - **Rumsey Rum Black Label**: Fished; the auction house.
 
 </details>
@@ -362,6 +375,9 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - [ ] 12 × Smoked Desert Dumplings
 - [ ] 18 × Juju Might (turn-in)
 - [ ] 6 × Dense Sharpening Stone
+
+Optional (marginal or about 0 in the model):
+
 - [ ] 18 × Dragonbreath Chili
 - [ ] 12 × Rumsey Rum Black Label
 
@@ -388,11 +404,10 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Raced against the set, not in it:**
   - Gordok Green Grog added: about 0 / about 0 (seeds 1 / 2)
 - **What was left out, and why.**
-  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever.
 - **Your own raid night.**
-  - Per hour of raiding: 2 Elixir of the Mongoose, 4 Smoked Desert Dumplings, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 4 Rumsey Rum Black Label, 2 Dense Sharpening Stone.
+  - Per hour of raiding: 2 Elixir of the Mongoose, 4 Smoked Desert Dumplings, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 4 Rumsey Rum Black Label, 2 Dense Sharpening Stone (main hand).
   - Per boss pull: 1 Mighty Rage Potion.
 
 </details>

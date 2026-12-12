@@ -313,7 +313,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Vi
 
 > [!TIP]
 > **The seven core items give most of the gain; the flask alone is worth about 10%.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune each pull.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -326,7 +326,7 @@ This set also differs from True Pre-BiS outside the raid slots, in Shoulders (Vi
 | Greater Arcane Elixir | +35 spell damage, 1 hour | +2.2% | 3 |
 | Lobster Stew | +28 spell damage (Well Fed), 15 min | +1.7% | 12 |
 | Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.7% | 6 |
-| Wizard Oil | +24 spell damage on your main hand, 30 min | +1.5% | 6 |
+| Wizard Oil (main hand) | +24 spell damage, 30 min | +1.5% | 6 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -341,7 +341,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - **Lobster Stew**: Cooking.
 - **Elixir of the Mongoose**: Alchemy.
   You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
-- **Wizard Oil**: Enchanting.
+- **Wizard Oil (main hand)**: Enchanting.
 
 </details>
 
@@ -397,11 +397,11 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
   - Dark Rune for the Demonic Rune: about 0 / about 0 (seeds 1 / 2)
   - Kreeg's Stout Beatdown added: -0.1% / -0.1% (seeds 1 / 2)
 - **What was left out, and why.**
-  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Brilliant Wizard Oil needs the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever.
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Elixir of Shadow Power, 1 Greater Arcane Elixir, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil.
+  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Elixir of Shadow Power, 1 Greater Arcane Elixir, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil (main hand).
   - Per boss pull: 1 each of Major Spellblasting Potion, Demonic Rune.
 
 </details>

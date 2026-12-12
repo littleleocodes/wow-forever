@@ -310,7 +310,7 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 
 > [!TIP]
 > **The nine core items give most of the gain; the flask alone is worth about 15%.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune or gem each pull.
+> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune each pull.
 > The gains were measured on 2026-12-11 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -321,10 +321,10 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 | Elixir of Shadow Power | +40 shadow damage, 30 min | +3.5% | 6 |
 | Greater Arcane Elixir | +35 spell damage, 1 hour | +3.1% | 3 |
 | Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.5% | 12 |
-| Wizard Oil | +24 spell damage on your main hand, 30 min | +2.1% | 6 |
+| Wizard Oil (main hand) | +24 spell damage, 30 min | +2.1% | 6 |
 | Demonic Rune | restores mana (costs some health), once a pull | +1.9% | 8 |
 | Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.7% | 6 |
-| Greater Firestone | +17 fire damage on your weapon; your own stone | +1.7% | 6 |
+| Greater Firestone (main hand) | +17 fire damage on your weapon; your own stone | +1.7% | 6 |
 | Major Spellblasting Potion | +47 spell damage, 30 sec, once a pull | +1.4% | 8 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
@@ -336,12 +336,13 @@ Each gain is what you lose without the item, all the others on. The gains do not
 - **Elixir of Shadow Power**: Alchemy 250. Maria Lumere in Stormwind sells the recipe, one at a time (Wowhead Forever, read 2026-12-11).
 - **Greater Arcane Elixir**: Alchemy.
 - **Lobster Stew**: Cooking.
-- **Wizard Oil**: Enchanting.
+- **Wizard Oil (main hand)**: Enchanting.
 - **Demonic Rune**: It binds when picked up. It drops from satyrs and demons, best at the Jadefire camps in Felwood (Classic's drop, not checked in Forever).
   Dark Rune is the one you can buy on the auction house: it does the same and shares the Demonic Rune's cooldown, so carry one of them.
 - **Elixir of the Mongoose**: Alchemy.
   You can use the Elixir of the Owl, Sages, Whale or Grizzly instead. They give the same 2% crit, and only one counts.
-- **Greater Firestone**: Conjure it before the raid.
+- **Greater Firestone (main hand)**: Conjure it before the raid.
+  Forever lets a stone or oil and a poison, firestone or scroll sit on one weapon together (the official simulator models both), so this hand carries both.
 - **Major Spellblasting Potion**: Alchemy. The recipe needs Honored with the Azeroth Commerce Authority and Merchant's Favor (not confirmed).
 
 </details>
@@ -399,11 +400,11 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
   - Dark Rune for the Demonic Rune: about 0 / about 0 (seeds 1 / 2)
   - Kreeg's Stout Beatdown added: -0.1% / -0.1% (seeds 1 / 2)
 - **What was left out, and why.**
-  - Brilliant Wizard Oil, Brilliant Mana Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
+  - Brilliant Wizard Oil and Mageblood Elixir need the Zandalar Tribe, which Forever does not have yet.
   - Explosives are an engineer's item, and never part of a page number.
 - **Durations.** From the simulator's spell data for Forever.
 - **Your own raid night.**
-  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Greater Mageblood Elixir, 2 Elixir of Shadow Power, 1 Greater Arcane Elixir, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil.
+  - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Greater Mageblood Elixir, 2 Elixir of Shadow Power, 1 Greater Arcane Elixir, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil (main hand).
   - Per boss pull: 1 each of Major Spellblasting Potion, Demonic Rune.
 
 </details>
