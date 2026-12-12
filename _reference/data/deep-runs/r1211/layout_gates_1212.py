@@ -5,7 +5,9 @@
 - every link on the old page is on the new one, as often (no item, enchant or simulator link lost or doubled);
 - every word of the gear section survives: the old section's text with table pipes, <br>, list marks and emphasis stripped, as a multiset
   of words (the old labels Best, Enchant and needs aside), is contained in the new section's (the new one adds only headings and labels).
-    python _reference/data/deep-runs/r1211/layout_gates_1212.py [<checkout>] [--base <rev>]"""
+    python _reference/data/deep-runs/r1211/layout_gates_1212.py [<checkout>] [--base <rev>] [--content-only]
+--content-only (2026-12-12, the Delegator): skips the diff-shape checks written for the layout commit itself (unchanged against the base,
+lines outside the gear section changed) and keeps the content checks (consumables lines in order, links, the gear section's words)."""
 import argparse
 import collections
 import json
@@ -47,6 +49,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("checkout", nargs="?", default=str(DATA.parents[1]))
     ap.add_argument("--base", default="HEAD")
+    ap.add_argument("--content-only", action="store_true")
     a = ap.parse_args()
     co = pathlib.Path(a.checkout)
     d = json.loads((DATA / "raidsim" / "consumables-section.json").read_text(encoding="utf-8"))
@@ -58,19 +61,19 @@ def main():
         old = subprocess.run(["git", "-C", str(co), "show", f"{a.base}:{rel}"], capture_output=True, text=True, encoding="utf-8",
                              check=True).stdout
         new = (co / rel).read_text(encoding="utf-8")
-        if old == new:
+        if old == new and not a.content_only:
             fails.append(f"{rel}: unchanged against {a.base}")
             continue
         o1, og = split(PL.strip_prices(old))
         n1, ng = split(new)
         nb = lambda x: [l for l in x if l != ""]  # noqa: E731
-        if nb(o1) != nb(n1):
+        if nb(o1) != nb(n1) and not a.content_only:
             fails.append(f"{rel}: lines outside the gear section changed")
         pos = 0
         nl = new.split("\n")
         for k in ks:
             for l in d["pages"][k]["lines"]:
-                if l == "":
+                if l == "" or (a.content_only and PL.ALERT.match(l)):   # inside a fold the marker is a plain quote (unalert)
                     continue
                 try:
                     pos = nl.index(l, pos) + 1

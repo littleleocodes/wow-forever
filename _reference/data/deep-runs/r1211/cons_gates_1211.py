@@ -3,7 +3,9 @@
 - no faction word or Horde-only vendor in a section; no raw id, "None" or "nan" in a section;
 - every item row names an item (no bare number);
 - lists the pages with a row on a November figure, "not measured yet" or "to be grouped".
-    python _reference/data/deep-runs/r1211/cons_gates_1211.py <checkout>"""
+    python _reference/data/deep-runs/r1211/cons_gates_1211.py <checkout> [--base <rev>] [--content-only]
+--base (2026-12-12, the Delegator): the revision the diff shape is read against (default origin/main); --content-only skips the diff-shape
+check (written for the consumables commit itself) and keeps the content checks, for a later page pass over the same sections."""
 import difflib
 import json
 import pathlib
@@ -18,7 +20,10 @@ BAD = re.compile(r"\b(Horde|Orgrimmar|Thunder Bluff|Undercity|Durelle|Barrens|No
 
 
 def main():
-    co = pathlib.Path(sys.argv[1])
+    args = sys.argv[1:]
+    base = args[args.index("--base") + 1] if "--base" in args else "origin/main"
+    content_only = "--content-only" in args
+    co = pathlib.Path(next(x for i, x in enumerate(args) if not x.startswith("--") and (i == 0 or args[i - 1] != "--base")))
     d = json.loads((DATA / "raidsim" / "consumables-section.json").read_text(encoding="utf-8"))
     files = {}
     for k, v in d["pages"].items():
@@ -47,17 +52,17 @@ def main():
     item_line = re.compile(r"^- \*\*([^*]+)\*\*: ")
     row = re.compile(r"^\| ([^|]+?) \| ")
     for rel, ks in sorted(files.items()):
-        old = subprocess.run(["git", "-C", str(ROOT), "show", f"origin/main:{rel}"], capture_output=True, text=True, encoding="utf-8",
+        old = subprocess.run(["git", "-C", str(ROOT), "show", f"{base}:{rel}"], capture_output=True, text=True, encoding="utf-8",
                              check=True).stdout.split("\n")
         new = (co / rel).read_text(encoding="utf-8").split("\n")
         sec = [l for k in ks for l in d["pages"][k]["lines"]]
         removed = [l for l in difflib.ndiff(old, new) if l.startswith("- ")]
         added = [l[2:] for l in difflib.ndiff(old, new) if l.startswith("+ ")]
         bad_rm = [l for l in removed if l[2:] and not l[2:].startswith("**Consumables:** ")]
-        if bad_rm:
+        if bad_rm and not content_only:
             fails.append(f"{rel}: removes other lines: {bad_rm[:2]}")
         extra = [l for l in added if l not in sec and l != ""]
-        if extra:
+        if extra and not content_only:
             fails.append(f"{rel}: adds lines not in its section: {extra[:2]}")
         for l in sec:
             m = BAD.search(l)
