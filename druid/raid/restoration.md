@@ -51,75 +51,145 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.2.
 
-| Slot | Best | 2nd best | 3rd best |
+| Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
-| Head | [Bad Hat](https://www.wowhead.com/forever/item=260212)<br>quest: Deadliest Catch (Alliance) or Deadliest Catch (Horde)<br>Enchant: [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) | not raced | not raced |
-| Neck | [Dragon's Eye](https://www.wowhead.com/forever/item=10829)<br>Shade of Eranikus, The Temple of Atal'Hakkar, about 26% a run<br>Enchant: [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) (needs Pyrite x4, Rosecap x4) | not raced | not raced |
-| Shoulders | [Wildheart Spaulders](https://www.wowhead.com/forever/item=16718)<br>Gizrul the Slavener, Blackrock Spire, about 19% a run | not raced | not raced |
-| Back | [Amplifying Cloak](https://www.wowhead.com/forever/item=18350)<br>Magister Kalendris, Dire Maul, about 15% a run | not raced | not raced |
-| Chest | [Robes of the Exalted](https://www.wowhead.com/forever/item=13346)<br>Baron Rivendare, Stratholme, about 14% a run | not raced | not raced |
-| Wrist | [Bleak Howler Armguards](https://www.wowhead.com/forever/item=13208)<br>Gizrul the Slavener, Blackrock Spire, about 24% a run<br>Enchant: [Enchant Bracer - Mana Regeneration](https://www.wowhead.com/forever/spell=23795) (needs Essence of Water x2; Argent Dawn, Honored) | not raced | not raced |
-| Hands | [Hands of the Exalted Herald](https://www.wowhead.com/forever/item=12554)<br>Princess Moira Bronzebeard, Blackrock Depths, about 20% a run | not raced | not raced |
-| Waist | [Whipvine Cord](https://www.wowhead.com/forever/item=18327)<br>Alzzin the Wildshaper, Dire Maul, about 18% a run | not raced | not raced |
-| Legs | [Devout Skirt](https://www.wowhead.com/forever/item=16694)<br>Baron Rivendare, Stratholme, about 9.0% a run<br>Enchant: [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) | not raced | not raced |
-| Feet | [Faith Healer's Boots](https://www.wowhead.com/forever/item=22247)<br>Warchief Rend Blackhand, Blackrock Spire, about 16% a run | not raced | not raced |
-| Finger | [Emerald Flame Ring](https://www.wowhead.com/forever/item=18395)<br>Prince Tortheldrin, Dire Maul, about 17% a run | not raced | not raced |
-| Finger | [Ring of Nature's Cycles](https://www.wowhead.com/forever/item=275740)<br>quest: Work Well Done | not raced | not raced |
-| Trinket | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832)<br>Ambassador Flamelash, Blackrock Depths, about 23% a run | not raced | not raced |
-| Trinket | [Lucky Shovelnose Tuft](https://www.wowhead.com/forever/item=280060)<br>Bonesnout the Unbroken, Blackmaw Hold, about 33% a run | not raced | not raced |
-| Main hand | [Gift of the Elven Magi](https://www.wowhead.com/forever/item=13360)<br>Grand Crusader Dathrohan, Stratholme, about 17% a run<br>Enchant: [Enchant Weapon - Mighty Spirit](https://www.wowhead.com/forever/spell=23797) (Thorium Brotherhood, Honored) | not raced | not raced |
-| Off hand | [Penelope's Rose](https://www.wowhead.com/forever/item=15805)<br>quest: Kirtonos the Herald<br>Enchant: [Enchant Off-Hand - Wisdom](https://www.wowhead.com/forever/spell=1219579) (needs Essence of Air, Essence of Water) | not raced | not raced |
+| Head | [Bad Hat](https://www.wowhead.com/forever/item=260212) | quest: Deadliest Catch (Alliance) or Deadliest Catch (Horde) | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Neck | [Dragon's Eye](https://www.wowhead.com/forever/item=10829) | Shade of Eranikus, The Temple of Atal'Hakkar, about 26% a run | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) |
+| Shoulders | [Wildheart Spaulders](https://www.wowhead.com/forever/item=16718) | Gizrul the Slavener, Blackrock Spire, about 19% a run | - |
+| Back | [Amplifying Cloak](https://www.wowhead.com/forever/item=18350) | Magister Kalendris, Dire Maul, about 15% a run | - |
+| Chest | [Robes of the Exalted](https://www.wowhead.com/forever/item=13346) | Baron Rivendare, Stratholme, about 14% a run | - |
+| Wrist | [Bleak Howler Armguards](https://www.wowhead.com/forever/item=13208) | Gizrul the Slavener, Blackrock Spire, about 24% a run | [Enchant Bracer - Mana Regeneration](https://www.wowhead.com/forever/spell=23795) |
+| Hands | [Hands of the Exalted Herald](https://www.wowhead.com/forever/item=12554) | Princess Moira Bronzebeard, Blackrock Depths, about 20% a run | - |
+| Waist | [Whipvine Cord](https://www.wowhead.com/forever/item=18327) | Alzzin the Wildshaper, Dire Maul, about 18% a run | - |
+| Legs | [Devout Skirt](https://www.wowhead.com/forever/item=16694) | Baron Rivendare, Stratholme, about 9.0% a run | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Feet | [Faith Healer's Boots](https://www.wowhead.com/forever/item=22247) | Warchief Rend Blackhand, Blackrock Spire, about 16% a run | - |
+| Finger | [Emerald Flame Ring](https://www.wowhead.com/forever/item=18395) | Prince Tortheldrin, Dire Maul, about 17% a run | - |
+| Finger | [Ring of Nature's Cycles](https://www.wowhead.com/forever/item=275740) | quest: Work Well Done | - |
+| Trinket | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) | Ambassador Flamelash, Blackrock Depths, about 23% a run | - |
+| Trinket | [Lucky Shovelnose Tuft](https://www.wowhead.com/forever/item=280060) | Bonesnout the Unbroken, Blackmaw Hold, about 33% a run | - |
+| Main hand | [Gift of the Elven Magi](https://www.wowhead.com/forever/item=13360) | Grand Crusader Dathrohan, Stratholme, about 17% a run | [Enchant Weapon - Mighty Spirit](https://www.wowhead.com/forever/spell=23797) (Thorium Brotherhood, Honored) |
+| Off hand | [Penelope's Rose](https://www.wowhead.com/forever/item=15805) | quest: Kirtonos the Herald | [Enchant Off-Hand - Wisdom](https://www.wowhead.com/forever/spell=1219579) |
 
+<details>
+<summary>The 2nd and 3rd best, the enchants' materials, and the set's details</summary>
+
+| Slot | 2nd best | 3rd best | Enchant materials |
+|---|---|---|---|
+| Head | not raced | not raced | - |
+| Neck | not raced | not raced | Pyrite x4, Rosecap x4 |
+| Shoulders | not raced | not raced | - |
+| Back | not raced | not raced | - |
+| Chest | not raced | not raced | - |
+| Wrist | not raced | not raced | Essence of Water x2; Argent Dawn, Honored |
+| Hands | not raced | not raced | - |
+| Waist | not raced | not raced | - |
+| Legs | not raced | not raced | - |
+| Feet | not raced | not raced | - |
+| Finger | not raced | not raced | - |
+| Finger | not raced | not raced | - |
+| Trinket | not raced | not raced | - |
+| Trinket | not raced | not raced | - |
+| Main hand | not raced | not raced | - |
+| Off hand | not raced | not raced | Essence of Air, Essence of Water |
+
+</details>
 
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 59.3.
 
-| Slot | Best | 2nd best | 3rd best |
+| Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
-| Head | [Living Crown](https://www.wowhead.com/forever/item=252561)<br>crafted, Leatherworking<br>Enchant: [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) | not raced | not raced |
-| Neck | [Jeweled Amulet of Cainwyn](https://www.wowhead.com/forever/item=1443) *(an epic only the auction house sells (a world drop))*<br>world drop: the auction house, about 110 gold<br>Enchant: [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) (needs Pyrite x4, Rosecap x4) | *without the auction house:* [Lady Maye's Pendant](https://www.wowhead.com/forever/item=14558), about 1.0% less capacity<br>world drop: the auction house, about 500 gold | not raced |
-| Shoulders | [Feralheart Mantle](https://www.wowhead.com/forever/item=226785)<br>Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | not raced | not raced |
-| Back | [Hide of the Wild](https://www.wowhead.com/forever/item=18510)<br>crafted, Leatherworking | not raced | not raced |
-| Chest | [Embrace of the Wind Serpent](https://www.wowhead.com/forever/item=12462)<br>Shade of Hakkar, The Temple of Atal'Hakkar, about 1.6% a run<br>Enchant: [Enchant Chest - Major Intellect](https://www.wowhead.com/forever/spell=19991) | not raced | not raced |
-| Wrist | [Bleak Howler Armguards](https://www.wowhead.com/forever/item=13208)<br>Gizrul the Slavener, Blackrock Spire, about 24% a run<br>Enchant: [Enchant Bracer - Healing Power](https://www.wowhead.com/forever/spell=23796) (needs Living Essence x6; Argent Dawn, Revered) | not raced | not raced |
-| Hands | [Feralheart Gauntlets](https://www.wowhead.com/forever/item=226784)<br>Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)<br>Enchant: [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) | not raced | not raced |
-| Waist | [Caretaker's Cord](https://www.wowhead.com/forever/item=272398)<br>Pix Xizzix, for Tarnished Undermine Reals | not raced | not raced |
-| Legs | [Devout Skirt](https://www.wowhead.com/forever/item=16694)<br>Baron Rivendare, Stratholme, about 9.0% a run<br>Enchant: [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) | not raced | not raced |
-| Feet | [Feralheart Sandals](https://www.wowhead.com/forever/item=226781)<br>Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)<br>Enchant: [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) | not raced | not raced |
-| Finger | [Band of Mending](https://www.wowhead.com/forever/item=22334)<br>Grand Crusader Dathrohan, Stratholme, about 2.0% a run | not raced | not raced |
-| Finger | [Emerald Flame Ring](https://www.wowhead.com/forever/item=18395)<br>Prince Tortheldrin, Dire Maul, about 17% a run | not raced | not raced |
-| Trinket | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832)<br>Ambassador Flamelash, Blackrock Depths, about 23% a run | not raced | not raced |
-| Trinket | [Ankh of Life](https://www.wowhead.com/forever/item=1713)<br>world drop: the auction house, about 21 gold | not raced | not raced |
-| Main hand | [Hammer of the Grand Crusader](https://www.wowhead.com/forever/item=18717)<br>Grand Crusader Dathrohan, Stratholme, about 19% a run<br>Enchant: [Enchant 2H Weapon - Mighty Healing Power](https://www.wowhead.com/forever/spell=1248636) (needs Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4) | not raced | not raced |
+| Head | [Living Crown](https://www.wowhead.com/forever/item=252561) | crafted, Leatherworking | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Neck | [Jeweled Amulet of Cainwyn](https://www.wowhead.com/forever/item=1443) *(an epic only the auction house sells (a world drop))* | world drop: the auction house | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) |
+| Shoulders | [Feralheart Mantle](https://www.wowhead.com/forever/item=226785) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | - |
+| Back | [Hide of the Wild](https://www.wowhead.com/forever/item=18510) | crafted, Leatherworking | - |
+| Chest | [Embrace of the Wind Serpent](https://www.wowhead.com/forever/item=12462) | Shade of Hakkar, The Temple of Atal'Hakkar, about 1.6% a run | [Enchant Chest - Major Intellect](https://www.wowhead.com/forever/spell=19991) |
+| Wrist | [Bleak Howler Armguards](https://www.wowhead.com/forever/item=13208) | Gizrul the Slavener, Blackrock Spire, about 24% a run | [Enchant Bracer - Healing Power](https://www.wowhead.com/forever/spell=23796) |
+| Hands | [Feralheart Gauntlets](https://www.wowhead.com/forever/item=226784) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Waist | [Caretaker's Cord](https://www.wowhead.com/forever/item=272398) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Legs | [Devout Skirt](https://www.wowhead.com/forever/item=16694) | Baron Rivendare, Stratholme, about 9.0% a run | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Feet | [Feralheart Sandals](https://www.wowhead.com/forever/item=226781) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) |
+| Finger | [Band of Mending](https://www.wowhead.com/forever/item=22334) | Grand Crusader Dathrohan, Stratholme, about 2.0% a run | - |
+| Finger | [Emerald Flame Ring](https://www.wowhead.com/forever/item=18395) | Prince Tortheldrin, Dire Maul, about 17% a run | - |
+| Trinket | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) | Ambassador Flamelash, Blackrock Depths, about 23% a run | - |
+| Trinket | [Ankh of Life](https://www.wowhead.com/forever/item=1713) | world drop: the auction house | - |
+| Main hand | [Hammer of the Grand Crusader](https://www.wowhead.com/forever/item=18717) | Grand Crusader Dathrohan, Stratholme, about 19% a run | [Enchant 2H Weapon - Mighty Healing Power](https://www.wowhead.com/forever/spell=1248636) |
+
+<details>
+<summary>The 2nd and 3rd best, the enchants' materials, and the set's details</summary>
+
+| Slot | 2nd best | 3rd best | Enchant materials |
+|---|---|---|---|
+| Head | not raced | not raced | - |
+| Neck | *without the auction house:* [Lady Maye's Pendant](https://www.wowhead.com/forever/item=14558), about 1.0% less capacity<br>world drop: the auction house | not raced | Pyrite x4, Rosecap x4 |
+| Shoulders | not raced | not raced | - |
+| Back | not raced | not raced | - |
+| Chest | not raced | not raced | - |
+| Wrist | not raced | not raced | Living Essence x6; Argent Dawn, Revered |
+| Hands | not raced | not raced | - |
+| Waist | not raced | not raced | - |
+| Legs | not raced | not raced | - |
+| Feet | not raced | not raced | - |
+| Finger | not raced | not raced | - |
+| Finger | not raced | not raced | - |
+| Trinket | not raced | not raced | - |
+| Trinket | not raced | not raced | - |
+| Main hand | not raced | not raced | Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4 |
 
 *Currency: 100 Tarnished Undermine Reals.*
+
+</details>
 
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 59.3. It differs from True Pre-BiS in Neck (Wavefront Necklace, a summoned Abyssal lord's drop).
 
-| Slot | Best | 2nd best | 3rd best |
+| Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
-| Head | [Living Crown](https://www.wowhead.com/forever/item=252561)<br>crafted, Leatherworking<br>Enchant: [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) | not raced | not raced |
-| Neck | [Wavefront Necklace](https://www.wowhead.com/forever/item=20685) *(not obtainable yet, as far as we know: use the 2nd best)*<br>Lord Skwol, Silithus (a summoned Abyssal lord: wear the Twilight Trappings and the Ring of Lordship at a Greater Wind Stone; a group fight), about 32% a kill by Classic's counts<br>Enchant: [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) (needs Pyrite x4, Rosecap x4) | [Amulet of the Redeemed](https://www.wowhead.com/forever/item=22327), not raced<br>Tier 0.5 chain, Stratholme | not raced |
-| Shoulders | [Grovekeeper Pauldrons](https://www.wowhead.com/forever/item=273894) *(a raid reward, from 2026-12-09)*<br>crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps) | *without the raids:* [Devout Mantle](https://www.wowhead.com/forever/item=16695), not raced<br>Solakar Flamewreath, Blackrock Spire, about 17% a run | not raced |
-| Back | [Hide of the Wild](https://www.wowhead.com/forever/item=18510)<br>crafted, Leatherworking | not raced | not raced |
-| Chest | [Embrace of the Wind Serpent](https://www.wowhead.com/forever/item=12462)<br>Shade of Hakkar, The Temple of Atal'Hakkar, about 1.6% a run<br>Enchant: [Enchant Chest - Major Intellect](https://www.wowhead.com/forever/spell=19991) | not raced | not raced |
-| Wrist | [Bleak Howler Armguards](https://www.wowhead.com/forever/item=13208)<br>Gizrul the Slavener, Blackrock Spire, about 24% a run<br>Enchant: [Enchant Bracer - Healing Power](https://www.wowhead.com/forever/spell=23796) (needs Living Essence x6; Argent Dawn, Revered) | not raced | not raced |
-| Hands | [Feralheart Gauntlets](https://www.wowhead.com/forever/item=226784)<br>Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)<br>Enchant: [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) | not raced | not raced |
-| Waist | [Caretaker's Cord](https://www.wowhead.com/forever/item=272398)<br>Pix Xizzix, for Tarnished Undermine Reals | not raced | not raced |
-| Legs | [Devout Skirt](https://www.wowhead.com/forever/item=16694)<br>Baron Rivendare, Stratholme, about 9.0% a run<br>Enchant: [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) | not raced | not raced |
-| Feet | [Feralheart Sandals](https://www.wowhead.com/forever/item=226781)<br>Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde)<br>Enchant: [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) | not raced | not raced |
-| Finger | [Band of Mending](https://www.wowhead.com/forever/item=22334)<br>Grand Crusader Dathrohan, Stratholme, about 2.0% a run | not raced | not raced |
-| Finger | [Emerald Flame Ring](https://www.wowhead.com/forever/item=18395)<br>Prince Tortheldrin, Dire Maul, about 17% a run | not raced | not raced |
-| Trinket | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832)<br>Ambassador Flamelash, Blackrock Depths, about 23% a run | not raced | not raced |
-| Trinket | [Ankh of Life](https://www.wowhead.com/forever/item=1713)<br>world drop: the auction house, about 21 gold | not raced | not raced |
-| Main hand | [Hammer of the Grand Crusader](https://www.wowhead.com/forever/item=18717)<br>Grand Crusader Dathrohan, Stratholme, about 19% a run<br>Enchant: [Enchant 2H Weapon - Mighty Healing Power](https://www.wowhead.com/forever/spell=1248636) (needs Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4) | not raced | not raced |
+| Head | [Living Crown](https://www.wowhead.com/forever/item=252561) | crafted, Leatherworking | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Neck | [Wavefront Necklace](https://www.wowhead.com/forever/item=20685) *(not obtainable yet, as far as we know: use the 2nd best)* | Lord Skwol, Silithus (a summoned Abyssal lord: wear the Twilight Trappings and the Ring of Lordship at a Greater Wind Stone; a group fight), about 32% a kill by Classic's counts | [Enchant Necklace - Healing Power](https://www.wowhead.com/forever/spell=1249058) |
+| Shoulders | [Grovekeeper Pauldrons](https://www.wowhead.com/forever/item=273894) *(a raid reward, from 2026-12-09)* | crafted, Leatherworking (raid materials: Hyjal Summit and The Barrow Deeps) | - |
+| Back | [Hide of the Wild](https://www.wowhead.com/forever/item=18510) | crafted, Leatherworking | - |
+| Chest | [Embrace of the Wind Serpent](https://www.wowhead.com/forever/item=12462) | Shade of Hakkar, The Temple of Atal'Hakkar, about 1.6% a run | [Enchant Chest - Major Intellect](https://www.wowhead.com/forever/spell=19991) |
+| Wrist | [Bleak Howler Armguards](https://www.wowhead.com/forever/item=13208) | Gizrul the Slavener, Blackrock Spire, about 24% a run | [Enchant Bracer - Healing Power](https://www.wowhead.com/forever/spell=23796) |
+| Hands | [Feralheart Gauntlets](https://www.wowhead.com/forever/item=226784) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Mystic Rugged Armor Kit](https://www.wowhead.com/forever/item=252487) |
+| Waist | [Caretaker's Cord](https://www.wowhead.com/forever/item=272398) | Pix Xizzix, for Tarnished Undermine Reals | - |
+| Legs | [Devout Skirt](https://www.wowhead.com/forever/item=16694) | Baron Rivendare, Stratholme, about 9.0% a run | [Lesser Arcane Amalgamation (+8 Spirit)](https://www.wowhead.com/forever/item=11649) |
+| Feet | [Feralheart Sandals](https://www.wowhead.com/forever/item=226781) | Tier 0.5 chain, sold by Deliana (Alliance) or Mokvar (Horde) | [Enchant Boots - Spirit](https://www.wowhead.com/forever/item=16220) |
+| Finger | [Band of Mending](https://www.wowhead.com/forever/item=22334) | Grand Crusader Dathrohan, Stratholme, about 2.0% a run | - |
+| Finger | [Emerald Flame Ring](https://www.wowhead.com/forever/item=18395) | Prince Tortheldrin, Dire Maul, about 17% a run | - |
+| Trinket | [Burst of Knowledge](https://www.wowhead.com/forever/item=11832) | Ambassador Flamelash, Blackrock Depths, about 23% a run | - |
+| Trinket | [Ankh of Life](https://www.wowhead.com/forever/item=1713) | world drop: the auction house | - |
+| Main hand | [Hammer of the Grand Crusader](https://www.wowhead.com/forever/item=18717) | Grand Crusader Dathrohan, Stratholme, about 19% a run | [Enchant 2H Weapon - Mighty Healing Power](https://www.wowhead.com/forever/spell=1248636) |
+
+<details>
+<summary>The 2nd and 3rd best, the enchants' materials, and the set's details</summary>
+
+| Slot | 2nd best | 3rd best | Enchant materials |
+|---|---|---|---|
+| Head | not raced | not raced | - |
+| Neck | [Amulet of the Redeemed](https://www.wowhead.com/forever/item=22327), not raced<br>Tier 0.5 chain, Stratholme | not raced | Pyrite x4, Rosecap x4 |
+| Shoulders | *without the raids:* [Devout Mantle](https://www.wowhead.com/forever/item=16695), not raced<br>Solakar Flamewreath, Blackrock Spire, about 17% a run | not raced | - |
+| Back | not raced | not raced | - |
+| Chest | not raced | not raced | - |
+| Wrist | not raced | not raced | Living Essence x6; Argent Dawn, Revered |
+| Hands | not raced | not raced | - |
+| Waist | not raced | not raced | - |
+| Legs | not raced | not raced | - |
+| Feet | not raced | not raced | - |
+| Finger | not raced | not raced | - |
+| Finger | not raced | not raced | - |
+| Trinket | not raced | not raced | - |
+| Trinket | not raced | not raced | - |
+| Main hand | not raced | not raced | Fel Crystal x4, Azerothium Bar x4, Stranglevine x4, Torbernite x4 |
 
 *Currency: 100 Tarnished Undermine Reals.*
 
-*2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which. Healer sets are chosen by the stat weights of this project's healer lab (healers are in no community simulator), with the lists' pools and rules and each list taking the list below's set when that is better; not yet for healers: set bonuses and item effects (the lab does not value them), no-PvP and faction sets, a check against published lists (the next pass).*
+</details>
+
+> [!NOTE]
+> 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which. Healer sets are chosen by the stat weights of this project's healer lab (healers are in no community simulator), with the lists' pools and rules and each list taking the list below's set when that is better; not yet for healers: set bonuses and item effects (the lab does not value them), no-PvP and faction sets, a check against published lists (the next pass).
 
 ## Consumables: raid ready
 
