@@ -2,6 +2,10 @@
 
 WoW: Forever's 20-player raid in Mount Hyjal, opened 2026-12-09. One call sheet per boss for a group going in for the first time. Each sheet comes first and stays open; the detail behind it is folded underneath. This guide was written on 2026-12-12 from Blizzard's hotfix notes, Wowhead's Forever spell tooltips and the published guides listed at the end. Nobody from this project has played the raid yet.
 
+**Last changed:** 2026-12-12 14:32 (US Eastern). If yours says an earlier time, reload the page.
+
+**Before each pull:** paste that boss's two chat lines, and fill in the `<name>` and `<marker>` blanks first.
+
 **How sure each line is.** Every line carries a mark:
 
 | Mark | Meaning |
@@ -23,7 +27,7 @@ Where Wowhead's tooltip or Blizzard's notes disagree with a guide, Wowhead and B
 - **Size:** 20 players, level 60, 13 bosses [Wowhead: "20 Player"; several guides agree on 13].
 - **Lockout:** weekly. It resets on Tuesday at 07:00 Pacific in the Americas [several guides agree].
 - **Entry:** no attunement, key or reputation [several guides agree]. The portal is near the Summit of Eternity in Mount Hyjal. Its coordinates are given as about 89, 32 by three guides and about 85, 33 by two [sources disagree]. The Summit of Eternity flight point is at 68.6, 44.1 for both factions [several guides agree].
-- **World buffs** drop when you enter [several guides agree]. Do not spend them before you zone in.
+- **World buffs** are removed when you enter [several guides agree]: do not bother collecting them.
 - **Raid make-up:** 2 tanks, 4-5 healers and 13-14 damage dealers is the base [several guides agree]. One guide wants a third tank for Elder Minderel, and two want four tanks for the Council of Thorns.
 - **Every enemy in Hyjal Summit deals 25% less melee damage** since 10 December [Blizzard]. The same list cut the health of Bandalar, the Ancient of Decay and Anara by 20% [Blizzard].
 - **Bring:** magic dispels (Bandalar, the Battalion, Anara); disease cures from priests, paladins and shamans, since druids cannot cure this one (Ancient of Decay); curse removal from mages and druids (Battalion, Sylvestris, Kathris, Minderel); poison cures (Minderel, Council, the Wild King); interrupts (Kathris, Council); Fear Ward and Tremor Totem (Kathris, the Wild King) [several guides agree, combined].
@@ -42,6 +46,7 @@ Where Wowhead's tooltip or Blizzard's notes disagree with a guide, Wowhead and B
 - **Before Kathris:** rogues and priests can skip some pulls with Sap and Mind Soothe. A skipped pack near the exit can pull the raid back into combat during the fight [one guide]. Our reading: on a first night, clear it.
 - **Before Anara** stands a sizeable pack [one guide].
 - **Ancient of Decay's clearing:** clear the pack on the left first, to keep room for the fight [one guide].
+- **Banshees** (elite Undead): Banshee Curse cuts a player's chance to hit by 66% for 5 minutes, and it is a curse [Wowhead]. Mages and druids remove it after each pull, from the tanks first [our reading]. They also cast Anti-Magic Shell and Banshee Wail [Wowhead].
 - **Southern Peaks winds** (Biting Chill): a 10% slow and Frost damage over time [one guide].
 - **Steelbark Ancient:** Wowhead lists Steelbark Skin and Smash for it. No guide names it, and whether it is trash, a rare or a small boss is [unknown].
 
@@ -138,6 +143,7 @@ The first boss of the north wing, in a lake. Elite Elemental [Wowhead]. His Mist
 - Stay out of the water until everyone is ready. The tank goes in first. Anyone who leaves the water after the pull resets the boss [several guides agree].
 - Ranged and healers stand just past 30 yards from the boss, where Gruesome Wail does not reach [Wowhead's 30-yard range; sources disagree on the setup].
 - The mist hides everything past about 23 yards, the boss included. Raid markers and map pings still show, so put a marker where each group stands [several guides agree].
+- If you cannot see or target him from past 30 yards, come inside 23 yards and heal through Gruesome Wail (1,687 to everyone in range every 15-20 seconds) rather than lose sight of the fight [our reading].
 
 **Jobs:**
 - **Main tank:** hold him. Mournful Blow knocks you back and wipes your threat [Wowhead].
@@ -162,7 +168,7 @@ The first boss of the north wing, in a lake. Elite Elemental [Wowhead]. His Mist
 **Must have:** none named by a source beyond the two tanks.
 
 ```
-GLOOMLURKER: Stay out of the water till the tank pulls. Nobody leaves the water after the pull (reset). Ranged+healers stand just past 30 yds from boss (Wail).
+GLOOMLURKER: Stay out of the water till the tank pulls. Nobody leaves the water after the pull (reset). Ranged+healers just past 30 yds (Wail); can't see him? come inside 23 yds.
 GLOOMLURKER: Horror spawns at random: call its spot, ALL dps kill it first, keep it and every add AWAY from the boss (fog heals them). OT taunt on every knockback.
 ```
 
@@ -245,11 +251,11 @@ The last north boss, in the Burial Chamber. Elite Undead [Wowhead]. She starts a
 - Do not stand on her while Soul Tether is up [one guide].
 
 **Jobs:**
-- **Interrupters:** kick every Shriek. It is a 2-second cast: 2,343 Shadow damage to the whole raid and a 6-second lockout of spellcasting [Wowhead]. Set the rotation before the pull: Kick, Earth Shock, Counterspell, Pummel or Shield Bash [one guide].
+- **Interrupters:** kick every Shriek. It is a 2-second cast: 2,343 Shadow damage to the whole raid and a 6-second lockout of spellcasting [Wowhead]. Set the rotation before the pull: Kick, Earth Shock, Counterspell, Pummel or Shield Bash [one guide]. One guide says she casts it about every 10-15 seconds; Wowhead's tooltip shows a 3-second cooldown. Name four or five kickers, so one is always ready [our reading].
 - **Tanks:** Shrouding Bolt is a 1.5-second cast of 5,057-5,877 Shadow damage, and each stack makes the next bolt hit 100% harder for 25 seconds [Wowhead]. Two tanks swap after every bolt [sources disagree; the safe call]. Fear Ward on the main tank first [several guides agree].
 - **Healers:**
   - **Do not dispel Soul Rip.** Wowhead's tooltip says a dispel damages the dispeller and summons a Phantasm. Let it run its 5 seconds [Wowhead].
-  - Remove Tortured Mind, a curse that lasts 12 seconds [Wowhead]. Mages and druids remove it [several guides agree].
+  - Mages and druids: remove Tortured Mind, a curse that lasts 12 seconds [Wowhead; several guides agree on who removes it]. Left on, it mind-controls the player, by one guide's account [one guide].
 - **Damage:** when the souls appear, stun them and kill them with area damage far from her: Holy Wrath, Hammer of Justice, the stuns [several guides agree]. Then back on her.
 - **Shamans:** Tremor Totem for Aura of Fear: a 3-second fear within 50 yards [Wowhead; several guides agree].
 
@@ -384,7 +390,7 @@ BATTALION: Dispel Fel Kindling NOW. Arcane Bloom: carrier runs out, THEN dispel.
   - Metamorphosis, then Chaotic Attack: 1,406 Chaos damage in a 10-yard radius around random players [Wowhead].
 - **Basaltus:**
   - Boulder Toss: a 2-second cast [Wowhead].
-  - Curse of the Mountain: a curse; Wowhead's debuff shows 5 seconds, where the guides say a 10-second root. Wowhead's 5 seconds may be the warning before the root.
+  - Curse of the Mountain: Wowhead's debuff shows 5 seconds; the guides call it a 10-second root [sources disagree]. Either way: decurse at once.
   - Avalanche Wave: unavoidable raid damage (625-1,250) and a launch [several guides agree].
 - **Astraea** (not read on Wowhead):
   - Arcane Bloom [several guides agree];
@@ -401,7 +407,7 @@ The last east boss, with her hippogryph Stormwraith. In one sample of public log
 **Positions:**
 - Spread out: Ricochet bounces between players close to each other [Wowhead; several guides agree].
 - Leave Rain of Arrows at once [several guides agree].
-- Stay away from the Stormwraith's carrier while Lightning Aura is up [several guides agree].
+- Stay 10+ yards from whatever has Lightning Aura: it strikes random spots within 10 yards for 164 Nature every 0.3 seconds [Wowhead]. Two guides list it under the Stormwraith (the hippogryph) [several guides agree], so the off-tank holds the hippogryph away from the raid [our reading].
 
 **Jobs:**
 - **Main tank:** her Charged Shot is a 4-second cast of 7,810 Physical damage on you, with a knockback [Wowhead; several guides agree]. Use a cooldown or a shield; the other tank stands ready.
@@ -515,18 +521,18 @@ Wowhead's numbers below may come from before the 11 December cuts.
 The second south boss. Elite Humanoid [Wowhead]. Only one guide writes the fight out in full, so treat this sheet as one guide's plan. Minderel and Ala'ro have 10% less health and Moonfire does 10% less since 10 December [Blizzard]. The median logged kill took 6:30 [one guide].
 
 **Phase 1:**
-- Minderel channels Debilitate on Ala'ro and sits behind a Thorns Aura: 99% less damage taken, and damage is reflected to attackers. **Do not hit him.**
+- Minderel channels Debilitate on Ala'ro and sits behind a Thorns Aura: 99% less damage taken, and damage reflected to attackers [Wowhead's buff text]. **Do not hit him.**
 - Heal Ala'ro to full as fast as you can, leaving one or two healers on the tanks; it takes nearly two minutes. When Ala'ro is full, the aura drops [one guide].
 
 **Adds** (both phases):
 - Blackthorne Sentinels, Druids of the Talon, Druids of the Claw, and the Huntresses Aelandra and Sylandris.
 - Kill the Druids of the Claw first: stun them, do not tank them long. Then one Huntress at a time, and cleave the rest [one guide].
 - Keep the two Huntresses 30 yards apart [one guide].
-- Be 12+ yards away before a Huntress's Lunar Rage channel ends [several guides agree].
+- Be 12+ yards away before a Huntress's Lunar Rage ends: a 5-second cast, then 2,655 Arcane to everyone within 12 yards and about 2,000 Arcane a second [Wowhead; several guides agree].
 
 **Phase 2, on Minderel:**
 - Tanks swap when Faerie Fire lands. It cuts armor and resistances for 25 seconds [several guides agree].
-- Turn him so Cyclone misses the raid. It flies out along his facing and back; a hit knocks up, stuns for 6 seconds and cuts healing by 75% [several guides agree].
+- Turn him so Cyclone misses the raid. It flies out along his facing and back; a hit knocks up, stuns for 6 seconds and cuts healing by 75% [Wowhead; several guides agree].
 - Crystallize freezes him for 10 seconds and makes him take 25% more Fire damage. Fire cooldowns and potions go here [several guides agree].
 
 **Calls:**
@@ -547,11 +553,11 @@ MINDEREL P2: Tanks swap on Faerie Fire, face him away (Cyclone). Decurse Enfeebl
 
 <details><summary>Elder Minderel: more detail</summary>
 
-- **Enfeeble:** a curse that bursts after 10 seconds for about 3,400-3,800 Shadow and 25% less damage done. Remove it in time [several guides agree].
-- **Bloom:** a poison, about 600 Nature a second for 30 seconds; cure it at once [several guides agree].
+- **Enfeeble:** a curse that bursts after 10 seconds for 3,413-3,772 Shadow and 25% less damage done [Wowhead]. Remove it in time.
+- **Bloom:** a poison, 609-640 Nature a second for 30 seconds [Wowhead]; cure it at once.
 - **Wither:** a disease, 30% slower movement, attacks and casts [one guide].
 - **Lucent Beam:** a Magic effect to dispel [one guide].
-- Wowhead lists for Minderel: Prismatic Affliction, Debilitate, Thorns Aura, Enfeeble, Bloom, Wither, Faerie Fire, Cyclone, Cyclonic Winds, Crystallize, Strength of the Moon and Moonfire. For Huntress Aelandra: Glaive, Lucent Beam, Lunar Rage and Strength of the Moon. Their tooltips were not read for this page.
+- Wowhead lists for Minderel: Prismatic Affliction, Debilitate, Thorns Aura, Enfeeble, Bloom, Wither, Faerie Fire, Cyclone, Cyclonic Winds, Crystallize, Strength of the Moon and Moonfire. For Huntress Aelandra: Glaive, Lucent Beam, Lunar Rage and Strength of the Moon. Read on Wowhead: Thorns Aura, Cyclone, Crystallize (stunned, +25% Fire damage taken, 10 seconds), Enfeeble, Bloom, Lunar Rage.
 - Ala'ro is a bear [one guide, a search snippet only].
 - Fight on the snow in the middle. Adds dragged into the water at the edge can reset. Ranged work from the ice platforms [one guide].
 - Leave gaps so a Huntress's bouncing Glaive does not chain. An enraged bear add is slowed, stunned or kited by an assigned player [one guide].
@@ -567,11 +573,11 @@ The last south boss, on an open plateau with no walls [one guide]. Elite Humanoi
 - During Howling Wind, walk into the wind: falling off the plateau or out of the entrance kills [one guide].
 
 **Jobs:**
-- **Tanks:** Pierce Armor is a heavy hit plus 75% less armor for 15 seconds [several guides agree]. When to swap [sources disagree]: the safe call is to swap on each one.
-- **Healers:** heal a Serrated Barb target at once: about 2,200-2,500 damage, then about 1,100 every 3 seconds for 15 seconds. It was 35-40% of damage taken [several guides agree].
+- **Tanks:** Pierce Armor is a 1,093 Physical hit plus 75% less armor for 15 seconds [Wowhead]. When to swap [sources disagree]: the safe call is to swap on each one.
+- **Healers:** heal a Serrated Barb target at once: a 0.5-second cast of 2,226-2,460 Physical, then 1,066-1,121 every 3 seconds for 15 seconds [Wowhead]. It was 35-40% of damage taken [several guides agree].
 - **Everyone:**
   - Multi-Shot is a 4-second channelled cone at a random player: step sideways [several guides agree].
-  - Freezing Arrow drops traps under several players that arm after 3 seconds and last the whole fight. Walk out, drop yours beside the older ones, and come back on a clean path [several guides agree].
+  - Freezing Arrow drops traps under several players that arm after 3 seconds: a 6-second stun, 1,900-2,100 Frost, and an ice patch with a 35% slow [Wowhead]. They last the whole fight [several guides agree]. Walk out, drop yours beside the older ones, and come back on a clean path [several guides agree].
 - **The last 20%** is a damage check: keep potions and cooldowns for it [one guide].
 
 **Calls:**
@@ -677,4 +683,4 @@ Could not be read: Icy Veins and Mobalytics (both refused automated reading), Re
 </details>
 
 ---
-*Written by hand on 2026-12-12 for a first night in the raid; nobody from this project has played it yet. Raid chat lines are under 255 characters. The guides' text is not copied; it is summarised and cited.*
+*Written by hand on 2026-12-12 (last changed 2026-12-12 14:32 US Eastern) for a first night in the raid; nobody from this project has played it yet. Raid chat lines are under 255 characters. The guides' text is not copied; it is summarised and cited.*
