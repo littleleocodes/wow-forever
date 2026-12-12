@@ -763,8 +763,9 @@ def check_money(tree, cls, pages, out):
             out.append(("money", cls, f"{p}:{n}: a money figure ({s.strip()})"))
         if "| Slot | Best | 2nd best | 3rd best |" in text:
             out.append(("layout", cls, f"{p}: a gear table not in the page layout (page_layout.apply)"))
-        if text.count("<details>") != text.count("</details>"):
-            out.append(("layout", cls, f"{p}: {text.count('<details>')} folds opened, {text.count('</details>')} closed"))
+        opened = text.count("<details>") + text.count("<details open>")   # (2026-12-12) "How to play" / "How to heal" open at load
+        if opened != text.count("</details>"):
+            out.append(("layout", cls, f"{p}: {opened} folds opened, {text.count('</details>')} closed"))
 
 
 def check_names(tree, cls, pages, known, out):

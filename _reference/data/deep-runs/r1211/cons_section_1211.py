@@ -11,7 +11,12 @@ Per page key (pick-table-1201.json's keys: damage and tank pages; plus the five 
   - groups (the Delegator, 2026-12-11 17:52): Core 1% or more; Worth it 0.3-1%, or free; Marginal under 0.3%;
   - prices: r1211/cons-prices-1211.json (cons_prices_1211.py: the 72-hour median of the hourly cheapest listing, auctions and commodities),
     "cheaper right now" when the latest hour is more than a quarter under the median;
-  - a night: 3 hours, 8 boss pulls (our assumption);
+  - a night (the user, 2026-12-12: "assume that you will wipe multiple times and the raids could last longer. I would rather have too
+    many consumables than not enough"; the figures are the Delegator's): 4 hours, 20 boss pulls, 10 of them wipes, one death a wipe;
+    a time-limited buff a death removes is put back after it (flasks stay: the client's flask text, "This effect persists through
+    death"; elixirs and food go: only flasks carry that line; weapon oils and stones: kept, Classic's rule, not checked in Forever,
+    the Delegator's decision of 2026-12-12 09:33: the enchant sits on the item, not on the character); a
+    clean night for the TIP's share: 3 hours, 10 pulls, no deaths;
   - sources: stage_e_texts_1208.how() with Alliance words, and the overrides below ("not confirmed" where no source has been read).
     python -u _reference/data/deep-runs/r1211/cons_section_1211.py [--prices]   (--prices re-reads the auction database first)"""
 import argparse
@@ -34,7 +39,9 @@ PRICES = HERE / "cons-prices-1211.json"
 SIM = pathlib.Path(os.path.expanduser("~/.wow-forever-tools/wowsims-forever"))
 DB = json.load(open(SIM / "assets" / "database" / "db.json", encoding="utf-8"))
 CAT = {c["id"]: c for c in DB["consumables"]}
-NIGHT_H, PULLS = 3, 8
+NIGHT_H, PULLS, WIPES = 4, 20, 10   # (2026-12-12) a night of wipes: 4 hours, 20 boss pulls, 10 of them wipes (one death each)
+CLEAN_H, CLEAN_PULLS = 3, 10        # a clean night: the same bosses, no wipe, no death (the TIP's share)
+WEAPON_FIELDS = ("mhImbueId", "ohImbueId", "mhWeaponImbueId", "ohWeaponImbueId")
 STAT = {0: "Strength", 1: "Agility", 2: "Stamina", 3: "Intellect", 4: "healing", 5: "spell damage", 6: "Arcane damage", 7: "fire damage",
         8: "frost damage", 9: "holy damage", 10: "nature damage", 11: "shadow damage", 13: "Spirit", 14: "attack power",
         15: "ranged attack power", 17: "hit rating", 18: "crit rating", 22: "defense", 29: "health", 30: "maximum mana",
@@ -106,7 +113,7 @@ REAGENTS = {
     "mage": [("Arcane Powder", 17020, "Arcane Brilliance for the raid", "reagent vendors"),
              ("Light Feather", 17056, "Slow Fall", "reagent vendors")],
     "priest": [("Sacred Candle", 17029, "Prayer of Fortitude, Prayer of Spirit and Prayer of Shadow Protection. In Forever each one buffs "
-                "the whole raid for 1 hour, so a night takes about 3 candles a prayer.", "about 10 silver at reagent vendors (Classic's price)")],
+                "the whole raid for 1 hour, and a death removes it, so a night of wipes takes about 14 candles a prayer (one an hour, and one after each wipe).", "about 10 silver at reagent vendors (Classic's price)")],
     "druid": [("Wild Thornroot", 17026, "Gift of the Wild", "reagent vendors")],
     "paladin": [("Symbol of Kings", 21177, "the Greater Blessings", "reagent vendors")],
     "shaman": [("Ankh", 17030, "Reincarnation", "reagent vendors")],
@@ -158,12 +165,33 @@ def duration_min(i):
     return ms // 60000 if ms and ms > 60000 else None
 
 
-def per_night(i, field):
+def kept_on_death(field):
+    """A flask stays through death (Forever's client text for every flask: "This effect persists through death"); elixirs and food go
+    (only the flasks carry that line); a weapon oil or stone is counted as kept (Classic's rule, not checked in Forever: the Delegator,
+    2026-12-12 09:33, "a temporary weapon enchant sits on the item, not on the character as a buff")."""
+    return field == "flaskId" or field in WEAPON_FIELDS
+
+
+def per_night(i, field, hours=None, pulls=None, deaths=None):
+    """The count for a night: one a pull for potions, runes, gems and the like; else enough for the hours, plus one after each death
+    for a buff a death removes. The defaults are the night of wipes (NIGHT_H, PULLS, WIPES)."""
+    hours, pulls, deaths = NIGHT_H if hours is None else hours, PULLS if pulls is None else pulls, WIPES if deaths is None else deaths
     c = CAT.get(i) or {}
     if field in ("potId", "conjuredId") or c.get("type") in (1, 12):
-        return PULLS
+        return pulls
     d = duration_min(i)
-    return math.ceil(NIGHT_H * 60 / d) if d else None
+    return math.ceil(hours * 60 / d) + (0 if kept_on_death(field) else deaths) if d else None
+
+
+def clean_share(rows):
+    """The share of the night's bought items a clean night (CLEAN_H hours, CLEAN_PULLS pulls, no death) uses."""
+    big = small = 0
+    for r in rows:
+        if r.get("gem") or r["free"] or not r["n"]:
+            continue
+        big += r["n"]
+        small += per_night(r["id"], r["f"], CLEAN_H, CLEAN_PULLS, 0) or 0
+    return small / big if big else None
 
 
 def dur_text(m):
@@ -347,7 +375,8 @@ def stoneshield_line(M, rows):
             g = sum(v["gain"].values()) / len(v["gain"])
             pot = next((r["base"] for r in rows if r["f"] == "potId"), "its potion")
             return [f"Raced in the potion's place: Greater Stoneshield Potion, {pct(g)} tank value (much less damage taken, less threat). "
-                    f"The page's set still drinks {pot}; bring Stoneshield for hard-hitting bosses.", ""]
+                    f"The page's set still drinks {pot}; bring Stoneshield for hard-hitting bosses. It takes the potion's place on those pulls, so "
+                    f"the night's {PULLS} potions can be any mix of the two.", ""]
     return []
 
 
@@ -424,8 +453,13 @@ def render(k, pg, to, price):
     per_pull = ("" if not conj else " and one mana gem" if conj.get("gem") else " and one rune" if conj["id"] in (12662, 20520)
                 else f" and one {conj['base']}")
     has_pot = any(r["f"] == "potId" for r in rows)
-    tip.append(f"Our assumption for a raid night is {NIGHT_H} hours and {PULLS} boss pulls, with every buff kept up"
-               + ((" and one potion" + per_pull) if has_pot else per_pull) + " each pull.")
+    tip.append(f"Our assumption for a raid night is {NIGHT_H} hours and {PULLS} boss pulls, {WIPES} of them wipes, with every buff kept "
+               "up and put back after each death" + ((", and one potion" + per_pull + " each pull") if has_pot else
+                                                      (f",{per_pull} each pull" if per_pull else "")) + ".")
+    sh = clean_share(rows)
+    if sh:
+        tip.append(f"The counts are sized so you do not run out on a night of wipes; a clean night ({CLEAN_H} hours, {CLEAN_PULLS} pulls, "
+                   f"no deaths) uses about {round(sh * 20) * 5}% of them.")
     if role == "dps" and M:
         tip.append(f"The gains were measured on {M['date']} in this page's True Pre-BiS set, {M['fights']:,} fights on two seeds.")
     elif tank and M:
@@ -697,6 +731,13 @@ def chosen(pg, M, to, rows):
     o += ["- **Your own raid night.**", f"  - Per hour of raiding: {', '.join(per_h)}."]
     if pulls:
         o.append(f"  - Per boss pull: 1 each of {', '.join(pulls)}." if len(pulls) > 1 else f"  - Per boss pull: 1 {pulls[0]}.")
+    lost = [r["name"] for r in rows if duration_min(r["id"]) and r["f"] not in ("potId", "conjuredId") and not r["free"]
+            and not kept_on_death(r["f"])]
+    if lost:
+        o.append(f"  - Per death, to put back: 1 each of {', '.join(lost)}." if len(lost) > 1 else f"  - Per death, to put back: 1 {lost[0]}.")
+    o.append("  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay)."
+             + (" A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after "
+                "a death, add one per death." if any(r["f"] in WEAPON_FIELDS for r in rows) else ""))
     o += ["", "</details>", ""]
     return o
 
