@@ -1,0 +1,40 @@
+[
+ {
+  "label": "Dark Rune for the Demonic Rune",
+  "set": {
+   "conjuredId": 20520
+  }
+ },
+ {
+  "label": "Mana Ruby for the Demonic Rune",
+  "set": {
+   "conjuredId": 8008
+  }
+ },
+ {
+  "label": "Scroll of Imbue Greater Flame beside the oil",
+  "set": {
+   "mhWeaponImbueId": 277500
+  }
+ },
+ {
+  "label": "Scroll of Imbue Greater Frost beside the oil",
+  "set": {
+   "mhWeaponImbueId": 277501
+  }
+ },
+ {
+  "label": "Scroll of Imbue Precision beside the oil",
+  "set": {
+   "mhWeaponImbueId": 277502
+  }
+ },
+ {
+  "label": "Kreeg's Stout Beatdown added",
+  "add": {
+   "extraIds": [
+    18284
+   ]
+  }
+ }
+]

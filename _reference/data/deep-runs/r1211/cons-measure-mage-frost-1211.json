@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-11",
+ "started": "2026-12-11 23:47",
+ "ended": "2026-12-11 23:49",
+ "class": "mage",
+ "spec": "Frost",
+ "entry": "frost-raid",
+ "build": "frost-ml-raid",
+ "talents": "0232152000002-2-053500030100331251",
+ "pin": "9774cb9639",
+ "fights": 12000,
+ "seeds": [
+  1,
+  2
+ ],
+ "racials": "off",
+ "setting": "page setting (full raid), True Pre-BiS main set as pushed",
+ "set": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-prebis.gear.json",
+ "entry_from": "origin/main specs.json",
+ "rotation_same_as_origin": true,
+ "target": "Beast",
+ "consumables": {
+  "flaskId": 13512,
+  "foodId": 13933,
+  "potId": 13444,
+  "conjuredId": 12662,
+  "elixirIds": [
+   13452,
+   13454
+  ],
+  "extraIds": [
+   8423
+  ],
+  "mhImbueId": 20750
+ },
+ "base": {
+  "seed1": 853.61,
+  "seed2": 853.69
+ },
+ "rows": {
+  "-conjuredId": {
+   "dps": {
+    "seed1": 854.05,
+    "seed2": 853.92
+   },
+   "gain": {
+    "seed1": -0.00052,
+    "seed2": -0.00027
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "elixirIds": [
+     13452,
+     13454
+    ],
+    "extraIds": [
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "-elixirIds:13452": {
+   "dps": {
+    "seed1": 840.87,
+    "seed2": 841.12
+   },
+   "gain": {
+    "seed1": 0.01515,
+    "seed2": 0.01494
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13454
+    ],
+    "extraIds": [
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "-elixirIds:13454": {
+   "dps": {
+    "seed1": 830.46,
+    "seed2": 830.55
+   },
+   "gain": {
+    "seed1": 0.02788,
+    "seed2": 0.02786
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "-extraIds:8423": {
+   "dps": {
+    "seed1": 850.55,
+    "seed2": 850.64
+   },
+   "gain": {
+    "seed1": 0.0036,
+    "seed2": 0.00359
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     13454
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "-flaskId": {
+   "dps": {
+    "seed1": 754.42,
+    "seed2": 754.54
+   },
+   "gain": {
+    "seed1": 0.13148,
+    "seed2": 0.1314
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     13454
+    ],
+    "extraIds": [
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "-foodId": {
+   "dps": {
+    "seed1": 835.09,
+    "seed2": 835.18
+   },
+   "gain": {
+    "seed1": 0.02218,
+    "seed2": 0.02216
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     13454
+    ],
+    "extraIds": [
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "-mhImbueId": {
+   "dps": {
+    "seed1": 837.74,
+    "seed2": 837.82
+   },
+   "gain": {
+    "seed1": 0.01894,
+    "seed2": 0.01894
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     13454
+    ],
+    "extraIds": [
+     8423
+    ]
+   }
+  },
+  "-potId": {
+   "dps": {
+    "seed1": 852.44,
+    "seed2": 852.35
+   },
+   "gain": {
+    "seed1": 0.00137,
+    "seed2": 0.00157
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     13454
+    ],
+    "extraIds": [
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "Dark Rune for the Demonic Rune": {
+   "dps": {
+    "seed1": 853.61,
+    "seed2": 853.69
+   },
+   "gain": {
+    "seed1": 0.0,
+    "seed2": 0.0
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 20520,
+    "elixirIds": [
+     13452,
+     13454
+    ],
+    "extraIds": [
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "Mana Ruby for the Demonic Rune": {
+   "dps": {
+    "seed1": 854.04,
+    "seed2": 853.92
+   },
+   "gain": {
+    "seed1": 0.0005,
+    "seed2": 0.00027
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 8008,
+    "elixirIds": [
+     13452,
+     13454
+    ],
+    "extraIds": [
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "Scroll of Imbue Greater Flame beside the oil": {
+   "dps": {
+    "seed1": 853.61,
+    "seed2": 853.69
+   },
+   "gain": {
+    "seed1": 0.0,
+    "seed2": 0.0
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     13454
+    ],
+    "extraIds": [
+     8423
+    ],
+    "mhImbueId": 20750,
+    "mhWeaponImbueId": 277500
+   }
+  },
+  "Scroll of Imbue Greater Frost beside the oil": {
+   "dps": {
+    "seed1": 866.83,
+    "seed2": 866.92
+   },
+   "gain": {
+    "seed1": 0.01549,
+    "seed2": 0.0155
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     13454
+    ],
+    "extraIds": [
+     8423
+    ],
+    "mhImbueId": 20750,
+    "mhWeaponImbueId": 277501
+   }
+  },
+  "Scroll of Imbue Precision beside the oil": {
+   "dps": {
+    "seed1": 860.07,
+    "seed2": 860.15
+   },
+   "gain": {
+    "seed1": 0.00757,
+    "seed2": 0.00757
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     13454
+    ],
+    "extraIds": [
+     8423
+    ],
+    "mhImbueId": 20750,
+    "mhWeaponImbueId": 277502
+   }
+  },
+  "Kreeg's Stout Beatdown added": {
+   "dps": {
+    "seed1": 852.77,
+    "seed2": 853.47
+   },
+   "gain": {
+    "seed1": -0.00098,
+    "seed2": -0.00026
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452,
+     13454
+    ],
+    "extraIds": [
+     8423,
+     18284
+    ],
+    "mhImbueId": 20750
+   }
+  }
+ }
+}

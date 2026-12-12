@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-12",
+ "started": "2026-12-12 00:12",
+ "ended": "2026-12-12 00:12",
+ "class": "hunter",
+ "spec": "Hybrid Beast Mastery/Marksmanship",
+ "entry": "bm-raid",
+ "build": "beast-marks-ml-raid",
+ "talents": "532000150510122-0053050200502-2",
+ "pin": "9774cb9639",
+ "fights": 12000,
+ "seeds": [
+  1,
+  2
+ ],
+ "racials": "off",
+ "setting": "page setting (full raid), True Pre-BiS main set as pushed",
+ "set": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-prebis.gear.json",
+ "entry_from": "origin/main specs.json",
+ "rotation_same_as_origin": true,
+ "target": "Beast",
+ "consumables": {
+  "foodId": 250069,
+  "potId": 250943,
+  "elixirIds": [
+   13452
+  ],
+  "extraIds": [
+   12460,
+   8412
+  ]
+ },
+ "base": {
+  "seed1": 905.03,
+  "seed2": 905.6
+ },
+ "rows": {
+  "-elixirIds:13452": {
+   "dps": {
+    "seed1": 872.09,
+    "seed2": 872.12
+   },
+   "gain": {
+    "seed1": 0.03777,
+    "seed2": 0.03839
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 250069,
+    "potId": 250943,
+    "extraIds": [
+     12460,
+     8412
+    ]
+   }
+  },
+  "-extraIds:12460": {
+   "dps": {
+    "seed1": 896.91,
+    "seed2": 897.47
+   },
+   "gain": {
+    "seed1": 0.00905,
+    "seed2": 0.00906
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 250069,
+    "potId": 250943,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     8412
+    ]
+   }
+  },
+  "-extraIds:8412": {
+   "dps": {
+    "seed1": 889.25,
+    "seed2": 889.63
+   },
+   "gain": {
+    "seed1": 0.01775,
+    "seed2": 0.01795
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 250069,
+    "potId": 250943,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12460
+    ]
+   }
+  },
+  "-foodId": {
+   "dps": {
+    "seed1": 892.61,
+    "seed2": 893.08
+   },
+   "gain": {
+    "seed1": 0.01391,
+    "seed2": 0.01402
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "potId": 250943,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12460,
+     8412
+    ]
+   }
+  },
+  "-potId": {
+   "dps": {
+    "seed1": 899.74,
+    "seed2": 900.28
+   },
+   "gain": {
+    "seed1": 0.00588,
+    "seed2": 0.00591
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 250069,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12460,
+     8412
+    ]
+   }
+  }
+ }
+}

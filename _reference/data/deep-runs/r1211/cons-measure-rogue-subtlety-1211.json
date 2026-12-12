@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-12",
+ "started": "2026-12-12 00:16",
+ "ended": "2026-12-12 00:18",
+ "class": "rogue",
+ "spec": "Subtlety",
+ "entry": "subtlety-raid",
+ "build": "subtlety-ml-raid",
+ "talents": "00530301-320003-325230031301001151",
+ "pin": "9774cb9639",
+ "fights": 12000,
+ "seeds": [
+  1,
+  2
+ ],
+ "racials": "off",
+ "setting": "page setting (full raid), True Pre-BiS main set as pushed",
+ "set": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/rogue-subtlety-prebis.gear.json",
+ "entry_from": "origin/main specs.json",
+ "rotation_same_as_origin": true,
+ "target": "Beast",
+ "consumables": {
+  "foodId": 13932,
+  "potId": 250943,
+  "conjuredId": 7676,
+  "elixirIds": [
+   13452
+  ],
+  "extraIds": [
+   12217,
+   12451,
+   12460,
+   8412
+  ],
+  "mhWeaponImbueId": 8928,
+  "mhImbueId": 12404,
+  "ohWeaponImbueId": 8985,
+  "ohImbueId": 12404
+ },
+ "base": {
+  "seed1": 1127.38,
+  "seed2": 1127.76
+ },
+ "rows": {
+  "-conjuredId": {
+   "dps": {
+    "seed1": 1107.85,
+    "seed2": 1107.82
+   },
+   "gain": {
+    "seed1": 0.01763,
+    "seed2": 0.018
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 13932,
+    "potId": 250943,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8412
+    ],
+    "mhWeaponImbueId": 8928,
+    "mhImbueId": 12404,
+    "ohWeaponImbueId": 8985,
+    "ohImbueId": 12404
+   }
+  },
+  "-elixirIds:13452": {
+   "dps": {
+    "seed1": 1092.44,
+    "seed2": 1092.75
+   },
+   "gain": {
+    "seed1": 0.03198,
+    "seed2": 0.03204
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 13932,
+    "potId": 250943,
+    "conjuredId": 7676,
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8412
+    ],
+    "mhWeaponImbueId": 8928,
+    "mhImbueId": 12404,
+    "ohWeaponImbueId": 8985,
+    "ohImbueId": 12404
+   }
+  },
+  "-extraIds:12217": {
+   "dps": {
+    "seed1": 1123.93,
+    "seed2": 1123.77
+   },
+   "gain": {
+    "seed1": 0.00307,
+    "seed2": 0.00355
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 13932,
+    "potId": 250943,
+    "conjuredId": 7676,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12451,
+     12460,
+     8412
+    ],
+    "mhWeaponImbueId": 8928,
+    "mhImbueId": 12404,
+    "ohWeaponImbueId": 8985,
+    "ohImbueId": 12404
+   }
+  },
+  "-extraIds:12451": {
+   "dps": {
+    "seed1": 1114.47,
+    "seed2": 1114.84
+   },
+   "gain": {
+    "seed1": 0.01158,
+    "seed2": 0.01159
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 13932,
+    "potId": 250943,
+    "conjuredId": 7676,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12460,
+     8412
+    ],
+    "mhWeaponImbueId": 8928,
+    "mhImbueId": 12404,
+    "ohWeaponImbueId": 8985,
+    "ohImbueId": 12404
+   }
+  },
+  "-extraIds:12460": {
+   "dps": {
+    "seed1": 1111.73,
+    "seed2": 1112.1
+   },
+   "gain": {
+    "seed1": 0.01408,
+    "seed2": 0.01408
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 13932,
+    "potId": 250943,
+    "conjuredId": 7676,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     8412
+    ],
+    "mhWeaponImbueId": 8928,
+    "mhImbueId": 12404,
+    "ohWeaponImbueId": 8985,
+    "ohImbueId": 12404
+   }
+  },
+  "-extraIds:8412": {
+   "dps": {
+    "seed1": 1109.0,
+    "seed2": 1109.33
+   },
+   "gain": {
+    "seed1": 0.01657,
+    "seed2": 0.01661
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 13932,
+    "potId": 250943,
+    "conjuredId": 7676,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460
+    ],
+    "mhWeaponImbueId": 8928,
+    "mhImbueId": 12404,
+    "ohWeaponImbueId": 8985,
+    "ohImbueId": 12404
+   }
+  },
+  "-foodId": {
+   "dps": {
+    "seed1": 1111.73,
+    "seed2": 1112.1
+   },
+   "gain": {
+    "seed1": 0.01408,
+    "seed2": 0.01408
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "potId": 250943,
+    "conjuredId": 7676,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8412
+    ],
+    "mhWeaponImbueId": 8928,
+    "mhImbueId": 12404,
+    "ohWeaponImbueId": 8985,
+    "ohImbueId": 12404
+   }
+  },
+  "-mhImbueId": {
+   "dps": {
+    "seed1": 1112.61,
+    "seed2": 1112.97
+   },
+   "gain": {
+    "seed1": 0.01328,
+    "seed2": 0.01329
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 13932,
+    "potId": 250943,
+    "conjuredId": 7676,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8412
+    ],
+    "mhWeaponImbueId": 8928,
+    "ohWeaponImbueId": 8985,
+    "ohImbueId": 12404
+   }
+  },
+  "-mhWeaponImbueId": {
+   "dps": {
+    "seed1": 1093.76,
+    "seed2": 1094.08
+   },
+   "gain": {
+    "seed1": 0.03074,
+    "seed2": 0.03078
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 13932,
+    "potId": 250943,
+    "conjuredId": 7676,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8412
+    ],
+    "mhImbueId": 12404,
+    "ohWeaponImbueId": 8985,
+    "ohImbueId": 12404
+   }
+  },
+  "-ohImbueId": {
+   "dps": {
+    "seed1": 1122.95,
+    "seed2": 1123.34
+   },
+   "gain": {
+    "seed1": 0.00394,
+    "seed2": 0.00393
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 13932,
+    "potId": 250943,
+    "conjuredId": 7676,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8412
+    ],
+    "mhWeaponImbueId": 8928,
+    "mhImbueId": 12404,
+    "ohWeaponImbueId": 8985
+   }
+  },
+  "-ohWeaponImbueId": {
+   "dps": {
+    "seed1": 1058.27,
+    "seed2": 1058.55
+   },
+   "gain": {
+    "seed1": 0.0653,
+    "seed2": 0.06538
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 13932,
+    "potId": 250943,
+    "conjuredId": 7676,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8412
+    ],
+    "mhWeaponImbueId": 8928,
+    "mhImbueId": 12404,
+    "ohImbueId": 12404
+   }
+  },
+  "-potId": {
+   "dps": {
+    "seed1": 1116.56,
+    "seed2": 1117.14
+   },
+   "gain": {
+    "seed1": 0.00969,
+    "seed2": 0.00951
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 13932,
+    "conjuredId": 7676,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12217,
+     12451,
+     12460,
+     8412
+    ],
+    "mhWeaponImbueId": 8928,
+    "mhImbueId": 12404,
+    "ohWeaponImbueId": 8985,
+    "ohImbueId": 12404
+   }
+  }
+ }
+}

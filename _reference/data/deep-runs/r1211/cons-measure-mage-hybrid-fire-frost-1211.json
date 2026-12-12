@@ -1,0 +1,485 @@
+{
+ "date": "2026-12-11",
+ "started": "2026-12-11 23:51",
+ "ended": "2026-12-11 23:53",
+ "class": "mage",
+ "spec": "Hybrid Fire/Frost",
+ "entry": "frostfire-raid",
+ "build": "frostfire-ffb-raid",
+ "talents": "-5550000123011303-2035010311013002",
+ "pin": "9774cb9639",
+ "fights": 12000,
+ "seeds": [
+  1,
+  2
+ ],
+ "racials": "off",
+ "setting": "page setting (full raid), True Pre-BiS main set as pushed",
+ "set": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-prebis.gear.json",
+ "entry_from": "origin/main specs.json",
+ "rotation_same_as_origin": true,
+ "target": "Beast",
+ "consumables": {
+  "flaskId": 13512,
+  "foodId": 13933,
+  "potId": 13444,
+  "conjuredId": 12662,
+  "elixirIds": [
+   6373,
+   13454,
+   13452
+  ],
+  "extraIds": [
+   18284,
+   8423
+  ],
+  "mhImbueId": 20750
+ },
+ "base": {
+  "seed1": 870.74,
+  "seed2": 871.01
+ },
+ "rows": {
+  "-conjuredId": {
+   "dps": {
+    "seed1": 865.73,
+    "seed2": 865.77
+   },
+   "gain": {
+    "seed1": 0.00579,
+    "seed2": 0.00605
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "elixirIds": [
+     6373,
+     13454,
+     13452
+    ],
+    "extraIds": [
+     18284,
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "-elixirIds:6373": {
+   "dps": {
+    "seed1": 863.58,
+    "seed2": 863.85
+   },
+   "gain": {
+    "seed1": 0.00829,
+    "seed2": 0.00829
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13454,
+     13452
+    ],
+    "extraIds": [
+     18284,
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "-elixirIds:13454": {
+   "dps": {
+    "seed1": 845.69,
+    "seed2": 845.96
+   },
+   "gain": {
+    "seed1": 0.02962,
+    "seed2": 0.02961
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     6373,
+     13452
+    ],
+    "extraIds": [
+     18284,
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "-elixirIds:13452": {
+   "dps": {
+    "seed1": 854.05,
+    "seed2": 854.51
+   },
+   "gain": {
+    "seed1": 0.01954,
+    "seed2": 0.01931
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     6373,
+     13454
+    ],
+    "extraIds": [
+     18284,
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "-extraIds:18284": {
+   "dps": {
+    "seed1": 860.62,
+    "seed2": 861.17
+   },
+   "gain": {
+    "seed1": 0.01176,
+    "seed2": 0.01143
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     6373,
+     13454,
+     13452
+    ],
+    "extraIds": [
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "-extraIds:8423": {
+   "dps": {
+    "seed1": 858.54,
+    "seed2": 858.8
+   },
+   "gain": {
+    "seed1": 0.01421,
+    "seed2": 0.01422
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     6373,
+     13454,
+     13452
+    ],
+    "extraIds": [
+     18284
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "-flaskId": {
+   "dps": {
+    "seed1": 763.4,
+    "seed2": 763.66
+   },
+   "gain": {
+    "seed1": 0.14061,
+    "seed2": 0.14057
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     6373,
+     13454,
+     13452
+    ],
+    "extraIds": [
+     18284,
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "-foodId": {
+   "dps": {
+    "seed1": 850.7,
+    "seed2": 850.97
+   },
+   "gain": {
+    "seed1": 0.02356,
+    "seed2": 0.02355
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     6373,
+     13454,
+     13452
+    ],
+    "extraIds": [
+     18284,
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "-mhImbueId": {
+   "dps": {
+    "seed1": 853.57,
+    "seed2": 853.83
+   },
+   "gain": {
+    "seed1": 0.02012,
+    "seed2": 0.02012
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     6373,
+     13454,
+     13452
+    ],
+    "extraIds": [
+     18284,
+     8423
+    ]
+   }
+  },
+  "-potId": {
+   "dps": {
+    "seed1": 775.8,
+    "seed2": 776.9
+   },
+   "gain": {
+    "seed1": 0.12238,
+    "seed2": 0.12114
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "conjuredId": 12662,
+    "elixirIds": [
+     6373,
+     13454,
+     13452
+    ],
+    "extraIds": [
+     18284,
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "Dark Rune for the Demonic Rune": {
+   "dps": {
+    "seed1": 870.74,
+    "seed2": 871.01
+   },
+   "gain": {
+    "seed1": 0.0,
+    "seed2": 0.0
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 20520,
+    "elixirIds": [
+     6373,
+     13454,
+     13452
+    ],
+    "extraIds": [
+     18284,
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "Mana Ruby for the Demonic Rune": {
+   "dps": {
+    "seed1": 869.64,
+    "seed2": 869.62
+   },
+   "gain": {
+    "seed1": -0.00126,
+    "seed2": -0.0016
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 8008,
+    "elixirIds": [
+     6373,
+     13454,
+     13452
+    ],
+    "extraIds": [
+     18284,
+     8423
+    ],
+    "mhImbueId": 20750
+   }
+  },
+  "staff + Scroll of Imbue Greater Flame + the oil": {
+   "dps": {
+    "seed1": 880.46,
+    "seed2": 880.59
+   },
+   "gain": {
+    "seed1": 0.01116,
+    "seed2": 0.011
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     6373,
+     13454,
+     13452
+    ],
+    "extraIds": [
+     18284,
+     8423
+    ],
+    "mhImbueId": 20750,
+    "mhWeaponImbueId": 277500
+   },
+   "items_changed": [
+    14,
+    15
+   ]
+  },
+  "staff + Scroll of Imbue Greater Frost + the oil": {
+   "dps": {
+    "seed1": 866.64,
+    "seed2": 866.77
+   },
+   "gain": {
+    "seed1": -0.00471,
+    "seed2": -0.00487
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     6373,
+     13454,
+     13452
+    ],
+    "extraIds": [
+     18284,
+     8423
+    ],
+    "mhImbueId": 20750,
+    "mhWeaponImbueId": 277501
+   },
+   "items_changed": [
+    14,
+    15
+   ]
+  },
+  "staff + Scroll of Imbue Precision + the oil": {
+   "dps": {
+    "seed1": 876.5,
+    "seed2": 876.63
+   },
+   "gain": {
+    "seed1": 0.00662,
+    "seed2": 0.00645
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     6373,
+     13454,
+     13452
+    ],
+    "extraIds": [
+     18284,
+     8423
+    ],
+    "mhImbueId": 20750,
+    "mhWeaponImbueId": 277502
+   },
+   "items_changed": [
+    14,
+    15
+   ]
+  },
+  "staff + the oil, no scroll": {
+   "dps": {
+    "seed1": 866.64,
+    "seed2": 866.77
+   },
+   "gain": {
+    "seed1": -0.00471,
+    "seed2": -0.00487
+   },
+   "kind": "candidate",
+   "consumables": {
+    "flaskId": 13512,
+    "foodId": 13933,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     6373,
+     13454,
+     13452
+    ],
+    "extraIds": [
+     18284,
+     8423
+    ],
+    "mhImbueId": 20750
+   },
+   "items_changed": [
+    14,
+    15
+   ]
+  }
+ }
+}

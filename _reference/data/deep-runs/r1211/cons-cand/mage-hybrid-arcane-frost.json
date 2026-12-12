@@ -1,0 +1,47 @@
+[
+ {
+  "label": "Dark Rune for the Demonic Rune",
+  "set": {
+   "conjuredId": 20520
+  }
+ },
+ {
+  "label": "Mana Ruby for the Demonic Rune",
+  "set": {
+   "conjuredId": 8008
+  }
+ },
+ {
+  "label": "staff + Scroll of Imbue Greater Flame + the oil",
+  "items_from": "ui/specs/mage/dps/gear_sets/preraidFire.gear.json:14,15",
+  "set": {
+   "mhWeaponImbueId": 277500
+  }
+ },
+ {
+  "label": "staff + Scroll of Imbue Greater Frost + the oil",
+  "items_from": "ui/specs/mage/dps/gear_sets/preraidFire.gear.json:14,15",
+  "set": {
+   "mhWeaponImbueId": 277501
+  }
+ },
+ {
+  "label": "staff + Scroll of Imbue Precision + the oil",
+  "items_from": "ui/specs/mage/dps/gear_sets/preraidFire.gear.json:14,15",
+  "set": {
+   "mhWeaponImbueId": 277502
+  }
+ },
+ {
+  "label": "staff + the oil, no scroll",
+  "items_from": "ui/specs/mage/dps/gear_sets/preraidFire.gear.json:14,15"
+ },
+ {
+  "label": "Kreeg's Stout Beatdown added",
+  "add": {
+   "extraIds": [
+    18284
+   ]
+  }
+ }
+]

@@ -1,0 +1,193 @@
+{
+ "date": "2026-12-12",
+ "started": "2026-12-12 00:09",
+ "ended": "2026-12-12 00:10",
+ "class": "hunter",
+ "spec": "Marksmanship",
+ "entry": "mm-raid",
+ "build": "marksmanship-ml-raid",
+ "talents": "502-0053252501523051-5",
+ "pin": "9774cb9639",
+ "fights": 12000,
+ "seeds": [
+  1,
+  2
+ ],
+ "racials": "off",
+ "setting": "page setting (full raid), True Pre-BiS main set as pushed",
+ "set": "origin/main:_reference/data/raidsim/gear_sets/forever/tiers/hunter-marksmanship-prebis.gear.json",
+ "entry_from": "origin/main specs.json",
+ "rotation_same_as_origin": true,
+ "target": "Beast",
+ "consumables": {
+  "foodId": 250069,
+  "potId": 13444,
+  "conjuredId": 12662,
+  "elixirIds": [
+   13452
+  ],
+  "extraIds": [
+   12460,
+   8412
+  ]
+ },
+ "base": {
+  "seed1": 937.72,
+  "seed2": 937.86
+ },
+ "rows": {
+  "-conjuredId": {
+   "dps": {
+    "seed1": 929.4,
+    "seed2": 929.33
+   },
+   "gain": {
+    "seed1": 0.00895,
+    "seed2": 0.00918
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 250069,
+    "potId": 13444,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12460,
+     8412
+    ]
+   }
+  },
+  "-elixirIds:13452": {
+   "dps": {
+    "seed1": 902.59,
+    "seed2": 902.59
+   },
+   "gain": {
+    "seed1": 0.03892,
+    "seed2": 0.03908
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 250069,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "extraIds": [
+     12460,
+     8412
+    ]
+   }
+  },
+  "-extraIds:12460": {
+   "dps": {
+    "seed1": 928.71,
+    "seed2": 928.86
+   },
+   "gain": {
+    "seed1": 0.0097,
+    "seed2": 0.00969
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 250069,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     8412
+    ]
+   }
+  },
+  "-extraIds:8412": {
+   "dps": {
+    "seed1": 920.41,
+    "seed2": 920.5
+   },
+   "gain": {
+    "seed1": 0.01881,
+    "seed2": 0.01886
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 250069,
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12460
+    ]
+   }
+  },
+  "-foodId": {
+   "dps": {
+    "seed1": 924.08,
+    "seed2": 924.21
+   },
+   "gain": {
+    "seed1": 0.01476,
+    "seed2": 0.01477
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "potId": 13444,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12460,
+     8412
+    ]
+   }
+  },
+  "-potId": {
+   "dps": {
+    "seed1": 922.97,
+    "seed2": 923.16
+   },
+   "gain": {
+    "seed1": 0.01598,
+    "seed2": 0.01592
+   },
+   "kind": "remove-one",
+   "consumables": {
+    "foodId": 250069,
+    "conjuredId": 12662,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12460,
+     8412
+    ]
+   }
+  },
+  "Dark Rune for the Demonic Rune": {
+   "dps": {
+    "seed1": 937.72,
+    "seed2": 937.86
+   },
+   "gain": {
+    "seed1": 0.0,
+    "seed2": 0.0
+   },
+   "kind": "candidate",
+   "consumables": {
+    "foodId": 250069,
+    "potId": 13444,
+    "conjuredId": 20520,
+    "elixirIds": [
+     13452
+    ],
+    "extraIds": [
+     12460,
+     8412
+    ]
+   }
+  }
+ }
+}

@@ -2607,7 +2607,12 @@ def class_pages(cls):
                 o += [LG.link_line(cls, spec), ""]
             o += mode_section(cls, spec, mode, g[spec][mode], nums, src)
             o += ["---", foot(raid_sims(nums[0], {b["id"] for b in g[spec][mode]}) if mode == "raid" else None, cls=cls, mode=mode), ""]
-            src.write_text("\n".join(o) + "\n", encoding="utf-8")
+            text = "\n".join(o) + "\n"
+            if mode == "raid":   # (2026-12-11) the consumables section: raidsim/consumables_section.py
+                sys.path.insert(0, str(HERE / "raidsim"))
+                import consumables_section as CS
+                text = CS.apply(text, src.relative_to(ROOT).as_posix())
+            src.write_text(text, encoding="utf-8")
         idx = [f"# {cls.capitalize()} — {SM.MODE_TITLE[mode]}", "", f"[{cls.capitalize()}](../README.md) > {SM.MODE_TITLE[mode]}", ""]
         if mode == "raid" and raid_pending(cls):
             idx += ["> **Raid searches still running** for " + ", ".join(f"[{SM.spec_name(cls, sp)}]({SM.spec_slug(cls, sp)}.md)"
