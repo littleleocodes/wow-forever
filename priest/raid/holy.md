@@ -6,6 +6,9 @@
 
 ## How to heal
 
+<details open>
+<summary>The healing priorities, why they work, and when to change them</summary>
+
 The healer lab's Holy priest heals the tank with **Penance** every time it is ready and with **Greater Heal** downranked to the damage he has taken, heals the rest of the group only once they drop below 60% health (**Prayer of Healing** when two or more are that low), and keeps **Power Word: Shield** and **Flash Heal** for emergencies. Mana is the limit: even so, the lab's Holy priest spends part of its five-minute fight out of mana. The heal-choice policy was re-tuned on 2026-11-03 and did not move.
 
 **Why it works**
@@ -30,14 +33,24 @@ The healer lab's Holy priest heals the tank with **Penance** every time it is re
 - **Litany of Light** gives back 10% of a heal's base cost when it differs from your previous heal, so when two heals fit equally well, alternate them.
 - **Holy Nova** heals everyone around you; the lab never casts it, so use it only when your group stands together and is hurt.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
 | Discipline | 22 | Twin Disciplines 5, Mental Strength 5, Improved Power Word: Shield 3, Inner Focus 1, Meditation 3, Soul Warding 1, Penance 1, Silent Resolve 3 |
 | Holy | 29 | Holy Specialization 5, Improved Renew 3, Twilight Focus 3, Divine Fury 1, Holy Nova 1, Inspiration 3, Holy Binding 1, Improved Healing 3, Litany of Light 2, Spiritual Guidance 4, Spiritual Healing 3 |
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>Healing capacity and the three gear lists</summary>
 
 Healing capacity 0.69 (the raid damage it heals through in this project's healer lab), 391 healing per second. Healers are not in the community simulator.
 
@@ -46,6 +59,9 @@ Healing capacity 0.69 (the raid damage it heals through in this project's healer
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.1.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -92,9 +108,14 @@ Healing capacity 0.69 (the raid damage it heals through in this project's healer
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 60.8.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -139,9 +160,14 @@ Healing capacity 0.69 (the raid damage it heals through in this project's healer
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 60.9. It differs from True Pre-BiS in Neck (Wavefront Necklace, a summoned Abyssal lord's drop).
+
+<details>
+<summary>The True BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -186,14 +212,22 @@ Healing capacity 0.69 (the raid damage it heals through in this project's healer
 
 </details>
 
+</details>
+
 > [!NOTE]
 > 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which. Healer sets are chosen by the stat weights of this project's healer lab (healers are in no community simulator), with the lists' pools and rules and each list taking the list below's set when that is better; not yet for healers: set bonuses and item effects (the lab does not value them), no-PvP and faction sets, a check against published lists (the next pass).
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The items our healer lab can value, most healing power first.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.
 > The values come from our healer lab's stat values for this build in its True Pre-BiS set (2026-12-01).
 
 For a healer, "Gain (model)" is the item's stats valued in healing power by our healer lab's stat values for this build in its True Pre-BiS set (2026-12-01). A proc, a crit bonus, maximum mana and a potion's mana are "not measured" until the lab plays the item itself. Once the lab measures each item's remove-one capacity, the rows split into Core, Worth it and Marginal, as on the damage pages.
@@ -202,14 +236,14 @@ For a healer, "Gain (model)" is the item's stats valued in healing power by our 
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | about 134 healing power | 6 |
-| Lesser Mana Oil (main hand) | +20 healing, +10 mana every 5 sec, 30 min | about 87 healing power | 6 |
-| Elixir of Sages | +2% crit, +25 Spirit, 30 min | about 67 healing power | 6 |
-| Cerebral Cortex Compound | +25 Intellect, 1 hour | about 45 healing power | 3 |
-| Sage's Tea | +44 healing (Well Fed), 15 min | about 44 healing power | 12 |
-| Greater Cleric's Elixir | +40 healing, 30 min | about 40 healing power | 6 |
+| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | about 134 healing power | 18 |
+| Lesser Mana Oil (main hand) | +20 healing, +10 mana every 5 sec, 30 min | about 87 healing power | 8 |
+| Elixir of Sages | +2% crit, +25 Spirit, 30 min | about 67 healing power | 18 |
+| Cerebral Cortex Compound | +25 Intellect, 1 hour | about 45 healing power | 14 |
+| Sage's Tea | +44 healing (Well Fed), 15 min | about 44 healing power | 26 |
+| Greater Cleric's Elixir | +40 healing, 30 min | about 40 healing power | 18 |
 | Flask of Distilled Wisdom | +2,000 maximum mana, 2 hours | not measured (maximum mana is no stat in the lab) | 2 |
-| Major Mana Potion | restores mana, once a pull | not measured (the lab drinks it in every run) | 8 |
+| Major Mana Potion | restores mana, once a pull | not measured (the lab drinks it in every run) | 20 |
 
 The stats' values are measured with the whole set on, so the gains do not add up.
 
@@ -229,14 +263,14 @@ The stats' values are measured with the whole set on, so the gains do not add up
 
 ### Shopping list for one raid night
 
-- [ ] 6 × Greater Mageblood Elixir
-- [ ] 6 × Lesser Mana Oil
-- [ ] 6 × Elixir of Sages
-- [ ] 3 × Cerebral Cortex Compound (turn-in)
-- [ ] 12 × Sage's Tea
-- [ ] 6 × Greater Cleric's Elixir
+- [ ] 18 × Greater Mageblood Elixir
+- [ ] 8 × Lesser Mana Oil
+- [ ] 18 × Elixir of Sages
+- [ ] 14 × Cerebral Cortex Compound (turn-in)
+- [ ] 26 × Sage's Tea
+- [ ] 18 × Greater Cleric's Elixir
 - [ ] 2 × Flask of Distilled Wisdom
-- [ ] 8 × Major Mana Potion
+- [ ] 20 × Major Mana Potion
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -248,7 +282,7 @@ The stats' values are measured with the whole set on, so the gains do not add up
 | Free Action Potion | against stuns and roots |
 | Heavy Runecloth Bandage | between pulls |
 | Major Mender's Potion | +88 healing for 30 sec when the raid takes heavy damage. It shares the potion cooldown. |
-| Sacred Candle | Prayer of Fortitude, Prayer of Spirit and Prayer of Shadow Protection. In Forever each one buffs the whole raid for 1 hour, so a night takes about 3 candles a prayer. |
+| Sacred Candle | Prayer of Fortitude, Prayer of Spirit and Prayer of Shadow Protection. In Forever each one buffs the whole raid for 1 hour, and a death removes it, so a night of wipes takes about 14 candles a prayer (one an hour, and one after each wipe). |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
 
@@ -265,13 +299,22 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 2 Greater Mageblood Elixir, 2 Elixir of Sages, 2 Greater Cleric's Elixir, 4 Sage's Tea, 1 Cerebral Cortex Compound, 2 Lesser Mana Oil (main hand).
   - Per boss pull: 1 Major Mana Potion.
+  - Per death, to put back: 1 each of Greater Mageblood Elixir, Elixir of Sages, Greater Cleric's Elixir, Sage's Tea, Cerebral Cortex Compound.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+
+</details>
 
 </details>
 
 ## Other builds of this spec
 
+<details>
+<summary>The other builds of this spec, with their talent links</summary>
+
 - [Holy (optimized)](../research/raid/builds/opt-holy-heal-raid-heal.md) (21/30/0) — [open the talent tree](https://talentsforever.com/priest/60/005305031030001-3351010303012053--12)
 - [Holy — Raid healing](../research/raid/builds/holy-ml-heal.md) (21/30/0) — [open the talent tree](https://talentsforever.com/priest/60/113113031330001-0350510303002053--12)
+
+</details>
 
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346). Simulations, not in-game measurements. Do not hand-edit.*

@@ -10,6 +10,9 @@
 
 ## How to play
 
+<details open>
+<summary>The rotation, step by step</summary>
+
 **Before the pull:** **Ice Barrier**, **Frostbolt**.
 
 **Then press the first one that is ready**, top to bottom:
@@ -24,7 +27,12 @@
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
+</details>
+
 ## Why this rotation
+
+<details>
+<summary>Why it works, its caveats, and when to change it</summary>
 
 Frost in a raid builds **Winter's Chill** on the boss with **Frostbolt** and spends it with **Cone of Cold**: every Frostbolt adds a stack, and at five stacks Cone of Cold deals twice its damage plus 35% of your spell damage, a quarter of the build's damage from one cast about every 15 seconds. **Ice Lance** takes the second charge of each **Fingers of Frost** proc, **Ice Barrier** keeps Frigid Power up, and **Cold Snap** buys one more Cone of Cold a fight. Cone of Cold is a cone in front of you: stand within 10 yards of the boss and face it (behind it, with the melee). 854 DPS in a full raid. This build is this project's machine-learning search's 17/2/32 under the official simulator's Frost list; the simulator's own Frost build (Frost Med, 18/0/33, under Other builds) is 0.8% behind it on both seeds (854 / 854 against 847 / 847 in this page's True Pre-BiS set).
 
@@ -49,7 +57,12 @@ Frost in a raid builds **Winter's Chill** on the boss with **Frostbolt** and spe
 - If you cannot stand within 10 yards of the boss: **Frostbolt** in place of **Cone of Cold**.
 - When raid damage breaks the shield, recast **Ice Barrier** as soon as its 30-second cooldown allows: the extra 5% lasts only while the shield holds.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
@@ -59,7 +72,12 @@ Frost in a raid builds **Winter's Chill** on the boss with **Frostbolt** and spe
 
 A talent marked as a tier point measures nothing in the simulator's raid fight; the build holds it for the tier it opens (or the talent it is needed for).
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>DPS, how the build was checked, and the three gear lists</summary>
 
 **How this pick was checked:** a full search on 2026-11-20 (under that date's simulator and rotation), then a point moved by hand on 2026-12-04 (the build's notes say why); no talent search or short check yet in the current setup (since 2026-12-10): one follows in the optimality pass.
 
@@ -80,6 +98,9 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.5.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -184,9 +205,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 62.1.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -236,9 +262,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 61.9. Here it differs from True Pre-BiS outside the raid slots, in Waist (Sorcerer's Belt): the True BiS make chose it with its raid items in the set.
+
+<details>
+<summary>The True BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -288,6 +319,8 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 <details>
 <summary>Open each list in the simulator</summary>
 
@@ -309,11 +342,17 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 > - Spell Piercing: this build's Arcane Subtlety already gives 15, past the bonus's floor of about 5 without any gear.
 > - 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which.
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The five core items give most of the gain; the flask alone is worth about 13%.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one mana gem each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one mana gem each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.
 > The gains were measured on 2026-12-11 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -321,10 +360,10 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Flask of Supreme Power | +150 spell damage, 2 hours | +13.1% | 2 |
-| Greater Arcane Elixir | +35 spell damage, 1 hour | +2.8% | 3 |
-| Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.2% | 12 |
-| Wizard Oil (main hand) | +24 spell damage, 30 min | +1.9% | 6 |
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.5% | 6 |
+| Greater Arcane Elixir | +35 spell damage, 1 hour | +2.8% | 14 |
+| Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.2% | 26 |
+| Wizard Oil (main hand) | +24 spell damage, 30 min | +1.9% | 8 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.5% | 18 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -345,7 +384,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Cerebral Cortex Compound | +25 Intellect, 1 hour | +0.4% | 3 |
+| Cerebral Cortex Compound | +25 Intellect, 1 hour | +0.4% | 14 |
 | Mana Ruby (your own gem) | restores mana, once a pull | in every run (the model always uses your gems) | conjured |
 
 <details>
@@ -361,7 +400,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Major Mana Potion | restores mana, once a pull | +0.1% | 8 |
+| Major Mana Potion | restores mana, once a pull | +0.1% | 20 |
 
 <details>
 <summary>Where they come from</summary>
@@ -373,16 +412,16 @@ Each gain is what you lose without the item, all the others on. The gains do not
 ### Shopping list for one raid night
 
 - [ ] 2 × Flask of Supreme Power
-- [ ] 3 × Greater Arcane Elixir
-- [ ] 12 × Lobster Stew
-- [ ] 6 × Wizard Oil
-- [ ] 6 × Elixir of the Mongoose
-- [ ] 3 × Cerebral Cortex Compound (turn-in)
+- [ ] 14 × Greater Arcane Elixir
+- [ ] 26 × Lobster Stew
+- [ ] 8 × Wizard Oil
+- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Cerebral Cortex Compound (turn-in)
 - [ ] Mana Ruby, conjured before the raid
 
 Optional (marginal or about 0 in the model):
 
-- [ ] 8 × Major Mana Potion
+- [ ] 20 × Major Mana Potion
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -420,12 +459,21 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 1 Greater Arcane Elixir, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil (main hand).
   - Per boss pull: 1 each of Major Mana Potion, Mana Ruby (your own gem).
+  - Per death, to put back: 1 each of Elixir of the Mongoose, Greater Arcane Elixir, Lobster Stew, Cerebral Cortex Compound.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+
+</details>
 
 </details>
 
 ## Other builds of this spec
 
+<details>
+<summary>The other builds of this spec, with their talent links</summary>
+
 - [Frost — Winter's Chill and Cone of Cold](../research/raid/builds/frost-med-raid.md) (18/0/33, 847 DPS in a full raid) — [open the talent tree](https://talentsforever.com/mage/60/2032250100003--053500001121331251-12)
+
+</details>
 
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 14ebe87 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*

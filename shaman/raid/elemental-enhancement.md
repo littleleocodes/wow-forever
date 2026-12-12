@@ -10,6 +10,9 @@
 
 ## How to play
 
+<details open>
+<summary>The rotation, step by step</summary>
+
 **Before the pull, then keep up all fight:** **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem**, **Magma Totem**.
 
 **Then press the first one that is ready**, top to bottom:
@@ -24,7 +27,12 @@ Between these, your white swings do the rest.
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
+</details>
+
 ## Why this rotation
+
+<details>
+<summary>Why it works, its caveats, and when to change it</summary>
 
 This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **Maelstrom Weapon** with Elemental's **Elemental Devastation**, **Call of Flame** and **Trial by Fire**. It plays the Enhancement raid list: **Flame Shock**, **Stormstrike**, an instant **Lightning Bolt** at 5 **Maelstrom Weapon** stacks, **Earth Shock** and **Fire Nova** between your swings, which with **Windfury Weapon** do the most damage; **Windfury Totem**, **Strength of Earth Totem**, **Mana Spring Totem** and **Magma Totem** down. 998 DPS in a full raid.
 
@@ -52,7 +60,12 @@ This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **M
 - In the last 10 seconds, skip **Flame Shock** (its burn would not finish) and use **Earth Shock**.
 - In a party of warriors and rogues, your **Windfury Totem** serves them too: keep it down rather than another Air totem.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
@@ -60,7 +73,12 @@ This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **M
 | Enhancement | 29 | Thundering Strikes 5, Ancestral Knowledge 3, Mental Dexterity 3, Elemental Weapons 3, Shamanistic Focus 1, Flurry 5, Stormstrike 1, Mental Quickness 2, Improved Stormstrike 2, Maelstrom Weapon 4 |
 | Restoration | 5 | Tidal Focus 5 |
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>DPS, how the build was checked, and the three gear lists</summary>
 
 **How this pick was checked:** a full search on 2026-11-17 (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-10): one follows in the optimality pass.
 
@@ -83,6 +101,9 @@ This hybrid is a melee shaman: Enhancement's **Stormstrike**, **Flurry** and **M
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.8.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -187,9 +208,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 62.1.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -290,9 +316,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 62.2.
+
+<details>
+<summary>The True BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -399,6 +430,8 @@ This set also differs from True Pre-BiS outside the raid slots, in Waist (Cord o
 
 </details>
 
+</details>
+
 <details>
 <summary>Open each list in the simulator</summary>
 
@@ -415,11 +448,17 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 >
 > - Spiritcaller Leggings: its stats changed in the simulator's data after this page's (no expertise now, 11 spell power and 11 healing instead; Strength 16 to 18, Agility 14 to 12, Intellect 15 to 14): re-chosen at the next update.
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The seven core items give most of the gain; the flask alone is worth about 6%.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one rune each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 45% of them.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -427,12 +466,12 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Flask of Supreme Power | +150 spell damage, 2 hours | +5.7% | 2 |
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.5% | 6 |
-| Shadow Oil (main hand) | a chance on hit to deal Shadow damage (a proc), 30 min | +2.1% | 6 |
-| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +1.7% | 18 |
-| Juju Power | +30 Strength, 30 min | +1.3% | 6 |
-| Greater Arcane Elixir | +35 spell damage, 1 hour | +1.3% | 3 |
-| R.O.I.D.S. | +25 Strength, 1 hour | +1.1% | 3 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.5% | 18 |
+| Shadow Oil (main hand) | a chance on hit to deal Shadow damage (a proc), 30 min | +2.1% | 8 |
+| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +1.7% | 34 |
+| Juju Power | +30 Strength, 30 min | +1.3% | 18 |
+| Greater Arcane Elixir | +35 spell damage, 1 hour | +1.3% | 14 |
+| R.O.I.D.S. | +25 Strength, 1 hour | +1.1% | 14 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -455,11 +494,11 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Major Mana Potion | restores mana, once a pull | +0.9% | 8 |
-| Bear Bruscitti | +20 Strength (Well Fed), 15 min | +0.9% | 12 |
-| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.8% | 18 |
-| Elixir of Nature Power | +40 nature damage, 30 min | +0.7% | 6 |
-| Demonic Rune | restores mana (costs some health), once a pull | +0.4% | 8 |
+| Major Mana Potion | restores mana, once a pull | +0.9% | 20 |
+| Bear Bruscitti | +20 Strength (Well Fed), 15 min | +0.9% | 26 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.8% | 34 |
+| Elixir of Nature Power | +40 nature damage, 30 min | +0.7% | 18 |
+| Demonic Rune | restores mana (costs some health), once a pull | +0.4% | 20 |
 
 <details>
 <summary>Where they come from</summary>
@@ -477,8 +516,8 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of Fire Power | +10 fire damage, 30 min | +0.1% | 6 |
-| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | about 0 | 6 |
+| Elixir of Fire Power | +10 fire damage, 30 min | +0.1% | 18 |
+| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | about 0 | 18 |
 
 <details>
 <summary>Where they come from</summary>
@@ -491,22 +530,22 @@ Each gain is what you lose without the item, all the others on. The gains do not
 ### Shopping list for one raid night
 
 - [ ] 2 × Flask of Supreme Power
-- [ ] 6 × Elixir of the Mongoose
-- [ ] 6 × Shadow Oil
-- [ ] 18 × Dragonbreath Chili
-- [ ] 6 × Juju Power (turn-in)
-- [ ] 3 × Greater Arcane Elixir
-- [ ] 3 × R.O.I.D.S. (turn-in)
-- [ ] 8 × Major Mana Potion
-- [ ] 12 × Bear Bruscitti
-- [ ] 18 × Juju Might (turn-in)
-- [ ] 6 × Elixir of Nature Power
-- [ ] 8 × Demonic Rune
+- [ ] 18 × Elixir of the Mongoose
+- [ ] 8 × Shadow Oil
+- [ ] 34 × Dragonbreath Chili
+- [ ] 18 × Juju Power (turn-in)
+- [ ] 14 × Greater Arcane Elixir
+- [ ] 14 × R.O.I.D.S. (turn-in)
+- [ ] 20 × Major Mana Potion
+- [ ] 26 × Bear Bruscitti
+- [ ] 34 × Juju Might (turn-in)
+- [ ] 18 × Elixir of Nature Power
+- [ ] 20 × Demonic Rune
 
 Optional (marginal or about 0 in the model):
 
-- [ ] 6 × Elixir of Fire Power
-- [ ] 6 × Greater Mageblood Elixir
+- [ ] 18 × Elixir of Fire Power
+- [ ] 18 × Greater Mageblood Elixir
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -540,6 +579,10 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Greater Mageblood Elixir, 2 Elixir of Fire Power, 1 Greater Arcane Elixir, 2 Elixir of Nature Power, 4 Bear Bruscitti, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 2 Shadow Oil (main hand).
   - Per boss pull: 1 each of Major Mana Potion, Demonic Rune.
+  - Per death, to put back: 1 each of Elixir of the Mongoose, Greater Mageblood Elixir, Elixir of Fire Power, Greater Arcane Elixir, Elixir of Nature Power, Bear Bruscitti, Dragonbreath Chili, Juju Power, Juju Might, R.O.I.D.S..
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+
+</details>
 
 </details>
 

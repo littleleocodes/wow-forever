@@ -16,6 +16,9 @@
 
 ## How to play
 
+<details open>
+<summary>The rotation, step by step</summary>
+
 **Setup, before the pull:** **Call Pet** (your cat) and send it at the boss as the fight starts; it attacks on its own, and the numbers on this page count it out all fight. Turn on **Trueshot Aura** too.
 
 **Before the pull:** **Track Beasts**, **Track Demons**, **Track Dragonkin**, **Track Elementals**, **Track Giants**, **Track Humanoids**, **Track Undead**, **Hunter's Mark**, **Aspect of the Hawk**, **Sniper Shot**.
@@ -38,7 +41,12 @@ Between these, **Auto Shot** keeps firing on its own.
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
+</details>
+
 ## Why this rotation
+
+<details>
+<summary>Why it works, its caveats, and when to change it</summary>
 
 Marksmanship raids with a cat out since 2026-12-08: keep **Hunter's Mark** and **Serpent Sting** on the boss, then fire **Arcane Shot**, **Aimed Shot** and **Sniper Shot**, in that order, whenever one is ready, while the cat claws the boss. Blizzard's class tuning of 2026-12-04 lowered Lone Wolf from 20% to 15%, and with a pet the build now does 1004 DPS in a full raid against the Lone Wolf build's 974. In a 3-minute raid fight: **Arcane Shot** 38 casts, **Aimed Shot** 20, **Serpent Sting** 12, **Sniper Shot** 10, **Rapid Fire** 1; **Auto Shot** 36% of the damage, **Arcane Shot** 14%, **Aimed Shot** 14%, **Serpent Sting** 12%, the cat 13.5% (its swings 9.5%, Claw 3.7%, Bite 0.3%), **Sniper Shot** 8%.
 
@@ -67,7 +75,12 @@ Marksmanship raids with a cat out since 2026-12-08: keep **Hunter's Mark** and *
 - In the last seconds, skip the **Serpent Sting** recast and do not start a **Sniper Shot** that will not land before the boss dies.
 - Without a pet: the page's Lone Wolf setup (5/41/5: Lone Wolf and a third point of **Efficiency** in place of **Focused Fire**, with **Dismiss Pet** before the pull) plays the same shots, 974 DPS against this build's 1004 in a full raid since Blizzard's tuning of 2026-12-04. Take it where a pet would die or pull trouble.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
@@ -75,7 +88,12 @@ Marksmanship raids with a cat out since 2026-12-08: keep **Hunter's Mark** and *
 | Marksmanship | 39 | Lethal Attacks 5, Improved Stings 3, Efficiency 2, Careful Aim 5, Rapid Killing 2, Improved Arcane Shot 5, Trueshot Aura 1, Mortal Shots 5, Rapid Recuperation 2, Barrage 3, Ranged Weapon Specialization 5, Sniper Shot 1 |
 | Survival | 5 | Improved Tracking 5 |
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>DPS, how the build was checked, and the three gear lists</summary>
 
 **How this pick was checked:** a short check on 2026-11-20 (every one-move and chain-move neighbour raced in a full raid, two rounds; nothing better) (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-10): one follows in the optimality pass.
 
@@ -96,6 +114,9 @@ Marksmanship raids with a cat out since 2026-12-08: keep **Hunter's Mark** and *
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 61.5.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -196,9 +217,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 62.8.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -354,9 +380,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 62.6.
+
+<details>
+<summary>The True BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -515,6 +546,8 @@ This set differs from True Pre-BiS outside the raid slots, in Shoulders (Shadowc
 
 </details>
 
+</details>
+
 <details>
 <summary>Open each list in the simulator</summary>
 
@@ -539,21 +572,27 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 > - Easy Pre-BiS: Quiver or ammo pouch: Ribbly's Quiver, 14% ranged attack speed (Ribbly Screwspigot, Blackrock Depths (about 20% a run)). Ammo: Thorium Headed Arrow (the auction house; in Classic an engineer's Thorium Shells are traded for them in Ironforge and Orgrimmar: not checked in Forever).
 > - 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which.
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The four core items give most of the gain.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one rune each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 45% of them.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.9% | 6 |
-| Ground Scorpok Assay | +25 Agility, 1 hour | +1.9% | 3 |
-| Major Mana Potion | restores mana, once a pull | +1.6% | 8 |
-| Flank au Poivre | +20 Agility (Well Fed), 15 min | +1.5% | 12 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.9% | 18 |
+| Ground Scorpok Assay | +25 Agility, 1 hour | +1.9% | 14 |
+| Major Mana Potion | restores mana, once a pull | +1.6% | 20 |
+| Flank au Poivre | +20 Agility (Well Fed), 15 min | +1.5% | 26 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -572,8 +611,8 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.0% | 18 |
-| Demonic Rune | restores mana (costs some health), once a pull | +0.9% | 8 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.0% | 34 |
+| Demonic Rune | restores mana (costs some health), once a pull | +0.9% | 20 |
 
 <details>
 <summary>Where they come from</summary>
@@ -586,12 +625,12 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 ### Shopping list for one raid night
 
-- [ ] 6 × Elixir of the Mongoose
-- [ ] 3 × Ground Scorpok Assay (turn-in)
-- [ ] 8 × Major Mana Potion
-- [ ] 12 × Flank au Poivre
-- [ ] 18 × Juju Might (turn-in)
-- [ ] 8 × Demonic Rune
+- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Ground Scorpok Assay (turn-in)
+- [ ] 20 × Major Mana Potion
+- [ ] 26 × Flank au Poivre
+- [ ] 34 × Juju Might (turn-in)
+- [ ] 20 × Demonic Rune
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -621,13 +660,22 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 2 Elixir of the Mongoose, 4 Flank au Poivre, 6 Juju Might, 1 Ground Scorpok Assay.
   - Per boss pull: 1 each of Major Mana Potion, Demonic Rune.
+  - Per death, to put back: 1 each of Elixir of the Mongoose, Flank au Poivre, Juju Might, Ground Scorpok Assay.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay).
+
+</details>
 
 </details>
 
 ## Other builds of this spec
 
+<details>
+<summary>The other builds of this spec, with their talent links</summary>
+
 - [Marksmanship — Lone Wolf (5/41/5, the simulator's own build)](../research/raid/builds/marksmanship-lone-wolf-sim-raid.md) (5/41/5, 967 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/5-0053452511522051-5-12)
 - [Marksmanship with Beast Mastery support](../research/raid/builds/bm-mm-full-buffs-raid.md) (21/30/0, 902 DPS in a full raid) — [open the talent tree](https://talentsforever.com/hunter/60/53200005050001-005155000150305--12)
+
+</details>
 
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 14ebe87 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*

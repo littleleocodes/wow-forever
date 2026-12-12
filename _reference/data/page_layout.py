@@ -15,6 +15,7 @@ apply(text) is idempotent: a page that already has the layout is returned unchan
 import re
 
 LAYOUT = "B"   # "B": a visible "Where it comes from" column (the Delegator's recommendation to the user, 2026-12-12); "A": the source in the fold
+FOLDS = True   # (the user, 2026-12-12) every "## " section's body folded under its heading, each gear list its own fold (fold())
 FOLD_HORDE = True   # (the user, 2026-12-11: Alliance only) each Horde gear table folded whole under "Horde set"; no table removed
 MARKS = ("| Slot | Item | Enchant |", "| Slot | Item | Where it comes from | Enchant |")
 ROW = re.compile(r"^\| (?P<slot>[^|]+?) \| (?P<best>.*?) \| (?P<second>.*?) \| (?P<third>.*?) \|$")
@@ -135,9 +136,105 @@ def sim_links(line):
             + [f"- {p}" for p in parts] + ["", "</details>"])
 
 
+LISTS = ("#### Easy Pre-BiS", "#### True Pre-BiS", "#### True BiS")
+OPEN = ("How to play", "How to heal")   # (the Delegator, 2026-12-12 09:23) open at load; every other section closed
+SIM_SUMMARY = "<summary>Open each list in the simulator</summary>"
+# (the Delegator, 2026-12-12 09:33) a section fold's summary says what is inside, not the heading's words again; a heading the map
+# lacks keeps its own name
+SUMMARIES = {
+    "How to play": "The rotation, step by step",
+    "How to heal": "The healing priorities, why they work, and when to change them",
+    "Why this rotation": "Why it works, its caveats, and when to change it",
+    "Talents": "Each tree's talents and ranks",
+    "Consumables: raid ready": "What to bring, how much each adds, and the shopping list",
+    "Consumables: raid ready (tanking)": "What to bring as a tank, how much each adds, and the shopping list",
+    "Tanking": "The bear tank build, its tank value, how it was checked, and its three gear lists",
+    "Other builds of this spec": "The other builds of this spec, with their talent links",
+    "Builds that play as a hybrid": "Builds with 30+ points here that are ranked on a hybrid's page",
+}
+
+
+def summary_for(name, body):
+    """The fold's summary for a "## " section: SUMMARIES, and for The numbers by what the section opens with (DPS, tank value or
+    healing capacity)."""
+    if name == "The numbers":
+        first = next((x for x in body if x.strip()), "")
+        if first.startswith("Healing capacity"):
+            return "Healing capacity and the three gear lists"
+        if first.startswith("Tank value"):
+            return "Tank value, how the build was checked, and the three gear lists"
+        return "DPS, how the build was checked, and the three gear lists"
+    return SUMMARIES.get(name, name)
+
+
+def _trim(body):
+    while body and body[0] == "":
+        body = body[1:]
+    while body and body[-1] == "":
+        body = body[:-1]
+    return body
+
+
+def _fold_lists(body):
+    """Inside a section: each gear list (#### Easy Pre-BiS, True Pre-BiS, True BiS) keeps its heading and its rule line (the italic line
+    right under it) visible, and the rest of the list goes into a fold. A list ends at the next list, at the simulator links' fold, at a
+    NOTE box or at the section's end."""
+    out, i, n = [], 0, len(body)
+    while i < n:
+        if body[i] not in LISTS:
+            out.append(body[i])
+            i += 1
+            continue
+        name = body[i][len("#### "):]
+        j = i + 1
+        while j < n and body[j] == "":
+            j += 1
+        head = [body[i], ""]
+        if j < n and body[j].startswith("*") and not body[j].startswith("**"):   # the rule (and "Average item level N.")
+            head += [body[j], ""]
+            j += 1
+        k = j
+        while k < n and body[k] not in LISTS and body[k] != "> [!NOTE]" and not (
+                body[k] == "<details>" and k + 1 < n and body[k + 1] == SIM_SUMMARY):
+            k += 1
+        inner = _trim(body[j:k])
+        out += head + (["<details>", f"<summary>The {name} set</summary>", ""] + inner + ["", "</details>", ""] if inner else [])
+        i = k
+    return out
+
+
+def fold(text):
+    """(The user, 2026-12-12: "I like B layout, but want all the sections to foldable. So you can browse only what you need. Whether
+    that's easy bis or true bis list. I also like the layout of the Consumable but think that entire section should be foldable.")
+    Every "## " section keeps its heading where it is (GitHub's outline and the section's link are unchanged) and its body goes into a
+    fold under it: "How to play" / "How to heal" open at load, every other section closed. Inside a section each gear list is a fold of
+    its own (_fold_lists). The title and the lines above the first "## " and the footer (from its "---") stay outside every fold.
+    Idempotent: a page whose first section is already folded is returned unchanged."""
+    lines = text.split("\n")
+    heads = [i for i, x in enumerate(lines) if x.startswith("## ")]
+    if not heads:
+        return text
+    foot = max((i for i, x in enumerate(lines) if x == "---"), default=len(lines))
+    h0 = heads[0]
+    nxt = next((x for x in lines[h0 + 1:] if x != ""), "")
+    if nxt.startswith("<details"):
+        return text
+    out = lines[:h0]
+    for a, h in enumerate(heads):
+        if h >= foot:
+            break
+        end = min(heads[a + 1] if a + 1 < len(heads) else foot, foot)
+        name = lines[h][3:]
+        body = _trim(_fold_lists(lines[h + 1:end]))
+        out += [lines[h], "", "<details open>" if name in OPEN else "<details>", f"<summary>{summary_for(name, body)}</summary>", ""] + body + [
+            "", "</details>", ""]
+    out += lines[foot:]
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(out))
+
+
 def apply(text, layout=None):
     if any(m in text for m in MARKS):
-        return text
+        return fold(text) if FOLDS else text
     text = strip_prices(text)
     lines = text.split("\n")
     out, i, n = [], 0, len(lines)
@@ -217,4 +314,4 @@ def apply(text, layout=None):
         out[k:k] = ["> [!NOTE]", "> " + note_23, ""]
     text = "\n".join(out)
     text = re.sub(r"\n{3,}", "\n\n", text)
-    return text
+    return fold(text) if FOLDS else text

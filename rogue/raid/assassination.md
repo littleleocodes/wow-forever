@@ -10,6 +10,9 @@
 
 ## How to play
 
+<details open>
+<summary>The rotation, step by step</summary>
+
 **Keep up all fight:** **Slice and Dice**.
 
 **Then press the first one that is ready**, top to bottom:
@@ -24,7 +27,12 @@ Between these, your white swings do the rest.
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
+</details>
+
 ## Why this rotation
+
+<details>
+<summary>Why it works, its caveats, and when to change it</summary>
 
 Assassination in a raid is a Mutilate rotation: **Mutilate** builds combo points two at a time, **Slice and Dice** stays up, and every 3 or more points go into **Eviscerate**. **Shank** goes on cooldown to keep **Venom** going, and **Vanish** opens one **Garrote** early in the fight.
 
@@ -48,7 +56,12 @@ Assassination in a raid is a Mutilate rotation: **Mutilate** builds combo points
 - In the last 6 seconds, start no **Slice and Dice**: keep putting 3 or more points into **Eviscerate** even with it down.
 - If no warrior keeps Sunder Armor on the target (a small group or a dungeon), keep **Expose Armor** up. The simulator's list has a switch for it, off in a raid: at 5 points, renew it when it has 16 seconds or less left, before any other finisher. An earlier search on the training dummy, where nothing else lowers armor, measured about 9% from it.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
@@ -58,7 +71,12 @@ Assassination in a raid is a Mutilate rotation: **Mutilate** builds combo points
 
 A talent marked as a tier point measures nothing in the simulator's raid fight; the build holds it for the tier it opens (or the talent it is needed for).
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>DPS, how the build was checked, and the three gear lists</summary>
 
 **How this pick was checked:** a full search on 2026-11-10 (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-10): one follows in the optimality pass.
 
@@ -79,6 +97,9 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.3.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -187,9 +208,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 61.2.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -293,9 +319,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 61.4.
+
+<details>
+<summary>The True BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -401,6 +432,8 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 <details>
 <summary>Open each list in the simulator</summary>
 
@@ -418,24 +451,30 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 > - Felstriker: its proc rate changed in the simulator's data after this page's: was 0.55 procs a minute, now 0.5 procs a minute; its buff now goes up within the swing that procs it; re-chosen at the next update.
 > - 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which.
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The seven core items give most of the gain.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one Thistle Tea each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one Thistle Tea each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 50% of them.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Deadly Poison IV (off hand) | a chance on hit to poison the target (Deadly Poison), 30 min | +21.2% | 6 |
-| Instant Poison VI (main hand) | a chance on hit to deal Nature damage (Instant Poison), 30 min | +8.7% | 6 |
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.2% | 6 |
-| Thistle Tea | restores energy, once a pull | +2.5% | 8 |
-| Ground Scorpok Assay | +25 Agility, 1 hour | +1.5% | 3 |
-| Poached Sunscale Salmon | +40 attack power, +40 ranged attack power (Well Fed), 15 min | +1.2% | 12 |
-| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.2% | 18 |
+| Deadly Poison IV (off hand) | a chance on hit to poison the target (Deadly Poison), 30 min | +21.2% | 8 |
+| Instant Poison VI (main hand) | a chance on hit to deal Nature damage (Instant Poison), 30 min | +8.7% | 8 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.2% | 18 |
+| Thistle Tea | restores energy, once a pull | +2.5% | 20 |
+| Ground Scorpok Assay | +25 Agility, 1 hour | +1.5% | 14 |
+| Poached Sunscale Salmon | +40 attack power, +40 ranged attack power (Well Fed), 15 min | +1.2% | 26 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.2% | 34 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -458,11 +497,11 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Dense Sharpening Stone (main hand) | +8 weapon damage, 30 min | +1.0% | 6 |
-| Juju Power | +30 Strength, 30 min | +1.0% | 6 |
-| Major Frenzy Potion | +80 attack power, 30 sec, once a pull | +0.8% | 8 |
-| Dense Sharpening Stone (off hand) | +8 weapon damage, 30 min | +0.5% | 6 |
-| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.4% | 18 |
+| Dense Sharpening Stone (main hand) | +8 weapon damage, 30 min | +1.0% | 8 |
+| Juju Power | +30 Strength, 30 min | +1.0% | 18 |
+| Major Frenzy Potion | +80 attack power, 30 sec, once a pull | +0.8% | 20 |
+| Dense Sharpening Stone (off hand) | +8 weapon damage, 30 min | +0.5% | 8 |
+| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.4% | 34 |
 
 <details>
 <summary>Where they come from</summary>
@@ -479,17 +518,17 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 ### Shopping list for one raid night
 
-- [ ] 6 × Deadly Poison IV
-- [ ] 6 × Instant Poison VI
-- [ ] 6 × Elixir of the Mongoose
-- [ ] 8 × Thistle Tea
-- [ ] 3 × Ground Scorpok Assay (turn-in)
-- [ ] 12 × Poached Sunscale Salmon
-- [ ] 18 × Juju Might (turn-in)
-- [ ] 12 × Dense Sharpening Stone
-- [ ] 6 × Juju Power (turn-in)
-- [ ] 8 × Major Frenzy Potion
-- [ ] 18 × Dragonbreath Chili
+- [ ] 8 × Deadly Poison IV
+- [ ] 8 × Instant Poison VI
+- [ ] 18 × Elixir of the Mongoose
+- [ ] 20 × Thistle Tea
+- [ ] 14 × Ground Scorpok Assay (turn-in)
+- [ ] 26 × Poached Sunscale Salmon
+- [ ] 34 × Juju Might (turn-in)
+- [ ] 16 × Dense Sharpening Stone
+- [ ] 18 × Juju Power (turn-in)
+- [ ] 20 × Major Frenzy Potion
+- [ ] 34 × Dragonbreath Chili
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -518,6 +557,10 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 2 Elixir of the Mongoose, 4 Poached Sunscale Salmon, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Sharpening Stone (main hand), 2 Dense Sharpening Stone (off hand), 2 Instant Poison VI (main hand), 2 Deadly Poison IV (off hand).
   - Per boss pull: 1 each of Major Frenzy Potion, Thistle Tea.
+  - Per death, to put back: 1 each of Elixir of the Mongoose, Poached Sunscale Salmon, Dragonbreath Chili, Juju Power, Juju Might, Ground Scorpok Assay.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+
+</details>
 
 </details>
 

@@ -12,6 +12,9 @@
 
 ## How to play
 
+<details open>
+<summary>The rotation, step by step</summary>
+
 **Before the pull:** **Wrath**.
 
 **Then press the first one that is ready**, top to bottom:
@@ -29,7 +32,12 @@
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
+</details>
+
 ## Why this rotation
+
+<details>
+<summary>Why it works, its caveats, and when to change it</summary>
 
 The simulator's own Balance rotation on the simulator's Moonkin build: start two **Wrath** casts before the pull, keep **Moonfire** and **Insect Swarm** on the boss, cast **Starfire** while **Eclipse** has a charge and **Wrath** otherwise, about 45 **Starfire** to 26 **Wrath** a fight. In the last 2.5 seconds, an instant **Moonfire**.
 
@@ -55,14 +63,24 @@ The simulator's own Balance rotation on the simulator's Moonkin build: start two
 - On several enemies the list casts **Hurricane**: on 5 or more, on 3 or more with under 14 seconds left, and on 4 once **Moonfire** and **Insect Swarm** tick on every one; below that it keeps up to four **Moonfire** and **Insect Swarm** at once.
 - If you end fights with mana to spare, give your **Innervate** to a healer: with **Dreamstate**'s 2 points you get 40% of its effect as well.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
 | Balance | 34 | Starlight Wrath 5, Genesis 5, Moonglow 3, Moon and Stars 2, Nature's Majesty 2, Nature's Reach 2, Improved Entangling Roots 1, Nature's Splendor 1, Insect Swarm 1, Vengeance 5, Nature's Grace 1, Eclipse 3, Dreamstate 2, Moonkin Form 1 |
 | Restoration | 17 | Heart of the Wild 5, Naturalist 5, Reflection 3, Natural Shapeshifter 1, Subtlety 3 |
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>DPS, how the build was checked, and the three gear lists</summary>
 
 **How this pick was checked:** no talent search or short check of its own in this entry's current setup; one follows in the optimality pass.
 
@@ -85,6 +103,9 @@ The simulator's own Balance rotation on the simulator's Moonkin build: start two
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 59.5.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -189,9 +210,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 62.6.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -345,9 +371,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 62.6.
+
+<details>
+<summary>The True BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -512,16 +543,24 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 
 - Blizzard's hotfixes since 2026-12-08 changed the Tier 1 5-piece bonus (Insect Swarm lasts 4 sec longer); the simulator has the change since its update of 2026-12-10. Tier 1 drops in the raids that opened on 2026-12-09, after this page's lists.
 
+</details>
+
 > [!NOTE]
 > **Notes on the lists**
 >
 > - These lists were made before Balance's rework of 2026-11-25, for the earlier Balance build; this page's build is measured in them as shown.
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The seven core items give most of the gain; the flask alone is worth about 15%.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -529,12 +568,12 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Flask of Supreme Power | +150 spell damage, 2 hours | +15.0% | 2 |
-| Greater Arcane Elixir | +35 spell damage, 1 hour | +3.1% | 3 |
-| Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.5% | 12 |
-| Wizard Oil (main hand) | +24 spell damage, 30 min | +2.1% | 6 |
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.8% | 6 |
-| Major Spellblasting Potion | +47 spell damage, 30 sec, once a pull | +1.3% | 8 |
-| Elixir of Nature Power | +40 nature damage, 30 min | +1.3% | 6 |
+| Greater Arcane Elixir | +35 spell damage, 1 hour | +3.1% | 14 |
+| Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.5% | 26 |
+| Wizard Oil (main hand) | +24 spell damage, 30 min | +2.1% | 8 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.8% | 18 |
+| Major Spellblasting Potion | +47 spell damage, 30 sec, once a pull | +1.3% | 20 |
+| Elixir of Nature Power | +40 nature damage, 30 min | +1.3% | 18 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -556,7 +595,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Cerebral Cortex Compound | +25 Intellect, 1 hour | +0.5% | 3 |
+| Cerebral Cortex Compound | +25 Intellect, 1 hour | +0.5% | 14 |
 
 <details>
 <summary>Where they come from</summary>
@@ -568,13 +607,13 @@ Each gain is what you lose without the item, all the others on. The gains do not
 ### Shopping list for one raid night
 
 - [ ] 2 × Flask of Supreme Power
-- [ ] 3 × Greater Arcane Elixir
-- [ ] 12 × Lobster Stew
-- [ ] 6 × Wizard Oil
-- [ ] 6 × Elixir of the Mongoose
-- [ ] 8 × Major Spellblasting Potion
-- [ ] 6 × Elixir of Nature Power
-- [ ] 3 × Cerebral Cortex Compound (turn-in)
+- [ ] 14 × Greater Arcane Elixir
+- [ ] 26 × Lobster Stew
+- [ ] 8 × Wizard Oil
+- [ ] 18 × Elixir of the Mongoose
+- [ ] 20 × Major Spellblasting Potion
+- [ ] 18 × Elixir of Nature Power
+- [ ] 14 × Cerebral Cortex Compound (turn-in)
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -606,12 +645,21 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of Nature Power, 2 Elixir of the Mongoose, 1 Greater Arcane Elixir, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil (main hand).
   - Per boss pull: 1 Major Spellblasting Potion.
+  - Per death, to put back: 1 each of Elixir of Nature Power, Elixir of the Mongoose, Greater Arcane Elixir, Lobster Stew, Cerebral Cortex Compound.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+
+</details>
 
 </details>
 
 ## Other builds of this spec
 
+<details>
+<summary>The other builds of this spec, with their talent links</summary>
+
 - [Balance — Raid (38/0/13)](../research/raid/builds/balance-eclipse-preset-raid.md) (38/0/13, 868 DPS in a full raid) — [open the talent tree](https://talentsforever.com/druid/60/5532223115221301--5053-12)
+
+</details>
 
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 14ebe87 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*

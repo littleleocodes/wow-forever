@@ -6,6 +6,9 @@
 
 ## How to play
 
+<details open>
+<summary>The rotation, step by step</summary>
+
 **Before the pull:** **Righteous Fury**, **Retribution Aura**, **Seal of the Crusader**.
 
 **Keep up all fight:** **Seal of Fury**, **Righteous Fury**, **Retribution Aura**.
@@ -28,7 +31,12 @@ Between these, your white swings do the rest.
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
+</details>
+
 ## Why this rotation
+
+<details>
+<summary>Why it works, its caveats, and when to change it</summary>
 
 Most of your threat is Holy damage: **Righteous Fury** adds 80% to all your threat and another 90% to your Holy threat. Keep **Seal of Fury** and **Holy Shield** up, judge on cooldown, and press **Holy Strike** and **Consecration** (while you have a quarter of your mana or more) whenever they are ready; **Templar's Bulwark** and **Lay on Hands** are your big defensive buttons.
 
@@ -56,14 +64,24 @@ Most of your threat is Holy damage: **Righteous Fury** adds 80% to all your thre
 - Hold **Templar's Bulwark** for a known damage spike or a healer death when the fight has one: the simulator spends it at the pull only because its fight fits a single use.
 - Undead or Demons: **Exorcism** is in the list for them (the simulated boss is a Beast, so it never casts it), and **Holy Wrath** (a 2-second cast) hits and stuns every Undead and Demon within 20 yards. Neither was measured.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
 | Protection | 33 | Divine Intellect 1, Redoubt 5, Guardian's Favor 1, Precision 3, Improved Hammer of Justice 1, Shield Specialization 2, Templar's Bulwark 1, Toughness 5, Anticipation 5, Improved Righteous Fury 3, Swift Judgement 1, Holy Shield 1, Iron Creed 3, Shieldsworn 1 |
 | Retribution | 18 | Deflection 5, Conviction 3, Improved Judgement 2, Sanctified Judgement 3, Vindication 3, Eye for an Eye 1, Sacred Arbiter 1 |
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>Tank value, how the build was checked, and the three gear lists</summary>
 
 Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (threat 1461 a second, damage taken 184 a second). A class's tank value compares builds of that class only.
 
@@ -82,6 +100,9 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 59.8.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -128,9 +149,14 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 60.4.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -179,9 +205,14 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 60.4. Here it differs from True Pre-BiS outside the raid slots, in Hands (Heavy Thorium Gauntlets): the True BiS make chose it with its raid items in the set.
+
+<details>
+<summary>The True BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -230,6 +261,8 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 
 </details>
 
+</details>
+
 > [!NOTE]
 > **Notes on the lists**
 >
@@ -237,28 +270,34 @@ Tank value 1.00: this build is the class's reference, in its True Pre-BiS gear (
 > - The simulator's own Default build: 1 (+0.40% against this page's 1), level within the 0.5% the pages use.
 > - 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which. Tank sets are chosen on tank value (threat and damage taken) in the community simulator, with the lists' pools and rules, the set bonuses and each list taking the list below's set when that is better; not yet for tanks: no-PvP and faction sets, a check against published lists, the hit line and the effect race (the next pass).
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The seven core items give most of the gain.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.
 > The gains are tank value (threat and damage taken, weighted evenly), measured on 2026-12-12 in this page's True Pre-BiS tank set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.3% | 6 |
-| Ground Scorpok Assay | +25 Agility, 1 hour | +2.6% | 3 |
-| Major Mana Potion | restores mana, once a pull | +2.1% | 8 |
-| Elixir of Greater Defense | +450 armor, 1 hour | +1.8% | 3 |
-| Elixir of Holy Power | +40 holy damage, 30 min | +1.5% | 6 |
-| Greater Arcane Elixir | +35 spell damage, 1 hour | +1.3% | 3 |
-| Lobster Stew | +28 spell damage (Well Fed), 15 min | +1.0% | 12 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.3% | 18 |
+| Ground Scorpok Assay | +25 Agility, 1 hour | +2.6% | 14 |
+| Major Mana Potion | restores mana, once a pull | +2.1% | 20 |
+| Elixir of Greater Defense | +450 armor, 1 hour | +1.8% | 14 |
+| Elixir of Holy Power | +40 holy damage, 30 min | +1.5% | 18 |
+| Greater Arcane Elixir | +35 spell damage, 1 hour | +1.3% | 14 |
+| Lobster Stew | +28 spell damage (Well Fed), 15 min | +1.0% | 26 |
 
 Each gain is the tank value you lose without the item, all the others on: threat and damage taken, weighted evenly. The gains do not add up.
 
-Raced in the potion's place: Greater Stoneshield Potion, +6.2% tank value (much less damage taken, less threat). The page's set still drinks Major Mana Potion; bring Stoneshield for hard-hitting bosses.
+Raced in the potion's place: Greater Stoneshield Potion, +6.2% tank value (much less damage taken, less threat). The page's set still drinks Major Mana Potion; bring Stoneshield for hard-hitting bosses. It takes the potion's place on those pulls, so the night's 20 potions can be any mix of the two.
 
 <details>
 <summary>Where they come from</summary>
@@ -278,7 +317,7 @@ Raced in the potion's place: Greater Stoneshield Potion, +6.2% tank value (much 
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Juju Power | +30 Strength, 30 min | +0.5% | 6 |
+| Juju Power | +30 Strength, 30 min | +0.5% | 18 |
 
 <details>
 <summary>Where they come from</summary>
@@ -291,8 +330,8 @@ Raced in the potion's place: Greater Stoneshield Potion, +6.2% tank value (much 
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.3% | 18 |
-| Gift of Arthas | +10 Shadow resistance, and a chance to weaken attackers (a proc), 30 min | +0.2% | 6 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.3% | 34 |
+| Gift of Arthas | +10 Shadow resistance, and a chance to weaken attackers (a proc), 30 min | +0.2% | 18 |
 
 <details>
 <summary>Where they come from</summary>
@@ -307,8 +346,8 @@ Raced in the potion's place: Greater Stoneshield Potion, +6.2% tank value (much 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Flask of the Titans | +1,200 health, 2 hours | health (not in tank value) | 2 |
-| Rumsey Rum Black Label | +15 Stamina, 15 min | health (not in tank value) | 12 |
-| Elixir of Lesser Fortitude | +120 health, 1 hour | health (not in tank value) | 3 |
+| Rumsey Rum Black Label | +15 Stamina, 15 min | health (not in tank value) | 26 |
+| Elixir of Lesser Fortitude | +120 health, 1 hour | health (not in tank value) | 14 |
 
 Tank value counts threat and damage taken, not health, so these read no gain in the model. Health is what carries you through a spike the healers have not caught up with: keep them for the hard pulls.
 
@@ -323,23 +362,23 @@ Tank value counts threat and damage taken, not health, so these read no gain in 
 
 ### Shopping list for one raid night
 
-- [ ] 6 × Elixir of the Mongoose
-- [ ] 3 × Ground Scorpok Assay (turn-in)
-- [ ] 8 × Major Mana Potion
-- [ ] 3 × Elixir of Greater Defense
-- [ ] 6 × Elixir of Holy Power
-- [ ] 3 × Greater Arcane Elixir
-- [ ] 12 × Lobster Stew
-- [ ] 6 × Juju Power (turn-in)
+- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Ground Scorpok Assay (turn-in)
+- [ ] 20 × Major Mana Potion
+- [ ] 14 × Elixir of Greater Defense
+- [ ] 18 × Elixir of Holy Power
+- [ ] 14 × Greater Arcane Elixir
+- [ ] 26 × Lobster Stew
+- [ ] 18 × Juju Power (turn-in)
 - [ ] 2 × Flask of the Titans
-- [ ] 12 × Rumsey Rum Black Label
-- [ ] 3 × Elixir of Lesser Fortitude
+- [ ] 26 × Rumsey Rum Black Label
+- [ ] 14 × Elixir of Lesser Fortitude
 - [ ] Greater Stoneshield Potion for hard-hitting bosses (shares the potion cooldown)
 
 Optional (marginal or about 0 in the model):
 
-- [ ] 18 × Juju Might (turn-in)
-- [ ] 6 × Gift of Arthas
+- [ ] 34 × Juju Might (turn-in)
+- [ ] 18 × Gift of Arthas
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -373,13 +412,22 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 0.5 Flask of the Titans, 2 Elixir of the Mongoose, 1 Elixir of Lesser Fortitude, 2 Elixir of Holy Power, 1 Greater Arcane Elixir, 1 Elixir of Greater Defense, 2 Gift of Arthas, 4 Lobster Stew, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 4 Rumsey Rum Black Label.
   - Per boss pull: 1 Major Mana Potion.
+  - Per death, to put back: 1 each of Elixir of the Mongoose, Elixir of Lesser Fortitude, Elixir of Holy Power, Greater Arcane Elixir, Elixir of Greater Defense, Gift of Arthas, Lobster Stew, Juju Power, Juju Might, Ground Scorpok Assay, Rumsey Rum Black Label.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay).
+
+</details>
 
 </details>
 
 ## Other builds of this spec
 
+<details>
+<summary>The other builds of this spec, with their talent links</summary>
+
 - [Protection — Raid tank](../research/raid/builds/protection-ml-tank.md) (0/35/16) — [open the talent tree](https://talentsforever.com/paladin/60/-05311102513301531-52233000001-12)
 - [Protection (optimized)](../research/raid/builds/opt-prot-tank-raid-tank.md) (1/34/16) — [open the talent tree](https://talentsforever.com/paladin/60/01-25300132503501031-50033310001-12)
+
+</details>
 
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 14ebe87 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*

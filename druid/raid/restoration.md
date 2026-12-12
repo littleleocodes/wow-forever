@@ -8,6 +8,9 @@
 
 ## How to heal
 
+<details open>
+<summary>The healing priorities, why they work, and when to change them</summary>
+
 Keep **Rejuvenation** on the tank and heal it with **Healing Touch** at the rank that covers the health it is missing. **Regrowth** is for raid members who drop under half health, **Swiftmend** is your emergency button, **Tranquility** and **Wild Growth** your group heals, and mana is what runs out first.
 
 **Why it works**
@@ -34,14 +37,24 @@ Keep **Rejuvenation** on the tank and heal it with **Healing Touch** at the rank
 - Curses and poisons: **Remove Curse** and **Abolish Poison** are yours to cast. The lab does not model them, so dispel when the debuff would cost more health than your next heal restores.
 - This build takes no **Nature's Swiftness**, **Naturalist** or **Moonglow**: the hand-made build under Other builds takes them, and a fifth point each in **Heart of the Wild** and **Nature's Focus**, in place of **Subtlety**, **Improved Tranquility**, **Bloom**, two of the five **Improved Regrowth** points and the Balance tier points (**Starlight Wrath**, **Nature's Reach**). In the lab's damage this build heals about 2.5% more.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
 | Balance | 11 | Genesis 5, Starlight Wrath 2, Nature's Majesty 2, Nature's Reach 1, Nature's Splendor 1 |
 | Restoration | 40 | Heart of the Wild 4, Nature's Focus 4, Reflection 3, Bloom 1, Gift of Nature 5, Subtlety 3, Improved Rejuvenation 3, Swiftmend 1, Tranquil Spirit 5, Improved Tranquility 2, Living Spirit 3, Improved Regrowth 5, Wild Growth 1 |
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>Healing capacity and the three gear lists</summary>
 
 Healing capacity 0.70 (the raid damage it heals through in this project's healer lab), 417 healing per second. Healers are not in the community simulator.
 
@@ -50,6 +63,9 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.2.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -94,9 +110,14 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 59.3.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -141,9 +162,14 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 59.3. It differs from True Pre-BiS in Neck (Wavefront Necklace, a summoned Abyssal lord's drop).
+
+<details>
+<summary>The True BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -188,14 +214,22 @@ Healing capacity 0.70 (the raid damage it heals through in this project's healer
 
 </details>
 
+</details>
+
 > [!NOTE]
 > 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which. Healer sets are chosen by the stat weights of this project's healer lab (healers are in no community simulator), with the lists' pools and rules and each list taking the list below's set when that is better; not yet for healers: set bonuses and item effects (the lab does not value them), no-PvP and faction sets, a check against published lists (the next pass).
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The items our healer lab can value, most healing power first.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.
 > The values come from our healer lab's stat values for this build in its True Pre-BiS set (2026-12-01).
 
 For a healer, "Gain (model)" is the item's stats valued in healing power by our healer lab's stat values for this build in its True Pre-BiS set (2026-12-01). A proc, a crit bonus, maximum mana and a potion's mana are "not measured" until the lab plays the item itself. Once the lab measures each item's remove-one capacity, the rows split into Core, Worth it and Marginal, as on the damage pages.
@@ -204,14 +238,14 @@ For a healer, "Gain (model)" is the item's stats valued in healing power by our 
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | about 69 healing power | 6 |
-| Lesser Mana Oil (main hand) | +20 healing, +10 mana every 5 sec, 30 min | about 55 healing power | 6 |
-| Cerebral Cortex Compound | +25 Intellect, 1 hour | about 52 healing power | 3 |
-| Sage's Tea | +44 healing (Well Fed), 15 min | about 44 healing power | 12 |
-| Elixir of Sages | +2% crit, +25 Spirit, 30 min | about 41 healing power | 6 |
-| Greater Cleric's Elixir | +40 healing, 30 min | about 40 healing power | 6 |
+| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | about 69 healing power | 18 |
+| Lesser Mana Oil (main hand) | +20 healing, +10 mana every 5 sec, 30 min | about 55 healing power | 8 |
+| Cerebral Cortex Compound | +25 Intellect, 1 hour | about 52 healing power | 14 |
+| Sage's Tea | +44 healing (Well Fed), 15 min | about 44 healing power | 26 |
+| Elixir of Sages | +2% crit, +25 Spirit, 30 min | about 41 healing power | 18 |
+| Greater Cleric's Elixir | +40 healing, 30 min | about 40 healing power | 18 |
 | Flask of Distilled Wisdom | +2,000 maximum mana, 2 hours | not measured (maximum mana is no stat in the lab) | 2 |
-| Major Mana Potion | restores mana, once a pull | not measured (the lab drinks it in every run) | 8 |
+| Major Mana Potion | restores mana, once a pull | not measured (the lab drinks it in every run) | 20 |
 
 The stats' values are measured with the whole set on, so the gains do not add up.
 
@@ -231,14 +265,14 @@ The stats' values are measured with the whole set on, so the gains do not add up
 
 ### Shopping list for one raid night
 
-- [ ] 6 × Greater Mageblood Elixir
-- [ ] 6 × Lesser Mana Oil
-- [ ] 3 × Cerebral Cortex Compound (turn-in)
-- [ ] 12 × Sage's Tea
-- [ ] 6 × Elixir of Sages
-- [ ] 6 × Greater Cleric's Elixir
+- [ ] 18 × Greater Mageblood Elixir
+- [ ] 8 × Lesser Mana Oil
+- [ ] 14 × Cerebral Cortex Compound (turn-in)
+- [ ] 26 × Sage's Tea
+- [ ] 18 × Elixir of Sages
+- [ ] 18 × Greater Cleric's Elixir
 - [ ] 2 × Flask of Distilled Wisdom
-- [ ] 8 × Major Mana Potion
+- [ ] 20 × Major Mana Potion
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -267,13 +301,22 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 2 Greater Mageblood Elixir, 2 Elixir of Sages, 2 Greater Cleric's Elixir, 4 Sage's Tea, 1 Cerebral Cortex Compound, 2 Lesser Mana Oil (main hand).
   - Per boss pull: 1 Major Mana Potion.
+  - Per death, to put back: 1 each of Greater Mageblood Elixir, Elixir of Sages, Greater Cleric's Elixir, Sage's Tea, Cerebral Cortex Compound.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+
+</details>
 
 </details>
 
 ## Other builds of this spec
 
+<details>
+<summary>The other builds of this spec, with their talent links</summary>
+
 - [Restoration — Raid Healer](../research/raid/builds/resto-raid-healer.md) (11/0/40) — [open the talent tree](https://talentsforever.com/druid/60/05302001--5553005053113031-12)
 - [Restoration — Regrowth / Nature's Grace, with a Balance dip](../research/raid/builds/resto-regrowth-natures-grace.md) (21/0/30) — [open the talent tree](https://talentsforever.com/druid/60/1532223110001--505300500311205-12)
+
+</details>
 
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346). Simulations, not in-game measurements. Do not hand-edit.*

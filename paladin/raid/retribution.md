@@ -10,6 +10,9 @@
 
 ## How to play
 
+<details open>
+<summary>The rotation, step by step</summary>
+
 **Before the pull:** **Retribution Aura**, **Seal of the Crusader**.
 
 **Keep up all fight:** **Seal of Command**, **Seal of Righteousness**, **Retribution Aura**.
@@ -27,7 +30,12 @@ Between these, your white swings do the rest.
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
+</details>
+
 ## Why this rotation
+
+<details>
+<summary>Why it works, its caveats, and when to change it</summary>
 
 Retribution in a raid twists seals: you swap between **Seal of Righteousness** and **Seal of Command** around every swing so each hit carries both, press **Judgement** on cooldown, and give the remaining global cooldowns to **Consecration**, **Holy Strike** and, under 20% health, **Hammer of Wrath**.
 
@@ -54,7 +62,12 @@ Retribution in a raid twists seals: you swap between **Seal of Righteousness** a
 - Against an Undead or Demon boss, add **Exorcism** on cooldown (15 seconds, 40% cheaper with **Holy Conduit**): it hits harder than **Holy Strike**. The simulated target is a Beast, so where it fits best was not measured.
 - When you have to leave melee range, keep pressing **Judgement** (10 yards) and, under 20%, **Hammer of Wrath** (30 yards); your seals only work on swings.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
@@ -64,7 +77,12 @@ Retribution in a raid twists seals: you swap between **Seal of Righteousness** a
 
 A talent marked as a tier point measures nothing in the simulator's raid fight; the build holds it for the tier it opens (or the talent it is needed for).
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>DPS, how the build was checked, and the three gear lists</summary>
 
 **How this pick was checked:** no talent search or short check of its own in this entry's current setup; one follows in the optimality pass.
 
@@ -85,6 +103,9 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.4.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -132,9 +153,14 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 61.7.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -233,9 +259,14 @@ If you have the rank: honor-rank gear adds nothing to this list in the simulator
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 61.7.
+
+<details>
+<summary>The True BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -334,6 +365,8 @@ If you have the rank: honor-rank gear adds nothing to this list in the simulator
 
 </details>
 
+</details>
+
 <details>
 <summary>Open each list in the simulator</summary>
 
@@ -353,11 +386,17 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 > - The simulator's own Unsealed Wrath build: 941 (+0.39% against this page's 937), level within the 0.5% the pages use.
 > - 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which.
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The nine core items give most of the gain; the flask alone is worth about 7%.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one rune each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 45% of them.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -365,14 +404,14 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Flask of Supreme Power | +150 spell damage, 2 hours | +6.6% | 2 |
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.7% | 6 |
-| Shadow Oil (main hand) | a chance on hit to deal Shadow damage (a proc), 30 min | +2.4% | 6 |
-| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +1.7% | 18 |
-| Juju Power | +30 Strength, 30 min | +1.5% | 6 |
-| Greater Arcane Elixir | +35 spell damage, 1 hour | +1.5% | 3 |
-| Elixir of Holy Power | +40 holy damage, 30 min | +1.4% | 6 |
-| R.O.I.D.S. | +25 Strength, 1 hour | +1.3% | 3 |
-| Bear Bruscitti | +20 Strength (Well Fed), 15 min | +1.0% | 12 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.7% | 18 |
+| Shadow Oil (main hand) | a chance on hit to deal Shadow damage (a proc), 30 min | +2.4% | 8 |
+| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +1.7% | 34 |
+| Juju Power | +30 Strength, 30 min | +1.5% | 18 |
+| Greater Arcane Elixir | +35 spell damage, 1 hour | +1.5% | 14 |
+| Elixir of Holy Power | +40 holy damage, 30 min | +1.4% | 18 |
+| R.O.I.D.S. | +25 Strength, 1 hour | +1.3% | 14 |
+| Bear Bruscitti | +20 Strength (Well Fed), 15 min | +1.0% | 26 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -397,8 +436,8 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.8% | 18 |
-| Major Spellblasting Potion | +47 spell damage, 30 sec, once a pull | +0.6% | 8 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.8% | 34 |
+| Major Spellblasting Potion | +47 spell damage, 30 sec, once a pull | +0.6% | 20 |
 
 <details>
 <summary>Where they come from</summary>
@@ -412,7 +451,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Demonic Rune | restores mana (costs some health), once a pull | about 0 | 8 |
+| Demonic Rune | restores mana (costs some health), once a pull | about 0 | 20 |
 
 <details>
 <summary>Where they come from</summary>
@@ -425,20 +464,20 @@ Each gain is what you lose without the item, all the others on. The gains do not
 ### Shopping list for one raid night
 
 - [ ] 2 × Flask of Supreme Power
-- [ ] 6 × Elixir of the Mongoose
-- [ ] 6 × Shadow Oil
-- [ ] 18 × Dragonbreath Chili
-- [ ] 6 × Juju Power (turn-in)
-- [ ] 3 × Greater Arcane Elixir
-- [ ] 6 × Elixir of Holy Power
-- [ ] 3 × R.O.I.D.S. (turn-in)
-- [ ] 12 × Bear Bruscitti
-- [ ] 18 × Juju Might (turn-in)
-- [ ] 8 × Major Spellblasting Potion
+- [ ] 18 × Elixir of the Mongoose
+- [ ] 8 × Shadow Oil
+- [ ] 34 × Dragonbreath Chili
+- [ ] 18 × Juju Power (turn-in)
+- [ ] 14 × Greater Arcane Elixir
+- [ ] 18 × Elixir of Holy Power
+- [ ] 14 × R.O.I.D.S. (turn-in)
+- [ ] 26 × Bear Bruscitti
+- [ ] 34 × Juju Might (turn-in)
+- [ ] 20 × Major Spellblasting Potion
 
 Optional (marginal or about 0 in the model):
 
-- [ ] 8 × Demonic Rune
+- [ ] 20 × Demonic Rune
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -472,13 +511,22 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Elixir of Holy Power, 1 Greater Arcane Elixir, 4 Bear Bruscitti, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 2 Shadow Oil (main hand).
   - Per boss pull: 1 each of Major Spellblasting Potion, Demonic Rune.
+  - Per death, to put back: 1 each of Elixir of the Mongoose, Elixir of Holy Power, Greater Arcane Elixir, Bear Bruscitti, Dragonbreath Chili, Juju Power, Juju Might, R.O.I.D.S..
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+
+</details>
 
 </details>
 
 ## Other builds of this spec
 
+<details>
+<summary>The other builds of this spec, with their talent links</summary>
+
 - [Retribution — Raid (16/4/31)](../research/raid/builds/retribution-open-raid.md) (16/4/31, 927 DPS in a full raid) — [open the talent tree](https://talentsforever.com/paladin/60/0502510021-4-14232021201301351-12)
 - [Retribution — Raid (9/14/28)](../research/raid/builds/retribution-ml-raid.md) (9/14/28, 780 DPS in a full raid) — [open the talent tree](https://talentsforever.com/paladin/60/05013-053020004-1523330100130033-12)
+
+</details>
 
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 14ebe87 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*

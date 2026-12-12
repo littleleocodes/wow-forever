@@ -12,6 +12,9 @@
 
 ## How to play
 
+<details open>
+<summary>The rotation, step by step</summary>
+
 **Before the pull:** **Pyroblast**.
 
 **Then press the first one that is ready**, top to bottom:
@@ -33,7 +36,12 @@
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
+</details>
+
 ## Why this rotation
+
+<details>
+<summary>Why it works, its caveats, and when to change it</summary>
 
 Fire keeps its own **Improved Scorch** debuff at 5 stacks, fires **Fire Blast** every 6 seconds, casts **Pyroblast** whenever three crits have made it a 1.5-second cast, keeps one stack of its **Arcane Blast** buff up, spends **Missile Barrage** procs on free **Arcane Missiles**, and fills with **Fireball** or **Scorch**. The best mage page in the simulator: 945 DPS in a full raid.
 
@@ -60,7 +68,12 @@ Fire keeps its own **Improved Scorch** debuff at 5 stacks, fires **Fire Blast** 
 - Moving: **Fire Blast** and the 1.5-second **Scorch** keep the stacks and **Heating Up** going; **Pyroblast** and **Fireball** wait.
 - The list has no 2-stack **Pyroblast** line (the simulator's own Fire rotation, which this list is built on, dropped it): with 2 stacks and the boss about to die, a **Scorch** and a **Fire Blast** in the same 3 seconds are its choice.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
@@ -70,7 +83,12 @@ Fire keeps its own **Improved Scorch** debuff at 5 stacks, fires **Fire Blast** 
 
 A talent marked as a tier point measures nothing in the simulator's raid fight; the build holds it for the tier it opens (or the talent it is needed for).
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>DPS, how the build was checked, and the three gear lists</summary>
 
 **How this pick was checked:** a full search on 2026-11-11 (under that date's simulator and rotation), then a point moved by hand on 2026-11-20 (the build's notes say why); no talent search or short check yet in the current setup (since 2026-12-10): one follows in the optimality pass.
 
@@ -91,6 +109,9 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 61.2.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -199,9 +220,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 62.5.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -305,9 +331,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 62.2. Here it differs from True Pre-BiS outside the raid slots, in Waist (Sorcerer's Belt), Trinket (Smolderweb's Eye): the True BiS make chose them with its raid items in the set.
+
+<details>
+<summary>The True BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -413,6 +444,8 @@ This set differs from True Pre-BiS outside the raid slots, in Waist (Sorcerer's 
 
 </details>
 
+</details>
+
 <details>
 <summary>Open each list in the simulator</summary>
 
@@ -432,11 +465,17 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 > - Spell Piercing: this build's Arcane Subtlety already gives 15, past the bonus's floor of about 5 without any gear.
 > - 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which.
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The six core items give most of the gain; the flask alone is worth about 13%.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one mana gem each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one mana gem each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.
 > The gains were measured on 2026-12-11 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -444,11 +483,11 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Flask of Supreme Power | +150 spell damage, 2 hours | +12.8% | 2 |
-| Greater Arcane Elixir | +35 spell damage, 1 hour | +2.7% | 3 |
-| Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.2% | 12 |
-| Wizard Oil (main hand) | +24 spell damage, 30 min | +1.8% | 6 |
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.5% | 6 |
-| Major Mana Potion | restores mana, once a pull | +1.4% | 8 |
+| Greater Arcane Elixir | +35 spell damage, 1 hour | +2.7% | 14 |
+| Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.2% | 26 |
+| Wizard Oil (main hand) | +24 spell damage, 30 min | +1.8% | 8 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.5% | 18 |
+| Major Mana Potion | restores mana, once a pull | +1.4% | 20 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -470,8 +509,8 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of Fire Power | +10 fire damage, 30 min | +0.7% | 6 |
-| Cerebral Cortex Compound | +25 Intellect, 1 hour | +0.6% | 3 |
+| Elixir of Fire Power | +10 fire damage, 30 min | +0.7% | 18 |
+| Cerebral Cortex Compound | +25 Intellect, 1 hour | +0.6% | 14 |
 | Mana Ruby (your own gem) | restores mana, once a pull | in every run (the model always uses your gems) | conjured |
 
 <details>
@@ -488,7 +527,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | +0.2% | 6 |
+| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | +0.2% | 18 |
 
 <details>
 <summary>Where they come from</summary>
@@ -500,18 +539,18 @@ Each gain is what you lose without the item, all the others on. The gains do not
 ### Shopping list for one raid night
 
 - [ ] 2 × Flask of Supreme Power
-- [ ] 3 × Greater Arcane Elixir
-- [ ] 12 × Lobster Stew
-- [ ] 6 × Wizard Oil
-- [ ] 6 × Elixir of the Mongoose
-- [ ] 8 × Major Mana Potion
-- [ ] 6 × Elixir of Fire Power
-- [ ] 3 × Cerebral Cortex Compound (turn-in)
+- [ ] 14 × Greater Arcane Elixir
+- [ ] 26 × Lobster Stew
+- [ ] 8 × Wizard Oil
+- [ ] 18 × Elixir of the Mongoose
+- [ ] 20 × Major Mana Potion
+- [ ] 18 × Elixir of Fire Power
+- [ ] 14 × Cerebral Cortex Compound (turn-in)
 - [ ] Mana Ruby, conjured before the raid
 
 Optional (marginal or about 0 in the model):
 
-- [ ] 6 × Greater Mageblood Elixir
+- [ ] 18 × Greater Mageblood Elixir
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -550,17 +589,31 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of the Mongoose, 2 Greater Mageblood Elixir, 2 Elixir of Fire Power, 1 Greater Arcane Elixir, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil (main hand).
   - Per boss pull: 1 each of Major Mana Potion, Mana Ruby (your own gem).
+  - Per death, to put back: 1 each of Elixir of the Mongoose, Greater Mageblood Elixir, Elixir of Fire Power, Greater Arcane Elixir, Lobster Stew, Cerebral Cortex Compound.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+
+</details>
 
 </details>
 
 ## Other builds of this spec
 
+<details>
+<summary>The other builds of this spec, with their talent links</summary>
+
 - [Fire — Ignite / Heating Up](../research/raid/builds/fire-raid.md) (16/32/3, 924 DPS in a full raid) — [open the talent tree](https://talentsforever.com/mage/60/0502152000001-35500201230133031-003-12)
 - [Fire (optimized)](../research/raid/builds/opt-fire-raid-raid-dps.md) (18/31/2, 909 DPS in a full raid) — [open the talent tree](https://talentsforever.com/mage/60/0502152000003-35500101230133031-002-12)
 
+</details>
+
 ## Builds that play as a hybrid
 
+<details>
+<summary>Builds with 30+ points here that are ranked on a hybrid's page</summary>
+
 - Frostfire — Frostfire Bolt (7/31/13): 30+ points in Fire, but it plays as the [Frostfire](frostfire.md); it is ranked there
+
+</details>
 
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 14ebe87 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*

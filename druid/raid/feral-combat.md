@@ -14,6 +14,9 @@
 
 ## How to play
 
+<details open>
+<summary>The rotation, step by step</summary>
+
 **Before the pull:** **Prowl**, **Dash**.
 
 **Then press the first one that is ready**, top to bottom:
@@ -30,7 +33,12 @@ Between these, your white swings do the rest.
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
+</details>
+
 ## Why this rotation
+
+<details>
+<summary>Why it works, its caveats, and when to change it</summary>
 
 A raid cat opens from **Prowl** with **Ravage**, keeps **Rip** and **Rake** bleeding on the boss, turns mana into energy with **Shifting Power**, fills with **Shred** from behind and spends high energy on **Ferocious Bite**. This is the official simulator's own Feral rotation (again since 2026-11-20, when it beat ours by 0.8% on this build; the version of 2026-11-23 is one flat list where the earlier one picked a group by the number of targets and the points in **Blood Frenzy**, and on one boss it presses the same); the conditions it names (the lines marked "timing: see below") are explained here. In a 3-minute raid fight: **Shred** 49 casts, **Shifting Power** 22, **Rake** 19, **Rip** 12, **Ferocious Bite** 7; **Shred** 25% of the damage, white swings 23%, **Rip** 22%, **Rake** 15%.
 
@@ -57,7 +65,12 @@ A raid cat opens from **Prowl** with **Ravage**, keeps **Rip** and **Rake** blee
 - If you pull the boss off the tank, **Cower** (20 energy, 10-second cooldown) lowers your threat by a large amount.
 - If you cannot get behind the boss for the opener, skip **Prowl** and open with **Rake**.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
@@ -67,7 +80,12 @@ A raid cat opens from **Prowl** with **Ravage**, keeps **Rip** and **Rake** blee
 
 A talent marked as a tier point measures nothing in the simulator's raid fight; the build holds it for the tier it opens (or the talent it is needed for).
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>DPS, how the build was checked, and the three gear lists</summary>
 
 **How this pick was checked:** a full search on 2026-11-01 (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-10): one follows in the optimality pass.
 
@@ -88,6 +106,9 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 61.1.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -192,9 +213,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 61.9.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -348,9 +374,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 61.9.
+
+<details>
+<summary>The True BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -504,6 +535,8 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 <details>
 <summary>Open each list in the simulator</summary>
 
@@ -518,24 +551,30 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 > [!NOTE]
 > 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which.
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The seven core items give most of the gain.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one Thistle Tea each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one Thistle Tea each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 45% of them.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.8% | 6 |
-| Ground Scorpok Assay | +25 Agility, 1 hour | +2.0% | 3 |
-| Juju Power | +30 Strength, 30 min | +2.0% | 6 |
-| Dense Weightstone (main hand) | +8 weapon damage, 30 min | +1.9% | 6 |
-| Thistle Tea | restores energy, once a pull | +1.7% | 8 |
-| Flank au Poivre | +20 Agility (Well Fed), 15 min | +1.5% | 12 |
-| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.1% | 18 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.8% | 18 |
+| Ground Scorpok Assay | +25 Agility, 1 hour | +2.0% | 14 |
+| Juju Power | +30 Strength, 30 min | +2.0% | 18 |
+| Dense Weightstone (main hand) | +8 weapon damage, 30 min | +1.9% | 8 |
+| Thistle Tea | restores energy, once a pull | +1.7% | 20 |
+| Flank au Poivre | +20 Agility (Well Fed), 15 min | +1.5% | 26 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.1% | 34 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -558,8 +597,8 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Mighty Rage Potion | +60 Strength and rage, 20 sec, once a pull | +1.0% | 8 |
-| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.4% | 18 |
+| Mighty Rage Potion | +60 Strength and rage, 20 sec, once a pull | +1.0% | 20 |
+| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.4% | 34 |
 
 <details>
 <summary>Where they come from</summary>
@@ -584,15 +623,15 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 ### Shopping list for one raid night
 
-- [ ] 6 × Elixir of the Mongoose
-- [ ] 3 × Ground Scorpok Assay (turn-in)
-- [ ] 6 × Juju Power (turn-in)
-- [ ] 6 × Dense Weightstone
-- [ ] 8 × Thistle Tea
-- [ ] 12 × Flank au Poivre
-- [ ] 18 × Juju Might (turn-in)
-- [ ] 8 × Mighty Rage Potion
-- [ ] 18 × Dragonbreath Chili
+- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Ground Scorpok Assay (turn-in)
+- [ ] 18 × Juju Power (turn-in)
+- [ ] 8 × Dense Weightstone
+- [ ] 20 × Thistle Tea
+- [ ] 26 × Flank au Poivre
+- [ ] 34 × Juju Might (turn-in)
+- [ ] 20 × Mighty Rage Potion
+- [ ] 34 × Dragonbreath Chili
 
 Optional (marginal or about 0 in the model):
 
@@ -627,10 +666,17 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 0.5 Flask of Distilled Wisdom, 2 Elixir of the Mongoose, 4 Flank au Poivre, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 2 Dense Weightstone (main hand).
   - Per boss pull: 1 each of Mighty Rage Potion, Thistle Tea.
+  - Per death, to put back: 1 each of Elixir of the Mongoose, Flank au Poivre, Dragonbreath Chili, Juju Power, Juju Might, Ground Scorpok Assay.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+
+</details>
 
 </details>
 
 ## Tanking
+
+<details>
+<summary>The bear tank build, its tank value, how it was checked, and its three gear lists</summary>
 
 **[Feral Combat — Raid tank](../research/raid/builds/feral-combat-bear-preset-tank.md)** (9/32/10) — [open the talent tree](https://talentsforever.com/druid/60/050022-5023030212310112501-055-12)
 
@@ -653,6 +699,9 @@ Tank value 1.99: this build's threat and damage taken against the hand-written b
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.4.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -697,9 +746,14 @@ Tank value 1.99: this build's threat and damage taken against the hand-written b
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 61.4.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -746,9 +800,14 @@ Tank value 1.99: this build's threat and damage taken against the hand-written b
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 61.4. Here it differs from True Pre-BiS outside the raid slots, in Legs (Grovekeeper Leggings): the True BiS make chose it with its raid items in the set.
+
+<details>
+<summary>The True BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -799,31 +858,39 @@ Tank value 1.99: this build's threat and damage taken against the hand-written b
 
 - Blizzard's hotfix push 114930 (in the client's hotfix cache on 2026-12-10, after the simulator's data) changed **Enrage**: it now gives part of its rage at once and the rest over its duration. No simulator has it yet; this build casts Enrage about 4 times a fight, so its numbers here lack the earlier rage.
 
+</details>
+
 > [!NOTE]
 > **Notes on the lists**
 >
 > - Grovekeeper Leggings: its stats changed in the simulator's data after this page's (15 expertise became 15 Agility): re-chosen at the next update.
 > - 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which. Tank sets are chosen on tank value (threat and damage taken) in the community simulator, with the lists' pools and rules, the set bonuses and each list taking the list below's set when that is better; not yet for tanks: no-PvP and faction sets, a check against published lists, the hit line and the effect race (the next pass).
 
+</details>
+
 ## Consumables: raid ready (tanking)
+
+<details>
+<summary>What to bring as a tank, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The four core items give most of the gain.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.
 > The gains are tank value (threat and damage taken, weighted evenly), measured on 2026-12-12 in this page's True Pre-BiS tank set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.2% | 6 |
-| Elixir of Greater Defense | +450 armor, 1 hour | +1.4% | 3 |
-| Mighty Rage Potion | +60 Strength and rage, 20 sec, once a pull | +1.1% | 8 |
-| Juju Power | +30 Strength, 30 min | +1.1% | 6 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.2% | 18 |
+| Elixir of Greater Defense | +450 armor, 1 hour | +1.4% | 14 |
+| Mighty Rage Potion | +60 Strength and rage, 20 sec, once a pull | +1.1% | 20 |
+| Juju Power | +30 Strength, 30 min | +1.1% | 18 |
 
 Each gain is the tank value you lose without the item, all the others on: threat and damage taken, weighted evenly. The gains do not add up.
 
-Raced in the potion's place: Greater Stoneshield Potion, +4.8% tank value (much less damage taken, less threat). The page's set still drinks Mighty Rage Potion; bring Stoneshield for hard-hitting bosses.
+Raced in the potion's place: Greater Stoneshield Potion, +4.8% tank value (much less damage taken, less threat). The page's set still drinks Mighty Rage Potion; bring Stoneshield for hard-hitting bosses. It takes the potion's place on those pulls, so the night's 20 potions can be any mix of the two.
 
 <details>
 <summary>Where they come from</summary>
@@ -840,10 +907,10 @@ Raced in the potion's place: Greater Stoneshield Potion, +4.8% tank value (much 
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| R.O.I.D.S. | +25 Strength, 1 hour | +0.9% | 3 |
-| Smoked Desert Dumplings | +20 Strength (Well Fed), 15 min | +0.7% | 12 |
-| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.6% | 18 |
-| Gift of Arthas | +10 Shadow resistance, and a chance to weaken attackers (a proc), 30 min | +0.3% | 6 |
+| R.O.I.D.S. | +25 Strength, 1 hour | +0.9% | 14 |
+| Smoked Desert Dumplings | +20 Strength (Well Fed), 15 min | +0.7% | 26 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.6% | 34 |
+| Gift of Arthas | +10 Shadow resistance, and a chance to weaken attackers (a proc), 30 min | +0.3% | 18 |
 
 <details>
 <summary>Where they come from</summary>
@@ -860,8 +927,8 @@ Raced in the potion's place: Greater Stoneshield Potion, +4.8% tank value (much 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Flask of the Titans | +1,200 health, 2 hours | health (not in tank value) | 2 |
-| Rumsey Rum Black Label | +15 Stamina, 15 min | health (not in tank value) | 12 |
-| Elixir of Lesser Fortitude | +120 health, 1 hour | health (not in tank value) | 3 |
+| Rumsey Rum Black Label | +15 Stamina, 15 min | health (not in tank value) | 26 |
+| Elixir of Lesser Fortitude | +120 health, 1 hour | health (not in tank value) | 14 |
 
 Tank value counts threat and damage taken, not health, so these read no gain in the model. Health is what carries you through a spike the healers have not caught up with: keep them for the hard pulls.
 
@@ -876,17 +943,17 @@ Tank value counts threat and damage taken, not health, so these read no gain in 
 
 ### Shopping list for one raid night
 
-- [ ] 6 × Elixir of the Mongoose
-- [ ] 3 × Elixir of Greater Defense
-- [ ] 8 × Mighty Rage Potion
-- [ ] 6 × Juju Power (turn-in)
-- [ ] 3 × R.O.I.D.S. (turn-in)
-- [ ] 12 × Smoked Desert Dumplings
-- [ ] 18 × Juju Might (turn-in)
-- [ ] 6 × Gift of Arthas
+- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Elixir of Greater Defense
+- [ ] 20 × Mighty Rage Potion
+- [ ] 18 × Juju Power (turn-in)
+- [ ] 14 × R.O.I.D.S. (turn-in)
+- [ ] 26 × Smoked Desert Dumplings
+- [ ] 34 × Juju Might (turn-in)
+- [ ] 18 × Gift of Arthas
 - [ ] 2 × Flask of the Titans
-- [ ] 12 × Rumsey Rum Black Label
-- [ ] 3 × Elixir of Lesser Fortitude
+- [ ] 26 × Rumsey Rum Black Label
+- [ ] 14 × Elixir of Lesser Fortitude
 - [ ] Greater Stoneshield Potion for hard-hitting bosses (shares the potion cooldown)
 
 <details>
@@ -920,15 +987,24 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 0.5 Flask of the Titans, 2 Elixir of the Mongoose, 1 Elixir of Lesser Fortitude, 2 Gift of Arthas, 1 Elixir of Greater Defense, 4 Smoked Desert Dumplings, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 4 Rumsey Rum Black Label.
   - Per boss pull: 1 Mighty Rage Potion.
+  - Per death, to put back: 1 each of Elixir of the Mongoose, Elixir of Lesser Fortitude, Gift of Arthas, Elixir of Greater Defense, Smoked Desert Dumplings, Juju Power, Juju Might, R.O.I.D.S., Rumsey Rum Black Label.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay).
+
+</details>
 
 </details>
 
 ## Other builds of this spec
 
+<details>
+<summary>The other builds of this spec, with their talent links</summary>
+
 - [Feral Combat — Shifting Power](../research/raid/builds/feral-combat-shifting-power-raid.md) (9/33/9, 1012 DPS in a full raid) — [open the talent tree](https://talentsforever.com/druid/60/050022-55000032123012125001-054-12)
 - [Feral Combat (optimized)](../research/raid/builds/opt-feral-cat-dps-raid-dps.md) (9/30/12, 863 DPS in a full raid) — [open the talent tree](https://talentsforever.com/druid/60/050022-25000332023002125-0552-12)
 - [Feral — Cat DPS](../research/raid/builds/feral-cat-dps.md) (9/32/10, 846 DPS in a full raid) — [open the talent tree](https://talentsforever.com/druid/60/050022-55000332123002123-055-12)
 - [Feral Combat — Raid tank](../research/raid/builds/feral-combat-bear-preset-tank.md) (9/32/10) — [open the talent tree](https://talentsforever.com/druid/60/050022-5023030212310112501-055-12)
+
+</details>
 
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 14ebe87 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*

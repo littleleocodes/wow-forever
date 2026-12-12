@@ -12,6 +12,9 @@
 
 ## How to play
 
+<details open>
+<summary>The rotation, step by step</summary>
+
 **Setup, before the pull:** **Call Pet** (your cat) and send it at the boss as the fight starts; it attacks on its own, and the numbers on this page count it out all fight.
 
 **Before the pull:** **Track Beasts**, **Track Demons**, **Track Dragonkin**, **Track Elementals**, **Track Giants**, **Track Humanoids**, **Track Undead**, **Hunter's Mark**, **Aspect of the Hawk**.
@@ -36,7 +39,12 @@ Between these, **Auto Shot** keeps firing on its own.
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
+</details>
+
 ## Why this rotation
+
+<details>
+<summary>Why it works, its caveats, and when to change it</summary>
 
 Beast Mastery in a raid shoots from range with its cat out: keep **Hunter's Mark** and **Serpent Sting** on the boss, spend the cooldown **Summon Hawk** shares with **Arcane Shot** as hawk, hawk, **Arcane Shot**, fire **Aimed Shot** whenever it is ready, and use **Bestial Wrath** and **Rapid Fire** as they come up. This is the official simulator's own rotation with hawks (its turret_hawk file; since 2026-11-20, when it beat ours by 2.1% on this build). In a 3-minute raid fight: **Aimed Shot** 23 casts, **Summon Hawk** 20, **Serpent Sting** 12, **Arcane Shot** 10, **Bestial Wrath** 2, **Rapid Fire** 1; **Auto Shot** 34% of the damage, the cat's and the hawks' swings 28% (one line in the record), **Aimed Shot** 13%, **Serpent Sting** 12%, the cat's Claw 6%, **Arcane Shot** 3%, the hawks' dives 2.5%. 976 DPS in a full raid.
 
@@ -63,7 +71,12 @@ Beast Mastery in a raid shoots from range with its cat out: keep **Hunter's Mark
 - Inside 8 yards your shots and **Auto Shot** stop: step back out. **Summon Hawk** has no minimum range.
 - Short on mana: let **Aimed Shot** go first. In this build's full-raid numbers it does about 990 damage for 310 mana, **Arcane Shot** 600 for 190 (30% less since Blizzard's tuning of 2026-12-04), **Serpent Sting** 1,690 for 230.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
@@ -72,7 +85,12 @@ Beast Mastery in a raid shoots from range with its cat out: keep **Hunter's Mark
 
 A talent marked as a tier point measures nothing in the simulator's raid fight; the build holds it for the tier it opens (or the talent it is needed for).
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>DPS, how the build was checked, and the three gear lists</summary>
 
 **How this pick was checked:** a full search on 2026-10-16 (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-10): one follows in the optimality pass.
 
@@ -93,6 +111,9 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.5.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -193,9 +214,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 62.2.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -351,9 +377,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 62.4.
+
+<details>
+<summary>The True BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -511,6 +542,8 @@ This set differs from True Pre-BiS outside the raid slots, in Shoulders (Shadowc
 
 </details>
 
+</details>
+
 <details>
 <summary>Open each list in the simulator</summary>
 
@@ -534,20 +567,26 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 > - Easy Pre-BiS: Quiver or ammo pouch: Ribbly's Quiver, 14% ranged attack speed (Ribbly Screwspigot, Blackrock Depths (about 20% a run)). Ammo: Thorium Headed Arrow (the auction house; in Classic an engineer's Thorium Shells are traded for them in Ironforge and Orgrimmar: not checked in Forever).
 > - 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which.
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The three core items give most of the gain.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 45% of them.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.7% | 6 |
-| Ground Scorpok Assay | +25 Agility, 1 hour | +1.7% | 3 |
-| Flank au Poivre | +20 Agility (Well Fed), 15 min | +1.4% | 12 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.7% | 18 |
+| Ground Scorpok Assay | +25 Agility, 1 hour | +1.7% | 14 |
+| Flank au Poivre | +20 Agility (Well Fed), 15 min | +1.4% | 26 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -565,8 +604,8 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.9% | 18 |
-| Major Frenzy Potion | +80 attack power, 30 sec, once a pull | +0.6% | 8 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.9% | 34 |
+| Major Frenzy Potion | +80 attack power, 30 sec, once a pull | +0.6% | 20 |
 
 <details>
 <summary>Where they come from</summary>
@@ -578,11 +617,11 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 ### Shopping list for one raid night
 
-- [ ] 6 × Elixir of the Mongoose
-- [ ] 3 × Ground Scorpok Assay (turn-in)
-- [ ] 12 × Flank au Poivre
-- [ ] 18 × Juju Might (turn-in)
-- [ ] 8 × Major Frenzy Potion
+- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Ground Scorpok Assay (turn-in)
+- [ ] 26 × Flank au Poivre
+- [ ] 34 × Juju Might (turn-in)
+- [ ] 20 × Major Frenzy Potion
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -610,6 +649,10 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 2 Elixir of the Mongoose, 4 Flank au Poivre, 6 Juju Might, 1 Ground Scorpok Assay.
   - Per boss pull: 1 Major Frenzy Potion.
+  - Per death, to put back: 1 each of Elixir of the Mongoose, Flank au Poivre, Juju Might, Ground Scorpok Assay.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay).
+
+</details>
 
 </details>
 

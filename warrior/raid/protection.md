@@ -8,6 +8,9 @@
 
 ## How to play
 
+<details open>
+<summary>The rotation, step by step</summary>
+
 **Setup, before the pull:** **Defensive Stance**: the simulator starts the fight in it, and the rotation below assumes it.
 
 **Before the pull, then keep up all fight:** **Battle Shout**.
@@ -33,7 +36,12 @@
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
+</details>
+
 ## Why this rotation
+
+<details>
+<summary>Why it works, its caveats, and when to change it</summary>
 
 Protection tanks in **Defensive Stance** with a shield: **Shield Block** every time it is ready, **Revenge** right after it whenever it lights up, **Shield Slam** on cooldown, **Sunder Armor** in the gaps and **Heroic Strike** queued with the rage left over: at 40 rage, or at 34 when **Shield Block**, **Revenge** and **Shield Slam** are not ready. **Thunder Clap** and **Demoralizing Shout** are not on the list, and **Shield Wall** is yours to time.
 
@@ -60,7 +68,12 @@ Protection tanks in **Defensive Stance** with a shield: **Shield Block** every t
 - Press **Shield Wall** for the worst moments: an enrage, a healer down, your health low.
 - Adds: **Thunder Clap** hits up to 4 targets, **Challenging Shout** (10-minute cooldown) turns everything within 10 yards onto you for 6 seconds, and **Taunt** (8-second cooldown in Forever) takes back a single target.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
@@ -68,7 +81,12 @@ Protection tanks in **Defensive Stance** with a shield: **Shield Block** every t
 | Fury | 3 | Cruelty 3 |
 | Protection | 31 | Shield Specialization 5, Anticipation 5, Improved Revenge 3, Master of Defense 2, Defiance 3, Improved Sunder Armor 3, Concussion Blow 1, Focused Rage 3, Bastion 5, Shield Slam 1 |
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>Tank value, how the build was checked, and the three gear lists</summary>
 
 Tank value 1.02: this build's threat and damage taken against the hand-written Protection build (12/5/34) (= 1.00) in the same True Pre-BiS gear; this build: threat 1790 a second, damage taken 245 a second. A class's tank value compares builds of that class only.
 
@@ -87,6 +105,9 @@ Tank value 1.02: this build's threat and damage taken against the hand-written P
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 61.1.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -133,9 +154,14 @@ Tank value 1.02: this build's threat and damage taken against the hand-written P
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 62.4.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -184,9 +210,14 @@ Tank value 1.02: this build's threat and damage taken against the hand-written P
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 61.5. Here it differs from True Pre-BiS outside the raid slots, in Trinket (Arena Grand Master), Ranged/relic (Blackcrow): the True BiS make chose them with its raid items in the set.
+
+<details>
+<summary>The True BiS set</summary>
 
 | Slot | Item | Where it comes from | Enchant |
 |---|---|---|---|
@@ -235,33 +266,41 @@ Tank value 1.02: this build's threat and damage taken against the hand-written P
 
 </details>
 
+</details>
+
 > [!NOTE]
 > **Notes on the lists**
 >
 > - The Immovable Object: its block value changed in the simulator's data after this page's (79 to 66): re-chosen at the next update.
 > - 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which. Tank sets are chosen on tank value (threat and damage taken) in the community simulator, with the lists' pools and rules, the set bonuses and each list taking the list below's set when that is better; not yet for tanks: no-PvP and faction sets, a check against published lists, the hit line and the effect race (the next pass).
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The six core items give most of the gain.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.
 > The gains are tank value (threat and damage taken, weighted evenly), measured on 2026-12-12 in this page's True Pre-BiS tank set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.8% | 6 |
-| Ground Scorpok Assay | +25 Agility, 1 hour | +2.0% | 3 |
-| Elixir of Greater Defense | +450 armor, 1 hour | +1.8% | 3 |
-| Flank au Poivre | +20 Agility (Well Fed), 15 min | +1.6% | 12 |
-| Juju Power | +30 Strength, 30 min | +1.2% | 6 |
-| Mighty Rage Potion | +60 Strength and rage, 20 sec, once a pull | +1.2% | 8 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +2.8% | 18 |
+| Ground Scorpok Assay | +25 Agility, 1 hour | +2.0% | 14 |
+| Elixir of Greater Defense | +450 armor, 1 hour | +1.8% | 14 |
+| Flank au Poivre | +20 Agility (Well Fed), 15 min | +1.6% | 26 |
+| Juju Power | +30 Strength, 30 min | +1.2% | 18 |
+| Mighty Rage Potion | +60 Strength and rage, 20 sec, once a pull | +1.2% | 20 |
 
 Each gain is the tank value you lose without the item, all the others on: threat and damage taken, weighted evenly. The gains do not add up.
 
-Raced in the potion's place: Greater Stoneshield Potion, +6.8% tank value (much less damage taken, less threat). The page's set still drinks Mighty Rage Potion; bring Stoneshield for hard-hitting bosses.
+Raced in the potion's place: Greater Stoneshield Potion, +6.8% tank value (much less damage taken, less threat). The page's set still drinks Mighty Rage Potion; bring Stoneshield for hard-hitting bosses. It takes the potion's place on those pulls, so the night's 20 potions can be any mix of the two.
 
 <details>
 <summary>Where they come from</summary>
@@ -280,8 +319,8 @@ Raced in the potion's place: Greater Stoneshield Potion, +6.8% tank value (much 
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.7% | 18 |
-| Gift of Arthas | +10 Shadow resistance, and a chance to weaken attackers (a proc), 30 min | +0.4% | 6 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +0.7% | 34 |
+| Gift of Arthas | +10 Shadow resistance, and a chance to weaken attackers (a proc), 30 min | +0.4% | 18 |
 
 <details>
 <summary>Where they come from</summary>
@@ -296,8 +335,8 @@ Raced in the potion's place: Greater Stoneshield Potion, +6.8% tank value (much 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Flask of the Titans | +1,200 health, 2 hours | health (not in tank value) | 2 |
-| Elixir of Lesser Fortitude | +120 health, 1 hour | health (not in tank value) | 3 |
-| Rumsey Rum Black Label | +15 Stamina, 15 min | health (not in tank value) | 12 |
+| Elixir of Lesser Fortitude | +120 health, 1 hour | health (not in tank value) | 14 |
+| Rumsey Rum Black Label | +15 Stamina, 15 min | health (not in tank value) | 26 |
 
 Tank value counts threat and damage taken, not health, so these read no gain in the model. Health is what carries you through a spike the healers have not caught up with: keep them for the hard pulls.
 
@@ -312,17 +351,17 @@ Tank value counts threat and damage taken, not health, so these read no gain in 
 
 ### Shopping list for one raid night
 
-- [ ] 6 × Elixir of the Mongoose
-- [ ] 3 × Ground Scorpok Assay (turn-in)
-- [ ] 3 × Elixir of Greater Defense
-- [ ] 12 × Flank au Poivre
-- [ ] 6 × Juju Power (turn-in)
-- [ ] 8 × Mighty Rage Potion
-- [ ] 18 × Juju Might (turn-in)
-- [ ] 6 × Gift of Arthas
+- [ ] 18 × Elixir of the Mongoose
+- [ ] 14 × Ground Scorpok Assay (turn-in)
+- [ ] 14 × Elixir of Greater Defense
+- [ ] 26 × Flank au Poivre
+- [ ] 18 × Juju Power (turn-in)
+- [ ] 20 × Mighty Rage Potion
+- [ ] 34 × Juju Might (turn-in)
+- [ ] 18 × Gift of Arthas
 - [ ] 2 × Flask of the Titans
-- [ ] 3 × Elixir of Lesser Fortitude
-- [ ] 12 × Rumsey Rum Black Label
+- [ ] 14 × Elixir of Lesser Fortitude
+- [ ] 26 × Rumsey Rum Black Label
 - [ ] Greater Stoneshield Potion for hard-hitting bosses (shares the potion cooldown)
 
 <details>
@@ -356,13 +395,22 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 0.5 Flask of the Titans, 2 Elixir of the Mongoose, 1 Elixir of Lesser Fortitude, 2 Gift of Arthas, 1 Elixir of Greater Defense, 4 Flank au Poivre, 2 Juju Power, 6 Juju Might, 1 Ground Scorpok Assay, 4 Rumsey Rum Black Label.
   - Per boss pull: 1 Mighty Rage Potion.
+  - Per death, to put back: 1 each of Elixir of the Mongoose, Elixir of Lesser Fortitude, Gift of Arthas, Elixir of Greater Defense, Flank au Poivre, Juju Power, Juju Might, Ground Scorpok Assay, Rumsey Rum Black Label.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay).
+
+</details>
 
 </details>
 
 ## Other builds of this spec
 
+<details>
+<summary>The other builds of this spec, with their talent links</summary>
+
 - [Protection (optimized)](../research/raid/builds/opt-prot-tank-raid-tank.md) (8/5/38) — [open the talent tree](https://talentsforever.com/warrior/60/35-05-250530022331201351-12)
 - [Protection — Raid Tank](../research/raid/builds/prot-raid-tank.md) (12/5/34) — [open the talent tree](https://talentsforever.com/warrior/60/3500301-05-150533020311001351-12)
+
+</details>
 
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 14ebe87 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*

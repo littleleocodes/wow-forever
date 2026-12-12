@@ -13,6 +13,9 @@
 
 ## How to play
 
+<details open>
+<summary>The rotation, step by step</summary>
+
 **Setup, before the pull:** **Summon Succubus** and keep it out all fight. Keep **Demon Armor** on you.
 
 **Before the pull:** **Soul Fire**, **Immolate**.
@@ -39,7 +42,12 @@
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
+</details>
+
 ## Why this rotation
+
+<details>
+<summary>Why it works, its caveats, and when to change it</summary>
 
 Destruction in a raid keeps its dots and a bane on the boss and fills with **Incinerate**: **Bane of Doom** while its minute can still land, else **Bane of Agony** with **Amplify Curse**; **Immolate** and **Corruption** kept up; **Conflagrate** and **Shadowburn** whenever they are ready (each lights up **Shadow and Flame**: 20% more Shadow damage for 20 seconds after a Conflagrate, 20% more Fire after a Shadowburn); **Incinerate** otherwise. The Succubus stays out, **Demon Armor** is on and **Curse of the Elements** is your curse. 940 DPS in a full raid. This is the official simulator's own Destruction build and list (its Destro preset), which the page starts from since 2026-11-20.
 
@@ -66,14 +74,24 @@ Destruction in a raid keeps its dots and a bane on the boss and fills with **Inc
 - In the last seconds, **Searing Pain** in place of an **Incinerate** that would not land.
 - On two targets, **Bane of Havoc** on the second.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
 | Affliction | 18 | Improved Life Tap 2, Suppression 5, Improved Corruption 5, Improved Bane of Agony 2, Amplify Curse 1, Pandemic 3 |
 | Destruction | 33 | Bane 5, Cataclysm 3, Aftermath 5, Ruin 5, Shadowburn 1, Agonizing Flames 3, Conflagrate 1, Bane of Havoc 1 (needed for Incinerate), Fire and Brimstone 3, Shadow and Flame 5, Incinerate 1 |
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>DPS, how the build was checked, and the three gear lists</summary>
 
 **How this pick was checked:** a short check on 2026-11-20 (the simulator's build; every one-move and chain-move neighbour raced in a full raid, two rounds; nothing better) (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-10): one follows in the optimality pass.
 
@@ -94,6 +112,9 @@ Destruction in a raid keeps its dots and a bane on the boss and fills with **Inc
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.9.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -198,9 +219,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 62.9.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -351,9 +377,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 62.8.
+
+<details>
+<summary>The True BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -513,6 +544,8 @@ This set also differs from True Pre-BiS outside the raid slots, in Neck (Nacreou
 
 </details>
 
+</details>
+
 <details>
 <summary>Open each list in the simulator</summary>
 
@@ -533,11 +566,17 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 >
 > - Easy Pre-BiS: Waist: Highlander's Cloth Girdle (PvP), or Satyrmane Sash without PvP, about 0.7% less.
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The nine core items give most of the gain; the flask alone is worth about 14%.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one rune each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -545,14 +584,14 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Flask of Supreme Power | +150 spell damage, 2 hours | +14.0% | 2 |
-| Greater Arcane Elixir | +35 spell damage, 1 hour | +3.0% | 3 |
-| Major Firestone (main hand) | +21 fire damage on your weapon; your own stone | +2.8% | 6 |
-| Major Mana Potion | restores mana, once a pull | +2.7% | 8 |
-| Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.4% | 12 |
-| Wizard Oil (main hand) | +24 spell damage, 30 min | +2.0% | 6 |
-| Demonic Rune | restores mana (costs some health), once a pull | +1.9% | 8 |
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.7% | 6 |
-| Elixir of Shadow Power | +40 shadow damage, 30 min | +1.1% | 6 |
+| Greater Arcane Elixir | +35 spell damage, 1 hour | +3.0% | 14 |
+| Major Firestone (main hand) | +21 fire damage on your weapon; your own stone | +2.8% | 8 |
+| Major Mana Potion | restores mana, once a pull | +2.7% | 20 |
+| Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.4% | 26 |
+| Wizard Oil (main hand) | +24 spell damage, 30 min | +2.0% | 8 |
+| Demonic Rune | restores mana (costs some health), once a pull | +1.9% | 20 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +1.7% | 18 |
+| Elixir of Shadow Power | +40 shadow damage, 30 min | +1.1% | 18 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -578,9 +617,9 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Cerebral Cortex Compound | +25 Intellect, 1 hour | +0.7% | 3 |
-| Elixir of Fire Power | +10 fire damage, 30 min | +0.5% | 6 |
-| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | +0.5% | 6 |
+| Cerebral Cortex Compound | +25 Intellect, 1 hour | +0.7% | 14 |
+| Elixir of Fire Power | +10 fire damage, 30 min | +0.5% | 18 |
+| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | +0.5% | 18 |
 
 <details>
 <summary>Where they come from</summary>
@@ -594,17 +633,17 @@ Each gain is what you lose without the item, all the others on. The gains do not
 ### Shopping list for one raid night
 
 - [ ] 2 × Flask of Supreme Power
-- [ ] 3 × Greater Arcane Elixir
+- [ ] 14 × Greater Arcane Elixir
 - [ ] Major Firestone (conjure it before the raid)
-- [ ] 8 × Major Mana Potion
-- [ ] 12 × Lobster Stew
-- [ ] 6 × Wizard Oil
-- [ ] 8 × Demonic Rune
-- [ ] 6 × Elixir of the Mongoose
-- [ ] 6 × Elixir of Shadow Power
-- [ ] 3 × Cerebral Cortex Compound (turn-in)
-- [ ] 6 × Elixir of Fire Power
-- [ ] 6 × Greater Mageblood Elixir
+- [ ] 20 × Major Mana Potion
+- [ ] 26 × Lobster Stew
+- [ ] 8 × Wizard Oil
+- [ ] 20 × Demonic Rune
+- [ ] 18 × Elixir of the Mongoose
+- [ ] 18 × Elixir of Shadow Power
+- [ ] 14 × Cerebral Cortex Compound (turn-in)
+- [ ] 18 × Elixir of Fire Power
+- [ ] 18 × Greater Mageblood Elixir
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -636,16 +675,30 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of Fire Power, 2 Greater Mageblood Elixir, 2 Elixir of Shadow Power, 1 Greater Arcane Elixir, 2 Elixir of the Mongoose, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil (main hand).
   - Per boss pull: 1 each of Major Mana Potion, Demonic Rune.
+  - Per death, to put back: 1 each of Elixir of Fire Power, Greater Mageblood Elixir, Elixir of Shadow Power, Greater Arcane Elixir, Elixir of the Mongoose, Lobster Stew, Cerebral Cortex Compound.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+
+</details>
 
 </details>
 
 ## Other builds of this spec
 
+<details>
+<summary>The other builds of this spec, with their talent links</summary>
+
 - [Destruction — Incinerate (9/11/31)](../research/raid/builds/destruction-incinerate-raid.md) (9/11/31, 824 DPS in a full raid) — [open the talent tree](https://talentsforever.com/warlock/60/153-0050203001-0050245103101351-12)
+
+</details>
 
 ## Builds that play as a hybrid
 
+<details>
+<summary>Builds with 30+ points here that are ranked on a hybrid's page</summary>
+
 - Shadow Bolt hybrid — Fire (9/11/31): 30+ points in Destruction, but it plays as the [Shadow Bolt hybrid](shadow-bolt-hybrid.md); it is ranked there
+
+</details>
 
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 14ebe87 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*

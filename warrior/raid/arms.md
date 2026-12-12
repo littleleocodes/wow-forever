@@ -8,6 +8,9 @@
 
 ## How to play
 
+<details open>
+<summary>The rotation, step by step</summary>
+
 **Before the pull, then keep up all fight:** **Battle Stance**.
 
 **Then press the first one that is ready**, top to bottom:
@@ -25,7 +28,12 @@ Between these, your white swings do the rest.
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
+</details>
+
 ## Why this rotation
+
+<details>
+<summary>Why it works, its caveats, and when to change it</summary>
 
 Arms in a raid stays in **Battle Stance** and lives off **Overpower**. Keep **Rend** on the boss so **Bloodthrill** keeps lighting up **Overpower**, use **Slam** and **Mortal Strike** on cooldown, let **Execute** take the leftover rage below 20%, and fill every gap with **Hamstring**.
 
@@ -52,7 +60,12 @@ Arms in a raid stays in **Battle Stance** and lives off **Overpower**. Keep **Re
 - If the boss has no **Sunder Armor** and no Expose Armor, put one **Sunder Armor** on it. That is the full list's only **Sunder Armor** line; it never fired because the simulator's raid already carries the tank's 5 stacks.
 - Against Giants and Dragonkin, **Spearing Strike** deals an extra 75% of weapon damage (twice as much), so press it right after **Mortal Strike**. The simulator's boss is neither, so that order is untested.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
@@ -61,7 +74,12 @@ Arms in a raid stays in **Battle Stance** and lives off **Overpower**. Keep **Re
 
 A talent marked as a tier point measures nothing in the simulator's raid fight; the build holds it for the tier it opens (or the talent it is needed for).
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>DPS, how the build was checked, and the three gear lists</summary>
 
 **How this pick was checked:** no talent search or short check of its own in this entry's current setup; one follows in the optimality pass.
 
@@ -82,6 +100,9 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.2.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -182,9 +203,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 62.0.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -337,9 +363,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 61.9.
+
+<details>
+<summary>The True BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -499,6 +530,8 @@ This set differs from True Pre-BiS outside the raid slots, in Hands (Bloodmail G
 
 </details>
 
+</details>
+
 <details>
 <summary>Open each list in the simulator</summary>
 
@@ -518,24 +551,30 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 > - The simulator's own Arms build: 952 (+0.32% against this page's 949), level within the 0.5% the pages use.
 > - 2nd and 3rd best: each is one slot swapped, the rest of the set as listed. They were measured against the sets as made on 2026-11-27 (each item's best measurement in that pass: both seeds of 12,000 fights, else one seed, else a screen of 3,000 or 1,000 fights; a forced slot's own race on two seeds); the sets have changed in three updates since, and the combined gear run measures them again. A set bonus the swap loses is in its number where the simulator plays it, and the cell says which.
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The seven core items give most of the gain.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 45% of them.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.5% | 6 |
-| Mighty Rage Potion | +60 Strength and rage, 20 sec, once a pull | +2.6% | 8 |
-| Juju Power | +30 Strength, 30 min | +1.9% | 6 |
-| R.O.I.D.S. | +25 Strength, 1 hour | +1.6% | 3 |
-| Smoked Desert Dumplings | +20 Strength (Well Fed), 15 min | +1.2% | 12 |
-| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.1% | 18 |
-| Dense Sharpening Stone (main hand) | +8 weapon damage, 30 min | +1.1% | 6 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +3.5% | 18 |
+| Mighty Rage Potion | +60 Strength and rage, 20 sec, once a pull | +2.6% | 20 |
+| Juju Power | +30 Strength, 30 min | +1.9% | 18 |
+| R.O.I.D.S. | +25 Strength, 1 hour | +1.6% | 14 |
+| Smoked Desert Dumplings | +20 Strength (Well Fed), 15 min | +1.2% | 26 |
+| Juju Might | +40 attack power, +40 ranged attack power, 10 min | +1.1% | 34 |
+| Dense Sharpening Stone (main hand) | +8 weapon damage, 30 min | +1.1% | 8 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -558,7 +597,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.3% | 18 |
+| Dragonbreath Chili | breathes fire on your target now and then (a proc), 10 min | +0.3% | 34 |
 
 <details>
 <summary>Where they come from</summary>
@@ -571,7 +610,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Rumsey Rum Black Label | +15 Stamina, 15 min | health (not in the damage model) | 12 |
+| Rumsey Rum Black Label | +15 Stamina, 15 min | health (not in the damage model) | 26 |
 
 The damage model does not count health, so these read about 0. They are in this page's set for survival; they are optional.
 
@@ -584,18 +623,18 @@ The damage model does not count health, so these read about 0. They are in this 
 
 ### Shopping list for one raid night
 
-- [ ] 6 × Elixir of the Mongoose
-- [ ] 8 × Mighty Rage Potion
-- [ ] 6 × Juju Power (turn-in)
-- [ ] 3 × R.O.I.D.S. (turn-in)
-- [ ] 12 × Smoked Desert Dumplings
-- [ ] 18 × Juju Might (turn-in)
-- [ ] 6 × Dense Sharpening Stone
+- [ ] 18 × Elixir of the Mongoose
+- [ ] 20 × Mighty Rage Potion
+- [ ] 18 × Juju Power (turn-in)
+- [ ] 14 × R.O.I.D.S. (turn-in)
+- [ ] 26 × Smoked Desert Dumplings
+- [ ] 34 × Juju Might (turn-in)
+- [ ] 8 × Dense Sharpening Stone
 
 Optional (marginal or about 0 in the model):
 
-- [ ] 18 × Dragonbreath Chili
-- [ ] 12 × Rumsey Rum Black Label
+- [ ] 34 × Dragonbreath Chili
+- [ ] 26 × Rumsey Rum Black Label
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -625,12 +664,21 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 2 Elixir of the Mongoose, 4 Smoked Desert Dumplings, 6 Dragonbreath Chili, 2 Juju Power, 6 Juju Might, 1 R.O.I.D.S., 4 Rumsey Rum Black Label, 2 Dense Sharpening Stone (main hand).
   - Per boss pull: 1 Mighty Rage Potion.
+  - Per death, to put back: 1 each of Elixir of the Mongoose, Smoked Desert Dumplings, Dragonbreath Chili, Juju Power, Juju Might, R.O.I.D.S., Rumsey Rum Black Label.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+
+</details>
 
 </details>
 
 ## Other builds of this spec
 
+<details>
+<summary>The other builds of this spec, with their talent links</summary>
+
 - [Arms — Raid](../research/raid/builds/arms-ml-raid.md) (33/13/5, 943 DPS in a full raid) — [open the talent tree](https://talentsforever.com/warrior/60/30303213132215211-0505003-203-12)
+
+</details>
 
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 14ebe87 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*

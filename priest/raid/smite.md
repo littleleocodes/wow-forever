@@ -12,6 +12,9 @@
 
 ## How to play
 
+<details open>
+<summary>The rotation, step by step</summary>
+
 **Before the pull:** **Holy Fire**.
 
 **Talents with no line below:** **Holy Nova**: a defensive or healing spell: cast it when you need it, it is not part of the damage rotation.
@@ -36,7 +39,12 @@
 
 *The simulator's full rotation for this build, with every condition: [research rotation page](../research/raid/rotation.md).*
 
+</details>
+
 ## Why this rotation
+
+<details>
+<summary>Why it works, its caveats, and when to change it</summary>
 
 Smite in a raid keeps **Shadow Word: Pain** on the boss, fires **Mind Blast** every time it is ready, keeps **Holy Fire** burning while your mana holds, casts **Shadow Word: Death** on cooldown and **Smite** in every gap. **Power in Light** is the tree's reason: your **Smite** deals 10% more while your **Holy Fire** or **Shadow Word: Pain** is on the target. 678 DPS in a full raid against the Shadow page's 920.
 
@@ -63,7 +71,12 @@ Smite in a raid keeps **Shadow Word: Pain** on the boss, fires **Mind Blast** ev
 - If healing is tight, cast **Shadow Word: Death** only in the last 20% of the boss's health, as the simulator's rotation for fighting alone does.
 - Packs: **Holy Nova** hits everything within 10 yards and heals your party, and **Searing Light** gives each **Holy Fire** tick a 10% chance to make your next **Holy Nova** cost no mana.
 
+</details>
+
 ## Talents
+
+<details>
+<summary>Each tree's talents and ranks</summary>
 
 | Tree | Points | Talents (ranks) |
 |---|---|---|
@@ -73,7 +86,12 @@ Smite in a raid keeps **Shadow Word: Pain** on the boss, fires **Mind Blast** ev
 
 A talent marked as a tier point measures nothing in the simulator's raid fight; the build holds it for the tier it opens (or the talent it is needed for).
 
+</details>
+
 ## The numbers
+
+<details>
+<summary>DPS, how the build was checked, and the three gear lists</summary>
 
 **How this pick was checked:** a full search on 2026-11-03 (under that date's simulator and rotation); no talent search or short check yet in the current setup (since 2026-12-10): one follows in the optimality pass.
 
@@ -94,6 +112,9 @@ A talent marked as a tier point measures nothing in the simulator's raid fight; 
 #### Easy Pre-BiS
 
 *dungeons and quests: no crafted gear, no auction house, reputation up to Honored, a boss's drop at about one run in twelve or better, by live drop counts where there are enough, otherwise Classic's table at one in ten; enchants by the same idea: a common recipe (a trainer, a vendor, a reputation up to Honored) and ordinary materials.* Average item level 60.6.
+
+<details>
+<summary>The Easy Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -202,9 +223,14 @@ This list's best set holds items only one faction can use, so it is shown as the
 
 </details>
 
+</details>
+
 #### True Pre-BiS
 
 *everything in the game now that doesn't come from a raid (world bosses and the summoned Abyssal lords of Silithus count as raids): dungeons, quests, crafts, the auction house, reputation, battleground rewards, the Tier 0.5 chain; honor-rank gear in its own line below the set.* Average item level 61.9.
+
+<details>
+<summary>The True Pre-BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -363,9 +389,14 @@ If you have the rank: honor-rank gear adds nothing to this list in the simulator
 
 </details>
 
+</details>
+
 #### True BiS
 
 *True Pre-BiS plus raid drops. These lists were made before the raids opened on 2026-12-09, so the only raid drops in them are the Abyssal lords' of Silithus, which can't be killed yet as far as we know; the raids' loot comes with the next lists.* Average item level 62.2.
+
+<details>
+<summary>The True BiS set</summary>
 
 This list's best set holds items only one faction can use, so it is shown as the set each faction can wear.
 
@@ -531,6 +562,8 @@ It differs from True Pre-BiS in Finger (Elemental Focus Band, a summoned Abyssal
 
 </details>
 
+</details>
+
 <details>
 <summary>Open each list in the simulator</summary>
 
@@ -542,11 +575,17 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 
 </details>
 
+</details>
+
 ## Consumables: raid ready
+
+<details>
+<summary>What to bring, how much each adds, and the shopping list</summary>
 
 > [!TIP]
 > **The eight core items give most of the gain; the flask alone is worth about 13%.**
-> Our assumption for a raid night is 3 hours and 8 boss pulls, with every buff kept up and one potion and one rune each pull.
+> Our assumption for a raid night is 4 hours and 20 boss pulls, 10 of them wipes, with every buff kept up and put back after each death, and one potion and one rune each pull.
+> The counts are sized so you do not run out on a night of wipes; a clean night (3 hours, 10 pulls, no deaths) uses about 40% of them.
 > The gains were measured on 2026-12-12 in this page's True Pre-BiS set, 12,000 fights on two seeds.
 
 ### Core
@@ -554,13 +593,13 @@ The community's Forever simulator on the web, loaded with the gear, enchants, ta
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
 | Flask of Supreme Power | +150 spell damage, 2 hours | +12.6% | 2 |
-| Major Mana Potion | restores mana, once a pull | +6.7% | 8 |
-| Demonic Rune | restores mana (costs some health), once a pull | +3.0% | 8 |
-| Greater Arcane Elixir | +35 spell damage, 1 hour | +2.7% | 3 |
-| Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.1% | 12 |
-| Elixir of Holy Power | +40 holy damage, 30 min | +2.0% | 6 |
-| Wizard Oil (main hand) | +24 spell damage, 30 min | +1.8% | 6 |
-| Elixir of Shadow Power | +40 shadow damage, 30 min | +1.1% | 6 |
+| Major Mana Potion | restores mana, once a pull | +6.7% | 20 |
+| Demonic Rune | restores mana (costs some health), once a pull | +3.0% | 20 |
+| Greater Arcane Elixir | +35 spell damage, 1 hour | +2.7% | 14 |
+| Lobster Stew | +28 spell damage (Well Fed), 15 min | +2.1% | 26 |
+| Elixir of Holy Power | +40 holy damage, 30 min | +2.0% | 18 |
+| Wizard Oil (main hand) | +24 spell damage, 30 min | +1.8% | 8 |
+| Elixir of Shadow Power | +40 shadow damage, 30 min | +1.1% | 18 |
 
 Each gain is what you lose without the item, all the others on. The gains do not add up.
 
@@ -583,9 +622,9 @@ Each gain is what you lose without the item, all the others on. The gains do not
 
 | Item | What it does | Gain (model) | Per night |
 |---|---|---|---|
-| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +0.9% | 6 |
-| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | +0.8% | 6 |
-| Cerebral Cortex Compound | +25 Intellect, 1 hour | +0.6% | 3 |
+| Elixir of the Mongoose | +2% crit, +25 Agility, 30 min | +0.9% | 18 |
+| Greater Mageblood Elixir | +20 mana every 5 sec, 30 min | +0.8% | 18 |
+| Cerebral Cortex Compound | +25 Intellect, 1 hour | +0.6% | 14 |
 
 <details>
 <summary>Where they come from</summary>
@@ -600,16 +639,16 @@ Each gain is what you lose without the item, all the others on. The gains do not
 ### Shopping list for one raid night
 
 - [ ] 2 × Flask of Supreme Power
-- [ ] 8 × Major Mana Potion
-- [ ] 8 × Demonic Rune
-- [ ] 3 × Greater Arcane Elixir
-- [ ] 12 × Lobster Stew
-- [ ] 6 × Elixir of Holy Power
-- [ ] 6 × Wizard Oil
-- [ ] 6 × Elixir of Shadow Power
-- [ ] 6 × Elixir of the Mongoose
-- [ ] 6 × Greater Mageblood Elixir
-- [ ] 3 × Cerebral Cortex Compound (turn-in)
+- [ ] 20 × Major Mana Potion
+- [ ] 20 × Demonic Rune
+- [ ] 14 × Greater Arcane Elixir
+- [ ] 26 × Lobster Stew
+- [ ] 18 × Elixir of Holy Power
+- [ ] 8 × Wizard Oil
+- [ ] 18 × Elixir of Shadow Power
+- [ ] 18 × Elixir of the Mongoose
+- [ ] 18 × Greater Mageblood Elixir
+- [ ] 14 × Cerebral Cortex Compound (turn-in)
 
 <details>
 <summary>Not in the model: raiders carry these too</summary>
@@ -621,7 +660,7 @@ Each gain is what you lose without the item, all the others on. The gains do not
 | Free Action Potion | against stuns and roots |
 | Heavy Runecloth Bandage | between pulls |
 | Limited Invulnerability Potion | to drop a boss's attention |
-| Sacred Candle | Prayer of Fortitude, Prayer of Spirit and Prayer of Shadow Protection. In Forever each one buffs the whole raid for 1 hour, so a night takes about 3 candles a prayer. |
+| Sacred Candle | Prayer of Fortitude, Prayer of Spirit and Prayer of Shadow Protection. In Forever each one buffs the whole raid for 1 hour, and a death removes it, so a night of wipes takes about 14 candles a prayer (one an hour, and one after each wipe). |
 
 Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are public yet. We do not yet know which protection potions they call for.
 
@@ -642,12 +681,21 @@ Hyjal Summit and The Barrow Deeps opened on 2026-12-09, and no fight logs are pu
 - **Your own raid night.**
   - Per hour of raiding: 0.5 Flask of Supreme Power, 2 Elixir of Holy Power, 2 Greater Mageblood Elixir, 2 Elixir of Shadow Power, 1 Greater Arcane Elixir, 2 Elixir of the Mongoose, 4 Lobster Stew, 1 Cerebral Cortex Compound, 2 Wizard Oil (main hand).
   - Per boss pull: 1 each of Major Mana Potion, Demonic Rune.
+  - Per death, to put back: 1 each of Elixir of Holy Power, Greater Mageblood Elixir, Elixir of Shadow Power, Greater Arcane Elixir, Elixir of the Mongoose, Lobster Stew, Cerebral Cortex Compound.
+  - A flask stays through death (Forever's flask text says so); elixirs and food do not (only the flasks say they stay). A weapon oil or stone is counted as kept through death (Classic's rule; not checked in Forever). If yours is gone after a death, add one per death.
+
+</details>
 
 </details>
 
 ## Other builds of this spec
 
+<details>
+<summary>The other builds of this spec, with their talent links</summary>
+
 - [Discipline/Holy — Smite](../research/raid/builds/smite-discipline-raid.md) (31/17/3, 653 DPS in a full raid) — [open the talent tree](https://talentsforever.com/priest/60/505235231030001001-30505101002-3-12)
+
+</details>
 
 ---
 *Generated by `_reference/data/render_modes.py` on 2026-12-11 from this project's builds and simulations of the WoW: Forever beta (talent data: client build 1.60.1.71309; spell numbers: client 1.60.1.71346; raid numbers: the official wowsims/forever simulator at 14ebe87 (client 1.60.1.71346)). Simulations, not in-game measurements. Spell ranks: trainer ranks only. The class books' ranks (Grimoire of Shadow Bolt X, Tome of Frostbolt XI and the like) are not in Forever on the evidence there is (2026-11-20): in Classic every one drops in the Ruins of Ahn'Qiraj, which Forever's roadmap does not have; Wowhead's Forever pages list no source for them; the simulator's own authors leave them off by default. The raids opened on 2026-12-09, after these numbers; their loot is to be checked for class books (launch checklist). Do not hand-edit.*
