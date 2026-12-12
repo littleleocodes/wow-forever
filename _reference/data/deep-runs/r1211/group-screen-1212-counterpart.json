@@ -1,0 +1,228 @@
+{
+ "bar": 0.002,
+ "fights": 12000,
+ "lists": [
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Survival",
+   "list": "True Pre-BiS",
+   "file": "hunter-hybrid-beast-mastery-survival-prebis.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      -0.00173,
+      -0.00173
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00369,
+      -0.00455
+     ],
+     "mean": -0.00412,
+     "clears": false
+    },
+    "Enchant Weapon - Crusader on slots 14+15": {
+     "per_slot_mean": [
+      -0.00229,
+      -0.00471
+     ],
+     "slots_changed": [
+      14,
+      15
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00639,
+      -0.00766
+     ],
+     "mean": -0.00702,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 5,
+     "slots_changed": [
+      0,
+      6,
+      8,
+      14,
+      15
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00982,
+      -0.01104
+     ],
+     "mean": -0.01043,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "Easy",
+   "file": "shaman-enhancement-dungeon.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      -0.00027,
+      -0.00027
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00077,
+      -0.00093
+     ],
+     "mean": -0.00085,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 2,
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00077,
+      -0.00093
+     ],
+     "mean": -0.00085,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "list": "True Pre-BiS",
+   "file": "shaman-hybrid-elemental-enhancement-prebis.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      -0.00031,
+      -0.00031
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00272,
+      -0.00245
+     ],
+     "mean": -0.00259,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 4,
+     "slots_changed": [
+      0,
+      1,
+      8,
+      9
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00235,
+      -0.0023
+     ],
+     "mean": -0.00232,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "True Pre-BiS",
+   "file": "paladin-hybrid-holy-retribution-prebis.gear.json",
+   "results": {
+    "Arcanum of Focus on slots 0+8": {
+     "per_slot_mean": [
+      0.00066,
+      0.00066
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      0.00343,
+      0.00304
+     ],
+     "mean": 0.00324,
+     "clears": true
+    },
+    "joint: every refused change": {
+     "changes": 3,
+     "slots_changed": [
+      0,
+      8,
+      14
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.02049,
+      -0.02063
+     ],
+     "mean": -0.02056,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "True Pre-BiS",
+   "file": "paladin-retribution-prebis.gear.json",
+   "results": {
+    "Arcanum of Focus on slots 0+8": {
+     "per_slot_mean": [
+      -0.00045,
+      -0.00045
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00132,
+      -0.00131
+     ],
+     "mean": -0.00131,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 6,
+     "slots_changed": [
+      0,
+      1,
+      6,
+      8,
+      9,
+      14
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00184,
+      -0.00259
+     ],
+     "mean": -0.00221,
+     "clears": false
+    }
+   }
+  }
+ ]
+}

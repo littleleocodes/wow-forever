@@ -24,11 +24,13 @@ for c in mage paladin hunter rogue warlock druid shaman priest warrior; do
 done
 run 3-variant-daggers $R/make_lists.py rogue --variant rogue:daggers --phases lists --fresh || stop "variant rogue:daggers"
 run 3-guard-pass $L/guard_pass_1124.py --stamp || stop "guard pass"
+run 3-record-file $W/record_file_check_1211.py || stop "record against file (after the mains)"
 run 3-gains $L/remake_gains_1211.py || stop "the gains against the pushed sets"
 run 3-gains-check $L/gains_check_1211.py || stop "gains check: a main set below its pushed set on both seeds"
 for c in mage paladin hunter rogue warlock druid shaman priest warrior; do
   run 3-versions-$c $R/make_lists.py $c --only prebis --carry --phases nopvp,rank || stop "versions ($c)"
 done
+run 3-record-file-v $W/record_file_check_1211.py || stop "record against file (after the versions)"
 run 3-carried-effects $W/carried_effects_1211.py || stop "the carried sets against the effect trinkets"
 run 3-spot $W/carry_spot_1211.py || stop "the carried sets' spot test"
 rm -f $M/running

@@ -9,50 +9,49 @@
  "best_entry": "smite-dps",
  "best_dps": 648.19,
  "any_split": true,
- "date": "2026-11-25",
- "commit": "03b1a2c1e",
+ "date": "2026-12-12",
+ "commit": "9774cb9639",
  "gear": {
   "dungeon": {
    "entry": "smite-dps",
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-dungeon.gear.json",
-   "date": "2026-11-25",
+   "date": "2026-12-12",
    "chosen": "previous",
-   "ilvl": 60.6,
+   "ilvl": 60.5,
    "trinkets": [
-    "Second Wind",
-    "Zarla's Snack Pouch"
+    "Infernal Lasso",
+    "Chained Essence of Eranikus"
    ],
    "trinket_screen": {
-    "Second Wind (11819)": 1.0132,
-    "Draconic Infused Emblem (22268)": 1.0082,
-    "Zarla's Snack Pouch (276744)": 1.0082,
-    "Eye of the Beast (13968)": 1.0071,
-    "Bolt's Charged Eyeball (280032)": 1.0051,
-    "Highborne Research Tablet (260205)": 1.005,
-    "Royal Seal of Eldre'Thalas (18469)": 1.0046,
-    "Burst of Knowledge (11832)": 1.0039,
-    "Shard of the Splithooves (10659)": 1.003,
-    "Smolderweb's Eye (13213)": 1.0027,
-    "Blessed Prayer Beads (19990)": 1.0019,
-    "Enriched Seal (271903)": 1.0018,
-    "Darkspear Voodoo Seal (272061)": 1.0018,
-    "Everlook Delivery Bot (274760)": 1.0017,
-    "Rune of the Guard Captain (19120)": 1.0015,
-    "Cannonball Runner (13382)": 1.0008,
-    "Blackhand's Breadth (13965)": 1.0007,
-    "Lucky Shovelnose Tuft (280060)": 1.0006,
-    "Scalding Flamehoof (280074)": 1.0003,
-    "Enriched Seal (271905)": 1.0003,
-    "Darkspear Voodoo Seal (272059)": 1.0003,
-    "Evonice's Landin' Pilla (18951)": 1.0002,
+    "Infernal Lasso (219345)": 1.0109,
+    "Chained Essence of Eranikus (10455)": 1.0099,
+    "Draconic Infused Emblem (22268)": 1.0098,
+    "Eye of the Beast (13968)": 1.0083,
+    "Zarla's Snack Pouch (276744)": 1.0078,
+    "Second Wind (11819)": 1.0077,
+    "Cleansed Vilebranch Icon (270276)": 1.0076,
+    "Bolt's Charged Eyeball (280032)": 1.0076,
+    "Royal Seal of Eldre'Thalas (18469)": 1.0044,
+    "Highborne Research Tablet (260205)": 1.0044,
+    "Smolderweb's Eye (13213)": 1.0034,
+    "Everlook Delivery Bot (274760)": 1.0027,
+    "Burst of Knowledge (11832)": 1.0027,
+    "Golden Banana (270226)": 1.0025,
+    "Cleansed Vilebranch Medallion (270275)": 1.0018,
+    "Blessed Prayer Beads (19990)": 1.0017,
+    "Shard of the Splithooves (10659)": 1.0016,
+    "Enriched Seal (271903)": 1.0014,
+    "Scalding Flamehoof (280074)": 1.0011,
+    "Cannonball Runner (13382)": 1.0009,
+    "Blackhand's Breadth (13965)": 1.0008,
+    "Lucky Shovelnose Tuft (280060)": 1.0007,
+    "Evonice's Landin' Pilla (18951)": 1.0005,
     "Thunderbrew's Boot Flask (744)": 1.0,
     "Rune of Perfection (21565)": 0.9998,
-    "Rune of Perfection (21566)": 0.9993,
     "Guardian Talisman (1490)": 0.9983,
     "Nifty Stopwatch (2820)": 0.9983,
     "Smotts' Compass (4130)": 0.9983,
     "Glimmering Mithril Insignia (10418)": 0.9983,
-    "Chained Essence of Eranikus (10455)": 0.9983,
     "Demon's Blood (10779)": 0.9983,
     "Carrot on a Stick (11122)": 0.9983,
     "Force of Will (11810)": 0.9983,
@@ -63,19 +62,15 @@
     "Ramstein's Lightning Bolts (13515)": 0.9983,
     "Spectral Essence (13544)": 0.9983,
     "Mark of Tyranny (13966)": 0.9983,
-    "Barov Peasant Caller (14022)": 0.9983,
     "Barov Peasant Caller (14023)": 0.9983,
     "Prismcharm (15867)": 0.9983,
     "Ragged John's Neverending Cup (15873)": 0.9983,
-    "Frostwolf Insignia Rank 1 (17690)": 0.9983,
     "Stormpike Insignia Rank 1 (17691)": 0.9983,
     "Heart of Noxxion (17744)": 0.9983,
     "Mark of Resolution (17759)": 0.9983,
     "Mark of the Chosen (17774)": 0.9983,
     "Stormpike Insignia Rank 2 (17900)": 0.9983,
     "Stormpike Insignia Rank 3 (17901)": 0.9983,
-    "Frostwolf Insignia Rank 2 (17905)": 0.9983,
-    "Frostwolf Insignia Rank 3 (17906)": 0.9983,
     "Vigilance Charm (18370)": 0.9983,
     "Counterattack Lodestone (18537)": 0.9983,
     "Arena Grand Master (19024)": 0.9983,
@@ -83,34 +78,23 @@
     "Rune of the Dawn (19812)": 0.9983,
     "Hook of the Master Angler (19979)": 0.9983,
     "Talisman of Arathor (20071)": 0.9983,
-    "Defiler's Talisman (20072)": 0.9983,
-    "Defiler's Talisman (21115)": 0.9983,
-    "Defiler's Talisman (21116)": 0.9983,
-    "Talisman of Arathor (21117)": 0.9983,
-    "Talisman of Arathor (21118)": 0.9983,
-    "Talisman of Arathor (21119)": 0.9983,
-    "Defiler's Talisman (21120)": 0.9983,
     "Rune of Duty (21567)": 0.9983,
-    "Rune of Duty (21568)": 0.9983,
     "Heart of Wyrmthalak (22321)": 0.9983,
     "Hyjal Postal Clasp (260308)": 0.9983,
     "Scented Runewood Brooch (269741)": 0.9983,
-    "Volunteer's Lucky Seal (271904)": 0.9983,
     "Volunteer's Lucky Seal (271906)": 0.9983,
-    "Relentless Raider's Seal (272060)": 0.9983,
-    "Relentless Raider's Seal (272062)": 0.9983,
     "Toy Soldier (274386)": 0.9983,
     "Everlook Pathcarver (274759)": 0.9983,
     "Parachute-Priest Pager (274761)": 0.9983,
     "Lichbane (275347)": 0.9983,
     "Thaelemaches' Talisman (276337)": 0.9983,
-    "Transformative Cocoon (276895)": 0.9983,
     "Shen'dralar Relic (277559)": 0.9983,
+    "Mirage Mirror (277844)": 0.9983,
     "Behemoth Bones (280065)": 0.9983,
     "Flamebreak Talisman (280071)": 0.9983,
     "Satchel of Potions (280766)": 0.9983,
-    "Linken's Boomerang (11905)": 0.9972,
-    "Mindtap Talisman (18371)": 0.9671
+    "Linken's Boomerang (11905)": 0.9971,
+    "Mindtap Talisman (18371)": 0.9719
    },
    "names": [
     "Spellweaver's Turban",
@@ -120,44 +104,43 @@
     "The Postmaster's Tunic",
     "Sublime Wristguards",
     "Hands of Power",
-    "Frostwolf Cloth Belt",
+    "Highlander's Cloth Girdle",
     "Skyshroud Leggings",
     "The Postmaster's Treads",
+    "Songstone of Ironforge",
     "The Postmaster's Seal",
-    "Eye of Orgrimmar",
-    "Draconic Infused Emblem",
-    "Zarla's Snack Pouch",
+    "Infernal Lasso",
+    "Chained Essence of Eranikus",
     "Witchblade",
-    "Spirit of Aquementas",
+    "Obsidian Bauble",
     "Bonecreeper Stylus"
    ],
    "race_seed1": {
     "all-slots": 1.0,
-    "keep-sets-and-effects": 0.997397373775912,
-    "all-slots, stat enchants": 0.9960464546106393,
-    "all-slots, weights at the pick": 1.0,
-    "previous": 1.0007312257303478,
-    "previous+trinkets": 1.0,
-    "before the lane": 1.0002698907271956,
-    "before the lane+trinkets": 1.0,
-    "before the lane, 2h:18534": 0.9793120788648907,
-    "before the lane, 2h:18353": 0.9767718749795823,
-    "before the lane, 2h:280023": 0.9794850808447542
+    "keep-sets-and-effects": 0.9947451788690974,
+    "all-slots, stat enchants": 1.0,
+    "all-slots, weights at the pick": 1.0004218932552096,
+    "previous": 1.0,
+    "before the lane, repaired": 0.9905046713859631,
+    "before the lane, repaired+trinkets": 0.9945652861482133,
+    "before the lane, repaired, 2h:18534": 0.9748985959429072,
+    "before the lane, repaired, 2h:18353": 0.9726357697865902,
+    "before the lane, repaired, 2h:280023": 0.9754468358465427
    },
    "confirm_seed2": {
     "previous": 1.0,
-    "all-slots": 1.0006603581567581
+    "all-slots, weights at the pick": 0.9999699461600803
    },
    "weights": {
-    "StatCritRating": 0.1848,
-    "StatHasteRating": 0.2619,
-    "StatHitRating": 0.255,
-    "StatHolyDamage": 0.3272,
-    "StatIntellect": 0.1701,
-    "StatShadowDamage": 0.1631,
-    "StatSpellDamage": 0.4903,
-    "StatSpellPiercing": 0.28,
-    "StatSpirit": 0.1004
+    "StatCritRating": 0.1992,
+    "StatHasteRating": 0.2868,
+    "StatHitRating": 0.2593,
+    "StatHolyDamage": 0.3266,
+    "StatIntellect": 0.1893,
+    "StatShadowDamage": 0.1702,
+    "StatSpellDamage": 0.4968,
+    "StatSpellPiercing": 0.3025,
+    "StatSpirit": 0.0994
    },
    "evaluated_on": [
     "smite-dps: the page's pick (smite-open-raid)"
@@ -170,9 +153,9 @@
      "to": "current",
      "race_seed1": {
       "current": 1.0,
-      "2h:280023": 0.9659,
-      "2h:18534": 0.9641,
-      "2h:18353": 0.9619
+      "2h:18534": 0.9687,
+      "2h:280023": 0.9682,
+      "2h:18353": 0.9661
      }
     }
    ],
@@ -211,11 +194,11 @@
        "The Postmaster's Tunic",
        "The Postmaster's Treads"
       ],
-      "weights_loss": 7.69,
+      "weights_loss": 7.31,
       "raced": true,
       "round": 1,
-      "race_seed1": 1.0014,
-      "race_seed2": 1.0015
+      "race_seed1": 1.0044,
+      "race_seed2": 1.0036
      },
      {
       "set": "Magister's Regalia",
@@ -224,12 +207,12 @@
       "pieces": [
        "Magister's Mantle",
        "Magister's Robes",
-       "Magister's Leggings"
+       "Magister's Gloves"
       ],
-      "weights_loss": 13.62,
+      "weights_loss": 13.44,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.989
+      "race_seed1": 0.9923
      },
      {
       "set": "Magister's Regalia",
@@ -238,14 +221,14 @@
       "pieces": [
        "Magister's Mantle",
        "Magister's Robes",
-       "Magister's Leggings",
        "Magister's Gloves",
+       "Magister's Leggings",
        "Magister's Crown"
       ],
-      "weights_loss": 29.55,
+      "weights_loss": 29.02,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9688
+      "race_seed1": 0.9732
      },
      {
       "set": "Vestments of the Devout",
@@ -255,10 +238,10 @@
        "Devout Mantle",
        "Devout Sandals"
       ],
-      "weights_loss": 10.46,
+      "weights_loss": 10.64,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.98
+      "race_seed1": 0.983
      },
      {
       "set": "Vestments of the Devout",
@@ -269,10 +252,10 @@
        "Devout Sandals",
        "Devout Robe"
       ],
-      "weights_loss": 17.39,
+      "weights_loss": 17.5,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9825
+      "race_seed1": 0.9858
      },
      {
       "set": "Vestments of the Devout",
@@ -285,10 +268,10 @@
        "Devout Gloves",
        "Devout Skirt"
       ],
-      "weights_loss": 33.11,
+      "weights_loss": 33.43,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9603
+      "race_seed1": 0.9667
      },
      {
       "set": "Vestments of the Devout",
@@ -302,10 +285,10 @@
        "Devout Skirt",
        "Devout Crown"
       ],
-      "weights_loss": 44.12,
+      "weights_loss": 44.2,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9406
+      "race_seed1": 0.9473
      },
      {
       "set": "Dreadmist Raiment",
@@ -315,10 +298,10 @@
        "Dreadmist Mantle",
        "Dreadmist Sandals"
       ],
-      "weights_loss": 7.71,
+      "weights_loss": 7.97,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9859
+      "race_seed1": 0.9865
      },
      {
       "set": "Dreadmist Raiment",
@@ -329,10 +312,10 @@
        "Dreadmist Sandals",
        "Dreadmist Leggings"
       ],
-      "weights_loss": 14.09,
+      "weights_loss": 14.45,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9901
+      "race_seed1": 0.9921
      },
      {
       "set": "Dreadmist Raiment",
@@ -345,10 +328,10 @@
        "Dreadmist Mask",
        "Dreadmist Wraps"
       ],
-      "weights_loss": 30.27,
+      "weights_loss": 30.46,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9604
+      "race_seed1": 0.9629
      },
      {
       "set": "Dreadmist Raiment",
@@ -362,10 +345,10 @@
        "Dreadmist Wraps",
        "Dreadmist Robe"
       ],
-      "weights_loss": 40.8,
+      "weights_loss": 40.96,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9428
+      "race_seed1": 0.9473
      },
      {
       "set": "Ironweave Battlesuit",
@@ -375,10 +358,10 @@
        "Ironweave Bracers",
        "Ironweave Boots"
       ],
-      "weights_loss": 12.98,
+      "weights_loss": 13.17,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9872
+      "race_seed1": 0.9882
      },
      {
       "set": "Magister's Regalia",
@@ -387,12 +370,12 @@
       "pieces": [
        "Magister's Robes",
        "Magister's Mantle",
-       "Magister's Leggings"
+       "Magister's Gloves"
       ],
-      "weights_loss": 10.9,
+      "weights_loss": 10.79,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9748
+      "race_seed1": 0.9771
      },
      {
       "set": "Magister's Regalia",
@@ -401,14 +384,14 @@
       "pieces": [
        "Magister's Robes",
        "Magister's Mantle",
-       "Magister's Leggings",
        "Magister's Gloves",
+       "Magister's Leggings",
        "Magister's Crown"
       ],
-      "weights_loss": 26.83,
+      "weights_loss": 26.37,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9534
+      "race_seed1": 0.9579
      },
      {
       "set": "Vestments of the Devout",
@@ -418,10 +401,10 @@
        "Devout Sandals",
        "Devout Mantle"
       ],
-      "weights_loss": 6.18,
+      "weights_loss": 6.34,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9686
+      "race_seed1": 0.9704
      },
      {
       "set": "Vestments of the Devout",
@@ -432,10 +415,10 @@
        "Devout Mantle",
        "Devout Robe"
       ],
-      "weights_loss": 10.39,
+      "weights_loss": 10.55,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9763
+      "race_seed1": 0.9775
      },
      {
       "set": "Vestments of the Devout",
@@ -448,10 +431,10 @@
        "Devout Gloves",
        "Devout Skirt"
       ],
-      "weights_loss": 26.11,
+      "weights_loss": 26.48,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.954
+      "race_seed1": 0.9595
      },
      {
       "set": "Vestments of the Devout",
@@ -465,10 +448,10 @@
        "Devout Skirt",
        "Devout Crown"
       ],
-      "weights_loss": 37.12,
+      "weights_loss": 37.25,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9338
+      "race_seed1": 0.9404
      },
      {
       "set": "Dreadmist Raiment",
@@ -478,10 +461,10 @@
        "Dreadmist Sandals",
        "Dreadmist Mantle"
       ],
-      "weights_loss": 3.43,
+      "weights_loss": 3.67,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9735
+      "race_seed1": 0.9738
      },
      {
       "set": "Dreadmist Raiment",
@@ -492,10 +475,10 @@
        "Dreadmist Mantle",
        "Dreadmist Leggings"
       ],
-      "weights_loss": 9.81,
+      "weights_loss": 10.15,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9776
+      "race_seed1": 0.9787
      },
      {
       "set": "Dreadmist Raiment",
@@ -505,13 +488,13 @@
        "Dreadmist Sandals",
        "Dreadmist Mantle",
        "Dreadmist Leggings",
-       "Dreadmist Robe",
-       "Dreadmist Mask"
+       "Dreadmist Mask",
+       "Dreadmist Robe"
       ],
-      "weights_loss": 25.68,
+      "weights_loss": 25.77,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9486
+      "race_seed1": 0.95
      },
      {
       "set": "Dreadmist Raiment",
@@ -521,14 +504,14 @@
        "Dreadmist Sandals",
        "Dreadmist Mantle",
        "Dreadmist Leggings",
-       "Dreadmist Robe",
        "Dreadmist Mask",
+       "Dreadmist Robe",
        "Dreadmist Wraps"
       ],
-      "weights_loss": 33.8,
+      "weights_loss": 34.01,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.937
+      "race_seed1": 0.9402
      },
      {
       "set": "Ironweave Battlesuit",
@@ -538,10 +521,10 @@
        "Ironweave Boots",
        "Ironweave Bracers"
       ],
-      "weights_loss": 8.7,
+      "weights_loss": 8.87,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9759
+      "race_seed1": 0.9746
      }
     ],
     "no_bonus": [],
@@ -558,7 +541,7 @@
       "chosen_seed1": "Arcanum of Focus",
       "race_seed1": {
        "Arcanum of Focus": 1.0,
-       "Arcanum of Rapidity": 0.993
+       "Arcanum of Rapidity": 0.9932
       }
      },
      "1": {
@@ -604,7 +587,7 @@
       "chosen_seed1": "Arcanum of Focus",
       "race_seed1": {
        "Arcanum of Focus": 1.0,
-       "Arcanum of Rapidity": 0.993
+       "Arcanum of Rapidity": 0.9932
       }
      },
      "9": {
@@ -619,14 +602,14 @@
       "stat_pick": "Enchant Weapon - Mighty Spirit",
       "chosen_seed1": "Enchant Weapon - Insight",
       "race_seed1": {
-       "Enchant Weapon - Insight": 1.004,
+       "Enchant Weapon - Insight": 1.0041,
        "Enchant Weapon - Mighty Spirit": 1.0,
-       "Enchant: Fiery Blaze": 0.9969,
-       "Enchant 2H Weapon - Minor Impact": 0.9969
+       "Enchant: Fiery Blaze": 0.995,
+       "Enchant 2H Weapon - Minor Impact": 0.995
       }
      },
      "15": {
-      "item": "Spirit of Aquementas",
+      "item": "Obsidian Bauble",
       "own": null,
       "stat_pick": "Enchant Off-Hand - Wisdom",
       "chosen_seed1": "Enchant Off-Hand - Wisdom"
@@ -648,7 +631,7 @@
      {
       "slot": 6,
       "enchant": "Enchant Gloves - Healing Power",
-      "gain_over_choice_seed1": 0.0105,
+      "gain_over_choice_seed1": 0.0101,
       "why": "Enchant Gloves - Healing Power: Classic's Temple of Ahn'Qiraj formula"
      }
     ],
@@ -664,10 +647,142 @@
      "9": null,
      "14": 8216,
      "15": 7661
+    },
+    "confirm": {
+     "against": "priest-hybrid-discipline-holy-dungeon-alliance.gear.json",
+     "fights": 12000,
+     "bar": 0.002,
+     "slots": {
+      "14": {
+       "item": "Witchblade",
+       "own": "Enchant Weapon - Insight",
+       "changes": [
+        {
+         "to": "Enchant Weapon - Mighty Spirit",
+         "to_id": 2567,
+         "own_id": 8216,
+         "maps": [
+          "stat"
+         ],
+         "gain_seed1": -0.0041,
+         "gain_seed2": -0.00369,
+         "mean": -0.00389,
+         "stands": false,
+         "kind": "two enchants"
+        }
+       ]
+      }
+     },
+     "hold": {
+      "raced": {
+       "0": [
+        22267,
+        2544
+       ],
+       "1": [
+        22149,
+        8219
+       ],
+       "2": [
+        22412,
+        0
+       ],
+       "3": [
+        18350,
+        0
+       ],
+       "4": [
+        13388,
+        246
+       ],
+       "5": [
+        18497,
+        7665
+       ],
+       "6": [
+        13253,
+        0
+       ],
+       "8": [
+        13170,
+        2544
+       ],
+       "9": [
+        13391,
+        0
+       ],
+       "14": [
+        13964,
+        8216
+       ],
+       "15": [
+        11904,
+        7661
+       ]
+      },
+      "stat": {
+       "0": [
+        22267,
+        2544
+       ],
+       "1": [
+        22149,
+        8219
+       ],
+       "2": [
+        22412,
+        0
+       ],
+       "3": [
+        18350,
+        0
+       ],
+       "4": [
+        13388,
+        246
+       ],
+       "5": [
+        18497,
+        7665
+       ],
+       "6": [
+        13253,
+        0
+       ],
+       "8": [
+        13170,
+        2544
+       ],
+       "9": [
+        13391,
+        0
+       ],
+       "14": [
+        13964,
+        8216
+       ],
+       "15": [
+        11904,
+        7661
+       ]
+      }
+     },
+     "raced_after": [
+      "all-slots",
+      "keep-sets-and-effects",
+      "all-slots, stat enchants",
+      "all-slots, weights at the pick",
+      "previous",
+      "before the lane, repaired",
+      "before the lane, repaired+trinkets",
+      "before the lane, repaired, 2h:18534",
+      "before the lane, repaired, 2h:18353",
+      "before the lane, repaired, 2h:280023"
+     ]
     }
    },
    "list": "Easy Pre-BiS",
-   "rules": "lists-2026-11-25",
+   "rules": "lists-2026-12-11",
    "kinds": {
     "0": [
      "dungeon_drop_easy"
@@ -703,22 +818,22 @@
      "dungeon_drop_easy"
     ],
     "10": [
-     "dungeon_drop_easy"
-    ],
-    "11": [
      "quest"
     ],
-    "12": [
+    "11": [
      "dungeon_drop_easy"
     ],
+    "12": [
+     "quest"
+    ],
     "13": [
-     "dungeon_drop_easy"
+     "quest"
     ],
     "14": [
      "dungeon_drop_easy"
     ],
     "15": [
-     "quest"
+     "dungeon_drop_easy"
     ],
     "16": [
      "dungeon_drop_easy"
@@ -732,83 +847,80 @@
    "faction_alternatives": [
     {
      "slot": 7,
-     "item": 19090,
-     "name": "Frostwolf Cloth Belt",
-     "faction": "Horde",
-     "for": "Alliance",
-     "how": "the other side's item with the same stats",
-     "alternative": 19094,
-     "alternative_name": "Stormpike Cloth Girdle",
-     "value": 10.53,
-     "alternative_value": 10.53
+     "item": 20047,
+     "name": "Highlander's Cloth Girdle",
+     "faction": "Alliance",
+     "for": "Horde",
+     "how": "the best other item by the weights",
+     "alternative": 18740,
+     "alternative_name": "Thuzadin Sash",
+     "value": 10.88,
+     "alternative_value": 9.33
     },
     {
-     "slot": 11,
-     "item": 12545,
-     "name": "Eye of Orgrimmar",
-     "faction": "Horde",
-     "for": "Alliance",
-     "how": "the other side's item with the same stats",
-     "alternative": 12543,
-     "alternative_name": "Songstone of Ironforge",
-     "value": 10.58,
-     "alternative_value": 10.58
+     "slot": 10,
+     "item": 12543,
+     "name": "Songstone of Ironforge",
+     "faction": "Alliance",
+     "for": "Horde",
+     "how": "the best other item by the weights",
+     "alternative": 275738,
+     "alternative_name": "Jereman's Bauble",
+     "value": 10.87,
+     "alternative_value": 10.23
     }
    ],
    "pvp_alternatives": [
     {
      "slot": 7,
-     "item": 19090,
-     "name": "Frostwolf Cloth Belt",
-     "alternative": 11662,
-     "alternative_name": "Ban'thok Sash",
-     "value": 10.53,
-     "alternative_value": 10.13
+     "item": 20047,
+     "name": "Highlander's Cloth Girdle",
+     "alternative": 18740,
+     "alternative_name": "Thuzadin Sash",
+     "value": 10.88,
+     "alternative_value": 9.33
     }
    ],
    "chosen_source": "the previous set",
    "ladder_case": "own make",
    "picker_best": {
-    "name": "all-slots",
-    "seed1": 1.0,
-    "seed2": 1.0007
+    "name": "all-slots, weights at the pick",
+    "seed1": 1.0004,
+    "seed2": 1.0
    },
    "known_positives": "no known positive (the site has no list for priest Hybrid Discipline/Holy)",
    "competitors": {
     "all-slots": {
-     "seed1": 1.0,
-     "seed2": 1.0007
+     "seed1": 1.0
     },
     "keep-sets-and-effects": {
-     "seed1": 0.9974
+     "seed1": 0.9947
     },
     "all-slots, stat enchants": {
-     "seed1": 0.996
+     "seed1": 1.0
     },
     "all-slots, weights at the pick": {
-     "seed1": 1.0
-    },
-    "previous": {
-     "seed1": 1.0007,
+     "seed1": 1.0004,
      "seed2": 1.0
     },
-    "previous+trinkets": {
-     "seed1": 1.0
+    "previous": {
+     "seed1": 1.0,
+     "seed2": 1.0
     },
-    "before the lane": {
-     "seed1": 1.0003
+    "before the lane, repaired": {
+     "seed1": 0.9905
     },
-    "before the lane+trinkets": {
-     "seed1": 1.0
+    "before the lane, repaired+trinkets": {
+     "seed1": 0.9946
     },
-    "before the lane, 2h:18534": {
-     "seed1": 0.9793
+    "before the lane, repaired, 2h:18534": {
+     "seed1": 0.9749
     },
-    "before the lane, 2h:18353": {
-     "seed1": 0.9768
+    "before the lane, repaired, 2h:18353": {
+     "seed1": 0.9726
     },
-    "before the lane, 2h:280023": {
-     "seed1": 0.9795
+    "before the lane, repaired, 2h:280023": {
+     "seed1": 0.9754
     }
    },
    "bases": {
@@ -817,15 +929,15 @@
    },
    "reweigh": {
     "weights_at_pick": {
-     "StatCritRating": 0.1851,
-     "StatHasteRating": 0.1606,
-     "StatHitRating": 0.2424,
-     "StatHolyDamage": 0.3264,
-     "StatIntellect": 0.1591,
-     "StatShadowDamage": 0.163,
-     "StatSpellDamage": 0.4893,
-     "StatSpellPiercing": 0.2813,
-     "StatSpirit": 0.0977
+     "StatCritRating": 0.1938,
+     "StatHasteRating": 0.2838,
+     "StatHitRating": 0.2808,
+     "StatHolyDamage": 0.3287,
+     "StatIntellect": 0.1944,
+     "StatShadowDamage": 0.1692,
+     "StatSpellDamage": 0.4979,
+     "StatSpellPiercing": 0.2898,
+     "StatSpirit": 0.1122
     },
     "variants": [
      "all-slots, weights at the pick"
@@ -883,29 +995,42 @@
    },
    "budget": "default",
    "confirm_margin": {
-    "over": "all-slots",
-    "margin": -0.00066,
+    "over": "all-slots, weights at the pick",
+    "margin": 3e-05,
     "same_items": false,
     "close_call": true
    },
    "guard": {
-    "new_dps": 560.0,
-    "previous_dps": 559.56,
-    "repaired_slots": []
+    "new_dps": 591.63,
+    "previous_dps": 585.24,
+    "repaired_slots": [
+     7,
+     11
+    ]
    },
    "effect_items": {
     "screen": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis.gear.json",
     "screen_commit": "57df2a7a5",
     "units": [
      {
+      "swap": "Second Wind @12",
+      "round": 1,
+      "race_seed1": 0.9953
+     },
+     {
+      "swap": "Second Wind @13",
+      "round": 1,
+      "race_seed1": 0.9965
+     },
+     {
       "swap": "Draconic Infused Emblem @12",
       "round": 1,
-      "race_seed1": 0.9967
+      "race_seed1": 0.9972
      },
      {
       "swap": "Draconic Infused Emblem @13",
       "round": 1,
-      "race_seed1": 0.9998
+      "race_seed1": 0.9972
      }
     ],
     "taken": [],
@@ -924,292 +1049,67 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "55fd2e32b3de",
-   "commit": "03b1a2c1e",
-   "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
-   "miss_check": {
-    "fights": 10000,
+   "maker_fp": "32a73c8b3223",
+   "commit": "9774cb9639",
+   "keep_on_tie": {
+    "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
+    "pushed": "priest-hybrid-discipline-holy-dungeon-alliance.gear.json",
+    "fights": 12000,
+    "on": "2026-12-12",
     "dps": {
      "1": {
-      "shown": 560.0,
-      "the True Pre-BiS set in this list's pool": 541.9,
-      "the True Pre-BiS set with this list's items in the slots it does not allow": 548.1
+      "pushed": 587.02,
+      "new": 591.09
      },
      "2": {
-      "shown": 559.9,
-      "the True Pre-BiS set in this list's pool": 542.1,
-      "the True Pre-BiS set with this list's items in the slots it does not allow": 547.9
+      "pushed": 587.26,
+      "new": 591.63
      }
     },
-    "not_raced": {
-     "known": "no known positive raced in the make",
-     "previous": "the same items as the shown set"
+    "gains": [
+     0.00693,
+     0.00744
+    ],
+    "mean": 0.00718,
+    "new_main": {
+     "names": [
+      "Spellweaver's Turban",
+      "Beads of Ogre Mojo",
+      "Thuzadin Mantle",
+      "Amplifying Cloak",
+      "The Postmaster's Tunic",
+      "Sublime Wristguards",
+      "Hands of Power",
+      "Highlander's Cloth Girdle",
+      "Skyshroud Leggings",
+      "The Postmaster's Treads",
+      "Songstone of Ironforge",
+      "The Postmaster's Seal",
+      "Infernal Lasso",
+      "Chained Essence of Eranikus",
+      "Witchblade",
+      "Obsidian Bauble",
+      "Bonecreeper Stylus"
+     ],
+     "slots": [
+      7,
+      12,
+      13,
+      15
+     ],
+     "enchants": []
     },
-    "at": "2026-11-27T10:34:51"
+    "result": "the new main replaces the pushed set"
    },
-   "enchant_ties": {
-    "2": [
-     {
-      "enchant": null,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2488,
-      "name": "Chromatic Mantle of the Dawn",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     }
-    ],
-    "3": [
-     {
-      "enchant": null,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 247,
-      "name": "Enchant Cloak - Minor Agility",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 744,
-      "name": "Enchant Cloak - Lesser Protection",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 783,
-      "name": "Enchant Cloak - Minor Protection",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 848,
-      "name": "Enchant Cloak - Defense",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 884,
-      "name": "Enchant Cloak - Greater Defense",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 1889,
-      "name": "Enchant Cloak - Superior Defense",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2463,
-      "name": "Enchant Cloak - Fire Resistance",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 7667,
-      "name": "Enchant Cloak - Agility",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     }
-    ],
-    "4": [
-     {
-      "enchant": 246,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 24,
-      "name": "Enchant Chest - Minor Intellect",
-      "gains": [
-       -0.00022,
-       -0.00035
-      ]
-     },
-     {
-      "enchant": 1892,
-      "name": "Enchant Chest - Major Stamina",
-      "gains": [
-       -0.00115,
-       -0.00108
-      ]
-     },
-     {
-      "enchant": 8220,
-      "name": "Enchant Chest - Absorption",
-      "gains": [
-       -0.00115,
-       -0.00108
-      ]
-     },
-     {
-      "enchant": 8481,
-      "name": "Medium Armor Kit",
-      "gains": [
-       -0.00115,
-       -0.00108
-      ]
-     },
-     {
-      "enchant": 8484,
-      "name": "Heavy Armor Kit",
-      "gains": [
-       -0.00115,
-       -0.00108
-      ]
-     },
-     {
-      "enchant": 8487,
-      "name": "Thick Armor Kit",
-      "gains": [
-       -0.00115,
-       -0.00108
-      ]
-     },
-     {
-      "enchant": null,
-      "name": "no enchant",
-      "gains": [
-       -0.00115,
-       -0.00108
-      ]
-     }
-    ],
-    "6": [
-     {
-      "enchant": null,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 8481,
-      "name": "Medium Armor Kit",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 8484,
-      "name": "Heavy Armor Kit",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 8487,
-      "name": "Thick Armor Kit",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     }
-    ],
-    "9": [
-     {
-      "enchant": null,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 247,
-      "name": "Enchant Boots - Minor Agility",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 8204,
-      "name": "Enchant Boots - Lesser Agility",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 8481,
-      "name": "Medium Armor Kit",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 8484,
-      "name": "Heavy Armor Kit",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 8487,
-      "name": "Thick Armor Kit",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 8737,
-      "name": "Enchant Boots - Speed",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     }
-    ]
-   },
-   "enchant_optional": [
-    4
-   ]
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
   },
   "prebis": {
    "entry": "smite-dps",
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis.gear.json",
-   "date": "2026-11-25",
+   "date": "2026-12-12",
    "setting": "raid",
-   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Eye of Orgrimmar by 0.05%",
+   "chosen": "kept on a tie: the pushed set (priest-hybrid-discipline-holy-prebis-alliance.gear.json)",
    "ilvl": 61.9,
    "trinkets": [
     "Weakness Analyzer",
@@ -1236,30 +1136,30 @@
    ],
    "race_seed1": {
     "all-slots": 1.0,
-    "keep-sets-and-effects": 0.958877416765825,
-    "previous": 0.9799178864752955,
-    "before the lane, repaired": 0.9799178864752955,
-    "before the lane, repaired, 2h:20069": 1.0,
-    "before the lane, repaired, 2h:20220": 1.0,
-    "before the lane, repaired, 2h:13937": 0.9955060168849298,
-    "the dungeon set (as made)": 0.8792319864520257,
-    "the dungeon set": 0.8838931125935823,
-    "the dungeon set+trinkets": 0.892704399951937
+    "keep-sets-and-effects": 0.960312862844506,
+    "previous": 1.0,
+    "before the lane": 1.0,
+    "before the lane, pair:2243+19315": 0.9726955526583615,
+    "before the lane, pair:20070+19315": 0.9719385253755491,
+    "before the lane, pair:13964+19315": 0.9592575253850427,
+    "the dungeon set (as made)": 0.8852708208270694,
+    "the dungeon set": 0.8904462654941678,
+    "the dungeon set+trinkets": 0.8962797967307646
    },
    "confirm_seed2": {
     "previous": 1.0,
-    "all-slots": 1.0204322826540813
+    "all-slots": 1.0
    },
    "weights": {
-    "StatCritRating": 0.1968,
-    "StatHasteRating": 0.2215,
-    "StatHitRating": 0.272,
-    "StatHolyDamage": 0.3254,
-    "StatIntellect": 0.1287,
-    "StatShadowDamage": 0.171,
-    "StatSpellDamage": 0.4965,
-    "StatSpellPiercing": 0.3205,
-    "StatSpirit": 0.05
+    "StatCritRating": 0.2068,
+    "StatHasteRating": 0.268,
+    "StatHitRating": 0.3105,
+    "StatHolyDamage": 0.3234,
+    "StatIntellect": 0.1529,
+    "StatShadowDamage": 0.178,
+    "StatSpellDamage": 0.5014,
+    "StatSpellPiercing": 0.4017,
+    "StatSpirit": 0.0545
    },
    "evaluated_on": [
     "smite-dps: smite-open-raid"
@@ -1271,10 +1171,10 @@
      "from": "Hand of Edward the Odd",
      "to": "Ironbark Staff",
      "race_seed1": {
-      "2h:20069": 1.0117,
-      "2h:20220": 1.0117,
-      "2h:13937": 1.0073,
-      "current": 1.0
+      "2h:20069": 1.0119,
+      "2h:13937": 1.0085,
+      "current": 1.0,
+      "2h:18534": 0.9976
      },
      "confirm_seed2": {
       "current": 1.0,
@@ -1311,10 +1211,10 @@
        "Stormcloth Boots",
        "Stormcloth Shoulders"
       ],
-      "weights_loss": 29.18,
+      "weights_loss": 30.47,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9573
+      "race_seed1": 0.9572
      },
      {
       "set": "The Postmaster",
@@ -1325,10 +1225,10 @@
        "The Postmaster's Tunic",
        "The Postmaster's Treads"
       ],
-      "weights_loss": 12.05,
+      "weights_loss": 10.2,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9927
+      "race_seed1": 0.9924
      },
      {
       "set": "The Postmaster",
@@ -1341,10 +1241,10 @@
        "The Postmaster's Trousers",
        "The Postmaster's Band"
       ],
-      "weights_loss": 25.9,
+      "weights_loss": 24.18,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.973
+      "race_seed1": 0.9734
      },
      {
       "set": "Necropile Raiment",
@@ -1354,10 +1254,10 @@
        "Necropile Boots",
        "Necropile Robe"
       ],
-      "weights_loss": 11.82,
+      "weights_loss": 12.24,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9777
+      "race_seed1": 0.9775
      },
      {
       "set": "Necropile Raiment",
@@ -1366,12 +1266,12 @@
       "pieces": [
        "Necropile Boots",
        "Necropile Robe",
-       "Necropile Mantle"
+       "Necropile Cuffs"
       ],
-      "weights_loss": 19.19,
+      "weights_loss": 19.97,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9703
+      "race_seed1": 0.97
      },
      {
       "set": "Necropile Raiment",
@@ -1380,13 +1280,13 @@
       "pieces": [
        "Necropile Boots",
        "Necropile Robe",
-       "Necropile Mantle",
-       "Necropile Cuffs"
+       "Necropile Cuffs",
+       "Necropile Mantle"
       ],
-      "weights_loss": 26.89,
+      "weights_loss": 27.75,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9574
+      "race_seed1": 0.9585
      },
      {
       "set": "Necropile Raiment",
@@ -1395,14 +1295,14 @@
       "pieces": [
        "Necropile Boots",
        "Necropile Robe",
-       "Necropile Mantle",
        "Necropile Cuffs",
+       "Necropile Mantle",
        "Necropile Leggings"
       ],
-      "weights_loss": 36.85,
+      "weights_loss": 37.82,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9601
+      "race_seed1": 0.961
      },
      {
       "set": "Magister's Regalia",
@@ -1411,12 +1311,12 @@
       "pieces": [
        "Magister's Robes",
        "Magister's Boots",
-       "Magister's Mantle"
+       "Magister's Gloves"
       ],
       "weights_loss": 19.57,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9798
+      "race_seed1": 0.9904
      },
      {
       "set": "Magister's Regalia",
@@ -1425,14 +1325,14 @@
       "pieces": [
        "Magister's Robes",
        "Magister's Boots",
-       "Magister's Mantle",
        "Magister's Gloves",
+       "Magister's Mantle",
        "Magister's Leggings"
       ],
-      "weights_loss": 34.51,
+      "weights_loss": 34.41,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.976
+      "race_seed1": 0.9784
      },
      {
       "set": "Magister's Regalia",
@@ -1441,15 +1341,15 @@
       "pieces": [
        "Magister's Robes",
        "Magister's Boots",
-       "Magister's Mantle",
        "Magister's Gloves",
+       "Magister's Mantle",
        "Magister's Leggings",
        "Magister's Belt"
       ],
-      "weights_loss": 42.76,
+      "weights_loss": 42.66,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9641
+      "race_seed1": 0.9667
      },
      {
       "set": "Vestments of the Devout",
@@ -1459,10 +1359,10 @@
        "Devout Gloves",
        "Devout Mantle"
       ],
-      "weights_loss": 16.92,
+      "weights_loss": 17.14,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9816
+      "race_seed1": 0.9822
      },
      {
       "set": "Vestments of the Devout",
@@ -1471,12 +1371,12 @@
       "pieces": [
        "Devout Gloves",
        "Devout Mantle",
-       "Devout Bracers"
+       "Devout Robe"
       ],
-      "weights_loss": 25.7,
+      "weights_loss": 25.91,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9822
+      "race_seed1": 0.9824
      },
      {
       "set": "Vestments of the Devout",
@@ -1485,14 +1385,14 @@
       "pieces": [
        "Devout Gloves",
        "Devout Mantle",
-       "Devout Bracers",
        "Devout Robe",
+       "Devout Bracers",
        "Devout Sandals"
       ],
-      "weights_loss": 43.87,
+      "weights_loss": 44.33,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.961
+      "race_seed1": 0.9635
      },
      {
       "set": "Vestments of the Devout",
@@ -1501,15 +1401,15 @@
       "pieces": [
        "Devout Gloves",
        "Devout Mantle",
-       "Devout Bracers",
        "Devout Robe",
+       "Devout Bracers",
        "Devout Sandals",
        "Devout Belt"
       ],
-      "weights_loss": 53.61,
+      "weights_loss": 54.15,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.947
+      "race_seed1": 0.9505
      },
      {
       "set": "Dreadmist Raiment",
@@ -1517,12 +1417,12 @@
       "held": 0,
       "pieces": [
        "Dreadmist Mantle",
-       "Dreadmist Sandals"
+       "Dreadmist Belt"
       ],
-      "weights_loss": 13.92,
+      "weights_loss": 14.48,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9734
+      "race_seed1": 0.9743
      },
      {
       "set": "Dreadmist Raiment",
@@ -1530,13 +1430,13 @@
       "held": 0,
       "pieces": [
        "Dreadmist Mantle",
-       "Dreadmist Sandals",
-       "Dreadmist Belt"
+       "Dreadmist Belt",
+       "Dreadmist Sandals"
       ],
-      "weights_loss": 21.62,
+      "weights_loss": 22.37,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.975
+      "race_seed1": 0.9754
      },
      {
       "set": "Dreadmist Raiment",
@@ -1544,15 +1444,15 @@
       "held": 0,
       "pieces": [
        "Dreadmist Mantle",
-       "Dreadmist Sandals",
        "Dreadmist Belt",
-       "Dreadmist Leggings",
+       "Dreadmist Sandals",
+       "Dreadmist Wraps",
        "Dreadmist Bracers"
       ],
-      "weights_loss": 37.81,
+      "weights_loss": 38.65,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9485
+      "race_seed1": 0.9602
      },
      {
       "set": "Dreadmist Raiment",
@@ -1560,16 +1460,16 @@
       "held": 0,
       "pieces": [
        "Dreadmist Mantle",
-       "Dreadmist Sandals",
        "Dreadmist Belt",
-       "Dreadmist Leggings",
+       "Dreadmist Sandals",
+       "Dreadmist Wraps",
        "Dreadmist Bracers",
-       "Dreadmist Wraps"
+       "Dreadmist Leggings"
       ],
-      "weights_loss": 46.21,
+      "weights_loss": 46.83,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9496
+      "race_seed1": 0.9513
      },
      {
       "set": "The Highlander's Intent",
@@ -1579,10 +1479,10 @@
        "Highlander's Cloth Girdle",
        "Highlander's Epaulets"
       ],
-      "weights_loss": 9.82,
+      "weights_loss": 10.39,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9818
+      "race_seed1": 0.9824
      },
      {
       "set": "The Highlander's Intent",
@@ -1593,37 +1493,10 @@
        "Highlander's Epaulets",
        "Highlander's Cloth Boots"
       ],
-      "weights_loss": 16.31,
+      "weights_loss": 17.17,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9746
-     },
-     {
-      "set": "The Defiler's Intent",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Defiler's Cloth Girdle",
-       "Defiler's Epaulets"
-      ],
-      "weights_loss": 9.82,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9818
-     },
-     {
-      "set": "The Defiler's Intent",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Defiler's Cloth Girdle",
-       "Defiler's Epaulets",
-       "Defiler's Cloth Boots"
-      ],
-      "weights_loss": 16.31,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9746
+      "race_seed1": 0.9745
      },
      {
       "set": "Ironweave Battlesuit",
@@ -1633,10 +1506,10 @@
        "Ironweave Mantle",
        "Ironweave Boots"
       ],
-      "weights_loss": 17.16,
+      "weights_loss": 17.51,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9665
+      "race_seed1": 0.9671
      },
      {
       "set": "Ironweave Battlesuit",
@@ -1647,10 +1520,10 @@
        "Ironweave Boots",
        "Ironweave Bracers"
       ],
-      "weights_loss": 27.07,
+      "weights_loss": 27.37,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9523
+      "race_seed1": 0.9543
      },
      {
       "set": "Ironweave Battlesuit",
@@ -1663,10 +1536,10 @@
        "Ironweave Gloves",
        "Ironweave Pants"
       ],
-      "weights_loss": 49.87,
+      "weights_loss": 49.91,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9413
+      "race_seed1": 0.9441
      },
      {
       "set": "Vestments of the Virtuous",
@@ -1675,10 +1548,10 @@
       "pieces": [
        "Virtuous Cowl"
       ],
-      "weights_loss": 1.17,
+      "weights_loss": 1.02,
       "raced": true,
       "round": 1,
-      "race_seed1": 1.0079,
+      "race_seed1": 1.0096,
       "race_seed2": 1.0086
      },
      {
@@ -1690,11 +1563,11 @@
        "Virtuous Hands",
        "Virtuous Leggings"
       ],
-      "weights_loss": 4.27,
+      "weights_loss": 4.11,
       "raced": true,
       "round": 1,
-      "race_seed1": 1.0326,
-      "race_seed2": 1.0333
+      "race_seed1": 1.0335,
+      "race_seed2": 1.0323
      },
      {
       "set": "Rotmender's Raiment",
@@ -1704,10 +1577,10 @@
        "Rotmender's Treads",
        "Rotmender's Gloves"
       ],
-      "weights_loss": 23.19,
+      "weights_loss": 23.96,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9667
+      "race_seed1": 0.9662
      },
      {
       "set": "Rotmender's Raiment",
@@ -1718,7 +1591,7 @@
        "Rotmender's Gloves",
        "Rotmender's Garb"
       ],
-      "weights_loss": 36.04,
+      "weights_loss": 37.2,
       "raced": true,
       "round": 1,
       "race_seed1": 0.9451
@@ -1733,68 +1606,68 @@
        "Rotmender's Garb",
        "Rotmender's Sash"
       ],
-      "weights_loss": 50.01,
+      "weights_loss": 51.65,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9254
+      "race_seed1": 0.9257
      },
      {
       "set": "Violet Sorcerer's Vestments",
       "step": 2,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Leggings",
-       "Violet Sorcerer's Wraps"
+       "Violet Sorcerer's Wraps",
+       "Violet Sorcerer's Leggings"
       ],
-      "weights_loss": 18.06,
+      "weights_loss": 18.07,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9794
+      "race_seed1": 0.9795
      },
      {
       "set": "Violet Sorcerer's Vestments",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Wraps",
+       "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Robes"
       ],
-      "weights_loss": 27.79,
+      "weights_loss": 28.04,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9587
+      "race_seed1": 0.9601
      },
      {
       "set": "Violet Sorcerer's Vestments",
       "step": 4,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Wraps",
+       "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Robes",
        "Violet Sorcerer's Mantle"
       ],
-      "weights_loss": 39.05,
+      "weights_loss": 39.52,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9444
+      "race_seed1": 0.9468
      },
      {
       "set": "Violet Sorcerer's Vestments",
       "step": 5,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Wraps",
+       "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Robes",
        "Violet Sorcerer's Mantle",
        "Violet Sorcerer's Sandals"
       ],
-      "weights_loss": 51.11,
+      "weights_loss": 51.86,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9331
+      "race_seed1": 0.9359
      },
      {
       "set": "Stormcloth Regalia",
@@ -1805,10 +1678,10 @@
        "Stormcloth Boots",
        "Stormcloth Shoulders"
       ],
-      "weights_loss": 27.91,
+      "weights_loss": 29.29,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9273
+      "race_seed1": 0.9278
      },
      {
       "set": "The Postmaster",
@@ -1819,10 +1692,10 @@
        "The Postmaster's Tunic",
        "The Postmaster's Trousers"
       ],
-      "weights_loss": 12.05,
+      "weights_loss": 10.2,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9813
+      "race_seed1": 0.9811
      },
      {
       "set": "The Postmaster",
@@ -1835,10 +1708,10 @@
        "The Postmaster's Treads",
        "The Postmaster's Band"
       ],
-      "weights_loss": 24.08,
+      "weights_loss": 22.28,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9513
+      "race_seed1": 0.9507
      },
      {
       "set": "Necropile Raiment",
@@ -1848,10 +1721,10 @@
        "Necropile Boots",
        "Necropile Robe"
       ],
-      "weights_loss": 11.82,
+      "weights_loss": 12.24,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9646
+      "race_seed1": 0.9653
      },
      {
       "set": "Necropile Raiment",
@@ -1860,12 +1733,12 @@
       "pieces": [
        "Necropile Boots",
        "Necropile Robe",
-       "Necropile Mantle"
+       "Necropile Cuffs"
       ],
-      "weights_loss": 19.19,
+      "weights_loss": 19.97,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9488
+      "race_seed1": 0.9555
      },
      {
       "set": "Necropile Raiment",
@@ -1874,13 +1747,13 @@
       "pieces": [
        "Necropile Boots",
        "Necropile Robe",
-       "Necropile Mantle",
-       "Necropile Cuffs"
+       "Necropile Cuffs",
+       "Necropile Mantle"
       ],
-      "weights_loss": 26.89,
+      "weights_loss": 27.75,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9359
+      "race_seed1": 0.9355
      },
      {
       "set": "Necropile Raiment",
@@ -1889,14 +1762,14 @@
       "pieces": [
        "Necropile Boots",
        "Necropile Robe",
-       "Necropile Mantle",
        "Necropile Cuffs",
+       "Necropile Mantle",
        "Necropile Leggings"
       ],
-      "weights_loss": 35.03,
+      "weights_loss": 35.91,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9379
+      "race_seed1": 0.9374
      },
      {
       "set": "Magister's Regalia",
@@ -1907,10 +1780,10 @@
        "Magister's Leggings",
        "Magister's Robes"
       ],
-      "weights_loss": 18.01,
+      "weights_loss": 17.63,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9591
+      "race_seed1": 0.9589
      },
      {
       "set": "Magister's Regalia",
@@ -1923,10 +1796,10 @@
        "Magister's Boots",
        "Magister's Mantle"
       ],
-      "weights_loss": 31.41,
+      "weights_loss": 31.32,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9432
+      "race_seed1": 0.9448
      },
      {
       "set": "Magister's Regalia",
@@ -1940,10 +1813,10 @@
        "Magister's Mantle",
        "Magister's Belt"
       ],
-      "weights_loss": 39.66,
+      "weights_loss": 39.57,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9315
+      "race_seed1": 0.9334
      },
      {
       "set": "Vestments of the Devout",
@@ -1953,10 +1826,10 @@
        "Devout Gloves",
        "Devout Skirt"
       ],
-      "weights_loss": 15.05,
+      "weights_loss": 15.23,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9577
+      "race_seed1": 0.959
      },
      {
       "set": "Vestments of the Devout",
@@ -1967,10 +1840,10 @@
        "Devout Skirt",
        "Devout Mantle"
       ],
-      "weights_loss": 23.61,
+      "weights_loss": 23.99,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9517
+      "race_seed1": 0.9513
      },
      {
       "set": "Vestments of the Devout",
@@ -1980,13 +1853,13 @@
        "Devout Gloves",
        "Devout Skirt",
        "Devout Mantle",
-       "Devout Bracers",
-       "Devout Robe"
+       "Devout Robe",
+       "Devout Bracers"
       ],
-      "weights_loss": 41.21,
+      "weights_loss": 41.62,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.928
+      "race_seed1": 0.9302
      },
      {
       "set": "Vestments of the Devout",
@@ -1996,14 +1869,14 @@
        "Devout Gloves",
        "Devout Skirt",
        "Devout Mantle",
-       "Devout Bracers",
        "Devout Robe",
+       "Devout Bracers",
        "Devout Sandals"
       ],
-      "weights_loss": 50.57,
+      "weights_loss": 51.18,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9151
+      "race_seed1": 0.9176
      },
      {
       "set": "Dreadmist Raiment",
@@ -2013,10 +1886,10 @@
        "Dreadmist Leggings",
        "Dreadmist Mantle"
       ],
-      "weights_loss": 12.52,
+      "weights_loss": 12.94,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9619
+      "race_seed1": 0.9628
      },
      {
       "set": "Dreadmist Raiment",
@@ -2027,10 +1900,10 @@
        "Dreadmist Mantle",
        "Dreadmist Wraps"
       ],
-      "weights_loss": 19.64,
+      "weights_loss": 19.86,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9578
+      "race_seed1": 0.957
      },
      {
       "set": "Dreadmist Raiment",
@@ -2040,13 +1913,13 @@
        "Dreadmist Leggings",
        "Dreadmist Mantle",
        "Dreadmist Wraps",
-       "Dreadmist Sandals",
-       "Dreadmist Belt"
+       "Dreadmist Belt",
+       "Dreadmist Sandals"
       ],
-      "weights_loss": 34.96,
+      "weights_loss": 35.58,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9287
+      "race_seed1": 0.9294
      },
      {
       "set": "Dreadmist Raiment",
@@ -2056,14 +1929,14 @@
        "Dreadmist Leggings",
        "Dreadmist Mantle",
        "Dreadmist Wraps",
-       "Dreadmist Sandals",
        "Dreadmist Belt",
+       "Dreadmist Sandals",
        "Dreadmist Mask"
       ],
-      "weights_loss": 43.03,
+      "weights_loss": 43.72,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9189
+      "race_seed1": 0.9204
      },
      {
       "set": "The Highlander's Intent",
@@ -2073,10 +1946,10 @@
        "Highlander's Cloth Girdle",
        "Highlander's Epaulets"
       ],
-      "weights_loss": 9.82,
+      "weights_loss": 10.39,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.967
+      "race_seed1": 0.9678
      },
      {
       "set": "The Highlander's Intent",
@@ -2087,37 +1960,10 @@
        "Highlander's Epaulets",
        "Highlander's Cloth Boots"
       ],
-      "weights_loss": 16.31,
+      "weights_loss": 17.17,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.961
-     },
-     {
-      "set": "The Defiler's Intent",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Defiler's Cloth Girdle",
-       "Defiler's Epaulets"
-      ],
-      "weights_loss": 9.82,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.967
-     },
-     {
-      "set": "The Defiler's Intent",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Defiler's Cloth Girdle",
-       "Defiler's Epaulets",
-       "Defiler's Cloth Boots"
-      ],
-      "weights_loss": 16.31,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.961
+      "race_seed1": 0.9618
      },
      {
       "set": "Ironweave Battlesuit",
@@ -2125,26 +1971,26 @@
       "held": 0,
       "pieces": [
        "Ironweave Mantle",
-       "Ironweave Gloves"
-      ],
-      "weights_loss": 17.14,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9526
-     },
-     {
-      "set": "Ironweave Battlesuit",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Ironweave Mantle",
-       "Ironweave Gloves",
        "Ironweave Boots"
       ],
-      "weights_loss": 26.49,
+      "weights_loss": 17.51,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9316
+      "race_seed1": 0.9549
+     },
+     {
+      "set": "Ironweave Battlesuit",
+      "step": 3,
+      "held": 0,
+      "pieces": [
+       "Ironweave Mantle",
+       "Ironweave Boots",
+       "Ironweave Gloves"
+      ],
+      "weights_loss": 26.79,
+      "raced": true,
+      "round": 2,
+      "race_seed1": 0.932
      },
      {
       "set": "Ironweave Battlesuit",
@@ -2152,15 +1998,15 @@
       "held": 0,
       "pieces": [
        "Ironweave Mantle",
-       "Ironweave Gloves",
        "Ironweave Boots",
+       "Ironweave Gloves",
        "Ironweave Bracers",
        "Ironweave Pants"
       ],
-      "weights_loss": 46.77,
+      "weights_loss": 46.83,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9111
+      "race_seed1": 0.9137
      },
      {
       "set": "Rotmender's Raiment",
@@ -2170,10 +2016,10 @@
        "Rotmender's Gloves",
        "Rotmender's Treads"
       ],
-      "weights_loss": 21.92,
+      "weights_loss": 22.79,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9462
+      "race_seed1": 0.947
      },
      {
       "set": "Rotmender's Raiment",
@@ -2184,10 +2030,10 @@
        "Rotmender's Treads",
        "Rotmender's Garb"
       ],
-      "weights_loss": 34.77,
+      "weights_loss": 36.02,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9161
+      "race_seed1": 0.917
      },
      {
       "set": "Rotmender's Raiment",
@@ -2199,10 +2045,10 @@
        "Rotmender's Garb",
        "Rotmender's Sash"
       ],
-      "weights_loss": 48.74,
+      "weights_loss": 50.47,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.8962
+      "race_seed1": 0.8974
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -2212,10 +2058,10 @@
        "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Wraps"
       ],
-      "weights_loss": 14.97,
+      "weights_loss": 14.99,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9567
+      "race_seed1": 0.9581
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -2226,10 +2072,10 @@
        "Violet Sorcerer's Wraps",
        "Violet Sorcerer's Robes"
       ],
-      "weights_loss": 24.69,
+      "weights_loss": 24.95,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9319
+      "race_seed1": 0.9326
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -2241,10 +2087,10 @@
        "Violet Sorcerer's Robes",
        "Violet Sorcerer's Mantle"
       ],
-      "weights_loss": 35.95,
+      "weights_loss": 36.44,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9137
+      "race_seed1": 0.9155
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -2257,10 +2103,10 @@
        "Violet Sorcerer's Mantle",
        "Violet Sorcerer's Sandals"
       ],
-      "weights_loss": 48.02,
+      "weights_loss": 48.78,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9032
+      "race_seed1": 0.9052
      }
     ],
     "no_bonus": [
@@ -2280,7 +2126,7 @@
       "chosen_seed1": "Arcanum of Focus",
       "race_seed1": {
        "Arcanum of Focus": 1.0,
-       "Arcanum of Rapidity": 0.9938
+       "Arcanum of Rapidity": 0.994
       }
      },
      "1": {
@@ -2317,7 +2163,11 @@
       "item": "Virtuous Hands",
       "own": "Enchant Gloves - Holy Power",
       "stat_pick": "Enchant Gloves - Holy Power",
-      "chosen_seed1": "Enchant Gloves - Holy Power"
+      "chosen_seed1": "Enchant Gloves - Holy Power",
+      "race_seed1": {
+       "Enchant Gloves - Holy Power": 1.0,
+       "Enchant Gloves - Minor Haste": 0.9867
+      }
      },
      "8": {
       "item": "Virtuous Leggings",
@@ -2326,7 +2176,7 @@
       "chosen_seed1": "Arcanum of Focus",
       "race_seed1": {
        "Arcanum of Focus": 1.0,
-       "Arcanum of Rapidity": 0.9938
+       "Arcanum of Rapidity": 0.994
       }
      },
      "9": {
@@ -2342,16 +2192,16 @@
       "chosen_seed1": "Enchant 2H Weapon - Spellblasting",
       "race_seed1": {
        "Enchant 2H Weapon - Spellblasting": 1.0,
-       "Enchant Weapon - Revelation": 0.9616,
-       "Enchant Weapon - Insight": 0.9555,
-       "Weapon Counterweight": 0.9499,
-       "Enchant: Fiery Blaze": 0.9499,
-       "Enchant Weapon - Fiery Weapon": 0.9499,
-       "Enchant Weapon - Icy Chill": 0.9499,
-       "Enchant 2H Weapon - Superior Impact": 0.9499,
-       "Enchant Weapon - Lifestealing": 0.9499,
-       "Enchant Weapon - Unholy Weapon": 0.9499,
-       "Enchant Weapon - Crusader": 0.9499
+       "Enchant Weapon - Revelation": 0.9615,
+       "Enchant Weapon - Insight": 0.9552,
+       "Weapon Counterweight": 0.9515,
+       "Enchant: Fiery Blaze": 0.9515,
+       "Enchant Weapon - Fiery Weapon": 0.9515,
+       "Enchant Weapon - Icy Chill": 0.9515,
+       "Enchant 2H Weapon - Superior Impact": 0.9515,
+       "Enchant Weapon - Lifestealing": 0.9515,
+       "Enchant Weapon - Unholy Weapon": 0.9515,
+       "Enchant Weapon - Crusader": 0.9515
       }
      }
     },
@@ -2359,19 +2209,19 @@
      {
       "slot": 4,
       "enchant": "Enchant Chest - Living Stats",
-      "gain_over_choice_seed1": -0.0033,
+      "gain_over_choice_seed1": -0.0029,
       "why": "Enchant Chest - Living Stats: Forever's, no source; Greater Stats (1891) plus Nature resistance, a tie for damage"
      },
      {
       "slot": 6,
       "enchant": "Enchant Gloves - Shadow Power",
-      "gain_over_choice_seed1": -0.0048,
+      "gain_over_choice_seed1": -0.0044,
       "why": "Enchant Gloves - Shadow Power: Classic's Temple of Ahn'Qiraj formula"
      },
      {
       "slot": 6,
       "enchant": "Enchant Gloves - Healing Power",
-      "gain_over_choice_seed1": -0.0009,
+      "gain_over_choice_seed1": -0.0007,
       "why": "Enchant Gloves - Healing Power: Classic's Temple of Ahn'Qiraj formula"
      }
     ],
@@ -2386,10 +2236,114 @@
      "8": 2544,
      "9": 8492,
      "14": 7662
+    },
+    "confirm": {
+     "against": "priest-hybrid-discipline-holy-prebis-alliance.gear.json",
+     "fights": 12000,
+     "bar": 0.002,
+     "slots": {},
+     "hold": {
+      "raced": {
+       "0": [
+        226957,
+        2544
+       ],
+       "1": [
+        19426,
+        8218
+       ],
+       "2": [
+        226955,
+        0
+       ],
+       "3": [
+        272411,
+        0
+       ],
+       "4": [
+        226960,
+        8492
+       ],
+       "5": [
+        19595,
+        7665
+       ],
+       "6": [
+        226958,
+        7646
+       ],
+       "8": [
+        226956,
+        2544
+       ],
+       "9": [
+        226959,
+        8492
+       ],
+       "14": [
+        20069,
+        7662
+       ]
+      },
+      "stat": {
+       "0": [
+        226957,
+        2544
+       ],
+       "1": [
+        19426,
+        8218
+       ],
+       "2": [
+        226955,
+        0
+       ],
+       "3": [
+        272411,
+        0
+       ],
+       "4": [
+        226960,
+        8492
+       ],
+       "5": [
+        19595,
+        7665
+       ],
+       "6": [
+        226958,
+        7646
+       ],
+       "8": [
+        226956,
+        2544
+       ],
+       "9": [
+        226959,
+        8492
+       ],
+       "14": [
+        20069,
+        7662
+       ]
+      }
+     },
+     "raced_after": [
+      "all-slots",
+      "keep-sets-and-effects",
+      "previous",
+      "before the lane",
+      "before the lane, pair:2243+19315",
+      "before the lane, pair:20070+19315",
+      "before the lane, pair:13964+19315",
+      "the dungeon set (as made)",
+      "the dungeon set",
+      "the dungeon set+trinkets"
+     ]
     }
    },
    "list": "True Pre-BiS",
-   "rules": "lists-2026-11-25",
+   "rules": "lists-2026-12-11",
    "kinds": {
     "0": [
      "tier05",
@@ -2464,11 +2418,11 @@
      "name": "Songstone of Ironforge",
      "faction": "Alliance",
      "for": "Horde",
-     "how": "the other side's item with the same stats",
-     "alternative": 12545,
-     "alternative_name": "Eye of Orgrimmar",
-     "value": 10.48,
-     "alternative_value": 10.48
+     "how": "the best other item by the weights",
+     "alternative": 272406,
+     "alternative_name": "Channeler's Ring",
+     "value": 10.9,
+     "alternative_value": 9.76
     },
     {
      "slot": 14,
@@ -2476,11 +2430,11 @@
      "name": "Ironbark Staff",
      "faction": "Alliance",
      "for": "Horde",
-     "how": "the other side's item with the same stats",
-     "alternative": 20220,
-     "alternative_name": "Ironbark Staff",
-     "value": 51.13,
-     "alternative_value": 51.13
+     "how": "the best other item by the weights",
+     "alternative": 13937,
+     "alternative_name": "Headmaster's Charge",
+     "value": 52.21,
+     "alternative_value": 46.22
     }
    ],
    "pvp_alternatives": [
@@ -2490,8 +2444,8 @@
      "name": "Dryad's Wrist Bindings",
      "alternative": 18497,
      "alternative_name": "Sublime Wristguards",
-     "value": 12.3,
-     "alternative_value": 7.54
+     "value": 12.64,
+     "alternative_value": 7.87
     },
     {
      "slot": 14,
@@ -2499,8 +2453,8 @@
      "name": "Ironbark Staff",
      "alternative": 13937,
      "alternative_name": "Headmaster's Charge",
-     "value": 51.13,
-     "alternative_value": 45.69
+     "value": 52.21,
+     "alternative_value": 46.22
     }
    ],
    "currency_cost": {
@@ -2508,46 +2462,45 @@
      "Tarnished Undermine Reals": 200
     }
    },
-   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Eye of Orgrimmar by 0.05%",
-   "ladder_case": "own make",
+   "chosen_source": "kept on a tie: the pushed set (priest-hybrid-discipline-holy-prebis-alliance.gear.json)",
    "picker_best": {
     "name": "all-slots",
     "seed1": 1.0,
-    "seed2": 1.0204
+    "seed2": 1.0
    },
    "known_positives": "no known positive (the site has no list for priest Hybrid Discipline/Holy)",
    "competitors": {
     "all-slots": {
      "seed1": 1.0,
-     "seed2": 1.0204
-    },
-    "keep-sets-and-effects": {
-     "seed1": 0.9589
-    },
-    "previous": {
-     "seed1": 0.9799,
      "seed2": 1.0
     },
-    "before the lane, repaired": {
-     "seed1": 0.9799
+    "keep-sets-and-effects": {
+     "seed1": 0.9603
     },
-    "before the lane, repaired, 2h:20069": {
+    "previous": {
+     "seed1": 1.0,
+     "seed2": 1.0
+    },
+    "before the lane": {
      "seed1": 1.0
     },
-    "before the lane, repaired, 2h:20220": {
-     "seed1": 1.0
+    "before the lane, pair:2243+19315": {
+     "seed1": 0.9727
     },
-    "before the lane, repaired, 2h:13937": {
-     "seed1": 0.9955
+    "before the lane, pair:20070+19315": {
+     "seed1": 0.9719
+    },
+    "before the lane, pair:13964+19315": {
+     "seed1": 0.9593
     },
     "the dungeon set (as made)": {
-     "seed1": 0.8792
+     "seed1": 0.8853
     },
     "the dungeon set": {
-     "seed1": 0.8839
+     "seed1": 0.8904
     },
     "the dungeon set+trinkets": {
-     "seed1": 0.8927
+     "seed1": 0.8963
     }
    },
    "bases": {
@@ -2556,15 +2509,15 @@
    },
    "reweigh": {
     "weights_at_pick": {
-     "StatCritRating": 0.2001,
-     "StatHasteRating": 0.3062,
-     "StatHitRating": 0.2778,
-     "StatHolyDamage": 0.3281,
-     "StatIntellect": 0.1258,
-     "StatShadowDamage": 0.1733,
-     "StatSpellDamage": 0.5014,
-     "StatSpellPiercing": 0.3914,
-     "StatSpirit": 0.0561
+     "StatCritRating": 0.21,
+     "StatHasteRating": 0.3516,
+     "StatHitRating": 0.3171,
+     "StatHolyDamage": 0.3265,
+     "StatIntellect": 0.1279,
+     "StatShadowDamage": 0.1806,
+     "StatSpellDamage": 0.5071,
+     "StatSpellPiercing": 0.4103,
+     "StatSpirit": 0.0541
     },
     "variants": []
    },
@@ -2629,11 +2582,9 @@
    },
    "budget": "default",
    "guard": {
-    "new_dps": 648.17,
-    "previous_dps": 635.2,
-    "repaired_slots": [
-     11
-    ]
+    "new_dps": 677.71,
+    "previous_dps": 677.71,
+    "repaired_slots": []
    },
    "effect_items": {
     "screen": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis.gear.json",
@@ -2642,22 +2593,22 @@
      {
       "swap": "Second Wind @12",
       "round": 1,
-      "race_seed1": 0.9931
+      "race_seed1": 0.9908
      },
      {
       "swap": "Second Wind @13",
       "round": 1,
-      "race_seed1": 0.9966
+      "race_seed1": 0.9942
      },
      {
       "swap": "Draconic Infused Emblem @12",
       "round": 1,
-      "race_seed1": 0.994
+      "race_seed1": 0.9919
      },
      {
       "swap": "Draconic Infused Emblem @13",
       "round": 1,
-      "race_seed1": 0.9975
+      "race_seed1": 0.9953
      }
     ],
     "taken": [],
@@ -2683,308 +2634,14 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "55fd2e32b3de",
-   "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
-   "miss_check": {
-    "fights": 10000,
-    "dps": {
-     "1": {
-      "shown": 648.2
-     },
-     "2": {
-      "shown": 648.2
-     }
-    },
-    "not_raced": {
-     "known": "no known positive raced in the make",
-     "above": "the same items as the shown set",
-     "above_own_slots": "the same set as the shown one",
-     "previous": "breaks the list's rule: slot 11 Warden's Signet of Brilliance: not in True Pre-BiS"
-    },
-    "at": "2026-11-27T10:34:52"
-   },
-   "enchant_ties": {
-    "1": [
-     {
-      "enchant": 8218,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 8219,
-      "name": "Enchant Necklace - Healing Power",
-      "gains": [
-       -0.00154,
-       -0.00154
-      ]
-     }
-    ],
-    "2": [
-     {
-      "enchant": null,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2483,
-      "name": "Flame Mantle of the Dawn",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2484,
-      "name": "Frost Mantle of the Dawn",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2485,
-      "name": "Arcane Mantle of the Dawn",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2486,
-      "name": "Nature Mantle of the Dawn",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2487,
-      "name": "Shadow Mantle of the Dawn",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2488,
-      "name": "Chromatic Mantle of the Dawn",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     }
-    ],
-    "3": [
-     {
-      "enchant": null,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 247,
-      "name": "Enchant Cloak - Minor Agility",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 256,
-      "name": "Enchant Cloak - Lesser Fire Resistance",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 744,
-      "name": "Enchant Cloak - Lesser Protection",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 783,
-      "name": "Enchant Cloak - Minor Protection",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 804,
-      "name": "Enchant Cloak - Lesser Shadow Resistance",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 848,
-      "name": "Enchant Cloak - Defense",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 849,
-      "name": "Enchant Cloak - Lesser Agility",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 884,
-      "name": "Enchant Cloak - Greater Defense",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 1888,
-      "name": "Enchant Cloak - Greater Resistance",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 1889,
-      "name": "Enchant Cloak - Superior Defense",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2463,
-      "name": "Enchant Cloak - Fire Resistance",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2619,
-      "name": "Enchant Cloak - Greater Fire Resistance",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2620,
-      "name": "Enchant Cloak - Greater Nature Resistance",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 7667,
-      "name": "Enchant Cloak - Agility",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     }
-    ],
-    "4": [
-     {
-      "enchant": 8492,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 8489,
-      "name": "Mystic Thick Armor Kit",
-      "gains": [
-       -0.00077,
-       -0.00077
-      ]
-     },
-     {
-      "enchant": 8485,
-      "name": "Mystic Heavy Armor Kit",
-      "gains": [
-       -0.00154,
-       -0.00154
-      ]
-     }
-    ],
-    "8": [
-     {
-      "enchant": 2544,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 8492,
-      "name": "Mystic Rugged Armor Kit",
-      "gains": [
-       -0.00154,
-       -0.00154
-      ]
-     }
-    ],
-    "9": [
-     {
-      "enchant": 8492,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 8489,
-      "name": "Mystic Thick Armor Kit",
-      "gains": [
-       -0.00077,
-       -0.00077
-      ]
-     },
-     {
-      "enchant": 8485,
-      "name": "Mystic Heavy Armor Kit",
-      "gains": [
-       -0.00154,
-       -0.00154
-      ]
-     }
-    ]
-   },
-   "enchant_optional": [],
+   "maker_fp": "32a73c8b3223",
    "feedback_race": {
-    "fights": 12000,
-    "gains": [
-     -0.00345,
-     -0.00341
-    ]
+    "seed1": 0.0,
+    "seed2": 0.0
    },
    "before_feedback": {
-    "chosen": "all-slots",
-    "chosen_source": "the picker",
+    "chosen": "previous",
+    "chosen_source": "the previous set",
     "names": [
      "Virtuous Cowl",
      "Orb of the Darkmoon",
@@ -2996,111 +2653,67 @@
      "Belt of the Archmage",
      "Virtuous Leggings",
      "Virtuous Slippers",
-     "Elemental Focus Band",
      "Songstone of Ironforge",
+     "Maiden's Circle",
      "Weakness Analyzer",
      "Briarwood Reed",
      "Ironbark Staff",
      null,
      "Bonecreeper Stylus"
     ],
-    "ilvl": 62.2
+    "ilvl": 61.9
    },
-   "forced": {
-    "at": "2026-12-01T12:17:30",
-    "removed": 20682,
-    "removed_name": "Elemental Focus Band",
-    "slot": 10,
-    "candidates": 28,
-    "excluded": {},
-    "pre": {
-     "12545@10": -0.00435,
-     "13001@10": -0.00351,
-     "275738@10": -0.00447,
-     "22339@10": -0.00528,
-     "276073@10": -0.00481,
-     "272406@10": -0.00512,
-     "22433@10": -0.0065,
-     "288931@10": -0.00744,
-     "13392@10": -0.00754,
-     "17045@10": -0.00771,
-     "6440@10": -0.00813,
-     "19518@10": -0.00751,
-     "19522@10": -0.00751,
-     "20006@10": -0.00912,
-     "16058@10": -0.00889,
-     "7553@10": -0.00968,
-     "22334@10": -0.00947,
-     "13345@10": -0.00915,
-     "281635@10": -0.01044,
-     "11824@10": -0.01058,
-     "22257@10": -0.01269,
-     "282080@10": -0.01489,
-     "18345@10": -0.01614,
-     "6693@10": -0.01879,
-     "942@10": -0.01936,
-     "19325@10": -0.01049,
-     "18314@10": -0.01148,
-     "280015@10": -0.0136
+   "keep_on_tie": {
+    "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
+    "pushed": "priest-hybrid-discipline-holy-prebis-alliance.gear.json",
+    "fights": 12000,
+    "on": "2026-12-12",
+    "dps": {
+     "1": {
+      "pushed": 677.33,
+      "new": 677.33
+     },
+     "2": {
+      "pushed": 677.71,
+      "new": 677.71
+     }
     },
-    "screen": {
-     "12545@10": -0.00425,
-     "13001@10": -0.00338,
-     "275738@10": -0.00464,
-     "22339@10": -0.0048,
-     "276073@10": -0.00466,
-     "272406@10": -0.00484,
-     "22433@10": -0.00615,
-     "288931@10": -0.00691,
-     "13392@10": -0.00734,
-     "17045@10": -0.00763,
-     "6440@10": -0.00784,
-     "19518@10": -0.0074,
-     "19522@10": -0.0074,
-     "20006@10": -0.00859,
-     "16058@10": -0.00875,
-     "7553@10": -0.00915,
-     "22334@10": -0.00934,
-     "13345@10": -0.00914,
-     "281635@10": -0.01026,
-     "11824@10": -0.01031,
-     "22257@10": -0.01272,
-     "19325@10": -0.01012,
-     "18314@10": -0.01116
-    },
-    "seed1": {
-     "12545@10": -0.00402,
-     "13001@10": -0.00345,
-     "275738@10": -0.00463,
-     "22339@10": -0.00483,
-     "276073@10": -0.00476,
-     "272406@10": -0.00486
-    },
-    "seed2": {
-     "12545@10": -0.0039,
-     "13001@10": -0.00341,
-     "275738@10": -0.00458,
-     "22339@10": -0.00503,
-     "276073@10": -0.00467,
-     "272406@10": -0.00496
-    },
-    "winner": 13001,
-    "winner_name": "Maiden's Circle",
-    "winner_gains_vs_shown": [
-     -0.00345,
-     -0.00341
+    "gains": [
+     0.0,
+     0.0
     ],
-    "runner_up": 12545,
-    "runner_up_name": "Eye of Orgrimmar",
-    "runner_up_less": 0.00053,
-    "dps_shown": [
-     670.4006001787211,
-     670.7128482320908
-    ],
-    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
-    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Eye of Orgrimmar by 0.05%",
-    "date": "2026-12-01"
-   }
+    "mean": 0.0,
+    "new_main": {
+     "names": [
+      "Virtuous Cowl",
+      "Orb of the Darkmoon",
+      "Virtuous Epaulets",
+      "Arcanoweave Cloak",
+      "Virtuous Gown",
+      "Dryad's Wrist Bindings",
+      "Virtuous Hands",
+      "Belt of the Archmage",
+      "Virtuous Leggings",
+      "Virtuous Slippers",
+      "Songstone of Ironforge",
+      "Maiden's Circle",
+      "Weakness Analyzer",
+      "Briarwood Reed",
+      "Ironbark Staff",
+      null,
+      "Bonecreeper Stylus"
+     ],
+     "slots": [
+      10,
+      11
+     ],
+     "enchants": []
+    },
+    "result": "the pushed set is kept",
+    "swaps": []
+   },
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
   },
   "bis": {
    "entry": "smite-dps",
@@ -4922,12 +4535,12 @@
   },
   "prebis-nopvp": {
    "list": "True Pre-BiS",
-   "rules": "lists-2026-11-25",
+   "rules": "lists-2026-12-11",
    "entry": "smite-dps",
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis-nopvp.gear.json",
-   "date": "2026-11-26",
+   "date": "2026-12-12",
    "setting": "raid",
-   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Eye of Orgrimmar by 0.07%",
+   "chosen": "previous",
    "ilvl": 61.8,
    "trinkets": [
     "Weakness Analyzer",
@@ -4954,29 +4567,29 @@
    ],
    "race_seed1": {
     "all-slots": 1.0,
-    "keep-sets-and-effects": 0.9538897075151926,
-    "previous, repaired": 0.9781846563897215,
-    "before the lane, repaired": 0.9781846563897215,
-    "before the lane, repaired, 2h:13937": 1.0,
-    "before the lane, repaired, 2h:18534": 0.9900619284455311,
-    "before the lane, repaired, 2h:22335": 0.9886354070777803,
+    "keep-sets-and-effects": 0.955810013108498,
+    "previous": 1.0,
+    "before the lane": 1.0,
+    "before the lane, pair:2243+11904": 0.9712079896662582,
+    "before the lane, pair:13964+11904": 0.9575217665246492,
+    "before the lane, pair:18048+11904": 0.9552165938815291,
     "known: the full True Pre-BiS set, slot by slot without PvP": 1.0
    },
    "confirm_seed2": {
-    "keep-sets-and-effects": 1.0,
-    "all-slots": 1.0482202021740543,
-    "known: the full True Pre-BiS set, slot by slot without PvP": 1.0482202021740543
+    "previous": 1.0,
+    "all-slots": 1.0,
+    "known: the full True Pre-BiS set, slot by slot without PvP": 1.0
    },
    "weights": {
-    "StatCritRating": 0.1916,
-    "StatHasteRating": 0.2162,
-    "StatHitRating": 0.279,
-    "StatHolyDamage": 0.3262,
-    "StatIntellect": 0.1187,
-    "StatShadowDamage": 0.1717,
-    "StatSpellDamage": 0.4979,
-    "StatSpellPiercing": 0.3172,
-    "StatSpirit": 0.0457
+    "StatCritRating": 0.2068,
+    "StatHasteRating": 0.268,
+    "StatHitRating": 0.3105,
+    "StatHolyDamage": 0.3234,
+    "StatIntellect": 0.1529,
+    "StatShadowDamage": 0.178,
+    "StatSpellDamage": 0.5014,
+    "StatSpellPiercing": 0.4017,
+    "StatSpirit": 0.0545
    },
    "weapons": [
     {
@@ -4985,14 +4598,14 @@
      "from": "Hand of Edward the Odd",
      "to": "Headmaster's Charge",
      "race_seed1": {
-      "2h:13937": 1.015,
-      "2h:18534": 1.0035,
-      "2h:22335": 1.0023,
+      "2h:13937": 1.0149,
+      "2h:18534": 1.004,
+      "2h:22335": 1.0015,
       "current": 1.0
      },
      "confirm_seed2": {
       "current": 1.0,
-      "2h:13937": 1.0152
+      "2h:13937": 1.0146
      }
     }
    ],
@@ -5021,14 +4634,14 @@
       "step": 3,
       "held": 0,
       "pieces": [
-       "Stormcloth Boots",
        "Stormcloth Gloves",
+       "Stormcloth Boots",
        "Stormcloth Shoulders"
       ],
-      "weights_loss": 28.99,
+      "weights_loss": 30.45,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9584
+      "race_seed1": 0.9568
      },
      {
       "set": "The Postmaster",
@@ -5037,12 +4650,12 @@
       "pieces": [
        "The Postmaster's Seal",
        "The Postmaster's Tunic",
-       "The Postmaster's Treads"
+       "The Postmaster's Trousers"
       ],
-      "weights_loss": 12.04,
+      "weights_loss": 10.2,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9925
+      "race_seed1": 0.9942
      },
      {
       "set": "The Postmaster",
@@ -5051,14 +4664,14 @@
       "pieces": [
        "The Postmaster's Seal",
        "The Postmaster's Tunic",
-       "The Postmaster's Treads",
        "The Postmaster's Trousers",
+       "The Postmaster's Treads",
        "The Postmaster's Band"
       ],
-      "weights_loss": 25.65,
+      "weights_loss": 23.66,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9748
+      "race_seed1": 0.9749
      },
      {
       "set": "Necropile Raiment",
@@ -5068,10 +4681,10 @@
        "Necropile Cuffs",
        "Necropile Boots"
       ],
-      "weights_loss": 8.2,
+      "weights_loss": 8.44,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9841
+      "race_seed1": 0.9838
      },
      {
       "set": "Necropile Raiment",
@@ -5082,10 +4695,10 @@
        "Necropile Boots",
        "Necropile Robe"
       ],
-      "weights_loss": 14.66,
+      "weights_loss": 15.18,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9765
+      "race_seed1": 0.9767
      },
      {
       "set": "Necropile Raiment",
@@ -5097,10 +4710,10 @@
        "Necropile Robe",
        "Necropile Mantle"
       ],
-      "weights_loss": 22.14,
+      "weights_loss": 23.04,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9655
+      "race_seed1": 0.9658
      },
      {
       "set": "Necropile Raiment",
@@ -5113,10 +4726,10 @@
        "Necropile Mantle",
        "Necropile Leggings"
       ],
-      "weights_loss": 31.83,
+      "weights_loss": 32.57,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9702
+      "race_seed1": 0.9705
      },
      {
       "set": "Magister's Regalia",
@@ -5127,10 +4740,10 @@
        "Magister's Robes",
        "Magister's Boots"
       ],
-      "weights_loss": 17.75,
+      "weights_loss": 17.51,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9807
+      "race_seed1": 0.9812
      },
      {
       "set": "Magister's Regalia",
@@ -5140,10 +4753,10 @@
        "Magister's Bindings",
        "Magister's Robes",
        "Magister's Boots",
-       "Magister's Mantle",
-       "Magister's Gloves"
+       "Magister's Gloves",
+       "Magister's Leggings"
       ],
-      "weights_loss": 31.93,
+      "weights_loss": 31.65,
       "raced": true,
       "round": 1,
       "race_seed1": 0.9795
@@ -5156,14 +4769,14 @@
        "Magister's Bindings",
        "Magister's Robes",
        "Magister's Boots",
-       "Magister's Mantle",
        "Magister's Gloves",
-       "Magister's Leggings"
+       "Magister's Leggings",
+       "Magister's Mantle"
       ],
-      "weights_loss": 39.55,
+      "weights_loss": 38.86,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9687
+      "race_seed1": 0.971
      },
      {
       "set": "Vestments of the Devout",
@@ -5173,10 +4786,10 @@
        "Devout Bracers",
        "Devout Gloves"
       ],
-      "weights_loss": 12.47,
+      "weights_loss": 12.53,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9914
+      "race_seed1": 0.9908
      },
      {
       "set": "Vestments of the Devout",
@@ -5185,12 +4798,12 @@
       "pieces": [
        "Devout Bracers",
        "Devout Gloves",
-       "Devout Mantle"
+       "Devout Robe"
       ],
-      "weights_loss": 21.25,
+      "weights_loss": 21.35,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9901
+      "race_seed1": 0.9882
      },
      {
       "set": "Vestments of the Devout",
@@ -5199,14 +4812,14 @@
       "pieces": [
        "Devout Bracers",
        "Devout Gloves",
-       "Devout Mantle",
        "Devout Robe",
-       "Devout Sandals"
+       "Devout Mantle",
+       "Devout Skirt"
       ],
-      "weights_loss": 39.49,
+      "weights_loss": 39.63,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9684
+      "race_seed1": 0.9706
      },
      {
       "set": "Vestments of the Devout",
@@ -5215,15 +4828,15 @@
       "pieces": [
        "Devout Bracers",
        "Devout Gloves",
-       "Devout Mantle",
        "Devout Robe",
-       "Devout Sandals",
-       "Devout Skirt"
+       "Devout Mantle",
+       "Devout Skirt",
+       "Devout Sandals"
       ],
-      "weights_loss": 49.03,
+      "weights_loss": 49.19,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9548
+      "race_seed1": 0.9571
      },
      {
       "set": "Dreadmist Raiment",
@@ -5233,10 +4846,10 @@
        "Dreadmist Bracers",
        "Dreadmist Mantle"
       ],
-      "weights_loss": 9.83,
+      "weights_loss": 10.16,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9807
+      "race_seed1": 0.9808
      },
      {
       "set": "Dreadmist Raiment",
@@ -5245,12 +4858,12 @@
       "pieces": [
        "Dreadmist Bracers",
        "Dreadmist Mantle",
-       "Dreadmist Sandals"
+       "Dreadmist Leggings"
       ],
-      "weights_loss": 17.37,
+      "weights_loss": 17.8,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.982
+      "race_seed1": 0.9845
      },
      {
       "set": "Dreadmist Raiment",
@@ -5259,14 +4872,14 @@
       "pieces": [
        "Dreadmist Bracers",
        "Dreadmist Mantle",
-       "Dreadmist Sandals",
+       "Dreadmist Leggings",
        "Dreadmist Belt",
-       "Dreadmist Leggings"
+       "Dreadmist Sandals"
       ],
-      "weights_loss": 32.8,
+      "weights_loss": 33.4,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9584
+      "race_seed1": 0.9594
      },
      {
       "set": "Dreadmist Raiment",
@@ -5275,15 +4888,15 @@
       "pieces": [
        "Dreadmist Bracers",
        "Dreadmist Mantle",
-       "Dreadmist Sandals",
-       "Dreadmist Belt",
        "Dreadmist Leggings",
+       "Dreadmist Belt",
+       "Dreadmist Sandals",
        "Dreadmist Wraps"
       ],
-      "weights_loss": 41.19,
+      "weights_loss": 41.49,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9581
+      "race_seed1": 0.96
      },
      {
       "set": "Ironweave Battlesuit",
@@ -5293,7 +4906,7 @@
        "Ironweave Bracers",
        "Ironweave Mantle"
       ],
-      "weights_loss": 12.98,
+      "weights_loss": 13.41,
       "raced": true,
       "round": 1,
       "race_seed1": 0.9741
@@ -5307,10 +4920,10 @@
        "Ironweave Mantle",
        "Ironweave Boots"
       ],
-      "weights_loss": 22.19,
+      "weights_loss": 22.58,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.96
+      "race_seed1": 0.9613
      },
      {
       "set": "Ironweave Battlesuit",
@@ -5323,10 +4936,10 @@
        "Ironweave Gloves",
        "Ironweave Pants"
       ],
-      "weights_loss": 44.61,
+      "weights_loss": 44.57,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9517
+      "race_seed1": 0.9531
      },
      {
       "set": "Vestments of the Virtuous",
@@ -5335,11 +4948,11 @@
       "pieces": [
        "Virtuous Hands"
       ],
-      "weights_loss": 1.33,
+      "weights_loss": 1.2,
       "raced": true,
       "round": 1,
       "race_seed1": 1.018,
-      "race_seed2": 1.018
+      "race_seed2": 1.0179
      },
      {
       "set": "Vestments of the Virtuous",
@@ -5350,11 +4963,11 @@
        "Virtuous Cowl",
        "Virtuous Leggings"
       ],
-      "weights_loss": 4.35,
+      "weights_loss": 3.82,
       "raced": true,
       "round": 1,
-      "race_seed1": 1.0332,
-      "race_seed2": 1.0336
+      "race_seed1": 1.0331,
+      "race_seed2": 1.0329
      },
      {
       "set": "Rotmender's Raiment",
@@ -5364,10 +4977,10 @@
        "Rotmender's Treads",
        "Rotmender's Gloves"
       ],
-      "weights_loss": 22.99,
+      "weights_loss": 23.91,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9663
+      "race_seed1": 0.9661
      },
      {
       "set": "Rotmender's Raiment",
@@ -5378,10 +4991,10 @@
        "Rotmender's Gloves",
        "Rotmender's Garb"
       ],
-      "weights_loss": 35.71,
+      "weights_loss": 37.12,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9455
+      "race_seed1": 0.9454
      },
      {
       "set": "Rotmender's Raiment",
@@ -5393,10 +5006,10 @@
        "Rotmender's Garb",
        "Rotmender's Sash"
       ],
-      "weights_loss": 49.54,
+      "weights_loss": 51.44,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9251
+      "race_seed1": 0.9258
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -5406,10 +5019,10 @@
        "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Wraps"
       ],
-      "weights_loss": 17.64,
+      "weights_loss": 17.47,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9812
+      "race_seed1": 0.9815
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -5420,10 +5033,10 @@
        "Violet Sorcerer's Wraps",
        "Violet Sorcerer's Robes"
       ],
-      "weights_loss": 27.29,
+      "weights_loss": 27.42,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9612
+      "race_seed1": 0.9616
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -5435,10 +5048,10 @@
        "Violet Sorcerer's Robes",
        "Violet Sorcerer's Mantle"
       ],
-      "weights_loss": 38.62,
+      "weights_loss": 38.99,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9462
+      "race_seed1": 0.9485
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -5451,10 +5064,10 @@
        "Violet Sorcerer's Mantle",
        "Violet Sorcerer's Sandals"
       ],
-      "weights_loss": 50.63,
+      "weights_loss": 51.33,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.936
+      "race_seed1": 0.938
      },
      {
       "set": "Stormcloth Regalia",
@@ -5465,10 +5078,10 @@
        "Stormcloth Boots",
        "Stormcloth Shoulders"
       ],
-      "weights_loss": 27.65,
+      "weights_loss": 29.25,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.929
+      "race_seed1": 0.9292
      },
      {
       "set": "The Postmaster",
@@ -5479,10 +5092,10 @@
        "The Postmaster's Tunic",
        "The Postmaster's Trousers"
       ],
-      "weights_loss": 12.04,
+      "weights_loss": 10.2,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9809
+      "race_seed1": 0.9811
      },
      {
       "set": "The Postmaster",
@@ -5495,10 +5108,10 @@
        "The Postmaster's Treads",
        "The Postmaster's Band"
       ],
-      "weights_loss": 24.13,
+      "weights_loss": 22.33,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9523
+      "race_seed1": 0.9519
      },
      {
       "set": "Necropile Raiment",
@@ -5508,10 +5121,10 @@
        "Necropile Cuffs",
        "Necropile Boots"
       ],
-      "weights_loss": 8.2,
+      "weights_loss": 8.44,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9699
+      "race_seed1": 0.9713
      },
      {
       "set": "Necropile Raiment",
@@ -5522,10 +5135,10 @@
        "Necropile Boots",
        "Necropile Robe"
       ],
-      "weights_loss": 14.66,
+      "weights_loss": 15.18,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9638
+      "race_seed1": 0.9634
      },
      {
       "set": "Necropile Raiment",
@@ -5537,10 +5150,10 @@
        "Necropile Robe",
        "Necropile Mantle"
       ],
-      "weights_loss": 22.14,
+      "weights_loss": 23.04,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9445
+      "race_seed1": 0.9441
      },
      {
       "set": "Necropile Raiment",
@@ -5553,10 +5166,10 @@
        "Necropile Mantle",
        "Necropile Leggings"
       ],
-      "weights_loss": 30.32,
+      "weights_loss": 31.24,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9467
+      "race_seed1": 0.9464
      },
      {
       "set": "Magister's Regalia",
@@ -5567,10 +5180,10 @@
        "Magister's Gloves",
        "Magister's Leggings"
       ],
-      "weights_loss": 16.86,
+      "weights_loss": 16.39,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9672
+      "race_seed1": 0.9686
      },
      {
       "set": "Magister's Regalia",
@@ -5583,10 +5196,10 @@
        "Magister's Robes",
        "Magister's Boots"
       ],
-      "weights_loss": 29.63,
+      "weights_loss": 29.11,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9446
+      "race_seed1": 0.9469
      },
      {
       "set": "Magister's Regalia",
@@ -5600,10 +5213,10 @@
        "Magister's Boots",
        "Magister's Mantle"
       ],
-      "weights_loss": 36.71,
+      "weights_loss": 36.32,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9358
+      "race_seed1": 0.9379
      },
      {
       "set": "Vestments of the Devout",
@@ -5613,10 +5226,10 @@
        "Devout Bracers",
        "Devout Gloves"
       ],
-      "weights_loss": 11.14,
+      "weights_loss": 11.32,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9635
+      "race_seed1": 0.9649
      },
      {
       "set": "Vestments of the Devout",
@@ -5627,10 +5240,10 @@
        "Devout Gloves",
        "Devout Skirt"
       ],
-      "weights_loss": 19.17,
+      "weights_loss": 19.38,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9652
+      "race_seed1": 0.9663
      },
      {
       "set": "Vestments of the Devout",
@@ -5640,13 +5253,13 @@
        "Devout Bracers",
        "Devout Gloves",
        "Devout Skirt",
-       "Devout Mantle",
-       "Devout Robe"
+       "Devout Robe",
+       "Devout Mantle"
       ],
-      "weights_loss": 36.83,
+      "weights_loss": 37.09,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9353
+      "race_seed1": 0.9376
      },
      {
       "set": "Vestments of the Devout",
@@ -5656,14 +5269,14 @@
        "Devout Bracers",
        "Devout Gloves",
        "Devout Skirt",
-       "Devout Mantle",
        "Devout Robe",
+       "Devout Mantle",
        "Devout Sandals"
       ],
-      "weights_loss": 46.19,
+      "weights_loss": 46.66,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9224
+      "race_seed1": 0.9249
      },
      {
       "set": "Dreadmist Raiment",
@@ -5673,10 +5286,10 @@
        "Dreadmist Bracers",
        "Dreadmist Leggings"
       ],
-      "weights_loss": 9.67,
+      "weights_loss": 9.72,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9658
+      "race_seed1": 0.9672
      },
      {
       "set": "Dreadmist Raiment",
@@ -5687,10 +5300,10 @@
        "Dreadmist Leggings",
        "Dreadmist Mantle"
       ],
-      "weights_loss": 16.08,
+      "weights_loss": 16.46,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9705
+      "race_seed1": 0.9715
      },
      {
       "set": "Dreadmist Raiment",
@@ -5701,12 +5314,12 @@
        "Dreadmist Leggings",
        "Dreadmist Mantle",
        "Dreadmist Wraps",
-       "Dreadmist Sandals"
+       "Dreadmist Belt"
       ],
-      "weights_loss": 30.68,
+      "weights_loss": 31.08,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9358
+      "race_seed1": 0.9398
      },
      {
       "set": "Dreadmist Raiment",
@@ -5717,13 +5330,13 @@
        "Dreadmist Leggings",
        "Dreadmist Mantle",
        "Dreadmist Wraps",
-       "Dreadmist Sandals",
-       "Dreadmist Belt"
+       "Dreadmist Belt",
+       "Dreadmist Sandals"
       ],
-      "weights_loss": 38.34,
+      "weights_loss": 38.95,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9265
+      "race_seed1": 0.9278
      },
      {
       "set": "Ironweave Battlesuit",
@@ -5733,10 +5346,10 @@
        "Ironweave Bracers",
        "Ironweave Mantle"
       ],
-      "weights_loss": 12.98,
+      "weights_loss": 13.41,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9606
+      "race_seed1": 0.962
      },
      {
       "set": "Ironweave Battlesuit",
@@ -5747,10 +5360,10 @@
        "Ironweave Mantle",
        "Ironweave Boots"
       ],
-      "weights_loss": 22.19,
+      "weights_loss": 22.58,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9491
+      "race_seed1": 0.9496
      },
      {
       "set": "Ironweave Battlesuit",
@@ -5763,52 +5376,52 @@
        "Ironweave Gloves",
        "Ironweave Pants"
       ],
-      "weights_loss": 41.77,
+      "weights_loss": 42.03,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9202
+      "race_seed1": 0.9229
      },
      {
       "set": "Rotmender's Raiment",
       "step": 2,
       "held": 0,
       "pieces": [
-       "Rotmender's Treads",
-       "Rotmender's Gloves"
+       "Rotmender's Gloves",
+       "Rotmender's Treads"
       ],
-      "weights_loss": 21.65,
+      "weights_loss": 22.7,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9462
+      "race_seed1": 0.9474
      },
      {
       "set": "Rotmender's Raiment",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Rotmender's Treads",
        "Rotmender's Gloves",
+       "Rotmender's Treads",
        "Rotmender's Garb"
       ],
-      "weights_loss": 34.38,
+      "weights_loss": 35.91,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9177
+      "race_seed1": 0.9189
      },
      {
       "set": "Rotmender's Raiment",
       "step": 4,
       "held": 0,
       "pieces": [
-       "Rotmender's Treads",
        "Rotmender's Gloves",
+       "Rotmender's Treads",
        "Rotmender's Garb",
        "Rotmender's Sash"
       ],
-      "weights_loss": 48.21,
+      "weights_loss": 50.24,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.8977
+      "race_seed1": 0.8991
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -5818,10 +5431,10 @@
        "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Wraps"
       ],
-      "weights_loss": 14.8,
+      "weights_loss": 14.93,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9567
+      "race_seed1": 0.9585
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -5832,10 +5445,10 @@
        "Violet Sorcerer's Wraps",
        "Violet Sorcerer's Robes"
       ],
-      "weights_loss": 24.44,
+      "weights_loss": 24.88,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9329
+      "race_seed1": 0.9345
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -5847,10 +5460,10 @@
        "Violet Sorcerer's Robes",
        "Violet Sorcerer's Mantle"
       ],
-      "weights_loss": 35.78,
+      "weights_loss": 36.46,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9151
+      "race_seed1": 0.9169
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -5863,10 +5476,10 @@
        "Violet Sorcerer's Mantle",
        "Violet Sorcerer's Sandals"
       ],
-      "weights_loss": 47.78,
+      "weights_loss": 48.79,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9057
+      "race_seed1": 0.9068
      }
     ],
     "no_bonus": [
@@ -5886,7 +5499,7 @@
       "chosen_seed1": "Arcanum of Focus",
       "race_seed1": {
        "Arcanum of Focus": 1.0,
-       "Arcanum of Rapidity": 0.9938
+       "Arcanum of Rapidity": 0.994
       }
      },
      "1": {
@@ -5923,7 +5536,11 @@
       "item": "Virtuous Hands",
       "own": "Enchant Gloves - Holy Power",
       "stat_pick": "Enchant Gloves - Holy Power",
-      "chosen_seed1": "Enchant Gloves - Holy Power"
+      "chosen_seed1": "Enchant Gloves - Holy Power",
+      "race_seed1": {
+       "Enchant Gloves - Holy Power": 1.0,
+       "Enchant Gloves - Minor Haste": 0.9869
+      }
      },
      "8": {
       "item": "Virtuous Leggings",
@@ -5932,7 +5549,7 @@
       "chosen_seed1": "Arcanum of Focus",
       "race_seed1": {
        "Arcanum of Focus": 1.0,
-       "Arcanum of Rapidity": 0.9938
+       "Arcanum of Rapidity": 0.994
       }
      },
      "9": {
@@ -5948,16 +5565,16 @@
       "chosen_seed1": "Enchant 2H Weapon - Spellblasting",
       "race_seed1": {
        "Enchant 2H Weapon - Spellblasting": 1.0,
-       "Enchant Weapon - Revelation": 0.9625,
-       "Enchant Weapon - Insight": 0.9554,
-       "Weapon Counterweight": 0.9497,
-       "Enchant: Fiery Blaze": 0.9497,
-       "Enchant Weapon - Fiery Weapon": 0.9497,
-       "Enchant Weapon - Icy Chill": 0.9497,
-       "Enchant 2H Weapon - Superior Impact": 0.9497,
-       "Enchant Weapon - Lifestealing": 0.9497,
-       "Enchant Weapon - Unholy Weapon": 0.9497,
-       "Enchant Weapon - Crusader": 0.9497
+       "Enchant Weapon - Revelation": 0.9621,
+       "Enchant Weapon - Insight": 0.9555,
+       "Weapon Counterweight": 0.9513,
+       "Enchant: Fiery Blaze": 0.9513,
+       "Enchant Weapon - Fiery Weapon": 0.9513,
+       "Enchant Weapon - Icy Chill": 0.9513,
+       "Enchant 2H Weapon - Superior Impact": 0.9513,
+       "Enchant Weapon - Lifestealing": 0.9513,
+       "Enchant Weapon - Unholy Weapon": 0.9513,
+       "Enchant Weapon - Crusader": 0.9513
       }
      }
     },
@@ -5965,19 +5582,19 @@
      {
       "slot": 4,
       "enchant": "Enchant Chest - Living Stats",
-      "gain_over_choice_seed1": -0.0031,
+      "gain_over_choice_seed1": -0.003,
       "why": "Enchant Chest - Living Stats: Forever's, no source; Greater Stats (1891) plus Nature resistance, a tie for damage"
      },
      {
       "slot": 6,
       "enchant": "Enchant Gloves - Shadow Power",
-      "gain_over_choice_seed1": -0.0048,
+      "gain_over_choice_seed1": -0.0043,
       "why": "Enchant Gloves - Shadow Power: Classic's Temple of Ahn'Qiraj formula"
      },
      {
       "slot": 6,
       "enchant": "Enchant Gloves - Healing Power",
-      "gain_over_choice_seed1": -0.0008,
+      "gain_over_choice_seed1": -0.0007,
       "why": "Enchant Gloves - Healing Power: Classic's Temple of Ahn'Qiraj formula"
      }
     ],
@@ -6060,11 +5677,11 @@
      "name": "Songstone of Ironforge",
      "faction": "Alliance",
      "for": "Horde",
-     "how": "the other side's item with the same stats",
-     "alternative": 12545,
-     "alternative_name": "Eye of Orgrimmar",
-     "value": 10.43,
-     "alternative_value": 10.43
+     "how": "the best other item by the weights",
+     "alternative": 272406,
+     "alternative_name": "Channeler's Ring",
+     "value": 10.9,
+     "alternative_value": 9.76
     }
    ],
    "pvp_alternatives": [],
@@ -6073,12 +5690,12 @@
      "Tarnished Undermine Reals": 200
     }
    },
-   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Eye of Orgrimmar by 0.07%",
+   "chosen_source": "the previous set",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
     "seed1": 1.0,
-    "seed2": 1.0482
+    "seed2": 1.0
    },
    "known_positives": [
     {
@@ -6102,7 +5719,7 @@
      "scores": {
       "known: the full True Pre-BiS set, slot by slot without PvP": {
        "seed1": 1.0,
-       "seed2": 1.0482
+       "seed2": 1.0
       }
      },
      "raced_as": "known: the full True Pre-BiS set, slot by slot without PvP",
@@ -6145,10 +5762,10 @@
        "enchant": 8492
       },
       {
-       "id": 20682
+       "id": 12543
       },
       {
-       "id": 12543
+       "id": 13001
       },
       {
        "id": 272438
@@ -6166,53 +5783,53 @@
       }
      ],
      "seed1": 1.0,
-     "seed2": 1.0482
+     "seed2": 1.0
     }
    ],
    "competitors": {
     "all-slots": {
      "seed1": 1.0,
-     "seed2": 1.0482
-    },
-    "keep-sets-and-effects": {
-     "seed1": 0.9539,
      "seed2": 1.0
     },
-    "previous, repaired": {
-     "seed1": 0.9782
+    "keep-sets-and-effects": {
+     "seed1": 0.9558
     },
-    "before the lane, repaired": {
-     "seed1": 0.9782
+    "previous": {
+     "seed1": 1.0,
+     "seed2": 1.0
     },
-    "before the lane, repaired, 2h:13937": {
+    "before the lane": {
      "seed1": 1.0
     },
-    "before the lane, repaired, 2h:18534": {
-     "seed1": 0.9901
+    "before the lane, pair:2243+11904": {
+     "seed1": 0.9712
     },
-    "before the lane, repaired, 2h:22335": {
-     "seed1": 0.9886
+    "before the lane, pair:13964+11904": {
+     "seed1": 0.9575
+    },
+    "before the lane, pair:18048+11904": {
+     "seed1": 0.9552
     },
     "known: the full True Pre-BiS set, slot by slot without PvP": {
      "seed1": 1.0,
-     "seed2": 1.0482
+     "seed2": 1.0
     }
    },
    "bases": {
     "seed1": "all-slots",
-    "seed2": "keep-sets-and-effects"
+    "seed2": "previous"
    },
    "reweigh": {
     "weights_at_pick": {
-     "StatCritRating": 0.2006,
-     "StatHasteRating": 0.2779,
-     "StatHitRating": 0.277,
-     "StatHolyDamage": 0.3252,
-     "StatIntellect": 0.1277,
-     "StatShadowDamage": 0.1721,
-     "StatSpellDamage": 0.4973,
-     "StatSpellPiercing": 0.3889,
-     "StatSpirit": 0.0559
+     "StatCritRating": 0.207,
+     "StatHasteRating": 0.3295,
+     "StatHitRating": 0.3167,
+     "StatHolyDamage": 0.3232,
+     "StatIntellect": 0.1307,
+     "StatShadowDamage": 0.1795,
+     "StatSpellDamage": 0.5027,
+     "StatSpellPiercing": 0.408,
+     "StatSpirit": 0.0568
     },
     "variants": []
    },
@@ -6277,11 +5894,9 @@
    },
    "budget": "default",
    "guard": {
-    "new_dps": 640.6,
-    "previous_dps": 626.32,
-    "repaired_slots": [
-     11
-    ]
+    "new_dps": 670.11,
+    "previous_dps": 670.11,
+    "repaired_slots": []
    },
    "without_pvp": "honor rank gear and every battleground reward (gear_lists.PVP_KINDS: an item only those put in the list), whatever its standing",
    "effect_items": {
@@ -6291,22 +5906,22 @@
      {
       "swap": "Second Wind @12",
       "round": 1,
-      "race_seed1": 0.9926
+      "race_seed1": 0.9908
      },
      {
       "swap": "Second Wind @13",
       "round": 1,
-      "race_seed1": 0.9962
+      "race_seed1": 0.9943
      },
      {
       "swap": "Draconic Infused Emblem @12",
       "round": 1,
-      "race_seed1": 0.9941
+      "race_seed1": 0.9919
      },
      {
       "swap": "Draconic Infused Emblem @13",
       "round": 1,
-      "race_seed1": 0.9977
+      "race_seed1": 0.9954
      }
     ],
     "taken": [],
@@ -6332,136 +5947,22 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "55fd2e32b3de",
-   "minutes": 1.7,
+   "maker_fp": "32a73c8b3223",
+   "minutes": 0.2,
    "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
-   "enchant_ties": {},
-   "enchant_optional": [],
-   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's",
-   "feedback_race": {
-    "fights": 12000,
-    "gains": [
-     -0.00316,
-     -0.00317
-    ]
-   },
-   "before_feedback": {
-    "chosen": "all-slots",
-    "chosen_source": "the picker",
-    "names": [
-     "Virtuous Cowl",
-     "Orb of the Darkmoon",
-     "Virtuous Epaulets",
-     "Arcanoweave Cloak",
-     "Virtuous Gown",
-     "Sublime Wristguards",
-     "Virtuous Hands",
-     "Belt of the Archmage",
-     "Virtuous Leggings",
-     "Virtuous Slippers",
-     "Elemental Focus Band",
-     "Songstone of Ironforge",
-     "Weakness Analyzer",
-     "Briarwood Reed",
-     "Headmaster's Charge",
-     null,
-     "Bonecreeper Stylus"
+   "carried": {
+    "made": "2026-12-12",
+    "maker_fp": "6b2899eac663",
+    "on": "2026-12-12",
+    "slots": [
+     5,
+     14
     ],
-    "ilvl": 62.0
-   },
-   "forced": {
-    "at": "2026-12-01T12:19:01",
-    "removed": 20682,
-    "removed_name": "Elemental Focus Band",
-    "slot": 10,
-    "candidates": 28,
-    "excluded": {},
-    "pre": {
-     "12545@10": -0.00394,
-     "13001@10": -0.00316,
-     "22339@10": -0.00425,
-     "275738@10": -0.0042,
-     "276073@10": -0.00434,
-     "272406@10": -0.00429,
-     "22433@10": -0.0049,
-     "288931@10": -0.00584,
-     "13392@10": -0.00686,
-     "17045@10": -0.0076,
-     "6440@10": -0.0076,
-     "20006@10": -0.00756,
-     "16058@10": -0.00829,
-     "7553@10": -0.00809,
-     "22334@10": -0.00915,
-     "13345@10": -0.00878,
-     "281635@10": -0.00969,
-     "11824@10": -0.01014,
-     "272407@10": -0.01006,
-     "12038@10": -0.01049,
-     "22257@10": -0.01233,
-     "282080@10": -0.01333,
-     "18345@10": -0.01547,
-     "6693@10": -0.01801,
-     "942@10": -0.01781,
-     "18314@10": -0.01071,
-     "280015@10": -0.01262,
-     "13283@10": -0.0135
-    },
-    "screen": {
-     "12545@10": -0.00392,
-     "13001@10": -0.00315,
-     "22339@10": -0.00448,
-     "275738@10": -0.0043,
-     "276073@10": -0.00449,
-     "272406@10": -0.00468,
-     "22433@10": -0.00557,
-     "288931@10": -0.00633,
-     "13392@10": -0.00702,
-     "17045@10": -0.00762,
-     "6440@10": -0.0078,
-     "20006@10": -0.00805,
-     "16058@10": -0.00842,
-     "7553@10": -0.00857,
-     "22334@10": -0.00914,
-     "13345@10": -0.00888,
-     "281635@10": -0.00993,
-     "11824@10": -0.01009,
-     "272407@10": -0.01031,
-     "12038@10": -0.01061,
-     "22257@10": -0.01255,
-     "18314@10": -0.01101,
-     "280015@10": -0.01299
-    },
-    "seed1": {
-     "12545@10": -0.00384,
-     "13001@10": -0.00316,
-     "22339@10": -0.00479,
-     "275738@10": -0.00449,
-     "276073@10": -0.00457
-    },
-    "seed2": {
-     "12545@10": -0.0038,
-     "13001@10": -0.00317,
-     "22339@10": -0.00527,
-     "275738@10": -0.00465,
-     "276073@10": -0.00478
-    },
-    "winner": 13001,
-    "winner_name": "Maiden's Circle",
-    "winner_gains_vs_shown": [
-     -0.00316,
-     -0.00317
-    ],
-    "runner_up": 12545,
-    "runner_up_name": "Eye of Orgrimmar",
-    "runner_up_less": 0.00065,
-    "dps_shown": [
-     662.4704829648628,
-     662.9156125688028
-    ],
-    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
-    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Maiden's Circle the best legal candidate on both seeds (12000 fights, the page setting), ahead of Eye of Orgrimmar by 0.07%",
-    "date": "2026-12-01"
+    "race": {
+     "n": 46,
+     "raced": 0,
+     "best": null
+    }
    }
   },
   "bis-nopvp": {
@@ -9744,12 +9245,12 @@
   },
   "prebis-rank": {
    "list": "True Pre-BiS",
-   "rules": "lists-2026-11-25",
+   "rules": "lists-2026-12-11",
    "entry": "smite-dps",
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis-rank.gear.json",
-   "date": "2026-11-27",
+   "date": "2026-12-12",
    "setting": "raid",
-   "chosen": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Eye of Orgrimmar the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.05%",
+   "chosen": "previous",
    "ilvl": 62.2,
    "trinkets": [
     "Weakness Analyzer",
@@ -9766,58 +9267,58 @@
     "Belt of the Archmage",
     "Virtuous Leggings",
     "Virtuous Slippers",
-    "Eye of Orgrimmar",
+    "Maiden's Circle",
     "Songstone of Ironforge",
     "Weakness Analyzer",
     "Briarwood Reed",
-    "Premier High Warlord's War Staff",
+    "Premier Grand Marshal's Stave",
     null,
     "Bonecreeper Stylus"
    ],
    "race_seed1": {
     "all-slots": 1.0,
-    "keep-sets-and-effects": 0.9642002392026546,
-    "previous, repaired": 0.9850271597415602,
-    "before the lane, repaired": 0.9850271597415602,
-    "before the lane, repaired, 2h:20069": 1.0,
-    "before the lane, repaired, 2h:20220": 1.0,
-    "before the lane, repaired, 2h:272603": 1.0008775118191977,
-    "the dungeon set (as made)": 0.8792319864520257,
-    "the dungeon set": 0.8838931125935823,
-    "the dungeon set+trinkets": 0.892704399951937,
-    "known: the main True Pre-BiS set": 1.0
+    "keep-sets-and-effects": 0.9662455660192899,
+    "previous": 1.0,
+    "before the lane, repaired": 1.0,
+    "before the lane, repaired, pair:272856+19315": 0.9791911237020752,
+    "before the lane, repaired, pair:2243+19315": 0.9738222068596675,
+    "before the lane, repaired, pair:20070+19315": 0.9730643027269854,
+    "the dungeon set (as made)": 0.8862962126743463,
+    "the dungeon set": 0.8914776519576039,
+    "the dungeon set+trinkets": 0.8973179400591397,
+    "known: the main True Pre-BiS set": 1.001158280407705
    },
    "confirm_seed2": {
-    "all-slots": 1.0,
-    "before the lane, repaired, 2h:272603": 1.0002299374219206,
-    "known: the main True Pre-BiS set": 1.0
+    "previous": 1.0,
+    "known: the main True Pre-BiS set": 0.9996111939160142,
+    "all-slots": 1.0
    },
    "weights": {
-    "StatCritRating": 0.1954,
-    "StatHasteRating": 0.232,
-    "StatHitRating": 0.2808,
-    "StatHolyDamage": 0.3268,
-    "StatIntellect": 0.1344,
-    "StatShadowDamage": 0.1716,
-    "StatSpellDamage": 0.4984,
-    "StatSpellPiercing": 0.322,
-    "StatSpirit": 0.0449
+    "StatCritRating": 0.2047,
+    "StatHasteRating": 0.2731,
+    "StatHitRating": 0.3203,
+    "StatHolyDamage": 0.325,
+    "StatIntellect": 0.1565,
+    "StatShadowDamage": 0.1782,
+    "StatSpellDamage": 0.5032,
+    "StatSpellPiercing": 0.4037,
+    "StatSpirit": 0.0676
    },
    "weapons": [
     {
      "slot": "setup",
      "pass": "setup",
-     "from": "Premier High Warlord's Spellblade",
-     "to": "Ironbark Staff",
+     "from": "Premier Grand Marshal's Mageblade",
+     "to": "Premier Grand Marshal's Stave",
      "race_seed1": {
-      "2h:20069": 1.0068,
-      "2h:20220": 1.0068,
-      "2h:272603": 1.0067,
+      "2h:272850": 1.0075,
+      "2h:20069": 1.0075,
+      "2h:13937": 1.0041,
       "current": 1.0
      },
      "confirm_seed2": {
       "current": 1.0,
-      "2h:20069": 1.0068
+      "2h:272850": 1.0081
      }
     }
    ],
@@ -9850,10 +9351,10 @@
        "Stormcloth Boots",
        "Stormcloth Shoulders"
       ],
-      "weights_loss": 29.4,
+      "weights_loss": 30.97,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9573
+      "race_seed1": 0.9581
      },
      {
       "set": "The Postmaster",
@@ -9864,10 +9365,10 @@
        "The Postmaster's Tunic",
        "The Postmaster's Treads"
       ],
-      "weights_loss": 12.24,
+      "weights_loss": 10.13,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9927
+      "race_seed1": 0.9921
      },
      {
       "set": "The Postmaster",
@@ -9880,10 +9381,10 @@
        "The Postmaster's Trousers",
        "The Postmaster's Band"
       ],
-      "weights_loss": 26.14,
+      "weights_loss": 24.15,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.973
+      "race_seed1": 0.9733
      },
      {
       "set": "Necropile Raiment",
@@ -9893,10 +9394,10 @@
        "Necropile Boots",
        "Necropile Robe"
       ],
-      "weights_loss": 11.89,
+      "weights_loss": 12.41,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9777
+      "race_seed1": 0.9778
      },
      {
       "set": "Necropile Raiment",
@@ -9907,10 +9408,10 @@
        "Necropile Robe",
        "Necropile Mantle"
       ],
-      "weights_loss": 19.42,
+      "weights_loss": 20.2,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9703
+      "race_seed1": 0.9704
      },
      {
       "set": "Necropile Raiment",
@@ -9922,10 +9423,10 @@
        "Necropile Mantle",
        "Necropile Cuffs"
       ],
-      "weights_loss": 27.12,
+      "weights_loss": 27.98,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9574
+      "race_seed1": 0.9584
      },
      {
       "set": "Necropile Raiment",
@@ -9938,10 +9439,10 @@
        "Necropile Cuffs",
        "Necropile Leggings"
       ],
-      "weights_loss": 37.14,
+      "weights_loss": 38.07,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9601
+      "race_seed1": 0.9606
      },
      {
       "set": "Magister's Regalia",
@@ -9950,12 +9451,12 @@
       "pieces": [
        "Magister's Robes",
        "Magister's Boots",
-       "Magister's Mantle"
+       "Magister's Gloves"
       ],
       "weights_loss": 19.6,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9798
+      "race_seed1": 0.9902
      },
      {
       "set": "Magister's Regalia",
@@ -9964,14 +9465,14 @@
       "pieces": [
        "Magister's Robes",
        "Magister's Boots",
-       "Magister's Mantle",
        "Magister's Gloves",
+       "Magister's Mantle",
        "Magister's Leggings"
       ],
-      "weights_loss": 34.61,
+      "weights_loss": 34.34,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.976
+      "race_seed1": 0.9774
      },
      {
       "set": "Magister's Regalia",
@@ -9980,15 +9481,15 @@
       "pieces": [
        "Magister's Robes",
        "Magister's Boots",
-       "Magister's Mantle",
        "Magister's Gloves",
+       "Magister's Mantle",
        "Magister's Leggings",
        "Magister's Belt"
       ],
-      "weights_loss": 42.83,
+      "weights_loss": 42.57,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9641
+      "race_seed1": 0.9668
      },
      {
       "set": "Vestments of the Devout",
@@ -9998,10 +9499,10 @@
        "Devout Gloves",
        "Devout Mantle"
       ],
-      "weights_loss": 17.1,
+      "weights_loss": 17.03,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9816
+      "race_seed1": 0.9817
      },
      {
       "set": "Vestments of the Devout",
@@ -10012,10 +9513,10 @@
        "Devout Mantle",
        "Devout Robe"
       ],
-      "weights_loss": 25.9,
+      "weights_loss": 25.85,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9819
+      "race_seed1": 0.9815
      },
      {
       "set": "Vestments of the Devout",
@@ -10028,10 +9529,10 @@
        "Devout Bracers",
        "Devout Sandals"
       ],
-      "weights_loss": 44.2,
+      "weights_loss": 44.23,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.961
+      "race_seed1": 0.963
      },
      {
       "set": "Vestments of the Devout",
@@ -10045,10 +9546,10 @@
        "Devout Sandals",
        "Devout Belt"
       ],
-      "weights_loss": 53.97,
+      "weights_loss": 53.91,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.947
+      "race_seed1": 0.9499
      },
      {
       "set": "Dreadmist Raiment",
@@ -10056,12 +9557,12 @@
       "held": 0,
       "pieces": [
        "Dreadmist Mantle",
-       "Dreadmist Sandals"
+       "Dreadmist Belt"
       ],
-      "weights_loss": 14.08,
+      "weights_loss": 14.46,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9734
+      "race_seed1": 0.9748
      },
      {
       "set": "Dreadmist Raiment",
@@ -10069,13 +9570,13 @@
       "held": 0,
       "pieces": [
        "Dreadmist Mantle",
-       "Dreadmist Sandals",
-       "Dreadmist Belt"
+       "Dreadmist Belt",
+       "Dreadmist Sandals"
       ],
-      "weights_loss": 21.84,
+      "weights_loss": 22.41,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.975
+      "race_seed1": 0.9757
      },
      {
       "set": "Dreadmist Raiment",
@@ -10083,15 +9584,15 @@
       "held": 0,
       "pieces": [
        "Dreadmist Mantle",
-       "Dreadmist Sandals",
        "Dreadmist Belt",
-       "Dreadmist Leggings",
-       "Dreadmist Bracers"
+       "Dreadmist Sandals",
+       "Dreadmist Wraps",
+       "Dreadmist Leggings"
       ],
-      "weights_loss": 38.15,
+      "weights_loss": 38.47,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9485
+      "race_seed1": 0.9615
      },
      {
       "set": "Dreadmist Raiment",
@@ -10099,16 +9600,16 @@
       "held": 0,
       "pieces": [
        "Dreadmist Mantle",
-       "Dreadmist Sandals",
        "Dreadmist Belt",
+       "Dreadmist Sandals",
+       "Dreadmist Wraps",
        "Dreadmist Leggings",
-       "Dreadmist Bracers",
-       "Dreadmist Wraps"
+       "Dreadmist Bracers"
       ],
-      "weights_loss": 46.54,
+      "weights_loss": 46.69,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9496
+      "race_seed1": 0.9527
      },
      {
       "set": "The Highlander's Intent",
@@ -10118,10 +9619,10 @@
        "Highlander's Cloth Girdle",
        "Highlander's Epaulets"
       ],
-      "weights_loss": 9.96,
+      "weights_loss": 10.53,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9818
+      "race_seed1": 0.9823
      },
      {
       "set": "The Highlander's Intent",
@@ -10132,37 +9633,10 @@
        "Highlander's Epaulets",
        "Highlander's Cloth Boots"
       ],
-      "weights_loss": 16.47,
+      "weights_loss": 17.49,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9746
-     },
-     {
-      "set": "The Defiler's Intent",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Defiler's Cloth Girdle",
-       "Defiler's Epaulets"
-      ],
-      "weights_loss": 9.96,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9818
-     },
-     {
-      "set": "The Defiler's Intent",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Defiler's Cloth Girdle",
-       "Defiler's Epaulets",
-       "Defiler's Cloth Boots"
-      ],
-      "weights_loss": 16.47,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9746
+      "race_seed1": 0.9747
      },
      {
       "set": "Ironweave Battlesuit",
@@ -10172,10 +9646,10 @@
        "Ironweave Mantle",
        "Ironweave Boots"
       ],
-      "weights_loss": 17.2,
+      "weights_loss": 17.72,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9665
+      "race_seed1": 0.9676
      },
      {
       "set": "Ironweave Battlesuit",
@@ -10186,10 +9660,10 @@
        "Ironweave Boots",
        "Ironweave Bracers"
       ],
-      "weights_loss": 27.08,
+      "weights_loss": 27.66,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9523
+      "race_seed1": 0.9538
      },
      {
       "set": "Ironweave Battlesuit",
@@ -10202,10 +9676,10 @@
        "Ironweave Gloves",
        "Ironweave Pants"
       ],
-      "weights_loss": 49.8,
+      "weights_loss": 50.44,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9413
+      "race_seed1": 0.9437
      },
      {
       "set": "Vestments of the Virtuous",
@@ -10214,11 +9688,11 @@
       "pieces": [
        "Virtuous Cowl"
       ],
-      "weights_loss": 1.19,
+      "weights_loss": 1.11,
       "raced": true,
       "round": 1,
-      "race_seed1": 1.0079,
-      "race_seed2": 1.0086
+      "race_seed1": 1.008,
+      "race_seed2": 1.0082
      },
      {
       "set": "Vestments of the Virtuous",
@@ -10229,11 +9703,11 @@
        "Virtuous Hands",
        "Virtuous Leggings"
       ],
-      "weights_loss": 4.32,
+      "weights_loss": 4.14,
       "raced": true,
       "round": 1,
-      "race_seed1": 1.0326,
-      "race_seed2": 1.0333
+      "race_seed1": 1.0319,
+      "race_seed2": 1.0318
      },
      {
       "set": "Rotmender's Raiment",
@@ -10243,10 +9717,10 @@
        "Rotmender's Treads",
        "Rotmender's Gloves"
       ],
-      "weights_loss": 23.34,
+      "weights_loss": 24.25,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9667
+      "race_seed1": 0.9665
      },
      {
       "set": "Rotmender's Raiment",
@@ -10257,10 +9731,10 @@
        "Rotmender's Gloves",
        "Rotmender's Garb"
       ],
-      "weights_loss": 36.19,
+      "weights_loss": 37.78,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9451
+      "race_seed1": 0.9469
      },
      {
       "set": "Rotmender's Raiment",
@@ -10272,10 +9746,10 @@
        "Rotmender's Garb",
        "Rotmender's Sash"
       ],
-      "weights_loss": 50.24,
+      "weights_loss": 52.28,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9254
+      "race_seed1": 0.9274
      },
      {
       "set": "Champion's Raiment",
@@ -10285,10 +9759,10 @@
        "Premier Satin Boots",
        "Premier Satin Shoulderpads"
       ],
-      "weights_loss": 11.9,
+      "weights_loss": 12.71,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9946,
+      "race_seed1": 0.994,
       "unknown_to_parser": true
      },
      {
@@ -10303,42 +9777,10 @@
        "Premier Satin Trousers",
        "Premier Satin Cowl"
       ],
-      "weights_loss": 47.64,
+      "weights_loss": 50.14,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9409,
-      "unknown_to_parser": true
-     },
-     {
-      "set": "Warlord's Raiment",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Premier Centurion's Satin Boots",
-       "Premier Warlord's Satin Robes"
-      ],
-      "weights_loss": 5.92,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9832,
-      "unknown_to_parser": true
-     },
-     {
-      "set": "Warlord's Raiment",
-      "step": 6,
-      "held": 0,
-      "pieces": [
-       "Premier Centurion's Satin Boots",
-       "Premier Warlord's Satin Robes",
-       "Premier General's Satin Mantle",
-       "Premier Champion's Satin Gloves",
-       "Premier General's Satin Leggings",
-       "Premier Warlord's Satin Cowl"
-      ],
-      "weights_loss": 24.9,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9802,
+      "race_seed1": 0.9424,
       "unknown_to_parser": true
      },
      {
@@ -10349,10 +9791,10 @@
        "Premier Silken Handwraps",
        "Premier Silken Walkers"
       ],
-      "weights_loss": 18.11,
+      "weights_loss": 18.59,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9881,
+      "race_seed1": 0.9886,
       "unknown_to_parser": true
      },
      {
@@ -10367,10 +9809,10 @@
        "Premier Silken Legguards",
        "Premier Silken Hood"
       ],
-      "weights_loss": 63.81,
+      "weights_loss": 65.98,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9122,
+      "race_seed1": 0.9133,
       "unknown_to_parser": true
      },
      {
@@ -10381,10 +9823,10 @@
        "Premier Mooncloth Gloves",
        "Premier Mooncloth Boots"
       ],
-      "weights_loss": 18.11,
+      "weights_loss": 18.59,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9881,
+      "race_seed1": 0.9886,
       "unknown_to_parser": true
      },
      {
@@ -10399,10 +9841,10 @@
        "Premier Mooncloth Leggings",
        "Premier Mooncloth Hood"
       ],
-      "weights_loss": 63.81,
+      "weights_loss": 65.98,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9122,
+      "race_seed1": 0.9133,
       "unknown_to_parser": true
      },
      {
@@ -10413,10 +9855,10 @@
        "Premier Voidcloth Boots",
        "Premier Voidcloth Amice"
       ],
-      "weights_loss": 11.9,
+      "weights_loss": 12.71,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9946,
+      "race_seed1": 0.994,
       "unknown_to_parser": true
      },
      {
@@ -10431,10 +9873,10 @@
        "Premier Voidcloth Leggings",
        "Premier Voidcloth Diadem"
       ],
-      "weights_loss": 47.64,
+      "weights_loss": 50.14,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9409,
+      "race_seed1": 0.9424,
       "unknown_to_parser": true
      },
      {
@@ -10445,10 +9887,10 @@
        "Premier Knight-Champion's Voidcloth Sandals",
        "Premier Field Marshal's Voidcloth Vestments"
       ],
-      "weights_loss": 5.92,
+      "weights_loss": 6.7,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9832,
+      "race_seed1": 0.9839,
       "unknown_to_parser": true
      },
      {
@@ -10458,15 +9900,15 @@
       "pieces": [
        "Premier Knight-Champion's Voidcloth Sandals",
        "Premier Field Marshal's Voidcloth Vestments",
-       "Premier Marshal's Voidcloth Mantle",
        "Premier Lieutenant Commander's Voidcloth Gloves",
+       "Premier Marshal's Voidcloth Mantle",
        "Premier Marshal's Voidcloth Pants",
        "Premier Field Marshal's Voidcloth Headdress"
       ],
-      "weights_loss": 24.9,
+      "weights_loss": 26.69,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9802,
+      "race_seed1": 0.98,
       "unknown_to_parser": true
      },
      {
@@ -10474,58 +9916,58 @@
       "step": 2,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Leggings",
-       "Violet Sorcerer's Wraps"
+       "Violet Sorcerer's Wraps",
+       "Violet Sorcerer's Leggings"
       ],
-      "weights_loss": 18.02,
+      "weights_loss": 18.24,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9794
+      "race_seed1": 0.9801
      },
      {
       "set": "Violet Sorcerer's Vestments",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Wraps",
+       "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Robes"
       ],
-      "weights_loss": 27.7,
+      "weights_loss": 28.48,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9587
+      "race_seed1": 0.9608
      },
      {
       "set": "Violet Sorcerer's Vestments",
       "step": 4,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Wraps",
+       "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Robes",
        "Violet Sorcerer's Mantle"
       ],
-      "weights_loss": 39.09,
+      "weights_loss": 40.1,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9444
+      "race_seed1": 0.9462
      },
      {
       "set": "Violet Sorcerer's Vestments",
       "step": 5,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Wraps",
+       "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Robes",
        "Violet Sorcerer's Mantle",
        "Violet Sorcerer's Sandals"
       ],
-      "weights_loss": 51.18,
+      "weights_loss": 52.62,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9331
+      "race_seed1": 0.9358
      },
      {
       "set": "Field Marshal's Investiture",
@@ -10535,10 +9977,10 @@
        "Premier Lieutenant Commander's Mooncloth Gloves",
        "Premier Field Marshal's Mooncloth Vestments"
       ],
-      "weights_loss": 14.35,
+      "weights_loss": 14.89,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9816,
+      "race_seed1": 0.9822,
       "unknown_to_parser": true
      },
      {
@@ -10553,42 +9995,10 @@
        "Premier Marshal's Mooncloth Pants",
        "Premier Field Marshal's Mooncloth Headdress"
       ],
-      "weights_loss": 50.66,
+      "weights_loss": 51.95,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.936,
-      "unknown_to_parser": true
-     },
-     {
-      "set": "Warlord's Investiture",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Premier Champion's Silken Gloves",
-       "Premier Warlord's Silken Robes"
-      ],
-      "weights_loss": 14.35,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9816,
-      "unknown_to_parser": true
-     },
-     {
-      "set": "Warlord's Investiture",
-      "step": 6,
-      "held": 0,
-      "pieces": [
-       "Premier Champion's Silken Gloves",
-       "Premier Warlord's Silken Robes",
-       "Premier General's Silken Mantle",
-       "Premier Centurion's Silken Boots",
-       "Premier General's Silken Leggings",
-       "Premier Warlord's Silken Cowl"
-      ],
-      "weights_loss": 50.66,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.936,
+      "race_seed1": 0.9376,
       "unknown_to_parser": true
      },
      {
@@ -10600,10 +10010,10 @@
        "Stormcloth Boots",
        "Stormcloth Shoulders"
       ],
-      "weights_loss": 28.13,
+      "weights_loss": 29.86,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9273
+      "race_seed1": 0.9288
      },
      {
       "set": "The Postmaster",
@@ -10614,10 +10024,10 @@
        "The Postmaster's Tunic",
        "The Postmaster's Trousers"
       ],
-      "weights_loss": 12.24,
+      "weights_loss": 10.13,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9813
+      "race_seed1": 0.9815
      },
      {
       "set": "The Postmaster",
@@ -10630,10 +10040,10 @@
        "The Postmaster's Treads",
        "The Postmaster's Band"
       ],
-      "weights_loss": 24.29,
+      "weights_loss": 22.24,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9513
+      "race_seed1": 0.9516
      },
      {
       "set": "Necropile Raiment",
@@ -10643,10 +10053,10 @@
        "Necropile Boots",
        "Necropile Robe"
       ],
-      "weights_loss": 11.89,
+      "weights_loss": 12.41,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9646
+      "race_seed1": 0.9659
      },
      {
       "set": "Necropile Raiment",
@@ -10657,10 +10067,10 @@
        "Necropile Robe",
        "Necropile Mantle"
       ],
-      "weights_loss": 19.42,
+      "weights_loss": 20.2,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9488
+      "race_seed1": 0.9498
      },
      {
       "set": "Necropile Raiment",
@@ -10672,10 +10082,10 @@
        "Necropile Mantle",
        "Necropile Cuffs"
       ],
-      "weights_loss": 27.12,
+      "weights_loss": 27.98,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9359
+      "race_seed1": 0.9379
      },
      {
       "set": "Necropile Raiment",
@@ -10688,57 +10098,57 @@
        "Necropile Cuffs",
        "Necropile Leggings"
       ],
-      "weights_loss": 35.28,
+      "weights_loss": 36.16,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9379
+      "race_seed1": 0.9395
      },
      {
       "set": "Magister's Regalia",
       "step": 3,
       "held": 0,
       "pieces": [
+       "Magister's Leggings",
        "Magister's Gloves",
-       "Magister's Robes",
-       "Magister's Leggings"
+       "Magister's Robes"
       ],
-      "weights_loss": 17.97,
+      "weights_loss": 17.56,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9591
+      "race_seed1": 0.9608
      },
      {
       "set": "Magister's Regalia",
       "step": 5,
       "held": 0,
       "pieces": [
+       "Magister's Leggings",
        "Magister's Gloves",
        "Magister's Robes",
-       "Magister's Leggings",
        "Magister's Boots",
        "Magister's Mantle"
       ],
-      "weights_loss": 31.48,
+      "weights_loss": 31.32,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9432
+      "race_seed1": 0.9455
      },
      {
       "set": "Magister's Regalia",
       "step": 6,
       "held": 0,
       "pieces": [
+       "Magister's Leggings",
        "Magister's Gloves",
        "Magister's Robes",
-       "Magister's Leggings",
        "Magister's Boots",
        "Magister's Mantle",
        "Magister's Belt"
       ],
-      "weights_loss": 39.7,
+      "weights_loss": 39.54,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9315
+      "race_seed1": 0.9348
      },
      {
       "set": "Vestments of the Devout",
@@ -10748,10 +10158,10 @@
        "Devout Gloves",
        "Devout Skirt"
       ],
-      "weights_loss": 15.22,
+      "weights_loss": 15.08,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9577
+      "race_seed1": 0.9593
      },
      {
       "set": "Vestments of the Devout",
@@ -10762,10 +10172,10 @@
        "Devout Skirt",
        "Devout Mantle"
       ],
-      "weights_loss": 23.9,
+      "weights_loss": 23.81,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9517
+      "race_seed1": 0.952
      },
      {
       "set": "Vestments of the Devout",
@@ -10778,10 +10188,10 @@
        "Devout Robe",
        "Devout Bracers"
       ],
-      "weights_loss": 41.53,
+      "weights_loss": 41.49,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.928
+      "race_seed1": 0.9309
      },
      {
       "set": "Vestments of the Devout",
@@ -10795,10 +10205,10 @@
        "Devout Bracers",
        "Devout Sandals"
       ],
-      "weights_loss": 50.99,
+      "weights_loss": 51.01,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9151
+      "race_seed1": 0.918
      },
      {
       "set": "Dreadmist Raiment",
@@ -10808,10 +10218,10 @@
        "Dreadmist Leggings",
        "Dreadmist Mantle"
       ],
-      "weights_loss": 12.69,
+      "weights_loss": 12.94,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9619
+      "race_seed1": 0.9631
      },
      {
       "set": "Dreadmist Raiment",
@@ -10822,10 +10232,10 @@
        "Dreadmist Mantle",
        "Dreadmist Wraps"
       ],
-      "weights_loss": 19.8,
+      "weights_loss": 19.79,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9578
+      "race_seed1": 0.9575
      },
      {
       "set": "Dreadmist Raiment",
@@ -10835,13 +10245,13 @@
        "Dreadmist Leggings",
        "Dreadmist Mantle",
        "Dreadmist Wraps",
-       "Dreadmist Sandals",
-       "Dreadmist Belt"
+       "Dreadmist Belt",
+       "Dreadmist Sandals"
       ],
-      "weights_loss": 35.25,
+      "weights_loss": 35.44,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9287
+      "race_seed1": 0.9311
      },
      {
       "set": "Dreadmist Raiment",
@@ -10851,14 +10261,14 @@
        "Dreadmist Leggings",
        "Dreadmist Mantle",
        "Dreadmist Wraps",
-       "Dreadmist Sandals",
        "Dreadmist Belt",
+       "Dreadmist Sandals",
        "Dreadmist Mask"
       ],
-      "weights_loss": 43.29,
+      "weights_loss": 43.56,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9189
+      "race_seed1": 0.9224
      },
      {
       "set": "The Highlander's Intent",
@@ -10868,10 +10278,10 @@
        "Highlander's Cloth Girdle",
        "Highlander's Epaulets"
       ],
-      "weights_loss": 9.96,
+      "weights_loss": 10.53,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.967
+      "race_seed1": 0.9681
      },
      {
       "set": "The Highlander's Intent",
@@ -10882,37 +10292,10 @@
        "Highlander's Epaulets",
        "Highlander's Cloth Boots"
       ],
-      "weights_loss": 16.47,
+      "weights_loss": 17.49,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.961
-     },
-     {
-      "set": "The Defiler's Intent",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Defiler's Cloth Girdle",
-       "Defiler's Epaulets"
-      ],
-      "weights_loss": 9.96,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.967
-     },
-     {
-      "set": "The Defiler's Intent",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Defiler's Cloth Girdle",
-       "Defiler's Epaulets",
-       "Defiler's Cloth Boots"
-      ],
-      "weights_loss": 16.47,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.961
+      "race_seed1": 0.9621
      },
      {
       "set": "Ironweave Battlesuit",
@@ -10922,10 +10305,10 @@
        "Ironweave Mantle",
        "Ironweave Boots"
       ],
-      "weights_loss": 17.2,
+      "weights_loss": 17.72,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9539
+      "race_seed1": 0.9555
      },
      {
       "set": "Ironweave Battlesuit",
@@ -10936,10 +10319,10 @@
        "Ironweave Boots",
        "Ironweave Gloves"
       ],
-      "weights_loss": 26.51,
+      "weights_loss": 27.19,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9316
+      "race_seed1": 0.9332
      },
      {
       "set": "Ironweave Battlesuit",
@@ -10952,10 +10335,10 @@
        "Ironweave Bracers",
        "Ironweave Pants"
       ],
-      "weights_loss": 46.67,
+      "weights_loss": 47.41,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9111
+      "race_seed1": 0.9148
      },
      {
       "set": "Rotmender's Raiment",
@@ -10965,10 +10348,10 @@
        "Rotmender's Gloves",
        "Rotmender's Treads"
       ],
-      "weights_loss": 22.07,
+      "weights_loss": 23.13,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9462
+      "race_seed1": 0.9477
      },
      {
       "set": "Rotmender's Raiment",
@@ -10979,10 +10362,10 @@
        "Rotmender's Treads",
        "Rotmender's Garb"
       ],
-      "weights_loss": 34.91,
+      "weights_loss": 36.67,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9161
+      "race_seed1": 0.9179
      },
      {
       "set": "Rotmender's Raiment",
@@ -10994,10 +10377,10 @@
        "Rotmender's Garb",
        "Rotmender's Sash"
       ],
-      "weights_loss": 48.96,
+      "weights_loss": 51.16,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.8962
+      "race_seed1": 0.8986
      },
      {
       "set": "Champion's Raiment",
@@ -11007,10 +10390,10 @@
        "Premier Satin Boots",
        "Premier Satin Gloves"
       ],
-      "weights_loss": 11.26,
+      "weights_loss": 11.99,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9815,
+      "race_seed1": 0.9817,
       "unknown_to_parser": true
      },
      {
@@ -11025,42 +10408,10 @@
        "Premier Satin Vestments",
        "Premier Satin Cowl"
       ],
-      "weights_loss": 43.32,
+      "weights_loss": 46.01,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9112,
-      "unknown_to_parser": true
-     },
-     {
-      "set": "Warlord's Raiment",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Premier General's Satin Leggings",
-       "Premier Centurion's Satin Boots"
-      ],
-      "weights_loss": 4.69,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9738,
-      "unknown_to_parser": true
-     },
-     {
-      "set": "Warlord's Raiment",
-      "step": 6,
-      "held": 0,
-      "pieces": [
-       "Premier General's Satin Leggings",
-       "Premier Centurion's Satin Boots",
-       "Premier Champion's Satin Gloves",
-       "Premier Warlord's Satin Robes",
-       "Premier General's Satin Mantle",
-       "Premier Warlord's Satin Cowl"
-      ],
-      "weights_loss": 20.59,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9492,
+      "race_seed1": 0.9132,
       "unknown_to_parser": true
      },
      {
@@ -11069,12 +10420,12 @@
       "held": 0,
       "pieces": [
        "Premier Silken Handwraps",
-       "Premier Silken Legguards"
+       "Premier Silken Walkers"
       ],
-      "weights_loss": 16.79,
+      "weights_loss": 17.47,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9661,
+      "race_seed1": 0.9674,
       "unknown_to_parser": true
      },
      {
@@ -11083,16 +10434,16 @@
       "held": 0,
       "pieces": [
        "Premier Silken Handwraps",
-       "Premier Silken Legguards",
        "Premier Silken Walkers",
+       "Premier Silken Legguards",
        "Premier Silken Mantle",
        "Premier Silken Tunic",
        "Premier Silken Hood"
       ],
-      "weights_loss": 59.49,
+      "weights_loss": 61.84,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.8834,
+      "race_seed1": 0.8851,
       "unknown_to_parser": true
      },
      {
@@ -11101,12 +10452,12 @@
       "held": 0,
       "pieces": [
        "Premier Mooncloth Gloves",
-       "Premier Mooncloth Leggings"
+       "Premier Mooncloth Boots"
       ],
-      "weights_loss": 16.79,
+      "weights_loss": 17.47,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9661,
+      "race_seed1": 0.9674,
       "unknown_to_parser": true
      },
      {
@@ -11115,16 +10466,16 @@
       "held": 0,
       "pieces": [
        "Premier Mooncloth Gloves",
-       "Premier Mooncloth Leggings",
        "Premier Mooncloth Boots",
+       "Premier Mooncloth Leggings",
        "Premier Mooncloth Mantle",
        "Premier Mooncloth Robes",
        "Premier Mooncloth Hood"
       ],
-      "weights_loss": 59.49,
+      "weights_loss": 61.84,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.8834,
+      "race_seed1": 0.8851,
       "unknown_to_parser": true
      },
      {
@@ -11135,10 +10486,10 @@
        "Premier Voidcloth Boots",
        "Premier Voidcloth Gloves"
       ],
-      "weights_loss": 11.26,
+      "weights_loss": 11.99,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9815,
+      "race_seed1": 0.9817,
       "unknown_to_parser": true
      },
      {
@@ -11153,10 +10504,10 @@
        "Premier Voidcloth Robes",
        "Premier Voidcloth Diadem"
       ],
-      "weights_loss": 43.32,
+      "weights_loss": 46.01,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9112,
+      "race_seed1": 0.9132,
       "unknown_to_parser": true
      },
      {
@@ -11167,10 +10518,10 @@
        "Premier Marshal's Voidcloth Pants",
        "Premier Knight-Champion's Voidcloth Sandals"
       ],
-      "weights_loss": 4.69,
+      "weights_loss": 5.17,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9738,
+      "race_seed1": 0.9745,
       "unknown_to_parser": true
      },
      {
@@ -11185,10 +10536,10 @@
        "Premier Marshal's Voidcloth Mantle",
        "Premier Field Marshal's Voidcloth Headdress"
       ],
-      "weights_loss": 20.59,
+      "weights_loss": 22.55,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9492,
+      "race_seed1": 0.9497,
       "unknown_to_parser": true
      },
      {
@@ -11199,10 +10550,10 @@
        "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Wraps"
       ],
-      "weights_loss": 14.89,
+      "weights_loss": 15.21,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9567
+      "race_seed1": 0.9591
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -11213,10 +10564,10 @@
        "Violet Sorcerer's Wraps",
        "Violet Sorcerer's Robes"
       ],
-      "weights_loss": 24.57,
+      "weights_loss": 25.45,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9319
+      "race_seed1": 0.9341
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -11228,10 +10579,10 @@
        "Violet Sorcerer's Robes",
        "Violet Sorcerer's Mantle"
       ],
-      "weights_loss": 35.96,
+      "weights_loss": 37.07,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9137
+      "race_seed1": 0.9164
      },
      {
       "set": "Violet Sorcerer's Vestments",
@@ -11244,10 +10595,10 @@
        "Violet Sorcerer's Mantle",
        "Violet Sorcerer's Sandals"
       ],
-      "weights_loss": 48.05,
+      "weights_loss": 49.6,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9032
+      "race_seed1": 0.9063
      },
      {
       "set": "Field Marshal's Investiture",
@@ -11257,10 +10608,10 @@
        "Premier Lieutenant Commander's Mooncloth Gloves",
        "Premier Marshal's Mooncloth Pants"
       ],
-      "weights_loss": 12.63,
+      "weights_loss": 13.09,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9612,
+      "race_seed1": 0.9621,
       "unknown_to_parser": true
      },
      {
@@ -11275,42 +10626,10 @@
        "Premier Knight-Champion's Mooncloth Sandals",
        "Premier Field Marshal's Mooncloth Headdress"
       ],
-      "weights_loss": 46.34,
+      "weights_loss": 47.82,
       "raced": true,
       "round": 2,
-      "race_seed1": 0.9064,
-      "unknown_to_parser": true
-     },
-     {
-      "set": "Warlord's Investiture",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Premier Champion's Silken Gloves",
-       "Premier General's Silken Leggings"
-      ],
-      "weights_loss": 12.63,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9612,
-      "unknown_to_parser": true
-     },
-     {
-      "set": "Warlord's Investiture",
-      "step": 6,
-      "held": 0,
-      "pieces": [
-       "Premier Champion's Silken Gloves",
-       "Premier General's Silken Leggings",
-       "Premier Warlord's Silken Robes",
-       "Premier General's Silken Mantle",
-       "Premier Centurion's Silken Boots",
-       "Premier Warlord's Silken Cowl"
-      ],
-      "weights_loss": 46.34,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9064,
+      "race_seed1": 0.9086,
       "unknown_to_parser": true
      }
     ],
@@ -11323,13 +10642,11 @@
     ],
     "unknown_to_parser": [
      "Champion's Raiment",
-     "Warlord's Raiment",
      "Champion's Investiture",
      "Lieutenant Commander's Investiture",
      "Lieutenant Commander's Raiment",
      "Field Marshal's Raiment",
-     "Field Marshal's Investiture",
-     "Warlord's Investiture"
+     "Field Marshal's Investiture"
     ]
    },
    "enchants": {
@@ -11341,7 +10658,7 @@
       "chosen_seed1": "Arcanum of Focus",
       "race_seed1": {
        "Arcanum of Focus": 1.0,
-       "Arcanum of Rapidity": 0.9938
+       "Arcanum of Rapidity": 0.9941
       }
      },
      "1": {
@@ -11378,7 +10695,11 @@
       "item": "Virtuous Hands",
       "own": "Enchant Gloves - Holy Power",
       "stat_pick": "Enchant Gloves - Holy Power",
-      "chosen_seed1": "Enchant Gloves - Holy Power"
+      "chosen_seed1": "Enchant Gloves - Holy Power",
+      "race_seed1": {
+       "Enchant Gloves - Holy Power": 1.0,
+       "Enchant Gloves - Minor Haste": 0.9882
+      }
      },
      "8": {
       "item": "Virtuous Leggings",
@@ -11387,7 +10708,7 @@
       "chosen_seed1": "Arcanum of Focus",
       "race_seed1": {
        "Arcanum of Focus": 1.0,
-       "Arcanum of Rapidity": 0.9938
+       "Arcanum of Rapidity": 0.9941
       }
      },
      "9": {
@@ -11397,22 +10718,22 @@
       "chosen_seed1": "Mystic Rugged Armor Kit"
      },
      "14": {
-      "item": "Ironbark Staff",
+      "item": "Premier Grand Marshal's Stave",
       "own": "Enchant 2H Weapon - Spellblasting",
       "stat_pick": "Enchant 2H Weapon - Spellblasting",
       "chosen_seed1": "Enchant 2H Weapon - Spellblasting",
       "race_seed1": {
        "Enchant 2H Weapon - Spellblasting": 1.0,
-       "Enchant Weapon - Revelation": 0.9616,
-       "Enchant Weapon - Insight": 0.9555,
-       "Weapon Counterweight": 0.9499,
-       "Enchant: Fiery Blaze": 0.9499,
-       "Enchant Weapon - Fiery Weapon": 0.9499,
-       "Enchant Weapon - Icy Chill": 0.9499,
-       "Enchant 2H Weapon - Superior Impact": 0.9499,
-       "Enchant Weapon - Lifestealing": 0.9499,
-       "Enchant Weapon - Unholy Weapon": 0.9499,
-       "Enchant Weapon - Crusader": 0.9499
+       "Enchant Weapon - Revelation": 0.9639,
+       "Enchant Weapon - Insight": 0.9567,
+       "Weapon Counterweight": 0.9518,
+       "Enchant: Fiery Blaze": 0.9518,
+       "Enchant Weapon - Fiery Weapon": 0.9518,
+       "Enchant Weapon - Icy Chill": 0.9518,
+       "Enchant 2H Weapon - Superior Impact": 0.9518,
+       "Enchant Weapon - Lifestealing": 0.9518,
+       "Enchant Weapon - Unholy Weapon": 0.9518,
+       "Enchant Weapon - Crusader": 0.9518
       }
      }
     },
@@ -11420,19 +10741,19 @@
      {
       "slot": 4,
       "enchant": "Enchant Chest - Living Stats",
-      "gain_over_choice_seed1": -0.0033,
+      "gain_over_choice_seed1": -0.0034,
       "why": "Enchant Chest - Living Stats: Forever's, no source; Greater Stats (1891) plus Nature resistance, a tie for damage"
      },
      {
       "slot": 6,
       "enchant": "Enchant Gloves - Shadow Power",
-      "gain_over_choice_seed1": -0.0048,
+      "gain_over_choice_seed1": -0.0043,
       "why": "Enchant Gloves - Shadow Power: Classic's Temple of Ahn'Qiraj formula"
      },
      {
       "slot": 6,
       "enchant": "Enchant Gloves - Healing Power",
-      "gain_over_choice_seed1": -0.0009,
+      "gain_over_choice_seed1": -0.0007,
       "why": "Enchant Gloves - Healing Power: Classic's Temple of Ahn'Qiraj formula"
      }
     ],
@@ -11447,6 +10768,111 @@
      "8": 2544,
      "9": 8492,
      "14": 7662
+    },
+    "confirm": {
+     "against": "priest-hybrid-discipline-holy-prebis-rank.gear.json",
+     "fights": 12000,
+     "bar": 0.002,
+     "slots": {},
+     "hold": {
+      "raced": {
+       "0": [
+        226957,
+        2544
+       ],
+       "1": [
+        19426,
+        8218
+       ],
+       "2": [
+        226955,
+        0
+       ],
+       "3": [
+        272411,
+        0
+       ],
+       "4": [
+        226960,
+        8492
+       ],
+       "5": [
+        19595,
+        7665
+       ],
+       "6": [
+        226958,
+        7646
+       ],
+       "8": [
+        226956,
+        2544
+       ],
+       "9": [
+        226959,
+        8492
+       ],
+       "14": [
+        272603,
+        7662
+       ]
+      },
+      "stat": {
+       "0": [
+        226957,
+        2544
+       ],
+       "1": [
+        19426,
+        8218
+       ],
+       "2": [
+        226955,
+        0
+       ],
+       "3": [
+        272411,
+        0
+       ],
+       "4": [
+        226960,
+        8492
+       ],
+       "5": [
+        19595,
+        7665
+       ],
+       "6": [
+        226958,
+        7646
+       ],
+       "8": [
+        226956,
+        2544
+       ],
+       "9": [
+        226959,
+        8492
+       ],
+       "14": [
+        272603,
+        7662
+       ]
+      }
+     },
+     "raced_after": [
+      "all-slots",
+      "keep-sets-and-effects",
+      "previous",
+      "before the lane, repaired",
+      "before the lane, repaired, pair:272856+19315",
+      "before the lane, repaired, pair:2243+19315",
+      "before the lane, repaired, pair:20070+19315",
+      "the dungeon set (as made)",
+      "the dungeon set",
+      "the dungeon set+trinkets",
+      "known: the main True Pre-BiS set"
+     ]
     }
    },
    "kinds": {
@@ -11491,7 +10917,8 @@
      "quest"
     ],
     "11": [
-     "quest"
+     "container",
+     "container"
     ],
     "12": [
      "dungeon_currency"
@@ -11514,39 +10941,27 @@
    "faction_alternatives": [
     {
      "slot": 10,
-     "item": 12545,
-     "name": "Eye of Orgrimmar",
-     "faction": "Horde",
-     "for": "Alliance",
-     "how": "the best other item by the weights",
-     "alternative": 13001,
-     "alternative_name": "Maiden's Circle",
-     "value": 10.56,
-     "alternative_value": 10.18
-    },
-    {
-     "slot": 11,
      "item": 12543,
      "name": "Songstone of Ironforge",
      "faction": "Alliance",
      "for": "Horde",
      "how": "the best other item by the weights",
-     "alternative": 13001,
-     "alternative_name": "Maiden's Circle",
-     "value": 10.56,
-     "alternative_value": 10.18
+     "alternative": 272406,
+     "alternative_name": "Channeler's Ring",
+     "value": 10.96,
+     "alternative_value": 9.92
     },
     {
      "slot": 14,
-     "item": 272603,
-     "name": "Premier High Warlord's War Staff",
-     "faction": "Horde",
-     "for": "Alliance",
+     "item": 272850,
+     "name": "Premier Grand Marshal's Stave",
+     "faction": "Alliance",
+     "for": "Horde",
      "how": "the best other item by the weights",
-     "alternative": 20069,
-     "alternative_name": "Ironbark Staff",
-     "value": 51.15,
-     "alternative_value": 51.35
+     "alternative": 13937,
+     "alternative_name": "Headmaster's Charge",
+     "value": 52.45,
+     "alternative_value": 46.64
     }
    ],
    "pvp_alternatives": [
@@ -11556,8 +10971,8 @@
      "name": "Dryad's Wrist Bindings",
      "alternative": 18497,
      "alternative_name": "Sublime Wristguards",
-     "value": 12.35,
-     "alternative_value": 7.59
+     "value": 12.8,
+     "alternative_value": 8.01
     }
    ],
    "currency_cost": {
@@ -11565,7 +10980,7 @@
      "Tarnished Undermine Reals": 200
     }
    },
-   "chosen_source": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Eye of Orgrimmar the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.05%",
+   "chosen_source": "the main set with the make's honor-rank items",
    "ladder_case": "own make",
    "picker_best": {
     "name": "all-slots",
@@ -11579,8 +10994,8 @@
      "swapped": [],
      "scores": {
       "known: the main True Pre-BiS set": {
-       "seed1": 1.0,
-       "seed2": 1.0
+       "seed1": 1.0012,
+       "seed2": 0.9996
       }
      },
      "raced_as": "known: the main True Pre-BiS set",
@@ -11623,7 +11038,7 @@
        "enchant": 8492
       },
       {
-       "id": 20682
+       "id": 13001
       },
       {
        "id": 12543
@@ -11643,8 +11058,8 @@
        "id": 13938
       }
      ],
-     "seed1": 1.0,
-     "seed2": 1.0
+     "seed1": 1.0012,
+     "seed2": 0.9996
     }
    ],
    "competitors": {
@@ -11653,53 +11068,53 @@
      "seed2": 1.0
     },
     "keep-sets-and-effects": {
-     "seed1": 0.9642
+     "seed1": 0.9662
     },
-    "previous, repaired": {
-     "seed1": 0.985
-    },
-    "before the lane, repaired": {
-     "seed1": 0.985
-    },
-    "before the lane, repaired, 2h:20069": {
-     "seed1": 1.0
-    },
-    "before the lane, repaired, 2h:20220": {
-     "seed1": 1.0
-    },
-    "before the lane, repaired, 2h:272603": {
-     "seed1": 1.0009,
-     "seed2": 1.0002
-    },
-    "the dungeon set (as made)": {
-     "seed1": 0.8792
-    },
-    "the dungeon set": {
-     "seed1": 0.8839
-    },
-    "the dungeon set+trinkets": {
-     "seed1": 0.8927
-    },
-    "known: the main True Pre-BiS set": {
+    "previous": {
      "seed1": 1.0,
      "seed2": 1.0
+    },
+    "before the lane, repaired": {
+     "seed1": 1.0
+    },
+    "before the lane, repaired, pair:272856+19315": {
+     "seed1": 0.9792
+    },
+    "before the lane, repaired, pair:2243+19315": {
+     "seed1": 0.9738
+    },
+    "before the lane, repaired, pair:20070+19315": {
+     "seed1": 0.9731
+    },
+    "the dungeon set (as made)": {
+     "seed1": 0.8863
+    },
+    "the dungeon set": {
+     "seed1": 0.8915
+    },
+    "the dungeon set+trinkets": {
+     "seed1": 0.8973
+    },
+    "known: the main True Pre-BiS set": {
+     "seed1": 1.0012,
+     "seed2": 0.9996
     }
    },
    "bases": {
     "seed1": "all-slots",
-    "seed2": "all-slots"
+    "seed2": "previous"
    },
    "reweigh": {
     "weights_at_pick": {
-     "StatCritRating": 0.2001,
-     "StatHasteRating": 0.3062,
-     "StatHitRating": 0.2778,
-     "StatHolyDamage": 0.3281,
-     "StatIntellect": 0.1258,
-     "StatShadowDamage": 0.1733,
-     "StatSpellDamage": 0.5014,
-     "StatSpellPiercing": 0.3914,
-     "StatSpirit": 0.0561
+     "StatCritRating": 0.211,
+     "StatHasteRating": 0.3564,
+     "StatHitRating": 0.3068,
+     "StatHolyDamage": 0.3236,
+     "StatIntellect": 0.1298,
+     "StatShadowDamage": 0.1804,
+     "StatSpellDamage": 0.504,
+     "StatSpellPiercing": 0.3376,
+     "StatSpirit": 0.0585
     },
     "variants": []
    },
@@ -11763,11 +11178,19 @@
     ]
    },
    "budget": "default",
+   "confirm_margin": {
+    "over": "all-slots",
+    "margin": 0.0,
+    "same_items": true,
+    "close_call": false
+   },
    "guard": {
-    "new_dps": 648.32,
-    "previous_dps": 638.19,
+    "new_dps": 677.98,
+    "previous_dps": 677.98,
     "repaired_slots": [
-     11
+     10,
+     11,
+     14
     ]
    },
    "effect_items": {
@@ -11777,22 +11200,22 @@
      {
       "swap": "Second Wind @12",
       "round": 1,
-      "race_seed1": 0.9931
+      "race_seed1": 0.9912
      },
      {
       "swap": "Second Wind @13",
       "round": 1,
-      "race_seed1": 0.9966
+      "race_seed1": 0.9947
      },
      {
       "swap": "Draconic Infused Emblem @12",
       "round": 1,
-      "race_seed1": 0.994
+      "race_seed1": 0.9937
      },
      {
       "swap": "Draconic Infused Emblem @13",
       "round": 1,
-      "race_seed1": 0.9975
+      "race_seed1": 0.9972
      }
     ],
     "taken": [],
@@ -11818,144 +11241,13 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "55fd2e32b3de",
-   "minutes": 1.5,
+   "maker_fp": "32a73c8b3223",
+   "minutes": 1.7,
    "made_set_slots": [
+    10,
+    11,
     14
-   ],
-   "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp 75ad5e6549ff, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
-   "rank_display": {
-    "shown": false,
-    "vs_main": [
-     0.00035,
-     0.00017
-    ],
-    "source": "(c)'s screen (10,000 fights)",
-    "rule": "shown only when 0.2% ahead of the main set on both seeds (the audit session's ruling of 2026-11-27)"
-   },
-   "enchant_ties": {},
-   "enchant_optional": [],
-   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's",
-   "feedback_race": {
-    "fights": 12000,
-    "gains": [
-     -0.00274,
-     -0.00259
-    ]
-   },
-   "before_feedback": {
-    "chosen": "before the lane, repaired, 2h:272603",
-    "chosen_source": "the main set with the make's honor-rank items",
-    "names": [
-     "Virtuous Cowl",
-     "Orb of the Darkmoon",
-     "Virtuous Epaulets",
-     "Arcanoweave Cloak",
-     "Virtuous Gown",
-     "Dryad's Wrist Bindings",
-     "Virtuous Hands",
-     "Belt of the Archmage",
-     "Virtuous Leggings",
-     "Virtuous Slippers",
-     "Elemental Focus Band",
-     "Songstone of Ironforge",
-     "Weakness Analyzer",
-     "Briarwood Reed",
-     "Premier High Warlord's War Staff",
-     null,
-     "Bonecreeper Stylus"
-    ],
-    "ilvl": 62.5
-   },
-   "forced": {
-    "at": "2026-12-01T12:20:29",
-    "removed": 20682,
-    "removed_name": "Elemental Focus Band",
-    "slot": 10,
-    "candidates": 28,
-    "excluded": {},
-    "pre": {
-     "12545@10": -0.00281,
-     "13001@10": -0.00335,
-     "22339@10": -0.0044,
-     "275738@10": -0.00445,
-     "276073@10": -0.00443,
-     "272406@10": -0.00443,
-     "22433@10": -0.00643,
-     "288931@10": -0.00733,
-     "13392@10": -0.00735,
-     "17045@10": -0.00799,
-     "6440@10": -0.00789,
-     "19518@10": -0.00705,
-     "19522@10": -0.00705,
-     "20006@10": -0.00904,
-     "16058@10": -0.00817,
-     "7553@10": -0.00955,
-     "13345@10": -0.00872,
-     "22334@10": -0.00928,
-     "281635@10": -0.01018,
-     "11824@10": -0.0105,
-     "22257@10": -0.01275,
-     "282080@10": -0.01473,
-     "18345@10": -0.01595,
-     "6693@10": -0.0181,
-     "942@10": -0.01918,
-     "19325@10": -0.00947,
-     "18314@10": -0.01126,
-     "280015@10": -0.01248
-    },
-    "screen": {
-     "12545@10": -0.00265,
-     "13001@10": -0.00323,
-     "22339@10": -0.00467,
-     "275738@10": -0.00473,
-     "276073@10": -0.00477,
-     "272406@10": -0.00485,
-     "22433@10": -0.0062,
-     "288931@10": -0.00712,
-     "13392@10": -0.00701,
-     "17045@10": -0.00776,
-     "6440@10": -0.00809,
-     "19518@10": -0.00706,
-     "19522@10": -0.00706,
-     "20006@10": -0.00882,
-     "16058@10": -0.00825,
-     "7553@10": -0.00935,
-     "13345@10": -0.00908,
-     "22334@10": -0.00916,
-     "281635@10": -0.01002,
-     "11824@10": -0.01004,
-     "22257@10": -0.01278,
-     "19325@10": -0.00972,
-     "18314@10": -0.0112,
-     "280015@10": -0.01289
-    },
-    "seed1": {
-     "12545@10": -0.00274,
-     "13001@10": -0.00322
-    },
-    "seed2": {
-     "12545@10": -0.00259,
-     "13001@10": -0.00308
-    },
-    "winner": 12545,
-    "winner_name": "Eye of Orgrimmar",
-    "winner_gains_vs_shown": [
-     -0.00274,
-     -0.00259
-    ],
-    "runner_up": 13001,
-    "runner_up_name": "Maiden's Circle",
-    "runner_up_less": 0.00049,
-    "dps_shown": [
-     670.2984615447639,
-     670.6896844900211
-    ],
-    "rule": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only)",
-    "how": "forced by the pool rule of 2026-12-01 (a boss-class creature outside any instance is raid-class: True BiS only): Elemental Focus Band out of slot 10; Eye of Orgrimmar the best legal candidate on both seeds (12000 fights, the page setting), ahead of Maiden's Circle by 0.05%",
-    "date": "2026-12-01"
-   }
+   ]
   },
   "bis-rank": {
    "list": "True BiS",
@@ -20390,8 +19682,8 @@
    "spec": "Hybrid Discipline/Holy",
    "setting": "raid",
    "entry": "smite-dps",
-   "date": "2026-11-25",
-   "commit": "03b1a2c1e",
+   "date": "2026-12-12",
+   "commit": "9774cb9639",
    "method": "the record's tier winners raced in the tier's set in a full raid (no search of its own)",
    "made_for": {
     "build": "smite-open-raid",
@@ -20484,7 +19776,7 @@
      ]
     },
     "split": "17/17/17",
-    "dps": 560.0,
+    "dps": 591.3,
     "from": "page pick"
    },
    "race": [
@@ -20492,21 +19784,21 @@
      "iterations": 30000,
      "seed": 1,
      "dps": [
-      560.0
+      591.3
      ]
     }
    ],
    "candidates": {
-    "page pick": 560.0
+    "page pick": 591.3
    },
-   "minutes": 1.0
+   "minutes": 1.2
   },
   "prebis-dummy": {
    "class": "priest",
    "spec": "Hybrid Discipline/Holy",
    "setting": "dummy",
    "entry": "smite-dps",
-   "date": "2026-11-25",
+   "date": "2026-12-12",
    "winner": {
     "allocation": {
      "Discipline": [
@@ -20593,13 +19885,13 @@
      ]
     },
     "split": "17/17/17",
-    "dps": 398.24,
-    "se": 0.144,
+    "dps": 418.96,
+    "se": 0.157,
     "iterations": 10000,
     "build": "smite-open-raid"
    },
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis.gear.json",
-   "commit": "03b1a2c1e",
+   "commit": "9774cb9639",
    "pick_tiers": true
   },
   "prebis-raid": {
@@ -20607,7 +19899,7 @@
    "spec": "Hybrid Discipline/Holy",
    "setting": "raid",
    "entry": "smite-dps",
-   "date": "2026-11-25",
+   "date": "2026-12-12",
    "winner": {
     "allocation": {
      "Discipline": [
@@ -20694,13 +19986,13 @@
      ]
     },
     "split": "17/17/17",
-    "dps": 648.19,
-    "se": 0.172,
+    "dps": 677.42,
+    "se": 0.2,
     "iterations": 10000,
     "build": "smite-open-raid"
    },
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis.gear.json",
-   "commit": "03b1a2c1e",
+   "commit": "9774cb9639",
    "pick_tiers": true
   },
   "bis-dummy": {
@@ -20908,30 +20200,18 @@
  },
  "pick_tiers": {
   "build": "smite-open-raid",
-  "date": "2026-11-25",
+  "date": "2026-12-12",
   "note": "the page's pick in each tier's gear (the short-check method of 2026-11-20); no talent search",
   "alt": {
    "prebis-dummy": {
-    "pick_dps": 398.24,
-    "search_winner_dps": 481.06,
+    "pick_dps": 418.96,
+    "search_winner_dps": 502.36,
     "search_winner_split": "19/25/7",
     "better": "search winner"
    },
    "prebis-raid": {
-    "pick_dps": 648.19,
-    "search_winner_dps": 648.22,
-    "search_winner_split": "17/17/17",
-    "better": "search winner"
-   },
-   "bis-dummy": {
-    "pick_dps": 398.24,
-    "search_winner_dps": 481.06,
-    "search_winner_split": "19/25/7",
-    "better": "search winner"
-   },
-   "bis-raid": {
-    "pick_dps": 648.19,
-    "search_winner_dps": 648.22,
+    "pick_dps": 677.42,
+    "search_winner_dps": 677.48,
     "search_winner_split": "17/17/17",
     "better": "search winner"
    }
@@ -20948,7 +20228,7 @@
   },
   "best_hand": "smite-open-raid",
   "gain_vs_hand": 0.0,
-  "commit": "03b1a2c1e",
+  "commit": "9774cb9639",
   "pick_tiers": true
  },
  "lists": {
@@ -20971,7 +20251,7 @@
     "taken": false
    }
   },
-  "rules": "lists-2026-11-25",
+  "rules": "lists-2026-12-11",
   "skipped": {},
   "side_feedback": {
    "dungeon": {
@@ -21029,33 +20309,33 @@
     "slots": [
      {
       "slot": 14,
-      "item": 272603,
-      "name": "Premier High Warlord's War Staff",
+      "item": 272850,
+      "name": "Premier Grand Marshal's Stave",
       "main_item": 20069,
       "main_name": "Ironbark Staff",
       "faction": {
-       "faction": "Horde",
-       "for": "Alliance",
-       "alternative": 272850,
-       "alternative_name": "Premier Grand Marshal's Stave",
-       "how": "the other side's item with the same stats"
+       "faction": "Alliance",
+       "for": "Horde",
+       "alternative": 13937,
+       "alternative_name": "Headmaster's Charge",
+       "how": "the best other item by the weights"
       }
      }
     ],
     "dps": {
      "1": {
-      "main": 648.18,
-      "rank": 648.44
+      "main": 677.33,
+      "rank": 677.47
      },
      "2": {
-      "main": 648.17,
-      "rank": 648.32
+      "main": 677.71,
+      "rank": 677.98
      }
     },
     "fights": 12000,
     "gain": 0.0003,
     "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-hybrid-discipline-holy-prebis-rank.gear.json",
-    "minutes": 1.5
+    "minutes": 1.7
    },
    "bis": {
     "slots": [

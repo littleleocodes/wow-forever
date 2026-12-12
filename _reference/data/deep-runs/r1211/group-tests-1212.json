@@ -1,0 +1,41 @@
+{
+ "fails": [],
+ "tests": {
+  "1: a pair that stands together while each slot alone does not is adopted on both slots": {
+   "ok": true,
+   "detail": "{'to': 'Lesser Arcane Amalgamation', 'to_id': 1483, 'slots': [0, 8], 'items': ['Lionheart Helm', 'Pristine Scorpid Leggings'], 'gain_seed1': 0.0034, 'gain_seed2': 0.003, 'mean': 0.0032, 'stands': True}"
+  },
+  "1: the slot rows say they are covered by the group": {
+   "ok": true,
+   "detail": "[{'to': 'Lesser Arcane Amalgamation', 'to_id': 1483, 'own_id': 1506, 'maps': ['raced'], 'gain_seed1': 0.0007, 'gain_seed2': 0.0006, 'mean': 0.00065, 'stands': False, 'kind': 'two enchants', 'covered_by_group': 'group Lesser Arcane Amalgamation on slots 0+8'}, {'to': 'Lesser Arcane Amalgamation', 'to_id': 1483, 'own_id': 1506, 'maps': ['raced'], 'gain_seed1': 0.0007, 'gain_seed2': 0.0006, 'mean': 0"
+  },
+  "1: nothing refused, so no joint check": {
+   "ok": true,
+   "detail": "None"
+  },
+  "2: a pair refused together is not adopted": {
+   "ok": true,
+   "detail": "{'to': 'Lesser Arcane Amalgamation', 'to_id': 1483, 'slots': [0, 8], 'items': ['Lionheart Helm', 'Pristine Scorpid Leggings'], 'gain_seed1': -0.003, 'gain_seed2': -0.0025, 'mean': -0.00275, 'stands': False}"
+  },
+  "2: a refused pair is joint-checked (and not adopted)": {
+   "ok": true,
+   "detail": "{'changes': [{'slot': 0, 'to': 'Lesser Arcane Amalgamation', 'to_id': 1483}, {'slot': 8, 'to': 'Lesser Arcane Amalgamation', 'to_id': 1483}], 'gain_seed1': 0.0, 'gain_seed2': 0.0, 'mean': 0.0, 'clears': False, 'adopted': False}"
+  },
+  "3: one slot stands alone and the pair stands: the group is the recorded form, each slot held once": {
+   "ok": true,
+   "detail": "[[{'to': 'Lesser Arcane Amalgamation', 'to_id': 1483, 'own_id': 1506, 'maps': ['raced'], 'gain_seed1': 0.0025, 'gain_seed2': 0.0022, 'mean': 0.00235, 'stands': True, 'kind': 'two enchants', 'covered_by_group': 'group Lesser Arcane Amalgamation on slots 0+8'}], [{'to': 'Lesser Arcane Amalgamation', 'to_id': 1483, 'own_id': 1506, 'maps': ['raced'], 'gain_seed1': 0.0007, 'gain_seed2': 0.0006, 'mean':"
+  },
+  "4: refused changes that clear the bar together are recorded, not adopted": {
+   "ok": true,
+   "detail": "{'changes': [{'slot': 0, 'to': 'Lesser Arcane Amalgamation', 'to_id': 1483}, {'slot': 8, 'to': 'Lesser Arcane Amalgamation', 'to_id': 1483}, {'slot': 14, 'to': 'Weapon Counterweight', 'to_id': 34}], 'gain_seed1': 0.003, 'gain_seed2': 0.0025, 'mean': 0.00275, 'clears': True, 'adopted': False, 'note': 'refused changes clear the bar together'}"
+  },
+  "4: a joint gain under the bar is recorded as not clearing": {
+   "ok": true,
+   "detail": "{'changes': [{'slot': 0, 'to': 'Lesser Arcane Amalgamation', 'to_id': 1483}, {'slot': 8, 'to': 'Lesser Arcane Amalgamation', 'to_id': 1483}, {'slot': 14, 'to': 'Weapon Counterweight', 'to_id': 34}], 'gain_seed1': 0.001, 'gain_seed2': -0.001, 'mean': -0.0, 'clears': False, 'adopted': False}"
+  },
+  "5: a slot the maps leave alone holds its own enchant": {
+   "ok": true,
+   "detail": ""
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "druid|Feral Combat|prebis-rank": {
+  "n": 121,
+  "raced": 3,
+  "best": [
+   "18537@13",
+   "Counterattack Lodestone",
+   -0.00107,
+   -0.00107
+  ],
+  "hit": false
+ },
+ "mage|Arcane|prebis-rank": {
+  "n": 122,
+  "raced": 0,
+  "best": null,
+  "hit": false
+ },
+ "mage|Fire|prebis-rank": {
+  "n": 122,
+  "raced": 3,
+  "best": [
+   "13213@12",
+   "Smolderweb's Eye",
+   -0.00012,
+   -0.00108
+  ],
+  "hit": false
+ },
+ "mage|Hybrid Arcane/Frost|prebis-rank": {
+  "n": 122,
+  "raced": 1,
+  "best": [
+   "22268@13",
+   "Draconic Infused Emblem",
+   -0.0018,
+   -0.00146
+  ],
+  "hit": false
+ },
+ "rogue|Assassination|prebis-nopvp": {
+  "n": 120,
+  "raced": 0,
+  "best": null,
+  "hit": false
+ },
+ "warlock|Hybrid Affliction/Destruction|prebis-rank": {
+  "n": 124,
+  "raced": 0,
+  "best": null,
+  "hit": false
+ },
+ "warrior|Arms|prebis-nopvp": {
+  "n": 118,
+  "raced": 0,
+  "best": null,
+  "hit": false
+ }
+}

@@ -1,30 +1,16 @@
 {
- "from": "db1e0ee86ab2",
- "to": "ed42790444a0",
- "kept": 30,
+ "from": "ed42790444a0",
+ "to": "6b2899eac663",
+ "kept": 71,
  "again": [
-  [
-   "druid",
-   "Balance",
-   "dungeon",
-   [
-    "slot 10 Eye of Orgrimmar: not in Easy Pre-BiS"
-   ]
-  ],
-  [
-   "druid",
-   "Feral Combat",
-   "dungeon",
-   [
-    "slot 10 Legionnaire's Band: not in Easy Pre-BiS"
-   ]
-  ],
   [
    "druid",
    "Feral Combat",
    "prebis",
    [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
+    "slot 12 Arcanite Dragonling: not in True Pre-BiS",
+    "slot 12: the record names Blackhand's Breadth, the file holds Arcanite Dragonling",
+    "slot 13: the record names Behemoth Bones, the file holds Blackhand's Breadth"
    ]
   ],
   [
@@ -32,7 +18,8 @@
    "Beast Mastery",
    "prebis",
    [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
+    "slot 12 Arcanite Dragonling: not in True Pre-BiS",
+    "slot 12: the record names Heart of Wyrmthalak, the file holds Arcanite Dragonling"
    ]
   ],
   [
@@ -40,303 +27,18 @@
    "Hybrid Beast Mastery/Marksmanship",
    "prebis",
    [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "hunter",
-   "Hybrid Beast Mastery/Survival",
-   "prebis",
-   [
-    "slot 8 Outrider's Chain Leggings: not in True Pre-BiS",
-    "slot 13 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "hunter",
-   "Marksmanship",
-   "prebis",
-   [
-    "slot 8 Outrider's Chain Leggings: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "hunter",
-   "Survival",
-   "prebis",
-   [
-    "slot 8 Outrider's Chain Leggings: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "mage",
-   "Arcane",
-   "dungeon",
-   [
-    "slot 11 Eye of Orgrimmar: not in Easy Pre-BiS"
-   ]
-  ],
-  [
-   "mage",
-   "Arcane",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "mage",
-   "Arcane",
-   "prebis-nopvp",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "mage",
-   "Fire",
-   "dungeon",
-   [
-    "slot 11 Eye of Orgrimmar: not in Easy Pre-BiS"
-   ]
-  ],
-  [
-   "mage",
-   "Fire",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "mage",
-   "Frost",
-   "dungeon",
-   [
-    "slot 11 Eye of Orgrimmar: not in Easy Pre-BiS"
-   ]
-  ],
-  [
-   "mage",
-   "Frost",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "mage",
-   "Hybrid Arcane/Frost",
-   "dungeon",
-   [
-    "slot 11 Eye of Orgrimmar: not in Easy Pre-BiS"
-   ]
-  ],
-  [
-   "mage",
-   "Hybrid Arcane/Frost",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "mage",
-   "Hybrid Fire/Frost",
-   "dungeon",
-   [
-    "slot 11 Eye of Orgrimmar: not in Easy Pre-BiS",
-    "slot 13 Jewel of the Guard Captain: not in Easy Pre-BiS"
-   ]
-  ],
-  [
-   "mage",
-   "Hybrid Fire/Frost",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "paladin",
-   "Hybrid Holy/Retribution",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "paladin",
-   "Hybrid Protection/Retribution",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "paladin",
-   "Retribution",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "priest",
-   "Hybrid Discipline/Holy",
-   "dungeon",
-   [
-    "slot 7 Frostwolf Cloth Belt: not in Easy Pre-BiS",
-    "slot 11 Eye of Orgrimmar: not in Easy Pre-BiS"
-   ]
-  ],
-  [
-   "priest",
-   "Hybrid Discipline/Holy",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "priest",
-   "Shadow",
-   "dungeon",
-   [
-    "slot 11 Eye of Orgrimmar: not in Easy Pre-BiS"
-   ]
-  ],
-  [
-   "priest",
-   "Shadow",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "rogue",
-   "Assassination",
-   "prebis",
-   [
-    "slot 13 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "rogue",
-   "Combat daggers",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "rogue",
-   "Combat",
-   "prebis-rank",
-   [
-    "slot 14 Premier High Warlord's Blade: not in True Pre-BiS",
-    "slot 15 Premier High Warlord's Quickblade: not in True Pre-BiS",
-    "slot 16 Premier High Warlord's Recurve: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "rogue",
-   "Hybrid Assassination/Combat",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "rogue",
-   "Hybrid Assassination/Subtlety",
-   "prebis",
-   [
-    "slot 8 Outrider's Leather Pants: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "rogue",
-   "Subtlety",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "shaman",
-   "Elemental",
-   "dungeon",
-   [
-    "slot 11 Eye of Orgrimmar: not in Easy Pre-BiS"
-   ]
-  ],
-  [
-   "shaman",
-   "Elemental",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "shaman",
-   "Enhancement",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "shaman",
-   "Hybrid Elemental/Enhancement",
-   "prebis",
-   [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "warlock",
-   "Affliction",
-   "dungeon",
-   [
-    "slot 11 Eye of Orgrimmar: not in Easy Pre-BiS"
-   ]
-  ],
-  [
-   "warlock",
-   "Demonology",
-   "dungeon",
-   [
-    "slot 11 Eye of Orgrimmar: not in Easy Pre-BiS"
-   ]
-  ],
-  [
-   "warlock",
-   "Demonology",
-   "prebis",
-   [
-    "slot 8 Outrider's Silk Leggings: not in True Pre-BiS",
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
-   ]
-  ],
-  [
-   "warlock",
-   "Destruction",
-   "dungeon",
-   [
-    "slot 11 Eye of Orgrimmar: not in Easy Pre-BiS"
-   ]
-  ],
-  [
-   "warlock",
-   "Destruction",
-   "prebis",
-   [
-    "slot 8 Outrider's Silk Leggings: not in True Pre-BiS",
     "slot 12 Arcanite Dragonling: not in True Pre-BiS",
-    "slot 14 Ironbark Staff: not in True Pre-BiS"
+    "slot 12: the record names Blackhand's Breadth, the file holds Arcanite Dragonling",
+    "slot 13: the record names Heart of Wyrmthalak, the file holds Blackhand's Breadth"
+   ]
+  ],
+  [
+   "mage",
+   "Fire",
+   "prebis",
+   [
+    "slot 12 Arcanite Dragonling: not in True Pre-BiS",
+    "slot 12: the record names Eye of the Beast, the file holds Arcanite Dragonling"
    ]
   ],
   [
@@ -344,10 +46,15 @@
    "Hybrid Affliction/Destruction",
    "prebis",
    [
-    "slot 12 Arcanite Dragonling: not in True Pre-BiS"
+    "slot 12 Arcanite Dragonling: not in True Pre-BiS",
+    "slot 1: the record names Orb of the Darkmoon, the file holds Nacreous Shell Necklace",
+    "slot 10: the record names Rune Band of Wizardry, the file holds Channeler's Ring",
+    "slot 11: the record names Channeler's Ring, the file holds Rune Band of Wizardry",
+    "slot 12: the record names Eye of the Beast, the file holds Arcanite Dragonling",
+    "slot 13: the record names Weakness Analyzer, the file holds Eye of the Beast"
    ]
   ]
  ],
- "steps_restamped": 31,
+ "steps_restamped": 71,
  "written": true
 }

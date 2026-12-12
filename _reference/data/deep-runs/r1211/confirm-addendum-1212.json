@@ -1,0 +1,144 @@
+{
+ "fingerprint": {
+  "from": "5b4a642763fd",
+  "to": "32a73c8b3223",
+  "sets_restamped": 126,
+  "to_make_again": []
+ },
+ "holy_ret_prebis": {
+  "old": {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": [
+     0.00404,
+     0.00361
+    ],
+    "kind": "changed by choice"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "paladin-hybrid-holy-retribution-prebis.gear.json",
+    "gains": [
+     0.00077,
+     0.00071
+    ],
+    "mean": 0.00074,
+    "swaps": [
+     {
+      "slot": 13,
+      "name": "Weakness Analyzer",
+      "gains": [
+       0.00077,
+       0.00071
+      ],
+      "not_raced": null
+     }
+    ],
+    "items": {
+     "in": [
+      "Weakness Analyzer"
+     ],
+     "out": [
+      "Blackhand's Breadth"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  "new": {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": [
+     0.00404,
+     0.00361
+    ],
+    "kind": "changed by choice"
+   },
+   "new": {
+    "result": "the new main replaces the pushed set",
+    "against": "paladin-hybrid-holy-retribution-prebis.gear.json",
+    "gains": [
+     0.00404,
+     0.00361
+    ],
+    "mean": 0.00383,
+    "swaps": [],
+    "items": {
+     "in": [
+      "Weakness Analyzer"
+     ],
+     "out": [
+      "Blackhand's Breadth"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  "groups": [
+   {
+    "to": "Arcanum of Focus",
+    "to_id": 2544,
+    "slots": [
+     0,
+     8
+    ],
+    "items": [
+     "Stalwart Helm",
+     "Champion's Legplates"
+    ],
+    "gain_seed1": 0.00343,
+    "gain_seed2": 0.00304,
+    "mean": 0.00323,
+    "stands": true
+   }
+  ],
+  "joint": {
+   "changes": [
+    {
+     "slot": 14,
+     "to": "Enchant Weapon - Crusader",
+     "to_id": 1900
+    }
+   ],
+   "gain_seed1": -0.02384,
+   "gain_seed2": -0.02359,
+   "mean": -0.02372,
+   "clears": false,
+   "adopted": false
+  }
+ },
+ "consumables_again_at_stage_e": [
+  {
+   "record": "cons-measure-paladin-hybrid-holy-retribution-1211.json",
+   "set": "paladin-hybrid-holy-retribution-prebis.gear.json"
+  }
+ ],
+ "counts_before": {
+  "lists": 64,
+  "kept": 16,
+  "replaced": 12,
+  "refused": 1,
+  "same": 22,
+  "restamped": 13,
+  "enchant_changes": 87,
+  "stood": 3,
+  "from_none": 7
+ },
+ "counts_after": {
+  "lists": 64,
+  "kept": 15,
+  "replaced": 13,
+  "refused": 1,
+  "same": 22,
+  "restamped": 13,
+  "enchant_changes": 87,
+  "stood": 3,
+  "from_none": 7
+ }
+}

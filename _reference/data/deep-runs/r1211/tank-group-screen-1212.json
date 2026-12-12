@@ -1,0 +1,96 @@
+{
+ "bar": 0.002,
+ "fights": 12000,
+ "lists": [
+  {
+   "class": "warrior",
+   "list": "Easy",
+   "file": "warrior-protection-dungeon.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      -0.00512,
+      -0.00512
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.009,
+      -0.01
+     ],
+     "mean": -0.0095,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 3,
+     "slots_changed": [
+      0,
+      4,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.01359,
+      -0.01284
+     ],
+     "mean": -0.01322,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "warrior",
+   "list": "True Pre-BiS",
+   "file": "warrior-protection-prebis.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      -0.0027,
+      -0.0027
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00664,
+      -0.00756
+     ],
+     "mean": -0.0071,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 3,
+     "slots_changed": [
+      0,
+      4,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00587,
+      -0.00657
+     ],
+     "mean": -0.00622,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "druid",
+   "list": "Easy",
+   "file": "druid-feral-combat-tank-dungeon.gear.json",
+   "results": {}
+  },
+  {
+   "class": "druid",
+   "list": "True Pre-BiS",
+   "file": "druid-feral-combat-tank-prebis.gear.json",
+   "results": {}
+  }
+ ]
+}

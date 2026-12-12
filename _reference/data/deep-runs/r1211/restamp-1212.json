@@ -1,0 +1,834 @@
+{
+ "from": "6b2899eac663",
+ "to": "5b4a642763fd",
+ "kept": 23,
+ "again": [
+  [
+   "druid",
+   "Balance",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "druid",
+   "Balance",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "druid",
+   "Balance",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "druid",
+   "Balance",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "druid",
+   "Feral Combat",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "druid",
+   "Feral Combat",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "druid",
+   "Feral Combat",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Beast Mastery",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Beast Mastery",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Beast Mastery",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Hybrid Beast Mastery/Marksmanship",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Hybrid Beast Mastery/Marksmanship",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Hybrid Beast Mastery/Marksmanship",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Hybrid Beast Mastery/Marksmanship",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Hybrid Beast Mastery/Survival",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Hybrid Beast Mastery/Survival",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Hybrid Beast Mastery/Survival",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Marksmanship",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Marksmanship",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Marksmanship",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Survival",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Survival",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "hunter",
+   "Survival",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Arcane",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Arcane",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Arcane",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Fire",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Fire",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Fire",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Frost",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Frost",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Frost",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Hybrid Arcane/Frost",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Hybrid Arcane/Frost",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Hybrid Arcane/Frost",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Hybrid Fire/Frost",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Hybrid Fire/Frost",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Hybrid Fire/Frost",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "mage",
+   "Hybrid Fire/Frost",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "paladin",
+   "Hybrid Holy/Retribution",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "paladin",
+   "Hybrid Holy/Retribution",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "paladin",
+   "Hybrid Holy/Retribution",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "paladin",
+   "Hybrid Protection/Retribution",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "paladin",
+   "Hybrid Protection/Retribution",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "paladin",
+   "Hybrid Protection/Retribution",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "paladin",
+   "Retribution",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "paladin",
+   "Retribution",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "paladin",
+   "Retribution",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "priest",
+   "Hybrid Discipline/Holy",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "priest",
+   "Hybrid Discipline/Holy",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "priest",
+   "Hybrid Discipline/Holy",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "priest",
+   "Hybrid Discipline/Holy",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "priest",
+   "Shadow",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "priest",
+   "Shadow",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "priest",
+   "Shadow",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "priest",
+   "Shadow",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Assassination",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Assassination",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Assassination",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Combat daggers",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Combat",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Combat",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Combat",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Combat",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Hybrid Assassination/Combat",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Hybrid Assassination/Combat",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Hybrid Assassination/Combat",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Hybrid Assassination/Combat",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Hybrid Assassination/Subtlety",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Hybrid Assassination/Subtlety",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Hybrid Assassination/Subtlety",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Hybrid Assassination/Subtlety",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Subtlety",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Subtlety",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Subtlety",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "rogue",
+   "Subtlety",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "shaman",
+   "Elemental",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "shaman",
+   "Elemental",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "shaman",
+   "Elemental",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "shaman",
+   "Enhancement",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "shaman",
+   "Enhancement",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "shaman",
+   "Enhancement",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "shaman",
+   "Enhancement",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "shaman",
+   "Hybrid Elemental/Enhancement",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "shaman",
+   "Hybrid Elemental/Enhancement",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "shaman",
+   "Hybrid Elemental/Enhancement",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "shaman",
+   "Hybrid Elemental/Enhancement",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "warlock",
+   "Affliction",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "warlock",
+   "Affliction",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "warlock",
+   "Affliction",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "warlock",
+   "Affliction",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "warlock",
+   "Demonology",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "warlock",
+   "Demonology",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "warlock",
+   "Demonology",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "warlock",
+   "Destruction",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "warlock",
+   "Destruction",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "warlock",
+   "Destruction",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "warrior",
+   "Arms",
+   "prebis",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "warrior",
+   "Arms",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "warrior",
+   "Arms",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "warrior",
+   "Fury",
+   "dungeon",
+   [
+    "differs from its pushed counterpart: made again (option (i))"
+   ]
+  ],
+  [
+   "warrior",
+   "Fury",
+   "prebis-nopvp",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ],
+  [
+   "warrior",
+   "Fury",
+   "prebis-rank",
+   [
+    "a version of a spec made again (option (i))"
+   ]
+  ]
+ ],
+ "steps_restamped": 15,
+ "written": true,
+ "differ": true
+}

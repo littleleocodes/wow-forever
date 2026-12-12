@@ -1,0 +1,36 @@
+=== 2026-12-12_03:43 start, confirm step and keep-on-tie: 5b4a642763fd
+=== 2026-12-12_03:43 4-tests rc=0
+=== 2026-12-12_03:43 4-restamp rc=0
+=== 2026-12-12_04:00 4-mains-mage rc=0
+=== 2026-12-12_04:18 4-mains-paladin rc=0
+=== 2026-12-12_05:04 4-mains-hunter rc=0
+=== 2026-12-12_05:52 4-mains-rogue rc=0
+=== 2026-12-12_06:07 4-mains-warlock rc=0
+=== 2026-12-12_06:22 4-mains-druid rc=0
+=== 2026-12-12_06:40 4-mains-shaman rc=0
+=== 2026-12-12_06:46 4-mains-priest rc=0
+=== 2026-12-12_06:59 4-mains-warrior rc=0
+=== 2026-12-12_07:04 4-variant-daggers rc=0
+=== 2026-12-12_07:04 4-guard-pass rc=0
+=== 2026-12-12_07:04 stopped after the mains (stop_after_mains_1212.ps1); 4-guard-pass ran before the mage Easy remake: marker cleared, runs again; restart as stage_c_1212b.sh
+=== 2026-12-12_07:04 start, confirm step and keep-on-tie: 5b4a642763fd
+=== 2026-12-12_07:04 snapshot check passed
+=== 2026-12-12_07:13 4-mage-easy-again rc=0
+=== 2026-12-12_07:13 4-guard-pass rc=0
+=== 2026-12-12_07:13 4-record-file rc=0
+=== 2026-12-12_07:16 4-gains rc=0
+=== 2026-12-12_07:16 4-gains-check rc=0
+=== 2026-12-12_07:27 4-versions-mage rc=0
+=== 2026-12-12_07:43 4-versions-paladin rc=0
+=== 2026-12-12_08:39 4-versions-hunter rc=0
+=== 2026-12-12_09:13 4-versions-rogue rc=0
+=== 2026-12-12_09:27 4-versions-warlock rc=0
+=== 2026-12-12_09:37 4-versions-druid rc=0
+=== 2026-12-12_09:55 4-versions-shaman rc=0
+=== 2026-12-12_10:00 4-versions-priest rc=0
+=== 2026-12-12_10:17 4-versions-warrior rc=0
+=== 2026-12-12_10:17 4-record-file-v rc=0
+=== 2026-12-12_10:30 4-carried-effects rc=0
+=== 2026-12-12_10:51 4-spot rc=0
+=== 2026-12-12_10:51 4-report rc=0
+=== 2026-12-12_10:51 confirm run done

@@ -1,0 +1,4190 @@
+{
+ "rows": [
+  {
+   "class": "druid",
+   "spec": "Balance",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00246,
+     0.00219
+    ],
+    "verdict": "new main ahead"
+   },
+   "new": {
+    "result": "the new main replaces the pushed set",
+    "against": "druid-balance-dungeon-alliance.gear.json",
+    "gains": [
+     0.00258,
+     0.00267
+    ],
+    "mean": 0.00262,
+    "swaps": [],
+    "items": {
+     "in": [
+      "Infernal Lasso",
+      "Shroud of the Nathrezim"
+     ],
+     "out": [
+      "Halycon's Muzzle",
+      "Zarla's Snack Pouch"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "druid",
+   "spec": "Balance",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00118,
+     0.00181
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "druid-balance-prebis-alliance.gear.json",
+    "gains": [
+     0.00118,
+     0.00181
+    ],
+    "mean": 0.00149,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": []
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "druid",
+   "spec": "Feral Combat",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00024,
+     0.00024
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the pushed set is refused by today's rules",
+    "against": "druid-feral-combat-dungeon-alliance.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Band of the Cultist",
+      "Behemoth Bones",
+      "Blackhand's Breadth",
+      "Bonecrusher",
+      "Cape of the Black Baron",
+      "Cloudrunner Girdle",
+      "Eye of Rend",
+      "Idol of Ferocity",
+      "Mark of Fordring",
+      "Protector's Band",
+      "Shadowcraft Boots",
+      "Shadowcraft Gloves",
+      "Shadowcraft Pants",
+      "Shadowcraft Spaulders",
+      "Shadowcraft Tunic",
+      "Warpwood Bracers"
+     ]
+    },
+    "refused": [
+     "slot 10 Band of the Cultist: not in Easy Pre-BiS"
+    ]
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "druid",
+   "spec": "Feral Combat",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "unchanged"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "druid-feral-combat-prebis-alliance.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Amulet of the Darkmoon",
+      "Behemoth Bones",
+      "Blackhand's Breadth",
+      "Cape of the Black Baron",
+      "Cutthroat's Signet",
+      "Don Julio's Band",
+      "Feralheart Bands",
+      "Feralheart Cap",
+      "Feralheart Epaulets",
+      "Feralheart Walkers",
+      "Idol of the Dream",
+      "Shifter's Belt",
+      "The Unstoppable Force",
+      "Theramore Gloves",
+      "Timbermaw Tunic",
+      "Warbear Woolies"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "hunter",
+   "spec": "Beast Mastery",
+   "list": "Easy",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "unchanged"
+   },
+   "new": {
+    "result": "re-stamped (not made again)"
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "hunter",
+   "spec": "Beast Mastery",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     -0.00013,
+     8e-05
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "hunter-beast-mastery-prebis-alliance.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Beastmaster's Bindings",
+      "Beastmaster's Gauntlets",
+      "Beastmaster's Treads",
+      "Black Dragonscale Helm",
+      "Blackhand's Breadth",
+      "Cutthroat's Signet",
+      "Dawn Armor",
+      "Don Julio's Band",
+      "Eaglehorn Long Bow",
+      "Heart of Wyrmthalak",
+      "Howler's Furs",
+      "Legionite Glaive",
+      "Marksman's Girdle",
+      "Pendant of Celerity",
+      "Sentinel's Chain Leggings",
+      "Theramore Pauldrons"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00181,
+     0.00166
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "hunter-hybrid-beast-mastery-marksmanship-dungeon-alliance.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Beads of Ogre Might",
+      "Beastslayer's Trident",
+      "Beaststalker's Cap",
+      "Beaststalker's Gloves",
+      "Beaststalker's Pants",
+      "Blackhand's Breadth",
+      "Blackstone Ring",
+      "Cape of the Black Baron",
+      "Heart of Wyrmthalak",
+      "Marksman's Girdle",
+      "Riphook",
+      "Shadowcraft Boots",
+      "Shadowcraft Spaulders",
+      "Shadowcraft Tunic",
+      "Slashclaw Bracers",
+      "Tarnished Elven Ring"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     -0.00017,
+     0.00013
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "hunter-hybrid-beast-mastery-marksmanship-prebis-alliance.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Beastmaster's Gauntlets",
+      "Beastmaster's Treads",
+      "Black Dragonscale Helm",
+      "Blackhand's Breadth",
+      "Cape of the Black Baron",
+      "Cutthroat's Signet",
+      "Dawn Armor",
+      "Don Julio's Band",
+      "Eaglehorn Long Bow",
+      "Heart of Wyrmthalak",
+      "Legionite Glaive",
+      "Marksman Bands",
+      "Marksman's Girdle",
+      "Pendant of Celerity",
+      "Sentinel's Chain Leggings",
+      "Theramore Pauldrons"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Survival",
+   "list": "Easy",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "unchanged"
+   },
+   "new": {
+    "result": "re-stamped (not made again)"
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Survival",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00677,
+     0.00627
+    ],
+    "verdict": "new main ahead"
+   },
+   "new": {
+    "result": "the new main replaces the pushed set",
+    "against": "hunter-hybrid-beast-mastery-survival-prebis-alliance.gear.json",
+    "gains": [
+     0.00676,
+     0.00626
+    ],
+    "mean": 0.00651,
+    "swaps": [],
+    "items": {
+     "in": [
+      "Forest Stalker's Bracers",
+      "Highborne Research Tablet",
+      "Highlander's Chain Girdle",
+      "Theramore Gloves",
+      "Windreaver Greaves"
+     ],
+     "out": [
+      "Bloodmail Belt",
+      "Bloodmail Boots",
+      "Bloodmail Gauntlets",
+      "Darkmoon Card: Maelstrom",
+      "Windtalker's Wristguards"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "hunter",
+   "spec": "Marksmanship",
+   "list": "Easy",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "unchanged"
+   },
+   "new": {
+    "result": "re-stamped (not made again)"
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "hunter",
+   "spec": "Marksmanship",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00072,
+     0.0009
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "hunter-marksmanship-prebis-alliance.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Beastmaster's Bindings",
+      "Black Dragonscale Helm",
+      "Blackhand's Breadth",
+      "Cape of the Black Baron",
+      "Cutthroat's Signet",
+      "Dawn Armor",
+      "Don Julio's Band",
+      "Eaglehorn Long Bow",
+      "Heart of Wyrmthalak",
+      "Legionite Glaive",
+      "Marksman's Girdle",
+      "Pendant of Celerity",
+      "Sentinel's Chain Leggings",
+      "Theramore Gloves",
+      "Theramore Pauldrons",
+      "Windreaver Greaves"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "Easy",
+   "old": {
+    "against": "pushed main",
+    "gains": [
+     0.00022,
+     0.00022
+    ],
+    "kind": "changed by choice"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "hunter-survival-dungeon.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Backwood Helm",
+      "Blademaster Leggings",
+      "Bracers of the Eclipse",
+      "Cape of the Black Baron",
+      "Dal'Rend's Sacred Charge",
+      "Distracting Dagger",
+      "Gauntlets of Accuracy",
+      "Heart of Wyrmthalak",
+      "Highborne Research Tablet",
+      "Mark of Fordring",
+      "Marksman's Girdle",
+      "Painweaver Band",
+      "Satyr's Bow",
+      "Shadowcraft Boots",
+      "Shadowcraft Spaulders",
+      "Shadowcraft Tunic",
+      "Tarnished Elven Ring"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "forced, equal to the repaired set"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "hunter-survival-prebis-alliance.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Beastmaster's Treads",
+      "Black Dragonscale Helm",
+      "Cape of the Black Baron",
+      "Cutthroat's Signet",
+      "Dawn Armor",
+      "Distracting Dagger",
+      "Don Julio's Band",
+      "Forest Stalker's Bracers",
+      "Heart of Wyrmthalak",
+      "Highborne Research Tablet",
+      "Mark of Fordring",
+      "Marksman's Girdle",
+      "Precisely Calibrated Boomstick",
+      "Sentinel's Chain Leggings",
+      "Teebu's Blazing Longsword",
+      "Theramore Gloves",
+      "Theramore Pauldrons"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "mage",
+   "spec": "Arcane",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00137,
+     0.00076
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "mage-arcane-dungeon-alliance.gear.json",
+    "gains": [
+     0.00136,
+     0.00077
+    ],
+    "mean": 0.00107,
+    "swaps": [
+     {
+      "slot": 7,
+      "name": "Dustfeather Sash",
+      "gains": [
+       -0.00074,
+       -0.00078
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 11,
+      "name": "Jereman's Bauble",
+      "gains": [
+       0.0016,
+       0.00106
+      ],
+      "not_raced": null
+     }
+    ],
+    "items": {
+     "in": [
+      "Dustfeather Sash",
+      "Jereman's Bauble"
+     ],
+     "out": [
+      "Don Mauricio's Band of Domination",
+      "Highlander's Cloth Girdle"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "mage",
+   "spec": "Arcane",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "unchanged"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "mage-arcane-prebis.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Arcanoweave Cloak",
+      "Belt of the Archmage",
+      "Bonecreeper Stylus",
+      "Channeler's Ring",
+      "Eye of the Beast",
+      "Nacreous Shell Necklace",
+      "Robe of the Archmage",
+      "Sageblade",
+      "Songstone of Ironforge",
+      "Sorcerer's Bindings",
+      "Sorcerer's Crown",
+      "Sorcerer's Gauntlets",
+      "Sorcerer's Leggings",
+      "Sorcerer's Mantle",
+      "Sorcerer's Sandals",
+      "Therazane's Touch",
+      "Weakness Analyzer"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "mage",
+   "spec": "Fire",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00107,
+     0.00108
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "mage-fire-dungeon-alliance.gear.json",
+    "gains": [
+     0.00107,
+     0.00109
+    ],
+    "mean": 0.00108,
+    "swaps": [
+     {
+      "slot": 3,
+      "name": "Shroud of the Exile",
+      "gains": [
+       -0.00031,
+       -0.00043
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 8,
+      "name": "Skyshroud Leggings",
+      "gains": [
+       -0.00934,
+       -0.00947
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 9,
+      "name": "Kayser's Boots of Precision",
+      "gains": [
+       -0.01216,
+       -0.01114
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 11,
+      "name": "Jereman's Bauble",
+      "gains": [
+       -0.01471,
+       -0.01496
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 13,
+      "name": "Draconic Infused Emblem",
+      "gains": [
+       -0.00088,
+       -0.00124
+      ],
+      "not_raced": null
+     }
+    ],
+    "items": {
+     "in": [
+      "Draconic Infused Emblem",
+      "Jereman's Bauble",
+      "Kayser's Boots of Precision",
+      "Shroud of the Exile",
+      "Skyshroud Leggings"
+     ],
+     "out": [
+      "Smolderweb's Eye",
+      "Spritecaster Cape",
+      "The Postmaster's Seal",
+      "The Postmaster's Treads",
+      "The Postmaster's Trousers"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "mage",
+   "spec": "Fire",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "unchanged"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "mage-fire-prebis.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Arcanoweave Cloak",
+      "Belt of the Archmage",
+      "Bonecreeper Stylus",
+      "Channeler's Ring",
+      "Eye of the Beast",
+      "Nacreous Shell Necklace",
+      "Robe of the Archmage",
+      "Rune Band of Wizardry",
+      "Sageblade",
+      "Sorcerer's Bindings",
+      "Sorcerer's Crown",
+      "Sorcerer's Gauntlets",
+      "Sorcerer's Leggings",
+      "Sorcerer's Mantle",
+      "Sorcerer's Sandals",
+      "Tome of Fiery Arcana",
+      "Weakness Analyzer"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "mage",
+   "spec": "Frost",
+   "list": "Easy",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "forced, equal to the repaired set"
+   },
+   "new": {
+    "result": "re-stamped (not made again)"
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "mage",
+   "spec": "Frost",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": [
+     -7e-05,
+     0.00026
+    ],
+    "kind": "changed by choice"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "mage-frost-prebis.gear.json",
+    "gains": [
+     -7e-05,
+     0.00025
+    ],
+    "mean": 9e-05,
+    "swaps": [
+     {
+      "slot": 0,
+      "name": "Spellweaver's Turban",
+      "gains": [
+       -0.01242,
+       -0.01236
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 2,
+      "name": "Mantle of the Timbermaw",
+      "gains": [
+       -0.01043,
+       -0.01046
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 5,
+      "name": "Dryad's Wrist Bindings",
+      "gains": [
+       -0.01309,
+       -0.0131
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 9,
+      "name": "Riptide Shoes",
+      "gains": [
+       -0.01615,
+       -0.01684
+      ],
+      "not_raced": null
+     }
+    ],
+    "items": {
+     "in": [
+      "Dryad's Wrist Bindings",
+      "Mantle of the Timbermaw",
+      "Riptide Shoes",
+      "Spellweaver's Turban"
+     ],
+     "out": [
+      "Sorcerer's Bindings",
+      "Sorcerer's Crown",
+      "Sorcerer's Mantle",
+      "Sorcerer's Sandals"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Arcane/Frost",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00301,
+     0.00258
+    ],
+    "verdict": "new main ahead"
+   },
+   "new": {
+    "result": "the new main replaces the pushed set",
+    "against": "mage-hybrid-arcane-frost-dungeon-alliance.gear.json",
+    "gains": [
+     0.00302,
+     0.00257
+    ],
+    "mean": 0.00279,
+    "swaps": [],
+    "items": {
+     "in": [
+      "Dragonrider Boots",
+      "Jereman's Bauble"
+     ],
+     "out": [
+      "Kayser's Boots of Precision",
+      "Seal of Rivendare"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Arcane/Frost",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "unchanged"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "mage-hybrid-arcane-frost-prebis.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Arcanoweave Cloak",
+      "Belt of the Archmage",
+      "Bonecreeper Stylus",
+      "Channeler's Ring",
+      "Eye of the Beast",
+      "Nacreous Shell Necklace",
+      "Robe of the Archmage",
+      "Sageblade",
+      "Songstone of Ironforge",
+      "Sorcerer's Bindings",
+      "Sorcerer's Crown",
+      "Sorcerer's Gauntlets",
+      "Sorcerer's Leggings",
+      "Sorcerer's Mantle",
+      "Sorcerer's Sandals",
+      "Therazane's Touch",
+      "Weakness Analyzer"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Fire/Frost",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00103,
+     0.0018
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "mage-hybrid-fire-frost-dungeon-alliance.gear.json",
+    "gains": [
+     0.00102,
+     0.0018
+    ],
+    "mean": 0.00141,
+    "swaps": [
+     {
+      "slot": 11,
+      "name": "Jereman's Bauble",
+      "gains": [
+       -0.00122,
+       -0.00073
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 13,
+      "name": "Infernal Lasso",
+      "gains": [
+       -0.00034,
+       -0.00065
+      ],
+      "not_raced": null
+     }
+    ],
+    "items": {
+     "in": [
+      "Infernal Lasso",
+      "Jereman's Bauble"
+     ],
+     "out": [
+      "Don Mauricio's Band of Domination",
+      "Second Wind"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Fire/Frost",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": [
+     0.00851,
+     0.00707
+    ],
+    "kind": "changed by choice"
+   },
+   "new": {
+    "result": "the new main replaces the pushed set",
+    "against": "mage-hybrid-fire-frost-prebis.gear.json",
+    "gains": [
+     0.00851,
+     0.00707
+    ],
+    "mean": 0.00779,
+    "swaps": [],
+    "items": {
+     "in": [
+      "Elemental Mage Staff",
+      "Sorcerer's Bindings",
+      "Sorcerer's Crown",
+      "Sorcerer's Gauntlets",
+      "Sorcerer's Mantle"
+     ],
+     "out": [
+      "Dryad's Wrist Bindings",
+      "Inferno Gloves",
+      "Mantle of the Timbermaw",
+      "Sageblade",
+      "Spellweaver's Turban",
+      "Tome of Fiery Arcana"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "Easy",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "unchanged"
+   },
+   "new": {
+    "result": "re-stamped (not made again)"
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": [
+     0.00404,
+     0.00361
+    ],
+    "kind": "changed by choice"
+   },
+   "new": {
+    "result": "the new main replaces the pushed set",
+    "against": "paladin-hybrid-holy-retribution-prebis.gear.json",
+    "gains": [
+     0.00404,
+     0.00361
+    ],
+    "mean": 0.00383,
+    "swaps": [],
+    "items": {
+     "in": [
+      "Weakness Analyzer"
+     ],
+     "out": [
+      "Blackhand's Breadth"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "list": "Easy",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "unchanged"
+   },
+   "new": {
+    "result": "re-stamped (not made again)"
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": [
+     -0.00031,
+     0.00085
+    ],
+    "kind": "changed by choice"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "paladin-hybrid-protection-retribution-prebis.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Berserker Bracers",
+      "Bloodmail Belt",
+      "Bloodmail Boots",
+      "Bloodmail Gauntlets",
+      "Cape of the Black Baron",
+      "Darkmoon Card: Maelstrom",
+      "Destiny",
+      "Don Julio's Band",
+      "Don Mauricio's Band of Domination",
+      "Heart of Wyrmthalak",
+      "Libram of Fervor",
+      "Lionheart Helm",
+      "Mark of Fordring",
+      "Soulforge Spaulders",
+      "Timbermaw Tunic",
+      "Titanic Leggings"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "Easy",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "unchanged"
+   },
+   "new": {
+    "result": "re-stamped (not made again)"
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": [
+     0.00636,
+     0.00573
+    ],
+    "kind": "changed by choice"
+   },
+   "new": {
+    "result": "the new main replaces the pushed set",
+    "against": "paladin-retribution-prebis.gear.json",
+    "gains": [
+     0.00655,
+     0.00651
+    ],
+    "mean": 0.00653,
+    "swaps": [],
+    "items": {
+     "in": [
+      "Soulforge Breastplate",
+      "Soulforge Warboots"
+     ],
+     "out": [
+      "Furbolg Berserker's Boots",
+      "Timbermaw Tunic"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "priest",
+   "spec": "Hybrid Discipline/Holy",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00693,
+     0.00744
+    ],
+    "verdict": "new main ahead"
+   },
+   "new": {
+    "result": "the new main replaces the pushed set",
+    "against": "priest-hybrid-discipline-holy-dungeon-alliance.gear.json",
+    "gains": [
+     0.00693,
+     0.00744
+    ],
+    "mean": 0.00718,
+    "swaps": [],
+    "items": {
+     "in": [
+      "Chained Essence of Eranikus",
+      "Highlander's Cloth Girdle",
+      "Infernal Lasso",
+      "Obsidian Bauble"
+     ],
+     "out": [
+      "Second Wind",
+      "Spirit of Aquementas",
+      "Stormpike Cloth Girdle",
+      "Zarla's Snack Pouch"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "priest",
+   "spec": "Hybrid Discipline/Holy",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.0,
+     0.0
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "priest-hybrid-discipline-holy-prebis-alliance.gear.json",
+    "gains": [
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": []
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "priest",
+   "spec": "Shadow",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00209,
+     0.00099
+    ],
+    "verdict": "new main ahead"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "priest-shadow-dungeon-alliance.gear.json",
+    "gains": [
+     0.00209,
+     0.001
+    ],
+    "mean": 0.00154,
+    "swaps": [
+     {
+      "slot": 13,
+      "name": "Infernal Lasso",
+      "gains": [
+       0.00209,
+       0.001
+      ],
+      "not_raced": null
+     }
+    ],
+    "items": {
+     "in": [
+      "Infernal Lasso"
+     ],
+     "out": [
+      "Zarla's Snack Pouch"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "priest",
+   "spec": "Shadow",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00076,
+     0.00054
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "priest-shadow-prebis-alliance.gear.json",
+    "gains": [
+     0.00077,
+     0.00054
+    ],
+    "mean": 0.00065,
+    "swaps": [
+     {
+      "slot": 0,
+      "name": "Spellweaver's Turban",
+      "gains": [
+       0.00031,
+       0.00024
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 1,
+      "name": "Nacreous Shell Necklace",
+      "gains": [
+       0.00048,
+       0.00058
+      ],
+      "not_raced": null
+     }
+    ],
+    "items": {
+     "in": [
+      "Nacreous Shell Necklace",
+      "Spellweaver's Turban"
+     ],
+     "out": [
+      "Dark Advisor's Pendant",
+      "Virtuous Cowl"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "rogue",
+   "spec": "Assassination",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00324,
+     0.00456
+    ],
+    "verdict": "new main ahead"
+   },
+   "new": {
+    "result": "the new main replaces the pushed set",
+    "against": "rogue-assassination-dungeon-alliance.gear.json",
+    "gains": [
+     0.003,
+     0.00433
+    ],
+    "mean": 0.00366,
+    "swaps": [],
+    "items": {
+     "in": [
+      "Blackstone Ring",
+      "Pip's Skinner",
+      "Tooth of the Matriarch"
+     ],
+     "out": [
+      "Barman Shanker",
+      "Distracting Dagger",
+      "Painweaver Band"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "rogue",
+   "spec": "Assassination",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "unchanged"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "rogue-assassination-prebis.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Assassin's Waistguard",
+      "Cape of the Black Baron",
+      "Cutthroat's Signet",
+      "Darkmantle Bracers",
+      "Darkmantle Cap",
+      "Darkmantle Footpads",
+      "Darkmantle Tunic",
+      "Darkmoon Card: Maelstrom",
+      "Distracting Dagger",
+      "Don Julio's Band",
+      "Felstriker",
+      "Heart of Wyrmthalak",
+      "Mark of Fordring",
+      "Satyr's Bow",
+      "Stormshroud Gloves",
+      "Stormshroud Pants",
+      "Stormshroud Shoulders"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat daggers",
+   "list": "True Pre-BiS",
+   "old": null,
+   "new": {
+    "result": "the new main replaces the pushed set",
+    "against": "rogue-combat-daggers-prebis.gear.json",
+    "gains": [
+     0.00745,
+     0.00639
+    ],
+    "mean": 0.00692,
+    "swaps": [],
+    "items": {
+     "in": [
+      "Persuader"
+     ],
+     "out": [
+      "Distracting Dagger"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00166,
+     0.00092
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "rogue-combat-dungeon-alliance.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Blackstone Ring",
+      "Blademaster Leggings",
+      "Bracers of the Eclipse",
+      "Cape of the Black Baron",
+      "Dal'Rend's Sacred Charge",
+      "Dal'Rend's Tribal Guardian",
+      "Heart of Wyrmthalak",
+      "Highborne Research Tablet",
+      "Highlander's Leather Girdle",
+      "Mark of Fordring",
+      "Satyr's Bow",
+      "Shadowcraft Boots",
+      "Shadowcraft Cap",
+      "Shadowcraft Gloves",
+      "Shadowcraft Spaulders",
+      "Shadowcraft Tunic",
+      "Tarnished Elven Ring"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": [
+     0.00055,
+     -0.00023
+    ],
+    "kind": "changed by choice"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "rogue-combat-prebis.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Assassin's Waistguard",
+      "Cutthroat's Signet",
+      "Darkmantle Bracers",
+      "Darkmantle Cap",
+      "Darkmantle Footpads",
+      "Darkmantle Spaulders",
+      "Darkmoon Card: Maelstrom",
+      "Dawn Armor",
+      "Devilsaur Gauntlets",
+      "Devilsaur Leggings",
+      "Don Julio's Band",
+      "Felstriker",
+      "Heart of Wyrmthalak",
+      "Howler's Furs",
+      "Mark of Fordring",
+      "Precisely Calibrated Boomstick",
+      "Teebu's Blazing Longsword"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Combat",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00457,
+     0.00551
+    ],
+    "verdict": "new main ahead"
+   },
+   "new": {
+    "result": "the new main replaces the pushed set",
+    "against": "rogue-hybrid-assassination-combat-dungeon-alliance.gear.json",
+    "gains": [
+     0.00432,
+     0.00526
+    ],
+    "mean": 0.00479,
+    "swaps": [],
+    "items": {
+     "in": [
+      "Deep Jungle Rifle",
+      "Tooth of the Matriarch"
+     ],
+     "out": [
+      "Barman Shanker",
+      "Satyr's Bow"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Combat",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": [
+     0.00138,
+     0.00144
+    ],
+    "kind": "changed by choice"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "rogue-hybrid-assassination-combat-prebis.gear.json",
+    "gains": [
+     0.00169,
+     0.0013
+    ],
+    "mean": 0.0015,
+    "swaps": [
+     {
+      "slot": 16,
+      "name": "Precisely Calibrated Boomstick",
+      "gains": [
+       0.00159,
+       0.00147
+      ],
+      "not_raced": null
+     }
+    ],
+    "items": {
+     "in": [
+      "Precisely Calibrated Boomstick"
+     ],
+     "out": [
+      "Satyr's Bow"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Subtlety",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00019,
+     0.0002
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "rogue-hybrid-assassination-subtlety-dungeon-alliance.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Blackstone Ring",
+      "Bracers of the Eclipse",
+      "Cape of the Black Baron",
+      "Dal'Rend's Sacred Charge",
+      "Dal'Rend's Tribal Guardian",
+      "Heart of Wyrmthalak",
+      "Highborne Research Tablet",
+      "Highlander's Leather Girdle",
+      "Mark of Fordring",
+      "Mask of the Unforgiven",
+      "Satyr's Bow",
+      "Shadowcraft Boots",
+      "Shadowcraft Gloves",
+      "Shadowcraft Pants",
+      "Shadowcraft Spaulders",
+      "Shadowcraft Tunic",
+      "Tarnished Elven Ring"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Subtlety",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00135,
+     0.00118
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "rogue-hybrid-assassination-subtlety-prebis-alliance.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Assassin's Waistguard",
+      "Cape of the Black Baron",
+      "Cutthroat's Signet",
+      "Darkmantle Bracers",
+      "Darkmantle Cap",
+      "Darkmantle Footpads",
+      "Darkmantle Grips",
+      "Darkmantle Spaulders",
+      "Darkmantle Tunic",
+      "Darkmoon Card: Maelstrom",
+      "Don Julio's Band",
+      "Dragon's Call",
+      "Heart of Wyrmthalak",
+      "Mark of Fordring",
+      "Satyr's Bow",
+      "Sentinel's Leather Pants",
+      "Teebu's Blazing Longsword"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "rogue",
+   "spec": "Subtlety",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00019,
+     0.00019
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "rogue-subtlety-dungeon-alliance.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Blackstone Ring",
+      "Bracers of the Eclipse",
+      "Cape of the Black Baron",
+      "Dal'Rend's Sacred Charge",
+      "Dal'Rend's Tribal Guardian",
+      "Heart of Wyrmthalak",
+      "Highborne Research Tablet",
+      "Highlander's Leather Girdle",
+      "Mark of Fordring",
+      "Mask of the Unforgiven",
+      "Satyr's Bow",
+      "Shadowcraft Boots",
+      "Shadowcraft Gloves",
+      "Shadowcraft Pants",
+      "Shadowcraft Spaulders",
+      "Shadowcraft Tunic",
+      "Tarnished Elven Ring"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "rogue",
+   "spec": "Subtlety",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": [
+     0.00177,
+     0.00088
+    ],
+    "kind": "changed by choice"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "rogue-subtlety-prebis.gear.json",
+    "gains": [
+     0.00057,
+     0.00024
+    ],
+    "mean": 0.0004,
+    "swaps": [
+     {
+      "slot": 3,
+      "name": "Cape of the Black Baron",
+      "gains": [
+       0.00121,
+       0.00087
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 16,
+      "name": "Bloodseeker",
+      "gains": [
+       -0.00059,
+       -0.00061
+      ],
+      "not_raced": null
+     }
+    ],
+    "items": {
+     "in": [
+      "Bloodseeker",
+      "Cape of the Black Baron"
+     ],
+     "out": [
+      "Howler's Furs",
+      "Precisely Calibrated Boomstick"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "shaman",
+   "spec": "Elemental",
+   "list": "Easy",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "forced, equal to the repaired set"
+   },
+   "new": {
+    "result": "re-stamped (not made again)"
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "shaman",
+   "spec": "Elemental",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00139,
+     0.00097
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "shaman-elemental-prebis-alliance.gear.json",
+    "gains": [
+     -0.00039,
+     1e-05
+    ],
+    "mean": -0.00019,
+    "swaps": [
+     {
+      "slot": 0,
+      "name": "Spellweaver's Turban",
+      "gains": [
+       -0.01925,
+       -0.019
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 5,
+      "name": "Dryad's Wrist Bindings",
+      "gains": [
+       -0.01731,
+       -0.01715
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 6,
+      "name": "Skyfury Gauntlets",
+      "gains": [
+       -0.00892,
+       -0.00994
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 7,
+      "name": "Belt of the Archmage",
+      "gains": [
+       -0.01074,
+       -0.01041
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 9,
+      "name": "Greaves of Withering Despair",
+      "gains": [
+       -0.01375,
+       -0.01365
+      ],
+      "not_raced": null
+     }
+    ],
+    "items": {
+     "in": [
+      "Belt of the Archmage",
+      "Dryad's Wrist Bindings",
+      "Greaves of Withering Despair",
+      "Skyfury Gauntlets",
+      "Spellweaver's Turban"
+     ],
+     "out": [
+      "Bindings of The Five Thunders",
+      "Coif of The Five Thunders",
+      "Gauntlets of The Five Thunders",
+      "Girdle of The Five Thunders",
+      "Slippers of The Five Thunders"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00724,
+     0.009
+    ],
+    "verdict": "new main ahead"
+   },
+   "new": {
+    "result": "the new main replaces the pushed set",
+    "against": "shaman-enhancement-dungeon-alliance.gear.json",
+    "gains": [
+     0.00723,
+     0.009
+    ],
+    "mean": 0.00812,
+    "swaps": [],
+    "items": {
+     "in": [
+      "Skyfury Helm"
+     ],
+     "out": [
+      "Eye of Rend"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": [
+     0.00077,
+     0.00043
+    ],
+    "kind": "changed by choice"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "shaman-enhancement-prebis.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Arcanoweave Cloak",
+      "Bands of The Five Thunders",
+      "Bloodmail Boots",
+      "Chain of The Five Thunders",
+      "Channeler's Ring",
+      "Darkmoon Card: Maelstrom",
+      "Don Julio's Band",
+      "Face of The Five Thunders",
+      "Fists of The Five Thunders",
+      "Girdle of The Five Thunders",
+      "Heart of Wyrmthalak",
+      "Mark of Fordring",
+      "Pauldrons of The Five Thunders",
+      "Pristine Scorpid Leggings",
+      "The Unstoppable Force",
+      "Totem of Rage"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00444,
+     0.00473
+    ],
+    "verdict": "new main ahead"
+   },
+   "new": {
+    "result": "the new main replaces the pushed set",
+    "against": "shaman-hybrid-elemental-enhancement-dungeon-alliance.gear.json",
+    "gains": [
+     0.00445,
+     0.00473
+    ],
+    "mean": 0.00459,
+    "swaps": [],
+    "items": {
+     "in": [
+      "Magni's Will",
+      "Skyfury Helm"
+     ],
+     "out": [
+      "Eye of Rend",
+      "Seal of Rivendare"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": [
+     0.00435,
+     0.00614
+    ],
+    "kind": "changed by choice"
+   },
+   "new": {
+    "result": "the new main replaces the pushed set",
+    "against": "shaman-hybrid-elemental-enhancement-prebis.gear.json",
+    "gains": [
+     0.0047,
+     0.0059
+    ],
+    "mean": 0.0053,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": []
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "warlock",
+   "spec": "Affliction",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00045,
+     0.00047
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "warlock-affliction-dungeon-alliance.gear.json",
+    "gains": [
+     0.00045,
+     0.00046
+    ],
+    "mean": 0.00046,
+    "swaps": [
+     {
+      "slot": 2,
+      "name": "Shroud of the Nathrezim",
+      "gains": [
+       0.00045,
+       0.00046
+      ],
+      "not_raced": null
+     }
+    ],
+    "items": {
+     "in": [
+      "Shroud of the Nathrezim"
+     ],
+     "out": [
+      "Deadwalker Mantle"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "warlock",
+   "spec": "Affliction",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00035,
+     0.0002
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "warlock-affliction-prebis-alliance.gear.json",
+    "gains": [
+     0.00035,
+     0.0002
+    ],
+    "mean": 0.00027,
+    "swaps": [
+     {
+      "slot": 1,
+      "name": "Dark Advisor's Pendant",
+      "gains": [
+       0.0006,
+       0.00072
+      ],
+      "not_raced": null
+     },
+     {
+      "slot": 10,
+      "name": "Songstone of Ironforge",
+      "gains": [
+       -9e-05,
+       -0.00035
+      ],
+      "not_raced": null
+     }
+    ],
+    "items": {
+     "in": [
+      "Dark Advisor's Pendant",
+      "Songstone of Ironforge"
+     ],
+     "out": [
+      "Channeler's Ring",
+      "Orb of the Darkmoon"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "warlock",
+   "spec": "Demonology",
+   "list": "Easy",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "forced, equal to the repaired set"
+   },
+   "new": {
+    "result": "re-stamped (not made again)"
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "warlock",
+   "spec": "Demonology",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00231,
+     0.00103
+    ],
+    "verdict": "new main ahead"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "warlock-demonology-prebis-alliance.gear.json",
+    "gains": [
+     0.00018,
+     0.00041
+    ],
+    "mean": 0.0003,
+    "swaps": [
+     {
+      "slot": 8,
+      "name": "Sentinel's Silk Leggings",
+      "gains": [
+       0.00018,
+       0.00041
+      ],
+      "not_raced": null
+     }
+    ],
+    "items": {
+     "in": [
+      "Sentinel's Silk Leggings"
+     ],
+     "out": [
+      "Deathmist Leggings"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "warlock",
+   "spec": "Destruction",
+   "list": "Easy",
+   "old": {
+    "against": "pushed main",
+    "gains": [
+     4e-05,
+     0.0
+    ],
+    "kind": "forced, then changed by choice"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "warlock-destruction-dungeon-alliance.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Bonecreeper Stylus",
+      "Don Mauricio's Band of Domination",
+      "Eye of the Beast",
+      "Hands of Power",
+      "Highlander's Cloth Girdle",
+      "Nacreous Shell Necklace",
+      "Obsidian Bauble",
+      "Omnicast Boots",
+      "Robes of Dark Summons",
+      "Royal Seal of Eldre'Thalas",
+      "Shroud of the Nathrezim",
+      "Skyshroud Leggings",
+      "Songstone of Ironforge",
+      "Spellweaver's Turban",
+      "Spritecaster Cape",
+      "Sublime Wristguards",
+      "Witchblade"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "warlock",
+   "spec": "Destruction",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": [
+     0.00129,
+     0.0017
+    ],
+    "kind": "forced, then changed by choice"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "warlock-destruction-prebis-alliance.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Arcanoweave Cloak",
+      "Belt of the Archmage",
+      "Bonecreeper Stylus",
+      "Channeler's Ring",
+      "Dryad's Wrist Bindings",
+      "Eye of the Beast",
+      "Gloves of Spell Mastery",
+      "Ironbark Staff",
+      "Mantle of the Timbermaw",
+      "Nacreous Shell Necklace",
+      "Omnicast Boots",
+      "Robe of the Void",
+      "Rune Band of Wizardry",
+      "Sentinel's Silk Leggings",
+      "Spellweaver's Turban",
+      "Weakness Analyzer"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "warlock",
+   "spec": "Hybrid Affliction/Destruction",
+   "list": "Easy",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "unchanged"
+   },
+   "new": {
+    "result": "re-stamped (not made again)"
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "warlock",
+   "spec": "Hybrid Affliction/Destruction",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "unchanged"
+   },
+   "new": {
+    "result": "re-stamped (not made again)"
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "warrior",
+   "spec": "Arms",
+   "list": "Easy",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "unchanged"
+   },
+   "new": {
+    "result": "re-stamped (not made again)"
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "warrior",
+   "spec": "Arms",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00089,
+     -2e-05
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the pushed set is kept",
+    "against": "warrior-arms-prebis-alliance.gear.json",
+    "gains": [
+     0.00088,
+     -3e-05
+    ],
+    "mean": 0.00043,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": []
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "warrior",
+   "spec": "Fury two-hander",
+   "list": "True Pre-BiS",
+   "old": null,
+   "new": {
+    "result": "re-stamped (not made again)"
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "warrior",
+   "spec": "Fury",
+   "list": "Easy",
+   "old": {
+    "against": "pushed Alliance set",
+    "gains": [
+     0.00025,
+     0.00026
+    ],
+    "verdict": "tie"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "warrior-fury-dungeon-alliance.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Battleborn Armbraces",
+      "Blackstone Ring",
+      "Cape of the Black Baron",
+      "Dal'Rend's Sacred Charge",
+      "Dal'Rend's Tribal Guardian",
+      "Death Grips",
+      "Fury Visor",
+      "Handcrafted Mastersmith Leggings",
+      "Heart of Wyrmthalak",
+      "Highborne Research Tablet",
+      "Highlander's Plate Girdle",
+      "Mark of Fordring",
+      "Satyr's Bow",
+      "Tarnished Elven Ring",
+      "Tombstone Breastplate",
+      "Truestrike Shoulders",
+      "Windreaver Greaves"
+     ]
+    }
+   },
+   "hold_after_make": null
+  },
+  {
+   "class": "warrior",
+   "spec": "Fury",
+   "list": "True Pre-BiS",
+   "old": {
+    "against": "pushed main",
+    "gains": null,
+    "kind": "unchanged"
+   },
+   "new": {
+    "result": "the new main is the pushed set",
+    "against": "warrior-fury-prebis-alliance.gear.json",
+    "gains": null,
+    "mean": null,
+    "swaps": [],
+    "items": {
+     "in": [],
+     "out": [
+      "Blackcrow",
+      "Cutthroat's Signet",
+      "Darkmoon Card: Maelstrom",
+      "Don Julio's Band",
+      "Forest Stalker's Bracers",
+      "Furbolg Berserker's Boots",
+      "Heart of Wyrmthalak",
+      "Howler's Furs",
+      "Ironfoe",
+      "Lionheart Helm",
+      "Mark of Fordring",
+      "Persuader",
+      "Theramore Gauntlets",
+      "Theramore Pauldrons",
+      "Timbermaw Tunic",
+      "Titanic Leggings",
+      "Valiant's Waistguard"
+     ]
+    }
+   },
+   "hold_after_make": null
+  }
+ ],
+ "enchant_changes": [
+  {
+   "class": "druid",
+   "spec": "Feral Combat",
+   "list": "Easy",
+   "slot": 1,
+   "item": "Mark of Fordring",
+   "own": null,
+   "to": "Enchant Necklace - Healing Power",
+   "to_id": 8219,
+   "own_id": 0,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00023,
+   "gain_seed2": 0.00024,
+   "mean": 0.00024,
+   "stands": false,
+   "kind": "from none"
+  },
+  {
+   "class": "druid",
+   "spec": "Feral Combat",
+   "list": "Easy",
+   "slot": 14,
+   "item": "Bonecrusher",
+   "own": "Enchant 2H Weapon - Agility",
+   "to": "Enchant Weapon - Agility",
+   "to_id": 2564,
+   "own_id": 2646,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": -0.00787,
+   "gain_seed2": -0.0079,
+   "mean": -0.00789,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Beast Mastery",
+   "list": "True Pre-BiS",
+   "slot": 0,
+   "item": "Black Dragonscale Helm",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1508,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00142,
+   "gain_seed2": -0.00172,
+   "mean": -0.00157,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Beast Mastery",
+   "list": "True Pre-BiS",
+   "slot": 6,
+   "item": "Beastmaster's Gauntlets",
+   "own": "Enchant Gloves - Greater Agility",
+   "to": "Enchant Gloves - Minor Haste",
+   "to_id": 931,
+   "own_id": 8206,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": -0.00014,
+   "gain_seed2": 9e-05,
+   "mean": -3e-05,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Beast Mastery",
+   "list": "True Pre-BiS",
+   "slot": 8,
+   "item": "Sentinel's Chain Leggings",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1508,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00142,
+   "gain_seed2": -0.00172,
+   "mean": -0.00157,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Beast Mastery",
+   "list": "True Pre-BiS",
+   "slot": 14,
+   "item": "Legionite Glaive",
+   "own": "Enchant 2H Weapon - Agility",
+   "to": "Enchant Weapon - Crusader",
+   "to_id": 1900,
+   "own_id": 2646,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.01748,
+   "gain_seed2": -0.01756,
+   "mean": -0.01752,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "Easy",
+   "slot": 0,
+   "item": "Beaststalker's Cap",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1509,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00443,
+   "gain_seed2": -0.00493,
+   "mean": -0.00468,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "Easy",
+   "slot": 5,
+   "item": "Slashclaw Bracers",
+   "own": "Enchant Bracer - Lesser Agility",
+   "to": "Enchant Bracer - Superior Intellect",
+   "to_id": 1901,
+   "own_id": 8204,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00181,
+   "gain_seed2": 0.00166,
+   "mean": 0.00174,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "Easy",
+   "slot": 8,
+   "item": "Beaststalker's Pants",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1509,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00443,
+   "gain_seed2": -0.00493,
+   "mean": -0.00468,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "True Pre-BiS",
+   "slot": 0,
+   "item": "Black Dragonscale Helm",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1508,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00162,
+   "gain_seed2": -0.00197,
+   "mean": -0.00179,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "True Pre-BiS",
+   "slot": 6,
+   "item": "Beastmaster's Gauntlets",
+   "own": "Enchant Gloves - Greater Agility",
+   "to": "Enchant Gloves - Minor Haste",
+   "to_id": 931,
+   "own_id": 8206,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": -0.00017,
+   "gain_seed2": 0.00013,
+   "mean": -2e-05,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "True Pre-BiS",
+   "slot": 8,
+   "item": "Sentinel's Chain Leggings",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1508,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00162,
+   "gain_seed2": -0.00197,
+   "mean": -0.00179,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "True Pre-BiS",
+   "slot": 14,
+   "item": "Legionite Glaive",
+   "own": "Enchant 2H Weapon - Agility",
+   "to": "Enchant Weapon - Crusader",
+   "to_id": 1900,
+   "own_id": 2646,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.01752,
+   "gain_seed2": -0.01763,
+   "mean": -0.01757,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Survival",
+   "list": "True Pre-BiS",
+   "slot": 0,
+   "item": "Black Dragonscale Helm",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1508,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.001,
+   "gain_seed2": -0.00245,
+   "mean": -0.00173,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Survival",
+   "list": "True Pre-BiS",
+   "slot": 6,
+   "item": "Bloodmail Gauntlets",
+   "own": "Enchant Gloves - Greater Agility",
+   "to": "Enchant Gloves - Minor Haste",
+   "to_id": 931,
+   "own_id": 8206,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": 0.00166,
+   "gain_seed2": -2e-05,
+   "mean": 0.00082,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Survival",
+   "list": "True Pre-BiS",
+   "slot": 8,
+   "item": "Sentinel's Chain Leggings",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1508,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.001,
+   "gain_seed2": -0.00245,
+   "mean": -0.00173,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Survival",
+   "list": "True Pre-BiS",
+   "slot": 14,
+   "item": "Teebu's Blazing Longsword",
+   "own": "Enchant Weapon - Fiery Weapon",
+   "to": "Enchant Weapon - Crusader",
+   "to_id": 1900,
+   "own_id": 803,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00181,
+   "gain_seed2": -0.00278,
+   "mean": -0.00229,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Survival",
+   "list": "True Pre-BiS",
+   "slot": 15,
+   "item": "Distracting Dagger",
+   "own": "Enchant Weapon - Agility",
+   "to": "Enchant Weapon - Crusader",
+   "to_id": 1900,
+   "own_id": 2564,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00447,
+   "gain_seed2": -0.00494,
+   "mean": -0.00471,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Marksmanship",
+   "list": "True Pre-BiS",
+   "slot": 0,
+   "item": "Black Dragonscale Helm",
+   "own": "Lesser Arcane Amalgamation",
+   "to": "Arcanum of Rapidity",
+   "to_id": 2543,
+   "own_id": 1508,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": 0.00072,
+   "gain_seed2": 0.0009,
+   "mean": 0.00081,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Marksmanship",
+   "list": "True Pre-BiS",
+   "slot": 8,
+   "item": "Sentinel's Chain Leggings",
+   "own": "Lesser Arcane Amalgamation",
+   "to": "Arcanum of Rapidity",
+   "to_id": 2543,
+   "own_id": 1508,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": 0.00072,
+   "gain_seed2": 0.0009,
+   "mean": 0.00081,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Marksmanship",
+   "list": "True Pre-BiS",
+   "slot": 14,
+   "item": "Legionite Glaive",
+   "own": "Enchant 2H Weapon - Agility",
+   "to": "Enchant Weapon - Agility",
+   "to_id": 2564,
+   "own_id": 2646,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": -0.00739,
+   "gain_seed2": -0.00736,
+   "mean": -0.00737,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "Easy",
+   "slot": 0,
+   "item": "Backwood Helm",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1508,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00025,
+   "gain_seed2": -0.0008,
+   "mean": -0.00052,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "Easy",
+   "slot": 1,
+   "item": "Mark of Fordring",
+   "own": null,
+   "to": "Enchant Necklace - Healing Power",
+   "to_id": 8219,
+   "own_id": 0,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00022,
+   "gain_seed2": 0.00022,
+   "mean": 0.00022,
+   "stands": false,
+   "kind": "from none"
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "Easy",
+   "slot": 8,
+   "item": "Blademaster Leggings",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1508,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00025,
+   "gain_seed2": -0.0008,
+   "mean": -0.00052,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "True Pre-BiS",
+   "slot": 0,
+   "item": "Black Dragonscale Helm",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1508,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00116,
+   "gain_seed2": -0.00118,
+   "mean": -0.00117,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "True Pre-BiS",
+   "slot": 8,
+   "item": "Sentinel's Chain Leggings",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1508,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00116,
+   "gain_seed2": -0.00118,
+   "mean": -0.00117,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "True Pre-BiS",
+   "slot": 14,
+   "item": "Teebu's Blazing Longsword",
+   "own": "Enchant Weapon - Fiery Weapon",
+   "to": "Enchant Weapon - Crusader",
+   "to_id": 1900,
+   "own_id": 803,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00205,
+   "gain_seed2": -0.00206,
+   "mean": -0.00205,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "True Pre-BiS",
+   "slot": 15,
+   "item": "Distracting Dagger",
+   "own": "Enchant Weapon - Agility",
+   "to": "Enchant Weapon - Crusader",
+   "to_id": 1900,
+   "own_id": 2564,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00563,
+   "gain_seed2": -0.00689,
+   "mean": -0.00626,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "mage",
+   "spec": "Arcane",
+   "list": "Easy",
+   "slot": 14,
+   "item": "Witchblade",
+   "own": "Enchant Weapon - Insight",
+   "to": "Enchant Weapon - Mighty Spirit",
+   "to_id": 2567,
+   "own_id": 8216,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00216,
+   "gain_seed2": -0.00136,
+   "mean": -0.00176,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "mage",
+   "spec": "Fire",
+   "list": "Easy",
+   "slot": 14,
+   "item": "Witchblade",
+   "own": "Enchant Weapon - Insight",
+   "to": "Enchant Weapon - Mighty Spirit",
+   "to_id": 2567,
+   "own_id": 8216,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.0032,
+   "gain_seed2": -0.00463,
+   "mean": -0.00391,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Arcane/Frost",
+   "list": "Easy",
+   "slot": 14,
+   "item": "Witchblade",
+   "own": "Enchant Weapon - Insight",
+   "to": "Enchant Weapon - Mighty Spirit",
+   "to_id": 2567,
+   "own_id": 8216,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00075,
+   "gain_seed2": -0.00162,
+   "mean": -0.00119,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Fire/Frost",
+   "list": "Easy",
+   "slot": 14,
+   "item": "Witchblade",
+   "own": "Enchant Weapon - Insight",
+   "to": "Enchant Weapon - Mighty Spirit",
+   "to_id": 2567,
+   "own_id": 8216,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00538,
+   "gain_seed2": -0.00423,
+   "mean": -0.00481,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Fire/Frost",
+   "list": "True Pre-BiS",
+   "slot": 6,
+   "item": "Inferno Gloves",
+   "own": "Mystic Rugged Armor Kit",
+   "to": "Enchant Gloves - Minor Haste",
+   "to_id": 931,
+   "own_id": 8492,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": 0.00096,
+   "gain_seed2": 0.00072,
+   "mean": 0.00084,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "True Pre-BiS",
+   "slot": 0,
+   "item": "Stalwart Helm",
+   "own": "Arcanum of Rapidity",
+   "to": "Arcanum of Focus",
+   "to_id": 2544,
+   "own_id": 2543,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00095,
+   "gain_seed2": 0.00038,
+   "mean": 0.00066,
+   "stands": false,
+   "kind": "two enchants",
+   "covered_by_group": "group Arcanum of Focus on slots 0+8"
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "True Pre-BiS",
+   "slot": 8,
+   "item": "Champion's Legplates",
+   "own": "Arcanum of Rapidity",
+   "to": "Arcanum of Focus",
+   "to_id": 2544,
+   "own_id": 2543,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00095,
+   "gain_seed2": 0.00038,
+   "mean": 0.00066,
+   "stands": false,
+   "kind": "two enchants",
+   "covered_by_group": "group Arcanum of Focus on slots 0+8"
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "True Pre-BiS",
+   "slot": 14,
+   "item": "Blade of Hanna",
+   "own": "Enchant 2H Weapon - Spellblasting",
+   "to": "Enchant Weapon - Crusader",
+   "to_id": 1900,
+   "own_id": 7662,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.02316,
+   "gain_seed2": -0.02423,
+   "mean": -0.02369,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "list": "True Pre-BiS",
+   "slot": 1,
+   "item": "Mark of Fordring",
+   "own": "Enchant Necklace - Strength",
+   "to": "Enchant Necklace - Spell Power",
+   "to_id": 8218,
+   "own_id": 856,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": -0.00029,
+   "gain_seed2": -0.00029,
+   "mean": -0.00029,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "list": "True Pre-BiS",
+   "slot": 9,
+   "item": "Bloodmail Boots",
+   "own": "Enchant Boots - Greater Agility",
+   "to": "Mystic Rugged Armor Kit",
+   "to_id": 8492,
+   "own_id": 1887,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": -0.00045,
+   "gain_seed2": -0.00041,
+   "mean": -0.00043,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "list": "True Pre-BiS",
+   "slot": 14,
+   "item": "Destiny",
+   "own": "Enchant Weapon - Crusader",
+   "to": "Enchant 2H Weapon - Spellblasting",
+   "to_id": 7662,
+   "own_id": 1900,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": 0.00031,
+   "gain_seed2": 0.0015,
+   "mean": 0.00091,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "True Pre-BiS",
+   "slot": 0,
+   "item": "Lionheart Helm",
+   "own": "Lesser Arcane Amalgamation",
+   "to": "Arcanum of Rapidity",
+   "to_id": 2543,
+   "own_id": 1506,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": 0.00253,
+   "gain_seed2": 0.00193,
+   "mean": 0.00223,
+   "stands": true,
+   "kind": "two enchants"
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "True Pre-BiS",
+   "slot": 0,
+   "item": "Lionheart Helm",
+   "own": "Lesser Arcane Amalgamation",
+   "to": "Arcanum of Focus",
+   "to_id": 2544,
+   "own_id": 1506,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00045,
+   "gain_seed2": -0.00045,
+   "mean": -0.00045,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "True Pre-BiS",
+   "slot": 1,
+   "item": "Mark of Fordring",
+   "own": "Enchant Necklace - Strength",
+   "to": "Enchant Necklace - Spell Power",
+   "to_id": 8218,
+   "own_id": 856,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": -2e-05,
+   "gain_seed2": -2e-05,
+   "mean": -2e-05,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "True Pre-BiS",
+   "slot": 6,
+   "item": "Soulforge Gauntlets",
+   "own": "Enchant Gloves - Superior Strength",
+   "to": "Enchant Gloves - Holy Power",
+   "to_id": 7646,
+   "own_id": 2563,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": -0.0007,
+   "gain_seed2": -0.0007,
+   "mean": -0.0007,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "True Pre-BiS",
+   "slot": 8,
+   "item": "Pristine Scorpid Leggings",
+   "own": "Lesser Arcane Amalgamation",
+   "to": "Arcanum of Rapidity",
+   "to_id": 2543,
+   "own_id": 1506,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": 0.00253,
+   "gain_seed2": 0.00193,
+   "mean": 0.00223,
+   "stands": true,
+   "kind": "two enchants"
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "True Pre-BiS",
+   "slot": 8,
+   "item": "Pristine Scorpid Leggings",
+   "own": "Lesser Arcane Amalgamation",
+   "to": "Arcanum of Focus",
+   "to_id": 2544,
+   "own_id": 1506,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00045,
+   "gain_seed2": -0.00045,
+   "mean": -0.00045,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "True Pre-BiS",
+   "slot": 9,
+   "item": "Furbolg Berserker's Boots",
+   "own": "Enchant Boots - Greater Agility",
+   "to": "Mystic Rugged Armor Kit",
+   "to_id": 8492,
+   "own_id": 1887,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": -0.00013,
+   "gain_seed2": -0.0002,
+   "mean": -0.00017,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "True Pre-BiS",
+   "slot": 14,
+   "item": "Destiny",
+   "own": "Enchant Weapon - Crusader",
+   "to": "Enchant 2H Weapon - Spellblasting",
+   "to_id": 7662,
+   "own_id": 1900,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": 0.00025,
+   "gain_seed2": -0.00053,
+   "mean": -0.00014,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "priest",
+   "spec": "Hybrid Discipline/Holy",
+   "list": "Easy",
+   "slot": 14,
+   "item": "Witchblade",
+   "own": "Enchant Weapon - Insight",
+   "to": "Enchant Weapon - Mighty Spirit",
+   "to_id": 2567,
+   "own_id": 8216,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.0041,
+   "gain_seed2": -0.00369,
+   "mean": -0.00389,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "rogue",
+   "spec": "Assassination",
+   "list": "Easy",
+   "slot": 1,
+   "item": "Mark of Fordring",
+   "own": null,
+   "to": "Enchant Necklace - Healing Power",
+   "to_id": 8219,
+   "own_id": 0,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00024,
+   "gain_seed2": 0.00024,
+   "mean": 0.00024,
+   "stands": false,
+   "kind": "from none"
+  },
+  {
+   "class": "rogue",
+   "spec": "Assassination",
+   "list": "True Pre-BiS",
+   "slot": 0,
+   "item": "Darkmantle Cap",
+   "own": "Lesser Arcane Amalgamation",
+   "to": "Arcanum of Rapidity",
+   "to_id": 2543,
+   "own_id": 1508,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": -0.00093,
+   "gain_seed2": -0.00063,
+   "mean": -0.00078,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "rogue",
+   "spec": "Assassination",
+   "list": "True Pre-BiS",
+   "slot": 6,
+   "item": "Stormshroud Gloves",
+   "own": "Enchant Gloves - Greater Agility",
+   "to": "Enchant Gloves - Minor Haste",
+   "to_id": 931,
+   "own_id": 8206,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": -0.00199,
+   "gain_seed2": -0.00173,
+   "mean": -0.00186,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "rogue",
+   "spec": "Assassination",
+   "list": "True Pre-BiS",
+   "slot": 8,
+   "item": "Stormshroud Pants",
+   "own": "Lesser Arcane Amalgamation",
+   "to": "Arcanum of Rapidity",
+   "to_id": 2543,
+   "own_id": 1508,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": -0.00093,
+   "gain_seed2": -0.00063,
+   "mean": -0.00078,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "rogue",
+   "spec": "Assassination",
+   "list": "True Pre-BiS",
+   "slot": 15,
+   "item": "Distracting Dagger",
+   "own": "Enchant Weapon - Crusader",
+   "to": "Enchant Weapon - Agility",
+   "to_id": 2564,
+   "own_id": 1900,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": -0.00047,
+   "gain_seed2": -0.00012,
+   "mean": -0.00029,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat daggers",
+   "list": "True Pre-BiS",
+   "slot": 15,
+   "item": "Distracting Dagger",
+   "own": "Enchant Weapon - Agility",
+   "to": "Enchant Weapon - Crusader",
+   "to_id": 1900,
+   "own_id": 2564,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.0013,
+   "gain_seed2": 0.00034,
+   "mean": 0.00082,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "list": "Easy",
+   "slot": 0,
+   "item": "Shadowcraft Cap",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1508,
+   "own_id": 2543,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.0003,
+   "gain_seed2": 0.00038,
+   "mean": 0.00034,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "list": "Easy",
+   "slot": 8,
+   "item": "Blademaster Leggings",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1508,
+   "own_id": 2543,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.0003,
+   "gain_seed2": 0.00038,
+   "mean": 0.00034,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "list": "True Pre-BiS",
+   "slot": 0,
+   "item": "Darkmantle Cap",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1508,
+   "own_id": 2543,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00126,
+   "gain_seed2": -0.00075,
+   "mean": 0.00026,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "list": "True Pre-BiS",
+   "slot": 8,
+   "item": "Devilsaur Leggings",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1508,
+   "own_id": 2543,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00126,
+   "gain_seed2": -0.00075,
+   "mean": 0.00026,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "list": "True Pre-BiS",
+   "slot": 15,
+   "item": "Felstriker",
+   "own": "Enchant Weapon - Crusader",
+   "to": "Enchant Weapon - Agility",
+   "to_id": 2564,
+   "own_id": 1900,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": -7e-05,
+   "gain_seed2": -0.00093,
+   "mean": -0.0005,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Combat",
+   "list": "Easy",
+   "slot": 1,
+   "item": "Mark of Fordring",
+   "own": null,
+   "to": "Enchant Necklace - Healing Power",
+   "to_id": 8219,
+   "own_id": 0,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00024,
+   "gain_seed2": 0.00024,
+   "mean": 0.00024,
+   "stands": false,
+   "kind": "from none"
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Combat",
+   "list": "True Pre-BiS",
+   "slot": 0,
+   "item": "Darkmantle Cap",
+   "own": "Lesser Arcane Amalgamation",
+   "to": "Arcanum of Rapidity",
+   "to_id": 2543,
+   "own_id": 1508,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": 0.00019,
+   "gain_seed2": 1e-05,
+   "mean": 0.0001,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Combat",
+   "list": "True Pre-BiS",
+   "slot": 8,
+   "item": "Devilsaur Leggings",
+   "own": "Lesser Arcane Amalgamation",
+   "to": "Arcanum of Rapidity",
+   "to_id": 2543,
+   "own_id": 1508,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": 0.00019,
+   "gain_seed2": 1e-05,
+   "mean": 0.0001,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Combat",
+   "list": "True Pre-BiS",
+   "slot": 15,
+   "item": "Distracting Dagger",
+   "own": "Enchant Weapon - Agility",
+   "to": "Enchant Weapon - Crusader",
+   "to_id": 1900,
+   "own_id": 2564,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00069,
+   "gain_seed2": -0.00044,
+   "mean": -0.00057,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Subtlety",
+   "list": "Easy",
+   "slot": 1,
+   "item": "Mark of Fordring",
+   "own": null,
+   "to": "Enchant Necklace - Healing Power",
+   "to_id": 8219,
+   "own_id": 0,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00019,
+   "gain_seed2": 0.00019,
+   "mean": 0.00019,
+   "stands": false,
+   "kind": "from none"
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Subtlety",
+   "list": "True Pre-BiS",
+   "slot": 6,
+   "item": "Darkmantle Grips",
+   "own": "Enchant Gloves - Superior Strength",
+   "to": "Enchant Gloves - Greater Agility",
+   "to_id": 8206,
+   "own_id": 2563,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00135,
+   "gain_seed2": 0.00119,
+   "mean": 0.00127,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "rogue",
+   "spec": "Subtlety",
+   "list": "Easy",
+   "slot": 1,
+   "item": "Mark of Fordring",
+   "own": null,
+   "to": "Enchant Necklace - Healing Power",
+   "to_id": 8219,
+   "own_id": 0,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00018,
+   "gain_seed2": 0.00018,
+   "mean": 0.00018,
+   "stands": false,
+   "kind": "from none"
+  },
+  {
+   "class": "rogue",
+   "spec": "Subtlety",
+   "list": "True Pre-BiS",
+   "slot": 15,
+   "item": "Distracting Dagger",
+   "own": "Enchant Weapon - Crusader",
+   "to": "Enchant Weapon - Agility",
+   "to_id": 2564,
+   "own_id": 1900,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": 0.00021,
+   "gain_seed2": -0.00031,
+   "mean": -5e-05,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "shaman",
+   "spec": "Elemental",
+   "list": "True Pre-BiS",
+   "slot": 6,
+   "item": "Gauntlets of The Five Thunders",
+   "own": "Enchant Gloves - Natural Power",
+   "to": "Enchant Gloves - Minor Haste",
+   "to_id": 931,
+   "own_id": 8213,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": 0.00139,
+   "gain_seed2": 0.00097,
+   "mean": 0.00118,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "Easy",
+   "slot": 0,
+   "item": "Eye of Rend",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1509,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00039,
+   "gain_seed2": -0.00016,
+   "mean": -0.00027,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "Easy",
+   "slot": 8,
+   "item": "Blademaster Leggings",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1509,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00039,
+   "gain_seed2": -0.00016,
+   "mean": -0.00027,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "True Pre-BiS",
+   "slot": 0,
+   "item": "Face of The Five Thunders",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1509,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": 0.00066,
+   "gain_seed2": -0.00076,
+   "mean": -5e-05,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "True Pre-BiS",
+   "slot": 1,
+   "item": "Mark of Fordring",
+   "own": "Enchant Necklace - Strength",
+   "to": "Enchant Necklace - Spell Power",
+   "to_id": 8218,
+   "own_id": 856,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": -2e-05,
+   "gain_seed2": -3e-05,
+   "mean": -3e-05,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "True Pre-BiS",
+   "slot": 8,
+   "item": "Pristine Scorpid Leggings",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1509,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": 0.00066,
+   "gain_seed2": -0.00076,
+   "mean": -5e-05,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "True Pre-BiS",
+   "slot": 9,
+   "item": "Bloodmail Boots",
+   "own": "Forceful Rugged Armor Kit",
+   "to": "Mystic Rugged Armor Kit",
+   "to_id": 8492,
+   "own_id": 8491,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00035,
+   "gain_seed2": 0.00035,
+   "mean": 0.00035,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "True Pre-BiS",
+   "slot": 14,
+   "item": "The Unstoppable Force",
+   "own": "Enchant 2H Weapon - Spellblasting",
+   "to": "Enchant Weapon - Crusader",
+   "to_id": 1900,
+   "own_id": 7662,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00527,
+   "gain_seed2": -0.00512,
+   "mean": -0.00519,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "list": "True Pre-BiS",
+   "slot": 0,
+   "item": "Black Dragonscale Helm",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1506,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00034,
+   "gain_seed2": -0.00029,
+   "mean": -0.00031,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "list": "True Pre-BiS",
+   "slot": 1,
+   "item": "Mark of Fordring",
+   "own": "Enchant Necklace - Strength",
+   "to": "Enchant Necklace - Spell Power",
+   "to_id": 8218,
+   "own_id": 856,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": -0.00016,
+   "gain_seed2": -0.00016,
+   "mean": -0.00016,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "list": "True Pre-BiS",
+   "slot": 8,
+   "item": "Pristine Scorpid Leggings",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1506,
+   "own_id": 2543,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00034,
+   "gain_seed2": -0.00029,
+   "mean": -0.00031,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "list": "True Pre-BiS",
+   "slot": 9,
+   "item": "Treads of The Five Thunders",
+   "own": "Enchant Boots - Greater Agility",
+   "to": "Mystic Rugged Armor Kit",
+   "to_id": 8492,
+   "own_id": 1887,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": -0.00048,
+   "gain_seed2": 0.00022,
+   "mean": -0.00013,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "list": "True Pre-BiS",
+   "slot": 14,
+   "item": "The Blackrock Slicer",
+   "own": "Enchant Weapon - Crusader",
+   "to": "Enchant 2H Weapon - Spellblasting",
+   "to_id": 7662,
+   "own_id": 1900,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": 0.0047,
+   "gain_seed2": 0.0059,
+   "mean": 0.0053,
+   "stands": true,
+   "kind": "two enchants"
+  },
+  {
+   "class": "warlock",
+   "spec": "Affliction",
+   "list": "Easy",
+   "slot": 14,
+   "item": "Blade of the New Moon",
+   "own": "Enchant Weapon - Insight",
+   "to": "Enchant Weapon - Mighty Spirit",
+   "to_id": 2567,
+   "own_id": 8216,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00063,
+   "gain_seed2": -0.00074,
+   "mean": -0.00068,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "warlock",
+   "spec": "Demonology",
+   "list": "True Pre-BiS",
+   "slot": 6,
+   "item": "Gloves of Spell Mastery",
+   "own": "Mystic Rugged Armor Kit",
+   "to": "Enchant Gloves - Minor Haste",
+   "to_id": 931,
+   "own_id": 8492,
+   "maps": [
+    "raced"
+   ],
+   "gain_seed1": -3e-05,
+   "gain_seed2": 0.00021,
+   "mean": 9e-05,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "warlock",
+   "spec": "Destruction",
+   "list": "Easy",
+   "slot": 14,
+   "item": "Witchblade",
+   "own": "Enchant Weapon - Insight",
+   "to": "Enchant Weapon - Mighty Spirit",
+   "to_id": 2567,
+   "own_id": 8216,
+   "maps": [
+    "stat"
+   ],
+   "gain_seed1": -0.00139,
+   "gain_seed2": -0.00109,
+   "mean": -0.00124,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "warrior",
+   "spec": "Fury",
+   "list": "Easy",
+   "slot": 1,
+   "item": "Mark of Fordring",
+   "own": null,
+   "to": "Enchant Necklace - Healing Power",
+   "to_id": 8219,
+   "own_id": 0,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00026,
+   "gain_seed2": 0.00026,
+   "mean": 0.00026,
+   "stands": false,
+   "kind": "from none"
+  },
+  {
+   "class": "warrior",
+   "spec": "Fury",
+   "list": "True Pre-BiS",
+   "slot": 0,
+   "item": "Lionheart Helm",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1506,
+   "own_id": 2543,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00034,
+   "gain_seed2": -0.00032,
+   "mean": 1e-05,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "warrior",
+   "spec": "Fury",
+   "list": "True Pre-BiS",
+   "slot": 8,
+   "item": "Titanic Leggings",
+   "own": "Arcanum of Rapidity",
+   "to": "Lesser Arcane Amalgamation",
+   "to_id": 1506,
+   "own_id": 2543,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": 0.00034,
+   "gain_seed2": -0.00032,
+   "mean": 1e-05,
+   "stands": false,
+   "kind": "two enchants"
+  },
+  {
+   "class": "warrior",
+   "spec": "Fury",
+   "list": "True Pre-BiS",
+   "slot": 9,
+   "item": "Furbolg Berserker's Boots",
+   "own": "Enchant Boots - Greater Agility",
+   "to": "Forceful Rugged Armor Kit",
+   "to_id": 8491,
+   "own_id": 1887,
+   "maps": [
+    "raced",
+    "stat"
+   ],
+   "gain_seed1": -0.00147,
+   "gain_seed2": -0.00049,
+   "mean": -0.00098,
+   "stands": false,
+   "kind": "two enchants"
+  }
+ ],
+ "consumables_again_at_stage_e": [
+  {
+   "record": "cons-measure-druid-balance-1211.json",
+   "set": "druid-balance-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-druid-feral-combat-1211.json",
+   "set": "druid-feral-combat-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-druid-feral-combat-tank-1211.json",
+   "set": "druid-feral-combat-tank-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-hunter-beast-mastery-1211.json",
+   "set": "hunter-beast-mastery-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-hunter-hybrid-beast-mastery-marksmanship-1211.json",
+   "set": "hunter-hybrid-beast-mastery-marksmanship-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-hunter-hybrid-beast-mastery-survival-1211.json",
+   "set": "hunter-hybrid-beast-mastery-survival-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-hunter-marksmanship-1211.json",
+   "set": "hunter-marksmanship-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-hunter-survival-1211.json",
+   "set": "hunter-survival-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-mage-arcane-1211.json",
+   "set": "mage-arcane-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-mage-fire-1211.json",
+   "set": "mage-fire-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-mage-fire-first-1211.json",
+   "set": "mage-fire-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-mage-frost-1211.json",
+   "set": "mage-frost-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-mage-hybrid-arcane-frost-1211.json",
+   "set": "mage-hybrid-arcane-frost-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-mage-hybrid-fire-frost-1211.json",
+   "set": "mage-hybrid-fire-frost-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-paladin-hybrid-holy-retribution-1211.json",
+   "set": "paladin-hybrid-holy-retribution-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-paladin-hybrid-protection-retribution-1211.json",
+   "set": "paladin-hybrid-protection-retribution-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-paladin-protection-tank-1211.json",
+   "set": "paladin-protection-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-paladin-retribution-1211.json",
+   "set": "paladin-retribution-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-priest-hybrid-discipline-holy-1211.json",
+   "set": "priest-hybrid-discipline-holy-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-priest-shadow-1211.json",
+   "set": "priest-shadow-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-rogue-assassination-1211.json",
+   "set": "rogue-assassination-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-rogue-combat-1211.json",
+   "set": "rogue-combat-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-rogue-hybrid-assassination-combat-1211.json",
+   "set": "rogue-hybrid-assassination-combat-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-rogue-hybrid-assassination-subtlety-1211.json",
+   "set": "rogue-hybrid-assassination-subtlety-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-rogue-subtlety-1211.json",
+   "set": "rogue-subtlety-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-shaman-elemental-1211.json",
+   "set": "shaman-elemental-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-shaman-enhancement-1211.json",
+   "set": "shaman-enhancement-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-shaman-hybrid-elemental-enhancement-1211.json",
+   "set": "shaman-hybrid-elemental-enhancement-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-warlock-affliction-1211.json",
+   "set": "warlock-affliction-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-warlock-demonology-1211.json",
+   "set": "warlock-demonology-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-warlock-destruction-1211.json",
+   "set": "warlock-destruction-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-warlock-hybrid-affliction-destruction-1211.json",
+   "set": "warlock-hybrid-affliction-destruction-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-warrior-arms-1211.json",
+   "set": "warrior-arms-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-warrior-fury-1211.json",
+   "set": "warrior-fury-prebis.gear.json"
+  },
+  {
+   "record": "cons-measure-warrior-protection-tank-1211.json",
+   "set": "warrior-protection-prebis.gear.json"
+  }
+ ],
+ "counts": {
+  "lists": 64,
+  "kept": 15,
+  "replaced": 13,
+  "refused": 1,
+  "same": 22,
+  "restamped": 13,
+  "enchant_changes": 87,
+  "stood": 3,
+  "from_none": 7
+ }
+}

@@ -1,0 +1,1213 @@
+[
+ {
+  "class": "mage",
+  "spec": "Fire",
+  "list": "dungeon",
+  "file": "mage-fire-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    3,
+    "Spritecaster Cape",
+    11623,
+    "Shroud of the Exile",
+    15421
+   ],
+   [
+    8,
+    "The Postmaster's Trousers",
+    13389,
+    "Skyshroud Leggings",
+    13170
+   ],
+   [
+    9,
+    "The Postmaster's Treads",
+    13391,
+    "Kayser's Boots of Precision",
+    22231
+   ],
+   [
+    11,
+    "The Postmaster's Seal",
+    13392,
+    "Jereman's Bauble",
+    275738
+   ],
+   [
+    13,
+    "Smolderweb's Eye",
+    13213,
+    "Draconic Infused Emblem",
+    22268
+   ]
+  ],
+  "enchant_slots": [],
+  "dps": {
+   "1": {
+    "alliance": 810.55,
+    "new": 811.42
+   },
+   "2": {
+    "alliance": 811.41,
+    "new": 812.29
+   }
+  },
+  "new_vs_alliance": [
+   0.00107,
+   0.00108
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "druid",
+  "spec": "Balance",
+  "list": "dungeon",
+  "file": "druid-balance-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    2,
+    "Halycon's Muzzle",
+    13961,
+    "Shroud of the Nathrezim",
+    18720
+   ],
+   [
+    12,
+    "Eye of the Beast",
+    13968,
+    "Infernal Lasso",
+    219345
+   ],
+   [
+    13,
+    "Zarla's Snack Pouch",
+    276744,
+    "Eye of the Beast",
+    13968
+   ]
+  ],
+  "enchant_slots": [
+   [
+    14,
+    13964,
+    8216,
+    2567
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 731.22,
+    "new": 733.02
+   },
+   "2": {
+    "alliance": 731.08,
+    "new": 732.68
+   }
+  },
+  "new_vs_alliance": [
+   0.00246,
+   0.00219
+  ],
+  "verdict": "new main ahead"
+ },
+ {
+  "class": "druid",
+  "spec": "Balance",
+  "list": "prebis",
+  "file": "druid-balance-prebis.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    12,
+    "Weakness Analyzer",
+    272438,
+    "Eye of the Beast",
+    13968
+   ],
+   [
+    13,
+    "Eye of the Beast",
+    13968,
+    "Weakness Analyzer",
+    272438
+   ]
+  ],
+  "enchant_slots": [],
+  "dps": {
+   "1": {
+    "alliance": 872.23,
+    "new": 873.26
+   },
+   "2": {
+    "alliance": 872.5,
+    "new": 874.08
+   }
+  },
+  "new_vs_alliance": [
+   0.00118,
+   0.00181
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "druid",
+  "spec": "Feral Combat",
+  "list": "dungeon",
+  "file": "druid-feral-combat-dungeon.gear.json",
+  "repaired_slots": [
+   10,
+   11
+  ],
+  "item_slots": [
+   [
+    10,
+    "Band of the Cultist",
+    20721,
+    "Protector's Band",
+    19514
+   ],
+   [
+    11,
+    "Protector's Band",
+    19514,
+    "Engraved Band",
+    260219
+   ]
+  ],
+  "enchant_slots": [
+   [
+    1,
+    15411,
+    null,
+    8219
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 923.22,
+    "new": 923.44
+   },
+   "2": {
+    "alliance": 923.04,
+    "new": 923.26
+   }
+  },
+  "new_vs_alliance": [
+   0.00024,
+   0.00024
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "hunter",
+  "spec": "Beast Mastery",
+  "list": "prebis",
+  "file": "hunter-beast-mastery-prebis.gear.json",
+  "repaired_slots": [],
+  "item_slots": [],
+  "enchant_slots": [
+   [
+    6,
+    226883,
+    8206,
+    931
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 975.79,
+    "new": 975.66
+   },
+   "2": {
+    "alliance": 975.96,
+    "new": 976.04
+   }
+  },
+  "new_vs_alliance": [
+   -0.00013,
+   8e-05
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "hunter",
+  "spec": "Hybrid Beast Mastery/Marksmanship",
+  "list": "dungeon",
+  "file": "hunter-hybrid-beast-mastery-marksmanship-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [],
+  "enchant_slots": [
+   [
+    5,
+    13211,
+    8204,
+    1901
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 854.14,
+    "new": 855.69
+   },
+   "2": {
+    "alliance": 854.05,
+    "new": 855.47
+   }
+  },
+  "new_vs_alliance": [
+   0.00181,
+   0.00166
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "hunter",
+  "spec": "Hybrid Beast Mastery/Marksmanship",
+  "list": "prebis",
+  "file": "hunter-hybrid-beast-mastery-marksmanship-prebis.gear.json",
+  "repaired_slots": [],
+  "item_slots": [],
+  "enchant_slots": [
+   [
+    6,
+    226883,
+    8206,
+    931
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 975.38,
+    "new": 975.21
+   },
+   "2": {
+    "alliance": 975.37,
+    "new": 975.5
+   }
+  },
+  "new_vs_alliance": [
+   -0.00017,
+   0.00013
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "hunter",
+  "spec": "Hybrid Beast Mastery/Survival",
+  "list": "prebis",
+  "file": "hunter-hybrid-beast-mastery-survival-prebis.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    5,
+    "Windtalker's Wristguards",
+    19582,
+    "Forest Stalker's Bracers",
+    19587
+   ],
+   [
+    6,
+    "Bloodmail Gauntlets",
+    14615,
+    "Theramore Gloves",
+    271948
+   ],
+   [
+    7,
+    "Bloodmail Belt",
+    14614,
+    "Highlander's Chain Girdle",
+    20043
+   ],
+   [
+    9,
+    "Bloodmail Boots",
+    14616,
+    "Windreaver Greaves",
+    13967
+   ],
+   [
+    13,
+    "Darkmoon Card: Maelstrom",
+    19289,
+    "Highborne Research Tablet",
+    260205
+   ]
+  ],
+  "enchant_slots": [],
+  "dps": {
+   "1": {
+    "alliance": 988.49,
+    "new": 995.18
+   },
+   "2": {
+    "alliance": 989.39,
+    "new": 995.59
+   }
+  },
+  "new_vs_alliance": [
+   0.00677,
+   0.00627
+  ],
+  "verdict": "new main ahead"
+ },
+ {
+  "class": "hunter",
+  "spec": "Marksmanship",
+  "list": "prebis",
+  "file": "hunter-marksmanship-prebis.gear.json",
+  "repaired_slots": [],
+  "item_slots": [],
+  "enchant_slots": [
+   [
+    8,
+    22748,
+    1508,
+    2543
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 1004.15,
+    "new": 1004.87
+   },
+   "2": {
+    "alliance": 1003.92,
+    "new": 1004.82
+   }
+  },
+  "new_vs_alliance": [
+   0.00072,
+   0.0009
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "mage",
+  "spec": "Arcane",
+  "list": "dungeon",
+  "file": "mage-arcane-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    7,
+    "Highlander's Cloth Girdle",
+    20047,
+    "Dustfeather Sash",
+    12589
+   ],
+   [
+    11,
+    "Don Mauricio's Band of Domination",
+    22433,
+    "Jereman's Bauble",
+    275738
+   ]
+  ],
+  "enchant_slots": [],
+  "dps": {
+   "1": {
+    "alliance": 787.4,
+    "new": 788.48
+   },
+   "2": {
+    "alliance": 786.94,
+    "new": 787.54
+   }
+  },
+  "new_vs_alliance": [
+   0.00137,
+   0.00076
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "mage",
+  "spec": "Hybrid Arcane/Frost",
+  "list": "dungeon",
+  "file": "mage-hybrid-arcane-frost-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    9,
+    "Kayser's Boots of Precision",
+    22231,
+    "Dragonrider Boots",
+    18102
+   ],
+   [
+    11,
+    "Seal of Rivendare",
+    13345,
+    "Jereman's Bauble",
+    275738
+   ]
+  ],
+  "enchant_slots": [],
+  "dps": {
+   "1": {
+    "alliance": 643.78,
+    "new": 645.72
+   },
+   "2": {
+    "alliance": 643.89,
+    "new": 645.55
+   }
+  },
+  "new_vs_alliance": [
+   0.00301,
+   0.00258
+  ],
+  "verdict": "new main ahead"
+ },
+ {
+  "class": "mage",
+  "spec": "Hybrid Fire/Frost",
+  "list": "dungeon",
+  "file": "mage-hybrid-fire-frost-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    11,
+    "Don Mauricio's Band of Domination",
+    22433,
+    "Jereman's Bauble",
+    275738
+   ],
+   [
+    13,
+    "Second Wind",
+    11819,
+    "Infernal Lasso",
+    219345
+   ]
+  ],
+  "enchant_slots": [],
+  "dps": {
+   "1": {
+    "alliance": 740.49,
+    "new": 741.25
+   },
+   "2": {
+    "alliance": 740.3,
+    "new": 741.63
+   }
+  },
+  "new_vs_alliance": [
+   0.00103,
+   0.0018
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "priest",
+  "spec": "Hybrid Discipline/Holy",
+  "list": "dungeon",
+  "file": "priest-hybrid-discipline-holy-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    7,
+    "Stormpike Cloth Girdle",
+    19094,
+    "Highlander's Cloth Girdle",
+    20047
+   ],
+   [
+    12,
+    "Second Wind",
+    11819,
+    "Infernal Lasso",
+    219345
+   ],
+   [
+    13,
+    "Zarla's Snack Pouch",
+    276744,
+    "Chained Essence of Eranikus",
+    10455
+   ],
+   [
+    15,
+    "Spirit of Aquementas",
+    11904,
+    "Obsidian Bauble",
+    18316
+   ]
+  ],
+  "enchant_slots": [],
+  "dps": {
+   "1": {
+    "alliance": 587.02,
+    "new": 591.09
+   },
+   "2": {
+    "alliance": 587.26,
+    "new": 591.63
+   }
+  },
+  "new_vs_alliance": [
+   0.00693,
+   0.00744
+  ],
+  "verdict": "new main ahead"
+ },
+ {
+  "class": "priest",
+  "spec": "Hybrid Discipline/Holy",
+  "list": "prebis",
+  "file": "priest-hybrid-discipline-holy-prebis.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    10,
+    "Maiden's Circle",
+    13001,
+    "Songstone of Ironforge",
+    12543
+   ],
+   [
+    11,
+    "Songstone of Ironforge",
+    12543,
+    "Maiden's Circle",
+    13001
+   ]
+  ],
+  "enchant_slots": [],
+  "dps": {
+   "1": {
+    "alliance": 677.33,
+    "new": 677.33
+   },
+   "2": {
+    "alliance": 677.71,
+    "new": 677.71
+   }
+  },
+  "new_vs_alliance": [
+   0.0,
+   0.0
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "priest",
+  "spec": "Shadow",
+  "list": "dungeon",
+  "file": "priest-shadow-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    13,
+    "Zarla's Snack Pouch",
+    276744,
+    "Infernal Lasso",
+    219345
+   ]
+  ],
+  "enchant_slots": [
+   [
+    14,
+    13349,
+    36,
+    null
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 824.55,
+    "new": 826.27
+   },
+   "2": {
+    "alliance": 825.26,
+    "new": 826.08
+   }
+  },
+  "new_vs_alliance": [
+   0.00209,
+   0.00099
+  ],
+  "verdict": "new main ahead"
+ },
+ {
+  "class": "priest",
+  "spec": "Shadow",
+  "list": "prebis",
+  "file": "priest-shadow-prebis.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    0,
+    "Virtuous Cowl",
+    226957,
+    "Spellweaver's Turban",
+    22267
+   ],
+   [
+    1,
+    "Dark Advisor's Pendant",
+    18691,
+    "Nacreous Shell Necklace",
+    22403
+   ]
+  ],
+  "enchant_slots": [],
+  "dps": {
+   "1": {
+    "alliance": 920.09,
+    "new": 920.79
+   },
+   "2": {
+    "alliance": 920.54,
+    "new": 921.04
+   }
+  },
+  "new_vs_alliance": [
+   0.00076,
+   0.00054
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "rogue",
+  "spec": "Assassination",
+  "list": "dungeon",
+  "file": "rogue-assassination-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    10,
+    "Painweaver Band",
+    13098,
+    "Tarnished Elven Ring",
+    18500
+   ],
+   [
+    11,
+    "Tarnished Elven Ring",
+    18500,
+    "Blackstone Ring",
+    17713
+   ],
+   [
+    14,
+    "Barman Shanker",
+    12791,
+    "Pip's Skinner",
+    12709
+   ],
+   [
+    15,
+    "Distracting Dagger",
+    18392,
+    "Tooth of the Matriarch",
+    280021
+   ]
+  ],
+  "enchant_slots": [
+   [
+    1,
+    15411,
+    null,
+    8219
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 936.26,
+    "new": 939.29
+   },
+   "2": {
+    "alliance": 935.56,
+    "new": 939.83
+   }
+  },
+  "new_vs_alliance": [
+   0.00324,
+   0.00456
+  ],
+  "verdict": "new main ahead"
+ },
+ {
+  "class": "rogue",
+  "spec": "Combat",
+  "list": "dungeon",
+  "file": "rogue-combat-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [],
+  "enchant_slots": [
+   [
+    0,
+    16707,
+    2543,
+    1508
+   ],
+   [
+    8,
+    12963,
+    2543,
+    1508
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 936.99,
+    "new": 938.55
+   },
+   "2": {
+    "alliance": 937.76,
+    "new": 938.62
+   }
+  },
+  "new_vs_alliance": [
+   0.00166,
+   0.00092
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "rogue",
+  "spec": "Hybrid Assassination/Combat",
+  "list": "dungeon",
+  "file": "rogue-hybrid-assassination-combat-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    14,
+    "Barman Shanker",
+    12791,
+    "Tooth of the Matriarch",
+    280021
+   ],
+   [
+    16,
+    "Satyr's Bow",
+    18323,
+    "Deep Jungle Rifle",
+    280020
+   ]
+  ],
+  "enchant_slots": [
+   [
+    1,
+    15411,
+    null,
+    8219
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 894.25,
+    "new": 898.34
+   },
+   "2": {
+    "alliance": 893.69,
+    "new": 898.61
+   }
+  },
+  "new_vs_alliance": [
+   0.00457,
+   0.00551
+  ],
+  "verdict": "new main ahead"
+ },
+ {
+  "class": "rogue",
+  "spec": "Hybrid Assassination/Subtlety",
+  "list": "dungeon",
+  "file": "rogue-hybrid-assassination-subtlety-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [],
+  "enchant_slots": [
+   [
+    1,
+    15411,
+    null,
+    8219
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 971.62,
+    "new": 971.8
+   },
+   "2": {
+    "alliance": 971.01,
+    "new": 971.2
+   }
+  },
+  "new_vs_alliance": [
+   0.00019,
+   0.0002
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "rogue",
+  "spec": "Hybrid Assassination/Subtlety",
+  "list": "prebis",
+  "file": "rogue-hybrid-assassination-subtlety-prebis.gear.json",
+  "repaired_slots": [],
+  "item_slots": [],
+  "enchant_slots": [
+   [
+    6,
+    226828,
+    2563,
+    8206
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 1060.92,
+    "new": 1062.35
+   },
+   "2": {
+    "alliance": 1060.85,
+    "new": 1062.1
+   }
+  },
+  "new_vs_alliance": [
+   0.00135,
+   0.00118
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "rogue",
+  "spec": "Subtlety",
+  "list": "dungeon",
+  "file": "rogue-subtlety-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [],
+  "enchant_slots": [
+   [
+    1,
+    15411,
+    null,
+    8219
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 1024.18,
+    "new": 1024.37
+   },
+   "2": {
+    "alliance": 1024.79,
+    "new": 1024.98
+   }
+  },
+  "new_vs_alliance": [
+   0.00019,
+   0.00019
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "shaman",
+  "spec": "Elemental",
+  "list": "prebis",
+  "file": "shaman-elemental-prebis.gear.json",
+  "repaired_slots": [],
+  "item_slots": [],
+  "enchant_slots": [
+   [
+    6,
+    227006,
+    8213,
+    931
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 865.97,
+    "new": 867.17
+   },
+   "2": {
+    "alliance": 866.29,
+    "new": 867.13
+   }
+  },
+  "new_vs_alliance": [
+   0.00139,
+   0.00097
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "shaman",
+  "spec": "Enhancement",
+  "list": "dungeon",
+  "file": "shaman-enhancement-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    0,
+    "Eye of Rend",
+    12587,
+    "Skyfury Helm",
+    20134
+   ]
+  ],
+  "enchant_slots": [],
+  "dps": {
+   "1": {
+    "alliance": 927.07,
+    "new": 933.78
+   },
+   "2": {
+    "alliance": 927.79,
+    "new": 936.14
+   }
+  },
+  "new_vs_alliance": [
+   0.00724,
+   0.009
+  ],
+  "verdict": "new main ahead"
+ },
+ {
+  "class": "shaman",
+  "spec": "Hybrid Elemental/Enhancement",
+  "list": "dungeon",
+  "file": "shaman-hybrid-elemental-enhancement-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    0,
+    "Eye of Rend",
+    12587,
+    "Skyfury Helm",
+    20134
+   ],
+   [
+    11,
+    "Seal of Rivendare",
+    13345,
+    "Magni's Will",
+    12548
+   ]
+  ],
+  "enchant_slots": [],
+  "dps": {
+   "1": {
+    "alliance": 893.31,
+    "new": 897.28
+   },
+   "2": {
+    "alliance": 893.45,
+    "new": 897.68
+   }
+  },
+  "new_vs_alliance": [
+   0.00444,
+   0.00473
+  ],
+  "verdict": "new main ahead"
+ },
+ {
+  "class": "warlock",
+  "spec": "Affliction",
+  "list": "dungeon",
+  "file": "warlock-affliction-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    2,
+    "Deadwalker Mantle",
+    14538,
+    "Shroud of the Nathrezim",
+    18720
+   ],
+   [
+    10,
+    "Don Mauricio's Band of Domination",
+    22433,
+    "Songstone of Ironforge",
+    12543
+   ],
+   [
+    11,
+    "Songstone of Ironforge",
+    12543,
+    "Don Mauricio's Band of Domination",
+    22433
+   ]
+  ],
+  "enchant_slots": [],
+  "dps": {
+   "1": {
+    "alliance": 849.99,
+    "new": 850.37
+   },
+   "2": {
+    "alliance": 850.45,
+    "new": 850.85
+   }
+  },
+  "new_vs_alliance": [
+   0.00045,
+   0.00047
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "warlock",
+  "spec": "Affliction",
+  "list": "prebis",
+  "file": "warlock-affliction-prebis.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    1,
+    "Orb of the Darkmoon",
+    19426,
+    "Dark Advisor's Pendant",
+    18691
+   ],
+   [
+    10,
+    "Channeler's Ring",
+    272406,
+    "Don Mauricio's Band of Domination",
+    22433
+   ],
+   [
+    11,
+    "Don Mauricio's Band of Domination",
+    22433,
+    "Songstone of Ironforge",
+    12543
+   ]
+  ],
+  "enchant_slots": [],
+  "dps": {
+   "1": {
+    "alliance": 986.82,
+    "new": 987.17
+   },
+   "2": {
+    "alliance": 987.39,
+    "new": 987.59
+   }
+  },
+  "new_vs_alliance": [
+   0.00035,
+   0.0002
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "warlock",
+  "spec": "Demonology",
+  "list": "prebis",
+  "file": "warlock-demonology-prebis.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    8,
+    "Deathmist Leggings",
+    226910,
+    "Sentinel's Silk Leggings",
+    22752
+   ]
+  ],
+  "enchant_slots": [
+   [
+    6,
+    14146,
+    8492,
+    931
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 982.21,
+    "new": 984.48
+   },
+   "2": {
+    "alliance": 983.57,
+    "new": 984.58
+   }
+  },
+  "new_vs_alliance": [
+   0.00231,
+   0.00103
+  ],
+  "verdict": "new main ahead"
+ },
+ {
+  "class": "warrior",
+  "spec": "Arms",
+  "list": "prebis",
+  "file": "warrior-arms-prebis.gear.json",
+  "repaired_slots": [],
+  "item_slots": [
+   [
+    12,
+    "Heart of Wyrmthalak",
+    22321,
+    "Darkmoon Card: Maelstrom",
+    19289
+   ],
+   [
+    13,
+    "Darkmoon Card: Maelstrom",
+    19289,
+    "Heart of Wyrmthalak",
+    22321
+   ]
+  ],
+  "enchant_slots": [],
+  "dps": {
+   "1": {
+    "alliance": 948.45,
+    "new": 949.29
+   },
+   "2": {
+    "alliance": 948.7,
+    "new": 948.68
+   }
+  },
+  "new_vs_alliance": [
+   0.00089,
+   -2e-05
+  ],
+  "verdict": "tie"
+ },
+ {
+  "class": "warrior",
+  "spec": "Fury",
+  "list": "dungeon",
+  "file": "warrior-fury-dungeon.gear.json",
+  "repaired_slots": [],
+  "item_slots": [],
+  "enchant_slots": [
+   [
+    1,
+    15411,
+    null,
+    8219
+   ]
+  ],
+  "dps": {
+   "1": {
+    "alliance": 823.61,
+    "new": 823.82
+   },
+   "2": {
+    "alliance": 823.23,
+    "new": 823.44
+   }
+  },
+  "new_vs_alliance": [
+   0.00025,
+   0.00026
+  ],
+  "verdict": "tie"
+ }
+]

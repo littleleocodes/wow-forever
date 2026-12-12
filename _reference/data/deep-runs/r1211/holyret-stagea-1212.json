@@ -1,0 +1,42 @@
+{
+ "entry": "shockadin-raid",
+ "fights": 12000,
+ "dps": {
+  "1": {
+   "pushed": 915.830683217962,
+   "+ Weakness Analyzer": 916.5384802364468,
+   "+ Arcanum of Focus x2": 918.9702590018206,
+   "+ both (stage A, reconstructed)": 919.5319238927354,
+   "stage A rank file": 919.5319238927354
+  },
+  "2": {
+   "pushed": 916.4050239792375,
+   "+ Weakness Analyzer": 917.0546323034905,
+   "+ Arcanum of Focus x2": 919.1899002863992,
+   "+ both (stage A, reconstructed)": 919.7161869640698,
+   "stage A rank file": 919.7161869640698
+  }
+ },
+ "gains": {
+  "pushed": [
+   0.0,
+   0.0
+  ],
+  "+ Weakness Analyzer": [
+   0.00077,
+   0.00071
+  ],
+  "+ Arcanum of Focus x2": [
+   0.00343,
+   0.00304
+  ],
+  "+ both (stage A, reconstructed)": [
+   0.00404,
+   0.00361
+  ],
+  "stage A rank file": [
+   0.00404,
+   0.00361
+  ]
+ }
+}

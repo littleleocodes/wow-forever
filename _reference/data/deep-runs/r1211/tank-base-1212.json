@@ -1,0 +1,78 @@
+{
+ "warrior-protection-dungeon.gear.json": {
+  "class": "warrior",
+  "list": "dungeon",
+  "swaps": [
+   {
+    "slot": 11,
+    "from": "Legionnaire's Band",
+    "to": "Protector's Band",
+    "id": 19514,
+    "enchant": null
+   }
+  ]
+ },
+ "warrior-protection-prebis.gear.json": {
+  "class": "warrior",
+  "list": "prebis",
+  "swaps": [
+   {
+    "slot": 8,
+    "from": "Outrider's Chain Leggings",
+    "to": "Sentinel's Chain Leggings",
+    "id": 22748,
+    "enchant": 2545
+   }
+  ]
+ },
+ "druid-feral-combat-tank-dungeon.gear.json": {
+  "class": "druid",
+  "list": "dungeon",
+  "swaps": [
+   {
+    "slot": 10,
+    "from": "Thrall's Resolve",
+    "to": "Protector's Band",
+    "id": 19514,
+    "enchant": null
+   },
+   {
+    "slot": 11,
+    "from": "Legionnaire's Band",
+    "to": "Engraved Band",
+    "id": 260219,
+    "enchant": null,
+    "passed_over": [
+     "Protector's Band: slot 11 Protector's Band: a unique item, a limit category, a quest-only item or a second reward of one quest twice (gear_opt.unique_keys)"
+    ]
+   },
+   {
+    "slot": 12,
+    "from": "Rune of the Guard Captain",
+    "to": "Smolderweb's Eye",
+    "id": 13213,
+    "enchant": null
+   }
+  ]
+ },
+ "druid-feral-combat-tank-prebis.gear.json": {
+  "class": "druid",
+  "list": "prebis",
+  "swaps": [
+   {
+    "slot": 10,
+    "from": "Thrall's Resolve",
+    "to": "Protector's Band",
+    "id": 19514,
+    "enchant": null
+   },
+   {
+    "slot": 13,
+    "from": "Rune of the Guard Captain",
+    "to": "Cleansed Vilebranch Medallion",
+    "id": 270275,
+    "enchant": null
+   }
+  ]
+ }
+}

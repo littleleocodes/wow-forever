@@ -1,0 +1,122 @@
+{
+ "pool": [
+  [
+   "druid",
+   "Feral Combat",
+   "prebis-rank"
+  ],
+  [
+   "mage",
+   "Arcane",
+   "prebis-rank"
+  ],
+  [
+   "mage",
+   "Fire",
+   "prebis-rank"
+  ],
+  [
+   "mage",
+   "Hybrid Arcane/Frost",
+   "prebis-rank"
+  ],
+  [
+   "rogue",
+   "Assassination",
+   "prebis-nopvp"
+  ],
+  [
+   "warlock",
+   "Hybrid Affliction/Destruction",
+   "prebis-rank"
+  ],
+  [
+   "warrior",
+   "Arms",
+   "prebis-nopvp"
+  ]
+ ],
+ "rows": [
+  {
+   "key": [
+    "mage",
+    "Fire",
+    "prebis-rank"
+   ],
+   "gain_full_over_carried": [
+    0.0,
+    0.0
+   ],
+   "minutes": 2.4,
+   "same": true,
+   "diff": []
+  },
+  {
+   "key": [
+    "warrior",
+    "Arms",
+    "prebis-nopvp"
+   ],
+   "gain_full_over_carried": [
+    0.0,
+    0.0
+   ],
+   "minutes": 3.8,
+   "same": true,
+   "diff": []
+  },
+  {
+   "key": [
+    "mage",
+    "Hybrid Arcane/Frost",
+    "prebis-rank"
+   ],
+   "gain_full_over_carried": [
+    0.00056,
+    0.00093
+   ],
+   "minutes": 1.8,
+   "same": false,
+   "diff": [
+    [
+     12,
+     "Weakness Analyzer",
+     "Eye of the Beast"
+    ],
+    [
+     13,
+     "Eye of the Beast",
+     "Weakness Analyzer"
+    ]
+   ]
+  },
+  {
+   "key": [
+    "warlock",
+    "Hybrid Affliction/Destruction",
+    "prebis-rank"
+   ],
+   "gain_full_over_carried": [
+    0.0,
+    0.0
+   ],
+   "minutes": 2.7,
+   "same": true,
+   "diff": []
+  },
+  {
+   "key": [
+    "druid",
+    "Feral Combat",
+    "prebis-rank"
+   ],
+   "gain_full_over_carried": [
+    0.0,
+    0.0
+   ],
+   "minutes": 5.5,
+   "same": true,
+   "diff": []
+  }
+ ]
+}

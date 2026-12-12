@@ -1,0 +1,723 @@
+[
+ {
+  "class": "druid",
+  "spec": "Balance",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "druid-balance-dungeon-alliance.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 731.22,
+    "new": 733.11
+   },
+   "2": {
+    "base": 731.08,
+    "new": 733.03
+   }
+  },
+  "gain": [
+   0.00258,
+   0.00267
+  ]
+ },
+ {
+  "class": "druid",
+  "spec": "Balance",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "druid-balance-prebis-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "druid",
+  "spec": "Feral Combat",
+  "list": "dungeon",
+  "repaired_slots": [
+   10,
+   11
+  ],
+  "base": "druid-feral-combat-dungeon-alliance.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 923.22,
+    "new": 923.79
+   },
+   "2": {
+    "base": 923.04,
+    "new": 923.55
+   }
+  },
+  "gain": [
+   0.00062,
+   0.00055
+  ]
+ },
+ {
+  "class": "druid",
+  "spec": "Feral Combat",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "druid-feral-combat-prebis-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "hunter",
+  "spec": "Beast Mastery",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "hunter-beast-mastery-dungeon-alliance.gear.json",
+  "kind": "unchanged",
+  "ranged": [
+   "Riphook",
+   "Riphook"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Beast Mastery",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "hunter-beast-mastery-prebis-alliance.gear.json",
+  "kind": "unchanged",
+  "ranged": [
+   "Eaglehorn Long Bow",
+   "Eaglehorn Long Bow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Hybrid Beast Mastery/Marksmanship",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "hunter-hybrid-beast-mastery-marksmanship-dungeon-alliance.gear.json",
+  "kind": "unchanged",
+  "ranged": [
+   "Riphook",
+   "Riphook"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Hybrid Beast Mastery/Marksmanship",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "hunter-hybrid-beast-mastery-marksmanship-prebis-alliance.gear.json",
+  "kind": "unchanged",
+  "ranged": [
+   "Eaglehorn Long Bow",
+   "Eaglehorn Long Bow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Hybrid Beast Mastery/Survival",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "hunter-hybrid-beast-mastery-survival-dungeon.gear.json",
+  "kind": "unchanged",
+  "ranged": [
+   "Satyr's Bow",
+   "Satyr's Bow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Hybrid Beast Mastery/Survival",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "hunter-hybrid-beast-mastery-survival-prebis-alliance.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 988.49,
+    "new": 995.18
+   },
+   "2": {
+    "base": 989.39,
+    "new": 995.59
+   }
+  },
+  "gain": [
+   0.00677,
+   0.00627
+  ],
+  "ranged": [
+   "Precisely Calibrated Boomstick",
+   "Precisely Calibrated Boomstick"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Marksmanship",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "hunter-marksmanship-dungeon-alliance.gear.json",
+  "kind": "unchanged",
+  "ranged": [
+   "Satyr's Bow",
+   "Satyr's Bow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Marksmanship",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "hunter-marksmanship-prebis-alliance.gear.json",
+  "kind": "unchanged",
+  "ranged": [
+   "Eaglehorn Long Bow",
+   "Eaglehorn Long Bow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Survival",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "hunter-survival-dungeon.gear.json",
+  "kind": "unchanged",
+  "ranged": [
+   "Satyr's Bow",
+   "Satyr's Bow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Survival",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "hunter-survival-prebis-alliance.gear.json",
+  "kind": "unchanged",
+  "ranged": [
+   "Precisely Calibrated Boomstick",
+   "Precisely Calibrated Boomstick"
+  ]
+ },
+ {
+  "class": "mage",
+  "spec": "Arcane",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "mage-arcane-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "mage",
+  "spec": "Arcane",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "mage-arcane-prebis.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "mage",
+  "spec": "Fire",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "mage-fire-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "mage",
+  "spec": "Fire",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "mage-fire-prebis.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "mage",
+  "spec": "Frost",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "mage-frost-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "mage",
+  "spec": "Frost",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "mage-frost-prebis.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "mage",
+  "spec": "Hybrid Arcane/Frost",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "mage-hybrid-arcane-frost-dungeon-alliance.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 643.78,
+    "new": 645.72
+   },
+   "2": {
+    "base": 643.89,
+    "new": 645.55
+   }
+  },
+  "gain": [
+   0.00301,
+   0.00258
+  ]
+ },
+ {
+  "class": "mage",
+  "spec": "Hybrid Arcane/Frost",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "mage-hybrid-arcane-frost-prebis.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "mage",
+  "spec": "Hybrid Fire/Frost",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "mage-hybrid-fire-frost-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "mage",
+  "spec": "Hybrid Fire/Frost",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "mage-hybrid-fire-frost-prebis.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 870.74,
+    "new": 878.15
+   },
+   "2": {
+    "base": 871.01,
+    "new": 877.17
+   }
+  },
+  "gain": [
+   0.00851,
+   0.00707
+  ]
+ },
+ {
+  "class": "paladin",
+  "spec": "Hybrid Holy/Retribution",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "paladin-hybrid-holy-retribution-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "paladin",
+  "spec": "Hybrid Holy/Retribution",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "paladin-hybrid-holy-retribution-prebis.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 915.83,
+    "new": 919.53
+   },
+   "2": {
+    "base": 916.41,
+    "new": 919.72
+   }
+  },
+  "gain": [
+   0.00404,
+   0.00361
+  ]
+ },
+ {
+  "class": "paladin",
+  "spec": "Hybrid Protection/Retribution",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "paladin-hybrid-protection-retribution-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "paladin",
+  "spec": "Hybrid Protection/Retribution",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "paladin-hybrid-protection-retribution-prebis.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "paladin",
+  "spec": "Retribution",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "paladin-retribution-dungeon.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "paladin",
+  "spec": "Retribution",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "paladin-retribution-prebis.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 936.71,
+    "new": 942.85
+   },
+   "2": {
+    "base": 937.41,
+    "new": 943.51
+   }
+  },
+  "gain": [
+   0.00655,
+   0.00651
+  ]
+ },
+ {
+  "class": "priest",
+  "spec": "Hybrid Discipline/Holy",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "priest-hybrid-discipline-holy-dungeon-alliance.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 587.02,
+    "new": 591.09
+   },
+   "2": {
+    "base": 587.26,
+    "new": 591.63
+   }
+  },
+  "gain": [
+   0.00693,
+   0.00744
+  ]
+ },
+ {
+  "class": "priest",
+  "spec": "Hybrid Discipline/Holy",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "priest-hybrid-discipline-holy-prebis-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "priest",
+  "spec": "Shadow",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "priest-shadow-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "priest",
+  "spec": "Shadow",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "priest-shadow-prebis-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "rogue",
+  "spec": "Assassination",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "rogue-assassination-dungeon-alliance.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 936.26,
+    "new": 939.06
+   },
+   "2": {
+    "base": 935.56,
+    "new": 939.6
+   }
+  },
+  "gain": [
+   0.00299,
+   0.00432
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Assassination",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "rogue-assassination-prebis.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "rogue",
+  "spec": "Combat",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "rogue-combat-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "rogue",
+  "spec": "Combat",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "rogue-combat-prebis.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "rogue",
+  "spec": "Hybrid Assassination/Combat",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "rogue-hybrid-assassination-combat-dungeon-alliance.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 894.25,
+    "new": 898.12
+   },
+   "2": {
+    "base": 893.69,
+    "new": 898.4
+   }
+  },
+  "gain": [
+   0.00433,
+   0.00527
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Hybrid Assassination/Combat",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "rogue-hybrid-assassination-combat-prebis.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "rogue",
+  "spec": "Hybrid Assassination/Subtlety",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "rogue-hybrid-assassination-subtlety-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "rogue",
+  "spec": "Hybrid Assassination/Subtlety",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "rogue-hybrid-assassination-subtlety-prebis-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "rogue",
+  "spec": "Subtlety",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "rogue-subtlety-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "rogue",
+  "spec": "Subtlety",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "rogue-subtlety-prebis.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "shaman",
+  "spec": "Elemental",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "shaman-elemental-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "shaman",
+  "spec": "Elemental",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "shaman-elemental-prebis-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "shaman",
+  "spec": "Enhancement",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "shaman-enhancement-dungeon-alliance.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 927.07,
+    "new": 933.78
+   },
+   "2": {
+    "base": 927.79,
+    "new": 936.14
+   }
+  },
+  "gain": [
+   0.00724,
+   0.009
+  ]
+ },
+ {
+  "class": "shaman",
+  "spec": "Enhancement",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "shaman-enhancement-prebis.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "shaman",
+  "spec": "Hybrid Elemental/Enhancement",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "shaman-hybrid-elemental-enhancement-dungeon-alliance.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 893.31,
+    "new": 897.28
+   },
+   "2": {
+    "base": 893.45,
+    "new": 897.68
+   }
+  },
+  "gain": [
+   0.00444,
+   0.00473
+  ]
+ },
+ {
+  "class": "shaman",
+  "spec": "Hybrid Elemental/Enhancement",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "shaman-hybrid-elemental-enhancement-prebis.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 997.94,
+    "new": 1002.63
+   },
+   "2": {
+    "base": 998.33,
+    "new": 1004.22
+   }
+  },
+  "gain": [
+   0.0047,
+   0.0059
+  ]
+ },
+ {
+  "class": "warlock",
+  "spec": "Affliction",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "warlock-affliction-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "warlock",
+  "spec": "Affliction",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "warlock-affliction-prebis-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "warlock",
+  "spec": "Demonology",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "warlock-demonology-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "warlock",
+  "spec": "Demonology",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "warlock-demonology-prebis-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "warlock",
+  "spec": "Destruction",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "warlock-destruction-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "warlock",
+  "spec": "Destruction",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "warlock-destruction-prebis-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "warlock",
+  "spec": "Hybrid Affliction/Destruction",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "warlock-hybrid-affliction-destruction-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "warlock",
+  "spec": "Hybrid Affliction/Destruction",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "warlock-hybrid-affliction-destruction-prebis-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "warrior",
+  "spec": "Arms",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "warrior-arms-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "warrior",
+  "spec": "Arms",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "warrior-arms-prebis-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "warrior",
+  "spec": "Fury",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "base": "warrior-fury-dungeon-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "warrior",
+  "spec": "Fury",
+  "list": "prebis",
+  "repaired_slots": [],
+  "base": "warrior-fury-prebis-alliance.gear.json",
+  "kind": "unchanged"
+ }
+]

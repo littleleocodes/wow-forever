@@ -1,0 +1,1045 @@
+[
+ {
+  "class": "druid",
+  "spec": "Balance",
+  "list": "dungeon",
+  "repaired_slots": [
+   11
+  ],
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 731.22,
+    "new": 733.02
+   },
+   "2": {
+    "base": 731.08,
+    "new": 732.68
+   }
+  },
+  "gain": [
+   0.00246,
+   0.00219
+  ]
+ },
+ {
+  "class": "druid",
+  "spec": "Balance",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 872.99,
+    "new": 873.26
+   },
+   "2": {
+    "base": 873.38,
+    "new": 874.08
+   }
+  },
+  "gain": [
+   0.00031,
+   0.0008
+  ]
+ },
+ {
+  "class": "druid",
+  "spec": "Feral Combat",
+  "list": "dungeon",
+  "repaired_slots": [
+   10,
+   11
+  ],
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 923.22,
+    "new": 923.44
+   },
+   "2": {
+    "base": 923.04,
+    "new": 923.26
+   }
+  },
+  "gain": [
+   0.00024,
+   0.00024
+  ]
+ },
+ {
+  "class": "druid",
+  "spec": "Feral Combat",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "unchanged"
+ },
+ {
+  "class": "hunter",
+  "spec": "Beast Mastery",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "unchanged",
+  "ranged": [
+   "Riphook",
+   "Riphook"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Beast Mastery",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 975.79,
+    "new": 975.66
+   },
+   "2": {
+    "base": 975.96,
+    "new": 976.04
+   }
+  },
+  "gain": [
+   -0.00013,
+   8e-05
+  ],
+  "ranged": [
+   "Eaglehorn Long Bow",
+   "Eaglehorn Long Bow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Hybrid Beast Mastery/Marksmanship",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 854.14,
+    "new": 855.69
+   },
+   "2": {
+    "base": 854.05,
+    "new": 855.47
+   }
+  },
+  "gain": [
+   0.00181,
+   0.00166
+  ],
+  "ranged": [
+   "Riphook",
+   "Riphook"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Hybrid Beast Mastery/Marksmanship",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 975.38,
+    "new": 975.21
+   },
+   "2": {
+    "base": 975.37,
+    "new": 975.5
+   }
+  },
+  "gain": [
+   -0.00017,
+   0.00013
+  ],
+  "ranged": [
+   "Eaglehorn Long Bow",
+   "Eaglehorn Long Bow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Hybrid Beast Mastery/Survival",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "unchanged",
+  "ranged": [
+   "Satyr's Bow",
+   "Satyr's Bow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Hybrid Beast Mastery/Survival",
+  "list": "prebis",
+  "repaired_slots": [
+   8
+  ],
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 990.23,
+    "new": 995.18
+   },
+   "2": {
+    "base": 989.78,
+    "new": 995.59
+   }
+  },
+  "gain": [
+   0.005,
+   0.00587
+  ],
+  "ranged": [
+   "Precisely Calibrated Boomstick",
+   "Precisely Calibrated Boomstick"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Marksmanship",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "unchanged",
+  "ranged": [
+   "Satyr's Bow",
+   "Satyr's Bow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Marksmanship",
+  "list": "prebis",
+  "repaired_slots": [
+   8
+  ],
+  "kind": "forced, equal to the repaired set",
+  "ranged": [
+   "Eaglehorn Long Bow",
+   "Eaglehorn Long Bow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Survival",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 911.76,
+    "new": 911.96
+   },
+   "2": {
+    "base": 912.54,
+    "new": 912.74
+   }
+  },
+  "gain": [
+   0.00022,
+   0.00022
+  ],
+  "ranged": [
+   "Satyr's Bow",
+   "Satyr's Bow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Survival",
+  "list": "prebis",
+  "repaired_slots": [
+   8
+  ],
+  "kind": "forced, equal to the repaired set",
+  "ranged": [
+   "Precisely Calibrated Boomstick",
+   "Precisely Calibrated Boomstick"
+  ]
+ },
+ {
+  "class": "mage",
+  "spec": "Arcane",
+  "list": "dungeon",
+  "repaired_slots": [
+   11
+  ],
+  "kind": "forced, equal to the repaired set"
+ },
+ {
+  "class": "mage",
+  "spec": "Arcane",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "unchanged"
+ },
+ {
+  "class": "mage",
+  "spec": "Fire",
+  "list": "dungeon",
+  "repaired_slots": [
+   11
+  ],
+  "kind": "forced, equal to the repaired set"
+ },
+ {
+  "class": "mage",
+  "spec": "Fire",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "unchanged"
+ },
+ {
+  "class": "mage",
+  "spec": "Frost",
+  "list": "dungeon",
+  "repaired_slots": [
+   11
+  ],
+  "kind": "forced, equal to the repaired set"
+ },
+ {
+  "class": "mage",
+  "spec": "Frost",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 853.61,
+    "new": 853.55
+   },
+   "2": {
+    "base": 853.69,
+    "new": 853.91
+   }
+  },
+  "gain": [
+   -7e-05,
+   0.00026
+  ]
+ },
+ {
+  "class": "mage",
+  "spec": "Hybrid Arcane/Frost",
+  "list": "dungeon",
+  "repaired_slots": [
+   11
+  ],
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 643.81,
+    "new": 645.72
+   },
+   "2": {
+    "base": 644.34,
+    "new": 645.55
+   }
+  },
+  "gain": [
+   0.00297,
+   0.00188
+  ]
+ },
+ {
+  "class": "mage",
+  "spec": "Hybrid Arcane/Frost",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "unchanged"
+ },
+ {
+  "class": "mage",
+  "spec": "Hybrid Fire/Frost",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 740.06,
+    "new": 741.25
+   },
+   "2": {
+    "base": 739.38,
+    "new": 741.63
+   }
+  },
+  "gain": [
+   0.00161,
+   0.00304
+  ]
+ },
+ {
+  "class": "mage",
+  "spec": "Hybrid Fire/Frost",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 870.74,
+    "new": 878.15
+   },
+   "2": {
+    "base": 871.01,
+    "new": 877.17
+   }
+  },
+  "gain": [
+   0.00851,
+   0.00707
+  ]
+ },
+ {
+  "class": "paladin",
+  "spec": "Hybrid Holy/Retribution",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "unchanged"
+ },
+ {
+  "class": "paladin",
+  "spec": "Hybrid Holy/Retribution",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 915.83,
+    "new": 919.53
+   },
+   "2": {
+    "base": 916.41,
+    "new": 919.72
+   }
+  },
+  "gain": [
+   0.00404,
+   0.00361
+  ]
+ },
+ {
+  "class": "paladin",
+  "spec": "Hybrid Protection/Retribution",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "unchanged"
+ },
+ {
+  "class": "paladin",
+  "spec": "Hybrid Protection/Retribution",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 801.02,
+    "new": 800.77
+   },
+   "2": {
+    "base": 801.27,
+    "new": 801.95
+   }
+  },
+  "gain": [
+   -0.00031,
+   0.00085
+  ]
+ },
+ {
+  "class": "paladin",
+  "spec": "Retribution",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "unchanged"
+ },
+ {
+  "class": "paladin",
+  "spec": "Retribution",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 936.71,
+    "new": 942.67
+   },
+   "2": {
+    "base": 937.41,
+    "new": 942.78
+   }
+  },
+  "gain": [
+   0.00636,
+   0.00573
+  ]
+ },
+ {
+  "class": "priest",
+  "spec": "Hybrid Discipline/Holy",
+  "list": "dungeon",
+  "repaired_slots": [
+   7,
+   11
+  ],
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 585.17,
+    "new": 591.09
+   },
+   "2": {
+    "base": 585.24,
+    "new": 591.63
+   }
+  },
+  "gain": [
+   0.01012,
+   0.01092
+  ]
+ },
+ {
+  "class": "priest",
+  "spec": "Hybrid Discipline/Holy",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 677.33,
+    "new": 677.33
+   },
+   "2": {
+    "base": 677.71,
+    "new": 677.71
+   }
+  },
+  "gain": [
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "class": "priest",
+  "spec": "Shadow",
+  "list": "dungeon",
+  "repaired_slots": [
+   11
+  ],
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 818.57,
+    "new": 826.27
+   },
+   "2": {
+    "base": 819.28,
+    "new": 826.08
+   }
+  },
+  "gain": [
+   0.00941,
+   0.0083
+  ]
+ },
+ {
+  "class": "priest",
+  "spec": "Shadow",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 920.09,
+    "new": 920.79
+   },
+   "2": {
+    "base": 920.54,
+    "new": 921.04
+   }
+  },
+  "gain": [
+   0.00076,
+   0.00054
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Assassination",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 936.26,
+    "new": 939.29
+   },
+   "2": {
+    "base": 935.56,
+    "new": 939.83
+   }
+  },
+  "gain": [
+   0.00324,
+   0.00456
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Assassination",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "unchanged"
+ },
+ {
+  "class": "rogue",
+  "spec": "Combat",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 936.99,
+    "new": 938.55
+   },
+   "2": {
+    "base": 937.76,
+    "new": 938.62
+   }
+  },
+  "gain": [
+   0.00166,
+   0.00092
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Combat",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 1036.94,
+    "new": 1037.51
+   },
+   "2": {
+    "base": 1037.84,
+    "new": 1037.6
+   }
+  },
+  "gain": [
+   0.00055,
+   -0.00023
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Hybrid Assassination/Combat",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 894.25,
+    "new": 898.34
+   },
+   "2": {
+    "base": 893.69,
+    "new": 898.61
+   }
+  },
+  "gain": [
+   0.00457,
+   0.00551
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Hybrid Assassination/Combat",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 995.41,
+    "new": 996.78
+   },
+   "2": {
+    "base": 995.69,
+    "new": 997.12
+   }
+  },
+  "gain": [
+   0.00138,
+   0.00144
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Hybrid Assassination/Subtlety",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 971.62,
+    "new": 971.8
+   },
+   "2": {
+    "base": 971.01,
+    "new": 971.2
+   }
+  },
+  "gain": [
+   0.00019,
+   0.0002
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Hybrid Assassination/Subtlety",
+  "list": "prebis",
+  "repaired_slots": [
+   8
+  ],
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 1060.92,
+    "new": 1062.35
+   },
+   "2": {
+    "base": 1060.85,
+    "new": 1062.1
+   }
+  },
+  "gain": [
+   0.00135,
+   0.00118
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Subtlety",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 1024.18,
+    "new": 1024.37
+   },
+   "2": {
+    "base": 1024.79,
+    "new": 1024.98
+   }
+  },
+  "gain": [
+   0.00019,
+   0.00019
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Subtlety",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 1127.38,
+    "new": 1129.38
+   },
+   "2": {
+    "base": 1127.76,
+    "new": 1128.75
+   }
+  },
+  "gain": [
+   0.00177,
+   0.00088
+  ]
+ },
+ {
+  "class": "shaman",
+  "spec": "Elemental",
+  "list": "dungeon",
+  "repaired_slots": [
+   11
+  ],
+  "kind": "forced, equal to the repaired set"
+ },
+ {
+  "class": "shaman",
+  "spec": "Elemental",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 865.33,
+    "new": 867.17
+   },
+   "2": {
+    "base": 865.27,
+    "new": 867.13
+   }
+  },
+  "gain": [
+   0.00213,
+   0.00215
+  ]
+ },
+ {
+  "class": "shaman",
+  "spec": "Enhancement",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 933.92,
+    "new": 933.78
+   },
+   "2": {
+    "base": 935.42,
+    "new": 936.14
+   }
+  },
+  "gain": [
+   -0.00015,
+   0.00077
+  ]
+ },
+ {
+  "class": "shaman",
+  "spec": "Enhancement",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 1039.18,
+    "new": 1039.98
+   },
+   "2": {
+    "base": 1039.64,
+    "new": 1040.09
+   }
+  },
+  "gain": [
+   0.00077,
+   0.00043
+  ]
+ },
+ {
+  "class": "shaman",
+  "spec": "Hybrid Elemental/Enhancement",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "unchanged"
+ },
+ {
+  "class": "shaman",
+  "spec": "Hybrid Elemental/Enhancement",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 997.94,
+    "new": 1002.28
+   },
+   "2": {
+    "base": 998.33,
+    "new": 1004.46
+   }
+  },
+  "gain": [
+   0.00435,
+   0.00614
+  ]
+ },
+ {
+  "class": "warlock",
+  "spec": "Affliction",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 849.99,
+    "new": 850.37
+   },
+   "2": {
+    "base": 850.45,
+    "new": 850.85
+   }
+  },
+  "gain": [
+   0.00045,
+   0.00047
+  ]
+ },
+ {
+  "class": "warlock",
+  "spec": "Affliction",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 986.82,
+    "new": 987.17
+   },
+   "2": {
+    "base": 987.39,
+    "new": 987.59
+   }
+  },
+  "gain": [
+   0.00035,
+   0.0002
+  ]
+ },
+ {
+  "class": "warlock",
+  "spec": "Demonology",
+  "list": "dungeon",
+  "repaired_slots": [
+   11
+  ],
+  "kind": "forced, equal to the repaired set"
+ },
+ {
+  "class": "warlock",
+  "spec": "Demonology",
+  "list": "prebis",
+  "repaired_slots": [
+   8
+  ],
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 982.38,
+    "new": 984.48
+   },
+   "2": {
+    "base": 983.98,
+    "new": 984.58
+   }
+  },
+  "gain": [
+   0.00214,
+   0.00061
+  ]
+ },
+ {
+  "class": "warlock",
+  "spec": "Destruction",
+  "list": "dungeon",
+  "repaired_slots": [
+   11
+  ],
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 827.07,
+    "new": 827.1
+   },
+   "2": {
+    "base": 827.35,
+    "new": 827.35
+   }
+  },
+  "gain": [
+   4e-05,
+   0.0
+  ]
+ },
+ {
+  "class": "warlock",
+  "spec": "Destruction",
+  "list": "prebis",
+  "repaired_slots": [
+   8,
+   14
+  ],
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 939.83,
+    "new": 941.04
+   },
+   "2": {
+    "base": 940.12,
+    "new": 941.72
+   }
+  },
+  "gain": [
+   0.00129,
+   0.0017
+  ]
+ },
+ {
+  "class": "warlock",
+  "spec": "Hybrid Affliction/Destruction",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "unchanged"
+ },
+ {
+  "class": "warlock",
+  "spec": "Hybrid Affliction/Destruction",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "unchanged"
+ },
+ {
+  "class": "warrior",
+  "spec": "Arms",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "unchanged"
+ },
+ {
+  "class": "warrior",
+  "spec": "Arms",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "unchanged"
+ },
+ {
+  "class": "warrior",
+  "spec": "Fury",
+  "list": "dungeon",
+  "repaired_slots": [],
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 823.61,
+    "new": 823.82
+   },
+   "2": {
+    "base": 823.23,
+    "new": 823.44
+   }
+  },
+  "gain": [
+   0.00025,
+   0.00026
+  ]
+ },
+ {
+  "class": "warrior",
+  "spec": "Fury",
+  "list": "prebis",
+  "repaired_slots": [],
+  "kind": "unchanged"
+ }
+]

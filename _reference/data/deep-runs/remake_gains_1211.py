@@ -44,6 +44,9 @@ def main():
                 continue
             new = GT.norm17(json.load(open(ROOT / g["gear"], encoding="utf-8"))["items"])
             bp = HERE / "r1211" / "before" / "tiers" / pathlib.Path(g["gear"]).name
+            cpn = GT.counterpart(ROOT / g["gear"])[1]   # (2026-12-12, the Delegator) the pushed Alliance set when one was pushed
+            if cpn:
+                bp = HERE / "r1211" / "before" / "tiers" / cpn
             if not bp.exists():
                 out.append({"class": s["cls"], "spec": s["spec"], "list": tier, "note": "no before-set"})
                 continue
@@ -72,7 +75,7 @@ def main():
                 out.append({"class": s["cls"], "spec": s["spec"], "list": tier, "note": "no wearable repaired base"})
                 continue
             key = lambda its: [(x.get("id"), x.get("enchant")) for x in its]  # noqa: E731
-            row = {"class": s["cls"], "spec": s["spec"], "list": tier, "repaired_slots": bad}
+            row = {"class": s["cls"], "spec": s["spec"], "list": tier, "repaired_slots": bad, "base": bp.name}
             if key(base) == key(new):
                 row["kind"] = "forced, equal to the repaired set" if bad else "unchanged"
             else:

@@ -997,6 +997,149 @@ def choose_enchants(cls, items, w, tier, zones, race, its, db, tank=False):
     return statmap, raced, rec
 
 
+CONFIRM_BAR, CONFIRM_FIGHTS = 0.002, 12000   # (2026-12-12, the Delegator's confirm step) both seeds ahead and 0.2% on their mean
+
+
+def confirm_enchants(cls, own, maps, tier, zones, race, db):
+    """(2026-12-12, the Delegator's decisions of 03:13 and 03:16) the confirm step for the pushed set's items. `own` is the pushed set
+    (counterpart); `maps` {name: enchant map} the maps the make puts on its sets (choose_enchants' raced map and stat map). For every slot
+    of `own` whose own enchant (or none) the tier still allows, each map's enchant for that item, when it differs, is raced against the
+    own enchant: the pushed set with that one slot changed, 12,000 fights on seeds 1 and 2 (one bench call per seed for every change).
+    The change stands only when it is ahead on both seeds and by CONFIRM_BAR on their mean; otherwise the own enchant (or none) stays.
+    Returns (hold {map name: {slot: (item id, enchant id or 0)}}, rows): every kept item wears its hold's enchant in every set the make
+    races (apply_hold), so no set-level variant brings a refused change back. An own enchant the tier no longer allows: no confirm, the
+    row says so, and the item takes the map's enchant as before."""
+    own = norm17(own)
+    ename = lambda eid: next((e["name"] for e in _ENCH["entries"] if e["effectId"] == eid), str(eid)) if eid else None  # noqa: E731
+    hold, rows, cands = {n: {} for n in maps}, {}, {}
+    base = [dict(x) for x in own]
+    for i in range(17):
+        iid = own[i].get("id")
+        it = db.get(iid) if iid else None
+        if not it:
+            continue
+        pool_, _ = slot_enchants(cls, it, i, tier, zones)
+        ids = {e["effectId"] for e in pool_}
+        if not ids:
+            continue
+        oe = own[i].get("enchant") or 0
+        if oe and oe not in ids:
+            rows[str(i)] = {"item": G.item_name(db, iid), "own": ename(oe), "why": "old enchant not in the pool: no confirm"}
+            continue
+        for n, m in maps.items():
+            ce = (m or {}).get(i)
+            ce = ce if ce in ids else oe   # enchants_for: a map's enchant that does not go on the item leaves the item's own
+            hold[n][i] = (iid, oe)
+            if ce != oe:
+                cands.setdefault((i, ce), []).append(n)
+    if not cands:
+        return hold, rows
+    var = {"own": base}
+    for (i, ce) in cands:
+        v = [dict(x) for x in base]
+        v[i]["enchant"] = ce
+        var[f"{i}:{ce}"] = v
+    # (2026-12-12, the Delegator's decision of 10:55) a change that puts one enchant on two or more slots also races as one change: an
+    # arcanum pair on head and legs was worth 2.7-4.9 times one slot (the rotations time lines against the swing), and the per-slot race
+    # had refused Holy/Retribution's pair (+0.066% a slot, +0.32% together)
+    groups = {}
+    for (i, ce) in cands:
+        groups.setdefault(ce, []).append(i)
+    groups = {ce: sorted(s) for ce, s in groups.items() if len(s) >= 2}
+    for ce, sl in groups.items():
+        v = [dict(x) for x in base]
+        for i in sl:
+            v[i]["enchant"] = ce
+        var[f"g:{ce}:{'+'.join(map(str, sl))}"] = v
+    r = {sd: race(var, CONFIRM_FIGHTS, sd) for sd in (1, 2)}
+    gstand, grows = {}, []
+    for ce, sl in sorted(groups.items()):
+        k = f"g:{ce}:{'+'.join(map(str, sl))}"
+        g = [r[sd][k] - 1 for sd in (1, 2)]
+        mean = (g[0] + g[1]) / 2
+        st = g[0] > 0 and g[1] > 0 and mean >= CONFIRM_BAR
+        grows.append({"to": ename(ce), "to_id": ce, "slots": sl, "items": [G.item_name(db, own[i]["id"]) for i in sl],
+                      "gain_seed1": round(g[0], 5), "gain_seed2": round(g[1], 5), "mean": round(mean, 5), "stands": st})
+        if st:
+            for i in sl:
+                gstand[(i, ce)] = f"group {ename(ce)} on slots {'+'.join(map(str, sl))}"
+    for (i, ce), names in sorted(cands.items()):
+        k = f"{i}:{ce}"
+        g = [r[sd][k] - 1 for sd in (1, 2)]
+        mean = (g[0] + g[1]) / 2
+        stands = g[0] > 0 and g[1] > 0 and mean >= CONFIRM_BAR
+        oe = own[i].get("enchant") or 0
+        row = rows.setdefault(str(i), {"item": G.item_name(db, own[i]["id"]), "own": ename(oe), "changes": []})
+        row["changes"].append({"to": ename(ce), "to_id": ce, "own_id": oe, "maps": names, "gain_seed1": round(g[0], 5),
+                               "gain_seed2": round(g[1], 5), "mean": round(mean, 5), "stands": stands,
+                               "kind": "from none" if not oe else "to none" if not ce else "two enchants"})
+        if (i, ce) in gstand:   # the group stands: it is the form recorded and adopted; the slot's own row says it is covered
+            row["changes"][-1]["covered_by_group"] = gstand[(i, ce)]
+        if stands or (i, ce) in gstand:
+            for n in names:
+                hold[n][i] = (own[i]["id"], ce)
+    # (the Delegator, 10:55) the joint check reports and never adopts: every change still refused, applied together (on a slot with two
+    # refused changes, the better one), against the held set; a joint gain that clears the bar goes to the Delegator
+    held = [dict(x) for x in base]
+    for n_ in hold:
+        for i, (iid, eid) in hold[n_].items():
+            if held[i].get("id") == iid and eid != (base[i].get("enchant") or 0):
+                held[i]["enchant"] = eid
+    best = {}
+    for (i, ce) in cands:
+        k = f"{i}:{ce}"
+        if (i, ce) in gstand or (held[i].get("enchant") or 0) == ce:
+            continue
+        m = sum(r[sd][k] - 1 for sd in (1, 2)) / 2
+        if i not in best or m > best[i][1]:
+            best[i] = (ce, m)
+    joint = None
+    if best:
+        v = [dict(x) for x in held]
+        for i, (ce, _) in best.items():
+            v[i]["enchant"] = ce
+        rj = {sd: race({"own": held, "joint": v}, CONFIRM_FIGHTS, sd) for sd in (1, 2)}
+        g = [rj[sd]["joint"] / rj[sd]["own"] - 1 for sd in (1, 2)]
+        mean = (g[0] + g[1]) / 2
+        clears = g[0] > 0 and g[1] > 0 and mean >= CONFIRM_BAR
+        joint = {"changes": [{"slot": i, "to": ename(ce), "to_id": ce} for i, (ce, _) in sorted(best.items())],
+                 "gain_seed1": round(g[0], 5), "gain_seed2": round(g[1], 5), "mean": round(mean, 5), "clears": clears, "adopted": False,
+                 **({"note": "refused changes clear the bar together"} if clears else {})}
+    if grows:
+        rows["_groups"] = grows
+    if joint:
+        rows["_joint"] = joint
+    return hold, rows
+
+
+def apply_hold(items, hold):
+    """`items` with each held slot's enchant (hold {slot: (item id, enchant id or 0)}) where the slot wears the held item."""
+    items = [dict(x) if x else {} for x in norm17(items)]
+    for i, (iid, eid) in (hold or {}).items():
+        if items[i].get("id") == iid:
+            if eid:
+                items[i]["enchant"] = eid
+            else:
+                items[i].pop("enchant", None)
+    return items
+
+
+def counterpart(path):
+    """(2026-12-12, the Delegator) the pushed set a make is judged against: in WOW_FOREVER_BEFORE_DIR, a main list's pushed Alliance set
+    when one was pushed (gear_lists.ALLIANCE_ONLY), else the pushed file of the same name. (items, file name) or (None, None)."""
+    d = os.environ.get("WOW_FOREVER_BEFORE_DIR")
+    if not d:
+        return None, None
+    p = pathlib.Path(path)
+    version = p.name.endswith(("-nopvp.gear.json", "-rank.gear.json", "-alliance.gear.json", "-horde.gear.json"))
+    names = ([p.name.replace(".gear.json", "-alliance.gear.json")] if GL.ALLIANCE_ONLY and not version else []) + [p.name]
+    for n in names:
+        q = pathlib.Path(d) / n
+        if q.exists():
+            return json.load(open(q, encoding="utf-8"))["items"], n
+    return None, None
+
+
 def refit(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=None, setting="raid", write=True):
     """The three steps on a tier set file as it stands (2026-11-22, the audit session's G1-G3 on the sets made on 2026-11-21/22), much
     cheaper than make(): no greedy pass, no trinket screen. Weights on the filed set, weapons raced, set pieces raced, enchants chosen;
@@ -1058,6 +1201,7 @@ LIST_RECORD_FIELDS = ("chosen_source", "ladder_case", "ladder", "known_tie", "pi
                       "reweigh", "hit", "set_check", "budget", "confirm_margin", "guard", "refused", "without_pvp", "side", "effect_items",
                       "racials_off", "enchant_consistency")
 LIST_RECORD_FIELDS = LIST_RECORD_FIELDS + ("maker_fp",)  # maker_fp
+LIST_RECORD_FIELDS = LIST_RECORD_FIELDS + ("enchant_hold_after_make",)   # (2026-12-12) the confirm step's hold after the race
 
 
 def known_lists(cls, spec):
@@ -1172,7 +1316,7 @@ def pool_swap(items, w, greedy, db, pool, base, cls=None, tier=None, zones=None)
 
 
 def optimize_set(cls, evals, cur_items, pool, repo, db, a, tag, keep_current, weights_fn=None, score=None, extra=None, refine=None,
-                 zones=None, tank=False, ladder=(), known=None, no_known=None, effect_screen=None):
+                 zones=None, tank=False, ladder=(), known=None, no_known=None, effect_screen=None, own=None):
     """The best set for the evaluations [(entry name, entry, setting, talents, label)] from `pool`: the same steps as gear_opt.optimize
     (weights, greedy per slot in two variants, weights again, trinket pairs raced, variants raced, seed-2 confirmation), except that the
     current item of a slot competes only when `keep_current` or the pool admits it (a pre-raid set must not keep raid items).
@@ -1307,9 +1451,16 @@ def optimize_set(cls, evals, cur_items, pool, repo, db, a, tag, keep_current, we
         known_sets[name] = its
         known_rec.append({"name": name, "source": kp.get("source"), **({"prep": notes} if notes else {}), "swapped": swaps})
     made, kmade = {}, {}
+    hold = None
     if refine:
         statmap, emap, steps["enchants"] = choose_enchants(cls, v1, w, refine, zones, race, a.iterations, db, tank=tank)
         steps["enchants"]["map"] = {str(k): v for k, v in emap.items()}
+        if own and own[0]:   # (2026-12-12, the Delegator) the confirm step against the pushed set, before any set-level variant
+            hold, crow = confirm_enchants(cls, own[0], {"raced": emap, "stat": statmap}, refine, zones, race, db)
+            cgroups, cjoint = crow.pop("_groups", None), crow.pop("_joint", None)
+            steps["enchants"]["confirm"] = {"against": own[1], "fights": CONFIRM_FIGHTS, "bar": CONFIRM_BAR, "slots": crow,
+                                            **({"groups": cgroups} if cgroups else {}), **({"joint": cjoint} if cjoint else {}),
+                                            "hold": {n: {str(k): list(v) for k, v in h.items()} for n, h in hold.items()}}
         v1s = enchants_for(cls, v1, w, refine, zones, db, statmap)
         v1, v2 = (enchants_for(cls, x, w, refine, zones, db, emap) for x in (v1, v2))
         rew = {k: enchants_for(cls, x, w, refine, zones, db, emap) for k, x in rew.items()}
@@ -1389,6 +1540,9 @@ def optimize_set(cls, evals, cur_items, pool, repo, db, a, tag, keep_current, we
         m = kmade.get(rec["name"])
         if m is not None and m != its:
             sets[f"{key} (as listed)"] = m
+    if hold:   # every kept item wears its confirmed enchant in every set that races (the stat variant: the stat map's hold)
+        sets = {k: apply_hold(v, hold["stat" if k == "all-slots, stat enchants" else "raced"]) for k, v in sets.items()}
+        steps["enchants"]["confirm"]["raced_after"] = list(sets)
     r1 = race(sets, a.iterations, 1)
     lead = max(r1, key=r1.get)
     ref = ("current" if keep_current else "previous" if "previous" in sets
@@ -1647,7 +1801,7 @@ def swap_fits(greedy, it, slot, cur):
     return greedy.fits(it, slot, cur or it)
 
 
-def enchant_consistency(r, ref, tier, zones, evals, repo, a, tag):
+def enchant_consistency(r, ref, tier, zones, evals, repo, a, tag, hold=None):
     """The audit session's item 5 (2026-11-23): a player reading two lists asks which enchant is right when the same item carries another
     one a list below (the enchant race's noise at 1,000 fights). Where the set holds `ref`'s item in a slot with another enchant this list
     allows, the set with `ref`'s enchants there races the chosen set on seed 2 at the confirm's fights; the chosen enchants stay only when
@@ -1656,7 +1810,9 @@ def enchant_consistency(r, ref, tier, zones, evals, repo, a, tag):
         return None
     items, ref = norm17(r["items"]), norm17(ref)
     slots = [i for i in range(17) if items[i].get("id") and items[i].get("id") == ref[i].get("id") and ref[i].get("enchant")
-             and items[i].get("enchant") != ref[i].get("enchant") and enchant_allowed(ref[i]["enchant"], G.SLOT_TYPE[i], tier, zones)]
+             and items[i].get("enchant") != ref[i].get("enchant") and enchant_allowed(ref[i]["enchant"], G.SLOT_TYPE[i], tier, zones)
+             and not any(str(i) in h and h[str(i)][0] == items[i].get("id") and h[str(i)][1] != ref[i]["enchant"]
+                         for h in (hold or {}).values())]   # (2026-12-12) never against the confirm step's hold
     if not slots:
         return {"slots": []}
     var = [dict(x) for x in items]
@@ -1820,12 +1976,13 @@ def make(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=N
                      extra=extra or None, refine=tier, zones=zones, effect_screen=effect_screen_of(cls, spec),
                      ladder={k: (k.split()[1], pool_of(k.split()[1], zones, repo, nopvp=nopvp, side=side))
                              for k in extra if k.startswith("the ") and k.endswith(" set")},
-                     known=known or None, no_known=no_known)
+                     known=known or None, no_known=no_known, own=counterpart(p))
     # enchant consistency (2026-11-23, the audit session's item 5): the reference is the list below's set, for a no-PvP or a side's set
     # the list's full set
     eref = (full if (nopvp or side) else main_items if rank else extra.get(f"the {dict(prebis='dungeon', bis='prebis').get(tier)} set"))
+    hh = ((r.get("enchants") or {}).get("confirm") or {}).get("hold") or {}   # (2026-12-12) the confirm step's holds
     r["enchant_consistency"] = enchant_consistency(r, eref, tier, zones, [(entry_name, e, setting, talents, label)], repo, a,
-                                                   f"{cls}-{SM.slug(spec)}-{tier}")
+                                                   f"{cls}-{SM.slug(spec)}-{tier}", hold=hh)
     bad = list_guard(r["items"], tier, db, zones, repo, nopvp=nopvp, side=side, cls=cls, rank=rank)
     if bad:
         raise SystemExit(f"FATAL {p.name}: the chosen set ({r.get('chosen')}) breaks its list's rule: " + "; ".join(bad))
@@ -1875,6 +2032,13 @@ def make(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=N
         r["filled_slots"] = filled
     if no_item:
         r["no_pool_item"] = no_item
+    if hh:   # (2026-12-12) a kept item filled or carried after the race wears its confirmed enchant too; recorded when it moved one
+        hk = "stat" if r.get("chosen") == "all-slots, stat enchants" else "raced"
+        was = [x.get("enchant") for x in norm17(r["items"])]
+        r["items"] = apply_hold(r["items"], {int(k): tuple(v) for k, v in hh[hk].items()})
+        moved = [i for i in range(17) if r["items"][i].get("enchant") != was[i]]
+        if moved:
+            r["enchant_hold_after_make"] = moved
     # The guard (2026-11-20, search-improvements 0q: sets of level-29/30 items had replaced good ones; the previous set leaves
     # optimize_set's race when any of its items is outside the tier's pool, and then nothing compared the new set with it): a new set is
     # written only when it scores at least the set it replaces on the confirmation seed (2026-11-24: an emptied slot no longer refuses
@@ -1897,6 +2061,8 @@ def make(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=N
             ref = [dict(new[i]) if i in out_of_pool else dict(old[i]) for i in range(17)]   # unwearable: the check below skips the race
         if emap is not None:   # (2026-11-22) the old set with the tier's chosen enchants: the guard compares items, and an enchant the
             ref = enchants_for(cls, ref, r["weights"], tier, zones, db, emap)   # tier no longer allows never stays through it
+        if hh and ref is not None:   # (2026-12-12) the confirm step's hold: the guard's previous set wears the pushed items' confirmed enchants
+            ref = apply_hold(ref, {int(k): tuple(v) for k, v in hh["raced"].items()})
         if wear_check(cls, ref, db):   # (2026-11-24) the repaired old set still cannot be worn: no guard race, the new set stands
             r["guard"] = {"skipped": "the previous set, repaired, cannot be worn: " + "; ".join(wear_check(cls, ref, db))[:200]}
             ref = None
@@ -1914,13 +2080,21 @@ def make(cls, spec, tier, entry_name, talents, label, repo, db, zones, a, path=N
                                  "empty on seed 2: an item does harm (the audit session reads it)")
         if ref is not None and (nv < ov or empty):
             what = "previous (the guard)" if not out_of_pool else f"previous, repaired in slots {out_of_pool} (the guard)"
+            # (2026-12-11, stage A's second stop; the Delegator's approved fix) the guard's base is written whenever the file differs from
+            # it: with the base taken from the set before the lane, "the previous set stays" had left the file as an earlier make of the
+            # same lane wrote it (five True Pre-BiS files kept the morning's Arcanite Dragonling while their records named the set before
+            # the lane). The base passes list_guard first in every case.
+            on_file = norm17(json.load(open(p, encoding="utf-8"))["items"]) if p.exists() else None
+            stale = bool(out_of_pool) or on_file != norm17(ref)
             print(f"  REFUSED {p.name}: the new set ({r.get('chosen')}, item level {r.get('ilvl')}) scores {nv:.1f} against the "
                   f"{'repaired ' if out_of_pool else ''}previous set's {ov:.1f} on seed 2" + (f" and empties slots {empty}" if empty else "")
-                  + ("; the repaired previous set is written" if out_of_pool else "; the previous set stays"), flush=True)
-            if out_of_pool and write:
+                  + ("; the repaired previous set is written" if out_of_pool else "; the previous set is written" if stale
+                     else "; the previous set stays, the file already equals it"), flush=True)
+            if write:
                 bad = list_guard(ref, tier, db, zones, repo, nopvp=nopvp, side=side, cls=cls, rank=rank)
                 if bad:
-                    raise SystemExit(f"FATAL {p.name}: the repaired previous set breaks its list's rule: " + "; ".join(bad))
+                    raise SystemExit(f"FATAL {p.name}: the {'repaired ' if out_of_pool else ''}previous set breaks its list's rule: " + "; ".join(bad))
+            if write and stale:
                 p.write_text(json.dumps({"items": ref, "list": GL.LABEL.get(tier, tier), "rules": GL.RULES, **({"without_pvp": True} if nopvp else {}),
                                          **({"side": side} if side else {}), **({"rank": True} if rank else {})}, indent=1) + "\n", encoding="utf-8")
             r["maker_fp"] = MF.fingerprint()  # maker_fp

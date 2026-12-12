@@ -43,6 +43,7 @@ import csv
 import datetime
 import importlib.util
 import json
+import os
 import pathlib
 import sys
 import time
@@ -408,10 +409,11 @@ def run_class(cls, tiers, repo, db, zones, edb, a, rec):
         # hand, item-set pieces raced, enchants from the tier's enchant pool raced on tank value); their map is on every set that raced,
         # so the weight-picked enchants and the weapon-enchant race below run only for a set made without them (--no-refine)
         bl = GT.before_lane(p)   # (2026-11-25, the audit session's ruling 1) the set before the lane competes in every make
+        own = GT.counterpart(p)   # (2026-12-12, the Delegator's tank stage) the base: the confirm step's counterpart and keep-on-tie's
         r = GT.optimize_set(cls, [(entry_name, e, "raid", talents, pick)], cur, GT.pool_of(tier, zones), repo, db, a, tag,
                             keep_current=(tier == "bis"), weights_fn=wf, score=lambda row: R.tank_value(row, ref) or 0,
                             refine=None if a.no_refine else tier, zones=zones, tank=True,
-                            extra={"before the lane": bl} if bl else None)
+                            extra={"before the lane": bl} if bl else None, own=own)
         r.pop("enchant_map", None)
         items = r["items"]
         if a.no_refine:
@@ -442,6 +444,13 @@ def run_class(cls, tiers, repo, db, zones, edb, a, rec):
                      ilvl=pre.get("ilvl", r.get("ilvl")))
             ench = {k: v for k, v in (pre.get("enchants_by_weight") or {}).items()}
             wench = pre.get("weapon_enchant")
+        kot = None
+        if own[0] is not None:   # (2026-12-12) keep-on-tie on tank value against the base
+            items, kot = keep_on_tie(cls, tier, e, repo, talents, ref, items, own, p, db, zones, a, tag)
+            if kot.get("result") == "the base is kept":
+                m = measure(e, repo, talents, items, a.final, 3, ref, f"m-{cls}")
+                r = dict(r, items=items, chosen=f"kept on a tie: the base ({own[1]})", ilvl=GT.list_fields(cls, items, r["weights"], tier, db, zones, repo,
+                                                                                                            GT.pool_of(tier, zones)).get("ilvl", r.get("ilvl")))
         s = out["standard"]
         rt = dict(r, **GT.list_fields(cls, items, r["weights"], tier, db, zones, repo, GT.pool_of(tier, zones)),   # (2026-11-23: the lists)
                   names=[db.get(x.get("id"), {}).get("name") if x.get("id") else None for x in items], items=items,
@@ -449,7 +458,9 @@ def run_class(cls, tiers, repo, db, zones, edb, a, rec):
                   enchants_by_weight={str(k): v for k, v in ench.items()}, weapon_enchant=wench, gear=p.relative_to(ROOT).as_posix(),
                   pick=m | {"stats": gear_stats(items, db, edb)},
                   vs_standard={"value": round(m["value"] / s["value"] - 1, 4), "threat": round(m["threat"] / s["threat"] - 1, 4),
-                               "dtps": round(m["dtps"] / s["dtps"] - 1, 4)}, date=TODAY)
+                               "dtps": round(m["dtps"] / s["dtps"] - 1, 4)}, date=TODAY,
+                  **({"keep_on_tie": kot} if kot else {}), **({"base": base_record(cls, tier, e, repo, talents, ref, own, p, a)} if own[0] is not None
+                                                             and os.environ.get("WOW_FOREVER_PUSHED_DIR") else {}))
         if a.armor and set_path(cls, tier, a.smoke).exists():   # the simulator's own set for the tier, measured with the armor filled in
             simset = json.load(open(set_path(cls, tier, a.smoke), encoding="utf-8"))["items"]
             ms = measure(e, repo, talents, simset, a.final, 3, ref, f"m-{cls}")
@@ -502,6 +513,93 @@ def side_sets(cls, tier, entry_name, e, talents, pick, items, w, wf, ref, repo, 
                         one_faction_in_main=of, swapped=notes, gear=p.relative_to(ROOT).as_posix(),
                         pick=m | {"stats": gear_stats(got, db, edb)}, date=TODAY)
         log(f"  {key}: {r['chosen']}; tank value {m['value']:.4f} (the list's set holds {', '.join(of)})")
+
+
+KEEP_BAR, KEEP_FIGHTS = 0.002, 12000   # (2026-12-12, the Delegator's keep-on-tie rule, on tank value)
+
+
+def tank_rows(entry, repo, talents, ref, sets, seed, tag):
+    """{label: {"value", "threat", "dtps"}} of `sets` {label: items} on tank value, KEEP_FIGHTS fights on `seed` (one bench call)."""
+    rows = bench_rows(entry, repo, [{"label": k, "talents": talents, "gear_json": {"items": v}} for k, v in sets.items()], KEEP_FIGHTS, seed, tag)
+    out = {}
+    for k in sets:
+        r = rows.get(k) or {}
+        if r.get("error") or "threat" not in r:
+            raise SystemExit(f"run failed ({tag} {k}): {r.get('error')}")
+        out[k] = {"value": round(R.tank_value(r, ref), 5), "threat": round(r["threat"], 2), "dtps": round(r["dtps"], 2)}
+    return out
+
+
+def keep_on_tie(cls, tier, e, repo, talents, ref, items, own, p, db, zones, a, tag):
+    """(2026-12-12, the Delegator's tank stage) the made set against the base (gear_tiers.counterpart: the pushed set with its Horde-only
+    items swapped for the page's Alliance alternatives), tank value, 12,000 fights on seeds 1 and 2: the made set stands only when ahead on
+    both seeds by KEEP_BAR on their mean; otherwise the base, when it passes today's guard, is the set. Each item of the made set that the
+    base lacks is swapped alone into the kept base and raced the same way (the page's second choices). (items, record)."""
+    base, new = GT.norm17(own[0]), GT.norm17(items)
+    rec = {"rule": f"the made set replaces the base only when ahead on both seeds by {KEEP_BAR:.1%} of tank value on their mean",
+           "base": own[1], "fights": KEEP_FIGHTS, "on": TODAY}
+    same = lambda x, y: [(z.get("id"), z.get("enchant")) for z in x] == [(z.get("id"), z.get("enchant")) for z in y]  # noqa: E731
+    if same(base, new):
+        log(f"  {tier}: keep on tie: the made set is the base")
+        return items, dict(rec, result="the made set is the base")
+    bad = GT.list_guard(base, tier, db, zones, repo, cls=cls) + GT.wear_check(cls, base, db)
+    if bad:
+        log(f"  {tier}: keep on tie: the base is refused ({bad[0]})")
+        return items, dict(rec, result="the base is refused by today's rules", refused=bad[:6])
+    r = {sd: tank_rows(e, repo, talents, ref, {"base": base, "new": new}, sd, f"keep-{tag}-{sd}") for sd in (1, 2)}
+    gains = [r[sd]["new"]["value"] / r[sd]["base"]["value"] - 1 for sd in (1, 2)]
+    mean = sum(gains) / 2
+    diff = [i for i in range(17) if new[i].get("id") != base[i].get("id")]
+    rec.update(runs={str(sd): r[sd] for sd in r}, gains=[round(x, 5) for x in gains], mean=round(mean, 5),
+               made={"names": [db.get(x.get("id"), {}).get("name") if x.get("id") else None for x in new], "slots": diff,
+                     "enchants": [i for i in range(17) if i not in diff and new[i].get("enchant") != base[i].get("enchant")]})
+    if gains[0] > 0 and gains[1] > 0 and mean >= KEEP_BAR:
+        log(f"  {tier}: keep on tie: the made set stands, {gains[0]:+.3%} / {gains[1]:+.3%}")
+        return items, dict(rec, result="the made set replaces the base")
+    swaps, sv = [], {}
+    for i in diff:
+        x = new[i]
+        if not x.get("id"):
+            continue
+        j = i
+        if i in (10, 11, 12, 13):
+            pair = (10, 11) if i < 12 else (12, 13)
+            if x["id"] in {base[q].get("id") for q in pair}:
+                continue
+            npair = {new[q].get("id") for q in pair}
+            j = next((q for q in pair if base[q].get("id") not in npair), i)
+        v = [dict(y) for y in base]
+        v[j] = dict(x)
+        if j == 14 and (db.get(x["id"]) or {}).get("handType") == 4:
+            v[15] = {}
+        why = GT.list_guard(v, tier, db, zones, repo, cls=cls) + GT.wear_check(cls, v, db)
+        if why:
+            swaps.append({"slot": j, "item": x["id"], "name": db.get(x["id"], {}).get("name"), "not_raced": why[0]})
+            continue
+        sv[f"{x['id']}@{j}"] = v
+    if sv:
+        rs = {sd: tank_rows(e, repo, talents, ref, {"base": base, **sv}, sd, f"keep-{tag}-swaps-{sd}") for sd in (1, 2)}
+        for lab in sv:
+            iid, j = (int(z) for z in lab.split("@"))
+            gs = [rs[sd][lab]["value"] / rs[sd]["base"]["value"] - 1 for sd in (1, 2)]
+            swaps.append({"slot": j, "item": iid, "name": db.get(iid, {}).get("name"), "enchant": sv[lab][j].get("enchant"),
+                          "gains": [round(z, 5) for z in gs], "mean": round(sum(gs) / 2, 5),
+                          "threat": [rs[sd][lab]["threat"] for sd in (1, 2)], "dtps": [rs[sd][lab]["dtps"] for sd in (1, 2)]})
+    guard(cls, tier, base, p, db, zones, repo)
+    p.write_text(json.dumps(set_file([dict(x) for x in own[0]], tier), indent=1) + "\n", encoding="utf-8")
+    log(f"  {tier}: keep on tie: the base is kept, the made set {gains[0]:+.3%} / {gains[1]:+.3%} ({len(diff)} items, {len(sv)} swaps raced)")
+    return [dict(x) for x in own[0]], dict(rec, result="the base is kept", swaps=swaps)
+
+
+def base_record(cls, tier, e, repo, talents, ref, own, p, a):
+    """(2026-12-12) the pushed set (WOW_FOREVER_PUSHED_DIR, the same file name) and the base on tank value, threat and damage taken,
+    12,000 fights on seeds 1 and 2, for the record."""
+    q = pathlib.Path(os.environ["WOW_FOREVER_PUSHED_DIR"]) / p.name
+    if not q.exists():
+        return {"note": f"no pushed set {q.name}"}
+    pushed = json.load(open(q, encoding="utf-8"))["items"]
+    r = {str(sd): tank_rows(e, repo, talents, ref, {"pushed": pushed, "base": own[0]}, sd, f"base-{cls}-{tier}-{sd}") for sd in (1, 2)}
+    return {"pushed_file": q.name, "runs": r, "base_vs_pushed": [round(r[sd]["base"]["value"] / r[sd]["pushed"]["value"] - 1, 5) for sd in r]}
 
 
 def set_file(items, tier):

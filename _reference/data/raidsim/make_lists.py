@@ -309,7 +309,8 @@ def carried(s, k, tier, repo, db, zones, nopvp=False, side=None, rank=False):
     main, ver = set_items(mp), before(vp)
     rec = json.load(open(s["record"], encoding="utf-8"))
     g = (rec.get("gear") or {}).get(k)
-    if not ver or not g or not same_set(main, before(mp)):
+    # (2026-12-12, the Delegator) the main's pushed counterpart: the pushed Alliance set when one was pushed (gear_tiers.counterpart)
+    if not ver or not g or not same_set(main, GT.counterpart(mp)[0]):
         return None
     if g.get("maker_fp") == MF.fingerprint():  # maker_fp
         return None   # made by today's code already
@@ -344,6 +345,110 @@ def carried(s, k, tier, repo, db, zones, nopvp=False, side=None, rank=False):
     print(f"  {s['cls']} {s['spec']} {k}: carried from the make of {g.get('date')} ({race['n']} swaps in {len(slots)} slots; best "
           + (f"{b[1]} {b[2]:+.2%} / {b[3]:+.2%}" if b else "none") + ")", flush=True)
     return new
+
+
+KEEP_BAR, KEEP_FIGHTS = 0.002, 12000   # (2026-12-12, the Delegator's keep-on-tie rule)
+
+
+def keep_on_tie(s, tier, repo, db, zones):
+    """(2026-12-12, the Delegator's decisions of 03:14 and 03:16) after a main list's make: the pushed counterpart (GT.counterpart: the
+    pushed Alliance set when one was pushed, else the pushed main) races the made set, full raid, 12,000 fights on seeds 1 and 2. The new
+    main stands only when it is ahead on both seeds and by KEEP_BAR on their mean; otherwise the pushed set is written back as the main,
+    provided it passes today's rules (list_guard: the Alliance pool, the 30-minute rule, what the game has now; and it can be worn). A
+    pushed set the rules refuse is never kept. The record entry is rebuilt from the file's items (redescribe) with `keep_on_tie`: the
+    rule, the pushed file, both gains, the new main's items and, for each slot where they differ, the new main's item swapped alone into
+    the kept set (the same fights, both seeds) for the page's second choices. Nothing happens without WOW_FOREVER_BEFORE_DIR."""
+    if not os.environ.get("WOW_FOREVER_BEFORE_DIR") or not GL.ALLIANCE_ONLY:
+        return None
+    p = GT.set_path(s["cls"], s["spec"], tier)
+    cp, cpn = GT.counterpart(p)
+    if cp is None or not p.exists():
+        return None
+    rel = p.relative_to(ROOT).as_posix()
+    rec = json.load(open(s["record"], encoding="utf-8"))
+    k = next((x for x, g in (rec.get("gear") or {}).items() if isinstance(g, dict) and g.get("gear") == rel), None)
+    if k is None:
+        raise SystemExit(f"make_lists keep_on_tie: STOP: {s['record'].name} has no entry for {rel}")
+    g = rec["gear"][k]
+    filed = json.load(open(p, encoding="utf-8"))
+    new, old = GT.norm17(filed["items"]), GT.norm17(cp)
+    nm = lambda its: [(db.get(x.get("id")) or {}).get("name") if x.get("id") else None for x in its]  # noqa: E731
+    out = {"rule": f"the new main replaces the pushed set only when ahead on both seeds by {KEEP_BAR:.1%} on their mean",
+           "pushed": cpn, "fights": KEEP_FIGHTS, "on": time.strftime("%Y-%m-%d")}
+    tag = f"{s['cls']}-{GT.SM.slug(s['spec'])}-{tier}"
+
+    def save(entry):
+        update_record(s, lambda rec: rec["gear"].__setitem__(k, entry))
+
+    if same_set(new, old):
+        save(dict(g, keep_on_tie=dict(out, result="the new main is the pushed set")))
+        print(f"  {tag}: keep on tie: the new main is the pushed set", flush=True)
+        return "same"
+    bad = GT.list_guard(old, tier, db, zones, repo, cls=s["cls"]) + GT.wear_check(s["cls"], old, db)
+    if bad:
+        save(dict(g, keep_on_tie=dict(out, result="the pushed set is refused by today's rules", refused=bad[:6])))
+        print(f"  {tag}: keep on tie: the pushed set is refused ({bad[0]})", flush=True)
+        return "refused"
+    entry, tal = R.SPECS[s["cls"]][s["entry"]], talents_of(s, repo)
+
+    def bench(sets, seed, what):
+        rows = G.run_bench(repo, G.bench_cfg(entry, repo, [{"label": x, "talents": tal, "gear_json": {"items": v}} for x, v in sets.items()],
+                                             KEEP_FIGHTS, seed, "raid"), f"keep-{tag}-{what}-{seed}")
+        return {x: (rows.get(x) or {}).get("dps") or 0.0 for x in sets}
+
+    r = {sd: bench({"pushed": old, "new": new}, sd, "race") for sd in (1, 2)}
+    gains = [r[sd]["new"] / r[sd]["pushed"] - 1 for sd in (1, 2)]
+    mean = sum(gains) / 2
+    diff = [i for i in range(17) if new[i].get("id") != old[i].get("id")]
+    out.update(dps={str(sd): {x: round(v, 2) for x, v in r[sd].items()} for sd in r}, gains=[round(x, 5) for x in gains],
+               mean=round(mean, 5), new_main={"names": nm(new), "slots": diff,
+                                              "enchants": [i for i in range(17) if i not in diff and new[i].get("enchant") != old[i].get("enchant")]})
+    if gains[0] > 0 and gains[1] > 0 and mean >= KEEP_BAR:
+        save(dict(g, keep_on_tie=dict(out, result="the new main replaces the pushed set")))
+        print(f"  {tag}: keep on tie: the new main stands, {gains[0]:+.3%} / {gains[1]:+.3%}", flush=True)
+        return "replaced"
+    # the new main's differing items, each swapped alone into the kept set (rings and trinkets: into the pushed pair's slot whose item the
+    # new pair lacks; a two-hander clears the off hand)
+    swaps, sv = [], {}
+    for i in diff:
+        x = new[i]
+        if not x.get("id"):
+            continue
+        j = i
+        if i in (10, 11, 12, 13):
+            pair = (10, 11) if i < 12 else (12, 13)
+            if x["id"] in {old[q].get("id") for q in pair}:
+                continue
+            npair = {new[q].get("id") for q in pair}
+            j = next((q for q in pair if old[q].get("id") not in npair), i)
+        v = [dict(y) for y in old]
+        v[j] = dict(x)
+        if j == 14 and (db.get(x["id"]) or {}).get("handType") == 4:
+            v[15] = {}
+        why = GT.list_guard(v, tier, db, zones, repo, cls=s["cls"]) + GT.wear_check(s["cls"], v, db)
+        if why:
+            swaps.append({"slot": j, "item": x["id"], "name": nm([x])[0], "not_raced": why[0]})
+            continue
+        sv[f"{x['id']}@{j}"] = v
+    if sv:
+        rs = {sd: bench({"pushed": old, **sv}, sd, "swaps") for sd in (1, 2)}
+        for lab in sv:
+            iid, j = (int(z) for z in lab.split("@"))
+            gs = [rs[sd][lab] / rs[sd]["pushed"] - 1 for sd in (1, 2)]
+            swaps.append({"slot": j, "item": iid, "name": (db.get(iid) or {}).get("name"), "enchant": sv[lab][j].get("enchant"),
+                          "gains": [round(z, 5) for z in gs], "mean": round(sum(gs) / 2, 5)})
+    out.update(result="the pushed set is kept", swaps=swaps)
+    filed2 = {kk: vv for kk, vv in filed.items() if kk not in ("items", "ladder")}
+    p.write_text(json.dumps({"items": cp, **filed2, "kept": f"the pushed set ({cpn})"}, indent=1) + "\n", encoding="utf-8")
+    kept = redescribe(s, g, cp, k, db, zones, repo, f"kept on a tie: the pushed set ({cpn})",
+                      {"seed1": round(gains[0], 5), "seed2": round(gains[1], 5)})
+    kept.update(keep_on_tie=out, gear=rel, maker_fp=MF.fingerprint())  # maker_fp
+    for x in ("ladder", "ladder_case", "known_tie"):
+        kept.pop(x, None)
+    save(kept)
+    print(f"  {tag}: keep on tie: the pushed set is kept, the new main {gains[0]:+.3%} / {gains[1]:+.3%} ({len(diff)} items, "
+          f"{len(sv)} swaps raced)", flush=True)
+    return "kept"
 
 
 def nopvp(s, repo, db, zones, a, st):
@@ -1051,16 +1156,19 @@ def main():
                 if not done(st, s, "true", a0.fresh):
                     run([str(HERE / "pick_tiers.py"), s["cls"], s["spec"], "--entry", s["entry"], "--build", s["build"], "--make", "--tiers", "prebis"],
                         f"{s['spec']}'s True Pre-BiS (weapon variant {s['variant']})")
-                    mark(st, s, "true", variant=s["variant"])
+                    kt = keep_on_tie(s, "prebis", repo, db, zones)   # (2026-12-12) the Delegator's keep-on-tie rule
+                    mark(st, s, "true", variant=s["variant"], **({"keep_on_tie": {"prebis": kt}} if kt else {}))
             elif phase == "lists":
                 if ONLY != "bis" and not done(st, s, "easy", a0.fresh):
                     run([str(HERE / "dungeon_tier.py"), s["cls"], "--spec", s["spec"], "--fresh", "--build", s["build"], "--entry", s["entry"]],
                         f"{s['spec']}'s Easy Pre-BiS")
-                    mark(st, s, "easy")
+                    kt = keep_on_tie(s, "dungeon", repo, db, zones)   # (2026-12-12) the Delegator's keep-on-tie rule
+                    mark(st, s, "easy", **({"keep_on_tie": {"dungeon": kt}} if kt else {}))
                 if not done(st, s, sk("true"), a0.fresh):
                     run([str(HERE / "pick_tiers.py"), s["cls"], s["spec"], "--entry", s["entry"], "--build", s["build"], "--make",
                          *(["--tiers", ONLY] if ONLY else [])], f"{s['spec']}'s True lists")
-                    mark(st, s, sk("true"))
+                    kt = {t_: keep_on_tie(s, t_, repo, db, zones) for t_ in half(("prebis", "bis"))}   # (2026-12-12) keep-on-tie
+                    mark(st, s, sk("true"), **({"keep_on_tie": kt} if any(kt.values()) else {}))
             elif phase == "down" and not done(st, s, "down", a0.fresh):
                 down(s, repo, db, zones, a, st)
             elif phase == "nopvp" and not done(st, s, sk("nopvp"), a0.fresh):

@@ -1,0 +1,734 @@
+{
+ "bar": 0.002,
+ "fights": 12000,
+ "lists": [
+  {
+   "class": "hunter",
+   "spec": "Beast Mastery",
+   "list": "True Pre-BiS",
+   "file": "hunter-beast-mastery-prebis.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      -0.00157,
+      -0.00157
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00378,
+      -0.00388
+     ],
+     "mean": -0.00383,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 4,
+     "slots_changed": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.01884,
+      -0.01907
+     ],
+     "mean": -0.01895,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "Easy",
+   "file": "hunter-hybrid-beast-mastery-marksmanship-dungeon.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      -0.00468,
+      -0.00468
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00746,
+      -0.00753
+     ],
+     "mean": -0.00749,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 3,
+     "slots_changed": [
+      0,
+      5,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00686,
+      -0.00718
+     ],
+     "mean": -0.00702,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "True Pre-BiS",
+   "file": "hunter-hybrid-beast-mastery-marksmanship-prebis.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      -0.00179,
+      -0.00179
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00353,
+      -0.00337
+     ],
+     "mean": -0.00345,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 4,
+     "slots_changed": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.01922,
+      -0.01921
+     ],
+     "mean": -0.01922,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Survival",
+   "list": "True Pre-BiS",
+   "file": "hunter-hybrid-beast-mastery-survival-prebis.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      -0.00173,
+      -0.00173
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00441,
+      -0.00487
+     ],
+     "mean": -0.00464,
+     "clears": false
+    },
+    "Enchant Weapon - Crusader on slots 14+15": {
+     "per_slot_mean": [
+      -0.00229,
+      -0.00471
+     ],
+     "slots_changed": [
+      14,
+      15
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00724,
+      -0.0069
+     ],
+     "mean": -0.00707,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 5,
+     "slots_changed": [
+      0,
+      8,
+      14,
+      15
+     ],
+     "slots_not_worn": [
+      6
+     ],
+     "gains": [
+      -0.01111,
+      -0.0121
+     ],
+     "mean": -0.01161,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Marksmanship",
+   "list": "True Pre-BiS",
+   "file": "hunter-marksmanship-prebis.gear.json",
+   "results": {
+    "Arcanum of Rapidity on slots 0+8": {
+     "per_slot_mean": [
+      0.00081,
+      0.00081
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      0.00029,
+      0.00112
+     ],
+     "mean": 0.0007,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 3,
+     "slots_changed": [
+      0,
+      8,
+      14
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00713,
+      -0.00632
+     ],
+     "mean": -0.00673,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "Easy",
+   "file": "hunter-survival-dungeon.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      -0.00052,
+      -0.00052
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00105,
+      -0.00164
+     ],
+     "mean": -0.00134,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 3,
+     "slots_changed": [
+      0,
+      1,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00083,
+      -0.00142
+     ],
+     "mean": -0.00113,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "True Pre-BiS",
+   "file": "hunter-survival-prebis.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      -0.00117,
+      -0.00117
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00263,
+      -0.00284
+     ],
+     "mean": -0.00274,
+     "clears": false
+    },
+    "Enchant Weapon - Crusader on slots 14+15": {
+     "per_slot_mean": [
+      -0.00205,
+      -0.00626
+     ],
+     "slots_changed": [
+      14,
+      15
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00752,
+      -0.00752
+     ],
+     "mean": -0.00752,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 4,
+     "slots_changed": [
+      0,
+      8,
+      14,
+      15
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.0105,
+      -0.01077
+     ],
+     "mean": -0.01064,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "True Pre-BiS",
+   "file": "paladin-hybrid-holy-retribution-prebis.gear.json",
+   "results": {
+    "Arcanum of Focus on slots 0+8": {
+     "per_slot_mean": [
+      0.00066,
+      0.00066
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      0.00343,
+      0.00304
+     ],
+     "mean": 0.00324,
+     "clears": true
+    },
+    "joint: every refused change": {
+     "changes": 3,
+     "slots_changed": [
+      0,
+      8,
+      14
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.02049,
+      -0.02063
+     ],
+     "mean": -0.02056,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "True Pre-BiS",
+   "file": "paladin-retribution-prebis.gear.json",
+   "results": {
+    "Arcanum of Focus on slots 0+8": {
+     "per_slot_mean": [
+      -0.00045,
+      -0.00045
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00668,
+      -0.00662
+     ],
+     "mean": -0.00665,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 6,
+     "slots_changed": [
+      0,
+      1,
+      6,
+      8,
+      14
+     ],
+     "slots_not_worn": [
+      9
+     ],
+     "gains": [
+      -0.00659,
+      -0.00729
+     ],
+     "mean": -0.00694,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Assassination",
+   "list": "True Pre-BiS",
+   "file": "rogue-assassination-prebis.gear.json",
+   "results": {
+    "Arcanum of Rapidity on slots 0+8": {
+     "per_slot_mean": [
+      -0.00078,
+      -0.00078
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00169,
+      -0.00165
+     ],
+     "mean": -0.00167,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 4,
+     "slots_changed": [
+      0,
+      6,
+      8,
+      15
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00375,
+      -0.003
+     ],
+     "mean": -0.00337,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "list": "Easy",
+   "file": "rogue-combat-dungeon.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      0.00034,
+      0.00034
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      0.00166,
+      0.00092
+     ],
+     "mean": 0.00129,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 2,
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      0.00166,
+      0.00092
+     ],
+     "mean": 0.00129,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "list": "True Pre-BiS",
+   "file": "rogue-combat-prebis.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      0.00026,
+      0.00026
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      0.00128,
+      -0.00023
+     ],
+     "mean": 0.00053,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 3,
+     "slots_changed": [
+      0,
+      8,
+      15
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      0.00055,
+      -0.00023
+     ],
+     "mean": 0.00016,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Combat",
+   "list": "True Pre-BiS",
+   "file": "rogue-hybrid-assassination-combat-prebis.gear.json",
+   "results": {
+    "Arcanum of Rapidity on slots 0+8": {
+     "per_slot_mean": [
+      0.0001,
+      0.0001
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      0.00098,
+      0.00088
+     ],
+     "mean": 0.00093,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 3,
+     "slots_changed": [
+      0,
+      8,
+      15
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      1e-05,
+      0.00038
+     ],
+     "mean": 0.0002,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "Easy",
+   "file": "shaman-enhancement-dungeon.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      -0.00027,
+      -0.00027
+     ],
+     "slots_changed": [
+      8
+     ],
+     "slots_not_worn": [
+      0
+     ],
+     "gains": [
+      -0.00028,
+      -0.00054
+     ],
+     "mean": -0.00041,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 2,
+     "slots_changed": [
+      8
+     ],
+     "slots_not_worn": [
+      0
+     ],
+     "gains": [
+      -0.00028,
+      -0.00054
+     ],
+     "mean": -0.00041,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "True Pre-BiS",
+   "file": "shaman-enhancement-prebis.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      -5e-05,
+      -5e-05
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00187,
+      -0.00159
+     ],
+     "mean": -0.00173,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 5,
+     "slots_changed": [
+      0,
+      1,
+      8,
+      9,
+      14
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00783,
+      -0.00588
+     ],
+     "mean": -0.00685,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "list": "True Pre-BiS",
+   "file": "shaman-hybrid-elemental-enhancement-prebis.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      -0.00031,
+      -0.00031
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00201,
+      -0.00298
+     ],
+     "mean": -0.00249,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 4,
+     "slots_changed": [
+      0,
+      1,
+      8,
+      9
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00209,
+      -0.00286
+     ],
+     "mean": -0.00247,
+     "clears": false
+    }
+   }
+  },
+  {
+   "class": "warrior",
+   "spec": "Fury",
+   "list": "True Pre-BiS",
+   "file": "warrior-fury-prebis.gear.json",
+   "results": {
+    "Lesser Arcane Amalgamation on slots 0+8": {
+     "per_slot_mean": [
+      1e-05,
+      1e-05
+     ],
+     "slots_changed": [
+      0,
+      8
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00115,
+      -0.00032
+     ],
+     "mean": -0.00073,
+     "clears": false
+    },
+    "joint: every refused change": {
+     "changes": 3,
+     "slots_changed": [
+      0,
+      8,
+      9
+     ],
+     "slots_not_worn": [],
+     "gains": [
+      -0.00186,
+      -0.00175
+     ],
+     "mean": -0.00181,
+     "clears": false
+    }
+   }
+  }
+ ]
+}

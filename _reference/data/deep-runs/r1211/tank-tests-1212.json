@@ -1,0 +1,25 @@
+{
+ "fails": [],
+ "tests": {
+  "tank keep-on-tie: +0.05% keeps the base, its file holds the base": {
+   "ok": true,
+   "detail": "{'gains': [0.0005, 0.0005], 'swaps': [{'slot': 11, 'item': 13098, 'name': 'Painweaver Band', 'enchant': None, 'gains': [-0.001, -0.001], 'mean': -0.001, 'threat': [100.0, 100.0], 'dtps': [50.0, 50.0]}]}"
+  },
+  "tank keep-on-tie: a second keep of the same make gives the same file bytes": {
+   "ok": true,
+   "detail": ""
+  },
+  "tank keep-on-tie: +0.5% on both seeds replaces the base": {
+   "ok": true,
+   "detail": ""
+  },
+  "tank keep-on-tie: a base the rules refuse is not kept": {
+   "ok": true,
+   "detail": "[\"slot 11 Legionnaire's Band: not in Easy Pre-BiS\"]"
+  },
+  "tank keep-on-tie: a made set equal to the base": {
+   "ok": true,
+   "detail": ""
+  }
+ }
+}

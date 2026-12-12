@@ -1,0 +1,57 @@
+{
+ "fails": [],
+ "tests": {
+  "confirm: a change ahead on both seeds by 0.2%+ stands": {
+   "ok": true,
+   "detail": "{'item': 'Backwood Helm', 'own': 'Arcanum of Rapidity', 'changes': [{'to': 'Lesser Arcane Amalgamation', 'to_id': 1483, 'own_id': 2543, 'maps': ['raced'], 'gain_seed1': 0.003, 'gain_seed2': 0.0025, 'mean': 0.00275, 'stands': True, 'kind': 'two enchants'}]}"
+  },
+  "confirm: a change ahead on one seed only does not stand": {
+   "ok": true,
+   "detail": "{'item': 'Cape of the Black Baron', 'own': 'Enchant Cloak - Agility', 'changes': [{'to': 'Enchant Cloak - Minor Agility', 'to_id': 247, 'own_id': 7667, 'maps': ['raced'], 'gain_seed1': 0.003, 'gain_seed2': -0.0005, 'mean': 0.00125, 'stands': False, 'kind': 'two enchants'}]}"
+  },
+  "confirm: a change under the 0.2% bar does not stand": {
+   "ok": true,
+   "detail": "{'item': 'Shadowcraft Tunic', 'own': 'Enchant Chest - Lesser Intellect', 'changes': [{'to': 'Enchant Chest - Minor Intellect', 'to_id': 24, 'own_id': 246, 'maps': ['raced'], 'gain_seed1': 0.001, 'gain_seed2': 0.0012, 'mean': 0.0011, 'stands': False, 'kind': 'two enchants'}]}"
+  },
+  "confirm: a slot the map leaves alone holds its own enchant": {
+   "ok": true,
+   "detail": ""
+  },
+  "confirm: the stat map holds the own enchants": {
+   "ok": true,
+   "detail": ""
+  },
+  "confirm: from none, +0.02% stays empty, the record keeps the enchant and both gains": {
+   "ok": true,
+   "detail": "{'item': 'Bracers of the Eclipse', 'own': None, 'changes': [{'to': 'Enchant Bracer - Lesser Strength', 'to_id': 823, 'own_id': 0, 'maps': ['raced'], 'gain_seed1': 0.0002, 'gain_seed2': 0.0002, 'mean': 0.0002, 'stands': False, 'kind': 'from none'}]}"
+  },
+  "confirm: an own enchant out of the pool gets no confirm and no hold": {
+   "ok": true,
+   "detail": "{'item': 'Backwood Helm', 'own': 'Enchant Necklace - Healing Power', 'why': 'old enchant not in the pool: no confirm'}"
+  },
+  "apply_hold: a kept item wears the held enchant": {
+   "ok": true,
+   "detail": ""
+  },
+  "apply_hold: another item in the slot keeps its enchant": {
+   "ok": true,
+   "detail": ""
+  },
+  "keep-on-tie: a new main +0.05% keeps the pushed set": {
+   "ok": true,
+   "detail": "{'result': 'the pushed set is kept', 'gains': [0.0005, 0.0005], 'swaps': [{'slot': 0, 'item': 4124, 'name': 'Cap of Harmony', 'enchant': None, 'gains': [0.0, 0.0], 'mean': 0.0}]}"
+  },
+  "keep-on-tie: a second make of the kept list gives the same file bytes": {
+   "ok": true,
+   "detail": ""
+  },
+  "keep-on-tie: a new main +0.5% on both seeds replaces the pushed set": {
+   "ok": true,
+   "detail": "the new main replaces the pushed set"
+  },
+  "keep-on-tie: a pushed set the rules refuse is not kept (even when the new main is behind)": {
+   "ok": true,
+   "detail": "slot 0 Black Dragonscale Helm: not in Easy Pre-BiS"
+  }
+ }
+}
