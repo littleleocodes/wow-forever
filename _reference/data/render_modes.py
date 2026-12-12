@@ -2612,6 +2612,8 @@ def class_pages(cls):
                 sys.path.insert(0, str(HERE / "raidsim"))
                 import consumables_section as CS
                 text = CS.apply(text, src.relative_to(ROOT).as_posix())
+                import page_layout as PL   # (2026-12-12) the layout pass after it: _reference/data/page_layout.py
+                text = PL.apply(text)
             src.write_text(text, encoding="utf-8")
         idx = [f"# {cls.capitalize()} — {SM.MODE_TITLE[mode]}", "", f"[{cls.capitalize()}](../README.md) > {SM.MODE_TITLE[mode]}", ""]
         if mode == "raid" and raid_pending(cls):
