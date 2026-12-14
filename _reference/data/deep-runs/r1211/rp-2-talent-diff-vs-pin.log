@@ -1,0 +1,53 @@
+druid/Berserk                     1300380 71309 [] -> 71427 ['50', '15', '15']: not in the simulator | pin None head same
+druid/Berserk                     1335469 71309 [] -> 71427 ['500', '150', '25']: not in the simulator | pin None head same
+druid/Bloom                       1296356 71309 [] -> 71427 ['1', '0']: not in the simulator | pin None head same
+druid/Lacerate                     414644 71309 ['10', '10'] -> 71427 ['10', '20']: IN THE PIN | pin ['10', '20'] head same
+druid/Lacerate                    1235826 71309 ['12', '10'] -> 71427 ['12', '20']: IN THE PIN | pin ['12', '20'] head same
+druid/Lacerate                    1235827 71309 ['15', '10'] -> 71427 ['15', '20']: IN THE PIN | pin ['15', '20'] head same
+druid/Lacerate                    1328616 71309 ['6', '10'] -> 71427 ['6', '20']: IN THE PIN | pin ['6', '20'] head same
+druid/Lacerate                    1328617 71309 ['4', '10'] -> 71427 ['4', '20']: IN THE PIN | pin ['4', '20'] head same
+druid/Moonkin Form                1283810 71309 [] -> 71427 ['0']: not in the simulator | pin None head same
+hunter/Frenzy                     1321907 71309 ['20'] -> 71427 ['150', '20']: not in the simulator | pin None head same
+hunter/Lone Wolf                   415370 71309 ['20', '20'] -> 71427 ['15', '15']: IN THE PIN | pin ['15', '15'] head same
+hunter/Strider Kick               1317257 71309 ['0', '100', '30'] -> 71427 ['0', '100', '30']: no effect change (tooltip only)
+hunter/Summon Hawk                1293241 71309 ['32', '0', '2', '5'] -> 71427 ['24', '0', '2', '4']: IN THE PIN | pin ['24', '0', '2', '4'] head same
+hunter/Summon Hawk                1293525 71309 ['47', '0', '2', '5'] -> 71427 ['35', '0', '2', '4']: IN THE PIN | pin ['35', '0', '2', '4'] head same
+hunter/Summon Hawk                1293526 71309 ['85', '0', '2', '5'] -> 71427 ['64', '0', '2', '4']: IN THE PIN | pin ['64', '0', '2', '4'] head same
+hunter/Summon Hawk                1293527 71309 ['108', '0', '2', '5'] -> 71427 ['81', '0', '2', '4']: IN THE PIN | pin ['81', '0', '2', '4'] head same
+hunter/Trueshot Aura                19506 71309 ['50'] -> 71427 ['45']: IN THE PIN | pin ['45'] head same
+hunter/Trueshot Aura                20905 71309 ['75'] -> 71427 ['65']: IN THE PIN | pin ['65'] head same
+hunter/Trueshot Aura                20906 71309 ['100'] -> 71427 ['90']: IN THE PIN | pin ['90'] head same
+hunter/Trueshot Aura              1299346 71309 ['20'] -> 71427 ['15']: IN THE PIN | pin ['15'] head same
+hunter/Trueshot Aura              1299348 71309 ['35'] -> 71427 ['30']: IN THE PIN | pin ['30'] head same
+mage/Arcane Wrath                 1280471 71309 ['20'] -> 71427 ['25']: not in the simulator | pin None head same
+paladin/Holy Shield                 20925 71309 ['30', '75', '1'] -> 71427 ['30', '62', '1']: IN THE PIN | pin ['30', '62', '1'] head same
+paladin/Holy Shield                 20927 71309 ['30', '110', '1'] -> 71427 ['30', '90', '1']: IN THE PIN | pin ['30', '90', '1'] head same
+paladin/Holy Shield                 20928 71309 ['30', '153', '1'] -> 71427 ['30', '125', '1']: IN THE PIN | pin ['30', '125', '1'] head same
+paladin/Holy Shield                456544 71309 ['0'] -> 71427 ['0']: IN THE PIN | pin ['0'] head same
+paladin/Holy Shield               1239570 71309 ['30', '221', '1'] -> 71427 ['30', '181', '1']: IN THE PIN | pin ['30', '181', '1'] head same
+paladin/Holy Shock                  25903 71309 ['320'] -> 71427 ['384']: IN THE PIN | pin ['384'] head same
+paladin/Holy Shock                  25913 71309 ['230'] -> 71427 ['276']: IN THE PIN | pin ['276'] head same
+paladin/Holy Shock                  25914 71309 ['156'] -> 71427 ['187']: IN THE PIN | pin ['187'] head same
+paladin/Holy Shock                1311605 71309 ['114'] -> 71427 ['137']: IN THE PIN | pin ['137'] head same
+paladin/Oath of Light             1328548 71309 ['0', '0', '0'] -> 71427 ['0', '0', '0']: IN THE PIN | pin ['0', '0', '0'] head same
+priest/Shadow Weaving               15258 71309 ['2'] -> 71427 ['3']: IN THE PIN | pin ['3'] head same
+rogue/Boot Knife                  1329285 71309 ['2', '0'] -> 71427 ['2', '0', '-10']: IN THE PIN | pin ['2', '0', '-10'] head same
+rogue/Boot Knife                  1329286 71309 ['100', '2'] -> 71427 ['100', '2', '-10']: IN THE PIN | pin ['100', '2', '-10'] head same
+rogue/Hemorrhage                    16511 71309 ['0', '1', '15', '100', '145'] -> 71427 ['0', '1', '40', '145', '210']: IN THE PIN | pin ['0', '1', '40', '145', '210'] head same
+rogue/Mutilate                     399956 71309 ['2', '0', '0', '20'] -> 71427 ['2', '0', '0', '50']: IN THE PIN | pin ['2', '0', '0', '50'] head same
+rogue/Mutilate                     399960 71309 ['44', '90'] -> 71427 ['44', '100']: IN THE PIN | pin ['44', '100'] head same
+rogue/Mutilate                     399961 71309 ['44', '90'] -> 71427 ['44', '100']: IN THE PIN | pin ['44', '100'] head same
+rogue/Mutilate                    1241582 71309 ['2', '0', '0', '20'] -> 71427 ['2', '0', '0', '50']: IN THE PIN | pin ['2', '0', '0', '50'] head same
+rogue/Mutilate                    1241584 71309 ['2', '0', '0', '20'] -> 71427 ['2', '0', '0', '50']: IN THE PIN | pin ['2', '0', '0', '50'] head same
+rogue/Mutilate                    1241585 71309 ['63', '90'] -> 71427 ['63', '100']: IN THE PIN | pin ['63', '100'] head same
+rogue/Mutilate                    1241586 71309 ['88', '90'] -> 71427 ['88', '100']: IN THE PIN | pin ['88', '100'] head same
+rogue/Mutilate                    1241588 71309 ['63', '90'] -> 71427 ['63', '100']: IN THE PIN | pin ['63', '100'] head same
+rogue/Mutilate                    1241590 71309 ['88', '90'] -> 71427 ['88', '100']: IN THE PIN | pin ['88', '100'] head same
+shaman/Call of Thunder              16120 71309 ['5'] -> 71427 ['5', '-50']: IN THE PIN | pin ['5', '-50'] head same
+shaman/Maelstrom Weapon            408498 71309 ['20', '2', '5'] -> 71427 ['20', '2', '5', '9', '15']: IN THE PIN | pin ['20', '2', '5', '9', '15'] head same
+shaman/Maelstrom Weapon            408505 71309 ['-20', '-20'] -> 71427 ['-20', '-20', '15']: IN THE PIN | pin ['-20', '-20', '15'] head same
+warrior/Enrage                    1288972 71309 ['10', '30'] -> 71427 ['10', '15']: not in the simulator | pin None head same
+warrior/Enrage                    1303979 71309 ['250', '50', '0'] -> 71427 ['500', '50', '0']: not in the simulator | pin None head same
+warrior/Enrage                    1311115 71309 [] -> 71427 ['50', '500', '15', '200']: not in the simulator | pin None head same
+warrior/Mortal Strike             1300436 71309 [] -> 71427 ['300', '-25']: not in the simulator | pin None head same
+warrior/Mortal Strike             1308857 71309 [] -> 71427 ['200', '-50']: not in the simulator | pin None head same
