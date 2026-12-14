@@ -1,0 +1,488 @@
+{
+ "made": "2026-12-14",
+ "db_old": "_reference/data/deep-runs/r1211/rp3-db/db_old.json",
+ "db_new": "_reference/data/deep-runs/r1211/rp3-db/db_new.json",
+ "counts": {
+  "changed_items": {
+   "proc": 46,
+   "MC-left": 11,
+   "stats/area": 8,
+   "phase": 21,
+   "new-code-effect": 5
+  },
+  "files_touched": 71,
+  "remade": 87,
+  "touched_not_remade": 1,
+  "state_keys": 27
+ },
+ "files": {
+  "druid-feral-combat-tank-bis": [
+   "new-code-effect: Prism of Duality",
+   "proc: Abysswalker Greathammer",
+   "proc: Prism of Duality",
+   "stats/area: Eskhandar's Collar",
+   "stats/area: Eskhandar's Pelt"
+  ],
+  "druid-restoration-bis": [
+   "phase: Shackles of Lost Sisters"
+  ],
+  "hunter-beast-mastery-bis-nopvp": [
+   "stats/area: Eskhandar's Pelt"
+  ],
+  "hunter-beast-mastery-bis-rank": [
+   "stats/area: Eskhandar's Pelt"
+  ],
+  "hunter-beast-mastery-bis": [
+   "stats/area: Eskhandar's Pelt"
+  ],
+  "hunter-hybrid-beast-mastery-marksmanship-bis-nopvp": [
+   "stats/area: Eskhandar's Pelt"
+  ],
+  "hunter-hybrid-beast-mastery-marksmanship-bis-rank": [
+   "stats/area: Eskhandar's Pelt"
+  ],
+  "hunter-hybrid-beast-mastery-marksmanship-bis": [
+   "stats/area: Eskhandar's Pelt"
+  ],
+  "hunter-hybrid-beast-mastery-survival-bis-nopvp": [
+   "proc: Deathbringer",
+   "stats/area: Eskhandar's Pelt"
+  ],
+  "hunter-hybrid-beast-mastery-survival-bis-rank": [
+   "stats/area: Eskhandar's Pelt"
+  ],
+  "hunter-hybrid-beast-mastery-survival-bis": [
+   "proc: Deathbringer",
+   "stats/area: Eskhandar's Pelt"
+  ],
+  "hunter-survival-bis-nopvp": [
+   "proc: Deathbringer",
+   "proc: Eskhandar's Left Claw",
+   "stats/area: Eskhandar's Left Claw",
+   "stats/area: Eskhandar's Pelt"
+  ],
+  "hunter-survival-bis-rank": [
+   "stats/area: Eskhandar's Pelt"
+  ],
+  "hunter-survival-bis": [
+   "proc: Deathbringer",
+   "proc: Eskhandar's Left Claw",
+   "stats/area: Eskhandar's Left Claw",
+   "stats/area: Eskhandar's Pelt"
+  ],
+  "mage-arcane-bis-nopvp": [
+   "phase: Black Court Bindings"
+  ],
+  "mage-fire-bis-nopvp": [
+   "phase: Black Court Bindings"
+  ],
+  "mage-fire-bis-rank": [
+   "phase: Black Court Bindings"
+  ],
+  "mage-fire-bis": [
+   "phase: Black Court Bindings"
+  ],
+  "mage-frost-bis-nopvp": [
+   "new-code-effect: Prism of Duality",
+   "proc: Prism of Duality"
+  ],
+  "mage-frost-bis-rank": [
+   "new-code-effect: Prism of Duality",
+   "proc: Prism of Duality"
+  ],
+  "mage-frost-bis": [
+   "new-code-effect: Prism of Duality",
+   "proc: Prism of Duality"
+  ],
+  "mage-hybrid-arcane-frost-bis-nopvp": [
+   "new-code-effect: Prism of Duality",
+   "proc: Prism of Duality"
+  ],
+  "mage-hybrid-arcane-frost-bis-rank": [
+   "new-code-effect: Prism of Duality",
+   "proc: Prism of Duality"
+  ],
+  "mage-hybrid-arcane-frost-bis": [
+   "new-code-effect: Prism of Duality",
+   "proc: Prism of Duality"
+  ],
+  "mage-hybrid-fire-frost-bis-nopvp": [
+   "new-code-effect: Prism of Duality",
+   "phase: Black Court Bindings",
+   "proc: Prism of Duality"
+  ],
+  "mage-hybrid-fire-frost-bis-rank": [
+   "phase: Black Court Bindings"
+  ],
+  "mage-hybrid-fire-frost-bis": [
+   "phase: Black Court Bindings"
+  ],
+  "paladin-hybrid-holy-retribution-bis-nopvp": [
+   "new-code-effect: Prism of Duality",
+   "phase: Vambraces of Echoing Stone",
+   "proc: Prism of Duality"
+  ],
+  "paladin-hybrid-holy-retribution-bis-rank": [
+   "new-code-effect: Prism of Duality",
+   "phase: Vambraces of Echoing Stone",
+   "proc: Prism of Duality"
+  ],
+  "paladin-hybrid-holy-retribution-bis": [
+   "new-code-effect: Prism of Duality",
+   "phase: Vambraces of Echoing Stone",
+   "proc: Prism of Duality"
+  ],
+  "paladin-hybrid-protection-retribution-bis-nopvp": [
+   "new-code-effect: Prism of Duality",
+   "phase: Vambraces of Echoing Stone",
+   "proc: Abysswalker Greathammer",
+   "proc: Prism of Duality"
+  ],
+  "paladin-hybrid-protection-retribution-bis-rank": [
+   "new-code-effect: Prism of Duality",
+   "phase: Vambraces of Echoing Stone",
+   "proc: Prism of Duality"
+  ],
+  "paladin-hybrid-protection-retribution-bis": [
+   "new-code-effect: Prism of Duality",
+   "phase: Vambraces of Echoing Stone",
+   "proc: Abysswalker Greathammer",
+   "proc: Prism of Duality"
+  ],
+  "paladin-hybrid-protection-retribution-prebis-nopvp": [
+   "proc: Destiny"
+  ],
+  "paladin-hybrid-protection-retribution-prebis-rank": [
+   "proc: Destiny"
+  ],
+  "paladin-hybrid-protection-retribution-prebis": [
+   "proc: Destiny"
+  ],
+  "paladin-retribution-bis-nopvp": [
+   "new-code-effect: Prism of Duality",
+   "phase: Vambraces of Echoing Stone",
+   "proc: Abysswalker Greathammer",
+   "proc: Prism of Duality"
+  ],
+  "paladin-retribution-bis-rank": [
+   "new-code-effect: Prism of Duality",
+   "phase: Vambraces of Echoing Stone",
+   "proc: Prism of Duality"
+  ],
+  "paladin-retribution-bis": [
+   "new-code-effect: Prism of Duality",
+   "phase: Vambraces of Echoing Stone",
+   "proc: Abysswalker Greathammer",
+   "proc: Prism of Duality"
+  ],
+  "paladin-retribution-prebis-nopvp": [
+   "proc: Destiny"
+  ],
+  "paladin-retribution-prebis": [
+   "proc: Destiny"
+  ],
+  "priest-discipline-bis": [
+   "phase: Shackles of Lost Sisters",
+   "stats/area: Moonwoven Leggings"
+  ],
+  "priest-holy-bis": [
+   "phase: Shackles of Lost Sisters",
+   "stats/area: Moonwoven Leggings"
+  ],
+  "priest-shadow-bis-nopvp": [
+   "phase: Leggings of Overwhelming Power"
+  ],
+  "priest-shadow-bis-rank": [
+   "phase: Leggings of Overwhelming Power"
+  ],
+  "priest-shadow-bis": [
+   "phase: Leggings of Overwhelming Power"
+  ],
+  "rogue-combat-bis-nopvp": [
+   "stats/area: Stillwater Striders"
+  ],
+  "rogue-hybrid-assassination-combat-bis-nopvp": [
+   "stats/area: Stillwater Striders"
+  ],
+  "rogue-hybrid-assassination-combat-bis-raid": [
+   "MC-left: Quick Strike Ring"
+  ],
+  "rogue-hybrid-assassination-combat-bis-rank": [
+   "stats/area: Stillwater Striders"
+  ],
+  "rogue-hybrid-assassination-combat-bis": [
+   "stats/area: Stillwater Striders"
+  ],
+  "rogue-hybrid-assassination-subtlety-bis-nopvp": [
+   "stats/area: Stillwater Striders"
+  ],
+  "shaman-elemental-bis-rank": [
+   "phase: Vambraces of Echoing Stone"
+  ],
+  "shaman-elemental-bis": [
+   "phase: Vambraces of Echoing Stone"
+  ],
+  "shaman-elemental-prebis-nopvp": [
+   "proc: Hand of Edward the Odd"
+  ],
+  "shaman-hybrid-elemental-enhancement-bis-nopvp": [
+   "phase: Vambraces of Echoing Stone",
+   "proc: Abysswalker Greathammer"
+  ],
+  "shaman-restoration-bis": [
+   "phase: Shackles of Lost Sisters"
+  ],
+  "warlock-affliction-bis-nopvp": [
+   "phase: Leggings of Overwhelming Power"
+  ],
+  "warlock-affliction-bis-rank": [
+   "phase: Leggings of Overwhelming Power"
+  ],
+  "warlock-affliction-bis": [
+   "phase: Leggings of Overwhelming Power"
+  ],
+  "warlock-destruction-bis-nopvp": [
+   "phase: Black Court Bindings"
+  ],
+  "warlock-destruction-bis-rank": [
+   "phase: Black Court Bindings"
+  ],
+  "warlock-destruction-bis": [
+   "phase: Black Court Bindings"
+  ],
+  "warlock-hybrid-affliction-destruction-bis-nopvp": [
+   "phase: Leggings of Overwhelming Power"
+  ],
+  "warlock-hybrid-affliction-destruction-bis-rank": [
+   "phase: Leggings of Overwhelming Power"
+  ],
+  "warlock-hybrid-affliction-destruction-bis": [
+   "phase: Leggings of Overwhelming Power"
+  ],
+  "warrior-arms-bis-nopvp": [
+   "proc: Destiny"
+  ],
+  "warrior-arms-bis": [
+   "proc: Destiny"
+  ],
+  "warrior-arms-prebis-nopvp": [
+   "proc: Destiny"
+  ],
+  "warrior-arms-prebis": [
+   "proc: Destiny"
+  ],
+  "warrior-fury-two-hander-prebis": [
+   "proc: Destiny"
+  ]
+ },
+ "remade": {
+  "hunter-beast-mastery-bis": "make_lists hunter --spec 'Beast Mastery' --only bis",
+  "hunter-beast-mastery-bis-nopvp": "make_lists hunter --spec 'Beast Mastery' --only bis",
+  "hunter-beast-mastery-bis-rank": "make_lists hunter --spec 'Beast Mastery' --only bis",
+  "hunter-hybrid-beast-mastery-marksmanship-bis": "make_lists hunter --spec 'Hybrid Beast Mastery/Marksmanship' --only bis",
+  "hunter-hybrid-beast-mastery-marksmanship-bis-nopvp": "make_lists hunter --spec 'Hybrid Beast Mastery/Marksmanship' --only bis",
+  "hunter-hybrid-beast-mastery-marksmanship-bis-rank": "make_lists hunter --spec 'Hybrid Beast Mastery/Marksmanship' --only bis",
+  "hunter-hybrid-beast-mastery-survival-bis": "make_lists hunter --spec 'Hybrid Beast Mastery/Survival' --only bis",
+  "hunter-hybrid-beast-mastery-survival-bis-nopvp": "make_lists hunter --spec 'Hybrid Beast Mastery/Survival' --only bis",
+  "hunter-hybrid-beast-mastery-survival-bis-rank": "make_lists hunter --spec 'Hybrid Beast Mastery/Survival' --only bis",
+  "hunter-survival-bis": "make_lists hunter --spec 'Survival' --only bis",
+  "hunter-survival-bis-nopvp": "make_lists hunter --spec 'Survival' --only bis",
+  "hunter-survival-bis-rank": "make_lists hunter --spec 'Survival' --only bis",
+  "mage-fire-bis": "make_lists mage --spec 'Fire' --only bis",
+  "mage-fire-bis-nopvp": "make_lists mage --spec 'Fire' --only bis",
+  "mage-fire-bis-rank": "make_lists mage --spec 'Fire' --only bis",
+  "mage-frost-bis": "make_lists mage --spec 'Frost' --only bis",
+  "mage-frost-bis-nopvp": "make_lists mage --spec 'Frost' --only bis",
+  "mage-frost-bis-rank": "make_lists mage --spec 'Frost' --only bis",
+  "mage-hybrid-arcane-frost-bis": "make_lists mage --spec 'Hybrid Arcane/Frost' --only bis",
+  "mage-hybrid-arcane-frost-bis-nopvp": "make_lists mage --spec 'Hybrid Arcane/Frost' --only bis",
+  "mage-hybrid-arcane-frost-bis-rank": "make_lists mage --spec 'Hybrid Arcane/Frost' --only bis",
+  "mage-hybrid-fire-frost-bis": "make_lists mage --spec 'Hybrid Fire/Frost' --only bis",
+  "mage-hybrid-fire-frost-bis-nopvp": "make_lists mage --spec 'Hybrid Fire/Frost' --only bis",
+  "mage-hybrid-fire-frost-bis-rank": "make_lists mage --spec 'Hybrid Fire/Frost' --only bis",
+  "paladin-hybrid-holy-retribution-bis": "make_lists paladin --spec 'Hybrid Holy/Retribution' --only bis",
+  "paladin-hybrid-holy-retribution-bis-nopvp": "make_lists paladin --spec 'Hybrid Holy/Retribution' --only bis",
+  "paladin-hybrid-holy-retribution-bis-rank": "make_lists paladin --spec 'Hybrid Holy/Retribution' --only bis",
+  "paladin-hybrid-protection-retribution-bis": "make_lists paladin --spec 'Hybrid Protection/Retribution' --only bis",
+  "paladin-hybrid-protection-retribution-bis-nopvp": "make_lists paladin --spec 'Hybrid Protection/Retribution' --only bis",
+  "paladin-hybrid-protection-retribution-bis-rank": "make_lists paladin --spec 'Hybrid Protection/Retribution' --only bis",
+  "paladin-retribution-bis": "make_lists paladin --spec 'Retribution' --only bis",
+  "paladin-retribution-bis-nopvp": "make_lists paladin --spec 'Retribution' --only bis",
+  "paladin-retribution-bis-rank": "make_lists paladin --spec 'Retribution' --only bis",
+  "priest-shadow-bis": "make_lists priest --spec 'Shadow' --only bis",
+  "priest-shadow-bis-nopvp": "make_lists priest --spec 'Shadow' --only bis",
+  "priest-shadow-bis-rank": "make_lists priest --spec 'Shadow' --only bis",
+  "rogue-hybrid-assassination-combat-bis": "make_lists rogue --spec 'Hybrid Assassination/Combat' --only bis",
+  "rogue-hybrid-assassination-combat-bis-nopvp": "make_lists rogue --spec 'Hybrid Assassination/Combat' --only bis",
+  "rogue-hybrid-assassination-combat-bis-rank": "make_lists rogue --spec 'Hybrid Assassination/Combat' --only bis",
+  "shaman-elemental-bis": "make_lists shaman --spec 'Elemental' --only bis",
+  "shaman-elemental-bis-nopvp": "make_lists shaman --spec 'Elemental' --only bis",
+  "shaman-elemental-bis-rank": "make_lists shaman --spec 'Elemental' --only bis",
+  "warlock-affliction-bis": "make_lists warlock --spec 'Affliction' --only bis",
+  "warlock-affliction-bis-nopvp": "make_lists warlock --spec 'Affliction' --only bis",
+  "warlock-affliction-bis-rank": "make_lists warlock --spec 'Affliction' --only bis",
+  "warlock-destruction-bis": "make_lists warlock --spec 'Destruction' --only bis",
+  "warlock-destruction-bis-nopvp": "make_lists warlock --spec 'Destruction' --only bis",
+  "warlock-destruction-bis-rank": "make_lists warlock --spec 'Destruction' --only bis",
+  "warlock-hybrid-affliction-destruction-bis": "make_lists warlock --spec 'Hybrid Affliction/Destruction' --only bis",
+  "warlock-hybrid-affliction-destruction-bis-nopvp": "make_lists warlock --spec 'Hybrid Affliction/Destruction' --only bis",
+  "warlock-hybrid-affliction-destruction-bis-rank": "make_lists warlock --spec 'Hybrid Affliction/Destruction' --only bis",
+  "warrior-arms-bis": "make_lists warrior --spec 'Arms' --only bis",
+  "warrior-arms-bis-nopvp": "make_lists warrior --spec 'Arms' --only bis",
+  "warrior-arms-bis-rank": "make_lists warrior --spec 'Arms' --only bis",
+  "paladin-retribution-prebis": "make_lists paladin --spec 'Retribution' --only prebis",
+  "paladin-retribution-prebis-nopvp": "make_lists paladin --spec 'Retribution' --only prebis",
+  "paladin-retribution-prebis-rank": "make_lists paladin --spec 'Retribution' --only prebis",
+  "paladin-hybrid-protection-retribution-prebis": "make_lists paladin --spec 'Hybrid Protection/Retribution' --only prebis",
+  "paladin-hybrid-protection-retribution-prebis-nopvp": "make_lists paladin --spec 'Hybrid Protection/Retribution' --only prebis",
+  "paladin-hybrid-protection-retribution-prebis-rank": "make_lists paladin --spec 'Hybrid Protection/Retribution' --only prebis",
+  "warrior-arms-prebis": "make_lists warrior --spec 'Arms' --only prebis",
+  "warrior-arms-prebis-nopvp": "make_lists warrior --spec 'Arms' --only prebis",
+  "warrior-arms-prebis-rank": "make_lists warrior --spec 'Arms' --only prebis",
+  "warrior-fury-two-hander-prebis": "make_lists --variant warrior:2h",
+  "mage-arcane-bis-nopvp": "make_lists mage --spec 'Arcane' --only bis --phases nopvp,rank",
+  "mage-arcane-bis-rank": "make_lists mage --spec 'Arcane' --only bis --phases nopvp,rank",
+  "rogue-combat-bis-nopvp": "make_lists rogue --spec 'Combat' --only bis --phases nopvp,rank",
+  "rogue-combat-bis-rank": "make_lists rogue --spec 'Combat' --only bis --phases nopvp,rank",
+  "rogue-hybrid-assassination-subtlety-bis-nopvp": "make_lists rogue --spec 'Hybrid Assassination/Subtlety' --only bis --phases nopvp,rank",
+  "rogue-hybrid-assassination-subtlety-bis-rank": "make_lists rogue --spec 'Hybrid Assassination/Subtlety' --only bis --phases nopvp,rank",
+  "shaman-hybrid-elemental-enhancement-bis-nopvp": "make_lists shaman --spec 'Hybrid Elemental/Enhancement' --only bis --phases nopvp,rank",
+  "shaman-hybrid-elemental-enhancement-bis-rank": "make_lists shaman --spec 'Hybrid Elemental/Enhancement' --only bis --phases nopvp,rank",
+  "shaman-elemental-prebis-nopvp": "make_lists shaman --spec 'Elemental' --only prebis --phases nopvp,rank",
+  "shaman-elemental-prebis-rank": "make_lists shaman --spec 'Elemental' --only prebis --phases nopvp,rank",
+  "priest-holy-bis": "heal_gear --fresh --tiers bis",
+  "druid-restoration-bis": "heal_gear --fresh --tiers bis",
+  "shaman-restoration-bis": "heal_gear --fresh --tiers bis",
+  "priest-discipline-bis": "heal_gear --fresh --tiers bis",
+  "druid-feral-combat-tank-dungeon": "tank_gear --tiers dungeon,prebis,bis --fresh-standard",
+  "druid-feral-combat-tank-prebis": "tank_gear --tiers dungeon,prebis,bis --fresh-standard",
+  "druid-feral-combat-tank-bis": "tank_gear --tiers dungeon,prebis,bis --fresh-standard",
+  "warrior-protection-dungeon": "tank_gear --tiers dungeon,prebis,bis --fresh-standard",
+  "warrior-protection-prebis": "tank_gear --tiers dungeon,prebis,bis --fresh-standard",
+  "warrior-protection-bis": "tank_gear --tiers dungeon,prebis,bis --fresh-standard",
+  "paladin-protection-dungeon": "tank_gear --tiers dungeon,prebis,bis --fresh-standard",
+  "paladin-protection-prebis": "tank_gear --tiers dungeon,prebis,bis --fresh-standard",
+  "paladin-protection-bis": "tank_gear --tiers dungeon,prebis,bis --fresh-standard"
+ },
+ "remade_files": [
+  "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/hunter-beast-mastery-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-marksmanship-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/hunter-hybrid-beast-mastery-survival-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/hunter-survival-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/mage-fire-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/mage-frost-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-arcane-frost-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/mage-hybrid-fire-frost-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-holy-retribution-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/priest-shadow-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-combat-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-combat-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-combat-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warlock-affliction-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warlock-destruction-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warlock-hybrid-affliction-destruction-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-prebis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-prebis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-retribution-prebis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-prebis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-prebis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-hybrid-protection-retribution-prebis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warrior-arms-prebis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warrior-fury-two-hander-prebis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/mage-arcane-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/rogue-combat-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/rogue-hybrid-assassination-subtlety-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/shaman-hybrid-elemental-enhancement-bis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/shaman-hybrid-elemental-enhancement-bis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis-nopvp.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/shaman-elemental-prebis-rank.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/priest-holy-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/druid-restoration-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-dungeon.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-prebis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-tank-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-dungeon.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-prebis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/warrior-protection-bis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-dungeon.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-prebis.gear.json",
+  "_reference/data/raidsim/gear_sets/forever/tiers/paladin-protection-bis.gear.json"
+ ],
+ "touched_not_remade": [
+  "rogue-hybrid-assassination-combat-bis-raid"
+ ],
+ "state_keys": [
+  "hunter|Beast Mastery|true@bis",
+  "hunter|Hybrid Beast Mastery/Marksmanship|true@bis",
+  "hunter|Hybrid Beast Mastery/Survival|true@bis",
+  "hunter|Survival|true@bis",
+  "mage|Fire|true@bis",
+  "mage|Frost|true@bis",
+  "mage|Hybrid Arcane/Frost|true@bis",
+  "mage|Hybrid Fire/Frost|true@bis",
+  "paladin|Hybrid Holy/Retribution|true@bis",
+  "paladin|Hybrid Protection/Retribution|true@bis",
+  "paladin|Retribution|true@bis",
+  "priest|Shadow|true@bis",
+  "rogue|Hybrid Assassination/Combat|true@bis",
+  "shaman|Elemental|true@bis",
+  "warlock|Affliction|true@bis",
+  "warlock|Destruction|true@bis",
+  "warlock|Hybrid Affliction/Destruction|true@bis",
+  "warrior|Arms|true@bis",
+  "paladin|Retribution|true@prebis",
+  "paladin|Hybrid Protection/Retribution|true@prebis",
+  "warrior|Arms|true@prebis",
+  "warrior|Fury two-hander|true",
+  "mage|Arcane|nopvp@bis",
+  "rogue|Combat|nopvp@bis",
+  "rogue|Hybrid Assassination/Subtlety|nopvp@bis",
+  "shaman|Hybrid Elemental/Enhancement|nopvp@bis",
+  "shaman|Elemental|nopvp@prebis"
+ ]
+}

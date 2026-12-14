@@ -1,0 +1,99 @@
+{
+ "enchants": {
+  "2504": [
+   {
+    "name": "Enchant Weapon - Spell Power",
+    "type": 13,
+    "phase": 1,
+    "kinds": [
+     [
+      "new_raid",
+      "The Barrow Deeps"
+     ],
+     [
+      "new_raid",
+      "Hyjal Summit"
+     ]
+    ],
+    "lists": {
+     "bis": true,
+     "prebis": false,
+     "dungeon": false
+    }
+   }
+  ],
+  "7659": [
+   {
+    "name": "Enchant Off-Hand - Superior Intellect",
+    "type": 13,
+    "phase": 1,
+    "kinds": [
+     [
+      "quest",
+      "Dust to Dust"
+     ]
+    ],
+    "lists": {
+     "bis": true,
+     "prebis": true,
+     "dungeon": true
+    }
+   }
+  ],
+  "7660": [
+   {
+    "name": "Enchant Off-Hand - Excellent Spirit",
+    "type": 13,
+    "phase": 1,
+    "kinds": [
+     [
+      "quest",
+      "Dust to Dust"
+     ]
+    ],
+    "lists": {
+     "bis": true,
+     "prebis": true,
+     "dungeon": true
+    }
+   }
+  ],
+  "7663": [
+   {
+    "name": "Enchant Shield - Excellent Stamina",
+    "type": 13,
+    "phase": 1,
+    "kinds": [
+     [
+      "quest",
+      "Dust to Dust"
+     ]
+    ],
+    "lists": {
+     "bis": true,
+     "prebis": true,
+     "dungeon": true
+    }
+   }
+  ],
+  "7664": [
+   {
+    "name": "Enchant Shield - Critical Strike",
+    "type": 13,
+    "phase": 1,
+    "kinds": [
+     [
+      "quest",
+      "Dust to Dust"
+     ]
+    ],
+    "lists": {
+     "bis": true,
+     "prebis": true,
+     "dungeon": true
+    }
+   }
+  ]
+ },
+ "stop": []
+}

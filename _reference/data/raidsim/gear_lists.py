@@ -401,6 +401,8 @@ ENCHANT_KINDS = [
     ("craft", TRUE2, "a crafted modifier (kits, scopes, spurs) not taught by a trainer", "database crafted"),
     ("vetted", TRUE2, "no source in the database, used by a pre-raid preset on that kind of item", "the simulator's presets"),
     ("onyxia", BIS, "a formula from Onyxia's Lair", "database drop zone"),
+    ("new_raid", BIS, "a formula from The Barrow Deeps or Hyjal Summit, the live raids since 2026-12-09 (re-pin step 3, 2026-12-14: Enchant "
+     "Weapon - Spell Power's drops there had read as a dungeon's; the Delegator: True BiS only, as the raids' items)", "database drop zone"),
     ("molten_core", NONE, "Molten Core's formulas (Enchant Weapon - Spell Power 2504, - Healing Power 2505)", "database drop zone"),
     ("later", NONE, "later content (phase 2, Zul'Gurub, Naxxramas, Ahn'Qiraj's formulas: gear_tiers.ENCHANTS_OUT), a creature type's "
      "bonus (the bench's target is an Elemental), the held scope (gear_tiers.ENCHANTS_HELD)", "database phase and zone; our lists"),
@@ -1186,6 +1188,8 @@ def enchant_kinds(e, ctx):
                 out.append(("molten_core", "drop"))
             elif z == ONY_ZONE:
                 out.append(("onyxia", "drop"))
+            elif z in NEW_RAIDS:
+                out.append(("new_raid", z))
             elif z in LATER_RAIDS:
                 out.append(("later", z))
             else:
