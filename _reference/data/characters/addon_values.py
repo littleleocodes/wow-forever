@@ -1576,6 +1576,7 @@ def main():
     o["output_missing"] = gear_outputs(o)
     o["output_note"] = OUTPUT_NOTE
     o["output_vectors"] = output_vectors(o)
+    o.update(item_effects())   # (2026-12-14, stage D) only once deep-runs/d1214/item-effects.json exists
     OUT.mkdir(exist_ok=True)
     p = OUT / "forever-gear-values.json"
     addon_privacy.check(o, p.name)
@@ -1593,6 +1594,47 @@ def main():
     # leveling data files score their check vectors on this file: they are made again here, all nine, and the run refuses to finish while
     # any of them names another values file (on 2026-12-10 the files of 12-05 failed four of Addons' 410 checks against the new values)
     levels(o["made"])
+
+
+ITEM_EFFECTS_NOTE = (
+    "item_effects (stage D, 2026-12-14): each simulated item effect's worth (a proc, an on-use, a conditional equip bonus) in points of the "
+    "entry's unit stat, at the raid and tank gear points (damage and tanks; none for healers or leveling, whose labs play no item effects). "
+    "Measured in the page setting, 12,000 fights on two seeds: the set with the item against the set with the slot's best effect-free item "
+    "(an empty slot only for a relic with no effect-free relic), less the stat difference at the point's weights, over the unit stat's "
+    "weight. points: the effect alone, to add to the item's stat score; se: one standard error (the seeds and the weights); noise true: "
+    "within 2 errors of 0, count it as 0 (too small to measure). An item listed in item_effects_not_modelled has an effect the simulator "
+    "does not play: not counted. Place the player between the two points as the stat values are placed.")
+
+
+def item_effects():
+    """{"item_effects", "item_effects_not_modelled", "item_effects_note"} from stage D's record, each point only while its set is the list
+    block's set on disk and its pin the simulator's; {} without the record."""
+    f = ROOT / "_reference" / "data" / "deep-runs" / "d1214" / "item-effects.json"
+    if not f.exists():
+        return {}
+    sys.path.append(str(DATA))
+    import d_blocks as DB
+    sys.path.append(str(RAID))
+    import setup as SETUP
+    pin = SETUP.GAMES["forever"]["commit"][:9]
+    rec = json.loads(f.read_text(encoding="utf-8"))
+    out, nm, dropped = {}, set(), []
+    for k, p in sorted((rec.get("points") or {}).items()):
+        if not p.get("done"):
+            continue
+        sk = f"{p['class']}|{p['spec']}" + ("|tank" if p.get("tank") else "")
+        blk = next((x for x in DB.blocks([sk]) if x["lk"] == p["list"]), None)
+        if not blk or DB.block_sha(blk) != p.get("set_sha") or p.get("pin") != pin:
+            dropped.append(k)
+            continue
+        out.setdefault(sk, {})[p["label"]] = {
+            "set_sha": p["set_sha"], "pin": p["pin"], "unit": p["unit"],
+            "items": {i: {"points": v["points"], "se": v["se"], "noise": v["noise"], "kind": v["kind"]} for i, v in sorted(p["items"].items())}}
+        nm |= set(p.get("not_modelled") or [])
+    if dropped:
+        print(f"WARNING: item_effects: {len(dropped)} points left out (their set or pin changed since): {', '.join(dropped[:6])}")
+    print(f"item_effects: {sum(len(v) for v in out.values())} points over {len(out)} specs; {len(nm)} not-modelled items")
+    return {"item_effects": out, "item_effects_not_modelled": sorted(nm), "item_effects_note": ITEM_EFFECTS_NOTE}
 
 
 def levels(made):

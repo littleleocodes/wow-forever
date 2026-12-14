@@ -11,6 +11,11 @@ a failure. The checks:
   pushed     the pick table of origin/main's head is saved (deep-runs/r1211/pushed-picks/pick-table-<head>.json)
   lists      raidsim/gear_check.py --lists-final
   tree       with --commit C: the files the gate read are C's (no difference under the checked folders), so it judged what is pushed
+  first      (stage D, 2026-12-14; on while deep-runs/d1214/snapshot.json is open) every list block's set and first choices as at D's start
+  alts       (stage D; on once the snapshot exists) every shown list block has a D record raced against its set as it is now, so no 2nd
+             or 3rd choice sits beside a Best it was not raced against (gear_tables reads only those)
+  effects    (stage D; on once forever-gear-values.json carries item_effects) every exported point's set is the block's set on disk and
+             its pin is the simulator's
 Tests: raidsim/fresh_gate_tests.py (a fault of each kind is caught).
     python _reference/data/raidsim/fresh_gate.py [--commit C] [--skip lists,upstream]
 """
@@ -32,7 +37,8 @@ PICK_TABLE = DATA / "deep-runs" / "m1125" / "pick-table-1201.json"
 POINT_TIER = {"True Pre-BiS": "prebis", "Easy Pre-BiS": "dungeon"}
 TANK_FILE = {"True Pre-BiS": "", "Easy Pre-BiS": "-easy"}
 TREE_PATHS = ["_reference/data/raidsim", "_reference/data/characters/weights", "_reference/data/deep-runs/m1125/pick-table-1201.json",
-              "_reference/data/deep-runs/r1211/pushed-picks"]
+              "_reference/data/deep-runs/r1211/pushed-picks", "_reference/data/deep-runs/d1214",
+              "_reference/data/characters/addon/forever-gear-values.json"]
 
 
 def pin_now():
@@ -135,6 +141,74 @@ def pushed_problem(head, folder=R1211 / "pushed-picks"):
     return [] if f.exists() else [f"no pick table for origin/main ({head}): save_pushed_picks_1214.py {head}"]
 
 
+def first_problems(blocks, snap, sha_of, first_of):
+    """D's first-choice guard: each block's set sha and first choices against the snapshot. sha_of(block), first_of(block) -> {index: id}."""
+    out = []
+    for b in blocks:
+        s = (snap.get("blocks") or {}).get(b["key"])
+        if not s:
+            out.append(f"{b['key']}: not in D's snapshot")
+            continue
+        if sha_of(b) != s.get("set_sha"):
+            out.append(f"{b['key']}: its set changed since D's start ({s.get('set_sha')} -> {sha_of(b)})")
+        f = first_of(b)
+        moved = sorted(i for i in set(f) | set(s.get("first") or {}) if f.get(i) != (s.get("first") or {}).get(i))
+        if moved:
+            out.append(f"{b['key']}: first choices moved in slots {moved}")
+    return out
+
+
+def alts_problems(blocks, current):
+    """current(block) -> D's record of the block when raced against its set now, else None."""
+    return [f"{b['key']}: no stage D record raced against its set as it is now" for b in blocks if current(b) is None]
+
+
+def effects_problems(item_effects, sha_now, pin):
+    """item_effects: forever-gear-values.json's {"class|spec[|tank]": {point: {"set_sha", "pin", "items"}}}; sha_now(spec key, point) ->
+    the block's set sha on disk (None when the point names no block)."""
+    out = []
+    for sk, pts in sorted((item_effects or {}).items()):
+        for label, p in sorted(pts.items()):
+            now_ = sha_now(sk, label)
+            if now_ is None:
+                out.append(f"{sk} {label}: no such list block")
+            elif p.get("set_sha") != now_:
+                out.append(f"{sk} {label}: measured on set {p.get('set_sha')}, the set is {now_} now")
+            if p.get("pin") != pin:
+                out.append(f"{sk} {label}: measured at pin {p.get('pin')}, the simulator is at {pin}")
+    return out
+
+
+def stage_d(skip, pin):
+    """The three stage D checks, each on only once its record exists."""
+    import d_blocks as DB
+    import gear_tables as GTB
+    res = {}
+    sp = GTB.data()["specs"]
+    blocks = DB.blocks(list(sp))
+    snap = load(DB.SNAPSHOT) if DB.SNAPSHOT.exists() else None
+    rec = DB.load()
+
+    def first_of(b):
+        sk = "|".join([b["cls"], b["spec"]] + ([b["role"]] if b["role"] else []))
+        return {str(r["index"]): r["id"] for r in sp[sk]["lists"][b["lk"]]["rows"]}
+    if "first" not in skip and snap and not snap.get("closed"):
+        res["first"] = first_problems(blocks, snap, DB.block_sha, first_of)
+    if "alts" not in skip and snap:
+        res["alts"] = alts_problems(blocks, lambda b: DB.current(b["key"], b, rec))
+    gv = load(DATA / "characters" / "addon" / "forever-gear-values.json")
+    if "effects" not in skip and gv.get("item_effects"):
+        lk = {"True Pre-BiS": "prebis", "Easy Pre-BiS": "dungeon"}
+        by = {b["key"]: b for b in blocks}
+
+        def sha_now(sk, label):
+            parts = sk.split("|")
+            b = by.get(DB.key_of(parts[0], parts[1], lk.get(label, "?"), parts[2] if len(parts) > 2 else None))
+            return DB.block_sha(b) if b else None
+        res["effects"] = effects_problems(gv["item_effects"], sha_now, pin)
+    return res
+
+
 def run_rc(cmd, label, runner=subprocess.run):
     """[] when the command exits 0, else its last lines as the problem."""
     p = runner(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", cwd=str(ROOT))
@@ -180,6 +254,7 @@ def gate(skip=(), commit=None, runner=subprocess.run):
     if "lists" not in skip:
         res["lists"] = run_rc([sys.executable, "-u", str(HERE / "gear_check.py"), "--lists-final", "--quiet"], "gear_check --lists-final",
                               runner)
+    res.update(stage_d(skip, pin_now()))
     if commit:
         res["tree"] = tree_problem(commit, runner)
     return res

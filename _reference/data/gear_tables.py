@@ -379,6 +379,30 @@ COUNT = collections.Counter()   # the render's own counts for the report (reorde
 FINDINGS = []   # list findings: an alternative level with or ahead of the item shown
 
 
+def _db():
+    if str(HERE) not in sys.path:
+        sys.path.append(str(HERE))
+    import d_blocks
+    return d_blocks
+
+
+@functools.lru_cache(maxsize=None)
+def _d_rec():
+    return _db().load()
+
+
+def _d_slot(ctx, row):
+    """(2026-12-14, stage D) D's record of the row's slot, when D raced the block against the set on disk now and the slot still shows
+    the item D raced against; else None."""
+    if not ctx:
+        return None
+    d_blocks = _db()
+    role = ctx[4] if len(ctx) > 4 else None
+    r = d_blocks.current(d_blocks.key_of(ctx[0], ctx[1], ctx[2], role), rec=_d_rec())
+    sl = ((r or {}).get("slots") or {}).get(str(row.get("index")))
+    return sl if sl and sl.get("shown") == row.get("id") else None
+
+
 @functools.lru_cache(maxsize=None)
 def _forced():
     f = HERE / "deep-runs" / "m1125" / "forced-slot-1201.json"
@@ -589,6 +613,21 @@ def ranked_alts(ctx, row, non_ah=False, exclude=(), n=2, elig=True, side=None):
         if elig:   # the simulator's raw database (the pages' links and names) and the rules' database (gear_opt's) both list it
             return i in db and why_out(rkey, i) is None and not (prof and bop_craft(i))   # (2026-12-11, the Delegator) its 2nd best needs no profession
         return i in db and not (side and item_side(i) not in (None, side))
+    # (2026-12-14, stage D) D's own pass first: the block's 2nd and 3rd raced against the set as shown, while its set is unchanged
+    # (d_blocks.current). A slot D raced shows only D's candidates (none when the list's rules admit none); a held one (ahead of the
+    # Best on both seeds: stop 2) is never shown above it
+    ds = _d_slot(ctx, row)
+    if ds is not None:
+        own = set(ctx[3] if len(ctx) > 3 else ())
+        for r in ds.get("ranked") or []:
+            i = r.get("item")
+            if r.get("held") or i in exclude or i in own or i == row.get("id") or (non_ah and _ah_buy(i)) or not ok(i):
+                continue
+            out.append(alt(i, r["less"], r["evidence"], r.get("name")))
+            if len(out) >= n:
+                break
+        COUNT["d-record slots"] += 1
+        return out[:n]
     # (2026-12-10, the Delegator's F2/F3) a tank (ctx's fifth element "tank") reads only its own one-slot pass, "tank|<class>|<list>"
     # (tank value): the bear shares the cat's spec name, and every other record under "druid|Feral Combat" is the cat's DPS
     fr = None if tank else _forced().get(f"{cls}|{spec}|{key}|{row.get('index')}")
@@ -1174,8 +1213,8 @@ def _pushed_rows(spec_key, key):
 
 def carry_stale(ctx, row):
     """True when the carry is on and the row's Best item is not the pushed page's item for the same slot (its alternatives were
-    raced against another item); False when the carry is off or the slot is unchanged."""
-    if not _carry() or not ctx:
+    raced against another item); False when the carry is off, the slot is unchanged, or stage D raced the slot against this set."""
+    if not _carry() or not ctx or _d_slot(ctx, row) is not None:
         return False
     role = ctx[4] if len(ctx) > 4 else None
     sk = f"{ctx[0]}|{ctx[1]}" + (f"|{role}" if role else "")
