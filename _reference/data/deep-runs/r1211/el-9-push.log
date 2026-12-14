@@ -1,0 +1,17 @@
+== pages: 0 problems
+== tiers: 0 problems
+== weights: 0 problems
+== cons: 0 problems
+== upstream: 0 problems
+== pushed: 0 problems
+== lists: 0 problems
+== tree: 0 problems
+freshness gate: PASS
+table: 0 mismatches; 14 read items not in CURRENCY_PRICES (not gear: [13518, 13519, 13520, 13521, 13522, 226405, 228189, 232454, 232455, 232456, 232457, 236414, 272151, 293714])
+Levels: 144 not-gold vendor sources, 0 bad, 0 not on the vendor's list
+guide: 24 not-gold vendor sources, 0 bad
+pages: 511 Pix Xizzix mentions, 0 without the amount
+saved: _reference/data/deep-runs/r1211/pushed-picks/pick-table-be62bb94.json
+To https://github.com/littleleocodes/wow-forever.git
+   431ce7b2..be62bb94  be62bb94 -> main
+be62bb94255077472d7f53033931b5c7762df758	refs/heads/main
