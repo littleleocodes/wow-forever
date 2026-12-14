@@ -1,0 +1,56 @@
+{
+ "warrior-protection-bis.gear.json": {
+  "class": "warrior",
+  "list": "bis",
+  "swaps": [
+   {
+    "slot": 8,
+    "from": "Outrider's Chain Leggings",
+    "to": "Sentinel's Chain Leggings",
+    "id": 22748,
+    "enchant": 2545,
+    "why": "slot 8 Outrider's Chain Leggings: not in True BiS"
+   },
+   {
+    "slot": 2,
+    "from": "Shoulders of Glory",
+    "to": "Highlander's Plate Spaulders",
+    "id": 20057,
+    "enchant": null,
+    "why": "slot 2 Shoulders of Glory: not in True BiS"
+   }
+  ],
+  "kept": [],
+  "refused_in_pushed": [
+   "slot 2 Shoulders of Glory: not in True BiS",
+   "slot 8 Outrider's Chain Leggings: not in True BiS"
+  ]
+ },
+ "druid-feral-combat-tank-bis.gear.json": {
+  "class": "druid",
+  "list": "bis",
+  "swaps": [
+   {
+    "slot": 10,
+    "from": "Thrall's Resolve",
+    "to": "Protector's Band",
+    "id": 19514,
+    "enchant": null,
+    "why": "slot 10 Thrall's Resolve: not in True BiS"
+   },
+   {
+    "slot": 13,
+    "from": "Rune of the Guard Captain",
+    "to": "Cleansed Vilebranch Medallion",
+    "id": 270275,
+    "enchant": null,
+    "why": "slot 13 Rune of the Guard Captain: not in True BiS"
+   }
+  ],
+  "kept": [],
+  "refused_in_pushed": [
+   "slot 10 Thrall's Resolve: not in True BiS",
+   "slot 13 Rune of the Guard Captain: not in True BiS"
+  ]
+ }
+}

@@ -30,9 +30,9 @@ for s in M.specs([], []):
             OUT.write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
             print(tag, r, "HIT" if out[tag]["hit"] else "", flush=True)
         if out[tag]["hit"] and not out[tag].get("remade"):
-            redo.append((tag, s, suf))
-for tag, s, suf in redo:
-    cmd = [sys.executable, "-u", str(H / "make_lists_nosides_1211.py"), s["cls"], "--spec", s["spec"], "--only", "prebis", "--phases", suf, "--fresh"]
+            redo.append((tag, s, suf, tier))
+for tag, s, suf, tier in redo:
+    cmd = [sys.executable, "-u", str(H / "make_lists_nosides_1211.py"), s["cls"], "--spec", s["spec"], "--only", "bis" if tier == "bis" else "prebis", "--phases", suf, "--fresh"]   # (2026-12-12) stage B
     print("in full:", " ".join(cmd[2:]), flush=True)
     if subprocess.run(cmd).returncode:
         sys.exit(1)

@@ -1,0 +1,196 @@
+{
+ "rows": [
+  {
+   "class": "warrior",
+   "list": "True BiS",
+   "result": "the made set replaces the base",
+   "file": "warrior-protection-bis.gear.json",
+   "pushed_1": {
+    "value": 1.19316,
+    "threat": 1800.84,
+    "dtps": 239.74
+   },
+   "base_1": {
+    "value": 1.18461,
+    "threat": 1765.87,
+    "dtps": 238.78
+   },
+   "written_1": {
+    "value": 1.2956,
+    "threat": 1596.02,
+    "dtps": 189.1
+   },
+   "pushed_2": {
+    "value": 1.19292,
+    "threat": 1801.89,
+    "dtps": 239.96
+   },
+   "base_2": {
+    "value": 1.18599,
+    "threat": 1767.6,
+    "dtps": 238.46
+   },
+   "written_2": {
+    "value": 1.29478,
+    "threat": 1595.79,
+    "dtps": 189.28
+   },
+   "gains_vs_base": [
+    0.09369,
+    0.09173
+   ],
+   "base_vs_pushed": [
+    -0.00717,
+    -0.00581
+   ],
+   "swaps": [],
+   "enchant_confirm": {
+    "0": {
+     "item": "Lionheart Helm",
+     "own": "Arcanum of Protection",
+     "changes": [
+      {
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508,
+       "own_id": 2545,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.00227,
+       "gain_seed2": -0.00384,
+       "mean": -0.00305,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "1": {
+     "item": "Talisman of Evasion",
+     "own": "Enchant Necklace - Agility",
+     "changes": [
+      {
+       "to": "Enchant Necklace - Deflection",
+       "to_id": 925,
+       "own_id": 904,
+       "maps": [
+        "raced",
+        "stat"
+       ],
+       "gain_seed1": 0.00164,
+       "gain_seed2": 0.00215,
+       "mean": 0.0019,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "4": {
+     "item": "Breastplate of the Chromatic Flight",
+     "own": "Enchant Chest - Absorption",
+     "changes": [
+      {
+       "to": "Wild Leather Armor Kit",
+       "to_id": 8719,
+       "own_id": 8220,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": 0.0006,
+       "gain_seed2": 8e-05,
+       "mean": 0.00034,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    },
+    "8": {
+     "item": "Sentinel's Chain Leggings",
+     "own": "Arcanum of Protection",
+     "changes": [
+      {
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508,
+       "own_id": 2545,
+       "maps": [
+        "stat"
+       ],
+       "gain_seed1": -0.00227,
+       "gain_seed2": -0.00384,
+       "mean": -0.00305,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "class": "druid",
+   "list": "True BiS",
+   "result": "the made set replaces the base",
+   "file": "druid-feral-combat-tank-bis.gear.json",
+   "pushed_1": {
+    "value": 2.09478,
+    "threat": 2484.85,
+    "dtps": 414.54
+   },
+   "base_1": {
+    "value": 2.09386,
+    "threat": 2504.04,
+    "dtps": 427.24
+   },
+   "written_1": {
+    "value": 2.27853,
+    "threat": 2788.15,
+    "dtps": 429.82
+   },
+   "pushed_2": {
+    "value": 2.09456,
+    "threat": 2483.74,
+    "dtps": 414.07
+   },
+   "base_2": {
+    "value": 2.09382,
+    "threat": 2504.49,
+    "dtps": 427.57
+   },
+   "written_2": {
+    "value": 2.27785,
+    "threat": 2787.13,
+    "dtps": 429.82
+   },
+   "gains_vs_base": [
+    0.0882,
+    0.08789
+   ],
+   "base_vs_pushed": [
+    -0.00044,
+    -0.00035
+   ],
+   "swaps": [],
+   "enchant_confirm": {
+    "0": {
+     "item": "Feralheart Cap",
+     "own": "Arcanum of Rapidity",
+     "changes": [
+      {
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1506,
+       "own_id": 2543,
+       "maps": [
+        "raced",
+        "stat"
+       ],
+       "gain_seed1": 0.00107,
+       "gain_seed2": 0.0017,
+       "mean": 0.00138,
+       "stands": false,
+       "kind": "two enchants"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "failed": []
+}

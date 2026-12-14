@@ -1,0 +1,723 @@
+[
+ {
+  "class": "druid",
+  "spec": "Balance",
+  "list": "bis",
+  "repaired_slots": [
+   10
+  ],
+  "base": "druid-balance-bis-alliance.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 872.23,
+    "new": 874.46
+   },
+   "2": {
+    "base": 872.5,
+    "new": 875.27
+   }
+  },
+  "gain": [
+   0.00256,
+   0.00317
+  ]
+ },
+ {
+  "class": "druid",
+  "spec": "Feral Combat",
+  "list": "bis",
+  "repaired_slots": [],
+  "base": "druid-feral-combat-bis-alliance.gear.json",
+  "kind": "unchanged"
+ },
+ {
+  "class": "hunter",
+  "spec": "Beast Mastery",
+  "list": "bis",
+  "repaired_slots": [],
+  "base": "hunter-beast-mastery-bis-alliance.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 982.46,
+    "new": 1006.92
+   },
+   "2": {
+    "base": 982.59,
+    "new": 1007.59
+   }
+  },
+  "gain": [
+   0.0249,
+   0.02544
+  ],
+  "ranged": [
+   "Eaglehorn Long Bow",
+   "Eaglehorn Long Bow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Hybrid Beast Mastery/Marksmanship",
+  "list": "bis",
+  "repaired_slots": [
+   6
+  ],
+  "base": "hunter-hybrid-beast-mastery-marksmanship-bis-alliance.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 997.85,
+    "new": 1005.52
+   },
+   "2": {
+    "base": 998.15,
+    "new": 1006.22
+   }
+  },
+  "gain": [
+   0.00769,
+   0.00808
+  ],
+  "ranged": [
+   "Eaglehorn Long Bow",
+   "Eaglehorn Long Bow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Hybrid Beast Mastery/Survival",
+  "list": "bis",
+  "repaired_slots": [],
+  "base": "hunter-hybrid-beast-mastery-survival-bis-alliance.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 988.49,
+    "new": 1005.62
+   },
+   "2": {
+    "base": 989.39,
+    "new": 1005.97
+   }
+  },
+  "gain": [
+   0.01733,
+   0.01676
+  ],
+  "ranged": [
+   "Precisely Calibrated Boomstick",
+   "Crystalstring Hornbow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Marksmanship",
+  "list": "bis",
+  "repaired_slots": [
+   6
+  ],
+  "base": "hunter-marksmanship-bis-alliance.gear.json",
+  "kind": "forced, equal to the repaired set",
+  "ranged": [
+   "Eaglehorn Long Bow",
+   "Eaglehorn Long Bow"
+  ]
+ },
+ {
+  "class": "hunter",
+  "spec": "Survival",
+  "list": "bis",
+  "repaired_slots": [],
+  "base": "hunter-survival-bis-alliance.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 1000.97,
+    "new": 1011.39
+   },
+   "2": {
+    "base": 1001.3,
+    "new": 1011.62
+   }
+  },
+  "gain": [
+   0.01041,
+   0.01031
+  ],
+  "ranged": [
+   "Precisely Calibrated Boomstick",
+   "Crystalstring Hornbow"
+  ]
+ },
+ {
+  "class": "mage",
+  "spec": "Arcane",
+  "list": "bis",
+  "repaired_slots": [
+   2,
+   11
+  ],
+  "base": "mage-arcane-bis.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 926.87,
+    "new": 952.44
+   },
+   "2": {
+    "base": 926.01,
+    "new": 953.51
+   }
+  },
+  "gain": [
+   0.02759,
+   0.0297
+  ]
+ },
+ {
+  "class": "mage",
+  "spec": "Fire",
+  "list": "bis",
+  "repaired_slots": [
+   2
+  ],
+  "base": "mage-fire-bis.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 951.09,
+    "new": 963.14
+   },
+   "2": {
+    "base": 950.89,
+    "new": 963.25
+   }
+  },
+  "gain": [
+   0.01267,
+   0.013
+  ]
+ },
+ {
+  "class": "mage",
+  "spec": "Frost",
+  "list": "bis",
+  "repaired_slots": [
+   2
+  ],
+  "base": "mage-frost-bis.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 859.03,
+    "new": 884.62
+   },
+   "2": {
+    "base": 859.71,
+    "new": 885.63
+   }
+  },
+  "gain": [
+   0.02979,
+   0.03015
+  ]
+ },
+ {
+  "class": "mage",
+  "spec": "Hybrid Arcane/Frost",
+  "list": "bis",
+  "repaired_slots": [
+   2,
+   11
+  ],
+  "base": "mage-hybrid-arcane-frost-bis.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 765.73,
+    "new": 796.41
+   },
+   "2": {
+    "base": 765.76,
+    "new": 796.82
+   }
+  },
+  "gain": [
+   0.04007,
+   0.04056
+  ]
+ },
+ {
+  "class": "mage",
+  "spec": "Hybrid Fire/Frost",
+  "list": "bis",
+  "repaired_slots": [
+   10,
+   11
+  ],
+  "base": "mage-hybrid-fire-frost-bis.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 869.29,
+    "new": 905.95
+   },
+   "2": {
+    "base": 870.35,
+    "new": 907.07
+   }
+  },
+  "gain": [
+   0.04217,
+   0.04219
+  ]
+ },
+ {
+  "class": "paladin",
+  "spec": "Hybrid Holy/Retribution",
+  "list": "bis",
+  "repaired_slots": [
+   9
+  ],
+  "base": "paladin-hybrid-holy-retribution-bis.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 918.03,
+    "new": 945.77
+   },
+   "2": {
+    "base": 918.92,
+    "new": 945.66
+   }
+  },
+  "gain": [
+   0.03022,
+   0.0291
+  ]
+ },
+ {
+  "class": "paladin",
+  "spec": "Hybrid Protection/Retribution",
+  "list": "bis",
+  "repaired_slots": [],
+  "base": "paladin-hybrid-protection-retribution-bis.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 801.02,
+    "new": 815.91
+   },
+   "2": {
+    "base": 801.27,
+    "new": 815.32
+   }
+  },
+  "gain": [
+   0.01859,
+   0.01753
+  ]
+ },
+ {
+  "class": "paladin",
+  "spec": "Retribution",
+  "list": "bis",
+  "repaired_slots": [],
+  "base": "paladin-retribution-bis.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 936.71,
+    "new": 962.55
+   },
+   "2": {
+    "base": 937.41,
+    "new": 963.37
+   }
+  },
+  "gain": [
+   0.02759,
+   0.02769
+  ]
+ },
+ {
+  "class": "priest",
+  "spec": "Hybrid Discipline/Holy",
+  "list": "bis",
+  "repaired_slots": [
+   10,
+   11
+  ],
+  "base": "priest-hybrid-discipline-holy-bis-alliance.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 677.33,
+    "new": 681.66
+   },
+   "2": {
+    "base": 677.71,
+    "new": 682.08
+   }
+  },
+  "gain": [
+   0.00639,
+   0.00645
+  ]
+ },
+ {
+  "class": "priest",
+  "spec": "Shadow",
+  "list": "bis",
+  "repaired_slots": [],
+  "base": "priest-shadow-bis-alliance.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 921.63,
+    "new": 940.23
+   },
+   "2": {
+    "base": 922.23,
+    "new": 940.01
+   }
+  },
+  "gain": [
+   0.02018,
+   0.01928
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Assassination",
+  "list": "bis",
+  "repaired_slots": [],
+  "base": "rogue-assassination-bis.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 1071.39,
+    "new": 1073.22
+   },
+   "2": {
+    "base": 1070.73,
+    "new": 1073.8
+   }
+  },
+  "gain": [
+   0.00171,
+   0.00287
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Combat",
+  "list": "bis",
+  "repaired_slots": [],
+  "base": "rogue-combat-bis.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 1036.94,
+    "new": 1070.81
+   },
+   "2": {
+    "base": 1037.84,
+    "new": 1070.4
+   }
+  },
+  "gain": [
+   0.03266,
+   0.03137
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Hybrid Assassination/Combat",
+  "list": "bis",
+  "repaired_slots": [],
+  "base": "rogue-hybrid-assassination-combat-bis.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 998.27,
+    "new": 1008.72
+   },
+   "2": {
+    "base": 998.92,
+    "new": 1008.6
+   }
+  },
+  "gain": [
+   0.01047,
+   0.00969
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Hybrid Assassination/Subtlety",
+  "list": "bis",
+  "repaired_slots": [],
+  "base": "rogue-hybrid-assassination-subtlety-bis-alliance.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 1068.81,
+    "new": 1102.41
+   },
+   "2": {
+    "base": 1068.29,
+    "new": 1102.93
+   }
+  },
+  "gain": [
+   0.03144,
+   0.03243
+  ]
+ },
+ {
+  "class": "rogue",
+  "spec": "Subtlety",
+  "list": "bis",
+  "repaired_slots": [],
+  "base": "rogue-subtlety-bis.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 1129.38,
+    "new": 1150.49
+   },
+   "2": {
+    "base": 1128.75,
+    "new": 1150.01
+   }
+  },
+  "gain": [
+   0.01869,
+   0.01883
+  ]
+ },
+ {
+  "class": "shaman",
+  "spec": "Elemental",
+  "list": "bis",
+  "repaired_slots": [],
+  "base": "shaman-elemental-bis-alliance.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 865.97,
+    "new": 892.76
+   },
+   "2": {
+    "base": 866.29,
+    "new": 893.74
+   }
+  },
+  "gain": [
+   0.03094,
+   0.03169
+  ]
+ },
+ {
+  "class": "shaman",
+  "spec": "Enhancement",
+  "list": "bis",
+  "repaired_slots": [],
+  "base": "shaman-enhancement-bis.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 1037.07,
+    "new": 1039.64
+   },
+   "2": {
+    "base": 1038.11,
+    "new": 1040.1
+   }
+  },
+  "gain": [
+   0.00248,
+   0.00192
+  ]
+ },
+ {
+  "class": "shaman",
+  "spec": "Hybrid Elemental/Enhancement",
+  "list": "bis",
+  "repaired_slots": [],
+  "base": "shaman-hybrid-elemental-enhancement-bis.gear.json",
+  "kind": "changed by choice",
+  "dps": {
+   "1": {
+    "base": 991.76,
+    "new": 1002.63
+   },
+   "2": {
+    "base": 992.09,
+    "new": 1004.22
+   }
+  },
+  "gain": [
+   0.01096,
+   0.01223
+  ]
+ },
+ {
+  "class": "warlock",
+  "spec": "Affliction",
+  "list": "bis",
+  "repaired_slots": [
+   2,
+   10,
+   11
+  ],
+  "base": "warlock-affliction-bis-alliance.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 989.61,
+    "new": 1020.7
+   },
+   "2": {
+    "base": 990.22,
+    "new": 1021.23
+   }
+  },
+  "gain": [
+   0.03142,
+   0.03132
+  ]
+ },
+ {
+  "class": "warlock",
+  "spec": "Demonology",
+  "list": "bis",
+  "repaired_slots": [
+   2
+  ],
+  "base": "warlock-demonology-bis-alliance.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 990.55,
+    "new": 1019.58
+   },
+   "2": {
+    "base": 990.9,
+    "new": 1021.14
+   }
+  },
+  "gain": [
+   0.02931,
+   0.03052
+  ]
+ },
+ {
+  "class": "warlock",
+  "spec": "Destruction",
+  "list": "bis",
+  "repaired_slots": [
+   2,
+   11,
+   0,
+   1,
+   3,
+   5,
+   8,
+   9,
+   10
+  ],
+  "base": "warlock-destruction-bis-alliance.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 977.62,
+    "new": 980.01
+   },
+   "2": {
+    "base": 978.36,
+    "new": 979.93
+   }
+  },
+  "gain": [
+   0.00244,
+   0.0016
+  ]
+ },
+ {
+  "class": "warlock",
+  "spec": "Hybrid Affliction/Destruction",
+  "list": "bis",
+  "repaired_slots": [
+   2,
+   10
+  ],
+  "base": "warlock-hybrid-affliction-destruction-bis-alliance.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 866.45,
+    "new": 892.92
+   },
+   "2": {
+    "base": 866.11,
+    "new": 892.56
+   }
+  },
+  "gain": [
+   0.03055,
+   0.03054
+  ]
+ },
+ {
+  "class": "warrior",
+  "spec": "Arms",
+  "list": "bis",
+  "repaired_slots": [
+   9
+  ],
+  "base": "warrior-arms-bis-alliance.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 954.85,
+    "new": 955.98
+   },
+   "2": {
+    "base": 955.36,
+    "new": 955.35
+   }
+  },
+  "gain": [
+   0.00118,
+   -1e-05
+  ]
+ },
+ {
+  "class": "warrior",
+  "spec": "Fury",
+  "list": "bis",
+  "repaired_slots": [
+   2
+  ],
+  "base": "warrior-fury-bis-alliance.gear.json",
+  "kind": "forced, then changed by choice",
+  "dps": {
+   "1": {
+    "base": 999.86,
+    "new": 1039.14
+   },
+   "2": {
+    "base": 1002.09,
+    "new": 1039.54
+   }
+  },
+  "gain": [
+   0.03929,
+   0.03737
+  ]
+ }
+]

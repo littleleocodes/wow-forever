@@ -3,11 +3,12 @@ deep-runs/r1211/remake-gains-1211.json, every main set against its before-lane b
 A set below its base on both seeds stops the lane before the later phases (exit 1), listed with both numbers; a row with no wearable base
 is listed too."""
 import json
+import os
 import pathlib
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-rows = json.load(open(HERE / "r1211/remake-gains-1211.json", encoding="utf-8"))
+rows = json.load(open(HERE / "r1211" / os.environ.get("WOW_FOREVER_GAINS_FILE", "remake-gains-1211.json"), encoding="utf-8"))   # (2026-12-12) stage B: its own file
 below = [r for r in rows if r.get("gain") and r["gain"][0] < 0 and r["gain"][1] < 0]
 nobase = [r for r in rows if r.get("note")]
 print(f"gains check: {len(rows)} rows; below the before-lane base on both seeds: {len(below)}; no wearable base: {len(nobase)}")

@@ -1,0 +1,389 @@
+{
+ "start": {
+  "druid-feral-combat-tank-bis.gear.json": [
+   "slot 10 Thrall's Resolve",
+   "slot 13 Rune of the Guard Captain"
+  ],
+  "hunter-beast-mastery-bis-rank.gear.json": [
+   "slot 16 Premier High Warlord's Recurve"
+  ],
+  "hunter-hybrid-beast-mastery-marksmanship-bis-rank.gear.json": [
+   "slot 16 Premier High Warlord's Recurve"
+  ],
+  "hunter-hybrid-beast-mastery-survival-bis-rank.gear.json": [
+   "slot 8 Outrider's Chain Leggings",
+   "slot 14 Premier High Warlord's Blade",
+   "slot 16 Premier High Warlord's Crossbow"
+  ],
+  "hunter-hybrid-beast-mastery-survival-bis.gear.json": [
+   "slot 8 Outrider's Chain Leggings"
+  ],
+  "hunter-marksmanship-bis-rank.gear.json": [
+   "slot 8 Outrider's Chain Leggings",
+   "slot 16 Premier High Warlord's Recurve"
+  ],
+  "hunter-marksmanship-bis.gear.json": [
+   "slot 8 Outrider's Chain Leggings"
+  ],
+  "hunter-survival-bis-rank.gear.json": [
+   "slot 8 Outrider's Chain Leggings",
+   "slot 14 Premier High Warlord's Blade"
+  ],
+  "hunter-survival-bis.gear.json": [
+   "slot 8 Outrider's Chain Leggings"
+  ],
+  "mage-arcane-bis-rank.gear.json": [
+   "slot 15 Premier High Warlord's Tome of Destruction"
+  ],
+  "paladin-retribution-bis-rank.gear.json": [
+   "slot 14 Premier High Warlord's Destroyer"
+  ],
+  "priest-hybrid-discipline-holy-bis-rank.gear.json": [
+   "slot 14 Premier High Warlord's War Staff"
+  ],
+  "rogue-assassination-bis-rank.gear.json": [
+   "slot 16 Premier High Warlord's Recurve"
+  ],
+  "rogue-combat-bis-rank.gear.json": [
+   "slot 14 Premier High Warlord's Blade",
+   "slot 15 Premier High Warlord's Quickblade",
+   "slot 16 Premier High Warlord's Recurve"
+  ],
+  "rogue-hybrid-assassination-combat-bis-rank.gear.json": [
+   "slot 14 Premier High Warlord's Razor",
+   "slot 16 Premier High Warlord's Recurve"
+  ],
+  "rogue-hybrid-assassination-subtlety-bis-rank.gear.json": [
+   "slot 14 Premier High Warlord's Blade",
+   "slot 15 Premier High Warlord's Quickblade",
+   "slot 16 Premier High Warlord's Recurve"
+  ],
+  "rogue-subtlety-bis-rank.gear.json": [
+   "slot 14 Premier High Warlord's Blade",
+   "slot 15 Premier High Warlord's Quickblade",
+   "slot 16 Premier High Warlord's Recurve"
+  ],
+  "shaman-enhancement-bis-rank.gear.json": [
+   "slot 14 Premier High Warlord's Destroyer"
+  ],
+  "shaman-hybrid-elemental-enhancement-bis-rank.gear.json": [
+   "slot 14 Premier High Warlord's Destroyer"
+  ],
+  "warrior-arms-bis-rank.gear.json": [
+   "slot 14 Premier High Warlord's Greatsword",
+   "slot 16 Premier High Warlord's Recurve"
+  ],
+  "warrior-fury-bis-rank.gear.json": [
+   "slot 14 Premier High Warlord's Cleaver",
+   "slot 15 Premier High Warlord's Blade"
+  ],
+  "warrior-protection-bis.gear.json": [
+   "slot 8 Outrider's Chain Leggings"
+  ]
+ },
+ "end": {
+  "rows": [
+   {
+    "file": "druid-feral-combat-tank-bis.gear.json",
+    "horde_pushed": [
+     "slot 10 Thrall's Resolve",
+     "slot 13 Rune of the Guard Captain"
+    ],
+    "horde_now": [],
+    "note": "not in an ML record (a tank or healer set): see the tank and healer reports",
+    "tank_record": "bis",
+    "keep_on_tie": "the made set replaces the base"
+   },
+   {
+    "file": "hunter-beast-mastery-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "hunter-hybrid-beast-mastery-marksmanship-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "hunter-hybrid-beast-mastery-survival-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 8 Outrider's Chain Leggings",
+     "slot 14 Premier High Warlord's Blade",
+     "slot 16 Premier High Warlord's Crossbow"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "hunter-hybrid-beast-mastery-survival-bis.gear.json",
+    "horde_pushed": [
+     "slot 8 Outrider's Chain Leggings"
+    ],
+    "horde_now": [],
+    "made": "2026-12-12",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": "hunter-hybrid-beast-mastery-survival-bis-alliance.gear.json",
+    "keep_on_tie": "the new main replaces the pushed set",
+    "gains": [
+     0.01733,
+     0.01675
+    ]
+   },
+   {
+    "file": "hunter-marksmanship-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 8 Outrider's Chain Leggings",
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "hunter-marksmanship-bis.gear.json",
+    "horde_pushed": [
+     "slot 8 Outrider's Chain Leggings"
+    ],
+    "horde_now": [],
+    "made": "2026-12-12",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": "hunter-marksmanship-bis-alliance.gear.json",
+    "keep_on_tie": "the pushed set is refused by today's rules",
+    "gains": null
+   },
+   {
+    "file": "hunter-survival-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 8 Outrider's Chain Leggings",
+     "slot 14 Premier High Warlord's Blade"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "hunter-survival-bis.gear.json",
+    "horde_pushed": [
+     "slot 8 Outrider's Chain Leggings"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": "hunter-survival-bis-alliance.gear.json",
+    "keep_on_tie": "the new main replaces the pushed set",
+    "gains": [
+     0.01041,
+     0.0103
+    ]
+   },
+   {
+    "file": "mage-arcane-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 15 Premier High Warlord's Tome of Destruction"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "paladin-retribution-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Destroyer"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "priest-hybrid-discipline-holy-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's War Staff"
+    ],
+    "horde_now": [],
+    "made": "2026-12-14",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "rogue-assassination-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "rogue-combat-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Blade",
+     "slot 15 Premier High Warlord's Quickblade",
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "rogue-hybrid-assassination-combat-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Razor",
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "rogue-hybrid-assassination-subtlety-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Blade",
+     "slot 15 Premier High Warlord's Quickblade",
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "rogue-subtlety-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Blade",
+     "slot 15 Premier High Warlord's Quickblade",
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "shaman-enhancement-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Destroyer"
+    ],
+    "horde_now": [],
+    "made": "2026-12-14",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "shaman-hybrid-elemental-enhancement-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Destroyer"
+    ],
+    "horde_now": [],
+    "made": "2026-12-14",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "warrior-arms-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Greatsword",
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-14",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "warrior-fury-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Cleaver",
+     "slot 15 Premier High Warlord's Blade"
+    ],
+    "horde_now": [],
+    "made": "2026-12-14",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "warrior-protection-bis.gear.json",
+    "horde_pushed": [
+     "slot 8 Outrider's Chain Leggings"
+    ],
+    "horde_now": [],
+    "note": "not in an ML record (a tank or healer set): see the tank and healer reports",
+    "tank_record": "bis",
+    "keep_on_tie": "the made set replaces the base"
+   }
+  ],
+  "horde_now": {}
+ }
+}

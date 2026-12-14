@@ -11,9 +11,11 @@ import gear_tiers as GT  # noqa: E402
 R = GT.R; R.set_game("forever"); repo = R.repo_path(argparse.Namespace(repo=None)); db, zones = GT.load_db(repo)
 rec = json.load(open(D / "raidsim" / "tank-gear.json", encoding="utf-8"))
 bad, rows = [], []
-LABEL = {"dungeon": "Easy", "prebis": "True Pre-BiS"}
+LABEL = {"dungeon": "Easy", "prebis": "True Pre-BiS", "bis": "True BiS"}
+TIERS = os.environ.get("WOW_FOREVER_TANK_TIERS", "dungeon,prebis").split(",")   # (2026-12-12) stage B: bis
+NAME = os.environ.get("WOW_FOREVER_TANK_REPORT", "tank-report-1212")
 for cls in ("warrior", "druid"):
-    for tier in ("dungeon", "prebis"):
+    for tier in TIERS:
         g = (rec.get(cls) or {}).get(tier) or {}
         f = ROOT / g.get("gear", "")
         if not g.get("gear") or not f.exists():
@@ -45,13 +47,13 @@ for cls in ("warrior", "druid"):
                    enchant_confirm=((g.get("enchants") or {}).get("confirm") or {}).get("slots"))
         rows.append(row)
 out = {"rows": rows, "failed": bad}
-(H / "tank-report-1212.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+(H / f"{NAME}.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 v = lambda x: f"{x['value']:.4f} (threat {x['threat']:.1f}, taken {x['dtps']:.1f})" if x else "-"  # noqa: E731
-md = ["# Tank stage: Easy and True Pre-BiS (2026-12-12)", "", "| Tank | List | Seed | Pushed | Base | Written | Result |", "|---|---|---|---|---|---|---|"]
+md = [f"# Tank stage: {' and '.join(LABEL[t] for t in TIERS)} (2026-12-12)", "", "| Tank | List | Seed | Pushed | Base | Written | Result |", "|---|---|---|---|---|---|---|"]
 for r in rows:
     for sd in ("1", "2"):
         md.append(f"| {r['class']} | {r['list']} | {sd} | {v(r[f'pushed_{sd}'])} | {v(r[f'base_{sd}'])} | {v(r[f'written_{sd}'])} | {r['result']} |")
 md += ["", "Failed checks: " + ("; ".join(bad) if bad else "none")]
-(H / "tank-report-1212.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+(H / f"{NAME}.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 print("\n".join(md), flush=True)
 sys.exit(1 if bad else 0)

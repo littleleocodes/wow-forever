@@ -1008,6 +1008,8 @@ def list_rows(rows, ctx=None, sets_on=None):
     player is without; a costly auction buy (100 gold or more) gets the best alternatives that are no auction buy. `sets_on`: the
     list's set bonuses on, to say which a swap loses."""
     if LIST_LAYOUT == "one":
+        if carry_on():
+            raise SystemExit("gear_tables: the carry (WOW_FOREVER_CARRY) is written for layout B only")
         return list_rows_one(rows, ctx)
     side = next((s for s in ("alliance", "horde") if ctx and len(ctx) > 2 and s in str(ctx[2]).split("-")), None)
     role = ctx[4] if ctx and len(ctx) > 4 else None
@@ -1033,18 +1035,19 @@ def list_rows(rows, ctx=None, sets_on=None):
         un = unavailable(row.get("id"))   # (2026-12-11) a set's own lord item: marked, its 2nd best is the one to use; no swap
         costly = not h and _ah_buy(row.get("id")) and (_ah_copper(row.get("id")) or 0) >= 1000000
         nah = bool(costly or (h and "auction house" in h.get("why", "")))
-        alts = ranked_alts(ctx, row, non_ah=nah, n=12)
+        stale = carry_stale(ctx, row)   # (2026-12-12) the Best changed since the alternatives were raced: none shown
+        alts = [] if stale else ranked_alts(ctx, row, non_ah=nah, n=12)
         # (2026-12-11) past the two columns: items whose effect is not simulated and whose stats alone come within UNSIM_BEST of the Best
         maybe = [x for x in alts[2:] if x.get("id") in _unsimulated() and x["less"] <= UNSIM_BEST]
         alts = alts[:2]
         fa = row.get("faction_alt")
         per = None   # (2026-12-11) a shared table whose 2nd or 3rd best only one faction can have: each faction's own
-        if ctx and not side and any(x.get("id") and item_side(x["id"]) for x in alts):
+        if ctx and not side and not stale and any(x.get("id") and item_side(x["id"]) for x in alts):
             # a faction's own copy of the row's item (faction_alt) is its Best, never its alternative
             per = {s: ranked_alts(ctx, row, non_ah=nah, side=s,
                                   exclude=((_url_id(fa["url"]),) if fa and fa.get("for", "").lower() == s else ()))
                    for s in ("alliance", "horde")}
-        if ctx and REPORT_CHANGES:   # (2026-12-11, the Delegator's finding 1) what the lists' rules of today change in the two cells
+        if ctx and REPORT_CHANGES and not stale:   # (2026-12-11, the Delegator's finding 1) what the lists' rules of today change in the two cells
             before = ranked_alts(ctx, row, non_ah=nah, elig=False)
             for k_, lab in ((0, "2nd"), (1, "3rd")):
                 b_ = before[k_]["id"] if len(before) > k_ else None
@@ -1066,7 +1069,7 @@ def list_rows(rows, ctx=None, sets_on=None):
         if h and not un and not (m.get("profession") and h["why"].startswith("needs ")):   # the profession tag says it already
             tags += f" *({h['why']})*"
         why = "" if un else _why_alt(h) if h else "without the auction house" if costly else ""
-        fb = bool(h and h.get("fallback") and _fallback_ok(h, ctx, row)) if not alts else False
+        fb = bool(h and h.get("fallback") and _fallback_ok(h, ctx, row)) if not alts and not stale else False
         if un:
             tags += " *(not obtainable yet, as far as we know" + (": use the 2nd best" if alts or fb else "") + ")*"
         if fa:   # a one-faction item in a set shown as one set: the other side's item (its twin when the stats are the same)
@@ -1087,6 +1090,9 @@ def list_rows(rows, ctx=None, sets_on=None):
             w = alt_words(fid, side, ctx[2] if ctx else None) if fid else ""
             c2 = (f"*{why}:* " if why else "") + f"[{h['fallback']}]({h['fallback_url']}), not raced" + (f"<br>{w}" if w else "")
             COUNT["2nd not raced (a fallback named)"] += 1
+        elif stale:
+            c2 = NOT_AGAIN
+            COUNT["2nd not measured again yet"] += 1
         else:
             c2 = "not raced"
             COUNT["2nd not raced"] += 1
@@ -1095,6 +1101,9 @@ def list_rows(rows, ctx=None, sets_on=None):
             COUNT[f"3rd {alts[1]['evidence']}"] += 1
             if abs(alts[1]["less"] - alts[0]["less"]) < SAME:
                 COUNT["3rd about the same as the 2nd"] += 1
+        elif stale:
+            c3 = NOT_AGAIN
+            COUNT["3rd not measured again yet"] += 1
         else:
             c3 = "not raced"
             COUNT["3rd not raced"] += 1
@@ -1113,6 +1122,63 @@ def list_rows(rows, ctx=None, sets_on=None):
 
 REPORT_CHANGES = False   # the report script's switch: list each 2nd and 3rd cell the lists' rules of today change, with the cause
 CHANGES = []
+
+# (2026-12-12, the Delegator's interim export) The 2nd and 3rd choices were raced against the pushed sets. Until they are raced
+# against the new sets, a page made from the new sets keeps them only in a slot whose Best item is the pushed page's own; a slot
+# whose Best changed reads NOT_AGAIN. WOW_FOREVER_CARRY names a JSON file {"pushed_links": the pushed raidsim/gear-links.json,
+# relative to the repository or absolute}; without it nothing changes (the GearCheck guide export never sets it).
+NOT_AGAIN = "not measured again yet"
+CARRY_NOTE = ("The 2nd and 3rd choices are from the earlier sets and are measured again in the next update; where a slot's best item "
+              "changed since, they read \"" + NOT_AGAIN + "\".")
+CONS_MARK = "measured in the earlier set"   # the consumables gains of a page whose True Pre-BiS set changed since they were measured
+
+
+@functools.lru_cache(maxsize=None)
+def _carry():
+    import os
+    f = os.environ.get("WOW_FOREVER_CARRY")
+    if not f:
+        return None
+    c = json.load(open(f, encoding="utf-8"))
+    pl = pathlib.Path(c["pushed_links"])
+    if not pl.is_absolute():
+        pl = HERE.parent.parent / pl
+    return {"specs": json.load(open(pl, encoding="utf-8")).get("specs") or {}}
+
+
+def _pushed_rows(spec_key, key):
+    """The pushed page's rows of a list, {slot index: item id}: the list's own key, else its base list (the one-slot pass's key)."""
+    L = ((_carry() or {}).get("specs", {}).get(spec_key) or {}).get("lists") or {}
+    x = L.get(key) or L.get(str(key).split("-")[0]) or {}
+    return {r.get("index"): r.get("id") for r in x.get("rows") or []}
+
+
+def carry_stale(ctx, row):
+    """True when the carry is on and the row's Best item is not the pushed page's item for the same slot (its alternatives were
+    raced against another item); False when the carry is off or the slot is unchanged."""
+    if not _carry() or not ctx:
+        return False
+    role = ctx[4] if len(ctx) > 4 else None
+    sk = f"{ctx[0]}|{ctx[1]}" + (f"|{role}" if role else "")
+    return _pushed_rows(sk, ctx[2]).get(row.get("index")) != row.get("id")
+
+
+def carry_on():
+    return bool(_carry())
+
+
+def cons_stale(page_key):
+    """(the consumables section's mark) True when the carry is on and the page's True Pre-BiS set, where its consumables gains were
+    measured, differs from the pushed page's. `page_key`: consumables-section.json's key ("class|spec", "class|spec (tank)", or a
+    healer page's "class|spec")."""
+    if not _carry():
+        return False
+    tank = page_key.endswith(" (tank)")
+    base = page_key[:-len(" (tank)")] if tank else page_key
+    cur = data().get("specs") or {}
+    sk = base + "|tank" if tank else base if base in cur else base + "|heal"
+    now = {r.get("index"): r.get("id") for r in (((cur.get(sk) or {}).get("lists") or {}).get("prebis") or {}).get("rows") or []}
+    return bool(now) and now != _pushed_rows(sk, "prebis")
 
 
 def _fallback_ok(h, ctx, row=None):
@@ -1343,6 +1409,8 @@ def lists_section(cls, spec_name, role=None, lacks=None):
               "on two seeds; True Pre-BiS is the page's tank value" if tank else "the page setting, 10,000 fights on two seeds; "
               "True Pre-BiS is the number at the top of the page" if pt else "full raid, the same fights, two seeds") + "): "
               + "; ".join(parts) + ".", ""]
+    if carry_on():   # (2026-12-12, the Delegator's interim export)
+        o += [f"*{CARRY_NOTE}*", ""]
     for t in LIST_ORDER:
         if t not in L:
             continue

@@ -497,7 +497,19 @@ def run_spec(cls, spec, a, B, rec, out_dir):
         weights = {"default": {"gear": lab_gear(default), "capacity": c0, "capacity_se": c0se, "weights": w0}}
         sets, side_sets = {}, {}
         gs = GT.load_db(repo())
+        old = (rec.get("specs") or {}).get(f"{cls}|{spec}") or {}
         for tier in TIERS:
+            if tier not in a.tiers:   # (2026-12-12, stage B) a list not made again: the record's set and weights, as made
+                if tier not in (old.get("sets") or {}):
+                    raise SystemExit(f"STOP {cls} {spec}: --tiers leaves out {tier}, which the record lacks")
+                sets[tier] = old["sets"][tier]
+                if tier in (old.get("weights") or {}):
+                    weights[tier] = old["weights"][tier]
+                for k, v in (old.get("side_sets") or {}).items():
+                    if k.startswith(tier + "-"):
+                        side_sets[k] = v
+                log(f"  {tier}: kept as made on {old.get('date')} (--tiers)")
+                continue
             pool = GT.pool_of(tier, gs[1])
             items = admissible(cls, tier, pool)
             wd = {k: v["w"] for k, v in w0.items()}
@@ -703,7 +715,11 @@ def main():
     ap.add_argument("--fresh", action="store_true", help="redo specs the record already has")
     ap.add_argument("--jobs", type=int, default=6)
     ap.add_argument("--smoke", action="store_true", help="tiny budgets; sets, record and reports under heallab/deep-smoke/heal-gear/")
+    ap.add_argument("--tiers", default=",".join(TIERS), help="(2026-12-12) the lists to make; the others keep the record's sets (stage B: bis)")
     a = ap.parse_args()
+    a.tiers = [t for t in a.tiers.split(",") if t]
+    if set(a.tiers) - set(TIERS):
+        raise SystemExit(f"heal_gear --tiers: unknown {sorted(set(a.tiers) - set(TIERS))}")
     a.jobs = max(1, min(a.jobs, 6))   # the CPU is shared with the fight lab's runs (2026-10-15)
     s = importlib.util.spec_from_file_location("gear_tiers", DATA / "raidsim" / "gear_tiers.py")
     GT = importlib.util.module_from_spec(s)

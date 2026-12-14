@@ -6,6 +6,7 @@ choice". The hunters' ranged weapon before and after; Affliction's True Pre-BiS 
 in a gap of the lane (one maker at a time). Output deep-runs/r1211/remake-gains-1211.json."""
 import argparse
 import json
+import os
 import pathlib
 import sys
 
@@ -30,11 +31,11 @@ def main():
     ctx = GT.rules_ctx(zones, repo)
     out = []
     only = {tuple(x.strip().split("|")) for x in sys.argv[1:] if x.strip()}   # "class|spec|list" to redo only those rows
-    prev = {(r["class"], r["spec"], r["list"]): r for r in json.load(open(HERE / "r1211/remake-gains-1211.json", encoding="utf-8"))} if only else {}
+    prev = {(r["class"], r["spec"], r["list"]): r for r in json.load(open(HERE / "r1211" / os.environ.get("WOW_FOREVER_GAINS_FILE", "remake-gains-1211.json"), encoding="utf-8"))} if only else {}
     for s in M.specs([], []):
         entry, tal = R.SPECS[s["cls"]][s["entry"]], M.talents_of(s, repo)
         rec = json.load(open(s["record"], encoding="utf-8"))
-        for tier in ("dungeon", "prebis"):
+        for tier in os.environ.get("WOW_FOREVER_GAINS_TIERS", "dungeon,prebis").split(","):   # (2026-12-12) stage B: bis
             if only and (s["cls"], s["spec"], tier) not in only:
                 if (s["cls"], s["spec"], tier) in prev:
                     out.append(prev[(s["cls"], s["spec"], tier)])
@@ -86,7 +87,7 @@ def main():
                 row["ranged"] = [(db.get(old[RG].get("id")) or {}).get("name"), (db.get(new[RG].get("id")) or {}).get("name")]
             out.append(row)
             print(json.dumps(row)[:300], flush=True)
-    (HERE / "r1211/remake-gains-1211.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    (HERE / "r1211" / os.environ.get("WOW_FOREVER_GAINS_FILE", "remake-gains-1211.json")).write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print("done", flush=True)
 
 

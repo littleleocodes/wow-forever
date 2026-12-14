@@ -1076,8 +1076,8 @@ def main():
     a0 = ap.parse_args()
     global ONLY, CARRY
     ONLY, CARRY = a0.only, a0.carry
-    if CARRY and (ONLY != "prebis" or not os.environ.get("WOW_FOREVER_BEFORE_DIR")):
-        raise SystemExit("make_lists --carry: only with --only prebis and WOW_FOREVER_BEFORE_DIR (the pushed sets)")
+    if CARRY and (ONLY not in ("prebis", "bis") or not os.environ.get("WOW_FOREVER_BEFORE_DIR")):   # (2026-12-12, stage B: True BiS's versions carried too)
+        raise SystemExit("make_lists --carry: only with --only prebis or bis and WOW_FOREVER_BEFORE_DIR (the pushed sets)")
     if ONLY == "prebis" and set(a0.phases.split(",")) & {"down", "check", "tanks-healers"}:
         raise SystemExit("make_lists --only prebis: the phases down, check and tanks-healers need True BiS (--only bis, or no --only)")
     if os.environ.get("WOW_FOREVER_NO_RACIALS") != "1" and not a0.dry_run:   # (2026-11-23) the pages' numbers are made with racials off

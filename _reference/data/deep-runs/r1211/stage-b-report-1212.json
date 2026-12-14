@@ -1,0 +1,3242 @@
+{
+ "code": "a8d48fff2282",
+ "raid_sources": {
+  "fingerprint": "77a00ba6",
+  "counts": {
+   "Onyxia's Lair seen": 35,
+   "Hyjal Summit seen": 203,
+   "The Barrow Deeps seen": 54,
+   "Hyjal Summit not seen": 118
+  }
+ },
+ "counts": {
+  "the pushed set is refused by today's rules": 16,
+  "the new main is the pushed set": 1,
+  "the new main replaces the pushed set": 14
+ },
+ "mains": [
+  {
+   "class": "druid",
+   "spec": "Balance",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "druid-balance-bis-alliance.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 10 Elemental Focus Band: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Astral Veil",
+     "Briarwood Reed",
+     "Channeler's Ring",
+     "Dreamsap Wristguards",
+     "Rune Band of Wizardry"
+    ],
+    "out": [
+     "Arcanoweave Cloak",
+     "Dryad's Wrist Bindings",
+     "Elemental Focus Band",
+     "Eye of the Beast",
+     "Songstone of Ironforge"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 0,
+    "groups": null,
+    "joint": null
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.00256,
+     0.00317
+    ],
+    "kind": "forced, then changed by choice",
+    "repaired_slots": [
+     10
+    ]
+   }
+  },
+  {
+   "class": "druid",
+   "spec": "Feral Combat",
+   "result": "the new main is the pushed set",
+   "pushed": "druid-feral-combat-bis-alliance.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": null,
+   "items": {
+    "in": [],
+    "out": [],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 0,
+    "groups": null,
+    "joint": null
+   },
+   "vs_repaired_pushed": {
+    "gain": null,
+    "kind": "unchanged",
+    "repaired_slots": []
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Beast Mastery",
+   "result": "the new main replaces the pushed set",
+   "pushed": "hunter-beast-mastery-bis-alliance.gear.json",
+   "gains": [
+    0.02489,
+    0.02544
+   ],
+   "mean": 0.02516,
+   "refused": null,
+   "items": {
+    "in": [
+     "Bands of the Abyss",
+     "Eskhandar's Pelt",
+     "Gloomrunner's Ring",
+     "Longwatch Handguards",
+     "Pulsewalker Boots",
+     "Strataspike",
+     "Wildstalker's Spaulders"
+    ],
+    "out": [
+     "Beastmaster's Bindings",
+     "Beastmaster's Gauntlets",
+     "Beastmaster's Treads",
+     "Cutthroat's Signet",
+     "Howler's Furs",
+     "Legionite Glaive",
+     "Theramore Pauldrons"
+    ],
+    "enchants": [
+     "slot 6: Enchant Gloves - Greater Agility -> Enchant Gloves - Minor Haste"
+    ]
+   },
+   "confirm": {
+    "slots": 4,
+    "groups": [
+     {
+      "to": "Lesser Arcane Amalgamation",
+      "to_id": 1508,
+      "slots": [
+       0,
+       8
+      ],
+      "items": [
+       "Black Dragonscale Helm",
+       "Sentinel's Chain Leggings"
+      ],
+      "gain_seed1": -0.003,
+      "gain_seed2": -0.00345,
+      "mean": -0.00322,
+      "stands": false
+     }
+    ],
+    "joint": {
+     "changes": [
+      {
+       "slot": 0,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508
+      },
+      {
+       "slot": 6,
+       "to": "Enchant Gloves - Minor Haste",
+       "to_id": 931
+      },
+      {
+       "slot": 8,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508
+      },
+      {
+       "slot": 14,
+       "to": "Enchant Weapon - Crusader",
+       "to_id": 1900
+      }
+     ],
+     "gain_seed1": -0.01874,
+     "gain_seed2": -0.01899,
+     "mean": -0.01887,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.0249,
+     0.02544
+    ],
+    "kind": "changed by choice",
+    "repaired_slots": []
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "hunter-hybrid-beast-mastery-marksmanship-bis-alliance.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 6 Wildstalker's Gauntlets: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Bands of the Abyss",
+     "Eskhandar's Pelt",
+     "Gloomrunner's Ring",
+     "Longwatch Handguards",
+     "Pulsewalker Boots",
+     "Strataspike",
+     "Wildstalker's Spaulders"
+    ],
+    "out": [
+     "Beastmaster's Treads",
+     "Cape of the Black Baron",
+     "Cutthroat's Signet",
+     "Legionite Glaive",
+     "Marksman Bands",
+     "Theramore Pauldrons",
+     "Wildstalker's Gauntlets"
+    ],
+    "enchants": [
+     "slot 6: Enchant Gloves - Greater Agility -> Enchant Gloves - Minor Haste"
+    ]
+   },
+   "confirm": {
+    "slots": 4,
+    "groups": [
+     {
+      "to": "Lesser Arcane Amalgamation",
+      "to_id": 1508,
+      "slots": [
+       0,
+       8
+      ],
+      "items": [
+       "Black Dragonscale Helm",
+       "Sentinel's Chain Leggings"
+      ],
+      "gain_seed1": -0.00303,
+      "gain_seed2": -0.00244,
+      "mean": -0.00273,
+      "stands": false
+     }
+    ],
+    "joint": {
+     "changes": [
+      {
+       "slot": 0,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508
+      },
+      {
+       "slot": 6,
+       "to": "Enchant Gloves - Minor Haste",
+       "to_id": 931
+      },
+      {
+       "slot": 8,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508
+      },
+      {
+       "slot": 14,
+       "to": "Enchant Weapon - Crusader",
+       "to_id": 1900
+      }
+     ],
+     "gain_seed1": -0.01928,
+     "gain_seed2": -0.01896,
+     "mean": -0.01912,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.00769,
+     0.00808
+    ],
+    "kind": "forced, then changed by choice",
+    "repaired_slots": [
+     6
+    ]
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Survival",
+   "result": "the new main replaces the pushed set",
+   "pushed": "hunter-hybrid-beast-mastery-survival-bis-alliance.gear.json",
+   "gains": [
+    0.01733,
+    0.01675
+   ],
+   "mean": 0.01704,
+   "refused": null,
+   "items": {
+    "in": [
+     "Beastmaster's Bindings",
+     "Beastmaster's Cap",
+     "Bonescraper",
+     "Crystalstring Hornbow",
+     "Deathbringer",
+     "Eskhandar's Pelt",
+     "Highlander's Leather Boots",
+     "Highlander's Leather Girdle",
+     "Highlander's Leather Shoulders",
+     "Longwatch Handguards",
+     "Loop of Lingering Echoes",
+     "Seed of Unreason"
+    ],
+    "out": [
+     "Black Dragonscale Helm",
+     "Bloodmail Belt",
+     "Bloodmail Boots",
+     "Bloodmail Gauntlets",
+     "Cape of the Black Baron",
+     "Cutthroat's Signet",
+     "Distracting Dagger",
+     "Mark of Fordring",
+     "Precisely Calibrated Boomstick",
+     "Teebu's Blazing Longsword",
+     "Theramore Pauldrons",
+     "Windtalker's Wristguards"
+    ],
+    "enchants": [
+     "slot 6: Enchant Gloves - Greater Agility -> Enchant Gloves - Minor Haste"
+    ]
+   },
+   "confirm": {
+    "slots": 5,
+    "groups": [
+     {
+      "to": "Lesser Arcane Amalgamation",
+      "to_id": 1508,
+      "slots": [
+       0,
+       8
+      ],
+      "items": [
+       "Black Dragonscale Helm",
+       "Sentinel's Chain Leggings"
+      ],
+      "gain_seed1": -0.00369,
+      "gain_seed2": -0.00455,
+      "mean": -0.00412,
+      "stands": false
+     },
+     {
+      "to": "Enchant Weapon - Crusader",
+      "to_id": 1900,
+      "slots": [
+       14,
+       15
+      ],
+      "items": [
+       "Teebu's Blazing Longsword",
+       "Distracting Dagger"
+      ],
+      "gain_seed1": -0.00639,
+      "gain_seed2": -0.00766,
+      "mean": -0.00702,
+      "stands": false
+     }
+    ],
+    "joint": {
+     "changes": [
+      {
+       "slot": 0,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508
+      },
+      {
+       "slot": 6,
+       "to": "Enchant Gloves - Minor Haste",
+       "to_id": 931
+      },
+      {
+       "slot": 8,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508
+      },
+      {
+       "slot": 14,
+       "to": "Enchant Weapon - Crusader",
+       "to_id": 1900
+      },
+      {
+       "slot": 15,
+       "to": "Enchant Weapon - Crusader",
+       "to_id": 1900
+      }
+     ],
+     "gain_seed1": -0.00982,
+     "gain_seed2": -0.01104,
+     "mean": -0.01043,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.01733,
+     0.01676
+    ],
+    "kind": "changed by choice",
+    "repaired_slots": []
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Marksmanship",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "hunter-marksmanship-bis-alliance.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 6 Wildstalker's Gauntlets: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Longwatch Handguards"
+    ],
+    "out": [
+     "Wildstalker's Gauntlets"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 1,
+    "groups": null,
+    "joint": {
+     "changes": [
+      {
+       "slot": 14,
+       "to": "Enchant Gloves - Superior Agility",
+       "to_id": 2564
+      }
+     ],
+     "gain_seed1": -0.0074,
+     "gain_seed2": -0.00737,
+     "mean": -0.00739,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": null,
+    "kind": "forced, equal to the repaired set",
+    "repaired_slots": [
+     6
+    ]
+   }
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "result": "the new main replaces the pushed set",
+   "pushed": "hunter-survival-bis-alliance.gear.json",
+   "gains": [
+    0.01041,
+    0.0103
+   ],
+   "mean": 0.01036,
+   "refused": null,
+   "items": {
+    "in": [
+     "Beastmaster's Bindings",
+     "Beastmaster's Cap",
+     "Crystalstring Hornbow",
+     "Deathbringer",
+     "Eskhandar's Left Claw",
+     "Eskhandar's Pelt",
+     "Longwatch Handguards",
+     "Loop of Lingering Echoes",
+     "Onyxia Tooth Pendant",
+     "Winterhide Cinch"
+    ],
+    "out": [
+     "Black Dragonscale Helm",
+     "Cape of the Black Baron",
+     "Cutthroat's Signet",
+     "Distracting Dagger",
+     "Forest Stalker's Bracers",
+     "Mark of Fordring",
+     "Marksman's Girdle",
+     "Precisely Calibrated Boomstick",
+     "Teebu's Blazing Longsword",
+     "Theramore Gloves"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 4,
+    "groups": [
+     {
+      "to": "Lesser Arcane Amalgamation",
+      "to_id": 1508,
+      "slots": [
+       0,
+       8
+      ],
+      "items": [
+       "Black Dragonscale Helm",
+       "Sentinel's Chain Leggings"
+      ],
+      "gain_seed1": -0.00263,
+      "gain_seed2": -0.00284,
+      "mean": -0.00273,
+      "stands": false
+     },
+     {
+      "to": "Enchant Weapon - Crusader",
+      "to_id": 1900,
+      "slots": [
+       14,
+       15
+      ],
+      "items": [
+       "Teebu's Blazing Longsword",
+       "Distracting Dagger"
+      ],
+      "gain_seed1": -0.00752,
+      "gain_seed2": -0.00752,
+      "mean": -0.00752,
+      "stands": false
+     }
+    ],
+    "joint": {
+     "changes": [
+      {
+       "slot": 0,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508
+      },
+      {
+       "slot": 8,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508
+      },
+      {
+       "slot": 14,
+       "to": "Enchant Weapon - Crusader",
+       "to_id": 1900
+      },
+      {
+       "slot": 15,
+       "to": "Enchant Weapon - Crusader",
+       "to_id": 1900
+      }
+     ],
+     "gain_seed1": -0.0105,
+     "gain_seed2": -0.01077,
+     "mean": -0.01063,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.01041,
+     0.01031
+    ],
+    "kind": "changed by choice",
+    "repaired_slots": []
+   }
+  },
+  {
+   "class": "mage",
+   "spec": "Arcane",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "mage-arcane-bis.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 2 Manaflare Mantle: not in True BiS",
+    "slot 11 Elemental Focus Band: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Ancient Cornerstone Grimoire",
+     "Astral Veil",
+     "Dryad's Wrist Bindings",
+     "Manaflare Boots",
+     "Manaflare Mantle (280454)",
+     "Robe of the Archmage",
+     "Songstone of Ironforge",
+     "Wand of Forgotten Wails",
+     "Wildweave Pants"
+    ],
+    "out": [
+     "Arcanoweave Cloak",
+     "Bonecreeper Stylus",
+     "Elemental Focus Band",
+     "Manaflare Mantle (273906)",
+     "Sorcerer's Bindings",
+     "Sorcerer's Leggings",
+     "Sorcerer's Robes",
+     "Sorcerer's Sandals",
+     "Therazane's Touch"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 1,
+    "groups": null,
+    "joint": {
+     "changes": [
+      {
+       "slot": 14,
+       "to": "Enchant Weapon - Mighty Intellect",
+       "to_id": 2568
+      }
+     ],
+     "gain_seed1": -0.02174,
+     "gain_seed2": -0.02146,
+     "mean": -0.0216,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.02759,
+     0.0297
+    ],
+    "kind": "forced, then changed by choice",
+    "repaired_slots": [
+     2,
+     11
+    ]
+   }
+  },
+  {
+   "class": "mage",
+   "spec": "Fire",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "mage-fire-bis.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 2 Manaflare Mantle: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Astral Veil",
+     "Belt of the Archmage",
+     "Black Court Bindings",
+     "Briarwood Reed",
+     "Elemental Mage Staff",
+     "Manaflare Boots",
+     "Manaflare Mantle (280454)",
+     "Spellweaver's Turban",
+     "Wand of Forgotten Wails",
+     "Wildweave Pants"
+    ],
+    "out": [
+     "Arcanoweave Cloak",
+     "Bonecreeper Stylus",
+     "Manaflare Mantle (273906)",
+     "Sageblade",
+     "Smolderweb's Eye",
+     "Sorcerer's Belt",
+     "Sorcerer's Bindings",
+     "Sorcerer's Crown",
+     "Sorcerer's Leggings",
+     "Sorcerer's Sandals",
+     "Tome of Fiery Arcana"
+    ],
+    "enchants": [
+     "slot 14: Enchant Weapon - Revelation -> Enchant 2H Weapon - Spellblasting",
+     "slot 15: Enchant Off-Hand - Wisdom -> none"
+    ]
+   },
+   "confirm": {
+    "slots": 0,
+    "groups": null,
+    "joint": null
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.01267,
+     0.013
+    ],
+    "kind": "forced, then changed by choice",
+    "repaired_slots": [
+     2
+    ]
+   }
+  },
+  {
+   "class": "mage",
+   "spec": "Frost",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "mage-frost-bis.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 2 Manaflare Mantle: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Astral Veil",
+     "Belt of the Archmage",
+     "Dryad's Wrist Bindings",
+     "Manaflare Boots",
+     "Manaflare Mantle (280454)",
+     "Prism of Duality",
+     "Spellweaver's Turban",
+     "Wildweave Pants"
+    ],
+    "out": [
+     "Arcanoweave Cloak",
+     "Frozen Heart of the Mountain",
+     "Manaflare Mantle (273906)",
+     "Sorcerer's Belt",
+     "Sorcerer's Bindings",
+     "Sorcerer's Crown",
+     "Sorcerer's Leggings",
+     "Sorcerer's Sandals"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 0,
+    "groups": null,
+    "joint": null
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.02979,
+     0.03015
+    ],
+    "kind": "forced, then changed by choice",
+    "repaired_slots": [
+     2
+    ]
+   }
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Arcane/Frost",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "mage-hybrid-arcane-frost-bis.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 2 Manaflare Mantle: not in True BiS",
+    "slot 11 Elemental Focus Band: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Ancient Cornerstone Grimoire",
+     "Astral Veil",
+     "Dryad's Wrist Bindings",
+     "Manaflare Boots",
+     "Manaflare Mantle (280454)",
+     "Prism of Duality",
+     "Robe of the Archmage",
+     "Songstone of Ironforge",
+     "Wand of Forgotten Wails",
+     "Wildweave Pants"
+    ],
+    "out": [
+     "Arcanoweave Cloak",
+     "Bonecreeper Stylus",
+     "Elemental Focus Band",
+     "Eye of the Beast",
+     "Manaflare Mantle (273906)",
+     "Sorcerer's Bindings",
+     "Sorcerer's Leggings",
+     "Sorcerer's Robes",
+     "Sorcerer's Sandals",
+     "Therazane's Touch"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 1,
+    "groups": null,
+    "joint": {
+     "changes": [
+      {
+       "slot": 14,
+       "to": "Enchant Weapon - Mighty Intellect",
+       "to_id": 2568
+      }
+     ],
+     "gain_seed1": -0.02925,
+     "gain_seed2": -0.02892,
+     "mean": -0.02908,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.04007,
+     0.04056
+    ],
+    "kind": "forced, then changed by choice",
+    "repaired_slots": [
+     2,
+     11
+    ]
+   }
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Fire/Frost",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "mage-hybrid-fire-frost-bis.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 10 Elemental Focus Band: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Astral Veil",
+     "Black Court Bindings",
+     "Don Julio's Band",
+     "Elemental Mage Staff",
+     "Manaflare Boots",
+     "Manaflare Crown",
+     "Manaflare Mantle",
+     "Manaflare Pants",
+     "Onyxia Tooth Pendant",
+     "Sorcerer's Gauntlets",
+     "Wand of Forgotten Wails"
+    ],
+    "out": [
+     "Arcanoweave Cloak",
+     "Dryad's Wrist Bindings",
+     "Elemental Focus Band",
+     "Inferno Gloves",
+     "Mantle of the Timbermaw",
+     "Nacreous Shell Necklace",
+     "Pyric Caduceus",
+     "Sageblade",
+     "Sorcerer's Leggings",
+     "Sorcerer's Sandals",
+     "Spellweaver's Turban",
+     "Tome of Fiery Arcana"
+    ],
+    "enchants": [
+     "slot 6: Mystic Rugged Armor Kit -> Enchant Gloves - Minor Haste",
+     "slot 14: Enchant Weapon - Revelation -> Enchant 2H Weapon - Spellblasting",
+     "slot 15: Enchant Off-Hand - Wisdom -> none"
+    ]
+   },
+   "confirm": {
+    "slots": 1,
+    "groups": null,
+    "joint": {
+     "changes": [
+      {
+       "slot": 6,
+       "to": "Enchant Gloves - Minor Haste",
+       "to_id": 931
+      }
+     ],
+     "gain_seed1": 0.00173,
+     "gain_seed2": 0.00122,
+     "mean": 0.00147,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.04217,
+     0.04219
+    ],
+    "kind": "forced, then changed by choice",
+    "repaired_slots": [
+     10,
+     11
+    ]
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "paladin-hybrid-holy-retribution-bis.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 9 Justice Greaves: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Astral Veil",
+     "Auroral Epaulets",
+     "Justice Greaves (280926)",
+     "Prism of Duality",
+     "Ring of Violet Diamonds",
+     "Thunderwake Handguards",
+     "Undertow Legplates",
+     "Vambraces of Echoing Stone",
+     "Weakness Analyzer"
+    ],
+    "out": [
+     "Arcanoweave Cloak",
+     "Battleborn Armbraces",
+     "Blackhand's Breadth",
+     "Champion's Legplates",
+     "Channeler's Ring",
+     "Heartflame Gauntlets",
+     "Justice Greaves (273911)",
+     "Mantle of the Timbermaw",
+     "Smolderweb's Eye"
+    ],
+    "enchants": [
+     "slot 0: Arcanum of Rapidity -> Arcanum of Focus",
+     "slot 8: Arcanum of Rapidity -> Arcanum of Focus"
+    ]
+   },
+   "confirm": {
+    "slots": 3,
+    "groups": [
+     {
+      "to": "Arcanum of Focus",
+      "to_id": 2544,
+      "slots": [
+       0,
+       8
+      ],
+      "items": [
+       "Stalwart Helm",
+       "Champion's Legplates"
+      ],
+      "gain_seed1": 0.00386,
+      "gain_seed2": 0.00234,
+      "mean": 0.0031,
+      "stands": true
+     }
+    ],
+    "joint": {
+     "changes": [
+      {
+       "slot": 14,
+       "to": "Enchant Weapon - Crusader",
+       "to_id": 1900
+      }
+     ],
+     "gain_seed1": -0.02439,
+     "gain_seed2": -0.02394,
+     "mean": -0.02417,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.03022,
+     0.0291
+    ],
+    "kind": "forced, then changed by choice",
+    "repaired_slots": [
+     9
+    ]
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "result": "the new main replaces the pushed set",
+   "pushed": "paladin-hybrid-protection-retribution-bis.gear.json",
+   "gains": [
+    0.01858,
+    0.01754
+   ],
+   "mean": 0.01806,
+   "refused": null,
+   "items": {
+    "in": [
+     "Abysswalker Greathammer",
+     "Astral Veil",
+     "Auroral Epaulets",
+     "Devilsaur Gauntlets",
+     "Devilsaur Leggings",
+     "Girdle of the Drowned",
+     "Justice Greaves",
+     "Libram of Law",
+     "Onyxia Tooth Pendant",
+     "Prism of Duality",
+     "Ring of Violet Diamonds",
+     "Soulforge Greathelm",
+     "Vambraces of Echoing Stone"
+    ],
+    "out": [
+     "Berserker Bracers",
+     "Bloodmail Belt",
+     "Bloodmail Boots",
+     "Bloodmail Gauntlets",
+     "Cape of the Black Baron",
+     "Darkmoon Card: Maelstrom",
+     "Destiny",
+     "Don Mauricio's Band of Domination",
+     "Libram of Fervor",
+     "Lionheart Helm",
+     "Mark of Fordring",
+     "Soulforge Spaulders",
+     "Titanic Leggings"
+    ],
+    "enchants": [
+     "slot 14: Enchant Weapon - Crusader -> Enchant 2H Weapon - Spellblasting"
+    ]
+   },
+   "confirm": {
+    "slots": 1,
+    "groups": null,
+    "joint": {
+     "changes": [
+      {
+       "slot": 14,
+       "to": "Enchant 2H Weapon - Spellblasting",
+       "to_id": 7662
+      }
+     ],
+     "gain_seed1": 0.00031,
+     "gain_seed2": 0.0015,
+     "mean": 0.00091,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.01859,
+     0.01753
+    ],
+    "kind": "changed by choice",
+    "repaired_slots": []
+   }
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "result": "the new main replaces the pushed set",
+   "pushed": "paladin-retribution-bis.gear.json",
+   "gains": [
+    0.02758,
+    0.0277
+   ],
+   "mean": 0.02764,
+   "refused": null,
+   "items": {
+    "in": [
+     "Abysswalker Greathammer",
+     "Astral Veil",
+     "Grips of Fading Life",
+     "Justice Greaves",
+     "Libram of Law",
+     "Onyxia Tooth Pendant",
+     "Prism of Duality",
+     "Ring of Violet Diamonds",
+     "Titanic Leggings",
+     "Vambraces of Echoing Stone",
+     "Winterhide Cinch"
+    ],
+    "out": [
+     "Arcanoweave Cloak",
+     "Channeler's Ring",
+     "Destiny",
+     "Furbolg Berserker's Boots",
+     "Heart of Wyrmthalak",
+     "Libram of Fervor",
+     "Mark of Fordring",
+     "Pristine Scorpid Leggings",
+     "Soulforge Belt",
+     "Soulforge Bracers",
+     "Soulforge Gauntlets"
+    ],
+    "enchants": [
+     "slot 0: Lesser Arcane Amalgamation -> Arcanum of Rapidity",
+     "slot 1: Enchant Necklace - Strength -> Enchant Necklace - Spell Power",
+     "slot 8: Lesser Arcane Amalgamation -> Arcanum of Rapidity",
+     "slot 9: Enchant Bracer - Greater Agility -> Mystic Rugged Armor Kit",
+     "slot 14: Enchant Weapon - Crusader -> Enchant 2H Weapon - Spellblasting"
+    ]
+   },
+   "confirm": {
+    "slots": 5,
+    "groups": [
+     {
+      "to": "Arcanum of Rapidity",
+      "to_id": 2543,
+      "slots": [
+       0,
+       8
+      ],
+      "items": [
+       "Lionheart Helm",
+       "Pristine Scorpid Leggings"
+      ],
+      "gain_seed1": 0.00652,
+      "gain_seed2": 0.00555,
+      "mean": 0.00603,
+      "stands": true
+     }
+    ],
+    "joint": {
+     "changes": [
+      {
+       "slot": 1,
+       "to": "Enchant Necklace - Spell Power",
+       "to_id": 8218
+      },
+      {
+       "slot": 9,
+       "to": "Mystic Rugged Armor Kit",
+       "to_id": 8492
+      },
+      {
+       "slot": 14,
+       "to": "Enchant 2H Weapon - Spellblasting",
+       "to_id": 7662
+      }
+     ],
+     "gain_seed1": -0.00019,
+     "gain_seed2": 0.00047,
+     "mean": 0.00014,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.02759,
+     0.02769
+    ],
+    "kind": "changed by choice",
+    "repaired_slots": []
+   }
+  },
+  {
+   "class": "priest",
+   "spec": "Hybrid Discipline/Holy",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "priest-hybrid-discipline-holy-bis-alliance.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 10 Elemental Focus Band: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Astral Veil",
+     "Key to the Kingdom",
+     "Maiden's Circle",
+     "Wand of Forgotten Wails"
+    ],
+    "out": [
+     "Arcanoweave Cloak",
+     "Bonecreeper Stylus",
+     "Elemental Focus Band",
+     "Ironbark Staff"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 0,
+    "groups": null,
+    "joint": null
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.00639,
+     0.00645
+    ],
+    "kind": "forced, then changed by choice",
+    "repaired_slots": [
+     10,
+     11
+    ]
+   }
+  },
+  {
+   "class": "priest",
+   "spec": "Shadow",
+   "result": "the new main replaces the pushed set",
+   "pushed": "priest-shadow-bis-alliance.gear.json",
+   "gains": [
+    0.02019,
+    0.01928
+   ],
+   "mean": 0.01973,
+   "refused": null,
+   "items": {
+    "in": [
+     "Astral Veil",
+     "Crown of Conviction",
+     "Key to the Kingdom",
+     "Leggings of Overwhelming Power",
+     "Treads of Conviction",
+     "Wand of Forgotten Wails"
+    ],
+    "out": [
+     "Arcanoweave Cloak",
+     "Ironbark Staff",
+     "Leggings of Torment",
+     "Skul's Ghastly Touch",
+     "Virtuous Cowl",
+     "Virtuous Slippers"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 0,
+    "groups": null,
+    "joint": null
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.02018,
+     0.01928
+    ],
+    "kind": "changed by choice",
+    "repaired_slots": []
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Assassination",
+   "result": "the new main replaces the pushed set",
+   "pushed": "rogue-assassination-bis.gear.json",
+   "gains": [
+    0.00171,
+    0.00287
+   ],
+   "mean": 0.00229,
+   "refused": null,
+   "items": {
+    "in": [
+     "Crystalstring Hornbow",
+     "Dawn Armor",
+     "Forest Stalker's Bracers",
+     "Grimstitch Boots",
+     "Grimstitch Mask",
+     "Heartseeker",
+     "Loop of Lingering Echoes",
+     "Phantom Commander Cloak",
+     "Seed of Unreason"
+    ],
+    "out": [
+     "Cape of the Black Baron",
+     "Cutthroat's Signet",
+     "Darkmantle Bracers",
+     "Darkmantle Cap",
+     "Darkmantle Footpads",
+     "Darkmantle Tunic",
+     "Distracting Dagger",
+     "Onyxia Tooth Pendant",
+     "Satyr's Bow"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 0,
+    "groups": null,
+    "joint": null
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.00171,
+     0.00287
+    ],
+    "kind": "changed by choice",
+    "repaired_slots": []
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "result": "the new main replaces the pushed set",
+   "pushed": "rogue-combat-bis.gear.json",
+   "gains": [
+    0.03267,
+    0.03137
+   ],
+   "mean": 0.03202,
+   "refused": null,
+   "items": {
+    "in": [
+     "Crystalstring Hornbow",
+     "Forest Stalker's Bracers",
+     "Grimstitch Boots",
+     "Grimstitch Mask",
+     "Grimstitch Pants",
+     "Grimstitch Spaulders",
+     "Loop of Lingering Echoes",
+     "Phantom Commander Cloak",
+     "Rumination",
+     "Sacred Glade Talwar",
+     "Seed of Unreason",
+     "Theramore Gloves"
+    ],
+    "out": [
+     "Cutthroat's Signet",
+     "Darkmantle Bracers",
+     "Darkmantle Cap",
+     "Darkmantle Footpads",
+     "Darkmantle Spaulders",
+     "Devilsaur Gauntlets",
+     "Devilsaur Leggings",
+     "Felstriker",
+     "Howler's Furs",
+     "Mark of Fordring",
+     "Precisely Calibrated Boomstick",
+     "Teebu's Blazing Longsword"
+    ],
+    "enchants": [
+     "slot 0: Arcanum of Rapidity -> Lesser Arcane Amalgamation",
+     "slot 8: Arcanum of Rapidity -> Lesser Arcane Amalgamation"
+    ]
+   },
+   "confirm": {
+    "slots": 2,
+    "groups": [
+     {
+      "to": "Lesser Arcane Amalgamation",
+      "to_id": 1508,
+      "slots": [
+       0,
+       8
+      ],
+      "items": [
+       "Darkmantle Cap",
+       "Devilsaur Leggings"
+      ],
+      "gain_seed1": 0.00128,
+      "gain_seed2": -0.00023,
+      "mean": 0.00052,
+      "stands": false
+     }
+    ],
+    "joint": {
+     "changes": [
+      {
+       "slot": 0,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508
+      },
+      {
+       "slot": 8,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1508
+      }
+     ],
+     "gain_seed1": 0.00128,
+     "gain_seed2": -0.00023,
+     "mean": 0.00052,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.03266,
+     0.03137
+    ],
+    "kind": "changed by choice",
+    "repaired_slots": []
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Combat",
+   "result": "the new main replaces the pushed set",
+   "pushed": "rogue-hybrid-assassination-combat-bis.gear.json",
+   "gains": [
+    0.01046,
+    0.00969
+   ],
+   "mean": 0.01008,
+   "refused": null,
+   "items": {
+    "in": [
+     "Crystalstring Hornbow",
+     "Forest Stalker's Bracers",
+     "Grimstitch Mask",
+     "Loop of Lingering Echoes",
+     "Phantom Commander Cloak",
+     "Seed of Unreason",
+     "Stillwater Striders",
+     "Stormshroud Gloves",
+     "Stormshroud Pants",
+     "Stormshroud Shoulders"
+    ],
+    "out": [
+     "Cape of the Black Baron",
+     "Cutthroat's Signet",
+     "Darkmantle Bracers",
+     "Darkmantle Cap",
+     "Darkmantle Footpads",
+     "Darkmantle Spaulders",
+     "Devilsaur Gauntlets",
+     "Devilsaur Leggings",
+     "Onyxia Tooth Pendant",
+     "Satyr's Bow"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 1,
+    "groups": null,
+    "joint": {
+     "changes": [
+      {
+       "slot": 15,
+       "to": "Enchant Weapon - Crusader",
+       "to_id": 1900
+      }
+     ],
+     "gain_seed1": -0.00124,
+     "gain_seed2": -0.00133,
+     "mean": -0.00129,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.01047,
+     0.00969
+    ],
+    "kind": "changed by choice",
+    "repaired_slots": []
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Subtlety",
+   "result": "the new main replaces the pushed set",
+   "pushed": "rogue-hybrid-assassination-subtlety-bis-alliance.gear.json",
+   "gains": [
+    0.03143,
+    0.03243
+   ],
+   "mean": 0.03193,
+   "refused": null,
+   "items": {
+    "in": [
+     "Crystalstring Hornbow",
+     "Forest Stalker's Bracers",
+     "Grimstitch Boots",
+     "Grimstitch Mask",
+     "Grimstitch Spaulders",
+     "Loop of Lingering Echoes",
+     "Phantom Commander Cloak",
+     "Rumination",
+     "Sacred Glade Talwar",
+     "Seed of Unreason",
+     "Theramore Gloves"
+    ],
+    "out": [
+     "Cape of the Black Baron",
+     "Cutthroat's Signet",
+     "Darkmantle Bracers",
+     "Darkmantle Cap",
+     "Darkmantle Footpads",
+     "Darkmantle Grips",
+     "Dragon's Call",
+     "Onyxia Tooth Pendant",
+     "Riphook",
+     "Teebu's Blazing Longsword",
+     "Theramore Pauldrons"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 1,
+    "groups": null,
+    "joint": {
+     "changes": [
+      {
+       "slot": 15,
+       "to": "Enchant Weapon - Crusader",
+       "to_id": 1900
+      }
+     ],
+     "gain_seed1": 0.0011,
+     "gain_seed2": 0.00073,
+     "mean": 0.00092,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.03144,
+     0.03243
+    ],
+    "kind": "changed by choice",
+    "repaired_slots": []
+   }
+  },
+  {
+   "class": "rogue",
+   "spec": "Subtlety",
+   "result": "the new main replaces the pushed set",
+   "pushed": "rogue-subtlety-bis.gear.json",
+   "gains": [
+    0.0187,
+    0.01884
+   ],
+   "mean": 0.01877,
+   "refused": null,
+   "items": {
+    "in": [
+     "Crystalstring Hornbow",
+     "Darkmantle Grips",
+     "Darkmantle Pants",
+     "Loop of Lingering Echoes",
+     "Phantom Commander Cloak",
+     "Rumination",
+     "Sacred Glade Talwar",
+     "Seed of Unreason"
+    ],
+    "out": [
+     "Bloodseeker",
+     "Cape of the Black Baron",
+     "Cutthroat's Signet",
+     "Devilsaur Gauntlets",
+     "Devilsaur Leggings",
+     "Distracting Dagger",
+     "Felstriker",
+     "Mark of Fordring"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 1,
+    "groups": null,
+    "joint": {
+     "changes": [
+      {
+       "slot": 15,
+       "to": "Enchant Weapon - Crusader",
+       "to_id": 1900
+      }
+     ],
+     "gain_seed1": -0.00121,
+     "gain_seed2": -0.00063,
+     "mean": -0.00092,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.01869,
+     0.01883
+    ],
+    "kind": "changed by choice",
+    "repaired_slots": []
+   }
+  },
+  {
+   "class": "shaman",
+   "spec": "Elemental",
+   "result": "the new main replaces the pushed set",
+   "pushed": "shaman-elemental-bis-alliance.gear.json",
+   "gains": [
+    0.03094,
+    0.03169
+   ],
+   "mean": 0.03131,
+   "refused": null,
+   "items": {
+    "in": [
+     "Astral Veil",
+     "Auroral Epaulets",
+     "Miststalker Leggings",
+     "Phasewalkers",
+     "Skyfury Gauntlets",
+     "Spiritcaller Headdress",
+     "Vambraces of Echoing Stone",
+     "Waistband of Ala'ro"
+    ],
+    "out": [
+     "Arcanoweave Cloak",
+     "Bindings of The Five Thunders",
+     "Coif of The Five Thunders",
+     "Gauntlets of The Five Thunders",
+     "Girdle of The Five Thunders",
+     "Ironfeather Leggings",
+     "Pauldrons of The Five Thunders",
+     "Slippers of The Five Thunders"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 0,
+    "groups": null,
+    "joint": null
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.03094,
+     0.03169
+    ],
+    "kind": "changed by choice",
+    "repaired_slots": []
+   }
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "result": "the new main replaces the pushed set",
+   "pushed": "shaman-enhancement-bis.gear.json",
+   "gains": [
+    0.00248,
+    0.00191
+   ],
+   "mean": 0.00219,
+   "refused": null,
+   "items": {
+    "in": [
+     "Mark of Fordring",
+     "Pauldrons of The Five Thunders",
+     "Pristine Scorpid Leggings",
+     "Totem of Rage"
+    ],
+    "out": [
+     "Onyxia Tooth Pendant",
+     "Spaulders of The Five Thunders",
+     "Spiritcaller Leggings",
+     "Totem of the Storm"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 5,
+    "groups": [
+     {
+      "to": "Lesser Arcane Amalgamation",
+      "to_id": 1509,
+      "slots": [
+       0,
+       8
+      ],
+      "items": [
+       "Face of The Five Thunders",
+       "Spiritcaller Leggings"
+      ],
+      "gain_seed1": -0.00113,
+      "gain_seed2": -0.00181,
+      "mean": -0.00147,
+      "stands": false
+     }
+    ],
+    "joint": {
+     "changes": [
+      {
+       "slot": 0,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1509
+      },
+      {
+       "slot": 1,
+       "to": "Enchant Necklace - Spell Power",
+       "to_id": 8218
+      },
+      {
+       "slot": 8,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1509
+      },
+      {
+       "slot": 9,
+       "to": "Mystic Rugged Armor Kit",
+       "to_id": 8492
+      },
+      {
+       "slot": 14,
+       "to": "Enchant Weapon - Crusader",
+       "to_id": 1900
+      }
+     ],
+     "gain_seed1": -0.00727,
+     "gain_seed2": -0.00739,
+     "mean": -0.00733,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.00248,
+     0.00192
+    ],
+    "kind": "changed by choice",
+    "repaired_slots": []
+   }
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "result": "the new main replaces the pushed set",
+   "pushed": "shaman-hybrid-elemental-enhancement-bis.gear.json",
+   "gains": [
+    0.01097,
+    0.01223
+   ],
+   "mean": 0.0116,
+   "refused": null,
+   "items": {
+    "in": [
+     "Mark of Fordring",
+     "Pristine Scorpid Leggings"
+    ],
+    "out": [
+     "Onyxia Tooth Pendant",
+     "Spiritcaller Leggings"
+    ],
+    "enchants": [
+     "slot 14: Enchant Weapon - Crusader -> Enchant 2H Weapon - Spellblasting"
+    ]
+   },
+   "confirm": {
+    "slots": 3,
+    "groups": [
+     {
+      "to": "Lesser Arcane Amalgamation",
+      "to_id": 1506,
+      "slots": [
+       0,
+       8
+      ],
+      "items": [
+       "Black Dragonscale Helm",
+       "Spiritcaller Leggings"
+      ],
+      "gain_seed1": -0.00265,
+      "gain_seed2": -0.00266,
+      "mean": -0.00266,
+      "stands": false
+     }
+    ],
+    "joint": {
+     "changes": [
+      {
+       "slot": 0,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1506
+      },
+      {
+       "slot": 8,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1506
+      }
+     ],
+     "gain_seed1": -0.00154,
+     "gain_seed2": -0.0013,
+     "mean": -0.00142,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.01096,
+     0.01223
+    ],
+    "kind": "changed by choice",
+    "repaired_slots": []
+   }
+  },
+  {
+   "class": "warlock",
+   "spec": "Affliction",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "warlock-affliction-bis-alliance.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 2 Demonheart Spaulders: not in True BiS",
+    "slot 10 Elemental Focus Band: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Astral Veil",
+     "Dark Advisor's Pendant",
+     "Demonheart Boots",
+     "Demonheart Spaulders (280882)",
+     "Leggings of Overwhelming Power",
+     "Shawl of the Seventh Vision",
+     "Songstone of Ironforge",
+     "Wand of Forgotten Wails"
+    ],
+    "out": [
+     "Demonheart Spaulders (273942)",
+     "Elemental Focus Band",
+     "Fel Cape",
+     "Leggings of Torment",
+     "Omnicast Boots",
+     "Orb of the Darkmoon",
+     "Skul's Ghastly Touch",
+     "Spellweaver's Turban"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 0,
+    "groups": null,
+    "joint": null
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.03142,
+     0.03132
+    ],
+    "kind": "forced, then changed by choice",
+    "repaired_slots": [
+     2,
+     10,
+     11
+    ]
+   }
+  },
+  {
+   "class": "warlock",
+   "spec": "Demonology",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "warlock-demonology-bis-alliance.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 2 Demonheart Spaulders: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Astral Veil",
+     "Demonheart Boots",
+     "Demonheart Leggings",
+     "Demonheart Skullcap",
+     "Demonheart Spaulders (280882)",
+     "Orb of the Darkmoon",
+     "Songstone of Ironforge",
+     "Wand of Forgotten Wails"
+    ],
+    "out": [
+     "Arcanoweave Cloak",
+     "Bonecreeper Stylus",
+     "Deathmist Leggings",
+     "Demonheart Spaulders (273942)",
+     "Kayser's Boots of Precision",
+     "Nacreous Shell Necklace",
+     "Rune Band of Wizardry",
+     "Spellweaver's Turban"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 1,
+    "groups": null,
+    "joint": {
+     "changes": [
+      {
+       "slot": 6,
+       "to": "Enchant Gloves - Minor Haste",
+       "to_id": 931
+      }
+     ],
+     "gain_seed1": 0.0002,
+     "gain_seed2": -0.00016,
+     "mean": 2e-05,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.02931,
+     0.03052
+    ],
+    "kind": "forced, then changed by choice",
+    "repaired_slots": [
+     2
+    ]
+   }
+  },
+  {
+   "class": "warlock",
+   "spec": "Destruction",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "warlock-destruction-bis-alliance.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 2 Demonheart Spaulders: not in True BiS",
+    "slot 11 Elemental Focus Band: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Astral Veil",
+     "Black Court Bindings",
+     "Demonheart Boots",
+     "Demonheart Leggings",
+     "Demonheart Skullcap",
+     "Demonheart Spaulders (280882)",
+     "Orb of the Darkmoon",
+     "Royal Seal of Eldre'Thalas",
+     "Songstone of Ironforge",
+     "Wand of Forgotten Wails"
+    ],
+    "out": [
+     "Arcanoweave Cloak",
+     "Bonecreeper Stylus",
+     "Demonheart Spaulders (273942)",
+     "Dryad's Wrist Bindings",
+     "Elemental Focus Band",
+     "Eye of the Beast",
+     "Nacreous Shell Necklace",
+     "Omnicast Boots",
+     "Sentinel's Silk Leggings",
+     "Spellweaver's Turban"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 0,
+    "groups": null,
+    "joint": null
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.00244,
+     0.0016
+    ],
+    "kind": "forced, then changed by choice",
+    "repaired_slots": [
+     2,
+     11,
+     0,
+     1,
+     3,
+     5,
+     8,
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "class": "warlock",
+   "spec": "Hybrid Affliction/Destruction",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "warlock-hybrid-affliction-destruction-bis-alliance.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 2 Demonheart Spaulders: not in True BiS",
+    "slot 10 Elemental Focus Band: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Astral Veil",
+     "Demonheart Boots",
+     "Demonheart Spaulders (280882)",
+     "Don Mauricio's Band of Domination",
+     "Leggings of Overwhelming Power",
+     "Shawl of the Seventh Vision",
+     "Wand of Forgotten Wails"
+    ],
+    "out": [
+     "Arcanoweave Cloak",
+     "Bonecreeper Stylus",
+     "Demonheart Spaulders (273942)",
+     "Elemental Focus Band",
+     "Leggings of Torment",
+     "Omnicast Boots",
+     "Spellweaver's Turban"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 0,
+    "groups": null,
+    "joint": null
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.03055,
+     0.03054
+    ],
+    "kind": "forced, then changed by choice",
+    "repaired_slots": [
+     2,
+     10
+    ]
+   }
+  },
+  {
+   "class": "warrior",
+   "spec": "Arms",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "warrior-arms-bis-alliance.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 9 Greaves of Glory: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Greaves of Glory (280900)"
+    ],
+    "out": [
+     "Greaves of Glory (273947)"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 2,
+    "groups": [
+     {
+      "to": "Lesser Arcane Amalgamation",
+      "to_id": 1506,
+      "slots": [
+       0,
+       8
+      ],
+      "items": [
+       "Lionheart Helm",
+       "Titanic Leggings"
+      ],
+      "gain_seed1": 0.00085,
+      "gain_seed2": 0.00032,
+      "mean": 0.00059,
+      "stands": false
+     }
+    ],
+    "joint": {
+     "changes": [
+      {
+       "slot": 0,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1506
+      },
+      {
+       "slot": 8,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1506
+      }
+     ],
+     "gain_seed1": 0.00085,
+     "gain_seed2": 0.00032,
+     "mean": 0.00059,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.00118,
+     -1e-05
+    ],
+    "kind": "forced, then changed by choice",
+    "repaired_slots": [
+     9
+    ]
+   }
+  },
+  {
+   "class": "warrior",
+   "spec": "Fury",
+   "result": "the pushed set is refused by today's rules",
+   "pushed": "warrior-fury-bis-alliance.gear.json",
+   "gains": null,
+   "mean": null,
+   "refused": [
+    "slot 2 Shoulders of Glory: not in True BiS"
+   ],
+   "items": {
+    "in": [
+     "Battleborn Armbraces",
+     "Cloak of the Unerring",
+     "Greaves of Glory",
+     "Greenhammer",
+     "Grips of Fading Life",
+     "Ring of Violet Diamonds",
+     "Shoulders of Glory (280903)",
+     "Winterhide Cinch"
+    ],
+    "out": [
+     "Cape of the Black Baron",
+     "Forest Stalker's Bracers",
+     "Furbolg Berserker's Boots",
+     "Ironwood Blade",
+     "Magni's Will",
+     "Shoulders of Glory (273946)",
+     "Theramore Gauntlets",
+     "Valiant's Waistguard"
+    ],
+    "enchants": []
+   },
+   "confirm": {
+    "slots": 2,
+    "groups": [
+     {
+      "to": "Lesser Arcane Amalgamation",
+      "to_id": 1506,
+      "slots": [
+       0,
+       8
+      ],
+      "items": [
+       "Lionheart Helm",
+       "Titanic Leggings"
+      ],
+      "gain_seed1": -0.00079,
+      "gain_seed2": -0.00318,
+      "mean": -0.00198,
+      "stands": false
+     }
+    ],
+    "joint": {
+     "changes": [
+      {
+       "slot": 0,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1506
+      },
+      {
+       "slot": 8,
+       "to": "Lesser Arcane Amalgamation",
+       "to_id": 1506
+      }
+     ],
+     "gain_seed1": -0.00079,
+     "gain_seed2": -0.00318,
+     "mean": -0.00198,
+     "clears": false,
+     "adopted": false
+    }
+   },
+   "vs_repaired_pushed": {
+    "gain": [
+     0.03929,
+     0.03737
+    ],
+    "kind": "forced, then changed by choice",
+    "repaired_slots": [
+     2
+    ]
+   }
+  }
+ ],
+ "versions": [
+  {
+   "class": "druid",
+   "spec": "Balance",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "druid",
+   "spec": "Balance",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "druid",
+   "spec": "Feral Combat",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "druid",
+   "spec": "Feral Combat",
+   "list": "bis-rank",
+   "how": "carried",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "hunter",
+   "spec": "Beast Mastery",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "hunter",
+   "spec": "Beast Mastery",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Marksmanship",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Survival",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "hunter",
+   "spec": "Hybrid Beast Mastery/Survival",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "hunter",
+   "spec": "Marksmanship",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "hunter",
+   "spec": "Marksmanship",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "hunter",
+   "spec": "Survival",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "mage",
+   "spec": "Arcane",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "mage",
+   "spec": "Arcane",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "mage",
+   "spec": "Fire",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "mage",
+   "spec": "Fire",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "mage",
+   "spec": "Frost",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "mage",
+   "spec": "Frost",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Arcane/Frost",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Arcane/Frost",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Fire/Frost",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "mage",
+   "spec": "Hybrid Fire/Frost",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Holy/Retribution",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "paladin",
+   "spec": "Hybrid Protection/Retribution",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "paladin",
+   "spec": "Retribution",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "priest",
+   "spec": "Hybrid Discipline/Holy",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "priest",
+   "spec": "Hybrid Discipline/Holy",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "priest",
+   "spec": "Shadow",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "priest",
+   "spec": "Shadow",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "rogue",
+   "spec": "Assassination",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "rogue",
+   "spec": "Assassination",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "rogue",
+   "spec": "Combat",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Combat",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Combat",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Subtlety",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "rogue",
+   "spec": "Hybrid Assassination/Subtlety",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "rogue",
+   "spec": "Subtlety",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "rogue",
+   "spec": "Subtlety",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "shaman",
+   "spec": "Elemental",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "shaman",
+   "spec": "Elemental",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "shaman",
+   "spec": "Enhancement",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "shaman",
+   "spec": "Hybrid Elemental/Enhancement",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "warlock",
+   "spec": "Affliction",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "warlock",
+   "spec": "Affliction",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "warlock",
+   "spec": "Demonology",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "warlock",
+   "spec": "Demonology",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "warlock",
+   "spec": "Destruction",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "warlock",
+   "spec": "Destruction",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "warlock",
+   "spec": "Hybrid Affliction/Destruction",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "warlock",
+   "spec": "Hybrid Affliction/Destruction",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "warrior",
+   "spec": "Arms",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "warrior",
+   "spec": "Arms",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "warrior",
+   "spec": "Fury",
+   "list": "bis-nopvp",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "class": "warrior",
+   "spec": "Fury",
+   "list": "bis-rank",
+   "how": "made in full",
+   "maker_fp": "a8d48fff2282"
+  }
+ ],
+ "healers": [
+  {
+   "spec": "priest|Holy",
+   "date": "2026-12-13",
+   "names": [
+    "Headdress of Enduring Faith",
+    "Jeweled Amulet of Cainwyn",
+    "Shoulders of the First Priestess",
+    "Shroud of Vitality",
+    "Embrace of the Wind Serpent",
+    "Shackles of Lost Sisters",
+    "Last Seer's Handwraps",
+    "Belt of Restorative Gales",
+    "Moonwoven Leggings",
+    "Virtuous Sandals",
+    "Votive Ring",
+    "Rosewine Circle",
+    "Shard of the Scale",
+    "Burst of Knowledge",
+    "Gallowsbough",
+    "Torch of Light"
+   ],
+   "refresh_race": {
+    "first": 0.7935830078125001,
+    "refreshed": 0.79346875,
+    "ratio": 0.9998560228591397,
+    "ratio_se": 0.002500563900335513
+   },
+   "ladder": {
+    "lower": "prebis",
+    "ratio": 0.9307949876265799
+   },
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "spec": "priest|Discipline",
+   "date": "2026-12-13",
+   "names": [
+    "Headdress of Enduring Faith",
+    "Jeweled Amulet of Cainwyn",
+    "Pauldrons of Conviction",
+    "Shroud of Vitality",
+    "Robe of Unseen Whispers",
+    "Shackles of Lost Sisters",
+    "Last Seer's Handwraps",
+    "Belt of Restorative Gales",
+    "Moonwoven Leggings",
+    "Virtuous Sandals",
+    "Votive Ring",
+    "Rosewine Circle",
+    "Shard of the Scale",
+    "Burst of Knowledge",
+    "Gallowsbough",
+    "Torch of Light"
+   ],
+   "refresh_race": {
+    "first": 0.7392153320312501,
+    "refreshed": 0.7403579101562501,
+    "ratio": 1.0015456634562223,
+    "ratio_se": 0.002603299232760165
+   },
+   "ladder": {
+    "lower": "prebis",
+    "ratio": 0.9323786993331589
+   },
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "spec": "paladin|Holy",
+   "date": "2026-12-13",
+   "names": [
+    "Crystalheart Skullcap",
+    "Jeweled Amulet of Cainwyn",
+    "Gravesilk Mantle",
+    "Shroud of Vitality",
+    "Gloomhide Chestguard",
+    "Deepwell Armguards",
+    "Hands of the Ancestors",
+    "Springtide Sash",
+    "Legplates of Mourning",
+    "Boots of Gentle Rain",
+    "Votive Ring",
+    "Dragonslayer's Signet",
+    "Shard of the Scale",
+    "Burst of Knowledge",
+    "Matron's Call",
+    "Ancient Cornerstone Grimoire"
+   ],
+   "refresh_race": {
+    "first": 0.7204389648437501,
+    "refreshed": 0.7270468750000001,
+    "ratio": 1.0091720610332107,
+    "ratio_se": 0.0033213717746865754
+   },
+   "ladder": {
+    "lower": "prebis",
+    "ratio": 0.9284952504781758
+   },
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "spec": "druid|Restoration",
+   "date": "2026-12-13",
+   "names": [
+    "Living Crown",
+    "Jeweled Amulet of Cainwyn",
+    "Shoulders of the First Priestess",
+    "Shroud of Vitality",
+    "Embrace of the Wind Serpent",
+    "Shackles of Lost Sisters",
+    "Hands of the Ancestors",
+    "Belt of Restorative Gales",
+    "Leggings of Arcana",
+    "Feralheart Sandals",
+    "Votive Ring",
+    "Band of Mending",
+    "Shard of the Scale",
+    "Ankh of Life",
+    "Gallowsbough"
+   ],
+   "refresh_race": {
+    "first": 0.82125244140625,
+    "refreshed": 0.8197670898437501,
+    "ratio": 0.9981913581164441,
+    "ratio_se": 0.001817841689065803
+   },
+   "ladder": {
+    "lower": "prebis",
+    "ratio": 0.9242689180552047
+   },
+   "maker_fp": "a8d48fff2282"
+  },
+  {
+   "spec": "shaman|Restoration",
+   "date": "2026-12-13",
+   "names": [
+    "Crystalheart Skullcap",
+    "Jeweled Amulet of Cainwyn",
+    "Gravesilk Mantle",
+    "Shroud of Vitality",
+    "Gloomhide Chestguard",
+    "Shackles of Lost Sisters",
+    "Hands of the Ancestors",
+    "Belt of Restorative Gales",
+    "Padre's Trousers",
+    "Boots of Gentle Rain",
+    "Votive Ring",
+    "Band of Mending",
+    "Shard of the Scale",
+    "Burst of Knowledge",
+    "Gallowsbough"
+   ],
+   "refresh_race": {
+    "first": 0.82498486328125,
+    "refreshed": 0.82445166015625,
+    "ratio": 0.9993536813234618,
+    "ratio_se": 0.002329865721429933
+   },
+   "ladder": {
+    "lower": "prebis",
+    "ratio": 0.9186100123759375
+   },
+   "maker_fp": "a8d48fff2282"
+  }
+ ],
+ "tanks": {
+  "rows": [
+   {
+    "class": "warrior",
+    "list": "True BiS",
+    "result": "the made set replaces the base",
+    "file": "warrior-protection-bis.gear.json",
+    "pushed_1": {
+     "value": 1.19316,
+     "threat": 1800.84,
+     "dtps": 239.74
+    },
+    "base_1": {
+     "value": 1.18461,
+     "threat": 1765.87,
+     "dtps": 238.78
+    },
+    "written_1": {
+     "value": 1.2956,
+     "threat": 1596.02,
+     "dtps": 189.1
+    },
+    "pushed_2": {
+     "value": 1.19292,
+     "threat": 1801.89,
+     "dtps": 239.96
+    },
+    "base_2": {
+     "value": 1.18599,
+     "threat": 1767.6,
+     "dtps": 238.46
+    },
+    "written_2": {
+     "value": 1.29478,
+     "threat": 1595.79,
+     "dtps": 189.28
+    },
+    "gains_vs_base": [
+     0.09369,
+     0.09173
+    ],
+    "base_vs_pushed": [
+     -0.00717,
+     -0.00581
+    ],
+    "swaps": [],
+    "enchant_confirm": {
+     "0": {
+      "item": "Lionheart Helm",
+      "own": "Arcanum of Protection",
+      "changes": [
+       {
+        "to": "Lesser Arcane Amalgamation",
+        "to_id": 1508,
+        "own_id": 2545,
+        "maps": [
+         "stat"
+        ],
+        "gain_seed1": -0.00227,
+        "gain_seed2": -0.00384,
+        "mean": -0.00305,
+        "stands": false,
+        "kind": "two enchants"
+       }
+      ]
+     },
+     "1": {
+      "item": "Talisman of Evasion",
+      "own": "Enchant Necklace - Agility",
+      "changes": [
+       {
+        "to": "Enchant Necklace - Deflection",
+        "to_id": 925,
+        "own_id": 904,
+        "maps": [
+         "raced",
+         "stat"
+        ],
+        "gain_seed1": 0.00164,
+        "gain_seed2": 0.00215,
+        "mean": 0.0019,
+        "stands": false,
+        "kind": "two enchants"
+       }
+      ]
+     },
+     "4": {
+      "item": "Breastplate of the Chromatic Flight",
+      "own": "Enchant Chest - Absorption",
+      "changes": [
+       {
+        "to": "Wild Leather Armor Kit",
+        "to_id": 8719,
+        "own_id": 8220,
+        "maps": [
+         "stat"
+        ],
+        "gain_seed1": 0.0006,
+        "gain_seed2": 8e-05,
+        "mean": 0.00034,
+        "stands": false,
+        "kind": "two enchants"
+       }
+      ]
+     },
+     "8": {
+      "item": "Sentinel's Chain Leggings",
+      "own": "Arcanum of Protection",
+      "changes": [
+       {
+        "to": "Lesser Arcane Amalgamation",
+        "to_id": 1508,
+        "own_id": 2545,
+        "maps": [
+         "stat"
+        ],
+        "gain_seed1": -0.00227,
+        "gain_seed2": -0.00384,
+        "mean": -0.00305,
+        "stands": false,
+        "kind": "two enchants"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "class": "druid",
+    "list": "True BiS",
+    "result": "the made set replaces the base",
+    "file": "druid-feral-combat-tank-bis.gear.json",
+    "pushed_1": {
+     "value": 2.09478,
+     "threat": 2484.85,
+     "dtps": 414.54
+    },
+    "base_1": {
+     "value": 2.09386,
+     "threat": 2504.04,
+     "dtps": 427.24
+    },
+    "written_1": {
+     "value": 2.27853,
+     "threat": 2788.15,
+     "dtps": 429.82
+    },
+    "pushed_2": {
+     "value": 2.09456,
+     "threat": 2483.74,
+     "dtps": 414.07
+    },
+    "base_2": {
+     "value": 2.09382,
+     "threat": 2504.49,
+     "dtps": 427.57
+    },
+    "written_2": {
+     "value": 2.27785,
+     "threat": 2787.13,
+     "dtps": 429.82
+    },
+    "gains_vs_base": [
+     0.0882,
+     0.08789
+    ],
+    "base_vs_pushed": [
+     -0.00044,
+     -0.00035
+    ],
+    "swaps": [],
+    "enchant_confirm": {
+     "0": {
+      "item": "Feralheart Cap",
+      "own": "Arcanum of Rapidity",
+      "changes": [
+       {
+        "to": "Lesser Arcane Amalgamation",
+        "to_id": 1506,
+        "own_id": 2543,
+        "maps": [
+         "raced",
+         "stat"
+        ],
+        "gain_seed1": 0.00107,
+        "gain_seed2": 0.0017,
+        "mean": 0.00138,
+        "stands": false,
+        "kind": "two enchants"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "failed": []
+ },
+ "horde": {
+  "rows": [
+   {
+    "file": "druid-feral-combat-tank-bis.gear.json",
+    "horde_pushed": [
+     "slot 10 Thrall's Resolve",
+     "slot 13 Rune of the Guard Captain"
+    ],
+    "horde_now": [],
+    "note": "not in an ML record (a tank or healer set): see the tank and healer reports",
+    "tank_record": "bis",
+    "keep_on_tie": "the made set replaces the base"
+   },
+   {
+    "file": "hunter-beast-mastery-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "hunter-hybrid-beast-mastery-marksmanship-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "hunter-hybrid-beast-mastery-survival-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 8 Outrider's Chain Leggings",
+     "slot 14 Premier High Warlord's Blade",
+     "slot 16 Premier High Warlord's Crossbow"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "hunter-hybrid-beast-mastery-survival-bis.gear.json",
+    "horde_pushed": [
+     "slot 8 Outrider's Chain Leggings"
+    ],
+    "horde_now": [],
+    "made": "2026-12-12",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": "hunter-hybrid-beast-mastery-survival-bis-alliance.gear.json",
+    "keep_on_tie": "the new main replaces the pushed set",
+    "gains": [
+     0.01733,
+     0.01675
+    ]
+   },
+   {
+    "file": "hunter-marksmanship-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 8 Outrider's Chain Leggings",
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "hunter-marksmanship-bis.gear.json",
+    "horde_pushed": [
+     "slot 8 Outrider's Chain Leggings"
+    ],
+    "horde_now": [],
+    "made": "2026-12-12",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": "hunter-marksmanship-bis-alliance.gear.json",
+    "keep_on_tie": "the pushed set is refused by today's rules",
+    "gains": null
+   },
+   {
+    "file": "hunter-survival-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 8 Outrider's Chain Leggings",
+     "slot 14 Premier High Warlord's Blade"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "hunter-survival-bis.gear.json",
+    "horde_pushed": [
+     "slot 8 Outrider's Chain Leggings"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": "hunter-survival-bis-alliance.gear.json",
+    "keep_on_tie": "the new main replaces the pushed set",
+    "gains": [
+     0.01041,
+     0.0103
+    ]
+   },
+   {
+    "file": "mage-arcane-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 15 Premier High Warlord's Tome of Destruction"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "paladin-retribution-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Destroyer"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "priest-hybrid-discipline-holy-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's War Staff"
+    ],
+    "horde_now": [],
+    "made": "2026-12-14",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "rogue-assassination-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "rogue-combat-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Blade",
+     "slot 15 Premier High Warlord's Quickblade",
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "rogue-hybrid-assassination-combat-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Razor",
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "rogue-hybrid-assassination-subtlety-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Blade",
+     "slot 15 Premier High Warlord's Quickblade",
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "rogue-subtlety-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Blade",
+     "slot 15 Premier High Warlord's Quickblade",
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-13",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "shaman-enhancement-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Destroyer"
+    ],
+    "horde_now": [],
+    "made": "2026-12-14",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "shaman-hybrid-elemental-enhancement-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Destroyer"
+    ],
+    "horde_now": [],
+    "made": "2026-12-14",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "warrior-arms-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Greatsword",
+     "slot 16 Premier High Warlord's Recurve"
+    ],
+    "horde_now": [],
+    "made": "2026-12-14",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "warrior-fury-bis-rank.gear.json",
+    "horde_pushed": [
+     "slot 14 Premier High Warlord's Cleaver",
+     "slot 15 Premier High Warlord's Blade"
+    ],
+    "horde_now": [],
+    "made": "2026-12-14",
+    "maker_fp": "a8d48fff2282",
+    "carried": false,
+    "counterpart": null,
+    "keep_on_tie": null,
+    "gains": null
+   },
+   {
+    "file": "warrior-protection-bis.gear.json",
+    "horde_pushed": [
+     "slot 8 Outrider's Chain Leggings"
+    ],
+    "horde_now": [],
+    "note": "not in an ML record (a tank or healer set): see the tank and healer reports",
+    "tank_record": "bis",
+    "keep_on_tie": "the made set replaces the base"
+   }
+  ],
+  "horde_now": {}
+ },
+ "failed": []
+}

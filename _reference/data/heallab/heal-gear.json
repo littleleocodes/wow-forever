@@ -11,7 +11,7 @@
     "opt-holy-heal-raid-heal": 0.6906494140625,
     "holy-ml-heal": 0.6887451171875001
    },
-   "date": "2026-11-27",
+   "date": "2026-12-13",
    "budgets": {
     "weight_seeds": 800,
     "weight_steps": 12,
@@ -181,54 +181,54 @@
     },
     "bis": {
      "gear": {
-      "intellect": 131.0,
-      "spirit": 166.0,
-      "healing": 554.0,
-      "mp5": 66.0,
-      "crit_gear": 0.01
+      "intellect": 158.0,
+      "spirit": 232.0,
+      "healing": 693.0,
+      "mp5": 42.0,
+      "crit_gear": 0.0
      },
-     "capacity": 0.7459851074218751,
-     "capacity_se": 0.0018927694833104087,
+     "capacity": 0.7958003234863281,
+     "capacity_se": 0.0019808541107073792,
      "weights": {
       "healing": {
-       "w": 0.0002553543090820309,
-       "se": 2.0747047163027373e-05,
-       "z": 12.307983255423904,
-       "pct_per_unit": 0.0342304834964515,
+       "w": 0.0002338119506835945,
+       "se": 1.9481302976233364e-05,
+       "z": 12.001864093425294,
+       "pct_per_unit": 0.029380730791775233,
        "hp_eq": 1.0,
        "hp_eq_se": 0.0
       },
       "intellect": {
-       "w": 0.0004239440917968751,
-       "se": 3.7557821053083e-05,
-       "z": 11.287771226069967,
-       "pct_per_unit": 0.05683010124183659,
-       "hp_eq": 1.660219063155444,
-       "hp_eq_se": 0.19708323105037764
+       "w": 0.0004939270019531228,
+       "se": 3.996295164751497e-05,
+       "z": 12.359622640232002,
+       "pct_per_unit": 0.06206670032367843,
+       "hp_eq": 2.1124968185288715,
+       "hp_eq_se": 0.24340043308409293
       },
       "spirit": {
-       "w": 0.0005547454833984377,
-       "se": 3.9701898729128104e-05,
-       "z": 13.972769594302488,
-       "pct_per_unit": 0.07436414988439091,
-       "hp_eq": 2.17245397343277,
-       "hp_eq_se": 0.2259651236321338
+       "w": 0.000620562744140627,
+       "se": 4.277375825611297e-05,
+       "z": 14.508024766608857,
+       "pct_per_unit": 0.07797970493678598,
+       "hp_eq": 2.654110460677017,
+       "hp_eq_se": 0.3188803490236303
       },
       "mp5": {
-       "w": 0.0014616966247558635,
-       "se": 0.00014629097819207992,
-       "z": 9.991707231847593,
-       "pct_per_unit": 0.1959417969894182,
-       "hp_eq": 5.72419016546262,
-       "hp_eq_se": 0.7064073426565112
+       "w": 0.0016383647918701075,
+       "se": 0.00014070512057637322,
+       "z": 11.643959972166193,
+       "pct_per_unit": 0.2058763666609963,
+       "hp_eq": 7.0071901247136035,
+       "hp_eq_se": 0.897397765097
       },
       "crit_gear": {
-       "w": 0.33364868164062667,
-       "se": 0.06712855379447187,
-       "z": 4.9702944988530815,
-       "pct_per_unit": 44.72591722289425,
-       "hp_eq": 1306.6107356482642,
-       "hp_eq_se": 286.6055896503812
+       "w": 0.21006774902343484,
+       "se": 0.1058198137869239,
+       "z": 1.9851457067050027,
+       "pct_per_unit": 26.397042426817237,
+       "hp_eq": 898.4474420972115,
+       "hp_eq_se": 457.1320471234373
       }
      }
     }
@@ -981,36 +981,36 @@
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-holy-bis.gear.json",
      "items": [
       {
-       "id": 226947,
+       "id": 278318,
        "enchant": 1510
       },
       {
-       "id": 20685,
+       "id": 1443,
        "enchant": 8219
       },
       {
-       "id": 273926
+       "id": 279487
       },
       {
-       "id": 18510
+       "id": 278317
       },
       {
        "id": 12462,
-       "enchant": 1893
+       "enchant": 1891
       },
       {
-       "id": 226949,
-       "enchant": 2566
+       "id": 278505,
+       "enchant": 2565
       },
       {
-       "id": 226950,
+       "id": 278508,
        "enchant": 8492
       },
       {
-       "id": 226948
+       "id": 278272
       },
       {
-       "id": 18386,
+       "id": 278203,
        "enchant": 1510
       },
       {
@@ -1018,19 +1018,19 @@
        "enchant": 851
       },
       {
+       "id": 278519
+      },
+      {
        "id": 13178
       },
       {
-       "id": 22334
+       "id": 17064
       },
       {
        "id": 11832
       },
       {
-       "id": 18371
-      },
-      {
-       "id": 22406,
+       "id": 278664,
        "enchant": 8212
       },
       {},
@@ -1039,62 +1039,62 @@
       }
      ],
      "names": [
-      "Virtuous Crown",
-      "Wavefront Necklace",
-      "Pauldrons of Conviction",
-      "Hide of the Wild",
+      "Headdress of Enduring Faith",
+      "Jeweled Amulet of Cainwyn",
+      "Shoulders of the First Priestess",
+      "Shroud of Vitality",
       "Embrace of the Wind Serpent",
-      "Virtuous Bracers",
-      "Virtuous Mitts",
-      "Virtuous Belt",
-      "Padre's Trousers",
+      "Shackles of Lost Sisters",
+      "Last Seer's Handwraps",
+      "Belt of Restorative Gales",
+      "Moonwoven Leggings",
       "Virtuous Sandals",
+      "Votive Ring",
       "Rosewine Circle",
-      "Band of Mending",
+      "Shard of the Scale",
       "Burst of Knowledge",
-      "Mindtap Talisman",
-      "Redemption",
+      "Gallowsbough",
       null,
       "Torch of Light"
      ],
-     "ilvl": 60.9,
+     "ilvl": 63.6,
      "rows": [
       {
        "slot": "Head",
-       "id": 226947,
-       "name": "Virtuous Crown",
-       "ilvl": 60,
-       "source": "sold by Mokvar",
+       "id": 278318,
+       "name": "Headdress of Enduring Faith",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
-       "set": "Vestments of the Virtuous",
+       "set": null,
        "enchant": "Lesser Arcane Amalgamation"
       },
       {
        "slot": "Neck",
-       "id": 20685,
-       "name": "Wavefront Necklace",
-       "ilvl": 65,
-       "source": "Lord Skwol, Silithus",
+       "id": 1443,
+       "name": "Jeweled Amulet of Cainwyn",
+       "ilvl": 60,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant Necklace - Healing Power"
       },
       {
        "slot": "Shoulder",
-       "id": 273926,
-       "name": "Pauldrons of Conviction",
-       "ilvl": 60,
-       "source": "crafted",
+       "id": 279487,
+       "name": "Shoulders of the First Priestess",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
-       "set": "Vestments of Conviction",
+       "set": null,
        "enchant": null
       },
       {
        "slot": "Back",
-       "id": 18510,
-       "name": "Hide of the Wild",
-       "ilvl": 62,
-       "source": "crafted",
+       "id": 278317,
+       "name": "Shroud of Vitality",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": null
@@ -1107,44 +1107,44 @@
        "source": "Avatar of Hakkar, The Temple of Atal'Hakkar",
        "effects": false,
        "set": null,
-       "enchant": "Enchant Chest - Major Intellect"
+       "enchant": "Enchant Chest - Greater Stats"
       },
       {
        "slot": "Wrist",
-       "id": 226949,
-       "name": "Virtuous Bracers",
-       "ilvl": 65,
-       "source": "sold by Mokvar",
+       "id": 278505,
+       "name": "Shackles of Lost Sisters",
+       "ilvl": 75,
+       "source": "",
        "effects": false,
-       "set": "Vestments of the Virtuous",
-       "enchant": "Enchant Bracer - Healing Power"
+       "set": null,
+       "enchant": "Enchant Bracer - Mana Regeneration"
       },
       {
        "slot": "Hands",
-       "id": 226950,
-       "name": "Virtuous Mitts",
-       "ilvl": 55,
-       "source": "sold by Mokvar",
+       "id": 278508,
+       "name": "Last Seer's Handwraps",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
-       "set": "Vestments of the Virtuous",
+       "set": null,
        "enchant": "Mystic Rugged Armor Kit"
       },
       {
        "slot": "Waist",
-       "id": 226948,
-       "name": "Virtuous Belt",
+       "id": 278272,
+       "name": "Belt of Restorative Gales",
        "ilvl": 65,
-       "source": "sold by Mokvar",
+       "source": "",
        "effects": false,
-       "set": "Vestments of the Virtuous",
+       "set": null,
        "enchant": null
       },
       {
        "slot": "Legs",
-       "id": 18386,
-       "name": "Padre's Trousers",
-       "ilvl": 61,
-       "source": "Illyanna Ravenoak, Dire Maul",
+       "id": 278203,
+       "name": "Moonwoven Leggings",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Lesser Arcane Amalgamation"
@@ -1161,6 +1161,16 @@
       },
       {
        "slot": "Finger 1",
+       "id": 278519,
+       "name": "Votive Ring",
+       "ilvl": 65,
+       "source": "",
+       "effects": false,
+       "set": null,
+       "enchant": null
+      },
+      {
+       "slot": "Finger 2",
        "id": 13178,
        "name": "Rosewine Circle",
        "ilvl": 60,
@@ -1170,17 +1180,17 @@
        "enchant": null
       },
       {
-       "slot": "Finger 2",
-       "id": 22334,
-       "name": "Band of Mending",
-       "ilvl": 62,
-       "source": "Balnazzar, Stratholme",
-       "effects": false,
-       "set": null,
+       "slot": "Trinket 1",
+       "id": 17064,
+       "name": "Shard of the Scale",
+       "ilvl": 65,
+       "source": "Onyxia, Onyxia's Lair",
+       "effects": true,
+       "set": "Scale of the Gods",
        "enchant": null
       },
       {
-       "slot": "Trinket 1",
+       "slot": "Trinket 2",
        "id": 11832,
        "name": "Burst of Knowledge",
        "ilvl": 58,
@@ -1190,21 +1200,11 @@
        "enchant": null
       },
       {
-       "slot": "Trinket 2",
-       "id": 18371,
-       "name": "Mindtap Talisman",
-       "ilvl": 61,
-       "source": "Magister Kalendris, Dire Maul",
-       "effects": true,
-       "set": null,
-       "enchant": null
-      },
-      {
        "slot": "Main hand",
-       "id": 22406,
-       "name": "Redemption",
-       "ilvl": 61,
-       "source": "Cannon Master Willey, Stratholme",
+       "id": 278664,
+       "name": "Gallowsbough",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant 2H Weapon - Mighty Healing Power"
@@ -1221,94 +1221,88 @@
       }
      ],
      "stats": {
-      "intellect": 137,
-      "spirit": 170,
-      "healing": 627,
-      "mp5": 51,
-      "crit_gear": 0.01,
+      "intellect": 158,
+      "spirit": 232,
+      "healing": 693,
+      "mp5": 42,
+      "crit_gear": 0.0,
       "ignored": {
-       "stamina": 92,
-       "spell_damage": 214,
+       "stamina": 145,
+       "spell_damage": 236,
        "haste_rating": 0
       }
      },
      "notes": [
-      "the set before the lane, re-filled"
+      "two-hander (0.0659) over main hand + off-hand (0.0613)"
      ],
      "refresh_race": {
-      "first": 0.74736572265625,
-      "refreshed": 0.7477656250000001,
-      "ratio": 1.0005350825327242,
-      "ratio_se": 0.0026088694672409636
+      "first": 0.7935830078125001,
+      "refreshed": 0.79346875,
+      "ratio": 0.9998560228591397,
+      "ratio_se": 0.002500563900335513
      },
      "ladder": {
       "lower": "prebis",
-      "ratio": 0.9897370029462774
+      "ratio": 0.9307949876265799
      },
-     "pool_items": 2065,
+     "pool_items": 2085,
      "list": "True BiS",
-     "rules": "lists-2026-11-25",
-     "maker_fp": "38388f416ce9",
+     "rules": "lists-2026-12-11",
+     "maker_fp": "a8d48fff2282",
      "kinds": {
       "0": [
-       "tier05",
-       "tier05"
+       "new_raid"
       ],
       "1": [
-       "world_drop"
+       "auction"
       ],
       "2": [
        "new_raid"
       ],
       "3": [
-       "craft"
+       "new_raid"
       ],
       "4": [
        "dungeon_drop"
       ],
       "5": [
-       "tier05",
-       "tier05"
+       "new_raid"
       ],
       "6": [
-       "tier05",
-       "tier05"
+       "new_raid"
       ],
       "7": [
-       "tier05",
-       "tier05"
+       "new_raid"
       ],
       "8": [
-       "dungeon_drop_easy"
+       "new_raid"
       ],
       "9": [
        "tier05",
        "tier05"
       ],
       "10": [
-       "dungeon_drop_easy"
+       "new_raid"
       ],
       "11": [
-       "dungeon_drop",
-       "tier05"
+       "dungeon_drop_easy"
       ],
       "12": [
-       "dungeon_drop_easy"
+       "onyxia"
       ],
       "13": [
        "dungeon_drop_easy"
       ],
       "14": [
-       "dungeon_drop_easy"
+       "new_raid"
       ],
       "16": [
        "new_raid"
       ]
-     },
-     "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): took the set before the lane (raced); maker_fp 7dc013a9fc26"
+     }
     }
    },
+   "side_sets": {},
    "check": {
     "default": {
      "capacity": 0.6979682617187501,
@@ -1339,35 +1333,35 @@
      }
     },
     "prebis": {
-     "capacity": 0.74009130859375,
-     "capacity_se": 0.0015897996028485708,
-     "vs_default": 1.060350948868752,
-     "vs_default_se": 0.0024103991852789707,
-     "standard_seeds": 0.749365234375,
+     "capacity": 0.7386630859375001,
+     "capacity_se": 0.0016717196575344662,
+     "vs_default": 1.058304691560815,
+     "vs_default_se": 0.002457872401587192,
+     "standard_seeds": 0.7369873046875002,
      "stats": {
-      "intellect": 146.0,
-      "spirit": 158.0,
-      "healing": 609.0,
-      "mp5": 51.0,
+      "intellect": 158.0,
+      "spirit": 168.0,
+      "healing": 603.0,
+      "mp5": 43.0,
       "crit_gear": 0.01
      }
     },
     "bis": {
-     "capacity": 0.7497651367187501,
-     "capacity_se": 0.0016525509643323909,
-     "vs_default": 1.0742109317011779,
-     "vs_default_se": 0.002447630776199769,
-     "standard_seeds": 0.7407958984375002,
+     "capacity": 0.7935830078125001,
+     "capacity_se": 0.0016126311628833876,
+     "vs_default": 1.1369901059086815,
+     "vs_default_se": 0.0024098523256992762,
+     "standard_seeds": 0.801416015625,
      "stats": {
-      "intellect": 137.0,
-      "spirit": 170.0,
-      "healing": 627.0,
-      "mp5": 51.0,
-      "crit_gear": 0.01
+      "intellect": 158.0,
+      "spirit": 232.0,
+      "healing": 693.0,
+      "mp5": 42.0,
+      "crit_gear": 0.0
      }
     }
    },
-   "seconds": 1438
+   "seconds": 5201
   },
   "priest|Discipline": {
    "class": "priest",
@@ -1379,7 +1373,7 @@
     "discipline-ml-heal": 0.6465332031250001,
     "disc-penance-healer": 0.6001953125
    },
-   "date": "2026-11-27",
+   "date": "2026-12-13",
    "budgets": {
     "weight_seeds": 800,
     "weight_steps": 12,
@@ -1549,54 +1543,54 @@
     },
     "bis": {
      "gear": {
-      "intellect": 181.0,
-      "spirit": 167.0,
-      "healing": 623.0,
-      "mp5": 38.0,
-      "crit_gear": 0.01
+      "intellect": 171.0,
+      "spirit": 234.0,
+      "healing": 724.0,
+      "mp5": 32.0,
+      "crit_gear": 0.0
      },
-     "capacity": 0.6994429016113282,
-     "capacity_se": 0.001380244376284736,
+     "capacity": 0.7395700073242188,
+     "capacity_se": 0.001833819011461379,
      "weights": {
       "healing": {
-       "w": 0.00017055358886718718,
-       "se": 2.0304959565194407e-05,
-       "z": 8.399602487243577,
-       "pct_per_unit": 0.024384204696949192,
+       "w": 0.000293737792968749,
+       "se": 2.2926714705491455e-05,
+       "z": 12.812031585946865,
+       "pct_per_unit": 0.03971737496920664,
        "hp_eq": 1.0,
        "hp_eq_se": 0.0
       },
       "intellect": {
-       "w": 0.0003430114746093782,
-       "se": 3.55628973182388e-05,
-       "z": 9.645206112986223,
-       "pct_per_unit": 0.04904066848332753,
-       "hp_eq": 2.0111653872993944,
-       "hp_eq_se": 0.33149029343886044
+       "w": 0.0005414154052734354,
+       "se": 4.210507669150517e-05,
+       "z": 12.85867282086361,
+       "pct_per_unit": 0.07320678230750442,
+       "hp_eq": 1.8431928687196102,
+       "hp_eq_se": 0.21401347121221864
       },
       "spirit": {
-       "w": 0.0004283477783203105,
-       "se": 3.6160732586909714e-05,
-       "z": 11.845660960844958,
-       "pct_per_unit": 0.06124127892834604,
-       "hp_eq": 2.51151430565247,
-       "hp_eq_se": 0.3953279215874182
+       "w": 0.0005443908691406252,
+       "se": 4.2117186729731284e-05,
+       "z": 12.925622801779632,
+       "pct_per_unit": 0.07360910579787351,
+       "hp_eq": 1.853322528363054,
+       "hp_eq_se": 0.20397190089956826
       },
       "mp5": {
-       "w": 0.0010499668121337902,
-       "se": 0.00010966327242790052,
-       "z": 9.574461794618648,
-       "pct_per_unit": 0.15011472840955986,
-       "hp_eq": 6.156228192602949,
-       "hp_eq_se": 1.0450545380149123
+       "w": 0.0016145610809326152,
+       "se": 0.00012660165069566895,
+       "z": 12.753080801559006,
+       "pct_per_unit": 0.21831078396136344,
+       "hp_eq": 5.496606564019461,
+       "hp_eq_se": 0.6497249676808797
       },
       "crit_gear": {
-       "w": 0.280883789062499,
-       "se": 0.05545019106096653,
-       "z": 5.065515261321139,
-       "pct_per_unit": 40.15821569071876,
-       "hp_eq": 1646.8946266573594,
-       "hp_eq_se": 394.47824942886893
+       "w": 0.3981170654296873,
+       "se": 0.1020483829710734,
+       "z": 3.90125795077554,
+       "pct_per_unit": 53.830883011343836,
+       "hp_eq": 1355.348460291738,
+       "hp_eq_se": 372.4788092150034
       }
      }
     }
@@ -2468,36 +2462,36 @@
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/priest-discipline-bis.gear.json",
      "items": [
       {
-       "id": 226947,
+       "id": 278318,
        "enchant": 1510
       },
       {
-       "id": 20685,
+       "id": 1443,
        "enchant": 8219
       },
       {
-       "id": 226951
+       "id": 280917
       },
       {
-       "id": 18510
+       "id": 278317
       },
       {
-       "id": 12462,
+       "id": 278420,
        "enchant": 1893
       },
       {
-       "id": 226949,
+       "id": 278505,
        "enchant": 2566
       },
       {
-       "id": 273925,
+       "id": 278508,
        "enchant": 8492
       },
       {
-       "id": 226948
+       "id": 278272
       },
       {
-       "id": 18386,
+       "id": 278203,
        "enchant": 1510
       },
       {
@@ -2505,19 +2499,19 @@
        "enchant": 851
       },
       {
-       "id": 22334
+       "id": 278519
       },
       {
-       "id": 18395
+       "id": 13178
+      },
+      {
+       "id": 17064
       },
       {
        "id": 11832
       },
       {
-       "id": 18371
-      },
-      {
-       "id": 812,
+       "id": 278664,
        "enchant": 8212
       },
       {},
@@ -2526,112 +2520,112 @@
       }
      ],
      "names": [
-      "Virtuous Crown",
-      "Wavefront Necklace",
-      "Virtuous Mantle",
-      "Hide of the Wild",
-      "Embrace of the Wind Serpent",
-      "Virtuous Bracers",
-      "Handguards of Conviction",
-      "Virtuous Belt",
-      "Padre's Trousers",
+      "Headdress of Enduring Faith",
+      "Jeweled Amulet of Cainwyn",
+      "Pauldrons of Conviction",
+      "Shroud of Vitality",
+      "Robe of Unseen Whispers",
+      "Shackles of Lost Sisters",
+      "Last Seer's Handwraps",
+      "Belt of Restorative Gales",
+      "Moonwoven Leggings",
       "Virtuous Sandals",
-      "Band of Mending",
-      "Emerald Flame Ring",
+      "Votive Ring",
+      "Rosewine Circle",
+      "Shard of the Scale",
       "Burst of Knowledge",
-      "Mindtap Talisman",
-      "Glowing Brightwood Staff",
+      "Gallowsbough",
       null,
       "Torch of Light"
      ],
-     "ilvl": 61.2,
+     "ilvl": 64.2,
      "rows": [
       {
        "slot": "Head",
-       "id": 226947,
-       "name": "Virtuous Crown",
-       "ilvl": 60,
-       "source": "sold by Mokvar",
+       "id": 278318,
+       "name": "Headdress of Enduring Faith",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
-       "set": "Vestments of the Virtuous",
+       "set": null,
        "enchant": "Lesser Arcane Amalgamation"
       },
       {
        "slot": "Neck",
-       "id": 20685,
-       "name": "Wavefront Necklace",
-       "ilvl": 65,
-       "source": "Lord Skwol, Silithus",
+       "id": 1443,
+       "name": "Jeweled Amulet of Cainwyn",
+       "ilvl": 60,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant Necklace - Healing Power"
       },
       {
        "slot": "Shoulder",
-       "id": 226951,
-       "name": "Virtuous Mantle",
+       "id": 280917,
+       "name": "Pauldrons of Conviction",
        "ilvl": 65,
-       "source": "sold by Mokvar",
+       "source": "",
        "effects": false,
-       "set": "Vestments of the Virtuous",
+       "set": "Vestments of Conviction",
        "enchant": null
       },
       {
        "slot": "Back",
-       "id": 18510,
-       "name": "Hide of the Wild",
-       "ilvl": 62,
-       "source": "crafted",
+       "id": 278317,
+       "name": "Shroud of Vitality",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": null
       },
       {
        "slot": "Chest",
-       "id": 12462,
-       "name": "Embrace of the Wind Serpent",
-       "ilvl": 55,
-       "source": "Avatar of Hakkar, The Temple of Atal'Hakkar",
+       "id": 278420,
+       "name": "Robe of Unseen Whispers",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant Chest - Major Intellect"
       },
       {
        "slot": "Wrist",
-       "id": 226949,
-       "name": "Virtuous Bracers",
-       "ilvl": 65,
-       "source": "sold by Mokvar",
+       "id": 278505,
+       "name": "Shackles of Lost Sisters",
+       "ilvl": 75,
+       "source": "",
        "effects": false,
-       "set": "Vestments of the Virtuous",
+       "set": null,
        "enchant": "Enchant Bracer - Healing Power"
       },
       {
        "slot": "Hands",
-       "id": 273925,
-       "name": "Handguards of Conviction",
-       "ilvl": 60,
-       "source": "crafted",
+       "id": 278508,
+       "name": "Last Seer's Handwraps",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
-       "set": "Vestments of Conviction",
+       "set": null,
        "enchant": "Mystic Rugged Armor Kit"
       },
       {
        "slot": "Waist",
-       "id": 226948,
-       "name": "Virtuous Belt",
+       "id": 278272,
+       "name": "Belt of Restorative Gales",
        "ilvl": 65,
-       "source": "sold by Mokvar",
+       "source": "",
        "effects": false,
-       "set": "Vestments of the Virtuous",
+       "set": null,
        "enchant": null
       },
       {
        "slot": "Legs",
-       "id": 18386,
-       "name": "Padre's Trousers",
-       "ilvl": 61,
-       "source": "Illyanna Ravenoak, Dire Maul",
+       "id": 278203,
+       "name": "Moonwoven Leggings",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Lesser Arcane Amalgamation"
@@ -2648,26 +2642,36 @@
       },
       {
        "slot": "Finger 1",
-       "id": 22334,
-       "name": "Band of Mending",
-       "ilvl": 62,
-       "source": "Balnazzar, Stratholme",
+       "id": 278519,
+       "name": "Votive Ring",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": null
       },
       {
        "slot": "Finger 2",
-       "id": 18395,
-       "name": "Emerald Flame Ring",
-       "ilvl": 62,
-       "source": "Prince Tortheldrin, Dire Maul",
+       "id": 13178,
+       "name": "Rosewine Circle",
+       "ilvl": 60,
+       "source": "Urok Doomhowl, Blackrock Spire",
        "effects": false,
        "set": null,
        "enchant": null
       },
       {
        "slot": "Trinket 1",
+       "id": 17064,
+       "name": "Shard of the Scale",
+       "ilvl": 65,
+       "source": "Onyxia, Onyxia's Lair",
+       "effects": true,
+       "set": "Scale of the Gods",
+       "enchant": null
+      },
+      {
+       "slot": "Trinket 2",
        "id": 11832,
        "name": "Burst of Knowledge",
        "ilvl": 58,
@@ -2677,20 +2681,10 @@
        "enchant": null
       },
       {
-       "slot": "Trinket 2",
-       "id": 18371,
-       "name": "Mindtap Talisman",
-       "ilvl": 61,
-       "source": "Magister Kalendris, Dire Maul",
-       "effects": true,
-       "set": null,
-       "enchant": null
-      },
-      {
        "slot": "Main hand",
-       "id": 812,
-       "name": "Glowing Brightwood Staff",
-       "ilvl": 54,
+       "id": 278664,
+       "name": "Gallowsbough",
+       "ilvl": 65,
        "source": "",
        "effects": false,
        "set": null,
@@ -2708,105 +2702,88 @@
       }
      ],
      "stats": {
-      "intellect": 181,
-      "spirit": 167,
-      "healing": 623,
+      "intellect": 184,
+      "spirit": 207,
+      "healing": 724,
       "mp5": 38,
-      "crit_gear": 0.01,
+      "crit_gear": 0.0,
       "ignored": {
-       "stamina": 115,
-       "spell_damage": 212,
+       "stamina": 164,
+       "spell_damage": 246,
        "haste_rating": 0
       }
      },
      "notes": [
-      "slot 2: Virtuous Mantle in place of Pauldrons of Conviction (one item per unique limit across the set)",
-      "two-hander (0.0750) over main hand + off-hand (0.0725)"
+      "two-hander (0.1093) over main hand + off-hand (0.0940)"
      ],
      "refresh_race": {
-      "first": 0.6990537109375,
-      "refreshed": 0.69840625,
-      "ratio": 0.999073803733004,
-      "ratio_se": 0.001987181814234554
+      "first": 0.7392153320312501,
+      "refreshed": 0.7403579101562501,
+      "ratio": 1.0015456634562223,
+      "ratio_se": 0.002603299232760165
      },
      "ladder": {
       "lower": "prebis",
-      "ratio": 0.9942248938646134
+      "ratio": 0.9323786993331589
      },
-     "pool_items": 2065,
+     "pool_items": 2085,
      "list": "True BiS",
-     "rules": "lists-2026-11-25",
-     "maker_fp": "38388f416ce9",
+     "rules": "lists-2026-12-11",
+     "maker_fp": "a8d48fff2282",
      "kinds": {
       "0": [
-       "tier05",
-       "tier05"
+       "new_raid"
       ],
       "1": [
-       "world_drop"
+       "auction"
       ],
       "2": [
-       "tier05",
-       "tier05"
+       "new_raid"
       ],
       "3": [
-       "craft"
+       "new_raid"
       ],
       "4": [
-       "dungeon_drop"
+       "new_raid"
       ],
       "5": [
-       "tier05",
-       "tier05"
+       "new_raid"
       ],
       "6": [
        "new_raid"
       ],
       "7": [
-       "tier05",
-       "tier05"
+       "new_raid"
       ],
       "8": [
-       "dungeon_drop_easy"
+       "new_raid"
       ],
       "9": [
        "tier05",
        "tier05"
       ],
       "10": [
-       "dungeon_drop",
-       "tier05"
+       "new_raid"
       ],
       "11": [
        "dungeon_drop_easy"
       ],
       "12": [
-       "dungeon_drop_easy"
+       "onyxia"
       ],
       "13": [
        "dungeon_drop_easy"
       ],
       "14": [
-       "dungeon_drop",
-       "dungeon_drop",
-       "dungeon_drop",
-       "dungeon_drop",
-       "dungeon_drop",
-       "dungeon_drop",
-       "dungeon_drop",
-       "dungeon_drop"
+       "new_raid"
       ],
       "16": [
        "new_raid"
       ]
-     },
-     "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9942, vs the lab's assumed gear x1.068; maker_fp 7dc013a9fc26",
-     "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
-     "ladder_ratio": 0.9942248938646134,
-     "vs_default": 1.0675870564776522
+     }
     }
    },
+   "side_sets": {},
    "check": {
     "default": {
      "capacity": 0.6547978515625,
@@ -2837,35 +2814,35 @@
      }
     },
     "prebis": {
-     "capacity": 0.6950166015625001,
-     "capacity_se": 0.0011442210305567095,
-     "vs_default": 1.0614216279177289,
-     "vs_default_se": 0.0027888616016517424,
-     "standard_seeds": 0.6925537109375001,
+     "capacity": 0.6902939453125001,
+     "capacity_se": 0.0014092713682277158,
+     "vs_default": 1.0542092397910259,
+     "vs_default_se": 0.00294694296098567,
+     "standard_seeds": 0.689697265625,
      "stats": {
-      "intellect": 187.0,
-      "spirit": 163.0,
-      "healing": 619.0,
-      "mp5": 33.0,
+      "intellect": 199.0,
+      "spirit": 173.0,
+      "healing": 613.0,
+      "mp5": 25.0,
       "crit_gear": 0.01
      }
     },
     "bis": {
-     "capacity": 0.6990537109375,
-     "capacity_se": 0.0010985706555918565,
-     "vs_default": 1.0675870564776522,
-     "vs_default_se": 0.0025945268988850187,
-     "standard_seeds": 0.69541015625,
+     "capacity": 0.7403579101562501,
+     "capacity_se": 0.0017604755079383262,
+     "vs_default": 1.130666370376115,
+     "vs_default_se": 0.0032919786905921834,
+     "standard_seeds": 0.736669921875,
      "stats": {
-      "intellect": 181.0,
-      "spirit": 167.0,
-      "healing": 623.0,
+      "intellect": 184.0,
+      "spirit": 207.0,
+      "healing": 724.0,
       "mp5": 38.0,
-      "crit_gear": 0.01
+      "crit_gear": 0.0
      }
     }
    },
-   "seconds": 1233
+   "seconds": 3172
   },
   "paladin|Holy": {
    "class": "paladin",
@@ -2878,7 +2855,7 @@
     "holy-raid-healer": 0.50244140625,
     "opt-holy-heal-raid-heal": 0.4932373046875
    },
-   "date": "2026-11-27",
+   "date": "2026-12-13",
    "budgets": {
     "weight_seeds": 800,
     "weight_steps": 12,
@@ -2895,48 +2872,48 @@
       "mp5": 24.0,
       "crit_gear": 0.02
      },
-     "capacity": 0.6347325134277344,
-     "capacity_se": 0.0016095780092768388,
+     "capacity": 0.6291445922851563,
+     "capacity_se": 0.0016689192409698004,
      "weights": {
       "healing": {
-       "w": 0.0003131378173828137,
-       "se": 2.3743972736673775e-05,
-       "z": 13.188097074385382,
-       "pct_per_unit": 0.04933382342300085,
+       "w": 0.00029266662597656314,
+       "se": 2.3756173033110163e-05,
+       "z": 12.319603227702503,
+       "pct_per_unit": 0.046518181919604516,
        "hp_eq": 1.0,
        "hp_eq_se": 0.0
       },
       "intellect": {
-       "w": 0.0007005432128906252,
-       "se": 4.7268348893550906e-05,
-       "z": 14.820556022979774,
-       "pct_per_unit": 0.11036825719033905,
-       "hp_eq": 2.237172177879126,
-       "hp_eq_se": 0.21732671520474592
+       "w": 0.0006700744628906263,
+       "se": 4.2434878655595826e-05,
+       "z": 15.790653446401798,
+       "pct_per_unit": 0.10650563814858617,
+       "hp_eq": 2.289548596990646,
+       "hp_eq_se": 0.23596451750718958
       },
       "spirit": {
-       "w": 0.0003045684814453109,
-       "se": 4.097317197669454e-05,
-       "z": 7.433363509628907,
-       "pct_per_unit": 0.047983752998653754,
-       "hp_eq": 0.9726339794754758,
-       "hp_eq_se": 0.14036494614949996
+       "w": 0.0003137329101562503,
+       "se": 3.436681439861799e-05,
+       "z": 9.128949413736368,
+       "pct_per_unit": 0.0498665829768513,
+       "hp_eq": 1.0719804798698644,
+       "hp_eq_se": 0.1491320998791352
       },
       "mp5": {
-       "w": 0.0013780117034912082,
-       "se": 0.00013382666619013285,
-       "z": 10.29698895385627,
-       "pct_per_unit": 0.21710116849845248,
-       "hp_eq": 4.4006556442417075,
-       "hp_eq_se": 0.49415890088975956
+       "w": 0.0013653659820556663,
+       "se": 0.00010849992911692674,
+       "z": 12.584026488941362,
+       "pct_per_unit": 0.21701942586781733,
+       "hp_eq": 4.665260268401787,
+       "hp_eq_se": 0.5343606300068281
       },
       "crit_gear": {
-       "w": 0.6568336486816401,
-       "se": 0.05992550385446511,
-       "z": 10.960836479186295,
-       "pct_per_unit": 103.48196047726519,
-       "hp_eq": 2097.5864690231756,
-       "hp_eq_se": 249.40771807533778
+       "w": 0.5546264648437493,
+       "se": 0.05119843083921425,
+       "z": 10.832880144032579,
+       "pct_per_unit": 88.15564365406927,
+       "hp_eq": 1895.0793005286637,
+       "hp_eq_se": 234.43060406853397
       }
      }
     },
@@ -3048,54 +3025,54 @@
     },
     "bis": {
      "gear": {
-      "intellect": 195.0,
-      "spirit": 108.0,
-      "healing": 677.0,
-      "mp5": 30.0,
-      "crit_gear": 0.04
+      "intellect": 229.0,
+      "spirit": 140.0,
+      "healing": 744.0,
+      "mp5": 39.0,
+      "crit_gear": 0.01
      },
-     "capacity": 0.6842501831054688,
-     "capacity_se": 0.0020344880635482852,
+     "capacity": 0.7219314575195314,
+     "capacity_se": 0.002035755185160628,
      "weights": {
       "healing": {
-       "w": 0.0002489868164062503,
-       "se": 2.5984573103033543e-05,
-       "z": 9.58210148071213,
-       "pct_per_unit": 0.0363882717979298,
+       "w": 0.00026683959960937533,
+       "se": 2.5706227097070852e-05,
+       "z": 10.380348644775681,
+       "pct_per_unit": 0.03696190224570678,
        "hp_eq": 1.0,
        "hp_eq_se": 0.0
       },
       "intellect": {
-       "w": 0.0008043273925781258,
-       "se": 4.6129128803878104e-05,
-       "z": 17.43643145739413,
-       "pct_per_unit": 0.11754872887686879,
-       "hp_eq": 3.2304015296367106,
-       "hp_eq_se": 0.3813339322471524
+       "w": 0.0007805236816406236,
+       "se": 4.304354582371961e-05,
+       "z": 18.133349999490694,
+       "pct_per_unit": 0.10811603698811074,
+       "hp_eq": 2.9250669045495004,
+       "hp_eq_se": 0.3405846814077191
       },
       "spirit": {
-       "w": 0.0004116851806640631,
-       "se": 4.522520788617343e-05,
-       "z": 9.10300250471433,
-       "pct_per_unit": 0.0601658853484891,
-       "hp_eq": 1.6534416826003828,
-       "hp_eq_se": 0.25541588328546166
+       "w": 0.0003534851074218759,
+       "se": 4.344105708925789e-05,
+       "z": 8.137120298329153,
+       "pct_per_unit": 0.04896380449141359,
+       "hp_eq": 1.324710080285461,
+       "hp_eq_se": 0.2015197605911827
       },
       "mp5": {
-       "w": 0.001718702316284182,
-       "se": 0.00013739439754081425,
-       "z": 12.509260545166159,
-       "pct_per_unit": 0.25118039552197896,
-       "hp_eq": 6.902784416826004,
-       "hp_eq_se": 0.9476647050921871
+       "w": 0.001724281311035157,
+       "se": 0.00013479559671502865,
+       "z": 12.79182223348482,
+       "pct_per_unit": 0.23884280052840168,
+       "hp_eq": 6.4618644067796565,
+       "hp_eq_se": 0.7481967282127879
       },
       "crit_gear": {
-       "w": 0.6385345458984366,
-       "se": 0.05273846284441397,
-       "z": 12.10756839428948,
-       "pct_per_unit": 93.31887103054152,
-       "hp_eq": 2564.5315487571634,
-       "hp_eq_se": 346.58771187661887
+       "w": 0.7613220214843786,
+       "se": 0.07473862589550183,
+       "z": 10.186459977854623,
+       "pct_per_unit": 105.45627476882478,
+       "hp_eq": 2853.107344632778,
+       "hp_eq_se": 376.9284831466518
       }
      }
     }
@@ -3858,187 +3835,190 @@
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/paladin-holy-bis.gear.json",
      "items": [
       {
-       "id": 252561,
+       "id": 278914,
        "enchant": 1509
       },
       {
-       "id": 20685,
+       "id": 1443,
        "enchant": 8219
       },
       {
-       "id": 18720
+       "id": 278942
       },
       {
-       "id": 18510
+       "id": 278317
       },
       {
-       "id": 250601,
+       "id": 278422,
        "enchant": 1893
       },
       {
-       "id": 13969,
+       "id": 278657,
        "enchant": 1901
       },
       {
-       "id": 12554,
+       "id": 278947,
        "enchant": 8492
       },
       {
-       "id": 18327
+       "id": 279514
       },
       {
-       "id": 18386,
+       "id": 278474,
        "enchant": 1509
       },
       {
-       "id": 273915,
+       "id": 279492,
        "enchant": 851
       },
       {
-       "id": 260218
+       "id": 278519
       },
       {
        "id": 18403
       },
       {
+       "id": 17064
+      },
+      {
        "id": 11832
       },
       {
-       "id": 18371
+       "id": 278551,
+       "enchant": 2568
       },
       {
-       "id": 18717,
-       "enchant": 8212
+       "id": 17067,
+       "enchant": 7661
       },
-      {},
       {}
      ],
      "names": [
-      "Living Crown",
-      "Wavefront Necklace",
-      "Shroud of the Nathrezim",
-      "Hide of the Wild",
-      "Breastplate of Salvation",
-      "Loomguard Armbraces",
-      "Hands of the Exalted Herald",
-      "Whipvine Cord",
-      "Padre's Trousers",
-      "Justice Treads",
-      "Malefactor's End",
+      "Crystalheart Skullcap",
+      "Jeweled Amulet of Cainwyn",
+      "Gravesilk Mantle",
+      "Shroud of Vitality",
+      "Gloomhide Chestguard",
+      "Deepwell Armguards",
+      "Hands of the Ancestors",
+      "Springtide Sash",
+      "Legplates of Mourning",
+      "Boots of Gentle Rain",
+      "Votive Ring",
       "Dragonslayer's Signet",
+      "Shard of the Scale",
       "Burst of Knowledge",
-      "Mindtap Talisman",
-      "Hammer of the Grand Crusader",
-      null,
+      "Matron's Call",
+      "Ancient Cornerstone Grimoire",
       null
      ],
-     "ilvl": 61.4,
+     "ilvl": 64.2,
      "rows": [
       {
        "slot": "Head",
-       "id": 252561,
-       "name": "Living Crown",
-       "ilvl": 61,
-       "source": "crafted",
+       "id": 278914,
+       "name": "Crystalheart Skullcap",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Lesser Arcane Amalgamation"
       },
       {
        "slot": "Neck",
-       "id": 20685,
-       "name": "Wavefront Necklace",
-       "ilvl": 65,
-       "source": "Lord Skwol, Silithus",
+       "id": 1443,
+       "name": "Jeweled Amulet of Cainwyn",
+       "ilvl": 60,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant Necklace - Healing Power"
       },
       {
        "slot": "Shoulder",
-       "id": 18720,
-       "name": "Shroud of the Nathrezim",
-       "ilvl": 63,
-       "source": "Balnazzar, Stratholme",
+       "id": 278942,
+       "name": "Gravesilk Mantle",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": null
       },
       {
        "slot": "Back",
-       "id": 18510,
-       "name": "Hide of the Wild",
-       "ilvl": 62,
-       "source": "crafted",
+       "id": 278317,
+       "name": "Shroud of Vitality",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": null
       },
       {
        "slot": "Chest",
-       "id": 250601,
-       "name": "Breastplate of Salvation",
-       "ilvl": 61,
-       "source": "crafted",
+       "id": 278422,
+       "name": "Gloomhide Chestguard",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant Chest - Major Intellect"
       },
       {
        "slot": "Wrist",
-       "id": 13969,
-       "name": "Loomguard Armbraces",
-       "ilvl": 61,
-       "source": "Kirtonos the Herald, Scholomance",
+       "id": 278657,
+       "name": "Deepwell Armguards",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant Bracer - Superior Intellect"
       },
       {
        "slot": "Hands",
-       "id": 12554,
-       "name": "Hands of the Exalted Herald",
-       "ilvl": 59,
-       "source": "Princess Moira Bronzebeard , Blackrock Depths",
+       "id": 278947,
+       "name": "Hands of the Ancestors",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Mystic Rugged Armor Kit"
       },
       {
        "slot": "Waist",
-       "id": 18327,
-       "name": "Whipvine Cord",
-       "ilvl": 59,
-       "source": "Alzzin the Wildshaper, Dire Maul",
+       "id": 279514,
+       "name": "Springtide Sash",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": null
       },
       {
        "slot": "Legs",
-       "id": 18386,
-       "name": "Padre's Trousers",
-       "ilvl": 61,
-       "source": "Illyanna Ravenoak, Dire Maul",
+       "id": 278474,
+       "name": "Legplates of Mourning",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Lesser Arcane Amalgamation"
       },
       {
        "slot": "Feet",
-       "id": 273915,
-       "name": "Justice Treads",
-       "ilvl": 60,
-       "source": "crafted",
+       "id": 279492,
+       "name": "Boots of Gentle Rain",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
-       "set": "Justice Armor",
+       "set": null,
        "enchant": "Enchant Boots - Spirit"
       },
       {
        "slot": "Finger 1",
-       "id": 260218,
-       "name": "Malefactor's End",
-       "ilvl": 62,
+       "id": 278519,
+       "name": "Votive Ring",
+       "ilvl": 65,
        "source": "",
        "effects": false,
        "set": null,
@@ -4056,6 +4036,16 @@
       },
       {
        "slot": "Trinket 1",
+       "id": 17064,
+       "name": "Shard of the Scale",
+       "ilvl": 65,
+       "source": "Onyxia, Onyxia's Lair",
+       "effects": true,
+       "set": "Scale of the Gods",
+       "enchant": null
+      },
+      {
+       "slot": "Trinket 2",
        "id": 11832,
        "name": "Burst of Knowledge",
        "ilvl": 58,
@@ -4065,118 +4055,117 @@
        "enchant": null
       },
       {
-       "slot": "Trinket 2",
-       "id": 18371,
-       "name": "Mindtap Talisman",
-       "ilvl": 61,
-       "source": "Magister Kalendris, Dire Maul",
+       "slot": "Main hand",
+       "id": 278551,
+       "name": "Matron's Call",
+       "ilvl": 65,
+       "source": "",
        "effects": true,
        "set": null,
-       "enchant": null
+       "enchant": "Enchant Weapon - Mighty Intellect"
       },
       {
-       "slot": "Main hand",
-       "id": 18717,
-       "name": "Hammer of the Grand Crusader",
-       "ilvl": 63,
-       "source": "Balnazzar, Stratholme",
-       "effects": false,
+       "slot": "Off hand",
+       "id": 17067,
+       "name": "Ancient Cornerstone Grimoire",
+       "ilvl": 65,
+       "source": "Onyxia, Onyxia's Lair",
+       "effects": true,
        "set": null,
-       "enchant": "Enchant 2H Weapon - Mighty Healing Power"
+       "enchant": "Enchant Off-Hand - Wisdom"
       }
      ],
      "stats": {
-      "intellect": 210,
-      "spirit": 89,
-      "healing": 589,
-      "mp5": 47,
-      "crit_gear": 0.03,
+      "intellect": 268,
+      "spirit": 132,
+      "healing": 607,
+      "mp5": 44,
+      "crit_gear": 0.02,
       "ignored": {
-       "stamina": 59,
-       "spell_damage": 212,
+       "stamina": 131,
+       "spell_damage": 224,
        "haste_rating": 0
       }
      },
      "notes": [
-      "two-hander (0.0864) over main hand + off-hand (0.0842)",
+      "main hand + off-hand (0.0929) over a two-hander (0.0890)",
       "no wand or relic with static healing stats in the pool: ranged slot left empty (relic effects are not modelled)"
      ],
      "refresh_race": {
-      "first": 0.68471435546875,
-      "refreshed": 0.6871137695312501,
-      "ratio": 1.0035042555239806,
-      "ratio_se": 0.0033575951509271064
+      "first": 0.7204389648437501,
+      "refreshed": 0.7270468750000001,
+      "ratio": 1.0091720610332107,
+      "ratio_se": 0.0033213717746865754
      },
      "ladder": {
       "lower": "prebis",
-      "ratio": 0.9983648484340278
+      "ratio": 0.9284952504781758
      },
-     "pool_items": 3598,
+     "pool_items": 3748,
      "list": "True BiS",
-     "rules": "lists-2026-11-25",
-     "maker_fp": "38388f416ce9",
+     "rules": "lists-2026-12-11",
+     "maker_fp": "a8d48fff2282",
      "kinds": {
       "0": [
-       "craft"
+       "new_raid"
       ],
       "1": [
-       "world_drop"
+       "auction"
       ],
       "2": [
-       "dungeon_drop_easy"
+       "new_raid"
       ],
       "3": [
-       "craft"
+       "new_raid"
       ],
       "4": [
-       "craft"
+       "new_raid"
       ],
       "5": [
-       "dungeon_drop_easy"
+       "new_raid"
       ],
       "6": [
-       "dungeon_drop_easy"
+       "new_raid"
       ],
       "7": [
-       "dungeon_drop_easy"
+       "new_raid"
       ],
       "8": [
-       "dungeon_drop_easy"
+       "new_raid"
       ],
       "9": [
        "new_raid"
       ],
       "10": [
-       "quest"
+       "new_raid"
       ],
       "11": [
        "onyxia",
        "onyxia"
       ],
       "12": [
-       "dungeon_drop_easy"
+       "onyxia"
       ],
       "13": [
        "dungeon_drop_easy"
       ],
       "14": [
-       "dungeon_drop_easy"
+       "onyxia"
+      ],
+      "15": [
+       "onyxia"
       ]
-     },
-     "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9984, vs the lab's assumed gear x1.086; maker_fp 7dc013a9fc26",
-     "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
-     "ladder_ratio": 0.9983648484340278,
-     "vs_default": 1.0856946449333678
+     }
     }
    },
+   "side_sets": {},
    "check": {
     "default": {
-     "capacity": 0.63287939453125,
-     "capacity_se": 0.0015324897757708668,
+     "capacity": 0.6265,
+     "capacity_se": 0.001678343949163376,
      "vs_default": 1.0,
      "vs_default_se": 0.0,
-     "standard_seeds": 0.6405029296875,
+     "standard_seeds": 0.63193359375,
      "stats": {
       "intellect": 260.0,
       "spirit": 130.0,
@@ -4186,11 +4175,11 @@
      }
     },
     "dungeon": {
-     "capacity": 0.6302705078124999,
-     "capacity_se": 0.001722249329602983,
-     "vs_default": 0.9958777505772923,
-     "vs_default_se": 0.003436859470536985,
-     "standard_seeds": 0.6303466796875,
+     "capacity": 0.6225009765625,
+     "capacity_se": 0.0018497637924822375,
+     "vs_default": 0.9936168819832404,
+     "vs_default_se": 0.0035848587697054775,
+     "standard_seeds": 0.6252685546875,
      "stats": {
       "intellect": 211.0,
       "spirit": 60.0,
@@ -4200,35 +4189,35 @@
      }
     },
     "prebis": {
-     "capacity": 0.6859902343750001,
-     "capacity_se": 0.0016953460731961142,
-     "vs_default": 1.0839193696345373,
-     "vs_default_se": 0.003495941674052159,
-     "standard_seeds": 0.6881103515625,
+     "capacity": 0.6750595703125001,
+     "capacity_se": 0.001989388952757721,
+     "vs_default": 1.0775092902035117,
+     "vs_default_se": 0.00376800578058846,
+     "standard_seeds": 0.6665283203125,
      "stats": {
-      "intellect": 214.0,
-      "spirit": 109.0,
-      "healing": 575.0,
-      "mp5": 41.0,
+      "intellect": 226.0,
+      "spirit": 119.0,
+      "healing": 569.0,
+      "mp5": 33.0,
       "crit_gear": 0.03
      }
     },
     "bis": {
-     "capacity": 0.6871137695312501,
-     "capacity_se": 0.001819402273324164,
-     "vs_default": 1.0856946449333678,
-     "vs_default_se": 0.00368083495290211,
-     "standard_seeds": 0.6931884765625002,
+     "capacity": 0.7270468750000001,
+     "capacity_se": 0.0018167327772412437,
+     "vs_default": 1.1604898244213888,
+     "vs_default_se": 0.003957081027246146,
+     "standard_seeds": 0.7211181640625001,
      "stats": {
-      "intellect": 210.0,
-      "spirit": 89.0,
-      "healing": 589.0,
-      "mp5": 47.0,
-      "crit_gear": 0.03
+      "intellect": 268.0,
+      "spirit": 132.0,
+      "healing": 607.0,
+      "mp5": 44.0,
+      "crit_gear": 0.02
      }
     }
    },
-   "seconds": 1328
+   "seconds": 15532
   },
   "druid|Restoration": {
    "class": "druid",
@@ -4242,7 +4231,7 @@
     "opt-resto-heal-raid-heal": 0.6709716796874999,
     "resto-regrowth-natures-grace": 0.6074951171874999
    },
-   "date": "2026-11-27",
+   "date": "2026-12-13",
    "budgets": {
     "weight_seeds": 800,
     "weight_steps": 12,
@@ -4259,48 +4248,48 @@
       "mp5": 12.0,
       "crit_gear": 0.02
      },
-     "capacity": 0.6920875549316408,
-     "capacity_se": 0.0014593274168612999,
+     "capacity": 0.6980384826660158,
+     "capacity_se": 0.0012937754072386387,
      "weights": {
       "healing": {
-       "w": 0.00023131256103515742,
-       "se": 1.4985631288304061e-05,
-       "z": 15.435623403846291,
-       "pct_per_unit": 0.033422441913148505,
+       "w": 0.00022149353027343778,
+       "se": 1.7120334023269875e-05,
+       "z": 12.937453788716088,
+       "pct_per_unit": 0.031730848051168804,
        "hp_eq": 1.0,
        "hp_eq_se": 0.0
       },
       "intellect": {
-       "w": 0.0004146606445312506,
-       "se": 3.146401581256483e-05,
-       "z": 13.17888495230352,
-       "pct_per_unit": 0.05991447781086133,
-       "hp_eq": 1.792642140468221,
-       "hp_eq_se": 0.17745788223412767
+       "w": 0.0004060913085937523,
+       "se": 3.674228783976259e-05,
+       "z": 11.052423038128815,
+       "pct_per_unit": 0.058176063165281275,
+       "hp_eq": 1.833422890918869,
+       "hp_eq_se": 0.2221603493080399
       },
       "spirit": {
-       "w": 0.0005903320312500005,
-       "se": 3.272333084476921e-05,
-       "z": 18.040096041884578,
-       "pct_per_unit": 0.08529730480535935,
-       "hp_eq": 2.5520967326987285,
-       "hp_eq_se": 0.23482156792720763
+       "w": 0.0006041381835937498,
+       "se": 3.81358205218849e-05,
+       "z": 15.841751280716634,
+       "pct_per_unit": 0.08654797673709437,
+       "hp_eq": 2.7275658248253585,
+       "hp_eq_se": 0.2833281564599306
       },
       "mp5": {
-       "w": 0.0010726547241211026,
-       "se": 8.363700564460298e-05,
-       "z": 12.825121079526836,
-       "pct_per_unit": 0.15498829829804575,
-       "hp_eq": 4.637252379727311,
-       "hp_eq_se": 0.4411199125540074
+       "w": 0.0008825969696044864,
+       "se": 8.74636461409595e-05,
+       "z": 10.091015050779633,
+       "pct_per_unit": 0.12643958628664526,
+       "hp_eq": 3.9847528210639127,
+       "hp_eq_se": 0.4780789733328672
       },
       "crit_gear": {
-       "w": 0.11113357543945379,
-       "se": 0.03750799263125067,
-       "z": 2.962930502094112,
-       "pct_per_unit": 16.05773354072676,
-       "hp_eq": 480.4476459994859,
-       "hp_eq_se": 165.362573327573
+       "w": 0.10741424560547219,
+       "se": 0.036064866034543404,
+       "z": 2.978362528855352,
+       "pct_per_unit": 15.388012018366863,
+       "hp_eq": 484.95432563139593,
+       "hp_eq_se": 167.6123716271901
       }
      }
     },
@@ -4412,54 +4401,54 @@
     },
     "bis": {
      "gear": {
-      "intellect": 159.0,
-      "spirit": 218.0,
-      "healing": 624.0,
-      "mp5": 22.0,
+      "intellect": 174.0,
+      "spirit": 261.0,
+      "healing": 750.0,
+      "mp5": 12.0,
       "crit_gear": 0.0
      },
-     "capacity": 0.753965301513672,
-     "capacity_se": 0.001633626033250969,
+     "capacity": 0.8213119506835938,
+     "capacity_se": 0.0016834165326426935,
      "weights": {
       "healing": {
-       "w": 0.0003114715576171878,
-       "se": 2.1526806087777833e-05,
-       "z": 14.469009306217073,
-       "pct_per_unit": 0.04131112625367146,
+       "w": 0.00027523040771484377,
+       "se": 2.2884450649110317e-05,
+       "z": 12.026961535366546,
+       "pct_per_unit": 0.03351106817400675,
        "hp_eq": 1.0,
        "hp_eq_se": 0.0
       },
       "intellect": {
-       "w": 0.00073648681640625,
-       "se": 4.582396501314903e-05,
-       "z": 16.072088397302974,
-       "pct_per_unit": 0.09768179184475306,
-       "hp_eq": 2.3645395491020227,
-       "hp_eq_se": 0.23166076231268892
+       "w": 0.0007825469970703147,
+       "se": 4.93956691467854e-05,
+       "z": 15.842421220064425,
+       "pct_per_unit": 0.09528011815960863,
+       "hp_eq": 2.843243243243251,
+       "hp_eq_se": 0.31705431879826423
       },
       "spirit": {
-       "w": 0.0006168731689453111,
-       "se": 4.2444037792029125e-05,
-       "z": 14.533800294117121,
-       "pct_per_unit": 0.08181718279433646,
-       "hp_eq": 1.9805120366832187,
-       "hp_eq_se": 0.19050456227424212
+       "w": 0.000533798217773438,
+       "se": 4.350703204972228e-05,
+       "z": 12.269239996959191,
+       "pct_per_unit": 0.06499335816666828,
+       "hp_eq": 1.9394594594594612,
+       "hp_eq_se": 0.2269251844177759
       },
       "mp5": {
-       "w": 0.0011727046966552648,
-       "se": 0.0001272465270678966,
-       "z": 9.216005526261078,
-       "pct_per_unit": 0.15553828462674946,
-       "hp_eq": 3.7650458540313023,
-       "hp_eq_se": 0.5020968260775138
+       "w": 0.0008565616607666138,
+       "se": 0.00011501599970581063,
+       "z": 7.4473261368638966,
+       "pct_per_unit": 0.10429187838478193,
+       "hp_eq": 3.1121621621622064,
+       "hp_eq_se": 0.5027626375343421
       },
       "crit_gear": {
-       "w": 0.02231597900390625,
-       "se": 0.0914961107529425,
-       "z": 0.2439008480279974,
-       "pct_per_unit": 2.959815121346348,
-       "hp_eq": 71.6469239587313,
-       "hp_eq_se": 297.0859351620503
+       "w": 0.19608306884765225,
+       "se": 0.08836594379393287,
+       "z": 2.218989131207753,
+       "pct_per_unit": 23.87437181261621,
+       "hp_eq": 712.4324324324178,
+       "hp_eq_se": 338.4548910718627
       }
      }
     }
@@ -5196,32 +5185,32 @@
        "enchant": 1510
       },
       {
-       "id": 20685,
+       "id": 1443,
        "enchant": 8219
       },
       {
-       "id": 273894
+       "id": 279487
       },
       {
-       "id": 18510
+       "id": 278317
       },
       {
        "id": 12462,
        "enchant": 1893
       },
       {
-       "id": 13208,
-       "enchant": 2566
+       "id": 278505,
+       "enchant": 1884
       },
       {
-       "id": 226784,
+       "id": 278947,
        "enchant": 8492
       },
       {
-       "id": 272398
+       "id": 278272
       },
       {
-       "id": 16694,
+       "id": 12756,
        "enchant": 1510
       },
       {
@@ -5229,19 +5218,19 @@
        "enchant": 851
       },
       {
+       "id": 278519
+      },
+      {
        "id": 22334
       },
       {
-       "id": 18395
-      },
-      {
-       "id": 11832
+       "id": 17064
       },
       {
        "id": 1713
       },
       {
-       "id": 18717,
+       "id": 278664,
        "enchant": 8212
       },
       {},
@@ -5249,24 +5238,24 @@
      ],
      "names": [
       "Living Crown",
-      "Wavefront Necklace",
-      "Grovekeeper Pauldrons",
-      "Hide of the Wild",
+      "Jeweled Amulet of Cainwyn",
+      "Shoulders of the First Priestess",
+      "Shroud of Vitality",
       "Embrace of the Wind Serpent",
-      "Bleak Howler Armguards",
-      "Feralheart Gauntlets",
-      "Caretaker's Cord",
-      "Devout Skirt",
+      "Shackles of Lost Sisters",
+      "Hands of the Ancestors",
+      "Belt of Restorative Gales",
+      "Leggings of Arcana",
       "Feralheart Sandals",
+      "Votive Ring",
       "Band of Mending",
-      "Emerald Flame Ring",
-      "Burst of Knowledge",
+      "Shard of the Scale",
       "Ankh of Life",
-      "Hammer of the Grand Crusader",
+      "Gallowsbough",
       null,
       null
      ],
-     "ilvl": 59.3,
+     "ilvl": 62.3,
      "rows": [
       {
        "slot": "Head",
@@ -5280,30 +5269,30 @@
       },
       {
        "slot": "Neck",
-       "id": 20685,
-       "name": "Wavefront Necklace",
-       "ilvl": 65,
-       "source": "Lord Skwol, Silithus",
+       "id": 1443,
+       "name": "Jeweled Amulet of Cainwyn",
+       "ilvl": 60,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant Necklace - Healing Power"
       },
       {
        "slot": "Shoulder",
-       "id": 273894,
-       "name": "Grovekeeper Pauldrons",
-       "ilvl": 60,
-       "source": "crafted",
+       "id": 279487,
+       "name": "Shoulders of the First Priestess",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
-       "set": "Grovekeeper Raiment",
+       "set": null,
        "enchant": null
       },
       {
        "slot": "Back",
-       "id": 18510,
-       "name": "Hide of the Wild",
-       "ilvl": 62,
-       "source": "crafted",
+       "id": 278317,
+       "name": "Shroud of Vitality",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": null
@@ -5320,42 +5309,42 @@
       },
       {
        "slot": "Wrist",
-       "id": 13208,
-       "name": "Bleak Howler Armguards",
-       "ilvl": 61,
-       "source": "Gizrul the Slavener, Blackrock Spire",
+       "id": 278505,
+       "name": "Shackles of Lost Sisters",
+       "ilvl": 75,
+       "source": "",
        "effects": false,
        "set": null,
-       "enchant": "Enchant Bracer - Healing Power"
+       "enchant": "Enchant Bracer - Superior Spirit"
       },
       {
        "slot": "Hands",
-       "id": 226784,
-       "name": "Feralheart Gauntlets",
-       "ilvl": 55,
-       "source": "sold by Mokvar",
+       "id": 278947,
+       "name": "Hands of the Ancestors",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
-       "set": "Feralheart Raiment",
+       "set": null,
        "enchant": "Mystic Rugged Armor Kit"
       },
       {
        "slot": "Waist",
-       "id": 272398,
-       "name": "Caretaker's Cord",
-       "ilvl": 60,
-       "source": "sold by Pix Xizzix",
+       "id": 278272,
+       "name": "Belt of Restorative Gales",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": null
       },
       {
        "slot": "Legs",
-       "id": 16694,
-       "name": "Devout Skirt",
-       "ilvl": 61,
-       "source": "Baron Rivendare, Stratholme",
+       "id": 12756,
+       "name": "Leggings of Arcana",
+       "ilvl": 62,
+       "source": "quest: Leggings of Arcana",
        "effects": false,
-       "set": "Vestments of the Devout",
+       "set": null,
        "enchant": "Lesser Arcane Amalgamation"
       },
       {
@@ -5370,6 +5359,16 @@
       },
       {
        "slot": "Finger 1",
+       "id": 278519,
+       "name": "Votive Ring",
+       "ilvl": 65,
+       "source": "",
+       "effects": false,
+       "set": null,
+       "enchant": null
+      },
+      {
+       "slot": "Finger 2",
        "id": 22334,
        "name": "Band of Mending",
        "ilvl": 62,
@@ -5379,23 +5378,13 @@
        "enchant": null
       },
       {
-       "slot": "Finger 2",
-       "id": 18395,
-       "name": "Emerald Flame Ring",
-       "ilvl": 62,
-       "source": "Prince Tortheldrin, Dire Maul",
-       "effects": false,
-       "set": null,
-       "enchant": null
-      },
-      {
        "slot": "Trinket 1",
-       "id": 11832,
-       "name": "Burst of Knowledge",
-       "ilvl": 58,
-       "source": "Ambassador Flamelash, Blackrock Depths",
+       "id": 17064,
+       "name": "Shard of the Scale",
+       "ilvl": 65,
+       "source": "Onyxia, Onyxia's Lair",
        "effects": true,
-       "set": null,
+       "set": "Scale of the Gods",
        "enchant": null
       },
       {
@@ -5410,92 +5399,86 @@
       },
       {
        "slot": "Main hand",
-       "id": 18717,
-       "name": "Hammer of the Grand Crusader",
-       "ilvl": 63,
-       "source": "Balnazzar, Stratholme",
+       "id": 278664,
+       "name": "Gallowsbough",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant 2H Weapon - Mighty Healing Power"
       }
      ],
      "stats": {
-      "intellect": 159,
-      "spirit": 218,
-      "healing": 624,
-      "mp5": 22,
+      "intellect": 174,
+      "spirit": 261,
+      "healing": 750,
+      "mp5": 12,
       "crit_gear": 0.0,
       "ignored": {
-       "stamina": 98,
-       "spell_damage": 214,
+       "stamina": 89,
+       "spell_damage": 274,
        "haste_rating": 0
       }
      },
      "notes": [
-      "two-hander (0.0752) over main hand + off-hand (0.0735)",
+      "two-hander (0.0864) over main hand + off-hand (0.0792)",
       "no wand or relic with static healing stats in the pool: ranged slot left empty (relic effects are not modelled)"
      ],
      "refresh_race": {
-      "first": 0.75524951171875,
-      "refreshed": 0.755154296875,
-      "ratio": 0.9998739292879074,
-      "ratio_se": 0.002054565570076656
+      "first": 0.82125244140625,
+      "refreshed": 0.8197670898437501,
+      "ratio": 0.9981913581164441,
+      "ratio_se": 0.001817841689065803
      },
      "ladder": {
       "lower": "prebis",
-      "ratio": 0.9915532622897933
+      "ratio": 0.9242689180552047
      },
-     "pool_items": 2698,
+     "pool_items": 2764,
      "list": "True BiS",
-     "rules": "lists-2026-11-25",
-     "maker_fp": "38388f416ce9",
-     "currency_cost": {
-      "total": {
-       "Tarnished Undermine Reals": 100
-      }
-     },
+     "rules": "lists-2026-12-11",
+     "maker_fp": "a8d48fff2282",
      "kinds": {
       "0": [
        "craft"
       ],
       "1": [
-       "world_drop"
+       "auction"
       ],
       "2": [
        "new_raid"
       ],
       "3": [
-       "craft"
+       "new_raid"
       ],
       "4": [
        "dungeon_drop"
       ],
       "5": [
-       "dungeon_drop_easy"
+       "new_raid"
       ],
       "6": [
-       "tier05",
-       "tier05"
+       "new_raid"
       ],
       "7": [
-       "dungeon_currency"
+       "new_raid"
       ],
       "8": [
-       "dungeon_drop_easy"
+       "quest_traded"
       ],
       "9": [
        "tier05",
        "tier05"
       ],
       "10": [
+       "new_raid"
+      ],
+      "11": [
        "dungeon_drop",
        "tier05"
       ],
-      "11": [
-       "dungeon_drop_easy"
-      ],
       "12": [
-       "dungeon_drop_easy"
+       "onyxia"
       ],
       "13": [
        "world_drop",
@@ -5508,23 +5491,19 @@
        "dungeon_drop"
       ],
       "14": [
-       "dungeon_drop_easy"
+       "new_raid"
       ]
-     },
-     "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9916, vs the lab's assumed gear x1.093; maker_fp 7dc013a9fc26",
-     "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
-     "ladder_ratio": 0.9915532622897933,
-     "vs_default": 1.0925311672258518
+     }
     }
    },
+   "side_sets": {},
    "check": {
     "default": {
-     "capacity": 0.6912841796875001,
-     "capacity_se": 0.0013692123703971481,
+     "capacity": 0.6976064453125,
+     "capacity_se": 0.0011137782929984772,
      "vs_default": 1.0,
      "vs_default_se": 0.0,
-     "standard_seeds": 0.6995361328125002,
+     "standard_seeds": 0.7001708984375,
      "stats": {
       "intellect": 230.0,
       "spirit": 190.0,
@@ -5534,11 +5513,11 @@
      }
     },
     "dungeon": {
-     "capacity": 0.6948642578125,
-     "capacity_se": 0.001127232441235543,
-     "vs_default": 1.0051788804520572,
-     "vs_default_se": 0.0022494298165770302,
-     "standard_seeds": 0.6820800781250002,
+     "capacity": 0.7007104492187501,
+     "capacity_se": 0.001046206857414408,
+     "vs_default": 1.0044495057737886,
+     "vs_default_se": 0.001965337509990958,
+     "standard_seeds": 0.689697265625,
      "stats": {
       "intellect": 140.0,
       "spirit": 233.0,
@@ -5548,35 +5527,35 @@
      }
     },
     "prebis": {
-     "capacity": 0.7488701171875001,
-     "capacity_se": 0.0015550859627780972,
-     "vs_default": 1.0833028430160692,
-     "vs_default_se": 0.0029254211416043165,
-     "standard_seeds": 0.7515869140625,
+     "capacity": 0.7590581054687501,
+     "capacity_se": 0.0015416415787189097,
+     "vs_default": 1.0880892952884376,
+     "vs_default_se": 0.002618994629578594,
+     "standard_seeds": 0.75888671875,
      "stats": {
-      "intellect": 160.0,
-      "spirit": 219.0,
-      "healing": 622.0,
-      "mp5": 18.0,
+      "intellect": 172.0,
+      "spirit": 229.0,
+      "healing": 616.0,
+      "mp5": 10.0,
       "crit_gear": 0.0
      }
     },
     "bis": {
-     "capacity": 0.75524951171875,
-     "capacity_se": 0.0012945978225370244,
-     "vs_default": 1.0925311672258518,
-     "vs_default_se": 0.002643340512975137,
-     "standard_seeds": 0.7572998046875,
+     "capacity": 0.82125244140625,
+     "capacity_se": 0.0012516331059643207,
+     "vs_default": 1.1772431962528118,
+     "vs_default_se": 0.002335043440498604,
+     "standard_seeds": 0.8125244140625,
      "stats": {
-      "intellect": 159.0,
-      "spirit": 218.0,
-      "healing": 624.0,
-      "mp5": 22.0,
+      "intellect": 174.0,
+      "spirit": 261.0,
+      "healing": 750.0,
+      "mp5": 12.0,
       "crit_gear": 0.0
      }
     }
    },
-   "seconds": 1062
+   "seconds": 2463
   },
   "shaman|Restoration": {
    "class": "shaman",
@@ -5588,7 +5567,7 @@
     "resto-raid-healer": 0.6877929687500001,
     "opt-resto-heal-raid-heal": 0.6877929687500001
    },
-   "date": "2026-11-27",
+   "date": "2026-12-13",
    "budgets": {
     "weight_seeds": 800,
     "weight_steps": 12,
@@ -5605,48 +5584,48 @@
       "mp5": 20.0,
       "crit_gear": 0.02
      },
-     "capacity": 0.6969375610351564,
-     "capacity_se": 0.0014376466614045454,
+     "capacity": 0.6963841247558594,
+     "capacity_se": 0.0014593477402046148,
      "weights": {
       "healing": {
-       "w": 0.00029540405273437484,
-       "se": 2.1673933537922937e-05,
-       "z": 13.629461962569259,
-       "pct_per_unit": 0.04238601407787712,
+       "w": 0.0002864181518554698,
+       "se": 2.2056251673838494e-05,
+       "z": 12.985803575826893,
+       "pct_per_unit": 0.041129333893974565,
        "hp_eq": 1.0,
        "hp_eq_se": 0.0
       },
       "intellect": {
-       "w": 0.0005689086914062513,
-       "se": 4.0129146872871377e-05,
-       "z": 14.17694458366002,
-       "pct_per_unit": 0.08162979342959437,
-       "hp_eq": 1.9258662369057267,
-       "hp_eq_se": 0.1978398852332114
+       "w": 0.0005764068603515638,
+       "se": 3.9562159107025906e-05,
+       "z": 14.56965123648165,
+       "pct_per_unit": 0.0827713958231949,
+       "hp_eq": 2.0124662372740465,
+       "hp_eq_se": 0.20483685656336048
       },
       "spirit": {
-       "w": 0.0003571746826171851,
-       "se": 3.210126259672209e-05,
-       "z": 11.126499512005386,
-       "pct_per_unit": 0.05124916528916537,
-       "hp_eq": 1.2091055600322245,
-       "hp_eq_se": 0.14855738786635617
+       "w": 0.000367291259765623,
+       "se": 3.0634163754082124e-05,
+       "z": 11.989596409880129,
+       "pct_per_unit": 0.052742623892293526,
+       "hp_eq": 1.2823602742572084,
+       "hp_eq_se": 0.15161848268766162
       },
       "mp5": {
-       "w": 0.0012284946441650443,
-       "se": 9.922516861566634e-05,
-       "z": 12.380877365131344,
-       "pct_per_unit": 0.17627040252219583,
-       "hp_eq": 4.158692586623711,
-       "hp_eq_se": 0.4649830394517687
+       "w": 0.001296558380126961,
+       "se": 9.864829034935417e-05,
+       "z": 13.143242275515515,
+       "pct_per_unit": 0.18618436779866462,
+       "hp_eq": 4.526802410139217,
+       "hp_eq_se": 0.4922354280315546
       },
       "crit_gear": {
-       "w": 0.3789253234863288,
-       "se": 0.04976529120052853,
-       "z": 7.614249095005888,
-       "pct_per_unit": 54.3700533120232,
-       "hp_eq": 1282.7356970185365,
-       "hp_eq_se": 199.83752114654908
+       "w": 0.38576889038086093,
+       "se": 0.04739278395056421,
+       "z": 8.139823370225718,
+       "pct_per_unit": 55.395991474691506,
+       "hp_eq": 1346.8730521504265,
+       "hp_eq_se": 202.63741968177507
       }
      }
     },
@@ -5758,54 +5737,54 @@
     },
     "bis": {
      "gear": {
-      "intellect": 188.0,
-      "spirit": 93.0,
-      "healing": 692.0,
-      "mp5": 46.0,
+      "intellect": 219.0,
+      "spirit": 164.0,
+      "healing": 790.0,
+      "mp5": 35.0,
       "crit_gear": 0.01
      },
-     "capacity": 0.7612849426269532,
-     "capacity_se": 0.001760608292079244,
+     "capacity": 0.8252514648437501,
+     "capacity_se": 0.0016992361410655102,
      "weights": {
       "healing": {
-       "w": 0.0002943923950195304,
-       "se": 2.200148087789539e-05,
-       "z": 13.380571819386155,
-       "pct_per_unit": 0.038670460761206636,
+       "w": 0.000235478210449217,
+       "se": 2.1418133897256236e-05,
+       "z": 10.994338329324895,
+       "pct_per_unit": 0.028534116021690616,
        "hp_eq": 1.0,
        "hp_eq_se": 0.0
       },
       "intellect": {
-       "w": 0.0008402709960937482,
-       "se": 4.378100873999993e-05,
-       "z": 19.192591040645574,
-       "pct_per_unit": 0.11037536000570813,
-       "hp_eq": 2.8542551041034994,
-       "hp_eq_se": 0.2681334189910619
+       "w": 0.0007474365234374992,
+       "se": 4.483423303203091e-05,
+       "z": 16.671112069732704,
+       "pct_per_unit": 0.0905707599778712,
+       "hp_eq": 3.174121809451625,
+       "hp_eq_se": 0.34425326138680873
       },
       "spirit": {
-       "w": 0.00041537475585937453,
-       "se": 3.827425158772879e-05,
-       "z": 10.85258989081184,
-       "pct_per_unit": 0.054562323855513,
-       "hp_eq": 1.4109561350313344,
-       "hp_eq_se": 0.18125385571174638
+       "w": 0.0003370605468750032,
+       "se": 3.744264352230781e-05,
+       "z": 9.002049940041953,
+       "pct_per_unit": 0.040843374563269745,
+       "hp_eq": 1.4313874147081365,
+       "hp_eq_se": 0.20160467966380324
       },
       "mp5": {
-       "w": 0.0014304542541503928,
-       "se": 0.0001191648618714332,
-       "z": 12.00399372504378,
-       "pct_per_unit": 0.1878999798964036,
-       "hp_eq": 4.859005457853265,
-       "hp_eq_se": 0.5857087458139423
+       "w": 0.001193161010742183,
+       "se": 0.00012854824530982234,
+       "z": 9.281814838207005,
+       "pct_per_unit": 0.1445815077672224,
+       "hp_eq": 5.066969926712174,
+       "hp_eq_se": 0.7102839613827581
       },
       "crit_gear": {
-       "w": 0.3757019042968768,
-       "se": 0.0620564892867858,
-       "z": 6.054192053318074,
-       "pct_per_unit": 49.351022627670595,
-       "hp_eq": 1276.1943265278717,
-       "hp_eq_se": 235.54166335613849
+       "w": 0.48083496093750033,
+       "se": 0.0634214038024306,
+       "z": 7.581588109203483,
+       "pct_per_unit": 58.26526597302554,
+       "hp_eq": 2041.9509729593292,
+       "hp_eq_se": 332.0221688950509
       }
      }
     }
@@ -6615,158 +6594,158 @@
      "gear": "_reference/data/raidsim/gear_sets/forever/tiers/shaman-restoration-bis.gear.json",
      "items": [
       {
-       "id": 252561,
+       "id": 278914,
        "enchant": 1509
       },
       {
-       "id": 20685,
+       "id": 1443,
        "enchant": 8219
       },
       {
-       "id": 273938
+       "id": 278942
       },
       {
-       "id": 18510
+       "id": 278317
       },
       {
-       "id": 227016,
+       "id": 278422,
        "enchant": 1893
       },
       {
-       "id": 13969,
+       "id": 278505,
        "enchant": 2566
       },
       {
-       "id": 12554,
+       "id": 278947,
        "enchant": 8492
       },
       {
-       "id": 18327
+       "id": 278272
       },
       {
        "id": 18386,
        "enchant": 1509
       },
       {
-       "id": 227015,
+       "id": 279492,
        "enchant": 851
+      },
+      {
+       "id": 278519
       },
       {
        "id": 22334
       },
       {
-       "id": 13178
+       "id": 17064
       },
       {
        "id": 11832
       },
       {
-       "id": 18371
-      },
-      {
-       "id": 812,
+       "id": 278664,
        "enchant": 8212
       },
       {},
       {}
      ],
      "names": [
-      "Living Crown",
-      "Wavefront Necklace",
-      "Spiritcaller Epaulets",
-      "Hide of the Wild",
-      "Tunic of The Five Thunders",
-      "Loomguard Armbraces",
-      "Hands of the Exalted Herald",
-      "Whipvine Cord",
+      "Crystalheart Skullcap",
+      "Jeweled Amulet of Cainwyn",
+      "Gravesilk Mantle",
+      "Shroud of Vitality",
+      "Gloomhide Chestguard",
+      "Shackles of Lost Sisters",
+      "Hands of the Ancestors",
+      "Belt of Restorative Gales",
       "Padre's Trousers",
-      "Greaves of The Five Thunders",
+      "Boots of Gentle Rain",
+      "Votive Ring",
       "Band of Mending",
-      "Rosewine Circle",
+      "Shard of the Scale",
       "Burst of Knowledge",
-      "Mindtap Talisman",
-      "Glowing Brightwood Staff",
+      "Gallowsbough",
       null,
       null
      ],
-     "ilvl": 60.2,
+     "ilvl": 64.4,
      "rows": [
       {
        "slot": "Head",
-       "id": 252561,
-       "name": "Living Crown",
-       "ilvl": 61,
-       "source": "crafted",
+       "id": 278914,
+       "name": "Crystalheart Skullcap",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Lesser Arcane Amalgamation"
       },
       {
        "slot": "Neck",
-       "id": 20685,
-       "name": "Wavefront Necklace",
-       "ilvl": 65,
-       "source": "Lord Skwol, Silithus",
+       "id": 1443,
+       "name": "Jeweled Amulet of Cainwyn",
+       "ilvl": 60,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant Necklace - Healing Power"
       },
       {
        "slot": "Shoulder",
-       "id": 273938,
-       "name": "Spiritcaller Epaulets",
-       "ilvl": 60,
-       "source": "crafted",
+       "id": 278942,
+       "name": "Gravesilk Mantle",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
-       "set": "The Spiritcaller",
+       "set": null,
        "enchant": null
       },
       {
        "slot": "Back",
-       "id": 18510,
-       "name": "Hide of the Wild",
-       "ilvl": 62,
-       "source": "crafted",
+       "id": 278317,
+       "name": "Shroud of Vitality",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": null
       },
       {
        "slot": "Chest",
-       "id": 227016,
-       "name": "Tunic of The Five Thunders",
-       "ilvl": 60,
-       "source": "sold by Mokvar",
+       "id": 278422,
+       "name": "Gloomhide Chestguard",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
-       "set": "The Five Thunders",
+       "set": null,
        "enchant": "Enchant Chest - Major Intellect"
       },
       {
        "slot": "Wrist",
-       "id": 13969,
-       "name": "Loomguard Armbraces",
-       "ilvl": 61,
-       "source": "Kirtonos the Herald, Scholomance",
+       "id": 278505,
+       "name": "Shackles of Lost Sisters",
+       "ilvl": 75,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Enchant Bracer - Healing Power"
       },
       {
        "slot": "Hands",
-       "id": 12554,
-       "name": "Hands of the Exalted Herald",
-       "ilvl": 59,
-       "source": "Princess Moira Bronzebeard , Blackrock Depths",
+       "id": 278947,
+       "name": "Hands of the Ancestors",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": "Mystic Rugged Armor Kit"
       },
       {
        "slot": "Waist",
-       "id": 18327,
-       "name": "Whipvine Cord",
-       "ilvl": 59,
-       "source": "Alzzin the Wildshaper, Dire Maul",
+       "id": 278272,
+       "name": "Belt of Restorative Gales",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
        "set": null,
        "enchant": null
@@ -6783,16 +6762,26 @@
       },
       {
        "slot": "Feet",
-       "id": 227015,
-       "name": "Greaves of The Five Thunders",
-       "ilvl": 60,
-       "source": "sold by Mokvar",
+       "id": 279492,
+       "name": "Boots of Gentle Rain",
+       "ilvl": 65,
+       "source": "",
        "effects": false,
-       "set": "The Five Thunders",
+       "set": null,
        "enchant": "Enchant Boots - Spirit"
       },
       {
        "slot": "Finger 1",
+       "id": 278519,
+       "name": "Votive Ring",
+       "ilvl": 65,
+       "source": "",
+       "effects": false,
+       "set": null,
+       "enchant": null
+      },
+      {
+       "slot": "Finger 2",
        "id": 22334,
        "name": "Band of Mending",
        "ilvl": 62,
@@ -6802,17 +6791,17 @@
        "enchant": null
       },
       {
-       "slot": "Finger 2",
-       "id": 13178,
-       "name": "Rosewine Circle",
-       "ilvl": 60,
-       "source": "Urok Doomhowl, Blackrock Spire",
-       "effects": false,
-       "set": null,
+       "slot": "Trinket 1",
+       "id": 17064,
+       "name": "Shard of the Scale",
+       "ilvl": 65,
+       "source": "Onyxia, Onyxia's Lair",
+       "effects": true,
+       "set": "Scale of the Gods",
        "enchant": null
       },
       {
-       "slot": "Trinket 1",
+       "slot": "Trinket 2",
        "id": 11832,
        "name": "Burst of Knowledge",
        "ilvl": 58,
@@ -6822,20 +6811,10 @@
        "enchant": null
       },
       {
-       "slot": "Trinket 2",
-       "id": 18371,
-       "name": "Mindtap Talisman",
-       "ilvl": 61,
-       "source": "Magister Kalendris, Dire Maul",
-       "effects": true,
-       "set": null,
-       "enchant": null
-      },
-      {
        "slot": "Main hand",
-       "id": 812,
-       "name": "Glowing Brightwood Staff",
-       "ilvl": 54,
+       "id": 278664,
+       "name": "Gallowsbough",
+       "ilvl": 65,
        "source": "",
        "effects": false,
        "set": null,
@@ -6843,103 +6822,90 @@
       }
      ],
      "stats": {
-      "intellect": 188,
-      "spirit": 93,
-      "healing": 692,
-      "mp5": 46,
+      "intellect": 219,
+      "spirit": 164,
+      "healing": 790,
+      "mp5": 35,
       "crit_gear": 0.01,
       "ignored": {
-       "stamina": 83,
-       "spell_damage": 236,
+       "stamina": 97,
+       "spell_damage": 267,
        "haste_rating": 0
       }
      },
      "notes": [
-      "two-hander (0.0936) over main hand + off-hand (0.0829)",
+      "two-hander (0.1046) over main hand + off-hand (0.0891)",
       "no wand or relic with static healing stats in the pool: ranged slot left empty (relic effects are not modelled)"
      ],
      "refresh_race": {
-      "first": 0.7599531250000001,
-      "refreshed": 0.7578203125,
-      "ratio": 0.9971934946645556,
-      "ratio_se": 0.0023994649565532455
+      "first": 0.82498486328125,
+      "refreshed": 0.82445166015625,
+      "ratio": 0.9993536813234618,
+      "ratio_se": 0.002329865721429933
      },
      "ladder": {
       "lower": "prebis",
-      "ratio": 0.9998245934165346
+      "ratio": 0.9186100123759375
      },
-     "pool_items": 3217,
+     "pool_items": 3329,
      "list": "True BiS",
-     "rules": "lists-2026-11-25",
-     "maker_fp": "38388f416ce9",
+     "rules": "lists-2026-12-11",
+     "maker_fp": "a8d48fff2282",
      "kinds": {
       "0": [
-       "craft"
+       "new_raid"
       ],
       "1": [
-       "world_drop"
+       "auction"
       ],
       "2": [
        "new_raid"
       ],
       "3": [
-       "craft"
+       "new_raid"
       ],
       "4": [
-       "tier05",
-       "tier05"
+       "new_raid"
       ],
       "5": [
-       "dungeon_drop_easy"
+       "new_raid"
       ],
       "6": [
-       "dungeon_drop_easy"
+       "new_raid"
       ],
       "7": [
-       "dungeon_drop_easy"
+       "new_raid"
       ],
       "8": [
        "dungeon_drop_easy"
       ],
       "9": [
-       "tier05",
-       "tier05"
+       "new_raid"
       ],
       "10": [
+       "new_raid"
+      ],
+      "11": [
        "dungeon_drop",
        "tier05"
       ],
-      "11": [
-       "dungeon_drop_easy"
-      ],
       "12": [
-       "dungeon_drop_easy"
+       "onyxia"
       ],
       "13": [
        "dungeon_drop_easy"
       ],
       "14": [
-       "dungeon_drop",
-       "dungeon_drop",
-       "dungeon_drop",
-       "dungeon_drop",
-       "dungeon_drop",
-       "dungeon_drop",
-       "dungeon_drop",
-       "dungeon_drop"
+       "new_raid"
       ]
-     },
-     "guard_version": "guard-2026-11-24b",
-     "guard_check": "checked 2026-11-28 (deep-runs/tank_heal_guard_1128.py): floor: ladder ratio 0.9998, vs the lab's assumed gear x1.089; maker_fp 7dc013a9fc26",
-     "guard_base": "none: first set of its kind; floor = its ladder set / the lab's assumed gear",
-     "ladder_ratio": 0.9998245934165346,
-     "vs_default": 1.089402019656195
+     }
     }
    },
+   "side_sets": {},
    "check": {
     "default": {
-     "capacity": 0.6975874023437502,
-     "capacity_se": 0.0013305043897380339,
+     "capacity": 0.6968447265625001,
+     "capacity_se": 0.0013230897041323429,
      "vs_default": 1.0,
      "vs_default_se": 0.0,
      "standard_seeds": 0.6874755859375,
@@ -6952,10 +6918,10 @@
      }
     },
     "dungeon": {
-     "capacity": 0.70410009765625,
-     "capacity_se": 0.0011806694269347652,
-     "vs_default": 1.0093360277015018,
-     "vs_default_se": 0.002158411773156149,
+     "capacity": 0.70394775390625,
+     "capacity_se": 0.001182443048911598,
+     "vs_default": 1.0101931277844187,
+     "vs_default_se": 0.00214681265499731,
      "standard_seeds": 0.7017578125,
      "stats": {
       "intellect": 222.0,
@@ -6966,38 +6932,38 @@
      }
     },
     "prebis": {
-     "capacity": 0.75981982421875,
-     "capacity_se": 0.0016452964694825686,
-     "vs_default": 1.0892109313699068,
-     "vs_default_se": 0.002714674910334977,
-     "standard_seeds": 0.7576171875000002,
+     "capacity": 0.7578393554687501,
+     "capacity_se": 0.0016244635852675322,
+     "vs_default": 1.0875297273284015,
+     "vs_default_se": 0.0026394815596035293,
+     "standard_seeds": 0.7547607421875001,
      "stats": {
-      "intellect": 192.0,
-      "spirit": 89.0,
-      "healing": 688.0,
-      "mp5": 46.0,
+      "intellect": 204.0,
+      "spirit": 99.0,
+      "healing": 682.0,
+      "mp5": 38.0,
       "crit_gear": 0.01
      }
     },
     "bis": {
-     "capacity": 0.7599531250000001,
-     "capacity_se": 0.0014641565833041891,
-     "vs_default": 1.089402019656195,
-     "vs_default_se": 0.00256590284650958,
-     "standard_seeds": 0.7550781250000002,
+     "capacity": 0.82498486328125,
+     "capacity_se": 0.0016170677921359393,
+     "vs_default": 1.1838862114245432,
+     "vs_default_se": 0.002614968523651375,
+     "standard_seeds": 0.8061767578125001,
      "stats": {
-      "intellect": 188.0,
-      "spirit": 93.0,
-      "healing": 692.0,
-      "mp5": 46.0,
+      "intellect": 219.0,
+      "spirit": 164.0,
+      "healing": 790.0,
+      "mp5": 35.0,
       "crit_gear": 0.01
      }
     }
    },
-   "seconds": 1158
+   "seconds": 646
   }
  },
- "date": "2026-11-27",
+ "date": "2026-12-13",
  "tool": "_reference/data/heallab/heal_gear.py",
  "deltas": {
   "healing": 50.0,

@@ -7,9 +7,9 @@
  ],
  "best": "feral-combat-open-raid",
  "best_entry": "feral-cat-dps",
- "best_dps": 1002.51,
+ "best_dps": 1030.93,
  "any_split": false,
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "commit": "9774cb9639",
  "gear": {
   "dungeon": {
@@ -3187,7 +3187,7 @@
    },
    "racials_off": true,
    "enchant_consistency": null,
-   "maker_fp": "32a73c8b3223",
+   "maker_fp": "a8d48fff2282",
    "commit": "9774cb9639",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
@@ -5904,7 +5904,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "32a73c8b3223",
+   "maker_fp": "a8d48fff2282",
    "keep_on_tie": {
     "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
     "pushed": "druid-feral-combat-prebis-alliance.gear.json",
@@ -5918,13 +5918,13 @@
   "bis": {
    "entry": "feral-cat-dps",
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-bis.gear.json",
-   "date": "2026-11-25",
+   "date": "2026-12-13",
    "setting": "raid",
-   "chosen": "the outside lists' swap (2026-11-27, (o)): Theramore Gloves (wowhead) in slot 6, ahead of the shown set on both seeds (1005.62 / 1005.71 against 1002.3 / 1002.48, 12000 fights)",
+   "chosen": "the prebis set (as made)",
    "ilvl": 61.9,
    "trinkets": [
     "Blackhand's Breadth",
-    "Heart of Wyrmthalak"
+    "Behemoth Bones"
    ],
    "names": [
     "Feralheart Cap",
@@ -5947,72 +5947,56 @@
    ],
    "race_seed1": {
     "all-slots": 1.0,
-    "keep-sets-and-effects": 0.9964735488124813,
-    "previous": 1.0409671314891114,
-    "previous+trinkets": 1.0407856801947362,
-    "before the lane, repaired": 1.025441145592025,
-    "before the lane, repaired+trinkets": 1.024534075168532,
-    "the dungeon set (as made)": 0.9459611788488551,
-    "the dungeon set": 0.9591325987279642,
-    "the prebis set (as made)": 1.0409671314891114,
-    "known: wowtbc feral-dps-druid default": 1.022855035711989,
-    "known: wowtbc feral-dps-druid default+trinkets": 1.022084603177543,
-    "known: wowtbc feral-dps-druid default (as listed)": 1.0182620865593512,
-    "known: wowtbc feral-dps-druid realistic": 0.9867741737733073,
-    "known: wowtbc feral-dps-druid realistic+trinkets": 0.9854358555037542,
-    "known: wowtbc feral-dps-druid realistic (as listed)": 0.9813616026249845,
-    "known: wowhead druid-feral-bis-gear Overall BiS": 0.9964735488124813,
-    "known: wowhead druid-feral-bis-gear Overall BiS (as listed)": 0.9865446638665228,
-    "known: wowhead druid-feral-bis-gear-dps Recommended BiS": 1.029013044499392,
-    "known: wowhead druid-feral-bis-gear-dps Recommended BiS+trinkets": 1.028310678379515,
-    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS": 1.0409671314891114,
-    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS+trinkets": 1.0407856801947362,
-    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS (as listed)": 1.0388207565758416,
-    "known: wowhead druid-feral-bis-gear-dps True BiS": 1.0370360016829374,
-    "known: wowhead druid-feral-bis-gear-dps True BiS+trinkets": 1.0353223157617835,
-    "known: wowhead druid-feral-bis-gear-dps True BiS (as listed)": 1.0348735833024825,
-    "known: wowhead druid-feral-bis-gear-dps Hybrid BiS": 0.9838065462968992,
-    "known: wowhead druid-feral-bis-gear-dps Hybrid BiS+trinkets": 0.9820353245231698,
-    "known: wowhead druid-feral-bis-gear-dps Hybrid BiS (as listed)": 0.9707864405720716,
-    "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS": 0.9838065462968992,
-    "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS+trinkets": 0.9820353245231698,
-    "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS (as listed)": 0.9707864405720716,
-    "known: wowhead druid-feral-bis-gear-dps planner: True BiS": 1.0370360016829374,
-    "known: wowhead druid-feral-bis-gear-dps planner: True BiS+trinkets": 1.0353223157617835,
-    "known: wowhead druid-feral-bis-gear-dps planner: True BiS (as listed)": 1.0348735833024825,
-    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS": 1.0409671314891114,
-    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS+trinkets": 1.0407856801947362,
-    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS (as listed)": 1.0388207565758416,
-    "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS": 1.029013044499392,
-    "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS+trinkets": 1.028310678379515
+    "keep-sets-and-effects": 0.9973003476825183,
+    "previous": 1.0325787371042299,
+    "before the lane": 1.0325787371042299,
+    "the dungeon set (as made)": 0.9387858925067899,
+    "the dungeon set": 0.9513419391422279,
+    "the prebis set (as made)": 1.0325787371042299,
+    "known: wowtbc feral-dps-druid default": 1.011868840010982,
+    "known: wowtbc feral-dps-druid default (as listed)": 1.0099281970058311,
+    "known: wowtbc feral-dps-druid realistic": 0.9767006108031531,
+    "known: wowtbc feral-dps-druid realistic (as listed)": 0.9727933514231762,
+    "known: wowhead druid-feral-bis-gear Overall BiS": 0.9973003476825183,
+    "known: wowhead druid-feral-bis-gear Overall BiS (as listed)": 0.9889942167996827,
+    "known: wowhead druid-feral-bis-gear-dps Recommended BiS": 1.0168834624307799,
+    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS": 1.0292389377778015,
+    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS (as listed)": 1.027079451792919,
+    "known: wowhead druid-feral-bis-gear-dps True BiS": 1.025114103890731,
+    "known: wowhead druid-feral-bis-gear-dps True BiS (as listed)": 1.025114103890731,
+    "known: wowhead druid-feral-bis-gear-dps Hybrid BiS": 0.9735644258546473,
+    "known: wowhead druid-feral-bis-gear-dps Hybrid BiS (as listed)": 0.9612897413571267,
+    "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS": 0.9735644258546473,
+    "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS (as listed)": 0.9612897413571267,
+    "known: wowhead druid-feral-bis-gear-dps planner: True BiS": 1.025114103890731,
+    "known: wowhead druid-feral-bis-gear-dps planner: True BiS (as listed)": 1.025114103890731,
+    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS": 1.0292389377778015,
+    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS (as listed)": 1.027079451792919,
+    "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS": 1.0168834624307799
    },
    "confirm_seed2": {
     "previous": 1.0,
-    "all-slots": 0.959523178294524,
-    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS": 1.0,
+    "all-slots": 0.9684287728508977,
+    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS": 0.9966085251947214,
     "the prebis set (as made)": 1.0,
-    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS+trinkets": 0.999914739049425,
-    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS (as listed)": 0.9978253214240326,
-    "known: wowhead druid-feral-bis-gear-dps True BiS": 0.9948519133855814,
-    "known: wowhead druid-feral-bis-gear-dps planner: True BiS": 0.9948519133855814,
-    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS": 1.0,
-    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS+trinkets": 0.999914739049425,
-    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS (as listed)": 0.9978253214240326
+    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS": 0.9966085251947214
    },
    "weights": {
-    "PseudoStatMainHandDps": 2.3685,
-    "StatAgility": 0.7317,
-    "StatArmorPenetration": 0.0843,
-    "StatAttackPower": 0.271,
-    "StatCritRating": 0.5513,
-    "StatExpertiseRating": 0.5392,
-    "StatFeralAttackPower": 0.271,
-    "StatHasteRating": 0.2602,
-    "StatHitRating": 0.5407,
-    "StatIntellect": 0.0002,
-    "StatSpellPiercing": 0.0083,
+    "PseudoStatMainHandDps": 2.4261,
+    "StatAgility": 0.7547,
+    "StatArmorPenetration": 0.0912,
+    "StatAttackPower": 0.2747,
+    "StatCritRating": 0.5989,
+    "StatExpertiseRating": 0.547,
+    "StatFeralAttackPower": 0.2747,
+    "StatFireDamage": 0.0555,
+    "StatHasteRating": 0.2847,
+    "StatHitRating": 0.3017,
+    "StatIntellect": 0.0004,
+    "StatSpellDamage": 0.0555,
+    "StatSpellPiercing": 0.0069,
     "StatSpirit": 0.0,
-    "StatStrength": 0.6505
+    "StatStrength": 0.6594
    },
    "evaluated_on": [
     "feral-cat-dps: feral-combat-open-raid"
@@ -6022,22 +6006,22 @@
      "slot": 14,
      "pass": 1,
      "from": "Greenhammer",
-     "to": "Ironfoe",
+     "to": "Greenhammer",
      "race_seed1": {
-      "Ironfoe": 1.0013,
-      "Felstriker": 1.0004,
       "current": 1.0,
-      "Persuader": 0.9981,
-      "Stormstrike Hammer": 0.9865,
-      "Glacial Blade": 0.9864,
-      "Electrified Dagger": 0.9862,
-      "Tooth of the Matriarch": 0.9852,
-      "Heartseeker": 0.9851,
-      "Lefty's Brass Knuckle": 0.9847,
-      "Bagh Nakh": 0.984,
-      "Scout's Blade": 0.984,
-      "Alcor's Sunrazor": 0.9837,
-      "King Mosh's Tooth": 0.9833
+      "Persuader": 0.9983,
+      "Deepscar Knucklebreaker": 0.9968,
+      "Stormwraith's Talon": 0.9965,
+      "Eskhandar's Right Claw": 0.9923,
+      "Beastbreaker": 0.9922,
+      "Stormstrike Hammer": 0.9863,
+      "Lefty's Brass Knuckle": 0.9853,
+      "Felstriker": 0.9802,
+      "Alcor's Sunrazor": 0.971,
+      "Deceit": 0.9678,
+      "Electrified Dagger": 0.9668,
+      "Tooth of the Matriarch": 0.9663,
+      "Heartseeker": 0.9662
      }
     }
    ],
@@ -6057,33 +6041,9 @@
      },
      {
       "set": "Grovekeeper Eclipse",
-      "step": 2,
-      "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
-     },
-     {
-      "set": "Grovekeeper Eclipse",
-      "step": 4,
-      "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
-     },
-     {
-      "set": "Grovekeeper Eclipse",
       "step": 5,
       "raced": false,
       "why": "the pool reaches 4 pieces"
-     },
-     {
-      "set": "Grovekeeper Ferocity",
-      "step": 2,
-      "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
-     },
-     {
-      "set": "Grovekeeper Ferocity",
-      "step": 4,
-      "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
      },
      {
       "set": "Grovekeeper Ferocity",
@@ -6093,72 +6053,60 @@
      },
      {
       "set": "Grovekeeper Raiment",
-      "step": 2,
+      "step": 5,
       "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
+      "why": "the pool reaches 4 pieces"
      },
      {
-      "set": "Grovekeeper Raiment",
+      "set": "Grovekeeper Rage",
+      "step": 5,
+      "raced": false,
+      "why": "the pool reaches 4 pieces"
+     },
+     {
+      "set": "Defias Enforcer's Garb",
       "step": 3,
       "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
+      "why": "the pool reaches 2 pieces"
      },
      {
-      "set": "Grovekeeper Raiment",
+      "set": "Defias Enforcer's Garb",
       "step": 4,
       "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
+      "why": "the pool reaches 2 pieces"
      },
      {
-      "set": "Grovekeeper Raiment",
+      "set": "Defias Enforcer's Garb",
       "step": 5,
       "raced": false,
-      "why": "the pool reaches 4 pieces"
-     },
-     {
-      "set": "Grovekeeper Rage",
-      "step": 2,
-      "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
-     },
-     {
-      "set": "Grovekeeper Rage",
-      "step": 4,
-      "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
-     },
-     {
-      "set": "Grovekeeper Rage",
-      "step": 5,
-      "raced": false,
-      "why": "the pool reaches 4 pieces"
+      "why": "the pool reaches 2 pieces"
      },
      {
       "set": "Embrace of the Viper",
       "step": 2,
       "held": 0,
       "pieces": [
-       "Footpads of the Fang",
-       "Gloves of the Fang"
-      ],
-      "weights_loss": 35.86,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9627
-     },
-     {
-      "set": "Embrace of the Viper",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Footpads of the Fang",
        "Gloves of the Fang",
        "Leggings of the Fang"
       ],
-      "weights_loss": 57.4,
+      "weights_loss": 42.42,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9431
+      "race_seed1": 0.9571
+     },
+     {
+      "set": "Embrace of the Viper",
+      "step": 3,
+      "held": 0,
+      "pieces": [
+       "Gloves of the Fang",
+       "Leggings of the Fang",
+       "Footpads of the Fang"
+      ],
+      "weights_loss": 64.39,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9382
      },
      {
       "set": "Stormcloth Regalia",
@@ -6169,10 +6117,10 @@
        "Stormcloth Gloves",
        "Stormcloth Shoulders"
       ],
-      "weights_loss": 74.71,
+      "weights_loss": 81.83,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9219
+      "race_seed1": 0.9188
      },
      {
       "set": "Defias Leather",
@@ -6182,10 +6130,10 @@
        "Blackened Defias Boots",
        "Blackened Defias Belt"
       ],
-      "weights_loss": 37.73,
+      "weights_loss": 44.37,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9607
+      "race_seed1": 0.9557
      },
      {
       "set": "Defias Leather",
@@ -6194,12 +6142,12 @@
       "pieces": [
        "Blackened Defias Boots",
        "Blackened Defias Belt",
-       "Blackened Defias Gloves"
+       "Blackened Defias Leggings"
       ],
-      "weights_loss": 60.73,
+      "weights_loss": 67.93,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9369
+      "race_seed1": 0.9326
      },
      {
       "set": "Defias Leather",
@@ -6208,13 +6156,13 @@
       "pieces": [
        "Blackened Defias Boots",
        "Blackened Defias Belt",
-       "Blackened Defias Gloves",
-       "Blackened Defias Leggings"
+       "Blackened Defias Leggings",
+       "Blackened Defias Gloves"
       ],
-      "weights_loss": 83.82,
+      "weights_loss": 91.6,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9195
+      "race_seed1": 0.9145
      },
      {
       "set": "Defias Leather",
@@ -6223,14 +6171,14 @@
       "pieces": [
        "Blackened Defias Boots",
        "Blackened Defias Belt",
-       "Blackened Defias Gloves",
        "Blackened Defias Leggings",
+       "Blackened Defias Gloves",
        "Blackened Defias Armor"
       ],
-      "weights_loss": 121.38,
+      "weights_loss": 130.43,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8811
+      "race_seed1": 0.8778
      },
      {
       "set": "The Postmaster",
@@ -6241,10 +6189,10 @@
        "The Postmaster's Treads",
        "The Postmaster's Band"
       ],
-      "weights_loss": 53.1,
+      "weights_loss": 61.1,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9303
+      "race_seed1": 0.928
      },
      {
       "set": "The Postmaster",
@@ -6257,113 +6205,113 @@
        "The Postmaster's Trousers",
        "The Postmaster's Tunic"
       ],
-      "weights_loss": 114.95,
+      "weights_loss": 123.25,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.859
+      "race_seed1": 0.8627
      },
      {
       "set": "Necropile Raiment",
       "step": 2,
       "held": 0,
       "pieces": [
-       "Necropile Boots",
-       "Necropile Cuffs"
+       "Necropile Cuffs",
+       "Necropile Boots"
       ],
-      "weights_loss": 41.38,
+      "weights_loss": 47.03,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9594
+      "race_seed1": 0.957
      },
      {
       "set": "Necropile Raiment",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Necropile Boots",
        "Necropile Cuffs",
+       "Necropile Boots",
        "Necropile Mantle"
       ],
-      "weights_loss": 68.85,
+      "weights_loss": 75.28,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.931
+      "race_seed1": 0.9288
      },
      {
       "set": "Necropile Raiment",
       "step": 4,
       "held": 0,
       "pieces": [
-       "Necropile Boots",
        "Necropile Cuffs",
+       "Necropile Boots",
        "Necropile Mantle",
        "Necropile Leggings"
       ],
-      "weights_loss": 100.23,
+      "weights_loss": 106.88,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8983
+      "race_seed1": 0.8975
      },
      {
       "set": "Necropile Raiment",
       "step": 5,
       "held": 0,
       "pieces": [
-       "Necropile Boots",
        "Necropile Cuffs",
+       "Necropile Boots",
        "Necropile Mantle",
        "Necropile Leggings",
        "Necropile Robe"
       ],
-      "weights_loss": 142.58,
+      "weights_loss": 149.77,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8554
+      "race_seed1": 0.859
      },
      {
       "set": "Cadaverous Garb",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Cadaverous Walkers",
        "Cadaverous Gloves",
-       "Cadaverous Belt"
+       "Cadaverous Belt",
+       "Cadaverous Leggings"
       ],
-      "weights_loss": 44.63,
+      "weights_loss": 49.65,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9564
+      "race_seed1": 0.9523
      },
      {
       "set": "Cadaverous Garb",
       "step": 4,
       "held": 0,
       "pieces": [
-       "Cadaverous Walkers",
        "Cadaverous Gloves",
        "Cadaverous Belt",
-       "Cadaverous Leggings"
+       "Cadaverous Leggings",
+       "Cadaverous Walkers"
       ],
-      "weights_loss": 61.93,
+      "weights_loss": 69.56,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9384
+      "race_seed1": 0.9332
      },
      {
       "set": "Cadaverous Garb",
       "step": 5,
       "held": 0,
       "pieces": [
-       "Cadaverous Walkers",
        "Cadaverous Gloves",
        "Cadaverous Belt",
        "Cadaverous Leggings",
+       "Cadaverous Walkers",
        "Cadaverous Armor"
       ],
-      "weights_loss": 88.02,
+      "weights_loss": 96.8,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9227
+      "race_seed1": 0.9176
      },
      {
       "set": "Volcanic Armor",
@@ -6374,52 +6322,52 @@
        "Volcanic Leggings",
        "Volcanic Breastplate"
       ],
-      "weights_loss": 101.21,
+      "weights_loss": 104.54,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9024
+      "race_seed1": 0.9039
      },
      {
       "set": "Stormshroud Armor",
       "step": 2,
       "held": 0,
       "pieces": [
-       "Stormshroud Gloves",
-       "Stormshroud Pants"
+       "Stormshroud Pants",
+       "Stormshroud Gloves"
       ],
-      "weights_loss": 29.73,
+      "weights_loss": 31.51,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9726
+      "race_seed1": 0.9729
      },
      {
       "set": "Stormshroud Armor",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Stormshroud Gloves",
        "Stormshroud Pants",
+       "Stormshroud Gloves",
        "Stormshroud Shoulders"
       ],
-      "weights_loss": 49.49,
+      "weights_loss": 51.88,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9762
+      "race_seed1": 0.9766
      },
      {
       "set": "Stormshroud Armor",
       "step": 4,
       "held": 0,
       "pieces": [
-       "Stormshroud Gloves",
        "Stormshroud Pants",
+       "Stormshroud Gloves",
        "Stormshroud Shoulders",
        "Stormshroud Armor"
       ],
-      "weights_loss": 76.41,
+      "weights_loss": 78.84,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9507
+      "race_seed1": 0.9523
      },
      {
       "set": "Devilsaur Armor",
@@ -6429,10 +6377,10 @@
        "Devilsaur Leggings",
        "Devilsaur Gauntlets"
       ],
-      "weights_loss": 22.8,
+      "weights_loss": 22.58,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9873
+      "race_seed1": 0.9872
      },
      {
       "set": "Ironfeather Armor",
@@ -6442,37 +6390,37 @@
        "Ironfeather Shoulders",
        "Ironfeather Breastplate"
       ],
-      "weights_loss": 69.82,
+      "weights_loss": 70.48,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9265
+      "race_seed1": 0.9318
      },
      {
       "set": "Magister's Regalia",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Magister's Boots",
        "Magister's Bindings",
-       "Magister's Leggings"
+       "Magister's Boots",
+       "Magister's Belt"
       ],
-      "weights_loss": 67.87,
+      "weights_loss": 74.5,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9282
+      "race_seed1": 0.9277
      },
      {
       "set": "Magister's Regalia",
       "step": 5,
       "held": 0,
       "pieces": [
-       "Magister's Boots",
        "Magister's Bindings",
-       "Magister's Leggings",
+       "Magister's Boots",
        "Magister's Belt",
-       "Magister's Gloves"
+       "Magister's Gloves",
+       "Magister's Mantle"
       ],
-      "weights_loss": 121.44,
+      "weights_loss": 130.05,
       "raced": true,
       "round": 1,
       "race_seed1": 0.8739
@@ -6482,57 +6430,57 @@
       "step": 6,
       "held": 0,
       "pieces": [
-       "Magister's Boots",
        "Magister's Bindings",
-       "Magister's Leggings",
+       "Magister's Boots",
        "Magister's Belt",
        "Magister's Gloves",
-       "Magister's Mantle"
+       "Magister's Mantle",
+       "Magister's Leggings"
       ],
-      "weights_loss": 148.9,
+      "weights_loss": 158.98,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8474
+      "race_seed1": 0.8488
      },
      {
       "set": "Vestments of the Devout",
       "step": 2,
       "held": 0,
       "pieces": [
-       "Devout Sandals",
-       "Devout Bracers"
+       "Devout Bracers",
+       "Devout Sandals"
       ],
-      "weights_loss": 41.38,
+      "weights_loss": 47.64,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9569
+      "race_seed1": 0.9524
      },
      {
       "set": "Vestments of the Devout",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Devout Sandals",
        "Devout Bracers",
+       "Devout Sandals",
        "Devout Belt"
       ],
-      "weights_loss": 68.04,
+      "weights_loss": 74.75,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9289
+      "race_seed1": 0.9275
      },
      {
       "set": "Vestments of the Devout",
       "step": 5,
       "held": 0,
       "pieces": [
-       "Devout Sandals",
        "Devout Bracers",
+       "Devout Sandals",
        "Devout Belt",
        "Devout Gloves",
        "Devout Mantle"
       ],
-      "weights_loss": 122.42,
+      "weights_loss": 130.63,
       "raced": true,
       "round": 1,
       "race_seed1": 0.8734
@@ -6542,77 +6490,77 @@
       "step": 6,
       "held": 0,
       "pieces": [
-       "Devout Sandals",
        "Devout Bracers",
+       "Devout Sandals",
        "Devout Belt",
        "Devout Gloves",
        "Devout Mantle",
        "Devout Crown"
       ],
-      "weights_loss": 152.9,
+      "weights_loss": 161.9,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.843
+      "race_seed1": 0.8443
      },
      {
       "set": "Dreadmist Raiment",
       "step": 2,
       "held": 0,
       "pieces": [
-       "Dreadmist Sandals",
-       "Dreadmist Bracers"
+       "Dreadmist Bracers",
+       "Dreadmist Wraps"
       ],
-      "weights_loss": 41.38,
+      "weights_loss": 45.92,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.957
+      "race_seed1": 0.9569
      },
      {
       "set": "Dreadmist Raiment",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Dreadmist Sandals",
        "Dreadmist Bracers",
-       "Dreadmist Wraps"
+       "Dreadmist Wraps",
+       "Dreadmist Sandals"
       ],
-      "weights_loss": 62.88,
+      "weights_loss": 71.91,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9335
+      "race_seed1": 0.9326
      },
      {
       "set": "Dreadmist Raiment",
       "step": 5,
       "held": 0,
       "pieces": [
-       "Dreadmist Sandals",
        "Dreadmist Bracers",
        "Dreadmist Wraps",
+       "Dreadmist Sandals",
        "Dreadmist Belt",
        "Dreadmist Mantle"
       ],
-      "weights_loss": 117.01,
+      "weights_loss": 126.89,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8785
+      "race_seed1": 0.8796
      },
      {
       "set": "Dreadmist Raiment",
       "step": 6,
       "held": 0,
       "pieces": [
-       "Dreadmist Sandals",
        "Dreadmist Bracers",
        "Dreadmist Wraps",
+       "Dreadmist Sandals",
        "Dreadmist Belt",
        "Dreadmist Mantle",
        "Dreadmist Mask"
       ],
-      "weights_loss": 147.49,
+      "weights_loss": 157.78,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8481
+      "race_seed1": 0.8509
      },
      {
       "set": "Wildheart Raiment",
@@ -6620,12 +6568,12 @@
       "held": 0,
       "pieces": [
        "Wildheart Bracers",
-       "Wildheart Boots"
+       "Wildheart Kilt"
       ],
-      "weights_loss": 38.13,
+      "weights_loss": 41.81,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9603
+      "race_seed1": 0.9587
      },
      {
       "set": "Wildheart Raiment",
@@ -6633,13 +6581,13 @@
       "held": 0,
       "pieces": [
        "Wildheart Bracers",
-       "Wildheart Boots",
-       "Wildheart Kilt"
+       "Wildheart Kilt",
+       "Wildheart Boots"
       ],
-      "weights_loss": 61.7,
+      "weights_loss": 68.08,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9441
+      "race_seed1": 0.9417
      },
      {
       "set": "Wildheart Raiment",
@@ -6647,14 +6595,14 @@
       "held": 0,
       "pieces": [
        "Wildheart Bracers",
-       "Wildheart Boots",
        "Wildheart Kilt",
-       "Wildheart Cowl"
+       "Wildheart Boots",
+       "Wildheart Belt"
       ],
-      "weights_loss": 88.28,
+      "weights_loss": 95.19,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.916
+      "race_seed1": 0.9157
      },
      {
       "set": "Wildheart Raiment",
@@ -6662,15 +6610,15 @@
       "held": 0,
       "pieces": [
        "Wildheart Bracers",
-       "Wildheart Boots",
        "Wildheart Kilt",
-       "Wildheart Cowl",
-       "Wildheart Belt"
+       "Wildheart Boots",
+       "Wildheart Belt",
+       "Wildheart Gloves"
       ],
-      "weights_loss": 114.94,
+      "weights_loss": 122.6,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8987
+      "race_seed1": 0.8989
      },
      {
       "set": "Wildheart Raiment",
@@ -6678,16 +6626,16 @@
       "held": 0,
       "pieces": [
        "Wildheart Bracers",
-       "Wildheart Boots",
        "Wildheart Kilt",
-       "Wildheart Cowl",
+       "Wildheart Boots",
        "Wildheart Belt",
-       "Wildheart Gloves"
+       "Wildheart Gloves",
+       "Wildheart Cowl"
       ],
-      "weights_loss": 141.85,
+      "weights_loss": 150.03,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8718
+      "race_seed1": 0.8727
      },
      {
       "set": "Shadowcraft Armor",
@@ -6697,10 +6645,10 @@
        "Shadowcraft Boots",
        "Shadowcraft Bracers"
       ],
-      "weights_loss": 13.42,
+      "weights_loss": 20.02,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9857
+      "race_seed1": 0.9807
      },
      {
       "set": "Shadowcraft Armor",
@@ -6709,12 +6657,12 @@
       "pieces": [
        "Shadowcraft Boots",
        "Shadowcraft Bracers",
-       "Shadowcraft Spaulders"
+       "Shadowcraft Belt"
       ],
-      "weights_loss": 23.72,
+      "weights_loss": 30.86,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9834
+      "race_seed1": 0.9781
      },
      {
       "set": "Shadowcraft Armor",
@@ -6723,14 +6671,41 @@
       "pieces": [
        "Shadowcraft Boots",
        "Shadowcraft Bracers",
-       "Shadowcraft Spaulders",
        "Shadowcraft Belt",
-       "Shadowcraft Gloves"
+       "Shadowcraft Gloves",
+       "Shadowcraft Spaulders"
       ],
-      "weights_loss": 45.1,
+      "weights_loss": 53.54,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9698
+      "race_seed1": 0.9648
+     },
+     {
+      "set": "Spirit of Eskhandar",
+      "step": 2,
+      "held": 0,
+      "pieces": [
+       "Eskhandar's Pelt",
+       "Eskhandar's Right Claw"
+      ],
+      "weights_loss": 17.95,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9877
+     },
+     {
+      "set": "Spirit of Eskhandar",
+      "step": 3,
+      "held": 0,
+      "pieces": [
+       "Eskhandar's Pelt",
+       "Eskhandar's Right Claw",
+       "Eskhandar's Collar"
+      ],
+      "weights_loss": 30.5,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9872
      },
      {
       "set": "The Highlander's Purpose",
@@ -6738,53 +6713,53 @@
       "held": 0,
       "pieces": [
        "Highlander's Leather Shoulders",
-       "Highlander's Leather Boots"
-      ],
-      "weights_loss": 13.38,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9861
-     },
-     {
-      "set": "The Highlander's Purpose",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Highlander's Leather Shoulders",
-       "Highlander's Leather Boots",
        "Highlander's Leather Girdle"
       ],
-      "weights_loss": 23.12,
+      "weights_loss": 16.55,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9839
+      "race_seed1": 0.9834
+     },
+     {
+      "set": "The Highlander's Purpose",
+      "step": 3,
+      "held": 0,
+      "pieces": [
+       "Highlander's Leather Shoulders",
+       "Highlander's Leather Girdle",
+       "Highlander's Leather Boots"
+      ],
+      "weights_loss": 29.6,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9788
      },
      {
       "set": "The Highlander's Will",
       "step": 2,
       "held": 0,
       "pieces": [
-       "Highlander's Lizardhide Boots",
-       "Highlander's Lizardhide Shoulders"
+       "Highlander's Lizardhide Shoulders",
+       "Highlander's Lizardhide Boots"
       ],
-      "weights_loss": 20.7,
+      "weights_loss": 27.52,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9789
+      "race_seed1": 0.9723
      },
      {
       "set": "The Highlander's Will",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Highlander's Lizardhide Boots",
        "Highlander's Lizardhide Shoulders",
+       "Highlander's Lizardhide Boots",
        "Highlander's Lizardhide Girdle"
       ],
-      "weights_loss": 39.64,
+      "weights_loss": 46.47,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9587
+      "race_seed1": 0.9539
      },
      {
       "set": "The Highlander's Intent",
@@ -6794,10 +6769,10 @@
        "Highlander's Cloth Girdle",
        "Highlander's Cloth Boots"
       ],
-      "weights_loss": 39.27,
+      "weights_loss": 44.01,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9588
+      "race_seed1": 0.9558
      },
      {
       "set": "The Highlander's Intent",
@@ -6808,161 +6783,80 @@
        "Highlander's Cloth Boots",
        "Highlander's Epaulets"
       ],
-      "weights_loss": 66.74,
+      "weights_loss": 72.09,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9302
-     },
-     {
-      "set": "The Defiler's Intent",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Defiler's Cloth Girdle",
-       "Defiler's Cloth Boots"
-      ],
-      "weights_loss": 39.27,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9588
-     },
-     {
-      "set": "The Defiler's Intent",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Defiler's Cloth Girdle",
-       "Defiler's Cloth Boots",
-       "Defiler's Epaulets"
-      ],
-      "weights_loss": 66.74,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9302
-     },
-     {
-      "set": "The Defiler's Will",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Defiler's Lizardhide Boots",
-       "Defiler's Lizardhide Shoulders"
-      ],
-      "weights_loss": 20.7,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9789
-     },
-     {
-      "set": "The Defiler's Will",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Defiler's Lizardhide Boots",
-       "Defiler's Lizardhide Shoulders",
-       "Defiler's Lizardhide Girdle"
-      ],
-      "weights_loss": 39.64,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9587
-     },
-     {
-      "set": "The Defiler's Purpose",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Defiler's Leather Shoulders",
-       "Defiler's Leather Boots"
-      ],
-      "weights_loss": 13.38,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9861
-     },
-     {
-      "set": "The Defiler's Purpose",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Defiler's Leather Shoulders",
-       "Defiler's Leather Boots",
-       "Defiler's Leather Girdle"
-      ],
-      "weights_loss": 23.12,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9839
+      "race_seed1": 0.9292
      },
      {
       "set": "Feralheart Raiment",
       "step": 2,
       "held": 1,
       "pieces": [
-       "Feralheart Walkers"
-      ],
-      "weights_loss": 4.47,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9952
-     },
-     {
-      "set": "Feralheart Raiment",
-      "step": 3,
-      "held": 1,
-      "pieces": [
-       "Feralheart Walkers",
        "Feralheart Bands"
       ],
-      "weights_loss": 13.17,
+      "weights_loss": 8.96,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9859
+      "race_seed1": 0.9911
+     },
+     {
+      "set": "Feralheart Raiment",
+      "step": 3,
+      "held": 1,
+      "pieces": [
+       "Feralheart Bands",
+       "Feralheart Walkers"
+      ],
+      "weights_loss": 19.24,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.981
      },
      {
       "set": "Feralheart Raiment",
       "step": 4,
       "held": 1,
       "pieces": [
-       "Feralheart Walkers",
        "Feralheart Bands",
-       "Feralheart Girdle"
+       "Feralheart Walkers",
+       "Feralheart Epaulets"
       ],
-      "weights_loss": 22.23,
+      "weights_loss": 29.66,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9892
+      "race_seed1": 0.9807
      },
      {
       "set": "Feralheart Raiment",
       "step": 5,
       "held": 1,
       "pieces": [
-       "Feralheart Walkers",
        "Feralheart Bands",
-       "Feralheart Girdle",
-       "Feralheart Epaulets"
+       "Feralheart Walkers",
+       "Feralheart Epaulets",
+       "Feralheart Fists"
       ],
-      "weights_loss": 32.02,
+      "weights_loss": 40.32,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9776
+      "race_seed1": 0.9703
      },
      {
       "set": "Feralheart Raiment",
       "step": 6,
       "held": 1,
       "pieces": [
-       "Feralheart Walkers",
        "Feralheart Bands",
-       "Feralheart Girdle",
+       "Feralheart Walkers",
        "Feralheart Epaulets",
-       "Feralheart Fists"
+       "Feralheart Fists",
+       "Feralheart Girdle"
       ],
-      "weights_loss": 42.34,
+      "weights_loss": 51.4,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9784
+      "race_seed1": 0.9718
      },
      {
       "set": "Rotmender's Raiment",
@@ -6972,10 +6866,10 @@
        "Rotmender's Treads",
        "Rotmender's Sash"
       ],
-      "weights_loss": 46.99,
+      "weights_loss": 53.56,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9512
+      "race_seed1": 0.9464
      },
      {
       "set": "Rotmender's Raiment",
@@ -6986,10 +6880,10 @@
        "Rotmender's Sash",
        "Rotmender's Gloves"
       ],
-      "weights_loss": 73.9,
+      "weights_loss": 81.19,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.923
+      "race_seed1": 0.9201
      },
      {
       "set": "Rotmender's Raiment",
@@ -7001,68 +6895,221 @@
        "Rotmender's Gloves",
        "Rotmender's Leggings"
       ],
-      "weights_loss": 105.29,
+      "weights_loss": 113.23,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8905
+      "race_seed1": 0.8886
      },
      {
       "set": "Violet Sorcerer's Vestments",
       "step": 2,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Sandals",
-       "Violet Sorcerer's Wraps"
+       "Violet Sorcerer's Wraps",
+       "Violet Sorcerer's Sandals"
       ],
-      "weights_loss": 41.83,
+      "weights_loss": 51.1,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.956
+      "race_seed1": 0.952
      },
      {
       "set": "Violet Sorcerer's Vestments",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Sandals",
        "Violet Sorcerer's Wraps",
+       "Violet Sorcerer's Sandals",
        "Violet Sorcerer's Mantle"
       ],
-      "weights_loss": 69.27,
+      "weights_loss": 79.83,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9274
+      "race_seed1": 0.924
      },
      {
       "set": "Violet Sorcerer's Vestments",
       "step": 4,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Sandals",
        "Violet Sorcerer's Wraps",
+       "Violet Sorcerer's Sandals",
        "Violet Sorcerer's Mantle",
        "Violet Sorcerer's Leggings"
       ],
-      "weights_loss": 100.65,
+      "weights_loss": 111.21,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8952
+      "race_seed1": 0.894
      },
      {
       "set": "Violet Sorcerer's Vestments",
       "step": 5,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Sandals",
        "Violet Sorcerer's Wraps",
+       "Violet Sorcerer's Sandals",
        "Violet Sorcerer's Mantle",
        "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Robes"
       ],
-      "weights_loss": 143.0,
+      "weights_loss": 154.43,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8516
+      "race_seed1": 0.8525
+     },
+     {
+      "set": "Grovekeeper Eclipse",
+      "step": 2,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Stompers",
+       "Grovekeeper Cowl"
+      ],
+      "weights_loss": 50.35,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9605
+     },
+     {
+      "set": "Grovekeeper Eclipse",
+      "step": 4,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Stompers",
+       "Grovekeeper Cowl",
+       "Grovekeeper Shoulderpads",
+       "Grovekeeper Trousers"
+      ],
+      "weights_loss": 109.16,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9041
+     },
+     {
+      "set": "Grovekeeper Ferocity",
+      "step": 2,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Sandals",
+       "Grovekeeper Antlers"
+      ],
+      "weights_loss": 10.74,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.993
+     },
+     {
+      "set": "Grovekeeper Ferocity",
+      "step": 4,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Sandals",
+       "Grovekeeper Antlers",
+       "Grovekeeper Kilt",
+       "Grovekeeper Mantle"
+      ],
+      "weights_loss": 31.76,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9771
+     },
+     {
+      "set": "Grovekeeper Raiment",
+      "step": 2,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Boots",
+       "Grovekeeper Pauldrons"
+      ],
+      "weights_loss": 54.24,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9466
+     },
+     {
+      "set": "Grovekeeper Raiment",
+      "step": 3,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Boots",
+       "Grovekeeper Pauldrons",
+       "Grovekeeper Cover"
+      ],
+      "weights_loss": 85.3,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9163
+     },
+     {
+      "set": "Grovekeeper Raiment",
+      "step": 4,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Boots",
+       "Grovekeeper Pauldrons",
+       "Grovekeeper Cover",
+       "Grovekeeper Legguards"
+      ],
+      "weights_loss": 116.73,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.8863
+     },
+     {
+      "set": "Grovekeeper Rage",
+      "step": 2,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Leggings",
+       "Grovekeeper Spaulders"
+      ],
+      "weights_loss": 20.94,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9792
+     },
+     {
+      "set": "Grovekeeper Rage",
+      "step": 3,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Leggings",
+       "Grovekeeper Spaulders",
+       "Grovekeeper Treads"
+      ],
+      "weights_loss": 34.47,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.968
+     },
+     {
+      "set": "Grovekeeper Rage",
+      "step": 4,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Leggings",
+       "Grovekeeper Spaulders",
+       "Grovekeeper Treads",
+       "Grovekeeper Headdress"
+      ],
+      "weights_loss": 54.27,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9543
+     },
+     {
+      "set": "Defias Enforcer's Garb",
+      "step": 2,
+      "held": 0,
+      "pieces": [
+       "Defias Enforcer's Legguards",
+       "Defias Enforcer's Shoulderpads"
+      ],
+      "weights_loss": 30.81,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9717
      }
     ],
     "no_bonus": [
@@ -7080,7 +7127,7 @@
       "chosen_seed1": "Lesser Arcane Amalgamation",
       "race_seed1": {
        "Lesser Arcane Amalgamation": 1.0,
-       "Arcanum of Rapidity": 0.9922
+       "Arcanum of Rapidity": 0.9971
       }
      },
      "1": {
@@ -7096,7 +7143,7 @@
       "chosen_seed1": null
      },
      "3": {
-      "item": "Cape of the Black Baron",
+      "item": "Phantom Commander Cloak",
       "own": "Enchant Cloak - Lesser Agility",
       "stat_pick": "Enchant Cloak - Agility",
       "chosen_seed1": "Enchant Cloak - Agility"
@@ -7110,14 +7157,18 @@
      "5": {
       "item": "Forest Stalker's Bracers",
       "own": "Enchant Bracer - Superior Strength",
-      "stat_pick": "Enchant Bracer - Agility",
-      "chosen_seed1": "Enchant Bracer - Agility"
+      "stat_pick": "Enchant Bracer - Superior Agility",
+      "chosen_seed1": "Enchant Bracer - Superior Agility"
      },
      "6": {
       "item": "Theramore Gloves",
       "own": "Enchant Bracer - Greater Agility",
       "stat_pick": "Enchant Gloves - Superior Strength",
-      "chosen_seed1": "Enchant Gloves - Superior Strength"
+      "chosen_seed1": "Enchant Gloves - Superior Strength",
+      "race_seed1": {
+       "Enchant Gloves - Superior Strength": 1.0,
+       "Enchant Gloves - Minor Haste": 0.9924
+      }
      },
      "8": {
       "item": "Warbear Woolies",
@@ -7126,11 +7177,11 @@
       "chosen_seed1": "Lesser Arcane Amalgamation",
       "race_seed1": {
        "Lesser Arcane Amalgamation": 1.0,
-       "Arcanum of Rapidity": 0.9922
+       "Arcanum of Rapidity": 0.9971
       }
      },
      "9": {
-      "item": "Grovekeeper Sandals",
+      "item": "Stillwater Striders",
       "own": "Enchant Bracer - Greater Agility",
       "stat_pick": "Enchant Bracer - Greater Agility",
       "chosen_seed1": "Enchant Bracer - Greater Agility"
@@ -7142,15 +7193,15 @@
       "chosen_seed1": "Enchant Weapon - Crusader",
       "race_seed1": {
        "Enchant Weapon - Crusader": 1.0,
-       "Enchant 2H Weapon - Lesser Impact": 0.9891,
-       "Enchant Gloves - Superior Agility": 0.9881,
-       "Enchant Weapon - Fiery Weapon": 0.9862,
-       "Enchant: Fiery Blaze": 0.9807,
-       "Enchant Weapon - Insight": 0.977,
-       "Enchant Weapon - Icy Chill": 0.9762,
-       "Enchant Weapon - Lifestealing": 0.9762,
-       "Enchant Weapon - Unholy Weapon": 0.9762,
-       "Enchant Weapon - Revelation": 0.9759
+       "Enchant 2H Weapon - Lesser Impact": 0.9915,
+       "Enchant Gloves - Superior Agility": 0.9906,
+       "Enchant Weapon - Fiery Weapon": 0.9873,
+       "Enchant Weapon - Lifestealing": 0.9824,
+       "Enchant: Fiery Blaze": 0.9817,
+       "Enchant Weapon - Insight": 0.9799,
+       "Enchant Weapon - Unholy Weapon": 0.979,
+       "Enchant Weapon - Revelation": 0.979,
+       "Enchant Weapon - Icy Chill": 0.9786
       }
      }
     },
@@ -7164,8 +7215,20 @@
      {
       "slot": 6,
       "enchant": "Enchant Gloves - Superior Agility",
-      "gain_over_choice_seed1": 0.0005,
+      "gain_over_choice_seed1": 0.0016,
       "why": "Enchant Gloves - Superior Agility (+15): Classic's Temple of Ahn'Qiraj formula (the database: phase 1, no source; upstream's phase-1 rogue presets use it)"
+     },
+     {
+      "slot": 6,
+      "enchant": "Enchant Gloves - Fire Power",
+      "gain_over_choice_seed1": -0.009,
+      "why": "Enchant Gloves - Fire Power: Classic's Temple of Ahn'Qiraj formula"
+     },
+     {
+      "slot": 6,
+      "enchant": "Enchant Gloves - Healing Power",
+      "gain_over_choice_seed1": -0.0094,
+      "why": "Enchant Gloves - Healing Power: Classic's Temple of Ahn'Qiraj formula"
      }
     ],
     "map": {
@@ -7179,10 +7242,131 @@
      "8": 1508,
      "9": 1887,
      "14": 1900
+    },
+    "confirm": {
+     "against": "druid-feral-combat-bis-alliance.gear.json",
+     "fights": 12000,
+     "bar": 0.002,
+     "slots": {},
+     "hold": {
+      "raced": {
+       "0": [
+        226792,
+        1508
+       ],
+       "1": [
+        19491,
+        904
+       ],
+       "2": [
+        226790,
+        0
+       ],
+       "3": [
+        13340,
+        7667
+       ],
+       "4": [
+        252484,
+        1891
+       ],
+       "5": [
+        226788,
+        7656
+       ],
+       "6": [
+        271948,
+        2563
+       ],
+       "8": [
+        15065,
+        1508
+       ],
+       "9": [
+        226794,
+        1887
+       ],
+       "14": [
+        19323,
+        1900
+       ]
+      },
+      "stat": {
+       "0": [
+        226792,
+        1508
+       ],
+       "1": [
+        19491,
+        904
+       ],
+       "2": [
+        226790,
+        0
+       ],
+       "3": [
+        13340,
+        7667
+       ],
+       "4": [
+        252484,
+        1891
+       ],
+       "5": [
+        226788,
+        7656
+       ],
+       "6": [
+        271948,
+        2563
+       ],
+       "8": [
+        15065,
+        1508
+       ],
+       "9": [
+        226794,
+        1887
+       ],
+       "14": [
+        19323,
+        1900
+       ]
+      }
+     },
+     "raced_after": [
+      "all-slots",
+      "keep-sets-and-effects",
+      "previous",
+      "before the lane",
+      "the dungeon set (as made)",
+      "the dungeon set",
+      "the prebis set (as made)",
+      "known: wowtbc feral-dps-druid default",
+      "known: wowtbc feral-dps-druid default (as listed)",
+      "known: wowtbc feral-dps-druid realistic",
+      "known: wowtbc feral-dps-druid realistic (as listed)",
+      "known: wowhead druid-feral-bis-gear Overall BiS",
+      "known: wowhead druid-feral-bis-gear Overall BiS (as listed)",
+      "known: wowhead druid-feral-bis-gear-dps Recommended BiS",
+      "known: wowhead druid-feral-bis-gear-dps T0.5 BiS",
+      "known: wowhead druid-feral-bis-gear-dps T0.5 BiS (as listed)",
+      "known: wowhead druid-feral-bis-gear-dps True BiS",
+      "known: wowhead druid-feral-bis-gear-dps True BiS (as listed)",
+      "known: wowhead druid-feral-bis-gear-dps Hybrid BiS",
+      "known: wowhead druid-feral-bis-gear-dps Hybrid BiS (as listed)",
+      "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS",
+      "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS (as listed)",
+      "known: wowhead druid-feral-bis-gear-dps planner: True BiS",
+      "known: wowhead druid-feral-bis-gear-dps planner: True BiS (as listed)",
+      "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS",
+      "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS (as listed)",
+      "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS"
+     ]
     }
    },
    "list": "True BiS",
-   "rules": "lists-2026-11-25",
+   "rules": "lists-2026-12-11",
    "kinds": {
     "0": [
      "tier05",
@@ -7241,8 +7425,7 @@
      "battleground"
     ],
     "16": [
-     "craft",
-     "dungeon_drop"
+     "craft"
     ]
    },
    "marks": {
@@ -7254,6 +7437,9 @@
     },
     "14": {
      "pvp": true
+    },
+    "16": {
+     "profession": "Enchanting"
     }
    },
    "faction_alternatives": [
@@ -7263,11 +7449,11 @@
      "name": "Theramore Gloves",
      "faction": "Alliance",
      "for": "Horde",
-     "how": "the other side's item with the same stats",
-     "alternative": 272099,
-     "alternative_name": "Raider Gloves",
-     "value": 26.91,
-     "alternative_value": 26.91
+     "how": "the best other item by the weights",
+     "alternative": 19049,
+     "alternative_name": "Timbermaw Brawlers",
+     "value": 27.63,
+     "alternative_value": 24.41
     }
    ],
    "pvp_alternatives": [
@@ -7277,26 +7463,26 @@
      "name": "Theramore Gloves",
      "alternative": 19049,
      "alternative_name": "Timbermaw Brawlers",
-     "value": 26.91,
-     "alternative_value": 23.9
+     "value": 27.63,
+     "alternative_value": 24.41
     },
     {
      "slot": 11,
      "item": 19325,
      "name": "Don Julio's Band",
-     "alternative": 20721,
-     "alternative_name": "Band of the Cultist",
-     "value": 16.92,
-     "alternative_value": 13.33
+     "alternative": 278433,
+     "alternative_name": "Loop of Lingering Echoes",
+     "value": 15.25,
+     "alternative_value": 18.28
     },
     {
      "slot": 14,
      "item": 19323,
      "name": "The Unstoppable Force",
-     "alternative": 250619,
-     "alternative_name": "Legionite Glaive",
-     "value": 161.03,
-     "alternative_value": 159.43
+     "alternative": 278614,
+     "alternative_name": "Strataspike",
+     "value": 165.78,
+     "alternative_value": 175.78
     }
    ],
    "currency_cost": {
@@ -7304,13 +7490,13 @@
      "Tarnished Undermine Reals": 175
     }
    },
-   "chosen_source": "the outside lists' swap (2026-11-27, (o)): Theramore Gloves (wowhead) in slot 6, ahead of the shown set on both seeds (1005.62 / 1005.71 against 1002.3 / 1002.48, 12000 fights)",
+   "chosen_source": "a lower list's set",
    "ladder_case": "the lower list's set as made",
    "ladder": "the prebis set (as made): no item of the larger pool beat it on seed 2 (previous 1.0000 against 1.0000)",
    "picker_best": {
     "name": "all-slots",
     "seed1": 1.0,
-    "seed2": 0.9595
+    "seed2": 0.9684
    },
    "known_positives": [
     {
@@ -7326,13 +7512,10 @@
      ],
      "scores": {
       "known: wowtbc feral-dps-druid default": {
-       "seed1": 1.0229
-      },
-      "known: wowtbc feral-dps-druid default+trinkets": {
-       "seed1": 1.0221
+       "seed1": 1.0119
       },
       "known: wowtbc feral-dps-druid default (as listed)": {
-       "seed1": 1.0183
+       "seed1": 1.0099
       }
      },
      "raced_as": "known: wowtbc feral-dps-druid default",
@@ -7396,7 +7579,7 @@
        "id": 272427
       }
      ],
-     "seed1": 1.0229
+     "seed1": 1.0119
     },
     {
      "name": "wowtbc feral-dps-druid realistic",
@@ -7405,19 +7588,16 @@
       {
        "slot": 11,
        "from": "Magma Forged Band",
-       "to": "Don Julio's Band",
+       "to": "Loop of Lingering Echoes",
        "how": "the best in the pool by the weights"
       }
      ],
      "scores": {
       "known: wowtbc feral-dps-druid realistic": {
-       "seed1": 0.9868
-      },
-      "known: wowtbc feral-dps-druid realistic+trinkets": {
-       "seed1": 0.9854
+       "seed1": 0.9767
       },
       "known: wowtbc feral-dps-druid realistic (as listed)": {
-       "seed1": 0.9814
+       "seed1": 0.9728
       }
      },
      "raced_as": "known: wowtbc feral-dps-druid realistic",
@@ -7464,7 +7644,7 @@
        "id": 272408
       },
       {
-       "id": 19325
+       "id": 278433
       },
       {
        "id": 13965
@@ -7481,7 +7661,7 @@
        "id": 272427
       }
      ],
-     "seed1": 0.9868
+     "seed1": 0.9767
     },
     {
      "name": "wowhead druid-feral-bis-gear Overall BiS",
@@ -7508,7 +7688,7 @@
       {
        "slot": 3,
        "from": "item 268253 (not in the database)",
-       "to": "Cape of the Black Baron",
+       "to": "Phantom Commander Cloak",
        "how": "the best in the pool by the weights"
       },
       {
@@ -7544,19 +7724,19 @@
       {
        "slot": 9,
        "from": "item 268261 (not in the database)",
-       "to": "Grovekeeper Sandals",
+       "to": "Stillwater Striders",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 10,
        "from": "item 268249 (not in the database)",
-       "to": "Don Julio's Band",
+       "to": "Loop of Lingering Echoes",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 11,
        "from": "item 281029 (not in the database)",
-       "to": "Legionnaire's Band",
+       "to": "Ring of Last Light",
        "how": "the best in the pool by the weights"
       },
       {
@@ -7568,7 +7748,7 @@
       {
        "slot": 13,
        "from": "item 270175 (not in the database)",
-       "to": "Heart of Wyrmthalak",
+       "to": "Behemoth Bones",
        "how": "the picker's trinket"
       },
       {
@@ -7586,10 +7766,10 @@
      ],
      "scores": {
       "known: wowhead druid-feral-bis-gear Overall BiS": {
-       "seed1": 0.9965
+       "seed1": 0.9973
       },
       "known: wowhead druid-feral-bis-gear Overall BiS (as listed)": {
-       "seed1": 0.9865
+       "seed1": 0.989
       }
      },
      "raced_as": "known: wowhead druid-feral-bis-gear Overall BiS",
@@ -7606,7 +7786,7 @@
        "id": 271955
       },
       {
-       "id": 13340,
+       "id": 278259,
        "enchant": 7667
       },
       {
@@ -7629,20 +7809,20 @@
        "enchant": 1508
       },
       {
-       "id": 273891,
+       "id": 278930,
        "enchant": 1887
       },
       {
-       "id": 19325
+       "id": 278433
       },
       {
-       "id": 19510
+       "id": 278311
       },
       {
        "id": 13965
       },
       {
-       "id": 22321
+       "id": 280065
       },
       {
        "id": 279261,
@@ -7653,7 +7833,7 @@
        "id": 23197
       }
      ],
-     "seed1": 0.9965
+     "seed1": 0.9973
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps Recommended BiS",
@@ -7661,10 +7841,7 @@
      "swapped": [],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps Recommended BiS": {
-       "seed1": 1.029
-      },
-      "known: wowhead druid-feral-bis-gear-dps Recommended BiS+trinkets": {
-       "seed1": 1.0283
+       "seed1": 1.0169
       }
      },
      "raced_as": "known: wowhead druid-feral-bis-gear-dps Recommended BiS",
@@ -7728,7 +7905,7 @@
        "id": 220606
       }
      ],
-     "seed1": 1.029
+     "seed1": 1.0169
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps T0.5 BiS",
@@ -7736,16 +7913,11 @@
      "swapped": [],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps T0.5 BiS": {
-       "seed1": 1.041,
-       "seed2": 1.0
-      },
-      "known: wowhead druid-feral-bis-gear-dps T0.5 BiS+trinkets": {
-       "seed1": 1.0408,
-       "seed2": 0.9999
+       "seed1": 1.0292,
+       "seed2": 0.9966
       },
       "known: wowhead druid-feral-bis-gear-dps T0.5 BiS (as listed)": {
-       "seed1": 1.0388,
-       "seed2": 0.9978
+       "seed1": 1.0271
       }
      },
      "raced_as": "known: wowhead druid-feral-bis-gear-dps T0.5 BiS",
@@ -7809,8 +7981,8 @@
        "id": 220606
       }
      ],
-     "seed1": 1.041,
-     "seed2": 1.0
+     "seed1": 1.0292,
+     "seed2": 0.9966
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps True BiS",
@@ -7818,14 +7990,10 @@
      "swapped": [],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps True BiS": {
-       "seed1": 1.037,
-       "seed2": 0.9949
-      },
-      "known: wowhead druid-feral-bis-gear-dps True BiS+trinkets": {
-       "seed1": 1.0353
+       "seed1": 1.0251
       },
       "known: wowhead druid-feral-bis-gear-dps True BiS (as listed)": {
-       "seed1": 1.0349
+       "seed1": 1.0251
       }
      },
      "raced_as": "known: wowhead druid-feral-bis-gear-dps True BiS",
@@ -7889,8 +8057,7 @@
        "id": 220606
       }
      ],
-     "seed1": 1.037,
-     "seed2": 0.9949
+     "seed1": 1.0251
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps Hybrid BiS",
@@ -7898,13 +8065,10 @@
      "swapped": [],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps Hybrid BiS": {
-       "seed1": 0.9838
-      },
-      "known: wowhead druid-feral-bis-gear-dps Hybrid BiS+trinkets": {
-       "seed1": 0.982
+       "seed1": 0.9736
       },
       "known: wowhead druid-feral-bis-gear-dps Hybrid BiS (as listed)": {
-       "seed1": 0.9708
+       "seed1": 0.9613
       }
      },
      "raced_as": "known: wowhead druid-feral-bis-gear-dps Hybrid BiS",
@@ -7968,7 +8132,7 @@
        "id": 220606
       }
      ],
-     "seed1": 0.9838
+     "seed1": 0.9736
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps planner: Hybrid BiS",
@@ -7976,13 +8140,10 @@
      "swapped": [],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS": {
-       "seed1": 0.9838
-      },
-      "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS+trinkets": {
-       "seed1": 0.982
+       "seed1": 0.9736
       },
       "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS (as listed)": {
-       "seed1": 0.9708
+       "seed1": 0.9613
       }
      },
      "raced_as": "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS",
@@ -8046,7 +8207,7 @@
        "id": 220606
       }
      ],
-     "seed1": 0.9838
+     "seed1": 0.9736
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps planner: True BiS",
@@ -8054,14 +8215,10 @@
      "swapped": [],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps planner: True BiS": {
-       "seed1": 1.037,
-       "seed2": 0.9949
-      },
-      "known: wowhead druid-feral-bis-gear-dps planner: True BiS+trinkets": {
-       "seed1": 1.0353
+       "seed1": 1.0251
       },
       "known: wowhead druid-feral-bis-gear-dps planner: True BiS (as listed)": {
-       "seed1": 1.0349
+       "seed1": 1.0251
       }
      },
      "raced_as": "known: wowhead druid-feral-bis-gear-dps planner: True BiS",
@@ -8125,8 +8282,7 @@
        "id": 220606
       }
      ],
-     "seed1": 1.037,
-     "seed2": 0.9949
+     "seed1": 1.0251
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps planner: T0.5 BiS",
@@ -8134,16 +8290,11 @@
      "swapped": [],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS": {
-       "seed1": 1.041,
-       "seed2": 1.0
-      },
-      "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS+trinkets": {
-       "seed1": 1.0408,
-       "seed2": 0.9999
+       "seed1": 1.0292,
+       "seed2": 0.9966
       },
       "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS (as listed)": {
-       "seed1": 1.0388,
-       "seed2": 0.9978
+       "seed1": 1.0271
       }
      },
      "raced_as": "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS",
@@ -8207,8 +8358,8 @@
        "id": 220606
       }
      ],
-     "seed1": 1.041,
-     "seed2": 1.0
+     "seed1": 1.0292,
+     "seed2": 0.9966
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps planner: Recommended BiS",
@@ -8216,10 +8367,7 @@
      "swapped": [],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS": {
-       "seed1": 1.029
-      },
-      "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS+trinkets": {
-       "seed1": 1.0283
+       "seed1": 1.0169
       }
      },
      "raced_as": "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS",
@@ -8283,137 +8431,95 @@
        "id": 220606
       }
      ],
-     "seed1": 1.029
+     "seed1": 1.0169
     }
    ],
    "competitors": {
     "all-slots": {
      "seed1": 1.0,
-     "seed2": 0.9595
+     "seed2": 0.9684
     },
     "keep-sets-and-effects": {
-     "seed1": 0.9965
+     "seed1": 0.9973
     },
     "previous": {
-     "seed1": 1.041,
+     "seed1": 1.0326,
      "seed2": 1.0
     },
-    "previous+trinkets": {
-     "seed1": 1.0408
-    },
-    "before the lane, repaired": {
-     "seed1": 1.0254
-    },
-    "before the lane, repaired+trinkets": {
-     "seed1": 1.0245
+    "before the lane": {
+     "seed1": 1.0326
     },
     "the dungeon set (as made)": {
-     "seed1": 0.946
+     "seed1": 0.9388
     },
     "the dungeon set": {
-     "seed1": 0.9591
+     "seed1": 0.9513
     },
     "the prebis set (as made)": {
-     "seed1": 1.041,
+     "seed1": 1.0326,
      "seed2": 1.0
     },
     "known: wowtbc feral-dps-druid default": {
-     "seed1": 1.0229
-    },
-    "known: wowtbc feral-dps-druid default+trinkets": {
-     "seed1": 1.0221
+     "seed1": 1.0119
     },
     "known: wowtbc feral-dps-druid default (as listed)": {
-     "seed1": 1.0183
+     "seed1": 1.0099
     },
     "known: wowtbc feral-dps-druid realistic": {
-     "seed1": 0.9868
-    },
-    "known: wowtbc feral-dps-druid realistic+trinkets": {
-     "seed1": 0.9854
+     "seed1": 0.9767
     },
     "known: wowtbc feral-dps-druid realistic (as listed)": {
-     "seed1": 0.9814
+     "seed1": 0.9728
     },
     "known: wowhead druid-feral-bis-gear Overall BiS": {
-     "seed1": 0.9965
+     "seed1": 0.9973
     },
     "known: wowhead druid-feral-bis-gear Overall BiS (as listed)": {
-     "seed1": 0.9865
+     "seed1": 0.989
     },
     "known: wowhead druid-feral-bis-gear-dps Recommended BiS": {
-     "seed1": 1.029
-    },
-    "known: wowhead druid-feral-bis-gear-dps Recommended BiS+trinkets": {
-     "seed1": 1.0283
+     "seed1": 1.0169
     },
     "known: wowhead druid-feral-bis-gear-dps T0.5 BiS": {
-     "seed1": 1.041,
-     "seed2": 1.0
-    },
-    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS+trinkets": {
-     "seed1": 1.0408,
-     "seed2": 0.9999
+     "seed1": 1.0292,
+     "seed2": 0.9966
     },
     "known: wowhead druid-feral-bis-gear-dps T0.5 BiS (as listed)": {
-     "seed1": 1.0388,
-     "seed2": 0.9978
+     "seed1": 1.0271
     },
     "known: wowhead druid-feral-bis-gear-dps True BiS": {
-     "seed1": 1.037,
-     "seed2": 0.9949
-    },
-    "known: wowhead druid-feral-bis-gear-dps True BiS+trinkets": {
-     "seed1": 1.0353
+     "seed1": 1.0251
     },
     "known: wowhead druid-feral-bis-gear-dps True BiS (as listed)": {
-     "seed1": 1.0349
+     "seed1": 1.0251
     },
     "known: wowhead druid-feral-bis-gear-dps Hybrid BiS": {
-     "seed1": 0.9838
-    },
-    "known: wowhead druid-feral-bis-gear-dps Hybrid BiS+trinkets": {
-     "seed1": 0.982
+     "seed1": 0.9736
     },
     "known: wowhead druid-feral-bis-gear-dps Hybrid BiS (as listed)": {
-     "seed1": 0.9708
+     "seed1": 0.9613
     },
     "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS": {
-     "seed1": 0.9838
-    },
-    "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS+trinkets": {
-     "seed1": 0.982
+     "seed1": 0.9736
     },
     "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS (as listed)": {
-     "seed1": 0.9708
+     "seed1": 0.9613
     },
     "known: wowhead druid-feral-bis-gear-dps planner: True BiS": {
-     "seed1": 1.037,
-     "seed2": 0.9949
-    },
-    "known: wowhead druid-feral-bis-gear-dps planner: True BiS+trinkets": {
-     "seed1": 1.0353
+     "seed1": 1.0251
     },
     "known: wowhead druid-feral-bis-gear-dps planner: True BiS (as listed)": {
-     "seed1": 1.0349
+     "seed1": 1.0251
     },
     "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS": {
-     "seed1": 1.041,
-     "seed2": 1.0
-    },
-    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS+trinkets": {
-     "seed1": 1.0408,
-     "seed2": 0.9999
+     "seed1": 1.0292,
+     "seed2": 0.9966
     },
     "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS (as listed)": {
-     "seed1": 1.0388,
-     "seed2": 0.9978
+     "seed1": 1.0271
     },
     "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS": {
-     "seed1": 1.029
-    },
-    "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS+trinkets": {
-     "seed1": 1.0283
+     "seed1": 1.0169
     }
    },
    "bases": {
@@ -8422,19 +8528,20 @@
    },
    "reweigh": {
     "weights_at_pick": {
-     "PseudoStatMainHandDps": 2.456,
-     "StatAgility": 0.7422,
-     "StatArmorPenetration": 0.0849,
-     "StatAttackPower": 0.2767,
-     "StatCritRating": 0.562,
-     "StatExpertiseRating": 0.5287,
-     "StatFeralAttackPower": 0.2767,
-     "StatHasteRating": 0.2578,
-     "StatHitRating": 0.5402,
-     "StatIntellect": 0.001,
-     "StatSpellPiercing": 0.0251,
-     "StatSpirit": 0.0001,
-     "StatStrength": 0.6641
+     "PseudoStatMainHandDps": 2.4819,
+     "StatAgility": 0.772,
+     "StatArmorPenetration": 0.0923,
+     "StatAttackPower": 0.2788,
+     "StatCritRating": 0.594,
+     "StatExpertiseRating": 0.5387,
+     "StatFeralAttackPower": 0.2788,
+     "StatFireDamage": 0.0542,
+     "StatHasteRating": 0.2577,
+     "StatHitRating": 0.5542,
+     "StatIntellect": 0.0003,
+     "StatSpellDamage": 0.0542,
+     "StatSpellPiercing": 0.0068,
+     "StatStrength": 0.6691
     },
     "variants": []
    },
@@ -8481,21 +8588,35 @@
     ]
    },
    "budget": "default",
+   "confirm_margin": {
+    "over": "previous",
+    "margin": 0.0,
+    "same_items": true,
+    "close_call": false
+   },
    "guard": {
-    "new_dps": 1002.48,
-    "previous_dps": 988.97,
-    "repaired_slots": [
-     11
-    ]
+    "new_dps": 1030.61,
+    "previous_dps": 1030.61,
+    "repaired_slots": []
    },
    "effect_items": {
     "screen": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-prebis.gear.json",
     "screen_commit": "57df2a7a5",
     "units": [
      {
+      "swap": "Heart of Wyrmthalak @12",
+      "round": 1,
+      "race_seed1": 0.9944
+     },
+     {
+      "swap": "Heart of Wyrmthalak @13",
+      "round": 1,
+      "race_seed1": 0.9984
+     },
+     {
       "swap": "Hand of Justice @12",
       "round": 1,
-      "race_seed1": 0.9939
+      "race_seed1": 0.9933
      },
      {
       "swap": "Hand of Justice @13",
@@ -8505,50 +8626,123 @@
      {
       "swap": "Vigilance Charm @12",
       "round": 1,
-      "race_seed1": 0.994
+      "race_seed1": 0.9928
      },
      {
       "swap": "Vigilance Charm @13",
       "round": 1,
-      "race_seed1": 0.9965
+      "race_seed1": 0.9972
      },
      {
       "swap": "Frozen Heart of the Mountain @12",
       "round": 1,
-      "race_seed1": 0.9921
+      "race_seed1": 0.9912
      },
      {
       "swap": "Frozen Heart of the Mountain @13",
       "round": 1,
-      "race_seed1": 0.9949
+      "race_seed1": 0.9951
      },
      {
       "swap": "Smolderweb's Eye @12",
       "round": 1,
-      "race_seed1": 0.9929
+      "race_seed1": 0.9916
      },
      {
       "swap": "Smolderweb's Eye @13",
       "round": 1,
-      "race_seed1": 0.9957
+      "race_seed1": 0.9956
      },
      {
       "swap": "Molten Heart of the Mountain @12",
       "round": 1,
-      "race_seed1": 0.9924
+      "race_seed1": 0.9914
      },
      {
       "swap": "Molten Heart of the Mountain @13",
       "round": 1,
-      "race_seed1": 0.9949
+      "race_seed1": 0.9956
+     },
+     {
+      "swap": "Ironfoe @14",
+      "round": 1,
+      "race_seed1": 1.0024,
+      "race_seed2": 1.0028
      },
      {
       "swap": "Talons of Wrath @16",
       "round": 1,
       "race_seed1": 1.0
+     },
+     {
+      "swap": "Heart of Wyrmthalak @12",
+      "round": 2,
+      "race_seed1": 0.9948
+     },
+     {
+      "swap": "Heart of Wyrmthalak @13",
+      "round": 2,
+      "race_seed1": 0.9991
+     },
+     {
+      "swap": "Hand of Justice @12",
+      "round": 2,
+      "race_seed1": 0.9941
+     },
+     {
+      "swap": "Hand of Justice @13",
+      "round": 2,
+      "race_seed1": 0.9975
+     },
+     {
+      "swap": "Vigilance Charm @12",
+      "round": 2,
+      "race_seed1": 0.993
+     },
+     {
+      "swap": "Vigilance Charm @13",
+      "round": 2,
+      "race_seed1": 0.9972
+     },
+     {
+      "swap": "Frozen Heart of the Mountain @12",
+      "round": 2,
+      "race_seed1": 0.9918
+     },
+     {
+      "swap": "Frozen Heart of the Mountain @13",
+      "round": 2,
+      "race_seed1": 0.996
+     },
+     {
+      "swap": "Smolderweb's Eye @12",
+      "round": 2,
+      "race_seed1": 0.9924
+     },
+     {
+      "swap": "Smolderweb's Eye @13",
+      "round": 2,
+      "race_seed1": 0.997
+     },
+     {
+      "swap": "Molten Heart of the Mountain @12",
+      "round": 2,
+      "race_seed1": 0.9916
+     },
+     {
+      "swap": "Molten Heart of the Mountain @13",
+      "round": 2,
+      "race_seed1": 0.9956
+     },
+     {
+      "swap": "Talons of Wrath @16",
+      "round": 2,
+      "race_seed1": 1.0
      }
     ],
-    "taken": [],
+    "taken": [
+     "Ironfoe @14"
+    ],
     "candidates": [
      {
       "name": "Heart of Wyrmthalak",
@@ -8596,288 +8790,16 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "55fd2e32b3de",
-   "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)",
-   "miss_check": {
-    "fights": 10000,
-    "dps": {
-     "1": {
-      "shown": 1005.9,
-      "known: wowhead druid-feral-bis-gear-dps T0.5 BiS": 1002.5,
-      "previous": 1002.5
-     },
-     "2": {
-      "shown": 1005.7,
-      "known: wowhead druid-feral-bis-gear-dps T0.5 BiS": 1002.4,
-      "previous": 1002.4
-     }
-    },
-    "not_raced": {},
-    "at": "2026-11-28T17:50:08"
-   },
-   "feedback_race": {
+   "maker_fp": "a8d48fff2282",
+   "keep_on_tie": {
+    "rule": "the new main replaces the pushed set only when ahead on both seeds by 0.2% on their mean",
+    "pushed": "druid-feral-combat-bis-alliance.gear.json",
     "fights": 12000,
-    "dps": {
-     "1": {
-      "shown": 1002.3,
-      "271948@6": 1005.62
-     },
-     "2": {
-      "shown": 1002.48,
-      "271948@6": 1005.71
-     }
-    }
+    "on": "2026-12-13",
+    "result": "the new main is the pushed set"
    },
-   "before_feedback": {
-    "chosen": "the prebis set (as made)",
-    "chosen_source": "a lower list's set",
-    "names": [
-     "Feralheart Cap",
-     "Amulet of the Darkmoon",
-     "Feralheart Epaulets",
-     "Cape of the Black Baron",
-     "Timbermaw Tunic",
-     "Feralheart Bands",
-     "Timbermaw Brawlers",
-     "Shifter's Belt",
-     "Warbear Woolies",
-     "Feralheart Walkers",
-     "Cutthroat's Signet",
-     "Don Julio's Band",
-     "Blackhand's Breadth",
-     "Behemoth Bones",
-     "The Unstoppable Force",
-     null,
-     "Idol of the Dream"
-    ],
-    "ilvl": 61.6
-   },
-   "outside_swap": {
-    "swap": "271948@6",
-    "dps": {
-     "1": {
-      "shown": 1002.3,
-      "271948@6": 1005.62
-     },
-     "2": {
-      "shown": 1002.48,
-      "271948@6": 1005.71
-     }
-    },
-    "date": "2026-11-27"
-   },
-   "enchant_ties": {
-    "0": [
-     {
-      "enchant": 1508,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 1506,
-      "name": "Lesser Arcane Amalgamation",
-      "gains": [
-       -0.00098,
-       -0.00081
-      ]
-     }
-    ],
-    "1": [
-     {
-      "enchant": 904,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 856,
-      "name": "Enchant Necklace - Strength",
-      "gains": [
-       -0.00102,
-       -0.00102
-      ]
-     }
-    ],
-    "2": [
-     {
-      "enchant": null,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2483,
-      "name": "Flame Mantle of the Dawn",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2484,
-      "name": "Frost Mantle of the Dawn",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2485,
-      "name": "Arcane Mantle of the Dawn",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2486,
-      "name": "Nature Mantle of the Dawn",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2487,
-      "name": "Shadow Mantle of the Dawn",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 2488,
-      "name": "Chromatic Mantle of the Dawn",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     }
-    ],
-    "3": [
-     {
-      "enchant": 7667,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 247,
-      "name": "Enchant Cloak - Minor Agility",
-      "gains": [
-       -0.00144,
-       -0.00136
-      ]
-     },
-     {
-      "enchant": 849,
-      "name": "Enchant Cloak - Lesser Agility",
-      "gains": [
-       -0.00144,
-       -0.00136
-      ]
-     }
-    ],
-    "4": [
-     {
-      "enchant": 1891,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 928,
-      "name": "Enchant Chest - Stats",
-      "gains": [
-       -0.00132,
-       -0.00131
-      ]
-     }
-    ],
-    "5": [
-     {
-      "enchant": 7656,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 1885,
-      "name": "Enchant Bracer - Superior Strength",
-      "gains": [
-       -0.00113,
-       -0.00095
-      ]
-     },
-     {
-      "enchant": 1887,
-      "name": "Enchant Bracer - Greater Agility",
-      "gains": [
-       -0.00144,
-       -0.00136
-      ]
-     }
-    ],
-    "8": [
-     {
-      "enchant": 1508,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 1506,
-      "name": "Lesser Arcane Amalgamation",
-      "gains": [
-       -0.00098,
-       -0.00081
-      ]
-     }
-    ],
-    "14": [
-     {
-      "enchant": 1900,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 1896,
-      "name": "Enchant 2H Weapon - Superior Impact",
-      "gains": [
-       0.00074,
-       0.00057
-      ]
-     },
-     {
-      "enchant": 2646,
-      "name": "Enchant 2H Weapon - Agility",
-      "gains": [
-       -0.00175,
-       -0.00193
-      ]
-     }
-    ]
-   },
-   "enchant_optional": []
+   "guard_version": "guard-2026-11-24b",
+   "guard_check": "checked 2026-11-24: no empty slot to fill and no guard refusal (deep-runs/guard_pass_1124.py)"
   },
   "prebis-nopvp": {
    "list": "True Pre-BiS",
@@ -12463,21 +12385,21 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "32a73c8b3223",
+   "maker_fp": "a8d48fff2282",
    "minutes": 6.3
   },
   "bis-nopvp": {
    "list": "True BiS",
-   "rules": "lists-2026-11-25",
+   "rules": "lists-2026-12-11",
    "entry": "feral-cat-dps",
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-bis-nopvp.gear.json",
-   "date": "2026-11-28",
+   "date": "2026-12-14",
    "setting": "raid",
-   "chosen": "the prebis set (as made)",
-   "ilvl": 62.1,
+   "chosen": "known: wowhead druid-feral-bis-gear-dps T0.5 BiS+trinkets",
+   "ilvl": 62.4,
    "trinkets": [
     "Blackhand's Breadth",
-    "Behemoth Bones"
+    "Bolt's Charged Eyeball"
    ],
    "names": [
     "Feralheart Cap",
@@ -12491,90 +12413,107 @@
     "Warbear Woolies",
     "Feralheart Walkers",
     "Cutthroat's Signet",
-    "Band of the Cultist",
+    "Loop of Lingering Echoes",
     "Blackhand's Breadth",
-    "Behemoth Bones",
-    "Legionite Glaive",
+    "Bolt's Charged Eyeball",
+    "Strataspike",
     null,
     "Idol of the Dream"
    ],
    "race_seed1": {
     "all-slots": 1.0,
-    "keep-sets-and-effects": 0.9922642687186732,
-    "previous": 1.0555085195189033,
-    "before the lane, repaired": 1.0204335412450865,
-    "before the lane, repaired+trinkets": 1.0215619913560843,
-    "the prebis set (as made)": 1.0555085195189033,
-    "known: wowtbc feral-dps-druid default": 1.0373285359621596,
-    "known: wowtbc feral-dps-druid default (as listed)": 1.0337914709943505,
-    "known: wowtbc feral-dps-druid realistic": 1.003574129875046,
-    "known: wowtbc feral-dps-druid realistic (as listed)": 0.9984086327223142,
-    "known: wowhead druid-feral-bis-gear Overall BiS": 0.9922642687186732,
-    "known: wowhead druid-feral-bis-gear Overall BiS (as listed)": 0.9836769153160463,
-    "known: wowhead druid-feral-bis-gear-dps Recommended BiS": 1.044142868863489,
-    "known: wowhead druid-feral-bis-gear-dps Recommended BiS (as listed)": 1.0434048925710784,
-    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS": 1.0555085195189033,
-    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS (as listed)": 1.052509980578239,
-    "known: wowhead druid-feral-bis-gear-dps True BiS": 1.0318949882282091,
-    "known: wowhead druid-feral-bis-gear-dps True BiS (as listed)": 1.0271686462301688,
-    "known: wowhead druid-feral-bis-gear-dps Hybrid BiS": 0.9980746654083983,
-    "known: wowhead druid-feral-bis-gear-dps Hybrid BiS (as listed)": 0.9831779525772302,
-    "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS": 0.9980746654083983,
-    "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS (as listed)": 0.9831779525772302,
-    "known: wowhead druid-feral-bis-gear-dps planner: True BiS": 1.0318949882282091,
-    "known: wowhead druid-feral-bis-gear-dps planner: True BiS (as listed)": 1.0271686462301688,
-    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS": 1.0555085195189033,
-    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS (as listed)": 1.052509980578239,
-    "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS": 1.044142868863489,
-    "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS (as listed)": 1.0434048925710784,
-    "known: the full True BiS set, slot by slot without PvP": 1.0555085195189033
+    "keep-sets-and-effects": 0.9929896911629367,
+    "all-slots, weights at the pick": 1.002459682263013,
+    "previous, repaired": 1.0196643535474383,
+    "previous, repaired+trinkets": 1.0205279826481644,
+    "before the lane, repaired": 1.0196643535474383,
+    "before the lane, repaired+trinkets": 1.0205279826481644,
+    "the prebis set (as made)": 1.0135644122881284,
+    "known: wowtbc feral-dps-druid default": 1.014857049392375,
+    "known: wowtbc feral-dps-druid default+trinkets": 1.0140533809689987,
+    "known: wowtbc feral-dps-druid default (as listed)": 1.0132328474997332,
+    "known: wowtbc feral-dps-druid realistic": 0.9887755703172044,
+    "known: wowtbc feral-dps-druid realistic+trinkets": 0.9882291106764396,
+    "known: wowtbc feral-dps-druid realistic (as listed)": 0.9869455819229692,
+    "known: wowhead druid-feral-bis-gear Overall BiS": 0.9929896911629367,
+    "known: wowhead druid-feral-bis-gear Overall BiS (as listed)": 0.9850902067542582,
+    "known: wowhead druid-feral-bis-gear-dps Recommended BiS": 1.020545449320102,
+    "known: wowhead druid-feral-bis-gear-dps Recommended BiS+trinkets": 1.0210820344946254,
+    "known: wowhead druid-feral-bis-gear-dps Recommended BiS (as listed)": 1.0177669552821622,
+    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS": 1.0318996871862296,
+    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS+trinkets": 1.0319328552227323,
+    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS (as listed)": 1.030793921379949,
+    "known: wowhead druid-feral-bis-gear-dps True BiS": 1.013680077300845,
+    "known: wowhead druid-feral-bis-gear-dps True BiS+trinkets": 1.013873472258095,
+    "known: wowhead druid-feral-bis-gear-dps True BiS (as listed)": 1.01109424403554,
+    "known: wowhead druid-feral-bis-gear-dps Hybrid BiS": 0.9756736716052918,
+    "known: wowhead druid-feral-bis-gear-dps Hybrid BiS+trinkets": 0.9765275505202601,
+    "known: wowhead druid-feral-bis-gear-dps Hybrid BiS (as listed)": 0.9685138089279541,
+    "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS": 0.9756736716052918,
+    "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS+trinkets": 0.9765275505202601,
+    "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS (as listed)": 0.9685138089279541,
+    "known: wowhead druid-feral-bis-gear-dps planner: True BiS": 1.013680077300845,
+    "known: wowhead druid-feral-bis-gear-dps planner: True BiS+trinkets": 1.013873472258095,
+    "known: wowhead druid-feral-bis-gear-dps planner: True BiS (as listed)": 1.01109424403554,
+    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS": 1.0318996871862296,
+    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS+trinkets": 1.0319328552227323,
+    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS (as listed)": 1.030793921379949,
+    "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS": 1.020545449320102,
+    "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS+trinkets": 1.0210820344946254,
+    "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS (as listed)": 1.0177669552821622,
+    "known: the full True BiS set, slot by slot without PvP": 1.0318996871862296,
+    "known: the full True BiS set, slot by slot without PvP+trinkets": 1.0319328552227323
    },
    "confirm_seed2": {
-    "previous": 1.0,
-    "all-slots": 0.9475568137694484,
-    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS": 1.0,
-    "the prebis set (as made)": 1.0,
-    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS (as listed)": 0.9966749993248013,
-    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS": 1.0,
-    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS (as listed)": 0.9966749993248013,
-    "known: the full True BiS set, slot by slot without PvP": 1.0
+    "all-slots": 1.0,
+    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS+trinkets": 1.0323706463007352,
+    "all-slots, weights at the pick": 1.0005684178845706,
+    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS": 1.0317668788701488,
+    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS (as listed)": 1.0311917549844662,
+    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS": 1.0317668788701488,
+    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS+trinkets": 1.0323706463007352,
+    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS (as listed)": 1.0311917549844662,
+    "known: the full True BiS set, slot by slot without PvP": 1.0317668788701488,
+    "known: the full True BiS set, slot by slot without PvP+trinkets": 1.0323706463007352
    },
    "weights": {
-    "PseudoStatMainHandDps": 2.3346,
-    "StatAgility": 0.7255,
-    "StatArmorPenetration": 0.0824,
-    "StatAttackPower": 0.2661,
-    "StatCritRating": 0.5615,
-    "StatExpertiseRating": 0.4314,
-    "StatFeralAttackPower": 0.2661,
-    "StatHasteRating": 0.2617,
-    "StatHitRating": 0.4452,
-    "StatIntellect": 0.0004,
-    "StatSpellPiercing": 0.0083,
-    "StatSpirit": 0.0001,
-    "StatStrength": 0.6387
+    "PseudoStatMainHandDps": 2.389,
+    "StatAgility": 0.7554,
+    "StatArmorPenetration": 0.0902,
+    "StatAttackPower": 0.27,
+    "StatCritRating": 0.593,
+    "StatExpertiseRating": 0.433,
+    "StatFeralAttackPower": 0.27,
+    "StatFireDamage": 0.0558,
+    "StatHasteRating": 0.2855,
+    "StatHitRating": 0.0044,
+    "StatIntellect": 0.0003,
+    "StatSpellDamage": 0.0558,
+    "StatSpellPiercing": 0.007,
+    "StatSpirit": 0.0,
+    "StatStrength": 0.6479
    },
    "weapons": [
     {
      "slot": 14,
      "pass": 1,
-     "from": "Greenhammer",
-     "to": "Felstriker",
+     "from": "Deepscar Knucklebreaker",
+     "to": "Ironfoe",
      "race_seed1": {
-      "Felstriker": 1.0031,
-      "Ironfoe": 1.0029,
+      "Ironfoe": 1.0058,
+      "Greenhammer": 1.0029,
+      "Persuader": 1.0018,
       "current": 1.0,
-      "Persuader": 0.9982,
-      "Heartseeker": 0.9876,
-      "Tooth of the Matriarch": 0.9875,
-      "Lefty's Brass Knuckle": 0.9873,
-      "Bagh Nakh": 0.9861,
-      "Alcor's Sunrazor": 0.9852,
-      "King Mosh's Tooth": 0.985,
-      "Shadowblade": 0.9836,
-      "Scarlet Kris": 0.9831,
-      "The Jaw Breaker": 0.9819,
-      "Bonescraper": 0.9812
+      "Stormwraith's Talon": 0.999,
+      "Beastbreaker": 0.996,
+      "Eskhandar's Right Claw": 0.9958,
+      "Lefty's Brass Knuckle": 0.988,
+      "Bagh Nakh": 0.9872,
+      "Felstriker": 0.9837,
+      "Alcor's Sunrazor": 0.9736,
+      "Deceit": 0.9716,
+      "Tooth of the Matriarch": 0.9694,
+      "Heartseeker": 0.9686
      }
     }
    ],
@@ -12594,33 +12533,9 @@
      },
      {
       "set": "Grovekeeper Eclipse",
-      "step": 2,
-      "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
-     },
-     {
-      "set": "Grovekeeper Eclipse",
-      "step": 4,
-      "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
-     },
-     {
-      "set": "Grovekeeper Eclipse",
       "step": 5,
       "raced": false,
       "why": "the pool reaches 4 pieces"
-     },
-     {
-      "set": "Grovekeeper Ferocity",
-      "step": 2,
-      "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
-     },
-     {
-      "set": "Grovekeeper Ferocity",
-      "step": 4,
-      "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
      },
      {
       "set": "Grovekeeper Ferocity",
@@ -12630,144 +12545,132 @@
      },
      {
       "set": "Grovekeeper Raiment",
-      "step": 2,
+      "step": 5,
       "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
+      "why": "the pool reaches 4 pieces"
      },
      {
-      "set": "Grovekeeper Raiment",
+      "set": "Grovekeeper Rage",
+      "step": 5,
+      "raced": false,
+      "why": "the pool reaches 4 pieces"
+     },
+     {
+      "set": "Defias Enforcer's Garb",
       "step": 3,
       "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
+      "why": "the pool reaches 2 pieces"
      },
      {
-      "set": "Grovekeeper Raiment",
+      "set": "Defias Enforcer's Garb",
       "step": 4,
       "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
+      "why": "the pool reaches 2 pieces"
      },
      {
-      "set": "Grovekeeper Raiment",
+      "set": "Defias Enforcer's Garb",
       "step": 5,
       "raced": false,
-      "why": "the pool reaches 4 pieces"
-     },
-     {
-      "set": "Grovekeeper Rage",
-      "step": 2,
-      "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
-     },
-     {
-      "set": "Grovekeeper Rage",
-      "step": 4,
-      "raced": false,
-      "why": "a piece clashes with a unique item the set wears"
-     },
-     {
-      "set": "Grovekeeper Rage",
-      "step": 5,
-      "raced": false,
-      "why": "the pool reaches 4 pieces"
+      "why": "the pool reaches 2 pieces"
      },
      {
       "set": "Embrace of the Viper",
       "step": 2,
       "held": 0,
       "pieces": [
-       "Footpads of the Fang",
-       "Gloves of the Fang"
-      ],
-      "weights_loss": 30.74,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9674
-     },
-     {
-      "set": "Embrace of the Viper",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Footpads of the Fang",
        "Gloves of the Fang",
        "Leggings of the Fang"
       ],
-      "weights_loss": 51.96,
+      "weights_loss": 38.76,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.948
+      "race_seed1": 0.9594
+     },
+     {
+      "set": "Embrace of the Viper",
+      "step": 3,
+      "held": 0,
+      "pieces": [
+       "Gloves of the Fang",
+       "Leggings of the Fang",
+       "Footpads of the Fang"
+      ],
+      "weights_loss": 60.66,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9407
      },
      {
       "set": "Stormcloth Regalia",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Stormcloth Boots",
        "Stormcloth Shoulders",
-       "Stormcloth Gloves"
+       "Stormcloth Gloves",
+       "Stormcloth Boots"
       ],
-      "weights_loss": 61.61,
+      "weights_loss": 70.52,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9347
+      "race_seed1": 0.9249
      },
      {
       "set": "Defias Leather",
       "step": 2,
       "held": 0,
       "pieces": [
-       "Blackened Defias Boots",
-       "Blackened Defias Gloves"
+       "Blackened Defias Gloves",
+       "Blackened Defias Boots"
       ],
-      "weights_loss": 33.81,
+      "weights_loss": 42.19,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9643
+      "race_seed1": 0.9567
      },
      {
       "set": "Defias Leather",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Blackened Defias Boots",
        "Blackened Defias Gloves",
+       "Blackened Defias Boots",
        "Blackened Defias Belt"
       ],
-      "weights_loss": 55.38,
+      "weights_loss": 64.53,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9427
+      "race_seed1": 0.9349
      },
      {
       "set": "Defias Leather",
       "step": 4,
       "held": 0,
       "pieces": [
-       "Blackened Defias Boots",
        "Blackened Defias Gloves",
+       "Blackened Defias Boots",
        "Blackened Defias Belt",
        "Blackened Defias Leggings"
       ],
-      "weights_loss": 78.13,
+      "weights_loss": 87.85,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.926
+      "race_seed1": 0.9169
      },
      {
       "set": "Defias Leather",
       "step": 5,
       "held": 0,
       "pieces": [
-       "Blackened Defias Boots",
        "Blackened Defias Gloves",
+       "Blackened Defias Boots",
        "Blackened Defias Belt",
        "Blackened Defias Leggings",
        "Blackened Defias Armor"
       ],
-      "weights_loss": 115.4,
+      "weights_loss": 126.28,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8879
+      "race_seed1": 0.8794
      },
      {
       "set": "The Postmaster",
@@ -12778,10 +12681,10 @@
        "The Postmaster's Treads",
        "The Postmaster's Band"
       ],
-      "weights_loss": 46.2,
+      "weights_loss": 60.52,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9353
+      "race_seed1": 0.9273
      },
      {
       "set": "The Postmaster",
@@ -12794,10 +12697,10 @@
        "The Postmaster's Trousers",
        "The Postmaster's Tunic"
       ],
-      "weights_loss": 107.46,
+      "weights_loss": 122.08,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.866
+      "race_seed1": 0.8602
      },
      {
       "set": "Necropile Raiment",
@@ -12805,12 +12708,12 @@
       "held": 0,
       "pieces": [
        "Necropile Cuffs",
-       "Necropile Boots"
+       "Necropile Mantle"
       ],
-      "weights_loss": 32.06,
+      "weights_loss": 36.53,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9688
+      "race_seed1": 0.9623
      },
      {
       "set": "Necropile Raiment",
@@ -12818,13 +12721,13 @@
       "held": 0,
       "pieces": [
        "Necropile Cuffs",
-       "Necropile Boots",
-       "Necropile Mantle"
+       "Necropile Mantle",
+       "Necropile Boots"
       ],
-      "weights_loss": 51.67,
+      "weights_loss": 62.23,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.948
+      "race_seed1": 0.937
      },
      {
       "set": "Necropile Raiment",
@@ -12832,14 +12735,14 @@
       "held": 0,
       "pieces": [
        "Necropile Cuffs",
-       "Necropile Boots",
        "Necropile Mantle",
+       "Necropile Boots",
        "Necropile Leggings"
       ],
-      "weights_loss": 82.61,
+      "weights_loss": 93.52,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9156
+      "race_seed1": 0.906
      },
      {
       "set": "Necropile Raiment",
@@ -12847,15 +12750,15 @@
       "held": 0,
       "pieces": [
        "Necropile Cuffs",
-       "Necropile Boots",
        "Necropile Mantle",
+       "Necropile Boots",
        "Necropile Leggings",
        "Necropile Robe"
       ],
-      "weights_loss": 124.6,
+      "weights_loss": 135.96,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.8724
+      "race_seed1": 0.8663
      },
      {
       "set": "Cadaverous Garb",
@@ -12863,13 +12766,13 @@
       "held": 0,
       "pieces": [
        "Cadaverous Gloves",
-       "Cadaverous Walkers",
-       "Cadaverous Belt"
+       "Cadaverous Belt",
+       "Cadaverous Leggings"
       ],
-      "weights_loss": 39.61,
+      "weights_loss": 46.41,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.962
+      "race_seed1": 0.9556
      },
      {
       "set": "Cadaverous Garb",
@@ -12877,14 +12780,14 @@
       "held": 0,
       "pieces": [
        "Cadaverous Gloves",
-       "Cadaverous Walkers",
        "Cadaverous Belt",
-       "Cadaverous Leggings"
+       "Cadaverous Leggings",
+       "Cadaverous Walkers"
       ],
-      "weights_loss": 56.72,
+      "weights_loss": 66.36,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9446
+      "race_seed1": 0.9364
      },
      {
       "set": "Cadaverous Garb",
@@ -12892,15 +12795,15 @@
       "held": 0,
       "pieces": [
        "Cadaverous Gloves",
-       "Cadaverous Walkers",
        "Cadaverous Belt",
        "Cadaverous Leggings",
+       "Cadaverous Walkers",
        "Cadaverous Armor"
       ],
-      "weights_loss": 82.75,
+      "weights_loss": 93.44,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9268
+      "race_seed1": 0.9207
      },
      {
       "set": "Volcanic Armor",
@@ -12911,825 +12814,54 @@
        "Volcanic Leggings",
        "Volcanic Breastplate"
       ],
-      "weights_loss": 92.56,
+      "weights_loss": 95.99,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9105
+      "race_seed1": 0.9071
      },
      {
       "set": "Stormshroud Armor",
       "step": 2,
       "held": 0,
       "pieces": [
-       "Stormshroud Gloves",
-       "Stormshroud Shoulders"
-      ],
-      "weights_loss": 23.01,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9771
-     },
-     {
-      "set": "Stormshroud Armor",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Stormshroud Gloves",
        "Stormshroud Shoulders",
        "Stormshroud Pants"
       ],
-      "weights_loss": 38.23,
+      "weights_loss": 27.8,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9861
+      "race_seed1": 0.9702
+     },
+     {
+      "set": "Stormshroud Armor",
+      "step": 3,
+      "held": 0,
+      "pieces": [
+       "Stormshroud Shoulders",
+       "Stormshroud Pants",
+       "Stormshroud Gloves"
+      ],
+      "weights_loss": 43.63,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9847
      },
      {
       "set": "Stormshroud Armor",
       "step": 4,
       "held": 0,
       "pieces": [
-       "Stormshroud Gloves",
        "Stormshroud Shoulders",
        "Stormshroud Pants",
+       "Stormshroud Gloves",
        "Stormshroud Armor"
       ],
-      "weights_loss": 64.51,
+      "weights_loss": 70.31,
       "raced": true,
       "round": 1,
-      "race_seed1": 0.9611
-     },
-     {
-      "set": "Devilsaur Armor",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Devilsaur Gauntlets",
-       "Devilsaur Leggings"
-      ],
-      "weights_loss": 19.1,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9898
-     },
-     {
-      "set": "Ironfeather Armor",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Ironfeather Shoulders",
-       "Ironfeather Breastplate"
-      ],
-      "weights_loss": 61.6,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9342
-     },
-     {
-      "set": "Magister's Regalia",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Magister's Bindings",
-       "Magister's Boots",
-       "Magister's Mantle"
-      ],
-      "weights_loss": 51.65,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9454
-     },
-     {
-      "set": "Magister's Regalia",
-      "step": 5,
-      "held": 0,
-      "pieces": [
-       "Magister's Bindings",
-       "Magister's Boots",
-       "Magister's Mantle",
-       "Magister's Gloves",
-       "Magister's Belt"
-      ],
-      "weights_loss": 101.55,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.8937
-     },
-     {
-      "set": "Magister's Regalia",
-      "step": 6,
-      "held": 0,
-      "pieces": [
-       "Magister's Bindings",
-       "Magister's Boots",
-       "Magister's Mantle",
-       "Magister's Gloves",
-       "Magister's Belt",
-       "Magister's Leggings"
-      ],
-      "weights_loss": 128.48,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.8657
-     },
-     {
-      "set": "Vestments of the Devout",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Devout Bracers",
-       "Devout Sandals"
-      ],
-      "weights_loss": 32.06,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9661
-     },
-     {
-      "set": "Vestments of the Devout",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Devout Bracers",
-       "Devout Sandals",
-       "Devout Mantle"
-      ],
-      "weights_loss": 51.67,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9451
-     },
-     {
-      "set": "Vestments of the Devout",
-      "step": 5,
-      "held": 0,
-      "pieces": [
-       "Devout Bracers",
-       "Devout Sandals",
-       "Devout Mantle",
-       "Devout Gloves",
-       "Devout Belt"
-      ],
-      "weights_loss": 101.58,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.8936
-     },
-     {
-      "set": "Vestments of the Devout",
-      "step": 6,
-      "held": 0,
-      "pieces": [
-       "Devout Bracers",
-       "Devout Sandals",
-       "Devout Mantle",
-       "Devout Gloves",
-       "Devout Belt",
-       "Devout Crown"
-      ],
-      "weights_loss": 131.9,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.8641
-     },
-     {
-      "set": "Dreadmist Raiment",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Dreadmist Bracers",
-       "Dreadmist Sandals"
-      ],
-      "weights_loss": 32.06,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9662
-     },
-     {
-      "set": "Dreadmist Raiment",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Dreadmist Bracers",
-       "Dreadmist Sandals",
-       "Dreadmist Wraps"
-      ],
-      "weights_loss": 51.17,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9471
-     },
-     {
-      "set": "Dreadmist Raiment",
-      "step": 5,
-      "held": 0,
-      "pieces": [
-       "Dreadmist Bracers",
-       "Dreadmist Sandals",
-       "Dreadmist Wraps",
-       "Dreadmist Mantle",
-       "Dreadmist Belt"
-      ],
-      "weights_loss": 97.12,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.8978
-     },
-     {
-      "set": "Dreadmist Raiment",
-      "step": 6,
-      "held": 0,
-      "pieces": [
-       "Dreadmist Bracers",
-       "Dreadmist Sandals",
-       "Dreadmist Wraps",
-       "Dreadmist Mantle",
-       "Dreadmist Belt",
-       "Dreadmist Mask"
-      ],
-      "weights_loss": 127.45,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.868
-     },
-     {
-      "set": "Wildheart Raiment",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Wildheart Bracers",
-       "Wildheart Boots"
-      ],
-      "weights_loss": 28.87,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9697
-     },
-     {
-      "set": "Wildheart Raiment",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Wildheart Bracers",
-       "Wildheart Boots",
-       "Wildheart Spaulders"
-      ],
-      "weights_loss": 48.48,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9571
-     },
-     {
-      "set": "Wildheart Raiment",
-      "step": 4,
-      "held": 0,
-      "pieces": [
-       "Wildheart Bracers",
-       "Wildheart Boots",
-       "Wildheart Spaulders",
-       "Wildheart Kilt"
-      ],
-      "weights_loss": 71.75,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9325
-     },
-     {
-      "set": "Wildheart Raiment",
-      "step": 5,
-      "held": 0,
-      "pieces": [
-       "Wildheart Bracers",
-       "Wildheart Boots",
-       "Wildheart Spaulders",
-       "Wildheart Kilt",
-       "Wildheart Gloves"
-      ],
-      "weights_loss": 95.31,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9187
-     },
-     {
-      "set": "Wildheart Raiment",
-      "step": 6,
-      "held": 0,
-      "pieces": [
-       "Wildheart Bracers",
-       "Wildheart Boots",
-       "Wildheart Spaulders",
-       "Wildheart Kilt",
-       "Wildheart Gloves",
-       "Wildheart Belt"
-      ],
-      "weights_loss": 121.65,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.8909
-     },
-     {
-      "set": "Shadowcraft Armor",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Shadowcraft Boots",
-       "Shadowcraft Bracers"
-      ],
-      "weights_loss": 4.62,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9949
-     },
-     {
-      "set": "Shadowcraft Armor",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Shadowcraft Boots",
-       "Shadowcraft Bracers",
-       "Shadowcraft Spaulders"
-      ],
-      "weights_loss": 7.38,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 1.0006,
-      "race_seed2": 0.9997
-     },
-     {
-      "set": "Shadowcraft Armor",
-      "step": 5,
-      "held": 0,
-      "pieces": [
-       "Shadowcraft Boots",
-       "Shadowcraft Bracers",
-       "Shadowcraft Spaulders",
-       "Shadowcraft Gloves",
-       "Shadowcraft Belt"
-      ],
-      "weights_loss": 25.49,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9901
-     },
-     {
-      "set": "Feralheart Raiment",
-      "step": 2,
-      "held": 1,
-      "pieces": [
-       "Feralheart Bands"
-      ],
-      "weights_loss": 1.45,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9986
-     },
-     {
-      "set": "Feralheart Raiment",
-      "step": 3,
-      "held": 1,
-      "pieces": [
-       "Feralheart Bands",
-       "Feralheart Epaulets"
-      ],
-      "weights_loss": 3.49,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9961
-     },
-     {
-      "set": "Feralheart Raiment",
-      "step": 4,
-      "held": 1,
-      "pieces": [
-       "Feralheart Bands",
-       "Feralheart Epaulets",
-       "Feralheart Walkers"
-      ],
-      "weights_loss": 6.27,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 1.0037,
-      "race_seed2": 1.0043
-     },
-     {
-      "set": "Feralheart Raiment",
-      "step": 5,
-      "held": 1,
-      "pieces": [
-       "Feralheart Bands",
-       "Feralheart Epaulets",
-       "Feralheart Walkers",
-       "Feralheart Fists"
-      ],
-      "weights_loss": 13.46,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9965
-     },
-     {
-      "set": "Feralheart Raiment",
-      "step": 6,
-      "held": 1,
-      "pieces": [
-       "Feralheart Bands",
-       "Feralheart Epaulets",
-       "Feralheart Walkers",
-       "Feralheart Fists",
-       "Feralheart Girdle"
-      ],
-      "weights_loss": 23.05,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9971
-     },
-     {
-      "set": "Rotmender's Raiment",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Rotmender's Treads",
-       "Rotmender's Gloves"
-      ],
-      "weights_loss": 42.0,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9564
-     },
-     {
-      "set": "Rotmender's Raiment",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Rotmender's Treads",
-       "Rotmender's Gloves",
-       "Rotmender's Sash"
-      ],
-      "weights_loss": 68.35,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9288
-     },
-     {
-      "set": "Rotmender's Raiment",
-      "step": 4,
-      "held": 0,
-      "pieces": [
-       "Rotmender's Treads",
-       "Rotmender's Gloves",
-       "Rotmender's Sash",
-       "Rotmender's Leggings"
-      ],
-      "weights_loss": 99.29,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.8966
-     },
-     {
-      "set": "Violet Sorcerer's Vestments",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Violet Sorcerer's Sandals",
-       "Violet Sorcerer's Wraps"
-      ],
-      "weights_loss": 37.54,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.961
-     },
-     {
-      "set": "Violet Sorcerer's Vestments",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Violet Sorcerer's Sandals",
-       "Violet Sorcerer's Wraps",
-       "Violet Sorcerer's Mantle"
-      ],
-      "weights_loss": 57.12,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9399
-     },
-     {
-      "set": "Violet Sorcerer's Vestments",
-      "step": 4,
-      "held": 0,
-      "pieces": [
-       "Violet Sorcerer's Sandals",
-       "Violet Sorcerer's Wraps",
-       "Violet Sorcerer's Mantle",
-       "Violet Sorcerer's Leggings"
-      ],
-      "weights_loss": 88.06,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.9072
-     },
-     {
-      "set": "Violet Sorcerer's Vestments",
-      "step": 5,
-      "held": 0,
-      "pieces": [
-       "Violet Sorcerer's Sandals",
-       "Violet Sorcerer's Wraps",
-       "Violet Sorcerer's Mantle",
-       "Violet Sorcerer's Leggings",
-       "Violet Sorcerer's Robes"
-      ],
-      "weights_loss": 130.05,
-      "raced": true,
-      "round": 1,
-      "race_seed1": 0.8645
-     },
-     {
-      "set": "Embrace of the Viper",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Footpads of the Fang",
-       "Gloves of the Fang"
-      ],
-      "weights_loss": 27.96,
-      "raced": true,
-      "round": 2,
       "race_seed1": 0.9597
      },
      {
-      "set": "Embrace of the Viper",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Footpads of the Fang",
-       "Gloves of the Fang",
-       "Leggings of the Fang"
-      ],
-      "weights_loss": 49.18,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9403
-     },
-     {
-      "set": "Stormcloth Regalia",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Stormcloth Boots",
-       "Stormcloth Shoulders",
-       "Stormcloth Gloves"
-      ],
-      "weights_loss": 56.79,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9293
-     },
-     {
-      "set": "Defias Leather",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Blackened Defias Boots",
-       "Blackened Defias Gloves"
-      ],
-      "weights_loss": 31.03,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9564
-     },
-     {
-      "set": "Defias Leather",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Blackened Defias Boots",
-       "Blackened Defias Gloves",
-       "Blackened Defias Belt"
-      ],
-      "weights_loss": 52.6,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9342
-     },
-     {
-      "set": "Defias Leather",
-      "step": 4,
-      "held": 0,
-      "pieces": [
-       "Blackened Defias Boots",
-       "Blackened Defias Gloves",
-       "Blackened Defias Belt",
-       "Blackened Defias Leggings"
-      ],
-      "weights_loss": 75.35,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9177
-     },
-     {
-      "set": "Defias Leather",
-      "step": 5,
-      "held": 0,
-      "pieces": [
-       "Blackened Defias Boots",
-       "Blackened Defias Gloves",
-       "Blackened Defias Belt",
-       "Blackened Defias Leggings",
-       "Blackened Defias Armor"
-      ],
-      "weights_loss": 112.62,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.8807
-     },
-     {
-      "set": "The Postmaster",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "The Postmaster's Seal",
-       "The Postmaster's Treads",
-       "The Postmaster's Band"
-      ],
-      "weights_loss": 43.42,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9276
-     },
-     {
-      "set": "The Postmaster",
-      "step": 5,
-      "held": 0,
-      "pieces": [
-       "The Postmaster's Seal",
-       "The Postmaster's Treads",
-       "The Postmaster's Band",
-       "The Postmaster's Trousers",
-       "The Postmaster's Tunic"
-      ],
-      "weights_loss": 104.68,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.8573
-     },
-     {
-      "set": "Necropile Raiment",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Necropile Cuffs",
-       "Necropile Boots"
-      ],
-      "weights_loss": 27.83,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9629
-     },
-     {
-      "set": "Necropile Raiment",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Necropile Cuffs",
-       "Necropile Boots",
-       "Necropile Mantle"
-      ],
-      "weights_loss": 45.41,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9445
-     },
-     {
-      "set": "Necropile Raiment",
-      "step": 4,
-      "held": 0,
-      "pieces": [
-       "Necropile Cuffs",
-       "Necropile Boots",
-       "Necropile Mantle",
-       "Necropile Leggings"
-      ],
-      "weights_loss": 76.34,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9122
-     },
-     {
-      "set": "Necropile Raiment",
-      "step": 5,
-      "held": 0,
-      "pieces": [
-       "Necropile Cuffs",
-       "Necropile Boots",
-       "Necropile Mantle",
-       "Necropile Leggings",
-       "Necropile Robe"
-      ],
-      "weights_loss": 118.33,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.8692
-     },
-     {
-      "set": "Cadaverous Garb",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Cadaverous Walkers",
-       "Cadaverous Gloves",
-       "Cadaverous Belt"
-      ],
-      "weights_loss": 36.83,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9537
-     },
-     {
-      "set": "Cadaverous Garb",
-      "step": 4,
-      "held": 0,
-      "pieces": [
-       "Cadaverous Walkers",
-       "Cadaverous Gloves",
-       "Cadaverous Belt",
-       "Cadaverous Leggings"
-      ],
-      "weights_loss": 53.94,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.936
-     },
-     {
-      "set": "Cadaverous Garb",
-      "step": 5,
-      "held": 0,
-      "pieces": [
-       "Cadaverous Walkers",
-       "Cadaverous Gloves",
-       "Cadaverous Belt",
-       "Cadaverous Leggings",
-       "Cadaverous Armor"
-      ],
-      "weights_loss": 79.97,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9194
-     },
-     {
-      "set": "Volcanic Armor",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Volcanic Shoulders",
-       "Volcanic Leggings",
-       "Volcanic Breastplate"
-      ],
-      "weights_loss": 90.51,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9026
-     },
-     {
-      "set": "Stormshroud Armor",
-      "step": 2,
-      "held": 0,
-      "pieces": [
-       "Stormshroud Shoulders",
-       "Stormshroud Gloves"
-      ],
-      "weights_loss": 20.97,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9699
-     },
-     {
-      "set": "Stormshroud Armor",
-      "step": 3,
-      "held": 0,
-      "pieces": [
-       "Stormshroud Shoulders",
-       "Stormshroud Gloves",
-       "Stormshroud Pants"
-      ],
-      "weights_loss": 36.19,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9795
-     },
-     {
-      "set": "Stormshroud Armor",
-      "step": 4,
-      "held": 0,
-      "pieces": [
-       "Stormshroud Shoulders",
-       "Stormshroud Gloves",
-       "Stormshroud Pants",
-       "Stormshroud Armor"
-      ],
-      "weights_loss": 62.47,
-      "raced": true,
-      "round": 2,
-      "race_seed1": 0.9541
-     },
-     {
       "set": "Devilsaur Armor",
       "step": 2,
       "held": 0,
@@ -13737,10 +12869,10 @@
        "Devilsaur Gauntlets",
        "Devilsaur Leggings"
       ],
-      "weights_loss": 19.1,
+      "weights_loss": 19.34,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9905
+      "round": 1,
+      "race_seed1": 0.9917
      },
      {
       "set": "Ironfeather Armor",
@@ -13750,10 +12882,10 @@
        "Ironfeather Shoulders",
        "Ironfeather Breastplate"
       ],
-      "weights_loss": 59.56,
+      "weights_loss": 62.23,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9266
+      "round": 1,
+      "race_seed1": 0.9335
      },
      {
       "set": "Magister's Regalia",
@@ -13761,13 +12893,13 @@
       "held": 0,
       "pieces": [
        "Magister's Bindings",
-       "Magister's Boots",
-       "Magister's Mantle"
+       "Magister's Mantle",
+       "Magister's Gloves"
       ],
-      "weights_loss": 45.38,
+      "weights_loss": 60.69,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9419
+      "round": 1,
+      "race_seed1": 0.9354
      },
      {
       "set": "Magister's Regalia",
@@ -13775,15 +12907,15 @@
       "held": 0,
       "pieces": [
        "Magister's Bindings",
-       "Magister's Boots",
        "Magister's Mantle",
        "Magister's Gloves",
+       "Magister's Boots",
        "Magister's Belt"
       ],
-      "weights_loss": 95.28,
+      "weights_loss": 113.41,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.8904
+      "round": 1,
+      "race_seed1": 0.8843
      },
      {
       "set": "Magister's Regalia",
@@ -13791,16 +12923,16 @@
       "held": 0,
       "pieces": [
        "Magister's Bindings",
-       "Magister's Boots",
        "Magister's Mantle",
        "Magister's Gloves",
+       "Magister's Boots",
        "Magister's Belt",
-       "Magister's Leggings"
+       "Magister's Crown"
       ],
-      "weights_loss": 122.21,
+      "weights_loss": 144.19,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.8625
+      "round": 1,
+      "race_seed1": 0.8545
      },
      {
       "set": "Vestments of the Devout",
@@ -13808,12 +12940,12 @@
       "held": 0,
       "pieces": [
        "Devout Bracers",
-       "Devout Sandals"
+       "Devout Mantle"
       ],
-      "weights_loss": 27.83,
+      "weights_loss": 36.92,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9599
+      "round": 1,
+      "race_seed1": 0.9585
      },
      {
       "set": "Vestments of the Devout",
@@ -13821,13 +12953,13 @@
       "held": 0,
       "pieces": [
        "Devout Bracers",
-       "Devout Sandals",
-       "Devout Mantle"
+       "Devout Mantle",
+       "Devout Gloves"
       ],
-      "weights_loss": 45.4,
+      "weights_loss": 60.82,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9416
+      "round": 1,
+      "race_seed1": 0.9352
      },
      {
       "set": "Vestments of the Devout",
@@ -13835,15 +12967,15 @@
       "held": 0,
       "pieces": [
        "Devout Bracers",
-       "Devout Sandals",
        "Devout Mantle",
        "Devout Gloves",
+       "Devout Sandals",
        "Devout Belt"
       ],
-      "weights_loss": 95.31,
+      "weights_loss": 113.99,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.8903
+      "round": 1,
+      "race_seed1": 0.8837
      },
      {
       "set": "Vestments of the Devout",
@@ -13851,16 +12983,16 @@
       "held": 0,
       "pieces": [
        "Devout Bracers",
-       "Devout Sandals",
        "Devout Mantle",
        "Devout Gloves",
+       "Devout Sandals",
        "Devout Belt",
        "Devout Crown"
       ],
-      "weights_loss": 125.63,
+      "weights_loss": 145.0,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.8609
+      "round": 1,
+      "race_seed1": 0.8537
      },
      {
       "set": "Dreadmist Raiment",
@@ -13868,12 +13000,12 @@
       "held": 0,
       "pieces": [
        "Dreadmist Bracers",
-       "Dreadmist Sandals"
+       "Dreadmist Mantle"
       ],
-      "weights_loss": 27.84,
+      "weights_loss": 36.47,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9603
+      "round": 1,
+      "race_seed1": 0.9589
      },
      {
       "set": "Dreadmist Raiment",
@@ -13881,13 +13013,13 @@
       "held": 0,
       "pieces": [
        "Dreadmist Bracers",
-       "Dreadmist Sandals",
-       "Dreadmist Mantle"
+       "Dreadmist Mantle",
+       "Dreadmist Wraps"
       ],
-      "weights_loss": 45.41,
+      "weights_loss": 60.61,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9422
+      "round": 1,
+      "race_seed1": 0.9418
      },
      {
       "set": "Dreadmist Raiment",
@@ -13895,15 +13027,15 @@
       "held": 0,
       "pieces": [
        "Dreadmist Bracers",
-       "Dreadmist Sandals",
        "Dreadmist Mantle",
        "Dreadmist Wraps",
+       "Dreadmist Sandals",
        "Dreadmist Belt"
       ],
-      "weights_loss": 90.86,
+      "weights_loss": 113.22,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.8945
+      "round": 1,
+      "race_seed1": 0.8898
      },
      {
       "set": "Dreadmist Raiment",
@@ -13911,16 +13043,16 @@
       "held": 0,
       "pieces": [
        "Dreadmist Bracers",
-       "Dreadmist Sandals",
        "Dreadmist Mantle",
        "Dreadmist Wraps",
+       "Dreadmist Sandals",
        "Dreadmist Belt",
        "Dreadmist Mask"
       ],
-      "weights_loss": 121.18,
+      "weights_loss": 143.84,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.8648
+      "round": 1,
+      "race_seed1": 0.8598
      },
      {
       "set": "Wildheart Raiment",
@@ -13928,12 +13060,12 @@
       "held": 0,
       "pieces": [
        "Wildheart Bracers",
-       "Wildheart Boots"
+       "Wildheart Spaulders"
       ],
-      "weights_loss": 24.64,
+      "weights_loss": 33.57,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9636
+      "round": 1,
+      "race_seed1": 0.9619
      },
      {
       "set": "Wildheart Raiment",
@@ -13941,13 +13073,13 @@
       "held": 0,
       "pieces": [
        "Wildheart Bracers",
-       "Wildheart Boots",
-       "Wildheart Spaulders"
+       "Wildheart Spaulders",
+       "Wildheart Kilt"
       ],
-      "weights_loss": 42.21,
+      "weights_loss": 57.08,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9536
+      "round": 1,
+      "race_seed1": 0.9475
      },
      {
       "set": "Wildheart Raiment",
@@ -13955,14 +13087,14 @@
       "held": 0,
       "pieces": [
        "Wildheart Bracers",
-       "Wildheart Boots",
        "Wildheart Spaulders",
-       "Wildheart Kilt"
+       "Wildheart Kilt",
+       "Wildheart Gloves"
       ],
-      "weights_loss": 65.48,
+      "weights_loss": 81.03,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.929
+      "round": 1,
+      "race_seed1": 0.9232
      },
      {
       "set": "Wildheart Raiment",
@@ -13970,15 +13102,15 @@
       "held": 0,
       "pieces": [
        "Wildheart Bracers",
-       "Wildheart Boots",
        "Wildheart Spaulders",
        "Wildheart Kilt",
-       "Wildheart Gloves"
+       "Wildheart Gloves",
+       "Wildheart Boots"
       ],
-      "weights_loss": 89.04,
+      "weights_loss": 107.24,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9153
+      "round": 1,
+      "race_seed1": 0.9083
      },
      {
       "set": "Wildheart Raiment",
@@ -13986,193 +13118,416 @@
       "held": 0,
       "pieces": [
        "Wildheart Bracers",
-       "Wildheart Boots",
        "Wildheart Spaulders",
        "Wildheart Kilt",
        "Wildheart Gloves",
+       "Wildheart Boots",
        "Wildheart Belt"
       ],
-      "weights_loss": 115.39,
+      "weights_loss": 134.21,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.8876
+      "round": 1,
+      "race_seed1": 0.8817
      },
      {
       "set": "Shadowcraft Armor",
       "step": 2,
       "held": 0,
       "pieces": [
-       "Shadowcraft Boots",
-       "Shadowcraft Spaulders"
+       "Shadowcraft Spaulders",
+       "Shadowcraft Bracers"
       ],
-      "weights_loss": -0.2,
+      "weights_loss": 9.41,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.99
+      "round": 1,
+      "race_seed1": 0.9872
      },
      {
       "set": "Shadowcraft Armor",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Shadowcraft Boots",
        "Shadowcraft Spaulders",
-       "Shadowcraft Bracers"
+       "Shadowcraft Bracers",
+       "Shadowcraft Gloves"
       ],
-      "weights_loss": 1.12,
+      "weights_loss": 17.19,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9969
+      "round": 1,
+      "race_seed1": 0.9876
      },
      {
       "set": "Shadowcraft Armor",
       "step": 5,
       "held": 0,
       "pieces": [
-       "Shadowcraft Boots",
        "Shadowcraft Spaulders",
        "Shadowcraft Bracers",
        "Shadowcraft Gloves",
+       "Shadowcraft Boots",
        "Shadowcraft Belt"
       ],
-      "weights_loss": 19.23,
+      "weights_loss": 38.54,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9865
+      "round": 1,
+      "race_seed1": 0.9772
+     },
+     {
+      "set": "Spirit of Eskhandar",
+      "step": 2,
+      "held": 0,
+      "pieces": [
+       "Eskhandar's Right Claw",
+       "Eskhandar's Pelt"
+      ],
+      "weights_loss": 2.71,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9837
+     },
+     {
+      "set": "Spirit of Eskhandar",
+      "step": 3,
+      "held": 0,
+      "pieces": [
+       "Eskhandar's Right Claw",
+       "Eskhandar's Pelt",
+       "Eskhandar's Collar"
+      ],
+      "weights_loss": 15.24,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.983
      },
      {
       "set": "Feralheart Raiment",
-      "step": 5,
-      "held": 4,
+      "step": 2,
+      "held": 1,
       "pieces": [
-       "Feralheart Fists"
+       "Feralheart Epaulets"
       ],
-      "weights_loss": 7.19,
+      "weights_loss": 2.78,
       "raced": true,
-      "round": 2,
+      "round": 1,
       "race_seed1": 0.9928
      },
      {
       "set": "Feralheart Raiment",
-      "step": 6,
-      "held": 4,
+      "step": 3,
+      "held": 1,
       "pieces": [
+       "Feralheart Epaulets",
+       "Feralheart Bands"
+      ],
+      "weights_loss": 6.66,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9893
+     },
+     {
+      "set": "Feralheart Raiment",
+      "step": 4,
+      "held": 1,
+      "pieces": [
+       "Feralheart Epaulets",
+       "Feralheart Bands",
+       "Feralheart Fists"
+      ],
+      "weights_loss": 14.0,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9926
+     },
+     {
+      "set": "Feralheart Raiment",
+      "step": 5,
+      "held": 1,
+      "pieces": [
+       "Feralheart Epaulets",
+       "Feralheart Bands",
        "Feralheart Fists",
+       "Feralheart Walkers"
+      ],
+      "weights_loss": 24.34,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9824
+     },
+     {
+      "set": "Feralheart Raiment",
+      "step": 6,
+      "held": 1,
+      "pieces": [
+       "Feralheart Epaulets",
+       "Feralheart Bands",
+       "Feralheart Fists",
+       "Feralheart Walkers",
        "Feralheart Girdle"
       ],
-      "weights_loss": 16.79,
+      "weights_loss": 37.48,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9934
+      "round": 1,
+      "race_seed1": 0.9862
      },
      {
       "set": "Rotmender's Raiment",
       "step": 2,
       "held": 0,
       "pieces": [
-       "Rotmender's Treads",
-       "Rotmender's Gloves"
+       "Rotmender's Gloves",
+       "Rotmender's Treads"
       ],
-      "weights_loss": 39.22,
+      "weights_loss": 50.33,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9473
+      "round": 1,
+      "race_seed1": 0.9488
      },
      {
       "set": "Rotmender's Raiment",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Rotmender's Treads",
        "Rotmender's Gloves",
+       "Rotmender's Treads",
        "Rotmender's Sash"
       ],
-      "weights_loss": 65.57,
+      "weights_loss": 77.53,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9203
+      "round": 1,
+      "race_seed1": 0.9215
      },
      {
       "set": "Rotmender's Raiment",
       "step": 4,
       "held": 0,
       "pieces": [
-       "Rotmender's Treads",
        "Rotmender's Gloves",
+       "Rotmender's Treads",
        "Rotmender's Sash",
        "Rotmender's Leggings"
       ],
-      "weights_loss": 96.51,
+      "weights_loss": 109.27,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.8887
+      "round": 1,
+      "race_seed1": 0.8911
      },
      {
       "set": "Violet Sorcerer's Vestments",
       "step": 2,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Sandals",
-       "Violet Sorcerer's Mantle"
+       "Violet Sorcerer's Mantle",
+       "Violet Sorcerer's Wraps"
       ],
-      "weights_loss": 33.19,
+      "weights_loss": 45.07,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9545
+      "round": 1,
+      "race_seed1": 0.957
      },
      {
       "set": "Violet Sorcerer's Vestments",
       "step": 3,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Sandals",
        "Violet Sorcerer's Mantle",
-       "Violet Sorcerer's Wraps"
+       "Violet Sorcerer's Wraps",
+       "Violet Sorcerer's Sandals"
       ],
-      "weights_loss": 52.3,
+      "weights_loss": 71.5,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9343
+      "round": 1,
+      "race_seed1": 0.9297
      },
      {
       "set": "Violet Sorcerer's Vestments",
       "step": 4,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Sandals",
        "Violet Sorcerer's Mantle",
        "Violet Sorcerer's Wraps",
+       "Violet Sorcerer's Sandals",
        "Violet Sorcerer's Leggings"
       ],
-      "weights_loss": 83.24,
+      "weights_loss": 102.57,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.9031
+      "round": 1,
+      "race_seed1": 0.8991
      },
      {
       "set": "Violet Sorcerer's Vestments",
       "step": 5,
       "held": 0,
       "pieces": [
-       "Violet Sorcerer's Sandals",
        "Violet Sorcerer's Mantle",
        "Violet Sorcerer's Wraps",
+       "Violet Sorcerer's Sandals",
        "Violet Sorcerer's Leggings",
        "Violet Sorcerer's Robes"
       ],
-      "weights_loss": 125.22,
+      "weights_loss": 145.34,
       "raced": true,
-      "round": 2,
-      "race_seed1": 0.8606
+      "round": 1,
+      "race_seed1": 0.8568
+     },
+     {
+      "set": "Grovekeeper Eclipse",
+      "step": 2,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Shoulderpads",
+       "Grovekeeper Stompers"
+      ],
+      "weights_loss": 45.75,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9626
+     },
+     {
+      "set": "Grovekeeper Eclipse",
+      "step": 4,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Shoulderpads",
+       "Grovekeeper Stompers",
+       "Grovekeeper Cowl",
+       "Grovekeeper Trousers"
+      ],
+      "weights_loss": 106.66,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9078
+     },
+     {
+      "set": "Grovekeeper Ferocity",
+      "step": 2,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Sandals",
+       "Grovekeeper Mantle"
+      ],
+      "weights_loss": 7.34,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9911
+     },
+     {
+      "set": "Grovekeeper Ferocity",
+      "step": 4,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Sandals",
+       "Grovekeeper Mantle",
+       "Grovekeeper Antlers",
+       "Grovekeeper Kilt"
+      ],
+      "weights_loss": 24.06,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9807
+     },
+     {
+      "set": "Grovekeeper Raiment",
+      "step": 2,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Pauldrons",
+       "Grovekeeper Boots"
+      ],
+      "weights_loss": 46.38,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9492
+     },
+     {
+      "set": "Grovekeeper Raiment",
+      "step": 3,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Pauldrons",
+       "Grovekeeper Boots",
+       "Grovekeeper Cover"
+      ],
+      "weights_loss": 77.17,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9188
+     },
+     {
+      "set": "Grovekeeper Raiment",
+      "step": 4,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Pauldrons",
+       "Grovekeeper Boots",
+       "Grovekeeper Cover",
+       "Grovekeeper Legguards"
+      ],
+      "weights_loss": 108.29,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.8886
+     },
+     {
+      "set": "Grovekeeper Rage",
+      "step": 2,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Spaulders",
+       "Grovekeeper Leggings"
+      ],
+      "weights_loss": 13.2,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9824
+     },
+     {
+      "set": "Grovekeeper Rage",
+      "step": 3,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Spaulders",
+       "Grovekeeper Leggings",
+       "Grovekeeper Treads"
+      ],
+      "weights_loss": 29.23,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9715
+     },
+     {
+      "set": "Grovekeeper Rage",
+      "step": 4,
+      "held": 0,
+      "pieces": [
+       "Grovekeeper Spaulders",
+       "Grovekeeper Leggings",
+       "Grovekeeper Treads",
+       "Grovekeeper Headdress"
+      ],
+      "weights_loss": 48.97,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9602
+     },
+     {
+      "set": "Defias Enforcer's Garb",
+      "step": 2,
+      "held": 0,
+      "pieces": [
+       "Defias Enforcer's Shoulderpads",
+       "Defias Enforcer's Legguards"
+      ],
+      "weights_loss": 25.84,
+      "raced": true,
+      "round": 1,
+      "race_seed1": 0.9757
      }
     ],
     "no_bonus": [
      "Twilight Trappings",
      "Blessing of Kalimdor"
     ],
-    "taken": [
-     "Feralheart Raiment (4)"
-    ]
+    "taken": []
    },
    "enchants": {
     "slots": {
@@ -14183,7 +13538,7 @@
       "chosen_seed1": "Lesser Arcane Amalgamation",
       "race_seed1": {
        "Lesser Arcane Amalgamation": 1.0,
-       "Arcanum of Rapidity": 0.9936
+       "Arcanum of Rapidity": 0.9971
       }
      },
      "1": {
@@ -14193,13 +13548,13 @@
       "chosen_seed1": "Enchant Necklace - Agility"
      },
      "2": {
-      "item": "Feralheart Epaulets",
+      "item": "Twin Fang Mantle",
       "own": null,
       "stat_pick": null,
       "chosen_seed1": null
      },
      "3": {
-      "item": "Cape of the Black Baron",
+      "item": "Phantom Commander Cloak",
       "own": "Enchant Cloak - Lesser Agility",
       "stat_pick": "Enchant Cloak - Agility",
       "chosen_seed1": "Enchant Cloak - Agility"
@@ -14211,16 +13566,20 @@
       "chosen_seed1": "Enchant Chest - Greater Stats"
      },
      "5": {
-      "item": "Feralheart Bands",
+      "item": "Bands of the Abyss",
       "own": "Enchant Bracer - Superior Strength",
-      "stat_pick": "Enchant Bracer - Agility",
-      "chosen_seed1": "Enchant Bracer - Agility"
+      "stat_pick": "Enchant Bracer - Superior Agility",
+      "chosen_seed1": "Enchant Bracer - Superior Agility"
      },
      "6": {
       "item": "Timbermaw Brawlers",
       "own": "Enchant Bracer - Greater Agility",
       "stat_pick": "Enchant Gloves - Superior Strength",
-      "chosen_seed1": "Enchant Gloves - Superior Strength"
+      "chosen_seed1": "Enchant Gloves - Superior Strength",
+      "race_seed1": {
+       "Enchant Gloves - Superior Strength": 1.0,
+       "Enchant Gloves - Minor Haste": 0.9922
+      }
      },
      "8": {
       "item": "Warbear Woolies",
@@ -14229,11 +13588,11 @@
       "chosen_seed1": "Lesser Arcane Amalgamation",
       "race_seed1": {
        "Lesser Arcane Amalgamation": 1.0,
-       "Arcanum of Rapidity": 0.9936
+       "Arcanum of Rapidity": 0.9971
       }
      },
      "9": {
-      "item": "Feralheart Walkers",
+      "item": "Stillwater Striders",
       "own": "Enchant Bracer - Greater Agility",
       "stat_pick": "Enchant Bracer - Greater Agility",
       "chosen_seed1": "Enchant Bracer - Greater Agility"
@@ -14245,15 +13604,15 @@
       "chosen_seed1": "Enchant Weapon - Crusader",
       "race_seed1": {
        "Enchant Weapon - Crusader": 1.0,
-       "Enchant 2H Weapon - Lesser Impact": 0.9905,
-       "Enchant Gloves - Superior Agility": 0.9893,
-       "Enchant Weapon - Fiery Weapon": 0.9882,
-       "Enchant: Fiery Blaze": 0.9814,
-       "Enchant Weapon - Icy Chill": 0.9776,
-       "Enchant Weapon - Lifestealing": 0.9776,
-       "Enchant Weapon - Unholy Weapon": 0.9776,
-       "Enchant Weapon - Revelation": 0.9776,
-       "Enchant Weapon - Insight": 0.9773
+       "Enchant 2H Weapon - Lesser Impact": 0.9906,
+       "Enchant Gloves - Superior Agility": 0.9897,
+       "Enchant Weapon - Fiery Weapon": 0.9868,
+       "Enchant Weapon - Lifestealing": 0.9817,
+       "Enchant: Fiery Blaze": 0.9807,
+       "Enchant Weapon - Icy Chill": 0.9785,
+       "Enchant Weapon - Insight": 0.9783,
+       "Enchant Weapon - Unholy Weapon": 0.9781,
+       "Enchant Weapon - Revelation": 0.9781
       }
      }
     },
@@ -14267,8 +13626,20 @@
      {
       "slot": 6,
       "enchant": "Enchant Gloves - Superior Agility",
-      "gain_over_choice_seed1": 0.0015,
+      "gain_over_choice_seed1": 0.0016,
       "why": "Enchant Gloves - Superior Agility (+15): Classic's Temple of Ahn'Qiraj formula (the database: phase 1, no source; upstream's phase-1 rogue presets use it)"
+     },
+     {
+      "slot": 6,
+      "enchant": "Enchant Gloves - Fire Power",
+      "gain_over_choice_seed1": -0.0091,
+      "why": "Enchant Gloves - Fire Power: Classic's Temple of Ahn'Qiraj formula"
+     },
+     {
+      "slot": 6,
+      "enchant": "Enchant Gloves - Healing Power",
+      "gain_over_choice_seed1": -0.0095,
+      "why": "Enchant Gloves - Healing Power: Classic's Temple of Ahn'Qiraj formula"
      }
     ],
     "map": {
@@ -14282,6 +13653,142 @@
      "8": 1508,
      "9": 1887,
      "14": 1900
+    },
+    "confirm": {
+     "against": "druid-feral-combat-bis-nopvp.gear.json",
+     "fights": 12000,
+     "bar": 0.002,
+     "slots": {},
+     "hold": {
+      "raced": {
+       "0": [
+        226792,
+        1508
+       ],
+       "1": [
+        19491,
+        904
+       ],
+       "2": [
+        226790,
+        0
+       ],
+       "3": [
+        13340,
+        7667
+       ],
+       "4": [
+        252484,
+        1891
+       ],
+       "5": [
+        226788,
+        7656
+       ],
+       "6": [
+        19049,
+        2563
+       ],
+       "8": [
+        15065,
+        1508
+       ],
+       "9": [
+        226794,
+        1887
+       ],
+       "14": [
+        250619,
+        1900
+       ]
+      },
+      "stat": {
+       "0": [
+        226792,
+        1508
+       ],
+       "1": [
+        19491,
+        904
+       ],
+       "2": [
+        226790,
+        0
+       ],
+       "3": [
+        13340,
+        7667
+       ],
+       "4": [
+        252484,
+        1891
+       ],
+       "5": [
+        226788,
+        7656
+       ],
+       "6": [
+        19049,
+        2563
+       ],
+       "8": [
+        15065,
+        1508
+       ],
+       "9": [
+        226794,
+        1887
+       ],
+       "14": [
+        250619,
+        1900
+       ]
+      }
+     },
+     "raced_after": [
+      "all-slots",
+      "keep-sets-and-effects",
+      "all-slots, weights at the pick",
+      "previous, repaired",
+      "previous, repaired+trinkets",
+      "before the lane, repaired",
+      "before the lane, repaired+trinkets",
+      "the prebis set (as made)",
+      "known: wowtbc feral-dps-druid default",
+      "known: wowtbc feral-dps-druid default+trinkets",
+      "known: wowtbc feral-dps-druid default (as listed)",
+      "known: wowtbc feral-dps-druid realistic",
+      "known: wowtbc feral-dps-druid realistic+trinkets",
+      "known: wowtbc feral-dps-druid realistic (as listed)",
+      "known: wowhead druid-feral-bis-gear Overall BiS",
+      "known: wowhead druid-feral-bis-gear Overall BiS (as listed)",
+      "known: wowhead druid-feral-bis-gear-dps Recommended BiS",
+      "known: wowhead druid-feral-bis-gear-dps Recommended BiS+trinkets",
+      "known: wowhead druid-feral-bis-gear-dps Recommended BiS (as listed)",
+      "known: wowhead druid-feral-bis-gear-dps T0.5 BiS",
+      "known: wowhead druid-feral-bis-gear-dps T0.5 BiS+trinkets",
+      "known: wowhead druid-feral-bis-gear-dps T0.5 BiS (as listed)",
+      "known: wowhead druid-feral-bis-gear-dps True BiS",
+      "known: wowhead druid-feral-bis-gear-dps True BiS+trinkets",
+      "known: wowhead druid-feral-bis-gear-dps True BiS (as listed)",
+      "known: wowhead druid-feral-bis-gear-dps Hybrid BiS",
+      "known: wowhead druid-feral-bis-gear-dps Hybrid BiS+trinkets",
+      "known: wowhead druid-feral-bis-gear-dps Hybrid BiS (as listed)",
+      "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS",
+      "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS+trinkets",
+      "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS (as listed)",
+      "known: wowhead druid-feral-bis-gear-dps planner: True BiS",
+      "known: wowhead druid-feral-bis-gear-dps planner: True BiS+trinkets",
+      "known: wowhead druid-feral-bis-gear-dps planner: True BiS (as listed)",
+      "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS",
+      "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS+trinkets",
+      "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS (as listed)",
+      "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS",
+      "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS+trinkets",
+      "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS (as listed)",
+      "known: the full True BiS set, slot by slot without PvP",
+      "known: the full True BiS set, slot by slot without PvP+trinkets"
+     ]
     }
    },
    "kinds": {
@@ -14323,30 +13830,26 @@
      "dungeon_currency"
     ],
     "11": [
-     "quest",
-     "quest"
+     "new_raid"
     ],
     "12": [
      "quest",
      "quest"
     ],
     "13": [
+     "dungeon_drop_easy",
      "dungeon_drop_easy"
     ],
     "14": [
-     "craft"
+     "new_raid"
     ],
     "16": [
-     "craft",
-     "dungeon_drop"
+     "craft"
     ]
    },
    "marks": {
-    "14": {
-     "profession": "Blacksmithing",
-     "watch": [
-      "Death Lotus"
-     ]
+    "16": {
+     "profession": "Enchanting"
     }
    },
    "faction_alternatives": [],
@@ -14356,13 +13859,12 @@
      "Tarnished Undermine Reals": 175
     }
    },
-   "chosen_source": "a lower list's set",
-   "ladder_case": "the lower list's set as made",
-   "ladder": "the prebis set (as made): no item of the larger pool beat it on seed 2 (previous 1.0000 against 1.0000)",
+   "chosen_source": "a known positive: wowhead druid-feral-bis-gear-dps T0.5 BiS (https://www.wowhead.com/forever/guide/classes/druid/feral/bis-gear-dps), 2 items swapped into the pool by our rule, with the picker's raced trinkets",
+   "ladder_case": "own make",
    "picker_best": {
-    "name": "all-slots",
-    "seed1": 1.0,
-    "seed2": 0.9476
+    "name": "all-slots, weights at the pick",
+    "seed1": 1.0025,
+    "seed2": 1.0006
    },
    "known_positives": [
     {
@@ -14378,22 +13880,25 @@
       {
        "slot": 10,
        "from": "Don Julio's Band",
-       "to": "Band of the Cultist",
+       "to": "Loop of Lingering Echoes",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 14,
        "from": "The Unstoppable Force",
-       "to": "Legionite Glaive",
+       "to": "Strataspike",
        "how": "the best in the pool by the weights"
       }
      ],
      "scores": {
       "known: wowtbc feral-dps-druid default": {
-       "seed1": 1.0373
+       "seed1": 1.0149
+      },
+      "known: wowtbc feral-dps-druid default+trinkets": {
+       "seed1": 1.0141
       },
       "known: wowtbc feral-dps-druid default (as listed)": {
-       "seed1": 1.0338
+       "seed1": 1.0132
       }
      },
      "raced_as": "known: wowtbc feral-dps-druid default",
@@ -14437,7 +13942,7 @@
        "enchant": 1887
       },
       {
-       "id": 20721
+       "id": 278433
       },
       {
        "id": 272408
@@ -14449,7 +13954,7 @@
        "id": 280065
       },
       {
-       "id": 250619,
+       "id": 278614,
        "enchant": 1900
       },
       {},
@@ -14457,7 +13962,7 @@
        "id": 272427
       }
      ],
-     "seed1": 1.0373
+     "seed1": 1.0149
     },
     {
      "name": "wowtbc feral-dps-druid realistic",
@@ -14466,16 +13971,19 @@
       {
        "slot": 11,
        "from": "Magma Forged Band",
-       "to": "Band of the Cultist",
+       "to": "Loop of Lingering Echoes",
        "how": "the best in the pool by the weights"
       }
      ],
      "scores": {
       "known: wowtbc feral-dps-druid realistic": {
-       "seed1": 1.0036
+       "seed1": 0.9888
+      },
+      "known: wowtbc feral-dps-druid realistic+trinkets": {
+       "seed1": 0.9882
       },
       "known: wowtbc feral-dps-druid realistic (as listed)": {
-       "seed1": 0.9984
+       "seed1": 0.9869
       }
      },
      "raced_as": "known: wowtbc feral-dps-druid realistic",
@@ -14522,7 +14030,7 @@
        "id": 272408
       },
       {
-       "id": 20721
+       "id": 278433
       },
       {
        "id": 13965
@@ -14539,7 +14047,7 @@
        "id": 272427
       }
      ],
-     "seed1": 1.0036
+     "seed1": 0.9888
     },
     {
      "name": "wowhead druid-feral-bis-gear Overall BiS",
@@ -14560,13 +14068,13 @@
       {
        "slot": 2,
        "from": "item 271526 (not in the database)",
-       "to": "Grovekeeper Mantle",
+       "to": "Twin Fang Mantle",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 3,
        "from": "item 268253 (not in the database)",
-       "to": "Cape of the Black Baron",
+       "to": "Phantom Commander Cloak",
        "how": "the best in the pool by the weights"
       },
       {
@@ -14578,7 +14086,7 @@
       {
        "slot": 5,
        "from": "item 244576 (not in the database)",
-       "to": "Bracers of the Eclipse",
+       "to": "Bands of the Abyss",
        "how": "the best in the pool by the weights"
       },
       {
@@ -14602,19 +14110,19 @@
       {
        "slot": 9,
        "from": "item 268261 (not in the database)",
-       "to": "Swiftwalker Boots",
+       "to": "Stillwater Striders",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 10,
        "from": "item 268249 (not in the database)",
-       "to": "Cutthroat's Signet",
+       "to": "Loop of Lingering Echoes",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 11,
        "from": "item 281029 (not in the database)",
-       "to": "Band of the Cultist",
+       "to": "Ring of Last Light",
        "how": "the best in the pool by the weights"
       },
       {
@@ -14626,13 +14134,13 @@
       {
        "slot": 13,
        "from": "item 270175 (not in the database)",
-       "to": "Behemoth Bones",
+       "to": "Bolt's Charged Eyeball",
        "how": "the picker's trinket"
       },
       {
        "slot": 14,
        "from": "item 268215 (not in the database)",
-       "to": "Greenhammer",
+       "to": "Deepscar Knucklebreaker",
        "how": "the best in the pool by the weights"
       },
       {
@@ -14644,10 +14152,10 @@
      ],
      "scores": {
       "known: wowhead druid-feral-bis-gear Overall BiS": {
-       "seed1": 0.9923
+       "seed1": 0.993
       },
       "known: wowhead druid-feral-bis-gear Overall BiS (as listed)": {
-       "seed1": 0.9837
+       "seed1": 0.9851
       }
      },
      "raced_as": "known: wowhead druid-feral-bis-gear Overall BiS",
@@ -14661,10 +14169,10 @@
        "enchant": 904
       },
       {
-       "id": 273890
+       "id": 278660
       },
       {
-       "id": 13340,
+       "id": 278259,
        "enchant": 7667
       },
       {
@@ -14672,7 +14180,7 @@
        "enchant": 1891
       },
       {
-       "id": 18375,
+       "id": 278435,
        "enchant": 7656
       },
       {
@@ -14687,23 +14195,23 @@
        "enchant": 1508
       },
       {
-       "id": 12553,
+       "id": 278930,
        "enchant": 1887
       },
       {
-       "id": 272408
+       "id": 278433
       },
       {
-       "id": 20721
+       "id": 278311
       },
       {
        "id": 13965
       },
       {
-       "id": 280065
+       "id": 280032
       },
       {
-       "id": 279261,
+       "id": 278555,
        "enchant": 1900
       },
       {},
@@ -14711,7 +14219,7 @@
        "id": 23197
       }
      ],
-     "seed1": 0.9923
+     "seed1": 0.993
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps Recommended BiS",
@@ -14720,25 +14228,28 @@
       {
        "slot": 11,
        "from": "Don Julio's Band",
-       "to": "Band of the Cultist",
+       "to": "Loop of Lingering Echoes",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 14,
        "from": "The Unstoppable Force",
-       "to": "Legionite Glaive",
+       "to": "Strataspike",
        "how": "the best in the pool by the weights"
       }
      ],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps Recommended BiS": {
-       "seed1": 1.0441
+       "seed1": 1.0205
+      },
+      "known: wowhead druid-feral-bis-gear-dps Recommended BiS+trinkets": {
+       "seed1": 1.0211
       },
       "known: wowhead druid-feral-bis-gear-dps Recommended BiS (as listed)": {
-       "seed1": 1.0434
+       "seed1": 1.0178
       }
      },
-     "raced_as": "known: wowhead druid-feral-bis-gear-dps Recommended BiS",
+     "raced_as": "known: wowhead druid-feral-bis-gear-dps Recommended BiS+trinkets",
      "items": [
       {
        "id": 12587,
@@ -14782,16 +14293,16 @@
        "id": 272408
       },
       {
-       "id": 20721
+       "id": 278433
       },
       {
        "id": 13965
       },
       {
-       "id": 280065
+       "id": 280032
       },
       {
-       "id": 250619,
+       "id": 278614,
        "enchant": 1900
       },
       {},
@@ -14799,7 +14310,7 @@
        "id": 220606
       }
      ],
-     "seed1": 1.0441
+     "seed1": 1.0211
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps T0.5 BiS",
@@ -14808,27 +14319,31 @@
       {
        "slot": 11,
        "from": "Don Julio's Band",
-       "to": "Band of the Cultist",
+       "to": "Loop of Lingering Echoes",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 14,
        "from": "The Unstoppable Force",
-       "to": "Legionite Glaive",
+       "to": "Strataspike",
        "how": "the best in the pool by the weights"
       }
      ],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps T0.5 BiS": {
-       "seed1": 1.0555,
-       "seed2": 1.0
+       "seed1": 1.0319,
+       "seed2": 1.0318
+      },
+      "known: wowhead druid-feral-bis-gear-dps T0.5 BiS+trinkets": {
+       "seed1": 1.0319,
+       "seed2": 1.0324
       },
       "known: wowhead druid-feral-bis-gear-dps T0.5 BiS (as listed)": {
-       "seed1": 1.0525,
-       "seed2": 0.9967
+       "seed1": 1.0308,
+       "seed2": 1.0312
       }
      },
-     "raced_as": "known: wowhead druid-feral-bis-gear-dps T0.5 BiS",
+     "raced_as": "known: wowhead druid-feral-bis-gear-dps T0.5 BiS+trinkets",
      "items": [
       {
        "id": 226792,
@@ -14872,16 +14387,16 @@
        "id": 272408
       },
       {
-       "id": 20721
+       "id": 278433
       },
       {
        "id": 13965
       },
       {
-       "id": 280065
+       "id": 280032
       },
       {
-       "id": 250619,
+       "id": 278614,
        "enchant": 1900
       },
       {},
@@ -14889,8 +14404,8 @@
        "id": 220606
       }
      ],
-     "seed1": 1.0555,
-     "seed2": 1.0
+     "seed1": 1.0319,
+     "seed2": 1.0324
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps True BiS",
@@ -14899,13 +14414,13 @@
       {
        "slot": 2,
        "from": "Theramore Pauldrons",
-       "to": "Grovekeeper Mantle",
+       "to": "Twin Fang Mantle",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 5,
        "from": "Forest Stalker's Bracers",
-       "to": "Bracers of the Eclipse",
+       "to": "Bands of the Abyss",
        "how": "the best in the pool by the weights"
       },
       {
@@ -14917,25 +14432,28 @@
       {
        "slot": 11,
        "from": "Don Julio's Band",
-       "to": "Band of the Cultist",
+       "to": "Loop of Lingering Echoes",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 14,
        "from": "The Unstoppable Force",
-       "to": "Legionite Glaive",
+       "to": "Strataspike",
        "how": "the best in the pool by the weights"
       }
      ],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps True BiS": {
-       "seed1": 1.0319
+       "seed1": 1.0137
+      },
+      "known: wowhead druid-feral-bis-gear-dps True BiS+trinkets": {
+       "seed1": 1.0139
       },
       "known: wowhead druid-feral-bis-gear-dps True BiS (as listed)": {
-       "seed1": 1.0272
+       "seed1": 1.0111
       }
      },
-     "raced_as": "known: wowhead druid-feral-bis-gear-dps True BiS",
+     "raced_as": "known: wowhead druid-feral-bis-gear-dps True BiS+trinkets",
      "items": [
       {
        "id": 226792,
@@ -14946,7 +14464,7 @@
        "enchant": 904
       },
       {
-       "id": 273890
+       "id": 278660
       },
       {
        "id": 13340,
@@ -14957,7 +14475,7 @@
        "enchant": 1891
       },
       {
-       "id": 18375,
+       "id": 278435,
        "enchant": 7656
       },
       {
@@ -14979,16 +14497,16 @@
        "id": 272408
       },
       {
-       "id": 20721
+       "id": 278433
       },
       {
        "id": 13965
       },
       {
-       "id": 280065
+       "id": 280032
       },
       {
-       "id": 250619,
+       "id": 278614,
        "enchant": 1900
       },
       {},
@@ -14996,7 +14514,7 @@
        "id": 220606
       }
      ],
-     "seed1": 1.0319
+     "seed1": 1.0139
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps Hybrid BiS",
@@ -15005,25 +14523,28 @@
       {
        "slot": 11,
        "from": "Don Julio's Band",
-       "to": "Band of the Cultist",
+       "to": "Loop of Lingering Echoes",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 14,
        "from": "The Unstoppable Force",
-       "to": "Legionite Glaive",
+       "to": "Strataspike",
        "how": "the best in the pool by the weights"
       }
      ],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps Hybrid BiS": {
-       "seed1": 0.9981
+       "seed1": 0.9757
+      },
+      "known: wowhead druid-feral-bis-gear-dps Hybrid BiS+trinkets": {
+       "seed1": 0.9765
       },
       "known: wowhead druid-feral-bis-gear-dps Hybrid BiS (as listed)": {
-       "seed1": 0.9832
+       "seed1": 0.9685
       }
      },
-     "raced_as": "known: wowhead druid-feral-bis-gear-dps Hybrid BiS",
+     "raced_as": "known: wowhead druid-feral-bis-gear-dps Hybrid BiS+trinkets",
      "items": [
       {
        "id": 226801,
@@ -15067,16 +14588,16 @@
        "id": 272408
       },
       {
-       "id": 20721
+       "id": 278433
       },
       {
        "id": 13965
       },
       {
-       "id": 280065
+       "id": 280032
       },
       {
-       "id": 250619,
+       "id": 278614,
        "enchant": 1900
       },
       {},
@@ -15084,7 +14605,7 @@
        "id": 220606
       }
      ],
-     "seed1": 0.9981
+     "seed1": 0.9765
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps planner: Hybrid BiS",
@@ -15093,25 +14614,28 @@
       {
        "slot": 11,
        "from": "Don Julio's Band",
-       "to": "Band of the Cultist",
+       "to": "Loop of Lingering Echoes",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 14,
        "from": "The Unstoppable Force",
-       "to": "Legionite Glaive",
+       "to": "Strataspike",
        "how": "the best in the pool by the weights"
       }
      ],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS": {
-       "seed1": 0.9981
+       "seed1": 0.9757
+      },
+      "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS+trinkets": {
+       "seed1": 0.9765
       },
       "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS (as listed)": {
-       "seed1": 0.9832
+       "seed1": 0.9685
       }
      },
-     "raced_as": "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS",
+     "raced_as": "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS+trinkets",
      "items": [
       {
        "id": 226801,
@@ -15155,16 +14679,16 @@
        "id": 272408
       },
       {
-       "id": 20721
+       "id": 278433
       },
       {
        "id": 13965
       },
       {
-       "id": 280065
+       "id": 280032
       },
       {
-       "id": 250619,
+       "id": 278614,
        "enchant": 1900
       },
       {},
@@ -15172,7 +14696,7 @@
        "id": 220606
       }
      ],
-     "seed1": 0.9981
+     "seed1": 0.9765
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps planner: True BiS",
@@ -15181,13 +14705,13 @@
       {
        "slot": 2,
        "from": "Theramore Pauldrons",
-       "to": "Grovekeeper Mantle",
+       "to": "Twin Fang Mantle",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 5,
        "from": "Forest Stalker's Bracers",
-       "to": "Bracers of the Eclipse",
+       "to": "Bands of the Abyss",
        "how": "the best in the pool by the weights"
       },
       {
@@ -15199,25 +14723,28 @@
       {
        "slot": 11,
        "from": "Don Julio's Band",
-       "to": "Band of the Cultist",
+       "to": "Loop of Lingering Echoes",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 14,
        "from": "The Unstoppable Force",
-       "to": "Legionite Glaive",
+       "to": "Strataspike",
        "how": "the best in the pool by the weights"
       }
      ],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps planner: True BiS": {
-       "seed1": 1.0319
+       "seed1": 1.0137
+      },
+      "known: wowhead druid-feral-bis-gear-dps planner: True BiS+trinkets": {
+       "seed1": 1.0139
       },
       "known: wowhead druid-feral-bis-gear-dps planner: True BiS (as listed)": {
-       "seed1": 1.0272
+       "seed1": 1.0111
       }
      },
-     "raced_as": "known: wowhead druid-feral-bis-gear-dps planner: True BiS",
+     "raced_as": "known: wowhead druid-feral-bis-gear-dps planner: True BiS+trinkets",
      "items": [
       {
        "id": 226792,
@@ -15228,7 +14755,7 @@
        "enchant": 904
       },
       {
-       "id": 273890
+       "id": 278660
       },
       {
        "id": 13340,
@@ -15239,7 +14766,7 @@
        "enchant": 1891
       },
       {
-       "id": 18375,
+       "id": 278435,
        "enchant": 7656
       },
       {
@@ -15261,16 +14788,16 @@
        "id": 272408
       },
       {
-       "id": 20721
+       "id": 278433
       },
       {
        "id": 13965
       },
       {
-       "id": 280065
+       "id": 280032
       },
       {
-       "id": 250619,
+       "id": 278614,
        "enchant": 1900
       },
       {},
@@ -15278,7 +14805,7 @@
        "id": 220606
       }
      ],
-     "seed1": 1.0319
+     "seed1": 1.0139
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps planner: T0.5 BiS",
@@ -15287,27 +14814,31 @@
       {
        "slot": 11,
        "from": "Don Julio's Band",
-       "to": "Band of the Cultist",
+       "to": "Loop of Lingering Echoes",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 14,
        "from": "The Unstoppable Force",
-       "to": "Legionite Glaive",
+       "to": "Strataspike",
        "how": "the best in the pool by the weights"
       }
      ],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS": {
-       "seed1": 1.0555,
-       "seed2": 1.0
+       "seed1": 1.0319,
+       "seed2": 1.0318
+      },
+      "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS+trinkets": {
+       "seed1": 1.0319,
+       "seed2": 1.0324
       },
       "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS (as listed)": {
-       "seed1": 1.0525,
-       "seed2": 0.9967
+       "seed1": 1.0308,
+       "seed2": 1.0312
       }
      },
-     "raced_as": "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS",
+     "raced_as": "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS+trinkets",
      "items": [
       {
        "id": 226792,
@@ -15351,16 +14882,16 @@
        "id": 272408
       },
       {
-       "id": 20721
+       "id": 278433
       },
       {
        "id": 13965
       },
       {
-       "id": 280065
+       "id": 280032
       },
       {
-       "id": 250619,
+       "id": 278614,
        "enchant": 1900
       },
       {},
@@ -15368,8 +14899,8 @@
        "id": 220606
       }
      ],
-     "seed1": 1.0555,
-     "seed2": 1.0
+     "seed1": 1.0319,
+     "seed2": 1.0324
     },
     {
      "name": "wowhead druid-feral-bis-gear-dps planner: Recommended BiS",
@@ -15378,25 +14909,28 @@
       {
        "slot": 11,
        "from": "Don Julio's Band",
-       "to": "Band of the Cultist",
+       "to": "Loop of Lingering Echoes",
        "how": "the best in the pool by the weights"
       },
       {
        "slot": 14,
        "from": "The Unstoppable Force",
-       "to": "Legionite Glaive",
+       "to": "Strataspike",
        "how": "the best in the pool by the weights"
       }
      ],
      "scores": {
       "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS": {
-       "seed1": 1.0441
+       "seed1": 1.0205
+      },
+      "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS+trinkets": {
+       "seed1": 1.0211
       },
       "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS (as listed)": {
-       "seed1": 1.0434
+       "seed1": 1.0178
       }
      },
-     "raced_as": "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS",
+     "raced_as": "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS+trinkets",
      "items": [
       {
        "id": 12587,
@@ -15440,16 +14974,16 @@
        "id": 272408
       },
       {
-       "id": 20721
+       "id": 278433
       },
       {
        "id": 13965
       },
       {
-       "id": 280065
+       "id": 280032
       },
       {
-       "id": 250619,
+       "id": 278614,
        "enchant": 1900
       },
       {},
@@ -15457,7 +14991,7 @@
        "id": 220606
       }
      ],
-     "seed1": 1.0441
+     "seed1": 1.0211
     },
     {
      "name": "the full True BiS set, slot by slot without PvP",
@@ -15472,24 +15006,28 @@
       {
        "slot": 11,
        "from": "Don Julio's Band",
-       "to": "Band of the Cultist",
+       "to": "Loop of Lingering Echoes",
        "how": "the PvP rule"
       },
       {
        "slot": 14,
        "from": "The Unstoppable Force",
-       "to": "Legionite Glaive",
+       "to": "Strataspike",
        "how": "the PvP rule"
       }
      ],
      "swapped": [],
      "scores": {
       "known: the full True BiS set, slot by slot without PvP": {
-       "seed1": 1.0555,
-       "seed2": 1.0
+       "seed1": 1.0319,
+       "seed2": 1.0318
+      },
+      "known: the full True BiS set, slot by slot without PvP+trinkets": {
+       "seed1": 1.0319,
+       "seed2": 1.0324
       }
      },
-     "raced_as": "known: the full True BiS set, slot by slot without PvP",
+     "raced_as": "known: the full True BiS set, slot by slot without PvP+trinkets",
      "items": [
       {
        "id": 226792,
@@ -15533,16 +15071,16 @@
        "id": 272408
       },
       {
-       "id": 20721
+       "id": 278433
       },
       {
        "id": 13965
       },
       {
-       "id": 280065
+       "id": 280032
       },
       {
-       "id": 250619,
+       "id": 278614,
        "enchant": 1900
       },
       {},
@@ -15550,135 +15088,179 @@
        "id": 220606
       }
      ],
-     "seed1": 1.0555,
-     "seed2": 1.0
+     "seed1": 1.0319,
+     "seed2": 1.0324
     }
    ],
    "competitors": {
     "all-slots": {
      "seed1": 1.0,
-     "seed2": 0.9476
+     "seed2": 1.0
     },
     "keep-sets-and-effects": {
-     "seed1": 0.9923
+     "seed1": 0.993
     },
-    "previous": {
-     "seed1": 1.0555,
-     "seed2": 1.0
+    "all-slots, weights at the pick": {
+     "seed1": 1.0025,
+     "seed2": 1.0006
+    },
+    "previous, repaired": {
+     "seed1": 1.0197
+    },
+    "previous, repaired+trinkets": {
+     "seed1": 1.0205
     },
     "before the lane, repaired": {
-     "seed1": 1.0204
+     "seed1": 1.0197
     },
     "before the lane, repaired+trinkets": {
-     "seed1": 1.0216
+     "seed1": 1.0205
     },
     "the prebis set (as made)": {
-     "seed1": 1.0555,
-     "seed2": 1.0
+     "seed1": 1.0136
     },
     "known: wowtbc feral-dps-druid default": {
-     "seed1": 1.0373
+     "seed1": 1.0149
+    },
+    "known: wowtbc feral-dps-druid default+trinkets": {
+     "seed1": 1.0141
     },
     "known: wowtbc feral-dps-druid default (as listed)": {
-     "seed1": 1.0338
+     "seed1": 1.0132
     },
     "known: wowtbc feral-dps-druid realistic": {
-     "seed1": 1.0036
+     "seed1": 0.9888
+    },
+    "known: wowtbc feral-dps-druid realistic+trinkets": {
+     "seed1": 0.9882
     },
     "known: wowtbc feral-dps-druid realistic (as listed)": {
-     "seed1": 0.9984
+     "seed1": 0.9869
     },
     "known: wowhead druid-feral-bis-gear Overall BiS": {
-     "seed1": 0.9923
+     "seed1": 0.993
     },
     "known: wowhead druid-feral-bis-gear Overall BiS (as listed)": {
-     "seed1": 0.9837
+     "seed1": 0.9851
     },
     "known: wowhead druid-feral-bis-gear-dps Recommended BiS": {
-     "seed1": 1.0441
+     "seed1": 1.0205
+    },
+    "known: wowhead druid-feral-bis-gear-dps Recommended BiS+trinkets": {
+     "seed1": 1.0211
     },
     "known: wowhead druid-feral-bis-gear-dps Recommended BiS (as listed)": {
-     "seed1": 1.0434
+     "seed1": 1.0178
     },
     "known: wowhead druid-feral-bis-gear-dps T0.5 BiS": {
-     "seed1": 1.0555,
-     "seed2": 1.0
+     "seed1": 1.0319,
+     "seed2": 1.0318
+    },
+    "known: wowhead druid-feral-bis-gear-dps T0.5 BiS+trinkets": {
+     "seed1": 1.0319,
+     "seed2": 1.0324
     },
     "known: wowhead druid-feral-bis-gear-dps T0.5 BiS (as listed)": {
-     "seed1": 1.0525,
-     "seed2": 0.9967
+     "seed1": 1.0308,
+     "seed2": 1.0312
     },
     "known: wowhead druid-feral-bis-gear-dps True BiS": {
-     "seed1": 1.0319
+     "seed1": 1.0137
+    },
+    "known: wowhead druid-feral-bis-gear-dps True BiS+trinkets": {
+     "seed1": 1.0139
     },
     "known: wowhead druid-feral-bis-gear-dps True BiS (as listed)": {
-     "seed1": 1.0272
+     "seed1": 1.0111
     },
     "known: wowhead druid-feral-bis-gear-dps Hybrid BiS": {
-     "seed1": 0.9981
+     "seed1": 0.9757
+    },
+    "known: wowhead druid-feral-bis-gear-dps Hybrid BiS+trinkets": {
+     "seed1": 0.9765
     },
     "known: wowhead druid-feral-bis-gear-dps Hybrid BiS (as listed)": {
-     "seed1": 0.9832
+     "seed1": 0.9685
     },
     "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS": {
-     "seed1": 0.9981
+     "seed1": 0.9757
+    },
+    "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS+trinkets": {
+     "seed1": 0.9765
     },
     "known: wowhead druid-feral-bis-gear-dps planner: Hybrid BiS (as listed)": {
-     "seed1": 0.9832
+     "seed1": 0.9685
     },
     "known: wowhead druid-feral-bis-gear-dps planner: True BiS": {
-     "seed1": 1.0319
+     "seed1": 1.0137
+    },
+    "known: wowhead druid-feral-bis-gear-dps planner: True BiS+trinkets": {
+     "seed1": 1.0139
     },
     "known: wowhead druid-feral-bis-gear-dps planner: True BiS (as listed)": {
-     "seed1": 1.0272
+     "seed1": 1.0111
     },
     "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS": {
-     "seed1": 1.0555,
-     "seed2": 1.0
+     "seed1": 1.0319,
+     "seed2": 1.0318
+    },
+    "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS+trinkets": {
+     "seed1": 1.0319,
+     "seed2": 1.0324
     },
     "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS (as listed)": {
-     "seed1": 1.0525,
-     "seed2": 0.9967
+     "seed1": 1.0308,
+     "seed2": 1.0312
     },
     "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS": {
-     "seed1": 1.0441
+     "seed1": 1.0205
+    },
+    "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS+trinkets": {
+     "seed1": 1.0211
     },
     "known: wowhead druid-feral-bis-gear-dps planner: Recommended BiS (as listed)": {
-     "seed1": 1.0434
+     "seed1": 1.0178
     },
     "known: the full True BiS set, slot by slot without PvP": {
-     "seed1": 1.0555,
-     "seed2": 1.0
+     "seed1": 1.0319,
+     "seed2": 1.0318
+    },
+    "known: the full True BiS set, slot by slot without PvP+trinkets": {
+     "seed1": 1.0319,
+     "seed2": 1.0324
     }
    },
    "bases": {
     "seed1": "all-slots",
-    "seed2": "previous"
+    "seed2": "all-slots"
    },
    "reweigh": {
     "weights_at_pick": {
-     "PseudoStatMainHandDps": 2.4253,
-     "StatAgility": 0.7403,
-     "StatArmorPenetration": 0.0848,
-     "StatAttackPower": 0.2721,
-     "StatCritRating": 0.5692,
-     "StatExpertiseRating": 0.5848,
-     "StatFeralAttackPower": 0.2721,
-     "StatHasteRating": 0.2197,
-     "StatHitRating": 0.5966,
-     "StatIntellect": 0.0007,
-     "StatSpellPiercing": 0.0083,
-     "StatSpirit": 0.0002,
-     "StatStrength": 0.6804
+     "PseudoStatMainHandDps": 2.4447,
+     "StatAgility": 0.7577,
+     "StatArmorPenetration": 0.0903,
+     "StatAttackPower": 0.274,
+     "StatCritRating": 0.5787,
+     "StatExpertiseRating": 0.5159,
+     "StatFeralAttackPower": 0.274,
+     "StatFireDamage": 0.0549,
+     "StatHasteRating": 0.2506,
+     "StatHitRating": 0.5434,
+     "StatIntellect": 0.0013,
+     "StatSpellDamage": 0.0549,
+     "StatSpellPiercing": 0.0259,
+     "StatStrength": 0.6577
     },
-    "variants": []
+    "variants": [
+     "all-slots, weights at the pick"
+    ]
    },
    "hit": {
     "hits": {
-     "melee_main_hand": 6,
+     "melee_main_hand": 5,
      "melee_off_hand": 0,
-     "ranged": 6,
-     "spell": 6
+     "ranged": 5,
+     "spell": 5
     },
     "caps": {
      "melee": 8.0,
@@ -15689,7 +15271,7 @@
     "used": [
      {
       "hit": "melee_main_hand",
-      "value": 6,
+      "value": 5,
       "cap": 8.0
      }
     ],
@@ -15717,17 +15299,15 @@
    },
    "budget": "default",
    "confirm_margin": {
-    "over": "previous",
+    "over": "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS+trinkets",
     "margin": 0.0,
     "same_items": true,
     "close_call": false
    },
    "guard": {
-    "new_dps": 995.88,
-    "previous_dps": 962.88,
+    "new_dps": 1018.4,
+    "previous_dps": 1005.66,
     "repaired_slots": [
-     2,
-     6,
      11
     ]
    },
@@ -15739,144 +15319,70 @@
      {
       "swap": "Heart of Wyrmthalak @12",
       "round": 1,
-      "race_seed1": 0.9965
+      "race_seed1": 0.9946
      },
      {
       "swap": "Heart of Wyrmthalak @13",
       "round": 1,
-      "race_seed1": 0.9991
+      "race_seed1": 0.9984
      },
      {
       "swap": "Hand of Justice @12",
       "round": 1,
-      "race_seed1": 0.9959
+      "race_seed1": 0.9942
      },
      {
       "swap": "Hand of Justice @13",
       "round": 1,
-      "race_seed1": 0.9977
+      "race_seed1": 0.9973
      },
      {
       "swap": "Vigilance Charm @12",
       "round": 1,
-      "race_seed1": 0.9948
+      "race_seed1": 0.993
      },
      {
       "swap": "Vigilance Charm @13",
-      "round": 1,
-      "race_seed1": 0.9977
-     },
-     {
-      "swap": "Frozen Heart of the Mountain @12",
-      "round": 1,
-      "race_seed1": 0.9933
-     },
-     {
-      "swap": "Frozen Heart of the Mountain @13",
-      "round": 1,
-      "race_seed1": 0.9959
-     },
-     {
-      "swap": "Smolderweb's Eye @12",
-      "round": 1,
-      "race_seed1": 0.9943
-     },
-     {
-      "swap": "Smolderweb's Eye @13",
       "round": 1,
       "race_seed1": 0.9968
      },
      {
-      "swap": "Molten Heart of the Mountain @12",
-      "round": 1,
-      "race_seed1": 0.9926
-     },
-     {
-      "swap": "Molten Heart of the Mountain @13",
-      "round": 1,
-      "race_seed1": 0.9954
-     },
-     {
-      "swap": "Ironfoe @14",
-      "round": 1,
-      "race_seed1": 1.0007,
-      "race_seed2": 1.0013
-     },
-     {
-      "swap": "Talons of Wrath @16",
-      "round": 1,
-      "race_seed1": 1.0
-     },
-     {
-      "swap": "Heart of Wyrmthalak @12",
-      "round": 2,
-      "race_seed1": 0.9967
-     },
-     {
-      "swap": "Heart of Wyrmthalak @13",
-      "round": 2,
-      "race_seed1": 1.001,
-      "race_seed2": 0.9993
-     },
-     {
-      "swap": "Hand of Justice @12",
-      "round": 2,
-      "race_seed1": 0.9954
-     },
-     {
-      "swap": "Hand of Justice @13",
-      "round": 2,
-      "race_seed1": 0.9992
-     },
-     {
-      "swap": "Vigilance Charm @12",
-      "round": 2,
-      "race_seed1": 0.9945
-     },
-     {
-      "swap": "Vigilance Charm @13",
-      "round": 2,
-      "race_seed1": 0.9977
-     },
-     {
       "swap": "Frozen Heart of the Mountain @12",
-      "round": 2,
-      "race_seed1": 0.993
+      "round": 1,
+      "race_seed1": 0.9912
      },
      {
       "swap": "Frozen Heart of the Mountain @13",
-      "round": 2,
-      "race_seed1": 0.9962
+      "round": 1,
+      "race_seed1": 0.9952
      },
      {
       "swap": "Smolderweb's Eye @12",
-      "round": 2,
-      "race_seed1": 0.993
+      "round": 1,
+      "race_seed1": 0.9918
      },
      {
       "swap": "Smolderweb's Eye @13",
-      "round": 2,
-      "race_seed1": 0.9963
+      "round": 1,
+      "race_seed1": 0.9962
      },
      {
       "swap": "Molten Heart of the Mountain @12",
-      "round": 2,
-      "race_seed1": 0.9923
+      "round": 1,
+      "race_seed1": 0.9917
      },
      {
       "swap": "Molten Heart of the Mountain @13",
-      "round": 2,
-      "race_seed1": 0.9955
+      "round": 1,
+      "race_seed1": 0.9952
      },
      {
       "swap": "Talons of Wrath @16",
-      "round": 2,
+      "round": 1,
       "race_seed1": 1.0
      }
     ],
-    "taken": [
-     "Ironfoe @14"
-    ],
+    "taken": [],
     "candidates": [
      {
       "name": "Heart of Wyrmthalak",
@@ -15924,40 +15430,8 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "55fd2e32b3de",
-   "minutes": 7.9,
-   "guard_version": "guard-2026-11-24b",
-   "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp e22927545249, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
-   "enchant_ties": {
-    "14": [
-     {
-      "enchant": 1900,
-      "name": "the shown enchant",
-      "gains": [
-       0.0,
-       0.0
-      ]
-     },
-     {
-      "enchant": 1896,
-      "name": "Enchant 2H Weapon - Superior Impact",
-      "gains": [
-       0.00102,
-       0.00084
-      ]
-     },
-     {
-      "enchant": 2646,
-      "name": "Enchant 2H Weapon - Agility",
-      "gains": [
-       -0.00092,
-       -0.00106
-      ]
-     }
-    ]
-   },
-   "enchant_optional": [],
-   "enchant_ties_scope": "the slots that differ from the main set; the rest carry the main set's"
+   "maker_fp": "a8d48fff2282",
+   "minutes": 5.2
   },
   "dungeon-alliance": {
    "list": "Easy Pre-BiS",
@@ -23965,7 +23439,7 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "32a73c8b3223",
+   "maker_fp": "a8d48fff2282",
    "minutes": 0.0,
    "made_set_slots": [],
    "guard_version": "guard-2026-11-24b",
@@ -23990,7 +23464,7 @@
   },
   "bis-rank": {
    "list": "True BiS",
-   "rules": "lists-2026-11-25",
+   "rules": "lists-2026-12-11",
    "entry": "feral-cat-dps",
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-bis-rank.gear.json",
    "date": "2026-11-28",
@@ -24060,19 +23534,21 @@
     "known: wowhead druid-feral-bis-gear-dps planner: T0.5 BiS": 0.996788016583755
    },
    "weights": {
-    "PseudoStatMainHandDps": 2.3583,
-    "StatAgility": 0.7122,
-    "StatArmorPenetration": 0.0844,
-    "StatAttackPower": 0.2705,
-    "StatCritRating": 0.5459,
-    "StatExpertiseRating": 0.5216,
-    "StatFeralAttackPower": 0.2705,
-    "StatHasteRating": 0.2718,
-    "StatHitRating": 0.5322,
-    "StatIntellect": 0.0002,
-    "StatSpellPiercing": 0.0084,
-    "StatSpirit": -0.0002,
-    "StatStrength": 0.6493
+    "PseudoStatMainHandDps": 2.4261,
+    "StatAgility": 0.7547,
+    "StatArmorPenetration": 0.0912,
+    "StatAttackPower": 0.2747,
+    "StatCritRating": 0.5989,
+    "StatExpertiseRating": 0.547,
+    "StatFeralAttackPower": 0.2747,
+    "StatFireDamage": 0.0555,
+    "StatHasteRating": 0.2847,
+    "StatHitRating": 0.3017,
+    "StatIntellect": 0.0004,
+    "StatSpellDamage": 0.0555,
+    "StatSpellPiercing": 0.0069,
+    "StatSpirit": 0.0,
+    "StatStrength": 0.6594
    },
    "weapons": [
     {
@@ -25521,8 +24997,7 @@
      "battleground"
     ],
     "16": [
-     "craft",
-     "dungeon_drop"
+     "craft"
     ]
    },
    "marks": {
@@ -25534,6 +25009,9 @@
     },
     "14": {
      "pvp": true
+    },
+    "16": {
+     "profession": "Enchanting"
     }
    },
    "faction_alternatives": [
@@ -25543,11 +25021,11 @@
      "name": "Theramore Gloves",
      "faction": "Alliance",
      "for": "Horde",
-     "how": "the other side's item with the same stats",
-     "alternative": 272099,
-     "alternative_name": "Raider Gloves",
-     "value": 26.37,
-     "alternative_value": 26.37
+     "how": "the best other item by the weights",
+     "alternative": 19049,
+     "alternative_name": "Timbermaw Brawlers",
+     "value": 27.63,
+     "alternative_value": 24.41
     }
    ],
    "pvp_alternatives": [
@@ -25557,26 +25035,26 @@
      "name": "Theramore Gloves",
      "alternative": 19049,
      "alternative_name": "Timbermaw Brawlers",
-     "value": 26.37,
-     "alternative_value": 23.61
+     "value": 27.63,
+     "alternative_value": 24.41
     },
     {
      "slot": 11,
      "item": 19325,
      "name": "Don Julio's Band",
-     "alternative": 20721,
-     "alternative_name": "Band of the Cultist",
-     "value": 16.75,
-     "alternative_value": 13.09
+     "alternative": 278433,
+     "alternative_name": "Loop of Lingering Echoes",
+     "value": 15.25,
+     "alternative_value": 18.28
     },
     {
      "slot": 14,
      "item": 19323,
      "name": "The Unstoppable Force",
-     "alternative": 272601,
-     "alternative_name": "Premier High Warlord's Pulverizer",
-     "value": 160.28,
-     "alternative_value": 167.8
+     "alternative": 278614,
+     "alternative_name": "Strataspike",
+     "value": 165.78,
+     "alternative_value": 175.78
     }
    ],
    "currency_cost": {
@@ -26762,12 +26240,6 @@
     ]
    },
    "budget": "default",
-   "confirm_margin": {
-    "over": "previous",
-    "margin": 0.0,
-    "same_items": true,
-    "close_call": false
-   },
    "guard": {
     "new_dps": 1005.71,
     "previous_dps": 988.97,
@@ -26898,8 +26370,8 @@
    "enchant_consistency": {
     "slots": []
    },
-   "maker_fp": "55fd2e32b3de",
-   "minutes": 6.5,
+   "maker_fp": "a8d48fff2282",
+   "minutes": 0.0,
    "made_set_slots": [],
    "guard_version": "guard-2026-11-24b",
    "guard_check": "checked 2026-11-27: made in the lane of 2026-11-26 21:03 under maker_fp e22927545249, list_guard's record present, no empty slot to fill (deep-runs/guard_pass_1127.py)",
@@ -26908,6 +26380,17 @@
     "vs_main": null,
     "source": "the rank block is its main set",
     "rule": "shown only when 0.2% ahead of the main set on both seeds (the audit session's ruling of 2026-11-27)"
+   },
+   "carried": {
+    "made": "2026-11-28",
+    "maker_fp": "55fd2e32b3de",
+    "on": "2026-12-14",
+    "slots": [],
+    "race": {
+     "n": 0,
+     "raced": 0,
+     "best": null
+    }
    }
   },
   "prebis-alliance": {
@@ -37817,7 +37300,7 @@
    "spec": "Feral Combat",
    "setting": "dummy",
    "entry": "feral-cat-dps",
-   "date": "2026-11-25",
+   "date": "2026-12-13",
    "winner": {
     "allocation": {
      "Balance": [
@@ -37900,13 +37383,13 @@
      ]
     },
     "split": "9/32/10",
-    "dps": 588.84,
-    "se": 0.207,
+    "dps": 590.17,
+    "se": 0.211,
     "iterations": 10000,
     "build": "feral-combat-open-raid"
    },
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-bis.gear.json",
-   "commit": "03b1a2c1e",
+   "commit": "9774cb9639",
    "pick_tiers": true
   },
   "bis-raid": {
@@ -37914,7 +37397,7 @@
    "spec": "Feral Combat",
    "setting": "raid",
    "entry": "feral-cat-dps",
-   "date": "2026-11-25",
+   "date": "2026-12-13",
    "winner": {
     "allocation": {
      "Balance": [
@@ -37997,28 +37480,28 @@
      ]
     },
     "split": "9/32/10",
-    "dps": 1002.51,
-    "se": 0.34,
+    "dps": 1030.93,
+    "se": 0.352,
     "iterations": 10000,
     "build": "feral-combat-open-raid"
    },
    "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-bis.gear.json",
-   "commit": "03b1a2c1e",
+   "commit": "9774cb9639",
    "pick_tiers": true
   }
  },
  "pick_tiers": {
   "build": "feral-combat-open-raid",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "note": "the page's pick in each tier's gear (the short-check method of 2026-11-20); no talent search",
   "alt": {
-   "prebis-dummy": {
+   "bis-dummy": {
     "pick_dps": 590.17,
     "search_winner_dps": 605.05,
     "search_winner_split": "7/31/13",
     "better": "search winner"
    },
-   "prebis-raid": {
+   "bis-raid": {
     "pick_dps": 1030.93,
     "search_winner_dps": 1030.93,
     "search_winner_split": "9/31/11",
@@ -38031,8 +37514,8 @@
   "dps": {
    "winner": {
     "entry": "feral-cat-dps",
-    "dps": 588.84,
-    "se": 0.207
+    "dps": 590.17,
+    "se": 0.211
    }
   },
   "best_hand": "feral-combat-open-raid",
@@ -38128,7 +37611,7 @@
     "fights": 12000,
     "gain": 0.0,
     "gear": "_reference/data/raidsim/gear_sets/forever/tiers/druid-feral-combat-bis-rank.gear.json",
-    "minutes": 6.5
+    "minutes": 0.0
    }
   }
  }

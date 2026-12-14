@@ -1,26 +1,26 @@
 {
  "items": [
   {
-   "id": 226829,
+   "id": 280877,
    "enchant": 1508
   },
   {
-   "id": 18404,
+   "id": 278271,
    "enchant": 904
   },
   {
    "id": 15058
   },
   {
-   "id": 13340,
+   "id": 278259,
    "enchant": 7667
   },
   {
-   "id": 226825,
+   "id": 252483,
    "enchant": 1891
   },
   {
-   "id": 226830,
+   "id": 278435,
    "enchant": 7656
   },
   {
@@ -35,14 +35,14 @@
    "enchant": 1508
   },
   {
-   "id": 226831,
+   "id": 280878,
    "enchant": 1887
   },
   {
-   "id": 18500
+   "id": 278433
   },
   {
-   "id": 272408
+   "id": 278426
   },
   {
    "id": 22321
@@ -55,15 +55,14 @@
    "enchant": 1900
   },
   {
-   "id": 18392,
+   "id": 12783,
    "enchant": 1900
   },
   {
-   "id": 18323
+   "id": 278666
   }
  ],
  "list": "True BiS",
- "rules": "lists-2026-11-25",
- "without_pvp": true,
- "feedback": "restored to its state before pass (b) of 2026-12-01 (raidsim/gear-links.json as written at 11:50); (b) had adopted the main True Pre-BiS set, PvP items and all, through a whole-set candidate guarded by the main list's rules"
+ "rules": "lists-2026-12-11",
+ "without_pvp": true
 }

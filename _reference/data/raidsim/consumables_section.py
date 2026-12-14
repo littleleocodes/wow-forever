@@ -36,6 +36,25 @@ def _next_heading(lines, i):
     return len(lines)
 
 
+MARK_LINE = ("> *{mark}: this page's True Pre-BiS set changed after the gains were measured in it; they are measured again in the next "
+             "update.*")
+
+
+def marked(key, lines):
+    """(2026-12-12, the Delegator's interim export) A page whose True Pre-BiS set changed since its consumables were measured (the carry
+    on: gear_tables.cons_stale) carries one line after the tip's measurement line (the one quoted line that names the True Pre-BiS set:
+    a damage page's "The gains were measured on ...", a tank's "The gains are tank value ...", a healer's "The values come from ...");
+    otherwise the lines as they are."""
+    import gear_tables as GT
+    if not GT.cons_stale(key):
+        return lines
+    at = [i for i, x in enumerate(lines) if x.startswith("> ") and "True Pre-BiS" in x]
+    if len(at) != 1:
+        raise SystemExit(f"consumables_section: {key}: {len(at)} measurement lines for the earlier-set mark")
+    m = MARK_LINE.format(mark=GT.CONS_MARK[0].upper() + GT.CONS_MARK[1:])
+    return lines[:at[0] + 1] + [m] + lines[at[0] + 1:]
+
+
 def apply(text, rel):
     """The page's text with its consumables sections in place; unchanged when the page has no section or already carries one."""
     ks = keys_for(rel)
@@ -43,7 +62,7 @@ def apply(text, rel):
         return text
     lines = text.split("\n")
     pos = [i for i, x in enumerate(lines) if x.startswith(LINE)]
-    secs = [data()["pages"][k]["lines"] for k in ks]
+    secs = [marked(k, data()["pages"][k]["lines"]) for k in ks]
     if not pos:   # a healer page
         start = next((i for i, x in enumerate(lines) if x == "## The numbers"), None)
         if start is None or len(secs) != 1:
