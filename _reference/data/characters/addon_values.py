@@ -575,6 +575,17 @@ def error_note(note, *ents):
     return note
 
 
+def unit_score(k, vals, ist):
+    """The share of a set's damage resting on unit k (spell_power, attack_power, ranged_attack_power): its weight x the set's own total
+    of it, plus Strength and Agility (attack power) or Agility (ranged attack power) at their own weights (2026-12-14)."""
+    own = vals.get(k, 0.0) * (ist.get(k, 0.0) + 1.0)
+    if k == "attack_power":
+        own += vals.get("strength", 0.0) * ist.get("strength", 0.0) + vals.get("agility", 0.0) * ist.get("agility", 0.0)
+    elif k == "ranged_attack_power":
+        own += vals.get("agility", 0.0) * ist.get("agility", 0.0)
+    return own
+
+
 def raid_row(cls, spec, slug, bid, B, vals, source, main=None, hit=None, unit=None):
     """vals: our keys (sim_keys). Dual wield = the set's off-hand weapon DPS has a value. A dual-wielder's white swings miss 19 points
     more than its special attacks (caps.melee_hit): its phase-1 BiS set sits past the special-attack cap (gear hit 70-90 rating plus
@@ -1068,10 +1079,11 @@ def raid_points(cls):
             # (2026-12-01, order item 5) the unit is the stat the set's damage rests on: weight x the set's own total of it, not the
             # largest weight per point (Retribution, Prot/Ret, the Shockadin and Enhancement had read in spell power, whose one point
             # is worth more than one attack power, while their sets carry attack power). Shares (gain / score) do not depend on it.
+            # (2026-12-14, the Delegator) Strength and Agility count at their own weights, not as one attack power a point: Retribution's
+            # E-lite True Pre-BiS set (Strength 136, spell power 150) had read in spell power (151 against 93), its Strength being worth
+            # 2.4 attack power a point (attack power 193 counted so). Agility only for ranged attack power (Strength gives none).
             ist = sim_keys(p.get("item_stats") or {})
-            u = max(("spell_power", "attack_power", "ranged_attack_power"),
-                    key=lambda k: vals.get(k, 0.0) * (ist.get(k, 0.0) + (ist.get("agility", 0.0) + ist.get("strength", 0.0)
-                                                                          if k != "spell_power" else 0.0) + 1.0))
+            u = max(("spell_power", "attack_power", "ranged_attack_power"), key=lambda k: unit_score(k, vals, ist))
             row = raid_row(cls, r["spec"], SM_slug(r["spec"]), r["build"], B, vals, src, unit=u if label == "True Pre-BiS" else pts[0][1]["unit"])
             base = vals.get(row["unit"]) or 1.0
             se = sim_keys(p.get("weights_se") or {})
@@ -1083,7 +1095,8 @@ def raid_points(cls):
             continue
         top = dict(pts[0][1])
         top["unit_rule"] = ("the stat the True Pre-BiS set's damage rests on: the largest of spell power, attack power and ranged attack "
-                            "power by its DPS weight x the set's own total of it (Strength and Agility counted with attack power); an "
+                            "power by its DPS weight x the set's own total of it, with the set's Strength and Agility at their own weights "
+                            "counted with attack power (Agility with ranged attack power); an "
                             "item's share (gain / score) does not depend on the unit")
         top["unit_by_weight_alone"] = max(("spell_power", "attack_power", "ranged_attack_power"), key=lambda k: sim_keys(
             ((r.get("points") or {}).get("True Pre-BiS") or {}).get("weights") or {}).get(k, 0.0))

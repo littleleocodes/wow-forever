@@ -1,0 +1,21 @@
+druid: 3 leveling builds, 2 raid specs, 1 healer specs, tank yes
+hunter: 5 leveling builds, 5 raid specs, 0 healer specs, tank no
+mage: 5 leveling builds, 5 raid specs, 0 healer specs, tank no
+paladin: 5 leveling builds, 3 raid specs, 1 healer specs, tank yes
+priest: 4 leveling builds, 2 raid specs, 2 healer specs, tank no
+rogue: 4 leveling builds, 5 raid specs, 0 healer specs, tank no
+WARNING: shaman stormcaller-dps: its full-raid record was raced on patch set 125d59c4f975f5df, now bdcd11eda007e485: left out of the pages until it is raced again
+shaman: 3 leveling builds, 3 raid specs, 1 healer specs, tank no
+warlock: 4 leveling builds, 4 raid specs, 0 healer specs, tank no
+warrior: 3 leveling builds, 2 raid specs, 0 healer specs, tank yes
+output fields: druid|Restoration True Pre-BiS from heal-values (the point's values were measured at intellect 180.0, spirit 212.0, healing 664.0, mp5 10.0, crit_gear 0.0; heal-gear.json's capacity per point at intellect 177.0, spirit 241.0, healing 595.0, mp5 10.0, crit_gear 0.0)
+output fields: druid|Restoration Easy Pre-BiS from heal-values (the point's values were measured at intellect 140.0, spirit 233.0, healing 451.0, mp5 18.0, crit_gear 0.0; heal-gear.json's capacity per point at intellect 158.0, spirit 243.0, healing 433.0, mp5 8.0, crit_gear 0.0)
+output fields: paladin|Holy True Pre-BiS from heal-values (the point's values were measured at intellect 226.0, spirit 119.0, healing 569.0, mp5 33.0, crit_gear 0.03; heal-gear.json's capacity per point at intellect 192.0, spirit 128.0, healing 709.0, mp5 27.0, crit_gear 0.02)
+output fields: paladin|Holy Easy Pre-BiS from heal-values (the point's values were measured at intellect 211.0, spirit 60.0, healing 392.0, mp5 59.0, crit_gear 0.0; heal-gear.json's capacity per point at intellect 180.0, spirit 95.0, healing 472.0, mp5 49.0, crit_gear 0.01)
+output fields: priest|Discipline True Pre-BiS from heal-values (the point's values were measured at intellect 199.0, spirit 173.0, healing 613.0, mp5 25.0, crit_gear 0.01; heal-gear.json's capacity per point at intellect 187.0, spirit 163.0, healing 619.0, mp5 33.0, crit_gear 0.01)
+output fields: priest|Holy True Pre-BiS from heal-values (the point's values were measured at intellect 158.0, spirit 168.0, healing 603.0, mp5 43.0, crit_gear 0.01; heal-gear.json's capacity per point at intellect 130.0, spirit 162.0, healing 545.0, mp5 64.0, crit_gear 0.01)
+output fields: shaman|Restoration True Pre-BiS from heal-values (the point's values were measured at intellect 204.0, spirit 99.0, healing 682.0, mp5 38.0, crit_gear 0.01; heal-gear.json's capacity per point at intellect 192.0, spirit 89.0, healing 688.0, mp5 46.0, crit_gear 0.01)
+output fields: shaman|Restoration Easy Pre-BiS from heal-values (the point's values were measured at intellect 222.0, spirit 113.0, healing 467.0, mp5 33.0, crit_gear 0.0; heal-gear.json's capacity per point at intellect 198.0, spirit 100.0, healing 471.0, mp5 49.0, crit_gear 0.0)
+wrote _reference\data\characters\addon\forever-gear-values.json: complete: two gear points per leveling level (the lab's standard gear and each level's best Forever set), raid, heal and tank values; 157 test vectors
+rest cues: wrote F:\wow-forever\_reference\data\characters\addon\forever-rest-cues.json
+leveling data files: 9 made again on the values of 2026-12-14 15:21
