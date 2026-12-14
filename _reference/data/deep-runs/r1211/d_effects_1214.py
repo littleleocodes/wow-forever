@@ -8,6 +8,8 @@ effects_inventory.skipped_effects; the others are listed as not modelled):
   (a) the point's set's own items; (b) the first choices of every list block of the spec, Alliance; (c) every candidate stage D's pass
   ranked in the spec's blocks (d_slots_1214's record); (d) the effect candidates D pre-screened in the point's own block within 3% of the
   shown set, at most 40 by that gap.
+A piece of an item set with another of its pieces worn at the point is skipped and said why (its set bonus would enter the number;
+GearCheck counts set bonuses apart), and no reference is such a piece.
 Method (the design's, with one change the report states: a whole weapon taken out breaks the stat weights' linear model, so the reference is
 the slot's best item WITHOUT an effect, not an empty slot; empty only for a relic slot with no effect-free relic):
   1. the point's set with the item in its slot (A) and with the reference there (B), the slot's own enchant on both when it fits; the
@@ -19,7 +21,9 @@ the slot's best item WITHOUT an effect, not an empty slot; empty only for a reli
      attack power; tanks: Stamina's whole share, effective health included, as GearCheck's tank values);
   4. error: the two seeds' half difference and the weights' standard errors on the stat difference, combined; an effect within 2 errors of
      0 is stored with "noise": true (GearCheck counts it as 0 and says the effect is too small to measure).
-Each point carries the set's sha and the pin; addon_values exports only points whose set is unchanged.
+Each point carries the set's sha and the pin; addon_values exports only points whose set is unchanged. Each effect carries what a reader
+needs to follow its number (the Delegator, 2026-12-14): the reference item and why, the stat difference item - reference, its worth at
+the point's weights (stat_part), A's and B's scores by seed and the effect by seed.
 
     python -u d_effects_1214.py [--only "class|spec" ...] [--tanks-only|--no-tanks]   # -> deep-runs/d1214/item-effects.json
 """
@@ -160,10 +164,19 @@ def place(c, cls, shown, it, w, greedy):
     return min(fits, key=lambda s: G.value(c.db.get(shown[s].get("id")) or {}, w, s)) if fits else None
 
 
+def sibling_sets(c, shown, s):
+    """The item sets with a piece worn outside slot `s`: an item of one of them in slot `s` would move that set's bonus, which GearCheck
+    counts apart (its "sets" block), so it is neither measured nor used as a reference here (2026-12-14: Darkmantle Cap read +58 attack
+    power, its Tier 0 set's bonus, for a stealth aura)."""
+    return {(c.db.get(x.get("id")) or {}).get("setId") for i, x in enumerate(shown) if i != s and x.get("id")} - {None, 0}
+
+
 def reference(c, cls, shown, s, w, greedy, skipped, pool):
-    """(item or None for an empty slot, why) the effect-free item the slot's effect is measured against."""
+    """(item or None for an empty slot, why) the effect-free item the slot's effect is measured against: never a piece of a set with
+    another piece worn."""
     cur = c.db.get(shown[s].get("id"))
-    if cur and not cur.get("itemEffects"):
+    sib = sibling_sets(c, shown, s)
+    if cur and not cur.get("itemEffects") and cur.get("setId") not in sib:
         return cur, "the set's own item"
     worn = {x.get("id") for i, x in enumerate(shown) if x.get("id") and i != s}
     uk = set()
@@ -172,6 +185,7 @@ def reference(c, cls, shown, s, w, greedy, skipped, pool):
             uk |= G.unique_keys(c.db[x["id"]])
     shape = cur or {}
     fits = [it for it in c.by_type.get(G.SLOT_TYPE[s], []) if pool(it) and not it.get("itemEffects") and it["id"] not in worn
+            and it.get("setId") not in sib
             and greedy.fits(it, s, shape) and not (G.unique_keys(it) & uk)
             and (s not in (14, 15) or (it.get("handType") == 4) == (shape.get("handType") == 4))]
     if fits:
@@ -190,6 +204,9 @@ def measure(c, pt, items, skipped, greedy, pool, bench, tag):
         s = place(c, pt.cls, shown, it, pt.w, greedy)
         if s is None:
             skip[iid] = "the set's setup has no slot for it"
+            continue
+        if it.get("setId") and it["setId"] in sibling_sets(c, shown, s):
+            skip[iid] = f"a piece of {it.get('setName') or 'a set'} with another piece worn: its set bonus would enter the number"
             continue
         ref, rwhy = reference(c, pt.cls, shown, s, pt.w, greedy, skipped, pool)
         if ref is False:
@@ -230,7 +247,10 @@ def measure(c, pt, items, skipped, greedy, pool, bench, tag):
         out[str(iid)] = {"name": c.db[iid].get("name"), "points": round(pts, 2), "se": round(pse, 2), "noise": abs(pts) < 2 * pse,
                          "kind": m["kind"], "unit": pt.unit, "slot": m["slot"], "reference": m["reference"],
                          "reference_name": m["reference_name"], "reference_why": m["reference_why"], "why": m["why"],
-                         "effect_by_seed": [round(x, 5) for x in eff], "stat_part": round(sum(pt.w.get(k, 0.0) * v for k, v in m["diff"].items()), 5)}
+                         "effect_by_seed": [round(x, 5) for x in eff],
+                         "score_by_seed": {f"seed{k}": [round(res[k][m["a"]], 5), round(res[k][m["b"]], 5)] for k in (1, 2)},
+                         "stat_diff": {k: round(v, 4) for k, v in sorted(m["diff"].items())},
+                         "stat_part": round(sum(pt.w.get(k, 0.0) * v for k, v in m["diff"].items()), 5)}
     return out, skip, {f"seed{k}": v.get("shown") for k, v in res.items()}
 
 

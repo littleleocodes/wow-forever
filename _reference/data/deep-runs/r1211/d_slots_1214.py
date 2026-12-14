@@ -51,6 +51,7 @@ import d_blocks as DB  # noqa: E402
 SP, M, GT, G, R, GL, PS = F.SP, F.M, F.GT, F.G, F.R, F.GL, F.PS
 PRE, SCREEN, CONFIRM = (50, 100, 200) if DB.SMOKE else (1000, 3000, 12000)   # smoke: tiny budgets into WOW_FOREVER_D_DIR
 WINDOW, MIN_SCREEN, TOP, AHEAD, CONTROLS = 0.010, 6, 4, 0.002, 3
+TANK_WINDOW = 0.020   # the tanks' pre-screen window once their control fires on noise (the Delegator's pre-approved fallback)
 SIDE = "Alliance"
 STOP2 = DB.RECORD.parent / "stop2.json"
 PICK_TABLE = DR / "m1125" / "pick-table-1201.json"
@@ -189,12 +190,13 @@ def by_slot(labels, cand):
     return d
 
 
-def race_block(c, b, bench, w, hit, first_ctl, stop2):
+def race_block(c, b, bench, w, hit, first_ctl, stop2, window=WINDOW):
     cls, lk = b["cls"], b["lk"]
     shown = GT.norm17(DB.set_items(b))
     cand, excl = variants(c, cls, lk, shown, w, hit)
     tag = f"d-{b['key']}".replace("|", "-").replace(" ", "").replace("/", "")
-    row = {"block": b, "set_sha": DB.block_sha(b), "at": now(), "candidates": len(cand), "excluded": dict(excl),
+    t0 = datetime.datetime.now()
+    row = {"block": b, "set_sha": DB.block_sha(b), "at": now(), "candidates": len(cand), "excluded": dict(excl), "window": window,
            "fights": {"pre": PRE, "screen": SCREEN, "confirm": CONFIRM}, "slots": {}, "ahead": []}
     log(f"== {b['key']}: {len(cand)} candidates ({sum(excl.values())} refused by the rules)")
     pre = bench.run(shown, {x: v for x, (v, _) in cand.items()}, PRE, 1, f"{tag}-pre")
@@ -204,7 +206,7 @@ def race_block(c, b, bench, w, hit, first_ctl, stop2):
     for s, xs in slots.items():
         xs = sorted(xs, key=lambda x: -g_pre[x])
         best = g_pre[xs[0]]
-        k = [x for n, x in enumerate(xs) if n < MIN_SCREEN or g_pre[x] >= best - WINDOW]
+        k = [x for n, x in enumerate(xs) if n < MIN_SCREEN or g_pre[x] >= best - window]
         keep += k
         drop += [x for x in xs if x not in k]
     sc = bench.run(shown, {x: cand[x][0] for x in keep}, SCREEN, 1, f"{tag}-scr") if keep else {"shown": 1.0}
@@ -261,6 +263,7 @@ def race_block(c, b, bench, w, hit, first_ctl, stop2):
             row["stopped"] = "control"
             return row, f"STOP: the control found pre-screen drops that would have been confirmed on {b['key']}: {hits} (widen the window)"
     row["done"] = now()
+    row["seconds"] = round((datetime.datetime.now() - t0).total_seconds())
     n2 = sum(1 for v in row["slots"].values() if len(v["ranked"]) >= 2)
     log(f"   done: {len(go)} confirmed over {len(row['slots'])} slots ({n2} with two or more); swaps to seed 3: {len(swap) // 2}; "
         f"ahead: {len(row['ahead'])}")
@@ -318,6 +321,7 @@ def heal_blocks(bl, rec, a, stop2, kinds_done):
                     continue
                 cand[f"{it['id']}@{s}"] = (v, {"item": it["id"], "name": it.get("name"), "slot": s, "rank": n + 1})
         log(f"== {b['key']}: {len(cand)} candidates (healer lab, build {bid})")
+        t0 = datetime.datetime.now()
         row = {"block": b, "set_sha": DB.block_sha(b), "at": now(), "build": bid, "candidates": len(cand), "slots": {}, "ahead": [],
                "method": "healer lab: capacity screened on 200 seeds paired with the shown set, the best 4 a slot verified on 1,000 seeds"}
         ctl = kinds_done["heal"] < CONTROLS
@@ -379,6 +383,7 @@ def heal_blocks(bl, rec, a, stop2, kinds_done):
             raise SystemExit(f"STOP: the healer control found candidates below the screen's top 4 that verify above the 4th on {b['key']}: "
                              f"{hits} (widen the verify set)")
         row["done"] = now()
+        row["seconds"] = round((datetime.datetime.now() - t0).total_seconds())
         rec["blocks"][b["key"]] = row
         save(rec)
         log(f"   done: {sum(len(v['ranked']) for v in row['slots'].values())} verified over {len(row['slots'])} slots; ahead {len(row['ahead'])}")
@@ -452,7 +457,19 @@ def main():
                 cand, excl = variants(c, b["cls"], b["lk"], GT.norm17(DB.set_items(b)), w, hit)
                 log(f"{b['key']}: {len(cand)} candidates over {len(by_slot(cand, cand))} slots; refused {sum(excl.values())}")
                 continue
-            row, stop = race_block(c, b, bench, w, hit, kinds_done[kind] < CONTROLS, stop2)
+            win = rec.get("tank_window", WINDOW) if tank else WINDOW
+            row, stop = race_block(c, b, bench, w, hit, kinds_done[kind] < CONTROLS, stop2, win)
+            if stop and tank and win < TANK_WINDOW:
+                # (the Delegator's pre-approved fallback, 2026-12-14) the tank control on screen noise: the tanks' pre-screen window
+                # widens to 2% for every tank block from here and the block runs again; a second firing stops for the Delegator
+                rec["tank_window"] = TANK_WINDOW
+                rec.setdefault("notes", []).append(f"{now()}: the tank control fired on {b['key']} at a {win:.0%} window "
+                                                   f"({len(row['control']['would_confirm'])} drops); the tanks' window widened to "
+                                                   f"{TANK_WINDOW:.0%} (the Delegator's pre-approved fallback)")
+                rec["blocks"][b["key"] + " (control at 1%)"] = row
+                save(rec)
+                log(f"   the tank control fired at {win:.0%}: the tanks' window widens to {TANK_WINDOW:.0%}; {b['key']} runs again")
+                row, stop = race_block(c, b, bench, w, hit, True, stop2, TANK_WINDOW)
             row.update(build=build, entry=ename, pin=rec["pin"], rotation=PS.rotation_stamp(entry, c.repo))
             rec["blocks"][b["key"]] = row
             save(rec)
