@@ -286,6 +286,10 @@ def live_words(row):
             zone = next((f["zone"] for f in qs if f.get("zone")), None)
             sides = {f.get("side") for f in qs}
             side = "" if len(names) > 1 or sides >= {1, 2} or 3 in sides else {1: " (Alliance)", 2: " (Horde)"}.get(next(iter(sides)), "")
+            if ONE_SIDE and len(names) > 1:   # (2026-12-14) the Alliance's own quest when each side has its own
+                names = list(dict.fromkeys(f["name"] for f in qs if f.get("side") in (1, 3, None))) or names
+            if ONE_SIDE:
+                side = ""
             return "quest: " + " or ".join(names) + (f", {zone}" if zone else "") + side
         return None
     if kinds[0] == "auction":   # (2026-12-01) an item only the auction house sells: its usual price
@@ -727,6 +731,20 @@ BG_TWIN = {"Stormpike Guard": "Frostwolf Clan", "Silverwing Sentinels": "Warsong
 BG_TWIN.update({v: k for k, v in list(BG_TWIN.items())})
 
 
+# (2026-12-14, the Delegator's cleanup brief, item 2; the user's rule of 2026-12-11: "Alliance only, no friend uses Horde so it can be
+# totally scraped") every table is the Alliance's: a shared table reads the Alliance's words, sources, quests and alternatives, and no row
+# names the Horde (page_lint's "faction" rule fails a page that does)
+ONE_SIDE = "alliance"
+EITHER = re.compile(r"(?:(sold by|quest:) )?([^()|<>]+?) \(Alliance\) or (?:(?:sold by|quest:) )?([^()|<>]+?) \(Horde\)")
+
+
+def one_side_words(text, side):
+    """"X (Alliance) or Y (Horde)" (a vendor, a quest, a reputation) as the one side's own: "X" for the Alliance, "Y" for the Horde."""
+    if not text or side not in ("alliance", "horde"):
+        return text
+    return EITHER.sub(lambda m: ((m.group(1) + " ") if m.group(1) else "") + (m.group(2) if side == "alliance" else m.group(3)), text)
+
+
 def side_words(text, side):
     """A battleground source in a faction's table names that faction's reputation and quartermaster; in a shared table (side None) a
     row whose faction and quartermaster are of different sides names both sides."""
@@ -738,6 +756,7 @@ def side_words(text, side):
         if v:
             rest = rest[:v.start()] + "sold by " + (v.group(1) if side == "alliance" else v.group(2)) + rest[v.end():]
         text = f"battleground ({fac}, {m.group(3)}){rest}"
+    text = one_side_words(text, side)
     names = sorted(BG_SIDE, key=len, reverse=True)
     found = [n for n in names if n in text]
     if not found:
@@ -1011,7 +1030,7 @@ def list_rows(rows, ctx=None, sets_on=None):
         if carry_on():
             raise SystemExit("gear_tables: the carry (WOW_FOREVER_CARRY) is written for layout B only")
         return list_rows_one(rows, ctx)
-    side = next((s for s in ("alliance", "horde") if ctx and len(ctx) > 2 and s in str(ctx[2]).split("-")), None)
+    side = next((s for s in ("alliance", "horde") if ctx and len(ctx) > 2 and s in str(ctx[2]).split("-")), None) or ONE_SIDE
     role = ctx[4] if ctx and len(ctx) > 4 else None
     unit = " tank value" if role == "tank" else " capacity" if role == "heal" else ""
     on = _sets_on(sets_on)
@@ -1072,7 +1091,7 @@ def list_rows(rows, ctx=None, sets_on=None):
         fb = bool(h and h.get("fallback") and _fallback_ok(h, ctx, row)) if not alts and not stale else False
         if un:
             tags += " *(not obtainable yet, as far as we know" + (": use the 2nd best" if alts or fb else "") + ")*"
-        if fa:   # a one-faction item in a set shown as one set: the other side's item (its twin when the stats are the same)
+        if fa and not ONE_SIDE:   # a one-faction item in a set shown as one set: the other side's item (its twin when the stats are the same)
             if fa.get("twin") and fa.get("name") == row.get("name"):
                 tags += f" ({fa['faction']}; {fa['for']}: [its own copy]({fa['url']}), the same name and stats)"
             else:
@@ -1229,7 +1248,8 @@ def list_rows_one(rows, ctx=None):
         tags = (" **PvP**" if m.get("pvp") else "") + (f" *(you need {prof_words(row.get('id'), m['profession'])})*" if m.get("profession") else "") \
             + (" *(effect not simulated)*" if row.get("effect_not_simulated") else "")
         h = dict(row["hard"]) if row.get("hard") else None
-        sw = side_words(source_words(row), (ctx[2].split("-")[1] if ctx and len(ctx) > 2 and "-" in str(ctx[2]) else None))
+        sw = side_words(quest_words(source_words(row), row.get("id"), ONE_SIDE),
+                        (ctx[2].split("-")[1] if ctx and len(ctx) > 2 and "-" in str(ctx[2]) else None) or ONE_SIDE)
         if h and h.get("why") == "an epic only the auction house sells (a world drop)" and not sw.startswith(("world drop: the auction",
                                                                                                                   "auction house")):
             # (2026-12-01, finding 9) a bound boss drop is no auction buy: the Abyssal lords' rings and necklaces
@@ -1249,7 +1269,7 @@ def list_rows_one(rows, ctx=None):
             ra2 = raced_alt(ctx, row, non_ah=True)
             tags += f" *(otherwise {_alt_text(ra2)})*" if ra2 else " *(no raced alternative in the records)*"
         fa = row.get("faction_alt")
-        if fa:   # a one-faction item in a set shown as one set: the other side's item (its twin when the stats are the same)
+        if fa and not ONE_SIDE:   # a one-faction item in a set shown as one set: the other side's item (its twin when the stats are the same)
             if fa.get("twin") and fa.get("name") == row.get("name"):   # (2026-12-09, the second read, item 56: one name on both sides)
                 tags += f" ({fa['faction']}; {fa['for']}: [its own copy]({fa['url']}), the same name and stats)"
             else:
@@ -1443,6 +1463,11 @@ def lists_section(cls, spec_name, role=None, lacks=None):
         elif rv and rv.get("slots"):   # (2026-11-23b) honor-rank gear: a short variant under the list, never in its set
             parts = []
             for y in rv["slots"]:
+                if ONE_SIDE:   # (2026-12-14) one side shown: the Alliance's rank item for the slot, no other side's entry
+                    y = dict(y)
+                    if (y.get("faction") or "").lower() not in ("", ONE_SIDE) and y.get("twin_name"):
+                        y.update(name=y["twin_name"], url=y["twin_url"])
+                    y.pop("twin_name", None)
                 # (2026-12-09, the Delegator's read F32: the other side's entry is its best item for the slot with rank gear allowed, no
                 # rank twin; when that is the set's own item it read "Alliance: Felstriker ... in place of Felstriker")
                 if y.get("twin_name") and y.get("twin_name") == y.get("main_name"):

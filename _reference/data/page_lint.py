@@ -745,7 +745,7 @@ def check_privacy(out):
 
 
 NOT_SPELL_MARKS = {"PvP",   # (2026-11-23) the gear lists' bold mark of an item only PvP puts in a list (gear_tables.list_rows)
-                   "Alliance", "Horde"}   # (2026-11-24) the faction headings of a gear table whose sets differ by faction
+                   "Alliance"}   # (2026-11-24) the faction heading of a gear table whose sets differ by faction (the Horde's gone 2026-12-14)
 
 
 CONS_HEAD = "## Consumables: raid ready"
@@ -761,6 +761,13 @@ def check_money(tree, cls, pages, out):
         text = tree.text(p)
         for n, s in PL.money_hits(text)[:5]:
             out.append(("money", cls, f"{p}:{n}: a money figure ({s.strip()})"))
+        # (2026-12-14, the Delegator's cleanup brief, item 2) Alliance only (the user, 2026-12-11): no Horde set section and no Horde
+        # wording on a raid page (gear_tables.ONE_SIDE renders the Alliance's words)
+        if "<summary>Horde set</summary>" in text or "**Horde**" in text.splitlines():
+            out.append(("faction", cls, f"{p}: a Horde set section"))
+        hl = [i + 1 for i, ln in enumerate(text.splitlines()) if "Horde" in ln]
+        if hl:
+            out.append(("faction", cls, f"{p}: Horde wording on line(s) {', '.join(map(str, hl[:6]))}{' ...' if len(hl) > 6 else ''}"))
         if "| Slot | Best | 2nd best | 3rd best |" in text:
             out.append(("layout", cls, f"{p}: a gear table not in the page layout (page_layout.apply)"))
         opened = text.count("<details>") + text.count("<details open>")   # (2026-12-12) "How to play" / "How to heal" open at load

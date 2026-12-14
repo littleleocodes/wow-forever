@@ -2760,6 +2760,11 @@ def main():
     if classes == SM.CLASSES:
         root_page(infos)
         print("wrote README.md")
+    # (2026-12-14, the Delegator's cleanup brief, item 3) a page whose only change is its generator date (or its line endings) keeps the
+    # committed file, so its date moves only with its content (page_dates.py)
+    import page_dates as PD
+    kept = PD.keep(folders=tuple(classes) + (("README.md",) if classes == SM.CLASSES else ()))
+    print(f"page dates: {len(kept)} page(s) kept as committed (only the date changed)")
 
 
 if __name__ == "__main__":
