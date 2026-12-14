@@ -310,7 +310,8 @@ SECOND = {"Head": (22267, "Spellweaver's Turban", "General Drakkisath, Upper Bla
 def fire_lists():
     """{list: [(slot, id, name, from)]} from the Fire raid page's tables (Alliance rows), and the set files' item ids."""
     page = (ROOT / "mage" / "raid" / "fire.md").read_text(encoding="utf-8")
-    sets = {"Easy Pre-BiS": "mage-fire-dungeon-alliance", "True Pre-BiS": "mage-fire-prebis"}
+    sets = {"Easy Pre-BiS": "mage-fire-dungeon", "True Pre-BiS": "mage-fire-prebis"}   # (2026-12-14: the faction removal, 4542bc4a, made
+    #                                                                                     the Alliance set the main; items unchanged)
     rows = {}
     for m in re.finditer(r"^\| (Head|Neck|Shoulders|Back|Chest|Wrist|Hands|Waist|Legs|Feet|Finger|Trinket|Main hand|Off hand|Ranged/relic) "
                          r"\| \[([^\]]+)\]\(https://www\.wowhead\.com/forever/item=(\d+)\)([^|]*)\| ([^|]+) \|", page, re.M):

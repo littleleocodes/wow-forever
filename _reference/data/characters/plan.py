@@ -3676,6 +3676,10 @@ def main():
     write_page(cfg, d, snap, fetched, at, eq, events, ench, profs, wfile)
     import todo   # the To-do tab (2026-12-06, the user's yes through the Delegator; todo.ENABLED): built from the data at every refresh
     CTX["todo"] = todo.build(d.name, CTX)
+    import recipe_tabs   # the Enchanting and Tailoring recipe tabs (2026-12-14, the Delegator for the user's ask; recipe_tabs.ENABLED)
+    CTX["recipes"] = recipe_tabs.build(d.name, CTX)
+    if CTX["recipes"]:
+        print("Recipe tabs:", json.dumps(CTX["recipes"]["counts"]))
     import checklist   # the town checklist page (2026-11-09, user: "an easy to look at almost to-do list of every time I'm in a city")
     checklist.write(cfg, d, CTX)
     if not a.no_refresh:   # the plan this refresh made, for the next refresh's change list (the one before kept for reruns)

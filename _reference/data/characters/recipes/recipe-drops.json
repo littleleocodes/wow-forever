@@ -1,0 +1,2093 @@
+{
+ "source": "ClassicDB.sql.gz",
+ "items": {
+  "16250": {
+   "creatures": [
+    {
+     "id": 10899,
+     "name": "Goraluk Anvilcrack",
+     "level": "61-61",
+     "rank": 1,
+     "where": "instance map 229",
+     "chance": 0.02
+    },
+    {
+     "id": 9816,
+     "name": "Pyroguard Emberseer",
+     "level": "60-60",
+     "rank": 3,
+     "where": "instance map 229",
+     "chance": 0.02
+    },
+    {
+     "id": 9237,
+     "name": "War Master Voone",
+     "level": "59-59",
+     "rank": 1,
+     "where": "instance map 229",
+     "chance": 0.02
+    },
+    {
+     "id": 10220,
+     "name": "Halycon",
+     "level": "59-59",
+     "rank": 1,
+     "where": "instance map 229",
+     "chance": 0.02
+    },
+    {
+     "id": 9196,
+     "name": "Highlord Omokk",
+     "level": "59-59",
+     "rank": 1,
+     "where": "instance map 229",
+     "chance": 0.02
+    },
+    {
+     "id": 10363,
+     "name": "General Drakkisath",
+     "level": "62-62",
+     "rank": 3,
+     "where": "instance map 229",
+     "chance": 0.02
+    },
+    {
+     "id": 9219,
+     "name": "Spirestone Butcher",
+     "level": "57-57",
+     "rank": 2,
+     "where": "instance map 229",
+     "chance": 0.02
+    },
+    {
+     "id": 9236,
+     "name": "Shadow Hunter Vosh'gajin",
+     "level": "58-58",
+     "rank": 1,
+     "where": "instance map 229",
+     "chance": 0.02
+    },
+    {
+     "id": 9568,
+     "name": "Overlord Wyrmthalak",
+     "level": "60-60",
+     "rank": 1,
+     "where": "instance map 229",
+     "chance": 0.02
+    },
+    {
+     "id": 9596,
+     "name": "Bannok Grimaxe",
+     "level": "59-59",
+     "rank": 2,
+     "where": "instance map 229",
+     "chance": 0.02
+    },
+    {
+     "id": 9718,
+     "name": "Ghok Bashguud",
+     "level": "59-59",
+     "rank": 2,
+     "where": "instance map 229",
+     "chance": 0.02
+    },
+    {
+     "id": 9736,
+     "name": "Quartermaster Zigris",
+     "level": "59-59",
+     "rank": 2,
+     "where": "instance map 229",
+     "chance": 0.02
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 58
+  },
+  "16220": {
+   "creatures": [
+    {
+     "id": 13089,
+     "name": "Coldmine Guard",
+     "level": "54-55",
+     "rank": 0,
+     "where": "instance map 30",
+     "chance": 0.036
+    },
+    {
+     "id": 8976,
+     "name": "Hematos",
+     "level": "60-60",
+     "rank": 2,
+     "where": "Burning Steppes",
+     "chance": 0.0074
+    },
+    {
+     "id": 9438,
+     "name": "Dark Keeper Bethek",
+     "level": "55-55",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0052
+    },
+    {
+     "id": 8301,
+     "name": "Clack the Reaver",
+     "level": "53-53",
+     "rank": 4,
+     "where": null,
+     "chance": 0.0032
+    },
+    {
+     "id": 10662,
+     "name": "Spellmaw",
+     "level": "56-56",
+     "rank": 1,
+     "where": "Winterspring",
+     "chance": 0.0022
+    },
+    {
+     "id": 14340,
+     "name": "Alshirr Banebreath",
+     "level": "54-54",
+     "rank": 4,
+     "where": "Ashenvale",
+     "chance": 0.002
+    },
+    {
+     "id": 9267,
+     "name": "Smolderthorn Axe Thrower",
+     "level": "55-56",
+     "rank": 1,
+     "where": "instance map 229",
+     "chance": 0.0014
+    },
+    {
+     "id": 13447,
+     "name": "Corporal Noreg Stormpike",
+     "level": "58-59",
+     "rank": 1,
+     "where": "instance map 30",
+     "chance": 0.0012
+    },
+    {
+     "id": 7070,
+     "name": "Condemned Cleric",
+     "level": "59-60",
+     "rank": 1,
+     "where": "Hillsbrad Foothills",
+     "chance": 0.001
+    },
+    {
+     "id": 11464,
+     "name": "Warpwood Tangler",
+     "level": "55-56",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.0008
+    },
+    {
+     "id": 14351,
+     "name": "Gordok Bushwacker",
+     "level": "58-59",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0008
+    },
+    {
+     "id": 9201,
+     "name": "Spirestone Ogre Magus",
+     "level": "54-55",
+     "rank": 1,
+     "where": "instance map 229",
+     "chance": 0.0008
+    }
+   ],
+   "objects": [
+    {
+     "loot": 16718,
+     "names": [
+      "Arena Treasure Chest"
+     ],
+     "chance": 0.003
+    },
+    {
+     "loot": 9933,
+     "names": [
+      "Solid Chest",
+      "Fel Iron Chest"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 9932,
+     "names": [
+      "Solid Chest"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 9931,
+     "names": [
+      "Solid Chest"
+     ],
+     "chance": 0.005
+    }
+   ],
+   "quests": [],
+   "creatures_total": 653
+  },
+  "16215": {
+   "creatures": [
+    {
+     "id": 13540,
+     "name": "Seasoned Irondeep Explorer",
+     "level": "56-57",
+     "rank": 0,
+     "where": null,
+     "chance": 0.0298
+    },
+    {
+     "id": 14476,
+     "name": "Krellack",
+     "level": "56-56",
+     "rank": 4,
+     "where": "Silithus",
+     "chance": 0.0102
+    },
+    {
+     "id": 9437,
+     "name": "Dark Keeper Vorfalk",
+     "level": "55-55",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0092
+    },
+    {
+     "id": 9438,
+     "name": "Dark Keeper Bethek",
+     "level": "55-55",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0034
+    },
+    {
+     "id": 6501,
+     "name": "Stegodon",
+     "level": "52-53",
+     "rank": 1,
+     "where": "Un'Goro Crater",
+     "chance": 0.0028
+    },
+    {
+     "id": 9441,
+     "name": "Dark Keeper Zimrel",
+     "level": "55-55",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0018
+    },
+    {
+     "id": 8198,
+     "name": "Tick",
+     "level": "52-52",
+     "rank": 1,
+     "where": "Tanaris",
+     "chance": 0.0016
+    },
+    {
+     "id": 10663,
+     "name": "Manaclaw",
+     "level": "58-58",
+     "rank": 1,
+     "where": "Winterspring",
+     "chance": 0.0016
+    },
+    {
+     "id": 5470,
+     "name": "Raging Dune Smasher",
+     "level": "49-50",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0012
+    },
+    {
+     "id": 8196,
+     "name": "Occulus",
+     "level": "50-50",
+     "rank": 1,
+     "where": "Tanaris",
+     "chance": 0.0012
+    },
+    {
+     "id": 10043,
+     "name": "Ribbly's Crony",
+     "level": "48-52",
+     "rank": 1,
+     "where": "instance map 230",
+     "chance": 0.001
+    },
+    {
+     "id": 9200,
+     "name": "Spirestone Reaver",
+     "level": "55-56",
+     "rank": 1,
+     "where": "instance map 229",
+     "chance": 0.0008
+    }
+   ],
+   "objects": [
+    {
+     "loot": 16718,
+     "names": [
+      "Arena Treasure Chest"
+     ],
+     "chance": 0.003
+    },
+    {
+     "loot": 11103,
+     "names": [
+      "Dark Coffer"
+     ],
+     "chance": 0.002
+    },
+    {
+     "loot": 9933,
+     "names": [
+      "Solid Chest",
+      "Fel Iron Chest"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 9932,
+     "names": [
+      "Solid Chest"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 9931,
+     "names": [
+      "Solid Chest"
+     ],
+     "chance": 0.005
+    }
+   ],
+   "quests": [],
+   "creatures_total": 630
+  },
+  "16245": {
+   "creatures": [
+    {
+     "id": 13538,
+     "name": "Veteran Coldmine Surveyor",
+     "level": "58-59",
+     "rank": 0,
+     "where": null,
+     "chance": 0.0224
+    },
+    {
+     "id": 13448,
+     "name": "Sergeant Yazra Bloodsnarl",
+     "level": "56-57",
+     "rank": 0,
+     "where": "instance map 30",
+     "chance": 0.0036
+    },
+    {
+     "id": 4374,
+     "name": "Strashaz Hydra",
+     "level": "59-61",
+     "rank": 1,
+     "where": "The Barrens",
+     "chance": 0.00286
+    },
+    {
+     "id": 14518,
+     "name": "Aspect of Banality",
+     "level": "60-60",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0024
+    },
+    {
+     "id": 12477,
+     "name": "Verdantine Boughguard",
+     "level": "62-62",
+     "rank": 1,
+     "where": "The Hinterlands",
+     "chance": 0.0024
+    },
+    {
+     "id": 13957,
+     "name": "Winterax Warrior",
+     "level": "58-59",
+     "rank": 1,
+     "where": null,
+     "chance": 0.002
+    },
+    {
+     "id": 10680,
+     "name": "Summoned Blackhand Dreadweaver",
+     "level": "59-60",
+     "rank": 1,
+     "where": null,
+     "chance": 0.002
+    },
+    {
+     "id": 11032,
+     "name": "Malor the Zealous",
+     "level": "60-60",
+     "rank": 1,
+     "where": "instance map 329",
+     "chance": 0.0016
+    },
+    {
+     "id": 11454,
+     "name": "Wildspawn Betrayer",
+     "level": "55-56",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.0014
+    },
+    {
+     "id": 7846,
+     "name": "Teremus the Devourer",
+     "level": "60-60",
+     "rank": 3,
+     "where": "Blasted Lands",
+     "chance": 0.0014
+    },
+    {
+     "id": 15979,
+     "name": "Tomb Horror",
+     "level": "61-61",
+     "rank": 1,
+     "where": "instance map 533",
+     "chance": 0.0013
+    },
+    {
+     "id": 11453,
+     "name": "Wildspawn Trickster",
+     "level": "56-57",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.0012
+    }
+   ],
+   "objects": [
+    {
+     "loot": 16718,
+     "names": [
+      "Arena Treasure Chest"
+     ],
+     "chance": 0.003
+    },
+    {
+     "loot": 9936,
+     "names": [
+      "Large Solid Chest",
+      "Large Mithril Bound Chest"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 9935,
+     "names": [
+      "Large Solid Chest",
+      "Large Mithril Bound Chest"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 9933,
+     "names": [
+      "Solid Chest",
+      "Fel Iron Chest"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 9932,
+     "names": [
+      "Solid Chest"
+     ],
+     "chance": 0.005
+    }
+   ],
+   "quests": [],
+   "creatures_total": 499
+  },
+  "14508": {
+   "creatures": [
+    {
+     "id": 10472,
+     "name": "Scholomance Occultist",
+     "level": "58-59",
+     "rank": 1,
+     "where": "instance map 289",
+     "chance": 0.00633
+    },
+    {
+     "id": 16244,
+     "name": "Infectious Ghoul",
+     "level": "61-61",
+     "rank": 1,
+     "where": "instance map 533",
+     "chance": 0.0047
+    },
+    {
+     "id": 16449,
+     "name": "Spirit of Naxxramas",
+     "level": "61-61",
+     "rank": 1,
+     "where": "instance map 533",
+     "chance": 0.0045
+    },
+    {
+     "id": 1838,
+     "name": "Scarlet Interrogator",
+     "level": "61-61",
+     "rank": 2,
+     "where": "Western Plaguelands",
+     "chance": 0.0042
+    },
+    {
+     "id": 11387,
+     "name": "Sandfury Speaker",
+     "level": "61-61",
+     "rank": 0,
+     "where": "instance map 309",
+     "chance": 0.004
+    },
+    {
+     "id": 12498,
+     "name": "Dreamstalker",
+     "level": "62-62",
+     "rank": 1,
+     "where": "Azshara",
+     "chance": 0.0036
+    },
+    {
+     "id": 12803,
+     "name": "Lord Lakmaeran",
+     "level": "62-62",
+     "rank": 1,
+     "where": "Feralas",
+     "chance": 0.0031
+    },
+    {
+     "id": 12496,
+     "name": "Dreamtracker",
+     "level": "62-62",
+     "rank": 1,
+     "where": "The Hinterlands",
+     "chance": 0.003
+    },
+    {
+     "id": 16168,
+     "name": "Stoneskin Gargoyle",
+     "level": "61-61",
+     "rank": 1,
+     "where": "instance map 533",
+     "chance": 0.003
+    },
+    {
+     "id": 13319,
+     "name": "Commander Duffy",
+     "level": "61-61",
+     "rank": 1,
+     "where": "instance map 30",
+     "chance": 0.003
+    },
+    {
+     "id": 13154,
+     "name": "Commander Louis Philips",
+     "level": "61-61",
+     "rank": 1,
+     "where": null,
+     "chance": 0.003
+    },
+    {
+     "id": 15461,
+     "name": "Shrieker Scarab",
+     "level": "60-60",
+     "rank": 1,
+     "where": "instance map 509",
+     "chance": 0.003
+    }
+   ],
+   "objects": [
+    {
+     "loot": 11103,
+     "names": [
+      "Dark Coffer"
+     ],
+     "chance": 0.002
+    },
+    {
+     "loot": 9933,
+     "names": [
+      "Solid Chest",
+      "Fel Iron Chest"
+     ],
+     "chance": 0.005
+    }
+   ],
+   "quests": [],
+   "creatures_total": 477
+  },
+  "14499": {
+   "creatures": [
+    {
+     "id": 11731,
+     "name": "Hive'Regal Burrower",
+     "level": "59-60",
+     "rank": 1,
+     "where": null,
+     "chance": 0.00704
+    },
+    {
+     "id": 14454,
+     "name": "The Windreaver",
+     "level": "60-60",
+     "rank": 1,
+     "where": "Silithus",
+     "chance": 0.0062
+    },
+    {
+     "id": 14185,
+     "name": "Najak Hexxen",
+     "level": "59-59",
+     "rank": 0,
+     "where": "instance map 30",
+     "chance": 0.004
+    },
+    {
+     "id": 14461,
+     "name": "Baron Charr",
+     "level": "58-58",
+     "rank": 1,
+     "where": "Un'Goro Crater",
+     "chance": 0.0034
+    },
+    {
+     "id": 10196,
+     "name": "General Colbatann",
+     "level": "56-57",
+     "rank": 2,
+     "where": "Winterspring",
+     "chance": 0.0022
+    },
+    {
+     "id": 10681,
+     "name": "Summoned Blackhand Veteran",
+     "level": "59-60",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0018
+    },
+    {
+     "id": 11472,
+     "name": "Eldreth Spirit",
+     "level": "57-58",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.0012
+    },
+    {
+     "id": 11461,
+     "name": "Warpwood Guardian",
+     "level": "57-58",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.0012
+    },
+    {
+     "id": 9264,
+     "name": "Firebrand Pyromancer",
+     "level": "57-58",
+     "rank": 1,
+     "where": "instance map 229",
+     "chance": 0.0012
+    },
+    {
+     "id": 13138,
+     "name": "Lieutenant Spencer",
+     "level": "59-59",
+     "rank": 1,
+     "where": "instance map 30",
+     "chance": 0.0012
+    },
+    {
+     "id": 11831,
+     "name": "Hakkari Witch Doctor",
+     "level": "60-60",
+     "rank": 1,
+     "where": "instance map 309",
+     "chance": 0.0012
+    },
+    {
+     "id": 10258,
+     "name": "Rookery Guardian",
+     "level": "58-59",
+     "rank": 1,
+     "where": null,
+     "chance": 0.001
+    }
+   ],
+   "objects": [
+    {
+     "loot": 16718,
+     "names": [
+      "Arena Treasure Chest"
+     ],
+     "chance": 0.003
+    },
+    {
+     "loot": 11103,
+     "names": [
+      "Dark Coffer"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 9936,
+     "names": [
+      "Large Solid Chest",
+      "Large Mithril Bound Chest"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 9935,
+     "names": [
+      "Large Solid Chest",
+      "Large Mithril Bound Chest"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 9933,
+     "names": [
+      "Solid Chest",
+      "Fel Iron Chest"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 9932,
+     "names": [
+      "Solid Chest"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 22342,
+     "names": [
+      "Heavy Fel Iron Chest",
+      "Adamantite Bound Chest"
+     ],
+     "chance": 0.0013
+    },
+    {
+     "loot": 22984,
+     "names": [
+      "Felsteel Chest"
+     ],
+     "chance": 0.0011
+    }
+   ],
+   "quests": [],
+   "creatures_total": 518
+  },
+  "16251": {
+   "creatures": [
+    {
+     "id": 11878,
+     "name": "Nathanos Blightcaller",
+     "level": "62-62",
+     "rank": 1,
+     "where": "Eastern Plaguelands",
+     "chance": 0.0114
+    },
+    {
+     "id": 12339,
+     "name": "Demetria",
+     "level": "61-61",
+     "rank": 1,
+     "where": "Eastern Plaguelands",
+     "chance": 0.0106
+    },
+    {
+     "id": 16193,
+     "name": "Skeletal Smith",
+     "level": "61-61",
+     "rank": 1,
+     "where": "instance map 533",
+     "chance": 0.009
+    },
+    {
+     "id": 10201,
+     "name": "Lady Hederine",
+     "level": "61-61",
+     "rank": 2,
+     "where": "Winterspring",
+     "chance": 0.0066
+    },
+    {
+     "id": 16453,
+     "name": "Necro Stalker",
+     "level": "61-61",
+     "rank": 1,
+     "where": "instance map 533",
+     "chance": 0.0044
+    },
+    {
+     "id": 1839,
+     "name": "Scarlet High Clerist",
+     "level": "63-63",
+     "rank": 2,
+     "where": "Western Plaguelands",
+     "chance": 0.004
+    },
+    {
+     "id": 16451,
+     "name": "Deathknight Vindicator",
+     "level": "62-62",
+     "rank": 1,
+     "where": "instance map 533",
+     "chance": 0.0034
+    },
+    {
+     "id": 13152,
+     "name": "Commander Malgor",
+     "level": "61-61",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0032
+    },
+    {
+     "id": 11387,
+     "name": "Sandfury Speaker",
+     "level": "61-61",
+     "rank": 0,
+     "where": "instance map 309",
+     "chance": 0.003
+    },
+    {
+     "id": 13296,
+     "name": "Lieutenant Largent",
+     "level": "59-59",
+     "rank": 1,
+     "where": "instance map 30",
+     "chance": 0.0028
+    },
+    {
+     "id": 16020,
+     "name": "Mad Scientist",
+     "level": "61-61",
+     "rank": 1,
+     "where": "instance map 533",
+     "chance": 0.0027
+    },
+    {
+     "id": 14398,
+     "name": "Eldreth Darter",
+     "level": "58-59",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.0026
+    }
+   ],
+   "objects": [
+    {
+     "loot": 16718,
+     "names": [
+      "Arena Treasure Chest"
+     ],
+     "chance": 0.003
+    },
+    {
+     "loot": 11103,
+     "names": [
+      "Dark Coffer"
+     ],
+     "chance": 0.01
+    },
+    {
+     "loot": 9933,
+     "names": [
+      "Solid Chest",
+      "Fel Iron Chest"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 9932,
+     "names": [
+      "Solid Chest"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 22984,
+     "names": [
+      "Felsteel Chest"
+     ],
+     "chance": 0.0016
+    }
+   ],
+   "quests": [],
+   "creatures_total": 473
+  },
+  "14501": {
+   "creatures": [
+    {
+     "id": 6109,
+     "name": "Azuregos",
+     "level": "63-63",
+     "rank": 3,
+     "where": "Azshara",
+     "chance": 0.0375
+    },
+    {
+     "id": 11502,
+     "name": "Ragnaros",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.0375
+    },
+    {
+     "id": 12397,
+     "name": "Lord Kazzak",
+     "level": "63-63",
+     "rank": 3,
+     "where": "Stranglethorn Vale",
+     "chance": 0.0375
+    },
+    {
+     "id": 10184,
+     "name": "Onyxia",
+     "level": "63-63",
+     "rank": 3,
+     "where": "instance map 249",
+     "chance": 0.02516
+    },
+    {
+     "id": 11583,
+     "name": "Nefarian",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.02516
+    },
+    {
+     "id": 14887,
+     "name": "Ysondre",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.02516
+    },
+    {
+     "id": 14888,
+     "name": "Lethon",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.02516
+    },
+    {
+     "id": 14889,
+     "name": "Emeriss",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.02516
+    },
+    {
+     "id": 14890,
+     "name": "Taerar",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.02516
+    },
+    {
+     "id": 13181,
+     "name": "Wing Commander Mulverick",
+     "level": "60-60",
+     "rank": 1,
+     "where": "instance map 30",
+     "chance": 0.0004
+    },
+    {
+     "id": 9541,
+     "name": "Blackbreath Crony",
+     "level": "53-53",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0003
+    },
+    {
+     "id": 6201,
+     "name": "Legashi Rogue",
+     "level": "51-53",
+     "rank": 0,
+     "where": "Azshara",
+     "chance": 0.0002
+    }
+   ],
+   "objects": [
+    {
+     "loot": 16718,
+     "names": [
+      "Arena Treasure Chest"
+     ],
+     "chance": 0.003
+    },
+    {
+     "loot": 9933,
+     "names": [
+      "Solid Chest",
+      "Fel Iron Chest"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 9932,
+     "names": [
+      "Solid Chest"
+     ],
+     "chance": 0.005
+    }
+   ],
+   "quests": [],
+   "creatures_total": 127
+  },
+  "16219": {
+   "creatures": [
+    {
+     "id": 6201,
+     "name": "Legashi Rogue",
+     "level": "51-53",
+     "rank": 0,
+     "where": "Azshara",
+     "chance": 0.009
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "14507": {
+   "creatures": [
+    {
+     "id": 11613,
+     "name": "Huntsman Radley",
+     "level": "56-56",
+     "rank": 0,
+     "where": "Western Plaguelands",
+     "chance": 0.0006
+    },
+    {
+     "id": 8553,
+     "name": "Necromancer",
+     "level": "54-55",
+     "rank": 0,
+     "where": "Eastern Plaguelands",
+     "chance": 0.0006
+    },
+    {
+     "id": 10408,
+     "name": "Rockwing Gargoyle",
+     "level": "57-58",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0004
+    },
+    {
+     "id": 10491,
+     "name": "Risen Bonewarder",
+     "level": "58-59",
+     "rank": 1,
+     "where": "instance map 289",
+     "chance": 0.0003
+    },
+    {
+     "id": 10762,
+     "name": "Blackhand Thug",
+     "level": "60-60",
+     "rank": 1,
+     "where": "instance map 229",
+     "chance": 0.0003
+    },
+    {
+     "id": 11738,
+     "name": "Sand Skitterer",
+     "level": "55-56",
+     "rank": 0,
+     "where": "Silithus",
+     "chance": 0.0002
+    },
+    {
+     "id": 8909,
+     "name": "Fireguard",
+     "level": "50-52",
+     "rank": 1,
+     "where": "instance map 230",
+     "chance": 0.0002
+    },
+    {
+     "id": 6552,
+     "name": "Gorishi Worker",
+     "level": "51-52",
+     "rank": 0,
+     "where": "Un'Goro Crater",
+     "chance": 0.0002
+    },
+    {
+     "id": 8911,
+     "name": "Fireguard Destroyer",
+     "level": "54-56",
+     "rank": 1,
+     "where": "instance map 230",
+     "chance": 0.0002
+    },
+    {
+     "id": 10480,
+     "name": "Unstable Corpse",
+     "level": "58-59",
+     "rank": 0,
+     "where": "instance map 289",
+     "chance": 0.0002
+    },
+    {
+     "id": 10464,
+     "name": "Wailing Banshee",
+     "level": "58-59",
+     "rank": 1,
+     "where": "instance map 329",
+     "chance": 0.0002
+    },
+    {
+     "id": 10422,
+     "name": "Crimson Sorcerer",
+     "level": "58-59",
+     "rank": 1,
+     "where": "instance map 329",
+     "chance": 0.0002
+    }
+   ],
+   "objects": [
+    {
+     "loot": 16718,
+     "names": [
+      "Arena Treasure Chest"
+     ],
+     "chance": 0.003
+    },
+    {
+     "loot": 9933,
+     "names": [
+      "Solid Chest",
+      "Fel Iron Chest"
+     ],
+     "chance": 0.005
+    }
+   ],
+   "quests": [],
+   "creatures_total": 134
+  },
+  "14497": {
+   "creatures": [
+    {
+     "id": 11457,
+     "name": "Wildspawn Hellcaller",
+     "level": "56-57",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.00062
+    },
+    {
+     "id": 10384,
+     "name": "Spectral Citizen",
+     "level": "55-56",
+     "rank": 1,
+     "where": "instance map 329",
+     "chance": 0.0005
+    },
+    {
+     "id": 11451,
+     "name": "Wildspawn Satyr",
+     "level": "55-56",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.0004
+    },
+    {
+     "id": 12128,
+     "name": "Crimson Elite",
+     "level": "60-60",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0004
+    },
+    {
+     "id": 14399,
+     "name": "Arcane Torrent",
+     "level": "59-60",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.0004
+    },
+    {
+     "id": 11837,
+     "name": "Wildpaw Shaman",
+     "level": "53-54",
+     "rank": 0,
+     "where": "instance map 30",
+     "chance": 0.0004
+    },
+    {
+     "id": 16368,
+     "name": "Necropolis Acolyte",
+     "level": "62-62",
+     "rank": 1,
+     "where": "instance map 533",
+     "chance": 0.0003
+    },
+    {
+     "id": 7136,
+     "name": "Infernal Sentry",
+     "level": "52-53",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0003
+    },
+    {
+     "id": 10375,
+     "name": "Spire Spiderling",
+     "level": "55-56",
+     "rank": 0,
+     "where": "instance map 229",
+     "chance": 0.0002
+    },
+    {
+     "id": 8920,
+     "name": "Weapon Technician",
+     "level": "54-56",
+     "rank": 0,
+     "where": "instance map 230",
+     "chance": 0.0002
+    },
+    {
+     "id": 8911,
+     "name": "Fireguard Destroyer",
+     "level": "54-56",
+     "rank": 1,
+     "where": "instance map 230",
+     "chance": 0.0002
+    },
+    {
+     "id": 6513,
+     "name": "Un'Goro Stomper",
+     "level": "51-52",
+     "rank": 0,
+     "where": null,
+     "chance": 0.0002
+    }
+   ],
+   "objects": [
+    {
+     "loot": 16718,
+     "names": [
+      "Arena Treasure Chest"
+     ],
+     "chance": 0.003
+    },
+    {
+     "loot": 9933,
+     "names": [
+      "Solid Chest",
+      "Fel Iron Chest"
+     ],
+     "chance": 0.005
+    },
+    {
+     "loot": 9932,
+     "names": [
+      "Solid Chest"
+     ],
+     "chance": 0.005
+    }
+   ],
+   "quests": [],
+   "creatures_total": 145
+  },
+  "16253": {
+   "creatures": [
+    {
+     "id": 6109,
+     "name": "Azuregos",
+     "level": "63-63",
+     "rank": 3,
+     "where": "Azshara",
+     "chance": 0.02459
+    },
+    {
+     "id": 12397,
+     "name": "Lord Kazzak",
+     "level": "63-63",
+     "rank": 3,
+     "where": "Stranglethorn Vale",
+     "chance": 0.02459
+    },
+    {
+     "id": 11583,
+     "name": "Nefarian",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.01646
+    },
+    {
+     "id": 14887,
+     "name": "Ysondre",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.01646
+    },
+    {
+     "id": 14888,
+     "name": "Lethon",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.01646
+    },
+    {
+     "id": 14889,
+     "name": "Emeriss",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.01646
+    },
+    {
+     "id": 14890,
+     "name": "Taerar",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.01646
+    },
+    {
+     "id": 10184,
+     "name": "Onyxia",
+     "level": "63-63",
+     "rank": 3,
+     "where": "instance map 249",
+     "chance": 0.00826
+    },
+    {
+     "id": 15114,
+     "name": "Gahz'ranka",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.00826
+    },
+    {
+     "id": 15974,
+     "name": "Dread Creeper",
+     "level": "61-61",
+     "rank": 1,
+     "where": "instance map 533",
+     "chance": 0.0005
+    },
+    {
+     "id": 15335,
+     "name": "Flesh Hunter",
+     "level": "62-62",
+     "rank": 1,
+     "where": "instance map 509",
+     "chance": 0.0002
+    },
+    {
+     "id": 11665,
+     "name": "Lava Annihilator",
+     "level": "61-62",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0002
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 27
+  },
+  "16252": {
+   "creatures": [
+    {
+     "id": 4494,
+     "name": "Scarlet Spellbinder",
+     "level": "57-58",
+     "rank": 0,
+     "where": "Western Plaguelands",
+     "chance": 0.0075
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "14513": {
+   "creatures": [
+    {
+     "id": 9264,
+     "name": "Firebrand Pyromancer",
+     "level": "57-58",
+     "rank": 1,
+     "where": "instance map 229",
+     "chance": 0.1798
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "14493": {
+   "creatures": [
+    {
+     "id": 7437,
+     "name": "Cobalt Mageweaver",
+     "level": "57-58",
+     "rank": 1,
+     "where": "Winterspring",
+     "chance": 0.03
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "16246": {
+   "creatures": [
+    {
+     "id": 7372,
+     "name": "Deadwind Warlock",
+     "level": "57-58",
+     "rank": 0,
+     "where": "Blasted Lands",
+     "chance": 0.009
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "14514": {
+   "creatures": [
+    {
+     "id": 1853,
+     "name": "Darkmaster Gandling",
+     "level": "61-61",
+     "rank": 1,
+     "where": null,
+     "chance": 0.07
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "16244": {
+   "creatures": [
+    {
+     "id": 9198,
+     "name": "Spirestone Mystic",
+     "level": "55-56",
+     "rank": 1,
+     "where": "instance map 229",
+     "chance": 0.1014
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "18417": {
+   "creatures": [
+    {
+     "id": 14351,
+     "name": "Gordok Bushwacker",
+     "level": "58-59",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0007
+    }
+   ],
+   "objects": [
+    {
+     "loot": 16591,
+     "names": [
+      "Knot Thimblejack's Cache"
+     ],
+     "chance": 0.13143
+    }
+   ],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "16222": {
+   "creatures": [
+    {
+     "id": 9447,
+     "name": "Scarlet Warder",
+     "level": "53-54",
+     "rank": 1,
+     "where": "Eastern Plaguelands",
+     "chance": 0.0044
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "20546": {
+   "creatures": [
+    {
+     "id": 11881,
+     "name": "Twilight Geolord",
+     "level": "59-60",
+     "rank": 0,
+     "where": "Silithus",
+     "chance": 0.0002
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "16216": {
+   "creatures": [
+    {
+     "id": 5259,
+     "name": "Atal'ai Witch Doctor",
+     "level": "49-50",
+     "rank": 1,
+     "where": "instance map 109",
+     "chance": 0.0148
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "14509": {
+   "creatures": [
+    {
+     "id": 6109,
+     "name": "Azuregos",
+     "level": "63-63",
+     "rank": 3,
+     "where": "Azshara",
+     "chance": 0.0375
+    },
+    {
+     "id": 11502,
+     "name": "Ragnaros",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.0375
+    },
+    {
+     "id": 12397,
+     "name": "Lord Kazzak",
+     "level": "63-63",
+     "rank": 3,
+     "where": "Stranglethorn Vale",
+     "chance": 0.0375
+    },
+    {
+     "id": 10184,
+     "name": "Onyxia",
+     "level": "63-63",
+     "rank": 3,
+     "where": "instance map 249",
+     "chance": 0.02516
+    },
+    {
+     "id": 11583,
+     "name": "Nefarian",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.02516
+    },
+    {
+     "id": 14887,
+     "name": "Ysondre",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.02516
+    },
+    {
+     "id": 14888,
+     "name": "Lethon",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.02516
+    },
+    {
+     "id": 14889,
+     "name": "Emeriss",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.02516
+    },
+    {
+     "id": 14890,
+     "name": "Taerar",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.02516
+    },
+    {
+     "id": 11391,
+     "name": "Vilebranch Speaker",
+     "level": "61-61",
+     "rank": 0,
+     "where": "instance map 309",
+     "chance": 0.0015
+    },
+    {
+     "id": 11359,
+     "name": "Soulflayer",
+     "level": "61-61",
+     "rank": 1,
+     "where": "instance map 309",
+     "chance": 0.0004
+    },
+    {
+     "id": 16167,
+     "name": "Bony Construct",
+     "level": "61-61",
+     "rank": 1,
+     "where": "instance map 533",
+     "chance": 0.0003
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 27
+  },
+  "14510": {
+   "creatures": [
+    {
+     "id": 12497,
+     "name": "Dreamroarer",
+     "level": "62-62",
+     "rank": 1,
+     "where": "The Barrens",
+     "chance": 0.001
+    },
+    {
+     "id": 11665,
+     "name": "Lava Annihilator",
+     "level": "61-62",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0002
+    },
+    {
+     "id": 11666,
+     "name": "Firewalker",
+     "level": "61-62",
+     "rank": 1,
+     "where": "instance map 409",
+     "chance": 0.0002
+    },
+    {
+     "id": 11668,
+     "name": "Firelord",
+     "level": "61-62",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0002
+    },
+    {
+     "id": 10319,
+     "name": "Blackhand Iron Guard",
+     "level": "60-61",
+     "rank": 1,
+     "where": "instance map 229",
+     "chance": 0.0002
+    },
+    {
+     "id": 11352,
+     "name": "Gurubashi Berserker",
+     "level": "62-62",
+     "rank": 1,
+     "where": "instance map 309",
+     "chance": 0.0002
+    },
+    {
+     "id": 15325,
+     "name": "Hive'Zara Wasp",
+     "level": "61-61",
+     "rank": 1,
+     "where": "instance map 509",
+     "chance": 0.0002
+    },
+    {
+     "id": 15250,
+     "name": "Qiraji Slayer",
+     "level": "61-61",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0002
+    },
+    {
+     "id": 15246,
+     "name": "Qiraji Mindslayer",
+     "level": "61-61",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0002
+    },
+    {
+     "id": 12468,
+     "name": "Death Talon Hatcher",
+     "level": "61-61",
+     "rank": 1,
+     "where": "instance map 469",
+     "chance": 0.0002
+    },
+    {
+     "id": 11734,
+     "name": "Hive'Regal Hive Lord",
+     "level": "59-61",
+     "rank": 1,
+     "where": "Silithus",
+     "chance": 0.0002
+    },
+    {
+     "id": 9451,
+     "name": "Scarlet Archmage",
+     "level": "55-57",
+     "rank": 1,
+     "where": "Eastern Plaguelands",
+     "chance": 0.00011
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 16
+  },
+  "14511": {
+   "creatures": [
+    {
+     "id": 6109,
+     "name": "Azuregos",
+     "level": "63-63",
+     "rank": 3,
+     "where": "Azshara",
+     "chance": 0.0375
+    },
+    {
+     "id": 11502,
+     "name": "Ragnaros",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.0375
+    },
+    {
+     "id": 12397,
+     "name": "Lord Kazzak",
+     "level": "63-63",
+     "rank": 3,
+     "where": "Stranglethorn Vale",
+     "chance": 0.0375
+    },
+    {
+     "id": 10184,
+     "name": "Onyxia",
+     "level": "63-63",
+     "rank": 3,
+     "where": "instance map 249",
+     "chance": 0.02516
+    },
+    {
+     "id": 11583,
+     "name": "Nefarian",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.02516
+    },
+    {
+     "id": 14887,
+     "name": "Ysondre",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.02516
+    },
+    {
+     "id": 14888,
+     "name": "Lethon",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.02516
+    },
+    {
+     "id": 14889,
+     "name": "Emeriss",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.02516
+    },
+    {
+     "id": 14890,
+     "name": "Taerar",
+     "level": "63-63",
+     "rank": 3,
+     "where": null,
+     "chance": 0.02516
+    },
+    {
+     "id": 15979,
+     "name": "Tomb Horror",
+     "level": "61-61",
+     "rank": 1,
+     "where": "instance map 533",
+     "chance": 0.0025
+    },
+    {
+     "id": 12101,
+     "name": "Lava Surger",
+     "level": "61-62",
+     "rank": 1,
+     "where": "instance map 409",
+     "chance": 0.0002
+    },
+    {
+     "id": 11668,
+     "name": "Firelord",
+     "level": "61-62",
+     "rank": 1,
+     "where": null,
+     "chance": 0.0002
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 22
+  },
+  "16247": {
+   "creatures": [
+    {
+     "id": 10317,
+     "name": "Blackhand Elite",
+     "level": "60-61",
+     "rank": 1,
+     "where": "instance map 229",
+     "chance": 0.0348
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "18418": {
+   "creatures": [
+    {
+     "id": 11448,
+     "name": "Gordok Warlock",
+     "level": "59-60",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.0002
+    },
+    {
+     "id": 11450,
+     "name": "Gordok Reaver",
+     "level": "58-59",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.0002
+    }
+   ],
+   "objects": [
+    {
+     "loot": 16591,
+     "names": [
+      "Knot Thimblejack's Cache"
+     ],
+     "chance": 0.13143
+    }
+   ],
+   "quests": [],
+   "creatures_total": 2
+  },
+  "18416": {
+   "creatures": [
+    {
+     "id": 11448,
+     "name": "Gordok Warlock",
+     "level": "59-60",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.0002
+    },
+    {
+     "id": 11450,
+     "name": "Gordok Reaver",
+     "level": "58-59",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.0002
+    }
+   ],
+   "objects": [
+    {
+     "loot": 16591,
+     "names": [
+      "Knot Thimblejack's Cache"
+     ],
+     "chance": 0.13143
+    }
+   ],
+   "quests": [],
+   "creatures_total": 2
+  },
+  "18414": {
+   "creatures": [
+    {
+     "id": 11448,
+     "name": "Gordok Warlock",
+     "level": "59-60",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.0002
+    },
+    {
+     "id": 11450,
+     "name": "Gordok Reaver",
+     "level": "58-59",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.0002
+    }
+   ],
+   "objects": [
+    {
+     "loot": 16591,
+     "names": [
+      "Knot Thimblejack's Cache"
+     ],
+     "chance": 0.02
+    }
+   ],
+   "quests": [],
+   "creatures_total": 2
+  },
+  "18415": {
+   "creatures": [
+    {
+     "id": 11450,
+     "name": "Gordok Reaver",
+     "level": "58-59",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.0002
+    }
+   ],
+   "objects": [
+    {
+     "loot": 16591,
+     "names": [
+      "Knot Thimblejack's Cache"
+     ],
+     "chance": 0.13143
+    }
+   ],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "16242": {
+   "creatures": [
+    {
+     "id": 9452,
+     "name": "Scarlet Enchanter",
+     "level": "53-55",
+     "rank": 1,
+     "where": "Eastern Plaguelands",
+     "chance": 0.0102
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "11207": {
+   "creatures": [
+    {
+     "id": 9024,
+     "name": "Pyromancer Loregrain",
+     "level": "52-52",
+     "rank": 2,
+     "where": "instance map 230",
+     "chance": 0.4
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "14512": {
+   "creatures": [
+    {
+     "id": 10813,
+     "name": "Balnazzar",
+     "level": "62-62",
+     "rank": 1,
+     "where": null,
+     "chance": 0.06
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 1
+  },
+  "22309": {
+   "creatures": [
+    {
+     "id": 11487,
+     "name": "Magister Kalendris",
+     "level": "60-60",
+     "rank": 1,
+     "where": "instance map 429",
+     "chance": 0.15
+    }
+   ],
+   "objects": [],
+   "quests": [],
+   "creatures_total": 1
+  }
+ }
+}
