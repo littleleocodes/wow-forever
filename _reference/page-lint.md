@@ -17,7 +17,7 @@
 | tiers | 0 |
 | gear | 0 |
 | money | 0 |
-| faction | 1 |
+| faction | 0 |
 | currency | 0 |
 | layout | 0 |
 | tagline | 0 |
@@ -32,8 +32,4 @@
 
 - all: The live client is 1.60.1.71427 (2026-12-14); the spell and talent text these pages quote is on 1.60.1.71346; an update follows. (talents 1.60.1.71309, spells 1.60.1.71346; the pages' footers say so)
 - all: the official simulator's upstream is 38 commits ahead of the pin 9774cb963 (head 3e9640d89, 2026-12-14): a re-pin is due
-
-## faction
-
-- all: forever-gear-guide.json lists/shaman/Hybrid Elemental/Enhancement/easy_prebis/slots/head/third/items: Horde-only item 18807
 
